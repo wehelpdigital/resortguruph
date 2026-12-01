@@ -81,7 +81,7 @@ $cache = is_file($cacheFile) ? json_decode(file_get_contents($cacheFile), true) 
 $asked = 0;
 foreach ($towns as $k => &$t) {
     if (!array_key_exists($k, $cache) && $geocode) {
-        $q = http_build_query(['q' => $t['n'] . ', ' . $t['p'] . ', Philippines', 'format' => 'json', 'limit' => 3, 'countrycodes' => 'ph']);
+        $q = http_build_query(['q' => ($t['city'] && !str_contains($t['n'], 'City') ? $t['n'] . ' City' : $t['n']) . ', ' . $t['p'] . ', Philippines', 'format' => 'json', 'limit' => 3, 'countrycodes' => 'ph']);
         $ctx = stream_context_create(['http' => ['header' => "User-Agent: image-audit-script/1.0 (generic client)\r\n", 'timeout' => 20]]);
         $res = @file_get_contents('https://nominatim.openstreetmap.org/search?' . $q, false, $ctx);
         $cache[$k] = false;
@@ -96,7 +96,39 @@ foreach ($towns as $k => &$t) {
     if (!empty($cache[$k])) { $t['ll'] = $cache[$k]; $t['src'] = 'geocode'; }
 }
 unset($t);
+
+// Independent cities (Zamboanga, Davao, Bacolod...) are not addressed under their province, so the
+// check above can reject the right answer or accept a namesake. For cities found nowhere, or far from
+// the rest of their province, search the city alone and keep the answer nearest the province's towns.
+$provMid = [];
+foreach ($towns as $k => $t) if (!$t['city'] && $t['ll']) $provMid[$t['p']][] = $t['ll'];
+foreach ($provMid as $p => $pts) $provMid[$p] = [$median(array_column($pts, 0)), $median(array_column($pts, 1))];
+$cityKey = fn ($k) => 'city:' . $k;
+foreach ($towns as $k => &$t) {
+    if (!$t['city'] || !isset($provMid[$t['p']])) continue;
+    $far = !$t['ll'] || $km($t['ll'], $provMid[$t['p']]) > 70;
+    if (!$far) continue;
+    if (!array_key_exists($cityKey($k), $cache) && $geocode) {
+        $name = str_contains($t['n'], 'City') ? $t['n'] : $t['n'] . ' City';
+        $q = http_build_query(['q' => $name . ', Philippines', 'format' => 'json', 'limit' => 6, 'countrycodes' => 'ph']);
+        $ctx = stream_context_create(['http' => ['header' => "User-Agent: image-audit-script/1.0 (generic client)\r\n", 'timeout' => 20]]);
+        $res = @file_get_contents('https://nominatim.openstreetmap.org/search?' . $q, false, $ctx);
+        $best = false; $bd = 120;
+        foreach ($res ? (json_decode($res, true) ?: []) : [] as $hit) {
+            $ll = [round((float) $hit['lat'], 5), round((float) $hit['lon'], 5)];
+            $d = $km($ll, $provMid[$t['p']]);
+            if ($d < $bd) { $bd = $d; $best = $ll; }
+        }
+        $cache[$cityKey($k)] = $best;
+        usleep(1100000);
+    }
+    if (!empty($cache[$cityKey($k)])) { $t['ll'] = $cache[$cityKey($k)]; $t['src'] = 'geocode'; }
+}
+unset($t);
 if ($geocode) file_put_contents($cacheFile, json_encode($cache));
+
+// Hand-checked positions where the lookups cannot tell (Zamboanga City sits far from the rest of its province).
+foreach (['Zamboanga del Sur|zamboanga' => [6.90469, 122.07649]] as $k => $ll) if (isset($towns[$k])) { $towns[$k]['ll'] = $ll; $towns[$k]['src'] = 'geocode'; }
 
 // ---- 4. spot types from the research files ----------------------------------------------------------
 $types = []; $foods = [];
