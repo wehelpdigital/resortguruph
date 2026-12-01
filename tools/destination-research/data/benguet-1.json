@@ -163,14 +163,14 @@
       {
         "name": "Baguio Cathedral (Our Lady of the Atonement)",
         "type": "church",
-        "desc": "A Neo-Romanesque cathedral with twin square belfries and a rose window, begun in 1920 by Belgian CICM missionaries under Fr. Florimond Carlu and consecrated in 1936. It sheltered refugees during the 1945 bombing of Baguio and was reportedly one of the few buildings left standing; many who died nearby are buried in its grounds.",
+        "desc": "A Neo-Romanesque cathedral with twin square belfries and a rose window, begun in 1920 by Belgian CICM missionaries under Fr. Florimond Carlu and consecrated in 1936. It sheltered refugees during the 1945 bombing of Baguio and is said to be the only building in the city that withstood it; many who died nearby are buried in its grounds.",
         "tip": "Climb the 104 stone steps from Session Road or take the escalator from Porta Vaga Mall, and keep quiet during Mass.",
         "photo_query": "Baguio Cathedral Our Lady of the Atonement"
       },
       {
         "name": "Baguio City Public Market",
         "type": "market",
-        "desc": "The city's main market off Magsaysay Avenue, where traders sell Benguet vegetables, La Trinidad strawberries, mountain coffee, jams, peanut brittle, walis tambo brooms and woven goods. It is the place to see what the highland farms produce in one walk.",
+        "desc": "The city's main market off Magsaysay Avenue, where traders sell Benguet vegetables, La Trinidad strawberries, mountain coffee, jams, peanut brittle, walis tambo brooms and souvenirs. It is the place to see what the highland farms produce in one walk.",
         "tip": "Go in the morning for the freshest produce, ask vendors to pack strawberries so they survive the trip, and look in the Hangar section at the back for vegetables.",
         "photo_query": "Baguio City Public Market"
       },
@@ -198,7 +198,7 @@
       {
         "name": "Tam-awan Village",
         "type": "heritage",
-        "desc": "An artists' village on a hillside in Pinsao Proper, started in 1998 by the Chanum Foundation with Baguio artists including National Artist BenCab. Reconstructed Ifugao and Kalinga houses, built mostly from original materials, are used for art workshops and as lodging, which earned it the nickname Garden in the Sky.",
+        "desc": "An artists' village on a hillside in Pinsao Proper, started in 1998 by the Chanum Foundation with Baguio artists including National Artist BenCab. Reconstructed Ifugao and Kalinga houses, built mostly from original materials, are used for art workshops and as lodging, and the village goes by the nickname Garden in the Sky.",
         "tip": "Take a taxi up Long Long Benguet Road and check the village's page for workshop schedules before you go.",
         "photo_query": "Tam-awan Village Baguio"
       },
@@ -248,7 +248,7 @@
       {
         "name": "Ibagiw Creative Festival",
         "when": "November",
-        "desc": "A month of exhibits, artisan markets, craft competitions and walking crawls to museums and art spaces, held since Baguio was named a UNESCO Creative City for Crafts and Folk Art in 2017."
+        "desc": "A month of exhibits, artisan markets, craft competitions and weekend crawls to museums and art spaces, built around Baguio's 2017 listing as a UNESCO Creative City for Crafts and Folk Art."
       },
       {
         "name": "Baguio Charter Day",
@@ -330,8 +330,8 @@
     "summary": [
       "A town of 7 barangays, about 89 km from Baguio through La Trinidad, Kapangan and Kibungan.",
       "Bakun calls itself the home of the god Kabunian, and Mount Kabunian is sacred to the Kankanaey.",
-      "Hikers register at the tourism office in Poblacion, book a few days ahead (walk-ins have been turned away) and climb with a local guide.",
-      "Public transport is limited to a few buses and jeeps a day from La Trinidad, so many groups charter a van.",
+      "Hikers register at the tourism office in Poblacion, book a few days ahead (walk-ins are not accepted) and climb with a local guide.",
+      "Public transport is limited to one or two trips a day from La Trinidad, so many groups charter a van.",
       "The heaviest rain falls from May to October, when trails get slippery and leeches come out."
     ],
     "why": "The climbs here carry as much culture as scenery: the trail up Mount Kabunian follows a stairway cut into the cliff that is said to be an old trading route. The town itself, a plateau of rice terraces and pines above the waterfalls, is quiet and sees few visitors.",
@@ -399,7 +399,7 @@
       ],
       "footer": "The trails for Kabunian and the falls start near Poblacion; Tenglawan starts from Sinacbat, which needs a ride."
     },
-    "local_tip": "Contact the Bakun tourism office several days before you travel. Guides are assigned in small groups and walk-ins have been turned away, so a booking saves you a wasted trip.",
+    "local_tip": "Contact the Bakun tourism office several days before you travel. Guides are assigned in small groups and walk-ins are not accepted, so a booking saves you a wasted trip.",
     "faq": [
       {
         "question": "What is the Bakun Trio?",
@@ -468,7 +468,7 @@
     "foods": [
       {
         "name": "Kinuday",
-        "desc": "Ibaloi pork cured with rock salt and smoked above the kitchen hearth for a day to several weeks, often over guava wood, then used to flavor vegetable and rice dishes. Researchers documented how it is made in Bokod and Kabayan.",
+        "desc": "Ibaloi pork cured with rock salt and smoked above the kitchen hearth for anywhere from a day to a month, often over guava wood, then used to flavor vegetable and rice dishes. Researchers documented how it is made in Bokod and Kabayan.",
         "where": "Mostly made at home; ask your homestay host"
       },
       {
@@ -573,7 +573,7 @@
       {
         "name": "World War II 66th Infantry Shrine",
         "type": "landmark",
-        "desc": "A memorial at Lengaoan along the Halsema Highway honoring the Filipino and American soldiers who fought Japanese forces in the area. Abatan and Buguias were liberated on July 27, 1945, and a marker for the liberation stands in town as well.",
+        "desc": "A memorial at Lengaoan along the Halsema Highway honoring the Filipino and American soldiers who fought Japanese forces in the area. Abatan and Buguias were liberated on July 27, 1945, and a separate veterans' marker commemorates that date.",
         "tip": "It is right on the highway, so ask the bus conductor to drop you at Lengaoan or stop on a drive to Sagada.",
         "photo_query": "66th Infantry shrine Lengaoan Buguias"
       }
@@ -724,7 +724,7 @@
       {
         "name": "Paedeng Festival",
         "when": "First Saturday of May in recent years",
-        "desc": "Started in Barangay Dalupirip in 2012 to raise awareness of mining waste and illegal fishing, with fishing and paedeng cooking contests. It moved to Sitio Lawigan after a 2019 tailings spill fouled the Agno River."
+        "desc": "Started in Barangay Dalupirip in 2012 to raise awareness of mining waste and illegal fishing, with fishing and paedeng cooking contests. It moved to Sitio Lawigen after a 2019 tailings dam break contaminated the Agno River."
       },
       {
         "name": "Itogon Foundation Day",
@@ -827,7 +827,7 @@
         "name": "Mount Pulag via the Akiki Trail",
         "type": "mountain",
         "desc": "The steep route up Luzon's highest mountain from the Kabayan side, about 8 km with roughly 1,700 meters of climbing through pine forest, mossy forest and the grassland below the summit. Most hikers need 10 to 11 hours to reach the top and split it over two days; the leech-prone Tawangan trail also starts in Kabayan.",
-        "tip": "Register at the DENR visitor center in Bokod first, and confirm the trail is open, since Akiki has been closed after grass fires, most recently in 2024.",
+        "tip": "Register at the DENR visitor center in Bokod first, and confirm the trail is open, since Akiki has been closed after grass fires before, including in early 2024.",
         "photo_query": "Mount Pulag Akiki trail Kabayan"
       },
       {
