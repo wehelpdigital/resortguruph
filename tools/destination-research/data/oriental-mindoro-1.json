@@ -1,0 +1,1157 @@
+[
+  {
+    "psgc": "175201000",
+    "town": "Baco",
+    "province": "Oriental Mindoro",
+    "thin": false,
+    "lede": "Baco is a farming town just west of Calapan, spread over river plains at the foot of Mount Halcon, the highest peak in Oriental Mindoro. Most travelers come for the mountain, or for a riverside day out on the road between Calapan and Puerto Galera.",
+    "summary": [
+      "Mount Halcon, about 2,586 meters high, rises in Baco, and climbers start from the barangays of Lantuyan and Bayanan.",
+      "Halcon climbs go through the Baco Municipal Tourism Office with a licensed guide, only in an official season that has usually run from February to May, and the mountain has been closed in some years, so confirm before planning.",
+      "Infinity Farm, a riverside picnic area with cottages by clear, cold water, is the easiest nature stop for day-trippers.",
+      "Baco is about 16 km from Calapan, so most visitors sleep in the city and come out by jeepney or van.",
+      "The Banana Festival in mid-March and the March 19 fiesta of Saint Joseph are the town's big days."
+    ],
+    "why": "Baco is the gateway to Mount Halcon, one of the hardest climbs in the country, with rainforest, river crossings and a summit that often sits above the clouds. For non-climbers, the cold rivers at the foot of the range make an easy half day away from Calapan.",
+    "when": "February to May is the dry stretch and the only window when Halcon climbs have been allowed. Skip June to September, when rain swells the rivers and the Dulangan crossing on the Halcon trail can become impassable.",
+    "where_to_base": "Calapan City, 16 km east, has the most hotels and is the practical base. Halcon climbers register at the Baco municipal hall the day before and usually spend the night in the jump-off barangays, where lodging is basic.",
+    "who": "Experienced mountaineers, and families or barkadas from Calapan looking for a river picnic.",
+    "spots": [
+      {
+        "name": "Mount Halcon",
+        "type": "mountain",
+        "desc": "At about 2,586 meters, Mount Halcon is the highest peak in Oriental Mindoro and the natural barrier between the two Mindoro provinces. The trail climbs through dense jungle, across rivers such as the Dulangan and up a narrow knife-edge ridge, and the summit often looks over a sea of clouds. A full climb takes about three to four days and is rated among the hardest in the Philippines.",
+        "tip": "Get your permit from the Baco Municipal Tourism Office weeks ahead with a medical certificate and proof of mountaineering experience, expect a licensed guide to be required, and check first that the season is open.",
+        "photo_query": "Mount Halcon Baco Oriental Mindoro"
+      },
+      {
+        "name": "Infinity Farm",
+        "type": "river",
+        "desc": "Infinity Farm is a riverside picnic area in Baco with boardwalks and cottages along clear, cold water that visitors swim in. The Department of Tourism has promoted it as a nature stop about an hour's drive from Puerto Galera.",
+        "tip": "Ask about cottage availability before a weekend or holiday visit, and take a tricycle from the Baco poblacion if you do not have a car.",
+        "photo_query": "Infinity Farm Baco Oriental Mindoro"
+      },
+      {
+        "name": "Lantuyang River at Tagbungan",
+        "type": "river",
+        "desc": "At the foot of Mount Halcon in Dulangan III, Tagbungan Mountain Resort channels water from the Lantuyang River into forest swimming areas and a man-made falls. The resort also has rooms for an overnight stay.",
+        "tip": "Message the resort before going to check that it is open, and avoid the day after heavy rain, when the river runs high.",
+        "photo_query": "Lantuyang River Baco Oriental Mindoro"
+      },
+      {
+        "name": "Mangyan CuBooL (Cultural Booth of Love)",
+        "type": "heritage",
+        "desc": "On the grounds of the Graciano dela Chica Mangyan High School in San Ignacio, this small cultural corner uses signboards and photo spots to explain Mangyan culture to visitors. It is a short, free stop that gives some context to the upland communities around Halcon.",
+        "tip": "It is on school grounds, so call ahead and come outside class hours or with permission.",
+        "photo_query": "Mangyan Cubool Baco Oriental Mindoro"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Nilupak and banana products",
+        "desc": "Baco is banana country, and its Banana Festival program includes a lupakan, the pounding of bananas into nilupak, a sweet mash, along with a showcase of banana products from local farms.",
+        "where": "Baco municipal grounds during the Banana Festival"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Banana Festival",
+        "when": "Around March 15",
+        "desc": "A thanksgiving for the banana harvest held at the municipal grounds, with a lupakan, harana, a pandangguhan dance contest and an agricultural fair of banana products."
+      },
+      {
+        "name": "Feast of Saint Joseph",
+        "when": "March 19",
+        "desc": "The town fiesta honors Saint Joseph, the patron of Baco, with Masses and a procession."
+      },
+      {
+        "name": "Baco Foundation Day",
+        "when": "January 25",
+        "desc": "Marks the 1921 executive order that recognized Baco as a municipality separate from Calapan."
+      }
+    ],
+    "history": {
+      "heading": "Ferns, floods and a mountain gateway",
+      "body": "Baco's name is usually traced to paco, an edible fern once common here, or to baku-bako, rough road, after the potholes left by frequent floods. Folk stories even explain the floods with a legend of an old man who was refused a drink and cursed the town with too much water. During the 1898 uprising, local leaders joined the revolution under Captain Cervulo Leuterio.\n\nBaco was long administered with Calapan until an executive order signed on January 25, 1921 recognized it as its own municipality, the date it still marks as Foundation Day. Its upland barangays, among them Bayanan, Lantuyan and San Ignacio, run up into the forests of Mount Halcon, and some are home to Mangyan families.",
+      "source": "https://en.wikipedia.org/wiki/Baco,_Oriental_Mindoro"
+    },
+    "getting_there": {
+      "intro": "Take a bus from Manila to Batangas Port, cross to Calapan by ferry, then ride about 16 km west to Baco.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By ferry from Batangas to Calapan",
+          "subtitle": "about 1 to 3 hours",
+          "detail": "Fast passenger boats and slower RoRo ferries run from Batangas Port through the day; the RoRo also carries vehicles."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney or van from Calapan",
+          "subtitle": "about 30 to 45 minutes",
+          "detail": "Jeepneys, e-jeeps and vans link Calapan with Baco; switch to a tricycle in the poblacion for resorts or the Halcon jump-offs."
+        },
+        {
+          "icon": "car",
+          "title": "By road from Puerto Galera",
+          "subtitle": "about 1 hour",
+          "detail": "Baco lies on the highway between Puerto Galera and Calapan, so Infinity Farm or the rivers make an easy stop on the way."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion and nearby barangays; arrange transport in advance for the upland jump-off barangays."
+    },
+    "local_tip": "Halcon permits are not sold at the trailhead and the town caps the number of climbers per day, so sort yours out by email or through the Baco tourism office's Facebook page well before your trip.",
+    "faq": [
+      {
+        "question": "Is Tamaraw Falls in Baco?",
+        "answer": "No. Tamaraw Falls is in Barangay Villaflor, Puerto Galera, beside the highway to Calapan. Baco's own nature stops are its rivers and the foothills of Mount Halcon."
+      },
+      {
+        "question": "Is Mount Halcon open to climbers?",
+        "answer": "Climbs are allowed only during an official season, usually February to May, and the mountain has been closed in some years. Check with the Baco Municipal Tourism Office before booking anything."
+      },
+      {
+        "question": "Can beginners climb Mount Halcon?",
+        "answer": "It is not a beginner climb. The trip takes three to four days over steep, muddy trail and river crossings, and the tourism office asks for proof of mountaineering experience or a basic mountaineering course."
+      },
+      {
+        "question": "How far is Baco from Calapan?",
+        "answer": "About 16 km, or 30 to 45 minutes by jeepney or van."
+      }
+    ],
+    "tags": ["Mount Halcon", "Mountaineering", "Rivers", "Mangyan culture", "Day trip from Calapan"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baco,_Oriental_Mindoro",
+      "https://travelorientalmindoro.ph/place/mt-halcon",
+      "https://travelorientalmindoro.ph/place/mangyan-cubool-cultural-booth-of-love",
+      "https://travelorientalmindoro.ph/place/tagbungan-mountain-resort-lantuyang-river",
+      "https://travelorientalmindoro.ph/festival/banana-festival",
+      "https://lakbaypinas.com/?p=380",
+      "https://journalnews.com.ph/frasco-explore-or-mindoros-other-sites/"
+    ]
+  },
+  {
+    "psgc": "175202000",
+    "town": "Bansud",
+    "province": "Oriental Mindoro",
+    "thin": true,
+    "lede": "Bansud is a quiet farming town on the east coast highway between Gloria and Bongabong, with small waterfalls and rivers in its western uplands. It works best as a half-day detour for travelers already driving the coast.",
+    "summary": [
+      "Most sights are upland: Manihala and Paypay Ama waterfalls, the Batong Buwaya River and the Rosacara hills.",
+      "Manihala Waterfalls is only about a 10-minute walk from the road; Paypay Ama sits at the end of a longer upland trail.",
+      "The Sunken Cemetery on the shore shows old gravestones at low tide.",
+      "The Bansud Museum, inside the municipal hall compound, keeps local artifacts and relics.",
+      "Tourist lodging is scarce, so many visitors base themselves in Pinamalayan, about 20 km north."
+    ],
+    "why": "Bansud has a handful of cool, low-key river and waterfall spots that see few outsiders. It suits a slow road trip down the east coast more than a stay of its own.",
+    "when": "February to April is the driest stretch and the best time for the falls and hill trails. July is the wettest month, when rivers rise and upland roads turn muddy.",
+    "where_to_base": "Pinamalayan to the north and Bongabong to the south have more places to stay and eat. Calapan is about 90 km away, too far for an easy day trip but fine as a stop on a road trip.",
+    "who": "Road-trippers, waterfall hunters and travelers who like places that are not promoted much.",
+    "spots": [
+      {
+        "name": "Manihala Waterfalls",
+        "type": "waterfall",
+        "desc": "A spring-fed cascade in Barangay Manihala that pours over layered sedimentary rock into a pool deep enough for a swim. Locals also come to fish and picnic beside it.",
+        "tip": "The falls are about a 10-minute walk from the drop-off point; hire a tricycle from the poblacion and agree on waiting time.",
+        "photo_query": "Manihala Falls Bansud Oriental Mindoro"
+      },
+      {
+        "name": "Paypay Ama Waterfalls",
+        "type": "waterfall",
+        "desc": "Paypay Ama lies at the end of an upland nature trail in the Bato area, well west of the highway. The reward is a swimming spot under the falls, far from traffic noise.",
+        "tip": "Allow time for the trail, wear shoes that can get wet, and ask the municipal tourism office about trail conditions before going.",
+        "photo_query": "Paypay Ama Falls Bansud Oriental Mindoro"
+      },
+      {
+        "name": "Batong Buwaya River",
+        "type": "river",
+        "desc": "This river in Rosacara is named for a rock formation shaped like a crocodile's head with its mouth open. Cool water runs over stones between green banks, and the rocks around it are left in their natural state.",
+        "tip": "Go in the dry months when the water is clearest, and bring a local who knows the way.",
+        "photo_query": "Batong Buwaya River Bansud"
+      },
+      {
+        "name": "Rosacara Rolling Hills",
+        "type": "viewpoint",
+        "desc": "Green, grassy hills in Rosacara with trails that lead to the tops, where a cool mountain breeze rewards the climb. The provincial tourism office pitches it for quiet nature walks as much as for harder hikes.",
+        "tip": "Climb in the early morning or late afternoon, since the open slopes have little shade.",
+        "photo_query": "Rosacara Rolling Hills Bansud"
+      },
+      {
+        "name": "Sunken Cemetery",
+        "type": "heritage",
+        "desc": "Along the shore of Proper Bansud, old gravestones show above the water and sand when the tide goes out. The provincial tourism office lists it among the town's historical sites.",
+        "tip": "Check a tide table and come at low tide; at high water there is little to see.",
+        "photo_query": "Sunken Cemetery Bansud Oriental Mindoro"
+      },
+      {
+        "name": "Bansud Museum",
+        "type": "museum",
+        "desc": "A small museum in the municipal hall and plaza compound in the poblacion that keeps artifacts and historical relics of the town. It pairs with a stroll around the Bansud Municipal Park and Plaza.",
+        "tip": "Visit on a weekday during office hours, since it is part of the municipal compound.",
+        "photo_query": "Bansud Museum Oriental Mindoro"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Calamansi",
+        "desc": "Bansud's farms grow citrus, calamansi among it, alongside rice, bananas and coconuts. Fresh calamansi juice is the easy local refreshment after a hot walk to the falls.",
+        "where": "Bansud public market"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Basudani Festival",
+        "when": "January 19",
+        "desc": "Held on the town fiesta in honor of the Santo Niño, this harvest thanksgiving is a street dance in which groups from schoolchildren to senior citizens perform at the municipal plaza."
+      }
+    ],
+    "history": {
+      "heading": "A delta named by the Mangyan",
+      "body": "According to local tradition, Mangyans settled near the mouth of the Bansud River, which they called basud, meaning delta. Settlers from Marinduque and the Visayas arrived later, and over the years Basud became Bansud.\n\nThe area was long a barrio of Bongabong. It became a separate municipality on July 4, 1959 under Republic Act No. 2514, and today its 13 barangays live mainly on rice, bananas, coconuts and citrus.",
+      "source": "https://en.wikipedia.org/wiki/Bansud"
+    },
+    "getting_there": {
+      "intro": "Bansud is on the eastern national highway, about 90 km south of Calapan and 20 km past Pinamalayan.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By ferry from Batangas to Calapan",
+          "subtitle": "about 1 to 3 hours",
+          "detail": "Fast passenger boats and RoRo ferries cross from Batangas Port to Calapan throughout the day."
+        },
+        {
+          "icon": "bus",
+          "title": "By van or bus from Calapan",
+          "subtitle": "about 2 to 2.5 hours",
+          "detail": "Vans and buses bound for Bongabong, Roxas and the southern towns pass through Bansud; ask to be dropped at the poblacion."
+        }
+      ],
+      "footer": "Tricycles serve the poblacion; for the upland falls and hills, hire one for the round trip."
+    },
+    "local_tip": "Bansud's sights each take an hour or two, so fold them into a day with Gloria's Agsalin sanctuary to the north or Bongabong's Kuta ruins to the south.",
+    "faq": [
+      {
+        "question": "What is there to see in Bansud?",
+        "answer": "Small waterfalls such as Manihala and Paypay Ama, the Batong Buwaya River, the Rosacara hills, a seaside sunken cemetery visible at low tide and a small municipal museum."
+      },
+      {
+        "question": "When is the Basudani Festival?",
+        "answer": "January 19, the town fiesta in honor of the Santo Niño, with a street dance that gives thanks for the harvest."
+      },
+      {
+        "question": "Where should I stay when visiting Bansud?",
+        "answer": "Pinamalayan, about 20 km north, and Bongabong to the south have more lodging. Bansud has few places set up for tourists."
+      },
+      {
+        "question": "How do I get to Bansud from Calapan?",
+        "answer": "Take a van or bus heading south on the national highway. The trip is about 90 km, roughly 2 to 2.5 hours."
+      }
+    ],
+    "tags": ["Waterfalls", "Rivers", "Road trip", "Basudani Festival"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bansud",
+      "https://www.philatlas.com/luzon/mimaropa/oriental-mindoro/bansud.html",
+      "https://travelorientalmindoro.ph/attractions/in/bansud",
+      "https://travelorientalmindoro.ph/place/manihala-waterfalls",
+      "https://travelorientalmindoro.ph/place/sunken-cemetery",
+      "https://travelorientalmindoro.ph/festival/basudani-festival",
+      "https://rgv-group.com/town-of-mindoro/2018/3/14/the-municipality-of-bansud"
+    ]
+  },
+  {
+    "psgc": "175203000",
+    "town": "Bongabong",
+    "province": "Oriental Mindoro",
+    "thin": false,
+    "lede": "Bongabong is a large farming town on the southeast coast of Oriental Mindoro, known for the coral-stone ruins of an 18th-century fortress church and for the rivers that run down from its uplands. It is a calm stop on the long drive between Calapan and the southern beaches.",
+    "summary": [
+      "The Kuta Church Ruins in Barangay Anilao were declared a National Historical Landmark in 2012, the first in Oriental Mindoro.",
+      "The Bongabong River is the place for tubing and kayaking at Tawiran sa Mapang.",
+      "Sukol River, one of the town's four largest, is lined with mangroves and birdlife.",
+      "The town is about 104 km from Calapan, so plan on 2.5 to 3 hours by road.",
+      "Mangyan communities live in the uplands, and the Sulyog Festival's name joins a Mangyan word for banana with the Tagalog word for coconut."
+    ],
+    "why": "The Kuta ruins, a church that doubled as a fort against Moro raiders, are the province's first national historical landmark. Add a lazy afternoon on the Bongabong River and the town fills a day on a southbound road trip.",
+    "when": "February and March are the driest months and the best time for river trips. July brings the heaviest rain, and the rivers here rise quickly after storms.",
+    "where_to_base": "Bongabong has a few inns and resorts. Travelers heading south often push on to Roxas or to the beaches of Mansalay and Bulalacao.",
+    "who": "History buffs, road-trippers and families looking for a river day.",
+    "spots": [
+      {
+        "name": "Kuta Church Ruins",
+        "type": "church",
+        "desc": "In Sitio Cuta, Barangay Anilao, stand the remains of an 18th-century Recollect church that also served as a walled garrison where townsfolk sheltered from Moro raiders. Raids in 1753 and 1754 burned it, and it was abandoned. The National Historical Commission declared it a National Historical Landmark on June 25, 2012, and a scale model of the church is kept at the municipal hall.",
+        "tip": "Take a tricycle from the poblacion to Anilao, go in the cooler morning, and do not climb on the walls, since the site is protected.",
+        "photo_query": "Kuta Church Ruins Bongabong"
+      },
+      {
+        "name": "Tawiran sa Mapang",
+        "type": "river",
+        "desc": "A riverside spot in Mapang on the Bongabong River where tubing and kayaking are the main things to do. Cottages line the bank, and people spend the day floating in the cool current.",
+        "tip": "Go in the dry season and stay away after heavy rain, when the current turns strong.",
+        "photo_query": "Tawiran sa Mapang Bongabong"
+      },
+      {
+        "name": "Sukol River",
+        "type": "river",
+        "desc": "One of the four largest rivers in Bongabong, the Sukol flows past Ipil between mangrove forests of several species. Its banks are full of birds and other wildlife.",
+        "tip": "Bring binoculars and go early in the morning, when the birds are most active.",
+        "photo_query": "Sukol River Bongabong Oriental Mindoro"
+      },
+      {
+        "name": "Bongabong River at Lisap (Malaking Bato)",
+        "type": "river",
+        "desc": "Where the Bongabong River passes Lisap and Barangay Hagan, a stretch known locally as Malaking Bato, big rock, is listed by the provincial tourism office among the town's river spots, and the Lisap River area is counted among Bongabong's attractions. The 365-meter Lisap Bridge, opened in 2018 and one of the longest in the province, also stands in Hagan.",
+        "tip": "Ask in the poblacion for directions to Malaking Bato in Sitio Balahid, and check river levels first, since the water rises fast after rain.",
+        "photo_query": "Lisap River Bongabong"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Banana and coconut products",
+        "desc": "Bananas and coconuts are Bongabong's main crops, the source of the Sulyog Festival's name, and the festival's agricultural fair sells products made from both. The town also grows plenty of calamansi.",
+        "where": "Bongabong public market and the Sulyog trade fair"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Sulyog Festival",
+        "when": "Mid-March, around the March 19 town fiesta",
+        "desc": "A street dance competition celebrating the banana and coconut harvest; the name joins suli, a Mangyan word for banana, and niyog, Tagalog for coconut. It comes with an agricultural fair, cultural shows and trade exhibits."
+      },
+      {
+        "name": "Feast of Saint Joseph",
+        "when": "March 19",
+        "desc": "The town fiesta honors Saint Joseph with Masses and a procession."
+      }
+    ],
+    "history": {
+      "heading": "Binagao and the fortress church",
+      "body": "Bongabong began as Binagao, a Mangyan word for a big and dangerous river. The Recollect mission here was recorded as early as 1737, and its stone church doubled as a garrison when Moro raiders struck the coast. Raids in 1753 and 1754 destroyed it, and the ruins in Anilao are what remains.\n\nThe present name dates from the American period. After civil government was organized in the early 1900s the town was reduced to a barrio of Pinamalayan, and it regained its status as a municipality in 1927. Its upland barangays are home to Mangyan communities, while the lowlands grow rice, bananas, coconuts and calamansi.",
+      "source": "https://en.wikipedia.org/wiki/Kuta_Church_Ruins"
+    },
+    "getting_there": {
+      "intro": "Bongabong is about 104 km south of Calapan on the eastern national highway.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By ferry from Batangas to Calapan",
+          "subtitle": "about 1 to 3 hours",
+          "detail": "Fast passenger boats and RoRo ferries cross from Batangas Port to Calapan throughout the day."
+        },
+        {
+          "icon": "bus",
+          "title": "By van or bus from Calapan",
+          "subtitle": "about 2.5 to 3 hours",
+          "detail": "Vans and buses heading to Roxas, Mansalay and Bulalacao pass through Bongabong on the coastal highway."
+        }
+      ],
+      "footer": "Tricycles serve the poblacion and nearby barangays such as Anilao; hire one for the round trip to the river spots."
+    },
+    "local_tip": "See the Kuta ruins in the cool of the morning and save the river for the afternoon heat, when a slow float at Tawiran sa Mapang feels best.",
+    "faq": [
+      {
+        "question": "What is Bongabong known for?",
+        "answer": "The Kuta Church Ruins, the first National Historical Landmark in Oriental Mindoro, its rivers, and the Sulyog Festival of bananas and coconuts."
+      },
+      {
+        "question": "Can you swim in the Bongabong River?",
+        "answer": "Yes, at riverside spots such as Tawiran sa Mapang, where people go tubing and kayaking. Stay out after heavy rain, when the river rises fast."
+      },
+      {
+        "question": "When is the Sulyog Festival?",
+        "answer": "In mid-March, around the town fiesta of Saint Joseph on March 19."
+      },
+      {
+        "question": "How far is Bongabong from Calapan?",
+        "answer": "About 104 km, or roughly 2.5 to 3 hours by van or bus."
+      }
+    ],
+    "tags": ["Heritage", "Church ruins", "Rivers", "Sulyog Festival", "Road trip"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bongabong",
+      "https://en.wikipedia.org/wiki/Kuta_Church_Ruins",
+      "https://travelorientalmindoro.ph/place/kuta-shrine",
+      "https://travelorientalmindoro.ph/place/tawiran-sa-mapang",
+      "https://travelorientalmindoro.ph/place/sukol-river",
+      "https://travelorientalmindoro.ph/place/bhsatda-bongabong-river-lisap",
+      "https://travelorientalmindoro.ph/festival/sulyog-festival",
+      "https://rgv-group.com/town-of-mindoro/2018/3/14/the-municipality-of-bongabong",
+      "https://dpwh.gov.ph/dpwh/news/14120"
+    ]
+  },
+  {
+    "psgc": "175204000",
+    "town": "Bulalacao",
+    "province": "Oriental Mindoro",
+    "thin": false,
+    "lede": "Bulalacao sits at the southern tip of Oriental Mindoro, facing a bay scattered with small islands, white sandbars and coral. It is the province's island-hopping town, and its port links Mindoro with Caticlan and Boracay.",
+    "summary": [
+      "Island hopping covers Target (Alibatan) Island, the long sandbar of Aslom, Tambaron, Suguicay and the forested Buyayao Island.",
+      "Tambaron is the most developed island, with cabanas and fan rooms for an overnight stay.",
+      "Some islands are private, so arrange trips through the municipal tourism office or the accredited Bulalacao Tours Association.",
+      "Bring your own snorkel gear, food and water; facilities on the islands are few.",
+      "FastCat sails between Bulalacao and Caticlan in about three and a half hours, a back door to Boracay."
+    ],
+    "why": "The bay has clear water, white sandbars and quiet islands without the crowds of Puerto Galera. Island hopping, snorkeling, sandbar walks and seafood cooked in coconut milk fill two or three easy days.",
+    "when": "January to May is the driest and calmest time for boat trips, with February the driest month. July and October are the wettest, and rough seas during typhoons can cancel island hopping.",
+    "where_to_base": "Stay in the poblacion near the port for easy boat departures, or overnight on Tambaron Island for a quiet night by the beach. Balatasan's long beach also has huts and is the jump-off for Tambaron and Maasin.",
+    "who": "Beach lovers, snorkelers and travelers pairing Mindoro with Boracay.",
+    "spots": [
+      {
+        "name": "Target Island (Alibatan Island)",
+        "type": "island",
+        "desc": "A five-hectare island off Barangay Milagrosa ringed by white sand, with a lagoon in its middle. It was used for bombing practice during the Second World War, and locals believe the lagoon was formed by the bombs. Rock formations line its rougher side, with clear water and coral offshore.",
+        "tip": "Include it in a half-day or full-day island-hopping trip arranged through the municipal tourism office.",
+        "photo_query": "Target Island Alibatan Bulalacao"
+      },
+      {
+        "name": "Aslom Island",
+        "type": "island",
+        "desc": "A small islet off Milagrosa known for a crescent-shaped white sandbar of about 500 meters. Its name is the Cebuano word for sour, after the many sampalok (tamarind) trees growing there. The wooded main part of the island is privately owned.",
+        "tip": "Come at low to mid tide, when more of the sandbar is exposed, and keep to the beach since the inland part is private.",
+        "photo_query": "Aslom Island Bulalacao"
+      },
+      {
+        "name": "Tambaron Island",
+        "type": "island",
+        "desc": "Hilly Tambaron is the most developed of the Bulalacao islands, with beach cottages, hammocks and good snorkeling off its shore. Cabanas and fan rooms are available for overnight stays.",
+        "tip": "Boats leave from Balatasan Long Beach; book a room ahead if you want to stay the night.",
+        "photo_query": "Tambaron Island Bulalacao"
+      },
+      {
+        "name": "Buyayao Island",
+        "type": "island",
+        "desc": "A 206-hectare forest reserve in Barangay San Roque with more than 500 forest species under thick vegetation. The reefs around it are rich in marine life and good for snorkeling and diving.",
+        "tip": "Boats can leave from the Pocanil area in San Roque; bring water and reef-safe sunscreen.",
+        "photo_query": "Buyayao Island Bulalacao"
+      },
+      {
+        "name": "Suguicay Island",
+        "type": "island",
+        "desc": "Suguicay, in Barangay San Juan, has fine white sand, turquoise water, coconut trees on one side and mangroves on the other. Boats leave from the Bangkal staging port, where a 300-meter bamboo boardwalk runs through the mangroves.",
+        "tip": "The boat ride from Bangkal takes 15 to 20 minutes; leave early to have the beach mostly to yourself.",
+        "photo_query": "Suguicay Island Bulalacao"
+      },
+      {
+        "name": "Pocanil Rock Formation",
+        "type": "landmark",
+        "desc": "Tall limestone rocks beside Pocanil Beach Resort in San Roque, developed for rappelling, rock climbing and spelunking. The spot is also a departure point for boats to Buyayao Island.",
+        "tip": "Climbing and rappelling need an operator with gear and a guide, so arrange it before you arrive.",
+        "photo_query": "Pocanil Rock Formation Bulalacao"
+      },
+      {
+        "name": "Balatasan Long Beach",
+        "type": "beach",
+        "desc": "A long stretch of white sand in Barangay Balatasan with clear water for swimming, huts for rent and floating cottages. Boats to Tambaron and Maasin islands leave from here.",
+        "tip": "Come for a late-afternoon swim, or early in the morning if you are catching a boat to Tambaron.",
+        "photo_query": "Balatasan Beach Bulalacao"
+      },
+      {
+        "name": "Abintang View Deck",
+        "type": "viewpoint",
+        "desc": "An uphill view deck in Abintang, Barangay Nasukob, that looks over Buyayao and Suguicay islands and, on clear days, Semirara Island in Antique. The hike up is short but steep enough to challenge beginners.",
+        "tip": "Go early before the heat and haze build, and carry water for the climb.",
+        "photo_query": "Abintang view deck Bulalacao"
+      },
+      {
+        "name": "Bagong Sikat Falls",
+        "type": "waterfall",
+        "desc": "A one-storey waterfall with a deep, wide catch basin in Barangay Bagong Sikat. The 45-minute to one-hour trek passes rice fields, forest and a few streams.",
+        "tip": "Wear sandals with good grip for the stream crossings and ask in the barangay for a local guide.",
+        "photo_query": "Bagong Sikat Falls Bulalacao"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Lamayo",
+        "desc": "Half-dried fish, a Bulalacao specialty. By The Sea Hotel near the RoRo port even uses it as a pizza topping.",
+        "where": "Public market; By The Sea Hotel near the port"
+      },
+      {
+        "name": "Pasyak",
+        "desc": "A spiral shellfish stewed in coconut milk and eaten with rice, often at island-hopping lunches. You pry the meat out with a skewer or sip it straight from the shell.",
+        "where": "Island-hopping lunches"
+      },
+      {
+        "name": "Seaweed snacks",
+        "desc": "Seaweed farming is Bulalacao's main livelihood, and the SamasaBalatasan group turns the harvest into seaweed canton, polvoron, yema and shingaling.",
+        "where": "Barangay Balatasan"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Biniray Festival",
+        "when": "June 29",
+        "desc": "Brought by early settlers from Panay, the Biniray honors the patrons Saints Peter and Paul and gives thanks for the sea, with a fluvial parade, a procession and street dancing."
+      }
+    ],
+    "history": {
+      "heading": "Shooting stars and the trading state of Ma-i",
+      "body": "Bulalacao takes its name from the Tagalog word for a meteor or shooting star, and the town was once called San Pedro. Many historians, following William Henry Scott, place Ma-i, a trading polity known from old Chinese records, in Mindoro, and some put it at the Mauhaw River near Bulalacao. The Contreras family has held the traditional title of Panginoon Basal here since at least the 1700s.\n\nIn 1906 Bulalacao became a township that also covered Mansalay and the islands of Caluya, Sibay and Semirara, now part of Antique. Settlers from Panay brought the Biniray sea festival, and today the town lives on fishing, farming and seaweed.",
+      "source": "https://en.wikipedia.org/wiki/Bulalacao"
+    },
+    "getting_there": {
+      "intro": "Bulalacao is about 176 km south of Calapan, and closer to San Jose airport in Occidental Mindoro and to Caticlan across the strait.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van or bus from Calapan",
+          "subtitle": "about 3 to 4 hours",
+          "detail": "Vans leave Calapan for the southern towns through the day, and some long-haul buses run from Manila via the Batangas RoRo."
+        },
+        {
+          "icon": "plane",
+          "title": "By air to San Jose, Occidental Mindoro",
+          "subtitle": "about 1.5 to 2 hours by road",
+          "detail": "Fly from Manila to San Jose, then take a van or bus bound for Roxas, which passes through Bulalacao."
+        },
+        {
+          "icon": "ferry",
+          "title": "By FastCat from Caticlan",
+          "subtitle": "about 3.5 hours",
+          "detail": "The RoRo sails between Caticlan and Bulalacao port, usually twice a day in each direction; check the current schedule."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion; for the islands, hire a boat through the municipal tourism office or the Bulalacao Tours Association."
+    },
+    "local_tip": "Many boats for hire are fishing boats, so agree on the route and the time you are due back before you leave, and pack lunch, water and snorkel gear since island stores are few.",
+    "faq": [
+      {
+        "question": "How many days do I need in Bulalacao?",
+        "answer": "Two to three days covers a full island-hopping trip, an afternoon at Balatasan and a trek to Bagong Sikat Falls or the Abintang view deck."
+      },
+      {
+        "question": "How do I arrange island hopping in Bulalacao?",
+        "answer": "Contact the municipal tourism office or the accredited Bulalacao Tours Association. Some islands are private, so going with them avoids being turned away."
+      },
+      {
+        "question": "Can I go to Boracay from Bulalacao?",
+        "answer": "Yes. FastCat runs a RoRo between Bulalacao and Caticlan in about three and a half hours, and Caticlan is the jump-off for Boracay."
+      },
+      {
+        "question": "Is there accommodation on the islands?",
+        "answer": "Tambaron Island has cabanas and fan rooms for overnight stays. Most other islands are day stops."
+      },
+      {
+        "question": "Can I visit a Mangyan community from Bulalacao?",
+        "answer": "The Hanunuo Mangyan settlement of Panaytayan in neighboring Mansalay receives visitors, and the Bulalacao tourism office can help arrange a trip."
+      }
+    ],
+    "tags": ["Island hopping", "White beaches", "Snorkeling", "Sandbars", "Boracay route"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bulalacao",
+      "https://thesmartlocal.ph/things-to-do-bulalacao/",
+      "https://travelorientalmindoro.ph/place/target-island",
+      "https://travelorientalmindoro.ph/place/aslom-island",
+      "https://travelorientalmindoro.ph/place/tambaron-island",
+      "https://travelorientalmindoro.ph/place/buyayao-island",
+      "https://travelorientalmindoro.ph/place/suguicay-island",
+      "https://travelorientalmindoro.ph/place/balatasan-long-beach",
+      "https://travelorientalmindoro.ph/festival/biniray-festival",
+      "https://www.ironwulf.net/2019/02/oriental-mindoro-island-hopping-in.html",
+      "https://www.lakwatsero.com/?p=5613",
+      "https://www.ferryscanner.com/en/ferry-routes/ferry-bulalacao-port-mindoro-island-caticlan-panay-island"
+    ]
+  },
+  {
+    "psgc": "175205000",
+    "town": "Calapan City",
+    "province": "Oriental Mindoro",
+    "thin": false,
+    "lede": "Calapan City is the capital of Oriental Mindoro and its main port from Batangas, a compact city where most visitors land before heading to the rest of the province. Give it a day for its cathedral, a museum inside an old Spanish fort and a mangrove boardwalk on the bay.",
+    "summary": [
+      "Fast passenger boats and RoRo ferries from Batangas Port dock at Calapan's large passenger terminal, opened in 2023.",
+      "Santo Niño Cathedral, the Oriental Mindoro Heritage Museum and Plaza del Gobernador are all in or near the old center.",
+      "Silonay Mangrove Conservation and Ecopark has a 350-meter boardwalk and a lookout tower over 42 hectares of mangroves.",
+      "The Mangyan Heritage Center keeps a research library on Mangyan culture and sells crafts made by Mangyan communities.",
+      "The Kalap Festival on March 21 marks the city's founding anniversary with street dancing and a bangka race."
+    ],
+    "why": "Calapan pulls the province's story into one place: Mangyan script and crafts, Mansalay ammonites, a fortified church site and the tamaraw all appear in its museum. It is also the hub for vans and jeepneys to every town on the east coast.",
+    "when": "February to April is the driest period; rain peaks from June to September. Come on March 21 for the Kalap Festival or in mid-November for Fiesta Mahal Tana, when festival groups from every town in the province perform.",
+    "where_to_base": "Stay near the city center for walks to the cathedral and museum, or near the port if you have an early ferry. Calapan is the easiest base for day trips to Baco and Naujan Lake.",
+    "who": "First-time visitors to Mindoro, heritage and culture travelers, and anyone passing through the port.",
+    "spots": [
+      {
+        "name": "Santo Niño Cathedral",
+        "type": "church",
+        "desc": "The mother parish of the Apostolic Vicariate of Calapan, founded in 1679 by the Augustinian Recollects according to its 1952 historical marker. The old fortified church was replaced in the early 1960s by the present modernist concrete building, which keeps an ivory image of the Child Jesus and a pipe organ more than 50 years old. The convent beside it dates from the American period and has Art Deco details.",
+        "tip": "Visit on a weekday outside Mass times, then walk to the heritage museum on the old capitol grounds.",
+        "photo_query": "Santo Nino Cathedral Calapan"
+      },
+      {
+        "name": "Oriental Mindoro Heritage Museum",
+        "type": "museum",
+        "desc": "Opened in 2022 inside the surviving watchtower and wall of the Cal-Kuta, a Spanish-era fort of coral rubble on the old provincial capitol grounds facing Calapan Bay. Its exhibits cover Hanunuo Mangyan culture and Surat Mangyan script, the tamaraw, Naujan Lake and the ammonite fossils of Mansalay, and honor figures such as Ginaw Bilog and Antoon Postma.",
+        "tip": "Check opening days with the provincial tourism office before going, and give yourself at least an hour inside.",
+        "photo_query": "Oriental Mindoro Heritage Museum Calapan"
+      },
+      {
+        "name": "Silonay Mangrove Conservation and Ecopark",
+        "type": "park",
+        "desc": "A 42-hectare mangrove area in Barangay Silonay where a 350-meter boardwalk leads to a six-meter lookout tower over the Silonay River and the sea. A 2014 survey recorded 15 mangrove species and 29 bird species, seven of them found only in the Philippines. A seafood restaurant has opened at the park.",
+        "tip": "Come early in the morning for birds and cooler air, and watch your step on the older bamboo sections of the walkway.",
+        "photo_query": "Silonay Mangrove Ecopark Calapan"
+      },
+      {
+        "name": "Calapan Nature Park and Bulusan Eco-Trail",
+        "type": "park",
+        "desc": "On Bulusan Hill, the city's highest point at 187 meters, century-old trees shade picnic and camping grounds, a mini zoo and a climbing wall. A one-hour eco-trail runs from the park down to the shore at Barangay Parang.",
+        "tip": "Walk the trail downhill in the morning and arrange for a tricycle to meet you at Parang so you do not have to climb back.",
+        "photo_query": "Calapan Nature Park Bulusan"
+      },
+      {
+        "name": "Plaza del Gobernador",
+        "type": "park",
+        "desc": "A public plaza on Gov. Ignacio Street in Barangay Camilmil with an evening dancing fountain show, a playground and stalls selling local food products and souvenirs. It is where families gather after work, and it hosts events during the provincial festivals.",
+        "tip": "Come after dark for the fountain show and pick up pasalubong at the stalls.",
+        "photo_query": "Plaza del Gobernador Calapan"
+      },
+      {
+        "name": "Mangyan Heritage Center",
+        "type": "museum",
+        "desc": "A foundation on Santo Niño Street, beside Calapan Park, that works to preserve Mangyan culture. Its library holds research collections that include the materials of Antoon Postma, the scholar of the Mangyan scripts, and its shop sells baskets, woven shirts and bags, beadwork and other items made by Mangyan communities.",
+        "tip": "Email or call ahead to check hours, especially if you want to use the library.",
+        "photo_query": "Mangyan Heritage Center Calapan"
+      },
+      {
+        "name": "Calapan heritage houses",
+        "type": "heritage",
+        "desc": "A few American-era and 1950s houses survive in the old center. Valencia House near the cathedral has a pair of oriel windows on its facade, and Casa Estela on Gov. B. Marasigan Street, a 1950s house, now works as a hotel and cafe.",
+        "tip": "Walk the streets around the cathedral in the late afternoon and view the private houses from the street.",
+        "photo_query": "Casa Estela Calapan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Suman sa lihiya with coco jam",
+        "desc": "Glutinous rice cooked with lye, wrapped in banana leaves and sold with small packs of coco jam. Merl's, a Calapan business running since 2000, turned it into the city's best-known pasalubong.",
+        "where": "Merl's Native Delicacies and pasalubong shops in the city"
+      },
+      {
+        "name": "Miki guisado",
+        "desc": "Thick egg noodles stir-fried with meat and vegetables. Pancit Mabuhay, a family-run panciteria in the city, makes its miki fresh every morning and seasons it with its own soy sauce blend.",
+        "where": "Pancit Mabuhay (Mabuhay Panciteria)"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Kalap Festival",
+        "when": "March 21",
+        "desc": "Held on the anniversary of cityhood, with a civic parade, street dancing, cultural shows, a trade fair and the Bangkathon outrigger boat race. The name recalls kalap, the gathering of wood often linked to the city's name."
+      },
+      {
+        "name": "Fiesta Mahal Tana",
+        "when": "Around November 14 to 15",
+        "desc": "The founding anniversary of Oriental Mindoro, with a showcase of the official festivals of all the province's towns, a parade from Santo Niño Cathedral to the capitol and a Mazurka Mindoreña folk dance contest."
+      },
+      {
+        "name": "Salong Dagitab Festival",
+        "when": "Opens around November 15",
+        "desc": "The provincial Christmas festival of lights opens at the Provincial Capitol Complex at the close of Fiesta Mahal Tana."
+      }
+    ],
+    "history": {
+      "heading": "From fort town to regional center",
+      "body": "Calapan's name may come from kalap, to gather, often linked to gathering wood. Its parish dates to 1679, when Augustinian Recollects founded a fortified church with a stone kuta beside it to guard against Moro raids. The provincial capital moved here from Puerto Galera in 1837, and after shifting during the American period it settled in Calapan again in 1903. Revolutionaries took the town in 1898, the Japanese occupied it during World War II, and American forces liberated it on January 23, 1945.\n\nA magnitude 7.1 earthquake and tsunami struck on November 15, 1994, killing 17 people in Calapan. The town became a city on March 21, 1998, the date celebrated each year with the Kalap Festival, and in 2007 it was named the regional center of MIMAROPA.",
+      "source": "https://en.wikipedia.org/wiki/Calapan"
+    },
+    "getting_there": {
+      "intro": "Calapan is the main gateway to Oriental Mindoro, a ferry ride from Batangas Port, which is two to three hours by bus from Manila.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila to Batangas Port",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "JAM Liner, DLTB, Alps and Ceres run from Manila terminals to Batangas Port; travel time depends on traffic."
+        },
+        {
+          "icon": "ferry",
+          "title": "By fast boat from Batangas Port",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "SuperCat, OceanJet and FastCat run scheduled trips to the Calapan passenger terminal through the day."
+        },
+        {
+          "icon": "ferry",
+          "title": "By RoRo from Batangas Port",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Montenegro Lines and Starlite Ferries carry vehicles and foot passengers with frequent departures."
+        }
+      ],
+      "footer": "Tricycles and pedicabs cover the center; jeepneys, e-jeeps and vans run to Baco, Naujan, Puerto Galera and the southern towns."
+    },
+    "local_tip": "Do the city in one loop: the cathedral and heritage museum in the morning, Silonay in the late afternoon light, and Plaza del Gobernador after dark for the fountain show.",
+    "faq": [
+      {
+        "question": "How do I get from Batangas to Calapan?",
+        "answer": "Take a fast boat (about 1 to 1.5 hours) or a RoRo (about 2 to 3 hours) from Batangas Port. Boats run frequently from early morning."
+      },
+      {
+        "question": "What are the tourist spots in Calapan City?",
+        "answer": "Santo Niño Cathedral, the Oriental Mindoro Heritage Museum in the old kuta, Silonay Mangrove Ecopark, Calapan Nature Park on Bulusan Hill, Plaza del Gobernador and the Mangyan Heritage Center."
+      },
+      {
+        "question": "Is one day enough for Calapan?",
+        "answer": "One day covers the main sights. Add a second day for Naujan Lake or Baco nearby."
+      },
+      {
+        "question": "What pasalubong should I buy in Calapan?",
+        "answer": "Suman sa lihiya with coco jam is the classic. For crafts, the Mangyan Heritage Center sells baskets, beadwork and woven pieces made by Mangyan communities."
+      },
+      {
+        "question": "When is the Kalap Festival?",
+        "answer": "Every March 21, the anniversary of Calapan's cityhood, with a parade, street dancing and an outrigger boat race."
+      }
+    ],
+    "tags": ["Port city", "Heritage", "Mangroves", "Mangyan culture", "Kalap Festival"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Calapan",
+      "https://tribune.net.ph/2026/02/02/heritage-discoveries-in-calapan",
+      "https://manilatimes.net/2023/07/21/opinion/columns/calapan-city-tourism-reinvented/1901577",
+      "https://manilatimes.net/2023/05/09/regions/where-to-dine-in-calapan-a-travelers-guide/1890550",
+      "https://travelorientalmindoro.ph/place/sto-nino-cathedral",
+      "https://travelorientalmindoro.ph/place/oriental-mindoro-heritage-museum",
+      "https://travelorientalmindoro.ph/place/silonay-mangrove-conservation-eco-park",
+      "https://travelorientalmindoro.ph/place/calapan-nature-park",
+      "https://travelorientalmindoro.ph/place/plaza-del-gobernador-%3A-ang-liwasan-ng-mamamayan",
+      "https://travelorientalmindoro.ph/festival/kalap-festival",
+      "https://travelorientalmindoro.ph/festival/fiesta-mahal-tana",
+      "https://mangyanheritage.odoo.com/about",
+      "https://business.inquirer.net/?p=23671"
+    ]
+  },
+  {
+    "psgc": "175206000",
+    "town": "Gloria",
+    "province": "Oriental Mindoro",
+    "thin": true,
+    "lede": "Gloria is a young farming town on the east coast between Pinamalayan and Bansud, known for its bamboo and two protected reefs. It has enough for an unhurried half day: a snorkel at Agsalin, a potters' barangay and an upland waterfall.",
+    "summary": [
+      "Agsalin Fish Sanctuary protects about 80 hectares of coral reef and seagrass, with kayaking and snorkeling.",
+      "Walang Langit Falls, at the end of a gorge in the uplands, takes a long walk and some stream wading to reach.",
+      "Potters in Barangay M. Adriatico still shape and fire clay by hand, and visitors can watch the process.",
+      "The Kawayanan Festival, ending on October 1, celebrates the bamboo that grows all over town.",
+      "Lodging is limited; Pinamalayan to the north is the easier base."
+    ],
+    "why": "Gloria shows everyday east-coast Mindoro: a protected reef, potters at work and bamboo groves along the back roads. It rewards travelers who like small stops more than big sights.",
+    "when": "February to April has the least rain and the calmest water for snorkeling. June to September is the wet season, when the waterfall trail turns slippery and streams run high.",
+    "where_to_base": "Gloria has a few beach resorts, but Pinamalayan, the next town north, has more places to stay and eat. Calapan is about 77 km away, roughly two hours by road.",
+    "who": "Snorkelers, craft and farm visitors, and road-trippers who do not mind simple facilities.",
+    "spots": [
+      {
+        "name": "Agsalin Fish Sanctuary",
+        "type": "dive site",
+        "desc": "A marine protected area of about 80 hectares off Agsalin covering coral reef and subtidal seagrass beds. Visitors can kayak and snorkel over the reef, and the sanctuary has been a finalist in the national Para el Mar awards for well-managed protected areas.",
+        "tip": "Message the sanctuary's Facebook page ahead to arrange kayaks or snorkel gear, and follow its rules: no fishing and no touching the coral.",
+        "photo_query": "Agsalin Fish Sanctuary Gloria Oriental Mindoro"
+      },
+      {
+        "name": "Walang Langit Falls",
+        "type": "waterfall",
+        "desc": "A waterfall roughly 30 meters high at the end of a gorge with steep, plant-covered walls in Gloria's uplands. Its name, without sky, comes from the thick canopy that once kept the gorge so dark that hikers needed flashlights; landowners cut many of those trees in the late 1990s. Getting there involves a river crossing, a dirt road, a hill trail and wading up a stream past smaller falls.",
+        "tip": "Go with a local guide in the dry months, start early, and keep your phone in a dry bag for the stream sections.",
+        "photo_query": "Walang Langit Falls Gloria Oriental Mindoro"
+      },
+      {
+        "name": "M. Adriatico Pottery",
+        "type": "heritage",
+        "desc": "In Barangay M. Adriatico, potters still shape clay by hand and fire it, one of the oldest Filipino crafts. The provincial tourism office lists it as a cultural stop where visitors can watch the pots being made.",
+        "tip": "Ask at the municipal hall or call ahead first, since what you see depends on the potters' work schedule.",
+        "photo_query": "Gloria Oriental Mindoro pottery"
+      },
+      {
+        "name": "Municipal Bamboo Plantation",
+        "type": "farm",
+        "desc": "A large municipal bamboo farm in Malubay growing many bamboo varieties for local livelihood. Its shaded groves are used for picnics, and bamboo is the theme of the town's Kawayanan Festival.",
+        "tip": "Bring your own picnic food and drinks, and call ahead to check that it is open to walk-in visitors.",
+        "photo_query": "Gloria Oriental Mindoro bamboo plantation"
+      },
+      {
+        "name": "Sta. Theresa Fish Sanctuary",
+        "type": "dive site",
+        "desc": "A smaller marine protected area of about 14 hectares off Sta. Theresa, where snorkelers see a mix of reef fish and marine plants.",
+        "tip": "Check with the barangay before swimming in the protected zone, and go on a calm morning for clearer water.",
+        "photo_query": "Sta. Theresa Fish Sanctuary Gloria"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Coco jam",
+        "desc": "A thick, sweet coconut spread sold all over Oriental Mindoro and usually eaten with suman. Gloria's coconut farms supply the trade, and it is the province's most common pasalubong.",
+        "where": "Pasalubong shops in Pinamalayan and Calapan"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Kawayanan Festival",
+        "when": "Around September 29 to October 1",
+        "desc": "Ends on Gloria's foundation day with street dancing, bamboo craft demonstrations, a showcase of bamboo products and an agricultural fair at the municipal grounds."
+      },
+      {
+        "name": "Feast of the Sacred Heart of Jesus",
+        "when": "February 14 to 15",
+        "desc": "The town fiesta honors the Sacred Heart of Jesus with Masses and a procession."
+      }
+    ],
+    "history": {
+      "heading": "A 1960s town carved from Pinamalayan",
+      "body": "Gloria was part of Pinamalayan until settlers, many from Marinduque, began farming the area around 1915. It was separated on October 1, 1964, but the Supreme Court voided its creation in December 1965, and it was recognized again as a municipality on June 9, 1966 through Republic Act 4651.\n\nThe town is named after Gloria Macapagal Arroyo, the daughter of then-President Diosdado Macapagal, and the name is also read as glory. Barangay Maligaya became the poblacion, and the town grows rice and coconuts and keeps wide stands of bamboo.",
+      "source": "https://en.wikipedia.org/wiki/Gloria,_Oriental_Mindoro"
+    },
+    "getting_there": {
+      "intro": "Gloria is on the eastern national highway, about 77 km south of Calapan.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By ferry from Batangas to Calapan",
+          "subtitle": "about 1 to 3 hours",
+          "detail": "Fast passenger boats and RoRo ferries cross from Batangas Port to Calapan throughout the day."
+        },
+        {
+          "icon": "bus",
+          "title": "By van or bus from Calapan",
+          "subtitle": "about 2 hours",
+          "detail": "Vans and buses heading south toward Bansud, Bongabong and Roxas pass through Gloria; nine of its barangays sit along the highway."
+        }
+      ],
+      "footer": "Tricycles serve the poblacion and coastal barangays; for the falls, hire a tricycle or habal-habal and a local guide."
+    },
+    "local_tip": "Ask the municipal tourism office for a guide to Walang Langit; the route follows a stream up a gorge and is easy to lose without someone who knows it.",
+    "faq": [
+      {
+        "question": "What is Gloria, Oriental Mindoro known for?",
+        "answer": "Bamboo, rice and coconut farming, the Agsalin Fish Sanctuary and the Kawayanan Festival."
+      },
+      {
+        "question": "Can you snorkel in Gloria?",
+        "answer": "Yes. The Agsalin and Sta. Theresa fish sanctuaries both allow snorkeling, and Agsalin has kayaks. Arrange your visit ahead."
+      },
+      {
+        "question": "Is Walang Langit Falls hard to reach?",
+        "answer": "It is a long walk with a river crossing, a hill trail and wading up a stream. Go with a local guide and set aside most of a day."
+      },
+      {
+        "question": "When is the Kawayanan Festival?",
+        "answer": "It runs from about September 29 to October 1, ending on Gloria's foundation day."
+      }
+    ],
+    "tags": ["Fish sanctuary", "Snorkeling", "Waterfalls", "Bamboo", "Pottery"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gloria,_Oriental_Mindoro",
+      "https://travelorientalmindoro.ph/place/agsalin-fish-sanctuary",
+      "https://travelorientalmindoro.ph/place/walang-langit-waterfalls",
+      "https://travelorientalmindoro.ph/place/m-adriatico-pottery",
+      "https://travelorientalmindoro.ph/place/bamboo-plantation",
+      "https://travelorientalmindoro.ph/place/sta-theresa-fish-sanctuary",
+      "https://travelorientalmindoro.ph/festival/kawayanan-festival",
+      "https://benjielayug.com/?p=381",
+      "https://businessmirror.com.ph/14-marine-protected-areas-vying-for-2017-para-el-mar-awards/"
+    ]
+  },
+  {
+    "psgc": "175207000",
+    "town": "Mansalay",
+    "province": "Oriental Mindoro",
+    "thin": false,
+    "lede": "Mansalay is a coastal town in southern Oriental Mindoro and home to many Hanunuo Mangyan, whose script, chanted poetry and weaving are still part of life in the uplands. Its coast adds quiet white-sand beaches and a hilltop eco park over the Tablas Strait.",
+    "summary": [
+      "The Hanunuo Mangyan community of Panaytayan receives visitors; arrange the visit ahead and follow your hosts' lead.",
+      "The Oriental Mindoro Heritage and Cultural Center in Barangay B. del Mundo is dedicated to Mangyan art and culture.",
+      "Buktot Beach and Casabangan Beach have white sand and clear water, with few facilities.",
+      "Mansalay is called the Ammonite Capital of the Philippines for fossil beds found in the 1940s; specimens are shown at the provincial museum in Calapan.",
+      "The Mangyan Festival on November 25 falls on the fiesta of Santa Catalina, the town's patron."
+    ],
+    "why": "Many Hanunuo Mangyan live in Mansalay, and a respectful visit to Panaytayan introduces their script, the ambahan poems and backstrap weaving. The beaches south of town are quiet and largely undeveloped.",
+    "when": "December to May is drier and better for the beaches, with February the driest month; June to September is the rainy peak. During Lent, pilgrims fill the Mansalay Eco Park.",
+    "where_to_base": "Mansalay has a few small beach resorts along the coast. Roxas, the next town north, has Dangay Port and more transport, and Bulalacao to the south pairs well for island hopping.",
+    "who": "Culture-minded travelers, beachgoers who like quiet places and those heading on to Bulalacao or Caticlan.",
+    "spots": [
+      {
+        "name": "Panaytayan Mangyan Village",
+        "type": "heritage",
+        "desc": "Panaytayan is an upland Hanunuo Mangyan community that the provincial tourism office lists as open to visitors. It has a school, a chapel and nipa houses, and its communal house, the Balay Lakoy, carries Hanunuo script carved on its front. Residents may share a short cultural presentation, write an ambahan on bamboo in Surat Mangyan, or offer beadwork and woven pieces for sale.",
+        "tip": "Arrange the visit ahead through the municipal tourism office, ask before photographing people or the communal house, and buy crafts directly from the makers.",
+        "photo_query": "Panaytayan Mangyan Mansalay"
+      },
+      {
+        "name": "Oriental Mindoro Heritage and Cultural Center",
+        "type": "museum",
+        "desc": "A provincial center in Barangay B. del Mundo dedicated to promoting and preserving the works and culture of the Mangyan of Mindoro, described as the first of its kind in MIMAROPA. It houses symbols and artworks of Mangyan culture.",
+        "tip": "Call ahead to confirm opening hours, and visit before Panaytayan for some background.",
+        "photo_query": "Oriental Mindoro Heritage and Cultural Center Mansalay"
+      },
+      {
+        "name": "Mansalay Eco Park",
+        "type": "viewpoint",
+        "desc": "An eco park in Sitio Barubo, Barangay B. del Mundo, that looks over the Mansalay lowlands and the Tablas Strait. It is one of the province's known pilgrimage sites during Lent.",
+        "tip": "Come in the late afternoon for softer light, and expect crowds during Holy Week.",
+        "photo_query": "Mansalay Eco Park"
+      },
+      {
+        "name": "Buktot Beach",
+        "type": "beach",
+        "desc": "A white-sand beach in Manaul with rock formations along the shore and cabanas for rent. It is quiet, with no stores nearby.",
+        "tip": "Bring your own food and water, and reserve a cabana before a weekend visit.",
+        "photo_query": "Buktot Beach Mansalay"
+      },
+      {
+        "name": "Casabangan Beach",
+        "type": "beach",
+        "desc": "A beach in Don Pedro with clear blue water and fine white sand, part of a marine protected area where swimming and snorkeling are the main activities.",
+        "tip": "Bring snorkel gear and respect the protected-area rules: no collecting shells or coral.",
+        "photo_query": "Casabangan Beach Mansalay"
+      },
+      {
+        "name": "Mt. Abenlay Eco Tour Monkey Trail",
+        "type": "mountain",
+        "desc": "An eco-tour trail in the hills above Barangay Budburan with a viewing deck where visitors can watch monkeys, set against a wide mountain landscape.",
+        "tip": "Go early in the morning, keep food out of sight, and do not feed the monkeys.",
+        "photo_query": "Mt Abenlay Mansalay"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Mangyan wild honey",
+        "desc": "Wild honey gathered by Mangyan communities is one of the forest products sold alongside their baskets and beadwork, a way to support them directly.",
+        "where": "Mangyan Heritage Center shop in Calapan"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Mangyan Festival",
+        "when": "November 25",
+        "desc": "The town's official festival, held on the fiesta of Santa Catalina, recognizes the Mangyan community with cultural presentations, indigenous dances and traditional crafts at the municipal grounds."
+      }
+    ],
+    "history": {
+      "heading": "Man may malay and the Hanunuo uplands",
+      "body": "A popular story says Spanish visitors asked Datu Abucay the name of the place, and his reply, man may malay, meaning he did not know, became Mansalay. Before the Spanish came, migrants from Palawan and Panay had settled the coast, and in the colonial period the area answered to Mangarin, now San Jose in Occidental Mindoro. It became its own municipality on July 24, 1929, and American troops liberated it from Japanese occupation on December 16, 1944.\n\nFossil beds full of ammonites, found in the 1940s, earned the town the title Ammonite Capital of the Philippines. In the uplands, the Hanunuo Mangyan keep their own script and ambahan poetry; the Dutch scholar Antoon Postma and his Mangyan wife, Yam Ay, helped develop the Panaytayan settlement, and his research collection is now at the Mangyan Heritage Center in Calapan.",
+      "source": "https://en.wikipedia.org/wiki/Mansalay"
+    },
+    "getting_there": {
+      "intro": "Mansalay is about 144 km south of Calapan on the eastern highway, just past Roxas.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van or bus from Calapan",
+          "subtitle": "about 3 to 4 hours",
+          "detail": "Vans and buses bound for Roxas and Bulalacao pass through Mansalay."
+        },
+        {
+          "icon": "plane",
+          "title": "By air to San Jose, Occidental Mindoro",
+          "subtitle": "about 2 to 2.5 hours by road",
+          "detail": "From San Jose airport, vans and buses to Roxas pass through Bulalacao and then Mansalay."
+        },
+        {
+          "icon": "ferry",
+          "title": "By RoRo from Caticlan to Roxas",
+          "subtitle": "then a short ride south",
+          "detail": "RoRo ferries link Caticlan with Dangay Port in Roxas, the next town north; vans and tricycles continue to Mansalay."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion and coastal barangays; arrange a habal-habal or private vehicle for upland Panaytayan."
+    },
+    "local_tip": "When you visit Panaytayan, buy beadwork, baskets or an ambahan on bamboo straight from the makers; it helps the community more than buying the same items from resellers.",
+    "faq": [
+      {
+        "question": "Can tourists visit Mangyan villages in Mansalay?",
+        "answer": "Yes. Panaytayan, a Hanunuo Mangyan community, is listed by the provincial tourism office as open to visitors. Arrange it through the municipal tourism office and respect your hosts' wishes on photos and sacred places."
+      },
+      {
+        "question": "What is the ambahan?",
+        "answer": "A traditional Hanunuo Mangyan poem of seven-syllable lines, chanted and often written on bamboo in Surat Mangyan script."
+      },
+      {
+        "question": "Why is Mansalay called the Ammonite Capital?",
+        "answer": "Large beds of ammonite fossils were found in the town in the 1940s. Specimens are on display at the Oriental Mindoro Heritage Museum in Calapan."
+      },
+      {
+        "question": "What beaches are in Mansalay?",
+        "answer": "Buktot Beach in Manaul and Casabangan Beach in Don Pedro both have white sand and clear water. Facilities are basic, so bring food and water."
+      }
+    ],
+    "tags": ["Mangyan culture", "Hanunuo", "Beaches", "Ammonites", "Eco park"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mansalay",
+      "https://travelorientalmindoro.ph/place/mangyan-villages",
+      "https://travelorientalmindoro.ph/place/oriental-mindoro-heritage-and-cultural-center",
+      "https://travelorientalmindoro.ph/place/mansalay-eco-park",
+      "https://travelorientalmindoro.ph/place/buktot-beach",
+      "https://travelorientalmindoro.ph/place/casabangan-beach-marine-protected-areas",
+      "https://travelorientalmindoro.ph/place/mt-abenlay-eco-tour-monkey-trail",
+      "https://travelorientalmindoro.ph/festival/mangyan-festival",
+      "https://www.ironwulf.net/2019/02/oriental-mindoro-hanunuo-at-panaytayan.html",
+      "https://outoftownblog.com/the-mangyan-tribe-of-mansalay-oriental-mindoro/",
+      "https://tribune.net.ph/2026/02/02/heritage-discoveries-in-calapan",
+      "https://www.lonelyplanet.com/points-of-interest/mangyan-heritage-center/1190370"
+    ]
+  },
+  {
+    "psgc": "175208000",
+    "town": "Naujan",
+    "province": "Oriental Mindoro",
+    "thin": false,
+    "lede": "Naujan is a large lake-and-coast town east of Calapan, best known for Naujan Lake, a Ramsar wetland and the largest lake in Oriental Mindoro. Come for migratory birds, a hot spring across the water, the stone church ruins of Bancuro and a few upland waterfalls.",
+    "summary": [
+      "Naujan Lake National Park, declared in 1956 and a Ramsar site since 1999, hosts thousands of migratory ducks and other waterbirds from October to March.",
+      "Boats leave from the Butas River dock for the lake and for Montelago, a lakeside barangay with a hot spring 20 to 30 minutes across.",
+      "Simbahang Bato in Bancuro is a roofless coral-stone church with a smaller chapel built inside its walls.",
+      "The 333 Steps in Melgar A climb to a hilltop altar with views of the town and the sea.",
+      "The DaBaLisTiHit Festival on September 10 is named after five lake fish."
+    ],
+    "why": "Naujan Lake is a wetland of international importance where tufted ducks, egrets and herons gather in the cool months, and it is less than an hour from Calapan. Add the Bancuro ruins and a soak in the Montelago hot spring for a full day.",
+    "when": "October to March is bird season, when migrants arrive from colder countries. January to April is the driest stretch, and July is the wettest month.",
+    "where_to_base": "Calapan, about 26 km away, has the most rooms and makes Naujan an easy day trip. Naujan has a few resorts, and Montelago allows tent or kubo camping by the lake.",
+    "who": "Birdwatchers, nature lovers, fans of old churches and families on a day trip from Calapan.",
+    "spots": [
+      {
+        "name": "Naujan Lake National Park",
+        "type": "lake",
+        "desc": "Covering about 81 square kilometers, Naujan Lake is the fifth largest lake in the Philippines and the largest in Oriental Mindoro, shared by Naujan, Victoria, Socorro and Pola. It became a national park in 1956 and a Ramsar wetland of international importance in 1999. From October to March thousands of migratory birds winter here, mostly tufted ducks, along with the Philippine duck, herons, egrets, terns and stilts.",
+        "tip": "Coordinate first with the national park office at the DENR in Socorro, and go out by boat early in the morning for the most birds.",
+        "photo_query": "Naujan Lake Oriental Mindoro"
+      },
+      {
+        "name": "Montelago Hot Spring",
+        "type": "spring",
+        "desc": "Montelago is a lakeside barangay inside the national park, reached by a 20 to 30 minute boat ride across the lake from Naujan. It has a hot spring, kayaking, horseback riding and camping in tents or kubos.",
+        "tip": "Hire the boat at the Butas River dock and agree on a pickup time before you cross.",
+        "photo_query": "Montelago hot spring Naujan"
+      },
+      {
+        "name": "Simbahang Bato (Bancuro Church Ruins)",
+        "type": "church",
+        "desc": "In Barangay Bancuro stand the thick coral-stone walls of a church the Augustinians built in the late 17th century, when they set up their first settlement here. During the Moro raids of 1842 it served as a fort and refuge, and the town's center moved away from Bancuro in 1858. A smaller chapel now stands inside the roofless walls, a church within a church.",
+        "tip": "It is about 45 minutes by jeepney from the poblacion along the San Agustin to Bancuro road; visit outside Mass times.",
+        "photo_query": "Simbahang Bato Bancuro Naujan"
+      },
+      {
+        "name": "333 Steps",
+        "type": "viewpoint",
+        "desc": "A stairway of 333 steps in Melgar A climbs to a hilltop altar where visitors leave wishes and prayers. The top looks over Naujan and the sea.",
+        "tip": "Climb in the early morning or late afternoon and bring water, since the steps feel harder toward the top.",
+        "photo_query": "333 Steps Naujan Oriental Mindoro"
+      },
+      {
+        "name": "Arangin Falls",
+        "type": "waterfall",
+        "desc": "A multi-level waterfall that steps down the side of a mountain in Arangin, ending in a small basin with picnic spots around it.",
+        "tip": "Go after a few dry days so the rocks are less slippery, and bring your own picnic.",
+        "photo_query": "Arangin Falls Naujan"
+      },
+      {
+        "name": "Karacha Falls",
+        "type": "waterfall",
+        "desc": "In Malvar, an off-road track leads to a swimmable stream with cottages and huts near the entrance, and a rocky path continues to tall falls with cool cascades.",
+        "tip": "Wear sturdy footwear for the rocky path, and use a high-clearance vehicle or a habal-habal for the last stretch.",
+        "photo_query": "Karacha Falls Naujan"
+      },
+      {
+        "name": "Buloc-Buloc Cove",
+        "type": "cave",
+        "desc": "A 72-hectare marine protected area in Montemayor, known locally as BuCoMaPA, where a sea cave can be entered by boat.",
+        "tip": "Arrange a boat locally and go on a calm day, since the cave can only be reached from the water.",
+        "photo_query": "Buloc-Buloc Cove Naujan"
+      },
+      {
+        "name": "Liwasang Bonifacio (Naujan Town Plaza)",
+        "type": "park",
+        "desc": "The plaza in front of the municipal hall in Poblacion I centers on a monument to the Katipuneros by sculptor Nemesio Miranda Jr., with Andres Bonifacio at its heart. It is clean, green and the town's main events venue.",
+        "tip": "Stop here for a short walk and a merienda in the poblacion before heading to the lake boats.",
+        "photo_query": "Liwasang Bonifacio Naujan"
+      },
+      {
+        "name": "Dao Water Lily Mini Park",
+        "type": "park",
+        "desc": "A small park on the Butas River in Barangay Dao where locals sell crafts woven from water lilies cleared from the river.",
+        "tip": "Stop on the way to or from the lake boats and pick up a water lily bag or mat as pasalubong.",
+        "photo_query": "Dao Water Lily Park Naujan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Naujan Lake fish",
+        "desc": "Dalag, banak, banglis, tilapia and hito, the five fish behind the DaBaLisTiHit Festival's name, come fresh from the lake and are the everyday catch of lakeside families.",
+        "where": "Naujan public market and lakeside eateries"
+      },
+      {
+        "name": "Ginataang kuhol",
+        "desc": "Freshwater snails cooked in coconut milk, a lake dish served to visitors around Naujan Lake.",
+        "where": "Lakeside communities around the national park"
+      },
+      {
+        "name": "Tunghod",
+        "desc": "A native edible fish of Naujan Lake, cooked fresh by the communities along its shore.",
+        "where": "Lakeside communities around the national park"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "DaBaLisTiHit Festival",
+        "when": "September 10",
+        "desc": "Held on the town fiesta of San Nicolas de Tolentino, this street dance celebrates the lake's freshwater fish, dalag, banak, banglis, tilapia and hito, with fish-themed costumes and props and a message on lake conservation."
+      }
+    ],
+    "history": {
+      "heading": "A lake town that started in Bancuro",
+      "body": "Mangyan communities were the first people around Naujan, and some still live in reserved areas in barangays such as Paitan and Banuton. A local legend links the name to nauhaw, went thirsty. The Augustinians set up their first settlement at Bancuro in the late 1600s and built the stone church there, which doubled as a fort when Moro raiders swept Mindoro in 1842. In 1858 the town center moved from Bancuro to its present site.\n\nNaujan Lake was declared a national park by President Ramon Magsaysay in 1956 and listed as a Ramsar wetland in 1999. In early 2023 the tanker MT Princess Empress sank off Balingawan Point in Naujan, and its oil spill hurt fishing and tourism along the province's coast.",
+      "source": "https://en.wikipedia.org/wiki/Naujan"
+    },
+    "getting_there": {
+      "intro": "Naujan is about 26 km from Calapan, the arrival port for ferries from Batangas.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By ferry from Batangas to Calapan",
+          "subtitle": "about 1 to 3 hours",
+          "detail": "Fast passenger boats and RoRo ferries cross from Batangas Port to Calapan throughout the day."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney or van from Calapan",
+          "subtitle": "about 45 minutes",
+          "detail": "Modern jeepneys and vans run from Calapan to Naujan and on toward Pinamalayan through the day."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion; for the lake, take a tricycle to the Butas River dock and hire a boat there."
+    },
+    "local_tip": "Bring binoculars and a dry bag: the birds keep their distance from boats, and lake crossings get splashy when the wind picks up.",
+    "faq": [
+      {
+        "question": "When is the best time to see birds at Naujan Lake?",
+        "answer": "October to March, when migratory birds such as tufted ducks winter on the lake. Early mornings are best."
+      },
+      {
+        "question": "How do I visit Naujan Lake?",
+        "answer": "In Naujan, boats leave from the Butas River dock for the lake and Montelago. The national park office at the DENR in Socorro can help arrange visits."
+      },
+      {
+        "question": "Is there a hot spring at Naujan Lake?",
+        "answer": "Yes, in Montelago, a lakeside barangay about 20 to 30 minutes by boat from Naujan, where you can also kayak and camp."
+      },
+      {
+        "question": "What is the DaBaLisTiHit Festival?",
+        "answer": "Naujan's September 10 festival, named after five lake fish: dalag, banak, banglis, tilapia and hito. Dancers wear fish-themed costumes and props."
+      },
+      {
+        "question": "Can Naujan be a day trip from Calapan?",
+        "answer": "Yes. It is about 45 minutes by road, enough for a morning on the lake and an afternoon at the Bancuro ruins."
+      }
+    ],
+    "tags": ["Naujan Lake", "Birdwatching", "Hot spring", "Church ruins", "Waterfalls"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Naujan",
+      "https://en.wikipedia.org/wiki/Naujan_Lake",
+      "https://en.wikipedia.org/wiki/Simbahang_Bato_(Naujan)",
+      "https://philstarlife.com/amp/article/867492-naujan-lake-an-off-the-beaten-path-destination-in-mindoro",
+      "https://newsinfo.inquirer.net/964917/fewer-birds-counted-but-new-species-seen-at-mindoro-lake",
+      "https://travelorientalmindoro.ph/place/naujan-lake",
+      "https://travelorientalmindoro.ph/place/333-steps",
+      "https://travelorientalmindoro.ph/place/arangin-falls",
+      "https://travelorientalmindoro.ph/place/karacha-falls",
+      "https://travelorientalmindoro.ph/place/buloc-buloc-cove",
+      "https://travelorientalmindoro.ph/festival/dabalistihit-festival",
+      "https://www.lakwatsero.com/?p=10432",
+      "https://manilatimes.net/2023/10/29/regions/mindoro-tourism-gets-boost/1916905"
+    ]
+  }
+]
