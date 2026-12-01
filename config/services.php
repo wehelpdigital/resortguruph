@@ -49,4 +49,11 @@ return [
         'model' => env('ANTHROPIC_MODEL', 'claude-opus-5-5'),
     ],
 
+    // Google Maps browser key (Maps JavaScript API + Routes API, restricted to the site's domain). With a key the
+    // trip builder animates the route on Google Maps along real roads; without one it shows Google's keyless
+    // embedded route map for each day (town to town).
+    'google_maps' => [
+        'key' => env('GOOGLE_MAPS_KEY'),
+    ],
+
 ];

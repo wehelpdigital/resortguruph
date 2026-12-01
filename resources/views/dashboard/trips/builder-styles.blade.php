@@ -357,6 +357,33 @@
     .rd-moon.is-on { opacity: 1; }
     .rd-veh { filter: drop-shadow(0 4px 6px rgba(0, 0, 0, .45)); }
     .rd-dim { opacity: .18; transition: opacity .4s; }
+    /* Google Maps view */
+    .tw-seg-toggle--text button { width: auto; height: auto; padding: .38rem .7rem; font-size: .74rem; font-weight: 800; white-space: nowrap; }
+    .tw-map__ctl { flex-wrap: wrap; align-items: center; }
+    .tw-map__gm { position: relative; aspect-ratio: 1000 / 620; background: #12304a; }
+    .tw-map__gm iframe, .tw-map__gm .tw-gm__canvas { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .tw-map__gm[hidden], .tw-map__svg[hidden] { display: none; }
+    .tw-gm__wait { position: absolute; inset: 0; display: grid; place-items: center; font-size: .8rem; font-weight: 700; color: #cbd5e1; }
+    .tw-map__foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .3rem .8rem; padding: .55rem .9rem .75rem; }
+    .tw-map__foot .tw-map__note { padding: 0; flex: 1 1 16rem; }
+    .tw-map__open { display: inline-flex; align-items: center; gap: .3rem; font-size: .74rem; font-weight: 800; color: #7dd3fc; white-space: nowrap; }
+    .tw-map__open:hover { color: #fff; }
+    .tw-map__open svg { width: .85rem; height: .85rem; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+    .tw-map__open[hidden], .tw-map__ctl [hidden] { display: none; }
+    @media (max-width: 640px) { .tw-map__gm { aspect-ratio: 4 / 5; } }
+    /* pins, the start and the vehicle drawn over the Google map */
+    .gm-pin { position: absolute; left: 0; top: 0; transform: translate(-50%, -50%); }
+    .gm-pin__dot { display: grid; place-items: center; width: 1.7rem; height: 1.7rem; border-radius: 99px; border: 3px solid #fff; box-shadow: 0 6px 14px -4px rgba(11, 27, 43, .7); transform: translateY(-16px) scale(.3); opacity: 0; transition: transform .55s cubic-bezier(.34, 1.56, .64, 1), opacity .3s; }
+    .gm-pin__dot b { font: 800 .72rem/1 Inter, sans-serif; color: #fff; }
+    .gm-pin.is-on .gm-pin__dot { transform: none; opacity: 1; }
+    .gm-pin__label { position: absolute; left: calc(100% + .35rem); top: 50%; transform: translateY(-50%); white-space: nowrap; font: 700 .7rem/1.2 Inter, sans-serif; color: var(--ink); background: rgba(255, 255, 255, .94); border-radius: .4rem; padding: .15rem .4rem; box-shadow: 0 4px 10px -6px rgba(11, 27, 43, .6); opacity: 0; transition: opacity .4s; pointer-events: none; }
+    .gm-pin.is-on .gm-pin__label { opacity: 1; }
+    .gm-pin--l .gm-pin__label { left: auto; right: calc(100% + .35rem); }
+    .gm-pin.is-dim { opacity: .25; }
+    .gm-home { position: absolute; transform: translate(-50%, -50%); width: 1.9rem; height: 1.9rem; border-radius: .6rem; background: var(--sun); display: grid; place-items: center; box-shadow: 0 6px 14px -4px rgba(11, 27, 43, .7); border: 2px solid #fff; }
+    .gm-home svg { width: 1.05rem; height: 1.05rem; fill: none; stroke: var(--ink); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+    .gm-veh { position: absolute; width: 0; height: 0; pointer-events: none; z-index: 5; }
+    .gm-veh svg { position: absolute; left: -26px; top: -26px; width: 52px; height: 52px; overflow: visible; filter: drop-shadow(0 4px 6px rgba(0, 0, 0, .45)); transition: opacity .5s; }
     .tw-itin { border-radius: 1.3rem; background: #fff; border: 1px solid var(--line); padding: 1rem 1.1rem; max-height: 44rem; overflow: auto; }
     .tw-itin__day { margin-top: 1rem; }
     .tw-itin__day:first-child { margin-top: 0; }

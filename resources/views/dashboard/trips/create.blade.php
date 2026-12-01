@@ -31,7 +31,8 @@
 <div class="tw" data-tw
      data-recommend="{{ route('dashboard.trips.plan.recommend') }}"
      data-fit="{{ route('dashboard.trips.plan.fit') }}"
-     data-store="{{ route('dashboard.trips.plan.store') }}">
+     data-store="{{ route('dashboard.trips.plan.store') }}"
+     data-gmaps-key="{{ config('services.google_maps.key') }}">
 
     {{-- progress --}}
     <nav class="tw-progress" aria-label="Trip builder steps">
@@ -238,12 +239,20 @@
                 <div class="tw-map__bar">
                     <div class="tw-map__days" data-p-days></div>
                     <div class="tw-map__ctl">
+                        <div class="tw-seg-toggle tw-seg-toggle--text" role="group" aria-label="Map" data-p-views>
+                            <button type="button" class="is-on" data-p-view="google" aria-pressed="true">Google Maps</button>
+                            <button type="button" data-p-view="sketch" aria-pressed="false">Animated sketch</button>
+                        </div>
                         <span class="tw-mode" data-p-mode>By car</span>
                         <button type="button" class="tw-soft" data-p-replay><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>Play again</button>
                     </div>
                 </div>
-                <svg class="tw-map__svg" data-p-map viewBox="0 0 1000 620" role="img" aria-label="Animated map of your route"></svg>
-                <p class="tw-map__note">Lines show the order of your stops, not the exact roads. Travel times are estimates.</p>
+                <div class="tw-map__gm" data-p-gm></div>
+                <svg class="tw-map__svg" data-p-map viewBox="0 0 1000 620" role="img" aria-label="Animated map of your route" hidden></svg>
+                <div class="tw-map__foot">
+                    <p class="tw-map__note" data-p-note>Day 1 on Google Maps, along real roads. Tap a day to see its route.</p>
+                    <a class="tw-map__open" data-p-open href="#" target="_blank" rel="noopener nofollow">Open in Google Maps<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+                </div>
             </div>
             <div class="tw-itin" data-p-itin></div>
         </div>

@@ -52,7 +52,8 @@ php artisan rg:cloud-sync-media     # upload storage/app/public (rg-media, rg-bl
 - Framework tables (sessions, cache, jobs) come from the guarded `2026_11_18_000000_create_framework_tables_if_missing` migration.
 - `php artisan rg:content-snapshot` exports public content (personal data stripped) to `database/snapshots/content` for seeding a fresh DB. It is NOT committed by default because the GitHub repo is public; for an existing production DB use `rg:cloud-sync-db`.
 - Never store absolute dev URLs (`http://resortguruph.test/...`) in content. The snapshot/sync rewrite them and the `RewriteLocalUrls` middleware is a safety net, but write root-relative `/storage/...` paths.
-- Everything the pages load is self-hosted under `public/vendor` (Tailwind 3.4.17 play runtime + forms/typography, Splide 4.1.4, Sortable 1.15.2, Inter + Plus Jakarta Sans woff2). Only Google Maps embeds stay external.
+- Everything the pages load is self-hosted under `public/vendor` (Tailwind 3.4.17 play runtime + forms/typography, Splide 4.1.4, Sortable 1.15.2, Inter + Plus Jakarta Sans woff2). Only Google Maps stays external: embeds everywhere, plus the Maps JavaScript API in the trip builder when `GOOGLE_MAPS_KEY` is set.
+- Trip builder preview (step 5, `dashboard/trips/builder-script`): "Google Maps" view by default. Without a key it is Google's keyless directions embed per day, routed town to town (the embed fails a whole day if it cannot find one spot name). With `GOOGLE_MAPS_KEY` (browser key with Maps JavaScript API + Routes API) it animates every day along real roads with our own pins; a bad key falls back to the embed, a leg with no road route to a straight line. "Animated sketch" keeps the SVG animation.
 - Homepage hero video is self-hosted at `public/videos/hero-philippines.mp4` (built from our own photos with ffmpeg); the old YouTube URL is kept in the block's `background_video_youtube`.
 
 ## Design system (public site)
