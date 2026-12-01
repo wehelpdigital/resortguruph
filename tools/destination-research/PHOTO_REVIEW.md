@@ -15,6 +15,12 @@ For every row pick the ONE label whose photo clearly shows THAT subject, or `non
 - kind `festival`: that festival in that town (its dancers, costumes, parade, floats, rites).
   The same-named festival elsewhere is wrong.
 - kind `food`: that dish or product, clearly visible.
+  - A dish or product the row ties to a town or province (its specialty, pasalubong, a regional dish
+    such as KBL, pancit molo, linagpang, piaya or La Paz batchoy) is a local product: the photo's title
+    or description must place it in that province. A photo from another province (KBL shot in Bacolod
+    for an Iloilo or Antique row) or with no location is `none`.
+  - Only an everyday dish found all over the country (puto, suman, chicken inasal, fern salad) may use
+    a photo without a location, and never one placed in another country.
 - Wrong in every case: maps, signs as the main subject, logos, documents, screenshots, mostly-text
   images, portraits of people posing, blurry or very dark photos, photos with a watermark or another
   site's logo, photos where the subject is tiny.
