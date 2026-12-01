@@ -184,7 +184,11 @@ class TripsController extends Controller
                 if ($it->source_type === 'spot') $exclude[] = 's' . $it->source_id;
                 if ($it->source_type === 'fiesta') $exclude[] = 'e' . $it->source_id;
                 if ($it->source_type === 'resort') $exclude[] = 'r' . $it->source_id;
-                if ($it->kind === 'food') $exclude[] = 'f' . substr(md5($d['prov'] . '|' . $it->title), 0, 10);
+                // a dish on the trip, as a food stop or as food to try, is not suggested again in either form
+                if (in_array($it->kind, ['food', 'eat'], true)) {
+                    $h = substr(md5($d['prov'] . '|' . $it->title), 0, 10);
+                    array_push($exclude, 'f' . $h, 'g' . $h);
+                }
             }
         }
         return response()->json($rec->recommend($d['prov'], $d['base'] ?? null, $d['days'], $d['pace'] ?? 'balanced', $d['interests'] ?? [], $d['month'] ?? null, $exclude));

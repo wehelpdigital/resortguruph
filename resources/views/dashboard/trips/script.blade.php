@@ -168,11 +168,13 @@
         var shown = recItems.filter(function (i) {
             if (recTab === 'all') return i.kind === 'place';
             if (recTab === 'near') return i.kind === 'place' && i.from <= 60;
+            // a dish with a known place to get it shows once, as the food stop
+            if (recTab === 'food') return i.kind === 'eat' || (i.kind === 'food' && !recItems.some(function (o) { return o.kind === 'eat' && o.title === i.title && o.place === i.place; }));
             return i.kind === recTab;
         }).slice(0, 24);
         list.innerHTML = shown.map(function (i, n) {
             return '<div class="tp-rec" data-rec="' + escH(i.key) + '" style="--i:' + n + '">' + (i.image ? '<img src="' + escH(i.image) + '" alt="" loading="lazy">' : '<span></span>')
-                + '<div><strong>' + escH(i.title) + '</strong><small>' + escH(i.place) + (i.from_label ? ' · ' + escH(i.from_label) : '') + (i.visit_label ? ' · ' + escH(i.visit_label) : '') + '</small></div>'
+                + '<div><strong>' + escH(i.title) + '</strong><small>' + escH(i.place) + (i.from_label ? ' · ' + escH(i.from_label) : '') + (i.visit_label ? ' · ' + escH(i.visit_label) : '') + '</small>' + (i.kind === 'eat' && i.where ? '<small class="tp-rec__where">Where: ' + escH(i.where) + '</small>' : '') + '</div>'
                 + '<button type="button" data-rec-add aria-label="Add ' + escH(i.title) + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></div>';
         }).join('') || '<p class="text-xs text-slate-500 p-2">Nothing more to suggest here. Try another tab, or search below.</p>';
     }
@@ -180,7 +182,7 @@
         fetch(recs.dataset.url, { headers: { Accept: 'application/json' } }).then(function (r) { return r.json(); }).then(function (d) {
             recItems = d.items || [];
             var has = function (k) { return recItems.some(function (i) { return i.kind === k; }); };
-            var tabs = [['all', 'For you'], ['near', 'Near your base']].concat(has('food') ? [['food', 'Food']] : []).concat(has('festival') ? [['festival', 'Festivals']] : []).concat(has('stay') ? [['stay', 'Stays']] : []);
+            var tabs = [['all', 'For you'], ['near', 'Near your base']].concat(has('food') || has('eat') ? [['food', 'Food']] : []).concat(has('festival') ? [['festival', 'Festivals']] : []).concat(has('stay') ? [['stay', 'Stays']] : []);
             recs.querySelector('[data-rec-tabs]').innerHTML = tabs.map(function (t) { return '<button type="button" data-rec-tab="' + t[0] + '" class="' + (t[0] === recTab ? 'is-on' : '') + '">' + t[1] + '</button>'; }).join('');
             drawRecs();
         }).catch(function () { recs.querySelector('[data-rec-list]').innerHTML = '<p class="text-xs text-slate-500 p-2">Recommendations could not load. Search below instead.</p>'; });

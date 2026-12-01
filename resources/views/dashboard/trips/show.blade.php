@@ -202,6 +202,7 @@
     .tp-rec div { min-width: 0; flex: 1; }
     .tp-rec strong { display: block; font-size: .84rem; color: #0b1b2b; line-height: 1.25; }
     .tp-rec small { display: block; font-size: .72rem; color: #64748b; margin-top: .1rem; }
+    .tp-rec small.tp-rec__where { color: #9a3412; }
     .tp-rec button { flex: none; width: 2rem; height: 2rem; border-radius: 99px; display: grid; place-items: center; background: #0b1b2b; color: #fff; transition: all .3s cubic-bezier(.34, 1.56, .64, 1); }
     .tp-rec button:hover { background: #ef5b3a; transform: scale(1.08); }
     .tp-rec button svg { width: .95rem; height: .95rem; }
