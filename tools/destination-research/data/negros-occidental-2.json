@@ -1,0 +1,1263 @@
+[
+  {
+    "psgc": "064512000",
+    "town": "Hinoba-an",
+    "province": "Negros Occidental",
+    "thin": false,
+    "lede": "Hinoba-an is the southernmost town of Negros Occidental, a long strip of coast where 11 of its 13 barangays face the sea. Travelers come for quiet beaches, the World War II caves at Ubong Point and tuna landed fresh every morning.",
+    "summary": [
+      "It is about 190 to 200 kilometers from Bacolod, a four to five hour bus ride, so plan to stay at least one night.",
+      "Ubong Cave, three limestone caves at Ubong Point, served as a guerrilla command post in 1942 and is the town's best-known sight.",
+      "The town calls itself the tuna capital of Negros Occidental; grilled aloy (mackerel tuna) dipped in sinamak is the meal to look for.",
+      "Beach resorts sit along the shore of Barangay Talacagay, and Bolila Island off Barangay Asia has an old mangrove forest and clear water.",
+      "Bring your own flashlight: the dry caves have no lighting and the sea cave can only be reached by boat."
+    ],
+    "why": "Hinoba-an still feels like the end of the road, with long beaches, fishing villages and green mountains behind them. It also holds one of the island's key World War II sites, the cave where Jesus Villamor set up his command post after landing by submarine.",
+    "when": "Come in the drier months, roughly December to May, when the sea is calmer for boat rides to the caves and to Bolila Island. Late April brings the Pagbana-ag Huba-Huba Festival, so book a room early if you visit then.",
+    "where_to_base": "Stay at one of the beach resorts around Talacagay, close to Salvacion Cave and the road to Ubong Point. Sipalay City, about 18 kilometers north, has more resorts and pairs well with Hinoba-an.",
+    "who": "Beach travelers who prefer quiet to nightlife, cave explorers and World War II history buffs.",
+    "spots": [
+      {
+        "name": "Ubong Cave (Obong Cave)",
+        "type": "cave",
+        "desc": "Three limestone caves at Ubong Point on the west coast. In 1942 Jesus Villamor came ashore here from the submarine USS Gudgeon and used the cave as a command post for supplying guerrillas, and it is remembered as the site of the first radio contact with General MacArthur. Two caves are dry, with flat floors and skylights, while the third is a sea cave with the best-kept formations, reached only by boat.",
+        "tip": "Ride a habal-habal to Barangay Bacuyangan and hire a boat for the short trip; visit the sea cave at low tide and never try to swim to it, since sharp rocks and waves cause injuries.",
+        "photo_query": "Ubong Cave Hinoba-an"
+      },
+      {
+        "name": "Salvacion Cave",
+        "type": "cave",
+        "desc": "A cave near the pebbled beaches of Barangay Talacagay with natural covered pools inside that locals use for bathing. It lies about a kilometer from the beach resorts on the Talacagay shore.",
+        "tip": "Ask your resort for directions or a guide, since the entrance is easy to miss, and bring a light.",
+        "photo_query": "Salvacion Cave Hinoba-an"
+      },
+      {
+        "name": "Bolila Island",
+        "type": "island",
+        "desc": "A small island off Purok 8 of Barangay Asia, about 15 minutes by boat from the Asia fish port. It is ringed by a community mangrove plantation that includes a century-old mangrove grown into a very large tree, and locals call its clear water the best diving spot nearby.",
+        "tip": "Arrange a boat at the fish port in the morning, when the sea is usually calmer, and bring snorkel gear.",
+        "photo_query": "Bolila Island Hinoba-an mangrove"
+      },
+      {
+        "name": "Asia Fish Port",
+        "type": "market",
+        "desc": "The fish port in Barangay Asia, the town's most populous barangay, where boats land their catch every day. This is where you see the tuna, aloy and squid that give Hinoba-an its name in the province.",
+        "tip": "Go early in the morning to watch the boats unload and buy fish for grilling at your resort.",
+        "photo_query": "Hinoba-an fish port Asia"
+      },
+      {
+        "name": "Bantay Dagat Beachfront (People's Beach)",
+        "type": "beach",
+        "desc": "The public beachfront in Barangay 1 near the town center, also called the people's beach. The town opens its yearly festival here with a release of sky lanterns.",
+        "tip": "Come in the late afternoon for a swim and the sunset over the Sulu Sea.",
+        "photo_query": "Hinoba-an beach Negros Occidental"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Sinugba nga aloy",
+        "desc": "Grilled mackerel tuna, dipped in sinamak spiced vinegar mixed with soy sauce and tomato. Hinoba-an's waters sit on the route of migrating tuna, and the town bills itself as the tuna capital of Negros Occidental.",
+        "where": "Resorts and seaside eateries, or buy fresh fish at the Asia fish port"
+      },
+      {
+        "name": "Tinola nga isda",
+        "desc": "Fresh fish simmered in a clear ginger broth, a staple at the table in this fishing town.",
+        "where": "Carinderias in the poblacion and resort kitchens"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Pagbana-ag Huba-Huba Festival",
+        "when": "Late April, around the town's founding anniversary",
+        "desc": "Pagbana-ag means hope. The week opens with sky lanterns on the Bantay Dagat beachfront and builds up to street dancing and a showdown between barangay contingents."
+      }
+    ],
+    "history": {
+      "heading": "From Asia to Hinoba-an",
+      "body": "Hinoba-an was once part of Cauayan, home to native people called the Magabat, and Spanish authorities never set up a presence here. Settlers from Panay farmed the coast, and in the early 1900s the Basque émigré Estanislao Bilbao opened coconut and rice lands and became the area's main employer. The town was first organized as Asia, a name its largest barangay still carries, before a later law renamed it Hinoba-an.\n\nIn World War II the southern coast became the island headquarters of Col. Salvador Abcede's guerrillas. In 1942 Jesus Villamor landed at Ubong Point from the submarine USS Gudgeon and ran his operations from Ubong Cave. After liberation, settlers built schools and trails, and many Cebuano speakers moved in.",
+      "source": "https://en.wikipedia.org/wiki/Hinoba-an"
+    },
+    "getting_there": {
+      "intro": "Hinoba-an is at the far southwest corner of Negros Occidental, reached by road from Bacolod in the north or Dumaguete in the southeast.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By Ceres bus from Bacolod",
+          "subtitle": "about 4 to 5 hours",
+          "detail": "Buses from the Bacolod South Terminal follow the coastal highway through Kabankalan and Sipalay to Hinoba-an."
+        },
+        {
+          "icon": "car",
+          "title": "By road from Dumaguete",
+          "subtitle": "about 154 kilometers",
+          "detail": "The southern route runs west through Bayawan and Basay in Negros Oriental before crossing into Hinoba-an."
+        }
+      ],
+      "footer": "Habal-habal and tricycles cover the town. For Ubong Cave, ride to Barangay Bacuyangan and arrange a boat there."
+    },
+    "local_tip": "The dry caves at Ubong have been damaged by vandalism, so go with a local guide, carry your trash out and keep your hands off the formations.",
+    "faq": [
+      {
+        "question": "How far is Hinoba-an from Bacolod?",
+        "answer": "About 190 to 200 kilometers, or four to five hours by Ceres bus from the Bacolod South Terminal. Most visitors stay at least one night."
+      },
+      {
+        "question": "How do you get to Ubong Cave?",
+        "answer": "Take a habal-habal to Barangay Bacuyangan, then hire a small boat for the short ride to Ubong Point. The two dry caves are easy with a flashlight; the sea cave needs the boat and is best at low tide."
+      },
+      {
+        "question": "What food is Hinoba-an known for?",
+        "answer": "Fresh tuna and other fish. Try grilled aloy dipped in sinamak, and visit the fish port in Barangay Asia early in the morning."
+      },
+      {
+        "question": "When is the Hinoba-an festival?",
+        "answer": "The Pagbana-ag Huba-Huba Festival is held in late April around the founding anniversary, with street dancing and a barangay showdown."
+      },
+      {
+        "question": "Can I combine Hinoba-an with Sipalay?",
+        "answer": "Yes. Sipalay City is about 18 kilometers north, so many travelers base in one and day trip to the other."
+      }
+    ],
+    "tags": ["Beaches", "Caves", "World War II", "Tuna", "Southern Negros"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hinoba-an",
+      "https://www.philatlas.com/visayas/r06/negros-occidental/hinoba-an.html",
+      "https://www.gmanetwork.com/news/lifestyle/travel/906174/hinoba-an-negros-occidental-nature-history-adventure-summer-trip/story",
+      "https://www.sunstar.com.ph/bacolod/lifestyle/hinoba-ans-natural-treasures",
+      "https://www.sunstar.com.ph/bacolod/lifestyle/hinoba-an-renews-hope-at-60",
+      "https://visayandailystar.com/pagbana-ag-huba-huba-festival-celebrated-in-hinoba-an/",
+      "https://showcaves.com/english/ph/caves/Ubong.html"
+    ]
+  },
+  {
+    "psgc": "064513000",
+    "town": "Ilog",
+    "province": "Negros Occidental",
+    "thin": true,
+    "lede": "Ilog is one of the oldest towns on Negros, a fishing and farming municipality on the southwest coast named after the river that wraps around it. Most visitors come for oysters, served by the basketful during the March festival.",
+    "summary": [
+      "Founded in 1584, Ilog is counted as the second-oldest settlement on Negros after Binalbagan and was the first capital of the Spanish-era district of Negros.",
+      "There are few built attractions; the river, the old parishes and the March festival are the reasons to come.",
+      "The Kisi-Kisi Festival peaks on March 25, and its opening day includes the Talaba Festival, a free oyster feast on long bamboo tables.",
+      "It is about 96 kilometers south of Bacolod, right next to Kabankalan City, which has more places to stay."
+    ],
+    "why": "Ilog is the place to eat oysters where they are grown and to see a town whose name and story come from the Hilabangan River. Its March festival turns a quiet municipality into one of the liveliest spots in southern Negros for a few days.",
+    "when": "Plan around the Kisi-Kisi Festival in the last week of March, and be there on opening day for the oyster feast. The drier months from about December to May are easier for river and coastal walks.",
+    "where_to_base": "Sleep in Kabankalan City next door, which has pension houses and a Ceres terminal, and visit Ilog as a half-day trip.",
+    "who": "Food travelers chasing oysters and seafood, and history readers curious about the Spanish-era beginnings of Negros.",
+    "spots": [
+      {
+        "name": "Hilabangan River (Ilog River)",
+        "type": "river",
+        "desc": "The river that gave the town its name: ilog is Tagalog for river, a word said to have come from a Tagalog guide traveling with the Spanish. It loops around the town on its way to the sea and is often described as the longest river on Negros.",
+        "tip": "Walk the riverbank near the poblacion in the late afternoon, and stay away from the water after heavy rain when it runs high and brown.",
+        "photo_query": "Hilabangan River Ilog Negros Occidental"
+      },
+      {
+        "name": "St. John the Baptist Parish Church",
+        "type": "church",
+        "desc": "The Catholic parish on Burgos Street in the poblacion, under the Diocese of Kabankalan, with its feast on June 24. The town fiesta itself honors the Señor Santo Niño, credited in local lore with scaring off Moro raiders.",
+        "tip": "Visit on a weekday morning and confirm Mass times with the parish before going.",
+        "photo_query": "St. John the Baptist Church Ilog Negros Occidental"
+      },
+      {
+        "name": "Our Lady of the Immaculate Conception Church, Dancalan",
+        "type": "church",
+        "desc": "Barangay Dancalan, called Jima before the Spanish came, is where the Augustinians set up a mission in 1584, making it one of the earliest church foundations on Negros along with Binalbagan and Tanjay. No colonial church survives; the present concrete church has a deep eave over its entrance, a simple belfry on twin columns and geometric glass in its pediment.",
+        "tip": "Come on December 8, the feast day, to see the parish at its fullest.",
+        "photo_query": "Dancalan Church Ilog Negros Occidental"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Talaba (oysters)",
+        "desc": "Ilog is known for large oysters from its coastal waters, usually steamed and eaten with spiced vinegar. The town's Talaba Festival has served thousands of kilos of them in a single day.",
+        "where": "The Talaba Festival in late March, and the town market"
+      },
+      {
+        "name": "Crabs, prawns and shrimp",
+        "desc": "The same creatures named in the Kisi-Kisi Festival are what local cooks put on the table, usually steamed, grilled or in sour soups.",
+        "where": "Carinderias and the public market"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Kisi-Kisi Festival",
+        "when": "March 25, with events through the last week of March",
+        "desc": "Kisi-kisi is a Hiligaynon word for the quick darting of fish, prawns, crabs and shrimps. Barangays compete in street dancing in shell-trimmed costumes with baskets and fishing nets, after a Sinulog re-enactment of how the Santo Niño saved the town from pirates."
+      },
+      {
+        "name": "Talaba Festival",
+        "when": "Opening day of the Kisi-Kisi Festival, late March",
+        "desc": "An eat-all-you-can oyster feast, with freshly steamed oysters laid out for the public on a long bamboo table."
+      }
+    ],
+    "history": {
+      "heading": "A river town older than most of Negros",
+      "body": "Augustinian friars Gerónimo Marín and Francisco Bustos founded Ilog on May 16, 1584, which makes it the second-oldest settlement on Negros after Binalbagan. Most early settlers came from Panay, and in the 1700s the town served as the first capital of the Spanish military district of Negros before the seat moved to Himamaylan and later to Bacolod.\n\nMoro raids hit this coast often. Local lore says that during one raid an image of the Santo Niño appeared in rays of light over the old church and frightened the raiders away, and the town has kept the Santo Niño as its patron since. Kabankalan, now a city, was part of Ilog until 1907.",
+      "source": "https://en.wikipedia.org/wiki/Ilog,_Negros_Occidental"
+    },
+    "getting_there": {
+      "intro": "Ilog sits on the southwest coast of Negros Occidental, about 96 kilometers south of Bacolod and just past Kabankalan City.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By Ceres bus from Bacolod",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Buses bound for Kabankalan, Sipalay or Hinoba-an leave the Bacolod South Terminal through the day; tell the conductor you are getting off at Ilog."
+        },
+        {
+          "icon": "car",
+          "title": "From Kabankalan City",
+          "subtitle": "about 15 to 20 minutes",
+          "detail": "Jeepneys and buses heading south from Kabankalan pass through Ilog on the national highway."
+        }
+      ],
+      "footer": "Tricycles get around the poblacion and out to Dancalan."
+    },
+    "local_tip": "If oysters are the point of the trip, time it for the festival's opening day, and book your room in Kabankalan ahead since the festival week fills it up.",
+    "faq": [
+      {
+        "question": "What is Ilog known for?",
+        "answer": "Oysters and history. It was founded in 1584 and was the first capital of Spanish-era Negros, and its Talaba Festival is the province's best-known oyster feast."
+      },
+      {
+        "question": "When is the Kisi-Kisi Festival?",
+        "answer": "It peaks on March 25, with activities through the last week of March. The free oyster feast is held on the opening day."
+      },
+      {
+        "question": "Where should I stay when visiting Ilog?",
+        "answer": "Kabankalan City next door has more pension houses and is the bus hub for the south, so most visitors sleep there and spend a half day in Ilog."
+      },
+      {
+        "question": "How do I get to Ilog from Bacolod?",
+        "answer": "Take a southbound Ceres bus from the Bacolod South Terminal toward Kabankalan, Sipalay or Hinoba-an. The trip takes about two to three hours."
+      }
+    ],
+    "tags": ["Oysters", "Festivals", "Spanish-era history", "River town"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ilog,_Negros_Occidental",
+      "https://savourilognon.blogspot.com/p/about-ilog.html",
+      "https://www.theoldchurches.com/?p=2372",
+      "https://www.theoldchurches.com/?p=2374",
+      "https://www.puertoparrot.com/articles/kisi-kisi-festival-eat-freshly-steamed-oysters-as-much-as-you-can",
+      "https://www.rappler.com/nation/visayas/oyster-feast-talaba-festival-negros-occidental-march-2024/"
+    ]
+  },
+  {
+    "psgc": "064514000",
+    "town": "Isabela",
+    "province": "Negros Occidental",
+    "thin": true,
+    "lede": "Isabela is an inland sugar town in southern Negros Occidental, near the border with Negros Oriental. Pilgrims know it for the steel cross on Holy Mountain, and the town has turned All Souls' Day into a festival of its own.",
+    "summary": [
+      "Holy Mountain, formerly Glory Hill, in Barangay Mansablay has a 45-foot steel cross raised in 1954 and 14 Stations of the Cross on the way up.",
+      "The climb takes about two hours; thousands make it on Good Friday, so pick another day if you want it quiet.",
+      "The Tigkalalag Festival runs from October 31 to November 2, built around All Saints' and All Souls' Days.",
+      "Limalima Falls is a local swimming spot reached over rough roads; ask in the barangay for a guide.",
+      "The town is about 71 kilometers from Bacolod via Hinigaran and has very few places to stay."
+    ],
+    "why": "Isabela gives you a long, steady climb to a hilltop cross with wide views over the sugar plains, plus a festival built around the days of the dead. It works as a day stop for travelers moving along the south road.",
+    "when": "The drier months from about December to May are best for the Holy Mountain climb; rain is heaviest from June to August. Holy Week, especially Good Friday, brings huge crowds, and the town fills again from October 31 to November 2 for Tigkalalag.",
+    "where_to_base": "Isabela has few lodgings, so most visitors come on a day trip from Bacolod or stay in Kabankalan City to the south.",
+    "who": "Pilgrims, hikers who want a steady hill climb, and travelers curious about local festivals.",
+    "spots": [
+      {
+        "name": "Holy Mountain (Glory Hill)",
+        "type": "mountain",
+        "desc": "A hill in Sitio Mantuhod, Barangay Mansablay, topped by a 45-foot steel cross erected on May 3, 1954. It was designed by the American engineer John Dumas, who worked with the Binalbagan-Isabela Sugar Company, and 14 Stations of the Cross line the cemented steps and steep paths to a summit with a wide view of the countryside.",
+        "tip": "Allow about two hours up, start early to beat the midday heat and carry water; on Good Friday expect the trail to be packed with pilgrims.",
+        "photo_query": "Glory Hill cross Isabela Negros Occidental"
+      },
+      {
+        "name": "Limalima Falls",
+        "type": "waterfall",
+        "desc": "A waterfall in Barangay Limalima with cool, clear water for a swim, reached by a trail through farmland and greenery. It is not a developed resort, so expect few facilities.",
+        "tip": "Hire a habal-habal from the town proper and ask locals in the barangay to show you the trailhead; the road turns rough where the pavement ends.",
+        "photo_query": "Limalima Falls Isabela Negros Occidental"
+      },
+      {
+        "name": "San Nicolas de Tolentino Parish Church",
+        "type": "church",
+        "desc": "The town's Catholic parish on Regalado Street, established by the Augustinian Recollects in 1861 together with the pueblo of Isabela. It belongs to the Diocese of Kabankalan, and its feast is on September 10.",
+        "tip": "Drop by before or after the Holy Mountain climb; weekday mornings are quietest.",
+        "photo_query": "San Nicolas de Tolentino Church Isabela Negros Occidental"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Piaya",
+        "desc": "Flat, unleavened bread filled with muscovado sugar and toasted on a griddle, the best-known pasalubong of sugar-growing Negros Occidental. Bakeries across the province make it fresh in the morning.",
+        "where": "Bakeries in the poblacion"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Tigkalalag Festival",
+        "when": "October 31 to November 2",
+        "desc": "Launched on All Souls' Day in 2008, the festival takes its name from the Negrense word for All Souls' Day and honors both the dead and the living, with street dancing, a pageant and dance showcases. Its street dance has won at the Panaad sa Negros Festival in Bacolod."
+      }
+    ],
+    "history": {
+      "heading": "A Recollect pueblo in the sugar hills",
+      "body": "Isabela takes its name from Queen Isabella II of Spain, and the Augustinian Recollects organized the parish and pueblo in 1861. The town grew with the sugar industry of southern Negros, and its hilltop cross on Glory Hill went up in 1954, designed by an American engineer from the Binalbagan-Isabela Sugar Company.\n\nIn 1951 the barrios of Magallon, Odiong and Guinpanaan were separated from Isabela to form the town of Magallon, renamed Moises Padilla in 1957. The World War II pilot Lt. Cesar Basa is counted among Isabela's notable sons.",
+      "source": "https://en.wikipedia.org/wiki/Isabela,_Negros_Occidental"
+    },
+    "getting_there": {
+      "intro": "Isabela lies inland in southern Negros Occidental, about 71 kilometers from Bacolod by way of Hinigaran or 80 kilometers by way of La Castellana.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By Ceres bus from Bacolod",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Take a southbound bus from the Bacolod South Terminal that passes Isabela, or ride to Hinigaran or Binalbagan and transfer to a jeepney inland."
+        }
+      ],
+      "footer": "Tricycles serve the town proper, and habal-habal drivers go out to Mansablay and Limalima."
+    },
+    "local_tip": "For Holy Mountain, ask a habal-habal driver in the town proper to take you to the start of the trail in Sitio Mantuhod and arrange a pickup time for the way down.",
+    "faq": [
+      {
+        "question": "How long is the climb up Holy Mountain?",
+        "answer": "About two hours to the 45-foot cross at the top, on cemented steps and steep paths past 14 Stations of the Cross. Start early and bring water."
+      },
+      {
+        "question": "When is the Tigkalalag Festival?",
+        "answer": "From October 31 to November 2 each year, around All Saints' and All Souls' Days, with the street dance competition on November 2."
+      },
+      {
+        "question": "Is Isabela worth an overnight stay?",
+        "answer": "Most travelers treat it as a day trip, since lodging is limited. Kabankalan City or Bacolod make better bases."
+      },
+      {
+        "question": "Is Holy Mountain crowded during Holy Week?",
+        "answer": "Yes. Thousands of pilgrims climb on Good Friday, so go on another day if you want a quiet walk."
+      }
+    ],
+    "tags": ["Pilgrimage", "Hill climb", "Festivals", "Waterfalls"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Isabela,_Negros_Occidental",
+      "https://www.dailyguardian.com.ph/blog/15000-devotees-flock-to-glory-hill-on-good-friday",
+      "https://ptvnews.ph/20000-to-visit-holy-mountain-in-southern-negros/",
+      "https://www.sunstar.com.ph/more-articles/tigkalalag-festival-a-celebration-of-life-thanksgiving",
+      "https://vismin.ph/?p=36417",
+      "https://theoldchurches.com/?p=2420"
+    ]
+  },
+  {
+    "psgc": "064515000",
+    "town": "Kabankalan City",
+    "province": "Negros Occidental",
+    "thin": false,
+    "lede": "Kabankalan is the transport and trading hub of southern Negros Occidental and the seat of its own diocese. Travelers stop here for Mag-aso Falls, the hilltop views at Balicaocao and the January Sinulog.",
+    "summary": [
+      "Ceres buses run every half hour or so from Bacolod, about 90 to 100 kilometers north, and the city links to Dumaguete over the Kabankalan-Mabinay road.",
+      "Mag-aso Falls, about 18 kilometers from the center, sits in a city-run camp with a pool fed by the falls and about a hundred steps down to the water.",
+      "Balicaocao Highland Resort in Barangay Orong looks over Kabankalan, Himamaylan and the coast, best at sunset.",
+      "The Sinulog de Kabankalan in January honors the Santo Niño and reached its 50th year in 2026.",
+      "The city has pension houses and a resort hotel, which makes it a practical overnight stop between Bacolod and Sipalay or Dumaguete."
+    ],
+    "why": "Kabankalan puts a waterfall, a mountain viewpoint and a new cathedral within a short ride of the bus terminal. It is also where the south road splits toward Sipalay and Dumaguete, so it is an easy night on a longer Negros loop.",
+    "when": "Come in the drier months from about December to May for the falls and the views; after heavy rain the river at Mag-aso runs brown. January brings the Sinulog de Kabankalan, when the city is at its busiest.",
+    "where_to_base": "Stay in the city proper near the Ceres terminal and the public market, where pension houses and eateries are close together.",
+    "who": "Road trippers crossing southern Negros, families who want an easy waterfall, and festival goers in January.",
+    "spots": [
+      {
+        "name": "Mag-aso Falls",
+        "type": "waterfall",
+        "desc": "Twin falls in Sitio Dug-anon, Barangay Oringao, inside the Mag-aso Leisure Camp, a city eco-park that opened in 2006 and reopened after renovation in December 2021. The name comes from the Hiligaynon aso, smoke, for the mist the falls throw up; about a hundred cement and steel steps with railings lead down to the falls, and a swimming pool fed by the falls sits at the top.",
+        "tip": "Ride a jeepney toward Mabinay from the public market, get off at Bangga Mag-aso and take a habal-habal in; arrange your ride back, since few wait at the camp.",
+        "photo_query": "Mag-aso Falls Kabankalan"
+      },
+      {
+        "name": "Balicaocao Highland Resort (Balicaocao Eco-Park)",
+        "type": "viewpoint",
+        "desc": "A city-run eco-park in Sitio Balicaocao, Barangay Orong, about 9 kilometers from the city proper, developed in 1997 on a former watershed. It has cottages, a function hall and a pool, and on clear days you can see Kabankalan, Himamaylan and neighboring towns down to the coast, with sunsets and city lights after dark.",
+        "tip": "Tricycles make regular trips up until about 5 PM, so plan your way back or bring your own car; you can cook your own food at the cottages.",
+        "photo_query": "Balicaocao Kabankalan view"
+      },
+      {
+        "name": "Cathedral of St. Francis Xavier (Kabankalan Cathedral)",
+        "type": "church",
+        "desc": "The new seat of the Diocese of Kabankalan in Hacienda Clementina, Barangay Talubangi, built from 2013 and consecrated on September 8, 2022. It has a central dome, twin bell towers and a long nave lit by stained glass, and it was solemnly dedicated in December 2025.",
+        "tip": "It stands outside the old center, so take a tricycle and pair it with the Santo Niño Shrine downtown.",
+        "photo_query": "St. Francis Xavier Cathedral Kabankalan"
+      },
+      {
+        "name": "Santo Niño Shrine",
+        "type": "church",
+        "desc": "The Diocesan Shrine and Parish of Señor Santo Niño in the city proper, built and inaugurated in December 1935 with help from sugar hacenderos. It served as the cathedral from 1987 until the new cathedral opened and remains the center of the Santo Niño devotion behind the Sinulog.",
+        "tip": "Visit during the January Sinulog for the Masses and candle-lighting, or on a weekday for a quieter look.",
+        "photo_query": "Santo Niño Shrine Kabankalan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Chicken inasal",
+        "desc": "Negros Occidental's grilled chicken, marinated in vinegar, calamansi and spices and basted with annatto oil. Inasal grills are easy to find around the city center.",
+        "where": "Inasal eateries in the city proper"
+      },
+      {
+        "name": "Piaya",
+        "desc": "The province's muscovado-filled flatbread, a standard pasalubong for the bus ride home.",
+        "where": "Bakeries and pasalubong stalls near the terminal"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Sinulog de Kabankalan",
+        "when": "January, with the main celebration usually on the third Sunday",
+        "desc": "A festival for the Santo Niño that recalls the town's conversion to Christianity and the belief that the Holy Child protected its people from pirates. Masses and candle-lighting are followed by parades and street dancing in the city center; 2026 marked its 50th year."
+      }
+    ],
+    "history": {
+      "heading": "Named for the bangkal tree",
+      "body": "Kabankalan takes its name from the bangkal tree that once grew thickly here. It appears in a 1630 document as the center of an encomienda, joined the revolution against Spain on November 7, 1898, and was separated from Ilog to become its own municipality in 1907.\n\nThe Japanese made it a garrison town in World War II, and two sugar mills went up after the war. Kabankalan became a city on August 2, 1997, under Republic Act No. 8297, and is now the economic center of southern Negros Occidental.",
+      "source": "https://en.wikipedia.org/wiki/Kabankalan"
+    },
+    "getting_there": {
+      "intro": "Kabankalan is on the main highway of southern Negros Occidental, reached by bus from Bacolod, Dumaguete or Sipalay.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By Ceres bus from Bacolod",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Buses leave the Bacolod South Terminal about every 30 minutes and end at Kabankalan's own Ceres terminal."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Dumaguete",
+          "subtitle": "about 114 kilometers",
+          "detail": "Ceres buses cross the island on the Kabankalan-Mabinay road from Dumaguete."
+        }
+      ],
+      "footer": "Tricycles cover the city, jeepneys toward Mabinay pass the Mag-aso turnoff, and buses continue south to Ilog, Sipalay and Hinoba-an."
+    },
+    "local_tip": "Do Mag-aso Falls in the morning and Balicaocao in the late afternoon; you get the falls before the cottages fill and the hilltop at sunset.",
+    "faq": [
+      {
+        "question": "How do I get to Mag-aso Falls from Kabankalan?",
+        "answer": "Take a jeepney toward Mabinay from the public market, get off at Bangga Mag-aso in Oringao and ride a habal-habal to the camp. By car it is about 15 minutes from the city proper."
+      },
+      {
+        "question": "When is the Sinulog de Kabankalan?",
+        "answer": "Every January, with the main celebration usually on the third Sunday. Expect Masses, parades and street dancing in the city center."
+      },
+      {
+        "question": "Is Kabankalan good for families?",
+        "answer": "Yes. Mag-aso has a pool fed by the falls for children who should not swim in the river, and Balicaocao has cottages and a pool with a view."
+      },
+      {
+        "question": "How many days should I spend in Kabankalan?",
+        "answer": "One full day covers the falls, Balicaocao and the two churches, and an overnight stay sets you up for Sipalay or Dumaguete the next morning."
+      }
+    ],
+    "tags": ["Waterfalls", "Viewpoints", "Sinulog", "Transport hub", "Churches"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kabankalan",
+      "https://en.wikipedia.org/wiki/Kabankalan_Cathedral",
+      "https://en.wikipedia.org/wiki/Santo_Ni%C3%B1o_Shrine",
+      "https://archives.visayandailystar.com/2014/June/16/topstory5.htm",
+      "https://suroy.ph/mag-aso-falls-kabankalan/",
+      "https://touristangpobre.blogspot.com/2017/10/balicaocao-highland-resort.html",
+      "https://www.negrosseasonofculture.com/2026/01/festivals-sinulog-de-kabankalan.html",
+      "https://en.wikivoyage.org/wiki/Kabankalan"
+    ]
+  },
+  {
+    "psgc": "064516000",
+    "town": "La Carlota City",
+    "province": "Negros Occidental",
+    "thin": false,
+    "lede": "La Carlota is a landlocked sugar city between Bacolod and the slopes of Kanlaon, known for its brick-and-coral church and the drumbeat of the Pasalamat Festival. Its old mills, smokestack and steam locomotive tell the story of Negros sugar in one short loop.",
+    "summary": [
+      "It is about 43 kilometers from Bacolod, roughly an hour by road, so it works as a day trip.",
+      "The Church of Our Lady of Peace, begun in the 1870s with Silay bricks and Guimaras coral stone, carries a national historical marker.",
+      "The Pasalamat Festival in the last week of April is driven by the Sambita beat, played on bamboo, cowhide and agogo bells.",
+      "Sugar heritage stops include the Central Azucarera de La Carlota, the Iron Dinosaur locomotive and an old muscovado mill chimney in Barangay Batuan.",
+      "Guintubdan, the upland nature camp and old Kanlaon trailhead in Barangay Ara-al, lies within about six kilometers of the crater; it was evacuated during the 2024 to 2026 eruptions, and summit climbs are not allowed."
+    ],
+    "why": "La Carlota shows the sugar industry from its muscovado days to the big central, with a heritage church and city hall at the center of it all. In late April the whole city moves to its own festival beat.",
+    "when": "Visit in the drier months from about December to May, and aim for the last week of April for the Pasalamat Festival. Check the Kanlaon alert level before any trip toward the uplands.",
+    "where_to_base": "Most visitors stay in Bacolod and come for the day. If you stay overnight, keep to the poblacion near the church and city hall.",
+    "who": "Heritage and church lovers, festival goers and anyone interested in the history of Negros sugar.",
+    "spots": [
+      {
+        "name": "Church of Our Lady of Peace (Nuestra Señora de la Paz)",
+        "type": "church",
+        "desc": "The parish was founded in 1876, and Fr. Andres Torres soon began a stone church of red bricks from Silay and white coral stone from Guimaras. Work stopped during the 1898 revolution and dragged on for lack of funds until the church was blessed in 1936; its Romanesque front, with columns set into thick brick and coral walls, is rare in the region, and it received a national historical marker in 2001.",
+        "tip": "It stands on La Paz Street beside City Hall, so see both on one walk through the poblacion.",
+        "photo_query": "Our Lady of Peace Church La Carlota"
+      },
+      {
+        "name": "Central Azucarera de La Carlota and the Iron Dinosaur",
+        "type": "heritage",
+        "desc": "The city's large sugar central, dating to around 1918, anchors the milling district that shaped La Carlota. A black 1920s Baldwin steam locomotive, nicknamed the Iron Dinosaur, stands along the highway on the city's west side as a welcome marker.",
+        "tip": "The central is a working mill, so view it from outside unless you have arranged a visit; the locomotive is a quick roadside stop.",
+        "photo_query": "La Carlota steam locomotive Iron Dinosaur"
+      },
+      {
+        "name": "Muscovado Mill Chimney, Hacienda Canman-ug",
+        "type": "heritage",
+        "desc": "A brick chimney and the remains of a muscovado sugar mill in Barangay Batuan, older than the central and dated by one source to 1910. The mill ran on a steam engine made in Glasgow in 1883, and the sugar smokestacks of Negros Occidental have been declared Important Cultural Properties.",
+        "tip": "It stands on hacienda land, so ask permission before walking in; morning light is best for photos.",
+        "photo_query": "La Carlota muscovado mill chimney"
+      },
+      {
+        "name": "La Carlota City Hall (Presidencia)",
+        "type": "heritage",
+        "desc": "The seat of city government, built in 1934, with a historical marker on the city's past, including its old name of Mangkas. It faces the poblacion beside the heritage church.",
+        "tip": "Read the marker on a weekday, then cross to the church.",
+        "photo_query": "La Carlota City Hall"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Piaya",
+        "desc": "Flatbread filled with muscovado sugar, the classic sweet of a province built on cane. It makes sense to buy a pack in a city where the old muscovado mill still stands.",
+        "where": "Bakeries in the poblacion"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Pasalamat Festival",
+        "when": "Last week of April, often running into early May",
+        "desc": "Pasalamat is Hiligaynon for thanksgiving, for good harvests and the year's blessings. Started in 1979, it is known for the Sambita beat composed by a former mayor, played on bamboo, cowhide and agogo bells, with a festival dance and float parade, a rhythm competition and the Pasalamat Queen."
+      }
+    ],
+    "history": {
+      "heading": "From Simancas to sugar city",
+      "body": "The area was first a farming settlement called Simancas on the Candaguit River, a name local tradition links to Mangkas, a Negrito warrior who defended the community. It was a barrio of San Enrique until 1871, and its new name is credited to Carlota, the charitable wife of a Spanish official.\n\nThe parish dates to 1876, and sugar shaped everything after: first muscovado mills, then the large central and the La Granja model farm founded by royal decree in 1881. The city is also remembered for the resistance led by Papa Isio in the early 1900s and became a chartered city on June 19, 1965.",
+      "source": "https://en.wikipedia.org/wiki/La_Carlota,_Negros_Occidental"
+    },
+    "getting_there": {
+      "intro": "La Carlota is south of Bacolod in the sugar plains below Kanlaon, about 43 kilometers by road.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or jeepney from Bacolod",
+          "subtitle": "about 1 hour",
+          "detail": "Ceres buses and jeepneys from Bacolod's south-bound terminals run to La Carlota by way of Bago and Ma-ao."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Bacolod",
+          "subtitle": "about 1 hour",
+          "detail": "Drive south through Murcia's Kansilayan area to Ma-ao in Bago, then on to La Carlota."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion and can take you out to the locomotive and Batuan."
+    },
+    "local_tip": "Do not head up to Guintubdan or any Kanlaon trail without checking PHIVOLCS and the city first; the volcano was at Alert Level 2 with frequent ash emissions in late 2026, and the four-kilometer permanent danger zone is closed to everyone.",
+    "faq": [
+      {
+        "question": "When is the Pasalamat Festival?",
+        "answer": "In the last week of April, sometimes running into the first days of May. The festival dance parade and arena competition are usually on the final weekend."
+      },
+      {
+        "question": "Can I climb Mount Kanlaon from La Carlota?",
+        "answer": "Not while the volcano is on alert. The summit is inside the four-kilometer permanent danger zone, which is off-limits, and the Guintubdan area was evacuated during the recent eruptions."
+      },
+      {
+        "question": "Is La Carlota a good day trip from Bacolod?",
+        "answer": "Yes. It is about an hour away, and the church, city hall, locomotive and old mill chimney fit in half a day."
+      },
+      {
+        "question": "What makes the La Carlota church special?",
+        "answer": "Its Romanesque front of Silay red brick and Guimaras coral stone, begun in the 1870s and blessed in 1936, is rare in the region and carries a national historical marker."
+      }
+    ],
+    "tags": ["Sugar heritage", "Churches", "Festivals", "Day trip from Bacolod"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/La_Carlota,_Negros_Occidental",
+      "https://www.negrosseasonofculture.com/2021/05/lacarlota.html",
+      "https://www.sunstar.com.ph/more-articles/la-carlota-celebrating-35th-pasalamat-festival",
+      "https://www.sunstar.com.ph/bacolod/la-carlota-city-celebrates-42nd-pasalamat-festival",
+      "https://negrosislandadventure.blogspot.com/2014/11/lets-go-la-carlota.html",
+      "https://www.ticcihphilippines.org/2020/11/la-carlota-smokestack-and-muscovado-mill.html",
+      "https://mb.com.ph/2025/08/14/61-kanlaon-displaced-families-return-home",
+      "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/16/kanlaon-volcano-emits-ash-anew-on-nov-16-alert-level-2-remains"
+    ]
+  },
+  {
+    "psgc": "064517000",
+    "town": "La Castellana",
+    "province": "Negros Occidental",
+    "thin": false,
+    "lede": "La Castellana is a farming town at the foot of Kanlaon Volcano, with cold springs, river pools and sugarcane and banana fields. It is famous across Negros for Bailes de Luces, a festival of dancers lit up in the dark.",
+    "summary": [
+      "It is about 65 kilometers from Bacolod, roughly one and a half to two hours by road.",
+      "Caduhada Spring Resort in Barangay Cabacungan has cold, clear spring water and is the town's best-known swimming spot.",
+      "Bailes de Luces runs from December 30 to January 5, with the competition of light-costumed dancers on January 5.",
+      "Kanlaon is close: upland barangays such as Sag-ang, Mansalanao, Masulog, Biak-na-Bato and Cabagnaan were evacuated during the 2024 to 2025 eruptions, and families in one barangay had to leave again after an eruption in February 2026.",
+      "Stick to the lowland spots, never enter the permanent danger zone, and check the alert level before going uphill."
+    ],
+    "why": "La Castellana has cold springs and river spots that see few outsiders, all under the cone of Kanlaon. Its New Year festival of lights is one of the most distinct shows in the province.",
+    "when": "Come between about December and May for clearer springs and drier trails, and plan around December 30 to January 5 for Bailes de Luces. Avoid the uplands whenever PHIVOLCS reports rising activity at Kanlaon.",
+    "where_to_base": "Most visitors base in Bacolod or La Carlota and come for the day; during the festival, look for rooms in the poblacion early.",
+    "who": "Spring and river swimmers, festival goers and travelers who want rural Negros away from the coast.",
+    "spots": [
+      {
+        "name": "Caduhada Spring Resort (Mambangon Spring)",
+        "type": "spring",
+        "desc": "A spring resort in Sitio Mambangon, Barangay Cabacungan, with cold, clean water that also supplies the nearby barangay. The name Mambangon comes from bangon, to rise, for the water welling up from the ground.",
+        "tip": "Go on a weekday morning, when the pools are clearest and least crowded, and bring your own food.",
+        "photo_query": "Caduhada Spring La Castellana"
+      },
+      {
+        "name": "Calangag Natural Spring and Falls",
+        "type": "waterfall",
+        "desc": "A secluded spring and waterfall with blue water surrounded by tall trees, visited mostly by trekkers. Reaching it takes a long hike.",
+        "tip": "Hire a local guide in the barangay, start early and skip it after heavy rain, when trails turn muddy and streams rise.",
+        "photo_query": "Calangag Falls La Castellana"
+      },
+      {
+        "name": "Puso River",
+        "type": "river",
+        "desc": "A river in Barangay Puso known for a large rock formation on its bank and green surroundings. Locals cross on rafts when the current is calm.",
+        "tip": "Ask about the river level before going; rafts run only when the water is not raging.",
+        "photo_query": "Puso River La Castellana"
+      },
+      {
+        "name": "Shrine of San Vicente Ferrer",
+        "type": "church",
+        "desc": "The town's shrine to St. Vincent Ferrer, under the Diocese of Kabankalan, whose feast on April 5 draws devotees from around the area.",
+        "tip": "Visit outside the feast day if you want a quiet look inside.",
+        "photo_query": "San Vicente Ferrer Shrine La Castellana"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Saba and other bananas",
+        "desc": "Bananas are one of the town's main crops alongside sugarcane and rice, and La Castellana has held a Banana Festival. Fresh bunches and banana snacks are easy to find.",
+        "where": "The public market and roadside stalls"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Bailes de Luces",
+        "when": "December 30 to January 5, with the main competition on January 5",
+        "desc": "Spanish for dances of lights. Started in 2000 with sulo torches, it now has troupes in light-studded costumes dancing to a Latin beat in the dark, and its dancers have performed at Cebu's Sinulog and in South Korea."
+      }
+    ],
+    "history": {
+      "heading": "Lapak, haciendas and a Madrid boulevard",
+      "body": "Local tradition says the first settlers came from Marayo, now Pontevedra, and called their village Lapak. In the Spanish period, haciendas and sugar plantations drew workers and traders, and the town was later named after the Paseo de la Castellana in Madrid, reportedly for its similar greenery.\n\nLa Castellana became a municipality on January 1, 1918, and Bailes de Luces capped its centennial in 2018. Living at the foot of Kanlaon has meant evacuations in recent years, as eruptions from 2024 onward sent ash and mudflows toward its upland barangays.",
+      "source": "https://en.wikipedia.org/wiki/La_Castellana,_Negros_Occidental"
+    },
+    "getting_there": {
+      "intro": "La Castellana lies inland southeast of Bacolod, about 65 kilometers by road and 22 kilometers from Pontevedra.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or jeepney from Bacolod",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Take a bus or jeepney from Bacolod's south-bound terminals toward La Carlota and La Castellana."
+        },
+        {
+          "icon": "car",
+          "title": "By car via La Carlota",
+          "subtitle": "about 1.5 hours",
+          "detail": "Drive south to La Carlota and continue inland to the La Castellana poblacion."
+        }
+      ],
+      "footer": "Tricycles and habal-habal reach the springs and river barangays from the poblacion."
+    },
+    "local_tip": "Kanlaon was at Alert Level 2 with frequent ash emissions in late 2026; do not go up the volcano's slopes or past any barangay checkpoint, and keep to Cabacungan, Puso and the poblacion.",
+    "faq": [
+      {
+        "question": "When is Bailes de Luces?",
+        "answer": "From December 30 to January 5, with the dance competition of light-costumed troupes on the night of January 5."
+      },
+      {
+        "question": "Is it safe to visit La Castellana with Kanlaon active?",
+        "answer": "The lowland poblacion and the springs in Cabacungan and Puso are well away from the crater, but upland barangays have been evacuated during eruptions. Check PHIVOLCS bulletins and never enter the permanent danger zone."
+      },
+      {
+        "question": "Can I climb Mount Kanlaon from La Castellana?",
+        "answer": "No. Summit climbs are not allowed while the volcano is on alert, since the summit lies inside the four-kilometer permanent danger zone."
+      },
+      {
+        "question": "What is the best swimming spot in La Castellana?",
+        "answer": "Caduhada Spring Resort in Barangay Cabacungan, with cold spring-fed pools. Calangag Spring and Falls is wilder but needs a long hike and a guide."
+      }
+    ],
+    "tags": ["Springs", "Festival of lights", "Kanlaon", "Rural Negros"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/La_Castellana,_Negros_Occidental",
+      "https://vismin.ph/?p=6187",
+      "https://www.sunstar.com.ph/more-articles/bailes-de-luces-a-celebration-of-hope",
+      "https://watchmendailyjournal.com/2023/12/18/la-castellanas-bailes-de-luces-illuminating-christmas-spirit",
+      "https://gcatholic.org/churches/asia-east/58820",
+      "https://mb.com.ph/2026/02/27/23-families-in-negros-occidental-flee-kanlaon",
+      "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/16/kanlaon-volcano-emits-ash-anew-on-nov-16-alert-level-2-remains"
+    ]
+  },
+  {
+    "psgc": "064518000",
+    "town": "Manapla",
+    "province": "Negros Occidental",
+    "thin": false,
+    "lede": "Manapla is a small sugar town on the north coast of Negros Occidental, an hour from Bacolod. It holds one of the province's most photographed places, the Chapel of the Cartwheels at Hacienda Rosalia, and it is where Negros goes for warm puto.",
+    "summary": [
+      "Hacienda Rosalia, the Gaston family's 1930s house where Oro, Plata, Mata was filmed, is a private home; talk to the caretaker before visiting.",
+      "The Chapel of the Cartwheels, built in the 1960s for farm workers, is walled with old carabao cartwheels and still holds Masses.",
+      "Manapla puto and pinasugbo are sold around the rotunda and at the highway crossing, best bought warm in the morning.",
+      "The San Roque fiesta and Manang Pula Festival fall around August 16, with street dancing and a lantern procession.",
+      "Gawahon Eco-Park is not in Manapla but in neighboring Victorias City, an easy pairing on the same day."
+    ],
+    "why": "Manapla packs sugar-era heritage, a one-of-a-kind chapel and a famous snack into a town you can cover in half a day. It is also an easy stop on the north road to Cadiz and San Carlos.",
+    "when": "The drier months from about December to May are best for the hacienda and the beach. Come in the third week of August for the San Roque fiesta and Manang Pula Festival.",
+    "where_to_base": "Base in Bacolod or Silay and visit Manapla as a day trip; there are a few seaside lodgings in town for those who want to stay.",
+    "who": "Heritage and film buffs, church lovers and food travelers collecting Negros pasalubong.",
+    "spots": [
+      {
+        "name": "Hacienda Rosalia (Gaston Mansion)",
+        "type": "heritage",
+        "desc": "The Gaston family's sugar hacienda, with a Victorian-style house from the 1930s where the 1982 film Oro, Plata, Mata was shot. The family traces its line to the Frenchman Yves Leopold Germain Gaston, credited as the first to produce cane sugar commercially in the province, and the grounds include a fountain, a windmill and a pool used as a hiding place in World War II.",
+        "tip": "This is a family home, so speak with the caretaker or contact the family before visiting, and take a tricycle from the highway junction.",
+        "photo_query": "Hacienda Rosalia Gaston Mansion Manapla"
+      },
+      {
+        "name": "Chapel of the Cartwheels",
+        "type": "church",
+        "desc": "A round chapel built in the 1960s by Msgr. Guillermo Gaston, known to his family as Gigi, for the hacienda's farm workers. Its walls are linked carabao cartwheels, its roof is shaped like a salakot, Christ hangs on a cartwheel instead of a cross, a boulder serves as the altar and a wooden lusong holds the holy water.",
+        "tip": "It sits across the field behind the Gaston Mansion; Masses are still held for farm families, so keep quiet if one is going on.",
+        "photo_query": "Chapel of the Cartwheels Manapla"
+      },
+      {
+        "name": "St. Roch Parish Church",
+        "type": "church",
+        "desc": "Manapla's Catholic parish began as a visita of Saravia, now E.B. Magalona, and became a parish by royal decree in 1891. The present church has three tall gables jutting forward between blue panels, a rose window framing the image of San Roque and an octagonal bell tower.",
+        "tip": "Come in the third week of August for the San Roque fiesta and its lantern-lit procession.",
+        "photo_query": "St. Roch Church Manapla"
+      },
+      {
+        "name": "Christ the King Parish Church (Iglesia Filipina Independiente)",
+        "type": "church",
+        "desc": "The Aglipayan parish church where Críspula Santillán de Gallo, the Manang Pula the town is named after, is buried. She was the wife of the first capitan municipal and an influential member of the Iglesia Filipina Independiente.",
+        "tip": "Ask at the parish office before going in outside service times.",
+        "photo_query": "Christ the King Aglipayan Church Manapla"
+      },
+      {
+        "name": "Balulan Beach",
+        "type": "beach",
+        "desc": "A simple public beach with cottages and sheds, used by local families for outings, with Panay visible across the water. It is better for a picnic than for swimming.",
+        "tip": "Bring your own food since the canteen has little stock, and add it to a tricycle loop with the hacienda.",
+        "photo_query": "Balulan Beach Manapla"
+      },
+      {
+        "name": "Manapla Crossing puto stalls",
+        "type": "market",
+        "desc": "Manapla puto, small steamed rice cakes, are sold fresh at stores around the rotunda and near Crossing Manapla on the national highway, where vendors also meet passing buses. Capulso, which claims to be the original maker, keeps its store at the crossing.",
+        "tip": "Buy in the morning when the puto is still warm, and eat it the same day.",
+        "photo_query": "Manapla puto"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Puto Manapla",
+        "desc": "Small, soft steamed cakes of rice flour and coconut milk, traditionally leavened with tuba and steamed in banana leaf. They are the town's signature and the reason many buses pause here.",
+        "where": "Stores at the rotunda and Crossing Manapla"
+      },
+      {
+        "name": "Pinasugbo",
+        "desc": "Thin slices of saba banana coated in caramelized sugar, often with sesame seeds, and sold in paper cones. Manapla is known for it alongside its puto.",
+        "where": "Pasalubong stores around the rotunda"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "San Roque Fiesta and Manang Pula Festival",
+        "when": "Around August 16, the feast of San Roque, in the third week of August",
+        "desc": "The town fiesta honors its patron, San Roque, and the festival tells the story of Manang Pula and early Manapla in street dancing, ending with a procession of the saint's image carried with lighted lanterns."
+      }
+    ],
+    "history": {
+      "heading": "The town named after Manang Pula",
+      "body": "Manapla takes its name from Críspula Santillán de Gallo, called Manang Pula, wife of Bernardo Gallo, the town's first capitan municipal; the name was later shortened. The settlement began as a visita of Saravia, now E.B. Magalona, became a town in the 1860s and a parish in 1891.\n\nSugar made the town. The Gaston family, descended from a Frenchman credited with the first commercial cane sugar in the province, built Hacienda Rosalia in the 1930s, and a family priest added the Chapel of the Cartwheels for its workers in the 1960s. The hacienda reached a national audience in 1982 as the setting of Oro, Plata, Mata.",
+      "source": "https://en.wikipedia.org/wiki/Manapla"
+    },
+    "getting_there": {
+      "intro": "Manapla is on the northern coastal highway of Negros Occidental, about 44 kilometers northeast of Bacolod.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By Ceres bus from Bacolod",
+          "subtitle": "about 1 hour",
+          "detail": "Northbound buses toward Cadiz, Sagay and San Carlos stop at Manapla; get off at the highway junction."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Bacolod",
+          "subtitle": "about 1 hour",
+          "detail": "Follow the north highway through Talisay, Silay, E.B. Magalona and Victorias."
+        }
+      ],
+      "footer": "Tricycles wait at the highway junction and can take you around the hacienda, the chapel and the beach."
+    },
+    "local_tip": "Hire one tricycle at the junction for a two-hour loop of the Gaston Mansion, the Chapel of the Cartwheels and Balulan Beach, and agree on the rate before you set off.",
+    "faq": [
+      {
+        "question": "Can you visit the Chapel of the Cartwheels?",
+        "answer": "Yes, it receives visitors and holds Masses for farm families. It is on private hacienda land behind the Gaston Mansion, so check with the caretaker when you arrive."
+      },
+      {
+        "question": "Where do I buy Manapla puto?",
+        "answer": "At the stores around the rotunda and at Crossing Manapla on the highway. Go in the morning for warm puto, and pick up pinasugbo while you are there."
+      },
+      {
+        "question": "Is Gawahon Eco-Park in Manapla?",
+        "answer": "No, it is in the uplands of neighboring Victorias City. Many travelers pair the two in one day from Bacolod."
+      },
+      {
+        "question": "How long do I need in Manapla?",
+        "answer": "Half a day covers the hacienda, the chapel, the churches and a puto stop."
+      }
+    ],
+    "tags": ["Sugar heritage", "Chapel of the Cartwheels", "Puto", "Day trip from Bacolod"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manapla",
+      "https://en.wikipedia.org/wiki/Hacienda_Rosalia",
+      "https://www.negrosseasonofculture.com/2022/04/chapel-of-the-cartwheels.html",
+      "https://benjielayug.com/?p=5505",
+      "https://touristangpobre.blogspot.com/2017/12/manapla-heritage-house-church-of-cart.html",
+      "https://www.theoldchurches.com/?p=3104",
+      "https://www.sunstar.com.ph/bacolod/opinion/pacete-san-roque-manang-pula-festival",
+      "https://ttraveltour.blogspot.com/2025/02/puto-manapla-taste-of-tradition-and.html"
+    ]
+  },
+  {
+    "psgc": "064519000",
+    "town": "Moises Padilla",
+    "province": "Negros Occidental",
+    "thin": true,
+    "lede": "Moises Padilla is an upland farming town in central Negros Occidental, known for livestock trading and clear views of Kanlaon Volcano. Its main draw for visitors is Kaitulari Ecopark, the first eco-tourism zone declared on Negros.",
+    "summary": [
+      "Kaitulari Ecopark in Barangay Guinpana-an offers river tubing, trail walks, camping and a lake that reflects Kanlaon.",
+      "The town calls itself the livestock capital of Negros Occidental, and traders from across the island come to its stockyard.",
+      "The Magayon Hinuptanan Festival in mid to late March brings carabao and horse races, a lechon festival and a nilaga food village.",
+      "It lies on the inland road between La Castellana and Isabela, about two hours from Bacolod, with very few lodgings."
+    ],
+    "why": "Moises Padilla shows a side of Negros built on cattle and farms rather than sugar alone, with Kanlaon looming over the fields. Kaitulari is a simple, green park for a day of river play.",
+    "when": "The drier months from about December to May give the clearest Kanlaon views and safer river conditions. Come in mid to late March for the Magayon Hinuptanan Festival.",
+    "where_to_base": "Day trip from La Carlota or Bacolod, or camp at Kaitulari if you bring your own gear.",
+    "who": "Families and groups who like camping and river tubing, and travelers interested in rural festivals.",
+    "spots": [
+      {
+        "name": "Kaitulari Ecopark",
+        "type": "park",
+        "desc": "A 30-hectare upland park in Barangay Guinpana-an, declared in 1998 as the first eco-tourism zone on Negros Island. Its name is short for Kay To Larry, Toto Larry's place, and visitors come for river trekking and tubing, trail hikes, boating, camping, tilapia fishing and birdwatching, with Lake Kasita mirroring Mount Kanlaon on clear days.",
+        "tip": "A concrete access road now reaches the park; go early in the morning for the clearest view of Kanlaon on the lake, and call ahead if you plan to camp.",
+        "photo_query": "Kaitulari Ecopark Moises Padilla"
+      },
+      {
+        "name": "Moises Padilla Municipal Stockyard",
+        "type": "market",
+        "desc": "The town's livestock yard, where cattle and other animals are traded and buyers come from across Negros. A small eatery for traders and visitors opened there in 2025.",
+        "tip": "Ask in the poblacion which day trading is busiest and arrive early in the morning.",
+        "photo_query": "Moises Padilla stockyard livestock"
+      },
+      {
+        "name": "Binalbagan River and Kanlaon views",
+        "type": "river",
+        "desc": "The Binalbagan River runs along the east side of town, and from the fields around the poblacion you can see the near-perfect cone of Kanlaon Volcano.",
+        "tip": "Look for Kanlaon early in the morning before clouds build, and keep out of the river after heavy rain.",
+        "photo_query": "Kanlaon Volcano from Moises Padilla"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Nilaga",
+        "desc": "Beef boiled slowly with vegetables into a clear, savory soup. In a town that trades cattle, it is the dish locals point to, and the festival now sets up a whole nilaga village.",
+        "where": "Carinderias in the poblacion and the festival's Nilaga-an Village"
+      },
+      {
+        "name": "Lechon",
+        "desc": "Whole roast pig, celebrated each March with its own lechon festival during the town fiesta.",
+        "where": "During the Magayon Hinuptanan Festival"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Magayon Hinuptanan Festival",
+        "when": "Mid to late March",
+        "desc": "The town's festival showcases its livestock industry with carabao and horse racing, a lechon festival, a nilaga food village beside the gym, an agro-trade fair and the search for a festival queen."
+      }
+    ],
+    "history": {
+      "heading": "Magallon becomes Moises Padilla",
+      "body": "The town was created in 1951 under Republic Act 631, which separated the barrios of Magallon, Odiong and Guinpanaan from Isabela. It was first called Magallon.\n\nIn 1957 it was renamed after Moises Padilla, a local politician who was tortured and killed by men linked to former provincial governor Rafael Lacson. Farming and livestock built the town's economy, and its stockyard became a trading point for cattle from across Negros.",
+      "source": "https://en.wikipedia.org/wiki/Moises_Padilla,_Negros_Occidental"
+    },
+    "getting_there": {
+      "intro": "Moises Padilla is inland in central Negros Occidental, beyond La Castellana on the road toward Isabela.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or jeepney from Bacolod",
+          "subtitle": "about 2 hours",
+          "detail": "Regular buses and utility vehicles run between Bacolod and Moises Padilla through La Carlota and La Castellana."
+        }
+      ],
+      "footer": "Tricycles and habal-habal go from the poblacion to Guinpana-an and Kaitulari."
+    },
+    "local_tip": "Kanlaon was still on alert in late 2026, so check PHIVOLCS before heading into the highland barangays, and stay out of the rivers if ash or heavy rain has fallen upstream.",
+    "faq": [
+      {
+        "question": "What is there to do in Moises Padilla?",
+        "answer": "Spend a day at Kaitulari Ecopark for river tubing, trails and camping, watch Kanlaon from the fields, and visit during the March festival for the races and food."
+      },
+      {
+        "question": "When is the Magayon Hinuptanan Festival?",
+        "answer": "In mid to late March each year, with carabao and horse races, a lechon festival and a nilaga food village."
+      },
+      {
+        "question": "Is Kaitulari good for families?",
+        "answer": "Yes. It has camping grounds, boating and tilapia fishing; supervise children closely during river tubing."
+      }
+    ],
+    "tags": ["Eco-park", "Livestock", "Kanlaon views", "Festivals"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Moises_Padilla,_Negros_Occidental",
+      "https://www.dailyguardian.com.ph/blog/dpwh-completes-concrete-road-to-negros-islands-first-declared-eco-tourism-zone",
+      "https://www.dailyguardian.com.ph/blog/moises-padilla-launches-magayon-hinuptanan-festival-2024",
+      "https://negrosnowdaily.com/moises-padilla-inaugurates-p1-million-stockyard-eatery/"
+    ]
+  },
+  {
+    "psgc": "064520000",
+    "town": "Murcia",
+    "province": "Negros Occidental",
+    "thin": false,
+    "lede": "Murcia is a farming town just east of Bacolod that climbs toward the slopes of Kanlaon. It is home to Mambukal Mountain Resort, with sulfur hot springs, a chain of seven waterfalls and thousands of roosting bats.",
+    "summary": [
+      "Mambukal, in Barangay Minoyan, is about 45 minutes to an hour from Bacolod by minibus or car, so most people visit as a day trip.",
+      "The sulfur pools and the 1927 Ishiwata Bath House are fed by volcanic hot springs mixed with cold spring water.",
+      "The seven-falls trail was being rebuilt in early 2026 after a small landslide; ask at the entrance whether it is open.",
+      "Kanlaon was at Alert Level 2 in late 2026 and the summit lies inside the closed four-kilometer permanent danger zone, so the Wasay trail to the top is off-limits.",
+      "The Tinabu-ay Festival builds up through early December and ends on December 8."
+    ],
+    "why": "Murcia gives you cool mountain air, hot sulfur baths and forest waterfalls within an hour of Bacolod. Mambukal is also one of the best places on Negros to see giant fruit bats up close.",
+    "when": "The drier months from about December to May are best for the falls and camping; trekking can be stopped in the rainy season when paths get dangerous. Go on weekdays to avoid weekend and Holy Week crowds.",
+    "where_to_base": "Stay in Bacolod and day trip, or book a room, villa or campsite inside Mambukal through the provincial tourism office to soak in the springs in the evening.",
+    "who": "Families, nature lovers and anyone who wants a hot spring soak close to Bacolod.",
+    "spots": [
+      {
+        "name": "Mambukal Mountain Resort",
+        "type": "resort area",
+        "desc": "The provincial government's mountain resort in Barangay Minoyan, about 365 meters up the slopes of Kanlaon, began as a hill station in the 1920s. It lies within Mount Kanlaon Natural Park, was declared a wildlife sanctuary in 2021, and has pools, a boating lagoon, a canopy walk of hanging bridges, a zipline, cottages and villas; a coffee shop, new villas and the Camp Nolan trail opened in 2026.",
+        "tip": "Minibuses to Murcia and Mambukal leave from the Libertad area of Bacolod; go on a weekday for a quieter visit.",
+        "photo_query": "Mambukal Mountain Resort Murcia"
+      },
+      {
+        "name": "Ishiwata Bath House and sulfur pools",
+        "type": "spring",
+        "desc": "Hot springs were Mambukal's first draw. The Ishiwata Bath House, built in 1927 and credited to the Japanese architect Kokichi Paul Ishiwata, was the resort's first permanent building, and its baths sit alongside a public sulfur pool and a Japanese-built rotenburo fed by volcanic spring water.",
+        "tip": "Save the hot soak for the end of the day, after the walk to the falls.",
+        "photo_query": "Ishiwata Bath House Mambukal"
+      },
+      {
+        "name": "Mambukal Seven Falls",
+        "type": "waterfall",
+        "desc": "A mountain stream drops in a chain of seven waterfalls above the resort, linked by a trekking trail. In early 2026 the province was rebuilding the trail with railings, slope protection and steel bridges after a small landslide hit the approach to the first falls, with trained community guides from Barangay Minoyan.",
+        "tip": "Confirm at the entrance that the trail is open; if it is, wear shoes with grip, since the stretch from the third to the fifth falls is steep and slippery.",
+        "photo_query": "Mambukal falls Murcia"
+      },
+      {
+        "name": "Mambukal bat colony and butterfly garden",
+        "type": "park",
+        "desc": "Thousands of fruit bats roost in the tall trees near the pools, among them the endemic giant golden-crowned flying fox and the Philippine tube-nosed fruit bat, and Mambukal is described as the first officially declared bat sanctuary in the country. The butterfly garden near the entrance, opened in 2007, raises endemic butterflies.",
+        "tip": "Look up into the trees by the swimming pools, and keep your voice down near the roost.",
+        "photo_query": "Mambukal bats flying fox"
+      },
+      {
+        "name": "Mount Kanlaon Natural Park (Wasay trail)",
+        "type": "mountain",
+        "desc": "Murcia shares Mount Kanlaon Natural Park with Bago, La Carlota, La Castellana and Canlaon City, and its Wasay trail was one of four entry points to the volcano's summit. Kanlaon has erupted repeatedly since 2024 and was still at Alert Level 2 with frequent ash emissions in November 2026; the four-kilometer permanent danger zone, which includes the summit, is closed to everyone.",
+        "tip": "Treat summit climbs as closed, enjoy the volcano's forest from Mambukal instead, and read the latest PHIVOLCS bulletin before any trip into the uplands.",
+        "photo_query": "Mount Kanlaon Negros"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Kansi",
+        "desc": "Negros Occidental's beef shank and bone marrow soup, soured with batwan fruit. It is the warm bowl to look for on the way back down to Bacolod.",
+        "where": "Kansi houses in Bacolod and eateries along the road from Murcia"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Tinabu-ay Festival",
+        "when": "Early December, ending on December 8",
+        "desc": "Tinabu-ay means a meeting of people and their products, after the Sunday gatherings at the public market. It began as a harvest festival and ends on the feast of the Immaculate Conception with street and arena dancing; Murcia's dancers have won repeatedly at the Panaad sa Negros Festival."
+      },
+      {
+        "name": "Mudpack Festival",
+        "when": "Usually the third week of June, though it has been skipped in some years",
+        "desc": "Held at Mambukal and named after the area's medicinal sulfuric mud, it marks the resort's history as a provincial townsite."
+      }
+    ],
+    "history": {
+      "heading": "A Recollect town below the volcano",
+      "body": "Murcia was founded in 1860 by Fr. Miguel Alvarez, an Augustinian Recollect, and named after Murcia in Spain. During World War II the Japanese used the municipal hall as a garrison and withdrew on April 21, 1945, after guerrilla resistance.\n\nMambukal began as a hill station for provincial officials in the 1920s, and the Ishiwata Bath House went up in 1927. A 1957 law tasked the province with managing the townsite, and the resort has stayed under the provincial government ever since.",
+      "source": "https://en.wikipedia.org/wiki/Murcia,_Negros_Occidental"
+    },
+    "getting_there": {
+      "intro": "Murcia is about 17 kilometers east of Bacolod, and Mambukal sits farther up the road toward Kanlaon.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By minibus from Bacolod",
+          "subtitle": "about 45 minutes to Mambukal",
+          "detail": "Double-tire minibuses bound for Murcia and Mambukal leave from the Libertad area in downtown Bacolod, and rides back are usually easy to find."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Bacolod",
+          "subtitle": "about 30 to 45 minutes",
+          "detail": "Drive east through the Murcia poblacion and up the road to Barangay Minoyan."
+        }
+      ],
+      "footer": "Inside Mambukal everything is on foot; tricycles serve the Murcia poblacion."
+    },
+    "local_tip": "Bring your own food and drinks to Mambukal, which the resort allows, and pack a light jacket since the air gets cool in the evening.",
+    "faq": [
+      {
+        "question": "Is Mambukal open while Kanlaon is active?",
+        "answer": "The resort has stayed open through the recent unrest and added new facilities in 2026, but check the provincial tourism office and the PHIVOLCS alert level before going."
+      },
+      {
+        "question": "Can I climb Mount Kanlaon from Murcia?",
+        "answer": "No. The summit is inside the four-kilometer permanent danger zone, which is closed while Kanlaon is on alert, so the Wasay trail to the top is off-limits."
+      },
+      {
+        "question": "Are the Mambukal waterfalls open?",
+        "answer": "The seven-falls trail was being rebuilt in early 2026 after a landslide. Ask at the entrance; when it is open, swimming has been limited to the third falls."
+      },
+      {
+        "question": "Is Mambukal good for families?",
+        "answer": "Yes. There are pools, a boating lagoon, a canopy walk, a butterfly garden and cottages, and it is under an hour from Bacolod."
+      },
+      {
+        "question": "When is the Tinabu-ay Festival?",
+        "answer": "In early December, ending on December 8, the feast of the Immaculate Conception."
+      }
+    ],
+    "tags": ["Hot springs", "Waterfalls", "Bats", "Kanlaon", "Day trip from Bacolod"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Murcia,_Negros_Occidental",
+      "https://en.wikipedia.org/wiki/Mambukal",
+      "https://www.experiencenegros.com/mambukal-resort/amp/",
+      "https://visayandailystar.com/mambukal-resort-opens-more-amenities/",
+      "https://visayandailystar.com/mambukal-waterfall-trail-rehab-nears-completion/",
+      "https://visayandailystar.com/mambukal-resort-declared-wildlife-sanctuary/",
+      "https://www.sunstar.com.ph/more-articles/tinabu-ay-festival-of-murcia-",
+      "https://interaksyon.philstar.com/breaking-news/2017/07/13/84571/negros-mt-kanlaon-reopened-to-trekkers/",
+      "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/16/kanlaon-volcano-emits-ash-anew-on-nov-16-alert-level-2-remains"
+    ]
+  },
+  {
+    "psgc": "064521000",
+    "town": "Pontevedra",
+    "province": "Negros Occidental",
+    "thin": true,
+    "lede": "Pontevedra is a quiet farming and fishing town on the Panay Gulf, about 40 kilometers south of Bacolod. It has little in the way of sights, but its May fiesta and coastal views toward Guimaras make it a pleasant stop on the south road.",
+    "summary": [
+      "This is the Pontevedra in Negros Occidental, once called Marayo, not the town of the same name in Capiz.",
+      "The town center is marked by St. Michael the Archangel Parish Church, founded in 1878.",
+      "The Handurayo Festival and the feast of St. Michael fill the streets in early May.",
+      "Barangay Miranda on the coast is a fishing community with views west to Guimaras and Panay.",
+      "There are very few lodgings; treat it as a short stop between Bacolod and the southern towns."
+    ],
+    "why": "Pontevedra is an unhurried look at a lowland Negros town, with an old parish at its center and fishing villages along the gulf. Its May fiesta is the best time to see the town come out.",
+    "when": "Visit in early May for the Handurayo Festival, or in the drier months from about December to May for the coast.",
+    "where_to_base": "Stay in Bacolod, about an hour north, or continue south to Kabankalan City for the night.",
+    "who": "Travelers on a slow drive down the south road and fiesta lovers in May.",
+    "spots": [
+      {
+        "name": "St. Michael the Archangel Parish Church",
+        "type": "church",
+        "desc": "The Catholic parish on Cortez Street, established in 1878, marks the center of the poblacion, with Saint Michael Academy beside it. Its feast in early May is the heart of the town fiesta.",
+        "tip": "Come during the May fiesta for the procession, or on a weekday morning for a quiet visit.",
+        "photo_query": "St. Michael the Archangel Church Pontevedra Negros Occidental"
+      },
+      {
+        "name": "Our Lady of Peace and Good Voyage Church (Iglesia Filipina Independiente)",
+        "type": "church",
+        "desc": "The Aglipayan parish church in Barangay Antipolo, one of the town's two main church landmarks.",
+        "tip": "Visit outside service times and ask the caretaker before going in.",
+        "photo_query": "Aglipayan Church Antipolo Pontevedra Negros Occidental"
+      },
+      {
+        "name": "Miranda coast",
+        "type": "other",
+        "desc": "Barangay Miranda, on the Panay Gulf next to Hinigaran, is a fishing community where most families make a living from the sea. The shore looks west to Guimaras and Panay, and the barangay's Our Lady of the Most Holy Rosary church dates from 1992.",
+        "tip": "Come in the late afternoon for the light over the gulf and to see the boats come in.",
+        "photo_query": "Miranda Pontevedra Negros Occidental coast"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Singkamas (turnips) from San Juan",
+        "desc": "Barangay San Juan is known for its locally grown singkamas, the crisp root that Filipinos call turnips, eaten raw with salt or bagoong.",
+        "where": "The public market and roadside stalls when in season"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Handurayo Festival",
+        "when": "Early May, around the feast of St. Michael the Archangel",
+        "desc": "The town fiesta in honor of St. Michael, with a street parade and days of merrymaking."
+      }
+    ],
+    "history": {
+      "heading": "From Marayo to Pontevedra",
+      "body": "Before the Spanish came, the settlement was called Marayo, and the Spaniards organized it as early as the 17th century. It was later renamed after Pontevedra in Spain, probably the hometown of one of the colonizers, and its parish was established in 1878.\n\nMarayo also sent settlers inland: local tradition in La Castellana says its first villagers came from here. The town has stayed agricultural, with sugar, rice and vegetables inland and fishing along the gulf.",
+      "source": "https://en.wikipedia.org/wiki/Pontevedra,_Negros_Occidental"
+    },
+    "getting_there": {
+      "intro": "Pontevedra is on the south highway of Negros Occidental, about 40 kilometers from Bacolod.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By Ceres bus from Bacolod",
+          "subtitle": "about 1 hour",
+          "detail": "Southbound buses from the Bacolod South Terminal pass through Pontevedra on the way to Kabankalan and beyond."
+        }
+      ],
+      "footer": "Tricycles serve the poblacion and the coastal barangays."
+    },
+    "local_tip": "Pair Pontevedra with La Carlota or La Castellana inland, since the town itself needs only an hour or two.",
+    "faq": [
+      {
+        "question": "Is this the same Pontevedra as the one in Capiz?",
+        "answer": "No. This Pontevedra is in Negros Occidental, on the Panay Gulf south of Bacolod, and was once called Marayo."
+      },
+      {
+        "question": "When is the Pontevedra fiesta?",
+        "answer": "In early May, when the Handurayo Festival honors St. Michael the Archangel with a street parade."
+      },
+      {
+        "question": "Is Pontevedra worth a stop?",
+        "answer": "It is a short stop rather than a destination. See the parish church and the coast, then continue to La Carlota, La Castellana or the southern towns."
+      }
+    ],
+    "tags": ["Churches", "Fiesta", "Coastal views", "South road"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pontevedra,_Negros_Occidental",
+      "https://theoldchurches.com/?p=2337",
+      "https://firsttimetravels.com/festivals-of-negros-occidental/"
+    ]
+  },
+  {
+    "psgc": "064522000",
+    "town": "Pulupandan",
+    "province": "Negros Occidental",
+    "thin": true,
+    "lede": "Pulupandan is the smallest town in Negros Occidental, a fishing port on the Guimaras Strait where US forces landed in 1945. Visitors come for the landing site on Green Beach, the RoRo to Guimaras and a taste of the town's shrimp paste.",
+    "summary": [
+      "It is about 29 kilometers from Bacolod, under an hour by jeepney.",
+      "A marker and memorial on Green Beach recall the March 29, 1945 landing that began the liberation of Negros.",
+      "The port has a RoRo car ferry to Sibunag on Guimaras, about 40 minutes across the strait.",
+      "The Salapan Festival in February celebrates fishing and guinamos, the town's shrimp paste.",
+      "The coast is part of a Ramsar wetland, and the Bago River mouth in Barangay Tapong draws waterbirds."
+    ],
+    "why": "Pulupandan is where World War II ended for Negros, and the landing beach is still a working fishing shore. It is also the shortest crossing from Negros to Guimaras.",
+    "when": "The drier months from about December to May have calmer seas for the ferry. Come in February for the Salapan Festival and town fiesta, and during the northern winter for migratory birds.",
+    "where_to_base": "Stay in Bacolod and come for a half day, or pass through on the way to Guimaras.",
+    "who": "World War II history buffs, travelers heading to Guimaras and birdwatchers.",
+    "spots": [
+      {
+        "name": "Green Beach Landing Site",
+        "type": "heritage",
+        "desc": "On March 29, 1945, the US Army's 185th Regimental Combat Team came ashore here without opposition, followed by the 160th and the 503rd Parachute Regiment, and pushed inland to seize the Bago River bridge. A marker in Barangay Zone 1, known as Green Beach, honors the landing and the guerrillas under Lt. Col. Salvador Abcede, and a memorial titled Pagdaong sa Pulupandan shows a soldier atop a concrete block.",
+        "tip": "Fishing boats dock on this beach, so come for the history and the view of Guimaras rather than a swim.",
+        "photo_query": "Pulupandan landing memorial Green Beach"
+      },
+      {
+        "name": "Pulupandan Municipal Hall",
+        "type": "heritage",
+        "desc": "A well-preserved government building from the 1930s, with its original wooden main staircase, listed in the provincial heritage inventory.",
+        "tip": "See it on a weekday during office hours, then walk down to the shore.",
+        "photo_query": "Pulupandan Municipal Hall"
+      },
+      {
+        "name": "Port of Pulupandan",
+        "type": "landmark",
+        "desc": "The town's port runs a RoRo car ferry across the Guimaras Strait to Sibunag, and a small white light tower stands at the end of its pier.",
+        "tip": "Confirm the ferry schedule the day before, since trips are few each day.",
+        "photo_query": "Pulupandan port"
+      },
+      {
+        "name": "Bago River mouth wetlands, Barangay Tapong",
+        "type": "other",
+        "desc": "Pulupandan's coast is part of the Negros Occidental Coastal Wetlands Conservation Area, a Ramsar site designated in 2016. A survey at the Bago River mouth in Barangay Tapong recorded 43 kinds of waterbirds among the mangroves and mudflats, one of them globally threatened.",
+        "tip": "There are no visitor facilities, so bring binoculars, go at low tide during the northern winter and keep to firm ground.",
+        "photo_query": "Bago River mouth Pulupandan mangroves"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Guinamos",
+        "desc": "Fermented shrimp paste, the town's traditional product. The Salapan Festival is named partly after the salap, the fine net used to catch the tiny shrimp.",
+        "where": "The public market"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Salapan Festival",
+        "when": "February, with the town fiesta of St. Philomena (feast on February 15)",
+        "desc": "Its name joins salap, a fishnet, and pandan. Barangay clusters compete in street and arena dancing that celebrates fishing, guinamos making and marine life."
+      }
+    ],
+    "history": {
+      "heading": "The beach where liberation began",
+      "body": "The name comes from pulo sang pandan, isle of pandan. Pulupandan was a barrio of Valladolid, briefly became its own pueblo under the Republic of Negros in 1899, and became a separate municipality on January 1, 1917.\n\nOn March 29, 1945, American troops landed on its beaches unopposed and drove inland, beginning the liberation of Negros in the Battle of the Visayas. Guerrillas of the 7th Military District under Lt. Col. Salvador Abcede met them, and markers on Green Beach recall the day.",
+      "source": "https://en.wikipedia.org/wiki/Pulupandan"
+    },
+    "getting_there": {
+      "intro": "Pulupandan is on the west coast just south of Bacolod and Bago, about 29 kilometers by road.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney from Bacolod",
+          "subtitle": "about 45 minutes to 1 hour",
+          "detail": "Jeepneys of the Pulupandan Transport Service Cooperative run regularly between Bacolod and the town."
+        },
+        {
+          "icon": "ferry",
+          "title": "By RoRo from Guimaras",
+          "subtitle": "about 40 minutes",
+          "detail": "A car ferry crosses the Guimaras Strait between Sibunag and the Port of Pulupandan."
+        }
+      ],
+      "footer": "Tricycles cover the whole town, which is small enough to see in a morning."
+    },
+    "local_tip": "Pair Pulupandan with the shorebird mudflats at Tibsoc in neighboring San Enrique, the best-known birdwatching spot on this stretch of coast.",
+    "faq": [
+      {
+        "question": "What happened in Pulupandan in World War II?",
+        "answer": "US forces of the 40th Infantry Division landed here on March 29, 1945, starting the liberation of Negros. A marker and a soldier memorial stand on Green Beach."
+      },
+      {
+        "question": "Can I take a ferry from Pulupandan to Guimaras?",
+        "answer": "Yes. A RoRo car ferry runs to Sibunag on Guimaras in about 40 minutes; check the day's schedule at the port."
+      },
+      {
+        "question": "When is the Salapan Festival?",
+        "answer": "In February, together with the town fiesta of St. Philomena, with street and arena dancing by barangay clusters."
+      }
+    ],
+    "tags": ["World War II", "Ferry to Guimaras", "Shrimp paste", "Wetlands"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pulupandan",
+      "https://pacificwrecks.com/location/philippines_pulupandan.html",
+      "https://touristangpobre.blogspot.com/2024/06/green-beach-us185th-regimental-combat.html",
+      "https://visayandailystar.com/pulupandan-celebrates-town-fiesta-and-salapan-festival/",
+      "https://sillimanjournal.su.edu.ph/index.php/sj/article/view/195",
+      "https://ibiblio.org/lighthouse/phneg.htm",
+      "https://vismin.ph/2025/tibsoc-bird-watching-site-is-a-birdwatchers-paradise-in-negros"
+    ]
+  }
+]
