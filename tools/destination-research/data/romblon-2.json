@@ -1,0 +1,1130 @@
+[
+  {
+    "psgc": "175910000",
+    "town": "Romblon",
+    "province": "Romblon",
+    "thin": false,
+    "lede": "Romblon is the provincial capital, a harbor town on Romblon Island with two Spanish-era forts, a 17th-century cathedral and marble carvers working along its roads. Bonbon Beach and the islets of Logbon, Alad and Cobrador are all a short ride from the Poblacion.",
+    "summary": [
+      "The municipality covers all of Romblon Island plus the islands of Alad, Cobrador and Logbon, each of them its own barangay.",
+      "Tricycles and rented motorbikes are the way around. Bonbon Beach in Barangay Lonos is about 3 km from the Poblacion.",
+      "The three-island tour of Logbon, Alad and Cobrador is hired at Romblon Port. Bring your own lunch, since the islets have few or no stores.",
+      "Cross the Bonbon sandbar only at low tide. It goes under as the tide rises and can be waist deep at high water.",
+      "The Biniray Festival in the second week of January is the town's biggest event, so book rooms early if you are coming then."
+    ],
+    "why": "Few Philippine towns have kept their colonial defenses as well as Romblon: Fort San Andres still overlooks the harbor, and the St. Joseph Cathedral is a National Cultural Treasure. Add a sandbar almost 2 km long at Bonbon, reef snorkeling at Alad and Agpanabat, and marble workshops along the roads, and two or three days go quickly.",
+    "when": "January to May is the drier stretch and the best time for island hopping and the Bonbon sandbar. The wet season runs from June to November, when boat trips are more often cancelled, and the second week of January brings the Biniray crowds.",
+    "where_to_base": "Stay in the Poblacion near the port, where the forts, the cathedral, eateries and the island-hopping boats are all within walking distance. Lonos, around Bonbon and Tiamban beaches, has quieter beachfront rooms a few minutes away by tricycle.",
+    "who": "Heritage travelers, beach and snorkeling fans, and anyone curious about how Romblon marble is worked.",
+    "spots": [
+      {
+        "name": "Fort San Andres",
+        "type": "heritage",
+        "desc": "A square coral-stone fort of about 290 square meters on San Antonio Hill, with a turret at each corner and embrasures for cannons in every wall. It was built from 1644 to 1650 under the Recollect priest Agustin de San Pedro to guard against Moro raiders and Dutch pirates, and was declared a National Cultural Treasure in 2013. Its twin, Fort Santiago on Calvary Hill, is now a ruin swallowed by vegetation.",
+        "tip": "Climb the stone staircase from Termopilas Street in the late afternoon for the sunset over the harbor, and get there well before dusk, when the gates close.",
+        "photo_query": "Fort San Andres Romblon"
+      },
+      {
+        "name": "St. Joseph Cathedral",
+        "type": "church",
+        "desc": "A Baroque fortress church on Rizal Street, begun in the 1640s, with its main retablo dating from 1726 and a belfry level added in 1727. It became a cathedral in 1974 and was declared a National Cultural Treasure in 2001. The Santo Niño de Romblon, enshrined here in 1728, went missing in 1992 and was returned in 2013.",
+        "tip": "It is a short walk from the port in the Poblacion; dress modestly and avoid walking around during Mass.",
+        "photo_query": "St. Joseph Cathedral Romblon"
+      },
+      {
+        "name": "Bonbon Beach",
+        "type": "beach",
+        "desc": "A white-sand beach in Barangay Lonos with a gently sloping seafloor and a sandbar that runs almost 2 km to the uninhabited islet of Bang-og. It made the World's 50 Best Beaches list in 2024 and again in 2025.",
+        "tip": "Check a tide table and walk the sandbar at low tide, ideally at sunrise when it is quietest; it is about 10 minutes from town by tricycle and there is a small entrance fee.",
+        "photo_query": "Bonbon Beach Romblon sandbar"
+      },
+      {
+        "name": "Logbon Island",
+        "type": "island",
+        "desc": "The closest of the three islets north of Romblon Island, with a nearly continuous beach along its west coast. A sandbar reaches out from its southeastern tip, looking across to Bonbon Beach and Bang-og.",
+        "tip": "The boat from Romblon Port takes 15 to 20 minutes, and Logbon is usually the first stop on the three-island tour.",
+        "photo_query": "Logbon Island sandbar Romblon"
+      },
+      {
+        "name": "Alad Island",
+        "type": "dive site",
+        "desc": "An inhabited island north of Logbon with uncrowded ivory-sand beaches and a marine sanctuary around it. Snorkelers and divers find soft and hard corals and many kinds of reef fish off both its west and east coasts.",
+        "tip": "Bring your own mask and fins and keep off the coral; the crossing from Romblon Port takes 20 to 25 minutes.",
+        "photo_query": "Alad Island Romblon"
+      },
+      {
+        "name": "Cobrador Island",
+        "type": "island",
+        "desc": "The farthest and northernmost of the three islets, an inhabited barangay whose western and southwestern shores have fine sand, shells and coral fragments framed by rocky cliffs. The island is also known for its sweet atis, or custard apple.",
+        "tip": "The ride from Romblon Port takes about 45 minutes, so most people see it on a chartered three-island tour; an environmental fee is collected on arrival.",
+        "photo_query": "Cobrador Island Romblon"
+      },
+      {
+        "name": "Marble workshops of Cajimos and Lio Bay",
+        "type": "other",
+        "desc": "Romblon is the country's second-largest marble producer, and carvers in Barangay Cajimos and in white-dusted sheds on the road toward Lio Bay turn the stone into jars, mortars, vases and sculptures. At Lio Bay itself there is a working quarry on the coast.",
+        "tip": "These are working sites rather than tour stops, so ask before taking photos or stepping into a shed; for souvenirs, the shops at the Romblon Shopping Center on Wharf Road can engrave names on small pieces.",
+        "photo_query": "Romblon marble carving workshop"
+      },
+      {
+        "name": "Agpanabat Sea Turtle Sanctuary",
+        "type": "dive site",
+        "desc": "A protected reef in Barangay Agpanabat in the south of the island, with large corals, very clear water and parts of the reef roped off for marine life. Sitio Agbaliga in Agpanabat was confirmed as a nesting site of the critically endangered hawksbill turtle in 2009.",
+        "tip": "Snorkel only outside the roped areas, keep your distance from turtles, and pair it with Apunan Point Lighthouse on the same end of the island.",
+        "photo_query": "Agpanabat Romblon snorkeling turtle sanctuary"
+      },
+      {
+        "name": "Apunan Point Lighthouse",
+        "type": "landmark",
+        "desc": "A white octagonal metal tower of about 19 meters at the southern tip of Romblon Island in Barangay Agpanabat. The light station dates from the 1930s and the present tower from 1973, and visitors have recently been able to climb it.",
+        "tip": "Come in the late afternoon for the sunset; it is at the far end of the island from the Poblacion, so hire a tricycle for the round trip or ride a motorbike.",
+        "photo_query": "Apunan Point Lighthouse Romblon"
+      },
+      {
+        "name": "Kipot River",
+        "type": "river",
+        "desc": "A narrow slot canyon in the Sablayan area on the southeast side of the island, with emerald water, a small waterfall and a natural swimming hole. Swimmers follow the canyon up to the falls, and there is a jump of about 3 meters.",
+        "tip": "Ask locals for directions, since the way in passes through a family's yard and the short trail down is steep and slippery; check the depth before jumping.",
+        "photo_query": "Kipot River Romblon"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Sarsa",
+        "desc": "Small stream shrimp pounded with young coconut, chili and ginger, wrapped in coconut leaves and boiled in coconut milk. It is the dish most often named as Romblon's own and is eaten with plain rice.",
+        "where": "Carinderias and the public market, early in the morning before it runs out"
+      },
+      {
+        "name": "Cobrador atis",
+        "desc": "Custard apples from Cobrador Island, known around the province for their sweetness.",
+        "where": "Cobrador Island, in season"
+      },
+      {
+        "name": "Taghilaw",
+        "desc": "Pork and intestines cooked in a vinegar sauce, close to dinuguan but made without blood."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Biniray Festival",
+        "when": "Second week of January",
+        "desc": "The fiesta of the Señor Santo Niño de Romblon, centered on a fluvial parade in which decorated boats carry the image around Romblon Bay several times. It recalls the legend of a Madrid-bound galleon that could not leave the bay with the image aboard, and ends with a costumed parade through the Poblacion."
+      }
+    ],
+    "history": {
+      "heading": "El Padre Capitan and the twin forts",
+      "body": "Martín de Goiti's Spanish expedition reached the islands in 1569, and the encomienda of Donblon was granted in 1571. Romblon was organized as a pueblo in 1631 and handed to the Augustinian Recollects in 1635. In 1644 the Portuguese Recollect Agustin de San Pedro, remembered as El Padre Capitan, arrived, trained residents in defense and oversaw the church and the twin forts of San Andres and Santiago, built between 1644 and 1650 against Moro raids and Dutch pirates.\n\nThe town grew into the capital of the province, its sheltered bay serving as a harbor of refuge. American troops landed on March 11, 1945, and the province was cleared of Japanese forces by March 18. Today marble quarrying and carving, fishing, coconut farming and tourism keep the town going, and the cathedral and the forts are National Cultural Treasures.",
+      "source": "https://en.wikipedia.org/wiki/Romblon,_Romblon"
+    },
+    "getting_there": {
+      "intro": "Romblon town has its own port with ferries from Batangas, and it sits across Romblon Pass from San Agustin on Tablas, the island with the province's airport.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By ferry from Batangas",
+          "subtitle": "about 8 to 10 hours",
+          "detail": "Starlite Ferries and Montenegro Lines have sailed from Batangas Port to Romblon Port, usually leaving in the afternoon or evening. Schedules change often, so confirm with the operator before booking."
+        },
+        {
+          "icon": "boat",
+          "title": "By boat from San Agustin, Tablas",
+          "subtitle": "about 40 minutes to 1 hour",
+          "detail": "Pump boats and RORO ferries cross Romblon Pass from the San Agustin port, mostly in the morning and early afternoon. Coming from Tugdan Airport in Alcantara, ride a van or jeepney north to San Agustin first."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry from Sibuyan",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Ferries link Romblon Port with Sibuyan's ports, and departures are usually very early in the morning."
+        }
+      ],
+      "footer": "Tricycles cover the Poblacion and the nearby beaches, and guesthouses can arrange motorbike rentals for the road around the island. Island-hopping boats are hired at Romblon Port."
+    },
+    "local_tip": "Buy lunch, drinks and snacks in town before the three-island tour. Logbon, Alad and Cobrador have little or nothing for sale, and the boats do not stop anywhere you can eat.",
+    "faq": [
+      {
+        "question": "How do I get to Romblon town from Manila?",
+        "answer": "Take a ferry from Batangas Port to Romblon Port, about 8 to 10 hours. Or fly to Tugdan Airport on Tablas when flights are running, ride to San Agustin and cross by pump boat or RORO in 40 minutes to an hour."
+      },
+      {
+        "question": "When can you walk the Bonbon Beach sandbar?",
+        "answer": "At low tide. The sandbar to Bang-og goes under as the tide rises and can be waist deep at high water, so check a tide table first."
+      },
+      {
+        "question": "How many days do I need in Romblon town?",
+        "answer": "Two days covers the forts, the cathedral, Bonbon Beach and the three-island tour. A third day lets you see the south end: Agpanabat, Apunan Point Lighthouse and Kipot River."
+      },
+      {
+        "question": "What should I buy in Romblon town?",
+        "answer": "Marble, from small mortars and engraved keychains to vases, at the souvenir shops on Wharf Road. Sarsa from the market is worth trying too, but eat it the same day."
+      },
+      {
+        "question": "When is the Biniray Festival?",
+        "answer": "It is held in the second week of January in honor of the Santo Niño de Romblon, with a fluvial parade around Romblon Bay and a parade through town."
+      }
+    ],
+    "tags": ["Spanish forts", "Heritage church", "Sandbar", "Island hopping", "Marble", "Snorkeling"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Romblon,_Romblon",
+      "https://en.wikipedia.org/wiki/Twin_Forts_of_Romblon",
+      "https://en.wikipedia.org/wiki/Romblon_Cathedral",
+      "https://www.thepoortraveler.net/?p=53184",
+      "https://www.journeyera.com/things-to-do-romblon-island/",
+      "https://www.journeyera.com/bonbon-beach-sandbar-romblon/",
+      "https://www.journeyera.com/kipot-river-romblon/",
+      "https://www.journeyera.com/romblon-marble-quarry-workshop/",
+      "https://www.starliteferries.com/news-and-promos/everything-you-need-to-know-about-romblons-top-tourist-attractions/",
+      "https://www.philstar.com/the-good-news/2014/01/06/1275424/romblons-double-treats-january",
+      "https://philstar.com/other-sections/the-good-news/2009/09/27/508713/romblon-area-declared-nesting-site-endangered-turtles",
+      "https://ibiblio.org/lighthouse/phrom.htm",
+      "https://www.gmanetwork.com/news/lifestyle/travel/944512/el-nido-s-entalula-romblon-s-bon-bon-named-among-world-s-best-50-beaches-anew/story",
+      "https://awesome.blog/2016/09/romblon-food-trip-8-local-dishes.html",
+      "https://www.philstar.com/nation/2022/10/26/2219497/heres-how-get-romblon-province"
+    ]
+  },
+  {
+    "psgc": "175911000",
+    "town": "San Agustin",
+    "province": "Romblon",
+    "thin": false,
+    "lede": "San Agustin is a port town on the northeast coast of Tablas, facing Romblon Island across Romblon Pass and serving as the usual crossing point to Romblon town and Sibuyan. Off its northern tip at Gorda Point lies the only known blue hole in the Philippines.",
+    "summary": [
+      "The town port sends pump boats and RORO ferries to Romblon town and Sibuyan, so many travelers pass through without staying.",
+      "The Blue Hole and Gorda Point Lighthouse are in Barangay Cawayan at the northeastern tip of Tablas, a fair ride north of the Poblacion.",
+      "The waterfalls are inland and poorly signposted, so ask locals for the last stretch or hire a guide.",
+      "Lodging is limited and mostly in the Poblacion, which is some distance from the sights.",
+      "Romblomanon is spoken here, a legacy of settlers who came over from Romblon Island."
+    ],
+    "why": "This is where Tablas turns mountainous: rivers run off the CALSANAG watershed to tiered waterfalls, and Cabaliwan Peak looks out to Sibuyan's Mount Guiting-Guiting on clear days. Divers and freedivers come for the Blue Hole below Gorda Point, a vertical shaft that drops to about 30 meters.",
+    "when": "March to May usually has the calmest water for diving and boat trips up to Cawayan. The town is open to the northeast, so crossings can be called off when the amihan blows from about November to February, and the waterfalls run strongest in the wet months from June onward.",
+    "where_to_base": "The few lodgings in town are in the Poblacion, near the port and market. Many visitors stay in Romblon town and come over for the Blue Hole, or base in Odiongan, which has more rooms and transport.",
+    "who": "Freedivers and scuba divers, waterfall hunters with their own wheels, and travelers in transit to Romblon town or Sibuyan.",
+    "spots": [
+      {
+        "name": "Tablas Island Blue Hole",
+        "type": "dive site",
+        "desc": "An underwater sinkhole just off Gorda Point in Barangay Cawayan, described as the only known blue hole in the Philippines. Its entrance is about 5 meters down in shallow water and the shaft, roughly 8 meters across, reaches about 30 meters. Freedivers can drop into the top of it, while scuba divers explore deeper.",
+        "tip": "Go with a guide or a dive operator and only in calm seas; it can be reached by road to Cawayan and a short walk down stairs to the cliff edge, and dive shops in Romblon town occasionally run boat trips here.",
+        "photo_query": "Tablas Island Blue Hole Romblon"
+      },
+      {
+        "name": "Gorda Point Lighthouse",
+        "type": "landmark",
+        "desc": "A 19-meter round concrete tower built in 1930 on the promontory at the northeastern tip of Tablas, guiding ships through Romblon Pass. It was automated and switched to solar power in 1994, went dark after storm damage, and was back in operation in 2015. The old keeper's house beside it is in ruins.",
+        "tip": "A hiking trail leads up to it; the grounds are open but the tower is closed, and the Blue Hole is just below, so do both on one trip.",
+        "photo_query": "Gorda Point Lighthouse San Agustin Romblon"
+      },
+      {
+        "name": "Busay Falls (Bita Falls)",
+        "type": "waterfall",
+        "desc": "A multi-tiered waterfall inland from the town proper, listed as Busay or Dubduban-Bita Falls and described as a seven-tier cascade in Barangay Dubduban, about 3 km from the Poblacion. A small man-made pool sits at the entrance, and a steep dirt trail climbs to a secluded upper falls in a cauldron-like bowl.",
+        "tip": "Follow the gravel road inland and ask locals once the map pin runs out; nearby Dulom Falls, nicknamed the dark falls, is a short detour, but its pool is too shallow for jumping.",
+        "photo_query": "Busay Falls San Agustin Tablas Romblon"
+      },
+      {
+        "name": "Trangkalan Falls",
+        "type": "waterfall",
+        "desc": "A small emerald pool below a series of boulder-lined cascades in Barangay Bachawan, at the southern end of town. The barangay also has the Trangkalan Grotto and Stations of the Cross.",
+        "tip": "There is no signpost; take the last right on Bachawan's main street, follow the village road to its end and ask for Trangkalan.",
+        "photo_query": "Trangkalan Falls Bachawan San Agustin Romblon"
+      },
+      {
+        "name": "Cabaliwan Peak",
+        "type": "viewpoint",
+        "desc": "A highland viewpoint in Barangay Bachawan near the San Andres border, reached by a winding concrete road with rougher trails to other lookouts. It looks over the sea and the mountains of Tablas, and on clear days Mount Guiting-Guiting shows on the horizon.",
+        "tip": "Bring a jacket, since it gets cool up top, and go on a clear morning for the best chance of seeing Sibuyan.",
+        "photo_query": "Cabaliwan Peak San Agustin Romblon"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Gayabon",
+        "desc": "Romblon's take on laing: fresh gabi leaves cooked in coconut milk until they break down into a thick, mild paste, a staple of Romblomanon home cooking."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Kalipayan Festival",
+        "when": "April and August",
+        "desc": "San Agustin's street-dancing festival, linked to the Biniray, held in two rounds each year according to the municipal profile."
+      },
+      {
+        "name": "Sabwagan Festival",
+        "when": "February and July",
+        "desc": "A festival held in Barangay Carmen, the coastal barangay on Carmen Bay in the north of town."
+      }
+    ],
+    "history": {
+      "heading": "From Guintigui-an to San Agustin",
+      "body": "The town's first name, Guintigui-an, came from a fish once plentiful in its waters. Settlers from Romblon Island, led by the Montesa family, moved here in the 16th century, which is why Romblomanon is still the language of San Agustin. A first church was started in 1635, and the pueblo of Guintigui-an was founded in 1855.\n\nIn 1868 a Spanish soldier, Andres Lebarde, renamed the town Badajoz after his hometown in Spain. Republic Act No. 1660, dated June 20, 1957, gave it its present name after its patron, St. Augustine. Farming and fishing remain the main work, and Barangay Doña Juana grows tiger grass for the soft brooms the town ships out.",
+      "source": "https://en.wikipedia.org/wiki/San_Agustin,_Romblon"
+    },
+    "getting_there": {
+      "intro": "San Agustin is about 1 to 1.5 hours by road north of Tugdan Airport in Alcantara, and a short boat ride across Romblon Pass from Romblon town.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By van or jeepney from Tugdan Airport",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Jeepneys, vans and tricycles run up the east coast of Tablas from Alcantara through Santa Maria. Flights to Tablas are few, so confirm the schedule before planning around it."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney from Odiongan",
+          "subtitle": "about 2 hours",
+          "detail": "Most ferries from Batangas land at Odiongan, the main port of Tablas, and public jeepneys connect it with San Agustin."
+        },
+        {
+          "icon": "boat",
+          "title": "By boat from Romblon town",
+          "subtitle": "about 40 minutes to 1 hour",
+          "detail": "Pump boats and RORO ferries cross Romblon Pass to the San Agustin port. Most trips run in the morning and early afternoon."
+        }
+      ],
+      "footer": "Tricycles work around the Poblacion. For the falls, Cabaliwan Peak and Cawayan, hire a tricycle or habal-habal for the day, or bring a motorbike rented from where you are staying."
+    },
+    "local_tip": "Bring enough cash. San Agustin has only a rural bank and very few ATMs, so withdraw in Odiongan or Romblon town before you come.",
+    "faq": [
+      {
+        "question": "How do I get from San Agustin to Romblon town?",
+        "answer": "Pump boats and RORO ferries cross Romblon Pass from the San Agustin port in about 40 minutes to an hour. Most leave in the morning or early afternoon, so do not count on a late crossing."
+      },
+      {
+        "question": "Can you freedive the Blue Hole in Tablas?",
+        "answer": "Yes. Its entrance is about 5 meters down in shallow water off Gorda Point in Barangay Cawayan, and the shaft goes to about 30 meters. Go with a guide or dive operator and only when the sea is calm."
+      },
+      {
+        "question": "Where is Busay Falls in San Agustin?",
+        "answer": "Inland from the town proper, in the Dubduban area, reached on gravel roads. It is not well signposted, so ask locals for the last part of the way."
+      },
+      {
+        "question": "Is San Agustin a good base for exploring Tablas?",
+        "answer": "It works for the northeast of the island and for crossing to Romblon town, but rooms are limited. Odiongan has more lodging, food and transport."
+      }
+    ],
+    "tags": ["Blue hole", "Freediving", "Lighthouse", "Waterfalls", "Viewpoints", "Port town"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Agustin,_Romblon",
+      "https://en.wikipedia.org/wiki/Tablas_Island_Blue_Hole",
+      "https://en.wikipedia.org/wiki/Gorda_Point_Lighthouse",
+      "https://clair.or.jp/j/exchange/docs/SUN%20AGUSTIN%2CROMBLON.pdf",
+      "https://www.journeyera.com/tablas-island-waterfalls-romblon/",
+      "https://www.philatlas.com/lists/physical/waterfalls-mimaropa.html",
+      "https://www.thepoortraveler.net/?p=53184",
+      "https://jonnymelon.com/tablas/",
+      "https://ibiblio.org/lighthouse/phrom.htm",
+      "https://www.ironwulf.net/2020/04/sibuyan-island-travel-guide.html"
+    ]
+  },
+  {
+    "psgc": "175912000",
+    "town": "San Andres",
+    "province": "Romblon",
+    "thin": false,
+    "lede": "San Andres is a fishing town on the northwest coast of Tablas, named after the patron saint of fishermen. Travelers stop for Mablaran Falls, the cool hillside farm of Dad's Bukid and a west-facing shore made for sunsets, all within half an hour of Odiongan's port.",
+    "summary": [
+      "San Andres is about 23 km north of Odiongan, where most ferries from Batangas land, and jeepneys cover the trip in about 30 minutes.",
+      "Mablaran Falls in Barangay Linawan fills with local families on weekends and summer days, so go early.",
+      "Dad's Bukid in Barangay Victoria takes day visitors and overnight campers; it gets cool and foggy, so pack a jacket.",
+      "The coast faces west across the Tablas Strait, which means long sunsets and rough water during the habagat.",
+      "Beach resorts are few and spread out, mainly around Barangay Agpudlos."
+    ],
+    "why": "San Andres is an easy, low-key stop: a swimming hole with a rope swing, a farm up in the fog and quiet beaches facing the sunset. It fits neatly into a slow loop of northern Tablas with Odiongan and Calatrava.",
+    "when": "December to May is drier and calmer on this west-facing coast. The habagat from about June to October brings wind, waves and rain, though the falls run fuller then; the parish fiesta for St. Andrew is on November 30.",
+    "where_to_base": "Choose a beachfront resort in Agpudlos for quiet nights and sunsets, or stay in Odiongan, about 30 minutes south, for more rooms, restaurants and transport.",
+    "who": "Families and slow travelers looking for a swim, a cool upland afternoon and a beach with few people on it.",
+    "spots": [
+      {
+        "name": "Mablaran Falls",
+        "type": "waterfall",
+        "desc": "A low but strong waterfall in Barangay Linawan, about 4.5 km from the town proper, pouring into a large blue-green pool that has been partly walled in to hold the water. A vine rope swing hangs over the basin, and huts, seating and changing rooms line the bank.",
+        "tip": "Arrive before 9 a.m. on weekends, when local families start filling the pool; it is a short ride off the main road and there is a small entrance fee.",
+        "photo_query": "Mablaran Falls San Andres Romblon"
+      },
+      {
+        "name": "Dad's Bukid",
+        "type": "farm",
+        "desc": "A hillside eco-farm on Binoog Road in Barangay Victoria, regarded as the town's pioneer ecotourism site. Its viewing deck and log deck look over the Tablas highlands toward Pader Forest and Mount Kang-ayong, and basic A-frame huts take overnight guests.",
+        "tip": "Day visits run from morning to late afternoon and camping is overnight; bring a jacket and expect weak or no phone signal, and check its Facebook page for changes in hours.",
+        "photo_query": "Dad's Bukid San Andres Romblon"
+      },
+      {
+        "name": "San Andres Beach",
+        "type": "beach",
+        "desc": "A gray-sand shore running about three kilometers along the town proper and facing the Tablas Strait. The open water picks up wind and waves from about June to December.",
+        "tip": "Walk it at sunset, when the sun drops into the strait; for snorkeling, the beach resorts in Agpudlos rent kayaks and paddleboards for reaching the reef offshore.",
+        "photo_query": "San Andres Beach Tablas Romblon"
+      },
+      {
+        "name": "Sapatos Point",
+        "type": "landmark",
+        "desc": "A rock formation in Barangay Mabini shaped like a shoe, which is what sapatos means. It appears on lists of Romblon's coastal landmarks.",
+        "tip": "Ask locals in Mabini for the way down to the rock and combine it with a drive along the coast road.",
+        "photo_query": "Sapatos Point San Andres Romblon"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Inaslum",
+        "desc": "A light vegetable soup made with whatever vegetables are fresh that day, a simple and mild Romblon home dish."
+      },
+      {
+        "name": "Nilidgid",
+        "desc": "Ground corn wrapped in corn husk and cooked, an old Romblon snack."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of St. Andrew the Apostle",
+        "when": "November 30",
+        "desc": "The parish fiesta of St. Andrew the Apostle, patron of fishermen, the saint the town was renamed after in 1961."
+      }
+    ],
+    "history": {
+      "heading": "Salado, Despujols, then San Andres",
+      "body": "Before the Spanish came, the settlement was called Parpagoja. A Spanish officer renamed it Salado after finding its well water salty. Later a resident, Rufino Leaño, who had been wrongly jailed in Capiz, won his freedom from Governor-General Eulogio Despujol, and the town took the name Despujols in the governor-general's honor.\n\nOriginally a barangay of Odiongan, the town became a municipality in 1920. Republic Act No. 3358 renamed it San Andres in 1961, after St. Andrew, patron of fishermen, since most residents made their living from the sea. Onhan is the main language, with Asi spoken in barangays close to Odiongan and Calatrava.",
+      "source": "https://en.wikipedia.org/wiki/San_Andres,_Romblon"
+    },
+    "getting_there": {
+      "intro": "San Andres is on the northwest coast of Tablas, about 23 km north of Odiongan, the island's main ferry port.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By ferry from Batangas to Odiongan",
+          "subtitle": "overnight, about 7 to 8 hours",
+          "detail": "Starlite, Montenegro and 2GO have served Batangas to Odiongan, with overnight boats arriving in the early morning. Check current schedules before booking."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney from Odiongan",
+          "subtitle": "about 30 minutes",
+          "detail": "Jeepneys run north from Odiongan to San Andres. Tricycles and hired motorbikes are the other options, and some beach resorts arrange van pickups."
+        },
+        {
+          "icon": "plane",
+          "title": "By air to Tugdan Airport",
+          "subtitle": "check current flights",
+          "detail": "Sunlight Air has flown Clark to Tablas twice a week since August 2026. From the airport in Alcantara, ride to Odiongan and continue north."
+        }
+      ],
+      "footer": "Tricycles handle short trips around town, and the main road continues north to Calatrava."
+    },
+    "local_tip": "Do Mablaran Falls and Dad's Bukid on the same day: swim in the morning before the crowds, then head up to the farm for the cooler afternoon and the view.",
+    "faq": [
+      {
+        "question": "How far is San Andres from Odiongan?",
+        "answer": "About 23 km, roughly 30 minutes by jeepney or tricycle."
+      },
+      {
+        "question": "Is Mablaran Falls good for kids?",
+        "answer": "Yes, with care. The pool is large and has huts and changing rooms nearby, but the water is deep in places, so keep children close. Weekends and summer days get crowded."
+      },
+      {
+        "question": "Can you stay overnight at Dad's Bukid?",
+        "answer": "Yes. It has basic A-frame huts and allows overnight camping. It gets cold and foggy and the phone signal is weak, so bring a jacket and download what you need."
+      },
+      {
+        "question": "What is the best time to visit San Andres?",
+        "answer": "December to May, when the west coast is drier and calmer. The habagat months from about June to October bring waves and rain."
+      }
+    ],
+    "tags": ["Waterfalls", "Eco-farm", "Sunsets", "Beaches", "Northern Tablas"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Andres,_Romblon",
+      "https://www.ironwulf.net/2016/03/romblon-san-andres-mablaran-falls-and.html",
+      "https://www.journeyera.com/tablas-island-waterfalls-romblon/",
+      "https://jonnymelon.com/tablas/",
+      "https://www.thepoortraveler.net/?p=53184",
+      "https://theoldchurches.com/?p=3576",
+      "https://www.starliteferries.com/news-and-promos/everything-you-need-to-know-about-romblons-top-tourist-attractions/"
+    ]
+  },
+  {
+    "psgc": "175913000",
+    "town": "San Fernando",
+    "province": "Romblon",
+    "thin": false,
+    "lede": "San Fernando is the largest town on Sibuyan, spread along the island's southwest coast at the foot of Mount Guiting-Guiting. It holds Sibuyan's best-known day trips: the sandbar islet of Cresta de Gallo, the clear Cantingas River and a cluster of jungle waterfalls.",
+    "summary": [
+      "Sibuyan has no airport. Come by ferry from Romblon town, Batangas or Roxas City in Capiz, then ride the circumferential road to San Fernando.",
+      "Boats to Cresta de Gallo are arranged at the tourist center at the Azagra port, about an hour each way; register and pay the environmental fee there.",
+      "Cresta de Gallo has no stores, so bring all your food and water, and a tent if you plan to stay the night.",
+      "Jeepneys run on schedules timed to the ferries; for the falls, hire a tricycle or rent a motorbike.",
+      "Shops close early and ATMs on Sibuyan are unreliable, so carry enough cash."
+    ],
+    "why": "San Fernando puts Sibuyan's easy outdoors in one town: an islet with a long white sandbar, a river twice named the cleanest in the country, and waterfalls with pools for swimming and jumping. Above it all rises Mount Guiting-Guiting, whose natural park is why Sibuyan gets called the 'Galapagos of the Philippines'.",
+    "when": "March to May usually brings the calmest seas for the crossing to Cresta de Gallo. The heaviest rain falls from about June to October, when boats are more likely to be cancelled and trails get muddy; whatever the month, leave early, when the sea tends to be flat.",
+    "where_to_base": "Stay in the Poblacion near the plaza for jeepneys, eateries and the falls, or in Azagra if Cresta de Gallo is the main reason for your trip. Lodging is simple, from small inns to beach houses.",
+    "who": "Beach campers, river swimmers and nature lovers who can handle basic rooms and loose ferry schedules.",
+    "spots": [
+      {
+        "name": "Cresta de Gallo",
+        "type": "island",
+        "desc": "An islet of about 4.5 hectares off the southern tip of Sibuyan, named for its rooster's-comb shape, with fine white sand, a long sandbar linking its two ends and mangroves at either tip. A few huts, cottages and restrooms are the only structures, and Sibuyan's peaks fill the view back toward the main island.",
+        "tip": "Hire a boat through the tourist center in Azagra, leave early for a calm crossing of about an hour, and bring food, water and shade; overnight camping is allowed with an overnight environmental fee.",
+        "photo_query": "Cresta de Gallo Sibuyan Romblon"
+      },
+      {
+        "name": "Cantingas River",
+        "type": "river",
+        "desc": "A cold, clear river in Barangay Taclobo with a concrete platform of three diving boards over its deeper pools and a cottage area on the bank. It was named the cleanest and greenest river in the Philippines in 2003 and 2005.",
+        "tip": "It is 10 to 15 minutes from the Poblacion by tricycle; go on a weekday morning to have it to yourself, and check the depth before jumping, since parts have become shallow.",
+        "photo_query": "Cantingas River Sibuyan"
+      },
+      {
+        "name": "Dagubdob Falls",
+        "type": "waterfall",
+        "desc": "A multi-tiered falls in Sitio Olango, Barangay España, where emerald water drops through at least six swimmable pools, some deep enough to jump into. The walk in crosses two rivers through farm fields.",
+        "tip": "Hire a local guide, since the flagged trail is easy to lose; plan on half a day and pack lunch.",
+        "photo_query": "Dagubdob Falls San Fernando Sibuyan"
+      },
+      {
+        "name": "Busay Falls",
+        "type": "waterfall",
+        "desc": "A tall waterfall in Barangay Panangcalan, about 2.5 km from the Poblacion, falling into a small pool closed in by trees like a narrow canyon. Locals swim there and jump from the rocks around the pool.",
+        "tip": "It is near the bridge before town and has no signs; follow the canal road and the dirt track to its end, then walk along the river, asking locals as you go.",
+        "photo_query": "Busay Falls San Fernando Sibuyan"
+      },
+      {
+        "name": "Lagting Falls",
+        "type": "waterfall",
+        "desc": "A waterfall in Barangay Taclobo, about 3 km from the Poblacion, with two natural pools and cottages for picnics. It shares a barangay with Cantingas River, so the two fit easily into one morning.",
+        "tip": "Ask your tricycle driver to combine it with Cantingas River and bring your own snacks.",
+        "photo_query": "Lagting Falls Sibuyan Romblon"
+      },
+      {
+        "name": "Lamao Lake",
+        "type": "lake",
+        "desc": "A natural lake of about seven hectares in Barangay Azagra, the old seat of the town. It makes a quiet extra stop for anyone already in Azagra for the Cresta de Gallo boats.",
+        "tip": "Visit after you return from Cresta de Gallo and ask at the Azagra tourist center for directions.",
+        "photo_query": "Lamao Lake Azagra Sibuyan"
+      },
+      {
+        "name": "Azagra Lighthouse Hill",
+        "type": "viewpoint",
+        "desc": "A hill above Azagra topped by an octagonal aluminum light tower of about 25 meters, put up around 1994 a few kilometers north of Cauit Point. The tower is usually locked, but the hilltop looks out over the coast and the setting sun.",
+        "tip": "Go for sunset and bring a flashlight for the walk back down.",
+        "photo_query": "Azagra Lighthouse San Fernando Sibuyan"
+      },
+      {
+        "name": "Shrine of the Immaculate Conception",
+        "type": "church",
+        "desc": "The town church, established in 1881 and now built of reinforced concrete, with a recessed facade, an arched doorway below an image of the patroness and a bell tower on one side. It is the focus of the Pag-alagad Festival every December 8.",
+        "tip": "Dress modestly and check Mass times with the parish before visiting.",
+        "photo_query": "Shrine of the Immaculate Conception San Fernando Romblon"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Sarsa na uyang",
+        "desc": "The full name of Romblon's signature dish: uyang, small freshwater shrimp, pounded with shredded coconut, chili, ginger and pepper, wrapped in coconut leaves and boiled in coconut milk."
+      },
+      {
+        "name": "Blitsaw",
+        "desc": "A fermented shrimp condiment from neighboring Magdiwang, sold regular or spicy and bought as a Sibuyan pasalubong.",
+        "where": "Shops in Magdiwang, on the way to or from Ambulong Port"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Pag-alagad Festival",
+        "when": "December 8",
+        "desc": "The town's thanksgiving to its patroness, the Immaculate Conception, for the year's blessings, with residents in native costume dancing in a street parade."
+      }
+    ],
+    "history": {
+      "heading": "From Cauit to San Fernando",
+      "body": "San Fernando began in 1636 as the Visita de Cauit, in what is now Barangay Azagra, and fell under Cajidiocan when that town became a pueblo in 1744. The settlement was later known as the Pueblo de Azagra, and in 1882 the village of Pag-alad was renamed San Fernando in honor of Ferdinand Magellan. In 1901 the seat of government moved from Azagra to San Fernando village.\n\nA 1940 law merged the three Sibuyan towns into one special municipality based in Cajidiocan, and San Fernando was restored as its own town in 1946. In June 2008 the ferry MV Princess of the Stars sank in its waters during Typhoon Fengshen; of the 862 people aboard, only 48 survived.",
+      "source": "https://en.wikipedia.org/wiki/San_Fernando,_Romblon"
+    },
+    "getting_there": {
+      "intro": "There is no airport on Sibuyan. Ferries come in from Romblon town, Batangas and Roxas City, landing at Ambulong Port in Magdiwang, at Cajidiocan or at San Fernando itself.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By ferry from Romblon town",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Early-morning ferries cross from Romblon Port to Sibuyan; ask if yours lands at Magdiwang, Cajidiocan or San Fernando. Pump boats also run between Agtiwa in San Fernando and Romblon Island."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry from Batangas or Roxas City",
+          "subtitle": "overnight from Batangas, about 5 hours from Roxas",
+          "detail": "Starlite Ferries runs a daily Batangas to Roxas City route via Romblon and Sibuyan, resumed in May 2026. Schedules shift, so confirm the port of call before booking."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney from Magdiwang",
+          "subtitle": "about 1 to 2 hours",
+          "detail": "Jeepneys timed to the ferry arrivals run the circumferential road from the Magdiwang side to San Fernando. A chartered tricycle is faster."
+        }
+      ],
+      "footer": "The Sibuyan Circumferential Road, about 91 km with dozens of bridges and some rough sections, links San Fernando with Cajidiocan and Magdiwang. Tricycles work within town, and inns can arrange motorbike rentals."
+    },
+    "local_tip": "Catch the Cresta de Gallo boat at first light, when the sea is usually flat. If you land at low tide you may have to wade the last stretch, so pack phones and cameras in a dry bag.",
+    "faq": [
+      {
+        "question": "How do I get to Cresta de Gallo?",
+        "answer": "Go to the tourist center at the Azagra port in San Fernando, register, pay the environmental fee and hire a boat there. The crossing takes about an hour."
+      },
+      {
+        "question": "Can you camp on Cresta de Gallo?",
+        "answer": "Yes, overnight stays are allowed with an overnight fee. There are no stores, so bring a tent, a stove, food and plenty of drinking water."
+      },
+      {
+        "question": "How many days do I need in San Fernando?",
+        "answer": "Two full days: one for Cresta de Gallo and one for Cantingas River and the waterfalls. Add a spare day, since Sibuyan ferries can run late or be cancelled."
+      },
+      {
+        "question": "Can I climb Mount Guiting-Guiting from San Fernando?",
+        "answer": "Permits and the required guides come from the DENR office in Magdiwang, where the main trail starts. The climb takes one to three days, and the park closes from November to January for maintenance."
+      },
+      {
+        "question": "Is there an ATM in San Fernando?",
+        "answer": "Do not rely on one. ATMs on Sibuyan are unreliable, so bring enough cash from Romblon town or the mainland."
+      }
+    ],
+    "tags": ["Sandbar islet", "Clean rivers", "Waterfalls", "Sibuyan Island", "Camping"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Fernando,_Romblon",
+      "https://www.ironwulf.net/2020/04/sibuyan-island-travel-guide.html",
+      "https://www.ironwulf.net/2020/02/cresta-de-gallo-sibuyan-island-sandbar.html",
+      "https://www.journeyera.com/things-to-do-sibuyan-island/",
+      "https://www.journeyera.com/sibuyan-island-waterfalls/",
+      "https://www.journeyera.com/cantingas-river-cliff-jump-sibuyan-island-romblon/",
+      "https://theoldchurches.com/?p=3595",
+      "https://ibiblio.org/lighthouse/phrom.htm",
+      "https://en.wikipedia.org/wiki/Mount_Guiting-Guiting",
+      "https://en.wikipedia.org/wiki/Sarsa_na_uyang",
+      "https://pamasahe.com/posts/starlite-ferries-resumes-daily-batangas-roxas-city-operations-via-romblon-and-sibuyan"
+    ]
+  },
+  {
+    "psgc": "175914000",
+    "town": "San Jose",
+    "province": "Romblon",
+    "thin": false,
+    "lede": "San Jose is the town of Carabao Island, the southernmost part of Romblon, just across the channel from Boracay. It is the quiet neighbor: white beaches, cliff jumps into clear water and sunsets that look back at Boracay's shore.",
+    "summary": [
+      "Boats leave Tabon port, about 10 minutes north of the Caticlan jetty port, around 9 a.m. for Hambil Pier on the east coast or Lanas on the west, a trip of 45 minutes to an hour.",
+      "There are no ATMs on the island, so bring all the cash you need from Caticlan or Boracay.",
+      "Scooters, tricycles and habal-habal are the way around; resorts can arrange scooter rentals.",
+      "Cathedral Cave gets busy with Boracay day-tour groups, so go early or late in the day.",
+      "There are no bars or party spots, and the island goes quiet after dark."
+    ],
+    "why": "Carabao Island is a short hop from Caticlan but has none of Boracay's crowds. You get sunset from a hilltop treehouse at Tagaytay Viewpoint, bamboo diving boards over clear water, and beaches you may share only with fishermen.",
+    "when": "November to March is the easiest time, with short showers and plenty of sun. April to July is hot, dry and busiest, while August to October is typhoon season and best avoided; strong habagat waves can also close the cliff-jumping spots on the west side.",
+    "where_to_base": "Lanas on the west coast has the main beach resorts and the sunset view. The town center near Hambil Pier has small lodges, eateries and bakeries and is handy for the boats back.",
+    "who": "Beach lovers, cliff jumpers and Boracay visitors after a quiet day trip or a few slow nights.",
+    "spots": [
+      {
+        "name": "Lanas Beach",
+        "type": "beach",
+        "desc": "A calm, quiet beach in Barangay Lanas on the west coast, about 15 minutes from the port, looking across to Puka Beach on Boracay. Most of the island's beach resorts are here, along with a sunset viewpoint.",
+        "tip": "Ask at Tabon if your boat stops at Lanas, which saves a ride across the island with your bags.",
+        "photo_query": "Lanas Beach Carabao Island Romblon"
+      },
+      {
+        "name": "Cathedral Cave",
+        "type": "cave",
+        "desc": "A sea cave on the west side with tunnels, smaller inner caves and man-made diving boards from about 3 meters up to around 14, linked by bamboo walkways. It is the stop most Boracay day tours make on the island.",
+        "tip": "Hire one of the guides waiting at the entrance, wear the helmet they hand out and watch your footing on the slippery rocks; there is a small entrance fee.",
+        "photo_query": "Cathedral Cave Carabao Island"
+      },
+      {
+        "name": "Koding-Koding",
+        "type": "other",
+        "desc": "Rocky cliffs with a diving board about 3 to 4 meters above the water, plus a small cave and an underwater tunnel that leads out to the sea. Bamboo rafts and cottages give shade between jumps.",
+        "tip": "Skip the jumps and the tunnel when the waves are up, which is common during the habagat months.",
+        "photo_query": "Koding Koding cliff jump Carabao Island"
+      },
+      {
+        "name": "Busay Cliff Jump",
+        "type": "other",
+        "desc": "A newer and less crowded jump site with platforms from about 1 to 5 meters above the water. Kayaks, rubber rings and life jackets can be rented on site.",
+        "tip": "Keep bags zipped and food out of sight, since monkeys live in the trees nearby.",
+        "photo_query": "Busay cliff jump Carabao Island Romblon"
+      },
+      {
+        "name": "Tagaytay Viewpoint",
+        "type": "viewpoint",
+        "desc": "A grassy coconut-farm headland facing Boracay, with treehouses to climb and cows, goats and horses grazing around it. It is the island's favorite sunset spot, and the landowner collects a small entrance fee.",
+        "tip": "Climb the treehouse, then cross the fence and walk through the tall grass to the best sunset spot; bring a flashlight for the ride back.",
+        "photo_query": "Tagaytay Viewpoint Carabao Island"
+      },
+      {
+        "name": "San Jose Beach",
+        "type": "beach",
+        "desc": "The main white-sand beach by the town center, running from the port along the main road, with clear water for swimming and snorkeling. When the tide drops in the late afternoon, seagrass beds with starfish, sea anemones and sea urchins appear.",
+        "tip": "Wear water shoes at low tide because of the sea urchins; eateries and bakeries are a few steps away.",
+        "photo_query": "San Jose Beach Carabao Island Romblon"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Romblomanon suman",
+        "desc": "A sweet, slightly oily sticky rice cake close to Batangas's sumang Taal, one of Romblon's everyday kakanin."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of St. Joseph",
+        "when": "March 19",
+        "desc": "The parish of St. Joseph, Spouse of Mary celebrates the saint the town is named after."
+      }
+    ],
+    "history": {
+      "heading": "Hambil, the island shaped like a carabao",
+      "body": "Miguel de Loarca's account calls the island Hambil, and in 1582 he renamed it Isla de Carabao because its outline looks like a water buffalo's back. The first inhabitants were Ati, and Spanish forces under Martín de Goiti arrived in 1570. Through the colonial years the island passed back and forth between the jurisdictions of Romblon and Capiz, and in 1844 its administration went to the newly founded pueblo of Looc.\n\nRepublic Act No. 4289 renamed the municipal district of Carabao Island as San Jose, and Executive Order No. 184 made it a separate municipality in 1968. Most residents speak Onhan and live from fishing and, increasingly, from tourism tied to Boracay next door.",
+      "source": "https://en.wikipedia.org/wiki/San_Jose,_Romblon"
+    },
+    "getting_there": {
+      "intro": "Carabao Island is closest to Caticlan in Aklan, the gateway to Boracay, and also has boats to Santa Fe on Tablas.",
+      "methods": [
+        {
+          "icon": "boat",
+          "title": "By boat from Tabon, Caticlan",
+          "subtitle": "45 minutes to 1 hour",
+          "detail": "From Caticlan Airport or the jetty port, take a tricycle about 10 minutes north to Tabon port. Passenger boats leave around 9 a.m. for Hambil Pier or Lanas, and the boats back to Caticlan leave early in the morning."
+        },
+        {
+          "icon": "boat",
+          "title": "By boat from Santa Fe, Tablas",
+          "subtitle": "about 1 hour",
+          "detail": "Boats link the Santa Fe port with Hambil Pier; from the island they leave around 6 a.m. and 12 noon."
+        },
+        {
+          "icon": "boat",
+          "title": "By chartered boat or day tour from Boracay",
+          "subtitle": "about 40 to 45 minutes",
+          "detail": "Boatmen on Boracay, including at Bulabog Beach, can be chartered for the crossing, or join a Carabao Island day tour if you only have a day."
+        }
+      ],
+      "footer": "Rent a scooter through your resort, or flag tricycles and habal-habal on the main roads."
+    },
+    "local_tip": "Plan your last night around the morning boat. The trip back to Caticlan leaves early, so settle your bill and pack the night before if you have a flight to catch.",
+    "faq": [
+      {
+        "question": "How do I get to Carabao Island from Boracay?",
+        "answer": "From Caticlan, ride a tricycle to Tabon port and take the passenger boat that leaves around 9 a.m., a trip of 45 minutes to an hour. From Boracay itself, charter a boat or join a day tour."
+      },
+      {
+        "question": "Is there an ATM on Carabao Island?",
+        "answer": "No. Bring enough cash for lodging, food, transport and entrance fees."
+      },
+      {
+        "question": "Is Carabao Island good for families?",
+        "answer": "Yes for the calm beaches such as Lanas and San Jose Beach. The cliff jumps at Cathedral Cave and Koding-Koding suit strong swimmers in calm seas."
+      },
+      {
+        "question": "When is the best time to visit Carabao Island?",
+        "answer": "November to March for good weather and fewer people. Avoid August to October, the typhoon season."
+      },
+      {
+        "question": "How many days should I stay?",
+        "answer": "One night covers the cliff jumps and a sunset at Tagaytay Viewpoint. Two or three nights let you slow down and enjoy the quiet beaches."
+      }
+    ],
+    "tags": ["Cliff jumping", "White beaches", "Near Boracay", "Sunsets", "Island life"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Jose,_Romblon",
+      "https://www.jonnymelon.com/carabao-island-travel-guide/",
+      "https://www.taraletsanywhere.com/romblon-carabao-island",
+      "https://www.thepoortraveler.net/?p=53184",
+      "https://jonnymelon.com/tablas/"
+    ]
+  },
+  {
+    "psgc": "175915000",
+    "town": "Santa Fe",
+    "province": "Romblon",
+    "thin": false,
+    "lede": "Santa Fe sits at the southern tip of Tablas and works as the jumping-off point for boats to Carabao Island. It is a quiet beach town in its own right, with white sand at Tablas Point and Canyayo.",
+    "summary": [
+      "The municipal port mainly serves boats to and from San Jose on Carabao Island, about an hour away.",
+      "Tablas Point, at the island's southern tip, has huts, hammocks and home-cooked food; there is a small entrance fee.",
+      "Jeepneys from Odiongan reach Looc in about an hour, and Santa Fe is the next town south.",
+      "Alcantara, home of Tugdan Airport, is the neighboring town to the northeast.",
+      "Parts of the road around the southern coast are still gravel or dirt, so ride slowly."
+    ],
+    "why": "Santa Fe trades ports and traffic for empty shoreline: white sand at Tablas Point and Canyayo, and a hill road with views to Panay and Boracay. It also turns Carabao Island into an easy side trip without going through Caticlan.",
+    "when": "December to May is drier, and the sea is calmer for the boat to Carabao Island. The habagat from about June to October brings waves to this coast; the town's Fiesta sa Dagat falls in April.",
+    "where_to_base": "A few small beach resorts around Canyayo and Tabugon and some bed and breakfasts in town are the choices. Looc, about 11 km north, has more lodging and transport.",
+    "who": "Travelers heading to Carabao Island and beachgoers who want a slow stop at the bottom of Tablas.",
+    "spots": [
+      {
+        "name": "Tablas Point",
+        "type": "beach",
+        "desc": "A white-sand beach at the southernmost tip of Tablas, set up by its landowner with beach huts, hammocks and a volleyball net. Fresh Filipino food and cold drinks are cooked on site, and a few simple bungalows take overnight guests.",
+        "tip": "It is about an hour's drive from Looc on a road with some unpaved stretches; go by scooter or hired tricycle and expect a small entrance fee.",
+        "photo_query": "Tablas Point Santa Fe Romblon"
+      },
+      {
+        "name": "Canyayo Beach",
+        "type": "beach",
+        "desc": "A beach of white sand mixed with crushed coral in Barangay Canyayo, about 4 km from the Poblacion. A couple of small resorts face it.",
+        "tip": "Take a tricycle from the Poblacion and swim in the morning, before the afternoon wind picks up.",
+        "photo_query": "Canyayo Beach Santa Fe Romblon"
+      },
+      {
+        "name": "Mateo Beach",
+        "type": "beach",
+        "desc": "A white-sand beach with clear water at Sitio Guinpoingan in Barangay Tabugon, about 5 km from the Poblacion, where a small beach resort operates.",
+        "tip": "Ride a tricycle from the Poblacion and agree on a pickup time, since few pass by.",
+        "photo_query": "Mateo Beach Tabugon Santa Fe Romblon"
+      },
+      {
+        "name": "Santa Fe Trail",
+        "type": "viewpoint",
+        "desc": "A mountain road above town with views over the Tablas Strait, Looc Bay, Panay, Carabao Island and Boracay. The town's high point, Mount Calatong, rises to about 875 meters.",
+        "tip": "Drive it on a clear late afternoon by motorbike or hired tricycle, and bring water.",
+        "photo_query": "Santa Fe Romblon mountain view Looc Bay"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Sihi",
+        "desc": "Small shellfish usually cooked in coconut milk; you pick the meat out of each shell with a pin, so it is a slow, sociable dish.",
+        "where": "Carinderias in neighboring Looc"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Fiesta sa Dagat",
+        "when": "April",
+        "desc": "Santa Fe's fiesta for its patron, St. Vincent Ferrer, also known as Fisherfolk's Day."
+      }
+    ],
+    "history": {
+      "heading": "From barrio of Looc to its own town",
+      "body": "Santa Fe's first settlers were Onhan-speaking Negritos from Panay who had reached Tablas by 1730. One local legend ties the name to the beloved daughter of an early settler, while another account links it to Santa Fe in Granada, Spain.\n\nUnder Spain, Santa Fe was a barrio of Looc until 1855, when it became a separate pueblo, and its status changed several times before the Spanish restored it as a municipality in 1892. After the province's towns were merged into special municipalities in 1940, Republic Act No. 38 made Santa Fe an independent municipality again on October 1, 1946.",
+      "source": "https://en.wikipedia.org/wiki/Santa_Fe,_Romblon"
+    },
+    "getting_there": {
+      "intro": "Santa Fe is at the southern end of the Tablas Circumferential Road, below Looc and Alcantara.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney from Odiongan",
+          "subtitle": "about 1 hour to Looc, then a short ride",
+          "detail": "Ferries from Batangas and Caticlan land at Odiongan. Scheduled jeepneys run between Odiongan and Looc, and from Looc a jeepney or tricycle continues south to Santa Fe."
+        },
+        {
+          "icon": "car",
+          "title": "By tricycle or van from Tugdan Airport",
+          "subtitle": "check flight days",
+          "detail": "Tugdan Airport is in neighboring Alcantara; hire a tricycle or van south to Santa Fe."
+        },
+        {
+          "icon": "boat",
+          "title": "By boat from Carabao Island",
+          "subtitle": "about 1 hour",
+          "detail": "Boats leave Hambil Pier on Carabao Island around 6 a.m. and 12 noon for the Santa Fe port, which also makes Santa Fe reachable from Caticlan."
+        }
+      ],
+      "footer": "Tricycles cover the town. For Tablas Point and the hill road, rent a scooter through your lodging or hire a tricycle for the day."
+    },
+    "local_tip": "Ask at the port the day before about boats to Carabao Island. Departures are few and depend on the sea, and they do not always run at the posted time.",
+    "faq": [
+      {
+        "question": "How do I get from Santa Fe to Carabao Island?",
+        "answer": "Boats run between the Santa Fe port and Hambil Pier in San Jose in about an hour. Departures are limited, so confirm the schedule at the port a day ahead."
+      },
+      {
+        "question": "What is there to do in Santa Fe, Romblon?",
+        "answer": "Swim at Tablas Point, Canyayo and Mateo beaches, drive the hill road for views of Panay and Boracay, and take a day trip to Carabao Island."
+      },
+      {
+        "question": "What is the nearest airport to Santa Fe?",
+        "answer": "Tugdan Airport in neighboring Alcantara, which has only a few flights a week. Caticlan is the alternative, with a boat to Carabao Island and on to Santa Fe."
+      }
+    ],
+    "tags": ["Beaches", "Gateway to Carabao Island", "Southern Tablas", "Viewpoints"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Santa_Fe,_Romblon",
+      "https://jonnymelon.com/tablas/",
+      "https://www.thepoortraveler.net/?p=53184",
+      "https://www.philatlas.com/luzon/mimaropa/romblon/santa-fe.html",
+      "https://awesome.blog/2016/09/romblon-food-trip-8-local-dishes.html"
+    ]
+  },
+  {
+    "psgc": "175916000",
+    "town": "Ferrol",
+    "province": "Romblon",
+    "thin": false,
+    "lede": "Ferrol is one of Romblon's smallest towns, about 8 km south of Odiongan on the west coast of Tablas. Its reason to visit is Binucot Beach, a protected cove of coconut palms, rock formations and clear water where sea turtles nest.",
+    "summary": [
+      "Ferrol is about 8 km south of Odiongan, where the ferries from Batangas land, and tricycles and jeepneys make the trip.",
+      "Binucot Beach in Barangay Bunsoran has been a marine protected area since 2009 and doubles as a turtle sanctuary; leave nests and hatchlings alone.",
+      "A rocky islet splits Binucot into two coves, and the depth changes quickly near the rocks, so keep children in the shallows.",
+      "Waves are strong during the habagat from about June to October and calm during the amihan.",
+      "SMART and Globe mobile data generally work at the beach resorts."
+    ],
+    "why": "Binucot is an uncrowded beach with rock formations, good snorkeling and sunsets that can last over an hour, all a short ride from the Odiongan port. A turtle hatchery run with the provincial and municipal governments gives the cove a conservation story too.",
+    "when": "November to April is the dry season and the best time for Binucot, with the sea calm under the amihan. From about June to October the habagat drives strong waves onto this west-facing coast.",
+    "where_to_base": "Stay at one of the small beach resorts at Binucot for the sunset, or in Odiongan, about 8 km north, for more rooms, food and transport.",
+    "who": "Snorkelers, couples and families who want a quiet beach close to the port.",
+    "spots": [
+      {
+        "name": "Binucot Beach",
+        "type": "beach",
+        "desc": "A cove on the southwestern coast of Tablas in Barangay Bunsoran, with coconut palms, a pebbly cream-colored shore and jagged rock formations. A rocky islet divides it into two coves, the clear water is good for snorkeling, and the hills at each end serve as viewpoints.",
+        "tip": "The viewpoint trails are unmarked and rough, so wear sturdy shoes; check the depth before jumping off the ocean-side rocks.",
+        "photo_query": "Binucot Beach Ferrol Romblon"
+      },
+      {
+        "name": "Binucot Pawikan Center",
+        "type": "other",
+        "desc": "A sea turtle hatchery and rescue center at Binucot set up by the provincial environment office, the DENR and the municipal government of Ferrol. Olive ridley and green sea turtles nest on the beach, and hatchlings cared for here have been released back into the sea.",
+        "tip": "Ask at the resorts whether a release is planned during your stay, and keep lights off the beach at night during nesting season.",
+        "photo_query": "Binucot turtle sanctuary Ferrol Romblon"
+      },
+      {
+        "name": "Marinor Mountainview Resort",
+        "type": "viewpoint",
+        "desc": "A highland resort in Barangay Hinaguman, easy to spot by the wooden Eiffel Tower replica at its gate and the ship-shaped MV Marinor on the slope. Its main draw is the view over the forest down to Binucot's sandbar and rocky islet.",
+        "tip": "Come in the late afternoon for the light over Binucot and stay for a meal at its restaurant.",
+        "photo_query": "Marinor Mountainview Resort Ferrol Romblon"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Odiongan longganisa",
+        "desc": "Sweet pork sausage made with sugar, garlic and annatto from neighboring Odiongan, cured to keep for days without a fridge, along with its tocino and tapa."
+      },
+      {
+        "name": "Romblon peanut butter",
+        "desc": "Romblon is a peanut-growing province, and its locally made peanut butter, whose oil does not separate, is a common pasalubong."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of St. Anthony of Padua",
+        "when": "June 13",
+        "desc": "The parish fiesta for Ferrol's patron saint, two days after the anniversary of the town's creation on June 11, 1978."
+      }
+    ],
+    "history": {
+      "heading": "Named after a bay in Spain",
+      "body": "Negritos and Mangyans lived on this part of Tablas before the Spanish arrived. In 1850 a Spanish fleet chasing Moro pirates who had raided Odiongan reached the bay to its southwest. The Spaniards named the place Ferrol for its resemblance to Ferrol in Spain, home port of the Spanish navy's northern command, and it became a barrio of Odiongan.\n\nFerrol became Romblon's 16th municipality on June 11, 1978, under Presidential Decree No. 1492 signed by President Ferdinand Marcos. With six barangays and fewer than 8,000 people in the 2024 census, it remains one of the smallest towns in the province.",
+      "source": "https://en.wikipedia.org/wiki/Ferrol,_Romblon"
+    },
+    "getting_there": {
+      "intro": "Ferrol is on the west coast of Tablas, about 8 km south of the Odiongan port and roughly 40 minutes to an hour from Tugdan Airport.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By ferry to Odiongan",
+          "subtitle": "overnight from Batangas",
+          "detail": "Ferries from Batangas, Roxas in Oriental Mindoro and Caticlan land at Odiongan. From the port, hire a tricycle straight to Binucot."
+        },
+        {
+          "icon": "car",
+          "title": "By tricycle or van from Tugdan Airport",
+          "subtitle": "about 40 minutes to 1 hour",
+          "detail": "Hire a tricycle or van from the airport in Alcantara. Flights are few, so check the schedule first."
+        }
+      ],
+      "footer": "Jeepneys and tricycles run along the Tablas Circumferential Road. From the Binucot village entrance, a cement path and then a beach road lead to the resorts."
+    },
+    "local_tip": "Arrange your ride from the Odiongan port through your resort if you can. Motorbikes for rent are hard to find at the port, and tricycle fares there are set by haggling.",
+    "faq": [
+      {
+        "question": "How do I get to Binucot Beach from Odiongan?",
+        "answer": "Take a tricycle from the Odiongan port or town, about 8 km south. Jeepneys also run toward Ferrol on the coastal road."
+      },
+      {
+        "question": "Can you see sea turtles at Binucot?",
+        "answer": "Turtles nest on the beach and the pawikan center hatches and releases them, but sightings depend on the season. Ask the resorts or the center about upcoming releases."
+      },
+      {
+        "question": "Is Binucot Beach good for kids?",
+        "answer": "Parts are shallow, but the depth changes quickly near the rocks. Keep children in the shallow areas, especially when the habagat brings waves."
+      },
+      {
+        "question": "When is the best time to visit Ferrol?",
+        "answer": "November to April, when the dry season and the amihan keep the west coast calm."
+      }
+    ],
+    "tags": ["Binucot Beach", "Sea turtles", "Snorkeling", "Sunsets", "Western Tablas"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ferrol,_Romblon",
+      "https://www.thepoortraveler.net/?p=53184",
+      "https://www.journeyera.com/binucot-beach-tablas-romblon",
+      "https://andrewfamero.blogspot.com/2010/06/ferrols-binucot-beach-home-of-green-sea.html",
+      "https://outoftownblog.com/binucot-beach",
+      "https://www.theoldchurches.com/?p=3571",
+      "https://www.philatlas.com/luzon/mimaropa/romblon/ferrol.html",
+      "https://awesome.blog/2016/09/romblon-food-trip-8-local-dishes.html"
+    ]
+  },
+  {
+    "psgc": "175917000",
+    "town": "Santa Maria",
+    "province": "Romblon",
+    "thin": true,
+    "lede": "Santa Maria is a small farming and fishing town on the east coast of Tablas, between San Agustin and Alcantara, facing the Sibuyan Sea. It has little in the way of sights and is mostly passed through on the coastal road between Tugdan Airport and the San Agustin port.",
+    "summary": [
+      "Santa Maria has six barangays and about 8,400 people; most of its land is mountainous, with a narrow plain along the coast.",
+      "The Tablas Circumferential Road runs through town, linking it with Alcantara and Tugdan Airport to the south and San Agustin to the north.",
+      "There are no well-known tourist sites, so treat it as a stop on the way rather than a base.",
+      "Onhan is the main language, with Romblomanon spoken in Bonga and Santo Niño.",
+      "The parish fiesta of the Immaculate Conception is on December 8."
+    ],
+    "why": "Santa Maria is an everyday Tablas town rather than a destination. Stop at its parish church on the drive between the airport and San Agustin.",
+    "when": "December to May is the drier stretch; the heaviest rain falls from June to September. December 8 is the town fiesta.",
+    "where_to_base": "Lodging in town is very limited. Stay in San Agustin, in Odiongan or near the airport in Alcantara and pass through.",
+    "who": "Travelers moving along the east coast of Tablas.",
+    "spots": [
+      {
+        "name": "Our Lady of the Immaculate Conception Church",
+        "type": "church",
+        "desc": "The parish church on D. Manliguez Street in the Poblacion, Concepcion Norte, established in 1982 when the town was created. Its patroness gave the town both its old name, Concepcion, and its present one.",
+        "tip": "Visit on the December 8 feast day for the fiesta, or check with the parish for Mass times.",
+        "photo_query": "Immaculate Conception Church Santa Maria Romblon"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Utan na langka",
+        "desc": "Chopped unripe jackfruit simmered in coconut milk, a plain everyday side dish in Romblon homes."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of the Immaculate Conception",
+        "when": "December 8",
+        "desc": "The parish fiesta of Our Lady of the Immaculate Conception, the patroness the town has honored in its names since 1910."
+      }
+    ],
+    "history": {
+      "heading": "Cagbagacay, Concepcion, Imelda, Santa Maria",
+      "body": "In Spanish times the place was Cagbagacay, a barrio of Guintigui-an, today's San Agustin, named after bagacay, a wild bamboo. In 1910 it was renamed Concepcion after its patroness, the Immaculate Conception.\n\nBatas Pambansa Blg. 234 created the municipality on September 12, 1982, from the barrios of Concepcion Norte, Bonga and Concepcion Sur, and named it Imelda after First Lady Imelda Marcos. After the 1986 People Power Revolution, Republic Act No. 6651 renamed it Santa Maria on April 17, 1988, and San Isidro, Paroyhog and Santo Niño were added as barangays.",
+      "source": "https://en.wikipedia.org/wiki/Santa_Maria,_Romblon"
+    },
+    "getting_there": {
+      "intro": "Santa Maria is on the east coast of Tablas, about 15 km north of Alcantara, where Tugdan Airport is, and about 20 km south of San Agustin.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By tricycle or van from Tugdan Airport",
+          "subtitle": "a short ride north",
+          "detail": "Ride north along the coastal road from Alcantara. Vans and jeepneys heading to San Agustin pass through town."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney from San Agustin",
+          "subtitle": "about 20 km south",
+          "detail": "Coming off the boat from Romblon town at San Agustin, take a jeepney or tricycle south along the coast."
+        }
+      ],
+      "footer": "Tricycles handle short trips within town."
+    },
+    "local_tip": "If you land at Tugdan and are crossing to Romblon town, you will pass through Santa Maria on the way to San Agustin; leave the airport early enough to make the morning or early afternoon boats.",
+    "faq": [
+      {
+        "question": "Is there anything to see in Santa Maria, Romblon?",
+        "answer": "Very little for tourists. The parish church is the main landmark, and most visitors only pass through on the coastal road."
+      },
+      {
+        "question": "How far is Santa Maria from Tugdan Airport?",
+        "answer": "About 15 km, a short tricycle or van ride north from Alcantara along the coastal road."
+      },
+      {
+        "question": "Why was Santa Maria once called Imelda?",
+        "answer": "The town was created in 1982 and named after Imelda Marcos. It was renamed Santa Maria in 1988, after the Immaculate Conception."
+      }
+    ],
+    "tags": ["East coast Tablas", "Parish church", "Small town"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Santa_Maria,_Romblon",
+      "https://www.philatlas.com/luzon/mimaropa/romblon/santa-maria.html",
+      "https://theoldchurches.com/?p=3569",
+      "https://www.thepoortraveler.net/?p=53184"
+    ]
+  },
+  {
+    "type": "province",
+    "province": "Romblon",
+    "lede": "Romblon is an island province in the middle of the Philippines, made up of Tablas, Sibuyan, Romblon Island, Carabao Island and smaller isles in the Sibuyan Sea, with Romblon town as its capital. Known as the country's marble capital, it suits slow island hopping: Spanish forts and the Bonbon sandbar on Romblon Island, Sibuyan's rivers and Mount Guiting-Guiting, the Blue Hole and beaches of Tablas, and Carabao Island's cliffs just off Boracay.",
+    "summary": [
+      "Romblon has 17 towns: nine on Tablas, three on Sibuyan, Romblon town on its own island, San Jose on Carabao Island, and Banton, Concepcion and Corcuera on the islands to the north.",
+      "Tablas has the province's only airport, at Tugdan in Alcantara. Every other island is reached by boat, and ferries change schedules or cancel in bad weather.",
+      "Odiongan is the main ferry port of Tablas, San Agustin is the crossing point to Romblon town, and boats to Carabao Island leave from Santa Fe and from Tabon near Caticlan.",
+      "Carry cash. ATMs are scarce or unreliable on Sibuyan and in the smaller Tablas towns, and Carabao Island has none.",
+      "Three local languages are spoken, Romblomanon, Onhan and Asi, and Tagalog is widely understood."
+    ],
+    "why": "Romblon packs very different islands into one trip: the coral-stone forts, cathedral and marble carvers of Romblon town, Sibuyan's clean rivers, waterfalls and 2,058-meter Mount Guiting-Guiting, Tablas's Blue Hole, Binucot Beach, Looc fish sanctuary and Calatrava island hopping, and Carabao Island's cliff jumps across from Boracay. Bonbon Beach made the World's 50 Best Beaches list in 2024 and 2025, yet the province still sees few tourists.",
+    "when": "January to May is the drier, calmer stretch and the best time for island hopping, Cresta de Gallo and the Bonbon sandbar. June to November is the wet season, with typhoons and more cancelled boats, and west-facing coasts get rough under the habagat. Romblon town's Biniray Festival is in the second week of January, and Mount Guiting-Guiting closes to hikers from November to January.",
+    "where_to_base": "Plan by island. Base in Romblon town for Romblon Island and its three islets, in Odiongan or San Andres for northern and western Tablas, in Looc or Santa Fe for the south, in San Fernando or Magdiwang on Sibuyan, and at Lanas on Carabao Island. A week covers Romblon Island, one side of Tablas and Sibuyan with room for ferry delays.",
+    "who": "Island hoppers, divers and freedivers, hikers, heritage travelers and anyone at ease with simple lodging and loose schedules.",
+    "history": {
+      "heading": "Recollect forts, marble and the Banton cloth",
+      "body": "People lived on these islands long before the Spanish: the Banton Cloth, found in the Guyangan Cave System on Banton in 1936, is the earliest known warp ikat textile in Southeast Asia. Spanish forces arrived in 1569, and Augustinian Recollect missionaries came in 1635, building churches and forts against Moro raiders and Dutch pirates, among them the twin forts and the cathedral of Romblon town. The islands were placed under Capiz in 1716.\n\nKatipunan forces under Gen. Mariano Riego de Dios took the capital on July 25, 1898, and the Americans set up civil government on March 16, 1901. Romblon was a sub-province of Capiz from 1907 to 1918, and a 1940 law merged its towns into four special municipalities until Republic Act No. 38 restored them in 1946. Japanese troops garrisoned the province from March 1942 until its liberation in March 1945.",
+      "source": "https://en.wikipedia.org/wiki/Romblon"
+    },
+    "getting_there": {
+      "intro": "Most travelers arrive by ferry from Batangas, by air to Tugdan Airport on Tablas, or through Caticlan in Aklan for Carabao Island and southern Tablas.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By ferry from Batangas",
+          "subtitle": "about 7 to 10 hours",
+          "detail": "Starlite, Montenegro and 2GO have sailed from Batangas to Odiongan, Romblon town and Sibuyan, mostly in the afternoon or evening. Starhorse sails from Lucena, and Starlite links Romblon and Sibuyan with Roxas City in Capiz."
+        },
+        {
+          "icon": "plane",
+          "title": "By air to Tugdan Airport, Alcantara",
+          "subtitle": "check current flights",
+          "detail": "Sunlight Air began flying Clark to Tablas twice a week in August 2026, after more than a year without scheduled flights. Confirm the schedule before building a trip around it."
+        },
+        {
+          "icon": "boat",
+          "title": "By boat from Caticlan",
+          "subtitle": "about 1 hour to Carabao Island",
+          "detail": "Passenger boats leave Tabon port, just north of the Caticlan jetty port, for Carabao Island each morning, and ferries also run from Caticlan to Odiongan."
+        }
+      ],
+      "footer": "Between islands, pump boats and RORO ferries cross from San Agustin to Romblon town in 40 minutes to an hour, ferries run from Romblon town to Sibuyan in two to three hours, and boats link Santa Fe with Carabao Island in about an hour. On land, jeepneys and tricycles follow the circumferential roads of Tablas and Sibuyan, and most lodgings can arrange a motorbike."
+    },
+    "local_tip": "Build a spare day into any plan that involves Sibuyan or a long crossing. Ferries leave very early, sometimes run hours late and are cancelled when the sea is rough, so never book a flight home on the same day as an inter-island boat.",
+    "faq": [
+      {
+        "question": "How many days do I need in Romblon?",
+        "answer": "Five to seven days covers Romblon Island, part of Tablas and Sibuyan, with slack for ferry delays. With three days, stick to one island, such as Romblon Island or Carabao Island."
+      },
+      {
+        "question": "How do I get to Romblon from Manila?",
+        "answer": "Take a ferry from Batangas to Odiongan, Romblon town or Sibuyan, or fly from Clark to Tugdan Airport on Tablas when flights are running. For Carabao Island, fly to Caticlan and take the boat from Tabon port."
+      },
+      {
+        "question": "Which part of Romblon is best for beaches?",
+        "answer": "Romblon Island has the Bonbon sandbar and the islets of Logbon, Alad and Cobrador, Carabao Island has quiet white beaches near Boracay, and Tablas has Binucot in Ferrol and the beaches of Santa Fe. Sibuyan's Cresta de Gallo is the most remote."
+      },
+      {
+        "question": "What should I buy in Romblon?",
+        "answer": "Marble from Romblon town, from small mortars and keychains to vases, plus locally made peanut butter, and sarsa if you will eat it soon."
+      },
+      {
+        "question": "Can you climb Mount Guiting-Guiting?",
+        "answer": "Yes, with a permit and a guide from the DENR office in Magdiwang. It is among the hardest climbs in the country, takes one to three days and is closed from November to January."
+      }
+    ],
+    "tags": ["Island hopping", "Marble", "Spanish forts", "Mount Guiting-Guiting", "Blue hole", "Beaches"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Romblon",
+      "https://en.wikipedia.org/wiki/Romblon,_Romblon",
+      "https://en.wikipedia.org/wiki/Mount_Guiting-Guiting",
+      "https://en.wikipedia.org/wiki/Tablas_Island_Blue_Hole",
+      "https://www.thepoortraveler.net/?p=53184",
+      "https://www.sunlightair.ph/news-releases/clark-to-tablas-romblon-flights-launch-august-2026",
+      "https://www.ch-aviation.com/news/170441-tablas-philippines-to-regain-scheduled-ops-in-mid-3q26",
+      "https://www.philstar.com/nation/2022/10/26/2219497/heres-how-get-romblon-province",
+      "https://pamasahe.com/posts/starlite-ferries-resumes-daily-batangas-roxas-city-operations-via-romblon-and-sibuyan",
+      "https://www.jonnymelon.com/carabao-island-travel-guide/",
+      "https://www.ironwulf.net/2020/04/sibuyan-island-travel-guide.html",
+      "https://www.gmanetwork.com/news/lifestyle/travel/944512/el-nido-s-entalula-romblon-s-bon-bon-named-among-world-s-best-50-beaches-anew/story"
+    ]
+  }
+]
