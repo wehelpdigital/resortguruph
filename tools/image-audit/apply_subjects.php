@@ -88,6 +88,10 @@ foreach ($picks as $id => $pick) {
         for ($n = 2; is_file($root . $rel) || DB::table('rg_media')->where('path', $rel)->exists(); $n++) $rel = "rg-media/$dirName/$slug-$n.jpg";
         if ($dry) { $done++; continue; }
         $data = fetchUrl($url, $ctx);
+        // originals are throttled harder than thumbnails (429): fall back to the large thumb sizes
+        if (!$data && ($c['source'] ?? '') !== 'flickr' && str_contains($base, '/thumb/')) {
+            foreach ([1280, 960] as $px) if ($data = fetchUrl(preg_replace('~/\d+px-~', "/{$px}px-", $base), $ctx)) break;
+        }
         $im = $data ? @imagecreatefromstring($data) : false;
         if (!$im) { fwrite(STDERR, "#$id: download failed $url\n"); $failed++; continue; }
         if (imagesx($im) > 1280) $im = imagescale($im, 1280, -1, IMG_BICUBIC);
