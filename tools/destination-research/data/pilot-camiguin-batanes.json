@@ -1,0 +1,1097 @@
+[
+  {
+    "psgc": "101801000",
+    "town": "Catarman",
+    "province": "Camiguin",
+    "thin": false,
+    "lede": "Catarman is counted as Camiguin's oldest town, and its Barangay Bonbon holds the island's best-known heritage sites: the Sunken Cemetery cross, the coral-stone church ruins and the Stations of the Cross up Mount Vulcan. Inland, the town adds Tuasan Falls, a large cold spring and a pool of natural soda water.",
+    "summary": [
+      "The Sunken Cemetery, the Gui-ob church ruins and the Walkway to the Old Volcano are all in Barangay Bonbon, which is closer to Mambajao than to Catarman's own town proper.",
+      "The church ruins and the Sunken Cemetery are declared National Cultural Treasures.",
+      "Tuasan Falls, Santo Niño Cold Spring and the Bura soda water pool are inland, up paved side roads off the circumferential highway.",
+      "Catarman has no port or airport; arrive through Benoni port in Mahinog or through Mambajao and loop around by multicab or motorbike.",
+      "Holy Week brings the Panaad pilgrimage, when the Walkway to the Old Volcano fills with devotees."
+    ],
+    "why": "Catarman is where Camiguin's volcanic history is easiest to read: a cemetery taken by the sea, a church gutted in 1871, and the young volcano that did both standing right behind them. The inland springs and Tuasan Falls fill the rest of the day without much driving.",
+    "when": "March to May has the driest weather and the calmest water for the boat out to the Sunken Cemetery cross. Expect crowds on the Walkway during Holy Week and around the Lanzones Festival in late October.",
+    "where_to_base": "Most visitors sleep in Mambajao and treat Catarman as a half-day loop, since Bonbon is a short drive from the capital. Mambajao also has more places to eat and easier transport.",
+    "who": "History buffs, snorkelers, pilgrims and families who would rather swim in cold springs than sit on a beach.",
+    "spots": [
+      {
+        "name": "Sunken Cemetery",
+        "type": "heritage",
+        "desc": "A large white cross on a platform in the bay marks the old Catarman cemetery, which slid under the sea during the 1871 eruption of Mount Vulcan. The cross was put up in 1982, and the waters around it are a marine protected area where snorkelers and divers look for traces of the old graves.",
+        "tip": "Small boats ferry visitors from the shore to the cross platform; come in the late afternoon if you want the sunset behind it.",
+        "photo_query": "Sunken Cemetery Camiguin"
+      },
+      {
+        "name": "Gui-ob Church Ruins",
+        "type": "church",
+        "desc": "The coral-stone walls, convent remains and bell tower base of the old Bonbon church are what survived the 1871 eruption that buried the town. Built in the early 1800s, the ruins are now a National Cultural Treasure, with grass and vines growing over the thick walls.",
+        "tip": "It is just off the highway in Bonbon, so see it in the same stop as the Sunken Cemetery and the Walkway.",
+        "photo_query": "Catarman Church Ruins Camiguin"
+      },
+      {
+        "name": "Walkway to the Old Volcano",
+        "type": "landmark",
+        "desc": "A concrete trail climbs the slope of Mount Vulcan past 14 life-size statues of the Stations of the Cross. It is a pilgrimage route during Holy Week, and the upper stations look down on the Sunken Cemetery cross and the west coast.",
+        "tip": "Go early with water; if you do not want the full climb, the ninth or tenth station already has a view of the Sunken Cemetery.",
+        "photo_query": "Walkway to the Old Volcano Camiguin"
+      },
+      {
+        "name": "Tuasan Falls",
+        "type": "waterfall",
+        "desc": "A waterfall of about 25 meters at the head of a green valley in Barangay Mainit, falling into a shallow, rocky basin. The old 6-kilometer hike has been replaced by a paved road, so you can now ride almost to the falls.",
+        "tip": "The pool is shallow and full of stones, so bring water shoes and plan on wading rather than swimming laps.",
+        "photo_query": "Tuasan Falls Camiguin"
+      },
+      {
+        "name": "Santo Niño Cold Spring",
+        "type": "spring",
+        "desc": "A large stone-lined pool fed by cold, clear water that bubbles up through the sandy bottom, with a separate shallow pool for children. Small fish share the water, and picnic huts and changing rooms line the edge.",
+        "tip": "It is about 4 km uphill from the town proper, and the municipal tourism page lists it as open Tuesday to Sunday, so avoid Mondays.",
+        "photo_query": "Santo Nino Cold Spring Camiguin"
+      },
+      {
+        "name": "Bura Soda Water Pool",
+        "type": "spring",
+        "desc": "Two pools at the foot of Mount Hibok-Hibok filled from underground springs of naturally carbonated water. There are taps where you can drink the soda water, plus picnic huts and changing rooms.",
+        "tip": "It is about 15 minutes by multicab from the Sunken Cemetery viewing area, so it fits the same afternoon.",
+        "photo_query": "Bura Soda Water Pool Camiguin"
+      },
+      {
+        "name": "Catarman Night Market",
+        "type": "market",
+        "desc": "On Friday and Saturday nights the town proper sets up a night bazaar with street food, drinks and a live band. It draws a local crowd and is a relaxed place for dinner after the day-trippers head back to Mambajao.",
+        "tip": "It only runs on weekends, so schedule your Catarman day for a Friday or Saturday if you want to stay for dinner.",
+        "photo_query": "Catarman Camiguin night market"
+      }
+    ],
+    "foods": [
+      { "name": "Lanzones", "desc": "Camiguin's small, sweet lanzones are harvested around September to November, and fruit sellers set up outside the Gui-ob church ruins and along the highway.", "where": "Vendors outside the church ruins in Bonbon" },
+      { "name": "Pastel", "desc": "The soft bun filled with yema custard that Camiguin is known for, bought by the box as pasalubong.", "where": "Pasalubong shops in Mambajao and near the ports" }
+    ],
+    "festivals": [
+      { "name": "Panaad sa Camiguin", "when": "Holy Week", "desc": "Devotees walk the island's circumferential road as a vow, and many climb the Walkway to the Old Volcano in Bonbon to pray the Stations of the Cross." },
+      { "name": "Catarman Day", "when": "August 30", "desc": "The town's founding anniversary, a special non-working holiday in Catarman under Republic Act 11182." }
+    ],
+    "history": {
+      "heading": "The town that moved after Mount Vulcan",
+      "body": "Catarman is counted as Camiguin's oldest town, a parish under the patronage of San Roque from which Sagay and Mambajao were later separated in the mid-1800s. The original settlement stood at Bonbon on the west coast, with a stone church built in the early 1800s and a cemetery near the shore.\n\nIn 1871 a new volcano, Mount Vulcan, broke out beside the old town. Lava and ash destroyed Bonbon, part of the shore subsided and carried the cemetery under the sea, and the town was rebuilt at its present site while many families moved north to Mambajao. The church ruins and the Sunken Cemetery have since been declared National Cultural Treasures.",
+      "source": "https://www.philstar.com/travel-and-tourism/2019/01/11/1883967/3-camiguin-tourist-spots-declared-heritage-sites"
+    },
+    "getting_there": {
+      "intro": "Most travelers fly into Laguindingan near Cagayan de Oro, take a bus to Balingoan port and cross to Benoni in Mahinog, then go around the island to Catarman. There are also direct flights from Cebu to Camiguin Airport in Mambajao.",
+      "methods": [
+        { "icon": "ferry", "title": "By ferry from Balingoan", "subtitle": "about 1 hour", "detail": "Ferries run through the day from Balingoan, about two hours by bus from Cagayan de Oro, to Benoni port. From Benoni, Catarman's town proper is roughly 40 minutes to an hour by multicab along the south coast." },
+        { "icon": "plane", "title": "By plane from Cebu", "subtitle": "under an hour", "detail": "Flights land at Camiguin Airport in Mambajao, and the Bonbon heritage sites are a short drive west along the coastal road." },
+        { "icon": "ferry", "title": "By ferry from Jagna, Bohol", "subtitle": "about 4 hours", "detail": "A daily roll-on roll-off ferry links Jagna to Balbagon port in Mambajao, useful if you are coming from Bohol." }
+      ],
+      "footer": "Multicabs, motorelas and habal-habal run the circumferential road; for the inland falls and springs, hire a driver for the day or rent a motorbike."
+    },
+    "local_tip": "Bonbon is about 16 km from Catarman's town proper but much nearer Mambajao, so do the Sunken Cemetery, church ruins and Walkway on your way out of the capital, and save the inland falls and springs for a separate loop.",
+    "faq": [
+      { "question": "Is the Sunken Cemetery in Catarman or Mambajao?", "answer": "It is in Barangay Bonbon, Catarman, on the west coast. Bonbon is closer to Mambajao than to Catarman's town proper, which is why tours often treat it as a stop just outside the capital." },
+      { "question": "Can you snorkel at the Sunken Cemetery?", "answer": "Yes. The water around the cross is a marine protected area and a common snorkeling and beginner dive site; small boats take you out from the shore." },
+      { "question": "How much time do I need for Catarman?", "answer": "A full day covers the Bonbon heritage sites, Tuasan Falls and one of the springs. The Bonbon sites alone take about half a day." },
+      { "question": "Which day of the week is best for Catarman?", "answer": "Friday or Saturday, so you can end at the night market. Santo Niño Cold Spring is listed as closed on Mondays." }
+    ],
+    "tags": ["Heritage", "Sunken Cemetery", "Cold springs", "Waterfalls", "Snorkeling", "Pilgrimage"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Catarman,_Camiguin",
+      "https://sites.google.com/view/catarman-camiguin-tourism/tourist-spots",
+      "https://sites.google.com/view/catarman-camiguin-tourism/about",
+      "https://www.philstar.com/travel-and-tourism/2019/01/11/1883967/3-camiguin-tourist-spots-declared-heritage-sites",
+      "https://transitpinas.com/camiguin-wonders-of-catarman/",
+      "https://benjielayug.com/2025/02/bura-soda-water-pool-catarman-camiguin.html",
+      "https://www.taraletsanywhere.com/things-to-do-camiguin",
+      "https://lawphil.net/statutes/repacts/ra2019/ra_11182_2019.html",
+      "https://jontotheworld.com/festivals-in-camiguin/"
+    ]
+  },
+  {
+    "psgc": "101802000",
+    "town": "Guinsiliban",
+    "province": "Camiguin",
+    "thin": false,
+    "lede": "Guinsiliban is Camiguin's least populated town, a quiet stretch of the south coast with a Spanish-era watchtower and the giant clam sanctuary at Cantaan. It is a short ride from Benoni port, so it slots easily into an arrival or departure day.",
+    "summary": [
+      "The giant clam sanctuary and nursery at Kabila White Beach in Cantaan is the main draw, and snorkeling there is guided.",
+      "Snorkel sets and floaters can be rented at the sanctuary, and there is a glass-bottom boat for non-swimmers.",
+      "The old Moro watchtower near the pier is a declared National Cultural Treasure.",
+      "Mount Ilihan, also called Monte Calvario, is a Holy Week climb for devotees.",
+      "Most visitors come on a day trip from Mambajao or straight from Benoni port."
+    ],
+    "why": "The Cantaan sanctuary lets you snorkel over rows of giant clams raised by the community, which few places in the country offer. The watchtower adds a short heritage stop on the same road.",
+    "when": "Aim for a calm, sunny morning between March and May for the clearest water at Cantaan. Mount Ilihan is busiest during Holy Week, and sea plans can change on rough days.",
+    "where_to_base": "Most people stay in Mambajao and visit on the way to or from Benoni port. There are a few small resorts near Cantaan for anyone who wants a quiet night on the south coast.",
+    "who": "Snorkelers, families with children who swim, and travelers passing through Benoni port with half a day to spare.",
+    "spots": [
+      {
+        "name": "Giant Clam Sanctuary",
+        "type": "dive site",
+        "desc": "The Cantaan sanctuary keeps more than a thousand giant clams of several species in the shallows, and raises young clams in on-shore tanks before moving them to the sea. Guided snorkel tours take about 45 minutes and follow a strict no-touch rule.",
+        "tip": "Budget two to three hours for the tour and a swim, and ask for the glass-bottom boat if someone in your group does not snorkel.",
+        "photo_query": "Giant Clam Sanctuary Cantaan Camiguin"
+      },
+      {
+        "name": "Kabila White Beach",
+        "type": "beach",
+        "desc": "A cove of fine white sand in Cantaan, also spelled Kibila, with clear water in front of the clam sanctuary. It is much quieter than the resort strip on the north coast, and a restaurant by the beach serves seafood.",
+        "tip": "Combine it with the clam tour and lunch by the water; together they make an easy half day.",
+        "photo_query": "Kibila Beach Guinsiliban Camiguin"
+      },
+      {
+        "name": "Guinsiliban Moro Watchtower",
+        "type": "heritage",
+        "desc": "A Spanish-era stone lookout in North Poblacion, built so residents could spot raiders approaching from the sea. Locals called it Kuta Silipanan or Siliban, a fort for peeking out, and it is now a declared National Cultural Treasure.",
+        "tip": "It stands behind the elementary school near the pier and the usual way in is through the school grounds, so go outside class hours or ask the guard.",
+        "photo_query": "Guinsiliban watchtower Camiguin"
+      },
+      {
+        "name": "Mount Ilihan",
+        "type": "mountain",
+        "desc": "Mount Ilihan, also known as Monte Calvario or Mount Calvary, is one of the most popular mountains on Camiguin and a pilgrimage climb during Holy Week. The town tourism office promotes it as part of the island's mountain tourism program.",
+        "tip": "Ask the Guinsiliban municipal tourism office about trail conditions and a local guide before you go, especially outside Holy Week.",
+        "photo_query": "Mount Ilihan Guinsiliban Camiguin"
+      }
+    ],
+    "foods": [
+      { "name": "Lanzones", "desc": "The fruit Camiguin is famous for, small and sweet, harvested across the island from about September to November.", "where": "Roadside stalls in season" },
+      { "name": "Pastel", "desc": "Camiguin's yema-filled bun, which many travelers pick up by the box before catching the ferry home.", "where": "Pasalubong shops near the ports and in Mambajao" }
+    ],
+    "festivals": [
+      { "name": "Holy Week climb of Mount Ilihan", "when": "Holy Week", "desc": "As part of Camiguin's Panaad observance, devotees climb Mount Ilihan to pray, making it the mountain's busiest time of year." }
+    ],
+    "history": {
+      "heading": "A lookout against raiders",
+      "body": "The provincial history places one of Camiguin's earliest Spanish settlements in Guinsiliban, and its coastal watchtower was built to warn residents of raiders who carried off women and children. Locals recall an old kota, or fort, on the site before the Gabaldon school building went up, and the surviving tower has been declared a National Cultural Treasure.\n\nFor many years Guinsiliban was an annex of the Sagay parish. It became a separate municipality in 1950 and remains the least populated town on the island, with seven barangays along the south coast.",
+      "source": "https://www.philstar.com/travel-and-tourism/2019/01/11/1883967/3-camiguin-tourist-spots-declared-heritage-sites"
+    },
+    "getting_there": {
+      "intro": "Guinsiliban is the first town south of Benoni port, where ferries from Balingoan in Misamis Oriental land.",
+      "methods": [
+        { "icon": "ferry", "title": "By ferry from Balingoan", "subtitle": "about 1 hour", "detail": "Take a bus from Cagayan de Oro to Balingoan port, around two hours, cross to Benoni in Mahinog, then ride a multicab or habal-habal south to Guinsiliban and Cantaan." },
+        { "icon": "plane", "title": "By plane from Cebu", "subtitle": "under an hour", "detail": "Camiguin Airport is in Mambajao on the north coast; from there the Cantaan sanctuary is about an hour by road around the east side of the island." }
+      ],
+      "footer": "Motorelas and habal-habal wait at Benoni port; agree on the fare and the stops before you set off."
+    },
+    "local_tip": "Do Cantaan on your arrival or departure day: it is close to Benoni port, so you can snorkel with the clams, eat lunch on the beach and still make an afternoon ferry.",
+    "faq": [
+      { "question": "Where is the giant clam sanctuary in Camiguin?", "answer": "It is in Cantaan, Guinsiliban, at Kabila (Kibila) White Beach on the south coast, about an hour from Mambajao and a short ride from Benoni port." },
+      { "question": "Do I need a guide to snorkel with the giant clams?", "answer": "Yes. Snorkeling in the sanctuary is guided, and visitors may not touch or lift the clams or take anything from the water." },
+      { "question": "Can non-swimmers see the clams?", "answer": "Yes. Young clams are kept in tanks on shore, and a glass-bottom boat goes over the snorkeling area." },
+      { "question": "Is there a place to stay in Guinsiliban?", "answer": "There are a few small resorts near Cantaan, but most visitors stay in Mambajao or near Benoni and come on a day trip." }
+    ],
+    "tags": ["Giant clams", "Snorkeling", "Beach", "Heritage", "Day trip"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guinsiliban",
+      "https://en.wikipedia.org/wiki/Camiguin",
+      "https://www.philstar.com/travel-and-tourism/2019/01/11/1883967/3-camiguin-tourist-spots-declared-heritage-sites",
+      "https://www.taraletsanywhere.com/giant-clam-sanctuary-camiguin/",
+      "https://www.thebackpackadventures.com/2013/09/featured-destination-kabila-white-beach.html",
+      "https://mirror.pia.gov.ph/news/2023/04/24/guinsiliban-to-boost-mountain-tourism-cultural-sites",
+      "https://www.philstar.com/the-freeman/opinion/2018/03/21/1798933/parishes-island-camiguin"
+    ]
+  },
+  {
+    "psgc": "101803000",
+    "town": "Mahinog",
+    "province": "Camiguin",
+    "thin": false,
+    "lede": "Mahinog is Camiguin's front door for most visitors, since ferries from Balingoan dock at Benoni port here. It is also the jump-off for Mantigue Island and home to Taguines Lagoon and the Katunggan mangrove boardwalk.",
+    "summary": [
+      "Benoni port, where most ferries from mainland Mindanao arrive, is in Mahinog.",
+      "Boats to Mantigue Island, a protected sea turtle sanctuary with a white beach, leave from Benoni, San Roque and Binaliwan.",
+      "Taguines Lagoon has kayaks, paddle boards, a zipline over the water and a seafood restaurant on stilts.",
+      "Katunggan Mangrove Park has long boardwalks through the mangroves and huts over the water for swimming at high tide.",
+      "Mahinog Charter Day on July 1 brings a parade and a pageant."
+    ],
+    "why": "Mahinog has the easiest island hop on Camiguin: Mantigue is a short boat ride away and you can snorkel straight off its beach. Taguines and Katunggan are both within a few minutes of the port, so the whole day stays close.",
+    "when": "March to May gives the calmest crossings to Mantigue, and boats can be called off in rough weather. Go to Katunggan at high tide if you want to swim from the huts.",
+    "where_to_base": "There are a few resorts around Benoni and Taguines Lagoon, handy for an early boat to Mantigue or a first-ferry departure. Mambajao, 30 to 40 minutes away, has more choice.",
+    "who": "Families, snorkelers and travelers who want water activities close to the port.",
+    "spots": [
+      {
+        "name": "Mantigue Island",
+        "type": "island",
+        "desc": "A small island about 3.5 km off the Mahinog coast, also called Magsaysay Island, with a white sand beach on one side and a deep drop-off on the other. It was once a fishing village but is now a protected area and sea turtle sanctuary, and the coral starts a short swim from shore.",
+        "tip": "Hire a boat at San Roque or Benoni in the morning; the crossing takes 25 to 30 minutes and stays on the island are time-limited, so bring your snorkel and food.",
+        "photo_query": "Mantigue Island Camiguin"
+      },
+      {
+        "name": "Taguines Lagoon",
+        "type": "lake",
+        "desc": "A man-made lagoon near Benoni port ringed by cliffs and fishpens raising bangus, rabbitfish and crabs, and home to the Benoni Marine Sanctuary run by the fisheries bureau. You can kayak, pedal or paddle between the fish cages, and a zipline crosses the water to the floating restaurant.",
+        "tip": "It is about 1 km from Benoni port, so it works as a first stop on arrival or a last one before the ferry.",
+        "photo_query": "Taguines Lagoon Camiguin"
+      },
+      {
+        "name": "Katunggan Mangrove Park",
+        "type": "park",
+        "desc": "A mangrove park in Benoni with wooden and bamboo boardwalks raised over the wetland, picnic huts built out over the sea and stands of black mangrove with upright breathing roots. Locals swim from the huts, kayak and paddle board, and there is a small restaurant on site.",
+        "tip": "Check the tide before going, since swimming from the huts is best at high tide, and expect more local families on weekends.",
+        "photo_query": "Katunggan Mangrove Park Camiguin"
+      }
+    ],
+    "foods": [
+      { "name": "Lagoon seafood and kinilaw", "desc": "Fish and crabs from the Taguines fishpens are cooked to order, fried, steamed, grilled, in soup or as kinilaw.", "where": "J&A Fishpen floating restaurant on Taguines Lagoon" },
+      { "name": "Pastel", "desc": "Boxes of Camiguin's yema-filled buns are the usual thing to carry onto the ferry at Benoni.", "where": "Pasalubong stalls near Benoni port" }
+    ],
+    "festivals": [
+      { "name": "Mahinog Charter Day", "when": "July 1", "desc": "A special non-working holiday in Mahinog, set by Republic Act 8253 and marked with a parade and a beauty pageant." }
+    ],
+    "history": {
+      "heading": "Port town of the east coast",
+      "body": "Mahinog grew as a parish on Camiguin's east coast, separated from its mother parish of Sagay by a Spanish decree in 1860 and placed under St. Michael the Archangel. The old town center sits about a kilometer inland from the shore.\n\nThe municipality was chartered on July 1, 1948, a date it still marks each year as Mahinog Charter Day. Its port at Benoni now takes most of the ferries from Balingoan, which makes Mahinog the first stop on the island for many visitors.",
+      "source": "https://www.philstar.com/the-freeman/opinion/2018/03/21/1798933/parishes-island-camiguin"
+    },
+    "getting_there": {
+      "intro": "Most of Camiguin's sea traffic comes in through Mahinog, where ferries from Balingoan land at Benoni port.",
+      "methods": [
+        { "icon": "ferry", "title": "By ferry from Balingoan", "subtitle": "about 1 hour", "detail": "Buses from Cagayan de Oro's Agora terminal reach Balingoan port in about two hours, and ferries cross to Benoni through the day." },
+        { "icon": "plane", "title": "By plane from Cebu", "subtitle": "under an hour", "detail": "Flights land in Mambajao; from the airport, Mahinog is about 30 to 40 minutes by multicab along the east coast." }
+      ],
+      "footer": "Habal-habal and multicabs wait at Benoni port; for Mantigue, ask to be dropped at the San Roque boat landing."
+    },
+    "local_tip": "If you come in on an early ferry, Mantigue, Taguines and Katunggan are all a short ride from Benoni, so you can do them before checking in elsewhere on the island.",
+    "faq": [
+      { "question": "How do I get to Mantigue Island?", "answer": "Hire a boat from the landing at San Roque or Benoni in Mahinog. The trip takes about 25 to 30 minutes and depends on the weather." },
+      { "question": "Is there snorkeling at Mantigue?", "answer": "Yes. The island is a marine sanctuary, and the coral starts a few meters from the beach; guides and gear are available on the island." },
+      { "question": "How far is Benoni port from Mambajao?", "answer": "About 30 to 40 minutes by multicab or habal-habal along the coastal road." },
+      { "question": "Is Mahinog good for families?", "answer": "Yes. Mantigue's beach, the kayaks at Taguines Lagoon and the Katunggan boardwalk are easy outings for children who are comfortable in the water." }
+    ],
+    "tags": ["Island hopping", "Snorkeling", "Mangroves", "Lagoon", "Port town"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mahinog",
+      "https://en.wikipedia.org/wiki/Mantigue",
+      "https://benjielayug.com/2025/02/taguines-lagoon-mahinog-camiguin-2.html",
+      "https://benjielayug.com/2025/02/katunggan-mangrove-park-mahinog-camiguin.html",
+      "https://www.taraletsanywhere.com/mantigue-island",
+      "https://lawphil.net/statutes/repacts/ra1997/pdf/ra_8253_1997.pdf",
+      "https://www.philstar.com/the-freeman/opinion/2018/03/21/1798933/parishes-island-camiguin"
+    ]
+  },
+  {
+    "psgc": "101804000",
+    "town": "Mambajao",
+    "province": "Camiguin",
+    "thin": false,
+    "lede": "Mambajao is Camiguin's capital and the town most visitors use as a base, with the airport, Balbagon port and the beach resorts of Agoho and Yumbing. White Island, Katibawasan Falls, Ardent Hot Springs and the trail up Mount Hibok-Hibok are all within its borders.",
+    "summary": [
+      "The airport and Balbagon port, for ferries from Jagna in Bohol, are in Mambajao; ferries from Balingoan land at Benoni in Mahinog, 30 to 40 minutes away.",
+      "Boats to White Island leave from Yumbing; go early since the sandbar has no shade.",
+      "Climbing Mount Hibok-Hibok requires registration and a guide arranged through the DENR office in town.",
+      "The town center keeps a cluster of old wooden houses declared Important Cultural Properties.",
+      "The Lanzones Festival takes over the town in the third or fourth week of October."
+    ],
+    "why": "Mambajao puts Camiguin's headline sights within short rides of your bed: a sandbar under a volcano, a tall waterfall and a hot spring. It also has the widest choice of places to sleep and eat on the island.",
+    "when": "March to May is the driest stretch and the best for White Island and the Hibok-Hibok climb; afternoon showers are common the rest of the year. Book ahead for the Lanzones Festival in late October and for Holy Week.",
+    "where_to_base": "Stay on the Agoho and Yumbing beachfront for White Island views and a short walk to the boats, or in the town proper to be near the market and transport.",
+    "who": "First-time visitors, families, hikers and anyone who wants the island's main sights close at hand.",
+    "spots": [
+      {
+        "name": "White Island",
+        "type": "island",
+        "desc": "A horseshoe-shaped sandbar of fine white sand about 1.4 km off Yumbing, with Mount Hibok-Hibok and Old Vulcan rising behind it. There are no trees or structures, and its outline shifts with the tides and currents.",
+        "tip": "Take a banca from the Yumbing boat station early in the morning or late in the afternoon, and bring water, a hat and an umbrella since there is no shade and the sandbar shrinks at high tide.",
+        "photo_query": "White Island Camiguin"
+      },
+      {
+        "name": "Katibawasan Falls",
+        "type": "waterfall",
+        "desc": "A slim cascade of about 70 meters dropping down a sheer, fern-covered cliff into a cold rock pool, fed by streams from Mount Timpoong. A concrete stairway leads down past a view deck, and there are picnic sheds, toilets and snack vendors.",
+        "tip": "It is about 6.5 km from the town proper with no public transport at the falls, so have your motorela or habal-habal driver wait for you.",
+        "photo_query": "Katibawasan Falls Camiguin"
+      },
+      {
+        "name": "Ardent Hot Springs",
+        "type": "spring",
+        "desc": "Natural stone pools on the lower slopes of Mount Hibok-Hibok, about 6 km southwest of town, fed by spring water heated by the volcano. The water has run cooler in recent years, but the pools stay open into the evening.",
+        "tip": "Go after dark when the air cools, and ask your driver or hotel first how warm the pools are running.",
+        "photo_query": "Ardent Hot Spring Camiguin"
+      },
+      {
+        "name": "Mount Hibok-Hibok",
+        "type": "mountain",
+        "desc": "Camiguin's active volcano, about 1,332 meters high, with a trail that starts near Ardent and climbs to views of the crater, White Island and the surrounding sea. It is part of the Timpoong and Hibok-Hibok Natural Monument, an ASEAN Heritage Park.",
+        "tip": "Register and hire an accredited guide at the DENR office in Mambajao; most hikers take 3 to 5 hours to the top and start before dawn to beat the heat.",
+        "photo_query": "Mount Hibok-Hibok Camiguin"
+      },
+      {
+        "name": "Mambajao heritage houses and Old Fountain",
+        "type": "heritage",
+        "desc": "Around the town proper stand old wooden houses of families such as the Borromeo, Luspo, Neri, Corrales and Chan clans, many of them declared Important Cultural Properties. The Old Mambajao Fountain, built in 1914, sits in a roundabout near the public market.",
+        "tip": "Walk the center in the cool early morning, and photograph the houses from the street since they are private homes.",
+        "photo_query": "Mambajao heritage house Camiguin"
+      },
+      {
+        "name": "Agoho and Yumbing beaches",
+        "type": "resort area",
+        "desc": "The northwest coast from Agoho to Yumbing is Camiguin's main beach strip, a line of resorts on dark volcanic sand facing White Island. Most White Island boats leave from this stretch.",
+        "tip": "Book a room here if White Island is a priority, so you can walk to the boat station instead of arranging a ride from town.",
+        "photo_query": "Agoho Beach Camiguin"
+      }
+    ],
+    "foods": [
+      { "name": "Lanzones", "desc": "Mambajao calls itself the Lanzones Capital of the Philippines, and the sweet, small fruit is in season roughly from September to November.", "where": "Public market and roadside stalls in season" },
+      { "name": "Pastel", "desc": "A soft bun filled with yema custard, now also made with ube, macapuno and other fillings; Vjandep, the best-known maker, has outlets in Mambajao.", "where": "Pastel shops in the town proper" },
+      { "name": "Kiping", "desc": "A thin cassava wafer, fried and drizzled with sticky coconut syrup, sold as a snack around the island.", "where": "Snack vendors outside Katibawasan Falls" }
+    ],
+    "festivals": [
+      { "name": "Lanzones Festival", "when": "Third or fourth week of October", "desc": "Camiguin's biggest festival, centered in Mambajao, with street dancing, a grand parade and trade fair booths at the peak of the lanzones harvest." }
+    ],
+    "history": {
+      "heading": "Breakfast town turned capital",
+      "body": "Mambajao takes its name from the Visayan mambahaw, to eat breakfast. It was separated from Catarman in 1855, and it grew after the 1871 eruption of Mount Vulcan sent many Catarman families north to settle here.\n\nHibok-Hibok's eruption of December 1951 killed more than 3,000 people across the island, and Mambajao later became the capital of the new province of Camiguin. Its old municipal hall, a heritage building, was lost to fire in 2018, but the wooden ancestral houses and the 1914 fountain still give the center its old character.",
+      "source": "https://en.wikipedia.org/wiki/Mambajao"
+    },
+    "getting_there": {
+      "intro": "Mambajao has Camiguin's airport and Balbagon port, and it is the usual base for exploring the island.",
+      "methods": [
+        { "icon": "plane", "title": "By plane from Cebu", "subtitle": "about 35 to 45 minutes", "detail": "Direct flights from Mactan-Cebu land at Camiguin Airport, a short ride from the town proper and the beach resorts." },
+        { "icon": "ferry", "title": "By ferry from Balingoan", "subtitle": "about 1 hour, plus 30 to 40 minutes by road", "detail": "Cross from Balingoan to Benoni port in Mahinog, then take a multicab or habal-habal north to Mambajao." },
+        { "icon": "ferry", "title": "By ferry from Jagna, Bohol", "subtitle": "about 4 to 4.5 hours", "detail": "A daily roll-on roll-off ferry runs between Jagna and Balbagon port in Mambajao." }
+      ],
+      "footer": "Motorelas run around town; for the falls, hot springs and White Island, hire a habal-habal or multicab for a few hours, or rent a motorbike if you have a license."
+    },
+    "local_tip": "Do White Island first thing in the morning, spend the hot middle of the day in the cold pool at Katibawasan, and finish at Ardent in the evening; it keeps you out of the sun when it is strongest.",
+    "faq": [
+      { "question": "How many days do I need in Mambajao?", "answer": "Two days covers White Island, the falls, Ardent and the heritage houses. Add a third day if you plan to climb Mount Hibok-Hibok." },
+      { "question": "Do I need a guide to climb Mount Hibok-Hibok?", "answer": "Yes. Register at the DENR office in Mambajao and hire an accredited guide; the climb is usually done as a long day hike." },
+      { "question": "What is the best time to visit White Island?", "answer": "Early morning or late afternoon. The sandbar has no shade and gets much smaller at high tide." },
+      { "question": "What should I buy as pasalubong?", "answer": "Camiguin pastel, the yema-filled bun, and fresh lanzones if you are there during the harvest." },
+      { "question": "Is Mambajao good for families?", "answer": "Yes. The calm side of White Island, the Katibawasan pool and the resort beaches all suit children, as long as you keep them away from the strong currents on the ocean side of the sandbar." }
+    ],
+    "tags": ["White Island", "Waterfalls", "Hot springs", "Volcano hike", "Lanzones", "Heritage houses"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mambajao",
+      "https://en.wikipedia.org/wiki/Camiguin",
+      "https://benjielayug.com/2025/02/white-island-mambajao-camiguin-2.html",
+      "https://benjielayug.com/2025/02/katibawasan-falls-mambajao-camiguin-2.html",
+      "https://benjielayug.com/2025/02/ardent-hot-spring-mambajao-camiguin.html",
+      "https://www.taraletsanywhere.com/things-to-do-camiguin",
+      "https://www.sunstar.com.ph/cebu/tales-from-my-feet-camiguins-charm-heritage-conclusion",
+      "https://www.pinoymountaineer.com/2007/08/mt-hibok-hibok-1332.html",
+      "https://en.wikipedia.org/wiki/Pastel_de_Camigu%C3%ADn",
+      "https://www.tpb.gov.ph/?p=4766"
+    ]
+  },
+  {
+    "psgc": "101805000",
+    "town": "Sagay",
+    "province": "Camiguin",
+    "thin": true,
+    "lede": "Sagay is a quiet town on Camiguin's south coast that most travelers pass on the circumferential road between Guinsiliban and Catarman. It has an 1882 church with a heritage facade, an old British cannon in its square and the hard-to-reach Binangawan Falls in the hills.",
+    "summary": [
+      "Sagay sits between Guinsiliban and Catarman on the circumferential road and has few tourist facilities.",
+      "The Church of Our Lady of the Holy Rosary dates to 1882, and its facade is a declared heritage property.",
+      "A British-made cannon in the town square has been dated to 1707.",
+      "Binangawan Falls is a rough jungle trek that calls for a local guide.",
+      "Most travelers stop for an hour on an island loop rather than stay the night."
+    ],
+    "why": "Sagay is a short, unhurried stop for the church and the old cannon while circling the island. Hikers who want a waterfall without the crowds can try Binangawan with a guide.",
+    "when": "Visit in the dry months from March to May, especially for the Binangawan trek, since the trail gets slippery during and after rain.",
+    "where_to_base": "Stay in Mambajao or near Benoni port and pass through Sagay on a day loop around the island.",
+    "who": "Road-trippers circling Camiguin and hikers comfortable on an unmarked jungle trail.",
+    "spots": [
+      {
+        "name": "Our Lady of the Holy Rosary Church",
+        "type": "church",
+        "desc": "Sagay's parish church, dedicated to the Lady of the Rosary, was built in 1882, and its stone facade is a declared heritage property. The parish itself goes back to 1848, when it was split from Catarman.",
+        "tip": "It is on the circumferential road in the town proper, so it is an easy stop between Guinsiliban and Catarman.",
+        "photo_query": "Sagay Church Camiguin"
+      },
+      {
+        "name": "Sagay British Cannon",
+        "type": "heritage",
+        "desc": "An old nine-pounder cannon in the town square carries a Tudor rose on top and has been dated to 1707 and identified as British. One theory holds that it was left behind after the British occupation of Manila in 1763 and later brought to Camiguin to guard against raiders.",
+        "tip": "It takes only a few minutes, so see it together with the church.",
+        "photo_query": "Sagay Camiguin cannon"
+      },
+      {
+        "name": "Binangawan Falls",
+        "type": "waterfall",
+        "desc": "A little-visited waterfall in the forested hills above Sagay, reached by a steep mountain road and then a rough foot trail. There are no stalls or facilities on the way.",
+        "tip": "Hire a local guide; the turn-off is just past Sagay National High School, and the trail is not suited to small children, especially after rain.",
+        "photo_query": "Binangawan Falls Camiguin"
+      }
+    ],
+    "foods": [
+      { "name": "Lanzones", "desc": "Camiguin's signature fruit, sold along the highway during the harvest from roughly September to November.", "where": "Roadside stalls in season" },
+      { "name": "Pastel", "desc": "The yema-filled bun of Camiguin, an easy snack for a long island loop.", "where": "Pasalubong shops in Mambajao and near the ports" }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "Old parish of the south coast",
+      "body": "Sagay was made a parish separate from Catarman by a Spanish decree in 1848, and it later became the mother parish of Mahinog and had Guinsiliban as an annex. Civil government came later: Sagay stayed part of the municipality of Catarman until it was created as its own municipality in 1909.\n\nJapanese forces entered the town in 1942, and Filipino forces retook it in 1945 during the Battle of Camiguin. The British cannon in the square and the 1882 church facade are the most visible traces of the older town.",
+      "source": "https://en.wikipedia.org/wiki/Sagay,_Camiguin"
+    },
+    "getting_there": {
+      "intro": "Sagay is on Camiguin's south coast, between Guinsiliban and Catarman on the circumferential road.",
+      "methods": [
+        { "icon": "ferry", "title": "By ferry from Balingoan to Benoni", "subtitle": "about 1 hour", "detail": "From Benoni port in Mahinog, ride a multicab or habal-habal south and then west past Guinsiliban to Sagay." },
+        { "icon": "plane", "title": "By plane from Cebu", "subtitle": "under an hour", "detail": "From Camiguin Airport in Mambajao, Sagay is on the far side of the island; a hired driver can include it in a full island tour." }
+      ],
+      "footer": "Jeepneys and multicabs pass through on the highway, but a hired habal-habal is more practical for the Binangawan road."
+    },
+    "local_tip": "Ask around the town proper or at the municipal hall for a Binangawan guide the day before; there may be nobody waiting at the trailhead, and the path into the forest is easy to lose.",
+    "faq": [
+      { "question": "Is Sagay worth a stop?", "answer": "As a short stop on an island loop, yes, for the 1882 church and the British cannon. Plan a half day only if you want to hike to Binangawan Falls." },
+      { "question": "How hard is the hike to Binangawan Falls?", "answer": "Accounts range from a 30-minute walk to an hour-long jungle trek after a steep road to the jump-off. Go with a local guide and skip it right after heavy rain." },
+      { "question": "Where should I stay when visiting Sagay?", "answer": "Mambajao has the most options, and the area around Benoni port is closer. Sagay is usually visited as a day stop." }
+    ],
+    "tags": ["Heritage church", "Waterfall trek", "Island loop", "Quiet town"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sagay,_Camiguin",
+      "https://en.wikipedia.org/wiki/Camiguin",
+      "https://www.philstar.com/the-freeman/opinion/2018/03/21/1798933/parishes-island-camiguin",
+      "https://www.sunstar.com.ph/cebu/tales-from-my-feet-camiguins-charm-heritage-conclusion",
+      "https://www.taraletsanywhere.com/things-to-do-camiguin",
+      "https://www.lonelyplanet.com/philippines/attractions/binangawan-falls/a/poi-sig/1450067/357308",
+      "https://www.travel-tramp.com/?p=11342"
+    ]
+  },
+  {
+    "psgc": "020901000",
+    "town": "Basco",
+    "province": "Batanes",
+    "thin": false,
+    "lede": "Basco is the capital of Batanes and the landing point for flights from Luzon, a small town on Batan Island backed by Mount Iraya. Its North Batan sights, from the Naidi Hills lighthouse to the Vayang pastures and the Valugan boulder beach, are a short tricycle ride from the plaza.",
+    "summary": [
+      "Flights from Manila and Clark land at Basco Airport, at the edge of town.",
+      "The usual North Batan tour covers Naidi Hills, Vayang, Valugan, Tukon Chapel, the Japanese tunnel and the PAGASA radar station in about half a day.",
+      "Basco has most of the province's inns, homestays, banks and restaurants.",
+      "Weather decides everything in Batanes; leave a buffer day for cancelled flights, especially from June to October.",
+      "Batanes Day on June 26 and the Santo Domingo fiesta on August 8 are the big local dates."
+    ],
+    "why": "Basco gives you the landscapes Batanes is known for, pasture rolling down to the sea, boulder beaches and old stone buildings, within minutes of your inn. It is also the practical base for every other town in the province.",
+    "when": "March to May has the most settled weather and the fewest flight cancellations. June to October is typhoon season, and December to February can bring strong winds that stop boat trips.",
+    "where_to_base": "Stay in Basco itself; it has the airport, most of the lodging and the tricycles you will hire for the southern towns and the Sabtang boat.",
+    "who": "Landscape photographers, walkers, heritage travelers and first-time visitors to Batanes.",
+    "spots": [
+      {
+        "name": "Naidi Hills and Basco Lighthouse",
+        "type": "viewpoint",
+        "desc": "A white, six-storey lighthouse on a hill above the port, built in 2003 where an earlier lighthouse and an American-era telegraph station stood before World War II bombing. Its fifth-floor deck looks over Basco, Mount Iraya and the sea, and on clear days Sabtang and Itbayat.",
+        "tip": "It is a short uphill walk from the port and town; come in the late afternoon for the sunset.",
+        "photo_query": "Basco Lighthouse Naidi Hills Batanes"
+      },
+      {
+        "name": "Vayang Rolling Hills",
+        "type": "viewpoint",
+        "desc": "Grassy pasture hills crossed by hedgerows, where cattle graze above the sea on both sides of the island. From the top you can see Mount Iraya, Naidi Hills and the Chadpidan boulder beach below.",
+        "tip": "It is only about 2 km from the town proper; go around 5 PM for the sunset and hold on to your hat in the wind.",
+        "photo_query": "Vayang Rolling Hills Batanes"
+      },
+      {
+        "name": "Valugan Boulder Beach",
+        "type": "beach",
+        "desc": "A long shore on Batan's east coast covered in smooth andesite boulders thrown out by Mount Iraya's ancient eruptions and polished by the Pacific surf. Locals call it Chanpan, and the waves are too strong for swimming.",
+        "tip": "Come at sunrise, which faces this coast, and leave every stone where it is, since taking them is prohibited.",
+        "photo_query": "Valugan Boulder Beach Batanes"
+      },
+      {
+        "name": "Basco Cathedral",
+        "type": "church",
+        "desc": "The Cathedral of the Immaculate Conception, also known as Santo Domingo de Basco, stands where Dominicans founded the first church in Batanes in 1783. The stone church was badly damaged by an earthquake in 2000 and rebuilt in its original form in 2011.",
+        "tip": "Visit at the end of a North Batan tour, since most tricycle drivers finish the loop back at the plaza.",
+        "photo_query": "Basco Cathedral Batanes"
+      },
+      {
+        "name": "Casa Real",
+        "type": "heritage",
+        "desc": "The provincial capitol stands on the site of the Spanish governor's house, first built of wood in the 1780s and rebuilt in stone in 1872. The last Spanish governor was killed here in September 1898, and the grounds hold the Kilometer Zero marker for Batan Island.",
+        "tip": "It is on the National Road between the airport and the town center, so stop for a look at the grounds on your way in.",
+        "photo_query": "Batanes Provincial Capitol Basco"
+      },
+      {
+        "name": "Tukon Chapel",
+        "type": "church",
+        "desc": "Our Lady of Mount Carmel Chapel in Tukon is a small hilltop church built of stone in the manner of an Ivatan house, with carved wooden doors and a ceiling painted with the patron saints of the Batanes towns. It was built by the Abad family to fulfill their late parents' wish for a chapel nearby.",
+        "tip": "It is a popular wedding venue, so check for events before going in.",
+        "photo_query": "Mount Carmel Chapel Tukon Batanes"
+      },
+      {
+        "name": "Dipnaysupuan Japanese Tunnel",
+        "type": "heritage",
+        "desc": "A World War II tunnel dug into the Tukon hills during the Japanese occupation, with five entrances, chambers, a lookout bunker and a water reservoir. You can walk the dark passages and climb the hill above for a view of the coast.",
+        "tip": "Bring a flashlight and wear shoes with grip for the uneven floor.",
+        "photo_query": "Dipnaysupuan Japanese Tunnel Batanes"
+      },
+      {
+        "name": "PAGASA Radar Station",
+        "type": "viewpoint",
+        "desc": "The weather station on a hill in Tukon has one of the widest views on Batan, taking in Mount Iraya, the coastal cliffs and fields lined with hedgerows. On a clear day you can make out Di'nem and, farther off, Itbayat.",
+        "tip": "Save it for a clear day; when clouds sit on Mount Iraya, the far islands disappear.",
+        "photo_query": "PAGASA Radar Station Basco Batanes"
+      },
+      {
+        "name": "Mount Iraya",
+        "type": "mountain",
+        "desc": "The 1,009-meter volcano behind Basco, whose ancient eruptions produced the boulders at Valugan. The trail starts near the airport and takes about 3 to 4 hours through grassland and forest to a summit that is often in cloud.",
+        "tip": "Arrange a guide through your inn the day before and start at first light; the drier months give the best chance of a clear summit.",
+        "photo_query": "Mount Iraya Batanes"
+      }
+    ],
+    "foods": [
+      { "name": "Uvud balls", "desc": "Balls made from the pith of the banana trunk mixed with meat or flying fish, a dish found on Ivatan home tables and restaurant menus.", "where": "Ivatan restaurants and inns around Basco" },
+      { "name": "Luñis", "desc": "Pork slow-cooked with salt until the fat renders and the meat turns dry and golden, the Ivatan cousin of adobo that keeps for a long time in jars.", "where": "Homestays and restaurants in Basco" },
+      { "name": "Dibang", "desc": "Flying fish, caught in season from about February to April and eaten grilled, fried or dried, often at breakfast.", "where": "Carinderias around the Basco plaza" },
+      { "name": "Vunes", "desc": "Dried taro stalks cooked with garlic and sometimes pork, a common Ivatan vegetable dish." }
+    ],
+    "festivals": [
+      { "name": "Batanes Day and Vunung Festival", "when": "June 26, with events through the week before", "desc": "The founding anniversary of the province, marked in Basco with a thanksgiving Mass, a parade in Ivatan dress and a shared lunch of vunung, food wrapped in kabaya leaves, prepared by the six towns." },
+      { "name": "Santo Domingo de Guzman Fiesta", "when": "August 8", "desc": "Basco's town fiesta for its patron, St. Dominic, with novena Masses beforehand, religious theater and folk dances." }
+    ],
+    "history": {
+      "heading": "Where Spanish Batanes began",
+      "body": "Basco was established in 1783, when the Spanish formally took over the islands and Dominican missionaries founded the first church in Batanes on the site of today's cathedral. The town is named after José Basco y Vargas, the governor-general of the time.\n\nThe governor's residence, the Casa Real, was rebuilt in stone in 1872, and in September 1898 revolutionaries stormed it and killed the last Spanish governor. During World War II, Japanese bombing destroyed the American telegraph station on Naidi Hills, and the occupying forces dug the tunnels at Dipnaysupuan.",
+      "source": "https://en.wikipedia.org/wiki/Basco_Cathedral"
+    },
+    "getting_there": {
+      "intro": "Basco Airport is the gateway to Batanes, with flights from Luzon landing a few minutes from the town proper.",
+      "methods": [
+        { "icon": "plane", "title": "By plane from Manila or Clark", "subtitle": "about 1.5 to 2 hours", "detail": "Philippine Airlines flies to Basco from Manila and Clark, and Cebu Pacific has also served the Manila route. Schedules thin out and cancellations rise in typhoon season." },
+        { "icon": "car", "title": "From the airport to town", "subtitle": "a few minutes", "detail": "Basco Airport sits at the edge of town, and tricycles wait for arriving flights." }
+      ],
+      "footer": "Tricycles are the standard way around Basco and on the North and South Batan tours; bicycles can also be rented in town."
+    },
+    "local_tip": "Keep your first or last day in Batanes free. Flights in and out of Basco are often delayed or cancelled by wind and rain, and a spare day saves you from rebooking in a rush.",
+    "faq": [
+      { "question": "How many days do I need in Batanes?", "answer": "Plan at least three full days from Basco: one for North Batan, one for South Batan and one for Sabtang. Add two nights for Itbayat, plus a buffer day for the weather." },
+      { "question": "What is the best month to visit Basco?", "answer": "March to May, when the weather is most settled and flights are least likely to be cancelled. Typhoon season runs roughly June to October." },
+      { "question": "How do I get around Basco?", "answer": "Hire a tricycle with a driver for the North Batan tour, or rent a bicycle for short trips. Most sights are within a few kilometers of the plaza." },
+      { "question": "Can you swim at Valugan Beach?", "answer": "No. The shore is all boulders and the Pacific surf is strong; it is a place for photos and sunrise, not swimming." }
+    ],
+    "tags": ["Lighthouse", "Rolling hills", "Boulder beach", "Heritage", "Mount Iraya", "Ivatan food"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Basco,_Batanes",
+      "https://en.wikipedia.org/wiki/Basco_Cathedral",
+      "https://www.thepoortraveler.net/2014/03/batanes-north-batan-tour-guide-rates-basco-philippines/",
+      "https://www.gmanetwork.com/news/lifestyle/content/224115/twelve-sights-in-batanes-you-shouldn-t-miss/story",
+      "https://benjielayug.com/2024/12/the-lighthouses-of-batanes.html",
+      "https://benjielayug.com/2024/12/casa-real-basco-batanes.html",
+      "https://benjielayug.com/2024/12/vayang-rolling-hills-basco-batanes.html",
+      "https://benjielayug.com/2024/12/valugan-boulder-beach-basco-batanes.html",
+      "https://www.pinoymountaineer.com/2008/04/mt-iraya-1009.html",
+      "https://batanestravelandtours.com/?p=2122",
+      "https://bscbatanes.edu.ph/bsc-joins-the-province-in-celebrating-the-vunung-festival-and-the-243rd-foundation-day-of-batanes",
+      "https://www.gamintraveler.com/2023/11/15/best-batanes-food-where-to-eat-in-batanes/"
+    ]
+  },
+  {
+    "psgc": "020902000",
+    "town": "Itbayat",
+    "province": "Batanes",
+    "thin": false,
+    "lede": "Itbayat is the largest island in Batanes and the northernmost town in the Philippines, a raised plateau of pasture and limestone cliffs with no sheltered harbor. Getting there takes a rough faluwa crossing or a small plane from Basco, and the reward is Rapang Cliff, the Torongan burial grounds and an island that sees very few visitors.",
+    "summary": [
+      "Boats from Batan take about three to four hours in good weather and do not sail when the sea is rough; small planes from Basco fly only when full.",
+      "Plan at least two nights, since boats return early in the day and weather can hold you on the island.",
+      "Pay the tourist fee at the municipal treasurer's office in town before visiting sites, and hire a local guide.",
+      "Torongan Cave has been closed since a typhoon destroyed its mouth.",
+      "The old Santa Maria de Mayan church was demolished in 2025 after earthquake and typhoon damage, and a new church is planned."
+    ],
+    "why": "Itbayat shows a side of Batanes that day-trippers never reach: tabletop cliffs, old boat-shaped stone graves and grassland where cattle, goats and horses roam. So few tourists make the crossing that you often have the trails to yourself.",
+    "when": "March to May is the safest window for the crossing; boats are often cancelled in the typhoon months and on windy days in the cooler season. Start long hikes early to avoid the midday sun.",
+    "where_to_base": "Stay in one of the homestays or small lodges around the plaza in the town center, and book before you cross since rooms are few.",
+    "who": "Experienced travelers and hikers who can handle a rough boat ride and simple homestay comforts.",
+    "spots": [
+      {
+        "name": "Rapang Cliff",
+        "type": "viewpoint",
+        "desc": "Flat-topped limestone ridges above the sea, reached by a trail of about 5 km that takes roughly two hours. At the base is the Stone Bell, a flat rock that rings when struck and once served as an alarm and a signal for farmers.",
+        "tip": "Go with a guide since the trail crosses private land, carry plenty of water and snacks, and start before dawn if you want sunrise on the cliffs.",
+        "photo_query": "Rapang Cliff Itbayat"
+      },
+      {
+        "name": "Torongan Hills and burial markers",
+        "type": "heritage",
+        "desc": "Torongan is believed to be one of the places where early Austronesian settlers came ashore, and the hills above it hold boat-shaped stone burial markers. The cave below, with a stone tomb inside, has been closed since a typhoon destroyed its mouth.",
+        "tip": "Ask your guide which parts of the Torongan trail are open before setting out, and expect a forest walk of up to an hour from the drop-off point.",
+        "photo_query": "Torongan Hills Itbayat"
+      },
+      {
+        "name": "Mount Karoboboan",
+        "type": "viewpoint",
+        "desc": "The island's highest point, at about 280 meters, with a view deck looking north over the small uninhabited islands that run toward the country's northern tip.",
+        "tip": "A tricycle can take you most of the way up the rough road, leaving a short walk to the deck.",
+        "photo_query": "Mount Karoboboan Itbayat"
+      },
+      {
+        "name": "Kavaywan Lake",
+        "type": "lake",
+        "desc": "A small, calm lake in the island's interior, ringed by reddish soil and grazing land. Pilots use it as a landmark when lining up to land.",
+        "tip": "It is not a swimming spot since cattle graze around it, so treat it as a photo stop on the way to the cliffs.",
+        "photo_query": "Kavaywan Lake Itbayat"
+      },
+      {
+        "name": "Paganaman Port",
+        "type": "landmark",
+        "desc": "A steep fishing landing where fishermen haul their boats up the slope together, with shelters cut into the cliff face. Natural rock pools at the foot of the cliffs nearby are where locals go to swim.",
+        "tip": "Go in the mid to late afternoon to see the boats come in, and stay for the sunset.",
+        "photo_query": "Paganaman Port Itbayat"
+      },
+      {
+        "name": "Mauyen Cliff",
+        "type": "viewpoint",
+        "desc": "Sheer coastal cliffs with blue lagoons in the coves below and no railings at the edge. Grassland runs right up to the drop, and livestock graze along it.",
+        "tip": "Stay well back from the edge and watch your footing on the grass, which can be slick and dotted with dung.",
+        "photo_query": "Mauyen Cliff Itbayat"
+      },
+      {
+        "name": "Siayan Island",
+        "type": "island",
+        "desc": "A small island north of Itbayat with white sand beaches, a contrast to the cliff-bound main island. It is reached only by hired boat.",
+        "tip": "Trips depend entirely on the sea, so arrange them through your guide or homestay and be ready for a cancellation.",
+        "photo_query": "Siayan Island Batanes"
+      }
+    ],
+    "foods": [
+      { "name": "Uvi and root crops", "desc": "Yam, taro and sweet potato have long been staples on Itbayat, where farming centers on root crops.", "where": "Homestay meals" },
+      { "name": "Luñis", "desc": "Salt-cooked pork, dry and golden, the preserved meat of Batanes that often turns up in homestay meals.", "where": "Homestays and carinderias in the town center" }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "First landfall of the Austronesians",
+      "body": "Itbayat's caves and hills hold some of the oldest traces of settlement in Batanes. Torongan is believed to be one of the places where Austronesian seafarers first came ashore thousands of years ago, and boat-shaped stone graves still mark the hills above it. The municipality itself was formally created in 1935.\n\nThe stone church of Santa Maria de Mayan was built between 1872 and 1888 under a Dominican priest. Twin earthquakes on July 27, 2019 toppled its bell tower and killed nine people on the island, Typhoon Leon added more damage in 2024, and after heritage reviews the old church was demolished in 2025 so a new one can be built on the same site.",
+      "source": "https://en.wikipedia.org/wiki/Itbayat_Church"
+    },
+    "getting_there": {
+      "intro": "Itbayat is reached only from Batan Island, by faluwa boat or by a small plane from Basco.",
+      "methods": [
+        { "icon": "boat", "title": "By faluwa from Batan", "subtitle": "about 3 to 4 hours", "detail": "Boats leave early, usually around 6 AM, and head back the same morning once cargo is unloaded. The open-deck crossing is often rough, there are no proper seats, and trips are cancelled in bad weather." },
+        { "icon": "plane", "title": "By small plane from Basco", "subtitle": "about 10 to 15 minutes", "detail": "Light aircraft with a handful of seats fly between Basco and Itbayat on an irregular schedule and only when full, so book early and keep the boat as a backup." }
+      ],
+      "footer": "There are only a few tricycles on the island; guides often use motorbikes or arrange a tricycle, and many sites end with a long walk."
+    },
+    "local_tip": "Take seasickness tablets before boarding the faluwa and keep your bag in a waterproof sack; spray and swell are part of every crossing.",
+    "faq": [
+      { "question": "How do I get to Itbayat from Basco?", "answer": "Take the early-morning faluwa from Batan, about three to four hours in good weather, or a small plane from Basco Airport when one is flying. Both depend on the weather." },
+      { "question": "How many days should I spend on Itbayat?", "answer": "At least two nights. Boats return early in the day, the main hikes take half a day each, and you need slack for cancelled crossings." },
+      { "question": "Can I visit Torongan Cave?", "answer": "The cave has been closed since a typhoon destroyed its mouth. Ask the municipal tourism office or your guide about the current state of the Torongan trail and the hills above it." },
+      { "question": "Is Itbayat good for families?", "answer": "It suits older children who can handle long walks and a rough boat ride. Facilities are basic and the cliff edges have no railings." }
+    ],
+    "tags": ["Cliffs", "Archaeology", "Remote island", "Hiking", "Homestays"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Itbayat,_Batanes",
+      "https://en.wikipedia.org/wiki/Itbayat_Church",
+      "https://traveling-up.com/travel-guide-itbayat-batanes",
+      "https://www.nomadicexperiences.com/2025/06/Itbayat-Island-in-Batanes-is-Forgotten-No-more.html",
+      "https://www.nomadicexperiences.com/2026/05/batanes-travel-guide-itinerary.html",
+      "https://newsinfo.inquirer.net/1146889/look-historic-church-in-itbayat-batanes-houses-damaged-by-magnitude-5-4-quake",
+      "https://www.csueastbay.edu/museum/virtual-museum/the-philippines/peoples/itbayat.html"
+    ]
+  },
+  {
+    "psgc": "020903000",
+    "town": "Ivana",
+    "province": "Batanes",
+    "thin": false,
+    "lede": "Ivana is a small seaside town on Batan Island, about 14 km south of Basco, known for the 1887 House of Dakay, the self-service Honesty Coffee Shop and the port where faluwas leave for Sabtang. Its church, with a fortress-like bell tower, faces the sea.",
+    "summary": [
+      "The port at Radiwan is the jump-off for the faluwa to Sabtang, a crossing of about 30 to 45 minutes.",
+      "The House of Dakay, built in 1887, is one of the oldest stone houses in Batanes and is still owned by the Estrella family.",
+      "At the Honesty Coffee Shop you serve yourself, log what you took and leave payment in a box.",
+      "The Church of San Jose has a three-storey crenellated bell tower and is a National Historical Landmark.",
+      "Ivana is a regular stop on the South Batan tour from Basco."
+    ],
+    "why": "Ivana fits several of the province's best-loved small sights into a short walk by the sea. It is also where the boat to Sabtang leaves, so you will pass through at least once.",
+    "when": "Come between March and May, when the Sabtang crossing is most reliable. The town fiesta for San Jose Obrero falls on May 1.",
+    "where_to_base": "Most visitors stay in Basco and come on the South Batan tour or on the way to the Sabtang boat. A few homestays in Ivana suit travelers who want to be at the port for the first faluwa.",
+    "who": "Heritage fans, slow travelers and anyone catching the boat to Sabtang.",
+    "spots": [
+      {
+        "name": "House of Dakay",
+        "type": "heritage",
+        "desc": "Built in 1887 of lime and stone under a thick cogon roof, this is one of the oldest Ivatan stone houses still standing, and it remains with the Estrella clan. It is named after Jose Estrella, known as Dakay, and is said to have come through the 1918 earthquake with its original shutters and floor.",
+        "tip": "The inside is bare, so treat it as a short stop between the church and the coffee shop.",
+        "photo_query": "House of Dakay Ivana Batanes"
+      },
+      {
+        "name": "Honesty Coffee Shop",
+        "type": "other",
+        "desc": "Opened in 1995 by Jose and Elena Gabilo, this unmanned roadside shop lets you pick coffee, snacks or souvenirs, check the listed prices, write your purchase in a logbook and drop the money in a box. It also sells vakul, bukayo and garlic chips.",
+        "tip": "Bring small bills and exact change, since there is no cashier.",
+        "photo_query": "Honesty Coffee Shop Ivana Batanes"
+      },
+      {
+        "name": "San Jose de Ivana Church",
+        "type": "church",
+        "desc": "Rebuilt in stone in 1795 and given a fortress-like, three-storey crenellated bell tower between 1814 and 1817, it is the one church in Batanes not built with an espadaña bell wall. Revolutionaries raised their flag here in September 1898, and it was declared a National Historical Landmark in 2008.",
+        "tip": "It faces the port, so visit while waiting for your Sabtang boat or on the way back.",
+        "photo_query": "San Jose de Ivana Church Batanes"
+      },
+      {
+        "name": "Ivana Port at Radiwan",
+        "type": "landmark",
+        "desc": "Ivana's small port on Radiwan Point is where the faluwas leave for Sabtang, and where Filipino revolutionaries landed on September 18, 1898. A new lighthouse was switched on here in December 2022.",
+        "tip": "Be at the port early in the morning for the first boats, and expect to register at the tourism office when you land on Sabtang.",
+        "photo_query": "Ivana Port Batanes"
+      }
+    ],
+    "foods": [
+      { "name": "Bukayo", "desc": "Shredded coconut cooked down in sugar, a homemade sweet sold in small packs.", "where": "Honesty Coffee Shop" },
+      { "name": "Garlic chips", "desc": "Crisp fried garlic from Batanes, an easy pasalubong to carry home.", "where": "Honesty Coffee Shop" }
+    ],
+    "festivals": [
+      { "name": "San Jose Obrero Fiesta", "when": "May 1", "desc": "Ivana's town fiesta for St. Joseph the Worker, with novena Masses beforehand, religious theater and folk dances." }
+    ],
+    "history": {
+      "heading": "Uprising, revolution and a church by the sea",
+      "body": "Ivana was one of the three main pueblos of Batanes in the early 19th century, with Basco and Mahatao. A Spanish mission took hold here in the late 1700s, and in 1789 an uprising led by Chivunao ended in a battle at Itbud, where Spanish cannon forced the rebels to surrender.\n\nThe stone church went up in 1795 and its bell tower between 1814 and 1817. On September 18, 1898, Filipino revolutionaries landed at Radiwan Point and raised their flag at the church. The House of Dakay, built in 1887, shows how Ivatan families built to withstand typhoons and earthquakes.",
+      "source": "https://en.wikipedia.org/wiki/Ivana,_Batanes"
+    },
+    "getting_there": {
+      "intro": "Ivana is about 14 km south of Basco on Batan Island's west coast road.",
+      "methods": [
+        { "icon": "car", "title": "By tricycle or van from Basco", "subtitle": "about 20 to 40 minutes", "detail": "Hire a tricycle or join a South Batan tour; the road passes Chawa View Deck and Mahatao before reaching Ivana." },
+        { "icon": "plane", "title": "By plane to Basco", "subtitle": "about 1.5 to 2 hours from Manila", "detail": "All flights into Batanes land at Basco Airport; continue south by road." }
+      ],
+      "footer": "Ivana's sights are within walking distance of one another around the church and port."
+    },
+    "local_tip": "If you are going to Sabtang, have your tricycle drop you at the Ivana port for the early boat, and leave the House of Dakay and Honesty stops for the afternoon on the way back to Basco.",
+    "faq": [
+      { "question": "How do I get from Ivana to Sabtang?", "answer": "Faluwas leave from the port at Radiwan in the early morning and take about 30 to 45 minutes. The channel can be rough, and boats do not sail in bad weather." },
+      { "question": "How does the Honesty Coffee Shop work?", "answer": "There is no staff at the counter. You choose your items, check the listed prices, record what you took in the logbook and leave payment in the box." },
+      { "question": "Can you go inside the House of Dakay?", "answer": "Visitors usually can, but the interior is bare and the house is privately owned by the Estrella family, so keep the visit short and respectful." }
+    ],
+    "tags": ["Heritage house", "Honesty Coffee Shop", "Church", "Sabtang port", "South Batan"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ivana,_Batanes",
+      "https://benjielayug.com/2024/12/church-of-st-joseph-the-worker-ivana-batanes.html",
+      "https://benjielayug.com/2024/12/honesty-coffee-shop-ivana-batanes.html",
+      "https://benjielayug.com/2024/12/the-lighthouses-of-batanes.html",
+      "https://primer.com.ph/travel/2019/08/16/house-of-dakay-in-ivana-batanes-a-preserved-historical-treasure/",
+      "https://www.gmanetwork.com/news/lifestyle/content/224115/twelve-sights-in-batanes-you-shouldn-t-miss/story",
+      "https://batanestravelandtours.com/?p=2122"
+    ]
+  },
+  {
+    "psgc": "020904000",
+    "town": "Mahatao",
+    "province": "Batanes",
+    "thin": false,
+    "lede": "Mahatao lies on Batan Island between Basco and Ivana, with the province's most celebrated church, the open pasture of Racuh a Payaman and the fishing village of Diura on its Pacific side. It is the heart of the South Batan tour.",
+    "summary": [
+      "Mahatao is about 30 minutes south of Basco by tricycle and a regular stop on the South Batan tour.",
+      "San Carlos Borromeo Church, rebuilt in stone in 1873, is a National Cultural Treasure.",
+      "Racuh a Payaman, the communal pasture nicknamed Marlboro Country, has the classic Batanes views.",
+      "Diura's fishermen open the dorado season with the kapayvanuvanua ritual in early March.",
+      "Maydangeb White Beach and the lagoon beside it are among the few calm swimming spots on Batan."
+    ],
+    "why": "Mahatao shows three sides of Batanes in one town: Spanish-era stone heritage, wide pasture above the Pacific and an old fishing community. It also has one of the rare beaches on Batan where you can swim in comfort.",
+    "when": "March to May is the best time, and it is also the dorado season at Diura. The town fiesta for San Carlos Borromeo falls on November 4.",
+    "where_to_base": "Basco, about 13 km north, is the usual base; Mahatao's sights are easy to cover on a day tour by tricycle.",
+    "who": "Photographers, heritage travelers and swimmers looking for calm water on Batan.",
+    "spots": [
+      {
+        "name": "San Carlos Borromeo Church",
+        "type": "church",
+        "desc": "Dominicans finished a first church of light materials here in 1789, and after a typhoon destroyed it, it was rebuilt in stone and lime in 1873. The baroque interior has painted floral and sunburst designs in gilt, and the church was declared a National Cultural Treasure in 2001.",
+        "tip": "Look for the Spanish-era stone lampposts in the courtyard, which once guided fishermen to the town's anchorage.",
+        "photo_query": "Mahatao Church Batanes"
+      },
+      {
+        "name": "Racuh a Payaman",
+        "type": "viewpoint",
+        "desc": "A communal pasture in Barangay Uvoy whose name means big pasture, with rolling grassland, hedgerows and grazing cattle and horses above the Pacific. Visitors call it Marlboro Country, and the hills look out to Mount Iraya, Tayid Lighthouse and the cliffs above Diura.",
+        "tip": "It is about 6 km past Chawa View Deck on the South Batan route, and a canteen there serves uvud, luñis and lobster if you time the stop for lunch.",
+        "photo_query": "Racuh a Payaman Batanes"
+      },
+      {
+        "name": "Chawa View Deck",
+        "type": "viewpoint",
+        "desc": "A clifftop lookout in Barangay Hañib on the coastal road from Basco, with a grotto at the entrance and about 100 concrete steps down to the rocks and the sea. From the top you see the western cliffs and the waves breaking below.",
+        "tip": "The steps are slippery after rain and tiring to climb back up, so wear shoes with grip.",
+        "photo_query": "Chawa View Deck Batanes"
+      },
+      {
+        "name": "Diura Fishing Village",
+        "type": "other",
+        "desc": "A small fishing community in a cove about 3 km east of the town proper, where the mataw fishermen catch dorado from about March to May. A short walk away is the Fountain of Youth, a cold, clear spring-fed pool.",
+        "tip": "Go in the morning during the fishing season to see the boats and the catch, and ask before photographing people at work.",
+        "photo_query": "Diura Fishing Village Mahatao Batanes"
+      },
+      {
+        "name": "Maydangeb White Beach and Blue Lagoon",
+        "type": "beach",
+        "desc": "A short white-sand beach of about 150 to 200 meters in Homoron, right beside the national road, flanked by rocky points and shaded by coconut trees. Around the corner, behind the cliffs, is a clear blue lagoon called Huhmurun.",
+        "tip": "Swim at the beach, then reach the lagoon by a short, steep and rocky path in proper footwear.",
+        "photo_query": "Maydangeb White Beach Batanes"
+      },
+      {
+        "name": "Tayid Lighthouse",
+        "type": "landmark",
+        "desc": "A hexagonal lighthouse with a red lantern room, built in 2000 on a hill facing the Pacific. It is best seen from Racuh a Payaman and Diura, where it stands above the pasture.",
+        "tip": "Access is harder than at the Basco lighthouse, so photograph it from the hills unless your driver knows the way up.",
+        "photo_query": "Tayid Lighthouse Mahatao Batanes"
+      },
+      {
+        "name": "Mahatao Boat Shelter Port",
+        "type": "landmark",
+        "desc": "A man-made cove completed in 2005 to shelter faluwas and other small boats, used on the Itbayat route and for Sabtang trips when typhoons close the usual ports. It is a regular stop on the South Batan tour for its view of the cove and the boats.",
+        "tip": "It is on the national road just before the town proper, so a quick stop fits between Chawa and Racuh a Payaman.",
+        "photo_query": "Mahatao Boat Shelter Port Batanes"
+      }
+    ],
+    "foods": [
+      { "name": "Arayu", "desc": "Dolphinfish, or dorado, called arayu in Ivatan and caught by Diura's fishermen in the March to May season, eaten fresh or dried.", "where": "Diura Fishing Village in season" },
+      { "name": "Batanes lobster", "desc": "Lobster from the surrounding waters, served when the fishermen have a catch.", "where": "The canteen at Racuh a Payaman" },
+      { "name": "Uvud balls", "desc": "Ivatan balls of banana-trunk pith and meat, a standard on South Batan lunch menus.", "where": "The canteen at Racuh a Payaman" }
+    ],
+    "festivals": [
+      { "name": "Kapayvanuvanua", "when": "First week of March", "desc": "Diura's fishermen open the dorado season with a ritual offering, butchering a pig and offering food to the spirits for a safe and plentiful season." },
+      { "name": "San Carlos Borromeo Fiesta", "when": "November 4", "desc": "Mahatao's town fiesta for its patron, with novena Masses beforehand, religious theater and folk dances." }
+    ],
+    "history": {
+      "heading": "Stone church, revolution and an old fishing clan",
+      "body": "Mahatao's church was first completed by Dominican friars in 1789 out of light materials, then rebuilt in stone and lime by Fr. Crescencio Polo in 1873 after a typhoon. On September 19, 1898, during the Philippine Revolution, the Katipunan flag was raised in its bell tower and the church was ransacked.\n\nThe fishing village of Diura takes its name from the Yura, one of the pre-Hispanic groups that settled east of Mahatao, and its fishermen still open each season with the kapayvanuvanua rite. The National Museum declared the church a National Cultural Treasure in 2001.",
+      "source": "https://benjielayug.com/2024/12/church-of-st-charles-borromeo-mahatao-batanes-2.html"
+    },
+    "getting_there": {
+      "intro": "Mahatao is on Batan Island's national road, south of Basco and north of Ivana.",
+      "methods": [
+        { "icon": "car", "title": "By tricycle from Basco", "subtitle": "about 30 minutes", "detail": "Hire a tricycle or van for the South Batan tour, which usually starts at Chawa View Deck and passes through Mahatao before going on to Uyugan and Ivana." },
+        { "icon": "plane", "title": "By plane to Basco", "subtitle": "about 1.5 to 2 hours from Manila", "detail": "All flights into Batanes land at Basco Airport; continue south by road." }
+      ],
+      "footer": "Bicycles can be rented in Basco, but the hills are steep and the wind strong, so a tricycle is the easier way to cover Mahatao."
+    },
+    "local_tip": "Bring a towel and swimsuit on the South Batan day; the Fountain of Youth near Diura is a short walk from the village and makes a cold dip after a hot morning on the hills.",
+    "faq": [
+      { "question": "What is Racuh a Payaman?", "answer": "It is a communal pasture in Mahatao, managed by local cattle raisers and protected by law, known to visitors as Marlboro Country for its rolling hills above the Pacific." },
+      { "question": "Can you swim in Mahatao?", "answer": "Yes, at Maydangeb White Beach and the lagoon next to it, which are among the few calm swimming spots on Batan. Check the sea before going in." },
+      { "question": "When is the dorado season in Diura?", "answer": "Roughly March to May. It begins with the kapayvanuvanua ritual in the first week of March." },
+      { "question": "How long does a Mahatao visit take?", "answer": "Half a day covers the church, Chawa, Racuh a Payaman and Diura; add an hour or two to swim at Maydangeb." }
+    ],
+    "tags": ["Heritage church", "Rolling hills", "Fishing village", "Beach", "South Batan"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mahatao,_Batanes",
+      "https://benjielayug.com/2024/12/church-of-st-charles-borromeo-mahatao-batanes-2.html",
+      "https://benjielayug.com/2024/12/racuh-a-payaman-mahatao-batanes.html",
+      "https://benjielayug.com/2024/12/chawa-view-deck-mahatao-batanes.html",
+      "https://benjielayug.com/2024/12/maydangeb-white-beach-and-blue-lagoon-mahatao-batanes.html",
+      "https://benjielayug.com/2024/12/mahatao-boat-shelter-port-mahatao-batanes.html",
+      "https://benjielayug.com/2024/12/the-lighthouses-of-batanes.html",
+      "https://mb.com.ph/2021/03/08/dorado-season-in-batanes-starts-with-a-sacrifice-for-plentiful-catch/",
+      "https://www.solitarywanderer.com/south-batan-batanes/",
+      "https://batanestravelandtours.com/?p=2122"
+    ]
+  },
+  {
+    "psgc": "020905000",
+    "town": "Sabtang",
+    "province": "Batanes",
+    "thin": false,
+    "lede": "Sabtang is the island just southwest of Batan, reached by faluwa from Ivana, where whole villages of traditional stone houses still stand. Chavayan, Savidug and the arch at Morong Beach make it the most photographed day trip in Batanes.",
+    "summary": [
+      "Faluwas from the port in Ivana take about 30 to 45 minutes; the channel is often rough and trips are cancelled in bad weather.",
+      "Register and pay the environmental fee at the tourism office when you land, then hire a tricycle or van for the island loop.",
+      "Chavayan and Savidug have rows of sinadumparan stone houses with cogon roofs.",
+      "Morong Beach and Nakabuang Arch are the usual lunch and swim stop.",
+      "An overnight stay lets you see the villages after the day-trippers leave and avoids racing the last boat back."
+    ],
+    "why": "Sabtang has the best-kept Ivatan villages in the province, with stone houses, an idjang fortress and a church complex that is a National Historical Landmark. The island loop is short and scenic and easy to do with a local driver.",
+    "when": "March to May gives the calmest crossings; strong winds from December to February and typhoons from June to October can stop the boats. The town fiesta and the Vakul-Kanayi celebrations fall in late April.",
+    "where_to_base": "Most people come on a day trip from Basco, but homestays in Chavayan and the town center let you stay a night and take the morning boat back.",
+    "who": "Culture and photography lovers, and travelers willing to cross a rough channel for a slower island.",
+    "spots": [
+      {
+        "name": "Chavayan Village",
+        "type": "heritage",
+        "desc": "A narrow village street lined with sinadumparan stone houses, their thick lime-and-coral walls topped with cogon, some over a century old. At the entrance the Sabtang Weavers Association makes vakul and kanayi from voyavoy leaves, and the cogon-roofed Chapel of Santa Rosa de Lima was built by the villagers in the 1950s.",
+        "tip": "Try on a vakul at the weavers' hut and buy straight from the makers, and walk the street quietly since these are lived-in homes.",
+        "photo_query": "Chavayan Village Sabtang Batanes"
+      },
+      {
+        "name": "Savidug Village and Idjang",
+        "type": "heritage",
+        "desc": "Savidug has stone houses with doors and windows painted in different colors, a small chapel of St. Thomas Aquinas and an old beaterio. Above it rises the Savidug Idjang, a terraced hilltop fortress considered the best-shaped of the Batanes idjangs, where archaeologists found 12th-century Chinese greenware.",
+        "tip": "Ask your driver to point out the idjang from the road before you walk through the village.",
+        "photo_query": "Savidug Village Sabtang"
+      },
+      {
+        "name": "Chamantad-Tiñan Viewpoint",
+        "type": "viewpoint",
+        "desc": "A short walk over grassy hills in Barangay Chavayan leads to a view of Chamantad Cove, its cliffs and Batan Island across the channel. Wild goats cling to the slopes, and huts at the entrance sell sugarcane wine and Ivatan wild tea.",
+        "tip": "The walk takes 10 to 15 minutes; early morning or late afternoon brings out the color of the hills.",
+        "photo_query": "Chamantad Tinan Viewpoint Sabtang"
+      },
+      {
+        "name": "Morong Beach and Nakabuang Arch",
+        "type": "beach",
+        "desc": "A short white-sand beach in Barangay Malakdang, about 2 km from the port, framed by grassy hills and the Nakabuang or Ahaw Arch, a sandstone arch you can walk through. The water is calmer than most of the Batanes coast, and a canteen on the beach serves Ivatan dishes.",
+        "tip": "Make this your lunch stop and bring a swimsuit, but check the sea before going in since conditions change quickly.",
+        "photo_query": "Nakabuang Arch Sabtang Batanes"
+      },
+      {
+        "name": "San Vicente Ferrer Church",
+        "type": "church",
+        "desc": "Begun as a chapel and rebuilt in lime and stone by the Dominican Fr. Antonio Vicente in 1844, the church has an espadaña bell wall and its original gilded baroque retablo. The church, convent and beaterio were declared a National Historical Landmark in 2008.",
+        "tip": "It is close to the port, so leave it for last while you wait for the boat back to Ivana.",
+        "photo_query": "Sabtang Church Batanes"
+      },
+      {
+        "name": "Sabtang Lighthouse",
+        "type": "landmark",
+        "desc": "A round stone lighthouse with a red lantern room on a cliff beside the port. It is about a 10-minute walk from where the boats land.",
+        "tip": "The classic photo is taken from the port with the waves in the foreground.",
+        "photo_query": "Sabtang Lighthouse Batanes"
+      }
+    ],
+    "foods": [
+      { "name": "Palek", "desc": "The fermented sugarcane wine of the Ivatan, darkened with tree bark, sold in bottles at roadside huts.", "where": "Huts at the Chamantad-Tiñan Viewpoint" },
+      { "name": "Tubho tea", "desc": "The traditional Ivatan tea, brewed from dried leaves gathered in the hills and usually sweetened with brown sugar.", "where": "Huts at the Chamantad-Tiñan Viewpoint" },
+      { "name": "Ivatan lunch plate", "desc": "Home-style Ivatan cooking such as uvud, luñis and fresh fish, served to tour groups at midday.", "where": "The canteen at Morong Beach" }
+    ],
+    "festivals": [
+      { "name": "San Vicente Ferrer Fiesta", "when": "April 27", "desc": "Sabtang's town fiesta for its patron, with novena Masses beforehand, religious theater and folk dances." },
+      { "name": "Vakul-Kanayi Festival", "when": "Late April, around the town fiesta", "desc": "First staged on Sabtang in late April, it honors the vakul headdress and kanayi vest with street dancing, laji singing and performances by groups from the barangays." },
+      { "name": "Santa Rosa de Lima Fiesta", "when": "August 23", "desc": "Chavayan's village fiesta, centered on its cogon-roofed chapel." }
+    ],
+    "history": {
+      "heading": "Exile and return",
+      "body": "Spanish missionaries reached Sabtang in the 1780s. In 1791 the chief Aman Dangat killed Spanish soldiers sent to collect supplies; after his trial, the islanders were forced to resettle in Ivana on Batan, and they were allowed back only on the condition that they build their houses in the lowlands.\n\nThe present stone church dates to 1844. Chavayan and Savidug still keep rows of sinadumparan houses, a style introduced in the late 1800s, and Chavayan has been declared a provincial cultural zone to protect its traditional architecture.",
+      "source": "https://en.wikipedia.org/wiki/Sabtang"
+    },
+    "getting_there": {
+      "intro": "Sabtang is reached by faluwa from Ivana on Batan Island, about 14 km south of Basco.",
+      "methods": [
+        { "icon": "car", "title": "By tricycle from Basco to Ivana", "subtitle": "about 20 to 40 minutes", "detail": "Leave Basco early to reach the port at Radiwan, Ivana, in time for the morning boats." },
+        { "icon": "boat", "title": "By faluwa from Ivana", "subtitle": "about 30 to 45 minutes", "detail": "Boats run in the morning, and the last trip back to Batan has been in the early afternoon, so day-trippers should keep an eye on the time." }
+      ],
+      "footer": "Tricycles and vans wait at the Sabtang port for the island loop, which reaches Savidug, Chavayan and Morong in a few hours."
+    },
+    "local_tip": "Stay a night if you can. Day tours are squeezed between the morning boat and the early-afternoon return, while an overnight lets you see Chavayan quietly in the evening and the next morning.",
+    "faq": [
+      { "question": "How do I get to Sabtang?", "answer": "Take a tricycle from Basco to the port in Ivana, then a faluwa for about 30 to 45 minutes. Boats do not sail when the sea is rough." },
+      { "question": "Can Sabtang be done as a day trip?", "answer": "Yes, many visitors do it in a morning, but the loop is rushed and the last boat back leaves in the early afternoon. An overnight stay is more relaxed." },
+      { "question": "Can you swim on Sabtang?", "answer": "Morong Beach has calmer water than most of the coast and is the usual swim stop. Check conditions first, since the sea can change quickly." },
+      { "question": "What should I buy on Sabtang?", "answer": "Woven pieces from the Sabtang Weavers Association in Chavayan, and palek or tubho tea from the huts at Chamantad-Tiñan." }
+    ],
+    "tags": ["Stone houses", "Ivatan culture", "Island day trip", "Beach", "Weaving"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sabtang",
+      "https://benjielayug.com/2024/12/church-of-st-vincent-ferrer-sabtang-batanes.html",
+      "https://benjielayug.com/2024/12/chavayan-village-sabtang-batanes.html",
+      "https://benjielayug.com/2024/12/chamantad-tinan-viewpoint-sabtang-batanes.html",
+      "https://benjielayug.com/2024/12/morong-beach-and-ahaw-rock-sabtang-batanes.html",
+      "https://benjielayug.com/2024/12/the-idjangs-of-batanes.html",
+      "https://www.thepoortraveler.net/2014/06/sabtang-island-batanes-tour-rates/",
+      "https://www.pressreader.com/philippines/the-philippine-star/20160515/285447825418353",
+      "https://en.wikipedia.org/wiki/Palek",
+      "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/tubho-2/",
+      "https://batanestravelandtours.com/?p=2122"
+    ]
+  },
+  {
+    "psgc": "020906000",
+    "town": "Uyugan",
+    "province": "Batanes",
+    "thin": false,
+    "lede": "Uyugan is a small town on the southeast side of Batan Island, running from its little 1871 church to the old villages of Itbud and Imnajbu. Its stops on the South Batan tour include the Alapad rock cut, the Songsong ruins and the National Museum's Batanes branch.",
+    "summary": [
+      "Uyugan is about 22 km from Basco, roughly 45 minutes by road, and is part of the South Batan tour.",
+      "Alapad Rock Formation was cut through to make way for the road, and a hill beside it serves as a view deck over the Pacific.",
+      "The Songsong ruins are roofless stone houses left after tsunamis struck in the 1950s.",
+      "The National Museum's Batanes branch occupies a former American LORAN station in Imnajbu.",
+      "Imnajbu's chapel marks the traditional site of the first Mass and baptism in Batanes."
+    ],
+    "why": "Uyugan has the most haunting heritage on Batan outside Basco: an abandoned stone village, hilltop idjang settlements and quiet villages of stone houses. It is also the one place on the island to see Ivatan archaeology in a museum.",
+    "when": "March to May is the most settled season, and the town fiesta for San Antonino falls on May 10. Bring a windbreaker any time of year, since the viewpoints are exposed.",
+    "where_to_base": "Basco is the practical base, and Uyugan fits into a South Batan day tour.",
+    "who": "Heritage and archaeology buffs, and travelers who like quiet villages and coastal walks.",
+    "spots": [
+      {
+        "name": "Alapad Rock Formation",
+        "type": "landmark",
+        "desc": "An inclined rock wall facing the Pacific in Itbud, blasted through the middle so Batan's circumferential road could pass between its two halves. A hill beside it works as a view deck, and the spot appears in the films Hihintayin Kita sa Langit and You're My Boss.",
+        "tip": "Climb the hill for the view of the coast and the old LORAN station, and keep a grip on your hat in the wind.",
+        "photo_query": "Alapad Rock Formation Uyugan Batanes"
+      },
+      {
+        "name": "Songsong Ruins",
+        "type": "heritage",
+        "desc": "A cluster of roofless stone houses on Chadpidan Bay, about 3 km from the town center, left when the settlement was abandoned after tsunamis in the 1950s. Some houses have since been repaired and lived in again, and the long beach in front is known for its sunsets.",
+        "tip": "Come in the late afternoon, and keep in mind that some of the houses are homes again.",
+        "photo_query": "Songsong Ruins Uyugan Batanes"
+      },
+      {
+        "name": "National Museum of the Philippines Batanes",
+        "type": "museum",
+        "desc": "The National Museum's Batanes branch occupies a former American LORAN navigation station built in 1953 on a hill in Imnajbu. Its exhibits cover Ivatan culture and the archaeology of the islands, including pottery and burial jars.",
+        "tip": "Check opening days before you go, and pair it with Alapad next door.",
+        "photo_query": "National Museum Batanes Imnajbu"
+      },
+      {
+        "name": "Imnajbu Village and San Lorenzo Ruiz Chapel",
+        "type": "heritage",
+        "desc": "Imnajbu, the farthest of Uyugan's villages from Basco, is a quiet place of stone houses. Its small San Lorenzo Ruiz Chapel stands where markers say the first Mass and baptism in Batanes were held.",
+        "tip": "Walk from the chapel toward Alapad and Itbud, a short stretch past old stone houses.",
+        "photo_query": "Imnajbu Uyugan Batanes"
+      },
+      {
+        "name": "Itbud Village and Idjang",
+        "type": "heritage",
+        "desc": "Itbud is often described as the most intact old village on Batan, with stone houses along the road. The Itbud Idjang, a pre-Hispanic hilltop fortress, sits on a promontory at the southern end of the beach.",
+        "tip": "Buy water and snacks at the small stores in Itbud, since there are few shops along this stretch.",
+        "photo_query": "Itbud Idjang Uyugan Batanes"
+      },
+      {
+        "name": "Mutchong Viewpoint",
+        "type": "viewpoint",
+        "desc": "A cliff-edge lookout in Kayvaluganan, also called Imnajbu Point, with views of rugged cliffs, rolling hills and waves breaking on the rocks below. A large I Love Uyugan sign stands nearby.",
+        "tip": "It is on the road between Alapad and Songsong, so stop on the way and watch your footing near the edge.",
+        "photo_query": "Mutchong Viewpoint Uyugan"
+      },
+      {
+        "name": "San Antonino de Florencia Church",
+        "type": "church",
+        "desc": "Built in 1871 by the Dominican Fr. Fabian Martin, it is described as the smallest of the Spanish-era churches in Batanes, with a single nave and a facade that mixes baroque and Gothic details. A window above the entrance carries the Dominican seal and the motto Veritas.",
+        "tip": "It sits near the municipal hall in the town center, a quick stop between Ivana and the southern villages.",
+        "photo_query": "Uyugan Church Batanes"
+      }
+    ],
+    "foods": [
+      { "name": "Supas", "desc": "Rice cooked with turmeric, garlic and pork, a staple of Ivatan fiestas such as Uyugan's in May." },
+      { "name": "Dibang", "desc": "Flying fish from the waters around Batan, eaten fried, grilled or dried.", "where": "Carinderias and homestays on Batan" }
+    ],
+    "festivals": [
+      { "name": "San Antonino de Florencia Fiesta", "when": "May 10", "desc": "Uyugan's town fiesta at its 1871 church, with novena Masses beforehand, religious theater and folk dances." }
+    ],
+    "history": {
+      "heading": "Idjangs, a first Mass and a lost village",
+      "body": "Before the Spanish arrived, Ivatan clans in this part of Batan lived on fortified hilltops called idjang, and the one at Itbud still stands above the beach. Tradition places the first Mass and baptism in the islands at Imnajbu, and the town's name means place of flowing water in Ivatan.\n\nThe stone church was built in 1871, and Uyugan became a separate municipality on May 20, 1909. In the 1950s tsunamis drove the people of Songsong from their coastal village, and in 1953 the US Coast Guard built a LORAN navigation station at Imnajbu that now houses the National Museum's Batanes branch.",
+      "source": "https://en.wikipedia.org/wiki/Uyugan,_Batanes"
+    },
+    "getting_there": {
+      "intro": "Uyugan is on the southeast side of Batan Island, about 22 km from Basco.",
+      "methods": [
+        { "icon": "car", "title": "By tricycle or van from Basco", "subtitle": "about 45 minutes", "detail": "The South Batan tour reaches Uyugan after Mahatao and Racuh a Payaman, then loops back through Ivana." },
+        { "icon": "car", "title": "From Ivana", "subtitle": "about 25 minutes", "detail": "If you are coming off the Sabtang boat, Uyugan is about 12 km from Ivana by road." }
+      ],
+      "footer": "Tricycles hired in Basco are the usual way around; locals also get between the villages by motorcycle, bicycle or on foot."
+    },
+    "local_tip": "Ask your driver to time the South Batan loop so you reach the Songsong ruins in late afternoon; the stone shells and the bay are at their best in the last light.",
+    "faq": [
+      { "question": "Where are the Songsong ruins?", "answer": "In Uyugan, on Chadpidan Bay about 3 km from the town center and about 23 km from Basco. They are a regular stop on the South Batan tour." },
+      { "question": "What happened to Songsong?", "answer": "The coastal settlement was abandoned after tsunamis struck in the 1950s. Some of the stone houses have since been repaired and lived in again." },
+      { "question": "Is the National Museum in Uyugan open to visitors?", "answer": "Yes, the Batanes branch in Imnajbu has reopened after renovation, but check its current schedule before going since opening days can change." },
+      { "question": "How long should I spend in Uyugan?", "answer": "Two to three hours covers Alapad, the museum, Imnajbu, Mutchong and Songsong as part of a South Batan day." }
+    ],
+    "tags": ["Heritage ruins", "Museum", "Idjang", "Coastal views", "South Batan"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uyugan,_Batanes",
+      "https://benjielayug.com/2024/12/alapad-rock-formation-uyugan-batanes.html",
+      "https://benjielayug.com/2024/12/mutchong-viewpoint-uyugan-batanes.html",
+      "https://benjielayug.com/2024/12/church-of-st-antonius-of-florence-uyugan-batanes.html",
+      "https://benjielayug.com/2024/12/the-idjangs-of-batanes.html",
+      "https://www.puertoparrot.com/articles/unbelievable-uyugan-spots-you-shouldn-t-miss",
+      "https://www.puertoparrot.com/articles/songsong-in-chadpidan-bay-ruins-of-songsong",
+      "https://www.philippinebeaches.org/kayvaluganan-songsong-ruins-uyugan-batanes/",
+      "https://philstar.com/nation/2011/08/28/720785/batanes-host-national-museum-branch",
+      "https://batanestravelandtours.com/?p=2122"
+    ]
+  }
+]

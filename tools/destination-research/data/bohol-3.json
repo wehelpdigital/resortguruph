@@ -1,0 +1,1559 @@
+[
+  {
+    "psgc": "071225000",
+    "town": "Jagna",
+    "province": "Bohol",
+    "thin": false,
+    "lede": "Jagna is a port town on Bohol's southeast coast, the place to buy calamay at the source and catch a ferry to Camiguin or Cagayan de Oro. Between boats there is an old church, a hilltop shrine above the bay and waterfalls up in the highlands.",
+    "summary": [
+      "Jagna calls itself Bohol's calamay capital; the sticky rice and coconut sweet is made in Barangay Can-upao.",
+      "Ferries leave the port for Cagayan de Oro and Camiguin, so many travelers pass through on the way to Mindanao.",
+      "The Church of St. Michael the Archangel has painted ceilings and faces Goyo Plaza and the 1930s municipal hall.",
+      "Kinahugan Falls and the cool upland barangay of Mayana are worth the trip into the hills.",
+      "The September 29 feast of St. Michael brings the Sinuog Estokada, a street dance of angels and fencing moves."
+    ],
+    "why": "Jagna gives you a working Boholano market town with a port, a protected reef offshore and calamay straight from the people who cook it. A hilltop shrine, highland falls and an old church fill a day or two nicely before or after a ferry.",
+    "when": "February to May is the driest window for the hill trails and the sea. The town is busiest for the Calamay Festival in late April and the fiesta on September 29, and October and November bring the heaviest rain.",
+    "where_to_base": "Small inns and pension houses around the poblacion are handy for an early ferry. For a beach resort, base in Anda or Panglao and take Jagna as a stop on a south coast loop.",
+    "who": "Travelers bound for Camiguin or Mindanao, food lovers chasing calamay, and anyone happy with a small town and a short hike.",
+    "spots": [
+      {
+        "name": "Church of St. Michael the Archangel",
+        "type": "church",
+        "desc": "Jagna's Spanish-era parish church, dedicated to its patron St. Michael, is known for its ceiling frescoes and baroque lines. Its bell tower was damaged by an earthquake in 1990 and has since been fully repaired. It faces Goyo Plaza, where families gather in the late afternoon.",
+        "tip": "The big front doors are often shut outside Mass times, so come for a weekend Mass or ask at the parish office if you want to see the ceiling.",
+        "photo_query": "Jagna Church Saint Michael Archangel Bohol"
+      },
+      {
+        "name": "Ilihan Hill Shrine",
+        "type": "viewpoint",
+        "desc": "A hill about half a kilometer from the town proper, topped by the Shrine of the Birhen sa Barangay and a retreat house on a ledge above Jagna Bay. The image in the shrine is a painted copy by a Jagna artist, and the site was chosen partly because the bay resembles the landscape in the original painting.",
+        "tip": "A winding road goes up the hill, so ride a tricycle or habal-habal from the poblacion and come in the late afternoon for the light over the bay.",
+        "photo_query": "Ilihan Hill shrine Jagna Bohol"
+      },
+      {
+        "name": "Kinahugan Falls",
+        "type": "waterfall",
+        "desc": "A set of three waterfalls in Sitio Karap-agan, Barangay Cabunga-an, in the hills above town. The main drop is about 50 feet into a wide, deep basin framed by moss-covered cliffs and clear water.",
+        "tip": "The trail is about 5 km from the poblacion side, roughly an hour and a half on foot, so start early, wear shoes with grip and go with a local guide.",
+        "photo_query": "Kinahugan Falls Jagna Bohol"
+      },
+      {
+        "name": "Cantagay Marine Sanctuary",
+        "type": "dive site",
+        "desc": "A protected double reef just offshore, set up by the local government and marked with buoys to keep fishing boats out. Divers and snorkelers come for the healthy reef and the fish life close to town.",
+        "tip": "Arrange a boat and guide through the Jagna Tourism Office behind the municipal hall, and keep your fins off the coral.",
+        "photo_query": "Cantagay Marine Sanctuary Jagna"
+      },
+      {
+        "name": "Calamay makers of Can-upao",
+        "type": "other",
+        "desc": "Barangay Can-upao is the center of Jagna's calamay making, where glutinous rice, coconut milk and sugar are cooked down into a thick, sticky sweet. The provincial tourism office has promoted calamay industry tours here so visitors can watch it being made.",
+        "tip": "Ask at the Jagna Tourism Office which makers can take visitors that day, and buy your pasalubong straight from them.",
+        "photo_query": "Jagna calamay making Bohol"
+      },
+      {
+        "name": "Mayana Highlands",
+        "type": "mountain",
+        "desc": "An upland barangay often called the Little Baguio of Bohol, with a peak of around 820 meters. Farmers here grow vegetables, flowers and bananas, and a few have started strawberry gardens.",
+        "tip": "Hire a habal-habal from the poblacion, bring a light jacket for early mornings and buy vegetables from the farms on the way.",
+        "photo_query": "Mayana Jagna Bohol"
+      },
+      {
+        "name": "Can-uba Beach",
+        "type": "beach",
+        "desc": "A public beach right beside the highway where the shore is covered in white pebbles and bleached coral instead of sand. The water is a deep, clear blue, and local families gather here on weekends.",
+        "tip": "Wear water shoes for the pebbles, and come on a weekday if you want the beach mostly to yourself.",
+        "photo_query": "Can-uba beach Jagna Bohol"
+      },
+      {
+        "name": "Jagna Presidencia and Goyo Plaza",
+        "type": "heritage",
+        "desc": "The colonial-style municipal hall from the 1930s still houses the town government, with the tourism office at the back. Across from the church, Goyo Plaza hosts fairs and concerts and fills up around 4 PM with families and snack vendors.",
+        "tip": "Start your Jagna visit here; the tourism office can point you to guides, boats and the calamay makers.",
+        "photo_query": "Jagna municipal hall Bohol"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Calamay",
+        "desc": "Glutinous rice, coconut milk and sugar cooked into a dense, sticky sweet. Jagna is known as Bohol's calamay capital and holds a festival for it every April.",
+        "where": "Makers in Barangay Can-upao"
+      },
+      {
+        "name": "Tablea",
+        "desc": "Tablets of ground cacao that Boholanos melt into thick hot chocolate, sikwate. Jagna producers sell it alongside calamay."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Calamay Festival",
+        "when": "Late April, usually April 27 to 28",
+        "desc": "Started in 2015, it has calamay demonstrations and tastings, a parade of decorated vehicles, kite and poetry contests and a town pageant."
+      },
+      {
+        "name": "Sinuog Estokada and the Feast of St. Michael",
+        "when": "September 29",
+        "desc": "Contingents dressed as angels and fallen angels dance through the streets, then stage a fencing-style battle of good and evil at the plaza. A nine-day novena leads up to the feast."
+      }
+    ],
+    "history": {
+      "heading": "A 1631 parish and the start of a long revolt",
+      "body": "Jagna dates its founding to September 29, 1631, the feast of its patron St. Michael. In 1744 the killing of the town's Italian Jesuit curate by followers of Francisco Dagohoy marked the start of the Dagohoy Rebellion, which went on for decades.\n\nIn 1901, during the Philippine-American War, American troops surprised Filipino fighters in the mountain village of Lonoy, and more than 400 were killed. Today Jagna is a trading town with a daily market and a busy port, and its calamay has become its calling card.",
+      "source": "https://en.wikipedia.org/wiki/Jagna"
+    },
+    "getting_there": {
+      "intro": "Jagna is about 63 to 68 km east of Tagbilaran along the south coast highway, and its port links Bohol with northern Mindanao.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Tagbilaran",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Buses and vans leave from the Dao terminal in front of Island City Mall and follow the coast road through Baclayon, Loay and Garcia Hernandez."
+        },
+        {
+          "icon": "ferry",
+          "title": "By overnight ferry from Cagayan de Oro",
+          "subtitle": "about 6 hours",
+          "detail": "Lite Ferries sails between Jagna and Cagayan de Oro, usually overnight. Schedules change, so check with the operator before you go."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry from Camiguin",
+          "subtitle": "roughly 4 hours",
+          "detail": "A ferry links Balbagon port in Camiguin with Jagna, with more trips in peak season. Confirm sailing days a day ahead."
+        }
+      ],
+      "footer": "Motorellas and multicabs run around town, and habal-habal drivers take you up to the highland barangays."
+    },
+    "local_tip": "Drop by the Jagna Tourism Office behind the municipal hall first. They can line up a guide for Kinahugan Falls, a boat for the Cantagay reef and a visit to the calamay makers.",
+    "faq": [
+      {
+        "question": "What is Jagna, Bohol known for?",
+        "answer": "Calamay, the sticky rice and coconut sweet made in Barangay Can-upao, and its port with ferries to Cagayan de Oro and Camiguin."
+      },
+      {
+        "question": "How many days do I need in Jagna?",
+        "answer": "One full day covers the church, Ilihan Hill, the calamay makers and a swim. Add a second day for Kinahugan Falls or the Mayana highlands."
+      },
+      {
+        "question": "When is the Jagna Calamay Festival?",
+        "answer": "It is usually held in late April, around April 27 to 28. The bigger town fiesta, with the Sinuog Estokada, falls on September 29."
+      },
+      {
+        "question": "Can I take a ferry from Jagna to Camiguin?",
+        "answer": "Yes. A ferry runs between Jagna and Balbagon in Camiguin, with more trips in peak season, so confirm the schedule a day ahead."
+      },
+      {
+        "question": "How do I get around Jagna?",
+        "answer": "Motorellas and multicabs cover the town proper. For the falls and the uplands, hire a habal-habal."
+      }
+    ],
+    "tags": [
+      "Calamay",
+      "Ferry port",
+      "Waterfalls",
+      "Churches",
+      "Marine sanctuary"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jagna",
+      "https://tourism.bohol.gov.ph/?p=21137",
+      "https://adrenalineromance.com/2017/05/31/fascinating-jagna-a-fresh-heritage-and-adventure-destination-in-bohol/",
+      "https://bohol.ph/article.php?id=273",
+      "https://onlyinbohol.blogspot.com/2008/10/religious-reflection-from-jagna-town.html",
+      "https://boholchronicle.com.ph/?p=10162",
+      "https://en.wikipedia.org/wiki/List_of_Bohol_festivals",
+      "https://en.wikivoyage.org/wiki/Bohol",
+      "https://bustickets.ph/jagna-to-cagayan-de-oro-ferry/"
+    ]
+  },
+  {
+    "psgc": "071226000",
+    "town": "Getafe",
+    "province": "Bohol",
+    "thin": false,
+    "lede": "Getafe is a fishing town on Bohol's northwest tip and the jump-off point for a planted mangrove forest, a seahorse sanctuary and island sandbars on the Danajon Bank. Fast craft from Cebu also land here, which makes it a handy back door into Bohol.",
+    "summary": [
+      "Most of the sights are offshore: Banacon, Jandayan and Pandanon islands are short boat rides from the town port.",
+      "Banacon Island holds about 425 hectares of mangroves planted by islanders since 1957.",
+      "The Danajon Bank, the only double barrier reef in the Philippines, runs through Getafe's islands.",
+      "Formal tours are few, so boats are hired at the port or arranged through the municipal tourism office.",
+      "The town fiesta honors the Santo Niño on the last Saturday of January."
+    ],
+    "why": "Getafe shows you the Danajon Bank up close, through community-run sanctuaries and mangrove channels rather than resort beaches. It is also one of the few places in Bohol where you can spend the morning on a sandbar and be in Cebu by evening.",
+    "when": "March to May usually has the calmest seas for boat trips to the islands, while October and November are the wettest months. Check the tide before heading to Pandanon, since its sandbar can stay underwater at high water.",
+    "where_to_base": "Places to stay in Getafe are limited, so many travelers sleep in neighboring Talibon or come on a long day trip. Pandanon has cottages and campsites but hardly any rooms.",
+    "who": "Island hoppers, mangrove and reef lovers, and travelers moving between Cebu and northern Bohol.",
+    "spots": [
+      {
+        "name": "Banacon Island Mangrove Forest",
+        "type": "island",
+        "desc": "An island in the Getafe group where about 425 hectares of tidal flats have been planted with bakauan mangroves, a community effort that began in 1957. Islanders act as guides and take visitors by small boat through the channels between the roots, and kayak tours also paddle the area.",
+        "tip": "Hire a boat at Getafe port and let an island guide lead; ask about the tide, since the channels are easier to navigate when the water is up.",
+        "photo_query": "Banacon Island mangrove Getafe Bohol"
+      },
+      {
+        "name": "Handumon Marine Sanctuary",
+        "type": "dive site",
+        "desc": "A 50-hectare no-take reserve off Barangay Handumon on Jandayan Island, set up by local fishers in 1995 with Project Seahorse and made official by ordinance in 1998. It was named the country's most outstanding marine protected area by the MPA Support Network in 2007, and the community has run night trips to see seahorses among the corals.",
+        "tip": "Seahorse viewing happens after dark, so coordinate with the barangay or the municipal tourism office ahead of time and respect the no-fishing zone.",
+        "photo_query": "Handumon Jandayan Island Getafe"
+      },
+      {
+        "name": "Pandanon Island",
+        "type": "island",
+        "desc": "A small, inhabited island of Getafe in the Camotes Sea with a long, powdery white sandbar and shallow turquoise water. Day-trippers come for picnics, skimboarding and sunset walks, and islanders sell shell crafts and cook fresh catch for visiting groups.",
+        "tip": "Boats from Getafe take under an hour; bring your own food or arrange meals with the islanders, and time your visit for low tide.",
+        "photo_query": "Pandanon Island sandbar Bohol"
+      },
+      {
+        "name": "Santo Niño Parish Church",
+        "type": "church",
+        "desc": "The town's parish church, dedicated to the Santo Niño, the patron of Getafe. The parish dates from 1876, when it was separated from its mother parish of Inabanga, and it is the center of the January fiesta.",
+        "tip": "Stop on your way to the port, or come on the last Saturday of January for the fiesta Mass.",
+        "photo_query": "Getafe Church Santo Nino Bohol"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Fresh catch from the Danajon Bank",
+        "desc": "Reef fish and shellfish landed by Getafe's fishing communities. On Pandanon, islanders will cook the day's catch for visiting groups.",
+        "where": "Pandanon Island"
+      },
+      {
+        "name": "Peanut kisses",
+        "desc": "Small, crunchy cookies of peanuts, egg whites and sugar, Bohol's best-known pasalubong."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Fiesta of the Santo Niño",
+        "when": "Last Saturday of January",
+        "desc": "The town feast in honor of its patron, the Holy Child, centered on the parish church."
+      }
+    ],
+    "history": {
+      "heading": "From Ambacon to Getafe",
+      "body": "Getafe began as a strip of level coast belonging to Inabanga, and its rich, shallow fishing grounds drew settlers from Cebu and nearby islands. In the 18th century, raiders forced the people up to a hilltop where they could watch the sea, and they moved back to the shore only after the Spanish offered protection.\n\nIn 1874 the barrio of Ambacon became a municipality and took the name Getafe, after a town in Spain. Its parish followed in 1876, and fishing on the Danajon Bank has shaped the town ever since.",
+      "source": "https://tourism.bohol.gov.ph/?p=20929"
+    },
+    "getting_there": {
+      "intro": "Getafe is about 92 km from Tagbilaran by road, but it is closer to Cebu by sea.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By fast craft from Cebu City",
+          "subtitle": "about 2 hours",
+          "detail": "Fast craft and passenger boats link Cebu City with Getafe port several times a day. Confirm the operator, pier and departure time when you book."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus or van from Tagbilaran",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Buses and vans bound for Getafe and Talibon leave from the Dao terminal in Tagbilaran."
+        },
+        {
+          "icon": "boat",
+          "title": "By pump boat to the islands",
+          "subtitle": "20 minutes to 1 hour",
+          "detail": "Hire a boat at Getafe port for Banacon, Jandayan or Pandanon, and agree on the route and return time before leaving."
+        }
+      ],
+      "footer": "Tricycles and habal-habal handle short trips on the mainland."
+    },
+    "local_tip": "Ask your boatman to put Pandanon at the end of the trip if the tide is still high in the morning; the sandbar shows best at low water.",
+    "faq": [
+      {
+        "question": "Is Pandanon Island in Cebu or Bohol?",
+        "answer": "It belongs to Getafe, Bohol, although many day trips there leave from Mactan in Cebu. From Getafe the boat ride takes under an hour."
+      },
+      {
+        "question": "How do I get from Cebu to Getafe?",
+        "answer": "Fast craft and passenger boats run between Cebu City and Getafe port in about two hours. Check the pier and schedule when booking."
+      },
+      {
+        "question": "Can I visit the Banacon mangroves on my own?",
+        "answer": "Hire a boat at Getafe port and an island guide will take you through. Islanders serve as guides for visitors."
+      },
+      {
+        "question": "Where can I stay near Getafe?",
+        "answer": "Rooms in Getafe are limited, so many travelers stay in Talibon. Pandanon has cottages and campsites but hardly any rooms."
+      }
+    ],
+    "tags": [
+      "Mangroves",
+      "Island hopping",
+      "Sandbars",
+      "Danajon Bank",
+      "Marine sanctuary"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Getafe,_Bohol",
+      "https://tourism.bohol.gov.ph/?p=20929",
+      "https://bohol-philippines.com/banacon-island-mangrove.html",
+      "https://philstar.com/cebu-lifestyle/2019/10/13/1959743/pandanon-island-hidden-no-more",
+      "https://philstar.com/nation/2007/12/03/31093/bohol-marine-sanctuary-cited",
+      "https://projectseahorse.org/establishing-protected-areas/sustaining-mpas/",
+      "https://tubagbohol.mikeligalig.com/travel/seahorse-sanctuary-in-bohol-the-best-in-the-philippines",
+      "https://gcatholic.org/churches/local/tali1.htm",
+      "https://en.wikivoyage.org/wiki/Getafe_(Bohol)"
+    ]
+  },
+  {
+    "psgc": "071227000",
+    "town": "Lila",
+    "province": "Bohol",
+    "thin": true,
+    "lede": "Lila is a small coastal town between Loay and Dimiao on Bohol's south shore, about 29 km from Tagbilaran. Most travelers know it as a stretch of sea-view highway, with a 1925 church and an old wooden town hall worth a short stop.",
+    "summary": [
+      "A quiet town of 18 barangays with no major attractions; it works best as a short stop on the south coast road.",
+      "The Our Lady of the Holy Rosary church, completed in 1925, has painted ceilings like other churches on this coast.",
+      "The highway near the Banban bridges on the Dimiao border has open views of the Bohol Sea.",
+      "Whale shark interactions in Barangay Taug were closed by the provincial government in February 2025.",
+      "The town fiesta falls on October 7."
+    ],
+    "why": "Lila is a pause on the south coast loop, with a quiet poblacion and a church that came through the 2013 earthquake with little damage. Loay and Loboc are next door, so it is easy to add on.",
+    "when": "The drier months from February to May are best for the coastal drive. Come on October 7 if you want to see the town during its fiesta.",
+    "where_to_base": "Lila has very few places to stay, so most visitors sleep in Tagbilaran or Panglao and pass through on a day tour of the south coast.",
+    "who": "Road trippers on the south coast loop and church hoppers who like quiet towns.",
+    "spots": [
+      {
+        "name": "Our Lady of the Holy Rosary Parish Church",
+        "type": "church",
+        "desc": "Also called the Nuestra Señora del Rosario Church, a poured concrete church begun in 1915 and finished in 1925, the year shown on its facade. It replaced a wood and nipa church burned during the war with the Americans, and inside, painted arches and biblical ceiling scenes follow the style of Bohol's other painted churches.",
+        "tip": "Come in the morning; the doors can be closed in the late afternoon outside Mass times.",
+        "photo_query": "Lila Church Holy Rosary Bohol"
+      },
+      {
+        "name": "Old Municipal Hall and seaside town grounds",
+        "type": "heritage",
+        "desc": "Across the highway from the church, the orange wooden old municipal hall is still in use and houses the municipal library and offices. Behind the municipal grounds, coconut trees line the shore of the Bohol Sea.",
+        "tip": "Park at the church and walk across, then go around the back of the compound for a look at the sea.",
+        "photo_query": "Lila municipal hall Bohol"
+      },
+      {
+        "name": "Banban Bridges",
+        "type": "viewpoint",
+        "desc": "Two bridges, Banban 1 and Banban 2, mark the boundary between Lila and Dimiao and look out over the sea. A roadside rest area with a kiosk and benches sits near Banban 1, and the highway keeps its sea views all the way to the town center.",
+        "tip": "Stop in the early morning when the light is soft and traffic is light, and stay well off the road when taking photos.",
+        "photo_query": "Banban bridge Lila Bohol"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Calamay",
+        "desc": "Bohol's sweet of glutinous rice, coconut milk and sugar, made in Jagna further east along the same coast road."
+      },
+      {
+        "name": "Peanut kisses",
+        "desc": "Crunchy peanut and egg white cookies, the most common Bohol pasalubong."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Fiesta of Our Lady of the Holy Rosary",
+        "when": "October 7",
+        "desc": "The town fiesta in honor of its patron, the Virgin of the Holy Rosary."
+      }
+    ],
+    "history": {
+      "heading": "A town that had to start over",
+      "body": "Lila was once part of Dimiao. An Augustinian mission report already listed it as a separate municipality in 1879, with about 4,000 people, but the records of its later annexation to Dimiao were destroyed by fire. The town and its church were burned during the war with the Americans at the turn of the century.\n\nLila became an independent municipality again on January 1, 1915, the same year work began on the present church. During World War II, Japanese forces mistreated and tortured civilians here, and about thirty-one were reported killed.",
+      "source": "https://tourism.bohol.gov.ph/?p=21147"
+    },
+    "getting_there": {
+      "intro": "Lila lies on the south coast highway about 29 km east of Tagbilaran.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or jeepney from Tagbilaran",
+          "subtitle": "about 45 minutes to 1 hour",
+          "detail": "Take any bus or van bound for Jagna or the south coast from the Dao terminal and get off at the Lila church."
+        },
+        {
+          "icon": "car",
+          "title": "By car on a Loboc day tour",
+          "subtitle": "about 10 to 15 minutes from Loay",
+          "detail": "Instead of turning inland at Loay toward Loboc, continue east along the coast to reach Lila."
+        }
+      ],
+      "footer": "The poblacion is walkable, and tricycles cover the barangays."
+    },
+    "local_tip": "Turn down any offer of a whale shark tour in Taug; the provincial government closed those feeding-based interactions in 2025.",
+    "faq": [
+      {
+        "question": "Is there whale shark watching in Lila?",
+        "answer": "No. The provincial government suspended and then closed whale shark interactions in Lila, Alburquerque and Dauis in February 2025 after finding the sharks were being lured with feed."
+      },
+      {
+        "question": "What is there to see in Lila?",
+        "answer": "The 1925 Holy Rosary church, the old wooden municipal hall and the sea views along the coastal highway. Plan it as a short stop."
+      },
+      {
+        "question": "How far is Lila from Tagbilaran?",
+        "answer": "About 29 km, or 45 minutes to an hour by bus or car along the south coast road."
+      }
+    ],
+    "tags": [
+      "Churches",
+      "Coastal drive",
+      "South coast",
+      "Heritage"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lila,_Bohol",
+      "https://tourism.bohol.gov.ph/?p=21147",
+      "https://philippinetravelnotes.blogspot.com/2017/09/oh-lila.html",
+      "https://gcatholic.org/churches/asia-east/61970",
+      "https://mb.com.ph/2025/2/4/bohol-halts-whale-shark-watching-in-3-towns",
+      "https://boholislandnews.com/2025/02/07/whale-shark-activities-in-bohol-officially-closed/"
+    ]
+  },
+  {
+    "psgc": "071228000",
+    "town": "Loay",
+    "province": "Bohol",
+    "thin": false,
+    "lede": "Loay sits where the Loboc River meets the sea, about 19 km from Tagbilaran, and keeps a restored Spanish-era church complex on the hill above it. Come for Holy Trinity Church, the history museum beside it and the Clarin family's 1840s house below the hill.",
+    "summary": [
+      "Holy Trinity Church is a National Historical Landmark and National Cultural Treasure, restored after the 2013 earthquake.",
+      "The NHCP runs a museum on Bohol's history in the restored town hall and schoolhouse beside the church.",
+      "The Clarin Ancestral House at the foot of the church hill is a family museum from the 1840s.",
+      "Himontagon Hills, locally called Morning Hill, is the place for misty sunrise views.",
+      "The Sambat Mascara y Regatta brings masked dancers and boat races on the first Saturday of December."
+    ],
+    "why": "Loay puts a church, a museum and an ancestral house within a short walk, so it fits easily before or after the Loboc River. The church complex was rebuilt by the NHCP after 2013, and seeing the old buildings back in use is part of the visit.",
+    "when": "Come on a dry-season morning between February and May for clear views from the hills. The regatta falls on the first Saturday of December, but check the program first, since the 2025 edition dropped its big events after a run of calamities.",
+    "where_to_base": "Most visitors stay in Tagbilaran or Panglao, 30 minutes to an hour away, since Loay has few places to stay.",
+    "who": "History and church lovers, and anyone on the Loboc River and countryside circuit.",
+    "spots": [
+      {
+        "name": "Holy Trinity Church (Loay Church)",
+        "type": "church",
+        "desc": "Built in 1822 on a hill facing the sea near the mouth of the Loboc River, with coral stone walls, a pipe organ and ceilings painted by Raymundo Francia in 1927. Its front wall collapsed in the 2013 earthquake, and the church was fully restored by 2020, including the walls, roof and ceiling paintings.",
+        "tip": "Visit in the morning, then walk to the museum and the Clarin house, all a few minutes apart.",
+        "photo_query": "Loay Church Holy Trinity Bohol"
+      },
+      {
+        "name": "Museo ng Pamana at Kasaysayang Boholano",
+        "type": "museum",
+        "desc": "An NHCP museum inside the church compound, set in the restored Casa Tribunal and the Escuela de los Niños schoolhouse. Galleries cover Boholano history and the church's restoration, with scale models of the church, a copy of the 1734 Murillo Velarde map and a painting of the Blood Compact.",
+        "tip": "When last reported it opened Tuesday to Sunday, 8 AM to 4 PM, and closed on Mondays, so plan your Loay stop around that.",
+        "photo_query": "Museo ng Pamana at Kasaysayang Boholano Loay"
+      },
+      {
+        "name": "Clarin Ancestral House",
+        "type": "heritage",
+        "desc": "A Filipino-Spanish house from the 1840s at the foot of the church hill, once home to the Clarin family, long prominent in Loay politics. It was declared a Heritage House in 1998, and the family's memorabilia are displayed inside.",
+        "tip": "Check that it is open before you go; it is just below the church, so it is easy to fit in with the museum.",
+        "photo_query": "Clarin Ancestral House Loay Bohol"
+      },
+      {
+        "name": "Himontagon Hills (Morning Hill)",
+        "type": "viewpoint",
+        "desc": "Grassy hills above Loay known for the morning mist that settles in the folds of the land and usually clears by mid-morning. There are shaded spots for a picnic and views of the sea.",
+        "tip": "Go at sunrise; the last stretch is a rough gravel road, so a habal-habal from the poblacion is easier than a car.",
+        "photo_query": "Himontagon Hills Loay Bohol"
+      },
+      {
+        "name": "Loay River and the Loboc River mouth",
+        "type": "river",
+        "desc": "Loay is where the Loboc River empties into the Bohol Sea, and floating restaurant cruises also run from the Loay side of the river. Every December the river hosts the boat races and fluvial parade of the Sambat Mascara festival.",
+        "tip": "If the Loboc dock is crowded, ask about the cruise that starts in Loay.",
+        "photo_query": "Loay River Bohol"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Tablea and sikwate",
+        "desc": "Bohol's tablets of pure cacao, melted into the thick hot chocolate called sikwate."
+      },
+      {
+        "name": "Calamay",
+        "desc": "The province's sticky sweet of glutinous rice, coconut milk and sugar; the best-known comes from Jagna down the coast."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Sambat Mascara y Regatta",
+        "when": "First Saturday of December",
+        "desc": "Honors St. Francis Xavier, Loay's second patron, with masked street dancing, a river parade and boat races. The 2025 edition dropped its major events after a series of calamities, so confirm the program."
+      },
+      {
+        "name": "Fiesta of the Holy Trinity",
+        "when": "Trinity Sunday, in late May or June",
+        "desc": "The town feast in honor of its patron, the Santisima Trinidad."
+      }
+    ],
+    "history": {
+      "heading": "Santissima Trinidad by the river",
+      "body": "Loay began in the 1750s as a small village called Santissima Trinidad on the Loboc River, a visita of Loboc that became its own parish in 1795. It grew in two parts: the riverside lowland once called Canipa-an, after its nipa swamps, and Ibabao, the plateau where the church stands.\n\nSome researchers now argue that the 1565 Blood Compact between Legazpi and Sikatuna took place in Barangay Hinawanan in Loay rather than at Bool in Tagbilaran. The 2013 earthquake badly damaged the church, and in 2022 the old Clarin Bridge over the river collapsed; the restored church complex again anchors the town.",
+      "source": "https://en.wikipedia.org/wiki/Loay,_Bohol"
+    },
+    "getting_there": {
+      "intro": "Loay is 19 km east of Tagbilaran on the coastal highway, where the road to Loboc and the Chocolate Hills turns inland.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney or bus from Tagbilaran",
+          "subtitle": "about 30 to 40 minutes",
+          "detail": "Take any ride bound for Loboc, Carmen or the south coast from the Dao terminal and get off at the church."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Panglao",
+          "subtitle": "about 45 minutes to 1 hour",
+          "detail": "Hired cars and countryside tours pass through Loay on the way to Loboc, so ask your driver for a stop at the church complex."
+        }
+      ],
+      "footer": "Tricycles run around the poblacion; the church, museum and Clarin house are walkable from each other."
+    },
+    "local_tip": "See the NHCP museum before the church. The scale models and restoration exhibits make the rebuilt church far more interesting to walk through.",
+    "faq": [
+      {
+        "question": "Is Loay Church open after the earthquake?",
+        "answer": "Yes. The NHCP restored the church, including its coral stone walls and Francia ceiling paintings, and the work was complete by 2020."
+      },
+      {
+        "question": "What else is near Loay Church?",
+        "answer": "The NHCP museum in the old Casa Tribunal and schoolhouse, and the Clarin Ancestral House at the foot of the hill, all within walking distance."
+      },
+      {
+        "question": "Is Loay part of the Loboc River cruise?",
+        "answer": "The river reaches the sea at Loay, and some floating restaurant cruises start on the Loay side. The main cruise dock is upstream in Loboc."
+      },
+      {
+        "question": "When is the Sambat Mascara y Regatta?",
+        "answer": "On the first Saturday of December, in honor of St. Francis Xavier. Check the program first, since the 2025 edition was scaled down."
+      }
+    ],
+    "tags": [
+      "Heritage churches",
+      "Museums",
+      "Ancestral houses",
+      "River",
+      "Viewpoints"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loay,_Bohol",
+      "https://en.wikipedia.org/wiki/Loay_Church",
+      "https://tourism.bohol.gov.ph/?p=21152",
+      "https://benjielayug.com/2019/11/museo-ng-pamana-at-kasaysayang-boholano-loay-bohol.html",
+      "https://en.wikipedia.org/wiki/Clarin_Ancestral_House",
+      "https://www.bohol-philippines.com/sambat-mascara-y-regatta-festival-in-bohol-philippines.html",
+      "https://boholislandnews.com/2025/11/30/loay-cancels-major-sambat-maskara-y-regatta-festivities-amid-recent-disasters-religious-events-to-continue/",
+      "https://ppdo.bohol.gov.ph/?p=2025"
+    ]
+  },
+  {
+    "psgc": "071229000",
+    "town": "Loboc",
+    "province": "Bohol",
+    "thin": false,
+    "lede": "Loboc is Bohol's river town, about 24 km from Tagbilaran, where floating restaurants drift up a green river to a small waterfall. It also has the island's oldest parish and is home to the Loboc Children's Choir.",
+    "summary": [
+      "The Loboc River lunch cruise is the main event: a buffet, live music and a turnaround at Busay Falls.",
+      "Loboc Church, a parish since 1602, reopened on May 16, 2021 after its restoration from the 2013 earthquake.",
+      "A zipline and cable car cross the river at the Loboc Ecotourism Adventure Park.",
+      "Most countryside tours pair Loboc with the Chocolate Hills and the tarsiers.",
+      "The May 24 fiesta honors Our Lady of Guadalupe with the Bolibong Kingking dance."
+    ],
+    "why": "The river is the reason to come: wide, green and slow between forested banks, seen from a floating restaurant, a paddleboard or a night boat looking for fireflies. The church and the choir add history and music that most countryside tours hurry past.",
+    "when": "The drier months from February to May give the clearest river and the least risk of flooding; heavy storms can muddy the water and stop the cruises, as happened in late 2014. Midday is when tour groups arrive, so aim for an early lunch sailing.",
+    "where_to_base": "Riverside lodges and homestays let you have the river to yourself at dawn and dusk. Otherwise base in Tagbilaran or Panglao and come on a countryside tour.",
+    "who": "First-time visitors to Bohol, families traveling with kids or older relatives, and anyone who likes rivers and church history.",
+    "spots": [
+      {
+        "name": "Loboc River Cruise",
+        "type": "river",
+        "desc": "Floating restaurants leave the town's docking port and head upriver past forested banks, serving a Filipino buffet lunch with live music and stops for cultural performances. The usual turnaround point is Busay Falls, a small waterfall on the river.",
+        "tip": "Take the first lunch sailing, before most tour groups arrive, and expect the round trip to take around an hour and a half.",
+        "photo_query": "Loboc River cruise floating restaurant"
+      },
+      {
+        "name": "Loboc Church and Museum",
+        "type": "church",
+        "desc": "The San Pedro Apostol Church began as a Jesuit mission in 1596 and became a parish in 1602, the oldest in Bohol; the coral stone church was finished in 1734 and has a detached four-storey bell tower. The 2013 earthquake partly collapsed its facade and tower, and it reopened on May 16, 2021. The convent's third floor holds the Loboc Museum.",
+        "tip": "It is a short walk from the cruise dock; dress modestly and check for weddings or Masses before walking in.",
+        "photo_query": "Loboc Church San Pedro Bohol"
+      },
+      {
+        "name": "Loboc Children's Choir",
+        "type": "other",
+        "desc": "Loboc is the hometown of this children's choir, which has toured several countries. Performances are not daily and have to be arranged separately.",
+        "tip": "Ask the Loboc Tourism Office ahead of your trip whether the choir has a performance scheduled.",
+        "photo_query": "Loboc Children's Choir"
+      },
+      {
+        "name": "Loboc Ecotourism Adventure Park",
+        "type": "park",
+        "desc": "A zipline and cable car strung across the Loboc River, with rope courses on the side. It is shorter and lower than the zipline in Danao but gives a bird's-eye view of the river.",
+        "tip": "Go before the midday heat, and secure phones and caps before you ride.",
+        "photo_query": "Loboc zipline cable car Loboc River"
+      },
+      {
+        "name": "Tontonan Falls",
+        "type": "waterfall",
+        "desc": "A two-stage waterfall about 15 meters high on the Loboc River, near the old hydroelectric plant that has run on the river since the 1950s.",
+        "tip": "Ask a tricycle driver in the poblacion to take you, and follow posted rules around the power plant.",
+        "photo_query": "Tontonan Falls Loboc Bohol"
+      },
+      {
+        "name": "Loboc River firefly and paddle trips",
+        "type": "river",
+        "desc": "After dark, boats and paddleboard groups go out to see fireflies in the trees along the riverbanks. In daytime, operators also run stand-up paddleboarding and birding trips on calm stretches of the river.",
+        "tip": "Book with a riverside operator, bring insect repellent and keep flashlights off near the firefly trees.",
+        "photo_query": "Loboc River stand up paddle"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Humba",
+        "desc": "Braised pork, dark and sweet from soy sauce and sugar, a Visayan staple that shows up on the river cruise buffets.",
+        "where": "Loboc River floating restaurants"
+      },
+      {
+        "name": "Peanut kisses",
+        "desc": "Bohol's signature pasalubong, small crunchy cookies made from peanuts and egg whites."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Loboc Fiesta and Bolibong Kingking",
+        "when": "May 23 to 24",
+        "desc": "Honors Our Lady of Guadalupe. The Bolibong Kingking is danced to gongs and drums before the image, and the poblacion and riverside fill with visitors."
+      },
+      {
+        "name": "Feast of St. Peter the Apostle",
+        "when": "June 29",
+        "desc": "The patronal feast of the parish church of San Pedro."
+      },
+      {
+        "name": "Pana-ad sa Loboc",
+        "when": "Holy Thursday and Good Friday",
+        "desc": "Holy Week processions through the town."
+      }
+    ],
+    "history": {
+      "heading": "Bohol's oldest parish",
+      "body": "Before the Spanish came, Loboc was an inland market village on the river. The Jesuit Juan de Torres arrived in 1596 to start the island's second Christian settlement, and by 1602 Loboc was a parish, the oldest in Bohol; the Jesuits later used it as their base until the mid-1700s.\n\nIn the mid-2000s the town reorganized its floating restaurant trade around a central docking port, work recognized by a Galing Pook award. The 2013 earthquake damaged the church, the dock and the footbridge over the river, and the church reopened in 2021 after its restoration.",
+      "source": "https://en.wikipedia.org/wiki/Loboc"
+    },
+    "getting_there": {
+      "intro": "Loboc is about 24 km east of Tagbilaran, inland from Loay on the road to the Chocolate Hills.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney or bus from Tagbilaran",
+          "subtitle": "about 45 minutes to 1 hour",
+          "detail": "Rides bound for Carmen leave from the Dao terminal and pass through the Loboc town proper."
+        },
+        {
+          "icon": "car",
+          "title": "By countryside tour from Panglao",
+          "subtitle": "about 1 hour",
+          "detail": "Most hired cars and day tours stop in Loboc for the lunch cruise between the Chocolate Hills and the tarsier visit."
+        }
+      ],
+      "footer": "The church, dock and plaza are walkable; tricycles and habal-habal reach the falls and the adventure park."
+    },
+    "local_tip": "Midday cruises fill up with tour groups. The first lunch sailing is calmer, and a late afternoon paddle on the river is quieter still.",
+    "faq": [
+      {
+        "question": "How long is the Loboc River cruise?",
+        "answer": "Plan on about an hour and a half for the round trip to Busay Falls, including lunch."
+      },
+      {
+        "question": "Is there a tarsier sanctuary in Loboc?",
+        "answer": "There is a tarsier conservation area in Loboc, but it is not the officially recognized sanctuary. For that, go to the Philippine Tarsier Sanctuary in Corella."
+      },
+      {
+        "question": "Is Loboc Church open?",
+        "answer": "Yes. It reopened on May 16, 2021 after its restoration from the 2013 earthquake."
+      },
+      {
+        "question": "Is Loboc good for families?",
+        "answer": "Yes. The river cruise is easy for kids and older relatives, and the adventure park adds a zipline and cable car for the more adventurous."
+      }
+    ],
+    "tags": [
+      "River cruise",
+      "Heritage churches",
+      "Fireflies",
+      "Zipline",
+      "Countryside tour"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loboc",
+      "https://en.wikipedia.org/wiki/Loboc_Church",
+      "https://en.wikipedia.org/wiki/Loboc_River",
+      "https://tourism.bohol.gov.ph/visitbohol-loboc/",
+      "https://bohol.ph/article.php?id=273",
+      "https://galingpook.org/what-we-do/awards/awardees/realizing-dreams-thru-tourism-development/",
+      "https://bohol-philippines.com/loboc-festivals.html",
+      "https://en.wikipedia.org/wiki/List_of_Bohol_festivals"
+    ]
+  },
+  {
+    "psgc": "071230000",
+    "town": "Loon",
+    "province": "Bohol",
+    "thin": false,
+    "lede": "Loon is the westernmost town of Bohol, about 28 km north of Tagbilaran, and the gateway to the reefs of Cabilao Island. On the mainland, a rebuilt Spanish church and a coral stone stairway stand above a shore that the 2013 earthquake lifted out of the sea.",
+    "summary": [
+      "Loon took the heaviest blow of the 2013 earthquake; its stone church collapsed and was rebuilt by September 2021.",
+      "The Inang-angan stairway, a National Cultural Treasure, links the hilltop church to the old lower town of Napo.",
+      "Cabilao Island, part of Loon, is a diving island with Bohol's only natural lake.",
+      "The quake raised about 417 hectares of seabed, now a coastal conservation park carpeted with red sea purslane.",
+      "The SidlaKasilak Festival of Lights runs up to the September 8 fiesta."
+    ],
+    "why": "Loon shows the 2013 earthquake in two ways: a church rebuilt stone by stone and a seabed that now sits above the tide. Add the reef walls of Cabilao and you get heritage and diving within an hour of Tagbilaran.",
+    "when": "Crossings to Cabilao and diving are easiest from March to May, when the sea tends to be calm. See the uplifted shore on a sunny day, when the sea purslane is at its reddest, and come in early September for the lights festival.",
+    "where_to_base": "Divers usually stay at the small dive resorts on Cabilao. For the mainland sights, base in Tagbilaran or Tubigon, both about 40 minutes away.",
+    "who": "Divers, heritage and church lovers, and travelers curious about the 2013 earthquake.",
+    "spots": [
+      {
+        "name": "Our Lady of Light Church (Loon Church)",
+        "type": "church",
+        "desc": "A Baroque coral stone church built from 1855 to 1864 to plans by Domingo de Escondrillas, declared a National Cultural Treasure and National Historical Landmark in 2010. The 2013 earthquake brought down the church and convent completely, and after eight years of reconstruction it was completed on September 7, 2021.",
+        "tip": "Visit in the morning, then walk down the stairway to the lower town.",
+        "photo_query": "Loon Church Our Lady of Light Bohol"
+      },
+      {
+        "name": "Inang-angan Stairway",
+        "type": "heritage",
+        "desc": "A grand stairway of coral stone blocks connecting the old lower town of Napo with the church on the hill, built in the Spanish era under Father Antonio Yus. It is a National Cultural Treasure.",
+        "tip": "The old steps can be slippery after rain, so wear shoes with grip and take your time.",
+        "photo_query": "Inang-angan stairway Loon Bohol"
+      },
+      {
+        "name": "Cabilao Island",
+        "type": "island",
+        "desc": "An island of five barangays off Loon where divers find reef walls, barracuda, seahorses and occasionally hammerhead and white-tip sharks. It also has Lake Lanao, the only natural lake in Bohol, and a museum in the ruins of a Spanish-era lighthouse at Punta Baluarte.",
+        "tip": "Outrigger boats cross from Mocpoc on Sandingan Island; book dives with a Cabilao dive resort and cross early while the sea is calm.",
+        "photo_query": "Cabilao Island Loon Bohol"
+      },
+      {
+        "name": "Loon Uplifted Marine Terrace",
+        "type": "park",
+        "desc": "About 417 hectares of seabed on Loon's western shore, raised roughly 1.5 meters by the 2013 earthquake and now protected as a coastal geomorphic conservation park. On sunny days the flats turn red and orange with sea purslane.",
+        "tip": "Wear sturdy sandals for the sharp coral rock and bring a hat, since there is almost no shade.",
+        "photo_query": "Loon uplifted marine terrace Bohol"
+      },
+      {
+        "name": "Loon Macaques",
+        "type": "park",
+        "desc": "A mangrove area in Barangay Cantomocad where crab-eating macaques come out among the trees. It has become one of the town's most visited stops.",
+        "tip": "Do not feed the monkeys, keep food out of sight and zip your bags.",
+        "photo_query": "Loon macaques Cantomocad Bohol"
+      },
+      {
+        "name": "Big Cross of Loon",
+        "type": "viewpoint",
+        "desc": "A large cross on the slopes near Cabug overlooking the Cebu Strait, reached by a road lined with replicas of the Stations of the Cross. Townsfolk walk up at dawn on Good Friday in pilgrimage.",
+        "tip": "Go early in the morning for cooler air and clearer views across the strait.",
+        "photo_query": "Big Cross Loon Bohol"
+      },
+      {
+        "name": "Napo Ruins",
+        "type": "heritage",
+        "desc": "The ruins of the former Saiz family residence in Napo, the old lower town below the church.",
+        "tip": "Pair it with the Inang-angan stairway, which comes down into Napo.",
+        "photo_query": "Napo ruins Loon Bohol"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Binago",
+        "desc": "Grated, dried cassava steamed over a perforated coconut shell set on a clay pot of water, common on Sandingan and Cabilao islands and in Ubayon."
+      },
+      {
+        "name": "Tuba",
+        "desc": "Coconut palm toddy tapped in Loon's upland barangays."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "SidlaKasilak Festival of Lights",
+        "when": "August 30 to September 8",
+        "desc": "A ten-day festival for Our Lady of Light, with a fluvial procession and a street dance judged on its light designs and choreography."
+      },
+      {
+        "name": "Fiesta of Our Lady of Light",
+        "when": "September 8",
+        "desc": "The town fiesta in honor of its patroness, Nuestra Señora de la Luz."
+      }
+    ],
+    "history": {
+      "heading": "The town that lost its church",
+      "body": "The Jesuits founded the parish of Loon on June 22, 1753, and the stone church of Our Lady of Light went up between 1855 and 1864. By 1879 the town had more than 7,000 people. Its name is said to come from a seaside spring in the northern poblacion, though no record confirms it.\n\nThe October 15, 2013 earthquake hit Loon especially hard, with about a third of the province's casualties, and the church and convent collapsed completely. Reconstruction took eight years and was finished in September 2021, while the quake also left a new strip of raised seabed along the coast.",
+      "source": "https://en.wikipedia.org/wiki/Loon,_Bohol"
+    },
+    "getting_there": {
+      "intro": "Loon is about 28 km north of Tagbilaran on the west coast road toward Tubigon.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or jeepney from Tagbilaran",
+          "subtitle": "about 40 minutes",
+          "detail": "Rides bound for Tubigon and the north leave from the Dao terminal and pass through Loon."
+        },
+        {
+          "icon": "ferry",
+          "title": "By fast craft from Cebu via Tubigon",
+          "subtitle": "about 1 hour by sea, then 40 minutes by road",
+          "detail": "Fast craft from Cebu City dock at Tubigon port, where buses and vans continue south to Loon."
+        },
+        {
+          "icon": "boat",
+          "title": "By outrigger to Cabilao",
+          "subtitle": "short crossing",
+          "detail": "Boats run from Mocpoc, at the western end of Sandingan Island, to a pier on Cabilao's eastern side."
+        }
+      ],
+      "footer": "Tricycles and habal-habal go around town and out to Mocpoc."
+    },
+    "local_tip": "Time the uplifted terrace for a bright late morning; the sea purslane only shows its deep red under strong sun.",
+    "faq": [
+      {
+        "question": "Is Loon Church open again?",
+        "answer": "Yes. The rebuilt church was completed on September 7, 2021 and turned over to the Diocese of Tagbilaran."
+      },
+      {
+        "question": "How do I get to Cabilao Island?",
+        "answer": "Take an outrigger boat from Mocpoc on Sandingan Island to the pier on Cabilao. Most dive resorts can arrange the crossing."
+      },
+      {
+        "question": "What is the Loon uplifted marine terrace?",
+        "answer": "About 417 hectares of seabed that the 2013 earthquake raised above the tide, now a protected coastal park covered in red sea purslane."
+      },
+      {
+        "question": "When is the Loon fiesta?",
+        "answer": "September 8, for Our Lady of Light, at the end of the SidlaKasilak Festival of Lights that starts in late August."
+      }
+    ],
+    "tags": [
+      "Diving",
+      "Heritage churches",
+      "Earthquake history",
+      "Islands",
+      "Mangroves"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loon,_Bohol",
+      "https://en.wikipedia.org/wiki/Loon_Church",
+      "https://en.wikipedia.org/wiki/Cabilao_Island",
+      "https://tourism.bohol.gov.ph/visitbohol-loon/",
+      "https://bohol.ph/article.php?id=273",
+      "https://en.wikipedia.org/wiki/List_of_Bohol_festivals"
+    ]
+  },
+  {
+    "psgc": "071231000",
+    "town": "Mabini",
+    "province": "Bohol",
+    "thin": true,
+    "lede": "Mabini is a quiet farming and fishing town on Bohol's eastern coast, about 100 km from Tagbilaran, known locally for its mud crabs. Few tourists stop here, and most who do are driving the coast road between Candijay and Ubay.",
+    "summary": [
+      "A rural town of 22 barangays facing the Bohol Sea, named after the revolutionary Apolinario Mabini.",
+      "The local government bills Mabini as the home of the famous mud crab.",
+      "Visitor facilities are scarce, and the nearest cluster of beach resorts is in Anda.",
+      "Sandbars and islets offshore are reached by hired pump boat from the coastal barangays.",
+      "The town fiesta honors Santa Monica on May 4."
+    ],
+    "why": "Mabini is for travelers who want to see the east coast as people live it, with a public market, a fish port and boats heading out to the sandbars. Come for a mud crab meal and the coastal drive rather than for sights.",
+    "when": "The drier months from March to May are best for boat trips, while October and November are the wettest. The May 4 fiesta is the liveliest time in town.",
+    "where_to_base": "Stay in Anda, where most of eastern Bohol's beach resorts are, and visit Mabini on a day drive up the coast.",
+    "who": "Slow travelers and road trippers exploring eastern Bohol away from the tour circuit.",
+    "spots": [
+      {
+        "name": "Santa Monica Parish Church",
+        "type": "church",
+        "desc": "The parish church in the poblacion is dedicated to Santa Monica, the town's patron. It is the focus of the May 4 fiesta.",
+        "tip": "Stop on your way through town; mornings are the quietest time to look inside.",
+        "photo_query": "Mabini Church Santa Monica Bohol"
+      },
+      {
+        "name": "Mabini Public Market and Fish Port",
+        "type": "market",
+        "desc": "The public market in the town proper has been modernized with newer stalls, and the town's fish port is where the catch comes in. It is the place to look for the mud crabs Mabini is known for.",
+        "tip": "Come early in the morning for the best choice of crabs and fish.",
+        "photo_query": "Mabini Bohol public market"
+      },
+      {
+        "name": "Lumayag Sandbar",
+        "type": "island",
+        "desc": "A sandbar off the Mabini coast, also spelled Limajag, where locals go to swim in clear water. It shows best when the tide is low.",
+        "tip": "Hire a pump boat from a coastal barangay, bring water and shade, and ask the boatman about the tide before you set out.",
+        "photo_query": "Lumayag sandbar Mabini Bohol"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Mud crab (alimango)",
+        "desc": "Mabini's local government calls the town the home of the famous mud crab, caught along its mangrove coast.",
+        "where": "Mabini public market"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Fiesta of Santa Monica",
+        "when": "May 4",
+        "desc": "The town feast in honor of its patron, Santa Monica."
+      }
+    ],
+    "history": {
+      "heading": "Named after Apolinario Mabini",
+      "body": "Mabini was created on October 31, 1903 by Act No. 968 of the Philippine Commission, from parts of Batuanan, the Candijay barrio of Libas and the Ubay barrio of Cabulao, now San Roque. It took the name of the revolutionary Apolinario Mabini, and Capitan Canuto Bernales became its first town president.\n\nThe first settlers of Libas came from Duero, Loboc, Guindulman, Jagna and Sevilla, and the town grew around farming and fishing. It remains a rural municipality of 22 barangays on the Bohol Sea.",
+      "source": "https://en.wikipedia.org/wiki/Mabini,_Bohol"
+    },
+    "getting_there": {
+      "intro": "Mabini is on the eastern coastal road, about 100 km from Tagbilaran.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Tagbilaran",
+          "subtitle": "about 2.5 to 3 hours",
+          "detail": "Take a bus from the Dao terminal heading east along the coast through Jagna, Guindulman and Candijay, and get off in Mabini town."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Anda",
+          "subtitle": "about 30 to 45 minutes",
+          "detail": "Drive north through Candijay on the coastal road; it pairs well with a day in Anda."
+        }
+      ],
+      "footer": "Tricycles and habal-habal cover the barangays, and boats to the sandbars are hired in the coastal villages."
+    },
+    "local_tip": "Bring enough cash for the day; Mabini is a small town, and boat hires and market buys are paid in cash.",
+    "faq": [
+      {
+        "question": "What is Mabini, Bohol known for?",
+        "answer": "Mud crabs. The local government calls the town the home of the famous mud crab, and the public market is the place to find them."
+      },
+      {
+        "question": "Where should I stay when visiting Mabini?",
+        "answer": "Anda, to the south, has most of eastern Bohol's beach resorts. Mabini works as a day trip from there."
+      },
+      {
+        "question": "How far is Mabini from Tagbilaran?",
+        "answer": "About 100 km, or roughly 2.5 to 3 hours by bus along the coast."
+      }
+    ],
+    "tags": [
+      "Mud crabs",
+      "Eastern Bohol",
+      "Sandbars",
+      "Rural life"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mabini,_Bohol",
+      "https://www.bohol.ph/mun32.html",
+      "https://mabinibohol.gov.ph/",
+      "https://tubagbohol.mikeligalig.com/mabini/mabini-in-sights/",
+      "https://gcatholic.org/churches/local/tali1.htm",
+      "https://tourism.bohol.gov.ph/visitbohol-mabini/"
+    ]
+  },
+  {
+    "psgc": "071232000",
+    "town": "Maribojoc",
+    "province": "Bohol",
+    "thin": false,
+    "lede": "Maribojoc is a bayside town 14 km north of Tagbilaran with a rebuilt coral stone church, a triangular Spanish watchtower and a stretch of seabed raised by the 2013 earthquake. It makes an easy half day on the way to Loon.",
+    "summary": [
+      "The Santa Cruz church, leveled in 2013, reopened on December 12, 2021 with its Francia ceiling paintings restored.",
+      "The Punta Cruz Watchtower of 1796 has a triangular base, unusual among Philippine watchtowers.",
+      "The 2013 quake pushed the shore about 50 meters out near Punta Cruz, leaving an uplifted marine terrace.",
+      "The SAVIMA mangrove tour in Barangay San Vicente has a 500-meter boardwalk through the mangroves.",
+      "The Enting-enting Festival on May 5 honors St. Vincent Ferrer."
+    ],
+    "why": "Within half an hour of Tagbilaran you get a rebuilt church, an 18th-century watchtower and a seabed that now sits above the waves. It is a compact trip with very little driving.",
+    "when": "Dry-season mornings from February to May are best for the exposed terrace and the mangrove boardwalk, before the heat builds. Low tide shows more of the raised seabed.",
+    "where_to_base": "Stay in Tagbilaran or Panglao and come for a half day, or carry on north to Loon.",
+    "who": "Heritage fans, photographers and families looking for a short, easy trip from Tagbilaran.",
+    "spots": [
+      {
+        "name": "Maribojoc Church (Santa Cruz Parish)",
+        "type": "church",
+        "desc": "A cruciform coral stone church begun in 1852 and finished in 1872, also the Diocesan Shrine of St. Vincent Ferrer. The 2013 earthquake leveled it, leaving only the image of the Sacred Heart standing, and it reopened on December 12, 2021 with its neo-Gothic retablo and Raymundo Francia ceiling paintings restored.",
+        "tip": "A weekday morning is the best time to see the ceiling without a Mass going on.",
+        "photo_query": "Maribojoc Church Santa Cruz Bohol"
+      },
+      {
+        "name": "Punta Cruz Watchtower",
+        "type": "heritage",
+        "desc": "Completed in 1796 under a Recollect priest, this lookout has a triangular base topped by a short hexagonal tower and was built to watch for raiders from the south. It is a National Historical Landmark and part of the group of Bohol watchtowers declared a National Cultural Treasure.",
+        "tip": "It sits at the western tip of town, about 3 km from the church by tricycle; late afternoon has the softest light.",
+        "photo_query": "Punta Cruz Watchtower Maribojoc"
+      },
+      {
+        "name": "Maribojoc Uplifted Marine Terrace",
+        "type": "park",
+        "desc": "Along the coast by the Punta Cruz Watchtower, the 2013 earthquake raised the seabed about 1.5 meters and pushed the shoreline some 50 meters out, exposing at least 137 hectares of former sea floor. You can walk across coral rock that was underwater before the quake.",
+        "tip": "Wear sturdy sandals and bring water and a hat, as there is no shade on the flats.",
+        "photo_query": "Maribojoc uplifted marine terrace Punta Cruz"
+      },
+      {
+        "name": "SAVIMA Mangrove Tour",
+        "type": "other",
+        "desc": "A community-run mangrove tour in Barangay San Vicente with a 500-meter wooden boardwalk through the forest. Visitors can also join a mangrove planting.",
+        "tip": "Arrange the visit through the Maribojoc tourism office so the community guides are ready when you arrive.",
+        "photo_query": "SAVIMA mangrove boardwalk Maribojoc"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Broas",
+        "desc": "Light, crisp ladyfinger biscuits, a classic Bohol pasalubong."
+      },
+      {
+        "name": "Calamay",
+        "desc": "Bohol's sticky sweet of glutinous rice, coconut milk and sugar, sold across the province."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Enting-enting Festival",
+        "when": "May 5",
+        "desc": "Dances and street presentations retelling the miracles attributed to St. Vincent Ferrer, the town's venerated saint."
+      }
+    ],
+    "history": {
+      "heading": "Dunggoan, the sheltered bay",
+      "body": "Before the Spanish, the town was called Dunggoan, after a sheltered bay where sailors came to trade; the Jesuit chronicler Francisco Colín wrote it down as Malabooch and later Malabohoc. The Santa Cruz parish was founded in 1767 after the Jesuits left, and the Augustinian Recollects ran it until 1898. The Punta Cruz watchtower went up in 1796.\n\nMaribojoc became a municipality on October 15, 1860, and by 1879 it had 18,200 people. On the same date in 2013, the earthquake killed 16 people in town, damaged about 3,700 homes and leveled the church.",
+      "source": "https://en.wikipedia.org/wiki/Maribojoc"
+    },
+    "getting_there": {
+      "intro": "Maribojoc is 14 km north of Tagbilaran on the west coast road toward Loon and Tubigon.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney or bus from Tagbilaran",
+          "subtitle": "about 30 minutes",
+          "detail": "Rides bound for Loon, Tubigon or Calape leave from the Dao terminal and pass through Maribojoc."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Panglao",
+          "subtitle": "about 45 minutes",
+          "detail": "Cross the bridges to Tagbilaran and head north along the coast; Loon is a short drive further on."
+        }
+      ],
+      "footer": "Tricycles take you from the church out to Punta Cruz and San Vicente."
+    },
+    "local_tip": "Pair Maribojoc with a trip on the Abatan River, whose visitor center is in neighboring Cortes; the river basin is known for its fireflies.",
+    "faq": [
+      {
+        "question": "Is Maribojoc Church open?",
+        "answer": "Yes. It reopened on December 12, 2021 after the National Museum restored it, including the Francia ceiling paintings."
+      },
+      {
+        "question": "What is special about the Punta Cruz Watchtower?",
+        "answer": "It has a triangular base with a short hexagonal tower on top, built in 1796 as a lookout against raiders."
+      },
+      {
+        "question": "How long do I need in Maribojoc?",
+        "answer": "Half a day covers the church, the watchtower and the uplifted terrace. Add an hour or two for the SAVIMA mangrove boardwalk."
+      }
+    ],
+    "tags": [
+      "Heritage churches",
+      "Watchtowers",
+      "Earthquake history",
+      "Mangroves"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maribojoc",
+      "https://en.wikipedia.org/wiki/Maribojoc_Church",
+      "https://en.wikipedia.org/wiki/Punta_Cruz_Watchtower",
+      "https://www.gmanetwork.com/news/topstories/regions/814469/maribojoc-church-in-bohol-reopened-to-the-public/story/",
+      "https://tourism.bohol.gov.ph/visitbohol-maribojoc/",
+      "https://bohol.ph/article.php?id=273",
+      "https://en.wikipedia.org/wiki/Abatan_River",
+      "https://en.wikipedia.org/wiki/List_of_Bohol_festivals"
+    ]
+  },
+  {
+    "psgc": "071233000",
+    "town": "Panglao",
+    "province": "Bohol",
+    "thin": false,
+    "lede": "Panglao is the town on the southwest half of Panglao Island, home to Alona Beach, Bohol-Panglao International Airport and the boats that run out to Balicasag. It is Bohol's busiest tourist area and the usual base for diving, beaches and day trips inland.",
+    "summary": [
+      "Alona Beach in Barangay Tawala is the center of resorts, dive shops and restaurants.",
+      "Bohol-Panglao International Airport opened in 2018, about 2 km from Alona.",
+      "Balicasag Island and Virgin Island (Pungtod), both part of Panglao, are the classic island-hopping stops.",
+      "Hinagdanan Cave and the Bohol Bee Farm are on the same island but in the town of Dauis, not Panglao.",
+      "The town fiesta for St. Augustine on August 28 brings the Hudyaka dance festival."
+    ],
+    "why": "Panglao puts white sand, reef walls and an airport within a few kilometers of each other. From here the Chocolate Hills, Loboc and the tarsiers are all easy day trips.",
+    "when": "December to May is the dry season and the best time for diving and island hopping; book early for Christmas, New Year and Holy Week, the busiest weeks. Rain picks up from June to November, and boat trips are canceled on rough days.",
+    "where_to_base": "Alona Beach is the most convenient base, with resorts, dive shops and restaurants within walking distance. For quieter sand, look at Dumaluan on the south coast or Doljo on the west.",
+    "who": "Divers, beach lovers, families and first-time visitors who want an easy base in Bohol.",
+    "spots": [
+      {
+        "name": "Alona Beach",
+        "type": "beach",
+        "desc": "A white sand beach of under a kilometer in Barangay Tawala, bordered by low cliffs and lined with resorts, restaurants and dive shops. It is named after actress Alona Alegre, who filmed a scene here in 1973. The house reef offshore is good for snorkeling, and dive boats leave right from the sand.",
+        "tip": "Walk the beach early before the island-hopping boats line up, and mind the currents when snorkeling off the reef.",
+        "photo_query": "Alona Beach Panglao Bohol"
+      },
+      {
+        "name": "Balicasag Island",
+        "type": "island",
+        "desc": "A small island in Panglao's territory ringed by a marine sanctuary and a common destination for dive tours. Island-hopping boats stop here so guests can snorkel over the reef and look for sea turtles.",
+        "tip": "Book through a registered operator at Alona, leave early to beat the crowds and use reef-safe sunscreen.",
+        "photo_query": "Balicasag Island Panglao"
+      },
+      {
+        "name": "Virgin Island (Pungtod)",
+        "type": "island",
+        "desc": "A sandbar islet in Panglao's waters, also spelled Pontod, about ten minutes by boat on the usual island-hopping route. It is a favorite stop for photos and a dip in the shallows.",
+        "tip": "Go at low tide when more of the sandbar is exposed.",
+        "photo_query": "Virgin Island Panglao Bohol"
+      },
+      {
+        "name": "Napaling",
+        "type": "dive site",
+        "desc": "One of Panglao's best-known snorkeling and dive sites, a reef where the coral drops off into deeper water close to shore.",
+        "tip": "Go with a dive shop or guide, since currents along the reef edge can be strong.",
+        "photo_query": "Napaling Panglao"
+      },
+      {
+        "name": "Dumaluan Beach",
+        "type": "beach",
+        "desc": "A long stretch of white sand on Panglao's south coast, calmer and less crowded than Alona. It has resorts as well as space for day visitors.",
+        "tip": "Bring snacks and water if you come for the day, and come on a weekday for more room on the sand.",
+        "photo_query": "Dumaluan Beach Panglao"
+      },
+      {
+        "name": "Doljo Beach",
+        "type": "beach",
+        "desc": "A white sand beach in Barangay Doljo at the western end of the island, with snorkeling and dive sites offshore. Its west-facing shore is a good spot for the sunset.",
+        "tip": "Come in the late afternoon for the sunset, and check the tide if you want to swim.",
+        "photo_query": "Doljo Beach Panglao"
+      },
+      {
+        "name": "Panglao Church and Watchtower",
+        "type": "church",
+        "desc": "The St. Augustine Parish Church stands near the sea in the poblacion, with a five-storey octagonal watchtower beside it built in 1851. The parish dates to 1782, when a Jesuit mission post became La Iglesia de San Agustin de Panglawod.",
+        "tip": "Combine it with a drive to Doljo or Dumaluan; the old town is quiet, and the tower is best seen from the plaza.",
+        "photo_query": "Panglao Church watchtower Bohol"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Peanut kisses",
+        "desc": "Bohol's best-known pasalubong, bite-sized cookies of peanuts, egg whites and sugar."
+      },
+      {
+        "name": "Calamay",
+        "desc": "The province's sticky sweet of glutinous rice, coconut milk and sugar, made in Jagna on the south coast and sold across Bohol."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Hudyaka sa Panglao",
+        "when": "August 28",
+        "desc": "Held for the fiesta of St. Augustine, with the ten barangays competing in a dance festival on the church grounds. Celebrations stretch over about nine days and draw former residents home from abroad."
+      }
+    ],
+    "history": {
+      "heading": "Panglawod, toward the open sea",
+      "body": "The name may come from panglawod, toward the open sea, or from panggaw, a local fishing tool; a Spanish-era story links it to mapanglao, a lonesome place. Before the Spanish, Panglao prospered under the Kedatuan of Bo-ol, until raids from the Moluccas and the Sultanate of Ternate drove many people to Panay and Mindanao.\n\nA Jesuit mission post became a parish in 1782, and Panglao became a municipality in 1803; the watchtower beside the church followed in 1851. The modern era arrived with the resorts of Alona Beach and, in November 2018, the opening of Bohol-Panglao International Airport.",
+      "source": "https://en.wikipedia.org/wiki/Panglao,_Bohol"
+    },
+    "getting_there": {
+      "intro": "Panglao has Bohol's main airport, and two bridges link the island to Tagbilaran, about 20 km from Alona Beach.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "By air to Bohol-Panglao International Airport",
+          "subtitle": "about 1.5 hours from Manila",
+          "detail": "Flights from Manila and other cities land about 2 km from Alona Beach. An airport bus runs to Alona and to Tagbilaran."
+        },
+        {
+          "icon": "ferry",
+          "title": "By fast ferry from Cebu to Tagbilaran",
+          "subtitle": "about 2 hours, plus 30 to 45 minutes by road",
+          "detail": "Fast ferries from Cebu dock at Tagbilaran port; taxis, vans and the airport bus then cross the bridges to Panglao."
+        }
+      ],
+      "footer": "Tricycles, rented scooters and hired cars get around the island, and island-hopping boats leave from Alona."
+    },
+    "local_tip": "Start island hopping soon after sunrise; leaving Alona early gets you to Balicasag before the reef fills with boats.",
+    "faq": [
+      {
+        "question": "Is Hinagdanan Cave in Panglao town?",
+        "answer": "No. Hinagdanan Cave and the Bohol Bee Farm are on Panglao Island but belong to the town of Dauis."
+      },
+      {
+        "question": "How far is Alona Beach from the airport?",
+        "answer": "About 2 km. An airport bus also connects the airport with Alona and Tagbilaran."
+      },
+      {
+        "question": "How many days should I stay in Panglao?",
+        "answer": "Three to four days works well: one for island hopping, one for the countryside tour to Loboc and the Chocolate Hills, and one or two for beaches and diving."
+      },
+      {
+        "question": "When is the best time to visit Panglao?",
+        "answer": "December to May, the dry season, when seas are calmer for diving and island hopping."
+      },
+      {
+        "question": "Is Panglao good for families?",
+        "answer": "Yes. Quieter beaches like Dumaluan suit kids, and island hopping to Virgin Island involves only short boat rides."
+      }
+    ],
+    "tags": [
+      "Beaches",
+      "Diving",
+      "Island hopping",
+      "Airport",
+      "Resorts"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Panglao,_Bohol",
+      "https://en.wikipedia.org/wiki/Alona_Beach",
+      "https://en.wikipedia.org/wiki/Panglao_Island",
+      "https://tourism.bohol.gov.ph/visitbohol-panglao/",
+      "https://bohol.ph/article.php?id=273",
+      "https://en.wikivoyage.org/wiki/Bohol",
+      "https://en.wikipedia.org/wiki/List_of_Bohol_festivals"
+    ]
+  },
+  {
+    "psgc": "071234000",
+    "town": "Pilar",
+    "province": "Bohol",
+    "thin": true,
+    "lede": "Pilar is an inland farming town in Bohol's eastern interior, about 77 km from Tagbilaran, set around the Malinao Dam reservoir and its rice fields. There are no big attractions, but its lake, springs and calm poblacion make a pleasant off-route stop.",
+    "summary": [
+      "A young town, created in 1960 from barangays of Sierra Bullones, Candijay, Guindulman and Ubay.",
+      "Malinao Dam holds back a lake that locals call Lake Malinao.",
+      "Sagnap Spring in Barangay San Vicente feeds a cool stream and small falls in the forest.",
+      "Places to stay are scarce, so plan it as a day trip.",
+      "The fiesta of the Virgen del Pilar is on October 12."
+    ],
+    "why": "Pilar shows Bohol's farming interior, with a reservoir, wide rice fields and spring-fed streams instead of beaches. It suits travelers driving the eastern interior who want a calm stop.",
+    "when": "Come in the drier months from February to May for easier roads. October 12, the fiesta of the Virgen del Pilar, is the busiest day in town.",
+    "where_to_base": "Rooms in Pilar are hard to find, so most visitors come on a day trip from Tagbilaran or stay in a larger nearby town such as Ubay.",
+    "who": "Road trippers and travelers curious about rural Bohol and its farm landscapes.",
+    "spots": [
+      {
+        "name": "Malinao Dam (Lake Malinao)",
+        "type": "lake",
+        "desc": "An irrigation dam whose reservoir, often called Lake Malinao, spreads across the low hills of Pilar, with a spillway and a long dike that locals walk along. A zipline over the reservoir opened around 2011, landing on an islet in the lake.",
+        "tip": "Go in the late afternoon for cooler air over the water, stay off the spillway, and ask locally whether the zipline is running before making a special trip.",
+        "photo_query": "Malinao Dam Pilar Bohol"
+      },
+      {
+        "name": "Sagnap Spring",
+        "type": "spring",
+        "desc": "A forest spring in Barangay San Vicente that feeds a clear stream and small waterfalls. It is a cool, shaded spot that local families know well.",
+        "tip": "Ask in San Vicente for directions or a local to walk you in, and wear footwear that can get wet.",
+        "photo_query": "Sagnap Spring Pilar Bohol"
+      },
+      {
+        "name": "Virgen del Pilar Parish Church and Shrine",
+        "type": "church",
+        "desc": "The parish church of the town's patroness, the Virgen del Pilar, with a flower garden shrine to her and a bell tower blessed in 2009. It is the center of the October 12 fiesta.",
+        "tip": "Visit around October 12 to see the fiesta, or any morning when the church is open.",
+        "photo_query": "Pilar Church Virgen del Pilar Bohol"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Calamay",
+        "desc": "Bohol's sticky sweet of glutinous rice, coconut milk and sugar, a common pasalubong from the province."
+      },
+      {
+        "name": "Tablea",
+        "desc": "Bohol cacao tablets, melted down into the thick hot chocolate locals call sikwate."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Fiesta of the Virgen del Pilar",
+        "when": "October 12",
+        "desc": "The town fiesta in honor of its patroness, Our Lady of the Pillar."
+      }
+    ],
+    "history": {
+      "heading": "Lungsod Daan, the old town",
+      "body": "Before it became a town, Pilar was the barrio of Banlasan, later called Alegria, and it once served as the seat of Sierra Bullones; people called it Lungsod Daan, the old town. Repeated floods from the Wahig River pushed the town center elsewhere, leaving the old site a barrio. Local tradition also links its plains to the Dagohoy revolt, saying the rebels paused their fighting to plant and harvest rice here.\n\nExecutive Order No. 460, issued under President Carlos P. Garcia, created the municipality of Pilar in December 1960 from barangays of Candijay, Guindulman, Sierra Bullones and Ubay. It remains a farming town of 21 barangays.",
+      "source": "https://en.wikipedia.org/wiki/Pilar,_Bohol"
+    },
+    "getting_there": {
+      "intro": "Pilar is in Bohol's eastern interior, about 77 km from Tagbilaran.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Tagbilaran",
+          "subtitle": "about 2 to 2.5 hours",
+          "detail": "Buses and vans heading to the eastern interior leave from the Dao terminal; ask for one that passes through Pilar."
+        },
+        {
+          "icon": "car",
+          "title": "By hired car",
+          "subtitle": "about 2 hours or more",
+          "detail": "A car with a driver from Tagbilaran is the easiest way to see the dam and the springs in one day. Allow extra time when roads are under repair or after heavy rain."
+        }
+      ],
+      "footer": "Habal-habal are the practical way to reach the dam and the springs from the poblacion."
+    },
+    "local_tip": "Ask at the municipal hall for a habal-habal driver who knows the way to Sagnap Spring; the paths are not signposted.",
+    "faq": [
+      {
+        "question": "What is there to see in Pilar, Bohol?",
+        "answer": "Malinao Dam and its lake, Sagnap Spring in Barangay San Vicente, and the parish church of the Virgen del Pilar. It is a quiet farming town rather than a tourist stop."
+      },
+      {
+        "question": "When is the Pilar fiesta?",
+        "answer": "October 12, in honor of the Virgen del Pilar."
+      },
+      {
+        "question": "How do I get to Pilar from Tagbilaran?",
+        "answer": "Take a bus or van from the Dao terminal, about 2 to 2.5 hours, or hire a car with a driver for the day."
+      }
+    ],
+    "tags": [
+      "Dams and lakes",
+      "Springs",
+      "Rural Bohol",
+      "Rice fields"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pilar,_Bohol",
+      "https://www.bohol.ph/mun35.html",
+      "https://tourism.bohol.gov.ph/visitbohol-pilar/",
+      "https://tubagbohol.mikeligalig.com/pilar/bits-pieces-of-pilar-bohol/",
+      "https://tubagbohol.mikeligalig.com/pilar/pilar-the-stillnesss-of-this-small-town-captured-in-photos/",
+      "https://tubagbohol.mikeligalig.com/pilar/zipline-in-pilar-bohol/",
+      "https://gcatholic.org/churches/local/tali1.htm"
+    ]
+  },
+  {
+    "psgc": "071235000",
+    "town": "President Carlos P. Garcia",
+    "province": "Bohol",
+    "thin": true,
+    "lede": "President Carlos P. Garcia is an island town off Bohol's northeast coast, made up mostly of Lapinig Island and a scatter of islets, and many people still call it Pitogo. It is a fishing community with simple beaches, reached by boat from Ubay.",
+    "summary": [
+      "The town covers Lapinig Island and islets such as Bogo, Butan, Gaus, Popoo, Saguise and Tilmobo.",
+      "Boats cross from Ubay on the Bohol mainland, mostly in the morning.",
+      "Aguining Beach is one of the few named beaches on the island.",
+      "Facilities for visitors are basic, so most people come on a day trip from Ubay.",
+      "The fiesta of the Santo Niño falls in mid-January."
+    ],
+    "why": "Pitogo is for travelers who like small islands without resorts, where the boat ride and the fishing villages are the experience. It is a glimpse of the island communities of northeast Bohol.",
+    "when": "March to May usually brings the calmest crossings, while September to November is the wettest stretch. Mid-January is fiesta time.",
+    "where_to_base": "Ubay, on the mainland, has more places to stay and the boats to the island, so most visitors cross over for the day.",
+    "who": "Island-curious and slow travelers who are comfortable with basic facilities.",
+    "spots": [
+      {
+        "name": "Holy Child Parish Church",
+        "type": "church",
+        "desc": "The parish church in the poblacion, Pitogo, is dedicated to the Holy Child, the town's patron, and belongs to the Diocese of Talibon. It is the center of the mid-January fiesta.",
+        "tip": "Come in mid-January to see the town at its liveliest.",
+        "photo_query": "Pitogo Church President Carlos P. Garcia Bohol"
+      },
+      {
+        "name": "Aguining Beach",
+        "type": "beach",
+        "desc": "A beach in Barangay Aguining, one of the old barrios of Lapinig Grande that once competed to become the town's seat. It is a local swimming spot rather than a resort beach.",
+        "tip": "Bring your own food, water and shade, and ask locals about the tide before swimming.",
+        "photo_query": "Aguining Beach President Carlos P. Garcia Bohol"
+      },
+      {
+        "name": "Islets of President Carlos P. Garcia",
+        "type": "island",
+        "desc": "Besides Lapinig Island, the town takes in islets such as Bogo, Butan, Gaus, Popoo, Saguise and Tilmobo, each of them also a barangay. Pump boats link them with the main island, and a hired boat lets you see the fishing villages from the water.",
+        "tip": "Hire a boat in the poblacion for a half day and agree on the route and return time before leaving.",
+        "photo_query": "Lapinig Island Bohol"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Peanut kisses",
+        "desc": "Bohol's best-known pasalubong, small cookies of peanuts and egg whites; stock up on the mainland before crossing."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Fiesta of the Santo Niño",
+        "when": "Mid-January",
+        "desc": "The town feast for its patron, the Holy Child, with a Mass and celebrations in Pitogo. Sources give both January 15 to 16 and the third Friday of January, so confirm the date locally."
+      }
+    ],
+    "history": {
+      "heading": "Lapinig Grande becomes a town",
+      "body": "In the early 19th century, maps showed the island as Lapinig Grande, part of Ubay, with six barrios: Pitogo, Aguining, Basiao, Bonbonon, Gaus and Tugas. Congressman Teodoro Galagar led the push for a separate town, and Pitogo won the seat over Aguining and Bonbonon for its safe port and its closeness to Ubay and Cebu.\n\nRepublic Act 5864, approved on June 21, 1969, created Pitogo as Bohol's 46th town, with 23 barangays. In 1977 it was renamed after President Carlos P. Garcia, the Boholano president born in nearby Talibon.",
+      "source": "https://en.wikipedia.org/wiki/President_Carlos_P._Garcia,_Bohol"
+    },
+    "getting_there": {
+      "intro": "The town is an island, so the last leg is always by boat from Ubay in northeast Bohol.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Tagbilaran to Ubay",
+          "subtitle": "about 3 hours or more",
+          "detail": "Buses to Ubay leave from the Dao terminal in Tagbilaran."
+        },
+        {
+          "icon": "boat",
+          "title": "By pump boat from Ubay",
+          "subtitle": "a short crossing to about 1 hour",
+          "detail": "Boats run from Ubay port and nearby wharves to Pitogo and other landings on the island, mostly in the morning. Ask at the port for the day's trips."
+        }
+      ],
+      "footer": "Habal-habal and tricycles run on Lapinig Island."
+    },
+    "local_tip": "Take a morning boat from Ubay and ask about the last trip back before you go; crossings thin out later in the day.",
+    "faq": [
+      {
+        "question": "How do I get to President Carlos P. Garcia, Bohol?",
+        "answer": "Travel to Ubay, then take a pump boat across to Lapinig Island. Most crossings leave in the morning."
+      },
+      {
+        "question": "Why is the town also called Pitogo?",
+        "answer": "It was created as Pitogo in 1969 and renamed after President Carlos P. Garcia in 1977. Pitogo is still the name of the poblacion."
+      },
+      {
+        "question": "Are there resorts in President Carlos P. Garcia?",
+        "answer": "Facilities are basic. Most visitors stay in Ubay and cross over for the day."
+      }
+    ],
+    "tags": [
+      "Islands",
+      "Beaches",
+      "Fishing villages",
+      "Northeast Bohol"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/President_Carlos_P._Garcia,_Bohol",
+      "https://www.bohol.ph/mun36.html",
+      "https://tubagbohol.mikeligalig.com/cpg-island/history-of-pitogo-island-bohol/",
+      "https://tubagbohol.mikeligalig.com/cpg-island/fiesta-of-pitogo-island-bohol/",
+      "https://gcatholic.org/churches/local/tali1.htm",
+      "https://en.wikipedia.org/wiki/List_of_Bohol_festivals"
+    ]
+  },
+  {
+    "psgc": "071236000",
+    "town": "Sagbayan",
+    "province": "Bohol",
+    "thin": false,
+    "lede": "Sagbayan is an inland town in north-central Bohol, about 74 km from Tagbilaran, whose hills are part of the Chocolate Hills. Sagbayan Peak, a hilltop park with a viewing deck, is its main stop and a quieter alternative to the Carmen complex.",
+    "summary": [
+      "Sagbayan is one of the three towns with the densest concentration of Chocolate Hills, with Carmen and Batuan.",
+      "Sagbayan Peak, about 18 km from the main Carmen viewpoint, has a viewing deck, gardens, a pool and play areas.",
+      "The 2013 earthquake struck close to the town and destroyed its town hall.",
+      "Few visitors stay overnight; it fits as a stop between Tubigon and Carmen.",
+      "The town fiesta for St. Augustine is on August 28."
+    ],
+    "why": "Sagbayan Peak gives a wide view of rolling hills without the Carmen crowds, and the park around it keeps kids busy. The drive in passes many of the Chocolate Hills up close.",
+    "when": "In the dry months, roughly February to May, the grass on the hills turns brown, the color that gives them their name. Mornings usually have the clearest views before the haze builds.",
+    "where_to_base": "Most travelers visit on a day trip from Tagbilaran or Panglao, or stop on the way between Tubigon port and Carmen.",
+    "who": "Families with kids, Chocolate Hills fans and road trippers crossing north-central Bohol.",
+    "spots": [
+      {
+        "name": "Sagbayan Peak",
+        "type": "viewpoint",
+        "desc": "A hilltop park with an observation deck over a valley of Chocolate Hills, about 18 km from the main Carmen viewpoint. The grounds have gardens with large cartoon statues, a butterfly dome, a swimming pool, a playground and a restaurant.",
+        "tip": "Come in the morning for clearer views, and allow an hour or two if you are traveling with kids.",
+        "photo_query": "Sagbayan Peak Bohol"
+      },
+      {
+        "name": "Chocolate Hills of Sagbayan",
+        "type": "mountain",
+        "desc": "Sagbayan, with Carmen and Batuan, has the greatest concentration of the Chocolate Hills, the grass-covered mounds that turn brown in the dry season. The roads around town pass many of them up close.",
+        "tip": "Pull over only where it is safe; the hills look best in the low light of early morning or late afternoon.",
+        "photo_query": "Chocolate Hills Sagbayan Bohol"
+      },
+      {
+        "name": "Sagbayan Parish Church",
+        "type": "church",
+        "desc": "The parish church in the poblacion honors St. Augustine, the town's patron, and is the focus of the August 28 fiesta.",
+        "tip": "Stop on your way through the poblacion on the drive to the peak.",
+        "photo_query": "Sagbayan Church Bohol"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Peanut kisses",
+        "desc": "Bohol's best-known pasalubong, crunchy cookies of peanuts and egg whites sold across the province."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Fiesta of St. Augustine",
+        "when": "August 28",
+        "desc": "The town fiesta in honor of its patron, San Agustin."
+      }
+    ],
+    "history": {
+      "heading": "From Borja back to Sagbayan",
+      "body": "The name joins sag, nest, and bay, from balay, house, recalling the tree houses hunters built while waiting for deer and wild pigs. The area was a trading crossroads where people from the interior swapped rice and root crops for fish from the coast, and it was split among Clarin, Inabanga, Carmen and Balilihan.\n\nPresident Elpidio Quirino created the town on February 9, 1949 and named it Borja, after Bohol's first elected civil governor, Salustiano Borja; the name Sagbayan was restored in 1957. On October 15, 2013, the magnitude 7.2 earthquake struck close to the town, killing 12 people and destroying the town hall.",
+      "source": "https://en.wikipedia.org/wiki/Sagbayan"
+    },
+    "getting_there": {
+      "intro": "Sagbayan is in the north-central interior, about 74 km from Tagbilaran.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Tagbilaran",
+          "subtitle": "about 2 hours",
+          "detail": "Take a ride bound for the north-central towns from the Dao terminal and get off in Sagbayan; habal-habal go up to the peak from the poblacion."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Carmen",
+          "subtitle": "about 30 minutes",
+          "detail": "Sagbayan Peak is about 18 km from the Chocolate Hills complex in Carmen, so both viewpoints fit in one day."
+        },
+        {
+          "icon": "ferry",
+          "title": "By fast craft from Cebu to Tubigon",
+          "subtitle": "about 1 hour by sea, then a drive inland",
+          "detail": "Fast craft from Cebu City land at Tubigon port, where buses, vans and hired cars continue inland to Sagbayan."
+        }
+      ],
+      "footer": "Habal-habal wait in the poblacion for trips up to the peak."
+    },
+    "local_tip": "Do Sagbayan Peak first thing in the morning, then continue to Carmen; you get both viewpoints before the midday haze.",
+    "faq": [
+      {
+        "question": "Is Sagbayan Peak part of the Chocolate Hills?",
+        "answer": "It overlooks Chocolate Hills in Sagbayan, one of the three towns with the greatest concentration of the hills. It is about 18 km from the main Carmen viewpoint."
+      },
+      {
+        "question": "Is Sagbayan Peak good for kids?",
+        "answer": "Yes. Besides the viewing deck, it has a playground, a pool, a butterfly dome and gardens with cartoon statues."
+      },
+      {
+        "question": "How far is Sagbayan from Tagbilaran?",
+        "answer": "About 74 km, or around 2 hours by road."
+      },
+      {
+        "question": "When is the Sagbayan fiesta?",
+        "answer": "August 28, in honor of St. Augustine."
+      }
+    ],
+    "tags": [
+      "Chocolate Hills",
+      "Viewpoints",
+      "Family trips",
+      "Countryside"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sagbayan",
+      "https://en.wikipedia.org/wiki/Chocolate_Hills",
+      "https://bohol.ph/article.php?id=273",
+      "https://www.bohol.ph/mun37.html",
+      "https://tourism.bohol.gov.ph/visitbohol-sagbayan/",
+      "https://ppdo.bohol.gov.ph/?p=2025"
+    ]
+  }
+]

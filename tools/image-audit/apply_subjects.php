@@ -82,6 +82,7 @@ foreach ($picks as $id => $pick) {
         $base = preg_replace('~\?.*$~', '', (string) $c['thumb']);
         $bucket = $c['w'] >= 1280 ? 1280 : ($c['w'] >= 960 ? 960 : 0);
         $url = $bucket ? preg_replace('~/\d+px-~', '/' . $bucket . 'px-', $base) : preg_replace('~\?.*$~', '', (string) $c['orig']);
+        if (($c['source'] ?? '') === 'flickr') $url = (string) $c['orig']; // Flickr: the large size found by the search
         $slug = Str::limit(Str::slug($s['name'] . ($s['kind'] === 'place' && $s['place'] !== '' ? ' ' . $s['place'] : '')), 90, '');
         $rel = "rg-media/$dirName/$slug.jpg";
         for ($n = 2; is_file($root . $rel) || DB::table('rg_media')->where('path', $rel)->exists(); $n++) $rel = "rg-media/$dirName/$slug-$n.jpg";
@@ -95,7 +96,7 @@ foreach ($picks as $id => $pick) {
         $backup['files'][] = $rel;
         $w = imagesx($im); $h = imagesy($im);
         $artist = Str::limit(preg_replace('/\s+/', ' ', $c['artist'] ?: 'Unknown author'), 80);
-        $credit = "Photo: {$artist}, Wikimedia Commons ({$c['license']})";
+        $credit = "Photo: {$artist}, " . (($c['source'] ?? '') === 'flickr' ? 'Flickr' : 'Wikimedia Commons') . " ({$c['license']})";
         $sourceUrl = (string) $c['page']; $filename = (string) $c['title'];
         usleep(400000);
     }

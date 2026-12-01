@@ -1,0 +1,937 @@
+[
+  {
+    "psgc": "071237000",
+    "town": "San Isidro",
+    "province": "Bohol",
+    "thin": true,
+    "lede": "San Isidro is a small farming town in western Bohol's interior, about 31 km from Tagbilaran and a short drive inland from Tubigon. The reason to come is Kilab-Kilab Falls, a cascade that takes effort to reach and has caves you can swim into.",
+    "summary": [
+      "A quiet farming town created in 1969 from parts of Catigbian, Antequera, Calape and Tubigon.",
+      "Kilab-Kilab Falls is the main natural attraction, but the way down is steep and turns slippery after rain.",
+      "Places to stay are limited, so most visitors base themselves in Tubigon or Tagbilaran.",
+      "The fiesta for St. Isidore the Farmer falls on May 15, and the Agbunan Festival follows on June 28.",
+      "The town's old name, Agbunan, comes from a white-flowered plant whose seeds scatter in the wind."
+    ],
+    "why": "San Isidro shows a slice of rural Bohol away from the tour vans, with farmland, small barangays and a waterfall that still takes some work to reach. Kilab-Kilab rewards the climb down with a deep pool and caves beside and behind the falls.",
+    "when": "The dry months from February to May are the safest for the trail to Kilab-Kilab, with April usually the driest. Skip the falls after heavy rain, especially in October and November.",
+    "where_to_base": "Tubigon, on the coast, has the nearest port and is the natural jump-off point. Tagbilaran, about 31 km away, has the widest choice of hotels.",
+    "who": "Adventurous hikers and swimmers, and travelers curious about farm towns in Bohol's interior.",
+    "spots": [
+      {
+        "name": "Kilab-Kilab Falls",
+        "type": "waterfall",
+        "desc": "A waterfall in San Isidro known as one of the harder falls in Bohol to reach, with a steep climb down to the pool. A large cave sits beside the falls, and the water below it is deep enough that locals jump in from the top. A smaller cave hides behind the curtain of water, reached by swimming over and ducking under.",
+        "tip": "Go with a local guide arranged in town, wear shoes with grip and do not attempt the descent on a rainy day.",
+        "photo_query": "Kilab-Kilab Falls San Isidro Bohol"
+      },
+      {
+        "name": "St. Isidore the Farmer Parish Church",
+        "type": "church",
+        "desc": "The parish church in the poblacion, dedicated to St. Isidore the Farmer, patron of farmers. Settlers built a chapel to him when the area was still a barrio called Agbunan, and the saint later gave the town its name.",
+        "tip": "Come on May 15 for the fiesta, or stop on a weekday morning when the church is quiet.",
+        "photo_query": "San Isidro Church Bohol"
+      }
+    ],
+    "foods": [
+      { "name": "Calamay", "desc": "Bohol's sticky sweet of glutinous rice, coconut milk and brown sugar, packed in halved coconut shells sealed with red paper. The best-known version comes from the town of Jagna, and it is sold as pasalubong across the province." }
+    ],
+    "festivals": [
+      { "name": "Fiesta of St. Isidore the Farmer", "when": "May 15", "desc": "The town feast for its patron, the saint of farmers who gave San Isidro its name." },
+      { "name": "Agbunan Festival", "when": "June 28", "desc": "First held in 2009 for the town's 40th foundation anniversary and named after its old name. It has a street dancing showdown and a display of organic farm products from the barangays." }
+    ],
+    "history": {
+      "heading": "From Macapagao to Agbunan to San Isidro",
+      "body": "The area was once part of Antequera and was first called Macapagao, said to be after a resident with a very harsh voice. It was later renamed Agbunan, after a plant called bugang whose white flowers scatter their seeds in the wind. Good soil drew settlers, who built a chapel to St. Isidore, and when the Spanish founded Catigbian, Agbunan became one of its barrios.\n\nDuring the Philippine-American War, Catigbian was destroyed and its barrios went to neighboring towns, so Agbunan returned to Antequera until Catigbian was restored. On June 21, 1969, Republic Act No. 5662 made San Isidro a separate town of Bohol.",
+      "source": "https://bohol.ph/mun38.html"
+    },
+    "getting_there": {
+      "intro": "San Isidro is about 31 km from Tagbilaran, in the interior behind the coastal town of Tubigon. Travelers come by road from Tagbilaran or cross from Cebu to the port of Tubigon.",
+      "methods": [
+        { "icon": "car", "title": "By road from Tagbilaran", "subtitle": "about 1 hour", "detail": "Hire a car or van for the most direct trip. On public transport, ride a bus toward Tubigon and switch to a habal-habal for the inland leg." },
+        { "icon": "ferry", "title": "By ferry from Cebu City to Tubigon", "subtitle": "about 1 to 2 hours, then a short drive inland", "detail": "Fast craft and conventional ferries cross from Cebu City to Tubigon many times a day. From the port, an inland road leads to San Isidro." }
+      ],
+      "footer": "Habal-habal is the practical way to reach the barangays and the trail to the falls."
+    },
+    "local_tip": "Ask at the municipal hall for someone who knows the trail to Kilab-Kilab. A local can tell you whether recent rain has made the descent too slippery.",
+    "faq": [
+      { "question": "Where is Kilab-Kilab Falls?", "answer": "In the municipality of San Isidro in western Bohol's interior. The way down is steep, so go with a local guide and avoid rainy days." },
+      { "question": "How do I get to San Isidro from Tagbilaran?", "answer": "It is about 31 km by road. Hire a car or van, or take a bus toward Tubigon and continue inland by habal-habal." },
+      { "question": "When is the San Isidro fiesta?", "answer": "May 15, the feast of St. Isidore the Farmer. The Agbunan Festival, tied to the town's founding anniversary, is held on June 28." },
+      { "question": "Is San Isidro good for a day trip?", "answer": "Yes. Half a day is enough for the falls when the trail is dry, and it pairs well with a stop in Tubigon." }
+    ],
+    "tags": ["Waterfalls", "Farm towns", "Agbunan Festival", "Day trips"],
+    "sources": [
+      "https://bohol.ph/mun38.html",
+      "https://en.wikipedia.org/wiki/San_Isidro,_Bohol",
+      "https://tourism.bohol.gov.ph/?p=21013",
+      "https://bohol.gov.ph/about/municipalities/2nd-district/san-isidro/",
+      "https://www.aroundbohol.com/?p=6891",
+      "https://bohol.ph/article.php?id=11",
+      "https://www.philatlas.com/lists/physical/waterfalls-r07.html",
+      "https://en.wikipedia.org/wiki/List_of_Bohol_festivals",
+      "https://tourism.bohol.gov.ph/2020/09/16/festival-and-events-2020/",
+      "https://en.wikipedia.org/wiki/Kalamay"
+    ]
+  },
+  {
+    "psgc": "071238000",
+    "town": "San Miguel",
+    "province": "Bohol",
+    "thin": true,
+    "lede": "San Miguel is a landlocked farming town in northern Bohol's interior, about 86 km from Tagbilaran, between Trinidad and Ubay. Little here is built for tourists, so it works best as a short stop on a loop of the northern towns.",
+    "summary": [
+      "A rice and farm town of 18 barangays, hilly in the west and flat farmland in the east.",
+      "It grew out of barrio Cambangay Sur, a former hunting ground, and became a town in 1961.",
+      "It is named after its patron, St. Michael the Archangel, whose fiesta falls on May 8.",
+      "Charter week in mid-March brings farm product booths and a food fair run by the Rural Improvement Club.",
+      "Sights are few, so plan to sleep in Ubay, Talibon or Tagbilaran."
+    ],
+    "why": "Come for an unhurried look at farm life in Bohol's north, ideally during the March charter week or the May fiesta. It is an easy stop if you are driving between Trinidad and Ubay.",
+    "when": "March to May is the driest stretch and covers both the charter week and the fiesta. October and November bring the heaviest rain.",
+    "where_to_base": "Ubay to the east and Talibon to the north have ports and more places to stay. Tagbilaran is roughly two to three hours away by road.",
+    "who": "Slow travelers and road-trippers interested in rural Bohol rather than sightseeing.",
+    "spots": [
+      {
+        "name": "St. Michael the Archangel Parish Church",
+        "type": "church",
+        "desc": "The parish church in the poblacion, dedicated to St. Michael the Archangel, who also gave the town its name. It is the focus of the May 8 fiesta, when the town honors its patron.",
+        "tip": "Visit during the fiesta for the feast day Mass, or drop in on a weekday as you pass through the poblacion.",
+        "photo_query": "San Miguel Church Bohol"
+      }
+    ],
+    "foods": [
+      { "name": "Ube calamay", "desc": "A purple version of Bohol's sticky rice sweet, made with ube. Neighboring Ubay, a short drive east, is said to be where it started." }
+    ],
+    "festivals": [
+      { "name": "Fiesta of St. Michael the Archangel", "when": "May 8", "desc": "The town feast for its patron saint." },
+      { "name": "San Miguel Charter Week", "when": "Mid-March", "desc": "A week of parades, sports, farmers' contests and booths showing the town's crops, livestock and handicrafts, with a food fair of local delicacies. In 2024 it ran from March 8 to 14." }
+    ],
+    "history": {
+      "heading": "Cambangay Sur becomes San Miguel",
+      "body": "San Miguel began as barrio Cambangay Sur, at different times part of Talibon and of Trinidad. The name comes from bangay, a weed that grew in the area; the story goes that a farmer answered a Spanish patrol with the word, and the soldiers started calling the place Cambangay. The barrio was a rich hunting ground that drew people from other parts of Bohol, and most later settlers came from Loon.\n\nPresident Carlos P. Garcia signed the order that made the barrio a municipality, and the new town was organized in 1961 under the name of its patron, St. Michael the Archangel. Its first seat of government was at Cambangay Sur.",
+      "source": "https://bohol.ph/mun39.html"
+    },
+    "getting_there": {
+      "intro": "San Miguel sits in Bohol's northern interior, about 86 km from Tagbilaran. Ferries from Cebu to Talibon or Ubay land you closer than the capital does.",
+      "methods": [
+        { "icon": "bus", "title": "By bus or van from Tagbilaran", "subtitle": "about 2 to 3 hours", "detail": "Buses and vans to northern Bohol leave from the Integrated Bus Terminal in Dao. Ask which trips pass through San Miguel, or ride to Trinidad or Ubay and finish by tricycle or habal-habal." },
+        { "icon": "ferry", "title": "By ferry from Cebu City to Talibon or Ubay", "subtitle": "2 to 5 hours, then under an hour by road", "detail": "Fast craft to Talibon take a little over 2 hours, while ferries to Ubay take 4 to 5 hours. San Miguel is a short drive inland from either port." }
+      ],
+      "footer": "Tricycles and habal-habal cover the poblacion and the barangays."
+    },
+    "local_tip": "To see the town at its liveliest, come during charter week in March, when barangays set up booths of farm products and the Rural Improvement Club runs a food fair.",
+    "faq": [
+      { "question": "Is San Miguel, Bohol worth visiting?", "answer": "It has few sights for tourists. It suits travelers who want a quiet look at a farm town, ideally during the March charter week or the May 8 fiesta." },
+      { "question": "How far is San Miguel from Tagbilaran?", "answer": "About 86 km by road, roughly 2 to 3 hours by bus or van." },
+      { "question": "Where should I stay near San Miguel?", "answer": "Ubay and Talibon are the closest towns with ports and a wider choice of lodging." }
+    ],
+    "tags": ["Farm towns", "Northern Bohol", "Town fiesta", "Road trips"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Miguel,_Bohol",
+      "https://bohol.ph/mun39.html",
+      "https://bohol.gov.ph/about/municipalities/2nd-district/san-miguel/",
+      "https://theboholtribune.com/?p=47865",
+      "https://www.philatlas.com/visayas/r07/bohol/san-miguel.html",
+      "https://en.wikipedia.org/wiki/Ubay,_Bohol"
+    ]
+  },
+  {
+    "psgc": "071239000",
+    "town": "Sevilla",
+    "province": "Bohol",
+    "thin": false,
+    "lede": "Sevilla is an inland town north of Loboc, about 30 to 36 km from Tagbilaran, best known for its twin bamboo hanging bridges. Most visitors stop here on the countryside tour toward the Chocolate Hills.",
+    "summary": [
+      "The Sevilla Twin Hanging Bridge, two woven bamboo walkways hung on steel cables, is why most people stop.",
+      "Storms have taken the bridges before, most recently Typhoon Odette in December 2021; they reopened after rebuilding in 2023.",
+      "Founded in 1872, it was one of the last towns created in Bohol under Spain.",
+      "The fiesta for Our Lady of Guadalupe falls on December 12.",
+      "There is little else to see, so plan it as a 30 to 60 minute stop on a day tour."
+    ],
+    "why": "The hanging bridges make for a fun, slightly wobbly crossing over a green river, and the stalls on the far side sell fruit, homemade snacks and souvenirs. It fits easily into a countryside day between Loboc and the Chocolate Hills.",
+    "when": "February to May brings dry roads and a calmer river. Early morning is cooler and quieter on the bridge.",
+    "where_to_base": "Most travelers stay in Panglao or Tagbilaran and visit on a countryside tour. Loboc, just to the south, is the closest town with riverside lodging.",
+    "who": "First-time Bohol visitors on a countryside tour, families, and anyone who likes a small thrill on a bridge.",
+    "spots": [
+      {
+        "name": "Sevilla Twin Hanging Bridge",
+        "type": "landmark",
+        "desc": "Two parallel bridges, each about 40 meters long, linking Sitio Sipatan in Barangay Ewon with Sitio Ilawod in Barangay Lobgob. The first was built after World War II so farmers could carry produce and livestock across the river; the rope has since been replaced with steel cables, but the floor is still woven bamboo. Handicraft shops and food stalls wait at the far end.",
+        "tip": "There is a small entrance fee; hold the handrails, wear shoes that grip and keep your phone in a zipped pocket over the water.",
+        "photo_query": "Sipatan Twin Hanging Bridge Sevilla Bohol"
+      },
+      {
+        "name": "Our Lady of Guadalupe Parish Church",
+        "type": "church",
+        "desc": "Sevilla's church was a chapel of the Loboc parish until it became a parish of its own in 1872. The first town center stood at Bentig across the Loboc River, but it was razed during the Philippine-American War and the townspeople rebuilt at Maraag, the present poblacion. The current church, finished in the mid-20th century, has a portico facade on four plain piers and a four-story bell tower.",
+        "tip": "Combine it with the bridge since both are in the same small town, or come on December 12 for the fiesta.",
+        "photo_query": "Sevilla Church Bohol Our Lady of Guadalupe"
+      }
+    ],
+    "foods": [
+      { "name": "Calamay", "desc": "Bohol's signature sweet of ground glutinous rice, coconut milk and brown sugar, sold in coconut shell halves tied with red paper. It is most closely tied to the town of Jagna and turns up as pasalubong all over the province." }
+    ],
+    "festivals": [
+      { "name": "Fiesta of Our Lady of Guadalupe", "when": "December 12", "desc": "The town feast for its main patron, Our Lady of Guadalupe." },
+      { "name": "Feast of St. Michael the Archangel", "when": "September 29", "desc": "The parish also honors St. Michael, its second patron." }
+    ],
+    "history": {
+      "heading": "A late Spanish town that moved across the river",
+      "body": "Sevilla was carved out of Loboc, Balilihan and Bilar and became a parish in 1872, one of the last towns founded in Bohol under Spain. It was most likely named after the Spanish city of Seville.\n\nThe first town center stood at Bentig, also written Bantig, across the Loboc River, where the church and convent were built of light materials. American forces burned the town during the Philippine-American War, and after peace returned the residents resettled at Maraag, today's poblacion.",
+      "source": "https://bohol.ph/mun40.html"
+    },
+    "getting_there": {
+      "intro": "Sevilla is about 30 to 36 km from Tagbilaran, inland past Loboc. Most visitors come by hired car or on a countryside tour from Panglao or Tagbilaran.",
+      "methods": [
+        { "icon": "car", "title": "By hired car or tour", "subtitle": "about 1 hour from Tagbilaran", "detail": "Countryside tours toward the Chocolate Hills often include the hanging bridge. A private car lets you add Loboc and Bilar on the same day." },
+        { "icon": "bus", "title": "By bus or jeepney via Loboc", "subtitle": "about 1 to 1.5 hours", "detail": "Take a bus or jeepney from the Integrated Bus Terminal in Dao toward Loboc and the interior, then a tricycle or habal-habal to the bridge." }
+      ],
+      "footer": "Habal-habal drivers in Loboc can take you to the bridge and back."
+    },
+    "local_tip": "Bring small bills for the entrance fee and the stalls on the far bank, where vendors sell local fruit, homemade treats and souvenirs.",
+    "faq": [
+      { "question": "Is the Sevilla Twin Hanging Bridge open after Typhoon Odette?", "answer": "Yes. The bridges were washed away in December 2021 and reopened after reconstruction in 2023." },
+      { "question": "Is the hanging bridge safe?", "answer": "The walkways are woven bamboo, but steel cables carry the load. It sways a little, so hold the handrails and keep an eye on small children." },
+      { "question": "How long do I need in Sevilla?", "answer": "Thirty minutes to an hour covers the bridges, the stalls and a look at the church." },
+      { "question": "When is the Sevilla fiesta?", "answer": "December 12, the feast of Our Lady of Guadalupe." }
+    ],
+    "tags": ["Hanging bridge", "Countryside tour", "Bohol interior", "Heritage church"],
+    "sources": [
+      "https://tourism.bohol.gov.ph/?p=21182",
+      "https://bohol.ph/mun40.html",
+      "https://en.wikipedia.org/wiki/Sevilla,_Bohol",
+      "https://theoldchurches.com/?p=476",
+      "https://ppdo.bohol.gov.ph/profile/socio-economic-profile/economic-development/tourism/tourist-attractions/",
+      "https://www.gmanetwork.com/news/lifestyle/travel/397608/seniang-s-floods-destroy-popular-bohol-hanging-bridge-report/story",
+      "https://nz.trip.com/moments/poi-sevilla-twin-hanging-bridge-23030869"
+    ]
+  },
+  {
+    "psgc": "071240000",
+    "town": "Sierra Bullones",
+    "province": "Bohol",
+    "thin": true,
+    "lede": "Sierra Bullones is an upland farming town in east-central Bohol, about 71 km from Tagbilaran, on the limestone hills between Carmen and Pilar. Travelers who make it here come for community-run cave, trekking and river-hiking trips in its barangays.",
+    "summary": [
+      "Nicknamed the Golden Town of Bohol, after a legend of gold buried in the south of the town.",
+      "A few of the Chocolate Hills spread into the municipality, and part of the Rajah Sikatuna Protected Landscape lies within it.",
+      "The provincial tourism office lists wild caves and trekking in Nan-od and river hiking in Danicop and Bugsoc.",
+      "Rice is the main crop, watered by tributaries of the Wahig River.",
+      "The fiesta for the Immaculate Conception is on December 8."
+    ],
+    "why": "It is for travelers who want Bohol's interior without crowds: limestone hills, farm valleys and caves you explore with local guides. The neo-Gothic parish church is a pleasant stop on the way through.",
+    "when": "Plan caving and river walks for the drier months, roughly February to May. Avoid them in October and November, the wettest months, when streams rise and cave floors turn muddy.",
+    "where_to_base": "Most visitors stay in Carmen, near the Chocolate Hills, or in Tagbilaran and come for the day.",
+    "who": "Hikers, cavers and travelers who like rural Bohol well away from the usual tour stops.",
+    "spots": [
+      {
+        "name": "Immaculate Conception Church",
+        "type": "church",
+        "desc": "Sierra Bullones was a chapel of the Jagna parish until it became a parish in 1863. The church has a neo-Gothic facade: a portico of pointed arches paired with quatrefoil windows, a rose window in the pediment and a square belfry capped by a pyramid spire.",
+        "tip": "Visit around December 8 to catch the fiesta, or stop on the way through the poblacion.",
+        "photo_query": "Sierra Bullones Church Immaculate Conception Bohol"
+      },
+      {
+        "name": "Nan-od Ecotour (Sierra Bullones Wild Caves)",
+        "type": "cave",
+        "desc": "The provincial tourism office lists wild caves in barangays Nan-od and Bugsoc and trekking routes in Nan-od as the town's eco-tour. These are undeveloped caves rather than lit show caves, so expect darkness, mud and some scrambling.",
+        "tip": "Arrange the trip ahead through the municipal tourism office, bring a headlamp and wear clothes you do not mind getting dirty.",
+        "photo_query": "Nan-od cave Sierra Bullones Bohol"
+      },
+      {
+        "name": "Danicop and Bugsoc River Hiking",
+        "type": "river",
+        "desc": "River hiking in barangays Danicop and Bugsoc is one of the activities the provincial tourism office lists for Sierra Bullones. The town's streams are tributaries of the Wahig River, which irrigates the rice fields in the valleys.",
+        "tip": "Go only in dry weather and with a local guide, since water levels rise quickly after rain.",
+        "photo_query": "Sierra Bullones river Bohol"
+      }
+    ],
+    "foods": [
+      { "name": "Calamay sa Jagna", "desc": "Sierra Bullones was once a chapel of the Jagna parish, and Jagna is the home of Bohol's best-known calamay, a sticky sweet of glutinous rice, coconut milk and brown sugar packed in coconut shells." }
+    ],
+    "festivals": [
+      { "name": "Fiesta of the Immaculate Conception", "when": "December 8", "desc": "The town feast for its patron, which includes the Miss Sierra Bullones pageant." }
+    ],
+    "history": {
+      "heading": "The Golden Town of Bohol",
+      "body": "Sierra Bullones was founded on January 5, 1863, as both a parish and a civil town, formed from barangays taken from older towns including Jagna, Bilar, Candijay and Talibon. Its name joins the Spanish sierra, a mountain range, with a word for bullion, from the local legend that wealthy Europeans buried gold somewhere between the southern barangays of Cantaub and Dusita.\n\nThe first seat of government was at Banlasan, but floods from the Wahig River pushed the town center south to Candagas. The forested hills sheltered insurgents during the Philippine Revolution and the war with the Americans, and settlers from Jagna, Valencia, Garcia Hernandez and other towns later cleared land and claimed it under the Homestead Act. Carmen, Dagohoy and Pilar were all carved out of its territory.",
+      "source": "https://en.wikipedia.org/wiki/Sierra_Bullones"
+    },
+    "getting_there": {
+      "intro": "Sierra Bullones is about 71 km from Tagbilaran in Bohol's interior, with no port of its own. Come by road from Tagbilaran or from Carmen.",
+      "methods": [
+        { "icon": "bus", "title": "By bus or van from Tagbilaran", "subtitle": "about 2 hours", "detail": "Buses and vans for the interior and eastern towns leave from the Integrated Bus Terminal in Dao. Ask for a trip through Sierra Bullones, or ride to Carmen and continue by habal-habal." },
+        { "icon": "car", "title": "By car from Carmen", "subtitle": "under 30 minutes", "detail": "Carmen, the Chocolate Hills town, is the nearest big town to the west, so a side trip fits into a day in the interior." }
+      ],
+      "footer": "For Nan-od, Bugsoc and Danicop, hire a habal-habal in the poblacion."
+    },
+    "local_tip": "Bring a headlamp and plenty of drinking water for the Nan-od caves; these are wild caves, not lit show caves.",
+    "faq": [
+      { "question": "What is there to do in Sierra Bullones?", "answer": "Community eco-tours: wild caves and trekking in Nan-od and river hiking in Danicop and Bugsoc, plus a look at the neo-Gothic Immaculate Conception Church." },
+      { "question": "Why is it called the Golden Town of Bohol?", "answer": "Its name refers to bullion, and local lore says wealthy Europeans buried gold between the barangays of Cantaub and Dusita." },
+      { "question": "Can I visit Sierra Bullones on a Chocolate Hills trip?", "answer": "Yes, with your own transport. Carmen is the nearest big town to the west, so a side trip fits into a day in the interior." },
+      { "question": "When is the Sierra Bullones fiesta?", "answer": "December 8, the feast of the Immaculate Conception." }
+    ],
+    "tags": ["Caves", "River hiking", "Bohol interior", "Rice country"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sierra_Bullones",
+      "https://bohol.ph/mun41.html",
+      "https://ppdo.bohol.gov.ph/profile/socio-economic-profile/economic-development/tourism/tourist-attractions/",
+      "https://theoldchurches.com/?p=492",
+      "https://www.philatlas.com/visayas/r07/bohol/sierra-bullones.html",
+      "https://en.wikipedia.org/wiki/Rajah_Sikatuna_Protected_Landscape",
+      "https://en.wikipedia.org/wiki/Chocolate_Hills",
+      "https://en.wikipedia.org/wiki/Kalamay"
+    ]
+  },
+  {
+    "psgc": "071241000",
+    "town": "Sikatuna",
+    "province": "Bohol",
+    "thin": false,
+    "lede": "Sikatuna is Bohol's smallest town by land area, an inland farming community about 17 km from Tagbilaran named after the chieftain of the 1565 blood compact. Its draw is the Mirror of the World and Botanical Garden, a hillside park of landmark replicas built by a Norwegian couple.",
+    "summary": [
+      "Bohol's smallest municipality at about 38 square kilometers, with 10 barangays.",
+      "Close enough to Tagbilaran and Panglao for a half-day trip.",
+      "The Mirror of the World park in Barangay Libjo sets replicas such as the Eiffel Tower and the Statue of Liberty among gardens.",
+      "The Sikatuna Tree Park, run by the town, offers tree planting, trekking and mountain biking.",
+      "The fiesta for St. Anthony of Padua is on June 13."
+    ],
+    "why": "It is an easy, low-key side trip from Tagbilaran, with a quirky replica park that families enjoy and green hills around it. The town's name also ties it to the story of Datu Sikatuna and the Sandugo.",
+    "when": "Any dry month works, with March to May the most reliable. The gardens look greener after the rains return in June, and the park stays open into the early evening.",
+    "where_to_base": "Stay in Tagbilaran or Panglao. Sikatuna is about an hour's drive from Panglao and less from the city.",
+    "who": "Families with kids, photo-takers and anyone wanting a short outing from Tagbilaran.",
+    "spots": [
+      {
+        "name": "Sikatuna's Mirror of the World and Botanical Garden",
+        "type": "park",
+        "desc": "A theme park in Barangay Libjo created by Norwegian couple Jan Yngvar Kolstø and Ann, with replicas of world landmarks such as the Eiffel Tower, the Leaning Tower of Pisa, the Statue of Liberty, Big Ben, the Golden Gate Bridge and Christ the Redeemer. There are also a Balinese gate, a Viking ship, flower gardens, koi ponds, a playground and a café.",
+        "tip": "From Tagbilaran, ride a jeepney from the Dao terminal to the Sikatuna public market, then take a tricycle or habal-habal to the park; there is an entrance fee.",
+        "photo_query": "Mirror of the World Sikatuna Bohol"
+      },
+      {
+        "name": "Sikatuna Tree Park",
+        "type": "park",
+        "desc": "A forest park in barangays Can-agong and Abucay Norte, developed by the local government to promote nature conservation and keep local traditions alive. Visitors come to plant trees, trek and ride mountain bikes.",
+        "tip": "Coordinate with the municipal tourism office ahead of time if you want to join a tree planting or need a trail guide.",
+        "photo_query": "Sikatuna Tree Park Bohol"
+      },
+      {
+        "name": "St. Anthony of Padua Parish Church",
+        "type": "church",
+        "desc": "Sikatuna's parish church in the poblacion, dedicated to St. Anthony of Padua. His feast on June 13 is the town fiesta, with celebrations starting the day before.",
+        "tip": "Combine it with the Mirror of the World on the same half-day trip.",
+        "photo_query": "Sikatuna Church Bohol"
+      }
+    ],
+    "foods": [
+      { "name": "Calamay", "desc": "Sticky rice cooked down with coconut milk and brown sugar, a Bohol delicacy most associated with Jagna and sold in coconut shells sealed with red paper. It is a common pasalubong to bring home from any Bohol trip." }
+    ],
+    "festivals": [
+      { "name": "Fiesta of St. Anthony of Padua", "when": "June 13", "desc": "The town feast for its patron saint, with festivities beginning on June 12." }
+    ],
+    "history": {
+      "heading": "Named for the chief of the Sandugo",
+      "body": "Sikatuna was a barrio of Alburquerque until Governor-General Francis Burton Harrison made it a town through Executive Order No. 88 on December 5, 1917. It took the name of Sikatuna, the Bohol chief who sealed a blood compact with Miguel Lopez de Legazpi in 1565, though there is no evidence he lived in the area.\n\nDuring World War II the town filled with evacuees from neighboring towns. When the Japanese learned of it and set up a garrison in the municipal building, the guerrillas held back from attacking to spare civilians from reprisals.",
+      "source": "https://bohol.ph/mun42.html"
+    },
+    "getting_there": {
+      "intro": "Sikatuna is about 17 km from Tagbilaran and roughly an hour by car from Panglao.",
+      "methods": [
+        { "icon": "bus", "title": "By jeepney from Tagbilaran", "subtitle": "about 45 minutes to 1 hour", "detail": "Jeepneys to Sikatuna leave from the Dao terminal across from Island City Mall. Get off at the Sikatuna public market and take a tricycle or habal-habal to your stop." },
+        { "icon": "car", "title": "By car or van from Panglao or the airport", "subtitle": "about 1 hour", "detail": "Rent a car or van at Bohol-Panglao International Airport or the Tagbilaran port. Some countryside tours also add the Mirror of the World." }
+      ],
+      "footer": "Tricycles and habal-habal wait near the public market."
+    },
+    "local_tip": "Pair Sikatuna with Corella, only about 6.5 km away, for a half day in the hills east of Tagbilaran.",
+    "faq": [
+      { "question": "What is the Mirror of the World in Sikatuna?", "answer": "A theme park and botanical garden in Barangay Libjo with replicas of famous landmarks, built by a Norwegian couple. It also has gardens, koi ponds, a playground and a café." },
+      { "question": "How do I get to Sikatuna from Tagbilaran?", "answer": "Take a jeepney from the Dao terminal to the Sikatuna public market, then a tricycle or habal-habal. By car it takes under an hour." },
+      { "question": "Is Sikatuna good for families?", "answer": "Yes. The replica park has a playground and plenty of photo spots, and the town is close enough to Tagbilaran for a half-day trip." },
+      { "question": "When is the Sikatuna fiesta?", "answer": "June 13, the feast of St. Anthony of Padua, with celebrations starting on June 12." }
+    ],
+    "tags": ["Theme park", "Gardens", "Day trips", "Family friendly"],
+    "sources": [
+      "https://tourism.bohol.gov.ph/visitbohol-sikatuna/",
+      "https://bohol.ph/mun42.html",
+      "https://en.wikipedia.org/wiki/Sikatuna,_Bohol",
+      "https://www.gmanetwork.com/entertainment/showbiznews/see-the-world-for-less-than-php-200-in-this-park-in-sikatuna-bohol/59640/",
+      "https://freedomtravel.se/en/2023/04/sikatunas-mirror-of-the-world",
+      "https://ppdo.bohol.gov.ph/profile/socio-economic-profile/economic-development/tourism/tourist-attractions/",
+      "https://en.wikipedia.org/wiki/Kalamay"
+    ]
+  },
+  {
+    "psgc": "071242000",
+    "town": "Tagbilaran",
+    "province": "Bohol",
+    "is_city": true,
+    "thin": false,
+    "lede": "Tagbilaran is a city, Bohol's capital and its only one, and the port most travelers pass through on the way to Panglao, the Chocolate Hills and the countryside. Give it half a day for the cathedral, the National Museum in the old capitol, the Sitio Ubos heritage houses and the Blood Compact Shrine in Bool.",
+    "summary": [
+      "Bohol's capital and only city, chartered in 1966, and the main port for fast craft from Cebu.",
+      "Flights land at Bohol-Panglao International Airport on Panglao Island, which replaced the old Tagbilaran airport in 2018.",
+      "Downtown holds St. Joseph the Worker Cathedral, the National Museum Bohol and the heritage houses of Sitio Ubos.",
+      "The Blood Compact Shrine in Bool, about 3 km from downtown, recalls the 1565 pact between Datu Sikatuna and Legazpi.",
+      "July is Sandugo Festival month, and the city fiesta for St. Joseph the Worker peaks on May 1."
+    ],
+    "why": "It is the practical base for Bohol, with the main port, the bus terminal, banks, hospitals and hotels, and its small historic core is worth a walk. The museum gives useful background before you head out to the Chocolate Hills and the old churches.",
+    "when": "March to May is usually the driest stretch, though rain can fall in any month. Book early for the fiesta days in late April to May 1 and for the July Sandugo Festival.",
+    "where_to_base": "Stay downtown near the cathedral to be close to the port and terminals. Panglao, linked to the city by causeway bridges, is the beach alternative.",
+    "who": "First-time Bohol visitors, travelers using the port, and anyone interested in Bohol's history.",
+    "spots": [
+      {
+        "name": "Blood Compact Shrine",
+        "type": "landmark",
+        "desc": "A seaside monument in Barangay Bool, about 3 km from downtown, recalling the Sandugo of March 1565, when Datu Sikatuna and Miguel Lopez de Legazpi sealed their friendship with a blood compact. The sculpture of the two leaders faces the Bohol Sea, with Panglao Island to the right and Pamilacan Island farther out. The National Historical Institute has since named Loay as the actual site of the compact, but the Bool shrine remains a stop on most city tours.",
+        "tip": "Come in the late afternoon for softer light over the sea; a tricycle or jeepney from downtown takes about 10 minutes.",
+        "photo_query": "Blood Compact Shrine Tagbilaran Bohol"
+      },
+      {
+        "name": "St. Joseph the Worker Cathedral",
+        "type": "church",
+        "desc": "The seat of the Diocese of Tagbilaran, on Carlos P. Garcia Avenue near the city hall and plaza. The parish dates to 1595 under the Jesuits; the church burned in 1798, was rebuilt and enlarged from 1839 to 1855, and got its bell tower in the 1880s. It was repaired again after the 2013 earthquake, including its ceiling paintings, and was named a diocesan shrine in 2021.",
+        "tip": "Visit between Masses for a quiet look inside, then walk over to the National Museum in the old capitol.",
+        "photo_query": "Tagbilaran Cathedral St. Joseph the Worker"
+      },
+      {
+        "name": "National Museum of the Philippines Bohol",
+        "type": "museum",
+        "desc": "The museum occupies the former Bohol Provincial Capitol, which was damaged in the 2013 earthquake, handed to the National Museum in 2014 and reopened as a museum in 2018. Its exhibits cover Bohol's natural history and cultural heritage, and it serves as a partner museum of the Bohol Island UNESCO Global Geopark.",
+        "tip": "Pick up maps and geopark brochures at the provincial tourism office next door in the Old Capitol Complex before heading to the countryside.",
+        "photo_query": "National Museum Bohol old capitol Tagbilaran"
+      },
+      {
+        "name": "Sitio Ubos Heritage District",
+        "type": "heritage",
+        "desc": "Sitio Ubos, the lower town, is Tagbilaran's former harbor and its oldest district, a trading hub from the 17th to the early 20th century that declined as a port toward the end of the Spanish era. It holds the largest group of heritage houses in Bohol, among them the Rocha-Suarez, Rocha, Hontanosas, Beldia and Yap houses.",
+        "tip": "Walk it in the morning and treat the old houses as private homes unless a sign says otherwise.",
+        "photo_query": "Sitio Ubos Tagbilaran heritage houses"
+      }
+    ],
+    "foods": [
+      { "name": "Calamay", "desc": "Bohol's best-known pasalubong, a sticky sweet of glutinous rice, coconut milk and brown sugar from the town of Jagna, sold in coconut shell halves sealed with red paper. Tagbilaran is the easiest place to stock up before flying out." },
+      { "name": "Ube (ubi)", "desc": "Bohol's purple yam is honored every year at the provincial Ubi Festival, held in Tagbilaran, and turns up in ube jam, ube calamay and other sweets." }
+    ],
+    "festivals": [
+      { "name": "Saulog Tagbilaran Festival", "when": "April 20 to May 2, peaking on May 1", "desc": "The city fiesta for St. Joseph the Worker, with street dancing, a fluvial procession, nightly events, novena Masses and a beauty pageant." },
+      { "name": "Sandugo Festival", "when": "July", "desc": "A month-long celebration of the 1565 blood compact, with an agro-industrial fair, cultural shows, a pageant, street dancing and a re-enactment of the compact." }
+    ],
+    "history": {
+      "heading": "From San José de Tagbilaran to Bohol's capital",
+      "body": "Tagbilaran's name is a Hispanicized local word; the city government links it to the idea of being shielded, since Panglao Island protects the town from the open sea. Jesuit missionaries founded the parish in 1595, and the town of San José de Tagbilaran was separated from Baclayon on February 9, 1742.\n\nJapanese forces occupied the town on May 17, 1942, and the municipal government moved inland while guerrillas kept fighting. Tagbilaran became a city under Republic Act No. 4660 in 1966 and remains Bohol's capital, main port and commercial center.",
+      "source": "https://en.wikipedia.org/wiki/Tagbilaran"
+    },
+    "getting_there": {
+      "intro": "Tagbilaran is Bohol's main gateway. Flights land at Bohol-Panglao International Airport, and fast craft from Cebu City dock at the city port.",
+      "methods": [
+        { "icon": "plane", "title": "By air to Bohol-Panglao International Airport", "subtitle": "about 30 minutes by road to the city", "detail": "The airport on Panglao Island has flights from Manila, Clark and Mindanao. Taxis, vans and hotel transfers cross to Tagbilaran." },
+        { "icon": "ferry", "title": "By fast craft from Cebu City", "subtitle": "about 2 hours", "detail": "Fast craft leave Cebu City's Pier 1 for Tagbilaran port several times a day, depending on weather and sea conditions." },
+        { "icon": "bus", "title": "By bus from other Bohol towns", "subtitle": "varies by town", "detail": "The Integrated Bus Terminal in Dao handles routes around the province, and long-distance buses also stop at Cogon market." }
+      ],
+      "footer": "Tricycles, multicabs, jeepneys and taxis cover the city; jeepneys and vans for the towns leave from the Dao terminal."
+    },
+    "local_tip": "Do your banking, load your SIM and buy pasalubong in Tagbilaran before heading to the interior or the far north, where banks and shops are fewer.",
+    "faq": [
+      { "question": "Is Tagbilaran worth a visit or just a transit point?", "answer": "Give it half a day. The cathedral, the National Museum and Sitio Ubos are close together downtown, and the Blood Compact Shrine is a 10-minute ride away." },
+      { "question": "How do I get from the airport to Tagbilaran?", "answer": "Bohol-Panglao International Airport is on Panglao Island. Taxis, vans and hotel transfers reach the city in about 30 minutes." },
+      { "question": "How long is the fast craft from Cebu to Tagbilaran?", "answer": "About 2 hours from Cebu City's Pier 1, depending on sea conditions." },
+      { "question": "Where did the blood compact actually happen?", "answer": "The shrine in Bool commemorates it, but in 2005 the National Historical Institute named Loay, farther east along the coast, as the actual site." },
+      { "question": "When is the Sandugo Festival?", "answer": "Throughout July, a month that also holds the city's charter day on July 1 and Bohol Day on July 22." }
+    ],
+    "tags": ["City break", "History", "Museums", "Heritage houses", "Sandugo Festival"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tagbilaran",
+      "https://tourism.bohol.gov.ph/?p=20662",
+      "https://bohol.ph/mun43.html",
+      "https://en.wikipedia.org/wiki/Tagbilaran_Cathedral",
+      "https://en.wikipedia.org/wiki/Sandugo",
+      "https://www.philstar.com/the-freeman/region/2014/07/27/1350912/national-historical-institute-declaration-loay-town-actual-site-sandugo",
+      "https://www.aroundbohol.com/?p=6832",
+      "https://ppdo.bohol.gov.ph/profile/socio-economic-profile/economic-development/tourism/tourist-attractions/",
+      "https://www.globalgeoparksnetwork.org/sites/default/files/2025-09/Bohol_UGG_Annual_Report_2024vfinal.docx.pdf",
+      "https://globalgeoparksnetwork.org/sites/default/files/2024-05/Bohol_UGG_Annual_Report_2023_Final.pdf"
+    ]
+  },
+  {
+    "psgc": "071243000",
+    "town": "Talibon",
+    "province": "Bohol",
+    "thin": false,
+    "lede": "Talibon is the main town of northern Bohol, a port facing the Danajon Bank double barrier reef and the birthplace of President Carlos P. Garcia. Travelers come for its coral-stone cathedral, island hopping to sandbars and mangrove islets, and direct ferries to Cebu.",
+    "summary": [
+      "Seat of the Diocese of Talibon; the Most Holy Trinity Cathedral was completed in 1899.",
+      "Eight of its 25 barangays are islands, including the densely settled Calituban, Nocnocan and Guindacpan.",
+      "Bongan Sandbar and the islands of the Talibon Group of Islands Protected Landscape and Seascape are the usual boat trips.",
+      "Ferries run directly between Talibon and Cebu City.",
+      "Carlos P. Garcia's birthday, November 4, is marked with a program at his memorial park."
+    ],
+    "why": "Talibon is the best base for seeing the Danajon Bank, the only double barrier reef in the Philippines, and the island communities that live on it. The town itself has a fine old church and a presidential birthplace.",
+    "when": "March to May usually brings the calmest seas for island hopping. Stay off the water in the wettest months of October and November and whenever a storm signal is raised.",
+    "where_to_base": "Stay in the poblacion near the port, where boats for the islands leave. Talibon also works as a base for nearby Bien Unido and Trinidad.",
+    "who": "Island hoppers, snorkelers, history buffs and travelers moving between Cebu and northern Bohol.",
+    "spots": [
+      {
+        "name": "Talibon Cathedral (Most Holy Trinity Cathedral)",
+        "type": "church",
+        "desc": "The seat of the Diocese of Talibon since 1986, dedicated to the Most Holy Trinity. The Recollects began the stone church in 1852, the bell tower was added during the 1868 to 1875 term of Fr. José Sánchez, and the building was completed in 1899. Built of coral stone, it stands in the poblacion overlooking the sea.",
+        "tip": "Come in late May for the fiesta of the Holy Trinity, or step in on your way to or from the port.",
+        "photo_query": "Talibon Cathedral Bohol"
+      },
+      {
+        "name": "Bongan Sandbar",
+        "type": "beach",
+        "desc": "A sandbar on the inner reef of the Danajon Bank, named after a large local banana variety. When the tide is out it becomes a resting place for migratory birds, and visitors swim and snorkel in the water around it. It is a regular stop on island-hopping tours, including trips from Cebu.",
+        "tip": "Time your boat trip for low tide when the sand is exposed, and bring sun protection because a sandbar offers no shade.",
+        "photo_query": "Bongan Sandbar Talibon Bohol"
+      },
+      {
+        "name": "Danajon Bank Double Barrier Reef",
+        "type": "dive site",
+        "desc": "Talibon looks out over the Danajon Bank, a reef system of about 156 km in the Camotes Sea with an inner and an outer barrier, the only double barrier reef in the Philippines. Its shallow flats hold some 40 islands, seagrass beds, mangroves and seahorses, and Talibon is one of ten Bohol towns that share in managing it.",
+        "tip": "Island-hopping boats leave from the Talibon port; ask the tourism office which sanctuaries allow snorkeling.",
+        "photo_query": "Danajon Bank Talibon Bohol"
+      },
+      {
+        "name": "Talibon Group of Islands Protected Landscape and Seascape",
+        "type": "island",
+        "desc": "One of Bohol's 16 protected areas, covering islands off the northwest coast with white sand beaches, wide mangrove forests, rich marine life and migratory birds. The province's ecotourism plan names Mahaba Islet, Banbanon Island and Bansaan Island as priority sites.",
+        "tip": "Hire a boat through the municipal tourism office so the trip follows protected-area rules and the island fishing communities share in the income.",
+        "photo_query": "Talibon islands mangroves Bohol"
+      },
+      {
+        "name": "President Carlos P. Garcia Memorial Park",
+        "type": "landmark",
+        "desc": "A park marking the birthplace of Carlos P. Garcia, the only Boholano to become President of the Philippines. A monument stands on the spot where he was born, and the park hosts his November 4 natal day celebration with a poetry contest, kuratsa dancing and a school band showdown.",
+        "tip": "Visit on November 4 for the birthday program, or pair it with the cathedral on a short tour of the poblacion.",
+        "photo_query": "Carlos P. Garcia Memorial Park Talibon"
+      },
+      {
+        "name": "Danajon Bank Interpretive Center",
+        "type": "museum",
+        "desc": "The town's fisheries and coastal resource management interpretive center explains the Danajon Bank with a 3D model of the reef. A Bohol Island Geopark information center, turned over in 2023, is housed with the municipal environment office, and the plan is to merge the two.",
+        "tip": "Stop here before island hopping to see how the two reefs line up, and ask at the municipal hall for opening hours.",
+        "photo_query": "Danajon Bank interpretive center Talibon"
+      }
+    ],
+    "foods": [
+      { "name": "Seafood from the Danajon Bank", "desc": "Fish, shellfish and seaweed from the reef flats and island barangays are among Talibon's main products and fill the town's tables and market." }
+    ],
+    "festivals": [
+      { "name": "Abundayon Festival and Town Fiesta", "when": "Last Saturday of May", "desc": "A thanksgiving for the town's sea harvest held with the fiesta of the Holy Trinity, with street dancing, cultural shows and music." },
+      { "name": "Carlos P. Garcia Natal Day", "when": "November 4", "desc": "The former president's birthday, celebrated at his memorial park with a poetry contest based on his work, a kuratsa contest and performances." }
+    ],
+    "history": {
+      "heading": "Talibong spears and a president's hometown",
+      "body": "Talibon separated from Inabanga and became a town in 1830. No records explain the name; elders say it comes from talibong, an old spear once used in gold mining, with the final g later dropped.\n\nDuring World War II, guerrillas organized in Talibon kept order and ran parts of the town government, with Senator Carlos P. Garcia as their high adviser. On July 4, 1942, a Japanese patrol came to capture him, but he escaped to Leyte by sailboat with his family, and the soldiers burned his house. Garcia later became the eighth President of the Philippines.",
+      "source": "https://bohol.ph/mun44.html"
+    },
+    "getting_there": {
+      "intro": "Talibon is on Bohol's north coast, about 110 to 115 km from Tagbilaran, and it has its own ferry link to Cebu City.",
+      "methods": [
+        { "icon": "ferry", "title": "By ferry from Cebu City", "subtitle": "a little over 2 hours to 4 hours or more", "detail": "Fast craft take a little over 2 hours, while roll-on/roll-off ferries take 4 hours or more. You can also cross to Getafe or Tubigon and continue by road." },
+        { "icon": "bus", "title": "By bus or van from Tagbilaran", "subtitle": "about 2.5 to 3 hours", "detail": "Buses and vans leave the Integrated Bus Terminal in Dao, taking either coastal road or the interior road through Loboc." }
+      ],
+      "footer": "Tricycles cover the poblacion; for the islands and the sandbar, hire a pump boat at the port."
+    },
+    "local_tip": "Check the tide table before you book a boat. Bongan Sandbar and the reef flats are at their best at low tide.",
+    "faq": [
+      { "question": "What is the Danajon Bank?", "answer": "A reef system in the Camotes Sea between Bohol, Cebu and Leyte, and the only double barrier reef in the Philippines. Talibon and Bien Unido sit on its Bohol side." },
+      { "question": "How do I get to Talibon from Cebu?", "answer": "Take a direct ferry from Cebu City. Fast craft take a little over 2 hours and roll-on/roll-off ferries 4 hours or more." },
+      { "question": "What can I do in Talibon?", "answer": "See the Most Holy Trinity Cathedral and the Carlos P. Garcia Memorial Park, then go island hopping to Bongan Sandbar and the protected islands." },
+      { "question": "When is the Talibon fiesta?", "answer": "On the last Saturday of May, for the Holy Trinity, together with the Abundayon Festival. Carlos P. Garcia's birthday is celebrated on November 4." }
+    ],
+    "tags": ["Island hopping", "Danajon Bank", "Heritage church", "Presidential history", "Ferry gateway"],
+    "sources": [
+      "https://bohol.ph/mun44.html",
+      "https://en.wikipedia.org/wiki/Talibon",
+      "https://en.wikipedia.org/wiki/Talibon_Cathedral",
+      "https://tourism.bohol.gov.ph/visitbohol-talibon/",
+      "https://bohol.gov.ph/2026/06/02/bohol-strengthens-ecotourism-development-plans-for-talibon-protected-islands/",
+      "https://en.wikipedia.org/wiki/Danajon_Bank",
+      "https://en.wikipedia.org/wiki/List_of_Bohol_festivals",
+      "https://globalgeoparksnetwork.org/sites/default/files/2024-05/Bohol_UGG_Annual_Report_2023_Final.pdf"
+    ]
+  },
+  {
+    "psgc": "071244000",
+    "town": "Trinidad",
+    "province": "Bohol",
+    "thin": true,
+    "lede": "Trinidad is a farming town in northern Bohol, about 98 km from Tagbilaran, named after the wife of President Manuel Roxas. Its sights are natural: Kawasan Falls in Barangay San Isidro and Batungay Cave, a geosite of the Bohol Island UNESCO Global Geopark.",
+    "summary": [
+      "Formerly called Ipil, after its many ipil trees, and renamed Trinidad when it regained town status in 1947.",
+      "Kawasan Falls, about 20 meters high, is in Barangay San Isidro; it is a different waterfall from the one of the same name in Balilihan.",
+      "Batungay Cave is one of the geosites of the Bohol Island UNESCO Global Geopark.",
+      "The town fiesta for San Isidro Labrador falls on May 15.",
+      "Talibon, with ferries to Cebu, is next door."
+    ],
+    "why": "It suits travelers who want northern Bohol's countryside, a waterfall and a geopark cave without crowds. It sits between Talibon, Bien Unido and San Miguel, so it slots into a loop of the north.",
+    "when": "March to May is the driest stretch and the best time for the falls and the cave. Rain peaks in October and November, when trails get muddy.",
+    "where_to_base": "Talibon, about half an hour away, has the nearest port and more places to stay. Ubay is the other option to the east.",
+    "who": "Nature lovers and road-trippers exploring the quieter north of Bohol.",
+    "spots": [
+      {
+        "name": "Kawasan Falls (Trinidad)",
+        "type": "waterfall",
+        "desc": "A waterfall about 20 meters high in Barangay San Isidro, Trinidad. It shares its name with a better-known waterfall in Balilihan, so double-check directions before you set out.",
+        "tip": "Hire a habal-habal from the poblacion to Barangay San Isidro and ask locals to point out the trail; go after a few dry days.",
+        "photo_query": "Kawasan Falls Trinidad Bohol"
+      },
+      {
+        "name": "Batungay Cave",
+        "type": "cave",
+        "desc": "A cave in Trinidad listed as a geosite of the Bohol Island UNESCO Global Geopark, the geopark that covers the whole island. It is one of the geosites that receive tourists and appear in the geopark's annual visitor reports.",
+        "tip": "Coordinate with the municipal tourism office for a guide and bring a headlamp.",
+        "photo_query": "Batungay Cave Trinidad Bohol"
+      }
+    ],
+    "foods": [
+      { "name": "Ube calamay", "desc": "Purple sticky rice sweet made with ube, a specialty claimed by neighboring Ubay, where large ube plantations gave rise to it." }
+    ],
+    "festivals": [
+      { "name": "Fiesta of San Isidro Labrador", "when": "May 15", "desc": "The town feast for its patron, the saint of farmers." }
+    ],
+    "history": {
+      "heading": "Ipil becomes Trinidad",
+      "body": "By 1820 a small group led by a man named Macag had settled the area, first called Cabigon and later Ipil after its many ipil trees. Ipil became a town, but on October 31, 1903, it was annexed to Talibon as a barrio under Act 968, and several attempts to win back its status failed.\n\nIn 1947, residents led by Juan Gonzales, helped by Senator Olegario Clarin, restored the municipality. President Manuel Roxas signed Executive Order No. 80 on August 14, 1947, and the new town, which took effect on September 1, was named Trinidad after his wife, Trinidad Roxas.",
+      "source": "https://bohol.ph/mun45.html"
+    },
+    "getting_there": {
+      "intro": "Trinidad is in northern Bohol, about 98 km from Tagbilaran. From Cebu, the quickest approach is a ferry to neighboring Talibon.",
+      "methods": [
+        { "icon": "ferry", "title": "By ferry from Cebu City to Talibon", "subtitle": "a little over 2 hours by fast craft, then a short ride", "detail": "Fast craft and roll-on/roll-off ferries cross to Talibon. From the port, a tricycle, van or habal-habal reaches Trinidad." },
+        { "icon": "bus", "title": "By bus or van from Tagbilaran", "subtitle": "about 2.5 to 3 hours", "detail": "Buses and vans for the northern towns leave from the Integrated Bus Terminal in Dao." }
+      ],
+      "footer": "From the poblacion, a habal-habal is the simplest ride to Barangay San Isidro and the cave."
+    },
+    "local_tip": "When asking for directions, say Kawasan Falls in San Isidro, Trinidad. People elsewhere in Bohol may send you to the falls of the same name in Balilihan.",
+    "faq": [
+      { "question": "Where is Kawasan Falls in Trinidad, Bohol?", "answer": "In Barangay San Isidro. It is about 20 meters high and is a different waterfall from the Kawasan Falls in Balilihan." },
+      { "question": "What is Batungay Cave?", "answer": "A cave in Trinidad listed as a geosite of the Bohol Island UNESCO Global Geopark. Visit with a local guide." },
+      { "question": "How far is Trinidad from Tagbilaran?", "answer": "About 98 km, roughly 2.5 to 3 hours by bus or van." },
+      { "question": "When is the Trinidad fiesta?", "answer": "May 15, in honor of San Isidro Labrador." }
+    ],
+    "tags": ["Waterfalls", "Caves", "Geopark", "Northern Bohol"],
+    "sources": [
+      "https://bohol.ph/mun45.html",
+      "https://en.wikipedia.org/wiki/Trinidad,_Bohol",
+      "https://tourism.bohol.gov.ph/visitbohol-trinidad/",
+      "https://www.philatlas.com/lists/physical/waterfalls-r07.html",
+      "https://bohol.ph/article.php?id=11",
+      "https://globalgeoparksnetwork.org/sites/default/files/2024-05/Bohol_UGG_Annual_Report_2023_Final.pdf",
+      "https://www.globalgeoparksnetwork.org/sites/default/files/2025-09/Bohol_UGG_Annual_Report_2024vfinal.docx.pdf",
+      "https://en.wikipedia.org/wiki/Ubay,_Bohol"
+    ]
+  },
+  {
+    "psgc": "071245000",
+    "town": "Tubigon",
+    "province": "Bohol",
+    "thin": false,
+    "lede": "Tubigon is the Bohol port closest to Cebu City, a coastal town on the island's northwest side about 54 km from Tagbilaran. Beyond the pier it has Ilijan Hill, the first volcanic plug certified in the Philippines, a rebuilt heritage church and a raffia weaving cooperative.",
+    "summary": [
+      "The nearest Bohol port to Cebu, with frequent fast craft and roll-on/roll-off ferries.",
+      "Enchanted Ilijan Hill Volcanic Nature Park has a view deck, a heritage center and a garden trail.",
+      "The San Isidro Labrador Church, destroyed in the 2013 earthquake, reopened in 2018.",
+      "The Tubigon Loomweavers in Pinayagan Norte weave raffia bags and mats you can watch being made.",
+      "The Tanda Festival runs from May 6 to the May 15 fiesta."
+    ],
+    "why": "If you arrive from Cebu this way, Tubigon deserves a few hours rather than a quick exit. Its volcanic hill, weaving cooperative and island barangays show a side of Bohol that most tour packages skip.",
+    "when": "March to May has the driest days and usually the calmest crossings, and May adds the Tanda Festival. Boats are suspended when storm signals are raised, so keep a spare day in the rainy months.",
+    "where_to_base": "Stay in Tubigon if you are catching an early boat or exploring the northwest. Otherwise Tagbilaran is about an hour away by bus.",
+    "who": "Travelers coming from Cebu, craft lovers and anyone who likes geology and small-town heritage.",
+    "spots": [
+      {
+        "name": "Enchanted Ilijan Hill Volcanic Nature Park",
+        "type": "park",
+        "desc": "Ilijan Hill was certified by PHIVOLCS as a volcanic plug, the first in the Philippines. The park around it has a visitor center, a view deck, the Ilijan Heritage Center, the Tubigon Arts and Culture Village and a garden trail, and in 2024 the Department of Tourism funded a five-year development of the site.",
+        "tip": "Go early in the morning for clearer views from the deck and cooler walking on the trail.",
+        "photo_query": "Ilijan Hill Tubigon Bohol"
+      },
+      {
+        "name": "San Isidro Labrador Parish Church",
+        "type": "church",
+        "desc": "The parish was founded in 1852, and work on the present church complex began that year. The 2013 Bohol earthquake destroyed the church, and after about five years of reconstruction it was turned over to the parish in May 2018. It was declared an Important Cultural Property in 2015.",
+        "tip": "Visit on a weekday for a quiet look inside, or come on May 15 for the fiesta.",
+        "photo_query": "Tubigon Church San Isidro Labrador Bohol"
+      },
+      {
+        "name": "Tubigon Loomweavers",
+        "type": "other",
+        "desc": "The Tubigon Loomweavers Multi-Purpose Cooperative in Barangay Pinayagan Norte weaves raffia from buri palm fiber into bags, placemats and mats. Visitors can watch the weavers at their looms and buy finished pieces at the shop, and the town's raffia gallery has represented Bohol at geopark trade events.",
+        "tip": "It is along the national road; take a bus or van bound for Tagbilaran, or a jeepney toward Calape, and get off at Pinayagan Norte.",
+        "photo_query": "Tubigon Loomweavers raffia Bohol"
+      },
+      {
+        "name": "Tubigon Island Barangays",
+        "type": "island",
+        "desc": "Batasan, Pangapasan, Ubay Island and Mocaboc are island barangays off the Tubigon coast. There are no scheduled ferries to them, but outrigger boats can be chartered at any time from the mainland.",
+        "tip": "Arrange a boat at the port or through the tourism office, and go on a calm morning.",
+        "photo_query": "Batasan Island Tubigon Bohol"
+      }
+    ],
+    "foods": [
+      { "name": "Lambay crabs", "desc": "Tubigon is well known in Bohol for its lambay crabs, a catch the town takes pride in." }
+    ],
+    "festivals": [
+      { "name": "Tanda Festival", "when": "May 6 to 15", "desc": "Held in honor of San Isidro Labrador, with a street dancing showdown, a beauty pageant and an agro-technological fair leading up to the May 15 fiesta." }
+    ],
+    "history": {
+      "heading": "A watery place by the strait",
+      "body": "Early settlers called the place Tubigan, meaning watery, because the rivers flooded the community in the rainy season. The name later became Tubigon, a place abounding in water, for its fertile soil and the springs and streams beneath it, which now feed an irrigation dam for the rice fields.\n\nTubigon separated from Calape and became a town in 1819, with Capitan Teniente Matong as its first gobernadorcillo. The 2013 Bohol earthquake hit it hard, destroying the town hall and the church; the rebuilt church reopened in 2018.",
+      "source": "https://en.wikipedia.org/wiki/Tubigon"
+    },
+    "getting_there": {
+      "intro": "Tubigon is the closest Bohol port to Cebu City and about 54 km north of Tagbilaran by road.",
+      "methods": [
+        { "icon": "ferry", "title": "By ferry from Cebu City", "subtitle": "about 1 hour by fast craft, 2 hours or more by ferry", "detail": "Conventional ships and fast craft make about 20 trips a day, and a roll-on/roll-off ferry run by Lite Shipping crosses twice daily." },
+        { "icon": "bus", "title": "By bus from Tagbilaran", "subtitle": "about 1 hour", "detail": "Buses run between Tagbilaran and Tubigon roughly every 30 minutes." }
+      ],
+      "footer": "Tricycles and jeepneys cover the town; cars and vans can be chartered for trips inland to Catigbian and San Isidro."
+    },
+    "local_tip": "If you are heading back to Cebu, stop at the loomweavers' shop in Pinayagan Norte on the way to the port. A raffia bag is a light pasalubong that packs flat.",
+    "faq": [
+      { "question": "How long is the boat from Cebu to Tubigon?", "answer": "About an hour by fast craft and two hours or more by conventional or roll-on/roll-off ferry, depending on the vessel and the sea." },
+      { "question": "What is Ilijan Hill?", "answer": "A hill in Tubigon certified by PHIVOLCS as a volcanic plug, the first in the Philippines. It is now a nature park with a view deck and a heritage center." },
+      { "question": "Is Tubigon Church open again?", "answer": "Yes. It was destroyed in the 2013 earthquake and reopened after reconstruction in 2018." },
+      { "question": "When is the Tanda Festival?", "answer": "From May 6 to 15, ending on the feast of San Isidro Labrador." },
+      { "question": "What should I buy in Tubigon?", "answer": "Raffia bags, placemats and mats from the Tubigon Loomweavers cooperative in Pinayagan Norte." }
+    ],
+    "tags": ["Ferry gateway", "Volcanic plug", "Raffia weaving", "Heritage church", "Tanda Festival"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tubigon",
+      "https://bohol.ph/mun46.html",
+      "https://tourism.bohol.gov.ph/visitbohol-tubigon/",
+      "https://en.wikipedia.org/wiki/List_of_Catholic_churches_in_Bohol",
+      "https://en.wikipedia.org/wiki/List_of_Bohol_festivals",
+      "https://tourism.bohol.gov.ph/2020/09/16/festival-and-events-2020/",
+      "https://www.globalgeoparksnetwork.org/sites/default/files/2025-09/Bohol_UGG_Annual_Report_2024vfinal.docx.pdf"
+    ]
+  },
+  {
+    "psgc": "071246000",
+    "town": "Ubay",
+    "province": "Bohol",
+    "thin": false,
+    "lede": "Ubay is Bohol's largest town by land area, a port and farm center on the northeast coast about 124 to 130 km from Tagbilaran. Known as the province's dairy capital, it is home to the Ubay Stock Farm and the Philippine Carabao Center and is the jumping-off point for ferries to Leyte.",
+    "summary": [
+      "Called the Dairy Capital of Bohol; the Philippine Carabao Center in Barangay Lomangog makes carabao milk products.",
+      "The Ubay Stock Farm covers more than 3,000 hectares of grassland, with horseback riding and carabao milking for visitors.",
+      "Ube calamay is said to have started here, thanks to the town's large ube plantations.",
+      "The seaport has ferries to Cebu City and to Bato, Hilongos and Maasin in Leyte.",
+      "The Ubay-Ubay Festival and the Santo Niño fiesta fill late January."
+    ],
+    "why": "Ubay offers farm experiences that the usual Bohol tours skip, from milking a carabao to riding across open grassland. It is also the natural crossing point if you are continuing to Leyte.",
+    "when": "Late January for the Ubay-Ubay Festival, or March to May for dry weather on the farms. October and November are the rainiest months.",
+    "where_to_base": "Stay in the poblacion near the port and market. It makes a practical overnight stop before an early ferry to Leyte or Cebu.",
+    "who": "Families, farm-tourism fans and travelers continuing on to Leyte.",
+    "spots": [
+      {
+        "name": "Ubay Stock Farm",
+        "type": "farm",
+        "desc": "A government livestock farm described as the largest and oldest in the country, with more than 3,000 hectares of grassland grazed by carabaos and cattle. It is promoted as an eco-agri tourism site, and horseback riding tours take in views of the surrounding hills.",
+        "tip": "Arrange your visit ahead through the Ubay tourism office, and go in the morning before the grassland heats up.",
+        "photo_query": "Ubay Stock Farm Bohol"
+      },
+      {
+        "name": "Philippine Carabao Center at Ubay Stock Farm",
+        "type": "farm",
+        "desc": "The national center for carabao breeding and dairy work, in Barangay Lomangog. Visitors can try milking a carabao by hand, and the center makes chocobao, a chocolate-flavored pasteurized carabao milk, among other dairy products. The Ubay Agri Park FITS Center, also in Lomangog, is on the province's list of tourist sites.",
+        "tip": "Buy chocobao and fresh carabao milk at the center, and keep them cold if you are traveling on.",
+        "photo_query": "Philippine Carabao Center Ubay Bohol"
+      },
+      {
+        "name": "Santo Niño Parish Church",
+        "type": "church",
+        "desc": "Ubay's parish church in the poblacion, dedicated to the Holy Child. The parish was established in 1877 under the patronage of the Santo Niño, and the church is the center of the January fiesta that draws former residents home.",
+        "tip": "Come in late January to see the fiesta and the Ubay-Ubay street parade.",
+        "photo_query": "Ubay Church Santo Nino Bohol"
+      }
+    ],
+    "foods": [
+      { "name": "Ube calamay", "desc": "A purple rice cake made with ube, said to have originated in Ubay because of its large ube plantations." },
+      { "name": "Fried ube bread", "desc": "Bread filled with purple yam and deep-fried, one of the town's known products." },
+      { "name": "Chocobao", "desc": "Chocolate-flavored pasteurized carabao milk made by the Philippine Carabao Center in Lomangog.", "where": "Philippine Carabao Center, Barangay Lomangog" },
+      { "name": "Puto cheese", "desc": "Steamed rice cake made with carabao milk, a product of Ubay's dairy industry." }
+    ],
+    "festivals": [
+      { "name": "Ubay-Ubay Festival", "when": "Late January, usually the last Friday of the month", "desc": "A street parade and dance competition held with the Santo Niño fiesta, the town's own version of the Sinulog." }
+    ],
+    "history": {
+      "heading": "A town named for the shoreline trail",
+      "body": "Ubay's name comes from ubay-ubay, meaning alongside. Travelers and traders walked the shoreline to avoid the strong currents of the Cunigao Channel, and the single beach trail they used to reach the town center for trade gave the place its name.\n\nUbay was part of Talibon before it became an independent municipality on January 15, 1876. The community had been led by Berudja Reyes, a respected elder, and his son Toribio Reyes became its first town executive.",
+      "source": "https://tourism.bohol.gov.ph/visitbohol-ubay/"
+    },
+    "getting_there": {
+      "intro": "Ubay is on Bohol's northeast coast, about 124 to 130 km from Tagbilaran, and its seaport links it to Cebu and Leyte.",
+      "methods": [
+        { "icon": "bus", "title": "By bus or van from Tagbilaran", "subtitle": "about 2 to 3 hours", "detail": "Buses and vans run daily from Tagbilaran to Ubay." },
+        { "icon": "ferry", "title": "By ferry from Cebu City", "subtitle": "about 4 to 5 hours", "detail": "Several vessels sail between Cebu City and Ubay every day." },
+        { "icon": "ferry", "title": "By ferry from Leyte", "subtitle": "about 4 to 5 hours", "detail": "Daily boats link Ubay with Bato, Hilongos and Maasin City." }
+      ],
+      "footer": "Tricycles and habal-habal cover the town and the farms; Tapal Wharf serves boats to President Carlos P. Garcia island."
+    },
+    "local_tip": "Look for fried ube bread while you are in town, and buy carabao milk and chocobao straight from the Philippine Carabao Center in Lomangog.",
+    "faq": [
+      { "question": "What is Ubay known for?", "answer": "Dairy. It is called the Dairy Capital of Bohol, home to the Ubay Stock Farm and the Philippine Carabao Center, and it is also linked to ube calamay." },
+      { "question": "Can I milk a carabao in Ubay?", "answer": "Yes. Manual carabao milking is offered at the Philippine Carabao Center at the Ubay Stock Farm; arrange it ahead with the town tourism office." },
+      { "question": "How do I get from Ubay to Leyte?", "answer": "Daily ferries leave Ubay for Bato, Hilongos and Maasin City, each about 4 to 5 hours." },
+      { "question": "When is the Ubay-Ubay Festival?", "answer": "In late January with the Santo Niño fiesta, usually on the last Friday of the month." },
+      { "question": "What should I buy in Ubay?", "answer": "Ube calamay, fried ube bread, chocobao and puto cheese made with carabao milk." }
+    ],
+    "tags": ["Farm tourism", "Carabao dairy", "Ube", "Ferry to Leyte", "Ubay-Ubay Festival"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ubay,_Bohol",
+      "https://bohol.ph/mun47.html",
+      "https://tourism.bohol.gov.ph/visitbohol-ubay/",
+      "https://ppdo.bohol.gov.ph/profile/socio-economic-profile/economic-development/tourism/tourist-attractions/",
+      "https://en.wikipedia.org/wiki/List_of_Bohol_festivals"
+    ]
+  },
+  {
+    "psgc": "071247000",
+    "town": "Valencia",
+    "province": "Bohol",
+    "thin": false,
+    "lede": "Valencia is a coastal town on Bohol's south side, about 42 to 46 km east of Tagbilaran on the road to Jagna. Travelers stop for the spring-fed pools of Badiang Spring and a parish church known for its unpainted interior and two-tone wooden floor.",
+    "summary": [
+      "Originally Panangatan, a river mouth where fishermen from Dimiao and Lila sheltered their boats during the southwest monsoon.",
+      "Badiang Spring in Barangay Anas feeds swimming pools with water flowing from underground rocks.",
+      "The Santo Niño church has an unpainted interior and a floor of alternating dark and light planks.",
+      "The Sunday market, called tabu, sells fruit, vegetables, meat and live poultry.",
+      "A few of the Chocolate Hills and part of the Rajah Sikatuna Protected Landscape fall within the municipality."
+    ],
+    "why": "Valencia is an easy stop on the southern coastal road, with a spring for a swim and one of Bohol's more unusual church interiors. It makes a good break on the drive between Tagbilaran and Jagna or Anda.",
+    "when": "Come on a Sunday to catch the tabu market, ideally in the dry months from March to May. The town fiesta for the Santo Niño is in January.",
+    "where_to_base": "Most travelers visit on a day trip from Tagbilaran or Panglao, or on the way to the beaches of Anda. Badiang Spring has its own rooms if you want to stay.",
+    "who": "Families after a swim, church lovers and road-trippers on the south coast.",
+    "spots": [
+      {
+        "name": "Badiang Spring",
+        "type": "spring",
+        "desc": "A spring resort in Barangay Anas, fed by water that flows continuously from underground rocks. It has separate pools for adults and children, space along the shore and rooms for overnight guests.",
+        "tip": "The provincial tourism map spells it Badian Spring, so use either name when asking for directions in Anas.",
+        "photo_query": "Badiang Spring Valencia Bohol"
+      },
+      {
+        "name": "Valencia Church (Santo Niño Parish)",
+        "type": "church",
+        "desc": "A heritage-listed parish church of the Santo Niño with a cruciform plan, a steep roof and a pyramid-shaped tower over the crossing. Inside, the walls are left unpainted, unlike most Bohol churches, and the wooden floor alternates dark and light planks. The convent stands across the street instead of beside the church.",
+        "tip": "Step in between Masses and look down; the floor is the highlight.",
+        "photo_query": "Valencia Church Bohol"
+      },
+      {
+        "name": "Valencia Sunday Tabu",
+        "type": "market",
+        "desc": "Valencia's weekly Sunday market, the tabu, where farmers and vendors sell fresh fruit, vegetables, meat and live poultry. It shows the town's farm and fishing economy up close.",
+        "tip": "Get there early on Sunday morning for the best produce.",
+        "photo_query": "Valencia Bohol market"
+      }
+    ],
+    "foods": [
+      { "name": "Calamay sa Jagna", "desc": "Jagna, two towns east along the same coastal road, is the home of Bohol's best-known calamay, a sticky sweet of glutinous rice, coconut milk and brown sugar sealed in coconut shells." }
+    ],
+    "festivals": [
+      { "name": "Fiesta of the Santo Niño", "when": "Third weekend of January", "desc": "The town fiesta for its patron, the Santo Niño; St. Vincent Ferrer is honored as the second patron." }
+    ],
+    "history": {
+      "heading": "Panangatan, the boat shelter",
+      "body": "Valencia was first called Panangatan, said to come from sang-at, to put something up on a raised place. Fishermen from Dimiao and Lila sheltered at the mouth of the Panangatan River during the strong southwest monsoon, hauling their boats onto the nipa-lined banks.\n\nThe area stayed part of Dimiao until 1867, when a Spanish priest was assigned there and it became a separate municipality. He renamed it Valencia after the city in Spain he came from.",
+      "source": "https://bohol.ph/mun48.html"
+    },
+    "getting_there": {
+      "intro": "Valencia is on the southern coastal road, about 42 to 46 km from Tagbilaran.",
+      "methods": [
+        { "icon": "bus", "title": "By bus from Tagbilaran", "subtitle": "about 1 to 1.5 hours", "detail": "Buses bound for Jagna and the east coast leave from the Integrated Bus Terminal in Dao and pass through Valencia." },
+        { "icon": "car", "title": "By car along the south coast", "subtitle": "about 1 hour", "detail": "The drive passes Baclayon, Loay, Lila and Dimiao, so you can stop at towns along the way." }
+      ],
+      "footer": "Tricycles and habal-habal reach Anas and the inland barangays."
+    },
+    "local_tip": "Plan the drive for a Sunday morning so you can browse the tabu market, then cool off at Badiang Spring before lunch.",
+    "faq": [
+      { "question": "What is there to see in Valencia, Bohol?", "answer": "Badiang Spring in Barangay Anas, the Santo Niño church with its unpainted interior and two-tone floor, and the Sunday tabu market." },
+      { "question": "Can you swim at Badiang Spring?", "answer": "Yes. The spring feeds separate pools for adults and children, and there are rooms if you want to stay the night." },
+      { "question": "How far is Valencia from Tagbilaran?", "answer": "About 42 to 46 km along the southern coastal road, roughly 1 to 1.5 hours by bus." },
+      { "question": "When is the Valencia fiesta?", "answer": "On the third weekend of January, in honor of the Santo Niño." }
+    ],
+    "tags": ["Springs", "Heritage church", "Sunday market", "South coast"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Valencia,_Bohol",
+      "https://bohol.ph/mun48.html",
+      "https://ppdo.bohol.gov.ph/profile/socio-economic-profile/economic-development/tourism/tourist-attractions/",
+      "https://en.wikipedia.org/wiki/Chocolate_Hills",
+      "https://en.wikipedia.org/wiki/Rajah_Sikatuna_Protected_Landscape",
+      "https://en.wikipedia.org/wiki/Kalamay"
+    ]
+  },
+  {
+    "psgc": "071248000",
+    "town": "Bien Unido",
+    "province": "Bohol",
+    "thin": false,
+    "lede": "Bien Unido is a young seaweed-farming town on Bohol's north coast, created in 1981 from parts of Trinidad and Talibon and facing the Danajon Bank. It is known for the Bien Unido Double Barrier Reef Marine Park, an underwater grotto promoted as the first underwater pilgrimage site in Asia.",
+    "summary": [
+      "Its name is Spanish for well united, after two sitios of Trinidad were joined into one barangay in 1935.",
+      "The Double Barrier Reef Marine Park, set up in 2012, centers on an underwater grotto visited by divers and freedivers.",
+      "Seaweed farming is the main livelihood, along with fishing and mat weaving.",
+      "Islands such as Bilangbilangan, Hingotanan, Malingin, Maomawan and Sagasa lie in its waters.",
+      "The town fiesta for the Holy Child is on December 28."
+    ],
+    "why": "This is where the Danajon Bank double barrier reef is easiest to see underwater, with a marine park built around a shrine on the seabed. Above the water, the seaweed farms and island villages show how communities live off the reef.",
+    "when": "March to May usually brings the calmest water for boat trips. Avoid the stormy months and any day with a gale or storm warning.",
+    "where_to_base": "Stay in town near the marine park, or in Talibon, the next town west, which has ferries to Cebu.",
+    "who": "Divers, freedivers, snorkelers and pilgrims curious about the underwater shrine.",
+    "spots": [
+      {
+        "name": "Bien Unido Double Barrier Reef Marine Park",
+        "type": "dive site",
+        "desc": "A marine park on the Danajon Bank established in 2012 and promoted as the first underwater pilgrimage in Asia. Its centerpiece is an underwater grotto on the reef that draws divers and freedivers.",
+        "tip": "Arrange a boat and a guide in town, and go on a calm morning when the sea is flat.",
+        "photo_query": "Bien Unido Double Barrier Reef underwater grotto"
+      },
+      {
+        "name": "Danajon Bank",
+        "type": "dive site",
+        "desc": "Bien Unido sits on the Danajon Bank, a reef system that stretches about 156 km across the Camotes Sea and is one of only six double barrier reefs known in the world. Its waters hold seahorses, seagrass beds, mangroves and three endangered coral species, and it is a marine geosite of the Bohol Island UNESCO Global Geopark.",
+        "tip": "Choose boatmen who respect the marine sanctuaries; overfishing and blast fishing have already damaged parts of the reef.",
+        "photo_query": "Danajon Bank Bien Unido Bohol"
+      }
+    ],
+    "foods": [
+      { "name": "Fresh fish from the Danajon Bank", "desc": "Fishing is one of Bien Unido's main industries, and much of the catch from the reef is shipped to Cebu's markets." }
+    ],
+    "festivals": [
+      { "name": "Fiesta of the Holy Child", "when": "December 28", "desc": "The town feast in honor of its patron, the Holy Child." }
+    ],
+    "history": {
+      "heading": "Two sitios, well united",
+      "body": "In 1935 an executive order joined two sitios in northern Trinidad into one barangay and named it Bien Unido, Spanish for well united. The fishing and farming community started pushing for town status in 1965.\n\nThe effort paid off in 1981, when Batasang Pambansa Blg. 93 created the municipality from parts of Trinidad and Talibon, and a plebiscite approved it. Today the town lives mainly on seaweed, fish sold to Cebu and mats sold to Mindanao, Leyte and Cebu.",
+      "source": "https://bohol.ph/mun49.html"
+    },
+    "getting_there": {
+      "intro": "Bien Unido is on Bohol's north coast, about 108 km from Tagbilaran. From Cebu, the quickest approach is through Talibon or Getafe.",
+      "methods": [
+        { "icon": "ferry", "title": "By ferry from Cebu City via Talibon", "subtitle": "a little over 2 hours by fast craft, then a short drive", "detail": "Fast craft and roll-on/roll-off ferries cross to Talibon; from there it is a short ride east to Bien Unido." },
+        { "icon": "boat", "title": "By boat from Cebu City via Getafe", "subtitle": "about 2 to 3 hours", "detail": "Fast craft, motorboats and roll-on/roll-off ferries link Cebu City and Getafe; continue by road to Bien Unido." },
+        { "icon": "bus", "title": "By bus or van from Tagbilaran", "subtitle": "2 hours or more", "detail": "Buses and vans for the north leave from the Integrated Bus Terminal in Dao." }
+      ],
+      "footer": "Tricycles cover the town; hire a pump boat for the marine park and the islands."
+    },
+    "local_tip": "Bring your own mask and fins, and ask your boatman about the tide and current before heading out to the grotto.",
+    "faq": [
+      { "question": "What is the underwater grotto in Bien Unido?", "answer": "It is the centerpiece of the Bien Unido Double Barrier Reef Marine Park, established in 2012 and promoted as the first underwater pilgrimage site in Asia." },
+      { "question": "Is Bien Unido on the Danajon Bank?", "answer": "Yes. The town faces the Danajon Bank, the only double barrier reef in the Philippines, which it shares with Talibon and other towns of northern Bohol." },
+      { "question": "How do I get to Bien Unido from Cebu?", "answer": "Take a ferry to Talibon or Getafe, then continue by road. Fast craft to Talibon take a little over 2 hours." },
+      { "question": "When is the Bien Unido fiesta?", "answer": "December 28, in honor of the Holy Child." }
+    ],
+    "tags": ["Diving", "Danajon Bank", "Underwater shrine", "Seaweed farms", "Northern Bohol"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bien_Unido",
+      "https://bohol.ph/mun49.html",
+      "https://en.wikipedia.org/wiki/Danajon_Bank",
+      "https://globalgeoparksnetwork.org/sites/default/files/2024-05/Bohol_UGG_Annual_Report_2023_Final.pdf",
+      "https://www.globalgeoparksnetwork.org/sites/default/files/2025-09/Bohol_UGG_Annual_Report_2024vfinal.docx.pdf"
+    ]
+  }
+]

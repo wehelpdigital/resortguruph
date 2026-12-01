@@ -145,10 +145,16 @@
     $crumbs = [['Home', url('/')]];
     if ($isFood) { $crumbs[] = ['Food Trip', url('/food-trip')]; }
     else { $crumbs[] = ['Destinations', route('destinations.index')]; if ($cluster) $crumbs[] = [$cluster['name'], route('destinations.cluster', $keyword->cluster_tag)]; }
-    $crumbs[] = [$properTitle($keyword->phrase), null];
-    $kicker = mb_strtolower(trim($eyebrowText)) === mb_strtolower(trim($h1Display))
+    // researched town guides ("Tourist Spots in Lazi, Siquijor"): the province page in the trail, a town kicker
+    $townGuide = ($keyword->notes ?? '') === 'town-research' && preg_match('~^Tourist Spots in (.+), (.+)$~', $h1Display, $tgm);
+    if ($townGuide) {
+        $provSlug = \Illuminate\Support\Str::slug('tourist spots in ' . $tgm[2]);
+        if ($provSlug !== $keyword->slug && \Illuminate\Support\Facades\DB::table('rg_seo_pages')->where('slug', $provSlug)->where('is_published', 1)->exists()) $crumbs[] = [$tgm[2], url($provSlug)];
+    }
+    $crumbs[] = [$townGuide ? $tgm[1] : $properTitle($keyword->phrase), null];
+    $kicker = $townGuide ? 'Town guide · ' . $tgm[2] : (mb_strtolower(trim($eyebrowText)) === mb_strtolower(trim($h1Display))
         ? ($isFood ? 'Food guide · ' . $place : 'Travel guide · ' . ($cluster['name'] ?? $place))
-        : $eyebrowText;
+        : $eyebrowText);
     $ownReviews = isset($reviews) ? $reviews->where('keyword_id', $keyword->id)->count() : 0;
     $score = $rating ? max(0, min(5, (float) ($rating['overall'] ?? 0))) : null;
     $verdict = $score === null ? null : ($score >= 4.6 ? 'Outstanding' : ($score >= 4.2 ? 'Excellent' : ($score >= 3.8 ? 'Very good' : ($score >= 3.2 ? 'Good' : 'Fair'))));
