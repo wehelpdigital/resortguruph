@@ -85,7 +85,7 @@
             next.disabled = !stops; lbl.textContent = 'See my route';
             next.classList.toggle('is-ready', stops > 0);
             if (!R || !R.start) hint('Choose where you start.');
-            else hint('<b>Day ' + (R.d + 1) + ' of ' + S.days + '</b> · ' + plural(R.days[R.d].stops.length, 'stop', 'stops') + ' · ' + short(Math.max(0, D.budget - R.used)) + ' left today');
+            else hint('<b>Day ' + (R.d + 1) + ' of ' + S.days + '</b> · ' + plural(R.days[R.d].stops.length, 'stop', 'stops') + ' · ' + short(Math.max(0, D.budget - R.used)) + ' left on Day ' + (R.d + 1));
         }
         if (S.step === 5) { next.disabled = S.busy; lbl.textContent = 'Create my trip'; next.classList.add('is-ready'); hint('Looks good? Create it. You can still change anything afterwards.'); }
         $$('[data-dest-name]').forEach(function (e) { e.textContent = S.prov || ''; });
@@ -216,14 +216,14 @@
         $('[data-r-other-list]').innerHTML = others.map(function (o) { return '<button type="button" class="tw-chip tw-chip--sm" data-start="' + esc(o.k) + '">' + esc(o.n) + '</button>'; }).join('');
         chrome();
     }
-    function newDay() { return { stops: [], legs: [], night: null, moved: false, back: 0 }; }
+    function newDay() { return { stops: [], legs: [], night: null, moved: false, back: 0, nightPt: null }; }
     function startAt(pt) {
         var p = { ll: pt.ll, i: pt.i, n: pt.n, k: pt.k };
         R = { start: p, days: [newDay()], d: 0, cur: p, night: p, used: 0, open: false, history: [], tab: 'all', more: false, reordered: false };
         renderPick(true);
     }
     function picked() { var o = {}; R.days.forEach(function (d) { d.stops.forEach(function (k) { o[k] = true; }); }); return o; }
-    function snapshot() { R.history.push(JSON.stringify({ days: R.days, d: R.d, cur: R.cur, night: R.night, used: R.used, open: R.open })); if (R.history.length > 80) R.history.shift(); }
+    function snapshot() { R.history.push(JSON.stringify({ days: R.days, d: R.d })); if (R.history.length > 80) R.history.shift(); }
     function ptOf(k) { var c = D.byKey[k]; return { ll: c.ll, i: c.i, n: c.place, k: c.town }; }
     function visits(keys) { return keys.reduce(function (s, k) { return s + (D.byKey[k] ? D.byKey[k].visit : 0); }, 0); }
 
@@ -240,11 +240,11 @@
         a.forEach(function (x, i) { permutations(a.slice(0, i).concat(a.slice(i + 1))).forEach(function (p) { out.push([x].concat(p)); }); });
         return out;
     }
-    // every order is tried for up to 7 stops; longer days: nearest place next, then untangled
+    // every order is tried for up to 7 stops (ties go to the order that starts with the nearest place);
+    // longer days: nearest place next, then untangled
     function bestOrder(start, keys, loop) {
         if (keys.length < 2) return keys.slice();
         if (keys.length <= 7) {
-            // ties go to the order that starts with the nearest place
             var score = function (p) { var c = cost(start, p, loop); return c.drive + (c.legs[0] ? c.legs[0][0] / 1000 : 0); };
             var best = keys.slice(), bd = score(best);
             permutations(keys).forEach(function (p) { var d = score(p); if (d < bd - .0001) { bd = d; best = p; } });
@@ -265,21 +265,51 @@
         }
         return order;
     }
-    // today's plan: the shortest loop back to where you slept, or, when the way back is too long,
-    // the shortest one-way route (you sleep near the last stop)
-    function planDay(keys) {
-        var start = R.night, lo = bestOrder(start, keys, true), lc = cost(start, lo, true);
-        if (keys.length && lc.back > D.maxReturn) {
-            var oo = bestOrder(start, keys, false), oc = cost(start, oo, false);
-            return { order: oo, legs: oc.legs, back: 0, used: oc.drive + visits(oo), open: true };
-        }
-        return { order: lo, legs: lc.legs, back: lc.back, used: lc.drive + visits(lo), open: false };
+
+    // ---- days: where each one starts, and its plan
+    // a day starts where the traveler slept: the last night away before it, else the starting town
+    function dayStart(i) {
+        for (var x = i - 1; x >= 0; x--) { var d = R.days[x]; if (d.moved && d.nightPt) return d.nightPt; }
+        return R.start;
     }
-    function applyPlan(p) {
-        var day = R.days[R.d];
-        day.stops = p.order; day.legs = p.legs; day.back = p.back;
-        R.used = p.used; R.open = p.open;
-        R.cur = p.order.length ? ptOf(p.order[p.order.length - 1]) : R.night;
+    // mode: 'loop' (back to where you slept), 'open' (sleep near the last stop), 'auto' (loop unless the
+    // way back is too long)
+    function planFor(i, keys, mode) {
+        var start = dayStart(i);
+        if (mode !== 'open') {
+            var lo = bestOrder(start, keys, true), lc = cost(start, lo, true);
+            if (mode === 'loop' || !keys.length || lc.back <= D.maxReturn) return { order: lo, legs: lc.legs, back: lc.back, used: lc.drive + visits(lo), open: false };
+        }
+        var oo = bestOrder(start, keys, false), oc = cost(start, oo, false);
+        return { order: oo, legs: oc.legs, back: 0, used: oc.drive + visits(oo), open: true };
+    }
+    function modeOf(d) { return d.night ? (d.moved ? 'open' : 'loop') : 'auto'; }
+    // re-plan one day with its own choice of where to sleep (a later day may now start somewhere else)
+    function replan(i) {
+        var d = R.days[i];
+        if (!d.stops.length) {
+            d.legs = []; d.back = 0;
+            if (d.moved) { d.moved = false; d.nightPt = null; }
+            if (d.night) d.night = dayStart(i).n;
+            return;
+        }
+        var p = planFor(i, d.stops, modeOf(d));
+        d.stops = p.order; d.legs = p.legs; d.back = p.back;
+        if (d.moved) { var e = ptOf(p.order[p.order.length - 1]); d.night = e.n; d.nightPt = e; }
+        else if (d.night) d.night = dayStart(i).n;
+    }
+    function replanFrom(i) { for (var x = i; x < R.days.length; x++) replan(x); }
+    // the day being edited: where it starts, the time it uses, where it ends
+    function sync() {
+        var d = R.days[R.d], p = planFor(R.d, d.stops, modeOf(d));
+        R.night = dayStart(R.d); R.used = p.used; R.open = p.open;
+        R.cur = d.stops.length ? ptOf(d.stops[d.stops.length - 1]) : R.night;
+    }
+    function switchDay(i) {
+        if (!R || i === R.d || i < 0 || i >= R.days.length) return;
+        R.d = i; R.tab = 'all'; R.more = false; R.reordered = false;
+        sync();
+        renderPick(true);
     }
 
     // what still fits today: each place is slotted where it adds the least travel
@@ -297,8 +327,8 @@
             }
             var o = { c: c, extra: Math.max(0, extra), from: leg(start, cp), need: Math.max(0, extra) + c.visit, night: false };
             // too far to come back from today: going one way and sleeping near it may still fit
-            if (R.used + o.need > D.budget && leg(cp, start)[0] > D.maxReturn) {
-                var oneWay = leg(R.cur, cp)[0], openNeed = oneWay + c.visit - day.back;
+            if (R.used + o.need > D.budget && leg(cp, start)[0] > D.maxReturn && !(day.night && !day.moved)) {
+                var oneWay = leg(R.cur, cp)[0], openNeed = oneWay + c.visit - (R.open ? 0 : (day.back || 0));
                 if (R.used + openNeed <= D.budget) { o.need = openNeed; o.night = true; o.extra = oneWay; }
             }
             o.rank = (c.score || 0) * 30 - o.extra;
@@ -312,31 +342,45 @@
         var c = o.c, sea = o.from[1] === 'boat' || o.from[1] === 'flight', how = sea ? ICON.boat : (o.extra <= 12 ? ICON.pin : ICON.car);
         var tag = o.night ? short(o.extra) + ' one way' : (o.extra <= 12 ? 'on the way' : '+' + short(o.extra) + (sea ? ' by boat' : ' travel'));
         return '<article class="tw-card" data-key="' + esc(c.key) + '" style="--i:' + n + '">'
-            + (dim ? '' : '<button type="button" class="tw-card__hit" data-go="' + esc(c.key) + '" aria-label="Add ' + esc(c.title) + ' to today"></button>')
+            + (dim ? '' : '<button type="button" class="tw-card__hit" data-go="' + esc(c.key) + '" aria-label="Add ' + esc(c.title) + ' to Day ' + (R.d + 1) + '"></button>')
             + '<div class="tw-card__img">' + (c.image ? '<img src="' + esc(c.image) + '" alt="" loading="lazy">' : '') + '<span class="tw-card__type">' + esc(c.type_label) + '</span>'
             + '<span class="tw-card__from">' + how + esc(tag) + '</span></div>'
             + '<span class="tw-card__add" aria-hidden="true">' + ICON.plus + '</span>'
-            + '<div class="tw-card__body"><h4>' + esc(c.title) + '</h4><p class="tw-card__place">' + esc(c.place) + ' · ' + (o.from[0] <= 15 ? 'in ' + esc(R.night.n) : short(o.from[0]) + ' from ' + esc(R.night.n)) + '</p>'
+            + '<div class="tw-card__body"><h4>' + esc(c.title) + '</h4><p class="tw-card__place">' + esc(c.place) + ' · ' + (c.place === R.night.n ? 'in town' : (o.from[0] <= 15 ? 'near ' + esc(R.night.n) : short(o.from[0]) + ' from ' + esc(R.night.n))) + '</p>'
             + (c.blurb ? '<p class="tw-card__blurb">' + esc(c.blurb) + '</p>' : '')
             + '<div class="tw-card__meta"><span>' + ICON.clock + esc(c.visit_label) + '</span>'
-            + (dim ? '<span class="tw-card__why">Needs ' + short(o.need) + ' with the travel; ' + short(Math.max(0, D.budget - R.used)) + ' left today</span>'
-                   : (o.night ? '<span class="tw-card__fit is-night">' + ICON.moon + 'Stay nearby tonight</span>' : '<span class="tw-card__fit">Fits today</span>'))
+            + (dim ? '<span class="tw-card__why">Needs ' + short(o.need) + ' with the travel; ' + short(Math.max(0, D.budget - R.used)) + ' left on Day ' + (R.d + 1) + '</span>'
+                   : (o.night ? '<span class="tw-card__fit is-night">' + ICON.moon + 'Stay nearby tonight</span>' : '<span class="tw-card__fit">Fits Day ' + (R.d + 1) + '</span>'))
             + (c.when ? '<span class="tw-card__when">' + esc(c.when) + '</span>' : '')
             + (c.match || []).slice(0, 2).map(function (m) { return '<span class="tw-card__match">' + esc(LABELS[m] || m) + '</span>'; }).join('')
             + (c.url ? '<a class="tw-card__link" href="' + esc(c.url) + '" target="_blank" rel="noopener">Guide</a>' : '')
             + '</div></div></article>';
     }
+    function dayTabs() {
+        var h = '';
+        for (var i = 0; i < S.days; i++) {
+            var d = R.days[i], open = !!d, done = d && d.night, col = COLORS[i % COLORS.length];
+            h += '<button type="button" class="tw-daytab' + (i === R.d ? ' is-on' : '') + (done ? ' is-done' : '') + '" data-r-day-go="' + i + '"' + (open ? '' : ' disabled') + ' style="--c:' + col + '">'
+                + '<i></i>Day ' + (i + 1)
+                + (d && d.stops.length ? '<b>' + d.stops.length + '</b>' : '')
+                + (done && d.moved ? '<span class="tw-daytab__moon" title="Night away">' + ICON.moon + '</span>' : (done ? '<span class="tw-daytab__ok" title="Planned">' + '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>' : ''))
+                + '</button>';
+        }
+        $('[data-r-daytabs]').innerHTML = h;
+    }
     function renderPick(fresh) {
         $('[data-r-start]').hidden = true; $('[data-r-pick]').hidden = false; $('[data-r-side]').hidden = false;
-        var day = R.days[R.d], first = !day.stops.length;
-        $('[data-r-title]').textContent = 'Day ' + (R.d + 1) + ': ' + (first ? 'where to?' : 'what else today?');
-        $('[data-r-lede]').textContent = first
-            ? 'Starting from ' + R.night.n + '. Add places in any order; we keep the day in the order with the least ' + (S.transport === 'commute' ? 'travel' : 'driving') + ' and only show what fits the ' + short(D.budget) + ' you have today.'
-            : 'Today is kept in the shortest order from ' + R.night.n + '. Each card shows the extra travel it adds; what no longer fits waits below for another day.';
-        $('[data-r-day]').textContent = 'Day ' + (R.d + 1) + ' of ' + S.days;
+        var day = R.days[R.d], first = !day.stops.length, editing = !!day.night;
+        $('[data-r-title]').textContent = 'Day ' + (R.d + 1) + ': ' + (editing ? 'change this day' : (first ? 'where to?' : 'what else today?'));
+        $('[data-r-lede]').textContent = editing
+            ? 'Day ' + (R.d + 1) + ' is planned. Add or remove stops, or change where you sleep; the days after it adjust on their own.'
+            : (first
+                ? 'Starting from ' + R.night.n + '. Add places in any order; we keep the day in the order with the least ' + (S.transport === 'car' ? 'driving' : 'travel') + ' and only show what fits the ' + short(D.budget) + ' you have today.'
+                : 'Today is kept in the shortest order from ' + R.night.n + '. Each card shows the extra travel it adds; what no longer fits waits below for another day.');
+        dayTabs();
         $('[data-r-here]').textContent = R.night.n;
         var o = options(), pct = Math.max(0, Math.round(o.left / D.budget * 100));
-        $('[data-r-left]').textContent = short(Math.max(0, o.left)) + ' left today';
+        $('[data-r-left]').textContent = short(Math.max(0, o.left)) + ' left on Day ' + (R.d + 1);
         var bar = $('[data-r-bar]'); bar.style.width = pct + '%'; bar.classList.toggle('is-low', pct < 25);
         if (fresh) { var t = $('[data-r-today]'); t.style.animation = 'none'; void t.offsetWidth; t.style.animation = ''; }
         var counts = {};
@@ -350,12 +394,13 @@
         $('[data-r-list]').innerHTML = shown.length
             ? '<div class="tw-cards">' + shown.map(function (f, n) { return stopCard(f, n, false); }).join('') + '</div>'
               + (list.length > shown.length ? '<p class="mt-4 text-center"><button type="button" class="tw-soft" data-r-more>Show ' + (list.length - shown.length) + ' more that fit</button></p>' : '')
-            : '<div class="tw-empty"><b>Nothing else fits in today.</b><br>End the day to rest or move on; tomorrow starts with a full day.</div>';
+            : '<div class="tw-empty"><b>Nothing else fits on Day ' + (R.d + 1) + '.</b><br>' + (editing ? 'Remove a stop, or move on to the next day.' : 'End the day to rest or move on; tomorrow starts with a full day.') + '</div>';
         var later = $('[data-r-later]');
         later.hidden = !o.later.length;
-        $('[data-r-later-sum]').textContent = plural(o.later.length, 'place does', 'places do') + ' not fit in what is left of today';
+        $('[data-r-later-sum]').textContent = plural(o.later.length, 'place does', 'places do') + ' not fit in what is left of Day ' + (R.d + 1);
         $('[data-r-later-list]').innerHTML = o.later.slice(0, 12).map(function (f, n) { return stopCard(f, n, true); }).join('');
-        if (!o.fits.length || o.left < 40) showEndDay(); else $('[data-r-endday]').hidden = true;
+        $('[data-r-end]').textContent = editing ? 'Change where you sleep' : 'End this day';
+        if (editing || !o.fits.length || o.left < 40) showEndDay(); else $('[data-r-endday]').hidden = true;
         renderSide();
         chrome();
     }
@@ -363,22 +408,37 @@
         var c = D.byKey[key]; if (!c || !R) return;
         snapshot();
         var day = R.days[R.d], before = day.stops.concat([key]).join('|');
-        applyPlan(planDay(day.stops.concat([key])));
+        day.stops = day.stops.concat([key]);
+        replan(R.d);
         R.reordered = day.stops.length > 1 && day.stops.join('|') !== before;
+        replanFrom(R.d + 1);
+        sync();
         R.more = false;
         if (cardEl && !reduce) { cardEl.classList.add('is-going'); setTimeout(function () { renderPick(); }, 380); } else renderPick();
     }
+    function removeStop(key) {
+        if (!R) return;
+        var day = R.days[R.d]; if (day.stops.indexOf(key) === -1) return;
+        snapshot();
+        day.stops = day.stops.filter(function (k) { return k !== key; });
+        replanFrom(R.d);
+        sync();
+        R.reordered = false;
+        renderPick();
+    }
     function showEndDay(force) {
         var box = $('[data-r-endday]'), day = R.days[R.d], left = D.budget - R.used, lastDay = R.d + 1 >= S.days, h = '';
+        var start = R.night, cur = day.night ? (day.moved ? 'stay' : 'back') : '';
+        var mark = function (k) { return k === cur ? ' class="is-chosen"' : ''; };
         if (!day.stops.length) {
-            h += '<p>Nothing on Day ' + (R.d + 1) + ' yet.</p><button type="button" data-endday="free"><strong>Keep Day ' + (R.d + 1) + ' free</strong><small>Rest, beach time, or room to wander</small></button>';
+            h += '<p>Nothing on Day ' + (R.d + 1) + ' yet.</p><button type="button" data-endday="free"' + mark('back') + '><strong>Keep Day ' + (R.d + 1) + ' free</strong><small>Rest, beach time, or room to wander</small></button>';
         } else {
-            var lc = cost(R.night, bestOrder(R.night, day.stops, true), true);
-            var oo = bestOrder(R.night, day.stops, false), end = ptOf(oo[oo.length - 1]);
-            h += '<p>' + (left < 40 ? 'Day ' + (R.d + 1) + ' is full.' : 'Done for Day ' + (R.d + 1) + '?') + ' Where do you sleep tonight?</p>';
-            if (lc.back > 15) h += '<button type="button" data-endday="back"><strong>Head back to ' + esc(R.night.n) + '</strong><small>' + esc(label(lc.back)) + ' back at the end of the day' + (R.used > D.budget ? ', a long day' : '') + '</small></button>';
-            else h += '<button type="button" data-endday="back"><strong>Stay in ' + esc(R.night.n) + ' tonight</strong><small>Today ends close to where you started</small></button>';
-            if (end.n !== R.night.n && leg(end, R.night)[0] >= 30) h += '<button type="button" data-endday="stay"><strong>Stay overnight in ' + esc(end.n) + '</strong><small>Today is ordered to end there' + (lastDay ? '' : '; Day ' + (R.d + 2) + ' starts from there') + '</small></button>';
+            var lc = cost(start, bestOrder(start, day.stops, true), true);
+            var oo = bestOrder(start, day.stops, false), end = ptOf(oo[oo.length - 1]);
+            h += '<p>' + (cur ? 'Where you sleep after Day ' + (R.d + 1) + ':' : (left < 40 ? 'Day ' + (R.d + 1) + ' is full.' : 'Done for Day ' + (R.d + 1) + '?') + ' Where do you sleep tonight?') + '</p>';
+            if (lc.back > 15) h += '<button type="button" data-endday="back"' + mark('back') + '><strong>Head back to ' + esc(start.n) + '</strong><small>' + esc(label(lc.back)) + ' back at the end of the day' + (lc.drive + visits(day.stops) > D.budget ? ', a long day' : '') + '</small></button>';
+            else h += '<button type="button" data-endday="back"' + mark('back') + '><strong>Stay in ' + esc(start.n) + ' tonight</strong><small>The day ends close to where it started</small></button>';
+            if (end.n !== start.n && leg(end, start)[0] >= 30) h += '<button type="button" data-endday="stay"' + mark('stay') + '><strong>Stay overnight in ' + esc(end.n) + '</strong><small>The day is ordered to end there' + (lastDay ? '' : '; Day ' + (R.d + 2) + ' starts from there') + '</small></button>';
         }
         box.innerHTML = h;
         box.hidden = false;
@@ -387,33 +447,27 @@
     function endDay(how) {
         snapshot();
         var day = R.days[R.d];
-        if (how === 'stay' && day.stops.length) {
-            var oo = bestOrder(R.night, day.stops, false), oc = cost(R.night, oo, false), end = ptOf(oo[oo.length - 1]);
-            day.stops = oo; day.legs = oc.legs; day.back = 0; day.night = end.n; day.moved = true; R.night = end;
-        } else if (day.stops.length) {
-            var lo = bestOrder(R.night, day.stops, true), lc = cost(R.night, lo, true);
-            day.stops = lo; day.legs = lc.legs; day.back = lc.back; day.night = R.night.n; day.moved = false;
-        } else { day.night = R.night.n; day.moved = false; day.back = 0; }
-        if (R.d + 1 >= S.days) { go(5); return; }
-        R.d++; R.days.push(newDay()); R.cur = R.night; R.used = 0; R.open = false; R.tab = 'all'; R.reordered = false;
+        if (how === 'stay' && day.stops.length) { day.moved = true; day.night = 'x'; }
+        else { day.moved = false; day.nightPt = null; day.night = dayStart(R.d).n; }
+        replanFrom(R.d);
+        var next = R.d + 1;
+        if (next >= S.days) { go(5); return; }
+        if (next >= R.days.length) R.days.push(newDay());
+        R.d = next; R.tab = 'all'; R.more = false; R.reordered = false;
+        sync();
         renderPick(true);
         window.scrollTo({ top: root.getBoundingClientRect().top + window.scrollY - 90, behavior: reduce ? 'auto' : 'smooth' });
     }
     function finishRoute() {
         if (!R) return;
-        var day = R.days[R.d];
-        if (day.stops.length && !day.night) { R.d = R.d; endDayQuiet(R.open ? 'stay' : 'back'); }
+        R.days.forEach(function (d, i) {
+            if (d.night || !d.stops.length) return;
+            var p = planFor(i, d.stops, 'auto');
+            d.moved = p.open; d.night = 'x'; if (!p.open) d.nightPt = null;
+            replanFrom(i);
+        });
+        // empty days at the end are simply free days
         go(5);
-    }
-    function endDayQuiet(how) {
-        var day = R.days[R.d];
-        if (how === 'stay') {
-            var oo = bestOrder(R.night, day.stops, false), oc = cost(R.night, oo, false), end = ptOf(oo[oo.length - 1]);
-            day.stops = oo; day.legs = oc.legs; day.back = 0; day.night = end.n; day.moved = true;
-        } else {
-            var lo = bestOrder(R.night, day.stops, true), lc = cost(R.night, lo, true);
-            day.stops = lo; day.legs = lc.legs; day.back = lc.back; day.night = R.night.n; day.moved = false;
-        }
     }
     root.addEventListener('click', function (e) {
         if (e.target.closest('[data-retry]')) { D.key = ''; enterRoute(); return; }
@@ -423,24 +477,18 @@
             if (pt) startAt(pt);
             return;
         }
+        var dg = e.target.closest('[data-r-day-go]'); if (dg) { switchDay(+dg.dataset.rDayGo); return; }
         var t = e.target.closest('[data-rtab]'); if (t) { R.tab = t.dataset.rtab; R.more = false; renderPick(); return; }
         if (e.target.closest('[data-r-more]')) { R.more = true; renderPick(); return; }
         var g = e.target.closest('[data-go]'); if (g) { addStop(g.dataset.go, g.closest('.tw-card')); return; }
         var b = e.target.closest('[data-endday]'); if (b) { endDay(b.dataset.endday); return; }
         var rm = e.target.closest('[data-r-remove]'); if (rm) { removeStop(rm.dataset.rRemove); return; }
     });
-    function removeStop(key) {
-        if (!R) return;
-        var day = R.days[R.d]; if (day.stops.indexOf(key) === -1) return;
-        snapshot();
-        applyPlan(planDay(day.stops.filter(function (k) { return k !== key; })));
-        R.reordered = false;
-        renderPick();
-    }
     $('[data-r-undo]').addEventListener('click', function () {
         if (!R || !R.history.length) return;
         var s = JSON.parse(R.history.pop());
-        R.days = s.days; R.d = s.d; R.cur = s.cur; R.night = s.night; R.used = s.used; R.open = !!s.open; R.reordered = false;
+        R.days = s.days; R.d = s.d; R.reordered = false;
+        sync();
         renderPick(true);
     });
     $('[data-r-end]').addEventListener('click', function () { showEndDay(true); });
@@ -461,9 +509,9 @@
         var h = '', verb = S.transport === 'car' ? 'drive' : 'ride';
         if (R.reordered) h += '<li class="tw-legs__note"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v16M7 20l-3-3M7 20l3-3M17 20V4M17 4l-3 3M17 4l3 3"/></svg>Reordered for the shortest ' + (S.transport === 'car' ? 'drive' : 'trip') + '</li>';
         R.days.forEach(function (d, di) {
-            var col = COLORS[di % COLORS.length], today = di === R.d && !d.night;
-            var start = di === 0 ? R.start.n : (R.days[di - 1].night || R.start.n);
-            h += '<li class="tw-legs__day" style="color:' + col + '">Day ' + (di + 1) + ' · from ' + esc(start) + '</li>';
+            var col = COLORS[di % COLORS.length], today = di === R.d;
+            var start = dayStart(di).n;
+            h += '<li class="tw-legs__day" style="color:' + col + '"><button type="button" data-r-day-go="' + di + '">Day ' + (di + 1) + ' · from ' + esc(start) + (di !== R.d ? ' <span>Edit</span>' : '') + '</button></li>';
             d.stops.forEach(function (k, si) {
                 var c = D.byKey[k]; if (!c) return;
                 var l = d.legs[si];
@@ -472,7 +520,7 @@
                     + (today ? '<button type="button" class="tw-legs__x" data-r-remove="' + esc(k) + '" aria-label="Remove ' + esc(c.title) + '">&times;</button>' : '') + '</li>';
             });
             if (d.night) h += '<li class="tw-legs__night">' + (d.moved ? 'Overnight in ' : 'Back to ') + esc(d.night) + '</li>';
-            else if (today && d.stops.length) h += '<li class="tw-legs__drive">' + (R.open ? 'Then sleep near ' + esc(R.cur.n) : 'Then ' + esc(label(d.back || 0)) + ' ' + verb + ' back to ' + esc(R.night.n)) + '</li>';
+            else if (today && d.stops.length && !d.night) h += '<li class="tw-legs__drive">' + (R.open ? 'Then sleep near ' + esc(R.cur.n) : 'Then ' + esc(label(d.back || 0)) + ' ' + verb + ' back to ' + esc(R.night.n)) + '</li>';
         });
         $('[data-r-legs]').innerHTML = h;
         $('[data-r-undo]').hidden = !R.history.length;

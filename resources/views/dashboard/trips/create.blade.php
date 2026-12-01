@@ -185,8 +185,8 @@
                 {{-- pick the next stop --}}
                 <div data-r-pick hidden>
                     <div class="tw-today" data-r-today>
+                        <div class="tw-daytabs" data-r-daytabs role="tablist" aria-label="Days"></div>
                         <div class="tw-today__top">
-                            <span class="tw-today__day" data-r-day>Day 1</span>
                             <span class="tw-today__where"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-7.5-7-13a7 7 0 0 1 14 0c0 5.5-7 13-7 13z"/><circle cx="12" cy="8" r="2.5"/></svg>Starting from <b data-r-here>town</b></span>
                             <span class="tw-today__left" data-r-left>9 h left today</span>
                         </div>

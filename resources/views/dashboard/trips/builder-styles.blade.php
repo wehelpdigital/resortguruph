@@ -246,6 +246,23 @@
     .tw-other summary { cursor: pointer; font-weight: 700; font-size: .85rem; color: var(--brand); list-style: none; }
     .tw-other__list { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .7rem; }
     .tw-today { position: sticky; top: calc(var(--dh, 64px) + .5rem); z-index: 5; border-radius: 1.1rem; padding: .85rem 1rem; background: var(--ink); color: #fff; margin-bottom: .9rem; box-shadow: 0 18px 36px -24px rgba(11, 27, 43, .8); animation: twIn .45s var(--ease) both; }
+    .tw-daytabs { display: flex; gap: .35rem; overflow-x: auto; scrollbar-width: none; margin: -.15rem 0 .65rem; padding-bottom: .1rem; }
+    .tw-daytab { position: relative; display: inline-flex; align-items: center; gap: .4rem; flex: none; border-radius: .75rem; padding: .38rem .7rem; font-size: .78rem; font-weight: 800; color: #cbd5e1; background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .08); transition: background .2s, color .2s, transform .2s; }
+    .tw-daytab i { width: .55rem; height: .55rem; border-radius: 99px; background: var(--c); }
+    .tw-daytab b { min-width: 1.15rem; height: 1.15rem; border-radius: 99px; display: grid; place-items: center; font-size: .66rem; background: rgba(255, 255, 255, .14); color: #fff; }
+    .tw-daytab:hover:not(:disabled) { background: rgba(255, 255, 255, .14); color: #fff; transform: translateY(-1px); }
+    .tw-daytab.is-on { background: #fff; color: var(--ink); border-color: #fff; }
+    .tw-daytab.is-on b { background: var(--ink); color: var(--sun); }
+    .tw-daytab:disabled { opacity: .4; cursor: not-allowed; }
+    .tw-daytab__ok svg, .tw-daytab__moon svg { width: .85rem; height: .85rem; }
+    .tw-daytab__ok { color: #34d399; display: inline-flex; } .tw-daytab__ok svg { stroke-width: 3; }
+    .tw-daytab__moon { color: #c4b5fd; display: inline-flex; }
+    .tw-daytab.is-on .tw-daytab__ok { color: #059669; } .tw-daytab.is-on .tw-daytab__moon { color: #6d28d9; }
+    .tw-legs .tw-legs__day button { font: inherit; color: inherit; letter-spacing: inherit; text-transform: inherit; display: inline-flex; gap: .4rem; align-items: center; }
+    .tw-legs .tw-legs__day button span { border-radius: 99px; padding: .05rem .45rem; background: #f1f5f9; color: var(--brand); letter-spacing: .04em; }
+    .tw-legs .tw-legs__day button:hover span { background: #e0f2fe; }
+    .tw-endday button.is-chosen { border-color: #34d399; background: #ecfdf5; }
+    .tw-endday button.is-chosen strong::after { content: " · chosen"; color: #047857; font-weight: 700; font-size: .74rem; }
     .tw-today__top { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .9rem; font-size: .86rem; }
     .tw-today__day { border-radius: 99px; background: var(--sun); color: var(--ink); font-weight: 800; padding: .15rem .65rem; font-size: .8rem; }
     .tw-today__where { display: inline-flex; align-items: center; gap: .35rem; color: #cbd5e1; }
