@@ -58,7 +58,29 @@ foreach (array_keys($wanted) as $prov) {
     $cl = $CLUSTER($prov);
     $slug = Str::slug('tourist spots in ' . $prov);
     $existing = DB::table('rg_keywords')->where('slug', $slug)->first();
-    if ($existing && ($existing->notes ?? '') !== 'town-research') { $report[] = "$prov: /$slug already exists (older page), left alone"; continue; }
+    if ($existing && ($existing->notes ?? '') !== 'town-research') {
+        // an older, hand-made page keeps its content; it only gets the directory of the new town guides
+        $old = DB::table('rg_seo_pages')->where('slug', $slug)->first(['id']);
+        $items = [];
+        foreach ($towns[$prov] ?? [] as $tn => $t) {
+            $ts = Str::slug('tourist spots in ' . (strcasecmp($tn, $prov) === 0 ? "$tn Town" : $tn) . ' ' . $prov);
+            $pg = DB::table('rg_seo_pages')->where('slug', $ts)->where('is_published', 1)->first(['id', 'subtitle']);
+            if (!$pg) continue;
+            $hero = json_decode((string) DB::table('rg_content_blocks')->where('owner_type', 'seo_page')->where('owner_id', $pg->id)->where('block_type', 'hero_slider')->value('payload_json'), true);
+            if (!empty($hero['images'][0]['src'])) $items[] = ['title' => 'Tourist spots in ' . $tn, 'url' => '/' . $ts, 'image' => $hero['images'][0]['src'], 'eyebrow' => $prov, 'blurb' => mb_strimwidth((string) $pg->subtitle, 0, 120, '…', 'UTF-8')];
+        }
+        if (!$old || !$items) { $report[] = "$prov: /$slug is an older page, no town guides to add yet"; continue; }
+        $payload = ['heading' => 'Towns and cities in ' . $prov, 'intro' => 'A guide for every town we have covered so far, with its spots, food and how to get there.', 'auto_from_cluster' => '', 'exclude_slug' => $slug, 'max' => 60, 'items' => $items];
+        $block = DB::table('rg_content_blocks')->where('owner_type', 'seo_page')->where('owner_id', $old->id)->where('block_type', 'nearby_destinations')->orderBy('sort_order')->first();
+        if ($apply) {
+            $dir = storage_path('app/content-backups'); @mkdir($dir, 0775, true);
+            file_put_contents($dir . '/province-directory-' . $slug . '-' . date('Ymd-His') . '.json', json_encode($block, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
+            if ($block) DB::table('rg_content_blocks')->where('id', $block->id)->update(['payload_json' => json_encode($payload, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES), 'updated_at' => now()]);
+            else DB::table('rg_content_blocks')->insert(['owner_type' => 'seo_page', 'owner_id' => $old->id, 'sort_order' => (int) DB::table('rg_content_blocks')->where('owner_type', 'seo_page')->where('owner_id', $old->id)->max('sort_order') + 1, 'block_type' => 'nearby_destinations', 'payload_json' => json_encode($payload, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES), 'created_at' => now(), 'updated_at' => now()]);
+        }
+        $report[] = "$prov: /$slug is an older page; " . ($apply ? 'gave it' : 'would give it') . ' a directory of ' . count($items) . ' town guides';
+        continue;
+    }
 
     // the town guides that exist, with their lead photo
     $townPages = [];
