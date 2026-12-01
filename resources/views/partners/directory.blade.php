@@ -67,7 +67,9 @@
             <div class="relative">
                 <div class="absolute -inset-4 bg-gradient-to-tr from-brand-200/50 to-emerald-200/50 rounded-[2rem] blur-2xl" aria-hidden="true"></div>
                 <div class="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl ring-1 ring-black/5 bg-brand-100">
+                    @php $pdShown = []; @endphp
                     @foreach($slides as $i => $s)
+                        @php $pdShown[\App\Support\GuideHtml::photoId('/storage/' . ltrim($s, '/'))] = true; @endphp
                         <img class="pd-slide" src="{{ asset('storage/' . $s) }}" alt="Philippine travel and tourism scene {{ $i + 1 }}" loading="{{ $i === 0 ? 'eager' : 'lazy' }}">
                     @endforeach
                 </div>
@@ -130,8 +132,16 @@
                          data-search="{{ $hay }}"
                          @if($loop->index >= 24) style="display:none" @endif>
                     <div class="w-20 h-20 rounded-xl overflow-hidden shrink-0 shadow-sm bg-slate-100">
-                        @if($p->image_path)
-                            <img src="{{ asset('storage/' . $p->image_path) }}" alt="{{ $p->name }}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        @php
+                            // each photo once on the page: a partner whose picture is already shown gets its icon panel
+                            $pdImg = null;
+                            if ($p->image_path) {
+                                $pdId = \App\Support\GuideHtml::photoId('/storage/' . ltrim($p->image_path, '/'));
+                                if (!isset($pdShown[$pdId])) { $pdShown[$pdId] = true; $pdImg = $p->image_path; }
+                            }
+                        @endphp
+                        @if($pdImg)
+                            <img src="{{ asset('storage/' . $pdImg) }}" alt="{{ $p->name }}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         @else
                             <div class="w-full h-full bg-gradient-to-br {{ $g }} flex items-center justify-center">
                                 <svg class="w-7 h-7 text-white/95" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="{{ $m['icon'] }}"/></svg>

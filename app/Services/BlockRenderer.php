@@ -10,6 +10,9 @@ use Illuminate\Support\Facades\DB;
 
 class BlockRenderer
 {
+    /** Photos already shown on a hub page (hero and cards), so no card repeats one. */
+    private array $hubShown = [];
+
     public function renderFor(string $ownerType, int $ownerId, array $context = []): string
     {
         $blocks = RgContentBlock::forOwner($ownerType, $ownerId);
@@ -3770,6 +3773,9 @@ class BlockRenderer
             if ($rawImage !== '') {
                 $imgUrl = str_starts_with($rawImage, 'http') || str_starts_with($rawImage, '/')
                     ? $rawImage : '/storage/' . ltrim($rawImage, '/');
+                // a photo already on the page (hero, another card) is not repeated
+                $pid = \App\Support\GuideHtml::photoId(preg_replace('~^https?://[^/]+(?=/storage/)~i', '', $imgUrl));
+                if (isset($this->hubShown[$pid])) $imgUrl = ''; else $this->hubShown[$pid] = true;
             }
 
             $out .= '<li class="splide__slide">';
@@ -7104,6 +7110,8 @@ class BlockRenderer
         $cap = !empty($p['title_case']);
         $bgImage = trim((string) ($p['background_image'] ?? ''));
         $bgImageUrl = $bgImage !== '' ? ((str_starts_with($bgImage, 'http') || str_starts_with($bgImage, '/')) ? $bgImage : '/storage/' . ltrim($bgImage, '/')) : '';
+        // the hero's photo is not repeated by the hub cards below
+        if ($bgImageUrl !== '') $this->hubShown[\App\Support\GuideHtml::photoId(preg_replace('~^https?://[^/]+(?=/storage/)~i', '', $bgImageUrl))] = true;
 
         // Optional location search (opt-in via payload `search`). Reuses the
         // destinations typeahead over the hub's location-tagged searchIndex,
@@ -7375,8 +7383,14 @@ class BlockRenderer
         $pin = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11.5A7 7 0 0 1 19 9.5C19 15.4 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg>';
 
         $c = '<a href="#' . $id . '" id="' . $id . '" class="hx-card' . ($lead ? ' hx-card--lead' : '') . '" data-hx-item="' . $this->e(json_encode($data, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE)) . '">';
-        if ($imgs) {
-            $c .= '<span class="hx-card__img"><img src="' . $this->e($imgs[0]) . '" alt="' . $name . '" loading="lazy">';
+        // the card shows the item's first photo that is not already on the page (each photo once)
+        $cardImg = null;
+        foreach ($imgs as $u) {
+            $pid = \App\Support\GuideHtml::photoId($u);
+            if (!isset($this->hubShown[$pid])) { $cardImg = $u; $this->hubShown[$pid] = true; break; }
+        }
+        if ($cardImg !== null) {
+            $c .= '<span class="hx-card__img"><img src="' . $this->e($cardImg) . '" alt="' . $name . '" loading="lazy">';
         } else {
             $c .= '<span class="hx-card__img gh-ph gh-ph--' . (crc32($slug) % 4) . '"><span class="hx-card__emoji" aria-hidden="true">' . ($fallbackIcon !== '' ? $fallbackIcon : '🍽') . '</span>';
         }
