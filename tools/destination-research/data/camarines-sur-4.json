@@ -1,0 +1,848 @@
+[
+  {
+    "psgc": "051731000",
+    "town": "Sagñay",
+    "province": "Camarines Sur",
+    "thin": false,
+    "lede": "Sagñay is a coastal town on Lagonoy Gulf in the Partido district of Camarines Sur, known for Atulayan Island, a white-sand island with a small fishing village and a protected bay. Boats for the island leave from Nato, the town's biggest barangay, a short ride from the highway at Tigaon.",
+    "summary": [
+      "Republic Act 9444 declared Atulayan Island a national tourism zone in 2007, and the bay around it has been a municipal marine protected area since 1993.",
+      "You hire boats to Atulayan from the fishermen at Nato port. Visitors report crossings of about 15 to 45 minutes, depending on the boat and the sea.",
+      "The island has basic facilities: a fishing community, a few sari-sari stores and simple cottages, but no big resort. Bring your own food, water and shade.",
+      "Nato port also has passenger boats across Lagonoy Gulf to Guijalo port in Caramoan.",
+      "The town fiesta is on November 30, the feast of St. Andrew the Apostle."
+    ],
+    "why": "The Partido Development Administration calls Atulayan the only island off mainland Partido with white-sand beaches, and its eastern side has no houses, so you can often have a cove to yourself. Boats for Caramoan also leave from Nato, so the island fits easily into a Caramoan trip.",
+    "when": "Go in the drier months, roughly March to May, when the gulf is usually calmer for the boat ride. November is the town's wettest month, and from about September to November typhoons can keep boats in port.",
+    "where_to_base": "Lodging in Sagñay is limited and simple. Most visitors stay in Naga City or Pili and do Atulayan as a long day trip, or sleep in Tigaon, about 4 km away.",
+    "who": "Beachgoers and island hoppers who are fine with simple facilities, and Caramoan-bound travelers looking for a quieter side trip.",
+    "spots": [
+      {
+        "name": "Atulayan Island",
+        "type": "island",
+        "desc": "A small island in Lagonoy Gulf off the Sagñay coast. It is shaped a little like a snail shell, with several coves of fine, off-white sand. About a hundred households, mostly fishing families, live on one side, while the uninhabited eastern side is quieter. The surrounding Atulayan Bay has been a marine protected area since 1993, set up after illegal fishing cut into the catch of the fishers of Atulayan and Nato.",
+        "tip": "Hire a boat at Nato port in the morning and agree on a pickup time before you leave. Ask your boatman where swimming and snorkeling are allowed inside the protected area.",
+        "photo_query": "Atulayan Island Sagñay Camarines Sur"
+      },
+      {
+        "name": "Nato Beach and Port",
+        "type": "beach",
+        "desc": "Nato is Sagñay's most populous barangay, a fishing community on Lagonoy Gulf with a long shoreline of clear water that deepens gradually. Its pantalan is the jump-off for boats to Atulayan Island and for passenger boats across the gulf to Guijalo port in Caramoan.",
+        "tip": "From Tigaon, a jeepney or tricycle takes about 20 to 30 minutes to the Nato pantalan. Come early, since boats are easier to arrange in the morning.",
+        "photo_query": "Nato Beach Sagñay Camarines Sur"
+      },
+      {
+        "name": "St. Andrew the Apostle Parish Church",
+        "type": "church",
+        "desc": "Sagñay's parish was founded in 1846, the year the town was separated from Albay, and is dedicated to St. Andrew the Apostle. The church in the poblacion is the center of the November 30 fiesta, which is also the date given for the town's founding in 1684.",
+        "tip": "Look in on your way to or from Nato. On November 30 the church and poblacion are at their busiest.",
+        "photo_query": "Sagñay Church St. Andrew Camarines Sur"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Fresh catch from Lagonoy Gulf",
+        "desc": "Nato and Atulayan are fishing villages, so the easiest meal here is fish from the morning boats, grilled at your cottage or on the beach.",
+        "where": "Nato port and Atulayan Island"
+      },
+      {
+        "name": "Gulay na lada (Bicol express)",
+        "desc": "Bicol's best-known dish, siling labuyo chilies cooked in gata (coconut milk). Carinderias across the Partido towns serve it."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of St. Andrew the Apostle",
+        "when": "November 30",
+        "desc": "Sagñay's town fiesta, held on St. Andrew's Day at the parish in the poblacion."
+      }
+    ],
+    "history": {
+      "heading": "An old Albay town on Lagonoy Gulf",
+      "body": "Spanish friars organized Sagñay in the late 17th century, and early records list neighboring Tigaon as one of its sitios in 1701. Like Lagonoy, Sagñay belonged to Albay until 1846, when a decree of Governor-General Narciso Clavería separated it. St. Andrew's parish was founded the same year.\n\nThe modern town looks to the sea. The municipality declared Atulayan Bay a marine protected area in 1993. In 2007 Republic Act 9444 made Atulayan Island a national tourism zone and asked the Department of Tourism and the Partido Development Administration to plan its development while protecting its natural features.",
+      "source": "https://en.wikipedia.org/wiki/Sag%C3%B1ay"
+    },
+    "getting_there": {
+      "intro": "Sagñay is on the Lagonoy Gulf side of Camarines Sur and is reached through Tigaon on the road from Naga and Pili.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Naga",
+          "subtitle": "about 1.5 to 2 hours to Nato",
+          "detail": "Take a bus or van bound for Goa or Lagonoy, get off at Tigaon (1 to 1.5 hours), then ride a jeepney or tricycle to Nato for another 20 to 30 minutes. Jeepneys bound for Nato also leave from Naga."
+        },
+        {
+          "icon": "plane",
+          "title": "By air to Naga Airport in Pili",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "From the airport, catch a bus toward Lagonoy, get off at Tigaon and continue to Nato. Bicol International Airport in Daraga, Albay, is the other option."
+        },
+        {
+          "icon": "boat",
+          "title": "By boat from Nato to Atulayan",
+          "subtitle": "about 15 to 45 minutes",
+          "detail": "There is no regular ferry, so you hire a fishing boat at the port. Check that the boat carries life jackets before you board."
+        }
+      ],
+      "footer": "Jeepneys and tricycles cover the poblacion and Nato. On Atulayan you get around on foot."
+    },
+    "local_tip": "Settle the return time and the full boat rate with the boatman at Nato before you leave, since no regular boat comes back from Atulayan.",
+    "faq": [
+      {
+        "question": "How do I get to Atulayan Island?",
+        "answer": "Go to Nato port in Sagñay, by way of Tigaon from Naga, and hire a boat from the fishermen there. The crossing takes roughly 15 to 45 minutes depending on the boat and the sea."
+      },
+      {
+        "question": "Are there resorts on Atulayan Island?",
+        "answer": "Facilities are basic. The island has a fishing village with sari-sari stores and some simple cottages but no big resort, so bring food, drinking water and shade."
+      },
+      {
+        "question": "Can I go from Sagñay to Caramoan by boat?",
+        "answer": "Yes. Passenger boats from Nato port cross Lagonoy Gulf to Guijalo port in Caramoan. Ask at the port for that day's departures, since they depend on the weather."
+      },
+      {
+        "question": "When is the best time to visit Sagñay?",
+        "answer": "March to May usually brings the calmest seas. Avoid the typhoon months from about September to November, when boats may not sail."
+      },
+      {
+        "question": "Can I see Sagñay on a day trip from Naga?",
+        "answer": "Yes. Leave Naga early, reach Nato by mid-morning, spend a few hours on Atulayan and head back in the afternoon."
+      }
+    ],
+    "tags": ["Islands", "Beaches", "Lagonoy Gulf", "Marine sanctuary", "Island hopping"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sag%C3%B1ay",
+      "https://www.pda.gov.ph/index.php/partido-profile/tourism-profile/sagnay",
+      "https://www.pda.gov.ph/index.php/programs-and-services/nato-port",
+      "https://elibrary.judiciary.gov.ph/thebookshelf/showdocsfriendly/2/21941",
+      "https://agris.fao.org/search/en/records/6474811079cbb2c2c1b916b9",
+      "https://islandhopperphilippines.blogspot.com/2012/08/atulayan-island-sagnay-camarines-sur.html",
+      "https://www.philippinebeaches.org/?p=2567",
+      "https://en.wikivoyage.org/wiki/Camarines_Sur",
+      "https://www.philatlas.com/luzon/r05/camarines-sur/sagnay.html",
+      "https://en.wikipedia.org/wiki/Bicol_Region"
+    ]
+  },
+  {
+    "psgc": "051732000",
+    "town": "San Fernando",
+    "province": "Camarines Sur",
+    "thin": true,
+    "lede": "San Fernando is a small rice-farming town just southwest of Naga City, once a visita of Milaor. Its main sight is the parish church of St. John the Baptist. Nothing much is set up for tourists, so most people see it on a short trip out of Naga.",
+    "summary": [
+      "The town center is about 8 km from Naga City in a straight line, close enough for a quick side trip.",
+      "Rice is the main crop, and the town's fisheries are freshwater: hito, dalag, carp, tilapia and eels. Hat and bag making are local trades.",
+      "The parish church of St. John the Baptist was declared a parish in 1883, and the fiesta falls on June 24.",
+      "There are no developed tourist attractions, so stay in Naga and treat San Fernando as a short stop.",
+      "Mind the name. There are other San Fernandos in Pampanga, La Union and several other provinces, so make sure maps and bookings say Camarines Sur."
+    ],
+    "why": "Come for a look at a quiet farming town on the edge of the Naga area and a parish with an odd origin story. The town is named for a saint whose image was lost while being moved, and St. John the Baptist took his place.",
+    "when": "Visit on June 24 for the fiesta, or in the drier months from about March to May. The town sits close to sea level, so expect wet, muddy roads in the typhoon months from about September to November.",
+    "where_to_base": "Stay in Naga City, which has the nearest hotels and the bus and van terminals.",
+    "who": "Travelers already in Naga who want a short look at rural Camarines Sur.",
+    "spots": [
+      {
+        "name": "St. John the Baptist Parish Church",
+        "type": "church",
+        "desc": "The parish church in Barangay Bonifacio has an arched entrance under a lunette with tracery, paired pilasters, rose windows and a pediment flanked by angels. High on the facade is the Latin line \"Ego Vox Clamantis in Deserto\" (I am the voice crying out in the wilderness). The first chapel was placed under St. Ferdinand, and the town took his name. His image was lost while being moved to the present church and was never found, so the church was dedicated to St. John the Baptist instead.",
+        "tip": "The church is in the poblacion. Go on June 24 to see the town's fiesta.",
+        "photo_query": "San Fernando Church Camarines Sur St. John the Baptist"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Freshwater fish",
+        "desc": "San Fernando's fisheries are inland, so hito (catfish), dalag (mudfish), carp and tilapia from the town are the everyday fish here, not sea fish."
+      },
+      {
+        "name": "Laing",
+        "desc": "Taro leaves cooked in coconut milk with chili, lemongrass and shrimp paste. It is the Bicol staple you will find in carinderias around Naga.",
+        "where": "Carinderias in Naga and nearby towns"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of St. John the Baptist",
+        "when": "June 24",
+        "desc": "The town and parish fiesta, held on the feast of the patron who replaced the lost image of San Fernando."
+      }
+    ],
+    "history": {
+      "heading": "A Milaor visita that lost its saint",
+      "body": "San Fernando was for a long time a barrio and visita of Milaor. A royal decree in the name of Ferdinand VII made it a pueblo on October 2, 1810, and some accounts date its full independence to 1813. The Spanish census of 1818 counted 688 native families and two Spanish-Filipino families.\n\nThe first settlers built a chapel for an image of San Fernando, which gave the town its name. The image went missing when it was being moved to the present church and was never recovered, so St. John the Baptist became the patron. The church was declared a parish in 1883.",
+      "source": "https://theoldchurches.com/?p=4420"
+    },
+    "getting_there": {
+      "intro": "San Fernando lies just southwest of Naga City, the usual base for this part of Camarines Sur.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila to Naga",
+          "subtitle": "about 8 to 10 hours",
+          "detail": "Overnight buses from Manila end at Naga's central terminal. San Fernando is a short local ride from there."
+        },
+        {
+          "icon": "plane",
+          "title": "By air to Naga Airport in Pili",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "The airport is about 22 km from San Fernando. Go through Naga City and continue by local transport."
+        }
+      ],
+      "footer": "Tricycles handle short trips around the poblacion."
+    },
+    "local_tip": "Pair San Fernando with Milaor, its mother town about 5 km away, and you can see both parishes in one short loop from Naga.",
+    "faq": [
+      {
+        "question": "Is San Fernando, Camarines Sur the same as San Fernando, Pampanga or La Union?",
+        "answer": "No. This San Fernando is a small municipality beside Naga City in Camarines Sur. The better-known cities of the same name are in Pampanga and La Union."
+      },
+      {
+        "question": "What is there to see in San Fernando, Camarines Sur?",
+        "answer": "Mostly the parish church of St. John the Baptist and the rice country around the town. There are no developed tourist attractions."
+      },
+      {
+        "question": "When is the San Fernando town fiesta?",
+        "answer": "June 24, the feast of St. John the Baptist."
+      },
+      {
+        "question": "Where should I stay when visiting San Fernando?",
+        "answer": "In Naga City, which is close by and has the nearest hotels and transport terminals."
+      }
+    ],
+    "tags": ["Church", "Rice town", "Day trip from Naga", "Fiesta"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Fernando,_Camarines_Sur",
+      "https://theoldchurches.com/?p=4420",
+      "https://philatlas.com/luzon/r05/camarines-sur/san-fernando.html",
+      "https://en.wikipedia.org/wiki/Laing_(food)",
+      "https://islandhopperphilippines.blogspot.com/2012/08/atulayan-island-sagnay-camarines-sur.html"
+    ]
+  },
+  {
+    "psgc": "051733000",
+    "town": "San Jose",
+    "province": "Camarines Sur",
+    "thin": false,
+    "lede": "San Jose is a Partido town on Lagonoy Gulf, and its coastal barangay of Sabang is the main boat port for Caramoan. Away from the port it has a Spanish-era church and an old main street in the poblacion. Out in the far barangay of Adiangao there is a cave with chains of grottoes.",
+    "summary": [
+      "Sabang port is the usual jump-off for passenger boats to Guijalo port in Caramoan. Most boats leave in the early morning, so many travelers spend the night before in Sabang.",
+      "San Jose is about 55 km from Naga, around 1.5 to 2 hours by bus toward Lagonoy or a little less by van.",
+      "Calle Real in the poblacion has the old municipal hall (begun in 1877), the St. Joseph church and convent, and some Spanish-era houses.",
+      "Adiangao, the town's hilly barangay toward the Caramoan Peninsula, has a cave with grottoes, stalactites and stalagmites.",
+      "The Harana Festival, a February celebration of song first held in 2003, came back in 2023."
+    ],
+    "why": "Most people only pass through for the Caramoan boats, but the poblacion is worth an extra hour. There is an old church with a 1952 Cristo Rey monument, a convent that housed American volunteer soldiers in World War II, and a street of old houses. With a full day, the cave country of Adiangao makes a rougher side trip.",
+    "when": "Boats to Caramoan run most reliably in the drier months, about March to May, when the gulf is calmer. Typhoons from about September to November can cancel crossings. The mid-February Harana Festival and the May 19 fiesta are good reasons to time a visit.",
+    "where_to_base": "Sabang has homestays and small resorts used by travelers catching the early boat to Caramoan. For more choice, stay in Naga and leave before dawn.",
+    "who": "Caramoan-bound travelers, church and heritage walkers, and cave explorers who do not mind a long trip into the back country.",
+    "spots": [
+      {
+        "name": "Sabang Beach and Port",
+        "type": "beach",
+        "desc": "Sabang is the coastal barangay at the tip of San Jose's shoreline, where a river meets Lagonoy Gulf. Its beach is a local favorite, and the wharf at the far end serves passenger boats to Guijalo in Caramoan and other coastal towns, so it is the busiest stop in town for travelers.",
+        "tip": "Be at the port by about 6 in the morning. Most boats to Caramoan leave before noon, and the crossing takes about 2 hours, longer in rough water.",
+        "photo_query": "Sabang Beach San Jose Camarines Sur"
+      },
+      {
+        "name": "Calle Real",
+        "type": "heritage",
+        "desc": "The old main street of the poblacion, once called Rizal Street. It holds the century-old municipal building, the Catholic church and convent, and several Spanish-era houses. Construction of the municipal hall was begun in 1877 by Capitan Municipal Venancio Peñas.",
+        "tip": "Walk it together with the St. Joseph church. Some of the old houses are private homes, so ask before photographing people on their porches.",
+        "photo_query": "Calle Real San Jose Camarines Sur"
+      },
+      {
+        "name": "St. Joseph Parish Church",
+        "type": "church",
+        "desc": "The town's Spanish-era church keeps a list of parish priests from 1813, the year San Jose was founded. In 1952 a Cristo Rey (Christ the King) monument donated by Primitiva Ortiz Obias was inaugurated in the church patio. The convent was a headquarters for American volunteer soldiers during World War II and became a preparatory seminary in 1988.",
+        "tip": "It sits on Calle Real, so see both on one walk. Visit around May 19 for the town fiesta.",
+        "photo_query": "San Jose Church Camarines Sur St. Joseph"
+      },
+      {
+        "name": "Adiangao Cave",
+        "type": "cave",
+        "desc": "Barangay Adiangao lies in the mountainous part of San Jose near the Caramoan Peninsula range, with limestone cliffs above the sea. The cave entrance is on the side of a small hill overlooking the water, and inside is a chain of grottoes with stalactites and stalagmites. The cave also holds guano deposits.",
+        "tip": "Adiangao is far from the poblacion. Take a jeepney from Goa bound for Presentacion, Garchitorena or Caramoan, or a 45 to 60 minute boat ride from Sabang, and hire a local guide before going in.",
+        "photo_query": "Adiangao Cave San Jose Camarines Sur"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Mamihan noodle soup",
+        "desc": "San Jose is known for its mamihan, small shops serving hot noodle soup. A bowl is the usual snack before or after the boat ride.",
+        "where": "Noodle shops near the town center"
+      },
+      {
+        "name": "Biko",
+        "desc": "A sticky rice cake cooked with coconut milk and brown sugar. The town has named it as a possible product for the DTI's One Town, One Product program."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Harana Festival",
+        "when": "February, around February 13 to 14",
+        "desc": "First held on February 13, 2003, the festival celebrates the harana (serenade) and local talent with a float parade and singing contests. It came back in 2023 after years without an edition."
+      },
+      {
+        "name": "Feast of St. Joseph (town fiesta)",
+        "when": "May 19",
+        "desc": "The town fiesta in honor of St. Joseph. May 19, 1813 is also the date given for the town's founding as Patrocinio de San José."
+      }
+    ],
+    "history": {
+      "heading": "Patrocinio, a Lagonoy barrio turned port town",
+      "body": "San Jose began as Danlog, a barrio of Lagonoy, and became a town on May 19, 1813 under the name Patrocinio de San José. Its parish has kept a list of priests from that year, and Capitan Municipal Venancio Peñas started the municipal hall on what is now Calle Real in 1877.\n\nDuring World War II the church convent served as headquarters for American volunteer soldiers, and in 1952 the Cristo Rey monument was raised in the church patio. Today the town's two ports, in Sabang and in Sitio Talisay of Barangay Dolo, serve motorbancas and fishing boats on Lagonoy Gulf.",
+      "source": "https://en.wikipedia.org/wiki/San_Jose,_Camarines_Sur"
+    },
+    "getting_there": {
+      "intro": "San Jose is on the Partido road east of Naga, between Goa and Lagonoy, about 55 km from the city.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Naga",
+          "subtitle": "about 1 to 2 hours",
+          "detail": "Buses bound for Lagonoy pass Pili, Ocampo, Tigaon and Goa and take about 1.5 to 2 hours. Vans are faster, and some run straight to Sabang port."
+        },
+        {
+          "icon": "boat",
+          "title": "By boat from Sabang to Caramoan",
+          "subtitle": "about 2 hours",
+          "detail": "Passenger outriggers leave Sabang for Guijalo port mostly in the early morning. Departures depend on passengers and weather, so confirm the last trip of the day at the port."
+        },
+        {
+          "icon": "plane",
+          "title": "By air to Naga Airport in Pili",
+          "subtitle": "then about 1.5 hours by road",
+          "detail": "From Pili, ride a bus toward Lagonoy and get off at San Jose, or go into Naga for a van to Sabang."
+        }
+      ],
+      "footer": "Jeepneys run between the poblacion and Sabang port, and tricycles and padyak cover short hops."
+    },
+    "local_tip": "If you are heading to Caramoan, sleep in Sabang the night before and take the first boat. Later trips may leave late or not at all if too few passengers show up.",
+    "faq": [
+      {
+        "question": "How do I get from San Jose to Caramoan?",
+        "answer": "Take a passenger boat from Sabang port to Guijalo port in Caramoan, about 2 hours. Boats leave mostly in the early morning, so be at the port by about 6."
+      },
+      {
+        "question": "How far is San Jose from Naga?",
+        "answer": "About 55 km. It takes 1.5 to 2 hours by bus toward Lagonoy, or a little less by van."
+      },
+      {
+        "question": "What is there to do in San Jose besides the port?",
+        "answer": "Walk Calle Real and see the St. Joseph church with its Cristo Rey monument. If you have a full day, make the trip to Adiangao Cave with a local guide."
+      },
+      {
+        "question": "When is the Harana Festival in San Jose?",
+        "answer": "In February, around Valentine's Day. It began on February 13, 2003 and was revived in 2023, so check the town's announcements for each year's dates."
+      },
+      {
+        "question": "Which San Jose is this?",
+        "answer": "Many provinces have a town called San Jose. This one is in the Partido district of Camarines Sur, on Lagonoy Gulf between Goa and Lagonoy."
+      }
+    ],
+    "tags": ["Caramoan gateway", "Beaches", "Heritage street", "Caves", "Harana Festival"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Jose,_Camarines_Sur",
+      "https://en.wikivoyage.org/wiki/San_Jose_(Camarines_Sur)",
+      "https://www.bicolmail.net/single-post/in-partido-area-town-enacts-law-to-achieve-tourism-boost",
+      "https://elgu-san-jose-camarines-sur-news.e.gov.ph/home",
+      "https://www.pda.gov.ph/index.php/partido-profile/tourism-profile/san-jose",
+      "https://en.wikipedia.org/wiki/Adiangao_Cave",
+      "https://en.wikivoyage.org/wiki/Caramoan",
+      "https://en.wikivoyage.org/wiki/Camarines_Sur"
+    ]
+  },
+  {
+    "psgc": "051734000",
+    "town": "Sipocot",
+    "province": "Camarines Sur",
+    "thin": true,
+    "lede": "Sipocot is a highway and railway town in western Camarines Sur and the commercial center for the towns between Naga and Ragay Gulf. It has an old Franciscan parish and a stop on the Bicol commuter train, but few sights for visitors.",
+    "summary": [
+      "Sipocot is on the Maharlika Highway about 38 km by road from Naga, so buses between Manila and Naga pass through it.",
+      "Since November 2025, PNR commuter trains on the Naga to Lupi Viejo line have stopped at Sipocot, with three trips a day in each direction.",
+      "The parish of St. John the Baptist began as a visita of Lupi in 1726, and the town fiesta is on June 24.",
+      "The municipality reaches both San Miguel Bay and Ragay Gulf, but the town center is inland.",
+      "Treat it as a stopover. Naga has far more places to stay and eat."
+    ],
+    "why": "Take the PNR commuter train through the rice country of western Camarines Sur, or stop to see a Franciscan parish that dates from the 18th century. Sipocot is also a practical break on the long drive between Manila and Naga.",
+    "when": "March to May is the driest stretch. Avoid the typhoon months from about September to November, and check the PNR Facebook page on the day you travel, since train times can change without notice.",
+    "where_to_base": "Naga City, about an hour away by road or rail, is the practical base. Sipocot itself has little lodging.",
+    "who": "Train fans, road trippers on the Maharlika Highway and visitors with family in the area.",
+    "spots": [
+      {
+        "name": "St. John the Baptist Parish Church (Sipocot Church)",
+        "type": "church",
+        "desc": "Sipocot became a visita of Lupi in 1726, placed under St. John the Baptist with a church, convent and school, and it became a separate town in the early 1800s. The church in South Centro is cross-shaped, with a mostly plain facade, a balcony and rose window over the entrance, and a dome with a cupola over the crossing.",
+        "tip": "Most Masses are in Bikol, and there is a Sunday evening Mass in Tagalog. Visit on June 24 to catch the fiesta.",
+        "photo_query": "Sipocot Church St. John the Baptist Camarines Sur"
+      },
+      {
+        "name": "Sipocot railway station",
+        "type": "landmark",
+        "desc": "Sipocot is a regular stop on the Philippine National Railways commuter line between Naga and Lupi Viejo, which began service in November 2025 with three trips a day. The train also stops at Pamplona and Libmanan and runs at an easy pace through farmland, a slower and quieter way to see the area than the highway.",
+        "tip": "Check the PNR Facebook page for the day's schedule. The first train leaves Naga before 5 in the morning.",
+        "photo_query": "Sipocot railway station PNR"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Laing",
+        "desc": "Shredded taro leaves simmered in coconut milk with chili and shrimp paste. This Bicol staple is on the menu at carinderias along the highway.",
+        "where": "Carinderias along the Maharlika Highway"
+      },
+      {
+        "name": "Pili nut sweets",
+        "desc": "Bicol grows about 90 percent of the country's pili, and candied or roasted pili is the standard pasalubong from the region.",
+        "where": "Pasalubong shops in Naga"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of St. John the Baptist",
+        "when": "June 24",
+        "desc": "The town fiesta, held on the feast of the parish patron since the parish was founded."
+      }
+    ],
+    "history": {
+      "heading": "From fishing-net visita to highway town",
+      "body": "Sipocot's name is traced to pocot, a kind of fishing net, and the settlement on the river of the same name began as a visita of Lupi in 1726. It became a pueblo and Franciscan curacy in 1801, and by 1804 it had separated from Lupi as an independent town with its own parish of St. John the Baptist.\n\nThe town grew quickly after World War II, when offers of land drew settlers and the population rose from 7,936 in 1946 to 32,650 in 1960. Today it is the commercial center of northwestern Camarines Sur, on both the Maharlika Highway and the PNR line.",
+      "source": "https://theoldchurches.com/?p=4386"
+    },
+    "getting_there": {
+      "intro": "Sipocot is on the Maharlika Highway west of Naga, on the way to Ragay and Quezon province.",
+      "methods": [
+        {
+          "icon": "train",
+          "title": "By PNR train from Naga",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Commuter trains on the Naga to Lupi Viejo line stop at Pamplona, Libmanan and Sipocot, with three trips a day each way."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus or jeepney from Naga",
+          "subtitle": "about 1 hour",
+          "detail": "Buses and jeepneys heading west on the Maharlika Highway pass through Sipocot, about 38 km from Naga."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 7 to 9 hours",
+          "detail": "Bicol-bound buses from Cubao or Pasay run down the Maharlika Highway through Sipocot. Tell the conductor where you are getting off."
+        }
+      ],
+      "footer": "Tricycles and jeepneys serve the poblacion and nearby barangays."
+    },
+    "local_tip": "Take a morning train from Naga to Sipocot and ride back on a highway jeepney, so you see the countryside from both the tracks and the road.",
+    "faq": [
+      {
+        "question": "Is there a train to Sipocot?",
+        "answer": "Yes. Since November 2025 the PNR Naga to Lupi Viejo commuter line has stopped at Sipocot, with three trips a day in each direction. Check the PNR Facebook page for current times."
+      },
+      {
+        "question": "How far is Sipocot from Naga?",
+        "answer": "About 38 km by road, roughly an hour by bus or jeepney, or a bit longer by train."
+      },
+      {
+        "question": "What is there to see in Sipocot?",
+        "answer": "The main sight is the parish church of St. John the Baptist, with roots in 1726. Otherwise the town is mostly a commercial and transport stop."
+      },
+      {
+        "question": "When is the Sipocot town fiesta?",
+        "answer": "June 24, the feast of St. John the Baptist."
+      }
+    ],
+    "tags": ["Train ride", "Church", "Highway stopover", "Fiesta"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sipocot",
+      "https://theoldchurches.com/?p=4386",
+      "https://www.topgear.com.ph/news/motoring-news/pnr-naga-lupi-viejo-route-a6888-20251023",
+      "https://www.philatlas.com/luzon/r05/camarines-sur/sipocot.html",
+      "https://en.wikivoyage.org/wiki/Sipocot",
+      "https://en.wikipedia.org/wiki/Bicol_Region",
+      "https://en.wikipedia.org/wiki/Laing_(food)"
+    ]
+  },
+  {
+    "psgc": "051735000",
+    "town": "Siruma",
+    "province": "Camarines Sur",
+    "thin": false,
+    "lede": "Siruma is a remote coastal town at the northern end of Camarines Sur, facing San Miguel Bay and the Pacific. It has white-sand beaches, a sandbar at low tide and Butawanan Island, all at the end of a long road from Naga. Tourism here is young and run largely by the community.",
+    "summary": [
+      "Siruma is about 3 hours from Naga by land, through Tinambac or Goa. The road has been rough and muddy in the past and jeepney trips are few, so plan ahead.",
+      "The other way in is a motorboat from Tinambac port.",
+      "Guides from the Siruma Community-Based Tourism Workers Association, trained by Partido State University and the DILG in 2022 and 2023, run day tours and two- and three-day packages.",
+      "The community circuits cover beaches, a sandbar, rock formations, caves and waterfalls.",
+      "Facilities are modest. Book a room before you go and ask how to get from the poblacion to the beaches."
+    ],
+    "why": "Few places in Camarines Sur are as remote, and that is the draw: quiet beaches, a sandbar you can walk at low tide, and an island the Partido Development Administration calls an alternative to crowded resorts. Mass tourism has not reached it yet.",
+    "when": "Come in the dry months, about March to May, when the road is in better shape and the sea is calmer for boats. October is the town's wettest month, and typhoons from about September to November can cut the road and keep boats in port.",
+    "where_to_base": "Stay at one of the small beach resorts in town or in the outlying barangays. Book ahead and arrange transfers from the poblacion. Naga City is the last big base on the way in.",
+    "who": "Patient beach lovers and campers who prefer empty shores and simple rooms to resort comforts.",
+    "spots": [
+      {
+        "name": "Butawanan Island",
+        "type": "island",
+        "desc": "An island off Siruma that covers the barangays of Butawanan and San Ramon (Daldagon). The Partido Development Administration describes it as an idyllic alternative to crowded resort islands. It points to the underwater scenery as a draw for divers, and the island's clean water won the town first prize in a district-wide water cleanliness contest. A bill in Congress would make it part of a Siruma Ecotourism Zone.",
+        "tip": "Arrange the boat and a guide in town. Local boatmen know the routes and can tell when the sea is too rough to cross.",
+        "photo_query": "Butawanan Island Siruma Camarines Sur"
+      },
+      {
+        "name": "Siruma View Deck",
+        "type": "viewpoint",
+        "desc": "A hilltop viewing park on the road into Siruma, just before the town proper, looking out over the town and the coast. After the long drive from Naga, it gives you the first wide view of where you are going.",
+        "tip": "Only one road leads to the town proper and you pass the deck on the way in, so time your arrival for daylight and stop there.",
+        "photo_query": "Siruma View Deck Camarines Sur"
+      },
+      {
+        "name": "Angelica Paradise Beach, Pinitan",
+        "type": "beach",
+        "desc": "In Barangay Pinitan, about 20 minutes by car from the town center, a long stretch of white sand is reached by a downhill walk along shaded dirt paths. The water near shore is usually calm and shallow. At low tide a sandbar lets you walk to the far side of the beach, where agoho trees stand in near-even rows and rock formations break up the shore.",
+        "tip": "Go at low tide. The beach is part of a private resort, so message ahead to confirm it is open, and arrange a tricycle or habal-habal from town.",
+        "photo_query": "Angelica Paradise Beach Siruma"
+      },
+      {
+        "name": "St. Anthony of Padua Parish Church",
+        "type": "church",
+        "desc": "Franciscan missionaries set up the church in Siruma in 1687 as a visita of Quipayo, one of the oldest parishes in the Archdiocese of Caceres. It is dedicated to St. Anthony of Padua, and the town fiesta falls on his feast day, June 13.",
+        "tip": "It is in the poblacion, where most tours start, so look in before or after a day on the beaches.",
+        "photo_query": "Siruma Church St. Anthony of Padua Camarines Sur"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Fresh catch from San Miguel Bay",
+        "desc": "Siruma's barangays line San Miguel Bay and the open sea, so the simplest meal is fish or shellfish bought from local fishers and grilled where you are staying."
+      },
+      {
+        "name": "Gulay na lada (Bicol express)",
+        "desc": "Chilies cooked in coconut milk, the dish most people mean when they say Bicolano food. It is a staple in Camarines Sur kitchens."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of St. Anthony of Padua",
+        "when": "June 13",
+        "desc": "The town fiesta of Siruma, held at the parish church in the poblacion."
+      },
+      {
+        "name": "Feast of Nuestra Señora de la Paz y Buenviaje",
+        "when": "Last Sunday of May",
+        "desc": "The fiesta of the parish in Barangay Tandoc, dedicated to Our Lady of Peace and Good Voyage."
+      }
+    ],
+    "history": {
+      "heading": "Named for the red ants of an old island",
+      "body": "Siruma's name is said to come from sirum, a local word for a small red ant. It may trace back to an island called Matandang Siruma, and one story tells of a captain who met a swarm of red ants overnight. The area fell under the old parish of Quipayo, and Franciscans founded a church here as a visita of Quipayo in 1687.\n\nIn 1846 a decree by Governor-General Narciso Clavería placed Siruma under Camarines Norte, but today it is a town in the fourth district of Camarines Sur. In 2022 and 2023, the DILG and Partido State University trained residents in community-based tourism, mapping tour circuits, writing itineraries and putting up signs.",
+      "source": "https://en.wikipedia.org/wiki/Siruma"
+    },
+    "getting_there": {
+      "intro": "Siruma is at the far north of the Partido district, about 45 km from Naga in a straight line but much longer by road.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney from Naga",
+          "subtitle": "about 3 hours, longer after rain",
+          "detail": "Only a few jeepneys run each day between Naga and Siruma, some of them air-conditioned. Reserve a seat a day ahead and ask when the return trip leaves."
+        },
+        {
+          "icon": "boat",
+          "title": "By motorboat from Tinambac",
+          "subtitle": "about 1 to 2 hours",
+          "detail": "Boats leave Tinambac port in the early morning once they have enough passengers, so expect to wait."
+        },
+        {
+          "icon": "car",
+          "title": "By private vehicle via Tinambac or Goa",
+          "subtitle": "about 3 hours from Naga",
+          "detail": "Drive north through Tinambac, or come over from Goa. A vehicle with good clearance helps on the rough stretches."
+        }
+      ],
+      "footer": "Tricycles and habal-habal link the poblacion with Pinitan, Tandoc and the other barangays. Boats are hired for the island."
+    },
+    "local_tip": "Get in touch with the Siruma Community-Based Tourism Workers Association before you travel. Their guides know the circuits and can line up boats and transfers, which saves a lot of waiting once you arrive.",
+    "faq": [
+      {
+        "question": "How do I get to Siruma from Naga?",
+        "answer": "Ride a jeepney from Naga, about 3 hours through Tinambac or Goa and longer after heavy rain, or take a motorboat from Tinambac port. Trips are few, so book your jeepney seat a day ahead."
+      },
+      {
+        "question": "Are there guided tours in Siruma?",
+        "answer": "Yes. The Siruma Community-Based Tourism Workers Association offers a day tour and two- and three-day packages covering beaches, a sandbar, rock formations, caves and waterfalls."
+      },
+      {
+        "question": "When is the best time to visit Siruma?",
+        "answer": "March to May, when the road is drier and the sea is calmer. Avoid the typhoon months from about September to November."
+      },
+      {
+        "question": "Is Siruma good for families?",
+        "answer": "It suits families who are fine with simple facilities. The Pinitan beach has calm, shallow water near shore, but the long, rough trip can wear out small children."
+      }
+    ],
+    "tags": ["Beaches", "Islands", "Sandbar", "Community tourism", "San Miguel Bay"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Siruma",
+      "https://pda.gov.ph/index.php/partido-profile/tourism-profile/siruma",
+      "https://www.bicolmail.net/single-post/a-kiss-of-summer-in-siruma",
+      "https://www.windowseat.ph/?p=14387",
+      "https://issuances-library.senate.gov.ph/sites/default/files/2023-04/3482431659%21.pdf",
+      "https://www.parishph.com/2018/06/st-anthony-of-padua-parish-siruma.html",
+      "https://www.parishph.com/2018/06/nuestra-senora-de-la-paz-y-buenviaje.html",
+      "https://www.philatlas.com/luzon/r05/camarines-sur/siruma.html",
+      "https://en.wikipedia.org/wiki/Bicol_Region"
+    ]
+  },
+  {
+    "psgc": "051736000",
+    "town": "Tigaon",
+    "province": "Camarines Sur",
+    "thin": false,
+    "lede": "Tigaon is a Partido town between Mount Isarog and Lagonoy Gulf, and its upland barangay of Consocep is the eastern way onto the mountain. Up there are forest waterfalls, a hillside resort and the Patag-Patag trail to the summit ridge. Down in the poblacion, travelers change rides for Sagñay and Atulayan Island.",
+    "summary": [
+      "Consocep, at the foot of Mount Isarog inside the protected park, is reached through Barangay Hanawan in Ocampo: about 8 km and 15 to 25 minutes by habal-habal from the highway.",
+      "Kawa-Kawa, Tumaguiti and Bulalacao falls lie along a stairway trail at the old Consocep Mountain Resort. There is no cell signal at the falls.",
+      "Climbers start the Patag-Patag trail from Consocep, a steep climb of 6 to 8 hours to the top that needs a DENR permit and a guide.",
+      "Tigaon is about 43 km from Naga, and buses to Goa, Lagonoy and Caramoan stop in the poblacion.",
+      "The parish of St. Clare of Assisi dates from 1794, and her feast on August 12 is the town fiesta."
+    ],
+    "why": "The Partido Development Administration calls Consocep Tigaon's little Baguio for its cool air all year. In one morning you can swim at a forest waterfall and look out over Lagonoy Gulf. For climbers, the Patag-Patag trail is the quieter, wilder east side of Mount Isarog.",
+    "when": "The falls are fullest in the rainy months, but the trail and the road up are safer in the dry season, roughly March to May. In the wet and typhoon months, landslides can block the steep road to Consocep.",
+    "where_to_base": "Most visitors base in Naga City and do Consocep as a day trip. Hibiscus Camp takes overnight guests only case by case, and Tigaon's poblacion is handy as a stop on the way to Sagñay.",
+    "who": "Day trippers from Naga, families after a cool swim, and hikers who want a harder Isarog route.",
+    "spots": [
+      {
+        "name": "Kawa-Kawa Falls",
+        "type": "waterfall",
+        "desc": "The first and most visited of the Consocep falls at the foot of Mount Isarog. Clear water runs into small pools cut naturally into the rock, and there is a picnic area beside them. A paved trail of steep stairs leads down from the entrance, and the climb back up is the hard part.",
+        "tip": "Register at the entrance, wear insect repellent if you are in shorts, and bring everything you need, since there is no cell signal at the falls. Check before you go that the trail is open.",
+        "photo_query": "Kawa-Kawa Falls Consocep Tigaon"
+      },
+      {
+        "name": "Tumaguiti Falls",
+        "type": "waterfall",
+        "desc": "About ten minutes up a side trail from Kawa-Kawa, this falls drops almost a hundred feet, and the water reaches the bottom as fine spray instead of a single stream. Its name, also spelled Tumagiti, comes from the Bikol word for rain or drizzle. The flow is heavier in the rainy months and lighter in summer.",
+        "tip": "Go early in the day. Skip the trail to the third falls, Bulalacao, which has missing and rusty steps.",
+        "photo_query": "Tumaguiti Falls Tigaon Camarines Sur"
+      },
+      {
+        "name": "Hibiscus Camp",
+        "type": "resort area",
+        "desc": "A mountain resort on the Hanawan to Consocep road, inside Mount Isarog park limits. It has three swimming pools, cottages, a gumamela (hibiscus) garden and views over the lowlands, and visitors pay a small entrance fee.",
+        "tip": "It closes at 5 pm and does not take reservations for overnight stays, so plan it as a day visit.",
+        "photo_query": "Hibiscus Camp Consocep Tigaon"
+      },
+      {
+        "name": "Mount Isarog via the Patag-Patag trail",
+        "type": "mountain",
+        "desc": "The eastern route up Mount Isarog starts at the Consocep base camp. It climbs through forest and a bamboo tunnel and passes a waterfall on the way to Patag-Patag Peak, where you can see Mayon and the crater rim. The name means flat, but the trail is steep, and most groups take 2 days with 6 to 8 hours of hiking to the top.",
+        "tip": "Get a DENR permit and a local guide through an outfitter in Naga, and be ready for limatik (leeches) in the forest.",
+        "photo_query": "Mount Isarog Patag-Patag trail Tigaon"
+      },
+      {
+        "name": "St. Clare of Assisi Parish Church",
+        "type": "church",
+        "desc": "Tigaon's oldest parish was set up in 1794 under Fray Jose de Buensalida, almost a century after the town was recorded as a sitio of Sagñay. The church stands on Aguinaldo Street in the poblacion, and its feast day, August 12, is the town fiesta.",
+        "tip": "The church is a short walk from the bus stops in the poblacion, so you can look in while waiting for a ride.",
+        "photo_query": "Tigaon Church St. Clare of Assisi Camarines Sur"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pinangat",
+        "desc": "Fish or meat wrapped in whole taro leaves and simmered in coconut milk with chili. It is the original Bicol form of the dish better known as laing."
+      },
+      {
+        "name": "Pili nut sweets",
+        "desc": "Bicol supplies most of the country's pili, and candied or roasted pili makes easy pasalubong for the trip home.",
+        "where": "Pasalubong shops in Naga and Pili"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of St. Clare of Assisi",
+        "when": "August 12",
+        "desc": "The town fiesta, held on the feast of the patron of Tigaon's 1794 parish."
+      }
+    ],
+    "history": {
+      "heading": "Named after a riverbank shrub",
+      "body": "According to Fray Marcos de Lisboa's early Bikol dictionary, Tigaon takes its name from tigaw, a riverbank shrub whose crushed leaves were used to stun fish. Records from 1701 list Tigaon as a sitio of Sagñay, and in 1794 it got its own parish under Fray Jose de Buensalida.\n\nThe 1834 eruption of Mayon sent migrants from Albay to Tigaon, and accounts disagree on exactly when it became a separate municipality. Its upland barangay of Consocep lies within Mount Isarog Natural Park, protected under a 2002 proclamation.",
+      "source": "https://en.wikipedia.org/wiki/Tigaon,_Camarines_Sur"
+    },
+    "getting_there": {
+      "intro": "Tigaon is on the highway from Pili to the Partido towns, about 43 km from Naga.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Naga",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Buses and vans bound for Goa, Lagonoy or Caramoan leave Naga's central terminal, pass Pili and Ocampo, and stop in Tigaon's poblacion."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 9 to 11 hours",
+          "detail": "DLTB and Raymond Transportation run air-conditioned buses from Manila that stop at Tigaon's terminal on P.T. Leelin Street."
+        },
+        {
+          "icon": "car",
+          "title": "To Consocep by habal-habal from Hanawan",
+          "subtitle": "about 15 to 25 minutes",
+          "detail": "Get off the bus at Hanawan in Ocampo, where habal-habal drivers wait, and ride about 8 km up a steep, winding road that is mostly cemented."
+        }
+      ],
+      "footer": "The poblacion is small enough to walk, with habal-habal and padyak for short trips. Jeepneys and tricycles continue to Nato in Sagñay."
+    },
+    "local_tip": "Tell your habal-habal driver up front if you want Hibiscus Camp or the falls trail, and agree on a pickup time before he heads back down.",
+    "faq": [
+      {
+        "question": "How do I get to Consocep from Naga?",
+        "answer": "Take a bus or van toward Goa or Lagonoy and get off at Hanawan in Ocampo, about an hour from Naga. From there a habal-habal climbs about 8 km to Consocep in 15 to 25 minutes."
+      },
+      {
+        "question": "Which waterfalls are in Consocep?",
+        "answer": "Kawa-Kawa, Tumaguiti and Bulalacao. Kawa-Kawa is the easiest and safest, Tumaguiti is about ten minutes farther up, and the trail to Bulalacao is in poor repair."
+      },
+      {
+        "question": "Can I climb Mount Isarog from Tigaon?",
+        "answer": "Yes, by the Patag-Patag trail from the Consocep base camp. It is steep, usually done over 2 days, and needs a DENR permit and a guide."
+      },
+      {
+        "question": "Is Consocep good for kids?",
+        "answer": "Kawa-Kawa Falls and the pools at Hibiscus Camp suit families, but the stairway to the falls is steep and toddlers may need to be carried back up."
+      }
+    ],
+    "tags": ["Waterfalls", "Mount Isarog", "Hiking", "Cool climate", "Church"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tigaon,_Camarines_Sur",
+      "https://en.wikivoyage.org/wiki/Tigaon",
+      "https://www.pda.gov.ph/index.php/partido-profile/tourism-profile/tigaon",
+      "https://nagacitydeck.com/2014/04/guide-to-consocep-mountain-resort-falls.html",
+      "https://waypoints.ph/detail_gen_wpt_tumgti.html",
+      "https://www.pinoymountaineer.com/2008/09/mt-isarog-patag-patag-trail-1966.html",
+      "https://en.wikipedia.org/wiki/Mount_Isarog",
+      "https://en.wikipedia.org/wiki/Laing_(food)",
+      "https://en.wikipedia.org/wiki/Bicol_Region"
+    ]
+  },
+  {
+    "psgc": "051737000",
+    "town": "Tinambac",
+    "province": "Camarines Sur",
+    "thin": false,
+    "lede": "Tinambac is a large coconut-farming and fishing town on San Miguel Bay, on the northern side of Mount Isarog. Visitors come for Caloco Beach, a quiet strip of sand with sunsets over the bay, and the town is also the jump-off for boats to Siruma.",
+    "summary": [
+      "Caloco Beach in Barangay Caloco is a municipal beach with fine, light sand and coconut trees, and you are allowed to camp. Facilities are basic and there is no mobile signal.",
+      "The beach faces west across San Miguel Bay, so late afternoon is the time to be there.",
+      "Tinambac is known around the Partido area for good dried and fresh fish.",
+      "The parish church of San Pascual Baylon was built of stone between 1885 and 1893 on a hill in the poblacion, and the fiesta is on May 17.",
+      "Motorboats leave Tinambac port for Siruma, the remote town farther north."
+    ],
+    "why": "At Caloco you can pitch a tent, buy fish and squid straight from local fishers, and watch the sun go down over San Miguel Bay. Add the old stone church on its hill and Tinambac makes an easy overnight from Naga.",
+    "when": "March to May brings the driest weather and the calmest water. Typhoons pass from about September to November, and boats to Siruma may not run when the sea is rough.",
+    "where_to_base": "Camp at Caloco or ask about its simple cottages. The municipality also lists small resorts such as Jacob RR Resort & Recreation and Villa Namoro. For hotels, stay in Naga.",
+    "who": "Campers, beach lovers on a budget and travelers on their way to Siruma.",
+    "spots": [
+      {
+        "name": "Caloco Beach",
+        "type": "beach",
+        "desc": "A beach in Barangay Caloco, owned by the municipal government, with a long stretch of fine, yellowish sand, calm water for swimming and snorkeling, and tall coconut trees for shade. There is little development, so you can pitch a tent and build a small campfire. The shore faces west, so you get sunsets over San Miguel Bay.",
+        "tip": "From the highway turnoff to Caloco, take a habal-habal to Caloco Elementary School and walk about 10 minutes to the shore. Bring your own drinking water.",
+        "photo_query": "Caloco Beach Tinambac Camarines Sur"
+      },
+      {
+        "name": "San Pascual Baylon Parish Church",
+        "type": "church",
+        "desc": "Tinambac's stone church and parish house were built from 1885 to 1893 on a hill in the poblacion. The church has a cross-shaped plan with a dome and cupola over the crossing, a plain facade with a portico, and a single bell tower. Tradition says the image of San Pascual Baylon was found in a cave in 1859.",
+        "tip": "Visit on May 17 for the fiesta, when the celebrations center on the church.",
+        "photo_query": "Tinambac Church San Pascual Baylon Camarines Sur"
+      },
+      {
+        "name": "San Antonio",
+        "type": "viewpoint",
+        "desc": "A barangay featured on the municipality's tourism page. From here you can look across San Miguel Bay and back to the slopes of Mount Isarog.",
+        "tip": "Hire a tricycle or habal-habal in the poblacion and go on a clear morning, before clouds build up on Isarog.",
+        "photo_query": "San Antonio Tinambac San Miguel Bay"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Dried fish",
+        "desc": "Tinambac is known in the Partido area for good dried and fresh fish from San Miguel Bay, so it makes sense to buy some to take home."
+      },
+      {
+        "name": "Arusip (sea grapes)",
+        "desc": "A green seaweed that looks like tiny grapes and is best eaten raw. At Caloco it is sold fresh with the day's fish and squid.",
+        "where": "Caloco Beach"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of San Pascual Baylon",
+        "when": "May 17",
+        "desc": "The town fiesta in honor of St. Paschal Baylon, held at the hilltop parish church."
+      }
+    ],
+    "history": {
+      "heading": "From the Himoragat mission to a stone church on a hill",
+      "body": "Franciscans founded the missions of Himoragat and Manguirin on the Isarog side of the bay in 1701. Spanish records treat Himoragat as separate from Tinambac until the early 1800s. Moro raids destroyed Himoragat in 1796, Tinambac stayed attached to Goa into the 1790s, and around 1817 it got a resident priest.\n\nThe name likely comes from tambac, which Lisboa's early Bikol dictionary defines as a mound of soil placed at the foot of a betel plant. Tradition says the image of San Pascual Baylon was found in a cave in 1859, and the stone church built in his honor went up between 1885 and 1893.",
+      "source": "https://tinambac.gov.ph/history/"
+    },
+    "getting_there": {
+      "intro": "Tinambac is north of Naga on the San Miguel Bay side of Mount Isarog, reached by road through Calabanga.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney or van from Naga",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Jeepneys and vans for Tinambac leave Naga's northbound terminal. For Caloco Beach, ask to be dropped at the road to Barangay Caloco."
+        },
+        {
+          "icon": "boat",
+          "title": "By motorboat to Siruma",
+          "subtitle": "about 1 to 2 hours",
+          "detail": "Boats leave Tinambac port in the early morning once enough passengers have boarded."
+        },
+        {
+          "icon": "plane",
+          "title": "By air to Naga Airport in Pili",
+          "subtitle": "then about 2 hours by road",
+          "detail": "From the airport, go into Naga City and catch a northbound jeepney or van."
+        }
+      ],
+      "footer": "Habal-habal drivers cover the barangays, including the last stretch to Caloco, and tricycles handle the poblacion."
+    },
+    "local_tip": "Buy fish and arusip from the fishers at Caloco in the morning and grill them at your campsite. The beach has few facilities, so bring water and supplies from town.",
+    "faq": [
+      {
+        "question": "Where is Caloco Beach?",
+        "answer": "In Barangay Caloco, Tinambac, on San Miguel Bay. From the highway, take a habal-habal to Caloco Elementary School, then walk about 10 minutes to the beach."
+      },
+      {
+        "question": "Can you camp at Caloco Beach?",
+        "answer": "Yes. Camping is allowed and there are only simple cottages, so bring a tent, drinking water and food."
+      },
+      {
+        "question": "How do I get from Tinambac to Siruma?",
+        "answer": "Take a motorboat from Tinambac port in the early morning, about 1 to 2 hours, or continue north by jeepney on the road."
+      },
+      {
+        "question": "When is the Tinambac fiesta?",
+        "answer": "May 17, the feast of San Pascual Baylon, the town's patron."
+      }
+    ],
+    "tags": ["Beaches", "Camping", "San Miguel Bay", "Sunsets", "Church"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tinambac",
+      "https://tinambac.gov.ph/history/",
+      "https://tinambac.gov.ph/tourism/",
+      "https://theoldchurches.com/?p=4341",
+      "https://itsbicol.blogspot.com/2017/10/taken-from-tinambac.html",
+      "https://albaytv.blogspot.com/2026/04/caloco-beach-soul-soothing-escape-of.html",
+      "https://pda.gov.ph/index.php/partido-profile/tourism-profile/tinambac",
+      "https://www.philatlas.com/luzon/r05/camarines-sur/tinambac.html",
+      "https://www.windowseat.ph/?p=14387"
+    ]
+  }
+]
