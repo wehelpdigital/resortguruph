@@ -724,6 +724,14 @@
         .gx-todo__spots .gh-spots__grid > .gh-spot:last-child:nth-child(3n):not(.gh-spot--lead) { grid-column: span 2; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
         .gx-todo__spots .gh-spots__grid > .gh-spot:last-child:is(:nth-child(3n+2), :nth-child(3n)):not(.gh-spot--lead) .gh-spot__img { aspect-ratio: auto; min-height: 16rem; }
         .gx-todo__spots .gh-spots__grid > .gh-spot:last-child:is(:nth-child(3n+2), :nth-child(3n)):not(.gh-spot--lead) .gh-spot__body { justify-content: center; padding: 1.75rem 2rem; }
+        /* the same for the last photo card when a text-only card (the hero's place) closes the list */
+        .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(even):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) { grid-column: auto; display: flex; }
+        .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(even):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) .gh-spot__img { aspect-ratio: 16 / 10; min-height: 0; }
+        .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(even):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) .gh-spot__body { padding: 1.25rem 1.35rem 1.35rem; justify-content: flex-start; }
+        .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(3n+2):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
+        .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(3n):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) { grid-column: span 2; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+        .gx-todo__spots .gh-spots__grid > .gh-spot:is(:nth-child(3n+2), :nth-child(3n)):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) .gh-spot__img { aspect-ratio: auto; min-height: 16rem; }
+        .gx-todo__spots .gh-spots__grid > .gh-spot:is(:nth-child(3n+2), :nth-child(3n)):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) .gh-spot__body { justify-content: center; padding: 1.75rem 2rem; }
     }
 
     .gx-glance { columns: 1; column-gap: 1rem; }

@@ -414,7 +414,8 @@ class GuideHtml
         $pictured = array_values(array_filter($cards, fn ($c) => $c['src'] === '' && $c['pictured']));
         $missing = count($cards) - count($shown) - count($pictured);
         if ($missing > 0) {
-            $have = array_map(fn ($c) => self::nameKey($c['name']), $shown);
+            // every place on the list counts, with or without a photo, so the library cannot add it again
+            $have = array_map(fn ($c) => self::nameKey($c['name']), $cards);
             foreach (self::areaSpots($place, $have, min($missing, 8)) as $alt) $shown[] = $alt;
         }
         // the place in the hero photo keeps its card, text only, after the photo cards
@@ -486,6 +487,11 @@ class GuideHtml
             if (!$near) continue;
             $k = self::nameKey((string) $s->name);
             if ($k === '' || isset($have[$k])) continue;
+            // "Crisologo Museum and Syquia Mansion" when "Crisologo Museum" is already listed
+            foreach (array_keys($have) as $hk) {
+                $hk = (string) $hk;
+                if (mb_strlen($hk) >= 8 && (str_contains(' ' . $k . ' ', ' ' . $hk . ' ') || str_contains(' ' . $hk . ' ', ' ' . $k . ' '))) continue 2;
+            }
             $src = '/storage/' . ltrim((string) $s->path, '/');
             if (preg_match('~/rg-media/(destinations|food-locations)/~', $src) || !self::usable($src) || !self::claim($src)) continue;
             $have[$k] = true;
