@@ -1,0 +1,1110 @@
+[
+  {
+    "psgc": "061910000",
+    "town": "Panitan",
+    "province": "Capiz",
+    "thin": true,
+    "lede": "Panitan is a quiet farming town on the Tabuc River, about 16 km south of Roxas City, whose main landmark is the parish church of St. Lawrence the Deacon. It works as a short stop on a day of driving around Capiz rather than a destination of its own.",
+    "summary": [
+      "The main sight is St. Lawrence the Deacon Parish Church in the poblacion, a parish since 1806.",
+      "The town fiesta peaks on August 10, the feast of St. Lawrence, with an awards night called Pagpasidungog for townspeople who brought honor to Panitan.",
+      "Timpas Lake, a private lake in Barangay Timpas that used to draw picnickers, has been closed to the public since Typhoon Yolanda damaged it in 2013.",
+      "Roxas City is about 16 km away, so most visitors come for an hour or two and sleep in the city.",
+      "There are very few lodgings or tourist services in town."
+    ],
+    "why": "Panitan suits travelers who collect old parish churches: the facade carries a winged figure of the Holy Spirit and images of the Sacred Heart and the Immaculate Heart under the Greek letters alpha and omega. It is an easy add-on to a loop through the inland towns of Capiz.",
+    "when": "February to April are the driest months and the easiest for road trips; early August brings the fiesta. Rain is heaviest from June to December, peaking around October.",
+    "where_to_base": "Stay in Roxas City, which has the hotels, restaurants and transport terminals. Panitan has very few places to stay.",
+    "who": "Church and heritage travelers ticking off old Capiz parishes, and people visiting family in town.",
+    "spots": [
+      {
+        "name": "St. Lawrence the Deacon Parish Church",
+        "type": "church",
+        "desc": "The church began around 1802 as a visita of Panay and was made a parish by the Augustinians in 1806, with Fr. Luis Ortega as its first parish priest a year later. Its facade has pilasters ending in gable peaks, a pointed-arch main door, an oculus with a winged figure of the Holy Spirit, and images of the Sacred Heart of Jesus and the Immaculate Heart of Mary under alpha and omega. Bas-relief cherubs decorate the side wall below the belfry.",
+        "tip": "It faces the plaza in the poblacion; come around the August 10 feast to see it dressed for the fiesta, and dress modestly if a Mass is on.",
+        "photo_query": "Panitan Church Capiz St. Lawrence the Deacon"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Bulad (dried fish)",
+        "desc": "Dried fish is one of the main products of Capiz, sold in many varieties. Panitan has no signature dish of its own, so most visitors pick up bulad in Roxas City on the way home.",
+        "where": "Banica Dried Fish Center, Roxas City"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of St. Lawrence and Pagpasidungog",
+        "when": "Early August, peaking on August 10",
+        "desc": "The town fiesta honors St. Lawrence the Deacon. Its Pagpasidungog, from the word dungog or honor, is an awards night for Paniteños whose work brought pride to the town."
+      }
+    ],
+    "history": {
+      "heading": "From Ipiong to Panitan",
+      "body": "Before and during early Spanish rule the settlement on the Tabuc River was known as Ipiong or Ypiong. Local accounts differ on the present name: one ties it to stripping tree bark for firewood, another to a local fish called apnit whose name was garbled in Spanish records. Its church began around 1802 as a visita of Panay and became a parish under the Augustinians in 1806.\n\nIn 1936 Antonio and Candida Belo donated 50 hectares in Barangay Timpas as a training ground for the Philippine Army, and the camp still trains reservists and ROTC cadets from across the province. During the Japanese occupation, families in town kept the emergency notes that guerrilla governments printed in Iloilo and Negros; a set kept by the Diva family of Barangay Agkilo is now recorded as local heritage.",
+      "source": "https://en.wikipedia.org/wiki/Panitan"
+    },
+    "getting_there": {
+      "intro": "Panitan is about 16 km from Roxas City, the nearest airport and bus hub.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney or van from Roxas City",
+          "subtitle": "30 to 45 minutes",
+          "detail": "Jeepneys and vans link Roxas City with the towns of the province through the day; get off at the plaza by the church."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Roxas City",
+          "subtitle": "about 30 minutes",
+          "detail": "A car lets you combine Panitan with Pontevedra or the inland towns of Sigma and Dao in one day."
+        }
+      ],
+      "footer": "The church and plaza are walkable; tricycles cover the barangays."
+    },
+    "local_tip": "Do not plan around Timpas Lake; it is private and has stayed closed since Yolanda. Treat Panitan as a church stop on a wider Capiz loop instead.",
+    "faq": [
+      {
+        "question": "Is there anything to see in Panitan, Capiz?",
+        "answer": "The main sight is St. Lawrence the Deacon Parish Church, a parish since 1806. It is a short stop, best combined with Roxas City or the nearby towns."
+      },
+      {
+        "question": "Is Timpas Lake open to visitors?",
+        "answer": "No. The privately owned lake in Barangay Timpas closed to the public after Typhoon Yolanda damaged its structures. The owner has talked about reopening it, so ask locally before going."
+      },
+      {
+        "question": "When is the Panitan town fiesta?",
+        "answer": "In early August, peaking on August 10, the feast of St. Lawrence, with the Pagpasidungog awards for outstanding townspeople."
+      },
+      {
+        "question": "How far is Panitan from Roxas City?",
+        "answer": "About 16 km, or 30 to 45 minutes by jeepney, van or car."
+      }
+    ],
+    "tags": ["Churches", "Town fiesta", "Day trip from Roxas City", "Capiz heritage"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Panitan",
+      "https://theoldchurches.com/?p=3340",
+      "https://cmpg.upv.edu.ph/heritage-location/capiz/panitan/",
+      "https://cmpg.upv.edu.ph/?p=7472",
+      "https://capturecapiz.github.io/capturecapiz/f-panitan.html",
+      "https://thenewstoday.info/2010/07/29/panitan.fiesta.set.august.7.10.html",
+      "https://en.wikipedia.org/wiki/Capiz"
+    ]
+  },
+  {
+    "psgc": "061911000",
+    "town": "Pilar",
+    "province": "Capiz",
+    "thin": false,
+    "lede": "Pilar is a coastal town on Pilar Bay in eastern Capiz, about 51 km by road from Roxas City, known for the hilltop Agtalin Shrine, the caves and white rock of Balisong Hill, and waterfalls in its upland barangays. It is the most varied side trip from the capital for travelers who like pilgrimage sites, history and short hikes.",
+    "summary": [
+      "The Agtalin Shrine in Barangay Dulangan is a giant statue of Our Lady of the Miraculous Medal on a hill above Pilar Bay, reached by a long flight of steps.",
+      "Balisong Hill and Cave, between Barangays San Esteban and Natividad, mark a fight against Spanish soldiers during the Revolution; register at the municipal tourism office and take a guide.",
+      "Hinulugan Falls in Barangay Tabun-acan and Kawa-kawa Falls in San Silvestre are short treks inland.",
+      "Casanayan is a fishing village with a long gray-sand beach, makers of patis and ginamos, and the preserved remains of a woman locals call Lola Bebe.",
+      "Roxas City is the practical base; give Pilar a full day."
+    ],
+    "why": "Few Capiz towns pack this much into one municipality: a pilgrimage hill, revolutionary history, karst caves, waterfalls and a calm bay lined with fishing villages. It also sees far fewer visitors than the capital, so the beaches and trails are usually quiet.",
+    "when": "Go from February to May, when rain is lightest and the trails to the caves and falls are drier, and skip the falls after heavy rain. The Tagbu-an Festival falls on Trinity Sunday, usually late May or June, and the Battle of Balisong is reenacted every May.",
+    "where_to_base": "Most visitors stay in Roxas City and come over for the day. Pilar has a handful of small beach resorts on the bay if you want to sleep by the water; check recent reviews before booking.",
+    "who": "Pilgrims, history buffs, hikers and cavers who are fine with simple facilities.",
+    "spots": [
+      {
+        "name": "Agtalin Shrine",
+        "type": "landmark",
+        "desc": "A towering statue of Our Lady of the Miraculous Medal stands on Agtalin Hill in Barangay Dulangan, built above a chapel and facing the coast of Pilar Bay. Local accounts tie it to a Roxas City teenager who recovered from a serious illness after dreaming of the Virgin, and it was blessed in 1993. Devotees climb the stairs for a Mass on the first Saturday of every month.",
+        "tip": "Bring water and climb in the early morning or late afternoon, since the steps are steep and exposed; first Saturdays are the busiest days.",
+        "photo_query": "Agtalin Shrine Pilar Capiz"
+      },
+      {
+        "name": "Balisong Hill and Cave",
+        "type": "cave",
+        "desc": "A forested hill of white, marble-like rock between Barangays San Esteban and Natividad, with caves at its base that hold untouched karst formations. Pilareños fought Spanish soldiers here during the Revolution, and the cave is remembered as the resting place of the fallen; a cannon from the battle now sits on a concrete base. The hilltop gives a wide view over the town.",
+        "tip": "Stop at the Pilar tourism office first for a guide, wear shoes with grip and bring a headlamp for the cave.",
+        "photo_query": "Balisong Cave Pilar Capiz"
+      },
+      {
+        "name": "Hinulugan Falls",
+        "type": "waterfall",
+        "desc": "A segmented waterfall about 12.8 meters high in Barangay Tabun-acan, dropping over rock tiers into shaded pools that are good for a swim. The walk in takes about 20 to 30 minutes through trees and farmland.",
+        "tip": "Expect a small environmental fee and skip it after heavy rain; the Alfa Vill grape farm in the same barangay has offered grape picking in its greenhouses since at least 2024, so ask whether it is open the day you go.",
+        "photo_query": "Hinulugan Falls Pilar Capiz"
+      },
+      {
+        "name": "Kawa-kawa Falls",
+        "type": "waterfall",
+        "desc": "In Barangay San Silvestre, near the boundary with Tabun-acan, the water drops into a round basin of solid rock shaped like a kawa, the big cooking cauldron. The pool is about 15 feet deep and roughly 10 meters across, about 1.5 km from the barangay proper.",
+        "tip": "The basin is deep, so non-swimmers should stay at the edge; go with someone from the barangay who knows the trail.",
+        "photo_query": "Kawa-kawa Falls Pilar Capiz"
+      },
+      {
+        "name": "Casanayan Beach",
+        "type": "beach",
+        "desc": "Casanayan is a fishing village about 3 km off the highway with a long, palm-lined beach of fine gray sand. Households here make patis (fish sauce) and ginamos, and the descendants of Maria de Juan Basañes, known as Lola Bebe, keep her preserved remains for visitors to view.",
+        "tip": "Ask the family before viewing Lola Bebe and keep the visit respectful; buy ginamos straight from the makers.",
+        "photo_query": "Casanayan Beach Pilar Capiz"
+      },
+      {
+        "name": "Pilar Bay beaches",
+        "type": "beach",
+        "desc": "Pilar Bay curves along about ten barangays from Dulangan to Casanayan, with calm water that suits sunrise and sunset walks. Beaches such as Dayhagan and Bang-o are small and uncrowded, used mostly by local families on weekends.",
+        "tip": "Facilities are basic and lifeguards are rare, so bring your own food and swim close to shore.",
+        "photo_query": "Pilar Bay beach Capiz"
+      },
+      {
+        "name": "Tucad Reef",
+        "type": "island",
+        "desc": "A four-hectare submerged islet of shells, coral and sand about 10 km off the Pilar Bay shoreline that rises above the water only at low tide. On a clear day the mountains of Masbate show on the horizon.",
+        "tip": "Hire a pumpboat on the bay and time the trip with low tide; there is no shade, so bring a hat and water.",
+        "photo_query": "Tucad Reef Pilar Capiz"
+      },
+      {
+        "name": "Most Holy Trinity Parish Church",
+        "type": "church",
+        "desc": "Pilar's church served as a visita of Panay and later of other parishes before it became a parish on May 19, 1865, under the Most Holy Trinity. The facade pairs white trim with deep red walls, three rose windows in the pediment stand for the Trinity, and the bell tower turns octagonal at the belfry. A wooden image of the Holy Trinity on the altar is said to have washed ashore from a galleon attacked by the British in 1762.",
+        "tip": "It is in the poblacion; Trinity Sunday, during the Tagbu-an Festival, is the busiest day.",
+        "photo_query": "Most Holy Trinity Church Pilar Capiz"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Ginamos and patis",
+        "desc": "Casanayan, Pilar's fishing village, is known for making ginamos, a fermented fish or shrimp paste, and patis, the fish sauce drawn from the same process.",
+        "where": "Households in Casanayan"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Tagbu-an Festival",
+        "when": "Trinity Sunday, usually late May or June",
+        "desc": "Tagbu-an means to meet or gather. The fiesta of the Most Holy Trinity brings street dancing, food fairs, cultural shows and community rituals of thanksgiving."
+      },
+      {
+        "name": "Battle of Balisong reenactment",
+        "when": "May",
+        "desc": "Residents stage a dramatization of the fight against Spanish soldiers on Balisong Hill, and people come from outside town to watch."
+      },
+      {
+        "name": "Feast of Nuestra Señora del Pilar",
+        "when": "October 12",
+        "desc": "The town's namesake patroness has been honored on her feast day since 1983."
+      }
+    ],
+    "history": {
+      "heading": "Sibala, Our Lady of the Pillar and Balisong",
+      "body": "The coastal settlement was first called Sibala, after the river that runs through it. Spanish forces took it in 1570 and kept a garrison there, and in the 18th century it was renamed for its patroness, Nuestra Señora del Pilar. The parish of the Most Holy Trinity was created on May 19, 1865, and Fr. Faustino Muñoz, its first parish priest from 1870, built an early church of modest materials.\n\nPilar was a center of resistance during the Revolution. Local fighters battled Spanish troops on Balisong Hill, and on December 3, 1898, revolutionary forces including Teresa Magbanua won a fight at Mount Yating in Pilar. In 1949 part of the town was separated to form the new municipality of President Roxas.",
+      "source": "https://en.wikipedia.org/wiki/Pilar,_Capiz"
+    },
+    "getting_there": {
+      "intro": "Pilar is about 51 km by road from Roxas City, the nearest airport and bus hub.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney or van from Roxas City",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Public jeepneys and vans run from Roxas City to Pilar along the eastern road through Pontevedra and President Roxas; ask at the terminal for the next trip."
+        },
+        {
+          "icon": "car",
+          "title": "By hired car or van",
+          "subtitle": "about 1 hour",
+          "detail": "A hired vehicle is the easiest way to see the shrine, the falls and Casanayan in one day, since they sit in different barangays."
+        }
+      ],
+      "footer": "Tricycles and habal-habal reach the barangays; arrange your ride back before heading out to the falls."
+    },
+    "local_tip": "Contact the Pilar municipal tourism office before going to Balisong or the falls; they can line up a guide and tell you whether the trails are passable.",
+    "faq": [
+      {
+        "question": "How far is Pilar from Roxas City?",
+        "answer": "About 51 km by road, roughly 1 to 1.5 hours by jeepney or van, or about an hour by car."
+      },
+      {
+        "question": "What is the Agtalin Shrine?",
+        "answer": "A giant statue of Our Lady of the Miraculous Medal on Agtalin Hill in Barangay Dulangan, blessed in 1993. A long stairway leads up to it, and a Mass is held there on the first Saturday of each month."
+      },
+      {
+        "question": "Can you go inside Balisong Cave?",
+        "answer": "Yes, with a guide. Register at the Pilar tourism office first, wear good shoes and bring a headlamp."
+      },
+      {
+        "question": "How many days do I need in Pilar?",
+        "answer": "One full day covers the Agtalin Shrine, Hinulugan Falls and Casanayan. Add a second day for Balisong Cave and a low-tide boat trip to Tucad Reef."
+      },
+      {
+        "question": "Is this the same Pilar as the one in Bohol or Sorsogon?",
+        "answer": "No. This Pilar is in Capiz on Panay Island. Other towns named Pilar are in Abra, Bataan, Bohol, Cebu, Sorsogon and Surigao del Norte."
+      }
+    ],
+    "tags": ["Pilgrimage", "Caves", "Waterfalls", "Beaches", "Revolution history"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pilar,_Capiz",
+      "https://theoldchurches.com/?p=3428",
+      "https://enchantingpilarcapiz.blogspot.com/2017/04/agtalin-shrine-beginning.html",
+      "https://enchantingpilarcapiz.blogspot.com/2020/12/balisong-cave-memory-of-history-that.html",
+      "https://enchantingpilarcapiz.blogspot.com/2017/04/culture.html",
+      "https://www.vigattintourism.com/tourism/articles/Pilar-Places-You-Must-See",
+      "https://kasadyahansacapiz17.blogspot.com/2016/02/municipality-of-pilar-capiz.html",
+      "https://cmpg.upv.edu.ph/heritage-location/capiz/pilar/",
+      "https://repository.capsu.edu.ph/handle/123456789/221",
+      "https://capturecapiz.github.io/capturecapiz/1-agtalin.html",
+      "https://capturecapiz.github.io/capturecapiz/1-hinulugan.html",
+      "https://capturecapiz.github.io/capturecapiz/1-kawa.html",
+      "https://capturecapiz.github.io/capturecapiz/1-pilar.html",
+      "https://capturecapiz.github.io/capturecapiz/f-pilar.html",
+      "https://en.wikipedia.org/wiki/Battle_of_Barrio_Yating",
+      "https://mirror.pia.gov.ph/features/2024/02/02/capiz-vineyard-gives-visitors-the-grape-escape-theyll-never-forget"
+    ]
+  },
+  {
+    "psgc": "061912000",
+    "town": "Pontevedra",
+    "province": "Capiz",
+    "thin": true,
+    "lede": "Pontevedra is a farming and fishpond town about 19 km from Roxas City, known as the mud crab capital of Capiz and home to a 60-hectare mangrove bird sanctuary in Barangay Gabuc. Visitors come for crabs at the market, waterbirds in the wetland and the Guyum-Guyuman Festival every May 15.",
+    "summary": [
+      "Pontevedra's ponds and rivers produce alimango, the native mud crab, and the public market is the place to buy them fresh.",
+      "Gabuc Bird Sanctuary, protected since 2011, shelters migratory and resident waterbirds; a 2023 count recorded 38 species.",
+      "St. Isidore the Farmer Church, the parish since 1878, was dedicated in its present form in 2023.",
+      "The Guyum-Guyuman Festival on May 15 reenacts old barter trade and holds a river parade called Subay sa Suba.",
+      "This Pontevedra is on Panay, not the town of the same name in Negros Occidental."
+    ],
+    "why": "Pontevedra makes a good half day for seafood lovers and birders: buy crabs at the market, then watch egrets and ducks feed on the Gabuc mudflats. It is close enough to Roxas City to pair with Panay Church on the same trip.",
+    "when": "Migratory waterbirds winter in Philippine wetlands from about September to March, the best window for Gabuc; February to April are the driest months for getting around. May 15 is fiesta day.",
+    "where_to_base": "Stay in Roxas City, about 30 to 45 minutes away. Pontevedra has very few places for visitors to sleep.",
+    "who": "Seafood buyers, birdwatchers and travelers touring the east-side towns of Panay and Pontevedra.",
+    "spots": [
+      {
+        "name": "Gabuc Bird Sanctuary",
+        "type": "park",
+        "desc": "About 60 hectares of mangroves, mudflats and tidal channels in Barangay Gabuc, protected as a bird sanctuary and mangrove area since 2011. A 2023 census recorded 38 species and more than 1,000 birds, including the Philippine duck and the Chinese egret. DENR in Capiz has been assessing the wetland for possible listing under the Ramsar Convention.",
+        "tip": "Go in the early morning with binoculars, and coordinate with the barangay or municipal office first, since fish wardens look after the area.",
+        "photo_query": "Gabuc Bird Sanctuary Pontevedra Capiz"
+      },
+      {
+        "name": "St. Isidore the Farmer Parish Church",
+        "type": "church",
+        "desc": "Fr. Gregorio Hermida founded the parish in 1878 and named the town after his hometown in Spain. The present church, dedicated on September 2, 2023, has three doorways with small porticoes, a pediment with the enthroned patron flanked by niches, and twin bell towers with statues of saints at their bases.",
+        "tip": "It is in the poblacion; the May 15 feast of San Isidro is the liveliest time to visit.",
+        "photo_query": "St. Isidore the Farmer Church Pontevedra Capiz"
+      },
+      {
+        "name": "Pontevedra Public Market",
+        "type": "market",
+        "desc": "Vendors sell live mud crabs from the town's ponds alongside other pond fish and prawns. Traders say they send seafood daily to restaurants in Iloilo and Boracay.",
+        "tip": "Come in the morning for the best choice and bring a cooler with ice if you are driving back to Roxas City.",
+        "photo_query": "Pontevedra Capiz market mud crabs"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Alimango (mud crab)",
+        "desc": "The native mud crab is Pontevedra's pride, raised in ponds and rivers and served on special occasions. Locals grade crabs by weight, fat and the shape of the belly.",
+        "where": "Pontevedra Public Market"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Guyum-Guyuman Festival",
+        "when": "May 15",
+        "desc": "Named after Caguyuman, the town's other name, it falls on the feast of San Isidro Labrador and features reenactments of ancient barter trading, the Subay sa Suba river parade and street dancing."
+      }
+    ],
+    "history": {
+      "heading": "A Spanish friar's hometown on the Agbalo River",
+      "body": "Pontevedra began as part of the town of Panay. Its settlement was organized in present-day Barangay Sublangon in 1853, became a town three years later, and in 1859 moved to the banks of the Agbalo River. Fr. Gregorio Hermida, who founded the parish in 1878, named it after his hometown of Pontevedra in Galicia, Spain.\n\nThe town also goes by Caguyuman, the name its festival recalls. Today it is a farming and aquaculture town of about 52,000 people, best known for its mud crabs, and its Gabuc wetland has been protected as a bird sanctuary since 2011.",
+      "source": "https://www.theoldchurches.com/?p=3350"
+    },
+    "getting_there": {
+      "intro": "Pontevedra is about 19 km from Roxas City, the nearest airport and bus hub.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney or van from Roxas City",
+          "subtitle": "30 to 45 minutes",
+          "detail": "Jeepneys and vans on the eastern road toward President Roxas and Pilar pass through Pontevedra; get off at the poblacion."
+        },
+        {
+          "icon": "car",
+          "title": "By car",
+          "subtitle": "about 30 minutes",
+          "detail": "Combine it with Santa Monica Church in Panay, about 9 km away, for a half-day loop."
+        }
+      ],
+      "footer": "Tricycles reach Gabuc and the other barangays from the poblacion."
+    },
+    "local_tip": "Pick crabs that feel heavy for their size; locals judge them by weight, fat and the shape of the belly, and the vendors will help you choose.",
+    "faq": [
+      {
+        "question": "Why is Pontevedra called the mud crab capital of Capiz?",
+        "answer": "Its ponds and rivers produce much of the province's native mud crab, and market vendors supply restaurants as far as Iloilo and Boracay."
+      },
+      {
+        "question": "Where is the Gabuc Bird Sanctuary?",
+        "answer": "In Barangay Gabuc, Pontevedra. It covers about 60 hectares of mangroves and mudflats and is best visited early in the morning, after checking in with the barangay or municipal office."
+      },
+      {
+        "question": "When is the Guyum-Guyuman Festival?",
+        "answer": "Every May 15, the feast of San Isidro Labrador, with barter-trade reenactments, a river parade and street dancing."
+      },
+      {
+        "question": "Is this the same as Pontevedra in Negros Occidental?",
+        "answer": "No. This Pontevedra is in Capiz on Panay Island, about 19 km from Roxas City."
+      }
+    ],
+    "tags": ["Mud crabs", "Birdwatching", "Mangroves", "Town fiesta"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pontevedra,_Capiz",
+      "https://www.theoldchurches.com/?p=3350",
+      "https://cmpg.upv.edu.ph/heritage-location/capiz/pontevedra/",
+      "https://cmpg.upv.edu.ph/heritage/gabuc-bird-sanctuary/",
+      "https://pia.gov.ph/denr-eyes-capiz-wetland-for-ramsar-list",
+      "https://capturecapiz.github.io/capturecapiz/f-pontevedra.html",
+      "https://traveling-up.com/travel-guide-capiz",
+      "https://www.philatlas.com/visayas/r06/capiz/pontevedra.html"
+    ]
+  },
+  {
+    "psgc": "061913000",
+    "town": "President Roxas",
+    "province": "Capiz",
+    "thin": false,
+    "lede": "President Roxas is a farming and fishing town between Pontevedra and Pilar, about 37 km from Roxas City, carved out of Pilar in 1949 and named after President Manuel Roxas. Its draws are Liktinon Falls, a hard boulder-hopping trek in Barangay Bayuyan, and a bamboo walkway through the mangroves of Madulano.",
+    "summary": [
+      "Liktinon Falls in Barangay Bayuyan is reached by crossing streams and climbing over a field of large boulders; hire a local guide.",
+      "Madulano Mangrove Aquamarine Park has a bamboo bridge through a dense mangrove forest, and the barangay is known for puyoy eel and tamilok.",
+      "The fiesta of St. Joseph the Worker runs around May 1 with the Sinaot street-dancing festival.",
+      "Roxas City is about 37 km away, so most people come for the day.",
+      "The old town of Aranguel, organized by Augustinians in 1704, lives on as a barangay name."
+    ],
+    "why": "President Roxas rewards travelers who want a proper outdoor day: Liktinon has one of the tougher waterfall approaches in Capiz, and Madulano shows how a coastal barangay protects and lives off its mangroves. The town is also home to the Ginahod Tribe, a drum group founded in 1978 that plays at festivals around the region.",
+    "when": "Go to Liktinon only in dry weather, ideally February to May; the trail follows the riverbed, and rain makes the boulders slippery and raises the risk of flash floods. Late April to early May brings the fiesta and Sinaot.",
+    "where_to_base": "Roxas City is the usual base. Pilar and Pontevedra are close by if you are touring the east side of the province.",
+    "who": "Fit hikers, mangrove and food explorers, and festival goers.",
+    "spots": [
+      {
+        "name": "Liktinon Falls",
+        "type": "waterfall",
+        "desc": "A series of short cascades in Barangay Bayuyan, with a main drop of about 15 feet into a deep catch basin and a second, prettier fall up a difficult ledge. The name comes from liktin, Hiligaynon for to jump, which fits the boulder-hopping needed to get there. The trail starts flat, crosses brooks and ends on a field of large boulders, and can take an hour or more.",
+        "tip": "Hire a local guide in Bayuyan, wear shoes with grip and bring plenty of drinking water.",
+        "photo_query": "Liktinon Falls President Roxas Capiz"
+      },
+      {
+        "name": "Madulano Mangrove Aquamarine Park",
+        "type": "park",
+        "desc": "A community-led eco-tourism site in Barangay Madulano, where a bamboo bridge and walkway wind through dense mangroves with views of the canopy and the tangled roots. The forest serves as a nursery for fish and shellfish, and the park serves puyoy, a brackish-water eel grilled or cooked in coconut milk.",
+        "tip": "Contact the municipal tourism office before going so someone can meet you and prepare food.",
+        "photo_query": "Madulano Mangrove Park President Roxas Capiz"
+      },
+      {
+        "name": "St. Joseph the Worker Parish Church",
+        "type": "church",
+        "desc": "The parish was declared in 1949, the year the town was created, but church history here goes back to Aranguel, an Augustinian town organized in 1704 that became a parish in 1720 before Moro raids emptied it. The church is the center of the May 1 fiesta.",
+        "tip": "It is in the poblacion; around May 1 the Sinaot street dancing passes through town.",
+        "photo_query": "St. Joseph the Worker Church President Roxas Capiz"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Tamilok",
+        "desc": "Shipworms harvested from rotting wood in Madulano's mangroves, eaten raw as kinilaw with vinegar, especially at gatherings and celebrations.",
+        "where": "Barangay Madulano"
+      },
+      {
+        "name": "Puyoy",
+        "desc": "A brackish-water eel from the mangrove areas, grilled or cooked in coconut milk.",
+        "where": "Madulano Mangrove Aquamarine Park"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Sinaot Festival",
+        "when": "Around May 1 (fiesta from about April 30 to May 3)",
+        "desc": "Sinaot means to dance. Held for St. Joseph the Worker since 1988, it brings a thanksgiving Mass, street dancing, a trade fair, a pageant and cultural shows."
+      }
+    ],
+    "history": {
+      "heading": "From Aranguel and Lutod-lutod to President Roxas",
+      "body": "Augustinian friars organized the town of Aranguel here in 1704, first as a visita of Panay and then as a parish from 1720. Moro raids cut its population, and by 1750 it had been absorbed back into Panay; the name survives in Barangay Aranguel. Later the sitio of Lutod-lutod grew into a barrio of Elizalde under Pilar.\n\nRepublic Act No. 374 separated the area from Pilar and created the town on June 14, 1949, named after Manuel Roxas, the Capiz-born first president of the independent republic, who had died the year before. In 1952 the barrio of Agbobolo was renamed Manoling.",
+      "source": "https://en.wikipedia.org/wiki/President_Roxas,_Capiz"
+    },
+    "getting_there": {
+      "intro": "President Roxas is about 37 km from Roxas City, the nearest airport and bus hub.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney or van from Roxas City",
+          "subtitle": "about 1 hour",
+          "detail": "Public vehicles bound for President Roxas and Pilar take the eastern road through Panay and Pontevedra."
+        },
+        {
+          "icon": "car",
+          "title": "By car",
+          "subtitle": "about 1 hour from Roxas City",
+          "detail": "Driving lets you reach the Bayuyan jump-off for Liktinon early and still visit Madulano the same day."
+        }
+      ],
+      "footer": "Tricycles and habal-habal reach Bayuyan and Madulano from the poblacion."
+    },
+    "local_tip": "Start the Liktinon trek early and set a turnaround time; the boulder section takes far longer than the 20 to 30 minutes people quote, and first-timers have lost the trail.",
+    "faq": [
+      {
+        "question": "How hard is the trek to Liktinon Falls?",
+        "answer": "It is one of the harder waterfall approaches in Capiz: the trail crosses streams and ends with a long scramble over boulders, so it can take an hour or more. Go with a local guide and only in dry weather."
+      },
+      {
+        "question": "What can you do at Madulano?",
+        "answer": "Walk the bamboo bridge through the mangroves of Madulano Mangrove Aquamarine Park and try puyoy eel or tamilok. Arrange the visit with the municipal tourism office."
+      },
+      {
+        "question": "When is the President Roxas fiesta?",
+        "answer": "Around May 1, the feast of St. Joseph the Worker, with the Sinaot Festival of street dancing, a trade fair and a pageant."
+      },
+      {
+        "question": "Is President Roxas the same as Roxas City?",
+        "answer": "No. President Roxas is a separate town about 37 km from Roxas City, created in 1949 and named after the same president. There is also a President Roxas in Cotabato."
+      }
+    ],
+    "tags": ["Waterfalls", "Mangroves", "Tamilok", "Sinaot Festival"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/President_Roxas,_Capiz",
+      "https://theoldchurches.com/?p=3441",
+      "https://capturecapiz.github.io/capturecapiz/1-liktinon.html",
+      "https://capturecapiz.github.io/capturecapiz/1-madulano.html",
+      "https://capturecapiz.github.io/capturecapiz/f-president-roxas.html",
+      "https://www.lakadpilipinas.com/2014/01/liktinon-falls-capiz-president-roxas.html",
+      "https://cmpg.upv.edu.ph/heritage-location/capiz/president-roxas/",
+      "https://mygotravel.blogspot.com/2014/02/tourism.html",
+      "https://www.philatlas.com/visayas/r06/capiz/president-roxas.html"
+    ]
+  },
+  {
+    "psgc": "061914000",
+    "town": "Roxas City",
+    "province": "Capiz",
+    "thin": false,
+    "lede": "Roxas City is the capital and gateway of Capiz, a river and seaside city that calls itself the Seafood Capital of the Philippines. Come for oysters and diwal along Baybay Beach, a walkable heritage core around the plaza and cathedral, river cruises through the mangroves and the Sinadya Festival in December.",
+    "summary": [
+      "Roxas Airport is about 2 km north of the center, with daily flights from Manila; buses arrive from Iloilo City in about 2 hours and from Kalibo in about 1.5.",
+      "The heritage walk around the plaza takes in the Panublion Museum in an old water tank, the 1925 Kilometer Zero fountain, the cathedral, the Capiz Bridge finished in 1910 and a Rizal monument from 1911.",
+      "Baybay Beach, about 3 km north of the center, is a 7 km strip of dark gray sand lined with seafood grills and oyster stalls, busiest at sunset.",
+      "Diwal, the angel wing clam, is harvested mainly from July to September; capiz shell lanterns and decor make the classic pasalubong.",
+      "Sinadya, the city fiesta, fills the week of December 8, with a candlelit procession of boats on the Panay River on the eve."
+    ],
+    "why": "Roxas City is where the seafood reputation of Capiz is easiest to taste, from grilled diwal and fresh oysters at Baybay to floating lunches on the Palina River. It also has a compact heritage core of American-era monuments around a Spanish-era parish, all within a short walk of each other.",
+    "when": "February to April are the driest months and the best for Olotayan Island and the beach; rain builds from June and peaks around October. Go in July to September for diwal, around April 15 for the Capiztahan Festival and in the week of December 8 for Sinadya.",
+    "where_to_base": "Stay downtown near the plaza for the heritage walk and restaurants, or along Baybay Beach for sea views and seafood dinners. Pueblo de Panay, south of the center, has newer hotels and a convention center.",
+    "who": "Food travelers, families, heritage walkers and anyone using the airport as a base for the rest of Capiz.",
+    "spots": [
+      {
+        "name": "Baybay Beach and the seafood stalls",
+        "type": "beach",
+        "desc": "La Playa de Roxas, as the city calls it, is a 7 km stretch of fine, dark gray sand facing the Sibuyan Sea, about 3 km north of the center. Seafood restaurants and grills line the shore, and the Talon Beach Park area has talabahan, open-air stalls serving fresh oysters. The water is fine for a wade or a swim, but most people come for the food and the sunset.",
+        "tip": "Walk the beach in the late afternoon and settle at a grill once the lights come on; tricycles from downtown get you there quickly.",
+        "photo_query": "Baybay Beach Roxas City Capiz"
+      },
+      {
+        "name": "La Playa de Roxas People's Park",
+        "type": "park",
+        "desc": "Inaugurated in 2012 in Barangay Baybay, the park fronts the beach with a swimming area, a dancing fountain, a playground and street food stalls. Its seafood court lets you pick fresh catch and choose how it is cooked.",
+        "tip": "Come in the evening for dinner at the seafood court and a stroll on Arnaldo Boulevard; the park is free to enter.",
+        "photo_query": "People's Park Baybay Roxas City"
+      },
+      {
+        "name": "Immaculate Conception Metropolitan Cathedral",
+        "type": "church",
+        "desc": "Augustinians founded the parish in 1707, and the church facing the plaza dates from 1872; a storm, an earthquake and World War II damaged it before repairs in the 1950s, and its altar has been restored to its prewar look. It became a cathedral after the Diocese of Capiz was created in 1951. It stands across from the Panay River and the Capiz Bridge.",
+        "tip": "Visit on December 8 or the evening before, when the image of the Immaculate Conception arrives by river procession during Sinadya.",
+        "photo_query": "Roxas Cathedral Capiz"
+      },
+      {
+        "name": "Ang Panublion Museum",
+        "type": "museum",
+        "desc": "A round water tank built in 1916 near the old presidencia supplied the town in the dry months until the late 1980s and was later turned into a museum; a new annex opened beside it in 2017. Exhibits cover Capiz history and the Ati and Panay Bukidnon peoples, and include an iron cannon that fishermen pulled from the sea off Barangay Barra in 2014. Panublion is Hiligaynon for heritage.",
+        "tip": "It is closed on Mondays; the building also has a tourist information desk, so ask here about Olotayan boats and river cruises.",
+        "photo_query": "Panublion Museum Roxas City water tank"
+      },
+      {
+        "name": "Roxas City Plaza and Capiz Bridge",
+        "type": "heritage",
+        "desc": "The historic core fits American-era landmarks into a few blocks: the 1925 Kilometer Zero fountain with eight fish sculptures, the octagonal 1926 bandstand, a Rizal monument from 1911 and the provincial capitol rebuilt in concrete that same year. The Capiz Bridge, built from 1908 to 1910, crosses the Panay River and survived World War II bombing. Nearby is the Acuña house where President Manuel Roxas was born, kept by the family as the oldest surviving bahay na bato in Capiz.",
+        "tip": "Do it as a self-guided walk in the early morning or late afternoon; the museum and cathedral are on the same loop.",
+        "photo_query": "Roxas City Plaza bandstand Capiz"
+      },
+      {
+        "name": "Olotayan Island",
+        "type": "island",
+        "desc": "Roxas City's only island barangay, about 53 hectares, sits off the coast in the Sibuyan Sea. Much of its shore is covered with tiny smooth shells that locals call cascaho, and the clear water suits swimming and snorkeling; a legend says the island formed from the head and belly of a giant struck down by the anitos. Electricity is limited and facilities are simple day cottages.",
+        "tip": "Hire a bigger boat with life jackets at Banica wharf for the 45-minute to 1-hour crossing, check the surf first, and bring cash, food, water and a power bank.",
+        "photo_query": "Olotayan Island Roxas City"
+      },
+      {
+        "name": "Culasi Lighthouse and The Edge",
+        "type": "viewpoint",
+        "desc": "On the Culasi peninsula at the western end of Baybay, a trail of about 300 meters from the Port of Culasi climbs to The Edge, a cliffside snack bar with painted anito statues inspired by the tattooed warriors of old Panay, and a little higher to the Culasi Lighthouse. The base of the lighthouse has a viewing deck over the sea and the nearby islets.",
+        "tip": "Go for sunset and bring a flashlight for the walk down; The Edge needs a day's notice for special menus.",
+        "photo_query": "Culasi Lighthouse Roxas City"
+      },
+      {
+        "name": "Palina Greenbelt Ecopark",
+        "type": "river",
+        "desc": "A community-run ecopark on the Palina River in Sitio Cablatan, Barangay Cagay, about 5 km west of the center, run by the Palina River Development Association. Bamboo rafts with nipa roofs drift through the mangroves while you eat grilled fish, crabs and oysters, often with local musicians on board. Similar river cruises run on the Cadimahan River.",
+        "tip": "Order the seafood a day or two ahead, and skip the cruise in heavy rain or strong wind.",
+        "photo_query": "Palina Greenbelt Ecopark Roxas City"
+      },
+      {
+        "name": "Banica Dried Fish Center",
+        "type": "market",
+        "desc": "A little over 2 km east of the center near Banica Bridge, this is the city's wholesale market and pasalubong stop for bulad, the dried seafood Capiz is known for. Look for tabagak, barol, balingon and dilis.",
+        "tip": "Go in the morning for the widest choice, and ask the vendors to pack the fish airtight if you are flying home.",
+        "photo_query": "Banica dried fish Roxas City"
+      },
+      {
+        "name": "Sacred Heart of Jesus Shrine",
+        "type": "landmark",
+        "desc": "A 31-meter statue of Christ with outstretched arms stands on a 9-meter pedestal on Tumandok Hill in Pueblo de Panay, the township south of the center near the integrated bus terminal in Lawaan. Sculptor John A. Alaban designed it, and it was completed in January 2015. The stairs inside are closed to the public.",
+        "tip": "It is visible from much of the city; go in the late afternoon for softer light and pair it with a meal in Pueblo de Panay.",
+        "photo_query": "Sacred Heart of Jesus statue Roxas City"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Diwal",
+        "desc": "The angel wing clam has a thin oval shell and sweet, tender meat. It comes from the muddy river mouths along the city's coast, harvested mainly from July to September by licensed divers, and is best simply grilled or steamed.",
+        "where": "Baybay Beach grills and the Palina river cruises, in season"
+      },
+      {
+        "name": "Talaba",
+        "desc": "Oysters from the Capiz bays, eaten fresh with vinegar or grilled, are the staple of the open-air talabahan along Baybay.",
+        "where": "Talon Beach Park area, Baybay Beach"
+      },
+      {
+        "name": "Bulad",
+        "desc": "Dried fish is one of the main products of Capiz; tabagak, barol, balingon and dilis are the usual buys to take home.",
+        "where": "Banica Dried Fish Center"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Sinadya Festival (Sinadya sa Halaran)",
+        "when": "Week of December 8",
+        "desc": "The city fiesta for the Immaculate Conception, long held jointly with the provincial Halaran, brings a novena, a drum and lyre street competition, a food festival and fireworks. On the evening of December 7 the patroness's image floats down the Panay River on lit boats to the cathedral, and the plaza Christmas tree is switched on."
+      },
+      {
+        "name": "Capiztahan Festival",
+        "when": "Around April 15",
+        "desc": "The province marks its founding on April 15, 1901, with the Maragtas sang Capiznon float parade and dance-drama contest and the Surambaw Seafood Feast."
+      }
+    ],
+    "history": {
+      "heading": "From the town of Capiz to Roxas City",
+      "body": "Spanish forces under Diego de Artieda reached this coast in 1569, and the settlement, then called Capiz, began as a visita of the town of Panay; the city dates its founding to 1693. Because it sat closer to the sea with better docking, it became the seat of the military government in 1746, and the town gave its name to the whole province. Manuel Roxas was born here in 1892.\n\nThe American years left the plaza its monuments: the Rizal monument and concrete capitol of 1911, the Kilometer Zero fountain of 1925 and the bandstand of 1926, the same year the Port of Culasi was built. In 1951 Republic Act No. 603 made the town a chartered city named after Roxas, who had become the first president of the independent Philippines, and its charter day is kept every May 12.",
+      "source": "https://roxascity.gov.ph/roxas-city/"
+    },
+    "getting_there": {
+      "intro": "Roxas City is the transport hub of Capiz, with its own airport, a seaport at Culasi and road links to Iloilo and Aklan.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "By air from Manila",
+          "subtitle": "about 1 hour",
+          "detail": "Cebu Pacific and PAL Express fly from Manila to Roxas Airport, about 2 km north of the center; taxis and tricycles wait outside."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Iloilo City or Kalibo",
+          "subtitle": "1.5 to 2 hours",
+          "detail": "Ceres buses and UV Express vans run from Iloilo City, about 2 hours, and Kalibo, about 1.5 hours, to the Roxas City Integrated Terminal in Lawaan."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ship from Manila or Batangas",
+          "subtitle": "overnight",
+          "detail": "2GO sails from Manila, a trip of about 18 hours, and RoRo ferries link Batangas City with the Port of Culasi via Romblon."
+        }
+      ],
+      "footer": "Tricycles are the main way around town; an air-conditioned jeepney links the bus terminal with downtown, and Capiz Cabs run metered taxis."
+    },
+    "local_tip": "Diwal is seasonal, so ask before ordering outside July to September. For pasalubong, buy bulad at Banica and look for capiz shell lanterns and decor at the public market and the specialty shops in Capiz Provincial Park on Fuentes Drive.",
+    "faq": [
+      {
+        "question": "Why is Roxas City called the Seafood Capital of the Philippines?",
+        "answer": "Its bays, rivers and fishponds supply oysters, crabs, prawns, mussels, scallops and the seasonal diwal, and seafood restaurants line Baybay Beach and the People's Park seafood court."
+      },
+      {
+        "question": "When is diwal season in Roxas City?",
+        "answer": "Diwal, the angel wing clam, is harvested mainly from July to September. Ask restaurants whether it is available before you order."
+      },
+      {
+        "question": "How do I get to Olotayan Island?",
+        "answer": "Hire a boat at Banica wharf in Roxas City; the crossing takes about 45 minutes to an hour. Check the surf first and bring your own food, water and cash."
+      },
+      {
+        "question": "When is the Sinadya Festival?",
+        "answer": "In the week of December 8, the feast of the Immaculate Conception, with a river procession on the evening of December 7."
+      },
+      {
+        "question": "How many days should I spend in Roxas City?",
+        "answer": "Two days covers the heritage walk, Baybay Beach, a river cruise and the Sacred Heart shrine. Add a day for Olotayan Island or for Panay Church and Pilar."
+      }
+    ],
+    "tags": ["Seafood", "Heritage walk", "Beaches", "River cruises", "Sinadya Festival", "Capiz shells"],
+    "sources": [
+      "https://roxascity.gov.ph/roxas-city/",
+      "https://roxascity.gov.ph/the-heritage-walk-roxas-citys-9-cultural-gems/",
+      "https://en.wikipedia.org/wiki/Roxas,_Capiz",
+      "https://en.wikipedia.org/wiki/Roxas_Cathedral",
+      "https://en.wikipedia.org/wiki/Sacred_Heart_of_Jesus_(Roxas,_Capiz)",
+      "https://en.wikipedia.org/wiki/Roxas_Airport",
+      "https://en.wikivoyage.org/wiki/Roxas_City",
+      "https://www.thepoortraveler.net/capiz-tourist-spots-roxas-city/",
+      "https://www.philippinebeaches.org/?p=8790",
+      "https://www.philippinebeaches.org/?p=8705",
+      "https://philstar.com/newsmakers/2024/04/26/2350450/baybay-beach-why-its-amust-sea",
+      "https://philstar.com/entertainment/2012/04/22/799202/time-out-capiztahan",
+      "https://capturecapiz.github.io/capturecapiz/1-olotayan.html",
+      "https://capturecapiz.github.io/capturecapiz/1-talon.html",
+      "https://capturecapiz.github.io/capturecapiz/1-palina.html",
+      "https://capturecapiz.github.io/capturecapiz/f-roxas.html",
+      "https://capturecapiz.github.io/capturecapiz/f-capiztahan.html",
+      "https://www.festivalscape.com/?p=1949",
+      "https://cmpg.upv.edu.ph/heritage-location/capiz/roxas-city/",
+      "https://2go.com.ph/travel/explore/ports-and-destinations/roxas/"
+    ]
+  },
+  {
+    "psgc": "061915000",
+    "town": "Sapian",
+    "province": "Capiz",
+    "thin": false,
+    "lede": "Sapian is a coastal town on Sapian Bay, about 27 km west of Roxas City on the road to Aklan, where mangrove-lined shallows support a long-running oyster and mussel trade. Travelers stop for the hilltop grotto of Meditation Hills, sunsets at Gugma Beach and fresh talaba and tahong.",
+    "summary": [
+      "Sapian Bay, joined with Capiz Bay, has mudflats, sandy shores, river mouths and mangrove swamps, and most of the town's barangays face it.",
+      "Meditation Hills in Sitio Bangkal, Barangay Maninang, is a family-built hilltop grotto to Our Lady of Lourdes set among huge boulders, open for about 20 years.",
+      "Gugma Beach in Barangay Lonoy has gray sand, a gently sloping shore and a local following for its sunsets.",
+      "The Tilibyugan Festival and the fiesta of St. Anne fill the last week of July.",
+      "Buses and vans between Roxas City and Kalibo use the national road through town, so it is an easy stop on the way to or from Aklan."
+    ],
+    "why": "Sapian shows the working side of Capiz seafood: mussel and oyster growers in the bay, seaweed gatherers on the shore and the mangroves that shelter them. Add a quiet grotto with hill views and a sunset beach, and it makes a calm half day between Roxas City and Aklan.",
+    "when": "Late February to May is the driest and calmest time for the beach and the hill; laba-laba seaweed is gathered mostly in the summer months. The fiesta runs from about July 21 to 26.",
+    "where_to_base": "Most travelers stay in Roxas City, about 45 minutes away, or carry on to Kalibo. Sapian has few lodgings.",
+    "who": "Seafood lovers, pilgrims and travelers breaking the trip between Roxas City and Kalibo.",
+    "spots": [
+      {
+        "name": "Meditation Hills (Our Lady of Lourdes Grotto)",
+        "type": "landmark",
+        "desc": "On a five-hectare forested property in Sitio Bangkal, Barangay Maninang, the Villanueva family built a grotto of Our Lady of Lourdes on top of giant boulders after the site kept appearing in the dreams of Atty. Jose O. Villanueva. Paths lead past a healing chapel, the Stations of the Cross and shaded bamboo benches, and the top looks out over rolling hills and mountain ranges. It marked its 20th anniversary in February 2026.",
+        "tip": "Go early in the morning when it is cool and quiet, and wear comfortable shoes for the climb.",
+        "photo_query": "Meditation Hills Sapian Capiz grotto"
+      },
+      {
+        "name": "Sapian Bay mangroves",
+        "type": "other",
+        "desc": "The bay on the town's northern side joins Capiz Bay and opens to the Sibuyan Sea, with intertidal mudflats, sandy shores, river estuaries and mangrove swamps. It supports mussel and oyster farms, fishponds for milkfish, prawns and crabs, and catches of lobster and clams. The mangroves of Barangay Lonoy have been the focus of provincial replanting drives.",
+        "tip": "Ask the municipal office in the poblacion about seeing a mussel farm or the Lonoy mangroves with a local guide, and go at low tide to see the mudflats.",
+        "photo_query": "Sapian Bay mangroves Capiz"
+      },
+      {
+        "name": "Gugma Beach",
+        "type": "beach",
+        "desc": "Gugma means love, and this beach in Sitio Culasi, Barangay Lonoy, has fine grayish sand, big rocks and a gently sloping shore that suits a calm swim. Locals come mainly for the sunset.",
+        "tip": "Come in the late afternoon and bring your own snacks and water; facilities are simple.",
+        "photo_query": "Gugma Beach Sapian Capiz"
+      },
+      {
+        "name": "St. Anne Parish Church and plaza",
+        "type": "church",
+        "desc": "Sapian appears in 1714 records as a visita of Batan in Aklan, and its parish of St. Anne was established in 1936. The facade is split by concrete bands into three recessed bays, each with a doorway and a group of three arched windows, with the bell tower on one side. The well-kept plaza in the town center is the setting for the fiesta.",
+        "tip": "Visit around July 26, St. Anne's feast, when the sad sad dance parade ends at the municipal plaza.",
+        "photo_query": "St. Anne Church Sapian Capiz"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Talaba and tahong",
+        "desc": "Oysters and green mussels grown in Sapian Bay are the town's flagship products, sold by the sack to other parts of Western Visayas."
+      },
+      {
+        "name": "Laba-laba",
+        "desc": "The local name for edible Caulerpa seaweeds gathered along Sapian's coast, a staple usually eaten as a fresh salad and a summer source of income for coastal families."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Tilibyugan Festival and Feast of St. Anne",
+        "when": "About July 21 to 26",
+        "desc": "The town fiesta for its patroness ends on July 26. Tilibyugan carries the idea of unity in caring for the coast, and dancers do the sad sad foot parade through the poblacion to the municipal plaza around the festival Mass."
+      }
+    ],
+    "history": {
+      "heading": "A lookout town on Sapian Bay",
+      "body": "Spanish records from 1714 list Sapian as a mission station of Batan in Aklan. Early settlers lived near the coast and used a hilltop about half a kilometer east of the poblacion, still called Laging Banwa, as a lookout against raiders. A folk story says the name comes from a boy who answered Spanish soldiers with the word sapi while holding a silver coin, which they took for the name of the place.\n\nThe parish of St. Anne was established in 1936. Today the town of about 27,000 people lives largely off the bay, with mussels, oysters, milkfish, prawns and crabs from the water and rice and coconuts inland.",
+      "source": "https://en.wikipedia.org/wiki/Sapian"
+    },
+    "getting_there": {
+      "intro": "Sapian is about 27 km from Roxas City on the national road toward Aklan.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Roxas City",
+          "subtitle": "about 45 minutes",
+          "detail": "Kalibo-bound buses and vans from the Roxas City Integrated Terminal pass through Sapian; ask to be dropped at the poblacion."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus or van from Kalibo",
+          "subtitle": "about 1 hour",
+          "detail": "Roxas-bound buses and vans from Kalibo pass through town on the same national road."
+        }
+      ],
+      "footer": "Tricycles reach Maninang for Meditation Hills and Lonoy for Gugma Beach."
+    },
+    "local_tip": "Buy shellfish early in the day and keep it on ice for the ride back to Roxas City or Kalibo.",
+    "faq": [
+      {
+        "question": "What is Sapian, Capiz known for?",
+        "answer": "Oysters and green mussels from Sapian Bay, the hilltop grotto of Meditation Hills and the Tilibyugan Festival in late July."
+      },
+      {
+        "question": "Where is Meditation Hills?",
+        "answer": "In Sitio Bangkal, Barangay Maninang, Sapian. It has a grotto of Our Lady of Lourdes on giant boulders, a chapel, the Stations of the Cross and hill views."
+      },
+      {
+        "question": "When is the Sapian fiesta?",
+        "answer": "From about July 21 to 26, ending on the feast of St. Anne, with the Tilibyugan Festival and the sad sad dance parade."
+      },
+      {
+        "question": "Can I stop in Sapian between Roxas City and Kalibo?",
+        "answer": "Yes. Buses and vans on the Roxas City to Kalibo route pass through town, about 45 minutes from Roxas City."
+      }
+    ],
+    "tags": ["Oysters and mussels", "Mangroves", "Pilgrimage", "Beaches"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sapian",
+      "https://www.theoldchurches.com/?p=3471",
+      "https://capturecapiz.github.io/capturecapiz/1-meditation.html",
+      "https://capturecapiz.github.io/capturecapiz/1-gugma.html",
+      "https://capturecapiz.github.io/capturecapiz/f-sapian.html",
+      "https://www.dailyguardian.com.ph/blog/sapian-meditation-hills-marks-20th-anniversary",
+      "https://townofsapian.blogspot.com",
+      "https://sapiancapisnon.blogspot.com/2014/02/sapian-festival.html",
+      "https://cmpg.upv.edu.ph/heritage-location/capiz/sapian/",
+      "https://ani.seafdec.org.ph/handle/20.500.12174/9195",
+      "https://www.philatlas.com/visayas/r06/capiz/sapian.html"
+    ]
+  },
+  {
+    "psgc": "061916000",
+    "town": "Sigma",
+    "province": "Capiz",
+    "thin": true,
+    "lede": "Sigma is a landlocked farming town on the main Iloilo to Roxas City road, about 28 km from the capital, named in local tradition after a datu called Sikma. It has a 1940 parish church, an old town plaza and the twin hills of Mt. Supo, and it fills up each June for the Hil-o Hanay Festival.",
+    "summary": [
+      "St. John the Baptist Church dates its parish to 1744; the present building was completed in 1940.",
+      "Sigma Public Plaza, laid out after a 1910 typhoon and renovated in the 1990s, has a fountain and a 3-meter Rizal statue.",
+      "The twin hills of Mt. Supo in Barangay Parian are a local spot for hiking, camping and swims near small waterfalls.",
+      "The Hil-o Hanay Festival peaks on June 24, the feast of St. John the Baptist.",
+      "Buses between Iloilo City and Roxas City run through town, so it is easy to stop on the way."
+    ],
+    "why": "Sigma is a small, easygoing stop for travelers following the old churches of inland Capiz, and Dao's big stone church is only a few kilometers away. Hikers can add Mt. Supo for a half day in the hills.",
+    "when": "Come in the week leading up to June 24 for Hil-o Hanay, or in the drier months from February to May for hiking. Trails turn muddy in the rains from June to December.",
+    "where_to_base": "Roxas City is the easiest base, about 45 minutes away by bus. Sigma has very few lodgings.",
+    "who": "Church and festival travelers, and hikers looking for an easy local hill.",
+    "spots": [
+      {
+        "name": "St. John the Baptist Parish Church",
+        "type": "church",
+        "desc": "The Augustinian Fr. Felix de Velasco was assigned here in 1744, and Sigma became a town separate from Mambusao in 1761. The present church, completed in 1940, has a facade of uneven walls whose center rises into the belfry, framed by pilasters and arches, with a cruciform glass window above the entrance.",
+        "tip": "It is in the poblacion; June 24 is the busiest day of the year there.",
+        "photo_query": "St. John the Baptist Church Sigma Capiz"
+      },
+      {
+        "name": "Sigma Public Plaza",
+        "type": "park",
+        "desc": "About half a hectare in Poblacion Norte, the plaza was built after a typhoon in 1910 and renovated from 1994 to 1996. It has a circular path, a fountain, a 3-meter statue of Rizal, a playground, a stage and a sports court, and it hosts most of the town's festival events.",
+        "tip": "Come in the late afternoon when families gather, or during Hil-o Hanay week for the communal events.",
+        "photo_query": "Sigma Capiz public plaza"
+      },
+      {
+        "name": "Mt. Supo (Agbubuto and Agpuputay)",
+        "type": "mountain",
+        "desc": "Twin hills in Barangay Parian, named Agbubuto and Agpuputay for their shapes, cover about 16 hectares of farmland, trees and springs. Locals tell of a golden cow kept by the deities, and the hills served as a refuge in wartime. Typhoons in 1985 and 2013 damaged the area, but it is still used for hiking, camping and swims near the waterfalls.",
+        "tip": "Ask at the barangay hall in Parian for someone to show you the trail, and go in dry weather.",
+        "photo_query": "Mt. Supo Sigma Capiz"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Balut",
+        "desc": "Sigma has no signature dish of its own, but neighboring Dao, a few kilometers away, is known for balut, the boiled fertilized duck egg.",
+        "where": "Dao, Capiz"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Hil-o Hanay Festival",
+        "when": "The week leading up to June 24",
+        "desc": "Held for St. John the Baptist, it celebrates hil-o hanay, the habit of neighbors helping one another at planting and harvest. It began as a modest event in 1990 and became an official festival in 2001, with a composo singing contest, a payag (bamboo hut) building contest and a communal gathering in the plaza."
+      }
+    ],
+    "history": {
+      "heading": "The datu who gave Sigma its name",
+      "body": "Oral tradition says the town is named after Datu Cayongyong Mahinay, nicknamed Datu Sikma because of his frequent colds; sikma refers to blowing one's nose, and the Spanish wrote it down as Sigma. The area was part of Mambusao when the Augustinian Fr. Felix de Velasco was assigned here in 1744, and it was organized as a separate town in 1761.\n\nThe church was later reduced to a visita and had no assigned priest until Fr. Antonio Anselmo Santiago served from 1838 to 1855. The plaza was rebuilt after a 1910 typhoon and the present church finished in 1940, and since 1998 the community theater group Dagway Sigmahanon has staged plays about local life.",
+      "source": "https://theoldchurches.com/?p=3374"
+    },
+    "getting_there": {
+      "intro": "Sigma is about 28 km from Roxas City on the main Iloilo-Capiz Road.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Roxas City or Iloilo City",
+          "subtitle": "about 45 minutes from Roxas City",
+          "detail": "Ceres buses and vans between Iloilo City and Roxas City run through Sigma by way of Ivisan; get off at the poblacion."
+        },
+        {
+          "icon": "car",
+          "title": "By car",
+          "subtitle": "about 40 minutes from Roxas City",
+          "detail": "Driving makes it easy to combine Sigma with the churches of Dao and Dumalag on the same day."
+        }
+      ],
+      "footer": "Tricycles go from the poblacion to Parian and the other barangays."
+    },
+    "local_tip": "Pair Sigma with Dao: the two poblaciones are only a few kilometers apart, so you can see both churches in one morning.",
+    "faq": [
+      {
+        "question": "How did Sigma, Capiz get its name?",
+        "answer": "Local tradition says it comes from Datu Sikma, a nickname for a datu with frequent colds, since sikma refers to blowing one's nose. The Spanish wrote it as Sigma."
+      },
+      {
+        "question": "When is the Hil-o Hanay Festival?",
+        "answer": "It runs for a week and peaks on June 24, the feast of St. John the Baptist."
+      },
+      {
+        "question": "Is Sigma worth a stop?",
+        "answer": "It is a short stop for the 1940 church and the plaza, best combined with Dao next door. Hikers can add Mt. Supo in Barangay Parian."
+      },
+      {
+        "question": "How do I get to Sigma?",
+        "answer": "Take a Ceres bus or van on the Iloilo to Roxas City route; Sigma is about 45 minutes from Roxas City."
+      }
+    ],
+    "tags": ["Churches", "Hil-o Hanay Festival", "Hiking", "Town plaza"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sigma,_Capiz",
+      "https://theoldchurches.com/?p=3374",
+      "https://cmpg.upv.edu.ph/heritage-location/capiz/sigma/",
+      "https://cmpg.upv.edu.ph/heritage/mt-supo-agbubuto-kag-agpuputay/",
+      "https://capturecapiz.github.io/capturecapiz/f-sigma.html",
+      "https://capturecapiz.github.io/capturecapiz/t-sigma.html",
+      "https://www.gmanetwork.com/regionaltv/onewesternvisayas/116261/kapuso-fiesta-sa-hilohanay-festival-2024-sa-sigma-capiz-sa-june-24-7pm/video",
+      "https://en.wikipedia.org/wiki/Iloilo%E2%80%93Capiz_Road",
+      "https://www.philatlas.com/visayas/r06/capiz/sigma.html",
+      "https://www.sunstar.com.ph/more-articles/10-reasons-why-you-should-visit-capiz"
+    ]
+  },
+  {
+    "psgc": "061917000",
+    "town": "Tapaz",
+    "province": "Capiz",
+    "thin": true,
+    "lede": "Tapaz is the upland town in the southwest of Capiz, about 55 km from Roxas City, spread over more than 500 square kilometers of farms, hills and watershed forest that are home to Panay Bukidnon communities. Visitors come for Marugo Lake, the September Patabang Festival and the quiet of the highlands.",
+    "summary": [
+      "Marugo Lake in Barangay San Antonio is a dam-formed reservoir about 3 km from the poblacion, with floating cottages and bamboo rafts.",
+      "The fiesta of St. Jerome runs with the Patabang Festival from September 21 to 30.",
+      "The uplands hold part of the Pan-ay River Watershed Forest Reserve, home to Panay Bukidnon communities and wildlife such as the Visayan warty pig and hornbills.",
+      "It is at least a two-hour ride from Roxas City or Iloilo City, so plan a full day.",
+      "Services are basic; bring cash and snacks for the trip."
+    ],
+    "why": "Tapaz is for travelers who want rural Panay more than sights: rice and banana farms, rolling hills toward the mountains of Antique and Iloilo, and a calm lake for a raft ride. It is also a home of Panay Bukidnon culture, including a binukot who chants the Sugidanon epic.",
+    "when": "The drier months from February to May are best for the upland roads; rain from June onward makes barangay roads slippery. Late September brings Patabang.",
+    "where_to_base": "Tapaz has very little lodging, so most visitors make a long day trip from Roxas City or Iloilo City.",
+    "who": "Rural travelers, culture researchers and anyone curious about upland Panay.",
+    "spots": [
+      {
+        "name": "Marugo Lake",
+        "type": "lake",
+        "desc": "A man-made lake formed by a dam in Barangay San Antonio, about 3 km from the town proper, ringed by green hills. It holds irrigation water for rice farmers in four low-lying barangays, and floating cottages and bamboo rafts let visitors picnic on the water.",
+        "tip": "Bring your own food, and ask the Tapaz tourism office whether the rafts and cottages are running before you make the long drive.",
+        "photo_query": "Marugo Lake Tapaz Capiz"
+      },
+      {
+        "name": "St. Jerome Parish Church",
+        "type": "church",
+        "desc": "Tapaz stayed under the parish of Dumalag for many years until Bishop Mariano Cuartero of Jaro made it a parish in 1874, with Fr. Jose Aparicio as its first priest. The church is the center of the late-September fiesta for St. Jerome, whose feast falls on September 30.",
+        "tip": "Visit during the Patabang Festival in late September to see the town at its busiest.",
+        "photo_query": "St. Jerome Parish Church Tapaz Capiz"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Tinagbakan nga manok",
+        "desc": "Native chicken cooked with tagbak, a local plant that gives the dish its distinct flavor, along with kadyos (pigeon peas) and local herbs. Families link its origin to a famine in 1918 and pass the recipe down at home."
+      },
+      {
+        "name": "Bananas",
+        "desc": "Banana is one of the town's main crops, and roadside stalls beside the plantations sell bunches to passing travelers.",
+        "where": "Roadside stalls on the way into town"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Patabang Festival",
+        "when": "September 21 to 30",
+        "desc": "Patabang means helping one another, the bayanihan seen at planting and harvest, house moving and thanksgiving meals. It runs with the fiesta of St. Jerome, whose feast is September 30."
+      },
+      {
+        "name": "Sirinadya Festival",
+        "when": "January",
+        "desc": "A festival in honor of the Santo Niño."
+      },
+      {
+        "name": "Tinuom Festival",
+        "when": "December",
+        "desc": "Held in Barangay San Nicolas in honor of St. Nicholas of Myra."
+      }
+    ],
+    "history": {
+      "heading": "Panay Bukidnon country",
+      "body": "The Panay Bukidnon are counted among the first recorded settlers of the Tapaz uplands, and a small community in Barangay Tacayan keeps their traditions. One of its elders, a binukot named Feliza, chants the Sugidanon epic and is noted as the last known speaker of the Ligbok language in her community; government documentation and teaching work began in 2016.\n\nTapaz was founded as a town in 1835 but remained under Dumalag for many years, and it became an independent parish in 1874. Today it is a farming town growing rice, cassava, bananas, abaca and coconut, and its uplands hold part of the 4,350-hectare Pan-ay River Watershed Forest Reserve.",
+      "source": "https://en.wikipedia.org/wiki/Tapaz"
+    },
+    "getting_there": {
+      "intro": "Tapaz is about 55 km from Roxas City, and the trip takes at least two hours by road from Roxas City or Iloilo City.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Roxas City",
+          "subtitle": "about 2 hours",
+          "detail": "Public vehicles run from Roxas City to the Tapaz poblacion; leave early so you have daylight for the trip back."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Roxas City or Iloilo City",
+          "subtitle": "2 hours or more",
+          "detail": "A private car or hired van is the most practical way to reach Marugo Lake and the upland barangays in one day."
+        }
+      ],
+      "footer": "Habal-habal (single motorcycles) are the usual ride from the poblacion to the far barangays."
+    },
+    "local_tip": "Do not count on Pangilatan Falls in Barangay Artuz: Typhoon Yolanda wrecked its cottages and trails, and a later visit found it overgrown and neglected. Ask the tourism office about its condition before going.",
+    "faq": [
+      {
+        "question": "How far is Tapaz from Roxas City?",
+        "answer": "About 55 km, at least two hours by road. It is a similar trip from Iloilo City."
+      },
+      {
+        "question": "What is there to do in Tapaz?",
+        "answer": "Ride a bamboo raft or picnic in a floating cottage on Marugo Lake, visit St. Jerome Church, and come in late September for the Patabang Festival."
+      },
+      {
+        "question": "When is the Patabang Festival?",
+        "answer": "From September 21 to 30 each year, ending on the feast of St. Jerome."
+      },
+      {
+        "question": "Who are the Panay Bukidnon of Tapaz?",
+        "answer": "An indigenous people of the Panay highlands, among the first recorded settlers of Tapaz. A community in Barangay Tacayan keeps traditions such as the Sugidanon epic chant."
+      }
+    ],
+    "tags": ["Highlands", "Marugo Lake", "Panay Bukidnon", "Patabang Festival"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tapaz",
+      "https://capturecapiz.github.io/capturecapiz/1-marugo.html",
+      "https://capturecapiz.github.io/capturecapiz/f-tapaz.html",
+      "https://www.panaynews.net/?p=101771",
+      "https://cmpg.upv.edu.ph/heritage-location/capiz/tapaz/",
+      "https://theoldchurches.com/?p=3420",
+      "https://www.lakwatsero.com/?p=17431",
+      "https://www.sunstar.com.ph/more-articles/10-reasons-why-you-should-visit-capiz",
+      "https://es.scribd.com/doc/254472583/Tapaz-Capiz-Paper"
+    ]
+  },
+  {
+    "type": "province",
+    "province": "Capiz",
+    "lede": "Capiz covers the northeastern corner of Panay, facing the Sibuyan Sea, and its capital, Roxas City, calls itself the Seafood Capital of the Philippines. It pairs oysters, diwal and dried fish with old churches in Panay, Dao and Dumalag, caves and waterfalls inland, and the capiz shell crafts that share the province's name.",
+    "summary": [
+      "Fly to Roxas Airport from Manila in about an hour, or ride a bus or van from Iloilo City (about 2 hours) or Kalibo (about 1.5 hours).",
+      "Base in Roxas City: Baybay Beach and its seafood stalls, the heritage plaza, the mangrove river cruises and the boat to Olotayan Island are all close.",
+      "The church route takes in Santa Monica Church in Panay, built of coral stone in 1884 with a bell of more than 10 tonnes, St. Thomas of Villanova in Dao and the sandstone St. Martin of Tours in Dumalag.",
+      "Pilar has the Agtalin Shrine, Balisong Cave and waterfalls; Ivisan has small islands and white-sand beaches such as Basiao; Dumalag, Mambusao, Ma-ayon and Jamindan have caves.",
+      "Plan four to five days: two in Roxas City, one for Panay and Pilar, one for the inland churches and caves, and a spare day for Olotayan or Ivisan."
+    ],
+    "why": "Capiz is the seafood heart of Western Visayas, and eating is half the trip: grilled diwal in season, talaba at Baybay, crabs from Pontevedra and mussels from Sapian. Between meals there are Spanish-era churches, mangrove river cruises, caves and calm bays that see few tourists.",
+    "when": "February to April are the driest months and the best for islands, caves and treks; rain builds from June and peaks around October, and typhoons can pass in the second half of the year. Time a visit for diwal season (about July to September), the Capiztahan Festival around April 15 or the Sinadya Festival, long known as Sinadya sa Halaran, in the week of December 8.",
+    "where_to_base": "Roxas City is the base for almost everything, with the airport, the main terminals and most hotels and restaurants. Panay, Pontevedra, Ivisan, Panitan and Sapian are under an hour away; Pilar, President Roxas and the inland church towns of Dao, Dumalag and Dumarao make full day trips, and Tapaz needs at least two hours each way.",
+    "who": "Food travelers, church and heritage fans, families, cavers and hikers, and anyone traveling overland between Iloilo and Aklan.",
+    "history": {
+      "heading": "The province named after a shell",
+      "body": "Legazpi's men reached Panay in 1569, and the town of Panay, first called Bamban, became an early Spanish base before the capital moved to the coastal town of Capiz, today's Roxas City, which had better docking. The province became a separate encomienda in 1716. Its name is tied to the windowpane oyster, whose thin, translucent shells were set into sliding windows in place of glass, and an 1860 Tagalog dictionary gives capiz as the word for window.\n\nCivil government was set up on April 15, 1901, the date the Capiztahan Festival marks, and Capiz-born Manuel Roxas served as governor from 1919 to 1922 before becoming the first president of the independent republic. Aklan, once part of Capiz, became a separate province in 1956. Today Capiz has 16 towns and one city.",
+      "source": "https://en.wikipedia.org/wiki/Capiz"
+    },
+    "getting_there": {
+      "intro": "Roxas City is the gateway, with flights from Manila, a seaport at Culasi and road links to Iloilo and Aklan.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "By air to Roxas Airport",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Cebu Pacific and PAL Express fly from Manila; the airport is about 2 km north of downtown Roxas City. Iloilo and Kalibo airports are alternatives, followed by a bus ride."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Iloilo City or Kalibo",
+          "subtitle": "1.5 to 2 hours",
+          "detail": "Ceres buses and UV Express vans link Iloilo City and Kalibo with the Roxas City Integrated Terminal in Lawaan."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ship from Manila or Batangas",
+          "subtitle": "overnight",
+          "detail": "2GO sails from Manila to the Port of Culasi in about 18 hours, and RoRo ferries link Batangas City with Roxas City via Romblon."
+        }
+      ],
+      "footer": "Jeepneys, vans and Ceres buses connect the towns; tricycles are the way around Roxas City, and a hired car makes the church and cave circuit far easier. Camp Peralta in Jamindan, with Malinamon Falls, needs access arranged with the provincial tourism office about a week ahead."
+    },
+    "local_tip": "Eat seafood close to where it is landed: oysters at Baybay, crabs from the Pontevedra market, mussels from Sapian. For pasalubong, buy bulad at the Banica dried fish center and capiz shell decor in Roxas City, and pick up pinasugbo, the sugared banana chips sold across Western Visayas.",
+    "faq": [
+      {
+        "question": "How many days do I need in Capiz?",
+        "answer": "Four to five days: two in Roxas City, one for Panay Church and Pilar, one for the inland churches and caves of Dao, Dumalag and Mambusao, and a spare day for Olotayan Island or the Ivisan beaches."
+      },
+      {
+        "question": "Why is Roxas City called the Seafood Capital of the Philippines?",
+        "answer": "The bays, rivers and fishponds of Capiz supply oysters, crabs, prawns, mussels, scallops and the seasonal diwal, served along Baybay Beach and on the river cruises."
+      },
+      {
+        "question": "What is special about Panay Church?",
+        "answer": "Santa Monica Church in the town of Panay was built of coral stone in 1884 and holds a bell of more than 10 tonnes cast from coins donated by townspeople. It is a National Historical Landmark and a National Cultural Treasure."
+      },
+      {
+        "question": "When is diwal season?",
+        "answer": "Diwal, the angel wing clam, is harvested mainly from July to September. Outside those months, ask restaurants before ordering."
+      },
+      {
+        "question": "How do I get to Capiz from Iloilo or Boracay?",
+        "answer": "Buses and vans run from Iloilo City to Roxas City in about 2 hours. From Boracay, cross to Caticlan and ride to Kalibo, then take a bus or van to Roxas City, about 1.5 hours more."
+      }
+    ],
+    "tags": ["Seafood", "Heritage churches", "Capiz shells", "Caves", "Island hopping", "Festivals"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Capiz",
+      "https://en.wikipedia.org/wiki/Roxas,_Capiz",
+      "https://en.wikipedia.org/wiki/Panay_Church",
+      "https://en.wikipedia.org/wiki/Roxas_Airport",
+      "https://en.wikivoyage.org/wiki/Roxas_City",
+      "https://www.thepoortraveler.net/capiz-tourist-spots-roxas-city/",
+      "https://roxascity.gov.ph/roxas-city/",
+      "https://capturecapiz.github.io/capturecapiz/f-capiztahan.html",
+      "https://capturecapiz.github.io/capturecapiz/1-stmartin.html",
+      "https://capturecapiz.github.io/capturecapiz/1-stotomas.html",
+      "https://capturecapiz.github.io/capturecapiz/1-basiao.html",
+      "https://www.festivalscape.com/?p=1949",
+      "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/capiz-shell/",
+      "https://www.sunstar.com.ph/more-articles/10-reasons-why-you-should-visit-capiz",
+      "https://cmpg.upv.edu.ph/heritage-location/capiz/roxas-city/",
+      "https://en.wikipedia.org/wiki/Pinasugbo"
+    ]
+  }
+]

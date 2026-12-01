@@ -104,7 +104,16 @@ class TravelGeo
         $towns = $this->data()['towns'] ?? [];
         $k = self::townKey($town);
         if ($prov && isset($towns[$prov . '|' . $k])) return self::named($towns[$prov . '|' . $k]) + ['p' => $prov, 'k' => $k];
-        if ($prov) return null;
+        if ($prov) {
+            // "Sapian" for "Sapi-An": the same name without the hyphen
+            $loose = str_replace(' ', '', $k);
+            foreach ($towns as $key => $t) {
+                if (str_starts_with($key, $prov . '|') && str_replace(' ', '', substr($key, strlen($prov) + 1)) === $loose) {
+                    return self::named($t) + ['p' => $prov, 'k' => substr($key, strlen($prov) + 1)];
+                }
+            }
+            return null;
+        }
         $hit = null;
         foreach ($towns as $key => $t) {
             if (substr($key, strpos($key, '|') + 1) !== $k) continue;

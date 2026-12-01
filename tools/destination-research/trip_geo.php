@@ -48,13 +48,14 @@ $islandOf = function (string $prov, string $town) use ($islands, $tkey): string 
 };
 
 // ---- 1. towns (PSGC list) ------------------------------------------------------------------------
-$towns = []; $byName = [];
+$towns = []; $byName = []; $byLoose = []; // loose: "Sapian" finds "Sapi-An"
 foreach (json_decode(file_get_contents(__DIR__ . '/batches.json'), true) as $batch) {
     $prov = $provName($batch['province']);
     foreach ($batch['towns'] as [$psgc, $name, $isCity]) {
         $k = $prov . '|' . $tkey($name);
         $towns[$k] = ['n' => $name, 'p' => $prov, 'psgc' => $psgc, 'city' => (bool) $isCity, 'll' => null, 'src' => ''];
         $byName[$tkey($name)][] = $k;
+        $byLoose[str_replace(' ', '', $tkey($name))][] = $k;
     }
 }
 
@@ -163,7 +164,7 @@ $alias = ['boracay' => 'Aklan|malay', 'samal island' => 'Davao del Norte|island 
     'san juan la union' => 'La Union|san juan', 'el nido' => 'Palawan|el nido', 'subic' => 'Zambales|subic'];
 $provinces = [];
 foreach ($towns as $t) $provinces[$t['p']] = true;
-$resolve = function (object $s) use ($towns, $byName, $tkey, $provName, $provinces, $regionCluster, $alias, $cluster): array {
+$resolve = function (object $s) use ($towns, $byName, $byLoose, $tkey, $provName, $provinces, $regionCluster, $alias, $cluster): array {
     $loc = trim((string) $s->location); $reg = trim((string) $s->region_label);
     $regProv = $provName($reg);
     if (isset($provinces[$regProv])) {
@@ -172,6 +173,7 @@ $resolve = function (object $s) use ($towns, $byName, $tkey, $provName, $provinc
         if (isset($towns[$regProv . '|' . $tkey($town)])) return [$regProv . '|' . $tkey($town), $regProv];
         if ($tkey($town) === $tkey($regProv) || $tkey($town) === $tkey($regProv . ' province')) return [null, $regProv];
         foreach ($byName[$tkey($town)] ?? [] as $k) return [$k, $towns[$k]['p']];
+        foreach ($byLoose[str_replace(' ', '', $tkey($town))] ?? [] as $k) if ($towns[$k]['p'] === $regProv) return [$k, $regProv];
         return [null, $regProv];
     }
     $l = mb_strtolower($loc);
