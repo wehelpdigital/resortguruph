@@ -1,0 +1,78 @@
+[
+    {
+        "psgc": "071203000",
+        "town": "Anda",
+        "province": "Bohol",
+        "spots": [
+            {
+                "name": "Talisay Beach",
+                "type": "beach",
+                "desc": "A quiet stretch of fine white sand on Anda's coast, a short distance from Cabagnow Cave Pool. It is a simple village beach with a donation box rather than a set entrance fee, and it tends to be less crowded than Quinale.",
+                "tip": "Pair it with a morning at Cabagnow Cave Pool and come back for the beach in the afternoon, bringing your own water and snacks.",
+                "photo_query": "Talisay Beach Anda Bohol"
+            }
+        ],
+        "sources": [
+            "https://geopark.bohol.gov.ph/tl/?p=21817",
+            "https://bohol-philippines.com/anda.html",
+            "https://trip101.com/article/best-things-to-do-in-anda-the-philippines"
+        ]
+    },
+    {
+        "psgc": "071233000",
+        "town": "Panglao",
+        "province": "Bohol",
+        "spots": [
+            {
+                "name": "Nova Shell Museum",
+                "type": "museum",
+                "desc": "A private museum in Poblacion built around the shell collection of Quirino Hora, who gathered specimens over many decades from Bohol waters and farther afield. Cases of Philippine and foreign shells fill the rooms, and there is a small shop at the front.",
+                "tip": "It takes less than an hour, so fit it into a rainy afternoon or the walk between the church and the town pier, and check opening hours with the staff first.",
+                "photo_query": "Nova Shell Museum Panglao Bohol"
+            }
+        ],
+        "sources": [
+            "https://bohol-philippines.com/nova-shell-museum.html",
+            "https://primer.com.ph/travel/2019/04/20/nova-shell-museum-in-panglao-bohol-one-of-the-biggest-shell-collections-in-the-world",
+            "https://tourism.bohol.gov.ph/visitbohol-panglao/"
+        ]
+    },
+    {
+        "psgc": "020901000",
+        "town": "Basco",
+        "province": "Batanes",
+        "spots": [
+            {
+                "name": "Nakamaya Burial Grounds",
+                "type": "heritage",
+                "desc": "An archaeological site in Barangay Diptan where stone markers are laid out in the shape of the traditional Ivatan boat, the tataya. The boat form and the seaward position reflect the old Ivatan belief in life after death, and excavations here in the mid-1990s recovered burials of the pre-Spanish and early colonial period.",
+                "tip": "It is usually reached on foot from the Vayang Rolling Hills side and is not on every North Batan tour, so ask your guide about it ahead of time and wear shoes with grip.",
+                "photo_query": "Nakamaya Burial Grounds Basco Batanes"
+            }
+        ],
+        "sources": [
+            "https://mirror.pia.gov.ph/features/2022/08/02/basco-more-than-just-a-capital",
+            "https://www.thepoortraveler.net/2014/03/batanes-north-batan-tour-guide-rates-basco-philippines/amp",
+            "https://www.breathtakingbatanes.com/assets/files/DizonArcheoVatangBurial.pdf"
+        ]
+    },
+    {
+        "psgc": "076103000",
+        "town": "Lazi",
+        "province": "Siquijor",
+        "spots": [
+            {
+                "name": "Sambulawan Underground River",
+                "type": "cave",
+                "desc": "A cave river in Barangay Tagmanocan that opened to visitors in 2018. A guide leads you into the open cave system, where you wade and swim in cool spring water along a stretch of roughly 200 meters.",
+                "tip": "It is about ten minutes from Lazi town by habal-habal or tricycle, and a guide is assigned at the entrance. Bring water shoes and a dry change of clothes.",
+                "photo_query": "Sambulawan Underground River Lazi Siquijor"
+            }
+        ],
+        "sources": [
+            "https://nashaplaneta.net/asia/philippines/siquijor-ostrov-sambulawan-cave-river_en",
+            "https://evendo.com/locations/philippines/siquijor/attraction/sambulawan-underground-river",
+            "https://medium.com/@QuackersKo/best-things-to-do-on-siquijor-island-philippines-3ef268b3e93c"
+        ]
+    }
+]

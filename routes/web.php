@@ -173,6 +173,10 @@ Route::get('/philippine-tribes-ethnic-groups-cultures-to-meet',
 // Detail pages keep the short /fiestas/{slug} form so individual
 // festival URLs stay clean and shareable. Old /fiestas list URL is
 // 301-redirected so any inbound links keep working.
+// Travel essentials: entry and visa rules, visa types, working, phrases (database/data/travel_essentials.php)
+Route::get('/travel-essentials', [\App\Http\Controllers\TravelEssentialsController::class, 'index'])->name('travel.index');
+Route::get('/travel-essentials/{guide}', [\App\Http\Controllers\TravelEssentialsController::class, 'show'])->name('travel.show')->where('guide', '[a-z0-9-]+');
+
 Route::get('/philippine-fiestas-festivals-guide',
     [\App\Http\Controllers\FiestaController::class, 'index'])
     ->name('fiestas.index');

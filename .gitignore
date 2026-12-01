@@ -25,3 +25,6 @@ Thumbs.db
 
 # Claude Code local agent state
 .claude/
+
+# OpenStreetMap-derived research leads (ODbL), not published
+/tools/destination-research/leads/

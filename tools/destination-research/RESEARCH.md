@@ -7,6 +7,19 @@ page, the provincial tourism office, the Department of Tourism, Wikipedia, PhilA
 established Filipino travel blogs. Do not invent places, dishes, festivals, dates or history. If you
 cannot confirm something, leave it out.
 
+## Leads from OpenStreetMap
+
+Before searching, list what volunteer mappers have tagged in each town (attractions, viewpoints,
+museums, lighthouses, forts, ruins, heritage sites), from the OpenStreetMap exports on
+data.bettergov.ph:
+
+    php tools/destination-research/osm_leads.php show <psgc> [<psgc> ...]
+
+Treat them as leads only. Many are businesses, rentals, resorts, zip lines or misspelled names, and a
+few sit on the wrong side of a town border. Add a lead as a spot only when another real source
+confirms it is a place visitors can go to, and describe it from that source. Do not list
+openstreetmap.org as a source.
+
 ## Output
 
 Write the file path you were given: a JSON array, one object per town, in the order given.

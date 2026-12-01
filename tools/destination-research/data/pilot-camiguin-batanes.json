@@ -68,12 +68,28 @@
       }
     ],
     "foods": [
-      { "name": "Lanzones", "desc": "Camiguin's small, sweet lanzones are harvested around September to November, and fruit sellers set up outside the Gui-ob church ruins and along the highway.", "where": "Vendors outside the church ruins in Bonbon" },
-      { "name": "Pastel", "desc": "The soft bun filled with yema custard that Camiguin is known for, bought by the box as pasalubong.", "where": "Pasalubong shops in Mambajao and near the ports" }
+      {
+        "name": "Lanzones",
+        "desc": "Camiguin's small, sweet lanzones are harvested around September to November, and fruit sellers set up outside the Gui-ob church ruins and along the highway.",
+        "where": "Vendors outside the church ruins in Bonbon"
+      },
+      {
+        "name": "Pastel",
+        "desc": "The soft bun filled with yema custard that Camiguin is known for, bought by the box as pasalubong.",
+        "where": "Pasalubong shops in Mambajao and near the ports"
+      }
     ],
     "festivals": [
-      { "name": "Panaad sa Camiguin", "when": "Holy Week", "desc": "Devotees walk the island's circumferential road as a vow, and many climb the Walkway to the Old Volcano in Bonbon to pray the Stations of the Cross." },
-      { "name": "Catarman Day", "when": "August 30", "desc": "The town's founding anniversary, a special non-working holiday in Catarman under Republic Act 11182." }
+      {
+        "name": "Panaad sa Camiguin",
+        "when": "Holy Week",
+        "desc": "Devotees walk the island's circumferential road as a vow, and many climb the Walkway to the Old Volcano in Bonbon to pray the Stations of the Cross."
+      },
+      {
+        "name": "Catarman Day",
+        "when": "August 30",
+        "desc": "The town's founding anniversary, a special non-working holiday in Catarman under Republic Act 11182."
+      }
     ],
     "history": {
       "heading": "The town that moved after Mount Vulcan",
@@ -83,20 +99,54 @@
     "getting_there": {
       "intro": "Most travelers fly into Laguindingan near Cagayan de Oro, take a bus to Balingoan port and cross to Benoni in Mahinog, then go around the island to Catarman. There are also direct flights from Cebu to Camiguin Airport in Mambajao.",
       "methods": [
-        { "icon": "ferry", "title": "By ferry from Balingoan", "subtitle": "about 1 hour", "detail": "Ferries run through the day from Balingoan, about two hours by bus from Cagayan de Oro, to Benoni port. From Benoni, Catarman's town proper is roughly 40 minutes to an hour by multicab along the south coast." },
-        { "icon": "plane", "title": "By plane from Cebu", "subtitle": "under an hour", "detail": "Flights land at Camiguin Airport in Mambajao, and the Bonbon heritage sites are a short drive west along the coastal road." },
-        { "icon": "ferry", "title": "By ferry from Jagna, Bohol", "subtitle": "about 4 hours", "detail": "A daily roll-on roll-off ferry links Jagna to Balbagon port in Mambajao, useful if you are coming from Bohol." }
+        {
+          "icon": "ferry",
+          "title": "By ferry from Balingoan",
+          "subtitle": "about 1 hour",
+          "detail": "Ferries run through the day from Balingoan, about two hours by bus from Cagayan de Oro, to Benoni port. From Benoni, Catarman's town proper is roughly 40 minutes to an hour by multicab along the south coast."
+        },
+        {
+          "icon": "plane",
+          "title": "By plane from Cebu",
+          "subtitle": "under an hour",
+          "detail": "Flights land at Camiguin Airport in Mambajao, and the Bonbon heritage sites are a short drive west along the coastal road."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry from Jagna, Bohol",
+          "subtitle": "about 4 hours",
+          "detail": "A daily roll-on roll-off ferry links Jagna to Balbagon port in Mambajao, useful if you are coming from Bohol."
+        }
       ],
       "footer": "Multicabs, motorelas and habal-habal run the circumferential road; for the inland falls and springs, hire a driver for the day or rent a motorbike."
     },
     "local_tip": "Bonbon is about 16 km from Catarman's town proper but much nearer Mambajao, so do the Sunken Cemetery, church ruins and Walkway on your way out of the capital, and save the inland falls and springs for a separate loop.",
     "faq": [
-      { "question": "Is the Sunken Cemetery in Catarman or Mambajao?", "answer": "It is in Barangay Bonbon, Catarman, on the west coast. Bonbon is closer to Mambajao than to Catarman's town proper, which is why tours often treat it as a stop just outside the capital." },
-      { "question": "Can you snorkel at the Sunken Cemetery?", "answer": "Yes. The water around the cross is a marine protected area and a common snorkeling and beginner dive site; small boats take you out from the shore." },
-      { "question": "How much time do I need for Catarman?", "answer": "A full day covers the Bonbon heritage sites, Tuasan Falls and one of the springs. The Bonbon sites alone take about half a day." },
-      { "question": "Which day of the week is best for Catarman?", "answer": "Friday or Saturday, so you can end at the night market. Santo Niño Cold Spring is listed as closed on Mondays." }
+      {
+        "question": "Is the Sunken Cemetery in Catarman or Mambajao?",
+        "answer": "It is in Barangay Bonbon, Catarman, on the west coast. Bonbon is closer to Mambajao than to Catarman's town proper, which is why tours often treat it as a stop just outside the capital."
+      },
+      {
+        "question": "Can you snorkel at the Sunken Cemetery?",
+        "answer": "Yes. The water around the cross is a marine protected area and a common snorkeling and beginner dive site; small boats take you out from the shore."
+      },
+      {
+        "question": "How much time do I need for Catarman?",
+        "answer": "A full day covers the Bonbon heritage sites, Tuasan Falls and one of the springs. The Bonbon sites alone take about half a day."
+      },
+      {
+        "question": "Which day of the week is best for Catarman?",
+        "answer": "Friday or Saturday, so you can end at the night market. Santo Niño Cold Spring is listed as closed on Mondays."
+      }
     ],
-    "tags": ["Heritage", "Sunken Cemetery", "Cold springs", "Waterfalls", "Snorkeling", "Pilgrimage"],
+    "tags": [
+      "Heritage",
+      "Sunken Cemetery",
+      "Cold springs",
+      "Waterfalls",
+      "Snorkeling",
+      "Pilgrimage"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Catarman,_Camiguin",
       "https://sites.google.com/view/catarman-camiguin-tourism/tourist-spots",
@@ -157,11 +207,23 @@
       }
     ],
     "foods": [
-      { "name": "Lanzones", "desc": "The fruit Camiguin is famous for, small and sweet, harvested across the island from about September to November.", "where": "Roadside stalls in season" },
-      { "name": "Pastel", "desc": "Camiguin's yema-filled bun, which many travelers pick up by the box before catching the ferry home.", "where": "Pasalubong shops near the ports and in Mambajao" }
+      {
+        "name": "Lanzones",
+        "desc": "The fruit Camiguin is famous for, small and sweet, harvested across the island from about September to November.",
+        "where": "Roadside stalls in season"
+      },
+      {
+        "name": "Pastel",
+        "desc": "Camiguin's yema-filled bun, which many travelers pick up by the box before catching the ferry home.",
+        "where": "Pasalubong shops near the ports and in Mambajao"
+      }
     ],
     "festivals": [
-      { "name": "Holy Week climb of Mount Ilihan", "when": "Holy Week", "desc": "As part of Camiguin's Panaad observance, devotees climb Mount Ilihan to pray, making it the mountain's busiest time of year." }
+      {
+        "name": "Holy Week climb of Mount Ilihan",
+        "when": "Holy Week",
+        "desc": "As part of Camiguin's Panaad observance, devotees climb Mount Ilihan to pray, making it the mountain's busiest time of year."
+      }
     ],
     "history": {
       "heading": "A lookout against raiders",
@@ -171,19 +233,47 @@
     "getting_there": {
       "intro": "Guinsiliban is the first town south of Benoni port, where ferries from Balingoan in Misamis Oriental land.",
       "methods": [
-        { "icon": "ferry", "title": "By ferry from Balingoan", "subtitle": "about 1 hour", "detail": "Take a bus from Cagayan de Oro to Balingoan port, around two hours, cross to Benoni in Mahinog, then ride a multicab or habal-habal south to Guinsiliban and Cantaan." },
-        { "icon": "plane", "title": "By plane from Cebu", "subtitle": "under an hour", "detail": "Camiguin Airport is in Mambajao on the north coast; from there the Cantaan sanctuary is about an hour by road around the east side of the island." }
+        {
+          "icon": "ferry",
+          "title": "By ferry from Balingoan",
+          "subtitle": "about 1 hour",
+          "detail": "Take a bus from Cagayan de Oro to Balingoan port, around two hours, cross to Benoni in Mahinog, then ride a multicab or habal-habal south to Guinsiliban and Cantaan."
+        },
+        {
+          "icon": "plane",
+          "title": "By plane from Cebu",
+          "subtitle": "under an hour",
+          "detail": "Camiguin Airport is in Mambajao on the north coast; from there the Cantaan sanctuary is about an hour by road around the east side of the island."
+        }
       ],
       "footer": "Motorelas and habal-habal wait at Benoni port; agree on the fare and the stops before you set off."
     },
     "local_tip": "Do Cantaan on your arrival or departure day: it is close to Benoni port, so you can snorkel with the clams, eat lunch on the beach and still make an afternoon ferry.",
     "faq": [
-      { "question": "Where is the giant clam sanctuary in Camiguin?", "answer": "It is in Cantaan, Guinsiliban, at Kabila (Kibila) White Beach on the south coast, about an hour from Mambajao and a short ride from Benoni port." },
-      { "question": "Do I need a guide to snorkel with the giant clams?", "answer": "Yes. Snorkeling in the sanctuary is guided, and visitors may not touch or lift the clams or take anything from the water." },
-      { "question": "Can non-swimmers see the clams?", "answer": "Yes. Young clams are kept in tanks on shore, and a glass-bottom boat goes over the snorkeling area." },
-      { "question": "Is there a place to stay in Guinsiliban?", "answer": "There are a few small resorts near Cantaan, but most visitors stay in Mambajao or near Benoni and come on a day trip." }
+      {
+        "question": "Where is the giant clam sanctuary in Camiguin?",
+        "answer": "It is in Cantaan, Guinsiliban, at Kabila (Kibila) White Beach on the south coast, about an hour from Mambajao and a short ride from Benoni port."
+      },
+      {
+        "question": "Do I need a guide to snorkel with the giant clams?",
+        "answer": "Yes. Snorkeling in the sanctuary is guided, and visitors may not touch or lift the clams or take anything from the water."
+      },
+      {
+        "question": "Can non-swimmers see the clams?",
+        "answer": "Yes. Young clams are kept in tanks on shore, and a glass-bottom boat goes over the snorkeling area."
+      },
+      {
+        "question": "Is there a place to stay in Guinsiliban?",
+        "answer": "There are a few small resorts near Cantaan, but most visitors stay in Mambajao or near Benoni and come on a day trip."
+      }
     ],
-    "tags": ["Giant clams", "Snorkeling", "Beach", "Heritage", "Day trip"],
+    "tags": [
+      "Giant clams",
+      "Snorkeling",
+      "Beach",
+      "Heritage",
+      "Day trip"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Guinsiliban",
       "https://en.wikipedia.org/wiki/Camiguin",
@@ -235,11 +325,23 @@
       }
     ],
     "foods": [
-      { "name": "Lagoon seafood and kinilaw", "desc": "Fish and crabs from the Taguines fishpens are cooked to order, fried, steamed, grilled, in soup or as kinilaw.", "where": "J&A Fishpen floating restaurant on Taguines Lagoon" },
-      { "name": "Pastel", "desc": "Boxes of Camiguin's yema-filled buns are the usual thing to carry onto the ferry at Benoni.", "where": "Pasalubong stalls near Benoni port" }
+      {
+        "name": "Lagoon seafood and kinilaw",
+        "desc": "Fish and crabs from the Taguines fishpens are cooked to order, fried, steamed, grilled, in soup or as kinilaw.",
+        "where": "J&A Fishpen floating restaurant on Taguines Lagoon"
+      },
+      {
+        "name": "Pastel",
+        "desc": "Boxes of Camiguin's yema-filled buns are the usual thing to carry onto the ferry at Benoni.",
+        "where": "Pasalubong stalls near Benoni port"
+      }
     ],
     "festivals": [
-      { "name": "Mahinog Charter Day", "when": "July 1", "desc": "A special non-working holiday in Mahinog, set by Republic Act 8253 and marked with a parade and a beauty pageant." }
+      {
+        "name": "Mahinog Charter Day",
+        "when": "July 1",
+        "desc": "A special non-working holiday in Mahinog, set by Republic Act 8253 and marked with a parade and a beauty pageant."
+      }
     ],
     "history": {
       "heading": "Port town of the east coast",
@@ -249,19 +351,47 @@
     "getting_there": {
       "intro": "Most of Camiguin's sea traffic comes in through Mahinog, where ferries from Balingoan land at Benoni port.",
       "methods": [
-        { "icon": "ferry", "title": "By ferry from Balingoan", "subtitle": "about 1 hour", "detail": "Buses from Cagayan de Oro's Agora terminal reach Balingoan port in about two hours, and ferries cross to Benoni through the day." },
-        { "icon": "plane", "title": "By plane from Cebu", "subtitle": "under an hour", "detail": "Flights land in Mambajao; from the airport, Mahinog is about 30 to 40 minutes by multicab along the east coast." }
+        {
+          "icon": "ferry",
+          "title": "By ferry from Balingoan",
+          "subtitle": "about 1 hour",
+          "detail": "Buses from Cagayan de Oro's Agora terminal reach Balingoan port in about two hours, and ferries cross to Benoni through the day."
+        },
+        {
+          "icon": "plane",
+          "title": "By plane from Cebu",
+          "subtitle": "under an hour",
+          "detail": "Flights land in Mambajao; from the airport, Mahinog is about 30 to 40 minutes by multicab along the east coast."
+        }
       ],
       "footer": "Habal-habal and multicabs wait at Benoni port; for Mantigue, ask to be dropped at the San Roque boat landing."
     },
     "local_tip": "If you come in on an early ferry, Mantigue, Taguines and Katunggan are all a short ride from Benoni, so you can do them before checking in elsewhere on the island.",
     "faq": [
-      { "question": "How do I get to Mantigue Island?", "answer": "Hire a boat from the landing at San Roque or Benoni in Mahinog. The trip takes about 25 to 30 minutes and depends on the weather." },
-      { "question": "Is there snorkeling at Mantigue?", "answer": "Yes. The island is a marine sanctuary, and the coral starts a few meters from the beach; guides and gear are available on the island." },
-      { "question": "How far is Benoni port from Mambajao?", "answer": "About 30 to 40 minutes by multicab or habal-habal along the coastal road." },
-      { "question": "Is Mahinog good for families?", "answer": "Yes. Mantigue's beach, the kayaks at Taguines Lagoon and the Katunggan boardwalk are easy outings for children who are comfortable in the water." }
+      {
+        "question": "How do I get to Mantigue Island?",
+        "answer": "Hire a boat from the landing at San Roque or Benoni in Mahinog. The trip takes about 25 to 30 minutes and depends on the weather."
+      },
+      {
+        "question": "Is there snorkeling at Mantigue?",
+        "answer": "Yes. The island is a marine sanctuary, and the coral starts a few meters from the beach; guides and gear are available on the island."
+      },
+      {
+        "question": "How far is Benoni port from Mambajao?",
+        "answer": "About 30 to 40 minutes by multicab or habal-habal along the coastal road."
+      },
+      {
+        "question": "Is Mahinog good for families?",
+        "answer": "Yes. Mantigue's beach, the kayaks at Taguines Lagoon and the Katunggan boardwalk are easy outings for children who are comfortable in the water."
+      }
     ],
-    "tags": ["Island hopping", "Snorkeling", "Mangroves", "Lagoon", "Port town"],
+    "tags": [
+      "Island hopping",
+      "Snorkeling",
+      "Mangroves",
+      "Lagoon",
+      "Port town"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Mahinog",
       "https://en.wikipedia.org/wiki/Mantigue",
@@ -334,12 +464,28 @@
       }
     ],
     "foods": [
-      { "name": "Lanzones", "desc": "Mambajao calls itself the Lanzones Capital of the Philippines, and the sweet, small fruit is in season roughly from September to November.", "where": "Public market and roadside stalls in season" },
-      { "name": "Pastel", "desc": "A soft bun filled with yema custard, now also made with ube, macapuno and other fillings; Vjandep, the best-known maker, has outlets in Mambajao.", "where": "Pastel shops in the town proper" },
-      { "name": "Kiping", "desc": "A thin cassava wafer, fried and drizzled with sticky coconut syrup, sold as a snack around the island.", "where": "Snack vendors outside Katibawasan Falls" }
+      {
+        "name": "Lanzones",
+        "desc": "Mambajao calls itself the Lanzones Capital of the Philippines, and the sweet, small fruit is in season roughly from September to November.",
+        "where": "Public market and roadside stalls in season"
+      },
+      {
+        "name": "Pastel",
+        "desc": "A soft bun filled with yema custard, now also made with ube, macapuno and other fillings; Vjandep, the best-known maker, has outlets in Mambajao.",
+        "where": "Pastel shops in the town proper"
+      },
+      {
+        "name": "Kiping",
+        "desc": "A thin cassava wafer, fried and drizzled with sticky coconut syrup, sold as a snack around the island.",
+        "where": "Snack vendors outside Katibawasan Falls"
+      }
     ],
     "festivals": [
-      { "name": "Lanzones Festival", "when": "Third or fourth week of October", "desc": "Camiguin's biggest festival, centered in Mambajao, with street dancing, a grand parade and trade fair booths at the peak of the lanzones harvest." }
+      {
+        "name": "Lanzones Festival",
+        "when": "Third or fourth week of October",
+        "desc": "Camiguin's biggest festival, centered in Mambajao, with street dancing, a grand parade and trade fair booths at the peak of the lanzones harvest."
+      }
     ],
     "history": {
       "heading": "Breakfast town turned capital",
@@ -349,21 +495,58 @@
     "getting_there": {
       "intro": "Mambajao has Camiguin's airport and Balbagon port, and it is the usual base for exploring the island.",
       "methods": [
-        { "icon": "plane", "title": "By plane from Cebu", "subtitle": "about 35 to 45 minutes", "detail": "Direct flights from Mactan-Cebu land at Camiguin Airport, a short ride from the town proper and the beach resorts." },
-        { "icon": "ferry", "title": "By ferry from Balingoan", "subtitle": "about 1 hour, plus 30 to 40 minutes by road", "detail": "Cross from Balingoan to Benoni port in Mahinog, then take a multicab or habal-habal north to Mambajao." },
-        { "icon": "ferry", "title": "By ferry from Jagna, Bohol", "subtitle": "about 4 to 4.5 hours", "detail": "A daily roll-on roll-off ferry runs between Jagna and Balbagon port in Mambajao." }
+        {
+          "icon": "plane",
+          "title": "By plane from Cebu",
+          "subtitle": "about 35 to 45 minutes",
+          "detail": "Direct flights from Mactan-Cebu land at Camiguin Airport, a short ride from the town proper and the beach resorts."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry from Balingoan",
+          "subtitle": "about 1 hour, plus 30 to 40 minutes by road",
+          "detail": "Cross from Balingoan to Benoni port in Mahinog, then take a multicab or habal-habal north to Mambajao."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry from Jagna, Bohol",
+          "subtitle": "about 4 to 4.5 hours",
+          "detail": "A daily roll-on roll-off ferry runs between Jagna and Balbagon port in Mambajao."
+        }
       ],
       "footer": "Motorelas run around town; for the falls, hot springs and White Island, hire a habal-habal or multicab for a few hours, or rent a motorbike if you have a license."
     },
     "local_tip": "Do White Island first thing in the morning, spend the hot middle of the day in the cold pool at Katibawasan, and finish at Ardent in the evening; it keeps you out of the sun when it is strongest.",
     "faq": [
-      { "question": "How many days do I need in Mambajao?", "answer": "Two days covers White Island, the falls, Ardent and the heritage houses. Add a third day if you plan to climb Mount Hibok-Hibok." },
-      { "question": "Do I need a guide to climb Mount Hibok-Hibok?", "answer": "Yes. Register at the DENR office in Mambajao and hire an accredited guide; the climb is usually done as a long day hike." },
-      { "question": "What is the best time to visit White Island?", "answer": "Early morning or late afternoon. The sandbar has no shade and gets much smaller at high tide." },
-      { "question": "What should I buy as pasalubong?", "answer": "Camiguin pastel, the yema-filled bun, and fresh lanzones if you are there during the harvest." },
-      { "question": "Is Mambajao good for families?", "answer": "Yes. The calm side of White Island, the Katibawasan pool and the resort beaches all suit children, as long as you keep them away from the strong currents on the ocean side of the sandbar." }
+      {
+        "question": "How many days do I need in Mambajao?",
+        "answer": "Two days covers White Island, the falls, Ardent and the heritage houses. Add a third day if you plan to climb Mount Hibok-Hibok."
+      },
+      {
+        "question": "Do I need a guide to climb Mount Hibok-Hibok?",
+        "answer": "Yes. Register at the DENR office in Mambajao and hire an accredited guide; the climb is usually done as a long day hike."
+      },
+      {
+        "question": "What is the best time to visit White Island?",
+        "answer": "Early morning or late afternoon. The sandbar has no shade and gets much smaller at high tide."
+      },
+      {
+        "question": "What should I buy as pasalubong?",
+        "answer": "Camiguin pastel, the yema-filled bun, and fresh lanzones if you are there during the harvest."
+      },
+      {
+        "question": "Is Mambajao good for families?",
+        "answer": "Yes. The calm side of White Island, the Katibawasan pool and the resort beaches all suit children, as long as you keep them away from the strong currents on the ocean side of the sandbar."
+      }
     ],
-    "tags": ["White Island", "Waterfalls", "Hot springs", "Volcano hike", "Lanzones", "Heritage houses"],
+    "tags": [
+      "White Island",
+      "Waterfalls",
+      "Hot springs",
+      "Volcano hike",
+      "Lanzones",
+      "Heritage houses"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Mambajao",
       "https://en.wikipedia.org/wiki/Camiguin",
@@ -418,8 +601,16 @@
       }
     ],
     "foods": [
-      { "name": "Lanzones", "desc": "Camiguin's signature fruit, sold along the highway during the harvest from roughly September to November.", "where": "Roadside stalls in season" },
-      { "name": "Pastel", "desc": "The yema-filled bun of Camiguin, an easy snack for a long island loop.", "where": "Pasalubong shops in Mambajao and near the ports" }
+      {
+        "name": "Lanzones",
+        "desc": "Camiguin's signature fruit, sold along the highway during the harvest from roughly September to November.",
+        "where": "Roadside stalls in season"
+      },
+      {
+        "name": "Pastel",
+        "desc": "The yema-filled bun of Camiguin, an easy snack for a long island loop.",
+        "where": "Pasalubong shops in Mambajao and near the ports"
+      }
     ],
     "festivals": [],
     "history": {
@@ -430,18 +621,42 @@
     "getting_there": {
       "intro": "Sagay is on Camiguin's south coast, between Guinsiliban and Catarman on the circumferential road.",
       "methods": [
-        { "icon": "ferry", "title": "By ferry from Balingoan to Benoni", "subtitle": "about 1 hour", "detail": "From Benoni port in Mahinog, ride a multicab or habal-habal south and then west past Guinsiliban to Sagay." },
-        { "icon": "plane", "title": "By plane from Cebu", "subtitle": "under an hour", "detail": "From Camiguin Airport in Mambajao, Sagay is on the far side of the island; a hired driver can include it in a full island tour." }
+        {
+          "icon": "ferry",
+          "title": "By ferry from Balingoan to Benoni",
+          "subtitle": "about 1 hour",
+          "detail": "From Benoni port in Mahinog, ride a multicab or habal-habal south and then west past Guinsiliban to Sagay."
+        },
+        {
+          "icon": "plane",
+          "title": "By plane from Cebu",
+          "subtitle": "under an hour",
+          "detail": "From Camiguin Airport in Mambajao, Sagay is on the far side of the island; a hired driver can include it in a full island tour."
+        }
       ],
       "footer": "Jeepneys and multicabs pass through on the highway, but a hired habal-habal is more practical for the Binangawan road."
     },
     "local_tip": "Ask around the town proper or at the municipal hall for a Binangawan guide the day before; there may be nobody waiting at the trailhead, and the path into the forest is easy to lose.",
     "faq": [
-      { "question": "Is Sagay worth a stop?", "answer": "As a short stop on an island loop, yes, for the 1882 church and the British cannon. Plan a half day only if you want to hike to Binangawan Falls." },
-      { "question": "How hard is the hike to Binangawan Falls?", "answer": "Accounts range from a 30-minute walk to an hour-long jungle trek after a steep road to the jump-off. Go with a local guide and skip it right after heavy rain." },
-      { "question": "Where should I stay when visiting Sagay?", "answer": "Mambajao has the most options, and the area around Benoni port is closer. Sagay is usually visited as a day stop." }
+      {
+        "question": "Is Sagay worth a stop?",
+        "answer": "As a short stop on an island loop, yes, for the 1882 church and the British cannon. Plan a half day only if you want to hike to Binangawan Falls."
+      },
+      {
+        "question": "How hard is the hike to Binangawan Falls?",
+        "answer": "Accounts range from a 30-minute walk to an hour-long jungle trek after a steep road to the jump-off. Go with a local guide and skip it right after heavy rain."
+      },
+      {
+        "question": "Where should I stay when visiting Sagay?",
+        "answer": "Mambajao has the most options, and the area around Benoni port is closer. Sagay is usually visited as a day stop."
+      }
     ],
-    "tags": ["Heritage church", "Waterfall trek", "Island loop", "Quiet town"],
+    "tags": [
+      "Heritage church",
+      "Waterfall trek",
+      "Island loop",
+      "Quiet town"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Sagay,_Camiguin",
       "https://en.wikipedia.org/wiki/Camiguin",
@@ -532,17 +747,47 @@
         "desc": "The 1,009-meter volcano behind Basco, whose ancient eruptions produced the boulders at Valugan. The trail starts near the airport and takes about 3 to 4 hours through grassland and forest to a summit that is often in cloud.",
         "tip": "Arrange a guide through your inn the day before and start at first light; the drier months give the best chance of a clear summit.",
         "photo_query": "Mount Iraya Batanes"
+      },
+      {
+        "name": "Nakamaya Burial Grounds",
+        "type": "heritage",
+        "desc": "An archaeological site in Barangay Diptan where stone markers are laid out in the shape of the traditional Ivatan boat, the tataya. The boat form and the seaward position reflect the old Ivatan belief in life after death, and excavations here in the mid-1990s recovered burials of the pre-Spanish and early colonial period.",
+        "tip": "It is usually reached on foot from the Vayang Rolling Hills side and is not on every North Batan tour, so ask your guide about it ahead of time and wear shoes with grip.",
+        "photo_query": "Nakamaya Burial Grounds Basco Batanes"
       }
     ],
     "foods": [
-      { "name": "Uvud balls", "desc": "Balls made from the pith of the banana trunk mixed with meat or flying fish, a dish found on Ivatan home tables and restaurant menus.", "where": "Ivatan restaurants and inns around Basco" },
-      { "name": "Luñis", "desc": "Pork slow-cooked with salt until the fat renders and the meat turns dry and golden, the Ivatan cousin of adobo that keeps for a long time in jars.", "where": "Homestays and restaurants in Basco" },
-      { "name": "Dibang", "desc": "Flying fish, caught in season from about February to April and eaten grilled, fried or dried, often at breakfast.", "where": "Carinderias around the Basco plaza" },
-      { "name": "Vunes", "desc": "Dried taro stalks cooked with garlic and sometimes pork, a common Ivatan vegetable dish." }
+      {
+        "name": "Uvud balls",
+        "desc": "Balls made from the pith of the banana trunk mixed with meat or flying fish, a dish found on Ivatan home tables and restaurant menus.",
+        "where": "Ivatan restaurants and inns around Basco"
+      },
+      {
+        "name": "Luñis",
+        "desc": "Pork slow-cooked with salt until the fat renders and the meat turns dry and golden, the Ivatan cousin of adobo that keeps for a long time in jars.",
+        "where": "Homestays and restaurants in Basco"
+      },
+      {
+        "name": "Dibang",
+        "desc": "Flying fish, caught in season from about February to April and eaten grilled, fried or dried, often at breakfast.",
+        "where": "Carinderias around the Basco plaza"
+      },
+      {
+        "name": "Vunes",
+        "desc": "Dried taro stalks cooked with garlic and sometimes pork, a common Ivatan vegetable dish."
+      }
     ],
     "festivals": [
-      { "name": "Batanes Day and Vunung Festival", "when": "June 26, with events through the week before", "desc": "The founding anniversary of the province, marked in Basco with a thanksgiving Mass, a parade in Ivatan dress and a shared lunch of vunung, food wrapped in kabaya leaves, prepared by the six towns." },
-      { "name": "Santo Domingo de Guzman Fiesta", "when": "August 8", "desc": "Basco's town fiesta for its patron, St. Dominic, with novena Masses beforehand, religious theater and folk dances." }
+      {
+        "name": "Batanes Day and Vunung Festival",
+        "when": "June 26, with events through the week before",
+        "desc": "The founding anniversary of the province, marked in Basco with a thanksgiving Mass, a parade in Ivatan dress and a shared lunch of vunung, food wrapped in kabaya leaves, prepared by the six towns."
+      },
+      {
+        "name": "Santo Domingo de Guzman Fiesta",
+        "when": "August 8",
+        "desc": "Basco's town fiesta for its patron, St. Dominic, with novena Masses beforehand, religious theater and folk dances."
+      }
     ],
     "history": {
       "heading": "Where Spanish Batanes began",
@@ -552,19 +797,48 @@
     "getting_there": {
       "intro": "Basco Airport is the gateway to Batanes, with flights from Luzon landing a few minutes from the town proper.",
       "methods": [
-        { "icon": "plane", "title": "By plane from Manila or Clark", "subtitle": "about 1.5 to 2 hours", "detail": "Philippine Airlines flies to Basco from Manila and Clark, and Cebu Pacific has also served the Manila route. Schedules thin out and cancellations rise in typhoon season." },
-        { "icon": "car", "title": "From the airport to town", "subtitle": "a few minutes", "detail": "Basco Airport sits at the edge of town, and tricycles wait for arriving flights." }
+        {
+          "icon": "plane",
+          "title": "By plane from Manila or Clark",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Philippine Airlines flies to Basco from Manila and Clark, and Cebu Pacific has also served the Manila route. Schedules thin out and cancellations rise in typhoon season."
+        },
+        {
+          "icon": "car",
+          "title": "From the airport to town",
+          "subtitle": "a few minutes",
+          "detail": "Basco Airport sits at the edge of town, and tricycles wait for arriving flights."
+        }
       ],
       "footer": "Tricycles are the standard way around Basco and on the North and South Batan tours; bicycles can also be rented in town."
     },
     "local_tip": "Keep your first or last day in Batanes free. Flights in and out of Basco are often delayed or cancelled by wind and rain, and a spare day saves you from rebooking in a rush.",
     "faq": [
-      { "question": "How many days do I need in Batanes?", "answer": "Plan at least three full days from Basco: one for North Batan, one for South Batan and one for Sabtang. Add two nights for Itbayat, plus a buffer day for the weather." },
-      { "question": "What is the best month to visit Basco?", "answer": "March to May, when the weather is most settled and flights are least likely to be cancelled. Typhoon season runs roughly June to October." },
-      { "question": "How do I get around Basco?", "answer": "Hire a tricycle with a driver for the North Batan tour, or rent a bicycle for short trips. Most sights are within a few kilometers of the plaza." },
-      { "question": "Can you swim at Valugan Beach?", "answer": "No. The shore is all boulders and the Pacific surf is strong; it is a place for photos and sunrise, not swimming." }
+      {
+        "question": "How many days do I need in Batanes?",
+        "answer": "Plan at least three full days from Basco: one for North Batan, one for South Batan and one for Sabtang. Add two nights for Itbayat, plus a buffer day for the weather."
+      },
+      {
+        "question": "What is the best month to visit Basco?",
+        "answer": "March to May, when the weather is most settled and flights are least likely to be cancelled. Typhoon season runs roughly June to October."
+      },
+      {
+        "question": "How do I get around Basco?",
+        "answer": "Hire a tricycle with a driver for the North Batan tour, or rent a bicycle for short trips. Most sights are within a few kilometers of the plaza."
+      },
+      {
+        "question": "Can you swim at Valugan Beach?",
+        "answer": "No. The shore is all boulders and the Pacific surf is strong; it is a place for photos and sunrise, not swimming."
+      }
     ],
-    "tags": ["Lighthouse", "Rolling hills", "Boulder beach", "Heritage", "Mount Iraya", "Ivatan food"],
+    "tags": [
+      "Lighthouse",
+      "Rolling hills",
+      "Boulder beach",
+      "Heritage",
+      "Mount Iraya",
+      "Ivatan food"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Basco,_Batanes",
       "https://en.wikipedia.org/wiki/Basco_Cathedral",
@@ -577,7 +851,10 @@
       "https://www.pinoymountaineer.com/2008/04/mt-iraya-1009.html",
       "https://batanestravelandtours.com/?p=2122",
       "https://bscbatanes.edu.ph/bsc-joins-the-province-in-celebrating-the-vunung-festival-and-the-243rd-foundation-day-of-batanes",
-      "https://www.gamintraveler.com/2023/11/15/best-batanes-food-where-to-eat-in-batanes/"
+      "https://www.gamintraveler.com/2023/11/15/best-batanes-food-where-to-eat-in-batanes/",
+      "https://mirror.pia.gov.ph/features/2022/08/02/basco-more-than-just-a-capital",
+      "https://www.thepoortraveler.net/2014/03/batanes-north-batan-tour-guide-rates-basco-philippines/amp",
+      "https://www.breathtakingbatanes.com/assets/files/DizonArcheoVatangBurial.pdf"
     ]
   },
   {
@@ -649,8 +926,16 @@
       }
     ],
     "foods": [
-      { "name": "Uvi and root crops", "desc": "Yam, taro and sweet potato have long been staples on Itbayat, where farming centers on root crops.", "where": "Homestay meals" },
-      { "name": "Luñis", "desc": "Salt-cooked pork, dry and golden, the preserved meat of Batanes that often turns up in homestay meals.", "where": "Homestays and carinderias in the town center" }
+      {
+        "name": "Uvi and root crops",
+        "desc": "Yam, taro and sweet potato have long been staples on Itbayat, where farming centers on root crops.",
+        "where": "Homestay meals"
+      },
+      {
+        "name": "Luñis",
+        "desc": "Salt-cooked pork, dry and golden, the preserved meat of Batanes that often turns up in homestay meals.",
+        "where": "Homestays and carinderias in the town center"
+      }
     ],
     "festivals": [],
     "history": {
@@ -661,19 +946,47 @@
     "getting_there": {
       "intro": "Itbayat is reached only from Batan Island, by faluwa boat or by a small plane from Basco.",
       "methods": [
-        { "icon": "boat", "title": "By faluwa from Batan", "subtitle": "about 3 to 4 hours", "detail": "Boats leave early, usually around 6 AM, and head back the same morning once cargo is unloaded. The open-deck crossing is often rough, there are no proper seats, and trips are cancelled in bad weather." },
-        { "icon": "plane", "title": "By small plane from Basco", "subtitle": "about 10 to 15 minutes", "detail": "Light aircraft with a handful of seats fly between Basco and Itbayat on an irregular schedule and only when full, so book early and keep the boat as a backup." }
+        {
+          "icon": "boat",
+          "title": "By faluwa from Batan",
+          "subtitle": "about 3 to 4 hours",
+          "detail": "Boats leave early, usually around 6 AM, and head back the same morning once cargo is unloaded. The open-deck crossing is often rough, there are no proper seats, and trips are cancelled in bad weather."
+        },
+        {
+          "icon": "plane",
+          "title": "By small plane from Basco",
+          "subtitle": "about 10 to 15 minutes",
+          "detail": "Light aircraft with a handful of seats fly between Basco and Itbayat on an irregular schedule and only when full, so book early and keep the boat as a backup."
+        }
       ],
       "footer": "There are only a few tricycles on the island; guides often use motorbikes or arrange a tricycle, and many sites end with a long walk."
     },
     "local_tip": "Take seasickness tablets before boarding the faluwa and keep your bag in a waterproof sack; spray and swell are part of every crossing.",
     "faq": [
-      { "question": "How do I get to Itbayat from Basco?", "answer": "Take the early-morning faluwa from Batan, about three to four hours in good weather, or a small plane from Basco Airport when one is flying. Both depend on the weather." },
-      { "question": "How many days should I spend on Itbayat?", "answer": "At least two nights. Boats return early in the day, the main hikes take half a day each, and you need slack for cancelled crossings." },
-      { "question": "Can I visit Torongan Cave?", "answer": "The cave has been closed since a typhoon destroyed its mouth. Ask the municipal tourism office or your guide about the current state of the Torongan trail and the hills above it." },
-      { "question": "Is Itbayat good for families?", "answer": "It suits older children who can handle long walks and a rough boat ride. Facilities are basic and the cliff edges have no railings." }
+      {
+        "question": "How do I get to Itbayat from Basco?",
+        "answer": "Take the early-morning faluwa from Batan, about three to four hours in good weather, or a small plane from Basco Airport when one is flying. Both depend on the weather."
+      },
+      {
+        "question": "How many days should I spend on Itbayat?",
+        "answer": "At least two nights. Boats return early in the day, the main hikes take half a day each, and you need slack for cancelled crossings."
+      },
+      {
+        "question": "Can I visit Torongan Cave?",
+        "answer": "The cave has been closed since a typhoon destroyed its mouth. Ask the municipal tourism office or your guide about the current state of the Torongan trail and the hills above it."
+      },
+      {
+        "question": "Is Itbayat good for families?",
+        "answer": "It suits older children who can handle long walks and a rough boat ride. Facilities are basic and the cliff edges have no railings."
+      }
     ],
-    "tags": ["Cliffs", "Archaeology", "Remote island", "Hiking", "Homestays"],
+    "tags": [
+      "Cliffs",
+      "Archaeology",
+      "Remote island",
+      "Hiking",
+      "Homestays"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Itbayat,_Batanes",
       "https://en.wikipedia.org/wiki/Itbayat_Church",
@@ -732,11 +1045,23 @@
       }
     ],
     "foods": [
-      { "name": "Bukayo", "desc": "Shredded coconut cooked down in sugar, a homemade sweet sold in small packs.", "where": "Honesty Coffee Shop" },
-      { "name": "Garlic chips", "desc": "Crisp fried garlic from Batanes, an easy pasalubong to carry home.", "where": "Honesty Coffee Shop" }
+      {
+        "name": "Bukayo",
+        "desc": "Shredded coconut cooked down in sugar, a homemade sweet sold in small packs.",
+        "where": "Honesty Coffee Shop"
+      },
+      {
+        "name": "Garlic chips",
+        "desc": "Crisp fried garlic from Batanes, an easy pasalubong to carry home.",
+        "where": "Honesty Coffee Shop"
+      }
     ],
     "festivals": [
-      { "name": "San Jose Obrero Fiesta", "when": "May 1", "desc": "Ivana's town fiesta for St. Joseph the Worker, with novena Masses beforehand, religious theater and folk dances." }
+      {
+        "name": "San Jose Obrero Fiesta",
+        "when": "May 1",
+        "desc": "Ivana's town fiesta for St. Joseph the Worker, with novena Masses beforehand, religious theater and folk dances."
+      }
     ],
     "history": {
       "heading": "Uprising, revolution and a church by the sea",
@@ -746,18 +1071,43 @@
     "getting_there": {
       "intro": "Ivana is about 14 km south of Basco on Batan Island's west coast road.",
       "methods": [
-        { "icon": "car", "title": "By tricycle or van from Basco", "subtitle": "about 20 to 40 minutes", "detail": "Hire a tricycle or join a South Batan tour; the road passes Chawa View Deck and Mahatao before reaching Ivana." },
-        { "icon": "plane", "title": "By plane to Basco", "subtitle": "about 1.5 to 2 hours from Manila", "detail": "All flights into Batanes land at Basco Airport; continue south by road." }
+        {
+          "icon": "car",
+          "title": "By tricycle or van from Basco",
+          "subtitle": "about 20 to 40 minutes",
+          "detail": "Hire a tricycle or join a South Batan tour; the road passes Chawa View Deck and Mahatao before reaching Ivana."
+        },
+        {
+          "icon": "plane",
+          "title": "By plane to Basco",
+          "subtitle": "about 1.5 to 2 hours from Manila",
+          "detail": "All flights into Batanes land at Basco Airport; continue south by road."
+        }
       ],
       "footer": "Ivana's sights are within walking distance of one another around the church and port."
     },
     "local_tip": "If you are going to Sabtang, have your tricycle drop you at the Ivana port for the early boat, and leave the House of Dakay and Honesty stops for the afternoon on the way back to Basco.",
     "faq": [
-      { "question": "How do I get from Ivana to Sabtang?", "answer": "Faluwas leave from the port at Radiwan in the early morning and take about 30 to 45 minutes. The channel can be rough, and boats do not sail in bad weather." },
-      { "question": "How does the Honesty Coffee Shop work?", "answer": "There is no staff at the counter. You choose your items, check the listed prices, record what you took in the logbook and leave payment in the box." },
-      { "question": "Can you go inside the House of Dakay?", "answer": "Visitors usually can, but the interior is bare and the house is privately owned by the Estrella family, so keep the visit short and respectful." }
+      {
+        "question": "How do I get from Ivana to Sabtang?",
+        "answer": "Faluwas leave from the port at Radiwan in the early morning and take about 30 to 45 minutes. The channel can be rough, and boats do not sail in bad weather."
+      },
+      {
+        "question": "How does the Honesty Coffee Shop work?",
+        "answer": "There is no staff at the counter. You choose your items, check the listed prices, record what you took in the logbook and leave payment in the box."
+      },
+      {
+        "question": "Can you go inside the House of Dakay?",
+        "answer": "Visitors usually can, but the interior is bare and the house is privately owned by the Estrella family, so keep the visit short and respectful."
+      }
     ],
-    "tags": ["Heritage house", "Honesty Coffee Shop", "Church", "Sabtang port", "South Batan"],
+    "tags": [
+      "Heritage house",
+      "Honesty Coffee Shop",
+      "Church",
+      "Sabtang port",
+      "South Batan"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Ivana,_Batanes",
       "https://benjielayug.com/2024/12/church-of-st-joseph-the-worker-ivana-batanes.html",
@@ -837,13 +1187,33 @@
       }
     ],
     "foods": [
-      { "name": "Arayu", "desc": "Dolphinfish, or dorado, called arayu in Ivatan and caught by Diura's fishermen in the March to May season, eaten fresh or dried.", "where": "Diura Fishing Village in season" },
-      { "name": "Batanes lobster", "desc": "Lobster from the surrounding waters, served when the fishermen have a catch.", "where": "The canteen at Racuh a Payaman" },
-      { "name": "Uvud balls", "desc": "Ivatan balls of banana-trunk pith and meat, a standard on South Batan lunch menus.", "where": "The canteen at Racuh a Payaman" }
+      {
+        "name": "Arayu",
+        "desc": "Dolphinfish, or dorado, called arayu in Ivatan and caught by Diura's fishermen in the March to May season, eaten fresh or dried.",
+        "where": "Diura Fishing Village in season"
+      },
+      {
+        "name": "Batanes lobster",
+        "desc": "Lobster from the surrounding waters, served when the fishermen have a catch.",
+        "where": "The canteen at Racuh a Payaman"
+      },
+      {
+        "name": "Uvud balls",
+        "desc": "Ivatan balls of banana-trunk pith and meat, a standard on South Batan lunch menus.",
+        "where": "The canteen at Racuh a Payaman"
+      }
     ],
     "festivals": [
-      { "name": "Kapayvanuvanua", "when": "First week of March", "desc": "Diura's fishermen open the dorado season with a ritual offering, butchering a pig and offering food to the spirits for a safe and plentiful season." },
-      { "name": "San Carlos Borromeo Fiesta", "when": "November 4", "desc": "Mahatao's town fiesta for its patron, with novena Masses beforehand, religious theater and folk dances." }
+      {
+        "name": "Kapayvanuvanua",
+        "when": "First week of March",
+        "desc": "Diura's fishermen open the dorado season with a ritual offering, butchering a pig and offering food to the spirits for a safe and plentiful season."
+      },
+      {
+        "name": "San Carlos Borromeo Fiesta",
+        "when": "November 4",
+        "desc": "Mahatao's town fiesta for its patron, with novena Masses beforehand, religious theater and folk dances."
+      }
     ],
     "history": {
       "heading": "Stone church, revolution and an old fishing clan",
@@ -853,19 +1223,47 @@
     "getting_there": {
       "intro": "Mahatao is on Batan Island's national road, south of Basco and north of Ivana.",
       "methods": [
-        { "icon": "car", "title": "By tricycle from Basco", "subtitle": "about 30 minutes", "detail": "Hire a tricycle or van for the South Batan tour, which usually starts at Chawa View Deck and passes through Mahatao before going on to Uyugan and Ivana." },
-        { "icon": "plane", "title": "By plane to Basco", "subtitle": "about 1.5 to 2 hours from Manila", "detail": "All flights into Batanes land at Basco Airport; continue south by road." }
+        {
+          "icon": "car",
+          "title": "By tricycle from Basco",
+          "subtitle": "about 30 minutes",
+          "detail": "Hire a tricycle or van for the South Batan tour, which usually starts at Chawa View Deck and passes through Mahatao before going on to Uyugan and Ivana."
+        },
+        {
+          "icon": "plane",
+          "title": "By plane to Basco",
+          "subtitle": "about 1.5 to 2 hours from Manila",
+          "detail": "All flights into Batanes land at Basco Airport; continue south by road."
+        }
       ],
       "footer": "Bicycles can be rented in Basco, but the hills are steep and the wind strong, so a tricycle is the easier way to cover Mahatao."
     },
     "local_tip": "Bring a towel and swimsuit on the South Batan day; the Fountain of Youth near Diura is a short walk from the village and makes a cold dip after a hot morning on the hills.",
     "faq": [
-      { "question": "What is Racuh a Payaman?", "answer": "It is a communal pasture in Mahatao, managed by local cattle raisers and protected by law, known to visitors as Marlboro Country for its rolling hills above the Pacific." },
-      { "question": "Can you swim in Mahatao?", "answer": "Yes, at Maydangeb White Beach and the lagoon next to it, which are among the few calm swimming spots on Batan. Check the sea before going in." },
-      { "question": "When is the dorado season in Diura?", "answer": "Roughly March to May. It begins with the kapayvanuvanua ritual in the first week of March." },
-      { "question": "How long does a Mahatao visit take?", "answer": "Half a day covers the church, Chawa, Racuh a Payaman and Diura; add an hour or two to swim at Maydangeb." }
+      {
+        "question": "What is Racuh a Payaman?",
+        "answer": "It is a communal pasture in Mahatao, managed by local cattle raisers and protected by law, known to visitors as Marlboro Country for its rolling hills above the Pacific."
+      },
+      {
+        "question": "Can you swim in Mahatao?",
+        "answer": "Yes, at Maydangeb White Beach and the lagoon next to it, which are among the few calm swimming spots on Batan. Check the sea before going in."
+      },
+      {
+        "question": "When is the dorado season in Diura?",
+        "answer": "Roughly March to May. It begins with the kapayvanuvanua ritual in the first week of March."
+      },
+      {
+        "question": "How long does a Mahatao visit take?",
+        "answer": "Half a day covers the church, Chawa, Racuh a Payaman and Diura; add an hour or two to swim at Maydangeb."
+      }
     ],
-    "tags": ["Heritage church", "Rolling hills", "Fishing village", "Beach", "South Batan"],
+    "tags": [
+      "Heritage church",
+      "Rolling hills",
+      "Fishing village",
+      "Beach",
+      "South Batan"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Mahatao,_Batanes",
       "https://benjielayug.com/2024/12/church-of-st-charles-borromeo-mahatao-batanes-2.html",
@@ -941,14 +1339,38 @@
       }
     ],
     "foods": [
-      { "name": "Palek", "desc": "The fermented sugarcane wine of the Ivatan, darkened with tree bark, sold in bottles at roadside huts.", "where": "Huts at the Chamantad-Tiñan Viewpoint" },
-      { "name": "Tubho tea", "desc": "The traditional Ivatan tea, brewed from dried leaves gathered in the hills and usually sweetened with brown sugar.", "where": "Huts at the Chamantad-Tiñan Viewpoint" },
-      { "name": "Ivatan lunch plate", "desc": "Home-style Ivatan cooking such as uvud, luñis and fresh fish, served to tour groups at midday.", "where": "The canteen at Morong Beach" }
+      {
+        "name": "Palek",
+        "desc": "The fermented sugarcane wine of the Ivatan, darkened with tree bark, sold in bottles at roadside huts.",
+        "where": "Huts at the Chamantad-Tiñan Viewpoint"
+      },
+      {
+        "name": "Tubho tea",
+        "desc": "The traditional Ivatan tea, brewed from dried leaves gathered in the hills and usually sweetened with brown sugar.",
+        "where": "Huts at the Chamantad-Tiñan Viewpoint"
+      },
+      {
+        "name": "Ivatan lunch plate",
+        "desc": "Home-style Ivatan cooking such as uvud, luñis and fresh fish, served to tour groups at midday.",
+        "where": "The canteen at Morong Beach"
+      }
     ],
     "festivals": [
-      { "name": "San Vicente Ferrer Fiesta", "when": "April 27", "desc": "Sabtang's town fiesta for its patron, with novena Masses beforehand, religious theater and folk dances." },
-      { "name": "Vakul-Kanayi Festival", "when": "Late April, around the town fiesta", "desc": "First staged on Sabtang in late April, it honors the vakul headdress and kanayi vest with street dancing, laji singing and performances by groups from the barangays." },
-      { "name": "Santa Rosa de Lima Fiesta", "when": "August 23", "desc": "Chavayan's village fiesta, centered on its cogon-roofed chapel." }
+      {
+        "name": "San Vicente Ferrer Fiesta",
+        "when": "April 27",
+        "desc": "Sabtang's town fiesta for its patron, with novena Masses beforehand, religious theater and folk dances."
+      },
+      {
+        "name": "Vakul-Kanayi Festival",
+        "when": "Late April, around the town fiesta",
+        "desc": "First staged on Sabtang in late April, it honors the vakul headdress and kanayi vest with street dancing, laji singing and performances by groups from the barangays."
+      },
+      {
+        "name": "Santa Rosa de Lima Fiesta",
+        "when": "August 23",
+        "desc": "Chavayan's village fiesta, centered on its cogon-roofed chapel."
+      }
     ],
     "history": {
       "heading": "Exile and return",
@@ -958,19 +1380,47 @@
     "getting_there": {
       "intro": "Sabtang is reached by faluwa from Ivana on Batan Island, about 14 km south of Basco.",
       "methods": [
-        { "icon": "car", "title": "By tricycle from Basco to Ivana", "subtitle": "about 20 to 40 minutes", "detail": "Leave Basco early to reach the port at Radiwan, Ivana, in time for the morning boats." },
-        { "icon": "boat", "title": "By faluwa from Ivana", "subtitle": "about 30 to 45 minutes", "detail": "Boats run in the morning, and the last trip back to Batan has been in the early afternoon, so day-trippers should keep an eye on the time." }
+        {
+          "icon": "car",
+          "title": "By tricycle from Basco to Ivana",
+          "subtitle": "about 20 to 40 minutes",
+          "detail": "Leave Basco early to reach the port at Radiwan, Ivana, in time for the morning boats."
+        },
+        {
+          "icon": "boat",
+          "title": "By faluwa from Ivana",
+          "subtitle": "about 30 to 45 minutes",
+          "detail": "Boats run in the morning, and the last trip back to Batan has been in the early afternoon, so day-trippers should keep an eye on the time."
+        }
       ],
       "footer": "Tricycles and vans wait at the Sabtang port for the island loop, which reaches Savidug, Chavayan and Morong in a few hours."
     },
     "local_tip": "Stay a night if you can. Day tours are squeezed between the morning boat and the early-afternoon return, while an overnight lets you see Chavayan quietly in the evening and the next morning.",
     "faq": [
-      { "question": "How do I get to Sabtang?", "answer": "Take a tricycle from Basco to the port in Ivana, then a faluwa for about 30 to 45 minutes. Boats do not sail when the sea is rough." },
-      { "question": "Can Sabtang be done as a day trip?", "answer": "Yes, many visitors do it in a morning, but the loop is rushed and the last boat back leaves in the early afternoon. An overnight stay is more relaxed." },
-      { "question": "Can you swim on Sabtang?", "answer": "Morong Beach has calmer water than most of the coast and is the usual swim stop. Check conditions first, since the sea can change quickly." },
-      { "question": "What should I buy on Sabtang?", "answer": "Woven pieces from the Sabtang Weavers Association in Chavayan, and palek or tubho tea from the huts at Chamantad-Tiñan." }
+      {
+        "question": "How do I get to Sabtang?",
+        "answer": "Take a tricycle from Basco to the port in Ivana, then a faluwa for about 30 to 45 minutes. Boats do not sail when the sea is rough."
+      },
+      {
+        "question": "Can Sabtang be done as a day trip?",
+        "answer": "Yes, many visitors do it in a morning, but the loop is rushed and the last boat back leaves in the early afternoon. An overnight stay is more relaxed."
+      },
+      {
+        "question": "Can you swim on Sabtang?",
+        "answer": "Morong Beach has calmer water than most of the coast and is the usual swim stop. Check conditions first, since the sea can change quickly."
+      },
+      {
+        "question": "What should I buy on Sabtang?",
+        "answer": "Woven pieces from the Sabtang Weavers Association in Chavayan, and palek or tubho tea from the huts at Chamantad-Tiñan."
+      }
     ],
-    "tags": ["Stone houses", "Ivatan culture", "Island day trip", "Beach", "Weaving"],
+    "tags": [
+      "Stone houses",
+      "Ivatan culture",
+      "Island day trip",
+      "Beach",
+      "Weaving"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Sabtang",
       "https://benjielayug.com/2024/12/church-of-st-vincent-ferrer-sabtang-batanes.html",
@@ -1054,11 +1504,22 @@
       }
     ],
     "foods": [
-      { "name": "Supas", "desc": "Rice cooked with turmeric, garlic and pork, a staple of Ivatan fiestas such as Uyugan's in May." },
-      { "name": "Dibang", "desc": "Flying fish from the waters around Batan, eaten fried, grilled or dried.", "where": "Carinderias and homestays on Batan" }
+      {
+        "name": "Supas",
+        "desc": "Rice cooked with turmeric, garlic and pork, a staple of Ivatan fiestas such as Uyugan's in May."
+      },
+      {
+        "name": "Dibang",
+        "desc": "Flying fish from the waters around Batan, eaten fried, grilled or dried.",
+        "where": "Carinderias and homestays on Batan"
+      }
     ],
     "festivals": [
-      { "name": "San Antonino de Florencia Fiesta", "when": "May 10", "desc": "Uyugan's town fiesta at its 1871 church, with novena Masses beforehand, religious theater and folk dances." }
+      {
+        "name": "San Antonino de Florencia Fiesta",
+        "when": "May 10",
+        "desc": "Uyugan's town fiesta at its 1871 church, with novena Masses beforehand, religious theater and folk dances."
+      }
     ],
     "history": {
       "heading": "Idjangs, a first Mass and a lost village",
@@ -1068,19 +1529,47 @@
     "getting_there": {
       "intro": "Uyugan is on the southeast side of Batan Island, about 22 km from Basco.",
       "methods": [
-        { "icon": "car", "title": "By tricycle or van from Basco", "subtitle": "about 45 minutes", "detail": "The South Batan tour reaches Uyugan after Mahatao and Racuh a Payaman, then loops back through Ivana." },
-        { "icon": "car", "title": "From Ivana", "subtitle": "about 25 minutes", "detail": "If you are coming off the Sabtang boat, Uyugan is about 12 km from Ivana by road." }
+        {
+          "icon": "car",
+          "title": "By tricycle or van from Basco",
+          "subtitle": "about 45 minutes",
+          "detail": "The South Batan tour reaches Uyugan after Mahatao and Racuh a Payaman, then loops back through Ivana."
+        },
+        {
+          "icon": "car",
+          "title": "From Ivana",
+          "subtitle": "about 25 minutes",
+          "detail": "If you are coming off the Sabtang boat, Uyugan is about 12 km from Ivana by road."
+        }
       ],
       "footer": "Tricycles hired in Basco are the usual way around; locals also get between the villages by motorcycle, bicycle or on foot."
     },
     "local_tip": "Ask your driver to time the South Batan loop so you reach the Songsong ruins in late afternoon; the stone shells and the bay are at their best in the last light.",
     "faq": [
-      { "question": "Where are the Songsong ruins?", "answer": "In Uyugan, on Chadpidan Bay about 3 km from the town center and about 23 km from Basco. They are a regular stop on the South Batan tour." },
-      { "question": "What happened to Songsong?", "answer": "The coastal settlement was abandoned after tsunamis struck in the 1950s. Some of the stone houses have since been repaired and lived in again." },
-      { "question": "Is the National Museum in Uyugan open to visitors?", "answer": "Yes, the Batanes branch in Imnajbu has reopened after renovation, but check its current schedule before going since opening days can change." },
-      { "question": "How long should I spend in Uyugan?", "answer": "Two to three hours covers Alapad, the museum, Imnajbu, Mutchong and Songsong as part of a South Batan day." }
+      {
+        "question": "Where are the Songsong ruins?",
+        "answer": "In Uyugan, on Chadpidan Bay about 3 km from the town center and about 23 km from Basco. They are a regular stop on the South Batan tour."
+      },
+      {
+        "question": "What happened to Songsong?",
+        "answer": "The coastal settlement was abandoned after tsunamis struck in the 1950s. Some of the stone houses have since been repaired and lived in again."
+      },
+      {
+        "question": "Is the National Museum in Uyugan open to visitors?",
+        "answer": "Yes, the Batanes branch in Imnajbu has reopened after renovation, but check its current schedule before going since opening days can change."
+      },
+      {
+        "question": "How long should I spend in Uyugan?",
+        "answer": "Two to three hours covers Alapad, the museum, Imnajbu, Mutchong and Songsong as part of a South Batan day."
+      }
     ],
-    "tags": ["Heritage ruins", "Museum", "Idjang", "Coastal views", "South Batan"],
+    "tags": [
+      "Heritage ruins",
+      "Museum",
+      "Idjang",
+      "Coastal views",
+      "South Batan"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Uyugan,_Batanes",
       "https://benjielayug.com/2024/12/alapad-rock-formation-uyugan-batanes.html",

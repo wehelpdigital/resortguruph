@@ -242,6 +242,7 @@
             @endforeach
             <div class="mt-6 grid grid-cols-2 gap-2 text-sm font-semibold text-slate-700">
                 <a href="{{ route('blog.index') }}" class="px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100">Blog</a>
+                <a href="{{ route('travel.index') }}" class="px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100">Travel Essentials</a>
                 <a href="{{ route('partner-directory') }}" class="px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100">Partner Directory</a>
                 <a href="{{ route('about') }}" class="px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100">About</a>
                 <a href="{{ route('contact') }}" class="px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100">Contact</a>

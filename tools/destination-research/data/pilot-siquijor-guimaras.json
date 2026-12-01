@@ -54,12 +54,27 @@
       }
     ],
     "foods": [
-      { "name": "Pan bisaya", "desc": "Native breads baked in wood-fired clay ovens. The provincial tourism office names Camogao and Libo as the barangays known for them.", "where": "Lilibeth's Pan Bisaya and other roadside bakeries on the national highway" },
-      { "name": "Bibingka", "desc": "Rice cakes that the provincial tourism office ties to Barangay Pari-an." },
-      { "name": "Giant otap", "desc": "An oversized version of the flaky, sugar-dusted Visayan cookie, a Siquijor pasalubong favorite.", "where": "Elena's Bakery (Otap Shop) in the poblacion" }
+      {
+        "name": "Pan bisaya",
+        "desc": "Native breads baked in wood-fired clay ovens. The provincial tourism office names Camogao and Libo as the barangays known for them.",
+        "where": "Lilibeth's Pan Bisaya and other roadside bakeries on the national highway"
+      },
+      {
+        "name": "Bibingka",
+        "desc": "Rice cakes that the provincial tourism office ties to Barangay Pari-an."
+      },
+      {
+        "name": "Giant otap",
+        "desc": "An oversized version of the flaky, sugar-dusted Visayan cookie, a Siquijor pasalubong favorite.",
+        "where": "Elena's Bakery (Otap Shop) in the poblacion"
+      }
     ],
     "festivals": [
-      { "name": "Fiesta of Our Lady of Mount Carmel", "when": "July 16", "desc": "The patron's feast, with a Mass, house-to-house fiesta meals for guests and a dance at the gym at night." }
+      {
+        "name": "Fiesta of Our Lady of Mount Carmel",
+        "when": "July 16",
+        "desc": "The patron's feast, with a Mass, house-to-house fiesta meals for guests and a dance at the gym at night."
+      }
     ],
     "history": {
       "heading": "Talingting becomes Enrique Villanueva",
@@ -69,20 +84,51 @@
     "getting_there": {
       "intro": "Siquijor has no commercial flights, so fly to Dumaguete and cross by ferry or fast craft. Larena port is the closest port to Enrique Villanueva.",
       "methods": [
-        { "icon": "ferry", "title": "By ferry from Dumaguete to Larena", "subtitle": "about 1 to 1.5 hours", "detail": "Several lines cross from Dumaguete to Larena, mostly in the early morning. From Larena port, a tricycle or habal-habal reaches Enrique Villanueva in about 20 to 30 minutes." },
-        { "icon": "boat", "title": "By fast craft to Siquijor town", "subtitle": "about 1 hour, then 40 minutes to 1 hour by road", "detail": "Fast craft from Dumaguete dock at Siquijor port. From there the coast road runs through Larena to Enrique Villanueva." }
+        {
+          "icon": "ferry",
+          "title": "By ferry from Dumaguete to Larena",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Several lines cross from Dumaguete to Larena, mostly in the early morning. From Larena port, a tricycle or habal-habal reaches Enrique Villanueva in about 20 to 30 minutes."
+        },
+        {
+          "icon": "boat",
+          "title": "By fast craft to Siquijor town",
+          "subtitle": "about 1 hour, then 40 minutes to 1 hour by road",
+          "detail": "Fast craft from Dumaguete dock at Siquijor port. From there the coast road runs through Larena to Enrique Villanueva."
+        }
       ],
       "footer": "Tricycles and habal-habal wait at both ports. A rented scooter is the easiest way to combine Enrique Villanueva with the rest of the island."
     },
     "local_tip": "Buy an extra torta at the bakery for the road. It keeps for up to a week, and locals say it tastes better on the third or fourth day.",
     "faq": [
-      { "question": "Is Enrique Villanueva worth a stop on a Siquijor tour?", "answer": "Yes, if you like snorkeling and food stops. Tulapos Marine Sanctuary, the Cang-isok House and the roadside bakeries fit into an hour or two on a round-the-island loop." },
-      { "question": "How do I get to Enrique Villanueva from Larena port?", "answer": "Hire a tricycle or habal-habal at the port. The ride east along the coast road takes about 20 to 30 minutes." },
-      { "question": "Can I go inside the Cang-isok House?", "answer": "Usually not. The house is privately owned and kept shut, so visitors view it from the road or from the beach below." },
-      { "question": "What should I buy in Enrique Villanueva?", "answer": "Pan bisaya and torta from the wood-fired bakeries along the highway, and giant otap from Elena's Bakery in the poblacion." },
-      { "question": "When is the Enrique Villanueva fiesta?", "answer": "July 16, the feast of Our Lady of Mount Carmel." }
+      {
+        "question": "Is Enrique Villanueva worth a stop on a Siquijor tour?",
+        "answer": "Yes, if you like snorkeling and food stops. Tulapos Marine Sanctuary, the Cang-isok House and the roadside bakeries fit into an hour or two on a round-the-island loop."
+      },
+      {
+        "question": "How do I get to Enrique Villanueva from Larena port?",
+        "answer": "Hire a tricycle or habal-habal at the port. The ride east along the coast road takes about 20 to 30 minutes."
+      },
+      {
+        "question": "Can I go inside the Cang-isok House?",
+        "answer": "Usually not. The house is privately owned and kept shut, so visitors view it from the road or from the beach below."
+      },
+      {
+        "question": "What should I buy in Enrique Villanueva?",
+        "answer": "Pan bisaya and torta from the wood-fired bakeries along the highway, and giant otap from Elena's Bakery in the poblacion."
+      },
+      {
+        "question": "When is the Enrique Villanueva fiesta?",
+        "answer": "July 16, the feast of Our Lady of Mount Carmel."
+      }
     ],
-    "tags": ["Snorkeling", "Marine sanctuary", "Heritage house", "Pan bisaya", "Quiet towns"],
+    "tags": [
+      "Snorkeling",
+      "Marine sanctuary",
+      "Heritage house",
+      "Pan bisaya",
+      "Quiet towns"
+    ],
     "sources": [
       "https://siquijorprovince.com/?p=21",
       "https://siquijorprovince.com/siquijor-coastal-tour/",
@@ -151,12 +197,28 @@
       }
     ],
     "foods": [
-      { "name": "Siquijor torta", "desc": "A soft, golden, mildly sweet bread-cake leavened with tuba, the island's signature pasalubong. The Triad café serves it with coffee.", "where": "Bakeries in town and the Larena Triad Coffee Shop" },
-      { "name": "Pan de bukayo", "desc": "Bread filled with sweet coconut jam, one of the most common breads in Siquijor's bakeries.", "where": "Bakeries around the poblacion" }
+      {
+        "name": "Siquijor torta",
+        "desc": "A soft, golden, mildly sweet bread-cake leavened with tuba, the island's signature pasalubong. The Triad café serves it with coffee.",
+        "where": "Bakeries in town and the Larena Triad Coffee Shop"
+      },
+      {
+        "name": "Pan de bukayo",
+        "desc": "Bread filled with sweet coconut jam, one of the most common breads in Siquijor's bakeries.",
+        "where": "Bakeries around the poblacion"
+      }
     ],
     "festivals": [
-      { "name": "Cano-an Festival", "when": "Around May 1", "desc": "A culinary festival also called Kan-anan ni Juan, with food, dances and performances honoring St. Vincent Ferrer. The town revived it in 2023." },
-      { "name": "Fiesta of St. Vincent Ferrer", "when": "May 2 and 3", "desc": "The feast of Larena's patron saint, with Masses and fiesta meals in the poblacion." }
+      {
+        "name": "Cano-an Festival",
+        "when": "Around May 1",
+        "desc": "A culinary festival also called Kan-anan ni Juan, with food, dances and performances honoring St. Vincent Ferrer. The town revived it in 2023."
+      },
+      {
+        "name": "Fiesta of St. Vincent Ferrer",
+        "when": "May 2 and 3",
+        "desc": "The feast of Larena's patron saint, with Masses and fiesta meals in the poblacion."
+      }
     ],
     "history": {
       "heading": "Can-oan, the old head town",
@@ -166,20 +228,53 @@
     "getting_there": {
       "intro": "Larena is where many travelers first land on Siquijor. The nearest airport is Dumaguete, a short ride from the Dumaguete port.",
       "methods": [
-        { "icon": "ferry", "title": "By ferry from Dumaguete", "subtitle": "about 1 to 1.5 hours", "detail": "Several lines run from Dumaguete to Larena, with most departures in the early morning. Check the day's schedule at the port, since trips change with the weather." },
-        { "icon": "ferry", "title": "By overnight ferry from Cebu", "subtitle": "overnight", "detail": "Lite Ferry and Maayo Shipping sail from Cebu to Larena a few times a week. It is slow, but it saves a flight to Dumaguete." },
-        { "icon": "ferry", "title": "By ferry from Plaridel, Mindanao", "subtitle": "weekly trip", "detail": "Lite Ferry runs a weekly trip from Plaridel in Misamis Occidental to Larena, useful for travelers coming from northern Mindanao." }
+        {
+          "icon": "ferry",
+          "title": "By ferry from Dumaguete",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Several lines run from Dumaguete to Larena, with most departures in the early morning. Check the day's schedule at the port, since trips change with the weather."
+        },
+        {
+          "icon": "ferry",
+          "title": "By overnight ferry from Cebu",
+          "subtitle": "overnight",
+          "detail": "Lite Ferry and Maayo Shipping sail from Cebu to Larena a few times a week. It is slow, but it saves a flight to Dumaguete."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry from Plaridel, Mindanao",
+          "subtitle": "weekly trip",
+          "detail": "Lite Ferry runs a weekly trip from Plaridel in Misamis Occidental to Larena, useful for travelers coming from northern Mindanao."
+        }
       ],
       "footer": "Tricycles and habal-habal meet every ferry, and scooters can be rented in town for a loop of the island."
     },
     "local_tip": "If you are staying at Sandugan or anywhere on the north coast, book a ferry that lands at Larena rather than Siquijor town. It saves you a long ride across the island at the end of a travel day.",
     "faq": [
-      { "question": "Is Larena a good base in Siquijor?", "answer": "It is a good base for the north coast and for early ferries. For more restaurants and the island's main beach strip, San Juan is the usual choice." },
-      { "question": "Which ferries go to Larena?", "answer": "Ferries from Dumaguete, Cebu, Bohol and Plaridel use Larena port. Some Dumaguete boats dock at Siquijor port instead, so check your ticket." },
-      { "question": "What is there to do in Larena?", "answer": "Swim and snorkel at Sandugan Beach, take in the view from the Triad café on the hill, visit the St. Vincent Ferrer church and stop at the butterfly sanctuary." },
-      { "question": "When is the Larena fiesta?", "answer": "May 2 and 3, for St. Vincent Ferrer, with the Cano-an food festival around May 1." }
+      {
+        "question": "Is Larena a good base in Siquijor?",
+        "answer": "It is a good base for the north coast and for early ferries. For more restaurants and the island's main beach strip, San Juan is the usual choice."
+      },
+      {
+        "question": "Which ferries go to Larena?",
+        "answer": "Ferries from Dumaguete, Cebu, Bohol and Plaridel use Larena port. Some Dumaguete boats dock at Siquijor port instead, so check your ticket."
+      },
+      {
+        "question": "What is there to do in Larena?",
+        "answer": "Swim and snorkel at Sandugan Beach, take in the view from the Triad café on the hill, visit the St. Vincent Ferrer church and stop at the butterfly sanctuary."
+      },
+      {
+        "question": "When is the Larena fiesta?",
+        "answer": "May 2 and 3, for St. Vincent Ferrer, with the Cano-an food festival around May 1."
+      }
     ],
-    "tags": ["Port town", "Sandugan Beach", "Viewpoint", "Diving", "Food festival"],
+    "tags": [
+      "Port town",
+      "Sandugan Beach",
+      "Viewpoint",
+      "Diving",
+      "Food festival"
+    ],
     "sources": [
       "https://siquijorprovince.com/?p=21",
       "https://siquijorprovince.com/siquijor-coastal-tour/",
@@ -245,14 +340,31 @@
         "desc": "A roadside stop in Barangay Tignao known for its broomstick photos, where visitors jump with a broom from a small platform so they look like they are flying. It overlooks the coast toward Crocodile Hill, a limestone headland named for its shape, and has a café and souvenir stalls.",
         "tip": "Expect a small fee for the broomstick photo, and come in the morning when the view over Lazi Bay is clearest.",
         "photo_query": "Hapitanan Lazi Siquijor broomstick"
+      },
+      {
+        "name": "Sambulawan Underground River",
+        "type": "cave",
+        "desc": "A cave river in Barangay Tagmanocan that opened to visitors in 2018. A guide leads you into the open cave system, where you wade and swim in cool spring water along a stretch of roughly 200 meters.",
+        "tip": "It is about ten minutes from Lazi town by habal-habal or tricycle, and a guide is assigned at the entrance. Bring water shoes and a dry change of clothes.",
+        "photo_query": "Sambulawan Underground River Lazi Siquijor"
       }
     ],
     "foods": [
-      { "name": "Kinilaw", "desc": "Fresh fish or squid cured in vinegar with onion and chili. Squid is plentiful off Lazi, and kinilaw is the simplest way to eat the morning catch." },
-      { "name": "Siquijor torta", "desc": "The island's soft, slightly sweet bread-cake, made with tuba and sold in bakeries all over Siquijor; pick some up on the drive back from the falls." }
+      {
+        "name": "Kinilaw",
+        "desc": "Fresh fish or squid cured in vinegar with onion and chili. Squid is plentiful off Lazi, and kinilaw is the simplest way to eat the morning catch."
+      },
+      {
+        "name": "Siquijor torta",
+        "desc": "The island's soft, slightly sweet bread-cake, made with tuba and sold in bakeries all over Siquijor; pick some up on the drive back from the falls."
+      }
     ],
     "festivals": [
-      { "name": "Lazi Fiesta and Saging Festival", "when": "May 15", "desc": "The feast of St. Isidore the Farmer, the town's patron, comes with the Saging (banana) Festival street parade." }
+      {
+        "name": "Lazi Fiesta and Saging Festival",
+        "when": "May 15",
+        "desc": "The feast of St. Isidore the Farmer, the town's patron, comes with the Saging (banana) Festival street parade."
+      }
     ],
     "history": {
       "heading": "From Tigbawan to Lazi",
@@ -262,20 +374,51 @@
     "getting_there": {
       "intro": "Lazi is on the south coast of Siquijor. Fly to Dumaguete, cross to Siquijor town or Larena, then continue by road.",
       "methods": [
-        { "icon": "boat", "title": "By fast craft from Dumaguete to Siquijor port", "subtitle": "about 45 minutes to 1.5 hours", "detail": "Fast craft and ferries cross from Dumaguete to the port in Siquijor town several times a day. Travel time depends on the vessel." },
-        { "icon": "car", "title": "By tricycle or scooter from Siquijor port", "subtitle": "about 45 minutes to 1 hour", "detail": "The coast road runs south through San Juan to Lazi. Most tricycle drivers sell a full-day island tour that includes Lazi Church and Cambugahay Falls." }
+        {
+          "icon": "boat",
+          "title": "By fast craft from Dumaguete to Siquijor port",
+          "subtitle": "about 45 minutes to 1.5 hours",
+          "detail": "Fast craft and ferries cross from Dumaguete to the port in Siquijor town several times a day. Travel time depends on the vessel."
+        },
+        {
+          "icon": "car",
+          "title": "By tricycle or scooter from Siquijor port",
+          "subtitle": "about 45 minutes to 1 hour",
+          "detail": "The coast road runs south through San Juan to Lazi. Most tricycle drivers sell a full-day island tour that includes Lazi Church and Cambugahay Falls."
+        }
       ],
       "footer": "Tricycles, habal-habal and rented scooters are the usual ways to get around; a few jeepneys also run the coast road."
     },
     "local_tip": "Do Lazi in the morning: Cambugahay first while the pools are empty, then the church and convent once the day heats up, since the stone rooms stay cool inside.",
     "faq": [
-      { "question": "How do I get to Cambugahay Falls?", "answer": "The falls are in Barangay Cangclaran, a short ride inland from Lazi Church. Take a tricycle or ride a scooter; parking is close to the top of the steps." },
-      { "question": "Can you swim at Cambugahay Falls?", "answer": "Yes. The pools are deep enough to swim, and there is a rope swing over the first one. The rocks are slippery, so take care when jumping." },
-      { "question": "Is Lazi Church open to visitors?", "answer": "Yes, it is an active parish. Visit outside Mass times, dress modestly and see the convent museum across the road." },
-      { "question": "How much time do I need in Lazi?", "answer": "Half a day covers the church, the convent, Cambugahay Falls and the balete tree." },
-      { "question": "Is Lazi good for families?", "answer": "Yes. Keep children close at the falls, where the steps are many and the pools are deep, and enjoy the church and balete tree as easy stops." }
+      {
+        "question": "How do I get to Cambugahay Falls?",
+        "answer": "The falls are in Barangay Cangclaran, a short ride inland from Lazi Church. Take a tricycle or ride a scooter; parking is close to the top of the steps."
+      },
+      {
+        "question": "Can you swim at Cambugahay Falls?",
+        "answer": "Yes. The pools are deep enough to swim, and there is a rope swing over the first one. The rocks are slippery, so take care when jumping."
+      },
+      {
+        "question": "Is Lazi Church open to visitors?",
+        "answer": "Yes, it is an active parish. Visit outside Mass times, dress modestly and see the convent museum across the road."
+      },
+      {
+        "question": "How much time do I need in Lazi?",
+        "answer": "Half a day covers the church, the convent, Cambugahay Falls and the balete tree."
+      },
+      {
+        "question": "Is Lazi good for families?",
+        "answer": "Yes. Keep children close at the falls, where the steps are many and the pools are deep, and enjoy the church and balete tree as easy stops."
+      }
     ],
-    "tags": ["Heritage church", "Waterfalls", "Spanish-era convent", "Balete tree", "Day trip"],
+    "tags": [
+      "Heritage church",
+      "Waterfalls",
+      "Spanish-era convent",
+      "Balete tree",
+      "Day trip"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Lazi_Church",
       "https://en.wikipedia.org/wiki/Lazi,_Siquijor",
@@ -285,7 +428,10 @@
       "https://dumaguete.com/siquijor/towns-municipalities-of-siquijor/",
       "https://transitpinas.com/broomsticks-and-eerie-convent-halls-lazi-church-and-convent-siquijor",
       "https://www.philstar.com/travel-and-tourism/2001/06/24/86022/bewitched-siquijor",
-      "https://www.walkmyworld.com/posts/cambugahay-falls-siquijor"
+      "https://www.walkmyworld.com/posts/cambugahay-falls-siquijor",
+      "https://nashaplaneta.net/asia/philippines/siquijor-ostrov-sambulawan-cave-river_en",
+      "https://evendo.com/locations/philippines/siquijor/attraction/sambulawan-underground-river",
+      "https://medium.com/@QuackersKo/best-things-to-do-on-siquijor-island-philippines-3ef268b3e93c"
     ]
   },
   {
@@ -343,10 +489,17 @@
       }
     ],
     "foods": [
-      { "name": "Lubi (coconut) products", "desc": "Coconut is the main source of livelihood in Maria, and the town's Lubi Festival celebrates the many products made from it." }
+      {
+        "name": "Lubi (coconut) products",
+        "desc": "Coconut is the main source of livelihood in Maria, and the town's Lubi Festival celebrates the many products made from it."
+      }
     ],
     "festivals": [
-      { "name": "Lubi Festival", "when": "Third week of May", "desc": "A celebration of the coconut, Maria's main livelihood, with a dance parade that acts out the coconut harvest." }
+      {
+        "name": "Lubi Festival",
+        "when": "Third week of May",
+        "desc": "A celebration of the coconut, Maria's main livelihood, with a dance parade that acts out the coconut harvest."
+      }
     ],
     "history": {
       "heading": "Kangmenia becomes Maria",
@@ -356,20 +509,51 @@
     "getting_there": {
       "intro": "Maria sits on the eastern end of Siquijor. Most travelers arrive by ferry from Dumaguete at Larena or Siquijor town.",
       "methods": [
-        { "icon": "ferry", "title": "By ferry from Dumaguete to Larena", "subtitle": "about 1 to 1.5 hours", "detail": "Larena is the closer port. From there, Maria is about 30 to 45 minutes by tricycle along the coast road through Enrique Villanueva." },
-        { "icon": "car", "title": "By road from Siquijor town or San Juan", "subtitle": "about 1 hour", "detail": "Coming from the west, the coast road passes Lazi before reaching Maria. Tricycle drivers include Maria on full-day island tours." }
+        {
+          "icon": "ferry",
+          "title": "By ferry from Dumaguete to Larena",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Larena is the closer port. From there, Maria is about 30 to 45 minutes by tricycle along the coast road through Enrique Villanueva."
+        },
+        {
+          "icon": "car",
+          "title": "By road from Siquijor town or San Juan",
+          "subtitle": "about 1 hour",
+          "detail": "Coming from the west, the coast road passes Lazi before reaching Maria. Tricycle drivers include Maria on full-day island tours."
+        }
       ],
       "footer": "Hire a tricycle or habal-habal for the day, or rent a scooter. The turn-offs to Salagdoong and Kagusuan are easy to miss without a driver."
     },
     "local_tip": "Climb the small hillock above Salagdoong before you swim. From the top you can often spot schools of fish in the water below, which shows you where to snorkel.",
     "faq": [
-      { "question": "Can you still cliff jump at Salagdoong Beach?", "answer": "Salagdoong has 20-foot and 35-foot platforms, but swimming and jumping have been restricted at times during renovations and while a land agreement was pending. Ask at the gate before paying." },
-      { "question": "Is Kagusuan Beach open?", "answer": "It has been closed to the public at times. Check with your driver or the town before making the trip." },
-      { "question": "How far is Maria from San Juan?", "answer": "About an hour by tricycle along the coast road through Lazi." },
-      { "question": "Is Maria good for families?", "answer": "Yes. Salagdoong is a favorite weekend picnic spot for local families. Keep children away from the jumping platforms and the rocks around them." },
-      { "question": "When is the Lubi Festival?", "answer": "In the third week of May." }
+      {
+        "question": "Can you still cliff jump at Salagdoong Beach?",
+        "answer": "Salagdoong has 20-foot and 35-foot platforms, but swimming and jumping have been restricted at times during renovations and while a land agreement was pending. Ask at the gate before paying."
+      },
+      {
+        "question": "Is Kagusuan Beach open?",
+        "answer": "It has been closed to the public at times. Check with your driver or the town before making the trip."
+      },
+      {
+        "question": "How far is Maria from San Juan?",
+        "answer": "About an hour by tricycle along the coast road through Lazi."
+      },
+      {
+        "question": "Is Maria good for families?",
+        "answer": "Yes. Salagdoong is a favorite weekend picnic spot for local families. Keep children away from the jumping platforms and the rocks around them."
+      },
+      {
+        "question": "When is the Lubi Festival?",
+        "answer": "In the third week of May."
+      }
     ],
-    "tags": ["Beaches", "Cliff jumping", "Snorkeling", "Coconut", "Stone church"],
+    "tags": [
+      "Beaches",
+      "Cliff jumping",
+      "Snorkeling",
+      "Coconut",
+      "Stone church"
+    ],
     "sources": [
       "https://siquijorprovince.com/?p=21",
       "https://siquijorprovince.com/siquijor-coastal-tour/",
@@ -452,10 +636,18 @@
       }
     ],
     "foods": [
-      { "name": "Siquijor torta", "desc": "A dense, golden bread-cake leavened with tuba, the island's signature pasalubong. It keeps for days, which makes it a good snack for a long scooter loop.", "where": "Bakeries along the coast road" }
+      {
+        "name": "Siquijor torta",
+        "desc": "A dense, golden bread-cake leavened with tuba, the island's signature pasalubong. It keeps for days, which makes it a good snack for a long scooter loop.",
+        "where": "Bakeries along the coast road"
+      }
     ],
     "festivals": [
-      { "name": "Bugwas Festival", "when": "August 28", "desc": "The town fiesta for St. Augustine of Hippo. Bugwas refers to water gushing from the ground, a symbol of a good harvest and catch, and the festival was first held in 2006." }
+      {
+        "name": "Bugwas Festival",
+        "when": "August 28",
+        "desc": "The town fiesta for St. Augustine of Hippo. Bugwas refers to water gushing from the ground, a symbol of a good harvest and catch, and the festival was first held in 2006."
+      }
     ],
     "history": {
       "heading": "Capilay becomes San Juan",
@@ -465,21 +657,57 @@
     "getting_there": {
       "intro": "San Juan is on the southwest coast, the closest resort area to Siquijor port.",
       "methods": [
-        { "icon": "plane", "title": "By air to Dumaguete", "subtitle": "about 1.5 hours from Manila", "detail": "Cebu Pacific and Philippine Airlines fly from Manila to Dumaguete. From the airport, a van or tricycle takes you to Dumaguete port." },
-        { "icon": "boat", "title": "By fast craft from Dumaguete to Siquijor port", "subtitle": "about 45 minutes to 1.5 hours", "detail": "Several operators cross from Dumaguete to Siquijor town daily, with travel time depending on the boat." },
-        { "icon": "car", "title": "By tricycle from Siquijor port", "subtitle": "about 20 to 30 minutes", "detail": "Tricycles and habal-habal wait at the port for the ride down the coast road to San Juan." }
+        {
+          "icon": "plane",
+          "title": "By air to Dumaguete",
+          "subtitle": "about 1.5 hours from Manila",
+          "detail": "Cebu Pacific and Philippine Airlines fly from Manila to Dumaguete. From the airport, a van or tricycle takes you to Dumaguete port."
+        },
+        {
+          "icon": "boat",
+          "title": "By fast craft from Dumaguete to Siquijor port",
+          "subtitle": "about 45 minutes to 1.5 hours",
+          "detail": "Several operators cross from Dumaguete to Siquijor town daily, with travel time depending on the boat."
+        },
+        {
+          "icon": "car",
+          "title": "By tricycle from Siquijor port",
+          "subtitle": "about 20 to 30 minutes",
+          "detail": "Tricycles and habal-habal wait at the port for the ride down the coast road to San Juan."
+        }
       ],
       "footer": "Scooter rentals line the coast road in San Juan, and tricycles can be hired for full-day island tours."
     },
     "local_tip": "After the sunset at Paliton, stay for dinner along the coast road instead of rushing back. The road to the beach is dark, so ride slowly or ask your tricycle to wait.",
     "faq": [
-      { "question": "Is San Juan the best place to stay in Siquijor?", "answer": "It is the most convenient. It has the most resorts and cafés, it is close to Siquijor port, and Paliton Beach, Capilay Spring and Lugnason Falls are all nearby." },
-      { "question": "How many days do I need in San Juan?", "answer": "Two to three days covers a full island tour plus beach time at Paliton and snorkeling at Tubod." },
-      { "question": "Is Lugnason Falls worth it?", "answer": "Yes after rain, when the pool is full. Late in the dry season it can shrink to a trickle." },
-      { "question": "How do I get around San Juan?", "answer": "Rent a scooter or hire a tricycle. The resorts, beaches and Capilay Spring are all on or near the circumferential road." },
-      { "question": "When is the San Juan fiesta?", "answer": "August 28, celebrated with the Bugwas Festival." }
+      {
+        "question": "Is San Juan the best place to stay in Siquijor?",
+        "answer": "It is the most convenient. It has the most resorts and cafés, it is close to Siquijor port, and Paliton Beach, Capilay Spring and Lugnason Falls are all nearby."
+      },
+      {
+        "question": "How many days do I need in San Juan?",
+        "answer": "Two to three days covers a full island tour plus beach time at Paliton and snorkeling at Tubod."
+      },
+      {
+        "question": "Is Lugnason Falls worth it?",
+        "answer": "Yes after rain, when the pool is full. Late in the dry season it can shrink to a trickle."
+      },
+      {
+        "question": "How do I get around San Juan?",
+        "answer": "Rent a scooter or hire a tricycle. The resorts, beaches and Capilay Spring are all on or near the circumferential road."
+      },
+      {
+        "question": "When is the San Juan fiesta?",
+        "answer": "August 28, celebrated with the Bugwas Festival."
+      }
     ],
-    "tags": ["Sunsets", "Beach resorts", "Snorkeling", "Springs", "Waterfalls"],
+    "tags": [
+      "Sunsets",
+      "Beach resorts",
+      "Snorkeling",
+      "Springs",
+      "Waterfalls"
+    ],
     "sources": [
       "https://siquijorprovince.com/?p=21",
       "https://siquijorprovince.com/siquijor-coastal-tour/",
@@ -555,12 +783,28 @@
       }
     ],
     "foods": [
-      { "name": "Siquijor torta", "desc": "A soft, slightly sweet bread-cake made with tuba, the island's signature delicacy.", "where": "Bakeries and pasalubong stalls near the port" },
-      { "name": "Giant otap", "desc": "An oversized version of the flaky Visayan cookie, a staple of Siquijor pasalubong.", "where": "Pasalubong shops in town and near the ferry terminal" }
+      {
+        "name": "Siquijor torta",
+        "desc": "A soft, slightly sweet bread-cake made with tuba, the island's signature delicacy.",
+        "where": "Bakeries and pasalubong stalls near the port"
+      },
+      {
+        "name": "Giant otap",
+        "desc": "An oversized version of the flaky Visayan cookie, a staple of Siquijor pasalubong.",
+        "where": "Pasalubong shops in town and near the ferry terminal"
+      }
     ],
     "festivals": [
-      { "name": "Siquijor Healing Festival", "when": "Holy Week, peaking on Black Saturday", "desc": "Folk healers gather herbs on the Fridays of Lent and cook their potions and oils at Mt. Bandilaan on Black Saturday. Dates move with Holy Week each year." },
-      { "name": "Dilaab Festival and Town Fiesta", "when": "October 4", "desc": "The feast of St. Francis of Assisi, held with the Dilaab or fire festival that recalls Isla del Fuego, the island's old Spanish name." }
+      {
+        "name": "Siquijor Healing Festival",
+        "when": "Holy Week, peaking on Black Saturday",
+        "desc": "Folk healers gather herbs on the Fridays of Lent and cook their potions and oils at Mt. Bandilaan on Black Saturday. Dates move with Holy Week each year."
+      },
+      {
+        "name": "Dilaab Festival and Town Fiesta",
+        "when": "October 4",
+        "desc": "The feast of St. Francis of Assisi, held with the Dilaab or fire festival that recalls Isla del Fuego, the island's old Spanish name."
+      }
     ],
     "history": {
       "heading": "The island's first parish town",
@@ -570,19 +814,47 @@
     "getting_there": {
       "intro": "Siquijor town has the island's main port for fast craft. Fly into Dumaguete and cross from there.",
       "methods": [
-        { "icon": "plane", "title": "By air to Dumaguete", "subtitle": "about 1.5 hours from Manila", "detail": "Cebu Pacific and Philippine Airlines fly from Manila to Dumaguete. From the airport, take a van or tricycle to Dumaguete port." },
-        { "icon": "boat", "title": "By fast craft from Dumaguete", "subtitle": "about 45 minutes to 1 hour", "detail": "Fast craft and slower ferries run several times a day from Dumaguete to Siquijor port. OceanJet also links the port with Tagbilaran and Cebu City." }
+        {
+          "icon": "plane",
+          "title": "By air to Dumaguete",
+          "subtitle": "about 1.5 hours from Manila",
+          "detail": "Cebu Pacific and Philippine Airlines fly from Manila to Dumaguete. From the airport, take a van or tricycle to Dumaguete port."
+        },
+        {
+          "icon": "boat",
+          "title": "By fast craft from Dumaguete",
+          "subtitle": "about 45 minutes to 1 hour",
+          "detail": "Fast craft and slower ferries run several times a day from Dumaguete to Siquijor port. OceanJet also links the port with Tagbilaran and Cebu City."
+        }
       ],
       "footer": "Tricycles, habal-habal and scooter rentals wait at the port. Siquijor's small airport in Cang-alwang is used only by private planes."
     },
     "local_tip": "To see the Healing Festival, go up Mt. Bandilaan on the morning of Black Saturday, when the healers of Cantabon and San Antonio hold their public cooking of herbs from late morning to mid-afternoon.",
     "faq": [
-      { "question": "What is the Siquijor Healing Festival?", "answer": "A Holy Week gathering of folk healers, who collect herbs through Lent and cook potions and oils at Mt. Bandilaan on Black Saturday. The dates move with Holy Week each year." },
-      { "question": "Do I need a guide for Cantabon Cave?", "answer": "Yes. A guide is required and comes with helmets and flashlights. Expect to get wet, and avoid the cave after heavy rain." },
-      { "question": "Should I take the ferry to Siquijor port or Larena?", "answer": "Siquijor port is closer to San Juan and gets most fast craft from Dumaguete. Larena suits the north coast. Check your ticket for the arrival port." },
-      { "question": "How many days should I spend on Siquijor island?", "answer": "Two to three days covers the main sights on a scooter or tricycle loop, with time left for the beaches." }
+      {
+        "question": "What is the Siquijor Healing Festival?",
+        "answer": "A Holy Week gathering of folk healers, who collect herbs through Lent and cook potions and oils at Mt. Bandilaan on Black Saturday. The dates move with Holy Week each year."
+      },
+      {
+        "question": "Do I need a guide for Cantabon Cave?",
+        "answer": "Yes. A guide is required and comes with helmets and flashlights. Expect to get wet, and avoid the cave after heavy rain."
+      },
+      {
+        "question": "Should I take the ferry to Siquijor port or Larena?",
+        "answer": "Siquijor port is closer to San Juan and gets most fast craft from Dumaguete. Larena suits the north coast. Check your ticket for the arrival port."
+      },
+      {
+        "question": "How many days should I spend on Siquijor island?",
+        "answer": "Two to three days covers the main sights on a scooter or tricycle loop, with time left for the beaches."
+      }
     ],
-    "tags": ["Folk healing", "Caves", "Heritage church", "Mountain forest", "Mangroves"],
+    "tags": [
+      "Folk healing",
+      "Caves",
+      "Heritage church",
+      "Mountain forest",
+      "Mangroves"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Siquijor,_Siquijor",
       "https://siquijorprovince.com/?p=21",
@@ -653,7 +925,11 @@
       }
     ],
     "foods": [
-      { "name": "Guimaras mango", "desc": "The sweet mangoes that made the island famous. To protect the crop, bringing mangoes from elsewhere into Guimaras is not allowed, though you can take Guimaras mangoes home.", "where": "Fruit stalls and pasalubong shops across the island" }
+      {
+        "name": "Guimaras mango",
+        "desc": "The sweet mangoes that made the island famous. To protect the crop, bringing mangoes from elsewhere into Guimaras is not allowed, though you can take Guimaras mangoes home.",
+        "where": "Fruit stalls and pasalubong shops across the island"
+      }
     ],
     "festivals": [],
     "history": {
@@ -664,20 +940,53 @@
     "getting_there": {
       "intro": "Buenavista faces Iloilo City across the Iloilo Strait. Fly into Iloilo International Airport and head to the city wharves.",
       "methods": [
-        { "icon": "plane", "title": "By air to Iloilo", "subtitle": "about 1.5 hours from Manila", "detail": "From Iloilo International Airport, take a shuttle or taxi into Iloilo City and go to Parola or Ortiz Wharf." },
-        { "icon": "boat", "title": "By pumpboat from Parola Wharf", "subtitle": "about 15 to 20 minutes", "detail": "Regular pumpboats cross from Parola Wharf in Iloilo City to Buenavista's wharf through the day." },
-        { "icon": "boat", "title": "By pumpboat to Jordan, then by road", "subtitle": "about 15 minutes plus 20 to 30 minutes", "detail": "Boats from Ortiz Wharf land at Jordan Wharf. From there, a jeepney or tricycle north to Buenavista takes 20 to 30 minutes." }
+        {
+          "icon": "plane",
+          "title": "By air to Iloilo",
+          "subtitle": "about 1.5 hours from Manila",
+          "detail": "From Iloilo International Airport, take a shuttle or taxi into Iloilo City and go to Parola or Ortiz Wharf."
+        },
+        {
+          "icon": "boat",
+          "title": "By pumpboat from Parola Wharf",
+          "subtitle": "about 15 to 20 minutes",
+          "detail": "Regular pumpboats cross from Parola Wharf in Iloilo City to Buenavista's wharf through the day."
+        },
+        {
+          "icon": "boat",
+          "title": "By pumpboat to Jordan, then by road",
+          "subtitle": "about 15 minutes plus 20 to 30 minutes",
+          "detail": "Boats from Ortiz Wharf land at Jordan Wharf. From there, a jeepney or tricycle north to Buenavista takes 20 to 30 minutes."
+        }
       ],
       "footer": "Tricycles and jeepneys serve the main road. A tricycle hired for the day is the easiest way to cover the scattered sights."
     },
     "local_tip": "If Buenavista is your first stop, take the boat from Parola Wharf rather than Ortiz. You land right in town and skip the drive up from Jordan.",
     "faq": [
-      { "question": "How do I get to Buenavista, Guimaras from Iloilo City?", "answer": "Take a pumpboat from Parola Wharf to Buenavista, about 15 to 20 minutes, or cross to Jordan from Ortiz Wharf and ride north." },
-      { "question": "Can I go inside Roca Encantada?", "answer": "It is private property. The caretaker usually lets visitors in for a small fee, so arrange it through your driver." },
-      { "question": "What is the oldest church in Guimaras?", "answer": "Navalas Church in Buenavista, built of coral and stone around 1880 to 1885." },
-      { "question": "Is Buenavista a good day trip from Iloilo?", "answer": "Yes. The crossing is short, and the church, Roca Encantada, Daliran Cave and the wharf fit into half a day." }
+      {
+        "question": "How do I get to Buenavista, Guimaras from Iloilo City?",
+        "answer": "Take a pumpboat from Parola Wharf to Buenavista, about 15 to 20 minutes, or cross to Jordan from Ortiz Wharf and ride north."
+      },
+      {
+        "question": "Can I go inside Roca Encantada?",
+        "answer": "It is private property. The caretaker usually lets visitors in for a small fee, so arrange it through your driver."
+      },
+      {
+        "question": "What is the oldest church in Guimaras?",
+        "answer": "Navalas Church in Buenavista, built of coral and stone around 1880 to 1885."
+      },
+      {
+        "question": "Is Buenavista a good day trip from Iloilo?",
+        "answer": "Yes. The crossing is short, and the church, Roca Encantada, Daliran Cave and the wharf fit into half a day."
+      }
     ],
-    "tags": ["Heritage", "Spanish-era church", "Caves", "Day trip from Iloilo", "Mangoes"],
+    "tags": [
+      "Heritage",
+      "Spanish-era church",
+      "Caves",
+      "Day trip from Iloilo",
+      "Mangoes"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Buenavista,_Guimaras",
       "https://en.wikipedia.org/wiki/Guimaras",
@@ -754,13 +1063,33 @@
       }
     ],
     "foods": [
-      { "name": "Guimaras mango", "desc": "The island's famous sweet mangoes, at their peak in April and May.", "where": "Fruit stalls and souvenir shops along the road near the capitol" },
-      { "name": "Trappist mango products", "desc": "Mango jams, dried mangoes, mango bars and other treats made by the Trappist monks from their own orchard.", "where": "Trappist Abbey gift shop, San Miguel" },
-      { "name": "Mango pizza", "desc": "A pizza topped with ripe mango, made famous by The Pitstop, a local restaurant near the capitol, after it won a mango recipe contest at the Manggahan Festival.", "where": "The Pitstop Restaurant, San Miguel" }
+      {
+        "name": "Guimaras mango",
+        "desc": "The island's famous sweet mangoes, at their peak in April and May.",
+        "where": "Fruit stalls and souvenir shops along the road near the capitol"
+      },
+      {
+        "name": "Trappist mango products",
+        "desc": "Mango jams, dried mangoes, mango bars and other treats made by the Trappist monks from their own orchard.",
+        "where": "Trappist Abbey gift shop, San Miguel"
+      },
+      {
+        "name": "Mango pizza",
+        "desc": "A pizza topped with ripe mango, made famous by The Pitstop, a local restaurant near the capitol, after it won a mango recipe contest at the Manggahan Festival.",
+        "where": "The Pitstop Restaurant, San Miguel"
+      }
     ],
     "festivals": [
-      { "name": "Manggahan Festival", "when": "Second half of May, around May 22", "desc": "The province's mango festival and founding anniversary, held at the capitol grounds and events center in San Miguel with a parade, a cultural competition and eat-all-you-can mango sessions." },
-      { "name": "Ang Pagtaltal sa Balaan Bukid", "when": "Good Friday", "desc": "A passion play first staged in 1975, performed by mostly volunteer actors from noon to 3 p.m. and ending on the hill of Balaan Bukid." }
+      {
+        "name": "Manggahan Festival",
+        "when": "Second half of May, around May 22",
+        "desc": "The province's mango festival and founding anniversary, held at the capitol grounds and events center in San Miguel with a parade, a cultural competition and eat-all-you-can mango sessions."
+      },
+      {
+        "name": "Ang Pagtaltal sa Balaan Bukid",
+        "when": "Good Friday",
+        "desc": "A passion play first staged in 1975, performed by mostly volunteer actors from noon to 3 p.m. and ending on the hill of Balaan Bukid."
+      }
     ],
     "history": {
       "heading": "Nagaba becomes Jordan",
@@ -770,21 +1099,57 @@
     "getting_there": {
       "intro": "Jordan is the main gateway to Guimaras, a short crossing from Iloilo City.",
       "methods": [
-        { "icon": "plane", "title": "By air to Iloilo", "subtitle": "about 1.5 hours from Manila", "detail": "From Iloilo International Airport, take a shuttle or taxi into the city and head to Ortiz Wharf." },
-        { "icon": "boat", "title": "By pumpboat from Ortiz Wharf", "subtitle": "about 15 minutes", "detail": "Boats leave Ortiz Wharf in Iloilo City for Jordan Wharf through the day, from early morning into the evening." },
-        { "icon": "ferry", "title": "By RoRo from Iloilo City", "subtitle": "about 30 minutes", "detail": "Roll-on, roll-off ferries carry vehicles from Iloilo City to the port at Hoskyn, Jordan, for travelers bringing a car." }
+        {
+          "icon": "plane",
+          "title": "By air to Iloilo",
+          "subtitle": "about 1.5 hours from Manila",
+          "detail": "From Iloilo International Airport, take a shuttle or taxi into the city and head to Ortiz Wharf."
+        },
+        {
+          "icon": "boat",
+          "title": "By pumpboat from Ortiz Wharf",
+          "subtitle": "about 15 minutes",
+          "detail": "Boats leave Ortiz Wharf in Iloilo City for Jordan Wharf through the day, from early morning into the evening."
+        },
+        {
+          "icon": "ferry",
+          "title": "By RoRo from Iloilo City",
+          "subtitle": "about 30 minutes",
+          "detail": "Roll-on, roll-off ferries carry vehicles from Iloilo City to the port at Hoskyn, Jordan, for travelers bringing a car."
+        }
       ],
       "footer": "Tricycles, jeepneys and multicabs wait at Jordan Wharf, and whole-day tricycle tours can be arranged there."
     },
     "local_tip": "Register at the tourism desk at Jordan Wharf as soon as you land. The staff can point you to accredited drivers and tell you which sights are open that day.",
     "faq": [
-      { "question": "How do I get to Guimaras from Iloilo City?", "answer": "Take a pumpboat from Ortiz Wharf to Jordan Wharf, about 15 minutes. Boats run from early morning into the evening." },
-      { "question": "What should I buy in Jordan?", "answer": "Fresh mangoes in season, Trappist mango jams and dried mangoes from the abbey shop, and mango treats from the shops near the capitol." },
-      { "question": "When is the Manggahan Festival?", "answer": "It runs for about ten days in the second half of May, centered on May 22, the anniversary of Guimaras becoming a province." },
-      { "question": "Can Guimaras be done as a day trip?", "answer": "Yes. A whole-day tricycle tour from Jordan Wharf covers the plaza, the capitol, the Trappist abbey, the mango orchard and a few stops in Buenavista or Nueva Valencia, though the beaches deserve a night." },
-      { "question": "Can I bring mangoes into Guimaras?", "answer": "No. Bringing mangoes from elsewhere into the island is not allowed, but you can take Guimaras mangoes out." }
+      {
+        "question": "How do I get to Guimaras from Iloilo City?",
+        "answer": "Take a pumpboat from Ortiz Wharf to Jordan Wharf, about 15 minutes. Boats run from early morning into the evening."
+      },
+      {
+        "question": "What should I buy in Jordan?",
+        "answer": "Fresh mangoes in season, Trappist mango jams and dried mangoes from the abbey shop, and mango treats from the shops near the capitol."
+      },
+      {
+        "question": "When is the Manggahan Festival?",
+        "answer": "It runs for about ten days in the second half of May, centered on May 22, the anniversary of Guimaras becoming a province."
+      },
+      {
+        "question": "Can Guimaras be done as a day trip?",
+        "answer": "Yes. A whole-day tricycle tour from Jordan Wharf covers the plaza, the capitol, the Trappist abbey, the mango orchard and a few stops in Buenavista or Nueva Valencia, though the beaches deserve a night."
+      },
+      {
+        "question": "Can I bring mangoes into Guimaras?",
+        "answer": "No. Bringing mangoes from elsewhere into the island is not allowed, but you can take Guimaras mangoes out."
+      }
     ],
-    "tags": ["Mangoes", "Trappist abbey", "Pilgrimage", "Manggahan Festival", "Beaches"],
+    "tags": [
+      "Mangoes",
+      "Trappist abbey",
+      "Pilgrimage",
+      "Manggahan Festival",
+      "Beaches"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Jordan,_Guimaras",
       "https://en.wikipedia.org/wiki/Guimaras",
@@ -855,7 +1220,10 @@
       }
     ],
     "foods": [
-      { "name": "Guimaras mango", "desc": "The province's sweet mangoes, harvested at their peak in April and May." }
+      {
+        "name": "Guimaras mango",
+        "desc": "The province's sweet mangoes, harvested at their peak in April and May."
+      }
     ],
     "festivals": [],
     "history": {
@@ -866,19 +1234,47 @@
     "getting_there": {
       "intro": "Nueva Valencia is on the southern end of Guimaras. Cross from Iloilo City to Jordan, then continue by road.",
       "methods": [
-        { "icon": "boat", "title": "By pumpboat from Iloilo City to Jordan", "subtitle": "about 15 minutes", "detail": "Take a boat from Ortiz Wharf to Jordan Wharf, the main entry point to Guimaras." },
-        { "icon": "bus", "title": "By jeepney or van from Jordan Wharf", "subtitle": "about 45 minutes to 1 hour", "detail": "Jeepneys and vans run south to Nueva Valencia. For Guisi, ride toward Dolores or Pandaraonan, get off at the Pandaraonan crossing and switch to a motorbike." }
+        {
+          "icon": "boat",
+          "title": "By pumpboat from Iloilo City to Jordan",
+          "subtitle": "about 15 minutes",
+          "detail": "Take a boat from Ortiz Wharf to Jordan Wharf, the main entry point to Guimaras."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney or van from Jordan Wharf",
+          "subtitle": "about 45 minutes to 1 hour",
+          "detail": "Jeepneys and vans run south to Nueva Valencia. For Guisi, ride toward Dolores or Pandaraonan, get off at the Pandaraonan crossing and switch to a motorbike."
+        }
       ],
       "footer": "Resorts in Alubihod rent boats for island hopping, and tricycles and habal-habal cover the roads between the beaches."
     },
     "local_tip": "Plan island hopping for the morning and Guisi for the late afternoon. The sea is usually calmer early, and the lighthouse ruins look their best in the evening light.",
     "faq": [
-      { "question": "Where do I start island hopping in Guimaras?", "answer": "Most trips leave from Alubihod Beach in Nueva Valencia, where resorts and boatmen rent boats by the hour." },
-      { "question": "Can I visit Taklong Island?", "answer": "Yes, by boat from Nueva Valencia, but only about 30 visitors are allowed at a time, and overnight stays need permission from the park and UP Visayas." },
-      { "question": "How do I get to Guisi Lighthouse?", "answer": "From Jordan, take a jeepney toward Dolores or Pandaraonan, get off at the Pandaraonan crossing and ride a motorbike to Guisi. A short walk uphill from the beach leads to the ruins." },
-      { "question": "Is Nueva Valencia good for families?", "answer": "Yes. The Alubihod resorts sit together on one beach, and short boat trips to the nearby islets are easy with children." }
+      {
+        "question": "Where do I start island hopping in Guimaras?",
+        "answer": "Most trips leave from Alubihod Beach in Nueva Valencia, where resorts and boatmen rent boats by the hour."
+      },
+      {
+        "question": "Can I visit Taklong Island?",
+        "answer": "Yes, by boat from Nueva Valencia, but only about 30 visitors are allowed at a time, and overnight stays need permission from the park and UP Visayas."
+      },
+      {
+        "question": "How do I get to Guisi Lighthouse?",
+        "answer": "From Jordan, take a jeepney toward Dolores or Pandaraonan, get off at the Pandaraonan crossing and ride a motorbike to Guisi. A short walk uphill from the beach leads to the ruins."
+      },
+      {
+        "question": "Is Nueva Valencia good for families?",
+        "answer": "Yes. The Alubihod resorts sit together on one beach, and short boat trips to the nearby islets are easy with children."
+      }
     ],
-    "tags": ["Beaches", "Island hopping", "Lighthouse ruins", "Marine park", "Mangroves"],
+    "tags": [
+      "Beaches",
+      "Island hopping",
+      "Lighthouse ruins",
+      "Marine park",
+      "Mangroves"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Nueva_Valencia",
       "https://en.wikipedia.org/wiki/Guimaras",
@@ -940,7 +1336,10 @@
       }
     ],
     "foods": [
-      { "name": "Guimaras mango", "desc": "Mango trees grow around the farms and hills of San Lorenzo, part of the crop that made Guimaras famous. April and May are the peak months." }
+      {
+        "name": "Guimaras mango",
+        "desc": "Mango trees grow around the farms and hills of San Lorenzo, part of the crop that made Guimaras famous. April and May are the peak months."
+      }
     ],
     "festivals": [],
     "history": {
@@ -951,19 +1350,47 @@
     "getting_there": {
       "intro": "San Lorenzo is on the eastern side of Guimaras, reached by road from Jordan Wharf.",
       "methods": [
-        { "icon": "boat", "title": "By pumpboat from Iloilo City to Jordan", "subtitle": "about 15 minutes", "detail": "Cross from Ortiz Wharf to Jordan Wharf, the main entry point to the island." },
-        { "icon": "car", "title": "By tricycle or van from Jordan", "subtitle": "about 45 minutes to 1 hour", "detail": "Hire a tricycle, multicab or van at Jordan Wharf. Many day tours combine San Lorenzo with Buenavista or Nueva Valencia." }
+        {
+          "icon": "boat",
+          "title": "By pumpboat from Iloilo City to Jordan",
+          "subtitle": "about 15 minutes",
+          "detail": "Cross from Ortiz Wharf to Jordan Wharf, the main entry point to the island."
+        },
+        {
+          "icon": "car",
+          "title": "By tricycle or van from Jordan",
+          "subtitle": "about 45 minutes to 1 hour",
+          "detail": "Hire a tricycle, multicab or van at Jordan Wharf. Many day tours combine San Lorenzo with Buenavista or Nueva Valencia."
+        }
       ],
       "footer": "Public transport in the interior is limited, so a hired tricycle, multicab or van is the practical way to visit."
     },
     "local_tip": "Stock up on water and snacks in Jordan before heading out. San Lorenzo is rural, and stores along the interior roads are small and far apart.",
     "faq": [
-      { "question": "Can you go up the windmills in Guimaras?", "answer": "No. The turbines are for authorized personnel only, but you can see them up close from the roads that run between them." },
-      { "question": "Where is Holy Family Hills?", "answer": "In Barangay Tamborong, San Lorenzo. It is a 52-hectare pilgrimage park with life-size religious statues, a chapel and gardens." },
-      { "question": "How do I get to San Lorenzo from Iloilo?", "answer": "Cross to Jordan Wharf by pumpboat, then hire a tricycle or van for the 45-minute to 1-hour drive." },
-      { "question": "Is San Lorenzo worth adding to a Guimaras tour?", "answer": "Yes if you like countryside and religious sites. It adds the wind farm and Holy Family Hills to the usual Jordan and Nueva Valencia stops." }
+      {
+        "question": "Can you go up the windmills in Guimaras?",
+        "answer": "No. The turbines are for authorized personnel only, but you can see them up close from the roads that run between them."
+      },
+      {
+        "question": "Where is Holy Family Hills?",
+        "answer": "In Barangay Tamborong, San Lorenzo. It is a 52-hectare pilgrimage park with life-size religious statues, a chapel and gardens."
+      },
+      {
+        "question": "How do I get to San Lorenzo from Iloilo?",
+        "answer": "Cross to Jordan Wharf by pumpboat, then hire a tricycle or van for the 45-minute to 1-hour drive."
+      },
+      {
+        "question": "Is San Lorenzo worth adding to a Guimaras tour?",
+        "answer": "Yes if you like countryside and religious sites. It adds the wind farm and Holy Family Hills to the usual Jordan and Nueva Valencia stops."
+      }
     ],
-    "tags": ["Wind farm", "Pilgrimage", "Hiking", "Weaving", "Countryside"],
+    "tags": [
+      "Wind farm",
+      "Pilgrimage",
+      "Hiking",
+      "Weaving",
+      "Countryside"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/San_Lorenzo,_Guimaras",
       "https://cmpg.upv.edu.ph/heritage-location/guimaras/san-lorenzo/",
@@ -1017,8 +1444,15 @@
       }
     ],
     "foods": [
-      { "name": "Sebaste sea salt", "desc": "Salt made by drying seawater in converted fishponds, a dry-season trade in Barangay Sebaste since 1983.", "where": "From the salt makers in Sebaste" },
-      { "name": "Guimaras mango", "desc": "The island's famous sweet mangoes, best from April to May." }
+      {
+        "name": "Sebaste sea salt",
+        "desc": "Salt made by drying seawater in converted fishponds, a dry-season trade in Barangay Sebaste since 1983.",
+        "where": "From the salt makers in Sebaste"
+      },
+      {
+        "name": "Guimaras mango",
+        "desc": "The island's famous sweet mangoes, best from April to May."
+      }
     ],
     "festivals": [],
     "history": {
@@ -1029,20 +1463,53 @@
     "getting_there": {
       "intro": "Sibunag lies on the southeastern side of Guimaras. Most travelers arrive at Jordan Wharf from Iloilo City; Sebaste port also links the town with Negros.",
       "methods": [
-        { "icon": "boat", "title": "By pumpboat from Iloilo City to Jordan", "subtitle": "about 15 minutes", "detail": "Cross from Ortiz Wharf to Jordan Wharf, then continue by road." },
-        { "icon": "car", "title": "By van from Jordan to Sebaste", "subtitle": "about 45 minutes to 1 hour", "detail": "Vans and jeepneys run from Jordan into Sibunag and on to Sebaste port, where boats leave for Inampulugan." },
-        { "icon": "ferry", "title": "By RoRo from Pulupandan, Negros Occidental", "subtitle": "under an hour", "detail": "RoRo ferries have linked Pulupandan with Sebaste port since 2023. Confirm the schedule before traveling, since trips have changed." }
+        {
+          "icon": "boat",
+          "title": "By pumpboat from Iloilo City to Jordan",
+          "subtitle": "about 15 minutes",
+          "detail": "Cross from Ortiz Wharf to Jordan Wharf, then continue by road."
+        },
+        {
+          "icon": "car",
+          "title": "By van from Jordan to Sebaste",
+          "subtitle": "about 45 minutes to 1 hour",
+          "detail": "Vans and jeepneys run from Jordan into Sibunag and on to Sebaste port, where boats leave for Inampulugan."
+        },
+        {
+          "icon": "ferry",
+          "title": "By RoRo from Pulupandan, Negros Occidental",
+          "subtitle": "under an hour",
+          "detail": "RoRo ferries have linked Pulupandan with Sebaste port since 2023. Confirm the schedule before traveling, since trips have changed."
+        }
       ],
       "footer": "Public transport is sparse, so arrange a tricycle or van for the day and book island transfers through your resort."
     },
     "local_tip": "Schedule any boat trip from Sebaste for the morning. Afternoon waves often stop the small boats, and the port has little to do while you wait.",
     "faq": [
-      { "question": "What is there to see in Sibunag, Guimaras?", "answer": "The main draw is Inampulugan Island. The Sibunag River and the salt beds of Sebaste are smaller stops for curious travelers." },
-      { "question": "How do I get to Inampulugan Island?", "answer": "Cross from Iloilo City to Jordan, ride a van to Sebaste port and take a boat to the island. Go in the morning, since boats seldom run late in the day." },
-      { "question": "Can I travel from Guimaras to Negros through Sibunag?", "answer": "Yes. A RoRo route links Sebaste port with Pulupandan in Negros Occidental. Check the current schedule before you go." },
-      { "question": "Is Sibunag a good base in Guimaras?", "answer": "Only if you are staying on Inampulugan. For more choices, base in Jordan or at the beach resorts of Nueva Valencia." }
+      {
+        "question": "What is there to see in Sibunag, Guimaras?",
+        "answer": "The main draw is Inampulugan Island. The Sibunag River and the salt beds of Sebaste are smaller stops for curious travelers."
+      },
+      {
+        "question": "How do I get to Inampulugan Island?",
+        "answer": "Cross from Iloilo City to Jordan, ride a van to Sebaste port and take a boat to the island. Go in the morning, since boats seldom run late in the day."
+      },
+      {
+        "question": "Can I travel from Guimaras to Negros through Sibunag?",
+        "answer": "Yes. A RoRo route links Sebaste port with Pulupandan in Negros Occidental. Check the current schedule before you go."
+      },
+      {
+        "question": "Is Sibunag a good base in Guimaras?",
+        "answer": "Only if you are staying on Inampulugan. For more choices, base in Jordan or at the beach resorts of Nueva Valencia."
+      }
     ],
-    "tags": ["Island stay", "Salt making", "River", "Quiet town", "Gateway to Negros"],
+    "tags": [
+      "Island stay",
+      "Salt making",
+      "River",
+      "Quiet town",
+      "Gateway to Negros"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Sibunag",
       "https://cmpg.upv.edu.ph/heritage-location/guimaras/sibunag/",

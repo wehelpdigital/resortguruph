@@ -54,11 +54,22 @@
       }
     ],
     "foods": [
-      { "name": "Asin tibuok", "desc": "Whole-block salt made only in Alburquerque from ash-filtered seawater. It is grated lightly over hot rice with a few drops of oil, or broken into chunks for soups and stews.", "where": "From the salt makers of Santa Filomena; ask the municipal tourism office for a contact" },
-      { "name": "Calamay", "desc": "A sticky sweet of ground glutinous rice, coconut milk and brown sugar. Calamay making is one of Albur's home industries, and the provincial tourism office has included an Albur calamay stop in its countryside tours." }
+      {
+        "name": "Asin tibuok",
+        "desc": "Whole-block salt made only in Alburquerque from ash-filtered seawater. It is grated lightly over hot rice with a few drops of oil, or broken into chunks for soups and stews.",
+        "where": "From the salt makers of Santa Filomena; ask the municipal tourism office for a contact"
+      },
+      {
+        "name": "Calamay",
+        "desc": "A sticky sweet of ground glutinous rice, coconut milk and brown sugar. Calamay making is one of Albur's home industries, and the provincial tourism office has included an Albur calamay stop in its countryside tours."
+      }
     ],
     "festivals": [
-      { "name": "Fiesta of Santa Monica", "when": "May 4", "desc": "The town fiesta for its patron, centered on the parish church, during Bohol's month of May fiestas." }
+      {
+        "name": "Fiesta of Santa Monica",
+        "when": "May 4",
+        "desc": "The town fiesta for its patron, centered on the parish church, during Bohol's month of May fiestas."
+      }
     ],
     "history": {
       "heading": "From Segunto to Albur",
@@ -68,20 +79,51 @@
     "getting_there": {
       "intro": "Alburquerque is 12 kilometers east of Tagbilaran on the Tagbilaran East Road. Fly into Bohol-Panglao International Airport or take a fast craft from Cebu City to Tagbilaran port.",
       "methods": [
-        { "icon": "car", "title": "By car or taxi from Tagbilaran", "subtitle": "about 20 to 30 minutes", "detail": "Follow the coastal road east through Baclayon. Countryside tour vans pass the church on the way to Loboc and the Chocolate Hills." },
-        { "icon": "bus", "title": "By jeepney or bus from Tagbilaran", "subtitle": "about 30 to 45 minutes", "detail": "Vehicles heading east to Loay and beyond pass the church on the highway. Tell the driver to drop you at Albur." }
+        {
+          "icon": "car",
+          "title": "By car or taxi from Tagbilaran",
+          "subtitle": "about 20 to 30 minutes",
+          "detail": "Follow the coastal road east through Baclayon. Countryside tour vans pass the church on the way to Loboc and the Chocolate Hills."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney or bus from Tagbilaran",
+          "subtitle": "about 30 to 45 minutes",
+          "detail": "Vehicles heading east to Loay and beyond pass the church on the highway. Tell the driver to drop you at Albur."
+        }
       ],
       "footer": "The church, convent and old houses are walkable. Hire a tricycle or habal-habal for Santa Filomena and the salt sites."
     },
     "local_tip": "Go easy with asin tibuok. It is saltier than it looks, and locals grate only a light dusting over rice or soup.",
     "faq": [
-      { "question": "Is Alburquerque worth a stop on a countryside tour?", "answer": "Yes, if you like old churches. The Santa Monica Church, its convent and the nearby ancestral houses fit into about an hour, and the town is on the same road as Baclayon and Loay." },
-      { "question": "Where can I see asin tibuok being made?", "answer": "At the salt workshops in Sitio Puntod, Barangay Santa Filomena. Visits are arranged ahead through the municipal tourism office or a local guide." },
-      { "question": "Can I see whale sharks in Alburquerque?", "answer": "Bohol suspended whale shark interactions in Alburquerque, Lila and Dauis in February 2025 and was still setting stricter rules for reopening in 2026. Ask the municipal office for the current status before planning around it." },
-      { "question": "When is the Alburquerque fiesta?", "answer": "May 4, the feast of the town's patron, Santa Monica." },
-      { "question": "What should I buy in Alburquerque?", "answer": "Asin tibuok from the salt makers and calamay from home producers." }
+      {
+        "question": "Is Alburquerque worth a stop on a countryside tour?",
+        "answer": "Yes, if you like old churches. The Santa Monica Church, its convent and the nearby ancestral houses fit into about an hour, and the town is on the same road as Baclayon and Loay."
+      },
+      {
+        "question": "Where can I see asin tibuok being made?",
+        "answer": "At the salt workshops in Sitio Puntod, Barangay Santa Filomena. Visits are arranged ahead through the municipal tourism office or a local guide."
+      },
+      {
+        "question": "Can I see whale sharks in Alburquerque?",
+        "answer": "Bohol suspended whale shark interactions in Alburquerque, Lila and Dauis in February 2025 and was still setting stricter rules for reopening in 2026. Ask the municipal office for the current status before planning around it."
+      },
+      {
+        "question": "When is the Alburquerque fiesta?",
+        "answer": "May 4, the feast of the town's patron, Santa Monica."
+      },
+      {
+        "question": "What should I buy in Alburquerque?",
+        "answer": "Asin tibuok from the salt makers and calamay from home producers."
+      }
     ],
-    "tags": ["Heritage church", "Asin tibuok", "Ancestral houses", "Calamay", "Countryside tour"],
+    "tags": [
+      "Heritage church",
+      "Asin tibuok",
+      "Ancestral houses",
+      "Calamay",
+      "Countryside tour"
+    ],
     "sources": [
       "https://tourism.bohol.gov.ph/visitbohol-alburquerque/",
       "https://en.wikipedia.org/wiki/Alburquerque,_Bohol",
@@ -144,10 +186,18 @@
       }
     ],
     "foods": [
-      { "name": "Ubi (purple yam)", "desc": "Bohol's signature purple yam, grown in upland towns across the province and honored each January in the provincial Ubi Festival.", "where": "Public markets and pasalubong shops in Tagbilaran" }
+      {
+        "name": "Ubi (purple yam)",
+        "desc": "Bohol's signature purple yam, grown in upland towns across the province and honored each January in the provincial Ubi Festival.",
+        "where": "Public markets and pasalubong shops in Tagbilaran"
+      }
     ],
     "festivals": [
-      { "name": "Fiesta of St. Joachim", "when": "July 26", "desc": "The town fiesta honoring Saint Joachim, held during Bohol's July Sandugo season." }
+      {
+        "name": "Fiesta of St. Joachim",
+        "when": "July 26",
+        "desc": "The town fiesta honoring Saint Joachim, held during Bohol's July Sandugo season."
+      }
     ],
     "history": {
       "heading": "A settlement for Dagohoy's followers",
@@ -157,19 +207,47 @@
     "getting_there": {
       "intro": "Alicia is about 100 kilometers from Tagbilaran in the northeast interior. Fly into Panglao or take a ferry from Cebu to Tagbilaran or Tubigon, then continue by road.",
       "methods": [
-        { "icon": "bus", "title": "By bus from Tagbilaran", "subtitle": "about 2 to 3 hours", "detail": "Buses to Alicia leave from the Dao Integrated Bus Terminal and stop at the municipal hall." },
-        { "icon": "bus", "title": "By bus from Tubigon port", "subtitle": "about 2 hours", "detail": "Take a bus bound for Carmen, then change to one bound for Alicia." }
+        {
+          "icon": "bus",
+          "title": "By bus from Tagbilaran",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Buses to Alicia leave from the Dao Integrated Bus Terminal and stop at the municipal hall."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Tubigon port",
+          "subtitle": "about 2 hours",
+          "detail": "Take a bus bound for Carmen, then change to one bound for Alicia."
+        }
       ],
       "footer": "Habal-habal drivers in the poblacion take hikers to the Panoramic Park trailhead and to Cagongcagong for the cave."
     },
     "local_tip": "Bring a jacket if you camp at the Panoramic Park. The ridges get cold at night, and the only shelter at the peak is a shed.",
     "faq": [
-      { "question": "How long is the hike at Alicia Panoramic Park?", "answer": "About two hours from the trailhead to the peak, or around four hours if you walk all the way from town. Most hikers ride a habal-habal to the trailhead." },
-      { "question": "Do I need a guide for Princess Manan-aw Cave?", "answer": "It is strongly recommended. Guides from Cagongcagong provide hard hats and lamps, and the cave has no lighting." },
-      { "question": "Can I visit Alicia as a day trip from Tagbilaran?", "answer": "It is possible but long, since the bus ride takes two to three hours each way. Staying a night lets you hike early and visit the cave without rushing." },
-      { "question": "When is the Alicia fiesta?", "answer": "July 26, the feast of Saint Joachim." }
+      {
+        "question": "How long is the hike at Alicia Panoramic Park?",
+        "answer": "About two hours from the trailhead to the peak, or around four hours if you walk all the way from town. Most hikers ride a habal-habal to the trailhead."
+      },
+      {
+        "question": "Do I need a guide for Princess Manan-aw Cave?",
+        "answer": "It is strongly recommended. Guides from Cagongcagong provide hard hats and lamps, and the cave has no lighting."
+      },
+      {
+        "question": "Can I visit Alicia as a day trip from Tagbilaran?",
+        "answer": "It is possible but long, since the bus ride takes two to three hours each way. Staying a night lets you hike early and visit the cave without rushing."
+      },
+      {
+        "question": "When is the Alicia fiesta?",
+        "answer": "July 26, the feast of Saint Joachim."
+      }
     ],
-    "tags": ["Hiking", "Caves", "Camping", "Geology", "Mountain biking"],
+    "tags": [
+      "Hiking",
+      "Caves",
+      "Camping",
+      "Geology",
+      "Mountain biking"
+    ],
     "sources": [
       "https://tourism.bohol.gov.ph/visitbohol-alicia/",
       "https://en.wikipedia.org/wiki/Alicia,_Bohol",
@@ -239,10 +317,21 @@
         "desc": "About 28 dive sites lie two to ten minutes by boat from shore, starting with coral gardens close in and sloping to walls covered in sponges and sea fans. Divers look for pygmy seahorses, frogfish, banded sea kraits and green turtles, and some operators run dusk dives for mating mandarinfish.",
         "tip": "Book through one of the dive resorts on the beach; the dry months from March to May bring the calmest days.",
         "photo_query": "Anda Bohol diving reef"
+      },
+      {
+        "name": "Talisay Beach",
+        "type": "beach",
+        "desc": "A quiet stretch of fine white sand on Anda's coast, a short distance from Cabagnow Cave Pool. It is a simple village beach with a donation box rather than a set entrance fee, and it tends to be less crowded than Quinale.",
+        "tip": "Pair it with a morning at Cabagnow Cave Pool and come back for the beach in the afternoon, bringing your own water and snacks.",
+        "photo_query": "Talisay Beach Anda Bohol"
       }
     ],
     "foods": [
-      { "name": "Calamay", "desc": "Bohol's sticky rice and coconut sweet, packed in halved coconut shells sealed with red paper. It is made in Jagna, on the coast road between Tagbilaran and Anda, and is the usual pasalubong on the way back.", "where": "Calamay makers and roadside stores in Jagna" }
+      {
+        "name": "Calamay",
+        "desc": "Bohol's sticky rice and coconut sweet, packed in halved coconut shells sealed with red paper. It is made in Jagna, on the coast road between Tagbilaran and Anda, and is the usual pasalubong on the way back.",
+        "where": "Calamay makers and roadside stores in Jagna"
+      }
     ],
     "festivals": [],
     "history": {
@@ -253,19 +342,47 @@
     "getting_there": {
       "intro": "Anda is about 99 kilometers from Tagbilaran on the southeast coast. From Bohol-Panglao International Airport or Tagbilaran port, the rest of the trip is by road.",
       "methods": [
-        { "icon": "car", "title": "By private car or van from Tagbilaran", "subtitle": "about 2 hours", "detail": "The route follows the southern coastal road through Loay, Jagna and Guindulman. Many resorts arrange transfers." },
-        { "icon": "bus", "title": "By bus from Tagbilaran", "subtitle": "slower, with frequent stops", "detail": "Buses heading east along the coast leave from the Dao Integrated Bus Terminal. Leave in the morning so you arrive in daylight." }
+        {
+          "icon": "car",
+          "title": "By private car or van from Tagbilaran",
+          "subtitle": "about 2 hours",
+          "detail": "The route follows the southern coastal road through Loay, Jagna and Guindulman. Many resorts arrange transfers."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Tagbilaran",
+          "subtitle": "slower, with frequent stops",
+          "detail": "Buses heading east along the coast leave from the Dao Integrated Bus Terminal. Leave in the morning so you arrive in daylight."
+        }
       ],
       "footer": "Tricycles and habal-habal serve the beach, the cave pools and Lamanok."
     },
     "local_tip": "Do not poke around the cliff caves behind the beach on your own. Some were burial places, the rock is sharp, and it is safer to go with someone who knows the area.",
     "faq": [
-      { "question": "How many days should I spend in Anda?", "answer": "Two to three nights is comfortable. That leaves a day for the beach and cave pools and another for Lamanok Island or Candijay's waterfall and rice terraces." },
-      { "question": "How far is Anda from Panglao?", "answer": "Plan on about two and a half to three hours by private car. Anda is about 99 kilometers from Tagbilaran, and Panglao is a little farther west." },
-      { "question": "Is Anda good for families?", "answer": "Yes. The beach is long and quiet and the cave pools make a fun swim, but keep a close eye on children around the pools." },
-      { "question": "Can I go diving in Anda?", "answer": "Yes. Dive resorts on the beach run trips to about 28 sites, most of them two to ten minutes by boat." }
+      {
+        "question": "How many days should I spend in Anda?",
+        "answer": "Two to three nights is comfortable. That leaves a day for the beach and cave pools and another for Lamanok Island or Candijay's waterfall and rice terraces."
+      },
+      {
+        "question": "How far is Anda from Panglao?",
+        "answer": "Plan on about two and a half to three hours by private car. Anda is about 99 kilometers from Tagbilaran, and Panglao is a little farther west."
+      },
+      {
+        "question": "Is Anda good for families?",
+        "answer": "Yes. The beach is long and quiet and the cave pools make a fun swim, but keep a close eye on children around the pools."
+      },
+      {
+        "question": "Can I go diving in Anda?",
+        "answer": "Yes. Dive resorts on the beach run trips to about 28 sites, most of them two to ten minutes by boat."
+      }
     ],
-    "tags": ["White sand beach", "Cave pools", "Diving", "Archaeology", "Quiet coast"],
+    "tags": [
+      "White sand beach",
+      "Cave pools",
+      "Diving",
+      "Archaeology",
+      "Quiet coast"
+    ],
     "sources": [
       "https://tourism.bohol.gov.ph/visitbohol-anda/",
       "https://en.wikipedia.org/wiki/Anda,_Bohol",
@@ -273,7 +390,10 @@
       "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
       "https://tourism.bohol.gov.ph/2019/11/15/bohol-surprise-tour-2a/",
       "https://xray-mag.com/content/magical-anda-diving-bohols-pristine",
-      "https://en.wikipedia.org/wiki/Calamay"
+      "https://en.wikipedia.org/wiki/Calamay",
+      "https://geopark.bohol.gov.ph/tl/?p=21817",
+      "https://bohol-philippines.com/anda.html",
+      "https://trip101.com/article/best-things-to-do-in-anda-the-philippines"
     ]
   },
   {
@@ -338,11 +458,23 @@
       }
     ],
     "foods": [
-      { "name": "Calamay", "desc": "Bohol's best-known native sweet, a thick paste of glutinous rice, coconut milk and brown sugar sold in halved coconut shells. Antequera's Sunday shoppers usually pick some up in Tagbilaran on the way home.", "where": "Pasalubong shops in Tagbilaran" }
+      {
+        "name": "Calamay",
+        "desc": "Bohol's best-known native sweet, a thick paste of glutinous rice, coconut milk and brown sugar sold in halved coconut shells. Antequera's Sunday shoppers usually pick some up in Tagbilaran on the way home.",
+        "where": "Pasalubong shops in Tagbilaran"
+      }
     ],
     "festivals": [
-      { "name": "Fiesta of Our Lady of the Holy Rosary", "when": "Last Saturday of October", "desc": "The town fiesta for Antequera's patroness, centered on the parish church." },
-      { "name": "Feast of San Antonio de Padua", "when": "June 13", "desc": "A second feast kept in town each year in honor of Saint Anthony of Padua." }
+      {
+        "name": "Fiesta of Our Lady of the Holy Rosary",
+        "when": "Last Saturday of October",
+        "desc": "The town fiesta for Antequera's patroness, centered on the parish church."
+      },
+      {
+        "name": "Feast of San Antonio de Padua",
+        "when": "June 13",
+        "desc": "A second feast kept in town each year in honor of Saint Anthony of Padua."
+      }
     ],
     "history": {
       "heading": "Agad, the Eskaya lowland",
@@ -352,19 +484,47 @@
     "getting_there": {
       "intro": "Antequera is 19 kilometers north of Tagbilaran in the interior. Fly into Panglao or arrive by ferry at Tagbilaran port.",
       "methods": [
-        { "icon": "bus", "title": "By bus or jeepney from Tagbilaran", "subtitle": "about 45 minutes to 1 hour", "detail": "Jeepneys and buses run to Antequera, and buses bound for Tubigon via San Isidro pass through. They leave from the Dao Integrated Bus Terminal." },
-        { "icon": "car", "title": "By car", "subtitle": "about 40 minutes", "detail": "A private car lets you add Balilihan's belfry and falls on the same morning." }
+        {
+          "icon": "bus",
+          "title": "By bus or jeepney from Tagbilaran",
+          "subtitle": "about 45 minutes to 1 hour",
+          "detail": "Jeepneys and buses run to Antequera, and buses bound for Tubigon via San Isidro pass through. They leave from the Dao Integrated Bus Terminal."
+        },
+        {
+          "icon": "car",
+          "title": "By car",
+          "subtitle": "about 40 minutes",
+          "detail": "A private car lets you add Balilihan's belfry and falls on the same morning."
+        }
       ],
       "footer": "Mag-Aso Falls is walkable from the market square. Use a tricycle or habal-habal for Inambacan, the caves and Mt. Cancai."
     },
     "local_tip": "Shop first and swim second. The market winds down before noon, and the falls are only a short walk away once your baskets are packed.",
     "faq": [
-      { "question": "What day is the Antequera basket market?", "answer": "Sunday morning. Arrive before noon, when vendors begin to leave." },
-      { "question": "Can you swim at Mag-Aso Falls?", "answer": "Yes, in the pools below the falls on calm days. Avoid it after heavy rain, when the stream turns rough, and watch your footing on the slippery rocks." },
-      { "question": "How do I get to Antequera from Tagbilaran?", "answer": "Take a jeepney or bus from the Dao Integrated Bus Terminal, or a bus to Tubigon via San Isidro. The ride takes under an hour." },
-      { "question": "What should I buy in Antequera?", "answer": "Handwoven baskets and other native products from the Sunday market." }
+      {
+        "question": "What day is the Antequera basket market?",
+        "answer": "Sunday morning. Arrive before noon, when vendors begin to leave."
+      },
+      {
+        "question": "Can you swim at Mag-Aso Falls?",
+        "answer": "Yes, in the pools below the falls on calm days. Avoid it after heavy rain, when the stream turns rough, and watch your footing on the slippery rocks."
+      },
+      {
+        "question": "How do I get to Antequera from Tagbilaran?",
+        "answer": "Take a jeepney or bus from the Dao Integrated Bus Terminal, or a bus to Tubigon via San Isidro. The ride takes under an hour."
+      },
+      {
+        "question": "What should I buy in Antequera?",
+        "answer": "Handwoven baskets and other native products from the Sunday market."
+      }
     ],
-    "tags": ["Basket weaving", "Waterfalls", "Sunday market", "Caves", "Day trip"],
+    "tags": [
+      "Basket weaving",
+      "Waterfalls",
+      "Sunday market",
+      "Caves",
+      "Day trip"
+    ],
     "sources": [
       "https://tourism.bohol.gov.ph/visitbohol-antequera/",
       "https://en.wikipedia.org/wiki/Antequera,_Bohol",
@@ -429,11 +589,23 @@
       }
     ],
     "foods": [
-      { "name": "Broas", "desc": "Crisp, light ladyfinger biscuits long tied to Baclayon. The tradition is linked to the church: a bakery behind the convent turned egg yolks, left over from the egg whites used as a binder in construction, into broas.", "where": "Bakeries in town and pasalubong shops in Tagbilaran" }
+      {
+        "name": "Broas",
+        "desc": "Crisp, light ladyfinger biscuits long tied to Baclayon. The tradition is linked to the church: a bakery behind the convent turned egg yolks, left over from the egg whites used as a binder in construction, into broas.",
+        "where": "Bakeries in town and pasalubong shops in Tagbilaran"
+      }
     ],
     "festivals": [
-      { "name": "Fiesta of the Immaculate Conception", "when": "December 8", "desc": "The town fiesta and patronal feast of Baclayon Church." },
-      { "name": "Holy Wednesday processions", "when": "Holy Week (March or April)", "desc": "The Procession de Pasos and the Procession of the Santo Entierro, listed by the provincial tourism office among Bohol's notable Lenten rites." }
+      {
+        "name": "Fiesta of the Immaculate Conception",
+        "when": "December 8",
+        "desc": "The town fiesta and patronal feast of Baclayon Church."
+      },
+      {
+        "name": "Holy Wednesday processions",
+        "when": "Holy Week (March or April)",
+        "desc": "The Procession de Pasos and the Procession of the Santo Entierro, listed by the provincial tourism office among Bohol's notable Lenten rites."
+      }
     ],
     "history": {
       "heading": "Bohol's first mission",
@@ -443,21 +615,57 @@
     "getting_there": {
       "intro": "Baclayon is 7 kilometers east of Tagbilaran on the coast road. Fly into Bohol-Panglao International Airport or arrive by fast craft at Tagbilaran port.",
       "methods": [
-        { "icon": "car", "title": "By car or taxi from Tagbilaran", "subtitle": "about 15 to 20 minutes", "detail": "Follow the Tagbilaran East Road. Grab cars operate in Tagbilaran and nearby areas." },
-        { "icon": "bus", "title": "By jeepney from Tagbilaran", "subtitle": "about 20 to 30 minutes", "detail": "Jeepneys and buses heading east toward Alburquerque and Loay pass the church." },
-        { "icon": "boat", "title": "By boat to Pamilacan", "subtitle": "about 45 minutes", "detail": "Tour boats leave Baclayon port early in the morning." }
+        {
+          "icon": "car",
+          "title": "By car or taxi from Tagbilaran",
+          "subtitle": "about 15 to 20 minutes",
+          "detail": "Follow the Tagbilaran East Road. Grab cars operate in Tagbilaran and nearby areas."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney from Tagbilaran",
+          "subtitle": "about 20 to 30 minutes",
+          "detail": "Jeepneys and buses heading east toward Alburquerque and Loay pass the church."
+        },
+        {
+          "icon": "boat",
+          "title": "By boat to Pamilacan",
+          "subtitle": "about 45 minutes",
+          "detail": "Tour boats leave Baclayon port early in the morning."
+        }
       ],
       "footer": "The church, museum, market and houses are walkable. Tricycles cover the rest of town."
     },
     "local_tip": "Choose a Pamilacan boat that follows the province's whale and dolphin watching guidelines, which keep boats at least 100 meters from whales and slow near the animals.",
     "faq": [
-      { "question": "What time do Pamilacan dolphin tours leave Baclayon?", "answer": "Around 5:30 in the morning. The crossing takes about 45 minutes, and boats usually return by about 1 p.m." },
-      { "question": "Is Baclayon Church open after the earthquake?", "answer": "Yes. It was reconstructed after the 2013 earthquake and reopened to the public on February 27, 2018." },
-      { "question": "How long do I need in Baclayon?", "answer": "An hour covers the church, museum and old houses. Add most of a day if you go to Pamilacan." },
-      { "question": "What should I buy in Baclayon?", "answer": "Broas, the town's ladyfinger biscuits." },
-      { "question": "When is the Baclayon fiesta?", "answer": "December 8, the feast of the Immaculate Conception." }
+      {
+        "question": "What time do Pamilacan dolphin tours leave Baclayon?",
+        "answer": "Around 5:30 in the morning. The crossing takes about 45 minutes, and boats usually return by about 1 p.m."
+      },
+      {
+        "question": "Is Baclayon Church open after the earthquake?",
+        "answer": "Yes. It was reconstructed after the 2013 earthquake and reopened to the public on February 27, 2018."
+      },
+      {
+        "question": "How long do I need in Baclayon?",
+        "answer": "An hour covers the church, museum and old houses. Add most of a day if you go to Pamilacan."
+      },
+      {
+        "question": "What should I buy in Baclayon?",
+        "answer": "Broas, the town's ladyfinger biscuits."
+      },
+      {
+        "question": "When is the Baclayon fiesta?",
+        "answer": "December 8, the feast of the Immaculate Conception."
+      }
     ],
-    "tags": ["Heritage church", "Museum", "Dolphin watching", "Ancestral houses", "Broas"],
+    "tags": [
+      "Heritage church",
+      "Museum",
+      "Dolphin watching",
+      "Ancestral houses",
+      "Broas"
+    ],
     "sources": [
       "https://tourism.bohol.gov.ph/visitbohol-baclayon/",
       "https://en.wikipedia.org/wiki/Baclayon",
@@ -519,12 +727,28 @@
       }
     ],
     "foods": [
-      { "name": "Ubi (purple yam)", "desc": "Bohol's prized purple yam, grown in farm towns like Balilihan and celebrated each January in the provincial Ubi Festival, where it turns up in jams, pastries and cook-offs.", "where": "Public markets and pasalubong shops in Tagbilaran" }
+      {
+        "name": "Ubi (purple yam)",
+        "desc": "Bohol's prized purple yam, grown in farm towns like Balilihan and celebrated each January in the provincial Ubi Festival, where it turns up in jams, pastries and cook-offs.",
+        "where": "Public markets and pasalubong shops in Tagbilaran"
+      }
     ],
     "festivals": [
-      { "name": "Fiesta of Our Lady of Mt. Carmel", "when": "July 16", "desc": "The town fiesta for Balilihan's patroness." },
-      { "name": "Sumad Festival", "when": "Last week of September", "desc": "Marks the founding of Balilihan on September 29, 1828." },
-      { "name": "Hanopol Santo Niño Fiesta", "when": "January 16", "desc": "The Hanopol parish, made up of ten barangays, holds its own fiesta for the Santo Niño." }
+      {
+        "name": "Fiesta of Our Lady of Mt. Carmel",
+        "when": "July 16",
+        "desc": "The town fiesta for Balilihan's patroness."
+      },
+      {
+        "name": "Sumad Festival",
+        "when": "Last week of September",
+        "desc": "Marks the founding of Balilihan on September 29, 1828."
+      },
+      {
+        "name": "Hanopol Santo Niño Fiesta",
+        "when": "January 16",
+        "desc": "The Hanopol parish, made up of ten barangays, holds its own fiesta for the Santo Niño."
+      }
     ],
     "history": {
       "heading": "A grassland town that outlasted a fire",
@@ -534,19 +758,47 @@
     "getting_there": {
       "intro": "Balilihan is 22 kilometers northeast of Tagbilaran in the interior. Fly into Panglao or take a ferry to Tagbilaran.",
       "methods": [
-        { "icon": "bus", "title": "By bus from Tagbilaran", "subtitle": "about 45 minutes to 1 hour", "detail": "Take a bus bound for Sagbayan via Catigbian from the Dao Integrated Bus Terminal and get off at the town center. Jeepneys and multicabs also run to Balilihan." },
-        { "icon": "car", "title": "By car", "subtitle": "about 40 minutes", "detail": "A private car lets you combine the belfry, a waterfall and Antequera's market in one morning." }
+        {
+          "icon": "bus",
+          "title": "By bus from Tagbilaran",
+          "subtitle": "about 45 minutes to 1 hour",
+          "detail": "Take a bus bound for Sagbayan via Catigbian from the Dao Integrated Bus Terminal and get off at the town center. Jeepneys and multicabs also run to Balilihan."
+        },
+        {
+          "icon": "car",
+          "title": "By car",
+          "subtitle": "about 40 minutes",
+          "detail": "A private car lets you combine the belfry, a waterfall and Antequera's market in one morning."
+        }
       ],
       "footer": "Habal-habal in the poblacion take visitors to the falls."
     },
     "local_tip": "Ask your habal-habal driver to wait at the falls. The barangay roads see little traffic, and the walk back to the highway is a few kilometers.",
     "faq": [
-      { "question": "How do I get to Kawasan Falls in Balilihan?", "answer": "Look for the signed barangay road a little south of the poblacion and take a habal-habal; the falls are a few kilometers from the highway." },
-      { "question": "Can visitors go up to the Balilihan belfry?", "answer": "Yes. It stands on Mt. Carmel Hill in the poblacion, and the provincial tourism office lists it among the town's top sights." },
-      { "question": "When is the Balilihan fiesta?", "answer": "July 16, for Our Lady of Mt. Carmel. The Sumad festival follows in the last week of September." },
-      { "question": "Can Balilihan be combined with other towns?", "answer": "Yes. Antequera's Sunday basket market and Mag-Aso Falls are close, and together they make an easy half-day loop from Tagbilaran." }
+      {
+        "question": "How do I get to Kawasan Falls in Balilihan?",
+        "answer": "Look for the signed barangay road a little south of the poblacion and take a habal-habal; the falls are a few kilometers from the highway."
+      },
+      {
+        "question": "Can visitors go up to the Balilihan belfry?",
+        "answer": "Yes. It stands on Mt. Carmel Hill in the poblacion, and the provincial tourism office lists it among the town's top sights."
+      },
+      {
+        "question": "When is the Balilihan fiesta?",
+        "answer": "July 16, for Our Lady of Mt. Carmel. The Sumad festival follows in the last week of September."
+      },
+      {
+        "question": "Can Balilihan be combined with other towns?",
+        "answer": "Yes. Antequera's Sunday basket market and Mag-Aso Falls are close, and together they make an easy half-day loop from Tagbilaran."
+      }
     ],
-    "tags": ["Watchtower", "Waterfalls", "Church frescoes", "Countryside", "Day trip"],
+    "tags": [
+      "Watchtower",
+      "Waterfalls",
+      "Church frescoes",
+      "Countryside",
+      "Day trip"
+    ],
     "sources": [
       "https://tourism.bohol.gov.ph/visitbohol-balilihan/",
       "https://en.wikipedia.org/wiki/Balilihan",
@@ -596,10 +848,18 @@
       }
     ],
     "foods": [
-      { "name": "Peanut kisses", "desc": "Bohol's best-known pasalubong, small peanut cookies shaped like the Chocolate Hills that rise around Batuan.", "where": "Pasalubong shops across Bohol, including in Tagbilaran" }
+      {
+        "name": "Peanut kisses",
+        "desc": "Bohol's best-known pasalubong, small peanut cookies shaped like the Chocolate Hills that rise around Batuan.",
+        "where": "Pasalubong shops across Bohol, including in Tagbilaran"
+      }
     ],
     "festivals": [
-      { "name": "Fiesta of Saint James", "when": "July 25", "desc": "The town fiesta in honor of Batuan's patron, Saint James." }
+      {
+        "name": "Fiesta of Saint James",
+        "when": "July 25",
+        "desc": "The town fiesta in honor of Batuan's patron, Saint James."
+      }
     ],
     "history": {
       "heading": "Lindogan breaks away from Bilar",
@@ -609,18 +869,42 @@
     "getting_there": {
       "intro": "Batuan is about 52 kilometers from Tagbilaran on the inland road to Carmen. Fly into Panglao or take a ferry to Tagbilaran.",
       "methods": [
-        { "icon": "bus", "title": "By bus from Tagbilaran", "subtitle": "about 1.5 hours", "detail": "Buses bound for Carmen leave the Dao Integrated Bus Terminal and pass through Loboc, Bilar and Batuan." },
-        { "icon": "car", "title": "By car on a countryside tour", "subtitle": "about 1 to 1.5 hours", "detail": "Countryside tours drive through Batuan between the Bilar man-made forest and the Chocolate Hills." }
+        {
+          "icon": "bus",
+          "title": "By bus from Tagbilaran",
+          "subtitle": "about 1.5 hours",
+          "detail": "Buses bound for Carmen leave the Dao Integrated Bus Terminal and pass through Loboc, Bilar and Batuan."
+        },
+        {
+          "icon": "car",
+          "title": "By car on a countryside tour",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Countryside tours drive through Batuan between the Bilar man-made forest and the Chocolate Hills."
+        }
       ],
       "footer": "Tricycles and habal-habal wait in the poblacion."
     },
     "local_tip": "If you drive yourself, leave Tagbilaran early. The stretch of hills and paddies through Batuan looks best in the early light, before tour traffic builds up.",
     "faq": [
-      { "question": "Are the Chocolate Hills in Batuan or Carmen?", "answer": "Both. The hills spread across Carmen, Batuan and Sagbayan, but the main viewing complex with the stairs to the deck is in Carmen, about 3 kilometers from Batuan." },
-      { "question": "Is there a place to stay in Batuan?", "answer": "Options are very limited. Most travelers stay in Carmen, Tagbilaran or Panglao." },
-      { "question": "When is the Batuan fiesta?", "answer": "July 25, the feast of Saint James." }
+      {
+        "question": "Are the Chocolate Hills in Batuan or Carmen?",
+        "answer": "Both. The hills spread across Carmen, Batuan and Sagbayan, but the main viewing complex with the stairs to the deck is in Carmen, about 3 kilometers from Batuan."
+      },
+      {
+        "question": "Is there a place to stay in Batuan?",
+        "answer": "Options are very limited. Most travelers stay in Carmen, Tagbilaran or Panglao."
+      },
+      {
+        "question": "When is the Batuan fiesta?",
+        "answer": "July 25, the feast of Saint James."
+      }
     ],
-    "tags": ["Chocolate Hills", "Rice fields", "Countryside", "Road trip"],
+    "tags": [
+      "Chocolate Hills",
+      "Rice fields",
+      "Countryside",
+      "Road trip"
+    ],
     "sources": [
       "https://tourism.bohol.gov.ph/visitbohol-batuan/",
       "https://en.wikipedia.org/wiki/Batuan,_Bohol",
@@ -684,10 +968,18 @@
       }
     ],
     "foods": [
-      { "name": "Kabkab", "desc": "Crisp cassava wafers made in neighboring Sevilla, once part of Bilar, where the provincial tourism office has run a kabkab industry tour. They make a good snack for the forest drive.", "where": "Kabkab makers in Sevilla and pasalubong shops" }
+      {
+        "name": "Kabkab",
+        "desc": "Crisp cassava wafers made in neighboring Sevilla, once part of Bilar, where the provincial tourism office has run a kabkab industry tour. They make a good snack for the forest drive.",
+        "where": "Kabkab makers in Sevilla and pasalubong shops"
+      }
     ],
     "festivals": [
-      { "name": "Fiesta of San Isidro Labrador", "when": "May 15", "desc": "The town fiesta in honor of Saint Isidore the Farmer, one of many May fiestas across Bohol." }
+      {
+        "name": "Fiesta of San Isidro Labrador",
+        "when": "May 15",
+        "desc": "The town fiesta in honor of Saint Isidore the Farmer, one of many May fiestas across Bohol."
+      }
     ],
     "history": {
       "heading": "The town of the drying palay",
@@ -697,19 +989,47 @@
     "getting_there": {
       "intro": "Bilar is about 42 kilometers from Tagbilaran on the Loay Interior Road, the main route to the Chocolate Hills.",
       "methods": [
-        { "icon": "bus", "title": "By bus from Tagbilaran", "subtitle": "about 1 to 1.5 hours", "detail": "Buses bound for Carmen leave the Dao Integrated Bus Terminal and pass through Loboc and Bilar." },
-        { "icon": "car", "title": "By car or countryside tour", "subtitle": "about 1 hour", "detail": "Most tours stop at the man-made forest between the Loboc River and the Chocolate Hills." }
+        {
+          "icon": "bus",
+          "title": "By bus from Tagbilaran",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Buses bound for Carmen leave the Dao Integrated Bus Terminal and pass through Loboc and Bilar."
+        },
+        {
+          "icon": "car",
+          "title": "By car or countryside tour",
+          "subtitle": "about 1 hour",
+          "detail": "Most tours stop at the man-made forest between the Loboc River and the Chocolate Hills."
+        }
       ],
       "footer": "Hire a habal-habal in the poblacion for the 8-kilometer road into the protected landscape."
     },
     "local_tip": "Ask at the ranger station about a guide for bird walks. The best sightings come in the first hours after sunrise, long before tour vans reach the forest road.",
     "faq": [
-      { "question": "Where exactly is the Bilar Man-made Forest?", "answer": "On the highway between Loboc and Bilar, along the boundary of the two towns. The mahogany stretch runs for about two kilometers." },
-      { "question": "Can you swim in Bilar?", "answer": "Yes, at Logarita Spring, a spring-fed pool near the entrance of the Rajah Sikatuna Protected Landscape." },
-      { "question": "Is Bilar good for birdwatching?", "answer": "Yes. The Rajah Sikatuna Protected Landscape has more than 120 recorded bird species and is one of the country's top birding sites. Go early in the morning." },
-      { "question": "When is the Bilar fiesta?", "answer": "May 15, the feast of San Isidro Labrador." }
+      {
+        "question": "Where exactly is the Bilar Man-made Forest?",
+        "answer": "On the highway between Loboc and Bilar, along the boundary of the two towns. The mahogany stretch runs for about two kilometers."
+      },
+      {
+        "question": "Can you swim in Bilar?",
+        "answer": "Yes, at Logarita Spring, a spring-fed pool near the entrance of the Rajah Sikatuna Protected Landscape."
+      },
+      {
+        "question": "Is Bilar good for birdwatching?",
+        "answer": "Yes. The Rajah Sikatuna Protected Landscape has more than 120 recorded bird species and is one of the country's top birding sites. Go early in the morning."
+      },
+      {
+        "question": "When is the Bilar fiesta?",
+        "answer": "May 15, the feast of San Isidro Labrador."
+      }
     ],
-    "tags": ["Man-made forest", "Birdwatching", "Springs", "Nature trails", "Countryside tour"],
+    "tags": [
+      "Man-made forest",
+      "Birdwatching",
+      "Springs",
+      "Nature trails",
+      "Countryside tour"
+    ],
     "sources": [
       "https://tourism.bohol.gov.ph/visitbohol-bilar/",
       "https://en.wikipedia.org/wiki/Bilar,_Bohol",
@@ -761,10 +1081,18 @@
       }
     ],
     "foods": [
-      { "name": "Cambuhat oysters", "desc": "Oysters raised on rafts along the Cambuhat River and served fresh to visitors after the boat ride.", "where": "Cambuhat River and Oyster Farm" }
+      {
+        "name": "Cambuhat oysters",
+        "desc": "Oysters raised on rafts along the Cambuhat River and served fresh to visitors after the boat ride.",
+        "where": "Cambuhat River and Oyster Farm"
+      }
     ],
     "festivals": [
-      { "name": "Fiesta of the Holy Rosary", "when": "October 7", "desc": "The town fiesta in honor of the Santo Rosario." }
+      {
+        "name": "Fiesta of the Holy Rosary",
+        "when": "October 7",
+        "desc": "The town fiesta in honor of the Santo Rosario."
+      }
     ],
     "history": {
       "heading": "Pangpang becomes Buenavista",
@@ -774,18 +1102,42 @@
     "getting_there": {
       "intro": "Buenavista is about 82 kilometers from Tagbilaran on the north coast, between Inabanga and Getafe. Fly into Panglao or take a ferry from Cebu to Tagbilaran or Tubigon.",
       "methods": [
-        { "icon": "bus", "title": "By bus from Tagbilaran", "subtitle": "about 2 to 2.5 hours", "detail": "Buses to the north coast towns leave from the Dao Integrated Bus Terminal; ask for one that passes Buenavista." },
-        { "icon": "car", "title": "By car from Tubigon port", "subtitle": "about 1 to 1.5 hours", "detail": "Follow the coastal road east through Clarin and Inabanga." }
+        {
+          "icon": "bus",
+          "title": "By bus from Tagbilaran",
+          "subtitle": "about 2 to 2.5 hours",
+          "detail": "Buses to the north coast towns leave from the Dao Integrated Bus Terminal; ask for one that passes Buenavista."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Tubigon port",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Follow the coastal road east through Clarin and Inabanga."
+        }
       ],
       "footer": "Tricycles and habal-habal in the poblacion go to Cambuhat."
     },
     "local_tip": "Call ahead before you make the trip. The Cambuhat tour is run by the community on weekdays, and the village needs notice to ready the boats and the oyster lunch.",
     "faq": [
-      { "question": "Is the Cambuhat River tour open on weekends?", "answer": "The provincial tourism office lists it as open Monday to Friday, 8 a.m. to 5 p.m. Confirm ahead before going on any other day." },
-      { "question": "How far is Buenavista from Tagbilaran?", "answer": "About 82 kilometers, roughly two hours or more by road." },
-      { "question": "When is the Buenavista fiesta?", "answer": "October 7, in honor of the Holy Rosary." }
+      {
+        "question": "Is the Cambuhat River tour open on weekends?",
+        "answer": "The provincial tourism office lists it as open Monday to Friday, 8 a.m. to 5 p.m. Confirm ahead before going on any other day."
+      },
+      {
+        "question": "How far is Buenavista from Tagbilaran?",
+        "answer": "About 82 kilometers, roughly two hours or more by road."
+      },
+      {
+        "question": "When is the Buenavista fiesta?",
+        "answer": "October 7, in honor of the Holy Rosary."
+      }
     ],
-    "tags": ["River tour", "Oysters", "Mangroves", "Community tourism"],
+    "tags": [
+      "River tour",
+      "Oysters",
+      "Mangroves",
+      "Community tourism"
+    ],
     "sources": [
       "https://tourism.bohol.gov.ph/visitbohol-buenavista/",
       "https://en.wikipedia.org/wiki/Buenavista,_Bohol",
@@ -835,11 +1187,21 @@
       }
     ],
     "foods": [
-      { "name": "Takla", "desc": "Pistol shrimp gathered from the mangrove tide flats of Abucayan; hunting takla is part of the community activity there." },
-      { "name": "Mud crab", "desc": "Crabs raised and trapped in the same mangrove flats, part of Calape's coastal food culture." }
+      {
+        "name": "Takla",
+        "desc": "Pistol shrimp gathered from the mangrove tide flats of Abucayan; hunting takla is part of the community activity there."
+      },
+      {
+        "name": "Mud crab",
+        "desc": "Crabs raised and trapped in the same mangrove flats, part of Calape's coastal food culture."
+      }
     ],
     "festivals": [
-      { "name": "Fiesta of Saint Vincent Ferrer", "when": "May 10", "desc": "The town fiesta for Calape's patron, centered on the parish church." }
+      {
+        "name": "Fiesta of Saint Vincent Ferrer",
+        "when": "May 10",
+        "desc": "The town fiesta for Calape's patron, centered on the parish church."
+      }
     ],
     "history": {
       "heading": "A gathering place on the Cebu Strait",
@@ -849,18 +1211,42 @@
     "getting_there": {
       "intro": "Calape is about 42 kilometers north of Tagbilaran on the western coast road, the town before Tubigon.",
       "methods": [
-        { "icon": "bus", "title": "By bus or van from Tagbilaran", "subtitle": "about 1 to 1.5 hours", "detail": "Vehicles bound for Tubigon along the western coast road pass through Calape; they leave from the Dao Integrated Bus Terminal." },
-        { "icon": "ferry", "title": "By ferry from Cebu to Tubigon", "subtitle": "then a short ride", "detail": "Ferries from Cebu City land at Tubigon, the next town east, and a tricycle or bus covers the short hop to Calape." }
+        {
+          "icon": "bus",
+          "title": "By bus or van from Tagbilaran",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Vehicles bound for Tubigon along the western coast road pass through Calape; they leave from the Dao Integrated Bus Terminal."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry from Cebu to Tubigon",
+          "subtitle": "then a short ride",
+          "detail": "Ferries from Cebu City land at Tubigon, the next town east, and a tricycle or bus covers the short hop to Calape."
+        }
       ],
       "footer": "Tricycles get around the poblacion."
     },
     "local_tip": "If you are catching a ferry at Tubigon, stop at Calape Church on the way. It is the next town over, so it adds little time.",
     "faq": [
-      { "question": "Why is Calape Church famous?", "answer": "It is a neo-Gothic church built from 1933 to 1954 after the design of Santo Domingo Church in Intramuros, and it was declared a National Cultural Treasure in 2023." },
-      { "question": "How far is Calape from Tubigon port?", "answer": "Very close. Tubigon is the next town east, a short tricycle or bus ride away." },
-      { "question": "When is the Calape fiesta?", "answer": "May 10, the feast of Saint Vincent Ferrer." }
+      {
+        "question": "Why is Calape Church famous?",
+        "answer": "It is a neo-Gothic church built from 1933 to 1954 after the design of Santo Domingo Church in Intramuros, and it was declared a National Cultural Treasure in 2023."
+      },
+      {
+        "question": "How far is Calape from Tubigon port?",
+        "answer": "Very close. Tubigon is the next town east, a short tricycle or bus ride away."
+      },
+      {
+        "question": "When is the Calape fiesta?",
+        "answer": "May 10, the feast of Saint Vincent Ferrer."
+      }
     ],
-    "tags": ["Gothic church", "Mangroves", "Takla", "Coastal town"],
+    "tags": [
+      "Gothic church",
+      "Mangroves",
+      "Takla",
+      "Coastal town"
+    ],
     "sources": [
       "https://tourism.bohol.gov.ph/visitbohol-calape/",
       "https://en.wikipedia.org/wiki/Calape",
@@ -925,10 +1311,18 @@
       }
     ],
     "foods": [
-      { "name": "Calamay", "desc": "Bohol's coconut and sticky rice sweet in a sealed coconut shell, made in Jagna on the southern coast road that most visitors take to Candijay and Anda.", "where": "Calamay makers in Jagna" }
+      {
+        "name": "Calamay",
+        "desc": "Bohol's coconut and sticky rice sweet in a sealed coconut shell, made in Jagna on the southern coast road that most visitors take to Candijay and Anda.",
+        "where": "Calamay makers in Jagna"
+      }
     ],
     "festivals": [
-      { "name": "Fiesta of Saint Joseph", "when": "May 19", "desc": "The town fiesta in honor of Saint Joseph, during Bohol's month of May fiestas." }
+      {
+        "name": "Fiesta of Saint Joseph",
+        "when": "May 19",
+        "desc": "The town fiesta in honor of Saint Joseph, during Bohol's month of May fiestas."
+      }
     ],
     "history": {
       "heading": "Kang Dihay's town",
@@ -938,20 +1332,51 @@
     "getting_there": {
       "intro": "Candijay is about 97 kilometers from Tagbilaran on Bohol's east side. From Panglao or Tagbilaran, the trip is by road, usually along the southern coast.",
       "methods": [
-        { "icon": "bus", "title": "By bus from Tagbilaran", "subtitle": "about 2.5 to 3 hours", "detail": "Take a bus heading to Mabini from the Dao Integrated Bus Terminal and ask the driver to drop you at the Candijay town center." },
-        { "icon": "car", "title": "By car from Anda", "subtitle": "under an hour", "detail": "Resorts in Anda arrange day trips that combine the falls, terraces and spring." }
+        {
+          "icon": "bus",
+          "title": "By bus from Tagbilaran",
+          "subtitle": "about 2.5 to 3 hours",
+          "detail": "Take a bus heading to Mabini from the Dao Integrated Bus Terminal and ask the driver to drop you at the Candijay town center."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Anda",
+          "subtitle": "under an hour",
+          "detail": "Resorts in Anda arrange day trips that combine the falls, terraces and spring."
+        }
       ],
       "footer": "Habal-habal from the poblacion go to the rice terraces, the falls and the spring."
     },
     "local_tip": "Ride down to Can-umantad one passenger per habal-habal. The road is steep, and locals keep it to one rider for safety.",
     "faq": [
-      { "question": "How do I get to Can-umantad Falls?", "answer": "Take a bus toward Mabini to the Candijay town center, then a habal-habal to Cadapdapan. The path down to the falls is steep, so wear shoes with grip." },
-      { "question": "Is Canawa Cold Spring safe for children?", "answer": "Children can use the concrete steps at the entrance, but the main pool is very deep, so keep them close and have non-swimmers stay by the steps." },
-      { "question": "What time does the Candijay firefly tour start?", "answer": "At 7:30 p.m., first come, first served, on the Lungsodaan River." },
-      { "question": "Where should I stay when visiting Candijay?", "answer": "Most visitors stay in Anda's beach resorts and visit Candijay on a day trip." },
-      { "question": "When is the Candijay fiesta?", "answer": "May 19, in honor of Saint Joseph." }
+      {
+        "question": "How do I get to Can-umantad Falls?",
+        "answer": "Take a bus toward Mabini to the Candijay town center, then a habal-habal to Cadapdapan. The path down to the falls is steep, so wear shoes with grip."
+      },
+      {
+        "question": "Is Canawa Cold Spring safe for children?",
+        "answer": "Children can use the concrete steps at the entrance, but the main pool is very deep, so keep them close and have non-swimmers stay by the steps."
+      },
+      {
+        "question": "What time does the Candijay firefly tour start?",
+        "answer": "At 7:30 p.m., first come, first served, on the Lungsodaan River."
+      },
+      {
+        "question": "Where should I stay when visiting Candijay?",
+        "answer": "Most visitors stay in Anda's beach resorts and visit Candijay on a day trip."
+      },
+      {
+        "question": "When is the Candijay fiesta?",
+        "answer": "May 19, in honor of Saint Joseph."
+      }
     ],
-    "tags": ["Waterfalls", "Rice terraces", "Springs", "Fireflies", "Mangroves"],
+    "tags": [
+      "Waterfalls",
+      "Rice terraces",
+      "Springs",
+      "Fireflies",
+      "Mangroves"
+    ],
     "sources": [
       "https://tourism.bohol.gov.ph/visitbohol-candijay/",
       "https://tourism.bohol.gov.ph/candijay-firefly-tour/",
@@ -1009,11 +1434,23 @@
       }
     ],
     "foods": [
-      { "name": "Peanut kisses", "desc": "Bohol's signature pasalubong, small peanut cookies shaped like the Chocolate Hills that you just climbed.", "where": "Pasalubong shops across Bohol, including in Tagbilaran" }
+      {
+        "name": "Peanut kisses",
+        "desc": "Bohol's signature pasalubong, small peanut cookies shaped like the Chocolate Hills that you just climbed.",
+        "where": "Pasalubong shops across Bohol, including in Tagbilaran"
+      }
     ],
     "festivals": [
-      { "name": "Fiesta of Saint Anthony Abbot", "when": "January 17", "desc": "The town fiesta for Carmen's patron; each of its 29 barangays also holds its own fiesta during the year." },
-      { "name": "Chocolate Hills Festival", "when": "Early March, during the founding anniversary (March 1)", "desc": "Part of Carmen's founding anniversary week, with a parade, street dancing and field demonstrations at the sports complex, alongside an agricultural fair on the church plaza." }
+      {
+        "name": "Fiesta of Saint Anthony Abbot",
+        "when": "January 17",
+        "desc": "The town fiesta for Carmen's patron; each of its 29 barangays also holds its own fiesta during the year."
+      },
+      {
+        "name": "Chocolate Hills Festival",
+        "when": "Early March, during the founding anniversary (March 1)",
+        "desc": "Part of Carmen's founding anniversary week, with a parade, street dancing and field demonstrations at the sports complex, alongside an agricultural fair on the church plaza."
+      }
     ],
     "history": {
       "heading": "Imbaya becomes Carmen",
@@ -1023,21 +1460,57 @@
     "getting_there": {
       "intro": "Carmen is about 59 kilometers from Tagbilaran in the center of the island. From Panglao airport or Tagbilaran port the trip is by road; from Cebu you can also land at Tubigon.",
       "methods": [
-        { "icon": "bus", "title": "By bus from Tagbilaran", "subtitle": "about 2 hours", "detail": "Take a bus marked via Carmen from the Dao Integrated Bus Terminal. It stops at the Carmen public market; for the complex, ask to get off at the access road." },
-        { "icon": "bus", "title": "By bus or van from Tubigon port", "subtitle": "about 1.5 hours", "detail": "Buses bound for Carmen run from Tubigon, and vans or habal-habal are quicker if you are in a hurry." },
-        { "icon": "car", "title": "By countryside tour", "subtitle": "full day", "detail": "Day tours from Tagbilaran or Panglao combine Baclayon, the tarsier sanctuary in Corella, Loboc, the Bilar forest and the Chocolate Hills." }
+        {
+          "icon": "bus",
+          "title": "By bus from Tagbilaran",
+          "subtitle": "about 2 hours",
+          "detail": "Take a bus marked via Carmen from the Dao Integrated Bus Terminal. It stops at the Carmen public market; for the complex, ask to get off at the access road."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus or van from Tubigon port",
+          "subtitle": "about 1.5 hours",
+          "detail": "Buses bound for Carmen run from Tubigon, and vans or habal-habal are quicker if you are in a hurry."
+        },
+        {
+          "icon": "car",
+          "title": "By countryside tour",
+          "subtitle": "full day",
+          "detail": "Day tours from Tagbilaran or Panglao combine Baclayon, the tarsier sanctuary in Corella, Loboc, the Bilar forest and the Chocolate Hills."
+        }
       ],
       "footer": "Habal-habal and tricycles in the poblacion go to the complex, the adventure park and outlying barangays."
     },
     "local_tip": "Do the climb to the deck first thing in the morning. By late morning the countryside tours from Panglao arrive, and the steps and deck fill up.",
     "faq": [
-      { "question": "How many steps are there to the Chocolate Hills viewing deck?", "answer": "About 214 steps lead from the complex up to the deck." },
-      { "question": "When are the Chocolate Hills brown?", "answer": "In the dry season, roughly February to May, when the grass dries out. During the rainy months they are green." },
-      { "question": "Can I reach the Chocolate Hills by public transport?", "answer": "Yes. Buses marked via Carmen leave the Dao Integrated Bus Terminal in Tagbilaran; get off at the road to the complex. Seeing several sights by bus takes much longer than with a hired car." },
-      { "question": "Is the Chocolate Hills Adventure Park the same as the viewing complex?", "answer": "No. The adventure park is a separate attraction in Barangay Buenos Aires with ziplines and rope courses." },
-      { "question": "How long should I stay in Carmen?", "answer": "Half a day covers the viewing complex. Stay overnight if you want sunrise at the hills or a morning at the adventure park." }
+      {
+        "question": "How many steps are there to the Chocolate Hills viewing deck?",
+        "answer": "About 214 steps lead from the complex up to the deck."
+      },
+      {
+        "question": "When are the Chocolate Hills brown?",
+        "answer": "In the dry season, roughly February to May, when the grass dries out. During the rainy months they are green."
+      },
+      {
+        "question": "Can I reach the Chocolate Hills by public transport?",
+        "answer": "Yes. Buses marked via Carmen leave the Dao Integrated Bus Terminal in Tagbilaran; get off at the road to the complex. Seeing several sights by bus takes much longer than with a hired car."
+      },
+      {
+        "question": "Is the Chocolate Hills Adventure Park the same as the viewing complex?",
+        "answer": "No. The adventure park is a separate attraction in Barangay Buenos Aires with ziplines and rope courses."
+      },
+      {
+        "question": "How long should I stay in Carmen?",
+        "answer": "Half a day covers the viewing complex. Stay overnight if you want sunrise at the hills or a morning at the adventure park."
+      }
     ],
-    "tags": ["Chocolate Hills", "Viewpoint", "Zipline", "Countryside tour", "Peanut kisses"],
+    "tags": [
+      "Chocolate Hills",
+      "Viewpoint",
+      "Zipline",
+      "Countryside tour",
+      "Peanut kisses"
+    ],
     "sources": [
       "https://tourism.bohol.gov.ph/visitbohol-carmen/",
       "https://en.wikipedia.org/wiki/Carmen,_Bohol",
@@ -1072,21 +1545,58 @@
     "getting_there": {
       "intro": "Bohol lies southeast of Cebu across the Bohol Strait. Most visitors fly into Panglao or cross by fast craft from Cebu City.",
       "methods": [
-        { "icon": "plane", "title": "By air to Bohol-Panglao International Airport", "subtitle": "flights from Manila and other cities", "detail": "The airport opened on Panglao Island in late 2018, replacing the old Tagbilaran airport. Tagbilaran is a short drive away." },
-        { "icon": "ferry", "title": "By fast craft from Cebu City to Tagbilaran", "subtitle": "about 2 hours", "detail": "Several operators run daily trips. Other ferries from Cebu land at Tubigon on the northwest coast, closer to Calape, Carmen and the north." },
-        { "icon": "ferry", "title": "By ferry from Mindanao to Jagna", "subtitle": "schedules vary", "detail": "Jagna, on the southeast coast, has boats to Mindanao ports, and the coast road from there continues east to Anda." }
+        {
+          "icon": "plane",
+          "title": "By air to Bohol-Panglao International Airport",
+          "subtitle": "flights from Manila and other cities",
+          "detail": "The airport opened on Panglao Island in late 2018, replacing the old Tagbilaran airport. Tagbilaran is a short drive away."
+        },
+        {
+          "icon": "ferry",
+          "title": "By fast craft from Cebu City to Tagbilaran",
+          "subtitle": "about 2 hours",
+          "detail": "Several operators run daily trips. Other ferries from Cebu land at Tubigon on the northwest coast, closer to Calape, Carmen and the north."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry from Mindanao to Jagna",
+          "subtitle": "schedules vary",
+          "detail": "Jagna, on the southeast coast, has boats to Mindanao ports, and the coast road from there continues east to Anda."
+        }
       ],
       "footer": "Buses to the towns leave from the Dao Integrated Bus Terminal in Tagbilaran. Vans, jeepneys, tricycles and habal-habal fill the gaps, Grab works in Tagbilaran, and a rented car is the easiest way to combine several towns in a day."
     },
     "local_tip": "Do the countryside loop with a hired car or van. The provincial tourism office notes that by public transport more than half the day can go to travel and waiting.",
     "faq": [
-      { "question": "How many days do I need in Bohol?", "answer": "Three days covers the countryside loop, Pamilacan and a beach day. Five days lets you add Anda and Candijay on the east coast." },
-      { "question": "Where should I stay in Bohol?", "answer": "Panglao or Tagbilaran for the classic sights, Anda for a quieter beach base in the east, and Carmen if you want to be at the Chocolate Hills early." },
-      { "question": "What is the best month to visit Bohol?", "answer": "The dry months from December to May. March to May is hottest and when the Chocolate Hills are brown, and May is also fiesta month." },
-      { "question": "How do I get around Bohol?", "answer": "Buses from Tagbilaran's Dao terminal reach every town, and vans, jeepneys, tricycles and habal-habal cover shorter trips. A hired car or van is far quicker for a day across several towns." },
-      { "question": "What should I bring home from Bohol?", "answer": "Peanut kisses, calamay from Jagna, broas from Baclayon and, if you can arrange it with the makers, asin tibuok from Alburquerque." }
+      {
+        "question": "How many days do I need in Bohol?",
+        "answer": "Three days covers the countryside loop, Pamilacan and a beach day. Five days lets you add Anda and Candijay on the east coast."
+      },
+      {
+        "question": "Where should I stay in Bohol?",
+        "answer": "Panglao or Tagbilaran for the classic sights, Anda for a quieter beach base in the east, and Carmen if you want to be at the Chocolate Hills early."
+      },
+      {
+        "question": "What is the best month to visit Bohol?",
+        "answer": "The dry months from December to May. March to May is hottest and when the Chocolate Hills are brown, and May is also fiesta month."
+      },
+      {
+        "question": "How do I get around Bohol?",
+        "answer": "Buses from Tagbilaran's Dao terminal reach every town, and vans, jeepneys, tricycles and habal-habal cover shorter trips. A hired car or van is far quicker for a day across several towns."
+      },
+      {
+        "question": "What should I bring home from Bohol?",
+        "answer": "Peanut kisses, calamay from Jagna, broas from Baclayon and, if you can arrange it with the makers, asin tibuok from Alburquerque."
+      }
     ],
-    "tags": ["Chocolate Hills", "Heritage churches", "Beaches", "Dolphin watching", "Geopark", "Countryside tour"],
+    "tags": [
+      "Chocolate Hills",
+      "Heritage churches",
+      "Beaches",
+      "Dolphin watching",
+      "Geopark",
+      "Countryside tour"
+    ],
     "sources": [
       "https://tourism.bohol.gov.ph/aboutbohol/",
       "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",

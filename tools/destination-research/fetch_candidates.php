@@ -109,7 +109,8 @@ function commonsCategory(array $s, string $prov, $ctx, bool &$ok, string $bad): 
     $words = fn (string $t) => array_values(array_filter(preg_split('~[^a-z0-9]+~', strtolower(strtr($t, ['ñ' => 'n', 'Ñ' => 'n']))), fn ($w) => strlen($w) > 2));
     $generic = array_flip(['the', 'and', 'of', 'parish', 'church', 'saint', 'san', 'santa', 'santo', 'our', 'lady', 'national', 'shrine', 'old', 'park', 'beach', 'falls', 'island', 'spring', 'cave', 'hill', 'hills', 'view', 'deck', 'town', 'municipal', 'plaza', 'museum', 'river', 'bohol', strtolower($s['place']), strtolower($prov)]);
     $isChurch = (bool) preg_match('~church|cathedral|parish|chapel|basilica~i', $s['name']);
-    $members = $list($s['place'] . ', ' . $prov);
+    // Commons writes "Surigao del Norte", "Davao de Oro": the site's names capitalise Del/De
+    $members = $list($s['place'] . ', ' . preg_replace_callback('~ (Del|De|Y) ~', fn ($m) => strtolower($m[0]), $prov));
     if (!$members) $members = $list($s['place']);
     $files = [];
     $subj = array_diff($words($s['name']), array_keys($generic));
@@ -179,7 +180,8 @@ foreach ($subjects as $s) {
     sleep(2);
     $c = commons($s['query'], $ctx, $commonsOk, $bad);
     if ($commonsOk) sleep((int) (getenv('COMMONS_GAP') ?: 2)); // Commons refuses bursts: COMMONS_GAP=6 on retry runs
-    if (count($c) < 2 || isset($redo[$s['id']])) $c = array_merge(commonsCategory($s, (string) ($s['province'] ?? ''), $ctx, $commonsOk, $bad), $c);
+    // FORCE_CATEGORY=1: browse the town's Commons category for every place, not only when search finds little
+    if (count($c) < 2 || isset($redo[$s['id']]) || (getenv('FORCE_CATEGORY') === '1' && $s['kind'] === 'place')) $c = array_merge(commonsCategory($s, (string) ($s['province'] ?? ''), $ctx, $commonsOk, $bad), $c);
     if (count($f) + count($c) < 2 && !empty($s['alt_query']) && $s['alt_query'] !== $s['query']) {
         $f = array_merge($f, flickr($s['alt_query'], $ctx, $FLICKR_LIC));
         sleep(2);

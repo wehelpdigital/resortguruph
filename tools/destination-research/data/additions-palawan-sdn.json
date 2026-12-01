@@ -1,0 +1,115 @@
+[
+    {
+        "psgc": "175316000",
+        "town": "Puerto Princesa",
+        "province": "Palawan",
+        "spots": [
+            {
+                "name": "Palawan Museum",
+                "type": "museum",
+                "desc": "The Palawan Museum sits in the old city hall building in the city center. Its rooms cover the island's plants, animals and indigenous peoples, and it is a good first stop for the story of Palawan before heading out to the nature sites.",
+                "tip": "Go in the morning, since opening hours can be short, and combine it with the other city center museums on foot or by tricycle.",
+                "photo_query": "Palawan Museum Puerto Princesa"
+            },
+            {
+                "name": "Palawan Heritage Center",
+                "type": "museum",
+                "desc": "A small modern museum in the city that tells the history, art and culture of Palawan's indigenous and early settler communities. It uses touch-screen videos and a hologram, and has a gallery for local artists.",
+                "tip": "Plan about an hour and pair it with the Palawan Museum on the same half day.",
+                "photo_query": "Palawan Heritage Center Puerto Princesa"
+            },
+            {
+                "name": "Palawan Special Battalion WW2 Memorial Museum",
+                "type": "museum",
+                "desc": "A memorial museum for the Palawan Special Battalion, the local guerrilla unit known as the Fighting 1,000, and for the island's Japanese occupation years. It honors Dr. Higinio Mendoza and the Filipino and Allied personnel of the period.",
+                "tip": "It is on Rizal Avenue near the airport side of the city, so it fits well on the way in or out of town. Hours are limited on Sundays.",
+                "photo_query": "Palawan Special Battalion WW2 Memorial Museum"
+            },
+            {
+                "name": "Palawan Butterfly Ecological Garden and Tribal Village",
+                "type": "park",
+                "desc": "One half is a garden where different butterfly species can be seen up close. The other half is set up for visitors to meet members of local indigenous communities and learn about their way of life.",
+                "tip": "Visit in the morning when butterflies are more active, and bring insect repellent.",
+                "photo_query": "Palawan Butterfly Ecological Garden Puerto Princesa"
+            }
+        ],
+        "sources": [
+            "https://www.lonelyplanet.com/philippines/palawan/attractions/palawan-museum/a/poi-sig/1191273/357319",
+            "https://www.lonelyplanet.com/philippines/palawan/attractions/palawan-heritage-center/a/poi-sig/1450172/357319",
+            "https://citytourism.puertoprincesa.ph/?p=482",
+            "https://www.lonelyplanet.com/philippines/palawan/puerto-princesa/attractions"
+        ]
+    },
+    {
+        "psgc": "175312000",
+        "town": "El Nido",
+        "province": "Palawan",
+        "spots": [
+            {
+                "name": "Matinloc Shrine",
+                "type": "landmark",
+                "desc": "A small white chapel built on a clifftop on Matinloc Island in Bacuit Bay. It once belonged to a convent and school, and today visitors walk up to it for a wide view over the bay.",
+                "tip": "It is a stop on the usual island-hopping tours, and tour groupings differ by operator, so check the itinerary before you book.",
+                "photo_query": "Matinloc Shrine El Nido"
+            },
+            {
+                "name": "Cathedral Cave",
+                "type": "cave",
+                "desc": "A large cave with tall stalactites that look like pillars, going back some forty meters. Underwater there is a faint glow, and boats can approach it during island hopping.",
+                "tip": "Bring a snorkel and go in calm weather, since tides and sea state decide whether the boat can get close.",
+                "photo_query": "Cathedral Cave El Nido"
+            },
+            {
+                "name": "Cadlao Lagoon",
+                "type": "lake",
+                "desc": "A lagoon on Cadlao Island, the largest island in the Bacuit archipelago. It is calm and sheltered, with limestone walls around it, and it is part of the standard island-hopping route.",
+                "tip": "Early morning is quieter, and a kayak is the easiest way to see the edges of the lagoon.",
+                "photo_query": "Cadlao Lagoon El Nido"
+            }
+        ],
+        "sources": [
+            "https://www.journeyera.com/cathedral-cave-el-nido-palawan/",
+            "https://bemytravelmuse.com/el-nido-island-hopping",
+            "https://www.expedia.ie/Matinloc-Shrine-El-Nido.d950929033963778048.Attraction",
+            "https://www.lonelyplanet.com/points-of-interest/maremegmeg-beach/1577988",
+            "https://www.worldbeachguide.com/philippines/marimegmeg-beach.htm"
+        ]
+    },
+    {
+        "psgc": "175309000",
+        "town": "Coron",
+        "province": "Palawan",
+        "spots": [
+            {
+                "name": "Coral Garden",
+                "type": "dive site",
+                "desc": "A shallow reef off the Coron coast that is a regular island-hopping stop for snorkelers. Anemones, clownfish and many reef fish live over the coral.",
+                "tip": "The coral is close to the surface, so wear a life vest, keep fins off the reef and avoid standing on it.",
+                "photo_query": "Coral Garden Coron Palawan"
+            }
+        ],
+        "sources": [
+            "https://www.rappler.com/life-and-style/30791-discovering-the-jewels-of-coron",
+            "https://www.journeyera.com/things-to-do-coron/"
+        ]
+    },
+    {
+        "psgc": "175322000",
+        "town": "Culion",
+        "province": "Palawan",
+        "spots": [
+            {
+                "name": "Lusong Gunboat",
+                "type": "dive site",
+                "desc": "A Japanese World War II wreck lying just off Lusong Island, in shallow water. The bow sits only a few meters down, so snorkelers can see it, and at low tide parts of the hull can be seen from the surface.",
+                "tip": "Go on a calm morning for the clearest water, and ask your boat operator to include it, since it is less crowded than the busier Coron stops.",
+                "photo_query": "Lusong Gunboat Culion"
+            }
+        ],
+        "sources": [
+            "https://www.journeyera.com/lusong-gunboat-shipwreck-lusong-coral-garden/",
+            "https://sandee.com/philippines/mimaropa/culion/lusong-gunboat",
+            "https://www.zentacle.com/loc/ph/mimaropa/palawan/culion"
+        ]
+    }
+]

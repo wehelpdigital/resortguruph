@@ -13,7 +13,7 @@ class SitemapController extends Controller
 {
     public function index()
     {
-        $xml = Cache::remember('rg.sitemap.v6', 3600, function () {
+        $xml = Cache::remember('rg.sitemap.v7', 3600, function () {
             $urls = [
                 ['loc' => route('home'), 'lastmod' => now()->toAtomString(), 'priority' => '1.0'],
                 ['loc' => route('destinations.index'), 'lastmod' => now()->toAtomString(), 'priority' => '0.9'],
@@ -23,11 +23,17 @@ class SitemapController extends Controller
                 ['loc' => route('cultures.index'), 'lastmod' => now()->toAtomString(), 'priority' => '0.9'],
                 ['loc' => route('fiestas.index'), 'lastmod' => now()->toAtomString(), 'priority' => '0.85'],
                 ['loc' => route('blog.index'), 'lastmod' => now()->toAtomString(), 'priority' => '0.6'],
+                ['loc' => route('travel.index'), 'lastmod' => now()->toAtomString(), 'priority' => '0.7'],
                 ['loc' => route('about'), 'lastmod' => now()->toAtomString(), 'priority' => '0.4'],
                 ['loc' => route('contact'), 'lastmod' => now()->toAtomString(), 'priority' => '0.4'],
                 ['loc' => route('terms'), 'lastmod' => now()->toAtomString(), 'priority' => '0.2'],
                 ['loc' => route('privacy'), 'lastmod' => now()->toAtomString(), 'priority' => '0.2'],
             ];
+
+            // Travel essentials guides
+            foreach (array_keys((require database_path('data/travel_essentials.php'))['guides']) as $slug) {
+                $urls[] = ['loc' => route('travel.show', $slug), 'lastmod' => now()->toAtomString(), 'priority' => '0.7'];
+            }
 
             // Individual fiesta pages
             RgFiesta::where('is_published', true)->orderBy('id')->each(function ($f) use (&$urls) {

@@ -1,0 +1,1599 @@
+[
+    {
+        "psgc": "175301000",
+        "town": "Aborlan",
+        "province": "Palawan",
+        "thin": false,
+        "lede": "Aborlan is a farming and fishing town about 68 kilometers by road south of Puerto Princesa, spread over a plain between the Sulu Sea and the mountains, with a second coast on the West Philippine Sea side. People come for the coconut-lined road at Apurawan, Tagbanua weaving in Culandanum and family coffee and cacao farms that take visitors.",
+        "summary": [
+            "The poblacion is about 1.5 to 2 hours south of Puerto Princesa by van or bus on the national highway.",
+            "The town faces two seas: the poblacion is on the Sulu Sea side, while Apurawan sits on the western coast facing the West Philippine Sea.",
+            "The Tagbanua are Aborlan's indigenous people, and in 1916 they voted in a plebiscite and elected their own mayor and vice mayor.",
+            "Western Philippines University has its main campus here; it began in 1910 as the province's agricultural school.",
+            "Stays are small beach resorts, farm guesthouses and homestays, and the Rakudan Festival in June parades lechon from every barangay."
+        ],
+        "why": "Aborlan shows a side of Palawan the island-hopping crowd rarely sees: Tagbanua weavers, family coffee farms and long beaches with only fishing boats on them. It is close enough to Puerto Princesa for a day trip and slow enough for two or three unhurried nights.",
+        "when": "December to May is the drier stretch, with February the driest month and October the wettest. Come in June if you want to see the Rakudan Festival and its lechon parade.",
+        "where_to_base": "Stay at one of the small beach resorts on the east coast or a farm guesthouse inland, or treat Aborlan as a day trip from Puerto Princesa. Apurawan has simple guesthouses and native huts for a night on the west coast.",
+        "who": "Travelers who like farm visits, crafts and empty beaches more than packaged island tours.",
+        "spots": [
+            {
+                "name": "Apurawan Beach and Coconut Lane",
+                "type": "beach",
+                "desc": "A long, quiet beach on Aborlan's western coast facing the West Philippine Sea, in a village that lives on fishing and farming. The road leading in runs between rows of tall coconut palms, a stretch often compared to Siargao's coconut road. The sand is grayish cream, and early morning and late afternoon are the best times for a walk.",
+                "tip": "Hire a tricycle or habal-habal from the highway, expect a small environmental fee, and swim with care because the water deepens quickly and the tide moves in places.",
+                "photo_query": "Apurawan Beach Aborlan Palawan"
+            },
+            {
+                "name": "Tigman Beach",
+                "type": "beach",
+                "desc": "A beach in Barangay Tigman that the provincial tourism office lists among Aborlan's attractions. Small beach resorts operate on this side of town, and the Tigman Women's Association has performed cultural dances for visiting groups.",
+                "tip": "Take a tricycle from the poblacion, and ask at the municipal tourism office whether a community activity is scheduled during your visit.",
+                "photo_query": "Tigman Beach Aborlan Palawan"
+            },
+            {
+                "name": "Talakaigan River",
+                "type": "river",
+                "desc": "A river in Barangay Cabigaan that belongs to the Aborlan Guba System, the forested uplands in the town's interior. The provincial tourism office lists it as one of Aborlan's attractions, and it is a quiet place to cool off rather than a developed park.",
+                "tip": "Go with a local guide or on a tour from town, and skip it after heavy rain when the water rises.",
+                "photo_query": "Talakaigan River Aborlan Palawan"
+            },
+            {
+                "name": "Culandanum Weaving Village",
+                "type": "heritage",
+                "desc": "Barangay Culandanum is home to Tagbanua artisans who weave baskets and bags from rattan and pandan. On organized visits you can watch the weavers at work and try a few rows yourself.",
+                "tip": "Arrange the visit through the municipal tourism office or a local tour operator, and buy straight from the weavers.",
+                "photo_query": "Culandanum Aborlan Tagbanua weaving"
+            },
+            {
+                "name": "Rooted Coffee and Cacao Farm",
+                "type": "farm",
+                "desc": "A family farm reviving its Liberica and Robusta coffee alongside cacao and coconut, which it calls its three Cs. The farm tour follows the bean from tree to cup and ends with local merienda and a cup of Liberica.",
+                "tip": "Visits are by arrangement, so message ahead; it is included in the east coast and farm tours run by Aborlan operators.",
+                "photo_query": "Rooted Coffee Farm Aborlan Palawan"
+            },
+            {
+                "name": "Western Philippines University Main Campus",
+                "type": "farm",
+                "desc": "Aborlan has hosted the province's agricultural school since 1910, today Western Philippines University. The campus farm has a lake stocked with several fish species, a native chicken project and a student-run shop, and the university produces a cashew wine.",
+                "tip": "The campus is along the highway; check in at the main office before walking around the farm, since it is a working school.",
+                "photo_query": "Western Philippines University Aborlan"
+            },
+            {
+                "name": "Malunao Island",
+                "type": "island",
+                "desc": "A mangrove island reached by boat from Marikit Port on Aborlan's east coast. Local tours stop here to see the mangroves and tabon birds, then continue to the white sand of Isla Puting Buhangin for a swim and snorkel.",
+                "tip": "Book the boat trip through an Aborlan tour operator or your resort, and bring reef-safe sunscreen and a dry bag.",
+                "photo_query": "Malunao Island Aborlan Palawan"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Lechon",
+                "desc": "Roast pig is the star of the Rakudan Festival, where each barangay presents its own lechon, a nod to the boar land story behind the town's name."
+            },
+            {
+                "name": "Liberica coffee",
+                "desc": "Local farms grow Liberica, the big-bean barako coffee, along with Robusta, and serve it with merienda on farm visits.",
+                "where": "Rooted Coffee and Cacao Farm"
+            },
+            {
+                "name": "Cashew wine",
+                "desc": "A fruit wine made from cashew on the Western Philippines University campus in Aborlan.",
+                "where": "WPU campus"
+            }
+        ],
+        "festivals": [
+            {
+                "name": "Rakudan Festival",
+                "when": "June",
+                "desc": "Aborlan's founding anniversary celebration. Rakudan is Palawano for gathering in an agreed place, and the program includes a float parade and a parade of lechon from the barangays, followed by a shared feast on banana leaves."
+            }
+        ],
+        "history": {
+            "heading": "A Tagbanua town on the boar plain",
+            "body": "Aborlan was organized in 1910 as a municipal district and a reservation where settlement by Christian migrants was restricted, teachers aside. In 1916 the Tagbanua held a plebiscite to govern themselves and elected their first mayor and vice mayor. The town became a regular municipality on June 28, 1949, and in 1951 two of its barrios went to the new town of Quezon.\n\nThe name has two stories. One traces it to Abelnan, a tree of the gods in local legend. The other credits an American who saw wild pigs on the plain and called it a boar land, the version the Rakudan Festival honors with its lechon parade.",
+            "source": "https://en.wikipedia.org/wiki/Aborlan"
+        },
+        "getting_there": {
+            "intro": "Aborlan is on the national highway south of Puerto Princesa, about 68 kilometers by road. Fly into Puerto Princesa International Airport and continue by land.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "By van or bus from Puerto Princesa",
+                    "subtitle": "about 1.5 to 2 hours",
+                    "detail": "Southbound vans and buses leave the San Jose terminal and pass through Aborlan on the way to Narra and Brooke's Point. Tell the driver where to drop you."
+                },
+                {
+                    "icon": "car",
+                    "title": "By private car or hired van",
+                    "subtitle": "about 1.5 hours",
+                    "detail": "Follow the national highway south. Having your own wheels makes it easier to reach Apurawan on the west coast and the farms inland."
+                }
+            ],
+            "footer": "Tricycles cover the poblacion and nearby barangays. For Apurawan and the farms, hire a habal-habal or join a local tour."
+        },
+        "local_tip": "Message farms and weavers a day or two before you come. Most of Aborlan's experiences are run by families and community groups rather than tour desks, and a little notice makes the visit much better.",
+        "faq": [
+            {
+                "question": "How far is Aborlan from Puerto Princesa?",
+                "answer": "About 68 kilometers south by road, roughly 1.5 to 2 hours by van or bus from the San Jose terminal."
+            },
+            {
+                "question": "Can I visit Aborlan as a day trip?",
+                "answer": "Yes. A day covers a farm visit and a beach on the east coast. Apurawan on the west coast is better with an overnight stay."
+            },
+            {
+                "question": "When is the Rakudan Festival?",
+                "answer": "Every June, during the town's founding anniversary, with a float parade and a parade of lechon from the barangays."
+            },
+            {
+                "question": "What can I buy in Aborlan?",
+                "answer": "Rattan and pandan baskets and bags from the Tagbanua weavers of Culandanum, Liberica coffee from local farms and cashew wine from the WPU campus."
+            }
+        ],
+        "tags": [
+            "Farm tours",
+            "Tagbanua crafts",
+            "Quiet beaches",
+            "Liberica coffee",
+            "Lechon festival"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Aborlan",
+            "https://www.philatlas.com/luzon/mimaropa/palawan/aborlan.html",
+            "https://www.nomadicexperiences.com/2025/08/Aborlan-palawan-overlooked-coastal-town.html",
+            "https://www.beautyofthephilippines.com/?p=28565",
+            "https://sites.google.com/aborlantravel.com/aborlantravel/services"
+        ]
+    },
+    {
+        "psgc": "175302000",
+        "town": "Agutaya",
+        "province": "Palawan",
+        "thin": true,
+        "lede": "Agutaya is a small island town in the Cuyo group, out in the north Sulu Sea, home of the Agutaynen people and their own language. A visit is about an 18th-century fortress church above the shore and the white sandbars along the poblacion, reached by pumpboat from Cuyo.",
+        "summary": [
+            "The town covers Agutaya Island, the second largest in the Cuyo group, plus smaller islands that include Diit, Halog, Maracanao, Matarawis, Eke and the Quiniluban islets.",
+            "Getting there takes two boat legs: a ferry to Cuyo, then a pumpboat of about three hours that does not run every day.",
+            "The Baluarte de San Juan Bautista, a church and convent inside a stone fort, was completed in 1748 to shelter the town from raiders.",
+            "Lodging is very limited, so arrange a homestay through the municipal hall or a local contact before you go.",
+            "Power on the main island has run on a generator for only part of the day, so bring a power bank and enough cash."
+        ],
+        "why": "Agutaya is for travelers who want a place with almost no tourism: a fortress church with giant clam shells for holy water fonts, a quiet plaza and white sand along the shore. The small-boat crossing from Cuyo is part of the trip.",
+        "when": "March to June usually has the calmest seas. Locals advise against the crossing from July to February, when the monsoons make it rough, especially in December.",
+        "where_to_base": "Stay in a homestay in the poblacion, arranged ahead. Cuyo town, three hours away by boat, has more lodging and is the usual jump-off.",
+        "who": "Heritage travelers and patient island-hoppers who are fine with basic lodging and uncertain boat days.",
+        "spots": [
+            {
+                "name": "Agutaya Fortress Church (Baluarte de San Juan Bautista)",
+                "type": "church",
+                "desc": "A church and convent enclosed in a stone fort built by the Augustinian Recollects. The first church went up in 1683, and the fortified complex was finished in 1748, a date carved beside the order's seal. Inside the narrow church are the original wooden retablo and half shells of giant clams used as holy water fonts.",
+                "tip": "It is the first building you see from the boat, a short walk from the landing; climb to the convent's lookout for the view of the outer islands, and step carefully around the worn bastions.",
+                "photo_query": "Agutaya Church Palawan"
+            },
+            {
+                "name": "Agutaya Poblacion Beach",
+                "type": "beach",
+                "desc": "White sand runs along a good stretch of the poblacion shore, broken into sandbars with channels deep enough for outrigger boats at high tide. It is a working beach where bancas come and go, and at low tide the sandbars make for long walks.",
+                "tip": "Walk it early in the morning or late afternoon, and check the tide, since the sandbars show best when the water is low.",
+                "photo_query": "Agutaya Island beach Palawan"
+            }
+        ],
+        "foods": [],
+        "festivals": [
+            {
+                "name": "Fiesta of San Juan Bautista",
+                "when": "June 24",
+                "desc": "The feast of the town's patron. Women perform the sayaw, a traditional dance in white dresses and tall headdresses of colored tissue paper on the eve, and in native blouses and long skirts in church on the feast day; older residents say it must be danced every year for a good harvest."
+            }
+        ],
+        "history": {
+            "heading": "A fortress church in the Sulu Sea",
+            "body": "Agutaya's people built a church dedicated to Saint John the Baptist in 1683, and it became a parish in 1692. Raids by slave raiders pushed the townspeople and their encomendero, Antonio de Rojas, to turn it into a fort, work that began in 1700 and ended in 1748.\n\nAgutaya became a permanent municipality in 1916. During World War II the fortress church again served as the town's evacuation center, and Gaudencio Abordo, an Agutaynen, served as governor of Free Palawan.",
+            "source": "https://en.wikipedia.org/wiki/Agutaya"
+        },
+        "getting_there": {
+            "intro": "Agutaya has no airport. The usual route is a ferry from Puerto Princesa or Iloilo to Cuyo, then a pumpboat to Agutaya.",
+            "methods": [
+                {
+                    "icon": "ferry",
+                    "title": "By ferry to Cuyo",
+                    "subtitle": "overnight from Puerto Princesa",
+                    "detail": "Passenger ferries on the Puerto Princesa and Iloilo routes call at Cuyo a few times a week. Confirm the schedule before planning the rest of the trip."
+                },
+                {
+                    "icon": "boat",
+                    "title": "By pumpboat from Cuyo",
+                    "subtitle": "about 3 hours",
+                    "detail": "Trips run only on certain days, so ask at Cuyo port. Rough water can stretch the crossing to five hours, and a smaller open boat can be hired when there is no scheduled trip."
+                }
+            ],
+            "footer": "The poblacion is small and walkable; motorbikes and bicycles are the usual transport."
+        },
+        "local_tip": "Build in a spare day on both ends. Boats between Cuyo and Agutaya keep to certain days and wait on the weather, so a tight connection with the Cuyo ferry is risky.",
+        "faq": [
+            {
+                "question": "How do I get to Agutaya?",
+                "answer": "Take a ferry to Cuyo from Puerto Princesa or Iloilo, then a pumpboat of about three hours. Boats are not daily, so check at Cuyo port."
+            },
+            {
+                "question": "Are there hotels in Agutaya?",
+                "answer": "Lodging is basic and limited. Arrange a homestay ahead through the municipal hall or a local contact."
+            },
+            {
+                "question": "When is the best time to visit Agutaya?",
+                "answer": "March to June, when the crossing from Cuyo is usually calmest. December is the roughest month for small boats."
+            },
+            {
+                "question": "What is there to see in Agutaya?",
+                "answer": "The 18th-century fortress church of San Juan Bautista and the white sandbars along the poblacion shore. Expect a quiet town rather than organized tours."
+            }
+        ],
+        "tags": [
+            "Fortress church",
+            "Remote islands",
+            "Cuyo group",
+            "Agutaynen culture"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Agutaya",
+            "https://langyaw.com/2008/09/20/endangered-agutaya-fortress-church/",
+            "https://langyaw.com/2008/07/27/a-few-hours-in-agutaya-town/",
+            "https://langyaw.com/2008/07/21/scary-transit-to-agutaya/",
+            "https://langyaw.com/2014/03/05/unspoilt-white-sand-beach-agutaya/",
+            "https://sil-philippines-languages.org/online/agn/dict/lexicon/lx05342.html"
+        ]
+    },
+    {
+        "psgc": "175303000",
+        "town": "Araceli",
+        "province": "Palawan",
+        "thin": true,
+        "lede": "Araceli takes up the northern half of Dumaran Island off Palawan's northeast coast, a farming and fishing town that few travelers reach. Its draws are a 2.1-kilometer white beach in Barangay Tinintinan, the lookout on Hingal Hill and the caves and reefs of Cambari Island.",
+        "summary": [
+            "Araceli shares Dumaran Island with the town of Dumaran, which holds the southern half.",
+            "Most visitors come by land from Puerto Princesa to Roxas, then by boat for about four to five hours.",
+            "Tinintinan Beach runs about 2.1 kilometers, with Hingal Hill at its far end for a view over the whole island.",
+            "Cambari Island, about 30 minutes by boat, has rock formations, caves with clear water and reefs for snorkeling.",
+            "Tourist facilities are minimal, so line up transport and a room before you set out."
+        ],
+        "why": "Araceli suits travelers who want a long white beach without resorts on it and do not mind working to get there. Most of a day's travel keeps it quiet.",
+        "when": "The drier months from about December to May give the calmest crossings from Roxas. Whatever the month, sea conditions decide whether boats run.",
+        "where_to_base": "Stay in the poblacion or near Tinintinan in a simple inn or homestay arranged through the municipal tourism office. Roxas on the mainland is the fallback when boats are not running.",
+        "who": "Self-reliant beach lovers and travelers curious about Palawan's less visited northeast.",
+        "spots": [
+            {
+                "name": "Tinintinan Beach",
+                "type": "beach",
+                "desc": "A white-sand beach about 2.1 kilometers long in Barangay Tinintinan, the stretch Araceli is best known for. With few buildings on it, it is a place for long walks and swims on calm days.",
+                "tip": "Bring water, food and something for shade, since facilities are few and the midday sun on open sand is harsh.",
+                "photo_query": "Tinintinan Beach Araceli Palawan"
+            },
+            {
+                "name": "Hingal Hill",
+                "type": "viewpoint",
+                "desc": "A hill at the far end of Tinintinan Beach with a 360-degree view of the island and the surrounding sea from the top.",
+                "tip": "Climb in the early morning or late afternoon, and wear shoes with grip for the slope.",
+                "photo_query": "Hingal Hill Araceli Palawan"
+            },
+            {
+                "name": "Cambari Island",
+                "type": "island",
+                "desc": "An island about 30 minutes by boat from the main island, home to many bird species and striking rock formations. Its caves hold clear water, and the reefs around it are good for snorkeling, with lobsters and manta rays among the marine life reported there.",
+                "tip": "Hire a boat in the poblacion on a calm morning, and bring your own snorkel gear.",
+                "photo_query": "Cambari Island Araceli Palawan"
+            }
+        ],
+        "foods": [],
+        "festivals": [],
+        "history": {
+            "heading": "The original Dumaran",
+            "body": "During the Spanish period the town itself was called Dumaran, and its parish is dedicated to Nuestra Señora de Araceli. It took the name Araceli on June 15, 1954.\n\nIn 1961 several barrios were separated to form the new municipality of Dumaran on the island's southern half. Japanese forces landed in October 1944; guerrillas withdrew to the mountains, and the Japanese left for mainland Palawan in February 1945.",
+            "source": "https://en.wikipedia.org/wiki/Araceli,_Palawan"
+        },
+        "getting_there": {
+            "intro": "Araceli is on Dumaran Island, off the northeast coast of mainland Palawan. Fly to Puerto Princesa, travel north to Roxas and continue by boat.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "By van or bus to Roxas",
+                    "subtitle": "about 2 to 3 hours",
+                    "detail": "Northbound vans and buses leave the San Jose terminal in Puerto Princesa and stop in Roxas."
+                },
+                {
+                    "icon": "boat",
+                    "title": "By boat from Roxas",
+                    "subtitle": "about 4 to 5 hours",
+                    "detail": "Boats cross from Roxas to Araceli. Confirm the departure a day ahead, since trips depend on the weather."
+                }
+            ],
+            "footer": "Tricycles and habal-habal cover the poblacion and Tinintinan. Hire a boat for Cambari Island."
+        },
+        "local_tip": "Call the municipal tourism office before leaving Puerto Princesa. They can tell you whether boats are running and help find a room, which saves you from getting stuck in Roxas.",
+        "faq": [
+            {
+                "question": "How do I get to Araceli?",
+                "answer": "Ride a van or bus from Puerto Princesa to Roxas, about 2 to 3 hours, then take a boat for about 4 to 5 hours."
+            },
+            {
+                "question": "What is Araceli known for?",
+                "answer": "Tinintinan Beach, a white-sand beach about 2.1 kilometers long, plus the view from Hingal Hill and the caves and reefs of Cambari Island."
+            },
+            {
+                "question": "Is Araceli good for a first trip to Palawan?",
+                "answer": "Not really. Facilities are few and the trip takes most of a day, so it suits travelers who have already seen the main bases."
+            },
+            {
+                "question": "Are Araceli and Dumaran the same place?",
+                "answer": "They share Dumaran Island. Araceli covers the northern half, while Dumaran covers the southern half and a slice of mainland Palawan."
+            }
+        ],
+        "tags": [
+            "White beach",
+            "Island life",
+            "Snorkeling",
+            "Off the beaten path"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Araceli,_Palawan",
+            "https://abs-cbn.com/lifestyle/06/15/16/look-palawans-hidden-island-gem",
+            "https://en.wikipedia.org/wiki/Dumaran_Island"
+        ]
+    },
+    {
+        "psgc": "175304000",
+        "town": "Balabac",
+        "province": "Palawan",
+        "thin": false,
+        "lede": "Balabac is a group of about 36 islands at Palawan's southern tip, facing Borneo across the Balabac Strait. Travelers make the long trip for pink-tinted sand, long sandbars and very clear water on islands such as Onuk, Patawan and Comiran, usually on a multi-day boat tour.",
+        "summary": [
+            "Getting there takes a full day: about 5 to 6 hours by road from Puerto Princesa to Rio Tuba in Bataraza, then a passenger boat of about four hours, or a tour boat from Buliluyan Port.",
+            "Many islands are privately owned, and Onuk needs permission arranged ahead, so most people book a multi-day tour that handles access, boats and camping.",
+            "There are no ATMs and nobody takes cards; power is limited and phone signal is weak away from the poblacion.",
+            "Malaria has been reported in forest areas, so pack repellent and ask a doctor about precautions before you go.",
+            "Balabac is the homeland of the Molbog, and the Philippine mouse-deer, the pilandok, lives only in this corner of Palawan."
+        ],
+        "why": "Balabac has some of the clearest water and longest sandbars in the country and only a fraction of the boats you see in El Nido or Coron. The effort of getting there is what keeps it that way.",
+        "when": "March to June is the best window, with calm seas and long dry days. The amihan months of December to February can bring rough waves on the open crossings.",
+        "where_to_base": "Most visitors join a multi-day tour that stays in cottages or camps on islands such as Onuk and Punta Sebaring. On your own, the poblacion on Balabac Island has basic lodging, and Rio Tuba has inns near the port for the night before the boat.",
+        "who": "Seasoned island travelers who are fine with camping, simple meals and long boat rides in exchange for near-empty beaches.",
+        "spots": [
+            {
+                "name": "Onuk Island",
+                "type": "island",
+                "desc": "A small, privately owned island with a white-sand shore and some of the clearest water in Balabac. It has a few rooms and cottages, and some tours spend the night there. Guides say it belongs to the family of the town's mayor, and visits need permission arranged ahead.",
+                "tip": "Go through a tour operator who secures the permission, and time the stop for low tide.",
+                "photo_query": "Onuk Island Balabac Palawan"
+            },
+            {
+                "name": "Comiran Island",
+                "type": "island",
+                "desc": "A small, uninhabited island south of Onuk, privately owned, known for its beach of pink-tinted sand. It is one of the few pink-sand beaches in the Philippines.",
+                "tip": "It is a stop on most Balabac island-hopping tours; take photos only and leave the sand and shells where they are.",
+                "photo_query": "Comiran Island Balabac pink sand"
+            },
+            {
+                "name": "Patawan Island",
+                "type": "island",
+                "desc": "A low islet covered in greenery with a sandbar and pinkish sand. Travel writers rank its beach among the finest in Balabac.",
+                "tip": "Tours often stop here early on the first day; bring a hat and a rash guard for the open sandbar.",
+                "photo_query": "Patawan Island Balabac Palawan"
+            },
+            {
+                "name": "Punta Sebaring",
+                "type": "beach",
+                "desc": "The southern tip of Bugsuk Island, with a long stretch of fine white sand and shallow water. Families keep simple cottages here, and campers can pitch a tent.",
+                "tip": "Bring strong insect repellent for the sand flies, and stay around the main beach; saltwater crocodiles have been reported on Bugsuk's western coast.",
+                "photo_query": "Punta Sebaring Bugsuk Balabac"
+            },
+            {
+                "name": "Mansalangan Sandbar",
+                "type": "beach",
+                "desc": "Balabac's shallow strait is full of shoals and sandbars, and the long bar off Mansalangan is one of the most visited. It rises out of turquoise water at low tide and disappears again as the tide comes in.",
+                "tip": "It only shows at low tide, so let your boatman set the time of the visit.",
+                "photo_query": "Mansalangan Sandbar Balabac"
+            }
+        ],
+        "foods": [],
+        "festivals": [],
+        "history": {
+            "heading": "Between Palawan and Borneo",
+            "body": "Balabac sits on the old frontier between the Sulu Sultanate, Brunei and Spain. A treaty between Spain and Sulu in 1836 placed it within the Sulu Archipelago, and the Madrid Protocol of 1885 recognized Spanish sovereignty. The Spanish built the Cape Melville Lighthouse on the island's southern point in 1892.\n\nUnder the Americans, Balabac became a municipal district in 1907. Japanese forces occupied it in 1942, and it became a full municipality in 1957. The Molbog, whose homeland this has been since before the Spanish arrived, remain the main group.",
+            "source": "https://en.wikipedia.org/wiki/Balabac,_Palawan"
+        },
+        "getting_there": {
+            "intro": "Balabac is reached through southern mainland Palawan. Fly to Puerto Princesa, ride south to Bataraza and cross by boat.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "By bus or van to Rio Tuba",
+                    "subtitle": "about 5 to 6 hours",
+                    "detail": "Vans and buses leave the San Jose terminal in Puerto Princesa from early morning. Arrive the evening before if you want the next day's boat."
+                },
+                {
+                    "icon": "boat",
+                    "title": "By passenger boat from Rio Tuba",
+                    "subtitle": "about 4 hours",
+                    "detail": "There is usually one departure a day, between late morning and noon, and it leaves when full. The return boat leaves Balabac early in the morning."
+                },
+                {
+                    "icon": "boat",
+                    "title": "By tour boat from Buliluyan Port",
+                    "subtitle": "depends on the itinerary",
+                    "detail": "Buliluyan, at the southern tip of Bataraza, is the nearest mainland port. No public boats leave from here; your tour operator picks you up."
+                }
+            ],
+            "footer": "Island hopping is by hired boat or as part of a tour. If you travel on your own, register at the municipal hall on arrival."
+        },
+        "local_tip": "Withdraw all the cash you will need in Puerto Princesa or Rio Tuba. There is no ATM on the islands, cards are not accepted, and a day of bad weather can keep you there longer than planned.",
+        "faq": [
+            {
+                "question": "How many days do I need for Balabac?",
+                "answer": "Plan at least four days. The trip from Puerto Princesa takes a full day each way, and tours usually spend two or three days among the islands."
+            },
+            {
+                "question": "Can I visit Onuk Island on my own?",
+                "answer": "Onuk is privately owned, and visits need permission arranged ahead. Most travelers go with a tour operator who takes care of it."
+            },
+            {
+                "question": "Is Balabac safe to visit?",
+                "answer": "Many local travelers visit without trouble, but some guides note that foreigners have been discouraged at times for security reasons. Check current advisories and travel with a registered local operator."
+            },
+            {
+                "question": "When is the best time to go to Balabac?",
+                "answer": "March to June, when the seas are calmest. Boats may not sail when waves are high, especially from December to February."
+            }
+        ],
+        "tags": [
+            "Pink sand",
+            "Sandbars",
+            "Island hopping",
+            "Camping",
+            "Remote islands"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Balabac,_Palawan",
+            "https://www.taraletsanywhere.com/balabac-palawan-itinerary",
+            "https://www.lakwatsero.com/destinations/travel-guide-balabac/",
+            "https://en.wikipedia.org/wiki/Calauit_Safari_Park"
+        ]
+    },
+    {
+        "psgc": "175305000",
+        "town": "Bataraza",
+        "province": "Palawan",
+        "thin": false,
+        "lede": "Bataraza fills the southern end of mainland Palawan, 218 kilometers from Puerto Princesa, a busy town of nickel mining, farms and fishing villages. Most travelers pass through on the way to Balabac, but the waterfalls in its Pala'wan uplands and the largest mosque in the province are worth a stop.",
+        "summary": [
+            "Rio Tuba, the barangay with the nickel mine, has the daily passenger boat to Balabac; Buliluyan Port at the southern tip is used by tour and chartered boats.",
+            "Lalatuan Falls in Barangay Malihud is reached on a trek of about three hours uphill through a Pala'wan community.",
+            "The Bataraza Grand Mosque near Saipodin Port, opened in 2020, is the largest in Palawan and holds about 2,000 people.",
+            "Bataraza is the most populous town in Palawan outside Puerto Princesa, with Molbog, Pala'wan and Muslim communities.",
+            "Vans and buses from Puerto Princesa take about five to six hours."
+        ],
+        "why": "Bataraza shows southern Palawan as it is: Muslim and Pala'wan communities, a mining town and forested mountains with waterfalls that few outsiders see. It also breaks up the long journey to Balabac.",
+        "when": "The drier months from about December to May are best for the upland treks, when trails are firmer. Any heavy rain turns the paths slippery and the streams harder to cross.",
+        "where_to_base": "Rio Tuba has inns and lodging houses near the port, the most practical base before the Balabac boat and for day trips into the uplands.",
+        "who": "Travelers bound for Balabac, hikers and anyone curious about Palawan's Muslim and indigenous south.",
+        "spots": [
+            {
+                "name": "Lalatuan Falls",
+                "type": "waterfall",
+                "desc": "A large, deep waterfall in the uplands of Barangay Malihud, reached on foot through a Pala'wan settlement where a log keeper records visitors. The trail passes a smaller cascade called Hidden Falls on the way. The name comes from a Pala'wan story about ancestors who prayed for sea grapes, lato, to grow inland.",
+                "tip": "Take a tricycle to the Malihud jump-off, start by 7 or 8 in the morning for the roughly three-hour uphill trek, and go with a local guide.",
+                "photo_query": "Lalatuan Falls Bataraza Palawan"
+            },
+            {
+                "name": "Kapangyan Falls",
+                "type": "waterfall",
+                "desc": "A smaller, shallower falls than Lalatuan, dropping around 25 meters into a plunge pool. It is one of the waterfalls the provincial tourism office lists for Bataraza, together with Lalatuan and the Malihud falls.",
+                "tip": "Ask at the municipal hall or in Rio Tuba for a guide, since upland trails are not signposted.",
+                "photo_query": "Kapangyan Falls Bataraza Palawan"
+            },
+            {
+                "name": "Bataraza Grand Mosque",
+                "type": "landmark",
+                "desc": "The largest mosque in Palawan, built near Saipodin Port and opened in 2020, with room for about 2,000 worshippers. It reflects the size of the town's Muslim community.",
+                "tip": "Dress modestly, come outside prayer times and ask permission before entering or taking photos.",
+                "photo_query": "Bataraza Grand Mosque Palawan"
+            }
+        ],
+        "foods": [],
+        "festivals": [],
+        "history": {
+            "heading": "Named for a datu",
+            "body": "Bataraza was created out of Brooke's Point by Republic Act No. 3425 in 1961, and the new municipality took effect on January 1, 1964. It was named after Datu Bataraza Narrazid, an influential Muslim chieftain and the father of its first mayor, Datu Sapiodin Narrazid.\n\nThe Molbog have lived in this part of Palawan since before the Spanish arrived, and they regard the pilandok, the Philippine mouse-deer, as sacred. Today the nickel mine at Rio Tuba, farming and fishing support the town.",
+            "source": "https://en.wikipedia.org/wiki/Bataraza"
+        },
+        "getting_there": {
+            "intro": "Bataraza is at the southern end of the national highway, 218 kilometers from Puerto Princesa.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "By bus or van from Puerto Princesa",
+                    "subtitle": "about 5 to 6 hours",
+                    "detail": "Buses and vans to Rio Tuba leave the San Jose terminal from early morning into the evening, passing through Narra and Brooke's Point."
+                },
+                {
+                    "icon": "car",
+                    "title": "By private van",
+                    "subtitle": "about 6 hours to Buliluyan",
+                    "detail": "Private and shared transfers run all the way to Buliluyan Port for Balabac trips, often leaving Puerto Princesa well before dawn."
+                }
+            ],
+            "footer": "Tricycles and habal-habal cover the barangays. Hire a driver who knows the way to the falls jump-off."
+        },
+        "local_tip": "If Balabac is your goal, sleep in Rio Tuba the night before. The one passenger boat of the day leaves late morning once it fills, and arriving from Puerto Princesa that same morning cuts it close.",
+        "faq": [
+            {
+                "question": "Is Bataraza worth a stop?",
+                "answer": "Yes, if you like trekking or are heading to Balabac. Lalatuan Falls is a full day, and the Grand Mosque is a short stop."
+            },
+            {
+                "question": "How do I get to Lalatuan Falls?",
+                "answer": "Take a tricycle to the jump-off in Barangay Malihud and hike about three hours uphill with a guide, passing through a Pala'wan settlement."
+            },
+            {
+                "question": "How far is Bataraza from Puerto Princesa?",
+                "answer": "About 218 kilometers, or five to six hours by bus or van from the San Jose terminal."
+            },
+            {
+                "question": "Where do boats to Balabac leave from?",
+                "answer": "The public passenger boat leaves Rio Tuba, usually once a day. Tour and chartered boats use Buliluyan Port at the southern tip."
+            }
+        ],
+        "tags": [
+            "Waterfalls",
+            "Trekking",
+            "Gateway to Balabac",
+            "Grand Mosque",
+            "Southern Palawan"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Bataraza",
+            "https://www.palawandays.com/bataraza-southern-palawan",
+            "https://www.taraletsanywhere.com/balabac-palawan-itinerary",
+            "https://www.lakwatsero.com/destinations/travel-guide-balabac/"
+        ]
+    },
+    {
+        "psgc": "175306000",
+        "town": "Brooke's Point",
+        "province": "Palawan",
+        "thin": false,
+        "lede": "Brooke's Point is a market town on Palawan's southeast coast, about 190 kilometers from Puerto Princesa, under the bulk of Mount Mantalingahan, the highest peak in the province. It is known less for beaches than for fresh water: shaded falls, a hot spring and a freshwater spring that rises in the sea.",
+        "summary": [
+            "The town is one of southern Palawan's commercial centers, with a big market, a seaside food court and a few pension houses.",
+            "Sabsaban Falls is about 30 minutes from the town center, and Barangay Mainit has a hot spring and the tall Bakbakan Falls.",
+            "Mount Mantalingahan rises behind the town inside a protected landscape that overlaps Pala'wan ancestral domains.",
+            "Vans and buses run between Puerto Princesa and Brooke's Point daily from about 3 a.m. to 5 p.m.",
+            "The old name was Bonbon; American scouts renamed it after James Brooke, the first white Rajah of Sarawak."
+        ],
+        "why": "Brooke's Point is a good stop for travelers who want to see southern Palawan's working towns and swim in cool fresh water instead of the sea. Its falls and springs are close to town and rarely crowded.",
+        "when": "The drier months from about December to May bring clearer pools and easier trails. In the rainy season the falls run harder but the paths get muddy.",
+        "where_to_base": "Stay in the town center, where small pension houses and lodges sit near the market and the seafront. Everything else is a tricycle ride away.",
+        "who": "Overlanders heading south, nature lovers and travelers who prefer rivers and springs to resort beaches.",
+        "spots": [
+            {
+                "name": "Sabsaban Falls",
+                "type": "waterfall",
+                "desc": "A cool, clear waterfall in Barangay Aribungos, near the boundary with Ipilan, shaded by a forested watershed that keeps it out of the sun. It is the easiest of the town's falls to reach.",
+                "tip": "It is about 30 minutes from the town center by tricycle or on foot; a weekday morning is the quietest time.",
+                "photo_query": "Sabsaban Falls Brooke's Point Palawan"
+            },
+            {
+                "name": "Bakbakan Falls",
+                "type": "waterfall",
+                "desc": "A river in Barangay Mainit drops over a steep rock face into a natural pool. Reported heights range from about 50 to 64 meters, which makes it the tallest falls near town.",
+                "tip": "Mainit is about 10 kilometers from the town proper; wear shoes with grip and pair the falls with the hot spring nearby.",
+                "photo_query": "Bakbakan Falls Mainit Brooke's Point"
+            },
+            {
+                "name": "Mainit Hot Spring",
+                "type": "spring",
+                "desc": "A sulfuric hot spring in Barangay Mainit whose water locals believe has healing properties. A privately run nature park in the barangay also has hot spring tubs.",
+                "tip": "Soak after the walk to Bakbakan Falls, and bring a change of clothes since the sulfur smell lingers.",
+                "photo_query": "Mainit Hot Spring Brooke's Point Palawan"
+            },
+            {
+                "name": "Port Miller and Lighthouse Tower",
+                "type": "heritage",
+                "desc": "An old concrete water tank built to give the early settlers drinking water, which local tradition credits to James Brooke. Beside it stand the remains of the original lighthouse tower and the newer lighthouse that replaced it.",
+                "tip": "Visit in the late afternoon for the light over the Sulu Sea, and combine it with a walk along the town's seafront.",
+                "photo_query": "Port Miller Lighthouse Brooke's Point"
+            },
+            {
+                "name": "Oring-Oring Ocean Spring",
+                "type": "spring",
+                "desc": "A freshwater spring that wells up from the seabed a few meters off the shore of Barangay Oring-Oring. The water coming up is fresh and clean enough to drink, a rare sight in the Sulu Sea.",
+                "tip": "Ask a local to show you the exact spot, which is easiest to find on a calm day.",
+                "photo_query": "Oring-Oring Brooke's Point Palawan"
+            }
+        ],
+        "foods": [],
+        "festivals": [],
+        "history": {
+            "heading": "Bonbon becomes Brooke's Point",
+            "body": "The town was first called Bonbon, a Palawano word meaning locality. American scouts named it after James Brooke, the British soldier who became the first white Rajah of Sarawak, and Edward Alexander Miller, a deputy military governor, is credited with organizing the early settlers. An old building in town, Fort Miller, is named after him.\n\nOn May 7, 1934, the giant pearl later called the Pearl of Lao Tzu was found in its waters. Brooke's Point became a municipality on June 28, 1949, and later gave up territory to form Bataraza.",
+            "source": "https://en.wikipedia.org/wiki/Brooke%27s_Point"
+        },
+        "getting_there": {
+            "intro": "Brooke's Point is on the national highway about 190 kilometers south of Puerto Princesa.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "By bus or van from Puerto Princesa",
+                    "subtitle": "about 4 to 5 hours",
+                    "detail": "Buses and minivans leave the San Jose terminal daily between about 3 a.m. and 5 p.m., and shuttle vans run straight to the town center."
+                }
+            ],
+            "footer": "Tricycles cover the town and nearby barangays, including Aribungos, Mainit and Oring-Oring."
+        },
+        "local_tip": "Have dinner at the seaside food court beside the main market, a row of about a dozen stalls locals call the Fast Food area, for grilled fish and barbecue.",
+        "faq": [
+            {
+                "question": "How far is Brooke's Point from Puerto Princesa?",
+                "answer": "About 190 kilometers, roughly 4 to 5 hours by bus or van from the San Jose terminal."
+            },
+            {
+                "question": "Does Brooke's Point have beaches?",
+                "answer": "It is not known for white-sand beaches. Its draws are fresh water: Sabsaban and Bakbakan Falls, the Mainit hot spring and the ocean spring at Oring-Oring."
+            },
+            {
+                "question": "Can I climb Mount Mantalingahan?",
+                "answer": "The mountain is a protected landscape that overlaps Pala'wan ancestral land, and it is not a casual hike. Ask the municipal tourism office about permits and guides before planning a climb."
+            },
+            {
+                "question": "How many days should I spend in Brooke's Point?",
+                "answer": "One full day covers Sabsaban Falls, Mainit and the lighthouse. Stay a night if you are continuing south to Bataraza or Balabac."
+            }
+        ],
+        "tags": [
+            "Waterfalls",
+            "Hot spring",
+            "Mount Mantalingahan",
+            "Southern Palawan"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Brooke%27s_Point",
+            "https://en.wikivoyage.org/wiki/Brooke%27s_Point",
+            "https://www.palawandays.com/bataraza-southern-palawan"
+        ]
+    },
+    {
+        "psgc": "175307000",
+        "town": "Busuanga",
+        "province": "Palawan",
+        "thin": false,
+        "lede": "Busuanga covers the western third of Busuanga Island and all of Calauit Island in the Calamianes, a country of cattle ranges, mangrove bays and scattered islands west of Coron. This is where you go for the giraffes and zebras of Calauit Safari Park, the caves of Black Island and dugong watching with Tagbanua guides.",
+        "summary": [
+            "Most visitors stay in Coron town and see Busuanga on full-day tours by land or sea; the town proper is Salvacion.",
+            "Calauit Safari Park, declared a game preserve in 1976, keeps giraffes and zebras descended from animals shipped from Kenya, along with the endemic Calamian deer.",
+            "Black Island, which the Tagbanua call Malajon, has two caves, a strip of white sand and a wreck close to shore.",
+            "A Tagbanua-run dugong watching area off Aban-Aban Beach in Barangay Buluang takes visitors Monday to Saturday and closes every August.",
+            "Roads away from the Coron side are rough in places, so allow more time than the map suggests."
+        ],
+        "why": "Busuanga is the quieter half of the Calamianes, with fewer boats, wilder islands and wildlife you will not see elsewhere in the country. A single day can pair a safari with an island beach.",
+        "when": "December to May is the drier season and the best time for the open-water runs to Black Island and Calauit. Boat trips get cancelled in rough weather, and the dugong watching office closes in August.",
+        "where_to_base": "Coron town has the most rooms and tour operators, and both land and sea tours to Calauit start there. A few beach stays and dive resorts are scattered along Busuanga's coast if you want to be closer.",
+        "who": "Families, wildlife fans, divers and anyone who has done the Coron Island tour and wants somewhere less crowded.",
+        "spots": [
+            {
+                "name": "Calauit Safari Park",
+                "type": "park",
+                "desc": "A game preserve and wildlife sanctuary on Calauit Island, declared in 1976, where giraffes and zebras descended from animals shipped from Kenya in 1977 graze open grassland. It also protects native species, including the Calamian deer, found only in these islands. Guided rounds usually include a stop where visitors can feed the giraffes.",
+                "tip": "Join a full-day tour from Coron by land or sea, and aim to arrive in the morning before the midday heat.",
+                "photo_query": "Calauit Safari Park giraffe Busuanga"
+            },
+            {
+                "name": "Black Island (Malajon)",
+                "type": "island",
+                "desc": "An uninhabited limestone island managed by the Tagbanua, who call it Malajon. A large, bright cave with pools sheltered people during World War II, and a darker cave holds crystal formations. A sliver of fine white sand faces the remains of a Japanese wreck near the shore.",
+                "tip": "Boats leave the port of Salvacion, a ride of under two hours, or about 30 to 40 minutes from Calauit; bring drinking water, since the island has no water source.",
+                "photo_query": "Black Island Malajon Busuanga"
+            },
+            {
+                "name": "Debotunay Island",
+                "type": "island",
+                "desc": "A heart-shaped island covered in dense foliage and ringed by a beach of coarse, crushed coral. Birds are everywhere, and a few open huts give some shade.",
+                "tip": "It is less than half an hour by boat south of Black Island, so ask to combine the two; wear reef shoes on the coral sand.",
+                "photo_query": "Debotunay Island Busuanga"
+            },
+            {
+                "name": "North Cay",
+                "type": "island",
+                "desc": "A small, nearly bare islet, also called Nagtenga, with fine to medium sand and clear water around it. A few cottages stand on it for overnight stays, and tours use it as a swimming stop.",
+                "tip": "Ask for it as the afternoon swim on a Calauit or Black Island sea tour, and bring a hat since there is little shade.",
+                "photo_query": "North Cay Island Busuanga"
+            },
+            {
+                "name": "Pamalican Island",
+                "type": "island",
+                "desc": "A forested island of about 50 hectares west of Busuanga, not to be confused with the private island of the same name in Cuyo. A wide, sloping beach of cream sand mixed with pebbles and shells runs around it, with rocky islets just offshore.",
+                "tip": "It lies on the sea route from Coron to Calauit, so choose a Calauit tour that stops here; a small entrance fee is collected.",
+                "photo_query": "Pamalican Island Busuanga"
+            },
+            {
+                "name": "Concepcion Falls",
+                "type": "waterfall",
+                "desc": "A waterfall surrounded by green forest in Barangay Concepcion, reached on a short walk of about 10 minutes over rocks and roots. It is on private property, and the owners ask visitors for a donation.",
+                "tip": "Wear sandals with grip; land tours to Calauit often stop here for a freshwater dip.",
+                "photo_query": "Concepcion Falls Busuanga Palawan"
+            },
+            {
+                "name": "Aban-Aban Beach Dugong Watching Area",
+                "type": "other",
+                "desc": "The Tagbanua of Barangay Buluang manage a dugong watching area off Aban-Aban Beach, inside their ancestral domain. Visitors go out with a Tagbanua guide in small groups, keep their distance and limit their time in the water so the animals are not disturbed.",
+                "tip": "Book at the office in Sitio Calawit, open Monday to Saturday; it closes every August so the dugongs can rest, and sightings are never guaranteed.",
+                "photo_query": "dugong Busuanga Palawan"
+            },
+            {
+                "name": "Okikawa Maru Wreck",
+                "type": "dive site",
+                "desc": "A Japanese tanker about 168 meters long, sunk by American aircraft in 1944, now lying about two miles south of Concepcion and sometimes called the Concepcion Wreck. Its deck sits at about 10 to 16 meters, shallow enough for newer wreck divers, while advanced divers can follow routes inside as far as the engine room.",
+                "tip": "Dive it with a Coron or Concepcion operator, and expect strong currents on some days.",
+                "photo_query": "Okikawa Maru wreck Coron Busuanga"
+            }
+        ],
+        "foods": [],
+        "festivals": [],
+        "history": {
+            "heading": "The western side of the island",
+            "body": "Augustinian Recollect missionaries reached the area in 1622 and set up a Spanish local government. Busuanga was part of Coron until 1950, when Republic Act No. 560 made it a municipality, and the town seat moved to Salvacion in 1974. Local legend links the name to a word for burst, after a storm.\n\nDuring World War II, the Bolo Battalion under Ignacio Libarra resisted the Japanese occupation. In 1976 Calauit Island became a game preserve, and about 254 families, mostly Tagbanua, were moved off it; in 2010 the Tagbanua received a title over Calauit and its surrounding waters.",
+            "source": "https://en.wikipedia.org/wiki/Busuanga,_Palawan"
+        },
+        "getting_there": {
+            "intro": "Busuanga is in the Calamian Islands north of mainland Palawan. Fly into Francisco B. Reyes Airport, the gateway to the Calamianes, and continue by road or boat.",
+            "methods": [
+                {
+                    "icon": "plane",
+                    "title": "By plane to Busuanga Airport",
+                    "subtitle": "about 1 hour from Manila",
+                    "detail": "Flights come from Manila, Cebu and Clark. Vans meet arrivals for the 30 to 40 minute ride to Coron town, where most Busuanga tours start."
+                },
+                {
+                    "icon": "car",
+                    "title": "By van or land tour from Coron town",
+                    "subtitle": "a full day round trip",
+                    "detail": "Land tours to Calauit cross the island's ranches and often stop at Concepcion Falls. The drive is long, so start early."
+                },
+                {
+                    "icon": "boat",
+                    "title": "By boat from Coron or Salvacion",
+                    "subtitle": "under 2 hours to Black Island from Salvacion",
+                    "detail": "Sea tours from Coron combine Calauit with Black Island, North Cay or Pamalican. Boats stay in port when the sea is rough."
+                }
+            ],
+            "footer": "Public transport to the outer barangays is scarce; hire a van or habal-habal, or join a tour."
+        },
+        "local_tip": "Pick a sea tour if you want Black Island. Land tours to Calauit usually skip it, and it is the stop most people remember.",
+        "faq": [
+            {
+                "question": "Is Calauit Safari Park in Coron?",
+                "answer": "No. Calauit is part of the municipality of Busuanga, although most tours there start from Coron town."
+            },
+            {
+                "question": "How do I get to Calauit Safari Park?",
+                "answer": "Join a full-day tour from Coron by land or sea, or hire a van or boat. Sea tours can add Black Island, North Cay or Pamalican."
+            },
+            {
+                "question": "Can I see dugongs in Busuanga?",
+                "answer": "The Tagbanua-run watching area off Aban-Aban Beach takes visitors Monday to Saturday and closes in August. Sightings are never guaranteed, and group sizes and time in the water are limited."
+            },
+            {
+                "question": "Is Busuanga good for families?",
+                "answer": "Yes. Calauit's giraffes, the short walk to Concepcion Falls and the island beaches suit children who are fine on long boat or van rides."
+            }
+        ],
+        "tags": [
+            "Safari park",
+            "Island hopping",
+            "Dugongs",
+            "Wreck diving",
+            "Caves"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Busuanga,_Palawan",
+            "https://en.wikipedia.org/wiki/Calauit_Safari_Park",
+            "https://www.divergenttravelers.com/busuanga-island-palawan/",
+            "http://www.ironwulf.net/2021/03/busuanga-island-hopping-malajon.html",
+            "https://www.thepoortraveler.net/2013/05/pamalican-island-busuanga-palawan/",
+            "https://www.thepoortraveler.net/coron-travel-guide/",
+            "https://padi.com/dive-site/philippines/okikawa-maru",
+            "https://newsinfo.inquirer.net/1074990/how-tagbanua-tribesmen-protect-the-mermaids-of-palawan"
+        ]
+    },
+    {
+        "psgc": "175308000",
+        "town": "Cagayancillo",
+        "province": "Palawan",
+        "thin": true,
+        "lede": "Cagayancillo is Palawan's smallest and most easterly town, a cluster of flat coral islands in the Sulu Sea about 330 kilometers from Puerto Princesa. The reefs of Tubbataha fall under its jurisdiction, and its old stone fort still stands on the coast.",
+        "summary": [
+            "The town is made up of 31 islands and islets and 12 barangays, all flat, with no mountains or forests.",
+            "Tubbataha Reefs, about 130 kilometers southwest of the town, is a UNESCO World Heritage Site visited only by liveaboard from Puerto Princesa, from mid-March to mid-June.",
+            "The Cagayancillo Fort took about 130 years to finish, from the late 16th century to the early 18th, and has a church inside its walls.",
+            "There is no regular tourist transport to the town; trips are by hired or local boats across open sea.",
+            "There are no ATMs or hospitals, so bring cash and any medicine you need."
+        ],
+        "why": "Most people know the name only through Tubbataha, yet the town itself is one of the least visited places in Palawan, with a fort built against pirates and slow island life. For divers, the reefs under its care are the reason to make the trip.",
+        "when": "The dry season runs from about December to May, with March the driest month. Tubbataha trips run only from mid-March to mid-June, when the sea is calmest.",
+        "where_to_base": "For Tubbataha, your base is the liveaboard from Puerto Princesa, since there is no accommodation at the reefs. For the town, arrange a homestay through the municipal office before you sail.",
+        "who": "Experienced divers bound for Tubbataha and travelers who want truly remote island life.",
+        "spots": [
+            {
+                "name": "Tubbataha Reefs Natural Park",
+                "type": "dive site",
+                "desc": "Two atolls and the smaller Jessie Beazley Reef in the middle of the Sulu Sea, a UNESCO World Heritage Site since 1993, extended in 2009. Divers meet sharks, manta rays, turtles and steep coral walls, and the park counts about 600 fish species and 360 coral species. Armed rangers guard it around the clock from a station on the North Atoll.",
+                "tip": "Book a liveaboard from Puerto Princesa well ahead; the crossing takes about ten hours, the season is short and the diving suits experienced divers.",
+                "photo_query": "Tubbataha Reefs Natural Park"
+            },
+            {
+                "name": "Cagayancillo Fort",
+                "type": "heritage",
+                "desc": "A diamond-shaped fort of sea rock bound with lime, set on a high point of the coast. A church stands inside walls about 12 meters high and 3 meters thick, which sheltered residents during pirate raids. Work began under Fathers Nicolas Melo and Alonso Colosa and was finished by Father Hipolito Casiano about 130 years later.",
+                "tip": "It is in the main town; go up for the view over the island, and check with the parish before entering during services.",
+                "photo_query": "Cagayancillo Fort Palawan"
+            }
+        ],
+        "foods": [],
+        "festivals": [],
+        "history": {
+            "heading": "An outpost in the Sulu Sea",
+            "body": "Kagayanen people lived on the islands before the Spanish came, and Moro settlers from Cagayan de Sulu later arrived under the Sultanate of Sulu. The islands became a base for piracy in the Sulu Sea, and the Spanish governed them from Arevalo in Iloilo.\n\nCagayancillo became a municipality in 1810, and under Act No. 747 in 1903 it was annexed to the province of Paragua, now Palawan. It is the closest settlement to Tubbataha, and the reefs fall within the municipality.",
+            "source": "https://en.wikipedia.org/wiki/Cagayancillo"
+        },
+        "getting_there": {
+            "intro": "Cagayancillo is about 178 nautical miles east of Puerto Princesa in the open Sulu Sea. There are no scheduled flights.",
+            "methods": [
+                {
+                    "icon": "boat",
+                    "title": "By boat across the Sulu Sea",
+                    "subtitle": "many hours",
+                    "detail": "There is no regular tourist ferry. Most visitors hire a boat or ride with local boats going to the islands, and departures depend on the weather, so coordinate with the municipal office first."
+                },
+                {
+                    "icon": "boat",
+                    "title": "By liveaboard to Tubbataha",
+                    "subtitle": "about 10 hours from Puerto Princesa",
+                    "detail": "Dive boats leave Puerto Princesa between mid-March and mid-June and go straight to the reefs, not to the town."
+                }
+            ],
+            "footer": "The islands are small and flat; walk, or ask around for a motorbike ride."
+        },
+        "local_tip": "Do not plan Tubbataha and Cagayancillo town as one trip. Liveaboards sail directly between Puerto Princesa and the reefs, and reaching the town is a separate, long boat journey.",
+        "faq": [
+            {
+                "question": "Is Tubbataha part of Cagayancillo?",
+                "answer": "Yes. The reefs fall under the municipality of Cagayancillo, although the park is managed from Puerto Princesa by the Tubbataha Management Office."
+            },
+            {
+                "question": "How do I visit Tubbataha?",
+                "answer": "Book a liveaboard dive trip from Puerto Princesa between mid-March and mid-June. There is no accommodation at the reefs."
+            },
+            {
+                "question": "How do I get to Cagayancillo town?",
+                "answer": "By boat across the Sulu Sea, usually hired or arranged with locals. There are no scheduled flights, so coordinate with the municipal office before going."
+            },
+            {
+                "question": "What is there to see in Cagayancillo town?",
+                "answer": "The Spanish-era fort with a church inside, and quiet flat islands with white sand and clear water."
+            }
+        ],
+        "tags": [
+            "Tubbataha",
+            "Diving",
+            "Spanish fort",
+            "Remote islands"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Cagayancillo",
+            "https://en.wikipedia.org/wiki/Tubbataha_Reefs_Natural_Park",
+            "https://incrediblepalawan.blogspot.com/2017/08/cagayancillo-hidden-paradise-in-palawan.html"
+        ]
+    },
+    {
+        "psgc": "175309000",
+        "town": "Coron",
+        "province": "Palawan",
+        "thin": false,
+        "lede": "Coron is the busiest base in the Calamian Islands, a port town on the eastern part of Busuanga Island facing the limestone wall of Coron Island. Boats leave daily for clear lakes and lagoons, World War II wrecks and white-sand islands, and the town has its own hilltop viewpoint and saltwater hot spring.",
+        "summary": [
+            "Coron town is on Busuanga Island; Coron Island, with Kayangan Lake and Twin Lagoon, is a separate island across the channel and is Tagbanua ancestral domain.",
+            "Fly into Francisco B. Reyes Airport, 30 to 40 minutes from town, or take a fast craft from El Nido.",
+            "Island hopping runs as day tours: Coron Island loops for the lakes and lagoons, a beaches tour to Malcapuya, and Calauit and Black Island trips into Busuanga.",
+            "About a dozen Japanese ships sunk on September 24, 1944 lie at 10 to 40 meters, which makes Coron one of the country's main wreck-diving areas.",
+            "Three days covers the essentials; add a day for diving or Calauit."
+        ],
+        "why": "Coron fits a lot into short boat rides: lakes framed by karst, wrecks shallow enough to snorkel and island beaches for lunch. Back in town, a sunset hill and a hot spring fill the evening.",
+        "when": "December to May is the dry season and the best time for boat trips, with March to May the busiest. July and August bring the heaviest rain in northern Palawan, and tours are cancelled on rough days.",
+        "where_to_base": "Stay in Coron town near Lualhati Park and the pier, where tours pick up and restaurants cluster. Island resorts are quieter but add boat time to every outing.",
+        "who": "Snorkelers, wreck divers, first-time Palawan visitors and families comfortable with stairs and boat rides.",
+        "spots": [
+            {
+                "name": "Kayangan Lake",
+                "type": "lake",
+                "desc": "A lake set among the limestone cliffs of Coron Island, often called the cleanest lake in Asia. A stairway climbs to a viewpoint over the cove, the most photographed view in Coron, then drops to the lake, where you swim above underwater rock formations. It lies within Tagbanua ancestral domain, and the community manages access.",
+                "tip": "It is on most Coron Island tours; go early to beat the crowds, and wear the life vest the guides hand out.",
+                "photo_query": "Kayangan Lake Coron Palawan"
+            },
+            {
+                "name": "Barracuda Lake",
+                "type": "lake",
+                "desc": "A lake inside the cliffs of Coron Island, also known as Luluyuan Lake, reached by a short scramble over jagged rock from the boat landing. Divers come for its layers: fresh and salt water meet below the surface, and the water turns warmer as you descend.",
+                "tip": "Swimmers can float at the surface with a vest; book a dive with a Coron operator to feel the warm layers.",
+                "photo_query": "Barracuda Lake Coron Palawan"
+            },
+            {
+                "name": "Twin Lagoon",
+                "type": "lake",
+                "desc": "Two lagoons on Coron Island separated by a limestone wall. Depending on the tide, you cross by swimming under a rock arch or climbing a wooden ladder, and you can feel warm and cool water mixing as you swim.",
+                "tip": "Low tide opens the swim-through under the arch; it is included in most Coron Island and ultimate tours.",
+                "photo_query": "Twin Lagoon Coron Palawan"
+            },
+            {
+                "name": "Siete Pecados Marine Park",
+                "type": "dive site",
+                "desc": "A marine park around seven small islets a short boat ride from town, set up in 2005 and given a Blue Park Award in April 2024. Its shallow reefs bring corals and reef fish close to the surface for snorkelers.",
+                "tip": "It is usually the first or last stop of a Coron tour; currents can be strong, so stay near the boat and wear a vest.",
+                "photo_query": "Siete Pecados Marine Park Coron"
+            },
+            {
+                "name": "Skeleton Wreck",
+                "type": "dive site",
+                "desc": "A small, shallow shipwreck off Coron Island whose frame lies close enough to the surface for snorkelers to see. Clear water and the fish around the hull make it the easiest wreck in Coron to enjoy without diving.",
+                "tip": "It is a stop on many Coron Island and ultimate tours; bring your own mask for a better fit.",
+                "photo_query": "Skeleton Wreck Coron Palawan"
+            },
+            {
+                "name": "Banol Beach",
+                "type": "beach",
+                "desc": "A small white-sand cove on Coron Island backed by limestone cliffs, with huts where tour groups stop to eat. The water is calm and clear for a swim between stops.",
+                "tip": "It is part of most Coron Island tours, often as the lunch stop; a small entrance fee is collected.",
+                "photo_query": "Banol Beach Coron Island"
+            },
+            {
+                "name": "Malcapuya Island",
+                "type": "island",
+                "desc": "A white-sand island about 30 kilometers south of Coron town, closer to Culion Island than to Busuanga but still part of Coron. Its long beach and clear water make it the lunch stop on the beaches tour, also sold as the Island Escapade.",
+                "tip": "Snorkel off the west side, and visit Banana Island and Bulog Dos on the same tour.",
+                "photo_query": "Malcapuya Island Coron Palawan"
+            },
+            {
+                "name": "Mount Tapyas",
+                "type": "viewpoint",
+                "desc": "A hill above Coron town with a large cross on top and a view over the town, the bay and the islands beyond. More than 700 concrete steps lead to a wide viewing deck at about 200 meters.",
+                "tip": "Climb for sunrise or sunset, bring water, and expect company at the top in the late afternoon.",
+                "photo_query": "Mount Tapyas Coron Palawan"
+            },
+            {
+                "name": "Maquinit Hot Spring",
+                "type": "spring",
+                "desc": "A saltwater hot spring among mangroves, with pools of roughly 38 to 41 degrees Celsius. It is a good finish after Mount Tapyas or a long day on the boat, and it works on a rainy day too.",
+                "tip": "It is about 20 to 30 minutes from town by tricycle; take the road slowly after rain, when it gets muddy.",
+                "photo_query": "Maquinit Hot Spring Coron"
+            },
+            {
+                "name": "Coral Garden",
+                "type": "dive site",
+                "desc": "A shallow reef off the Coron coast that is a regular island-hopping stop for snorkelers. Anemones, clownfish and many reef fish live over the coral.",
+                "tip": "The coral is close to the surface, so wear a life vest, keep fins off the reef and avoid standing on it.",
+                "photo_query": "Coral Garden Coron Palawan"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Dried danggit and squid",
+                "desc": "Sun-dried rabbitfish and squid are the classic pasalubong from Coron, and sellers pack them airtight for the flight home.",
+                "where": "Coron Public Market near the port"
+            },
+            {
+                "name": "Palawan cashews",
+                "desc": "Roasted cashews, cashew tarts and other cashew sweets are sold all over town as pasalubong.",
+                "where": "Stalls near the port and souvenir shops"
+            },
+            {
+                "name": "Ensaladang lato",
+                "desc": "A salad of lato, the briny sea grapes, used in place of lettuce, which is scarce on the island.",
+                "where": "Restaurants and resort kitchens in town"
+            }
+        ],
+        "festivals": [
+            {
+                "name": "Coron Town Fiesta",
+                "when": "August 28",
+                "desc": "The town fiesta in honor of Saint Augustine, the parish patron, held every year on his feast day."
+            }
+        ],
+        "history": {
+            "heading": "From Peñon de Coron to the wreck coast",
+            "body": "The area was called Bancuang before the Spanish named it Peñon de Coron, from corong, a Tagbanua word for a kind of pot. Coron became a municipality with a civil government on June 2, 1902.\n\nJapanese forces arrived on May 4, 1942. On September 24, 1944, American planes attacked the Japanese ships anchored around Busuanga and sank most of them, leaving the wrecks divers visit today. On June 5, 1998, Coron Island and its fishing grounds were recognized as the ancestral domain of the Tagbanua.",
+            "source": "https://en.wikipedia.org/wiki/Coron,_Palawan"
+        },
+        "getting_there": {
+            "intro": "Coron is in the Calamian Islands between Mindoro and mainland Palawan. Most visitors fly in, and fast craft link it with El Nido.",
+            "methods": [
+                {
+                    "icon": "plane",
+                    "title": "By plane to Busuanga Airport",
+                    "subtitle": "about 1 hour from Manila",
+                    "detail": "Flights from Manila, Cebu and Clark land at Francisco B. Reyes Airport. Shuttle vans meet arrivals for the 30 to 40 minute drive to town."
+                },
+                {
+                    "icon": "ferry",
+                    "title": "By fast craft from El Nido",
+                    "subtitle": "about 3.5 to 5 hours",
+                    "detail": "Several operators sail between El Nido and Coron, mostly in the morning. Crossings run late or get cancelled in rough weather, so keep a buffer day before a flight."
+                }
+            ],
+            "footer": "Tricycles cover the town. Island tours leave from the pier by Lualhati Park, where you can join a group tour or charter a boat through the boat association."
+        },
+        "local_tip": "Book a Coron Island tour that includes both Kayangan Lake and Twin Lagoon. Cheaper versions often drop one of the two, and those are the stops people come for.",
+        "faq": [
+            {
+                "question": "How many days do I need in Coron?",
+                "answer": "Three days covers a Coron Island tour, a beaches tour to Malcapuya and an afternoon at Mount Tapyas and Maquinit. Add a day for Calauit or diving."
+            },
+            {
+                "question": "Is Coron town on Coron Island?",
+                "answer": "No. The town is on Busuanga Island. Coron Island, with Kayangan Lake and Twin Lagoon, is a short boat ride across the channel."
+            },
+            {
+                "question": "Can non-divers see the Coron wrecks?",
+                "answer": "Yes. The Skeleton Wreck is shallow enough to see while snorkeling, and many island tours stop there."
+            },
+            {
+                "question": "How do I get from El Nido to Coron?",
+                "answer": "Take a fast craft, about 3.5 to 5 hours, usually leaving in the morning. Multi-day expedition boats also sail between the two through Linapacan and Culion."
+            },
+            {
+                "question": "What should I buy in Coron?",
+                "answer": "Dried danggit and squid from the public market and cashews or cashew sweets from the stalls near the port."
+            }
+        ],
+        "tags": [
+            "Island hopping",
+            "Lakes and lagoons",
+            "Wreck diving",
+            "Snorkeling",
+            "Hot spring"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Coron,_Palawan",
+            "https://en.wikipedia.org/wiki/Coron_Island",
+            "https://www.thepoortraveler.net/coron-travel-guide/",
+            "https://www.divergenttravelers.com/busuanga-island-palawan/",
+            "https://www.philstar.com/lifestyle/2019/12/12/1976470/list-top-5-food-try-coron-palawan",
+            "https://www.elnidoparadise.com/how-to-go-from-el-nido-to-coron/",
+            "https://12go.asia/en/ferry/el-nido/coron/",
+            "https://www.rappler.com/life-and-style/30791-discovering-the-jewels-of-coron",
+            "https://www.journeyera.com/things-to-do-coron/"
+        ]
+    },
+    {
+        "psgc": "175310000",
+        "town": "Cuyo",
+        "province": "Palawan",
+        "thin": false,
+        "lede": "Cuyo is the old capital of Palawan, a small town on the western half of Cuyo Island in the Sulu Sea, between Puerto Princesa and Panay. Its 17th-century fortress church still anchors the town, and a wide beach across from the wharf fills with kiteboarders in the windy months.",
+        "summary": [
+            "Cuyo served as the capital of Palawan from 1873 to 1903, and old Spanish-era houses still stand in town.",
+            "There are no scheduled flights; ferries from Puerto Princesa and Iloilo call a few times a week.",
+            "The fort and Saint Augustine Church are a few minutes' walk from the port, and Capusan Beach sits right across from the wharf.",
+            "Kiteboarding season follows the amihan winds, roughly October to April.",
+            "Bring cash, since card payments are rare and ATMs cannot be counted on."
+        ],
+        "why": "Cuyo rewards slow travelers with heritage you can walk through, a hill lined with Stations of the Cross and beaches with almost no resorts. Cuyonon, a language heard across much of Palawan, has its home in these islands.",
+        "when": "November to May is the dry season and the time for calmer crossings. Kiteboarders come from October to April for the wind, the town fiesta falls on August 28, and Holy Week brings pilgrims to Mount Aguado.",
+        "where_to_base": "Stay in the poblacion near the port, where pension houses and small inns are steps from the fort and Capusan Beach. Magsaysay, the other town on the island, has a beach retreat at Lucbuan for windsurfing and kiteboarding.",
+        "who": "Heritage travelers, kiteboarders and anyone who likes small islands without crowds.",
+        "spots": [
+            {
+                "name": "Cuyo Fort and Saint Augustine Church",
+                "type": "church",
+                "desc": "A stone fort raised around 1680 by the Augustinian Recollects to defend the town from Moro raids, unusual for holding a church, a convent and a Perpetual Adoration chapel in one complex. Its cannons face the sea and are now fired only during town celebrations.",
+                "tip": "It is a few minutes' walk from the port; visit outside Mass times.",
+                "photo_query": "Cuyo Fort church Palawan"
+            },
+            {
+                "name": "Mount Aguado",
+                "type": "mountain",
+                "desc": "The highest point in the municipality at about 186 meters, with life-size Stations of the Cross from its foot to the peak. Pilgrims climb it during Holy Week, and the top looks out over the town and nearby islands.",
+                "tip": "Climb early in the morning with water, and expect crowds during Holy Week.",
+                "photo_query": "Mount Aguado Cuyo Palawan"
+            },
+            {
+                "name": "Capusan Beach",
+                "type": "beach",
+                "desc": "A wide sandy beach opposite the municipal wharf in Barangay Tenga-Tenga that tapers into a long sandbar. Shallow water, open space and steady amihan winds have made it Cuyo's main kiteboarding spot.",
+                "tip": "Walk over from the port; come from October to April to watch the kiteboarders, or in the calmer months for a quiet swim.",
+                "photo_query": "Capusan Beach Cuyo Palawan"
+            },
+            {
+                "name": "Cuyo Lighthouse",
+                "type": "landmark",
+                "desc": "The lighthouse near the pier is the first landmark you see when arriving by sea. It watches over the harbor where the ferries from Puerto Princesa and Iloilo dock.",
+                "tip": "It is a short walk from the port; go at sunset.",
+                "photo_query": "Cuyo Lighthouse Palawan"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Kasoy (cashew nuts)",
+                "desc": "Cashews are the pasalubong travelers usually carry home from Cuyo.",
+                "where": "Shops in the poblacion, before you board the ferry"
+            }
+        ],
+        "festivals": [
+            {
+                "name": "Feast of San Agustin",
+                "when": "August 28",
+                "desc": "Cuyo's main celebration, also called the Purongitan or Pagdayaw Festival, with ati-ati dancers, a procession and street performances about the island's history. The fort's old cannons are fired for the occasion."
+            },
+            {
+                "name": "Holy Week at Mount Aguado",
+                "when": "Holy Week (March or April)",
+                "desc": "Pilgrims climb the life-size Stations of the Cross on Mount Aguado in the last week of Lent."
+            }
+        ],
+        "history": {
+            "heading": "Palawan's old capital",
+            "body": "Spanish explorers reached Cuyo in 1571, the encomienda system followed in 1580, and missionary work began in 1622. The church and fort went up around 1680 to protect the town from Moro raids.\n\nFrom 1873 to 1903 Cuyo was the capital of Palawan, until the American period settled the provincial seat in Puerto Princesa. Families from Cuyo went on to settle other parts of the province, among them Dumaran in 1875.",
+            "source": "https://en.wikipedia.org/wiki/Cuyo,_Palawan"
+        },
+        "getting_there": {
+            "intro": "Cuyo has no scheduled flights. Ferries connect it with Puerto Princesa and Iloilo, and the small Cuyo Airport is in the neighboring town of Magsaysay.",
+            "methods": [
+                {
+                    "icon": "ferry",
+                    "title": "By ferry from Puerto Princesa",
+                    "subtitle": "overnight",
+                    "detail": "Montenegro and Milagrosa Shipping Lines have served the route a few times a week. Schedules shift with weather and cargo, so confirm before you go."
+                },
+                {
+                    "icon": "ferry",
+                    "title": "By ferry from Iloilo",
+                    "subtitle": "about 8 to 12 hours",
+                    "detail": "Ships on the Iloilo route call at Cuyo, and some continue to Puerto Princesa."
+                }
+            ],
+            "footer": "Tricycles and motorbikes get around the island, and the fort, lighthouse and Capusan Beach are walkable from the port. Hire a bangka in town for island hopping to Pandan, Bisucay and the other islands."
+        },
+        "local_tip": "Bring all the cash you need from Puerto Princesa or Iloilo. Card payments are rare on Cuyo and the ATMs are unreliable.",
+        "faq": [
+            {
+                "question": "How do I get to Cuyo?",
+                "answer": "Take a ferry from Puerto Princesa, an overnight trip, or from Iloilo. There are no scheduled flights, so check the ferry days first."
+            },
+            {
+                "question": "What is Cuyo known for?",
+                "answer": "Its fortress church of Saint Augustine, its time as Palawan's capital, the Stations of the Cross on Mount Aguado and kiteboarding at Capusan Beach."
+            },
+            {
+                "question": "When is the Cuyo fiesta?",
+                "answer": "August 28, the feast of Saint Augustine, with ati-ati dancers, a procession and cannon fire from the old fort."
+            },
+            {
+                "question": "Can I visit Amanpulo from Cuyo?",
+                "answer": "No. Amanpulo on Pamalican Island is a private resort that only takes its own guests."
+            }
+        ],
+        "tags": [
+            "Heritage",
+            "Fortress church",
+            "Kiteboarding",
+            "Cuyonon culture",
+            "Island hopping"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Cuyo,_Palawan",
+            "https://www.lakwatsero.com/?p=858",
+            "https://langyaw.com/2014/12/29/capusan-beach-kiteboarding-in-cuyo/",
+            "https://travellingclaus.com/cuyo-has-world-class-beaches/"
+        ]
+    },
+    {
+        "psgc": "175311000",
+        "town": "Dumaran",
+        "province": "Palawan",
+        "thin": true,
+        "lede": "Dumaran shares Dumaran Island with Araceli, holding its southern half plus a slice of the mainland on Palawan's northeast coast. It is a farming and fishing town known for Banawa Sandbar, quiet island beaches and its part in protecting the critically endangered Philippine cockatoo.",
+        "summary": [
+            "The town proper is on Dumaran Island, about 2.7 kilometers off the mainland at the closest point and crossed by pumpboat.",
+            "Vans and buses from Puerto Princesa take about four to five hours.",
+            "Banawa Sandbar, about 10 minutes from the town proper, is the main spot for swimming, snorkeling and fish feeding.",
+            "The Katala Foundation releases rescued Philippine cockatoos in the Dumaran Island Critical Habitat, and the June Kalabukay Festival promotes their protection.",
+            "Lodging is basic, so contact the municipal tourism office ahead about boats, rooms and permission for privately owned islands."
+        ],
+        "why": "Dumaran is for travelers who want island hopping without the tour fleets, plus a look at how one town is helping a rare bird recover. Its sandbars and islands are all close to town.",
+        "when": "The drier months from about December to May are best for boat trips and the sandbar. Come between June 14 and 18 for the Kalabukay Festival.",
+        "where_to_base": "Stay in the poblacion on Dumaran Bay, where a few inns and lodging houses are near the San Juan Bautista church and the public market.",
+        "who": "Birders, beach lovers and travelers exploring Palawan's quieter northeast.",
+        "spots": [
+            {
+                "name": "Banawa Sandbar",
+                "type": "beach",
+                "desc": "A sandbar about 10 minutes from the town proper, with clear water and coral reefs around it. Visitors come to swim, snorkel, feed the fish and try some fishing.",
+                "tip": "Hire a boat in the poblacion and go at low tide, when more of the sandbar shows.",
+                "photo_query": "Banawa Sandbar Dumaran Palawan"
+            },
+            {
+                "name": "Maraneg Beach",
+                "type": "beach",
+                "desc": "A quiet beach in the south of the island at Wasao, with pale sand backed by forest. It sees almost no tourists, and locals count it among the prettiest beaches in Dumaran.",
+                "tip": "Ask the municipal tourism office for transport and directions, since it is away from the poblacion.",
+                "photo_query": "Maraneg Beach Dumaran Palawan"
+            },
+            {
+                "name": "Dumaran Spanish Fort Ruins",
+                "type": "heritage",
+                "desc": "The ruins of a Spanish-era stone fort, which the provincial tourism office lists as the Old Kuta. Long stretches of wall still stand, and oral tradition, supported by what archaeologists have found, holds that the fort was never finished.",
+                "tip": "Ask in the poblacion for directions and for a local who knows the stories around it.",
+                "photo_query": "Dumaran Fort Palawan"
+            },
+            {
+                "name": "Pamalatan Island",
+                "type": "island",
+                "desc": "An island off Dumaran listed among the town's attractions by the provincial tourism office, with reefs suited to snorkeling and diving.",
+                "tip": "Charter a boat in the poblacion and bring your own gear.",
+                "photo_query": "Pamalatan Island Dumaran Palawan"
+            },
+            {
+                "name": "Rinambacan Island",
+                "type": "island",
+                "desc": "A small island with a white-sand beach, one of several, along with Calampuan Island, within a day of island hopping from the town proper.",
+                "tip": "Combine it with Banawa Sandbar and Calampuan Island on one boat hire.",
+                "photo_query": "Rinambacan Island Dumaran Palawan"
+            }
+        ],
+        "foods": [],
+        "festivals": [
+            {
+                "name": "Kalabukay Festival",
+                "when": "June 14 to 18",
+                "desc": "The town's foundation day celebration, held around June 14, which also promotes protection of the Philippine cockatoo."
+            }
+        ],
+        "history": {
+            "heading": "From Bacao to Dumaran",
+            "body": "Before the Spanish came, the area was a chiefdom called Bacao, visited by Cuyonon traders from Cuyo Island. In Spanish times it fell under the old town of Dumaran, now called Araceli, and the first settlers from Cuyo arrived in 1875.\n\nOn June 18, 1961, Republic Act No. 3418 created the present municipality of Dumaran from barrios of Araceli. In recent years the island has become a release site for rescued Philippine cockatoos under a conservation program of the Katala Foundation.",
+            "source": "https://en.wikipedia.org/wiki/Dumaran"
+        },
+        "getting_there": {
+            "intro": "Dumaran is on Palawan's northeast coast. Fly to Puerto Princesa, travel north by land and cross to the island by pumpboat.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "By van or bus from Puerto Princesa",
+                    "subtitle": "about 4 to 5 hours",
+                    "detail": "Vans and buses run north from the San Jose terminal. Check the current route and the boat connection with the municipal tourism office before you go."
+                },
+                {
+                    "icon": "boat",
+                    "title": "By pumpboat to Dumaran Island",
+                    "subtitle": "a short crossing",
+                    "detail": "The island lies about 2.7 kilometers from the mainland at its closest point, and pumpboats carry passengers across."
+                }
+            ],
+            "footer": "Tricycles and habal-habal get around the island; hire a boat in the poblacion for the sandbar and islands."
+        },
+        "local_tip": "Message the municipal tourism office before you travel. They can line up a boat and a room and ask permission for you on privately owned islands.",
+        "faq": [
+            {
+                "question": "How do I get to Dumaran?",
+                "answer": "Ride a van or bus from Puerto Princesa for about 4 to 5 hours, then cross to Dumaran Island by pumpboat."
+            },
+            {
+                "question": "What is Banawa Sandbar?",
+                "answer": "A sandbar about 10 minutes from the town proper, with reefs for snorkeling and fish feeding."
+            },
+            {
+                "question": "Can I see the Philippine cockatoo in Dumaran?",
+                "answer": "The island is a release site for rescued cockatoos, but the wild population is very small. Ask the municipal tourism office or the Katala Foundation before planning around a sighting."
+            },
+            {
+                "question": "When is the Kalabukay Festival?",
+                "answer": "June 14 to 18, around the town's foundation day."
+            }
+        ],
+        "tags": [
+            "Sandbars",
+            "Island hopping",
+            "Philippine cockatoo",
+            "Spanish fort"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Dumaran",
+            "https://en.wikipedia.org/wiki/Dumaran_Island",
+            "https://triptheislands.com/?p=10990",
+            "https://newsinfo.inquirer.net/1326073/ph-cockatoo-hatchling-in-wild-gives-hope",
+            "https://mb.com.ph/2020/08/11/rescued-cockatoo-hatchling-doing-well-in-palawans-dumaran-habitat"
+        ]
+    },
+    {
+        "psgc": "175312000",
+        "town": "El Nido",
+        "province": "Palawan",
+        "thin": false,
+        "lede": "El Nido sits at the northern tip of mainland Palawan on Bacuit Bay, where limestone islands rise straight out of clear water around lagoons and white beaches. It is Palawan's best-known island-hopping base, with four standard boat tours and long beaches like Nacpan a tricycle ride away.",
+        "summary": [
+            "The town is about 269 kilometers from Puerto Princesa, a 5 to 6 hour van ride, and has its own small airport at Lio.",
+            "Island hopping runs as Tours A, B, C and D; Tour A takes in one of the two Miniloc lagoons, which operate under a daily visitor limit.",
+            "Every visitor pays a small environmental fee, and disposable plastic containers are not allowed on tours in Bacuit Bay.",
+            "Bacuit Bay lies inside the El Nido-Taytay Managed Resource Protected Area, which covers about 903 square kilometers of sea and land.",
+            "The dry season runs from December to May; rain peaks around August."
+        ],
+        "why": "Few places put this much scenery within a day's boat ride: lagoons walled by karst, beaches tucked behind rocks and reefs a few fin kicks from the sand. On land, Nacpan and Las Cabanas give you long beaches and sunsets without another boat trip.",
+        "when": "December to May is the dry season and the best time for island hopping, with Holy Week and the Christmas to New Year stretch the busiest. From June to November the southwest monsoon brings rain and days when tours are cancelled, and August is usually the wettest.",
+        "where_to_base": "Stay in El Nido town for the widest choice of rooms, restaurants and tour pickups, or in Corong-Corong for sunsets and a quieter stay a short tricycle ride south. Lio Beach near the airport and the Nacpan area are calmer but farther from the boats.",
+        "who": "First-time Palawan visitors, snorkelers, kayakers and couples; families do well on the shorter tours.",
+        "spots": [
+            {
+                "name": "Big Lagoon",
+                "type": "lake",
+                "desc": "A long lagoon on Miniloc Island, stretching more than 800 meters between sheer limestone walls, with water that shifts from green to deep blue. Boats stop near the entrance, and most visitors paddle in by kayak.",
+                "tip": "It is visited on Tour A, which includes one of the two Miniloc lagoons depending on the day's slot; kayaks are rented from small operators at the entrance.",
+                "photo_query": "Big Lagoon El Nido Miniloc"
+            },
+            {
+                "name": "Small Lagoon",
+                "type": "lake",
+                "desc": "An enclosed lagoon on Miniloc Island entered through a narrow gap in the cliffs, by kayak or by swimming. Inside, calm clear water lies between towering limestone walls.",
+                "tip": "On Tour A it alternates with Big Lagoon; nearby Secret Lagoon, reached through a small opening in the rock, is often part of the same trip.",
+                "photo_query": "Small Lagoon El Nido Miniloc"
+            },
+            {
+                "name": "Shimizu Island",
+                "type": "island",
+                "desc": "A small island with a white-sand beach under high, plant-covered limestone cliffs, and coral and fish close to shore. It is the usual lunch stop on Tour A.",
+                "tip": "Snorkel along the rocky edge before lunch, when fewer boats are tied up.",
+                "photo_query": "Shimizu Island El Nido"
+            },
+            {
+                "name": "Seven Commando Beach",
+                "type": "beach",
+                "desc": "A long white beach backed by coconut palms, with a small bar serving cold drinks. Snorkelers sometimes spot sea turtles just offshore.",
+                "tip": "It is usually the last stop on Tour A, a good place to slow down before the ride back to town.",
+                "photo_query": "Seven Commando Beach El Nido"
+            },
+            {
+                "name": "Hidden Beach",
+                "type": "beach",
+                "desc": "A beach on Matinloc Island enclosed by limestone walls, entered by swimming or wading through a gap in the rocks. The water inside is sheltered, calm and very clear.",
+                "tip": "It is on Tour C; wear water shoes for the rocky entrance.",
+                "photo_query": "Hidden Beach Matinloc El Nido"
+            },
+            {
+                "name": "Helicopter Island",
+                "type": "island",
+                "desc": "Dilumacad Island earned the nickname Helicopter Island because its outline looks like one from a distance. It has a long white beach and snorkeling off its rocky sides.",
+                "tip": "It is often the first stop on Tour C; walk to the far end of the beach for more space.",
+                "photo_query": "Helicopter Island Dilumacad El Nido"
+            },
+            {
+                "name": "Snake Island",
+                "type": "island",
+                "desc": "Vigan Island, better known as Snake Island, has a winding sandbar that looks like a snake from the viewpoint on its hill. The shallow water on either side of the bar is good for wading.",
+                "tip": "It is on Tour B; climb the short trail to the viewpoint, and go near low tide when the sandbar shows.",
+                "photo_query": "Snake Island Vigan Island El Nido"
+            },
+            {
+                "name": "Nacpan Beach",
+                "type": "beach",
+                "desc": "A golden beach about 3 kilometers long north of town, backed by coconut palms and a few simple restaurants. From the hill at one end you can see Nacpan and neighboring Calitang Beach side by side.",
+                "tip": "It is an easy day trip by tricycle or motorbike; spend the afternoon and stay for sunset.",
+                "photo_query": "Nacpan Beach El Nido"
+            },
+            {
+                "name": "Las Cabanas Beach",
+                "type": "beach",
+                "desc": "A beach about 15 minutes south of town, also called Marimegmeg, known for sunsets behind the islands of Bacuit Bay. You can snorkel straight from the shore.",
+                "tip": "Arrive around 4 p.m., swim, then stay through twilight; tricycles wait for the ride back.",
+                "photo_query": "Las Cabanas Beach El Nido"
+            },
+            {
+                "name": "Nagkalit-kalit Falls",
+                "type": "waterfall",
+                "desc": "A small waterfall in the forest between El Nido town and Nacpan, reached on a walk of about 40 minutes. It looks its best in the wetter months, when the forest is green and the falls run strong.",
+                "tip": "Hire a guide at the trailhead so you do not get lost, and pair it with Nacpan on the same day.",
+                "photo_query": "Nagkalit-kalit Falls El Nido"
+            },
+            {
+                "name": "Matinloc Shrine",
+                "type": "landmark",
+                "desc": "A small white chapel built on a clifftop on Matinloc Island in Bacuit Bay. It once belonged to a convent and school, and today visitors walk up to it for a wide view over the bay.",
+                "tip": "It is a stop on the usual island-hopping tours, and tour groupings differ by operator, so check the itinerary before you book.",
+                "photo_query": "Matinloc Shrine El Nido"
+            },
+            {
+                "name": "Cathedral Cave",
+                "type": "cave",
+                "desc": "A large cave with tall stalactites that look like pillars, going back some forty meters. Underwater there is a faint glow, and boats can approach it during island hopping.",
+                "tip": "Bring a snorkel and go in calm weather, since tides and sea state decide whether the boat can get close.",
+                "photo_query": "Cathedral Cave El Nido"
+            },
+            {
+                "name": "Cadlao Lagoon",
+                "type": "lake",
+                "desc": "A lagoon on Cadlao Island, the largest island in the Bacuit archipelago. It is calm and sheltered, with limestone walls around it, and it is part of the standard island-hopping route.",
+                "tip": "Early morning is quieter, and a kayak is the easiest way to see the edges of the lagoon.",
+                "photo_query": "Cadlao Lagoon El Nido"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Nido (edible bird's nest)",
+                "desc": "The town is named after the nests of swiftlets gathered from its limestone cliffs, the main ingredient of nido soup. Nest gathering is seasonal."
+            }
+        ],
+        "festivals": [
+            {
+                "name": "El Nido Founding Anniversary",
+                "when": "March",
+                "desc": "The town marks its founding as a municipality in 1916 with singing and dance contests and pageants."
+            }
+        ],
+        "history": {
+            "heading": "From Bacuit to El Nido",
+            "body": "People have lived around Bacuit Bay for thousands of years; finds in Dewil Valley point to a human presence going back to at least 2800 BC and possibly far earlier. The Spanish renamed the settlement Bacuit in 1890, and it became an independent municipality in 1916.\n\nOn June 17, 1954, Republic Act No. 1140 renamed the town El Nido, after the edible swiftlet nests found in its limestone cliffs. Much of the area is now part of the El Nido-Taytay Managed Resource Protected Area, which the town helps police with marine patrols.",
+            "source": "https://en.wikipedia.org/wiki/El_Nido,_Palawan"
+        },
+        "getting_there": {
+            "intro": "El Nido is at the northern end of mainland Palawan, about 269 kilometers from Puerto Princesa. Most travelers come by van from Puerto Princesa, fly into Lio, or cross by fast craft from Coron.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "By van or bus from Puerto Princesa",
+                    "subtitle": "about 5 to 6 hours",
+                    "detail": "Shuttle vans and buses leave the San Jose terminal through the day and stop once along the way, usually in Roxas. Vans are faster than buses."
+                },
+                {
+                    "icon": "plane",
+                    "title": "By plane to Lio Airport",
+                    "subtitle": "about 15 minutes from town",
+                    "detail": "AirSWIFT flies small planes to El Nido's Lio Airport from Manila. Seats are limited, so book well ahead."
+                },
+                {
+                    "icon": "ferry",
+                    "title": "By fast craft from Coron",
+                    "subtitle": "about 3.5 to 5 hours",
+                    "detail": "Several operators sail between Coron and El Nido, mostly in the morning, weather permitting."
+                }
+            ],
+            "footer": "Tricycles run around town and out to Corong-Corong, Las Cabanas and Nacpan. Motorbikes can be rented in town for the beaches to the north."
+        },
+        "local_tip": "Book Tour A a day or two ahead in peak season. The Miniloc lagoons run under a daily visitor limit, and late bookers sometimes find the lagoon slots already taken.",
+        "faq": [
+            {
+                "question": "How many days do I need in El Nido?",
+                "answer": "Three to four days lets you do Tours A and C plus a land day at Nacpan Beach and Nagkalit-kalit Falls. Add a spare day in case weather cancels a tour."
+            },
+            {
+                "question": "Which El Nido island tour is best?",
+                "answer": "Tours A and C are the most popular. Tour A has a Miniloc lagoon, Shimizu Island and Seven Commando Beach; Tour C has Helicopter Island, Hidden Beach and Matinloc Island."
+            },
+            {
+                "question": "Can I still visit the Big Lagoon and Small Lagoon?",
+                "answer": "Yes, on Tour A, which includes one of the two under a daily visitor limit. Separate half-day premium lagoon tours are not being offered at the moment."
+            },
+            {
+                "question": "How do I get from El Nido to Coron?",
+                "answer": "Fast craft cross in about 3.5 to 5 hours, usually leaving in the morning. Multi-day expedition boats also sail through Linapacan and Culion."
+            },
+            {
+                "question": "When is the best time to visit El Nido?",
+                "answer": "December to May, when seas are calmer and tours rarely cancel. Expect crowds during Holy Week and the Christmas holidays."
+            }
+        ],
+        "tags": [
+            "Island hopping",
+            "Lagoons",
+            "Beaches",
+            "Kayaking",
+            "Snorkeling",
+            "Bacuit Bay"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/El_Nido,_Palawan",
+            "https://www.elnidoparadise.com/island-hopping/el-nido-tours/tour-a/",
+            "https://www.elnidoparadise.com/island-hopping/el-nido-tours/tour-b/",
+            "https://www.elnidoparadise.com/island-hopping/el-nido-tours/tour-c/",
+            "https://www.elnidoparadise.com/island-hopping/el-nido-tours/big-lagoon-premium/",
+            "https://www.rappler.com/nation/218436-el-nido-palawan-carrying-capacity-policy-takes-effect-december-2018",
+            "https://www.lonelyplanet.com/philippines/el-nido/attractions/nacpan-beach/a/poi-sig/1502048/357321",
+            "https://www.roughguides.com/philippines/things-to-do-el-nido/",
+            "https://www.elnidoparadise.com/how-to-go-from-el-nido-to-coron/",
+            "https://www.journeyera.com/cathedral-cave-el-nido-palawan/",
+            "https://bemytravelmuse.com/el-nido-island-hopping",
+            "https://www.expedia.ie/Matinloc-Shrine-El-Nido.d950929033963778048.Attraction",
+            "https://www.lonelyplanet.com/points-of-interest/maremegmeg-beach/1577988",
+            "https://www.worldbeachguide.com/philippines/marimegmeg-beach.htm"
+        ]
+    },
+    {
+        "type": "province",
+        "province": "Palawan",
+        "lede": "Palawan is the long, narrow island province between the West Philippine Sea and the Sulu Sea, with roughly 1,780 islands from the Calamianes in the north to Balabac near Borneo. Most trips string together two or three bases, usually Puerto Princesa, Port Barton in San Vicente, El Nido and Coron, linked by vans and fast craft.",
+        "summary": [
+            "Puerto Princesa has the main airport and the San Jose van terminal for the rest of the island, and the Underground River at Sabang is a day trip from the city.",
+            "El Nido and Coron have their own airports with flights from Manila, so you can fly into one end and out of the other without backtracking.",
+            "Plan 7 to 10 days for three bases, with two or three nights each in Puerto Princesa, Port Barton, El Nido and Coron.",
+            "Vans take about 3 to 5 hours from Puerto Princesa to Port Barton and about 5 to 6 hours to El Nido; fast craft link El Nido and Coron in about 3.5 to 5 hours.",
+            "December to May is the dry season, and March to early June has the calmest seas for long boat crossings."
+        ],
+        "why": "Palawan holds two UNESCO World Heritage Sites, the Puerto Princesa Underground River and Tubbataha Reefs, along with the lagoons of El Nido and the lakes and wrecks of Coron. There is enough to fill weeks, yet the main route is simple to string together.",
+        "when": "December to May is the drier stretch across most of the province, and March to early June is the calmest time at sea. July and August bring the heaviest rain in the north, and Holy Week, Christmas and New Year are the most crowded.",
+        "where_to_base": "First-timers usually split their time between El Nido and Coron, with a night or two in Puerto Princesa for the Underground River. Port Barton in San Vicente makes a slower stop between Puerto Princesa and El Nido, close to San Vicente's Long Beach, which runs about 14.7 kilometers.",
+        "who": "Beach and island lovers, divers, snorkelers, families and anyone with at least a week to spare.",
+        "history": {
+            "heading": "From the Tabon Caves to today",
+            "body": "Excavations at the Tabon Caves in Quezon show that people have lived in Palawan for more than 50,000 years. The Calamianes and Cuyo came under Spanish rule early, while the south long looked to the sultanates of Sulu and Brunei, and Cuyo served as the capital from 1873 to 1903.\n\nThe Americans set up civil government in 1902 under the old name Paragua, and in 1905 the province was renamed Palawan, with Puerto Princesa as its capital. In a plebiscite on March 13, 2021, voters rejected a plan to split Palawan into three provinces.",
+            "source": "https://en.wikipedia.org/wiki/Palawan"
+        },
+        "getting_there": {
+            "intro": "Most travelers fly into Puerto Princesa, El Nido or Coron from Manila, Cebu or Clark, then move between bases by van and boat.",
+            "methods": [
+                {
+                    "icon": "plane",
+                    "title": "By plane to Puerto Princesa",
+                    "subtitle": "about 1.5 hours from Manila",
+                    "detail": "Puerto Princesa International Airport has the most flights, from Manila, Cebu, Clark and Iloilo, and sits a short tricycle ride from the city center."
+                },
+                {
+                    "icon": "plane",
+                    "title": "By plane to El Nido or Coron",
+                    "subtitle": "about 1 hour from Manila",
+                    "detail": "Small planes fly to El Nido's Lio Airport, and Busuanga Airport near Coron takes flights from Manila, Cebu and Clark."
+                },
+                {
+                    "icon": "ferry",
+                    "title": "Between El Nido and Coron by fast craft",
+                    "subtitle": "about 3.5 to 5 hours",
+                    "detail": "Several operators sail most mornings, weather permitting. Multi-day expedition boats through Linapacan and Culion are the slow, scenic option."
+                }
+            ],
+            "footer": "On the main island, shuttle vans and buses leave Puerto Princesa's San Jose terminal for Sabang, Port Barton, El Nido and the southern towns. Tricycles cover short hops in every town."
+        },
+        "local_tip": "Fly into one end and out of the other. Arriving in Puerto Princesa and leaving from Coron, or the reverse, saves a full day of backtracking by van.",
+        "faq": [
+            {
+                "question": "How many days do I need for Palawan?",
+                "answer": "A week covers two bases, such as El Nido and Coron. With 10 days you can add Puerto Princesa and the Underground River, plus a stop in Port Barton."
+            },
+            {
+                "question": "Should I choose El Nido or Coron?",
+                "answer": "El Nido is best for lagoons, beaches and kayaking; Coron for lakes, snorkeling and wreck diving. With five days or more, do both and link them by fast craft."
+            },
+            {
+                "question": "How do I get from Puerto Princesa to El Nido?",
+                "answer": "Take a shuttle van or bus from the San Jose terminal, about 5 to 6 hours, or break the trip with a stay in Port Barton."
+            },
+            {
+                "question": "When is the best time to visit Palawan?",
+                "answer": "December to May for dry weather, and March to early June for the calmest seas. Avoid tight connections in July and August, when rain and rough seas can cancel boats."
+            },
+            {
+                "question": "Do I need a permit for the Underground River?",
+                "answer": "Yes. Visits to the Puerto Princesa Underground River need a permit booked ahead, since daily slots are limited."
+            }
+        ],
+        "tags": [
+            "Island hopping",
+            "Beaches",
+            "Diving",
+            "Underground River",
+            "Lagoons",
+            "Wrecks"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Palawan",
+            "https://en.wikipedia.org/wiki/El_Nido,_Palawan",
+            "https://en.wikipedia.org/wiki/Coron,_Palawan",
+            "https://en.wikipedia.org/wiki/Tubbataha_Reefs_Natural_Park",
+            "https://www.elnidoparadise.com/how-to-get-to-port-barton/",
+            "https://www.elnidoparadise.com/how-to-go-from-el-nido-to-coron/",
+            "https://12go.asia/en/ferry/el-nido/coron/"
+        ]
+    }
+]

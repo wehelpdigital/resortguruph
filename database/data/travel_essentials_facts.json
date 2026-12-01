@@ -1,0 +1,1768 @@
+{
+  "_meta": {
+    "compiled": "2026-12-01",
+    "purpose": "Checked facts for original travel-essentials guide pages. Write guide text in your own words from these facts; do not reuse wording from any source.",
+    "house_rules": "No prices, fees or currency amounts; no em dashes.",
+    "changes_2025_2026": [
+      {
+        "date": "2025-02-10",
+        "change": "DOLE Department Order 248 (2025) replaced the old AEP rules: labor market test, economic needs test, understudy programs.",
+        "source": "https://chambers.com/articles/new-rules-on-the-issuance-of-alien-employment-permits-to-foreign-nationals-in-the-philippines",
+        "uncertain": true,
+        "note": "Signed in January 2025; the effectivity date comes from a law-firm report."
+      },
+      {
+        "date": "2025-03-24",
+        "change": "e-Visa rolled out across the Middle East and North Africa.",
+        "source": "https://dfa.gov.ph/dfa-news/news-from-our-foreign-service-postsupdate/36394-ph-embassy-in-abu-dhabi-pilots-philippine-e-visa-issuance-in-the-middle-east-region",
+        "uncertain": true,
+        "note": "DFA page blocked; date from search results and news."
+      },
+      {
+        "date": "2025-04-24",
+        "change": "Executive Order 86 created the Digital Nomad Visa; still not implemented as of 2026-12-01.",
+        "source": "https://www.officialgazette.gov.ph/downloads/2025/04apr/20250424-EO-86-FRM.pdf"
+      },
+      {
+        "date": "2025-06-08",
+        "change": "Indian nationals: 14-day visa-free entry, 30 days with AJACSSUK visas.",
+        "source": "https://evisa.gov.ph/page/policy"
+      },
+      {
+        "date": "2025-07-01",
+        "change": "Taiwan passport holders: 14-day visa-free entry, renewed to 30 June 2027.",
+        "source": "https://www.philstar.com/world/2026/07/01/2539083/philippines-keeps-14-day-visa-free-entry-taiwan-travelers"
+      },
+      {
+        "date": "2025-11-03",
+        "change": "Full e-Visa service for residents of China, Hong Kong and Macau via VFS Global.",
+        "source": "https://www.vfsglobal.com/en/PDF/media-releases/2025/VFS-Global-Partners-with-Philippine-Foreign-Service-Posts-in-China-to-Launch-eVisa-platform-and-Operate-Philippine.pdf"
+      },
+      {
+        "date": "2026-01-16",
+        "change": "Chinese nationals: 14-day visa-free entry through NAIA and Mactan-Cebu only.",
+        "source": "https://evisa.gov.ph/page/policy"
+      },
+      {
+        "date": "2026-03-02",
+        "change": "Bureau of Customs restated the currency declaration rules.",
+        "source": "https://customs.gov.ph/boc-reiterates-existing-rules-on-currency-declaration-for-travelers/"
+      },
+      {
+        "date": "2026-06-11",
+        "change": "DOLE DO 248-B centralized AEP processing at the Bureau of Local Employment.",
+        "source": "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-163.html"
+      },
+      {
+        "date": "2026-07-06",
+        "change": "e-Visa launched at more European posts, including Copenhagen.",
+        "source": "https://mb.com.ph/2026/07/09/philippine-e-visa-system-now-available-at-selected-posts-in-europe",
+        "uncertain": true,
+        "note": "News report only; DFA page blocked."
+      },
+      {
+        "date": "2026-08",
+        "change": "BI Citizen's Charter 2026 published: online tourist extensions schedule, 36 and 24 month caps, ECC rules.",
+        "source": "https://immigration.gov.ph/wp-content/uploads/2026/08/BI-CC2026-1stEdition.pdf"
+      },
+      {
+        "date": "2026-08-10",
+        "change": "e-Visa opened for residents of the United States and 19 Caribbean countries and territories.",
+        "source": "https://philippineembassy-dc.org/implementation-of-the-philippine-e-visa-system-in-the-united-states-and-other-caribbean-countries-territories/"
+      },
+      {
+        "date": "2026-09-08",
+        "change": "BI temporarily accepts DOLE receipts as proof of AEP filing for 9(g) cases.",
+        "source": "https://www.bakermckenzie.com/en/insight/publications/2026/09/philippines-bi-temporarily-accepts-aep-proof-of-filing-for-visas"
+      },
+      {
+        "date": "2026-10-05",
+        "change": "BI eTravel advisory; e-Visa reported live for Omani travelers.",
+        "source": "https://immigration.gov.ph/advisory-etravel-registration/"
+      },
+      {
+        "date": "2026-10-27",
+        "change": "DOLE DO 248-C streamlined AEP filing (reported effective 11 November 2026).",
+        "source": "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-292.html"
+      }
+    ],
+    "unreachable_official_sources": [
+      "dfa.gov.ph and all *.dfa.gov.ph embassy sites (Cloudflare block); the DFA visa policy was read through evisa.gov.ph instead",
+      "dole.gov.ph and ble.dole.gov.ph (HTTP 403)",
+      "ntc.gov.ph (HTTP 403)",
+      "bsp.gov.ph (HTTP 403); currency rules taken from customs.gov.ph",
+      "pna.gov.ph and pia.gov.ph (HTTP 403)",
+      "beta.tourism.gov.ph (no longer resolves); tourism.gov.ph does not show the call center page",
+      "meco.org.ph (connection dropped)",
+      "evisa.gov.ph list of participating posts (loaded only inside the application)"
+    ]
+  },
+  "entry": {
+    "summary": "Most visitors need a passport valid for six months beyond their planned stay, a ticket out of the Philippines, and an eTravel registration made in the three days before the flight. Nationals of 157 countries can arrive without a visa; everyone else needs a visa or e-Visa first.",
+    "facts": [
+      {
+        "topic": "Passport validity",
+        "text": "Your passport should be valid for at least six months beyond the last day of your planned stay. The same rule applies to visa-free visitors and to visa applicants, and Philippine posts accept only electronic or machine-readable passports for visa applications.",
+        "source": "https://evisa.gov.ph/page/policy",
+        "as_of": "2026-01-16",
+        "note": "The DFA visa policy page carries no publication date; 2026-01-16 is the newest dated rule on it. Checked 2026-12-01."
+      },
+      {
+        "topic": "Onward or return ticket",
+        "text": "Visa-free visitors must hold a return ticket to their home country or a ticket onward to their next destination. Visa applicants are asked for confirmed return or onward tickets as well.",
+        "source": "https://evisa.gov.ph/page/policy",
+        "as_of": "2026-01-16"
+      },
+      {
+        "topic": "Admission is decided at the airport",
+        "text": "A visa or e-Visa does not guarantee entry. The immigration officer at the port of entry makes the final decision, and travelers with a derogatory record with the Bureau of Immigration can be refused.",
+        "source": "https://evisa.gov.ph/page/policy",
+        "as_of": "2026-01-16"
+      },
+      {
+        "topic": "eTravel: who registers",
+        "text": "Arriving passengers and crew, foreign and Filipino, must register on eTravel. Departing Filipino passengers also register. The official FAQ does not list departing foreign passengers. Diplomats and their dependents, foreign dignitaries and their delegations, 9(e) visa holders and holders of diplomatic, official or service passports are exempt.",
+        "source": "https://etravel.gov.ph/frequently-asked-questions",
+        "as_of": "2026-12-01",
+        "also_see": [
+          "https://immigration.gov.ph/advisory-etravel-registration/"
+        ],
+        "uncertain": true,
+        "note": "Administrative Order No. 24 (27 August 2024) describes eTravel as the system for all international inbound and outbound passengers, and the Bureau of Customs says departing passengers use eTravel for the currency form when they carry cash above the threshold. A departing foreigner with no currency to declare is not named on the eTravel FAQ or the BI advisory. Tell readers to check the eTravel site before departure."
+      },
+      {
+        "topic": "eTravel: when to register",
+        "text": "Register within the 72 hours (three days) before arrival in, or departure from, the Philippines, on the eTravel website or the eGovPH app.",
+        "source": "https://etravel.gov.ph/frequently-asked-questions",
+        "as_of": "2026-12-01",
+        "also_see": [
+          "https://customs.gov.ph/boc-and-dict-to-implement-one-qr-code-in-the-e-travel-system-for-all-airports-by-10-may-2024-reiterates-strict-implementation-of-bsp-rules-in-bringing-in-or-taking-out-of-currencies/"
+        ],
+        "uncertain": true,
+        "note": "The Bureau of Immigration advisory of 5 October 2026 says to register 'at least 72 hours before' travel, while the eTravel FAQ and the Bureau of Customs say 'within 72 hours prior'. Safe wording for guides: register in the three days before your flight and keep the QR code."
+      },
+      {
+        "topic": "eTravel: cost",
+        "text": "eTravel registration is free. The official site warns that fake sites ask for payment; the real system never asks for an online payment.",
+        "source": "https://etravel.gov.ph/frequently-asked-questions",
+        "as_of": "2026-12-01",
+        "also_see": [
+          "https://etravel.gov.ph/"
+        ]
+      },
+      {
+        "topic": "eTravel: what it covers",
+        "text": "eTravel collects in one form the data used by immigration (border control), the Bureau of Quarantine (health declaration) and the Bureau of Customs (the electronic baggage declaration and, when needed, the electronic currency declaration). Since 10 May 2024 each passenger uses one QR code for all of these.",
+        "source": "https://customs.gov.ph/boc-and-dict-to-implement-one-qr-code-in-the-e-travel-system-for-all-airports-by-10-may-2024-reiterates-strict-implementation-of-bsp-rules-in-bringing-in-or-taking-out-of-currencies/",
+        "as_of": "2024-05-09",
+        "also_see": [
+          "https://etravel.gov.ph/frequently-asked-questions",
+          "https://www.officialgazette.gov.ph/2024/08/27/administrative-order-no-24-s-2024/"
+        ]
+      },
+      {
+        "topic": "eTravel: at the airport",
+        "text": "Save or print the QR code. Airlines may ask to see proof of registration before boarding. On arrival, show your passport to the immigration officer, who confirms the registration, and show the QR code to customs. A green code means you go straight to immigration; a red code means a quarantine check first.",
+        "source": "https://etravel.gov.ph/frequently-asked-questions",
+        "as_of": "2026-12-01",
+        "also_see": [
+          "https://customs.gov.ph/boc-and-dict-to-implement-one-qr-code-in-the-e-travel-system-for-all-airports-by-10-may-2024-reiterates-strict-implementation-of-bsp-rules-in-bringing-in-or-taking-out-of-currencies/"
+        ]
+      },
+      {
+        "topic": "eTravel: legal basis",
+        "text": "Administrative Order No. 24, signed on 27 August 2024, made eTravel the government's standing electronic travel declaration system for international passengers and crew.",
+        "source": "https://www.officialgazette.gov.ph/2024/08/27/administrative-order-no-24-s-2024/",
+        "as_of": "2024-08-27"
+      },
+      {
+        "topic": "e-Visa holders and eTravel",
+        "text": "Travelers with an e-Visa should complete eTravel only after the e-Visa has been issued, within the 72 hours before departure.",
+        "source": "https://philippineembassy-dc.org/implementation-of-the-philippine-e-visa-system-in-the-united-states-and-other-caribbean-countries-territories/",
+        "as_of": "2026-08-07"
+      },
+      {
+        "topic": "Arrival card and customs declaration",
+        "text": "There is no separate paper arrival card to fill in on the plane. The customs baggage declaration (e-CBDF) is filled in by every arriving passenger inside eTravel. The currency declaration (e-CDF) is filled in by arriving or departing passengers only when they carry currency above the allowed limits.",
+        "source": "https://customs.gov.ph/boc-and-dict-to-implement-one-qr-code-in-the-e-travel-system-for-all-airports-by-10-may-2024-reiterates-strict-implementation-of-bsp-rules-in-bringing-in-or-taking-out-of-currencies/",
+        "as_of": "2024-05-09",
+        "uncertain": true,
+        "note": "No official page found says in so many words that paper arrival cards are abolished; this follows from eTravel being the one-stop declaration (AO 24) and from the BOC notice. Embassy advisories from 2024 (DFA sites, not reachable) said paper customs forms stay available at the customs desk for travelers who could not register."
+      },
+      {
+        "topic": "Proof of accommodation and funds",
+        "text": "Visa-free visitors from most countries are formally asked only for a valid passport and an onward ticket. The visa-free rules for Indian and Chinese nationals expressly require a confirmed hotel booking, and for Indian nationals proof of financial capacity. Tourist visa applicants must show proof of funds, ties to home and lodging. Any visitor may be asked about lodging and money at the immigration counter, so carry booking details.",
+        "source": "https://evisa.gov.ph/page/policy",
+        "as_of": "2026-01-16",
+        "uncertain": true,
+        "note": "No official page lists a funds or hotel check for EO 408 visa-free visitors in general; the last sentence is practical advice, not a written rule."
+      }
+    ]
+  },
+  "visa_free": {
+    "source": "https://evisa.gov.ph/page/policy",
+    "as_of": "2026-01-16",
+    "as_of_note": "The DFA visa policy page (hosted on the DFA e-Visa portal) is undated; its newest dated rule is 16 January 2026. Checked 2026-12-01. The same 157 countries appear in Annex A of the Bureau of Immigration Citizen's Charter 2026 (1st edition), which cites DFA Foreign Service Circular 2023-022 of 15 September 2023 for the Brazil and Israel 59-day stay.",
+    "also_see": [
+      "https://immigration.gov.ph/wp-content/uploads/2026/08/BI-CC2026-1stEdition.pdf"
+    ],
+    "standard_stay": "30 days, under Executive Order No. 408 as amended",
+    "conditions": "Passport valid at least six months beyond the planned stay, and a return or onward ticket.",
+    "count_visa_free_list": 157,
+    "visa_required_rule": "Nationals of countries not on the list are visa-required nationals. They face a stricter set of documents under the Philippine Codified Visa Rules and related DFA orders and circulars.",
+    "facts": [
+      {
+        "topic": "Brazil and Israel",
+        "text": "Brazilian and Israeli passport holders may stay 59 days without a visa under existing agreements.",
+        "source": "https://evisa.gov.ph/page/policy",
+        "as_of": "2026-01-16"
+      },
+      {
+        "topic": "India (since 8 June 2025)",
+        "text": "Indian nationals may enter without a visa for 14 days for tourism or business with a passport valid six months beyond the stay, a confirmed hotel booking, proof of funds and an onward ticket. Those with a valid American, Japanese, Australian, Canadian, Schengen, Singapore or UK visa or residence permit may stay 30 days for tourism. Both stays are not extendable and cannot be converted, can be used at any port of entry, and require a clean BI record. Transit and long or non-tourist visits need a visa from a Philippine embassy or consulate.",
+        "source": "https://evisa.gov.ph/page/policy",
+        "as_of": "2025-06-08",
+        "also_see": [
+          "https://chambers.com/articles/tracing-the-widening-arc-from-work-permits-to-world-wanderers-key-updates-in-philippine-immigration-2"
+        ]
+      },
+      {
+        "topic": "China (since 16 January 2026)",
+        "text": "Chinese nationals may enter without a visa for 14 days for tourism or business, with a passport valid six months beyond the stay, a confirmed hotel booking and an onward ticket. Entry is only through Ninoy Aquino International Airport in Metro Manila or Mactan-Cebu International Airport. The stay cannot be extended or converted. Chinese nationals in transit to a third country need a transit visa before arrival, and a clean BI record is required.",
+        "source": "https://evisa.gov.ph/page/policy",
+        "as_of": "2026-01-16",
+        "uncertain": true,
+        "note": "Press reports say the arrangement is a one-year measure to be reviewed before it lapses in 2027; the DFA page gives no end date."
+      },
+      {
+        "topic": "Older seven-day routes",
+        "text": "Under Foreign Service Circular 112-11, holders of Hong Kong British passports, and mainland Chinese tourists with a valid Australian, Japanese, Canadian, Schengen or US visa, may enter for 7 days with a return or onward ticket. This can be extended by 14 days, to 21 days in total.",
+        "source": "https://evisa.gov.ph/page/policy",
+        "as_of": "2026-01-16"
+      },
+      {
+        "topic": "Hong Kong SAR and Macau SAR",
+        "text": "Hong Kong SAR and Macau SAR passport holders may enter without a visa for 14 days (Macau SAR under Foreign Service Circular 122-11, with a return or onward ticket).",
+        "source": "https://evisa.gov.ph/page/policy",
+        "as_of": "2026-01-16",
+        "also_see": [
+          "https://immigration.gov.ph/visas/visa-waiver/"
+        ]
+      },
+      {
+        "topic": "Taiwan",
+        "text": "Taiwan passport holders may enter without a visa for up to 14 days from 1 July 2026 to 30 June 2027, renewing the arrangement first granted on 1 July 2025. The stay cannot be extended or converted to another visa. MECO, the Philippine representative office in Taipei, announced the renewal on 30 June 2026.",
+        "source": "https://www.philstar.com/world/2026/07/01/2539083/philippines-keeps-14-day-visa-free-entry-taiwan-travelers",
+        "as_of": "2026-06-30",
+        "also_see": [
+          "https://www.gmanetwork.com/news/topstories/nation/949977/ph-grants-taiwan-passport-holders-visa-free-entry-starting-july-1-2025/story"
+        ],
+        "uncertain": true,
+        "note": "Not confirmed on an official page: the MECO site was not reachable and the DFA visa policy page does not mention it (it still lists only the older 30-day stay for MECO Electronic Travel Authority holders)."
+      },
+      {
+        "topic": "Balikbayan stay",
+        "text": "Balikbayans may be admitted for one year under the Balikbayan law (Republic Act 6768 as amended by Republic Act 9174). The Bureau of Immigration lists this one-year admission among the stays that can later be extended.",
+        "source": "https://immigration.gov.ph/wp-content/uploads/2026/08/BI-CC2026-1stEdition.pdf",
+        "as_of": "2026-08",
+        "uncertain": true,
+        "note": "The BI charter only names the category. Who counts as a balikbayan (for example former Filipinos, and a foreign spouse and children travelling with a Filipino) comes from the law itself, which was not fetched from an official page for this file."
+      },
+      {
+        "topic": "APEC Business Travel Card",
+        "text": "The Bureau of Immigration lists a 60-day temporary visitor stay for APEC Business Travel Card holders.",
+        "source": "https://immigration.gov.ph/wp-content/uploads/2026/08/BI-CC2026-1stEdition.pdf",
+        "as_of": "2026-08"
+      }
+    ],
+    "countries": [
+      {
+        "country": "Afghanistan",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Albania",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Algeria",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Andorra",
+        "stay": "30 days"
+      },
+      {
+        "country": "Angola",
+        "stay": "30 days",
+        "listed_as": "Angol"
+      },
+      {
+        "country": "Antigua and Barbuda",
+        "stay": "30 days"
+      },
+      {
+        "country": "Argentina",
+        "stay": "30 days"
+      },
+      {
+        "country": "Armenia",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Australia",
+        "stay": "30 days"
+      },
+      {
+        "country": "Austria",
+        "stay": "30 days"
+      },
+      {
+        "country": "Azerbaijan",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Bahamas",
+        "stay": "30 days"
+      },
+      {
+        "country": "Bahrain",
+        "stay": "30 days"
+      },
+      {
+        "country": "Bangladesh",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Barbados",
+        "stay": "30 days"
+      },
+      {
+        "country": "Belarus",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Belgium",
+        "stay": "30 days"
+      },
+      {
+        "country": "Belize",
+        "stay": "30 days"
+      },
+      {
+        "country": "Benin",
+        "stay": "30 days"
+      },
+      {
+        "country": "Bhutan",
+        "stay": "30 days"
+      },
+      {
+        "country": "Bolivia",
+        "stay": "30 days"
+      },
+      {
+        "country": "Bosnia and Herzegovina",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Botswana",
+        "stay": "30 days"
+      },
+      {
+        "country": "Brazil",
+        "stay": "59 days",
+        "note": "Appears in the DFA 30-day list with an asterisk and again in the 59-day list (existing agreements)."
+      },
+      {
+        "country": "Brunei",
+        "stay": "30 days",
+        "listed_as": "Brunei Darussalam"
+      },
+      {
+        "country": "Bulgaria",
+        "stay": "30 days"
+      },
+      {
+        "country": "Burkina Faso",
+        "stay": "30 days"
+      },
+      {
+        "country": "Burundi",
+        "stay": "30 days"
+      },
+      {
+        "country": "Cabo Verde",
+        "stay": "30 days",
+        "listed_as": "Cape Verde"
+      },
+      {
+        "country": "Cambodia",
+        "stay": "30 days"
+      },
+      {
+        "country": "Cameroon",
+        "stay": "30 days"
+      },
+      {
+        "country": "Canada",
+        "stay": "30 days"
+      },
+      {
+        "country": "Central African Republic",
+        "stay": "30 days"
+      },
+      {
+        "country": "Chad",
+        "stay": "30 days"
+      },
+      {
+        "country": "Chile",
+        "stay": "30 days"
+      },
+      {
+        "country": "China",
+        "stay": "14 days visa-free for tourism or business (not extendable), entry only through NAIA (Manila) or Mactan-Cebu airport. Otherwise visa required; the e-Visa is available to residents of China.",
+        "note": "Since 16 January 2026. Needs a confirmed hotel booking and an onward ticket. Chinese nationals transiting to a third country need a transit visa. An older route also remains on the DFA page: mainland Chinese tourists with a valid Australian, Japanese, Canadian, Schengen or US visa may stay 7 days, extendable by 14 days to 21 days in total.",
+        "uncertain": true,
+        "uncertain_note": "News reports (January 2026) say the 14-day arrangement runs for one year and will be reviewed before it expires; the DFA policy page states no end date."
+      },
+      {
+        "country": "Colombia",
+        "stay": "30 days"
+      },
+      {
+        "country": "Comoros",
+        "stay": "30 days"
+      },
+      {
+        "country": "Congo (Democratic Republic of the)",
+        "stay": "30 days",
+        "listed_as": "Democratic Republic of the Congo"
+      },
+      {
+        "country": "Congo (Republic of the)",
+        "stay": "30 days",
+        "listed_as": "Congo"
+      },
+      {
+        "country": "Costa Rica",
+        "stay": "30 days"
+      },
+      {
+        "country": "Cote d'Ivoire",
+        "stay": "30 days",
+        "listed_as": "Cote d’Ivoire"
+      },
+      {
+        "country": "Croatia",
+        "stay": "30 days"
+      },
+      {
+        "country": "Cuba",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Cyprus",
+        "stay": "30 days"
+      },
+      {
+        "country": "Czechia",
+        "stay": "30 days",
+        "listed_as": "Czech Republic"
+      },
+      {
+        "country": "Denmark",
+        "stay": "30 days"
+      },
+      {
+        "country": "Djibouti",
+        "stay": "30 days"
+      },
+      {
+        "country": "Dominica",
+        "stay": "30 days"
+      },
+      {
+        "country": "Dominican Republic",
+        "stay": "30 days"
+      },
+      {
+        "country": "Ecuador",
+        "stay": "30 days"
+      },
+      {
+        "country": "Egypt",
+        "stay": "Visa required"
+      },
+      {
+        "country": "El Salvador",
+        "stay": "30 days"
+      },
+      {
+        "country": "Equatorial Guinea",
+        "stay": "30 days"
+      },
+      {
+        "country": "Eritrea",
+        "stay": "30 days",
+        "listed_as": "Eritre"
+      },
+      {
+        "country": "Estonia",
+        "stay": "30 days"
+      },
+      {
+        "country": "Eswatini",
+        "stay": "30 days",
+        "listed_as": "Swaziland"
+      },
+      {
+        "country": "Ethiopia",
+        "stay": "30 days"
+      },
+      {
+        "country": "Fiji",
+        "stay": "30 days"
+      },
+      {
+        "country": "Finland",
+        "stay": "30 days"
+      },
+      {
+        "country": "France",
+        "stay": "30 days"
+      },
+      {
+        "country": "Gabon",
+        "stay": "30 days"
+      },
+      {
+        "country": "Gambia",
+        "stay": "30 days"
+      },
+      {
+        "country": "Georgia",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Germany",
+        "stay": "30 days"
+      },
+      {
+        "country": "Ghana",
+        "stay": "30 days"
+      },
+      {
+        "country": "Greece",
+        "stay": "30 days"
+      },
+      {
+        "country": "Grenada",
+        "stay": "30 days"
+      },
+      {
+        "country": "Guatemala",
+        "stay": "30 days"
+      },
+      {
+        "country": "Guinea",
+        "stay": "30 days"
+      },
+      {
+        "country": "Guinea-Bissau",
+        "stay": "30 days",
+        "listed_as": "Guinea Bissau"
+      },
+      {
+        "country": "Guyana",
+        "stay": "30 days"
+      },
+      {
+        "country": "Haiti",
+        "stay": "30 days"
+      },
+      {
+        "country": "Holy See (Vatican City)",
+        "stay": "30 days",
+        "listed_as": "Vatican"
+      },
+      {
+        "country": "Honduras",
+        "stay": "30 days"
+      },
+      {
+        "country": "Hong Kong British passport (BNO)",
+        "stay": "7 days",
+        "note": "Needs a return or onward ticket. The first extension at BI is 14 days."
+      },
+      {
+        "country": "Hong Kong SAR (HKSAR passport)",
+        "stay": "14 days",
+        "note": "The first extension at BI is 7 days."
+      },
+      {
+        "country": "Hungary",
+        "stay": "30 days"
+      },
+      {
+        "country": "Iceland",
+        "stay": "30 days"
+      },
+      {
+        "country": "India",
+        "stay": "14 days visa-free for tourism or business (not extendable). 30 days visa-free for tourism if holding a valid US, Japanese, Australian, Canadian, Schengen, Singapore or UK visa or residence permit (not extendable). Otherwise visa required.",
+        "note": "Since 8 June 2025. The 14-day route needs a confirmed hotel booking, proof of funds and an onward ticket. Neither route can be converted to another status. Transit and long or non-tourist visits need a visa."
+      },
+      {
+        "country": "Indonesia",
+        "stay": "30 days"
+      },
+      {
+        "country": "Iran",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Iraq",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Ireland",
+        "stay": "30 days"
+      },
+      {
+        "country": "Israel",
+        "stay": "59 days",
+        "note": "Appears in the DFA 30-day list with an asterisk and again in the 59-day list (existing agreements)."
+      },
+      {
+        "country": "Italy",
+        "stay": "30 days"
+      },
+      {
+        "country": "Jamaica",
+        "stay": "30 days"
+      },
+      {
+        "country": "Japan",
+        "stay": "30 days"
+      },
+      {
+        "country": "Jordan",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Kazakhstan",
+        "stay": "30 days"
+      },
+      {
+        "country": "Kenya",
+        "stay": "30 days"
+      },
+      {
+        "country": "Kiribati",
+        "stay": "30 days"
+      },
+      {
+        "country": "Kosovo",
+        "stay": "Visa required",
+        "note": "Not on the DFA visa-free list."
+      },
+      {
+        "country": "Kuwait",
+        "stay": "30 days"
+      },
+      {
+        "country": "Kyrgyzstan",
+        "stay": "30 days"
+      },
+      {
+        "country": "Laos",
+        "stay": "30 days",
+        "listed_as": "Lao People’s Democratic Republic"
+      },
+      {
+        "country": "Latvia",
+        "stay": "30 days"
+      },
+      {
+        "country": "Lebanon",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Lesotho",
+        "stay": "30 days"
+      },
+      {
+        "country": "Liberia",
+        "stay": "30 days"
+      },
+      {
+        "country": "Libya",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Liechtenstein",
+        "stay": "30 days"
+      },
+      {
+        "country": "Lithuania",
+        "stay": "30 days"
+      },
+      {
+        "country": "Luxembourg",
+        "stay": "30 days"
+      },
+      {
+        "country": "Macau SAR (MSAR passport)",
+        "stay": "14 days",
+        "note": "Needs a return or onward ticket. The first extension at BI is 7 days."
+      },
+      {
+        "country": "Macau-Portuguese passport",
+        "stay": "7 days",
+        "note": "Listed by the Bureau of Immigration, not on the DFA visa policy page. The first extension at BI is 14 days.",
+        "source": "https://immigration.gov.ph/visas/visa-waiver/"
+      },
+      {
+        "country": "Madagascar",
+        "stay": "30 days"
+      },
+      {
+        "country": "Malawi",
+        "stay": "30 days"
+      },
+      {
+        "country": "Malaysia",
+        "stay": "30 days"
+      },
+      {
+        "country": "Maldives",
+        "stay": "30 days"
+      },
+      {
+        "country": "Mali",
+        "stay": "30 days"
+      },
+      {
+        "country": "Malta",
+        "stay": "30 days"
+      },
+      {
+        "country": "Marshall Islands",
+        "stay": "30 days"
+      },
+      {
+        "country": "Mauritania",
+        "stay": "30 days"
+      },
+      {
+        "country": "Mauritius",
+        "stay": "30 days"
+      },
+      {
+        "country": "Mexico",
+        "stay": "30 days"
+      },
+      {
+        "country": "Micronesia (Federated States of)",
+        "stay": "30 days",
+        "listed_as": "Micronesia"
+      },
+      {
+        "country": "Moldova",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Monaco",
+        "stay": "30 days"
+      },
+      {
+        "country": "Mongolia",
+        "stay": "30 days"
+      },
+      {
+        "country": "Montenegro",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Morocco",
+        "stay": "30 days"
+      },
+      {
+        "country": "Mozambique",
+        "stay": "30 days"
+      },
+      {
+        "country": "Myanmar",
+        "stay": "30 days"
+      },
+      {
+        "country": "Namibia",
+        "stay": "30 days"
+      },
+      {
+        "country": "Nauru",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Nepal",
+        "stay": "30 days"
+      },
+      {
+        "country": "Netherlands",
+        "stay": "30 days"
+      },
+      {
+        "country": "New Zealand",
+        "stay": "30 days"
+      },
+      {
+        "country": "Nicaragua",
+        "stay": "30 days"
+      },
+      {
+        "country": "Niger",
+        "stay": "30 days"
+      },
+      {
+        "country": "Nigeria",
+        "stay": "Visa required"
+      },
+      {
+        "country": "North Korea",
+        "stay": "Visa required"
+      },
+      {
+        "country": "North Macedonia",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Norway",
+        "stay": "30 days"
+      },
+      {
+        "country": "Oman",
+        "stay": "30 days"
+      },
+      {
+        "country": "Pakistan",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Palau",
+        "stay": "30 days"
+      },
+      {
+        "country": "Palestine",
+        "stay": "Visa required",
+        "note": "Not on the DFA visa-free list."
+      },
+      {
+        "country": "Panama",
+        "stay": "30 days"
+      },
+      {
+        "country": "Papua New Guinea",
+        "stay": "30 days"
+      },
+      {
+        "country": "Paraguay",
+        "stay": "30 days"
+      },
+      {
+        "country": "Peru",
+        "stay": "30 days"
+      },
+      {
+        "country": "Poland",
+        "stay": "30 days"
+      },
+      {
+        "country": "Portugal",
+        "stay": "30 days"
+      },
+      {
+        "country": "Qatar",
+        "stay": "30 days"
+      },
+      {
+        "country": "Romania",
+        "stay": "30 days"
+      },
+      {
+        "country": "Russia",
+        "stay": "30 days"
+      },
+      {
+        "country": "Rwanda",
+        "stay": "30 days"
+      },
+      {
+        "country": "Saint Kitts and Nevis",
+        "stay": "30 days"
+      },
+      {
+        "country": "Saint Lucia",
+        "stay": "30 days"
+      },
+      {
+        "country": "Saint Vincent and the Grenadines",
+        "stay": "30 days"
+      },
+      {
+        "country": "Samoa",
+        "stay": "30 days"
+      },
+      {
+        "country": "San Marino",
+        "stay": "30 days"
+      },
+      {
+        "country": "Sao Tome and Principe",
+        "stay": "30 days"
+      },
+      {
+        "country": "Saudi Arabia",
+        "stay": "30 days"
+      },
+      {
+        "country": "Senegal",
+        "stay": "30 days"
+      },
+      {
+        "country": "Serbia",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Seychelles",
+        "stay": "30 days"
+      },
+      {
+        "country": "Sierra Leone",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Singapore",
+        "stay": "30 days"
+      },
+      {
+        "country": "Slovakia",
+        "stay": "30 days",
+        "listed_as": "Slovak Republic"
+      },
+      {
+        "country": "Slovenia",
+        "stay": "30 days"
+      },
+      {
+        "country": "Solomon Islands",
+        "stay": "30 days"
+      },
+      {
+        "country": "Somalia",
+        "stay": "Visa required"
+      },
+      {
+        "country": "South Africa",
+        "stay": "30 days"
+      },
+      {
+        "country": "South Korea",
+        "stay": "30 days",
+        "listed_as": "Republic of Korea"
+      },
+      {
+        "country": "South Sudan",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Spain",
+        "stay": "30 days"
+      },
+      {
+        "country": "Sri Lanka",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Sudan",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Suriname",
+        "stay": "30 days"
+      },
+      {
+        "country": "Sweden",
+        "stay": "30 days"
+      },
+      {
+        "country": "Switzerland",
+        "stay": "30 days"
+      },
+      {
+        "country": "Syria",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Taiwan",
+        "stay": "14 days (arrangement in force 1 July 2026 to 30 June 2027; not extendable or convertible)",
+        "note": "First granted from 1 July 2025 and renewed by MECO for another year. Taiwan passport holders staying longer need a visa. The DFA page also still lists a 30-day visa-free stay for holders of a MECO Electronic Travel Authority (Operations Order SBM-2015-018).",
+        "uncertain": true,
+        "uncertain_note": "Confirmed only through news reports of the MECO advisory (MECO site not reachable). The DFA visa policy page does not mention the 14-day arrangement.",
+        "source": "https://www.philstar.com/world/2026/07/01/2539083/philippines-keeps-14-day-visa-free-entry-taiwan-travelers"
+      },
+      {
+        "country": "Tajikistan",
+        "stay": "30 days"
+      },
+      {
+        "country": "Tanzania",
+        "stay": "30 days",
+        "listed_as": "United Republic of Tanzania"
+      },
+      {
+        "country": "Thailand",
+        "stay": "30 days"
+      },
+      {
+        "country": "Timor-Leste",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Togo",
+        "stay": "30 days"
+      },
+      {
+        "country": "Tonga",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Trinidad and Tobago",
+        "stay": "30 days"
+      },
+      {
+        "country": "Tunisia",
+        "stay": "30 days"
+      },
+      {
+        "country": "Turkiye",
+        "stay": "30 days",
+        "listed_as": "Turkey"
+      },
+      {
+        "country": "Turkmenistan",
+        "stay": "30 days"
+      },
+      {
+        "country": "Tuvalu",
+        "stay": "30 days"
+      },
+      {
+        "country": "Uganda",
+        "stay": "30 days"
+      },
+      {
+        "country": "Ukraine",
+        "stay": "Visa required"
+      },
+      {
+        "country": "United Arab Emirates",
+        "stay": "30 days"
+      },
+      {
+        "country": "United Kingdom",
+        "stay": "30 days",
+        "listed_as": "United Kingdom of Great Britain and Northern Ireland"
+      },
+      {
+        "country": "United States",
+        "stay": "30 days",
+        "listed_as": "United States of America"
+      },
+      {
+        "country": "Uruguay",
+        "stay": "30 days"
+      },
+      {
+        "country": "Uzbekistan",
+        "stay": "30 days"
+      },
+      {
+        "country": "Vanuatu",
+        "stay": "30 days"
+      },
+      {
+        "country": "Venezuela",
+        "stay": "30 days"
+      },
+      {
+        "country": "Vietnam",
+        "stay": "30 days"
+      },
+      {
+        "country": "Yemen",
+        "stay": "Visa required"
+      },
+      {
+        "country": "Zambia",
+        "stay": "30 days"
+      },
+      {
+        "country": "Zimbabwe",
+        "stay": "30 days"
+      }
+    ]
+  },
+  "getting_a_visa": {
+    "facts": [
+      {
+        "topic": "Who issues visas",
+        "text": "Philippine visas are issued abroad by DFA embassies and consulates (Foreign Service Posts). The Bureau of Immigration admits travelers at the border and handles everything after arrival: extensions, conversions and registration.",
+        "source": "https://evisa.gov.ph/page/policy",
+        "as_of": "2026-01-16"
+      },
+      {
+        "topic": "Tourist and business visa 9(a)",
+        "text": "Visa-required nationals, and visa-free nationals who want to stay longer than their visa-free period from the start, apply for a 9(a) temporary visitor visa. The basics are a passport valid six months beyond the stay, the application form, proof that the trip is genuine and a confirmed return or onward ticket. Tourists add proof of funds (bank statements, employment certificate or a sponsor's guarantee), proof of ties to home, an itinerary and lodging details. Minors travelling without a parent need a parent's letter of permission. The visa officer can ask for more.",
+        "source": "https://evisa.gov.ph/page/policy",
+        "as_of": "2026-01-16"
+      },
+      {
+        "topic": "Where to apply",
+        "text": "Apply at the Philippine embassy or consulate covering your country of origin or legal residence. Indian nationals may also apply in any country that requires an entry visa from them.",
+        "source": "https://evisa.gov.ph/page/policy",
+        "as_of": "2026-01-16"
+      },
+      {
+        "topic": "The e-Visa system",
+        "text": "The e-Visa is applied for online at evisa.gov.ph and is not stuck in the passport; you show it on screen or on paper. It covers temporary visits (business, tourism, medical treatment, training, conferences and similar). Processing is about 7 to 12 working days for single entry and 15 to 21 working days for multiple entry. A personal interview happens only if the visa officer asks. Family members may lodge applications for relatives who cannot apply themselves. If the passport is lost, a new e-Visa is needed. Fees are paid online and are not refunded; a fee applies.",
+        "source": "https://evisa.gov.ph/frequently-ask-questions",
+        "as_of": "2026-12-01"
+      },
+      {
+        "topic": "e-Visa limits",
+        "text": "An e-Visa cannot be converted to another Philippine visa and its period of stay cannot be extended. Travelers who plan to convert their status after arrival should get a regular machine-readable visa sticker, with the right annotation, from the post in their country of origin or residence.",
+        "source": "https://evisa.gov.ph/frequently-ask-questions",
+        "as_of": "2026-12-01",
+        "also_see": [
+          "https://evisa.gov.ph/page/policy"
+        ]
+      },
+      {
+        "topic": "e-Visa coverage by post",
+        "text": "The e-Visa has been rolled out post by post rather than by nationality: Philippine posts in China (beta from August 2023, full online service with VFS Global from 3 November 2025 for residents of mainland China, Hong Kong and Macau), India (from 28 October 2024), the Middle East and North Africa (from 24 March 2025, with pilots in Abuja and Nairobi), selected posts in Europe (2025 and 2026, including Copenhagen for Denmark, Greenland and the Faroe Islands from 6 July 2026), the United States and 19 Caribbean countries and territories (from 10 August 2026), and Oman (from 5 October 2026). Applicants use the post that covers their place of residence; outside these areas the embassy may still issue sticker visas.",
+        "source": "https://philippineembassy-dc.org/implementation-of-the-philippine-e-visa-system-in-the-united-states-and-other-caribbean-countries-territories/",
+        "as_of": "2026-08-07",
+        "also_see": [
+          "https://www.fm.gov.om/en/60034/",
+          "https://www.vfsglobal.com/en/PDF/media-releases/2025/VFS-Global-Partners-with-Philippine-Foreign-Service-Posts-in-China-to-Launch-eVisa-platform-and-Operate-Philippine.pdf",
+          "https://evisa.gov.ph/page/policy"
+        ],
+        "uncertain": true,
+        "note": "No single official list of e-Visa posts could be read: dfa.gov.ph and its embassy sites blocked automated access, and the evisa.gov.ph post list loads only inside the application. Dates for China, India, the Middle East and Europe come from DFA press releases seen only as search results and from news reports. The France, Austria, Greece and Netherlands start date (29 September 2025) comes from a visa news site only."
+      },
+      {
+        "topic": "Not for study or work",
+        "text": "Students, workers and other non-tourist travelers apply for the proper visa sticker at the embassy or consulate, not the tourist e-Visa.",
+        "source": "https://philippineembassy-dc.org/implementation-of-the-philippine-e-visa-system-in-the-united-states-and-other-caribbean-countries-territories/",
+        "as_of": "2026-08-07"
+      }
+    ]
+  },
+  "extensions": {
+    "facts": [
+      {
+        "topic": "First extension for visa-free visitors (visa waiver)",
+        "text": "Visitors admitted visa-free for 30 days can ask for a 29-day extension, called a visa waiver, which brings the first stay to 59 days. It can be done online through the BI e-Services portal (open around the clock) or at the BI Main Office and authorized immigration offices. A fee applies.",
+        "source": "https://immigration.gov.ph/wp-content/uploads/2026/08/BI-CC2026-1stEdition.pdf",
+        "as_of": "2026-08",
+        "also_see": [
+          "https://immigration.gov.ph/visas/visa-waiver/",
+          "https://e-services.immigration.gov.ph/"
+        ]
+      },
+      {
+        "topic": "Monthly extensions after 59 days",
+        "text": "After the first 59 days, tourists extend in steps of one or two months. Online extensions follow a set pattern: the visa waiver online, the first extension after it at a BI office, the second to fifth months online, the sixth month at a BI office, then the seventh to twelfth months online. Online extensions require a valid passport, a stay that has not yet expired, an ACR I-Card or Special Security Registration Number, and a total stay within twelve months of the latest arrival.",
+        "source": "https://immigration.gov.ph/wp-content/uploads/2026/08/BI-CC2026-1stEdition.pdf",
+        "as_of": "2026-08",
+        "also_see": [
+          "https://immigration.gov.ph/visas/visa-waiver/"
+        ]
+      },
+      {
+        "topic": "Long-stay extension (LSVVE)",
+        "text": "The Long Stay Visitor Visa Extension lets a tourist extend for up to six months, counted from the end of the current authorized stay. It is filed at the BI Main Office only, either in the last 30 days of a previous long-stay extension or when a regular extension runs out, and needs approval from the Commissioner on the recommendation of the Immigration Regulation Division.",
+        "source": "https://immigration.gov.ph/visas/visa-waiver/",
+        "as_of": "2026-07",
+        "also_see": [
+          "https://immigration.gov.ph/wp-content/uploads/2026/08/BI-CC2026-1stEdition.pdf"
+        ],
+        "note": "BI page footer dated 2026; its checklist was uploaded July 2026."
+      },
+      {
+        "topic": "ACR I-Card for longer stays",
+        "text": "Tourists who stay more than 59 days must get an Alien Certificate of Registration identity card (ACR I-Card). It is shown with the passport for later extensions. A fee applies.",
+        "source": "https://immigration.gov.ph/wp-content/uploads/2026/08/BI-CC2026-1stEdition.pdf",
+        "as_of": "2026-08",
+        "also_see": [
+          "https://immigration.gov.ph/visas/visa-waiver/"
+        ]
+      },
+      {
+        "topic": "Documents for an extension",
+        "text": "Bring the completed application form (CGAF), the original passport, a copy of the passport bio page and latest arrival stamp, and receipts of earlier extensions. A representative needs a special power of attorney and ID, or a BI accreditation ID if a travel agent.",
+        "source": "https://immigration.gov.ph/wp-content/uploads/2026/08/BI-CC2026-1stEdition.pdf",
+        "as_of": "2026-08"
+      },
+      {
+        "topic": "Maximum total stay",
+        "text": "Tourists can stay up to 36 months in total if they are visa-free nationals and up to 24 months if they are visa-required nationals. Staying past these limits needs the Commissioner's approval.",
+        "source": "https://immigration.gov.ph/wp-content/uploads/2026/08/BI-CC2026-1stEdition.pdf",
+        "as_of": "2026-08",
+        "also_see": [
+          "https://immigration.gov.ph/visas/visa-waiver/"
+        ]
+      },
+      {
+        "topic": "Stays that cannot be extended",
+        "text": "The 14-day visa-free stays (Indian and Chinese nationals, and the other 14-day categories cited by BI), the 30-day stay for Indian nationals with AJACSSUK visas, and the period on an e-Visa cannot be extended. The seven-day route for mainland Chinese with Australian, Japanese, Canadian, Schengen or US visas caps at 21 days in total.",
+        "source": "https://immigration.gov.ph/wp-content/uploads/2026/08/BI-CC2026-1stEdition.pdf",
+        "as_of": "2026-08",
+        "also_see": [
+          "https://evisa.gov.ph/page/policy",
+          "https://evisa.gov.ph/frequently-ask-questions"
+        ]
+      },
+      {
+        "topic": "Other first stays",
+        "text": "Brazilian and Israeli passport holders start with 59 days. Hong Kong SAR and Macau SAR passport holders start with 14 days and get a first extension of 7 days. Hong Kong British (BNO) and Macau-Portuguese passport holders start with 7 days and get a first extension of 14 days.",
+        "source": "https://immigration.gov.ph/visas/visa-waiver/",
+        "as_of": "2026-07",
+        "also_see": [
+          "https://immigration.gov.ph/wp-content/uploads/2026/08/BI-CC2026-1stEdition.pdf"
+        ]
+      },
+      {
+        "topic": "Where to apply",
+        "text": "Extensions are handled by the BI Main Office in Manila, by BI district, field and extension offices around the country (each office lists the services it offers in the Citizen's Charter), and online through e-services.immigration.gov.ph for the visa waiver and periodic extensions.",
+        "source": "https://immigration.gov.ph/wp-content/uploads/2026/08/BI-CC2026-1stEdition.pdf",
+        "as_of": "2026-08",
+        "also_see": [
+          "https://e-services.immigration.gov.ph/"
+        ]
+      },
+      {
+        "topic": "Overstaying",
+        "text": "Staying past your authorized date is an overstay. To fix it you apply to update and extend your stay and pay monthly fines and other charges set by BI. Overstays of more than six months need the approval of the Chief of the Immigration Regulation Division, and overstays of more than twelve months, or stays beyond the maximum allowed, need the Commissioner's approval, with a notarized letter explaining the overstay. Remaining in the country in breach of the conditions of admission is also a ground for arrest and deportation under the Philippine Immigration Act.",
+        "source": "https://immigration.gov.ph/wp-content/uploads/2026/08/BI-CC2026-1stEdition.pdf",
+        "as_of": "2026-08",
+        "also_see": [
+          "https://immigration.gov.ph/visas/visa-waiver/",
+          "https://www.officialgazette.gov.ph/1940/08/26/commonwealth-act-no-613/"
+        ]
+      },
+      {
+        "topic": "Emigration Clearance Certificate (ECC)",
+        "text": "The ECC shows that a departing foreigner has no derogatory record and no unsettled obligations with the government, and it is handed to the immigration officer on departure. It is required for temporary visitors who have stayed six months or more, immigrants and non-immigrants whose visas were downgraded or have expired, Philippine-born foreigners leaving for the first time, foreigners with an approved Order to Leave, and seafarers discharged after 30 days or more. Applicants first register their fingerprints and photo under the BI Alien Registration Program. A fee applies.",
+        "source": "https://immigration.gov.ph/wp-content/uploads/2026/08/BI-CC2026-1stEdition.pdf",
+        "as_of": "2026-08"
+      },
+      {
+        "topic": "ECC timing",
+        "text": "Apply at a BI office before your flight. Older BI guidance asked for the application about three working days (72 hours) before departure and required personal appearance at the Main Office.",
+        "source": "https://immigration.gov.ph/wp-content/uploads/2026/08/BI-CC2026-1stEdition.pdf",
+        "as_of": "2026-08",
+        "uncertain": true,
+        "note": "The 2026 charter did not state a lead time in the parts read. The 72-hour figure and the in-person rule (from 17 November 2023) come from law-firm alerts, not a BI page."
+      },
+      {
+        "topic": "ECC-B for residents",
+        "text": "Holders of a valid ACR I-Card who leave temporarily get an ECC-B (with a re-entry permit or special return certificate), which can be applied for online on the BI e-Services portal.",
+        "source": "https://e-services.immigration.gov.ph/",
+        "as_of": "2026-12-01",
+        "also_see": [
+          "https://immigration.gov.ph/wp-content/uploads/2026/08/BI-CC2026-1stEdition.pdf"
+        ]
+      },
+      {
+        "topic": "Annual Report",
+        "text": "Registered foreigners with an ACR I-Card, other than tourist visa holders, must report to BI in person in the first 60 days of each year (until 1 March). Pre-register online, then go to a participating BI office. Late reporting draws a fine.",
+        "source": "https://immigration.gov.ph/annual-report-a-r/",
+        "as_of": "2026-12-01"
+      },
+      {
+        "topic": "Downgrading to tourist status",
+        "text": "Foreigners whose immigrant or non-immigrant visa ends (for example a work visa) can apply at the BI Main Office to downgrade to temporary visitor status so they can stay legally for a while.",
+        "source": "https://immigration.gov.ph/downgrading-of-visa/",
+        "as_of": "2026-12-01"
+      }
+    ]
+  },
+  "visa_types": [
+    {
+      "code": "9(a)",
+      "name": "Temporary visitor visa",
+      "who": "Visitors for business, tourism, medical treatment, training, conferences and similar short stays, with no pay from a Philippine employer. Sub-types run from 9(a-1) business visitors to 9(a-8) other purposes, including yachtsmen, film crews, journalists, athletes and performers.",
+      "core_requirements": "Passport valid six months beyond the stay, application form, proof of genuine purpose, return or onward ticket; plus funds, ties to home and lodging for tourists, and purpose-specific letters for business, medical, media or sports trips.",
+      "where_to_apply": "Philippine embassy or consulate, or online through the e-Visa where available. Extensions at BI.",
+      "validity": "Period set by the issuing post; extendable at BI (not for e-Visas).",
+      "source": "https://evisa.gov.ph/page/policy",
+      "as_of": "2026-01-16"
+    },
+    {
+      "code": "9(b)",
+      "name": "Transit",
+      "who": "A person passing through the Philippines to a destination abroad.",
+      "core_requirements": "Passport and onward travel; nationals who need a visa apply for a transit visa (Chinese and Indian nationals in transit must hold one).",
+      "where_to_apply": "Philippine embassy or consulate.",
+      "validity": "Short, for the transit only.",
+      "source": "https://www.officialgazette.gov.ph/1940/08/26/commonwealth-act-no-613/",
+      "as_of": "1940-08-26",
+      "also_see": [
+        "https://evisa.gov.ph/page/policy"
+      ],
+      "note": "Category defined in Section 9 of the Philippine Immigration Act; the Official Gazette page shows the 1940 text, later amended."
+    },
+    {
+      "code": "9(c)",
+      "name": "Seafarer",
+      "who": "A seaman on a ship calling at a Philippine port who comes ashore only in the course of that work.",
+      "core_requirements": "Seafarer documents; handled through the ship's agent with BI joining and signing-off procedures.",
+      "where_to_apply": "BI at the port.",
+      "validity": "For the period of shore stay.",
+      "source": "https://www.officialgazette.gov.ph/1940/08/26/commonwealth-act-no-613/",
+      "as_of": "1940-08-26",
+      "also_see": [
+        "https://immigration.gov.ph/"
+      ]
+    },
+    {
+      "code": "9(d)",
+      "name": "Treaty trader or treaty investor",
+      "who": "Nationals of the United States, Japan and Germany coming only to carry on trade under a commerce treaty, or to develop and direct an enterprise. Spouse and unmarried children under 21 may be included.",
+      "core_requirements": "BI checklist and application form.",
+      "where_to_apply": "BI Main Office or authorized immigration offices (conversion and extension).",
+      "validity": "Not stated on the BI page; extendable.",
+      "source": "https://immigration.gov.ph/treaty-trader-or-treaty-investor-9d/",
+      "as_of": "2026-12-01",
+      "uncertain": true,
+      "note": "Validity period not published on the BI page."
+    },
+    {
+      "code": "9(e)",
+      "name": "Accredited official of a foreign government",
+      "who": "Officials of foreign governments recognized by the Philippines, with family, attendants and staff.",
+      "core_requirements": "Upgrading application with accreditation documents.",
+      "where_to_apply": "BI Main Office.",
+      "validity": "For the period of accreditation.",
+      "source": "https://immigration.gov.ph/accredited-official-of-foreign-government-9e/",
+      "as_of": "2026-12-01"
+    },
+    {
+      "code": "9(f)",
+      "name": "Student visa",
+      "who": "Foreigners aged 18 or over taking a course above high school level at a university, college or seminary.",
+      "core_requirements": "BI checklist, application form, school documents; ACR I-Card.",
+      "where_to_apply": "BI Main Office or authorized immigration offices (conversion and extension).",
+      "validity": "Tied to the course of study and extended while studying.",
+      "source": "https://immigration.gov.ph/student-visa-9f/",
+      "as_of": "2026-12-01",
+      "uncertain": true,
+      "note": "BI page does not state the length of each grant."
+    },
+    {
+      "code": "9(g)",
+      "name": "Pre-arranged employment visa (work visa)",
+      "who": "Foreigners coming to work in a lawful job for pay (commercial), or for missionary, social or rehabilitation work (non-commercial).",
+      "core_requirements": "BI checklist, application form, notarized certification of the number of foreign and Filipino employees, and, for paid work, a DOLE Alien Employment Permit. ACR I-Card.",
+      "where_to_apply": "BI Main Office or authorized immigration offices.",
+      "validity": "Granted for one, two or three years; extendable while the job continues.",
+      "source": "https://immigration.gov.ph/pre-4-arranged-employment-visa-9g/",
+      "as_of": "2026-12-01",
+      "also_see": [
+        "https://immigration.gov.ph/wp-content/uploads/2026/08/BI-CC2026-1stEdition.pdf"
+      ]
+    },
+    {
+      "code": "TRV",
+      "name": "Temporary Resident Visa (by marriage)",
+      "who": "A foreign spouse of a Filipino whose country has no reciprocity agreement with the Philippines for immigrant visas (Law Instruction No. 33). A separate TRV exists for Indian nationals married to Filipinos and their children: one year at first, then extensions of five years.",
+      "core_requirements": "BI checklist and application form; hearing and biometrics; the passport stays with BI while the case is pending.",
+      "where_to_apply": "BI Main Office.",
+      "validity": "Renewable; the Indian-spouse TRV starts at one year then five-year extensions.",
+      "source": "https://immigration.gov.ph/temporary-resident-visa-trv/",
+      "as_of": "2026-12-01"
+    },
+    {
+      "code": "13(a)",
+      "name": "Non-quota immigrant visa by marriage",
+      "who": "A foreigner validly married to a Filipino citizen, where reciprocity applies. Dependent unmarried children under 21 can be included.",
+      "core_requirements": "BI checklist and application form, marriage documents, hearing and biometrics.",
+      "where_to_apply": "BI.",
+      "validity": "Probationary for one year, then amended to permanent resident status.",
+      "source": "https://immigration.gov.ph/immigrant-visa-by-marriage-13a/",
+      "as_of": "2026-12-01",
+      "also_see": [
+        "https://immigration.gov.ph/permanent-resident-visa-prv/"
+      ]
+    },
+    {
+      "code": "13 (children)",
+      "name": "Children of immigrants",
+      "who": "A child born abroad to an immigrant mother during a temporary visit, or a child born after a parent's immigrant visa was issued.",
+      "core_requirements": "Proof of birth and the parent's status.",
+      "where_to_apply": "BI Main Office.",
+      "validity": "Permanent.",
+      "source": "https://immigration.gov.ph/",
+      "as_of": "2026-12-01"
+    },
+    {
+      "code": "13(e)",
+      "name": "Returning resident",
+      "who": "A former permanent resident returning to an unrelinquished residence after a temporary trip abroad.",
+      "core_requirements": "Proof of previous permanent residence.",
+      "where_to_apply": "BI Main Office.",
+      "validity": "Permanent.",
+      "source": "https://immigration.gov.ph/returning-resident-13e/",
+      "as_of": "2026-12-01"
+    },
+    {
+      "code": "13(g)",
+      "name": "Returning former natural-born Filipino",
+      "who": "A former natural-born Filipino, now naturalized abroad, who returns to live permanently.",
+      "core_requirements": "Proof of former Philippine citizenship and foreign naturalization.",
+      "where_to_apply": "BI Main Office.",
+      "validity": "Permanent.",
+      "source": "https://immigration.gov.ph/returning-former-natural-born-filipino-citizen-13g/",
+      "as_of": "2026-12-01"
+    },
+    {
+      "code": "13 (quota)",
+      "name": "Quota immigrant visa",
+      "who": "Nationals of countries with diplomatic relations that give Filipinos the same immigration privileges, capped at 50 per nationality per calendar year.",
+      "core_requirements": "BI checklist and application form.",
+      "where_to_apply": "BI Main Office.",
+      "validity": "Permanent.",
+      "source": "https://immigration.gov.ph/quota-visa-13/",
+      "as_of": "2026-12-01"
+    },
+    {
+      "code": "PRV (Chinese spouse)",
+      "name": "Permanent resident visa for Chinese nationals married to Filipinos",
+      "who": "Chinese nationals married to Filipino citizens, under Memorandum Order MCL-07-021 (reciprocity).",
+      "core_requirements": "BI checklist and application form.",
+      "where_to_apply": "BI Main Office.",
+      "validity": "Probationary for one year, then permanent.",
+      "source": "https://immigration.gov.ph/permanent-resident-visa-prv/",
+      "as_of": "2026-12-01"
+    },
+    {
+      "code": "SRRV",
+      "name": "Special Resident Retiree's Visa",
+      "who": "Foreign nationals and former Filipinos aged 40 or over who want to retire in the Philippines, with spouse and unmarried children under 21. Options include SRRV Classic and SRRV Courtesy (for retired diplomats, officers of international organizations, retired military of friendly countries, high achievers and former Filipinos).",
+      "core_requirements": "Passport with a tourist visa valid at least one month during processing, PRA application form, medical certificate, police clearance from home, BI clearance, NBI clearance if in the Philippines more than 90 days, photos, and a dollar time deposit in a PRA-accredited bank (the required deposit depends on age, pension and option). Processing and annual fees apply.",
+      "where_to_apply": "Philippine Retirement Authority (the visa itself is issued by BI).",
+      "validity": "Multiple entry and indefinite stay while the holder stays in the program. Holders are exempt from the BI Annual Report, the ACR I-Card and exit and re-entry permits.",
+      "source": "https://pra.gov.ph/SRRVisa",
+      "as_of": "2026-12-01"
+    },
+    {
+      "code": "SIRV",
+      "name": "Special Investor's Resident Visa",
+      "who": "Foreigners aged 21 or over who invest at least the minimum set by the Board of Investments in eligible Philippine investments: publicly listed companies, firms in the BOI Strategic Investment Priorities Plan (SIPP), manufacturing and service companies, or government securities. Wholesale trading, condominium units and restaurants (retail) do not qualify. Spouse and unmarried children under 21 may be included.",
+      "core_requirements": "Notarized application, NICA personal history form, police clearance, medical certificate validated by the Bureau of Quarantine, bank certificate of the inward remittance to an accredited bank, birth and marriage records, and a 9(a) visa with at least one month left.",
+      "where_to_apply": "BOI Incentives Administration Service, Makati City (the visa is implemented by BI).",
+      "validity": "Probationary for six months (180 days) to place the investment, then indefinite for as long as the investment is kept. Annual reports to BOI; no minimum time in the country.",
+      "source": "https://boi.gov.ph/wp-content/uploads/2023/08/SIRV-FAQ-ao-2023-v.pdf",
+      "as_of": "2023-08",
+      "note": "Legal basis: Book V of Executive Order 226 (Omnibus Investments Code), as amended."
+    },
+    {
+      "code": "SVEG",
+      "name": "Special Visa for Employment Generation",
+      "who": "A non-immigrant foreigner who actually employs at least ten Filipinos in a lawful and lasting business.",
+      "core_requirements": "BI checklist and application form with proof of the Filipino employees.",
+      "where_to_apply": "BI Main Office.",
+      "validity": "Not stated on the BI page.",
+      "source": "https://immigration.gov.ph/special-visa-for-employment-generation/",
+      "as_of": "2026-12-01",
+      "uncertain": true,
+      "note": "Validity period not published on the BI page."
+    },
+    {
+      "code": "EO 226 / RA 8756",
+      "name": "Special non-immigrant visa for regional headquarters staff",
+      "who": "Foreign executives and personnel of regional or area headquarters and regional operating headquarters of multinational companies.",
+      "core_requirements": "BI checklist and application form with company documents.",
+      "where_to_apply": "BI Main Office or authorized immigration offices.",
+      "validity": "Multiple entry, tied to the assignment; extendable.",
+      "source": "https://immigration.gov.ph/special-visa-under-e-o-226-as-amended-by-r-a-8756/",
+      "as_of": "2026-12-01"
+    },
+    {
+      "code": "PD 1034",
+      "name": "Special visa for offshore banking unit staff",
+      "who": "Foreigners assigned by a foreign bank to its offshore banking unit in the Philippines.",
+      "core_requirements": "BI checklist and application form.",
+      "where_to_apply": "BI Main Office.",
+      "validity": "Tied to the assignment; extendable.",
+      "source": "https://immigration.gov.ph/special-employment-visa-for-offshore-banking-unit/",
+      "as_of": "2026-12-01"
+    },
+    {
+      "code": "SEVUA",
+      "name": "Visa upon arrival (pro-investment)",
+      "who": "Investors and business people endorsed by bodies such as the BOI, PRA, PCCI or chambers of commerce, delegates and speakers at international events, athletes and officials of development banks, among others.",
+      "core_requirements": "Endorsement from the sponsoring body.",
+      "where_to_apply": "BI.",
+      "validity": "Single entry, 30-day stay (Memorandum Order MCL-07-015, 2007).",
+      "source": "https://immigration.gov.ph/visa-upon-arrival-sevua/",
+      "as_of": "2026-12-01"
+    },
+    {
+      "code": "DNV",
+      "name": "Digital Nomad Visa",
+      "who": "Foreigners aged 18 or over who work remotely with digital technology for employers or clients outside the Philippines.",
+      "core_requirements": "Under EO 86: proof of remote work and of enough income earned outside the Philippines, no criminal record, health insurance for the whole stay, nationality of a country that offers digital nomad visas to Filipinos and has a Philippine post (others may apply at the nearest post), no security risk, and no employment in the Philippines.",
+      "where_to_apply": "DFA, through Philippine embassies and consulates, once guidelines exist.",
+      "validity": "Up to one year, renewable for the same period, with multiple entry. It can be revoked for local work, fraud or immigration violations.",
+      "source": "https://www.officialgazette.gov.ph/downloads/2025/04apr/20250424-EO-86-FRM.pdf",
+      "as_of": "2025-04-24",
+      "also_see": [
+        "https://www.officialgazette.gov.ph/2025/04/24/executive-order-no-86-s-2025/",
+        "https://evisa.gov.ph/page/policy",
+        "https://immigration.gov.ph/visas/"
+      ],
+      "status": "Created by Executive Order No. 86, signed 24 April 2025 and effective on publication (posted on the Official Gazette on 25 April 2025). The order told the DFA to issue guidelines within 30 days and to run a pilot within 60 days. As of 1 December 2026 no implementing guidelines could be found, the visa is not offered on the DFA e-Visa policy page, and it is not in the BI list of visas. Treat it as not yet open.",
+      "uncertain": true,
+      "note": "A July 2026 Daily Tribune piece said the DFA had begun accepting applications; no official page supports this, and the official pages checked do not list the visa."
+    },
+    {
+      "code": "SWP (commercial)",
+      "name": "Special Work Permit, commercial",
+      "who": "Foreigners on a tourist visa or visa-free entry who will do short paid work in the Philippines outside an employment arrangement, for three to six months.",
+      "core_requirements": "BI checklist, application form, and a Special Work Permit certification from the petitioner. The applicant must be in the Philippines when filing.",
+      "where_to_apply": "BI Main Office or authorized immigration offices.",
+      "validity": "Up to six months in total under the DOLE-DOJ-BI joint guidelines.",
+      "source": "https://immigration.gov.ph/special-work-permit-commercial/",
+      "as_of": "2026-12-01",
+      "also_see": [
+        "https://immigration.gov.ph/wp-content/uploads/2026/08/BI-CC2026-1stEdition.pdf"
+      ]
+    },
+    {
+      "code": "SWP (artists and athletes)",
+      "name": "Special Work Permit, artists, athletes and religious preachers",
+      "who": "Performers in concerts and shows (with production staff and crew), athletes in competitions (with coaches and trainers), and religious figures conducting preaching activities.",
+      "core_requirements": "BI checklist, application form, and a sworn certification from the petitioning company. File at least three working days before the event, or late fees apply.",
+      "where_to_apply": "BI Main Office.",
+      "validity": "Up to six months, not renewable: an initial period of up to three months plus a final three months if needed.",
+      "source": "https://immigration.gov.ph/special-work-permit-artists-and-athletes/",
+      "as_of": "2026-12-01"
+    },
+    {
+      "code": "SWP (non-commercial)",
+      "name": "Special Work Permit, non-commercial",
+      "who": "Not listed as a separate service on the current BI website.",
+      "core_requirements": "Not published.",
+      "where_to_apply": "Not published.",
+      "validity": "Not published.",
+      "source": "https://immigration.gov.ph/",
+      "as_of": "2026-12-01",
+      "uncertain": true,
+      "note": "The BI services list shows only the commercial SWP and the artists and athletes SWP. Unpaid missionary and social work for longer stays falls under the non-commercial 9(g) visa."
+    },
+    {
+      "code": "PWP",
+      "name": "Provisional Work Permit",
+      "who": "Foreigners who will work under an employment arrangement while their Alien Employment Permit and 9(g) work visa (or PEZA visa) are still being processed.",
+      "core_requirements": "BI checklist and application form; the applicant must be in the Philippines when filing.",
+      "where_to_apply": "BI Main Office (and the BI office at PEZA for PEZA-registered companies).",
+      "validity": "Up to six months, while the 9(g) application is pending.",
+      "source": "https://immigration.gov.ph/provisional-work-permit/",
+      "as_of": "2026-12-01",
+      "also_see": [
+        "https://immigration.gov.ph/wp-content/uploads/2026/08/BI-CC2026-1stEdition.pdf"
+      ]
+    },
+    {
+      "code": "SSP",
+      "name": "Special Study Permit",
+      "who": "Foreigners who do not qualify for a student visa, for example because they are under 18 or their course is below college level. A separate permit covers private and commercial pilot training.",
+      "core_requirements": "BI checklist and application form with the school's details, the academic year and the length of the course. An ACR I-Card is needed if the study runs beyond 59 days.",
+      "where_to_apply": "BI Main Office; an online application is also offered.",
+      "validity": "For the course period stated in the application.",
+      "source": "https://immigration.gov.ph/special-study-permit/",
+      "as_of": "2026-12-01",
+      "also_see": [
+        "https://immigration.gov.ph/wp-content/uploads/2026/08/BI-CC2026-1stEdition.pdf"
+      ]
+    }
+  ],
+  "working": {
+    "facts": [
+      {
+        "topic": "Tourists may not work",
+        "text": "A visa-free entry or a 9(a) visitor visa does not allow work for a Philippine employer or for pay in the Philippines. The 9(a) categories assume no employer-employee relationship and no pay from a Philippine entity. Short paid work while on tourist status needs a Special Work Permit; a job needs a work visa.",
+        "source": "https://evisa.gov.ph/page/policy",
+        "as_of": "2026-01-16",
+        "also_see": [
+          "https://immigration.gov.ph/wp-content/uploads/2026/08/BI-CC2026-1stEdition.pdf"
+        ]
+      },
+      {
+        "topic": "Alien Employment Permit (AEP)",
+        "text": "Foreigners employed in the Philippines need an Alien Employment Permit from the Department of Labor and Employment (DOLE). The current rules are DOLE Department Order No. 248, series of 2025, with supplemental orders 248-A (2025), 248-B (2026) and 248-C (2026). Before filing, the employer runs a labor market test (publishing the vacancy) and DOLE may apply an economic needs test. Some employers must also run an understudy or skills development program for Filipino staff.",
+        "source": "https://kpmg.com/xx/en/our-insights/gms-flash-alert/flash-alert-2025-186.html",
+        "as_of": "2025-10-08",
+        "also_see": [
+          "https://chambers.com/articles/new-rules-on-the-issuance-of-alien-employment-permits-to-foreign-nationals-in-the-philippines",
+          "https://chambers.com/articles/tracing-the-widening-arc-from-work-permits-to-world-wanderers-key-updates-in-philippine-immigration-2"
+        ],
+        "uncertain": true,
+        "note": "DOLE and BLE websites blocked automated access, so these rules are taken from law-firm summaries of the department orders."
+      },
+      {
+        "topic": "AEP: 2026 changes",
+        "text": "Department Order 248-B (published 11 June 2026) moved all AEP work, from receiving applications to approval, renewal and cancellation, from DOLE regional offices to the Bureau of Local Employment in Manila. Department Order 248-C (issued 27 October 2026, reported to take effect 11 November 2026) drops several other-agency permits from the filing list, replaces paid newspaper notices with notices on the DOLE portal, shortens processing to 10 working days (one extension of up to 10 more), lets employers' own HR staff file, and lets Philippine embassies endorse applications.",
+        "source": "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-292.html",
+        "as_of": "2026-10-27",
+        "also_see": [
+          "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-163.html",
+          "https://tribune.net.ph/2026/10/28/dole-simplifies-issuance-of-alien-employment-permits"
+        ],
+        "uncertain": true,
+        "note": "Not confirmed on dole.gov.ph or ble.dole.gov.ph (blocked). The effectivity date of 248-C comes from law-firm and news reports."
+      },
+      {
+        "topic": "AEP validity",
+        "text": "An AEP is tied to the job and the employer. DOLE rules refer to AEPs of one year and of two to three years.",
+        "source": "https://kpmg.com/xx/en/our-insights/gms-flash-alert/flash-alert-2025-186.html",
+        "as_of": "2025-10-08",
+        "uncertain": true,
+        "note": "Exact validity rules not read on an official DOLE page."
+      },
+      {
+        "topic": "Who is exempt from the AEP",
+        "text": "Under DO 248 some foreigners do not need an AEP but must get a certificate of exemption, among them dependent spouses of diplomats, accredited staff of international organizations, staff of foreign embassies, resident visa holders, recognized refugees and stateless persons, and those exempted by law.",
+        "source": "https://chambers.com/articles/new-rules-on-the-issuance-of-alien-employment-permits-to-foreign-nationals-in-the-philippines",
+        "as_of": "2025-03-10",
+        "uncertain": true,
+        "note": "List from a law-firm summary; DOLE pages could not be read. Readers should confirm their own case with the Bureau of Local Employment."
+      },
+      {
+        "topic": "AEP and the 9(g) work visa",
+        "text": "The AEP comes first; the employee then applies to the Bureau of Immigration for a 9(g) pre-arranged employment visa (or converts to it after arrival). While the AEP and 9(g) are pending, a Provisional Work Permit lets the person start work for up to six months.",
+        "source": "https://immigration.gov.ph/wp-content/uploads/2026/08/BI-CC2026-1stEdition.pdf",
+        "as_of": "2026-08",
+        "also_see": [
+          "https://immigration.gov.ph/pre-4-arranged-employment-visa-9g/"
+        ]
+      },
+      {
+        "topic": "Temporary relief on AEP cards (2026)",
+        "text": "In September 2026 BI approved, as a temporary measure, accepting the DOLE official receipt as proof that an AEP application was filed, so 9(g) conversions and extensions can be lodged before the AEP card is released. It covers DOLE filings dated on or after 3 August 2026.",
+        "source": "https://www.bakermckenzie.com/en/insight/publications/2026/09/philippines-bi-temporarily-accepts-aep-proof-of-filing-for-visas",
+        "as_of": "2026-09-08",
+        "uncertain": true,
+        "note": "Reported by a law firm citing a BI Note with Recommendation; no BI web page found. Check with BI whether it is still in force."
+      },
+      {
+        "topic": "Short engagements: Special Work Permit",
+        "text": "Foreigners on a tourist visa or visa-free entry who will work for a short time outside an employment arrangement (for example a consultant, trainer, performer or athlete) get a Special Work Permit from BI, for up to six months.",
+        "source": "https://immigration.gov.ph/wp-content/uploads/2026/08/BI-CC2026-1stEdition.pdf",
+        "as_of": "2026-08",
+        "also_see": [
+          "https://immigration.gov.ph/special-work-permit-commercial/",
+          "https://immigration.gov.ph/special-work-permit-artists-and-athletes/"
+        ]
+      },
+      {
+        "topic": "Retirees and investors",
+        "text": "The PRA lists exemption from separate work or student visas and permits among SRRV benefits.",
+        "source": "https://pra.gov.ph/SRRVisa",
+        "as_of": "2026-12-01",
+        "uncertain": true,
+        "note": "Whether an SRRV holder taking a local job still needs a DOLE AEP or certificate of exemption is not stated on the PRA page."
+      },
+      {
+        "topic": "Remote workers employed abroad",
+        "text": "There is no working visa yet for people who live in the Philippines while working online for a foreign employer. The Digital Nomad Visa created by Executive Order No. 86 (April 2025) is meant for them but had no implementing guidelines as of 1 December 2026. No official BI or DOLE page addresses whether remote work for a foreign employer is allowed during a tourist stay.",
+        "source": "https://www.officialgazette.gov.ph/downloads/2025/04apr/20250424-EO-86-FRM.pdf",
+        "as_of": "2025-04-24",
+        "also_see": [
+          "https://evisa.gov.ph/page/policy"
+        ],
+        "uncertain": true,
+        "note": "Guides should not tell readers that remote work on a tourist stay is allowed or banned; they should say the rules are unsettled and point to BI."
+      }
+    ]
+  },
+  "practical": {
+    "facts": [
+      {
+        "topic": "Emergency number",
+        "text": "Dial 911 for police, fire and medical emergencies anywhere in the Philippines. Calls are free. The number replaced the old Patrol 117 line under Executive Order No. 56 of 2018.",
+        "source": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/5/83090",
+        "as_of": "2018-05-25"
+      },
+      {
+        "topic": "Tourist assistance hotline",
+        "text": "The Department of Tourism runs a 24-hour Tourist Assistance Call Center on 151-TOUR (151-8687), with email at touristassistance@tourism.gov.ph and web chat. It answers questions on accredited businesses and advisories, helps in emergencies and refers cases to other agencies. Korean and Mandarin speakers were added in 2025.",
+        "source": "https://beta.tourism.gov.ph/news_and_updates/dot-launches-tourist-assistance-call-center/",
+        "as_of": "2023-10-02",
+        "uncertain": true,
+        "note": "The DOT pages describing the center could not be opened (the old DOT news site no longer resolves and the new site does not show the hotline). Details come from search results of DOT, PIA and PNA pages from 2023 to 2025. The 151 short code was announced for PLDT and Smart lines; a mobile number (+63 954 253 3215) appears in 2025 DOT releases."
+      },
+      {
+        "topic": "Bureau of Immigration contacts",
+        "text": "BI direct line (+632) 8524 3769 and trunk line (+632) 8465 2400; e-Services help line 8841 9650.",
+        "source": "https://immigration.gov.ph/advisory-etravel-registration/",
+        "as_of": "2026-10-05",
+        "also_see": [
+          "https://e-services.immigration.gov.ph/"
+        ]
+      },
+      {
+        "topic": "SIM registration for tourists",
+        "text": "Every SIM must be registered before it works. Tourists register with their passport, proof of an address in the Philippines (a hotel booking works) and a return ticket or other ticket showing the departure date. Registration is free.",
+        "source": "https://www.officialgazette.gov.ph/downloads/2022/10oct/20221010-RA-11934-FRM.pdf",
+        "as_of": "2022-10-10"
+      },
+      {
+        "topic": "How long a tourist SIM lasts",
+        "text": "A SIM registered by a tourist is valid for 30 days and is then switched off automatically. The NTC rules allow it to be kept longer with an approved visa extension.",
+        "source": "https://www.officialgazette.gov.ph/downloads/2022/10oct/20221010-RA-11934-FRM.pdf",
+        "as_of": "2022-10-10",
+        "uncertain": true,
+        "note": "The 30-day limit is in the law itself. The extension with a visa extension comes from the NTC implementing rules (Memorandum Circular 001-12-2022), seen only in secondary reports because ntc.gov.ph blocked access."
+      },
+      {
+        "topic": "SIM registration for other visa holders",
+        "text": "Foreigners on other visas register with their passport, proof of address, and an AEP, ACR I-Card, school ID or other relevant document. Their SIMs are not limited to 30 days.",
+        "source": "https://www.officialgazette.gov.ph/downloads/2022/10oct/20221010-RA-11934-FRM.pdf",
+        "as_of": "2022-10-10"
+      },
+      {
+        "topic": "Carrying Philippine pesos",
+        "text": "There is a per-person limit on Philippine pesos that can be carried into or out of the country. Above it you need written authorization from the Bangko Sentral ng Pilipinas obtained before you travel, and you must declare the whole amount to Customs. The BSP grants this only for numismatic collections, currency awareness (museums, exhibits) and testing of money-counting machines, and does not issue it on arrival or after a seizure. Excess pesos carried without it are confiscated. The rule covers banknotes, coins, checks and other peso instruments.",
+        "source": "https://customs.gov.ph/boc-reiterates-existing-rules-on-currency-declaration-for-travelers/",
+        "as_of": "2026-03-02",
+        "also_see": [
+          "https://customs.gov.ph/boc-and-dict-to-implement-one-qr-code-in-the-e-travel-system-for-all-airports-by-10-may-2024-reiterates-strict-implementation-of-bsp-rules-in-bringing-in-or-taking-out-of-currencies/"
+        ]
+      },
+      {
+        "topic": "Carrying foreign currency",
+        "text": "Foreign cash can be brought in or taken out freely, but if the total is above a set threshold you must declare the full amount to Customs on arrival or departure, either in eTravel before the trip or at a Customs counter. Not declaring, or declaring falsely, leads to confiscation.",
+        "source": "https://customs.gov.ph/boc-reiterates-existing-rules-on-currency-declaration-for-travelers/",
+        "as_of": "2026-03-02",
+        "also_see": [
+          "https://customs.gov.ph/boc-and-dict-to-implement-one-qr-code-in-the-e-travel-system-for-all-airports-by-10-may-2024-reiterates-strict-implementation-of-bsp-rules-in-bringing-in-or-taking-out-of-currencies/"
+        ]
+      }
+    ]
+  }
+}

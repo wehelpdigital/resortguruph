@@ -76,6 +76,7 @@
                 <li><a href="{{ route('home') }}">Home</a></li>
                 <li><a href="{{ route('destinations.index') }}">All destinations</a></li>
                 <li><a href="{{ route('blog.index') }}">Blog</a></li>
+                <li><a href="{{ route('travel.index') }}">Travel Essentials</a></li>
                 <li><a href="{{ route('partner-directory') }}">Partner Directory</a></li>
                 <li><a href="{{ route('create-your-adventure') }}">Create Your Adventure</a></li>
             </ul>
