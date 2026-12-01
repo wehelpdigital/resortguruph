@@ -31,7 +31,7 @@
         <p class="mt-1 text-sm text-slate-600">{{ $traveler ? 'Your trips and saved places in one place.' : 'Your resorts, listings, Gold Points and trips at a glance.' }}</p>
     </div>
     <div class="flex flex-wrap gap-2">
-        <a href="{{ route('dashboard.trips.index') }}" class="d-btn d-btn--ghost">Plan a trip</a>
+        <a href="{{ route('dashboard.trips.create') }}" class="d-btn d-btn--ghost">Plan a trip</a>
         @unless($traveler)<a href="{{ route('dashboard.resorts.create') }}" class="d-btn d-btn--coral">Add a resort</a>@endunless
     </div>
 </div>
@@ -62,7 +62,7 @@
             @if($trips->isEmpty())
                 <div class="mt-4 rounded-xl bg-sand-100 border border-sand-200 p-5 text-sm text-ink-900">
                     <p class="font-semibold">Start your first trip</p>
-                    <p class="mt-1 text-slate-600">Open a town guide and tap <strong>Save</strong> on the places you like, or <a href="{{ route('dashboard.trips.index') }}" class="font-semibold text-coral-600 hover:underline">create a trip</a> and search from there.</p>
+                    <p class="mt-1 text-slate-600">Open a town guide and tap <strong>Save</strong> on the places you like, or let the <a href="{{ route('dashboard.trips.create') }}" class="font-semibold text-coral-600 hover:underline">trip builder</a> suggest places that fit your days.</p>
                 </div>
             @else
                 <div class="mt-4 grid gap-3 sm:grid-cols-2">

@@ -1,8 +1,9 @@
 @php
+    $pt = ($points ?? [])[$it->id] ?? null;
     $kindLabel = \App\Models\RgTripItem::KINDS[$it->kind] ?? 'Place';
     $tone = ['place' => 'bg-brand-50 text-brand-700', 'guide' => 'bg-indigo-50 text-indigo-700', 'food' => 'bg-amber-50 text-amber-800', 'stay' => 'bg-emerald-50 text-emerald-700', 'festival' => 'bg-rose-50 text-rose-700', 'note' => 'bg-slate-100 text-slate-600'][$it->kind] ?? 'bg-slate-100 text-slate-600';
 @endphp
-<li class="rounded-xl border border-slate-200 bg-white p-2.5 flex gap-3 items-start hover:border-slate-300" data-item="{{ $it->id }}" data-map="{{ $it->kind === 'note' ? '' : $it->mapQuery() }}"
+<li class="rounded-xl border border-slate-200 bg-white p-2.5 flex gap-3 items-start hover:border-slate-300" data-item="{{ $it->id }}" data-map="{{ $it->kind === 'note' ? '' : $it->mapQuery() }}" data-kind="{{ $it->kind }}" data-ll="{{ $pt ? implode(',', $pt['ll']) : '' }}" data-isl="{{ $pt['i'] ?? '' }}" data-visit="{{ $pt['visit'] ?? 0 }}" data-town="{{ $pt['place'] ?? '' }}"
     data-update="{{ route('dashboard.trips.items.update', [$trip, $it]) }}" data-delete="{{ route('dashboard.trips.items.destroy', [$trip, $it]) }}">
     <span class="cursor-grab active:cursor-grabbing text-slate-300 hover:text-slate-500 pt-5 select-none" data-handle title="Drag to move" aria-hidden="true">
         <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="6" r="1.6"/><circle cx="15" cy="6" r="1.6"/><circle cx="9" cy="12" r="1.6"/><circle cx="15" cy="12" r="1.6"/><circle cx="9" cy="18" r="1.6"/><circle cx="15" cy="18" r="1.6"/></svg>
@@ -13,14 +14,16 @@
         @endif
     </span>
     <div class="min-w-0 flex-1">
+        <p class="tp-leg" data-leg hidden></p>
         <div class="flex flex-wrap items-center gap-2">
             <input value="{{ $it->time_label }}" placeholder="Time" maxlength="40" data-field="time_label" class="w-24 rounded-md border-transparent hover:border-slate-200 focus:border-brand-400 px-1.5 py-0.5 text-xs font-semibold text-coral-600 placeholder:text-slate-300 placeholder:font-normal">
             <span class="rounded-full px-2 py-0.5 text-[.68rem] font-bold {{ $tone }}">{{ $kindLabel }}</span>
         </div>
         <p class="mt-0.5 font-semibold text-ink-900 leading-snug">{{ $it->title }}</p>
         @if($it->place || $it->province)<p class="text-xs text-slate-500">{{ implode(', ', array_filter([$it->place, $it->province])) }}</p>@endif
-        <details class="mt-1 group/n" @if($it->note) open @endif>
-            <summary class="text-xs font-semibold text-slate-500 hover:text-ink-900 cursor-pointer list-none">{{ $it->note ? 'Note' : '+ Add a note' }}</summary>
+        @if(in_array($it->kind, ['food', 'festival'], true) && $it->note)<p class="mt-0.5 text-xs text-amber-800">{{ $it->note }}</p>@endif
+        <details class="mt-1 group/n" @if($it->note && !in_array($it->kind, ['food', 'festival'], true)) open @endif>
+            <summary class="text-xs font-semibold text-slate-500 hover:text-ink-900 cursor-pointer list-none">{{ $it->note ? (in_array($it->kind, ['food', 'festival'], true) ? 'Edit note' : 'Note') : '+ Add a note' }}</summary>
             <textarea rows="2" maxlength="1000" data-field="note" class="mt-1 w-full rounded-lg border-slate-200 text-sm" placeholder="Tickets, timing, who to call">{{ $it->note }}</textarea>
         </details>
         <div class="mt-1 flex flex-wrap gap-3 text-xs font-semibold">

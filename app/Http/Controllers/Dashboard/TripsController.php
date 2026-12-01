@@ -7,7 +7,9 @@ use App\Models\RgAuditLog;
 use App\Models\RgTrip;
 use App\Models\RgTripItem;
 use App\Services\TripAi;
+use App\Services\TravelGeo;
 use App\Services\TripPlanner;
+use App\Services\TripRecommender;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\DB;
@@ -35,12 +37,16 @@ class TripsController extends Controller
         return redirect()->route('dashboard.trips.show', $trip)->with('flash', 'Trip created. Search for places on the right and add them to your days.');
     }
 
-    public function show(RgTrip $trip, TripPlanner $planner, TripAi $ai)
+    public function show(RgTrip $trip, TripPlanner $planner, TripAi $ai, TripRecommender $rec)
     {
         $this->mine($trip)->load('items');
+        $points = $rec->pointsFor($trip);
         return view('dashboard.trips.show', [
             'trip' => $trip,
             'byDay' => $trip->itemsByDay(),
+            'points' => $points,
+            'live' => $rec->liveGeo($trip, $points),
+            'province' => $rec->provinceOf($trip),
             'suggestions' => $planner->suggestions($trip, 8),
             'aiEnabled' => $ai->enabled(),
             'aiLeft' => $ai->enabled() ? $ai->remainingToday(Auth::user()) : 0,
@@ -77,10 +83,18 @@ class TripsController extends Controller
     public function addItem(Request $request, RgTrip $trip)
     {
         $this->mine($trip);
+        // a recommendation card sends its key; the server rebuilds the item from our own data
+        if ($request->filled('rec_key')) {
+            $d = $request->validate(['rec_key' => 'string|max:20', 'rec_prov' => 'required|string|max:80']);
+            $payload = app(TripRecommender::class)->itemsFromKeys($d['rec_prov'], [$d['rec_key']])[0] ?? null;
+            abort_unless($payload, 404);
+            $request->replace($payload + ['day' => (int) $request->input('day', 0)]);
+        }
         $item = $this->createItem($trip, $request);
         $trip->touch();
+        $points = app(TripRecommender::class)->pointsFor($trip->load('items'));
         return $request->expectsJson()
-            ? response()->json(['ok' => true, 'item' => $this->itemJson($item), 'html' => view('dashboard.trips.item', ['it' => $item, 'trip' => $trip])->render()])
+            ? response()->json(['ok' => true, 'item' => $this->itemJson($item), 'html' => view('dashboard.trips.item', ['it' => $item, 'trip' => $trip, 'points' => $points])->render()])
             : back()->with('flash', '"' . $item->title . '" added.');
     }
 
@@ -127,12 +141,100 @@ class TripsController extends Controller
         return response()->json(['ok' => true]);
     }
 
-    public function arrange(Request $request, RgTrip $trip, TripPlanner $planner)
+    public function arrange(Request $request, RgTrip $trip, TripPlanner $planner, TripRecommender $rec)
     {
         $this->mine($trip)->load('items');
         if ($trip->items->where('kind', '!=', 'note')->isEmpty()) return back()->withErrors(['trip' => 'Add a few places first.']);
-        $planner->arrange($trip);
-        return back()->with('flash', 'Arranged into days by town. Drag anything to fine-tune it.');
+        $res = $rec->arrangeTrip($trip);
+        if ($res === null) {
+            $planner->arrange($trip);
+            return back()->with('flash', 'Arranged into days by town. Drag anything to fine-tune it.');
+        }
+        return back()->with('flash', $this->arrangedMessage($res, $trip->days));
+    }
+
+    private function arrangedMessage(array $res, int $days): string
+    {
+        $msg = 'Arranged by travel time from where you stay.';
+        if ($res['overflow'] > 0) {
+            $msg .= ' ' . $res['overflow'] . ' ' . ($res['overflow'] === 1 ? 'place did' : 'places did') . ' not fit in ' . $days . ' ' . ($days === 1 ? 'day' : 'days')
+                . ' and went back to Ideas. The whole list needs about ' . $res['need'] . ' days.';
+        }
+        return $msg . ' Drag anything to fine-tune it.';
+    }
+
+    // ------------------------------------------------------------------ the trip builder
+
+    /** The animated builder: destination, days and pace, interests, then recommended places that fit. */
+    public function create(TripRecommender $rec)
+    {
+        return view('dashboard.trips.create', [
+            'destinations' => $rec->destinations(),
+            'interests' => RgTrip::INTERESTS,
+        ]);
+    }
+
+    public function recommend(Request $request, TripRecommender $rec, TravelGeo $geo)
+    {
+        $d = $this->planInput($request, $geo);
+        $exclude = [];
+        if ($request->filled('trip')) {
+            $trip = $this->mine(RgTrip::findOrFail((int) $request->query('trip')))->load('items');
+            foreach ($trip->items as $it) {
+                if ($it->source_type === 'spot') $exclude[] = 's' . $it->source_id;
+                if ($it->source_type === 'fiesta') $exclude[] = 'e' . $it->source_id;
+                if ($it->source_type === 'resort') $exclude[] = 'r' . $it->source_id;
+                if ($it->kind === 'food') $exclude[] = 'f' . substr(md5($d['prov'] . '|' . $it->title), 0, 10);
+            }
+        }
+        return response()->json($rec->recommend($d['prov'], $d['base'] ?? null, $d['days'], $d['pace'] ?? 'balanced', $d['interests'] ?? [], $d['month'] ?? null, $exclude));
+    }
+
+    public function fit(Request $request, TripRecommender $rec, TravelGeo $geo)
+    {
+        $d = $this->planInput($request, $geo) + $request->validate(['keys' => 'array|max:120', 'keys.*' => 'string|max:20']);
+        return response()->json($rec->fit($d['prov'], $d['base'] ?? null, $d['days'], $d['pace'] ?? 'balanced', $d['keys'] ?? []));
+    }
+
+    /** Create the trip from the builder: the chosen places, arranged into days. */
+    public function storePlan(Request $request, TripRecommender $rec, TravelGeo $geo)
+    {
+        $d = $this->planInput($request, $geo) + $request->validate([
+            'keys' => 'required|array|min:1|max:120', 'keys.*' => 'string|max:20',
+            'title' => 'nullable|string|max:160', 'start_date' => 'nullable|date', 'travelers' => 'nullable|string|max:60',
+        ]);
+        $base = !empty($d['base']) ? $geo->town($d['prov'], $d['base']) : null;
+        $items = $rec->itemsFromKeys($d['prov'], $d['keys']);
+        if (!$items) return response()->json(['message' => 'Pick at least one place.'], 422);
+
+        $trip = DB::transaction(function () use ($d, $base, $items) {
+            $trip = RgTrip::create([
+                'owner_id' => Auth::id(),
+                'title' => trim((string) ($d['title'] ?? '')) ?: $d['days'] . ' ' . ($d['days'] === 1 ? 'day' : 'days') . ' in ' . $d['prov'],
+                'destination' => $d['prov'], 'base_place' => $base['n'] ?? null,
+                'start_date' => $d['start_date'] ?? null, 'days' => $d['days'], 'travelers' => $d['travelers'] ?? null,
+                'pace' => $d['pace'] ?? 'balanced', 'interests' => $d['interests'] ?? [],
+            ]);
+            foreach ($items as $i => $it) RgTripItem::create($it + ['trip_id' => $trip->id, 'day' => 0, 'position' => $i + 1]);
+            return $trip;
+        });
+        $res = $rec->arrangeTrip($trip);
+        RgAuditLog::record('trip_created', ['target_type' => 'trip', 'target_id' => $trip->id]);
+        session()->flash('flash', 'Your trip is ready. ' . ($res ? $this->arrangedMessage($res, $trip->days) : ''));
+        return response()->json(['ok' => true, 'redirect' => route('dashboard.trips.show', $trip)]);
+    }
+
+    private function planInput(Request $request, TravelGeo $geo): array
+    {
+        $d = $request->validate([
+            'prov' => 'required|string|max:80', 'base' => 'nullable|string|max:120',
+            'days' => 'required|integer|min:1|max:30', 'pace' => 'nullable|in:' . implode(',', array_keys(RgTrip::PACES)),
+            'interests' => 'nullable|array', 'interests.*' => 'in:' . implode(',', array_keys(RgTrip::INTERESTS)),
+            'month' => 'nullable|integer|min:1|max:12',
+        ]);
+        abort_unless(in_array($d['prov'], $geo->provinces(), true), 404);
+        $d['days'] = (int) $d['days'];
+        return $d;
     }
 
     public function ai(Request $request, RgTrip $trip, TripPlanner $planner, TripAi $ai)

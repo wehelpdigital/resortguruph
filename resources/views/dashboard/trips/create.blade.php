@@ -1,0 +1,216 @@
+@extends('layouts.dashboard')
+@section('title', 'Plan a new trip')
+@section('heading', 'Plan a new trip')
+
+@push('head')
+@include('dashboard.trips.builder-styles')
+@endpush
+
+@section('content')
+@php
+    $regions = array_values(array_unique(array_column($destinations, 'region')));
+    $order = ['North Luzon', 'Near Manila', 'Bicol', 'Palawan and Mindoro', 'Visayas', 'Mindanao'];
+    usort($regions, fn ($a, $b) => array_search($a, $order) <=> array_search($b, $order));
+    $interestIcons = [
+        'beaches' => '<path d="M2 17c2 0 2-1.5 4-1.5S8 17 10 17s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/><path d="M2 21c2 0 2-1.5 4-1.5S8 21 10 21s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/><circle cx="16" cy="7" r="3"/>',
+        'nature' => '<path d="M3 20h18"/><path d="M5 20l5-9 3 5 2-3 4 7"/><path d="M14 6a2 2 0 1 0 4 0 2 2 0 0 0-4 0"/>',
+        'heritage' => '<path d="M3 21h18M5 21V10M19 21V10M9 21v-7M15 21v-7"/><path d="M2 10l10-6 10 6z"/>',
+        'food' => '<path d="M3 11h18a9 9 0 0 1-18 0z"/><path d="M8 7c0-1.5 1-1.5 1-3M12 7c0-1.5 1-1.5 1-3M16 7c0-1.5 1-1.5 1-3"/>',
+        'culture' => '<path d="M4 4h16v6a8 8 0 0 1-16 0z"/><path d="M9 9h.01M15 9h.01"/><path d="M9 13c1.5 1.5 4.5 1.5 6 0"/>',
+        'diving' => '<path d="M2 12c3-3 6-3 9 0s6 3 9 0"/><path d="M16 8l3-3M19 8V5h-3"/><circle cx="7" cy="17" r="1.5"/><circle cx="12" cy="19" r="1"/>',
+        'family' => '<circle cx="8" cy="6" r="2.5"/><circle cx="17" cy="9" r="2"/><path d="M4 21v-5a4 4 0 0 1 8 0v5M14 21v-4a3 3 0 0 1 6 0v4"/>',
+        'budget' => '<rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/><circle cx="16" cy="14.5" r="1.5"/>',
+    ];
+    $interestLines = [
+        'beaches' => 'Sand, coves and island hops', 'nature' => 'Falls, hikes, caves and lakes', 'heritage' => 'Old churches, houses and museums',
+        'food' => 'Local dishes and markets', 'culture' => 'Festivals and living traditions', 'diving' => 'Reefs, snorkeling and dives',
+        'family' => 'Easy, safe, fun for kids', 'budget' => 'Free or low-cost sights',
+    ];
+@endphp
+
+<div class="tw" data-tw
+     data-recommend="{{ route('dashboard.trips.plan.recommend') }}"
+     data-fit="{{ route('dashboard.trips.plan.fit') }}"
+     data-store="{{ route('dashboard.trips.plan.store') }}">
+
+    {{-- progress --}}
+    <nav class="tw-progress" aria-label="Trip builder steps">
+        <ol>
+            @foreach(['Destination', 'Days and pace', 'Interests', 'Your places'] as $i => $label)
+                <li data-step-dot="{{ $i + 1 }}" class="{{ $i === 0 ? 'is-on' : '' }}"><span class="tw-progress__n">{{ $i + 1 }}</span><span class="tw-progress__label">{{ $label }}</span></li>
+            @endforeach
+        </ol>
+        <div class="tw-progress__bar"><span data-progress style="width: 12%"></span></div>
+    </nav>
+
+    {{-- ============ 1. destination ============ --}}
+    <section class="tw-step is-active" data-step="1">
+        <header class="tw-head">
+            <p class="tw-eyebrow">Step 1 of 4</p>
+            <h2 class="tw-title">Where are you headed?</h2>
+            <p class="tw-lede">Pick a province. Every place we suggest has a checked photo, and we work out the travel time between stops so your days stay realistic.</p>
+        </header>
+        @if($destinations)
+            <div class="tw-chips" role="group" aria-label="Filter by region">
+                <button type="button" class="tw-chip is-on" data-region="">All</button>
+                @foreach($regions as $r)<button type="button" class="tw-chip" data-region="{{ $r }}">{{ $r }}</button>@endforeach
+            </div>
+            <div class="tw-dests">
+                @foreach($destinations as $i => $d)
+                    <button type="button" class="tw-dest" data-dest="{{ $d['p'] }}" data-region-of="{{ $d['region'] }}" style="--i: {{ $i }}" aria-pressed="false">
+                        <img src="{{ $d['cover'] }}" alt="" loading="{{ $i < 8 ? 'eager' : 'lazy' }}">
+                        <span class="tw-dest__shade"></span>
+                        <span class="tw-dest__region">{{ $d['region'] }}</span>
+                        <span class="tw-dest__body">
+                            <strong>{{ $d['p'] }}</strong>
+                            <span>{{ $d['n'] }} places · {{ $d['towns'] }} {{ $d['towns'] === 1 ? 'town' : 'towns' }}</span>
+                        </span>
+                        <span class="tw-tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+                    </button>
+                @endforeach
+            </div>
+        @else
+            <p class="d-card p-6 text-slate-600">Destinations are still being prepared. Start a blank trip from <a class="text-brand-700 font-semibold underline" href="{{ route('dashboard.trips.index') }}">My trips</a> for now.</p>
+        @endif
+    </section>
+
+    {{-- ============ 2. days and pace ============ --}}
+    <section class="tw-step" data-step="2" hidden>
+        <header class="tw-head">
+            <p class="tw-eyebrow">Step 2 of 4 · <span data-dest-name></span></p>
+            <h2 class="tw-title">How long, and how fast?</h2>
+            <p class="tw-lede">The number of days and your pace decide how many places fit. Travel time between towns counts too.</p>
+        </header>
+        <div class="tw-grid2">
+            <div class="tw-panel">
+                <h3 class="tw-h3">Days</h3>
+                <div class="tw-stepper">
+                    <button type="button" class="tw-stepper__btn" data-days-step="-1" aria-label="One day less"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+                    <output class="tw-stepper__n" data-days aria-live="polite">3</output>
+                    <button type="button" class="tw-stepper__btn" data-days-step="1" aria-label="One day more"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+                </div>
+                <div class="tw-quick">
+                    @foreach([2, 3, 4, 5, 7] as $n)<button type="button" class="tw-chip tw-chip--sm" data-days-set="{{ $n }}">{{ $n }} days</button>@endforeach
+                </div>
+                <h3 class="tw-h3 mt-6">When</h3>
+                <div class="tw-when">
+                    <input type="date" data-date min="{{ now()->toDateString() }}" class="tw-input" aria-label="Start date">
+                    <label class="tw-toggle"><input type="checkbox" data-flexible checked><span>Not sure yet</span></label>
+                </div>
+                <p class="tw-hint">With a date, we also show festivals happening that month.</p>
+            </div>
+            <div class="tw-panel">
+                <h3 class="tw-h3">Who is going</h3>
+                <div class="tw-opts tw-opts--4">
+                    @foreach([
+                        'Solo' => '<circle cx="12" cy="7" r="3"/><path d="M6 21v-3a6 6 0 0 1 12 0v3"/>',
+                        'Couple' => '<circle cx="8.5" cy="7" r="2.6"/><circle cx="15.5" cy="7" r="2.6"/><path d="M3.5 20v-2.5a5 5 0 0 1 10 0V20M10.5 20v-2.5a5 5 0 0 1 10 0V20"/>',
+                        'Friends' => '<circle cx="6" cy="8" r="2.2"/><circle cx="12" cy="6.5" r="2.4"/><circle cx="18" cy="8" r="2.2"/><path d="M2.5 19v-1.5a3.5 3.5 0 0 1 7 0V19M8 19v-2a4 4 0 0 1 8 0v2M14.5 19v-1.5a3.5 3.5 0 0 1 7 0V19"/>',
+                        'Family with kids' => '<circle cx="8" cy="6" r="2.5"/><circle cx="17" cy="10" r="1.8"/><path d="M4 21v-5a4 4 0 0 1 8 0v5M14.5 21v-3.5a2.5 2.5 0 0 1 5 0V21"/>',
+                    ] as $label => $icon)
+                        <button type="button" class="tw-opt" data-who="{{ $label }}" aria-pressed="false">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">{!! $icon !!}</svg><span>{{ $label }}</span>
+                        </button>
+                    @endforeach
+                </div>
+                <h3 class="tw-h3 mt-6">Pace</h3>
+                <div class="tw-opts tw-opts--3">
+                    @foreach([
+                        'relaxed' => ['Relaxed', 'Late starts, 2 to 3 stops a day', '<path d="M4 10h13v4a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3c0 1.5 1 1.5 1 3M12 3c0 1.5 1 1.5 1 3"/>'],
+                        'balanced' => ['Balanced', 'A full day, 3 to 4 stops', '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>'],
+                        'packed' => ['Packed', 'Early to late, up to 5 stops', '<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>'],
+                    ] as $k => [$label, $line, $icon])
+                        <button type="button" class="tw-opt tw-opt--pace" data-pace="{{ $k }}" aria-pressed="{{ $k === 'balanced' ? 'true' : 'false' }}">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">{!! $icon !!}</svg><span>{{ $label }}</span><small>{{ $line }}</small>
+                        </button>
+                    @endforeach
+                </div>
+            </div>
+        </div>
+    </section>
+
+    {{-- ============ 3. interests ============ --}}
+    <section class="tw-step" data-step="3" hidden>
+        <header class="tw-head">
+            <p class="tw-eyebrow">Step 3 of 4 · <span data-dest-name></span></p>
+            <h2 class="tw-title">What do you love doing?</h2>
+            <p class="tw-lede">Pick as many as you like. We take turns between them so one does not crowd out the rest.</p>
+        </header>
+        <div class="tw-interests">
+            @foreach($interests as $k => $label)
+                <button type="button" class="tw-int" data-int="{{ $k }}" aria-pressed="false" style="--i: {{ $loop->index }}">
+                    <span class="tw-int__icon"><svg viewBox="0 0 24 24" aria-hidden="true">{!! $interestIcons[$k] ?? '' !!}</svg></span>
+                    <strong>{{ $label }}</strong>
+                    <small>{{ $interestLines[$k] ?? '' }}</small>
+                    <span class="tw-tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+                </button>
+            @endforeach
+        </div>
+    </section>
+
+    {{-- ============ 4. places ============ --}}
+    <section class="tw-step" data-step="4" hidden>
+        <header class="tw-head tw-head--row">
+            <div>
+                <p class="tw-eyebrow">Step 4 of 4 · <span data-dest-name></span></p>
+                <h2 class="tw-title"><span data-pick-count>Your places</span></h2>
+                <p class="tw-lede" data-pick-lede>We picked places that fit your days. Add or remove anything; the bar below keeps track of the time.</p>
+            </div>
+            <label class="tw-name">
+                <span>Trip name</span>
+                <input type="text" maxlength="160" data-title class="tw-input" placeholder="My trip">
+            </label>
+        </header>
+
+        <div class="tw-base" data-base-wrap hidden>
+            <span class="tw-base__label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>You stay in</span>
+            <div class="tw-base__chips" data-bases></div>
+        </div>
+
+        <div class="tw-tabs" data-tabs role="tablist" aria-label="Show"></div>
+
+        <div data-results aria-live="polite">
+            <div class="tw-skel">
+                @for($i = 0; $i < 6; $i++)<div class="tw-skel__card" style="--i: {{ $i }}"><span></span><i></i><i></i><i></i></div>@endfor
+            </div>
+        </div>
+    </section>
+
+    {{-- ============ action bar ============ --}}
+    <div class="tw-dock" data-dock>
+        <div class="tw-dock__in">
+            <button type="button" class="tw-back" data-back hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg><span>Back</span></button>
+
+            <div class="tw-fit" data-fit-wrap hidden>
+                <div class="tw-fit__segs" data-segs></div>
+                <p class="tw-fit__msg" data-fit-msg>Working out your days...</p>
+            </div>
+            <p class="tw-dock__hint" data-hint>Choose a destination to start.</p>
+
+            <div class="tw-dock__go">
+                <button type="button" class="tw-ghost" data-days-open hidden>See the days</button>
+                <button type="button" class="tw-next" data-next disabled><span data-next-label>Next</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+            </div>
+        </div>
+        <div class="tw-days" data-days-panel hidden></div>
+    </div>
+
+    {{-- building overlay --}}
+    <div class="tw-build" data-build hidden>
+        <div class="tw-build__card">
+            <svg class="tw-build__route" viewBox="0 0 240 90" aria-hidden="true">
+                <path class="tw-build__path" d="M10 70 C 50 10, 80 10, 110 45 S 170 85, 230 20"/>
+                <circle class="tw-build__pin tw-build__pin--a" cx="10" cy="70" r="6"/>
+                <circle class="tw-build__pin tw-build__pin--b" cx="110" cy="45" r="6"/>
+                <circle class="tw-build__pin tw-build__pin--c" cx="230" cy="20" r="6"/>
+            </svg>
+            <p class="tw-build__title">Building your days</p>
+            <p class="tw-build__step" data-build-step>Placing your stops by town</p>
+        </div>
+    </div>
+</div>
+@endsection
+
+@push('scripts')
+@include('dashboard.trips.builder-script')
+@endpush

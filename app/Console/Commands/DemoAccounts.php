@@ -7,6 +7,7 @@ use App\Models\RgOwner;
 use App\Models\RgTrip;
 use App\Models\RgTripItem;
 use App\Services\TripPlanner;
+use App\Services\TripRecommender;
 use App\Support\DemoLogins;
 use Illuminate\Console\Command;
 use Illuminate\Support\Facades\DB;
@@ -81,7 +82,7 @@ class DemoAccounts extends Command
             if (!$owner || $owner->trips()->exists()) continue;
             foreach ($trips as $t) {
                 $trip = RgTrip::create([
-                    'owner_id' => $owner->id, 'title' => $t['title'], 'days' => $t['days'], 'travelers' => $t['travelers'],
+                    'owner_id' => $owner->id, 'title' => $t['title'], 'destination' => $t['province'], 'days' => $t['days'], 'travelers' => $t['travelers'],
                     'pace' => $t['pace'], 'interests' => $t['interests'], 'is_public' => $t['public'],
                     'start_date' => $t['start'] ? now()->addDays($t['start'])->toDateString() : null,
                 ]);
@@ -101,7 +102,7 @@ class DemoAccounts extends Command
                 if (!empty($t['note'])) {
                     RgTripItem::create(['trip_id' => $trip->id, 'day' => 1, 'position' => 0, 'kind' => 'note', 'title' => $t['note']]);
                 }
-                if ($t['arrange']) $planner->arrange($trip->fresh());
+                if ($t['arrange'] && !app(TripRecommender::class)->arrangeTrip($trip->fresh())) $planner->arrange($trip->fresh());
                 $this->line("trip      {$email}: {$t['title']} ({$added} places)");
             }
         }

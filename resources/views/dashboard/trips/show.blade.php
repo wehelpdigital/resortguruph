@@ -29,8 +29,8 @@
                 Trip details
             </button>
             <form action="{{ route('dashboard.trips.arrange', $trip) }}" method="POST">@csrf
-                <button class="d-btn d-btn--ink" title="Groups your places by town and spreads them over the days">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h12M3 18h6"/></svg>Arrange into days
+                <button class="d-btn d-btn--ink" title="Sorts your places into days by travel time from where you stay" data-arrange-btn>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h12M3 18h6"/></svg>Arrange by travel time
                 </button>
             </form>
             @if($aiEnabled)
@@ -90,14 +90,16 @@
                             <p class="text-xs text-slate-500">Places you saved that are not on a day yet. Drag them into a day.</p>
                         @else
                             <h3 class="font-extrabold text-ink-900">Day {{ $d }}@if($date) <span class="font-semibold text-slate-500 text-sm">· {{ $date->format('D, M j') }}</span>@endif @if(!empty($dp['title']))<span class="text-coral-600"> · {{ $dp['title'] }}</span>@endif</h3>
-                            @if(!empty($dp['summary']))<p class="mt-1 text-sm text-slate-600 leading-relaxed">{{ $dp['summary'] }}</p>@endif
+                            @if(!empty($dp['summary']) && empty($dp['drive']))<p class="mt-1 text-sm text-slate-600 leading-relaxed">{{ $dp['summary'] }}</p>@endif
+                            <div class="tp-meter" data-meter hidden><div class="tp-meter__bar"><i data-meter-fill></i></div><span data-meter-text></span></div>
+                            @if(!empty($dp['moved']) && !empty($dp['night']))<span class="tp-night"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>Stay overnight in {{ $dp['night'] }}</span>@endif
                         @endif
                     </div>
                     @if($d > 0)<a href="#" class="text-xs font-semibold text-brand-700 hover:underline" data-route-link target="_blank" rel="noopener">Route in Google Maps &rarr;</a>@endif
                 </header>
                 <ol class="p-3 space-y-2 min-h-[3.5rem]" data-day-list="{{ $d }}">
                     @foreach($items as $it)
-                        @include('dashboard.trips.item', ['it' => $it, 'trip' => $trip])
+                        @include('dashboard.trips.item', ['it' => $it, 'trip' => $trip, 'points' => $points])
                     @endforeach
                 </ol>
                 @if($d > 0 && !empty($dp['tips']))
@@ -111,23 +113,30 @@
 
     {{-- ============ sidebar ============ --}}
     <aside class="space-y-5 xl:sticky xl:top-20">
-        <div class="d-card p-5">
-            <h3 class="font-extrabold text-ink-900">Add places</h3>
-            <p class="text-xs text-slate-500 mt-0.5">Search towns, spots, resorts and festivals from our guides.</p>
-            <input type="search" class="mt-3 w-full rounded-xl border-slate-300" placeholder="e.g. Panglao, waterfalls, Sinulog" data-search="{{ route('dashboard.trips.search') }}" autocomplete="off">
-            <div class="mt-3 space-y-2 max-h-[26rem] overflow-y-auto" data-results></div>
-        </div>
-
-        @if($suggestions)
-            <div class="d-card p-5">
-                <h3 class="font-extrabold text-ink-900">More near your stops</h3>
-                <div class="mt-3 space-y-2">
-                    @foreach($suggestions as $s)
-                        @include('dashboard.trips.result', ['r' => $s])
-                    @endforeach
+        @if($province)
+            <div class="d-card p-5 tp-recs" data-recs
+                 data-url="{{ route('dashboard.trips.plan.recommend', array_filter(['prov' => $province, 'base' => $trip->base_place ? \App\Services\TravelGeo::townKey($trip->base_place) : null, 'days' => $trip->days, 'pace' => $trip->pace, 'trip' => $trip->id, 'month' => $trip->start_date?->month])) . collect((array) $trip->interests)->map(fn ($i) => '&interests[]=' . urlencode($i))->implode('') }}"
+                 data-prov="{{ $province }}">
+                <div class="flex items-baseline justify-between gap-2">
+                    <h3 class="font-extrabold text-ink-900">Recommended for this trip</h3>
+                    <span class="text-[.7rem] font-bold text-slate-400 uppercase tracking-wider">{{ $province }}</span>
+                </div>
+                <p class="text-xs text-slate-500 mt-0.5">Checked places, with the travel time from {{ $live['base']['n'] ?? 'where you stay' }}. Added places go to Ideas.</p>
+                <div class="tp-recs__tabs" data-rec-tabs></div>
+                <div class="tp-recs__list" data-rec-list>
+                    @for($i = 0; $i < 4; $i++)<div class="tp-rec tp-rec--skel"><span></span><div><i></i><i></i></div></div>@endfor
                 </div>
             </div>
         @endif
+
+        <details class="d-card p-5 group" @unless($province) open @endunless>
+            <summary class="flex items-center justify-between cursor-pointer list-none">
+                <span><span class="font-extrabold text-ink-900">Search all our guides</span><span class="block text-xs text-slate-500 mt-0.5">Towns, spots, resorts and festivals anywhere</span></span>
+                <svg class="w-4 h-4 text-slate-400 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <input type="search" class="mt-3 w-full rounded-xl border-slate-300" placeholder="e.g. Panglao, waterfalls, Sinulog" data-search="{{ route('dashboard.trips.search') }}" autocomplete="off">
+            <div class="mt-3 space-y-2 max-h-[26rem] overflow-y-auto" data-results></div>
+        </details>
 
         <form class="d-card p-5" data-custom>
             <h3 class="font-extrabold text-ink-900">Add your own</h3>
@@ -162,7 +171,47 @@
 </div>
 
 <template id="tplDays">@for($i = 0; $i <= $trip->days; $i++)<option value="{{ $i }}">{{ $i ? 'Day ' . $i : 'Ideas' }}</option>@endfor</template>
+<script type="application/json" id="tripGeo">{!! json_encode($live, JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP) !!}</script>
 @endsection
+
+@push('head')
+<style>
+    .tp-leg { display: flex; align-items: center; gap: .35rem; margin-bottom: .15rem; font-size: .72rem; font-weight: 700; color: #64748b; }
+    .tp-leg svg { width: .85rem; height: .85rem; }
+    .tp-leg.is-boat { color: #0369a1; }
+    .tp-leg.is-far { color: #c2410c; }
+    .tp-meter { display: flex; align-items: center; gap: .6rem; margin-top: .45rem; font-size: .74rem; font-weight: 700; color: #475569; }
+    .tp-meter__bar { width: 7.5rem; height: .4rem; border-radius: 99px; background: #eef2f6; overflow: hidden; flex: none; }
+    .tp-meter__bar i { display: block; height: 100%; width: 0; border-radius: inherit; background: linear-gradient(90deg, #34d399, #a3e635); transition: width .6s cubic-bezier(.22, 1, .36, 1); }
+    .tp-meter.is-long .tp-meter__bar i { background: linear-gradient(90deg, #fbbf24, #fb923c); }
+    .tp-meter.is-over { color: #b91c1c; }
+    .tp-meter.is-over .tp-meter__bar i { background: linear-gradient(90deg, #f87171, #ef4444); }
+    .tp-night { display: inline-flex; align-items: center; gap: .3rem; margin-top: .45rem; border-radius: 99px; background: #ede9fe; color: #5b21b6; font-size: .72rem; font-weight: 800; padding: .2rem .6rem; }
+    .tp-night svg { width: .85rem; height: .85rem; }
+    .tp-recs__tabs { display: flex; gap: .3rem; margin: .8rem 0 .6rem; overflow-x: auto; scrollbar-width: none; }
+    .tp-recs__tabs button { white-space: nowrap; border-radius: 99px; padding: .3rem .7rem; font-size: .74rem; font-weight: 700; background: #f1f5f9; color: #475569; transition: all .2s; }
+    .tp-recs__tabs button.is-on { background: #0b1b2b; color: #fff; }
+    .tp-recs__list { display: grid; gap: .5rem; max-height: 34rem; overflow-y: auto; padding-right: .15rem; }
+    .tp-rec { display: flex; gap: .7rem; align-items: center; border: 1px solid #e3e9f0; border-radius: .9rem; padding: .45rem; background: #fff; animation: tpIn .45s cubic-bezier(.22, 1, .36, 1) both; animation-delay: calc(var(--i, 0) * 35ms); transition: border-color .2s, transform .25s; }
+    .tp-rec:hover { border-color: #cbd5e1; transform: translateX(2px); }
+    .tp-rec img, .tp-rec > span { width: 3.6rem; height: 3.6rem; border-radius: .65rem; object-fit: cover; flex: none; background: linear-gradient(135deg, #e0f0fa, #fdf3e3); }
+    .tp-rec div { min-width: 0; flex: 1; }
+    .tp-rec strong { display: block; font-size: .84rem; color: #0b1b2b; line-height: 1.25; }
+    .tp-rec small { display: block; font-size: .72rem; color: #64748b; margin-top: .1rem; }
+    .tp-rec button { flex: none; width: 2rem; height: 2rem; border-radius: 99px; display: grid; place-items: center; background: #0b1b2b; color: #fff; transition: all .3s cubic-bezier(.34, 1.56, .64, 1); }
+    .tp-rec button:hover { background: #ef5b3a; transform: scale(1.08); }
+    .tp-rec button svg { width: .95rem; height: .95rem; }
+    .tp-rec.is-added { border-color: #86efac; background: #f0fdf4; }
+    .tp-rec.is-added button { background: #16a34a; transform: rotate(360deg); }
+    .tp-rec--skel span, .tp-rec--skel i { background: linear-gradient(90deg, #eef2f6 25%, #f8fafc 50%, #eef2f6 75%); background-size: 200% 100%; animation: tpShimmer 1.2s linear infinite; }
+    .tp-rec--skel i { display: block; height: .6rem; border-radius: 99px; margin: .3rem 0; }
+    .tp-rec--skel i + i { width: 60%; }
+    @keyframes tpShimmer { to { background-position: -200% 0; } }
+    @keyframes tpIn { from { opacity: 0; transform: translateY(8px); } }
+    [data-item].tp-new { animation: tpIn .5s cubic-bezier(.22, 1, .36, 1) both; }
+    @media (prefers-reduced-motion: reduce) { .tp-rec, [data-item].tp-new { animation: none; } }
+</style>
+@endpush
 
 @push('scripts')
 <script src="{{ asset('vendor/sortable/Sortable.min.js') }}"></script>

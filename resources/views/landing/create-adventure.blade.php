@@ -29,8 +29,8 @@
         'teal'    => ['chip' => 'bg-teal-50 text-teal-700 group-hover:bg-teal-600 group-hover:text-white', 'ring' => 'hover:border-teal-300', 'arrow' => 'text-teal-600'],
     ];
     $steps = [
-        ['n' => '1', 'c' => 'bg-emerald-600', 't' => 'Save what you like', 'd' => 'Open any town guide and tap Save on the spots, food stops and stays you want. They land in your trip.'],
-        ['n' => '2', 'c' => 'bg-amber-500', 't' => 'Build your days', 'd' => 'Arrange them into days by town with one click, or let the AI planner order them and add tips. Drag anything to change it.'],
+        ['n' => '1', 'c' => 'bg-emerald-600', 't' => 'Tell us the basics', 'd' => 'Pick a province, how many days, your pace and what you love. Or tap Save on any town guide as you browse.'],
+        ['n' => '2', 'c' => 'bg-amber-500', 't' => 'Get days that work', 'd' => 'We suggest places that fit, count the travel time between them, and tell you when a night near a far stop saves the long drive back. Drag anything to change it.'],
         ['n' => '3', 'c' => 'bg-rose-600', 't' => 'Share and go', 'd' => 'Share a read-only link with your group, print it, and open each stop in Google Maps on the day.'],
     ];
 @endphp
@@ -52,7 +52,7 @@
                     Plan your whole Philippine trip in one place. Where to go, where to eat, what to do, what to buy, and the cultures to meet, all with real picks from travelers who have been there.
                 </p>
                 <div class="flex flex-wrap gap-3">
-                    <a href="{{ route('dashboard.trips.index') }}" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-red-500 text-white font-bold text-base hover:bg-red-600 shadow-lg shadow-red-500/20 transition">
+                    <a href="{{ route('dashboard.trips.create') }}" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-red-500 text-white font-bold text-base hover:bg-red-600 shadow-lg shadow-red-500/20 transition">
                         Start planning
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
                     </a>
