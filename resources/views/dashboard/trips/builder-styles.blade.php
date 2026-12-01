@@ -280,6 +280,12 @@
     .tw-legs .tw-legs__drive { padding: 0 .2rem 0 1.85rem; font-size: .7rem; color: #94a3b8; }
     .tw-legs .tw-legs__n { flex: none; width: 1.35rem; height: 1.35rem; border-radius: 99px; display: grid; place-items: center; font-size: .66rem; font-weight: 800; color: #fff; }
     .tw-legs .tw-legs__night { color: #5b21b6; font-weight: 700; }
+    .tw-legs .tw-legs__note { display: flex; align-items: center; gap: .35rem; border-radius: 99px; background: #ecfdf5; color: #047857; font-size: .72rem; font-weight: 800; padding: .3rem .65rem; margin-bottom: .2rem; animation: twNote 2.4s var(--ease) both; }
+    @keyframes twNote { 0% { opacity: 0; transform: translateY(-6px) scale(.96); } 12% { opacity: 1; transform: none; } 80% { opacity: 1; } 100% { opacity: .75; } }
+    .tw-legs .tw-legs__stop { align-items: center; }
+    .tw-legs__x { margin-left: auto; width: 1.4rem; height: 1.4rem; border-radius: 99px; color: #94a3b8; font-size: 1rem; line-height: 1; display: grid; place-items: center; flex: none; }
+    .tw-legs__x:hover { background: #fee2e2; color: #b91c1c; }
+    .tw-mode { display: inline-flex; align-items: center; border-radius: .75rem; padding: .4rem .7rem; background: rgba(255, 255, 255, .1); font-size: .76rem; font-weight: 800; color: #fff; }
     .tw-side__actions { margin-top: .8rem; display: grid; gap: .45rem; }
     .tw-soft { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; border-radius: .8rem; padding: .6rem .85rem; font-weight: 700; font-size: .84rem; background: #f1f5f9; color: var(--ink); transition: background .2s, transform .2s; }
     .tw-soft:hover { background: #e2e8f0; }

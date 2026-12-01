@@ -217,7 +217,7 @@ class TripsController extends Controller
                 'title' => trim((string) ($d['title'] ?? '')) ?: $d['days'] . ' ' . ($d['days'] === 1 ? 'day' : 'days') . ' in ' . $d['prov'],
                 'destination' => $d['prov'], 'base_place' => $base['n'] ?? null,
                 'start_date' => $d['start_date'] ?? null, 'days' => $d['days'], 'travelers' => $d['travelers'] ?? null,
-                'pace' => $d['pace'] ?? 'balanced', 'interests' => $d['interests'] ?? [],
+                'pace' => $d['pace'] ?? 'balanced', 'transport' => $d['transport'] ?? 'car', 'interests' => $d['interests'] ?? [],
             ]);
             $rec->applyRoute($trip, $d['prov'], $route, $d['foods'] ?? []);
             RgAuditLog::record('trip_created', ['target_type' => 'trip', 'target_id' => $trip->id]);
@@ -234,7 +234,7 @@ class TripsController extends Controller
                 'title' => trim((string) ($d['title'] ?? '')) ?: $d['days'] . ' ' . ($d['days'] === 1 ? 'day' : 'days') . ' in ' . $d['prov'],
                 'destination' => $d['prov'], 'base_place' => $base['n'] ?? null,
                 'start_date' => $d['start_date'] ?? null, 'days' => $d['days'], 'travelers' => $d['travelers'] ?? null,
-                'pace' => $d['pace'] ?? 'balanced', 'interests' => $d['interests'] ?? [],
+                'pace' => $d['pace'] ?? 'balanced', 'transport' => $d['transport'] ?? 'car', 'interests' => $d['interests'] ?? [],
             ]);
             foreach ($items as $i => $it) RgTripItem::create($it + ['trip_id' => $trip->id, 'day' => 0, 'position' => $i + 1]);
             return $trip;
@@ -252,8 +252,11 @@ class TripsController extends Controller
             'days' => 'required|integer|min:1|max:30', 'pace' => 'nullable|in:' . implode(',', array_keys(RgTrip::PACES)),
             'interests' => 'nullable|array', 'interests.*' => 'in:' . implode(',', array_keys(RgTrip::INTERESTS)),
             'month' => 'nullable|integer|min:1|max:12',
+            'transport' => 'nullable|in:' . implode(',', array_keys(TravelGeo::MODES)),
         ]);
         abort_unless(in_array($d['prov'], $geo->provinces(), true), 404);
+        // travel times follow how the traveler gets around
+        TravelGeo::setMode($d['transport'] ?? 'car');
         $d['days'] = (int) $d['days'];
         return $d;
     }
@@ -347,11 +350,13 @@ class TripsController extends Controller
             'days' => ($creating ? 'required' : 'sometimes') . '|integer|min:1|max:30',
             'travelers' => 'nullable|string|max:60',
             'pace' => 'nullable|in:' . implode(',', array_keys(RgTrip::PACES)),
+            'transport' => 'nullable|in:' . implode(',', array_keys(TravelGeo::MODES)),
             'interests' => 'nullable|array',
             'interests.*' => 'in:' . implode(',', array_keys(RgTrip::INTERESTS)),
             'notes' => 'nullable|string|max:2000',
         ]);
         if (array_key_exists('pace', $data) && !$data['pace']) $data['pace'] = 'balanced';
+        if (array_key_exists('transport', $data) && !$data['transport']) $data['transport'] = 'car';
         return $data;
     }
 

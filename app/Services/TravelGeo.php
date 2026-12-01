@@ -16,7 +16,37 @@ use App\Support\GuideHtml;
 class TravelGeo
 {
     public const ROAD_FACTOR = 1.35;   // road distance compared with the straight line
-    public const ROAD_KMH = 40;        // average door-to-door speed by van, car or tricycle
+    public const ROAD_KMH = 40;        // average door-to-door speed by car or van
+
+    /**
+     * How the traveler gets around: average road speed, minutes added to every trip (parking, waiting
+     * for a jeepney or van, the tricycle to the gate) and the time for a short hop inside a town.
+     */
+    public const MODES = [
+        'car' => ['label' => 'Car or hired van', 'kmh' => 40, 'extra' => 10, 'near' => 10],
+        'commute' => ['label' => 'Commute', 'kmh' => 26, 'extra' => 25, 'near' => 15],
+        'moto' => ['label' => 'Motorbike or scooter', 'kmh' => 35, 'extra' => 5, 'near' => 8],
+    ];
+
+    /** The mode travel times are worked out for (set per trip or per request). */
+    private static string $mode = 'car';
+
+    public static function setMode(?string $mode): void
+    {
+        self::$mode = isset(self::MODES[$mode ?? '']) ? $mode : 'car';
+    }
+
+    public static function mode(): string
+    {
+        return self::$mode;
+    }
+
+    /** Numbers for the same estimate in the browser. */
+    public static function profile(): array
+    {
+        $m = self::MODES[self::$mode];
+        return ['mode' => self::$mode, 'road' => self::ROAD_FACTOR, 'kmh' => $m['kmh'], 'extra' => $m['extra'], 'near' => $m['near'], 'boat' => self::BOAT_KMH, 'boatExtra' => self::BOAT_EXTRA, 'fly' => self::FLIGHT_FROM_KM];
+    }
     public const BOAT_KMH = 28;        // fast craft and ferries
     public const BOAT_EXTRA = 60;      // getting to the port, waiting, boarding
     public const FLIGHT_FROM_KM = 350; // farther than this across water: fly
@@ -158,8 +188,9 @@ class TravelGeo
             if ($km >= self::FLIGHT_FROM_KM) return [self::round5(120 + $km / 500 * 60 + 60), 'flight'];
             return [self::round5($km / self::BOAT_KMH * 60 + self::BOAT_EXTRA), 'boat'];
         }
-        if ($km < 1.5) return [10, 'near'];
-        return [self::round5($km * self::ROAD_FACTOR / self::ROAD_KMH * 60 + 10), 'drive'];
+        $m = self::MODES[self::$mode];
+        if ($km < 1.5) return [$m['near'], 'near'];
+        return [self::round5($km * self::ROAD_FACTOR / $m['kmh'] * 60 + $m['extra']), 'drive'];
     }
 
     private static function round5(float $m): int

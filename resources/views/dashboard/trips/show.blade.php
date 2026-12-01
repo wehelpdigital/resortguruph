@@ -19,6 +19,7 @@
             <p class="mt-1.5 text-sm text-slate-600 flex flex-wrap gap-x-4 gap-y-1">
                 <span>{{ $trip->days }} {{ \Illuminate\Support\Str::plural('day', $trip->days) }}@if($trip->start_date), {{ $trip->start_date->format('M j') }} to {{ $trip->dayDate($trip->days)->format('M j, Y') }}@endif</span>
                 <span>{{ \Illuminate\Support\Str::before(\App\Models\RgTrip::PACES[$trip->pace] ?? 'Balanced', ' (') }} pace</span>
+                <span>{{ \App\Services\TravelGeo::MODES[$trip->transport ?: 'car']['label'] ?? 'Car or hired van' }}</span>
                 @if($trip->travelers)<span>{{ $trip->travelers }}</span>@endif
                 <span data-te-count>{{ $total }} {{ \Illuminate\Support\Str::plural('stop', $total) }}</span>
             </p>
@@ -56,6 +57,9 @@
         <label class="md:col-span-2 text-sm font-semibold text-slate-700">Who is going<input name="travelers" value="{{ $trip->travelers }}" maxlength="60" class="mt-1 w-full rounded-xl border-slate-300"></label>
         <label class="md:col-span-2 text-sm font-semibold text-slate-700">Pace
             <select name="pace" class="mt-1 w-full rounded-xl border-slate-300">@foreach(\App\Models\RgTrip::PACES as $k => $l)<option value="{{ $k }}" @selected($trip->pace === $k)>{{ $l }}</option>@endforeach</select>
+        </label>
+        <label class="md:col-span-2 text-sm font-semibold text-slate-700">Getting around
+            <select name="transport" class="mt-1 w-full rounded-xl border-slate-300">@foreach(\App\Services\TravelGeo::MODES as $k => $m)<option value="{{ $k }}" @selected(($trip->transport ?: 'car') === $k)>{{ $m['label'] }}</option>@endforeach</select>
         </label>
         <fieldset class="md:col-span-4"><legend class="text-sm font-semibold text-slate-700">Interests</legend>
             <div class="mt-2 flex flex-wrap gap-2">

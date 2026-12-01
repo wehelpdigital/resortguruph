@@ -110,8 +110,8 @@
         if (!a || !b || !a.ll || !b.ll) return [30, 'drive'];
         var d = km(a.ll, b.ll);
         if ((a.i || 'luzon') !== (b.i || 'luzon')) return d >= K.fly ? [r5(120 + d / 500 * 60 + 60), 'flight'] : [r5(d / K.boat * 60 + K.boatExtra), 'boat'];
-        if (d < 1.5) return [10, 'near'];
-        return [r5(d * K.road / K.kmh * 60 + 10), 'drive'];
+        if (d < 1.5) return [K.near || 10, 'near'];
+        return [r5(d * K.road / K.kmh * 60 + (K.extra == null ? 10 : K.extra)), 'drive'];
     }
     function label(m) {
         if (m < 60) return 'about ' + m + ' min';

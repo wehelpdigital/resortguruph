@@ -125,6 +125,19 @@
                         </button>
                     @endforeach
                 </div>
+                <h3 class="tw-h3 mt-6">Getting around</h3>
+                <div class="tw-opts tw-opts--3">
+                    @foreach([
+                        'car' => ['Car or hired van', 'Your own car, a rental, or a van with a driver', '<path d="M5 16l1.5-5h11L19 16"/><rect x="3" y="16" width="18" height="4" rx="1"/><circle cx="7" cy="20" r="1"/><circle cx="17" cy="20" r="1"/>'],
+                        'commute' => ['Commute', 'Buses, jeepneys, vans and tricycles. Slower, with waits', '<rect x="4" y="3" width="16" height="15" rx="2"/><path d="M4 11h16M8 21v-3M16 21v-3"/>'],
+                        'moto' => ['Motorbike or scooter', 'Popular on the islands. Quick for short hops', '<circle cx="5.5" cy="17" r="3"/><circle cx="18.5" cy="17" r="3"/><path d="M5.5 17l4-7h5l4 7M12 10l-1.5-4H8"/>'],
+                    ] as $k => [$label, $line, $icon])
+                        <button type="button" class="tw-opt tw-opt--pace" data-transport="{{ $k }}" aria-pressed="{{ $k === 'car' ? 'true' : 'false' }}">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">{!! $icon !!}</svg><span>{{ $label }}</span><small>{{ $line }}</small>
+                        </button>
+                    @endforeach
+                </div>
+                <p class="tw-hint">This sets the travel time between places. Commuting adds the wait for jeepneys, vans and tricycles.</p>
             </div>
         </div>
     </section>
@@ -174,7 +187,7 @@
                     <div class="tw-today" data-r-today>
                         <div class="tw-today__top">
                             <span class="tw-today__day" data-r-day>Day 1</span>
-                            <span class="tw-today__where"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-7.5-7-13a7 7 0 0 1 14 0c0 5.5-7 13-7 13z"/><circle cx="12" cy="8" r="2.5"/></svg>You are in <b data-r-here>town</b></span>
+                            <span class="tw-today__where"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-7.5-7-13a7 7 0 0 1 14 0c0 5.5-7 13-7 13z"/><circle cx="12" cy="8" r="2.5"/></svg>Starting from <b data-r-here>town</b></span>
                             <span class="tw-today__left" data-r-left>9 h left today</span>
                         </div>
                         <div class="tw-today__bar"><i data-r-bar></i></div>
@@ -225,10 +238,7 @@
                 <div class="tw-map__bar">
                     <div class="tw-map__days" data-p-days></div>
                     <div class="tw-map__ctl">
-                        <div class="tw-seg-toggle" role="group" aria-label="Vehicle">
-                            <button type="button" class="is-on" data-veh="car" aria-pressed="true" title="Car or van"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16l1.5-5h11L19 16"/><rect x="3" y="16" width="18" height="4" rx="1"/></svg></button>
-                            <button type="button" data-veh="bus" aria-pressed="false" title="Bus"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="15" rx="2"/><path d="M4 11h16M8 21v-3M16 21v-3"/></svg></button>
-                        </div>
+                        <span class="tw-mode" data-p-mode>By car</span>
                         <button type="button" class="tw-soft" data-p-replay><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>Play again</button>
                     </div>
                 </div>

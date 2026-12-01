@@ -283,7 +283,7 @@ class TripRecommender
             'province' => $prov, 'base' => $base ? ['k' => $base['k'], 'n' => $base['n']] : null,
             'bases' => array_map(fn ($b) => ['k' => $b['k'], 'n' => $b['n'], 'count' => $b['count'], 'll' => $b['ll'], 'i' => $b['i']], $bases),
             'budget' => self::DAY_BUDGET[$pace], 'max_return' => self::MAX_RETURN,
-            'k' => ['road' => TravelGeo::ROAD_FACTOR, 'kmh' => TravelGeo::ROAD_KMH, 'boat' => TravelGeo::BOAT_KMH, 'boatExtra' => TravelGeo::BOAT_EXTRA, 'fly' => TravelGeo::FLIGHT_FROM_KM],
+            'k' => TravelGeo::profile(),
             'items' => array_map(fn ($c) => $this->card($c), $cands),
             'picks' => $pickKeys,
             'fit' => $this->fitSummary($fit, $days, $pace),
@@ -515,6 +515,7 @@ class TripRecommender
      */
     public function arrangeTrip(RgTrip $trip): ?array
     {
+        TravelGeo::setMode($trip->transport);
         $trip->load('items');
         $points = $this->pointsFor($trip);
         $stops = [];
@@ -598,6 +599,7 @@ class TripRecommender
     /** Client-side data for live travel times on the trip page. */
     public function liveGeo(RgTrip $trip, array $points): array
     {
+        TravelGeo::setMode($trip->transport);
         $base = $this->baseOf($trip, $points);
         $plan = (array) ($trip->plan_json['days'] ?? []);
         $starts = [];
@@ -611,7 +613,7 @@ class TripRecommender
         return [
             'base' => $base ? ['n' => $base['n'], 'll' => $base['ll'], 'i' => $base['i']] : null,
             'starts' => $starts, 'budget' => self::DAY_BUDGET[$trip->pace] ?? 510,
-            'k' => ['road' => TravelGeo::ROAD_FACTOR, 'kmh' => TravelGeo::ROAD_KMH, 'boat' => TravelGeo::BOAT_KMH, 'boatExtra' => TravelGeo::BOAT_EXTRA, 'fly' => TravelGeo::FLIGHT_FROM_KM],
+            'k' => TravelGeo::profile(),
         ];
     }
 
@@ -656,6 +658,7 @@ class TripRecommender
      */
     public function describeDays(RgTrip $trip, array $moved = [], string $source = 'arranged'): void
     {
+        TravelGeo::setMode($trip->transport);
         $trip->load('items');
         $points = $this->pointsFor($trip);
         $base = $this->baseOf($trip, $points);

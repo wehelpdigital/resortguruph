@@ -9,7 +9,7 @@ class RgTrip extends Model
 {
     protected $table = 'rg_trips';
 
-    protected $fillable = ['owner_id', 'title', 'destination', 'base_place', 'start_date', 'days', 'travelers', 'pace', 'interests', 'notes', 'share_token', 'is_public', 'plan_json', 'plan_source', 'planned_at'];
+    protected $fillable = ['owner_id', 'title', 'destination', 'base_place', 'start_date', 'days', 'travelers', 'pace', 'transport', 'interests', 'notes', 'share_token', 'is_public', 'plan_json', 'plan_source', 'planned_at'];
 
     protected function casts(): array
     {
