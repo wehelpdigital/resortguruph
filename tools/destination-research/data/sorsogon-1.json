@@ -1,0 +1,1062 @@
+[
+  {
+    "psgc": "056202000",
+    "town": "Barcelona",
+    "province": "Sorsogon",
+    "thin": true,
+    "lede": "Barcelona is a small town on the Pacific coast of Sorsogon, between Gubat and Bulusan, and its draw is a single heritage block: an 1874 coral-stone church facing the sea and, across the road, the ruins of the Spanish-era presidencia. Most travelers stop for an hour on the coastal loop around Mount Bulusan.",
+    "summary": [
+      "Barcelona is about 27 km southeast of Sorsogon City by way of Gubat, under an hour by jeepney or car.",
+      "The Church of St. Joseph was built in 1874 by Franciscan friars with thick walls of coral stone and lime mortar, and it faces east toward the Pacific.",
+      "The roofless La Presidencia and an old stone school stand inside Barcelona Ruins Park, directly across the road from the church.",
+      "Places to sleep in town are few, so most visitors stay in Gubat or Sorsogon City.",
+      "The town fiesta for St. Joseph falls on May 19."
+    ],
+    "why": "Barcelona has one of the oldest and best-kept Spanish-era churches in Sorsogon, with colonial ruins a few steps away on the shore. It is an easy stop between the surf beaches of Gubat and the lake in Bulusan.",
+    "when": "March to May is the driest stretch, and mornings are best for photos since the church faces the sunrise. The Pacific coast takes the brunt of typhoons from about July to December, so watch the forecast in those months.",
+    "where_to_base": "Base in Gubat, a short jeepney ride north, where the surf camps and beach resorts are, or in Sorsogon City for the widest choice of hotels and transport.",
+    "who": "Travelers who like old churches, colonial ruins and quiet seaside towns.",
+    "spots": [
+      {
+        "name": "Church of St. Joseph (Barcelona Church)",
+        "type": "church",
+        "desc": "Franciscan friars built this church in 1874, during the term of gobernadorcillo Juan Evasco, with walls about 1.5 meters thick of coral stone held by lime mortar said to be mixed with egg whites. The two-level Baroque facade has a central bell tower, fluted pilasters and a bas-relief with the year 1874, and the belfry once doubled as a lookout. It is listed as an Important Cultural Property and was restored with support from the National Historical Commission.",
+        "tip": "Come in the morning when the sun lights the east-facing facade, then cross the road to the ruins; the Curia cafe beside the church sells coffee and pili bread.",
+        "photo_query": "Barcelona Church Sorsogon"
+      },
+      {
+        "name": "Barcelona Ruins Park",
+        "type": "heritage",
+        "desc": "A seaside park across from the church that holds the roofless shell of La Presidencia, the two-storey seat of the Spanish-era gobernadorcillo built in 1874, with the ruins of a stone school at its other end. The Presidencia also served as a lookout against Moro raids, was linked to the church by a tunnel that was later sealed, and housed a Japanese garrison in World War II before typhoons tore off its roof.",
+        "tip": "Do not climb the walls, which are weakened by the plants growing in the stone; late afternoon brings a breeze off the Pacific.",
+        "photo_query": "Barcelona Ruins Park Sorsogon Presidencia"
+      },
+      {
+        "name": "Barcelona Lighthouse",
+        "type": "landmark",
+        "desc": "A small solar-powered lighthouse put up in 1994 with a grant from the British government, standing in the ruins park on the Pacific shore near the Barcelona town sign. The new two-storey, Spanish-inspired municipal hall, built in 2020, is close by.",
+        "tip": "It is a two-minute walk from the church, so see it on the same stop.",
+        "photo_query": "Barcelona lighthouse Sorsogon ruins park"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pili bread and pili cookies",
+        "desc": "Sorsogon is one of the country's main pili-growing provinces, and in Barcelona the nuts go into bread and cookies baked for the cafe beside the church.",
+        "where": "Curia cafe, beside the Church of St. Joseph"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Barcelona Town Fiesta",
+        "when": "May 19",
+        "desc": "The feast of St. Joseph, the patron adopted after the town split from the Bulusan parish in 1868, centered on the coral-stone church."
+      }
+    ],
+    "history": {
+      "heading": "From Danlog to Barcelona",
+      "body": "Barcelona was once part of Gubat and Bulusan and was known as Danlog, after a local river. A Spanish official is said to have suggested the new name because the place reminded him of Barcelona in Catalonia, and the town became a pueblo civil on April 16, 1886. Until 1868 it belonged to the Bulusan parish of St. James; after that St. Joseph became its patron.\n\nThe church, the presidencia and a stone school were laid out facing each other across the road, all built of coral and stone, with the presidencia serving as the seat of the gobernadorcillo and as a watchtower against pirate raids. Japanese troops used the presidencia as a garrison in the Second World War, and after the war it housed the municipal government until typhoons ripped off its roof and it was abandoned. Its ruins now anchor the town park.",
+      "source": "https://en.wikipedia.org/wiki/Barcelona,_Sorsogon"
+    },
+    "getting_there": {
+      "intro": "Barcelona is on the coastal road about 27 km southeast of Sorsogon City, between Gubat and Bulusan. The nearest airport with regular flights is Bicol International Airport in Daraga, Albay.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 12 to 14 hours",
+          "detail": "Overnight buses from Cubao and Pasay run to Sorsogon City and Gubat; from there, jeepneys cover the last stretch south to Barcelona."
+        },
+        {
+          "icon": "plane",
+          "title": "By air via Bicol International Airport",
+          "subtitle": "about 2.5 to 3 hours by land after landing",
+          "detail": "Fly from Manila to Daraga, take a van or bus to Sorsogon City, then a jeepney bound for Gubat, Barcelona or Bulusan."
+        },
+        {
+          "icon": "car",
+          "title": "From Sorsogon City",
+          "subtitle": "under an hour",
+          "detail": "Jeepneys bound for Barcelona or Bulusan pass through Gubat. By car, follow the road east to Gubat and continue south along the coast."
+        }
+      ],
+      "footer": "The church, the ruins park and the lighthouse are side by side in the poblacion, so you can see everything on foot."
+    },
+    "local_tip": "Pair Barcelona with Bulusan on the same day: the coastal road continues south to Bulusan town and the turnoff to the lake, so you can see the church in the morning light and be at the lake before noon.",
+    "faq": [
+      {
+        "question": "How much time do I need in Barcelona, Sorsogon?",
+        "answer": "An hour or two covers the church, the ruins park and the lighthouse, which are all across the road from each other. Most travelers stop on the way between Gubat and Bulusan."
+      },
+      {
+        "question": "How old is Barcelona Church?",
+        "answer": "It was built in 1874 by Franciscan friars, with coral-stone walls about 1.5 meters thick. It is an Important Cultural Property."
+      },
+      {
+        "question": "Why is the town called Barcelona?",
+        "answer": "It used to be called Danlog, after a local river. A Spanish official is said to have proposed the name Barcelona because the place reminded him of the city in Catalonia."
+      },
+      {
+        "question": "Where should I stay when visiting Barcelona?",
+        "answer": "Options in town are limited, so stay in Gubat, which has surf camps and beach resorts, or in Sorsogon City."
+      }
+    ],
+    "tags": ["Heritage church", "Spanish-era ruins", "Coral stone", "Pacific coast", "Day trip"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barcelona,_Sorsogon",
+      "https://benjielayug.com/2023/03/church-of-st-joseph-the-worker-barcelona-sorsogon.html",
+      "https://benjielayug.com/2023/03/barcelona-ruins-park-sorsogon.html",
+      "https://www.rvasia.org/feature-story/barcelona-town-philippines-draws-pilgrims-tourists-its-well-preserved-church",
+      "https://bengoeswhere.com/2022/11/11/sorsogon-sauntering-at-the-tip-of-the-bicol-peninsula/",
+      "https://coverstory.ph/experience-sorsogon-one-delicious-bite-at-a-time/",
+      "https://sorsogon.gov.ph/tourism/interactive-map/"
+    ]
+  },
+  {
+    "psgc": "056203000",
+    "town": "Bulan",
+    "province": "Sorsogon",
+    "thin": false,
+    "lede": "Bulan is the most populous town in Sorsogon, a fishing port on the southwest tip of the Bicol Peninsula that looks across Ticao Pass toward Masbate. Visitors come for the fish port at dawn, a 1921 presidencia turned heritage museum, and the small boats to Ticao Island.",
+    "summary": [
+      "Bulan is about 63 km from Sorsogon City, 20 km past Irosin, roughly 1.5 hours by bus or van.",
+      "The town calls itself the Fishing Capital of Bicol, and its fish port is one of nine regional ports run by the Philippine Fisheries Development Authority.",
+      "The Bulan Presidencia, built in 1921 to a design by architect Tomas Mapua, now holds the town museum, tourism office and library.",
+      "Pocket landing craft cross Ticao Pass from Bulan to San Jacinto on Ticao Island, Masbate.",
+      "The Padaraw Festival comes with the town fiesta at the end of May."
+    ],
+    "why": "Bulan shows the working side of Sorsogon: boats unloading the night's catch, a 1921 presidencia that now holds the town museum, and sunsets over Ticao Pass. It is also the shortest crossing to Ticao Island if you are heading on to Masbate.",
+    "when": "Late May is the liveliest time, with the Padaraw Festival and the fiesta of Our Lady of the Immaculate Conception. For the boat to Ticao, the dry months from about March to May usually have the calmest crossings, while typhoons from about July to December can cancel small boats.",
+    "where_to_base": "Bulan has a handful of inns and beach resorts, including Sabang Park and resorts in Barangay Otavi. Irosin, 20 km away, is a more central base for the hot springs and Bulusan Lake.",
+    "who": "Travelers curious about local history and fishing-town life, and anyone crossing to Ticao and Masbate.",
+    "spots": [
+      {
+        "name": "Bulan Presidencia (Bulan Heritage Museum)",
+        "type": "museum",
+        "desc": "The old municipal building was built in 1921 to a design by architect Tomas Mapua, with funds from the Bureau of Public Works, and it has been declared an Important Cultural Property. It saw the American period, the Japanese occupation and Martial Law, and it now serves as the town museum, tourism office and public library.",
+        "tip": "Ask the tourism office inside for museum hours and for current boat times to Ticao.",
+        "photo_query": "Bulan Presidencia Sorsogon"
+      },
+      {
+        "name": "Our Lady of the Immaculate Conception Parish Church",
+        "type": "church",
+        "desc": "Bulan's main parish church, dated to 1866, and the center of the town fiesta. The poblacion streets around it, across from the fish port, are named after the old families of the town.",
+        "tip": "Visit at the end of May to see the fiesta Masses and the Padaraw street dancing in the poblacion.",
+        "photo_query": "Bulan Church Immaculate Conception Sorsogon"
+      },
+      {
+        "name": "Bulan Fish Port",
+        "type": "market",
+        "desc": "One of nine regional fish ports managed by the Philippine Fisheries Development Authority, reported in 2021 to be third in the country by weekly landings, after Navotas and General Santos. In season, small sardines called lawlaw come in by the ton, and two canneries in town process the catch.",
+        "tip": "Come before sunrise, when the boats unload, wear footwear you do not mind getting wet, and stay out of the way of the porters.",
+        "photo_query": "Bulan fish port Sorsogon"
+      },
+      {
+        "name": "Bulan Port and Ticao Pass",
+        "type": "landmark",
+        "desc": "The passenger pier where pocket landing craft leave for San Jacinto on Ticao Island, Masbate. The waterfront faces west over Ticao Pass, so it doubles as the town's sunset spot.",
+        "tip": "Check the day's departures at the pier the afternoon before, since the small operators adjust trips to the weather.",
+        "photo_query": "Ticao Pass sunset Bulan Sorsogon"
+      },
+      {
+        "name": "Corsiga Organic Vinegar Refinery",
+        "type": "farm",
+        "desc": "A local vinegar maker that takes visitors on educational tours of the process, from the kitchen where the vinegar is made to the jars where it is stored to age.",
+        "tip": "Message ahead to arrange a visit, and buy a bottle as pasalubong.",
+        "photo_query": "Corsiga organic vinegar Bulan Sorsogon"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Fresh fish and lawlaw",
+        "desc": "Most of what Bulan eats comes off its own boats, and in season the small sardines called lawlaw are landed in huge numbers.",
+        "where": "Carinderias and the market near the fish port"
+      },
+      {
+        "name": "Corsiga organic vinegar",
+        "desc": "Vinegar made and aged in jars in Bulan, sold at the refinery.",
+        "where": "Corsiga Organic Vinegar Refinery"
+      },
+      {
+        "name": "Pili nut sweets",
+        "desc": "Bulan grows pili along with rice and abaca, and candied and roasted pili are the usual take-home treat across Sorsogon.",
+        "where": "Pasalubong stalls in the poblacion"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Padaraw Festival",
+        "when": "End of May, around May 30 to 31",
+        "desc": "Bulan's thanksgiving festival, held with the fiesta of Our Lady of the Immaculate Conception. The name comes from daraw, the local word for a school of fish gathering at one spot, and dance groups from clusters of barangays parade in costumes made of abaca and other native materials."
+      }
+    ],
+    "history": {
+      "heading": "A port rebuilt by the sea",
+      "body": "Bulan grew from the old barrio of Gate, which slave raiders from the south destroyed in the 1740s. The settlement was re-established as the town of Bulan between 1799 and 1801, and the abaca trade of the late 1800s brought its first steady growth. The name is usually read as bulan, the local word for moon, and the town is sometimes called Moon Town.\n\nIts harbor made Bulan a target when American forces moved on the Bicol ports in 1900, and during the Japanese occupation many Bulenos joined the guerrilla resistance. The presidencia that Tomas Mapua designed went up in 1921, and the fish port across the poblacion remains the town's main livelihood.",
+      "source": "https://dateline-ibalon.com/2025/04/port-of-bulan-at-the-crossroads-in-sorsogon-history-ruben-jeffrey-asuncion/"
+    },
+    "getting_there": {
+      "intro": "Bulan is on the southwest coast of Sorsogon, about 63 km from Sorsogon City, 20 km from Irosin and 30 km from Matnog. The nearest airport with regular flights is Bicol International Airport in Daraga, Albay.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 13 to 15 hours",
+          "detail": "Some provincial buses from Cubao and Pasay run through to Bulan; others end in Sorsogon City, where you can change to a van or bus."
+        },
+        {
+          "icon": "bus",
+          "title": "From Sorsogon City",
+          "subtitle": "about 1.5 hours",
+          "detail": "Buses and vans run south on the Maharlika Highway through Irosin to Bulan."
+        },
+        {
+          "icon": "boat",
+          "title": "By boat from Ticao Island",
+          "subtitle": "crossing of Ticao Pass",
+          "detail": "Pocket landing craft link San Jacinto on Ticao Island, Masbate, with Bulan. Confirm schedules at the pier, since small operators change trips with the weather."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion, the fish port, the pier and the nearby beaches."
+    },
+    "local_tip": "If you are crossing to Ticao, take an early boat; the sea in Ticao Pass is usually calmer in the morning, and later trips are the first to be called off when the wind picks up.",
+    "faq": [
+      {
+        "question": "How do I get from Bulan to Ticao Island?",
+        "answer": "Pocket landing craft cross from the Bulan pier to San Jacinto on Ticao Island, Masbate. Ask at the pier the day before for departure times, since they depend on the operator and the sea."
+      },
+      {
+        "question": "When is the Padaraw Festival in Bulan?",
+        "answer": "It is held with the town fiesta of Our Lady of the Immaculate Conception at the end of May, around May 30 to 31."
+      },
+      {
+        "question": "What is there to see in Bulan?",
+        "answer": "The 1921 presidencia museum, the parish church, the fish port at dawn and the sunset over Ticao Pass. Half a day covers the town."
+      },
+      {
+        "question": "Is Bulan a good base for southern Sorsogon?",
+        "answer": "It works for the southwest coast and the boats to Ticao, with Irosin about 20 km away and Matnog about 30 km. For Bulusan Lake and Gubat, Irosin or Sorsogon City is more central."
+      }
+    ],
+    "tags": ["Fishing port", "Heritage museum", "Ticao Pass", "Padaraw Festival", "Gateway to Masbate"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bulan,_Sorsogon",
+      "https://dateline-ibalon.com/2025/04/port-of-bulan-at-the-crossroads-in-sorsogon-history-ruben-jeffrey-asuncion/",
+      "https://bengoeswhere.com/2022/11/11/sorsogon-sauntering-at-the-tip-of-the-bicol-peninsula/",
+      "https://thepinaysolobackpacker.com/?p=17807",
+      "https://historicalbulan.blogspot.com/p/bulan-culture-and-tradition.html",
+      "https://www.taraletsanywhere.com/things-to-do-sorsogon",
+      "https://sorsogon.gov.ph/tourism/interactive-map/"
+    ]
+  },
+  {
+    "psgc": "056204000",
+    "town": "Bulusan",
+    "province": "Sorsogon",
+    "thin": false,
+    "lede": "Bulusan lies on the Pacific side of Mount Bulusan, Sorsogon's highest peak and an active volcano, and is the gateway to Bulusan Lake, a forest-ringed lake inside Bulusan Volcano Natural Park. In the town center, the parish church still stands inside a ring of Spanish-era stone watchtowers.",
+    "summary": [
+      "Bulusan is about 55 km from Sorsogon City, around an hour by minibus or jeepney from the SITEX terminal.",
+      "Bulusan Lake sits about 360 meters up on the volcano's southeast slope; register at the Eco-Tourism Center, then take the park shuttle to the lake for kayaking, paddleboarding and a loop path.",
+      "Mount Bulusan was under Alert Level 1 for much of 2025 and 2026, and the 4 km Permanent Danger Zone around the summit is off-limits, so treat the summit climb as closed.",
+      "The church of St. James the Greater stands inside Punta Diamante, a stone enclosure with five watchtowers believed to date from around 1760.",
+      "The town fiesta is on July 25, and the Aguingay Festival parade is held the day before."
+    ],
+    "why": "Bulusan pairs a quiet lake in old forest with waterfalls, cold pools and a church still guarded by its watchtowers. It is the greenest corner of Sorsogon and a short ride from Irosin's hot springs.",
+    "when": "March to May is the driest stretch and the best time for the lake path and the waterfalls, which get slippery in the rains. Skip the trip when PHIVOLCS raises the alert level, and expect typhoon disruptions from about July to December.",
+    "where_to_base": "Stay in Bulusan town or at one of the farm and spring resorts in Barangay San Roque, close to the lake. Irosin and Gubat are both within an hour if you want more choice.",
+    "who": "Nature lovers, birdwatchers, families looking for easy lake and waterfall trips, and heritage fans.",
+    "spots": [
+      {
+        "name": "Bulusan Lake (Bulusan Volcano Natural Park)",
+        "type": "lake",
+        "desc": "A lake about 360 meters above sea level on the southeast slope of Mount Bulusan, at the heart of the 3,672-hectare natural park and surrounded by thick forest. A path of a little over 2 km loops around the water, and visitors can rent kayaks and stand-up paddleboards, hire a paddling guide or ride a rowboat with a boatman. The park is home to Philippine hawk-eagles and eagle-owls, so bring binoculars.",
+        "tip": "Register and pay at the Eco-Tourism Center with an ID, leave private vehicles there and ride the electric shuttle to the lake; come early for still water, and ask whether the whole loop path is open.",
+        "photo_query": "Bulusan Lake Sorsogon"
+      },
+      {
+        "name": "St. James the Greater Parish Church and Punta Diamante",
+        "type": "church",
+        "desc": "Bulusan's church and rectory stand inside Punta Diamante, a triangular stone fortification with five watchtowers believed to date from around 1760, when the town moved to the mouth of the Bulusan River. The largest tower, on an octagonal base, serves as the church belfry and still holds its old bells.",
+        "tip": "Walk around the outside of the walls to see each tower, and step inside the church outside Mass times.",
+        "photo_query": "Bulusan Church Punta Diamante watchtower Sorsogon"
+      },
+      {
+        "name": "Palogtoc Falls",
+        "type": "waterfall",
+        "desc": "A small waterfall in Barangay San Roque that pours into a man-made earthen pool of cool, clear water, set among grassy hills and coconut trees. There are cottages for picnics, restrooms and floaters for rent.",
+        "tip": "Take a tricycle from the Bulusan market to San Roque, ride as far as the cement road goes and walk the last 500 meters; it is open from early morning to late afternoon.",
+        "photo_query": "Palogtoc Falls Bulusan Sorsogon"
+      },
+      {
+        "name": "Kambal Busay Falls and Hidden Falls",
+        "type": "waterfall",
+        "desc": "Two waterfalls inside Zoe's Resort and Eco-Adventure Park in San Roque, about 10 minutes from the lake. Kambal Busay, about 30 feet tall, is split in two by a boulder, and Hidden Falls is 10 to 15 minutes farther up, tucked behind rocks in a cave-like gap; a third, Hulugan Falls, is a 30 to 45 minute hike.",
+        "tip": "The resort assigns a guide for the falls trek; wear footwear with grip, since the way to Hidden Falls crosses wet, slippery rocks.",
+        "photo_query": "Kambal Busay Falls Bulusan"
+      },
+      {
+        "name": "Bayugin Falls",
+        "type": "waterfall",
+        "desc": "A forest waterfall in Barangay San Francisco, popular with locals for swimming and picnics. The way in is a mossy path followed by a steep descent.",
+        "tip": "It is about 20 minutes by tricycle and another 20 minutes on foot; skip it after heavy rain, when the path is at its most slippery.",
+        "photo_query": "Bayugin Falls Bulusan Sorsogon"
+      },
+      {
+        "name": "Balay Buhay sa Uma Bee Farm",
+        "type": "farm",
+        "desc": "A farm resort of about three hectares on the slopes of Mount Bulusan, in Purok Bacolod, San Roque, that keeps colonies of native stingless bees. Guests can taste honey, swim in a cold mountain-fed pool, eat Bicol dishes in a bamboo pavilion and stay overnight in native-style cottages.",
+        "tip": "Book lunch ahead and try the suso, freshwater snails cooked in coconut milk; the farm's honey and pili oil are sold on site.",
+        "photo_query": "Balay Buhay sa Uma Bulusan"
+      },
+      {
+        "name": "San Bernardino Island Lighthouse",
+        "type": "island",
+        "desc": "A Spanish colonial lighthouse from 1896 on San Bernardino Island, one of the islets about 15 km off the coast that belong to Bulusan, at the mouth of the San Bernardino Strait. It runs on solar power and was restored under the Adopt-a-Lighthouse program of the Department of Tourism and the Philippine Coast Guard, and the clear water around the island is good for swimming and freediving.",
+        "tip": "Boats are hired from the Bulusan coast or from Matnog, about 45 minutes to 1.5 hours each way depending on the sea; leave early, go with a local guide and skip it on windy days.",
+        "photo_query": "San Bernardino Island lighthouse Sorsogon"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Kinagang",
+        "desc": "Freshwater shrimp mixed with young coconut and herba buena, wrapped in a leaf and steamed with calamansi. Bulusan is one of the towns that claims it."
+      },
+      {
+        "name": "Kinaluko",
+        "desc": "Taro stuffed with sweetened scraped taro and young coconut, then steamed in coconut milk."
+      },
+      {
+        "name": "Wild honey and pili oil",
+        "desc": "Honey from native stingless bees kept on the slopes of Mount Bulusan, sold with pili oil and honey soaps.",
+        "where": "Balay Buhay sa Uma, San Roque"
+      },
+      {
+        "name": "Pili polvoron",
+        "desc": "Crumbly pili shortbread and other pili snacks made in town and packed for pasalubong.",
+        "where": "Pasalubong shops in Bulusan"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Aguingay Festival (Si Bulusan nan si Aguingay)",
+        "when": "July 24, the day before the town fiesta",
+        "desc": "A costumed street-dance parade that retells the local legend of Bulusan and Aguingay, whose grief is said to have formed Bulusan Lake and Lake Aguingay on the volcano."
+      },
+      {
+        "name": "Feast of St. James the Greater",
+        "when": "July 25",
+        "desc": "Bulusan's town fiesta, centered on the parish church inside the Punta Diamante watchtowers."
+      }
+    ],
+    "history": {
+      "heading": "Watchtowers under the volcano",
+      "body": "Bulusan takes its name from a word meaning where water flows. It became a parish in 1630 and a town in 1631, separated from Casiguran, with its first settlement at Inarado. In 1760 the town moved to its present site at the mouth of the Bulusan River, and the stone walls and five watchtowers of Punta Diamante, built around that time against raids from the sea, still enclose the church of St. James.\n\nThe forest around Mount Bulusan was made a national park in 1935 and reclassified as a natural park in 2000. The volcano is still active and prone to sudden steam-driven eruptions, including one on April 28, 2025 that sent a plume about 4.5 km high, so the town lives with ashfall advisories and the 4 km danger zone around the summit.",
+      "source": "https://en.wikipedia.org/wiki/Bulusan,_Sorsogon"
+    },
+    "getting_there": {
+      "intro": "Bulusan is on Sorsogon's Pacific coast, about 55 km from Sorsogon City. The nearest airport with regular flights is Bicol International Airport in Daraga, Albay.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 12 to 14 hours",
+          "detail": "Some overnight buses run to Irosin or Bulusan; otherwise ride to Sorsogon City and transfer there."
+        },
+        {
+          "icon": "bus",
+          "title": "By minibus from Sorsogon City",
+          "subtitle": "about 1 hour",
+          "detail": "Minibuses and jeepneys bound for Bulusan leave from the SITEX terminal. From the Bulusan market, tricycles go up to San Roque and the lake."
+        },
+        {
+          "icon": "car",
+          "title": "By car via Irosin or Gubat",
+          "subtitle": "about 1 to 1.5 hours from Sorsogon City",
+          "detail": "Take the Maharlika Highway south to Irosin and cross over to Bulusan, or follow the coastal road through Gubat and Barcelona."
+        }
+      ],
+      "footer": "Tricycles from the Bulusan market reach the lake in about 15 to 20 minutes and the falls in San Roque and San Francisco. Inside the park, an electric shuttle runs from the Eco-Tourism Center to the lake."
+    },
+    "local_tip": "Bring cash in small bills for park fees, kayak rentals and tricycles, and check the PHIVOLCS bulletin for Bulusan Volcano on the morning you go, since advisories can change plans at short notice.",
+    "faq": [
+      {
+        "question": "Can I climb Mount Bulusan?",
+        "answer": "Not at present. The summit is inside the 4 km Permanent Danger Zone, which PHIVOLCS keeps off-limits, and the volcano was under Alert Level 1 for much of 2025 and 2026. Ask the park office about trail status before planning any hike."
+      },
+      {
+        "question": "Is Bulusan Lake open when the volcano is restless?",
+        "answer": "The lake area lies outside the 4 km danger zone, but activities can be suspended during unrest. Check the current PHIVOLCS alert level and the Bulusan tourism office before you go."
+      },
+      {
+        "question": "What can I do at Bulusan Lake?",
+        "answer": "Kayaking, stand-up paddleboarding, rowboat rides with a boatman, birdwatching and walking the loop path. Paddling guides and eco-guides can be hired at the lake."
+      },
+      {
+        "question": "How many days do I need in Bulusan?",
+        "answer": "One full day covers the lake and a waterfall. A second day lets you add the church, the bee farm and an evening soak at Irosin's hot springs."
+      },
+      {
+        "question": "Is Bulusan good for families?",
+        "answer": "Yes. The lake has rowboats with boatmen and an easy paved path, and Palogtoc Falls has cottages and a pool for swimming."
+      }
+    ],
+    "tags": ["Volcano", "Lakes", "Waterfalls", "Watchtowers", "Birdwatching", "Kayaking"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bulusan,_Sorsogon",
+      "https://en.wikipedia.org/wiki/Bulusan_Volcano_Natural_Park",
+      "https://en.wikipedia.org/wiki/Bulusan_Volcano",
+      "http://www.ironwulf.net/2022/11/bulusan-volcano-natural-park-in-sorsogon.html",
+      "https://www.taraletsanywhere.com/bulusan-lake",
+      "https://www.taraletsanywhere.com/things-to-do-sorsogon",
+      "https://benjielayug.com/2023/03/zoes-resort-eco-adventure-park-bulusan-sorsogon.html",
+      "https://benjielayug.com/2023/03/balay-buhay-sa-uma-bee-farm-bulusan-sorsogon.html",
+      "https://www.mariaronabeltran.com/2025/02/2025-palogtoc-falls-and-cold-spring.html",
+      "https://read.thebenildean.org/2024/08/escape-the-city-life-with-these-8-must-visit-spots-in-sorsogon",
+      "https://tribune.net.ph/2026/03/22/bulusan-volcano-raised-to-alert-level-1-amid-hundreds-of-quakes",
+      "https://en.wikipedia.org/wiki/Aguingay",
+      "https://coverstory.ph/experience-sorsogon-one-delicious-bite-at-a-time/"
+    ]
+  },
+  {
+    "psgc": "056205000",
+    "town": "Casiguran",
+    "province": "Sorsogon",
+    "thin": true,
+    "lede": "Casiguran, on the eastern shore of Sorsogon Bay about half an hour from Sorsogon City, counts itself the oldest town in the province. Its sights are small and local: a park of LED roses by the pier, a new hilltop cross, and a cold spring and waterfall in Barangay Inlagadian.",
+    "summary": [
+      "Casiguran is on the Maharlika Highway roughly 20 km southeast of Sorsogon City, about 30 minutes by jeepney or car.",
+      "Established in 1600, it was the first missionary parish of Sorsogon, and Our Lady of the Most Holy Rosary is its patron.",
+      "The 16,000 Blue Roses Park at Plaza Escudero lights up at dusk, beside a tall statue of Our Lady of the Most Holy Rosary.",
+      "Barangay Inlagadian has a hilltop Cross of Worship opened in 2025, Nagsipit Falls and Orok Cold Spring.",
+      "Most visitors come on a half-day trip from Sorsogon City."
+    ],
+    "why": "Casiguran makes an easy half-day out of Sorsogon City, with an evening at the light park and a morning at its spring and falls. It also has the longest church history in the province.",
+    "when": "The blue roses are lit every evening, so any season works for the park; save the falls and spring for the drier months from about March to May. Holy Week draws pilgrims to the new Stations of the Cross in Inlagadian.",
+    "where_to_base": "Stay in Sorsogon City, about 30 minutes away, which has the widest choice of hotels and transport.",
+    "who": "Day-trippers from Sorsogon City, families and pilgrims.",
+    "spots": [
+      {
+        "name": "16,000 Blue Roses Park",
+        "type": "park",
+        "desc": "An open area at Plaza Escudero, by the pier site in Barangay Central, planted with 16,000 artificial roses about three feet tall that glow blue with LED lights, with a newer section of pink roses. It opened on September 11, 2023, beside a monumental arched gate and a tall statue of Our Lady of the Most Holy Rosary modeled on Our Lady of La Naval de Manila.",
+        "tip": "Arrive just after sunset, when the lights come on, and bring insect repellent for the waterfront.",
+        "photo_query": "Blue Roses Park Casiguran Sorsogon"
+      },
+      {
+        "name": "Cross of Worship and Stations of the Cross",
+        "type": "viewpoint",
+        "desc": "A hilltop religious site in Barangay Inlagadian, opened on April 3, 2025, with Stations of the Cross leading up to a cross that looks out over the sea and the surrounding countryside. Later phases plan a chapel and a much larger cross at the summit.",
+        "tip": "Climb in the early morning or late afternoon to avoid the midday sun, and expect crowds during Holy Week.",
+        "photo_query": "Cross of Worship Inlagadian Casiguran Sorsogon"
+      },
+      {
+        "name": "Nagsipit Falls",
+        "type": "waterfall",
+        "desc": "A tall waterfall in the forested hills of Barangay Inlagadian, reached by a recently developed trail as part of the barangay's eco-tourism push.",
+        "tip": "Ask at the Inlagadian barangay hall for a local guide and the state of the trail, especially after rain.",
+        "photo_query": "Nagsipit Falls Casiguran Sorsogon"
+      },
+      {
+        "name": "Orok Cold Spring",
+        "type": "spring",
+        "desc": "A spring resort in Barangay Inlagadian known for its cool, clear water.",
+        "tip": "Combine it with Nagsipit Falls and the Cross of Worship, which are in the same barangay.",
+        "photo_query": "Orok Cold Spring Casiguran Sorsogon"
+      },
+      {
+        "name": "Our Lady of the Most Holy Rosary Parish Church",
+        "type": "church",
+        "desc": "The town parish, which traces its roots to about 1600, when Casiguran became the first missionary parish in what is now Sorsogon. It works as both a parish church and a pilgrimage stop.",
+        "tip": "Pair it with an evening visit to the Rosary statue at the Blue Roses Park.",
+        "photo_query": "Casiguran Church Sorsogon"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Alimusan",
+        "desc": "Marine catfish caught off Casiguran and cooked many ways: grilled, in coconut milk, sweet and sour, as kusido soup or as sisig.",
+        "where": "Local eateries in the poblacion"
+      },
+      {
+        "name": "Pili nut sweets",
+        "desc": "Sorsogon is one of the country's main pili-growing provinces, and roasted pili, pili brittle and polvoron are the usual pasalubong across the province."
+      }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "Sorsogon's first mission",
+      "body": "Casiguran is counted as the oldest town in Sorsogon and the site of the province's first Spanish settlement. The Spanish reached the area in the 1570s, Franciscan missionaries took over from the Augustinians in 1583, and in 1600 Casiguran was established as the first missionary parish of Sorsogon. Bulusan was carved out of it as a separate town in 1631.\n\nThe origin of the name is debated. One theory ties it to Gugurang, the supreme deity of the old Bicol belief system; a folk account traces it to a Bikol phrase meaning mostly aged, a nod to how long people have lived here.",
+      "source": "https://en.wikipedia.org/wiki/Casiguran,_Sorsogon"
+    },
+    "getting_there": {
+      "intro": "Casiguran is on the Maharlika Highway on the east side of Sorsogon Bay, about 20 km from Sorsogon City. Bicol International Airport in Daraga, Albay is the nearest airport with regular flights.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "From Sorsogon City",
+          "subtitle": "about 30 minutes",
+          "detail": "Jeepneys, vans and buses heading south to Juban, Irosin, Bulan or Matnog pass through Casiguran."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 12 hours",
+          "detail": "Overnight buses bound for Irosin, Bulan or Matnog run along the Maharlika Highway through the town."
+        }
+      ],
+      "footer": "Tricycles run from the poblacion to Barangay Inlagadian and the pier area."
+    },
+    "local_tip": "Do Inlagadian in the morning, when the trail to the falls is cooler, and come back to Plaza Escudero after dark, when the roses are lit.",
+    "faq": [
+      {
+        "question": "Is Casiguran, Sorsogon the same as Casiguran, Aurora?",
+        "answer": "No. Casiguran, Sorsogon is on Sorsogon Bay in the Bicol Region. Casiguran in Aurora is a different town on the Pacific coast of Central Luzon."
+      },
+      {
+        "question": "When should I visit the Blue Roses Park?",
+        "answer": "Go after sunset, when the LED roses are lit. The park is next to the pier at Plaza Escudero in Barangay Central."
+      },
+      {
+        "question": "How much time do I need in Casiguran?",
+        "answer": "Half a day is enough for the falls, spring and hilltop cross in Inlagadian plus an evening at the light park."
+      },
+      {
+        "question": "How do I get to Casiguran from Sorsogon City?",
+        "answer": "Take a jeepney, van or bus heading south on the Maharlika Highway toward Irosin or Matnog. The ride takes about 30 minutes."
+      }
+    ],
+    "tags": ["Light park", "Pilgrimage", "Cold springs", "Waterfalls", "Day trip"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Casiguran,_Sorsogon",
+      "https://benjielayug.com/2023/10/16000-blue-roses-park-casiguran-sorsogon.html",
+      "https://www.bicolmail.net/single-post/2-new-religious-sites-to-boost-sorsogon-tourism",
+      "https://coverstory.ph/experience-sorsogon-one-delicious-bite-at-a-time/",
+      "https://www.thepinaysolobackpacker.com/?p=15445",
+      "https://sorsogon.gov.ph/tourism/interactive-map/"
+    ]
+  },
+  {
+    "psgc": "056206000",
+    "town": "Castilla",
+    "province": "Sorsogon",
+    "thin": true,
+    "lede": "Castilla is a farming town on the north shore of Sorsogon Bay, on the highway between Albay and Sorsogon City. It is known locally for crabs from the bay and for Malawmawan, a small tadpole-shaped island offshore, but very little is set up for tourists.",
+    "summary": [
+      "Castilla sits on the national highway between Legazpi and Sorsogon City; buses and vans stop at Cumadcad Market.",
+      "Malawmawan Island is 15 to 30 minutes by boat from Barangay Macalaya; travel accounts describe it as privately owned, so ask about access first.",
+      "Barangay Poblacion calls itself the crab basket of the province and held a Kasag (crab) Festival in 2019.",
+      "The town was organized in 1827, was once part of Albay and takes its name from Castile in Spain.",
+      "Most visitors base in Sorsogon City, about 25 km away."
+    ],
+    "why": "Castilla shows the quiet, working side of Sorsogon Bay: crab country, mangrove rivers and an undeveloped island. Go with modest plans and you will have it mostly to yourself.",
+    "when": "The dry months from about March to May are best for the boat to Malawmawan, when the bay is usually calm. The crab festival, when held, falls in late June around the feast of St. John the Baptist.",
+    "where_to_base": "Base in Sorsogon City, about 30 minutes away, or in Legazpi if you are coming from Albay.",
+    "who": "Independent travelers and campers who are comfortable with basic, unorganized trips.",
+    "spots": [
+      {
+        "name": "Malawmawan Island",
+        "type": "island",
+        "desc": "A small tadpole-shaped island in Sorsogon Bay off Barangays Macalaya and Buenavista, with a brown-sand beach and a long sandbar. Travel accounts describe it as privately owned, with only a caretaker and Bantay-Dagat (sea patrol) staff living there, and no stores or fresh water; walking all the way around takes two to three hours.",
+        "tip": "Ask at the Macalaya port about current access before you hire a boat, and bring all the water and food you need.",
+        "photo_query": "Malawmawan Island Castilla Sorsogon"
+      },
+      {
+        "name": "Nasipit River",
+        "type": "river",
+        "desc": "A mangrove-lined river through Barangays Poblacion, San Isidro and Libtong, part of the Dulangan-Nasipit-Pili estuary, with the outline of Bulusan Volcano in the distance. In 2017 the town began floating-cottage cruises on the river with a Gawad Kalinga village that cooks seafood lunches, and fireflies gather along its banks at night.",
+        "tip": "Check with the municipal tourism office whether the cruises are still running before you make the trip.",
+        "photo_query": "Nasipit River Castilla Sorsogon"
+      },
+      {
+        "name": "St. John the Baptist Parish Church",
+        "type": "church",
+        "desc": "The town's parish church, part of the Diocese of Sorsogon, which church directories date to 1876. Its patron, St. John the Baptist, is honored on June 24.",
+        "tip": "Visit around the June feast to see the town at its busiest; on other days it is a quick stop in the poblacion.",
+        "photo_query": "Castilla Church Sorsogon St. John the Baptist"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Kasag (Sorsogon Bay crabs)",
+        "desc": "Crabs raised where fresh and salt water mix in Sorsogon Bay; Barangay Poblacion lands 100 to 200 kilos a day and sells them across the province.",
+        "where": "Poblacion market"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Kasag Festival",
+        "when": "Late June, around the June 24 feast of St. John the Baptist",
+        "desc": "Launched by Barangay Poblacion in 2019 with a 400-meter boodle fight of cooked crabs and root crops, a street dance in crab costumes and trade exhibits. Check locally whether it is held in a given year."
+      }
+    ],
+    "history": {
+      "heading": "Named for Castile",
+      "body": "Castilla was organized as a town in 1827 at a place called Bulabog before moving to its present site, and it was once part of Albay. Its name comes from Castile in Spain, said to be the hometown of a Spaniard named Eugenio Santos Martinez.\n\nThe town grew on the land: rattan and other forest products, root crops such as cassava, copra and abaca. Its southern shore on Sorsogon Bay supports crab and fish catches, and in recent years the barangays have tried to turn that bay life, from crab festivals to river cruises, into reasons for visitors to stop.",
+      "source": "https://sorsogon.gov.ph/tourism/interactive-map/"
+    },
+    "getting_there": {
+      "intro": "Castilla is on the national highway between Daraga, Albay and Sorsogon City, about 25 km from the provincial capitol. Bicol International Airport in Daraga is the nearest airport.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "From Legazpi or Daraga",
+          "subtitle": "under an hour",
+          "detail": "Buses and vans bound for Sorsogon City pass through Castilla; get off at Cumadcad Market."
+        },
+        {
+          "icon": "bus",
+          "title": "From Sorsogon City",
+          "subtitle": "about 30 minutes",
+          "detail": "Jeepneys, vans and buses heading north toward Legazpi run through the town."
+        },
+        {
+          "icon": "boat",
+          "title": "To Malawmawan Island",
+          "subtitle": "15 to 30 minutes by boat",
+          "detail": "Take a jeepney from Cumadcad to Barangay Macalaya and hire a boat at the Macalaya port."
+        }
+      ],
+      "footer": "Tricycles serve the poblacion and the barangays off the highway."
+    },
+    "local_tip": "Get off at Cumadcad Market rather than riding into Sorsogon City first; it is where jeepneys for the coastal barangays wait.",
+    "faq": [
+      {
+        "question": "Can I visit Malawmawan Island?",
+        "answer": "Travel accounts describe it as private, with a caretaker on site, so ask at the Macalaya port about access before you go. Boats take 15 to 30 minutes."
+      },
+      {
+        "question": "What is Castilla, Sorsogon known for?",
+        "answer": "Crabs from Sorsogon Bay, root crops, rattan and abaca, and the small island of Malawmawan."
+      },
+      {
+        "question": "Is Castilla worth a stop?",
+        "answer": "Only if you like quiet, unorganized trips. For most travelers it is the town you pass between Legazpi and Sorsogon City."
+      }
+    ],
+    "tags": ["Sorsogon Bay", "Island camping", "Crabs", "Mangroves", "Off the beaten path"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Castilla,_Sorsogon",
+      "https://sorsogon.gov.ph/tourism/interactive-map/",
+      "https://islandhopperphilippines.blogspot.com/2012/08/malawmawan-island-castilla-sorsogon.html",
+      "https://businessmirror.com.ph/river-deep-an-afternoon-cruise-along-the-nasipit-river-in-sorsogon/",
+      "https://bicolmail.net/single-post/2019/06/27/Sorsogon-holds-crab-fest",
+      "https://gcatholic.org/churches/local/sors0.htm"
+    ]
+  },
+  {
+    "psgc": "056207000",
+    "town": "Donsol",
+    "province": "Sorsogon",
+    "thin": false,
+    "lede": "Donsol is a farming and fishing town on the west coast of Sorsogon, known around the world for swimming with whale sharks, called butanding, in Donsol Bay. After dark, boat rides on the Ogod River pass mangrove trees lit up by fireflies.",
+    "summary": [
+      "The whale shark season usually runs from about November to June, with the best odds from February to May; sightings are never guaranteed.",
+      "Every trip starts at the Donsol Tourism Office and Butanding Visitors Center in Barangay Dancalan, with an orientation video and a Butanding Interaction Officer on each boat.",
+      "Up to six swimmers per boat and one boat per shark; no touching, no flash and no scuba, and keep about 3 meters away, clear of the tail.",
+      "The Ogod River firefly tour runs all year after dark, a short drive from town.",
+      "Donsol is about 1.5 to 2 hours by van from Legazpi, or about the same from Sorsogon City by way of Pilar."
+    ],
+    "why": "Donsol lets you swim with wild whale sharks that are never fed, guided by locals who have run the program since 1998. The firefly ride on the Ogod River makes a calm end to a day on the water.",
+    "when": "Come between February and May for the best chance of sharks and calm seas, and stay at least two days so you get more than one try. Outside the season, roughly July to October, sharks are rarely seen and the water is often rough.",
+    "where_to_base": "Stay at one of the resorts or homestays along the coastal road near the visitor center in Dancalan, so you can register as soon as the office opens. Legazpi works for a long day trip but leaves less time to try again.",
+    "who": "Snorkelers and wildlife lovers comfortable in open water, and families with confident swimmers.",
+    "spots": [
+      {
+        "name": "Whale shark interaction in Donsol Bay",
+        "type": "other",
+        "desc": "Whale sharks come into Donsol Bay to feed on plankton near the mouth of the Donsol River, and boats with a spotter and a Butanding Interaction Officer search the bay for them. When one is found, swimmers slip in with mask, snorkel and fins and swim alongside for a few minutes under the rules on distance and group size. Trips take about three hours, and some boats come back without a sighting.",
+        "tip": "Register early at the Butanding Visitors Center in Dancalan, bring your own mask and fins or rent them across the road, and skip sunscreen in the water as the briefing asks.",
+        "photo_query": "Donsol whale shark Sorsogon"
+      },
+      {
+        "name": "Ogod River firefly tour",
+        "type": "river",
+        "desc": "A night boat ride on the Ogod River, a short drive from Donsol, along banks lined with dozens of mangrove species where fireflies gather in the trees. The town introduced the tour to spread visitors beyond the whale shark boats, and a dinner on the river can be arranged ahead.",
+        "tip": "Pick a night with little moonlight, keep voices down and turn off any flash; book through the tourism office or the Dawitan Ogod page.",
+        "photo_query": "Ogod River fireflies Donsol"
+      },
+      {
+        "name": "Manta Bowl",
+        "type": "dive site",
+        "desc": "A submerged shoal in Ticao Pass, between Donsol and Ticao Island, where manta rays come to be cleaned and whale sharks sometimes pass. Diving is not allowed in Donsol Bay itself, so dive boats head out to the pass and to San Miguel Island off Ticao; strong currents make it a site for advanced divers.",
+        "tip": "Ask your resort whether a dive operator is running trips that season; December to May is the usual window for mantas.",
+        "photo_query": "Manta Bowl Ticao Pass Donsol"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Kinunot",
+        "desc": "Flaked fish cooked in coconut milk, traditionally made with shark or stingray; with shark catching restricted, many cooks now use smoked fish instead.",
+        "where": "Resort restaurants and eateries in town"
+      },
+      {
+        "name": "Tamisan",
+        "desc": "A local squid caught off Barangay Santa Cruz, known for being sweeter than the usual catch."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Butanding Festival",
+        "when": "Usually in May",
+        "desc": "A week of thanksgiving for the whale shark season with a regatta, a river parade, street dancing with whale shark floats and a pasalubong fair. It returned in 2023 after a pause during the pandemic."
+      }
+    ],
+    "history": {
+      "heading": "From anvils to whale sharks",
+      "body": "Donsol became a town separate from Albay in 1668 and moved to Sitio Barra in 1831. One account links its name to the Bicol word for anvil, and in 1996 the National Museum unearthed an old metalworking site in the town.\n\nFor generations fishermen saw the whale sharks in the bay as a nuisance. After divers swam with them in December 1997 and dozens of sharks drew national attention in 1998, the government banned catching and selling them, and the town, WWF-Philippines and the Department of Tourism built a community-run interaction program with trained local guides. After several lean seasons with few sharks, sightings picked up again from 2024.",
+      "source": "https://en.wikipedia.org/wiki/Donsol"
+    },
+    "getting_there": {
+      "intro": "Donsol is on the west coast of Sorsogon, about 94 km by road from Legazpi and 66 km from Sorsogon City. Fly to Bicol International Airport in Daraga, Albay, or ride an overnight bus to Legazpi.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Via Bicol International Airport",
+          "subtitle": "about 2 to 2.5 hours by land after landing",
+          "detail": "Flights from Manila land in Daraga; ride to the Legazpi terminal and take a van or minibus to Donsol."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 10 to 12 hours to Legazpi",
+          "detail": "Take an overnight bus to Legazpi, then a van or jeepney for the last 1.5 to 2 hours to Donsol."
+        },
+        {
+          "icon": "car",
+          "title": "From Sorsogon City",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Drive north on the Maharlika Highway to Putiao in Pilar, then west on the Pilar-Donsol road."
+        }
+      ],
+      "footer": "Vans stop in the town center; tricycles take you to the resorts and visitor center on the coast and to the Ogod River jump-off."
+    },
+    "local_tip": "Plan for at least two mornings on the water. Whale sharks follow the plankton, tides and weather, and a second try improves your chances.",
+    "faq": [
+      {
+        "question": "When is whale shark season in Donsol?",
+        "answer": "From about November to June, with the best chances from February to May. Sightings are never guaranteed, since the sharks are wild and come and go with the plankton."
+      },
+      {
+        "question": "What are the rules for swimming with whale sharks in Donsol?",
+        "answer": "Each boat carries at most six swimmers with a Butanding Interaction Officer, and only one boat approaches a shark at a time. Do not touch, ride or block the shark, keep about 3 meters away and clear of the tail, and leave flash, scuba gear and underwater scooters behind."
+      },
+      {
+        "question": "Are the whale sharks in Donsol fed?",
+        "answer": "No. Feeding is prohibited, and the sharks are seen only when they come into the bay on their own, which is why sightings vary from day to day."
+      },
+      {
+        "question": "Do I need to be a strong swimmer?",
+        "answer": "You need to be comfortable snorkeling in open, deep water. The interaction officer tells you when to enter, but the sharks keep moving and you swim to stay alongside."
+      },
+      {
+        "question": "Can I see the fireflies year-round?",
+        "answer": "Yes, the Ogod River tour runs all year. Darker nights around the new moon are best."
+      }
+    ],
+    "tags": ["Whale sharks", "Snorkeling", "Fireflies", "Mangroves", "Manta rays", "Responsible tourism"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donsol",
+      "https://benjielayug.com/2023/03/whale-shark-interaction-donsol-sorsogon.html",
+      "https://read.thebenildean.org/2024/08/escape-the-city-life-with-these-8-must-visit-spots-in-sorsogon",
+      "https://www.gmanetwork.com/regionaltv/features/100271/sorsogon-hopeful-of-benefits-of-whale-shark-season/story",
+      "https://www.gmanetwork.com/news/lifestyle/travel/219743/stars-and-fireflies-along-the-ogod-river-in-donsol/story",
+      "https://ptvnews.ph/donsol-lgu-wwf-renew-pledge-for-eco-tourism-programs/",
+      "https://www.journeyera.com/?p=12786",
+      "https://www.wheresidewalksend.com/?p=25170",
+      "https://ditosapilipinas.com/luzon/news/article/03/06/2025/butanding-returns-to-donsol-sorsogon/1385",
+      "https://coverstory.ph/experience-sorsogon-one-delicious-bite-at-a-time/",
+      "https://sorsogon.gov.ph/tourism/interactive-map/"
+    ]
+  },
+  {
+    "psgc": "056208000",
+    "town": "Gubat",
+    "province": "Sorsogon",
+    "thin": false,
+    "lede": "Gubat is the surf town of Sorsogon, a Pacific-facing municipality about 20 km from Sorsogon City where sandy beach breaks at Buenavista suit first-timers. In town, a parish church begun in 1778 keeps one of the oldest rectories in Bicol.",
+    "summary": [
+      "Gubat is a 30-minute jeepney ride from Sorsogon City and about 12 hours by bus from Manila.",
+      "Surf season runs from about October to March, with waves of roughly 2 to 5 feet on sand-bottom breaks.",
+      "Buenavista Surf Camp and Lola Sayong Eco-Surf Camp sit side by side in Barangay Buenavista and rent boards and arrange lessons.",
+      "Rizal Beach is a separate long beach where locals swim and walk.",
+      "The Ginubat Festival runs June 1 to 13 and ends on the feast of St. Anthony of Padua."
+    ],
+    "why": "Gubat is one of the easiest places in southern Luzon to learn to surf, with sandy bottoms, small waves and local instructors. The town itself rewards a walk, with an old church, a heritage house and warm timitim at the market.",
+    "when": "October to March brings the Pacific swells surfers come for, and locals say the start and end of the season are best. April and May are hot and calm, good for swimming at Rizal Beach, and typhoons can hit from about July to December.",
+    "where_to_base": "Surfers stay at the camps in Barangay Buenavista, right on the beach. For more choice and easier transport, stay in Gubat town or in Sorsogon City.",
+    "who": "Beginner surfers, beach campers and travelers using Gubat as a base for Barcelona and Bulusan.",
+    "spots": [
+      {
+        "name": "Buenavista Beach and surf camps",
+        "type": "beach",
+        "desc": "A long, gently sloping beach of fine sand facing the Pacific in Barangay Buenavista, where Gubat's surf scene began on a reef break now called Nico's Reef. Buenavista Surf Camp and Lola Sayong Eco-Surf Camp offer board rentals, lessons, cottages and tent space, and the Lunad sa Balod surf contest and music festival has been held here in October. Other breaks along the coast are at Panganiban, Pinontingan and Rizal.",
+        "tip": "Ask the camp staff which break suits your level that day, and come for sunrise, which rises straight out of the Pacific here.",
+        "photo_query": "Buenavista surf Gubat Sorsogon"
+      },
+      {
+        "name": "Rizal Beach",
+        "type": "beach",
+        "desc": "A long white-sand beach on the Gubat coast that local families use for swimming and long walks; some residents jog the roughly 5 km from town. Vendors sell shell crafts along the shore.",
+        "tip": "Take a tricycle from the poblacion and go in the morning, when the sand is cooler and the beach is quiet.",
+        "photo_query": "Rizal Beach Gubat Sorsogon"
+      },
+      {
+        "name": "St. Anthony of Padua Parish Church",
+        "type": "church",
+        "desc": "The parish church was planned in 1768 and construction began in 1778; it has been renovated several times but still stands on its original foundation. Its rectory is one of only two in the Bicol region that date back that far.",
+        "tip": "Visit during the Ginubat Festival in early June for the feast, or on a weekday morning for a quiet look at the old rectory.",
+        "photo_query": "Gubat Church St. Anthony of Padua Sorsogon"
+      },
+      {
+        "name": "Escurel-Sabater House (Gubat Heritage Center)",
+        "type": "heritage",
+        "desc": "One of the few old houses left in the town center, at the corner of Diaz and Quezon Streets. In 2017 the Sabater heirs donated the house and the lot beside it to the town to be kept as a heritage center for artifacts, antiques and Gubatnon arts and literature.",
+        "tip": "Ask at the municipal tourism office whether the house is open, since restoration has been ongoing.",
+        "photo_query": "Escurel Sabater House Gubat"
+      },
+      {
+        "name": "Liyang Cave and Spring",
+        "type": "cave",
+        "desc": "A cave with a cold spring in Barangay Nazareno, featured in a TV documentary in 2019. There are no facilities nearby, which gives it a remote feel.",
+        "tip": "Bring a change of clothes and a light jacket, since the water is cold, and ask in Nazareno for someone to show you the way.",
+        "photo_query": "Liyang Cave Gubat Sorsogon"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Timitim",
+        "desc": "Gubat's own kakanin of steamed grated cassava with coconut milk, topped with pili, cheese, corn or salted egg. A local vendor credits a member of the Camara family with introducing it in the 1970s, and it is best eaten hot.",
+        "where": "Gubat public market"
+      },
+      {
+        "name": "Pili nut sweets",
+        "desc": "Molido, caramel-coated and sugar-coated pili, made from nuts grown around the province.",
+        "where": "Gubat public market"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Ginubat Festival",
+        "when": "June 1 to 13",
+        "desc": "Two weeks of events for St. Anthony of Padua, the patron, ending on his June 13 feast, which is also the town's founding anniversary."
+      },
+      {
+        "name": "Lunad sa Balod",
+        "when": "Usually October, dates vary",
+        "desc": "A surfing competition and music festival organized by the local surf community at Buenavista Surf Camp."
+      }
+    ],
+    "history": {
+      "heading": "A town named for a raid",
+      "body": "Gubat began as a large barrio of Bulusan, with its early settlers living at Buri, now Barangay Buenavista, and it dates its founding to June 13, 1764. The name is usually traced to guinobat, a native word for raided, from the Moro pirate attacks of the time. A local legend says the townspeople held up a statue of St. Anthony during one raid and the attackers turned back.\n\nThe parish church was planned in 1768 and built from 1778, and it still rests on its first foundation. In more recent decades local surfers and the town government began promoting the beach breaks at Buenavista, and surf camps, lessons and a yearly competition have since made surfing part of Gubat's identity.",
+      "source": "https://en.wikipedia.org/wiki/Gubat,_Sorsogon"
+    },
+    "getting_there": {
+      "intro": "Gubat is on the Pacific coast about 20 km east of Sorsogon City. Fly to Bicol International Airport in Daraga, Albay, or ride an overnight bus from Manila.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 12 hours",
+          "detail": "Several bus lines, including DLTB, Philtranco and Penafrancia, run from Cubao and Pasay to Gubat."
+        },
+        {
+          "icon": "plane",
+          "title": "Via Bicol International Airport",
+          "subtitle": "about 2 to 2.5 hours by land after landing",
+          "detail": "From the airport in Daraga, take a van or bus to Sorsogon City, about an hour from Legazpi, then a jeepney to Gubat."
+        },
+        {
+          "icon": "bus",
+          "title": "From Sorsogon City",
+          "subtitle": "about 30 minutes",
+          "detail": "Jeepneys to Gubat leave Sorsogon City throughout the day. From Gubat town, jeepneys bound for Bulusan pass the Buenavista surf camps."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion, Rizal Beach and the inner barangays."
+    },
+    "local_tip": "Buy timitim at the public market while it is still warm from the steamer; it loses much of its charm once it cools.",
+    "faq": [
+      {
+        "question": "Is Gubat good for beginner surfers?",
+        "answer": "Yes. The breaks at Buenavista have sandy bottoms and waves of about 2 to 5 feet in season, and both surf camps offer lessons and board rentals."
+      },
+      {
+        "question": "When is surf season in Gubat?",
+        "answer": "About October to March. Waves are usually small outside those months, though some swells reach into May."
+      },
+      {
+        "question": "How do I get to Gubat from Sorsogon City?",
+        "answer": "Take a jeepney bound for Gubat, about 30 minutes. For the surf camps, ride on toward Bulusan and get off at Buenavista, or take a tricycle from town."
+      },
+      {
+        "question": "Where can I stay in Gubat?",
+        "answer": "The surf camps in Buenavista have cottages and tent space right on the beach. For hotels with more facilities, stay in Sorsogon City."
+      },
+      {
+        "question": "What should I buy in Gubat?",
+        "answer": "Timitim and pili sweets from the public market, and abaca slippers and bags woven in the local salanigo design."
+      }
+    ],
+    "tags": ["Surfing", "Beaches", "Heritage church", "Timitim", "Surf camps"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gubat,_Sorsogon",
+      "https://www.lakwatsero.com/?p=17183",
+      "https://www.pinoyadventurista.com/2020/06/gubat-sorsogon-things-to-do-tourist-spots-resorts-blog.html",
+      "https://triptheislands.com/?p=11466",
+      "https://bengoeswhere.com/2022/11/11/sorsogon-sauntering-at-the-tip-of-the-bicol-peninsula/",
+      "https://coverstory.ph/experience-sorsogon-one-delicious-bite-at-a-time/",
+      "https://www.taraletsanywhere.com/things-to-do-sorsogon",
+      "https://sorsogon.gov.ph/tourism/interactive-map/"
+    ]
+  },
+  {
+    "psgc": "056209000",
+    "town": "Irosin",
+    "province": "Sorsogon",
+    "thin": false,
+    "lede": "Irosin is Sorsogon's only landlocked town, built in a volcanic caldera at the foot of Mount Bulusan and known for its hot and cold springs. Rice fields cover the valley floor, and a hilltop church looks across them to the volcano.",
+    "summary": [
+      "Irosin is on the Maharlika Highway about 43 km from Sorsogon City, around an hour by bus or van.",
+      "Mateo Hot and Cold Spring Resort, still called San Benon by locals, is about 4 km from the town center at the foot of Mount Bulusan.",
+      "Cold springs such as Bolos sit right off the highway, and Lake Danao in Barangay Patag has boating and a short trail to Naglahaw Falls.",
+      "Mount Bulusan is active; check PHIVOLCS advisories before you go, since ashfall and mudflow warnings can cover the valley.",
+      "The Paray Festival, a rice-harvest thanksgiving, is held in the last week of September with the fiesta of St. Michael the Archangel."
+    ],
+    "why": "Irosin is where you soak after a day at Bulusan Lake, in spring-fed pools that run from steaming to cold. The views across the rice valley to the volcano make it more than a pit stop.",
+    "when": "The hot pools are most pleasant on the cooler evenings from about November to February, and the dry months from March to May are best for Lake Danao and the falls. Typhoons can bring floods from about July to December.",
+    "where_to_base": "Stay at a spring resort in Barangay Monbon or an inn in the poblacion. Irosin is central for Bulusan Lake, Bulan and Matnog.",
+    "who": "Travelers looking for hot springs, rural valley scenery and an easy base for Bulusan and the south coast.",
+    "spots": [
+      {
+        "name": "Mateo Hot and Cold Spring Resort (San Benon)",
+        "type": "spring",
+        "desc": "A spring resort in Sitio San Benon, Barangay Monbon, set in forest at the foot of Mount Bulusan about 4 km from the town center. Spring water feeds a steaming sulfuric hot pool, a lukewarm pool and a cold pool, and there are cottages and rooms for overnight stays.",
+        "tip": "It fills up on weekends, so come on a weekday if you can, and ask about the evening swim hours.",
+        "photo_query": "Mateo Hot Spring Irosin Sorsogon"
+      },
+      {
+        "name": "St. Michael the Archangel Parish Church",
+        "type": "church",
+        "desc": "Irosin's parish church stands on a hill in the town center, reached by a long flight of concrete steps or by road. From the top you look over the town and the caldera to Mount Bulusan, and a grotto of the Virgin Mary sits on the hill beside it.",
+        "tip": "Walk up the steps and come down by the road; the old Balaguer and Camara houses are a short walk away.",
+        "photo_query": "Irosin Church hilltop Sorsogon"
+      },
+      {
+        "name": "Valley View Park",
+        "type": "viewpoint",
+        "desc": "A roadside lookout on the uphill road toward Bulan and Matnog, with cemented cottages on the cliff edge overlooking Irosin's rice fields and Mount Bulusan. Eateries and kiosks have made it a rest stop for truckers and travelers on the Maharlika Highway.",
+        "tip": "Stop on your way to or from Bulan or Matnog for a snack and the view.",
+        "photo_query": "Valley View Irosin Sorsogon"
+      },
+      {
+        "name": "Bolos Cold Spring",
+        "type": "spring",
+        "desc": "A clear, cold spring in Barangay Bolos right along the Maharlika Highway, with carinderias nearby. The valley has several other cold springs, including Omagom near the highway and Panggero in Patag.",
+        "tip": "It makes an easy stop on a road trip; bring a change of clothes and eat at the carinderias after a dip.",
+        "photo_query": "Bolos cold spring Irosin"
+      },
+      {
+        "name": "Lake Danao and Naglahaw Falls",
+        "type": "lake",
+        "desc": "A small lake in Barangay Patag, about 20 minutes from the town center, with boating, a zipline and ATV rides. A short, beginner-level hike leads to Naglahaw Falls on the border with Bulusan, which Bulusan calls Hulugan Falls.",
+        "tip": "Allow about three hours including waits for the activities, and wear sandals with grip for the falls trail.",
+        "photo_query": "Lake Danao Patag Irosin"
+      },
+      {
+        "name": "The Pili Haven",
+        "type": "farm",
+        "desc": "A farm in Barangay Gulang-Gulang run by a local pili products maker, with pili trees, vegetable and fruit gardens, A-frame nipa huts, wooden cabins for overnight stays, a restaurant and a pasalubong shop.",
+        "tip": "Come in the morning for a walk under the pili trees, and order meals ahead since some dishes run out.",
+        "photo_query": "The Pili Haven Irosin"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pili nuts and pili oil",
+        "desc": "Irosin grows pili, and local makers sell candied and roasted nuts as well as pili cooking oil.",
+        "where": "The Pili Haven and pasalubong shops in town"
+      },
+      {
+        "name": "Suman sa kalabasa",
+        "desc": "Sticky rice suman with pumpkin, wrapped in banana leaves, a common breakfast in Irosin homes."
+      },
+      {
+        "name": "Hinagom",
+        "desc": "A brown rice cake made from the hinagom variety of glutinous rice, sold by home cooks and caterers in Irosin."
+      },
+      {
+        "name": "Nilupak",
+        "desc": "Cassava pounded until soft and chewy, sold by local caterers as merienda."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Paray Festival",
+        "when": "Last week of September",
+        "desc": "Held with the September 29 feast of St. Michael the Archangel, it gives thanks for the rice harvest with parades, street dancing and drums, and the dance groups often act out St. Michael's battle with Satan."
+      }
+    ],
+    "history": {
+      "heading": "A town in the caldera",
+      "body": "Irosin was once part of Bulusan and known as Hinan-ay. It became a separate town in 1880 and took its present name from a Bicol word tied to the erosion and landslides along its rivers. The valley it sits in is a caldera left by an ancient eruption, and its fertile soil made Irosin the rice granary of the province.\n\nWater has shaped the town since: a flood on December 24, 1933 killed many residents, and a concrete river dike went up in 1937. The presidencia, begun in 1888, was riddled with bullets when New People's Army rebels attacked on April 10, 1989, an event later made into a film, and has since been repaired.",
+      "source": "https://en.wikipedia.org/wiki/Irosin"
+    },
+    "getting_there": {
+      "intro": "Irosin is on the Maharlika Highway in the middle of southern Sorsogon, about 43 km from Sorsogon City and 20 km from Bulan. The nearest airport with regular flights is Bicol International Airport in Daraga, Albay.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 12 to 14 hours",
+          "detail": "Overnight buses bound for Irosin, Bulan or Matnog run through the town on the Maharlika Highway."
+        },
+        {
+          "icon": "bus",
+          "title": "From Sorsogon City",
+          "subtitle": "about 1 hour",
+          "detail": "Buses, vans and jeepneys heading to Irosin, Bulan or Matnog leave from the Sorsogon City terminal."
+        },
+        {
+          "icon": "plane",
+          "title": "Via Bicol International Airport",
+          "subtitle": "about 2.5 to 3 hours by land after landing",
+          "detail": "Fly from Manila to Daraga, Albay, ride to Sorsogon City and continue south to Irosin."
+        }
+      ],
+      "footer": "Tricycles and motorcycles reach the springs in Monbon, Lake Danao in Patag and the road up to Bulusan Lake."
+    },
+    "local_tip": "Spend the day at Bulusan Lake or the Patag falls and save the hot spring for the evening, when the air in the valley cools and the warm pools feel best.",
+    "faq": [
+      {
+        "question": "Where are the hot springs in Irosin?",
+        "answer": "The best known is Mateo Hot and Cold Spring Resort, also called San Benon, in Barangay Monbon about 4 km from town. It has hot, lukewarm and cold pools fed by springs at the foot of Mount Bulusan."
+      },
+      {
+        "question": "Is it safe to visit Irosin while Mount Bulusan is active?",
+        "answer": "The town lies outside the 4 km Permanent Danger Zone, but ashfall and mudflows can affect the valley during unrest. Check PHIVOLCS advisories and local announcements before you go."
+      },
+      {
+        "question": "How far is Bulusan Lake from Irosin?",
+        "answer": "It is a short ride, and tricycles in Irosin can be hired for the trip to the park entrance in Bulusan."
+      },
+      {
+        "question": "When is the Irosin fiesta?",
+        "answer": "In the last week of September, ending on the September 29 feast of St. Michael the Archangel, with the Paray Festival street dancing."
+      }
+    ],
+    "tags": ["Hot springs", "Cold springs", "Volcano views", "Rice valley", "Pili", "Paray Festival"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irosin",
+      "https://www.mariaronabeltran.com/2022/07/irosin-tourist-spots-where-to-go-what.html",
+      "https://benjielayug.com/2023/03/mateo-hot-and-cold-spring-resort-irosin-sorsogon.html",
+      "https://sites.google.com/view/municipality-of-irosin/about/performing-arts",
+      "https://www.taraletsanywhere.com/things-to-do-sorsogon",
+      "https://bengoeswhere.com/2022/11/11/sorsogon-sauntering-at-the-tip-of-the-bicol-peninsula/",
+      "https://www.thepinaysolobackpacker.com/?p=15445",
+      "https://coverstory.ph/experience-sorsogon-one-delicious-bite-at-a-time/",
+      "https://sorsogon.gov.ph/tourism/interactive-map/"
+    ]
+  }
+]
