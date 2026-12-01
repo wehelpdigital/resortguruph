@@ -200,11 +200,32 @@ class TripsController extends Controller
     public function storePlan(Request $request, TripRecommender $rec, TravelGeo $geo)
     {
         $d = $this->planInput($request, $geo) + $request->validate([
-            'keys' => 'required|array|min:1|max:120', 'keys.*' => 'string|max:20',
+            'keys' => 'required_without:route|array|max:120', 'keys.*' => 'string|max:20',
+            // a route built stop by stop: days in order, each with its stops and where you sleep
+            'route' => 'nullable|array|max:30', 'route.*.stops' => 'array|max:15', 'route.*.stops.*' => 'string|max:20',
+            'route.*.night' => 'nullable|string|max:120', 'route.*.moved' => 'nullable|boolean',
+            'foods' => 'nullable|array|max:30', 'foods.*' => 'string|max:20',
             'title' => 'nullable|string|max:160', 'start_date' => 'nullable|date', 'travelers' => 'nullable|string|max:60',
         ]);
         $base = !empty($d['base']) ? $geo->town($d['prov'], $d['base']) : null;
-        $items = $rec->itemsFromKeys($d['prov'], $d['keys']);
+
+        if (!empty($d['route'])) {
+            $route = array_slice(array_values($d['route']), 0, $d['days']);
+            if (!array_filter($route, fn ($day) => !empty($day['stops']))) return response()->json(['message' => 'Add at least one stop to your route.'], 422);
+            $trip = RgTrip::create([
+                'owner_id' => Auth::id(),
+                'title' => trim((string) ($d['title'] ?? '')) ?: $d['days'] . ' ' . ($d['days'] === 1 ? 'day' : 'days') . ' in ' . $d['prov'],
+                'destination' => $d['prov'], 'base_place' => $base['n'] ?? null,
+                'start_date' => $d['start_date'] ?? null, 'days' => $d['days'], 'travelers' => $d['travelers'] ?? null,
+                'pace' => $d['pace'] ?? 'balanced', 'interests' => $d['interests'] ?? [],
+            ]);
+            $rec->applyRoute($trip, $d['prov'], $route, $d['foods'] ?? []);
+            RgAuditLog::record('trip_created', ['target_type' => 'trip', 'target_id' => $trip->id]);
+            session()->flash('flash', 'Your trip is ready, day by day as you planned it. Drag anything to fine-tune it.');
+            return response()->json(['ok' => true, 'redirect' => route('dashboard.trips.show', $trip)]);
+        }
+
+        $items = $rec->itemsFromKeys($d['prov'], $d['keys'] ?? []);
         if (!$items) return response()->json(['message' => 'Pick at least one place.'], 422);
 
         $trip = DB::transaction(function () use ($d, $base, $items) {

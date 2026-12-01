@@ -5,27 +5,53 @@
     var csrf = (document.querySelector('meta[name="csrf-token"]') || {}).content || '';
     var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
     var LABELS = { beaches: 'Beaches', nature: 'Nature', heritage: 'Heritage', food: 'Food', culture: 'Culture', diving: 'Diving', family: 'Family', budget: 'Budget' };
+    var COLORS = ['#ef5b3a', '#38bdf8', '#34d399', '#c084fc', '#fbbf24', '#f472b6', '#22d3ee', '#a3e635', '#fb923c', '#60a5fa'];
+    var START_HOUR = { relaxed: 9, balanced: 8, packed: 7 };
+    var DAY_STOPS = { relaxed: 3, balanced: 4, packed: 5 };
     var ICON = {
-        car: '<svg viewBox="0 0 24 24"><path d="M5 16l1.5-5h11L19 16"/><rect x="3" y="16" width="18" height="4" rx="1"/><circle cx="7.5" cy="20" r=".5"/><circle cx="16.5" cy="20" r=".5"/></svg>',
+        car: '<svg viewBox="0 0 24 24"><path d="M5 16l1.5-5h11L19 16"/><rect x="3" y="16" width="18" height="4" rx="1"/></svg>',
         boat: '<svg viewBox="0 0 24 24"><path d="M3 17l2 3h14l2-3z"/><path d="M12 3v11M12 4l6 9h-6"/></svg>',
         pin: '<svg viewBox="0 0 24 24"><path d="M12 21s-7-7.5-7-13a7 7 0 0 1 14 0c0 5.5-7 13-7 13z"/><circle cx="12" cy="8" r="2.5"/></svg>',
         clock: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+        moon: '<svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>',
         plus: '<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>'
     };
-    var S = { step: 1, prov: null, days: 3, date: '', flexible: true, who: '', pace: 'balanced', interests: [], base: null,
-              items: [], byKey: {}, picked: [], fit: null, tab: 'all', bases: [], titleTouched: false, busy: false };
+    var S = { step: 1, prov: null, days: 3, date: '', flexible: true, who: '', pace: 'balanced', interests: [], titleTouched: false, busy: false, veh: 'car', foods: [], foodsInit: false };
+    var D = { key: '', items: [], byKey: {}, bases: [], others: [], budget: 540, maxReturn: 150, k: { road: 1.35, kmh: 40, boat: 28, boatExtra: 60, fly: 350 } };
+    var R = null; // the route being built
 
     function $(s, el) { return (el || root).querySelector(s); }
     function $$(s, el) { return [].slice.call((el || root).querySelectorAll(s)); }
     function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
     function plural(n, one, many) { return n + ' ' + (n === 1 ? one : many); }
-    function isPicked(k) { return S.picked.indexOf(k) !== -1; }
-    function hint(t) { $('[data-hint]').textContent = t; }
+    function hint(t) { var h = $('[data-hint]'); if (h) h.innerHTML = t; }
     function month() { return (!S.flexible && S.date) ? +S.date.slice(5, 7) : null; }
-    function baseName() { var b = S.bases.filter(function (x) { return x.k === S.base; })[0]; return b ? b.n : 'your base'; }
     function defaultTitle() { return plural(S.days, 'day', 'days') + ' in ' + S.prov; }
 
+    // ------------------------------------------------------------ travel time (same estimate as the server)
+    function km(a, b) {
+        var p = Math.PI / 180, h = Math.pow(Math.sin((b[0] - a[0]) * p / 2), 2) + Math.cos(a[0] * p) * Math.cos(b[0] * p) * Math.pow(Math.sin((b[1] - a[1]) * p / 2), 2);
+        return 2 * 6371 * Math.asin(Math.min(1, Math.sqrt(h)));
+    }
+    function r5(m) { return Math.max(5, Math.round(m / 5) * 5); }
+    function leg(a, b) {
+        if (!a || !b || !a.ll || !b.ll) return [30, 'drive'];
+        var d = km(a.ll, b.ll), K = D.k;
+        if ((a.i || 'luzon') !== (b.i || 'luzon')) return d >= K.fly ? [r5(120 + d / 500 * 60 + 60), 'flight'] : [r5(d / K.boat * 60 + K.boatExtra), 'boat'];
+        if (d < 1.5) return [10, 'near'];
+        return [r5(d * K.road / K.kmh * 60 + 10), 'drive'];
+    }
+    function label(m) {
+        if (m < 60) return 'about ' + m + ' min';
+        var h = Math.floor(m / 60), mm = Math.round((m % 60) / 15) * 15;
+        if (mm === 60) { h++; mm = 0; }
+        return 'about ' + h + ' h' + (mm ? ' ' + mm + ' min' : '');
+    }
+    function short(m) { return label(m).replace('about ', ''); }
+    function clock(min) { var h = Math.floor(min / 60) % 24, m = Math.round(min % 60); var ap = h >= 12 ? 'PM' : 'AM'; var hh = h % 12 || 12; return hh + ':' + (m < 10 ? '0' : '') + m + ' ' + ap; }
+
     // ------------------------------------------------------------ steps
+    var PROGRESS = [0, 10, 30, 50, 75, 100];
     function go(n) {
         if (n === S.step) return;
         var cur = $('[data-step="' + S.step + '"]'), next = $('[data-step="' + n + '"]');
@@ -35,29 +61,38 @@
             next.hidden = false; next.classList.add('is-active');
             var top = root.getBoundingClientRect().top + window.scrollY - 90;
             if (window.scrollY > top) window.scrollTo({ top: top, behavior: reduce ? 'auto' : 'smooth' });
+            if (n === 5) preview();
         }, reduce ? 0 : 200);
+        var from = S.step;
         S.step = n;
-        if (n === 4) { if (!S.titleTouched) $('[data-title]').value = defaultTitle(); load(false); }
         if (n === 3 && S.who === 'Family with kids' && !S.interests.length) toggleInterest('family', true);
+        if (n === 4 && from === 3) enterRoute();
         chrome();
     }
     function chrome() {
         $$('[data-step-dot]').forEach(function (li) { var k = +li.dataset.stepDot; li.classList.toggle('is-on', k === S.step); li.classList.toggle('is-done', k < S.step); });
-        $('[data-progress]').style.width = [0, 12, 40, 68, 100][S.step] + '%';
+        $('[data-progress]').style.width = PROGRESS[S.step] + '%';
         $('[data-back]').hidden = S.step === 1;
-        $('[data-fit-wrap]').hidden = S.step !== 4;
-        $('[data-hint]').hidden = S.step === 4;
-        $('[data-days-open]').hidden = S.step !== 4;
-        if (S.step !== 4) $('[data-days-panel]').hidden = true;
-        var next = $('[data-next]'), label = $('[data-next-label]');
-        if (S.step === 1) { next.disabled = !S.prov; label.textContent = 'Next'; hint(S.prov ? S.prov + ' it is. Next: how long you are staying.' : 'Choose a destination to start.'); }
-        if (S.step === 2) { next.disabled = false; label.textContent = 'Next'; hint(plural(S.days, 'day', 'days') + ' at a ' + S.pace + ' pace' + (S.who ? ', ' + S.who.toLowerCase() : '') + '.'); }
-        if (S.step === 3) { next.disabled = false; label.textContent = S.interests.length ? 'Show my places' : 'Skip, show the best'; hint(S.interests.length ? S.interests.map(function (i) { return LABELS[i]; }).join(', ') : 'No preference: we will mix the best of everything.'); }
-        if (S.step === 4) { next.disabled = !S.picked.length || S.busy; label.textContent = 'Create my trip'; }
-        next.classList.toggle('is-ready', S.step === 4 && S.picked.length > 0);
+        var next = $('[data-next]'), lbl = $('[data-next-label]');
+        next.classList.remove('is-ready');
+        if (S.step === 1) { next.disabled = !S.prov; lbl.textContent = 'Next'; hint(S.prov ? esc(S.prov) + ' it is. Next: how long you are staying.' : 'Choose a destination to start.'); }
+        if (S.step === 2) { next.disabled = false; lbl.textContent = 'Next'; hint(plural(S.days, 'day', 'days') + ' at a ' + S.pace + ' pace' + (S.who ? ', ' + esc(S.who.toLowerCase()) : '') + '.'); }
+        if (S.step === 3) { next.disabled = false; lbl.textContent = 'Plan my route'; hint(S.interests.length ? S.interests.map(function (i) { return LABELS[i]; }).join(', ') : 'No preference: we will show the best of everything.'); }
+        if (S.step === 4) {
+            var stops = R ? R.days.reduce(function (n, d) { return n + d.stops.length; }, 0) : 0;
+            next.disabled = !stops; lbl.textContent = 'See my route';
+            next.classList.toggle('is-ready', stops > 0);
+            if (!R || !R.start) hint('Choose where you start.');
+            else hint('<b>Day ' + (R.d + 1) + ' of ' + S.days + '</b> · ' + plural(R.days[R.d].stops.length, 'stop', 'stops') + ' · ' + short(Math.max(0, D.budget - R.used)) + ' left today');
+        }
+        if (S.step === 5) { next.disabled = S.busy; lbl.textContent = 'Create my trip'; next.classList.add('is-ready'); hint('Looks good? Create it. You can still change anything afterwards.'); }
         $$('[data-dest-name]').forEach(function (e) { e.textContent = S.prov || ''; });
     }
-    $('[data-next]').addEventListener('click', function () { if (S.step < 4) go(S.step + 1); else create(); });
+    $('[data-next]').addEventListener('click', function () {
+        if (S.step < 4) go(S.step + 1);
+        else if (S.step === 4) finishRoute();
+        else create();
+    });
     $('[data-back]').addEventListener('click', function () { if (S.step > 1) go(S.step - 1); });
     $$('[data-step-dot]').forEach(function (li) { li.addEventListener('click', function () { var k = +li.dataset.stepDot; if (k < S.step) go(k); }); });
 
@@ -76,7 +111,7 @@
     $$('[data-dest]').forEach(function (btn) {
         btn.addEventListener('click', function () {
             $$('[data-dest]').forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
-            if (S.prov !== btn.dataset.dest) { S.prov = btn.dataset.dest; S.base = null; S.picked = []; }
+            if (S.prov !== btn.dataset.dest) { S.prov = btn.dataset.dest; R = null; D.key = ''; S.foodsInit = false; }
             chrome();
             setTimeout(function () { if (S.step === 1) go(2); }, reduce ? 0 : 420);
         });
@@ -89,7 +124,7 @@
         daysOut.textContent = S.days; daysOut.setAttribute('data-unit', S.days === 1 ? 'day' : 'days');
         daysOut.classList.remove('tw-bump'); void daysOut.offsetWidth; daysOut.classList.add('tw-bump');
         $$('[data-days-set]').forEach(function (c) { c.classList.toggle('is-on', +c.dataset.daysSet === S.days); });
-        if (!S.titleTouched && S.prov) $('[data-title]').value = defaultTitle();
+        if (!S.titleTouched && S.prov) $$('[data-title]').forEach(function (t) { t.value = defaultTitle(); });
         chrome();
     }
     setDays(3);
@@ -121,218 +156,514 @@
     }
     $$('[data-int]').forEach(function (b) { b.addEventListener('click', function () { toggleInterest(b.dataset.int); }); });
 
-    // ------------------------------------------------------------ 4. places
-    var reqId = 0;
+    // ------------------------------------------------------------ 4. route, stop by stop
     function query() {
         var p = new URLSearchParams({ prov: S.prov, days: S.days, pace: S.pace });
-        if (S.base) p.set('base', S.base);
         S.interests.forEach(function (i) { p.append('interests[]', i); });
         if (month()) p.set('month', month());
         return p;
     }
-    function skeleton() {
-        var h = '<div class="tw-skel">';
-        for (var i = 0; i < 6; i++) h += '<div class="tw-skel__card" style="--i:' + i + '"><span></span><i></i><i></i><i></i></div>';
-        $('[data-results]').innerHTML = h + '</div>';
-    }
-    function load(keepPicks) {
-        var id = ++reqId;
-        skeleton();
-        $('[data-fit-msg]').textContent = 'Finding places that fit your days...';
-        fetch(root.dataset.recommend + '?' + query(), { headers: { Accept: 'application/json' } })
+    function enterRoute() {
+        var key = query().toString();
+        if (!S.titleTouched) $$('[data-title]').forEach(function (t) { t.value = defaultTitle(); });
+        if (key === D.key && D.items.length) {
+            if (R && R.days.length > S.days) R = null;
+            if (R && R.start) renderPick(); else showStart();
+            return;
+        }
+        D.key = key; R = null; S.foodsInit = false;
+        showStart(true);
+        fetch(root.dataset.recommend + '?' + key, { headers: { Accept: 'application/json' } })
             .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
             .then(function (d) {
-                if (id !== reqId) return;
-                S.items = d.items; S.byKey = {};
-                d.items.forEach(function (i) { S.byKey[i.key] = i; });
-                S.bases = d.bases; S.base = d.base ? d.base.k : null;
-                S.picked = keepPicks ? S.picked.filter(function (k) { return S.byKey[k]; }) : d.picks.slice();
-                S.fit = keepPicks ? S.fit : d.fit;
-                render();
-                if (keepPicks) refit(); else drawFit();
+                D.items = d.items || []; D.byKey = {}; D.items.forEach(function (i) { D.byKey[i.key] = i; });
+                D.bases = d.bases || []; D.budget = d.budget || 540; D.maxReturn = d.max_return || 150; if (d.k) D.k = d.k;
+                showStart();
             })
-            .catch(function () {
-                if (id !== reqId) return;
-                $('[data-results]').innerHTML = '<p class="tw-empty">We could not load places just now. <button type="button" class="font-bold text-brand-700 underline" data-retry>Try again</button></p>';
-                $('[data-retry]').addEventListener('click', function () { load(keepPicks); });
-            });
+            .catch(function () { $('[data-r-starts]').innerHTML = '<p class="tw-empty">We could not load places just now. <button type="button" class="font-bold text-brand-700 underline" data-retry>Try again</button></p>'; });
     }
 
-    var BANDS = [
-        ['near', function () { return 'In and around ' + baseName(); }, 'Short hops from where you stay', '#34d399'],
-        ['hour', function () { return 'About an hour away'; }, 'An easy half-day or a stop on the way', '#a3e635'],
-        ['two', function () { return 'One to two hours away'; }, 'Worth a full day out', '#fbbf24'],
-        ['far', function () { return 'A long way out'; }, 'Best with a night nearby; the plan moves your bed when it makes sense', '#fb923c'],
-        ['water', function () { return 'Across the water'; }, 'Needs a boat or a flight', '#38bdf8']
-    ];
-    function card(i, n) {
-        var on = isPicked(i.key);
-        var how = i.from_label.indexOf('boat') !== -1 || i.from_label.indexOf('flight') !== -1 ? ICON.boat : (i.from_label === 'in town' ? ICON.pin : ICON.car);
-        return '<article class="tw-card' + (on ? ' is-picked' : '') + '" data-key="' + esc(i.key) + '" data-kind="' + esc(i.kind) + '" data-tags="' + esc((i.tags || []).join(' ')) + '" style="--i:' + n + '">'
-            + '<button type="button" class="tw-card__hit" aria-pressed="' + on + '" aria-label="' + (on ? 'Remove ' : 'Add ') + esc(i.title) + '"></button>'
-            + '<div class="tw-card__img">' + (i.image ? '<img src="' + esc(i.image) + '" alt="" loading="lazy">' : '')
-            + '<span class="tw-card__type">' + esc(i.type_label) + '</span>'
-            + (i.kind !== 'stay' && i.from_label ? '<span class="tw-card__from">' + how + esc(i.from_label) + '</span>' : '') + '</div>'
+    function places() { return D.items.filter(function (i) { return i.kind === 'place' || (i.kind === 'festival' && month() && i.month === month()); }); }
+    function showStart(loading) {
+        $('[data-r-start]').hidden = false; $('[data-r-pick]').hidden = true; $('[data-r-side]').hidden = true;
+        $('[data-r-title]').textContent = 'Where do you start?';
+        $('[data-r-lede]').textContent = 'Pick the town you arrive in or stay in. Then add stops one at a time; we only show places that still fit the hours left in your day.';
+        if (loading) { chrome(); return; }
+        var ps = places();
+        var html = D.bases.slice(0, 6).map(function (b, n) {
+            var img = (D.items.filter(function (i) { return i.town === b.k && i.image && i.kind === 'place'; })[0] || {}).image || '';
+            var near = ps.filter(function (i) { return leg(b, i)[0] <= 60; }).length;
+            return '<button type="button" class="tw-start" data-start="' + esc(b.k) + '" style="--i:' + n + '">'
+                + (n === 0 ? '<span class="tw-start__tag">Most to see nearby</span>' : '')
+                + '<span class="tw-start__img">' + (img ? '<img src="' + esc(img) + '" alt="" loading="lazy">' : '') + '</span>'
+                + '<span class="tw-start__body"><strong>' + ICON.pin + esc(b.n) + '</strong><small>' + plural(near, 'place', 'places') + ' within an hour</small></span></button>';
+        }).join('');
+        $('[data-r-starts]').innerHTML = html || '<p class="tw-empty">No starting towns found here yet.</p>';
+        var seen = {}, others = [];
+        D.bases.forEach(function (b) { seen[b.k] = true; });
+        ps.forEach(function (i) { if (i.town && !seen[i.town]) { seen[i.town] = true; others.push({ k: i.town, n: i.place, ll: i.ll, i: i.i }); } });
+        others.sort(function (a, b) { return a.n.localeCompare(b.n); });
+        D.others = others;
+        $('[data-r-other]').hidden = !others.length;
+        $('[data-r-other-list]').innerHTML = others.map(function (o) { return '<button type="button" class="tw-chip tw-chip--sm" data-start="' + esc(o.k) + '">' + esc(o.n) + '</button>'; }).join('');
+        chrome();
+    }
+    function newDay() { return { stops: [], legs: [], night: null, moved: false, back: 0 }; }
+    function startAt(pt) {
+        var p = { ll: pt.ll, i: pt.i, n: pt.n, k: pt.k };
+        R = { start: p, days: [newDay()], d: 0, cur: p, night: p, used: 0, history: [], tab: 'all', more: false };
+        renderPick(true);
+    }
+    function picked() { var o = {}; R.days.forEach(function (d) { d.stops.forEach(function (k) { o[k] = true; }); }); return o; }
+    function snapshot() { R.history.push(JSON.stringify({ days: R.days, d: R.d, cur: R.cur, night: R.night, used: R.used })); if (R.history.length > 80) R.history.shift(); }
+    function options() {
+        var left = D.budget - R.used, taken = picked(), fits = [], later = [];
+        places().forEach(function (c) {
+            if (taken[c.key]) return;
+            var l = leg(R.cur, c), need = l[0] + c.visit, back = leg(c, R.night)[0];
+            var o = { c: c, leg: l, need: need, back: back, rank: (c.score || 0) * 30 - l[0] };
+            if (need <= left) { o.night = back > D.maxReturn || (R.used + need + back > D.budget * 1.08 && back >= 90); fits.push(o); } else later.push(o);
+        });
+        fits.sort(function (a, b) { return b.rank - a.rank; });
+        later.sort(function (a, b) { return a.need - b.need; });
+        return { fits: fits, later: later, left: left };
+    }
+    function stopCard(o, n, dim) {
+        var c = o.c, l = o.leg, how = l[1] === 'boat' || l[1] === 'flight' ? ICON.boat : (l[0] <= 10 ? ICON.pin : ICON.car);
+        var from = l[0] <= 10 ? 'right here' : short(l[0]) + (l[1] === 'boat' ? ' by boat' : (l[1] === 'flight' ? ' with a flight' : ' away'));
+        return '<article class="tw-card" data-key="' + esc(c.key) + '" style="--i:' + n + '">'
+            + (dim ? '' : '<button type="button" class="tw-card__hit" data-go="' + esc(c.key) + '" aria-label="Go to ' + esc(c.title) + ' next"></button>')
+            + '<div class="tw-card__img">' + (c.image ? '<img src="' + esc(c.image) + '" alt="" loading="lazy">' : '') + '<span class="tw-card__type">' + esc(c.type_label) + '</span>'
+            + '<span class="tw-card__from">' + how + esc(from) + '</span></div>'
             + '<span class="tw-card__add" aria-hidden="true">' + ICON.plus + '</span>'
-            + '<div class="tw-card__body"><h4>' + esc(i.title) + '</h4><p class="tw-card__place">' + esc(i.place) + '</p>'
-            + (i.blurb ? '<p class="tw-card__blurb">' + esc(i.blurb) + '</p>' : '')
-            + '<div class="tw-card__meta">'
-            + (i.visit_label ? '<span>' + ICON.clock + esc(i.visit_label) + '</span>' : '')
-            + (i.when ? '<span class="tw-card__when">' + esc(i.when) + '</span>' : '')
-            + (i.match || []).slice(0, 2).map(function (m) { return '<span class="tw-card__match">' + esc(LABELS[m] || m) + '</span>'; }).join('')
-            + (i.url ? '<a class="tw-card__link" href="' + esc(i.url) + '" target="_blank" rel="noopener">Guide</a>' : '')
+            + '<div class="tw-card__body"><h4>' + esc(c.title) + '</h4><p class="tw-card__place">' + esc(c.place) + '</p>'
+            + (c.blurb ? '<p class="tw-card__blurb">' + esc(c.blurb) + '</p>' : '')
+            + '<div class="tw-card__meta"><span>' + ICON.clock + esc(c.visit_label) + '</span>'
+            + (dim ? '<span class="tw-card__why">Needs ' + short(o.need) + ' with the drive; ' + short(Math.max(0, D.budget - R.used)) + ' left today</span>'
+                   : (o.night ? '<span class="tw-card__fit is-night">' + ICON.moon + 'Stay nearby tonight</span>' : '<span class="tw-card__fit">Fits today</span>'))
+            + (c.when ? '<span class="tw-card__when">' + esc(c.when) + '</span>' : '')
+            + (c.match || []).slice(0, 2).map(function (m) { return '<span class="tw-card__match">' + esc(LABELS[m] || m) + '</span>'; }).join('')
+            + (c.url ? '<a class="tw-card__link" href="' + esc(c.url) + '" target="_blank" rel="noopener">Guide</a>' : '')
             + '</div></div></article>';
     }
-    function group(title, sub, color, list, offset) {
-        if (!list.length) return '';
-        return '<section class="tw-group" data-group><div class="tw-group__head">' + (color ? '<span class="tw-dot" style="background:' + color + '"></span>' : '')
-            + '<h3>' + esc(title) + '</h3><span>' + esc(sub) + '</span></div><div class="tw-cards">'
-            + list.map(function (i, n) { return card(i, n + offset); }).join('') + '</div></section>';
-    }
-    function render() {
-        // where you stay
-        var wrap = $('[data-base-wrap]');
-        wrap.hidden = S.bases.length < 2;
-        $('[data-bases]').innerHTML = S.bases.map(function (b) { return '<button type="button" class="tw-chip' + (b.k === S.base ? ' is-on' : '') + '" data-base="' + esc(b.k) + '">' + esc(b.n) + '</button>'; }).join('');
-        // tabs
-        var counts = { all: S.items.length, picked: S.picked.length };
-        ['beaches', 'nature', 'heritage', 'diving', 'family'].forEach(function (t) { counts[t] = S.items.filter(function (i) { return (i.tags || []).indexOf(t) !== -1 && i.kind === 'place'; }).length; });
-        counts.food = S.items.filter(function (i) { return i.kind === 'food'; }).length;
-        counts.festival = S.items.filter(function (i) { return i.kind === 'festival'; }).length;
-        counts.stay = S.items.filter(function (i) { return i.kind === 'stay'; }).length;
-        var tabs = [['all', 'All'], ['picked', 'Your picks'], ['beaches', 'Beaches'], ['nature', 'Nature'], ['heritage', 'Heritage'], ['diving', 'Diving'], ['family', 'Family'], ['food', 'Food'], ['festival', 'Festivals'], ['stay', 'Stays']];
-        $('[data-tabs]').innerHTML = tabs.filter(function (t) { return t[0] === 'all' || t[0] === 'picked' || counts[t[0]] > 0; })
-            .map(function (t) { return '<button type="button" role="tab" class="tw-tab' + (S.tab === t[0] ? ' is-on' : '') + '" data-tab="' + t[0] + '">' + t[1] + '<b data-count="' + t[0] + '">' + counts[t[0]] + '</b></button>'; }).join('');
-        // groups
-        var html = '', n = 0;
-        BANDS.forEach(function (b) {
-            var list = S.items.filter(function (i) { return i.kind === 'place' && i.band === b[0]; });
-            html += group(b[1](), b[2], b[3], list, n); n += list.length;
-        });
-        var food = S.items.filter(function (i) { return i.kind === 'food'; });
-        html += group('Local food to try', 'Dishes this province is known for', '', food, n); n += food.length;
-        var fests = S.items.filter(function (i) { return i.kind === 'festival'; });
-        html += group('Festivals', month() ? 'Ones in your travel month are marked first' : 'Pick a travel date to see which fall on your trip', '', fests, n); n += fests.length;
-        var stays = S.items.filter(function (i) { return i.kind === 'stay'; });
-        html += group('Places to stay', 'Listed with us; they do not count against your days', '', stays, n);
-        $('[data-results]').innerHTML = html || '<p class="tw-empty">No places with checked photos here yet.</p>';
-        applyTab();
-        counter();
-    }
-    function applyTab() {
-        $$('[data-tab]').forEach(function (t) { t.classList.toggle('is-on', t.dataset.tab === S.tab); });
-        $$('.tw-card').forEach(function (c) {
-            var show = S.tab === 'all' || (S.tab === 'picked' ? c.classList.contains('is-picked')
-                : (S.tab === 'food' || S.tab === 'festival' || S.tab === 'stay') ? c.dataset.kind === S.tab
-                : (c.dataset.kind === 'place' && (' ' + c.dataset.tags + ' ').indexOf(' ' + S.tab + ' ') !== -1));
-            c.classList.toggle('is-hidden', !show);
-        });
-        $$('[data-group]').forEach(function (g) { g.hidden = !g.querySelector('.tw-card:not(.is-hidden)'); });
-    }
-    function counter() {
-        var places = S.picked.filter(function (k) { return S.byKey[k] && S.byKey[k].kind !== 'stay'; }).length;
-        $('[data-pick-count]').textContent = S.picked.length ? plural(S.picked.length, 'pick', 'picks') + ' for ' + plural(S.days, 'day', 'days') + ' in ' + S.prov : 'Your places in ' + S.prov;
-        var c = $('[data-count="picked"]'); if (c) c.textContent = S.picked.length;
+    function renderPick(fresh) {
+        $('[data-r-start]').hidden = true; $('[data-r-pick]').hidden = false; $('[data-r-side]').hidden = false;
+        var day = R.days[R.d], first = !day.stops.length;
+        $('[data-r-title]').textContent = 'Day ' + (R.d + 1) + ': where to ' + (first ? 'first?' : 'next?');
+        $('[data-r-lede]').textContent = first
+            ? 'Starting from ' + R.cur.n + '. These places fit in the ' + short(D.budget) + ' you have for sightseeing and travel today, best matches nearby first.'
+            : 'From ' + R.cur.n + '. Only places that still fit the time left today are shown; the rest wait below for another day.';
+        $('[data-r-day]').textContent = 'Day ' + (R.d + 1) + ' of ' + S.days;
+        $('[data-r-here]').textContent = R.cur.n;
+        var o = options(), pct = Math.max(0, Math.round(o.left / D.budget * 100));
+        $('[data-r-left]').textContent = short(Math.max(0, o.left)) + ' left today';
+        var bar = $('[data-r-bar]'); bar.style.width = pct + '%'; bar.classList.toggle('is-low', pct < 25);
+        if (fresh) { var t = $('[data-r-today]'); t.style.animation = 'none'; void t.offsetWidth; t.style.animation = ''; }
+        var counts = {};
+        o.fits.forEach(function (f) { (f.c.tags || []).forEach(function (t) { counts[t] = (counts[t] || 0) + 1; }); if (f.c.kind === 'festival') counts.festival = (counts.festival || 0) + 1; });
+        var tabs = [['all', 'All'], ['beaches', 'Beaches'], ['nature', 'Nature'], ['heritage', 'Heritage'], ['diving', 'Diving'], ['family', 'Family'], ['festival', 'Festivals']]
+            .filter(function (t) { return t[0] === 'all' || counts[t[0]]; });
+        if (!tabs.some(function (t) { return t[0] === R.tab; })) R.tab = 'all';
+        $('[data-r-tabs]').innerHTML = tabs.map(function (t) { return '<button type="button" class="tw-tab' + (R.tab === t[0] ? ' is-on' : '') + '" data-rtab="' + t[0] + '">' + t[1] + '<b>' + (t[0] === 'all' ? o.fits.length : counts[t[0]]) + '</b></button>'; }).join('');
+        var list = o.fits.filter(function (f) { return R.tab === 'all' || (R.tab === 'festival' ? f.c.kind === 'festival' : (f.c.tags || []).indexOf(R.tab) !== -1); });
+        var shown = R.more ? list : list.slice(0, 15);
+        $('[data-r-list]').innerHTML = shown.length
+            ? '<div class="tw-cards">' + shown.map(function (f, n) { return stopCard(f, n, false); }).join('') + '</div>'
+              + (list.length > shown.length ? '<p class="mt-4 text-center"><button type="button" class="tw-soft" data-r-more>Show ' + (list.length - shown.length) + ' more that fit</button></p>' : '')
+            : '<div class="tw-empty"><b>Nothing else fits in today.</b><br>End the day to rest or move on; tomorrow starts with a full day.</div>';
+        var later = $('[data-r-later]');
+        later.hidden = !o.later.length;
+        $('[data-r-later-sum]').textContent = plural(o.later.length, 'place does', 'places do') + ' not fit in what is left of today';
+        $('[data-r-later-list]').innerHTML = o.later.slice(0, 12).map(function (f, n) { return stopCard(f, n, true); }).join('');
+        if (!o.fits.length || o.left < 40) showEndDay(); else $('[data-r-endday]').hidden = true;
+        renderSide();
         chrome();
-        return places;
     }
-    $('[data-results]').addEventListener('click', function (e) {
-        var hit = e.target.closest('.tw-card__hit'); if (!hit) return;
-        var cardEl = hit.closest('.tw-card'), k = cardEl.dataset.key, on = !isPicked(k);
-        S.picked = S.picked.filter(function (x) { return x !== k; });
-        if (on) S.picked.push(k);
-        cardEl.classList.toggle('is-picked', on);
-        hit.setAttribute('aria-pressed', on); hit.setAttribute('aria-label', (on ? 'Remove ' : 'Add ') + S.byKey[k].title);
-        cardEl.classList.remove('just-picked'); void cardEl.offsetWidth; cardEl.classList.add('just-picked');
-        if (S.tab === 'picked' && !on) applyTab();
-        counter(); refit();
-    });
+    function addStop(key, cardEl) {
+        var c = D.byKey[key]; if (!c || !R) return;
+        snapshot();
+        var l = leg(R.cur, c), day = R.days[R.d];
+        day.stops.push(key); day.legs.push(l);
+        R.used += l[0] + c.visit;
+        R.cur = { ll: c.ll, i: c.i, n: c.place, k: c.town };
+        R.more = false;
+        if (cardEl && !reduce) { cardEl.classList.add('is-going'); setTimeout(function () { renderPick(); }, 380); } else renderPick();
+    }
+    function showEndDay(force) {
+        var box = $('[data-r-endday]'), day = R.days[R.d], back = leg(R.cur, R.night), left = D.budget - R.used;
+        var lastDay = R.d + 1 >= S.days, h = '';
+        if (!day.stops.length) {
+            h += '<p>Nothing on Day ' + (R.d + 1) + ' yet.</p><button type="button" data-endday="free"><strong>Keep Day ' + (R.d + 1) + ' free</strong><small>Rest, beach time, or room to wander</small></button>';
+        } else if (R.cur.n !== R.night.n) {
+            h += '<p>' + (left < 40 ? 'Day ' + (R.d + 1) + ' is full.' : 'Done for Day ' + (R.d + 1) + '?') + ' Where do you sleep tonight?</p>';
+            h += '<button type="button" data-endday="back"><strong>Head back to ' + esc(R.night.n) + '</strong><small>' + esc(label(back[0])) + (back[1] === 'boat' ? ' by boat' : '') + ' back' + (back[0] > left ? ', a long day' : '') + '</small></button>';
+            h += '<button type="button" data-endday="stay"><strong>Stay overnight in ' + esc(R.cur.n) + '</strong><small>' + (lastDay ? 'End the trip here' : 'Start Day ' + (R.d + 2) + ' from here') + '</small></button>';
+        } else {
+            h += '<p>' + (left < 40 ? 'Day ' + (R.d + 1) + ' is full.' : 'Done for Day ' + (R.d + 1) + '?') + '</p><button type="button" data-endday="back"><strong>Stay in ' + esc(R.night.n) + ' tonight</strong><small>You are already here</small></button>';
+        }
+        box.innerHTML = h;
+        box.hidden = false;
+        if (force) box.scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' });
+    }
+    function endDay(how) {
+        snapshot();
+        var day = R.days[R.d];
+        if (how === 'stay') { day.night = R.cur.n; day.moved = true; R.night = R.cur; }
+        else { day.night = R.night.n; day.moved = false; day.back = day.stops.length ? leg(R.cur, R.night)[0] : 0; }
+        if (R.d + 1 >= S.days) { go(5); return; }
+        R.d++; R.days.push(newDay()); R.cur = R.night; R.used = 0; R.tab = 'all';
+        renderPick(true);
+        window.scrollTo({ top: root.getBoundingClientRect().top + window.scrollY - 90, behavior: reduce ? 'auto' : 'smooth' });
+    }
+    function finishRoute() {
+        if (!R) return;
+        var day = R.days[R.d];
+        if (day.stops.length && !day.night) {
+            var back = leg(R.cur, R.night)[0];
+            if (back > D.maxReturn) { day.night = R.cur.n; day.moved = true; } else { day.night = R.night.n; day.back = back; }
+        }
+        go(5);
+    }
     root.addEventListener('click', function (e) {
-        var t = e.target.closest('[data-tab]'); if (t) { S.tab = t.dataset.tab; applyTab(); return; }
-        var b = e.target.closest('[data-base]'); if (b && b.dataset.base !== S.base) { S.base = b.dataset.base; load(true); return; }
-        if (e.target.closest('[data-add-day]')) { setDays(S.days + 1); refit(); return; }
+        if (e.target.closest('[data-retry]')) { D.key = ''; enterRoute(); return; }
+        var st = e.target.closest('[data-start]');
+        if (st) {
+            var k = st.dataset.start, pt = D.bases.filter(function (x) { return x.k === k; })[0] || D.others.filter(function (x) { return x.k === k; })[0];
+            if (pt) startAt(pt);
+            return;
+        }
+        var t = e.target.closest('[data-rtab]'); if (t) { R.tab = t.dataset.rtab; R.more = false; renderPick(); return; }
+        if (e.target.closest('[data-r-more]')) { R.more = true; renderPick(); return; }
+        var g = e.target.closest('[data-go]'); if (g) { addStop(g.dataset.go, g.closest('.tw-card')); return; }
+        var b = e.target.closest('[data-endday]'); if (b) { endDay(b.dataset.endday); return; }
     });
-    $('[data-title]').addEventListener('input', function () { S.titleTouched = true; });
+    $('[data-r-undo]').addEventListener('click', function () {
+        if (!R || !R.history.length) return;
+        var s = JSON.parse(R.history.pop());
+        R.days = s.days; R.d = s.d; R.cur = s.cur; R.night = s.night; R.used = s.used;
+        renderPick(true);
+    });
+    $('[data-r-end]').addEventListener('click', function () { showEndDay(true); });
+    $('[data-r-suggest]').addEventListener('click', function () {
+        var btn = this; btn.disabled = true;
+        var max = DAY_STOPS[S.pace] || 4, added = 0;
+        (function step() {
+            var o = options(), day = R.days[R.d];
+            var pick = o.fits.filter(function (f) { return f.leg[0] <= 120 && !f.night; })[0] || (day.stops.length ? null : o.fits[0]);
+            if (!pick || day.stops.length >= max) { btn.disabled = false; showEndDay(true); return; }
+            addStop(pick.c.key, root.querySelector('.tw-card[data-key="' + pick.c.key + '"]'));
+            added++;
+            setTimeout(step, reduce ? 0 : 560);
+        })();
+    });
 
-    // ------------------------------------------------------------ does it fit?
-    var fitTimer, fitId = 0;
-    function refit() {
-        clearTimeout(fitTimer);
-        $('[data-fit-msg]').textContent = 'Checking travel times...';
-        fitTimer = setTimeout(function () {
-            var id = ++fitId;
-            var body = { prov: S.prov, base: S.base, days: S.days, pace: S.pace, keys: S.picked.filter(function (k) { return S.byKey[k] && S.byKey[k].kind !== 'stay'; }) };
-            fetch(root.dataset.fit, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json', 'X-CSRF-TOKEN': csrf }, body: JSON.stringify(body) })
-                .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-                .then(function (f) { if (id === fitId) { S.fit = f; drawFit(); } })
-                .catch(function () { if (id === fitId) $('[data-fit-msg]').textContent = 'Could not check travel times. Your picks are kept.'; });
-        }, 260);
-    }
-    function drawFit() {
-        var f = S.fit, segs = '', msg = $('[data-fit-msg]');
-        var plan = (f && f.plan) || [], budget = (f && f.budget) || 540;
-        for (var d = 0; d < S.days; d++) {
-            var used = plan[d] ? plan[d].used : 0, pct = Math.min(100, Math.round(used / budget * 100));
-            segs += '<span class="tw-seg' + (pct > 92 ? ' is-long' : '') + '" title="Day ' + (d + 1) + '"><i style="width:0" data-w="' + pct + '"></i></span>';
-        }
-        var extra = f ? Math.max(0, f.need - S.days) : 0;
-        for (var x = 0; x < extra; x++) segs += '<span class="tw-seg is-over" title="Does not fit"></span>';
-        $('[data-segs]').innerHTML = segs;
-        requestAnimationFrame(function () { $$('[data-w]').forEach(function (i) { i.style.width = i.dataset.w + '%'; }); });
-
-        var places = S.picked.filter(function (k) { return S.byKey[k] && S.byKey[k].kind !== 'stay' && S.byKey[k].kind !== 'food'; }).length;
-        var dishes = S.picked.filter(function (k) { return S.byKey[k] && S.byKey[k].kind === 'food'; }).length;
-        if (!places) msg.innerHTML = 'Pick a few places to see how your days fill up.';
-        else if (f && f.overflow.length) {
-            msg.innerHTML = '<span class="is-warn">This needs about ' + f.need + ' days; you have ' + S.days + '.</span> '
-                + plural(f.overflow.length, 'place does', 'places do') + ' not fit. Remove one, or <button type="button" data-add-day>add a day</button>.';
-        } else if (f) {
-            var free = S.days - plan.length, moved = plan.filter(function (p) { return p.moved; }).length;
-            msg.innerHTML = '<b>' + plural(places, 'stop', 'stops') + '</b> fit in ' + plan.length + ' of ' + S.days + ' days · ' + esc(f.drive_label) + ' on the road'
-                + (moved ? ' · ' + plural(moved, 'night', 'nights') + ' away from ' + esc(baseName()) : '')
-                + (dishes ? ' · ' + plural(dishes, 'dish', 'dishes') + ' to try' : '')
-                + (free > 0 ? ' · <b>' + plural(free, 'free day', 'free days') + '</b>, room for more' : '');
-        }
-        if (!$('[data-days-panel]').hidden) drawDays();
-        chrome();
-    }
-    function drawDays() {
-        var f = S.fit, plan = (f && f.plan) || [], panel = $('[data-days-panel]'), h = '';
-        plan.forEach(function (p, d) {
-            h += '<div class="tw-day"><h5>Day ' + (d + 1) + (p.towns.length ? ' · <span>' + esc(p.towns.slice(0, 2).join(' and ')) + '</span>' : '') + '</h5>'
-                + '<p>' + esc(p.drive_label) + ' on the road</p><ol>'
-                + p.stops.map(function (k) { return '<li>' + esc(S.byKey[k] ? S.byKey[k].title : '') + '</li>'; }).join('') + '</ol>'
-                + (p.moved ? '<span class="tw-night">Stay overnight in ' + esc(p.night) + '</span>' : '') + '</div>';
+    // ------------------------------------------------------------ the route so far (side panel)
+    function renderSide() {
+        var h = '';
+        R.days.forEach(function (d, di) {
+            var col = COLORS[di % COLORS.length];
+            h += '<li class="tw-legs__day" style="color:' + col + '">Day ' + (di + 1) + (di === 0 ? ' · from ' + esc(R.start.n) : '') + '</li>';
+            d.stops.forEach(function (k, si) {
+                var c = D.byKey[k]; if (!c) return;
+                var l = d.legs[si];
+                h += '<li class="tw-legs__drive">' + (l[1] === 'boat' ? 'Boat, ' : '') + esc(label(l[0])) + '</li>';
+                h += '<li><span class="tw-legs__n" style="background:' + col + '">' + (si + 1) + '</span><span>' + esc(c.title) + '</span></li>';
+            });
+            if (d.night) h += '<li class="tw-legs__night">' + (d.moved ? 'Overnight in ' : 'Back to ') + esc(d.night) + '</li>';
         });
-        for (var d = plan.length; d < S.days; d++) h += '<div class="tw-day"><h5>Day ' + (d + 1) + ' · <span>Free</span></h5><p>Rest, or add another place.</p></div>';
-        if (f && f.overflow.length) h += '<div class="tw-day tw-day--over"><h5>Does not fit</h5><p>Needs another day or a shorter list.</p><ol>'
-            + f.overflow.map(function (k) { return '<li>' + esc(S.byKey[k] ? S.byKey[k].title : '') + '</li>'; }).join('') + '</ol></div>';
-        panel.innerHTML = h || '<p class="text-sm text-slate-500">Pick a few places first.</p>';
+        $('[data-r-legs]').innerHTML = h;
+        $('[data-r-undo]').hidden = !R.history.length;
+        drawMap($('[data-r-mini]'), { w: 400, h: 260, mini: true });
     }
-    $('[data-days-open]').addEventListener('click', function () {
-        var p = $('[data-days-panel]'); p.hidden = !p.hidden;
-        this.textContent = p.hidden ? 'See the days' : 'Hide the days';
-        if (!p.hidden) drawDays();
+
+    // ------------------------------------------------------------ map drawing
+    var NS = 'http://www.w3.org/2000/svg';
+    function el(name, attrs, parent) { var e = document.createElementNS(NS, name); for (var a in attrs) e.setAttribute(a, attrs[a]); if (parent) parent.appendChild(e); return e; }
+    function nightPoint(di) {
+        var d = R.days[di], c = D.byKey[d.stops[d.stops.length - 1]];
+        return c ? { ll: c.ll, i: c.i, n: c.place } : R.start;
+    }
+    function pointOf(id) { if (id === 'S') return R.start; var c = D.byKey[id]; return c ? { ll: c.ll, i: c.i, n: c.place } : R.start; }
+    function segments() {
+        var out = [], cur = 'S', home = 'S';
+        R.days.forEach(function (d, di) {
+            d.stops.forEach(function (k, si) {
+                if (!D.byKey[k]) return;
+                var l = d.legs[si] || [30, 'drive'];
+                out.push({ fromId: cur, toId: k, from: pointOf(cur), to: pointOf(k), day: di, key: k, mode: l[1], min: l[0], idx: si + 1 });
+                cur = k;
+            });
+            if (d.moved && d.stops.length) home = cur;
+            else if (d.night && d.stops.length && cur !== home) {
+                var l2 = leg(pointOf(cur), pointOf(home));
+                out.push({ fromId: cur, toId: home, from: pointOf(cur), to: pointOf(home), day: di, key: null, mode: l2[1], min: l2[0], home: true });
+                cur = home;
+            }
+        });
+        return out;
+    }
+    // places in the same town share a position: fan them out around it so every pin and label shows
+    function layout(segs, P, mini, W, H) {
+        var ids = ['S'], pos = {}, dir = {};
+        segs.forEach(function (s) { if (s.key && ids.indexOf(s.key) === -1) ids.push(s.key); });
+        ids.forEach(function (id) { pos[id] = P(pointOf(id)); });
+        var thr = mini ? 12 : 26, rad = mini ? 16 : 46, done = {};
+        // everything in one town so far: use the whole map for that town
+        var spread = ids.every(function (o) { return Math.abs(pos[o][0] - pos.S[0]) < thr && Math.abs(pos[o][1] - pos.S[1]) < thr; });
+        if (spread && ids.length > 1) rad = Math.min(W, H) * (mini ? .3 : .28);
+        ids.forEach(function (id) {
+            if (done[id]) return;
+            var group = ids.filter(function (o) { return !done[o] && Math.abs(pos[o][0] - pos[id][0]) < thr && Math.abs(pos[o][1] - pos[id][1]) < thr; });
+            group.forEach(function (o) { done[o] = true; });
+            var c = pos[id].slice(), ring = group.filter(function (o) { return o !== 'S'; });
+            if (group.length < 2) { dir[id] = [1, -.6]; return; }
+            var n = ring.length, r = rad + Math.max(0, n - 5) * (mini ? 2 : 5);
+            ring.forEach(function (o, k) {
+                var a = -Math.PI / 2 + k * 2 * Math.PI / n + (group.indexOf('S') !== -1 ? Math.PI / n : 0);
+                pos[o] = [c[0] + Math.cos(a) * r, c[1] + Math.sin(a) * r];
+                dir[o] = [Math.cos(a), Math.sin(a)];
+            });
+            if (group.indexOf('S') !== -1) pos.S = c;
+        });
+        return { pos: pos, dir: dir };
+    }
+    function projector(pts, W, H, pad) {
+        var lat0 = pts.reduce(function (s, p) { return s + p.ll[0]; }, 0) / pts.length, kx = Math.cos(lat0 * Math.PI / 180);
+        var xs = pts.map(function (p) { return p.ll[1] * kx; }), ys = pts.map(function (p) { return -p.ll[0]; });
+        var minx = Math.min.apply(null, xs), maxx = Math.max.apply(null, xs), miny = Math.min.apply(null, ys), maxy = Math.max.apply(null, ys);
+        var sx = Math.max(maxx - minx, .03), sy = Math.max(maxy - miny, .03);
+        var sc = Math.min((W - 2 * pad) / sx, (H - 2 * pad) / sy);
+        var ox = (W - (maxx - minx) * sc) / 2, oy = (H - (maxy - miny) * sc) / 2;
+        return function (p) { return [ox + (p.ll[1] * kx - minx) * sc, oy + (-p.ll[0] - miny) * sc]; };
+    }
+    function curve(a, b, n) {
+        var dx = b[0] - a[0], dy = b[1] - a[1], len = Math.sqrt(dx * dx + dy * dy) || 1, bend = Math.min(60, len * .16) * (n % 2 ? 1 : -1);
+        var cx = (a[0] + b[0]) / 2 - dy / len * bend, cy = (a[1] + b[1]) / 2 + dx / len * bend;
+        return 'M' + a[0].toFixed(1) + ' ' + a[1].toFixed(1) + ' Q' + cx.toFixed(1) + ' ' + cy.toFixed(1) + ' ' + b[0].toFixed(1) + ' ' + b[1].toFixed(1);
+    }
+    function vehicle(kind, parent) {
+        var g = el('g', { 'class': 'rd-veh' }, parent);
+        if (kind === 'boat') {
+            el('path', { d: 'M-15 2 L15 2 L10 9 L-10 9 Z', fill: '#fff' }, g);
+            el('path', { d: 'M-2 -12 L-2 2 M-2 -12 L9 1 L-2 1', stroke: '#fff', 'stroke-width': 2, fill: '#38bdf8' }, g);
+        } else if (kind === 'bus') {
+            el('rect', { x: -17, y: -11, width: 34, height: 17, rx: 3.5, fill: '#ffc74a' }, g);
+            for (var i = 0; i < 4; i++) el('rect', { x: -14 + i * 7.5, y: -8, width: 5.5, height: 5, rx: 1, fill: '#0b1b2b', opacity: .75 }, g);
+            el('rect', { x: -17, y: 0, width: 34, height: 2, fill: '#ef5b3a' }, g);
+            el('circle', { cx: -10, cy: 7, r: 3.2, fill: '#0b1b2b' }, g); el('circle', { cx: 10, cy: 7, r: 3.2, fill: '#0b1b2b' }, g);
+        } else {
+            el('path', { d: 'M-15 2 Q-15 -4 -9 -5 L-5 -11 Q-4 -12 -2 -12 L6 -12 Q8 -12 9 -10 L12 -5 Q16 -4 16 1 L16 4 L-15 4 Z', fill: '#ef5b3a' }, g);
+            el('path', { d: 'M-3 -10 L5 -10 L8 -5 L-6 -5 Z', fill: '#bae6fd' }, g);
+            el('circle', { cx: -8, cy: 5, r: 3.6, fill: '#0b1b2b', stroke: '#fff', 'stroke-width': 1.4 }, g);
+            el('circle', { cx: 9, cy: 5, r: 3.6, fill: '#0b1b2b', stroke: '#fff', 'stroke-width': 1.4 }, g);
+        }
+        return g;
+    }
+    function drawMap(svg, opt) {
+        if (!svg || !R || !R.start) return null;
+        while (svg.firstChild) svg.removeChild(svg.firstChild);
+        var W = opt.w, H = opt.h, mini = !!opt.mini, segs = segments(), pts = [R.start].concat(segs.map(function (s) { return s.to; }));
+        var P = projector(pts, W, H, mini ? 34 : 90), L = layout(segs, P, mini, W, H);
+        var gRoads = el('g', {}, svg), gProg = el('g', {}, svg), gArrows = el('g', {}, svg), gPins = el('g', {}, svg), gLabels = el('g', {}, svg), gVeh = el('g', {}, svg);
+        var drawn = [];
+        segs.forEach(function (s, n) {
+            var a = L.pos[s.fromId], b = L.pos[s.toId], d = curve(a, b, n), col = COLORS[s.day % COLORS.length], sea = s.mode === 'boat' || s.mode === 'flight';
+            if (sea) el('path', { d: d, 'class': 'rd-sea' }, gRoads);
+            else { el('path', { d: d, 'class': 'rd-road', style: mini ? 'stroke-width:7' : '' }, gRoads); if (!mini) el('path', { d: d, 'class': 'rd-dash' }, gRoads); }
+            var prog = el('path', { d: d, 'class': 'rd-prog', stroke: col, style: (mini ? 'stroke-width:3.5;' : '') + (s.home ? 'stroke-dasharray:2 8;opacity:.6;' : '') }, gProg);
+            drawn.push({ s: s, path: prog, col: col });
+        });
+        // where you start
+        var h0 = L.pos.S, hs = mini ? .8 : 1.15, home = el('g', { 'class': 'rd-home', transform: 'translate(' + h0[0] + ',' + h0[1] + ')' }, gPins);
+        el('rect', { x: -13 * hs, y: -13 * hs, width: 26 * hs, height: 26 * hs, rx: 8 * hs }, home);
+        el('path', { d: 'M' + (-7 * hs) + ' ' + hs + ' L0 ' + (-6 * hs) + ' L' + (7 * hs) + ' ' + hs + ' M' + (-5 * hs) + ' 0 V' + (7 * hs) + ' H' + (5 * hs) + ' V0' }, home);
+        if (!mini) { var hl = el('text', { x: h0[0] + 20, y: h0[1] + 5, 'class': 'rd-label is-on' }, gLabels); hl.textContent = R.start.n; }
+        // the stops
+        drawn.forEach(function (o) {
+            if (!o.s.key) return;
+            var p = L.pos[o.s.key], r = mini ? 8 : 13;
+            // the position sits on the outer group; the pop-in scale on the inner one (a CSS transform
+            // on the same element would replace the SVG translate)
+            var g = el('g', { transform: 'translate(' + p[0].toFixed(1) + ',' + p[1].toFixed(1) + ')' }, gPins);
+            var inner = el('g', { 'class': 'rd-pin' + (opt.animate ? '' : ' is-on') }, g);
+            el('circle', { r: r, fill: o.col }, inner);
+            var t = el('text', { y: .5, style: mini ? 'font-size:9px' : '' }, inner); t.textContent = o.s.idx;
+            if (!mini) {
+                var dv = L.dir[o.s.key] || [1, -.6], right = dv[0] >= -.2 ? p[0] < W - 210 : p[0] < 210;
+                var lb = el('text', { x: p[0] + (right ? 19 : -19), y: p[1] + (dv[1] > .3 ? 22 : (dv[1] < -.3 ? -14 : 5)), 'text-anchor': right ? 'start' : 'end', 'class': 'rd-label' + (opt.animate ? '' : ' is-on') }, gLabels);
+                var nm = (D.byKey[o.s.key] || {}).title || ''; lb.textContent = nm.length > 28 ? nm.slice(0, 27) + '…' : nm;
+                o.label = lb;
+            }
+            o.pin = inner;
+        });
+        // nights away from the start
+        var moons = {};
+        R.days.forEach(function (d, di) {
+            if (!d.moved || !d.stops.length) return;
+            var lastKey = d.stops[d.stops.length - 1]; if (!D.byKey[lastKey] || !L.pos[lastKey]) return;
+            var p = L.pos[lastKey], m = el('g', { 'class': 'rd-moon' + (opt.animate ? '' : ' is-on'), transform: 'translate(' + (p[0] + (mini ? 9 : 15)) + ',' + (p[1] + (mini ? 7 : 13)) + ')' }, gPins);
+            el('circle', { r: mini ? 6 : 10, fill: '#5b21b6', stroke: '#fff', 'stroke-width': 2 }, m);
+            el('path', { d: mini ? 'M2 -2.5 A3.5 3.5 0 1 1 -2.5 2 A2.7 2.7 0 0 0 2 -2.5 Z' : 'M3.5 -4 A6 6 0 1 1 -4 3.5 A4.6 4.6 0 0 0 3.5 -4 Z', fill: '#fde68a' }, m);
+            moons[di] = m;
+        });
+        // direction arrows half way along each leg
+        drawn.forEach(function (o) {
+            var len = o.path.getTotalLength(); o.len = len;
+            if (len < 34) return;
+            var a = o.path.getPointAtLength(len * .5), b = o.path.getPointAtLength(Math.min(len, len * .5 + 2)), ang = Math.atan2(b.y - a.y, b.x - a.x) * 180 / Math.PI;
+            o.arrow = el('path', { d: mini ? 'M-3 -3.5 L3 0 L-3 3.5' : 'M-5 -6 L5 0 L-5 6', 'class': 'rd-arrow' + (opt.animate ? '' : ' is-on'), transform: 'translate(' + a.x + ',' + a.y + ') rotate(' + ang + ')', style: 'fill:none;stroke:#fff;stroke-width:' + (mini ? 1.8 : 2.6) + ';stroke-linecap:round;stroke-linejoin:round' }, gArrows);
+            if (opt.animate && !o.s.home) { o.path.style.strokeDasharray = len; o.path.style.strokeDashoffset = len; }
+            if (opt.animate && o.s.home) o.path.style.opacity = 0;
+        });
+        if (mini && drawn.length && !reduce) {
+            var last = drawn[drawn.length - 1];
+            if (!last.s.home) {
+                var L = last.len || last.path.getTotalLength();
+                last.path.style.strokeDasharray = L; last.path.style.strokeDashoffset = L;
+                last.path.getBoundingClientRect();
+                last.path.style.transition = 'stroke-dashoffset .8s cubic-bezier(.22,1,.36,1)';
+                requestAnimationFrame(function () { requestAnimationFrame(function () { last.path.style.strokeDashoffset = 0; }); });
+            }
+        }
+        return { drawn: drawn, veh: gVeh, moons: moons };
+    }
+
+    // ------------------------------------------------------------ 5. preview
+    var MAP = null, playToken = 0;
+    function preview() {
+        if (!R || !R.start) { go(4); return; }
+        $('[data-p-days]').innerHTML = R.days.map(function (d, di) {
+            return d.stops.length ? '<button type="button" data-pday="' + di + '"><i style="background:' + COLORS[di % COLORS.length] + '"></i>Day ' + (di + 1) + '</button>' : '';
+        }).join('');
+        itinerary();
+        foods();
+        play();
+    }
+    function itinerary() {
+        var h = '';
+        R.days.forEach(function (d, di) {
+            var col = COLORS[di % COLORS.length], t = (START_HOUR[S.pace] || 8) * 60, drive = 0;
+            var from = di === 0 ? R.start.n : (R.days[di - 1].night || R.start.n), towns = [], rows = '';
+            d.stops.forEach(function (k) { var c = D.byKey[k]; if (c && towns.indexOf(c.place) === -1) towns.push(c.place); });
+            if (!d.stops.length) rows = '<li style="--c:' + col + '">A free day. Rest, swim, or wander around ' + esc(from) + '.</li>';
+            else {
+                rows += '<li style="--c:' + col + '"><time>' + clock(t) + '</time>Leave <b>' + esc(from) + '</b></li>';
+                d.stops.forEach(function (k, si) {
+                    var c = D.byKey[k], l = d.legs[si] || [0, 'drive'];
+                    drive += l[0]; t += l[0];
+                    if (l[0] > 10) rows += '<li class="is-drive">' + (l[1] === 'boat' ? 'Boat crossing, ' : 'Drive ') + esc(label(l[0])) + '</li>';
+                    rows += '<li style="--c:' + col + '" data-seg-row="' + di + '-' + esc(k) + '"><time>' + clock(t) + '</time><b>' + esc(c.title) + '</b> · ' + esc(c.visit_label) + '</li>';
+                    t += c.visit;
+                });
+                if (d.moved) rows += '<li style="--c:#7c3aed"><time>' + clock(t) + '</time>Overnight in <b>' + esc(d.night) + '</b></li>';
+                else {
+                    var bk = d.back || 0; drive += bk; t += bk;
+                    rows += (bk > 10 ? '<li class="is-drive">Drive ' + esc(label(bk)) + ' back</li>' : '') + '<li style="--c:' + col + '"><time>' + clock(t) + '</time>Back in <b>' + esc(d.night || from) + '</b></li>';
+                }
+            }
+            h += '<div class="tw-itin__day"><h4><i style="background:' + col + '"></i>Day ' + (di + 1) + (towns.length ? ' · ' + esc(towns.slice(0, 2).join(' and ')) : '') + (d.stops.length ? ' <span>' + esc(label(drive)) + ' on the road</span>' : '') + '</h4><ol>' + rows + '</ol></div>';
+        });
+        for (var x = R.days.length; x < S.days; x++) h += '<div class="tw-itin__day"><h4><i style="background:#cbd5e1"></i>Day ' + (x + 1) + ' <span>free</span></h4></div>';
+        $('[data-p-itin]').innerHTML = h;
+    }
+    function foods() {
+        var towns = {}, stops = [];
+        R.days.forEach(function (d) { d.stops.forEach(function (k) { var c = D.byKey[k]; if (c) { towns[c.town] = true; stops.push(c); } }); });
+        var list = D.items.filter(function (i) {
+            if (i.kind !== 'food' || !i.image) return false;
+            return towns[i.town] || stops.some(function (s) { return leg(s, i)[0] <= 30; });
+        }).slice(0, 12);
+        if (!S.foodsInit) { S.foods = list.slice(0, Math.min(3, list.length)).map(function (i) { return i.key; }); S.foodsInit = true; }
+        S.foods = S.foods.filter(function (k) { return list.some(function (i) { return i.key === k; }); });
+        $('[data-p-foods]').hidden = !list.length;
+        $('[data-p-foods-list]').innerHTML = list.map(function (i) {
+            var on = S.foods.indexOf(i.key) !== -1;
+            return '<button type="button" class="tw-food" data-food="' + esc(i.key) + '" aria-pressed="' + on + '"><img src="' + esc(i.image) + '" alt="" loading="lazy">' + esc(i.title) + ' <small>' + esc(i.place) + '</small></button>';
+        }).join('');
+    }
+    root.addEventListener('click', function (e) {
+        var f = e.target.closest('[data-food]'); if (f) {
+            var k = f.dataset.food, on = S.foods.indexOf(k) === -1;
+            S.foods = S.foods.filter(function (x) { return x !== k; }); if (on) S.foods.push(k);
+            f.setAttribute('aria-pressed', on); return;
+        }
+        var v = e.target.closest('[data-veh]'); if (v) {
+            S.veh = v.dataset.veh;
+            $$('[data-veh]').forEach(function (b) { b.classList.toggle('is-on', b === v); b.setAttribute('aria-pressed', b === v); });
+            play(); return;
+        }
+        if (e.target.closest('[data-p-replay]')) { play(); return; }
+        var pd = e.target.closest('[data-pday]'); if (pd && MAP) {
+            var di = +pd.dataset.pday, on2 = !pd.classList.contains('is-on');
+            $$('[data-pday]').forEach(function (b) { b.classList.toggle('is-on', b === pd && on2); });
+            MAP.drawn.forEach(function (o) {
+                var dim = on2 && o.s.day !== di;
+                o.path.classList.toggle('rd-dim', dim); if (o.pin) o.pin.classList.toggle('rd-dim', dim); if (o.label) o.label.classList.toggle('rd-dim', dim); if (o.arrow) o.arrow.classList.toggle('rd-dim', dim);
+            });
+        }
     });
+    function ease(t) { return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
+    function play() {
+        var token = ++playToken;
+        MAP = drawMap($('[data-p-map]'), { w: 1000, h: 620, animate: !reduce });
+        if (!MAP || reduce) return;
+        var segs = MAP.drawn, i = 0, veh = null, vehKind = '';
+        $$('[data-seg-row]').forEach(function (r) { r.classList.remove('is-now'); });
+        function placeVeh(o, t) {
+            var len = o.len, p = o.path.getPointAtLength(len * t), q = o.path.getPointAtLength(Math.min(len, len * t + 1.5));
+            var ang = Math.atan2(q.y - p.y, q.x - p.x) * 180 / Math.PI, flip = Math.abs(ang) > 90;
+            veh.setAttribute('transform', 'translate(' + p.x.toFixed(1) + ',' + (p.y - 6).toFixed(1) + ') rotate(' + ang.toFixed(1) + ')' + (flip ? ' scale(1.55,-1.55)' : ' scale(1.55)'));
+        }
+        function next() {
+            if (token !== playToken) return;
+            if (i >= segs.length) { if (veh) { veh.style.transition = 'opacity .6s'; veh.style.opacity = 0; } return; }
+            var o = segs[i], kind = (o.s.mode === 'boat' || o.s.mode === 'flight') ? 'boat' : S.veh;
+            if (!veh || vehKind !== kind) { if (veh) veh.remove(); veh = vehicle(kind, MAP.veh); vehKind = kind; }
+            if (o.s.home) o.path.style.opacity = .6;
+            if (!o.len) { i++; next(); return; }
+            var dur = Math.max(650, Math.min(2100, o.s.min * 14)), t0 = null;
+            function frame(ts) {
+                if (token !== playToken) return;
+                if (!t0) t0 = ts;
+                var t = Math.min(1, (ts - t0) / dur), e = ease(t);
+                if (!o.s.home) o.path.style.strokeDashoffset = o.len * (1 - e);
+                placeVeh(o, e);
+                if (t > .5 && o.arrow) o.arrow.classList.add('is-on');
+                if (t < 1) { requestAnimationFrame(frame); return; }
+                if (o.pin) { o.pin.classList.add('is-on'); if (o.label) o.label.classList.add('is-on'); }
+                $$('[data-seg-row]').forEach(function (r) { r.classList.remove('is-now'); });
+                var row = o.s.key ? root.querySelector('[data-seg-row="' + o.s.day + '-' + o.s.key + '"]') : null;
+                if (row) { row.classList.add('is-now'); var box = $('[data-p-itin]'); box.scrollTop = Math.max(0, row.offsetTop - box.clientHeight / 2); }
+                var endOfDay = !segs[i + 1] || segs[i + 1].s.day !== o.s.day;
+                if (endOfDay && MAP.moons[o.s.day]) MAP.moons[o.s.day].classList.add('is-on');
+                i++;
+                setTimeout(next, o.s.key ? (endOfDay ? 650 : 380) : 160);
+            }
+            requestAnimationFrame(frame);
+        }
+        setTimeout(next, 450);
+    }
 
     // ------------------------------------------------------------ create
+    $$('[data-title]').forEach(function (t) { t.addEventListener('input', function () { S.titleTouched = true; $$('[data-title]').forEach(function (o) { if (o !== t) o.value = t.value; }); }); });
     function create() {
-        if (!S.picked.length || S.busy) return;
+        if (!R || S.busy) return;
         S.busy = true; chrome();
         var overlay = $('[data-build]'), stepEl = $('[data-build-step]');
-        var lines = ['Placing your stops by town', 'Checking the travel times', 'Choosing where you sleep each night', 'Putting the days in order'], li = 0;
+        var lines = ['Saving your stops in order', 'Adding the travel times', 'Marking where you sleep', 'Putting your days together'], li = 0;
         overlay.hidden = false;
         var spin = setInterval(function () { li = (li + 1) % lines.length; stepEl.style.opacity = 0; setTimeout(function () { stepEl.textContent = lines[li]; stepEl.style.opacity = 1; }, 200); }, 900);
-        var started = Date.now();
-        var body = { prov: S.prov, base: S.base, days: S.days, pace: S.pace, interests: S.interests, keys: S.picked,
-                     title: $('[data-title]').value.trim() || defaultTitle(), start_date: (!S.flexible && S.date) ? S.date : null, travelers: S.who || null };
+        var started = Date.now(), title = ($('[data-step="5"] [data-title]').value || '').trim() || defaultTitle();
+        var body = { prov: S.prov, base: R.start.k, days: S.days, pace: S.pace, interests: S.interests, title: title,
+                     route: R.days.map(function (d) { return { stops: d.stops, night: d.night, moved: !!d.moved }; }),
+                     foods: S.foods, start_date: (!S.flexible && S.date) ? S.date : null, travelers: S.who || null };
         if (month()) body.month = month();
         fetch(root.dataset.store, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json', 'X-CSRF-TOKEN': csrf }, body: JSON.stringify(body) })
             .then(function (r) { return r.json().then(function (d) { if (!r.ok) throw d; return d; }); })
             .then(function (d) { setTimeout(function () { location.href = d.redirect; }, Math.max(0, (reduce ? 300 : 1900) - (Date.now() - started))); })
             .catch(function (err) {
                 clearInterval(spin); overlay.hidden = true; S.busy = false; chrome();
-                $('[data-fit-msg]').innerHTML = '<span class="is-warn">' + esc((err && err.message) || 'Could not create the trip. Please try again.') + '</span>';
+                hint('<span style="color:#fca5a5;font-weight:700">' + esc((err && err.message) || 'Could not create the trip. Please try again.') + '</span>');
             });
     }
 

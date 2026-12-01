@@ -281,7 +281,9 @@ class TripRecommender
         $fit = $this->planDays($this->timed($cands, $pickKeys), $base, $days, $pace);
         return [
             'province' => $prov, 'base' => $base ? ['k' => $base['k'], 'n' => $base['n']] : null,
-            'bases' => array_map(fn ($b) => ['k' => $b['k'], 'n' => $b['n'], 'count' => $b['count']], $bases),
+            'bases' => array_map(fn ($b) => ['k' => $b['k'], 'n' => $b['n'], 'count' => $b['count'], 'll' => $b['ll'], 'i' => $b['i']], $bases),
+            'budget' => self::DAY_BUDGET[$pace], 'max_return' => self::MAX_RETURN,
+            'k' => ['road' => TravelGeo::ROAD_FACTOR, 'kmh' => TravelGeo::ROAD_KMH, 'boat' => TravelGeo::BOAT_KMH, 'boatExtra' => TravelGeo::BOAT_EXTRA, 'fly' => TravelGeo::FLIGHT_FROM_KM],
             'items' => array_map(fn ($c) => $this->card($c), $cands),
             'picks' => $pickKeys,
             'fit' => $this->fitSummary($fit, $days, $pace),
@@ -323,6 +325,7 @@ class TripRecommender
             'from' => $from, 'from_label' => $c['kind'] === 'food' ? '' : ($from <= 15 ? 'in town' : TravelGeo::label($from) . ($c['mode'] === 'boat' ? ' by boat' : ($c['mode'] === 'flight' ? ' with a flight' : ''))),
             'band' => $band, 'image' => $c['image'], 'url' => $c['url'], 'blurb' => $c['blurb'], 'match' => $c['match'] ?? [], 'tags' => $c['tags'],
             'when' => $c['when'] ?? null, 'month' => $c['month'] ?? null, 'where' => $c['where'] ?? null,
+            'll' => $c['ll'], 'i' => $c['i'], 'town' => $c['town'] ?? null, 'score' => round($c['score'] ?? 0, 2),
         ];
     }
 
@@ -612,13 +615,87 @@ class TripRecommender
         ];
     }
 
+    /**
+     * Save a route the traveler built stop by stop: items go on the days and in the order chosen
+     * (no re-arranging), dishes go to the day that passes through their town, and the days get
+     * their travel summary. $route: [{stops: [key...], night: "Town"|null, moved: bool}, ...]
+     */
+    public function applyRoute(RgTrip $trip, string $prov, array $route, array $foodKeys = []): void
+    {
+        $payloads = $this->itemsFromKeys($prov, array_merge(...array_map(fn ($d) => $d['stops'] ?? [], $route ?: [[]])) ?: [], true);
+        $foods = $this->itemsFromKeys($prov, $foodKeys, true);
+        $cands = [];
+        foreach ($this->candidates($prov) as $c) $cands[$c['key']] = $c;
+
+        DB::transaction(function () use ($trip, $route, $payloads, $foods, $cands) {
+            $dayTowns = [];
+            foreach ($route as $d => $day) {
+                foreach (array_values($day['stops'] ?? []) as $p => $key) {
+                    if (!isset($payloads[$key])) continue;
+                    RgTripItem::create($payloads[$key] + ['trip_id' => $trip->id, 'day' => $d + 1, 'position' => $p + 1]);
+                    if (isset($cands[$key])) $dayTowns[$d + 1][] = $cands[$key];
+                }
+            }
+            foreach ($foods as $key => $f) {
+                $c = $cands[$key] ?? null; $best = 1; $bd = INF;
+                foreach ($dayTowns as $d => $stops) foreach ($stops as $s) {
+                    $dist = ($c && $c['town'] && $c['town'] === $s['town']) ? 0 : ($c ? TravelGeo::km($c['ll'], $s['ll']) : INF);
+                    if ($dist < $bd) { $bd = $dist; $best = $d; }
+                }
+                RgTripItem::create($f + ['trip_id' => $trip->id, 'day' => $best, 'position' => 50]);
+            }
+        });
+        $moved = [];
+        foreach ($route as $d => $day) if (!empty($day['moved']) && !empty($day['night'])) $moved[$d + 1] = (string) $day['night'];
+        $this->describeDays($trip->fresh(), $moved, 'built');
+    }
+
+    /**
+     * Day titles, drive time and where each night is, from the items' current order. $moved maps a
+     * day to the town the traveler sleeps in when it is not the base.
+     */
+    public function describeDays(RgTrip $trip, array $moved = [], string $source = 'arranged'): void
+    {
+        $trip->load('items');
+        $points = $this->pointsFor($trip);
+        $base = $this->baseOf($trip, $points);
+        $night = $base ? ['ll' => $base['ll'], 'i' => $base['i'], 'n' => $base['n']] : null;
+        $plan = [];
+        for ($d = 1; $d <= max(1, (int) $trip->days); $d++) {
+            $stops = $trip->items->where('day', $d)->sortBy('position')->filter(fn ($it) => isset($points[$it->id]) && !in_array($it->kind, ['note', 'stay', 'food'], true));
+            if ($stops->isEmpty()) { $plan[$d] = ['title' => 'Free day', 'summary' => 'Nothing planned yet. Rest, or add a place from the recommendations.', 'tips' => []]; continue; }
+            $cur = $night; $drive = 0; $used = 0; $towns = [];
+            foreach ($stops as $it) {
+                $p = $points[$it->id];
+                $leg = $cur ? TravelGeo::leg($cur, $p)[0] : 0;
+                $drive += $leg; $used += $leg + $p['visit'];
+                $cur = ['ll' => $p['ll'], 'i' => $p['i'], 'n' => $p['place']];
+                if (!in_array($p['place'], $towns, true)) $towns[] = $p['place'];
+            }
+            $start = $night['n'] ?? '';
+            if (isset($moved[$d])) {
+                $t = $this->geo->findTown($moved[$d], $this->provinceOf($trip));
+                $night = $t ? ['ll' => $t['ll'], 'i' => $t['i'], 'n' => $t['n']] : $cur;
+            } elseif ($night && $cur) {
+                $back = TravelGeo::leg($cur, $night)[0]; $drive += $back; $used += $back;
+            }
+            $plan[$d] = [
+                'title' => implode(' and ', array_slice($towns, 0, 2)) . (count($towns) > 2 ? ' and more' : ''),
+                'summary' => 'About ' . substr(TravelGeo::label(max(5, $drive)), 6) . ' on the road.' . (isset($moved[$d]) ? ' Stay overnight in ' . ($night['n'] ?? $moved[$d]) . '.' : ''),
+                'tips' => [], 'drive' => $drive, 'used' => $used, 'night' => $night['n'] ?? null, 'moved' => isset($moved[$d]), 'start' => $start,
+            ];
+        }
+        $trip->update(['plan_json' => array_merge((array) ($trip->plan_json ?? []), ['days' => $plan, 'base' => $base['n'] ?? null, 'overview' => null]),
+            'plan_source' => $source, 'planned_at' => now(), 'base_place' => $trip->base_place ?: ($base['n'] ?? null)]);
+    }
+
     /** Turn chosen candidate keys into trip items (used by the builder). */
-    public function itemsFromKeys(string $prov, array $keys): array
+    public function itemsFromKeys(string $prov, array $keys, bool $keyed = false): array
     {
         $out = [];
         foreach ($this->candidates($prov) as $c) {
             if (!in_array($c['key'], $keys, true)) continue;
-            $out[] = [
+            $out[$keyed ? $c['key'] : count($out)] = [
                 'kind' => $c['kind'], 'title' => Str::limit($c['title'], 195, ''), 'place' => $c['place'], 'province' => $prov,
                 'url' => $c['url'], 'image' => $c['image'], 'source_type' => $c['source_type'], 'source_id' => $c['source_id'],
                 'note' => $c['kind'] === 'food' && !empty($c['where']) ? Str::limit('Where: ' . $c['where'], 990) : ($c['kind'] === 'festival' && !empty($c['when']) ? Str::limit($c['when'], 990) : null),

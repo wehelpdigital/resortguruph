@@ -36,7 +36,7 @@
     {{-- progress --}}
     <nav class="tw-progress" aria-label="Trip builder steps">
         <ol>
-            @foreach(['Destination', 'Days and pace', 'Interests', 'Your places'] as $i => $label)
+            @foreach(['Destination', 'Days and pace', 'Interests', 'Your route', 'Preview'] as $i => $label)
                 <li data-step-dot="{{ $i + 1 }}" class="{{ $i === 0 ? 'is-on' : '' }}"><span class="tw-progress__n">{{ $i + 1 }}</span><span class="tw-progress__label">{{ $label }}</span></li>
             @endforeach
         </ol>
@@ -46,7 +46,7 @@
     {{-- ============ 1. destination ============ --}}
     <section class="tw-step is-active" data-step="1">
         <header class="tw-head">
-            <p class="tw-eyebrow">Step 1 of 4</p>
+            <p class="tw-eyebrow">Step 1 of 5</p>
             <h2 class="tw-title">Where are you headed?</h2>
             <p class="tw-lede">Pick a province. Every place we suggest has a checked photo, and we work out the travel time between stops so your days stay realistic.</p>
         </header>
@@ -77,7 +77,7 @@
     {{-- ============ 2. days and pace ============ --}}
     <section class="tw-step" data-step="2" hidden>
         <header class="tw-head">
-            <p class="tw-eyebrow">Step 2 of 4 · <span data-dest-name></span></p>
+            <p class="tw-eyebrow">Step 2 of 5 · <span data-dest-name></span></p>
             <h2 class="tw-title">How long, and how fast?</h2>
             <p class="tw-lede">The number of days and your pace decide how many places fit. Travel time between towns counts too.</p>
         </header>
@@ -132,7 +132,7 @@
     {{-- ============ 3. interests ============ --}}
     <section class="tw-step" data-step="3" hidden>
         <header class="tw-head">
-            <p class="tw-eyebrow">Step 3 of 4 · <span data-dest-name></span></p>
+            <p class="tw-eyebrow">Step 3 of 5 · <span data-dest-name></span></p>
             <h2 class="tw-title">What do you love doing?</h2>
             <p class="tw-lede">Pick as many as you like. We take turns between them so one does not crowd out the rest.</p>
         </header>
@@ -148,31 +148,99 @@
         </div>
     </section>
 
-    {{-- ============ 4. places ============ --}}
+    {{-- ============ 4. route, stop by stop ============ --}}
     <section class="tw-step" data-step="4" hidden>
+        <header class="tw-head">
+            <p class="tw-eyebrow">Step 4 of 5 · <span data-dest-name></span></p>
+            <h2 class="tw-title" data-r-title>Where do you start?</h2>
+            <p class="tw-lede" data-r-lede>Pick the town you arrive in or stay in. Then add stops one at a time; we only show places that still fit the hours left in your day.</p>
+        </header>
+
+        <div class="tw-route">
+            <div class="tw-route__main">
+                {{-- start --}}
+                <div data-r-start>
+                    <div class="tw-starts" data-r-starts>
+                        @for($i = 0; $i < 4; $i++)<div class="tw-skel__card" style="--i: {{ $i }}"><span></span><i></i><i></i></div>@endfor
+                    </div>
+                    <details class="tw-other" data-r-other hidden>
+                        <summary>Start somewhere else</summary>
+                        <div class="tw-other__list" data-r-other-list></div>
+                    </details>
+                </div>
+
+                {{-- pick the next stop --}}
+                <div data-r-pick hidden>
+                    <div class="tw-today" data-r-today>
+                        <div class="tw-today__top">
+                            <span class="tw-today__day" data-r-day>Day 1</span>
+                            <span class="tw-today__where"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-7.5-7-13a7 7 0 0 1 14 0c0 5.5-7 13-7 13z"/><circle cx="12" cy="8" r="2.5"/></svg>You are in <b data-r-here>town</b></span>
+                            <span class="tw-today__left" data-r-left>9 h left today</span>
+                        </div>
+                        <div class="tw-today__bar"><i data-r-bar></i></div>
+                    </div>
+                    <div class="tw-tabs" data-r-tabs role="tablist" aria-label="Show"></div>
+                    <div data-r-list aria-live="polite"></div>
+                    <details class="tw-notyet" data-r-later hidden>
+                        <summary data-r-later-sum>Does not fit today</summary>
+                        <div class="tw-cards tw-cards--dim" data-r-later-list></div>
+                    </details>
+                </div>
+            </div>
+
+            {{-- the route so far --}}
+            <aside class="tw-route__side" data-r-side hidden>
+                <div class="tw-side">
+                    <div class="tw-side__head">
+                        <h3>Your route</h3>
+                        <button type="button" class="tw-link" data-r-undo hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg>Undo</button>
+                    </div>
+                    <svg class="tw-mini" data-r-mini viewBox="0 0 400 260" role="img" aria-label="Map of your route so far"></svg>
+                    <ol class="tw-legs" data-r-legs></ol>
+                    <div class="tw-side__actions">
+                        <button type="button" class="tw-soft" data-r-suggest><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg>Fill this day for me</button>
+                        <button type="button" class="tw-soft tw-soft--ink" data-r-end>End this day</button>
+                    </div>
+                    <div class="tw-endday" data-r-endday hidden></div>
+                </div>
+            </aside>
+        </div>
+    </section>
+
+    {{-- ============ 5. preview ============ --}}
+    <section class="tw-step" data-step="5" hidden>
         <header class="tw-head tw-head--row">
             <div>
-                <p class="tw-eyebrow">Step 4 of 4 · <span data-dest-name></span></p>
-                <h2 class="tw-title"><span data-pick-count>Your places</span></h2>
-                <p class="tw-lede" data-pick-lede>We picked places that fit your days. Add or remove anything; the bar below keeps track of the time.</p>
+                <p class="tw-eyebrow">Step 5 of 5 · <span data-dest-name></span></p>
+                <h2 class="tw-title">Your route, day by day</h2>
+                <p class="tw-lede">Watch the drive play out, check the times, then create your trip. You can still change anything afterwards.</p>
             </div>
             <label class="tw-name">
                 <span>Trip name</span>
                 <input type="text" maxlength="160" data-title class="tw-input" placeholder="My trip">
             </label>
         </header>
-
-        <div class="tw-base" data-base-wrap hidden>
-            <span class="tw-base__label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>You stay in</span>
-            <div class="tw-base__chips" data-bases></div>
-        </div>
-
-        <div class="tw-tabs" data-tabs role="tablist" aria-label="Show"></div>
-
-        <div data-results aria-live="polite">
-            <div class="tw-skel">
-                @for($i = 0; $i < 6; $i++)<div class="tw-skel__card" style="--i: {{ $i }}"><span></span><i></i><i></i><i></i></div>@endfor
+        <div class="tw-preview">
+            <div class="tw-map">
+                <div class="tw-map__bar">
+                    <div class="tw-map__days" data-p-days></div>
+                    <div class="tw-map__ctl">
+                        <div class="tw-seg-toggle" role="group" aria-label="Vehicle">
+                            <button type="button" class="is-on" data-veh="car" aria-pressed="true" title="Car or van"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16l1.5-5h11L19 16"/><rect x="3" y="16" width="18" height="4" rx="1"/></svg></button>
+                            <button type="button" data-veh="bus" aria-pressed="false" title="Bus"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="15" rx="2"/><path d="M4 11h16M8 21v-3M16 21v-3"/></svg></button>
+                        </div>
+                        <button type="button" class="tw-soft" data-p-replay><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>Play again</button>
+                    </div>
+                </div>
+                <svg class="tw-map__svg" data-p-map viewBox="0 0 1000 620" role="img" aria-label="Animated map of your route"></svg>
+                <p class="tw-map__note">Lines show the order of your stops, not the exact roads. Travel times are estimates.</p>
             </div>
+            <div class="tw-itin" data-p-itin></div>
+        </div>
+        <div class="tw-foods" data-p-foods hidden>
+            <h3 class="tw-h3">Local food on your route</h3>
+            <p class="tw-hint">Tap the dishes you want to try. They are added to the day you pass through their town.</p>
+            <div class="tw-foods__list" data-p-foods-list></div>
         </div>
     </section>
 
@@ -180,19 +248,11 @@
     <div class="tw-dock" data-dock>
         <div class="tw-dock__in">
             <button type="button" class="tw-back" data-back hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg><span>Back</span></button>
-
-            <div class="tw-fit" data-fit-wrap hidden>
-                <div class="tw-fit__segs" data-segs></div>
-                <p class="tw-fit__msg" data-fit-msg>Working out your days...</p>
-            </div>
             <p class="tw-dock__hint" data-hint>Choose a destination to start.</p>
-
             <div class="tw-dock__go">
-                <button type="button" class="tw-ghost" data-days-open hidden>See the days</button>
                 <button type="button" class="tw-next" data-next disabled><span data-next-label>Next</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
             </div>
         </div>
-        <div class="tw-days" data-days-panel hidden></div>
     </div>
 
     {{-- building overlay --}}
