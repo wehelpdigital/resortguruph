@@ -135,7 +135,26 @@
     .tw-card__img { position: relative; aspect-ratio: 16 / 10; background: linear-gradient(135deg, #e0f0fa, #fdf3e3); overflow: hidden; }
     .tw-card__img img { width: 100%; height: 100%; object-fit: cover; transition: transform .9s var(--ease); }
     .tw-card:hover .tw-card__img img { transform: scale(1.05); }
-    .tw-card__type { position: absolute; left: .65rem; top: .65rem; border-radius: 999px; padding: .18rem .55rem; font-size: .66rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; background: rgba(255, 255, 255, .92); color: var(--ink); }
+    .tw-card__type { position: absolute; left: .65rem; top: .65rem; display: inline-flex; align-items: center; gap: .3rem; border-radius: 999px; padding: .2rem .6rem .2rem .45rem; font-size: .66rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; background: rgba(255, 255, 255, .94); color: var(--ink); box-shadow: 0 4px 12px -6px rgba(11, 27, 43, .5); }
+    .tw-card__type .tw-ticon { width: .9rem; height: .9rem; }
+    /* type colours: food, sea, nature, heritage, festivals */
+    .tw-card__type.tw-tone--food { background: #fff3e6; color: #9a3412; }
+    .tw-card__type.tw-tone--sea { background: #e6f6fd; color: #075985; }
+    .tw-card__type.tw-tone--nature { background: #e8f8ef; color: #166534; }
+    .tw-card__type.tw-tone--heritage { background: #f1ecfd; color: #5b21b6; }
+    .tw-card__type.tw-tone--fest { background: #fde8ef; color: #9f1239; }
+    .tw-card__img.tw-tone--food { background: linear-gradient(135deg, #fed7aa, #fde68a); }
+    .tw-card__img.tw-tone--sea { background: linear-gradient(135deg, #bae6fd, #a7f3d0); }
+    .tw-card__img.tw-tone--nature { background: linear-gradient(135deg, #bbf7d0, #d9f99d); }
+    .tw-card__img.tw-tone--heritage { background: linear-gradient(135deg, #ddd6fe, #fde68a); }
+    .tw-card__ph { position: absolute; left: 50%; top: 52%; width: 3.4rem; height: 3.4rem; transform: translate(-50%, -50%); fill: none; stroke: rgba(11, 27, 43, .35); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .tw-ticon { display: inline-block; flex: none; width: 1em; height: 1em; vertical-align: -.15em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .tw-tone-ink--food { color: #ea580c; } .tw-tone-ink--sea { color: #0284c7; } .tw-tone-ink--nature { color: #16a34a; }
+    .tw-tone-ink--heritage { color: #7c3aed; } .tw-tone-ink--fest { color: #e11d48; } .tw-tone-ink--other { color: #64748b; }
+    .tw-legs__stop .tw-ticon, .tw-itin li .tw-ticon { margin-right: .3rem; }
+    .tw-card__where { display: flex; gap: .35rem; align-items: flex-start; font-size: .78rem; line-height: 1.4; color: #9a3412; background: #fff7ed; border-radius: .6rem; padding: .35rem .5rem; }
+    .tw-card__where .tw-ticon { margin-top: .12rem; }
+    .tw-itin__where { display: block; font-size: .72rem; color: #9a3412; margin-top: .1rem; }
     .tw-card__from { position: absolute; left: .65rem; bottom: .65rem; display: inline-flex; align-items: center; gap: .3rem; border-radius: 999px; padding: .22rem .6rem; font-size: .72rem; font-weight: 700; background: rgba(11, 27, 43, .78); color: #fff; backdrop-filter: blur(4px); }
     .tw-card__from svg { width: .85rem; height: .85rem; }
     .tw-card__body { padding: .9rem 1rem 1rem; display: flex; flex-direction: column; gap: .3rem; flex: 1; }
@@ -360,7 +379,19 @@
     /* Google Maps view */
     .tw-seg-toggle--text button { width: auto; height: auto; padding: .38rem .7rem; font-size: .74rem; font-weight: 800; white-space: nowrap; }
     .tw-map__ctl { flex-wrap: wrap; align-items: center; }
-    .tw-map__gm { position: relative; aspect-ratio: 1000 / 620; background: #12304a; }
+    .tw-map__gm { position: relative; aspect-ratio: 1000 / 620; overflow: hidden; background:
+        radial-gradient(circle at 20% 15%, rgba(33, 125, 182, .35), transparent 45%),
+        repeating-linear-gradient(0deg, rgba(255, 255, 255, .035) 0 1px, transparent 1px 40px),
+        repeating-linear-gradient(90deg, rgba(255, 255, 255, .035) 0 1px, transparent 1px 40px), #12304a; }
+    .tw-map__gm .tw-map__svg { position: absolute; inset: 0; width: 100%; height: 100%; background: none; pointer-events: none; }
+    /* keeps Google's map under the sketch still (a dragged map would slide away from the drawing); its attribution and "Open in Maps" stay clickable */
+    .tw-gm__shield { position: absolute; left: 0; right: 0; top: 0; bottom: 26px; clip-path: polygon(0 60px, 160px 60px, 160px 0, 100% 0, 100% 100%, 0 100%); }
+    .tw-gm__shield[hidden] { display: none; }
+    .tw-map__gm .rd-road { stroke: rgba(255, 255, 255, .9); stroke-width: 10; }
+    .tw-map__gm .rd-dash { display: none; }
+    .tw-map__gm .rd-sea { stroke: #0284c7; opacity: .9; }
+    .tw-map__gm .rd-prog { filter: drop-shadow(0 1px 2px rgba(11, 27, 43, .35)); }
+    .tw-map__gm .rd-label { fill: #0b1b2b; stroke: rgba(255, 255, 255, .95); stroke-width: 4.5px; }
     .tw-map__gm iframe, .tw-map__gm .tw-gm__canvas { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
     .tw-map__gm[hidden], .tw-map__svg[hidden] { display: none; }
     .tw-gm__wait { position: absolute; inset: 0; display: grid; place-items: center; font-size: .8rem; font-weight: 700; color: #cbd5e1; }

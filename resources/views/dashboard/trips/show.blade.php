@@ -146,7 +146,7 @@
             <h3 class="font-extrabold text-ink-900">Add your own</h3>
             <select name="kind" class="mt-3 w-full rounded-xl border-slate-300 text-sm">
                 <option value="note">Note (flight, ferry, rest)</option>
-                <option value="place">Place</option><option value="food">Food stop</option><option value="stay">Stay</option>
+                <option value="place">Place</option><option value="eat">Food stop</option><option value="food">Food to try</option><option value="stay">Stay</option>
             </select>
             <input name="title" required maxlength="200" placeholder="e.g. Ferry to Siquijor, 10 AM" class="mt-2 w-full rounded-xl border-slate-300 text-sm">
             <input name="place" maxlength="120" placeholder="Town (optional)" class="mt-2 w-full rounded-xl border-slate-300 text-sm">

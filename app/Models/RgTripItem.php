@@ -10,7 +10,7 @@ class RgTripItem extends Model
 
     protected $fillable = ['trip_id', 'day', 'position', 'kind', 'title', 'place', 'province', 'url', 'image', 'source_type', 'source_id', 'time_label', 'note'];
 
-    public const KINDS = ['place' => 'Place', 'food' => 'Food stop', 'stay' => 'Stay', 'guide' => 'Destination', 'festival' => 'Festival', 'note' => 'Note'];
+    public const KINDS = ['place' => 'Place', 'food' => 'Food to try', 'eat' => 'Food stop', 'stay' => 'Stay', 'guide' => 'Destination', 'festival' => 'Festival', 'note' => 'Note'];
 
     public function trip()
     {

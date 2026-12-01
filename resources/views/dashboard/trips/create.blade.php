@@ -240,17 +240,23 @@
                     <div class="tw-map__days" data-p-days></div>
                     <div class="tw-map__ctl">
                         <div class="tw-seg-toggle tw-seg-toggle--text" role="group" aria-label="Map" data-p-views>
-                            <button type="button" class="is-on" data-p-view="google" aria-pressed="true">Google Maps</button>
-                            <button type="button" data-p-view="sketch" aria-pressed="false">Animated sketch</button>
+                            <button type="button" class="is-on" data-p-view="anim" aria-pressed="true">Animated route</button>
+                            <button type="button" data-p-view="roads" aria-pressed="false">Road directions</button>
                         </div>
                         <span class="tw-mode" data-p-mode>By car</span>
                         <button type="button" class="tw-soft" data-p-replay><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>Play again</button>
                     </div>
                 </div>
-                <div class="tw-map__gm" data-p-gm></div>
-                <svg class="tw-map__svg" data-p-map viewBox="0 0 1000 620" role="img" aria-label="Animated map of your route" hidden></svg>
+                <div class="tw-map__gm" data-p-gm>
+                    <iframe class="tw-gm__base" data-p-base title="Google map under your route" tabindex="-1" aria-hidden="true" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <svg class="tw-map__svg" data-p-map viewBox="0 0 1000 620" role="img" aria-label="Animated map of your route"></svg>
+                    <div class="tw-gm__shield" data-p-shield></div>
+                    <iframe class="tw-gm__dir" data-p-dir title="Google directions for the day" allowfullscreen referrerpolicy="no-referrer-when-downgrade" hidden></iframe>
+                    <div class="tw-gm__canvas" data-p-canvas hidden></div>
+                    <div class="tw-gm__wait" data-p-wait hidden>Loading Google Maps…</div>
+                </div>
                 <div class="tw-map__foot">
-                    <p class="tw-map__note" data-p-note>Day 1 on Google Maps, along real roads. Tap a day to see its route.</p>
+                    <p class="tw-map__note" data-p-note>Your route on Google Maps.</p>
                     <a class="tw-map__open" data-p-open href="#" target="_blank" rel="noopener nofollow">Open in Google Maps<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
                 </div>
             </div>

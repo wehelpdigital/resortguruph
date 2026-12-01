@@ -76,11 +76,12 @@ class TripRecommender
 
     /**
      * Everything worth adding in a province: photographed places, local food with a checked photo,
-     * festivals and listed stays, each with a position and a usual visit length.
+     * food stops (where to buy or eat a local dish), festivals and listed stays, each with a position
+     * and a usual visit length.
      */
     public function candidates(string $prov): array
     {
-        return Cache::remember('trip_cands_v1_' . md5($prov), 600, fn () => $this->buildCandidates($prov));
+        return Cache::remember('trip_cands_v2_' . md5($prov), 600, fn () => $this->buildCandidates($prov));
     }
 
     private function buildCandidates(string $prov): array
@@ -125,7 +126,17 @@ class TripRecommender
         foreach ($this->geo->foods($prov) as $f) {
             $t = $this->geo->town($prov, $f['town']);
             $photo = GuideHtml::subjectPhoto('food', $f['n'], $f['town']);
-            if ($photo === '' || !GuideHtml::usable($photo) || !$t) continue;
+            $photo = ($photo !== '' && GuideHtml::usable($photo)) ? $photo : '';
+            // where to buy or eat it: a stop of its own on a food trip (with or without a photo)
+            if ($t && trim((string) ($f['w'] ?? '')) !== '') {
+                $out[] = [
+                    'key' => 'g' . substr(md5($prov . '|' . $f['n']), 0, 10), 'kind' => 'eat', 'title' => $f['n'], 'place' => $t['n'], 'province' => $prov,
+                    'type' => 'food', 'visit' => TravelGeo::visit('food'), 'tags' => ['food'], 'll' => $t['ll'], 'i' => $t['i'], 'town' => $t['k'],
+                    'image' => $photo ?: null, 'url' => null, 'blurb' => Str::limit($f['d'], 150), 'where' => trim((string) $f['w']), 'guide' => false, 'featured' => false,
+                    'source_type' => 'custom', 'source_id' => null,
+                ];
+            }
+            if ($photo === '' || !$t) continue;
             $out[] = [
                 'key' => 'f' . substr(md5($prov . '|' . $f['n']), 0, 10), 'kind' => 'food', 'title' => $f['n'], 'place' => $t['n'], 'province' => $prov,
                 'type' => 'food', 'visit' => TravelGeo::visit('food'), 'tags' => ['food'], 'll' => $t['ll'], 'i' => $t['i'], 'town' => $t['k'],
@@ -243,7 +254,8 @@ class TripRecommender
         $inMonth = array_values(array_filter($cands, fn ($c) => $c['kind'] === 'festival' && $month && ($c['month'] ?? 0) === $month));
         $lanes = [];
         foreach ($interests ?: ['beaches', 'nature', 'heritage'] as $int) {
-            if ($int === 'food') continue; // food is tasted along the way, not a trip of its own
+            // a food trip: places to buy or eat the local food (food stops, markets, farms)
+            if ($int === 'food') { $lanes[$int] = array_values(array_filter($cands, fn ($c) => $c['kind'] === 'eat' || ($c['kind'] === 'place' && in_array('food', $c['tags'], true)))); continue; }
             $lanes[$int] = array_values(array_filter($places, fn ($c) => in_array($int, $c['tags'], true)));
             if ($int === 'culture') $lanes[$int] = array_merge($inMonth, $lanes[$int]);
         }
@@ -275,7 +287,8 @@ class TripRecommender
         $pickKeys = array_column($picked, 'key');
         // local food: dishes from the towns on the plan, or close to where you stay
         $onPlan = array_flip(array_filter(array_column($picked, 'town')));
-        $foods = array_values(array_filter($cands, fn ($c) => $c['kind'] === 'food' && (isset($onPlan[$c['town']]) || ($c['from'] ?? 999) <= 60)));
+        $eaten = array_flip(array_map(fn ($c) => $c['title'] . '|' . $c['town'], array_filter($picked, fn ($c) => $c['kind'] === 'eat')));
+        $foods = array_values(array_filter($cands, fn ($c) => $c['kind'] === 'food' && !isset($eaten[$c['title'] . '|' . $c['town']]) && (isset($onPlan[$c['town']]) || ($c['from'] ?? 999) <= 60)));
         foreach (array_slice($foods, 0, in_array('food', $interests, true) ? min(5, $days + 2) : min(2, $days)) as $f) $pickKeys[] = $f['key'];
 
         $fit = $this->planDays($this->timed($cands, $pickKeys), $base, $days, $pace);
@@ -320,7 +333,7 @@ class TripRecommender
         };
         return [
             'key' => $c['key'], 'kind' => $c['kind'], 'title' => $c['title'], 'place' => $c['place'], 'type' => $c['type'],
-            'type_label' => TravelGeo::TYPE_LABEL[$c['type']] ?? 'Place', 'visit' => $c['visit'],
+            'type_label' => $c['kind'] === 'eat' ? 'Food stop' : (TravelGeo::TYPE_LABEL[$c['type']] ?? 'Place'), 'visit' => $c['visit'],
             'visit_label' => $c['kind'] === 'food' ? 'Try it in ' . $c['place'] : ($c['visit'] ? TravelGeo::label($c['visit']) . ' there' : ''),
             'from' => $from, 'from_label' => $c['kind'] === 'food' ? '' : ($from <= 15 ? 'in town' : TravelGeo::label($from) . ($c['mode'] === 'boat' ? ' by boat' : ($c['mode'] === 'flight' ? ' with a flight' : ''))),
             'band' => $band, 'image' => $c['image'], 'url' => $c['url'], 'blurb' => $c['blurb'], 'match' => $c['match'] ?? [], 'tags' => $c['tags'],
@@ -474,7 +487,7 @@ class TripRecommender
         $out = [];
         foreach ($items as $it) {
             if ($it->kind === 'note') continue;
-            $p = null; $type = $it->kind === 'guide' ? 'guide' : ($it->kind === 'food' ? 'food' : ($it->kind === 'festival' ? 'festival' : ($it->kind === 'stay' ? 'stay' : 'other')));
+            $p = null; $type = $it->kind === 'guide' ? 'guide' : (in_array($it->kind, ['food', 'eat'], true) ? 'food' : ($it->kind === 'festival' ? 'festival' : ($it->kind === 'stay' ? 'stay' : 'other')));
             if ($it->source_type === 'spot' && isset($slugs[$it->source_id]) && ($g = $this->geo->spot($slugs[$it->source_id])) && !empty($g['ll'])) {
                 $p = ['ll' => $g['ll'], 'i' => $g['i'], 'town' => $g['k'] ?? null, 'place' => $g['town'] ?? (string) $it->place];
                 $type = $g['t'] ?? 'other';
@@ -701,7 +714,7 @@ class TripRecommender
             $out[$keyed ? $c['key'] : count($out)] = [
                 'kind' => $c['kind'], 'title' => Str::limit($c['title'], 195, ''), 'place' => $c['place'], 'province' => $prov,
                 'url' => $c['url'], 'image' => $c['image'], 'source_type' => $c['source_type'], 'source_id' => $c['source_id'],
-                'note' => $c['kind'] === 'food' && !empty($c['where']) ? Str::limit('Where: ' . $c['where'], 990) : ($c['kind'] === 'festival' && !empty($c['when']) ? Str::limit($c['when'], 990) : null),
+                'note' => in_array($c['kind'], ['food', 'eat'], true) && !empty($c['where']) ? Str::limit('Where: ' . $c['where'], 990) : ($c['kind'] === 'festival' && !empty($c['when']) ? Str::limit($c['when'], 990) : null),
             ];
         }
         return $out;

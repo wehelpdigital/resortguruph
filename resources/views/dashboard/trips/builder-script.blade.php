@@ -191,7 +191,37 @@
             .catch(function () { $('[data-r-starts]').innerHTML = '<p class="tw-empty">We could not load places just now. <button type="button" class="font-bold text-brand-700 underline" data-retry>Try again</button></p>'; });
     }
 
-    function places() { return D.items.filter(function (i) { return i.kind === 'place' || (i.kind === 'festival' && month() && i.month === month()); }); }
+    // what kind of place a card is: an icon and a colour group for the type badge
+    var TYPE_ICON = {
+        food: '<path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 3c-2 2-3 4.5-3 7.5h3V21"/>',
+        market: '<path d="M4 9h16l-1.6 10.2a1 1 0 0 1-1 .8H6.6a1 1 0 0 1-1-.8zM8.5 9l3.5-5 3.5 5M9.5 13v3M14.5 13v3"/>',
+        beach: '<path d="M12 4a8 8 0 0 1 8 8H4a8 8 0 0 1 8-8zM12 12v6M3 20.5c2 0 2-1 4.5-1s2.5 1 4.5 1 2-1 4.5-1 2.5 1 4.5 1"/>',
+        island: '<path d="M12 20v-8M12 12c-1-3.5-4.5-4.5-8-3.5M12 12c1-3.5 4.5-4.5 8-3.5M12 12c-2.5-2-2.5-5.5 0-8M3 20.5h18"/>',
+        dive: '<path d="M3 12c3-4.5 9-5.5 13 0-4 5.5-10 4.5-13 0zM16 12l5-3.5v7zM8 11.5h.01"/>',
+        water: '<path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/>',
+        mountain: '<path d="M3 20l6.5-11 4 6.5 2.5-3.5 5 8z"/>',
+        cave: '<path d="M3 20c0-8.5 4-14 9-14s9 5.5 9 14M9 20c0-3 1.4-5 3-5s3 2 3 5"/>',
+        leaf: '<path d="M12 21V12M12 12c-4 0-7-3-7-7 4 0 7 3 7 7zM12 12c0-5 3-8 8-8 0 5-3 8-8 8z"/>',
+        church: '<path d="M12 2v4M10 4h4M6 21V11l6-5 6 5v10M10 21v-4a2 2 0 0 1 4 0v4"/>',
+        heritage: '<path d="M3 21h18M5 18h14M12 3l8 5H4zM6 8v10M10 8v10M14 8v10M18 8v10"/>',
+        eye: '<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+        festival: '<path d="M12 3l2.2 5.4L20 9l-4.5 3.8L17 19l-5-3-5 3 1.5-6.2L4 9l5.8-.6z"/>',
+        pin: '<path d="M12 21s-7-7.5-7-13a7 7 0 0 1 14 0c0 5.5-7 13-7 13z"/><circle cx="12" cy="8" r="2.5"/>'
+    };
+    var TYPE_OF = {
+        food: ['food', 'food'], market: ['market', 'food'], farm: ['leaf', 'food'],
+        beach: ['beach', 'sea'], 'resort area': ['beach', 'sea'], island: ['island', 'sea'], 'dive site': ['dive', 'sea'],
+        waterfall: ['water', 'nature'], river: ['water', 'nature'], lake: ['water', 'nature'], spring: ['water', 'nature'],
+        mountain: ['mountain', 'nature'], cave: ['cave', 'nature'], park: ['leaf', 'nature'], viewpoint: ['eye', 'nature'],
+        church: ['church', 'heritage'], heritage: ['heritage', 'heritage'], landmark: ['heritage', 'heritage'], museum: ['heritage', 'heritage'],
+        festival: ['festival', 'fest']
+    };
+    function typeOf(c) { return c.kind === 'eat' ? TYPE_OF.food : (c.kind === 'festival' ? TYPE_OF.festival : (TYPE_OF[c.type] || ['pin', 'other'])); }
+    function typeIcon(c, cls) { var t = typeOf(c); return '<svg class="' + (cls || 'tw-ticon') + '" viewBox="0 0 24 24" aria-hidden="true">' + TYPE_ICON[t[0]] + '</svg>'; }
+    function typeBadge(c) { var t = typeOf(c); return '<span class="tw-card__type tw-tone--' + t[1] + '">' + typeIcon(c) + esc(c.type_label || 'Place') + '</span>'; }
+    function foodTrip() { return S.interests.indexOf('food') !== -1; }
+    // on a food trip the places to buy or eat the local food are stops too
+    function places() { return D.items.filter(function (i) { return i.kind === 'place' || (i.kind === 'eat' && foodTrip()) || (i.kind === 'festival' && month() && i.month === month()); }); }
     function showStart(loading) {
         $('[data-r-start]').hidden = false; $('[data-r-pick]').hidden = true; $('[data-r-side]').hidden = true;
         $('[data-r-title]').textContent = 'Where do you start?';
@@ -343,10 +373,11 @@
         var tag = o.night ? short(o.extra) + ' one way' : (o.extra <= 12 ? 'on the way' : '+' + short(o.extra) + (sea ? ' by boat' : ' travel'));
         return '<article class="tw-card" data-key="' + esc(c.key) + '" style="--i:' + n + '">'
             + (dim ? '' : '<button type="button" class="tw-card__hit" data-go="' + esc(c.key) + '" aria-label="Add ' + esc(c.title) + ' to Day ' + (R.d + 1) + '"></button>')
-            + '<div class="tw-card__img">' + (c.image ? '<img src="' + esc(c.image) + '" alt="" loading="lazy">' : '') + '<span class="tw-card__type">' + esc(c.type_label) + '</span>'
+            + '<div class="tw-card__img tw-tone--' + typeOf(c)[1] + '">' + (c.image ? '<img src="' + esc(c.image) + '" alt="" loading="lazy">' : typeIcon(c, 'tw-card__ph')) + typeBadge(c)
             + '<span class="tw-card__from">' + how + esc(tag) + '</span></div>'
             + '<span class="tw-card__add" aria-hidden="true">' + ICON.plus + '</span>'
             + '<div class="tw-card__body"><h4>' + esc(c.title) + '</h4><p class="tw-card__place">' + esc(c.place) + ' · ' + (c.place === R.night.n ? 'in town' : (o.from[0] <= 15 ? 'near ' + esc(R.night.n) : short(o.from[0]) + ' from ' + esc(R.night.n))) + '</p>'
+            + (c.kind === 'eat' && c.where ? '<p class="tw-card__where">' + typeIcon({ type: 'market' }) + '<span><b>Where:</b> ' + esc(c.where) + '</span></p>' : '')
             + (c.blurb ? '<p class="tw-card__blurb">' + esc(c.blurb) + '</p>' : '')
             + '<div class="tw-card__meta"><span>' + ICON.clock + esc(c.visit_label) + '</span>'
             + (dim ? '<span class="tw-card__why">Needs ' + short(o.need) + ' with the travel; ' + short(Math.max(0, D.budget - R.used)) + ' left on Day ' + (R.d + 1) + '</span>'
@@ -385,7 +416,7 @@
         if (fresh) { var t = $('[data-r-today]'); t.style.animation = 'none'; void t.offsetWidth; t.style.animation = ''; }
         var counts = {};
         o.fits.forEach(function (f) { (f.c.tags || []).forEach(function (t) { counts[t] = (counts[t] || 0) + 1; }); if (f.c.kind === 'festival') counts.festival = (counts.festival || 0) + 1; });
-        var tabs = [['all', 'All'], ['beaches', 'Beaches'], ['nature', 'Nature'], ['heritage', 'Heritage'], ['diving', 'Diving'], ['family', 'Family'], ['festival', 'Festivals']]
+        var tabs = [['all', 'All']].concat(foodTrip() ? [['food', 'Food']] : []).concat([['beaches', 'Beaches'], ['nature', 'Nature'], ['heritage', 'Heritage'], ['diving', 'Diving'], ['family', 'Family'], ['festival', 'Festivals']])
             .filter(function (t) { return t[0] === 'all' || counts[t[0]]; });
         if (!tabs.some(function (t) { return t[0] === R.tab; })) R.tab = 'all';
         $('[data-r-tabs]').innerHTML = tabs.map(function (t) { return '<button type="button" class="tw-tab' + (R.tab === t[0] ? ' is-on' : '') + '" data-rtab="' + t[0] + '">' + t[1] + '<b>' + (t[0] === 'all' ? o.fits.length : counts[t[0]]) + '</b></button>'; }).join('');
@@ -497,7 +528,9 @@
         var max = DAY_STOPS[S.pace] || 4;
         (function step() {
             var o = options(), day = R.days[R.d];
-            var pick = o.fits.filter(function (f) { return f.extra <= 90 && !f.night; })[0] || (day.stops.length ? null : o.fits[0]);
+            var eats = day.stops.filter(function (k) { return (D.byKey[k] || {}).kind === 'eat'; }).length;
+            var ok = o.fits.filter(function (f) { return !(f.c.kind === 'eat' && eats >= 2); });
+            var pick = ok.filter(function (f) { return f.extra <= 90 && !f.night; })[0] || (day.stops.length ? null : ok[0]);
             if (!pick || day.stops.length >= max) { btn.disabled = false; showEndDay(true); return; }
             addStop(pick.c.key, root.querySelector('.tw-card[data-key="' + pick.c.key + '"]'));
             setTimeout(step, reduce ? 0 : 560);
@@ -516,7 +549,7 @@
                 var c = D.byKey[k]; if (!c) return;
                 var l = d.legs[si];
                 h += '<li class="tw-legs__drive">' + (l[1] === 'boat' ? 'Boat, ' : '') + esc(label(l[0])) + '</li>';
-                h += '<li class="tw-legs__stop"><span class="tw-legs__n" style="background:' + col + '">' + (si + 1) + '</span><span>' + esc(c.title) + '</span>'
+                h += '<li class="tw-legs__stop"><span class="tw-legs__n" style="background:' + col + '">' + (si + 1) + '</span><span>' + typeIcon(c, 'tw-ticon tw-tone-ink--' + typeOf(c)[1]) + esc(c.title) + '</span>'
                     + (today ? '<button type="button" class="tw-legs__x" data-r-remove="' + esc(k) + '" aria-label="Remove ' + esc(c.title) + '">&times;</button>' : '') + '</li>';
             });
             if (d.night) h += '<li class="tw-legs__night">' + (d.moved ? 'Overnight in ' : 'Back to ') + esc(d.night) + '</li>';
@@ -619,7 +652,7 @@
         if (!svg || !R || !R.start) return null;
         while (svg.firstChild) svg.removeChild(svg.firstChild);
         var W = opt.w, H = opt.h, mini = !!opt.mini, segs = segments(), pts = [R.start].concat(segs.map(function (s) { return s.to; }));
-        var P = projector(pts, W, H, mini ? 34 : 90), L = layout(segs, P, mini, W, H);
+        var P = opt.P || projector(pts, W, H, mini ? 34 : 90), L = layout(segs, P, mini, W, H);
         var gRoads = el('g', {}, svg), gProg = el('g', {}, svg), gArrows = el('g', {}, svg), gPins = el('g', {}, svg), gLabels = el('g', {}, svg), gVeh = el('g', {}, svg);
         var drawn = [];
         segs.forEach(function (s, n) {
@@ -685,7 +718,7 @@
     }
 
     // ------------------------------------------------------------ 5. preview
-    var MAP = null, playToken = 0, VIEW = 'google', GDAY = 0;
+    var MAP = null, playToken = 0, VIEW = 'anim', GDAY = 0, PLAYED = '';
     function preview() {
         if (!R || !R.start) { go(4); return; }
         $('[data-p-days]').innerHTML = R.days.map(function (d, di) {
@@ -698,25 +731,32 @@
         for (var i = 0; i < R.days.length; i++) if (R.days[i].stops.length) { GDAY = i; break; }
         showView(VIEW);
     }
-    // the map panel shows Google Maps (real roads) or the animated sketch
+    // the map panel: the animated route (on Google's map) or Google's road directions for a day
     function showView(v) {
         VIEW = v;
         $$('[data-p-view]').forEach(function (b) { var on = b.dataset.pView === v; b.classList.toggle('is-on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
-        var google = v === 'google';
-        $('[data-p-gm]').hidden = !google; $('[data-p-map]').toggleAttribute('hidden', google);
         $$('[data-pday]').forEach(function (b) { b.classList.remove('is-on'); });
         $$('[data-seg-row]').forEach(function (r) { r.classList.remove('is-now'); });
         playToken++;
         GM.focus = null;
         setOpen(GDAY);
-        if (!google) {
-            replayBtn(true);
-            setNote('Lines show the order of your stops, not the exact roads. Travel times are estimates.');
+        if (v === 'roads') { layer('dir'); embedDay(GDAY); return; }
+        replayBtn(true);
+        if (GM.state === 'off' || GM.state === 'failed') {
+            layer('sketch');
+            setNote('Your route on Google Maps, stop by stop. The lines join your stops in order; for the actual roads, open Road directions. Times are estimates.');
             play();
             return;
         }
-        if (GM.state === 'off' || GM.state === 'failed') embedDay(GDAY);
-        else gmPlay();
+        layer('canvas');
+        gmPlay();
+    }
+    // which layer of the map panel shows: the sketch over Google's map, the directions embed, or the Maps API canvas
+    function layer(on) {
+        $('[data-p-base]').hidden = on !== 'sketch'; $('[data-p-shield]').hidden = on !== 'sketch';
+        $('[data-p-map]').toggleAttribute('hidden', on !== 'sketch');
+        $('[data-p-dir]').hidden = on !== 'dir'; $('[data-p-canvas]').hidden = on !== 'canvas';
+        $('[data-p-wait]').hidden = true;
     }
     function setNote(t) { var n = $('[data-p-note]'); if (n) n.innerHTML = t; }
     function replayBtn(on) { var b = $('[data-p-replay]'); if (b) b.hidden = !on; }
@@ -733,7 +773,7 @@
                     var c = D.byKey[k], l = d.legs[si] || [0, 'drive'];
                     drive += l[0]; t += l[0];
                     if (l[0] > 10) rows += '<li class="is-drive">' + (l[1] === 'boat' ? 'Boat crossing, ' : (S.transport === 'car' ? 'Drive ' : 'Ride ')) + esc(label(l[0])) + '</li>';
-                    rows += '<li style="--c:' + col + '" data-seg-row="' + di + '-' + esc(k) + '"><time>' + clock(t) + '</time><b>' + esc(c.title) + '</b> · ' + esc(c.visit_label) + '</li>';
+                    rows += '<li style="--c:' + col + '" data-seg-row="' + di + '-' + esc(k) + '"><time>' + clock(t) + '</time>' + typeIcon(c, 'tw-ticon tw-tone-ink--' + typeOf(c)[1]) + '<b>' + esc(c.title) + '</b> · ' + esc(c.visit_label) + (c.kind === 'eat' && c.where ? '<small class="tw-itin__where">' + esc(c.where) + '</small>' : '') + '</li>';
                     t += c.visit;
                 });
                 if (d.moved) rows += '<li style="--c:#7c3aed"><time>' + clock(t) + '</time>Overnight in <b>' + esc(d.night) + '</b></li>';
@@ -748,10 +788,10 @@
         $('[data-p-itin]').innerHTML = h;
     }
     function foods() {
-        var towns = {}, stops = [];
-        R.days.forEach(function (d) { d.stops.forEach(function (k) { var c = D.byKey[k]; if (c) { towns[c.town] = true; stops.push(c); } }); });
+        var towns = {}, stops = [], eaten = {};
+        R.days.forEach(function (d) { d.stops.forEach(function (k) { var c = D.byKey[k]; if (c) { towns[c.town] = true; stops.push(c); if (c.kind === 'eat') eaten[c.title + '|' + c.town] = true; } }); });
         var list = D.items.filter(function (i) {
-            if (i.kind !== 'food' || !i.image) return false;
+            if (i.kind !== 'food' || !i.image || eaten[i.title + '|' + i.town]) return false;
             return towns[i.town] || stops.some(function (s) { return leg(s, i)[0] <= 30; });
         }).slice(0, 12);
         if (!S.foodsInit) { S.foods = list.slice(0, Math.min(3, list.length)).map(function (i) { return i.key; }); S.foodsInit = true; }
@@ -774,12 +814,11 @@
             play(); return;
         }
         var pv = e.target.closest('[data-p-view]'); if (pv) { if (pv.dataset.pView !== VIEW) showView(pv.dataset.pView); return; }
-        if (e.target.closest('[data-p-replay]')) { if (VIEW === 'google') gmPlay(); else play(); return; }
+        var keyed = GM.state !== 'off' && GM.state !== 'failed';
+        if (e.target.closest('[data-p-replay]')) { if (keyed) gmPlay(); else play(); return; }
         var gd = e.target.closest('[data-pday]');
-        if (gd && VIEW === 'google') {
-            if (GM.state === 'off' || GM.state === 'failed') embedDay(+gd.dataset.pday); else gmFocus(+gd.dataset.pday);
-            return;
-        }
+        if (gd && VIEW === 'roads') { embedDay(+gd.dataset.pday); return; }
+        if (gd && keyed) { gmFocus(+gd.dataset.pday); return; }
         var pd = gd; if (pd && MAP) {
             setOpen(pd.classList.contains('is-on') ? GDAY : +pd.dataset.pday);
             var di = +pd.dataset.pday, on2 = !pd.classList.contains('is-on');
@@ -791,9 +830,29 @@
         }
     });
     function ease(t) { return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
+    // Google's keyless map is shown at a centre and a whole zoom level, so the sketch is drawn with the same
+    // Web Mercator maths (256 px tiles) and lines up with the towns under it
+    function merc(ll) { var s = Math.sin(ll[0] * Math.PI / 180); return [(ll[1] + 180) / 360 * 256, (0.5 - Math.log((1 + s) / (1 - s)) / (4 * Math.PI)) * 256]; }
+    function unmerc(x, y) { var n = Math.PI - 2 * Math.PI * y / 256; return [180 / Math.PI * Math.atan(0.5 * (Math.exp(n) - Math.exp(-n))), x / 256 * 360 - 180]; }
+    function fitView(pts, W, H) {
+        var ms = pts.filter(function (p) { return p && p.ll; }).map(function (p) { return merc(p.ll); });
+        var xs = ms.map(function (m) { return m[0]; }), ys = ms.map(function (m) { return m[1]; });
+        var minx = Math.min.apply(null, xs), maxx = Math.max.apply(null, xs), miny = Math.min.apply(null, ys), maxy = Math.max.apply(null, ys);
+        var padX = Math.min(170, W * .2), padY = Math.min(90, H * .15);
+        var z = Math.floor(Math.log(Math.min((W - 2 * padX) / Math.max(maxx - minx, 1e-6), (H - 2 * padY) / Math.max(maxy - miny, 1e-6))) / Math.LN2);
+        z = Math.max(5, Math.min(13, z));
+        var cx = (minx + maxx) / 2, cy = (miny + maxy) / 2, k = Math.pow(2, z);
+        return { z: z, c: unmerc(cx, cy), P: function (p) { var m = merc(p.ll); return [(m[0] - cx) * k + W / 2, (m[1] - cy) * k + H / 2]; } };
+    }
     function play() {
-        var token = ++playToken;
-        MAP = drawMap($('[data-p-map]'), { w: 1000, h: 620, animate: !reduce });
+        var token = ++playToken, box = $('[data-p-gm]'), svg = $('[data-p-map]');
+        var W = Math.round(box.clientWidth) || 1000, H = Math.round(box.clientHeight) || 620;
+        var segs0 = segments(), v = fitView([R.start].concat(segs0.map(function (s) { return s.to; })), W, H);
+        var base = $('[data-p-base]'), src = 'https://maps.google.com/maps?ll=' + v.c[0].toFixed(6) + ',' + v.c[1].toFixed(6) + '&z=' + v.z + '&t=m&hl=en&output=embed';
+        if (base.getAttribute('src') !== src) base.src = src;
+        svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+        PLAYED = W + 'x' + H;
+        MAP = drawMap(svg, { w: W, h: H, animate: !reduce, P: v.P });
         if (!MAP || reduce) return;
         var segs = MAP.drawn, i = 0, veh = null, vehKind = '';
         $$('[data-seg-row]').forEach(function (r) { r.classList.remove('is-now'); });
@@ -831,6 +890,17 @@
         }
         setTimeout(next, 450);
     }
+
+    // a new panel size needs a new zoom and centre for Google's map under the sketch
+    var rsz = null;
+    window.addEventListener('resize', function () {
+        clearTimeout(rsz);
+        rsz = setTimeout(function () {
+            if (S.step !== 5 || VIEW !== 'anim' || (GM.state !== 'off' && GM.state !== 'failed')) return;
+            var box = $('[data-p-gm]');
+            if (Math.round(box.clientWidth) + 'x' + Math.round(box.clientHeight) !== PLAYED) play();
+        }, 300);
+    });
 
     // ------------------------------------------------------------ Google Maps
     // Without a key: Google's embedded directions map, one day at a time (real roads, no animation).
@@ -885,12 +955,10 @@
     }
     function embedDay(di) {
         GDAY = di;
-        var box = $('[data-p-gm]'), r = dayRoute(di), d = R.days[di];
+        var f = $('[data-p-dir]'), r = dayRoute(di), d = R.days[di];
         $$('[data-pday]').forEach(function (b) { b.classList.toggle('is-on', +b.dataset.pday === di); });
         replayBtn(false); setOpen(di);
-        if (r.ids.length < 2) { box.innerHTML = ''; setNote('Day ' + (di + 1) + ' is a free day.'); return; }
-        var f = box.querySelector('iframe');
-        if (!f) { box.innerHTML = '<iframe loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>'; f = box.querySelector('iframe'); }
+        if (r.ids.length < 2) { f.src = embedSrc(['S']); setNote('Day ' + (di + 1) + ' is a free day.'); return; }
         f.title = 'Google map of day ' + (di + 1);
         var src = embedSrc(r.ids); if (f.getAttribute('src') !== src) f.src = src;
         var several = R.days.filter(function (x) { return x.stops.length; }).length > 1, towns = dayTowns(r.ids), n = plural(d.stops.length, 'stop', 'stops');
@@ -917,7 +985,7 @@
     function gmFail() {
         if (GM.state === 'failed') return;
         GM.state = 'failed'; playToken++;
-        if (S.step === 5 && VIEW === 'google') { $('[data-p-gm]').innerHTML = ''; embedDay(GDAY); }
+        if (S.step === 5 && VIEW === 'anim') showView('anim');
     }
     function plainLL(p) { return typeof p.lat === 'function' ? { lat: p.lat(), lng: p.lng() } : { lat: +p.lat, lng: +p.lng }; }
     function llArr(id) { return pointOf(id).ll || R.start.ll || [12.5, 122.5]; }
@@ -979,14 +1047,14 @@
     }
     function gmClear() { GM.items.forEach(function (x) { x.setMap(null); }); GM.items = []; GM.drawn = []; GM.focus = null; }
     function gmPlay() {
-        var token = ++playToken, box = $('[data-p-gm]');
+        var token = ++playToken, wait = $('[data-p-wait]');
         replayBtn(true); setOpen(GDAY);
         $$('[data-pday]').forEach(function (b) { b.classList.remove('is-on'); });
         setNote('Your route on Google Maps, along real roads, day by day. Tap a day to focus on it. Times in your plan are our estimates.');
-        if (!box.querySelector('.tw-gm__canvas')) box.innerHTML = '<div class="tw-gm__canvas"></div><div class="tw-gm__wait">Loading Google Maps…</div>';
+        if (!GM.map) wait.hidden = false;
         loadGmaps().then(gmLegs).then(function (legs) {
             if (token !== playToken || GM.state === 'failed') return;
-            var w = box.querySelector('.tw-gm__wait'); if (w) w.parentNode.removeChild(w);
+            wait.hidden = true;
             var drives = legs.filter(function (l) { return l.s.mode !== 'boat' && l.s.mode !== 'flight' && l.s.min > 10; }), roads = drives.filter(function (l) { return l.road; }).length;
             if (drives.length && roads < drives.length) setNote((roads ? 'Your route on Google Maps, day by day. Google had no road route for some legs, so those are straight lines.' : 'Your stops on Google Maps, day by day. Lines join the stops in order; they are not the exact roads.') + ' Tap a day to focus on it.');
             gmDraw(legs, token);
@@ -999,7 +1067,7 @@
         return c;
     }
     function gmDraw(legs, token) {
-        var maps = google.maps, canvas = $('[data-p-gm] .tw-gm__canvas'), Ov = overlayClass();
+        var maps = google.maps, canvas = $('[data-p-canvas]'), Ov = overlayClass();
         if (!GM.map || GM.map.getDiv() !== canvas) {
             GM.map = new maps.Map(canvas, { mapTypeControl: false, streetViewControl: false, fullscreenControl: true, clickableIcons: false, gestureHandling: 'cooperative',
                 styles: [{ featureType: 'poi.business', stylers: [{ visibility: 'off' }] }] });
