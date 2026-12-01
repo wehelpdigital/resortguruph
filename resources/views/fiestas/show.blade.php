@@ -22,7 +22,7 @@
         ['icon' => 'pin', 'text' => $place],
     ],
     'actions' => [
-        ['label' => 'Plan my trip', 'url' => url('/create-your-adventure'), 'style' => 'coral'],
+        ['label' => 'Save to trip', 'url' => '#save-trip', 'style' => 'coral'],
         ['label' => 'All festivals', 'url' => route('fiestas.index'), 'style' => 'glass'],
     ],
 ])

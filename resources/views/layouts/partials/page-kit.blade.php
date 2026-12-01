@@ -283,6 +283,16 @@
     }
     .gh-spot__img img, .gh-fest__img img, .gh-note__img img, .gh-food__img img, .gh-read__img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .9s cubic-bezier(.22, 1, .36, 1); margin: 0; border-radius: 0 !important; }
     .gh-spot:hover .gh-spot__img img, .gh-fest:hover img, .gh-note:hover img, .gh-food:hover img, .gh-read:hover img { transform: scale(1.05); }
+    /* a place shown in the hero photo keeps its card, text only (each photo once per page) */
+    .gh-spot--text { background: #fbf6ee; border-color: #f0e4cf; }
+    @media (min-width: 768px) {
+        .gh-spots__grid > .gh-spot--text { grid-column: 1 / -1; display: block !important; }
+        .gh-spots__grid > .gh-spot:nth-child(even):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+        .gh-spots__grid > .gh-spot:nth-child(even):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) .gh-spot__img { aspect-ratio: auto; min-height: 15rem; }
+        .gh-spots__grid > .gh-spot:nth-child(even):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) .gh-spot__body { justify-content: center; padding: 1.6rem 1.8rem; }
+    }
+    .gh-spot__above { display: flex; align-items: center; gap: .6rem; margin: 0; padding: 1.1rem 1.4rem 0; font-size: .7rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #c2410c; }
+    .gh-spot__above .gh-num { position: static; box-shadow: none; }
     .gh-num { position: absolute; top: .85rem; left: .85rem; min-width: 2.4rem; height: 2.4rem; padding: 0 .55rem; border-radius: 999px; background: #0b1b2b; color: #ffc74a; font-family: "Plus Jakarta Sans", Inter, sans-serif; font-weight: 800; font-size: .9rem; display: inline-flex; align-items: center; justify-content: center; box-shadow: 0 8px 18px -8px rgba(0, 0, 0, .5); }
     .gh-spot__body { padding: 1.25rem 1.35rem 1.35rem; display: flex; flex-direction: column; gap: .55rem; }
     @media (min-width: 768px) { .gh-spot--lead .gh-spot__body { padding: 1.75rem 1.9rem; justify-content: center; } }

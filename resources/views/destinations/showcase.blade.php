@@ -38,7 +38,15 @@
     $arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>';
     $star = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg>';
     $nowMonth = (int) now()->format('n');
-    $heroSlides = collect($data['regions'])->whereIn('slug', ['palawan', 'visayas', 'north-luzon', 'bicol'])->values();
+    // hero photos that no section below repeats (the region cards already show each region's photo)
+    $pageUsed = [];
+    array_walk_recursive($data, function ($v) use (&$pageUsed) {
+        if (is_string($v) && str_contains($v, '/storage/')) $pageUsed[\App\Support\GuideHtml::photoId($v)] = true;
+    });
+    $heroSlides = collect(['el-nido-2', 'boracay-2', 'panglao-2', 'vigan-2', 'siquijor-3', 'el-nido-3', 'boracay-3', 'vigan-3'])
+        ->map(fn ($f) => '/storage/rg-media/destinations/' . $f . '.jpg')
+        ->filter(fn ($src) => is_file(storage_path('app/public/' . substr($src, 9))) && !isset($pageUsed[\App\Support\GuideHtml::photoId($src)]))
+        ->take(4)->map(fn ($src) => ['image' => $src])->values();
     $styleIcons = [
         'beach' => '<path d="M17.6 17.6A8 8 0 1 0 6.4 6.4"/><path d="M2 22c3-2 6-2 9 0s6 2 9 0M12 12 4.5 4.5"/>',
         'cool' => '<path d="m8 3 4 8 5-5 5 15H2L8 3z"/>',
@@ -83,8 +91,7 @@
         <div class="max-w-7xl mx-auto">
             <div class="dx-strip no-scrollbar">
                 @foreach($data['regions'] as $r)
-                    <a href="{{ $r['url'] }}" class="dx-strip__item">
-                        <img src="{{ $r['image'] }}" alt="" loading="lazy">
+                    <a href="{{ $r['url'] }}" class="dx-strip__item dx-strip__item--text">
                         <span><strong>{{ $r['name'] }}</strong><small>{{ $r['count'] }} guide{{ $r['count'] === 1 ? '' : 's' }}</small></span>
                     </a>
                 @endforeach
@@ -339,6 +346,7 @@
     .dx-strip__item { flex-shrink: 0; scroll-snap-align: start; display: flex; align-items: center; gap: .6rem; padding: .35rem .9rem .35rem .35rem; border-radius: 999px; color: #fff; background: rgba(255, 255, 255, .08); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .14); transition: background-color .2s ease; }
     .dx-strip__item:hover { background: rgba(255, 255, 255, .2); }
     .dx-strip__item img { width: 2.4rem; height: 2.4rem; border-radius: 999px; object-fit: cover; }
+    .dx-strip__item--text { padding: .5rem 1rem; }
     .dx-strip__item strong { display: block; font-size: .85rem; line-height: 1.15; white-space: nowrap; }
     .dx-strip__item small { display: block; font-size: .7rem; color: rgba(255, 255, 255, .65); }
 

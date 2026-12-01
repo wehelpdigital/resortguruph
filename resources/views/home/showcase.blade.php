@@ -125,9 +125,27 @@
 <section class="bg-sand-100 py-16 md:py-24 overflow-hidden">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
         <div class="relative order-2 lg:order-1 h-[22rem] sm:h-[28rem]">
-            <img src="{{ asset('storage/rg-media/destinations/el-nido-1.jpg') }}" alt="Beach in El Nido, Palawan" loading="lazy" class="sx-collage sx-collage--a">
-            <img src="{{ asset('storage/rg-media/foods/adobo-2.jpg') }}" alt="Filipino adobo" loading="lazy" class="sx-collage sx-collage--b">
-            <img src="{{ asset('storage/rg-media/fiestas/ati-atihan.jpg') }}" alt="Ati-Atihan festival" loading="lazy" class="sx-collage sx-collage--c">
+            @php
+                // collage photos: the first candidate that no other section of the homepage shows
+                $homeUsed = [];
+                array_walk_recursive($data, function ($v) use (&$homeUsed) {
+                    if (is_string($v) && str_contains($v, '/storage/')) $homeUsed[\App\Support\GuideHtml::photoId($v)] = true;
+                });
+                $collage = function (array $cands) use (&$homeUsed) {
+                    foreach ($cands as [$path, $alt]) {
+                        $src = '/storage/' . $path;
+                        $id = \App\Support\GuideHtml::photoId($src);
+                        if (!isset($homeUsed[$id]) && is_file(storage_path('app/public/' . $path))) { $homeUsed[$id] = true; return [$src, $alt]; }
+                    }
+                    return [null, ''];
+                };
+                [$cA, $aA] = $collage([['rg-media/destinations/el-nido-1.jpg', 'Beach in El Nido, Palawan'], ['rg-media/destinations/el-nido-2.jpg', 'Lagoon in El Nido, Palawan'], ['rg-media/destinations/boracay-2.jpg', 'Boracay, Aklan'], ['rg-media/destinations/siargao-1.jpg', 'Siargao, Surigao del Norte']]);
+                [$cB, $aB] = $collage([['rg-media/foods/adobo-2.jpg', 'Filipino adobo'], ['rg-media/foods/halo-halo-2.jpg', 'Halo-halo'], ['rg-media/foods/kare-kare-1.jpg', 'Kare-kare'], ['rg-media/foods/cebu-city-lechon.jpg', 'Cebu lechon']]);
+                [$cC, $aC] = $collage([['rg-media/fiestas/ati-atihan.jpg', 'Ati-Atihan festival'], ['rg-media/fiestas/dinagyang.jpg', 'Dinagyang festival'], ['rg-media/fiestas/giant-lantern-festival.jpg', 'Giant Lantern Festival'], ['rg-media/fiestas/higantes-festival.jpg', 'Higantes Festival'], ['rg-media/fiestas/hot-air-balloon-festival.jpg', 'Hot air balloon festival']]);
+            @endphp
+            @if($cA)<img src="{{ $cA }}" alt="{{ $aA }}" loading="lazy" class="sx-collage sx-collage--a">@endif
+            @if($cB)<img src="{{ $cB }}" alt="{{ $aB }}" loading="lazy" class="sx-collage sx-collage--b">@endif
+            @if($cC)<img src="{{ $cC }}" alt="{{ $aC }}" loading="lazy" class="sx-collage sx-collage--c">@endif
             <div class="sx-float">
                 <span class="sx-stars text-sun-400">{!! $stars() !!}</span>
                 <p class="mt-1 text-sm font-semibold text-slate-900">"Booked our return already."</p>

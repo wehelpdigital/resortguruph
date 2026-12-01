@@ -107,6 +107,27 @@ Route::middleware('auth')->prefix('dashboard')->name('dashboard.')->group(functi
     // History
     Route::get('/history', [HistoryController::class, 'index'])->name('history');
 
+    // Trip planner ("Plan your trip"): every signed-in account, travelers and business owners
+    Route::get('/trips', [\App\Http\Controllers\Dashboard\TripsController::class, 'index'])->name('trips.index');
+    Route::post('/trips', [\App\Http\Controllers\Dashboard\TripsController::class, 'store'])->name('trips.store');
+    Route::get('/trips-search', [\App\Http\Controllers\Dashboard\TripsController::class, 'search'])->name('trips.search');
+    Route::get('/trips-mine', [\App\Http\Controllers\Dashboard\TripsController::class, 'mineJson'])->name('trips.mine');
+    Route::get('/trips-return', [\App\Http\Controllers\Dashboard\TripsController::class, 'returnTo'])->name('trips.return');
+    Route::post('/trips/quick-add', [\App\Http\Controllers\Dashboard\TripsController::class, 'quickAdd'])->name('trips.quick-add');
+    Route::get('/trips/{trip}', [\App\Http\Controllers\Dashboard\TripsController::class, 'show'])->name('trips.show');
+    Route::put('/trips/{trip}', [\App\Http\Controllers\Dashboard\TripsController::class, 'update'])->name('trips.update');
+    Route::delete('/trips/{trip}', [\App\Http\Controllers\Dashboard\TripsController::class, 'destroy'])->name('trips.destroy');
+    Route::post('/trips/{trip}/share', [\App\Http\Controllers\Dashboard\TripsController::class, 'share'])->name('trips.share');
+    Route::post('/trips/{trip}/items', [\App\Http\Controllers\Dashboard\TripsController::class, 'addItem'])->name('trips.items.store');
+    Route::patch('/trips/{trip}/items/{item}', [\App\Http\Controllers\Dashboard\TripsController::class, 'updateItem'])->name('trips.items.update');
+    Route::delete('/trips/{trip}/items/{item}', [\App\Http\Controllers\Dashboard\TripsController::class, 'deleteItem'])->name('trips.items.destroy');
+    Route::post('/trips/{trip}/reorder', [\App\Http\Controllers\Dashboard\TripsController::class, 'reorder'])->name('trips.reorder');
+    Route::post('/trips/{trip}/arrange', [\App\Http\Controllers\Dashboard\TripsController::class, 'arrange'])->name('trips.arrange');
+    Route::post('/trips/{trip}/ai', [\App\Http\Controllers\Dashboard\TripsController::class, 'ai'])->middleware('throttle:6,1')->name('trips.ai');
+
+    // A traveler account can switch on the business tools
+    Route::post('/profile/business', [ProfileController::class, 'enableBusiness'])->name('profile.business');
+
     // Listings + bidding (Phase 2a)
     Route::get('/listings', [ListingsController::class, 'index'])->name('listings');
     Route::get('/listings/browse', [ListingsController::class, 'browse'])->name('listings.browse');
@@ -173,6 +194,31 @@ Route::get('/philippine-tribes-ethnic-groups-cultures-to-meet',
 // Detail pages keep the short /fiestas/{slug} form so individual
 // festival URLs stay clean and shareable. Old /fiestas list URL is
 // 301-redirected so any inbound links keep working.
+// ============ IN-SITE ADMIN (/admin) ============
+// Own accounts (rg_admins, guard "admin"); create one with: php artisan rg:admin you@example.com
+Route::prefix('admin')->name('admin.')->group(function () {
+    Route::get('/login', [\App\Http\Controllers\Admin\AuthController::class, 'show'])->name('login');
+    Route::post('/login', [\App\Http\Controllers\Admin\AuthController::class, 'login'])->middleware('throttle:20,1')->name('login.submit');
+    Route::post('/logout', [\App\Http\Controllers\Admin\AuthController::class, 'logout'])->name('logout');
+    Route::middleware(['auth:admin', 'rg.admin'])->group(function () {
+        Route::get('/', [\App\Http\Controllers\Admin\AdminController::class, 'dashboard'])->name('dashboard');
+        Route::get('/accounts', [\App\Http\Controllers\Admin\AdminController::class, 'accounts'])->name('accounts');
+        Route::get('/accounts/{owner}', [\App\Http\Controllers\Admin\AdminController::class, 'account'])->name('accounts.show');
+        Route::put('/accounts/{owner}', [\App\Http\Controllers\Admin\AdminController::class, 'updateAccount'])->name('accounts.update');
+        Route::get('/trips', [\App\Http\Controllers\Admin\AdminController::class, 'trips'])->name('trips');
+        Route::get('/trips/{trip}', [\App\Http\Controllers\Admin\AdminController::class, 'trip'])->name('trips.show');
+        Route::get('/resorts', [\App\Http\Controllers\Admin\AdminController::class, 'resorts'])->name('resorts');
+        Route::put('/resorts/{resort}/status', [\App\Http\Controllers\Admin\AdminController::class, 'resortStatus'])->name('resorts.status');
+        Route::get('/ai', [\App\Http\Controllers\Admin\AdminController::class, 'ai'])->name('ai');
+        Route::get('/content', [\App\Http\Controllers\Admin\AdminController::class, 'content'])->name('content');
+        Route::get('/settings', [\App\Http\Controllers\Admin\AdminController::class, 'settings'])->middleware('rg.admin:admin')->name('settings');
+        Route::put('/settings', [\App\Http\Controllers\Admin\AdminController::class, 'saveSettings'])->middleware('rg.admin:admin')->name('settings.save');
+    });
+});
+
+// Shared trip (read-only; the owner switches the link on)
+Route::get('/trip/{token}', [\App\Http\Controllers\TripShareController::class, 'show'])->where('token', '[A-Za-z0-9]{20,40}')->name('trips.share.show');
+
 // Travel essentials: entry and visa rules, visa types, working, phrases (database/data/travel_essentials.php)
 Route::get('/travel-essentials', [\App\Http\Controllers\TravelEssentialsController::class, 'index'])->name('travel.index');
 Route::get('/travel-essentials/{guide}', [\App\Http\Controllers\TravelEssentialsController::class, 'show'])->name('travel.show')->where('guide', '[a-z0-9-]+');

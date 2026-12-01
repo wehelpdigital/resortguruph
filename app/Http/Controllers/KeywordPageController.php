@@ -244,7 +244,6 @@ class KeywordPageController extends Controller
         // their own sections. The live editor and rg_settings.guide_layout =
         // classic keep the single block stream (keyword-page.blade.php).
         if (!$liveEdit && \App\Models\RgSetting::get('guide_layout', 'designed') !== 'classic') {
-            \App\Support\GuideHtml::startPage(); // each photo shows once per guide
             // spot cards reuse the page's own attraction photos for the same place
             $attrPhotos = [];
             foreach ($allBlocks->where('block_type', 'attractions') as $ab) {
@@ -253,11 +252,16 @@ class KeywordPageController extends Controller
                     if (!empty($it['name']) && $ph !== '') $attrPhotos[(string) $it['name']] = $ph;
                 }
             }
-            \App\Support\GuideHtml::preferPhotos($attrPhotos);
             // the hero's town photos belong to the hero: content blocks with the same picture are dropped
             $generic = fn ($src) => (bool) preg_match('~/rg-media/(destinations|food-locations|landmarks)/~', (string) $src);
-            foreach ($hero['slides'] as $sl) if ($generic($sl['src'])) \App\Support\GuideHtml::claim((string) $sl['src']);
-            $parts = $renderer->renderEach($allBlocks->reject(fn ($b) => $b->block_type === 'social_share')->values(), $blockCtx, self::GUIDE_DATA_ONLY);
+            $render = function (?string $heroSrc) use ($attrPhotos, $hero, $generic, $renderer, $allBlocks, $blockCtx) {
+                \App\Support\GuideHtml::startPage(); // each photo shows once per guide
+                \App\Support\GuideHtml::preferPhotos($attrPhotos);
+                foreach ($hero['slides'] as $sl) if ($generic($sl['src'])) \App\Support\GuideHtml::claim((string) $sl['src']);
+                if ($heroSrc !== null) \App\Support\GuideHtml::heroPhoto($heroSrc);
+                return $renderer->renderEach($allBlocks->reject(fn ($b) => $b->block_type === 'social_share')->values(), $blockCtx, self::GUIDE_DATA_ONLY);
+            };
+            $parts = $render(null);
             // a place photo already shown in a card leaves the hero; repeated slides go too (one slide minimum)
             $keep = []; $ids = [];
             $attrIds = [];
@@ -268,7 +272,14 @@ class KeywordPageController extends Controller
                 $ids[$pid] = true;
                 $keep[] = $sl;
             }
-            $hero['slides'] = $keep ?: array_slice($hero['slides'], 0, 1);
+            if (!$keep && $hero['slides']) {
+                // every hero photo is also a card photo: the hero keeps one (the last slide, whose card is
+                // the least prominent) and that card shows its text only, so no photo appears twice
+                $pick = end($hero['slides']);
+                $parts = $render((string) $pick['src']);
+                $keep = [$pick];
+            }
+            $hero['slides'] = $keep;
             return view('keyword-guide', compact(
                 'keyword', 'page', 'listings', 'faqs', 'cluster', 'related', 'parts',
                 'jsonld', 'reviews', 'restaurantListings', 'hero'

@@ -20,12 +20,21 @@ return [
             'driver' => 'session',
             'provider' => 'owners',
         ],
+        // In-site admin (/admin): its own accounts (rg_admins), separate from owners and travelers.
+        'admin' => [
+            'driver' => 'session',
+            'provider' => 'admins',
+        ],
     ],
 
     'providers' => [
         'owners' => [
             'driver' => 'eloquent',
             'model' => env('AUTH_MODEL', RgOwner::class),
+        ],
+        'admins' => [
+            'driver' => 'eloquent',
+            'model' => \App\Models\RgAdmin::class,
         ],
     ],
 

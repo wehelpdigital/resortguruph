@@ -4,16 +4,35 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
+    <meta name="robots" content="noindex, nofollow">
     <title>@yield('title', 'Dashboard') · {{ \App\Models\RgSetting::get('site_name', 'Tourist Guide Ph') }}</title>
     <link rel="icon" type="image/svg+xml" href="{{ asset('images/brand/favicon.svg') }}">
     <script src="{{ asset('vendor/tailwind/tailwind-3.4.17-forms-typography.js') }}"></script>
     <script>
-        tailwind.config = { theme: { extend: { colors: { brand: { 50: '#eef6fb', 100: '#d6eaf5', 200: '#afd5ec', 300: '#7bb9de', 400: '#4499cc', 500: '#217db6', 600: '#13669c', 700: '#11527f', 800: '#13466a', 900: '#153b59' } }, fontFamily: { sans: ['Inter', 'system-ui'], display: ['"Plus Jakarta Sans"', 'Inter', 'system-ui'] } } } }
+        tailwind.config = { theme: { extend: {
+            colors: {
+                brand: { 50: '#eef6fb', 100: '#d6eaf5', 200: '#afd5ec', 300: '#7bb9de', 400: '#4499cc', 500: '#217db6', 600: '#13669c', 700: '#11527f', 800: '#13466a', 900: '#153b59' },
+                coral: { 50: '#fdf1ee', 100: '#fbded7', 400: '#f27a5e', 500: '#ef5b3a', 600: '#d9462a', 700: '#b4361f' },
+                ink: { 700: '#1d3047', 800: '#13263a', 900: '#0b1b2b' },
+                sand: { 50: '#fdfaf5', 100: '#fbf6ee', 200: '#f0e4cf' },
+            },
+            fontFamily: { sans: ['Inter', 'system-ui'], display: ['"Plus Jakarta Sans"', 'Inter', 'system-ui'] } } } }
     </script>
     <link href="/vendor/fonts/fonts.css" rel="stylesheet">
     <style>
-        h1, h2, h3 { font-family: "Plus Jakarta Sans", Inter, system-ui, sans-serif; letter-spacing: -0.01em; }
-        /* Phones: the sidebar becomes an off-canvas panel. */
+        h1, h2, h3 { font-family: "Plus Jakarta Sans", Inter, system-ui, sans-serif; letter-spacing: -0.015em; }
+        .dn-link { display: flex; align-items: center; gap: .7rem; padding: .55rem .75rem; border-radius: .75rem; color: #b9c6d4; font-weight: 500; }
+        .dn-link:hover { background: rgba(255,255,255,.06); color: #fff; }
+        .dn-link.is-on { background: rgba(255,255,255,.1); color: #fff; box-shadow: inset 3px 0 0 #ef5b3a; }
+        .dn-link svg { width: 1.15rem; height: 1.15rem; flex: none; opacity: .85; }
+        .dn-sec { padding: 1rem .75rem .35rem; font-size: .66rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #6f8399; }
+        .dn-badge { margin-left: auto; border-radius: 999px; padding: 0 .5rem; font-size: .72rem; font-weight: 700; background: rgba(255,199,74,.16); color: #ffd477; }
+        .d-card { border-radius: 1.1rem; border: 1px solid #e3e9f0; background: #fff; }
+        .d-btn { display: inline-flex; align-items: center; justify-content: center; gap: .45rem; border-radius: .8rem; padding: .6rem 1rem; font-weight: 700; font-size: .9rem; transition: background .15s, box-shadow .15s; }
+        .d-btn--coral { background: #ef5b3a; color: #fff; } .d-btn--coral:hover { background: #d9462a; }
+        .d-btn--ink { background: #0b1b2b; color: #fff; } .d-btn--ink:hover { background: #1d3047; }
+        .d-btn--ghost { background: #fff; color: #0b1b2b; border: 1px solid #d5dde6; } .d-btn--ghost:hover { background: #f4f7fa; }
+        .d-btn svg { width: 1rem; height: 1rem; }
         @media (max-width: 767px) {
             #dashSidebar { display: flex; transform: translateX(-100%); transition: transform .25s ease; z-index: 50; }
             #dashSidebar.is-open { transform: translateX(0); box-shadow: 20px 0 40px -20px rgba(0,0,0,.5); }
@@ -23,56 +42,85 @@
     @stack('head')
 </head>
 <body class="bg-slate-100 text-slate-800 antialiased">
-
+@php
+    $owner = auth()->user();
+    $traveler = $owner && $owner->isTraveler();
+    $bal = ($owner && !$traveler) ? $owner->gold_points_balance : 0;
+    $tripCount = $owner ? \App\Models\RgTrip::where('owner_id', $owner->id)->count() : 0;
+    $ico = [
+        'home' => '<path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/>',
+        'map' => '<path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/>',
+        'bed' => '<path d="M3 18V8M21 18v-5a3 3 0 0 0-3-3H10v8"/><path d="M3 14h18"/><circle cx="6.5" cy="11" r="1.5"/>',
+        'chart' => '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+        'coin' => '<circle cx="12" cy="12" r="8"/><path d="M12 8v8M9.5 10.5h4a1.5 1.5 0 0 1 0 3h-3a1.5 1.5 0 0 0 0 3h4"/>',
+        'clock' => '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+        'user' => '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
+        'out' => '<path d="M15 4h4v16h-4"/><path d="M10 8l-4 4 4 4M6 12h10"/>',
+        'globe' => '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
+        'plus' => '<path d="M12 5v14M5 12h14"/>',
+    ];
+    $svg = fn ($k) => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . $ico[$k] . '</svg>';
+    $link = function ($route, $label, $icon, $active, $badge = null) use ($svg) {
+        return '<a href="' . e($route) . '" class="dn-link ' . ($active ? 'is-on' : '') . '">' . $svg($icon) . '<span>' . e($label) . '</span>' . ($badge !== null ? '<span class="dn-badge">' . e($badge) . '</span>' : '') . '</a>';
+    };
+@endphp
 <div class="min-h-screen flex">
     <div id="dashBackdrop" class="fixed inset-0 bg-slate-900/50 z-40 opacity-0 pointer-events-none md:hidden" onclick="rgDashNav(false)"></div>
     <aside id="dashSidebar" class="w-64 bg-[#0b1b2b] text-slate-300 hidden md:flex flex-col fixed inset-y-0 overflow-y-auto">
-        <div class="p-5 border-b border-slate-800">
+        <div class="p-5 border-b border-white/5">
             <a href="{{ route('home') }}" class="text-white font-bold flex items-center gap-2.5"><img src="{{ asset('images/brand/logo-mark.svg') }}" alt="" class="w-8 h-8"><span style="font-family:'Plus Jakarta Sans',Inter,sans-serif;font-weight:800;letter-spacing:-.03em">Tourist<span style="color:#7bb9de">Guide</span><span style="color:#ef5b3a">.ph</span></span></a>
         </div>
-        <nav class="flex-1 p-3 space-y-1 text-sm">
-            @php
-                $owner = auth()->user();
-                $bal = $owner ? $owner->gold_points_balance : 0;
-            @endphp
-            <a href="{{ route('dashboard.index') }}" class="block px-3 py-2 rounded {{ request()->routeIs('dashboard.index') ? 'bg-slate-800 text-white' : 'hover:bg-slate-800' }}">🏠 Overview</a>
-            <a href="{{ route('dashboard.resorts.index') }}" class="block px-3 py-2 rounded {{ request()->routeIs('dashboard.resorts.*') ? 'bg-slate-800 text-white' : 'hover:bg-slate-800' }}">🏨 My Resorts</a>
-            <a href="{{ route('dashboard.restaurants') }}" class="block px-3 py-2 rounded {{ request()->routeIs('dashboard.restaurants*') ? 'bg-slate-800 text-white' : 'hover:bg-slate-800' }}">🍴 My Restaurants <span class="text-xs opacity-60 ml-1">soon</span></a>
-            <a href="{{ route('dashboard.adventures') }}" class="block px-3 py-2 rounded {{ request()->routeIs('dashboard.adventures*') ? 'bg-slate-800 text-white' : 'hover:bg-slate-800' }}">🪂 My Adventures <span class="text-xs opacity-60 ml-1">soon</span></a>
-            <a href="{{ route('dashboard.listings') }}" class="block px-3 py-2 rounded {{ request()->routeIs('dashboard.listings') ? 'bg-slate-800 text-white' : 'hover:bg-slate-800' }}">📊 Listings &amp; Bids <span class="text-xs opacity-60 ml-1">soon</span></a>
-            <a href="{{ route('dashboard.gp.index') }}" class="block px-3 py-2 rounded {{ request()->routeIs('dashboard.gp.*') ? 'bg-slate-800 text-white' : 'hover:bg-slate-800' }}">🪙 Gold Points <span class="float-right text-xs bg-amber-500/20 text-amber-200 px-2 rounded-full">{{ number_format($bal) }}</span></a>
-            <a href="{{ route('dashboard.ai') }}" class="block px-3 py-2 rounded {{ request()->routeIs('dashboard.ai') ? 'bg-slate-800 text-white' : 'hover:bg-slate-800' }}">🤖 AI Assistant <span class="text-xs opacity-60 ml-1">soon</span></a>
-            <a href="{{ route('dashboard.notifications') }}" class="block px-3 py-2 rounded {{ request()->routeIs('dashboard.notifications') ? 'bg-slate-800 text-white' : 'hover:bg-slate-800' }}">🔔 Notifications <span class="text-xs opacity-60 ml-1">soon</span></a>
-            <a href="{{ route('dashboard.tutorials') }}" class="block px-3 py-2 rounded {{ request()->routeIs('dashboard.tutorials') ? 'bg-slate-800 text-white' : 'hover:bg-slate-800' }}">🎓 Tutorials <span class="text-xs opacity-60 ml-1">soon</span></a>
-            <a href="{{ route('dashboard.history') }}" class="block px-3 py-2 rounded {{ request()->routeIs('dashboard.history') ? 'bg-slate-800 text-white' : 'hover:bg-slate-800' }}">📜 Activity Log</a>
-            <a href="{{ route('dashboard.profile.edit') }}" class="block px-3 py-2 rounded {{ request()->routeIs('dashboard.profile.*') ? 'bg-slate-800 text-white' : 'hover:bg-slate-800' }}">⚙️ Profile</a>
+        <nav class="flex-1 p-3 text-sm">
+            {!! $link(route('dashboard.index'), 'Overview', 'home', request()->routeIs('dashboard.index')) !!}
+            <p class="dn-sec">Plan</p>
+            {!! $link(route('dashboard.trips.index'), 'My trips', 'map', request()->routeIs('dashboard.trips.*'), $tripCount ?: null) !!}
+            @unless($traveler)
+                <p class="dn-sec">Business</p>
+                {!! $link(route('dashboard.resorts.index'), 'My resorts', 'bed', request()->routeIs('dashboard.resorts.*')) !!}
+                {!! $link(route('dashboard.listings'), 'Listings and bids', 'chart', request()->routeIs('dashboard.listings*')) !!}
+                {!! $link(route('dashboard.gp.index'), 'Gold Points', 'coin', request()->routeIs('dashboard.gp.*'), number_format($bal)) !!}
+                {!! $link(route('dashboard.history'), 'Activity log', 'clock', request()->routeIs('dashboard.history')) !!}
+            @endunless
+            <p class="dn-sec">Account</p>
+            {!! $link(route('dashboard.profile.edit'), 'Profile', 'user', request()->routeIs('dashboard.profile.*')) !!}
+            {!! $link(route('home'), 'Back to the site', 'globe', false) !!}
         </nav>
-        <div class="p-3 border-t border-slate-800">
+        @if($traveler)
+            <div class="m-3 rounded-2xl bg-white/5 p-4 text-xs text-slate-300 leading-relaxed">
+                Run a resort, restaurant or tour?
+                <form action="{{ route('dashboard.profile.business') }}" method="POST" class="mt-2">@csrf<button class="font-semibold text-coral-400 hover:text-white">Switch on business tools &rarr;</button></form>
+            </div>
+        @endif
+        <div class="p-3 border-t border-white/5">
             <form action="{{ route('logout') }}" method="POST">
                 @csrf
-                <button class="w-full text-left px-3 py-2 rounded hover:bg-slate-800 text-sm">↩ Logout</button>
+                <button class="dn-link w-full">{!! $svg('out') !!}<span>Log out</span></button>
             </form>
         </div>
     </aside>
 
-    <div class="flex-1 md:ml-64">
-        <header class="bg-white border-b border-slate-200 sticky top-0 z-20">
+    <div class="flex-1 md:ml-64 min-w-0">
+        <header class="bg-white/90 backdrop-blur border-b border-slate-200 sticky top-0 z-20">
             <div class="px-4 md:px-8 h-14 flex items-center justify-between gap-3">
                 <div class="flex items-center gap-2 min-w-0">
                     <button type="button" class="md:hidden -ml-1.5 inline-flex items-center justify-center w-10 h-10 rounded-lg hover:bg-slate-100" onclick="rgDashNav(true)" aria-label="Open menu" aria-controls="dashSidebar">
                         <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
                     </button>
-                    <h1 class="font-semibold text-slate-800 truncate">@yield('heading', 'Dashboard')</h1>
+                    <h1 class="font-bold text-ink-900 truncate">@yield('heading', 'Dashboard')</h1>
                 </div>
-                <div class="text-sm text-slate-600">
-                    Hi, <strong>{{ auth()->user()->name }}</strong>
+                <div class="flex items-center gap-3 text-sm text-slate-600">
+                    @yield('header_actions')
+                    <span class="hidden sm:inline">Hi, <strong class="text-ink-900">{{ \Illuminate\Support\Str::of($owner->name)->before(' ') }}</strong></span>
                 </div>
             </div>
         </header>
 
         <main class="p-4 md:p-8">
             @if(session('flash'))
-                <div class="mb-5 p-3 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200">{{ session('flash') }}</div>
+                <div class="mb-5 p-3 rounded-xl bg-emerald-50 text-emerald-800 border border-emerald-200 text-sm">{{ session('flash') }}</div>
+            @endif
+            @if($errors->any())
+                <div class="mb-5 p-3 rounded-xl bg-rose-50 text-rose-800 border border-rose-200 text-sm">{{ $errors->first() }}</div>
             @endif
             @yield('content')
         </main>

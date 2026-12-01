@@ -50,17 +50,23 @@ class BlogController extends Controller
         $norm = fn ($src) => (string) preg_replace('~^https?://[^/]+(?=/storage/)~i', '', trim((string) $src));
         if ($post->cover_path) $shownPhotos[\App\Support\GuideHtml::photoId('/storage/' . ltrim($post->cover_path, '/'))] = true;
         if (preg_match_all('~<img[^>]+src="([^"]+)"~i', (string) $post->content_html, $im)) foreach ($im[1] as $src) $shownPhotos[\App\Support\GuideHtml::photoId($norm($src))] = true;
-        $freshCover = fn ($p) => !$p->cover_path || !isset($shownPhotos[\App\Support\GuideHtml::photoId('/storage/' . ltrim($p->cover_path, '/'))]);
+        // a story whose cover is already on the page (same picture, any file name) is skipped; picks are recorded as they go
+        $freshCover = function ($p) use (&$shownPhotos) {
+            if (!$p->cover_path) return true;
+            $id = \App\Support\GuideHtml::photoId('/storage/' . ltrim($p->cover_path, '/'));
+            if (isset($shownPhotos[$id])) return false;
+            return $shownPhotos[$id] = true;
+        };
         $related = collect();
         if ($tags) {
             $related = (clone $base)->where(function ($q) use ($tags) { foreach (array_slice($tags, 0, 6) as $t) $q->orWhere('tags', 'like', '%' . $t . '%'); })
                 ->orderByDesc('published_at')->limit(24)->get()
                 ->sortByDesc(fn ($p) => count(array_intersect(array_map('strtolower', array_map('trim', explode(',', (string) $p->tags))), array_map('strtolower', $tags))))
-                ->filter($freshCover)->unique('cover_path')->take(3)->values();
+                ->lazy()->filter($freshCover)->take(3)->values()->collect();
         }
         if ($related->count() < 3) {
             $related = $related->concat((clone $base)->whereNotIn('id', $related->pluck('id')->all() ?: [0])->orderByDesc('published_at')->limit(12)->get()
-                ->filter($freshCover)->take(3 - $related->count()))->values();
+                ->lazy()->filter($freshCover)->take(3 - $related->count())->collect())->values();
         }
         $renderedBlocks = $renderer->renderFor('blog_post', $post->id);
 

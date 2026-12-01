@@ -8,7 +8,18 @@
     $intro = \App\Support\PageKit::intro('blog-index');
     $first = $posts->onFirstPage() ? $posts->first() : null;
     $rest = $first ? $posts->getCollection()->slice(1) : $posts->getCollection();
-    $cover = fn ($p) => $p && $p->cover_path ? '/storage/' . ltrim($p->cover_path, '/') : null;
+    // each photo once per page: a post whose cover picture is already shown (same image, any file name) gets a plain panel
+    $shownCovers = [];
+    $coverMemo = [];
+    $cover = function ($p) use (&$shownCovers, &$coverMemo) {
+        if (!$p || !$p->cover_path) return null;
+        if (array_key_exists($p->id, $coverMemo)) return $coverMemo[$p->id];
+        $src = '/storage/' . ltrim($p->cover_path, '/');
+        $id = \App\Support\GuideHtml::photoId($src);
+        if (isset($shownCovers[$id])) return $coverMemo[$p->id] = null;
+        $shownCovers[$id] = true;
+        return $coverMemo[$p->id] = $src;
+    };
     $slides = collect($heroPosts ?? [])->map(fn ($p) => ['src' => $cover($p), 'title' => $p->title])->values()->all();
     $totalPosts = $totalPosts ?? $posts->total();
 @endphp
@@ -59,7 +70,7 @@
             @foreach($rest as $p)
                 <a href="{{ route('blog.show', $p->slug) }}" class="group block">
                     <span class="block aspect-[16/10] rounded-[1.25rem] overflow-hidden bg-gradient-to-br from-slate-100 to-slate-200">
-                        @if($cover($p))<img src="{{ $cover($p) }}" alt="{{ $p->title }}" loading="lazy" class="w-full h-full object-cover transition duration-700 group-hover:scale-105">@endif
+                        @if($cover($p))<img src="{{ $cover($p) }}" alt="{{ $p->title }}" loading="lazy" class="w-full h-full object-cover transition duration-700 group-hover:scale-105">@else<span class="w-full h-full grid place-items-center text-slate-400"><svg class="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>@endif
                     </span>
                     @if($p->published_at)<span class="block mt-4 text-xs font-semibold text-slate-500">{{ \Carbon\Carbon::parse($p->published_at)->format('M j, Y') }}</span>@endif
                     <span class="block mt-1.5 font-display font-extrabold text-lg text-ink-900 leading-snug line-clamp-2 group-hover:text-brand-700 transition">{{ $p->title }}</span>

@@ -17,10 +17,11 @@ class RgAuditLog extends Model
 
     public static function record(string $action, ?array $extra = null): void
     {
-        $owner = auth()->user();
+        $admin = request()->is('admin', 'admin/*') ? auth()->guard('admin')->user() : null;
+        $owner = $admin ? null : auth()->user();
         self::create([
-            'actor_type' => $owner ? 'owner' : 'system',
-            'actor_id' => $owner?->id,
+            'actor_type' => $admin ? 'admin' : ($owner ? 'owner' : 'system'),
+            'actor_id' => $admin?->id ?? $owner?->id,
             'action' => $action,
             'target_type' => $extra['target_type'] ?? null,
             'target_id' => $extra['target_id'] ?? null,

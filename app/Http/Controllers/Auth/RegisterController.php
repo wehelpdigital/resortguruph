@@ -22,11 +22,16 @@ class RegisterController extends Controller
             'email' => 'required|email|unique:rg_owners,email|max:191',
             'phone' => 'nullable|string|max:32',
             'password' => 'required|min:8|confirmed',
+            'account_type' => 'nullable|in:business,traveler',
         ]);
         $data['status'] = 'active';
+        $data['account_type'] = $data['account_type'] ?? 'business';
         $owner = RgOwner::create($data);
         Auth::login($owner);
         RgAuditLog::record('owner_registered', ['target_type' => 'owner', 'target_id' => $owner->id]);
+        if ($owner->isTraveler()) {
+            return redirect()->intended(route('dashboard.trips.index'))->with('flash', 'Welcome. Start a trip, or save places from any town guide with Save to trip.');
+        }
         return redirect()->route('dashboard.resorts.create')
             ->with('flash', 'Welcome to Tourist Guide Ph. Add your first resort to get listed.');
     }

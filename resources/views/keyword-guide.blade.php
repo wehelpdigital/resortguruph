@@ -18,6 +18,10 @@
     @section('og_image'){{ url(preg_replace('~^https?://[^/]+(/storage/.*)$~i', '$1', $hero['slides'][0]['src'])) }}@endsection
 @endif
 @section('jsonld') {!! $jsonld ?? '' !!} @endsection
+@push('head')
+    @php [$stPlace, $stProv] = \App\Services\TripPlanner::placeFromH1((string) ($page->h1 ?: $page->title)); @endphp
+    <meta name="rg-place" content="{{ $stPlace ?: ($stProv ?: '') }}" data-province="{{ $stPlace ? $stProv : '' }}">
+@endpush
 
 @php
     // ---------- names ----------
@@ -204,7 +208,7 @@
 @section('content')
 @include('partials.page-hero', [
     'slides' => $hero['slides'] ?? [],
-    'thumbs' => true,
+    'thumbs' => false, // dots: thumbnails would show each hero photo twice
     'size' => 'xl',
     'crumbs' => $crumbs,
     'kicker' => $kicker,
@@ -219,7 +223,7 @@
     'actions' => [
         $hasPicks ? ['label' => $isFood ? 'See where to eat' : 'See where to stay', 'url' => '#stay-top', 'style' => 'coral']
                   : ['label' => 'Start with the overview', 'url' => '#overview', 'style' => 'coral'],
-        ['label' => 'Plan my trip', 'url' => url('/create-your-adventure'), 'style' => 'glass'],
+        ['label' => 'Save to trip', 'url' => '#save-trip', 'style' => 'glass'],
     ],
 ])
 

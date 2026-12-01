@@ -29,6 +29,13 @@ class CloudSyncDb extends Command
 
     protected $description = 'Mirror the rg_* tables from the shared DB into the Laravel Cloud DB';
 
+    /**
+     * Tables written by visitors on the live site (trip planner, AI usage, in-site admin accounts).
+     * They are never mirrored by default, so a sync cannot wipe what people saved in production.
+     * Name them in --tables to copy them anyway.
+     */
+    private const LIVE_ONLY = ['rg_trips', 'rg_trip_items', 'rg_ai_runs', 'rg_admins'];
+
     /** Max bytes of row data per INSERT, well under MySQL max_allowed_packet. */
     private const BATCH_BYTES = 4_000_000;
 
@@ -82,7 +89,7 @@ class CloudSyncDb extends Command
 
         $tables = $this->option('tables')
             ? array_filter(array_map('trim', explode(',', $this->option('tables'))))
-            : array_map(fn ($r) => array_values((array) $r)[0], $src->select("SHOW TABLES LIKE 'rg\\_%'"));
+            : array_values(array_diff(array_map(fn ($r) => array_values((array) $r)[0], $src->select("SHOW TABLES LIKE 'rg\\_%'")), self::LIVE_ONLY));
 
         $dst->statement('SET FOREIGN_KEY_CHECKS=0');
         $summary = [];

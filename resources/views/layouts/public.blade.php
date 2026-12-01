@@ -670,6 +670,7 @@
 @endphp
 
 @include('layouts.partials.public-footer')
+@include('partials.save-to-trip')
 
 @stack('scripts')
 

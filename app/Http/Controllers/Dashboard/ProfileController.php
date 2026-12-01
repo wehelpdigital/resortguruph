@@ -32,4 +32,13 @@ class ProfileController extends Controller
         RgAuditLog::record('owner_profile_updated');
         return back()->with('flash', 'Profile updated.');
     }
+
+    /** A traveler account switches on the business tools (resorts, listings, Gold Points). */
+    public function enableBusiness()
+    {
+        $owner = Auth::user();
+        $owner->forceFill(['account_type' => 'business'])->save();
+        RgAuditLog::record('owner_business_enabled');
+        return redirect()->route('dashboard.resorts.create')->with('flash', 'Business tools are on. Add your first resort to get listed.');
+    }
 }

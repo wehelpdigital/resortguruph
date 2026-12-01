@@ -21,8 +21,12 @@ class LoginController extends Controller
             'password' => 'required',
         ]);
         if (Auth::attempt($credentials, $request->boolean('remember'))) {
-            $request->session()->regenerate();
             $user = Auth::user();
+            if ($user->status === 'suspended') {
+                Auth::logout();
+                return back()->withErrors(['email' => 'This account is suspended. Contact us if you think this is a mistake.'])->onlyInput('email');
+            }
+            $request->session()->regenerate();
             $user->forceFill(['last_login_at' => now()])->save();
             RgAuditLog::record('owner_login');
             return redirect()->intended(route('dashboard.index'));

@@ -3,7 +3,13 @@
 @section('title') Sign in | {{ \App\Models\RgSetting::get('site_name', 'Tourist Guide Ph') }} @endsection
 
 @section('content')
-@component('partials.auth-shell', [
+@php $forTrips = request('for') === 'trips' || str_contains((string) session('url.intended', ''), '/dashboard/trips'); @endphp
+@component('partials.auth-shell', $forTrips ? [
+    'image' => asset('storage/rg-media/destinations/el-nido-1.jpg'),
+    'kicker' => 'Free trip planner',
+    'heading' => 'Sign in to save places and plan your days.',
+    'points' => ['Save spots, food stops and stays from any town guide', 'Arrange them into days, or let the AI planner do it', 'Share your plan with a private link'],
+] : [
     'image' => asset('storage/rg-media/destinations/el-nido-1.jpg'),
     'kicker' => 'Member sign in',
     'heading' => 'Get your place in front of travelers who are already planning a trip.',
@@ -11,7 +17,7 @@
 ])
     <p class="pk-eyebrow">Welcome back</p>
     <h1 class="font-display text-3xl md:text-4xl font-extrabold text-ink-900 tracking-tight leading-tight">Sign in to your account</h1>
-    <p class="mt-2 text-slate-600 text-sm leading-relaxed">Manage your listings, Gold Points and reviews.</p>
+    <p class="mt-2 text-slate-600 text-sm leading-relaxed">{{ $forTrips ? 'Your trips are saved to your account.' : 'Manage your trips, listings, Gold Points and reviews.' }}</p>
 
     @if(session('flash'))
         <div class="mt-5 p-3 rounded-xl bg-emerald-50 text-emerald-700 text-sm border border-emerald-100">{{ session('flash') }}</div>
@@ -39,7 +45,7 @@
     </form>
 
     <p class="mt-7 text-sm text-center text-slate-600">
-        New here? <a href="{{ route('register') }}" class="text-brand-700 font-bold hover:underline">Create a free account</a>
+        New here? <a href="{{ route('register', $forTrips ? ['for' => 'trips'] : []) }}" class="text-brand-700 font-bold hover:underline">Create a free account</a>
     </p>
 @endcomponent
 @endsection

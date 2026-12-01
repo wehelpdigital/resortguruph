@@ -30,6 +30,8 @@ class GuideHtml
     private static array $prefer = [];
     /** links of story / guide cards already shown on the page */
     private static array $links = [];
+    /** Photos the page hero shows: a card with the same photo shows its text only ("pictured above"). */
+    private static array $heroKeys = [];
 
     /**
      * Start tracking photos for one page: from now on claim() only lets the
@@ -43,6 +45,20 @@ class GuideHtml
         self::$tone = 0;
         self::$prefer = [];
         self::$links = [];
+        self::$heroKeys = [];
+    }
+
+    /** The page hero shows this photo: claim it so no card repeats it. */
+    public static function heroPhoto(string $src): bool
+    {
+        if (!self::$track || !self::claim($src)) return false;
+        self::$heroKeys[self::photoKey(trim($src))] = true;
+        return true;
+    }
+
+    public static function isHeroPhoto(string $src): bool
+    {
+        return self::$track && isset(self::$heroKeys[self::photoKey(trim($src))]);
     }
 
     /** Record that a card linking to $href is on the page. */
@@ -376,7 +392,8 @@ class GuideHtml
             $name = self::text($h3);
             $own = $img ? trim($img->getAttribute('src')) : '';
             $src = self::spotPhoto($name, $own, $place);
-            if ($src !== '' && !self::claim($src)) $src = '';
+            $pictured = false;
+            if ($src !== '' && !self::claim($src)) { $pictured = self::isHeroPhoto($src); $src = ''; }
             if ($src === '' && !self::$track && $own !== '') $src = $own;
             $score = ''; $count = '';
             foreach (self::all('.//span', $body) as $sp) {
@@ -389,29 +406,35 @@ class GuideHtml
             $links = [];
             foreach ($body->childNodes as $c) if ($c instanceof DOMElement && strtolower($c->tagName) === 'a') $links[] = [$c->getAttribute('href'), trim($c->textContent)];
             $review = self::one('.//*[contains(@class, "rg-spot-review-slide")]', $art);
-            $cards[] = compact('name', 'src', 'imgLink', 'score', 'count', 'paras', 'links') + ['alt' => $img ? $img->getAttribute('alt') : '', 'quote' => $review ? self::quote($review) : ''];
+            $cards[] = compact('name', 'src', 'imgLink', 'score', 'count', 'paras', 'links', 'pictured') + ['alt' => $img ? $img->getAttribute('alt') : '', 'quote' => $review ? self::quote($review) : ''];
         }
         // only cards with a photo are shown; places that have none make way for other
         // checked places of the same area (tourist-spot library), so every card has a picture
         $shown = array_values(array_filter($cards, fn ($c) => $c['src'] !== ''));
-        $missing = count($cards) - count($shown);
+        $pictured = array_values(array_filter($cards, fn ($c) => $c['src'] === '' && $c['pictured']));
+        $missing = count($cards) - count($shown) - count($pictured);
         if ($missing > 0) {
             $have = array_map(fn ($c) => self::nameKey($c['name']), $shown);
             foreach (self::areaSpots($place, $have, min($missing, 8)) as $alt) $shown[] = $alt;
         }
-        $cards = $shown;
+        // the place in the hero photo keeps its card, text only, after the photo cards
+        $cards = array_merge($shown, $pictured);
         if (!$cards) return '';
 
         $out = '<section class="gh-spots not-prose">' . self::head('Things to see', $h2, $intro) . '<div class="gh-spots__grid">';
         foreach ($cards as $i => $c) {
             $n = $i + 1;
             $num = '<span class="gh-num">' . str_pad((string) $n, 2, '0', STR_PAD_LEFT) . '</span>';
-            $out .= '<article class="gh-spot' . ($n === 1 ? ' gh-spot--lead' : '') . '">';
-            $alt = trim($c['alt']) !== '' && !self::looksLikeFileName($c['alt']) ? $c['alt'] : $c['name'];
-            $imgHtml = '<img src="' . self::e($c['src']) . '" alt="' . self::e($alt) . '" loading="lazy">';
-            $out .= $c['imgLink'] !== ''
-                ? '<a class="gh-spot__img" href="' . self::e($c['imgLink']) . '" target="_blank" rel="noopener nofollow">' . $imgHtml . $num . '</a>'
-                : '<span class="gh-spot__img">' . $imgHtml . $num . '</span>';
+            if ($c['src'] === '') {
+                $out .= '<article class="gh-spot gh-spot--text"><p class="gh-spot__above">' . $num . '<span>Pictured at the top of this page</span></p>';
+            } else {
+                $out .= '<article class="gh-spot' . ($n === 1 ? ' gh-spot--lead' : '') . '">';
+                $alt = trim($c['alt']) !== '' && !self::looksLikeFileName($c['alt']) ? $c['alt'] : $c['name'];
+                $imgHtml = '<img src="' . self::e($c['src']) . '" alt="' . self::e($alt) . '" loading="lazy">';
+                $out .= $c['imgLink'] !== ''
+                    ? '<a class="gh-spot__img" href="' . self::e($c['imgLink']) . '" target="_blank" rel="noopener nofollow">' . $imgHtml . $num . '</a>'
+                    : '<span class="gh-spot__img">' . $imgHtml . $num . '</span>';
+            }
             $out .= '<div class="gh-spot__body"><h3 class="gh-spot__name">' . self::e($c['name']) . '</h3>';
             if ($c['score'] !== '') {
                 $out .= '<p class="gh-rating">' . self::stars((float) $c['score']) . '<strong>' . self::e($c['score']) . '</strong>' . ($c['count'] !== '' ? '<span>' . self::e($c['count']) . '</span>' : '') . '</p>';

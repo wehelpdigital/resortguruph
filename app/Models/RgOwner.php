@@ -18,6 +18,7 @@ class RgOwner extends Authenticatable
         'email',
         'password',
         'phone',
+        'account_type',
         'avatar_path',
         'status',
         'last_login_at',
@@ -36,6 +37,16 @@ class RgOwner extends Authenticatable
             'password' => 'hashed',
             'last_login_at' => 'datetime',
         ];
+    }
+
+    public function isTraveler(): bool
+    {
+        return ($this->account_type ?? 'business') === 'traveler';
+    }
+
+    public function trips()
+    {
+        return $this->hasMany(RgTrip::class, 'owner_id')->orderByDesc('updated_at');
     }
 
     public function resorts()
