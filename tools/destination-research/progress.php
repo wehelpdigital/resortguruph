@@ -14,9 +14,10 @@ use Illuminate\Support\Str;
 
 $batches = json_decode(file_get_contents(__DIR__ . '/batches.json'), true);
 $total = [];
-foreach ($batches as $b) $total[$b['province']] = ($total[$b['province']] ?? 0) + count($b['towns']);
+$provName = require __DIR__ . '/province_name.php';
+foreach ($batches as $b) $total[$provName($b['province'])] = ($total[$provName($b['province'])] ?? 0) + count($b['towns']);
 $researched = [];
-foreach (glob(__DIR__ . '/data/*.json') as $f) foreach (json_decode(file_get_contents($f), true) ?: [] as $o) if (!empty($o['town'])) $researched[$o['province']][$o['town']] = true;
+foreach (glob(__DIR__ . '/data/*.json') as $f) foreach (json_decode(file_get_contents($f), true) ?: [] as $o) if (!empty($o['town'])) $researched[$provName($o['province'])][$o['town']] = true;
 $pages = DB::table('rg_seo_pages as p')->join('rg_keywords as k', 'k.id', '=', 'p.keyword_id')->where('k.notes', 'town-research')->where('p.is_published', 1)->pluck('p.h1');
 $built = []; $prov = [];
 foreach ($pages as $h1) {

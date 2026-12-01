@@ -22,14 +22,16 @@ $files = array_values(array_filter(array_slice($argv, 1), fn ($a) => !str_starts
 // every research file is read so a province gets all its towns whichever files are named
 $all = glob(__DIR__ . '/data/*.json');
 $towns = []; $overview = [];
+$provName = require __DIR__ . '/province_name.php';
 foreach (array_unique(array_merge($files, $all)) as $f) {
     foreach (json_decode(file_get_contents($f), true) ?: [] as $o) {
+        if (!empty($o['province'])) $o['province'] = $provName($o['province']);
         if (($o['type'] ?? '') === 'province') { if (in_array($f, $files, true) || !isset($overview[$o['province']])) $overview[$o['province']] = $o; }
         elseif (!empty($o['town'])) $towns[$o['province']][$o['town']] = $o;
     }
 }
 $wanted = [];
-foreach ($files as $f) foreach (json_decode(file_get_contents($f), true) ?: [] as $o) if (!empty($o['province'])) $wanted[$o['province']] = true;
+foreach ($files as $f) foreach (json_decode(file_get_contents($f), true) ?: [] as $o) if (!empty($o['province'])) $wanted[$provName($o['province'])] = true;
 
 $CLUSTER = require __DIR__ . '/clusters.php';
 $e = fn ($s) => htmlspecialchars((string) $s, ENT_QUOTES, 'UTF-8');

@@ -26,6 +26,7 @@ $apply = in_array('--apply', $argv, true);
 $files = array_values(array_filter(array_slice($argv, 1), fn ($a) => !str_starts_with($a, '--')));
 
 $cluster = require __DIR__ . '/clusters.php';
+$provName = require __DIR__ . '/province_name.php';
 $AUTHOR = ['north-luzon' => 'Jasper Cruz', 'bicol' => 'Jasper Cruz', 'visayas' => 'Joaquin Reyes', 'palawan' => 'Joaquin Reyes', 'mindanao' => 'Miguel "Migs" Santos', 'batangas' => 'Bea Villanueva', 'laguna' => 'Bea Villanueva'];
 $authorBlock = function (string $cl) use ($AUTHOR) {
     static $cache = [];
@@ -62,7 +63,7 @@ $built = []; $waiting = [];
 foreach ($files as $file) {
     foreach (json_decode(file_get_contents($file), true) as $t) {
         if (empty($t['town'])) continue; // the province overview object
-        $town = trim($t['town']); $prov = trim($t['province']);
+        $town = trim($t['town']); $prov = $provName($t['province']);
         $display = strcasecmp($town, $prov) === 0 ? $town . ' Town' : $town;
         $cl = $cluster($prov);
         $phrase = 'tourist spots in ' . strtolower($display) . ' ' . strtolower($prov);
