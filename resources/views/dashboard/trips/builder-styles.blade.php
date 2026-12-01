@@ -294,6 +294,7 @@
     .tw-card__fit { display: inline-flex; align-items: center; gap: .3rem; border-radius: 99px; background: #ecfdf5; color: #047857; font-weight: 700; padding: .1rem .5rem; }
     .tw-card__fit.is-night { background: #ede9fe; color: #5b21b6; }
     .tw-cards--dim .tw-card { opacity: .62; filter: saturate(.6); }
+    .tw-notyet__more { grid-column: 1 / -1; text-align: center; margin-top: .25rem; }
     .tw-cards--dim .tw-card:hover { opacity: 1; filter: none; }
     .tw-cards--dim .tw-card__add { display: none; }
     .tw-card__why { font-size: .72rem; color: #b45309; font-weight: 700; }

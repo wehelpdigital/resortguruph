@@ -337,7 +337,7 @@
     }
     function switchDay(i) {
         if (!R || i === R.d || i < 0 || i >= R.days.length) return;
-        R.d = i; R.tab = 'all'; R.more = false; R.reordered = false;
+        R.d = i; R.tab = 'all'; R.more = false; R.laterAll = false; R.reordered = false;
         sync();
         renderPick(true);
     }
@@ -429,7 +429,10 @@
         var later = $('[data-r-later]');
         later.hidden = !o.later.length;
         $('[data-r-later-sum]').textContent = plural(o.later.length, 'place does', 'places do') + ' not fit in what is left of Day ' + (R.d + 1);
-        $('[data-r-later-list]').innerHTML = o.later.slice(0, 12).map(function (f, n) { return stopCard(f, n, true); }).join('');
+        // every place that does not fit today stays findable (Hundred Islands needs a day of its own from Urdaneta)
+        var lshown = R.laterAll ? o.later : o.later.slice(0, 12);
+        $('[data-r-later-list]').innerHTML = lshown.map(function (f, n) { return stopCard(f, n, true); }).join('')
+            + (o.later.length > lshown.length ? '<p class="tw-notyet__more"><button type="button" class="tw-soft" data-r-later-more>Show all ' + o.later.length + '</button></p>' : '');
         $('[data-r-end]').textContent = editing ? 'Change where you sleep' : 'End this day';
         if (editing || !o.fits.length || o.left < 40) showEndDay(); else $('[data-r-endday]').hidden = true;
         renderSide();
@@ -511,6 +514,7 @@
         var dg = e.target.closest('[data-r-day-go]'); if (dg) { switchDay(+dg.dataset.rDayGo); return; }
         var t = e.target.closest('[data-rtab]'); if (t) { R.tab = t.dataset.rtab; R.more = false; renderPick(); return; }
         if (e.target.closest('[data-r-more]')) { R.more = true; renderPick(); return; }
+        if (e.target.closest('[data-r-later-more]')) { R.laterAll = true; renderPick(); var lt = $('[data-r-later]'); if (lt) lt.open = true; return; }
         var g = e.target.closest('[data-go]'); if (g) { addStop(g.dataset.go, g.closest('.tw-card')); return; }
         var b = e.target.closest('[data-endday]'); if (b) { endDay(b.dataset.endday); return; }
         var rm = e.target.closest('[data-r-remove]'); if (rm) { removeStop(rm.dataset.rRemove); return; }

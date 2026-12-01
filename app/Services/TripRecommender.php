@@ -81,7 +81,7 @@ class TripRecommender
      */
     public function candidates(string $prov): array
     {
-        return Cache::remember('trip_cands_v2_' . md5($prov), 600, fn () => $this->buildCandidates($prov));
+        return Cache::remember('trip_cands_v3_' . md5($prov), 600, fn () => $this->buildCandidates($prov));
     }
 
     private function buildCandidates(string $prov): array
@@ -101,9 +101,10 @@ class TripRecommender
         foreach ($rows as $s) {
             $g = $this->geo->spot($s->slug);
             if (!$g || $g['p'] !== $prov || empty($g['ll'])) continue;
-            if (preg_match('~\bfestival\b~i', (string) $s->name)) continue; // festivals come from the festival guide, with their dates
+            $name = (string) ($g['n'] ?? $s->name); // a day trip from another town's page keeps its own name, without the "(20 min away)"
+            if (preg_match('~\bfestival\b~i', $name)) continue; // festivals come from the festival guide, with their dates
             // the same place in the older library and in a town guide shows once (the town guide's)
-            $nk = self::canon((string) $s->name);
+            $nk = self::canon($name);
             if (isset($seen[$nk]) && ($s->notes !== 'town-research' || $seen[$nk] === ($g['k'] ?? ''))) continue;
             // "Hidden Beach and Secret Lagoon (Tour C)" when "Hidden Beach" is already in: one card
             foreach (array_keys($seen) as $sk) {
@@ -115,7 +116,7 @@ class TripRecommender
             if (!GuideHtml::usable($src)) continue;
             $type = $g['t'] ?? 'other';
             $out[] = [
-                'key' => 's' . $s->id, 'kind' => 'place', 'title' => (string) $s->name, 'place' => $g['town'] ?? (string) $s->location, 'province' => $prov,
+                'key' => 's' . $s->id, 'kind' => 'place', 'title' => $name, 'place' => $g['town'] ?? (string) $s->location, 'province' => $prov,
                 'type' => $type, 'visit' => TravelGeo::visit($type), 'tags' => TravelGeo::interestsOf($type), 'll' => $g['ll'], 'i' => $g['i'],
                 'town' => $g['k'] ?? null, 'image' => $src, 'url' => ($s->page && $s->is_published) ? '/' . $s->page : null,
                 'blurb' => Str::limit(trim(strip_tags((string) $s->description)), 150), 'guide' => !empty($g['g']), 'featured' => $s->featured_order !== null || self::listed($nk, $known),

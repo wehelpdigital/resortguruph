@@ -190,6 +190,46 @@ $resolve = function (object $s) use ($towns, $byName, $tkey, $provName, $provinc
     return [null, null];
 };
 
+// A town page's "nearby" list was imported as spots of that town: "Manaoag Shrine (20 min away)" sits in
+// Urdaneta, "Bolinao and Hundred Islands (1-1.5 hours away)" too. Those go to the town they name, or are
+// left out when they cannot be placed (several places in one, or far away with no town named).
+$townIn = function (string $text, ?string $prov) use ($towns, $byName, $tkey, $alias): ?string {
+    $t = ' ' . GuideHtml::nameKey($text) . ' ';
+    $l = mb_strtolower(trim($text));
+    if (isset($alias[$l])) { [$p, $k] = explode('|', $alias[$l]); return isset($towns[$p . '|' . $k]) ? $p . '|' . $k : null; }
+    $best = null; $bestLen = 0; $any = [];
+    foreach ($byName as $name => $keys) {
+        $name = (string) $name;
+        if (mb_strlen($name) < 4 || !str_contains($t, ' ' . $name . ' ')) continue;
+        foreach ($keys as $k) {
+            if ($prov && $towns[$k]['p'] === $prov && mb_strlen($name) > $bestLen) { $best = $k; $bestLen = mb_strlen($name); }
+            $any[$name][] = $k;
+        }
+    }
+    if ($best) return $best;
+    // another province only when the name is unique there (Antipolo from a Marikina page)
+    foreach ($any as $keys) if (count($keys) === 1) return $keys[0];
+    return null;
+};
+// $tk is the full town key ("Province|town")
+$dayTrip = function (object $s, ?string $tk, ?string $prov) use ($townIn, $towns): ?array {
+    if (!preg_match('~^(.*?)\s*\(([^)]*)\)\s*$~u', (string) $s->name, $m)) return [$tk, $prov, null];
+    if (!preg_match('~away|next town|nearby|\bhours?\b|\bmins?\b|minutes|ferry|into |north|south|east|west~i', $m[2])) return [$tk, $prov, null];
+    $clean = trim((string) preg_replace('~^side trips?:\s*~i', '', $m[1]));
+    $hit = $townIn($m[2], $prov);
+    if (!$hit) {
+        if (preg_match('~,|\band\b|^side trips?~i', $m[1])) return null;            // several places in one
+        $hit = $townIn($clean, $prov);
+    }
+    if ($hit) return [$hit, $towns[$hit]['p'], $clean];
+    // no town named: a short hop stays put, a long trip cannot be placed
+    if (preg_match('~(\d+(?:\.\d+)?)\s*(?:-\s*(\d+(?:\.\d+)?)\s*)?(hours?|hrs?|h\b|min)~i', $m[2], $d)) {
+        $mins = stripos($d[3], 'h') === 0 ? 60 * (float) ($d[2] ?: $d[1]) : (float) ($d[2] ?: $d[1]);
+        if ($mins >= 30) return null;
+    }
+    return [$tk, $prov, $clean];
+};
+$dropped = 0;
 $spots = []; $unplaced = 0;
 $rows = DB::table('rg_tourist_spots as s')->leftJoin('rg_keywords as k', 'k.id', '=', 's.keyword_id')
     ->where('s.status', 'published')->whereNotNull('s.media_id')
@@ -197,10 +237,13 @@ $rows = DB::table('rg_tourist_spots as s')->leftJoin('rg_keywords as k', 'k.id',
 foreach ($rows as $s) {
     [$tk, $prov] = $resolve($s);
     if (!$prov) { $unplaced++; continue; }
+    $trip = $dayTrip($s, $tk, $prov);
+    if ($trip === null) { $dropped++; continue; }
+    [$tk, $prov, $clean] = $trip;
     $ll = null;
     if ($tk) {
         // an OSM point with the same name in that town gives the spot its own position
-        $want = GuideHtml::nameKey(preg_replace('~\(.*?\)~', '', $s->name));
+        $want = GuideHtml::nameKey(preg_replace('~\(.*?\)~', '', $clean ?? $s->name));
         foreach ($nodesByTown[$tk] ?? [] as $n) {
             $nk = GuideHtml::nameKey($n['name']);
             if (mb_strlen($nk) >= 6 && mb_strlen($want) >= 6 && (str_contains($want, $nk) || str_contains($nk, $want))) { $ll = [round($n['lat'], 5), round($n['lon'], 5)]; break; }
@@ -212,6 +255,7 @@ foreach ($rows as $s) {
         'p' => $prov,
         'll' => $ll,
         'g' => $s->notes === 'town-research' ? 1 : null,
+        'n' => $clean,
     ], fn ($v) => $v !== null);
 }
 
@@ -237,5 +281,5 @@ $missing = [];
 foreach ($spots as $sl => $s) if (isset($s['k']) && !isset($outTowns[$s['p'] . '|' . $s['k']])) $missing[$s['p'] . '|' . $s['k']] = true;
 printf("towns placed %d of %d (osm %d, town centre lookups %d), spots %d (with town %d, own position %d, unplaced %d), spot towns without a position %d\n",
     $placed, count($towns), count(array_filter($towns, fn ($t) => $t['src'] === 'osm')), count(array_filter($towns, fn ($t) => $t['src'] === 'geocode')), count($spots), count($spotTowns),
-    count(array_filter($spots, fn ($s) => isset($s['ll']))), $unplaced, count($missing));
+    count(array_filter($spots, fn ($s) => isset($s['ll']))), $unplaced, $dropped, count($missing));
 if ($missing) echo '  ' . implode("\n  ", array_slice(array_keys($missing), 0, 40)) . "\n";
