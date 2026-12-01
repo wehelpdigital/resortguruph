@@ -1,0 +1,1405 @@
+[
+  {
+    "psgc": "052001000",
+    "town": "Bagamanoc",
+    "province": "Catanduanes",
+    "thin": false,
+    "lede": "Bagamanoc is a quiet coastal town on the northeast side of Catanduanes, facing the Pacific about 60 km north of Virac. Its sights are mostly reached by boat: a rock pillar called Boto ni Kurakog, the ruins of an old US Coast Guard navigation station on Panay Island, and empty hills and beaches along the bay.",
+    "summary": [
+      "Boat trips are arranged through the Bagamanoc tourism office, which can line up several stops in one outing.",
+      "Ilihan Point, the rock locals call Boto ni Kurakog, is best seen from a boat in Bagamanoc Bay.",
+      "The LORAN station on Panay Island was run by the US Coast Guard from 1953 until 1971; only the empty buildings remain.",
+      "Paday Falls is a short ride from the poblacion and has cottages for day use.",
+      "The Manok-Manok Festival, the town fiesta, is held on June 12 and 13."
+    ],
+    "why": "Bagamanoc sees few tourists, and its bay of rock formations and islands has a Cold War ruin on top of one of them. A day out with the town's boatmen covers a fertility legend, abandoned navigation buildings and beaches you will likely have to yourself.",
+    "when": "March to May has the calmest water for the boat trips. The town is open to the sea and storm surges reach the shore during typhoons, so avoid the July to December storm months.",
+    "where_to_base": "Stay in Virac, about 2 to 2.5 hours away, and make Bagamanoc a full day trip, ideally combined with Panganiban, only 5 km away.",
+    "who": "Travelers who like boat days, local legends and ruins more than resorts.",
+    "spots": [
+      {
+        "name": "Ilihan Point (Boto ni Kurakog)",
+        "type": "landmark",
+        "desc": "A column of earth and rock about 5 m tall rising from the water in Bagamanoc Bay, called Boto ni Kurakog after a legendary giant named Kurakog, whose story locals tell in several versions. It has picked up the nickname Fertility Island, and some childless couples visit hoping for luck.",
+        "tip": "It is best seen from the water, so include it on a bay trip arranged with the municipal tourism office.",
+        "photo_query": "Ilihan Point Bagamanoc Catanduanes"
+      },
+      {
+        "name": "LORAN Station Ruins, Panay Island",
+        "type": "heritage",
+        "desc": "On a hilltop on Panay Island stand the empty buildings of a LORAN (long range navigation) station that the US Coast Guard set up in 1953 to guide ships in the Pacific and handed to the Philippine Coast Guard in 1971. The ruins look over strips of beach and the open ocean, with Loran Beach just below.",
+        "tip": "Visit it as a stop on the boat trip around the bay, and wear shoes with grip for the walk up to the buildings.",
+        "photo_query": "LORAN station Bagamanoc Catanduanes"
+      },
+      {
+        "name": "Paday Falls",
+        "type": "waterfall",
+        "desc": "A local swimming spot with cold water and a pool at its base, a few minutes by road from the poblacion and about a five-minute walk from the drop-off. There are cottages for picnics.",
+        "tip": "No real hike is needed, which makes it an easy swim at the end of a boat day.",
+        "photo_query": "Paday Falls Bagamanoc Catanduanes"
+      },
+      {
+        "name": "Palestina Rolling Hills",
+        "type": "viewpoint",
+        "desc": "Grassy hills above the sea, reached by a short boat ride and about 15 minutes of hiking. Tabing Beach lies below, with a small cave that gives some shade.",
+        "tip": "Go with the tourism office, which arranges the boat, and bring water and sun protection for the open slopes.",
+        "photo_query": "Palestina Rolling Hills Bagamanoc"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Sariwang tayong",
+        "desc": "Fresh sea urchin eaten raw with a squeeze of lime or a splash of vinegar, a coastal snack across Catanduanes."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Manok-Manok Festival",
+        "when": "June 12 to 13",
+        "desc": "The town fiesta celebrates the Bagamanocnon way of life through manok, the chicken that gave the town its name, with street dancing that copies a chicken's movements."
+      }
+    ],
+    "history": {
+      "heading": "The place that looked like a chicken",
+      "body": "Legend says a young man from a chicken-raising settlement on Panay Island crossed the river mouth looking for rattan and saw what seemed to be a chicken flying over the pandan along the shore. The new place became Bagamanoc, meaning like a chicken, and its people built a watchtower by the sea to watch for Moro raiders.\n\nUnder Spain the town built a church and a municipal hall of stone, lime, molasses and eggs. Bagamanoc was carved out of Panganiban as a separate town by Republic Act No. 491 in 1950, and from 1953 to 1971 the US Coast Guard ran a LORAN navigation station on Panay Island.",
+      "source": "https://en.wikipedia.org/wiki/Bagamanoc"
+    },
+    "getting_there": {
+      "intro": "Bagamanoc is about 60 km north of Virac, past Viga and Panganiban on the east coast road.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van or jeepney from Virac",
+          "subtitle": "about 2 to 2.5 hours",
+          "detail": "Vans and jeepneys run north through Viga and Panganiban to the Bagamanoc terminal near the public market. Most leave Virac in the morning."
+        },
+        {
+          "icon": "boat",
+          "title": "By hired boat around the bay",
+          "subtitle": "a few minutes to about 30 minutes per stop",
+          "detail": "Boats to Ilihan Point, Panay Island and the Palestina hills are arranged through the municipal tourism office."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion and Paday Falls, and Panganiban is only about 5 km away."
+    },
+    "local_tip": "Do the boat trip in the morning and finish with a swim at Paday Falls, close to the poblacion, before the ride back to Virac.",
+    "faq": [
+      {
+        "question": "What is Boto ni Kurakog?",
+        "answer": "It is Ilihan Point, a column of rock in Bagamanoc Bay named after a legendary giant. Locals call it Fertility Island, and it is seen by boat."
+      },
+      {
+        "question": "Can you visit the old LORAN station in Bagamanoc?",
+        "answer": "Yes, as a stop on a boat trip to Panay Island. The US Coast Guard ran it from 1953 to 1971, and today only the empty buildings remain."
+      },
+      {
+        "question": "How do I arrange tours in Bagamanoc?",
+        "answer": "Contact the municipal tourism office, which arranges boats and guides for Ilihan Point, Panay Island and the Palestina Rolling Hills."
+      },
+      {
+        "question": "How far is Bagamanoc from Virac?",
+        "answer": "About 60 km, or 2 to 2.5 hours by van or jeepney through Viga and Panganiban."
+      }
+    ],
+    "tags": ["Boat trips", "Rock formations", "Ruins", "Waterfalls", "Legends"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bagamanoc",
+      "https://en.wikipedia.org/wiki/Catanduanes",
+      "https://en.wikipedia.org/wiki/Panganiban,_Catanduanes",
+      "https://jontotheworld.com/best-catanduanes-tourist-spots/",
+      "https://www.traveling-up.com/travel-guide-catanduanes",
+      "https://businessmirror.com.ph/a-journey-through-the-happy-island-of-catanduanes/",
+      "https://www.philstar.com/lifestyle/travel-and-tourism/2011/10/30/742300/catanduanes-beach-bums-sports-lovers-and-history-buffs",
+      "https://www.taraletsanywhere.com/catanduanes-travel-guide",
+      "https://newsinfo.inquirer.net/653051/little-known-town-former-us-base-seen-defense-key",
+      "https://jontotheworld.com/festivals-in-catanduanes/",
+      "https://villagepipol.com/?p=254070"
+    ]
+  },
+  {
+    "psgc": "052002000",
+    "town": "Baras",
+    "province": "Catanduanes",
+    "thin": false,
+    "lede": "Baras is the surf town of Catanduanes, home to Puraran Beach and its reef break, the Majestics, on the Pacific side of the island about an hour from Virac. Up the coast, the grassy cliffs of Binurong Point have become the island's best-known sunrise walk.",
+    "summary": [
+      "Puraran's waves are best from about July to October; beginners usually come from March to June, when the sea is gentler.",
+      "Binurong Point in Barangay Guinsaanan requires registration and a local guide, one for every group of up to five.",
+      "Balacay Point is the easy alternative to Binurong, with a road all the way to the viewpoint.",
+      "Vans bound for Gigmoto leave from outside Virac Port and pass through Baras in about an hour.",
+      "Two days lets you catch a Binurong sunrise and spend an afternoon on the sand at Puraran."
+    ],
+    "why": "Puraran has drawn surfers from the Philippines and abroad for decades, yet the beach stays quiet, with a handful of resorts and no crowds outside surf season. Binurong Point adds a different side of the coast: pasture-like headlands, cliffs and rock lagoons, 20 to 30 minutes on foot from the shore.",
+    "when": "Surfers come for the big swells from July to October, which overlaps with typhoon season. For calmer hiking and swimming, March to May is easier; the Badas Festival falls on August 10 and the surfing cup is usually held in October.",
+    "where_to_base": "Stay at Puraran, where Majestic Puraran and Puraran Surf Resort have cottages and rooms facing the reef. Binurong Point is about 4 km away, close enough for a sunrise start.",
+    "who": "Surfers, sunrise hikers and travelers who like a quiet beach with basic comforts.",
+    "spots": [
+      {
+        "name": "Puraran Beach",
+        "type": "beach",
+        "desc": "A golden-sand cove in Barangay Puraran facing the Philippine Sea, with rocky islets at its edges and a coral reef offshore. The Majestics, a right-hand reef break, peels over the reef in season, while the shallows near shore are fine for a swim on calm days.",
+        "tip": "Ask your resort about lessons and conditions before paddling out, since the reef is shallow and rip currents can be strong; the road down from the highway is steep.",
+        "photo_query": "Puraran Beach Baras Catanduanes"
+      },
+      {
+        "name": "Binurong Point",
+        "type": "viewpoint",
+        "desc": "Grassy headlands and cliffs on the Pacific edge of Baras, on private ranch land that the owners opened to visitors in 2015 with the local tourism office. Guides lead groups to four viewpoints over rock coves, a knife-edge ridge and Zayao Island; the name comes from buro, the salting of fish that fishermen once did on these slopes.",
+        "tip": "Register at the jump-off in Barangay Guinsaanan and start before dawn for the sunrise; there is no shade or store at the top, so bring water and a hat.",
+        "photo_query": "Binurong Point Baras Catanduanes"
+      },
+      {
+        "name": "Balacay Point",
+        "type": "viewpoint",
+        "desc": "A smaller but higher viewpoint with a road all the way to the top, looking over the Pacific, Balacay Island, Benticayan Island and the curve of Puraran. It suits travelers who cannot manage the walk at Binurong.",
+        "tip": "Visit on the same afternoon as Puraran; a small entrance fee is collected on the way up.",
+        "photo_query": "Balacay Point Baras Catanduanes"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Lobster",
+        "desc": "Lobsters caught off the Pacific coast, cooked buttered or with garlic and coconut milk; locals say the slipper lobster tastes best.",
+        "where": "A roadside eatery near the arch to the Puraran resorts sells them live and cooks them for you; the beach resorts sometimes serve them in summer."
+      },
+      {
+        "name": "Binurong isda",
+        "desc": "Fish cured in salt, the way fishermen once preserved their catch on the slopes of Binurong Point before bringing it to the mainland. Salted and fermented fish is still a common side dish across the island."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Badas Festival",
+        "when": "August 10",
+        "desc": "Held on the feast of St. Lawrence, the town's patron, it is named after badas, the wild rattan the old villagers made into spears to fight off raiders."
+      },
+      {
+        "name": "Majestic Puraran Surfing Cup",
+        "when": "Usually October",
+        "desc": "A surfing competition at Puraran organized by the town, held around the province's October founding celebrations."
+      }
+    ],
+    "history": {
+      "heading": "A rattan village that became a guerrilla stronghold",
+      "body": "Baras takes its name from badas, a wild rattan the villagers of old Cabadasan used for spears against raiders and for building huts. It became a town on May 11, 1897, fell back to a barrio of Bato in 1907 for lack of funds and was restored in 1910; gold was mined in Agban from 1935 until the American firm closed at the end of 1938.\n\nIn February 1944 Major Salvador Rodulfo, the guerrilla leader known as Phantom, landed at Tilod and organized what became the Catanduanes Liberators Battalion, making Baras the sanctuary of the island's resistance. In 1951 four of its barrios, Gigmoto among them, became the new town of Gigmoto.",
+      "source": "https://en.wikipedia.org/wiki/Baras,_Catanduanes"
+    },
+    "getting_there": {
+      "intro": "Baras is about 24 km from Virac on the coastal road through Bato.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van or jeepney from Virac",
+          "subtitle": "about 1 hour",
+          "detail": "UV Express vans bound for Gigmoto leave from outside Virac Port and pass through Baras; trips are not on a fixed schedule, so go in the morning. Ask to be dropped at the Puraran turnoff or in the town proper."
+        },
+        {
+          "icon": "car",
+          "title": "By hired tricycle or habal-habal",
+          "subtitle": "about 1 hour from Virac",
+          "detail": "A tricycle hired in Virac can loop Puraran, Binurong and Balacay in a day. From Baras town proper, a habal-habal can take you to the Guinsaanan jump-off and wait."
+        }
+      ],
+      "footer": "Habal-habal and tricycles are the only rides between Puraran, Guinsaanan and Balacay unless you rent a motorbike in Virac."
+    },
+    "local_tip": "Spend the night at Puraran before hiking Binurong Point; the jump-off is about 4 km away, so you can be on the trail before sunrise without the long ride from Virac.",
+    "faq": [
+      {
+        "question": "Do I need a guide for Binurong Point?",
+        "answer": "Yes. Visitors register at the jump-off in Barangay Guinsaanan and go with a local guide, one for every group of up to five. The walk takes about 20 to 30 minutes."
+      },
+      {
+        "question": "Is Puraran good for beginner surfers?",
+        "answer": "The Majestics is a reef break best left to experienced surfers in the July to October season. Beginners do better from March to June with an instructor arranged through the resorts."
+      },
+      {
+        "question": "How far is Puraran from Virac?",
+        "answer": "About an hour by van or hired tricycle. Vans bound for Gigmoto pass the Puraran turnoff."
+      },
+      {
+        "question": "What is the best time to visit Binurong Point?",
+        "answer": "Sunrise, for the light and to avoid the midday heat on the open hills. The trail gets slippery after rain."
+      }
+    ],
+    "tags": ["Surfing", "Sunrise hikes", "Cliffs", "Beaches", "Lobster"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baras,_Catanduanes",
+      "https://en.wikipedia.org/wiki/Catanduanes",
+      "https://www.ironwulf.net/2018/09/baras-catanduanes-from-binurong-point.html",
+      "https://www.ironwulf.net/2026/08/isla-bisikleta-catanduanes.html",
+      "https://www.rappler.com/life-and-style/travel/ph-travel/165879-catanduanes-bicol-travel-guide",
+      "https://www.rappler.com/life-and-style/best-eats/226713-catanduanes-dishes-treats-delicacies",
+      "https://www.taraletsanywhere.com/catanduanes-travel-guide",
+      "https://www.traveling-up.com/travel-guide-catanduanes",
+      "https://www.nomadicexperiences.com/2025/04/how-catanduanes-earned-its-place-among.html",
+      "https://www.windowseat.ph/?p=627317",
+      "https://transitpinas.com/surf-town-of-baras-puraran-beach-catanduanes/",
+      "https://gcatholic.org/churches/asia-east/64448"
+    ]
+  },
+  {
+    "psgc": "052003000",
+    "town": "Bato",
+    "province": "Catanduanes",
+    "thin": false,
+    "lede": "Bato is a river town just east of Virac whose coral-stone church is widely described as the oldest in Catanduanes. Around it are Maribina Falls, the Holy Cross of Batalay Shrine, Sakahon Beach with its lighthouse climb, and the rock lagoons of Carorian.",
+    "summary": [
+      "Bato's poblacion is about 8 km from Virac, a short jeepney or tricycle ride.",
+      "St. John the Baptist Church was begun in 1830 and finished in coral stone in 1883; the NHCP gave it a historical marker in 2022.",
+      "Maribina Falls is close to the highway near the Virac boundary, the easiest of the island's waterfalls to reach.",
+      "Bote Lighthouse and Poseidon Rock involve rough roads, short boat rides or rope-assisted climbs, so go with a local guide.",
+      "Super Typhoon Rolly (Goni) made landfall here on November 1, 2020, and the poblacion floods when the river overflows."
+    ],
+    "why": "Bato holds the island's oldest church, its first Christian site and its most accessible waterfall within a morning's ride of Virac. Add a boat to Poseidon Rock or the climb to Bote Lighthouse and it fills a full day.",
+    "when": "March to May brings the calmest sea for the Carorian boats and the driest trail to the lighthouse. Skip the falls and the river right after heavy rain, when flash floods are a risk.",
+    "where_to_base": "Most visitors stay in Virac and come for the day. You can also continue along the same coastal road and spend the night at Puraran in Baras.",
+    "who": "History lovers, pilgrims, families after an easy waterfall and travelers looking for a half-day boat trip.",
+    "spots": [
+      {
+        "name": "St. John the Baptist Church (Bato Church)",
+        "type": "church",
+        "desc": "Work on the church began in 1830, and the coral-stone building was finished in 1883 after 53 years of forced labor under six parish priests. Its thick walls and buttresses have outlasted wars and typhoons, and after Super Typhoon Rolly tore off the roof in 2020 it was repaired with help from the National Historical Commission, which put up a historical marker there in 2022.",
+        "tip": "It stands by the highway on the bank of the Bato River, next to a riverside promenade with food stalls, a good place for a snack after your visit.",
+        "photo_query": "Bato Church Catanduanes"
+      },
+      {
+        "name": "Holy Cross of Batalay Shrine",
+        "type": "church",
+        "desc": "In 1576 the galleon Espiritu Santo from Acapulco was wrecked off Batalay, and the Augustinian friar Diego de Herrera, killed with other survivors, is said to be buried here, where the first cross on the island was planted. A spring beside the cross is believed to heal, and the chapel was declared a diocesan shrine in 1973.",
+        "tip": "It is about 4 km southeast of the poblacion near the shore, on the way to Sakahon Beach, so one hired tricycle can cover both.",
+        "photo_query": "Batalay Shrine Bato Catanduanes"
+      },
+      {
+        "name": "Maribina Falls",
+        "type": "waterfall",
+        "desc": "Named after the barangays of Marinawa and Binanwahan, this falls drops over several rock ledges into a deep main pool, inside a small park with cottages kept by the town. It is about 12 km from Virac, around 3 km west of Bato Church.",
+        "tip": "Ask the jeepney driver to stop at the road to the falls, then walk in; stay out of the main pool after rain, since flash floods have caught swimmers here.",
+        "photo_query": "Maribina Falls Bato Catanduanes"
+      },
+      {
+        "name": "Sakahon Beach",
+        "type": "beach",
+        "desc": "A golden-sand beach in Barangay Bote, tucked behind a hill and away from town, with rock formations and islands offshore. It is a sunrise spot and the starting point of the climb to Bote Lighthouse.",
+        "tip": "Waves and currents can be rough and food is scarce, so bring water and snacks; the last stretch of road is partly unpaved.",
+        "photo_query": "Sakahon Beach Bato Catanduanes"
+      },
+      {
+        "name": "Bote Lighthouse",
+        "type": "viewpoint",
+        "desc": "A solar-powered beacon on the headland above Sakahon Beach, reached by a 20 to 45 minute climb over sharp coral rock, with ropes on the steepest parts. From the top you see the bay, the forested coast, Sakahon Beach and, on clear days, Mayon Volcano.",
+        "tip": "Register at the barangay outpost, hire a local guide and leave big bags in your vehicle; the gate to the tower itself is kept locked.",
+        "photo_query": "Bote Lighthouse Bato Catanduanes"
+      },
+      {
+        "name": "Poseidon Rock, Carorian",
+        "type": "other",
+        "desc": "A tall white rock headland near the hillside village of Carorian, layered like a sliced roll cake, with two lagoons in its rocks, one perched higher than the other. It is the main stop of the Carorian boat tour, which also visits islets and snorkeling spots.",
+        "tip": "Register at the Carorian jump-off; the boat takes about 30 minutes, life vests are required, and the full circuit fits in half a day.",
+        "photo_query": "Poseidon Rock Carorian Bato Catanduanes"
+      },
+      {
+        "name": "PAGASA Weather Radar Station, Buenavista",
+        "type": "viewpoint",
+        "desc": "The weather radar station on the hills of Barangay Buenavista, built in 2012 with Japanese assistance, tracks storms coming in from the Pacific. Its grounds give a wide view over Bato and the coast.",
+        "tip": "It is a working government facility, so ask at the gate before entering or go with a local guide.",
+        "photo_query": "PAGASA radar Buenavista Bato Catanduanes"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Carabeef dishes",
+        "desc": "Carabao meat cooked like caldereta or sinigang, the Catanduanes stand-in for beef. Carabaos are part of daily life in Bato, where farmers keep them on the Napo, the delta of the Bato River."
+      },
+      {
+        "name": "Ginataang mud crab",
+        "desc": "Mud crab, called an-it, simmered in coconut milk with ginger and topped with pako fern, sometimes with a fermented fish sauce for depth."
+      }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "Shipwreck, stone church and storms",
+      "body": "Early settlers are believed to have lived along the shore at Batalay before some moved inland beside the Bato River. In 1576 a galleon from Acapulco was wrecked off Batalay, and the cross planted over the grave of an Augustinian friar there is remembered as the start of Christianity on the island; the stone church in the poblacion followed in the 19th century and was finished in 1883.\n\nJapanese troops landed at Batalay on December 12, 1941. On November 1, 2020, Super Typhoon Rolly (Goni), one of the most intense typhoons on record to make landfall, came ashore in Bato and tore the roof off the old church, which was repaired the following year.",
+      "source": "https://en.wikipedia.org/wiki/Bato,_Catanduanes"
+    },
+    "getting_there": {
+      "intro": "Bato is about 8 km east of Virac on the main road to Baras and Puraran.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney or van from Virac",
+          "subtitle": "about 20 to 30 minutes",
+          "detail": "Jeepneys and vans heading to Bato, Baras or Gigmoto pass the road to Maribina Falls and the church by the river."
+        },
+        {
+          "icon": "car",
+          "title": "By hired tricycle",
+          "subtitle": "about 20 minutes to the poblacion",
+          "detail": "A tricycle hired for the day can reach Batalay, Sakahon Beach and Carorian, which are off the main road."
+        }
+      ],
+      "footer": "Carorian and Bote are reached on narrow, partly unpaved roads; habal-habal drivers know them best."
+    },
+    "local_tip": "Do the church and Maribina Falls in the morning, then follow the coast to Batalay and Sakahon Beach and end the day at Puraran for the night.",
+    "faq": [
+      {
+        "question": "How old is Bato Church?",
+        "answer": "Construction began in 1830 and the coral-stone church was finished in 1883. It is widely described as the oldest church in Catanduanes and carries an NHCP historical marker."
+      },
+      {
+        "question": "Can you swim at Maribina Falls?",
+        "answer": "Yes, the pools are popular for swimming and picnics. Avoid the deep main pool after heavy rain, when the water can rise suddenly."
+      },
+      {
+        "question": "Do I need a guide for Bote Lighthouse?",
+        "answer": "It is strongly recommended. The trail from Sakahon Beach crosses sharp coral rock and has rope-assisted climbs, and you register at the barangay outpost first."
+      },
+      {
+        "question": "How do I get to Poseidon Rock?",
+        "answer": "Ride to Barangay Carorian, register for the boat tour and take the boat for about 30 minutes. Life vests are required."
+      }
+    ],
+    "tags": ["Heritage church", "Waterfalls", "Pilgrimage", "Lighthouse", "Rock formations"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bato,_Catanduanes",
+      "https://en.wikipedia.org/wiki/Catanduanes",
+      "https://interaksyon.philstar.com/?p=217495",
+      "https://www.ironwulf.net/2026/08/isla-bisikleta-catanduanes.html",
+      "https://www.ironwulf.net/2018/09/bato-catanduanes-carorian-adventure-and.html",
+      "https://www.ironwulf.net/2009/10/catanduanes-bato-old-church-and.html",
+      "https://sanjosenyonggala.blogspot.com/2018/02/bato.html",
+      "https://beachanatic.blogspot.com/2023/04/churches-of-catanduanes-diocese-of-virac.html",
+      "https://outoftownblog.com/maribina-falls-in-bato-catanduanes/",
+      "https://transitpinas.com/bote-lighthouse/",
+      "https://www.philippinebeaches.org/?p=8114",
+      "https://www.windowseat.ph/?p=627317",
+      "https://www.nomadicexperiences.com/2025/04/how-catanduanes-earned-its-place-among.html",
+      "https://www.rappler.com/life-and-style/travel/ph-travel/165879-catanduanes-bicol-travel-guide",
+      "https://www.rappler.com/life-and-style/best-eats/226713-catanduanes-dishes-treats-delicacies"
+    ]
+  },
+  {
+    "psgc": "052004000",
+    "town": "Caramoran",
+    "province": "Catanduanes",
+    "thin": false,
+    "lede": "Caramoran is the largest town in Catanduanes by land area, on the island's northwest coast facing the Maqueda Channel. It is the jump-off for the Palumbanes, three islands of white sand and clear water about 45 minutes offshore.",
+    "summary": [
+      "Vans and buses from Virac take about 2 to 3 hours; most leave in the morning, so check the last trip back.",
+      "Boats to the Palumbanes leave from the port at Barangay Baybay and from Toytoy Beach; register at the tourism office near the port before island hopping.",
+      "The islands have almost no facilities, so bring food and water or arrange a meal through your boatman or resort.",
+      "Hitoma Lake, on the road in from Virac, makes a good lunch stop.",
+      "Do not confuse it with Caramoan in Camarines Sur, the peninsula across the channel."
+    ],
+    "why": "The Palumbanes have white sand, clear water and few visitors, with one small community, a lighthouse on a hill and beaches you may have to yourselves. The ride there, through farmland and past Hitoma Lake, shows a side of Catanduanes that most Virac-and-Puraran trips skip.",
+    "when": "March to May is the time to go, when the channel is calmest for the crossing. Avoid the northeast monsoon months from about October to January, when the north gets the heaviest rain and rough seas.",
+    "where_to_base": "A small beach resort facing the islands, Coco Beach Resort, has long been the main place to stay and can help arrange boats; otherwise it is a long day trip from Virac.",
+    "who": "Island hoppers and travelers who want empty beaches more than amenities.",
+    "spots": [
+      {
+        "name": "Palumbanes Islands",
+        "type": "island",
+        "desc": "A group of three islands about 13 km off Caramoran: Parongpong, the largest, with a small community; Tignob, a narrow islet with beaches on both sides; and Calabagio, rocky and hilly with no beach. Typhoons and past reef damage have hurt some corals, and the local government has added artificial reefs and fishing rules to help them recover.",
+        "tip": "Hire a boat at the port in Barangay Baybay or at Toytoy Beach for the 45-minute crossing, and go only in calm weather.",
+        "photo_query": "Palumbanes Islands Caramoran Catanduanes"
+      },
+      {
+        "name": "Bitaog Beach, Parongpong Island",
+        "type": "beach",
+        "desc": "The main beach on Parongpong, also spelled Porongpong or Parompong, a sloping white-sand shore with clear water. A lighthouse stands on the hill above, overlooking all three islands.",
+        "tip": "Groups often have a boodle-fight lunch here, so ask your boatman to arrange food before leaving the mainland.",
+        "photo_query": "Bitaog Beach Palumbanes Catanduanes"
+      },
+      {
+        "name": "Tignob Island",
+        "type": "island",
+        "desc": "A bone-shaped islet with stretches of grainy sand along both sides and only a few huts in the middle. The water is clear, though typhoons have damaged some of the coral.",
+        "tip": "There is no shade or store, so bring a hat, water and a bag to carry out your trash.",
+        "photo_query": "Tignob Island Palumbanes Catanduanes"
+      },
+      {
+        "name": "Toytoy Beach",
+        "type": "beach",
+        "desc": "A long white-sand beach with clear water, where the Palumbanes are visible on the horizon. Divers have used the area for open-water dives, and it is the usual jump-off for the islands.",
+        "tip": "Spend the late afternoon here after your boat trip, when the day boats are back.",
+        "photo_query": "Toytoy Beach Caramoran Catanduanes"
+      },
+      {
+        "name": "Hitoma Lake",
+        "type": "lake",
+        "desc": "A calm lake in the Hitoma area, with bamboo cottages and rafts where the community serves meals to visitors. Hitoma's seven barangays also grow sugbo, the tiger grass used for brooms.",
+        "tip": "It is roughly halfway between Virac and Caramoran's poblacion, so arrange a meal ahead and stop on the way north.",
+        "photo_query": "Hitoma Lake Caramoran Catanduanes"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Seafood boodle fight",
+        "desc": "Grilled fish and seafood laid out on leaves and eaten by hand, the usual lunch on a Palumbanes boat trip.",
+        "where": "Arranged through your boatman or resort and eaten on Bitaog Beach"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of St. John the Baptist",
+        "when": "June 24",
+        "desc": "The town fiesta honors Caramoran's patron, venerated here since the first Spanish missionaries set up a parish at Napacahan."
+      },
+      {
+        "name": "Sugbo Festival",
+        "when": "May",
+        "desc": "Celebrated by the seven barangays of Hitoma during their fiesta, it showcases sugbo or tiger grass and the brooms and crafts made from it."
+      }
+    ],
+    "history": {
+      "heading": "A town moved away from the raiders",
+      "body": "Spanish missionaries first set up a parish at Napacahan, a sitio of Tubli, but repeated Moro raids in the 17th and 18th centuries pushed the town to its present site, where barrier reefs kept raiders' boats from landing. Caramoran was founded as a town in 1676, and its name is said to come either from cara, turtle shell, as with Caramoan across the channel, or from namo, a wild root crop that grows here.\n\nIn 1906 it was merged into Pandan, and it took until August 29, 1948, when President Elpidio Quirino signed Republic Act No. 159, for Caramoran to become a separate town again.",
+      "source": "https://en.wikipedia.org/wiki/Caramoran"
+    },
+    "getting_there": {
+      "intro": "Caramoran is about 86 km by road from Virac, on the northwest coast of the island.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van or bus from Virac",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Vans and buses bound for Caramoran or Pandan leave Virac from early morning and leave when full; get off at Barangay Baybay for the port."
+        },
+        {
+          "icon": "boat",
+          "title": "By boat to the Palumbanes",
+          "subtitle": "about 45 minutes",
+          "detail": "Fishermen at the Baybay port and at Toytoy Beach take groups to the islands in outrigger boats."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion. For a stop at Hitoma Lake on the way, ride with a hired van or tricycle from Virac."
+    },
+    "local_tip": "Register at the tourism office near the port before island hopping, as required, and ask them to point you to a boatman.",
+    "faq": [
+      {
+        "question": "How do I get to the Palumbanes Islands?",
+        "answer": "Take a van or bus from Virac to Caramoran, 2 to 3 hours, and get off at Barangay Baybay. Register at the tourism office near the port and hire a boat for the 45-minute crossing."
+      },
+      {
+        "question": "Is Caramoran the same as Caramoan?",
+        "answer": "No. Caramoan is a town and peninsula in Camarines Sur across the Maqueda Channel. Caramoran is in Catanduanes."
+      },
+      {
+        "question": "How many days do I need for Caramoran?",
+        "answer": "Plan on one night. The ride from Virac takes most of a morning and the islands need a full day; Pandan is close enough to add the next day."
+      },
+      {
+        "question": "When is the best time for island hopping here?",
+        "answer": "March to May, when the sea is calmest. Boats do not sail in rough weather, so keep a spare day."
+      }
+    ],
+    "tags": ["Island hopping", "White sand", "Lake", "Offbeat"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Caramoran",
+      "https://en.wikipedia.org/wiki/Palumbanes",
+      "https://en.wikipedia.org/wiki/Catanduanes",
+      "https://www.ironwulf.net/2018/08/caramoran-palumbanes-islands-and-hitoma.html",
+      "https://www.taraletsanywhere.com/catanduanes-travel-guide",
+      "https://www.traveling-up.com/travel-guide-catanduanes",
+      "https://www.nomadicexperiences.com/2025/04/how-catanduanes-earned-its-place-among.html",
+      "https://jontotheworld.com/festivals-in-catanduanes/",
+      "https://beachanatic.blogspot.com/2023/04/churches-of-catanduanes-diocese-of-virac.html"
+    ]
+  },
+  {
+    "psgc": "052005000",
+    "town": "Gigmoto",
+    "province": "Catanduanes",
+    "thin": true,
+    "lede": "Gigmoto is a small farming and fishing town on the east coast just north of Baras, the least populated town in Catanduanes. Most visitors come for its waterfalls, Nahulugan and Dororian, usually as a side trip from Puraran.",
+    "summary": [
+      "Gigmoto is about 51 km from Virac, roughly 2 hours by jeepney or van through Bato and Baras.",
+      "Nahulugan Falls, in Barangay San Pedro, has three tiers, pools and cottages; the road in is bumpy.",
+      "Most travelers stay at Puraran in Baras or in Virac and visit Gigmoto for the day.",
+      "The Umasilhag Festival, the town's thanksgiving, falls on May 14 and 15."
+    ],
+    "why": "Nahulugan Falls rarely gets crowded because it is the farthest from Virac of the island's three best-known waterfalls, and its three tiers and pools reward the rough ride. The forests around Gigmoto are also where researchers have recorded some of the frogs and insects found only on Catanduanes and nearby Luzon.",
+    "when": "Go from March to May, when the roads are drier. Rain falls year-round and is heaviest from October to December, when the access roads are at their worst.",
+    "where_to_base": "Stay at Puraran in Baras, the nearest beach resorts, or in Virac, and visit Gigmoto as a day trip.",
+    "who": "Waterfall lovers and surfers at Puraran looking for a half-day trip.",
+    "spots": [
+      {
+        "name": "Nahulugan Falls",
+        "type": "waterfall",
+        "desc": "A three-tiered falls in Barangay San Pedro with pools at its base and cottages for resting. Local legend says it was named after a man and his carabao who fell while crossing the ridge.",
+        "tip": "Hire a tricycle or habal-habal for the bumpy road in; in the past visitors also came by banca from Puraran.",
+        "photo_query": "Nahulugan Falls Gigmoto Catanduanes"
+      },
+      {
+        "name": "Dororian Falls",
+        "type": "waterfall",
+        "desc": "A falls set in thick vegetation that still holds plenty of wildlife. The town has partly developed it with sheds and picnic areas, which makes it easier for families than Nahulugan.",
+        "tip": "Bring your own food, and ask in the poblacion for a habal-habal driver who knows the road.",
+        "photo_query": "Dororian Falls Gigmoto Catanduanes"
+      },
+      {
+        "name": "Green Lagoon, Biong",
+        "type": "other",
+        "desc": "A small natural pool at the edge of Biong beach, reached by crossing the shore and climbing a rocky trail, with waves breaking against the cliffs close by. In summer a second pool, the Blue Lagoon, can be seen across from it.",
+        "tip": "Not every guide knows the way, so confirm before you go, and keep off the rocks when the swell is big.",
+        "photo_query": "Green Lagoon Biong Gigmoto Catanduanes"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Ginataang snails",
+        "desc": "Edible land snails cooked in coconut milk with chili, or served sizzling, an earthy Catanduanes dish."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Umasilhag Festival",
+        "when": "May 14 to 15",
+        "desc": "Gigmoto's festival of merrymaking and thanksgiving for the harvest of rice, abaca and the sea, held around the feast of its patron, St. Isidore the Farmer."
+      }
+    ],
+    "history": {
+      "heading": "Named for a lovers' overnight stop",
+      "body": "The name is traced to himbot, a Bicol word for just in time, from the story of a young man from Baras who stopped here overnight on his way to court a woman in Viga, and stopped again with her on the way home. Himbotan became Higmoto, and the H was later changed to G.\n\nThe first families to settle came from Baras, and Gigmoto grew into its biggest barrio. It became a separate town in 1951, when its first officials were appointed on June 15 under a bill authored by Congressman Severiano de Leon.",
+      "source": "https://en.wikipedia.org/wiki/Gigmoto"
+    },
+    "getting_there": {
+      "intro": "Gigmoto is about 51 km from Virac, past Bato and Baras on the east coast road.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney or van from Virac",
+          "subtitle": "about 2 hours",
+          "detail": "Vans and jeepneys bound for Gigmoto leave from the Virac port area and pass the Puraran turnoff on the way."
+        }
+      ],
+      "footer": "Tricycles and habal-habal are the only rides to the falls; arrange your return trip before you go, since few vehicles pass."
+    },
+    "local_tip": "Pair Gigmoto with Puraran: catch an early van from Virac, see Nahulugan Falls in the morning and spend the afternoon and night on the beach in Baras.",
+    "faq": [
+      {
+        "question": "How do I get to Nahulugan Falls?",
+        "answer": "Take a van or jeepney from Virac to Gigmoto, about 2 hours, then hire a tricycle or habal-habal to Barangay San Pedro. The road is bumpy."
+      },
+      {
+        "question": "Can I visit Gigmoto from Puraran?",
+        "answer": "Yes. Gigmoto is the next town north of Baras, so the falls make an easy half-day trip from the Puraran resorts."
+      },
+      {
+        "question": "When is Gigmoto's festival?",
+        "answer": "The Umasilhag Festival is held on May 14 and 15, around the feast of St. Isidore the Farmer."
+      }
+    ],
+    "tags": ["Waterfalls", "Lagoon", "Day trip", "Forest"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gigmoto",
+      "https://en.wikipedia.org/wiki/Catanduanes",
+      "https://triptheislands.com/?p=10702",
+      "https://www.rappler.com/life-and-style/travel/ph-travel/165879-catanduanes-bicol-travel-guide",
+      "https://www.rappler.com/life-and-style/best-eats/226713-catanduanes-dishes-treats-delicacies",
+      "https://www.windowseat.ph/?p=627317",
+      "https://www.taraletsanywhere.com/catanduanes-travel-guide",
+      "https://beachanatic.blogspot.com/2023/04/churches-of-catanduanes-diocese-of-virac.html"
+    ]
+  },
+  {
+    "psgc": "052006000",
+    "town": "Pandan",
+    "province": "Catanduanes",
+    "thin": false,
+    "lede": "Pandan is the northernmost town of Catanduanes, two to three hours by van from Virac, where open grassy hills roll down to Pacific cliffs. Cagnipa Rolling Hills, the Tuwad-Tuwadan lagoon below them and Hiyop Highlands are the reasons to make the trip.",
+    "summary": [
+      "Vans from Virac leave hourly or when full in the morning; return vans start early and thin out by midday.",
+      "Register at the municipal office and hire a local guide, since most sites are on unsigned roads or reached by boat.",
+      "Cagnipa can be reached by boat from Carangyan Beach in about 30 minutes, or by motorbike from the poblacion and a 10-minute walk.",
+      "When the Pacific swell is big, waves wash into Tuwad-Tuwadan and boats may not go out.",
+      "Mobile signal and food options are limited outside the poblacion."
+    ],
+    "why": "Pandan's hills are open pasture where cows and carabaos graze above the sea, with coves below that rarely see anyone. The poblacion has an 1874 church, and the town is the hometown of Cardinal Jose T. Sanchez and several of the province's early leaders.",
+    "when": "March to May gives the best chance of calm seas and clear skies. The northeast monsoon brings wind, rain and rough water from about October to January; the Dinahit Festival falls in April.",
+    "where_to_base": "Carangyan Beach Resort, on a golden-sand cove in a coconut grove, is the usual base and can arrange trips to Cagnipa. Simple lodges in the poblacion are the other option.",
+    "who": "Hikers, photographers and campers who do not mind long rides and basic facilities.",
+    "spots": [
+      {
+        "name": "Cagnipa Rolling Hills",
+        "type": "viewpoint",
+        "desc": "Wide grassy slopes in the Balagñonan area that roll down to jagged rocks and sheer cliffs, with cows and carabaos grazing and small coves such as Cagnipa Cove and Muraw Beach below. There are no structures and no shade.",
+        "tip": "Take a boat from Carangyan Beach (about 30 minutes) or ride about 20 minutes from the poblacion and walk the last 10 minutes; late afternoon gives the best light.",
+        "photo_query": "Cagnipa Rolling Hills Pandan Catanduanes"
+      },
+      {
+        "name": "Tuwad-Tuwadan Lagoon",
+        "type": "other",
+        "desc": "A tidal pool below the western cliff of Cagnipa, enclosed by jagged rock and reached by a steep concrete stairway. On calm days the water is clear blue and deep enough for low jumps, and small fish nibble at your feet.",
+        "tip": "Go only when the sea is calm; in big swells waves pour into the pool, and the steps and rocks are slippery.",
+        "photo_query": "Tuwad-Tuwadan Lagoon Pandan Catanduanes"
+      },
+      {
+        "name": "Hiyop Highlands",
+        "type": "viewpoint",
+        "desc": "Treeless pasture on one of the highest points in Pandan, about 8 km from the town center, looking over the coastline and the Pacific. Visitors come for sunrise, sunset and stargazing, and some camp overnight.",
+        "tip": "The road up is rough and the wind is cold and strong, so bring a jacket; some travelers find it less striking than Cagnipa, so see Cagnipa first if time is short.",
+        "photo_query": "Hiyop Highlands Pandan Catanduanes"
+      },
+      {
+        "name": "Carangyan Beach",
+        "type": "beach",
+        "desc": "A quiet golden-sand cove west of the poblacion, set in a coconut grove with islets offshore. A beach resort here has rooms and cottages and serves seafood.",
+        "tip": "It is a short boat ride from Pandan and the easiest jump-off for Cagnipa by sea.",
+        "photo_query": "Carangyan Beach Pandan Catanduanes"
+      },
+      {
+        "name": "St. Ignatius of Loyola Parish Church",
+        "type": "church",
+        "desc": "Pandan's church was built in 1874, lost its roof to a town fire in 1920 and to typhoons in 1940 and 1947, and was fully repaired by 1953. The town's Spanish-era Catholic cemetery still keeps a few pieces of its old walls.",
+        "tip": "It is in the poblacion, an easy stop before or after the hills.",
+        "photo_query": "Pandan Church Catanduanes"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Laing with crayfish",
+        "desc": "Taro leaves simmered in coconut milk, here cooked with freshwater crayfish; Catanduanes versions of Bicol dishes tend to be milder than on the mainland.",
+        "where": "Delicia's Farm, a farm restaurant in Pandan"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Dinahit Festival",
+        "when": "April, after Easter",
+        "desc": "Named after the dinahit, the sailing vessel the town's Austronesian ancestors are said to have arrived in, it features a regatta of native boats, a carabao race and a farm and trade fair."
+      }
+    ],
+    "history": {
+      "heading": "A town hedged in with pandan",
+      "body": "Pandan's first site was about two kilometers south of today's poblacion. The people moved to the shore for the fishing, and to defend it from Moro raids they planted pandan shrubs close together around the settlement; the Spaniards named the town after the plants. Its church dates from 1874.\n\nPandan is the hometown of Senator Jose O. Vera, Cardinal Jose T. Sanchez and several governors and congressmen, among them Pedro Vera, who had the town's dike, post office and lighthouse built after he became the province's representative in 1928. The town also has its own variant of Bikol, Northern Catanduanes Bikol.",
+      "source": "https://en.wikipedia.org/wiki/Pandan,_Catanduanes"
+    },
+    "getting_there": {
+      "intro": "Pandan is at the northern tip of the island, about 107 km by road from Virac.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van from Virac",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Vans to Pandan leave Virac in the morning, hourly or when full, and pass through Caramoran. Book your return trip early, since the last vans back leave around midday."
+        },
+        {
+          "icon": "boat",
+          "title": "By boat to Cagnipa",
+          "subtitle": "about 30 minutes",
+          "detail": "Outrigger boats from Carangyan Beach follow the coast west to Cagnipa, faster than the land route."
+        }
+      ],
+      "footer": "Vans and jeepneys also meet the ferries at San Andres Port and go north to Pandan. In town, hire a tricycle or a motorbike with a guide for Hiyop and Cagnipa."
+    },
+    "local_tip": "Book your van back to Virac the day before; the last trips leave around midday, and missing them means another night up north.",
+    "faq": [
+      {
+        "question": "How far is Pandan from Virac?",
+        "answer": "About 107 km, or 2 to 3 hours by van. Vans leave Virac in the morning, and the last ones back leave around midday."
+      },
+      {
+        "question": "How do I get to Cagnipa Rolling Hills?",
+        "answer": "Either by boat from Carangyan Beach, about 30 minutes, or by motorbike from the poblacion, about 20 minutes plus a 10-minute walk."
+      },
+      {
+        "question": "Is it safe to swim at Tuwad-Tuwadan Lagoon?",
+        "answer": "On calm days, yes, with care on the steep steps. When the sea is rough, waves wash into the pool and it should be avoided."
+      },
+      {
+        "question": "How many days should I spend in Pandan?",
+        "answer": "Two days and one night covers Cagnipa, Tuwad-Tuwadan, Hiyop and Carangyan without rushing the long ride."
+      }
+    ],
+    "tags": ["Rolling hills", "Lagoon", "Camping", "Coves", "Heritage church"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pandan,_Catanduanes",
+      "https://en.wikipedia.org/wiki/Catanduanes",
+      "https://www.ironwulf.net/2018/08/pandan-catanduanes-tuwad-tuwadan-blue.html",
+      "https://transitpinas.com/unlocking-the-last-frontier-pandan-catanduanes/",
+      "https://www.windowseat.ph/?p=627317",
+      "https://jontotheworld.com/best-catanduanes-tourist-spots/",
+      "https://www.traveling-up.com/travel-guide-catanduanes",
+      "https://www.taraletsanywhere.com/catanduanes-travel-guide",
+      "https://www.nomadicexperiences.com/2025/04/how-catanduanes-earned-its-place-among.html",
+      "https://jontotheworld.com/festivals-in-catanduanes/",
+      "https://beachanatic.blogspot.com/2023/04/churches-of-catanduanes-diocese-of-virac.html"
+    ]
+  },
+  {
+    "psgc": "052007000",
+    "town": "Panganiban",
+    "province": "Catanduanes",
+    "thin": true,
+    "lede": "Panganiban, also known by its old name Payo, is a small town on the northeast coast between Viga and Bagamanoc, known across the island for its mud crabs, called kinis. Visitors come for crab, a boat ride to Lolong Point Lighthouse and the town's abaca weavers.",
+    "summary": [
+      "Panganiban is about 55 km north of Virac and only about 5 km from both Viga and Bagamanoc, so it pairs well with either.",
+      "Kinis, the town's hard-shell mud crab, comes from its fishponds and mangroves; the Kinis Festival is held on July 25.",
+      "Lolong Point Lighthouse on Panay Island is about 30 minutes by boat plus a short, sunny hike; arrange it with the municipal tourism office.",
+      "Local weavers are being trained at an abaca weaving center in Barangay Mabini supported by the HABI textile council; ask ahead before visiting.",
+      "Typhoon Uwan damaged homes here in late 2025, so check conditions before you go."
+    ],
+    "why": "Panganiban is the place on the island to eat crab, from the ponds and mangroves that made it known as the crab capital of Catanduanes. The boat ride to Lolong Point adds a lighthouse with a 360-degree view of Panay Island and the Pacific.",
+    "when": "March to May is best for the boat ride to Lolong Point. The Kinis Festival on July 25 falls in typhoon season, so watch the forecast if you plan around it.",
+    "where_to_base": "Most visitors come on a day trip from Virac, about 2 hours away, and combine Panganiban with Viga or Bagamanoc.",
+    "who": "Seafood lovers, craft buyers and travelers working through the quieter northeastern towns.",
+    "spots": [
+      {
+        "name": "Lolong Point Lighthouse",
+        "type": "viewpoint",
+        "desc": "A lighthouse at the tip of Panay Island, the island off Panganiban and Bagamanoc, with a 360-degree view of the island and the Pacific. Kumagat Beach nearby is a place to rest before or after the climb.",
+        "tip": "Coordinate with the municipal tourism office for the boat, about 30 minutes each way, and bring sunscreen for the short hike, which is exposed to the sun.",
+        "photo_query": "Lolong Point Lighthouse Panganiban Catanduanes"
+      },
+      {
+        "name": "Taprang-taprang Falls",
+        "type": "waterfall",
+        "desc": "A forest waterfall with very clear water, far enough off the main road that few people visit.",
+        "tip": "Directions are not well documented, so ask the municipal tourism office for a guide before going.",
+        "photo_query": "Taprang-taprang Falls Panganiban Catanduanes"
+      },
+      {
+        "name": "Panganiban abaca weavers",
+        "type": "other",
+        "desc": "Women in Panganiban, many from families who harvest abaca, weave cloth on handlooms, including abaca-cotton blends, and the HABI Philippine Textile Council has been building a weaving center for them in Barangay Mabini. It is a chance to see the island's signature fiber turned into textiles.",
+        "tip": "The center was still under construction in late 2025, so contact the municipal tourism office before going to see the weavers or buy their cloth.",
+        "photo_query": "Panganiban Catanduanes abaca weaving"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Kinis",
+        "desc": "Hard-shell mud crab from the town's fishponds and wide mangroves, the catch that made Panganiban the crab town of Catanduanes. It is steamed or cooked in coconut milk with ginger.",
+        "where": "Ask at eateries in town, or come during the Kinis Festival, when crab is served in quantity"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Kinis Festival",
+        "when": "July 25",
+        "desc": "Panganiban's crab festival, held on the feast of its patron, St. James the Greater, with a float parade, street dancing in crab costumes and plenty of steamed crab."
+      }
+    ],
+    "history": {
+      "heading": "Payo or Panganiban",
+      "body": "According to legend, the early settlers chose a tribal chief they called Payo, possibly their word for headman, and the town carried that name for centuries. On January 1, 1921, Governor General Francis Burton Harrison separated it from Viga and named it Panganiban, in honor of the propagandist José María Panganiban.\n\nThe name went back to Payo in 1957 and was changed to Panganiban again in 1959. In 1950 several of its barrios, including some on Panay Island, were split off to form the new town of Bagamanoc.",
+      "source": "https://en.wikipedia.org/wiki/Panganiban,_Catanduanes"
+    },
+    "getting_there": {
+      "intro": "Panganiban is about 55 km north of Virac on the east coast road, between Viga and Bagamanoc.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van or jeepney from Virac",
+          "subtitle": "about 2 hours",
+          "detail": "Vans and jeepneys bound for Viga, Panganiban and Bagamanoc leave Virac in the morning."
+        },
+        {
+          "icon": "boat",
+          "title": "By boat to Lolong Point",
+          "subtitle": "about 30 minutes",
+          "detail": "Boats to the tip of Panay Island are arranged through the municipal tourism office."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion and the short hops to Viga and Bagamanoc, each about 5 km away."
+    },
+    "local_tip": "Pair Panganiban with Bagamanoc, 5 km away: both towns run boat trips to Panay Island, where Lolong Point Lighthouse and the old LORAN station stand.",
+    "faq": [
+      {
+        "question": "What is kinis?",
+        "answer": "Kinis is the local name for Panganiban's hard-shell mud crab, raised in fishponds and caught in the mangroves. It stars in the Kinis Festival every July 25."
+      },
+      {
+        "question": "How do I visit Lolong Point Lighthouse?",
+        "answer": "Arrange a boat through the municipal tourism office. The ride is about 30 minutes, followed by a short hike with little shade."
+      },
+      {
+        "question": "Is Panganiban worth a day trip from Virac?",
+        "answer": "Yes if you combine it with Viga or Bagamanoc, each about 5 km away. On its own, it is mostly a stop for crab and the lighthouse."
+      }
+    ],
+    "tags": ["Mud crab", "Lighthouse", "Abaca weaving", "Offbeat"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Panganiban,_Catanduanes",
+      "https://en.wikipedia.org/wiki/Catanduanes",
+      "https://www.ironwulf.net/2026/08/isla-bisikleta-catanduanes.html",
+      "https://jontotheworld.com/best-catanduanes-tourist-spots/",
+      "https://jontotheworld.com/festivals-in-catanduanes/",
+      "https://businessmirror.com.ph/a-journey-through-the-happy-island-of-catanduanes/",
+      "https://www.habiphilippinetextilecouncil.com/blogs/habi-highlights/threads-of-resilience-in-panganiban-catanduanes",
+      "https://ptri.dost.gov.ph/9-transparency-seal/643-18-catandunganons-complete-five-day-handlooom-weaving-training",
+      "https://www.traveling-up.com/travel-guide-catanduanes",
+      "https://beachanatic.blogspot.com/2023/04/churches-of-catanduanes-diocese-of-virac.html"
+    ]
+  },
+  {
+    "psgc": "052008000",
+    "town": "San Andres",
+    "province": "Catanduanes",
+    "thin": false,
+    "lede": "San Andres, also known by its old name Calolbon, is the southwest port town where most RoRo ferries from Tabaco land, about 18 km from Virac. It has Luyang Cave, the Batong Paloway shrine and boats across the channel to the Caramoan islands.",
+    "summary": [
+      "Regina Shipping Lines' RoRo ferries cross from Tabaco to San Andres in about 3 hours, several times a day.",
+      "Jeepneys and vans meet the ferries for Virac and the northern towns.",
+      "Luyang Cave in Barangay Lictin is right off the Virac to San Andres highway; bring a flashlight.",
+      "Mass is said every Friday afternoon at the Batong Paloway shrine, and young pilgrims walk there on Maundy Thursday.",
+      "Fishermen's boats from the Codon area cross to the Caramoan islands of Camarines Sur in about 30 to 40 minutes in calm weather."
+    ],
+    "why": "San Andres is where the island's stories of Moro raids and popular devotion are easiest to see, in a cave where villagers died hiding from raiders and a chapel built around a stone said to bear the Virgin's face. It is also the shortest ferry crossing from mainland Bicol and a back door to the Caramoan islands.",
+    "when": "Holy Week is the busiest time, with the Kalbaryo reenactment and pilgrims at Batong Paloway, so book ferries early. Otherwise, March to May has the calmest crossings.",
+    "where_to_base": "Most travelers pass through on the way to Virac, about 30 minutes away, where there are more hotels; San Andres works as a short stop between the ferry and the capital.",
+    "who": "Ferry travelers, pilgrims and anyone heading on to Caramoan by boat.",
+    "spots": [
+      {
+        "name": "Luyang Cave Park",
+        "type": "cave",
+        "desc": "A limestone cave in Barangay Lictin where, by local accounts, villagers from Binanwahan hid from Moro slave raiders, sealed the entrance with branches and chili plants, and died when the smoke from the fire blew back inside. A cemented path leads past a small altar, and a Mass is said every year for the dead.",
+        "tip": "It is along the main road between Virac and San Andres, where the road dips at a bend, up a flight of steps from the road; bring a flashlight for the dark passage.",
+        "photo_query": "Luyang Cave San Andres Catanduanes"
+      },
+      {
+        "name": "Our Lady of Sorrows Shrine, Batong Paloway",
+        "type": "church",
+        "desc": "A chapel in Barangay Batong Paloway built around a thumbnail-sized river stone said to show the face of the Virgin Mary, which devotees believe has grown over the years. It draws pilgrims from around the province.",
+        "tip": "Visit on a Friday afternoon, when Mass is said, or join the Maundy Thursday pilgrimage walk during Holy Week.",
+        "photo_query": "Batong Paloway Shrine San Andres Catanduanes"
+      },
+      {
+        "name": "Calolbon Abaca Crafts",
+        "type": "other",
+        "desc": "A San Andres workshop that keeps local abaca weaving alive, turning the fiber into rugs, carpets, baskets, chairs, table runners and pouches.",
+        "tip": "Message ahead before visiting, and buy directly from the makers.",
+        "photo_query": "Calolbon abaca crafts San Andres Catanduanes"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Kinilaw na tanigue",
+        "desc": "Fresh tanigue marinated in vinegar and coconut milk with onion, garlic, ginger and chili, the Catanduanes way with kinilaw in coconut country."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Kalbaryo",
+        "when": "Holy Week (Holy Wednesday and Good Friday)",
+        "desc": "A reenactment of Christ's way of the cross staged in San Andres during Holy Week."
+      },
+      {
+        "name": "Buruniyogan Festival",
+        "when": "April (confirm the date locally)",
+        "desc": "From burunyog, an old Bikol word for being united, and niyog, coconut, the festival celebrates the coconut and what the town makes from it."
+      }
+    ],
+    "history": {
+      "heading": "Calolbon, the name that stayed",
+      "body": "The town was long known as Calolbon, and records list Juan Gazang as its first known leader, from 1798 to 1806. It was founded in 1853 and placed under St. Andrew the Apostle, a patron chosen by its parish priest because most residents were fishermen.\n\nRepublic Act No. 3948, approved on June 18, 1964, renamed the town San Andres. Many residents objected because no referendum was held, and Calolbon is still used locally, including in the name of the town's abaca crafts.",
+      "source": "https://en.wikipedia.org/wiki/San_Andres,_Catanduanes"
+    },
+    "getting_there": {
+      "intro": "San Andres is on the southwest coast about 18 km west of Virac, and its port is the main RoRo landing for ferries from Tabaco, Albay.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By RoRo ferry from Tabaco",
+          "subtitle": "about 3 hours",
+          "detail": "Regina Shipping Lines runs several trips a day between Tabaco Port and San Andres, carrying passengers and vehicles."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney or van from Virac",
+          "subtitle": "about 30 minutes",
+          "detail": "Jeepneys and vans link the San Andres port and poblacion with Virac, and some continue north to Caramoran and Pandan."
+        },
+        {
+          "icon": "boat",
+          "title": "By boat to Caramoan",
+          "subtitle": "about 30 to 40 minutes",
+          "detail": "Fishermen near the Codon port take groups across the channel to the Caramoan islands in Camarines Sur when the sea is calm; arrange the boat ahead."
+        }
+      ],
+      "footer": "Tricycles go from the poblacion to Luyang Cave and Batong Paloway."
+    },
+    "local_tip": "If you arrive on a morning ferry, see Luyang Cave on the way to Virac; it is right beside the highway, so ask your driver to stop for half an hour.",
+    "faq": [
+      {
+        "question": "Should I take the ferry to San Andres or to Virac?",
+        "answer": "The RoRo to San Andres is shorter, about 3 hours, and runs more often. The boats to Virac take about 4 hours but put you in the capital."
+      },
+      {
+        "question": "What happened at Luyang Cave?",
+        "answer": "By local accounts, villagers hiding from Moro raiders centuries ago died inside when the smoke from the fire meant to seal the entrance blew back into the cave. A Mass is held there every year."
+      },
+      {
+        "question": "Can I go to Caramoan from San Andres?",
+        "answer": "Yes. Boats from the Codon area cross to the Caramoan islands in about 30 to 40 minutes in calm weather. Arrange it with local boatmen in advance."
+      },
+      {
+        "question": "When is the Batong Paloway shrine busiest?",
+        "answer": "On Fridays, when an afternoon Mass is held, and in Holy Week, especially on Maundy Thursday."
+      }
+    ],
+    "tags": ["Ferry gateway", "Cave", "Pilgrimage", "Abaca crafts", "Caramoan"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Andres,_Catanduanes",
+      "https://en.wikipedia.org/wiki/Catanduanes",
+      "https://langyaw.com/2016/06/23/tragic-history-luyang-cave-catanduanes",
+      "https://bengoeswhere.com/2018/05/08/catanduanes/",
+      "https://www.nomadicexperiences.com/2025/04/how-catanduanes-earned-its-place-among.html",
+      "https://dateline-ibalon.com/2025/06/the-ports-of-tabaco-san-andres-and-virac-maritime-gateways-in-albay-and-catanduanes/",
+      "https://www.traveling-up.com/travel-guide-catanduanes",
+      "https://www.pinoyadventurista.com/2012/07/caramoan-via-catanduanes.html",
+      "https://www.philatlas.com/luzon/r05/catanduanes/san-andres.html",
+      "https://www.rappler.com/life-and-style/best-eats/226713-catanduanes-dishes-treats-delicacies",
+      "https://jontotheworld.com/festivals-in-catanduanes/"
+    ]
+  },
+  {
+    "psgc": "052009000",
+    "town": "San Miguel",
+    "province": "Catanduanes",
+    "thin": true,
+    "lede": "San Miguel is the only landlocked town in Catanduanes, a farming town in the hills about 12 km from Virac. Its draw is the San Miguel River, the island's largest freshwater stream, where a river park runs tubing and kayaking.",
+    "summary": [
+      "San Miguel is about 12 km from Virac, a short jeepney or tricycle ride.",
+      "San Miguel River Park is in Barangay Kilikilihan, with tubing and kayaking on a calm stretch of river.",
+      "There is no beach here; this is the inland, river side of the island.",
+      "It became a town separate from Bato in 1952."
+    ],
+    "why": "San Miguel offers what the coast does not: a long, cool river you can float down on a tube, close enough to Virac for half a day. It is a change of pace after a few days of beaches.",
+    "when": "March to May, when the river is usually lower and calmer. Stay out of the water after heavy rain, when the river can rise.",
+    "where_to_base": "Stay in Virac, about 12 km away, and visit as a half-day trip.",
+    "who": "Families and groups who want an easy river activity near Virac.",
+    "spots": [
+      {
+        "name": "San Miguel River Park",
+        "type": "river",
+        "desc": "A river park in Barangay Kilikilihan on the San Miguel River, which runs from the middle of the island toward the south. Visitors float down a flat stretch on inner tubes or paddle kayaks.",
+        "tip": "Wear the life vest, and check that the park is open before going, especially after a typhoon.",
+        "photo_query": "San Miguel River Park Catanduanes"
+      },
+      {
+        "name": "Solong Falls",
+        "type": "waterfall",
+        "desc": "A small waterfall surrounded by trees in Barangay Solong, one of a few falls in the town.",
+        "tip": "Few visitors write about it, so ask at the municipal hall about the trail and water level before going.",
+        "photo_query": "Solong Falls San Miguel Catanduanes"
+      },
+      {
+        "name": "St. Michael the Archangel Parish Church",
+        "type": "church",
+        "desc": "The town's parish, dedicated to St. Michael, dates from the early 1950s, around the time San Miguel became its own town. It stands in the small poblacion.",
+        "tip": "Stop briefly on the way to or from the river park.",
+        "photo_query": "San Miguel Church Catanduanes"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Sinalpungan",
+        "desc": "Carabao tripe sautéed with plenty of onions, a Catanduanes pulutan that is chewier and stronger-tasting than isaw."
+      }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "Bato's hill country becomes a town",
+      "body": "San Miguel was part of Bato, first settled by upland groups pushed into its valley when the Spaniards arrived. It sits in the middle of the island, bordered by Caramoran, Baras, Gigmoto, Virac and Bato, the only town in Catanduanes without a coastline.\n\nPresident Elpidio Quirino made it a separate municipality through Executive Order No. 803 on August 23, 1952, with twelve barangays, and Toribio Taopa became its first mayor.",
+      "source": "https://en.wikipedia.org/wiki/San_Miguel,_Catanduanes"
+    },
+    "getting_there": {
+      "intro": "San Miguel is about 12 km inland from Virac.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney or tricycle from Virac",
+          "subtitle": "about 30 minutes",
+          "detail": "Jeepneys run from Virac to the poblacion; for the river park, ask to be dropped at Kilikilihan or take a tricycle from town."
+        }
+      ],
+      "footer": "A tricycle hired in Virac is the simplest way to reach the river park and get back."
+    },
+    "local_tip": "Bring a change of clothes and a dry bag for your phone; you get wet even on the calm stretches.",
+    "faq": [
+      {
+        "question": "What can you do in San Miguel, Catanduanes?",
+        "answer": "Tubing and kayaking at San Miguel River Park in Barangay Kilikilihan, on the island's largest freshwater river. There are also a couple of small waterfalls."
+      },
+      {
+        "question": "How far is San Miguel from Virac?",
+        "answer": "About 12 km, or roughly 30 minutes by jeepney or tricycle."
+      },
+      {
+        "question": "Is San Miguel River Park good for kids?",
+        "answer": "The float is on a flat, calm stretch and life vests are worn. Children should be watched closely, and the river should be avoided after heavy rain."
+      }
+    ],
+    "tags": ["River tubing", "Kayaking", "Inland", "Day trip"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Miguel,_Catanduanes",
+      "https://en.wikipedia.org/wiki/Catanduanes",
+      "https://villagepipol.com/?p=204303",
+      "https://beachanatic.blogspot.com/2023/04/churches-of-catanduanes-diocese-of-virac.html",
+      "https://www.philatlas.com/luzon/r05/catanduanes/virac.html",
+      "https://villagepipol.com/?p=254070"
+    ]
+  },
+  {
+    "psgc": "052010000",
+    "town": "Viga",
+    "province": "Catanduanes",
+    "thin": true,
+    "lede": "Viga is the rice basket of Catanduanes, a farming town on a wide plain on the northeast side of the island, about 50 km from Virac. Travelers stop for the sea of clouds at Summit View Park on the way and the quiet shore of Soboc Cove.",
+    "summary": [
+      "Summit View Park is beside the highway about an hour from Virac; on good mornings it sits above a sea of clouds.",
+      "Soboc Cove has coppery sand, rocks and limestone cliffs, and snorkelers report coral offshore.",
+      "Viga's boatbuilders are known for the balakwitan, a wooden boat for fishing and transport.",
+      "The town fiesta for Our Lady of the Assumption on August 15 coincides with the Himuluan Festival.",
+      "Viga is about 5 km from Panganiban, so the northeast towns fit in one trip."
+    ],
+    "why": "Summit View Park puts a sea-of-clouds sunrise a few steps from the highway. Beyond it, Viga's rice paddies, nipa swamps and coves show the farming side of Catanduanes.",
+    "when": "Go from March to May for clearer mornings, and arrive before sunrise, since the clouds form at dawn. Rain is heaviest in November and December.",
+    "where_to_base": "Stay in Virac and leave before dawn for Summit View Park, then continue to Viga and the other northeast towns.",
+    "who": "Early risers, photographers and travelers looping through the northeast towns.",
+    "spots": [
+      {
+        "name": "Summit View Park",
+        "type": "viewpoint",
+        "desc": "A mountain viewpoint beside the highway to Viga, reached by a short flight of stairs. On a good morning the valleys below fill with a sea of clouds at sunrise.",
+        "tip": "Leave Virac about an hour before sunrise; there is a small entrance fee.",
+        "photo_query": "Summit View Park Viga Catanduanes"
+      },
+      {
+        "name": "Soboc Cove",
+        "type": "beach",
+        "desc": "A cove with coppery sand and scattered rocks, where fishermen spend their afternoons and limestone cliffs throw shade across the beach. Snorkelers have reported coral formations offshore, and the bay has long served as a safe anchorage for boats.",
+        "tip": "Come at low tide to see the ripple patterns on the sand, and bring your own water and snacks.",
+        "photo_query": "Soboc Cove Viga Catanduanes"
+      },
+      {
+        "name": "Our Lady of the Assumption Parish Church",
+        "type": "church",
+        "desc": "Viga's parish church serves one of the island's early Spanish-era settlements, where an Augustinian friar was the first priest. Its feast on August 15 is the town fiesta.",
+        "tip": "It is in the poblacion; visit before heading out to Soboc.",
+        "photo_query": "Viga Church Catanduanes"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Latik with brewed coffee",
+        "desc": "Green suman soaked in coconut syrup with a cup of freshly brewed coffee, a fitting breakfast after the sunrise at Summit View Park.",
+        "where": "Summit View Park, or bring latik from Virac"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Himuluan Festival",
+        "when": "August, around August 15",
+        "desc": "A harvest festival that acts out planting, harvesting, threshing and drying rice, and how Viga's farmers carry on through the amihan rains and floods; it coincides with the feast of Our Lady of the Assumption."
+      }
+    ],
+    "history": {
+      "heading": "From marviga to the rice basket",
+      "body": "The first settlers, said to be led by a man named Abines, fled inland from Moro raids to a place they called Oco before returning to the lowlands, where a giant gabi-like plant called marviga grew. Spaniards believed to be from Juan de Salcedo's expedition reached the area in the late 16th century, an Augustinian friar became its first priest, and the name was shortened to Viga.\n\nViga was a center of the guerrilla movement in World War II, with fighting at Banquerohan and Cabatangan. Panganiban was separated from it in 1921, and in 1951 its barrios of Sicmil and Sioron went to the new town of Gigmoto.",
+      "source": "https://en.wikipedia.org/wiki/Viga,_Catanduanes"
+    },
+    "getting_there": {
+      "intro": "Viga is about 50 km north of Virac by road, and Summit View Park is about an hour out of Virac on the way.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van or jeepney from Virac",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Vans and jeepneys to Viga, Panganiban and Bagamanoc leave Virac in the morning."
+        },
+        {
+          "icon": "car",
+          "title": "By hired tricycle or car for sunrise",
+          "subtitle": "about 1 hour to Summit View Park",
+          "detail": "For the sea of clouds you need your own ride before dawn, since public vans start later."
+        }
+      ],
+      "footer": "Tricycles run around the poblacion and out to Soboc, and Panganiban is only about 5 km away."
+    },
+    "local_tip": "Catch the sunrise at Summit View Park, visit Soboc Cove at low tide, and if you have time continue 5 km to Panganiban for kinis crab.",
+    "faq": [
+      {
+        "question": "When is the best time for the sea of clouds at Summit View Park?",
+        "answer": "At sunrise on clear mornings, most reliably from March to May. Arrive before dawn, since the clouds thin out once the sun is up."
+      },
+      {
+        "question": "How far is Summit View Park from Virac?",
+        "answer": "About an hour by road. It is beside the highway to Viga, and a short flight of stairs leads up to the viewpoint."
+      },
+      {
+        "question": "What is Viga known for?",
+        "answer": "Rice farming, which earned it a name as the province's rice granary, its wooden balakwitan boats, Summit View Park and Soboc Cove."
+      }
+    ],
+    "tags": ["Sea of clouds", "Coves", "Rice fields", "Sunrise"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Viga,_Catanduanes",
+      "https://en.wikipedia.org/wiki/Catanduanes",
+      "https://www.nomadicexperiences.com/2025/04/how-catanduanes-earned-its-place-among.html",
+      "https://jontotheworld.com/best-catanduanes-tourist-spots/",
+      "https://businessmirror.com.ph/a-journey-through-the-happy-island-of-catanduanes/",
+      "https://jontotheworld.com/festivals-in-catanduanes/",
+      "https://beachanatic.blogspot.com/2023/04/churches-of-catanduanes-diocese-of-virac.html",
+      "https://www.rappler.com/life-and-style/best-eats/226713-catanduanes-dishes-treats-delicacies"
+    ]
+  },
+  {
+    "psgc": "052011000",
+    "town": "Virac",
+    "province": "Catanduanes",
+    "thin": false,
+    "lede": "Virac is the capital of Catanduanes and the island's hub, with the only airport, a ferry port and most of the hotels. A string of coves along its coast, from Talisoy to Igang, is a short tricycle ride from the town center.",
+    "summary": [
+      "Virac Airport and Virac Port are both in town, so most trips around Catanduanes start and end here.",
+      "Vans, jeepneys and buses to the other ten towns leave from Virac; trips to the far north are mostly in the morning.",
+      "Batag, Talisoy, Mamangal and Igang are day-trip coves with cottages; Twin Rock in Igang is a resort that also takes day visitors.",
+      "Withdraw cash here before touring the island, since ATMs are scarce in the other towns.",
+      "Typhoons are most frequent from about July to November; check PAGASA advisories before booking."
+    ],
+    "why": "Virac puts the island's story in one walk, from the cathedral to the Museo de Catanduanes in the Old Capitol, and its coves are some of the calmest swimming spots on an island better known for Pacific surf. It is also where you buy Catandungan latik and tilmok, the rice cake and freshwater shrimp dish families here have made for generations.",
+    "when": "March to May has the calmest seas and driest days. Late May brings the Abaca Festival, October the Catandungan founding anniversary and December 8 the town fiesta; avoid the typhoon months if your schedule cannot shift.",
+    "where_to_base": "Most hotels and inns are in the town center, close to the port, the van terminal and the airport. For a beach base, Twin Rock Beach Resort in Igang is a short drive away.",
+    "who": "First-time visitors who want a base with transport, food and easy beaches, and anyone flying in or out.",
+    "spots": [
+      {
+        "name": "Virac Cathedral",
+        "type": "church",
+        "desc": "The Cathedral of Our Lady of the Immaculate Conception is the seat of the Diocese of Virac, created in 1974, and the parish dates its records to 1755. It was renovated and rededicated in August 2021, and its ceiling design is what most visitors notice first.",
+        "tip": "It is in the town center, within walking distance of the Museo de Catanduanes, so see both on the same morning.",
+        "photo_query": "Virac Cathedral Catanduanes"
+      },
+      {
+        "name": "Museo de Catanduanes",
+        "type": "museum",
+        "desc": "The provincial museum occupies the second floor of the Old Capitol in Barangay Santa Elena, a restored building that housed guerrillas and a civil affairs unit right after Virac's liberation in 1945. It holds historical and religious pieces, memorabilia and displays on abaca, the fiber the island is known for.",
+        "tip": "Go early in your trip for background on the places you will visit, and check opening hours with the provincial tourism office before a weekend visit.",
+        "photo_query": "Museo de Catanduanes Virac"
+      },
+      {
+        "name": "Talisoy Beach (Tampad Beach)",
+        "type": "beach",
+        "desc": "A small cove in Talisoy framed by limestone rock on both sides, also called Tampad Beach and Jesus Face Beach after a rock that resembles a face in profile. Part of the beach is a turtle nesting area, and the water is usually gentle and clear.",
+        "tip": "It is for day trips only, with cottages and restrooms but no rooms; pair it with Batag Beach, under five minutes away.",
+        "photo_query": "Talisoy Beach Virac Catanduanes"
+      },
+      {
+        "name": "Batag Beach",
+        "type": "beach",
+        "desc": "A cream-colored beach a few minutes' drive from downtown, with a rock formation at the far end. On clear days Mayon Volcano shows on the horizon.",
+        "tip": "Cottages are available for the day; come in the late afternoon, when the light is softer.",
+        "photo_query": "Batag Beach Virac Catanduanes"
+      },
+      {
+        "name": "Mamangal Beach",
+        "type": "beach",
+        "desc": "A white-sand beach in Sitio Mamangal, Barangay Balite, lined with trees that shade the sand, with sheds and cottages for day trips. It is a good place to wait for the sunset.",
+        "tip": "Not every tricycle driver knows the road in, so confirm the destination before you set off.",
+        "photo_query": "Mamangal Beach Virac Catanduanes"
+      },
+      {
+        "name": "Twin Rock Beach, Igang",
+        "type": "beach",
+        "desc": "Two rock islets sit just offshore at Igang, and Twin Rock Beach Resort occupies the cove behind them, where the water is usually calm enough for children. The resort takes day visitors, has rooms and rents kayaks, and the rocks can be approached at low tide.",
+        "tip": "Day visitors pay a small entrance fee; it is a short drive from the airport, so it suits a last afternoon before a flight.",
+        "photo_query": "Twin Rock Beach Igang Virac Catanduanes"
+      },
+      {
+        "name": "Virac Public Market",
+        "type": "market",
+        "desc": "Early mornings are the time for Catandungan latik, the green rice cake soaked in coconut syrup, sold here alongside biko and binut-ong. It is an easy place to pack snacks before a long day on the road.",
+        "tip": "Go early in the morning, when the rice cakes are freshly made.",
+        "photo_query": "Virac public market Catanduanes"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Catandungan latik",
+        "desc": "Suman tinted green with malunggay, steamed and soaked in bañar, a coconut syrup. Once kept for special occasions, it is now the island's favorite pasalubong.",
+        "where": "Impling's in Virac, which also sells it frozen, and the public market in the early morning"
+      },
+      {
+        "name": "Tilmok",
+        "desc": "Freshwater shrimp (buyod) steamed with grated coconut, oregano and chili, a Virac family recipe often eaten with plain suman.",
+        "where": "Impling's in Virac sells it frozen for travel"
+      },
+      {
+        "name": "Chocolate-coated pili",
+        "desc": "Candied and chocolate-covered pili nuts from Belen's, a local maker that started as a pili candy vendor at the Virac port.",
+        "where": "Belen's souvenir store near Virac Port and the Virac Pasalubong Center"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of the Immaculate Conception",
+        "when": "December 8",
+        "desc": "Virac's town fiesta honors its patroness at the cathedral; the celebration is also called the Burak Festival, after the local word for flower that some link to the town's name."
+      },
+      {
+        "name": "Abaca Festival",
+        "when": "Late May",
+        "desc": "A week of street dancing, trade fairs and the Pinukpok Fashion Show celebrating abaca; a 2022 law named Catanduanes the abaca capital of the Philippines."
+      },
+      {
+        "name": "Catandungan Festival",
+        "when": "October, peaking around October 24 to 26",
+        "desc": "The province's founding anniversary, marking its separation from Albay in 1945, with Pantomina street dancing, parades and a surfing cup."
+      }
+    ],
+    "history": {
+      "heading": "From a chieftain's spring to the island capital",
+      "body": "Local history traces Virac to Lumibao, a chieftain said to descend from the Bornean datus, who settled with his wife Milbigan near a spring called Vidak. Moro raids destroyed the early church records, and the town's written history only becomes reliable from 1755, the year the parish dates its founding.\n\nOn February 8, 1945, Filipino guerrillas took the Japanese barracks in Virac, and in October that year the town became the capital of the new province when Catanduanes was separated from Albay. In 1974 it became the seat of the Diocese of Virac.",
+      "source": "https://en.wikipedia.org/wiki/Virac,_Catanduanes"
+    },
+    "getting_there": {
+      "intro": "Virac has the island's only airport and one of its two ferry ports, with boats from Tabaco in Albay.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "By air from Manila",
+          "subtitle": "about 1 hour",
+          "detail": "Cebu Pacific flies between Manila and Virac Airport; tricycles take you from the airport into town."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry from Tabaco",
+          "subtitle": "about 4 hours",
+          "detail": "Cardinal Silangan Shipping and Sta. Clara Shipping each sail once a day between Tabaco Port and Virac Port. The more frequent RoRo ferries to San Andres take about 3 hours, then it is about 30 minutes by jeepney to Virac."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 12 to 16 hours",
+          "detail": "Buses run from Cubao and Pasay to Tabaco, and some ride the ferry across and continue to Virac."
+        }
+      ],
+      "footer": "Tricycles cover the town and the nearby beaches; hire one for a half day to see the coves. Motorbikes can be rented by the day, and Starbike in Virac rents bicycles."
+    },
+    "local_tip": "Withdraw enough cash in Virac before touring the island, since ATMs are hard to find in the other towns, and buy your latik at the market early in the morning, when it is fresh.",
+    "faq": [
+      {
+        "question": "Is Virac a good base for exploring Catanduanes?",
+        "answer": "Yes. It has the airport, a ferry port, most of the hotels and the vans to every town. Bato and Baras are easy day trips, while Pandan and Caramoran are better with a night up north."
+      },
+      {
+        "question": "What beaches are near Virac town?",
+        "answer": "Batag, Talisoy (Tampad), Mamangal and Twin Rock in Igang are all a short tricycle ride from the center. They are coves with cottages for day use, and Twin Rock also has rooms."
+      },
+      {
+        "question": "What should I buy as pasalubong in Virac?",
+        "answer": "Catandungan latik and tilmok from Impling's, chocolate-coated pili from Belen's near the port, and abaca crafts."
+      },
+      {
+        "question": "When is the best time to visit Virac?",
+        "answer": "March to May, for calm seas and dry days. Avoid the typhoon months, roughly July to November, unless your plans can shift."
+      }
+    ],
+    "tags": ["Beaches", "Heritage", "Latik", "Abaca", "Island hub"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Virac,_Catanduanes",
+      "https://en.wikipedia.org/wiki/Catanduanes",
+      "https://en.wikipedia.org/wiki/Virac_Airport",
+      "https://www.parishph.com/2022/07/our-lady-of-immaculate-conception-cathedral-parish-virac.html",
+      "https://beachanatic.blogspot.com/2023/04/churches-of-catanduanes-diocese-of-virac.html",
+      "https://www.rappler.com/life-and-style/travel/ph-travel/165879-catanduanes-bicol-travel-guide",
+      "https://www.rappler.com/life-and-style/best-eats/226713-catanduanes-dishes-treats-delicacies",
+      "https://featrmedia.com/catanduanes-latik-tilmok/",
+      "https://www.ironwulf.net/2026/08/isla-bisikleta-catanduanes.html",
+      "https://jontotheworld.com/best-catanduanes-tourist-spots/",
+      "https://www.windowseat.ph/?p=627317",
+      "https://www.taraletsanywhere.com/catanduanes-travel-guide",
+      "https://www.traveling-up.com/travel-guide-catanduanes",
+      "https://bengoeswhere.com/2018/05/08/catanduanes/",
+      "https://dateline-ibalon.com/2025/06/the-ports-of-tabaco-san-andres-and-virac-maritime-gateways-in-albay-and-catanduanes/",
+      "https://www.philippinebeaches.org/?p=8114",
+      "https://en.wikipedia.org/wiki/Abaca_Festival",
+      "https://en.wikipedia.org/wiki/Catandungan_Festival"
+    ]
+  },
+  {
+    "type": "province",
+    "province": "Catanduanes",
+    "lede": "Catanduanes is an island province off the eastern edge of the Bicol Region, fully exposed to Pacific typhoons and once known as the Land of the Howling Winds before it took up the name Happy Island. It rewards the trip with the surf of Puraran, the grassy cliffs of Binurong Point, an old coral-stone church in Bato and quiet islands and hills in the north.",
+    "summary": [
+      "Three days covers Virac, Bato and Baras (Puraran and Binurong Point); five days adds the north, with the Palumbanes Islands off Caramoran and the hills of Pandan.",
+      "Virac is the base: it has the airport, a ferry port, most of the hotels and the vans to all ten other towns.",
+      "Fly from Manila to Virac in about an hour, or take the ferry from Tabaco in Albay to Virac (about 4 hours) or San Andres (about 3 hours).",
+      "Typhoons can come from about July to December; March to May is the safest window, and July to October is surf season at Puraran.",
+      "ATMs are scarce outside Virac, mobile signal is patchy, and vans to the far north run mostly in the morning."
+    ],
+    "why": "Catanduanes faces the open Pacific, which gives it Puraran's reef break, Binurong Point's wind-cut headlands and beaches you can still have to yourself. It is also the abaca capital of the Philippines, with weaving, a May festival and a long history of resistance, from Moro raids to World War II guerrillas.",
+    "when": "March to May has the calmest seas and driest weather for island hopping and hiking; surfers prefer July to October, when bigger swells arrive with storm season. Rain is heaviest from about October to January, Holy Week is the busiest travel week, and the Abaca Festival in late May and the Catandungan Festival in October fill Virac.",
+    "where_to_base": "Base in Virac for the south and for day trips to Bato, San Andres and San Miguel, and spend a night or two at Puraran for Baras and Gigmoto. For the north, stay a night in Caramoran or at Carangyan Beach in Pandan rather than doing the long ride as a day trip.",
+    "who": "Surfers, hikers, island hoppers and travelers who are fine with long rides, basic lodging and plans that bend with the weather.",
+    "history": {
+      "heading": "From Isla de Cobos to the Happy Island",
+      "body": "Spanish conquistadors called the island Isla de Cobos in 1573, after the cobo huts its people lived in, the same year Juan de Salcedo arrived chasing pirates. Three years later a galleon from Acapulco was wrecked at Batalay in present-day Bato, Franciscan missionaries later spread Christianity across the island, and Moro raids troubled its coasts for generations. The present name is traced to tandu, a native beetle, and samdong, a native tree.\n\nCatanduanes was part of Albay until Commonwealth Act No. 687 made it a separate province, effective October 26, 1945, months after local guerrillas drove out the Japanese garrison. In 2022 Republic Act No. 11700 declared it the abaca capital of the Philippines.",
+      "source": "https://en.wikipedia.org/wiki/Catanduanes"
+    },
+    "getting_there": {
+      "intro": "Catanduanes lies across the Maqueda Channel from Camarines Sur, and Tabaco in Albay is the main ferry gateway; Virac has the island's only airport.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "By air from Manila to Virac",
+          "subtitle": "about 1 hour",
+          "detail": "Cebu Pacific flies between Manila and Virac Airport. Check the current schedule, since frequencies change and typhoons cause cancellations."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry from Tabaco, Albay",
+          "subtitle": "about 3 to 4 hours",
+          "detail": "Regina Shipping Lines RoRo ferries sail several times a day to San Andres (about 3 hours), while Cardinal Silangan Shipping and Sta. Clara Shipping each make one daily trip to Virac (about 4 hours). Reach Tabaco by bus from Manila in 10 to 12 hours, or fly to Bicol International Airport in Daraga, Albay, and continue by van."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 12 to 16 hours",
+          "detail": "Some buses from Cubao and Pasay ride the ferry across from Tabaco and continue to Virac."
+        }
+      ],
+      "footer": "Jeepneys, vans and buses link the towns from Virac, with trips to the far north mostly in the morning. Tricycles and habal-habal handle short hops, motorbikes and bicycles can be rented in Virac, and many travelers hire a tricycle or van with a driver for the day. The coastal highway is paved, but side roads to beaches and viewpoints can be rough after rain."
+    },
+    "local_tip": "Build a spare day into any trip. Ferries stop sailing and flights get cancelled when storm signals go up, and the vans to Pandan and Caramoran leave early, so missing one can cost you a day.",
+    "faq": [
+      {
+        "question": "How many days do I need in Catanduanes?",
+        "answer": "Three days for Virac, Bato and Baras; five days to add the Palumbanes Islands of Caramoran and the hills of Pandan. Add a spare day in typhoon season."
+      },
+      {
+        "question": "When is the best time to visit Catanduanes?",
+        "answer": "March to May, for calm seas and dry trails. Surfers come from July to October for Puraran's swells, which overlaps with typhoon season."
+      },
+      {
+        "question": "How do I get to Catanduanes from Manila?",
+        "answer": "Fly to Virac in about an hour, or take a bus to Tabaco in Albay (10 to 12 hours) and a ferry to San Andres (about 3 hours) or Virac (about 4 hours)."
+      },
+      {
+        "question": "How do you get around Catanduanes?",
+        "answer": "Vans, jeepneys and buses run from Virac to every town, and tricycles and habal-habal cover short trips. Hiring a tricycle or van for the day is the easiest way to see several spots."
+      },
+      {
+        "question": "Is Catanduanes safe to visit in typhoon season?",
+        "answer": "Typhoons hit the island often; Rolly (Goni) in 2020 and Uwan in 2025 both damaged homes and buildings. Travel is possible between storms, but follow PAGASA advisories and keep your dates flexible."
+      }
+    ],
+    "tags": ["Surfing", "Abaca", "Rolling hills", "Island hopping", "Waterfalls", "Heritage"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Catanduanes",
+      "https://en.wikipedia.org/wiki/Virac_Airport",
+      "https://en.wikipedia.org/wiki/Bicol_International_Airport",
+      "https://en.wikipedia.org/wiki/Bato,_Catanduanes",
+      "https://dateline-ibalon.com/2025/06/the-ports-of-tabaco-san-andres-and-virac-maritime-gateways-in-albay-and-catanduanes/",
+      "https://www.taraletsanywhere.com/catanduanes-travel-guide",
+      "https://www.traveling-up.com/travel-guide-catanduanes",
+      "https://www.ironwulf.net/2018/09/travel-guide-catanduanes.html",
+      "https://www.ironwulf.net/2026/08/isla-bisikleta-catanduanes.html",
+      "https://www.rappler.com/life-and-style/travel/ph-travel/165879-catanduanes-bicol-travel-guide",
+      "https://en.wikipedia.org/wiki/Abaca_Festival",
+      "https://en.wikipedia.org/wiki/Catandungan_Festival",
+      "https://www.philippinebeaches.org/?p=8114",
+      "https://www.habiphilippinetextilecouncil.com/blogs/habi-highlights/threads-of-resilience-in-panganiban-catanduanes"
+    ]
+  }
+]
