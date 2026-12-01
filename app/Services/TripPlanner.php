@@ -34,12 +34,21 @@ class TripPlanner
         $spots = DB::table('rg_tourist_spots as s')
             ->leftJoin('rg_media as m', 'm.id', '=', 's.media_id')
             ->leftJoin('rg_seo_pages as p', 'p.keyword_id', '=', 's.keyword_id')
+            ->leftJoin('rg_keywords as k', 'k.id', '=', 's.keyword_id')
             ->where('s.status', 'published')
             ->where(fn ($w) => $w->where('s.name', 'like', $like)->orWhere('s.location', 'like', $like)->orWhere('s.region_label', 'like', $like))
             ->orderByRaw('CASE WHEN s.name LIKE ? THEN 0 ELSE 1 END', [$q . '%'])
+            // spots from the town guides (exact town, checked photo) before the older spot library
+            ->orderByRaw("CASE WHEN k.notes = 'town-research' THEN 0 ELSE 1 END")
             ->limit($limit)
-            ->get(['s.id', 's.name', 's.location', 's.region_label', 's.description', 'm.path', 'p.slug', 'p.is_published']);
+            ->get(['s.id', 's.name', 's.location', 's.region_label', 's.description', 'm.path', 'p.slug', 'p.is_published', 'k.notes']);
+        $seen = [];
         foreach ($spots as $s) {
+            // a place in both libraries shows once (the town-guide entry, which sorts first);
+            // town-guide spots with the same name are different places and all stay
+            $key = trim(preg_replace('~\s+~', ' ', preg_replace('~\(.*?\)|[^a-z0-9 ]~', ' ', mb_strtolower($s->name))));
+            if ($s->notes !== 'town-research' && isset($seen[$key])) continue;
+            $seen[$key] = true;
             $out[] = [
                 'kind' => 'place', 'title' => $s->name, 'place' => $s->location, 'province' => $s->region_label,
                 'url' => ($s->slug && $s->is_published) ? '/' . $s->slug : null,
@@ -162,10 +171,26 @@ class TripPlanner
             $need[$best]++;
         }
 
+        // more towns than days: share days between neighbouring towns (in the order added) so the
+        // stops spread evenly, instead of piling every leftover town onto the last day
+        $shared = [];
+        if (count($groups) > $days) {
+            $keys = array_keys($groups);
+            $size = array_map(fn ($k) => max(1, $stopCount[$k]), $keys);
+            $target = (int) ceil(array_sum($size) / $days);
+            $d = 1; $acc = 0;
+            foreach ($keys as $i => $k) {
+                $left = count($keys) - $i;
+                if ($acc > 0 && $d < $days && ($acc + $size[$i] > $target || $left <= $days - $d)) { $d++; $acc = 0; }
+                $shared[$k] = $d;
+                $acc += $size[$i];
+            }
+        }
+
         $day = 1; $plan = [];
         foreach ($groups as $k => $g) {
-            $span = $need[$k];
-            $start = min($day, $days);
+            $span = $shared ? 1 : $need[$k];
+            $start = $shared ? $shared[$k] : min($day, $days);
             $stops = array_values(array_filter($g, fn ($i) => $i->kind !== 'stay'));
             $stays = array_values(array_filter($g, fn ($i) => $i->kind === 'stay'));
             foreach ($stays as $s) $plan[] = [$s, $start];

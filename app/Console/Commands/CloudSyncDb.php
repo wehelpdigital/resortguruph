@@ -110,6 +110,10 @@ class CloudSyncDb extends Command
                 $dst->table($table)->truncate();
 
                 $query = $src->table($table)->select($cols);
+                if ($table === 'rg_owners') {
+                    // sample travelers and the empty sample business account stay local
+                    $query->whereNotIn('email', \App\Support\DemoLogins::addedOwnerEmails());
+                }
                 if (in_array('id', $cols, true)) {
                     $query->orderBy('id');
                 }

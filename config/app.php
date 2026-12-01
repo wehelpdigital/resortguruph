@@ -42,6 +42,13 @@ return [
     'debug' => (bool) env('APP_DEBUG', false),
 
     /*
+    | Sample logins on the sign-in pages (App\Support\DemoLogins). Testing only: keep this off in
+    | production. While off, every @dummy.test account is refused at sign-in.
+    */
+
+    'demo_logins' => (bool) env('DEMO_LOGINS', false),
+
+    /*
     |--------------------------------------------------------------------------
     | Application URL
     |--------------------------------------------------------------------------

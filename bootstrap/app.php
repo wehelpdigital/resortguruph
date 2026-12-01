@@ -5,6 +5,13 @@ use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
 use Illuminate\Support\Facades\Route;
 
+// Local XAMPP runs this app and btc-check in one threaded Apache process, where putenv() is
+// shared between requests: one app's .env (DB host, APP_KEY) can leak into the other's request.
+// Keep .env values in this request's own superglobals there. Production (Linux) is unaffected.
+if (PHP_OS_FAMILY === 'Windows' && PHP_SAPI === 'apache2handler') {
+    \Illuminate\Support\Env::disablePutenv();
+}
+
 return Application::configure(basePath: dirname(__DIR__))
     ->withRouting(
         web: __DIR__.'/../routes/web.php',

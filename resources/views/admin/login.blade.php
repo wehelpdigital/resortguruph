@@ -11,7 +11,7 @@
     <style>body { font-family: Inter, system-ui, sans-serif; } h1 { font-family: "Plus Jakarta Sans", Inter, sans-serif; letter-spacing: -0.02em; }</style>
 </head>
 <body class="min-h-screen bg-[#0b1b2b] grid place-items-center p-4">
-    <form action="{{ route('admin.login.submit') }}" method="POST" class="w-full max-w-sm rounded-2xl bg-white p-7 shadow-2xl">
+    <form id="admin-login-form" action="{{ route('admin.login.submit') }}" method="POST" class="w-full max-w-sm rounded-2xl bg-white p-7 shadow-2xl">
         @csrf
         <img src="{{ asset('images/brand/logo-mark.svg') }}" alt="" class="w-10 h-10">
         <p class="mt-4 text-[.7rem] font-extrabold uppercase tracking-[.18em] text-[#d9462a]">Site admin</p>
@@ -22,6 +22,7 @@
         <label class="mt-3 inline-flex items-center gap-2 text-sm text-slate-600"><input type="checkbox" name="remember" class="rounded border-slate-300"> Keep me signed in</label>
         <button class="mt-5 w-full rounded-xl bg-[#ef5b3a] hover:bg-[#d9462a] text-white font-bold py-2.5">Sign in</button>
         <p class="mt-4 text-xs text-slate-500">Accounts are created by a site owner with <code>php artisan rg:admin</code>.</p>
+        @include('auth.partials.demo-logins', ['form' => 'admin-login-form', 'only' => ['admin']])
     </form>
 </body>
 </html>

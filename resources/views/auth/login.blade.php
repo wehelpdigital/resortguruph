@@ -23,7 +23,9 @@
         <div class="mt-5 p-3 rounded-xl bg-emerald-50 text-emerald-700 text-sm border border-emerald-100">{{ session('flash') }}</div>
     @endif
 
-    <form action="{{ route('login.submit') }}" method="POST" class="mt-7 space-y-4">
+    @include('auth.partials.demo-logins', ['form' => 'login-form'])
+
+    <form id="login-form" action="{{ route('login.submit') }}" method="POST" class="mt-7 space-y-4">
         @csrf
         <div>
             <label class="pk-label" for="login-email">Email</label>
