@@ -1,0 +1,1161 @@
+[
+  {
+    "psgc": "051711000",
+    "town": "Caramoan",
+    "province": "Camarines Sur",
+    "thin": false,
+    "lede": "Caramoan sits at the tip of the Caramoan Peninsula on Lagonoy Gulf, a remote corner of Camarines Sur about 110 km east of Naga City. Travelers come for island hopping among limestone islets with pale sand coves, a cliff-top lagoon and low-tide sandbars, several of them used as filming locations for international editions of Survivor.",
+    "summary": [
+      "Most visitors arrive by outrigger boat from Sabang Port in San Jose to Guijalo Port, about 2 to 3 hours, or by bus on the long road from Naga, about 4 hours.",
+      "Island hopping boats are chartered at Bikal Port, about 6 km from the town proper, or at Paniman. The short loop covers Lahos, Matukad, Cagbalinad and Hunongan; the long trip goes out to Cotivas, Sabitang Laya and Manlawi Sandbar.",
+      "Visitors pay a small environmental fee on arrival at Guijalo Port.",
+      "Withdraw enough cash in Naga and bring your own snorkel gear, food and drinking water for the boat, since meals are not included in boat charters.",
+      "Islands and coves used as sets can close to the public while a Survivor-type production is filming, so ask your boatman which stops are open."
+    ],
+    "why": "The peninsula's limestone coast breaks into dozens of islets with white sand coves, a lagoon on Matukad reached by climbing a cliff and sandbars that surface at low tide, all within an hour or two by banca. On days when the sea is too rough for boats, the town still has a 400-year-old parish with a red brick church and a hilltop shrine that looks out over the islands.",
+    "when": "December to May is the drier stretch, and March to May usually has the calmest seas, though Holy Week and the summer months are the busiest. Typhoons are most likely from June to November, when rough water can stop the boats from Sabang.",
+    "where_to_base": "Budget inns and homestays are in the town proper near the church, a short tricycle ride from Bikal Port. Beach resorts sit along the coast at Paniman, Gota and Colongcogon, and the government-owned Gota Village Resort is often booked solid by television crews in summer.",
+    "who": "Beach lovers, snorkelers and island hoppers who do not mind a long trip to get there.",
+    "spots": [
+      {
+        "name": "Matukad Island",
+        "type": "island",
+        "desc": "The closest island to the peninsula, with a short cream-colored beach backed by limestone cliffs. Behind the cliff is a small enclosed lagoon that you reach by scaling the sharp rock face, roughly 15 meters, without ropes or harnesses, and local lore holds that the lagoon's large milkfish (bangus) are enchanted and must not be caught. The name is said to come from the Bicol word for a steep climb.",
+        "tip": "It is on the short island hopping loop, about 30 minutes by boat from Bikal Port; wear shoes with grip and skip the climb if the rock is wet.",
+        "photo_query": "Matukad Island Caramoan"
+      },
+      {
+        "name": "Lahos Island",
+        "type": "island",
+        "desc": "A small island of jagged limestone with twin beaches guarded by two large rock formations, which local fishermen use as markers at high tide. Small caves in the rocks can be swum into, and the island was one of the Survivor filming locations. It is often the busiest stop on the short loop.",
+        "tip": "Lahos is about 30 minutes by boat from Bikal Port; make it your first stop of the morning, before most boats arrive.",
+        "photo_query": "Lahos Island Caramoan"
+      },
+      {
+        "name": "Sabitang Laya Island",
+        "type": "island",
+        "desc": "Sabitang Laya is often described as having the longest white sand beach in Caramoan, a long open strand with clear water for snorkeling nearby. It was one of the main Survivor filming islands, which is why its name appears on most island hopping menus.",
+        "tip": "It is on the long trip with Cotivas and Manlawi, so charter a boat for the whole day and leave early; filming can close it to visitors.",
+        "photo_query": "Sabitang Laya Island Caramoan"
+      },
+      {
+        "name": "Cotivas Island",
+        "type": "island",
+        "desc": "Cotivas has clear, shallow water that is good for snorkeling, and fine white sandbars appear around it at low tide. Next to it is Guinahoan Island, where a guided walk of about 10 minutes leads up to a lighthouse with a view over the surrounding coves, including Lewan Beach.",
+        "tip": "Cotivas is about an hour by boat from Bikal Port on the long trip; time your visit with low tide if you want to walk the sandbars.",
+        "photo_query": "Cotivas Island Caramoan"
+      },
+      {
+        "name": "Manlawi Sandbar",
+        "type": "beach",
+        "desc": "A wide sandbar east of Lahuy, the largest island in the group, that is exposed at low tide and covered completely at high tide. More than a dozen cottages on stilts stand on it, so at high tide they appear to float on the water, and kayaks can be rented.",
+        "tip": "It is about 15 minutes by boat from Cotivas; ask your boatman about the tide the day before, since you can only walk the sandbar at low tide.",
+        "photo_query": "Manlawi Sandbar Caramoan"
+      },
+      {
+        "name": "Tayak Lagoon",
+        "type": "lake",
+        "desc": "On Malarad Island, a deep brackish lagoon of emerald water sits inside a ring of limestone cliffs. It is reached by a short walk and some scrambling over rocks from the landing beach, and the setting is most striking seen from above.",
+        "tip": "Wear water shoes for the rocks; it is usually paired with Katanhawan Island, Pitogo and Tinago on a whole-day loop.",
+        "photo_query": "Tayak Lagoon Caramoan"
+      },
+      {
+        "name": "Hunongan Cove and Cagbalinad Island",
+        "type": "beach",
+        "desc": "Hunongan is a small mainland cove beneath tall cliffs, with a beach and cottages, and it is a common lunch stop on island hopping tours; Survivor production staff have stayed there during filming. Just offshore, Cagbalinad Island has a small beach and a reef where boats anchor for snorkeling.",
+        "tip": "It is about 30 minutes by boat from Bikal Port; the cove closes to visitors during filming, and sea snakes have been seen on the reef, so look but keep your distance.",
+        "photo_query": "Hunongan Cove Caramoan"
+      },
+      {
+        "name": "Gota Beach",
+        "type": "beach",
+        "desc": "A mainland beach about 5 km from the town proper and home of the government-owned Gota Village Resort, which has served as a base for international Survivor crews. Boats to Matukad and Lahuy can also be arranged from here.",
+        "tip": "Take a tricycle from the town proper, and check with the resort ahead of time, since it is often fully booked in summer.",
+        "photo_query": "Gota Beach Caramoan"
+      },
+      {
+        "name": "Our Lady of Peace Grotto, Mount Caglago",
+        "type": "viewpoint",
+        "desc": "On top of Mount Caglago in Barangay Tabgon stands an image of Our Lady of the Most Holy Rosary, Mother of Peace, more than 25 feet tall, reached by a stairway of roughly 500 steps (counts range from 524 to 530). Work on the shrine began in 1989, and the summit, with a small chapel beside the image, looks out over the Caramoan islands.",
+        "tip": "Most visitors come by boat from Bikal to the Tabgon landing, about 100 to 150 m from the foot of the stairs; climb in the early morning or late afternoon and bring water.",
+        "photo_query": "Our Lady of Peace Grotto Caramoan"
+      },
+      {
+        "name": "St. Michael the Archangel Church",
+        "type": "church",
+        "desc": "Caramoan's parish traces its start to 1619, when the Franciscan friar Francisco de la Cruz y Oropesa began the mission on the peninsula and founded a settlement at Baluarte. The present church, known for its red brick facade, replaced an early chapel of nipa and bamboo and was built of adobe, local stone and clay; it has come through typhoons, earthquakes and World War II.",
+        "tip": "It is in the town proper, an easy stop on the way to or from Bikal Port; the parish feast on May 8 is the busiest day.",
+        "photo_query": "St. Michael the Archangel Church Caramoan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Inihaw na isda (grilled fresh fish)",
+        "desc": "Fish grilled on an island beach is the usual island hopping lunch. Meals are not part of the boat charter, so buy fish and other ingredients in town and ask your boatman to cook.",
+        "where": "Buy in the town proper before heading to Bikal Port"
+      },
+      {
+        "name": "Laing",
+        "desc": "Taro leaves slow-cooked in coconut milk with chili, the Bicol staple served in the town's carinderias."
+      },
+      {
+        "name": "Pili nuts",
+        "desc": "Candied and roasted pili nuts are the standard Camarines Sur pasalubong; the larger pasalubong shops are in Naga, so stock up on your way in or out.",
+        "where": "Pasalubong shops in Naga City"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Isla Carahan Festival",
+        "when": "April 30 to May 8",
+        "desc": "The town festival, named after Carahan, the old Spanish-era name given for the sea turtles once common on the peninsula, celebrates Caramoan's islands, industry and culture. It ends on May 8, the feast of St. Michael the Archangel, the parish patron."
+      }
+    ],
+    "history": {
+      "heading": "From Carahan to Caramoan",
+      "body": "Before the Spanish arrived, the place was reportedly known as Guta de Leche, a name said to come from Dutch traders and perhaps from milk-white stalagmites near Guta port. The Spanish called it Carahan, after the sea turtles common along its shores. In 1619 the Franciscan Francisco de la Cruz y Oropesa founded a settlement at Baluarte that grew into the parish and town, and the mission was handed to the bishopric in 1696.\n\nFor most of its history the peninsula stayed isolated, reached mainly by sea. Since the late 2000s, Survivor productions from the United States, France, Israel, Bulgaria, Sweden, India and other countries have filmed on its islands, and an Italian reality show was shot there in early 2026.",
+      "source": "https://en.wikipedia.org/wiki/Caramoan"
+    },
+    "getting_there": {
+      "intro": "Caramoan is about 110 km east of Naga City, the usual starting point. Naga Airport in Pili has flights from Manila, and overnight buses run from Manila to Naga.",
+      "methods": [
+        {
+          "icon": "boat",
+          "title": "By boat from Sabang Port, San Jose",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Take a van from the terminal behind SM City Naga to Sabang Port in San Jose, 1.5 to 2 hours, then an outrigger boat to Guijalo Port. Boats leave early in the morning, so many travelers spend the night in Sabang."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Naga or Manila",
+          "subtitle": "about 4 hours from Naga",
+          "detail": "Buses from the Naga City terminal run all the way to Caramoan by road, and direct buses from Cubao and Pasay in Manila take about 12 to 14 hours. The last stretch before town is rough and slow."
+        },
+        {
+          "icon": "plane",
+          "title": "By air to Naga or Virac",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Fly to Naga Airport in Pili, then continue by van to Sabang Port or by bus to Caramoan. Another route is a flight to Virac in Catanduanes and a hired boat from San Andres across the Maqueda Channel to Guijalo, about 1 to 2 hours."
+        }
+      ],
+      "footer": "Tricycles take about 20 minutes from Guijalo Port to the town proper and about 30 minutes to Bikal or Paniman. Island hopping boats are chartered per boat, so it helps to share one with other travelers."
+    },
+    "local_tip": "Be on the water by 8 am. The sea tends to get choppier in the afternoon, and boats that start late often have to cut the farther stops like Pitogo or Sabitang Laya.",
+    "faq": [
+      {
+        "question": "How many days do you need in Caramoan?",
+        "answer": "Plan on three to four days including travel: one to get in, a full day for the long island hopping trip, half a day for the nearer islands and the Caglago grotto, and a morning for the boat back. Add a spare day in the rainy season, when boats may not sail."
+      },
+      {
+        "question": "What is the best way to get to Caramoan from Naga?",
+        "answer": "The usual route is a van to Sabang Port in San Jose and an early boat to Guijalo Port. Buses also run all the way by road in about 4 hours, which is the fallback when the sea is rough."
+      },
+      {
+        "question": "Where does island hopping in Caramoan start?",
+        "answer": "Most boats leave from Bikal Port, about 6 km from the town proper, or from Paniman. Resorts on the coast arrange their own boats for guests."
+      },
+      {
+        "question": "Is Caramoan good for families?",
+        "answer": "It works for families with older children who are comfortable on small boats. The Matukad cliff climb and the rocks at Tayak Lagoon are not for small kids, and facilities on the islands are basic."
+      },
+      {
+        "question": "Can you visit the Survivor islands?",
+        "answer": "Yes, when nothing is being filmed. During a production, sets such as Hunongan Cove can be closed, so check with your boatman or resort."
+      }
+    ],
+    "tags": ["Island hopping", "Beaches", "Sandbars", "Survivor filming sites", "Limestone islands", "Snorkeling"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Caramoan",
+      "https://en.wikivoyage.org/wiki/Caramoan",
+      "https://en.wikivoyage.org/wiki/Camarines_Sur",
+      "https://www.gamintraveler.com/2023/11/09/caramoan-tourist-spots/",
+      "https://www.journeyera.com/?p=12717",
+      "https://philippinebeaches.org/?p=8334",
+      "https://www.pinoytravelogue.com/2024/02/island-hopping-caramoan.html",
+      "https://www.nagacitydeck.com/2012/03/guide-to-caramoan-mt-caglago-tabgon.html",
+      "https://bicolmail.net/single-post/2019/05/09/the-parish-of-st-michael-the-archangel-in-caramoan-camarines-sur-celebrates-400th-year-of",
+      "https://www.pinoytravelfreak.com/2012/10/st-michael-archangel-parish-church.html",
+      "https://gcatholic.org/churches/asia-east/88906",
+      "https://www.tpb.gov.ph/?p=83905"
+    ]
+  },
+  {
+    "psgc": "051712000",
+    "town": "Del Gallego",
+    "province": "Camarines Sur",
+    "thin": true,
+    "lede": "Del Gallego is the first Camarines Sur town on the Andaya Highway coming from Quezon, a quiet farming municipality on the Ragay Gulf. Its claim to fame is railway history: in 1938 President Manuel L. Quezon struck the golden spike here that opened through service on the Manila to Legazpi line.",
+    "summary": [
+      "Del Gallego is the northwesternmost town of Camarines Sur, bordering Tagkawayan, Quezon, where the Quirino (Andaya) Highway enters the province.",
+      "The town was once a settlement called Danawin on the Kilbay River and became a municipality under a 1936 executive order of President Quezon.",
+      "The parish church of Santa Rita de Cascia dates from 1937, the year the town was founded.",
+      "There are few visitor facilities, so most travelers stop briefly on the drive into Bicol.",
+      "Naga City, roughly 2 to 3 hours east by road, is the nearest base with a full range of hotels."
+    ],
+    "why": "History buffs can see the town where the Manila Railroad's line from Manila was formally joined to Bicol in the 1930s. For road-trippers, it is a calm first stop in Camarines Sur after the long drive through Quezon.",
+    "when": "Any time works for a short stop, though the drier months from March to May are easiest for road travel. Typhoons cross Bicol mostly in the second half of the year.",
+    "where_to_base": "Del Gallego has little accommodation for visitors, so stay in Naga City and treat the town as a stop on the way.",
+    "who": "Road-trippers driving into Bicol and travelers interested in Philippine railway history.",
+    "spots": [
+      {
+        "name": "PNR Markers Park (Golden Spike site)",
+        "type": "landmark",
+        "desc": "Travel guides list a small park of railway markers in Del Gallego at the site where President Manuel L. Quezon drove a golden spike in 1938, marking the formal opening of the Manila to Legazpi rail line. Railway history accounts place the ceremony near the Quilbay (Kilbay) Bridge, just south of the poblacion.",
+        "tip": "Ask in the poblacion for the exact spot near the Kilbay Bridge before you go.",
+        "photo_query": "Del Gallego golden spike marker railway"
+      },
+      {
+        "name": "Santa Rita de Cascia Parish Church",
+        "type": "church",
+        "desc": "The town's parish church was established in 1937, the same year Del Gallego became a town. Its facade is flanked by twin belfries, with a barrel-vaulted portico on columns, composite capitals and cartouches, and images of Santa Rita and the Virgin Mary on the upper wall.",
+        "tip": "It is in the poblacion; the feast of Santa Rita on May 22 is the busiest day.",
+        "photo_query": "Santa Rita de Cascia Church Del Gallego"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Laing",
+        "desc": "Dried taro leaves simmered in coconut milk with chili, the dish you will find in Bicol carinderias from the provincial border onward.",
+        "where": "Carinderias along the highway"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of Santa Rita de Cascia",
+        "when": "May 22",
+        "desc": "The parish feast of the town's patron, celebrated at the poblacion church."
+      }
+    ],
+    "history": {
+      "heading": "Danawin on the Kilbay River",
+      "body": "Del Gallego was once a settlement called Danawin along the Kilbay River, now known as the Sabang River. President Manuel L. Quezon signed Executive Order No. 56, series of 1936, creating the municipality, and its founding date is given as October 5, 1937; the parish of Santa Rita de Cascia was set up the same year.\n\nThe town's place in national history comes from the railway. The last rail linking Manila to Bicol was laid on November 17, 1937, and in 1938 Quezon struck the golden spike at Del Gallego as through trains between Manila and Legazpi began running.",
+      "source": "https://en.wikipedia.org/wiki/Del_Gallego"
+    },
+    "getting_there": {
+      "intro": "Del Gallego sits on the Andaya Highway at the Quezon border, about 287 km from Manila and 109 km from Pili, the provincial capital.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 6 to 8 hours",
+          "detail": "Buses bound for Naga and Legazpi that take the Andaya Highway pass through Del Gallego; tell the conductor where you are getting off."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Naga City",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Manila-bound buses leaving Naga travel west along the highway through Ragay to Del Gallego."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion and nearby barangays."
+    },
+    "local_tip": "Del Gallego has few places to eat or sleep for visitors, so plan to reach Naga City for the night and treat the town as a short stop.",
+    "faq": [
+      {
+        "question": "What is Del Gallego known for?",
+        "answer": "It is the first Camarines Sur town on the Andaya Highway from Quezon, and it is where President Quezon struck the golden spike in 1938 that opened through rail service between Manila and Bicol."
+      },
+      {
+        "question": "Is it worth staying overnight in Del Gallego?",
+        "answer": "There is little accommodation for visitors. Most travelers stop briefly and continue to Naga City for the night."
+      },
+      {
+        "question": "How far is Del Gallego from Manila?",
+        "answer": "About 287 km by road, or roughly 6 to 8 hours by bus depending on traffic."
+      }
+    ],
+    "tags": ["Railway history", "Road trip stop", "Churches", "Bicol gateway"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Del_Gallego",
+      "https://en.wikipedia.org/wiki/PNR_South_Main_Line",
+      "https://en.wikivoyage.org/wiki/Camarines_Sur",
+      "https://albaytv.blogspot.com/2026/05/bridging-archipelago-golden-spike-of.html",
+      "https://www.theoldchurches.com/philippines/camarines-sur/del-gallego/sta-rita-de-cascia-church-del-gallego/",
+      "https://www.philatlas.com/luzon/r05/camarines-sur/del-gallego.html"
+    ]
+  },
+  {
+    "psgc": "051713000",
+    "town": "Gainza",
+    "province": "Camarines Sur",
+    "thin": true,
+    "lede": "Gainza is a small farming town right beside Naga City and the least populated municipality in Camarines Sur. It makes a short side trip from Naga for its 1860s parish church and its link to Bishop Francisco Gainza, whose name it carries.",
+    "summary": [
+      "Gainza borders Naga City and the towns of Milaor, Pamplona, Canaman and Camaligan, so it is an easy half-day trip from Naga.",
+      "It has only eight barangays and about 11,600 residents, the smallest population of any town in the province.",
+      "The parish church of St. Dominic of Guzman has the year 1866 on its facade.",
+      "Rice, vegetables and root crops are the main livelihood, and there are no resorts or tourist facilities.",
+      "New bridges now link barangays that were once reached only by boat or a suspension bridge."
+    ],
+    "why": "Gainza gives a quick look at an old Bicol parish town without Naga's traffic: a church from the 1860s, a monument to the bishop who chartered it and quiet rice fields. It pairs well with a heritage day in Naga.",
+    "when": "Visit around August 8, the feast of St. Dominic, to see the town in fiesta mode. The low-lying area floods in heavy rain, so skip it on stormy days in the second half of the year.",
+    "where_to_base": "Stay in Naga City, which has the nearest hotels, and come over by tricycle or hired car.",
+    "who": "Church and heritage enthusiasts staying in Naga with a spare half day.",
+    "spots": [
+      {
+        "name": "St. Dominic of Guzman Parish Church",
+        "type": "church",
+        "desc": "Gainza's parish was erected on December 10, 1863, when the town received its charter, and the church facade carries the year 1866. It has a lower facade before the narthex, with blind windows flanking the main door, and a single bell tower with a dome roof on the Gospel side.",
+        "tip": "It is in the poblacion; the early morning Mass on weekdays is the easiest time to find the doors open.",
+        "photo_query": "Gainza Church Camarines Sur"
+      },
+      {
+        "name": "Bishop Francisco Gainza Monument",
+        "type": "landmark",
+        "desc": "A monument in town honors Francisco Gainza, the Dominican bishop of Nueva Caceres who granted the town its charter in 1863 and whose name it took. He also started a canal meant to run straight from Loob in Gainza to Taban in Minalabac; the unfinished channel is known locally as the napuhong salog.",
+        "tip": "Ask at the municipal hall in the poblacion for directions and see it on the same walk as the church.",
+        "photo_query": "Bishop Gainza Monument Gainza Camarines Sur"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Bicol express",
+        "desc": "Pork cooked in coconut milk with plenty of chili, the region's best-known dish. Gainza has little in the way of restaurants, so most visitors eat in Naga next door.",
+        "where": "Restaurants and carinderias in Naga City"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of St. Dominic of Guzman",
+        "when": "August 8",
+        "desc": "The town fiesta for Gainza's patron saint, centered on the parish church."
+      }
+    ],
+    "history": {
+      "heading": "A barrio of Naga named for a bishop",
+      "body": "Gainza began as Sto. Domingo, a barrio of Ciudad de Caceres, today's Naga City, named after its patron St. Dominic. On December 10, 1863, Bishop Francisco Gainza of Nueva Caceres granted its ecclesiastical charter, and the town was later renamed in his honor.\n\nThe bishop also began a canal meant to run straight from Loob in Gainza to Taban in Minalabac. The work was abandoned, and the channel is remembered locally as the napuhong salog. Today the town remains small, with eight barangays and the smallest population in the province.",
+      "source": "https://en.wikipedia.org/wiki/Gainza,_Camarines_Sur"
+    },
+    "getting_there": {
+      "intro": "Gainza is next door to Naga City, the transport hub of Camarines Sur, which is served by Naga Airport in Pili and by buses from Manila.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By tricycle or hired car from Naga City",
+          "subtitle": "about 20 to 40 minutes",
+          "detail": "Gainza lies just west of Naga, and bridges such as the Gainza to Patong (Pamplona) crossing have made the barangays easier to reach by road."
+        },
+        {
+          "icon": "plane",
+          "title": "By air to Naga Airport",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Fly to Naga Airport in Pili, ride into Naga City by van or jeepney, then take a tricycle on to Gainza."
+        }
+      ],
+      "footer": "The poblacion is small enough to see on foot."
+    },
+    "local_tip": "Go in the morning, when the church is open for Mass, and you can be back in Naga for lunch.",
+    "faq": [
+      {
+        "question": "How far is Gainza from Naga City?",
+        "answer": "It borders Naga City, so it is a short tricycle or car ride, usually well under an hour."
+      },
+      {
+        "question": "What is there to see in Gainza?",
+        "answer": "The St. Dominic of Guzman Parish Church, with 1866 on its facade, and the monument to Bishop Francisco Gainza. There are no resorts or beaches."
+      },
+      {
+        "question": "Is Gainza the smallest town in Camarines Sur?",
+        "answer": "It has the smallest population, about 11,600 people in the 2024 census, spread over eight barangays."
+      }
+    ],
+    "tags": ["Heritage church", "Day trip from Naga", "Small town", "History"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gainza,_Camarines_Sur",
+      "https://www.theoldchurches.com/?p=4197"
+    ]
+  },
+  {
+    "psgc": "051714000",
+    "town": "Garchitorena",
+    "province": "Camarines Sur",
+    "thin": true,
+    "lede": "Garchitorena is a remote coastal town on the north side of the Caramoan Peninsula, facing the Philippine Sea, about four hours by road from Naga City. Visitors are few; it suits travelers who want to see the quieter Partido coast and the abaca country behind it.",
+    "summary": [
+      "Garchitorena is roughly four hours by road from Naga, by way of Pili and Tigaon.",
+      "Its territory includes the islands of Quinalasag, Lamit and Malabungot (Mahad); Quinalasag, about 33 square km, is the largest.",
+      "Abaca, coconut and rice are the main products, and abaca is what built the town.",
+      "There are no developed tourist sites or resorts, and no organized island hopping.",
+      "The Sacred Heart of Jesus parish church, established in 1900, is the main landmark in the poblacion."
+    ],
+    "why": "Garchitorena shows the Partido coast with almost no tourism around it: fishing barangays, abaca farms and islands offshore. It suits travelers already on the Caramoan side who want to see how the rest of the peninsula lives.",
+    "when": "March to May has the calmest sea and driest roads. The town faces the open Philippine Sea and is exposed to the typhoons that cross Bicol in the second half of the year.",
+    "where_to_base": "Tourist accommodation is scarce. Base in Goa, the commercial center of Partido, or in Caramoan, and visit on a day trip.",
+    "who": "Off-the-path travelers who want to see the quieter Partido coast and do not need tourist facilities.",
+    "spots": [
+      {
+        "name": "Sacred Heart of Jesus Parish Church",
+        "type": "church",
+        "desc": "The parish church on Mabini Street was established on March 2, 1900, as one of the daughter parishes of Caramoan. Its facade has an image of the Sacred Heart on the pediment, a full-width portico on fluted posts and a bell tower of five levels pierced with arches.",
+        "tip": "It is in the poblacion; the parish fiesta in June is the liveliest time to visit.",
+        "photo_query": "Sacred Heart of Jesus Church Garchitorena"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Ginataang seafood",
+        "desc": "Fish, shrimp and shellfish simmered in coconut milk with chili, made from two things this coastal coconut-growing town has plenty of."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of the Sacred Heart of Jesus",
+        "when": "June (the parish lists June 27)",
+        "desc": "The town fiesta in honor of the parish patron, celebrated at the poblacion church."
+      }
+    ],
+    "history": {
+      "heading": "An abaca town that started at a river mouth",
+      "body": "The first settlement is said to have stood at the mouth of the Pambuhan River on the coast of the Caramoan Peninsula, until frequent Moro raids pushed it inland to Binanwahan. The area later became part of the estate of Don Andres Garchitorena, a landowner from Tigaon who encouraged abaca planting, set up an abaca processing plant and served as governor of Ambos Camarines in 1919.\n\nThe municipality was created on March 4, 1949, by Executive Order No. 205 of President Elpidio Quirino under the name Anderson, and it was renamed Garchitorena by Executive Order No. 218 on May 28, 1949. Abaca, coconut and rice remain its main products.",
+      "source": "https://elgu-garchitorena-camarines-sur-news.e.gov.ph/about"
+    },
+    "getting_there": {
+      "intro": "Garchitorena is on the north side of the Partido district, roughly four hours by road from Naga City.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Naga",
+          "subtitle": "about 4 hours",
+          "detail": "Raymond Transportation runs buses between Garchitorena and Naga by way of Tigaon and Pili."
+        },
+        {
+          "icon": "plane",
+          "title": "By air to Naga Airport",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Naga Airport is in Pili, on the bus route east, so you can board a Garchitorena-bound bus there instead of going into Naga."
+        }
+      ],
+      "footer": "Tricycles and habal-habal serve the barangays; a trip to the islands needs a banca hired locally."
+    },
+    "local_tip": "Withdraw cash in Naga before heading out, as travelers to the Caramoan Peninsula are advised to do, and carry snacks and water for the long ride.",
+    "faq": [
+      {
+        "question": "Is there anything to see in Garchitorena?",
+        "answer": "The parish church and the coastal barangays are the main draws. There are no developed tourist sites or resorts, so most visitors come while traveling around the Caramoan Peninsula."
+      },
+      {
+        "question": "How do I get to Garchitorena from Naga?",
+        "answer": "Take a Garchitorena-bound bus from Naga; the ride through Pili and Tigaon takes about four hours."
+      },
+      {
+        "question": "Can I go island hopping in Garchitorena?",
+        "answer": "The town has islands offshore, including Quinalasag, but no organized island hopping. For island tours, go to Caramoan, where boats are chartered at Bikal Port."
+      }
+    ],
+    "tags": ["Off the beaten path", "Partido coast", "Abaca", "Churches"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Garchitorena",
+      "https://elgu-garchitorena-camarines-sur-news.e.gov.ph/about",
+      "https://www.theoldchurches.com/?p=4329",
+      "https://www.philatlas.com/physical/islands/quinalasag.html",
+      "https://en.wikivoyage.org/wiki/Camarines_Sur",
+      "https://pda.gov.ph/index.php/partido-profile/tourism-profile/garchitorena"
+    ]
+  },
+  {
+    "psgc": "051715000",
+    "town": "Goa",
+    "province": "Camarines Sur",
+    "thin": true,
+    "lede": "Goa is the trading and school town of the Partido district, on the eastern side of Mount Isarog about 1.5 hours from Naga. Most travelers pass through on the way to Caramoan or Catanduanes, but it has a Roman Gothic stone church and is the far end of the hardest trails on Isarog.",
+    "summary": [
+      "Goa is about 52 km from Naga City, roughly 1.5 hours along the Fuentebella Highway by bus, van or jeepney.",
+      "It is the main supply stop for trips to Caramoan, the Partido islands and Sabang Port in neighboring San Jose.",
+      "St. John the Baptist Church, finished in 1887, is the town's main landmark.",
+      "The Goa side of Mount Isarog has sulfur springs and a 40-meter waterfall inside the crater, but reaching them is a multi-day expedition with local guides.",
+      "Partido State University has its main campus in town."
+    ],
+    "why": "Goa is a practical stop with a handsome 19th-century church and shops for last-minute supplies before the Caramoan trip. Serious hikers know it as the exit point of the Mount Isarog traverse from Naga.",
+    "when": "For the church and a stopover, any time works. The crater routes on the Goa side are passable only in the dry summer months, since the gully inside the crater is prone to flash floods in the rainy season.",
+    "where_to_base": "Most travelers base in Naga City, about 1.5 hours away. Those heading to Caramoan by boat usually continue to Sabang in neighboring San Jose to be near the early boat.",
+    "who": "Travelers on the way to Caramoan, church lovers and experienced mountaineers attempting the Isarog traverse.",
+    "spots": [
+      {
+        "name": "St. John the Baptist Parish Church",
+        "type": "church",
+        "desc": "Goa's stone church was begun in 1863 and finished in 1887 in a Roman Gothic style. The facade has paired pilasters, arched upper openings with Ionic capitals, a row of rosettes leading up to a pediment with a blind oculus, and twin belfries; stained glass at the entrance shows St. Lorenzo Ruiz and St. Pedro Calungsod.",
+        "tip": "It is on Burgos Street in Barangay Belen, in the poblacion, and takes half an hour on the way through town.",
+        "photo_query": "St. John the Baptist Church Goa Camarines Sur"
+      },
+      {
+        "name": "Hiwacloy Trail, Mount Isarog",
+        "type": "mountain",
+        "desc": "The Hiwacloy trail climbs Mount Isarog from Barangay Hiwacloy in Goa and leads to the Hiwacloy Sulfur Springs inside the crater, where the warm sulfuric water is believed to ease minor ailments and skin problems. It is long and far less used than the Panicuason trail on the Naga side.",
+        "tip": "This is a remote route for experienced hikers; go only with local guides and check permit requirements with the Mount Isarog Natural Park office first.",
+        "photo_query": "Mount Isarog Goa Camarines Sur"
+      },
+      {
+        "name": "Magragobdob Falls",
+        "type": "waterfall",
+        "desc": "A waterfall about 40 meters tall inside Mount Isarog's crater on the Goa side, carrying sulfuric water down to the Rangas River; hikers usually rest here. It is seen on the Isarog traverse from Naga to Goa, a four-day route that involves river crossings, bouldering and some technical climbing.",
+        "tip": "Attempt it only in the dry summer months with an experienced group, since the crater gully floods quickly in the rainy season.",
+        "photo_query": "Magragobdob Falls Mount Isarog"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pili nut sweets",
+        "desc": "Candied and roasted pili nuts from Bicol's native pili trees are the usual pasalubong of the province, and Goa's shops are a handy place to pick some up on the way through."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of St. John the Baptist",
+        "when": "June 24",
+        "desc": "The town fiesta for Goa's patron, held at the parish church in Barangay Belen."
+      }
+    ],
+    "history": {
+      "heading": "A Partido town with a name from India",
+      "body": "Goa began as a visita of Salog, founded by Franciscan missionaries led by Fr. Matias de Valdesoto. The first settlement sat on the floodplain of the Cagaycay River, and repeated floods and the need for farmland moved it to its present site. In 1777 the Franciscan Fr. Juan Abalay raised the village to a town, and the name is said to honor his birthplace, Goa, then a Portuguese colony in India.\n\nThe stone church was built between 1863 and 1887. In 1946 the town donated land for Partido High School, which later grew into Partido State University, and Goa remains the school and trading center of the district.",
+      "source": "https://en.wikipedia.org/wiki/Goa,_Camarines_Sur"
+    },
+    "getting_there": {
+      "intro": "Goa is about 52 km east of Naga City on the Fuentebella Highway, the main road into the Partido district.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus, van or jeepney from Naga",
+          "subtitle": "about 1.5 hours",
+          "detail": "Florencia Transport runs buses from Naga to Goa via Pili, Ocampo and Tigaon, and UV Express vans and jeepneys cover the same route."
+        },
+        {
+          "icon": "plane",
+          "title": "By air to Naga Airport",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "The airport is in Pili, along the way, so you can catch a Goa-bound bus or van there instead of going into Naga."
+        }
+      ],
+      "footer": "Tricycles and jeepneys serve the poblacion and the interior barangays."
+    },
+    "local_tip": "If you are taking the boat to Caramoan, do your shopping in Goa and continue through San Jose, the next town, to Sabang, so you are already there for the early morning departure.",
+    "faq": [
+      {
+        "question": "Is Goa, Camarines Sur worth a stop?",
+        "answer": "Yes, if you are heading to Caramoan or Catanduanes. The St. John the Baptist Church takes half an hour, and the town is a good place to stock up before the peninsula."
+      },
+      {
+        "question": "Can you climb Mount Isarog from Goa?",
+        "answer": "The Goa side has the Hiwacloy trail and the end of the four-day traverse from Naga, both long and demanding. Do them only in summer, with local guides and any required park permits."
+      },
+      {
+        "question": "How far is Goa from Naga?",
+        "answer": "About 52 km, or roughly 1.5 hours by bus, van or jeepney."
+      }
+    ],
+    "tags": ["Heritage church", "Mount Isarog", "Gateway to Caramoan", "Hiking"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goa,_Camarines_Sur",
+      "https://theoldchurches.com/?p=4281",
+      "https://dateline-ibalon.com/2024/06/the-beautiful-mountain-flowers-of-isarog-kaddlagan-outdoor-adventure-tour/",
+      "https://bayanatinto.blogspot.com/2013/08/camarines-sur-red-pepper-province.html",
+      "https://vigattintourism.com/tourism/articles/Magragobdob-Falls",
+      "https://en.wikivoyage.org/wiki/Camarines_Sur"
+    ]
+  },
+  {
+    "psgc": "051716000",
+    "town": "Iriga City",
+    "province": "Camarines Sur",
+    "thin": false,
+    "lede": "Iriga City is the trading center of the Rinconada area in southern Camarines Sur, spread out at the foot of Mount Iriga, also called Mount Asog. It is the base for climbing the volcano, walking up to the Lourdes grotto above downtown and joining the Tinagba harvest festival every February 11.",
+    "summary": [
+      "Iriga lies between Naga and Legazpi, about 45 minutes to an hour by road from Naga Airport, and has a PNR station on the Naga to Legazpi line.",
+      "Mount Iriga, about 1,196 m, is usually climbed as a long day hike from Sitio Ilian in Barangay San Nicolas, with a local guide.",
+      "The Tinagba Festival on February 11 is a harvest offering with carabao-drawn carts and floats that ends at the Lourdes grotto on Calvario Hill.",
+      "The city has a number of springs and waterfalls, including Tubigan and Sabang Falls on the Waras River.",
+      "Iriga is the closest base for Lake Buhi to the east and Lakes Bato and Baao to the west."
+    ],
+    "why": "Iriga gives you a volcano hike, a hilltop grotto with a view over downtown and a harvest festival with deep local roots, without the crowds of Naga or Legazpi. It is also the practical base for Lake Buhi and the other Rinconada towns.",
+    "when": "February to May is the drier stretch and the best time for Mount Iriga, and February 11 brings the Tinagba Festival. The trail is exposed to the sun for most of the way, so start at first light, and avoid the typhoon months in the second half of the year.",
+    "where_to_base": "Stay downtown near the plaza and the St. Anthony of Padua church, within reach of the grotto and the central bus terminal. Naga City, about an hour north, has more choice.",
+    "who": "Hikers, festival goers and travelers exploring the lakes and towns of the Rinconada area.",
+    "spots": [
+      {
+        "name": "Mount Iriga (Mount Asog)",
+        "type": "mountain",
+        "desc": "Mount Iriga, also called Mount Asog after an Agta chieftain, is a stratovolcano of about 1,196 m that rises right behind the city and has not erupted since the 1600s. The usual Ilian trail reaches the summit area in about four hours, much of it in the open, with views of Mayon, Malinao and Masaraga volcanoes and, on clear days, Catanduanes; the harder Esplana trail starts from Barangay Cabatuan in Buhi and follows knife-edge ridges.",
+        "tip": "Start before sunrise, carry at least 2 liters of water since the trail has no reliable source, and hire a guide at the Sitio Ilian jump-off in Barangay San Nicolas, a tricycle or jeepney ride from the city.",
+        "photo_query": "Mount Iriga Asog Camarines Sur"
+      },
+      {
+        "name": "Ilian Hill",
+        "type": "viewpoint",
+        "desc": "A low hill at the foot of Mount Iriga in Barangay San Nicolas with a wide view over Iriga City and Lakes Baao and Bato. It is the easy option for travelers who want the mountain scenery without the full climb.",
+        "tip": "Go early in the morning or late in the afternoon for cooler air; it is on the same side of the city as the Mount Iriga jump-off.",
+        "photo_query": "Ilian Hill Iriga City"
+      },
+      {
+        "name": "Our Lady of Lourdes Grotto",
+        "type": "viewpoint",
+        "desc": "The grotto of Our Lady of Lourdes sits on Calvario Hill above downtown Iriga and looks out over the city and the surrounding barrios. The hill is named for the local passion play once staged on it, and the Tinagba parade ends here, where the harvest offerings are blessed at Mass.",
+        "tip": "It is a short tricycle ride from the plaza; go up in the late afternoon for the view of downtown as the lights come on.",
+        "photo_query": "Lourdes Grotto Iriga City"
+      },
+      {
+        "name": "St. Anthony of Padua Church",
+        "type": "church",
+        "desc": "Iriga's main church, now an archdiocesan shrine, is a stone building with twin belfries and a full-width portico on Corinthian columns. The Franciscans first built a church here in 1578; the present church grew out of an 18th-century building that was rebuilt after an 1841 fire and repaired in 1866 and 1892, and it carries a 1939 historical marker.",
+        "tip": "It is downtown in Barangay San Francisco, next to the City Park with its Japanese-style landscaping; the city fiesta of St. Anthony is on June 13.",
+        "photo_query": "St. Anthony of Padua Church Iriga"
+      },
+      {
+        "name": "Inorogan Shrine",
+        "type": "church",
+        "desc": "In Barangay Santo Domingo, the Inorogan chapel honors Nuestra Señora de las Angustias, whose apparition at Sitio Inorogan is credited in local tradition with sparing the people during a 17th-century eruption of Mount Iriga. Stations of the Way of the Cross line the stairs up to the chapel, and an Agta monument stands in Inorogan.",
+        "tip": "Take a tricycle from downtown; the shrine's feast day, January 4, is when it is busiest.",
+        "photo_query": "Inorogan Shrine Iriga"
+      },
+      {
+        "name": "Tubigan and Sabang Falls",
+        "type": "waterfall",
+        "desc": "Two waterfalls on the Waras River in Barangay Santa Maria. Tubigan Falls drops in tiers for about 7.5 m, while Sabang Falls, about 15 km from the city center, falls about 4.5 m into a pool.",
+        "tip": "Ask at the city tourism office or in Santa Maria about the road and trail before going, especially after heavy rain.",
+        "photo_query": "Tubigan Falls Iriga"
+      },
+      {
+        "name": "Iriga City Public Market",
+        "type": "market",
+        "desc": "One of the busiest markets in the region, selling freshwater fish such as tilapia from Lake Buhi and Lake Bato alongside local crafts made from abaca, pili, bamboo and coconut.",
+        "tip": "Go in the morning for the freshest fish, and pick up pili sweets or woven goods for pasalubong.",
+        "photo_query": "Iriga City Public Market"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Lake fish",
+        "desc": "Tilapia and other freshwater fish from Lake Buhi and Lake Bato come into Iriga's market daily and end up grilled or cooked in coconut milk.",
+        "where": "Iriga City Public Market and local carinderias"
+      },
+      {
+        "name": "Sinarapan (tabios)",
+        "desc": "The tiny goby of Lake Buhi, one of the smallest commercially harvested fish in the world, is a Rinconada specialty, but over-fishing has made it scarce, so you may not find it.",
+        "where": "Ask at the market or in Buhi"
+      },
+      {
+        "name": "Gulay na may gata at sili",
+        "desc": "Iriga's home cooking leans on coconut milk and red chili, for both meat and vegetable dishes such as laing.",
+        "where": "Carinderias around downtown"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Tinagba Festival",
+        "when": "February 11",
+        "desc": "A first-harvest offering on the feast of Our Lady of Lourdes, with decorated carabao-drawn carts and floats from the barangays parading to the grotto on Calvario Hill, where the crops are blessed. It draws on old Bicolano rites of offering the harvest and took its present form in the 1970s."
+      },
+      {
+        "name": "Feast of St. Anthony of Padua",
+        "when": "June 13",
+        "desc": "The city fiesta, centered on the archdiocesan shrine downtown."
+      }
+    ],
+    "history": {
+      "heading": "From a visita of Nabua to Rinconada's city",
+      "body": "The Franciscans founded a church here in 1578 as a visita of Nabua, and the settlement was separated from Nabua and named Iriga in 1683, under the patronage of St. Anthony of Padua. The name is usually traced to the native word iraga, glossed as land, and the townspeople moved to the foot of Mount Iriga to get away from the floods of the Bicol River. Agta communities, the area's indigenous people, still live around the mountain.\n\nFrom the mid-1800s to the early 1900s Iriga was one of the leading abaca producers in Bicol. It became a city under Republic Act 5261, signed on July 8, 1968, and was inaugurated on September 3, 1968. Today it is the commercial center of the Rinconada area.",
+      "source": "https://en.wikipedia.org/wiki/Iriga"
+    },
+    "getting_there": {
+      "intro": "Iriga is in southern Camarines Sur on the corridor between Naga and Legazpi, reachable by road, rail and two nearby airports.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "By air via Naga Airport",
+          "subtitle": "about 45 minutes to 1 hour by road",
+          "detail": "Fly from Manila to Naga Airport in Pili, then take a bus, van or jeepney south to Iriga. Bicol International Airport in Daraga, Albay, is the other option."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 9 to 11 hours",
+          "detail": "Several bus lines run overnight from Manila to the Iriga City Central Terminal; a tricycle takes you downtown."
+        },
+        {
+          "icon": "train",
+          "title": "By PNR train",
+          "subtitle": "limited daily trips",
+          "detail": "The Bicol Commuter train between Naga and Legazpi stops at Iriga station in Barangay San Francisco; trips are few, so check the PNR schedule first."
+        }
+      ],
+      "footer": "Tricycles cover the city, and jeepneys run to Buhi, Baao, Nabua and toward the Mount Iriga jump-off."
+    },
+    "local_tip": "Climb Mount Iriga at first light, since the trail is exposed and hot by late morning, then take a jeepney to Lake Buhi on the other side of the mountain for the afternoon.",
+    "faq": [
+      {
+        "question": "How long does it take to climb Mount Iriga?",
+        "answer": "About four hours up from Sitio Ilian in Barangay San Nicolas, so most hikers do it as a long day hike. Hire a local guide at the jump-off and bring all your water."
+      },
+      {
+        "question": "When is the Tinagba Festival?",
+        "answer": "Every February 11, the feast of Our Lady of Lourdes. The parade of carabao carts and floats ends at the Lourdes grotto on Calvario Hill."
+      },
+      {
+        "question": "How do I get to Iriga from Naga?",
+        "answer": "Buses, vans and jeepneys run south from Naga to Iriga in about an hour, and the PNR commuter train between Naga and Legazpi stops at Iriga station."
+      },
+      {
+        "question": "What can I visit near Iriga City?",
+        "answer": "Lake Buhi in the next town east and Lakes Bato and Baao to the west are the closest side trips, along with Ilian Hill at the foot of Mount Iriga."
+      }
+    ],
+    "tags": ["Volcano hike", "Festivals", "Churches", "Viewpoints", "Waterfalls", "Rinconada"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Iriga",
+      "https://en.wikipedia.org/wiki/Mount_Iriga",
+      "https://en.wikivoyage.org/wiki/Iriga",
+      "https://en.wikivoyage.org/wiki/Camarines_Sur",
+      "https://www.pinoymountaineer.com/?p=1318",
+      "https://tpb.gov.ph/?p=4679",
+      "https://newsinfo.inquirer.net/?p=2035505",
+      "https://www.theoldchurches.com/philippines/camarines-sur/iriga-city/archdiocesan-shrine-and-parish-of-st-anthony-of-padua-iriga/",
+      "https://www.theoldchurches.com/philippines/camarines-sur/iriga-city/our-lady-of-sorrows-church-isanto-domingo-iriga-city-camarines-sur/",
+      "https://mirror.pia.gov.ph/news/2022/03/08/iriga-chief-boasts-of-the-citys-tourist-spots"
+    ]
+  },
+  {
+    "psgc": "051717000",
+    "town": "Lagonoy",
+    "province": "Camarines Sur",
+    "thin": false,
+    "lede": "Lagonoy is a farming town on Lagonoy Gulf in the Partido district, east of Naga next to Goa and San Jose. It has a 19th-century stone church with a long and contested history, and a string of cold river waterfalls in its upland barangays that you reach on foot.",
+    "summary": [
+      "Lagonoy is about 1.5 to 2.5 hours from Naga by Florencia Transport bus or UV Express van.",
+      "The 1874 stone church of Saints Philip and James is the third stone church in town, and the bell tower of an earlier church still stands.",
+      "Its waterfalls, including Bulan-ogan, Lubas and Gabao, are in the uplands and take a walk of 30 minutes to a few hours, often with a river crossing.",
+      "The town is a major supplier of tiger grass for brooms and also produces abaca.",
+      "The town fiesta on May 1 showcases Lagonoy's products and native food."
+    ],
+    "why": "Lagonoy suits travelers who like to walk: river trails to cold-water falls with swimming holes, then a look at a church that was once taken over by the Aglipayan movement. It is close to Sabang Port in San Jose, so it fits into a Partido trip.",
+    "when": "Go in the drier months from March to May, when rivers are lower and trails less slippery; October is usually the wettest month. May 1 brings the town fiesta.",
+    "where_to_base": "Most visitors base in Goa next door or in Naga City and come on a day trip, or stay in Sabang, San Jose, if they are continuing to Caramoan.",
+    "who": "Hikers and waterfall chasers, and church history enthusiasts touring the Partido towns.",
+    "spots": [
+      {
+        "name": "Saints Philip and James Parish Church",
+        "type": "church",
+        "desc": "The present stone church, finished in 1874, is the third stone church built for a parish founded in 1734. Its facade has walls that slant toward the back, a balustraded pediment tapering to a central belfry with an onion dome, and a high-relief heart above the arched main door. During the Philippine Revolution the church was taken over by Aglipayan followers until Bishop Jorge Barlin won it back in court.",
+        "tip": "It is in the poblacion; the feast of Saints Philip and James on May 1 is the town's biggest day.",
+        "photo_query": "Lagonoy Church Camarines Sur"
+      },
+      {
+        "name": "Old Lagonoy Bell Tower",
+        "type": "heritage",
+        "desc": "The ruined belfry is what remains of an earlier stone church, completed in 1768 and later destroyed when the river flooded. Only the bell tower survived, and it is one of the oldest structures in town.",
+        "tip": "Ask in the poblacion for directions and see it on the same walk as the present church.",
+        "photo_query": "Lagonoy old bell tower"
+      },
+      {
+        "name": "Bulan-ogan Falls",
+        "type": "waterfall",
+        "desc": "A remote waterfall in Barangay Agosais, reached by crossing the Canomoy River by small boat at San Isidro Norte and then walking, since no vehicles go there. The Partido tourism profile describes it as a hike of hours, and the climb up beside the falls for the view is slippery and risky.",
+        "tip": "Set aside most of a day, start early from the poblacion and go with someone from Agosais who knows the trail.",
+        "photo_query": "Bulan-ogan Falls Lagonoy"
+      },
+      {
+        "name": "Lubas Falls",
+        "type": "waterfall",
+        "desc": "A two-level waterfall in Barangay Agosais with a pool about 15 feet deep, and smaller cascades along the path that are good for a dip. The path is smooth and the easiest of the Lagonoy falls walks.",
+        "tip": "Take a pedicab to Sitio Canomoy, walk about 30 minutes to Agosais, then another 500 m to the falls.",
+        "photo_query": "Lubas Falls Lagonoy"
+      },
+      {
+        "name": "Gabao Falls and the Blue Lagoon",
+        "type": "waterfall",
+        "desc": "In Barangay Cabotonan, a trail from the Cabotonan River crossing passes a deep blue, clear pool locals call the Blue Lagoon and the smaller Bilog Falls before reaching Gabao Falls, the tallest of the group, about 45 minutes farther. The water is very cold, with several swimming spots along the way.",
+        "tip": "Hire a motorcycle from town to the river crossing, wear shoes that can get wet and head back before the afternoon rain.",
+        "photo_query": "Gabao Falls Lagonoy"
+      },
+      {
+        "name": "Caguiscan River and Picnic Grove",
+        "type": "river",
+        "desc": "A river in Barangay Loho with a picnic grove and campsite on its banks, used for swimming and, at times, paddle boats and kayaks. It is the town's riverside picnic spot.",
+        "tip": "Ask in the poblacion whether boats or kayaks are running before you go, and bring your own food.",
+        "photo_query": "Caguiscan River Lagonoy"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Kakanin (native rice cakes)",
+        "desc": "Rice cakes and other native snacks are among the local foods the town shows off at its May 1 fiesta.",
+        "where": "Fiesta stalls and the town market"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Lagonoy Town Fiesta (Samhod Festival)",
+        "when": "May 1",
+        "desc": "The feast of Saints Philip and James, the town's patrons, celebrated with a showcase of Lagonoy's best products and native food; the parish history calls the celebration the Samhod Festival."
+      }
+    ],
+    "history": {
+      "heading": "A mother parish of Partido",
+      "body": "Franciscans ran the mission in this part of the Lagonoy Gulf from 1580, and the parish of Saints Philip and James dates its founding to August 1, 1734. Its territory once covered what are now Tigaon, Goa, San Jose and Presentacion. Moro raids hit this coast often between 1580 and 1850, and Lagonoy was moved from Albay to Camarines Sur in 1846. The name is said to come from hagonoy, a medicinal plant that grew in the area.\n\nA stone church finished in 1768 was destroyed by a river flood, leaving only its bell tower, and the present church was completed in 1874. During the Philippine Revolution the parish went over to the Aglipayan movement until the Catholic Church won the property back in court, and in 1960 Typhoon Harriet tore off the church roof.",
+      "source": "https://en.wikipedia.org/wiki/Lagonoy"
+    },
+    "getting_there": {
+      "intro": "Lagonoy is in the Partido district east of Naga, next to Goa and San Jose.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Naga",
+          "subtitle": "about 1.5 to 2.5 hours",
+          "detail": "Florencia Transport runs non-air-conditioned buses from Naga to Lagonoy via Pili, Ocampo and Tigaon, and UV Express vans leave from Naga's Eastbound Van Terminal."
+        },
+        {
+          "icon": "plane",
+          "title": "By air to Naga Airport",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "The airport is in Pili, on the road east, so you can catch a Lagonoy-bound bus or van there."
+        }
+      ],
+      "footer": "Pedicabs and tricycles cover the poblacion; motorcycles for hire are the practical way to reach the river crossings for the falls."
+    },
+    "local_tip": "Pack a dry bag and expect to wade or ride a small banca across rivers on the way to the falls; trails get slippery and rivers rise after heavy rain.",
+    "faq": [
+      {
+        "question": "What are the waterfalls in Lagonoy?",
+        "answer": "The best known are Bulan-ogan and Lubas Falls in Barangay Agosais, Gabao Falls with the Blue Lagoon and Bilog Falls in Cabotonan, and Sulpo Falls in Gimagtocon. All need some walking, from about 30 minutes to a few hours."
+      },
+      {
+        "question": "When is the Lagonoy town fiesta?",
+        "answer": "May 1, the feast of Saints Philip and James."
+      },
+      {
+        "question": "How do I get to Lagonoy from Naga?",
+        "answer": "Take a Florencia Transport bus or a UV Express van bound for Lagonoy; the trip takes about 1.5 to 2.5 hours."
+      },
+      {
+        "question": "Do I need a guide for the Lagonoy falls?",
+        "answer": "It helps. Trails cross rivers and pass through farms, so ask in the barangay for someone to show you the way."
+      }
+    ],
+    "tags": ["Waterfalls", "Heritage church", "River trails", "Partido"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lagonoy",
+      "https://www.theoldchurches.com/?p=4296",
+      "https://www.parishph.com/2022/01/saints-philip-and-james-parish-lagonoy.html",
+      "https://caramoantouristguideadventures.blogspot.com/2013/09/lagonoy-tourist-spots.html",
+      "https://pda.gov.ph/index.php/partido-profile/tourism-profile/lagonoy",
+      "https://en.wikivoyage.org/wiki/Camarines_Sur"
+    ]
+  },
+  {
+    "psgc": "051718000",
+    "town": "Libmanan",
+    "province": "Camarines Sur",
+    "thin": false,
+    "lede": "Libmanan is the most populous town in Camarines Sur, a river town west of Naga long known as the province's rice granary. Visitors come for Libmanan Caves National Park, whose Culapnitan Cave is among the longest caves in the country, and for a cathedral and old houses along the Libmanan River.",
+    "summary": [
+      "Libmanan is on the Pan-Philippine Highway west of Naga, about an hour by jeepney or bus from the terminal at SM City Naga.",
+      "Libmanan Caves National Park in Barangay Sigamot protects Culapnitan Cave, about 2.9 km long and listed as the tenth longest cave in the Philippines, plus at least 18 smaller limestone caves.",
+      "Cave visits are arranged with local guides through the municipal tourism office; expect 2 to 4 hours underground.",
+      "The poblacion has the cathedral of the Diocese of Libmanan, a 1920s municipal hall and old houses such as the 1937 Morales Ruins.",
+      "The town reaches from San Miguel Bay to the Ragay Gulf, where the fishing village of Bahao faces the Tres Marias islands."
+    ],
+    "why": "Libmanan has the most serious caving within easy reach of Naga, with bat colonies, cathedral-like chambers and long passages. The town proper adds a short heritage walk and one of Bicol's important Marian shrines.",
+    "when": "The caves can be visited year-round, but the drier months from about February to May make the approach easier. Avoid typhoon days in the second half of the year, and stay until dusk if you want to watch the bats leave the caves.",
+    "where_to_base": "Most visitors base in Naga City and visit Libmanan as a day trip; the cave park is 15 to 20 minutes from the town proper.",
+    "who": "Caving and nature fans, pilgrims and heritage walkers based in Naga.",
+    "spots": [
+      {
+        "name": "Culapnitan Cave, Libmanan Caves National Park",
+        "type": "cave",
+        "desc": "The centerpiece of Libmanan Caves National Park, a 19.4-hectare protected area proclaimed in 1934, is Culapnitan (also spelled Colapnitan) Cave, about 2,856 m long and listed as the tenth longest cave in the Philippines. Inside are large chambers with countless stalactites and pillars, from massive columns to very delicate formations, and colonies of thousands of bats; the park's hills hold at least 18 other limestone caves.",
+        "tip": "The park is in Barangay Sigamot, 15 to 20 minutes from the town proper by tricycle; book a guide through the Libmanan tourism office and bring a headlamp, gloves and shoes with grip.",
+        "photo_query": "Culapnitan Cave Libmanan"
+      },
+      {
+        "name": "Libmanan Cathedral (St. James the Apostle)",
+        "type": "church",
+        "desc": "The seat of the Diocese of Libmanan, created in 2009, is dedicated to St. James the Apostle, in a parish that dates from the late 1500s. Only the presbytery and transept are original, with Dominican and Franciscan seals above the transept doors, and a diocesan museum keeps the original bells and carved wooden parts of the old convent.",
+        "tip": "It is in the poblacion; ask at the parish office whether the museum is open.",
+        "photo_query": "Libmanan Cathedral Santiago"
+      },
+      {
+        "name": "Diocesan Shrine of Our Lady of the Pillar",
+        "type": "church",
+        "desc": "In Barangay San Isidro, this shrine is the center of devotion to Nuestra Señora del Pilar de Libmanan, whose image was canonically crowned in 2015. It draws pilgrims from across the diocese, especially around the feast on October 12.",
+        "tip": "San Isidro is outside the poblacion, so hire a tricycle; visit on October 12 to see the shrine at its busiest.",
+        "photo_query": "Our Lady of the Pillar Shrine San Isidro Libmanan"
+      },
+      {
+        "name": "Libmanan heritage houses and Morales Ruins",
+        "type": "heritage",
+        "desc": "A short walk in the poblacion takes in the 1920s municipal hall with its arcaded front, the Dilanco House from 1875, said to be the oldest house in town, and the Morales Ruins, an abandoned 1937 mansion with Art Deco and Neoclassical details. Most of these are abandoned or private, so they are seen from the street.",
+        "tip": "Walk the poblacion in the morning and end at the wide river landing, where sand boats unload.",
+        "photo_query": "Morales Ruins Libmanan"
+      },
+      {
+        "name": "Bahao and the Tres Marias Islands",
+        "type": "beach",
+        "desc": "Bahao is a fishing village on the Ragay Gulf side of Libmanan, at the end of a road completed in 2019, within sight of the three Tres Marias islands, among them Puro (Poro) Island. The beach is rustic with few facilities, and residents can arrange boat rides out to Puro for snorkeling and hiking.",
+        "tip": "Bring your own food and water, arrange the boat in the village and start early from the poblacion.",
+        "photo_query": "Bahao Beach Libmanan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Toasted siopao",
+        "desc": "Libmanan is known as the home of 3N toasted siopao, a toasted take on the filled bun that is popular around Camarines Sur.",
+        "where": "The town proper"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of St. James the Apostle",
+        "when": "July 25",
+        "desc": "The town fiesta of Libmanan's patron saint, centered on the cathedral."
+      },
+      {
+        "name": "Feast of Our Lady of the Pillar",
+        "when": "October 12",
+        "desc": "The feast at the diocesan shrine in San Isidro, home of the canonically crowned image of Nuestra Señora del Pilar de Libmanan."
+      }
+    ],
+    "history": {
+      "heading": "The rice granary on the Libmanan River",
+      "body": "Libmanan was named in 1574, and missionaries were working there by the 1580s, when the parish of St. James the Apostle was set up. The town grew along the Libmanan River on a fertile plain and was known for rice even in the Spanish period, which earned it the name Rice Granary of Camarines Sur. Pottery has also been made here for centuries.\n\nThe caves were proclaimed Libmanan Caves National Park in 1934 to protect them from guano mining, vandalism and uncontrolled visits. In 2009 the town became the seat of the new Diocese of Libmanan, and with about 113,000 people in the 2024 census it is the most populous municipality in the province.",
+      "source": "https://en.wikipedia.org/wiki/Libmanan"
+    },
+    "getting_there": {
+      "intro": "Libmanan is on the Pan-Philippine Highway west of Naga City, the nearest hub, with an airport in Pili and buses from Manila.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney or bus from Naga",
+          "subtitle": "about 1 hour",
+          "detail": "Jeepneys and buses bound for Libmanan leave from the terminal at SM City Naga, and Manila-bound buses on the highway also pass through."
+        },
+        {
+          "icon": "train",
+          "title": "By PNR commuter train",
+          "subtitle": "weekday trips",
+          "detail": "PNR's Bicol Commuter trains between Naga and Sipocot stop at Libmanan; they are slower than buses and run only a few times a day, so check the schedule."
+        },
+        {
+          "icon": "plane",
+          "title": "By air via Naga Airport",
+          "subtitle": "about 1.5 to 2 hours by road",
+          "detail": "Fly from Manila to Naga Airport in Pili, ride into Naga and continue west to Libmanan."
+        }
+      ],
+      "footer": "Tricycles go from the town proper to the cave park in Barangay Sigamot in 15 to 20 minutes; agree on the fare and waiting time before you leave."
+    },
+    "local_tip": "Do not go into the caves on your own. The long passages branch off in the dark, so book a guide with the municipal tourism office a day ahead and tell them how much crawling you are ready for.",
+    "faq": [
+      {
+        "question": "How long is Culapnitan Cave?",
+        "answer": "About 2,856 m, which makes it one of the longest caves in Bicol and, by one listing, the tenth longest in the Philippines. A guided visit usually takes 2 to 4 hours."
+      },
+      {
+        "question": "Can I visit Libmanan as a day trip from Naga?",
+        "answer": "Yes. It is about an hour from Naga by jeepney or bus, and the caves are 15 to 20 minutes from the town proper."
+      },
+      {
+        "question": "Do I need a guide for the Libmanan caves?",
+        "answer": "Yes. Go with a local guide arranged through the Libmanan tourism office; some caves also need a permit, so check with the office or DENR."
+      },
+      {
+        "question": "What should I wear for caving in Libmanan?",
+        "answer": "Shoes with good grip, light quick-drying clothes, gloves and a headlamp with spare batteries. There are no food stalls inside the park, so bring water and snacks."
+      }
+    ],
+    "tags": ["Caves", "Caving", "Heritage houses", "Pilgrimage", "Day trip from Naga"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Libmanan",
+      "https://en.wikipedia.org/wiki/Libmanan_Caves_National_Park",
+      "https://ahroundph.com/blog/2024/03/04/libmanan-caves-national-park/",
+      "https://langyaw.com/2015/05/28/a-brief-heritage-tour-around-the-town-of-libmanan",
+      "https://libmanandiocese.org/?p=3586",
+      "https://gcatholic.org/churches/asia-east/64426",
+      "https://sandee.com/philippines/bicol/libmanan/bahao-beach",
+      "https://dateline-ibalon.com/2026/06/between-loss-and-possibility-reimagining-the-future-of-libmanans-ancestral-houses-kyna-de-castro/",
+      "https://en.wikivoyage.org/wiki/Camarines_Sur"
+    ]
+  },
+  {
+    "psgc": "051719000",
+    "town": "Lupi",
+    "province": "Camarines Sur",
+    "thin": true,
+    "lede": "Lupi is an inland farming town on the Andaya Highway between Ragay and Sipocot in western Camarines Sur, and one of the two Camarines Sur towns that share the Bicol Natural Park. Little is set up for visitors, so most travelers see it in passing on the way to Naga.",
+    "summary": [
+      "Lupi is about 63 km from Pili, the provincial capital, along the Andaya Highway that links Bicol with Manila.",
+      "Part of the Bicol Natural Park, a protected lowland rainforest shared with Sipocot and two Camarines Norte towns, lies in Lupi; DENR closed the park to human activities in 2013 to stop illegal logging.",
+      "The town and its parish of St. Peter Baptist both date from 1726.",
+      "Coconuts, copra and pineapples are the main farm products.",
+      "There are no tourist facilities, so base in Naga City."
+    ],
+    "why": "Lupi is a quiet highway town with a parish that goes back to 1726 and forested hills at its edge. It works as a short stop on a road trip rather than a destination of its own.",
+    "when": "Any time is fine for a short stop; the drier months from March to May are easier for road travel in Bicol, and typhoons come mostly in the second half of the year.",
+    "where_to_base": "Stay in Naga City, the nearest city with a full range of hotels, and pass through Lupi on the highway.",
+    "who": "Road-trippers and church hoppers passing through western Camarines Sur.",
+    "spots": [
+      {
+        "name": "St. Peter Baptist Parish Church",
+        "type": "church",
+        "desc": "Lupi's parish and town were both erected in 1726, and the church is dedicated to St. Peter Baptist, the Spanish Franciscan martyred in Japan in 1597. The facade has an overhang shading three entrance doors, pointed arch windows and holy figures in the upper wall, with the bell tower on the epistle side.",
+        "tip": "It is in Zone 5, Poblacion; the feast of St. Peter Baptist on February 6 is the best day to see it full.",
+        "photo_query": "St. Peter Baptist Church Lupi Camarines Sur"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pineapple",
+        "desc": "Pineapple is one of Lupi's main farm products along with coconut, so look for fresh fruit in the local market when it is in season."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of St. Peter Baptist",
+        "when": "February 6",
+        "desc": "The town fiesta in honor of the parish patron, a Franciscan martyr of Japan, held at the poblacion church."
+      }
+    ],
+    "history": {
+      "heading": "A mission town that kept moving",
+      "body": "Lupi began in 1701 as a Franciscan mission under Fr. Juan de la Hoz in the mountains of Ragay. Illness among the settlers led to a move in 1726, and the town was formally created on October 17 of that year, with its parish dedicated to St. Peter Baptist.\n\nThe town center was moved several more times over the following centuries. Today Lupi is a farming municipality of 38 barangays that grows coconuts and pineapples, with part of the Bicol Natural Park inside its borders.",
+      "source": "https://en.wikipedia.org/wiki/Lupi,_Camarines_Sur"
+    },
+    "getting_there": {
+      "intro": "Lupi is in western Camarines Sur between Ragay and Sipocot, about 63 km from Pili and 333 km from Manila.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 8 to 10 hours",
+          "detail": "Buses to Naga and Legazpi that use the Andaya Highway pass through Lupi; tell the conductor you are getting off there."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Naga City",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Westbound buses from Naga heading toward Ragay and Manila pass through Lupi."
+        }
+      ],
+      "footer": "Tricycles serve the poblacion and nearby barangays."
+    },
+    "local_tip": "Treat Lupi as a stop on the highway and pair it with the Libmanan caves or a night in Naga, since there is little else to do in town beyond the church.",
+    "faq": [
+      {
+        "question": "What is there to see in Lupi?",
+        "answer": "The parish church of St. Peter Baptist is the main sight. The town has no resorts or developed tourist spots."
+      },
+      {
+        "question": "Can I visit the Bicol Natural Park from Lupi?",
+        "answer": "DENR closed the park to human activities in 2013 to stop illegal logging, so check with DENR before planning a visit. The main highway through the park can still be driven."
+      },
+      {
+        "question": "How far is Lupi from Naga?",
+        "answer": "Roughly 1.5 to 2 hours by road, heading west along the highway."
+      }
+    ],
+    "tags": ["Highway town", "Heritage church", "Bicol Natural Park", "Farm town"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lupi,_Camarines_Sur",
+      "https://en.wikipedia.org/wiki/Bicol_Natural_Park",
+      "https://www.theoldchurches.com/philippines/camarines-sur/lupi/st-peter-baptist-church-lupi/"
+    ]
+  },
+  {
+    "psgc": "051720000",
+    "town": "Magarao",
+    "province": "Camarines Sur",
+    "thin": true,
+    "lede": "Magarao is a small river town just north of Naga City, with a stone church of St. Anne built between 1826 and 1849. It is known across Bicol as the hilot capital, home to traditional healers, and its Santa Lucia novena in December draws devotees from around the region.",
+    "summary": [
+      "Magarao borders Naga City and sits on the Naga to Calabanga road, a short ride from Naga.",
+      "St. Anne Church was built from 1826 to 1849 and carries a 1939 historical marker.",
+      "The town is called the Hilot Capital of Bicol for its manghihilot, traditional healers who treat muscle pain, strained tendons and fatigue.",
+      "Barangay Santa Lucia holds a nine-day novena with dawn processions before the feast of St. Lucy on December 13.",
+      "The coastal barangays of Ponong, Barobaybay and Carigsa are reached by banca from a wharf near Naga City."
+    ],
+    "why": "Magarao is a quick heritage stop close to Naga with one of the province's older stone churches, and a chance to try traditional hilot. In December, the Santa Lucia dawn processions show a side of Bicol devotion few visitors see.",
+    "when": "Late July for the feast of St. Anne on July 26, early December for the Santa Lucia novena and Holy Week for the town's Senakulo passion play. Avoid stormy days in the second half of the year.",
+    "where_to_base": "Stay in Naga City, a short ride south, and visit Magarao on a half-day trip.",
+    "who": "Heritage and church enthusiasts, and travelers curious about Bicol's traditional healing.",
+    "spots": [
+      {
+        "name": "St. Anne Parish Church (Magarao Church)",
+        "type": "church",
+        "desc": "The present stone church was begun in 1826 and completed in 1849 together with its convent, replacing a church toppled by earthquakes in 1811. The facade has arched openings, pilasters on plinths with cartouches and a pediment with three alcoves under a square belfry with a pyramidal roof, and a 1939 historical marker sits beside the main door. It was repaired after an 1887 earthquake and typhoons in 1942 and 1972.",
+        "tip": "It is in the poblacion; visit around July 26, the feast of St. Anne, or combine it with a heritage day in Naga.",
+        "photo_query": "Magarao Church Camarines Sur"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Kinalas",
+        "desc": "Naga's signature noodle soup, soft noodles in a thick broth topped with meat from a pig's or cow's head, is the easy local meal before or after a Magarao visit.",
+        "where": "Kinalas stalls in Naga City"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of St. Anne",
+        "when": "July 26",
+        "desc": "The town fiesta of Magarao's patron saint, centered on the stone church."
+      },
+      {
+        "name": "Santa Lucia Novena",
+        "when": "Early December, ending December 13",
+        "desc": "Devotees from around Bicol come to Barangay Santa Lucia for nine days of dawn processions and Masses leading up to the feast of St. Lucy of Syracuse on December 13."
+      },
+      {
+        "name": "Senakulo",
+        "when": "Holy Week",
+        "desc": "The town stages a passion play during Holy Week."
+      }
+    ],
+    "history": {
+      "heading": "A Franciscan visita that became a parish",
+      "body": "Franciscan missionaries visited the settlement as early as 1570, and their work resumed in 1690. Magarao was first a visita of Canaman and became its own parish in 1750. The name is traced to garao, which some accounts describe as the fish traps once set in the local creeks, with the prefix ma- meaning plenty, and others as a thorny bush that grew in the area.\n\nAn earlier church fell in the 1811 earthquakes, and the present stone church went up between 1826 and 1849. Today the town is known across Bicol for its hilot healers, a tradition that has earned it the title Hilot Capital of Bicol.",
+      "source": "https://en.wikipedia.org/wiki/Magarao_Church"
+    },
+    "getting_there": {
+      "intro": "Magarao is immediately north of Naga City on the road to Calabanga.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney or tricycle from Naga City",
+          "subtitle": "about 20 to 30 minutes",
+          "detail": "Public transport bound for Calabanga uses the Naga to Calabanga road, which runs through Magarao."
+        },
+        {
+          "icon": "plane",
+          "title": "By air to Naga Airport",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Fly to Naga Airport in Pili, ride into Naga City and continue north to Magarao."
+        },
+        {
+          "icon": "boat",
+          "title": "By banca to the coastal barangays",
+          "subtitle": "from the wharf near Naga City",
+          "detail": "Ponong, Barobaybay and Carigsa are reached by outrigger boat from the wharf near Naga City."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion; most rural roads are gravel or dirt."
+    },
+    "local_tip": "If you want a traditional hilot session, ask around the poblacion for a recommended manghihilot and set it up ahead; it is a local practice, not a spa service.",
+    "faq": [
+      {
+        "question": "What is Magarao known for?",
+        "answer": "Its 19th-century St. Anne Church, the Santa Lucia novena in December and its hilot healers, which have earned it the name Hilot Capital of Bicol."
+      },
+      {
+        "question": "How far is Magarao from Naga City?",
+        "answer": "It borders Naga to the north, about 20 to 30 minutes by jeepney or tricycle."
+      },
+      {
+        "question": "When is the Santa Lucia novena in Magarao?",
+        "answer": "During the nine days before the feast of St. Lucy on December 13, with dawn processions and Masses in Barangay Santa Lucia."
+      }
+    ],
+    "tags": ["Heritage church", "Hilot", "Day trip from Naga", "Religious festivals"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Magarao",
+      "https://en.wikipedia.org/wiki/Magarao_Church",
+      "https://www.theoldchurches.com/philippines/camarines-sur/magarao/st-anne-church-in-magarao-camarines-sur/"
+    ]
+  }
+]

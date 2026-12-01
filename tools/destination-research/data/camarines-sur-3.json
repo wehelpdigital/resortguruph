@@ -1,0 +1,1202 @@
+[
+  {
+    "psgc": "051721000",
+    "town": "Milaor",
+    "province": "Camarines Sur",
+    "thin": true,
+    "lede": "Milaor is a small farming town just south of Naga City and one of the oldest parishes in Bicol. Most visitors stop only for its old brick church of St. Joseph, a short jeepney ride from Naga.",
+    "summary": [
+      "Milaor is about 3 km south of Naga City along the Manila-Naga road, roughly 10 minutes by jeepney.",
+      "The main sight is St. Joseph the Worker Parish Church, a Franciscan church that burned in 1740, was rebuilt, and got its belfry in 1840.",
+      "A satellite mission dedicated to Padre Pio in Barangay Dalipay keeps a first-class relic of the saint brought from Italy.",
+      "The town and parish fiesta is on May 1, the feast of St. Joseph the Worker.",
+      "Milaor has very few places to stay or eat, so plan meals and rooms in Naga."
+    ],
+    "why": "Milaor's church is one of the older Franciscan churches around Naga, and you can see it in under an hour between other stops. It fits neatly into a day of church visits in Naga or a drive south to the pebble beach of Minalabac.",
+    "when": "A church visit works any time of year, though March to May is the driest stretch. Around May 1 the town is busy with the fiesta of St. Joseph.",
+    "where_to_base": "Stay in Naga City and come down by jeepney or tricycle; Milaor itself has almost no lodging.",
+    "who": "Church and heritage travelers moving around Metro Naga.",
+    "spots": [
+      {
+        "name": "Milaor Church (St. Joseph the Worker Parish Church)",
+        "type": "church",
+        "desc": "Milaor became a parish in 1585, and the Franciscans built its stone church in the 1700s. A fire gutted the church and convent in 1740, it was rebuilt, and the belfry was completed in 1840; the church, with its old brick facade and tower, has a historical marker.",
+        "tip": "Ask the jeepney driver from Naga to drop you at the church in the town proper, and dress modestly if a Mass is on.",
+        "photo_query": "Milaor Church Camarines Sur"
+      },
+      {
+        "name": "Padre Pio Satellite Mission, Dalipay",
+        "type": "church",
+        "desc": "A mission chapel in Barangay Dalipay dedicated to St. Padre Pio, which keeps a first-class relic of the saint brought from Italy. The municipal government counts it among the town's religious sites alongside the parish church.",
+        "tip": "Take a tricycle from the town proper and ask for the Padre Pio chapel in Dalipay; check Mass times with the parish before you go.",
+        "photo_query": "Padre Pio Dalipay Milaor"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Kinalas",
+        "desc": "Noodle soup topped with meat scraped from a boiled pig or cow head and a thick brown sauce, the everyday comfort food of the Naga area.",
+        "where": "Kinalas eateries in Naga City, about 10 minutes north"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Fiesta of St. Joseph the Worker",
+        "when": "May 1",
+        "desc": "The town and parish fiesta, held on the feast of Milaor's patron, with Masses and celebrations around the church."
+      }
+    ],
+    "history": {
+      "heading": "A parish since 1585",
+      "body": "Franciscan missionaries reached Bicol in 1579, and Milaor was made a parish in 1585 under the patronage of St. Joseph. The old name was Milaud or May-laud, from laud, a word for low land that floods easily, and shell fossils found in several barangays suggest the area was once often under water.\n\nThe first church stood at a place called Sinimbahanan, and the settlement later moved to its present site after attacks by raiders from the Mount Isarog side. The stone church that followed burned with its convent in 1740 and was rebuilt, and its belfry was finished in 1840.",
+      "source": "https://en.wikipedia.org/wiki/Milaor"
+    },
+    "getting_there": {
+      "intro": "Milaor is about 3 km south of Naga City along the Manila-Naga road.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney from Naga",
+          "subtitle": "about 10 minutes",
+          "detail": "Jeepneys heading south out of Naga pass through Milaor; get off at the town proper near the church."
+        },
+        {
+          "icon": "plane",
+          "title": "By air to Naga Airport in Pili",
+          "subtitle": "then 30 to 45 minutes by road",
+          "detail": "Cebu Pacific flies daily from Manila to Naga Airport. Ride into Naga first, then take a jeepney or tricycle to Milaor."
+        }
+      ],
+      "footer": "Tricycles in the town proper go to Dalipay and the other barangays."
+    },
+    "local_tip": "Pair Milaor with Minalabac: the Milaor-Minalabac-Pili road runs on to the coast, so you can see the church in the morning and be at the pebble beach in Bagolatao by lunch.",
+    "faq": [
+      {
+        "question": "How far is Milaor from Naga City?",
+        "answer": "About 3 km south of Naga, roughly 10 minutes by jeepney."
+      },
+      {
+        "question": "What is Milaor known for?",
+        "answer": "Its Franciscan church of St. Joseph the Worker. The parish dates to 1585, and the present church was rebuilt after a fire in 1740, with a belfry finished in 1840."
+      },
+      {
+        "question": "When is the Milaor fiesta?",
+        "answer": "May 1, the feast of St. Joseph the Worker."
+      },
+      {
+        "question": "Can I stay overnight in Milaor?",
+        "answer": "There is very little lodging in town. Stay in Naga City, 10 minutes away, and visit as a short stop."
+      }
+    ],
+    "tags": ["Heritage church", "Pilgrimage", "Day trip from Naga"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Milaor",
+      "https://en.wikipedia.org/wiki/Milaor_Church",
+      "https://mirror.pia.gov.ph/news/2021/11/19/mayor-reyes-highlights-milaors-rich-cultural-heritage"
+    ]
+  },
+  {
+    "psgc": "051722000",
+    "town": "Minalabac",
+    "province": "Camarines Sur",
+    "thin": false,
+    "lede": "Minalabac is a farming and fishing town south of Naga whose shore on Ragay Gulf is covered in smooth white pebbles instead of sand. Day-trippers come for the pebble beach in Barangay Bagolatao and the shell museum across the road.",
+    "summary": [
+      "White Pebble Beach in Barangay Bagolatao is about 45 to 55 minutes by road from downtown Naga.",
+      "Jeepneys from Naga reach the Minalabac town market; from there a tricycle or habal-habal goes to the coast.",
+      "The Bicol Shell Museum, a private collection of Philippine seashells, opened in 2014 across the road from the beach; confirm it is open before you go.",
+      "Hamoraon, another coastal barangay, has a sand beach, and small resorts along the coast rent cottages and rest houses.",
+      "Taking pebbles home from the beach is prohibited, and there are no lifeguards."
+    ],
+    "why": "The pebble shore of Bagolatao looks unlike the usual Bicol beach, and the coast nearby has a marine protected area for snorkeling, a rock shelter and a spring that runs into the sea. It is close enough to Naga for a half-day trip.",
+    "when": "March to May brings the calmest water and the driest roads, and weekdays are quieter than weekends. Skip the boat trips along the coast when the gulf is rough in the rainy months.",
+    "where_to_base": "Most visitors stay in Naga City and drive down for the day. Beach huts and a few small resorts in Bagolatao suit those who want to sleep by the water.",
+    "who": "Families, photographers and anyone who wants a quiet swim without going far from Naga.",
+    "spots": [
+      {
+        "name": "White Pebble Beach, Bagolatao",
+        "type": "beach",
+        "desc": "A stretch of Ragay Gulf shoreline in Barangay Bagolatao covered in grayish-white pebbles and rounded stones, some more than five inches across, instead of sand. Huts along the beach are rented by the day, and a rocky outcrop a short walk away turns into small islets at high tide.",
+        "tip": "Bring water shoes if bare feet on stones bother you, swim with care since there are no lifeguards, and leave every pebble on the beach.",
+        "photo_query": "White Pebble Beach Bagolatao Minalabac"
+      },
+      {
+        "name": "Bicol Shell Museum",
+        "type": "museum",
+        "desc": "A two-storey museum on a rise across the road from White Pebble Beach, built to hold the collection of Leovigilio Basmayor, who began gathering shells as a boy in neighboring Barangay Salingogon. It displays hundreds of Philippine shell species and opened to the public in 2014.",
+        "tip": "It is privately run, so message or call ahead to confirm it is open before making the trip.",
+        "photo_query": "Bicol Shell Museum Minalabac"
+      },
+      {
+        "name": "Bagolatao coast by boat",
+        "type": "other",
+        "desc": "Outrigger boats from the beach go along the coast to a rock shelter that locals call a cave, a cool mountain spring with a small waterfall that empties into the sea, and a marine protected area used for snorkeling. A hike up a nearby hill looks over Bagolatao toward Burias Island and Mt. Mayon.",
+        "tip": "Arrange the boat with the beach caretakers, agree on the stops before leaving, and bring your own snorkel and mask.",
+        "photo_query": "Bagolatao Minalabac coast"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Buko and turon",
+        "desc": "Young coconuts and banana turon sold by the beach caretakers in Bagolatao, the usual snack after a swim.",
+        "where": "White Pebble Beach, Bagolatao"
+      }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "From Sitio Inguinan to the present town",
+      "body": "Minalabac traces its roots to the late 1580s. The first settlement was in Sitio Inguinan, but strong typhoons pushed the residents to move about 3 km to the present site. One account links the name to an early Spanish term, Minalagua, read as mine of water, after the springs the settlers found.\n\nThe town grew on farming inland and fishing along Ragay Gulf, especially in the coastal barangays of Salingogon and Bagolatao. It was long counted as part of Metro Naga, a grouping that was discontinued in 2017.",
+      "source": "https://en.wikipedia.org/wiki/Minalabac"
+    },
+    "getting_there": {
+      "intro": "Minalabac is south of Naga City, on the Milaor-Minalabac-Pili road, with its coast on Ragay Gulf.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney from Naga",
+          "subtitle": "then a tricycle to the coast",
+          "detail": "Jeepneys run from Naga, including from the LCC terminal in Sabang, to the Minalabac market. Hire a tricycle or habal-habal there for the ride to Bagolatao."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Naga",
+          "subtitle": "45 to 55 minutes",
+          "detail": "Drive south to Minalabac and follow the signs to White Pebble Beach once you reach the coast; the shell museum is across the road."
+        }
+      ],
+      "footer": "Tricycles and habal-habal link the town center with the coastal barangays; boats along the coast are hired at the beach."
+    },
+    "local_tip": "Check the tide before you go: at low tide a seagrass patch is exposed off the beach, which is the best time to look for shells and walk out to the rocky outcrop.",
+    "faq": [
+      {
+        "question": "How do I get to White Pebble Beach from Naga?",
+        "answer": "Ride a jeepney from Naga to the Minalabac market, then a tricycle or habal-habal to Bagolatao. By car it takes 45 to 55 minutes from downtown Naga."
+      },
+      {
+        "question": "Can I swim at the pebble beach?",
+        "answer": "Yes, but there are no lifeguards, so swim with care. Water shoes help on the stones."
+      },
+      {
+        "question": "Can I take pebbles home?",
+        "answer": "No. Taking stones from the beach is prohibited."
+      },
+      {
+        "question": "Is the Bicol Shell Museum open?",
+        "answer": "It opened in 2014 and is privately run, so confirm it is open before you make the trip."
+      }
+    ],
+    "tags": ["Pebble beach", "Shell museum", "Snorkeling", "Day trip from Naga"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Minalabac",
+      "https://langyaw.com/2014/08/19/10-simple-things-to-do-minalabac-coastline/",
+      "https://triptheislands.com/?p=10792",
+      "https://minalabac.gov.ph/what-to-see/",
+      "https://tourism.naga.gov.ph/naga-heart-of-adventure/",
+      "https://newsinfo.inquirer.net/825712/he-saves-seashells-by-the-seashore"
+    ]
+  },
+  {
+    "psgc": "051723000",
+    "town": "Nabua",
+    "province": "Camarines Sur",
+    "thin": true,
+    "lede": "Nabua is a large farming town on the flat Rinconada plain beside Iriga City, between the lakes of Bato and Baao. It is known for the Boa-Boahan Festival every May 2 and for Holy Cross Church, one of the oldest parishes in Rinconada.",
+    "summary": [
+      "Nabua is next to Iriga City, the center of the Rinconada district, and is usually visited as a short stop from there.",
+      "The Boa-Boahan Festival is held every May 2, at the time of the town fiesta, with the Binibining Alinsangan pageant on May 1.",
+      "Holy Cross Parish Church is in Barangay San Esteban; Masses are said in English and Bikol.",
+      "The poblacion is a trading center for nearby Bato and Balatan, and local crafts include handloom weaving, bamboo craft and basketry.",
+      "There are a few hotels in town, but Iriga has more choices."
+    ],
+    "why": "Come in early May, when barangay groups perform in costume for the Boa-Boahan, a festival built on the coconut shoot that gave Nabua its name. The rest of the year, Holy Cross Church is a quick stop on a day around the Rinconada towns and lakes.",
+    "when": "Late April to the first days of May is the time to come, for the festival and the dry weather; March to May is the dry season. Heavy rains fall from June to November.",
+    "where_to_base": "Iriga City next door has the widest choice of rooms; Naga, about 1 to 1.5 hours north, works if you would rather stay in the city.",
+    "who": "Festival-goers, church visitors and travelers exploring the Rinconada towns.",
+    "spots": [
+      {
+        "name": "Holy Cross Parish Church",
+        "type": "church",
+        "desc": "Nabua's parish church in Barangay San Esteban, one of the oldest in Rinconada. Its dedication goes back to 1578, when Franciscans put up a church with a large cross at Antacodos, and a wooden church followed in 1579; the present church is a landmark on the diversion road from Baao.",
+        "tip": "The parish office is open daily except holidays, so check Mass times there, and come around May 2 and 3 to see the church during the fiesta.",
+        "photo_query": "Holy Cross Church Nabua Camarines Sur"
+      },
+      {
+        "name": "Nabua Veterans Park",
+        "type": "park",
+        "desc": "A public park in Barangay San Isidro dedicated to the unknown soldier. The town promotes it as a place to relax, and families come for its children's playground.",
+        "tip": "Tricycles in the poblacion can take you between the park and the church in a few minutes.",
+        "photo_query": "Nabua Veterans Park"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Boa (coconut sprout)",
+        "desc": "The soft, spongy center of a sprouting coconut, called boa in Bikol. Local tradition says Fray Alonzo Gimenez was offered it at the settlement of Lupa in 1571, and the town took its name from it."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Boa-Boahan Festival",
+        "when": "May 2",
+        "desc": "A thanksgiving for young coconuts that re-enacts the legend of how Nabua's early settlers survived and praised their old gods, with costumed barangay groups and dancers carrying replicas of the boa. It began in 1975 and coincides with the town fiesta of the Holy Cross."
+      },
+      {
+        "name": "Nabua Foundation Anniversary",
+        "when": "July 24 to 31",
+        "desc": "A week of town events marking Nabua's founding, which research commissioned by the town in Spain dated to July 25, 1569."
+      }
+    ],
+    "history": {
+      "heading": "Named for the heart of a coconut",
+      "body": "In 1571 the Augustinian friar Alonzo Gimenez reached Lupa, one of the rancherias in the area, where residents cutting coconuts offered him the soft inner shoot they called boa, and he named the place Nabua. Another account, from the historian Felix de Huerta, says the old settlement was shaped like a young coconut embryo, surrounded by the rancherias of Lupa, Antacodos, Sabang, Caobnan and Binoyoan.\n\nIn 1578 Franciscans led by Fray Pablo de Jesus and Fray Bartolome Ruiz built a church at Antacodos and merged the villages around it. The 1734 Murillo Velarde map labels the town Nava, and Nabua is counted as the mother town of Iriga, Buhi, Bato, Balatan, Bula and Baao.",
+      "source": "https://nabua.gov.ph/history/"
+    },
+    "getting_there": {
+      "intro": "Nabua lies on the Rinconada plain next to Iriga City, about 20 km from Pili.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Naga",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Buses and vans from Bicol Central Station in Naga run south toward Iriga; switch to a jeepney or tricycle in Iriga if yours does not pass through Nabua."
+        },
+        {
+          "icon": "plane",
+          "title": "By air to Naga Airport in Pili",
+          "subtitle": "then 30 to 45 minutes by road",
+          "detail": "Cebu Pacific flies daily from Manila to Naga Airport in Pili; continue south by van or bus toward Iriga."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion and the barangays."
+    },
+    "local_tip": "Arrive by May 1 if you want the full festival: the Binibining Alinsangan pageant is that night, the Boa-Boahan performances are on May 2 and the fiesta Masses follow on May 3.",
+    "faq": [
+      {
+        "question": "When is the Boa-Boahan Festival?",
+        "answer": "Every May 2, together with the town fiesta. The Binibining Alinsangan pageant is held the night before, on May 1."
+      },
+      {
+        "question": "What does boa mean?",
+        "answer": "Boa is the Bikol word for the soft shoot or center of a sprouting coconut. The town's name comes from it."
+      },
+      {
+        "question": "How do I get to Nabua?",
+        "answer": "Take a bus or van from Naga toward Iriga, about 1 to 1.5 hours, and continue by jeepney or tricycle if needed. Nabua is right next to Iriga City."
+      },
+      {
+        "question": "Where should I stay?",
+        "answer": "Iriga City next door has the most rooms. Nabua has only a few hotels."
+      }
+    ],
+    "tags": ["Festivals", "Heritage church", "Rinconada", "Coconut"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nabua",
+      "https://nabua.gov.ph/history/",
+      "https://nabua.gov.ph/boa-boahan-festival/",
+      "https://nabua.gov.ph/holy-cross-parish-church/",
+      "https://nabua.gov.ph/veterans-park/",
+      "https://nabua.gov.ph/binibining-alinsangan/",
+      "https://dateline-ibalon.com/2026/07/nabua-a-town-named-after-the-heart-of-the-coconut-ruben-jeffrey-asuncion/"
+    ]
+  },
+  {
+    "psgc": "051724000",
+    "town": "Naga City",
+    "province": "Camarines Sur",
+    "thin": false,
+    "lede": "Naga City is the religious and commercial center of Camarines Sur and the home of Our Lady of Peñafrancia, whose September feast fills the city with pilgrims. Its churches, seminary museums and downtown plazas are close together, and the waterfalls and hot springs of Mt. Isarog are under an hour away.",
+    "summary": [
+      "Naga Airport in Pili is about 15 minutes from the city center, with daily Cebu Pacific flights from Manila; buses from Metro Manila take 8 to 10 hours.",
+      "The Peñafrancia Festival peaks on the third weekend of September, with the Traslacion on the second Friday and the fluvial procession on the Naga River the Saturday before the feast.",
+      "Downtown is walkable: the cathedral, Holy Rosary Minor Seminary and the plazas are a few blocks apart, while the Basilica is a short ride away in Balatas.",
+      "Kinalas, noodles in a thick brown sauce, is the city's signature dish, sold mostly in small eateries in Dayangdang, on Diversion Road and in Mabolo.",
+      "The Museo ni Jesse Robredo is open Tuesday to Sunday, 9 am to 4 pm, with free entry."
+    ],
+    "why": "Naga is a major Marian pilgrimage city, and its churches, shrine and seminary museums tell the story of the Peñafrancia devotion within a few city blocks. It is also the most practical base for Camarines Sur, with day trips to Mt. Isarog, the pebble beaches of Minalabac and the wakeboard park in Pili.",
+    "when": "March to May is dry and hot, and November to February is cooler; June to October is the rainy season, and storms can flood the city, as Kristine did in October 2024. September is Peñafrancia month, when rooms and transport fill up, so book early or come another month for quiet church visits.",
+    "where_to_base": "Stay downtown near the plazas if you want to walk to the cathedral and seminary, or along Magsaysay Avenue, where many hotels, restaurants and late-night places are.",
+    "who": "Pilgrims, heritage and food travelers, and anyone using Naga as a base for the rest of Camarines Sur.",
+    "spots": [
+      {
+        "name": "Basilica Minore of Our Lady of Peñafrancia",
+        "type": "church",
+        "desc": "The large modern church in Balatas that now houses the image of Our Lady of Peñafrancia, called Ina by her devotees. Construction began in 1976 on a three-hectare lot donated for it, the church was completed in 1981 and named a minor basilica in 1985. Pilgrims come to write intentions, watch mantos being made and receive the manto imposition.",
+        "tip": "Come for the 11 am Pilgrim's Mass, which is followed by the manto imposition and a blessing of religious items.",
+        "photo_query": "Peñafrancia Basilica Naga"
+      },
+      {
+        "name": "Peñafrancia Shrine (Old Shrine) and Peñafrancia Museum",
+        "type": "church",
+        "desc": "The original home of Ina, which began as a chapel built in 1711 by Fr. Miguel Robles de Covarrubias, the priest who brought the devotion to Naga; the stone church followed in the mid-1700s and survived the bombing of 1945. The Our Lady of Peñafrancia Museum beside it shows the capes, crowns and aureola the image has worn and the pagoda used in the fluvial procession.",
+        "tip": "A healing Mass with manto imposition is held here on Saturdays at 7 am; start your church route here and continue to the Basilica.",
+        "photo_query": "Peñafrancia Shrine Naga City"
+      },
+      {
+        "name": "Naga Metropolitan Cathedral and Porta Mariae",
+        "type": "church",
+        "desc": "The Cathedral of St. John the Evangelist, begun in 1808 and consecrated in 1843 after the first cathedral burned in 1768, then repaired after an 1856 typhoon and an 1887 earthquake. Its squat Romanesque facade stands behind Porta Mariae, a neoclassical arch built to mark 300 years of the Peñafrancia devotion, and the image of Ina stays here for the nine-day novena each September.",
+        "tip": "Go early in the morning during the September novena, when the grounds are packed by midday.",
+        "photo_query": "Naga Metropolitan Cathedral Porta Mariae"
+      },
+      {
+        "name": "Holy Rosary Minor Seminary and its museums",
+        "type": "museum",
+        "desc": "Founded in 1793 and on its site along Elias Angeles Street, the old Calle Real, since 1840, the seminary trained Jorge Barlin, the first Filipino bishop, and the patriot Jose Ma. Panganiban, and is a National Historical Landmark. The Museo del Seminario Conciliar de Nueva Caceres, opened in 1988, keeps altars, statues, books and vestments, and an archaeological collection holds pre-colonial artifacts.",
+        "tip": "It is a working seminary, so join one of the city's faith tours or arrange your visit ahead through the Naga tourism office.",
+        "photo_query": "Holy Rosary Minor Seminary Naga"
+      },
+      {
+        "name": "Plaza Quince Martires",
+        "type": "landmark",
+        "desc": "The old Plaza San Francisco, renamed for fifteen Bicolanos arrested and tortured in 1896 for suspected links to the Katipunan. Its monument, designed by Crispulo Zamora and sculpted by Jose Barcena, was inaugurated in 1926, and the plaza is fronted by San Francisco Church.",
+        "tip": "Downtown is easiest on foot; start here in the morning and walk on to Plaza Rizal, the cathedral and the seminary.",
+        "photo_query": "Quince Martires Naga City"
+      },
+      {
+        "name": "Plaza Rizal and Plaza Quezon",
+        "type": "park",
+        "desc": "The central squares of downtown Naga. Plaza Rizal's monument to Jose Rizal by Crispulo Zamora replaced a statue of Alfonso XII around 1919, and at sunset the plaza fills with food carts selling sisig, pancit canton and beef pares while buskers play; nearby Plaza Quezon is used for parades and city events.",
+        "tip": "Come around sunset when the carts open, and carry small bills.",
+        "photo_query": "Plaza Rizal Naga City"
+      },
+      {
+        "name": "NHCP Museo ni Jesse Robredo",
+        "type": "museum",
+        "desc": "A museum at the Naga Civic Center built by the city and the National Historical Commission and opened on August 18, 2017, the fifth death anniversary of Jesse Robredo, the former Naga mayor and interior secretary who died in a 2012 plane crash off Masbate. Four galleries cover his youth, his tsinelas style of leadership, his work and his legacy, and the shaded grounds also host local art events.",
+        "tip": "It is at the corner of Taal Avenue and J. Miranda Avenue, open Tuesday to Sunday from 9 am to 4 pm, with free entry and donations welcome.",
+        "photo_query": "Museo ni Jesse Robredo Naga"
+      },
+      {
+        "name": "Kinalas circuit",
+        "type": "other",
+        "desc": "Kinalas, noodles in broth topped with meat scraped from a boiled pig or cow head and a thick brown sauce, is sold mostly in small eateries rather than restaurants. The city tourism office's kinalas circuit lists places in Dayangdang, on Roxas Avenue along Diversion Road, in Mabolo for lechon kinalas, and in Pacol and Carolina on the road up to Mt. Isarog.",
+        "tip": "Order it the local way, with a boiled egg and a side of turon or chicharon.",
+        "photo_query": "Kinalas Naga City"
+      },
+      {
+        "name": "Malabsay Falls, Mount Isarog Natural Park",
+        "type": "waterfall",
+        "desc": "A cascade of about 12 meters that drops into a cold, clear pool inside Mount Isarog Natural Park, reached from Barangay Panicuason on the mountain's lower slopes. The way in starts with a steep half-hour walk up a dirt road, and Nabuntulan Falls lies farther along the park's forest trails.",
+        "tip": "Panicuason is 25 to 35 minutes from downtown; go early on a weekday and wear shoes with grip for the wet path down to the pool.",
+        "photo_query": "Malabsay Falls Mount Isarog Naga"
+      },
+      {
+        "name": "Panicuason Hot Springs",
+        "type": "spring",
+        "desc": "A resort of spring-fed pools at the foot of Mt. Isarog in Barangay Panicuason, about 35 minutes from the city center. The pools range from cool to warm, which makes them a good end to a morning at the waterfalls.",
+        "tip": "Do Malabsay Falls first while the air is cool, then soak here in the afternoon; bring a change of clothes.",
+        "photo_query": "Panicuason Hot Springs Naga"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Kinalas",
+        "desc": "Naga's own noodle soup of meat scraped from a boiled pig or cow head, in broth with a thick brown sauce. The city calls it its comfort food.",
+        "where": "Small eateries in Dayangdang, Diversion Road, Mabolo and Carolina"
+      },
+      {
+        "name": "Toasted siopao",
+        "desc": "A Bicol version of siopao, filled with meat and egg and baked until the bun is toasted, which keeps longer than the steamed kind."
+      },
+      {
+        "name": "Pinangat and natong",
+        "desc": "Pinangat is taro leaves wrapped around shrimp or pork with chili and coconut cream; natong is the shredded version simmered in coconut cream. Both are standard Bicol dishes on Naga menus.",
+        "where": "Restaurants along Magsaysay Avenue"
+      },
+      {
+        "name": "Pili nut sweets",
+        "desc": "Pili from around Camarines Sur, sold roasted, glazed or as candies and tarts, the usual pasalubong to take home.",
+        "where": "Pasalubong shops around the city"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Peñafrancia Festival",
+        "when": "September; Traslacion on the second Friday, fluvial procession and feast on the third weekend",
+        "desc": "Barefoot male devotees called voyadores carry the image of Ina from the Basilica to the Cathedral for a nine-day novena, and she returns to the Basilica on a pagoda in a fluvial procession on the Naga River. The Traslacion was first recorded in 1864, and the image was canonically crowned in 1924."
+      },
+      {
+        "name": "Flores de Octubre",
+        "when": "Last week of October",
+        "desc": "A flower festival at the Pacol Flower Farm, started to support the city's flower growers before All Saints' Day, with floral arches, a photo contest and local bands."
+      }
+    ],
+    "history": {
+      "heading": "Nueva Caceres, the pilgrim city",
+      "body": "The Spanish established the town of Nueva Caceres in 1575 by order of Governor-General Francisco de Sande, and in 1595 it received a royal charter as a city and became the seat of the Diocese of Nueva Caceres. The Holy Rosary seminary was founded there in 1793, and the Daughters of Charity opened the Colegio de Santa Isabel, the region's first normal school for girls, in the 1860s.\n\nThe devotion to Our Lady of Peñafrancia began in the early 1700s with Fr. Miguel Robles de Covarrubias, who had a local artisan carve the image and built a chapel for it in 1711. The town was renamed Naga in 1919 and became a chartered city on June 18, 1948.",
+      "source": "https://en.wikipedia.org/wiki/Naga,_Camarines_Sur"
+    },
+    "getting_there": {
+      "intro": "Naga is the transport hub of Camarines Sur, reached by plane, overnight bus or the long drive from Manila.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "By air to Naga Airport in Pili",
+          "subtitle": "under an hour from Manila, then 15 minutes by road",
+          "detail": "Cebu Pacific flies daily from Manila to Naga Airport. Bicol International Airport in Daraga, Albay, about 2 hours away, has more flights."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Metro Manila",
+          "subtitle": "8 to 10 hours",
+          "detail": "Buses leave Metro Manila about every 30 minutes, day and night, and arrive at Bicol Central Station, the city's main terminal for buses and vans."
+        },
+        {
+          "icon": "train",
+          "title": "By PNR Bicol Commuter",
+          "subtitle": "regional trains only",
+          "detail": "There is no train from Manila at present. PNR runs a few trips a day from Naga station north to Sipocot and Lupi and south to Legazpi; check the PNR Facebook page for the day's schedule."
+        }
+      ],
+      "footer": "Jeepneys, tricycles, e-trikes and padyak pedicabs cover the city, and downtown is easy on foot."
+    },
+    "local_tip": "If you come for the Peñafrancia, book a room within walking distance of downtown; processions close roads and rides get scarce on the big days.",
+    "faq": [
+      {
+        "question": "When is the Peñafrancia Festival in Naga?",
+        "answer": "Every September. The Traslacion is on the second Friday, and the fluvial procession on the Naga River and the feast fall on the third weekend."
+      },
+      {
+        "question": "How many days do I need in Naga?",
+        "answer": "Two days: one for the churches, seminary museums and plazas, one for Malabsay Falls and Panicuason. Add more for day trips to Pili, Minalabac or Pasacao."
+      },
+      {
+        "question": "Where can I try kinalas?",
+        "answer": "In small eateries in Dayangdang, along Diversion Road, in Mabolo and in Carolina. The city tourism office publishes a kinalas circuit list."
+      },
+      {
+        "question": "Is there a train from Manila to Naga?",
+        "answer": "Not at present. PNR only runs regional trains from Naga to Sipocot and Lupi and to Legazpi, so fly or take an 8 to 10 hour bus from Manila."
+      },
+      {
+        "question": "Is the Museo ni Jesse Robredo free?",
+        "answer": "Yes. It is open Tuesday to Sunday from 9 am to 4 pm, and donations are welcome."
+      }
+    ],
+    "tags": ["Pilgrimage", "Peñafrancia", "Heritage churches", "Kinalas", "Museums", "Mt. Isarog"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Naga,_Camarines_Sur",
+      "https://en.wikipedia.org/wiki/Our_Lady_of_Pe%C3%B1afrancia",
+      "https://en.wikipedia.org/wiki/Pe%C3%B1afrancia_Basilica",
+      "https://en.wikipedia.org/wiki/Naga_Metropolitan_Cathedral",
+      "https://en.wikipedia.org/wiki/Holy_Rosary_Minor_Seminary",
+      "https://en.wikipedia.org/wiki/Naga_station",
+      "https://www2.naga.gov.ph/the-historic-and-original-home-of-ina-penafrancia-shrine/",
+      "https://www2.naga.gov.ph/nhcp-museo-ni-jesse-robredo/",
+      "https://tourism.naga.gov.ph/tour/beneath-inas-mante-1-day-tour/",
+      "https://tourism.naga.gov.ph/getting-here-and-around/",
+      "https://tourism.naga.gov.ph/naga-heart-of-adventure/",
+      "https://tourism.naga.gov.ph/kinalas-circuit/",
+      "https://tourism.naga.gov.ph/fragrant-festivities-await-at-flores-de-octubre/",
+      "https://tourism.naga.gov.ph/general-information-on-naga-city/",
+      "https://dateline-ibalon.com/2025/02/naga-city-360-arts-culture-and-heritage-in-28-days-28-ways-part-1-dennis-b-gonzaga/",
+      "https://philstar.com/lifestyle/travel-and-tourism/2013/05/19/943612/excursions-history-culture-and-nature-naga-x"
+    ]
+  },
+  {
+    "psgc": "051725000",
+    "town": "Ocampo",
+    "province": "Camarines Sur",
+    "thin": false,
+    "lede": "Ocampo is an upland town on the southern slopes of Mt. Isarog, promoted as the Little Baguio of Bicol for its cooler air. Visitors drive up to its provincial deer farm, a bamboo farm and the strawberry fields of Barangay Pinit.",
+    "summary": [
+      "Ocampo is about 14 km past Pili on the highway toward Lagonoy; buses and minibuses from Naga's central terminal pass the town.",
+      "The deer farm, bamboo farm and strawberry fields are along a 2.1 km concrete access road from Barangay Cagmanaba, paved by the DPWH and the Department of Tourism and reported done in 2023.",
+      "The Ocampo Deer Farm in Barangay Santa Cruz is free to visit; register at the gate.",
+      "The town fiesta for St. Bernard Abbot is in August, with the Himoloan Festival of local products a week before.",
+      "Ocampo has only a few small resorts, so most visitors come for the day from Naga or Pili."
+    ],
+    "why": "Ocampo gives you a cool half-day on Mt. Isarog's foothills without a hike: deer tame enough to approach, groves of bamboo and a lowland strawberry farm. It is an easy add-on to a day at the wakeboard park in Pili.",
+    "when": "The dry months from March to May are best for the upland roads. Avoid days of heavy rain, when the habal-habal rides up the slopes get slippery.",
+    "where_to_base": "Stay in Naga or Pili and come up for the morning; Ocampo has only a handful of small resorts.",
+    "who": "Families with children and travelers who want a cool upland stop near Naga.",
+    "spots": [
+      {
+        "name": "Ocampo Deer Farm",
+        "type": "farm",
+        "desc": "A breeding farm the provincial government started in 1996 with deer of Australian stock, on the forested lower slopes of Mt. Isarog in Barangay Santa Cruz. Does, stags and fawns graze the fenced pasture, some stags still in velvet, and many of the deer are used to people and can be approached and petted.",
+        "tip": "Ride a bus or minibus bound for San Jose, Goa or Tigaon, get off at the Santa Cruz intersection past the town proper, then hire a habal-habal and ask the driver to wait.",
+        "photo_query": "Ocampo Deer Farm Camarines Sur"
+      },
+      {
+        "name": "Bamboo Farm, Hanawan",
+        "type": "farm",
+        "desc": "A bamboo farm in Barangay Hanawan on the Isarog foothills, one of the three upland attractions, with the deer farm and the strawberry fields, that the 2023 access road was built to reach.",
+        "tip": "Visit it on the same trip as the deer farm, since both are off the Cagmanaba access road.",
+        "photo_query": "Bamboo Farm Hanawan Ocampo"
+      },
+      {
+        "name": "Strawberry farm, Pinit",
+        "type": "farm",
+        "desc": "The Bicol Strawberry Farm of the Libreja family in Barangay Pinit grows strawberries on the lower slopes of Mt. Isarog, a crop usually tied to Benguet. Visitors have been able to pick their own fruit when the berries are in season.",
+        "tip": "Message or call ahead to ask whether berries are in season and picking is open.",
+        "photo_query": "Bicol Strawberry Farm Pinit Ocampo"
+      },
+      {
+        "name": "St. Bernard Abbot Parish Church",
+        "type": "church",
+        "desc": "Ocampo's parish church, which became a parish in 1922, stands beside the town plaza in the poblacion. It is the center of the August fiesta for St. Bernard.",
+        "tip": "Buses on the Lagonoy highway stop at the Ocampo poblacion, so see the church on the way up or back.",
+        "photo_query": "Ocampo Church Camarines Sur"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Ocampo strawberries",
+        "desc": "Strawberries grown on Mt. Isarog's slopes in Barangay Pinit, an unusual crop for the Bicol lowlands.",
+        "where": "The strawberry farm in Pinit, when in season"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Himoloan Festival",
+        "when": "August, a week before the town fiesta",
+        "desc": "A yearly showcase of products made in Ocampo, held ahead of the fiesta."
+      },
+      {
+        "name": "Fiesta of St. Bernard Abbot",
+        "when": "August",
+        "desc": "Ocampo's patronal fiesta, centered on the parish church in the poblacion."
+      }
+    ],
+    "history": {
+      "heading": "From Mabatobato to Ocampo",
+      "body": "Ocampo began as the Franciscan Mission de Mabatobato in 1735, named for the large rocks scattered across the area. It was annexed to Pili in 1917 and became a parish in 1922.\n\nOn August 10, 1949 it was separated as its own municipality and named after Julian Ocampo, a governor of Camarines Sur in the 1930s. Its farms on the volcanic soil of Mt. Isarog's slopes grow rice, corn, root crops, sugarcane and vegetables.",
+      "source": "https://en.wikipedia.org/wiki/Ocampo,_Camarines_Sur"
+    },
+    "getting_there": {
+      "intro": "Ocampo is on the national highway from Pili toward Lagonoy, about 14 km past Pili.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or minibus from Naga",
+          "subtitle": "about 1 hour",
+          "detail": "Take a bus or minibus bound for Lagonoy, San Jose, Goa or Tigaon from the Naga central terminal and get off at the Ocampo poblacion, or at the Santa Cruz intersection for the deer farm."
+        },
+        {
+          "icon": "car",
+          "title": "By car via Pili",
+          "subtitle": "about 45 minutes to 1 hour from Naga",
+          "detail": "Drive through Pili on the Lagonoy highway and turn off at Cagmanaba onto the concrete road up to the farms."
+        }
+      ],
+      "footer": "Habal-habal wait at the poblacion and at the Santa Cruz intersection for the ride up the slopes."
+    },
+    "local_tip": "Bring a light jacket if you plan to stay into the late afternoon on the upper farms; the slopes are noticeably cooler than Naga.",
+    "faq": [
+      {
+        "question": "Is there an entrance fee at the Ocampo Deer Farm?",
+        "answer": "Entry has been free, but you need to register at the gate."
+      },
+      {
+        "question": "How do I get to the deer farm from Naga?",
+        "answer": "Take a bus or minibus toward San Jose, Goa or Tigaon, get off at the Santa Cruz intersection, then ride a habal-habal up to the farm. The trip takes about an hour."
+      },
+      {
+        "question": "Why is Ocampo called the Little Baguio of Bicol?",
+        "answer": "It sits on the cool southern slopes of Mt. Isarog, where upland farms grow crops like strawberries."
+      },
+      {
+        "question": "Can I pick strawberries in Ocampo?",
+        "answer": "The farm in Barangay Pinit has let visitors pick their own when berries are in season. Contact the farm before you go."
+      }
+    ],
+    "tags": ["Deer farm", "Strawberries", "Mt. Isarog", "Farm tourism", "Cool climate"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ocampo,_Camarines_Sur",
+      "https://dpwh.gov.ph/DPWH/news/29836",
+      "https://langyaw.com/2014/05/08/visited-deer-farm-camsur/",
+      "https://ae.trip.com/moments/camarines-sur-1524443",
+      "https://tourism.naga.gov.ph/tour/the-ocampo-eco-heritage-adventure-tour/",
+      "https://www.nagacitydeck.com/2015/01/bicol-strawberry.html"
+    ]
+  },
+  {
+    "psgc": "051726000",
+    "town": "Pamplona",
+    "province": "Camarines Sur",
+    "thin": true,
+    "lede": "Pamplona is a quiet farming town west of Naga, named by a Spanish officer after his home city in Navarre. Most travelers only pass through on the way to Pasacao's beaches, whose road leaves the highway at Barangay Tambo.",
+    "summary": [
+      "Pamplona is about 12 km west of Naga and has no coastline.",
+      "The Danao-Pasacao road to the beaches of Pasacao starts at the Pan-Philippine Highway junction in Tambo, Pamplona.",
+      "The town church is San Miguel Arcangel Parish, a parish since 1885.",
+      "The town fiesta is on May 8, for St. Michael the Archangel.",
+      "There are few places to stay; base in Naga or on the beach in Pasacao."
+    ],
+    "why": "Pamplona is a short stop for its parish church and the rice country between Naga and the coast. It is remembered for a 1942 guerrilla ambush at Taguilid Pass, now Barangay Veneracion.",
+    "when": "Visit any time; the dry months from March to May suit a combined trip with Pasacao's beaches, and May 8 brings the fiesta.",
+    "where_to_base": "Naga City, about 20 to 30 minutes away, has the hotels; Pasacao's beach resorts are the other choice.",
+    "who": "Travelers on the way to Pasacao or touring churches around Naga.",
+    "spots": [
+      {
+        "name": "San Miguel Arcangel Parish Church",
+        "type": "church",
+        "desc": "Pamplona's parish church in the poblacion, dedicated to St. Michael the Archangel. The parish was created on May 8, 1885, sixty-eight years to the day after the town was founded as a visita of Milaor.",
+        "tip": "Jeepneys between Naga and Libmanan pass the town, so it is easy to hop off, see the church and catch the next ride.",
+        "photo_query": "Pamplona Church Camarines Sur"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pili nut sweets",
+        "desc": "Camarines Sur pili, roasted, glazed or made into candies and tarts, the province's standard pasalubong.",
+        "where": "Markets and pasalubong shops in Naga"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Fiesta of St. Michael the Archangel",
+        "when": "May 8",
+        "desc": "Pamplona's patronal fiesta, on the anniversary of both the town's founding in 1817 and the creation of its parish in 1885."
+      }
+    ],
+    "history": {
+      "heading": "A visita of Milaor named after a Spanish city",
+      "body": "Pamplona was founded on May 8, 1817 as a visita of Milaor, growing from a settlement west of the Bicol River that became a sitio called Patong, now one of its barangays. A retired Spanish military officer renamed it after his native Pamplona in Navarre, and it became a parish on May 8, 1885.\n\nDuring World War II, the Tangcong Vaca Guerrilla Unit under Capt. Juan Miranda ambushed a Japanese column at Taguilid Pass, now Barangay Veneracion, on November 28, 1942, as it moved inland from the port of Pasacao toward Naga.",
+      "source": "https://en.wikipedia.org/wiki/Pamplona,_Camarines_Sur"
+    },
+    "getting_there": {
+      "intro": "Pamplona is on the Pan-Philippine Highway about 12 km west of Naga City.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney or van from Naga",
+          "subtitle": "20 to 30 minutes",
+          "detail": "Jeepneys and vans bound for Libmanan or Pasacao leave Naga and pass through Pamplona."
+        }
+      ],
+      "footer": "Tricycles serve the poblacion; jeepneys bound for Pasacao pass the Tambo crossing."
+    },
+    "local_tip": "Heading to Pasacao by public transport, get off at the Tambo crossing and wait for a passing jeepney bound for the Pasacao terminal.",
+    "faq": [
+      {
+        "question": "What is there to see in Pamplona?",
+        "answer": "The San Miguel Arcangel parish church and the farmland on the way to Pasacao. Most visitors stop briefly on the way to the beach."
+      },
+      {
+        "question": "How far is Pamplona from Naga?",
+        "answer": "About 12 km west, 20 to 30 minutes by jeepney or van."
+      },
+      {
+        "question": "How do I get from Pamplona to Pasacao?",
+        "answer": "From the Tambo crossing, jeepneys run down the Danao-Pasacao road, a trip of about 20 minutes since the road was cemented."
+      }
+    ],
+    "tags": ["Heritage church", "World War II history", "Gateway to Pasacao"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pamplona,_Camarines_Sur",
+      "https://www.philatlas.com/luzon/r05/camarines-sur/pamplona.html",
+      "https://pasacao.gov.ph/index.php/historical-background-of-pasacao/",
+      "https://en.wikivoyage.org/wiki/Pasacao"
+    ]
+  },
+  {
+    "psgc": "051727000",
+    "town": "Pasacao",
+    "province": "Camarines Sur",
+    "thin": false,
+    "lede": "Pasacao is the coastal town on Ragay Gulf that calls itself the summer capital of Camarines Sur, and the nearest beach area to Naga. Its brown-sand shore at Balogo, the rock islet of Daruanak and the pebble coves of Caranan fill up from March to May.",
+    "summary": [
+      "Pasacao is about an hour from Naga by van or jeepney, via the Danao-Pasacao road that leaves the highway at Tambo, Pamplona.",
+      "Balogo has the main strip of beach resorts, and boats from there reach Daruanak Island in 10 to 15 minutes.",
+      "The Daruanak Summer Festival runs from late March to the end of May; in 2026 it opened on March 28 in Sitio Sarimao, Caranan.",
+      "The town fiesta for St. Rose of Lima is on August 30, together with the Pasa-Pasa Ikaw Festival.",
+      "Pasacao Port in Santa Rosa del Sur has boats to Burias Island in Masbate."
+    ],
+    "why": "Pasacao is the quickest beach trip from Naga, with a brown-sand shore for swimming and clear water around Daruanak for snorkeling. It also has a long history as Bicol's old port, from galleon building in the 1600s to the American landing at Magtabid in 1945.",
+    "when": "March to May has the calmest sea and the summer festival. From about September to December, storms and rough water can stop boat trips to Daruanak.",
+    "where_to_base": "Stay at a beach resort in Balogo or Caranan for a night by the water, or come for the day from Naga.",
+    "who": "Beachgoers, snorkelers and families looking for a quick swim near Naga.",
+    "spots": [
+      {
+        "name": "Balogo Beach",
+        "type": "beach",
+        "desc": "Pasacao's best-known beach, a long stretch of brownish sand facing Ragay Gulf in Barangay Balogo, where most of the resorts and cottages are. Swimming is easy from shore, and the resorts arrange boats to Daruanak Island.",
+        "tip": "Bring your own food if you rent a cottage for the day, and agree on the boat trip to Daruanak with your resort before heading out.",
+        "photo_query": "Balogo Beach Pasacao"
+      },
+      {
+        "name": "Daruanak Island",
+        "type": "island",
+        "desc": "A steep rock islet off Balogo that appears on the town seal and gives the summer festival its name. It has a small pebbly beach, rocky shores and clear turquoise water that snorkelers and freedivers come for.",
+        "tip": "Hire a boat for the 10 to 15 minute crossing rather than trying to swim; the island looks closer than it is.",
+        "photo_query": "Daruanak Island Pasacao"
+      },
+      {
+        "name": "Stampa Beach, Caranan",
+        "type": "beach",
+        "desc": "A pebble beach in Sitio Sarimao, Barangay Caranan, on a fish sanctuary that the Bureau of Fisheries and Aquatic Resources declared a protected site. Rocky coves and cliffs line the Caranan coast around it.",
+        "tip": "Treat it as the marine reserve it is: look but do not collect shells or touch marine life when snorkeling.",
+        "photo_query": "Stampa Beach Caranan Pasacao"
+      },
+      {
+        "name": "Magtabid Beach, Caranan",
+        "type": "beach",
+        "desc": "A beach in Barangay Caranan where the 1st Cavalry Brigade of the American forces made an amphibious landing on April 27, 1945, to liberate Camarines Sur. One of Pasacao's older resorts has operated on this shore since about 1990.",
+        "tip": "Pair it with Stampa Beach, since both are in Caranan; tricycles from the town center go there.",
+        "photo_query": "Magtabid Beach Pasacao"
+      },
+      {
+        "name": "St. Rose of Lima Parish Church",
+        "type": "church",
+        "desc": "The town's only parish church, dedicated to its patroness, St. Rose of Lima. Church records date Pasacao as a pueblo to 1872 and its independent parish to 1885, by decree of the Bishop of Caceres.",
+        "tip": "Visit around August 30 for the fiesta and the Pasa-Pasa Ikaw parade.",
+        "photo_query": "Pasacao Church Camarines Sur"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Fresh catch from Ragay Gulf",
+        "desc": "Pasacao is a fishing town with its own fish port, so fish and shellfish from the gulf are sold fresh every day.",
+        "where": "Pasacao Public Market and the fish port"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Daruanak Summer Festival",
+        "when": "Late March to the end of May",
+        "desc": "Pasacao's summer festival, named after Daruanak Island, with events on the beaches through the season; in 2026 it opened on March 28 in Sitio Sarimao, Caranan, and ran to May 30."
+      },
+      {
+        "name": "Pasa-Pasa Ikaw Festival",
+        "when": "Late August, with the town fiesta on August 30",
+        "desc": "Held with the fiesta of St. Rose of Lima, with a grand parade and town events; the name recalls the story of how Pasacao got its name."
+      }
+    ],
+    "history": {
+      "heading": "Bicol's old port on Ragay Gulf",
+      "body": "Pasacao was the main sea link between Bicol and Manila in the Spanish period, and the town tells several stories of its name; the best known has dock guards shouting pasa ikaw, pass on, to passengers. Between 1609 and 1616, two galleons, the Nuestra Señora de Guadalupe and the Angel de la Guardia, were built at a shipyard in Dalupaon, and Moro raids led to the port's fortification in 1834.\n\nIn the 1860s the Daughters of Charity landed here from Spain on their way to found the first normal school for girls in Bicol, now the Universidad de Santa Isabel in Naga. Japanese warships used the port in World War II, and wreckage can still be seen under the water off Suminabang in Dalupaon; American troops came ashore at Magtabid Beach on April 27, 1945.",
+      "source": "https://pasacao.gov.ph/index.php/historical-background-of-pasacao/"
+    },
+    "getting_there": {
+      "intro": "Pasacao is on the coast southwest of Naga, at the end of the Danao-Pasacao road from Tambo, Pamplona.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van or jeepney from Naga",
+          "subtitle": "about 1 hour",
+          "detail": "Vans and jeepneys run from Naga to the Pasacao terminal on the Danao-Pasacao road. You can also ride to the Tambo crossing in Pamplona and catch a passing jeepney."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Metro Manila",
+          "subtitle": "overnight",
+          "detail": "Pasacao has direct bus service from Metro Manila, so you do not need to change in Naga."
+        },
+        {
+          "icon": "ferry",
+          "title": "By boat from Burias Island",
+          "subtitle": "from Masbate",
+          "detail": "Pasacao Port in Santa Rosa del Sur is the main crossing point between Camarines Sur and Burias Island in Masbate."
+        }
+      ],
+      "footer": "Tricycles and pedicabs run around town and to Balogo and Caranan; boats to Daruanak are hired at the resorts."
+    },
+    "local_tip": "Pack water shoes for Daruanak and Stampa, where the shore is rock and pebble rather than sand.",
+    "faq": [
+      {
+        "question": "How do I get to Pasacao from Naga?",
+        "answer": "Take a van or jeepney to the Pasacao terminal, about an hour. If none is leaving, ride to the Tambo crossing in Pamplona and wait for a passing jeepney."
+      },
+      {
+        "question": "How do I get to Daruanak Island?",
+        "answer": "Hire a boat from the resorts at Balogo. The crossing takes 10 to 15 minutes."
+      },
+      {
+        "question": "When is the Daruanak Summer Festival?",
+        "answer": "From late March to the end of May. The 2026 edition opened on March 28 in Sitio Sarimao, Caranan."
+      },
+      {
+        "question": "Is Pasacao good for families?",
+        "answer": "Yes. Balogo's brown-sand beach has resorts with day cottages, and Daruanak is a short boat ride for older kids who can snorkel."
+      }
+    ],
+    "tags": ["Beaches", "Island trip", "Snorkeling", "Summer festival", "History"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pasacao",
+      "https://en.wikivoyage.org/wiki/Pasacao",
+      "https://pasacao.gov.ph/index.php/historical-background-of-pasacao/",
+      "https://pasacao.gov.ph/index.php/2026/03/23/the-most-awaited-summer-festival-is-here/",
+      "https://pasacao.gov.ph/index.php/22nd-pasa-pasa-ikaw-festival/",
+      "https://pasacao.gov.ph/index.php/2023/03/24/pasacao-kicks-off-10-daruanak-festival/",
+      "https://nz.trip.com/moments/pasacao-1524435",
+      "https://newsinfo.inquirer.net/425317/saving-pasacao-as-summer-capital"
+    ]
+  },
+  {
+    "psgc": "051728000",
+    "town": "Pili",
+    "province": "Camarines Sur",
+    "thin": false,
+    "lede": "Pili is the capital of Camarines Sur, a flat town at the foot of Mt. Isarog that shares its name with the province's famous nut. Its capitol grounds hold the CamSur Watersports Complex, a cable wakeboard park that has hosted world championships.",
+    "summary": [
+      "Pili has been the provincial capital since 1955; the Capitol Complex is in Barangay Cadlan, about 15 km from Naga.",
+      "The CamSur Watersports Complex, open since 2006, still runs its six-point cable for wakeboarding, wakeskating and waterskiing, and a 9-hole golf course has opened inside it.",
+      "Naga Airport is in Barangay San Jose, Pili, inside the main campus of the Central Bicol State University of Agriculture.",
+      "The provincial Kaogma Festival is held at the Capitol in the last week of May; Pili's own Cimarrones Festival runs through October.",
+      "Pili nuts are sold candied, in tarts and as pili butter."
+    ],
+    "why": "Pili gives you a full day of cable wakeboarding on the capitol grounds, at a park that has hosted world championships. With the airport in town, it also makes an easy first or last stop in the province.",
+    "when": "The park runs all year, but March to May has the most dependable weather for a day on the water. The last week of May brings the Kaogma Festival to the capitol, and October the Cimarrones Festival and the town fiesta.",
+    "where_to_base": "CWC has cabins and villas on the capitol grounds; Naga, 20 to 30 minutes away, has more hotels and restaurants.",
+    "who": "Water sports fans, families and travelers flying in or out of Naga Airport.",
+    "spots": [
+      {
+        "name": "CamSur Watersports Complex (CWC)",
+        "type": "park",
+        "desc": "A cable wakeboard park on six hectares inside the Provincial Capitol Complex in Cadlan, opened in 2006. Its six-point cable system pulls riders for wakeboarding, wakeskating, waterskiing and kneeboarding, and it has hosted world wakeboard championships; a pro shop, food outlets and lodging are on site, and the Pili Grove Golf Club's 9-hole course is within the complex.",
+        "tip": "Check CWC's official pages for the day's hours before you go, since parts of the park have closed for upgrades in the past; bring sunscreen and a rash guard.",
+        "photo_query": "CamSur Watersports Complex Pili"
+      },
+      {
+        "name": "Camarines Sur Provincial Capitol Complex",
+        "type": "landmark",
+        "desc": "The seat of the provincial government since the capital moved from Naga to Pili in 1955, built on a donated lot in Barangay Cadlan. Its grounds hold the watersports complex and much of the Kaogma Festival each May.",
+        "tip": "Visit it with CWC, since both are on the same grounds in Cadlan.",
+        "photo_query": "Camarines Sur Provincial Capitol Pili"
+      },
+      {
+        "name": "St. Raphael the Archangel Parish Church",
+        "type": "church",
+        "desc": "Pili's parish church in the poblacion, the center of the town fiesta every October 23 and 24, which has been celebrated since the parish was founded in 1819.",
+        "tip": "It is a short tricycle ride from the capitol, so stop by on the way to or from CWC.",
+        "photo_query": "St. Raphael Church Pili Camarines Sur"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pili nuts",
+        "desc": "The nut of the pili tree, which grows across Bicol and is one explanation for the town's name. It comes candied, in tarts and as pili butter.",
+        "where": "Pasalubong shops in Pili and Naga"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Cimarrones Festival",
+        "when": "October",
+        "desc": "A month of street dancing, a musical night and the Miss Capital Town pageant around the town fiesta on October 23 and 24, named after the cimarrones, early residents of the Isarog area who resisted Spanish rule."
+      },
+      {
+        "name": "Kaogma Festival",
+        "when": "Last week of May",
+        "desc": "The province's foundation festival, held at the Provincial Capitol Complex in Cadlan and the Freedom Sports Complex in San Jose."
+      }
+    ],
+    "history": {
+      "heading": "From cimarrones country to provincial capital",
+      "body": "For much of the Spanish period, the country around Mt. Isarog was feared as a refuge of the Agta and of cimarrones, converts who fled the mission towns and resisted both church and civil authority. Local accounts offer several origins for the name Pili: the pili tree, an old fermented drink called polotpili, or pinili, meaning chosen, which the town's own history considers the likeliest.\n\nThe parish of St. Raphael was founded in 1819. On June 6, 1955, Republic Act 1336 moved the capital of Camarines Sur from Naga to Pili, and the provincial capitol was built on a donated lot in Cadlan.",
+      "source": "https://pili.gov.ph/history/"
+    },
+    "getting_there": {
+      "intro": "Pili is about 15 km southeast of Naga, and Naga Airport is within the town.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "By air to Naga Airport",
+          "subtitle": "under an hour from Manila",
+          "detail": "Cebu Pacific flies daily from Manila to Naga Airport in Barangay San Jose, Pili; the capitol in Cadlan is a short ride away."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney or van from Naga",
+          "subtitle": "20 to 30 minutes",
+          "detail": "Jeepneys and vans from Naga's Bicol Central Station run to Pili and on toward Iriga and the Partido towns."
+        }
+      ],
+      "footer": "Tricycles link the poblacion, the capitol in Cadlan and San Jose; habal-habal serve the upland barangays."
+    },
+    "local_tip": "If you fly out of Naga Airport, spend your last morning at CWC; the airport is in the same town, a short ride away.",
+    "faq": [
+      {
+        "question": "Is the CamSur Watersports Complex still open?",
+        "answer": "Yes. It opened in 2006, still runs its six-point cable, and the province listed it among its attractions in 2026. Check its official pages for the day's schedule."
+      },
+      {
+        "question": "Where is Naga Airport?",
+        "answer": "In Barangay San Jose, Pili, inside the Central Bicol State University of Agriculture campus, about 15 minutes from Naga City."
+      },
+      {
+        "question": "What is the Kaogma Festival?",
+        "answer": "The foundation festival of Camarines Sur, held in the last week of May at the Provincial Capitol Complex in Cadlan and the Freedom Sports Complex."
+      },
+      {
+        "question": "How far is Pili from Naga?",
+        "answer": "About 15 km, 20 to 30 minutes by jeepney or van."
+      }
+    ],
+    "tags": ["Wakeboarding", "Provincial capital", "Pili nuts", "Festivals"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pili,_Camarines_Sur",
+      "https://en.wikipedia.org/wiki/Camsur_Watersports_Complex",
+      "https://www.camarinessur.gov.ph/tourism",
+      "https://www.camarinessur.gov.ph/",
+      "https://unleashedwakemag.com/cwc-wakepark-resurgence-graeme-burress-hyperlite-wakeboard/2024/08/23/",
+      "https://pili.gov.ph/history/",
+      "https://tourism.naga.gov.ph/getting-here-and-around/"
+    ]
+  },
+  {
+    "psgc": "051729000",
+    "town": "Presentacion",
+    "province": "Camarines Sur",
+    "thin": true,
+    "lede": "Presentacion is a remote coastal town on Lagonoy Gulf, on the road from Goa toward the Caramoan peninsula. Its main draw is Aguirangan Island, a small white-sand islet a short boat ride off Barangay Maangas.",
+    "summary": [
+      "Presentacion is in the Partido district, about 61 km in a straight line east of Naga; most travelers come by way of Goa.",
+      "Aguirangan Island is off Barangay Maangas, about 10 minutes by boat from the Maangas shore or 40 to 45 minutes from Sabang port in San Jose.",
+      "Facilities are basic: the island has cottages and room for tents, but bring your own food and water.",
+      "The town also promotes waterfalls in the forest of Barangay Bulalacao and a white-sand shore in Tanawan.",
+      "Fishermen here are known for the seasonal catch of malasugui, or blue marlin, from Lagonoy Gulf."
+    ],
+    "why": "Aguirangan is a small white-sand island you can walk around in minutes, with few other visitors. It suits travelers already headed for Caramoan or the Partido coast.",
+    "when": "March to May is the best window for the boat crossing and the long road, while October has the heaviest rain. Even in summer, waves can make the landing on the island tricky.",
+    "where_to_base": "Camp on Aguirangan or use the cottages there, or stay near Sabang port in San Jose; the town itself has very little lodging.",
+    "who": "Campers and island-hoppers comfortable with basic facilities and long rides.",
+    "spots": [
+      {
+        "name": "Aguirangan Island",
+        "type": "island",
+        "desc": "A small islet off Barangay Maangas with a white, fine-sand beach shaded by coconut palms, cottages on the beachfront and on the wooded upper level, and space to pitch a tent. You can walk around the whole island, and rocks exposed at low tide on the far side hide shells and starfish.",
+        "tip": "Hire a boat in Maangas, where the island's caretaker also takes visitors across, and bring food, drinking water and a trash bag, since supplies are limited.",
+        "photo_query": "Aguirangan Island Presentacion"
+      },
+      {
+        "name": "Bulalacao Falls",
+        "type": "waterfall",
+        "desc": "Waterfalls in the rainforest of Barangay Bulalacao, which the municipality promotes for nature trips. The Partido Development Administration lists the Bulalacao and Kawa-kawa falls as favorite summer swimming spots.",
+        "tip": "Ask at the municipal hall or the Bulalacao barangay hall for a local guide, since the falls are reached on forest trails.",
+        "photo_query": "Bulalacao Falls Presentacion Camarines Sur"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Malasugui",
+        "desc": "Blue marlin, the prized seasonal catch of Presentacion's fishermen on Lagonoy Gulf and a fish the town is known for."
+      }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "Parubcan and the Presentacion family",
+      "body": "Presentacion began as Parubcan, a barrio of Lagonoy. One story says early settlers called it Caparubian, later shortened to Parubian and miswritten with a c; another ties the name to the ubi yams that grew there. Settlement grew after the 1814 eruption of Mayon, when families sailed across Lagonoy Gulf from Malinao, Tabaco and Tiwi, followed by migrants from San Jose and Caramoan.\n\nGaudencio Presentacion and his son Teodorico led the push for a separate town; during World War II Teodorico hid American soldiers in the hills and was tortured and killed with his wife. Republic Act 3421 created the municipality of Parubcan, and Republic Act 5742 of 1969 renamed it Presentacion in the family's honor.",
+      "source": "https://presentacion.gov.ph/about/"
+    },
+    "getting_there": {
+      "intro": "Presentacion is on the Lagonoy Gulf coast of the Partido district, past Goa and Lagonoy on the road toward Caramoan.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van and jeepney via Goa",
+          "subtitle": "half a day from Naga",
+          "detail": "Ride a van or bus from Naga to the Goa terminal, then a jeepney bound for Maangas or a bus bound for Caramoan, and get off at Maangas for the boats to Aguirangan."
+        },
+        {
+          "icon": "boat",
+          "title": "By boat from Sabang port, San Jose",
+          "subtitle": "40 to 45 minutes",
+          "detail": "Vans from Naga reach Sabang port in about 1.5 hours; boats for Aguirangan are hired there, since there are no regular trips."
+        }
+      ],
+      "footer": "Tricycles and habal-habal cover the town; boats to the island are hired in Maangas or at Sabang."
+    },
+    "local_tip": "Kinahulugan Falls, a cold swimming basin across the line in Lagonoy, is about 20 minutes by boat from Aguirangan, so you can add it on the way back.",
+    "faq": [
+      {
+        "question": "How do I get to Aguirangan Island?",
+        "answer": "Hire a boat in Barangay Maangas for a crossing of about 10 minutes, or from Sabang port in San Jose for about 40 to 45 minutes. There are no scheduled trips."
+      },
+      {
+        "question": "Can I camp on Aguirangan Island?",
+        "answer": "Yes. There is space for tents as well as cottages. Bring your own food, water and a trash bag."
+      },
+      {
+        "question": "Is Presentacion on the way to Caramoan?",
+        "answer": "Yes. Caramoan-bound buses from the Goa terminal pass through Presentacion, including Maangas."
+      }
+    ],
+    "tags": ["Island beach", "Camping", "Lagonoy Gulf", "Partido"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Presentacion,_Camarines_Sur",
+      "https://presentacion.gov.ph/about/",
+      "https://presentacion.gov.ph/municipal-profile/",
+      "https://presentacion.gov.ph/tourist-destinations/",
+      "https://www.philatlas.com/luzon/r05/camarines-sur/presentacion.html",
+      "https://destitutebackpacker.blogspot.com/2015/04/dreamy-and-balmy-aguirangan-island.html",
+      "https://www.nagacitydeck.com/2013/03/guide-to-aguirangan-island-and-side.html",
+      "https://pda.gov.ph/index.php/partido-profile/tourism-profile/presentacion"
+    ]
+  },
+  {
+    "psgc": "051730000",
+    "town": "Ragay",
+    "province": "Camarines Sur",
+    "thin": true,
+    "lede": "Ragay is a large rural town in the western corner of Camarines Sur, facing the gulf that shares its name. Travelers mostly pass through on the Andaya Highway, but its San Rafael shore looks out to Ogtoc Island, a small island reached by hired boat for snorkeling.",
+    "summary": [
+      "Ragay is about 79 km from Pili, on the Andaya Highway that links the province with Quezon and Manila.",
+      "Its 38 barangays run from the hills to the Ragay Gulf shore; San Rafael, Lohong and Port Junction are where visitors go for the beach.",
+      "Beach facilities are basic, mostly native huts with no stores nearby, so bring food and water.",
+      "Boats to Ogtoc Island are hired in San Rafael; the crossing takes 30 to 45 minutes.",
+      "The town has four parishes, with Santísima Trinidad in the poblacion."
+    ],
+    "why": "Ragay suits travelers who want an uncrowded gulf shore and are happy with simple huts and a hired boat. It also breaks up the long drive between Quezon and Naga.",
+    "when": "March to May gives the calmest water for the boat to Ogtoc; the hillside roads to the beaches can be slippery in the rainy season.",
+    "where_to_base": "Lodging is scarce; Naga, about 1.5 to 2 hours east, has the hotels, and some beach spots let you pitch a tent.",
+    "who": "Campers and road-trippers on the Quezon-Bicol route.",
+    "spots": [
+      {
+        "name": "San Rafael shore and Ogtoc Island",
+        "type": "island",
+        "desc": "The black-sand shore of Barangay San Rafael is known locally for sunrise and sunset views and low-tide walks, and it faces Ogtoc Island. Hired boats reach the island in 30 to 45 minutes; visitors go there to snorkel and freedive, and there are native huts but no restaurants or hotels.",
+        "tip": "Bring food, water and a tent, and arrange the boat in San Rafael before you set out.",
+        "photo_query": "Ogtoc Island Ragay Camarines Sur"
+      },
+      {
+        "name": "Bagotayoc Beach, Lohong",
+        "type": "beach",
+        "desc": "A quiet shore in Sitio Bagotayoc, Barangay Lohong, with a small beachfront resort of native huts for groups. The road down the hillside is rough.",
+        "tip": "The road gets slippery when wet, so go in dry weather and ask locals for directions on the way in.",
+        "photo_query": "Bagotayoc Beach Lohong Ragay"
+      },
+      {
+        "name": "Santísima Trinidad Parish Church",
+        "type": "church",
+        "desc": "The parish church of the poblacion, one of four parishes in Ragay along with San Lorenzo Ruiz, Nuestra Señora de la Salvación in Banga Caves and San Andres Apostol in Liboro.",
+        "tip": "Visit on the way to or from the coast; tricycles wait in the poblacion.",
+        "photo_query": "Ragay Church Camarines Sur"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Laing",
+        "desc": "Dried taro leaves slow-cooked in coconut milk with chili, the Bicol staple served in carinderias along the highway."
+      }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "A visita of Lupi on the Paculago River",
+      "body": "Ragay began as a visita of Lupi, with its first settlement along the Paculago River. Frequent Moro raids pushed the residents upstream to safer ground, and once the raids stopped they moved to the present site.\n\nThe town became a separate municipality on April 15, 1753. One story says its name came from a Spanish soldier who misheard a resident saying hagay, a word reported to mean single.",
+      "source": "https://en.wikipedia.org/wiki/Ragay"
+    },
+    "getting_there": {
+      "intro": "Ragay is in the western corner of Camarines Sur on the Andaya Highway, between Quezon province and Naga.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Naga",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Buses and vans heading west toward Lucena and Manila pass through Ragay; get off at the poblacion or at Port Junction for the coast."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Quezon",
+          "subtitle": "on the Andaya Highway",
+          "detail": "Drivers coming from Manila and Quezon reach Ragay on the Andaya Highway before continuing east to Naga."
+        }
+      ],
+      "footer": "Tricycles run from the highway to San Rafael, Port Junction and the other coastal barangays."
+    },
+    "local_tip": "Some of the beaches around Port Junction have no store nearby, so buy food and water in the poblacion before heading to the coast.",
+    "faq": [
+      {
+        "question": "What is there to do in Ragay?",
+        "answer": "Swim and camp on the gulf shore at San Rafael or Lohong, and take a hired boat to Ogtoc Island for snorkeling."
+      },
+      {
+        "question": "How do I get to Ogtoc Island?",
+        "answer": "Hire a boat in Barangay San Rafael. The crossing takes 30 to 45 minutes."
+      },
+      {
+        "question": "Where should I stay?",
+        "answer": "Ragay has very little lodging. Stay in Naga, 1.5 to 2 hours away, or bring a tent to the beach."
+      }
+    ],
+    "tags": ["Ragay Gulf", "Beach camping", "Island trip", "Road trip stop"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ragay",
+      "https://www.philatlas.com/luzon/r05/camarines-sur/ragay.html",
+      "https://nz.trip.com/moments/destination-ragay-1524463",
+      "https://sandee.com/philippines/bicol/lohong/bagotayoc-beach"
+    ]
+  },
+  {
+    "type": "province",
+    "province": "Camarines Sur",
+    "lede": "Camarines Sur spans the middle of the Bicol Peninsula, from Ragay Gulf in the west to the Caramoan peninsula facing Catanduanes, with Naga City and its September feast of Our Lady of Peñafrancia at the center. Travelers come for the pilgrim churches, cable wakeboarding in Pili, the islands of Caramoan and the lakes around Mt. Asog.",
+    "summary": [
+      "Three days covers Naga and its day trips; add a day for the Rinconada lakes and three more for Caramoan, which is a separate trip.",
+      "Naga is the base for the center of the province, with Pili, Ocampo, Milaor, Minalabac and Pasacao all about an hour or less away.",
+      "Caramoan is reached by van to Sabang port in San Jose, then an outrigger boat of 2 to 3 hours to Guijalo port, or by a long road trip through Goa.",
+      "The Peñafrancia Festival takes over Naga every September, peaking on the third weekend; book rooms early.",
+      "There is no train from Manila; fly to Naga Airport in Pili or Bicol International Airport in Albay, or ride an 8 to 10 hour bus."
+    ],
+    "why": "In a week you can follow a devotion that goes back to the early 1700s through Naga's churches, swim under Mt. Isarog's waterfalls, ride a cable wakeboard in Pili and island-hop in Caramoan. The lakes of Buhi, Bato and Baao around Mt. Asog and the Ragay Gulf beaches of Pasacao and Minalabac fill the gaps.",
+    "when": "March to May is the dry season and the best time for Caramoan's boats and the beaches of Pasacao and Minalabac. June to October is rainy and typhoons are most likely from about September to December; storm Kristine flooded Naga in October 2024. September brings the Peñafrancia crowds to Naga, and the last week of May the Kaogma Festival to the capitol in Pili.",
+    "where_to_base": "Stay in Naga for the city, Mt. Isarog, Pili and the Ragay Gulf beaches; use Iriga for Lake Buhi, Lake Bato and the Rinconada towns; and plan at least two nights in Caramoan itself, since getting there takes half a day each way.",
+    "who": "Pilgrims, beach and island travelers, wakeboarders and road-trippers crossing Bicol.",
+    "history": {
+      "heading": "From Ambos Camarines to a province of its own",
+      "body": "The Spanish organized the region around Nueva Caceres, now Naga, which became a royal city and the seat of the Bicol diocese in 1595. The two Camarines were long governed together as Ambos Camarines, and Camarines Sur was finally separated with its present boundaries on March 19, 1919.\n\nNaga served as the capital until June 6, 1955, when Republic Act 1336 moved the seat of government to Pili. The province now has two cities, Naga and Iriga, and 35 municipalities, grouped into Metro Naga, Rinconada, the Partido district and the northwest.",
+      "source": "https://en.wikipedia.org/wiki/Camarines_Sur"
+    },
+    "getting_there": {
+      "intro": "Naga is the gateway; flights, buses and the regional trains all meet there.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "By air to Naga Airport or Bicol International Airport",
+          "subtitle": "under an hour from Manila",
+          "detail": "Cebu Pacific flies daily from Manila to Naga Airport in Pili, 15 minutes from Naga City. Bicol International Airport in Daraga, Albay, has more flights and is about 2 hours by road from Naga, closer to Iriga and the Rinconada towns."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Metro Manila",
+          "subtitle": "8 to 10 hours to Naga",
+          "detail": "Buses leave Metro Manila about every 30 minutes, day and night, for Bicol Central Station in Naga, and some run directly to Pasacao."
+        },
+        {
+          "icon": "train",
+          "title": "By PNR regional train",
+          "subtitle": "no service from Manila",
+          "detail": "PNR's Bicol Commuter runs a few trips a day from Naga north to Sipocot and Lupi and south through Pili and Iriga to Legazpi. Long-distance trains from Manila are suspended, so the train is only for moving within Bicol."
+        }
+      ],
+      "footer": "Vans and jeepneys from Bicol Central Station in Naga reach most towns. For Caramoan, ride a van or bus to Sabang port in San Jose, 1 to 2 hours, then an outrigger boat to Guijalo port, 2 to 3 hours; the early boats are the surest, and trips stop in rough weather."
+    },
+    "local_tip": "If Caramoan is on your list, go there first and keep Naga for the end of the trip; boats can be cancelled by weather, and a spare day in Naga is easier to fill than one waiting at Sabang port.",
+    "faq": [
+      {
+        "question": "How many days do I need in Camarines Sur?",
+        "answer": "Three days for Naga, Mt. Isarog, Pili and a beach day in Pasacao or Minalabac. Add a day for the Rinconada lakes and three days for Caramoan."
+      },
+      {
+        "question": "How do I get to Caramoan?",
+        "answer": "Take a van from Naga to Sabang port in San Jose, 1 to 2 hours, then an outrigger boat to Guijalo port, 2 to 3 hours. Catch an early boat, since later trips depend on passengers and weather."
+      },
+      {
+        "question": "When is the Peñafrancia Festival?",
+        "answer": "Every September in Naga. The Traslacion is on the second Friday, and the fluvial procession and feast fall on the third weekend."
+      },
+      {
+        "question": "Can I take the train from Manila to Naga?",
+        "answer": "No. Long-distance PNR service from Manila is suspended. Fly to Naga Airport or Bicol International Airport, or take an 8 to 10 hour bus."
+      },
+      {
+        "question": "Which lakes can I visit?",
+        "answer": "Lake Buhi, Lake Bato and Lake Baao lie around Mt. Asog in the Rinconada district. Lake Bato is the largest lake in Bicol, and Lake Buhi is known for the tiny tabios fish. Iriga is the base."
+      }
+    ],
+    "tags": ["Peñafrancia", "Caramoan islands", "Wakeboarding", "Mt. Isarog", "Lakes", "Kinalas"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Camarines_Sur",
+      "https://en.wikivoyage.org/wiki/Camarines_Sur",
+      "https://en.wikivoyage.org/wiki/Caramoan",
+      "https://en.wikipedia.org/wiki/Caramoan",
+      "https://en.wikipedia.org/wiki/Our_Lady_of_Pe%C3%B1afrancia",
+      "https://en.wikipedia.org/wiki/Naga_station",
+      "https://tourism.naga.gov.ph/getting-here-and-around/",
+      "https://tourism.naga.gov.ph/general-information-on-naga-city/",
+      "https://www.camarinessur.gov.ph/tourism"
+    ]
+  }
+]
