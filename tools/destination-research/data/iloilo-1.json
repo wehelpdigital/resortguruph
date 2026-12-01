@@ -1,0 +1,1345 @@
+[
+  {
+    "psgc": "063001000",
+    "town": "Ajuy",
+    "province": "Iloilo",
+    "thin": false,
+    "lede": "Ajuy is a coastal town in northeastern Iloilo, about 88 km from Iloilo City, facing Ajuy Bay and the Visayan Sea. Travelers come for its small islands, the Spanish-era lighthouse on Calabazas Island and two community mangrove parks.",
+    "summary": [
+      "Buses and vans bound for Estancia or Concepcion leave Tagbak Terminal in Jaro, Iloilo City, and pass through Ajuy in about two hours.",
+      "Boats to Nasidman and Calabazas islands leave from Culasi Wharf, about 30 minutes across; Marbuena Island is reached from the community port in Barangay Mangorocoro.",
+      "The islands have simple facilities, so bring water, food and your own snorkel gear.",
+      "The fiesta of San Nicolas de Tolentino is on September 10, with the weeklong Tambobo Festival in the days before it.",
+      "Sunday is market day in the poblacion."
+    ],
+    "why": "Ajuy puts quiet islands within a two-hour ride of Iloilo City: a sandbar island, a fishing island with a marine protected area and a lighthouse first lit in 1895 are all a short pump boat ride out. On land, the Silagon mangrove boardwalk and the old hacienda at Terra Verde fill a second day.",
+    "when": "March to May brings the calmest seas and clearest water for island hopping. June to September is the wettest stretch, when boat trips can be called off in rough weather.",
+    "where_to_base": "Marbuena Island has simple bamboo cottages for a night on the island, and Terra Verde has cottages and camping on its farm in Barangay San Antonio. Otherwise treat Ajuy as a long day trip from Iloilo City.",
+    "who": "Beach and snorkeling day-trippers, families after calm water, and travelers interested in lighthouses and mangrove conservation.",
+    "spots": [
+      {
+        "name": "Marbuena Island",
+        "type": "island",
+        "desc": "A privately run island resort off Ajuy known for its crescent-shaped sandbar, a mix of fine sand and pebbles, and calm green water that suits swimming. Forest trails climb to its high points, and with weak phone signal and little light pollution it is a good place for sunsets and stargazing.",
+        "tip": "Take a bus bound for Estancia or Concepcion, get off at Mangorocoro, ride a tricycle to the community port and arrange the boat with the resort; the crossing takes 15 to 30 minutes.",
+        "photo_query": "Marbuena Island Ajuy Iloilo"
+      },
+      {
+        "name": "Nasidman Island",
+        "type": "island",
+        "desc": "A fishing island with creamy white sand, calm water and a marine protected area where visitors snorkel and paddle. Life moves at the pace of the village, and Calabazas Island with its lighthouse sits only about 150 meters away.",
+        "tip": "Pump boats leave from Culasi Wharf and take about 30 minutes; go between March and May when the sea is at its calmest.",
+        "photo_query": "Nasidman Island Ajuy"
+      },
+      {
+        "name": "Calabazas Island Lighthouse",
+        "type": "landmark",
+        "desc": "Locals call Calabazas 'Parola Island' after its lighthouse, a Spanish-era station built in the early 1890s and lit in 1895 to guide ships through the Guimaras Strait toward the port of Iloilo. The working light is a white octagonal concrete tower about 20 meters tall; the original cast-iron tower beside it has collapsed and the old keeper's house stands in ruins.",
+        "tip": "Visit on the same boat as Nasidman from Culasi Wharf; the grounds are open but the tower is closed to climbers.",
+        "photo_query": "Calabazas Island Lighthouse Ajuy Iloilo"
+      },
+      {
+        "name": "Silagon Mangrove Eco-Park",
+        "type": "park",
+        "desc": "A community mangrove park in Barangay Silagon, about 10 km from the poblacion, opened in December 2019. A 240-meter bamboo boardwalk runs out past the mangroves to shaded lookouts named after the barangay's sitios, and a trail leads to a raised pavilion that looks out to nearby islands.",
+        "tip": "Come at high tide to see fish under the boardwalk or at low tide for crabs on the mudflat; take a tricycle from town toward Puente Bunglas and expect a small entrance fee.",
+        "photo_query": "Silagon Mangrove Eco-Park Ajuy"
+      },
+      {
+        "name": "Pedada Integrated Mangrove Ecopark",
+        "type": "park",
+        "desc": "A 17.2-hectare mangrove and water reserve in Barangay Pedada, protected by a municipal ordinance since 2021, with natural and planted mangroves, coastal forest and breakwaters that hold the shoreline. A study of Pedada Bay counted 18 true mangrove species, and the DENR and the provincial government hold planting days here.",
+        "tip": "Facilities are basic, so check with the Ajuy tourism office before going and wear footwear that can get muddy.",
+        "photo_query": "Pedada mangrove Ajuy Iloilo"
+      },
+      {
+        "name": "Terra Verde Integrated Eco-farm",
+        "type": "farm",
+        "desc": "A farm and forest park on the old Hacienda San Antonio in Barangay San Antonio, with camping areas, nature walks, lake paddling, fishing and cottages. Inside the grounds stands the 1912 simborio, the brick smokestack of the hacienda's mill, still inscribed 'Hacienda de San Antonio' and 'Sitio Bayugo'.",
+        "tip": "The entrance is on the highway just before the town center; meals such as chicken binakol are served by appointment, so call ahead.",
+        "photo_query": "Terra Verde Ajuy simborio"
+      },
+      {
+        "name": "San Nicolas de Tolentino Church",
+        "type": "church",
+        "desc": "The parish church of Ajuy, dedicated to the town's patron saint. Inside is a large wooden post, the last remnant of the town's original wooden structures, and the concrete belfry holds a bell dated 1895.",
+        "tip": "It is in the poblacion; visit around September 10 to see the fiesta procession.",
+        "photo_query": "Ajuy Church Iloilo San Nicolas de Tolentino"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Tinuob nga sisi",
+        "desc": "Sisi shellfish wrapped in banana leaves with salt, sugar, lemongrass and ginger, then steamed or grilled. It comes from the fishing families of Barangay Silagon, where it has long been a cheap and filling meal.",
+        "where": "Barangay Silagon"
+      },
+      {
+        "name": "Seafood valenciana",
+        "desc": "Ajuy's local take on paella, cooked with seafood from the bay and served with chicken binakol and lumpia at Terra Verde.",
+        "where": "Terra Verde Integrated Eco-farm"
+      },
+      {
+        "name": "Terra Verde buko pie and cassava",
+        "desc": "Homemade buko pie, cheesy cassava and banana muffins baked from the farm's own produce, good as pasalubong.",
+        "where": "Terra Verde Integrated Eco-farm"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Tambobo Festival",
+        "when": "Early September, the week before the fiesta",
+        "desc": "A weeklong town celebration leading up to the feast of San Nicolas de Tolentino, recently paired with public services such as a free pet neutering drive."
+      },
+      {
+        "name": "Feast of San Nicolas de Tolentino",
+        "when": "September 10",
+        "desc": "The town fiesta, with Mass and a procession for Ajuy's patron saint."
+      }
+    ],
+    "history": {
+      "heading": "From Asui to Ajuy",
+      "body": "Ajuy began as a small settlement of Malayan settlers on the north bank of the Gubaton River, near present-day Barangay Lanjagan, which the early inhabitants called Asui. The popular story of the name says a Spanish official listing coastal villages asked a man gathering firewood what the place was called. Thinking he was asked about the wood, the man answered 'kahoy', which the official wrote down as Ajoy, later Ajuy.\n\nAs trade with nearby islands grew, the poblacion moved to its present, easier site. Ajuy was long part of Sara and became a separate municipality in 1917, after a push led by Dionisio Diel, Alejo Posadas, Manuel Arones and Antonio Manipula. Offshore, the Calabazas Island lighthouse was lit in 1895 for ships bound for the port of Iloilo.",
+      "source": "https://www.oocities.org/dost6/iloilo/ajuy.html"
+    },
+    "getting_there": {
+      "intro": "Ajuy is about 88 km north of Iloilo City. From Iloilo International Airport in Cabatuan, head to Tagbak Terminal in Jaro for buses up the east coast.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Tagbak Terminal, Iloilo City",
+          "subtitle": "about 2 hours",
+          "detail": "Ceres buses and vans bound for Estancia or Concepcion pass through Ajuy. Tell the conductor if you are getting off at the poblacion, Culasi or Mangorocoro."
+        },
+        {
+          "icon": "boat",
+          "title": "By pump boat to the islands",
+          "subtitle": "15 to 30 minutes",
+          "detail": "Boats for Nasidman and Calabazas leave from Culasi Wharf. Boats for Marbuena leave from the Mangorocoro community port and are best arranged with the resort."
+        }
+      ],
+      "footer": "Tricycles and single motorcycles get you around town, to the wharves and out to Silagon."
+    },
+    "local_tip": "Hire one boat at Culasi Wharf for both Nasidman and Calabazas, since the two islands are only about 150 meters apart, and agree on the pick-up time with the boatman before he leaves you.",
+    "faq": [
+      {
+        "question": "How do I get to Nasidman Island?",
+        "answer": "Take a bus from Tagbak Terminal in Iloilo City to Ajuy, then a tricycle to Culasi Wharf. Pump boats cross to Nasidman in about 30 minutes."
+      },
+      {
+        "question": "Can you stay overnight on Marbuena Island?",
+        "answer": "Yes. The island resort has simple bamboo cottages. Book ahead and arrange your boat from Mangorocoro with the resort."
+      },
+      {
+        "question": "Can you climb the Calabazas lighthouse?",
+        "answer": "No. You can walk the grounds, but the tower is closed. The working light is a white concrete tower, and the original cast-iron tower has collapsed."
+      },
+      {
+        "question": "When is the best time to visit Ajuy?",
+        "answer": "March to May, when seas are calm for island hopping. June to September is the wettest period."
+      },
+      {
+        "question": "Is Ajuy good for families?",
+        "answer": "Yes. The calm water at Marbuena and Nasidman suits children, and the Silagon boardwalk is an easy walk."
+      }
+    ],
+    "tags": ["Island hopping", "Lighthouse", "Mangroves", "Sandbar", "Farm park"],
+    "sources": [
+      "https://www.oocities.org/dost6/iloilo/ajuy.html",
+      "https://en.wikipedia.org/wiki/Ajuy,_Iloilo",
+      "https://ahroundph.com/blog/2022/12/11/marbuena-island/",
+      "https://mybeautifuliloilo.blogspot.com/2015/03/lovely-sandy-island-strips-in-ajuy.html",
+      "https://tribune.net.ph/2019/11/17/the-joy-of-ajuy",
+      "https://www.ibiblio.org/lighthouse/phpan.htm",
+      "https://www.panaynews.net/?p=338887",
+      "https://mybeautifuliloilo.blogspot.com/2020/02/silagon-mangrove-eco-park-green-escape_9.html",
+      "https://cmpg.upv.edu.ph/heritage-location/iloilo/ajuy/",
+      "https://mybeautifuliloilo.blogspot.com/2012/05/in-lap-of-nature-at-terra-verde-farm.html",
+      "https://iloilo.gov.ph/en/health-news/ajuy-integrates-neutering-activity-tambobo-festival",
+      "https://ileco3.com/2024/09/iloilo-iii-electric-cooperative-inc-joins-in-the-celebration-of-feast-of-san-nicolas-de-tolentino-an-annual-municipal-town-fiesta-of-municipality-of-ajuy-and-home-of-tambobo-festival-in-the-5th-dist",
+      "https://shemaegomez.com/?p=25062"
+    ]
+  },
+  {
+    "psgc": "063002000",
+    "town": "Alimodian",
+    "province": "Iloilo",
+    "thin": false,
+    "lede": "Alimodian is an upland farming town about 25 km west of Iloilo City, where the rice fields of the poblacion give way to the cool vegetable barangays called the Seven Cities and the trail up Mt. Agua Colonia. Most visitors come for a mountain day hike, the 1864 Augustinian church or the Lenten walk up Agony Hill.",
+    "summary": [
+      "Jeepneys and vans run from Iloilo City to the poblacion in about an hour.",
+      "The Seven Cities, a cluster of upland vegetable barangays, are about 25 km and an hour by motorcycle above the poblacion, and a single jeepney makes the trip only twice a day.",
+      "Mt. Agua Colonia is a day hike from Barangay Lico, with a viewpoint over the Bato Dungok rock pinnacle near the top; hire a local guide.",
+      "The fiesta of St. Thomas of Villanova is on September 22, and Agony Hill fills with pilgrims during Holy Week.",
+      "Market days are Tuesday and Friday."
+    ],
+    "why": "Alimodian is the nearest true mountain country to Iloilo City, with farm roads climbing from rice paddies to steep vegetable slopes and a summit trail that takes a full, satisfying day. Back in the poblacion, the old church and the plaza make an unhurried last stop.",
+    "when": "December to May is the drier stretch, and the cool mornings from December to February suit hiking. From June to November rain makes the upland roads slippery and some slopes are prone to landslides, so check conditions before driving up.",
+    "where_to_base": "The town has few lodgings, so most visitors sleep in Iloilo City and come up for the day. Hikers on Agua Colonia can arrange to camp at the large sloping campsite below the summit with their guide.",
+    "who": "Day hikers, travelers who like farm roads and cool upland air, and pilgrims visiting churches and Stations of the Cross.",
+    "spots": [
+      {
+        "name": "Mt. Agua Colonia and Bato Dungok",
+        "type": "mountain",
+        "desc": "The town's highest ground, in the uplands that form part of the Bucari range, climbed as a day hike from Barangay Lico. The trail passes woodland and a wide sloping campsite with a view of Guimaras, then dense forest where hikers have seen hornbills and monkeys, and finishes with rock scrambling. About 10 minutes from the summit, the Puting Bato viewpoint looks over Bato Dungok, a leaning rock pinnacle.",
+        "tip": "Ride a habal-habal from the poblacion to Lico, hire a local guide, and allow about two hours up and two hours down.",
+        "photo_query": "Bato Dungok Mt. Agua Colonia Alimodian"
+      },
+      {
+        "name": "Seven Cities",
+        "type": "farm",
+        "desc": "A cluster of seven upland barangays, among them Cabacanan Proper, Cabacanan Rizal, Tabug, Umingan, Manasa, Lico and Dao, where farmers grow organic vegetables on steep slopes. New concrete roads, a 60-meter bridge and slope protection have made the area easier to reach, and the draw is the cool air and the views over the farms.",
+        "tip": "Public transport is a single jeepney twice a day, so rent a motorcycle with driver from the poblacion for the roughly one-hour ride up.",
+        "photo_query": "Seven Cities Alimodian Iloilo vegetable farms"
+      },
+      {
+        "name": "St. Thomas of Villanova Parish Church",
+        "type": "church",
+        "desc": "The Augustinian church of Alimodian, begun in December 1859 and opened to the public in December 1864. An earthquake in 1887 toppled the stone statue of St. Augustine above its main door, and a 1948 quake damaged it again before restoration in the late 1990s and early 2000s.",
+        "tip": "It is in the poblacion; time a visit with the September 22 fiesta to see the town at its fullest.",
+        "photo_query": "Alimodian Church Iloilo"
+      },
+      {
+        "name": "Agony Hill",
+        "type": "landmark",
+        "desc": "A hill with the Stations of the Cross, blessed in 1967, including a statue scene of the Last Supper. Catholics from Alimodian and nearby towns climb it during Lent to pray the Way of the Cross.",
+        "tip": "Go on an ordinary morning for a quiet walk, or on Good Friday to see the pilgrimage.",
+        "photo_query": "Agony Hill Alimodian"
+      },
+      {
+        "name": "Alimodian Public Plaza",
+        "type": "park",
+        "desc": "The town square, once a first-place winner in a national beautification contest. In December it lights up for Pailaw sa Plaza, with lantern and Christmas tree competitions and food stalls around it.",
+        "tip": "Come after dark in December for the lights, and pick up bananas and vegetables at the public market on Tuesday or Friday.",
+        "photo_query": "Alimodian plaza Iloilo"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Bananas",
+        "desc": "Bananas are one of Alimodian's main crops, and the Semana sang Alimodian has featured a saging food showcase of banana dishes.",
+        "where": "Public market, Tuesdays and Fridays"
+      },
+      {
+        "name": "Upland vegetables",
+        "desc": "Carrots, cauliflower, broccoli and other highland crops grown organically in the Seven Cities.",
+        "where": "Public market or the farms in the Seven Cities"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Fiesta of St. Thomas of Villanova",
+        "when": "September 22",
+        "desc": "A week of activities and a feria lead up to the feast of the town's patron saint."
+      },
+      {
+        "name": "Semana sang Alimodian and Himud-os Festival",
+        "when": "March",
+        "desc": "A week celebrating the town's history, arts and culture, opened with the Himud-os Festival tribe competition and filled with farm fairs, a banana food showcase and talent nights."
+      },
+      {
+        "name": "Pailaw sa Plaza",
+        "when": "December",
+        "desc": "The Christmas lights switch-on that opens the season, followed by lantern and Christmas tree contests around the plaza."
+      }
+    ],
+    "history": {
+      "heading": "From Ogtong to Alimodian",
+      "body": "Alimodian was founded in 1754 by Capitan Agustin Magtanong and separated from Ogtong, now Oton, on August 20, 1756. The name is often traced to alimodia, an old Visayan word for Job's tears, a grain plant that grew in the area. The Augustinians laid the cornerstone of the present church in 1859 and opened it in 1864.\n\nThe town became an independent municipality on January 1, 1919. During the Japanese occupation, the Taban massacre took place here on August 17, 1942. Today Alimodian lives off its farms, from the rice lands along the Aganan River to the vegetable barangays in the uplands.",
+      "source": "https://en.wikipedia.org/wiki/Alimodian"
+    },
+    "getting_there": {
+      "intro": "Alimodian is about 25 km west of Iloilo City, roughly an hour by road. From Iloilo International Airport, go by car or pass through the city.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney or van from Iloilo City",
+          "subtitle": "about 1 hour",
+          "detail": "Jeepneys and vans to Alimodian leave from Iloilo City, including from the Jaro Public Market area."
+        },
+        {
+          "icon": "car",
+          "title": "By habal-habal to the uplands",
+          "subtitle": "about 1 hour to the Seven Cities",
+          "detail": "Hire a motorcycle from the poblacion for Lico and the other upland barangays, since the only jeepney runs twice a day."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion. Upland roads are steep, so a local driver is safer than driving yourself in the rain."
+    },
+    "local_tip": "If you hike Agua Colonia, agree on the pick-up time with your habal-habal driver before you start, since rides back down from the uplands are scarce later in the day.",
+    "faq": [
+      {
+        "question": "How far is Alimodian from Iloilo City?",
+        "answer": "About 25 km, roughly an hour by jeepney or van."
+      },
+      {
+        "question": "Do I need a guide for Mt. Agua Colonia?",
+        "answer": "It is wise to hire one. The trail from Lico crosses forest and ends with rock scrambling, and local guides know the way to the Bato Dungok viewpoint."
+      },
+      {
+        "question": "What are the Seven Cities?",
+        "answer": "A cluster of seven upland barangays known for organic vegetable farming and cooler weather, about an hour above the poblacion by motorcycle."
+      },
+      {
+        "question": "When is the Alimodian fiesta?",
+        "answer": "September 22, for St. Thomas of Villanova, after a week of activities and a feria."
+      }
+    ],
+    "tags": ["Mountain hike", "Upland farms", "Heritage church", "Holy Week", "Bananas"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alimodian",
+      "https://www.pinoymountaineer.com/?p=9647",
+      "https://iloilo.gov.ph/node/146",
+      "https://mybeautifuliloilo.blogspot.com/2018/03/semana-sang-alimodian-crackling-with.html",
+      "https://www.panaynews.net/himud-os-festival-to-push-through-alonsabe-precautions-vs-covid-19-will-be-taken/",
+      "https://shemaegomez.com/?p=23237",
+      "https://thenewstoday.info/2007/03/22/41.areas.in.wv.landslide.risk.html",
+      "https://mb.com.ph/2022/07/06/road-access-to-seven-cities-in-iloilo-completed/",
+      "https://iloilo.gov.ph/index.php/en/infrastructure-news/alimodians-seven-cities-gain-boost-new-bridge-gym"
+    ]
+  },
+  {
+    "psgc": "063003000",
+    "town": "Anilao",
+    "province": "Iloilo",
+    "thin": true,
+    "lede": "Anilao is a small fishing and farming town on the Guimaras Strait, about 42 km from Iloilo City, best known in the province for its Banaag Festival of lights and its ginamos. There is little built for tourists, but it makes a short stop between Barotac Nuevo and Banate.",
+    "summary": [
+      "Anilao is about 42 km from Iloilo City, on the coast between Barotac Nuevo and Banate.",
+      "The Banaag Festival, a dance-drama contest in costumes fitted with lights, is held on October 31 for the town's foundation day.",
+      "Ginamos (shrimp or fish paste), kalkag (dried shrimp) and tapukal (smoked shrimp) are the products to take home.",
+      "The parish fiesta for St. Rita of Cascia falls on May 21 and 22.",
+      "Visitor facilities are few, so plan Anilao as a short stop rather than an overnight."
+    ],
+    "why": "Anilao's draw is its traditions more than its sights: a festival that retells the town's history of Moro raids with light, and shrimp-paste makers whose ginamos has been a home industry for generations. It pairs well with Banate and Barotac Nuevo on a coastal day out.",
+    "when": "Come on October 31 for the Banaag Festival, or in the drier months from about January to May for the coast. The rainy season runs roughly June to November.",
+    "where_to_base": "Stay in Iloilo City and take Anilao in as part of a day along the coast; the town has little lodging.",
+    "who": "Festival-goers, food travelers curious about fermented seafood, and church visitors on a northern Iloilo road trip.",
+    "spots": [
+      {
+        "name": "Sta. Rita de Cascia Parish Church",
+        "type": "church",
+        "desc": "Anilao's parish has been under St. Rita of Cascia since 1734, though its colonial-era church did not survive. The present church has the saint's image in the gable of its portico, round and pointed arch windows, cut-glass panes in the pediment and a single bell tower.",
+        "tip": "It is in the poblacion; Sunday morning Masses are the surest time to find it open.",
+        "photo_query": "Anilao Church Iloilo Santa Rita de Cascia"
+      },
+      {
+        "name": "Palaypay simborio",
+        "type": "heritage",
+        "desc": "A late 19th-century simborio, the smokestack of an old sugar mill, still stands in Barangay Palaypay as a reminder of the sugar farming that once shaped the town.",
+        "tip": "It is not a staffed site, so ask a tricycle driver or residents in Palaypay for directions and permission before walking up to it.",
+        "photo_query": "simborio Palaypay Anilao Iloilo"
+      },
+      {
+        "name": "Anilao Marine Sanctuary",
+        "type": "dive site",
+        "desc": "Fisherfolk in Barangay Dangulaan have guarded this stretch of sea since the late 2000s, starting a coral garden in 2009 and helping drop about 600 artificial reefs. It is one of the protected areas in the Banate Bay resource management council that Anilao shares with Banate, Barotac Nuevo and Barotac Viejo.",
+        "tip": "There are no regular tours, so coordinate with the municipal office or the Dangulaan fisherfolk before going out by boat.",
+        "photo_query": "Anilao Iloilo marine sanctuary Dangulaan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Ginamos",
+        "desc": "Fish or shrimp fermented in heavy salt for months, sun-dried and wrapped in dried banana leaf. It is Anilao's One Town, One Product and a long-running home industry."
+      },
+      {
+        "name": "Kalkag and tapukal",
+        "desc": "Dried shrimp and smoked shrimp, made by the same shrimp-processing households that produce the town's ginamos."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Banaag Festival",
+        "when": "October 31, on the eve of the November 1 foundation day",
+        "desc": "A dance-drama contest among the town's districts in costumes fitted with lights, recalling the torches lit on the baluarte to warn of Moro raiders. It won Best Tourism Event in the municipal category at the Pearl Awards of the Association of Tourism Officers of the Philippines."
+      },
+      {
+        "name": "Feast of St. Rita of Cascia",
+        "when": "May 21 to 22",
+        "desc": "The religious fiesta of the parish."
+      }
+    ],
+    "history": {
+      "heading": "A fishing village named after a tree",
+      "body": "Anilao was founded by fishermen before the Spanish arrived, and it takes its name from the anilao tree that grew thick along the Anilao River. It was a visita of Dumangas by 1714 and became a parish under St. Rita of Cascia in 1734, then was passed between Pototan, Dumangas, Barotac Nuevo and Banate as Moro raids emptied and refilled the coast. Residents kept watch from a bamboo baluarte and lit torches at night to warn of raiders.\n\nAnilao was a barrio of Banate when President Manuel L. Quezon signed Executive Order No. 220, making it a separate municipality on November 1, 1939. That date is still kept as foundation day, and the warning torches live on in the Banaag Festival.",
+      "source": "https://www.oocities.org/dost6/iloilo/anilao.html"
+    },
+    "getting_there": {
+      "intro": "Anilao is about 42 km northeast of Iloilo City by road, on the coastal route north toward Banate.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Tagbak Terminal, Iloilo City",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Buses and vans heading up the east coast toward Banate and Barotac Viejo pass through Anilao; ask to be let off at the poblacion."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion and the nearby barangays."
+    },
+    "local_tip": "If you buy banana-leaf-wrapped ginamos to take home, seal it in two plastic bags before it goes into your luggage; the smell travels.",
+    "faq": [
+      {
+        "question": "What is the Banaag Festival?",
+        "answer": "Anilao's festival of lights, a dance-drama contest with illuminated costumes held on October 31 for the town's foundation day."
+      },
+      {
+        "question": "What should I buy in Anilao?",
+        "answer": "Ginamos, the town's shrimp or fish paste, along with kalkag (dried shrimp) and tapukal (smoked shrimp)."
+      },
+      {
+        "question": "Is Anilao, Iloilo the same as Anilao in Batangas?",
+        "answer": "No. The Batangas Anilao is the dive area in Mabini. Anilao, Iloilo is a separate municipality on Panay, facing the Guimaras Strait."
+      },
+      {
+        "question": "How long should I spend in Anilao?",
+        "answer": "A couple of hours covers the church and a look around town. Combine it with Banate or Barotac Nuevo for a full day."
+      }
+    ],
+    "tags": ["Festival of lights", "Ginamos", "Heritage church", "Coastal town"],
+    "sources": [
+      "https://www.oocities.org/dost6/iloilo/anilao.html",
+      "https://en.wikipedia.org/wiki/Anilao,_Iloilo",
+      "https://www.philatlas.com/visayas/r06/iloilo/anilao.html",
+      "https://www.theoldchurches.com/?p=2930",
+      "https://www.philstar.com/entertainment/2018/11/15/1868582/entertainment",
+      "https://lifestyle.inquirer.net/?p=176749",
+      "https://cmpg.upv.edu.ph/heritage-location/iloilo/anilao/",
+      "https://www.thenewstoday.info/2009/10/29/the.ginamos.of.anilao.html",
+      "https://thenewstoday.info/2008/04/11/5.protected.areas.identified.in.northern.iloilo.towns.html"
+    ]
+  },
+  {
+    "psgc": "063004000",
+    "town": "Badiangan",
+    "province": "Iloilo",
+    "thin": true,
+    "lede": "Badiangan is a small inland farming town in central Iloilo, about 39 km from Iloilo City, carved out of Janiuay in 1967. Its main visitor stop is Ephrathah Farm, an organic farm and inland resort with a glass chapel, and Barangay Tamocol keeps a marker to a hero of the Philippine-American War.",
+    "summary": [
+      "Badiangan is about 39 km from Iloilo City; most visitors come through Janiuay and take a tricycle from the Janiuay public market.",
+      "It is a town of rice, sugarcane, bamboo, ginger and buyo (betel leaf) farms, with weavers and bamboo-blind makers in some barangays.",
+      "Ephrathah Farm in Barangay Sariri is an organic farm and inland resort with rooms, group dormitories and a restaurant.",
+      "Foundation Day is June 17, the date in 1967 when the law creating the town was signed.",
+      "There are few other visitor facilities, so plan it as a half-day stop."
+    ],
+    "why": "Badiangan is for travelers who want rural Iloilo rather than sights: an organic farm where you can pick fruit in season, and quiet barangays with craft traditions such as bamboo blind weaving. History buffs can look up the marker to Captain Agustin Tirador in Tamocol.",
+    "when": "The drier months from about December to May are best for farm visits and country walks. June to September brings the heaviest rain.",
+    "where_to_base": "Ephrathah Farm has air-conditioned rooms and dormitories for groups. Otherwise stay in Iloilo City, about an hour and a half away.",
+    "who": "Families, school groups and couples after a farm stay, and travelers tracing local revolutionary history.",
+    "spots": [
+      {
+        "name": "Ephrathah Farm",
+        "type": "farm",
+        "desc": "A family-run organic farm and inland resort in Barangay Sariri, about 40 km from Iloilo City, growing papaya, dragon fruit, vegetables and rice. Visitors walk the grounds, pick fruit in season on request, eat at the farm restaurant and stay in rooms or group dormitories, and its glass chapel is a favorite for weddings and engagement photos.",
+        "tip": "Take a tricycle from the Janiuay public market, and call ahead before a weekend visit.",
+        "photo_query": "Ephrathah Farm Badiangan Iloilo"
+      },
+      {
+        "name": "Capt. Agustin Tirador Marker",
+        "type": "heritage",
+        "desc": "A monument in Barangay Tamocol at the spot where Captain Agustin Tirador was killed during the Philippine-American War. Tamocol was also one of the places where babaylan-led uprisings rose against Spanish rule.",
+        "tip": "Ask in the poblacion for directions to Tamocol and go with a local who can point out the marker.",
+        "photo_query": "Agustin Tirador monument Tamocol Badiangan"
+      },
+      {
+        "name": "Washington Baptist Church",
+        "type": "church",
+        "desc": "A Baptist congregation in Barangay Sinuagan founded in 1908 by American missionaries and local converts, who first met in homes and then in a bamboo and cogon chapel that doubled as a school. The church was damaged in World War II and rebuilt by the community.",
+        "tip": "It is an active congregation, so visit respectfully, ideally on a Sunday when members are around.",
+        "photo_query": "Washington Baptist Church Sinuagan Badiangan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Ephrathah juice",
+        "desc": "A farm drink of lemongrass, ginger, calamansi, malunggay and basil, made with herbs grown on the Sariri farm.",
+        "where": "Ephrathah Farm"
+      },
+      {
+        "name": "Organic farm produce",
+        "desc": "Vegetables, papaya, dragon fruit and brown eggs from Ephrathah's organic farm, sold to visitors when in season.",
+        "where": "Ephrathah Farm"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Badiangan Foundation Day",
+        "when": "June 17",
+        "desc": "Marks the 1967 signing of Republic Act 5006, which separated Badiangan from Janiuay. In the mid-2000s the anniversary was celebrated with the Pandayan Festival."
+      }
+    ],
+    "history": {
+      "heading": "Kabadiangan, the place of badiang",
+      "body": "The town's name comes from kabadiangan, a place where badiang, a large-leaved wild plant of the gabi family, grew thick along the streams. Folklore says the first Spaniards asked the name of the place, and residents, thinking they meant the plants, answered ka-badiangan. Under Spain, babaylan-led uprisings broke out in Tamocol and Ilongbukid, and in the Philippine-American War Captain Agustin Tirador died at Tamocol.\n\nBadiangan was a group of barrios of Janiuay until Republic Act 5006, authored by Congresswoman Gloria M. Tabiana and signed on June 17, 1967, made it a separate municipality. Many residents joined the guerrillas during the Japanese occupation, and their veterans' groups still keep that memory.",
+      "source": "https://www.oocities.org/dost6/iloilo/badiangan.html"
+    },
+    "getting_there": {
+      "intro": "Badiangan is about 39 km from Iloilo City in the central part of the province, reached through Janiuay.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney or van to Janiuay, then tricycle",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Take public transport from Iloilo City to the Janiuay public market, then a tricycle to the Badiangan poblacion or straight to Ephrathah Farm in Sariri."
+        }
+      ],
+      "footer": "Tricycles are the main way to move between the poblacion and the barangays."
+    },
+    "local_tip": "Ask Ephrathah Farm what is in season before you go, since fruit picking depends on the harvest.",
+    "faq": [
+      {
+        "question": "How do I get to Ephrathah Farm?",
+        "answer": "Get to the Janiuay public market by jeepney or van from Iloilo City, then take a tricycle to Barangay Sariri in Badiangan."
+      },
+      {
+        "question": "Is Damires Hills in Badiangan?",
+        "answer": "Damires Hills is generally described as being in neighboring Janiuay, on the road toward Badiangan and Mina. It is close enough to pair with a Badiangan visit."
+      },
+      {
+        "question": "Is Badiangan worth a stop?",
+        "answer": "It suits travelers looking for a farm stay or a quiet rural afternoon. There are few other sights, so most people pair it with Janiuay or Cabatuan."
+      }
+    ],
+    "tags": ["Farm stay", "Rural Iloilo", "Local history", "Glass chapel"],
+    "sources": [
+      "https://www.oocities.org/dost6/iloilo/badiangan.html",
+      "https://en.wikipedia.org/wiki/Badiangan",
+      "https://cmpg.upv.edu.ph/heritage-location/iloilo/badiangan/",
+      "https://mybeautifuliloilo.blogspot.com/2014/04/simple-comforts-and-rural-tranquility.html",
+      "https://batasnatin.com/explainers/ra-5006-explained-the-creation-of-the-municipality-of-badiangan",
+      "https://thenewstoday.info/2006/06/16/badiangan.celebrates.3rd.pandayan.festival.html",
+      "https://business.inquirer.net/?p=261460"
+    ]
+  },
+  {
+    "psgc": "063005000",
+    "town": "Balasan",
+    "province": "Iloilo",
+    "thin": true,
+    "lede": "Balasan is the commercial center of far-northern Iloilo, about 128 km from Iloilo City, where buses from Iloilo and Roxas stop and travelers bound for the Gigantes islands change to tricycles for Bancal Port in Carles. It has few sights of its own, but its lechon and bibingka are known across the province.",
+    "summary": [
+      "Balasan is about 128 km and roughly three hours by bus from Iloilo City, and about two hours from Roxas City.",
+      "Many travelers heading to Islas de Gigantes get off at the Balasan terminal and ride a tricycle or habal-habal to Bancal Port in Carles, the jump-off for the islands.",
+      "The town center is compact and walkable, with the public market, shops and pension houses close together.",
+      "The Lechon Festival opens the fiesta of St. Anne, whose feast falls on July 26.",
+      "Balasan bibingka is the pasalubong to look for."
+    ],
+    "why": "Balasan is less a destination than a useful stop: the place to eat, stock up and sleep before or after the Gigantes islands, with the widest spread of shops and services in northern Iloilo. Time it with the July fiesta and you get the town's roast pig at its best.",
+    "when": "February to May is the driest stretch and the best time to pair Balasan with the islands. Come in July for the Lechon Festival and the St. Anne fiesta; the heaviest rain falls from June to September.",
+    "where_to_base": "Pension houses and lodging houses in the town proper make Balasan a practical overnight stop before an early boat from Bancal Port in Carles.",
+    "who": "Island-bound travelers who need a night or a meal on the way, and food travelers chasing Iloilo lechon.",
+    "spots": [
+      {
+        "name": "St. Anne Parish Church",
+        "type": "church",
+        "desc": "The parish church in Barangay Del Rosario, founded in 1895, the same year a royal decree made Balasan a town. Its entrance is sheltered by a portico flanked by statues of saints, below a large pediment with a Marian symbol and a concrete bell tower on one side.",
+        "tip": "It stands on the main road through town; visit in late July when it is dressed for the St. Anne fiesta.",
+        "photo_query": "Balasan Church Iloilo St. Anne"
+      },
+      {
+        "name": "Balasan Public Market and Poblacion",
+        "type": "market",
+        "desc": "Balasan's poblacion is the shopping hub of northern Iloilo and small enough to cover on foot. The market sells the catch from nearby waters, including bangus, oysters, shrimp and mud crabs, along with produce from the surrounding farms.",
+        "tip": "Go in the morning for the freshest seafood, and pick up bibingka for the road.",
+        "photo_query": "Balasan Iloilo public market"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Balasan lechon",
+        "desc": "Suckling pig stuffed with lemongrass, garlic, onions, tamarind leaves and local herbs, then roasted for hours over low charcoal heat. Locals rank it among the best in the province, and the town holds a festival for it.",
+        "where": "Roasters in the poblacion, and the main street during the Lechon Festival"
+      },
+      {
+        "name": "Balasan bibingka",
+        "desc": "A milky, sticky rice cake with grated coconut, the town's standard pasalubong. Balasan makers also travel to Jaro at fiesta time to sell it.",
+        "where": "Vendors and bakers in the poblacion"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Lechon Festival",
+        "when": "Usually July, at the start of the town fiesta",
+        "desc": "Roast pigs fill the street in front of the town hall, and a boodle fight lunch is eaten by hand on banana leaves. Dates have shifted between late June and late July over the years."
+      },
+      {
+        "name": "Feast of St. Anne",
+        "when": "July 26",
+        "desc": "The religious and municipal fiesta of Balasan."
+      }
+    ],
+    "history": {
+      "heading": "A settlement on the sands of the Bangon River",
+      "body": "In the mid-1800s Francisco Areola received permission from the military governor of Capiz to bring about fifty families from Navas to settle at Punat Bolocawi, now part of Carles. He later sent Vicente Navales to find land with a better food supply, and the settlers moved to a riverbank near today's Barangay Maya. The name is usually traced to balas, the sand along the Bangon River, though another account credits settlers from Abaca, Passi, who were all surnamed Balasa.\n\nA royal decree dated July 10, 1895 made Balasan a town, and the St. Anne parish was founded the same year. Carles was folded into Balasan as a barrio in 1904 and separated again in 1920, and Batad, once an arrabal of Balasan, became its own municipality in 1949.",
+      "source": "https://en.wikipedia.org/wiki/Balasan,_Iloilo"
+    },
+    "getting_there": {
+      "intro": "Balasan is about 128 km north of Iloilo City and 58 km from Roxas City, Capiz, on the main road through northern Iloilo.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Tagbak Terminal, Iloilo City",
+          "subtitle": "about 2.5 to 3 hours",
+          "detail": "Ceres buses and vans bound for Balasan, Estancia or Carles leave through the day; trips to Balasan run more often than those to Carles."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Roxas City",
+          "subtitle": "about 2 hours",
+          "detail": "Take a bus bound for Estancia and get off at the Balasan terminal."
+        },
+        {
+          "icon": "car",
+          "title": "By tricycle to Bancal Port, Carles",
+          "subtitle": "about 30 minutes",
+          "detail": "Tricycles and habal-habal wait at the Balasan terminal for the ride to Bancal Port, where boats leave for Islas de Gigantes."
+        }
+      ],
+      "footer": "The poblacion is walkable, the bus station is about 1 km from the center, and tricycles cover the rest of town."
+    },
+    "local_tip": "If you are taking the public boat to Gigantes, sleep in Balasan and leave early, because you need to be at Bancal Port well before departure to register and buy a ticket.",
+    "faq": [
+      {
+        "question": "Is Balasan the jump-off point for Islas de Gigantes?",
+        "answer": "Not exactly. Boats leave from Bancal Port in Carles, but many buses stop at Balasan, and a tricycle takes you from the terminal to the port in about 30 minutes."
+      },
+      {
+        "question": "How long is the bus from Iloilo City to Balasan?",
+        "answer": "About 2.5 to 3 hours from Tagbak Terminal in Jaro."
+      },
+      {
+        "question": "What food is Balasan known for?",
+        "answer": "Lechon roasted with lemongrass and herbs, and bibingka, a sticky coconut rice cake that makes good pasalubong."
+      },
+      {
+        "question": "When is the Balasan fiesta?",
+        "answer": "The feast of St. Anne is July 26, and the Lechon Festival opens the fiesta in the days before it."
+      }
+    ],
+    "tags": ["Gateway town", "Lechon", "Bibingka", "Islas de Gigantes"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Balasan,_Iloilo",
+      "https://www.oocities.org/dost6/iloilo/balasan.html",
+      "https://iloilo.gov.ph/balasan",
+      "https://www.theoldchurches.com/?p=2874",
+      "https://www.parishph.com/2022/06/parish-of-st-anne-balasan-iloilo.html",
+      "https://mybeautifuliloilo.blogspot.com/2016/07/balasans-savory-lechon-festival-turns-8.html",
+      "https://mybeautifuliloilo.blogspot.com/2018/07/balasans-home-grown-favorite-turns-10.html",
+      "https://flavoursofiloilo.blogspot.com/2008/12/ba.html",
+      "https://www.taraletsanywhere.com/island-hopping-in-gigantes/",
+      "https://www.traveling-up.com/travel-guide-gigantes-islands-iloilo/"
+    ]
+  },
+  {
+    "psgc": "063006000",
+    "town": "Banate",
+    "province": "Iloilo",
+    "thin": false,
+    "lede": "Banate is a fishing town on Banate Bay, about 50 km north of Iloilo City, known for its blue swimming crab, the kasag, and for one of the few old stone churches left in northern Iloilo. Visitors come for crab, a snorkel at the Hibotkan Rock sanctuary and the December Kasag Festival.",
+    "summary": [
+      "Banate is about 50 km north of Iloilo City, roughly an hour and a half by Ceres bus from Tagbak Terminal.",
+      "Seven of its 18 barangays are on the coast, and early morning is the time to buy fish and shrimp straight from the boats.",
+      "The Hibotkan Rock Sanctuary, a 25-hectare fish sanctuary, is a short motorized boat ride from the seaport.",
+      "The Kasag Festival runs through much of December, and the fiesta of St. John the Baptist is on June 24.",
+      "Kasag, ginamos and fresh fish are the foods to take home."
+    ],
+    "why": "Banate is the place to eat crab where it is caught and to see a coast still worked by fishing families. Add an old coral-stone church, a reef sanctuary and a quiet cove or two, and it fills a relaxed day.",
+    "when": "March to May brings calm seas for the sanctuary and the beaches, and the shore fills with families in summer and on holidays. December is Kasag Festival month.",
+    "where_to_base": "Small beach resorts along the coast, in Barangays Alacaygan and Talokgangan and in the poblacion, have cottages and overnight rooms; Iloilo City is also close enough for a day trip.",
+    "who": "Seafood lovers, snorkelers and families looking for a low-key coastal town near the city.",
+    "spots": [
+      {
+        "name": "St. John the Baptist Parish Church",
+        "type": "church",
+        "desc": "Built from 1870 under Fr. Eustaquio Torés with walls of coral, limestone and rock, the church has a Latin cross plan with three naves and is among the widest old churches in Iloilo. It was never fully finished, so it has no single style, and it came through fires and wartime bombing as the only old church still intact in the north of the province.",
+        "tip": "Look for the old bells, one of them a large bell said to be cracked; on Good Friday the procession brings out a centuries-old ivory Mater Dolorosa.",
+        "photo_query": "Banate Church Iloilo St. John the Baptist"
+      },
+      {
+        "name": "Hibotkan Rock Sanctuary",
+        "type": "dive site",
+        "desc": "A 25-hectare fish sanctuary between Banate's municipal waters and the Guimaras Strait, of which only about a hectare of rock shows at low tide. Surveys have recorded 34 coral species from 16 families, and it is used for snorkeling, diving and underwater photography under the Banate Bay resource management council.",
+        "tip": "Hire a motorized boat from the Banate seaport for the short ride out, and ask at the council office about renting snorkel gear.",
+        "photo_query": "Hibotkan Rock Sanctuary Banate"
+      },
+      {
+        "name": "Caniapasan Falls",
+        "type": "waterfall",
+        "desc": "A small waterfall in a patch of upland forest in Barangay Managopaya, tumbling in a series of smaller cascades over rugged, upturned rocks.",
+        "tip": "Reaching it involves an uphill hike, so wear shoes with grip and ask for a guide in Managopaya.",
+        "photo_query": "Caniapasan Falls Banate Iloilo"
+      },
+      {
+        "name": "Intrupahan Beach",
+        "type": "beach",
+        "desc": "A privately owned cove in Barangay San Salvador, cut off by rocks from the nearby Solangan and Punta Magkil beaches, with shade trees for hammocks and an open view of the sunset. It is said to have served as a lookout post in the Spanish era.",
+        "tip": "It is a few minutes away by motorized boat; arrange access with the owners beforehand.",
+        "photo_query": "Intrupahan Beach Banate"
+      },
+      {
+        "name": "Banate Bay fishing shore",
+        "type": "market",
+        "desc": "Small fishing settlements line Banate Bay, and in the early morning visitors can buy fish, shrimp and crabs straight from the fishermen as the boats come in. The shore is busiest with picnickers in summer and on holidays.",
+        "tip": "Go at dawn, and bring a cooler with ice if you are driving back to the city.",
+        "photo_query": "Banate Bay fishing boats Iloilo"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Kasag",
+        "desc": "Blue swimming crab from Banate Bay, the town's One Town, One Product and the reason for its December festival.",
+        "where": "Fishermen along the shore in the early morning"
+      },
+      {
+        "name": "Ginamos",
+        "desc": "Shrimp or krill paste, a long-running product of Banate's coastal households."
+      },
+      {
+        "name": "Tapukal",
+        "desc": "Smoked krill once made in Barangay Alacaygan and said to be found only in Banate. Production has dwindled, so it is hard to come by."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Kasag Festival",
+        "when": "December, usually from mid-month to just before Christmas",
+        "desc": "A celebration of the blue crab with street dancing, organized by the municipal government. Banate's tribe also performs at Kasadyahan during Iloilo City's Dinagyang and has danced at Aliwan Fiesta in Manila."
+      },
+      {
+        "name": "Fiesta of St. John the Baptist",
+        "when": "June 24",
+        "desc": "Held since 1855 with a procession, a street peryahan and the Miss Banate search."
+      }
+    ],
+    "history": {
+      "heading": "Bobog, bastions and Moro raids",
+      "body": "Early Spanish missionaries knew Banate as Bobog, and the name Banate is usually traced to the bangate tree. Fr. Juan Fernández records the town as formally established in 1763, but a Moro raid in 1764 scattered its people and it was annexed to Dumangas for a time. Three stone bastions were later built on the shore against raiders, and the town was set up again in the 1800s.\n\nThe present church was built from 1870. Rebels burned the town in 1898, and American forces bombarded Banate in November 1899 before landing on November 25. Through it all the town has lived off Banate Bay, and the kasag is now its emblem.",
+      "source": "https://en.wikipedia.org/wiki/Banate,_Iloilo"
+    },
+    "getting_there": {
+      "intro": "Banate is about 50 km north of Iloilo City along the east coast.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By Ceres bus from Tagbak Terminal, Iloilo City",
+          "subtitle": "about 1.5 hours",
+          "detail": "Buses leave the northern terminal in Barangay Tagbak, Jaro, through the day and pass through the poblacion."
+        },
+        {
+          "icon": "boat",
+          "title": "By motorized boat to the sanctuary and coves",
+          "subtitle": "a short ride",
+          "detail": "Boats from the Banate seaport and the shore at Sulagan reach the Hibotkan Rock Sanctuary and Intrupahan Beach."
+        }
+      ],
+      "footer": "Tricycles run between the poblacion, the shore and the barangays."
+    },
+    "local_tip": "Buy kasag off the boats in the early morning; if you are staying at a beach resort, ask whether the kitchen will steam it for you.",
+    "faq": [
+      {
+        "question": "What is Banate known for?",
+        "answer": "Its kasag, or blue swimming crab, along with ginamos and fresh fish. The Kasag Festival in December celebrates the crab."
+      },
+      {
+        "question": "Can you snorkel in Banate?",
+        "answer": "Yes, at the Hibotkan Rock Sanctuary, a short motorized boat ride from the seaport. Ask about gear before you go."
+      },
+      {
+        "question": "When is the Kasag Festival?",
+        "answer": "In December. Recent editions have run from about mid-December to just before Christmas."
+      },
+      {
+        "question": "Is Banate a good day trip from Iloilo City?",
+        "answer": "Yes. It is about 1.5 hours by bus, enough time for the church, the shore and a seafood lunch."
+      }
+    ],
+    "tags": ["Blue crab", "Seafood", "Marine sanctuary", "Heritage church", "Kasag Festival"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Banate,_Iloilo",
+      "https://mybeautifuliloilo.blogspot.com/2014/09/making-most-of-banates-natural-beauty.html",
+      "https://mybeautifuliloilo.blogspot.com/2013/06/hibotkan-rock-sanctuary-banates-most.html",
+      "https://mybeautifuliloilo.blogspot.com/2016/12/10th-kasag-festival-in-banate.html",
+      "https://thenewstoday.info/2008/04/11/5.protected.areas.identified.in.northern.iloilo.towns.html",
+      "https://newsinfo.inquirer.net/2015597/this-weeks-milestones-dec-15-to-dec-21"
+    ]
+  },
+  {
+    "psgc": "063007000",
+    "town": "Barotac Nuevo",
+    "province": "Iloilo",
+    "thin": false,
+    "lede": "Barotac Nuevo is known as the Football Capital of the Philippines, a farming and fishing town about 30 km north of Iloilo City where kids play barefoot on the plaza field beside a 1910 coral-stone church. It is an easy half-day trip for football fans, church visitors and anyone curious about the legend of the white stallion Tamasak.",
+    "summary": [
+      "Barotac Nuevo is about 30 km from Iloilo City, roughly 45 minutes to an hour by car, jeepney, van or bus.",
+      "Football arrived in the 1920s through the Monfort brothers; the plaza field has hosted international qualifiers and a local league runs every summer.",
+      "The St. Anthony of Padua Church beside the field was declared a National Historical Landmark in the late 1990s.",
+      "The Tamasak Festival in early June ends with the town fiesta on June 13.",
+      "Look for baye-baye, a coconut and pinipig sweet sold at bus stops and on passing buses."
+    ],
+    "why": "Few towns wear one sport so openly: national team players grew up here, and on a normal afternoon the plaza fills with children chasing a ball. The neo-Romanesque church and the Tamasak legend give the visit some history to go with the football.",
+    "when": "Come in summer, roughly March to May, when the local football league is on, or in early June for the Tamasak Festival and the June 13 fiesta. Typhoon season runs roughly June to November.",
+    "where_to_base": "Iloilo City is close enough that most visitors come for the day. The town also works as a first stop on a trip up the east coast to Banate and Ajuy.",
+    "who": "Football fans, heritage church visitors and families on an easy outing from Iloilo City.",
+    "spots": [
+      {
+        "name": "Barotac Nuevo Plaza Field",
+        "type": "park",
+        "desc": "The municipal football field on the grass of the town plaza, where generations of national team players learned the game, many of them barefoot. It was one of two venues for the 2008 AFC Challenge Cup qualifiers held in the Philippines, with the Iloilo Sports Complex, and a local league is played here every summer.",
+        "tip": "Come in the late afternoon, when kids gather to play after school and chores.",
+        "photo_query": "Barotac Nuevo Plaza Field football"
+      },
+      {
+        "name": "St. Anthony of Padua Church",
+        "type": "church",
+        "desc": "A neo-Romanesque church of coral stone and brick, completed in 1910 under Fr. Mariano Conjugacion after a fire destroyed the earlier church in 1907. On the fiesta day of June 13, 1944, Filipino troops killed the Japanese soldiers who were inside the church, and a steel bell tower was added in 1966.",
+        "tip": "It sits right beside the plaza field, so see both in one stop; June 13 is the busiest day of the year here.",
+        "photo_query": "Barotac Nuevo Church St. Anthony of Padua"
+      },
+      {
+        "name": "Tamasak and Capitan Simon Monument",
+        "type": "landmark",
+        "desc": "A statue in the plaza of Capitan Simon Protacio and Tamasak, the white stallion of the town's founding legend, put up in 1926 under Mayor Bernardo Siaotong. As the story goes, Don Simon gave the horse to the Spanish governor general in exchange for a title and the separation of his barrio from Dumangas.",
+        "tip": "It is in the plaza, a few steps from the church and the field.",
+        "photo_query": "Tamasak monument Barotac Nuevo plaza"
+      },
+      {
+        "name": "John Lei's Flower Garden",
+        "type": "farm",
+        "desc": "A five-hectare private garden and restaurant in Barangay Tinorian, just outside the poblacion, with a two-hectare sunflower maze, a vegetable farm, a nature trail and photo props such as a miniature bahay kubo. The restaurant serves local dishes, and fresh-cut flowers and produce are sold on site.",
+        "tip": "Check that it is open and the sunflowers are in bloom before going, since blooms come only part of the year.",
+        "photo_query": "John Lei's Flower Garden Barotac Nuevo sunflower"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Baye-baye",
+        "desc": "A sweet made of coconut water, grated young coconut, sugar and toasted pinipig, sold by hawkers at bus stops and on buses through town.",
+        "where": "Bus stops and buses passing through Barotac Nuevo"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Tamasak Festival",
+        "when": "Early June, ending on June 13",
+        "desc": "First held in 2023 to celebrate the history and heritage of the town and the 4th District, with sports tournaments, murals, a float parade, an agri-industrial fair and a contest for decorated trisikads."
+      },
+      {
+        "name": "Feast of St. Anthony of Padua",
+        "when": "June 13",
+        "desc": "The patronal fiesta, which closes the Tamasak Festival with the coronation of the fiesta king and queen."
+      }
+    ],
+    "history": {
+      "heading": "Mud, a white horse and a football town",
+      "body": "Local folklore says Barotac Nuevo grew from Malutac, a barrio of Dumangas known for well-bred horses. Don Simon, who owned a famous white stallion named Tamasak, gave it to the Spanish governor general not for money but for a title and the barrio's separation. The name joins the Spanish baro (mud) with the second syllable of the Hiligaynon lutac, also mud, and Nuevo sets it apart from Barotac Viejo to the north.\n\nThe parish dates to 1710, and the present church was finished in 1910 after a fire. In the 1920s the Monfort brothers brought in football, and the game took such deep root that the town produced national team players such as Chieffy Caligdong, Ian Araneta and Jovin Bedic, and Stallion F.C. was founded here.",
+      "source": "https://en.wikipedia.org/wiki/Barotac_Nuevo"
+    },
+    "getting_there": {
+      "intro": "Barotac Nuevo is about 30 km north of Iloilo City, around 45 minutes to an hour by road.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney, van or bus from Iloilo City",
+          "subtitle": "about 1 hour",
+          "detail": "Rides leave from the Ceres terminal in Barangay Camalig, Jaro, and from the Iloilo Terminal Market; many buses up the east coast pass through town."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Iloilo City",
+          "subtitle": "about 45 minutes",
+          "detail": "The town borders Dumangas to the south and Pototan to the west, and the provincial government puts the drive from the city at about 45 minutes."
+        }
+      ],
+      "footer": "Tricycles and trisikads cover the poblacion and run out to Tinorian."
+    },
+    "local_tip": "Watch an afternoon pickup game on the plaza, where many players still go barefoot, then walk across to the church before the evening Mass crowd arrives.",
+    "faq": [
+      {
+        "question": "Why is Barotac Nuevo called the Football Capital of the Philippines?",
+        "answer": "Football came in the 1920s and became the town's main sport. It has produced many national team players, and the plaza field hosted the 2008 AFC Challenge Cup qualifiers."
+      },
+      {
+        "question": "How far is Barotac Nuevo from Iloilo City?",
+        "answer": "About 30 km, around 45 minutes to an hour by car, jeepney or bus."
+      },
+      {
+        "question": "When is the Barotac Nuevo fiesta?",
+        "answer": "June 13, for St. Anthony of Padua. The Tamasak Festival fills the days before it."
+      },
+      {
+        "question": "What can I see in an afternoon?",
+        "answer": "The plaza field, the St. Anthony of Padua Church beside it and the Tamasak monument are all in the poblacion, within walking distance of each other."
+      }
+    ],
+    "tags": ["Football", "Heritage church", "Tamasak legend", "Day trip"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barotac_Nuevo",
+      "https://en.wikipedia.org/wiki/Saint_Anthony_of_Padua_Church_(Barotac_Nuevo,_Iloilo)",
+      "https://en.wikipedia.org/wiki/Barotac_Nuevo_Plaza_Field",
+      "https://iloilo.gov.ph/node/150",
+      "https://www.philatlas.com/visayas/r06/iloilo/barotac-nuevo.html",
+      "https://www.dailyguardian.com.ph/blog/barotac-nuevo-launches-1st-tamasak-festival-today",
+      "https://rogerbrueda.blogspot.com/2013/03/barotac-nuevo.html",
+      "https://mybeautifuliloilo.blogspot.com/2019/01/discovering-john-leis-flower-garden.html"
+    ]
+  },
+  {
+    "psgc": "063008000",
+    "town": "Barotac Viejo",
+    "province": "Iloilo",
+    "thin": false,
+    "lede": "Barotac Viejo is a hilly town on Iloilo's northeast coast, about 57 km from Iloilo City, where an Aeta community in Sitio Nagpana looks after a waterfall and a nito-weaving tradition. Most visitors come for the falls and the woven crafts, with a stop at the twin-towered parish church in the poblacion.",
+    "summary": [
+      "Barotac Viejo is about 57 km from Iloilo City, roughly two hours by bus or van from Tagbak Terminal.",
+      "Nagpana Falls is in Sitio Nagpana, Barangay Lipata, about 12 km from the poblacion, on the ancestral land of an Aeta community; arrange a community guide.",
+      "The Nagpana Nito Weavers Group makes baskets, hats, bags and other crafts from nito vine.",
+      "The Patubas Festival in the third week of December celebrates the town's food heritage, and the fiesta of Sts. Peter and Paul falls on June 29.",
+      "Hills and mountains cover about three-quarters of the town, with Mount Agumid on the San Rafael boundary as its highest peak."
+    ],
+    "why": "Nagpana is one of the few places in Iloilo where visitors can spend time with an indigenous community on its own ground, swimming at its waterfall and buying crafts straight from the weavers. The twin-towered church gives a reason to stop in the poblacion on the way.",
+    "when": "The drier months from about January to May make the walk to the falls easier. December brings the Patubas Festival; in heavy rain the trail turns slippery.",
+    "where_to_base": "Most visitors come for the day from Iloilo City. A community pavilion at Nagpana has been used for overnight group stays, which must be arranged ahead through the tourism office.",
+    "who": "Travelers interested in indigenous culture and crafts, waterfall swimmers, and church visitors.",
+    "spots": [
+      {
+        "name": "Nagpana Falls",
+        "type": "waterfall",
+        "desc": "A waterfall of about 60 feet that drops into a shallow pool ringed by smooth rocks, inside the ancestral land of the Nagpana Aeta. Visitors swim and picnic here, and the community protects the site with the NCIP and the local government.",
+        "tip": "Sitio Nagpana is about 12 km from the poblacion by tricycle or habal-habal; coordinate with the municipal tourism office and carry your trash back out.",
+        "photo_query": "Nagpana Falls Barotac Viejo"
+      },
+      {
+        "name": "Sitio Nagpana and the nito weavers",
+        "type": "other",
+        "desc": "The Aeta community has lived in Sitio Nagpana since the 1950s, on 938 hectares of forest that include a reserved watershed. Its weavers, organized as the Nagpana Nito Weavers Group since 2005, turn sun-dried nito vine into baskets, hats, bags, coasters and jewelry, and community guides lead walks that explain the land and the craft.",
+        "tip": "Buy directly from the weavers, and ask before photographing people or homes.",
+        "photo_query": "Nagpana nito weaving Barotac Viejo"
+      },
+      {
+        "name": "Sts. Peter and Paul Parish Church",
+        "type": "church",
+        "desc": "The poblacion church has twin five-tiered bell towers with onion-shaped roofs, a portico on columns, Ionic pilasters and a bas-relief of the monogram of Jesus' name in the pediment. A church already stood here by 1768; it was destroyed in World War II to keep Japanese forces from using it, and parts of it remain in the present building.",
+        "tip": "It is on Balleza Street in the poblacion and was named a jubilee church of the Archdiocese of Jaro, so Visita Iglesia groups stop here in Holy Week.",
+        "photo_query": "Barotac Viejo Church Saints Peter and Paul"
+      },
+      {
+        "name": "Barotac Viejo Dam",
+        "type": "lake",
+        "desc": "The Barotac Viejo Small Reservoir Irrigation Project, inaugurated by the National Irrigation Administration in April 2019, dams the Barotac Viejo River in Barangay Nueva Invencion to water farms in Barotac Viejo and Banate. Government agencies have agreed to study an agro-tourism site beside the reservoir.",
+        "tip": "It is an irrigation facility rather than a developed park, so check with the municipal tourism office before going up.",
+        "photo_query": "Barotac Viejo Dam"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Nagpana nito crafts",
+        "desc": "Not a food but the town's best take-home: baskets, hats, purses and placemats woven from nito vine by the Aeta of Sitio Nagpana.",
+        "where": "From the weavers in Sitio Nagpana"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Patubas Festival",
+        "when": "Third week of December",
+        "desc": "A municipal festival of feasting that celebrates Barotac Viejo's food heritage and local producers, with a dance-drama competition among tribes drawn from the town's barangays."
+      },
+      {
+        "name": "Feast of Sts. Peter and Paul",
+        "when": "June 29",
+        "desc": "The patronal fiesta of the parish."
+      }
+    ],
+    "history": {
+      "heading": "The old Barotac",
+      "body": "Barotac Viejo was organized as a town in 1750 and spent the colonial era switching between independence and life as an annex of Ajuy and Barotac Nuevo, before it was formally established as a town in 1830. Records from 1768 already mention a church here, and that church was destroyed in World War II so Japanese forces could not occupy it.\n\nIn the 1950s Aeta families from Antique and Guimaras settled in Sitio Nagpana in the hills of Barangay Lipata, and their community now holds the waterfall and forest as ancestral land. Hills cover most of the town, while the lowlands along the Barotac Viejo River are given to rice fields and fishponds.",
+      "source": "https://theoldchurches.com/?p=2934"
+    },
+    "getting_there": {
+      "intro": "Barotac Viejo is about 57 km north of Iloilo City on the east coast.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Tagbak Terminal, Iloilo City",
+          "subtitle": "about 2 hours",
+          "detail": "Ceres buses and vans heading north along the coast stop in the poblacion."
+        },
+        {
+          "icon": "car",
+          "title": "By tricycle or habal-habal to Nagpana",
+          "subtitle": "about 12 km",
+          "detail": "Hire a ride from the poblacion to Sitio Nagpana in Barangay Lipata, and arrange the return trip with the driver."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion and the coastal barangays."
+    },
+    "local_tip": "Call the municipal tourism office a few days before a Nagpana visit so the community can line up a guide and expect you.",
+    "faq": [
+      {
+        "question": "How do I get to Nagpana Falls?",
+        "answer": "Take a bus to the Barotac Viejo poblacion, then a tricycle or habal-habal about 12 km to Sitio Nagpana in Barangay Lipata. Coordinate with the tourism office for a guide."
+      },
+      {
+        "question": "Can you swim at Nagpana Falls?",
+        "answer": "Yes. The falls drop into a shallow rock pool where visitors swim. Treat the area with care, since it is the ancestral land of the Nagpana Aeta."
+      },
+      {
+        "question": "What is the Patubas Festival?",
+        "answer": "Barotac Viejo's December festival of food heritage, held in the third week of the month with a dance-drama competition."
+      },
+      {
+        "question": "What should I buy in Barotac Viejo?",
+        "answer": "Nito crafts made by the Nagpana weavers, such as baskets, hats and bags."
+      }
+    ],
+    "tags": ["Waterfall", "Indigenous culture", "Nito weaving", "Heritage church"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barotac_Viejo",
+      "https://mybeautifuliloilo.blogspot.com/2012/08/sitio-nagpana-indigenous-tourism-of.html",
+      "https://cmpg.upv.edu.ph/?p=7496",
+      "https://theoldchurches.com/?p=2934",
+      "https://www.rcajaro.com/?p=2791",
+      "https://mb.com.ph/2025/4/17/jubilee-churches-in-iloilo-guimaras-for-visita-iglesia",
+      "https://nia.gov.ph/node/1273",
+      "https://shemaegomez.com/patubas-festival",
+      "https://faeriequeene.github.io/iloilo-gems-website1.0/nagpana-falls.html"
+    ]
+  },
+  {
+    "psgc": "063009000",
+    "town": "Batad",
+    "province": "Iloilo",
+    "thin": true,
+    "lede": "Batad is a small farming and fishing town in far-northern Iloilo, about 122 km from Iloilo City, just south of Balasan on the Visayan Sea. Its main stop is Alapasco Lake, an irrigation reservoir set among cornfields and low foothills.",
+    "summary": [
+      "Batad is about 122 km north of Iloilo City, around three hours by bus or van from Tagbak Terminal, and about 65 km from Roxas City.",
+      "This is Batad in Iloilo, a lowland town of corn and rice farms, not the Batad rice terraces village in Ifugao.",
+      "Alapasco Lake, about 5 km from the town center, is the main visitor stop, and the municipality is planning its development for eco-tourism.",
+      "Corn covers nearly half the town's cropland, and women in Barangay Caw-i have made decorative items from corn husks.",
+      "Balasan, next door, has more lodging and is the usual stop for meals and supplies."
+    ],
+    "why": "Batad is for travelers who like farm country: cornfields running up to the foothills, a reservoir where people paddle and picnic, and a quiet coast in Binon-an. It makes a slow half-day off the road to the northern islands.",
+    "when": "The drier months from about February to May suit the lake and the coast. The wettest months run roughly July to October.",
+    "where_to_base": "Stay in Balasan, a short ride north, where the town proper has pension houses, and visit Batad as a side trip.",
+    "who": "Road-trippers bound for northern Iloilo and travelers who enjoy quiet farm landscapes.",
+    "spots": [
+      {
+        "name": "Alapasco Lake",
+        "type": "lake",
+        "desc": "The reservoir of the Alapasco Small River Impounding Project, built between 1993 and 1997 with a dam about 265 meters long and 21 meters high. The lake sits against low foothills and cornfields, visitors paddle boats and picnic along its edge, and a nearby golden tilapia hatchery shows its rearing ponds.",
+        "tip": "It is about 5 km from the town center by tricycle; the municipality is drawing up a development plan, so facilities may change.",
+        "photo_query": "Alapasco Lake Batad Iloilo"
+      },
+      {
+        "name": "St. Vincent Ferrer Parish Church",
+        "type": "church",
+        "desc": "The Catholic parish of Batad, established in 1956 and dedicated to St. Vincent Ferrer, whose fiesta in late April is the town's main religious celebration.",
+        "tip": "Drop by on the way to Alapasco; the fiesta is the liveliest time to see it.",
+        "photo_query": "Batad Iloilo church St. Vincent Ferrer"
+      },
+      {
+        "name": "Binon-an beaches",
+        "type": "beach",
+        "desc": "Barangay Binon-an, about 7 km from the poblacion, has white-sand beaches on the Visayan Sea where the Tabunan and Magalumbi beach resorts have operated side by side.",
+        "tip": "Published information on these resorts is old, so ask in town whether they are open before making the trip.",
+        "photo_query": "Binon-an beach Batad Iloilo"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Fresh catch from the coastal barangays",
+        "desc": "Prawns, crabs and many kinds of fish are plentiful in Batad's coastal barangays during the peak fishing months."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of St. Vincent Ferrer",
+        "when": "Late April",
+        "desc": "The parish fiesta for Batad's patron saint."
+      }
+    ],
+    "history": {
+      "heading": "Named for a shell",
+      "body": "Batad takes its name from bata, a small shell; batad is the Hiligaynon term for the sundial shell. The coastal barangay of Embarcadero, once called Dulangan, is thought to be where Spanish explorers first came ashore, and its name comes from the Spanish embarcar, to board a ship.\n\nBatad was an arrabal, an outlying settlement, of Balasan until it became a municipality on October 30, 1949. A year later the barrio of Zaragoza was transferred from Batad to Balasan. The town has stayed agricultural, with corn, rice and sugarcane on its farms and fish, prawns and crabs from its shore.",
+      "source": "https://www.oocities.org/dost6/iloilo/batad.html"
+    },
+    "getting_there": {
+      "intro": "Batad is about 122 km north of Iloilo City and 65 km from Roxas City in Capiz.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Tagbak Terminal, Iloilo City",
+          "subtitle": "about 3 hours",
+          "detail": "Buses and vans for northern Iloilo leave from the North Central Iloilo terminal in Tagbak, Jaro."
+        }
+      ],
+      "footer": "Tricycles run from the poblacion to Alapasco, Binon-an and the other barangays."
+    },
+    "local_tip": "Pair Batad with Balasan, where you can eat and sleep, since Batad itself has few services for visitors.",
+    "faq": [
+      {
+        "question": "Is Batad, Iloilo the same as the Batad rice terraces?",
+        "answer": "No. The rice terraces are in Batad, a village in Banaue, Ifugao. Batad in Iloilo is a lowland municipality in northern Panay."
+      },
+      {
+        "question": "What is there to see in Batad, Iloilo?",
+        "answer": "Alapasco Lake, the parish church and the coast of Binon-an. It is a quiet town best seen in half a day."
+      },
+      {
+        "question": "How do I get to Batad from Iloilo City?",
+        "answer": "Take a bus or van from Tagbak Terminal in Jaro. The trip is about 125 km and takes around three hours."
+      }
+    ],
+    "tags": ["Lake", "Farm country", "Northern Iloilo", "Quiet town"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Batad,_Iloilo",
+      "https://www.oocities.org/dost6/iloilo/batad.html",
+      "https://mybeautifuliloilo.blogspot.com/2013/10/the-scenic-acres-of-batad.html",
+      "https://iloilo.gov.ph/en/environment-news/consultative-meeting-re-alapasco-lake-development",
+      "https://iloilo.gov.ph/en/municipality/batad",
+      "https://www.parishph.com/2022/06/st-vincent-ferrer-parish-batad-iloilo.html",
+      "https://www.philatlas.com/visayas/r06/iloilo/batad.html"
+    ]
+  },
+  {
+    "psgc": "063010000",
+    "town": "Bingawan",
+    "province": "Iloilo",
+    "thin": true,
+    "lede": "Bingawan is a small inland town on Iloilo's border with Capiz, about 72 km from Iloilo City, founded in 1901 by families who took refuge in its hills. Visitors come for Heru Farm, a farm stay that serves native chicken tinu-om, and for the June festival that remembers the town's first communal longhouse.",
+    "summary": [
+      "Bingawan is about 72 km from Iloilo City and 61 km from Roxas City, inland beside Calinog and the Capiz towns of Tapaz and Dumalag.",
+      "It is mainly a Baptist and Catholic town, and the Bingawan Baptist Church stands on the site of the founders' longhouse.",
+      "Heru Farm de Bingawan in Barangay Alabidhan offers farm-to-table meals and nipa hut stays.",
+      "The Pagnahi-an Festival marks foundation day in June, and the Catholic fiesta of the Conversion of St. Paul is on January 25.",
+      "Visitor facilities are few, so plan meals and transport ahead."
+    ],
+    "why": "Bingawan suits travelers who want to see a quiet farming town and stay on a working farm. The story of its founding, forty families sharing one stitched-together house, is retold every year in its festival.",
+    "when": "The drier months from about December to May are easiest on rural roads. June brings the Pagnahi-an Festival.",
+    "where_to_base": "Heru Farm has nipa huts for overnight stays; otherwise come for the day from Iloilo City.",
+    "who": "Farm-stay travelers, families and anyone curious about the Baptist roots of rural Panay towns.",
+    "spots": [
+      {
+        "name": "Heru Farm de Bingawan",
+        "type": "farm",
+        "desc": "An agritourism farm in Barangay Alabidhan started in 2015 by Katwy and Maryfe Heru, beginning with vermicomposting. It serves farm-to-table meals such as tinu-om chicken soup and fresh calamansi juice, has nipa hut accommodations and is accredited by the Department of Tourism.",
+        "tip": "Book meals and stays ahead, and ask the farm for directions from the main road.",
+        "photo_query": "Heru Farm Bingawan Iloilo"
+      },
+      {
+        "name": "Bingawan Baptist Church",
+        "type": "church",
+        "desc": "The congregation was founded with the town in 1901, with former soldier Amando Zamora as its first pastor, and its building also served as the first schoolhouse. It stands on the site of the Pagnahi-an, the communal longhouse whose stitched partitions sheltered forty pioneer families.",
+        "tip": "It is in the poblacion; visit outside service hours or join a Sunday service.",
+        "photo_query": "Bingawan Baptist Church Iloilo"
+      },
+      {
+        "name": "Conversion of St. Paul Parish Church",
+        "type": "church",
+        "desc": "The Catholic parish of Bingawan, established in 1971, two years after the town became a municipality. Its feast on January 25 is the town's annual religious fiesta.",
+        "tip": "Visit both churches in the poblacion on a short walk, and come in late January to see the fiesta.",
+        "photo_query": "Bingawan Iloilo Catholic church"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Tinu-om",
+        "desc": "Native chicken cooked with tomatoes, onions, garlic, ginger and lemongrass inside banana leaves, a dish of central Iloilo that Heru Farm serves to guests.",
+        "where": "Heru Farm de Bingawan"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Pagnahi-an Festival",
+        "when": "June, around foundation day on June 21",
+        "desc": "Commemorates the communal longhouse built by the town's pioneers. Its performers have also danced at Kasadyahan sa Kabanwahanan in Iloilo City."
+      },
+      {
+        "name": "Feast of the Conversion of St. Paul",
+        "when": "January 25",
+        "desc": "The annual religious fiesta of the Catholic parish."
+      }
+    ],
+    "history": {
+      "heading": "A town named for a missing tooth",
+      "body": "Bingawan began in 1901, when families fleeing the upheavals at the end of Spanish rule gathered in the hills and built a communal longhouse, the Pagnahi-an, with partitions stitched together for forty families. The name comes from bingaw, a gap like a missing tooth, after the shape of the creek west of the present central school. Families from Santa Teresa in Dumalag, Capiz, joined them in 1904, and after a great fire and famine in 1906 residents rebuilt their homes and church.\n\nBingawan was long part of Calinog. Republic Act 5511, approved in 1969, made it a separate municipality, and its first officials took office on April 10, 1970.",
+      "source": "https://en.wikipedia.org/wiki/Bingawan"
+    },
+    "getting_there": {
+      "intro": "Bingawan is about 72 km north of Iloilo City by road through Calinog, near the Capiz border.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By car from Iloilo City",
+          "subtitle": "roughly 2 hours",
+          "detail": "Drive north to Calinog and continue a short way to Bingawan, which lies about 13 km beyond it."
+        },
+        {
+          "icon": "bus",
+          "title": "By public transport via Calinog",
+          "subtitle": "allow 2 to 3 hours",
+          "detail": "Take a bus or van from Iloilo City toward Calinog and ask locally for the onward ride to Bingawan, since direct trips are few."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion and nearby barangays."
+    },
+    "local_tip": "Ask Heru Farm to prepare tinu-om when you book, since dishes cooked slowly in banana leaves take time.",
+    "faq": [
+      {
+        "question": "Where is Bingawan?",
+        "answer": "In inland northern Iloilo, about 72 km from Iloilo City, bordering Calinog and the Capiz towns of Tapaz and Dumalag."
+      },
+      {
+        "question": "What is the Pagnahi-an Festival?",
+        "answer": "Bingawan's foundation day festival in June, remembering the communal longhouse where forty pioneer families lived."
+      },
+      {
+        "question": "Is there anywhere to stay in Bingawan?",
+        "answer": "Heru Farm de Bingawan in Barangay Alabidhan has nipa hut accommodations. Book ahead."
+      }
+    ],
+    "tags": ["Farm stay", "Tinuom", "Local history", "Quiet town"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bingawan",
+      "https://www.iloilo.gov.ph/en/culture-news/honoring-legacy-communal-unity-and-resilience",
+      "https://cmpg.upv.edu.ph/?p=8101",
+      "https://www.philatlas.com/visayas/r06/iloilo/bingawan.html",
+      "https://theoldchurches.com/?p=2943",
+      "https://shemaegomez.com/?p=19643",
+      "https://dailyguardian.com.ph/iloilo-province-unveils-own-transport-route-plan/"
+    ]
+  },
+  {
+    "psgc": "063012000",
+    "town": "Cabatuan",
+    "province": "Iloilo",
+    "thin": false,
+    "lede": "Cabatuan is a heritage town about 24 km northwest of Iloilo City and the home of Iloilo International Airport. Its red-brick church, once called the 'Model of Temples', and its perfectly square Spanish-era cemetery make it an easy heritage stop on the way to or from a flight, and it is the hometown of tinuom, chicken cooked in banana leaves.",
+    "summary": [
+      "Iloilo International Airport lies within Cabatuan, and Iloilo City is about 24 km away.",
+      "The church, plaza, municipal hall and Tree of Bondage are together in the poblacion, and the cemetery is in Barangay Banguit on the main road.",
+      "Jeepneys to Cabatuan leave from Jaro, Iloilo City; a 2014 guide pointed to the Centraline terminal across from Christ the King Memorial Park.",
+      "The fiesta of San Nicolas de Tolentino runs September 1 to 10, with the Tinuom Festival on the 10th.",
+      "In Holy Week, Balic Hill and Pamul-ogan Hill fill with people walking the Way of the Cross."
+    ],
+    "why": "Cabatuan packs serious Spanish-era heritage into a short visit: a church that was once the largest brick structure in Western Visayas, a walled square cemetery with a baroque chapel, and a plaza ringed by colonial brick lamp posts. Add a bowl of tinuom and the airport next door, and it fits neatly into an arrival or departure day.",
+    "when": "The church and cemetery work any time of year, though the drier months from about December to May are more pleasant for the hills. Early September brings the ten-day fiesta and the Tinuom Festival, and Holy Week brings the hilltop processions.",
+    "where_to_base": "Most travelers stay in Iloilo City, under an hour away, and visit Cabatuan on the way in from or out to the airport.",
+    "who": "Heritage and church enthusiasts, travelers with a few hours before or after a flight, and food lovers after tinuom.",
+    "spots": [
+      {
+        "name": "San Nicolas de Tolentino Church (Cabatuan Church)",
+        "type": "church",
+        "desc": "Begun in 1834 under the Augustinian Fr. Ramon Alquizar and finished in 1866, this neoclassical church of red brick was the largest brick structure in Western Visayas in its day, and the newspaper El Eco de Panay called it the 'Model of Temples' in 1894. It is the only church in Iloilo with three facades; of its six original belfries, two domed towers remain after the 1948 earthquake.",
+        "tip": "It faces the town plaza in the poblacion, and it served as one of the province's jubilee churches for pilgrims in 2025.",
+        "photo_query": "Cabatuan Church Iloilo"
+      },
+      {
+        "name": "Cabatuan Cemetery",
+        "type": "heritage",
+        "desc": "A four-hectare Spanish-era cemetery in Barangay Banguit, laid out as a perfect square and enclosed by walls and iron grills, with three arched gates. Its walls and central chapel, in Roman baroque style, were built in the late 1880s and early 1890s of stone quarried in the mountains of Leon, and it holds the graves of many of the town's leading families.",
+        "tip": "It is right on the main road and easy to reach by tricycle from the plaza; go in daylight and keep clear of any burials in progress.",
+        "photo_query": "Cabatuan Cemetery Iloilo"
+      },
+      {
+        "name": "Cabatuan Town Plaza and Tree of Bondage",
+        "type": "park",
+        "desc": "The two-hectare plaza in front of the church and municipal hall is ringed by nine farolas, massive brick lamp posts from the Spanish era, with a 1932 bandstand topped by a monument to Andres Bonifacio. At its heart stands the Tree of Bondage, an old calachuchi where, local stories say, residents who refused forced labor were tied and whipped.",
+        "tip": "Cross to the municipal hall afterward; its ground floor, with art deco columns and capiz windows, dates from the Spanish era.",
+        "photo_query": "Cabatuan plaza farola Iloilo"
+      },
+      {
+        "name": "Pamul-ogan Hill Shrine",
+        "type": "viewpoint",
+        "desc": "The hill where, by tradition, Spanish authorities planted a molave cross in 1732 when the town was founded. A piece of the old cross, almost two feet tall and inscribed with the date, survives, and the hill looks over the poblacion and Iloilo International Airport.",
+        "tip": "It is busiest in Holy Week; at other times go in the late afternoon for the view.",
+        "photo_query": "Pamul-ogan Hill Cabatuan"
+      },
+      {
+        "name": "Balic Hill (Baluarte Shrine)",
+        "type": "landmark",
+        "desc": "Cabatuan's 'Mt. Calvary', about 1.5 km northeast of the poblacion in Barangay Leong, with an art deco chapel and wide views over the town. Thousands of Catholics from Cabatuan and nearby places walk the Way of the Cross here every Good Friday.",
+        "tip": "Take a tricycle from the plaza, and skip Good Friday if you want the hill to yourself.",
+        "photo_query": "Balic Hill Baluarte Shrine Cabatuan"
+      },
+      {
+        "name": "Japanese Tunnel and Pillbox",
+        "type": "heritage",
+        "desc": "A World War II installation of the Japanese forces in Barangay Tabucan, listed by the town as a heritage landmark, near where Ilonggo laborers built the Tiring Landing Field by hand after Pearl Harbor. The area saw a two-week battle in 1942.",
+        "tip": "It is not a staffed site, so ask the municipal tourism office for directions and access first.",
+        "photo_query": "Japanese tunnel Cabatuan Iloilo"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Tinuom",
+        "desc": "Native chicken cooked with tomatoes, onions, garlic, ginger and lemongrass, wrapped in banana leaves so it steams in its own broth. It is Cabatuan's signature dish, honored in the Tinuom Festival and in the Paklang, the banana-leaf arch landmark in the poblacion."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Fiesta of San Nicolas de Tolentino",
+        "when": "September 1 to 10",
+        "desc": "A ten-day feast for the town's patron saint."
+      },
+      {
+        "name": "Tinuom Festival",
+        "when": "September 10",
+        "desc": "School tribes dance the movements of chickens in costumes of feathers and banana parts, with stories built around the occasions when tinuom is served."
+      },
+      {
+        "name": "Holy Week in Cabatuan",
+        "when": "March or April",
+        "desc": "Good Friday processions, the Way of the Cross on Balic Hill and the Dampug dawn ceremony on Easter Sunday."
+      }
+    ],
+    "history": {
+      "heading": "A cross on Pamul-ogan Hill",
+      "body": "Cabatuan dates its founding to April 9, 1732, when a molave cross was planted on Pamul-ogan Hill, and the parish was set up the same year. The name may come from batuan, a sour-fruited tree, or from the rocky ground of the area. The Augustinians began the present brick church in 1834 and finished it in 1866, and the square cemetery followed in the 1880s and 1890s.\n\nIn World War II, laborers leveled rice paddies by hand to build the Tiring Landing Field, and the town was described as the last defense of Western Visayas. A Japanese surrender was signed at the Cabatuan airfield on September 2, 1945. Senator Tomas Confesor and Flavio Zaragoza Cano, a celebrated Filipino poet in Spanish, were both sons of Cabatuan.",
+      "source": "https://en.wikipedia.org/wiki/Cabatuan,_Iloilo"
+    },
+    "getting_there": {
+      "intro": "Cabatuan is about 24 km northwest of Iloilo City, and Iloilo International Airport sits within its boundaries.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "By air to Iloilo International Airport",
+          "subtitle": "a short drive to the poblacion",
+          "detail": "Flights from Manila, Cebu and other cities land in Cabatuan itself; take a taxi or arranged car to the town center."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney from Iloilo City",
+          "subtitle": "under an hour",
+          "detail": "Jeepneys to Cabatuan leave from Jaro; a 2014 guide pointed to the Centraline terminal across from Christ the King Memorial Park."
+        }
+      ],
+      "footer": "Tricycles go from the plaza to the cemetery, Pamul-ogan Hill and Balic Hill."
+    },
+    "local_tip": "If you land in the morning, see Cabatuan before heading into the city; the church, plaza and cemetery take about two hours and save you a trip back out later.",
+    "faq": [
+      {
+        "question": "How far is Cabatuan from Iloilo airport?",
+        "answer": "The airport is inside Cabatuan, a short drive from the poblacion."
+      },
+      {
+        "question": "What is special about the Cabatuan Cemetery?",
+        "answer": "It is a perfectly square Spanish-era cemetery with stone walls, iron grills and a baroque chapel built of stone quarried in Leon."
+      },
+      {
+        "question": "When is the Tinuom Festival?",
+        "answer": "On September 10, the last day of the town fiesta for San Nicolas de Tolentino."
+      },
+      {
+        "question": "How long do I need in Cabatuan?",
+        "answer": "Two to three hours covers the church, plaza and cemetery. Add an hour for Pamul-ogan Hill or Balic Hill."
+      }
+    ],
+    "tags": ["Heritage church", "Spanish-era cemetery", "Tinuom", "Near the airport", "Holy Week"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cabatuan,_Iloilo",
+      "https://en.wikipedia.org/wiki/Cabatuan_Church",
+      "https://cabatuan.gov.ph/wp-content/uploads/2020/06/List-of-Cultural-Properties-1.pdf",
+      "https://galaero-escapetravels.blogspot.com/2014/02/cabatuan-cemetery-photo-blog.html",
+      "https://mb.com.ph/2025/4/17/jubilee-churches-in-iloilo-guimaras-for-visita-iglesia"
+    ]
+  }
+]
