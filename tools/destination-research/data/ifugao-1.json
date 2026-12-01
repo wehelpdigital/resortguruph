@@ -1,0 +1,1313 @@
+[
+  {
+    "psgc": "142701000",
+    "town": "Banaue",
+    "province": "Ifugao",
+    "thin": false,
+    "lede": "Banaue is the gateway town of the Ifugao rice terraces, with the famous viewpoint above the poblacion and the UNESCO-listed villages of Batad and Bangaan a short ride away. Most visitors spend two or three days here walking between terraced villages, waterfalls and small museums.",
+    "summary": [
+      "Batad and Bangaan are two of the five Ifugao terrace clusters inscribed by UNESCO in 1995. The terraces seen from the Banaue viewpoint are not part of the listing, but they are a National Cultural Treasure.",
+      "Overnight buses from Manila take about 8 to 10 hours. Ohayami leaves from Sampaloc and Coda Lines from Cubao, both in the evening.",
+      "Register and pay the small environmental fee at the Municipal Tourism Office, which also arranges guides.",
+      "No road reaches Batad village. You ride to the Saddle and walk down for about 40 minutes.",
+      "Card payments are rare and ATMs are few in the terrace towns, so bring enough cash."
+    ],
+    "why": "Nowhere else in Ifugao shows the terraces in so many ways, from the roadside viewpoint to the stone-walled amphitheater of Batad. You can also swim below Tappiya Falls and watch weaving and woodcarving in the villages around town.",
+    "when": "The drier months from about November to May are best for hiking. The terraces are greenest around April and May, turn gold for harvest around July and August, and look flooded or bare during planting from about December to March. Rains from about June bring slippery trails and landslides on the mountain roads.",
+    "where_to_base": "Stay in the poblacion for transport, the viewpoint and the museum. Add at least one night in a Batad homestay so you can see the terraces at dawn and hike to Tappiya without rushing.",
+    "who": "Hikers, photographers and travelers curious about Ifugao farming life who are fine with steep steps and simple rooms.",
+    "spots": [
+      {
+        "name": "Banaue Rice Terraces Viewpoint",
+        "type": "viewpoint",
+        "desc": "A string of lookouts along the road to Bontoc, a short tricycle ride north of the poblacion, facing the terraces that climb the valley around town. These terraces are not part of the UNESCO inscription but have been declared a National Cultural Treasure, and souvenir stalls sell Ifugao carvings beside the main deck.",
+        "tip": "Go at sunrise or late afternoon for the softest light. Elders in traditional dress often wait at the main deck and ask a small tip for photos, so ask before you shoot.",
+        "photo_query": "Banaue Rice Terraces viewpoint Ifugao"
+      },
+      {
+        "name": "Batad Rice Terraces",
+        "type": "heritage",
+        "desc": "Stone-walled terraces curve around Batad village in the shape of an amphitheater, and the cluster is one of the five inscribed by UNESCO in 1995. There are no vehicles in the village, so you get around on foot along the terrace walls, and the viewpoints above it are reached by long flights of concrete steps.",
+        "tip": "Ride a jeepney or tricycle from Banaue to the Saddle, walk down about 40 minutes, and register at the Batad tourism center on arrival.",
+        "photo_query": "Batad Rice Terraces Banaue Ifugao"
+      },
+      {
+        "name": "Tappiya Falls",
+        "type": "waterfall",
+        "desc": "A waterfall of about 70 meters below the Batad terraces, dropping into a wide natural pool that is good for a cold swim. The trail runs along terrace edges and down many stone steps, and the falls area has only one small store.",
+        "tip": "Plan on 30 minutes to over an hour each way from Batad village depending on your pace, hire a guide if you are unsure of the trail, and start back early so you are not climbing in the dark.",
+        "photo_query": "Tappiya Falls Batad Banaue"
+      },
+      {
+        "name": "Bangaan Rice Terraces",
+        "type": "heritage",
+        "desc": "A traditional Ifugao village at the bottom of a small valley, with terraces rising behind its houses. It is one of the UNESCO-listed clusters and an easier alternative to Batad, since you can see it from the road and reach the village with a short walk down.",
+        "tip": "Stop on the way to or from the Batad junction. The walk down takes about 25 minutes, and the climb back up a little longer.",
+        "photo_query": "Bangaan Rice Terraces Banaue"
+      },
+      {
+        "name": "Cambulo Village",
+        "type": "heritage",
+        "desc": "A small farming village with its own terraces, reached only by foot trail, about 90 minutes or more of hard walking from Batad. It is the lowest point of the long traverse that hikers take from Mount Amuyao down to Batad.",
+        "tip": "Go with a guide from Batad, carry water and snacks since stores are few, and only attempt it in dry weather.",
+        "photo_query": "Cambulo rice terraces Banaue"
+      },
+      {
+        "name": "Banaue Museum",
+        "type": "museum",
+        "desc": "A small museum beside the Banaue View Inn in the poblacion, kept by descendants of the American anthropologist H. Otley Beyer. It shows Ifugao, Kalinga and Bontoc spears, necklaces, baskets and woven clothing, along with old photographs, Beyer family papers and a section on the end of World War II in the province.",
+        "tip": "Expect some stairs to reach it, and pair it with a walk around the poblacion.",
+        "photo_query": "Banaue Museum Ifugao"
+      },
+      {
+        "name": "Tam-an Village",
+        "type": "other",
+        "desc": "An Ifugao village below the Banaue Hotel where residents weave on backstrap looms and carve wood, selling some of their work to visitors. It is the closest village to town and a good short walk when you have little time.",
+        "tip": "Take the roughly 240 steps down from the Banaue Hotel grounds, and greet residents and ask before photographing people or houses.",
+        "photo_query": "Tam-an Village Banaue"
+      },
+      {
+        "name": "Guihob Natural Pool",
+        "type": "spring",
+        "desc": "A cold natural pool fed by spring water and a small waterfall, a few kilometers outside the poblacion toward Batad. Local families use it for picnics and swimming.",
+        "tip": "Wear shoes with grip, since you climb over large boulders to reach the water, and ask the tourism office or a tricycle driver for the current route.",
+        "photo_query": "Guihob Natural Pool Banaue"
+      },
+      {
+        "name": "Banaue Public Market and Trade Center",
+        "type": "market",
+        "desc": "The commercial heart of the poblacion, where jeepneys leave for Hungduan, the Batad Saddle and other towns, and stalls sell woodcarvings, woven goods and produce. Saturday is the busiest market day.",
+        "tip": "Check jeepney departure times here the day before a side trip, since most routes run only a few times a day.",
+        "photo_query": "Banaue public market Ifugao"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Tinawon rice",
+        "desc": "Heirloom rice grown on the terraces and harvested only once a year, which is what the Ifugao word tinawon means. It is the rice the terraces were built for."
+      },
+      {
+        "name": "Bayah (rice wine)",
+        "desc": "Ifugao rice wine, served at rituals, weddings and harvest feasts and the drink that gives the Imbayah festival its name.",
+        "where": "Many inns and lodges in Banaue serve native rice wine to guests."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Imbayah Festival",
+        "when": "Late April, in festival years",
+        "desc": "A thanksgiving festival started in 1979 and named after bayah, the rice wine shared at feasts. It brings barangay parades in traditional dress, woodcarving and rice-pounding contests, traditional wrestling and a race on handmade wooden scooters, and its schedule has switched between yearly and every three years, so confirm with the tourism office."
+      }
+    ],
+    "history": {
+      "heading": "From Bannawor to the terrace town",
+      "body": "Banaue takes its name from Bannawor, the sitio that held the local seat of government in the Spanish period; the Tuwali word refers to a kind of swift. The American administration organized it as a municipal district in 1901, and it became a regular municipality in 1963.\n\nThe terraces are watered by mountain springs and streams and kept by family forests called muyong above the fields. Batad and Bangaan were inscribed by UNESCO in 1995 as part of the Rice Terraces of the Philippine Cordilleras. Their age is still debated: older accounts say 2,000 years, while recent archaeology points to a much younger date for wet-rice terracing.",
+      "source": "https://en.wikipedia.org/wiki/Banaue"
+    },
+    "getting_there": {
+      "intro": "Banaue is roughly 330 to 375 km north of Manila by road, through Nueva Ecija, Nueva Vizcaya and the Ifugao capital, Lagawe.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By overnight bus from Manila",
+          "subtitle": "about 8 to 10 hours",
+          "detail": "Ohayami leaves its terminal on Lacson Avenue corner Fajardo Street in Sampaloc, and Coda Lines leaves Cubao, both in the evening. Book ahead for weekends and holidays and bring a jacket for the cold air-conditioning."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Baguio, Sagada or Bontoc",
+          "subtitle": "about 9 hours from Baguio, 2 to 3 hours from Bontoc",
+          "detail": "Ohayami runs a night bus from Baguio. From Sagada, Coda Lines takes about 3 hours, and local buses leave Bontoc for Banaue until around noon."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Manila",
+          "subtitle": "about 7 to 9 hours",
+          "detail": "Take NLEX and the national road through Nueva Ecija and Nueva Vizcaya, turn left at the Bagabag junction and continue through Lamut and Lagawe. The last stretch is winding, with blind curves and fog."
+        }
+      ],
+      "footer": "Tricycles and jeepneys wait in the poblacion. A jeepney goes to the Batad Saddle in the afternoon and comes back in the morning, so hire a tricycle for other times."
+    },
+    "local_tip": "Sleep in Batad instead of doing it as a day trip. The jeepney back to Banaue leaves the Saddle in the morning, and a night in the village gives you time for Tappiya Falls and the viewpoints without racing the dark.",
+    "faq": [
+      {
+        "question": "Are the Banaue Rice Terraces a UNESCO World Heritage Site?",
+        "answer": "The UNESCO listing in Banaue covers the Batad and Bangaan clusters. The terraces seen from the main viewpoint were left out of the inscription but are a National Cultural Treasure."
+      },
+      {
+        "question": "How many days do I need in Banaue?",
+        "answer": "Two to three days. Spend one on the viewpoint, the museum and nearby villages, and one or two on Batad and Tappiya Falls, ideally with a night in Batad."
+      },
+      {
+        "question": "How do I get from Banaue to Batad?",
+        "answer": "Take the afternoon jeepney or hire a tricycle to the Saddle, then hike down about 40 minutes to the village. Register at the Batad tourism center when you arrive."
+      },
+      {
+        "question": "Do I need a guide in Banaue?",
+        "answer": "Not for the viewpoint or the town sights. For Tappiya Falls, Cambulo and other trails beyond the villages, hire a local guide through the tourism office or your Batad lodge."
+      },
+      {
+        "question": "When is the best time to see the terraces?",
+        "answer": "Around April and May for green fields and July to August for the golden harvest. The drier months from about November to May are easiest for trekking."
+      }
+    ],
+    "tags": ["Rice terraces", "UNESCO World Heritage", "Trekking", "Waterfalls", "Ifugao culture"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Banaue",
+      "https://en.wikipedia.org/wiki/Rice_Terraces_of_the_Philippine_Cordilleras",
+      "https://en.wikivoyage.org/wiki/Banaue",
+      "https://en.wikivoyage.org/wiki/Batad",
+      "https://worldheritagesites.net/rice-terraces-philippine-cordilleras/",
+      "https://primer.com.ph/travel/2016/09/07/banaue-museum",
+      "https://12go.asia/en/philippines/banaue/sights",
+      "https://12go.asia/en/philippines/batad",
+      "https://www.lakbaypilipinas.com/travel_philippines/banaue/banaue_things_to_do.html",
+      "https://www.pinoymountaineer.com/2008/05/mt-amuyaotraverse.html",
+      "https://www.sunstar.com.ph/baguio/local-news/banaue-celebrates-imbayah-festival",
+      "https://thesmartlocal.ph/imbayah-festival-banaue/",
+      "https://baguioheraldexpressonline.com/?p=85775",
+      "https://ifugao.gov.ph/getting-here/"
+    ]
+  },
+  {
+    "psgc": "142702000",
+    "town": "Hungduan",
+    "province": "Ifugao",
+    "thin": false,
+    "lede": "Hungduan is a quiet farming town west of Banaue whose terraces at Hapao, Nungulunan and Baang form one of the five UNESCO-listed Ifugao clusters. It suits travelers who want terraces, a riverside hot spring and a waterfall without the Banaue crowds.",
+    "summary": [
+      "About 24 km southwest of Banaue, roughly an hour by jeepney. Hapao is the first village you reach.",
+      "The town is known for its spider-web pattern terraces at Bacung, near the poblacion.",
+      "Lodging is limited to homestays and small inns in Hapao and the poblacion, so many visitors come on a day trip.",
+      "There are no ATMs and mobile signal is weak, so bring cash and download maps before leaving Banaue.",
+      "After the rice harvest, usually in July or August, Hapao holds the punnuk, a ritual tug-of-war in the river."
+    ],
+    "why": "Hungduan gives you UNESCO terraces you can see from the road, then a walk down to a sulfur spring beside a cold river. It also keeps the punnuk, a harvest ritual that UNESCO recognized in 2015.",
+    "when": "December to June is drier and easier for trekking, with the greenest fields around April and May. The harvest runs from about June to August and the punnuk follows it, while August is usually the wettest month.",
+    "where_to_base": "Most people stay in Banaue and come as a day trip. For a night closer to the fields, Hapao and the poblacion have a few homestays and inns, some with native Ifugao huts.",
+    "who": "Day-trippers from Banaue, climbers bound for Mount Napulawan and travelers interested in Ifugao harvest rituals.",
+    "spots": [
+      {
+        "name": "Hapao Rice Terraces",
+        "type": "heritage",
+        "desc": "Wide terraces at the entrance to Hungduan that you can see and reach from the main road from Banaue. Together with the fields of Nungulunan and Baang, they make up the Hungduan cluster of the UNESCO World Heritage listing.",
+        "tip": "Stop at the Hapao viewpoint by the road first, then hire a local guide if you want to walk across the fields.",
+        "photo_query": "Hapao Rice Terraces Hungduan Ifugao"
+      },
+      {
+        "name": "Bacung Rice Terraces",
+        "type": "heritage",
+        "desc": "Terraces near the poblacion laid out in curving rings that look like a spider web from the viewpoint above, the pattern Hungduan is known for. Typhoons and landslides have damaged parts of them in recent years.",
+        "tip": "Charter a tricycle from the poblacion to the Bacung viewpoint and add Balentimol Falls on the same ride.",
+        "photo_query": "Bacung spider web rice terraces Hungduan"
+      },
+      {
+        "name": "Bogyah Hot Spring",
+        "type": "spring",
+        "desc": "A sulfur hot spring beside the Hapao River in upper Hapao, with big boulders for sunning. Many visitors switch between the warm spring and the cold river.",
+        "tip": "It is a 40 to 50 minute walk from the national road through the terraces, and recent visitors report that a local guide is now required.",
+        "photo_query": "Bogyah Hot Spring Hapao Hungduan"
+      },
+      {
+        "name": "Balentimol Falls",
+        "type": "waterfall",
+        "desc": "A tall waterfall in Barangay Abatan, fed by water that flows down from Mount Napulawan.",
+        "tip": "Charter a tricycle in the poblacion and ask locals to point out the trail, or bring a guide.",
+        "photo_query": "Balentimol Falls Hungduan"
+      },
+      {
+        "name": "Hungduan Heritage Village",
+        "type": "heritage",
+        "desc": "A small cluster of native Ifugao houses, each built in the style of one of the town's barangays, with a weaving center and a souvenir shop.",
+        "tip": "Ask at the municipal hall in the poblacion whether it is open before making the trip.",
+        "photo_query": "Hungduan Heritage Village Ifugao houses"
+      },
+      {
+        "name": "Mount Napulawan",
+        "type": "mountain",
+        "desc": "Ifugao's second-highest peak at about 2,640 meters, largely covered in mossy forest and named for the white fog that often wraps it. General Yamashita's forces held out on its slopes in 1945 before his surrender in Kiangan.",
+        "tip": "It is a major climb of one to three days from the poblacion or Hapao, so register at the tourism office and hire a local guide.",
+        "photo_query": "Mount Napulawan Hungduan Ifugao"
+      },
+      {
+        "name": "Dakkitan Natural Pool",
+        "type": "other",
+        "desc": "A cold natural pool near the Dakkitan terraces that local families use for swimming.",
+        "tip": "There are no facilities, so ask a guide or tricycle driver in the poblacion to take you and bring what you need.",
+        "photo_query": "Dakkitan natural pool Hungduan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Tinawon rice",
+        "desc": "Hungduan's farmers still plant tinawon, the traditional rice of the terraces that is harvested once a year, alongside vegetables on drier plots."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Punnuk",
+        "when": "After the rice harvest, usually July or August",
+        "desc": "Teams from Hapao, Baang and Nungulunan pull a bundle of rice stalks across the Hapao River in a ritual tug-of-war that closes the farming year, after rites with rice wine led by the mumbaki. UNESCO inscribed it in 2015 as part of the tugging rituals and games shared with Cambodia, South Korea and Vietnam."
+      }
+    ],
+    "history": {
+      "heading": "Spider-web terraces and a wartime mountain",
+      "body": "Hungduan lies on the western edge of Ifugao, bordered by Banaue, Hingyon, Kiangan, Tinoc and Mountain Province, with Mount Napulawan rising above its villages. In 1945 the mountain served as a last stronghold for General Tomoyuki Yamashita's forces before his surrender in Kiangan.\n\nThe terraces of Hapao, Nungulunan and Baang were inscribed by UNESCO in 1995 as one of five Ifugao clusters. The same Tuwali-speaking villages keep the punnuk, the post-harvest tug-of-war in the Hapao River that UNESCO added to its intangible heritage list in 2015.",
+      "source": "https://en.wikipedia.org/wiki/Hungduan"
+    },
+    "getting_there": {
+      "intro": "Hungduan is about 24 km southwest of Banaue, the usual jumping-off point.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney from Banaue",
+          "subtitle": "about 1 hour",
+          "detail": "Jeepneys to the poblacion leave the terminal in front of the Banaue Public Market, mostly from noon to late afternoon. Jeepneys to Hapao run more often, including mornings, and from Hapao a tricycle or another jeepney continues to the poblacion."
+        },
+        {
+          "icon": "car",
+          "title": "By chartered tricycle from Banaue",
+          "subtitle": "about 1 hour",
+          "detail": "Day-trippers often hire a tricycle for the round trip, which guarantees a ride back since jeepneys to Banaue thin out after about 2 PM."
+        }
+      ],
+      "footer": "In the poblacion, tricycles can be chartered to the Bacung viewpoint and Balentimol Falls."
+    },
+    "local_tip": "Agree on the return ride before you leave Banaue. After the early afternoon, the last jeepneys back are gone and hitching with passing vehicles is the only fallback.",
+    "faq": [
+      {
+        "question": "Is Hungduan part of the UNESCO rice terraces?",
+        "answer": "Yes. The terraces of Hapao, Nungulunan and Baang form the Hungduan cluster, one of five Ifugao clusters inscribed in 1995."
+      },
+      {
+        "question": "Can I visit Hungduan as a day trip from Banaue?",
+        "answer": "Yes. It is about an hour each way, and a chartered tricycle lets you see Hapao, the hot spring and the Bacung viewpoint in one day."
+      },
+      {
+        "question": "How do I get to Bogyah Hot Spring?",
+        "answer": "Stop at Hapao on the main road and walk 40 to 50 minutes down through the terraces to the river. Recent visitors report that you now need a local guide."
+      },
+      {
+        "question": "When is the punnuk held?",
+        "answer": "After the harvest, usually in July or August, on a date set by the community. In 2024 the post-harvest rites ran on July 19 and 20, with the tug-of-war on the second morning."
+      },
+      {
+        "question": "Are there ATMs in Hungduan?",
+        "answer": "No. Bring enough cash from Lagawe or Banaue for guides, food and transport."
+      }
+    ],
+    "tags": ["Rice terraces", "UNESCO World Heritage", "Hot spring", "Punnuk", "Mountain climbing"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungduan",
+      "https://www.lakwatsero.com/destinations/hungduan-travel-guide/",
+      "https://www.tripzilla.com/hungduan-rice-terraces-day-trip-guide/42745",
+      "https://en.wikipedia.org/wiki/Punnuk",
+      "https://tribune.net.ph/2024/11/03/tuwali-ifugao-communities-of-hungduan-keep-traditional-post-harvest-celebration-alive",
+      "https://worldheritagesites.net/rice-terraces-philippine-cordilleras/",
+      "https://12go.asia/en/philippines/banaue/sights"
+    ]
+  },
+  {
+    "psgc": "142703000",
+    "town": "Kiangan",
+    "province": "Ifugao",
+    "thin": false,
+    "lede": "Kiangan is the oldest town in Ifugao, home to the Nagacadan terrace cluster and the shrine that marks General Yamashita's surrender in 1945. It is a calm stop near Lagawe with a museum, war history and guided terrace treks.",
+    "summary": [
+      "About 10 km from Lagawe, roughly 25 minutes by jeepney.",
+      "The Nagacadan Rice Terraces are one of the five Ifugao clusters on the UNESCO World Heritage List.",
+      "The Kiangan National Shrine and the National Museum's Cordillera regional museum face each other in the poblacion.",
+      "Register at the municipal hall to hire guides for Nagacadan, Julongan and the cave and mountain treks.",
+      "Accommodation is mostly homestays and small pension houses."
+    ],
+    "why": "Kiangan pairs UNESCO terraces with the clearest look at Ifugao's archaeology and its part in the end of World War II. It is quieter than Banaue and close enough to Lagawe for an easy half day.",
+    "when": "November to May is drier and better for the terrace walks, while the heaviest rains come from about June to September. September 2 brings the province's Victory Day rites at the shrine.",
+    "where_to_base": "Sleep in a homestay in the poblacion or nearby barangays, or base in Lagawe and ride over in the morning.",
+    "who": "History buffs, museum-goers and hikers who want UNESCO terraces with few other visitors.",
+    "spots": [
+      {
+        "name": "Nagacadan Rice Terraces",
+        "type": "heritage",
+        "desc": "One of the five Ifugao clusters on the UNESCO list, made up of two rows of terraces climbing either side of a river. A viewpoint looks over the fields, and a trail leads down past streams and small huts to the paddies, where parts of the walls are built of stone.",
+        "tip": "Arrange a guide at the municipal hall; the drive from the poblacion is short, but the walk down and back up takes time.",
+        "photo_query": "Nagacadan Rice Terraces Kiangan"
+      },
+      {
+        "name": "Julongan Rice Terraces",
+        "type": "heritage",
+        "desc": "Terraces in Barangay Julongan that are among Kiangan's guided trekking routes and see fewer visitors than Nagacadan.",
+        "tip": "Register at the municipal hall and hire a guide before setting out.",
+        "photo_query": "Julongan Rice Terraces Kiangan Ifugao"
+      },
+      {
+        "name": "Kiangan National Shrine",
+        "type": "landmark",
+        "desc": "Also called the Yamashita Shrine, this memorial marks where General Tomoyuki Yamashita, commander of Japanese forces in the Philippines, surrendered to Filipino and American troops in September 1945. The concrete and steel structure, finished in 1974 and declared a military shrine in 1975, takes its form from the Ifugao house, and a narra wall carving inside depicts the surrender.",
+        "tip": "It sits in the poblacion across the lawn from the museum, so give the two together an hour or two.",
+        "photo_query": "Kiangan National Shrine Yamashita Ifugao"
+      },
+      {
+        "name": "National Museum of the Philippines Cordillera (Ifugao Museum)",
+        "type": "museum",
+        "desc": "Built in 1984 as the Ifugao Museum and now run by the National Museum as its Cordillera regional museum. Its collection includes an Ifugao native house, a hagabi prestige bench, bulul granary figures, farming and hunting tools, textiles and finds from the Old Kiyyangan Village excavations.",
+        "tip": "Check the National Museum's announcements for current opening days before you go.",
+        "photo_query": "Ifugao Museum Kiangan National Museum Cordillera"
+      },
+      {
+        "name": "Mount Kapugan",
+        "type": "mountain",
+        "desc": "A trekking mountain whose trails pass through terraces, forest and streams above town.",
+        "tip": "Go only with a guide arranged at the municipal hall, and start early to finish before afternoon rain.",
+        "photo_query": "Mount Kapugan Kiangan Ifugao"
+      },
+      {
+        "name": "Pangaggawan Cave",
+        "type": "cave",
+        "desc": "A limestone cave reached on one of Kiangan's more demanding guided treks, known for its formations and the local stories told about it.",
+        "tip": "Bring a headlamp and proper shoes, and do not enter without a local guide.",
+        "photo_query": "Pangaggawan Cave Kiangan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Binakle",
+        "desc": "A steamed cake of pounded glutinous rice wrapped in banana or rattan leaves, eaten on special occasions. Uncooked binakle and rice wine are traditional offerings to the bulul, fitting for the town that Ifugao stories call the first home of rice."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Victory Day",
+        "when": "September 2",
+        "desc": "Ifugao has marked the anniversary of General Yamashita's 1945 surrender as Victory Day since 1992, with commemorations centered at the Kiangan shrine."
+      }
+    ],
+    "history": {
+      "heading": "The first village and the last surrender",
+      "body": "Ifugao origin stories place the first settlement in Kiangan, and the Old Kiyyangan Village site in Barangay Munggayang has been radiocarbon dated to about 1,000 years ago. Excavations since 2012 found earthenware, glass beads and trade porcelain, with taro as the early staple and no sign of rice farming before the Spanish arrived.\n\nThe Spanish set up a military command at Quiangan in 1891, and the town remained the seat of government through the American and Japanese periods until the capital moved to Lagawe. On September 2, 1945, General Tomoyuki Yamashita surrendered in Kiangan and was brought to Baguio the next day to sign the formal surrender at Camp John Hay.",
+      "source": "https://en.wikipedia.org/wiki/Kiangan"
+    },
+    "getting_there": {
+      "intro": "Kiangan is about 10 km from Lagawe, on a spur road off the main highway to Banaue.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila to Lagawe",
+          "subtitle": "about 8 hours, then 25 minutes by jeepney",
+          "detail": "Night buses bound for Banaue, such as Ohayami from Sampaloc, pass through Lagawe. Regular jeepneys cover the last stretch to Kiangan."
+        },
+        {
+          "icon": "car",
+          "title": "By car",
+          "subtitle": "about 7 to 8 hours from Manila",
+          "detail": "Follow the route to Lagawe through Nueva Ecija, Nueva Vizcaya and the Bagabag junction, then turn off at the Kiangan junction for the last 10 km."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion. For Nagacadan and Julongan, your guide can arrange a vehicle to the trailheads."
+    },
+    "local_tip": "Go to the municipal hall as soon as you arrive. The staff there line up guides for the terraces, the cave and Mount Kapugan, and none of those trails are meant to be done alone.",
+    "faq": [
+      {
+        "question": "What is Kiangan known for?",
+        "answer": "The UNESCO-listed Nagacadan terraces, the shrine marking General Yamashita's 1945 surrender, and its standing in Ifugao tradition as the oldest settlement in the province."
+      },
+      {
+        "question": "Where did Yamashita surrender?",
+        "answer": "In Kiangan on September 2, 1945. The Kiangan National Shrine in the poblacion marks it, and the formal signing took place the next day at Camp John Hay in Baguio."
+      },
+      {
+        "question": "Do I need a guide for the Nagacadan Rice Terraces?",
+        "answer": "Yes, it is best to hire one at the municipal hall. The trails cross private fields and walls and are easy to lose."
+      },
+      {
+        "question": "How far is Kiangan from Banaue?",
+        "answer": "About 35 km by road through Lagawe. Many travelers visit Kiangan on the way up to Banaue or as a day trip from Lagawe."
+      }
+    ],
+    "tags": ["Rice terraces", "UNESCO World Heritage", "World War II history", "Museums", "Archaeology"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kiangan",
+      "https://en.wikipedia.org/wiki/Kiangan_National_Shrine",
+      "https://en.wikipedia.org/wiki/Ifugao",
+      "https://cseashawaii.org/projects/tagalog-animations/resources/teachers-archaeology-manual/early-ifugao-history-the-people-and-old-kiyyangan-village",
+      "https://worldheritagesites.net/rice-terraces-philippine-cordilleras/",
+      "https://outoftownblog.com/kiangan-a-heritage-town-in-ifugao",
+      "https://www.thepinaysolobackpacker.com/?p=18730",
+      "https://mirror.pia.gov.ph/features/2023/09/26/nmp-car-enriches-collections-with-ifugao-manuscript-photos-from-bentley-library-ummaa",
+      "https://en.wikipedia.org/wiki/Binakle"
+    ]
+  },
+  {
+    "psgc": "142704000",
+    "town": "Lagawe",
+    "province": "Ifugao",
+    "thin": true,
+    "lede": "Lagawe is the capital of Ifugao, a small government and market town on the road up to Banaue. Most travelers pass through, but it is a practical stop for cash and connections, the June Gotad ad Ifugao festival and a short walk to Bintakan Cave.",
+    "summary": [
+      "The provincial capital, about 350 km north of Manila and 25 km south of Banaue.",
+      "Banaue-bound buses and jeepneys from Nueva Vizcaya pass through town.",
+      "The Gotad ad Ifugao, the province's founding anniversary festival, centers here every June.",
+      "Kiangan is about 10 km away, so Lagawe works as a base for the shrine and the Nagacadan terraces."
+    ],
+    "why": "Lagawe is where to sort out cash, supplies and onward rides before the terrace towns, and in June it hosts the province's biggest gathering. It also puts Kiangan's history and terraces within a short jeepney ride.",
+    "when": "June brings the Gotad ad Ifugao, though it also opens the wettest stretch, which runs to about September. December to April is drier for side trips.",
+    "where_to_base": "Lagawe has inns and pension houses around the poblacion for a night in transit; most travelers heading for the terraces sleep in Banaue or Kiangan.",
+    "who": "Travelers passing through to Banaue or Kiangan, and festival-goers in June.",
+    "spots": [
+      {
+        "name": "Bintakan Cave",
+        "type": "cave",
+        "desc": "A small karst cave on a rocky slope about 2 km from the provincial capitol, its mouth looking south over the Ibulao River. Archaeologist Robert Maher excavated it and published his report in the journal Asian Perspectives in the 1980s; inside there is little to see beyond the rock itself.",
+        "tip": "A signed trail climbs about 20 minutes from the road. The cave is unlit, so bring a flashlight.",
+        "photo_query": "Bintakan Cave Lagawe Ifugao"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Gotad ad Ifugao",
+        "when": "June, around the provincial founding anniversary on June 18",
+        "desc": "Gotad is the Ifugao word for a large gathering for thanksgiving or merrymaking. The province marks its 1966 founding with street dancing along the highway in the poblacion, ethnic games, cultural shows and trade fairs, with all eleven towns taking part."
+      }
+    ],
+    "history": {
+      "heading": "The capital in the Ibulao valley",
+      "body": "Lagawe lies in the valley of the Ibulao River, bordered by Banaue, Mayoyao, Hingyon, Kiangan, Lamut and Diadi in Nueva Vizcaya. Kiangan was the old seat of government, but its terrain made public transport difficult, and the capital moved to Lagawe.\n\nLagawe remained the capital when Republic Act No. 4695 made Ifugao a regular province on June 18, 1966, the date the Gotad ad Ifugao now celebrates. Bintakan Cave, at the edge of town, is among the archaeological sites studied in the province.",
+      "source": "https://en.wikipedia.org/wiki/Ifugao"
+    },
+    "getting_there": {
+      "intro": "Lagawe is on the main road from Nueva Vizcaya to Banaue, about 7 to 8 hours from Manila by car.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 8 hours",
+          "detail": "Banaue-bound night buses such as Ohayami and Coda Lines pass through Lagawe. You can also ride a bus toward Isabela to Bagabag or Solano and transfer to a jeepney or van."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Manila",
+          "subtitle": "about 7 to 8 hours",
+          "detail": "Take NLEX to Sta. Rita, then the national road through Nueva Ecija to Bagabag in Nueva Vizcaya, where you turn left for Lamut and Lagawe."
+        }
+      ],
+      "footer": "Jeepneys and vans leave Lagawe for Kiangan, Banaue and Mayoyao, and tricycles cover the town."
+    },
+    "local_tip": "Withdraw cash in Lagawe before heading up. Travel writers point to the capital as the dependable place for an ATM, while the terrace towns have few or none.",
+    "faq": [
+      {
+        "question": "Is Lagawe worth a stop?",
+        "answer": "As a transit and supply stop, yes, and it is the place to be during the Gotad ad Ifugao in June. For sights, most visitors continue to Kiangan or Banaue."
+      },
+      {
+        "question": "When is the Gotad ad Ifugao?",
+        "answer": "Every June around the provincial founding anniversary on June 18. The exact dates change each year, and the program usually runs for several days."
+      },
+      {
+        "question": "How far is Lagawe from Banaue?",
+        "answer": "About 25 km by road. Jeepneys and buses on the Banaue route connect the two."
+      }
+    ],
+    "tags": ["Provincial capital", "Gotad ad Ifugao", "Caves", "Transit stop"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lagawe",
+      "https://en.wikipedia.org/wiki/Ifugao",
+      "https://showcaves.com/english/ph/caves/Bintakan.html",
+      "https://mirror.pia.gov.ph/news/2023/06/19/ifugaos-celebrate-57th-founding-anniversary-gotad-ad-ifugao",
+      "https://www.zigzagweekly.net/?p=43171",
+      "https://ifugao.gov.ph/getting-here/",
+      "https://www.tripzilla.com/hungduan-rice-terraces-day-trip-guide/42745"
+    ]
+  },
+  {
+    "psgc": "142705000",
+    "town": "Lamut",
+    "province": "Ifugao",
+    "thin": true,
+    "lede": "Lamut is the lowland gateway to Ifugao, the first town on the road up from Bagabag in Nueva Vizcaya. It is a rice, corn and fishpond town with the main campus of Ifugao State University and its rice culture museum.",
+    "summary": [
+      "Lamut sits at about 250 meters, much lower and warmer than the terrace towns.",
+      "Ifugao State University's main campus is in Barangay Nayon.",
+      "Tilapia is the town's One Town, One Product.",
+      "The Rambakan Festival marks the founding anniversary, usually in April."
+    ],
+    "why": "Stop for the rice culture museum at Ifugao State University and a tilapia lunch before the climb to the terraces. It breaks up the long drive from Manila.",
+    "when": "Lamut is warmer than the highlands, with rain spread through the year and the most in December. April brings the Rambakan Festival.",
+    "where_to_base": "Most travelers continue to Lagawe, Kiangan or Banaue for the night.",
+    "who": "Road-trippers passing through and travelers interested in Ifugao rice culture.",
+    "spots": [
+      {
+        "name": "Ifugao Rice Cultural Museum",
+        "type": "museum",
+        "desc": "A museum on the second floor of the old Administration Building at the Ifugao State University main campus in Nayon, showing tools and ritual objects used through the Ifugao rice cycle. It opened to students and visitors with an open house in February 2024, where local weavers and artisans also sold their work.",
+        "tip": "It is inside a working campus, so check with the university or the Lamut tourism office about visiting hours first.",
+        "photo_query": "Ifugao State University Rice Cultural Museum Lamut"
+      },
+      {
+        "name": "Lamut River",
+        "type": "river",
+        "desc": "The tourism office opened a kayaking route on the Lamut River in 2023, running a little over 2 km from the Lawig Bridge to the Lamut Bridge. Officials said it would open fully to the public only after more safety work.",
+        "tip": "Ask the Lamut tourism office whether kayaking is running before you plan around it.",
+        "photo_query": "Lamut River Ifugao"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Tilapia",
+        "desc": "Lamut is among Ifugao's top tilapia producers, with fishponds fed by the Hapid irrigation project. Local businesses sell it fresh, smoked, dried, deboned and bottled."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Rambakan Festival",
+        "when": "Around April, with the founding anniversary",
+        "desc": "Lamut's town fiesta, a celebration of a year of prosperity, with a parade, trade fairs and, in recent years, a tilapia grilling contest among the 18 barangays."
+      }
+    ],
+    "history": {
+      "heading": "Four barrios that became a gateway",
+      "body": "Lamut was created as a municipal district in 1959 under Republic Act No. 2111, from four barrios of Kiangan: Mabatobato, Payawan, Nayon and Panopdopan. It now has 18 barangays and borders Bagabag, Villaverde and Diadi in Nueva Vizcaya.\n\nRice, corn and fishponds support most families, and commerce centers on the Lamut Trading Post. As the first Ifugao town on the highway from the lowlands, it is often called the gateway to the province.",
+      "source": "https://en.wikipedia.org/wiki/Lamut,_Ifugao"
+    },
+    "getting_there": {
+      "intro": "Lamut is the first Ifugao town after the Bagabag junction in Nueva Vizcaya, about 320 km from Manila.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 7 to 8 hours",
+          "detail": "Night buses bound for Lagawe and Banaue pass through Lamut. You can also ride to Bagabag or Solano and take a jeepney or van up."
+        }
+      ],
+      "footer": "Tricycles run around the poblacion and to the university campus in Nayon."
+    },
+    "local_tip": "Buy smoked or bottled tilapia as pasalubong. It survives the long ride home better than fresh fish.",
+    "faq": [
+      {
+        "question": "What is there to see in Lamut?",
+        "answer": "The Ifugao Rice Cultural Museum at the state university campus and the Lamut River, where a kayaking route is being developed. Most visitors treat Lamut as a stop on the way up."
+      },
+      {
+        "question": "Is Lamut near the rice terraces?",
+        "answer": "It borders Kiangan, home of the UNESCO-listed Nagacadan terraces, and lies on the same highway as Lagawe and Banaue farther north."
+      },
+      {
+        "question": "When is the Rambakan Festival?",
+        "answer": "Around April, with the town's founding anniversary. In 2024 it ran from April 3 to 5."
+      }
+    ],
+    "tags": ["Gateway town", "Rice culture museum", "Tilapia", "River kayaking"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lamut,_Ifugao",
+      "https://thepost.net.ph/news/campus/ifugao-state-u-opens-rice-cultural-museum/",
+      "https://pia.gov.ph/news/2024/02/19/ifugao-state-u-museum-hosts-open-house",
+      "https://mirror.pia.gov.ph/news/2023/09/25/ifugao-town-presents-kayaking-for-adventure-tourism",
+      "https://pia.gov.ph/news/2024/03/31/lamut-town-celebrates-rambakan-2024",
+      "https://amiananbalitangayon.com/ifugao-town-highlights-its-own-town-one-product-in-festival"
+    ]
+  },
+  {
+    "psgc": "142706000",
+    "town": "Mayoyao",
+    "province": "Ifugao",
+    "thin": false,
+    "lede": "Mayoyao is a remote highland town in northeastern Ifugao whose stone-walled terraces, the Mayoyao Central cluster, are on the UNESCO World Heritage List. It repays the long ride with village treks, cold waterfalls, old stone tombs and a World War II battle site.",
+    "summary": [
+      "Reached by bus or van from Santiago City, Isabela, in about 4 hours, or from Lagawe in 3 to 4 hours.",
+      "The terraces have stone walls and are dotted with houses and granaries; Bongan, Chaya and Chumang are among the main clusters.",
+      "You need a local guide for terrace walks, arranged through the Mayoyao tourism office.",
+      "Lodging is small inns, a hostel and homestays around the poblacion, plaza and market.",
+      "The Igkhumtad ad Majawjaw festival falls in the last week of April."
+    ],
+    "why": "Mayoyao gets a fraction of Banaue's visitors, yet its terraces cover more than half the municipality. Add the burial tombs, the Nagchajan battle site and two waterfalls with deep pools, and two or three days go by quickly.",
+    "when": "The fields are deep green from about April to August. April is the driest month and August the wettest, so the dry season months are easier on the roads.",
+    "where_to_base": "Stay in the poblacion near the plaza and market, where several inns and a hostel look over the central terraces.",
+    "who": "Patient travelers and hikers who want UNESCO terraces and Ifugao village life without crowds.",
+    "spots": [
+      {
+        "name": "Mayoyao Rice Terraces",
+        "type": "heritage",
+        "desc": "Stone-walled terraces mixed with traditional farmers' houses and granaries, inscribed by UNESCO in 1995 as the Mayoyao Central cluster. Treks usually begin at the UNESCO marker in Bongan and pass through clusters such as Chaya, Chumang and Banhal, where villagers may show rice pounding and terrace farming.",
+        "tip": "Hire a guide through the tourism office, since the paths cross private fields and branch often.",
+        "photo_query": "Mayoyao Rice Terraces Ifugao"
+      },
+      {
+        "name": "Mount Nagchajan Historical Site",
+        "type": "heritage",
+        "desc": "A hilltop memorial for the Battle of Mayoyao Ridge, fought from July 26 to August 9, 1945, when Filipino troops under Donald Blackburn, backed by American air strikes, took the area from Japanese forces. The site looks out over the Chaya, Bongan and Chumang terraces.",
+        "tip": "Go on a clear morning for the view and ask your guide to tell the story of the battle.",
+        "photo_query": "Mount Nagchajan Mayoyao"
+      },
+      {
+        "name": "Apfo'or Burial Tombs",
+        "type": "heritage",
+        "desc": "Stone burial vaults that, by local accounts, held warriors and leading families of old Mayoyao. Seven remain across several barangays, two of them on ridges above the Mayoyao Hostel.",
+        "tip": "Treat them as graves: look from the path, do not climb or touch them, and go with a guide.",
+        "photo_query": "Apfo'or burial tombs Mayoyao"
+      },
+      {
+        "name": "Tenogtog Falls",
+        "type": "waterfall",
+        "desc": "A three-tiered waterfall with cold, clear pools and picnic cottages on the western side of town, in the Mapawoy area.",
+        "tip": "Vehicles can reach the jump-off, and from there it is about a 30-minute hike.",
+        "photo_query": "Tenogtog Falls Mayoyao"
+      },
+      {
+        "name": "A'pfaw Mahencha Falls",
+        "type": "waterfall",
+        "desc": "Cascades that pour into a deep canyon pool, reached by a forest trail of hundreds of steps below the Khohang Garden viewpoint.",
+        "tip": "Pace yourself for the climb back up, which is tiring at this altitude, and bring water.",
+        "photo_query": "A'pfaw Mahencha Falls Mayoyao"
+      },
+      {
+        "name": "Khohang Garden View Deck",
+        "type": "viewpoint",
+        "desc": "A pine-shaded viewpoint on the way to Chumang with views over the terraces and the town. It is also the starting point for the trail to A'pfaw Mahencha Falls.",
+        "tip": "Combine it with the falls in one half-day outing.",
+        "photo_query": "Khohang Garden view deck Mayoyao"
+      },
+      {
+        "name": "Mayoyao Municipal Hall View Deck",
+        "type": "viewpoint",
+        "desc": "Stairs lead up to a viewing deck on the municipal hall with a clear look at the central terraces and the mountains around them.",
+        "tip": "Come at sunrise, before the poblacion gets busy.",
+        "photo_query": "Mayoyao municipal hall rice terraces view"
+      },
+      {
+        "name": "Banhal Weaving Center",
+        "type": "other",
+        "desc": "In the village of Banhal, the Mayoyao Women's Organization demonstrates traditional loom weaving and sells woven pieces and handicrafts.",
+        "tip": "Include Banhal in a terrace trek and buy directly from the weavers.",
+        "photo_query": "Banhal Mayoyao weaving"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pinang-et",
+        "desc": "Organic brown rice cooked with young coconut, a home dish in Mayoyao."
+      },
+      {
+        "name": "Tinnudok",
+        "desc": "A thinner take on carioca, the fried glutinous rice snack."
+      },
+      {
+        "name": "Pikaw",
+        "desc": "A freshwater eel from the mountain streams, cooked fried, sweet and sour or spicy.",
+        "where": "Small eateries around the plaza, such as Cafe Maura's"
+      },
+      {
+        "name": "Amulang",
+        "desc": "Taro stalks, either fried crisp or sauteed, a common vegetable dish on Mayoyao tables."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Igkhumtad ad Majawjaw",
+        "when": "Last Tuesday to Thursday of April",
+        "desc": "Mayoyao's harvest festival, with ethnic sports and cultural activities. Settlers from Mayoyao carried the Igkhumtad to Aguinaldo, which observed it until it launched its own festival."
+      },
+      {
+        "name": "Lenong ad Majawjaw (Lenong Peace Festival)",
+        "when": "August 8 to 9",
+        "desc": "A yearly festival that marks the end of a long battle in the town's history."
+      }
+    ],
+    "history": {
+      "heading": "Majawjaw and the battle for the ridge",
+      "body": "Mayoyao, which its festivals call by the local name Majawjaw, once covered a much larger area; Alfonso Lista in 1955 and Aguinaldo in 1980 were carved out of its territory. Its stone-walled terraces, set among houses and granaries, were inscribed by UNESCO in 1995 as the Mayoyao Central cluster.\n\nFrom July 26 to August 9, 1945, Filipino soldiers under Donald Blackburn, supported by American air strikes, captured the town from Japanese forces. The Battle of Mayoyao Ridge helped lead to General Yamashita's surrender in Kiangan, and a marker on Mount Nagchajan recalls it.",
+      "source": "https://en.wikipedia.org/wiki/Mayoyao"
+    },
+    "getting_there": {
+      "intro": "Mayoyao is about 381 km from Manila by road, reached through Isabela or through Lagawe.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Santiago City, Isabela",
+          "subtitle": "about 4 hours",
+          "detail": "Buses leave the Fourlanes terminal and vans run several times a day on the eastern road through Alfonso Lista and Aguinaldo."
+        },
+        {
+          "icon": "bus",
+          "title": "By van or bus from Lagawe",
+          "subtitle": "about 3 to 5 hours",
+          "detail": "Vans leave Lagawe in the afternoon and a bus follows later. From Solano, Nueva Vizcaya, a morning bus takes about 8 hours."
+        }
+      ],
+      "footer": "The bus and tricycle terminals are near the market. Tricycles reach the jump-off points for the falls and viewpoints."
+    },
+    "local_tip": "Message the Majestic Mayoyao tourism page a few days ahead. The office lines up guides, and the weaving demonstration and hudhud or storytelling sessions are easier to arrange in advance.",
+    "faq": [
+      {
+        "question": "How do I get to Mayoyao from Manila?",
+        "answer": "Take a bus to Santiago City in Isabela, then a bus or van to Mayoyao, about 4 hours. Or go through Lagawe and catch an afternoon van."
+      },
+      {
+        "question": "Do I need a guide in Mayoyao?",
+        "answer": "Yes for the terrace treks and the tombs. Arrange one through the Mayoyao tourism office."
+      },
+      {
+        "question": "How many days should I spend in Mayoyao?",
+        "answer": "Two to three days: one for the central terraces and Mount Nagchajan, one for the waterfalls and tombs, and some slack for the long ride."
+      },
+      {
+        "question": "When are the Mayoyao terraces green?",
+        "answer": "From about April to August, with April usually the driest month."
+      }
+    ],
+    "tags": ["Rice terraces", "UNESCO World Heritage", "Waterfalls", "World War II history", "Weaving"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mayoyao",
+      "https://www.ironwulf.net/2024/03/experience-majestic-mayoyao-travel-guide.html",
+      "https://www.nomadicexperiences.com/2024/04/mayoyao-ifugao-travelguide.html",
+      "https://worldheritagesites.net/rice-terraces-philippine-cordilleras/",
+      "https://www.zigzagweekly.net/?p=12350"
+    ]
+  },
+  {
+    "psgc": "142707000",
+    "town": "Alfonso Lista",
+    "province": "Ifugao",
+    "thin": true,
+    "lede": "Alfonso Lista, long known as Potia, is Ifugao's most populous town, a lowland area of corn fields and cattle on the edge of the Magat Dam reservoir. Its sights are modest: a wetland for birdwatching, an eco park staircase and picnic grounds by the dam.",
+    "summary": [
+      "About 111 km from Lagawe by road and usually reached from Isabela.",
+      "Most residents are Ilocano, with Ifugao, Bontoc and Gaddang communities.",
+      "Corn farming and cattle raising drive the economy, and fisherfolk land their catch on the reservoir side of the Magat Dam.",
+      "The Ammung Festival comes with the town anniversary in May."
+    ],
+    "why": "Birdwatchers come for the egrets, herons and ducks of the Maris Wetlands, a counting site of the Asian Waterbird Census since 2013. It is also an easy stop on the eastern road to Mayoyao.",
+    "when": "Visit from about November to March for migratory ducks. April is the driest month and August the wettest.",
+    "where_to_base": "Places to stay are few, so most visitors sleep in Santiago City in Isabela or continue to Mayoyao.",
+    "who": "Birdwatchers and travelers heading to Mayoyao from Isabela.",
+    "spots": [
+      {
+        "name": "Maris Wetlands Birdwatching Site",
+        "type": "other",
+        "desc": "Wetlands that shelter egrets, herons, migratory tufted ducks and the endemic Philippine duck, used for the annual Asian Waterbird Census since 2013. Locals also come for sunrise and sunset and for picnics.",
+        "tip": "Bring binoculars and go early in the morning, and ask the municipal tourism office for directions.",
+        "photo_query": "Maris Wetlands Alfonso Lista Ifugao"
+      },
+      {
+        "name": "1,000 Steps Municipal Eco Park",
+        "type": "park",
+        "desc": "A long staircase trail built in February 2009 as part of a greening program for the watershed on this side of the Magat Dam. The top has wide views, and on cold mornings, thick fog and a sea of clouds.",
+        "tip": "Climb early in the cool months for the best chance of clouds below you.",
+        "photo_query": "1000 Steps Eco Park Alfonso Lista"
+      },
+      {
+        "name": "Forest Picnic Area",
+        "type": "park",
+        "desc": "A picnic ground with small umbrella sheds beside the fish landings at Sitio Erosion, Barangay Namnama, with a close view of the back of the Magat Dam.",
+        "tip": "Pair it with the eco park and bring your own food.",
+        "photo_query": "Magat Dam Alfonso Lista Ifugao"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Tilapia",
+        "desc": "Alfonso Lista is one of Ifugao's top tilapia-producing towns, alongside Lamut and Aguinaldo."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Ammung Festival",
+        "when": "May, with the town anniversary on May 11",
+        "desc": "Ammung is a Gaddang word for gathering together. The four-day festival shows off the costumes, songs and dances of the town's ethnic groups, with street dancing, ethnic games, food fairs, sports and a cultural night."
+      }
+    ],
+    "history": {
+      "heading": "From Potia to Alfonso Lista",
+      "body": "Republic Act No. 1222 created the municipal district of Potia from Mayoyao territory on May 11, 1955; the name comes from putiak, a term for the way local plants opened their pods as they dried. Alfonso Lista was its first mayor, from 1955 to 1959, and the district became a full municipality in 1963.\n\nThe town took the name Lista in his honor, made official by Republic Act No. 6687 in 1988, and Republic Act No. 11813 changed it to Alfonso Lista in 2022. With 34,810 people in the 2024 census, it is the most populous municipality in Ifugao.",
+      "source": "https://en.wikipedia.org/wiki/Alfonso_Lista"
+    },
+    "getting_there": {
+      "intro": "Alfonso Lista lies on the eastern edge of Ifugao, closer to Isabela than to Lagawe.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Santiago City, Isabela",
+          "subtitle": "on the road to Mayoyao",
+          "detail": "Buses and vans for Mayoyao leave Santiago City several times a day and use the eastern road through Alfonso Lista; ask to be dropped in the poblacion."
+        }
+      ],
+      "footer": "Tricycles serve the poblacion and the barangays."
+    },
+    "local_tip": "Visit the wetlands in the first hours after sunrise, when the birds are most active and the light over the water is soft.",
+    "faq": [
+      {
+        "question": "Is Alfonso Lista the same as Potia?",
+        "answer": "Yes. Potia was the original name of the town, later changed to Lista and then Alfonso Lista after its first mayor."
+      },
+      {
+        "question": "What can visitors do in Alfonso Lista?",
+        "answer": "Watch waterbirds at the Maris Wetlands, climb the 1,000 Steps eco park and picnic by the Magat Dam."
+      },
+      {
+        "question": "How do I get to Alfonso Lista?",
+        "answer": "Ride a bus or van from Santiago City in Isabela on the route to Mayoyao, which passes through the town."
+      }
+    ],
+    "tags": ["Birdwatching", "Magat Dam", "Eco park", "Lowland Ifugao"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alfonso_Lista",
+      "https://alfonsolista.gov.ph/local-attractions/",
+      "https://alfonsolista.gov.ph/festivals/",
+      "https://www.ironwulf.net/2024/03/experience-majestic-mayoyao-travel-guide.html",
+      "https://amiananbalitangayon.com/ifugao-town-highlights-its-own-town-one-product-in-festival"
+    ]
+  },
+  {
+    "psgc": "142708000",
+    "town": "Aguinaldo",
+    "province": "Ifugao",
+    "thin": true,
+    "lede": "Aguinaldo is a farming town in eastern Ifugao, carved out of Mayoyao in 1980 and named after President Emilio Aguinaldo. Hikers come for the long trek up Mount Ambalawag and a swim at Naumag Waterfalls.",
+    "summary": [
+      "About 82 km from Lagawe, between Mayoyao and Alfonso Lista, facing Isabela across the Magat River.",
+      "Rice is the main crop, with bananas, coffee, cassava and legumes.",
+      "The Mount Ambalawag trek needs a local guide and advance coordination with the tourism office and Barangay Jacmal.",
+      "The Apar ad Aguinaldo festival runs from late March into early April."
+    ],
+    "why": "Aguinaldo's draw is Mount Ambalawag, a forested peak of about 1,700 meters with a cold waterfall at the end of the hike. Its festival dancers are among the strongest in the province and won the Gotad ad Ifugao street dancing contest in 2026.",
+    "when": "Hike in the drier months from about December to April. The town festival falls in late March and early April, and August is usually the wettest month.",
+    "where_to_base": "Lodging in town is limited, so ask the tourism office about homestays or base in Mayoyao, which has more inns.",
+    "who": "Fit hikers and travelers combining eastern Ifugao with Mayoyao.",
+    "spots": [
+      {
+        "name": "Mount Ambalawag Eco Tourism Park",
+        "type": "mountain",
+        "desc": "A forested mountain of about 1,700 meters run as an eco park under leave-no-trace rules, where hunting and gathering forest products are not allowed. The tourism office rates the trail a major climb, and the trek ends with a bath at Naumag Waterfalls.",
+        "tip": "A local guide is mandatory; contact the Aguinaldo tourism office and coordinate with Barangay Jacmal well before your climb.",
+        "photo_query": "Mount Ambalawag Aguinaldo Ifugao"
+      },
+      {
+        "name": "Naumag Waterfalls",
+        "type": "waterfall",
+        "desc": "Cool falls inside the Mount Ambalawag eco park where hikers rest and swim after the trek.",
+        "tip": "It is visited as part of the Ambalawag hike, so plan it with the same guide.",
+        "photo_query": "Naumag Waterfalls Aguinaldo Ifugao"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Native chicken and watercress",
+        "desc": "Residents along the Ambalawag trail sell native chicken, cooked or uncooked, and organically grown watercress to hikers."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Apar ad Aguinaldo",
+        "when": "Late March to early April",
+        "desc": "A five-day festival tied to the town's founding anniversary; apar is a local word for a hunting camp. It has a cultural parade, a trade fair, rice pounding, stilt walking, wood splitting and other traditional games, plus bike and trail races."
+      }
+    ],
+    "history": {
+      "heading": "Named for the first president",
+      "body": "Before 1980 the area was known as Bunhian and belonged to Mayoyao. Batas Pambansa Bilang 86, approved on September 20, 1980, created the municipality from eight barangays, and it now has 16.\n\nThe town is named after Emilio Aguinaldo, the first President of the Philippines, who is believed to have passed through the area during the Philippine-American War. Its own festival became official in 2011; before that, residents whose families came from Mayoyao celebrated the Igkhumtad harvest festival at fiesta time.",
+      "source": "https://en.wikipedia.org/wiki/Aguinaldo,_Ifugao"
+    },
+    "getting_there": {
+      "intro": "Aguinaldo is on the eastern side of Ifugao and easiest to reach from Santiago City in Isabela.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Santiago City, Isabela",
+          "subtitle": "on the road to Mayoyao",
+          "detail": "Buses and vans bound for Mayoyao use the eastern road through Alfonso Lista and Aguinaldo; tell the driver where you are getting off."
+        }
+      ],
+      "footer": "Arrange transport to the Ambalawag jump-off through the tourism office."
+    },
+    "local_tip": "Message the Aguinaldo Tourism Information Office on Facebook several days before your climb; they handle the required guide and the barangay coordination.",
+    "faq": [
+      {
+        "question": "How long is the Mount Ambalawag hike?",
+        "answer": "The tourism office describes a trek of about 13 hours, rated 8 out of 9 in difficulty, so start very early or plan an overnight."
+      },
+      {
+        "question": "Is a guide required for Mount Ambalawag?",
+        "answer": "Yes. A local guide is mandatory, and visitors must coordinate in advance with the municipal tourism office."
+      },
+      {
+        "question": "When is the Apar ad Aguinaldo festival?",
+        "answer": "From late March into early April, around the town's founding anniversary."
+      }
+    ],
+    "tags": ["Mountain climbing", "Waterfalls", "Festivals", "Eastern Ifugao"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aguinaldo,_Ifugao",
+      "https://ifugao.gov.ph/aguinaldo/",
+      "https://gurupress-cordillera.com/post/aguinaldo-ifugao-recommends-trekking-at-mt-ambalawag-to-tourists",
+      "https://www.zigzagweekly.net/?p=12350",
+      "https://gurupress-cordillera.com/post/ubao-dominates-2023-apar-ad-aguinaldo",
+      "https://www.zigzagweekly.net/?p=43171"
+    ]
+  },
+  {
+    "psgc": "142709000",
+    "town": "Hingyon",
+    "province": "Ifugao",
+    "thin": true,
+    "lede": "Hingyon is a small upland town between Lagawe and Banaue that calls itself the agro-eco tourism hub of Ifugao. It has many family-farmed terrace clusters, old rice granaries and swimming rivers, but very little set up for tourists.",
+    "summary": [
+      "The name comes from hing-ngiyon, a diversion from a main route, after the turn-off at Barangay Piwong on the Lagawe to Banaue road.",
+      "About 10 km from Lagawe, with 12 barangays.",
+      "Known for heirloom tinawon rice, weaving, woodcarving and basketry.",
+      "Visitors can join farm work at different stages of the rice cycle through the town's agro-tourism program.",
+      "The Gotad ad Hingyon festival runs in the second week of April."
+    ],
+    "why": "Hingyon lets you see working terraces, granaries and villages with no other tourists around, and the town welcomes visitors who want to try the farm work. It is a short detour off the Banaue highway.",
+    "when": "January is the driest month and May to September the wettest, so trek between about November and April. The town festival is in the second week of April.",
+    "where_to_base": "Base in Lagawe or Banaue and arrange a guide through the Hingyon municipal hall.",
+    "who": "Travelers interested in farming life and repeat visitors looking for quieter terraces.",
+    "spots": [
+      {
+        "name": "Hingyon Rice Terraces",
+        "type": "heritage",
+        "desc": "Dozens of terrace clusters spread across the town, from Anao and Mompolia to Northern and Southern Cababuyan, used for trekking and sunrise or sunset viewing. Under the town's agro-tourism program, visitors can take part in activities at each stage of heirloom rice farming.",
+        "tip": "Ask the municipal tourism office which barangay is planting or harvesting during your visit, and go with a local guide.",
+        "photo_query": "Hingyon rice terraces Ifugao"
+      },
+      {
+        "name": "Northern Cababuyan granaries and cultural village",
+        "type": "heritage",
+        "desc": "Northern Cababuyan keeps the Halih'i Cultural Village and the Pinalahan rice granary, among several villages in Hingyon where heirloom rice is still stored in traditional granaries.",
+        "tip": "Ask permission before entering yards or photographing houses and granaries.",
+        "photo_query": "Northern Cababuyan Hingyon Ifugao granary"
+      },
+      {
+        "name": "Mount Maliwliw Eco Park",
+        "type": "park",
+        "desc": "A forest park with picnic groves, camping, bird watching and swimming.",
+        "tip": "Bring food and water, and check with the municipal hall before camping.",
+        "photo_query": "Mount Maliwliw Eco Park Hingyon"
+      },
+      {
+        "name": "Hingyon River",
+        "type": "river",
+        "desc": "The Impupungod, Bayyun and Paypay sections of the Hingyon River are used for swimming, picnics and camping, and the nearby Umalbong River also has rock climbing.",
+        "tip": "Skip the river after heavy rain and go with someone from the barangay who knows the safe spots.",
+        "photo_query": "Hingyon River Ifugao"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Tinawon rice",
+        "desc": "Hingyon is known for tinawon, the heirloom rice of the terraces planted and harvested once a year."
+      },
+      {
+        "name": "Rice wine",
+        "desc": "Rice wine is brewed in Hingyon for the Gotad festivities, which grew out of a traditional nine-day rice wine feast."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Gotad ad Hingyon",
+        "when": "Second week of April, Wednesday to Friday",
+        "desc": "The municipal festival, adapted from a traditional nine-day rice wine feast, with songs, dances, ethnic games, sports, concerts, trade and agro-fairs and pageants."
+      },
+      {
+        "name": "Binagu'on Festival",
+        "when": "September",
+        "desc": "Barangay Bitu's festival, with cultural shows, ethnic games and songs."
+      }
+    ],
+    "history": {
+      "heading": "A turn-off on the Banaue road",
+      "body": "Hingyon takes its name from the Ifugao term hing-ngiyon, a diversion from a major route, after the turn-off at Barangay Piwong on the road between Lagawe and Banaue. Batas Pambansa Bilang 239 created the municipality on September 12, 1982 from barangays that had belonged to Lagawe and Banaue.\n\nAmerican anthropologists such as H. Otley Beyer and Harold Conklin recorded the area's rituals, which involved animal offerings and baya rice wine; many have faded with schooling and new religions. The town recognizes three groups among its people, the Munkalyon, Mun-alyon and Ayangan, who differ in how they pronounce Ifugao.",
+      "source": "https://ifugao.gov.ph/hingyon/"
+    },
+    "getting_there": {
+      "intro": "Hingyon is about 10 km from Lagawe, off the national road to Banaue at Barangay Piwong.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or jeepney on the Lagawe to Banaue road",
+          "subtitle": "a short ride from Lagawe",
+          "detail": "Banaue-bound buses and jeepneys pass the Piwong junction. From there, hire a tricycle into the poblacion."
+        }
+      ],
+      "footer": "Arrange rides to the terrace clusters and river sections through the municipal tourism office."
+    },
+    "local_tip": "Come during planting or harvest and ask to spend a few hours with a farming family. The town's agro-tourism program is built around exactly that.",
+    "faq": [
+      {
+        "question": "Where is Hingyon?",
+        "answer": "Between Lagawe and Banaue, about 10 km from the capital, reached through the turn-off at Barangay Piwong."
+      },
+      {
+        "question": "What can visitors do in Hingyon?",
+        "answer": "Walk the terrace clusters with a guide, join farm work through the agro-tourism program, and swim or picnic at the Hingyon River and Mount Maliwliw Eco Park."
+      },
+      {
+        "question": "When is the Gotad ad Hingyon festival?",
+        "answer": "In the second week of April, from Wednesday to Friday."
+      }
+    ],
+    "tags": ["Agro-tourism", "Rice terraces", "Heirloom rice", "Rivers", "Festivals"],
+    "sources": [
+      "https://hingyon.gov.ph/tourism/",
+      "https://ifugao.gov.ph/hingyon/",
+      "https://en.wikipedia.org/wiki/Hingyon"
+    ]
+  },
+  {
+    "psgc": "142710000",
+    "town": "Tinoc",
+    "province": "Ifugao",
+    "thin": true,
+    "lede": "Tinoc is a cold, high vegetable-growing town in southwestern Ifugao on the road that links Kiangan with Buguias in Benguet. Its best-known sight is the highest point of the Philippine highway system, at about 2,428 meters.",
+    "summary": [
+      "A farming town of Kalanguya and Ifugao communities that grows cabbage, beans, peas and carrots.",
+      "The highest point of the national highway system is on the Kiangan-Tinoc-Buguias Road at Mount Gui'ngaw, Barangay Eheb.",
+      "Buses and vans run from Baguio through Buguias and from Lagawe through Kiangan.",
+      "Register at the Tinoc Tourism Information and Assistance Center when you arrive.",
+      "Average daily temperatures run from about 12 to 18 degrees Celsius, so pack warm layers."
+    ],
+    "why": "Drive the highest stretch of national road in the country, through pine forest and vegetable terraces with wide views of the Cordillera. It is also the quiet back route between Benguet and Ifugao.",
+    "when": "January is the driest month and July and August the wettest. Mid-April brings the Keleng di Tinek fiesta.",
+    "where_to_base": "Tinoc has a municipal lodge and a few simple places to stay; otherwise sleep in Kiangan on the Ifugao side or in Buguias on the Benguet side.",
+    "who": "Road-trippers, motorcyclists and cyclists crossing between Benguet and Ifugao.",
+    "spots": [
+      {
+        "name": "Highest Point of the Philippine Highway System",
+        "type": "viewpoint",
+        "desc": "A section of the Kiangan-Tinoc-Buguias Road at Mount Gui'ngaw in Barangay Eheb, validated by the DPWH in 2019 at about 2,428 meters above sea level. That is roughly 173 meters higher than the old record on the Halsema Highway in Atok, Benguet, and the road here looks out over mountains and valleys.",
+        "tip": "Bring a jacket since it is cold at this height even at midday, and pull well off the road for photos.",
+        "photo_query": "Tinoc highest point Philippine highway Mount Guingaw"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Highland vegetables",
+        "desc": "Tinoc is a major vegetable producer for Ifugao, growing cabbage, beans, peas and carrots on its cold slopes."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Keleng di Tinek",
+        "when": "Mid-April",
+        "desc": "The town fiesta, held over several days and ending with the foundation day rites, with barangay performances of dances such as the tayaw and dinnuya and singing contests."
+      },
+      {
+        "name": "Eggew ni Kaman Liyak",
+        "when": "Yearly, at harvest time",
+        "desc": "A Kalanguya thanksgiving for a good harvest, with traditional dances, rituals, food and crafts and music competitions."
+      }
+    ],
+    "history": {
+      "heading": "A young town at the top of the road",
+      "body": "Tinoc was founded on January 28, 1983 and has 12 barangays, among them Ahin, Eheb, Tukucan and Wangwang. It borders Hungduan, Kiangan and Asipulo in Ifugao, Buguias and Kabayan in Benguet, and Kayapa and Ambaguio in Nueva Vizcaya.\n\nThe Kiangan-Tinoc-Buguias Road was made a national road by Republic Act No. 10551 in 2013. After a survey in January 2019, the DPWH named its section at Mount Gui'ngaw the new highest point of the Philippine highway system, taking the title from Atok.",
+      "source": "https://en.wikipedia.org/wiki/Tinoc"
+    },
+    "getting_there": {
+      "intro": "Tinoc is reached by mountain road from Kiangan in Ifugao or from Buguias in Benguet.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Baguio",
+          "subtitle": "via Buguias",
+          "detail": "Take a bus or van bound for Tinoc, which follows the Halsema Highway to Buguias and then the Kiangan-Tinoc-Buguias Road."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus or van from Lagawe",
+          "subtitle": "via Kiangan",
+          "detail": "Vehicles bound for Tinoc leave Lagawe and climb through Kiangan."
+        }
+      ],
+      "footer": "The Tinoc Tourism Information and Assistance Center in the poblacion is open on weekdays and can arrange guides and local transport."
+    },
+    "local_tip": "Ask at the tourism center about the Gaday Peatland above 2,300 meters. It is not yet open to the public while studies continue, but the office has taken small invited groups during the town fiesta.",
+    "faq": [
+      {
+        "question": "Where is the highest point of the Philippine highway system?",
+        "answer": "On the Kiangan-Tinoc-Buguias Road at Mount Gui'ngaw, Barangay Eheb, Tinoc, at about 2,428 meters above sea level."
+      },
+      {
+        "question": "How do I get to Tinoc?",
+        "answer": "By bus or van from Baguio through Buguias, or from Lagawe through Kiangan."
+      },
+      {
+        "question": "Is Tinoc cold?",
+        "answer": "Yes. Average daily temperatures run from about 12 to 18 degrees Celsius, and it is colder at the highway's high point."
+      }
+    ],
+    "tags": ["Highest road", "Road trip", "Vegetable farms", "Mountain views"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tinoc",
+      "https://sites.google.com/view/tinocifugaotourismhelpcenter/home",
+      "https://newsinfo.inquirer.net/1098216/ph-highways-highest-point-now-in-ifugao",
+      "https://www.sunstar.com.ph/baguio/local-news/tinoc-road-named-new-highest-point-of-ph-highway-system"
+    ]
+  },
+  {
+    "psgc": "142711000",
+    "town": "Asipulo",
+    "province": "Ifugao",
+    "thin": true,
+    "lede": "Asipulo is a small rice and coffee farming town south of Kiangan, made a separate municipality in 1992. Visitors come for the Kesimelan trek, a memorial agroforest park and the Kulpi'd Asipulo festival in April.",
+    "summary": [
+      "About 13 km from Lagawe, bordered by Kiangan, Tinoc, Lamut and Nueva Vizcaya.",
+      "Rice and coffee are the main crops.",
+      "The town festival centers on the Hanglulo and Keley-i communities.",
+      "Facilities for tourists are few, so arrange visits through the municipal hall."
+    ],
+    "why": "Asipulo suits travelers who want Ifugao village life and forest trails far from the terrace crowds. Its April festival is a good chance to see rice wine rites, dances and hudhud chanting.",
+    "when": "Rain is heaviest from about June to September. April brings the Kulpi'd Asipulo festival and drier trails.",
+    "where_to_base": "Base in Kiangan or Lagawe and visit by road.",
+    "who": "Hikers and culture-minded travelers comfortable with very basic facilities.",
+    "spots": [
+      {
+        "name": "JCampbell Park",
+        "type": "park",
+        "desc": "Also called the Julia Campbell Agroforest Memorial Eco-Park, a 40-hectare park in Barangay Pula set up in June 2007 in memory of Julia Campbell, an American Peace Corps volunteer and journalist who died near Batad that year.",
+        "tip": "Ask at the municipal hall about access and a local guide before going, since facilities are limited.",
+        "photo_query": "JCampbell Park Asipulo Ifugao"
+      },
+      {
+        "name": "Mount Kesimelan",
+        "type": "mountain",
+        "desc": "One of Asipulo's best-known mountains, with rainforest trails and views over the watershed. The annual Kesimelan Trek is held with the town festival.",
+        "tip": "Join the festival trek in April or arrange a guide through the municipality.",
+        "photo_query": "Mount Kesimelan Asipulo"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Coffee",
+        "desc": "Coffee is one of Asipulo's two main crops, grown alongside rice."
+      },
+      {
+        "name": "Rice wine",
+        "desc": "Households brew rice wine before the Kulpi festival, and sharing it is the high point of the celebration."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Kulpi'd Asipulo",
+        "when": "April",
+        "desc": "A harvest thanksgiving rooted in the Ifugao story of the ancestors Ballitok and Cabbigat, who received rice from the deities and planted it on the first terraces. Elders lead prayers over the rice wine, followed by dances such as the baltong and liw-liwa, hudhud chanting, a parade, an agro-fair and traditional games."
+      }
+    ],
+    "history": {
+      "heading": "The town that split from Kiangan",
+      "body": "Asipulo was part of Kiangan until Republic Act No. 7173 created it as a separate municipality, ratified on January 13, 1992. It has 10 barangays, including Amduntog, Antipolo, Haliap, Namal and Pula.\n\nIts people include the Hanglulo and Keley-i communities, whose traditions are the focus of the yearly Kulpi festival. Rice and coffee farming support most households, and hydroelectric projects are being built on its rivers.",
+      "source": "https://en.wikipedia.org/wiki/Asipulo"
+    },
+    "getting_there": {
+      "intro": "Asipulo lies south of Kiangan, about 13 km from Lagawe.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By road from Kiangan or Lagawe",
+          "subtitle": "short drive",
+          "detail": "Ask in Kiangan or Lagawe for jeepneys or vans to Asipulo, or hire a tricycle or vehicle for the day."
+        }
+      ],
+      "footer": "Arrange transport to Pula and the Kesimelan trailhead through the municipal hall."
+    },
+    "local_tip": "Plan your trip around Kulpi'd Asipulo in April. It is the easiest time for an outsider to see the town's dances, chants and rice wine rites.",
+    "faq": [
+      {
+        "question": "What is Kulpi'd Asipulo?",
+        "answer": "The town's April harvest thanksgiving, with rice wine rites, traditional dances, hudhud chanting, a parade and games."
+      },
+      {
+        "question": "How do I get to Asipulo?",
+        "answer": "Go to Kiangan or Lagawe first, then take a local jeepney or van or hire a vehicle for the short drive south."
+      },
+      {
+        "question": "What is JCampbell Park?",
+        "answer": "A 40-hectare agroforest memorial park in Barangay Pula, set up in 2007 in memory of Peace Corps volunteer Julia Campbell."
+      }
+    ],
+    "tags": ["Festivals", "Mountain trekking", "Coffee", "Forest park"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Asipulo",
+      "https://ifugao.gov.ph/asipulo/",
+      "https://northphiltimes.blogspot.com/2015/06/knowing-kulpi-festival-of-asipulo.html",
+      "https://en.wikipedia.org/wiki/Julia_Campbell_(journalist)"
+    ]
+  },
+  {
+    "type": "province",
+    "province": "Ifugao",
+    "lede": "Ifugao is the landlocked Cordillera province of the Ifugao rice terraces, with five clusters on the UNESCO World Heritage List: Batad and Bangaan in Banaue, the Hapao area of Hungduan, Nagacadan in Kiangan and the Mayoyao Central terraces. Most trips start in Banaue, then branch out to quieter terrace towns, the Yamashita surrender site in Kiangan and the high road through Tinoc.",
+    "summary": [
+      "Five terrace clusters were inscribed by UNESCO in 1995: Batad and Bangaan in Banaue, Hungduan (Hapao, Nungulunan and Baang), Nagacadan in Kiangan and Mayoyao Central.",
+      "Plan three to five days: two or three nights for Banaue and Batad, a day trip to Hungduan, half a day in Kiangan, and two more days if you add Mayoyao.",
+      "Overnight buses from Manila reach Banaue in about 8 to 10 hours; Ohayami leaves Sampaloc and Coda Lines leaves Cubao.",
+      "Register at each town's tourism office, pay the small environmental fee and hire local guides for terrace treks.",
+      "Terraces are greenest about April to June and turn gold at harvest from about June to August, depending on the cluster."
+    ],
+    "why": "Here you walk the walls of terraces that families still farm, in a province where the hudhud chants and harvest rituals remain part of the farming year. Ifugao also holds Kiangan's archaeology and World War II history, waterfalls with deep pools and the highest national road in the country.",
+    "when": "Planting runs roughly from December to March, when paddies are flooded or freshly planted. Fields are greenest around April to June and golden at harvest from about June to August, while the drier months from about November to May are best for trekking and the heaviest rains, with landslide risk, come from about June to October.",
+    "where_to_base": "Base in Banaue for Batad, Bangaan and Hungduan, with at least one night in Batad itself. Lagawe or Kiangan works for Nagacadan, the shrine, Asipulo and Lamut, and Mayoyao needs its own overnight, reached from Lagawe or from Santiago City in Isabela.",
+    "who": "Trekkers, photographers, travelers interested in Indigenous culture and history, and families with kids who can handle long stairways.",
+    "history": {
+      "heading": "Terraces, a sub-province and a 1945 surrender",
+      "body": "The Spanish set up a military command at Quiangan, now Kiangan, in 1891. On August 18, 1908 the American government separated Ifugao from Nueva Vizcaya and joined it to the old Mountain Province, and in 1945 General Tomoyuki Yamashita made his last stand around Mount Napulawan before surrendering in Kiangan on September 2.\n\nRepublic Act No. 4695 made Ifugao a separate province on June 18, 1966, with Lagawe as its capital. UNESCO inscribed five terrace clusters in 1995, kept them on its in-danger list from 2001 to 2012, and recognized the Hudhud chants of the Ifugao (proclaimed in 2001, inscribed in 2008) and the punnuk of Hungduan (2015) as intangible heritage.",
+      "source": "https://en.wikipedia.org/wiki/Ifugao"
+    },
+    "getting_there": {
+      "intro": "Ifugao has no airport, so everyone arrives by road from Manila, Baguio, Mountain Province or Isabela.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By overnight bus from Manila",
+          "subtitle": "about 8 to 10 hours to Banaue",
+          "detail": "Ohayami leaves its terminal on Lacson Avenue corner Fajardo Street in Sampaloc in the evening, and Coda Lines leaves Cubao. Both pass through Lamut and Lagawe on the way to Banaue."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Baguio, Sagada or Bontoc",
+          "subtitle": "about 9 hours from Baguio, 2 to 3 hours from Bontoc",
+          "detail": "Ohayami runs a night bus from its Governor Pack Road terminal in Baguio. From Sagada, Coda Lines reaches Banaue in about 3 hours, and local buses leave Bontoc until around noon."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Manila",
+          "subtitle": "about 7 to 9 hours",
+          "detail": "Take NLEX to Sta. Rita, then the national road through Nueva Ecija and Nueva Vizcaya to the Bagabag junction, where you turn left for Lamut, Lagawe and Banaue. For Mayoyao, Alfonso Lista and Aguinaldo, the eastern approach from Santiago City in Isabela is easier."
+        }
+      ],
+      "footer": "Jeepneys and vans link Lagawe and Banaue with the other towns, often only a few times a day. Tricycles can be chartered for day trips, such as Banaue to Hungduan or to the Batad Saddle."
+    },
+    "local_tip": "Bring enough cash and a warm layer. ATMs are scarce once you leave Lagawe, and both the overnight buses and the highland mornings are cold.",
+    "faq": [
+      {
+        "question": "How many days do I need in Ifugao?",
+        "answer": "Three days covers Banaue, a night in Batad and Tappiya Falls. Give it five if you also want Hungduan, Kiangan and Mayoyao."
+      },
+      {
+        "question": "Which Ifugao rice terraces are UNESCO World Heritage Sites?",
+        "answer": "Batad and Bangaan in Banaue, the Hungduan cluster around Hapao, Nagacadan in Kiangan and Mayoyao Central. The terraces seen from the Banaue viewpoint are not part of the listing, though they are a National Cultural Treasure."
+      },
+      {
+        "question": "When is the best time to see the rice terraces?",
+        "answer": "Around April to June for green fields and about June to August for the golden harvest. December to March is planting time, when many paddies are flooded or bare."
+      },
+      {
+        "question": "Do I need a guide for the rice terraces?",
+        "answer": "Register at each town's tourism office, which arranges guides. A local guide is strongly advised for trails beyond the main villages, since they cross private fields and are not marked, and guiding is part of how the community earns from tourism."
+      },
+      {
+        "question": "What is the etiquette on the terraces?",
+        "answer": "Walk single file on the walls and never step into the paddies or on growing rice. Ask before photographing people, houses, granaries or rituals, leave bulul figures and other objects where they are, take nothing from the fields, and follow your guide on where you may go."
+      }
+    ],
+    "tags": ["Rice terraces", "UNESCO World Heritage", "Trekking", "Ifugao culture", "World War II history", "Festivals"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ifugao",
+      "https://en.wikipedia.org/wiki/Rice_Terraces_of_the_Philippine_Cordilleras",
+      "https://worldheritagesites.net/rice-terraces-philippine-cordilleras/",
+      "https://ifugao.gov.ph/getting-here/",
+      "https://ifugao.gov.ph/geography/",
+      "https://en.wikivoyage.org/wiki/Banaue",
+      "https://12go.asia/en/philippines/batad",
+      "https://www.lakwatsero.com/destinations/hungduan-travel-guide/",
+      "https://en.wikipedia.org/wiki/Bulul",
+      "https://en.wikipedia.org/wiki/Punnuk"
+    ]
+  }
+]

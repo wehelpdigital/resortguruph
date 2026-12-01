@@ -1,0 +1,1151 @@
+[
+  {
+    "psgc": "144401000",
+    "town": "Barlig",
+    "province": "Mountain Province",
+    "thin": false,
+    "lede": "Barlig is a mountain town of 11 barangays in eastern Mountain Province and the usual starting point for Mount Amuyao, the highest peak in the province. Its terraced villages see few outsiders apart from the hikers heading up the mountain.",
+    "summary": [
+      "About 32 km from Bontoc on a rough, winding road. Public jeepneys leave Bontoc only in the early afternoon, and the ride takes around 2 hours.",
+      "Mount Amuyao, officially about 2,702 m, is the highest point in Mountain Province. Climbers register at the Barlig Municipal Tourism Office and must hire an accredited guide.",
+      "The town has three village clusters, Barlig proper, Lias and Kadaclan, each with its own terraces and its own dialect of Finallig. Kadaclan holds a yearly festival called Menaliyam.",
+      "Barlig is cash only and has no ATM, so withdraw in Bontoc before you go.",
+      "Rooms are in simple community homestays in the poblacion, where hosts cook meals for guests."
+    ],
+    "why": "Barlig is the start of one of the toughest and most rewarding climbs in the Cordillera, up long log-and-stone stairways and through mossy forest to a summit above the clouds. On the way you cross the Awa rice fields and pass terraced villages that rarely see visitors.",
+    "when": "November to May is the best window, and December to February gives the best chance of a sea of clouds, though summit nights drop close to freezing. Avoid June to October, when habagat rains and typhoons turn the trail to mud and bring out the leeches.",
+    "where_to_base": "Spend the night before the climb in a Barlig poblacion homestay. Bontoc, about two hours away, has more rooms and is where the jeepney starts.",
+    "who": "Fit hikers who can handle cold, steep trails and basic village lodging.",
+    "spots": [
+      {
+        "name": "Mount Amuyao",
+        "type": "mountain",
+        "desc": "The highest peak in Mountain Province, on the border with Ifugao. The Barlig trail starts in Sitio Macalana, crosses the Awa rice fields and the pine-covered sub-peaks of Alemmona and Polis, then climbs long stairways into mossy forest. The summit ridge has radio relay towers, a bunkhouse and space for tents.",
+        "tip": "Register and get your guide at the Barlig Municipal Tourism Office on a weekday, bring a medical certificate that clears you for strenuous hiking, and plan an overnight climb, since most hikers need 5 to 8 hours to go up.",
+        "photo_query": "Mount Amuyao Barlig Mountain Province"
+      },
+      {
+        "name": "Barlig Rice Terraces",
+        "type": "farm",
+        "desc": "Terraced paddies surround the town center and climb the slopes around the poblacion. The Awa rice fields at the start of the Amuyao trail are the gentlest part of the climb and the easiest place to see the terraces up close.",
+        "tip": "Walk the fields only with your guide or host, keep to the dikes, and ask before photographing people at work.",
+        "photo_query": "Barlig rice terraces Mountain Province"
+      },
+      {
+        "name": "Lias Rice Terraces",
+        "type": "farm",
+        "desc": "Lias is one of Barlig's three village clusters, with its own spread of rice terraces farmed by the I-lias, who speak their own dialect of Finallig. Few visitors make it here, so it shows village farming life without a tourist layer.",
+        "tip": "There is no regular tourist transport to Lias, so ask the municipal tourism office to help with a ride and a local contact.",
+        "photo_query": "Lias rice terraces Barlig"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Etag",
+        "desc": "Salted pork that is smoked over a low fire or sun-dried, a staple across the Cordillera and part of rituals and celebrations as well as daily cooking.",
+        "where": "Ask your homestay host, since there are no restaurants at the Amuyao jump-off."
+      }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "Three village clusters under Amuyao",
+      "body": "Barlig's people are mainly of Igorot and Ilocano descent, and locals still identify by village cluster: the Ifiallig of Barlig proper, the I-lias of Lias and the Ekachakran of Kadaclan. Their language, Finallig, has a dialect for each cluster, and Ilocano serves as the common tongue.\n\nRice grown on the terraces is the main crop, supported by root crops and small vegetable and fruit gardens. Barlig is also known for rattan weaving, especially the pasiking, a native backpack.",
+      "source": "https://en.wikipedia.org/wiki/Barlig"
+    },
+    "getting_there": {
+      "intro": "Barlig is reached by road from Bontoc, the provincial capital, which has overnight buses from Manila and daytime buses from Baguio.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney from Bontoc",
+          "subtitle": "about 2 hours",
+          "detail": "Jeepneys to Barlig leave Bontoc only once or twice a day, between about 1 and 2 PM. If you miss them, stay the night in Bontoc or charter a vehicle."
+        },
+        {
+          "icon": "bus",
+          "title": "By overnight bus from Manila to Bontoc",
+          "subtitle": "10 to 11 hours",
+          "detail": "Buses leave Cubao in the evening and reach Bontoc in the morning, in time for the afternoon jeepney to Barlig."
+        }
+      ],
+      "footer": "Barlig poblacion is small enough to walk. Ask the tourism office or your homestay about rides to the Macalana jump-off."
+    },
+    "local_tip": "Book your guide weeks ahead for weekends and holidays, and carry small bills for the summit caretakers.",
+    "faq": [
+      {
+        "question": "How long does it take to climb Mount Amuyao?",
+        "answer": "Most hikers take 5 to 8 hours up from Barlig and 4 to 5 hours down. An overnight climb, sleeping at the summit bunkhouse or campsite, is the usual plan."
+      },
+      {
+        "question": "Do I need a guide for Mount Amuyao?",
+        "answer": "Yes. Register at the Barlig Municipal Tourism Office, which assigns accredited guides, and bring a medical certificate that clears you for strenuous activity."
+      },
+      {
+        "question": "Can I hike from Barlig to Batad?",
+        "answer": "The traverse to Batad in Ifugao has been limited to organized groups cleared by both the Barlig and Banaue tourism offices. Independent hikers usually climb from Barlig and come back the same way."
+      },
+      {
+        "question": "When is the best time to climb Amuyao?",
+        "answer": "November to May. December to February brings the best chance of a sea of clouds, but nights at the top can drop close to freezing."
+      }
+    ],
+    "tags": ["Mountain climbing", "Mount Amuyao", "Rice terraces", "Homestays"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barlig",
+      "https://en.wikipedia.org/wiki/Mountain_Province",
+      "https://www.pinoymountaineer.com/?p=1297",
+      "https://lakbaypinas.com/mt-amuyao-diy-traverse-barlig-batad-2d1n-itinerary/"
+    ]
+  },
+  {
+    "psgc": "144402000",
+    "town": "Bauko",
+    "province": "Mountain Province",
+    "thin": true,
+    "lede": "Bauko is the most populous town in Mountain Province, a farming municipality of 22 barangays on the Halsema Highway between Benguet and Bontoc. Most travelers see it from the bus window; those who stop come for pine ridges, terraced valleys and a quiet overnight hike.",
+    "summary": [
+      "Bauko is about 28 km from Bontoc on the Halsema Highway, so Baguio buses bound for Sagada and Bontoc pass through it.",
+      "The town climbs to about 1,900 m and grows highland vegetables such as potatoes and tomatoes.",
+      "Mount Data, on the Benguet border, has been a national park since 1936, with pine and mossy oak forest.",
+      "Hikers come for Mount Polis and the Seven Peaks traverse, which starts in Barangay Bila and follows old trails that still link Bauko, Tadian and Besao.",
+      "There are few rooms for tourists; Sagada and Bontoc have far more places to stay."
+    ],
+    "why": "Bauko is a working highland town of vegetable gardens, terraced valleys and pine ridges. It suits travelers who want a quiet hike with long views before or after the crowds of Sagada.",
+    "when": "January is the driest month and July to August the wettest. Go between November and April for clearer views, and avoid driving the Halsema at night in the rainy season, when landslides are common.",
+    "where_to_base": "Sagada or Bontoc have the most rooms. Hikers on the Seven Peaks route sleep at a homestay in Barangay Bila or camp on Mount Polis.",
+    "who": "Hikers and Halsema road-trippers who like cool weather and empty trails.",
+    "spots": [
+      {
+        "name": "Mount Data",
+        "type": "park",
+        "desc": "A 2,310 m mountain on the border of Benguet and Mountain Province, about 100 km north of Baguio along the Halsema Highway. It was declared a national park in 1936, and its pine and mossy oak forests are a watershed for towns in Mountain Province, Benguet and Ifugao. In 1986 it gave its name to the peace accord between the government and the Cordillera People's Liberation Army.",
+        "tip": "The highway runs through the park, so most visitors see the forest from the road; bring a jacket for the cold mornings and check road conditions in the rainy season.",
+        "photo_query": "Mount Data Halsema Highway"
+      },
+      {
+        "name": "Mount Polis and the Seven Peaks",
+        "type": "mountain",
+        "desc": "An overnight hike over a chain of Bauko peaks, including Mount Polis, Mount Kapowao and Mount Nentingle, starting in Barangay Bila. Hundreds of concrete steps lead to the Mount Polis summit, which has a campsite and a 360-degree view that reaches Kiltepan in Sagada. Part of the route follows an old trail used in the Spanish period and in World War II, which villagers still walk.",
+        "tip": "Go with a local guide from Bila, carry plenty of water since the route has only one water source, and wear leech socks after rain.",
+        "photo_query": "Mount Polis Bauko Mountain Province"
+      },
+      {
+        "name": "Bagnen Rice Terraces",
+        "type": "farm",
+        "desc": "Terraced paddies around the villages of Bagnen (also written Bangen), which lie low in the valley under Mount Polis. Green terraces and pine trees line the early part of the Seven Peaks trail, and the ridge above Bila looks down on them.",
+        "tip": "There are no visitor facilities in the fields; ask in Bila or Bagnen for someone to walk you through.",
+        "photo_query": "Bagnen rice terraces Bauko"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Highland vegetables",
+        "desc": "Bauko's farms grow temperate crops such as potatoes and tomatoes, and farming is the main living in most barangays."
+      }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "Vegetable farms and a peace accord",
+      "body": "Bauko is the largest town in Mountain Province by population, with 31,470 people in the 2024 census spread over 22 barangays in upper and lower areas. Kankanaey is the main native language, and most families farm highland vegetables.\n\nIn the Marcos years Bauko was among the towns that would have been flooded by the Chico River Dam Project, which was dropped after indigenous communities resisted. In 1986 Mount Data, on the town's border with Benguet, was the site of the peace accord between the government and the Cordillera People's Liberation Army.",
+      "source": "https://en.wikipedia.org/wiki/Bauko"
+    },
+    "getting_there": {
+      "intro": "Bauko sits on the Halsema Highway, the mountain road from Baguio to Bontoc.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Baguio",
+          "subtitle": "about 5 to 6 hours",
+          "detail": "Morning buses to Sagada and Bontoc follow the Halsema north and pass through Bauko. Tell the conductor where you want to get off."
+        },
+        {
+          "icon": "car",
+          "title": "By road from Bontoc",
+          "subtitle": "about 28 km",
+          "detail": "Southbound jeepneys, vans and buses on the Halsema from Bontoc pass through Bauko."
+        }
+      ],
+      "footer": "Barangay roads to Bila and the upland villages are narrow and winding, so arrange a ride before you leave the highway."
+    },
+    "local_tip": "Line up a guide in Bila before you hike; trails branch often, and the forest sections hold leeches after rain.",
+    "faq": [
+      {
+        "question": "Is Bauko worth a stop on the way to Sagada?",
+        "answer": "If you hike, yes. Mount Polis and the Seven Peaks route give long views across to Sagada. Otherwise most travelers see Bauko from the Halsema and sleep in Sagada."
+      },
+      {
+        "question": "Where is Mount Data?",
+        "answer": "On the border of Benguet and Mountain Province, about 100 km north of Baguio along the Halsema Highway. It has been a national park since 1936."
+      },
+      {
+        "question": "How do I get to Bauko from Baguio?",
+        "answer": "Take a Sagada or Bontoc bus on the Halsema Highway and get off in Bauko. The trip takes about 5 to 6 hours."
+      }
+    ],
+    "tags": ["Hiking", "Halsema Highway", "Pine forests", "Rice terraces"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bauko",
+      "https://en.wikipedia.org/wiki/Mount_Data",
+      "https://en.wikipedia.org/wiki/Halsema_Highway",
+      "https://en.wikipedia.org/wiki/Mountain_Province",
+      "https://transitpinas.com/through-the-spanish-trails-of-cordillera-bauko-seven-peaks/"
+    ]
+  },
+  {
+    "psgc": "144403000",
+    "town": "Besao",
+    "province": "Mountain Province",
+    "thin": true,
+    "lede": "Besao is a small farming town just west of Sagada, with broad rice terraces and villages that still gather at their dap-ay. It is known for the Gueday stone calendar, a sun marker the Agawa people used to start their rice year.",
+    "summary": [
+      "Besao has 14 barangays, with Kin-iway as the poblacion, and lies about 25 km from Bontoc and only about 5 km from Sagada as the crow flies.",
+      "Most residents belong to the Episcopal Church, which American missionaries brought in the early 1900s.",
+      "The Gueday stone calendar was declared a national landmark by the National Museum, which installed a marker in 2019.",
+      "In cold, high Gueday the rice grows slowly and the fields traditionally give one crop a year, much of it glutinous diket rice.",
+      "Jeepneys link Besao and Sagada, but trips are few, so ask about the last ride back before you set out."
+    ],
+    "why": "Besao has the terraces and cool air of Sagada with far fewer visitors, and its hikes are quieter. It also keeps one of the Cordillera's rare agricultural sun markers in a working rice village.",
+    "when": "November to May is dry and best for walking. The Ubaya Festival falls in late February to early March, and the Linapit food-sharing feast is held in Gueday around late September or early October.",
+    "where_to_base": "Most visitors stay in Sagada and come over for the day. Besao has a few homestays and local houses that take guests for travelers who want to sleep in the villages.",
+    "who": "Walkers, photographers and travelers curious about Cordillera farming traditions.",
+    "spots": [
+      {
+        "name": "Besao Rice Terraces",
+        "type": "farm",
+        "desc": "Terraced fields spread across Besao's barangays, with the Payeo (Payew) terraces and the slopes of Gueday and Agawa among the best known. In upland Gueday the cold climate traditionally allows only one rice crop a year.",
+        "tip": "Walk the roads between barangays in the morning, keep to the dikes, and ask before stepping into someone's field.",
+        "photo_query": "Besao rice terraces Mountain Province"
+      },
+      {
+        "name": "Gueday Stone Calendar",
+        "type": "heritage",
+        "desc": "A stone marker in Barangay Gueday that the Agawa people used to read the farming year. Elders seated at Dap-ay Awaw line up with the stone and watch for the sun to pass over Ambaon-Bato, a section of the ridge, which signals kasilapet, the end of one rice cycle and the start of the next. The National Museum declared it a national landmark and marked it in 2019.",
+        "tip": "The stone stands beside Gueday Elementary School in a working village, so ask at the barangay or municipal hall for someone to show you, and stay off the dap-ay unless invited.",
+        "photo_query": "Gueday stone calendar Besao"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Diket",
+        "desc": "Glutinous rice suited to Gueday's high, cold fields. It is cooked for community and family occasions and rituals, and it is the rice used for making rice wine."
+      },
+      {
+        "name": "Besao Arabica coffee",
+        "desc": "Arabica coffee is one of Besao's farm crops, grown alongside rice and vegetables."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Ubaya Festival",
+        "when": "Late February to early March",
+        "desc": "Besao's town festival marks its founding in 1904 with a parade, street dancing, an agro-industrial fair, a community lunch and indigenous games such as tug-of-war."
+      },
+      {
+        "name": "Linapit Food Sharing Festival",
+        "when": "Around late September or early October",
+        "desc": "A pre-planting feast in Gueday where residents share food with everyone who comes."
+      }
+    ],
+    "history": {
+      "heading": "Founded in 1904, guided by the sun",
+      "body": "Besao became a municipality in 1904. Its people speak Applai Kankanaey, and the Agawa of Gueday kept their farming calendar in stone: when the sun crossed a set point on the ridge, as seen from Dap-ay Awaw, the old rice cycle ended and the new one began. Older rites included korban, animal offerings to Kabunian.\n\nAmerican Episcopal missionaries arrived in the early 1900s, and their church became the main faith. Some ancestral practices live on among older residents, though they are under pressure as young people move away. In 2019 the National Museum marked the Gueday stone calendar as a national landmark.",
+      "source": "https://en.wikipedia.org/wiki/Besao"
+    },
+    "getting_there": {
+      "intro": "Besao lies at the end of the road west of Sagada, about 25 km from Bontoc.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Baguio",
+          "subtitle": "about 6 hours",
+          "detail": "Some Baguio buses on the Halsema run all the way to Besao; others stop in Sagada, where you change to a jeepney."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney from Sagada",
+          "subtitle": "a short ride",
+          "detail": "Jeepneys connect Sagada and Besao, but departures are few and the last trip back can leave early in the day."
+        }
+      ],
+      "footer": "Within Besao you mostly walk between barangays or hire a local vehicle."
+    },
+    "local_tip": "Pair Besao with a Sagada stay: ride over in the morning, walk the terraces around Gueday and Agawa, and confirm your ride back before lunch.",
+    "faq": [
+      {
+        "question": "How far is Besao from Sagada?",
+        "answer": "Besao is Sagada's western neighbor, about 5 km away in a straight line, and jeepneys link the two. Many visitors see it as a day trip from Sagada."
+      },
+      {
+        "question": "What is the Gueday stone calendar?",
+        "answer": "A stone marker the Agawa people used to read the rice year. When the sun passes over a point on the ridge, as seen from Dap-ay Awaw, it signals the end of one farming cycle and the start of the next."
+      },
+      {
+        "question": "When is the Ubaya Festival in Besao?",
+        "answer": "In late February to early March, around the town's founding anniversary. In 2025 it ran from February 27 to March 2."
+      },
+      {
+        "question": "Can I stay overnight in Besao?",
+        "answer": "Lodging is limited to a few homestays and local houses. Most travelers sleep in Sagada."
+      }
+    ],
+    "tags": ["Rice terraces", "Stone calendar", "Cordillera culture", "Day trip from Sagada"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Besao",
+      "https://manilatimes.net/2019/10/05/news/regions/gueday-stone-calendar-declared-national-landmark/626451",
+      "https://baguioheraldexpressonline.com/besao-to-celebrate-10th-ubaya-festival/",
+      "https://www.philatlas.com/luzon/car/mountain-province/besao.html",
+      "https://blogstargazers.blogspot.com/2015_02_01_archive.html",
+      "https://www.thepoortraveler.net/2019/04/sagada-itinerary-guide/",
+      "https://www.tpb.gov.ph/?p=4752"
+    ]
+  },
+  {
+    "psgc": "144404000",
+    "town": "Bontoc",
+    "province": "Mountain Province",
+    "thin": false,
+    "lede": "Bontoc is the capital of Mountain Province and the transport hub of the central Cordillera. Travelers use it as a base for the stone-walled Maligcong terraces, the Bontoc Museum and quieter villages such as Mainit and Alab.",
+    "summary": [
+      "Bontoc has been the capital since the old Mountain Province was created in 1908, and buses from Manila, Baguio and Banaue all end here.",
+      "Maligcong, a barangay in the hills above town, has stone-walled terraces and simple homestays; jeepneys go up from the Bontoc public market a few times a day.",
+      "The Bontoc Museum, run by the ICM Sisters, is a good introduction to the peoples of the Cordillera before you head out to the villages.",
+      "Bontoc villages were traditionally divided into wards called ato, each built around a stone platform where the elders meet. Treat these as community spaces, not sights.",
+      "The Lang-ay Festival fills the town in the first week of April, around the province's founding day."
+    ],
+    "why": "Bontoc puts you within an hour of the stone-walled Maligcong terraces and the sunrise hikes above them. The museum, the hot springs of Mainit and the old carvings of Alab add history you will not get from the terraces alone.",
+    "when": "November to April is dry and cool, and December mornings give a good chance of a sea of clouds from Mount Kupapey. The Maligcong terraces are greenest around June, and the first week of April brings the Lang-ay crowds to town.",
+    "where_to_base": "Stay in Bontoc poblacion for transport and food, or sleep in a Maligcong homestay to be on the terraces at sunrise.",
+    "who": "Travelers interested in Cordillera culture, terrace walkers and hikers who prefer small homestays to busy inns.",
+    "spots": [
+      {
+        "name": "Bontoc Museum",
+        "type": "museum",
+        "desc": "A small museum run by the Sisters of the Immaculate Heart of Mary (ICM), started by the Belgian missionary Sister Basil Gekiere from gifts given by Bontoc villages. Its rooms hold Bontoc, Ifugao and Kalinga artifacts alongside black-and-white photographs of Cordillera life, and there is an outdoor section where photos are allowed.",
+        "tip": "Allow an hour, arrive outside the noon lunch break, and expect a no-photo rule in the galleries.",
+        "photo_query": "Bontoc Museum Mountain Province"
+      },
+      {
+        "name": "Maligcong Rice Terraces",
+        "type": "farm",
+        "desc": "Stone-walled rice terraces fill the slopes around Barangay Maligcong, in the hills above Bontoc, with the village of Favarey sitting among the paddies. A footpath crosses the fields from the end of the road at Sitio Fabuyan up toward Maligcong Elementary School.",
+        "tip": "Ride the jeepney from the Bontoc public market, about 30 minutes uphill, and book a homestay ahead if you want to be there for sunrise.",
+        "photo_query": "Maligcong Rice Terraces Bontoc"
+      },
+      {
+        "name": "Mount Kupapey",
+        "type": "viewpoint",
+        "desc": "Maligcong's sunrise hike, also spelled Kofafey: about 45 minutes up concrete steps and dirt trail to a grassy top above the terraces. In the cool months the valleys below can fill with a sea of clouds before the sun comes up.",
+        "tip": "Arrange a guide through your homestay the night before and start in the dark so you reach the top before sunrise.",
+        "photo_query": "Mount Kupapey Maligcong"
+      },
+      {
+        "name": "Mount Fato",
+        "type": "viewpoint",
+        "desc": "The sunset hike from Maligcong, a little steeper than Kupapey but about as long, with views over the terraces as the light goes.",
+        "tip": "Go with a Maligcong guide and carry a headlamp for the walk down.",
+        "photo_query": "Mount Fato Maligcong Bontoc"
+      },
+      {
+        "name": "Mainit Hot Springs",
+        "type": "spring",
+        "desc": "Barangay Mainit, about 14 km from the poblacion, is named for the hot water that steams out of the ground; residents have boiled eggs in it. A geologist puts the heat down to mineral-rich ground under the dormant Mount Patoc, not an active volcano. The community has built bathing pools, with separate pools for men and women.",
+        "tip": "Bring a towel and modest swimwear, and ask in the barangay which pool visitors may use.",
+        "photo_query": "Mainit hot springs Bontoc"
+      },
+      {
+        "name": "Alab Petroglyphs",
+        "type": "heritage",
+        "desc": "Ancient figures carved into Binutbuto, a large rock on a hilltop in Barangay Alab Oriente, thought to date to around 1500 BC and declared a National Cultural Treasure. The carvings are faint and no one can say for certain what they show. The Ganga burial caves, with old pinewood coffins, are about 30 minutes away.",
+        "tip": "The climb takes about three hours from the barangay center, including a long flight of steps, so arrange the visit with the Bontoc tourism office and the barangay first.",
+        "photo_query": "Alab Petroglyphs Bontoc"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Etag",
+        "desc": "Pork preserved by salting and smoking over a low fire or drying in the sun, eaten across Mountain Province and served at rituals and festivities."
+      },
+      {
+        "name": "Rice wine",
+        "desc": "Native rice wine is shared at gatherings, and the name of the Lang-ay Festival refers to sharing happiness and friendship over it."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Lang-ay Festival",
+        "when": "First week of April, around the province's founding day on April 7",
+        "desc": "The provincial festival closes Bontoc's main street for a parade, street dancing by delegations from all ten towns, cultural shows, games and an agricultural trade fair. Lang-ay is a Bontoc word for sharing happiness, wisdom and friendship over native rice wine."
+      }
+    ],
+    "history": {
+      "heading": "From Spanish garrison to provincial capital",
+      "body": "Bontoc's name is said to come from bun (heap) and tuk (top), together meaning mountains. Spanish expeditions came looking for gold and met Igorot resistance; Bontoc became a separate military command in 1858, and a Spanish garrison was set up there in 1859. American forces took over the town on December 23, 1900.\n\nWhen the old Mountain Province was created in 1908, Bontoc became its capital, and Governor Samuel Kane built a provincial building, hospital, school and prison. The town marks its foundation day on September 16. In the Marcos years it was among the towns that would have been flooded by the Chico River Dam Project, which was abandoned after indigenous resistance.",
+      "source": "https://lgubontoc.gov.ph/about-us/municipal-profile/municipal-profile/"
+    },
+    "getting_there": {
+      "intro": "Bontoc is where the Halsema Highway from Baguio meets the road from Banaue, so most trips into Mountain Province pass through it.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By overnight bus from Manila",
+          "subtitle": "about 10 to 12 hours",
+          "detail": "Buses leave Cubao in the evening and reach Bontoc in the morning; Coda Lines runs the route by way of Banaue."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Baguio",
+          "subtitle": "about 6 hours",
+          "detail": "Morning buses follow the Halsema Highway north through Benguet, Bauko and Sabangan."
+        },
+        {
+          "icon": "car",
+          "title": "By van or jeepney from Banaue",
+          "subtitle": "2 to 3 hours",
+          "detail": "Vans and jeepneys cross the mountains between Banaue in Ifugao and Bontoc."
+        }
+      ],
+      "footer": "The poblacion is walkable. Jeepneys to Sagada, Maligcong, Sadanga and Barlig leave at set times, mostly in the morning and early afternoon."
+    },
+    "local_tip": "Jeepneys to the outlying barangays run only a few times a day, so ask the drivers at the public market about the next day's departures before you settle in for the night.",
+    "faq": [
+      {
+        "question": "How do I get from Bontoc to Maligcong?",
+        "answer": "Jeepneys leave the Bontoc public market several times a day for the roughly 30-minute climb. At other hours, hire a habal-habal."
+      },
+      {
+        "question": "Do I need a guide for Mount Kupapey?",
+        "answer": "Maligcong homestays arrange local guides for Kupapey and Fato, and hikers are expected to hire one. The walk up Kupapey takes about 45 minutes."
+      },
+      {
+        "question": "Is Bontoc or Sagada a better base?",
+        "answer": "Sagada has more inns, cafes and sights within walking distance. Bontoc has better bus links and is closer to Maligcong, Sadanga and Barlig, so many travelers spend a night in each."
+      },
+      {
+        "question": "When is the Lang-ay Festival?",
+        "answer": "In the first week of April, around Mountain Province's founding day on April 7, with the main parade in Bontoc."
+      }
+    ],
+    "tags": ["Rice terraces", "Museums", "Hot springs", "Lang-ay Festival", "Cordillera culture"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bontoc,_Mountain_Province",
+      "https://lgubontoc.gov.ph/about-us/municipal-profile/municipal-profile/",
+      "https://lgubontoc.gov.ph/about-us/barangay-profile/maligcong/",
+      "https://lgubontoc.gov.ph/about-us/barangay-profile/mainit/",
+      "https://www.gmanetwork.com/news/lifestyle/travel/687464/searching-for-hidden-treasure-in-the-magical-place-of-bontoc/story",
+      "https://www.lakadpilipinas.com/2017/02/maligcong-travel-blog-guide-itinerary-budget.html",
+      "https://benjielayug.com/2013/03/bontoc-museum-mountain-province.html",
+      "https://www.philstar.com/nation/2024/04/01/2344527/mountain-province-celebrates-17th-lang-ay-festival",
+      "https://en.wikipedia.org/wiki/Dap-ay"
+    ]
+  },
+  {
+    "psgc": "144405000",
+    "town": "Natonin",
+    "province": "Mountain Province",
+    "thin": true,
+    "lede": "Natonin is a remote town in eastern Mountain Province, home mainly to the Balangao people, with rice terraces running through village after village along the road to the poblacion. Tourism is still small, so it suits travelers who are fine with basic lodging and rough roads.",
+    "summary": [
+      "About 74 km from Bontoc. Public and for-hire vans are the easiest way in and out, with routes to Baguio and Manila.",
+      "The Paracelis-Natonin road has been paved, but eroded stretches and rainy-season landslides can still close it.",
+      "Terraces link eight villages along the winding road to the poblacion; the Apatan and Tonglayan terraces are among the named areas.",
+      "Patikking View Point in Barangay Banao, a short trail from the road, looks out to Mount Amuyao, Kadaclan and Mayoyao in Ifugao.",
+      "Rice from the terraces is made into lempeh, a rice wine used in ceremonies and festivals."
+    ],
+    "why": "Natonin has wide terraced valleys and mountain viewpoints that very few outsiders reach. It is a chance to see Balangao farming villages as working communities rather than tourist stops.",
+    "when": "Go in the dry months, roughly November to May. The rainy season brings landslides that can cut the road for days.",
+    "where_to_base": "Lodging is very limited, so arrange a homestay through the municipal office before you travel.",
+    "who": "Experienced independent travelers and hikers who want remote terraces with no crowds.",
+    "spots": [
+      {
+        "name": "Patikking View Point",
+        "type": "viewpoint",
+        "desc": "A forested lookout in Barangay Banao, anchored by a large boulder that locals say looks like an elephant's head from a distance. It looks over Kadaclan, Mount Amuyao and Mayoyao in Ifugao. The barangay built a trail of less than a kilometer from the road, with steps made from tree fern.",
+        "tip": "Ask in Banao for someone to walk you up, and go early before clouds cover the far ridges.",
+        "photo_query": "Patikking View Point Natonin"
+      },
+      {
+        "name": "Natonin Rice Terraces",
+        "type": "farm",
+        "desc": "Terraces carved into the slopes by the town's early farming communities run through eight villages along the road to the poblacion, with Apatan and Tonglayan among the named terrace areas. Natonin once supplied rice to its neighboring towns.",
+        "tip": "Travel by daylight to see them from the road, and ask permission before walking into the fields.",
+        "photo_query": "Natonin rice terraces Mountain Province"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Lempeh",
+        "desc": "A rice wine made in Natonin from rice grown on the terraces, used in ceremonies and festivals."
+      }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "Terraces and old trade jars",
+      "body": "Hunting and farming communities lived in these mountains before the Spanish came, carving their terraces into the slopes with wooden tools. Natonin became a rice supplier for nearby towns, and old Chinese porcelain jars kept in local homes point to trade long before colonial times.\n\nThe Balangao are the largest group, including the Hakki of the western villages. Maducayan and Saliok are home to Majukayong people related to the Tanudan of Kalinga, and Banao is the homeland of the eKachakran.",
+      "source": "https://en.wikipedia.org/wiki/Natonin"
+    },
+    "getting_there": {
+      "intro": "Natonin is in the eastern part of the province, reached by long mountain roads.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By van from Baguio or Manila",
+          "subtitle": "a long day",
+          "detail": "Public and for-hire vans are the easiest way to reach Natonin, with routes from Baguio and Manila."
+        },
+        {
+          "icon": "car",
+          "title": "By road from Bontoc",
+          "subtitle": "about 74 km",
+          "detail": "Hire a vehicle or ask in Bontoc about vans heading to Natonin. The road is slow and can close after heavy rain."
+        }
+      ],
+      "footer": "There is no tourist transport to the viewpoints; walk or arrange a local ride in the poblacion."
+    },
+    "local_tip": "In the rainy season, check road conditions with the municipal office before setting out, since one landslide can close the Paracelis-Natonin road.",
+    "faq": [
+      {
+        "question": "Is Natonin open to tourists?",
+        "answer": "Yes, but tourism is still small and facilities are basic, so coordinate lodging and local guides with the municipal office."
+      },
+      {
+        "question": "What is there to see in Natonin?",
+        "answer": "Rice terraces along the road to the poblacion and Patikking View Point in Banao. Waterfalls such as Balococ and Naropaan are also listed, but they have no visitor facilities."
+      },
+      {
+        "question": "How far is Natonin from Bontoc?",
+        "answer": "About 74 km by mountain road. Vans are the easiest public transport."
+      }
+    ],
+    "tags": ["Rice terraces", "Viewpoints", "Balangao culture", "Off the beaten path"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Natonin",
+      "https://www.sunstar.com.ph/more-articles/speak-out-natonins-patikking-is-more-than-mines-view"
+    ]
+  },
+  {
+    "psgc": "144406000",
+    "town": "Paracelis",
+    "province": "Mountain Province",
+    "thin": true,
+    "lede": "Paracelis is the eastern gateway of Mountain Province, a corn and banana farming town of rolling hills on the borders of Isabela, Kalinga and Ifugao. It has no established tourist sites yet, though the town has been scouting falls and a petrified forest in its eastern barangays.",
+    "summary": [
+      "About 99 km from Bontoc but much closer to Isabela: buses and jeepneys reach Santiago in about 3 hours.",
+      "The Ga'dang settled here first; today Paracelis is also home to Balangao, Kalinga, Ifugao and Ilocano families.",
+      "The hilly terrain means long zigzag roads through wide cornfields.",
+      "In 2021 the town scouted Inuwayan Falls, a petrified-wood site in Anonat and a bubbling mud spring in Bantay as future tourism sites.",
+      "Rooms are scarce; coordinate any visit with the municipal office."
+    ],
+    "why": "Paracelis shows a side of Mountain Province that few travelers see, with Ga'dang heritage and rolling farmland in place of terraces. It makes most sense for travelers coming overland from Isabela.",
+    "when": "The dry months are best for the roads and for trekking to the falls; heavy rain makes the mountain roads and trails slippery.",
+    "where_to_base": "Santiago in Isabela has the most rooms nearby. In town, ask the municipal office about lodging.",
+    "who": "Overland travelers and trekkers curious about the eastern edge of the Cordillera.",
+    "spots": [
+      {
+        "name": "Inuwayan Falls (Burobor Falls)",
+        "type": "waterfall",
+        "desc": "A waterfall of roughly 50 m in Barangay Anonat, with a first-level pool more than 3 m deep. A 2021 scouting team reached it on foot and rappelled down it with ropes from the town's disaster office. It is not yet developed for visitors.",
+        "tip": "Go only with local guides arranged through the municipal office, since the trail and the falls have no facilities.",
+        "photo_query": "Inuwayan Falls Paracelis"
+      },
+      {
+        "name": "Petrified Woods of Anonat",
+        "type": "other",
+        "desc": "Logs of petrified wood, as hard as concrete and as heavy as boulders, lie in the forest of Anonat, more than three hours' trek in. The municipality has planned to declare the area protected.",
+        "tip": "Leave every piece where it lies; the town wants this site protected.",
+        "photo_query": "Paracelis petrified wood Anonat"
+      },
+      {
+        "name": "Mabarutbot Bubbling Mud Spring",
+        "type": "spring",
+        "desc": "A spring in Barangay Bantay where mud bubbles up out of the ground, on the way to Anonat. Local stakeholders have recommended fencing and cleaning it before opening it as an eco-friendly site.",
+        "tip": "Treat it as a quick roadside stop on the way to Anonat and ask locals to point you to it.",
+        "photo_query": "Mabarutbot mud spring Paracelis"
+      }
+    ],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "Ga'dang country on the Isabela side",
+      "body": "The first settlers of Paracelis were Ga'dang people who came up from the Cagayan Valley. In the early 1900s the area was part of Natonin's barangays in the District of Kalao.\n\nIt became a municipality called Paracales under Republic Act 3488 in 1962 and was renamed Paracelis in 1966 under Republic Act 4738. Corn is the main crop and bananas come second.",
+      "source": "https://en.wikipedia.org/wiki/Paracelis"
+    },
+    "getting_there": {
+      "intro": "Paracelis is reached most easily from the Isabela side.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or jeepney from Santiago, Isabela",
+          "subtitle": "about 3 hours",
+          "detail": "Buses and jeepneys are the only public transport in and out of town, and Santiago is the main route."
+        }
+      ],
+      "footer": "Local rides to the eastern barangays have to be arranged in town."
+    },
+    "local_tip": "Visit the municipal office first; the falls and petrified woods are still being developed, and the office can line up guides and tell you whether the trails are passable.",
+    "faq": [
+      {
+        "question": "Does Paracelis have tourist spots?",
+        "answer": "Not established ones yet. The town has scouted Inuwayan Falls, the Petrified Woods of Anonat and a bubbling mud spring in Bantay, which need local guides."
+      },
+      {
+        "question": "How do I get to Paracelis?",
+        "answer": "Take a bus or jeepney from Santiago in Isabela, about 3 hours. Bontoc is about 99 km away by mountain road."
+      },
+      {
+        "question": "Where can I stay near Paracelis?",
+        "answer": "Santiago, Isabela has the most rooms. Ask the municipal office about lodging in town."
+      }
+    ],
+    "tags": ["Waterfalls", "Trekking", "Ga'dang culture", "Off the beaten path"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paracelis",
+      "https://www.zigzagweekly.net/?p=19264"
+    ]
+  },
+  {
+    "psgc": "144407000",
+    "town": "Sabangan",
+    "province": "Mountain Province",
+    "thin": true,
+    "lede": "Sabangan is a small farming town on the Halsema Highway, about 18 km before Bontoc. Its main draw is Mount Kalawitan, a 2,714 m peak that hikers start from a viewpoint right beside the highway.",
+    "summary": [
+      "Sabangan's 15 barangays range from about 970 m to 2,665 m, so nights are cold for much of the year.",
+      "Mount Kalawitan is among the highest mountains in the country; the Sabangan trail starts at Panorama Viewpoint on the Halsema and climbs through pine and mossy forest.",
+      "Buses between Baguio and Bontoc or Sagada pass through town.",
+      "The Gagayam Festival is held in March.",
+      "Tourism is still being planned, so rooms are few; Sagada and Bontoc are close by."
+    ],
+    "why": "Sabangan is the quiet way into one of the big Cordillera climbs, with mossy forest and views west to Tirad Pass and Ilocos Sur. For road-trippers, the Halsema viewpoint makes a good stop to stretch your legs.",
+    "when": "Climb between November and May. June to September is the wettest stretch, when the trail turns slippery and the leeches come out.",
+    "where_to_base": "Hikers sleep at the campsites on Kalawitan; otherwise stay in Sagada or Bontoc, both a short ride away.",
+    "who": "Experienced hikers and road-trippers on the Halsema.",
+    "spots": [
+      {
+        "name": "Mount Kalawitan",
+        "type": "mountain",
+        "desc": "A 2,714 m mountain shared by Sabangan and Bontoc, often listed as the tenth-highest in the Philippines. From Panorama Viewpoint the trail climbs through the Asoan pine forest into mossy forest, with campsites along the way. The forested summit has little view, but viewpoints on the upper trail look west to Tirad Pass and east over Ifugao, often above the clouds.",
+        "tip": "Plan two to three days with a local guide, wear leech socks, and expect fog and rain at any time of year.",
+        "photo_query": "Mount Kalawitan Sabangan"
+      },
+      {
+        "name": "Panorama Viewpoint",
+        "type": "viewpoint",
+        "desc": "A roadside lookout on the Halsema Highway in Sabangan, used by hikers as the main jump-off for Mount Kalawitan. It is also a natural stop on the long drive between Baguio and Bontoc.",
+        "tip": "Ask the bus conductor to drop you at Panorama Viewpoint, and stay well back from the road edge, where trucks and buses pass close.",
+        "photo_query": "Panorama Viewpoint Sabangan Halsema"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Gagayam Festival",
+        "when": "March",
+        "desc": "Sabangan's yearly town festival, held together with the town fiesta."
+      }
+    ],
+    "history": {
+      "heading": "A town on the Halsema",
+      "body": "In the Marcos years Sabangan was among the Mountain Province towns that would have been flooded by the Chico River Dam Project, a plan dropped after indigenous communities resisted it. Today a hydropower plant run by the Hydroelectric Development Corporation operates in the town.\n\nFarmers here grow fruit and vegetables suited to the cold and raise pigs and poultry. In 2019 the municipality began listing and checking its tourist sites for a tourism master plan built on ecotourism and the care of local traditions.",
+      "source": "https://en.wikipedia.org/wiki/Sabangan"
+    },
+    "getting_there": {
+      "intro": "Sabangan is on the Halsema Highway, between Bauko and Bontoc.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Baguio",
+          "subtitle": "about 5 to 6 hours",
+          "detail": "Morning buses to Sagada and Bontoc pass through Sabangan. Tell the conductor where to drop you."
+        },
+        {
+          "icon": "car",
+          "title": "By road from Bontoc",
+          "subtitle": "about 18 km",
+          "detail": "Southbound jeepneys, vans and buses on the Halsema pass through Sabangan."
+        }
+      ],
+      "footer": "Local rides to the barangays are arranged in the poblacion."
+    },
+    "local_tip": "Contact Kalawitan guides or the campsite hosts well ahead, since groups on the mountain are kept small.",
+    "faq": [
+      {
+        "question": "How long does it take to climb Mount Kalawitan?",
+        "answer": "Plan two to three days. The summit is about 6 to 7 hours of hiking from the jump-off."
+      },
+      {
+        "question": "Where does the Kalawitan trail start?",
+        "answer": "At Panorama Viewpoint on the Halsema Highway in Sabangan. Another route starts from Barangay Talubin in Bontoc."
+      },
+      {
+        "question": "Is Sabangan worth a stop?",
+        "answer": "It makes a quick stop on the Halsema, but little else is set up for visitors yet, so most people sleep in Sagada or Bontoc."
+      }
+    ],
+    "tags": ["Mountain climbing", "Mount Kalawitan", "Halsema Highway", "Mossy forest"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sabangan",
+      "https://www.pinoymountaineer.com/?p=802",
+      "https://transitpinas.com/kalawitan-mountain-province",
+      "https://baguioheraldexpressonline.com/?p=42805",
+      "https://jupiterjupdominguez.blogspot.com/2019/03/happy-gagayam-festival-sabangan.html"
+    ]
+  },
+  {
+    "psgc": "144408000",
+    "town": "Sadanga",
+    "province": "Mountain Province",
+    "thin": false,
+    "lede": "Sadanga is a remote town north of Bontoc with its own language, Sinadanga, terraced villages such as Focong, Betwagan and Belwang, and a council of elders that still sets village rules. Facilities are few, and some villages close to outsiders on rest days.",
+    "summary": [
+      "About 24 km from Bontoc; jeepneys and vans run to Sadanga poblacion and Sacasacan, usually once in the morning and a few times in the afternoon.",
+      "Elders can declare teer, a rest period when a village closes to visitors; long tree stalks called fayavey laid at the road entrances mark the closure.",
+      "Only the poblacion and upper Sacasacan have roads. You walk to Belwang, Bekigan and the other villages on stone steps.",
+      "Lodging is limited to a couple of homestays in the poblacion.",
+      "Planting starts around March, the fields are greenest in May and June, and they turn gold by July."
+    ],
+    "why": "Sadanga's terraced villages see very few outsiders, and the only way between most of them is on foot. A day here shows Bontoc highland farming life up close, under rules set by the community.",
+    "when": "November to May is dry and the easiest time to walk. May and June show the greenest fields; avoid rest days, when villages may be closed.",
+    "where_to_base": "Stay in a poblacion homestay, or come for the day from Bontoc, about an hour away.",
+    "who": "Independent travelers who walk well and are happy to follow village rules.",
+    "spots": [
+      {
+        "name": "Focong Rice Terraces",
+        "type": "farm",
+        "desc": "Terraces at Focong in Sacasacan, the upper barangay of Sadanga that the road reaches. A trail from Sacasacan also crosses over to Maligcong in Bontoc.",
+        "tip": "Take the Sacasacan jeepney from Bontoc and ask a local guide to walk you through the fields.",
+        "photo_query": "Focong rice terraces Sadanga"
+      },
+      {
+        "name": "Betwagan Rice Terraces",
+        "type": "farm",
+        "desc": "Terraced fields around the village of Betwagan, visible from the main road into Sadanga.",
+        "tip": "Watch for them on the ride in, and ask before walking into the village.",
+        "photo_query": "Betwagan rice terraces Sadanga"
+      },
+      {
+        "name": "Belwang Rice Terraces",
+        "type": "farm",
+        "desc": "Belwang is one of Sadanga's main terrace villages, reached by a trail of stone steps, and the starting point for the walk to Fowa-as Falls.",
+        "tip": "Walk at a steady pace on the stone steps, and check that the village is open before going.",
+        "photo_query": "Belwang rice terraces Sadanga"
+      },
+      {
+        "name": "Fowa-as Falls",
+        "type": "waterfall",
+        "desc": "A waterfall in Barangay Belwang that the community keeps as a sacred water source. Littering or any damage to the falls and its valley is prohibited.",
+        "tip": "Trek in with a guide from Belwang and carry out everything you bring.",
+        "photo_query": "Fowa-as Falls Sadanga"
+      },
+      {
+        "name": "Maatong Hot Spring",
+        "type": "spring",
+        "desc": "A hot spring in Sadanga poblacion, one of the town's listed attractions.",
+        "tip": "Ask at your homestay which pool visitors may use and when.",
+        "photo_query": "Maatong hot spring Sadanga"
+      }
+    ],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "Elders, teer and the Chico River fight",
+      "body": "The Isadanga settle many community matters through a council of elders, and they speak Sinadanga, used at home, in school and in daily life and not spoken anywhere else. Their traditions include back-strap loom weaving, chanted epics for rice planting and harvest, terrace building and vernacular houses.\n\nIn the 1970s and 1980s Sadanga was among the towns that would have been flooded by the Chico River Dam Project. Resistance from indigenous communities, including the killing of Macli-ing Dulag, led to the project being abandoned before 1986.",
+      "source": "https://en.wikipedia.org/wiki/Sadanga"
+    },
+    "getting_there": {
+      "intro": "Bontoc is the jumping-off point, about an hour south of Sadanga by road.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney or van from Bontoc",
+          "subtitle": "about 1 hour",
+          "detail": "Vehicles for Sadanga poblacion and Sacasacan wait along the main road near the state polytechnic college in Bontoc. Departures are few, usually one in the morning and a few in the afternoon."
+        }
+      ],
+      "footer": "Beyond the poblacion and Sacasacan you walk; the trails to Belwang and Bekigan are long flights of stone steps."
+    },
+    "local_tip": "If you see long tree stalks laid across a village entrance, that is a teer closure; turn back and come another day.",
+    "faq": [
+      {
+        "question": "What is teer in Sadanga?",
+        "answer": "A rest period announced by the elders when a village closes to visitors. Long tree stalks called fayavey are placed at the road entrances to signal it."
+      },
+      {
+        "question": "How do I get to Sadanga?",
+        "answer": "Take a jeepney or van from Bontoc, about an hour. Departures are few, so ask the day before."
+      },
+      {
+        "question": "Where can I stay in Sadanga?",
+        "answer": "A couple of homestays in the poblacion take guests. Book ahead, or visit as a day trip from Bontoc."
+      },
+      {
+        "question": "When are the Sadanga terraces greenest?",
+        "answer": "In May and June. Planting starts around March, and the fields turn gold by July."
+      }
+    ],
+    "tags": ["Rice terraces", "Waterfalls", "Village culture", "Off the beaten path"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sadanga",
+      "https://www.lakwatsero.com/?p=18287",
+      "https://en.wikipedia.org/wiki/Mountain_Province"
+    ]
+  },
+  {
+    "psgc": "144409000",
+    "town": "Sagada",
+    "province": "Mountain Province",
+    "thin": false,
+    "lede": "Sagada is a cool, pine-shaded Kankanaey town known for its hanging coffins, burial caves, waterfalls and sunrise hikes. It is also the only mainly Anglican town in the Philippines, and it asks visitors to follow a clear set of local rules.",
+    "summary": [
+      "Register at the Municipal Tourism Office across from the town hall when you arrive, pay the environmental and registration fee, and keep the official receipt; it is your pass at every site.",
+      "Tours run only with accredited local guides from the tourism office or the guides' associations, and caves keep a stricter guide-to-visitor ratio.",
+      "Sagada goes quiet early: most places close by about 10 PM, inns ask to be told if you will be out past 10 PM, and noise should stay low after dark.",
+      "Communities close sites for their own observances, such as ubaya after planting or harvest and the Sagangsang assembly on December 1, and the caves take turns closing in the wet season.",
+      "Bring a refillable bottle, walk around town, and leave private vehicles at your inn or in pay parking; local jeepneys and shuttles serve the sites."
+    ],
+    "why": "Sagada packs caves, cliffs, waterfalls and rice terraces into a small, walkable area, with cool air and pine forest all around. Its burial sites and dap-ay are living parts of the community, so a visit here teaches you about Kankanaey life as much as it gives you a hike.",
+    "when": "November to April is dry and cool, with the coldest nights from December to February. June to October is the rainy season, when trails get slippery, caves may close and landslides can hit the Halsema. Book well ahead for Holy Week and the days between Christmas and New Year, and keep a respectful distance from the bonfires families light at graves during Undas in early November.",
+    "where_to_base": "Stay in the poblacion near the town hall and St. Mary's, where most inns, cafes and the tourism office are. Only LGU-registered, DOT-accredited inns and homestays are allowed to operate.",
+    "who": "Hikers, cavers, culture-minded travelers and anyone who wants a slow, cool mountain stay without nightlife.",
+    "spots": [
+      {
+        "name": "Echo Valley and the Hanging Coffins",
+        "type": "heritage",
+        "desc": "A limestone valley below the Church of St. Mary the Virgin, where coffins rest on ledges and on beams set into the cliff face. Hanging burial was reserved for honored elders, most of them members of the amam-a, the council of male elders; many carved their own coffins, which are small because the body is placed in a fetal position. The coffins are about 15 to 20 minutes' walk down from the church cemetery, and longer trails continue to the Sagada Underground River.",
+        "tip": "Go with a guide from the tourism office, keep your voice down, and never touch the coffins or climb toward them for photos.",
+        "photo_query": "Echo Valley hanging coffins Sagada"
+      },
+      {
+        "name": "Church of St. Mary the Virgin",
+        "type": "church",
+        "desc": "The Episcopal church at the heart of Sagada, built by the Anglican mission that Rev. John Staunton started in 1904, together with St. Mary's School. Its cemetery, on the way down to Echo Valley, holds the grave of the historian William Henry Scott.",
+        "tip": "Visit outside service times, and do not interrupt Mass or film it without permission.",
+        "photo_query": "Church of St. Mary the Virgin Sagada"
+      },
+      {
+        "name": "Sumaguing Cave",
+        "type": "cave",
+        "desc": "Sagada's big show cave and part of a network of more than 60 caves around town. The guided tour scrambles down slick rock to pools and chambers of limestone formations, and the walls hold fossil seashells from the time the area lay under the sea. Plan on about two hours, and expect to get wet.",
+        "tip": "A guide is required; wear clothes that can get soaked, keep your phone in a dry bag, and check first, because Sumaguing closes for a month in the wet season and after heavy rain.",
+        "photo_query": "Sumaguing Cave Sagada"
+      },
+      {
+        "name": "Lumiang Burial Cave",
+        "type": "cave",
+        "desc": "A burial cave where wooden coffins are stacked inside the mouth, a more common Kankanaey burial than the cliff coffins of Echo Valley. Most visitors view it from the entrance. Fit cavers start the Cave Connection here, a guided three to four hour route underground that comes out in Sumaguing.",
+        "tip": "Book the Cave Connection only with a guide and only if you are comfortable in tight, wet passages; in the rainy months visits may be limited to the entrance.",
+        "photo_query": "Lumiang Burial Cave Sagada"
+      },
+      {
+        "name": "Balangagan Cave",
+        "type": "cave",
+        "desc": "A three-level karst cave about 3 km from the poblacion that served as a burial ground in the 18th and 19th centuries, with log coffins hanging from the walls or stacked and some remains placed in burial jars. It reopened to visitors in 2022, and the guided tour takes about two and a half hours.",
+        "tip": "Balangagan and Sumaguing take turns closing for a month in the wet season, so ask the tourism office which one is open.",
+        "photo_query": "Balangagan Cave Sagada"
+      },
+      {
+        "name": "Marlboro Hill and Blue Soil",
+        "type": "viewpoint",
+        "desc": "A pre-dawn trek to a grassy, pine-dotted ridge for sunrise, often over a sea of clouds in the cool months, followed by a long, mostly downhill walk to the Blue Soil hills (Kaman-utek), bare slopes of blue-gray earth. The loop, on the boundary of Sagada and Balili in Bontoc, takes about four to five hours.",
+        "tip": "Leave around 4:30 AM on a shuttle to the jump-off, bring water and a headlamp, and book ahead in peak season, since daily numbers on this trail are limited.",
+        "photo_query": "Marlboro Hill Sagada"
+      },
+      {
+        "name": "Kiltepan Viewpoint",
+        "type": "viewpoint",
+        "desc": "A ridge about 3.5 km from the town center above the Kiltepan rice terraces, long the classic place to watch sunrise and a sea of clouds. The original peak lookout was reported closed to visitors in 2019 and again in 2023, and visitors have used privately run viewpoints nearby instead.",
+        "tip": "Ask the tourism office the day before which sunrise viewpoint is open; if Kiltepan is closed, Marlboro Hill is the usual alternative.",
+        "photo_query": "Kiltepan rice terraces Sagada"
+      },
+      {
+        "name": "Bomod-ok Falls",
+        "type": "waterfall",
+        "desc": "The largest of Sagada's waterfalls, with height estimates of about 40 to 60 m, at the end of a trail that drops through the rice terraces of Bangaan and Fidelisan. It is about an hour down and a steeper climb back up, roughly three hours round trip with more than a thousand steps.",
+        "tip": "Fidelisan and Bangaan close the trail during ubaya after planting or harvest (it was closed in July 2025), so confirm at the tourism office the day before and go with a guide.",
+        "photo_query": "Bomod-ok Falls Sagada"
+      },
+      {
+        "name": "Bokong Falls",
+        "type": "waterfall",
+        "desc": "A small waterfall of about 6 m with a pool for swimming, around 25 minutes on foot from the town center. It is often paired with Echo Valley on the central eco-tour.",
+        "tip": "Bring a change of clothes and go after a cave or valley tour.",
+        "photo_query": "Bokong Falls Sagada"
+      },
+      {
+        "name": "Lake Danum",
+        "type": "lake",
+        "desc": "A small, pine-ringed lake about 4 km west of the town hall toward Besao, where people call it Lake Banao. Visitors walk to a low hill nearby for the sunset, and the lake is also the jump-off for Mount Ampacao.",
+        "tip": "Walk out along the West Road in the late afternoon and carry a flashlight, since the road back has little lighting.",
+        "photo_query": "Lake Danum Sagada"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Etag",
+        "desc": "Pork preserved by salting and smoking over a low fire or drying in the sun, a staple of Sagada cooking with a place in rituals and celebrations. The town honors it with the yearly Etag Festival."
+      },
+      {
+        "name": "Lemon pie",
+        "desc": "Sagada's best-known dessert, sold by the slice with mountain tea at the Lemon Pie House.",
+        "where": "Lemon Pie House"
+      },
+      {
+        "name": "Yogurt",
+        "desc": "Homemade yogurt served with fruit and granola, a long-running Sagada breakfast.",
+        "where": "Yoghurt House"
+      },
+      {
+        "name": "Sagada coffee",
+        "desc": "Arabica coffee came to Sagada between 1882 and 1896, and it is still grown in the town and its neighbor Besao."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Etag Festival",
+        "when": "Late January to early February",
+        "desc": "Sagada's yearly festival built around etag, with ground demonstrations, a fashion show of local weaves, cultural street dancing by the town's zones, games and a battle of the bands."
+      }
+    ],
+    "history": {
+      "heading": "Biag's town and the Anglican mission",
+      "body": "Local tradition says Sagada was founded by Biag, who came from Bika in eastern Abra after his family fled raiding headhunters. Few Spanish soldiers ever reached the town, though Arabica coffee arrived in the late Spanish period, between 1882 and 1896.\n\nIn 1904 American Anglican missionaries led by Rev. John Staunton built the Church of St. Mary the Virgin and founded St. Mary's School, and today nearly all residents belong to the Episcopal Church. Kankanaey institutions still guide village life, above all the dap-ay, the stone-paved council place of the elders where the begnas rice rituals are held.",
+      "source": "https://en.wikipedia.org/wiki/Sagada"
+    },
+    "getting_there": {
+      "intro": "Sagada sits on a branch road off the Halsema Highway, which splits at the Dantay junction near Bontoc.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Baguio",
+          "subtitle": "about 6 hours",
+          "detail": "GL Trans and Lizardo buses leave Baguio every morning from about 5:30 AM to 1 PM and follow the Halsema north. Seats are first come, first served."
+        },
+        {
+          "icon": "bus",
+          "title": "By direct bus from Manila",
+          "subtitle": "about 12 hours overnight",
+          "detail": "Coda Lines runs a nightly bus from Cubao to Sagada by way of Banaue, arriving in the morning."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney from Bontoc",
+          "subtitle": "about 1 hour",
+          "detail": "Jeepneys run between Bontoc and Sagada from early morning into the afternoon. Bontoc is 2 to 3 hours from Banaue by van or jeepney."
+        }
+      ],
+      "footer": "Walk around the poblacion. For Bomod-ok, Marlboro and the caves, use the local jeepneys or the shuttles your guide arranges, since tourist vehicles must stay parked at the inn or in pay parking."
+    },
+    "local_tip": "Register and book your guides on the afternoon you arrive, and ask then which sites are closed the next day; closures for ubaya, rain or community events are announced locally and change from week to week.",
+    "faq": [
+      {
+        "question": "Do I need a guide in Sagada?",
+        "answer": "Yes. Sagada's rules require accredited local guides for its tour sites, booked through the tourism office or the guides' associations, and the caves are never done without one."
+      },
+      {
+        "question": "How many days do I need in Sagada?",
+        "answer": "Three days covers Echo Valley, a cave, Bomod-ok Falls and a sunrise hike at an easy pace. Add a day for the Cave Connection or the Marlboro and Blue Soil loop."
+      },
+      {
+        "question": "Is there a curfew in Sagada?",
+        "answer": "Sagada keeps quiet nights. Most places close by about 10 PM, inns ask guests to tell them if they will be out later, and visitors are asked to keep noise down after dark."
+      },
+      {
+        "question": "Are the Sagada caves open?",
+        "answer": "Sumaguing, Lumiang and Balangagan are open with guides most of the year, but Sumaguing and Balangagan take turns closing for a month in the wet season, and spelunking stops after heavy rain. Ask at the tourism office."
+      },
+      {
+        "question": "What should I buy in Sagada?",
+        "answer": "Woven bags and textiles from Sagada Weaving, which has worked in Nangonogan since 1968, earthenware from Sagada Pottery on the road to Besao, local Arabica coffee and etag."
+      }
+    ],
+    "tags": ["Hanging coffins", "Caves", "Sunrise hikes", "Waterfalls", "Rice terraces", "Cordillera culture"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sagada",
+      "https://en.wikipedia.org/wiki/Hanging_coffins",
+      "https://en.wikipedia.org/wiki/Dap-ay",
+      "https://en.wikivoyage.org/wiki/Sagada",
+      "https://www.sunstar.com.ph/baguio/local-news/sagada-bares-new-rules-for-visitors",
+      "https://ptvnews.ph/sagada-braces-for-tourists-influx-issues-guidelines",
+      "https://ptvnews.ph/sagada-relaxes-entry-rules-to-attract-more-tourists/",
+      "https://traveling-up.com/things-to-do-in-sagada-new-rules-tours-2019/amp",
+      "https://tribune.net.ph/2025/07/20/sagada-reopens-key-tourist-spots",
+      "https://tribune.net.ph/2025/12/01/sagada-tours-suspended-for-cultural-event",
+      "https://manilatimes.net/2024/09/03/regions/sagada-closes-sumaguing-cave-for-a-month/1968551/amp",
+      "https://showcaves.com/english/ph/caves/Balangagan.html",
+      "https://www.thepoortraveler.net/2019/04/sagada-itinerary-guide/",
+      "https://www.thepoortraveler.net/2012/08/sagada-weaving-souvenir-shop/",
+      "https://suroy.ph/bomod-ok-falls-in-sagada-is-the-mother-of-all-falls/",
+      "https://www.komoot.com/highlight/5612218",
+      "http://www.igorotage.com/blog/11th-sagada-etag-festival/"
+    ]
+  },
+  {
+    "psgc": "144410000",
+    "town": "Tadian",
+    "province": "Mountain Province",
+    "thin": true,
+    "lede": "Tadian is a farming town in western Mountain Province, known until the 1950s as Kayan, with old footpaths that still link it to Bauko and Besao. Few tourists come, but local hikers know its Sleeping Lady mountain, Gawaan Lake and cold-water falls.",
+    "summary": [
+      "About 36 km from Bontoc, with 19 barangays at elevations from about 550 m to 1,900 m.",
+      "The town was called Kayan until the seat of government moved to Tadian in 1957; it took the Tadian name two years later.",
+      "Mount Mog-ao, which looks like a sleeping woman from Barangay Pandayan, is the best-known hike, with Gawaan Lake below it.",
+      "Visitors are asked to register at the Municipal Tourism Office before heading to the sites, and some trails are still rough.",
+      "The province has promoted river tracing on the Hoyohoy River in Barangay Masla."
+    ],
+    "why": "Tadian is a quiet, little-visited corner of the province, with a lake, falls and a mountain view that reaches the Abra River and Ilocos Sur. It suits travelers who want to walk where tour groups do not go.",
+    "when": "January is the driest month and August the wettest. Go in the dry season for safer trails and clearer views from Mount Mog-ao.",
+    "where_to_base": "Tadian has only basic lodging and local eateries; arrange a room through the tourism office, or base in Sagada or Bontoc.",
+    "who": "Hikers and independent travelers who are comfortable with rough trails and simple facilities.",
+    "spots": [
+      {
+        "name": "Mount Mog-ao",
+        "type": "mountain",
+        "desc": "A small mountain that rises from the Tadian plains; seen from Barangay Pandayan, its outline looks like a sleeping woman, so locals call it the Sleeping Lady. The summit looks over the central barangays to Bauko, Cervantes and Quirino in Ilocos Sur and the Abra River, with Gawaan Lake in the foreground.",
+        "tip": "Register at the Municipal Tourism Office first and ask for a local guide, since the trails are still being improved.",
+        "photo_query": "Mount Mogao Tadian Mountain Province"
+      },
+      {
+        "name": "Gawaan Lake",
+        "type": "lake",
+        "desc": "A lake in Barangay Bana-ao, about an hour's drive from the poblacion, used for picnics, boating and fishing, with Mount Mog-ao rising behind it.",
+        "tip": "Hire a vehicle in the poblacion for the round trip and bring your own food.",
+        "photo_query": "Gawaan Lake Tadian"
+      },
+      {
+        "name": "Ub-ubanan Falls",
+        "type": "waterfall",
+        "desc": "A three-tier waterfall in Barangay Sumadel, about 30 minutes' drive from the poblacion, with natural pools of cold, clear water.",
+        "tip": "Ask the tourism office for a guide, since local communities protect the falls in Sumadel as water sources for homes and farms.",
+        "photo_query": "Ub-ubanan Falls Tadian"
+      }
+    ],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "From Kayan to Tadian",
+      "body": "The town was long known as Kayan, and its government sat there until 1957, when the seat moved to the barrio of Tadian; the municipality took the new name two years later. Kankanaey is the main native language, and rice, root crops and highland vegetables are the main harvests.\n\nOld footpaths that villagers still walk connect Tadian with Bauko and Besao, and burial caves in Banaao reflect the older ways the I-Tadian honored their dead.",
+      "source": "https://en.wikipedia.org/wiki/Tadian"
+    },
+    "getting_there": {
+      "intro": "There is no direct transport from Manila; reach Tadian from Baguio or Bontoc.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Baguio",
+          "subtitle": "several hours",
+          "detail": "Buses run from Baguio to Tadian through the mountains of Benguet and Mountain Province."
+        },
+        {
+          "icon": "car",
+          "title": "By van from Bontoc",
+          "subtitle": "about 36 km",
+          "detail": "Vans link Bontoc and Tadian; ask at the Bontoc terminal for the day's departures."
+        }
+      ],
+      "footer": "Hire a local vehicle in the poblacion for Gawaan Lake, the falls and the Mount Mog-ao trail."
+    },
+    "local_tip": "Stop at the Municipal Tourism Office before you go anywhere; it registers visitors and knows which trails are passable after rain.",
+    "faq": [
+      {
+        "question": "What is Tadian known for?",
+        "answer": "Mount Mog-ao, the Sleeping Lady, with Gawaan Lake below it, and cold-water falls in Sumadel. Tourism is still small."
+      },
+      {
+        "question": "Do I need to register to visit Tadian's sites?",
+        "answer": "Yes. Visitors are asked to coordinate and register with the Municipal Tourism Office first."
+      },
+      {
+        "question": "How do I get to Tadian?",
+        "answer": "Take a bus from Baguio or a van from Bontoc, about 36 km away. There is no direct trip from Manila."
+      }
+    ],
+    "tags": ["Hiking", "Lakes", "Waterfalls", "Off the beaten path"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tadian",
+      "https://judpaat16.blogspot.com/2019/07/some-of-spots-you-might-want-to-see.html",
+      "https://www.scribd.com/document/410679614/Mountain-Provin-WPS-Office",
+      "http://mountainprovince.gov.ph/tourism/",
+      "https://transitpinas.com/through-the-spanish-trails-of-cordillera-bauko-seven-peaks/"
+    ]
+  },
+  {
+    "type": "province",
+    "province": "Mountain Province",
+    "lede": "Mountain Province lies in the middle of the Cordillera, a landlocked and mostly mountainous province of ten towns between Benguet, Ifugao, Kalinga and Ilocos Sur. Most travelers come for Sagada's caves and hanging coffins and for the stone-walled terraces of Maligcong above Bontoc, the capital.",
+    "summary": [
+      "Base in Sagada for caves, burial sites and sunrise hikes, and in Bontoc or a Maligcong homestay for the terraces; Sagada and Bontoc are about an hour apart by jeepney.",
+      "Plan three to five days: two or three in Sagada and one or two around Bontoc and Maligcong, plus two more to climb Mount Amuyao from Barlig.",
+      "From Baguio the Halsema Highway takes about six hours by bus to Sagada or Bontoc; from Banaue the road to Bontoc takes two to three hours.",
+      "Sagada asks every visitor to register, pay an environmental fee, carry the receipt as a pass, tour with accredited local guides and keep the nights quiet.",
+      "Villages close to outsiders for their own observances, such as ubaya in Sagada and teer in Sadanga; check before you go and respect any closure."
+    ],
+    "why": "The province keeps some of the Cordillera's most living traditions: the dap-ay and ato are still the council places of the elders, burial caves and hanging coffins still matter to the families around them, and the terraces are still farmed. It is also cool, green hiking country, from easy valley walks to Mount Amuyao, the highest peak in the province.",
+    "when": "November to April is the dry, cool season and the best time to hike, and December to February brings the coldest nights and the best chance of a sea of clouds. June to October is wet, with landslides on the Halsema and cave closures in Sagada. The Lang-ay Festival fills Bontoc in the first week of April, while Holy Week and the Christmas holidays crowd Sagada.",
+    "where_to_base": "Sagada has the widest choice of inns and cafes. Bontoc is the transport hub and the gateway to Maligcong, Sadanga and Barlig. Besao makes a quiet day trip from Sagada, and Bauko and Sabangan sit along the Halsema on the way in.",
+    "who": "Hikers, cavers and culture-minded travelers who are fine with cold nights, long mountain roads and village rules.",
+    "history": {
+      "heading": "From La Montañosa to Mountain Province",
+      "body": "Spanish expeditions from 1566 to 1665 failed to subdue the highlands they called La Montañosa, and between 1846 and 1891 the region was split into politico-military commands. On August 19, 1908, the Philippine Commission passed Act No. 1876, creating one large Mountain Province with Bontoc as its capital and Samuel Kane as its first governor.\n\nRepublic Act No. 4695, in effect from 1967, divided the old province into Benguet, Ifugao, Kalinga-Apayao and the present Mountain Province, which kept Bontoc as its capital and marks its founding on April 7. In the 1970s and 1980s indigenous resistance stopped the Chico River Dam Project, which would have flooded several of its towns.",
+      "source": "https://en.wikipedia.org/wiki/Mountain_Province"
+    },
+    "getting_there": {
+      "intro": "The province has no airport, so travelers come by road from Baguio, Banaue or Manila.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Baguio",
+          "subtitle": "about 6 hours",
+          "detail": "Morning buses leave Baguio for Sagada and Bontoc on the Halsema Highway, a 150 km mountain road that tops 2,200 m in Atok, Benguet, before crossing Bauko and Sabangan."
+        },
+        {
+          "icon": "bus",
+          "title": "By overnight bus from Manila",
+          "subtitle": "about 10 to 12 hours",
+          "detail": "Coda Lines runs nightly from Cubao to Sagada and Bontoc by way of Banaue. You can also take a bus to Baguio and change there."
+        },
+        {
+          "icon": "car",
+          "title": "By road from Banaue",
+          "subtitle": "2 to 3 hours",
+          "detail": "Vans and jeepneys link Banaue in Ifugao with Bontoc, so you can loop Banaue, Bontoc and Sagada and leave by the Halsema."
+        }
+      ],
+      "footer": "Jeepneys and vans from Bontoc reach Sagada, Maligcong, Sadanga, Barlig and the other towns at set times, mostly in the morning and early afternoon. Avoid driving the Halsema at night in the rainy season."
+    },
+    "local_tip": "Ask before photographing people, rituals or a dap-ay in any town; these are community spaces where elders meet, not attractions.",
+    "faq": [
+      {
+        "question": "How many days do I need in Mountain Province?",
+        "answer": "Three to five days: two or three in Sagada and one or two around Bontoc and the Maligcong terraces. Add two days if you plan to climb Mount Amuyao from Barlig."
+      },
+      {
+        "question": "Should I base in Sagada or Bontoc?",
+        "answer": "Sagada for caves, hanging coffins and an easy walking town; Bontoc for bus connections and quick access to Maligcong, Sadanga and Barlig. Many travelers split their nights between the two."
+      },
+      {
+        "question": "What are Sagada's rules for visitors?",
+        "answer": "Register at the Municipal Tourism Office, pay the environmental and registration fee, keep the receipt as your pass, tour with accredited local guides, use local transport to the sites, bring a refillable bottle and keep noise down at night."
+      },
+      {
+        "question": "What is a dap-ay or ato?",
+        "answer": "A stone-paved platform ringed with stone seats around a hearth, where the elders of a village ward meet, settle disputes and hold rituals such as the begnas rice rites. Dap-ay is the Kankanaey word used in Sagada and Besao; ato is the Bontoc word. Enter only if invited."
+      },
+      {
+        "question": "How do I get from Banaue to Sagada?",
+        "answer": "Take a van or jeepney from Banaue to Bontoc, 2 to 3 hours, then a jeepney to Sagada, about an hour."
+      }
+    ],
+    "tags": ["Sagada", "Rice terraces", "Hanging coffins", "Caves", "Hiking", "Cordillera culture"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mountain_Province",
+      "https://en.wikipedia.org/wiki/Halsema_Highway",
+      "https://en.wikipedia.org/wiki/Dap-ay",
+      "https://en.wikivoyage.org/wiki/Sagada",
+      "https://www.sunstar.com.ph/baguio/local-news/sagada-bares-new-rules-for-visitors",
+      "https://traveling-up.com/things-to-do-in-sagada-new-rules-tours-2019/amp",
+      "https://www.thepoortraveler.net/2019/04/sagada-itinerary-guide/",
+      "https://www.philstar.com/nation/2024/04/01/2344527/mountain-province-celebrates-17th-lang-ay-festival",
+      "https://www.lakwatsero.com/?p=18287",
+      "https://lakbaypinas.com/mt-amuyao-diy-traverse-barlig-batad-2d1n-itinerary/"
+    ]
+  }
+]

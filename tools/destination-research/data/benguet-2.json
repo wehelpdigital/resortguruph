@@ -1,0 +1,969 @@
+[
+  {
+    "psgc": "141108000",
+    "town": "Kapangan",
+    "province": "Benguet",
+    "thin": false,
+    "lede": "Kapangan is a farming town in mid-western Benguet whose steep hills hold waterfalls, limestone caves and a long stretch of the Amburayan River. Badi Falls in Barangay Sagubo is the main draw, and the municipal tourism office arranges guides and transport so first-timers can pair it with a cave or the river.",
+    "summary": [
+      "Register first at the Municipal Tourism Office in Sitio Lomon, Barangay Paykek, which assigns guides and can arrange transport.",
+      "Jeepneys from Dangwa Terminal in Baguio reach the town center in about 1.5 to 2 hours.",
+      "The Badi Falls trail drops steeply from the Ampongot road, and the climb back out takes about 2 hours.",
+      "Locals treat some caves as sacred, so follow your guide's lead and keep things quiet inside.",
+      "Christmas ed Kapangan, a two-day tour and cultural program each mid-December, is the easiest way to see several sites at once."
+    ],
+    "why": "Kapangan rewards effort with a tiered waterfall, river swimming, caves and rice terraces, all within two hours of Baguio. The tourism office takes care of guides and rides, which makes these rough sites manageable even on a first visit.",
+    "when": "Come in the dry months from November to April, when trails are firmer and the river is calmer. The June to October rains make the Badi trail slick and the rivers high, and mid-December brings the Christmas ed Kapangan tour.",
+    "where_to_base": "Most visitors come on a long day trip from Baguio. For an overnight, the town tours camp in Barangay Sagubo near Badi Falls, and the tourism office can point you to campsites such as Camp Utopia.",
+    "who": "Hikers, waterfall and cave chasers, and groups happy to move at a local guide's pace.",
+    "spots": [
+      {
+        "name": "Badi Falls",
+        "type": "waterfall",
+        "desc": "A series of at least five cascades in Barangay Sagubo, the main drop about 75 feet high, with smaller tiers and swimmable natural pools above and below it. The name comes from bad-badi, small blue and green worm-like insects said to live on the wet rocks around the falls.",
+        "tip": "Start early from the Ampongot road jump-off, since the first hour of trail has no shade, and save energy for the steep 2-hour climb back.",
+        "photo_query": "Badi Falls Kapangan Benguet"
+      },
+      {
+        "name": "Amburayan River",
+        "type": "river",
+        "desc": "The big river of western Benguet runs below Kapangan's rice terraces, and a riverside picnic area with a registration booth draws families who swim and spend the day on the rocky banks. The current is strong in places, and town tours also go rappelling along the river.",
+        "tip": "There are no huts, so bring shade and food, register at the booth off the main road, and keep children in the shallows.",
+        "photo_query": "Amburayan River Kapangan"
+      },
+      {
+        "name": "Mount Dakiwagan",
+        "type": "mountain",
+        "desc": "A rock mountain in Barangay Balakbak that, seen from a distance, looks like a man's head, and many locals see the face of Santa Claus in it. The town uses this Santa Claus Mountain as its tourism trademark.",
+        "tip": "Look for the face from the Acop-Kapangan road on the way into Balakbak; Longog Cave sits at the mountain's foot.",
+        "photo_query": "Mount Dakiwagan Kapangan"
+      },
+      {
+        "name": "Longog Cave",
+        "type": "cave",
+        "desc": "A cave at the foot of Mount Dakiwagan in Barangay Balakbak, reached on foot from the road. Its narrow passages fit only a few people at a time, and most visitors are in and out within half an hour.",
+        "tip": "Go with a guide from the tourism office, bring a headlamp, and skip it after heavy rain.",
+        "photo_query": "Longog Cave Kapangan Benguet"
+      },
+      {
+        "name": "Bulalacao Cave",
+        "type": "cave",
+        "desc": "A cave in Barangay Taba-ao known for its large stalactite and stalagmite formations. The town's tour visits it together with the Taba-ao view deck and Dangwa Cave.",
+        "tip": "Arrange a guide through the tourism office in Lomon and wear shoes with good grip for the wet cave floor.",
+        "photo_query": "Bulalacao Cave Kapangan"
+      },
+      {
+        "name": "Obellan-Catampan Rice Terraces",
+        "type": "farm",
+        "desc": "Rice terraces on the steep slopes around Obellan and Catampan, one of the sightseeing stops on Kapangan's town tour. They show the farming that still keeps the town going.",
+        "tip": "Ask your driver to stop at a safe roadside spot for photos, and stay on the dikes if you walk in.",
+        "photo_query": "Catampan Rice Terraces Kapangan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Sayote",
+        "desc": "Kapangan farms grow sayote (chayote), and the town's December tour ends with sayote picking.",
+        "where": "Farms visited on the Christmas ed Kapangan tour"
+      },
+      {
+        "name": "Pongayan bell peppers",
+        "desc": "Barangay Pongayan grows bell peppers and celebrates the harvest with a Sili Fest, with pick-and-pay farm visits.",
+        "where": "Farms in Barangay Pongayan"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Christmas ed Kapangan",
+        "when": "Mid-December",
+        "desc": "An annual two-day tour and cultural program run by the municipal tourism office, covering caves, rice terraces, the Amburayan River and Badi Falls, with a bonfire night and cultural show."
+      },
+      {
+        "name": "Grand March Festival",
+        "when": "March",
+        "desc": "A month of town activities in March; in 2025 it included a farmers' congress at the municipal gym in Lomon, Paykek."
+      }
+    ],
+    "history": {
+      "heading": "From Takdang to Kapangan",
+      "body": "The area was once called Takdang, which locals translate as people from the east. Under the American civil government, Kapangan became one of Benguet's 19 townships through Act No. 48 on November 22, 1900, and the neighboring township of Balakbak was later merged into it.\n\nBenguet became a sub-province of the old Mountain Province in 1908, and on June 25, 1963, Executive Order No. 42 made Kapangan a regular municipality. Farming still runs the town, from rice, corn and vegetables to the tiger grass used for the brooms Kapangan is known for.",
+      "source": "https://en.wikipedia.org/wiki/Kapangan"
+    },
+    "getting_there": {
+      "intro": "Kapangan is about 33 km from Baguio, reached through La Trinidad and the Acop-Kapangan road that branches off the Halsema Highway.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney or bus from Dangwa Terminal",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Jeepneys bound for Kapangan Central and buses bound for Kibungan leave from Dangwa Terminal in Baguio. Ask to be dropped at the tourism office in Lomon, Paykek."
+        },
+        {
+          "icon": "car",
+          "title": "By hired jeepney",
+          "subtitle": "about 2 hours",
+          "detail": "Groups often rent a jeepney for the day from Baguio, which makes the hops between Sagubo, Balakbak and Taba-ao much easier."
+        }
+      ],
+      "footer": "From Lomon, local jeepneys run to Sagubo and other barangays, and the tourism office can help arrange rides."
+    },
+    "local_tip": "Contact the tourism office in Lomon a few days ahead, since guides are limited and the office can bundle Badi Falls with a cave or the river into one trip.",
+    "faq": [
+      {
+        "question": "How do I get to Badi Falls?",
+        "answer": "Take a jeepney from Dangwa Terminal in Baguio to the tourism office in Lomon, Paykek, then a local jeepney to Barangay Sagubo for guides and orientation. The hike starts from the Ampongot road and takes about an hour or a little more down, and 2 hours back up."
+      },
+      {
+        "question": "Do I need a guide in Kapangan?",
+        "answer": "Yes. Register at the municipal tourism office and take an accredited local guide, especially for Badi Falls and the caves."
+      },
+      {
+        "question": "Is Badi Falls suitable for kids?",
+        "answer": "Not for small children. The trail is steep with loose soil in parts and the climb back takes about 2 hours, though older kids who hike regularly can manage it with a guide."
+      },
+      {
+        "question": "How many days do I need in Kapangan?",
+        "answer": "One long day covers Badi Falls. Stay two days, camping in Sagubo, if you also want the caves, the Amburayan River and the rice terraces."
+      }
+    ],
+    "tags": ["Waterfalls", "Caves", "River swimming", "Rice terraces", "Guided treks"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kapangan",
+      "https://transitpinas.com/unveiling-kapangans-hidden-gem-badi-falls-benguet/",
+      "https://www.sunstar.com.ph/baguio/local-news/kapangan-to-showcase-tourism-sites-culture",
+      "https://www.sunstar.com.ph/baguio/local-news/kapangan-prepares-for-tourism-boom",
+      "https://travelfeed.com/@leeart/amburayan-river-and-rice-terraces-found-in-kapangan-benguet",
+      "https://ati2.da.gov.ph/ati-car/content/node/450"
+    ]
+  },
+  {
+    "psgc": "141109000",
+    "town": "Kibungan",
+    "province": "Benguet",
+    "thin": false,
+    "lede": "Kibungan is a highland town in northwestern Benguet of deep ravines, bare rock walls and pine ridges, with Kankanaey villages linked by footpaths. Hikers come for the multi-day Kibungan Circuit over Mount Tagpaya, Mount Oten and Mount Tagpew, and for the rice terraces of Tanap and Palina.",
+    "summary": [
+      "The poblacion is about 67 km from Baguio on a winding mountain road, roughly 3 to 4 hours by bus or hired jeepney.",
+      "Coordinate with the municipal tourism office for guides, and ask about road conditions, since landslides can close the road.",
+      "The full Kibungan Circuit is a hard 2 to 3 day trek; a shorter overnight loop returns past Lungsad Falls.",
+      "The rice terraces turn gold around the June and December harvests.",
+      "Barangay Madaymen can drop to freezing in the coldest months, so pack real cold-weather layers."
+    ],
+    "why": "Kibungan has some of the most rugged trekking in Benguet: pine ridges, mossy forest, sheer cliffs and village trails between rice terraces, with views to La Union and the West Philippine Sea on clear days. Many of its trails are footpaths that villagers still use every day.",
+    "when": "December to April is the best window for the circuit, with drier trails and clearer summits, and December and June are when the Palina terraces turn gold. The rainy months bring leeches and landslides on the road, but also seasonal waterfalls down the Tacadang cliffs.",
+    "where_to_base": "Trekkers usually spend the night before the climb in the poblacion and camp on the mountain. Inns are scarce, so arrange lodging through the municipal tourism office before going.",
+    "who": "Experienced hikers comfortable with long climbs, steep drops and simple village lodging.",
+    "spots": [
+      {
+        "name": "Kibungan Circuit (Mount Tagpaya, Mount Oten and Mount Tagpew)",
+        "type": "mountain",
+        "desc": "A loop trek from Sitio Tanap in the poblacion that climbs Mount Tagpaya (about 1,820 m), then continues to Mount Oten (about 1,875 m) and Mount Tagpew (about 2,105 m), which sits on the border with Bakun. The trail crosses pine ridges, mossy forest and rice terraces, and the summits look out to Bakun's peaks, Mount Ugo and Mount Santo Tomas. Mount Oten takes its name from the wild berry shrubs that grow on it.",
+        "tip": "Plan 2 to 3 days with a guide and porter arranged through the tourism office, and expect leeches in wet weather.",
+        "photo_query": "Mount Tagpew Kibungan Benguet"
+      },
+      {
+        "name": "Lungsad Falls",
+        "type": "waterfall",
+        "desc": "A waterfall in a deep ravine below the poblacion, about 1 to 2 hours on foot from the Kibungan municipal gym. The shorter, overnight version of the Kibungan Circuit returns to Tanap along this trail.",
+        "tip": "Go with a local guide and turn back if it has rained hard, since the ravine trail gets slippery.",
+        "photo_query": "Lungsad Falls Kibungan"
+      },
+      {
+        "name": "Palina Rice Terraces and Mount Kilkili",
+        "type": "farm",
+        "desc": "Terraces at the foot of Mount Kilkili, a cone-shaped peak in Barangay Palina believed to be an old volcano. Palina is the town's rice granary, and the paddies turn golden around December and June.",
+        "tip": "Mount Kilkili is visible from the road; locals camp on a plateau on one side, so ask in Palina before pitching a tent.",
+        "photo_query": "Palina Rice Terraces Kibungan"
+      },
+      {
+        "name": "Tanap Rice Terraces",
+        "type": "farm",
+        "desc": "Rice terraces in Sitio Tanap, Poblacion, near the Tanap River and at the start of the Kibungan Circuit. Climbers pass through them in the first hours of the trek.",
+        "tip": "Walk them early in the morning before starting the climb, and stay on the dikes.",
+        "photo_query": "Tanap Rice Terraces Kibungan"
+      },
+      {
+        "name": "Les-eng Rice Terraces",
+        "type": "farm",
+        "desc": "Remote terraces in Barangay Tacadang, reached only after a hike of about 6 hours through pine forest.",
+        "tip": "Treat it as an overnight trip with a guide, and carry enough food and water for the long walk in.",
+        "photo_query": "Les-eng Rice Terraces Tacadang Kibungan"
+      },
+      {
+        "name": "Tacadang Rock Walls",
+        "type": "viewpoint",
+        "desc": "Sheer, bare cliffs and rock formations dominate Barangay Tacadang, the landscape behind the town's old Switzerland of Benguet nickname. In the rainy months, waterfalls pour down the walls, some said to be hundreds of meters tall.",
+        "tip": "Go only with a guide, since some village paths here are cut into near-vertical rock with long drops.",
+        "photo_query": "Tacadang Kibungan cliffs"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Sayote",
+        "desc": "Barangays Sagpat and Lubo grow so much sayote (chayote) that locals call it the hanging gold."
+      },
+      {
+        "name": "Pinikpikan",
+        "desc": "The highland chicken soup, cooked in Kibungan homes with sayote and etag, the salt-cured pork of the Cordillera."
+      }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "Named for gongs, or for monkeys",
+      "body": "Kibungan was once dense forest, settled by families from Mankayan, Buguias and Bakun who moved south and by hunters who stayed. One local story says an American visitor named the place after the kibong-kibong rhythm of gongs echoing off the cliffs during cañao feasts; older residents say the name comes from kibong, a monkey that lived in the forest.\n\nThe town's rock walls earned it the tag Switzerland of Benguet, which it dropped in 2007 because the name suggested snowy peaks rather than the ecotourism it wanted to promote. Kibungan has seven barangays, and farming remains its main work, alongside weaving and basketry.",
+      "source": "https://kibunganpride.yolasite.com/"
+    },
+    "getting_there": {
+      "intro": "Kibungan is about 67 km northwest of Baguio, reached through La Trinidad and Kapangan on the Acop-Kapangan-Kibungan road.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Dangwa Terminal",
+          "subtitle": "about 3 to 4 hours",
+          "detail": "Buses bound for Kibungan leave Dangwa Terminal behind Baguio Center Mall several times a day, starting early in the morning."
+        },
+        {
+          "icon": "car",
+          "title": "By hired jeepney",
+          "subtitle": "about 4 hours",
+          "detail": "Hiking groups usually rent a jeepney from Baguio before dawn to reach the poblacion in time to register and start walking."
+        }
+      ],
+      "footer": "Inside Kibungan many sitios, especially in Tacadang, are reached only on foot."
+    },
+    "local_tip": "Check road conditions with the tourism office the day before; in the wet months a landslide can add hours to the trip or stop you halfway.",
+    "faq": [
+      {
+        "question": "How hard is the Kibungan Circuit?",
+        "answer": "It is a major climb. The overnight version goes up Mount Tagpaya and back past Lungsad Falls, while the full loop over Mount Oten and Mount Tagpew takes 2 to 3 days on steep, sometimes exposed trails."
+      },
+      {
+        "question": "Where do I stay in Kibungan?",
+        "answer": "Arrange a place in the poblacion through the municipal tourism office, since inns are scarce, then camp on the mountain during the trek."
+      },
+      {
+        "question": "When are the Kibungan rice terraces golden?",
+        "answer": "Around December and June, near harvest time. The Palina terraces below Mount Kilkili are the best known."
+      },
+      {
+        "question": "How do I get to Kibungan from Baguio?",
+        "answer": "Take a Kibungan-bound bus from Dangwa Terminal, about 3 to 4 hours, or hire a jeepney with your group."
+      }
+    ],
+    "tags": ["Mountain treks", "Rice terraces", "Waterfalls", "Cliffs", "Kankanaey villages"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kibungan",
+      "https://www.pinoymountaineer.com/?p=573",
+      "https://lifestyle.inquirer.net/?p=160849",
+      "https://lifestyle.inquirer.net/160930/getting-there-mt-tagpew/",
+      "https://kibunganpride.yolasite.com/",
+      "https://fredamesa.blogspot.com/2020/03/the-rocky-wall-of-beauties-kibungan.html"
+    ]
+  },
+  {
+    "psgc": "141110000",
+    "town": "La Trinidad",
+    "province": "Benguet",
+    "thin": false,
+    "lede": "La Trinidad is Benguet's capital, a farming valley just north of Baguio that grows most of the country's strawberries and much of its cut flowers. Come for the strawberry fields, the painted hillside homes of StoBoSa, and short hikes up Mount Yangbew and Mount Kalugong for views over the valley.",
+    "summary": [
+      "The valley floor sits at about 1,300 metres, so mornings and nights are cool all year.",
+      "Jeepneys and taxis from Baguio reach the strawberry farm in under an hour, depending on traffic.",
+      "Strawberry season runs roughly from December to May; the Strawberry Festival fills the month of March.",
+      "Benguet's Adivay Festival, the provincial founding anniversary, is held in La Trinidad in November.",
+      "The Tawang hills offer two easy summits, Mount Yangbew and Mount Kalugong, that link up in one morning."
+    ],
+    "why": "La Trinidad shows where Baguio's strawberries, vegetables and roses actually come from, and its farms, flower gardens and trading post are all a short ride apart. Add a sunrise hike in Tawang and a look at the StoBoSa murals, and you have a full day close to Baguio.",
+    "when": "Go between December and May for strawberries and drier trails, and visit the farm on a weekday morning to avoid the crowds. March is festival month with heavier traffic, while June to October brings rain and fog.",
+    "where_to_base": "Most visitors stay in Baguio and come over by jeepney or taxi, since the two towns run into each other. Mount Kalugong Eco-Park has cabins for a quieter night above the valley.",
+    "who": "Families, farm and food lovers, and casual hikers who want short trails with wide views.",
+    "spots": [
+      {
+        "name": "La Trinidad Strawberry Farm",
+        "type": "farm",
+        "desc": "The strawberry fields at the center of the valley belong to Benguet State University, which rents plots to farmers who grow mostly the Sweet Charlie variety. In season, visitors pick their own berries, and stalls outside sell fresh fruit, jam, ice cream, wine and strawberry taho.",
+        "tip": "Come early on a weekday; buying from the stalls outside is often cheaper than picking your own, especially late in the season.",
+        "photo_query": "La Trinidad Strawberry Farm Benguet"
+      },
+      {
+        "name": "Colors of StoBoSa",
+        "type": "landmark",
+        "desc": "About 150 to 200 hillside houses in the sitios of Stonehill, Botiwtiw and Sadjap in Barangay Balili, painted in 2016 with sunflowers, rainbows and abstract designs. Artists from the Tam-awan group designed it, inspired by Brazil's favela murals, and some 520 residents and volunteers did the painting.",
+        "tip": "Look up at the hillside as you pass through Balili, about 3 km from Baguio, and go in the morning when the light falls on the houses.",
+        "photo_query": "StoBoSa Hillside Homes Artwork La Trinidad"
+      },
+      {
+        "name": "Mount Yangbew",
+        "type": "mountain",
+        "desc": "La Trinidad's highest mountain at about 1,648 m, a broad grassy summit in Barangay Tawang dotted with limestone outcrops. On clear mornings it looks over Baguio, Mount Santo Tomas and the La Trinidad Valley, and a boat-shaped wooden deck called the Yangboat and a small café were added in 2025.",
+        "tip": "The trail from the Tawang roadside jump-off is easy, paved at first and then dirt; pay the small fee at the registration hut and go at sunrise for a chance at a sea of clouds.",
+        "photo_query": "Mount Yangbew La Trinidad Benguet"
+      },
+      {
+        "name": "Mount Kalugong Eco-Park",
+        "type": "viewpoint",
+        "desc": "A family-run park on a 14-hectare hilltop in Tawang, named after a hat-shaped rock (kalugong means hat). Limestone formations, pine-shaded picnic grounds, Igorot huts and cabins sit at the top, looking down on the strawberry fields, and its café brews Benguet Arabica.",
+        "tip": "Combine it with Mount Yangbew: a steep road behind the Tawang barangay hall leads up to Kalugong, and the old-tire steps near the entrance are the easiest way to the rocky viewpoint.",
+        "photo_query": "Mount Kalugong La Trinidad"
+      },
+      {
+        "name": "Mount Costa",
+        "type": "park",
+        "desc": "A 6-hectare private garden park in Lamtang, Barangay Puguis, named after Col. Voltaire and Cleotilde Acosta. Some 24 themed gardens, including a mirror garden, a maze and a musical garden, are linked by about 5.5 km of paths under pine trees.",
+        "tip": "Allow two to three hours and wear walking shoes; a taxi from Baguio takes about 20 minutes.",
+        "photo_query": "Mount Costa La Trinidad Benguet"
+      },
+      {
+        "name": "La Trinidad Vegetable Trading Post",
+        "type": "market",
+        "desc": "The wholesale hub where Benguet farmers sell lettuce, carrots, cabbage, celery and other highland vegetables to traders from other provinces. It is a working market rather than a tourist stop, and the best place to see the scale of the province's vegetable trade.",
+        "tip": "Go before 7 am for the freshest produce and the most activity, and keep out of the way of the porters.",
+        "photo_query": "La Trinidad Vegetable Trading Post"
+      },
+      {
+        "name": "Bahong Rose Gardens",
+        "type": "farm",
+        "desc": "Barangay Bahong's flower farms are behind La Trinidad's title of Rose Capital of the Philippines, and they also grow carnations, chrysanthemums and hydrangeas. Visitors walk the flower fields and buy blooms straight from growers.",
+        "tip": "Go in the morning, ask before entering a plot, and buy your flowers last so they stay fresh.",
+        "photo_query": "Bahong rose farm La Trinidad"
+      },
+      {
+        "name": "Benguet State University Museum and heritage buildings",
+        "type": "heritage",
+        "desc": "BSU began as a farm school in 1916, and its campus keeps several American-era and post-war buildings; the school received a National Historical Commission marker in 2016. The museum fills the 1920s Principal's Cottage with archival photos of the school, and a World War II Willys jeep stands out front.",
+        "tip": "Visit on a weekday when campus offices are open, and follow the history markers placed around the grounds.",
+        "photo_query": "Benguet State University Museum La Trinidad"
+      },
+      {
+        "name": "Benguet Provincial Capitol",
+        "type": "viewpoint",
+        "desc": "Completed in 1973, the Capitol stands on a promontory above the valley, at the bend where the Halsema Highway turns north toward the upland towns. Its grounds look out over the whole of La Trinidad's fields and rooftops.",
+        "tip": "It is a working government center, so drop by during office hours, dress neatly and keep the visit short.",
+        "photo_query": "Benguet Provincial Capitol La Trinidad"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Strawberries and strawberry products",
+        "desc": "La Trinidad's valley farms supply most of the country's strawberries, sold fresh or as jam, ice cream, wine and strawberry taho.",
+        "where": "Stalls outside the La Trinidad Strawberry Farm"
+      },
+      {
+        "name": "Highland vegetables",
+        "desc": "Lettuce, carrots, cabbage, celery and other salad vegetables from Benguet farms pass through the town's trading post on the way to Manila.",
+        "where": "La Trinidad Vegetable Trading Post, early morning"
+      },
+      {
+        "name": "Benguet Arabica coffee",
+        "desc": "High-altitude Arabica from the Benguet hills, brewed at a hilltop café above the valley.",
+        "where": "Mount Kalugong's café"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Strawberry Festival",
+        "when": "March",
+        "desc": "Held since 1981 to honor the valley's strawberry farms, with a street dance and float parade, a giant strawberry cake and a shortcake fest at the municipal gym. In 2004 the town set a Guinness record for the largest strawberry shortcake."
+      },
+      {
+        "name": "Adivay Festival",
+        "when": "November",
+        "desc": "Benguet's provincial founding anniversary festival, held in the capital. Delegations from all 13 towns parade from the Capitol to the Wangal sports complex for a grand cañao with native pig catching and the tayaw dance."
+      }
+    ],
+    "history": {
+      "heading": "From Valle de Benguet to La Trinidad",
+      "body": "The valley was first called Benguet, settled by Ibaloi migrants from Tinek who traded gold with the lowland towns. Spanish expeditions came looking for that gold in the 1620s, and by 1846 the valley was the seat of the Spanish district of Benguet. On April 21, 1874, Commandant Manuel Scheidnagel renamed it Valle de La Trinidad, probably after three hills above the old church that suggested the Holy Trinity, though a popular story credits the wife of the earlier commandant Galvey.\n\nIn July 1898, revolutionary forces under the Ibaloi chieftain Juan Cariño and Pedro Paterno took the town, and La Trinidad became the capital of the new province. The Americans made it a township in 1900, moved the provincial seat to Baguio in 1901 and returned it in 1909, and La Trinidad became a full municipality on June 16, 1950.",
+      "source": "https://en.wikipedia.org/wiki/La_Trinidad,_Benguet"
+    },
+    "getting_there": {
+      "intro": "La Trinidad borders Baguio to the north, so most visitors arrive from Baguio, which buses reach from Manila in about 4 to 6 hours.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney from Baguio",
+          "subtitle": "about 20 to 45 minutes",
+          "detail": "La Trinidad jeepneys leave from downtown Baguio and run up the Halsema Highway past Balili, the strawberry farm and the town center."
+        },
+        {
+          "icon": "car",
+          "title": "By taxi from Baguio",
+          "subtitle": "about 20 minutes to 1 hour",
+          "detail": "Taxis are the easiest way to the Tawang trailheads, Mount Costa in Puguis and the Bahong flower farms, which sit off the main road."
+        }
+      ],
+      "footer": "Jeepneys cover the valley floor; for Tawang, Puguis and Bahong, a taxi saves a lot of waiting."
+    },
+    "local_tip": "Do Mount Yangbew at sunrise, walk the back road from the Tawang barangay hall up to Mount Kalugong for coffee, then reach the strawberry farm before the late-morning crowd.",
+    "faq": [
+      {
+        "question": "What is La Trinidad, Benguet known for?",
+        "answer": "Strawberries, cut flowers and vegetables. It supplies most of the country's strawberries, calls itself the Rose Capital of the Philippines, and runs the province's main vegetable trading post."
+      },
+      {
+        "question": "When is strawberry season in La Trinidad?",
+        "answer": "Roughly December to May. March is the busiest month because of the Strawberry Festival."
+      },
+      {
+        "question": "How do I get from Baguio to the La Trinidad Strawberry Farm?",
+        "answer": "Take a La Trinidad jeepney from downtown Baguio or a taxi. The ride takes under an hour, depending on traffic on the Halsema Highway."
+      },
+      {
+        "question": "Is Mount Yangbew hard to climb?",
+        "answer": "No. It is a short, easy trail from the Tawang roadside, paved at first, with a small fee paid at the registration hut. Families and first-time hikers do it often."
+      }
+    ],
+    "tags": ["Strawberries", "Flower farms", "Easy hikes", "Street art", "Farm visits"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/La_Trinidad,_Benguet",
+      "https://en.wikipedia.org/wiki/StoBoSa_Hillside_Homes_Artwork",
+      "https://newsinfo.inquirer.net/2045785/benguet-town-celebrates-sweet-bounty-of-strawberries",
+      "https://amiananbalitangayon.com/la-trinidads-strawberry-festival-community-culture-and-cake",
+      "https://amiananbalitangayon.com/benguets-mt-yangbew-gets-scenic-upgrades",
+      "https://www.ironwulf.net/2020/08/chill-hike-at-mt-yangbew-to-mt-kalugong.html",
+      "https://www.sunstar.com.ph/more-articles/la-trinidads-best-kept-secret",
+      "https://www.sunstar.com.ph/baguio/lifestyle/mount-costa-the-newest-place-to-visit",
+      "https://tribune.net.ph/2026/03/02/la-trinidads-quiet-treasures-exploring-some-of-the-built-heritage-of-benguets-capital",
+      "https://trip101.com/article/best-things-to-do-in-la-trinidad-philippines",
+      "https://philstar.com/nation/2023/11/23/2313705/benguet-celebrates-founding-anniversary-grand-community-feast-grand-caao"
+    ]
+  },
+  {
+    "psgc": "141111000",
+    "town": "Mankayan",
+    "province": "Benguet",
+    "thin": true,
+    "lede": "Mankayan is the copper and gold mining town at Benguet's northwestern tip, home of the Lepanto mines since the 1930s. Away from the mines it is farm and pine country, and a few travelers make the long trip for sunrise over the vegetable terraces of Sitio Am-am.",
+    "summary": [
+      "About 94 km from Baguio past Abatan in Buguias; the public van to Am-am takes 4 to 5 hours from La Trinidad.",
+      "There are homestays rather than resorts, and Sitio Am-am has no restaurants, so bring food.",
+      "Heavy rain falls from May to September, and fog often covers the view decks.",
+      "Mining is still the main industry, followed by cabbage, potato and carrot farming.",
+      "From about late July, harvest season, visitors can help farmers gather crops and buy produce."
+    ],
+    "why": "Mankayan suits travelers who want highland farm country with almost no other tourists, and a cold sunrise over terraced vegetable fields. Its mining story, from native gold workings to the Lepanto company, runs deeper than most towns in the Cordillera.",
+    "when": "November to April gives the clearest mornings for the view decks, while May to September is the wettest stretch, with fog and landslide risk on the mountain roads. Harvest from about late July is when visitors can join in the fields.",
+    "where_to_base": "Stay at a homestay such as Baangan Escapade in Sitio Am-am, Balili, which sits on a cliff beside a waterfall. Otherwise, base in La Trinidad or Baguio and plan at least one night.",
+    "who": "Self-sufficient travelers, photographers and anyone who prefers quiet farm villages to busy sights.",
+    "spots": [
+      {
+        "name": "Madalipey View Deck",
+        "type": "viewpoint",
+        "desc": "A view deck above Sitio Am-am in Barangay Balili, reached on foot along a farm road past strawberry patches. When the fog lifts it looks out over the terraced farms of Am-am, and it is a sunset spot.",
+        "tip": "Walk out in the late afternoon with a jacket and a light, since fog can roll in fast and cut visibility to nothing.",
+        "photo_query": "Madalipey View Deck Mankayan"
+      },
+      {
+        "name": "Inudey Falls",
+        "type": "waterfall",
+        "desc": "A three-layered waterfall beside the Baangan Escapade homestay in Sitio Am-am, reached by a path along the clifftop.",
+        "tip": "Ask your host to show you the path, and stay off it in heavy rain.",
+        "photo_query": "Inudey Falls Mankayan Benguet"
+      },
+      {
+        "name": "Sitio Am-am vegetable terraces",
+        "type": "farm",
+        "desc": "Terraced fields of broccoli, potato, cabbage and carrots cover the slopes around Am-am and Balili, with pine forest above. The east-facing campsite and view deck behind the Baangan Escapade homestay catch the sunrise over the towns below.",
+        "tip": "Be up before dawn for the sunrise, and ask farmers before walking into their plots.",
+        "photo_query": "Am-am Balili Mankayan vegetable terraces"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Highland vegetables",
+        "desc": "Cabbage, potatoes and carrots are Mankayan's main crops after mining, and Am-am farmers sell produce straight from the fields at harvest time.",
+        "where": "Farms in Sitio Am-am, Balili"
+      },
+      {
+        "name": "Fresh strawberries",
+        "desc": "Small strawberry patches line the farm roads of Am-am, and visitors can taste the harvest on the walk to the view deck.",
+        "where": "Farms near the Madalipey View Deck"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Mankayan Founding Anniversary",
+        "when": "March",
+        "desc": "Marks the town's start as a municipal district in 1913. The 2021 celebration launched paragliding and paramotor flights from the Lepanto airstrip."
+      }
+    ],
+    "history": {
+      "heading": "Copper under the mountain",
+      "body": "The name comes from Nancayan, the Spanish form of the native Nangkayang, roughly high up in the mountain. Long before the Spanish arrived, local communities mined gold with the labon system, and copper was found by the end of the 16th century at Kamangga-an, where the Lepanto mine stands today. In 1856 Tomás Balbas y Castro filed the first Spanish mining claim in the Cordillera here, and a Spanish company worked the copper until 1875.\n\nMankayan became a municipal district in 1913, and the Lepanto Consolidated Mining Company was founded on September 26, 1936. During World War II, Japan's Mitsui ran the Lepanto and Suyoc mines as the Mitsui Mankayan Copper Mines. Lepanto resumed after the war, and Mankayan became a regular municipality on June 16, 1955.",
+      "source": "https://en.wikipedia.org/wiki/Mankayan"
+    },
+    "getting_there": {
+      "intro": "Mankayan is about 94 km north of Baguio, reached on the Halsema Highway through Atok and Buguias.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van from La Trinidad",
+          "subtitle": "about 4 to 5 hours",
+          "detail": "One van a day leaves for Sitio Am-am, Balili, from in front of King's College in La Trinidad, usually around 8:30 am, with stops in Atok and at the Abatan market."
+        },
+        {
+          "icon": "car",
+          "title": "By car on the Halsema Highway",
+          "subtitle": "about 3 to 4 hours from Baguio",
+          "detail": "Drive north on the Halsema Highway to Abatan in Buguias and turn left at the junction for Balili and Am-am."
+        }
+      ],
+      "footer": "Public transport between barangays is limited, so arrange rides through your homestay or hire a local driver."
+    },
+    "local_tip": "Pack food, warm layers and rain gear before you leave La Trinidad, since Am-am has no restaurants and fog can sit on the ridges all day.",
+    "faq": [
+      {
+        "question": "What is Mankayan, Benguet known for?",
+        "answer": "Mining, above all the Lepanto copper and gold mines, and highland vegetables such as cabbage, potatoes and carrots."
+      },
+      {
+        "question": "How do I get to Sitio Am-am?",
+        "answer": "Take the daily van from in front of King's College in La Trinidad, about 4 to 5 hours, or drive the Halsema Highway to Abatan and turn left at the junction."
+      },
+      {
+        "question": "Where can I stay in Mankayan?",
+        "answer": "Homestays such as Baangan Escapade in Sitio Am-am, booked through its Facebook page. There are no restaurants nearby, so bring food or use the homestay kitchen."
+      },
+      {
+        "question": "When is the best time to visit Mankayan?",
+        "answer": "November to April for clear sunrises. From late July you can join the harvest, though that is also the rainy season."
+      }
+    ],
+    "tags": ["Mining history", "Vegetable terraces", "Sunrise views", "Homestays"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mankayan",
+      "https://www.thediarist.ph/the-beautiful-sunrise-and-sunset-of-mankayan-left-undiscovered-by-tourists/",
+      "https://baguioheraldexpressonline.com/?p=58318",
+      "https://manilatimes.net/2020/11/15/news/regions/mankayan-seen-as-new-paragliding-site-in-benguet/796537",
+      "https://benjielayug.com/2011/09/the-halsema-mountain-highway.html"
+    ]
+  },
+  {
+    "psgc": "141112000",
+    "town": "Sablan",
+    "province": "Benguet",
+    "thin": true,
+    "lede": "Sablan is a small farming town on the Naguilian Road between Baguio and La Union, known as Benguet's fruit basket. Most people stop for its roadside fruit stalls, the sunset view deck in Banangan and the long stairway down to To'wing Falls.",
+    "summary": [
+      "About 30 minutes from Baguio, so it works as a half-day trip or a stop on the way to or from La Union.",
+      "Lower and warmer than Baguio, it grows bananas, pineapples, marang, durian, lanzones, rambutan and mangosteen.",
+      "To'wing Falls is a climb of about 488 steps below the road near the municipal hall.",
+      "The Sablan Fruit Festival runs from early August to early September, ending with a fruit float parade."
+    ],
+    "why": "Sablan is an easy break from Baguio: a waterfall a short walk from town, a sunset view deck with a history marker, and tropical fruit that the cooler uplands cannot grow. It fits neatly into a drive down to the La Union coast.",
+    "when": "Stairs to the falls are safest in the dry season, November to April. For fruit, come during the August festival, which falls in the rainy season, so bring rain gear.",
+    "where_to_base": "Stay in Baguio, about 30 minutes up the road, and treat Sablan as a stop on the drive to or from La Union.",
+    "who": "Road trippers, families and fruit lovers who want a short, easy outing.",
+    "spots": [
+      {
+        "name": "To'wing Falls",
+        "type": "waterfall",
+        "desc": "A tiered waterfall in Sitio Towing, Barangay Poblacion, a few hundred meters from the municipal hall. A stairway of about 488 concrete and iron steps leads down to the cascades, where visitors swim; the town reopened it in December 2022 after a two-year pandemic closure.",
+        "tip": "Sign the visitors' logbook at the top, go down in the cool of the morning, and save energy for the long climb back.",
+        "photo_query": "Towing Falls Sablan Benguet"
+      },
+      {
+        "name": "Banangan View Deck",
+        "type": "viewpoint",
+        "desc": "A roadside view deck on the Naguilian Road in Barangay Banangan, marked by a red torii and a historical marker. The marker tells of a Spanish-era horse trail, a Japanese garrison that watched the coast from here in World War II, and the road the Americans opened in 1911.",
+        "tip": "Arrive before sunset on a clear day for the view toward the West Philippine Sea; there are toilets and food stalls.",
+        "photo_query": "Banangan View Deck Sablan"
+      },
+      {
+        "name": "Naguilian Road fruit stalls",
+        "type": "market",
+        "desc": "Stalls along the Naguilian Road sell Sablan's bananas, pineapples and seasonal tropical fruit along with souvenirs. It is a regular stop for cars heading down to La Union.",
+        "tip": "Ask which fruits were grown in Sablan itself, since the stock changes with the season.",
+        "photo_query": "Sablan Benguet fruit stalls Naguilian Road"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Sablan bananas and pineapples",
+        "desc": "The crops that first made Sablan the fruit basket of Benguet, sold fresh along the highway.",
+        "where": "Roadside stalls on the Naguilian Road"
+      },
+      {
+        "name": "Tropical fruits",
+        "desc": "Marang, durian, lanzones, rambutan and mangosteen now come from Sablan's farms too, and fill the floats of the Fruit Festival."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Sablan Fruit Festival",
+        "when": "Early August to early September",
+        "desc": "A month-long festival with an inter-barangay agri-trade fair and a fruit float parade, where the eight barangays decorate their floats with fruit instead of flowers."
+      }
+    ],
+    "history": {
+      "heading": "A town named after a tree",
+      "body": "Sablan takes its name from sabdang, a tree that once grew widely in the area. It was made a municipal district on July 1, 1927, under Executive Order No. 61 signed by Governor General Leonard Wood.\n\nThe marker at the Banangan view deck recalls older layers. A Spanish-era horse trail from Santo Domingo through Naguilian to La Trinidad crossed these slopes, the Americans declared a one-way road open on October 20, 1911, with telephones to signal cars in the fog, and in World War II the Japanese kept a garrison at Banangan to watch the sea.",
+      "source": "https://en.wikipedia.org/wiki/Sablan,_Benguet"
+    },
+    "getting_there": {
+      "intro": "Sablan sits on the Naguilian Road between Baguio and Bauang, La Union, about 30 minutes from Baguio.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Baguio",
+          "subtitle": "about 30 minutes",
+          "detail": "Buses from Baguio bound for La Union, Candon, Abra and Laoag use the Naguilian Road; ask to get off in Sablan town proper."
+        },
+        {
+          "icon": "car",
+          "title": "By car on the Naguilian Road",
+          "subtitle": "about 30 minutes from Baguio",
+          "detail": "Drive down the Naguilian Road; the Banangan view deck and the fruit stalls are along the way."
+        }
+      ],
+      "footer": "To'wing Falls is a 10 to 15 minute walk west of the town center along the highway."
+    },
+    "local_tip": "Do the falls in the morning while it is cool, buy fruit at midday, and end at the Banangan view deck for sunset.",
+    "faq": [
+      {
+        "question": "How far is Sablan from Baguio?",
+        "answer": "About 30 minutes down the Naguilian Road by bus or car."
+      },
+      {
+        "question": "How do I get to To'wing Falls?",
+        "answer": "Walk 10 to 15 minutes west of the town proper along the highway, then go down about 488 steps to the falls."
+      },
+      {
+        "question": "When is the Sablan Fruit Festival?",
+        "answer": "From early August to early September, with the fruit float parade near the end."
+      },
+      {
+        "question": "Is Sablan worth a stop?",
+        "answer": "Yes, for half a day. The falls, the view deck and the fruit stalls fit easily into a drive between Baguio and La Union."
+      }
+    ],
+    "tags": ["Waterfalls", "Tropical fruit", "View decks", "Road trip stop"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sablan,_Benguet",
+      "https://www.gurupress-cordillera.com/post/to-wing-waterfalls-in-sablan-benguet-reopens-to-public",
+      "https://amiananbalitangayon.com/sablan-mayor-dacumos-bares-development-of-towing-falls",
+      "https://pagnapagna.blogspot.com/2013/12/towing-falls-of-sablan.html",
+      "https://ati2.da.gov.ph/ati-car/content/node/366",
+      "https://travelfeed.com/@leeart/viewdeck-at-banangan-sablan-benguet"
+    ]
+  },
+  {
+    "psgc": "141113000",
+    "town": "Tuba",
+    "province": "Benguet",
+    "thin": false,
+    "lede": "Tuba wraps around the south and west of Baguio, and every main road up to the city passes through it: Kennon Road, the Ben Palispis (Marcos) Highway, Naguilian Road and Asin Road. Visitors come for the BenCab Museum, the woodcarvers and hot springs of Asin Road, and the view of Bridal Veil Falls from Kennon Road.",
+    "summary": [
+      "Known as the Gateway to Baguio, since all four highways from the lowlands cross the town.",
+      "The BenCab Museum and the Asin hot springs are 20 to 45 minutes from downtown Baguio by jeepney or taxi.",
+      "Kennon Road is open to light vehicles only and closes after heavy rain, so check before you drive it.",
+      "Mount Santo Tomas, Mount Cabuyao and the La Presa farm set from the TV series Forevermore sit in a protected watershed closed to tourists since 2015.",
+      "Several small farms take visitors only by arrangement, so message them before going."
+    ],
+    "why": "Tuba gives you Baguio's best art museum, hot springs and mountain roads, away from the city's traffic. The BenCab Museum alone is worth half a day, and the drive down Asin Road passes carvers' shops and old tunnels on the way to the springs.",
+    "when": "The dry months from November to April are best for the hot springs, the farms and the Kennon Road views. From June to October, landslides can shut Kennon Road and fog hides the valleys; the Ava Festival falls in September.",
+    "where_to_base": "Baguio City is the natural base, 20 to 45 minutes from most of Tuba's sights. For a night by the springs, the Asin hot spring resorts in Nangalisan have rooms.",
+    "who": "Art lovers, families on a hot spring day out, and drivers taking the scenic roads up to Baguio.",
+    "spots": [
+      {
+        "name": "BenCab Museum",
+        "type": "museum",
+        "desc": "National Artist Benedicto Cabrera's four-storey museum on Asin Road in Barangay Tadiangan, open since 2009. Galleries hold his own paintings and prints, Cordillera indigenous art, an erotica gallery and works by other Filipino artists, and behind the building are a garden with a pond, a small farm and an eco-trail past Igorot huts.",
+        "tip": "Take the Asin Road jeepney from Kayang Street near Baguio City Hall, about 20 minutes; the museum is closed on Mondays and does not allow outside food or drinks.",
+        "photo_query": "BenCab Museum Tuba Benguet"
+      },
+      {
+        "name": "Ifugao Woodcarvers Village",
+        "type": "market",
+        "desc": "A string of carving workshops and shops along Asin Road, begun after World War II by carvers who moved down from Hungduan and Banaue in Ifugao. They sell figures, furniture and other carved pieces and take custom orders.",
+        "tip": "Stop on the way to or from the BenCab Museum, and ask before photographing carvers at work.",
+        "photo_query": "Asin Road woodcarvers village Tuba"
+      },
+      {
+        "name": "Asin Hot Springs",
+        "type": "spring",
+        "desc": "Natural hot springs in Sitio Asin, Barangay Nangalisan, about 16 to 18 km northwest of Baguio. Resorts such as Palm Grove, Pooten's and Riverview channel the sulfur water into hot pools and tubs beside cool spring-fed swimming pools, and some springs are close to boiling at the source.",
+        "tip": "Allow 30 to 45 minutes from Baguio down Asin Road, which passes two old tunnels first dug for a planned railway, and avoid summer weekends if you want a quiet soak.",
+        "photo_query": "Asin Hot Springs Tuba Benguet"
+      },
+      {
+        "name": "Bridal Veil Falls",
+        "type": "waterfall",
+        "desc": "A tall waterfall on the Bued River in Sitio Taroy, Barangay Camp 1, visible from Kennon Road. It appears on Baguio's city seal although it lies in Tuba, and local residents act as guides for visitors who want a closer look; a hanging bridge crosses the river in front of it.",
+        "tip": "Check that Kennon Road is open before going, and hire a resident guide rather than scrambling down alone.",
+        "photo_query": "Bridal Veil Falls Kennon Road Tuba"
+      },
+      {
+        "name": "Kennon Road",
+        "type": "landmark",
+        "desc": "The zigzag road up the Bued River gorge, opened on January 29, 1905, and named after Col. Lyman Kennon, the army engineer who finished it. It passes the old builders' camps of Camp One, Camp 3 and Camp 4 and Barangay Twin Peaks, and the Lion's Head carving marks the boundary with Baguio.",
+        "tip": "It is open to light vehicles only and closes after heavy rain, so drive it on a dry-season morning and check the DPWH advisory first.",
+        "photo_query": "Kennon Road Tuba Benguet"
+      },
+      {
+        "name": "Tadiangan Strawberry Farm",
+        "type": "farm",
+        "desc": "A small family strawberry farm in pine-covered hills a short uphill walk from the BenCab Museum, growing the sweet Sweet Charlie and the larger Winter Dawn. It is far quieter than the La Trinidad farm, with vegetable plots and a cold stream around it.",
+        "tip": "The farm grows strawberries in the cooler first half of the year; message the owners before going, and wear shoes with grip since the dirt path gets slippery.",
+        "photo_query": "Tadiangan strawberry farm Tuba"
+      },
+      {
+        "name": "Pan-Ay Ayaman Playground",
+        "type": "other",
+        "desc": "An outdoor activity park at Km 15 of the Ben Palispis Highway in Barangay Taloy Norte, with guided ATV loops, 4x4 rides and mountain-bike trails through forest and fruit trees. The ATV trail is muddy and rutted, closer to real off-road riding than a park ride.",
+        "tip": "It is open daily except Tuesdays and about 40 minutes by car from Baguio; bring a change of clothes for the mud.",
+        "photo_query": "Pan-Ay Ayaman Playground Tuba"
+      },
+      {
+        "name": "Begis rose and mushroom farms",
+        "type": "farm",
+        "desc": "Two small family farms in Begis, Barangay Poblacion, near the Badiwan Viaduct: a white rose farm and the San-Agi oyster mushroom farm, which shows how mushrooms are grown and sells mushroom chips.",
+        "tip": "Arrange the visit with the owners ahead of time; both are a short walk from the roadside café Tan-aw sa Alang.",
+        "photo_query": "Badiwan Viaduct Tuba Benguet"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Ava (taro)",
+        "desc": "Taro, called ava locally, is the crop Tuba chose to celebrate with its yearly Ava Festival."
+      },
+      {
+        "name": "Kinuday and pinuneg",
+        "desc": "Ibaloi smoked pork and blood sausage, Benguet staples served at Cordilleran restaurants along the Ben Palispis Highway.",
+        "where": "Farmer's Daughter Café, Tuba branch, Ben Palispis Highway"
+      },
+      {
+        "name": "Benguet Arabica with balikutsa",
+        "desc": "Highland coffee served with balikutsa, a pulled sugarcane candy, at a café shaped like a Cordillera rice granary.",
+        "where": "Tan-aw sa Alang café near the Badiwan Viaduct"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Ava Festival",
+        "when": "September",
+        "desc": "Tuba's agri-tourism festival, named after ava, the local word for taro, with farm, culture and tourism activities and a search for Mr. and Ms. Tuba."
+      }
+    ],
+    "history": {
+      "heading": "From Twin Peaks to Tuba",
+      "body": "Elders say the Ibaloi lived here long before the Spanish came looking for gold in 1624. The name is said to come from tuva, a way of fishing with the powdered fruit of the saligao shrub, which an old farmer grew on the hill where the poblacion now stands.\n\nIn the early American years Tuba was part of the Baguio township. When Baguio became a chartered city on September 1, 1909, the barrios outside it formed the township of Twin Peaks, and on December 11, 1911, Executive Order No. 77 replaced Twin Peaks with the township of Tuba. Kennon Road already ran through its gorges, and on June 25, 1963, Tuba became a regular municipality.",
+      "source": "https://www.tuba.gov.ph/our-municipality/history-2/"
+    },
+    "getting_there": {
+      "intro": "Tuba lies between Baguio and the lowlands of La Union and Pangasinan, so every road up to the city passes through it.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 4 to 6 hours",
+          "detail": "Victory Liner, Genesis and Solid North buses to Baguio climb the Ben Palispis Highway through Tuba; ask to get off in Tuba for the highway farms and cafés."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney down Asin Road",
+          "subtitle": "about 20 to 45 minutes",
+          "detail": "Asin Road jeepneys leave from Kayang Street near Baguio City Hall and pass the BenCab Museum and the woodcarvers on the way to the hot springs."
+        },
+        {
+          "icon": "car",
+          "title": "By car on Kennon Road",
+          "subtitle": "light vehicles only",
+          "detail": "The old zigzag road climbs the Bued River gorge past Bridal Veil Falls. It reopened to light vehicles in 2025 but closes after heavy rain."
+        }
+      ],
+      "footer": "Taxis and ride-hailing cars from Baguio are the easiest way between Tuba's scattered sights."
+    },
+    "local_tip": "Pair the BenCab Museum with lunch on Asin Road and a soak at the springs in the afternoon, and remember the museum is closed on Mondays.",
+    "faq": [
+      {
+        "question": "Is the BenCab Museum in Baguio or Tuba?",
+        "answer": "It is in Tuba, on Asin Road in Barangay Tadiangan, though most people visit from Baguio. The Asin Road jeepney from Kayang Street takes about 20 minutes."
+      },
+      {
+        "question": "Can I visit La Presa or Mount Santo Tomas?",
+        "answer": "No. The Mount Santo Tomas forest reserve, including La Presa and Mount Cabuyao, is a protected watershed that has been closed to tourists since 2015, and forest guards turn visitors back."
+      },
+      {
+        "question": "Is Kennon Road open?",
+        "answer": "As of 2026 it is open to light vehicles only and still closes after heavy rain. Check the DPWH Cordillera advisory before you go."
+      },
+      {
+        "question": "How far are the Asin hot springs from Baguio?",
+        "answer": "About 16 to 18 km, or 30 to 45 minutes down Asin Road by jeepney or taxi."
+      },
+      {
+        "question": "What can families do in Tuba?",
+        "answer": "Spend a morning at the BenCab Museum and its garden, then swim at an Asin hot spring resort. Older kids also enjoy the ATV trails at Pan-Ay Ayaman Playground."
+      }
+    ],
+    "tags": ["Art museum", "Hot springs", "Scenic roads", "Waterfalls", "Farm visits"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tuba,_Benguet",
+      "https://www.tuba.gov.ph/our-municipality/history-2/",
+      "https://www.tuba.gov.ph/tuba-to-celebrate-7th-ava-festival/",
+      "https://en.wikipedia.org/wiki/BenCab_Museum",
+      "https://thepinaysolobackpacker.com/tuba-benguet-tourist-spots/",
+      "https://www.sunstar.com.ph/baguio/feature/tuba-a-road-leading-to-arts-and-culture",
+      "https://www.bulatlat.com/2008/04/12/asins-natural-hot-springs/",
+      "https://en.wikipedia.org/wiki/Asin_Road",
+      "https://en.wikipedia.org/wiki/Kennon_Road",
+      "https://en.wikipedia.org/wiki/Bridal_Veil_Falls_(Benguet)",
+      "https://en.wikipedia.org/wiki/Mount_Cabuyao",
+      "https://mb.com.ph/2025/08/29/kennon-road-reopens-to-light-vehicles-dpwh-urges-caution",
+      "https://mb.com.ph/2026/02/27/dpwh-keeps-cordillera-roads-open-urges-caution-amid-safety-measures",
+      "https://ptvnews.ph/?p=107936"
+    ]
+  },
+  {
+    "psgc": "141114000",
+    "town": "Tublay",
+    "province": "Benguet",
+    "thin": false,
+    "lede": "Tublay is a small upland town next to La Trinidad, with lemon and strawberry farms in Ambassador and a cluster of falls, caves and a hot spring in Tuel and Ambongdolan. Bayokbok Falls, a three-tiered cascade with deep green pools, is the best-known stop.",
+    "summary": [
+      "Barangay Tuel, home of Bayokbok Falls and a small hot spring, is about 1 to 1.5 hours from Baguio.",
+      "Bayokbok Falls and the Ambongdolan caves close after heavy rain and for much of the rainy season.",
+      "Barangays run their own sites, with a small entrance fee, lifeguards at the falls and assigned local guides.",
+      "Farms in Ambassador grow lemons and strawberries; message them before visiting.",
+      "Tublay's founding anniversary on November 22 now comes with the Siged Festival."
+    ],
+    "why": "Tublay packs swimming holes, caves, a ridge hike and farm visits into a town most people only pass on the way up the Halsema Highway. It is close enough to La Trinidad for a day trip, and its falls and caves feel far from the city.",
+    "when": "Come between November and May, when the falls and caves are open and the water is clear, and strawberries are in season from about December. Sites are often suspended during the June to October rains.",
+    "where_to_base": "Base in La Trinidad or Baguio and come for the day, or stay overnight at the Abong ni Tombilao cultural hub and campsite in Ba-ayan.",
+    "who": "Swimmers, cavers and day trippers from Baguio who like rough natural sites more than developed parks.",
+    "spots": [
+      {
+        "name": "Bayokbok Falls",
+        "type": "waterfall",
+        "desc": "A three-tiered waterfall in Barangay Tuel that slides into deep, emerald-green pools ringed by bare rock, often called a mini-Palawan. Reaching the third tier means climbing past the first two. The barangay runs the site, with lifeguards and life vests on hand.",
+        "tip": "Register at the Tuhok Bridge, follow the assigned guide on the 10 to 15 minute walk, and arrive by early afternoon, since entry closes around 4 pm.",
+        "photo_query": "Bayokbok Falls Tublay Benguet"
+      },
+      {
+        "name": "Tuel Hot Spring and Tuel River",
+        "type": "spring",
+        "desc": "A small hot spring beside the Tuel River, a 10 to 15 minute walk from Bayokbok Falls and popular with families from La Trinidad and Baguio. Upstream, the river has natural pools, white rock formations and small cascades.",
+        "tip": "Soak after the falls, then cool off in the river pools, staying out of the water if it rose after rain.",
+        "photo_query": "Tuel Tublay hot spring river"
+      },
+      {
+        "name": "Bengaongao Cave",
+        "type": "cave",
+        "desc": "A cave in Barangay Ambongdolan with a huge, boulder-strewn mouth that opens like a cathedral dome. Inside, stalactites and stalagmites form pillars, spires and shapes locals compare to rice terraces.",
+        "tip": "Hire a guide in Ambongdolan and skip it after heavy rain, when the town closes its caves.",
+        "photo_query": "Bengaongao Cave Tublay"
+      },
+      {
+        "name": "Paterno Cave and Kettong Falls",
+        "type": "cave",
+        "desc": "A drier cave within walking distance of Bengaongao, entered through a tight squeeze; its best-known formation looks like an elephant's trunk, and locals say General Paterno hid here from the Americans. Below, Kettong Falls spills from an opening of Bengaongao Cave into a very deep, cold pool, and nearly dries up in summer.",
+        "tip": "Wear clothes you do not mind muddying for the squeeze, and swim at Kettong only if you are confident in deep water.",
+        "photo_query": "Paterno Cave Tublay Benguet"
+      },
+      {
+        "name": "Shamsham Falls",
+        "type": "waterfall",
+        "desc": "A waterfall more than 70 feet high in Barangay Ba-ayan, reached by a hike of at least two hours upriver through forest, past smaller falls with deeper pools. The water lands in a shallow pool where you can stand under the spray.",
+        "tip": "Start early with a local guide and give it most of a day there and back.",
+        "photo_query": "Shamsham Falls Tublay"
+      },
+      {
+        "name": "Mount Pokgong",
+        "type": "mountain",
+        "desc": "A grassy summit shared with Sablan and Kapangan, with views over the surrounding ranges and down to the lowlands and coast of La Union. The trail crosses the Knife Edge, a narrow ridge with views all around, and dense forest still covers parts of the lower slopes.",
+        "tip": "Go with a guide from Ambongdolan, and avoid the Knife Edge in strong wind or rain.",
+        "photo_query": "Mount Pokgong Tublay Benguet"
+      },
+      {
+        "name": "Abong ni Tombilao Cultural Hub",
+        "type": "museum",
+        "desc": "A one-hectare cultural center in Barangay Ba-ayan, opened in 2020 by the Nazarro family and the Benguet Learning Center Foundation with support from the NCCA. Its mini-museum shows Ibaloy gongs, the kayabang basket, rice wine jars and hunting gear, beside a traditional Ibaloy hut of pinewood, reed and cogon.",
+        "tip": "It is a private foundation site, so message ahead before visiting or camping.",
+        "photo_query": "Abong ni Tombilao Tublay"
+      },
+      {
+        "name": "Polig's Berry Farm",
+        "type": "farm",
+        "desc": "A family-run organic farm in Barangay Ambassador that grows strawberries and vegetables, with a café and a giant kettle that has become its photo stop. Ambassador is also known for its lemon plantations.",
+        "tip": "Strawberry picking runs from about December to May; call before going, since opening hours change.",
+        "photo_query": "Polig's Berry Farm Tublay"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Ambassador lemons",
+        "desc": "Lemon plantations in Barangay Ambassador are Tublay's best-known farm product.",
+        "where": "Farms in Barangay Ambassador"
+      },
+      {
+        "name": "Tublay coffee",
+        "desc": "Coffee from Tublay's hills is processed in Barangay Caponga, the town center."
+      },
+      {
+        "name": "Strawberries",
+        "desc": "Farms in Ambassador grow strawberries for pick-your-own visits in the cool months.",
+        "where": "Polig's Berry Farm, Ambassador"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Tublay Founding Anniversary and Siged Festival",
+        "when": "November 22",
+        "desc": "Tublay marks its founding as a township in 1900 with a torch relay through the barangays and a program at the municipal gymnasium. The Siged Festival was launched with the 2023 anniversary."
+      }
+    ],
+    "history": {
+      "heading": "A township since 1900",
+      "body": "Tublay began as a township organized by the American government in November 1900, with Magastino Laruan, a member of Benguet's Cariño family, as its first town president. Older routes cross it too: Barangay Basil keeps part of a historic Spanish trail, and local stories say General Paterno hid in the cave that now carries his name.\n\nFarming has always been the mainstay, from vegetables and strawberries to coffee, cacao, ginger and lemons, helped by the nearby Halsema Highway that carries produce to La Trinidad and Baguio. Ambassador also holds the decommissioned Sto. Niño mines, a reminder of Benguet's mining past.",
+      "source": "https://en.wikipedia.org/wiki/Tublay"
+    },
+    "getting_there": {
+      "intro": "Tublay is about 7 km from La Trinidad, close to the Halsema Highway north of Baguio.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By car or taxi from Baguio",
+          "subtitle": "about 1 to 1.5 hours to Tuel",
+          "detail": "A private car or taxi is the simplest way to reach Bayokbok Falls and the Tuel hot spring, and to hop between barangays."
+        },
+        {
+          "icon": "bus",
+          "title": "By local ride from La Trinidad",
+          "subtitle": "schedules vary",
+          "detail": "Rides to Tuel can be arranged from Km. 6 in La Trinidad; ask locally for the current schedule before you set out."
+        }
+      ],
+      "footer": "Guides for the falls and caves are arranged at each barangay's registration point."
+    },
+    "local_tip": "Bring water shoes and a dry bag; the rocks at Bayokbok are slick, and you will want to try the river pools near the hot spring as well.",
+    "faq": [
+      {
+        "question": "How do I get to Bayokbok Falls?",
+        "answer": "Drive or take a taxi from Baguio to Barangay Tuel, about 1 to 1.5 hours, register at the Tuhok Bridge and walk 10 to 15 minutes with the assigned guide."
+      },
+      {
+        "question": "Is Bayokbok Falls open all year?",
+        "answer": "No. The barangay suspends visits during the rainy season and after heavy rain, so go between November and May and check before leaving."
+      },
+      {
+        "question": "What else can I do in Tublay in one day?",
+        "answer": "Pair Bayokbok Falls with the Tuel hot spring and river pools nearby, or spend the day on the Bengaongao and Paterno caves and Kettong Falls in Ambongdolan."
+      },
+      {
+        "question": "Is Tublay good for kids?",
+        "answer": "The hot spring and shallow river pools suit families. The falls have deep pools, so keep children in life vests, and leave the cave squeezes and the Knife Edge to older kids and adults."
+      }
+    ],
+    "tags": ["Waterfalls", "Caves", "Hot spring", "Farm visits", "Day trip from Baguio"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tublay",
+      "https://www.sunstar.com.ph/baguio/feature/tublay-ilove-partnership-hopes-to-boosts-sites",
+      "https://www.sunstar.com.ph/baguio/local-news/tublay-opens-tourist-spots-for-resident",
+      "https://www.sunstar.com.ph/baguio/local-news/cultural-hub-opens-in-tublay",
+      "https://emycatanesandjillianpacalso.blogspot.com/2020/03/tourists-spot-in-municipality-of-tublay.html",
+      "https://bayokbokfalls.blogspot.com/2026/03/bayokbok-falls.html",
+      "https://baguiocityguide.com/?p=50120"
+    ]
+  }
+]
