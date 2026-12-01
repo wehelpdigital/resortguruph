@@ -63,13 +63,16 @@ class CardDedupe
                 $card = $m[0];
                 $name = preg_match(self::NAME_RE, $card, $nm) ? ($nm[1] !== '' ? $nm[1] : ($nm[2] ?? '')) : '';
                 $key = self::key($name);
+                // "Panagbenga (Flower Festival)" and "Panagbenga Flower Festival" are the same card
+                $full = GuideHtml::nameKey(str_replace(['(', ')'], ' ', html_entity_decode(strip_tags($name), ENT_QUOTES | ENT_HTML5, 'UTF-8')));
                 $href = preg_match('~href="([^"]*)"~', $card, $hm) && !str_contains($hm[1], 'google.com/maps') && !str_contains($hm[1], 'wikipedia') && !str_contains($hm[1], 'tripadvisor') ? rtrim(strtolower(strtok($hm[1], '?#')), '/') : '';
                 $isLink = str_starts_with($card, '<a ');
-                if (($key !== '' && isset($this->names[$key])) || ($isLink && $href !== '' && isset($this->links[$href]))) {
+                if (($key !== '' && isset($this->names[$key])) || ($full !== '' && $full !== $key && isset($this->names[$full])) || ($isLink && $href !== '' && isset($this->links[$href]))) {
                     $removed = true;
                     return '';
                 }
                 if ($key !== '') $this->names[$key] = true;
+                if ($full !== '') $this->names[$full] = true;
                 if ($isLink && $href !== '') $this->links[$href] = true;
                 return $card;
             }, $html);

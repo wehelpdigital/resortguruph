@@ -284,9 +284,9 @@
     .gh-spot__img img, .gh-fest__img img, .gh-note__img img, .gh-food__img img, .gh-read__img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .9s cubic-bezier(.22, 1, .36, 1); margin: 0; border-radius: 0 !important; }
     .gh-spot:hover .gh-spot__img img, .gh-fest:hover img, .gh-note:hover img, .gh-food:hover img, .gh-read:hover img { transform: scale(1.05); }
     /* a place shown in the hero photo keeps its card, text only (each photo once per page) */
-    .gh-spot--text { background: #fbf6ee; border-color: #f0e4cf; }
+    .gh-spot--text { background: #fbf6ee; border-color: #f0e4cf; justify-content: center; }
     @media (min-width: 768px) {
-        .gh-spots__grid > .gh-spot--text { grid-column: 1 / -1; display: block !important; }
+        .gh-spots__grid > .gh-spot--text { grid-column: 1 / -1; display: flex !important; }
         .gh-spots__grid > .gh-spot:nth-child(even):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
         .gh-spots__grid > .gh-spot:nth-child(even):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) .gh-spot__img { aspect-ratio: auto; min-height: 15rem; }
         .gh-spots__grid > .gh-spot:nth-child(even):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) .gh-spot__body { justify-content: center; padding: 1.6rem 1.8rem; }

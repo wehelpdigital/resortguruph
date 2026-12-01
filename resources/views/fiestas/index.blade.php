@@ -15,8 +15,18 @@
     }
     $monthName = \App\Models\RgFiesta::MONTH_LABELS[$nowMonth] ?? '';
     $byMonth = $all->groupBy('month')->map->count();
-    $heroSlides = $all->filter(fn ($f) => $f->cover_image_path)->sortByDesc('pageviews_30d')->take(4)
-        ->map(fn ($f) => ['src' => $f->coverUrl(), 'title' => preg_replace('/\s*\(.*\)$/', '', $f->name), 'caption' => trim(($f->city_or_town ?: '') . ($f->province ? ', ' . $f->province : ''), ', ')])->values()->all();
+    // hero photos that no festival card below shows (each photo once per page): other festival
+    // pictures from the media library, newest first
+    $coverIds = [];
+    foreach ($all as $f) if ($f->cover_image_path) $coverIds[\App\Support\GuideHtml::photoId('/storage/' . ltrim($f->cover_image_path, '/'))] = true;
+    $heroSlides = \Illuminate\Support\Facades\DB::table('rg_media')->where('path', 'like', 'rg-media/fiestas/%')->orderByDesc('id')->limit(60)->get(['path', 'caption', 'alt'])
+        ->filter(fn ($m) => \App\Support\GuideHtml::usable('/storage/' . $m->path) && !isset($coverIds[\App\Support\GuideHtml::photoId('/storage/' . $m->path)]))
+        ->unique(fn ($m) => \App\Support\GuideHtml::photoId('/storage/' . $m->path))
+        ->take(4)
+        ->map(function ($m) {
+            $meta = \App\Support\GuideHtml::mediaMeta('/storage/' . $m->path);
+            return ['src' => '/storage/' . $m->path, 'caption' => (string) ($meta['credit'] ?? ''), 'credit_url' => (string) ($meta['source_url'] ?? '')];
+        })->values()->all();
     $regionCount = collect($grouped)->filter(fn ($c) => $c->isNotEmpty())->count();
     $cleanName = fn ($n) => preg_replace('/\s*\(.*\)$/', '', $n);
 @endphp

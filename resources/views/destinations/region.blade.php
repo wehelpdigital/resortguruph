@@ -60,9 +60,24 @@
     $arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>';
     $star = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg>';
     $pin = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-7.5-7-13a7 7 0 0 1 14 0c0 5.5-7 13-7 13z"/><circle cx="12" cy="8" r="2.5"/></svg>';
-    $guides = $data['guides'];
-    $spots = $data['spots'];
     $name = $meta['name'];
+    // Each photo once per page (same picture under any file name). Places to see claim their photos
+    // first and keep only cards with a photo; festivals, other regions, the base guides, the collage
+    // and the hero then use what is left (base guides and other regions fall back to a plain panel).
+    $seenPhotos = [];
+    $claim = function (?string $u) use (&$seenPhotos) {
+        if (!$u) return null;
+        $k = \App\Support\GuideHtml::photoId(preg_replace('~^https?://[^/]+(?=/storage/)~i', '', $u));
+        if (isset($seenPhotos[$k])) return null;
+        $seenPhotos[$k] = true;
+        return $u;
+    };
+    $spots = array_values(array_filter($data['spots'], fn ($sp) => $claim($sp['image'] ?? null) !== null));
+    $data['fiestas'] = array_values(array_filter($data['fiestas'] ?? [], fn ($fz) => $claim($fz['image'] ?? null) !== null));
+    $data['others'] = array_map(fn ($o) => ['image' => $claim($o['image'] ?? null)] + $o, $data['others'] ?? []);
+    $guides = array_map(fn ($g) => ['image' => $claim($g['image'] ?? null)] + $g, $data['guides']);
+    $data['collage'] = array_values(array_filter(array_map($claim, $data['collage'] ?? [])));
+    $data['hero'] = array_values(array_filter(array_map($claim, $data['hero'] ?? [])));
 @endphp
 
 @section('content')
@@ -117,7 +132,7 @@
         <div class="rx-stays">
             @foreach(array_slice($guides, 0, 9) as $i => $g)
                 <a href="{{ $g['url'] }}" class="rx-stay group {{ $i < 2 && count($guides) > 4 ? 'rx-stay--big' : '' }}">
-                    <span class="rx-stay__img"><img src="{{ $g['image'] }}" alt="{{ $g['label'] }}" loading="lazy"></span>
+                    <span class="rx-stay__img {{ $g['image'] ? '' : 'gh-ph gh-ph--' . ($i % 4) }}">@if($g['image'])<img src="{{ $g['image'] }}" alt="{{ $g['label'] }}" loading="lazy">@endif</span>
                     <span class="rx-stay__body">
                         @if($g['popular'])<span class="rx-stay__tag">Popular</span>@endif
                         <span class="rx-stay__name">{{ $g['label'] }}</span>
@@ -269,7 +284,7 @@
         <div class="rx-rail no-scrollbar">
             @foreach($data['others'] as $o)
                 <a href="{{ $o['url'] }}" class="rx-other group">
-                    <img src="{{ $o['image'] }}" alt="{{ $o['name'] }}" loading="lazy">
+                    @if($o['image'])<img src="{{ $o['image'] }}" alt="{{ $o['name'] }}" loading="lazy">@else<span class="absolute inset-0 gh-ph gh-ph--{{ $loop->index % 4 }}"></span>@endif
                     <span class="rx-other__shade"></span>
                     <span class="rx-other__body">
                         <span class="block font-display font-extrabold text-xl leading-tight">{{ $o['name'] }}</span>

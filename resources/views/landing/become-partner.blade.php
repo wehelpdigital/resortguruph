@@ -66,8 +66,8 @@
             </div>
             <div class="relative">
                 <div class="absolute -inset-4 bg-gradient-to-tr from-brand-200/40 to-emerald-200/40 rounded-[2rem] blur-2xl" aria-hidden="true"></div>
-                <img src="{{ asset('storage/rg-media/business-with-badge.webp') }}" width="1200" height="600"
-                     alt="A smiling cafe owner serving coffee, carrying the Tourist Guide PH We Highly Recommend badge"
+                <img src="{{ asset('storage/rg-media/editorial-ph-2.webp') }}" width="1200" height="600"
+                     alt="Islands and clear water in the Philippines, the trips your future guests are planning"
                      class="relative w-full rounded-3xl shadow-2xl ring-1 ring-black/5 object-cover">
                 <div class="hidden sm:flex absolute -bottom-5 -left-5 items-center gap-3 bg-white rounded-2xl shadow-xl ring-1 ring-black/5 px-4 py-3">
                     <div class="w-10 h-10 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
