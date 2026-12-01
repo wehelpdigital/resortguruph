@@ -1,0 +1,1142 @@
+[
+  {
+    "psgc": "074610000",
+    "town": "Dumaguete City",
+    "province": "Negros Oriental",
+    "thin": false,
+    "lede": "Dumaguete is the capital of Negros Oriental, a seaside university city that grew around Silliman University and a promenade on Dumaguete Bay. With an airport next door and ferries in every direction, it is also the base most travelers use for Apo Island, Dauin and Valencia.",
+    "summary": [
+      "Dumaguete-Sibulan Airport, just north of the city, has daily flights to Manila and Cebu, and the port has ferries to Cebu, Bohol, Siquijor and Mindanao.",
+      "The main sights sit close together: Rizal Boulevard, Silliman University, the cathedral and its belfry and Quezon Park can all be walked in one morning.",
+      "Breakfast at the public market's painitan stalls, with budbud kabog, puto maya and sikwate, is a local habit worth joining.",
+      "Museum hours vary: the National Museum closes on Mondays, Silliman's museum and garden close on Sundays, and the marine lab needs a call ahead.",
+      "Most travelers sleep here before Apo Island snorkel trips, Dauin dives and the waterfalls of Valencia; tricycles and jeepneys handle the short hops."
+    ],
+    "why": "Dumaguete is compact and easy on first-timers, with an old stone cathedral, a university founded in 1901 and a seafront where much of the city comes out in the evening. It also puts the reefs of Dauin and Apo Island, the hills of Valencia and the boat to Siquijor within an hour or so.",
+    "when": "The drier months from about February to May are best for sea trips out of the city, and rain is heaviest from about June to October. The city is at its fullest in October for the provincial Buglasan Festival and in late November for Charter Day and the St. Catherine fiesta.",
+    "where_to_base": "Stay near Rizal Boulevard or the Silliman area to walk to the sights and the food stalls. Divers who want to be on the reef every morning can sleep in Dauin to the south and come into the city for a day.",
+    "who": "First-time visitors to Negros, history and museum fans, and budget-minded travelers who want an easy base for diving and day trips.",
+    "spots": [
+      {
+        "name": "Rizal Boulevard",
+        "type": "landmark",
+        "desc": "The city's seafront promenade on Dumaguete Bay, lined with hotels, cafés, restaurants and bars, many of them in converted ancestral houses and sugar-era mansions. From the seawall you look across to Siquijor and the southern tip of Cebu. Its northern stretch, the Pantawan People's Park, fills with food carts selling balut, tempura, kikiam and fishballs at night.",
+        "tip": "Walk it at sunrise, when joggers are out and the light comes up over the bay, then come back after dark for the food carts.",
+        "photo_query": "Rizal Boulevard Dumaguete"
+      },
+      {
+        "name": "Silliman University",
+        "type": "heritage",
+        "desc": "Founded in 1901 by American Presbyterian missionaries, Silliman is counted as the first Protestant and first American-founded university in the Philippines and in Asia. Its acacia-lined campus sits a short walk from Rizal Boulevard, and Silliman Hall, a wooden Stick Style building from the early 1900s, is described as the oldest standing American structure in the country.",
+        "tip": "Visitors can walk the grounds; go in the late afternoon when the heat eases and keep to the paths during class hours.",
+        "photo_query": "Silliman Hall Silliman University Dumaguete"
+      },
+      {
+        "name": "Silliman University Anthropology Museum",
+        "type": "museum",
+        "desc": "The university's anthropology museum, now in Hibbard Hall after about four decades in Silliman Hall, holds artifacts excavated in Negros and parts of Mindanao, including collections from the Negrito peoples and the Islamic period. A newer exhibit traces the university's own early years, from Horace Silliman to the first missionaries who came to Dumaguete.",
+        "tip": "It keeps office hours from Monday to Saturday, with Sunday visits by appointment in the past, so call the university before a weekend trip; expect a small entrance fee.",
+        "photo_query": "Silliman University Anthropology Museum Hibbard Hall"
+      },
+      {
+        "name": "Dumaguete Belfry (Campanario de Dumaguete)",
+        "type": "heritage",
+        "desc": "The stone bell tower beside the cathedral began as one of the watchtowers that warned the town of Moro raids and was turned into a belfry in the 1800s; sources give different dates for each stage. A grotto and prayer area sits at its base, and the tower was named an Important Cultural Property.",
+        "tip": "It faces Quezon Park in the city center, a few minutes on foot from Rizal Boulevard, so visit it together with the cathedral next door.",
+        "photo_query": "Dumaguete Belfry Campanario"
+      },
+      {
+        "name": "St. Catherine of Alexandria Cathedral",
+        "type": "church",
+        "desc": "The seat of the Diocese of Dumaguete is considered the oldest stone church on Negros Island. The parish was founded in 1620, the stone church was built between 1754 and 1776, and it became a cathedral in 1955.",
+        "tip": "Sunday Masses are packed, so go on a weekday morning and cross to the shade of Quezon Park afterward.",
+        "photo_query": "St. Catherine of Alexandria Cathedral Dumaguete"
+      },
+      {
+        "name": "National Museum of the Philippines Dumaguete",
+        "type": "museum",
+        "desc": "The National Museum's branch occupies the old Dumaguete Presidencia, the former city hall built in 1937 to a design by Juan Arellano. Restored and opened as a regional museum in November 2022, when it was also declared an Important Cultural Property, it has galleries on the art and built heritage of Negros Oriental and Siquijor.",
+        "tip": "Entry is free, as at other National Museum branches, but it is closed on Mondays; it sits near Quezon Park, so fit it into a morning walk with the cathedral.",
+        "photo_query": "Dumaguete Presidencia National Museum"
+      },
+      {
+        "name": "Dumaguete Public Market",
+        "type": "market",
+        "desc": "The city market on Perdices Street is where Dumaguete buys its fish, produce and dried goods. Its open-air painitan section serves the local breakfast from early morning: budbud kabog, a millet cake in banana leaf made in nearby Tanjay, purple puto maya and thick sikwate for dipping.",
+        "tip": "Go between about 6 and 9 AM, when the rice cakes are fresh and the stalls are full, and bring small bills.",
+        "photo_query": "Dumaguete Public Market painitan"
+      },
+      {
+        "name": "Silliman University Marine Laboratory and Whale Bone Museum",
+        "type": "museum",
+        "desc": "Silliman's marine lab was set up in 1974 and renamed in 2009 after the marine scientist Angel Alcala; it sits by the sea in Barangay Bantayan, north of the main campus. Its whale bone museum holds what the university describes as the second-largest collection of Bryde's whale bones in the world, alongside a reference collection and an interpretive center.",
+        "tip": "This is a working research station, so contact Silliman's Institute of Environmental and Marine Sciences before going to ask when visitors are received.",
+        "photo_query": "Silliman University Marine Laboratory whale bone"
+      },
+      {
+        "name": "A.Y. Reyes Zoological and Botanical Garden (CenTrop)",
+        "type": "park",
+        "desc": "Silliman's conservation garden, run by the Center for Tropical Conservation Studies, began in the 1960s as a tree-planting project of the Biology Department. In 1990 it became the country's first captive breeding center for the Philippine spotted deer, and its breeding work has since grown to other endangered wildlife of the Philippines.",
+        "tip": "It is on Ipil Street in Barangay Daro, behind the Cimafranca ballfield, open Monday to Saturday from 8 AM to 5 PM; expect a small entrance fee.",
+        "photo_query": "CenTrop Silliman Dumaguete spotted deer"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Silvanas",
+        "desc": "Frozen cookies of cashew meringue wafers sandwiching buttercream, rolled in crumbs. Sans Rival Cakes and Pastries, opened in Dumaguete in 1977, made them the city's best-known pasalubong.",
+        "where": "Sans Rival Cakes and Pastries on San Jose Street, and its bistro on Rizal Boulevard"
+      },
+      {
+        "name": "Budbud kabog",
+        "desc": "A dark, fine-textured millet cake cooked with coconut milk and wrapped in banana leaf. It is made in Tanjay, about an hour north, and sold in Dumaguete every morning.",
+        "where": "Painitan stalls at the Dumaguete Public Market"
+      },
+      {
+        "name": "Painit (sikwate and puto maya)",
+        "desc": "The city's early breakfast: thick hot chocolate made from tablea, with purple sticky-rice puto maya and ripe mango or budbud on the side.",
+        "where": "Painitan stalls at the Dumaguete Public Market"
+      },
+      {
+        "name": "Boulevard street food",
+        "desc": "Tempura here is a fried fish-paste stick closer to kikiam than to the Japanese dish, sold with fishballs, kikiam and balut from carts along the bay.",
+        "where": "Rizal Boulevard and Pantawan People's Park after dark"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Sandurot Festival",
+        "when": "September in most recent years; it was held on November 22 in 2025",
+        "desc": "The city's festival of hospitality and unity, with street dancing that starts on Rizal Boulevard and a showdown of barangay and school contingents."
+      },
+      {
+        "name": "Buglasan Festival",
+        "when": "October",
+        "desc": "The province's festival of festivals, held in Dumaguete, where contingents from towns across Negros Oriental perform their own festival dances, with main events at the Provincial Capitol and Freedom Park."
+      },
+      {
+        "name": "Charter Day and Fiesta of St. Catherine of Alexandria",
+        "when": "November 24 and 25",
+        "desc": "The city marks its charter anniversary on November 24 and the feast of its patron saint at the cathedral on November 25."
+      }
+    ],
+    "history": {
+      "heading": "From Moro raids to a university town",
+      "body": "The name is usually traced to the Cebuano word dagit, to snatch or swoop, a memory of the Moro raids that once hit this coast. The parish was founded in 1620, the stone church went up between 1754 and 1776, and watchtowers were raised to warn of raiders; one of them survives as the belfry beside the cathedral.\n\nWhen Negros was split into two provinces in 1890, Dumaguete became the capital of Negros Oriental. American missionaries opened Silliman in 1901, and the school grew into the university that still shapes the city. Dumaguete became a chartered city in 1948 under Republic Act No. 327 and goes by the nickname City of Gentle People.",
+      "source": "https://en.wikipedia.org/wiki/Dumaguete"
+    },
+    "getting_there": {
+      "intro": "Dumaguete is the gateway to southern Negros, reached by air from Manila and Cebu or by sea from Cebu, Bohol, Siquijor and Mindanao.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "By air to Dumaguete-Sibulan Airport",
+          "subtitle": "about 1 hour 15 minutes from Manila",
+          "detail": "Daily flights from Manila and Cebu land at the airport in neighboring Sibulan, about 15 minutes from downtown by tricycle or taxi."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry to the Port of Dumaguete",
+          "subtitle": "about 1 to 2 hours from Siquijor",
+          "detail": "Fast craft and larger ferries dock on the city waterfront, a short tricycle ride from the hotels; longer routes connect with Cebu, Tagbilaran and Mindanao."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus and RoRo from Cebu City",
+          "subtitle": "about 5 to 6 hours",
+          "detail": "Buses from Cebu City run down to Liloan in Santander, cross the strait to Sibulan on a short RoRo and continue to Dumaguete."
+        }
+      ],
+      "footer": "Tricycles are the main way around the city. Jeepneys run up to Valencia and south to Dauin and Zamboanguita, the jump-off for Apo Island, and Ceres buses leave the terminal for towns along both coasts."
+    },
+    "local_tip": "Start the day at the painitan stalls by the public market, walk to Rizal Boulevard before the heat builds, and save the museums for mid-morning once they open.",
+    "faq": [
+      {
+        "question": "How many days do I need in Dumaguete?",
+        "answer": "One day covers the city sights on foot. Plan three to four days if you want Apo Island, a Dauin dive or the Valencia waterfalls as day trips from the city."
+      },
+      {
+        "question": "How do I get from Dumaguete to Apo Island?",
+        "answer": "Ride south to Malatapay in Zamboanguita, about 45 minutes by jeepney or tricycle, then take a boat across. Many dive shops in Dumaguete and Dauin also run day trips with transfers."
+      },
+      {
+        "question": "What should I buy as pasalubong in Dumaguete?",
+        "answer": "Silvanas from Sans Rival are the classic choice; keep them cold on the trip home. Budbud kabog from the market is best eaten the same day."
+      },
+      {
+        "question": "Is Dumaguete good for families?",
+        "answer": "Yes. The city is compact and relaxed, the boulevard is easy to walk with children, and the CenTrop garden and Silliman's museums make good short outings."
+      },
+      {
+        "question": "How do I get around Dumaguete?",
+        "answer": "Tricycles go anywhere in the city; agree on the fare first for longer rides. Jeepneys and Ceres buses cover trips to Valencia, Dauin and the coastal towns."
+      }
+    ],
+    "tags": ["University town", "Heritage", "Museums", "Seafront", "Street food", "Dive base"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dumaguete",
+      "https://en.wikipedia.org/wiki/Dumaguete_Cathedral",
+      "https://en.wikipedia.org/wiki/Silliman_Hall",
+      "https://su.edu.ph/horace-b-silliman-exhibit-unveiled-at-the-anthropology-museum-for-founders-day/",
+      "https://su.edu.ph/schools-colleges/institute-of-environmental-and-marine-sciences",
+      "https://su.edu.ph/academics/museums/center-for-tropical-conservation-studies/",
+      "https://mirror.pia.gov.ph/news/2022/11/25/natl-museum-in-dgte-opens-on-citys-charter-day-anniversary",
+      "https://www.lakadpilipinas.com/2016/07/dumaguete-painitan-budbud-kabog-puto-maya.html",
+      "https://dumaguete.com/?p=876",
+      "https://mirror.pia.gov.ph/news/2023/09/29/dumaguete-caps-sandurot-festival-with-street-dancing-showdown-competition",
+      "https://dumaguete.com/?p=48857"
+    ]
+  },
+  {
+    "psgc": "074611000",
+    "town": "Guihulngan City",
+    "province": "Negros Oriental",
+    "thin": false,
+    "lede": "Guihulngan is a coastal city in the north of Negros Oriental, facing Cebu across the Tañon Strait, with cone-shaped limestone hills and a deep green river in its highlands. It is also where the RoRo from Tangil in southwest Cebu lands on Negros.",
+    "summary": [
+      "The main sights are in the highlands west of the city proper: Hinakpan Hills and Kansalakan River are about 30 to 45 minutes away by habal-habal.",
+      "Tourism is small scale and the sites have few facilities, so bring food, water and a trash bag.",
+      "Habal-habal drivers wait at the public market and can cover Hinakpan and Kansalakan in one round trip.",
+      "Buses and vans from Dumaguete take about 3 to 3.5 hours; RoRo boats cross from Tangil in Dumanjug, Cebu, to Bulado port.",
+      "The city fiesta and the Cara-Bell street dancing fill the week leading up to about May 24 to 25."
+    ],
+    "why": "Guihulngan gives you a highland half day that few visitors to Negros see: a field of steep limestone cones, a hilltop cross with views in every direction and a river pool where locals swim and jump. It also makes a handy stop between Dumaguete and San Carlos, or a first night on Negros after crossing from Cebu.",
+    "when": "The drier months from about February to May make the mountain road and river paths easier; rain is heaviest from June to September. Start early, since the highlands are clearest and coolest in the morning.",
+    "where_to_base": "Stay in the city proper near the market and the highway, where the buses stop and the habal-habal drivers wait, and do the highlands as a half-day trip.",
+    "who": "Hikers, road-trippers on the north coast and travelers crossing from Cebu who want a quiet half day in the hills.",
+    "spots": [
+      {
+        "name": "Hinakpan Hills",
+        "type": "mountain",
+        "desc": "A cluster of more than 200 cone-shaped limestone hills, about 237 by one local count, in Barangay Hinakpan, in the highlands between the city proper and Isabela in Negros Occidental. Rice terraces and vegetable plots fill the gaps between the hills, and the air is noticeably cooler than on the coast. The name is said to come from takpan, a hardwood that grows in the area.",
+        "tip": "Hire a habal-habal at the public market for the 30 to 45 minute ride up a steep, winding road, and go early before clouds settle on the hills.",
+        "photo_query": "Hinakpan Hills Guihulngan"
+      },
+      {
+        "name": "Monte Calvario, Hinakpan",
+        "type": "viewpoint",
+        "desc": "One of the Hinakpan hills is a pilgrimage site, with concrete stairs lined with the Stations of the Cross climbing to a large cross at the top. The summit doubles as a viewdeck looking over the cones, the terraces and the valleys around them.",
+        "tip": "The climb takes about 10 to 15 minutes; bring water and a hat, since the stairs have little shade.",
+        "photo_query": "Monte Calvario Hinakpan Guihulngan"
+      },
+      {
+        "name": "Kansalakan Enchanted River",
+        "type": "river",
+        "desc": "A deep, clear green river in the highlands between Barangays Banwague and Balogo, with small cascades and round pools cut into the rock. By the road there is a circular basin locals call The Eye, where they swim and cliff-jump. Residents call the river enchanted and tell of past drownings; locals and barangay officials look after the site.",
+        "tip": "It is about 20 minutes from Hinakpan, so do both on one habal-habal trip; the water is deep, so swim only if you are confident and skip the jumps after heavy rain.",
+        "photo_query": "Kansalakan Enchanted River Guihulngan"
+      },
+      {
+        "name": "Guihulngan Rizal Freedom Park",
+        "type": "park",
+        "desc": "The city's waterfront park, with a grandstand and an esplanade along the Tañon Strait. Residents walk and meet here in the late afternoon, and the park hosts concerts and city events.",
+        "tip": "Come early in the morning or late in the afternoon, when the sea breeze cools the esplanade.",
+        "photo_query": "Guihulngan Freedom Park boulevard"
+      },
+      {
+        "name": "Cara-Bell landmark",
+        "type": "landmark",
+        "desc": "A large bell with a carabao sculpture stands beside the Justice Hall on the national highway, a nod to the legend behind the city's name and its Cara-Bell Festival. The story says a lookout's bell warned the town of Moro raiders, who then dropped it into the sea.",
+        "tip": "It is right on the highway through the city, so stop for a photo on the way to the market or the bus.",
+        "photo_query": "Guihulngan bell carabao monument"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Hinakpan highland vegetables",
+        "desc": "Vegetables grown in the cool fields between the Hinakpan hills, next to the upland rice terraces, a different harvest from the fish and coconut of the coast.",
+        "where": "Guihulngan Public Market"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Guihulngan City Fiesta and Cara-Bell Festival",
+        "when": "Mid to late May, peaking around May 24 to 25",
+        "desc": "A week of fiesta events capped by street dancing and a showdown, built on the legend of the warning bell. It is also called the Guihulugan Festival."
+      }
+    ],
+    "history": {
+      "heading": "A dropped bell and a long fight for cityhood",
+      "body": "One legend traces the name to Guihulugan, roughly the place where something was dropped: Moro raiders are said to have thrown into the sea the bell a lookout used to warn the town. Another links it to a river that ran from a spring in Barangay Nagsaha to its end in the town. Spanish writing, which mixed up u and n, turned Guihulugan into Guihulngan.\n\nGuihulngan became a city under Republic Act No. 9409, ratified on July 14, 2007. The Supreme Court struck the law down in 2008, then reversed itself more than once before affirming the city's status on February 15, 2011.",
+      "source": "https://en.wikipedia.org/wiki/Guihulngan"
+    },
+    "getting_there": {
+      "intro": "Guihulngan is about 116 km north of Dumaguete on the coastal highway, and the RoRo from southwest Cebu lands at its port.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Dumaguete",
+          "subtitle": "about 3 to 3.5 hours",
+          "detail": "Northbound Ceres buses toward San Carlos and air-conditioned vans stop in the city proper near the public market."
+        },
+        {
+          "icon": "ferry",
+          "title": "By RoRo from Tangil, Cebu",
+          "subtitle": "about 1 to 2 hours",
+          "detail": "Boats cross several times a day from Tangil port in Dumanjug, near Moalboal, to Bulado port in Guihulngan."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Bacolod",
+          "subtitle": "with a change in San Carlos",
+          "detail": "Ride a bus from Bacolod to San Carlos City, then a southbound bus to Guihulngan, about 60 km further."
+        }
+      ],
+      "footer": "Habal-habal is the practical way up to Hinakpan and Kansalakan; agree on a round-trip fare and waiting time at the market before leaving."
+    },
+    "local_tip": "Charter one habal-habal at the public market for the whole loop of Hinakpan Hills, Monte Calvario and Kansalakan River, and settle the waiting time as well as the fare before you set off.",
+    "faq": [
+      {
+        "question": "Where are the Chocolate Hills of Negros?",
+        "answer": "The hills often given that nickname are the Hinakpan Hills in Barangay Hinakpan, in Guihulngan's highlands, about 30 to 45 minutes from the city proper by habal-habal."
+      },
+      {
+        "question": "Can you swim at Kansalakan River?",
+        "answer": "Locals swim and cliff-jump there, but the pools are deep and there are no lifeguards. Swim only if you are confident and stay out after heavy rain."
+      },
+      {
+        "question": "How do I get from Cebu to Guihulngan?",
+        "answer": "Go to Tangil port in Dumanjug, on Cebu's southwest coast, and take the RoRo to Bulado port in Guihulngan, about 1 to 2 hours on the water."
+      },
+      {
+        "question": "How much time do I need in Guihulngan?",
+        "answer": "A half day covers Hinakpan and Kansalakan. Staying one night lets you start early, when the hills are clearest."
+      },
+      {
+        "question": "When is the Guihulngan fiesta?",
+        "answer": "The fiesta and the Cara-Bell Festival fill the week leading up to about May 24 to 25."
+      }
+    ],
+    "tags": ["Limestone hills", "River swimming", "Highlands", "Viewpoints", "Cebu gateway"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guihulngan",
+      "https://en.wikivoyage.org/wiki/Guihulngan",
+      "https://dumaguete.com/tourist-spots-in-guihulngan/",
+      "https://www.lakwatsero.com/?p=21456",
+      "https://www.lakwatsero.com/?p=21511",
+      "https://jadedescapes.blogspot.com/2017/06/guihulngans-pride-hinakpan-hills-and.html",
+      "https://dumaguete.com/tag/guihulngan-fiesta",
+      "https://pamasahe.com/routes/tangil-dumanjug-bulado-guihulngan-negros-island-shipping-corporation-schedule-fares"
+    ]
+  },
+  {
+    "psgc": "074612000",
+    "town": "Jimalalud",
+    "province": "Negros Oriental",
+    "thin": true,
+    "lede": "Jimalalud is a quiet farming and fishing town on the Tañon Strait, about 97 km north of Dumaguete, best known in the province for the January festival that opens Negros Oriental's festival year. Most visitors come for that festival or pass through on the coastal road.",
+    "summary": [
+      "This is a small rural town with little set up for visitors; it suits a short stop rather than a stay.",
+      "The mountain road inland to Barangays Tamao and Kantulalak runs through hills and rice fields.",
+      "The Sinulog de Jimalalud, also called the Hambabalud Festival, is held every January 13 in honor of the Santo Niño.",
+      "Ceres buses take about 3 hours from Dumaguete, and vans about 2.5 hours."
+    ],
+    "why": "Jimalalud shows the rural north coast without dressing it up: cane fields, rice paddies in the hills and a plaza where the town gathers. Its January festival, with dancers in tree-like costumes, is the best reason to plan a visit.",
+    "when": "Come for the festival and fiesta around January 13 to 15, or in the drier months from about February to May; rain is heaviest from about June to October.",
+    "where_to_base": "Most visitors base in Dumaguete or Guihulngan and stop here along the coastal highway.",
+    "who": "Festival-goers and slow travelers driving the north coast.",
+    "spots": [
+      {
+        "name": "Santo Niño Parish Church",
+        "type": "church",
+        "desc": "The town's church is dedicated to the Santo Niño, the patron honored at the January festival, and holds the community Mass that follows the street dancing. The large Recollect convent of the late 1800s did not survive, and the town lost its older landmarks when it was burned in 1944.",
+        "tip": "On ordinary days it makes a quick stop on the highway; during the festival, come early for the Mass.",
+        "photo_query": "Jimalalud church Santo Nino Negros Oriental"
+      },
+      {
+        "name": "Jimalalud town plaza",
+        "type": "park",
+        "desc": "The plaza in the poblacion is the town's public square, an open, unhurried space where residents gather and where much of the town's civic life plays out. It is the easiest place to get a feel for the town on a short stop.",
+        "tip": "Walk it in the late afternoon once the heat drops, then catch an onward bus on the highway.",
+        "photo_query": "Jimalalud plaza Negros Oriental"
+      },
+      {
+        "name": "Kantulalak rice fields and the Tamao road",
+        "type": "farm",
+        "desc": "Inland from the coast, the mountain highway to Barangays Tamao and Kantulalak climbs through hills and rice fields, the countryside the town is known for. It is a working farm landscape rather than a developed attraction.",
+        "tip": "Go by habal-habal or motorbike in the morning during the dry months, and ask in the poblacion about road conditions after rain.",
+        "photo_query": "Kantulalak Jimalalud rice fields"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Budbud and sikwate",
+        "desc": "Sticky-rice cakes wrapped in banana leaf and dipped in thick tablea hot chocolate, the usual morning snack across Negros Oriental, including rice-growing towns like Jimalalud."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Sinulog de Jimalalud (Hambabalud Festival)",
+        "when": "January 13",
+        "desc": "A thanksgiving for the Santo Niño and for the spirit said to guard the hambabalud tree, with men in tree-like costumes, women in floral gowns and steel-drum rhythms through the streets."
+      },
+      {
+        "name": "Jimalalud Town Fiesta",
+        "when": "January 13 to 15",
+        "desc": "The fiesta days around the festival bring the Miss Jimalalud pageant, a carnival, food booths, a trade fair, live bands and fireworks."
+      }
+    ],
+    "history": {
+      "heading": "From Gimalalud to the Little Big Town",
+      "body": "A local story says a Spanish-era soldier asked a resident for the name of the place, and the resident, thinking he meant a pointed tree nearby, answered hambabalud. The name was written as Gimalalud in the Spanish era and later became Jimalalud. The town was founded in 1797 as part of Tayasan and became a municipality of its own in 1910.\n\nRecollect friars built a large convent in the late 1800s that fell into decay after the Revolution, and the town was burned in 1944 during the Second World War. Barrio Bankal served as the seat of the 7th District Government in the war years, and in 2012 Jimalalud was the epicenter of the Negros earthquake.",
+      "source": "https://en.wikipedia.org/wiki/Jimalalud"
+    },
+    "getting_there": {
+      "intro": "Jimalalud is about 97 km north of Dumaguete on the coastal highway along the Tañon Strait.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By Ceres bus from Dumaguete",
+          "subtitle": "about 3 hours",
+          "detail": "Take a northbound Ceres bus toward Guihulngan or San Carlos and get off in the poblacion."
+        },
+        {
+          "icon": "car",
+          "title": "By van from Dumaguete",
+          "subtitle": "about 2.5 hours",
+          "detail": "Vans for hire leave Dumaguete through the day and are a little faster than the bus."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion; for the inland road to Tamao and Kantulalak, hire a habal-habal."
+    },
+    "local_tip": "Drive the inland road to Kantulalak early in the morning, before the heat and the afternoon clouds, and be back on the highway by midday for an onward bus.",
+    "faq": [
+      {
+        "question": "Is Jimalalud worth a visit?",
+        "answer": "It is a quiet rural town best seen on a short stop or during its January festival. Beyond the church, the plaza and the rice fields inland, there is little set up for visitors."
+      },
+      {
+        "question": "When is the Hambabalud Festival?",
+        "answer": "Every January 13, in honor of the Santo Niño, with fiesta events running to about January 15."
+      },
+      {
+        "question": "How far is Jimalalud from Dumaguete?",
+        "answer": "About 97 km, roughly 3 hours by Ceres bus or 2.5 hours by van."
+      }
+    ],
+    "tags": ["Festival", "Rice fields", "Rural town", "North coast"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimalalud",
+      "https://dumaguete.com/?p=990",
+      "https://dumaguete.com/?p=17200",
+      "https://dumagueteinfo.com/attractions/?p=1416"
+    ]
+  },
+  {
+    "psgc": "074613000",
+    "town": "La Libertad",
+    "province": "Negros Oriental",
+    "thin": true,
+    "lede": "La Libertad is a farming and fishing town on the Tañon Strait, about 105 km north of Dumaguete, with a white-sand beach in Barangay Solongon and an April harvest festival built around pandan weaving. It sees few tourists and works best as a beach break on the long north coast road.",
+    "summary": [
+      "The white-sand beach in Barangay Solongon is the town's best-known spot.",
+      "Lalimar Beach Resort on the national highway is the long-running place to swim and stay overnight.",
+      "The Pandanyag Festival in the last week of April shows off pandan-woven mats, baskets and hats, along with a contest of giant kites.",
+      "Buses and vans from Dumaguete take about 3 to 3.5 hours along the coastal highway; Guihulngan is about 11 km north."
+    ],
+    "why": "La Libertad is a quiet place to break the long drive up the coast, with a white-sand beach and sunrise over the strait. Come in late April and the town is at its liveliest, with pandan crafts, kites bigger than a person and traditional games in the town square.",
+    "when": "The drier months from about February to May are best for the beach, with the Pandanyag Festival in the last week of April. Rain is heavier from about June to October.",
+    "where_to_base": "Lalimar Beach Resort on the highway is the simplest place to stay in town; otherwise base in Guihulngan, about 11 km north, or in Dumaguete.",
+    "who": "Beach-goers looking for a quiet stretch of the north coast and visitors timing a trip with the April festival.",
+    "spots": [
+      {
+        "name": "Solongon Beach",
+        "type": "beach",
+        "desc": "A white-sand beach in Barangay Solongon on the Tañon Strait, the beach the town is known for. It draws local families on weekends and the few tourists who come this far up the coast.",
+        "tip": "Bring your own food, water and shade, and ask locals in Solongon for the access path from the highway.",
+        "photo_query": "Solongon beach La Libertad Negros Oriental"
+      },
+      {
+        "name": "Lalimar Beach Resort",
+        "type": "resort area",
+        "desc": "A seaside resort on the national highway whose cottages were built from local stone, wood, bamboo and cogon. Its beach faces east over the Tañon Strait, so mornings bring sunrise over the water, and it is the main place in town where visitors swim and stay overnight.",
+        "tip": "Message the resort ahead to confirm it is open for day visits, especially on weekends and during events.",
+        "photo_query": "Lalimar Beach Resort La Libertad"
+      },
+      {
+        "name": "San Sebastian Parish Church",
+        "type": "church",
+        "desc": "The town's parish church, dedicated to St. Sebastian, belongs to the Diocese of San Carlos, which covers the northern towns of Negros Oriental. It is the religious center of the poblacion.",
+        "tip": "Stop on the way through the poblacion; pair it with a walk around the town square, which hosts the festival games in April.",
+        "photo_query": "San Sebastian Parish Church La Libertad Negros Oriental"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Puto maya",
+        "desc": "Purple sticky rice steamed in coconut milk, eaten at breakfast across Negros Oriental with ripe mango or a cup of sikwate."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Pandanyag Festival",
+        "when": "Last week of April",
+        "desc": "A thanksgiving for the harvest of bananas, pandan and other crops whose name joins pandan and maanyag, bountiful. Booths sell pandan-woven baskets, mats and hats, giant kites fill the sky, and the barangays compete in games such as pole climbing and carabao racing before the town fiesta."
+      }
+    ],
+    "history": {
+      "heading": "A 1919 town on old farming ground",
+      "body": "Before the Spanish period the area was home to Negrito communities. Later settlers, among them a pioneer remembered as Pedro Absin, farmed and fished along this coast, and in the late Spanish period families moved into the fertile Hinoba-an valleys inland.\n\nLa Libertad was established as a municipality on January 10, 1919. It sits on the Tañon Strait between Jimalalud to the south and Guihulngan to the north, and in 2012 the Negros earthquake set off deadly landslides in the town.",
+      "source": "https://en.wikipedia.org/wiki/La_Libertad,_Negros_Oriental"
+    },
+    "getting_there": {
+      "intro": "La Libertad is about 105 km north of Dumaguete on the coastal highway, just south of Guihulngan.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By Ceres bus or van from Dumaguete",
+          "subtitle": "about 3 to 3.5 hours",
+          "detail": "Northbound buses toward Guihulngan and San Carlos pass through the town; ask to be let off in the poblacion or at Solongon."
+        },
+        {
+          "icon": "ferry",
+          "title": "From Cebu via Guihulngan",
+          "subtitle": "RoRo about 1 to 2 hours",
+          "detail": "Cross from Tangil in Dumanjug to Bulado port in Guihulngan, then ride south by bus or van."
+        }
+      ],
+      "footer": "Tricycles and habal-habal handle short trips along the highway."
+    },
+    "local_tip": "If you come for Pandanyag, buy your mats and hats straight from the weavers' booths at the festival; they pack flat and are made in town.",
+    "faq": [
+      {
+        "question": "Does La Libertad have a beach?",
+        "answer": "Yes. The white-sand beach in Barangay Solongon is the best known, and Lalimar Beach Resort on the highway has a beachfront facing the strait."
+      },
+      {
+        "question": "When is the Pandanyag Festival?",
+        "answer": "It is held in the last week of April, before the town fiesta."
+      },
+      {
+        "question": "How do I get to La Libertad from Dumaguete?",
+        "answer": "Ride a northbound Ceres bus or van for about 3 to 3.5 hours along the coastal highway."
+      }
+    ],
+    "tags": ["Beach", "Festival", "Pandan weaving", "North coast"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/La_Libertad,_Negros_Oriental",
+      "https://www.philatlas.com/visayas/r07/negros-oriental/la-libertad/solongon.html",
+      "https://dumaguete.com/?p=26475",
+      "https://www.philstar.com/opinion/2008/09/09/399295/la-limar",
+      "https://dumagueteinfo.com/attractions/?p=1494",
+      "https://gcatholic.org/churches/asia-east/64568"
+    ]
+  },
+  {
+    "psgc": "074614000",
+    "town": "Mabinay",
+    "province": "Negros Oriental",
+    "thin": false,
+    "lede": "Mabinay is an inland town in the karst hills of central Negros, called the caves capital of the Philippines for the hundreds of caves under its fields. A few are open to visitors with local guides, and with a cold spring in town and a dawn hike above the clouds, it fills a full day.",
+    "summary": [
+      "Hundreds of caves are believed to lie under the town; about seven are open to visitors, three of them easy enough for beginners.",
+      "Tours of the three Bulwang caves start at the Bulwang Caves Information Center on the highway south of the poblacion, and the gated caves are entered only with a guide.",
+      "Helmets are lent, but bring your own headlamp, closed shoes and clothes you do not mind getting muddy.",
+      "The long caves, Odloman and Cayaso, are for experienced cavers and need arrangements with the tourism office.",
+      "Ceres buses from Dumaguete reach the Mabinay terminal in about 2 to 3 hours."
+    ],
+    "why": "Few places in the Visayas make caving this approachable: three short caves whose names tell a courtship story, walked with a local guide in about two hours. Add a swim in the cold Mabinay Spring and, if you are up before dawn, a sea of clouds from Pinayun-an.",
+    "when": "Caving works all year, but the drier months from about February to May keep trails and cave floors less slippery; rain is heaviest from about June to October. The Langub Festival and town fiesta fall on January 24.",
+    "where_to_base": "Most visitors day-trip from Dumaguete or Bais, but a night in the poblacion makes the dawn hike to Pinayun-an and an early cave tour easy.",
+    "who": "First-time cavers, families with older children and experienced spelunkers after long cave systems.",
+    "spots": [
+      {
+        "name": "Bulwang Caves",
+        "type": "cave",
+        "desc": "Three gated caves in Barangay Bulwang, about 10 km south of the poblacion, visited on guided tours that begin at the Bulwang Caves Information Center on the highway. The caves have trails, railings and some raised walkways but no lighting, and a tour of all three takes about two hours. Bulwang refers to a big hole.",
+        "tip": "Take a tricycle from the Mabinay bus terminal, about 20 minutes; the center is open Monday to Saturday from early morning to late afternoon.",
+        "photo_query": "Bulwang Caves Mabinay"
+      },
+      {
+        "name": "Panligawan Cave",
+        "type": "cave",
+        "desc": "The Courting Cave is the first of the three Bulwang caves on most tours: a short, nearly level passage with a natural window in the rock about halfway through. It is the easiest of the set.",
+        "tip": "Watch your footing on the dirt trail outside and leave the large millipedes alone; their purple spray stains the skin.",
+        "photo_query": "Panligawan Cave Mabinay"
+      },
+      {
+        "name": "Pandalihan Cave",
+        "type": "cave",
+        "desc": "The Marriage Cave has a large main hall that was once mined for guano and is said to have hosted weddings. It is easy to walk through and needs no special gear.",
+        "tip": "Sweep your lamp across the ceiling of the main hall, and keep voices low, since bats and birds use the cave.",
+        "photo_query": "Pandalihan Cave Mabinay"
+      },
+      {
+        "name": "Crystal Cave",
+        "type": "cave",
+        "desc": "Also called the Honeymoon Cave and known locally as Gasidlak, it runs about 157 m from a sloped entrance and is full of stalactites, stalagmites and other formations, with some gypsum, that catch the light. Despite the name, there are no true crystals.",
+        "tip": "Wear shoes with grip for the sloped entrance and do not touch the formations, since skin oil stops them growing.",
+        "photo_query": "Crystal Cave Mabinay"
+      },
+      {
+        "name": "Odloman Cave System",
+        "type": "cave",
+        "desc": "Surveyed by Belgian and Dutch speleologists in 1989 and 1990, Odloman runs for about 8,870 m and was then the longest known cave in the Philippines; it is still listed among the country's longest. Entry is through a hole in the roof or by swimming an underground river, and parts of it are still unexplored.",
+        "tip": "Only for experienced spelunkers: arrange it well ahead through the Mabinay tourism office, with a local cave guide and proper vertical gear.",
+        "photo_query": "Odloman Cave Mabinay"
+      },
+      {
+        "name": "Cayaso Cave",
+        "type": "cave",
+        "desc": "About a kilometer from the town center, Cayaso runs for about 2,222 m, with an underground river flowing through its main hall. It is one of the harder caves and is visited only with a guide.",
+        "tip": "Ask the tourism office whether the river is passable, and avoid it after heavy rain.",
+        "photo_query": "Cayaso Cave Mabinay"
+      },
+      {
+        "name": "Mabinay Spring",
+        "type": "spring",
+        "desc": "A wide natural basin of cold spring water near the highway and the town center, used for swimming and kayaking, with a separate pool behind it. Folklore says the spring rose where Binay, a young woman who lost her lover, was laid to rest, and that it is fed by her tears; it also supplies drinking water for residents.",
+        "tip": "It is a 3 to 5 minute tricycle ride from the town center, and the water stays cold all year, which makes it a good stop after a muddy cave tour.",
+        "photo_query": "Mabinay Spring Negros Oriental"
+      },
+      {
+        "name": "Pinayun-an Peak",
+        "type": "viewpoint",
+        "desc": "A grassy hill in a sitio of Barangay Bato, about 10 km from the poblacion, known for the sea of clouds that fills the valleys below it in the early morning. The way up from the Bato barangay hall passes sugarcane plots and green fields.",
+        "tip": "Be at the jump-off before sunrise, since the clouds can clear by about 7 AM; the land is private, so ask locals before pitching a tent.",
+        "photo_query": "Pinayun-an Peak Mabinay sea of clouds"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Sikwate",
+        "desc": "Thick hot chocolate made from tablea and drunk with rice cakes, the standard morning cup in Negros Oriental and a good start before a dawn hike in Mabinay's cooler inland air."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Langub Festival",
+        "when": "January 24",
+        "desc": "Langub means caves, and the town's fiesta in honor of the Santo Niño brings cave-themed street dancing and a showdown, plus the Miss Mabinay pageant. The festival also promotes protecting the caves."
+      }
+    ],
+    "history": {
+      "heading": "Binay's spring and a town carved from Bais",
+      "body": "Folklore says a woman named Binay wept for a lover who was killed, and a spring broke out where she was buried; the Mabinay Spring is said to be fed by her tears.\n\nMabinay was created as a municipality on June 21, 1959, from fourteen sitios that separated from Bais, and in 1966 it gained more sitios from Manjuyod and Bais. In 1989 and 1990 Belgian and Dutch speleologists surveyed its karst and mapped Odloman Cave, one of the longest in the country.",
+      "source": "https://en.wikipedia.org/wiki/Mabinay"
+    },
+    "getting_there": {
+      "intro": "Mabinay is about 87 km northwest of Dumaguete on the Bais-Kabankalan road, which crosses Negros to Negros Occidental.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By Ceres bus from Dumaguete",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Take a bus bound for Mabinay, Kabankalan or Bayawan by way of Bais and get off at the Mabinay terminal."
+        },
+        {
+          "icon": "bus",
+          "title": "By Ceres bus from Bacolod",
+          "subtitle": "via Kabankalan",
+          "detail": "Dumaguete-bound buses from Bacolod run south through Kabankalan and over the mountain road; ask to be dropped at the Mabinay terminal."
+        }
+      ],
+      "footer": "Tricycles from the terminal reach the Bulwang center in about 20 minutes and the spring in a few minutes; habal-habal go up to Bato for Pinayun-an."
+    },
+    "local_tip": "Bring a proper headlamp and a change of clothes: the lamps lent at Bulwang are dim, and a dip at Mabinay Spring afterward is the easiest way to wash off the cave mud.",
+    "faq": [
+      {
+        "question": "Is caving in Mabinay safe for beginners?",
+        "answer": "Yes. The three Bulwang caves, Panligawan, Pandalihan and Crystal, are short, have trails and railings and are visited only with a guide. Longer caves such as Odloman are for experienced cavers."
+      },
+      {
+        "question": "How long is the Bulwang cave tour?",
+        "answer": "About two hours for all three caves, plus time to register at the information center."
+      },
+      {
+        "question": "What should I wear for caving in Mabinay?",
+        "answer": "Closed shoes with grip, clothes that can get muddy and your own headlamp. Helmets are provided."
+      },
+      {
+        "question": "Are the Mabinay caves open on Sundays?",
+        "answer": "Recent listings show the Bulwang center open Monday to Saturday, so plan a weekday or Saturday visit and call ahead."
+      },
+      {
+        "question": "How far is Mabinay from Dumaguete?",
+        "answer": "About 87 km, or 2 to 3 hours by Ceres bus."
+      }
+    ],
+    "tags": ["Caves", "Spelunking", "Springs", "Sea of clouds", "Inland Negros"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mabinay",
+      "https://showcaves.com/english/ph/showcaves/Bulwang.html",
+      "https://ditosapilipinas.com/visayas/lifestyle-features/article/02/27/2024/mabinay-caves-capital-of-the-ph/657",
+      "https://vismin.ph/2026/beat-the-heat-at-mabinay-spring-resort",
+      "https://dumaguete.com/tourist-attractions-mabinay/",
+      "https://adoseofhaz.blogspot.com/2017/11/pinayun-mabinay-walk-in-clouds.html",
+      "https://negrosislandadventure.blogspot.com/2017/02/langub-festival-at-mabinay.html",
+      "https://dumaguete.com/?p=17184"
+    ]
+  },
+  {
+    "psgc": "074615000",
+    "town": "Manjuyod",
+    "province": "Negros Oriental",
+    "thin": false,
+    "lede": "Manjuyod is a coastal town just north of Bais whose waters hold the Manjuyod White Sandbar, a long strip of white sand that surfaces at low tide, with thatched cottages on stilts standing over the shallows. Most tour boats come from Bais, but the town has its own jump-off at a bamboo jetty in Barangay Campuyo.",
+    "summary": [
+      "The sandbar lies off Barangay Campuyo and shows only at low tide; once the tide turns, the water covers it quickly.",
+      "From Manjuyod's side, outrigger boats leave a small bamboo jetty in Campuyo and reach the sandbar in under 15 minutes.",
+      "The stilt cottages can be rented for the day or overnight; there are no restaurants, so bring food, drinking water and charcoal.",
+      "Dolphin-watching trips are run out of Bais, and boats from either side can add the sandbar to the day.",
+      "The fiesta of St. Francis of Assisi is on October 4, with Mantuod Festival street dancing in late September."
+    ],
+    "why": "Standing on a strip of white sand in the middle of the sea, with clear water around your knees, is why people come. Leaving from Manjuyod's own jetty keeps the ride short, and a night in a stilt cottage gives you the sandbar after the day boats have gone.",
+    "when": "The calmer, drier months from about March to May are best, and the wettest months run roughly June to October. Plan around the tide table, since the bar is exposed only at low tide, which often falls early in the morning or late in the afternoon.",
+    "where_to_base": "Spend a night in a stilt cottage for sunrise on the water, or stay in Bais or Dumaguete and come for the day.",
+    "who": "Beach lovers, groups of friends who want a night over the water, and families comfortable with a short boat ride.",
+    "spots": [
+      {
+        "name": "Manjuyod White Sandbar",
+        "type": "beach",
+        "desc": "A narrow bar of fine white sand, often described as about 7 km long, that rises from the sea at low tide and goes under again as the tide comes back. The shallow, clear water around it is good for swimming and some snorkeling, but the seafloor drops off quickly at the edges.",
+        "tip": "Get the day's tide times from the tourism office and aim to land as the water is dropping; keep children near the middle of the bar.",
+        "photo_query": "Manjuyod White Sandbar"
+      },
+      {
+        "name": "Manjuyod sandbar stilt cottages",
+        "type": "resort area",
+        "desc": "Thatched huts raised on stilts over the sandbar, with viewing decks, a basic toilet and bath and an open kitchen for cooking over charcoal. At high tide they seem to float on the sea. Lights run on small solar panels, so charging gadgets is not allowed.",
+        "tip": "Book ahead through the Manjuyod Tourism Office, bring charcoal, food, drinking water and power banks, and stay overnight with a group rather than alone.",
+        "photo_query": "Manjuyod sandbar cottages stilts"
+      },
+      {
+        "name": "Campuyo jetty",
+        "type": "other",
+        "desc": "Manjuyod's own departure point for the sandbar is a small bamboo jetty in Barangay Campuyo, almost two hours by road from Dumaguete. Outrigger boats from here reach the sandbar in under 15 minutes, and a full-day hire can add the mangroves and bird sanctuary of the bay.",
+        "tip": "Arrange the boat a day ahead, especially for weekends and the summer months, and agree on how long the boat will wait at the sandbar.",
+        "photo_query": "Campuyo Manjuyod jetty sandbar"
+      },
+      {
+        "name": "St. Francis of Assisi Parish Church",
+        "type": "church",
+        "desc": "The parish church in the poblacion is dedicated to St. Francis of Assisi, whose feast on October 4 is the town fiesta. Manjuyod was a visita of Tanjay by 1849, a church built under Recollect priest Antonio Moreno was consecrated in 1850, and the parish was formed in 1854.",
+        "tip": "Stop in before or after the boat trip, when you pass through the poblacion for lunch or supplies.",
+        "photo_query": "Manjuyod Church St. Francis of Assisi"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Sea urchin and oysters",
+        "desc": "Vendors on small boats around the sandbar sell fresh sea urchins and oysters, opened for you on the spot, along with young coconuts and snacks.",
+        "where": "On the sandbar"
+      },
+      {
+        "name": "Grilled fresh catch",
+        "desc": "Boatmen sell seafood from the morning's catch and will grill it for you on the sandbar, the usual lunch for day-trippers.",
+        "where": "On the sandbar, arranged with your boat crew"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Mantuod Festival",
+        "when": "Late September, leading up to October 4",
+        "desc": "The town's thanksgiving festival, with street dancing and a showdown in the days before the fiesta; its contingent also performs at the provincial Buglasan Festival."
+      },
+      {
+        "name": "Fiesta of St. Francis of Assisi",
+        "when": "October 4",
+        "desc": "The town fiesta, a local non-working holiday, centered on the parish church."
+      }
+    ],
+    "history": {
+      "heading": "A Recollect town on the strait",
+      "body": "Manjuyod was a visita of Tanjay by 1849 and was founded as a town in 1850. Recollect priest Antonio Moreno led the building of the town hall and laid out the plaza and streets, and the town's status was reaffirmed by Executive Order No. 37 in 1908.\n\nOver the years parts of its territory went to newer towns, among them Bindoy in 1949 and Mabinay in 1966. Its coastline faces the Tañon Strait, and the sandbar off Barangay Campuyo is now what most visitors know it for.",
+      "source": "https://en.wikipedia.org/wiki/Manjuyod"
+    },
+    "getting_there": {
+      "intro": "Manjuyod is about 58 km north of Dumaguete on the coastal highway, just past Bais City.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By Ceres bus or van from Dumaguete",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Take a northbound bus or van, get off in Manjuyod and ride a tricycle to the jetty in Barangay Campuyo."
+        },
+        {
+          "icon": "boat",
+          "title": "By outrigger to the sandbar",
+          "subtitle": "under 15 minutes",
+          "detail": "Boats leave the bamboo jetty in Campuyo; boats from the Capiñahan and Canibol wharves in Bais also run to the sandbar."
+        }
+      ],
+      "footer": "Tricycles link the highway, the poblacion and the Campuyo jetty."
+    },
+    "local_tip": "Call the Manjuyod Tourism Office a few days ahead to confirm the tide times, the boat and any cottage booking, since the sandbar can be underwater for much of the day.",
+    "faq": [
+      {
+        "question": "How do I get to the Manjuyod sandbar from Manjuyod town?",
+        "answer": "Ride a tricycle to the bamboo jetty in Barangay Campuyo and take an outrigger boat, under 15 minutes to the sandbar."
+      },
+      {
+        "question": "When is the best time to visit the sandbar?",
+        "answer": "At low tide, which shifts every day and often falls early in the morning or late in the afternoon. Ask the tourism office for the tide schedule before you go."
+      },
+      {
+        "question": "Can you stay overnight on the Manjuyod sandbar?",
+        "answer": "Yes, the stilt cottages take overnight guests. Bring food, charcoal, drinking water and power banks, and go with a group."
+      },
+      {
+        "question": "Is there food on the sandbar?",
+        "answer": "There are no restaurants. Vendors sell sea urchins, oysters, coconuts and snacks, and boatmen can grill fish, but bring your own meals."
+      },
+      {
+        "question": "Can I see dolphins from Manjuyod?",
+        "answer": "Dolphin-watching trips start in Bais, a short ride south. Boat operators can pair the dolphins with the sandbar if you arrange it ahead."
+      }
+    ],
+    "tags": ["Sandbar", "Stilt cottages", "Beach", "Island hopping", "Tañon Strait"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manjuyod",
+      "https://www.lakadpilipinas.com/2013/07/manjuyod-sandbar-dumaguete-tour.html",
+      "https://dumaguete.com/manjuyod-sandbar-day-trip/",
+      "https://www.ivankhristravels.com/2019/03/manjuyod-sandbar-travel-guide.html",
+      "https://www.theoldchurches.com/?p=2635",
+      "https://dumaguete.com/tag/mantuod-festival"
+    ]
+  },
+  {
+    "psgc": "074616000",
+    "town": "Pamplona",
+    "province": "Negros Oriental",
+    "thin": false,
+    "lede": "Pamplona is an inland farming town in the hills behind Tanjay, about 38 km from Dumaguete, with a cold three-tiered waterfall, a rabbit-themed farm park and ridge views across the province. Every October 12 it celebrates coffee with its Yamog Festival.",
+    "summary": [
+      "Palaypay Falls in Barangay Abante, about 12 km from the poblacion, is the main natural sight.",
+      "Rabbiton, a farm park styled after Hobbiton, has been among the province's few Department of Tourism accredited farm sites.",
+      "The town lives on coconut, sugarcane, corn and, more and more, coffee.",
+      "Some Bayawan-bound Ceres buses run through Pamplona; otherwise ride to Tanjay and take a tricycle up.",
+      "Habal-habal from the poblacion reach the falls on a cemented road."
+    ],
+    "why": "Pamplona is an easy half day from Dumaguete that swaps beaches for hill country: a cold waterfall with pools to jump into, a farm where children can hold rabbits and a ridge that looks out over half the province's towns.",
+    "when": "The drier months from about February to May give the clearest ridge views, though Palaypay's side cascade can dry up then; rain is heaviest from about June to October. The Yamog Festival falls on October 12.",
+    "where_to_base": "Dumaguete or Tanjay, both within about an hour, are the easiest bases; Pamplona works best as a day trip.",
+    "who": "Families, waterfall chasers and day-trippers from Dumaguete who want farm country rather than the coast.",
+    "spots": [
+      {
+        "name": "Palaypay Falls",
+        "type": "waterfall",
+        "desc": "A three-tiered waterfall in Barangay Abante, fed by rivers from the mountains of Sibulan, with very cold, slightly sulfuric water and reddish rocks around the gorge. The first and second tiers have pools for jumping, and the second has a round basin for swimming. A side cascade of about 40 feet pours in near the first tier and can dry up in summer.",
+        "tip": "Hire a habal-habal in the poblacion for the cemented road and the 10-minute walk from the jump-off; bring food, since there are no stores, and try not to swallow the water.",
+        "photo_query": "Palaypay Falls Pamplona Negros Oriental"
+      },
+      {
+        "name": "Rabbiton",
+        "type": "farm",
+        "desc": "A rabbit-themed agri-park of about 13.5 hectares whose layout borrows from the Hobbiton of The Lord of the Rings, with farm sections named to match. Visitors can hold and feed rabbits, ride horses and see chicken breeds such as the all-black Ayam Cemani.",
+        "tip": "Message the farm before going to check that it is open and if a booking is needed; mornings are cooler for you and the animals.",
+        "photo_query": "Rabbiton farm Pamplona Negros Oriental"
+      },
+      {
+        "name": "Nabalabag Ridge",
+        "type": "viewpoint",
+        "desc": "A high mountain ridge in Barangay San Isidro with wide views over the plains. On a clear day you can pick out Bayawan and Santa Catalina to the west and Pamplona, Tanjay, Manjuyod and Bais to the east.",
+        "tip": "Go early in the morning before haze builds, with a habal-habal driver who knows the road up to San Isidro.",
+        "photo_query": "Nabalabag Ridge Pamplona Negros Oriental"
+      },
+      {
+        "name": "Our Lady of the Pillar Parish Church",
+        "type": "church",
+        "desc": "The parish church in the poblacion is dedicated to Our Lady of the Pillar, and together with the municipal plaza it is the heart of the small town center. The Virgin's feast on October 12 is also the date of the Yamog Festival.",
+        "tip": "Stop here on the way back from the falls; the poblacion is small enough to see on foot in half an hour.",
+        "photo_query": "Our Lady of the Pillar Parish Church Pamplona Negros Oriental"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pamplona coffee",
+        "desc": "Coffee farming has become part of the town's economy, and the Yamog Festival is built around the dew, yamog, that nourishes the coffee plants."
+      },
+      {
+        "name": "Glazed banana and carmelitos",
+        "desc": "Sweets listed with budbud as the town's pasalubong, made in a farming town where bananas and coconuts are everyday crops."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Yamog Festival",
+        "when": "October 12",
+        "desc": "Pamplona's festival, declared a local special non-working day in recent years, celebrates coffee and the morning dew that waters it; its dance contingent also joins the provincial Buglasan Festival."
+      }
+    ],
+    "history": {
+      "heading": "Tampa, a shady tree and a 1950 law",
+      "body": "The town was first called Tampa, after a big shady tree at its center. One account says a Spanish priest thought the place looked like Pamplona in Spain; another credits a Spanish curate named Santiago Pamplona.\n\nPamplona was a barrio of Tanjay until Republic Act No. 535 made it a municipality on June 16, 1950. Farming still drives the town, with coconut the largest crop, followed by sugarcane and corn, and coffee gaining ground.",
+      "source": "https://en.wikipedia.org/wiki/Pamplona,_Negros_Oriental"
+    },
+    "getting_there": {
+      "intro": "Pamplona is about 38 km northwest of Dumaguete and about 6 km inland from Tanjay.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By Ceres bus from Dumaguete",
+          "subtitle": "about 1 hour",
+          "detail": "Some Bayawan-bound buses take the inland road through Pamplona; ask the conductor before boarding and get off in the poblacion."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus to Tanjay, then tricycle",
+          "subtitle": "about 45 minutes, plus 10 to 15 minutes uphill",
+          "detail": "Ride any northbound bus to Tanjay City and take a tricycle up the hill to Pamplona."
+        }
+      ],
+      "footer": "Habal-habal from the poblacion go to Palaypay Falls, San Isidro and the farms."
+    },
+    "local_tip": "Agree on a round trip with your habal-habal driver for Palaypay Falls, including waiting time, since rides back from the jump-off are hard to find.",
+    "faq": [
+      {
+        "question": "How do I get to Palaypay Falls?",
+        "answer": "From the Pamplona poblacion, hire a habal-habal to Barangay Abante, about 12 km on a cemented road, then walk about 10 minutes from the jump-off."
+      },
+      {
+        "question": "Is Pamplona good for kids?",
+        "answer": "Yes. Rabbiton lets children hold rabbits and ride horses, and the lower pools at Palaypay suit careful swimmers with an adult nearby."
+      },
+      {
+        "question": "When is the Yamog Festival?",
+        "answer": "Every October 12, the same day as the feast of Our Lady of the Pillar, the parish's patron."
+      },
+      {
+        "question": "How far is Pamplona from Dumaguete?",
+        "answer": "About 38 km, roughly an hour by bus, or a bus to Tanjay and a short tricycle ride."
+      }
+    ],
+    "tags": ["Waterfalls", "Farm tourism", "Coffee", "Viewpoints", "Day trip"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pamplona,_Negros_Oriental",
+      "https://dumaguete.com/pamplona-negros-oriental/",
+      "https://playintourist.blogspot.com/2017/11/pride-of-pamplona-palaypay-falls.html",
+      "https://mb.com.ph/2022/7/20/rabbit-themed-agri-park-in-negros-hops-back-after-one-two-kick-of-pandemic-and-typhoon",
+      "https://www.philstar.com/the-freeman/cebu-business/2022/06/23/2190307/negros-oriental-capitalizes-farm-fork-fitness-concept",
+      "https://batasnatin.com/laws/proc-355-6",
+      "https://cebudailynews.inquirer.net/264783/seven-contingents-participate-in-buglasan-festival/amp"
+    ]
+  },
+  {
+    "psgc": "074617000",
+    "town": "San Jose",
+    "province": "Negros Oriental",
+    "thin": true,
+    "lede": "San Jose is a small coastal town about 14 km north of Dumaguete, known as the regional pineapple capital and for a Lourdes shrine in the cane fields that fills with devotees on Saturdays. Its port at Tampi is where many travelers cross between Negros and the southern tip of Cebu.",
+    "summary": [
+      "San Jose is small and mostly farmland; most visitors pass through on the way to or from Tampi port.",
+      "The Our Lady of Lourdes Shrine in the cane fields is the main sight and is busiest on Saturdays.",
+      "RoRo boats from Tampi cross the Tañon Strait to Bato in Samboan, Cebu.",
+      "The Ayuquitan Festival in early May and the town fiesta on May 10 are the liveliest days.",
+      "Buses, vans and jeepneys from Dumaguete take about 30 minutes."
+    ],
+    "why": "San Jose is a short, easy stop from Dumaguete for anyone interested in local devotion and farm country, and it is the Negros end of the Tampi to Bato crossing. Few visitors linger, which keeps it calm.",
+    "when": "Any time of year suits a short visit, though the drier months from about February to May are most comfortable. Come in early May for the Ayuquitan Festival and fiesta, or on a Saturday to see the shrine at its busiest.",
+    "where_to_base": "Dumaguete, 30 minutes south, is the natural base; San Jose works as a stop on the coastal highway.",
+    "who": "Pilgrims, travelers crossing to or from Cebu and anyone driving the coast north of Dumaguete.",
+    "spots": [
+      {
+        "name": "Our Lady of Lourdes Shrine",
+        "type": "church",
+        "desc": "A Marian shrine in the cane fields of San Jose, the town's main draw for visitors. Local tradition says a spinning sun heralded the Lady's appearance here, and devotees crowd the shrine every Saturday.",
+        "tip": "Take a tricycle from the highway and ask for the Lourdes shrine; come on a weekday if you want it quiet.",
+        "photo_query": "Our Lady of Lourdes Shrine San Jose Negros Oriental"
+      },
+      {
+        "name": "St. Joseph the Worker Parish Church",
+        "type": "church",
+        "desc": "The parish church in the poblacion is dedicated to St. Joseph the Worker, the saint the town is named after, and is the center of the May fiesta. Local guides describe it as a small, picturesque church.",
+        "tip": "Pair it with the Lourdes shrine on the same tricycle ride.",
+        "photo_query": "St. Joseph the Worker Parish Church San Jose Negros Oriental"
+      },
+      {
+        "name": "Tampi Port",
+        "type": "other",
+        "desc": "The RoRo port in Barangay Tampi links Negros Oriental with Bato in Samboan, at the southern end of Cebu, and is used by buses, cars and foot passengers crossing the Tañon Strait. From Bato the road continues around southern Cebu toward Santander and Oslob.",
+        "tip": "Carry a valid ID and check the current schedule before heading to the port, since departures can change.",
+        "photo_query": "Tampi Port San Jose Negros Oriental"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pineapple",
+        "desc": "San Jose is called the regional pineapple capital, and pineapples from its farms are the produce the town is known for."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Ayuquitan Festival",
+        "when": "Early May, around May 7 to 9",
+        "desc": "Named after the town's old name, with street dancing and a showdown that retell the legend of how Ayuquitan got its name."
+      },
+      {
+        "name": "San Jose Town Fiesta",
+        "when": "May 10",
+        "desc": "The town fiesta that follows the festival."
+      }
+    ],
+    "history": {
+      "heading": "From rice-chaff piles to San Jose",
+      "body": "The old name Ayuquitan is said to come from a misunderstanding: Spaniards asked a group of rice harvesters the name of the place, and the harvesters, thinking they meant the piles of rice chaff, named those instead. The Spaniards turned the word into Ayuquitan.\n\nGovernor Demetrio Larena counted the place as a pueblo in 1902. San Jose was created as a town in 1954 from barrios that had belonged to the old municipality of Ayuquitan and then to Amlan.",
+      "source": "https://en.wikipedia.org/wiki/San_Jose,_Negros_Oriental"
+    },
+    "getting_there": {
+      "intro": "San Jose is about 14 km north of Dumaguete on the coastal highway.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus, van or jeepney from Dumaguete",
+          "subtitle": "about 30 minutes",
+          "detail": "Any northbound bus, van or jeepney passes through; get off in the poblacion or at Tampi."
+        },
+        {
+          "icon": "ferry",
+          "title": "By RoRo from Bato, Cebu",
+          "subtitle": "a short crossing of the Tañon Strait",
+          "detail": "Boats from Bato in Samboan, on Cebu's southern tip, land at Tampi port in San Jose."
+        }
+      ],
+      "footer": "Tricycles and habal-habal run from the highway to the shrine, the church and the port."
+    },
+    "local_tip": "If you are crossing to Cebu from Tampi with time to spare, ride a tricycle to the Lourdes shrine first; it is a short trip from the highway.",
+    "faq": [
+      {
+        "question": "What is San Jose, Negros Oriental known for?",
+        "answer": "Pineapples, the Our Lady of Lourdes Shrine in the cane fields and Tampi port, which links Negros with southern Cebu."
+      },
+      {
+        "question": "How do I get from San Jose to Cebu?",
+        "answer": "Take the RoRo from Tampi port to Bato in Samboan, Cebu, then continue by bus along the south coast."
+      },
+      {
+        "question": "When is the San Jose fiesta?",
+        "answer": "The Ayuquitan Festival falls in early May and the town fiesta on May 10."
+      }
+    ],
+    "tags": ["Pilgrimage", "Pineapple", "Cebu gateway", "Day trip"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Jose,_Negros_Oriental",
+      "https://dumaguete.com/?p=1004",
+      "https://www.philatlas.com/visayas/r07/negros-oriental/san-jose.html"
+    ]
+  },
+  {
+    "psgc": "074618000",
+    "town": "Santa Catalina",
+    "province": "Negros Oriental",
+    "thin": false,
+    "lede": "Santa Catalina is a large, hilly farming town on the southwest coast of Negros Oriental, next to Bayawan and facing the Sulu Sea, known for its bananas, a balete tree growing out of an old stone wall and waterfalls far up in its hills. Its Pakol Festival in April is one of the best known in the province.",
+    "summary": [
+      "The landmark in the town center is a balete tree growing from a surviving wall of the old Tribunal House.",
+      "The waterfalls, including Talostos Falls in Barangay Amio, lie far into the hills with no regular tours, and some should not be visited in the rainy season.",
+      "Caranoche Beach and the mangrove plantation beside it are the town's coastal side.",
+      "The Pakol Festival, a celebration of bananas, runs in the week before the April 24 to 25 fiesta.",
+      "Ceres buses take about 2.5 hours from Dumaguete; vans take about 2 hours."
+    ],
+    "why": "Santa Catalina suits travelers who want rural Negros without crowds: a pilgrims' hill with stone Stations of the Cross, a banana town that puts on one of the province's top festivals and waterfalls that take real effort to reach.",
+    "when": "The dry season runs roughly November to April and is the time for the waterfalls, since some trails are unsafe during the rains from about May to September. Late April brings the Pakol Festival and the fiesta.",
+    "where_to_base": "Bayawan City next door has more places to stay, and Santa Catalina makes an easy day of sightseeing from there.",
+    "who": "Festival-goers, hikers comfortable with rough roads and travelers exploring the quieter southwest coast.",
+    "spots": [
+      {
+        "name": "Balete tree on the old Tribunal House wall",
+        "type": "landmark",
+        "desc": "In the heart of the town, a balete tree grows out of what is left of a wall of the old Tribunal House, the Spanish-era town hall. It has become the symbol of Santa Catalina.",
+        "tip": "It is in the town center, so see it on the same walk as the parish church, ideally in the softer morning light.",
+        "photo_query": "Santa Catalina Negros Oriental balete tree Tribunal"
+      },
+      {
+        "name": "St. Catherine of Alexandria Parish Church",
+        "type": "church",
+        "desc": "The parish church, built in 1958, is dedicated to St. Catherine of Alexandria, the patron who gave the town its name. The town fiesta in her honor falls on April 24 to 25.",
+        "tip": "Visit around the April fiesta to see it decorated and full; on other days it is quiet.",
+        "photo_query": "St. Catherine of Alexandria Parish Church Santa Catalina Negros Oriental"
+      },
+      {
+        "name": "Heaven Garden",
+        "type": "landmark",
+        "desc": "A hilltop pilgrimage site in Barangay Milagrosa, with life-size stone Stations of the Cross along the way to the top. Reaching it takes about a two-hour trek.",
+        "tip": "Start early with plenty of water, go in the dry season and ask in Milagrosa for the trail.",
+        "photo_query": "Heaven Garden Milagrosa Santa Catalina"
+      },
+      {
+        "name": "Talostos Falls",
+        "type": "waterfall",
+        "desc": "The tallest waterfall in Santa Catalina, about 50 feet, in the mountains of Barangay Amio roughly 30 km from the town center. The road to Amio is rough and steep in parts, and the last stretch to the falls is on foot.",
+        "tip": "Go in the dry season, take a habal-habal from Amio to the trailhead and ask a local to show the way, since there are no regular tours.",
+        "photo_query": "Talostos Falls Santa Catalina Negros Oriental"
+      },
+      {
+        "name": "Caranoche Beach and mangrove plantation",
+        "type": "beach",
+        "desc": "The beach in Barangay Caranoche is where locals go for beach volleyball, fishing and skimboarding, and it hosts bangka riding contests during town events. A mangrove plantation lies about 20 minutes' drive from the town center in the same area.",
+        "tip": "Come in the late afternoon when the heat eases, and bring your own food and drinks.",
+        "photo_query": "Caranoche Beach Santa Catalina Negros Oriental"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Bananas",
+        "desc": "Santa Catalina is one of the province's major banana producers and exporters, and its Pakol Festival is named after the crop."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Pakol Festival",
+        "when": "The week before the April 24 to 25 fiesta",
+        "desc": "A celebration of the banana's place in the town's economy, with street dancing, a showdown and the search for Miss Sta. Catalina. Its contingent won the provincial Buglasan Festival of Festivals in 2019."
+      },
+      {
+        "name": "Fiesta of Santa Catalina de Alejandria",
+        "when": "April 24 to 25",
+        "desc": "The town fiesta for the patron saint whose image is kept in the town's church."
+      }
+    ],
+    "history": {
+      "heading": "Tolong, the wartime guerrilla headquarters",
+      "body": "In the Spanish era the town was called Tolong, a name some trace to a phrase for three warring chieftains. Recollect friars took over Tolong in 1751, and before 1855 the town center moved to where it stands today.\n\nUnder the Americans, around 1903, Tolong was merged with Bayawan and reduced to a barrio. During the Second World War it served as the headquarters of the guerrilla movement, and on December 17, 1947, Executive Order No. 111 made Santa Catalina the 26th municipality of Negros Oriental.",
+      "source": "https://en.wikipedia.org/wiki/Santa_Catalina,_Negros_Oriental"
+    },
+    "getting_there": {
+      "intro": "Santa Catalina is about 94 km southwest of Dumaguete, next to Bayawan City on the coast facing the Sulu Sea.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By Ceres bus from Dumaguete",
+          "subtitle": "about 2.5 hours",
+          "detail": "Take a bus bound for Santa Catalina or Bayawan and get off in the poblacion."
+        },
+        {
+          "icon": "car",
+          "title": "By van from Dumaguete",
+          "subtitle": "about 2 hours",
+          "detail": "Vans for hire are a little faster than the bus and stop in the poblacion."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion; for Amio, Milagrosa and the upland falls, hire a habal-habal."
+    },
+    "local_tip": "Ask at the municipal hall before heading for the waterfalls; there are no regular tours, and staff can point you to a local who knows the trail and the state of the road.",
+    "faq": [
+      {
+        "question": "What is the tallest waterfall in Santa Catalina?",
+        "answer": "Talostos Falls in Barangay Amio, about 50 feet high and roughly 30 km from the town center. Plan on a rough ride and a hike."
+      },
+      {
+        "question": "When is the Pakol Festival?",
+        "answer": "In the week before the town fiesta on April 24 to 25."
+      },
+      {
+        "question": "Where should I stay when visiting Santa Catalina?",
+        "answer": "Bayawan City next door has more lodging, and Santa Catalina makes an easy day of sightseeing from there."
+      },
+      {
+        "question": "Can I visit the Santa Catalina waterfalls in the rainy season?",
+        "answer": "Some should be avoided from about May to September, when trails turn slippery and rivers rise. Go in the dry months with someone local."
+      }
+    ],
+    "tags": ["Waterfalls", "Festival", "Bananas", "Pilgrimage", "Southwest coast"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Santa_Catalina,_Negros_Oriental",
+      "https://dumaguete.com/?p=12254",
+      "https://dumaguete.com/?p=1007",
+      "https://vismin.ph/2025/tara-sa-talostos-falls-sa-negros-oriental",
+      "https://www.philatlas.com/visayas/r07/negros-oriental/santa-catalina.html",
+      "https://cebudailynews.inquirer.net/264972/sta-catalinas-pakol-festival-wins-buglasan-festival-of-festivals-2019/amp"
+    ]
+  }
+]
