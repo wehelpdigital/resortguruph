@@ -1,0 +1,936 @@
+[
+  {
+    "psgc": "037101000",
+    "town": "Botolan",
+    "province": "Zambales",
+    "thin": false,
+    "lede": "Botolan is the largest town in Zambales by land area, running from a long beach on the West Philippine Sea to the lahar country around Mount Pinatubo. Most visitors come for the 4x4 ride and short trek to the Pinatubo crater lake, then stay for the falls, the river and the coast.",
+    "summary": [
+      "A coastal town of about 70,000 people in 31 barangays, just south of the capital Iba (about 7 km) and 197 km from Manila.",
+      "The town runs its Mount Pinatubo crater tours from January to May, starting at Camp Kainomayan in Barangay San Juan with a 4x4 ride across the Bucao River lahar fields.",
+      "Tukal-Tukal Falls, ATV rides on the lahar and kayaking on the Bancal River make a second day worthwhile.",
+      "The shrine of Ina Poon Bato in Loob-Bunga draws pilgrims every January, and the May 4 fiesta of Santa Monica comes with the Domorokdok Festival.",
+      "Olive ridley, green and hawksbill turtles nest on the beaches from about September to January, and Binoclutan has a hatchery."
+    ],
+    "why": "Botolan is the Zambales door to Mount Pinatubo, and the ride through the lahar left by the 1991 eruption is half the experience. Between treks you can paddle through mangroves on the Bancal River and end the day on a quiet beach facing the sunset.",
+    "when": "Go between January and May, when the Pinatubo tours run and the riverbeds are dry enough for the 4x4s. Avoid the June to September rains, and expect packed roads around January 23 and 24 for the Ina Poon Bato feast.",
+    "where_to_base": "Sleep at a beach resort in Binoclutan or camp at Camp Kainomayan the night before the Pinatubo trip, since the 4x4s leave at 6 a.m. Iba, a few minutes north, has more rooms and restaurants.",
+    "who": "Hikers, off-road fans, pilgrims and families with kids aged seven and up who want a volcano and a beach in one trip.",
+    "spots": [
+      {
+        "name": "Mount Pinatubo Crater Lake",
+        "type": "mountain",
+        "desc": "The lake fills the crater left by the eruption of June 15, 1991, the second-largest land eruption of the 20th century. From Camp Kainomayan, 4x4s cross lahar-silted rivers and dunes of volcanic debris for about two hours, then a walk of roughly 3 km, now about 45 minutes, reaches the rim. You can go down to the lakeshore, take photos and eat a packed lunch before heading back.",
+        "tip": "Book the town's tour ahead, be at the camp before the 6 a.m. departure and bring lunch and water, since nothing is sold at the crater; the tour accepts ages 7 to 65 and is back at camp around 4 p.m.",
+        "photo_query": "Mount Pinatubo crater lake Botolan Zambales"
+      },
+      {
+        "name": "Camp Kainomayan",
+        "type": "park",
+        "desc": "The municipal recreation camp in Barangay San Juan beside the Bucao River, set up in 2016 as the staging point for Pinatubo trips. Besides the 4x4 jump-off it has camping grounds, a creek for swimming, a pool and showers, and adventure activities such as ATV rides, wall climbing, rappelling and zip lines.",
+        "tip": "Arrange Pinatubo and Tukal-Tukal trips through the camp or the Botolan tourism office, and pitch a tent here the night before an early start.",
+        "photo_query": "Camp Kainomayan Botolan"
+      },
+      {
+        "name": "Tukal-Tukal Falls",
+        "type": "waterfall",
+        "desc": "A four-tiered waterfall in the foothills east of town, reached from Camp Kainomayan by a 4x4 ride of about 45 minutes and roughly an hour on foot. Many visitors stay overnight after Pinatubo and do the falls the next morning.",
+        "tip": "Book it at the camp, wear shoes that can get wet and go in the dry months when the river crossings are low.",
+        "photo_query": "Tukal-Tukal Falls Botolan Zambales"
+      },
+      {
+        "name": "Bucao River Lahar Fields",
+        "type": "other",
+        "desc": "Wide plains of grey volcanic sand left by the mudflows that followed the 1991 eruption, which wind and water have cut into ridges and gullies. The Pinatubo 4x4 route crosses them, and the camp runs ATV rides across the lahar.",
+        "tip": "Bring sunglasses and a buff or mask, since the open 4x4s and ATVs kick up fine ash and there is almost no shade.",
+        "photo_query": "Bucao River lahar Botolan"
+      },
+      {
+        "name": "Shrine of Ina Poon Bato",
+        "type": "church",
+        "desc": "Home of Ina Poon Bato, a carved wooden image of the Virgin that, by tradition, Aeta people found on a large rock before the Spanish arrived. When the 1991 eruption buried the old village of Poonbato, the image was recovered from the lahar and moved to the resettlement area of Loob-Bunga. The original is kept in an Aglipayan chapel, and a 1976 replica in the Catholic chapel nearby.",
+        "tip": "Visit on an ordinary weekday for a quiet look; in the days before the January 24 feast the roads fill with pilgrims and entry rules can change.",
+        "photo_query": "Ina Poon Bato shrine Botolan Zambales"
+      },
+      {
+        "name": "Bancal River Adventure Park and Botolan Mangrove Eco-Park",
+        "type": "river",
+        "desc": "The Bancal River runs about 2 km through mangroves to the sea. An adventure park on its banks rents kayaks, stand-up paddleboards and pedal boats and has a riverside restaurant, and about 1 km downriver the mangrove eco-park offers guided mangrove tours and seedling planting.",
+        "tip": "Paddle in the late afternoon for the sunset, and ask about tree planting when you book.",
+        "photo_query": "Bancal River Botolan kayak mangrove"
+      },
+      {
+        "name": "Binoclutan Beach",
+        "type": "beach",
+        "desc": "Barangay Binoclutan is known locally as the beach capital of Botolan, with a string of resorts on the long west-facing shore. Sea turtles nest along this coast from about September to January, and a hatchery in Binoclutan protects the eggs until the young are released.",
+        "tip": "Ask your resort or the municipal tourism office whether a hatchling release is planned during your stay.",
+        "photo_query": "Binoclutan beach Botolan Zambales"
+      },
+      {
+        "name": "Balin Pamana Botolan Heritage Center",
+        "type": "museum",
+        "desc": "The town's heritage center, created by a 2022 municipal ordinance to keep Botolan's artifacts, customs and traditions. It holds provincial artifacts and an exhibit on Aeta life, with local products for pasalubong.",
+        "tip": "Check opening hours with the municipal tourism office before going.",
+        "photo_query": "Balin Pamana Botolan Heritage Center"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Zambales carabao mango",
+        "desc": "Botolan is part of the province's mango country, and the sweet carabao mango, including the Dinamulag variety, is at its best in the summer months. The 2025 provincial Mango Congress was held at the Botolan People's Plaza during the Dinamulag Festival."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Fiesta Poon Bato",
+        "when": "January 23 to 24",
+        "desc": "The feast of Ina Poon Bato at the Loob-Bunga shrine, preceded by days of Masses. Aeta dancers perform in the town plaza on the first night."
+      },
+      {
+        "name": "Domorokdok Festival",
+        "when": "Early May, around the May 4 feast of Santa Monica",
+        "desc": "The town fiesta celebration, with street parades and dancing, a pageant and displays of Botolan's products. The name is said to come from the stomping of feet in Aeta dances."
+      }
+    ],
+    "history": {
+      "heading": "From boto-an to the lahar years",
+      "body": "Botolan takes its name from boto-an, a Sambal word for a place with many seeded bananas. Spanish records tie it to Juan de Salcedo's 1572 expedition along the Zambales coast, and Augustinian Recollect missionaries arrived in 1607. By tradition the Aeta had already found the wooden image later venerated as Ina Poon Bato, which became the center of the town's faith.\n\nThe eruption of Mount Pinatubo on June 15, 1991 redrew the town. Ash and lahar buried villages in the eastern barangays, including Poonbato, and families were moved to resettlement sites such as Loob-Bunga. In 2016 the town opened Camp Kainomayan and began regular guided trips to the crater, turning the same lahar country into its main attraction.",
+      "source": "https://en.wikipedia.org/wiki/Botolan"
+    },
+    "getting_there": {
+      "intro": "Botolan is on the Olongapo-Bugallon Road about 71 km north of Olongapo and 197 km from Manila, just south of Iba.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 5 to 6 hours",
+          "detail": "Victory Liner buses signed Iba or Santa Cruz leave from Cubao, Caloocan, Sampaloc and Pasay and pass through Botolan on the national highway."
+        },
+        {
+          "icon": "car",
+          "title": "By car via SCTEX",
+          "subtitle": "about 4 to 5 hours",
+          "detail": "Take NLEX and SCTEX to Subic, then follow the national highway north through Olongapo and the coastal towns."
+        },
+        {
+          "icon": "bus",
+          "title": "From Iba",
+          "subtitle": "about 15 minutes",
+          "detail": "Jeepneys, minibuses and tricycles cover the short stretch of highway between the capital and Botolan."
+        }
+      ],
+      "footer": "Tricycles serve the poblacion and the beaches. The Pinatubo and Tukal-Tukal tours include the 4x4, so you only need a ride to Camp Kainomayan in Barangay San Juan."
+    },
+    "local_tip": "Pack more water than you think you need for the Pinatubo day. The lahar fields have almost no shade, and the only food on the way up comes from a few Ayta booths selling snacks, buko juice and coffee.",
+    "faq": [
+      {
+        "question": "When can I trek Mount Pinatubo from Botolan?",
+        "answer": "The town runs its Pinatubo tours from January to May. Book ahead with the Botolan tourism office or Camp Kainomayan, since the 4x4s leave at 6 a.m."
+      },
+      {
+        "question": "How hard is the Pinatubo trek from the Botolan side?",
+        "answer": "Most of the distance is covered by a 4x4 ride of about two hours. The walk to the crater is roughly 3 km and takes about 45 minutes, and the tour accepts ages 7 to 65."
+      },
+      {
+        "question": "How many days do I need in Botolan?",
+        "answer": "Two days works well: one for Pinatubo and one for Tukal-Tukal Falls or the Bancal River, with a night at the camp or a beach resort in between."
+      },
+      {
+        "question": "Is Botolan good for families?",
+        "answer": "Yes, if the kids are at least seven for the Pinatubo tour. Kayaking on the Bancal River and the beach resorts are easy add-ons."
+      },
+      {
+        "question": "When is the Ina Poon Bato feast?",
+        "answer": "January 24, with Masses in the days before. Expect crowds and traffic around the Loob-Bunga shrine."
+      }
+    ],
+    "tags": ["Mount Pinatubo", "Lahar fields", "Waterfalls", "Pilgrimage", "Kayaking", "Sea turtles"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Botolan",
+      "https://www.philstar.com/nation/2025/01/20/2415632/zambales-gears-pinatubo-adventure-season",
+      "https://businessmirror.com.ph/botolan-zambales-yours-to-explore/",
+      "https://playintourist.blogspot.com/2017/07/tukal-tukal-falls-in-botolan-zambales.html",
+      "https://www.taraletsanywhere.com/bancal-river-adventure-park/",
+      "https://nomadicexperiences.com/2022/11/a-memorable-surf-and-glamp-experience.html",
+      "https://sites.google.com/view/alab-elgrc/contact-us/lgu-directory/botolan",
+      "https://newsinfo.inquirer.net/1720689/in-zambales-pilgrims-back-to-honor-miraculous-marian-image"
+    ]
+  },
+  {
+    "psgc": "037102000",
+    "town": "Cabangan",
+    "province": "Zambales",
+    "thin": false,
+    "lede": "Cabangan is a low-key beach town between San Felipe and Botolan, with a surf-washed shore on one side and river valleys and the trail up Mt. Mariglem on the other. It suits a weekend of sunsets, river picnics and an easy hike.",
+    "summary": [
+      "A town of about 29,000 people in 22 barangays on the national highway, 24 km south of Iba and about 180 km from Manila.",
+      "The beach runs along the town's western barangays, with strong waves much of the year and calmer water on summer mornings.",
+      "The mountain side has the Agbobotilya and Dapya rivers and Mt. Mariglem (573 MASL), in the Maporac area of Barangay New San Juan.",
+      "Hikes and river trips are arranged through the Cabangan Municipal Tourism Office, which provides local guides.",
+      "The Jota Cabangan Festival in April marks the town's founding anniversary, and the municipal hall puts up an award-winning Christmas light display."
+    ],
+    "why": "Cabangan gives you the Zambales sunset without the weekend crowds of the cove towns, plus clear rivers and a short mountain within half an hour of the sand. Most resorts are small and family-run, which keeps the pace slow.",
+    "when": "November to May is dry and the right time for Mt. Mariglem, whose open ridges get hot by late morning. Skip the rivers from June to October, when rain in the mountains can raise the water quickly.",
+    "where_to_base": "Choose one of the many small resorts along Cabangan's shore; plenty of them are found on Google Maps rather than on booking sites. Iba, 24 km north, is the nearest town with a wider choice.",
+    "who": "Beachgoers, beginner surfers, day hikers and groups who like long riverside picnics.",
+    "spots": [
+      {
+        "name": "Cabangan Beach",
+        "type": "beach",
+        "desc": "The town's shore on the West Philippine Sea, lined with resorts that range from beach houses to tent sites. Waves are strong for much of the year, which draws surfers, while summer mornings are calm enough for an easy swim. Some resorts offer banana boat rides and ATV or buggy rentals.",
+        "tip": "Swim early in the day in summer, and ask your resort about the surf before going in at other times of year.",
+        "photo_query": "Cabangan beach Zambales sunset"
+      },
+      {
+        "name": "Bangan Pier",
+        "type": "river",
+        "desc": "A picnic spot at the estuary where the Tanguay River meets the sea, with cottages along the banks and warm, shallow, brackish water. Bamboo raft (balsa) rides are part of the visit, and big groups often spend half a day or more here.",
+        "tip": "Take a tricycle from the town center and save the driver's number for the ride back.",
+        "photo_query": "Bangan Pier Cabangan Zambales"
+      },
+      {
+        "name": "Agbobotilya River",
+        "type": "river",
+        "desc": "A river in Sitio Maporac on the mountain side of town, reached by a guided hike, with rock ledges for cliff jumping. It lies on the route to Mt. Mariglem, so hikers often cool off here on the way down.",
+        "tip": "Hire a guide through the tourism office, and get out of the water at once if it turns brown after rain upstream.",
+        "photo_query": "Agbobotilya River Cabangan Zambales"
+      },
+      {
+        "name": "Dapya River",
+        "type": "river",
+        "desc": "A calmer picnic stretch of the Binaong river system on the eastern side of Cabangan, reached by tricycle and a short walk. It is easy to pair with Agbobotilya in one day.",
+        "tip": "Pack food and water before leaving the town center, since there is little to buy along the way.",
+        "photo_query": "Dapya River Cabangan"
+      },
+      {
+        "name": "Mt. Mariglem",
+        "type": "mountain",
+        "desc": "A 573 MASL peak in Sitio Maporac, Barangay New San Juan, opened to hikers by the town. The 6 to 7 km loop is technically easy but tiring in the heat, with exposed ridges and crossings at the Agbobotilya, Maligha and Nilumabangan rivers, where residents sell lunch. Camping is not allowed on the summit, only in the river area.",
+        "tip": "Start at sunrise with a hat and plenty of water; the trail is open Tuesday to Sunday, climbers are capped each day, and weekend hikes need a reservation with the tourism office.",
+        "photo_query": "Mt. Mariglem Cabangan Zambales"
+      },
+      {
+        "name": "Cabangan Municipal Hall Christmas Lights",
+        "type": "landmark",
+        "desc": "Each Christmas season the municipal hall in the town center is covered in lights, with a tall Christmas tree and food carts along the curb. The town's lighting displays won awards in 2018, 2019 and 2021.",
+        "tip": "Go after dark in December and make a meal of the street food.",
+        "photo_query": "Cabangan municipal hall Christmas lights"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Zambales carabao mango",
+        "desc": "The province's sweet carabao mango is the fruit to buy in Cabangan in the summer months, when the harvest peaks across Zambales.",
+        "where": "The public market in Barangay Dolores, near the municipal hall"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Jota Cabangan Festival",
+        "when": "April",
+        "desc": "The founding anniversary celebration, built around the jota courtship dance, with street dancing and folk dance competitions."
+      },
+      {
+        "name": "Holy Week on the beach",
+        "when": "Holy Thursday to Easter Sunday",
+        "desc": "Families camp on the beach while the town holds a carabao race, a boat race called the bancathon and a beach concert."
+      }
+    ],
+    "history": {
+      "heading": "A palm-named town that moved inland",
+      "body": "Cabangan takes its name from palm trees whose banga-shaped fruits gave the place its first name, Cabangaan; local accounts say American arrivals later shortened it. The town traces its founding to 1680. Its first site was in present-day Barangay San Isidro near the shore, but raids by Moro pirates pushed the settlers inland to the poblacion.\n\nFor a time Cabangan was joined to Botolan, and it became a separate town again on January 1, 1908. Rice, corn and root crops remain the main living, along with basket weaving, bamboo and rattan furniture, broom making and the weaving of nipa for roofs and salakot hats.",
+      "source": "https://en.wikipedia.org/wiki/Cabangan"
+    },
+    "getting_there": {
+      "intro": "Cabangan is on the Olongapo-Bugallon Road, about 54 km north of Olongapo, 24 km south of Iba and roughly 180 km from Manila.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 5 to 6 hours",
+          "detail": "Take a Victory Liner bus signed Iba or Santa Cruz from Cubao, Caloocan, Sampaloc or Pasay and get off in Cabangan."
+        },
+        {
+          "icon": "car",
+          "title": "By car via SCTEX",
+          "subtitle": "about 4 hours",
+          "detail": "Drive NLEX and SCTEX to Subic, then follow the national highway north past San Marcelino and San Felipe."
+        },
+        {
+          "icon": "bus",
+          "title": "From Olongapo",
+          "subtitle": "about 1.5 hours",
+          "detail": "Buses on the Olongapo to Iba route, including Saulog Transit, pass through Cabangan."
+        }
+      ],
+      "footer": "Jeepneys and minibuses run along the highway, and tricycles, including the small kolong-kolong, go into the barangays. Rides are scarce in the interior, so a private vehicle helps for the rivers."
+    },
+    "local_tip": "Get your tricycle driver's mobile number on the first ride. Tricycles are easy to find in the town center but rare at the rivers and the Mt. Mariglem jump-off.",
+    "faq": [
+      {
+        "question": "Is Cabangan Beach good for swimming?",
+        "answer": "In summer, especially early in the morning, the water is calmer. For much of the year the waves are strong, which suits surfers more than small children."
+      },
+      {
+        "question": "How do I book a Mt. Mariglem hike?",
+        "answer": "Through the Cabangan Municipal Tourism Office, which also assigns guides. The trail is open Tuesday to Sunday, weekend climbs need a reservation and there is a daily limit on hikers."
+      },
+      {
+        "question": "How many days do I need in Cabangan?",
+        "answer": "A weekend is enough: one morning for Mt. Mariglem and the rivers, and the rest for the beach and the sunset."
+      },
+      {
+        "question": "When is the Jota Cabangan Festival?",
+        "answer": "It is held in April for the town's founding anniversary. Check the municipal pages for the exact dates each year."
+      },
+      {
+        "question": "Can I visit the rivers during the rainy season?",
+        "answer": "It is not a good idea. Rain in the mountains can swell the Binaong river system fast, so go between November and May."
+      }
+    ],
+    "tags": ["Beaches", "Sunsets", "Hiking", "Rivers", "Surfing"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cabangan",
+      "https://www.lakadpilipinas.com/2022/05/cabangan-travel-guide-budget-itinerary.html",
+      "https://lakbaypinas.com/mt-mariglem-zambales-location-difficulty-masl-hike/",
+      "https://tribune.net.ph/2026/10/04/all-of-natures-wonders-in-one-zambales",
+      "https://sites.google.com/view/alab-elgrc/contact-us/lgu-directory/cabangan"
+    ]
+  },
+  {
+    "psgc": "037103000",
+    "town": "Candelaria",
+    "province": "Zambales",
+    "thin": false,
+    "lede": "Candelaria is a northern Zambales town best known as the jump-off for Potipot Island, a small white-sand island a short boat ride off Barangay Uacon. The beach resorts of Uacon and a large, clean lake just inland make it an easy weekend base.",
+    "summary": [
+      "A town of about 32,000 people in 16 barangays, between Masinloc and Santa Cruz on the Olongapo-Bugallon Road and about 40 km north of Iba.",
+      "Potipot Island lies off the Uacon shore, and the boat crossing takes about 10 to 15 minutes.",
+      "There are no rooms on the island and facilities are basic, so most visitors stay at resorts in Uacon or Sinabacan and bring food across.",
+      "Uacon Lake, more than 100 hectares and edged by mangroves, is promoted as the cleanest lake in Central Luzon.",
+      "January to April usually has the calmest sea for the crossing."
+    ],
+    "why": "Potipot gives you white sand and clear, shallow water without a long boat ride, and the mainland resorts look straight across at it. Uacon Lake adds a quiet paddle when you have had enough sun.",
+    "when": "November to April is dry, with January to April the best months for the beach. From June to October the sea can get rough and boats may not cross, and summer weekends are much busier than weekdays.",
+    "where_to_base": "Stay at one of the beach resorts in Barangay Uacon or Sinabacan, which face Potipot and can arrange the boat. Masinloc, about 10 km south, works if you also want its church and bay tour.",
+    "who": "Beach lovers, campers and small groups who want an island day without a long sea crossing.",
+    "spots": [
+      {
+        "name": "Potipot Island",
+        "type": "island",
+        "desc": "A small island off Barangay Uacon with a white-sand beach close to a kilometer long, clear shallow water for swimming and snorkeling, and trees that give shade at midday. A walk around the whole island takes about 30 minutes. There are no rooms, food options are limited and facilities are basic.",
+        "tip": "Hire a boat in Uacon for the 10 to 15 minute crossing, fix your pickup time, and ask about current rules for day trips and camping before you go; bring food, water and cash.",
+        "photo_query": "Potipot Island Candelaria Zambales"
+      },
+      {
+        "name": "Uacon Lake",
+        "type": "lake",
+        "desc": "A lake of more than 100 hectares behind the Uacon coast, framed by mangroves and green hills and promoted as the cleanest lake in Central Luzon. It is a fish sanctuary and a fishing ground for local families, and visitors come to kayak and take in the view.",
+        "tip": "Go in the late afternoon when the light is soft, and ask at the lakeside about kayak rentals.",
+        "photo_query": "Uacon Lake Candelaria Zambales"
+      },
+      {
+        "name": "Uacon Beach",
+        "type": "beach",
+        "desc": "The mainland shore of Barangay Uacon, a cove lined with beach resorts that look out to Potipot Island, with the lake a short ride inland. This is where most visitors stay and where boats to the island leave from.",
+        "tip": "Pick a resort that can arrange the Potipot boat for you, so the crossing and return are settled before you arrive.",
+        "photo_query": "Uacon beach Candelaria Zambales"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Zambales carabao mango",
+        "desc": "Candelaria sits in the province's mango belt, and ripe carabao mangoes are the summer fruit to take home from northern Zambales."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of San Vicente Ferrer",
+        "when": "April 5",
+        "desc": "The feast of the town's parish of St. Vincent Ferrer, established in 1895."
+      }
+    ],
+    "history": {
+      "heading": "A Masinloc barrio that became a town",
+      "body": "Before the Spanish period the area was unsettled forest. It became the barrio of San Vicente under Masinloc, one of the oldest towns in Zambales, and Sambal settlers from other parts of Masinloc pushed for it to stand on its own. A local school history gives December 2, 1870 as the founding of the municipal government, with Don Candido Hebron as its first gobernadorcillo.\n\nThe young town struggled to support itself and was reestablished on January 1, 1910, when Victoriano Fontelera was elected its first municipal president. Accounts say the name honors the wife of a Spanish-era official of the province, and Candelaria is also the Spanish name for Candlemas.",
+      "source": "https://en.wikipedia.org/wiki/Candelaria,_Zambales"
+    },
+    "getting_there": {
+      "intro": "Candelaria is on the Olongapo-Bugallon Road in northern Zambales, about 118 km north of Olongapo and 244 km from Manila.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 5 to 6 hours",
+          "detail": "Victory Liner buses bound for Santa Cruz, Zambales pass through Candelaria. Ask to get off at Uacon, then take a tricycle to your resort."
+        },
+        {
+          "icon": "car",
+          "title": "By car via SCTEX",
+          "subtitle": "about 5 to 6 hours",
+          "detail": "Take NLEX and SCTEX to Subic, then the coastal national highway north through Olongapo, Iba and Masinloc."
+        },
+        {
+          "icon": "boat",
+          "title": "By boat to Potipot",
+          "subtitle": "about 10 to 15 minutes",
+          "detail": "Bancas leave from the Uacon shore. Resorts can arrange the trip and the return pickup."
+        }
+      ],
+      "footer": "Tricycles run between the highway, the Uacon resorts and the lake."
+    },
+    "local_tip": "Agree on the return time with your boatman before leaving Uacon, and keep his number. Crossings are postponed or cancelled when the sea turns rough.",
+    "faq": [
+      {
+        "question": "How do I get to Potipot Island?",
+        "answer": "Go to Barangay Uacon in Candelaria and hire a boat from the shore or through your resort. The crossing takes about 10 to 15 minutes."
+      },
+      {
+        "question": "Can I stay overnight on Potipot Island?",
+        "answer": "There are no rooms on the island. Camping may be allowed depending on current rules, so ask in Uacon first; most people sleep at the Uacon or Sinabacan resorts."
+      },
+      {
+        "question": "When is the best time to visit Candelaria?",
+        "answer": "November to April, with January to April usually the calmest. Weekdays are quieter than summer weekends."
+      },
+      {
+        "question": "Is Candelaria good for families?",
+        "answer": "Yes. The crossing is short and Potipot has shallow water, but facilities on the island are basic, so bring food, water and shade."
+      },
+      {
+        "question": "What else is there besides Potipot?",
+        "answer": "Uacon Lake is a short ride inland for kayaking, and Masinloc's coral-stone church and bay tour are about 10 km south."
+      }
+    ],
+    "tags": ["Potipot Island", "White sand", "Islands", "Lakes", "Beach resorts"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Candelaria,_Zambales",
+      "https://outoftownblog.com/potipot-island-travel-guide/",
+      "https://www.philatlas.com/luzon/r03/zambales/candelaria.html",
+      "https://lifestyle.inquirer.net/195061/clean-raw-beauty-of-a-zambales-lake/",
+      "https://sites.google.com/deped.gov.ph/lauisnhs/lnhs-origins/history-of-candelaria",
+      "https://www.parishph.com/2022/07/parish-of-st-vincent-ferrer-candelaria.html"
+    ]
+  },
+  {
+    "psgc": "037104000",
+    "town": "Castillejos",
+    "province": "Zambales",
+    "thin": true,
+    "lede": "Castillejos is a farming town on the national highway north of Subic, where President Ramon Magsaysay grew up. His family home, now a museum under the National Historical Commission, is the reason to stop.",
+    "summary": [
+      "A town of about 70,000 people in 14 barangays, about 21 km north of Olongapo and 147 km from Manila.",
+      "The Museo ni Ramon Magsaysay stands on the national highway in Barangay Santa Maria and opens Tuesday to Sunday.",
+      "The parish of San Nicolas de Tolentino holds its fiesta on September 10, and the town stages a senakulo every Good Friday.",
+      "Beyond these there is little for visitors, so most people fit Castillejos into a trip to Olongapo or the beach towns up the coast.",
+      "The town was called Uguit until 1863, when it took the name of a Spanish victory in Morocco."
+    ],
+    "why": "The Magsaysay house tells the story of the seventh president through his own things, from his .45 pistol and Air Force uniform to the records of his campaign jingle. It sits right on the highway, so it adds little time to a drive up the Zambales coast.",
+    "when": "Any dry-season weekday from November to May is easy, but skip Mondays, when the museum is closed. Holy Week brings the Good Friday senakulo, and September 10 the town fiesta.",
+    "where_to_base": "Most visitors stay in Olongapo or the Subic Bay Freeport, about half an hour south, or in the beach towns farther north. Castillejos has a few resorts and inns of its own.",
+    "who": "History buffs, students on field trips and road trippers heading up the Zambales coast.",
+    "spots": [
+      {
+        "name": "Museo ni Ramon Magsaysay",
+        "type": "museum",
+        "desc": "The ancestral home of Exequiel and Perfecta Magsaysay, parents of the seventh president, on a corner lot along the national highway at Sixto Cacho Street. The family rebuilt the house in 1990, the 1991 Pinatubo eruption damaged it, and it was restored in 1999 and placed under the National Historical Commission of the Philippines. Inside are his pistol, uniform and barong, campaign memorabilia, a recreated family dining room and his bedroom.",
+        "tip": "It opens Tuesday to Sunday, 8 a.m. to 5 p.m.; buses between Olongapo and the northern towns pass right in front.",
+        "photo_query": "Ramon Magsaysay ancestral house Castillejos Zambales"
+      },
+      {
+        "name": "San Nicolas de Tolentino Parish Church",
+        "type": "church",
+        "desc": "The town's parish under the Diocese of Iba, established in 1865 after Castillejos received its own priest in 1863. Every Good Friday the town's senakulo, a stage play of the Passion, is held here along with penitents carrying crosses.",
+        "tip": "Come for the September 10 fiesta or on Good Friday if you want to see the town's traditions; other days it is a quick stop near the museum.",
+        "photo_query": "Castillejos church Zambales"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Zambales carabao mango",
+        "desc": "Castillejos farms take part in the province's mango and agri-tourism showcase, and the town won the Parayawan agri-tourism showcase of the Dinamulag Festival two years running, in 2023 and 2024."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of San Nicolas de Tolentino",
+        "when": "September 10",
+        "desc": "The parish and town fiesta, with Masses and a procession."
+      },
+      {
+        "name": "Good Friday Senakulo",
+        "when": "Good Friday, Holy Week",
+        "desc": "An annual stage play on the life and Passion of Jesus, watched by devotees from the town and nearby areas, with penitents walking with wooden crosses."
+      }
+    ],
+    "history": {
+      "heading": "Uguit, renamed for a battle in Morocco",
+      "body": "Castillejos began in the mid-1700s as a settlement of Tagalog families, probably from Bataan, who moved inland from a coast exposed to pirate raids. Spanish records list it as a pueblo in 1743. It was first called Uguic or Uguit and for more than a century was a visita of Subic, served by Subic's priest.\n\nIn January 1863 the town got its own priest and the name Castillejos, after the 1860 Battle of Castillejos in the Spanish-Moroccan War, won by General Juan Prim. Under the American government it was merged with neighboring towns and regained its independence in 1910. Ramon Magsaysay went to elementary school in Castillejos and grew up in the house that is now his museum.",
+      "source": "https://castillejos.com.ph/history-of-castillejos/"
+    },
+    "getting_there": {
+      "intro": "Castillejos is on the Olongapo-Bugallon Road, about 21 km north of Olongapo and 147 km from Manila.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 3.5 to 4.5 hours",
+          "detail": "Victory Liner buses bound for Iba or Santa Cruz pass through Castillejos. Ask to be dropped at the Magsaysay museum."
+        },
+        {
+          "icon": "car",
+          "title": "By car via SCTEX",
+          "subtitle": "about 3 hours",
+          "detail": "Take NLEX and SCTEX to the Subic end, then follow the national highway north through Subic town."
+        },
+        {
+          "icon": "bus",
+          "title": "From Olongapo",
+          "subtitle": "about 30 to 45 minutes",
+          "detail": "Jeepneys and buses heading north from Olongapo stop along the highway in Castillejos."
+        }
+      ],
+      "footer": "The museum sits on the highway in the poblacion; tricycles cover the rest of town."
+    },
+    "local_tip": "Plan your stop for Tuesday to Sunday. The Magsaysay museum is closed on Mondays, and it is the main thing to see in town.",
+    "faq": [
+      {
+        "question": "What is Castillejos known for?",
+        "answer": "It is where President Ramon Magsaysay grew up. His family's home on the national highway is now the Museo ni Ramon Magsaysay."
+      },
+      {
+        "question": "What are the opening hours of the Magsaysay museum?",
+        "answer": "Tuesday to Sunday, 8 a.m. to 5 p.m., according to the municipal website. Call ahead on holidays."
+      },
+      {
+        "question": "How long should I spend in Castillejos?",
+        "answer": "An hour or two covers the museum and the church. Most people combine it with Olongapo or the beaches farther up the coast."
+      },
+      {
+        "question": "When is the Castillejos town fiesta?",
+        "answer": "September 10, the feast of San Nicolas de Tolentino."
+      }
+    ],
+    "tags": ["Ramon Magsaysay", "Museums", "History", "Holy Week"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Castillejos,_Zambales",
+      "https://castillejos.com.ph/tourism/",
+      "https://castillejos.com.ph/history-of-castillejos/",
+      "https://www.philstar.com/other-sections/starweek-magazine/2018/07/08/1831453/mambo-museo-ni-magsaysay",
+      "https://www.parishph.com/2022/07/san-nicolas-de-tolentino-parish-castillejos.html",
+      "https://newsinfo.inquirer.net/1923997/senakulo-staged-in-zambales-town-on-good-friday",
+      "https://iorbitnews.com/?p=88674"
+    ]
+  },
+  {
+    "psgc": "037105000",
+    "town": "Iba",
+    "province": "Zambales",
+    "thin": false,
+    "lede": "Iba is the capital of Zambales, a seaside town with about seven kilometers of fine sand and dozens of resorts facing the sunset. It is also the birthplace of President Ramon Magsaysay and the home of the province's mango festival.",
+    "summary": [
+      "A town of about 60,000 people in 14 barangays, 78 km north of Olongapo and 204 km from Manila.",
+      "Resorts line the coast in barangays such as Bangantalinga, Amungan and Lipay-Dingin-Panibuatan.",
+      "The Cathedral of Saint Augustine and the Provincial Capitol stand side by side in the town center.",
+      "The Dinamulag Festival, built around the Zambales carabao mango, usually falls in April or May, and Iba's own Paynauen Duyan Festival is held in April.",
+      "Victory Liner runs buses to Iba from Manila and Olongapo, which makes it a practical base for northern Zambales."
+    ],
+    "why": "Iba gives you long, uncrowded sunset beaches with the hospitals, shops and bus terminals of a provincial capital close by. It is also a handy base for day trips to Botolan, Masinloc and Candelaria.",
+    "when": "November to May is the dry season, and April and May bring mango season and the festivals, when resorts fill up. From June to September the rains and big waves can make the beach unsafe for swimming.",
+    "where_to_base": "Stay at a beach resort along the coast road for the sunset, or in the poblacion if you are getting around by bus. Most resorts are within a short tricycle ride of the town center.",
+    "who": "Families, couples on a quiet beach weekend and travelers using the capital as a base for northern Zambales.",
+    "spots": [
+      {
+        "name": "Iba Beach",
+        "type": "beach",
+        "desc": "About seven kilometers of fine sand along the West Philippine Sea, with more than 40 resorts in barangays such as Bangantalinga, Amungan and Lipay-Dingin-Panibuatan. The beach hosts the sand sculpture contests, boat races and beach parade of the town's April festival, and the sunset is the daily draw.",
+        "tip": "Check recent photos before booking, since some stretches are rockier than others, and stay out of the water when the waves build in the rainy season.",
+        "photo_query": "Iba beach Zambales sunset"
+      },
+      {
+        "name": "Iba Cathedral (Cathedral of Saint Augustine)",
+        "type": "church",
+        "desc": "Iba began in 1611 as a mission of Masinloc and became a parish in 1681, and the Augustinian Recollects built the present church of coral and limestone in the 18th century. On August 28, 1901, it hosted the session of the Second Philippine Commission under William Howard Taft that set up the civil province of Zambales. It became a cathedral in 1955 and is the seat of the Diocese of Iba, with an octagonal bell tower.",
+        "tip": "Pair it with the Capitol next door, or come on August 28 for the feast of Saint Augustine.",
+        "photo_query": "Iba Cathedral Zambales"
+      },
+      {
+        "name": "Zambales Provincial Capitol",
+        "type": "landmark",
+        "desc": "The seat of the provincial government, beside the cathedral in the town center. A historical marker in the Capitol lobby, to the left of the main staircase, notes that Ramon Magsaysay was born in Iba on August 31, 1907.",
+        "tip": "Go on a weekday during office hours if you want to see the marker inside.",
+        "photo_query": "Zambales Provincial Capitol Iba"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Dinamulag mango",
+        "desc": "A variety of the Zambales carabao mango known for its sweetness; in 1995 Guinness World Records cited Zambales mangoes as the sweetest in the world. Iba hosts the provincial festival named after it.",
+        "where": "Trade fairs during the April and May festivals, and markets in season"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Dinamulag Festival",
+        "when": "April or May (dates vary each year)",
+        "desc": "The Zambales mango festival, first held in 1999 and now centered in Iba, with a float parade, street dancing, a cookfest, a mango congress and trade fairs."
+      },
+      {
+        "name": "Paynauen Duyan Festival",
+        "when": "April, around the town's foundation day",
+        "desc": "Named for Iba's old name and the duyan, or hammock, it has a parade in costumes made from local materials, a beach mardi gras, sand sculpture and boat races."
+      },
+      {
+        "name": "Feast of Saint Augustine",
+        "when": "August 28",
+        "desc": "The patronal feast of the cathedral and the town."
+      }
+    ],
+    "history": {
+      "heading": "The capital on the Bancal River",
+      "body": "Augustinian Recollect priests led by Fray Rodrigo de San Miguel founded the village of Paynauen on the banks of the Bancal River in 1611, as a mission station of Masinloc. The town later took the name Iba, after the sour kamias fruit, and the seat of the province eventually moved here from Masinloc because of its central location.\n\nOn August 28, 1901, William Howard Taft presided over a session of the Second Philippine Commission in Iba's church and established the civil province of Zambales. Six years later, on August 31, 1907, Ramon Magsaysay was born in Iba; he went on to become the seventh president of the Philippines.",
+      "source": "https://en.wikipedia.org/wiki/Iba,_Zambales"
+    },
+    "getting_there": {
+      "intro": "Iba is on the coastal Olongapo-Bugallon Road, about 78 km north of Olongapo and 204 km from Manila.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 5 to 6 hours",
+          "detail": "Victory Liner runs buses signed Iba from its Cubao, Caloocan, Sampaloc and Pasay terminals."
+        },
+        {
+          "icon": "car",
+          "title": "By car via SCTEX",
+          "subtitle": "about 4 to 5 hours",
+          "detail": "Take NLEX and SCTEX to Subic, then the national highway north through Olongapo and the coastal towns."
+        },
+        {
+          "icon": "bus",
+          "title": "From Olongapo",
+          "subtitle": "about 2 hours",
+          "detail": "Victory Liner and Saulog Transit buses run between Olongapo and Iba along the coast."
+        }
+      ],
+      "footer": "Tricycles run between the town center and the beach resorts; jeepneys and minibuses cover the highway to Botolan and Masinloc."
+    },
+    "local_tip": "Book early for April and May. The mango festival, the town's own festival and summer weekends all fall in those weeks, and the beach resorts fill up.",
+    "faq": [
+      {
+        "question": "Is Iba good for swimming?",
+        "answer": "In the dry months, yes. From June to September the waves can get big, and some stretches of shore are rocky, so check before you book."
+      },
+      {
+        "question": "When is the mango festival in Iba?",
+        "answer": "The Dinamulag Festival is usually held in April or May. The dates change each year, so check the provincial government's announcements."
+      },
+      {
+        "question": "Was Ramon Magsaysay born in Iba?",
+        "answer": "Yes, on August 31, 1907. A historical marker in the Provincial Capitol lobby notes it, and his family home in Castillejos is now a museum."
+      },
+      {
+        "question": "How many days should I spend in Iba?",
+        "answer": "Two or three days lets you enjoy the beach and take day trips to the Pinatubo trek in Botolan or the islands of Masinloc and Candelaria."
+      },
+      {
+        "question": "How do I get around Iba?",
+        "answer": "Tricycles cover the town and the beach resorts, and jeepneys and minibuses run along the highway."
+      }
+    ],
+    "tags": ["Beaches", "Sunsets", "Mangoes", "Churches", "Provincial capital"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Iba,_Zambales",
+      "https://en.wikipedia.org/wiki/Iba_Cathedral",
+      "https://en.wikipedia.org/wiki/Dinamulag_Festival",
+      "https://www.philstar.com/entertainment/2014/04/22/1314569/zambales-capital-holds-paynauen-duyan-fest",
+      "https://www.sunstar.com.ph/pampanga/zambales-dinamulag-fest-set-may-21-to-24",
+      "https://www.wikidata.org/wiki/Q55383636",
+      "https://wheninzambalenos.blogspot.com/2018/08/iba-zambales-history.html"
+    ]
+  },
+  {
+    "psgc": "037106000",
+    "town": "Masinloc",
+    "province": "Zambales",
+    "thin": false,
+    "lede": "Masinloc is one of the oldest towns in Zambales, with an 18th-century coral-stone church declared a National Cultural Treasure and a bay of islets protected since 1993. Visitors come for the church, a boat tour of the giant clam and mangrove sanctuaries, and the cold river pool at Coto.",
+    "summary": [
+      "A town of about 57,000 people in 13 barangays, 29 km north of Iba on the coastal highway.",
+      "The San Andres church in South Poblacion, built of coral stone, was declared a National Cultural Treasure in 2001.",
+      "The Masinloc and Oyon Bay protected seascape covers about 7,500 hectares, with a giant clam farm at San Salvador Island and a mangrove islet called Yaha.",
+      "Coto, a former chromite mining camp up 27 km of dirt road in Barangay Taltal, has a river pool popular with bikers and off-roaders; a permit from the tourism office is required.",
+      "The Binabayani war dance is performed for the town fiesta on November 29 and 30."
+    ],
+    "why": "Masinloc pairs a coral-stone church from the 1700s with a community-run marine sanctuary you can snorkel in, all within a short ride of each other. It shows a quieter, more local side of the Zambales coast.",
+    "when": "January to May is dry, and March to May is hot but brings mango season and settled water for the bay tour. Late November has the fiesta, while the July to September rains make the bay and the Coto road rough.",
+    "where_to_base": "Stay in town or at a resort along the coast, or base at the Uacon resorts in Candelaria about 10 km north and do Masinloc as a day trip. An overnight stay on San Salvador Island can be arranged with the bay tour.",
+    "who": "Heritage travelers, snorkelers and groups who do not mind simple boats and basic facilities.",
+    "spots": [
+      {
+        "name": "San Andres Church (Masinloc Church)",
+        "type": "church",
+        "desc": "The parish began as a mission in 1607 under Fray Andrés del Espíritu Santo, and the present church, likely begun around 1745, is built of coral stone instead of the adobe used elsewhere in Central Luzon. Its facade mixes Earthquake Baroque with neoclassical details, and it was repaired after earthquakes in 1970 and 1999. It was declared a National Cultural Treasure on July 31, 2001 and became the Diocesan Shrine of San Andres on November 30, 2021.",
+        "tip": "Visit in the morning outside Mass times, and look for the painted portal leading up to the choir loft.",
+        "photo_query": "Masinloc Church San Andres Zambales"
+      },
+      {
+        "name": "San Salvador Island",
+        "type": "island",
+        "desc": "An island barangay in Masinloc Bay where fishers and the town set up a marine sanctuary in the late 1980s, one of the oldest community-run sanctuaries in Luzon. Snorkelers see an underwater farm of giant clams (taklobo), large corals and reef fish, and the island's beaches are known for mango orchards.",
+        "tip": "Join the municipal eco-tour, which uses local fishing boats for groups of around ten and usually ends with a seafood meal at the Bacala guesthouse on the sandbar.",
+        "photo_query": "San Salvador Island Masinloc giant clam"
+      },
+      {
+        "name": "Yaha Mangrove Islet",
+        "type": "island",
+        "desc": "A small islet formed by mangroves in the middle of the bay, part of the protected seascape and home to a natural hybrid mangrove, Rhizophora x lamarckii. When the weather allows, guides paddle visitors through it by canoe to look for seagrass, sea cucumbers and seahorses.",
+        "tip": "It is about 10 to 15 minutes by boat from San Salvador, so see it on the same bay tour.",
+        "photo_query": "Yaha mangrove island Masinloc"
+      },
+      {
+        "name": "Coto Kidz Pool",
+        "type": "river",
+        "desc": "A cold, deep mountain river pool in Sitio Coto, Barangay Taltal, the old camp of a chromite mine that Benguet Corp. worked from 1937. The company built cottages along the river around 2000; today the town runs it, with a diving board over the deep part, a lifeguard on duty and pine forest around it.",
+        "tip": "Get a vehicle pass from the Masinloc tourism office before driving the 27 km of narrow dirt road from Barangay Baloganon, and use a high-clearance vehicle or motorbike.",
+        "photo_query": "Coto Kidz Pool Masinloc Zambales"
+      },
+      {
+        "name": "Bunga Cave (Tumutugol Cave)",
+        "type": "cave",
+        "desc": "A cave in Sitio Bunga, Barangay Santa Rita, with bats, stalactites and stalagmites, about a 15 to 20 minute walk from the jump-off.",
+        "tip": "The entrance is narrow and steep, so tell the barangay before going and hire a local guide, who can bring a rope.",
+        "photo_query": "Bunga Cave Masinloc Zambales"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Zambales carabao mango",
+        "desc": "The town's flagship crop, grown in orchards on the mainland and on San Salvador Island. It is sweetest in the summer harvest."
+      },
+      {
+        "name": "Lato",
+        "desc": "Grape-like seaweed gathered in the bay and served fresh as a salad, often part of the lunch on the eco-tour."
+      },
+      {
+        "name": "Black rice",
+        "desc": "Masinloc farmers grow black rice, one of the products the town promotes alongside its mangoes and seaweed."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Binabayani Festival",
+        "when": "November 29 to 30",
+        "desc": "A Sambal war dance and street drama for the feast of San Andres, recalling a battle between Christians and Aetas in the town's early years. Binabayani means bravery in Sambal."
+      }
+    ],
+    "history": {
+      "heading": "The first town and first capital of Zambales",
+      "body": "Juan de Salcedo passed the native settlements of Masinloc in 1572, and in 1607 Augustinian Recollect missionaries under Fray Andrés del Espíritu Santo founded the town near the river mouth, the first organized town in Zambales. It was the first capital of a much larger province, and Candelaria and Palauig were later carved from its territory. The first town site, in front of the stone church, has since been taken by the sea.\n\nIn the late 1980s the fishers of San Salvador Island set up a marine sanctuary with the municipality, and on August 18, 1993 the waters were proclaimed the Masinloc and Oyon Bay protected seascape. The Philippines also places Bajo de Masinloc, or Scarborough Shoal, about 220 km to the west, under the town's jurisdiction.",
+      "source": "https://en.wikipedia.org/wiki/Masinloc_Church"
+    },
+    "getting_there": {
+      "intro": "Masinloc is on the Olongapo-Bugallon Road, about 29 km north of Iba, 107 km from Olongapo and 233 km from Manila.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 5 to 6 hours",
+          "detail": "Victory Liner buses bound for Santa Cruz, Zambales pass through Masinloc on the national highway."
+        },
+        {
+          "icon": "car",
+          "title": "By car via SCTEX",
+          "subtitle": "about 5 hours",
+          "detail": "Drive NLEX and SCTEX to Subic, then the coastal national highway north past Iba."
+        },
+        {
+          "icon": "boat",
+          "title": "Around the bay",
+          "subtitle": "a full-day tour",
+          "detail": "Local fishing boats take groups to San Salvador Island, the Yaha mangroves and the Bacala guesthouse on the municipal eco-tour."
+        }
+      ],
+      "footer": "Tricycles cover the town. For Coto you need your own high-clearance vehicle or motorbike and a permit from the tourism office."
+    },
+    "local_tip": "Get your Coto vehicle pass at the municipal tourism office in town before heading up. There are checkpoints on the road, and visitors without a permit are turned back.",
+    "faq": [
+      {
+        "question": "What is Masinloc known for?",
+        "answer": "Its 18th-century coral-stone church of San Andres, a National Cultural Treasure, and the marine sanctuaries of Masinloc and Oyon Bay."
+      },
+      {
+        "question": "How do I join the Masinloc bay tour?",
+        "answer": "Arrange it with the municipal tourism or coastal resource office. Local fishing boats take groups of around ten to San Salvador's giant clam farm, the Yaha mangroves and the Bacala guesthouse."
+      },
+      {
+        "question": "Do I need a permit for Coto Kidz Pool?",
+        "answer": "Yes. Get a vehicle pass from the Masinloc tourism office, since checkpoints on the 27 km dirt road turn back visitors without one."
+      },
+      {
+        "question": "When is the Masinloc fiesta?",
+        "answer": "November 29 and 30, for San Andres, with the Binabayani war dance as the main event."
+      },
+      {
+        "question": "How many days do I need in Masinloc?",
+        "answer": "Two days: one for the church and the bay tour, and one for the drive up to Coto."
+      }
+    ],
+    "tags": ["Heritage church", "Marine sanctuary", "Snorkeling", "Mangroves", "River pool"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Masinloc",
+      "https://en.wikipedia.org/wiki/Masinloc_Church",
+      "https://www.gmanetwork.com/news/newstv/biyahenidrew/502250/rediscovering-zambales-a-biyahe-ni-drew-itinerary/story",
+      "https://www.windowseat.ph/?p=6150",
+      "https://businessmirror.com.ph/2023/12/17/rising-from-the-rubble-a-former-mining-community-ponders-its-future-with-newfound-tourism-fame/",
+      "https://www.sunstar.com.ph/pampanga/lone-central-luzon-marine-sanctuary-raises-bar-for-eco-conservation",
+      "https://zambalesict.blogspot.com/2012/02/masinloc-zambales.html",
+      "https://sites.google.com/view/alab-elgrc/contact-us/lgu-directory/masinloc"
+    ]
+  },
+  {
+    "psgc": "037107000",
+    "town": "Olongapo City",
+    "province": "Zambales",
+    "thin": false,
+    "lede": "Olongapo is the city at the head of Subic Bay, a former US Navy town whose old base is now the Subic Bay Freeport. Come for the waterfront boardwalk, the Spanish-era naval gate, the beaches of Barretto and the diners and Mexican restaurants that date to the Navy years.",
+    "summary": [
+      "A highly urbanized city of about 265,000 people in 17 barangays, at the southern entrance of Zambales and governed separately from the province.",
+      "The freeport's waterfront district, with the boardwalk and the Spanish Gate, is part of the city; Zoobic Safari and Ocean Adventure are also in the freeport but on the Bataan side, in Morong.",
+      "Victory Liner and Saulog Transit have terminals in the city, and SCTEX and the Subic Freeport Expressway lead to the freeport gates.",
+      "Barangay Barretto, north of downtown, has Baloy Long Beach and its strip of resorts and restaurants.",
+      "The Olongapo Mardi Gras fills Magsaysay Drive every October."
+    ],
+    "why": "Olongapo is the quickest beach and history weekend on the Zambales side from Manila, with a Spanish naval gate, a walkable waterfront and food shaped by decades of the US base. It is also where the drive up the Zambales coast begins.",
+    "when": "November to May is dry and best for the beaches and the bay. June to September brings the habagat rains and flooding in low parts of the city, though sailors like the steady wind; October has the Mardi Gras.",
+    "where_to_base": "Stay in the freeport's waterfront district to walk to restaurants and the boardwalk, or at a Baloy Beach resort in Barretto for the sunset. Downtown hotels near Rizal Avenue are handy for the bus terminals.",
+    "who": "Families, weekend couples, history buffs and anyone starting a road trip up the Zambales coast.",
+    "spots": [
+      {
+        "name": "Subic Bay Boardwalk",
+        "type": "park",
+        "desc": "A seaside promenade along the freeport's waterfront, facing the bay and the old Navy piers. People come to walk, jog or bike, look at the public art and stay for the sunset, with cafes and restaurants close by.",
+        "tip": "Go after 4 p.m. when the heat eases and stay until dark; it is free and open all day.",
+        "photo_query": "Subic Bay Boardwalk Olongapo"
+      },
+      {
+        "name": "Spanish Gate",
+        "type": "heritage",
+        "desc": "Built in 1885 as the western entrance to the Arsenal de Olongapo, the Spanish Navy yard that followed the 1884 royal decree making Subic Bay a naval port. It also served as a jail under the Spanish and American governments and was one of the few structures in the city to survive World War II. The National Historical Commission declared it a historical landmark on November 26, 2013.",
+        "tip": "It stands at the corner of Dewey Avenue and Samson Road in Barangay New Kalalake; see it on the same walk as the boardwalk.",
+        "photo_query": "Olongapo Spanish Gate Subic"
+      },
+      {
+        "name": "Baloy Long Beach",
+        "type": "beach",
+        "desc": "The beach of Barangay Barretto, north of downtown, lined with resorts, bars and restaurants, some dating back to the base years. The sand is soft, kayaks and paddle boards are for rent, and it faces west for the sunset.",
+        "tip": "Ride a jeepney toward Barretto from downtown and arrive in the late afternoon.",
+        "photo_query": "Baloy Beach Barretto Olongapo"
+      },
+      {
+        "name": "All Hands Beach",
+        "type": "beach",
+        "desc": "A beach on San Bernardino Road in the freeport that was a favorite of US Navy personnel and their families. The DENR declared it a sea turtle nesting site, and olive ridley and hawksbill turtles have nested here, with the resort and the SBMA Ecology Center protecting the eggs. It is now run as a resort with cottages, a shallow swimming area and water sports.",
+        "tip": "Ask the resort about day-use access and whether a hatchling release is scheduled.",
+        "photo_query": "All Hands Beach Subic Bay"
+      },
+      {
+        "name": "Three Crosses of Mt. Balimpuyo",
+        "type": "viewpoint",
+        "desc": "Three crosses on a rocky part of the Balimpuyo Ridge in Sitio Tabacuhan, Barangay Santa Rita, about 370 m up and looking over the Santa Rita valley. A cemented trail climbs from Tabacuhan Road, and the top is a sunset spot for locals.",
+        "tip": "Take a yellow jeepney bound for Balic-Balic in Santa Rita, ask for Tatlong Krus, and bring water and food, since there are no stores on the trail outside Holy Week.",
+        "photo_query": "Three Crosses Mt Balimpuyo Olongapo"
+      },
+      {
+        "name": "Magsaysay Drive",
+        "type": "other",
+        "desc": "Downtown Olongapo's main business street, the heart of what was a US Navy liberty town. It is lined with long-running restaurants serving Chinese, American-style and Filipino food, and its whole length fills with revelers during the city's Mardi Gras in October.",
+        "tip": "Walk it in the evening when the restaurants are busy, and check the Mardi Gras dates if you want the party or want to avoid it.",
+        "photo_query": "Magsaysay Drive Olongapo"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Tacos and thick-crust pizza",
+        "desc": "Decades of the US base gave Olongapo a taste for American and Mexican food. Hard-shell tacos, thick-crust pizza and burgers are served in diners and Mexican places, some of which opened for Navy personnel.",
+        "where": "Restaurants on Magsaysay Drive downtown and along the national highway in Barretto"
+      },
+      {
+        "name": "Binugey",
+        "desc": "Rice steamed inside a bamboo tube, an Aeta method; the bamboo is split open to serve. The city's Aeta federation has demonstrated it at Olongapo food events."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Olongapo Mardi Gras",
+        "when": "October (usually three days)",
+        "desc": "A street party along Magsaysay Drive with bands, costumes and dancing, organized with the city's business community and drawing crowds from Central Luzon and Metro Manila."
+      }
+    ],
+    "history": {
+      "heading": "From Spanish arsenal to freeport",
+      "body": "In 1884 a royal decree made Subic Bay a naval port, and the next year the Spanish Navy began the Arsenal de Olongapo, with Filipino laborers doing much of the dredging and building. The Americans took over after 1898, and in 1901 President Theodore Roosevelt reserved the bay and its shores for the US Navy. The town was bombed and burned in World War II; the Spanish Gate and the Station Chapel were among the few landmarks left.\n\nOlongapo was turned over to the Philippine government on December 7, 1959 and became a chartered city on June 1, 1966. After Mount Pinatubo erupted on June 15, 1991 and the Senate declined to renew the bases agreement, the Navy left in 1992 and the base became the Subic Bay Freeport, run by the Subic Bay Metropolitan Authority.",
+      "source": "https://en.wikipedia.org/wiki/Olongapo"
+    },
+    "getting_there": {
+      "intro": "Olongapo is about 126 km northwest of Manila at the southern entrance of Zambales, reached by SCTEX and the Subic Freeport Expressway.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 3 to 4 hours",
+          "detail": "Victory Liner buses run from its Manila terminals to its own terminal in Olongapo."
+        },
+        {
+          "icon": "car",
+          "title": "By car via SCTEX",
+          "subtitle": "about 2.5 to 3 hours",
+          "detail": "Take NLEX to SCTEX and follow it to the Subic end, then continue to the freeport gates and the city."
+        },
+        {
+          "icon": "plane",
+          "title": "Via Clark International Airport",
+          "subtitle": "about 1 hour by road",
+          "detail": "Fly into Clark in Pampanga and drive west on SCTEX. Subic Bay International Airport, inside the freeport, handles charter flights."
+        }
+      ],
+      "footer": "Jeepneys and tricycles run color-coded routes by district. Taxis exist but are few."
+    },
+    "local_tip": "Learn the jeepney colors before heading out. Olongapo's jeepneys are color-coded by route and district, which makes them easy to use once you know which one goes to Barretto or Santa Rita.",
+    "faq": [
+      {
+        "question": "Are Zoobic Safari and Ocean Adventure in Olongapo?",
+        "answer": "They are inside the Subic Bay Freeport but on the Bataan side, in Morong. They are a short drive from the city's waterfront district."
+      },
+      {
+        "question": "How many days do I need in Olongapo?",
+        "answer": "A weekend covers the boardwalk, the Spanish Gate, Baloy Beach and a few meals downtown. Add a day if you want the freeport's theme parks."
+      },
+      {
+        "question": "How do I get around Olongapo?",
+        "answer": "Use the color-coded jeepneys and tricycles. Taxis are limited, so a car helps for the more spread-out freeport sights."
+      },
+      {
+        "question": "Is Olongapo good for families?",
+        "answer": "Yes. The boardwalk and All Hands Beach are easy with kids, and the city is only a few hours from Manila by expressway."
+      },
+      {
+        "question": "When is the Olongapo Mardi Gras?",
+        "answer": "Every October along Magsaysay Drive, usually over three days. Check the city's announcements for the exact dates."
+      }
+    ],
+    "tags": ["Subic Bay", "Beaches", "Heritage", "Food trip", "Mardi Gras"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Olongapo",
+      "https://en.wikipedia.org/wiki/Olongapo_Spanish_gate",
+      "https://en.wikipedia.org/wiki/Subic_Special_Economic_and_Freeport_Zone",
+      "https://en.wikipedia.org/wiki/Ocean_Adventure",
+      "https://www.grab.com/ph/attractions/olongapo-city/",
+      "https://www.philstar.com/lifestyle/travel-and-tourism/2013/06/30/959694/all-hands-beach-turtle-nesting-site-subic",
+      "https://playintourist.blogspot.com/2019/11/hiking-three-crosses-of-mt-balimpuyo.html",
+      "https://www.philstar.com/entertainment/2010/10/28/624521/mardi-gras-olongapo",
+      "https://www.philstar.com/lifestyle/sunday-life/2012/12/09/883427/sm-philippine-star-tie-highlights-best-sinigang-na-diana-and-pastillas-recipes-my-city-my-sm-my-cuisine-goes-olongapo",
+      "https://www.gmanetwork.com/news/newstv/angpinaka/376561/the-top-10-yummiest-restaurants-in-olongapo/story"
+    ]
+  }
+]

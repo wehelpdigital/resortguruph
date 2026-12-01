@@ -1,0 +1,951 @@
+[
+  {
+    "psgc": "037108000",
+    "town": "Palauig",
+    "province": "Zambales",
+    "thin": false,
+    "lede": "Palauig is a farming and fishing town just north of Iba, the provincial capital, and it holds two of the best-known outdoor trips in Zambales: Magalawa Island, a white-sand island a short boat ride off its coast, and Mt. Tapulao, the highest mountain in the province.",
+    "summary": [
+      "Palauig is on the national road about 14 km northwest of Iba, roughly five to six hours from Manila by Victory Liner.",
+      "Magalawa Island is a 10 to 20 minute boat ride from Luan, a short tricycle ride from the highway at Barangay Pangolingan; the island's two resorts arrange the boats.",
+      "Mt. Tapulao, at about 2,037 meters, starts at Sitio Dampay in Barangay Dampay-Salaza and follows an old mining road for most of its roughly 18 km trail; a local guide is required.",
+      "Beach resorts line the mainland coast in Barangay Locloc.",
+      "The town fiesta, for the Immaculate Conception, falls on December 8."
+    ],
+    "why": "Palauig gives you a quiet island day and a long mountain climb on the same stretch of coast, away from the weekend crowds of the southern coves. It is also an easy side trip if you are already staying in Iba.",
+    "when": "November to May is the season, when the crossing to Magalawa is usually calm and the Tapulao trail is dry, and November to February are the coolest months for the climb. From about June to October the southwest monsoon brings heavy rain and rough water, and boat crossings can be called off.",
+    "where_to_base": "Spend the night on Magalawa at one of its two island resorts, or base in Iba, a short ride south, which has more inns and transport. Tapulao hikers usually camp near the bunkhouse on the mountain or start from the jump-off before dawn.",
+    "who": "Beach campers who want a quiet island and hikers ready for a long, steady climb.",
+    "spots": [
+      {
+        "name": "Magalawa Island",
+        "type": "island",
+        "desc": "A flat island of about 56 hectares off the Palauig coast, with fine white sand, shady trees along the shore and a small fishing settlement. Two resorts, Armada and Ruiz, share the island and run day tours and overnight stays, and the shallows off the Armada side have a sandbar and sea grass where starfish are common.",
+        "tip": "Get off the bus at Barangay Pangolingan near Radio Veritas Road, take a tricycle to the Armada compound in Luan and book the boat with your resort ahead; swim only inside the buoyed areas, since some spots have strong currents.",
+        "photo_query": "Magalawa Island Palauig Zambales"
+      },
+      {
+        "name": "Mt. Tapulao",
+        "type": "mountain",
+        "desc": "Also called High Peak, this is the highest mountain in Zambales at about 2,037 meters. Most of the 18 km trail is an old mining road that climbs from open fields through rainforest into pine forest, and the last 30 to 45 minutes pass through mossy forest to a summit ringed by stunted trees.",
+        "tip": "Register at the barangay station in Sitio Dampay, hire the required guide and start before dawn; nights near the bunkhouse can drop to around 6 degrees Celsius late in the year, so pack a warm layer.",
+        "photo_query": "Mt. Tapulao Palauig Zambales"
+      },
+      {
+        "name": "Parish of the Immaculate Conception",
+        "type": "church",
+        "desc": "The town's Catholic parish, established in 1873 and now part of the Diocese of Iba. It is the center of Palauig's December 8 fiesta.",
+        "tip": "Expect the church to be full around December 8; on other days it makes a quick stop on the way to or from Magalawa.",
+        "photo_query": "Immaculate Conception Parish Church Palauig Zambales"
+      },
+      {
+        "name": "Locloc beaches",
+        "type": "beach",
+        "desc": "The coastal barangay of Locloc has Palauig's string of mainland beach resorts, which the municipal tourism office promotes alongside Magalawa. It is the option for a swim that needs no boat.",
+        "tip": "Ask the bus conductor to drop you at Locloc and choose a resort on arrival, since day-use arrangements differ from place to place.",
+        "photo_query": "Locloc beach Palauig Zambales"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Zambales carabao mangoes",
+        "desc": "Mangoes are the province's signature crop and are most plentiful from January to April, the best months to buy them in Palauig and nearby Iba."
+      },
+      {
+        "name": "Fresh seafood on Magalawa",
+        "desc": "Fishing communities around the island supply the seafood served at the resorts, and grilled fish is the usual lunch on a day tour.",
+        "where": "Included in most Magalawa resort packages"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of the Immaculate Conception",
+        "when": "December 8",
+        "desc": "Palauig's town fiesta, held for the patroness of its parish, which dates from 1873."
+      }
+    ],
+    "history": {
+      "heading": "A Sambal town below the province's highest peak",
+      "body": "Palauig was founded as a town in 1870, and its parish of the Immaculate Conception followed in 1873. It was re-established as a municipality on January 1, 1910, early in the American period, and its people speak Sambal, Ilocano and Tagalog.\n\nThe town reaches from the sea into the Zambales Mountains, where Mt. Tapulao rises to the highest point in the province. The rocky road hikers now follow up the mountain was built for trucks that hauled ore, and Palauig's coast faces the West Philippine Sea toward Bajo de Masinloc, the shoal the Philippines places under neighboring Masinloc.",
+      "source": "https://en.wikipedia.org/wiki/Palauig"
+    },
+    "getting_there": {
+      "intro": "Palauig is on the national road about 14 km north of Iba, five to six hours from Manila by bus.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 5 to 6 hours",
+          "detail": "Victory Liner buses bound for Santa Cruz, Zambales pass through Palauig after Iba; for Magalawa, ask to be dropped at Barangay Pangolingan near Radio Veritas Road."
+        },
+        {
+          "icon": "car",
+          "title": "By car via SCTEX and Olongapo",
+          "subtitle": "about 5 to 6 hours",
+          "detail": "Take NLEX and SCTEX to the Subic freeport, cross Olongapo, then follow the national road north through San Antonio and Iba to Palauig."
+        }
+      ],
+      "footer": "Tricycles wait along the highway for the short rides to Luan and Locloc; the tricycle ride inland to the Tapulao jump-off at Sitio Dampay takes 30 to 45 minutes."
+    },
+    "local_tip": "Book Magalawa through the resort before you leave home, since the boat, entrance and meals are usually sold as one package and each resort uses its own landing in Luan.",
+    "faq": [
+      {
+        "question": "How do I get to Magalawa Island?",
+        "answer": "Take a bus to Barangay Pangolingan in Palauig, then a tricycle to the Armada compound in Luan, where boats cross to the island in 10 to 20 minutes. The resorts arrange the boats, so book ahead."
+      },
+      {
+        "question": "How long does it take to climb Mt. Tapulao?",
+        "answer": "Most hikers take 5 to 9 hours to reach the summit and 3 to 5 hours to come down. Many split it over two days and camp near the bunkhouse, and a local guide is required."
+      },
+      {
+        "question": "Can I stay overnight on Magalawa Island?",
+        "answer": "Yes. The resorts have tent spaces, huts and rooms, and camping and bonfires are allowed only in the designated areas."
+      },
+      {
+        "question": "When is the best time to visit Palauig?",
+        "answer": "November to May, for calm seas and dry trails. For Mt. Tapulao, November to February are the coolest months."
+      }
+    ],
+    "tags": ["Island camping", "Mt. Tapulao", "Mountain climbing", "Beaches", "Starfish"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Palauig",
+      "https://www.lakadpilipinas.com/2019/04/zambales-magalawa-island-peaceful.html",
+      "https://backpackingphilippines.com/2014/03/how-to-get-to-magalawa-island-palauig.html",
+      "https://www.pinoymountaineer.com/?p=1330",
+      "https://lakbaypinas.com/?p=4406",
+      "https://www.parishph.com/2022/07/parish-of-immaculate-conception-palauig.html",
+      "https://www.taraletsanywhere.com/best-zambales-tourist-spots"
+    ]
+  },
+  {
+    "psgc": "037109000",
+    "town": "San Antonio",
+    "province": "Zambales",
+    "thin": false,
+    "lede": "San Antonio is the jump-off for the southern Zambales coves: from the fishing village of Pundaquit, outrigger boats run to Anawangin, Nagsasa, Talisayin and Silanguin and out to Capones Island and its 1890 Spanish lighthouse. In town, Casa San Miguel has run a music school, galleries and a heritage museum in Barangay San Miguel since 1993.",
+    "summary": [
+      "Victory Liner buses bound for Iba or Santa Cruz stop at the San Antonio Public Market, about 4 to 5 hours from Manila; a tricycle to Pundaquit takes about 20 minutes.",
+      "Boat rates are not standard, so agree on the stops and the pickup time before leaving; a small environmental fee is collected at the Pundaquit entrance.",
+      "Anawangin and Nagsasa have gray sand left by the 1991 Pinatubo eruption and groves of agoho trees; neither has steady electricity or phone signal.",
+      "December to April is the driest stretch, while the southwest monsoon, roughly June to October, brings rough seas and cancelled trips.",
+      "Buy food and water at the public market before heading out, since cove stores carry only snacks and basics."
+    ],
+    "why": "Few places this close to Manila let you camp on a cove with no road to it and climb a hill for a view of the coast the same afternoon. The boat loop also takes in an 1890 lighthouse and a sandbar island, so a single day covers a lot of ground.",
+    "when": "December to April is the driest period, and weekdays from November to February are the quietest; weekends from March to May are the busiest, when Anawangin turns into a tent town. Skip the habagat months, roughly June to October, when the sea turns rough and boats may not sail.",
+    "where_to_base": "Sleep in Pundaquit or San Miguel for an early boat, or camp overnight at Anawangin, Nagsasa or Silanguin with your own tent. Casa San Miguel in Barangay San Miguel also runs a small bed and breakfast.",
+    "who": "Campers, barkadas and families who are fine with basic toilets, plus hikers and anyone curious about the music school at Casa San Miguel.",
+    "spots": [
+      {
+        "name": "Pundaquit Beach",
+        "type": "beach",
+        "desc": "The fishing village of Pundaquit is where the island-hopping boats line up, so by day its beach is more boats than lounging sand. At dusk it is the place to watch the sun go down between Capones and Camara islands.",
+        "tip": "Arrive early to arrange your boat, and be back on the beach by late afternoon for the sunset; the tricycle from the San Antonio Public Market takes about 20 minutes.",
+        "photo_query": "Pundaquit Beach San Antonio Zambales"
+      },
+      {
+        "name": "Capones Island",
+        "type": "island",
+        "desc": "A long, rocky island about 1.9 km end to end and roughly 4 km off the coast, with cliffs and boulders on its western side and a crescent of white coral sand on the east. On calm days the water off the eastern beach is clear enough for snorkeling over coral.",
+        "tip": "Boats leave Pundaquit or San Miguel early to avoid the heat and the afternoon chop; there are no stores on the island, so bring food and water.",
+        "photo_query": "Capones Island Zambales"
+      },
+      {
+        "name": "Capones Island Lighthouse (Faro de Punta Capones)",
+        "type": "heritage",
+        "desc": "A brick Spanish-era tower on the island's western heights, first lit in 1890 to guide ships toward Subic Bay and the entrance of Manila Bay, and listed as an Important Cultural Property. The light still works on solar power, but the keeper's house and outbuildings are in ruins, and in 2026 the town began planning a restoration of the station.",
+        "tip": "Boats cannot land at low tide, so time the stop with your boatman; the path up is uneven and the old fence and staircase are badly rusted, so wear shoes with grip and watch your step.",
+        "photo_query": "Capones Island Lighthouse San Antonio Zambales"
+      },
+      {
+        "name": "Camara Island",
+        "type": "island",
+        "desc": "A small rocky island near Capones with white sand, odd rock formations and a sandbar that joins it to a neighboring islet at low tide. It has no facilities and camping is not allowed, so it works as a swimming stop on the way back to Pundaquit.",
+        "tip": "Ask your boatman to time the stop for low tide if you want to walk the sandbar, and wear aqua shoes because parts of the shore are rocky.",
+        "photo_query": "Camara Island Zambales"
+      },
+      {
+        "name": "Anawangin Cove",
+        "type": "beach",
+        "desc": "A crescent-shaped cove of gray sand from the 1991 Mt. Pinatubo eruption, backed by agoho trees and grassy hills and about 20 minutes by boat from Pundaquit. It has the most resorts and activity of the coves, a shallow inlet crossed by a small footbridge, and a cemented path up a hill to a viewpoint that charges a small fee.",
+        "tip": "Watch for rip currents and sudden drop-offs, wear slippers because the ash sand gets very hot, and avoid weekends from March to May if you want space to pitch a tent.",
+        "photo_query": "Anawangin Cove San Antonio Zambales"
+      },
+      {
+        "name": "Talisayin Cove",
+        "type": "beach",
+        "desc": "A small, quiet cove, also spelled Talisayen, that sees far fewer visitors than Anawangin and Nagsasa. Boats include it on cove-hopping loops from Pundaquit, and small groups can stay overnight.",
+        "tip": "Add it as a lunch stop to a Nagsasa or Anawangin boat hire, and bring everything you need since there is little to buy.",
+        "photo_query": "Talisayin Cove Zambales"
+      },
+      {
+        "name": "Nagsasa Cove",
+        "type": "beach",
+        "desc": "A long cove of fine gray Pinatubo ash, about twice the size of Anawangin and quieter, with very shallow water, a lagoon that reflects the grassy hills and an Aeta community that runs small stores. A short climb at the south end looks over the whole cove, and a small waterfall lies about 30 minutes' walk inland.",
+        "tip": "The boat from Pundaquit takes roughly 30 minutes to an hour; hire a local guide for the falls, and bring a tent, food and drinking water because there is no electricity.",
+        "photo_query": "Nagsasa Cove San Antonio Zambales"
+      },
+      {
+        "name": "Silanguin Cove",
+        "type": "beach",
+        "desc": "The farthest cove from Pundaquit, with light gray sand rather than ash, agoho trees growing on the sand and the largest beach area of the group. It is also where hikers end the traverse from Mt. Cinco Picos in Subic.",
+        "tip": "Plan a full day or an overnight since it is the longest boat ride; the campsite rents huts, but bring your own food and water.",
+        "photo_query": "Silanguin Cove Zambales"
+      },
+      {
+        "name": "Mt. Pundaquit",
+        "type": "mountain",
+        "desc": "A grassy mountain of about 464 meters behind Pundaquit, also called Mt. Anawangin, whose trail climbs over the summit and drops down to Anawangin Cove. The crossing takes about 4 to 5 hours and is the walking alternative to the boat.",
+        "tip": "Hire a local guide in Pundaquit, since hikers without one have lost the trail, start at dawn to beat the midday sun, and arrange a boat to pick you up at the cove.",
+        "photo_query": "Mt. Pundaquit Anawangin Zambales"
+      },
+      {
+        "name": "Casa San Miguel",
+        "type": "museum",
+        "desc": "An arts center on Evangelista Street in Barangay San Miguel, founded in 1993 by violinist Coke Bolipata, with a music school for local children, galleries, a small theater and the Museum of Community Heritage, which tells the story of San Antonio and San Miguel. It also has a cafe and a small bed and breakfast, and it hosts the long-running Pundaquit Festival of concerts and exhibits.",
+        "tip": "Take a tricycle from the public market or from Pundaquit, and check the center's page for concert dates before you go.",
+        "photo_query": "Casa San Miguel San Antonio Zambales"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Kakanin",
+        "desc": "Rice cakes and other native snacks are a known buy at the San Antonio Public Market, the same place the buses stop.",
+        "where": "San Antonio Public Market"
+      },
+      {
+        "name": "Grilled fresh catch",
+        "desc": "Pundaquit is a fishing village, and boatmen will fish on the way to the coves if you ask before leaving, which makes for a grilled lunch on the sand.",
+        "where": "Arrange with your boatman in Pundaquit"
+      },
+      {
+        "name": "Zambales carabao mangoes",
+        "desc": "Casa San Miguel sits among mango orchards, and the province's mangoes are most plentiful from January to April."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Pundaquit Festival",
+        "when": "Dates vary by year; check Casa San Miguel's announcements",
+        "desc": "Casa San Miguel's community arts season of concerts, exhibits and workshops, featuring its young scholars and resident artists such as the Pundaquit Virtuosi string ensemble."
+      }
+    ],
+    "history": {
+      "heading": "From hunting grounds to cove country",
+      "body": "The land around San Antonio was a hunting ground for indigenous hunters from the northern Zambales towns until settlers from Paoay, Ilocos Norte, arrived around 1830. The settlement became a district in 1836 and a town in 1849, named for St. Anthony of Padua.\n\nIn the 20th century the U.S. Navy ran its Naval Communications Station San Miguel here, and the Americans left after the 1991 Pinatubo eruption. The same eruption covered the southern coves in gray ash, the sand that now draws campers to Anawangin and Nagsasa.",
+      "source": "https://en.wikipedia.org/wiki/San_Antonio,_Zambales"
+    },
+    "getting_there": {
+      "intro": "San Antonio is on the national road about 48 km south of Iba, and Victory Liner buses from Manila drop passengers at the town's public market.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 4 to 5 hours",
+          "detail": "Take a Victory Liner bus bound for Iba or Santa Cruz and tell the conductor to drop you at the San Antonio Public Market, which comes several towns before the end of the line."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus via Olongapo or Clark",
+          "subtitle": "about 1 hour from Olongapo",
+          "detail": "Buses run often from Manila, and from Dau near Clark Airport, to Olongapo, where you can transfer to a northbound bus to San Antonio."
+        }
+      ],
+      "footer": "Tricycles run from the public market to Pundaquit in about 20 minutes and to Casa San Miguel. From Pundaquit, outrigger boats reach Anawangin in about 20 minutes and Nagsasa in roughly 30 minutes to an hour."
+    },
+    "local_tip": "Agree on every stop and the pickup time with your boatman before leaving Pundaquit, and plan to be back before the afternoon wind builds the waves.",
+    "faq": [
+      {
+        "question": "How do I get to Anawangin and Nagsasa from Manila?",
+        "answer": "Ride a Victory Liner bus to the San Antonio Public Market, take a tricycle to Pundaquit and hire a boat. Anawangin is about 20 minutes away and Nagsasa roughly 30 minutes to an hour."
+      },
+      {
+        "question": "Is there electricity or signal in the coves?",
+        "answer": "Very little. Nagsasa has no electricity and weak or no signal, and Anawangin relies on generators, so bring a power bank and a flashlight."
+      },
+      {
+        "question": "When should I avoid going?",
+        "answer": "During the southwest monsoon, roughly June to October, when seas get rough and boat trips can be cancelled. Weekends from March to May are the most crowded."
+      },
+      {
+        "question": "Can I visit the Capones Island lighthouse?",
+        "answer": "Yes, as part of an island-hopping trip from Pundaquit or San Miguel. Boats cannot land at low tide, and the keeper's buildings are in ruins, so wear proper shoes."
+      },
+      {
+        "question": "Is San Antonio good for families?",
+        "answer": "Anawangin is the easiest cove for families, with resorts, toilets and a short boat ride. Keep children close in the water because of rip currents and drop-offs."
+      }
+    ],
+    "tags": ["Coves", "Camping", "Island hopping", "Lighthouses", "Hiking", "Arts and music"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Antonio,_Zambales",
+      "https://www.thepoortraveler.net/2014/05/guide-pundaquit-san-antonio-zambales-beaches-philippines/",
+      "https://www.thepoortraveler.net/?p=31682",
+      "https://www.thepoortraveler.net/2018/03/anawangin-cove/",
+      "https://www.lakwatsero.com/destinations/nagsasa-cove/",
+      "https://www.philippinebeaches.org/san-antonio-zambales-island-hopping",
+      "https://en.wikipedia.org/wiki/Capones_Island",
+      "https://en.wikipedia.org/wiki/Capones_Island_Lighthouse",
+      "https://moderncampground.com/asia/philippines/capones-lighthouse-restoration-includes-plans-for-restaurant-and-glamping/",
+      "https://beautyofthephilippines.com/capones-island",
+      "https://philstar.com/other-sections/starweek-magazine/2015/03/22/1436050/pundaquits-best-kept-secret",
+      "https://www.pinoymountaineer.com/?p=1260"
+    ]
+  },
+  {
+    "psgc": "037110000",
+    "town": "San Felipe",
+    "province": "Zambales",
+    "thin": false,
+    "lede": "San Felipe is a small coastal town between San Narciso and Cabangan whose seaside sitio of Liwliwa grew from a fishing village into a laid-back surf spot. Inland, Barangay Feria has two swimming-hole waterfalls that pair well with a beach weekend.",
+    "summary": [
+      "Liwliwa is in Barangay Santo Niño, 15 to 20 minutes by tricycle from where the buses drop passengers in town.",
+      "Its gray-sand beach break suits beginners, with surf schools and board rentals along the shore; most guides put the steadiest waves between about October and March.",
+      "Wave erosion has eaten into the Liwliwa shore since 2024, and in 2026 several resorts were damaged or closed for a time, so confirm your booking before you travel.",
+      "Lubong-Nangoloan (Anghalo) Falls and Grotto Falls in Barangay Feria are fullest in the rainy months and can dry to a trickle in summer.",
+      "Olive ridley sea turtles nest on this coast from November to April; about 70 hatchlings were released at Barangay Maloma in March 2026."
+    ],
+    "why": "Liwliwa offers gentle beach-break waves for learning, simple lodges and sunsets over the West Philippine Sea, about four hours from Manila by car. A morning at the Feria waterfalls and an afternoon surf fit easily into one day.",
+    "when": "Come from about October to April for steady surf and dry beach days with clear sunsets; the falls are fullest from July to November. The June to October monsoon also brings storms, erosion and rough water, so check conditions before a rainy-season trip.",
+    "where_to_base": "Stay in Liwliwa itself, where homestays, surf lodges and beachfront resorts sit along the shore. San Narciso, a short ride south, has more resorts if Liwliwa is full.",
+    "who": "First-time surfers, couples and small groups who want a simple beach town with good sunsets.",
+    "spots": [
+      {
+        "name": "Liwliwa Beach",
+        "type": "beach",
+        "desc": "A long gray-sand beach in Sitio Liwliwa, Barangay Santo Niño, lined with agoho trees, surf schools, small cafes and beachfront lodges. The beach break is mostly gentle and good for learning, bigger sets form near the river mouth, and the sunset over the West Philippine Sea is the evening routine.",
+        "tip": "Book a lesson with one of the surf camps on the beach, swim only when the waves are small, and check that your resort is open, since erosion forced several to close for a time in 2026.",
+        "photo_query": "Liwliwa Beach San Felipe Zambales"
+      },
+      {
+        "name": "Lubong-Nangoloan Falls (Anghalo Falls)",
+        "type": "waterfall",
+        "desc": "A three-level waterfall in Barangay Feria with a wide, deep basin for swimming at the bottom, a second level reached by 58 steps and a steeper upper basin used for jumping. Cottages, tables and toilets sit beside the first pool.",
+        "tip": "Walk 15 to 20 minutes from the jump-off or ride the carabao cart, register at the cottage area, and do not attempt the upper level without a local guide.",
+        "photo_query": "Lubong Nangoloan Falls San Felipe Zambales"
+      },
+      {
+        "name": "Grotto Falls (Cabaruan Falls)",
+        "type": "waterfall",
+        "desc": "A gentle waterfall in Barangay Feria named for the statue of the Virgin Mary that faces its plunge pool. It has two cascades, one natural and one built, and two shallow pools, which makes it the most child-friendly of the town's falls.",
+        "tip": "Hire a tricycle from town for the round trip and agree on a pickup time; diving and jumping are not allowed, and the falls run low in the dry season.",
+        "photo_query": "Grotto Falls San Felipe Zambales"
+      },
+      {
+        "name": "Maloma Beach",
+        "type": "beach",
+        "desc": "Barangay Maloma, the town's most populous barangay, has a quieter stretch of beach than Liwliwa. Olive ridley sea turtles nest along this shore, and in March 2026 about 70 hatchlings were released here with residents, officials and tourists watching.",
+        "tip": "Go by tricycle from the town center, and if you see marked nests keep your distance, since harming turtles or taking their eggs is against the law.",
+        "photo_query": "Maloma beach San Felipe Zambales"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Fresh catch from Liwliwa fishermen",
+        "desc": "Liwliwa is still a fishing village, and visitors often buy fish and shellfish from local fishermen to grill at their lodge.",
+        "where": "Ask your resort or the fishermen on the beach in the morning"
+      },
+      {
+        "name": "Zambales carabao mangoes",
+        "desc": "The province's best-known fruit, sold all along the coast and most plentiful from January to April."
+      }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "Bobulon becomes San Felipe",
+      "body": "San Felipe was once called Bobulon. Local tradition links its present name to Felipe, one of four Ilocano brothers whose names are also carried by San Marcelino, San Antonio and San Narciso, and the town was separated from San Narciso as its own municipality on March 1, 1908.\n\nThe 1991 eruption of Mt. Pinatubo left about a meter of ash on San Felipe, though damage here was lighter than in other towns. Since 2024 the shore at Liwliwa and nearby Sindol has been eroding; residents blame sand dredging near the Santo Tomas River, while the DENR and the Mines and Geosciences Bureau have said dredging is not the cause.",
+      "source": "https://en.wikipedia.org/wiki/San_Felipe,_Zambales"
+    },
+    "getting_there": {
+      "intro": "San Felipe is on the national road about 42 km north of Olongapo and 36 km south of Iba.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 4 to 5 hours",
+          "detail": "Take a Victory Liner bus bound for Iba from Cubao, Pasay or Caloocan and get off in San Felipe town proper, or ride to Olongapo and transfer to a northbound bus."
+        },
+        {
+          "icon": "car",
+          "title": "By car via NLEX and SCTEX",
+          "subtitle": "about 4 hours",
+          "detail": "Drive to the Subic freeport, pass through Olongapo and follow the national road north through Subic, Castillejos, San Marcelino and San Narciso."
+        }
+      ],
+      "footer": "Tricycles wait near the town center where buses stop; Liwliwa is 15 to 20 minutes away, and the Feria waterfalls about 20 to 30 minutes from most Liwliwa resorts."
+    },
+    "local_tip": "Before a rainy-season trip, check your resort's latest posts or call ahead, because waves and erosion have shut parts of the Liwliwa shore for weeks at a time.",
+    "faq": [
+      {
+        "question": "Is Liwliwa good for beginner surfers?",
+        "answer": "Yes. The beach break is mostly gentle, and the surf schools on the beach rent boards and give lessons."
+      },
+      {
+        "question": "When is the surf season in Liwliwa?",
+        "answer": "Most guides name October to March as the steadiest months, and some surfers prefer the bigger swells of the rainy season. Small waves for lessons show up much of the year."
+      },
+      {
+        "question": "How far are the waterfalls from Liwliwa?",
+        "answer": "Lubong-Nangoloan Falls is about 20 to 30 minutes from most Liwliwa resorts, then a 15 to 20 minute walk or carabao ride from the jump-off."
+      },
+      {
+        "question": "Has erosion affected Liwliwa?",
+        "answer": "Yes. Waves have eroded the shore since 2024, and in 2026 several resorts were damaged or closed for a time. Confirm your booking before traveling."
+      }
+    ],
+    "tags": ["Surfing", "Liwliwa", "Waterfalls", "Sunsets", "Sea turtles"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Felipe,_Zambales",
+      "https://outoftownblog.com/liwliwa-beach",
+      "https://transitpinas.com/liwliwa-san-felipe-zambales/",
+      "https://thesurfatlas.com/surfing-in-philippines/surfing-in-zambales/",
+      "https://www.taraletsanywhere.com/lubong-nangoloan-falls",
+      "https://playintourist.blogspot.com/2017/04/grotto-falls-san-felipe-zambales.html",
+      "https://tribune.net.ph/2026/09/12/dike-collapse-worsens-liwliwa-coastal-crisis",
+      "https://www.gmanetwork.com/news/lifestyle/content/955354/zambales-town-calls-for-end-of-sand-dredging-as-local-tourism-suffers/story",
+      "https://tribune.net.ph/2026/03/14/70-olive-ridley-sea-turtle-hatchlings-released-in-zambales",
+      "https://www.philatlas.com/luzon/r03/zambales/san-felipe.html"
+    ]
+  },
+  {
+    "psgc": "037111000",
+    "town": "San Marcelino",
+    "province": "Zambales",
+    "thin": false,
+    "lede": "San Marcelino is one of the two inland towns of Zambales, a farm town known for its singkamas and for Lake Mapanuepe, which formed when Mt. Pinatubo's lahar dammed a river valley and drowned three barangays. The steeple and cross of a sunken chapel still stand above the water.",
+    "summary": [
+      "San Marcelino is on the national road about 27 km north of Olongapo and has no coastline of its own.",
+      "Lake Mapanuepe is in Barangay Aglao, 30 to 45 minutes by tricycle from the public market; register at the Aglao tourism area before taking a boat.",
+      "The lakeside campsites are off-grid, with no hotels, no ATMs and no cell signal.",
+      "Sedans must park at Aglao; SUVs and 4x4s need a local guide to cross the lahar riverbed, and the crossings can be impassable in the rainy season.",
+      "The Singkamas Festival is held in the last week of February, together with the town fiesta."
+    ],
+    "why": "Lake Mapanuepe shows what the 1991 eruption did to this part of Zambales: grassy hills around a wide lake, with the steeple of a drowned chapel rising from the water. It is an easy overnight camp from Manila for anyone with a tent.",
+    "when": "November to May is the season, when the river crossings are passable and the steeple stands well clear of the water, most fully from March to May. Avoid the rainy months, roughly June to October, when the crossings can close.",
+    "where_to_base": "Camp at the lake, either in the shaded sites near the inlet or on the open grassy hills facing the steeple. Otherwise stay in San Narciso, San Antonio or Olongapo and visit on a day trip.",
+    "who": "Campers, overlanders with 4x4s and travelers interested in the Pinatubo story.",
+    "spots": [
+      {
+        "name": "Lake Mapanuepe",
+        "type": "lake",
+        "desc": "A lake of about 648 hectares and up to 25 meters deep that formed in 1991 and 1992, when lahar from Mt. Pinatubo blocked the Mapanuepe River and flooded the valley. The Marella and Mapanuepe rivers meet here to become the Santo Tomas River, and the grassy hills and agoho groves around the water are used for overnight camping.",
+        "tip": "Take a tricycle from the San Marcelino Public Market to the Aglao registration area, then a banca of about 15 minutes to the campsites; bring all your food and water, and pegs strong enough for the night wind on the hills.",
+        "photo_query": "Mapanuepe Lake San Marcelino Zambales"
+      },
+      {
+        "name": "Sunken Church of Buhawen (Saint Barbara Chapel)",
+        "type": "heritage",
+        "desc": "The steeple and large metal cross of Saint Barbara's Chapel, a visita that served the drowned barangay of Buhawen, still stand above the surface of the lake. They are the only visible trace of the communities of Aglao, Buhawen and Pili that the lake covered.",
+        "tip": "Rent a boat from Aglao to get close; the steeple is most exposed in the dry months, and late afternoon gives the best light for photos.",
+        "photo_query": "Mapanuepe Lake sunken church steeple"
+      },
+      {
+        "name": "St. William Parish Church (San Guillermo)",
+        "type": "church",
+        "desc": "The town's Catholic church on the plaza of Barangay San Guillermo, with a parish history going back to 1875. Its patron recalls Father Guillermo, the Spanish priest who brought Christianity to the early Ilocano settlers.",
+        "tip": "Come in the last week of February, when the town fiesta and the Singkamas Festival fill the streets around the church.",
+        "photo_query": "San Guillermo Parish Church San Marcelino Zambales"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Singkamas",
+        "desc": "Jicama, the crisp root crop grown on the town's farmland, is the reason for the yearly Singkamas Festival, and San Marcelino calls itself the singkamas capital of the Philippines."
+      },
+      {
+        "name": "Zambales carabao mangoes",
+        "desc": "San Marcelino also holds a mango festival for the province's signature fruit, which is most plentiful from January to April."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Singkamas Festival",
+        "when": "Last week of February",
+        "desc": "Begun in 2002, it celebrates the jicama harvest with several days of events ending in a parade and street dancing, held together with the town fiesta."
+      }
+    ],
+    "history": {
+      "heading": "Ilocano settlers and a drowned valley",
+      "body": "Ilocano families, among them the Corpus, Udan, Ragadio, Ragui, Rabanes and Fabunan clans, first settled on Vega Hill, moved to Mangaring (now Linasin) and finally to the present poblacion. The town is named after Marcelino, its first teniente del barrio, and residents first elected their own president, Matias Apostol, on January 14, 1906.\n\nOn January 29, 1945, American troops landed on the coast northwest of the town, after Filipino guerrillas under Capt. Ramon Magsaysay had secured the San Marcelino airstrip. In 1991 the eruption of Mt. Pinatubo and the lahar flows that followed reshaped the eastern barangays and created Lake Mapanuepe.",
+      "source": "https://sanmarcelinozambales.gov.ph/?p=28"
+    },
+    "getting_there": {
+      "intro": "San Marcelino is on the national road about 27 km north of Olongapo, the next town after Castillejos for northbound buses.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 4 to 5 hours",
+          "detail": "Ride a Victory Liner bus signed Iba or Santa Cruz and ask to be dropped at the San Marcelino Public Market."
+        },
+        {
+          "icon": "car",
+          "title": "By car via NLEX and SCTEX",
+          "subtitle": "about 3.5 hours to the lake",
+          "detail": "Take NLEX and SCTEX to Subic, pass Olongapo and stay on the national highway to San Marcelino; ignore app shortcuts through the mountain roads near Subic and Tipo."
+        }
+      ],
+      "footer": "From the public market, hire a special-trip tricycle to Aglao, 30 to 45 minutes on a road that turns rough and dusty. Bancas from Aglao take about 15 minutes to the campsites."
+    },
+    "local_tip": "Bring enough cash for the entrance, eco and environmental fees and the boat, because there are no ATMs in Aglao or at the lake.",
+    "faq": [
+      {
+        "question": "How do I get to Lake Mapanuepe?",
+        "answer": "Take a bus to the San Marcelino Public Market, hire a tricycle to the Aglao registration area, then ride a banca for about 15 minutes to the campsites."
+      },
+      {
+        "question": "Can I drive my car to the campsite?",
+        "answer": "Only SUVs and 4x4s with a mandatory local guide, and SUVs only in the dry season. Sedans park at Aglao and continue by boat."
+      },
+      {
+        "question": "Can you swim in Lake Mapanuepe?",
+        "answer": "Some visitors do, but mercury from an abandoned copper mine on the eastern shore once leaked into the lake. It is believed to have been diluted since, but swimming is at your own risk."
+      },
+      {
+        "question": "When is the Singkamas Festival?",
+        "answer": "In the last week of February, together with the San Marcelino town fiesta."
+      }
+    ],
+    "tags": ["Lake Mapanuepe", "Camping", "Pinatubo history", "Singkamas", "Off-road"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Marcelino",
+      "https://en.wikipedia.org/wiki/Mapanuepe_Lake",
+      "https://www.philstar.com/lifestyle/2022/07/04/2192788/drive-now-new-zealand-zambales",
+      "https://lakbaypinas.com/?p=2510",
+      "https://sanmarcelinozambales.gov.ph/?p=28",
+      "https://gcatholic.org/churches/asia-east/58492",
+      "https://newsinfo.inquirer.net/1735751/singkamas-festival-of-san-narciso-zambales-springs-back-to-life"
+    ]
+  },
+  {
+    "psgc": "037112000",
+    "town": "San Narciso",
+    "province": "Zambales",
+    "thin": false,
+    "lede": "San Narciso is a flat coastal town between San Antonio and San Felipe, about three hours' drive from Manila. Its long gray-sand shore at Barangay La Paz is where beginners learn to surf and volunteer rangers guard olive ridley turtle nests, and each Undas the town fills its street corners with tumba-tumba shrines.",
+    "summary": [
+      "Buses bound for Iba or Santa Cruz stop in the town proper, and Crystal Beach in La Paz is about five minutes away by tricycle.",
+      "The beach break at La Paz is a favorite place to learn; surf guides name roughly October to March, especially November and February, as the best months.",
+      "Olive ridley turtles nest on the La Paz shore from November to April, and hatchling releases usually happen in January and February.",
+      "The Pawikan Festival runs for three days in January, and the Tumba-Tumba Festival fills the days around November 1.",
+      "The sand is grayish and the water drops off quickly, so stay close to shore when the waves are up."
+    ],
+    "why": "San Narciso has an organized surf beach with lessons, camping and a pool, and early in the year a chance to watch turtle hatchlings head to sea. The San Antonio coves and Liwliwa are both a short ride away.",
+    "when": "The best surf and the driest beach days run from about October to April; come in January for the Pawikan Festival and turtle releases, or around October 31 and November 1 for the tumba-tumba shrines. The June to October monsoon brings heavy rain and rough water.",
+    "where_to_base": "Stay at one of the resorts in La Paz or Siminublan, close to the surf. Pundaquit in San Antonio is a short drive south if you also want the coves.",
+    "who": "Beginner surfers, families who want a resort pool beside the waves and travelers curious about local Undas customs.",
+    "spots": [
+      {
+        "name": "Crystal Beach, La Paz",
+        "type": "resort area",
+        "desc": "A 7-hectare surf and camping resort on the La Paz shore, with fine grayish-black sand, rows of agoho trees and an on-site surf camp that teaches beginners. Its small, clean wedges make it one of the best-known learning breaks in Zambales, and day visitors can pay to use the restaurant, showers and pool.",
+        "tip": "From the town proper, turn toward the sea after the municipal hall or take a tricycle for about five minutes; mind the quick drop-off when the waves are strong.",
+        "photo_query": "Crystal Beach San Narciso Zambales"
+      },
+      {
+        "name": "Pawicare Sea Turtle Hatchery",
+        "type": "other",
+        "desc": "A community hatchery in Purok 5, Barangay La Paz, run with volunteer fisherfolk known as the La Paz rangers, who watch the shore and protect olive ridley nests. Releases usually take place from January to February, visitors can sometimes join, and the group accepts donations.",
+        "tip": "There is no fixed release schedule, so contact the group or the town tourism office before going, and never touch the eggs or hatchlings, which are protected by law.",
+        "photo_query": "Pawicare sea turtle hatchery San Narciso Zambales"
+      },
+      {
+        "name": "San Sebastian Parish Church",
+        "type": "church",
+        "desc": "The town church, whose parish dates to 1849, has a facade with twin belfries, paired Corinthian columns and a mosaic on each tower, one of St. Sebastian and one of Ina Poon Bato, the Marian image of Zambales.",
+        "tip": "It is in the poblacion, a short tricycle ride from the bus stop; a weekday morning is the quietest time to look around.",
+        "photo_query": "San Sebastian Church San Narciso Zambales"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Ginataang bilo-bilo",
+        "desc": "Glutinous rice balls cooked in coconut milk with cassava, banana, jackfruit and tapioca pearls. Families in San Narciso serve it with pancit and puto when they gather to pray for their dead."
+      },
+      {
+        "name": "Zambales carabao mangoes",
+        "desc": "The province's best-known fruit, most plentiful from January to April."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Pawikan Festival",
+        "when": "Three days in January (January 14 to 16 in 2026)",
+        "desc": "Organized by the municipal government to raise awareness of sea turtle conservation, with a ceremonial release of hatchlings as its highlight."
+      },
+      {
+        "name": "Tumba-Tumba Festival",
+        "when": "Around October 31 to early November",
+        "desc": "Residents build street-corner huts that stand in for family graves, decorated with paper flowers and offerings such as betel nut and basi, a custom brought from Paoay, Ilocos Norte. The town has added horror houses and a costume parade, and the horror displays stay up after November 1."
+      }
+    ],
+    "history": {
+      "heading": "From Alusiis to San Narciso",
+      "body": "Migrants from the Ilocos region settled here in the early 1700s at Alusiis, still the name of one of the town's barangays. A decree issued under Governor General Narciso Claveria in 1846 made San Narciso the official name, and the parish of San Sebastian dates from 1849.\n\nLocal men joined the Katipunan during the revolution under Pantaleon Dumlao. The town later became a place of schooling: the Zambales Academy, one of the province's oldest high schools, counts President Ramon Magsaysay among its former students, and the Philippine Merchant Marine Academy has its campus here.",
+      "source": "https://en.wikipedia.org/wiki/San_Narciso,_Zambales"
+    },
+    "getting_there": {
+      "intro": "San Narciso is on the national road about 37 km north of Olongapo and 41 km south of Iba.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 4 to 5 hours",
+          "detail": "Victory Liner buses with Iba or Santa Cruz signboards stop at San Narciso town proper; tell the conductor beforehand."
+        },
+        {
+          "icon": "car",
+          "title": "By car via NLEX and SCTEX",
+          "subtitle": "about 3 to 4 hours",
+          "detail": "Head for Olongapo, then follow the national road north through Subic, Castillejos and San Marcelino; in town, turn toward the sea after the municipal hall and follow the signs to La Paz."
+        }
+      ],
+      "footer": "Tricycles from the town center reach La Paz in about five minutes; Pundaquit in San Antonio and Liwliwa in San Felipe are each a short ride away."
+    },
+    "local_tip": "If you come for the turtles, ask the La Paz rangers about release days a few days ahead, and keep flashlights and camera flashes off the hatchlings.",
+    "faq": [
+      {
+        "question": "Is San Narciso good for learning to surf?",
+        "answer": "Yes. The beach break at La Paz is gentle on most days, and the surf camp at Crystal Beach gives beginner lessons and rents boards."
+      },
+      {
+        "question": "When can I see a sea turtle release?",
+        "answer": "Olive ridleys nest from November to April, and releases usually happen in January and February, including during the Pawikan Festival. Check with the La Paz rangers first, since there is no fixed schedule."
+      },
+      {
+        "question": "What is the Tumba-Tumba Festival?",
+        "answer": "An Undas tradition brought from Paoay, Ilocos Norte, in which residents build street-corner shrines for their dead around November 1. San Narciso has added horror houses and a costume parade."
+      },
+      {
+        "question": "Is San Narciso near Anawangin Cove?",
+        "answer": "Yes. Pundaquit in San Antonio, where boats to Anawangin leave, is a short drive south."
+      }
+    ],
+    "tags": ["Surfing", "Sea turtles", "Undas traditions", "Beach camping", "Festivals"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Narciso,_Zambales",
+      "https://philippinebeaches.org/crystal-beach-resort-guide-tips-zambales",
+      "https://thesurfatlas.com/surfing-in-philippines/surfing-in-zambales/",
+      "https://outoftownblog.com/top-14-best-beaches-in-zambales/",
+      "https://philstarlife.com/geeky/623426-unique-undas-traditions-in-the-philippines",
+      "https://www.sunstar.com.ph/pampanga/800-turtle-hatchlings-released-in-zambales",
+      "https://tribune.net.ph/2026/03/14/70-olive-ridley-sea-turtle-hatchlings-released-in-zambales",
+      "https://www.taraletsanywhere.com/best-zambales-tourist-spots",
+      "https://newsinfo.inquirer.net/?p=2164134",
+      "https://gcatholic.org/churches/asia-east/58488"
+    ]
+  },
+  {
+    "psgc": "037113000",
+    "town": "Santa Cruz",
+    "province": "Zambales",
+    "thin": false,
+    "lede": "Santa Cruz is the northernmost town of Zambales, on the border with Pangasinan, and the home of the Sweet Elena mango. Off its coast lie the two Hermana islands, and the gray-sand beach at Sabang looks out over a mangrove sanctuary toward the sunset.",
+    "summary": [
+      "Santa Cruz is about 58 km north of Iba, the end of the line for many Victory Liner buses from Manila, roughly 5 to 7 hours away.",
+      "Hermana Menor, the smaller Hermana island, is privately owned but open to day visitors; Hermana Mayor can be visited only by arrangement with its owners.",
+      "Boats to the islands take 30 to 45 minutes from the Santa Cruz shore, and strong waves can cancel the crossing.",
+      "The Sweet Elena carabao mango traces back to an old mother tree in an orchard in Barangay Sabang.",
+      "The Manggasan Festival is held every April."
+    ],
+    "why": "Santa Cruz is a quiet base for a white-sand island day trip, with far fewer visitors than the southern coves. Mango lovers also come for the town that produced the Sweet Elena.",
+    "when": "November to May has the calmest sea for the island crossing, and mangoes are at their best from about January to April. Avoid the June to October rains, when boat trips are often called off.",
+    "where_to_base": "Stay in the town proper or near the beach at Sabang, or base in Candelaria to the south, the jump-off for Potipot Island.",
+    "who": "Island day-trippers, mango fans and travelers driving between Zambales and Pangasinan.",
+    "spots": [
+      {
+        "name": "Hermana Menor Island",
+        "type": "island",
+        "desc": "The smaller of the two Hermana islands off Santa Cruz, with fine white sand, clear water and a sandbar that appears at low tide. It is privately owned and open to the public for day tours only, with basic huts and tables but no lodging, while its larger neighbor, Hermana Mayor, can be visited only by arrangement.",
+        "tip": "Rent a boat from the Santa Cruz shore by about 7 a.m. for a full day, bring sun protection because most boats are uncovered, and pack your own food and water.",
+        "photo_query": "Hermana Menor Island Santa Cruz Zambales"
+      },
+      {
+        "name": "Sabang Beach and Bakawan Sanctuary",
+        "type": "beach",
+        "desc": "Barangay Sabang has a fine gray-sand beach with clear water for swimming, snorkeling and kayaking, and Balaki Island in Pangasinan can be seen from the shore. Its Bakawan Sanctuary is a mangrove nursery where seedlings are raised and fish and birds find shelter.",
+        "tip": "Take a tricycle from the town proper in the late afternoon so you can walk the mangroves first and stay for the sunset.",
+        "photo_query": "Sabang beach Santa Cruz Zambales"
+      },
+      {
+        "name": "Sagrada Familia Cave",
+        "type": "cave",
+        "desc": "A limestone cave named for a dripstone formation that looks like the Holy Family, set among stalactites and stalagmites that visitors liken to an altar. A bill filed in the House of Representatives sought to declare the caves of Santa Cruz an ecotourism zone.",
+        "tip": "Reaching it takes a trek, so ask the municipal tourism office or barangay officials for a local guide, and bring a headlamp and shoes with good grip.",
+        "photo_query": "Sagrada Familia Cave Santa Cruz Zambales"
+      },
+      {
+        "name": "St. Michael the Archangel Parish Church",
+        "type": "church",
+        "desc": "The town's Catholic parish, whose church history dates to 1812, under the Diocese of Iba. Local accounts say the town's image of St. Michael was found among debris carried down by floodwaters of the Bayto River.",
+        "tip": "Pair a short visit with a stop at the town market for mangoes when they are in season.",
+        "photo_query": "St. Michael the Archangel Parish Church Santa Cruz Zambales"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Sweet Elena mango",
+        "desc": "A carabao mango strain from Santa Cruz whose 108-year-old mother tree stood in a five-hectare orchard in Barangay Sabang. It became famous after the 1995 Guinness Book of Records credited Zambales with the sweetest mango in the world.",
+        "where": "Town markets from about January to April"
+      },
+      {
+        "name": "Seafood from beachside grills",
+        "desc": "Small eateries and grills near the beaches cook fish and shellfish from the local catch."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Manggasan Festival",
+        "when": "April",
+        "desc": "Santa Cruz's yearly festival of street dancing, music and costume that celebrates the mango harvest and the town's farming traditions."
+      }
+    ],
+    "history": {
+      "heading": "A town that moved with the river",
+      "body": "Santa Cruz traces its founding to 1612, though its first site lay farther north, in what is now Dasol, Pangasinan, and the settlement moved more than once. Local accounts tie the name to a cross raised by the townspeople, and say the image of its patron, St. Michael the Archangel, was found among debris washed down by the Bayto River.\n\nIn the late 19th century, floods from the same river forced residents to move to the present townsite. Today Santa Cruz is the province's gateway to Pangasinan and is best known for the Sweet Elena mango, which came from an old orchard in Barangay Sabang.",
+      "source": "https://en.wikipedia.org/wiki/Santa_Cruz,_Zambales"
+    },
+    "getting_there": {
+      "intro": "Santa Cruz is at the northern end of the Zambales coast road, about 58 km north of Iba and next to Infanta, Pangasinan.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 5 to 7 hours",
+          "detail": "Victory Liner runs buses signed Santa Cruz from its Manila terminals, stopping in every Zambales town along the way."
+        },
+        {
+          "icon": "car",
+          "title": "By car via SCTEX and Olongapo",
+          "subtitle": "about 6 hours",
+          "detail": "Take NLEX and SCTEX to Olongapo, then drive north along the coast through Iba, Palauig, Masinloc and Candelaria."
+        }
+      ],
+      "footer": "Tricycles handle trips around town and to Sabang; boats to the Hermana islands are rented on the Santa Cruz shore."
+    },
+    "local_tip": "Ask the boatman about the waves before you pay for the Hermana crossing; on windy days the sea off Santa Cruz gets too rough for small outriggers.",
+    "faq": [
+      {
+        "question": "Can you visit Hermana Mayor Island?",
+        "answer": "Only by arrangement with its private owners. Hermana Menor, the smaller island, is the one open to day visitors."
+      },
+      {
+        "question": "Can I stay overnight on Hermana Menor?",
+        "answer": "No. It is for day tours only, with huts and tables but no rooms, so stay in Santa Cruz or Candelaria."
+      },
+      {
+        "question": "What is Santa Cruz, Zambales known for?",
+        "answer": "The Sweet Elena mango, the Hermana islands and quiet gray-sand beaches such as Sabang."
+      },
+      {
+        "question": "When is the Manggasan Festival?",
+        "answer": "Every April."
+      }
+    ],
+    "tags": ["Islands", "Mangoes", "Beaches", "Caves", "Day trips"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Santa_Cruz,_Zambales",
+      "https://www.philatlas.com/physical/islands/hermana-mayor.html",
+      "https://travelfeed.com/@pinoy.viajero/alpha-kw-8-appics-im-38617",
+      "https://www.taraletsanywhere.com/best-zambales-tourist-spots",
+      "https://istar-tariray.blogspot.com/2023/01/sabang-sta-cruz-zambales.html",
+      "https://showcaves.com/english/ph/caves/SagradaFamilia.html",
+      "https://www.philstar.com/business/agriculture/2004/08/29/263037/sweet-elena-listed-among-world146s-sweetest-mangoes",
+      "https://www.gmanetwork.com/entertainment/photos/kapuso-stars-nakisaya-sa-manggasan-festival/17286/",
+      "https://gcatholic.org/churches/asia-east/58487",
+      "https://zambalesict.blogspot.com"
+    ]
+  },
+  {
+    "psgc": "037114000",
+    "town": "Subic",
+    "province": "Zambales",
+    "thin": false,
+    "lede": "Subic is the old town on the northern shore of Subic Bay, founded by Augustinian friars in 1607, beside the former U.S. naval base that is now the Subic Bay Freeport. The freeport, entered through Olongapo, has its own guide; the town itself is where hikers set out for the grassy ridges of Mt. Balingkilat and Mt. Cinco Picos from the Aeta settlement of Cawag.",
+    "summary": [
+      "Subic town is about 12 km from Olongapo; blue jeepneys run along the coast from Olongapo's center, and tricycles can be hired from the bus terminal.",
+      "Jeepneys and tricycles cannot enter the Subic Bay Freeport, so its beaches and parks are reached through Olongapo by car or taxi.",
+      "The mountain trails start at Sitio Cawag; register at the Subic police station beside the municipal hall and hire a local guide.",
+      "The Cawag peaks are open grassland with little shade, so most hikers start at night or before dawn, and strong hikers link six of them, Balingkilat and Cinco Picos included, in a single long day.",
+      "The parish of St. James dates from 1607 and is one of the Jubilee Churches named for 500 years of Christianity in the Philippines."
+    ],
+    "why": "Subic town is the starting point for steep, open ridge walks with summit views over Subic Bay and the San Antonio coves. It is also an easy add-on to a freeport weekend in Olongapo.",
+    "when": "Hike in the cooler dry months, roughly November to February; from March to May the sun on the open slopes is punishing. The rainy season, about May to October, makes the trails slippery.",
+    "where_to_base": "Most hikers stay in Olongapo or inside the Subic Bay Freeport, which have many hotels, and ride to Cawag before dawn. Overnight climbers camp on the mountain with their guide.",
+    "who": "Experienced hikers and travelers already staying in Olongapo or the freeport.",
+    "spots": [
+      {
+        "name": "Mt. Balingkilat",
+        "type": "mountain",
+        "desc": "A rocky, grassy peak of about 1,100 meters whose name is said to mean mountain of thunder in the Aeta language; U.S. Navy personnel called it Pointed Peak. From the top you can see Subic Bay, Mt. Cinco Picos and the coves of Anawangin, Talisayin, Nagsasa and Silanguin.",
+        "tip": "Start from Sitio Cawag at night or very early, carry plenty of water and sun protection, and refill at Kawayanan, about 60 to 90 minutes up the trail.",
+        "photo_query": "Mt. Balingkilat Subic Zambales"
+      },
+      {
+        "name": "Mt. Cinco Picos",
+        "type": "mountain",
+        "desc": "A mountain of about 881 meters named for its five peaks, with rolling grassy slopes and views of Subic Bay, Mt. Balingkilat and the islands off the coast. Many hikers traverse from Cawag over the peaks and down to Silanguin Cove in San Antonio, then take a boat to Pundaquit.",
+        "tip": "The trail is mostly exposed, so start early, and book the boat pickup at Silanguin in advance if you plan the traverse.",
+        "photo_query": "Mt. Cinco Picos Subic Zambales"
+      },
+      {
+        "name": "Mt. Nagsasa trail to Nagsasa Cove",
+        "type": "mountain",
+        "desc": "Instead of the boat from Pundaquit, hikers can reach Nagsasa Cove on foot from Sitio San Martin in Subic, a 5 to 6 hour trek over Mt. Nagsasa. The route ends on the gray-sand cove, where you can camp before heading back.",
+        "tip": "Go with a local guide, start before sunrise, and arrange a Pundaquit boat for the return so you do not have to walk back.",
+        "photo_query": "Mt. Nagsasa trail Nagsasa Cove Zambales"
+      },
+      {
+        "name": "St. James Parish Church",
+        "type": "church",
+        "desc": "The parish church of Subic, which traces its history to 1607, when Augustinian friars led by Fr. Rodrigo de San Miguel founded the town. It belongs to the Diocese of Iba and is listed among the Jubilee Churches for the 500 years of Christianity in the Philippines.",
+        "tip": "Stop on the way to or from Olongapo by jeepney; the church is in the town proper.",
+        "photo_query": "St. James Parish Church Subic Zambales"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Fresh fish from the coastal barangays",
+        "desc": "Fisherfolk from Subic's seven coastal barangays land their catch at the town fishport, and fresh fish is a staple at local eateries."
+      },
+      {
+        "name": "Zambales carabao mangoes",
+        "desc": "The province's signature fruit, most plentiful from January to April and sold in markets all along the coast."
+      }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "From Hubek to a naval town",
+      "body": "The name Subic comes from Hubek, an old local name for the area said to mean the head of a plough, which Spanish missionaries wrote as Subiq. Augustinian friars under Fr. Rodrigo de San Miguel founded the town in late 1607, and in 1884 Spain declared Subic a naval port and began building an arsenal the following year.\n\nThe Americans took over the bay in December 1899, and in 1903 more than half of the town's land became a military reservation. Olongapo, once part of Subic, became a separate municipality in 1959, and after the U.S. base closed in 1992, part of the town was included in the Subic Bay Freeport Zone.",
+      "source": "https://en.wikipedia.org/wiki/Subic,_Zambales"
+    },
+    "getting_there": {
+      "intro": "Subic town is about 12 km from Olongapo City, the usual gateway from Manila.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus to Olongapo",
+          "subtitle": "about 2 to 4 hours from Manila",
+          "detail": "Victory Liner buses leave Pasay, Cubao, Caloocan and Sampaloc for Olongapo about every 30 minutes."
+        },
+        {
+          "icon": "car",
+          "title": "By jeepney or tricycle from Olongapo",
+          "subtitle": "a short ride",
+          "detail": "From the Olongapo city center, ride a blue jeepney along the coast to Subic town, or hire a tricycle from the Olongapo bus terminal."
+        }
+      ],
+      "footer": "For the Cawag trails, hikers usually hire a jeep from Olongapo or a tricycle from the town proper to the jump-off at Sitio Cawag."
+    },
+    "local_tip": "Register at the Subic police station beside the municipal hall before going to Cawag, and ask there if your group still needs a letter of intent for the climb.",
+    "faq": [
+      {
+        "question": "Is Subic the same as the Subic Bay Freeport?",
+        "answer": "No. Subic is a town of Zambales; the Subic Bay Freeport is the former U.S. naval base, entered mainly through Olongapo, and only part of it lies within Subic town."
+      },
+      {
+        "question": "How hard is Mt. Balingkilat?",
+        "answer": "It is a steep, exposed climb of about 4 to 6 hours to the summit and one of the harder hikes in the area. Most groups start at night to avoid the heat."
+      },
+      {
+        "question": "Can I hike from Subic to the San Antonio coves?",
+        "answer": "Yes. A trail from Sitio San Martin crosses Mt. Nagsasa to Nagsasa Cove in 5 to 6 hours, and a traverse from Cawag over Mt. Cinco Picos ends at Silanguin Cove."
+      },
+      {
+        "question": "How do I get to Subic town from Olongapo?",
+        "answer": "Ride a blue jeepney from Olongapo's city center or hire a tricycle from the Olongapo bus terminal."
+      }
+    ],
+    "tags": ["Hiking", "Mt. Balingkilat", "Cinco Picos", "Aeta communities", "Heritage church"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Subic,_Zambales",
+      "https://gcatholic.org/churches/asia-east/58494",
+      "https://www.pinoymountaineer.com/?p=1212",
+      "https://www.pinoymountaineer.com/?p=1280",
+      "https://www.pinoymountaineer.com/?p=1112",
+      "https://hiketomountains.com/?p=4242",
+      "https://transitpinas.com/the-infernal-peaks-of-zambales-cawag-hexalogy/",
+      "https://www.thepoortraveler.net/2019/03/subic-itinerary-travel-guide-beach/",
+      "https://www.thepoortraveler.net/2014/05/guide-pundaquit-san-antonio-zambales-beaches-philippines/",
+      "https://ptvnews.ph/subic-holds-araw-ng-mangingisda-magsasaka/"
+    ]
+  },
+  {
+    "type": "province",
+    "province": "Zambales",
+    "lede": "Zambales is the long western coast of Central Luzon, a strip of gray-sand beaches, boat-only coves and fishing towns between the Zambales Mountains and the West Philippine Sea. It runs from Olongapo and the Subic Bay Freeport in the south to the mango country of Santa Cruz in the north, with the capital, Iba, in the middle.",
+    "summary": [
+      "Two days covers the San Antonio coves from Pundaquit; three or four days adds a surf day at Liwliwa or La Paz and a night at Lake Mapanuepe, and a week takes in Iba, Magalawa Island, Mt. Tapulao and the northern islands.",
+      "Base in San Antonio (Pundaquit) for the coves, San Felipe or San Narciso for the surf beaches, Iba for the capital and the middle of the coast, and Olongapo or the Subic Bay Freeport for the freeport.",
+      "Victory Liner buses from Manila run the whole coast: about 2 to 4 hours to Olongapo, 4 to 5 to San Antonio and 5 to 7 to Santa Cruz.",
+      "The coves and islands are calmest from about November to May; the southwest monsoon, roughly June to October, brings heavy rain and rough seas, and boat trips are often cancelled.",
+      "Mangoes are abundant from January to April and are celebrated in the Dinamulag Festival in Iba."
+    ],
+    "why": "Zambales puts boat-only coves, beginner surf, an 1890 lighthouse and a lake made by a volcano along one highway a few hours from Manila. Mangoes, sea turtles and long-kept Undas customs fill out a trip.",
+    "when": "November to May is the season for the coves, islands and Lake Mapanuepe, with December to April the driest, and surf is most reliable from about October to March. The habagat, or southwest monsoon, hits this west-facing coast hardest from about June to September or October, with heavy rain, rough seas and cancelled boat trips, while Holy Week and weekends from March to May bring the biggest crowds.",
+    "where_to_base": "Stay in San Antonio, ideally Pundaquit or San Miguel, for the coves; in San Felipe (Liwliwa) or San Narciso (La Paz) for the surf beaches; in Iba for the capital, Palauig and the middle of the coast; and in Olongapo or the Subic Bay Freeport for the freeport, its hotels and the Cawag hikes.",
+    "who": "Campers, beginner surfers, hikers, families on a beach weekend and road-trippers heading north to Pangasinan.",
+    "history": {
+      "heading": "Land of the Sambal",
+      "body": "Juan de Salcedo led the first Spanish expedition here in 1572, and the name Zambales is the Hispanized form of Sambal, the Austronesian people who followed the Aetas, the area's earliest inhabitants. Towns such as Subic and Masinloc (1607), Iba (1611) and Santa Cruz (1612) followed, and the capital moved from Masinloc to Iba.\n\nIn the 20th century the United States kept a major naval base at Subic Bay, which closed in 1992 after the Philippine Senate rejected the renewal of the bases agreement in 1991. That same year Mt. Pinatubo erupted, burying large parts of the province in ash and lahar, creating Lake Mapanuepe and leaving the gray sand of the southern coves.",
+      "source": "https://en.wikipedia.org/wiki/Zambales"
+    },
+    "getting_there": {
+      "intro": "Zambales has no working airport of its own; one main road runs the length of the province from Olongapo north through Iba to Santa Cruz and on into Pangasinan.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "2 to 4 hours to Olongapo, 5 to 7 to Santa Cruz",
+          "detail": "Victory Liner runs from Pasay, Cubao, Caloocan and Sampaloc to Olongapo, Iba and Santa Cruz; tell the conductor your town, since buses stop all along the coast."
+        },
+        {
+          "icon": "car",
+          "title": "By car via NLEX and SCTEX",
+          "subtitle": "about 3 to 3.5 hours to the southern towns",
+          "detail": "Take NLEX and SCTEX to the Subic freeport, cross Olongapo and follow the national road north; the farther towns take longer, about 6 hours to Santa Cruz."
+        },
+        {
+          "icon": "plane",
+          "title": "By air via Clark",
+          "subtitle": "about 1.5 hours by bus from Dau to Olongapo",
+          "detail": "Clark International Airport in Pampanga is the nearest working airport; from Clark, go to the Dau terminal and take a bus to Olongapo, then continue north."
+        }
+      ],
+      "footer": "Along the coast, buses and jeepneys stop anywhere on the highway, and tricycles cover the last stretch to beaches, falls and trailheads. Outrigger boats from Pundaquit serve the coves, while boats from Luan in Palauig and from the Santa Cruz shore serve Magalawa and the Hermana islands."
+    },
+    "local_tip": "Plan cove and island trips for the morning, when the sea is usually calmer, and during the habagat months check the weather and Coast Guard advisories before you head out.",
+    "faq": [
+      {
+        "question": "How many days do I need in Zambales?",
+        "answer": "Two days for the San Antonio coves, three or four to add surfing and Lake Mapanuepe, and about a week to cover the northern towns as well."
+      },
+      {
+        "question": "Where should I stay in Zambales?",
+        "answer": "San Antonio (Pundaquit) for the coves, San Felipe or San Narciso for surfing, Iba for the capital and the middle of the coast, and Olongapo or the Subic Bay Freeport for the freeport."
+      },
+      {
+        "question": "When is the best time to visit Zambales?",
+        "answer": "November to May, when the seas are calmer; December to April is the driest. Avoid boat trips during the June to October monsoon."
+      },
+      {
+        "question": "How do I get to Zambales from Manila?",
+        "answer": "Victory Liner buses run from Manila to Olongapo, Iba and Santa Cruz and stop in every coastal town. By car, take NLEX and SCTEX to Olongapo and drive north."
+      },
+      {
+        "question": "What should I buy in Zambales?",
+        "answer": "Carabao mangoes in season, January to April, including the Sweet Elena from Santa Cruz, and singkamas from San Marcelino."
+      }
+    ],
+    "tags": ["Coves", "Surfing", "Mangoes", "Island hopping", "Hiking", "Pinatubo"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zambales",
+      "https://en.wikipedia.org/wiki/Subic,_Zambales",
+      "https://www.thepoortraveler.net/?p=31682",
+      "https://www.philippinebeaches.org/san-antonio-zambales-island-hopping",
+      "https://thesurfatlas.com/surfing-in-philippines/surfing-in-zambales/",
+      "https://www.sunstar.com.ph/pampanga/zambales-dinamulag-fest-set-may-21-to-24",
+      "https://www.philstar.com/lifestyle/2022/07/04/2192788/drive-now-new-zealand-zambales",
+      "https://www.thepoortraveler.net/2019/03/subic-itinerary-travel-guide-beach/"
+    ]
+  }
+]
