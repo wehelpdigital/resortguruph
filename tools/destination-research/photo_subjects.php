@@ -19,14 +19,14 @@ $seen = [];
 foreach (array_slice($argv, 3) as $file) {
     foreach (json_decode(file_get_contents($file), true) as $t) {
         if (empty($t['town'])) continue; // the province overview object
-        $town = $t['town']; $prov = $t['province'];
+        $town = $t['town']; $prov = $t['province']; $GLOBALS['curProv'] = $prov;
         $page = '/tourist-spots-in-' . \Illuminate\Support\Str::slug((strcasecmp($town, $prov) === 0 ? "$town Town" : $town) . ' ' . $prov);
         $add = function (string $kind, string $name, string $place, string $desc, string $query, string $alt) use (&$subjects, &$id, &$seen, $page) {
             $key = $kind . '|' . GuideHtml::nameKey($name) . '|' . GuideHtml::nameKey($place);
             if (isset($seen[$key])) return;
             $seen[$key] = true;
             if (GuideHtml::subjectPhoto($kind, $name, $place) !== '') return; // already has a checked photo
-            $subjects[] = ['id' => $id++, 'kind' => $kind, 'name' => $name, 'place' => $place, 'cluster' => '', 'uses' => 1, 'pages' => [$page],
+            $subjects[] = ['id' => $id++, 'kind' => $kind, 'name' => $name, 'place' => $place, 'province' => $GLOBALS['curProv'], 'cluster' => '', 'uses' => 1, 'pages' => [$page],
                 'current' => '', 'desc' => $desc, 'query' => $query, 'alt_query' => $alt, 'local' => []];
         };
         foreach ($t['spots'] ?? [] as $s) $add('place', $s['name'], $town, $s['desc'] ?? '', $s['photo_query'] ?? ($s['name'] . ' ' . $town), $s['name'] . ' ' . $prov);

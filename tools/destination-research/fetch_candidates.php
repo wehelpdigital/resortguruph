@@ -88,15 +88,83 @@ function commons(string $q, $ctx, bool &$ok, string $bad): array
     return $out;
 }
 
+/**
+ * Commons category browsing for small places that a text search misses: the town's category
+ * ("Category:Clarin, Bohol") and its subcategories ("Category:Clarin Church"). Files are matched
+ * to the subject by name words; a church subject takes the town's church subcategory.
+ */
+function commonsCategory(array $s, string $prov, $ctx, bool &$ok, string $bad): array
+{
+    static $cache = [];
+    if (!$ok || $s['kind'] !== 'place' || trim($s['place']) === '') return [];
+    $list = function (string $cat) use (&$cache, $ctx, &$ok) {
+        if (isset($cache[$cat])) return $cache[$cat];
+        $st = 0;
+        $raw = http('https://commons.wikimedia.org/w/api.php?' . http_build_query(['action' => 'query', 'format' => 'json', 'list' => 'categorymembers',
+            'cmtitle' => 'Category:' . $cat, 'cmlimit' => 200, 'cmtype' => 'file|subcat']), $ctx, $st);
+        sleep((int) (getenv('COMMONS_GAP') ?: 2));
+        if ($raw === false) { if ($st === 429 || $st >= 500 || $st === 0) $ok = false; return $cache[$cat] = []; }
+        return $cache[$cat] = array_column(json_decode($raw, true)['query']['categorymembers'] ?? [], 'title');
+    };
+    $words = fn (string $t) => array_values(array_filter(preg_split('~[^a-z0-9]+~', strtolower(strtr($t, ['ñ' => 'n', 'Ñ' => 'n']))), fn ($w) => strlen($w) > 2));
+    $generic = array_flip(['the', 'and', 'of', 'parish', 'church', 'saint', 'san', 'santa', 'santo', 'our', 'lady', 'national', 'shrine', 'old', 'park', 'beach', 'falls', 'island', 'spring', 'cave', 'hill', 'hills', 'view', 'deck', 'town', 'municipal', 'plaza', 'museum', 'river', 'bohol', strtolower($s['place']), strtolower($prov)]);
+    $isChurch = (bool) preg_match('~church|cathedral|parish|chapel|basilica~i', $s['name']);
+    $members = $list($s['place'] . ', ' . $prov);
+    if (!$members) $members = $list($s['place']);
+    $files = [];
+    $subj = array_diff($words($s['name']), array_keys($generic));
+    foreach ($members as $m) {
+        if (str_starts_with($m, 'Category:')) {
+            $sw = $words(substr($m, 9));
+            $churchCat = $isChurch && preg_match('~church|cathedral|parish~i', $m) && !preg_match('~earthquake|interior|bell|damage~i', $m);
+            $named = $subj && count(array_intersect($subj, $sw)) >= max(1, min(2, count($subj)));
+            if ($churchCat || $named) foreach ($list(substr($m, 9)) as $f) if (str_starts_with($f, 'File:')) $files[] = $f;
+        } elseif ($subj && count(array_intersect($subj, $words($m))) >= max(1, min(2, count($subj)))) {
+            $files[] = $m;
+        }
+        if (count($files) >= 12) break;
+    }
+    $files = array_slice(array_values(array_unique(array_filter($files, fn ($f) => preg_match('~\.(jpe?g|png|webp)$~i', $f) && !preg_match($bad, $f)))), 0, 8);
+    if (!$files) return [];
+    $st = 0;
+    $raw = http('https://commons.wikimedia.org/w/api.php?' . http_build_query(['action' => 'query', 'format' => 'json', 'titles' => implode('|', $files),
+        'prop' => 'imageinfo', 'iiprop' => 'url|size|mime|extmetadata', 'iiextmetadatafilter' => 'LicenseShortName|Artist|LicenseUrl|ImageDescription']), $ctx, $st);
+    sleep((int) (getenv('COMMONS_GAP') ?: 2));
+    if ($raw === false) { if ($st === 429 || $st >= 500 || $st === 0) $ok = false; return []; }
+    $out = [];
+    foreach (json_decode($raw, true)['query']['pages'] ?? [] as $p) {
+        $i = $p['imageinfo'][0] ?? null;
+        if (!$i) continue;
+        $thumb = preg_replace('~^https://upload\.wikimedia\.org/wikipedia/commons/([0-9a-f])/([0-9a-f]{2})/([^/?]+).*$~', 'https://thumb.wikimedia.org/wikipedia/commons/thumb/$1/$2/$3/330px-$3', (string) $i['url']);
+        $lic = strip_tags($i['extmetadata']['LicenseShortName']['value'] ?? '');
+        $w = (int) $i['width']; $h = (int) $i['height'];
+        if (!str_contains($thumb, '/thumb/') || $w < 700 || $h < 450 || $w / max($h, 1) < 1.05 || $w / max($h, 1) > 2.4) continue;
+        if (!preg_match('~^(CC BY|CC-BY|CC0|Public domain|PD)~i', $lic)) continue;
+        $out[] = ['title' => substr($p['title'], 5), 'thumb' => $thumb, 'orig' => $i['url'], 'w' => $w, 'h' => $h, 'license' => $lic,
+            'license_url' => $i['extmetadata']['LicenseUrl']['value'] ?? '', 'artist' => trim(html_entity_decode(strip_tags($i['extmetadata']['Artist']['value'] ?? ''))),
+            'desc' => mb_substr(trim(html_entity_decode(strip_tags($i['extmetadata']['ImageDescription']['value'] ?? ''))), 0, 200), 'page' => $i['descriptionurl'], 'source' => 'commons'];
+        if (count($out) >= 4) break;
+    }
+    return $out;
+}
+
 $file = "$out/cand-$tag.jsonl";
 $done = [];
 $keep = [];
 // RETRY_EMPTY=1: search again for subjects that found nothing last time (e.g. while Commons refused)
-$retry = getenv('RETRY_EMPTY') === '1';
+$retry = getenv('RETRY_EMPTY') === '1' || getenv('RETRY_UNPHOTOGRAPHED') === '1';
+// RETRY_UNPHOTOGRAPHED=1: also search again for subjects whose candidates were all turned down
+$redo = [];
+if (getenv('RETRY_UNPHOTOGRAPHED') === '1') {
+    require_once __DIR__ . '/../../vendor/autoload.php';
+    $app = require __DIR__ . '/../../bootstrap/app.php';
+    $app->make(Illuminate\Contracts\Console\Kernel::class)->bootstrap();
+    foreach ($subjects as $sx) if (App\Support\GuideHtml::subjectPhoto($sx['kind'], $sx['name'], $sx['kind'] === 'food' ? '' : $sx['place']) === '') $redo[$sx['id']] = true;
+}
 if (is_file($file)) foreach (file($file) as $line) {
     $r = json_decode($line, true);
     if (!$r) continue;
-    if ($retry && !$r['candidates']) continue;
+    if ($retry && (!$r['candidates'] || isset($redo[$r['id']]))) continue;
     $done[$r['id']] = true;
     $keep[] = rtrim($line, "
 ");
@@ -110,7 +178,8 @@ foreach ($subjects as $s) {
     $f = flickr($s['query'], $ctx, $FLICKR_LIC);
     sleep(2);
     $c = commons($s['query'], $ctx, $commonsOk, $bad);
-    if ($commonsOk) sleep(2);
+    if ($commonsOk) sleep((int) (getenv('COMMONS_GAP') ?: 2)); // Commons refuses bursts: COMMONS_GAP=6 on retry runs
+    if (count($c) < 2 || isset($redo[$s['id']])) $c = array_merge(commonsCategory($s, (string) ($s['province'] ?? ''), $ctx, $commonsOk, $bad), $c);
     if (count($f) + count($c) < 2 && !empty($s['alt_query']) && $s['alt_query'] !== $s['query']) {
         $f = array_merge($f, flickr($s['alt_query'], $ctx, $FLICKR_LIC));
         sleep(2);
