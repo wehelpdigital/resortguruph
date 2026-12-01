@@ -1,0 +1,1376 @@
+[
+  {
+    "psgc": "072201000",
+    "town": "Alcantara",
+    "province": "Cebu",
+    "thin": true,
+    "lede": "Alcantara is a small farming and fishing town on Cebu's southwest coast, wedged between Ronda and Moalboal on the Tañon Strait. Most travelers pass straight through on the way to Moalboal; stop for the San Agustin parish church and a dip in Kugtong Spring by the highway.",
+    "summary": [
+        "The town covers only about 35 square kilometers and nine barangays, with a short stretch of coast on the Tañon Strait.",
+        "Moalboal, with its dive shops and beach resorts, starts a few kilometers south, so most visitors sleep there.",
+        "San Agustin Parish Church in the poblacion is the center of the town fiesta on August 28.",
+        "The fiesta is celebrated as the Bahandi Festival, from the Cebuano word for treasure.",
+        "West coast buses from Cebu's South Bus Terminal pass through the poblacion."
+    ],
+    "why": "Alcantara is a quiet look at an ordinary southwest Cebu town a few minutes from the busy dive strip of Moalboal. It works as a short stop on the road, not a full day.",
+    "when": "January to May is the drier stretch, and the heaviest rain falls from June to September. Come in late August if you want to see the novena, the procession and the Bahandi Festival.",
+    "where_to_base": "Base in Moalboal, the next town south, which has the nearest resorts, restaurants and dive operators.",
+    "who": "Road-trippers bound for Moalboal and travelers who enjoy small-town fiestas.",
+    "spots": [
+      {
+        "name": "San Agustin Parish Church",
+        "type": "church",
+        "desc": "The parish church of Alcantara, dedicated to St. Augustine, stands in the poblacion. It was made a parish in 1866 and is the focus of the August fiesta, when nine days of novena Masses end with a procession and a pontifical Mass on August 28.",
+        "tip": "Drop by between Masses on the way to Moalboal, or plan around the last days of August to see the procession.",
+        "photo_query": "San Agustin Parish Church Alcantara Cebu"
+      },
+      {
+        "name": "Kugtong Spring",
+        "type": "spring",
+        "desc": "A natural spring in Poblacion whose water is held in a man-made pool a few meters off the main highway. Local children swim here through the day, and a channel behind the pool runs toward the river and the sea.",
+        "tip": "Treat it as a quick roadside dip; it is a community pool, not a resort, so bring your own towel and ask the locals before jumping in.",
+        "photo_query": "Kugtong Spring Alcantara Cebu"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Bahandi Festival",
+        "when": "August 28",
+        "desc": "The fiesta of St. Augustine, named after the Cebuano word for treasure. Recent programs opened with a caravan about ten days before, followed by a novena, a procession, pageants, a music fest and concerts."
+      }
+    ],
+    "history": {
+        "heading": "A town fixed by late delegates",
+        "body": "Alcantara was established in 1830 and named after Alcántara in Spain. In 1905, under Governor Sergio Osmeña, it was reduced to a barrio of Moalboal, and it became a municipality again in 1914.\n\nCebu historian Gervasio Lavilles recorded a story behind the town's tight borders. Delegates from Ronda, Moalboal and Alcantara set out to fix the boundaries, but the Alcantara group arrived late after a night of drinking, and the markers were planted where the three groups met. Those boundary monuments still stand.",
+        "source": "https://www.philstar.com/the-freeman/opinion/2019/04/24/1912095/why-alcantara-has-shortest-municipal-road-cebu"
+    },
+    "getting_there": {
+      "intro": "Alcantara is on the west coast highway, about 95 km from Cebu City by way of Carcar and the Carcar-Barili road.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from the South Bus Terminal",
+          "subtitle": "about 3 hours",
+          "detail": "Take a west coast bus bound for Moalboal or Bato via Barili and ask to get off in Alcantara's poblacion."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Cebu City",
+          "subtitle": "about 2.5 to 3 hours",
+          "detail": "Drive south to Carcar, cross to the west coast on the Carcar-Barili road, then follow the highway south past Dumanjug and Ronda."
+        }
+      ],
+      "footer": "Tricycles and habal-habal run along the highway, and Moalboal is a short ride south."
+    },
+    "local_tip": "If you are riding the bus to Moalboal, you can hop off in Alcantara for an hour and flag down the next southbound bus on the highway.",
+    "faq": [
+      {
+        "question": "Is Alcantara worth a stop?",
+        "answer": "As a short stop, yes. See the San Agustin church and Kugtong Spring, then continue to Moalboal for beaches, diving and the sardine run."
+      },
+      {
+        "question": "Where should I stay near Alcantara?",
+        "answer": "Moalboal, the next town south, has the nearest resorts and dive shops."
+      },
+      {
+        "question": "When is the Alcantara fiesta?",
+        "answer": "August 28, the feast of St. Augustine, celebrated with the Bahandi Festival."
+      },
+      {
+        "question": "How do I get to Alcantara from Cebu City?",
+        "answer": "Take a west coast bus from the South Bus Terminal bound for Moalboal or Bato via Barili. The trip takes about 3 hours."
+      }
+    ],
+    "tags": ["Town fiesta", "Spring", "West coast", "Near Moalboal"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alcantara,_Cebu",
+      "https://www.philatlas.com/visayas/r07/cebu/alcantara.html",
+      "https://www.philstar.com/the-freeman/opinion/2019/04/24/1912095/why-alcantara-has-shortest-municipal-road-cebu",
+      "https://www.festivalscape.com/?p=4243",
+      "https://groups.google.com/g/fof-world/c/LaLX50ht1SU"
+    ]
+  },
+  {
+    "psgc": "072202000",
+    "town": "Alcoy",
+    "province": "Cebu",
+    "thin": false,
+    "lede": "Alcoy sits on Cebu's southeast coast between Dalaguete and Boljoon, with the white sand of Tingko Beach below and the Nug-as forest, often called Cebu's last rainforest, in the hills above. A day here can start with a sea of clouds on Mt. Campetra and end with a swim off the coast road.",
+    "summary": [
+        "Tingko Beach, shared by Barangays Daan-Lungsod and Guiwang, is the town's main public beach; at low tide a sandbar links it to Mabad-on Reef.",
+        "Two Spanish-era stone watchtowers in Daan-Lungsod and Guiwang are the oldest structures in town.",
+        "The Nug-as forest is home to the Cebu black shama, a songbird found only on Cebu and known locally as siloy.",
+        "Mt. Campetra in Nug-as is known for sea-of-clouds views between about 5 and 6 a.m.",
+        "The fiesta of Santa Rosa de Lima on August 23 is celebrated with the Siloy Festival."
+    ],
+    "why": "Alcoy lets you pair a public white-sand beach with birdwatching in an upland forest on the same day. Alcoy is also on the road to Boljoon and Oslob, so it fits neatly into a southeast loop.",
+    "when": "January to May is the drier season and best for the beach and the mountain roads. For the sea of clouds, aim for a cool, clear morning, since haze can hide the view.",
+    "where_to_base": "Small beach resorts sit along the coast near Tingko. Argao and Dalaguete to the north have more places to stay, and Oslob is farther south.",
+    "who": "Beachgoers, birdwatchers and early risers chasing a mountain sunrise.",
+    "spots": [
+      {
+        "name": "Tingko Beach",
+        "type": "beach",
+        "desc": "A white-sand public beach with clear water that runs across Barangays Daan-Lungsod and Guiwang. At low tide a natural sandbar appears and joins the shore to Mabad-on Reef, which goes back under at high tide. Some stretches are rocky.",
+        "tip": "Check the tide table and come at low tide if you want to walk out toward the reef, and bring water shoes for the rocky parts.",
+        "photo_query": "Tingko Beach Alcoy Cebu"
+      },
+      {
+        "name": "Alcoy Watchtowers (Baluarte)",
+        "type": "heritage",
+        "desc": "Two baluarte, Spanish-era stone watchtowers, still stand in Daan-Lungsod and Guiwang. Coastal towns built them to warn of pirate raids, and they are the oldest surviving structures in Alcoy.",
+        "tip": "Both are near Tingko Beach on the coastal road, so see them on the same trip.",
+        "photo_query": "Alcoy watchtower Cebu"
+      },
+      {
+        "name": "Nug-as Forest",
+        "type": "park",
+        "desc": "The forest in the mountain barangay of Nug-as borders Argao and links up with Mt. Lantoy. It shelters endemic and endangered birds, among them the Cebu black shama and the Cebu hawk-owl, and is promoted for birdwatching and nature treks.",
+        "tip": "Arrange a local guide in Nug-as and go at dawn; bring binoculars and a rain jacket.",
+        "photo_query": "Nug-as forest Alcoy Cebu"
+      },
+      {
+        "name": "Mt. Campetra",
+        "type": "viewpoint",
+        "desc": "A summit in Barangay Nug-as where low clouds often drift past and below the ridge at sunrise. Visitors can pitch a tent at the top and wake up to the view.",
+        "tip": "Ride a habal-habal from the town proper to the jump-off before dawn; locals say the best window is 5 to 6 a.m.",
+        "photo_query": "Mt Campetra Alcoy Cebu"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Tinabal",
+        "desc": "Heavily salted, sometimes fermented fish that is not sun-dried, part of a coastal food tradition that runs from Argao and Dalaguete down through Alcoy, Boljoon and Oslob. Cooks soak it to draw out salt, then simmer it with garlic, onion and plenty of tomato."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Siloy Festival",
+        "when": "August 23",
+        "desc": "Held on the feast of Santa Rosa de Lima, the town's patron. It is a nature festival named after the siloy, the Cebu black shama, and promotes care for the Nug-as forest."
+      }
+    ],
+    "history": {
+        "heading": "From Mambaje to Alcoy",
+        "body": "The old town stood at Mambaje, today's Barangay Daan-Lungsod, which was a visita of Carcar by 1690. Pirate raids along the southeast coast explain the two stone watchtowers that still stand in Daan-Lungsod and Guiwang.\n\nMambaje became a municipality in the 1860s and took the name Alcoy, after the town of Alcoy in Spain. Farming is still the main living, with the uplands of Nug-as producing more than half the town's commercial crops, and Barangay Pugalo has a large dolomite quarry.",
+        "source": "https://en.wikipedia.org/wiki/Alcoy,_Cebu"
+    },
+    "getting_there": {
+      "intro": "Alcoy is on the southeast coastal highway, about 92 km from Cebu City.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from the South Bus Terminal",
+          "subtitle": "about 3 hours",
+          "detail": "Take a bus bound for Oslob or Santander that runs down the east coast through Argao and Dalaguete, and get off in Alcoy."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Cebu City",
+          "subtitle": "about 2.5 to 3 hours",
+          "detail": "Follow the coastal highway south through Carcar, Sibonga, Argao and Dalaguete."
+        }
+      ],
+      "footer": "Tricycles serve the coastal barangays; hire a habal-habal for Nug-as and Mt. Campetra."
+    },
+    "local_tip": "For Mt. Campetra, sleep in Alcoy the night before instead of leaving Cebu City at 2:30 a.m.; the clouds usually thin out soon after sunrise.",
+    "faq": [
+      {
+        "question": "Where is the sea of clouds in Alcoy?",
+        "answer": "On Mt. Campetra in Barangay Nug-as. Be at the top before 5 a.m., since the clouds are usually best between 5 and 6 a.m."
+      },
+      {
+        "question": "Is Tingko Beach good for swimming?",
+        "answer": "Yes. It is a public white-sand beach with clear water. Some parts are rocky, so water shoes help, and low tide reveals a sandbar to Mabad-on Reef."
+      },
+      {
+        "question": "What is the siloy?",
+        "answer": "The Cebu black shama, a songbird found only on Cebu. It lives in the Nug-as forest and gives its name to the Siloy Festival every August 23."
+      },
+      {
+        "question": "How do I get to Alcoy from Cebu City?",
+        "answer": "Take a bus from the South Bus Terminal bound for Oslob or Santander via the east coast, about 3 hours."
+      }
+    ],
+    "tags": ["Beach", "Watchtowers", "Birdwatching", "Sea of clouds", "Siloy"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alcoy,_Cebu",
+      "https://sugbo.ph/2022/mt-campetra-alcoy",
+      "https://suroy.ph/a-sea-of-clouds-in-mt-campetra-in-alcoy-cebu",
+      "https://www.sunstar.com.ph/cebu/salt-memory-and-the-pull-of-tinabal"
+    ]
+  },
+  {
+    "psgc": "072203000",
+    "town": "Alegria",
+    "province": "Cebu",
+    "thin": false,
+    "lede": "Alegria is a southwest Cebu town on the Tañon Strait, backed by limestone hills that hide one blue-water pool after another. It is known for canyoneering on the Kanlaob River and for swimming holes such as Cambais, Cancalanog and Kanlaob falls.",
+    "summary": [
+        "Canyoneering on the Kanlaob River starts in Barangay Compostela and takes about 3 to 4 hours of trekking, sliding, jumping and swimming.",
+        "Cambais, Cancalanog, Kanlaob and Montpellier falls are all in the hills above the coast and can be combined in one day.",
+        "A Spanish-era watchtower stands in Alegria Heritage Park, across the street from St. Francis Xavier Church.",
+        "Alegria has the first onshore oil field in the Philippines, in Barangay Montpeller.",
+        "The fiesta of St. Francis Xavier on December 3 comes with the Kawayan Festival of bamboo crafts."
+    ],
+    "why": "Alegria packs several freshwater swimming holes into a small area of hills, and they tend to be quieter than Kawasan next door. Canyoneering here is regulated by the town and led by guides who live along the river.",
+    "when": "Go between January and May, when the rivers run clear and calm. Canyoneering stops when the river rises after heavy rain, and the falls are busiest on weekends and holidays.",
+    "where_to_base": "Alegria has a few small resorts and homestays. Many travelers base in Moalboal or Badian and drive down for the day.",
+    "who": "Active travelers, strong and casual swimmers alike, and groups who want a full day on the water.",
+    "spots": [
+      {
+        "name": "Kanlaob River Canyoneering",
+        "type": "river",
+        "desc": "The canyoneering route follows about 4 km of the Kanlaob River downstream from Barangay Compostela, through a limestone gorge with turquoise pools. Expect trekking, sliding down small cascades and cliff jumps, the first from about 18 feet. Older tours carried on all the way to Kawasan Falls in Badian.",
+        "tip": "Book ahead through the Alegria tourism office, which requires accredited guides, and ask where the current route ends before you set out.",
+        "photo_query": "Kanlaob River canyoneering Alegria Cebu"
+      },
+      {
+        "name": "Cambais Falls",
+        "type": "waterfall",
+        "desc": "A multi-level waterfall in Barangay Guadalupe that drops off a large limestone face into blue pools. A bamboo ladder leads to the upper level, and the deep plunge pool draws swimmers and cliff jumpers.",
+        "tip": "Hire a habal-habal from the highway; it is about 30 minutes by motorbike from Osmeña Peak if you are pairing it with a sunrise hike.",
+        "photo_query": "Cambais Falls Alegria Cebu"
+      },
+      {
+        "name": "Cancalanog Falls",
+        "type": "waterfall",
+        "desc": "A small fall that pours into a very clear blue pool ringed by boulders and shaded by big old trees. It is a favorite of local families, and you can follow the river past the main pool to quieter, shallower spots.",
+        "tip": "The trail down from the parking area takes about 10 minutes and is steep, so take it slowly and avoid weekends if you want room to swim.",
+        "photo_query": "Cancalanog Falls Alegria Cebu"
+      },
+      {
+        "name": "Kanlaob Falls",
+        "type": "waterfall",
+        "desc": "A steady waterfall with a turquoise pool, a short walk from the canyoneering jump-off. A cemented road leads almost to the water, and the site is managed by the local government.",
+        "tip": "Locals say noon to early afternoon is the best time to swim, when the cold water is easier to bear.",
+        "photo_query": "Kanlaob Falls Alegria Cebu"
+      },
+      {
+        "name": "Montpellier Falls",
+        "type": "waterfall",
+        "desc": "A tall, thin waterfall in Guadalupe that drops from a limestone cliff onto a boulder and into an aqua pool fringed with palms. The walk in is easy, and no guide is needed.",
+        "tip": "There are no stores or facilities nearby, so bring your own water and food.",
+        "photo_query": "Montpellier Falls Alegria Cebu"
+      },
+      {
+        "name": "Alegria Heritage Park and Baluarte",
+        "type": "heritage",
+        "desc": "A seaside park in the town center with the remains of a 19th-century stone watchtower used to spot approaching pirates. A food park is on site, and the view west over the Tañon Strait toward Negros makes it a good sunset stop.",
+        "tip": "Come in the late afternoon and cross the street to St. Francis Xavier Church before dinner.",
+        "photo_query": "Alegria baluarte Cebu"
+      },
+      {
+        "name": "St. Francis Xavier Parish Church",
+        "type": "church",
+        "desc": "The parish was created in 1856 and canonically erected in 1857. The church faces the seaside plaza with views of the strait, and St. Joseph is honored as the secondary patron.",
+        "tip": "Visit around December 3 to catch the fiesta and the bamboo displays of the Kawayan Festival.",
+        "photo_query": "Alegria Church Cebu"
+      },
+      {
+        "name": "Mt. Lanaya",
+        "type": "mountain",
+        "desc": "A peak of about 700 meters in Barangay Legaspi with views over the sea to Negros. The Legaspi trail takes about 3 to 4 hours to the top, or 5 to 6 for beginners, and many hikers descend by the Lumpan trail.",
+        "tip": "Pay the fee and hire a guide at the Legaspi barangay hall, and consider camping on top for sunset and sunrise.",
+        "photo_query": "Mt Lanaya Alegria Cebu"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Kawayan Festival",
+        "when": "Early December, for the December 3 fiesta",
+        "desc": "First held in 2006 as part of the fiesta of St. Francis Xavier, it showcases bamboo products made in Alegria."
+      }
+    ],
+    "history": {
+        "heading": "Tuburan becomes Alegria",
+        "body": "Alegria began as a Spanish-era barrio called Tuburan, after a spring at sitio Tubig. Its town status was approved on April 3, 1850. Because barrios in Balamban and Bogo shared the name, the Governor-General ordered it renamed Alegria on September 25 of the same year, and the parish followed in 1856.\n\nThe town later drew attention for the Alegria Oil Field, the first onshore oil field in the country, with its Polyard-3 well in Barangay Montpeller. Canyoneering on the Kanlaob River grew in the 2010s, and the town now regulates it with local ordinances, guide training and accreditation.",
+        "source": "https://en.wikipedia.org/wiki/Alegria,_Cebu"
+    },
+    "getting_there": {
+      "intro": "Alegria is on the west coast highway south of Badian, about 131 km from Cebu City.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from the South Bus Terminal",
+          "subtitle": "about 4 hours",
+          "detail": "Take a bus bound for Bato via Barili. Get off in Barangay Madridejos for the Kanlaob River road, or stay on to the poblacion."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Cebu City",
+          "subtitle": "about 3 hours",
+          "detail": "Cross to the west coast on the Carcar-Barili road and drive south through Moalboal and Badian."
+        }
+      ],
+      "footer": "Habal-habal wait at highway junctions and can take you to the falls and to the canyoneering jump-off in Compostela."
+    },
+    "local_tip": "Bring a dry bag, shoes that tie tight and a full change of clothes; every trip here, from the canyon to the falls, ends with you soaked.",
+    "faq": [
+      {
+        "question": "Do I need a guide for canyoneering in Alegria?",
+        "answer": "Yes. Book through the Alegria tourism office, which only allows accredited guides, and wear the helmet and life vest provided."
+      },
+      {
+        "question": "Can I visit several falls in one day?",
+        "answer": "Yes. Cambais, Cancalanog and Montpellier falls are near each other in the hills, and a habal-habal driver can take you to all three."
+      },
+      {
+        "question": "Is Alegria canyoneering the same as Badian canyoneering?",
+        "answer": "They are separate trips run by different towns. Alegria's starts on the Kanlaob River in Barangay Compostela, while Badian runs its own route that ends at Kawasan Falls."
+      },
+      {
+        "question": "When is the best time to go?",
+        "answer": "January to May, when the rivers are clear. Avoid days after heavy rain, when canyoneering is suspended, and go on a weekday for quieter pools."
+      }
+    ],
+    "tags": ["Canyoneering", "Waterfalls", "Watchtower", "Hiking", "Kawayan Festival"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alegria,_Cebu",
+      "https://www.sunstar.com.ph/cebu/a-weekend-warriors-guide-to-alegrias-freshwater-paradises",
+      "https://sugbo.ph/2020/must-visit-spots-alegria",
+      "https://thecebuano.com/2017/03/03/5-must-visit-spots-in-alegria/",
+      "https://www.lakwatsero.com/adventures/cebu-canyoneering/",
+      "https://www.philstar.com/the-freeman/cebu-news/2016/03/02/1559032/canyoneering-kanlaob-river-regulations-take-effect-month"
+    ]
+  },
+  {
+    "psgc": "072204000",
+    "town": "Aloguinsan",
+    "province": "Cebu",
+    "thin": false,
+    "lede": "Aloguinsan is a west Cebu town on the Tañon Strait, known for the community-run Bojo River cruise through mangroves and for Hermit's Cove, a white-sand beach below a forested headland. In 2021 the UN World Tourism Organization named Barangay Bojo one of its Best Tourism Villages.",
+    "summary": [
+        "The Bojo River cruise is a quiet, paddled boat ride of about an hour down a 1.4 km mangrove river to the sea.",
+        "A community group formed in 2009, the Bojo Aloguinsan Ecotourism Association, runs the cruise and pays its members from visitor fees.",
+        "Package tours check in at The Farmhouse near the public market and should be booked at least two days ahead through the tourism office.",
+        "Hermit's Cove in Barangay Kantabogon has white sand and turquoise water, but no restaurants.",
+        "June is fiesta month, with the Kinsan Festival named after a local grouper."
+    ],
+    "why": "The Bojo River lets you drift through mangroves in near silence, with local guides explaining the river and your fee going to the village that protects it. Add a swim at Hermit's Cove and a look at the old watchtower, and the day is full without rushing.",
+    "when": "January to May has the steadiest weather. Plan the cruise around the tide, since the paddled boats cannot run at full low tide.",
+    "where_to_base": "Most people come on a day trip from Cebu City or pair Aloguinsan with Barili to the south. A few farm and beach resorts in town take overnight guests.",
+    "who": "Nature lovers, families with kids and travelers who like community-based tourism.",
+    "spots": [
+      {
+        "name": "Bojo River",
+        "type": "river",
+        "desc": "A 1.4 km river in Barangay Bojo lined with mangroves and nipa that widens toward the Tañon Strait. Guides paddle covered outrigger boats downstream, talk about the river's history and wildlife, and stop for a swim. The community group behind it won a 2017 ASEAN Tourism Award.",
+        "tip": "Book the package at least two days ahead through the Aloguinsan tourism office and check the tide before leaving Cebu City, aiming for higher water.",
+        "photo_query": "Bojo River Aloguinsan"
+      },
+      {
+        "name": "Hermit's Cove",
+        "type": "beach",
+        "desc": "A white-sand cove in Barangay Kantabogon, tucked below a cliff and facing the Tañon Strait, with clear turquoise water. Fishing families who live nearby tell stories of the hermit the cove is named after, and grilling stalls cook seafood bought from local fishers.",
+        "tip": "The road in is not concrete, so ride a habal-habal from town; the cove is open from 7 a.m. to 5 p.m., and camping overnight is not allowed.",
+        "photo_query": "Hermit's Cove Aloguinsan"
+      },
+      {
+        "name": "The Farmhouse",
+        "type": "farm",
+        "desc": "An agri-tourism farm a few hundred meters from the public market that shows organic and natural farming methods. Visitors walk past vermiculture and fishpond areas and watch demonstrations of puso making and banig weaving. It is also the check-in point for Bojo River packages.",
+        "tip": "Ask the bus driver to drop you at The Farmhouse and sort out your river booking there.",
+        "photo_query": "The Farmhouse Aloguinsan"
+      },
+      {
+        "name": "Baluarte Park",
+        "type": "heritage",
+        "desc": "A park just behind the municipal hall with the remains of a Spanish-era watchtower built to warn of pirates, plus a small coral-stone fort. Lawns and gazebos look out over the sea.",
+        "tip": "It is a short walk from the public market, so visit while you wait for the tide to rise.",
+        "photo_query": "Aloguinsan baluarte watchtower"
+      },
+      {
+        "name": "St. Raphael the Archangel Parish Church",
+        "type": "church",
+        "desc": "The town's old stone church, dedicated to St. Raphael the Archangel. It is the only parish in the Archdiocese of Cebu with him as titular patron, and the center of the June fiesta.",
+        "tip": "It is in the town center, so combine it with Baluarte Park on foot.",
+        "photo_query": "Aloguinsan Church Cebu"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Kinsan",
+        "desc": "The dotted grouper, plentiful in Aloguinsan's waters from May to July, which gives the town's June festival its name."
+      },
+      {
+        "name": "Puso",
+        "desc": "Rice boiled in pouches of woven coconut leaves, the hanging rice served across Cebu. Weaving the pouches is one of the demonstrations at The Farmhouse.",
+        "where": "The Farmhouse, as part of the Bojo River package"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Kinsan Festival",
+        "when": "June",
+        "desc": "Named after the kinsan, or dotted grouper, and held during the town fiesta for St. Raphael the Archangel."
+      }
+    ],
+    "history": {
+        "heading": "From barrio to Best Tourism Village",
+        "body": "Aloguinsan was once a barrio of Pinamungajan and became a town by royal decree of the Spanish crown in 1886. Local lore tells of a watchtower built against Moro raids, and its remains still stand behind the municipal hall. In April 1903, the hill of Villona, between Olango and Cawasan, was the scene of a battle between American forces and Filipino revolutionaries.\n\nIn 2009, residents of Barangay Bojo formed an ecotourism association to run boat tours on their river. The cruise won a 2017 ASEAN Tourism Award, and in December 2021 the UNWTO named Bojo one of 44 Best Tourism Villages, the only one from the Philippines.",
+        "source": "https://en.wikipedia.org/wiki/Aloguinsan"
+    },
+    "getting_there": {
+      "intro": "Aloguinsan is on Cebu's west coast between Pinamungajan and Barili, reached from Cebu City through Naga and Toledo or through Carcar.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from the South Bus Terminal",
+          "subtitle": "2 to 3 hours",
+          "detail": "Take a bus or minibus bound for Aloguinsan or Pinamungajan and get off at the public market or at The Farmhouse."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Cebu City",
+          "subtitle": "about 2 hours",
+          "detail": "Drive the Naga-Toledo road across the island, then head south through Pinamungajan."
+        }
+      ],
+      "footer": "Habal-habal from the market cover the river jump-off and Hermit's Cove."
+    },
+    "local_tip": "Pack snacks, water and a trash bag for Hermit's Cove; there are no stores at the beach, and the village asks visitors to carry out everything they bring.",
+    "faq": [
+      {
+        "question": "How long is the Bojo River cruise?",
+        "answer": "About an hour on the water. The package adds a welcome drink, a swim stop, lunch and a snack at The Farmhouse, so plan for half a day."
+      },
+      {
+        "question": "Do I need to book the Bojo River tour?",
+        "answer": "Walk-ins can join when a boat fills, but packages with lunch should be booked at least two days ahead through the Aloguinsan tourism office."
+      },
+      {
+        "question": "Can I camp at Hermit's Cove?",
+        "answer": "No. The cove is open from 7 a.m. to 5 p.m., and overnight camping is not allowed."
+      },
+      {
+        "question": "Is Aloguinsan good for families?",
+        "answer": "Yes. The river cruise is calm, life vests are provided, and The Farmhouse demonstrations suit kids."
+      }
+    ],
+    "tags": ["Mangrove river", "Community tourism", "Beach", "Watchtower", "Farm tour"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aloguinsan",
+      "https://suroy.ph/bojo-river-cruise-is-an-enchanting-experience/",
+      "https://sugbo.ph/?p=36444",
+      "https://mycebu.ph/article/aloguinsan-eco-tours/"
+    ]
+  },
+  {
+    "psgc": "072205000",
+    "town": "Argao",
+    "province": "Cebu",
+    "thin": false,
+    "lede": "Argao is a heritage town on Cebu's southeast coast, about 67 km from Cebu City, built around a walled coral-stone church complex. It is also the home of Cebu torta, tablea for sikwate and hablon weaving, with Mt. Lantoy and its falls and caves in the hills behind town.",
+    "summary": [
+        "The San Miguel Arcangel Church complex, with its fortified walls, gates and painted ceiling, is a National Historical Landmark.",
+        "Argao is known as the Torta Capital of the Province, and the La Torta Festival falls on September 28 and 29.",
+        "Hablon, Argao's handwoven cloth, is made at a weaving facility on the CTU Argao campus that visitors can tour.",
+        "Mt. Lantoy, Bugasok Falls and Balay sa Agta Cave need guides arranged through the Argao Tourism Office.",
+        "Local legend says Maria Cacao, the goddess of Mt. Lantoy, gave Argao its cacao trees."
+    ],
+    "why": "Argao puts a fortified church, a parish museum, torta still leavened with tuba and cacao pressed into tablea all in one compact town center. The mountain side adds a karst peak, a cave and a waterfall for those who want to work for their view.",
+    "when": "January to May is the drier stretch for the hills and caves. Late September brings the fiesta of St. Michael and the La Torta Festival, so book a room ahead then.",
+    "where_to_base": "Beach resorts and inns along the Argao coast work as a base for the southeast. Many travelers also visit on a day trip from Cebu City or stop on the way to Oslob.",
+    "who": "Heritage travelers, food lovers, hikers and cavers.",
+    "spots": [
+      {
+        "name": "San Miguel Arcangel Church (Argao Church)",
+        "type": "church",
+        "desc": "A coral-stone church dedicated to St. Michael the Archangel, set inside thick walls with four fortified gateways built against Moro raids. Its wooden ceiling panels show angels and Bible scenes, painted partly by Raymundo Francia, and five retablos fill the sanctuary and transepts. The NHCP declared it a National Historical Landmark in 2004, and repairs after the 2013 earthquake were finished in 2016.",
+        "tip": "It faces the town plaza off the highway; look at the 14 Via Crucis reliefs on the plaza walls before going in.",
+        "photo_query": "Argao Church Cebu"
+      },
+      {
+        "name": "Museo de la Parroquia de San Miguel",
+        "type": "museum",
+        "desc": "An ecclesiastical museum in the rectory beside the church, holding the parish's religious artifacts. The same complex keeps a mortuary chapel and a convent that served as a seminary in the early 19th century.",
+        "tip": "Ask at the parish office next door about opening hours before you plan around it.",
+        "photo_query": "Museo de la Parroquia de San Miguel Argao"
+      },
+      {
+        "name": "Mt. Lantoy",
+        "type": "mountain",
+        "desc": "A karst mountain in a protected forest area that spans Barangays Conalum, Tabayag and Catang. Legend makes it the home of Maria Cacao, a mountain spirit said to grant the wishes of people in the lowlands and to have brought cacao to Argao.",
+        "tip": "Stop at the Argao Tourism Office in town first for a safety briefing and a guide; it is open Monday to Saturday.",
+        "photo_query": "Mount Lantoy Argao Cebu"
+      },
+      {
+        "name": "Bugasok Falls",
+        "type": "waterfall",
+        "desc": "A single-drop waterfall at the base of Mt. Lantoy that gathers into a clear lagoon walled by smooth rock. The water comes from the Argao River, which winds through the valley between Mt. Lantoy and a long cliff.",
+        "tip": "It is 30 minutes to an hour from town by habal-habal, and reaching the lagoon involves rappelling, so arrange gear and a guide ahead.",
+        "photo_query": "Bugasok Falls Argao"
+      },
+      {
+        "name": "Balay sa Agta Cave",
+        "type": "cave",
+        "desc": "A cave near Mt. Lantoy whose name means house of the agta, the tree giant of Visayan folklore. Inside are bats, stalactites and stalagmites, and a chamber lit by a natural skylight about ten minutes from the entrance.",
+        "tip": "The trail runs along a narrow cliff, so go only with an accredited guide and safety gear; fees are paid at the Conalum barangay hall.",
+        "photo_query": "Balay sa Agta Cave Argao"
+      },
+      {
+        "name": "Hablon Weaving Facility, CTU Argao",
+        "type": "heritage",
+        "desc": "A shared service facility for handloom weaving on the Cebu Technological University Argao campus along Ed Kintanar Street, Barangay Lamacan, set up by the DTI and CTU. Women weavers work the looms most days, and products range from pillow covers and place mats to gowns.",
+        "tip": "Ask to try the loom for a few passes, and buy directly from the weavers.",
+        "photo_query": "Argao hablon weaving"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Torta",
+        "desc": "A Cebuano tart that rises with tuba, or palm toddy, instead of yeast, and in traditional bakeries is made with pork lard. Argao is called the Torta Capital of the Province.",
+        "where": "Bakeries in the poblacion"
+      },
+      {
+        "name": "Tablea and sikwate",
+        "desc": "Disks of roasted, ground cacao that are melted down for sikwate, the thick Cebuano hot chocolate. Argao's cacao ties back to the Maria Cacao legend of Mt. Lantoy."
+      },
+      {
+        "name": "Sukang tuba",
+        "desc": "Palm vinegar made from tuba, often steeped with garlic and chili."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "La Torta Festival",
+        "when": "September 28 to 29",
+        "desc": "Replaced the Pitlagong Festival in 2011 and honors both St. Michael the Archangel and the town's torta tradition. It leads into the fiesta on September 29."
+      }
+    ],
+    "history": {
+        "heading": "Walls against the raiders",
+        "body": "Augustinian missionaries founded Argao as a mission under San Miguel Arcangel in 1608. Raids from the south shaped the town center: the church was built of coral stone inside thick walls with four gateways and watchtowers, and an L-shaped palacio housed visiting officials and priests until it was burned in World War II. The rebuilt structure now serves as the Hall of Justice.\n\nThe present church took shape in the late 18th and early 19th centuries, and its ceiling was painted in the 1800s. After the October 2013 earthquake damaged the building, the NHCP funded a restoration completed in 2016. Today the town is as well known for torta, tablea and hablon as for its stone buildings.",
+        "source": "https://en.wikipedia.org/wiki/Argao_Church"
+    },
+    "getting_there": {
+      "intro": "Argao is on the southeast coastal highway, about 67 km south of Cebu City.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from the South Bus Terminal",
+          "subtitle": "about 2 hours",
+          "detail": "Buses bound for Oslob and other southeast towns pass through Argao's town center; tell the conductor to drop you at the church."
+        },
+        {
+          "icon": "car",
+          "title": "By car or taxi",
+          "subtitle": "about 2 hours from Mactan airport",
+          "detail": "Take the coastal highway south through Talisay, Naga, Carcar and Sibonga."
+        }
+      ],
+      "footer": "The church, plaza and bakeries are walkable. Habal-habal go up to Conalum, Mt. Lantoy and Bugasok Falls."
+    },
+    "local_tip": "Do the heritage walk and the weaving facility in the morning, then head for the hills after lunch with a habal-habal driver the tourism office recommends; the roads to Conalum are steep and rough.",
+    "faq": [
+      {
+        "question": "What is Argao known for?",
+        "answer": "Its walled San Miguel Arcangel Church, torta, tablea for sikwate and hablon weaving, plus Mt. Lantoy in the hills."
+      },
+      {
+        "question": "When is the Argao fiesta?",
+        "answer": "September 29, the feast of St. Michael the Archangel, with the La Torta Festival on September 28 and 29."
+      },
+      {
+        "question": "Do I need a guide for Mt. Lantoy?",
+        "answer": "Yes for Balay sa Agta Cave and for rappelling to Bugasok Falls. Arrange accredited guides at the Argao Tourism Office."
+      },
+      {
+        "question": "How many days do I need in Argao?",
+        "answer": "One day covers the church, museum and weaving facility. Add a second day for Mt. Lantoy, the cave and the falls."
+      },
+      {
+        "question": "What should I buy in Argao?",
+        "answer": "Torta, tablea for sikwate and a piece of hablon from the weavers."
+      }
+    ],
+    "tags": ["Heritage church", "Torta", "Tablea", "Hablon", "Caving", "Waterfalls"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argao",
+      "https://en.wikipedia.org/wiki/Argao_Church",
+      "https://www.theoldchurches.com/?p=314",
+      "https://weekend.sunstar.com.ph/blog/2016/04/10/awesome-argao/",
+      "https://www.gmanetwork.com/news/newstv/biyahenidrew/535148/wow-argao-a-biyahe-ni-drew-itinerary/story"
+    ]
+  },
+  {
+    "psgc": "072206000",
+    "town": "Asturias",
+    "province": "Cebu",
+    "thin": false,
+    "lede": "Asturias is a northwest Cebu town on the Tañon Strait, reached over the island's mountain spine on the Transcentral Highway. Weekenders come for Buswang Lake, a hot spring and a cold spring, and a string of small beach resorts facing Negros.",
+    "summary": [
+        "Buswang Lake spans Barangays Bago and Santa Rita, with boardwalks and a small island restaurant where you can fish, kayak or paddleboard.",
+        "There is a hot spring in Barangay San Roque and a cold spring in Agtugop, close to the sea.",
+        "The parish church of San Roque keeps six old bells said to have been cast in the 1890s from coins given by parishioners.",
+        "Beach resorts line the highway in Tubigagmanok and Santa Lucia, with views across to Negros.",
+        "The fiesta of San Roque falls on August 16."
+    ],
+    "why": "Asturias puts a lake, springs and quiet beaches within two hours of Metro Cebu. It is also on the northwest coast road to Tuburan, so it works as a stop on a longer loop.",
+    "when": "January to May is drier. Rain is heaviest from about June to October.",
+    "where_to_base": "Stay at one of the beach resorts in Tubigagmanok or Santa Lucia, or come on a day trip from Cebu City.",
+    "who": "Weekend travelers from Metro Cebu, families and anyone after a quiet beach without a long drive.",
+    "spots": [
+      {
+        "name": "Buswang Lake",
+        "type": "lake",
+        "desc": "A lake of about eight hectares spread across Barangays Bago and Santa Rita, with boardwalks along the shore. A restaurant sits on a small island in the lake, and visitors fish, kayak, paddleboard and camp nearby.",
+        "tip": "Bring your own fishing, paddling or camping gear, and take a habal-habal from the poblacion.",
+        "photo_query": "Buswang Lake Asturias Cebu"
+      },
+      {
+        "name": "San Roque Hot Spring",
+        "type": "spring",
+        "desc": "A hot spring in Barangay San Roque, one of the natural springs the town promotes alongside the lake. It is simpler than the resorts on the coast.",
+        "tip": "Ask in the poblacion about current access and bathing areas before riding out.",
+        "photo_query": "San Roque hot spring Asturias Cebu"
+      },
+      {
+        "name": "Agtugop Cold Spring",
+        "type": "spring",
+        "desc": "A quiet cold spring in Barangay Agtugop where chilly fresh water flows close to the sea. It is a simple pool used by locals, with no resort facilities.",
+        "tip": "Get off the Tuburan van at the Bago bridge, ride a motorcycle to Agtugop and ask locals for the way, since it is not signposted.",
+        "photo_query": "Agtugop cold spring Asturias"
+      },
+      {
+        "name": "San Roque Parish Church and Belfry",
+        "type": "church",
+        "desc": "The parish of San Roque was established in 1885. Its belfry holds six bells said to have been cast in the 1890s from coins donated by parishioners; the heaviest weighs about a ton and is said to be heard 10 km away.",
+        "tip": "Ask at the parish office if you want a closer look at the bells.",
+        "photo_query": "Asturias Church Cebu"
+      },
+      {
+        "name": "Tubigagmanok and Santa Lucia coast",
+        "type": "resort area",
+        "desc": "Small beach resorts and beachfront dining spots sit along the highway in Tubigagmanok and Santa Lucia, facing the Tañon Strait and the mountains of Negros. Some beaches have dark sand, and most places offer kayaks, day use and overnight rooms or tents.",
+        "tip": "Take a Tuburan-bound van from the Ayala Center terminal and tell the driver the name of your resort.",
+        "photo_query": "Asturias Cebu beach Tanon Strait"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Bingka dawa",
+        "desc": "A native cake of dawa, or millet, baked with coconut milk, the best-known delicacy of Asturias."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Fiesta of San Roque",
+        "when": "August 16",
+        "desc": "The town fiesta in honor of its patron, St. Roch of Montpellier."
+      }
+    ],
+    "history": {
+        "heading": "Naghalin, the old name",
+        "body": "Asturias was first called Naghalin, a name tied either to lalin, people who settled from far places, or to naghaling, making a fire to cook; historians favor the second. Its first settlers came from Negros and Bohol, and its land was once split between Tuburan and Balamban.\n\nResidents petitioned Spain for their own local government, which was granted in the late 19th century, and the town took the name of Asturias in Spain. The signing is said to have been witnessed in 1888 by Antonio Alonso, an uncle of José Rizal. Farming, fishing and dolomite lime remain part of the local economy.",
+        "source": "https://www.philstar.com/the-freeman/cebu-lifestyle/2015/11/07/1519727/asturias-cebu-northwest"
+    },
+    "getting_there": {
+      "intro": "Asturias is about 56 km from Cebu City over the Transcentral Highway, which crosses the mountains to the west coast.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van from Ayala Center",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Vans for hire bound for Asturias or Tuburan leave the Ayala Center Cebu terminal; tell the driver your barangay or resort."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from the South Bus Terminal",
+          "subtitle": "3 to 4 hours",
+          "detail": "Buses bound for Toledo and Tuburan go up the west coast; this route suits people coming from Minglanilla, Naga or Toledo."
+        }
+      ],
+      "footer": "Habal-habal and tricycles run from the poblacion to the lake, the springs and the beach resorts."
+    },
+    "local_tip": "Vans at the Ayala Center terminal leave only when full, so get there early on weekend mornings to avoid a long wait.",
+    "faq": [
+      {
+        "question": "What is there to do in Asturias, Cebu?",
+        "answer": "Kayak or fish at Buswang Lake, soak in the hot spring in San Roque or the cold spring in Agtugop, and stay at a beach resort in Tubigagmanok or Santa Lucia."
+      },
+      {
+        "question": "How do I get to Asturias from Cebu City?",
+        "answer": "Take a van for hire from the Ayala Center terminal over the Transcentral Highway, about 1.5 to 2 hours."
+      },
+      {
+        "question": "What should I buy in Asturias?",
+        "answer": "Bingka dawa, a millet cake baked with coconut milk."
+      },
+      {
+        "question": "Is Asturias good for a weekend trip?",
+        "answer": "Yes. It is close enough to Cebu City for one or two nights at a beach resort, with the lake and springs as side trips."
+      }
+    ],
+    "tags": ["Lake", "Springs", "Beach resorts", "Church bells", "Weekend trip"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Asturias,_Cebu",
+      "https://www.philstar.com/the-freeman/cebu-lifestyle/2015/11/07/1519727/asturias-cebu-northwest",
+      "https://www.philstar.com/the-freeman/cebu-business/2020/10/28/2052810/tourism-efforts-drum-asturias-economy",
+      "https://sugbo.ph/?p=91891"
+    ]
+  },
+  {
+    "psgc": "072207000",
+    "town": "Badian",
+    "province": "Cebu",
+    "thin": false,
+    "lede": "Badian is the southwest Cebu town that holds Kawasan Falls, the turquoise cascade where most of Cebu's canyoneering trips end. Between the falls and the Tañon Strait are a free public beach at Lambug, cold springs and a long tradition of banig weaving.",
+    "summary": [
+        "Kawasan Falls in Barangay Matutinao is a three-stage cascade, and its largest drop is about 40 meters.",
+        "Badian's canyoneering route starts in Barangay Sulsogan, passes Baljaan and ends at Kawasan, with eight jump spots from about 10 to 60 feet.",
+        "Lambug Beach is a free public beach with white sand and sunset views.",
+        "Badian is known as Cebu's banig capital, and the Banig Festival is held on July 25 for the fiesta of Santiago Apostol.",
+        "The province set aside funds in June 2026 to rehabilitate Kawasan Falls, so check for work-related closures before going."
+    ],
+    "why": "Kawasan draws visitors from all over the country, and Badian lets you jump, slide and swim your way down to it. Between the falls and the sea there are quiet beaches and springs that most day-trippers skip.",
+    "when": "January to May brings clearer, calmer rivers. Canyoneering stops when the river swells after heavy rain, and Kawasan is most crowded on weekends and holidays, so go early on a weekday.",
+    "where_to_base": "Stay near Matutinao for an early start at Kawasan, or base in Moalboal, a short drive north, and combine the falls with the sardine run.",
+    "who": "Adventure seekers, swimmers, beachgoers and travelers staying in Moalboal.",
+    "spots": [
+      {
+        "name": "Kawasan Falls",
+        "type": "waterfall",
+        "desc": "A three-stage cascade of turquoise water in Barangay Matutinao, fed by the Kabukalan Spring and flowing on to the Matutinao River and the sea. The first and largest pool is the busiest, with bamboo rafts that take you under the falls, and there are cottages, a restaurant and souvenir stalls nearby.",
+        "tip": "Get off the bus at Matutinao and walk upriver from the highway; arrive at opening time to beat the tour groups.",
+        "photo_query": "Kawasan Falls Badian"
+      },
+      {
+        "name": "Badian Canyoneering",
+        "type": "river",
+        "desc": "Badian's own route runs about 2.5 km through the Kawasan river system, starting with a jump from a promontory in Barangay Sulsogan, passing through Baljaan and ending at Kawasan Falls. Helmets, life vests and accredited guides are mandatory. The route was briefly suspended in October 2025 after a rockfall and reopened on October 28 after clearing work.",
+        "tip": "Book a guide ahead, wear shoes that grip, and skip it after heavy rain, when the town suspends trips.",
+        "photo_query": "Badian canyoneering Kawasan Cebu"
+      },
+      {
+        "name": "Lambug Beach",
+        "type": "beach",
+        "desc": "A free public beach in Barangay Lambug with white sand, clear aquamarine water and wide sunset views over the Tañon Strait. It tends to be uncrowded, with no loud bars or parties, and nearby resorts rent cottages and rooms.",
+        "tip": "Come in the late afternoon after Kawasan, since the two are close, and bring your own food if you are not using a resort.",
+        "photo_query": "Lambug Beach Badian"
+      },
+      {
+        "name": "Kansanto Spring",
+        "type": "spring",
+        "desc": "A cold spring in Barangay Banhigan in a quiet, shaded setting, with pools for swimming and simple rooms for overnight stays.",
+        "tip": "Go on a weekday for a quiet soak; there is free parking if you are driving.",
+        "photo_query": "Kansanto Spring Badian"
+      },
+      {
+        "name": "Santiago Apostol Parish Church",
+        "type": "church",
+        "desc": "The parish church in the poblacion, dedicated to St. James the Greater. Badian became a parish on August 26, 1825, and the church is the center of the July 25 fiesta.",
+        "tip": "Walk over to the poblacion market afterward for a look at the produce brought down from the hills.",
+        "photo_query": "Badian Church Cebu"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Banig Festival",
+        "when": "July 25",
+        "desc": "The town's flagship festival, held with the feast of Santiago Apostol, celebrates banig, the woven pandan mat made in Badian homes. Dancers wear costumes made from banig."
+      }
+    ],
+    "history": {
+        "heading": "Named for the badyang plant",
+        "body": "Badian takes its name from the badyang plant that once grew thickly here. The settlement was called Kabadyangan, then Badyang, and finally Badian. It became a parish under St. James the Elder on August 26, 1825, and Moalboal was later separated from it.\n\nMat weaving became a home industry passed from one generation to the next, and the town's river system has been named the cleanest and greenest in the country several times. Kawasan Falls made Badian a major stop in southern Cebu, and canyoneering grew around it in the 2010s.",
+        "source": "https://www.philstar.com/cebu-lifestyle/2018/08/05/1839860/badian-winks"
+    },
+    "getting_there": {
+      "intro": "Badian is on the west coast highway south of Moalboal, about 3 hours by bus from Cebu City.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from the South Bus Terminal",
+          "subtitle": "about 3 hours",
+          "detail": "Not every southbound bus passes Badian. Take one bound for Bato via Barili and ask to be dropped in the poblacion or at Kawasan Falls in Matutinao."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Cebu City",
+          "subtitle": "about 2.5 to 3 hours",
+          "detail": "Drive south to Carcar, cross to the west coast on the Carcar-Barili road, then continue south past Moalboal."
+        },
+        {
+          "icon": "ferry",
+          "title": "From Dumaguete via Santander",
+          "subtitle": "about 3 hours",
+          "detail": "Cross from Sibulan to Liloan port in Santander, then ride a west coast bus north to Badian."
+        }
+      ],
+      "footer": "Tricycles and habal-habal run along the highway, and canyoneering operators usually handle transfers to the jump-off."
+    },
+    "local_tip": "Wear old sneakers or water shoes that lace up tight; the river rocks are slick, and sandals come off on the jumps.",
+    "faq": [
+      {
+        "question": "How do I get to Kawasan Falls from Cebu City?",
+        "answer": "Take a bus bound for Bato via Barili from the South Bus Terminal, about 3 hours, and get off at Matutinao. The falls are a short walk upriver from the highway."
+      },
+      {
+        "question": "Is canyoneering in Badian open?",
+        "answer": "Yes. It was briefly suspended after a rockfall in October 2025 and reopened on October 28 after clearing work. Trips still stop when the river runs high, so confirm with your guide."
+      },
+      {
+        "question": "Can non-swimmers go canyoneering?",
+        "answer": "Yes. You wear a life vest the whole time and guides stay with the group, but tell your guide beforehand if you cannot swim."
+      },
+      {
+        "question": "Are there snakes at Kawasan Falls?",
+        "answer": "Cobras were reported in the area in 2026, and the town said in July 2026 that the falls remain safe and open. Stay on marked trails and report any snake to tourism staff."
+      },
+      {
+        "question": "How many days should I spend in Badian?",
+        "answer": "One full day covers canyoneering and Kawasan. Stay a night if you want Lambug Beach at sunset or a quiet morning at the falls."
+      }
+    ],
+    "tags": ["Waterfalls", "Canyoneering", "Beach", "Springs", "Banig"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Badian,_Cebu",
+      "https://en.wikipedia.org/wiki/Kawasan_Falls",
+      "https://www.sunstar.com.ph/cebu/badian-canyoneering-site-reopens-after-safety-clearing-operations",
+      "https://www.sunstar.com.ph/cebu/badian-assures-public-kawasan-falls-remains-safe-after-cobra-sightings",
+      "https://www.sunstar.com.ph/cebu/lifestyle/hello-badian-southern-cebu-town-welcomes-adventurers",
+      "https://sugbo.ph/?p=37146",
+      "https://www.philstar.com/cebu-lifestyle/2018/08/05/1839860/badian-winks",
+      "https://www.lakwatsero.com/adventures/cebu-canyoneering/"
+    ]
+  },
+  {
+    "psgc": "072208000",
+    "town": "Balamban",
+    "province": "Cebu",
+    "thin": false,
+    "lede": "Balamban stretches from shipyards on the Tañon Strait up to the cool ridges of the Transcentral Highway in central Cebu. Up top are flower gardens, highland cafes and Mt. Manunggal, where President Ramon Magsaysay's plane went down in 1957.",
+    "summary": [
+        "The Transcentral Highway puts the highlands around Barangay Gaas within 30 to 45 minutes of uptown Cebu City.",
+        "The 1957 Magsaysay crash site on Mt. Manunggal has a memorial and has been a National Historical Landmark since 2012.",
+        "Buwakan ni Alejandra in Gaas is a hillside flower garden with about 200 plant varieties.",
+        "Shipbuilding is the town's big industry, and abaca grown on Mt. Manunggal makes Balamban the only source of abaca fiber in Cebu.",
+        "The fiesta of St. Francis of Assisi on October 4 is celebrated with the Lingaw Sadya Festival."
+    ],
+    "why": "Balamban's uplands are cool and breezy yet within an hour of Cebu City, with long mountain views and an easy hike that has real history behind it. The drive over the spine of the island is half the reason to come.",
+    "when": "January to May usually has clearer skies on the ridges, though mornings can be foggy and cold. Hikers crowd Mt. Manunggal around March 17, the anniversary of the crash.",
+    "where_to_base": "Most visitors come on a day trip from Cebu City. Mountain resorts and campsites in Gaas take overnight guests.",
+    "who": "Day-trippers from Metro Cebu, hikers, campers and history buffs.",
+    "spots": [
+      {
+        "name": "Mt. Manunggal and the Magsaysay Crash Site",
+        "type": "mountain",
+        "desc": "On March 17, 1957, the presidential plane carrying Ramon Magsaysay crashed on the slope of Mt. Manunggal, a peak close to 1,000 meters high. The crash site holds the plane's two engines encased in concrete with an inscription listing the passengers and crew, and a Magsaysay monument stands at the campsite less than a kilometer away. Balamban officials lay wreaths there every March 17.",
+        "tip": "Ride a Balamban van from the Ayala Center terminal on the Transcentral route and ask to be dropped at the road to Mt. Manunggal; the climb is a minor one of about 3 to 5 hours.",
+        "photo_query": "Mount Manunggal Magsaysay crash site"
+      },
+      {
+        "name": "Buwakan ni Alejandra",
+        "type": "park",
+        "desc": "A hillside flower garden of roughly 700 square meters in Barangay Gaas, planted with about 200 varieties. Paths wind between the beds, and the cool mountain air is part of the draw.",
+        "tip": "It gets breezy up here, so bring a jacket, and come early in the day before the weekend crowd.",
+        "photo_query": "Buwakan ni Alejandra Balamban"
+      },
+      {
+        "name": "Transcentral Highway, Gaas",
+        "type": "viewpoint",
+        "desc": "The stretch of highway through Barangay Gaas is lined with cafes, eco parks and mountain resorts that look over the ridges and down to the shipyards on the Tañon Strait. Stops include Adventure Cafe, with a zipline and climbing wall, and JVR Island in the Sky, with a hanging bridge and cable car.",
+        "tip": "Go on a weekday to avoid weekend traffic on the narrow mountain road; vans from Ayala Center drop off at any stop along the way.",
+        "photo_query": "Transcentral Highway Balamban Cebu"
+      },
+      {
+        "name": "St. Francis of Assisi Parish Church",
+        "type": "church",
+        "desc": "The parish church in the poblacion, dedicated to St. Francis of Assisi. The parish dates to 1857, and the church anchors the October 4 fiesta and the Lingaw Sadya Festival.",
+        "tip": "It is in the town proper near the coast, a short ride down from the highlands if you want to see the lowland side of Balamban.",
+        "photo_query": "Balamban Church Cebu"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Lingaw Sadya Festival",
+        "when": "October 4",
+        "desc": "A cultural and religious festival held with the feast of St. Francis of Assisi, organized by the municipal government."
+      }
+    ],
+    "history": {
+        "heading": "Shipyards below, a memorial above",
+        "body": "Oral history ties Balamban to a pre-Hispanic polity called Balambang, in what is now Barangay Nangka. Spanish records name Captain Ciriaco Gutierrez as its first administrator in 1857, and a document from 1878 records that Asturias was created from parts of Balamban and Tuburan.\n\nOn March 17, 1957, President Ramon Magsaysay died when his plane crashed on Mt. Manunggal; the site was declared a National Historical Landmark in 2012. The Transcentral Highway, built in the 1990s, opened the town to Cebu City, and shipyards at the West Cebu Industrial Park have since made Balamban a major shipbuilding center.",
+        "source": "https://en.wikipedia.org/wiki/Balamban"
+    },
+    "getting_there": {
+      "intro": "Balamban is about 49 km from Cebu City over the Transcentral Highway, which climbs through the mountains before dropping to the west coast.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van from Ayala Center",
+          "subtitle": "30 to 45 minutes to Gaas, longer to the town proper",
+          "detail": "Vans for hire leave the Ayala Center Cebu terminal for Balamban on the Transcentral route; tell the driver your stop."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Cebu City",
+          "subtitle": "about 30 to 45 minutes to the highlands",
+          "detail": "Drive up the Transcentral Highway from uptown Cebu City. Taxis and ride-hailing cars are hard to find in the highlands, so plan your return."
+        }
+      ],
+      "footer": "Habal-habal wait at highway junctions for the Mt. Manunggal road and the upland barangays."
+    },
+    "local_tip": "Sort out your ride back before you go up; taxis and ride-hailing cars rarely wait in the highlands, and vans pass full on busy afternoons.",
+    "faq": [
+      {
+        "question": "How do I get to Mt. Manunggal?",
+        "answer": "Take a Balamban van from the Ayala Center terminal on the Transcentral route and ask to be dropped at the road to Mt. Manunggal, then hike or hire a habal-habal."
+      },
+      {
+        "question": "Is Balamban good for a day trip from Cebu City?",
+        "answer": "Yes. Gaas is 30 to 45 minutes from uptown Cebu City, so a morning at the gardens and cafes plus an afternoon hike fits in one day."
+      },
+      {
+        "question": "What is Balamban known for?",
+        "answer": "Shipbuilding, abaca from Mt. Manunggal, the Magsaysay crash site and its cool highland stops on the Transcentral Highway."
+      },
+      {
+        "question": "When is the Balamban fiesta?",
+        "answer": "October 4, the feast of St. Francis of Assisi, with the Lingaw Sadya Festival."
+      }
+    ],
+    "tags": ["Highlands", "Hiking", "History", "Flower garden", "Shipbuilding"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Balamban",
+      "https://en.wikipedia.org/wiki/Mount_Manunggal",
+      "https://www.sunstar.com.ph/cebu/cebu-honors-president-ramon-magsaysay-69-years-after-mt-manunggal-crash",
+      "https://sugbo.ph/?p=113137",
+      "https://cebuinsights.com/?p=2379",
+      "https://www.festivalscape.com/?p=3785"
+    ]
+  },
+  {
+    "psgc": "072209000",
+    "town": "Bantayan",
+    "province": "Cebu",
+    "thin": false,
+    "lede": "Bantayan is the largest of the three towns on Bantayan Island off northern Cebu, home to the island's old coral-stone church, its main market and the Obo-ob mangrove garden. Its Holy Week processions draw pilgrims and visitors from across the country.",
+    "summary": [
+        "The town shares Bantayan Island with Santa Fe, where the ferry from Hagnaya docks and most beach resorts are, and Madridejos to the north.",
+        "Sts. Peter and Paul Church was damaged in the September 30, 2025 earthquake, and Masses moved to the church grounds while repairs were planned.",
+        "On Maundy Thursday and Good Friday, old island families bring out carrozas with life-size images for two processions.",
+        "The town market sells lightly salted dried fish such as danggit, and the island is known as the egg basket of the Visayas.",
+        "The Palawod Festival on June 29 honors Sts. Peter and Paul with dances based on fishing life."
+    ],
+    "why": "Bantayan town is where the island's history and daily life sit, a short ride from Santa Fe's beaches. Come for the market, the mangroves and, if your dates line up, the Holy Week processions the island is known for.",
+    "when": "January to May is the dry season and the best time for the island. Holy Week is the busiest time of the year, so book rooms and plan ferry times well ahead.",
+    "where_to_base": "Most visitors stay at the beach resorts of Santa Fe and come to Bantayan town by jeepney or tricycle. Inns in the poblacion suit those here for Holy Week or the market.",
+    "who": "Travelers interested in island life, religious tradition and food, and anyone spending a few days in Santa Fe.",
+    "spots": [
+      {
+        "name": "Sts. Peter and Paul Parish Church",
+        "type": "church",
+        "desc": "The coral-stone church on the main plaza was begun in 1839 and took about 24 years to build. It is the fifth church on the site, after earlier ones of bamboo, nipa and wood were burned in Moro raids, and its parish is described as the first in the Visayas and Mindanao. The September 30, 2025 earthquake damaged its pediment and top cross, and the building was declared unsafe for gatherings.",
+        "tip": "Ask at the parish office whether the interior and the small church museum have reopened; Masses were being held on the grounds while repairs were pending.",
+        "photo_query": "Bantayan Church Cebu"
+      },
+      {
+        "name": "Bantayan Public Market",
+        "type": "market",
+        "desc": "The town market has a dried seafood section a few steps from the fresh fish stalls, selling lightly salted danggit, small dried lapu-lapu, dilis, dried shrimp and fish roe. Locals buy only enough for a meal or two and check each piece before it is weighed.",
+        "tip": "Low-salt danggit can mold if kept long or damp, so buy small amounts and keep them dry on the way home.",
+        "photo_query": "Bantayan public market dried fish"
+      },
+      {
+        "name": "Obo-ob Mangrove Garden (Omagieca)",
+        "type": "park",
+        "desc": "A community-run mangrove garden in Barangay Obo-ob, managed by OMAGIECA, a residents' conservation association. Paths lead through the mangroves to the spot where scenes of the film Camp Sawi were shot, marked by Camp Sawi and Camp Wagi signs, and kayaking, boating and a small restaurant with local dishes are on site.",
+        "tip": "Tell your tricycle driver Omagieca; it is open from 8 a.m. to 5 p.m. and about 30 minutes from the Santa Fe port.",
+        "photo_query": "Obo-ob Mangrove Garden Bantayan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Danggit and other dried fish",
+        "desc": "Rabbitfish dried under strong sun, often only lightly salted, is the island's best-known pasalubong. Dried fish is one of Bantayan's major industries.",
+        "where": "Dried seafood section of the Bantayan town market"
+      },
+      {
+        "name": "Labtingaw",
+        "desc": "Fish or squid that is moderately salted and sun-dried for only a few hours, so it stays meatier and less salty than buwad. It spoils quickly, so it is rarely sold in public markets."
+      },
+      {
+        "name": "Taguangkan",
+        "desc": "A grilled skewer of a cull hen's ovary with undeveloped eggs inside, a snack that comes out of the island's large poultry and egg industry."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Palawod Festival",
+        "when": "June 29",
+        "desc": "Held on the feast of Sts. Peter and Paul, with street dancing and ritual showdowns that act out the island's fishing traditions. It has won the grand championship of the provincial Pasigarbo sa Sugbo three times."
+      },
+      {
+        "name": "Holy Week processions",
+        "when": "Maundy Thursday and Good Friday",
+        "desc": "Old families bring out carrozas, floats bearing life-size images of the Passion, passed down through generations, often 16 to 20 per procession. Organizers remind visitors that this is worship, not a fiesta, and ask them to dress properly."
+      }
+    ],
+    "history": {
+        "heading": "The island's old parish",
+        "body": "Bantayan's parish is often described as the first in the Visayas and Mindanao, with reports dating it to 1580. Its first churches of bamboo and nipa, and later of wood, were burned in Moro raids, and the present coral-stone church was begun in 1839 and finished about 24 years later.\n\nIn the first half of the 19th century, Rome granted the parish an indult that let islanders eat meat on days of abstinence, a privilege that has long since lapsed. Typhoon Yolanda struck the island in November 2013, and the September 30, 2025 earthquake damaged the church facade, with restoration of northern Cebu's heritage churches planned from 2026.",
+        "source": "https://en.wikipedia.org/wiki/Bantayan,_Cebu"
+    },
+    "getting_there": {
+      "intro": "Bantayan Island lies off the northwest tip of Cebu. The usual route is a bus to Hagnaya port in San Remigio, a ferry to Santa Fe, then a short ride north to Bantayan town.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus to Hagnaya port",
+          "subtitle": "3.5 to 4 hours",
+          "detail": "Buses for Hagnaya leave Cebu City's North Bus Terminal."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry from Hagnaya to Santa Fe",
+          "subtitle": "about 1 hour",
+          "detail": "Ferries cross through the day from early morning; the last trips leave in the late afternoon."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney or tricycle from Santa Fe",
+          "subtitle": "a short ride",
+          "detail": "Jeepneys run from the Santa Fe pier into downtown Bantayan, and tricycles can be hired at the port."
+        }
+      ],
+      "footer": "Trisikads and tricycles cover the town. Motorbikes can be rented in Santa Fe."
+    },
+    "local_tip": "For Holy Week, book your room weeks ahead, travel to Hagnaya early in the day and dress modestly for the processions; locals treat them as prayer, not a show.",
+    "faq": [
+      {
+        "question": "Is Bantayan town the same as Bantayan Island?",
+        "answer": "No. Bantayan Island has three towns: Bantayan, Santa Fe and Madridejos. The ferry from Hagnaya lands in Santa Fe, where most beach resorts are."
+      },
+      {
+        "question": "Is the Bantayan church open after the 2025 earthquake?",
+        "answer": "It was declared unsafe for gatherings after the September 30, 2025 earthquake, and Masses moved to the grounds. Restoration was planned from 2026, so ask the parish for the current status."
+      },
+      {
+        "question": "Is Bantayan Island open to tourists after the earthquake?",
+        "answer": "Yes. The provincial tourism office said in October 2025 that Bantayan Island was open to visitors."
+      },
+      {
+        "question": "What should I buy in Bantayan?",
+        "answer": "Dried fish, especially lightly salted danggit, from the town market."
+      },
+      {
+        "question": "How many days do I need?",
+        "answer": "Two to three days on the island covers Santa Fe's beaches, Bantayan town and Madridejos."
+      }
+    ],
+    "tags": ["Holy Week", "Heritage church", "Dried fish", "Mangroves", "Island life"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bantayan,_Cebu",
+      "https://www.sunstar.com.ph/manila/bantayan-priest-appeals-for-patience-as-church-repairs-to-take-time",
+      "https://www.sunstar.com.ph/cebu/rehab-of-quake-hit-churches-in-north-cebu-set-for-2026",
+      "https://www.sunstar.com.ph/cebu/cebu-tourism-has-work-ahead",
+      "https://sugbo.ph/?p=114357",
+      "https://www.marketmanila.com/archives/dried-fish-at-the-bantayan-town-market",
+      "https://www.sunstar.com.ph/cebu/lifestyle/fresh-off-the-island",
+      "https://pia.gov.ph/features/2024/04/30/taguangkan-a-must-try-in-bantayan-island-cebu",
+      "https://newsinfo.inquirer.net/?p=378177",
+      "https://en.wikivoyage.org/wiki/Bantayan_Island"
+    ]
+  },
+  {
+    "psgc": "072210000",
+    "town": "Barili",
+    "province": "Cebu",
+    "thin": false,
+    "lede": "Barili is an old southwest Cebu town with a parish dating to 1614, streets of ancestral houses and Mantayupan Falls in its interior hills. It sits on the Carcar-Barili road, the gateway to Cebu's west coast.",
+    "summary": [
+        "Mantayupan Falls is about 61 meters high, with water spilling through pools at several levels into a basin.",
+        "The Archdiocesan Shrine of St. Anne traces its parish to 1614, and the present church and belfry date from 1889.",
+        "In 2006 Barili became the first town in Cebu to protect its heritage sites by ordinance, and its list of cultural properties includes more than two dozen ancestral houses.",
+        "The livestock market in Barangay Mantalongon draws traders from southern Cebu and Negros.",
+        "The Panumod Festival on July 26 celebrates the livestock trade during the feast of St. Anne."
+    ],
+    "why": "Barili rewards a slow walk past houses from the 1870s to the 1930s, an old cross and a shrine church. Mantayupan Falls is the natural highlight, and the town is already on the way to Moalboal and Badian.",
+    "when": "Visit in the drier months from December to May, and go to the falls on a weekday morning, since weekends get busy. Late July brings the St. Anne fiesta and the Panumod Festival.",
+    "where_to_base": "Most people stop in Barili on the way to Moalboal or visit on a day trip from Cebu City. Aloguinsan's farm and beach stays are close by to the north.",
+    "who": "Heritage walkers, waterfall chasers and road-trippers on the west coast route.",
+    "spots": [
+      {
+        "name": "Mantayupan Falls",
+        "type": "waterfall",
+        "desc": "A waterfall about 61 meters high in Barili's interior that does not fall in one drop; water spills through pools at different heights into a wide basin. It lies near the eastern end of the Carcar-Barili road where it meets the national highway.",
+        "tip": "It is about 3.7 km from the poblacion, so take a habal-habal, and go on a weekday morning for a quieter swim.",
+        "photo_query": "Mantayupan Falls Barili"
+      },
+      {
+        "name": "Archdiocesan Shrine of St. Anne (Barili Church)",
+        "type": "church",
+        "desc": "Augustinians set up a mission in Barili in 1604, and it became a parish in 1614. The present church and belfry, built in 1889, are listed among the town's cultural properties, and the church was declared a shrine to St. Anne, the town's patron, in 2005.",
+        "tip": "Ask locals to point you to the Holy Cross, said to have been raised by the Spaniards when they arrived in 1602.",
+        "photo_query": "Barili Church Cebu"
+      },
+      {
+        "name": "Barili Ancestral Houses",
+        "type": "heritage",
+        "desc": "Barili's list of cultural properties runs from the Honoria Paras and Nicolas Vergara houses of 1875 to the Justo Lozada house of 1936. Others include the Domingo Alcoseba house from about 1893, Las Dos Hermanas from 1914 and the 1911 Barili Central School.",
+        "tip": "These are private homes, so view them from the street on a walk around the poblacion.",
+        "photo_query": "Barili ancestral house Cebu"
+      },
+      {
+        "name": "Mantalongon Livestock Market",
+        "type": "market",
+        "desc": "A livestock market on a large lot in Barangay Mantalongon where pigs, goats, cattle and chickens from southern Cebu and Negros change hands. The trading, called tabo, is the theme of the Panumod Festival, and the old Mantalongon marketplace from 1911 is a listed cultural property.",
+        "tip": "Trading has been reported on Tuesdays, so confirm the day in town, and expect pig trading to stop during animal disease outbreaks.",
+        "photo_query": "Mantalongon livestock market Barili"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Panumod Festival",
+        "when": "July 26",
+        "desc": "Named from tumod, the Cebuano word for delivering livestock to market, it celebrates Barili's livestock trade during the feast of St. Anne. It replaced the Kaumahan Festival in 2024."
+      }
+    ],
+    "history": {
+        "heading": "A town named for a grass",
+        "body": "Barili takes its name from balili, a local grass, and grew on the Balili River about two miles from its mouth. Augustinians began a mission in 1604, the parish followed in 1614 and the municipality was founded in 1632. A cross raised by the Spaniards on their arrival in 1602 is said to still stand.\n\nDuring World War II, Japanese forces captured Chief Justice José Abad Santos in Barili while he was traveling to Toledo on his way to Negros. In 2006 the town passed the first municipal ordinance in Cebu protecting heritage sites, which now covers dozens of ancestral houses and landmarks.",
+        "source": "https://en.wikipedia.org/wiki/Barili"
+    },
+    "getting_there": {
+      "intro": "Barili is on the Carcar-Barili road, the main link between the east coast highway and the towns of the west coast.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from the South Bus Terminal",
+          "subtitle": "about 2 hours",
+          "detail": "West coast buses bound for Moalboal or Bato via Barili stop in the poblacion."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Cebu City",
+          "subtitle": "about 2 to 2.5 hours",
+          "detail": "Drive south to Carcar, then cross the island on the Carcar-Barili road."
+        }
+      ],
+      "footer": "Habal-habal and tricycles run from the poblacion to Mantayupan Falls and Mantalongon."
+    },
+    "local_tip": "Pair Barili with Aloguinsan to the north: Mantayupan Falls in the morning, then the Bojo River cruise in the afternoon when the tide is high.",
+    "faq": [
+      {
+        "question": "How tall is Mantayupan Falls?",
+        "answer": "About 61 meters, with water flowing through pools at several levels rather than one straight drop."
+      },
+      {
+        "question": "How do I get to Mantayupan Falls from Cebu City?",
+        "answer": "Take a west coast bus from the South Bus Terminal to Barili, about 2 hours, then a habal-habal for the last 3.7 km."
+      },
+      {
+        "question": "When is the Barili fiesta?",
+        "answer": "July 26, the feast of St. Anne, celebrated with the Panumod Festival."
+      },
+      {
+        "question": "Can visitors go to the livestock market?",
+        "answer": "Yes, it is a public market in Barangay Mantalongon. Confirm the trading day in town before you go."
+      }
+    ],
+    "tags": ["Waterfall", "Heritage houses", "Shrine church", "Livestock market", "West coast"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barili",
+      "https://en.wikipedia.org/wiki/Mantayupan_Falls",
+      "https://en.wikipedia.org/wiki/List_of_Cultural_Properties_of_the_Philippines_in_Barili,_Cebu",
+      "https://www.festivalscape.com/philippines/cebu/panumod-festival",
+      "https://philstar.com/cebu-news/2005/07/24/288069/vidal-declares-sta-ana-church-barili-town-diocesan-shrine",
+      "https://www.journeyera.com/mantayupan-falls/"
+    ]
+  },
+  {
+    "psgc": "072211000",
+    "town": "Bogo City",
+    "province": "Cebu",
+    "thin": false,
+    "lede": "Bogo City is the sugarcane city of northern Cebu, on the Camotes Sea about 99 km from Cebu City. Most travelers pass through on the way to Bantayan or Malapascua, but the coral islet of Capitancillo offshore is worth a boat trip.",
+    "summary": [
+        "Bogo was the city nearest the epicenter of the September 30, 2025 earthquake and took heavy damage, so check the status of churches and sites before visiting.",
+        "Capitancillo Islet, a protected marine sanctuary with a lighthouse, is 15 to 45 minutes by boat from the Bogo coast.",
+        "Pintos, sweet ground corn steamed in its husk, is the city's signature snack and a common pasalubong on the road north.",
+        "The patron is St. Vincent Ferrer, and the city fiesta in late May now centers on the Kuyayang Festival, named after a local courtship dance.",
+        "Bogo became a city in 2007, and its status was affirmed in 2011."
+    ],
+    "why": "Bogo is the natural stopover on the long ride north, with pintos for the road and a quiet island sanctuary off its coast. It is also a place to see how northern Cebu is rebuilding after the 2025 earthquake.",
+    "when": "January to May usually brings calmer seas for the Capitancillo crossing. Late May is fiesta season.",
+    "where_to_base": "Stay a night in the city center if you want an early boat to Capitancillo; otherwise continue to Hagnaya for Bantayan or Maya for Malapascua.",
+    "who": "Divers and snorkelers, road-trippers heading north and travelers interested in local culture.",
+    "spots": [
+      {
+        "name": "Capitancillo Islet",
+        "type": "island",
+        "desc": "A small, uninhabited coral islet off Bogo inside a protected marine sanctuary, with a white-sand beach and a lighthouse whose steel tower stands beside the remains of a 1905 structure. Divers see black corals, gorgonian fans, sponges and schools of fish from about 20 feet down, and dive sites include the Southwest Wall.",
+        "tip": "There are no stores or rooms on the islet, so bring food and water, and arrange the boat through the Bogo City Tourism Office or a local operator.",
+        "photo_query": "Capitancillo Island Bogo Cebu"
+      },
+      {
+        "name": "Archdiocesan Shrine of St. Vincent Ferrer",
+        "type": "church",
+        "desc": "The city's main church, dedicated to its patron, St. Vincent Ferrer. It is one of the historic northern Cebu churches damaged in the September 30, 2025 earthquake and listed for rehabilitation starting in 2026.",
+        "tip": "Check with the parish before going, since parts of the church may be closed during repairs.",
+        "photo_query": "Bogo Church Cebu St Vincent Ferrer"
+      },
+      {
+        "name": "Our Lady of Remedies Parish Church, Odlot",
+        "type": "church",
+        "desc": "A parish church in Barangay Odlot, listed among Bogo's attractions. It was among the churches flagged by the provincial board in December 2025 as quake-damaged tourist destinations needing rehabilitation.",
+        "tip": "Ask in the city center whether it is open before making the trip out to Odlot.",
+        "photo_query": "Odlot Church Bogo Cebu"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pintos",
+        "desc": "Finely ground young corn mixed with condensed and evaporated milk and a little butter or margarine, spooned into corn husks, tied and steamed. Some versions add young coconut or soft cheese.",
+        "where": "Roadside stands along the highway in northern Cebu"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Kuyayang Festival",
+        "when": "Late May, around the May 26 fiesta",
+        "desc": "The city fiesta's street parade and dance competition, built around the Kuyayang, a Bogohanon courtship dance. It took the place of the Pintos Festival, which celebrated corn farming."
+      }
+    ],
+    "history": {
+        "heading": "A tree on the shore",
+        "body": "The city takes its name from a single bogo tree that stood on the shore where people met to barter, at the site of today's wharf. Settlements date to the 17th century, and large sugarcane plantations from the 1920s earned Bogo the name Sugarcane Center of Cebu.\n\nBogo became a city in 2007, and after years of court challenges its status was affirmed in 2011. Typhoon Yolanda hit the area in November 2013. On September 30, 2025, a magnitude 6.9 earthquake centered about 21 km northeast of the city caused heavy damage to homes, churches and roads.",
+        "source": "https://en.wikipedia.org/wiki/Bogo,_Cebu"
+    },
+    "getting_there": {
+      "intro": "Bogo is on the northeast coast of Cebu, about 99 km from Cebu City along the north highway.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from the North Bus Terminal",
+          "subtitle": "about 3 hours",
+          "detail": "Buses bound for Bogo, Hagnaya and Maya leave Cebu City's North Bus Terminal and pass through the city."
+        },
+        {
+          "icon": "boat",
+          "title": "By boat to Capitancillo",
+          "subtitle": "15 to 45 minutes",
+          "detail": "Boats leave from landings on the Bogo coast such as Marangog Cove; the city tourism office can point you to an operator."
+        }
+      ],
+      "footer": "Tricycles run around the city; hire one or a habal-habal to reach the boat landings."
+    },
+    "local_tip": "Pintos are stacked for sale at roadside stands along the north highway; travelers bound for Bantayan and Malapascua buy a few here for the ferry.",
+    "faq": [
+      {
+        "question": "Is Bogo open to visitors after the 2025 earthquake?",
+        "answer": "Yes, but many buildings, including heritage churches, were damaged and repairs were still going on in 2026. Ask locally about any closed sites."
+      },
+      {
+        "question": "How do I get to Capitancillo Islet?",
+        "answer": "Hire a boat from the Bogo coast, 15 to 45 minutes depending on the landing. The Bogo City Tourism Office can help arrange it."
+      },
+      {
+        "question": "What is pintos?",
+        "answer": "A steamed snack of ground young corn and milk wrapped in corn husk, sold along the north highway as pasalubong."
+      },
+      {
+        "question": "How do I continue from Bogo to Bantayan or Malapascua?",
+        "answer": "For Bantayan, go west to Hagnaya port in San Remigio and take the ferry to Santa Fe. For Malapascua, go north to Maya port in Daanbantayan for the boat."
+      }
+    ],
+    "tags": ["Marine sanctuary", "Pintos", "North Cebu", "Island trip", "Earthquake recovery"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bogo,_Cebu",
+      "https://www.philstar.com/cebu-lifestyle/2008/02/04/42613/capitancillo-island-beckons",
+      "https://islandhoppinginthephilippines.com/visayas/boat-tours-trips/capitancillo-island",
+      "https://www.sunstar.com.ph/cebu/the-sweet-steamy-nostalgia-of-north-cebus-pintos",
+      "https://www.sunstar.com.ph/cebu/local-news/bogo-celebrates-kuyayang-festival",
+      "https://www.sunstar.com.ph/cebu/rehab-of-quake-hit-churches-in-north-cebu-set-for-2026",
+      "https://www.sunstar.com.ph/manila/bantayan-priest-appeals-for-patience-as-church-repairs-to-take-time"
+    ]
+  },
+  {
+    "type": "province",
+    "province": "Cebu",
+    "lede": "Cebu is a long, narrow island province in Central Visayas with 167 smaller islands around it, anchored by Metro Cebu and Mactan-Cebu International Airport. Most trips pair a few days in the south, for Moalboal, Badian and Oslob, with a northern island such as Bantayan or Malapascua.",
+    "summary": [
+        "Metro Cebu, with Cebu City, Mandaue and Lapu-Lapu on Mactan, is the hub for flights, ferries and the two main bus terminals.",
+        "South Bus Terminal buses run down both coasts: the west side for Barili, Moalboal, Badian and Alegria, the east side for Argao, Alcoy and Oslob.",
+        "North Bus Terminal buses reach Hagnaya port in 3.5 to 4 hours for the ferry to Bantayan Island, and Maya port in about 4 hours for the boat to Malapascua.",
+        "The mountains run down the middle of the island: Osmeña Peak in Dalaguete is the highest point, with Mt. Manunggal in Balamban and Mt. Lantoy in Argao among the popular hikes.",
+        "The September 30, 2025 earthquake hit the north hardest, damaging heritage churches in Bogo, Bantayan and Daanbantayan, but Bantayan and Malapascua were open to visitors within a month."
+    ],
+    "why": "Cebu has whale shark watching in Oslob, the Moalboal sardine run, canyoneering to Kawasan Falls, white-sand islands in the north and the country's oldest city, all on one island with decent roads. Buses, vans and ferries reach almost every town, so it is easy to explore without a tour.",
+    "when": "January to May is the drier, calmer stretch for islands and canyoneering, and March to May can be very hot. The north gets more rain and typhoons than the south. Sinulog on the third Sunday of January, Holy Week and Christmas fill buses, ferries and rooms.",
+    "where_to_base": "Spend a night or two in Cebu City or on Mactan, then base in Moalboal for the southwest, Argao or Oslob for the southeast, and Santa Fe on Bantayan Island or Malapascua itself for the north.",
+    "who": "Divers and snorkelers, families, hikers, heritage travelers and first-timers who want variety on one island.",
+    "history": {
+        "heading": "Where Spain began",
+        "body": "Cebu was a trading port ruled by Rajah Humabon when Ferdinand Magellan's expedition arrived in 1521, and Humabon and about 400 of his people were baptized. On April 27, 1521, Datu Lapulapu's forces killed Magellan in the Battle of Mactan.\n\nMiguel López de Legazpi landed in 1565 and built a fort, making Cebu City the oldest city and the first capital of the Spanish Philippines. Today the province counts 44 municipalities and 9 cities; Cebu City, Mandaue and Lapu-Lapu are highly urbanized cities governed apart from the province.",
+        "source": "https://en.wikipedia.org/wiki/Cebu"
+    },
+    "getting_there": {
+      "intro": "Most travelers fly into Mactan-Cebu International Airport, the second-busiest airport in the country, then move around by bus, van and boat.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "By plane to Mactan-Cebu",
+          "subtitle": "about 1.5 hours from Manila",
+          "detail": "The airport on Mactan Island has domestic and international flights, with taxis and buses into Cebu City."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Cebu City",
+          "subtitle": "2 to 4 hours to most towns",
+          "detail": "The South Bus Terminal serves the southern towns on both coasts. The North Bus Terminal near SM City Cebu serves the north, including Bogo, Hagnaya and Maya."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry and boat to the islands",
+          "subtitle": "30 minutes to 1 hour",
+          "detail": "Ferries run from Hagnaya to Santa Fe on Bantayan Island, and boats cross from Maya to Malapascua in 30 to 45 minutes. In the far south, boats link Liloan in Santander with Negros near Dumaguete."
+        }
+      ],
+      "footer": "Vans for hire from the Ayala Center terminal cross the Transcentral Highway to Balamban, Asturias and Tuburan. In every town, tricycles and habal-habal cover the last stretch."
+    },
+    "local_tip": "Start travel days early. It is a long ride to the northern ports, and the last ferries to Bantayan and the last boats to Malapascua leave in the late afternoon.",
+    "faq": [
+      {
+        "question": "How many days do I need for Cebu?",
+        "answer": "Five to seven days covers Cebu City, a southern base such as Moalboal and one northern island. With ten days you can add the mountains and both Bantayan and Malapascua."
+      },
+      {
+        "question": "How do I get from Cebu City to Moalboal or Badian?",
+        "answer": "Take a west coast bus from the South Bus Terminal via Barili. Badian is about 3 hours away, and Moalboal a little less."
+      },
+      {
+        "question": "How do I get to Bantayan Island and Malapascua?",
+        "answer": "From the North Bus Terminal, ride to Hagnaya port for the ferry to Santa Fe, about 1 hour, or to Maya port in Daanbantayan for the 30 to 45 minute boat to Malapascua."
+      },
+      {
+        "question": "Is northern Cebu open after the 2025 earthquake?",
+        "answer": "Yes. Bantayan Island and Malapascua were open to visitors within a month, though several heritage churches in Bogo, Bantayan and Daanbantayan were still awaiting or undergoing repairs in 2026."
+      },
+      {
+        "question": "When is the best time to visit Cebu?",
+        "answer": "January to May for drier weather and calmer seas. Expect crowds during Sinulog in January, Holy Week and the Christmas holidays."
+      }
+    ],
+    "tags": ["Island hopping", "Diving", "Waterfalls", "Heritage", "Whale sharks", "Mountains"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cebu",
+      "https://en.wikipedia.org/wiki/Moalboal",
+      "https://en.wikipedia.org/wiki/Malapascua_Island",
+      "https://en.wikivoyage.org/wiki/Bantayan_Island",
+      "https://sugbo.ph/?p=114357",
+      "https://www.jonnymelon.com/cebu-to-malapascua/",
+      "https://www.sunstar.com.ph/cebu/cebu-tourism-has-work-ahead",
+      "https://www.sunstar.com.ph/cebu/rehab-of-quake-hit-churches-in-north-cebu-set-for-2026",
+      "https://proudbisayabai.ph/story/2026/05/26/whale-sharks-gradually-return-to-oslob-waters-amid-recent-concerns"
+    ]
+  }
+]

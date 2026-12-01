@@ -1,0 +1,1368 @@
+[
+  {
+    "psgc": "072223000",
+    "town": "Danao City",
+    "province": "Cebu",
+    "thin": false,
+    "lede": "Danao City is the port city on Cebu's northeast coast where boats leave for the Camotes Islands, about 33 km north of Cebu City. Give it a few hours and you get a Spanish-era church, a guided walk through the old center and a kayak trip through a community-run mangrove forest.",
+    "summary": [
+      "A component city of 42 barangays at the northern end of Metro Cebu, about 33 km from Cebu City.",
+      "Boats to the Camotes Islands and Leyte leave from the Port of Danao, so many travelers pass through.",
+      "The City Tourism Office runs a guided walk past 12 landmarks in the old center, led by trained local youth.",
+      "The Tawsan Mangrove Forest Ecopark in Barangay Guinsay takes visitors by kayak through a 74-hectare mangrove forest, by booking only.",
+      "The Karansa Festival on the third Sunday of September is the city's biggest celebration."
+    ],
+    "why": "Danao turns a ferry connection into a half day of its own: a heritage walk around the church and the old port, then a paddle through one of northern Cebu's larger mangrove forests. With more time, the uplands have an adventure park.",
+    "when": "December to May is drier and better for kayaking; heavy rain from June to October can cancel mangrove trips. Mid-September brings the Karansa Festival and the fiesta of Santo Tomas de Villanueva, and June 1 to 7 is Charter Day week.",
+    "where_to_base": "Most visitors base in Cebu City, Mandaue or Liloan and come up for the day. If you are catching an early boat to Camotes, a night at one of the family-run resorts on Danao's east coast saves the drive.",
+    "who": "Travelers heading to Camotes, heritage walkers and anyone after an easy nature trip close to Metro Cebu.",
+    "spots": [
+      {
+        "name": "Santo Tomas de Villanueva Parish Church",
+        "type": "church",
+        "desc": "Danao's parish church, dedicated to St. Thomas of Villanova, stands in the old town center near the port. Local history credits the Spanish captain Manuel Anecito del Rosario with building it, together with the town hall and convent, and it was completed in 1847. The old convent and a historical bell nearby are stops on the city's heritage walk.",
+        "tip": "Come in the morning before the heat, or in the third week of September for the fiesta.",
+        "photo_query": "Danao City Church Santo Tomas de Villanueva Cebu"
+      },
+      {
+        "name": "Danao City Walk Tour",
+        "type": "heritage",
+        "desc": "A guided walk launched by the City Tourism Office in 2024 that links 12 landmarks in the old center, among them the Port of Danao, an old Spanish cannon, the historical bell, the Cambiohan Rotunda, the Rizal Monument, the first city hall and the old convent. The guides come from the city's out-of-school youth program and now work for the tourism office. A version on a sikad, the local pedicab, is also offered.",
+        "tip": "Book through the Danao City Tourism Facebook page and go early, since the whole route is outdoors.",
+        "photo_query": "Danao City heritage Cambiohan Rotunda Cebu"
+      },
+      {
+        "name": "Tawsan Mangrove Forest Ecopark",
+        "type": "park",
+        "desc": "A community-based ecopark in Sitio Tawsan, Barangay Guinsay, opened in August 2024 by the city and the Tawsan Guinsay Fishermen's Association. Local guides take visitors by kayak through a 74-hectare mangrove forest on six routes, the longest about 2 km, and community members cook local dishes from what the mangroves provide.",
+        "tip": "It is open daily from 6 AM to 5 PM by advance booking on the Danao City Tourism Facebook page only, with a small entrance and ecological fee. Wear clothes that can get wet and bring sun protection.",
+        "photo_query": "Tawsan Mangrove Forest Ecopark Danao"
+      },
+      {
+        "name": "Danasan Eco Adventure Park",
+        "type": "park",
+        "desc": "A privately run adventure park in the uplands of Barangay Danasan, about an hour's drive inland from the city center. Listings describe a zipline across a deep ravine, rappelling, trekking, caving and wakeboarding, with overnight camping on the grounds.",
+        "tip": "Message the park before going, since the activities on offer change, and plan a full day; it is about two and a half hours from Cebu City.",
+        "photo_query": "Danasan Eco Adventure Park Danao Cebu"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Rosquillos",
+        "desc": "Ring-shaped cookies with scalloped edges, first baked in 1907 by Margarita 'Titay' Frasco in Liloan, on the same highway south of Danao. They are the classic pasalubong of northern Cebu.",
+        "where": "Titay's in Liloan poblacion, an easy stop on the drive up"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Karansa Festival",
+        "when": "Third Sunday of September",
+        "desc": "A street dancing festival in honor of the city's patron, Santo Tomas de Villanueva, opened by the beat of Karansa drums. School contingents from barangay clusters perform set steps, and the ritual showdown is held at the Ramon Durano Sr. Sports Complex in Sabang."
+      },
+      {
+        "name": "Danao City Charter Day",
+        "when": "June 1 to 7",
+        "desc": "A week marking cityhood on June 7, 1961, with traditional games that Danawanons have played for generations."
+      }
+    ],
+    "history": {
+      "heading": "From a pond to a city",
+      "body": "The best-known story says the name came from danawan, the local word for pond, which the Spanish captain Manuel Anecito del Rosario heard as Danao in 1844. Del Rosario oversaw the building of the town hall, the convent and the church, which was completed in 1847. The Cebu railway once ran from Danao south to Argao, until wartime bombing shut it in 1942.\n\nGunsmithing took root here in the early 1900s and became the trade Danao is known for; in the 1990s part of it was legalized through a licensed workers' cooperative. Danao became a city on June 7, 1961, under Republic Act No. 3028, and today it is the northern end of Metro Cebu, with factories and a busy port.",
+      "source": "https://en.wikipedia.org/wiki/Danao,_Cebu"
+    },
+    "getting_there": {
+      "intro": "Danao is about 33 km north of Cebu City on the national highway, through Mandaue, Consolacion, Liloan and Compostela.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Cebu North Bus Terminal",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Buses bound for Danao and towns farther north leave from the North Bus Terminal in Mandaue and stop in the city center."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Cebu City",
+          "subtitle": "about 1 hour, longer at rush hour",
+          "detail": "Drive north on the national highway. The stretch through Mandaue and Consolacion is the slow part."
+        },
+        {
+          "icon": "ferry",
+          "title": "By boat to or from Camotes",
+          "subtitle": "times vary by boat",
+          "detail": "Ferries link the Port of Danao with the Camotes Islands and Leyte. Check the day's schedule at the port."
+        }
+      ],
+      "footer": "Tricycles and habal-habal cover the barangays. For Tawsan and Danasan, hire a habal-habal or bring a car."
+    },
+    "local_tip": "Book Tawsan a few days ahead on the city tourism Facebook page. Walk-ins are not taken and each time slot has a small cap.",
+    "faq": [
+      {
+        "question": "What is Danao City known for?",
+        "answer": "Its port for boats to the Camotes Islands, its gunsmithing history, the Karansa Festival in September and the Tawsan mangrove park in Guinsay."
+      },
+      {
+        "question": "How do I get to Danao from Cebu City?",
+        "answer": "Take a northbound bus from the North Bus Terminal in Mandaue, about 1 to 1.5 hours depending on traffic, or drive up the national highway."
+      },
+      {
+        "question": "Can I visit the Tawsan Mangrove Ecopark without a booking?",
+        "answer": "No. Bookings go through the Danao City Tourism Facebook page, and the park is open daily from 6 AM to 5 PM."
+      },
+      {
+        "question": "Is Danao worth a stop on the way to Camotes?",
+        "answer": "Yes, if you have a few hours. The church and most heritage walk stops are near the port, so they fit before or after a boat."
+      }
+    ],
+    "tags": ["Camotes gateway", "Mangroves", "Kayaking", "Heritage walk", "Karansa Festival"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Danao,_Cebu",
+      "https://danaocity.gov.ph/2024/09/08/danao-city-launches-another-tourism-activity-the-danao-city-walk-tour-welcomes-clean-mobility-collective-southeast-asia-as-first-guests/",
+      "https://danaocity.gov.ph/2024/08/29/danao-city-launches-tawsan-mangrove-forest-ecoparkadvances-community-based-tourism-initiatives/",
+      "https://danaocity.gov.ph/2024/09/15/danao-city-celebrates-karansa-festival-2024/",
+      "https://mb.com.ph/2025/09/18/danao-city-all-set-for-45th-karansa-festival-on-sunday",
+      "https://www.realjourneytravels.com/places/danasan-eco-adventure-park/"
+    ]
+  },
+  {
+    "psgc": "072224000",
+    "town": "Dumanjug",
+    "province": "Cebu",
+    "thin": true,
+    "lede": "On the southwest coast road between Barili and Ronda, Dumanjug is a farming and fishing town with one of western Cebu's finest 19th century churches. Cebuanos know it for its native chicken, and its Tangil wharf runs RoRo ferries across to Negros.",
+    "summary": [
+      "A town of 37 barangays on the Tañon Strait, about 75 km southwest of Cebu City.",
+      "The coral stone church of St. Francis of Assisi, a parish since 1854, is often called the most handsome 19th century church in western Cebu.",
+      "Its native chicken, bisayang manok, gives the October Bisnok Festival its name.",
+      "RoRo ferries cross from Tangil wharf to Guihulngan on Negros several times a day.",
+      "Two small waterfalls inland are reached by habal-habal from the highway."
+    ],
+    "why": "Dumanjug is a quiet stop on the southwest coast for its church and a lunch of lechon manok Bisaya. It is also the short way across to Negros if you are driving.",
+    "when": "October 4 and 5 bring the fiesta of St. Francis of Assisi and the Bisnok Festival. The dry months from February to May are better for the waterfalls, whose trails get slippery in the rain.",
+    "where_to_base": "Moalboal, about half an hour south, has the widest choice of places to stay. Dumanjug itself has a few small resorts along the coast.",
+    "who": "Church lovers, food travelers after native chicken and drivers taking the RoRo to Negros.",
+    "spots": [
+      {
+        "name": "St. Francis of Assisi Parish Church",
+        "type": "church",
+        "desc": "Dumanjug was a visita of Barili until it became a parish under St. Francis of Assisi on March 28, 1854. The church is built of finely cut coral stone in a neoclassical style, and its bell tower rises on a twelve-sided plan. It is often called the most handsome of the 19th century churches in western Cebu.",
+        "tip": "It is in the town center, so ask the bus conductor to drop you at the church and catch the next bus onward.",
+        "photo_query": "Dumanjug Church St. Francis of Assisi Cebu"
+      },
+      {
+        "name": "Cambanog Falls",
+        "type": "waterfall",
+        "desc": "A waterfall on the boundary of barangays Cambanog and Masa, in the hills at the back of the town, which locals also call Lusno Falls. The site is undeveloped, with no paved path to the water.",
+        "tip": "Ride a habal-habal from the highway, wear shoes with grip as the trail gets slippery, and skip it after heavy rain.",
+        "photo_query": "Cambanog Falls Dumanjug Cebu"
+      },
+      {
+        "name": "Tubod-Duguan Falls",
+        "type": "waterfall",
+        "desc": "A small waterfall in Barangay Tubod-Duguan, about 3 to 4 km from the poblacion, also called Pityak Falls. It is a local swimming spot rather than a tall cascade.",
+        "tip": "Hire a habal-habal from the poblacion and go in the dry months, when the water is clearer.",
+        "photo_query": "Tubod-Duguan Falls Dumanjug"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Lechon manok Bisaya",
+        "desc": "Native chicken roasted whole with herbs. The bird is leaner and firmer than farm chicken, and Dumanjug's is famous enough to have a festival named after it.",
+        "where": "Roadside lechon manok stalls and eateries in town"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Bisnok Festival",
+        "when": "Early October, with the October 4 fiesta",
+        "desc": "Named after bisayang manok, the native chicken the town is known for, and held for the patron St. Francis of Assisi. Barangay contingents compete in street dancing and a ritual showdown."
+      }
+    ],
+    "history": {
+      "heading": "A visita of Barili becomes a parish town",
+      "body": "Dumanjug started as a visita, a chapel village, of Barili. It became its own parish on March 28, 1854, under St. Francis of Assisi, and was set up as a town around the same time; its coral stone church followed in the decades after.\n\nThe town has produced several governors of Cebu, from Dionisio Jakosalem, who served from 1907 to 1912, to Pablo Garcia and his daughter Gwendolyn Garcia in recent decades. Today farming, poultry and fishing keep it going, and the Tangil wharf ships produce and livestock back and forth across the Tañon Strait to Negros.",
+      "source": "https://en.wikipedia.org/wiki/Dumanjug"
+    },
+    "getting_there": {
+      "intro": "Dumanjug is on the southwest coast road, about 75 km from Cebu City by way of Barili.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Cebu South Bus Terminal",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Take a bus bound for Bato via Barili, or for Ronda and Dumanjug, and get off in the poblacion."
+        },
+        {
+          "icon": "ferry",
+          "title": "By RoRo from Guihulngan, Negros",
+          "subtitle": "about 1 to 2 hours",
+          "detail": "Island Shipping runs RoRo trips between Tangil wharf in Dumanjug and Bulado port in Guihulngan, Negros Oriental, several times a day. Confirm the schedule at the port."
+        }
+      ],
+      "footer": "Habal-habal drivers in the poblacion know the way to both waterfalls."
+    },
+    "local_tip": "When you order lechon manok here, ask for manok Bisaya by name. The native bird is leaner and firmer than farm chicken, which is the point.",
+    "faq": [
+      {
+        "question": "What is Dumanjug known for?",
+        "answer": "Its native chicken, celebrated in the Bisnok Festival, its 19th century St. Francis of Assisi church and the Tangil RoRo port to Negros."
+      },
+      {
+        "question": "When is the Dumanjug fiesta?",
+        "answer": "The feast of St. Francis of Assisi is on October 4, and the Bisnok Festival is held around it."
+      },
+      {
+        "question": "How do I get to Negros from Dumanjug?",
+        "answer": "RoRo ferries leave Tangil wharf for Bulado port in Guihulngan, Negros Oriental, several times a day."
+      },
+      {
+        "question": "Where should I stay near Dumanjug?",
+        "answer": "Moalboal, about half an hour south, has the most places to stay. Dumanjug has a few small coastal resorts."
+      }
+    ],
+    "tags": ["Heritage church", "Native chicken", "Waterfalls", "Negros RoRo", "Southwest Cebu"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dumanjug",
+      "https://dumanjug27.blogspot.com/p/hot.html",
+      "https://www.sunstar.com.ph/cebu/lifestyle/roadtrip-cambanog-falls-in-dumanjug-cebu",
+      "https://www.philstar.com/opinion/2025/10/04/2477379/fiesta-dumanjug-home-great-governors-contractors",
+      "https://www.sunstar.com.ph/superbalita-cebu/bisnok-festival-winners-2026",
+      "https://pamasahe.com/routes/tangil-dumanjug-bulado-guihulngan-negros-island-shipping-corporation-schedule-fares"
+    ]
+  },
+  {
+    "psgc": "072225000",
+    "town": "Ginatilan",
+    "province": "Cebu",
+    "thin": false,
+    "lede": "Ginatilan's big draw is Inambakan Falls, a 30 m drop into a turquoise pool with more pools stacked above it, a short ride inland from this small southwest Cebu town. Ginatilan also claims San Pedro Calungsod, the Visayan martyr made a saint in 2012, as its own.",
+    "summary": [
+      "A town of 14 barangays on the Tañon Strait, between Malabuyoc and Samboan, about 140 km from Cebu City.",
+      "Inambakan Falls is in Barangay Calabawan, about 4 km inland. The town closes it for a few days when rain brings down rocks, as it did in May 2026.",
+      "The coral stone church of San Gregorio Magno was built between 1854 and 1866.",
+      "Ginatilan considers itself the hometown of San Pedro Calungsod, a claim other Visayan towns also make.",
+      "Palagsing, a sweet palm-starch cake in woven palm leaves, is sold at the Tuesday market."
+    ],
+    "why": "Inambakan is one of the prettiest waterfalls in southern Cebu and draws fewer people than Kawasan. The town adds a quiet coral stone church and an unhurried stretch of coast.",
+    "when": "Come from December to May, when the pools are clearest; from June to November the water turns murky and the rocks get slick. The town festival and the feast of San Gregorio Magno fall in the second week of March.",
+    "where_to_base": "Moalboal, about an hour and a half north, and Oslob, about 45 minutes away, both have plenty of places to stay. Ginatilan has a few small resorts of its own.",
+    "who": "Waterfall chasers and travelers looping around southern Cebu who want a falls with fewer crowds.",
+    "spots": [
+      {
+        "name": "Inambakan Falls",
+        "type": "waterfall",
+        "desc": "The falls drop about 30 m into a deep turquoise pool in Barangay Calabawan. Above the main drop the river climbs through about five levels of smaller cascades and pools, with jumping spots on the upper tiers, and local guides wait at the entrance to lead visitors up.",
+        "tip": "Take a habal-habal from the poblacion, agree on the total for entry and guide at the gate before climbing, and stay away after heavy rain when rocks can fall.",
+        "photo_query": "Inambakan Falls Ginatilan Cebu"
+      },
+      {
+        "name": "San Gregorio Magno Parish Church",
+        "type": "church",
+        "desc": "Ginatilan became a parish separate from Samboan on October 5, 1847, and its coral stone church was built between 1854 and 1866. The facade has a portico on two piers, an arched doorway, and a niche for St. Gregory the Great between two arched windows.",
+        "tip": "It is in the poblacion along the highway, so stop on the way to or from the falls.",
+        "photo_query": "Ginatilan Church San Gregorio Magno Cebu"
+      },
+      {
+        "name": "San Pedro Calungsod Chapel, Cagsing",
+        "type": "church",
+        "desc": "Barangay Cagsing has a chapel honoring San Pedro Calungsod, the young catechist from the Visayas who was killed in Guam in 1672 and canonized in 2012. Ginatilan claims him as a native son, and plans for a larger shrine on a 1.8-hectare lot in Cagsing have been reported.",
+        "tip": "Cagsing is a short ride from the poblacion. Ask locally about Mass times if you want to see the chapel open.",
+        "photo_query": "San Pedro Calungsod chapel Ginatilan Cebu"
+      },
+      {
+        "name": "Ginatilan Lighthouse",
+        "type": "viewpoint",
+        "desc": "A small coastal lighthouse in Barangay Malatbo that local writers recommend for its quiet setting and wide view of the Tañon Strait toward Negros.",
+        "tip": "Go in the late afternoon, when the sun sets behind Negros across the strait.",
+        "photo_query": "Ginatilan Lighthouse Cebu"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Palagsing",
+        "desc": "A sweet, chewy cake made from starch drawn out of the trunk of a mature palm and wrapped in woven palm leaves. It is made along the Samboan and Ginatilan coast and goes well with afternoon coffee.",
+        "where": "Ginatilan public market on Tuesday, its market day"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Ginatilan Festival",
+        "when": "Second week of March",
+        "desc": "The town festival, called the Hinatdan Festival until 2024, honors San Gregorio Magno, whose feast the town keeps on March 12. It has school performances, cultural shows and a pageant."
+      }
+    ],
+    "history": {
+      "heading": "Hinatdan, the place things were brought to",
+      "body": "Oral history says the town's old name was Hinatdan, from hatud, to bring, because supplies and mass implements from the mother parish of Samboan were brought here. The Spanish found the word hard to say and named the town Ginatilan. It became its own parish on October 5, 1847, and the coral stone church followed between 1854 and 1866.\n\nGinatilan is one of several places in the Visayas that claim San Pedro Calungsod, the catechist martyred in Guam in 1672. When he was canonized in October 2012, the church bells rang in Ginatilan and the town held its own fiesta for him.",
+      "source": "https://philstar.com/the-freeman/cebu-lifestyle/2016/09/11/1622600/gentle-ginatilan-saison-dampios-jr"
+    },
+    "getting_there": {
+      "intro": "Ginatilan is on the southwest coast road, about 140 km from Cebu City.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Cebu South Bus Terminal",
+          "subtitle": "3 to 4 hours or more",
+          "detail": "Take a Ceres bus bound for Bato or Samboan via Barili and ask to be dropped in Ginatilan."
+        },
+        {
+          "icon": "car",
+          "title": "By scooter or car from Moalboal or Oslob",
+          "subtitle": "about 1.5 hours from Moalboal, 45 minutes from Oslob",
+          "detail": "Scooters can be rented in both towns. Follow the coast road and turn inland at Ginatilan for Calabawan."
+        }
+      ],
+      "footer": "Habal-habal wait in the poblacion for the 4 km ride up to Inambakan."
+    },
+    "local_tip": "If you plan to climb past the main pool, wear water shoes. The upper levels involve scrambling over wet limestone.",
+    "faq": [
+      {
+        "question": "How do I get to Inambakan Falls?",
+        "answer": "Take a bus to Ginatilan, then a habal-habal about 4 km inland to Barangay Calabawan."
+      },
+      {
+        "question": "Do I need a guide at Inambakan Falls?",
+        "answer": "Guides wait at the entrance. You can swim at the main pool without one, but a guide helps on the upper levels."
+      },
+      {
+        "question": "When is the best time to visit Inambakan Falls?",
+        "answer": "December to May, when the water is clearer. Skip it right after heavy rain, when the town sometimes closes it to clear rocks."
+      },
+      {
+        "question": "Can I combine Inambakan with other falls?",
+        "answer": "Yes. Aguinid and Binalayan falls in neighboring Samboan are close by, and Montañeza Falls in Malabuyoc is just up the coast."
+      }
+    ],
+    "tags": ["Waterfalls", "Inambakan Falls", "San Pedro Calungsod", "Heritage church", "South Cebu"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ginatilan",
+      "https://suroy.ph/exploring-the-breathtaking-inambakan-falls/",
+      "https://philstar.com/the-freeman/cebu-lifestyle/2016/09/11/1622600/gentle-ginatilan-saison-dampios-jr",
+      "https://theoldchurches.com/?p=565",
+      "https://www.festivalscape.com/?p=3995",
+      "https://mycebu.ph/article/palagsing-samboan-cebu-delicacy/",
+      "https://newsinfo.inquirer.net/290918/cebus-farming-town-to-celebrate-pedro-calungsods-canonization-as-saint"
+    ]
+  },
+  {
+    "psgc": "072226000",
+    "town": "Lapu-Lapu City",
+    "province": "Cebu",
+    "thin": false,
+    "lede": "Lapu-Lapu City covers Mactan Island, home of Cebu's international airport and the shore where Lapulapu's warriors defeated Magellan's men in 1521. Most of Cebu's beach resorts line its east coast, and boats leave from here for the Olango reefs and bird sanctuary.",
+    "summary": [
+      "A highly urbanized city of 30 barangays on Mactan Island and the Olango island group; Mactan is tied to mainland Cebu by three bridges.",
+      "Mactan-Cebu International Airport is in the city, so many Cebu trips start and end here.",
+      "The Mactan Shrine marks the 1521 Battle of Mactan and hosts the Kadaugan sa Mactan reenactment every April 27.",
+      "Olango Island Wildlife Sanctuary, the country's first Ramsar wetland, draws migratory shorebirds from about September to May.",
+      "Guitars and ukuleles are still handmade in workshops in Abuno and Maribago."
+    ],
+    "why": "Mactan puts history, wall diving, island-hopping and birdwatching within an hour of the airport. It is the easiest base for a first or last day in Cebu.",
+    "when": "November to May is the drier, calmer season for boats and diving; June to October brings rain and the odd typhoon. Come on April 27 for the Kadaugan reenactment, around November 21 for the Opon fiesta, and from November to February for the biggest flocks at Olango.",
+    "where_to_base": "Most beach resorts are on the east coast in Punta Engaño, Mactan, Maribago and Marigondon, close to the island-hopping boats. Hotels near the airport suit a short stopover.",
+    "who": "Divers and snorkelers, history buffs, birders and anyone with a spare day near the airport.",
+    "spots": [
+      {
+        "name": "Mactan Shrine (Liberty Shrine)",
+        "type": "heritage",
+        "desc": "A seaside park in Barangay Mactan, off Punta Engaño Road, built around the site of the 1521 Battle of Mactan. Its centerpiece is a bronze statue of Lapulapu about 6 m tall, put up in 1981. Every April 27 the city stages the Kadaugan sa Mactan reenactment of the battle on the shore here.",
+        "tip": "Come early in the morning or near sunset when it is cooler, then walk to the sutukil restaurants beside the park for a meal.",
+        "photo_query": "Lapulapu monument Mactan Shrine"
+      },
+      {
+        "name": "Magellan's Shrine",
+        "type": "landmark",
+        "desc": "A stone obelisk raised in 1866, under Spanish rule, to mark where Ferdinand Magellan died in the battle. It stands on the same shrine grounds as the Lapulapu statue, so the two sides of the story are a few steps apart.",
+        "tip": "Look for the historical marker near the obelisk, whose two faces tell the battle from opposite sides.",
+        "photo_query": "Magellan Shrine obelisk Mactan"
+      },
+      {
+        "name": "National Shrine of Nuestra Señora de la Regla (Opon Church)",
+        "type": "church",
+        "desc": "The parish church of Opon, the town that became Lapu-Lapu City. In 1735 the Augustinian Fr. Francisco Avalle showed his parishioners a picture of Our Lady of the Rule and they took her as patroness; the image was later carved from local tugas hardwood. The parish became a national shrine in 2007.",
+        "tip": "The November 21 fiesta brings pilgrims from nearby islands and a fluvial procession. On other days, go in the morning when it is quiet.",
+        "photo_query": "Our Lady of the Rule Church Opon Lapu-Lapu"
+      },
+      {
+        "name": "Olango Island Wildlife Sanctuary",
+        "type": "park",
+        "desc": "About 920 hectares of tidal flats and mangroves on Olango Island, proclaimed a protected area in 1992 and listed in 1994 as the Philippines' first Ramsar wetland of international importance. Of the 97 bird species recorded, 48 are migratory, among them the Chinese egret and Asiatic dowitcher. A raised concrete path leads out to an observation deck with a telescope.",
+        "tip": "Take a pump boat from Punta Engaño to Santa Rosa, then a tricycle to the sanctuary in San Vicente. Check the tide before you go and walk the mangrove path with a guide.",
+        "photo_query": "Olango Island Wildlife Sanctuary birds"
+      },
+      {
+        "name": "Caohagan Island",
+        "type": "island",
+        "desc": "A tiny island of about 5 hectares in the Olango group, home to a fishing community and about 30 minutes by boat from Maribago. Visitors swim and snorkel off its east side, buy seafood from residents and look at the handmade Caohagan quilts.",
+        "tip": "It is usually one stop on an island-hopping tour. There is a small entrance fee, so bring cash.",
+        "photo_query": "Caohagan Island Lapu-Lapu Cebu"
+      },
+      {
+        "name": "Mactan east coast dive sites",
+        "type": "dive site",
+        "desc": "A reef wall runs along Mactan's shore close to the resorts. Kontiki, off Maribago, is a wall with sponges, soft corals and a sardine school and is a common site for courses; Tambuli has a sunken plane on its reef; Marigondon Cave opens at about 30 m and is for experienced and technical divers.",
+        "tip": "Dive with a shop on the east coast, expect currents, and watch for boats and jet skis at the surface.",
+        "photo_query": "Kontiki house reef Mactan diving"
+      },
+      {
+        "name": "Guitar workshops of Abuno and Maribago",
+        "type": "other",
+        "desc": "Guitar making on Mactan is said to date back to the Spanish friars, and today backyard makers and established factories cluster in Abuno and Maribago. At factories such as Alegre on the Pajac-Maribago road, visitors can watch guitars and ukuleles being built and buy them in the showroom.",
+        "tip": "Go on a weekday, as some workshops close on Sunday, and compare a few shops before buying.",
+        "photo_query": "Lapu-Lapu guitar factory Maribago Cebu"
+      },
+      {
+        "name": "Sutukil restaurants at the Mactan Shrine",
+        "type": "market",
+        "desc": "Beside the shrine is a row of seafood restaurants built around sutukil, short for sugba (grilled), tula (soup) and kilaw (raw, cured in vinegar). You pick fish, shellfish and squid from the display and choose how each is cooked.",
+        "tip": "Agree on the price of each item before it goes on the grill. Seafood here costs more than most people expect.",
+        "photo_query": "sutukil Mactan Shrine seafood restaurant"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Sutukil",
+        "desc": "Fresh seafood cooked three ways: sugba (grilled), tula (soup) and kilaw (raw, cured in vinegar). The restaurants around the Mactan Shrine made the style famous.",
+        "where": "Seafood restaurants beside the Mactan Shrine in Punta Engaño"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Kadaugan sa Mactan",
+        "when": "April 27",
+        "desc": "The city's commemoration of Lapulapu's 1521 victory over Magellan, with a reenactment of the battle on the shore at the Mactan Shrine, followed by a street dance contest of barangay contingents."
+      },
+      {
+        "name": "Fiesta of Nuestra Señora de la Regla",
+        "when": "November 21",
+        "desc": "The Opon fiesta draws pilgrims from neighboring islands and includes a fluvial procession of the image around the island."
+      }
+    ],
+    "history": {
+      "heading": "From Opon to Lapu-Lapu City",
+      "body": "On April 27, 1521, Datu Lapulapu and his warriors met Ferdinand Magellan's landing party on the shore of Mactan and killed Magellan, and the expedition left Cebu soon after. Augustinian missionaries later founded the town of Opon in 1730, and for more than two centuries the island town went by that name.\n\nOpon became a city on June 17, 1961, under Republic Act 3134, and took the name of Lapulapu. The airport opened in 1966, bridges tied the island to Mandaue and later to Cebu City through Cordova, and the east coast grew into Cebu's main resort strip.",
+      "source": "https://en.wikipedia.org/wiki/Lapu-Lapu_City"
+    },
+    "getting_there": {
+      "intro": "Mactan-Cebu International Airport is in Lapu-Lapu City. Two bridges from Mandaue and the CCLEX through Cordova connect the island to Cebu City.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "By air to Mactan-Cebu International Airport",
+          "subtitle": "15 to 30 minutes to most resorts",
+          "detail": "Taxis and ride-hailing cars run from the airport to the east coast resorts and Punta Engaño."
+        },
+        {
+          "icon": "car",
+          "title": "By car or taxi from Cebu City",
+          "subtitle": "30 minutes to 1 hour",
+          "detail": "Cross the Marcelo Fernan or Mactan-Mandaue bridge from Mandaue. The bridges are slow at rush hour."
+        },
+        {
+          "icon": "boat",
+          "title": "By boat to Olango and the islets",
+          "subtitle": "about 20 to 30 minutes",
+          "detail": "Pump boats run from Punta Engaño to Santa Rosa on Olango. Island-hopping boats to Caohagan and the Olango reef leave from Maribago and the resorts."
+        }
+      ],
+      "footer": "Jeepneys and tricycles cover the main roads; taxis and ride-hailing cars are easier for the shrine and the resorts."
+    },
+    "local_tip": "On a long layover, the Mactan Shrine and a sutukil lunch fit into a few hours from the airport.",
+    "faq": [
+      {
+        "question": "Is Mactan the same as Lapu-Lapu City?",
+        "answer": "Mactan is the island. Lapu-Lapu City governs most of it plus Olango and several islets, and the airport and most beach resorts are in the city."
+      },
+      {
+        "question": "When is Kadaugan sa Mactan?",
+        "answer": "Every April 27, with a reenactment of the 1521 battle at the Mactan Shrine."
+      },
+      {
+        "question": "When is the best time to see birds at Olango?",
+        "answer": "From about September to May, with the biggest numbers from November to February. Check the tide before you go."
+      },
+      {
+        "question": "Where can I go island hopping from Mactan?",
+        "answer": "Boats from Maribago and the resorts visit Caohagan and the Olango reef sanctuaries of Gilutongan and Nalusuan, which belong to Cordova."
+      },
+      {
+        "question": "Can I buy a guitar in Lapu-Lapu City?",
+        "answer": "Yes. Workshops in Abuno and Maribago make and sell guitars and ukuleles, and some let you watch the work."
+      }
+    ],
+    "tags": ["Beaches", "Diving", "History", "Island hopping", "Birdwatching", "Guitars"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lapu-Lapu_City",
+      "https://en.wikipedia.org/wiki/Mactan_Shrine",
+      "https://en.wikipedia.org/wiki/Olango_Island_Wildlife_Sanctuary",
+      "https://www.gmanetwork.com/news/lifestyle/travel/361689/a-visit-to-olango-island-vital-wetlands-and-bird-sanctuary/story",
+      "https://sugbo.ph/2020/caohagan-island/",
+      "https://divernet.com/features/dont-miss-mactan",
+      "https://outoftownblog.com/alegre-guitars-makers-cebus-world-class-guitars",
+      "https://cebudailynews.inquirer.net/497186/visita-iglesia-nuestra-senora-de-regla-parish-national-shrine-in-lapu-lapu",
+      "https://www.sunstar.com.ph/cebu/lapu-lapu-city-marks-505th-kadaugan-sa-mactan-with-renewed-call-for-global-peace"
+    ]
+  },
+  {
+    "psgc": "072227000",
+    "town": "Liloan",
+    "province": "Cebu",
+    "thin": false,
+    "lede": "Liloan sits at the northern edge of Metro Cebu, known across the province for Titay's rosquillos and for Bagacay Point, where a light has guided ships into the Mactan Channel since 1857. It makes an easy half-day trip from Cebu City or a first stop on the drive north.",
+    "summary": [
+      "A town of 14 barangays about 18 km north of Cebu City, between Consolacion and Compostela.",
+      "The name comes from lilo, the Cebuano word for whirlpool, after the one that forms at Silot Bay.",
+      "Titay's has baked rosquillos here since 1907, and the cookie is now Cebu's classic pasalubong.",
+      "Bagacay Point Lighthouse in Catarman is a National Historical Landmark, with a Spanish watchtower a short walk below it.",
+      "Floods from Typhoon Tino in November 2025 hit the barangays of Cabadiangan, Cotcot and Jubay hard; the lighthouse was not reported damaged."
+    ],
+    "why": "Liloan packs a Spanish-era light station and watchtower on a bluff over the channel, a church that faces the mountains instead of the sea, and fresh rosquillos into a trip of a few hours from Cebu City.",
+    "when": "The dry months from December to May are best. The Rosquillos Festival runs through the last weeks of May up to the May 30 feast of San Fernando Rey. In the rainy months, watch the forecast, as heavy rain can flood low parts of town.",
+    "where_to_base": "Cebu City and Mandaue are close enough for a day trip. Liloan also has beach resorts in Catarman and along the coast if you want to stay by the water.",
+    "who": "Day-trippers from Cebu City, lighthouse and heritage fans, and pasalubong shoppers.",
+    "spots": [
+      {
+        "name": "Bagacay Point Lighthouse",
+        "type": "landmark",
+        "desc": "Spain first put a light on this point in Barangay Catarman in 1857. The present octagonal tower, about 22 m tall, carries the year 1904 above its door and was built under the American colonial government. It is a National Historical Landmark, still run by the Philippine Coast Guard on solar power, and overlooks the Mactan Channel.",
+        "tip": "The grounds have historically been free to walk into, but climbing the tower depends on the keeper, so ask politely at the gate.",
+        "photo_query": "Bagacay Point Lighthouse Liloan Cebu"
+      },
+      {
+        "name": "Bantayan sa Hari watchtower, Liloan",
+        "type": "heritage",
+        "desc": "A Spanish-built stone watchtower a short walk downhill from the lighthouse, on the cliff above the Mactan Channel. It was put up to watch for Moro raiders, and with the lighthouse it makes one compact stop.",
+        "tip": "See both in one visit, and wear shoes with grip for the slope between them.",
+        "photo_query": "Bantayan sa Hari watchtower Liloan"
+      },
+      {
+        "name": "San Fernando Rey Parish Church",
+        "type": "church",
+        "desc": "Liloan's parish church, dedicated to St. Ferdinand III, was built from 1859 to 1880 and was larger than its mother church in Mandaue when finished. Most churches on Cebu's east coast face the sea, but this one faces the mountains to the west.",
+        "tip": "Titay's and the masi sellers are a short walk away, so pair the church with a snack stop.",
+        "photo_query": "Liloan Church San Fernando Rey Cebu"
+      },
+      {
+        "name": "Titay's Liloan Rosquillos and Delicacies",
+        "type": "other",
+        "desc": "The bakery that Margarita 'Titay' Frasco started in 1907 keeps its original store in the poblacion, within walking distance of the municipal hall and church. It sells rosquillos, hojaldres and tablea, and the old shop has been turned into a cafe.",
+        "tip": "Buy here for the widest range of Titay's products, then pick up masi from the sidewalk sellers nearby.",
+        "photo_query": "Titay's Rosquillos Liloan"
+      },
+      {
+        "name": "Papa Kit's Marina and Fishing Lagoon",
+        "type": "park",
+        "desc": "A family leisure park built around a fishing lagoon, with cable wakeboarding, zip-lining, wall climbing, horseback riding and an inflatable water park. Many families pair it with the lighthouse.",
+        "tip": "Activities are paid separately, so check the current list on their website before you go.",
+        "photo_query": "Papa Kit's Marina Fishing Lagoon Liloan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Rosquillos",
+        "desc": "Thin, ring-shaped cookies of flour, eggs, shortening and sugar with scalloped edges, created in Liloan by Margarita 'Titay' Frasco in 1907. The name, from the Spanish rosca for ring, is said to have been coined by Sergio Osmeña.",
+        "where": "Titay's in Liloan poblacion and pasalubong shops across Cebu"
+      },
+      {
+        "name": "Masi",
+        "desc": "Small balls of sticky rice dough with a sweet peanut filling, a Cebuano snack sold fresh in Liloan's town center.",
+        "where": "Sidewalk vendors near the municipal hall and church"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Rosquillos Festival",
+        "when": "Last weeks of May, ending on the May 30 feast",
+        "desc": "Held with the town fiesta for San Fernando Rey and named after the town's famous cookie, with street dancing and a ritual showdown by barangay clusters."
+      }
+    ],
+    "history": {
+      "heading": "The town named for a whirlpool",
+      "body": "Liloan takes its name from lilo, the Cebuano word for whirlpool, after the one that forms at Silot Bay. It was separated from Mandaue by a decree dated August 23, 1844, and its church of San Fernando Rey went up between 1859 and 1880. Spain lit Bagacay Point in 1857, and the Americans built the present tower in 1904.\n\nIn 1907 Margarita Frasco began baking the ring cookies that became Titay's rosquillos, and her family still runs the bakery. Liloan is now part of Metro Cebu and has grown quickly as subdivisions spread north from Mandaue.",
+      "source": "https://en.wikipedia.org/wiki/Liloan,_Cebu"
+    },
+    "getting_there": {
+      "intro": "Liloan is about 18 km north of Cebu City on the national highway.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney or bus from Cebu City",
+          "subtitle": "45 minutes to 1.5 hours",
+          "detail": "Northbound jeepneys from near SM City Cebu and buses from the North Bus Terminal stop in the poblacion. Take a habal-habal or tricycle from there to the lighthouse in Catarman."
+        },
+        {
+          "icon": "car",
+          "title": "By car or ride-hailing",
+          "subtitle": "about 45 minutes outside rush hour",
+          "detail": "Head north through Mandaue, then take the coastal road through Tayud to Catarman for the lighthouse."
+        }
+      ],
+      "footer": "Habal-habal and tricycles link the poblacion with Catarman and the beach resorts."
+    },
+    "local_tip": "Leave Cebu City before 7 AM or after 9 AM. The highway through Mandaue and Consolacion is slowest at rush hour.",
+    "faq": [
+      {
+        "question": "What is Liloan known for?",
+        "answer": "Titay's rosquillos, the Bagacay Point Lighthouse and the Rosquillos Festival in May."
+      },
+      {
+        "question": "Can you climb the Bagacay Point Lighthouse?",
+        "answer": "Sometimes. The grounds have historically been open to walk into, but climbing the tower depends on the keeper and the Coast Guard."
+      },
+      {
+        "question": "How far is Liloan from Cebu City?",
+        "answer": "About 18 km, or 45 minutes to an hour and a half by road depending on traffic."
+      },
+      {
+        "question": "What should I buy in Liloan?",
+        "answer": "Rosquillos from Titay's, which has baked them here since 1907, and masi from the vendors near the town hall."
+      }
+    ],
+    "tags": ["Lighthouse", "Rosquillos", "Heritage", "Pasalubong", "Day trip"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liloan,_Cebu",
+      "https://en.wikipedia.org/wiki/Bagacay_Point_Lighthouse",
+      "https://suroy.ph/parola-sa-liloan",
+      "https://www.arveesblog.com/2017/04/bagacay-point-lighthouse-liloan-attractions.html",
+      "https://theoldchurches.com/?p=572",
+      "https://cebudailynews.inquirer.net/563321/visita-iglesia-2024-san-fernando-rey-parish-church-in-liloan",
+      "https://en.wikipedia.org/wiki/Rosquillo",
+      "https://www.sunstar.com.ph/cebu/35-dead-in-liloan-cebu-due-to-typhoon-tino"
+    ]
+  },
+  {
+    "psgc": "072228000",
+    "town": "Madridejos",
+    "province": "Cebu",
+    "thin": false,
+    "lede": "Madridejos is the quiet northern town of Bantayan Island, grown up around a Spanish-era stone fort that is now Kota Park. People ride up from the Santa Fe resorts for sunset on the fort's footbridge and for dried fish from the town market.",
+    "summary": [
+      "One of three towns on Bantayan Island, with 14 barangays on the northern tip facing the Visayan Sea.",
+      "Locals still call it Lawis, the old name of the area.",
+      "Kota Park holds the ruins of a stone fort that researchers date to around 1628 to 1630.",
+      "The market sells danggit, tocino isda and other dried fish that Bantayan supplies to the rest of Cebu.",
+      "The September 30, 2025 earthquake damaged homes, fish pens and churches across Bantayan Island, so check conditions before you go."
+    ],
+    "why": "Madridejos is where Bantayan slows down: an old fort by the sea, a long footbridge for sunset and fishing boats heading out in the evening. It is an easy afternoon from Santa Fe.",
+    "when": "March to May is the driest, calmest time for the ferry crossing; Holy Week brings the island's biggest crowds. The town fiesta of the Immaculate Conception is on December 8.",
+    "where_to_base": "Most visitors stay in Santa Fe, where the ferries land and the beach resorts are, or in Bantayan town, and ride up for the afternoon and sunset.",
+    "who": "Bantayan visitors with a motorbike and a free afternoon, history fans and dried fish shoppers.",
+    "spots": [
+      {
+        "name": "Kota Park",
+        "type": "heritage",
+        "desc": "A park on the northern tip of the island built around the ruins of the Kota, a stone fort that researchers date to around 1628 to 1630, after a raid on the island. It served as a lookout and refuge against Moro raiders, and the grounds now have gardens and a walkway along the sea.",
+        "tip": "Come in the late afternoon and stay for sunset. Entry has been free, and a rented motorbike from Santa Fe is the easiest way up.",
+        "photo_query": "Kota Park Madridejos Bantayan"
+      },
+      {
+        "name": "Bontay Baywalk and Madridejos Lighthouse",
+        "type": "viewpoint",
+        "desc": "A footbridge of about 187 m runs out over the shallows to a watch platform on the site of an older watchtower, from the days when lookouts shouted 'Bantay' to warn of raiders. At low tide you can wade across the exposed reef to a small lighthouse off Kota Point.",
+        "tip": "Check the tide table: the lighthouse is only reachable on foot at low tide, and reef shoes help on the rocks.",
+        "photo_query": "Madridejos lighthouse Bantayan Island"
+      },
+      {
+        "name": "Madridejos Public Market",
+        "type": "market",
+        "desc": "A clean, well-kept public market where vendors sell fresh fish and dried fish such as danggit, espada and tocino isda, which also supply stores around Cebu. It is the place to buy dried fish from the source.",
+        "tip": "Go in the morning for the best choice, and ask vendors to pack dried fish in sealed bags for the trip home.",
+        "photo_query": "Madridejos public market dried fish Bantayan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Danggit and dried fish",
+        "desc": "Bantayan is the region's leading dried fish producer. Madridejos market sells danggit (rabbitfish), espada (beltfish) and tocino isda, a cured fish, all usually fried and eaten with rice and spiced vinegar.",
+        "where": "Madridejos Public Market"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of the Immaculate Conception",
+        "when": "December 8",
+        "desc": "The town fiesta, in honor of the patroness of the Madridejos parish."
+      },
+      {
+        "name": "October fluvial procession",
+        "when": "October",
+        "desc": "Each October the image of the Virgin is taken out to sea in a boat procession while the rosary is prayed."
+      }
+    ],
+    "history": {
+      "heading": "Lawis and the Kota",
+      "body": "The northern tip of Bantayan Island was called Lawis, a name locals still use. After a raid in 1628 a stone fort, the Kota, was built here as a lookout and refuge, and it became the core from which the island's towns grew. A watchtower in Kaongkod, about 4 km away, gave early warning of raiders, and a chapel near the shore later became the parish of the Immaculate Conception in 1928.\n\nLawis became its own municipality in 1917 and was named after Benito Romero de Madridejos, a 19th century bishop of Cebu. Its rich fishing grounds once earned it the nickname Little Alaska of the Philippines, and fishing and poultry farms still drive the local economy.",
+      "source": "https://en.wikipedia.org/wiki/Madridejos,_Cebu"
+    },
+    "getting_there": {
+      "intro": "Madridejos is on Bantayan Island, reached by ferry from Hagnaya port in San Remigio on Cebu's northwest coast.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Cebu North Bus Terminal",
+          "subtitle": "about 3 to 4 hours to Hagnaya",
+          "detail": "Buses run from the North Bus Terminal in Mandaue to Hagnaya port. Some Ceres buses ride the ferry across and continue all the way to Madridejos."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry from Hagnaya to Santa Fe",
+          "subtitle": "about 1 hour",
+          "detail": "Ferries cross several times a day. From Santa Fe port, take a jeepney or tricycle, or ride a rented motorbike north through Bantayan town to Madridejos."
+        }
+      ],
+      "footer": "Motorbikes rented in Santa Fe are the easiest way around the island; jeepneys and tricycles run between the three towns."
+    },
+    "local_tip": "Pick an afternoon when low tide comes late in the day. You can wade out to the lighthouse and still be back on the footbridge for sunset.",
+    "faq": [
+      {
+        "question": "How do I get to Madridejos from Cebu City?",
+        "answer": "Ride a bus from the North Bus Terminal to Hagnaya port, take the ferry to Santa Fe, then head north by jeepney, tricycle or motorbike. Some buses run straight through to Madridejos."
+      },
+      {
+        "question": "What is Kota Park?",
+        "answer": "A seaside park in Madridejos around the ruins of a Spanish-era stone fort built as a lookout against raiders. It is a popular sunset spot."
+      },
+      {
+        "question": "Was Madridejos affected by the 2025 earthquake?",
+        "answer": "The September 30, 2025 quake damaged homes, fish pens and churches across Bantayan Island. Ask your resort or the municipal hall about current conditions before visiting old structures."
+      },
+      {
+        "question": "What should I buy in Madridejos?",
+        "answer": "Dried fish, especially danggit and tocino isda, from the public market."
+      }
+    ],
+    "tags": ["Bantayan Island", "Spanish fort", "Sunsets", "Dried fish", "Heritage"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Madridejos,_Cebu",
+      "https://en.wikipedia.org/wiki/Presidio_de_Lawis",
+      "http://www.ironwulf.net/2015/10/tanon-strait-madridejos-thriving-market.html",
+      "https://www.gamintraveler.com/2023/11/11/bantayan-island-tourist-spots/",
+      "https://www.philstar.com/cebu-business/2014/03/01/1295856/cebus-top-10-delicacies-delicacy-trading-boosts-cebu-tourism",
+      "https://www.philstar.com/the-freeman/cebu-news/2025/10/07/2478164/terms-damage-needs-daanbantayan-worse-others",
+      "https://www.sunstar.com.ph/cebu/dot-cebu-safe-open-for-tourists-after-quake"
+    ]
+  },
+  {
+    "psgc": "072229000",
+    "town": "Malabuyoc",
+    "province": "Cebu",
+    "thin": false,
+    "lede": "Barangay Montañeza packs Malabuyoc's best sights into one stretch of road: a seven-tier waterfall, a hot spring with four pools and a pebble beach for sunset. In the poblacion, the 1860s church restored after the 2013 earthquake carries a national heritage marker.",
+    "summary": [
+      "A town of 14 barangays between Alegria and Ginatilan on the Tañon Strait, about 130 km from Cebu City.",
+      "Montañeza Falls and Mainit Springs are less than a kilometer apart in Barangay Montañeza.",
+      "The trail to the falls involves crawling through rock holes and wading, so hire a local guide.",
+      "The San Nicolas de Tolentino church, built in 1863, was restored by the National Historical Commission in 2017.",
+      "The Binuyocan Festival is held on September 10, the feast of San Nicolas de Tolentino."
+    ],
+    "why": "Malabuyoc lets you scramble up a waterfall and soak in a hot spring in one morning, with far fewer people than the big falls up north. The church and old watchtower in the poblacion round out the day.",
+    "when": "December to May has clearer water and safer trails; stay off the falls after heavy rain. September 10 brings the fiesta and the Binuyocan Festival.",
+    "where_to_base": "Moalboal to the north and Oslob to the east have the most places to stay. Malabuyoc has a few small coastal resorts.",
+    "who": "Waterfall chasers, hot spring fans and travelers circling southern Cebu by scooter.",
+    "spots": [
+      {
+        "name": "Montañeza Falls",
+        "type": "waterfall",
+        "desc": "A seven-tier waterfall in Barangay Montañeza, reached through the Mainit Spring entrance. The route to the main drop means a narrow trail, crawling through rock holes, climbing carved footholds and wading knee-deep. The seventh tier is often closed because of falling rock.",
+        "tip": "Hire a local guide at the entrance, wear a life vest where the water is deep, and keep to the first six tiers.",
+        "photo_query": "Montaneza Falls Malabuyoc Cebu"
+      },
+      {
+        "name": "Mainit Springs",
+        "type": "spring",
+        "desc": "Hot springs in Barangay Montañeza with four pools of different sizes and temperatures, the hottest measured at about 42 degrees Celsius. The falls are less than a kilometer away, so most visitors soak here after the climb.",
+        "tip": "Look for the Mainit Spring sign on the highway in Montañeza; there is parking near the entrance.",
+        "photo_query": "Mainit Spring Montaneza Malabuyoc"
+      },
+      {
+        "name": "Kabutongan Falls",
+        "type": "waterfall",
+        "desc": "A waterfall in Barangay Looc that local writers count among the most challenging natural sites in Cebu. The trail is not for beginners.",
+        "tip": "Go only with an experienced local guide and a life vest, and not in the rainy season.",
+        "photo_query": "Kabutongan Falls Malabuyoc"
+      },
+      {
+        "name": "Montañeza Beach",
+        "type": "beach",
+        "desc": "A small public beach by the national road with pebbles and rocks instead of sand. It is used mostly by locals and is known for sunsets over the Tañon Strait.",
+        "tip": "Stop here at the end of a falls-and-spring day for the sunset.",
+        "photo_query": "Montaneza Beach Malabuyoc sunset"
+      },
+      {
+        "name": "San Nicolas de Tolentino Parish Church",
+        "type": "church",
+        "desc": "Malabuyoc became a parish on June 16, 1832, and its church was built in 1863. The facade has a door carved with quatrefoils, a bas-relief of the patron and the seal of the Spanish monarchy in the pediment, and the three-level polygonal bell tower has a red pyramidal roof. Damaged in the October 15, 2013 earthquake, it was restored by the National Historical Commission in 2017 and marked as a heritage church.",
+        "tip": "Look up at the pediment for the royal seal, and find the NHCP marker on the outer pilaster.",
+        "photo_query": "Malabuyoc Church San Nicolas de Tolentino"
+      },
+      {
+        "name": "Malabuyoc Watchtower",
+        "type": "heritage",
+        "desc": "A Spanish-era stone watchtower in the town center, built to warn residents of sea raiders and later used as a small museum.",
+        "tip": "Ask at the municipal hall whether it is open when you pass through.",
+        "photo_query": "Malabuyoc watchtower Cebu"
+      },
+      {
+        "name": "Divine Mercy Shrine",
+        "type": "church",
+        "desc": "A hillside shrine whose structure is shaped like the letter A, reached by a concrete stairway of about 200 steps.",
+        "tip": "Climb early in the morning, before the heat, and bring water.",
+        "photo_query": "Divine Mercy Shrine Malabuyoc"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Palagsing",
+        "desc": "A sweet, sticky cake of palm starch wrapped in woven palm leaves, made on this stretch of the southwest coast and eaten with coffee.",
+        "where": "Ginatilan's public market on Tuesdays, the next town south"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Binuyocan Festival",
+        "when": "September 10",
+        "desc": "Started in 2004 with the fiesta of San Nicolas de Tolentino, and now also called the Buyoc Festival. Contingents from the town's 14 barangays parade the streets."
+      }
+    ],
+    "history": {
+      "heading": "Branches bent with fruit",
+      "body": "The name is said to come from buyok, a local word for branches bent low under heavy fruit, as the area's mango, lanzones and cacao trees once were. Malabuyoc was a barrio of Samboan until it became a separate parish on June 16, 1832, the year five pioneers are credited with founding the town. The stone church was built in 1863 and the convent between 1881 and 1885, and a watchtower in the center guarded against sea raiders.\n\nThe October 2013 earthquake that struck Bohol and Cebu damaged the church, and the National Historical Commission of the Philippines restored it, finishing in September 2017. Farming and fishing still support the town, with its waterfalls and hot spring drawing a growing number of day-trippers.",
+      "source": "https://theoldchurches.com/?p=599"
+    },
+    "getting_there": {
+      "intro": "Malabuyoc is on the southwest coast road, about 130 km from Cebu City.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Cebu South Bus Terminal",
+          "subtitle": "about 3.5 to 5 hours",
+          "detail": "Take a bus bound for Bato via Barili and get off at Malabuyoc poblacion, or at Barangay Montañeza for the falls and spring."
+        },
+        {
+          "icon": "car",
+          "title": "By scooter or car from Moalboal or Oslob",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Rent a scooter in Moalboal or Oslob and follow the coast road. Watch for the Mainit Spring sign in Montañeza."
+        }
+      ],
+      "footer": "Habal-habal in the poblacion take you to Montañeza and Looc."
+    },
+    "local_tip": "Do the falls first while you have the energy, then finish in the warm pools at Mainit Springs before the ride back.",
+    "faq": [
+      {
+        "question": "How do I get to Montañeza Falls?",
+        "answer": "Take a Bato via Barili bus from the Cebu South Bus Terminal to Barangay Montañeza and enter through Mainit Springs. The falls are less than a kilometer away."
+      },
+      {
+        "question": "Is Montañeza Falls good for kids?",
+        "answer": "The route includes crawling through rock holes and wading, so it suits older children who can swim, with a guide and life vests."
+      },
+      {
+        "question": "Is there a hot spring in Malabuyoc?",
+        "answer": "Yes. Mainit Springs in Barangay Montañeza has four pools of different temperatures."
+      },
+      {
+        "question": "When is the Malabuyoc fiesta?",
+        "answer": "September 10, the feast of San Nicolas de Tolentino, with the Binuyocan Festival."
+      }
+    ],
+    "tags": ["Waterfalls", "Hot spring", "Heritage church", "South Cebu", "Adventure trails"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Malabuyoc",
+      "https://www.philstar.com/cebu-lifestyle/2018/09/02/1847980/malabuyoc-experience",
+      "https://www.philstar.com/cebu-lifestyle/2016/10/23/1636019/treasures-waiting-malabuyoc",
+      "https://theoldchurches.com/?p=599",
+      "https://sugbo.ph/?p=119382",
+      "https://www.festivalscape.com/?p=4236",
+      "https://mycebu.ph/article/palagsing-samboan-cebu-delicacy/"
+    ]
+  },
+  {
+    "psgc": "072230000",
+    "town": "Mandaue City",
+    "province": "Cebu",
+    "thin": true,
+    "lede": "Mandaue is the industrial city between Cebu City and Mactan, best known for its furniture makers and the bridges to the airport. Visitors stop for the National Shrine of Saint Joseph and its century-old, life-size Last Supper images, and for masareal, the peanut bars the city is famous for.",
+    "summary": [
+      "A highly urbanized city of 27 barangays in Metro Cebu, linked to Mactan by the Mactan-Mandaue and Marcelo Fernan bridges.",
+      "Often called the furniture capital of the Philippines, with workshops that build for export.",
+      "The National Shrine of Saint Joseph keeps the Señor de Cena, a life-size Last Supper set more than 100 years old.",
+      "Bantayan sa Hari, an early 1800s watchtower, stands under the old Mactan bridge in Looc.",
+      "Masareal peanut bars and Mandaue bibingka are the local treats."
+    ],
+    "why": "Mandaue rewards a short stop between Mactan and Cebu City: a historic shrine, an old watchtower under the bridge and masareal from the city that made it famous.",
+    "when": "The fiesta on May 8 is the liveliest time. Avoid weekday rush hours, when traffic around the bridges is heavy.",
+    "where_to_base": "Most travelers stay in Cebu City or on Mactan and visit for a few hours. Hotels near Mandaue's malls are handy for both the airport and Cebu City.",
+    "who": "Travelers with a few hours between the airport and Cebu City, church visitors and pasalubong shoppers.",
+    "spots": [
+      {
+        "name": "National Shrine of Saint Joseph",
+        "type": "church",
+        "desc": "The Jesuits set up a mission in Mandaue in 1638 and built a church to St. Joseph here. The church was repaired after a 1922 earthquake and hit again by bombing in World War II, which also damaged its Last Supper images. Those images, the Señor de Cena, are a life-size set of Christ and the twelve apostles, one of only two such sets in the country more than 100 years old.",
+        "tip": "Visit outside Mass times so you can look closely at the Last Supper images.",
+        "photo_query": "National Shrine of Saint Joseph Mandaue"
+      },
+      {
+        "name": "Bantayan sa Hari",
+        "type": "heritage",
+        "desc": "A stone watchtower from the early 1800s in Looc, right under the Sergio Osmeña Bridge, the first bridge to Mactan. Sentinels watched for raiders from here, and the tower appears on the city seal. It was resurfaced in concrete in 2011 and has a small garden beside it.",
+        "tip": "Take a tricycle to Looc and ask for the tower under the old bridge. A visit takes only a few minutes.",
+        "photo_query": "Bantayan sa Hari Mandaue watchtower"
+      },
+      {
+        "name": "Mandaue Presidencia and Heritage Plaza",
+        "type": "heritage",
+        "desc": "The old city hall, inaugurated on September 12, 1937, mixes Neo-Grec and Art Deco styles and is still the seat of city government. The plaza in front got new lighting and landscaping in 2025, with a clock tower designed to complement the old building.",
+        "tip": "Come in the early evening, when the plaza lights are on and the heat has eased.",
+        "photo_query": "Mandaue Presidencia city hall"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Masareal",
+        "desc": "Dense rectangular bars of ground peanuts and sugar, wrapped in white paper. Mandaue is where they come from.",
+        "where": "Pasalubong shops and markets in Mandaue"
+      },
+      {
+        "name": "Bibingka",
+        "desc": "Rice cakes baked in a clay oven known locally as urnohan. Mandaue's bibingka is one of Cebu's best-known delicacies.",
+        "where": "Bakers and stalls around the city"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Mandaue City Fiesta",
+        "when": "May 8",
+        "desc": "The feast the city keeps for St. Joseph the Worker at the national shrine, with a week of cultural events."
+      },
+      {
+        "name": "Panagtagbo Festival",
+        "when": "Varies; recently held with the May fiesta",
+        "desc": "Inspired by the meeting of the images of the Santo Niño, Our Lady of Guadalupe and St. Joseph at the shrine, with street dancing. Its date has moved between January and May, so check the city's schedule."
+      }
+    ],
+    "history": {
+      "heading": "Mandaui to furniture capital",
+      "body": "Antonio Pigafetta, who sailed with Magellan in 1521, wrote of a settlement called Mandaui. The Jesuits held land here and founded a mission in 1638, and the Augustinian Recollects took over after the Jesuits were expelled in 1768. A battle in 1901, during the war against the Americans, nearly destroyed the town and killed its presidente, Benito Ceniza.\n\nMandaue became a city on August 30, 1969, and a highly urbanized city in 1991. Its workshops grew into the country's main furniture-making center, and the two bridges to Mactan made it the link between Cebu City and the airport.",
+      "source": "https://en.wikipedia.org/wiki/Mandaue"
+    },
+    "getting_there": {
+      "intro": "Mandaue sits between Cebu City and Mactan, a short ride from either.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By taxi or ride-hailing from Cebu City",
+          "subtitle": "15 to 45 minutes",
+          "detail": "The shrine and the Presidencia are in the city center, and Looc is near the old bridge. Traffic decides the time."
+        },
+        {
+          "icon": "plane",
+          "title": "From Mactan-Cebu International Airport",
+          "subtitle": "about 20 to 40 minutes",
+          "detail": "Cross the Marcelo Fernan or Mactan-Mandaue bridge from Lapu-Lapu City into Mandaue."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney or MyBus",
+          "subtitle": "30 minutes to 1 hour",
+          "detail": "Jeepneys run from Cebu City along the main roads, and the MyBus route links SM City Cebu with J Mall in Mandaue."
+        }
+      ],
+      "footer": "Tricycles and trisikads cover short hops around Looc and the city center."
+    },
+    "local_tip": "Buy masareal in Mandaue itself, where it is made, rather than waiting for the airport shops.",
+    "faq": [
+      {
+        "question": "What is Mandaue City known for?",
+        "answer": "Furniture making, masareal peanut bars and the National Shrine of Saint Joseph with its life-size Last Supper images."
+      },
+      {
+        "question": "What are the tourist spots in Mandaue?",
+        "answer": "The National Shrine of Saint Joseph, the Bantayan sa Hari watchtower in Looc, and the old Presidencia and heritage plaza."
+      },
+      {
+        "question": "When is the Mandaue fiesta?",
+        "answer": "May 8, the feast the city keeps for St. Joseph the Worker."
+      }
+    ],
+    "tags": ["Heritage church", "Last Supper images", "Masareal", "Furniture", "Metro Cebu"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mandaue",
+      "https://en.wikipedia.org/wiki/Mandaue_Church",
+      "https://en.wikipedia.org/wiki/Mandaue_Presidencia",
+      "https://mycebu.ph/article/bantayan-sa-hari-mandaue/",
+      "https://www.philstar.com/cebu-news/2025/05/06/2440983/mandaue-set-unveil-clock-tower-fiesta-day",
+      "https://www.philstar.com/cebu-business/2014/03/01/1295856/cebus-top-10-delicacies-delicacy-trading-boosts-cebu-tourism",
+      "https://cebudailynews.inquirer.net/496776/visita-iglesia-national-shrine-of-st-joseph-in-mandaue-city",
+      "https://cebudailynews.inquirer.net/502428/mandaue-ready-for-panagtagbo-festival-other-fiesta-activities"
+    ]
+  },
+  {
+    "psgc": "072231000",
+    "town": "Medellin",
+    "province": "Cebu",
+    "thin": true,
+    "lede": "Medellin is a sugarcane town in far northern Cebu, between Bogo and Daanbantayan, long called the Sugar Bowl of Cebu. Its one real draw for visitors is Gibitngil Island, a short boat ride from Kawit, with cottages perched on the rocks and a sandbar that shifts with the tide.",
+    "summary": [
+      "A town of 19 barangays about 120 km north of Cebu City, with shores on both the Tañon Strait and the Camotes Sea.",
+      "Gibitngil, an island barangay about 20 minutes by pumpboat from Kawit, has white sand, a sandbar at Sitio Pasil and snorkeling.",
+      "The September 30, 2025 earthquake hit Medellin hard: thousands of homes, the municipal hall and the St. Ignatius de Loyola church in Kawit were damaged.",
+      "The Katubhan Festival on April 27 gives thanks to the Santo Niño for the sugarcane harvest.",
+      "Hagnaya port, for ferries to Bantayan Island, is a short drive away in San Remigio."
+    ],
+    "why": "Medellin is a low-key detour for a day on Gibitngil, away from the Bantayan and Malapascua crowds. The drive in runs through the cane fields that gave northern Cebu its sugar.",
+    "when": "March to May is the driest, calmest time for the boat to Gibitngil. The fiesta and Katubhan Festival fall on April 26 and 27.",
+    "where_to_base": "Bogo City, about 10 km away, has more hotels; there are small beach resorts in Kawit and Mahawak.",
+    "who": "Travelers already in northern Cebu who want a quiet island day trip.",
+    "spots": [
+      {
+        "name": "Gibitngil Island",
+        "type": "island",
+        "desc": "An island barangay about 20 minutes by pumpboat from Kawit on the mainland, ringed by white sand and sandbars. Its rock formations, once a Bantay Dagat lookout, hold colorful cottages linked by footbridges, and a diving board on the cliff lets swimmers jump into the sea. Boats also bring visitors to snorkel and feed fish on the surrounding reef.",
+        "tip": "Arrange a boat in Kawit or through the municipal tourism office, go on a calm morning, and ask about conditions on the island since the 2025 earthquake.",
+        "photo_query": "Gibitngil Island Medellin Cebu"
+      },
+      {
+        "name": "Pasil Sandbar",
+        "type": "beach",
+        "desc": "A long sandbar at Sitio Pasil on Gibitngil Island that changes shape and length with the tide. It is the usual swimming and sunbathing stop on a Gibitngil boat trip.",
+        "tip": "Ask your boatman to time the visit for low tide, when the most sand is showing.",
+        "photo_query": "Pasil Sandbar Gibitngil Medellin"
+      },
+      {
+        "name": "Dagusungan River",
+        "type": "river",
+        "desc": "A mangrove-lined river where the town has run boat cruises and kayak trips on two routes through the mangroves.",
+        "tip": "Ask the municipal tourism office whether boats and kayaks are running before you go.",
+        "photo_query": "Dagusungan River Medellin Cebu mangroves"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Lechon de Cebu",
+        "desc": "Cebu's whole roast pig, stuffed with herbs and roasted over coals until the skin crackles. Medellin is among the northern towns whose lechon makers take part in the Cebu Lechon Festival."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Katubhan Festival",
+        "when": "April 27",
+        "desc": "From tubo, the local word for sugarcane. The town thanks its patron, the Señor Santo Niño, for the harvest with a parade and street dancing."
+      }
+    ],
+    "history": {
+      "heading": "From Kawit to the Sugar Bowl",
+      "body": "Medellin was once part of Daanbantayan and began with three barangays, Kawit, Buenavista and Tindog. Pirate raids pushed the seat of government away from Kawit's deep shore, shallow water at Buenavista made trade hard, and it finally settled at Tawagan, which became the poblacion. The town takes its name from Medellín in Extremadura, Spain, and was made a town by Spanish decree in 1881.\n\nLarge sugarcane estates earned it the name Sugar Bowl of Cebu, and the sugar mill founded in 1928 in Barangay Luy-a still produces raw sugar. On September 30, 2025, a magnitude 6.9 earthquake off nearby Bogo destroyed or damaged thousands of homes in Medellin and damaged its municipal hall and the church in Kawit.",
+      "source": "https://en.wikipedia.org/wiki/Medellin,_Cebu"
+    },
+    "getting_there": {
+      "intro": "Medellin is about 120 km north of Cebu City, past Bogo.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Cebu North Bus Terminal",
+          "subtitle": "about 3 hours",
+          "detail": "Take a bus bound for Medellin or Daanbantayan from the North Bus Terminal in Mandaue and get off in the poblacion."
+        },
+        {
+          "icon": "boat",
+          "title": "By pumpboat to Gibitngil",
+          "subtitle": "about 20 minutes",
+          "detail": "Boats leave from Kawit on the mainland. Arrange one there or through the municipal tourism office."
+        }
+      ],
+      "footer": "Tricycles and habal-habal take you from the poblacion to Kawit."
+    },
+    "local_tip": "Pair Gibitngil with a night in Bogo or a ferry to Bantayan from Hagnaya, both less than an hour away.",
+    "faq": [
+      {
+        "question": "What is there to see in Medellin, Cebu?",
+        "answer": "Mainly Gibitngil Island, a short boat ride from Kawit, with beaches, a sandbar, cottages on the rocks and snorkeling."
+      },
+      {
+        "question": "How do I get to Gibitngil Island?",
+        "answer": "Go to Barangay Kawit and take a pumpboat, about 20 minutes. The municipal tourism office can help arrange a boat."
+      },
+      {
+        "question": "Was Medellin damaged by the 2025 earthquake?",
+        "answer": "Yes. The September 30, 2025 quake damaged thousands of homes, the municipal hall and the church in Kawit. Check conditions before planning a trip."
+      }
+    ],
+    "tags": ["Island day trip", "Sandbar", "Sugarcane", "North Cebu", "Snorkeling"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Medellin,_Cebu",
+      "https://www.philstar.com/cebu-business/2013/04/17/931667/local-tourism-blooms-medellin-town",
+      "https://www.philstar.com/cebu-lifestyle/2011/10/23/740135/medellin-discoveries/amp/",
+      "https://triptheislands.com/?p=10175",
+      "https://www.gmanetwork.com/regionaltv/news/110644/5-heritage-churches-suffer-damage-in-cebu-quake-says-dot/story",
+      "https://www.philstar.com/the-freeman/cebu-news/2025/10/07/2478164/terms-damage-needs-daanbantayan-worse-others",
+      "https://www.cebu.gov.ph/6007/relief-aid-successfully-reaches-gibitngil-island-in-medellin-cebu-after-6-9-magnitude-quake/",
+      "https://newsinfo.inquirer.net/891188/this-weeks-festivals-apr-23-to-apr-29"
+    ]
+  },
+  {
+    "psgc": "072232000",
+    "town": "Minglanilla",
+    "province": "Cebu",
+    "thin": false,
+    "lede": "Minglanilla, on the southern edge of Metro Cebu, calls itself the Sugat Capital of the South for its dawn Easter reenactment. Up in the hills, Barangay Camp 7 has a century-old planted forest and a chain of caves, and down by the highway is Anjo World, Cebu's biggest theme park.",
+    "summary": [
+      "A town in Metro Cebu about 15 km south of Cebu City, between Talisay and Naga.",
+      "The Sugat-Kabanhawan Festival on Easter Sunday reenacts the meeting of the risen Christ and his mother at dawn.",
+      "Camp 7, in the hills toward Toledo, has a forest planted from 1916 and a string of seven caves.",
+      "Anjo World Theme Park in Calajo-an, opened in 2018, has rides and an indoor snow park.",
+      "Buses and jeepneys take about 30 to 40 minutes from Cebu City outside rush hour."
+    ],
+    "why": "Easter here is still done the old Cebuano way, with children dressed as angels lowered at dawn. The rest of the year Minglanilla offers forest air and caves close to the city, and rides for the kids.",
+    "when": "Easter Sunday for the Sugat, arriving well before dawn. The dry months from February to May are best for Camp 7's trails and caves.",
+    "where_to_base": "Cebu City and the South Road Properties area are close enough for a day trip; Minglanilla also has a few spring and mountain resorts in its upland barangays.",
+    "who": "Families with kids, Holy Week travelers and walkers who want forest close to the city.",
+    "spots": [
+      {
+        "name": "Archdiocesan Shrine of the Immaculate Heart of Mary",
+        "type": "church",
+        "desc": "Minglanilla's parish church in the poblacion and the religious center of its Holy Week and Easter rites. The Sugat was first held on the church grounds before it moved to the school field and other larger venues to fit the crowds.",
+        "tip": "Visit during Holy Week for the processions, or on a weekday morning for a quiet look inside.",
+        "photo_query": "Minglanilla Church Immaculate Heart of Mary Cebu"
+      },
+      {
+        "name": "Camp 7 Man-made Forest",
+        "type": "park",
+        "desc": "A forest in Barangay Camp 7 that began as the Osmeña Reforestation Project in 1916 and is managed by a DENR research center. Native trees such as narra and almaciga grow alongside mahogany and teak, and the forest is home to birds, reptiles, amphibians and insects.",
+        "tip": "Take a habal-habal from the town proper or the Tabunok overpass, about 30 minutes uphill, and go between 8 AM and 4 PM on a dry day.",
+        "photo_query": "Camp 7 Man-made Forest Minglanilla"
+      },
+      {
+        "name": "Seven caves of Camp 7",
+        "type": "cave",
+        "desc": "A chain of seven caves in the mountains of Camp 7 near the Toledo boundary, about 3 km from the first to the last, with stalactites, stalagmites and bats. The climb is steep in places and there is no established trail, and some caves have stayed closed since the 2013 earthquake.",
+        "tip": "Go with a local guide, wear trekking shoes, and start early if you want to see several caves in one day.",
+        "photo_query": "Campo 7 caves Minglanilla Cebu"
+      },
+      {
+        "name": "Anjo World Theme Park",
+        "type": "park",
+        "desc": "A theme park in Barangay Calajo-an within the Belmont One development, opened on December 22, 2018 as Cebu's first large amusement park. It has a spinning roller coaster, a Ferris wheel and family rides, plus Snow World, an indoor ice park.",
+        "tip": "Hours are shorter on weekdays than weekends, so check the park's page before going.",
+        "photo_query": "Anjo World Theme Park Minglanilla"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Puso",
+        "desc": "Rice boiled in a pouch of woven coconut leaves, sometimes called hanging rice. It is the standard partner of grilled meat and seafood at Cebuano barbecue stalls."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Sugat-Kabanhawan Festival",
+        "when": "Easter Sunday",
+        "desc": "The Sugat, introduced in the Spanish era, reenacts at dawn the meeting of the risen Christ and his mother, with children dressed as angels lowered to lift the Virgin's black veil. The Kabanhawan part, added in 2005, fills the day with street dancing and games such as a carabao race."
+      }
+    ],
+    "history": {
+      "heading": "Buat becomes Minglanilla",
+      "body": "The area was once called Buat, where early settlers dried their catch by the sea. Fr. Sanchez, the first parish priest, is credited with founding the town in 1858 and naming it after Minglanilla, a town in Castilla-La Mancha, Spain. During the revolution, insurrectos burned the municipal building, an event remembered in the street name 18 de Julio.\n\nIn 1942 the Japanese razed the poblacion in reprisal for guerrilla activity. Since then Minglanilla has grown into a suburb of Metro Cebu while keeping the Easter Sugat that dates back to Spanish times.",
+      "source": "https://en.wikipedia.org/wiki/Minglanilla"
+    },
+    "getting_there": {
+      "intro": "Minglanilla is about 15 km south of Cebu City on the south highway.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or jeepney from Cebu City",
+          "subtitle": "30 to 40 minutes outside rush hour",
+          "detail": "Southbound buses from the Cebu South Bus Terminal and jeepneys pass through the poblacion."
+        },
+        {
+          "icon": "car",
+          "title": "By car or taxi",
+          "subtitle": "30 minutes to 1 hour",
+          "detail": "Drive south through Talisay on the highway, or take the South Road Properties for Anjo World in Calajo-an."
+        }
+      ],
+      "footer": "Habal-habal from the Tabunok overpass or the town proper go up to Camp 7 in about 30 minutes."
+    },
+    "local_tip": "For the Sugat, check the town's announcement for the venue, which has moved over the years, and arrive well before dawn to get a view.",
+    "faq": [
+      {
+        "question": "When is the Sugat-Kabanhawan Festival?",
+        "answer": "On Easter Sunday. The Sugat reenactment is at dawn, and the Kabanhawan street events follow during the day."
+      },
+      {
+        "question": "How do I get to Camp 7 in Minglanilla?",
+        "answer": "Ride a habal-habal from the town proper or the Tabunok overpass, about 30 minutes uphill."
+      },
+      {
+        "question": "Is Minglanilla good for families?",
+        "answer": "Yes. Anjo World Theme Park and its indoor snow park are in Calajo-an, and the Camp 7 forest is an easy nature outing."
+      }
+    ],
+    "tags": ["Easter Sugat", "Forest", "Caves", "Theme park", "Metro Cebu"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Minglanilla",
+      "https://sugbo.ph/?p=35142",
+      "https://www.philstar.com/the-freeman/cebu-lifestyle/2019/10/27/1963796/travel-cebu-minglanilla-where-fun-can-begin",
+      "https://en.wikipedia.org/wiki/Anjo_World",
+      "https://newsinfo.inquirer.net/683682/cebu-towns-easter-ritual-goes-traditional",
+      "https://en.wikipedia.org/wiki/Puso"
+    ]
+  },
+  {
+    "psgc": "072233000",
+    "town": "Moalboal",
+    "province": "Cebu",
+    "thin": false,
+    "lede": "Moalboal is the dive town of Cebu's southwest coast, where a school of millions of sardines lives a short swim off Panagsama Beach. Sea turtles, the reef walls of Pescador Island and the long white sand of Basdaku fill out the rest of the stay.",
+    "summary": [
+      "A town of 15 barangays on a peninsula facing Negros across the Tañon Strait, about three hours by bus from Cebu City.",
+      "The sardine school sits 20 to 30 m off the Panagsama seawall, 1 to 10 m deep, so a snorkel is enough.",
+      "Pescador Island, about 3 km offshore, has been a marine park and fish sanctuary since 1990.",
+      "Basdaku White Beach in Saavedra is the long sandy beach for swimming and sunsets.",
+      "Environmental fees are collected at Panagsama and Basdaku, and touching marine life is fined, so bring small bills and look without touching."
+    ],
+    "why": "Few places let you swim with a sardine school and sea turtles straight from the shore. Add more than 20 dive sites, a boat trip to Pescador and easy day trips to Kawasan Falls, and Moalboal fills several days.",
+    "when": "November to May is the calmer, clearer amihan season; from June to October rain comes in bursts and boats sometimes stay in. The sardines are there all year, and the Kagasangan Festival falls on May 15 and 16.",
+    "where_to_base": "Panagsama Beach in Basdiot has most of the dive resorts, restaurants and bars. Basdaku in Saavedra is quieter and right on the sand.",
+    "who": "Snorkelers, divers, backpackers and families who can swim.",
+    "spots": [
+      {
+        "name": "Moalboal Sardine Run",
+        "type": "dive site",
+        "desc": "A resident school of millions of sardines swirls along the reef edge off Panagsama, 20 to 30 m from the seawall where the reef drops away. The fish stay 1 to 10 m down, so snorkelers watch from above while divers see the school from below, and green and hawksbill turtles feed on the same shelf.",
+        "tip": "Go right after sunrise, before the crowds and boats, enter near the long pier in front of the dive resorts, and never touch the fish or turtles.",
+        "photo_query": "Moalboal sardine run Panagsama"
+      },
+      {
+        "name": "Panagsama Beach",
+        "type": "resort area",
+        "desc": "The dive and restaurant strip of Barangay Basdiot, built along a seawall with rocky entry points and little sand. Dive shops, cafes and bars line the shore, and the evening routine is watching the sun go down behind Negros.",
+        "tip": "There is no lifeguard and boats pass close to the wall, so swim with a buddy and wear something bright.",
+        "photo_query": "Panagsama Beach Moalboal"
+      },
+      {
+        "name": "Pescador Island",
+        "type": "island",
+        "desc": "A small limestone island about 3 km offshore, declared a marine park and fish sanctuary by the town in 1990. Soft corals cover a sandy slope that falls to a wall past 40 m, and on the west side an open-topped underwater cave called the Cathedral draws divers.",
+        "tip": "Book through a dive shop or boat operator on Panagsama. The crossing takes about 15 minutes, and mornings are usually calmest.",
+        "photo_query": "Pescador Island Moalboal"
+      },
+      {
+        "name": "Basdaku White Beach",
+        "type": "beach",
+        "desc": "About two kilometers of white sand in Barangay Saavedra, facing west for the sunset, with cottages and food stalls under the trees. It is the town's main swimming beach, about 15 minutes north of Panagsama by motorbike.",
+        "tip": "Weekdays are quieter. Bring small bills for the entrance, environmental and parking fees.",
+        "photo_query": "Basdaku White Beach Moalboal"
+      },
+      {
+        "name": "Magpayong Rocks",
+        "type": "landmark",
+        "desc": "A tidal rock formation at the northern end of White Beach in Saavedra, nicknamed the mushroom rocks and listed among the town's heritage sites. At low tide you can walk among the rocks and look into the tide pools.",
+        "tip": "Go at low tide and wear reef shoes, as the rocks are sharp.",
+        "photo_query": "Magpayong Rocks Moalboal mushroom rocks"
+      },
+      {
+        "name": "Tongo Point Marine Sanctuary",
+        "type": "dive site",
+        "desc": "A protected reef on the Moalboal coast with hard and soft corals, small caves and a steep drop-off. It is one of the town's marine sanctuaries and a regular site for local dive shops.",
+        "tip": "Dive it with a local shop that knows the entry points and the currents.",
+        "photo_query": "Tongo Point Moalboal diving"
+      },
+      {
+        "name": "San Juan Nepomuceno Parish Church",
+        "type": "church",
+        "desc": "Moalboal became a parish under St. John of Nepomuk on February 6, 1852. The church keeps its old belfry and outer walls, and it is the center of the May fiesta and the Kagasangan Festival.",
+        "tip": "It is in the poblacion, a short tricycle ride from Panagsama.",
+        "photo_query": "Moalboal Church San Juan Nepomuceno"
+      },
+      {
+        "name": "Moalboal Seaside Park and Municipal Wharf",
+        "type": "park",
+        "desc": "A seaside park behind the municipal hall and sports complex, beside the town wharf, both listed as heritage sites by the town. Some island-hopping boats to Pescador leave from the wharf.",
+        "tip": "Walk over in the late afternoon, when the sea breeze picks up and the heat eases.",
+        "photo_query": "Moalboal seaside park wharf"
+      },
+      {
+        "name": "Moalboal Public Market",
+        "type": "market",
+        "desc": "The town market in the poblacion, where the buses from Cebu stop. Besides fish and produce, stalls sell handmade crafts, shirts and other souvenirs.",
+        "tip": "Get off the bus here and take a tricycle or habal-habal to Panagsama, about 10 minutes away.",
+        "photo_query": "Moalboal public market"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Kinilaw",
+        "desc": "Raw fish cured in vinegar with onions, ginger and chili, often made here with tanigue or tuna.",
+        "where": "Restaurants on Panagsama and carinderias in town"
+      },
+      {
+        "name": "Sinugba",
+        "desc": "Fish, squid and meat grilled over charcoal and eaten with puso, rice cooked in woven coconut leaves.",
+        "where": "Small beachside grills along Panagsama"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Kagasangan Festival",
+        "when": "May 15 to 16",
+        "desc": "Named after gasang, the Cebuano word for coral, it honors San Juan Nepomuceno with music and dancers dressed as corals and sea creatures."
+      }
+    ],
+    "history": {
+      "heading": "A spring, a parish and a burned town",
+      "body": "The name may come from the bubbling sound of a spring, bukal-bukal in Cebuano, or from the Bol-anon settlers who came here. Moalboal became a parish under San Juan Nepomuceno on February 6, 1852, and separated from Alcantara as its own town in 1917.\n\nDuring World War II guerrillas fought the Japanese around Moalboal, and the Japanese burned the town after an ambush, which is why no old ancestral houses remain. Divers later made the reefs famous, and in 1990 the town declared Pescador Island a marine park and fish sanctuary.",
+      "source": "https://en.wikipedia.org/wiki/Moalboal"
+    },
+    "getting_there": {
+      "intro": "Moalboal is on the southwest coast, about three hours by road from Cebu City.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Cebu South Bus Terminal",
+          "subtitle": "about 2.5 to 3.5 hours",
+          "detail": "Take a Ceres bus bound for Bato via Barili, not via Oslob. It stops by the public market in the poblacion."
+        },
+        {
+          "icon": "car",
+          "title": "By van or private car",
+          "subtitle": "about 3 hours",
+          "detail": "Vans run from Cebu City to Moalboal, and a private car from Mactan airport takes three hours or more."
+        }
+      ],
+      "footer": "Tricycles and habal-habal run from the poblacion to Panagsama and Basdaku, and scooters can be rented by the day on the Panagsama strip."
+    },
+    "local_tip": "Snorkel the sardines at first light, then rent a scooter for Basdaku in the afternoon so you are on the sand for sunset.",
+    "faq": [
+      {
+        "question": "Do I need to scuba dive to see the sardines in Moalboal?",
+        "answer": "No. The school stays 1 to 10 m deep just off the Panagsama seawall, so a mask and snorkel are enough."
+      },
+      {
+        "question": "When is the best time to visit Moalboal?",
+        "answer": "November to May for calm, clear water. The sardines are there all year."
+      },
+      {
+        "question": "How many days do I need in Moalboal?",
+        "answer": "Two to three days covers the sardines, a Pescador boat trip and Basdaku. Add a day for Kawasan Falls in Badian."
+      },
+      {
+        "question": "How do I get from Cebu City to Moalboal?",
+        "answer": "Take a Ceres bus bound for Bato via Barili from the South Bus Terminal, about 2.5 to 3.5 hours."
+      },
+      {
+        "question": "Is Moalboal good for beginners?",
+        "answer": "Yes. The sardines and turtles can be seen from the surface, and Panagsama's dive shops run beginner courses."
+      }
+    ],
+    "tags": ["Sardine run", "Snorkeling", "Diving", "Sea turtles", "Beaches", "Island hopping"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Moalboal",
+      "https://en.wikipedia.org/wiki/Pescador_Island",
+      "https://moalboalcebu.gov.ph/what-to-do/",
+      "https://suroy.ph/moalboal-basdaku-and-basdiot-the-face-of-paradise/",
+      "https://www.weseektravel.com/moalboal-sardine-run-panagsama-beach/",
+      "https://www.philstar.com/cebu-news/2021/06/25/2108019/moalboal-set-collect-fee-beachgoers",
+      "https://www.baconismagic.ca/philippines/moalboal-foods/"
+    ]
+  }
+]
