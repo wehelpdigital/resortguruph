@@ -1,0 +1,973 @@
+[
+  {
+    "psgc": "104319000",
+    "town": "Medina",
+    "province": "Misamis Oriental",
+    "thin": false,
+    "lede": "Medina is a quiet coastal town on Gingoog Bay near the eastern end of Misamis Oriental, about three hours by road from Cagayan de Oro. Divers come for the cold, spring-fed water of Duka Bay, and other visitors for a swim in the Alibuag cold spring and the town's Holy Week street play.",
+    "summary": [
+      "Medina is on the coastal highway between Talisayan and Gingoog City, roughly 100 km east of Cagayan de Oro.",
+      "Duka Bay is one of the province's established dive areas, and freshwater springs rising from the seabed keep its water unusually cold.",
+      "Alibuag Cold Spring is a clear, very cold pool near Duka Bay with cottages, comfort rooms and changing rooms.",
+      "On Holy Thursday and Good Friday the town stages Hinuklog, a Passion street play acted by residents since 1978.",
+      "Gingoog City is only about 13 km away, so the two are easy to pair on one trip."
+    ],
+    "why": "Medina combines reef diving with a cold spring that non-divers enjoy just as much, and its Holy Week play draws pilgrims from across Mindanao. Its position next to Gingoog makes it a natural stop on an eastern coast loop.",
+    "when": "The drier months from about February to May give the calmest sea for diving and snorkeling, though rain can fall in any month here. Come on Holy Thursday and Good Friday for Hinuklog, and book rooms early for that week.",
+    "where_to_base": "Duka Bay Resort is the main place to stay in Medina itself, with suites, beach houses and a water sports center. For more choice, stay in Gingoog City and drive over for the day.",
+    "who": "Divers, families looking for a cold spring swim, and travelers following the coast toward Gingoog or Butuan.",
+    "spots": [
+      {
+        "name": "Duka Bay dive sites",
+        "type": "dive site",
+        "desc": "Duka Bay has three known dive sites: Japanese Garden, a reef near shore with a coral regeneration project; the Aquarium, where freshwater springs on the seabed draw clouds of small fish and black coral grows at about 90 feet; and Paradise Garden, with coral from 10 to 110 feet and a crater with an overhanging ledge. The springs make the water noticeably cold for a tropical dive.",
+        "tip": "Paradise Garden is for experienced divers only; bring a thicker wetsuit or a hood if you feel the cold.",
+        "photo_query": "Duka Bay Medina Misamis Oriental diving"
+      },
+      {
+        "name": "Duka Bay Resort",
+        "type": "resort area",
+        "desc": "A resort on Duka Beach owned by the Pelaez family, the town's best-known clan. It has garden and executive suites, beach houses for big groups, two restaurants and a water sports center that runs guided dives, snorkeling and kayaking.",
+        "tip": "Book ahead for weekends and Holy Week, and ask whether day visits are allowed when you call.",
+        "photo_query": "Duka Bay Resort Medina Misamis Oriental"
+      },
+      {
+        "name": "Alibuag Cold Spring",
+        "type": "spring",
+        "desc": "A spring-fed pool of clear, very cold water that comes down from the hills, about 15 km from the town center near Duka Bay. The pool is roughly 100 square meters and 4 to 7 feet deep, with cottages, comfort rooms and changing rooms around it. Alibuag is the local word for these cold springs.",
+        "tip": "Expect a short uphill walk of about 200 meters from the highway, and bring your own food since outside food is allowed.",
+        "photo_query": "Alibuag Cold Spring Medina Misamis Oriental"
+      },
+      {
+        "name": "Mount Kabistel",
+        "type": "mountain",
+        "desc": "A mountain in Medina used for day hikes and overnight camping, with views over Sipaka Heights and across the water to Camiguin Island. A two-tiered waterfall lies near the trail.",
+        "tip": "Ask at the municipal hall for a local guide, start early to avoid the midday heat and carry enough water for the whole climb.",
+        "photo_query": "Mount Kabistel Medina Misamis Oriental"
+      },
+      {
+        "name": "San Isidro Labrador Parish Church",
+        "type": "church",
+        "desc": "Medina's Catholic parish church, dedicated to San Isidro Labrador, patron of farmers, under the Archdiocese of Cagayan de Oro. The parish helps run Hinuklog, and the Passion play is staged in the streets and plaza of the poblacion around it.",
+        "tip": "During Holy Week, arrive early on Good Friday morning to find a spot along the route.",
+        "photo_query": "San Isidro Labrador Parish Church Medina Misamis Oriental"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Hinuklog",
+        "when": "Holy Thursday and Good Friday (Holy Week)",
+        "desc": "A community street play of the Passion of Christ, first staged in 1978, with hundreds of residents as actors and crew. A Gethsemane scene plays on Thursday evening and the street play runs on Good Friday morning."
+      }
+    ],
+    "history": {
+      "heading": "A town named after a Spanish city",
+      "body": "Medina became a municipality on July 1, 1948. Its name is said to come from Medina-Sidonia in Spain, after Spaniards noticed that the area resembled it. The town has 19 barangays strung along the coast of Gingoog Bay and up into the hills.\n\nThe Pelaez family shaped much of its story. Gregorio Pelaez Sr. was the first governor of Misamis Oriental, and his son Emmanuel Pelaez was elected Vice President of the Philippines in 1961, the first Mindanaoan to hold the post. The family's whitewashed Beaux-Arts house in North Poblacion, built around 1920 to 1922 and known locally as the White House, still stands as a private home.",
+      "source": "https://en.wikipedia.org/wiki/Pelaez_Ancestral_House"
+    },
+    "getting_there": {
+      "intro": "Medina is on the coastal highway about 100 km east of Cagayan de Oro and about 13 km before Gingoog City. The nearest airports are Laguindingan, west of Cagayan de Oro, and Bancasi in Butuan.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Agora terminal, Cagayan de Oro",
+          "subtitle": "about 2.5 to 3 hours",
+          "detail": "Take a bus bound for Gingoog or Butuan from the Agora (Eastbound) terminal and ask the conductor to drop you in Medina poblacion or at the Duka Bay turnoff."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Butuan",
+          "subtitle": "about 2 to 2.5 hours",
+          "detail": "Westbound buses toward Cagayan de Oro pass through Gingoog and then Medina."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Laguindingan Airport",
+          "subtitle": "about 3.5 to 4 hours",
+          "detail": "Drive east through Cagayan de Oro and follow the coastal highway past Balingoan and Talisayan."
+        }
+      ],
+      "footer": "Tricycles and habal-habal cover the short rides from the highway to the spring, the beach and the poblacion."
+    },
+    "local_tip": "If you are heading to Camiguin, Balingoan port is only about half an hour back west, so Medina fits neatly at the start or end of an island trip.",
+    "faq": [
+      {
+        "question": "How far is Medina from Cagayan de Oro?",
+        "answer": "About 100 km, or roughly 2.5 to 3 hours by bus from the Agora terminal on the road to Gingoog and Butuan."
+      },
+      {
+        "question": "Can you dive in Medina?",
+        "answer": "Yes. Duka Bay has three known dive sites, and the water sports center at Duka Bay Resort runs guided dives, snorkeling and kayaking. Book ahead."
+      },
+      {
+        "question": "When is Hinuklog held?",
+        "answer": "Every Holy Thursday and Good Friday, in the streets and plaza of the poblacion. The Good Friday street play is held in the morning."
+      },
+      {
+        "question": "Is Medina good for families?",
+        "answer": "Yes. Alibuag Cold Spring has cottages and changing rooms and you can bring your own food. Keep an eye on small children, since the pool is 4 to 7 feet deep and very cold."
+      },
+      {
+        "question": "How many days do I need in Medina?",
+        "answer": "One night covers the cold spring and a day of diving or snorkeling. Add a day for Gingoog's waterfalls next door."
+      }
+    ],
+    "tags": ["Diving", "Cold spring", "Duka Bay", "Holy Week", "Eastern coast"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Medina,_Misamis_Oriental",
+      "https://en.wikipedia.org/wiki/Pelaez_Ancestral_House",
+      "https://www.philatlas.com/mindanao/r10/misamis-oriental/medina.html",
+      "https://philstar.com/other-sections/starweek-magazine/2006/08/13/352508/treasures-duka-deep",
+      "https://dukabayresort.com/",
+      "https://pinoyleisure.blogspot.com/search/label/cold%20water",
+      "https://aboutcagayandeoro.com/?p=39050",
+      "https://mindanews.com/top-stories/2015/04/medina-hopes-to-make-its-annual-lenten-play-a-tourist-attraction/",
+      "https://philstar.com/nation/2016/03/26/1566347/thousands-watch-misamis-lenten-play",
+      "https://www.philstar.com/entertainment/2012/04/04/793840/misamis-oriental-holds-hinuklog",
+      "https://tribune.net.ph/2026/11/13/new-dive-destination-launched",
+      "https://gcatholic.org/churches/local/caga0-n"
+    ]
+  },
+  {
+    "psgc": "104320000",
+    "town": "Naawan",
+    "province": "Misamis Oriental",
+    "thin": true,
+    "lede": "Naawan is a small coastal town on Iligan Bay, between Initao and Manticao on the western road from Cagayan de Oro to Iligan. It holds the marine science campus of Mindanao State University and a string of waterfalls in its upland barangays.",
+    "summary": [
+      "Naawan is on the national highway between Cagayan de Oro and Iligan City, closer to Iligan.",
+      "The town counts about 26 waterfalls in its uplands; Mambuntan and Mahanggub are the ones visitors ask about most.",
+      "Visits to the falls are arranged through the municipal hall, which can find you a guide.",
+      "Naawan was named the cleanest town in the Philippines in 2008.",
+      "There is little lodging in town, so plan it as a day trip."
+    ],
+    "why": "Naawan is for travelers who want to walk to waterfalls with a local guide rather than visit a developed resort. Its spot on the coast road to Iligan makes it an easy add-on to a west-coast day from Cagayan de Oro.",
+    "when": "Go in the drier months from about February to May, when streams run lower and trails are less slippery, and skip the falls after heavy rain. June 14 is Araw ng Naawan, the town's founding anniversary.",
+    "where_to_base": "Most visitors sleep in Iligan City or Cagayan de Oro and come for the day; Naawan has only a few small beach resorts along the coast.",
+    "who": "Hikers and waterfall chasers who are fine with rough trails and simple facilities.",
+    "spots": [
+      {
+        "name": "Mambuntan Falls",
+        "type": "waterfall",
+        "desc": "One of the waterfalls in Naawan's uplands, about 1 hour and 40 minutes by car from Cagayan de Oro. Its clear, swimmable water is the reason people make the trip.",
+        "tip": "Ask the municipal hall for a tour guide before heading up, and wear footwear that grips on wet rock.",
+        "photo_query": "Mambuntan Falls Naawan Misamis Oriental"
+      },
+      {
+        "name": "Mahanggub Falls",
+        "type": "waterfall",
+        "desc": "Another Naawan waterfall, often visited together with Mambuntan and known for the same clear water. Facilities are basic, so treat it as a nature walk rather than a resort outing.",
+        "tip": "See both falls in one day with the same guide, and pack your own food and water.",
+        "photo_query": "Mahanggub Falls Naawan"
+      },
+      {
+        "name": "Lubilan Falls",
+        "type": "waterfall",
+        "desc": "A waterfall in Barangay Lubilan, one of Naawan's upland barangays, listed among the falls of Northern Mindanao. Little has been written about the trail, so local directions matter.",
+        "tip": "Stop at the Lubilan barangay hall for directions and someone to walk with you.",
+        "photo_query": "Lubilan Falls Naawan Misamis Oriental"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Araw ng Naawan",
+        "when": "June 14",
+        "desc": "The founding anniversary, marking the day in 1957 when the old barrio of Initao became its own town."
+      },
+      {
+        "name": "Wahig Festival",
+        "when": "May (first held in May 2024)",
+        "desc": "A young town festival of traditional dances, music, crafts and local talent, launched in 2024. Confirm the year's dates with the municipal hall."
+      }
+    ],
+    "history": {
+      "heading": "From barrio of Initao to the cleanest town",
+      "body": "Naawan was a barrio of Initao until the 1950s. The push for townhood began in 1956, and the municipality dates its founding to June 14, 1957. Mindanao State University later set up a scientific field laboratory here, which grew into MSU Naawan, a campus for marine science and fisheries whose School of Marine Fisheries Technology graduated its first batch in 1985.\n\nThe town takes pride in its tidy streets: in 2008 Naawan was named the cleanest town in the Philippines. More recently its street dancers won the competition at the provincial Kuyamis Festival in Cagayan de Oro two years running.",
+      "source": "https://en.wikipedia.org/wiki/Naawan"
+    },
+    "getting_there": {
+      "intro": "Naawan is on the national highway along Iligan Bay, between Initao and Manticao, about 23 km from Iligan City and farther from Cagayan de Oro.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Bulua terminal, Cagayan de Oro",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Westbound buses and vans bound for Iligan leave from the terminal in Bulua; ask to be dropped at Naawan poblacion."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Iligan City",
+          "subtitle": "about 30 to 45 minutes",
+          "detail": "Buses heading toward Cagayan de Oro pass through Naawan on the coastal highway."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Laguindingan Airport",
+          "subtitle": "about 45 minutes",
+          "detail": "Head west on the national highway through Libertad and Initao."
+        }
+      ],
+      "footer": "Habal-habal are the usual way up to the waterfall barangays; agree on the return ride before you start walking."
+    },
+    "local_tip": "Go to the municipal hall in the poblacion first. Staff can line up a guide, and the falls are much easier to find with someone who knows the trails.",
+    "faq": [
+      {
+        "question": "What is Naawan known for?",
+        "answer": "Its waterfalls in the upland barangays, the MSU Naawan marine science campus and its 2008 title as the cleanest town in the Philippines."
+      },
+      {
+        "question": "How do I get to Mambuntan Falls?",
+        "answer": "It is about 1 hour and 40 minutes by car from Cagayan de Oro. Get a guide through the municipal hall, then continue by habal-habal and on foot."
+      },
+      {
+        "question": "Where should I stay when visiting Naawan?",
+        "answer": "Most visitors stay in Iligan City or Cagayan de Oro and do Naawan as a day trip."
+      },
+      {
+        "question": "When is the best time to visit the falls?",
+        "answer": "The drier months from about February to May. Avoid the trails right after heavy rain."
+      }
+    ],
+    "tags": ["Waterfalls", "Iligan Bay", "Day trip", "West coast", "Hiking"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Naawan",
+      "https://www.philatlas.com/mindanao/r10/misamis-oriental/naawan.html",
+      "https://www.philatlas.com/lists/physical/waterfalls-r10.html",
+      "https://aboutcagayandeoro.com/?p=27476",
+      "https://cdoscape.blogspot.com/search/label/Wahig",
+      "https://tribune.net.ph/2025/01/19/naawan-tops-kuyamis-dance-tilt"
+    ]
+  },
+  {
+    "psgc": "104321000",
+    "town": "Opol",
+    "province": "Misamis Oriental",
+    "thin": false,
+    "lede": "Opol is the town just west of Cagayan de Oro, where the city's suburbs give way to beach resorts on Macajalar Bay. It is best known for Seven Seas, a pirate-themed waterpark, and its uplands hold waterfalls, an ostrich farm and a hill with a wide view of the bay.",
+    "summary": [
+      "Opol borders Cagayan de Oro on the west, and the highway to Laguindingan Airport and Iligan runs through it.",
+      "Seven Seas Waterpark in Barangay Barra is not open every day, so check its schedule before going.",
+      "Most waterfalls are in the upland barangays of Malanang, Tingalan and Nangcaon and need a private ride or habal-habal.",
+      "The Rizal monument in the town plaza dates from 1913, which Opol says makes it the oldest in Northern Mindanao.",
+      "The Kabaya Festival, the town's fiesta celebration, runs from late August into early September."
+    ],
+    "why": "Opol gives you a beach day, a waterpark or a waterfall walk without a long drive from Cagayan de Oro. It also sits between the city and Laguindingan Airport, so it fills a free afternoon before a flight.",
+    "when": "Weekdays are calmer at the beach resorts, while weekends and the summer school break draw local crowds. The drier months from about February to May are best for the upland falls.",
+    "where_to_base": "Most travelers stay in Cagayan de Oro and drive over. Opol's beach resorts along the bay also have rooms if you would rather wake up by the water.",
+    "who": "Families with kids, groups after a quick beach or waterpark day near the city, and travelers with a few hours before a flight.",
+    "spots": [
+      {
+        "name": "Seven Seas Waterpark",
+        "type": "park",
+        "desc": "A pirate-themed waterpark in Barangay Barra, billed as the first and largest of its kind in the country. It has slides such as the Cyclone and the Plank Drop, a wave pool, a lazy river, a Pirate's Museum, a garden maze and replica ships at its center.",
+        "tip": "Recent schedules have kept it closed Monday to Wednesday, so confirm the open days and arrive at opening time on weekends.",
+        "photo_query": "Seven Seas Waterpark Opol"
+      },
+      {
+        "name": "Opol beach resorts",
+        "type": "beach",
+        "desc": "Opol's shore on Macajalar Bay is lined with small beach resorts a short drive from the city, among them Apple Tree Resort and Fiana Beach Resort near Seven Seas. Most rent cottages for the day and rooms for the night.",
+        "tip": "Weekday mornings are the quietest; check whether a resort allows outside food before you pack a picnic.",
+        "photo_query": "Opol beach Misamis Oriental"
+      },
+      {
+        "name": "Philippine Ostrich and Crocodile Farm",
+        "type": "farm",
+        "desc": "A farm in Barangay Malanang that began in 1996 with 18 ostriches brought in from Africa and Australia and now keeps hundreds of them, along with crocodiles and peacocks. Visitors walk past the pens, and ostrich eggs and products have been sold on site.",
+        "tip": "Feeding the animals is not allowed without permission, and it is worth calling ahead to confirm opening hours.",
+        "photo_query": "Philippine Ostrich and Crocodile Farm Opol"
+      },
+      {
+        "name": "Rizal Monument",
+        "type": "landmark",
+        "desc": "A monument to Jose Rizal raised by Opol's citizens in 1913, older than the ones in Mambajao (1914) and Cagayan de Oro (1918), which the town believes makes it the oldest in Northern Mindanao. It was moved from beside the municipal kiosk to the public plaza and rededicated on its centennial, November 8, 2013.",
+        "tip": "Find it in the poblacion plaza in front of Opol Community College, between the Catholic church and the Iglesia Filipina Independiente church.",
+        "photo_query": "Rizal Monument Opol Misamis Oriental"
+      },
+      {
+        "name": "Malaoro Hill",
+        "type": "viewpoint",
+        "desc": "A hill with a panoramic view of Macajalar Bay, Cagayan de Oro and parts of the province. Residents call it the Mysterious Hill because of stories of a horse seen at night, said to date from the Japanese occupation, and the town sees it as a site for Holy Week activities.",
+        "tip": "Go late in the afternoon so you can watch the city lights come on across the bay.",
+        "photo_query": "Malaoro Hill Opol"
+      },
+      {
+        "name": "Malanang waterfalls (Pusod, Nahulugan and Abaga Falls)",
+        "type": "waterfall",
+        "desc": "Barangay Malanang holds several of Opol's falls. Pusod Falls is a long run of five or six small falls and pools where you can swim, Nahulugan Falls is the one the barangay is proudest of, and Abaga Falls sits in quiet forest.",
+        "tip": "Coordinate with the Malanang barangay hall for a guide, and stay off the trails after heavy rain.",
+        "photo_query": "Pusod Falls Malanang Opol"
+      },
+      {
+        "name": "Ambaka Falls",
+        "type": "waterfall",
+        "desc": "A recently opened waterfall in Barangay Tingalan that the town describes as easy for the public to reach. It is a good choice if you want a waterfall without a long trek.",
+        "tip": "Ask the Opol tourism office for current access before driving up.",
+        "photo_query": "Ambaka Falls Tingalan Opol"
+      },
+      {
+        "name": "Old Ruined Church, Bonbon",
+        "type": "heritage",
+        "desc": "The remains of an older church standing beside the new Catholic church in Barangay Bonbon, the part of Opol first farmed by settlers from Bohol. The town tourism office promotes it for educational visits and photos, though it has not been formally declared a heritage site.",
+        "tip": "Ask at the Bonbon barangay hall if you would like someone to explain the site.",
+        "photo_query": "Old ruined church Bonbon Opol"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Opol Spanish-style sardines",
+        "desc": "Bottled sardines in the Spanish style, the product Opol has presented as its one-town, one-product item at provincial trade fairs.",
+        "where": "Ask in town or look for it at provincial product fairs in Cagayan de Oro"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Kabaya Festival",
+        "when": "Late August to early September",
+        "desc": "Opol's fiesta celebration in honor of its patroness, the Birhen sa Kalipay (Our Lady of Joy), with a street dancing competition, barangay booths, the Miss Opol pageant and nightly shows."
+      }
+    ],
+    "history": {
+      "heading": "Named after the white gourd",
+      "body": "The Higaonon were the first people here. Later a group of Visayans from Bohol, led by a datu, settled in what is now Barangay Bonbon and grew opo, the white gourd. Buyers from nearby villages came for the crop, the place took its name, and a slip of the tongue over time turned opo into Opol.\n\nOpol was part of Cagayan until Republic Act No. 524, approved on June 15, 1950, made the barrios of Opol, Igpit and Lower Iponan a separate town. Long before that, in 1913, its citizens had already raised a monument to Jose Rizal, which still stands in the plaza.",
+      "source": "https://en.wikipedia.org/wiki/Opol"
+    },
+    "getting_there": {
+      "intro": "Opol is right next to Cagayan de Oro on the west, along the national highway to Laguindingan Airport and Iligan.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By taxi or Grab from Cagayan de Oro",
+          "subtitle": "about 20 to 40 minutes",
+          "detail": "Seven Seas and the beach resorts in Barra are off the Opol-Bulua diversion road; time depends on city traffic."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney or bus from Bulua",
+          "subtitle": "about 30 minutes to 1 hour",
+          "detail": "Westbound jeepneys and buses bound for Opol, Laguindingan or Iligan pass through the poblacion."
+        },
+        {
+          "icon": "plane",
+          "title": "From Laguindingan Airport",
+          "subtitle": "about 30 to 45 minutes by car",
+          "detail": "Opol lies on the way from the airport to the city, so a taxi or shuttle can drop you before reaching downtown."
+        }
+      ],
+      "footer": "Tricycles handle short rides around the poblacion; for the upland falls in Malanang and Tingalan, hire a habal-habal or a car for the day."
+    },
+    "local_tip": "With a late flight out of Laguindingan, spend the last afternoon at an Opol beach resort instead of waiting at the airport. The town is already on the way there.",
+    "faq": [
+      {
+        "question": "Is Seven Seas Waterpark in Cagayan de Oro?",
+        "answer": "No, it is in Barangay Barra, Opol, a few minutes west of the city. Check the schedule first, since it has been closed early in the week."
+      },
+      {
+        "question": "What can kids do in Opol?",
+        "answer": "The waterpark, the ostrich and crocodile farm in Malanang and a day at a beach resort are the usual picks for families."
+      },
+      {
+        "question": "Are there waterfalls in Opol?",
+        "answer": "Yes. Pusod, Nahulugan and Abaga Falls are in Barangay Malanang, Ambaka Falls is in Tingalan and Sikyop Falls is in Nangcaon. Coordinate with the barangay halls for guides."
+      },
+      {
+        "question": "When is the Opol fiesta?",
+        "answer": "The Kabaya Festival runs from late August into early September, in honor of the Birhen sa Kalipay."
+      }
+    ],
+    "tags": ["Waterpark", "Beach resorts", "Waterfalls", "Near the city", "Families"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Opol",
+      "https://opolmisor.gov.ph/",
+      "https://opolmisor.gov.ph/tourist_spot/rizal-monument/",
+      "https://opolmisor.gov.ph/tourist_spot/malaoro-hill/",
+      "https://opolmisor.gov.ph/tourist_spot/pusod-falls/",
+      "https://opolmisor.gov.ph/tourist_spot/nahulugan-falls/",
+      "https://opolmisor.gov.ph/tourist_spot/old-ruined-church/",
+      "https://opolmisor.gov.ph/2023/09/14/gugma-ug-seguridad-maoy-prioridad-ni-mayor-jayfrancis-bago-atol-sa-kasaulugan-sa-kabaya-festival-2023/",
+      "https://www.klook.com/activity/53641-seven-seas-waterpark-ticket-cagayan-de-oro/",
+      "https://tribune.net.ph/2025/11/10/tsada-the-extreme-water-adventures-of-cdo-and-misamis-oriental",
+      "https://www.sunstar.com.ph/cagayan-de-oro/lifestyle/exploremisor-travel-destinations-in-misamis-oriental",
+      "https://aboutcagayandeoro.com/?p=10165",
+      "https://www.projectlupad.com/white-sand-beach-at-fiana-beach-resort-in-opol-misamis-oriental",
+      "https://www.sunstar.com.ph/more-articles/salo-tabo-opens-at-capitol-grounds"
+    ]
+  },
+  {
+    "psgc": "104322000",
+    "town": "Salay",
+    "province": "Misamis Oriental",
+    "thin": true,
+    "lede": "Salay is a coastal town on the eastern highway of Misamis Oriental, on the way from Cagayan de Oro to Balingoan port. It is known across the country for its handmade paper, and its upland barangay of Matampa has a pine grove locals call Little Baguio.",
+    "summary": [
+      "Salay is on the coastal highway east of Cagayan de Oro, between Lagonglong and Binuangan, about 1 to 1.5 hours by bus.",
+      "Matampa Pines Park is about 8 km uphill from the national highway, around 15 minutes by car on a concrete road.",
+      "Salay's handmade paper is made from cogon grass, abaca, pineapple leaves, salago bark and banana fiber.",
+      "Lanzones is one of the town's main crops.",
+      "The town feast and the Kasilay Festival fall on May 1."
+    ],
+    "why": "Salay is worth a stop for anyone interested in Filipino crafts, since its paper industry has run since the late 1980s and still employs local artisans. The pine grove in Matampa is an easy detour for a picnic or a night in a tent.",
+    "when": "Come around May 1 for the Kasilay Festival and the town feast, or in the drier months from about February to May for the pine park.",
+    "where_to_base": "Lodging in town is limited, so most people stay in Cagayan de Oro or continue to Camiguin. Campers can pitch their own tents at Matampa Pines Park.",
+    "who": "Craft lovers, campers and road trippers heading east toward Balingoan port.",
+    "spots": [
+      {
+        "name": "Matampa Pines Park",
+        "type": "park",
+        "desc": "A grove of pine trees in upland Barangay Matampa that earned the nickname Little Baguio for its shade and cool air. People come to picnic and camp under the trees, and an eco-tourism park has been set up beside the grove.",
+        "tip": "Search for Matampa Pine Trees Park in Waze or Google Maps; it is about 8.4 km from the national highway, and campers bring their own tents.",
+        "photo_query": "Matampa Pines Park Salay Misamis Oriental"
+      },
+      {
+        "name": "Salay Handmade Products Industries",
+        "type": "other",
+        "desc": "The papermaking enterprise behind Salay's reputation, started in 1987 under the People's Economic Council and incorporated in 1990 as Salay Handmade Paper Industries. Artisans turn local fibers into paper, greeting cards, journals and calendars, much of it for export.",
+        "tip": "Visits are not run as a regular tour, so contact the company ahead if you want to buy products or see papermaking in town.",
+        "photo_query": "Salay handmade paper Misamis Oriental"
+      },
+      {
+        "name": "St. Joseph Parish Church",
+        "type": "church",
+        "desc": "Salay's Catholic parish church, dedicated to St. Joseph, under the Archdiocese of Cagayan de Oro. The town keeps its official feast on May 1, while an older March feast is still celebrated.",
+        "tip": "Stop by in the poblacion on your way to or from Balingoan port.",
+        "photo_query": "St. Joseph Parish Church Salay Misamis Oriental"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Lanzones",
+        "desc": "The small, sweet-sour fruit is one of Salay's main crops and a major source of income for farming families here.",
+        "where": "Public market in the poblacion when the fruit is in season"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Kasilay Festival",
+        "when": "May 1",
+        "desc": "Salay's town festival, held on the official feast day together with the fiesta celebrations."
+      }
+    ],
+    "history": {
+      "heading": "Paper from a farm weed",
+      "body": "Salay became a municipality on January 1, 1920, under Executive Order No. 94 of 1919. The census of 1903 already counted about 3,400 people here, living mostly off fishing and farming.\n\nIn 1987 the People's Economic Council started a jobs project that made paper from cogon, a grass that crowds out farm crops. The papermakers incorporated in 1990 as Salay Handmade Paper Industries and renamed the company Salay Handmade Products Industries in 2015 as its range grew. Its paper, often compared to Japanese washi, uses indigenous fibers such as abaca, pineapple leaves, salago bark and banana fiber.",
+      "source": "https://en.wikipedia.org/wiki/Salay,_Misamis_Oriental"
+    },
+    "getting_there": {
+      "intro": "Salay is on the coastal highway east of Cagayan de Oro, a short ride past Balingasag and Lagonglong and before Balingoan port.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Agora terminal, Cagayan de Oro",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Take a bus bound for Balingoan, Gingoog or Butuan from the Agora (Eastbound) terminal and get off at Salay poblacion."
+        },
+        {
+          "icon": "car",
+          "title": "By car to Matampa",
+          "subtitle": "about 15 minutes from the highway",
+          "detail": "Coming from Cagayan de Oro, look for the JP Poultry Dressing Plant on your left, then take the road to Barangay Matampa proper; the park is on your right."
+        }
+      ],
+      "footer": "Tricycles run around the poblacion; without a car, hire a habal-habal from the highway to Matampa."
+    },
+    "local_tip": "Bring a light jacket if you plan to camp at Matampa. The pine grove is cooler than the coast once the sun goes down.",
+    "faq": [
+      {
+        "question": "What is Salay known for?",
+        "answer": "Handmade paper made from cogon grass, abaca and other local fibers, plus lanzones and the Matampa pine grove."
+      },
+      {
+        "question": "Can you camp at Matampa Pines Park?",
+        "answer": "Yes. Visitors bring their own tents and pay a small camping fee to the park."
+      },
+      {
+        "question": "How far is Salay from Cagayan de Oro?",
+        "answer": "About 1 to 1.5 hours by bus on the eastern coastal highway toward Balingoan."
+      },
+      {
+        "question": "When is the Salay fiesta?",
+        "answer": "May 1, which is also the day of the Kasilay Festival. An older March feast is also observed."
+      }
+    ],
+    "tags": ["Handmade paper", "Pine park", "Camping", "Lanzones", "Eastern coast"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Salay,_Misamis_Oriental",
+      "https://www.philatlas.com/mindanao/r10/misamis-oriental/salay.html",
+      "https://www.tenthousandvillages.com/salay",
+      "https://whatalife.ph/?p=9800",
+      "https://vismin.ph/?p=2609",
+      "https://davaoplus.blogspot.com/2024/09/matampa-eco-tourism-park-and-pines.html",
+      "https://gcatholic.org/churches/local/caga0-n"
+    ]
+  },
+  {
+    "psgc": "104323000",
+    "town": "Sugbongcogon",
+    "province": "Misamis Oriental",
+    "thin": false,
+    "lede": "Sugbongcogon is one of the smallest towns in Misamis Oriental, a coastal municipality a few kilometers before Balingoan port. Locally called the summer capital of the province, it has a town-run zoo and garden, a white-sand beach with an underwater spring and a 1918 ancestral house.",
+    "summary": [
+      "Sugbongcogon covers only about 26 km² and has around 11,000 people, just south of Kinoguitan and Balingoan.",
+      "Mantianak Botanical Garden and Zoological Park in the poblacion was opened by the municipal government in 2006.",
+      "Alibuag Beach Resort has fine white sand and a spring that wells up in the sea.",
+      "Mimbuaya Falls is about 15 minutes away by tricycle.",
+      "Balingoan port, for ferries to Camiguin, is about 8 km away."
+    ],
+    "why": "Sugbongcogon fits a small zoo, a beach and a waterfall into a town you can cross in minutes, which makes it an easy stop before or after the Camiguin ferry. Families with kids get the most out of it.",
+    "when": "Come in the drier months from about February to May for beach days. The town marks its charter anniversary on June 22.",
+    "where_to_base": "Mantianak park has rooms for overnight guests, and Alibuag Beach Resort is another option. Otherwise stay near Balingoan port or in Cagayan de Oro.",
+    "who": "Families with children, beachgoers and travelers on their way to or from Camiguin.",
+    "spots": [
+      {
+        "name": "Mantianak Botanical Garden and Zoological Park",
+        "type": "park",
+        "desc": "A park in Barangay Poblacion opened by the municipal government in 2006, with tigers, monkeys, deer, a crocodile and many kinds of birds, plus a butterfly garden. It has a canteen, a children's play area and rooms. The name comes from a local legend of a mother crying for her lost child, from the days when this was a forest people avoided.",
+        "tip": "Pair it with an afternoon at Alibuag Beach, and ask at the gate about current opening hours.",
+        "photo_query": "Mantianak Park Sugbongcogon"
+      },
+      {
+        "name": "Alibuag Beach Resort",
+        "type": "beach",
+        "desc": "A beach resort known for fine white sand, clear water and an underwater spring, alibuag in the local word, with smaller springs along the shoreline. It is a favorite spot for sunrise and sunset photos.",
+        "tip": "Come early for sunrise or stay until sunset, the two times most visitors plan around.",
+        "photo_query": "Alibuag Beach Sugbongcogon"
+      },
+      {
+        "name": "Mimbuaya Falls",
+        "type": "waterfall",
+        "desc": "A small waterfall about 15 minutes by tricycle from the poblacion, named in local lore after a white buaya, or crocodile. Residents have long come here to swim.",
+        "tip": "Hire a tricycle from the poblacion and agree on a waiting time for the ride back.",
+        "photo_query": "Mimbuaya Falls Sugbongcogon"
+      },
+      {
+        "name": "Lagbas Ancestral House",
+        "type": "heritage",
+        "desc": "A house in Barangay Poblacion built in 1918 by Benedicto Lagbas, the founder of Sugbongcogon, and still standing more than a century later. It sheltered residents during World War II and later served as a temporary school.",
+        "tip": "Look from the street and ask permission before stepping onto the property.",
+        "photo_query": "Lagbas Ancestral House Sugbongcogon"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Sugbongcogon Charter Day",
+        "when": "June 22",
+        "desc": "The anniversary of the town's creation as a separate municipality on June 22, 1963, under Republic Act No. 3633."
+      }
+    ],
+    "history": {
+      "heading": "Settlers from Sugbu and fields of cogon",
+      "body": "Local accounts say the name joins Sugbu, the old name of Cebu where early settlers came from, with the cogon grass that covered the land. Benedicto Lagbas, remembered as the town's founder, built his house in the poblacion in 1918, and it later sheltered families during World War II.\n\nSugbongcogon became a separate municipality on June 22, 1963, under Republic Act No. 3633. It remains one of the smallest towns in the province by land area and calls itself the cleanest and greenest municipality of Misamis Oriental.",
+      "source": "https://en.wikipedia.org/wiki/Sugbongcogon"
+    },
+    "getting_there": {
+      "intro": "Sugbongcogon is on the coastal highway east of Cagayan de Oro, about 8 km before Balingoan port.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Agora terminal, Cagayan de Oro",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Buses and vans bound for Balingoan or Butuan leave from the Agora (Eastbound) terminal and pass through town; ask to stop at the poblacion."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry from Camiguin",
+          "subtitle": "about 1 to 1.5 hours to Balingoan",
+          "detail": "Ferries from Benoni in Mahinog dock at Balingoan; from the port, take a westbound bus, jeepney or tricycle a few kilometers to Sugbongcogon."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion, the beach and the falls."
+    },
+    "local_tip": "If you are catching a ferry to Camiguin, spend the morning at Mantianak and the beach and cross in the early afternoon. The last trips from Balingoan leave around mid-afternoon.",
+    "faq": [
+      {
+        "question": "What is there to do in Sugbongcogon?",
+        "answer": "See the animals and gardens at Mantianak park, swim at Alibuag Beach, visit Mimbuaya Falls and look at the 1918 Lagbas Ancestral House."
+      },
+      {
+        "question": "Is Sugbongcogon near the ferry to Camiguin?",
+        "answer": "Yes. Balingoan port is about 8 km away, with ferries to Benoni in Camiguin."
+      },
+      {
+        "question": "Is Sugbongcogon good for kids?",
+        "answer": "Yes. Mantianak has animals, a butterfly garden and a children's play area, and the beach is close by."
+      },
+      {
+        "question": "Why is Sugbongcogon called the summer capital of Misamis Oriental?",
+        "answer": "The town is locally recognized by that name for its beaches and highlands, which it relies on for tourism."
+      }
+    ],
+    "tags": ["Mini zoo", "White beach", "Waterfall", "Heritage house", "Near Balingoan"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sugbongcogon",
+      "https://philatlas.com/mindanao/r10/misamis-oriental/sugbongcogon.html",
+      "https://www.sunstar.com.ph/cagayan-de-oro/lifestyle/exploremisor-travel-destinations-in-misamis-oriental",
+      "https://isaganigallardo.blogspot.com/2011/07/mantianak-sugbongcogons-pride.html",
+      "https://mirror.pia.gov.ph/news/2021/07/31/sugbongcogon-eyes-resilient-tourism-in-new-normal"
+    ]
+  },
+  {
+    "psgc": "104324000",
+    "town": "Tagoloan",
+    "province": "Misamis Oriental",
+    "thin": true,
+    "lede": "Tagoloan is a fast-growing town about 19 km east of Cagayan de Oro, where the Tagoloan River meets Macajalar Bay. Today it is mostly industrial and residential, and its parish church and the river are the main things a visitor sees.",
+    "summary": [
+      "Tagoloan is about 19 km from Cagayan de Oro on the eastern highway, roughly 30 minutes to an hour depending on traffic.",
+      "The Tagoloan River runs beside the poblacion and is one of the larger river systems in the country.",
+      "Industry such as the Mindanao Container Port in Casinglot has replaced much of the old farmland along the coast.",
+      "The parish fiesta for Our Lady of Candelaria falls on February 2.",
+      "The town began as one of five Recollect mission stations around Cagayan in 1674."
+    ],
+    "why": "Tagoloan is a short stop rather than a destination: a look at the riverside poblacion and its church on the way east to Jasaan, Balingasag or Camiguin. History fans will like that its mission roots go back to 1674.",
+    "when": "Any time of year works for a short stop, and February 2 brings the parish fiesta for Our Lady of Candelaria.",
+    "where_to_base": "Stay in Cagayan de Oro, which is close enough for a short visit on the way east.",
+    "who": "Travelers passing through on the eastern coastal road and anyone curious about the area's mission history.",
+    "spots": [
+      {
+        "name": "Nuestra Señora de la Candelaria Parish Church",
+        "type": "church",
+        "desc": "The town's Catholic parish, dedicated to Our Lady of Candelaria, faces Tagoloan Plaza beside St. Mary's Academy. Its feast on February 2 is the town fiesta.",
+        "tip": "Combine it with a walk around the plaza; the church is a short tricycle ride from the highway.",
+        "photo_query": "Nuestra Senora de la Candelaria Parish Church Tagoloan"
+      },
+      {
+        "name": "Tagoloan River",
+        "type": "river",
+        "desc": "The river that runs beside Barangay Poblacion and empties into Macajalar Bay, listed as the 13th largest river system in the Philippines. It comes down from the Bukidnon highlands and gives the poblacion its riverside setting.",
+        "tip": "Look at it from the riverside near the poblacion, and stay out of the water after heavy rain, when the current is strong.",
+        "photo_query": "Tagoloan River Misamis Oriental"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Fiesta of Our Lady of Candelaria",
+        "when": "February 2",
+        "desc": "The parish and town fiesta for Nuestra Señora de la Candelaria, with Masses at the church facing the plaza."
+      }
+    ],
+    "history": {
+      "heading": "A 17th-century mission on the river",
+      "body": "Tagoloan was one of five visitas, or mission stations, that Recollect missionaries set up around Cagaiang, the old name of Cagayan de Oro, in 1674. Under Act No. 951 of 1903, which cut the number of towns in the old province of Misamis, the territories of Santa Ana and Agusan were joined to Tagoloan.\n\nWhen Cagayan became a city in 1950, the barrios of Agusan, Alae and Bogo were transferred to it. In recent decades the town has changed quickly, as industry and housing replaced much of the farmland that grew corn, coconut, mango and rice.",
+      "source": "https://en.wikipedia.org/wiki/Tagoloan,_Misamis_Oriental"
+    },
+    "getting_there": {
+      "intro": "Tagoloan is about 19 km east of Cagayan de Oro on the national highway to Butuan.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney or bus from Cagayan de Oro",
+          "subtitle": "about 30 minutes to 1 hour",
+          "detail": "Jeepneys and buses heading east from the Agora terminal pass through Tagoloan; ask to get off at the poblacion."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Laguindingan Airport",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Cross Cagayan de Oro and continue east on the national highway."
+        }
+      ],
+      "footer": "Tricycles run between the highway and the poblacion."
+    },
+    "local_tip": "Keep going east to Jasaan, where the old barn-style Immaculate Conception church and the boat ride to Agutayan Island make a fuller half day than Tagoloan alone.",
+    "faq": [
+      {
+        "question": "How far is Tagoloan from Cagayan de Oro?",
+        "answer": "About 19 km, roughly 30 minutes to an hour by jeepney or bus depending on traffic."
+      },
+      {
+        "question": "What is there to see in Tagoloan?",
+        "answer": "The Candelaria parish church and plaza and the Tagoloan River. Most visitors stop briefly on the way east."
+      },
+      {
+        "question": "When is the Tagoloan fiesta?",
+        "answer": "February 2, the feast of Our Lady of Candelaria."
+      }
+    ],
+    "tags": ["Church", "River", "Mission history", "Short stop", "Near the city"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tagoloan,_Misamis_Oriental",
+      "https://gcatholic.org/churches/asia-east/59423",
+      "https://lifestyle.inquirer.net/?p=165250",
+      "https://www.lakwatsero.com/spots/agutayan-island-jasaan-misamis-oriental/"
+    ]
+  },
+  {
+    "psgc": "104325000",
+    "town": "Talisayan",
+    "province": "Misamis Oriental",
+    "thin": false,
+    "lede": "Talisayan is a coastal town on Gingoog Bay, just east of Balingoan port and across the water from Camiguin. It has a quiet white-sand beach in Barangay Calamcam, reef diving off Sipaka Point and a history tied to the whale sharks that pass along this coast.",
+    "summary": [
+      "Talisayan is about 4 km east of Balingoan port and about 2 hours by bus from Cagayan de Oro.",
+      "Calamcam White Beach is open to the public but has few facilities, so bring food and water.",
+      "The province counts Talisayan among its established dive areas; Sipaka Point is a reef dive for experienced divers.",
+      "Whale sharks were hunted here until a 1998 ban, and they still pass this coast, but regular watching tours are not confirmed.",
+      "The parish fiesta of Our Lady of Mount Carmel falls on July 16."
+    ],
+    "why": "Talisayan is a quiet beach and dive stop close to the Camiguin ferry, and few people visit its beach. The story of its whale sharks, once hunted and now protected, adds weight to any time on the water.",
+    "when": "The drier months from about March to May give the calmest water for the beach and diving, and researchers found whale sharks here in March and April. July 16 brings the parish fiesta.",
+    "where_to_base": "A few places near Calamcam beach rent cottages and simple overnight rooms, or you can bring a tent. For more choice, stay near Balingoan port or on Camiguin.",
+    "who": "Divers, beach campers and travelers who want a quiet coastal stop before or after Camiguin.",
+    "spots": [
+      {
+        "name": "Calamcam White Beach",
+        "type": "beach",
+        "desc": "A long-loved white-sand beach in Barangay Calamcam, open to the public and usually quiet. Trees shade the shore, so people spread out blankets, swim and stay into the afternoon, and a few nearby places rent cottages or rooms.",
+        "tip": "Bring your own food, water and toiletries, since facilities are basic, and a tent if you plan to stay the night.",
+        "photo_query": "Calamcam White Beach Talisayan"
+      },
+      {
+        "name": "Sipaka Point",
+        "type": "dive site",
+        "desc": "A reef headland dive off Talisayan reaching about 24 meters, with coral and nudibranchs. Currents can be tricky, so it suits intermediate and advanced divers.",
+        "tip": "Arrange dives through a dive center on this stretch of coast, such as in Mantangale in nearby Balingoan, and ask about conditions first.",
+        "photo_query": "Sipaka Point Talisayan Misamis Oriental"
+      },
+      {
+        "name": "Our Lady of Mount Carmel Parish Church",
+        "type": "church",
+        "desc": "Talisayan's Catholic parish, established in 1888 during the late Spanish period and now under the Archdiocese of Cagayan de Oro. Its fiesta falls on July 16, the feast of Our Lady of Mount Carmel.",
+        "tip": "Drop by on the way between Balingoan and Medina; the church is in the poblacion.",
+        "photo_query": "Our Lady of Mount Carmel Parish Talisayan Misamis Oriental"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Fiesta of Our Lady of Mount Carmel",
+        "when": "July 16",
+        "desc": "The parish fiesta of Talisayan, held on the feast of Our Lady of Mount Carmel."
+      }
+    ],
+    "history": {
+      "heading": "From whale shark hunting to protection",
+      "body": "Talisayan dates its founding to 1864, and its Mount Carmel parish was established in 1888. Early in the American period it briefly took in Gingoog under Act No. 951, until Act No. 1618 of 1907 reorganized the towns.\n\nFor years fishermen at Guiwanon in Talisayan hunted whale sharks for their fins; at least 386 were landed there between 1993 and 1997, and a ban on catching them took effect in 1998. Researchers who surveyed the coast in March and April 2016 still identified whale sharks off Talisayan, and the town has since looked at regulated whale shark watching with strict limits on contact.",
+      "source": "https://www.rufford.org/projects/gonzalo-araujo/whale-sharks-of-northern-mindanao-hunters-to-spotters/"
+    },
+    "getting_there": {
+      "intro": "Talisayan is on the coastal highway about 4 km east of Balingoan port, roughly 2 hours by bus from Cagayan de Oro and nearly 3 hours from Butuan.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Agora terminal, Cagayan de Oro",
+          "subtitle": "about 2 hours",
+          "detail": "Take a bus bound for Gingoog or Butuan from the Agora (Eastbound) terminal and get off at Talisayan poblacion."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry from Camiguin",
+          "subtitle": "about 1 to 1.5 hours to Balingoan",
+          "detail": "Ferries from Benoni in Mahinog dock at Balingoan; Talisayan is a short tricycle or bus ride east of the port."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Butuan",
+          "subtitle": "nearly 3 hours",
+          "detail": "Westbound buses toward Cagayan de Oro pass through Gingoog, Medina and then Talisayan."
+        }
+      ],
+      "footer": "Tricycles and habal-habal take you from the highway to Calamcam and the other coastal barangays."
+    },
+    "local_tip": "If a whale shark comes near your boat, keep your distance and do not touch it. They are protected, and the town has worked on rules limiting how close people may get.",
+    "faq": [
+      {
+        "question": "Can you see whale sharks in Talisayan?",
+        "answer": "Whale sharks pass this coast, and researchers identified several here in March and April 2016, but regular watching tours are not confirmed. Ask at the municipal hall about current arrangements."
+      },
+      {
+        "question": "What should I bring to Calamcam White Beach?",
+        "answer": "Food, water and toiletries, since the beach has few facilities. A tent works if you want to stay the night."
+      },
+      {
+        "question": "How far is Talisayan from Balingoan port?",
+        "answer": "About 4 km east, a few minutes by tricycle or bus."
+      },
+      {
+        "question": "Is there diving in Talisayan?",
+        "answer": "Yes. The province counts Talisayan among its established dive areas, and Sipaka Point is a reef dive for intermediate to advanced divers."
+      }
+    ],
+    "tags": ["White beach", "Diving", "Whale sharks", "Near Camiguin ferry", "Gingoog Bay"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Talisayan,_Misamis_Oriental",
+      "https://www.philatlas.com/mindanao/r10/misamis-oriental/talisayan.html",
+      "https://www.sunstar.com.ph/more-articles/calamcam-white-sand-beach-",
+      "https://www.rufford.org/projects/gonzalo-araujo/whale-sharks-of-northern-mindanao-hunters-to-spotters/",
+      "https://ani.seafdec.org.ph/handle/20.500.12174/815",
+      "https://www.parishph.com/2022/02/our-lady-of-mount-carmel-parish.html",
+      "https://gcatholic.org/churches/asia-east/59439",
+      "https://diveplannerpro.com/spots/ph/philippines/philippines-sipaka-point",
+      "https://tribune.net.ph/2026/11/13/new-dive-destination-launched"
+    ]
+  },
+  {
+    "psgc": "104326000",
+    "town": "Villanueva",
+    "province": "Misamis Oriental",
+    "thin": true,
+    "lede": "Villanueva is an industrial town on Macajalar Bay, about 18 km east of Cagayan de Oro, where large plants line the coast. For visitors it is mostly a place to pass through, with a parish church that celebrates Our Lady of Guadalupe every December.",
+    "summary": [
+      "Villanueva lies between Tagoloan and Jasaan on the eastern highway, about 45 minutes to an hour from Cagayan de Oro.",
+      "Large plants, among them Philippine Sinter Corporation and STEAG State Power, drive the local economy.",
+      "The parish feast of Our Lady of Guadalupe is on December 12.",
+      "The place was first called Bongloy, after three large Bongloy trees that stood where the church and plaza are now.",
+      "Jasaan, with its old barn-style church and Agutayan Island, is a short ride north."
+    ],
+    "why": "There is little to see in Villanueva itself, but it sits on the eastern drive from Cagayan de Oro, and the December fiesta gives a good look at town life. Treat it as a stop between Tagoloan and Jasaan.",
+    "when": "Come on December 12 for the Guadalupe fiesta, or around June 16 for Araw ng Villanueva.",
+    "where_to_base": "Stay in Cagayan de Oro, less than an hour away.",
+    "who": "Road trippers on the eastern coast and travelers with family ties to the town.",
+    "spots": [
+      {
+        "name": "Our Lady of Guadalupe Parish Church",
+        "type": "church",
+        "desc": "Villanueva's Catholic parish church in the poblacion, dedicated to Our Lady of Guadalupe and part of the Archdiocese of Cagayan de Oro. The church and plaza stand where, by local account, the three Bongloy trees that gave the place its old name once grew.",
+        "tip": "Visit on December 12 for the fiesta Masses, or on a weekday when the church is quiet.",
+        "photo_query": "Villanueva Church Misamis Oriental"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Feast of Our Lady of Guadalupe",
+        "when": "December 12",
+        "desc": "The town fiesta in honor of its patroness. In 2015 Villanueva also held its first Bongloy Festival, named after the trees of its old name."
+      },
+      {
+        "name": "Araw ng Villanueva",
+        "when": "June 16",
+        "desc": "The founding anniversary, marking the town's creation as a municipality in 1962."
+      }
+    ],
+    "history": {
+      "heading": "Bongloy before Villanueva",
+      "body": "Before the Spanish period the native Magahat people called the place Bongloy, after three large Bongloy trees where the church and plaza now stand. By the town's own account it was later renamed for a Captain Villanueva, brought to the area by Father Gregorio Parache. The early settlement and its first church stood at Daanglungsod, now the Aplaya area of Jasaan.\n\nVillanueva became a municipality on June 16, 1962. Farming was the mainstay for generations, but heavy industry on the coast, from sinter and power plants to food and beverage factories, now brings in much of the town's income.",
+      "source": "https://en.wikipedia.org/wiki/Villanueva,_Misamis_Oriental"
+    },
+    "getting_there": {
+      "intro": "Villanueva is on the national highway roughly 18 km east of Cagayan de Oro, between Tagoloan and Jasaan.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney or bus from Cagayan de Oro",
+          "subtitle": "about 45 minutes to 1 hour",
+          "detail": "Eastbound jeepneys and buses from the Agora terminal toward Jasaan, Balingasag and Butuan pass through the poblacion."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Laguindingan Airport",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Cross Cagayan de Oro and continue east past Tagoloan."
+        }
+      ],
+      "footer": "Tricycles cover short rides from the highway to the poblacion."
+    },
+    "local_tip": "Continue a short ride north to Jasaan, where the old barn-style church and the boat ride to Agutayan Island make a better half day than Villanueva alone.",
+    "faq": [
+      {
+        "question": "Is Villanueva worth visiting?",
+        "answer": "Only as a short stop. Its parish church and December fiesta are the main draws, and neighboring Jasaan has more for visitors."
+      },
+      {
+        "question": "When is the Villanueva fiesta?",
+        "answer": "December 12, the feast of Our Lady of Guadalupe."
+      },
+      {
+        "question": "How do I get to Villanueva from Cagayan de Oro?",
+        "answer": "Take an eastbound jeepney or bus from the Agora terminal; the ride takes about 45 minutes to an hour."
+      }
+    ],
+    "tags": ["Church", "Fiesta", "Eastern coast", "Short stop"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Villanueva,_Misamis_Oriental",
+      "https://www.philatlas.com/mindanao/r10/misamis-oriental/villanueva.html",
+      "https://gcatholic.org/churches/asia-east/59425",
+      "https://www.catholicchurchtimes.com/church/17af3631-7026-4484-b43e-a53e877df1d5",
+      "https://commons.wikimedia.org/wiki/Category:Villanueva,_Misamis_Oriental",
+      "https://lifestyle.inquirer.net/?p=165250",
+      "https://www.lakwatsero.com/spots/agutayan-island-jasaan-misamis-oriental/"
+    ]
+  },
+  {
+    "type": "province",
+    "province": "Misamis Oriental",
+    "lede": "Misamis Oriental wraps around Macajalar Bay and Gingoog Bay on the north coast of Mindanao, with Cagayan de Oro as its capital and gateway. Most trips pair whitewater rafting and city food in Cagayan de Oro with a drive along the coast, east toward the Camiguin ferry and the dive sites of Talisayan and Medina, or west toward Opol and Initao.",
+    "summary": [
+      "Fly into Laguindingan Airport, about 46 km west of Cagayan de Oro; shuttles and taxis reach the city in about an hour.",
+      "Rafting on the Cagayan de Oro River runs all year, with the bigger rapids around September and October.",
+      "East of the city, the coastal highway passes Jasaan, Balingasag, Balingoan (ferries to Camiguin), Talisayan and Medina before Gingoog City.",
+      "West of the city, the road runs through Opol, El Salvador, Alubijid, Laguindingan, Initao and Lugait toward Iligan.",
+      "Dahilayan in Bukidnon, with its ziplines and cool upland air, is the usual side trip, about 1 to 1.5 hours from the city by car."
+    ],
+    "why": "Rafting, forest parks, heritage towns, dive sites and the ferry to Camiguin all sit within a few hours of one city. Buses run often along both coasts, so the province works well for independent travelers.",
+    "when": "The drier months from December to May are the easiest, with April usually the driest and July the wettest. Rafting runs year-round; January brings the province-wide Kuyamis Festival, and Cagayan de Oro's Higalaay Festival peaks on August 28.",
+    "where_to_base": "Stay in Cagayan de Oro for rafting, city sights and day trips to Bukidnon and the nearer coastal towns. For the far east, sleep in Gingoog or at a dive resort in Balingoan or Medina, or cross to Camiguin; near the airport, Laguindingan and Alubijid have newer inns.",
+    "who": "First-time visitors to Mindanao, adventure seekers, divers and families who want one city base with plenty of day trips.",
+    "history": {
+      "heading": "From Misamis to Misamis Oriental",
+      "body": "Misamis was governed as part of Cebu until 1818, when it became a province of its own, and Cagayan de Misamis was made its permanent capital in 1872. Because its two halves did not share a border, a 1929 act of the Philippine Legislature split it into Misamis Oriental and Misamis Occidental.\n\nThe province today has 23 towns and two component cities, El Salvador and Gingoog, while Cagayan de Oro is a highly urbanized city run on its own. Each January the Kuyamis Festival marks the founding anniversary. It is named after the kuyamis, a small, sweet, golden coconut that grows across the province, and some say the name Misamis itself comes from that word.",
+      "source": "https://en.wikipedia.org/wiki/Misamis_Oriental"
+    },
+    "getting_there": {
+      "intro": "Laguindingan Airport, west of Cagayan de Oro, is the main gateway, with flights from Manila, Cebu, Davao and Iloilo; ferries from the Visayas and Manila dock at Macabalan port in the city.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "By plane to Laguindingan Airport",
+          "subtitle": "about 45 minutes to 1 hour to Cagayan de Oro",
+          "detail": "Shuttle vans and taxis wait outside arrivals and run to the malls, the Agora terminal and downtown."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry to Cagayan de Oro or Balingoan",
+          "subtitle": "overnight from Cebu; 1 to 1.5 hours from Camiguin",
+          "detail": "Overnight ferries from Cebu and Bohol dock at Macabalan port, and ferries from Benoni in Camiguin cross to Balingoan on the eastern coast."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus around the province",
+          "subtitle": "two main terminals in Cagayan de Oro",
+          "detail": "Buses east to Balingoan, Gingoog and Butuan and south to Bukidnon leave from the Agora (Eastbound) terminal; buses west to Iligan leave from the Bulua (Westbound) terminal."
+        }
+      ],
+      "footer": "Within towns, use tricycles, jeepneys and habal-habal. A rented car or van with a driver makes the coastal runs and the upland waterfalls much easier."
+    },
+    "local_tip": "Plan the province in two directions from Cagayan de Oro rather than as one loop. The eastern and western coasts use different bus terminals, so switching sides always means going back through the city.",
+    "faq": [
+      {
+        "question": "How many days do I need for Misamis Oriental?",
+        "answer": "Three to four days covers Cagayan de Oro, a rafting trip and a day in Dahilayan. Add two or three days to follow the eastern coast to Talisayan, Medina and Gingoog, or to cross to Camiguin from Balingoan."
+      },
+      {
+        "question": "Where should I stay in Misamis Oriental?",
+        "answer": "Cagayan de Oro has the most hotels and both bus terminals. On the eastern coast, Gingoog and the dive resorts around Balingoan and Medina are the main options."
+      },
+      {
+        "question": "How do I get to Camiguin from Misamis Oriental?",
+        "answer": "Take an eastbound bus from the Agora terminal to Balingoan, about 1.5 to 2 hours, then a ferry to Benoni, about 1 to 1.5 hours. Leave early, since the last crossings go in mid-afternoon."
+      },
+      {
+        "question": "When is the best time to visit Misamis Oriental?",
+        "answer": "December to May is the drier stretch, with April usually the driest. Rafting runs all year, with bigger rapids around September and October."
+      },
+      {
+        "question": "Is Dahilayan in Misamis Oriental?",
+        "answer": "No. Dahilayan is in Manolo Fortich, Bukidnon, but it is about 1 to 1.5 hours from Cagayan de Oro by car, so most people visit it as a day trip from the city."
+      }
+    ],
+    "tags": ["Whitewater rafting", "Gateway to Camiguin", "Diving", "Coastal road trip", "Waterfalls", "Heritage towns"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Misamis_Oriental",
+      "https://en.wikivoyage.org/wiki/Cagayan_de_Oro",
+      "https://cagayandeoro.gov.ph/index.php/item/371-whitewater-rafting-adventure.html",
+      "https://www.gmanetwork.com/regionaltv/features/110258/kuyamis-festival-is-misamis-orientals-official-festival/story/",
+      "https://tribune.net.ph/2026/11/13/new-dive-destination-launched",
+      "https://www.klook.com/activity/30663-private-transfers-dahilayan-adventure-park-cagayan-de-oro-city",
+      "https://pamasahe.com/routes/benoni-balingoan-super-shuttle-ferry-schedule-fares"
+    ]
+  }
+]
