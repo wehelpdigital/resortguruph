@@ -1,0 +1,1322 @@
+[
+  {
+    "psgc": "133900000",
+    "town": "Manila",
+    "province": "Metro Manila",
+    "thin": false,
+    "lede": "Manila is the capital and the old heart of the country, built where the Pasig River meets Manila Bay. Come for the walled city of Intramuros, the free national museums, the churches of Quiapo, Binondo's Chinese-Filipino food, and a sunset over the bay to close the day.",
+    "summary": [
+      "Intramuros, the Spanish walled city, holds Fort Santiago, Manila Cathedral and San Agustin Church, part of a UNESCO World Heritage Site.",
+      "The National Museum complex beside Rizal Park has free entry and, since January 2025, opens every day.",
+      "LRT-1 runs north to south past Quiapo, Intramuros, Rizal Park and Malate, and LRT-2 heads east from Recto; road traffic is heavy most of the day.",
+      "The Pasig River Ferry runs Monday to Saturday in daytime from Escolta upriver to Pasig, with several Manila stations.",
+      "Quiapo fills up every Friday and shuts down around January 9 for the Traslacion of the Black Nazarene."
+    ],
+    "why": "Few places pack this much Philippine history into a few square kilometers: the Spanish walls, San Agustin, the one major building inside them to come through the 1945 battle, and the park where Jose Rizal was executed. The food walk is as good a reason to come, from hopia and fried siopao on Ongpin Street to street snacks around Plaza Miranda.",
+    "when": "December to February is the coolest and driest stretch for walking Intramuros and Binondo; March to May is hot, and June to October brings typhoons and flooded streets. Expect road closures in Quiapo around January 9 and heavy Binondo crowds at Chinese New Year.",
+    "where_to_base": "Ermita and Malate, between Rizal Park and the bay, put you near the LRT-1, the museums and the Baywalk. Binondo has a few hotels if you want an early start on a food crawl.",
+    "who": "History buffs, museum goers, church visitors and food walkers who can handle heat, crowds and traffic.",
+    "spots": [
+      {
+        "name": "Intramuros",
+        "type": "heritage",
+        "desc": "The walled city founded by Miguel Lopez de Legazpi in 1571, its stone walls begun in 1590 and finished over the next two centuries. The 1945 Battle of Manila left only a small share of its buildings standing, and the Intramuros Administration has been restoring the walls and rebuilding the district since 1979. Inside are Manila Cathedral, rebuilt and reopened in 1958, the Casa Manila house museum modeled on an 1850s town house, and Baluarte de San Diego, the oldest bastion.",
+        "tip": "Walk it in the early morning or late afternoon when it is cooler, or hire a kalesa at the gates; LRT-1 Central Terminal is the nearest station.",
+        "photo_query": "Intramuros Manila walls"
+      },
+      {
+        "name": "Fort Santiago",
+        "type": "heritage",
+        "desc": "The Spanish citadel at the northwest corner of Intramuros, guarding the mouth of the Pasig River. Jose Rizal was held in its prison before his execution in 1896, and the Rizal Shrine inside keeps his memorabilia, while footprints set in the ground trace his last walk. The leafy courtyards, ramparts and old dungeons are the main draw.",
+        "tip": "There is a small entrance fee; go before 10 a.m. to have the ramparts and the river view mostly to yourself.",
+        "photo_query": "Fort Santiago Intramuros Manila"
+      },
+      {
+        "name": "San Agustin Church",
+        "type": "church",
+        "desc": "Completed in 1607, this Augustinian church is one of the four Baroque Churches of the Philippines on the UNESCO World Heritage List. It was the only major structure inside the walls to survive World War II, though damaged, and its massive stone walls have outlasted several earthquakes. The old monastery beside it now houses a church museum.",
+        "tip": "Weekends often bring weddings, so a weekday morning is better for seeing the interior in peace.",
+        "photo_query": "San Agustin Church Manila"
+      },
+      {
+        "name": "Rizal Park (Luneta)",
+        "type": "park",
+        "desc": "A 58-hectare national park honoring Jose Rizal, who was executed on the old Bagumbayan field here in 1896. The Rizal Monument is watched over by ceremonial guards, and the flagpole west of it marks Kilometer Zero, the point from which road distances across the country are measured. Families come for the lawns, a large relief map of the Philippines and the fountains that light up at night.",
+        "tip": "Come in the late afternoon when the heat breaks; LRT-1 United Nations and Central Terminal stations sit at its edges.",
+        "photo_query": "Rizal Monument Rizal Park Manila"
+      },
+      {
+        "name": "National Museum of the Philippines",
+        "type": "museum",
+        "desc": "Three neoclassical buildings around the Agrifina Circle in Rizal Park hold the national collections: Fine Arts in the old Legislative Building, Anthropology, and Natural History. Juan Luna's Spoliarium is the best-known painting, and the Natural History building is organized around a tall, tree-like structure in its central atrium.",
+        "tip": "Entry is free and the complex has opened daily since January 2025; bring an ID and give it at least half a day, and book ahead only if you come in a group of 20 or more.",
+        "photo_query": "National Museum of Fine Arts Manila"
+      },
+      {
+        "name": "Binondo and Ongpin Street",
+        "type": "heritage",
+        "desc": "Binondo was set up in 1594 across the river from the walled city as a settlement for Chinese Catholics and is considered one of the oldest Chinatowns in the world. Binondo Church, founded by the Dominicans in 1596, keeps its octagonal, pagoda-like bell tower and is now the Minor Basilica of San Lorenzo Ruiz, honoring the first Filipino saint. Ongpin Street and its side alleys are lined with hopia bakers, dumpling houses and panciterias, and nearby Escolta still has buildings from the 1920s and 1930s.",
+        "tip": "Walk over the Binondo-Intramuros Bridge from Intramuros, come hungry before lunch, and carry small bills for the takeout counters.",
+        "photo_query": "Binondo Church Manila"
+      },
+      {
+        "name": "Quiapo Church",
+        "type": "church",
+        "desc": "The Minor Basilica and National Shrine of Jesus Nazareno houses the Black Nazarene, a dark image of Christ carrying the cross that came to the country on a Spanish galleon in the 1600s. Every Friday is a novena day that packs the church, and on January 9 the Traslacion draws huge crowds of devotees. Plaza Miranda in front is ringed by stalls, flower sellers and fortune-tellers.",
+        "tip": "Keep your bag in front of you, avoid Fridays if you dislike crowds, and take LRT-1 to Carriedo station, a short walk away.",
+        "photo_query": "Quiapo Church Manila"
+      },
+      {
+        "name": "San Sebastian Basilica",
+        "type": "church",
+        "desc": "The only all-steel church in the Philippines, a Gothic Revival basilica whose prefabricated steel sections were made in Belgium and shipped to Manila from 1888. Designed by Genaro Palacios and consecrated in 1891, it is a National Historical Landmark and a National Cultural Treasure. Restoration of the dome, roof, belfries and facade has been running in phases since 2023.",
+        "tip": "It stands on Plaza del Carmen at the east end of Recto Avenue, within walking distance of LRT-2 Legarda; expect some scaffolding and visit between Masses.",
+        "photo_query": "San Sebastian Church Manila"
+      },
+      {
+        "name": "Malate Church",
+        "type": "church",
+        "desc": "The Our Lady of Remedies Parish faces Plaza Rajah Sulayman and the bay, with a Mexican Baroque facade of twisted columns that few Philippine churches share. The church was completed in 1864, destroyed during World War II and rebuilt by the Columban Fathers in the 1950s, and its image of Nuestra Señora de los Remedios was brought from Spain in 1624.",
+        "tip": "Pair it with the cafes and secondhand bookshops of Malate and walk on to the Baywalk for sunset; LRT-1 Quirino station is about a 10-minute walk away.",
+        "photo_query": "Malate Church Manila"
+      },
+      {
+        "name": "Manila Bay sunset at the Baywalk",
+        "type": "viewpoint",
+        "desc": "The Baywalk promenade along Roxas Boulevard in Ermita and Malate faces west across Manila Bay, and the sunset is the city's free evening show. Vendors sell taho and snacks along the seawall, and the white dolomite sand stretch laid out in 2020 sits farther north along the boulevard. The water is murky and not for swimming.",
+        "tip": "Arrive around 5 p.m., keep phones and bags close in the crowd, and for a higher view try one of the rooftop bars in Malate.",
+        "photo_query": "Manila Bay sunset Baywalk Roxas Boulevard"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Hopia",
+        "desc": "Flaky pastry filled with mung bean, ube and other pastes, the classic pasalubong of Binondo's Chinese-Filipino bakers.",
+        "where": "Eng Bee Tin on Ongpin Street, Binondo"
+      },
+      {
+        "name": "Fried siopao",
+        "desc": "Pork buns pan-fried until the bottom turns crisp, a Binondo snack best eaten hot off the pan.",
+        "where": "Shanghai Fried Siopao on Ongpin Street, Binondo"
+      },
+      {
+        "name": "Quiapo street food",
+        "desc": "Kwek-kwek (battered quail eggs), isaw and halo-halo from the stalls around Quiapo Church, a snack run that goes with any visit to the basilica.",
+        "where": "Around Plaza Miranda, Quiapo"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Traslacion of the Black Nazarene",
+        "when": "January 9",
+        "desc": "The image of the Nazarene is carried through the streets back to Quiapo Church in a procession that can run into the night, with barefoot devotees pressing to touch the rope or the carriage."
+      },
+      {
+        "name": "Chinese New Year in Binondo",
+        "when": "January or February (lunar calendar)",
+        "desc": "Lion and dragon dances, firecrackers and big crowds fill Ongpin Street and the streets around Binondo Church."
+      },
+      {
+        "name": "Araw ng Maynila",
+        "when": "June 24",
+        "desc": "The city's founding anniversary, marking the day in 1571 when Legazpi set up the Spanish city government, with civic events and usually a local holiday."
+      }
+    ],
+    "history": {
+      "heading": "From Maynila to the walled capital",
+      "body": "Long before the Spanish came, a fortified Tagalog polity called Maynila stood at the mouth of the Pasig River. Miguel Lopez de Legazpi claimed it for Spain and on June 24, 1571 set up a city council in what is now Intramuros, and the defeat of Rajah Sulayman's forces at Bangkusay ended local resistance. Manila became the capital of the Spanish East Indies, and the stone walls rose from 1590 onward.\n\nThe city spread beyond the walls into Binondo, Quiapo, Ermita and Malate, and the Americans reshaped it under Daniel Burnham's 1905 plan, which included Rizal Park. From February 3 to March 3, 1945, the Battle of Manila killed about 100,000 civilians and flattened Intramuros. Manila was restored as the national capital in 1976.",
+      "source": "https://en.wikipedia.org/wiki/Manila"
+    },
+    "getting_there": {
+      "intro": "Ninoy Aquino International Airport (NAIA) lies just south of the city, and most sightseeing in Manila happens between Quiapo in the north and Malate in the south.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "By taxi or ride-hail from NAIA",
+          "subtitle": "about 30 minutes to over an hour",
+          "detail": "Take an airport taxi or a ride-hail car to Ermita, Malate or Intramuros; the time depends almost entirely on traffic along Roxas Boulevard and Taft Avenue."
+        },
+        {
+          "icon": "train",
+          "title": "By LRT-1 and LRT-2",
+          "subtitle": "the quickest way across the city",
+          "detail": "LRT-1 stops at Carriedo for Quiapo, Central Terminal for Intramuros, United Nations for Rizal Park and Quirino for Malate. LRT-2 starts at Recto, and Legarda station is within walking distance of San Sebastian."
+        },
+        {
+          "icon": "ferry",
+          "title": "By Pasig River Ferry",
+          "subtitle": "about 1 hour from Guadalupe to Escolta",
+          "detail": "MMDA ferries run Monday to Saturday in daytime, with Manila stations at Escolta, Lawton, Quinta, PUP, Santa Ana and Lambingan. Rain or flooding can cancel trips."
+        }
+      ],
+      "footer": "Jeepneys, e-trikes and ride-hail cars fill the gaps; inside Intramuros, walk or take a kalesa or pedicab."
+    },
+    "local_tip": "Do Intramuros and Binondo in one morning by walking across the Binondo-Intramuros Bridge, then eat lunch on Ongpin Street before the afternoon heat sets in.",
+    "faq": [
+      {
+        "question": "How many days do I need in Manila?",
+        "answer": "Two full days cover the essentials: one for Intramuros, Rizal Park and the National Museum, and one for Binondo, Quiapo and San Sebastian, ending at the Baywalk for sunset."
+      },
+      {
+        "question": "Is the National Museum in Manila free?",
+        "answer": "Yes. Entry to the National Museum complex beside Rizal Park is free, and it has opened every day since January 2025. Groups of 20 or more should book ahead."
+      },
+      {
+        "question": "What is the best way to get around Manila?",
+        "answer": "Use LRT-1 for the north to south run between Quiapo, Intramuros, Rizal Park and Malate, and walk within each district. Taxis and ride-hail cars are easy to find but slow in traffic."
+      },
+      {
+        "question": "When is the Traslacion of the Black Nazarene?",
+        "answer": "Every January 9. Roads around Quiapo and along the procession route close, so plan your sightseeing elsewhere that day unless you are joining it."
+      },
+      {
+        "question": "Is Manila good for families?",
+        "answer": "Rizal Park, the Natural History museum and the lawns of Fort Santiago work well for children. Keep them close in crowded Quiapo."
+      }
+    ],
+    "tags": ["Heritage", "Museums", "Churches", "Chinatown food", "Manila Bay sunset"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manila",
+      "https://en.wikipedia.org/wiki/Intramuros",
+      "https://en.wikipedia.org/wiki/San_Sebastian_Church_(Manila)",
+      "https://en.wikipedia.org/wiki/Binondo_Church",
+      "https://en.wikipedia.org/wiki/Quiapo_Church",
+      "https://en.wikipedia.org/wiki/Malate_Church",
+      "https://www.roughguides.com/philippines/things-to-do-manila/",
+      "https://newsinfo.inquirer.net/2020558/national-museum-is-now-open-7-days-a-week/amp",
+      "https://www.topgear.com.ph/features/feature-articles/pasig-river-ferry-service-2025-guide-a4682-20250219-lfrm",
+      "https://www.rappler.com/life-and-style/food-drinks/binondo-food-trip-during-pandemic/"
+    ]
+  },
+  {
+    "psgc": "137401000",
+    "town": "Mandaluyong",
+    "province": "Metro Manila",
+    "thin": true,
+    "lede": "Mandaluyong is a small city on EDSA between Manila, San Juan and Pasig, known today for the Ortigas and Shaw business districts. For a traveler it works mainly as a central base, with an old parish church and a few revolution-era landmarks around its town center.",
+    "summary": [
+      "San Felipe Neri Church, a parish since 1863, served as a Katipunan outpost during the 1896 revolution.",
+      "Kaban ng Hiyas, the city's cultural center and historical museum, is in the City Hall Complex.",
+      "MRT-3 stops at Boni, Shaw Boulevard and Ortigas, and the Pasig River Ferry has a station at Hulo.",
+      "Hotels cluster around Ortigas Center, Shangri-La and Shaw Boulevard, a short ride from Makati and Pasig.",
+      "February 9 is a local holiday for the 1945 liberation and the 1994 cityhood law."
+    ],
+    "why": "Its spot on EDSA and the MRT-3 makes Mandaluyong a practical base for the rest of Metro Manila. Its own sights are few but closely tied to the Katipunan, whose members met in the hills here in August 1896.",
+    "when": "December to February is the most comfortable time; June to October brings heavy rain. EDSA traffic is worst at weekday rush hours and through the Christmas shopping season.",
+    "where_to_base": "Stay around Ortigas Center or Shaw Boulevard near the MRT-3 stations, which keeps both Makati and Quezon City within easy reach.",
+    "who": "Business travelers and visitors who want a central base, plus history buffs tracing the 1896 revolution.",
+    "spots": [
+      {
+        "name": "San Felipe Neri Church",
+        "type": "church",
+        "desc": "The city's oldest Catholic church, built after the parish was founded on September 15, 1863 and named for Saint Philip Neri, patron of the old town. During the revolution it was a Katipunan outpost and saw clashes between Filipino revolutionaries and Spanish soldiers. It keeps a relic of its patron saint along with his image.",
+        "tip": "It stands at Boni Avenue corner Rev. G. Aglipay Street, a jeepney ride from MRT-3 Boni station; visit outside Mass times.",
+        "photo_query": "San Felipe Neri Church Mandaluyong"
+      },
+      {
+        "name": "Kaban ng Hiyas",
+        "type": "museum",
+        "desc": "The city's cultural center, historical museum and convention hall in the City Hall Complex. The same complex holds the Dambana ng mga Alaala, a memorial to local men and women who fought for freedom, and a Rizal Monument.",
+        "tip": "Because the building also hosts events, call city hall before going to make sure the museum is open.",
+        "photo_query": "Kaban ng Hiyas Mandaluyong"
+      },
+      {
+        "name": "Plaza Tatlong Bayani",
+        "type": "landmark",
+        "desc": "A plaza in Barangay Hagdang Bato Itaas honoring three heroes of the 1896 revolution: Laureano Gonzales and Vicente Leyva, known as General Kalentong, both from Mandaluyong, and Andres Bonifacio, founder of the Katipunan.",
+        "tip": "It is a short stop, so pair it with Liwasang Katubusan on General Kalentong Street.",
+        "photo_query": "Plaza Tatlong Bayani Mandaluyong"
+      },
+      {
+        "name": "Liwasang Katubusan (Liberation Plaza)",
+        "type": "landmark",
+        "desc": "A memorial on General Kalentong Street to the unsung local heroes who resisted the Japanese occupation. Mandaluyong was liberated on February 9, 1945, and the date remains a city holiday.",
+        "tip": "Visit it with Plaza Tatlong Bayani for a short loop of the city's revolution and wartime memorials.",
+        "photo_query": "Liwasang Katubusan Mandaluyong"
+      },
+      {
+        "name": "Archdiocesan Shrine of the Divine Mercy",
+        "type": "church",
+        "desc": "A small, air-conditioned shrine church at Maysilo Circle dedicated to the Divine Mercy, a quiet stop in the middle of the city.",
+        "tip": "Seating is limited, so arrive early for Sunday morning Masses, when parking is also hard to find.",
+        "photo_query": "Archdiocesan Shrine of the Divine Mercy Mandaluyong"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Bulalo",
+        "desc": "Beef shank and bone marrow soup; R&J Bulalohan, a long-running stop on Boni Avenue that stays open around the clock, is the name locals give for it.",
+        "where": "R&J Bulalohan, Boni Avenue"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of San Felipe Neri",
+        "when": "May 26",
+        "desc": "The town fiesta honors Saint Philip Neri, patron of the old town of San Felipe Neri, at the parish church on Boni Avenue."
+      },
+      {
+        "name": "Liberation Day and Cityhood",
+        "when": "February 9",
+        "desc": "A local holiday marking the liberation from Japanese forces in 1945 and the signing of the cityhood law in 1994."
+      }
+    ],
+    "history": {
+      "heading": "From San Felipe Neri to Mandaluyong",
+      "body": "The area began as the barrio of San Felipe Neri under Santa Ana de Sapa and became a separate town in 1841, with its own parish from 1863. Accounts of the name differ: some tie it to the luyong tree, others to daluyong, the Spanish image of rolling hills as waves. In 1896 the town had seventeen Katipunan branches, and Andres Bonifacio met members at Sitio Balakbak in August, just before the battle at neighboring San Juan del Monte.\n\nThe town joined Rizal province in 1901 and took the name Mandaluyong in 1931. It was liberated on February 9, 1945, joined Metro Manila in 1975 and became a city in 1994, after which Ortigas Center, Greenfield and the Shaw Boulevard corridor grew into business districts.",
+      "source": "https://en.wikipedia.org/wiki/Mandaluyong"
+    },
+    "getting_there": {
+      "intro": "Mandaluyong sits on EDSA between Makati and Quezon City, roughly an hour from NAIA by car in usual traffic.",
+      "methods": [
+        {
+          "icon": "train",
+          "title": "By MRT-3",
+          "subtitle": "a few minutes from Makati or Cubao",
+          "detail": "Get off at Boni for the old town and San Felipe Neri Church, Shaw Boulevard for Shangri-La and Greenfield, or Ortigas for Ortigas Center."
+        },
+        {
+          "icon": "ferry",
+          "title": "By Pasig River Ferry to Hulo",
+          "subtitle": "daytime, Monday to Saturday",
+          "detail": "Hulo station on Coronado Street links the city to Escolta in Manila and Pinagbuhatan in Pasig; trips can be cancelled in heavy rain."
+        },
+        {
+          "icon": "car",
+          "title": "By taxi or ride-hail from NAIA",
+          "subtitle": "about 45 minutes to 1.5 hours",
+          "detail": "Cars run up EDSA or cut through Makati; rush hours can double the time."
+        }
+      ],
+      "footer": "Jeepneys run along Boni Avenue and Shaw Boulevard, and tricycles cover the side streets."
+    },
+    "local_tip": "In December, ask about Policarpio Street in Barangay New Zaniga, where residents began lighting up the whole street for Christmas in the mid-1990s; check recent news first, since the display depends on the families each year.",
+    "faq": [
+      {
+        "question": "Is Mandaluyong worth visiting?",
+        "answer": "Mostly as a base. San Felipe Neri Church, Kaban ng Hiyas and the revolution plazas take half a day at most, but the MRT-3 makes the rest of Metro Manila easy to reach."
+      },
+      {
+        "question": "Which MRT station is closest to San Felipe Neri Church?",
+        "answer": "Boni station. From there, ride a jeepney along Boni Avenue to the corner of Rev. G. Aglipay Street."
+      },
+      {
+        "question": "Can I take the Pasig River Ferry from Mandaluyong?",
+        "answer": "Yes, from Hulo station. The ferry runs Monday to Saturday in daytime and can be cancelled in heavy rain or flooding."
+      }
+    ],
+    "tags": ["City base", "Revolution history", "Churches", "Pasig River Ferry"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mandaluyong",
+      "https://mandaluyong.gov.ph/travel/travel-landmarks/",
+      "https://en.wikivoyage.org/wiki/Mandaluyong",
+      "https://benjielayug.com/2022/04/church-of-san-felipe-neri-mandaluyong-city-metro-manila.html",
+      "https://alpha.pna.gov.ph/articles/1019709",
+      "https://tasteatlas.com/rjbulalohan"
+    ]
+  },
+  {
+    "psgc": "137402000",
+    "town": "Marikina",
+    "province": "Metro Manila",
+    "thin": false,
+    "lede": "Marikina is the Shoe Capital of the Philippines, a tidy valley city on the Marikina River at the eastern edge of Metro Manila. Visitors come for Imelda Marcos's shoes at the Shoe Museum, the old houses and church along J.P. Rizal Street, home-style Marikeño dishes and a long riverside park made for walking and cycling.",
+    "summary": [
+      "The Marikina Shoe Museum displays part of Imelda Marcos's shoe collection alongside footwear of Filipino presidents and celebrities.",
+      "Kapitan Moy's house, where the city's shoemaking began, is now the Sentrong Pangkultura ng Marikina and has been a national shrine since 1968.",
+      "Marikina River Park lines both banks of the river with paths closed to motor vehicles.",
+      "LRT-2 reaches the city at Marikina-Pasig station on Marikina-Infanta Highway, with Santolan station just across the Pasig border.",
+      "The river rises fast in heavy rain, as it did in Tropical Storm Ondoy in 2009, so stay off the riverbanks in storms."
+    ],
+    "why": "Marikina tells the story of one craft: shoemaking that started in an 18th-century house grew into the city's identity, and you can follow it from Kapitan Moy's home to the museum next door. Add the old church, the river park and dishes like waknatoy and everlasting, and it fills an unhurried day from central Manila.",
+    "when": "December to April is dry and best for the river paths; the Ka-Angkan Festival falls on April 16 and the Sapatos Festival runs from mid-September. Stay off the riverbanks during the June to October typhoon season, when the river can flood quickly.",
+    "where_to_base": "Marikina has a few small hotels, but most visitors make it a day trip from Quezon City or Pasig on the LRT-2.",
+    "who": "Families, cyclists, shoe and design fans, and anyone curious about Imelda Marcos's famous collection.",
+    "spots": [
+      {
+        "name": "Marikina Shoe Museum",
+        "type": "museum",
+        "desc": "Opened in 2001 in an 1860s building that later served as a Tuason family rice mill, the museum traces Marikina's shoe industry and shows shoes worn by Filipino presidents, politicians and celebrities. The main draw is part of Imelda Marcos's collection, about 750 pairs in rows of glass cases, though critics note the displays overstate her role in the industry.",
+        "tip": "It is on J.P. Rizal Street in Barangay Santa Elena; there is a small entrance fee, and Kapitan Moy's house and the church are a short walk away.",
+        "photo_query": "Marikina Shoe Museum"
+      },
+      {
+        "name": "Kapitan Moy Residence (Sentrong Pangkultura ng Marikina)",
+        "type": "heritage",
+        "desc": "A house built around 1780 and later home to Laureano Guevarra, known as Kapitan Moy and remembered as the father of the Philippine shoe industry; the first pair of Marikina-made shoes was produced here. Declared a national shrine in 1968, it now serves as the city's center for culture and the arts, with a doll collection and dioramas of Marikina's history.",
+        "tip": "Visit right after the Shoe Museum next door, and ask the staff which rooms are open, since the house also hosts events.",
+        "photo_query": "Kapitan Moy Residence Marikina"
+      },
+      {
+        "name": "Our Lady of the Abandoned Church",
+        "type": "church",
+        "desc": "The Diocesan Shrine of Our Lady of the Abandoned on J.P. Rizal Street is the center of Catholic life in Marikina. The parish traces its roots to an Augustinian chapel of 1572, and the present church was begun on this site in 1687. Its image was declared patroness of the city in 2003, and the church became a diocesan shrine in 2007.",
+        "tip": "Come on May 12 for the feast, or on a weekday morning for a quiet look inside.",
+        "photo_query": "Our Lady of the Abandoned Church Marikina"
+      },
+      {
+        "name": "Jesus de la Peña Chapel",
+        "type": "church",
+        "desc": "A small chapel in Barangay Jesus de la Peña, where Jesuits founded a mission in April 1630 and held the first Mass in Marikina. It still stands as a reminder of the valley's earliest Spanish missions.",
+        "tip": "Take a tricycle from the J.P. Rizal Street area; it is a quick stop, so pair it with the museum and the shrine.",
+        "photo_query": "Jesus de la Peña Chapel Marikina"
+      },
+      {
+        "name": "Marikina River Park",
+        "type": "park",
+        "desc": "Tree-lined walking and biking paths run along both banks of the Marikina River, closed to motor vehicles and dotted with playgrounds and picnic spots. The park grew out of the city's Save the Marikina River program, and the Riverbanks Center beside it displays the pair of giant shoes certified by Guinness World Records in 2002 as the largest in the world.",
+        "tip": "Go at sunrise or after 4 p.m. to avoid the heat, and stay away during heavy rain, when the river rises quickly.",
+        "photo_query": "Marikina River Park"
+      },
+      {
+        "name": "Lilac Street",
+        "type": "other",
+        "desc": "A long street in Barangay Concepcion Dos lined with restaurants, cafes and small eateries, where Marikeños go to eat out and where most of the city's newer food spots open.",
+        "tip": "Come for a weekday dinner, since weekend nights get crowded.",
+        "photo_query": "Lilac Street Marikina"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Waknatoy",
+        "desc": "Marikina's version of menudo, a pork stew finished with pickle relish, long served at family fiestas.",
+        "where": "Old Marikeño kitchens such as Quina Pastry Shop and Restaurant and Pan de Amerikana; Mama Chit's on J.P. Rizal Street cooks it to order a day ahead."
+      },
+      {
+        "name": "Everlasting",
+        "desc": "A Marikina take on embutido, ground pork steamed in a llanera mold and sliced like a meatloaf.",
+        "where": "Pan de Amerikana and Casa Mojica"
+      },
+      {
+        "name": "Laoya",
+        "desc": "A beef stew close to nilaga, flavored with ginger and garlic and cooked with sweet potato.",
+        "where": "Quina Pastry Shop and Restaurant"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Ka-Angkan Festival",
+        "when": "April 16",
+        "desc": "Held on the city's founding anniversary to honor the large native clans of Marikina."
+      },
+      {
+        "name": "Feast of Our Lady of the Abandoned",
+        "when": "May 12",
+        "desc": "The city's patroness is honored with Masses and celebrations at the diocesan shrine on J.P. Rizal Street."
+      },
+      {
+        "name": "Sapatos Festival",
+        "when": "Mid-September to December",
+        "desc": "A season of events celebrating Marikina's shoemakers and their craft."
+      }
+    ],
+    "history": {
+      "heading": "The valley town that learned to make shoes",
+      "body": "Augustinian friars reached the Marikina valley in the late 1500s, and Jesuits founded a mission at Jesus de la Peña in 1630. The town took the name Mariquina in 1787, after Governor-General Felix Berenguer de Marquina, and the spelling Marikina became official in 1901. In 1898 it briefly served as capital of the Province of Manila under the First Philippine Republic.\n\nShoemaking took root in the house of Laureano Guevarra, Kapitan Moy, where the first Marikina-made shoes were produced, and the trade grew until the town was known as the Shoe Capital of the Philippines. Marikina joined Metro Manila in 1975 and became a city in December 1996. In September 2009 Tropical Storm Ondoy pushed the river to a record high, and flood readiness has shaped the riverbanks since.",
+      "source": "https://en.wikipedia.org/wiki/Marikina"
+    },
+    "getting_there": {
+      "intro": "Marikina lies in the valley east of Quezon City, about an hour or more from NAIA by car depending on traffic.",
+      "methods": [
+        {
+          "icon": "train",
+          "title": "By LRT-2",
+          "subtitle": "about half an hour from Recto",
+          "detail": "Ride to Marikina-Pasig station on Marikina-Infanta Highway or to Santolan, then take a jeepney or tricycle to J.P. Rizal Street for the museum and church."
+        },
+        {
+          "icon": "car",
+          "title": "By car",
+          "subtitle": "1 to 1.5 hours from Manila",
+          "detail": "Take Aurora Boulevard and Marcos Highway, or C-5 north through Libis; Marikina-Infanta Highway continues east toward Rizal and Quezon."
+        }
+      ],
+      "footer": "Tricycles and jeepneys cover the city, and the riverbank paths make a bicycle a good way to move between sights."
+    },
+    "local_tip": "The Shoe Museum, Kapitan Moy's house and the Our Lady of the Abandoned shrine all sit in Barangay Santa Elena along J.P. Rizal Street, so walk them together, then have waknatoy for lunch at one of the old family restaurants. Some home kitchens cook it only to order, so call a day ahead.",
+    "faq": [
+      {
+        "question": "Are Imelda Marcos's shoes really in Marikina?",
+        "answer": "Yes. The Marikina Shoe Museum on J.P. Rizal Street holds part of her collection, about 750 pairs as of 2020, along with shoes of presidents and celebrities."
+      },
+      {
+        "question": "How do I get to Marikina by train?",
+        "answer": "Take LRT-2 to Marikina-Pasig or Santolan station, then a jeepney or tricycle to the J.P. Rizal Street heritage area."
+      },
+      {
+        "question": "What food is Marikina known for?",
+        "answer": "Home-style dishes like waknatoy, a menudo with pickle relish, everlasting, a steamed meatloaf, and laoya, a beef stew with ginger and sweet potato."
+      },
+      {
+        "question": "Is Marikina good for families?",
+        "answer": "Yes. The river park has paths and playgrounds, and children usually enjoy the Shoe Museum and the giant shoes at Riverbanks Center."
+      }
+    ],
+    "tags": ["Shoes", "Heritage", "Riverside park", "Cycling", "Marikeño food"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marikina",
+      "https://en.wikipedia.org/wiki/Marikina_Shoe_Museum",
+      "https://en.wikipedia.org/wiki/List_of_landmarks_and_attractions_of_Marikina",
+      "https://en.wikipedia.org/wiki/Marikina_Church",
+      "https://www.lonelyplanet.com/points-of-interest/marikina-shoe-museum/1382644",
+      "https://mb.com.ph/2023/5/10/feast-of-our-lady-of-the-abandoned-saint-pancras-on-may-12",
+      "https://www.adb.org/features/maria-lourdes-fernando-keeping-marikina-river-pink-health",
+      "https://lifestyle.inquirer.net/?p=249607"
+    ]
+  },
+  {
+    "psgc": "137403000",
+    "town": "Pasig",
+    "province": "Metro Manila",
+    "thin": false,
+    "lede": "Pasig is a river city east of Manila, home to most of the Ortigas Center towers but also to an old town around Plaza Rizal that dates to 1573. Come for the cathedral and heritage houses, a leafy park run by the city, the Kapitolyo food streets and a ride on the Pasig River Ferry.",
+    "summary": [
+      "The old town around Plaza Rizal has the Immaculate Conception Cathedral, the Pasig City Museum in the 1937 Concepcion Mansion, and Bahay na Tisa from 1846, all within a short walk.",
+      "The city's Cultural Affairs and Tourism Office runs short guided walks, often during Heritage Month in May.",
+      "Kapitolyo, a residential barangay off Shaw Boulevard, is known for its small restaurants and cafes.",
+      "The Pasig River Ferry has four Pasig stations: Pinagbuhatan, Kalawaan, San Joaquin and Maybunga.",
+      "Pasig was the capital of Rizal province until 2020."
+    ],
+    "why": "Pasig's poblacion still has the layout of a Spanish-era town, with a cathedral, a plaza and old brick houses within a few blocks, all a short ride from the Ortigas towers. It also has Kapitolyo for eating, and you can arrive by river instead of by road.",
+    "when": "December to April is best for walking the old town and the Rainforest Park; June to October rains can cancel ferry trips. July 2 is Araw ng Pasig, a local holiday, and December 8 is the cathedral's feast.",
+    "where_to_base": "Ortigas Center and the Kapitolyo area have the most hotels and serviced apartments, and both are a short ride from the old town.",
+    "who": "Heritage walkers, food lovers and anyone who wants to try the river ferry.",
+    "spots": [
+      {
+        "name": "Immaculate Conception Cathedral (Pasig Cathedral)",
+        "type": "church",
+        "desc": "The seat of the Diocese of Pasig faces Plaza Rizal on the site of a church first built in 1575. During the British occupation of Manila from 1762 to 1764 the church served as a British military headquarters, and its main retablo is the highlight inside.",
+        "tip": "Visit on a weekday morning and look for the monument nearby to Valentin Cruz, who led the 1896 Nagsabado uprising in Pasig.",
+        "photo_query": "Immaculate Conception Cathedral Pasig"
+      },
+      {
+        "name": "Bahay na Tisa",
+        "type": "heritage",
+        "desc": "Built in 1846 by Don Cecilio Tech, this brick house in Barangay San Jose is described as the oldest surviving structure in the city and was declared an Important Cultural Property in 2020. It is still lived in by the family, which has kept it in good condition.",
+        "tip": "View it from the street, or join one of the city's guided walks to learn more; it is a few minutes on foot from Plaza Rizal.",
+        "photo_query": "Bahay na Tisa Pasig"
+      },
+      {
+        "name": "Pasig City Museum (Concepcion Mansion)",
+        "type": "museum",
+        "desc": "A 1937 mansion built by Don Fortunato Concepcion, mayor from 1918 to 1921, as a gift to his wife, and donated by the family to the city in the 1980s. Declared an Important Cultural Property in 2017, it reopened as the city museum on March 26, 2025 after several years of renovation.",
+        "tip": "It is on Plaza Rizal, so see it with the cathedral; check opening days before going, since it has closed for long stretches in the past.",
+        "photo_query": "Pasig City Museum Concepcion Mansion"
+      },
+      {
+        "name": "Maybunga Rainforest Park",
+        "type": "park",
+        "desc": "An eight-hectare city park in Barangay Maybunga that combines recreation facilities with landscaped and natural areas, said to be the first theme park built and managed by a Philippine local government. Residents come for picnics under the trees.",
+        "tip": "Go on a weekday morning; it is a tricycle ride from the old town.",
+        "photo_query": "Rainforest Park Maybunga Pasig"
+      },
+      {
+        "name": "Kapitolyo",
+        "type": "other",
+        "desc": "A residential barangay whose East and West Capitol Drive turned into a food enclave of small restaurants, cafes and dessert shops. East Capitol Drive leans toward casual, budget-friendly places, while West Capitol Drive has more sit-down restaurants for a special night out.",
+        "tip": "Come for lunch or an early dinner and walk between places; shops open and close often, so check a recent list before you go.",
+        "photo_query": "Kapitolyo Pasig"
+      },
+      {
+        "name": "Pasig River Ferry",
+        "type": "river",
+        "desc": "The MMDA's river ferry runs from Pinagbuhatan in Pasig down to Escolta in Manila, stopping at Kalawaan, San Joaquin and Maybunga in the city. The ride passes old factories, riverside neighborhoods and bridges, and skips the road traffic.",
+        "tip": "Ferries run Monday to Saturday in daytime only; seats are first come, first served, and rain or flooding can cancel trips.",
+        "photo_query": "Pasig River Ferry"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Hindi Ko Akalain biscuits",
+        "desc": "A biscuit made by Panaderia Dimas-Alang, a bakery on A. Mabini Street reopened in 1919 and still known for pandesal, ensaymada, pan de coco and biscocho de caña.",
+        "where": "Panaderia Dimas-Alang, A. Mabini Street"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Araw ng Pasig",
+        "when": "July 2",
+        "desc": "The founding anniversary, usually a special non-working day in the city, with a civic parade, inter-barangay contests and a concert at city hall."
+      },
+      {
+        "name": "Feast of the Immaculate Conception",
+        "when": "December 8",
+        "desc": "The patronal feast of Pasig Cathedral and of the city."
+      }
+    ],
+    "history": {
+      "heading": "Rizal's old capital on the river",
+      "body": "Spanish colonizers established a settlement at Pasig in 1573 on the river that drains Laguna de Bay toward Manila, and the first church went up in 1575. During the British occupation of 1762 to 1764 the church served as a British headquarters. In 1896 Valentin Cruz led local Katipuneros in seizing the town hall from Spanish authorities, an uprising remembered as the Nagsabado.\n\nUnder the Americans, Pasig became the capital of the new Rizal province, a role it kept until 2020, when a law named Antipolo the capital instead. It joined Metro Manila in 1975 and became a highly urbanized city in 1995, and most of Ortigas Center now lies within its borders.",
+      "source": "https://en.wikipedia.org/wiki/Pasig"
+    },
+    "getting_there": {
+      "intro": "Pasig lies east of Makati and Mandaluyong, about an hour or more from NAIA by car.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By Pasig River Ferry",
+          "subtitle": "daytime, Monday to Saturday",
+          "detail": "Board at Escolta or Guadalupe and ride upstream to Maybunga, San Joaquin, Kalawaan or Pinagbuhatan."
+        },
+        {
+          "icon": "train",
+          "title": "By LRT-2 or MRT-3",
+          "subtitle": "then a short jeepney ride",
+          "detail": "LRT-2 Santolan station is in Pasig, and MRT-3 Shaw Boulevard and Ortigas stations sit near the city's western edge, with jeepneys to Kapitolyo, Ortigas and the old town."
+        },
+        {
+          "icon": "car",
+          "title": "By car or taxi",
+          "subtitle": "1 to 1.5 hours from NAIA",
+          "detail": "Take C-5 north from the airport side of the metro and exit toward Pasig or Ortigas Avenue."
+        }
+      ],
+      "footer": "Jeepneys run between Pasig Palengke, Shaw Boulevard and Ortigas, and tricycles cover the old town."
+    },
+    "local_tip": "Start at Panaderia Dimas-Alang on A. Mabini Street for warm pandesal, then walk the old town while it is cool: Bahay na Tisa, the cathedral, the museum and the 1974 Revolving Tower by city hall are all within a few blocks.",
+    "faq": [
+      {
+        "question": "What is there to see in old Pasig?",
+        "answer": "The Immaculate Conception Cathedral, the Pasig City Museum in the Concepcion Mansion, Bahay na Tisa and Plaza Rizal, all within walking distance. Allow two to three hours."
+      },
+      {
+        "question": "Does the Pasig River Ferry run on Sundays?",
+        "answer": "No. It runs Monday to Saturday in daytime only, and trips may be cancelled in heavy rain or flooding."
+      },
+      {
+        "question": "Where should I eat in Pasig?",
+        "answer": "Kapitolyo, around East and West Capitol Drive, has many small restaurants and cafes, and the old town has Panaderia Dimas-Alang for breads and biscuits."
+      },
+      {
+        "question": "Is Pasig good for families?",
+        "answer": "Yes. Maybunga Rainforest Park has picnic spots and recreation areas, and children usually enjoy the ferry ride."
+      }
+    ],
+    "tags": ["Heritage", "River ferry", "Food streets", "City park", "Churches"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pasig",
+      "https://tribune.net.ph/2026/06/29/pride-in-heritage-a-short-tour-of-pasigs-historic-center",
+      "https://www.topgear.com.ph/features/feature-articles/pasig-river-ferry-service-2025-guide-a4682-20250219-lfrm",
+      "https://philstar.com/lifestyle/food-and-leisure/2016/01/14/1539528/world",
+      "https://newsinfo.inquirer.net/1956730/pasig-city-anniversay-july-2-is-special-non-working-day",
+      "https://mb.com.ph/2022/7/2/pasig-city-celebrates-its-449th-founding-anniversary"
+    ]
+  },
+  {
+    "psgc": "137404000",
+    "town": "Quezon",
+    "province": "Metro Manila",
+    "thin": false,
+    "lede": "Quezon City, planned in 1939 as a new national capital, spreads across the plateau north of Manila and is the most populous city in the country. Visitors come for the Quezon Memorial Circle, the UP Diliman campus, the forest of La Mesa and food districts like Maginhawa and La Loma.",
+    "summary": [
+      "Quezon Memorial Circle, a 25-hectare park, holds the 66-meter shrine where President Manuel Quezon is buried, plus several small museums.",
+      "UP Diliman's Academic Oval, the Oblation and the Vargas Museum make an easy half day on campus.",
+      "La Mesa Eco Park in the northern watershed opens Tuesday to Sunday and asks guests to book ahead.",
+      "MRT-3 runs along EDSA through the city and LRT-2 crosses it along Aurora Boulevard, but distances are long and traffic is heavy.",
+      "Maginhawa Street, the lechon houses of La Loma and Cubao Expo are the city's best-known places to eat and spend an evening."
+    ],
+    "why": "Quezon City tells the modern half of the capital's story, from Manuel Quezon's Commonwealth-era plan to the memorial for those who resisted martial law. It is also where Manila goes for open space and food, from the acacia-lined UP Oval to the trails of La Mesa and the lechon of La Loma.",
+    "when": "December to February is the most pleasant time for walks in the parks; March to May is hot, and June to October brings heavy rain. May has the La Loma Lechon Festival, October the La Naval feast at Santo Domingo, and early December the Maginhawa Arts and Food Festival.",
+    "where_to_base": "Cubao and Araneta City have the best transport links, Tomas Morato and Timog Avenue suit those who want restaurants nearby, and the Katipunan and Maginhawa area is handy for UP Diliman.",
+    "who": "History and museum fans, families looking for parks, students and food crawlers.",
+    "spots": [
+      {
+        "name": "Quezon Memorial Circle",
+        "type": "park",
+        "desc": "A 25-hectare circular park on Elliptical Road, first planned as the grounds of a national capitol. At its center rises the 66-meter Art Deco shrine designed by Federico Ilustre, its height matching Quezon's age when he died, which holds the remains of Manuel and Aurora Quezon and small museums on his life and the city's history. The grounds also hold the Quezon Heritage House, moved here from New Manila, the Presidential Car Museum and Bahay Modernismo, which opened in 2025.",
+        "tip": "The park is open daily from 5 a.m. to 10 p.m. with free entrance; come early for a walk or a rented bike before the heat.",
+        "photo_query": "Quezon Memorial Shrine Quezon City"
+      },
+      {
+        "name": "UP Diliman Academic Oval and the Oblation",
+        "type": "landmark",
+        "desc": "The core of the University of the Philippines Diliman campus is a loop road under half-century-old acacia trees, popular with joggers, walkers and cyclists. Quezon Hall, fronted by Guillermo Tolentino's Oblation statue, and the Main Library stand on the Oval, and the Sunken Garden nearby hosts the UP Fair around Valentine's Day. The Jorge B. Vargas Museum on campus holds the art collection of the Commonwealth-era official.",
+        "tip": "Ride the UP Ikot jeepney around campus or ask the Diliman Information Office at Quezon Hall about guided tours; the Vargas Museum is closed on Mondays.",
+        "photo_query": "Oblation UP Diliman"
+      },
+      {
+        "name": "La Mesa Eco Park",
+        "type": "park",
+        "desc": "A 33-hectare park inside the La Mesa Watershed in Barangay Greater Lagro, run by the Manila Water Foundation with the city government and MWSS. The watershed is the largest in Metro Manila and protects the reservoir that supplies part of the metro's water, and the park offers nature walks, bird watching, wall climbing and rappelling.",
+        "tip": "It is open Tuesday to Sunday, 7 a.m. to 4 p.m.; book online through the Manila Water Foundation before you go and bring insect repellent.",
+        "photo_query": "La Mesa Eco Park Quezon City"
+      },
+      {
+        "name": "Ninoy Aquino Parks and Wildlife Center",
+        "type": "park",
+        "desc": "A 22.7-hectare zoological and botanical park in Diliman, open to the public since July 25, 1970, that shelters sick, injured, confiscated and donated animals. Visitors see birds, snakes, crocodiles and macaques, and the grounds have a lagoon and shaded paths.",
+        "tip": "It is next to Quezon Memorial Circle, so combine the two; a weekday morning is quieter and cooler.",
+        "photo_query": "Ninoy Aquino Parks and Wildlife Center"
+      },
+      {
+        "name": "Santo Domingo Church",
+        "type": "church",
+        "desc": "The National Shrine of Our Lady of the Holy Rosary of La Naval de Manila was completed in 1954, after the Dominicans' church in Intramuros was destroyed in the war. Designed by Jose Maria Zaragoza in an Art Deco and Spanish Mission style, it has murals of the life of Saint Dominic by National Artist Carlos Francisco and stained glass by Galo Ocampo, and it is a National Cultural Treasure.",
+        "tip": "It is on Quezon Avenue; come in October for the La Naval feast and procession, or on a weekday to see the murals in quiet.",
+        "photo_query": "Santo Domingo Church Quezon City"
+      },
+      {
+        "name": "Bantayog ng mga Bayani",
+        "type": "museum",
+        "desc": "A memorial on Quezon Avenue near EDSA to the martyrs and heroes who resisted the Marcos dictatorship and martial law. Their names are carved on the granite Wall of Remembrance, a monument by Eduardo Castrillo stands by the road, and a museum on the Marcos years from 1965 to 1986 fills the second floor of the building behind the wall.",
+        "tip": "Check its opening days on the Bantayog website before going; it is a short walk from MRT-3 Quezon Avenue station.",
+        "photo_query": "Bantayog ng mga Bayani"
+      },
+      {
+        "name": "Maginhawa Food Area",
+        "type": "other",
+        "desc": "Maginhawa Street and nearby Malingap and Magiting streets in Diliman grew from a quiet residential area into the Maginhawa Art and Food Hub, a city tourism district since 2015. Small restaurants, food parks, cafes and art galleries line the strip, from tapsilog diners to kamayan-style Filipino places and dessert shops.",
+        "tip": "Come hungry in the evening and walk the length of the street; hours vary by place, so check ahead if you have one restaurant in mind.",
+        "photo_query": "Maginhawa Street Quezon City"
+      },
+      {
+        "name": "La Loma Lechon Area",
+        "type": "market",
+        "desc": "Around N.S. Amoranto Street in Barangay Paang Bundok, a row of lechon houses has roasted whole pigs since 1949, when Tomas de los Reyes, Mang Tomas, began selling to crowds leaving a cockfight. Long-running names include Mila's, roasting since 1973, Ping Ping's and Monchie's.",
+        "tip": "Go around lunch and order by the kilo; expect lines before Christmas and New Year.",
+        "photo_query": "La Loma lechon Quezon City"
+      },
+      {
+        "name": "Cubao Expo",
+        "type": "other",
+        "desc": "A compound off General Romulo Avenue in Araneta City that opened in 1972 as the Marikina Shoe Expo, a showcase for Marikina shoemakers. After the shoe trade faded, artists and collectors moved in during the 2000s, and it now holds vintage and antique shops, small galleries, cafes and bars, with a few old shoe stores still in business.",
+        "tip": "Go in the late afternoon into the evening, when the shops are open and the cafes turn into bars.",
+        "photo_query": "Cubao Expo"
+      }
+    ],
+    "foods": [
+      {
+        "name": "La Loma lechon",
+        "desc": "Whole roast pig with crackling skin, served with a liver-based sauce, from the lechon houses that have lined La Loma since 1949.",
+        "where": "N.S. Amoranto Street, Barangay Paang Bundok"
+      },
+      {
+        "name": "Pan de suelo",
+        "desc": "Bread baked directly on the floor of a wood-fired brick oven, which gives it a thick crust. Kamuning Bakery, founded in 1939 as one of the first bakeries in the new city, is known for it and for its pugon pandesal.",
+        "where": "Kamuning Bakery Cafe, Kamuning"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "La Naval de Manila",
+        "when": "October (usually the second Sunday)",
+        "desc": "The feast of the city's patroness, Our Lady of the Holy Rosary of La Naval, with a procession at Santo Domingo Church."
+      },
+      {
+        "name": "La Loma Lechon Festival",
+        "when": "Third Sunday of May",
+        "desc": "Lechon makers parade costumed roast pigs on floats, a tradition begun in 2000 and revived by the city in 2023 after a pandemic pause."
+      },
+      {
+        "name": "Maginhawa Arts and Food Festival",
+        "when": "First Saturday of December",
+        "desc": "A day of food stalls, art and music organized by the Maginhawa Food Community with the city tourism department."
+      }
+    ],
+    "history": {
+      "heading": "A capital built from scratch",
+      "body": "Quezon City was founded on October 12, 1939 under Commonwealth Act No. 502, the project of President Manuel L. Quezon, who wanted a planned capital away from crowded Manila. The government's People's Homesite Corporation bought the Tuason family's Diliman Estate, which became the heart of the new city, and the circle now named for him was meant to hold the national capitol.\n\nThe city served as the official capital from 1948 until 1976, when the title returned to Manila. The University of the Philippines moved its main campus to Diliman after the war, and the city grew into the largest in Metro Manila by land area, with the La Mesa watershed protecting its northern hills.",
+      "source": "https://en.wikipedia.org/wiki/Quezon_City"
+    },
+    "getting_there": {
+      "intro": "Quezon City lies north and northeast of Manila; from NAIA it is 1 to 2 hours by car depending on EDSA traffic.",
+      "methods": [
+        {
+          "icon": "train",
+          "title": "By MRT-3 or LRT-2",
+          "subtitle": "the quickest way across the city",
+          "detail": "MRT-3 stops at Araneta Center-Cubao, GMA-Kamuning, Quezon Avenue and North Avenue along EDSA; LRT-2 serves Cubao, Anonas and Katipunan, the stop for UP Diliman and Maginhawa."
+        },
+        {
+          "icon": "bus",
+          "title": "By EDSA Carousel bus",
+          "subtitle": "frequent, all day",
+          "detail": "The busway down the middle of EDSA links Quezon City with Monumento in the north and the PITX terminal in Parañaque in the south."
+        },
+        {
+          "icon": "car",
+          "title": "By taxi or ride-hail",
+          "subtitle": "1 to 2 hours from NAIA",
+          "detail": "Go via EDSA or C-5, and travel early in the morning or late in the evening to avoid the worst traffic."
+        }
+      ],
+      "footer": "Jeepneys and buses run along Commonwealth Avenue, Quezon Avenue and Katipunan, and the UP Ikot jeepney loops the Diliman campus."
+    },
+    "local_tip": "Quezon Memorial Circle and the Ninoy Aquino Parks and Wildlife Center sit side by side in Diliman, and UP is a short jeepney ride east, so you can see all three in one morning and end with lunch on Maginhawa.",
+    "faq": [
+      {
+        "question": "What are the top things to do in Quezon City?",
+        "answer": "Visit Quezon Memorial Circle and its shrine, walk the UP Diliman Academic Oval, spend a morning at La Mesa Eco Park, and eat along Maginhawa Street or at the La Loma lechon houses."
+      },
+      {
+        "question": "Do I need to book La Mesa Eco Park?",
+        "answer": "Yes. The park asks guests to book in advance through the Manila Water Foundation, and it is closed on Mondays."
+      },
+      {
+        "question": "How do I get to UP Diliman?",
+        "answer": "Take LRT-2 to Katipunan station, then a jeepney toward the campus, or a jeepney from Philcoa on Commonwealth Avenue. Inside, the UP Ikot jeepney loops past the main sights."
+      },
+      {
+        "question": "When is the La Loma Lechon Festival?",
+        "answer": "On the third Sunday of May, with a parade of costumed lechon on floats."
+      },
+      {
+        "question": "Is Quezon City good for families?",
+        "answer": "Yes. Quezon Memorial Circle has playgrounds and rides, the Wildlife Center has animals and a lagoon, and La Mesa Eco Park has nature walks."
+      }
+    ],
+    "tags": ["Parks", "Museums", "University campus", "Food districts", "Lechon"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Quezon_City",
+      "https://en.wikipedia.org/wiki/Quezon_Memorial_Circle",
+      "https://quezoncity.gov.ph/place/quezon-memorial-circle/",
+      "https://quezoncity.gov.ph/place/la-mesa-eco-park/",
+      "https://quezoncity.gov.ph/place/university-of-the-philippines-academic-oval/",
+      "https://quezoncity.gov.ph/place/ninoy-aquino-parks-and-wildlife-center/",
+      "https://quezoncity.gov.ph/place/maginhawa-food-area/",
+      "https://quezoncity.gov.ph/place/la-loma-lechon-area/",
+      "https://en.wikipedia.org/wiki/Santo_Domingo_Church_(Quezon_City)",
+      "https://en.wikipedia.org/wiki/Bantayog_ng_mga_Bayani",
+      "https://en.wikipedia.org/wiki/Kamuning_Bakery_Cafe",
+      "https://primer.com.ph/blog/2020/09/21/where-manilas-underground-scene-is-found-the-cubao-expo/"
+    ]
+  },
+  {
+    "psgc": "137405000",
+    "town": "San Juan",
+    "province": "Metro Manila",
+    "thin": false,
+    "lede": "San Juan is a compact city between Manila, Quezon City and Mandaluyong, where the Katipunan fought one of its first battles in 1896. It suits a half day of history at the Pinaglabanan Shrine and the old Santo Cristo church, followed by shopping in Greenhills and dinner in Little Baguio.",
+    "summary": [
+      "The Pinaglabanan Shrine marks the August 30, 1896 Battle of San Juan del Monte and holds two museums, the Museo ng Katipunan and Museo El Deposito.",
+      "Santuario del Santo Cristo, founded by the Dominicans in the early 1600s and rebuilt in 1774, is the oldest church still standing in the city.",
+      "Greenhills Shopping Center is known for its tiangge stalls and pearl market, and Little Baguio is a dense restaurant area.",
+      "On June 24 the Wattah Wattah Festival soaks the streets around the Pinaglabanan Shrine.",
+      "LRT-2 J. Ruiz station is the city's only rail stop."
+    ],
+    "why": "San Juan packs a turning point of the revolution, an old Dominican shrine and a Spanish-era underground reservoir into a few square kilometers. It is also an easy place to pair a history stop with a long, varied meal.",
+    "when": "Any dry-season day from December to May works; come on June 24 for the Wattah Wattah water festival if you do not mind getting drenched. Greenhills gets very crowded in the weeks before Christmas.",
+    "where_to_base": "Greenhills has hotels and serviced apartments, and nearby Ortigas Center and Cubao have many more within a short ride.",
+    "who": "History buffs, shoppers and food lovers on a short city break.",
+    "spots": [
+      {
+        "name": "Pinaglabanan Shrine",
+        "type": "landmark",
+        "desc": "A memorial park on N. Domingo Street, opened in 1974 at the site of the Battle of San Juan del Monte. On August 30, 1896 Katipunan fighters attacked the Spanish garrison guarding El Polvorin, the powder magazine; they failed to take it and fell back toward Mandaluyong, but the attack marked the start of open fighting in the revolution.",
+        "tip": "Start here on a weekday morning; jeepneys and the Quiapo to Taytay buses run along N. Domingo Street.",
+        "photo_query": "Pinaglabanan Shrine San Juan"
+      },
+      {
+        "name": "Museo ng Katipunan",
+        "type": "museum",
+        "desc": "A small museum inside the shrine complex on the Katipunan and the 1896 revolt against Spain, including the battle fought on these grounds.",
+        "tip": "It is closed on Mondays and open Tuesday to Sunday, roughly 8 a.m. to 4 p.m., with free entry.",
+        "photo_query": "Museo ng Katipunan San Juan"
+      },
+      {
+        "name": "Museo El Deposito",
+        "type": "museum",
+        "desc": "Opened by the National Historical Commission on February 20, 2019, this two-storey museum sits on top of El Deposito, the underground reservoir of the Carriedo waterworks established in 1882. Its galleries trace Manila's water supply with artifacts, photographs and scale models, include a virtual reality re-enactment of the Battle of San Juan del Monte, and show a section of the old aqueduct.",
+        "tip": "See it together with the Museo ng Katipunan next door, and ask the staff whether the reservoir tunnels are open that day.",
+        "photo_query": "Museo El Deposito San Juan"
+      },
+      {
+        "name": "Santuario del Santo Cristo",
+        "type": "church",
+        "desc": "Also called the Church of San Juan del Monte, it was first built by the Dominicans in 1602 to 1604, destroyed by British soldiers in 1763 and rebuilt with its convent in 1774. Katipuneros sheltered here during the revolution, and the National Historical Commission marked it as a historic structure in 1937. Its image of the Santo Cristo was brought from Binondo Church in 1641.",
+        "tip": "It is at 183 F. Blumentritt Street and usually opens in the morning and late afternoon, with a break at midday.",
+        "photo_query": "Santuario del Santo Cristo San Juan"
+      },
+      {
+        "name": "Museo Sansó",
+        "type": "museum",
+        "desc": "A small private museum at 32 V. Cruz Street in Little Baguio, run by the Fundación Sansó and devoted to the work of the painter Juvenal Sansó, with the foundation's Café Sansó next door.",
+        "tip": "Opening hours are not widely posted, so message the foundation before going.",
+        "photo_query": "Museo Sansó San Juan"
+      },
+      {
+        "name": "Little Baguio food streets",
+        "type": "other",
+        "desc": "The streets around Wilson, P. Guevarra, J. Abad Santos and V. Cruz form a restaurant enclave, from Chinese and Hong Kong-style kitchens to Vietnamese, Japanese and Filipino places. Recess Food Alley on General Vicente Lim Street is a budget food court that became a popular food trip stop after 2020.",
+        "tip": "Come for dinner and plan two or three stops rather than one big meal.",
+        "photo_query": "Little Baguio San Juan restaurants"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Hong Kong-style noodles and dim sum",
+        "desc": "Little Baguio and Greenhills have a long Chinese-Filipino dining tradition, and J. Abad Santos Street is the place for crispy noodles, salted egg shrimp and dim sum.",
+        "where": "Eat Fresh Hong Kong Street Food and Mann Hann, J. Abad Santos Street"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Wattah Wattah Festival",
+        "when": "June 24",
+        "desc": "The feast of Saint John the Baptist, the city's patron, marked since 2003 with parades and basaan, or water dousing. A 2025 city ordinance limits the dousing to the area around the Pinaglabanan Shrine and to set hours ending in the early afternoon."
+      },
+      {
+        "name": "Feast of the Santo Cristo",
+        "when": "May 3",
+        "desc": "The feast of the old image at the Santuario del Santo Cristo, carried in procession as a replica since 2016."
+      }
+    ],
+    "history": {
+      "heading": "Where the revolution came into the open",
+      "body": "San Juan del Monte grew around a Dominican shrine built in the early 1600s and became a town in 1783. Its hills held El Polvorin, a Spanish powder magazine, and El Deposito, the reservoir of the Carriedo waterworks, and on August 30, 1896 Katipunan fighters attacked the garrison. They were driven back toward Mandaluyong, but the battle opened the armed phase of the revolution.\n\nThe town was merged into San Felipe Neri, now Mandaluyong, in 1903 and stood on its own again from 1907. Corazon Aquino took her oath as president at Club Filipino in Greenhills on February 25, 1986, and San Juan became a city in 2007. At about 5.87 square kilometers, it is the smallest city in the country by land area.",
+      "source": "https://en.wikipedia.org/wiki/San_Juan,_Metro_Manila"
+    },
+    "getting_there": {
+      "intro": "San Juan sits in the middle of Metro Manila, northeast of Manila and west of Ortigas, about an hour from NAIA by car.",
+      "methods": [
+        {
+          "icon": "train",
+          "title": "By LRT-2 to J. Ruiz",
+          "subtitle": "a few stops from Recto or Cubao",
+          "detail": "J. Ruiz station on Aurora Boulevard is the city's only rail stop; take a jeepney or tricycle from there to the Pinaglabanan Shrine."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus or jeepney along N. Domingo Street",
+          "subtitle": "from Quiapo or Cubao",
+          "detail": "The Quiapo to Taytay bus route runs along N. Domingo Street and Ortigas Avenue past the shrine area, and jeepneys link the Agora Market terminal with Divisoria and Cubao."
+        },
+        {
+          "icon": "car",
+          "title": "By taxi or ride-hail",
+          "subtitle": "45 minutes to 1.5 hours from NAIA",
+          "detail": "Take EDSA north and turn at Ortigas Avenue for Greenhills, or continue to the shrine area via N. Domingo Street."
+        }
+      ],
+      "footer": "Tricycles cover the residential streets, and the shrine, its two museums and the Santo Cristo church are a short tricycle hop apart."
+    },
+    "local_tip": "Follow the order of the city's own San Juan Historical Bike Trail: city hall, the Pinaglabanan Shrine and its two museums, the Santuario del Santo Cristo, then the Greenhills loop. A bike or tricycle saves time between the stops.",
+    "faq": [
+      {
+        "question": "What is the Pinaglabanan Shrine?",
+        "answer": "A memorial park at the site of the August 30, 1896 Battle of San Juan del Monte, one of the first battles of the revolution. It holds the Museo ng Katipunan and Museo El Deposito."
+      },
+      {
+        "question": "When is the Wattah Wattah Festival?",
+        "answer": "Every June 24, the feast of Saint John the Baptist. Expect to get soaked if you are near the Pinaglabanan Shrine during the dousing hours."
+      },
+      {
+        "question": "What can I buy in Greenhills?",
+        "answer": "Greenhills Shopping Center has tiangge stalls selling clothes, gadgets and collectibles, and a pearl market where haggling is normal."
+      },
+      {
+        "question": "How long should I spend in San Juan?",
+        "answer": "Half a day covers the shrine, both museums and the Santo Cristo church; add an evening for Greenhills and dinner in Little Baguio."
+      }
+    ],
+    "tags": ["Revolution history", "Museums", "Water festival", "Shopping", "Food streets"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Juan,_Metro_Manila",
+      "https://en.wikipedia.org/wiki/Museo_El_Deposito",
+      "https://en.wikipedia.org/wiki/Santuario_del_Santo_Cristo",
+      "https://en.wikivoyage.org/wiki/San_Juan_(Metro_Manila)",
+      "https://lifestyle.inquirer.net/?p=292044",
+      "https://www.roughguides.com/philippines/things-to-do-manila/"
+    ]
+  },
+  {
+    "psgc": "137501000",
+    "town": "Caloocan",
+    "province": "Metro Manila",
+    "thin": true,
+    "lede": "Caloocan is a large, mostly residential city north of Manila and the old stronghold of Andres Bonifacio's Katipunan. A visit centers on the Bonifacio Monument at Monumento, the historic La Loma Cemetery and the Chinese-Filipino eateries of Grace Park.",
+    "summary": [
+      "The Bonifacio Monument by National Artist Guillermo Tolentino has stood at the Monumento rotunda since 1933, beside LRT-1 Monumento station.",
+      "La Loma Cemetery, opened in 1884, is a National Cultural Treasure and one of the oldest cemeteries in Metro Manila.",
+      "San Roque Cathedral in the old poblacion was a meeting place for Katipuneros on their way to Balintawak.",
+      "The city comes in two separate parts, the older south around Monumento and the newer north, with Quezon City in between.",
+      "Sights are few, so most visitors pair Caloocan with Malabon's heritage houses and kakanin, a short jeepney ride west."
+    ],
+    "why": "Caloocan was the center of the Katipunan, and its monument to Bonifacio is so familiar that the whole district is simply called Monumento. Add a walk among the 19th-century tombs and chapel of La Loma and a filling meal in Grace Park, and it makes a solid half day.",
+    "when": "Come on a dry-season morning between December and May, and avoid La Loma around November 1 and 2, when Undas crowds fill the cemetery. The city marks its anniversary every February 16 with a month of events.",
+    "where_to_base": "Stay in Manila or Quezon City and come up on the LRT-1; the few hotels around Monumento mostly serve travelers catching buses north.",
+    "who": "History buffs following Bonifacio and the Katipunan, and food walkers who like old-school Chinese-Filipino eateries.",
+    "spots": [
+      {
+        "name": "Bonifacio Monument (Monumento)",
+        "type": "landmark",
+        "desc": "Erected in 1933 at the junction of EDSA, Rizal Avenue, MacArthur Highway and Samson Road, this monument by Guillermo Tolentino commemorates the Katipunan's first clash with Spanish forces in 1896. A tall obelisk rises above sculpted figures of Bonifacio and the revolutionaries, and the monument gave its name to the whole district.",
+        "tip": "Get off at LRT-1 Monumento station and view it from the sidewalks around the rotunda, since traffic circles it all day.",
+        "photo_query": "Bonifacio Monument Caloocan"
+      },
+      {
+        "name": "La Loma Cemetery",
+        "type": "heritage",
+        "desc": "Opened in 1884 as the Cementerio de Binondo, this 54-hectare Catholic cemetery lies mostly in Caloocan, with a southern portion in Manila, and is a National Cultural Treasure. Its Chapel of San Pancracio was a focal point of fighting in the Battle of Caloocan in 1899, and the grounds hold the graves of chief justices Cayetano Arellano and Victorino Mapa and architect Tomas Mapua. It came through the 1945 Battle of Manila largely intact.",
+        "tip": "Visit in daylight, ideally with a companion, and skip November 1 and 2, when Undas crowds pack the grounds.",
+        "photo_query": "La Loma Cemetery Caloocan"
+      },
+      {
+        "name": "San Roque Cathedral (Caloocan Cathedral)",
+        "type": "church",
+        "desc": "The seat of the Diocese of Kalookan began as a chapel in 1765, became a parish in 1815 and got a larger church built from 1819 to 1847. Katipuneros met here on their way to Balintawak, US forces partly destroyed it in February 1899 after General Antonio Luna took refuge there, and it was rebuilt in 1914.",
+        "tip": "It is near 10th Avenue and A. Mabini Street in the old poblacion, a short jeepney ride from Monumento.",
+        "photo_query": "San Roque Cathedral Caloocan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Chinese-Filipino carinderia meals",
+        "desc": "Grace Park has old Chinese-Filipino eateries serving home-style rice meals, led by Tony's Eatery, open since 1960.",
+        "where": "Tony's Eatery, Grace Park East"
+      },
+      {
+        "name": "Pancit and panciteria dishes",
+        "desc": "New Silver Crown Panciteria on Samson Road is where many Caloocan families go for pancit and other Chinese-Filipino dishes.",
+        "where": "New Silver Crown Panciteria, Samson Road, Sangandaan"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Caloocan Day",
+        "when": "February 16",
+        "desc": "The cityhood anniversary, a local holiday, capping a month-long program with a trade bazaar, motorcades and a thanksgiving Mass."
+      },
+      {
+        "name": "Feast of San Roque",
+        "when": "August 16",
+        "desc": "The feast of Saint Roch, patron of the city and of San Roque Cathedral."
+      }
+    ],
+    "history": {
+      "heading": "Bonifacio's stronghold",
+      "body": "The name Caloocan comes from Tagalog words for the innermost area, and the town was part of Tondo until it became a separate municipality in 1815. In the 1890s it was the center of the Katipunan: Andres Bonifacio held secret meetings in its barrios, and the revolution broke out in the Balintawak area in late August 1896. Fighting returned in February 1899, when American troops took the town early in the Philippine-American War.\n\nCaloocan became a city on February 16, 1962. A 1949 law left it in two separate sections, the dense south around Monumento and the newer north toward Bulacan, and the Bonifacio Monument, erected in 1933, remains its defining landmark.",
+      "source": "https://en.wikipedia.org/wiki/Caloocan"
+    },
+    "getting_there": {
+      "intro": "South Caloocan begins just north of Manila's Tondo and Santa Cruz districts; from NAIA it is 1 to 1.5 hours by car.",
+      "methods": [
+        {
+          "icon": "train",
+          "title": "By LRT-1 to Monumento",
+          "subtitle": "20 to 30 minutes from Central Terminal",
+          "detail": "Monumento station sits beside the Bonifacio Monument, and 5th Avenue station is one stop south."
+        },
+        {
+          "icon": "bus",
+          "title": "By EDSA Carousel bus",
+          "subtitle": "frequent, all day",
+          "detail": "The EDSA busway ends at Monumento, and Victory Liner buses to northern Luzon leave from a terminal nearby."
+        },
+        {
+          "icon": "car",
+          "title": "By car",
+          "subtitle": "1 to 1.5 hours from NAIA",
+          "detail": "Take EDSA north, or Rizal Avenue and MacArthur Highway from Manila."
+        }
+      ],
+      "footer": "Jeepneys fan out from Monumento to Malabon, Navotas, Valenzuela and Quezon City."
+    },
+    "local_tip": "See Monumento, then walk south into Grace Park for a late lunch at one of the old Chinese-Filipino eateries before catching a jeepney west to Malabon for kakanin and heritage houses.",
+    "faq": [
+      {
+        "question": "What is Caloocan known for?",
+        "answer": "The Bonifacio Monument at Monumento and its history as the stronghold of Andres Bonifacio's Katipunan. La Loma Cemetery and San Roque Cathedral are the other historic stops."
+      },
+      {
+        "question": "How do I get to the Bonifacio Monument?",
+        "answer": "Take LRT-1 to Monumento station or the EDSA Carousel bus to its Monumento end; the monument stands at the rotunda beside both."
+      },
+      {
+        "question": "Can visitors walk around La Loma Cemetery?",
+        "answer": "Yes, it is a working Catholic cemetery. Visit in daylight and avoid November 1 and 2, when Undas crowds fill it."
+      }
+    ],
+    "tags": ["Bonifacio", "Revolution history", "Heritage cemetery", "Chinese-Filipino food"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Caloocan",
+      "https://en.wikipedia.org/wiki/Caloocan_Cathedral",
+      "https://en.wikipedia.org/wiki/La_Loma_Cemetery",
+      "https://en.wikivoyage.org/wiki/Caloocan",
+      "https://mb.com.ph/2025/2/1/caloocan-gov-t-to-hold-month-long-celebration-of-city-hood-anniversary",
+      "https://www.zoytotheworld.com/blog/tonys-restaurant-caloocan-city"
+    ]
+  },
+  {
+    "psgc": "137502000",
+    "town": "Malabon",
+    "province": "Metro Manila",
+    "thin": false,
+    "lede": "Malabon is an old fishing and sugar town on the northern edge of Manila Bay, laced with rivers and known across the metro for pancit Malabon and kakanin. Its heritage houses, churches and family eateries are best seen on the city's tricycle tours.",
+    "summary": [
+      "Pancit Malabon, thick rice noodles topped with seafood, is the city's signature dish.",
+      "The city's tricycle tours, launched in 2014, link heritage houses and family eateries and start at San Bartolome Church.",
+      "San Bartolome Church dates its first stone church to 1622, and Concepcion Church holds a canonically crowned image of the Immaculate Conception.",
+      "Low, flat streets flood at high tide and in heavy rain, so check the weather before going.",
+      "Jeepneys from Monumento in Caloocan are the easiest way in."
+    ],
+    "why": "Malabon still feels like an old riverside town, with ancestral houses, two historic churches and family kitchens that have made the same kakanin for generations. A morning here mixes food and history in equal parts, street by street.",
+    "when": "Go between December and May on a dry day; skip the June to October rains and high-tide days, when streets can flood. December 8 brings the Pagoda-Caracol river procession, and August 24 is the feast of San Bartolome.",
+    "where_to_base": "Malabon has few hotels for visitors, so day-trip from Manila or Quezon City by way of Monumento.",
+    "who": "Food lovers, heritage house fans and anyone curious about old Tagalog town life.",
+    "spots": [
+      {
+        "name": "San Bartolome Church",
+        "type": "church",
+        "desc": "Malabon's mother church stands a few meters from city hall; its first stone church went up in 1622 under Padre Diego de Robles, with adobe-brick columns. It burned in 1898, was repaired in 1906, was destroyed again in World War II and rebuilt in 1951, and it is the meeting point for the city's tricycle tours.",
+        "tip": "Arrive by mid-morning on a weekday if you are joining a tricycle tour, since guides meet their groups here.",
+        "photo_query": "San Bartolome Church Malabon"
+      },
+      {
+        "name": "Concepcion Church (Immaculate Conception Parish)",
+        "type": "church",
+        "desc": "The parish church of Barangay Concepcion is home to an image of the Immaculate Conception that was canonically crowned in 1986. It is the center of the Pagoda-Caracol, a river procession with street dancing held every December 8.",
+        "tip": "Pair it with Concepcion Market and Plaza nearby, where Nanay's Pancit Malabon is a regular takeout stop.",
+        "photo_query": "Concepcion Church Malabon"
+      },
+      {
+        "name": "Malabon heritage houses",
+        "type": "heritage",
+        "desc": "The old town keeps a string of ancestral homes: the Raymundo House on C. Arellano Street, said to be the oldest heritage house on the street, the adobe Sy Juco Mansion still lived in by its family, the 1935 Nepomuceno house built by a pioneer patis maker, and the Ibaviosa and Rivera houses. Most are private homes that open only for the city's guided tours.",
+        "tip": "Book the heritage tour through the City Tourism and Cultural Affairs Office; tours have run on weekdays only at the request of the house owners.",
+        "photo_query": "Raymundo House Malabon"
+      },
+      {
+        "name": "Concepcion Market and Plaza",
+        "type": "market",
+        "desc": "The public market of Barangay Concepcion, known as one of the cleanest in the city, with the plaza beside it. It is the takeout stop for pancit Malabon and cakes on the city's food tour.",
+        "tip": "Go early in the morning, when the market is freshest and the kakanin sellers are fully stocked.",
+        "photo_query": "Concepcion Market Malabon"
+      },
+      {
+        "name": "Malabon Zoo",
+        "type": "park",
+        "desc": "A private zoo founded by Manny Tangco in 1989 in Barangay Potrero, with tigers, lions, bears, deer, orangutans and snakes, many of them named after public figures. It reopened in November 2021 after the pandemic closure and still holds community events.",
+        "tip": "It opens daily in the daytime; go in the morning when it is cooler.",
+        "photo_query": "Malabon Zoo"
+      },
+      {
+        "name": "Angel Cacnio Art Gallery",
+        "type": "museum",
+        "desc": "The gallery of artist Angel Cacnio in Barangay Dampalit, showing his paintings and his designs for Philippine banknotes and coins issued in 1982 and 1983.",
+        "tip": "It is a stop on the heritage tricycle tour, so the easiest way to see it is with a guide.",
+        "photo_query": "Angel Cacnio Art Gallery Malabon"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pancit Malabon",
+        "desc": "Thick rice noodles topped with seafood such as shrimp and squid, the dish that carries the city's name across the country.",
+        "where": "Nanay's Pancit Malabon near Concepcion Market"
+      },
+      {
+        "name": "Sapin-sapin",
+        "desc": "A layered sticky rice cake eaten at merienda; Dolor's Kakanin, in business since the early 1930s, is the long-running maker.",
+        "where": "Dolor's Kakanin"
+      },
+      {
+        "name": "Broas and puto sulot",
+        "desc": "Old Malabon snacks: broas are light, crisp sponge biscuits, and puto sulot is a local rice cake, sold alongside puto bumbong and bibingka."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Pagoda-Caracol",
+        "when": "December 8",
+        "desc": "For the Feast of the Immaculate Conception, a fluvial procession carries the image of Concepcion Church on the river, together with street dancing."
+      },
+      {
+        "name": "Feast of San Bartolome",
+        "when": "August 24",
+        "desc": "The patronal fiesta of San Bartolome Church, Malabon's mother parish."
+      }
+    ],
+    "history": {
+      "heading": "Tambobong, the sugar and fish town",
+      "body": "Augustinian friars founded Tambobong as a visita of Tondo on May 21, 1599, and the town grew along the rivers and fishponds at the edge of Manila Bay. In 1859 three of its barangays broke away to form what is now Navotas. Malabon became an early industrial town: La Princesa Tabacalera opened in 1851, and the Malabon Sugar Company, founded in 1878, pioneered refined sugar in the country.\n\nDuring the revolution, the newspaper La Independencia was first printed at the Asilo de Huerfanos orphanage here. Malabon became a municipality of Rizal province in 1901, joined Metro Manila in 1975 and became a city in 2001. Its low, flat ground still floods at high tide and in heavy rain, and the Tullahan River remains part of daily life.",
+      "source": "https://en.wikipedia.org/wiki/Malabon"
+    },
+    "getting_there": {
+      "intro": "Malabon lies just west of Monumento in Caloocan and north of Navotas, about 1 to 1.5 hours from NAIA by car.",
+      "methods": [
+        {
+          "icon": "train",
+          "title": "By LRT-1 and jeepney",
+          "subtitle": "about 45 minutes from central Manila",
+          "detail": "Ride LRT-1 to Monumento, then take a Malabon-bound jeepney west to the city hall and San Bartolome area."
+        },
+        {
+          "icon": "car",
+          "title": "By car",
+          "subtitle": "1 to 1.5 hours from NAIA",
+          "detail": "Take Roxas Boulevard and R-10 north through Navotas, or EDSA to Monumento and turn west."
+        },
+        {
+          "icon": "boat",
+          "title": "By river boat from Navotas",
+          "subtitle": "a few minutes",
+          "detail": "Small boats cross between the two cities, such as the Badeo Tres from Concepcion to Daanghari in Navotas."
+        }
+      ],
+      "footer": "Tricycles are the way around town, which is why the city built its tours around them."
+    },
+    "local_tip": "Call the City Tourism and Cultural Affairs Office before you go to confirm that the tricycle food and heritage tours are running and to book a slot; they have operated on weekdays only, with drivers trained as guides.",
+    "faq": [
+      {
+        "question": "What is Malabon famous for?",
+        "answer": "Pancit Malabon and kakanin like sapin-sapin, plus its ancestral houses and the churches of San Bartolome and Concepcion."
+      },
+      {
+        "question": "How do I join a Malabon tricycle tour?",
+        "answer": "Contact the City Tourism and Cultural Affairs Office ahead of time. Tours start at San Bartolome Church and have run on weekdays only."
+      },
+      {
+        "question": "Does Malabon flood?",
+        "answer": "Yes, low-lying streets flood at high tide and during heavy rain. Check the weather and tides before going in the rainy season."
+      },
+      {
+        "question": "Where can I buy pancit Malabon?",
+        "answer": "Nanay's Pancit Malabon near Concepcion Market is a regular stop on the city's food tour."
+      }
+    ],
+    "tags": ["Pancit Malabon", "Kakanin", "Heritage houses", "Tricycle tours", "Churches"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Malabon",
+      "https://www.philstar.com/lifestyle/travel-and-tourism/2018/03/11/1795451/malabon-three-wheels",
+      "https://www.philstar.com/metro/2014/12/17/1403485/malabon-launches-tricycle-tours",
+      "https://newsinfo.inquirer.net/?p=682053",
+      "https://en.wikipedia.org/wiki/Malabon_Zoo",
+      "https://tribune.net.ph/2025/09/27/pets-families-join-world-animal-day-festivities-at-malabon-zoo"
+    ]
+  },
+  {
+    "psgc": "137503000",
+    "town": "Navotas",
+    "province": "Metro Manila",
+    "thin": true,
+    "lede": "Navotas is the fishing city of Metro Manila, a narrow strip along Manila Bay built around the Navotas Fish Port Complex. Come to see the port at work, walk the bayside Centennial Park at sunset and look into the 1890s church of San Jose.",
+    "summary": [
+      "The Navotas Fish Port Complex is the hub of the country's commercial fishing, with silent auctions and wholesale stalls that are busiest from late night to early morning.",
+      "Navotas Centennial Park, opened in 2006 for the town's centennial, faces Manila Bay off C-4 Road.",
+      "The Diocesan Shrine of San Jose de Navotas, begun in 1892, belongs to the town's first parish.",
+      "Bagoong alamang and tahong chips are local products to take home.",
+      "The city is low-lying and floods in the rainy season and at high tide."
+    ],
+    "why": "Navotas is where much of Metro Manila's fish comes ashore, and the port at work gives a raw, close look at the city's food supply. The bay-facing park and the old church make it an easy add-on to a day in Malabon.",
+    "when": "Visit between December and May; June to October typhoons and high tides flood low streets. The fish port is busiest from late night to early morning, and January brings the founding anniversary and the Pangisdaan Festival.",
+    "where_to_base": "Navotas has almost no hotels for visitors, so stay in Manila or Quezon City and come up early.",
+    "who": "Curious travelers, photographers and food lovers who want to see where the metro's fish comes from.",
+    "spots": [
+      {
+        "name": "Navotas Fish Port Complex",
+        "type": "market",
+        "desc": "Commercial fishing boats unload their catch here into rows of tubs for the bulungan, a silent auction where buyers bid in whispers. Wholesale stalls and small eateries near the wharf sell very fresh seafood, and parts of the complex are under rehabilitation.",
+        "tip": "Go before sunrise, wear closed shoes for the wet floors, keep valuables close and stay out of the porters' way.",
+        "photo_query": "Navotas Fish Port Complex"
+      },
+      {
+        "name": "Navotas Centennial Park",
+        "type": "park",
+        "desc": "A palm-lined waterfront park facing Manila Bay, opened on January 16, 2006 for the town's 100th founding anniversary on the site of a former garbage transfer station. It runs from the R-10 Bangkulasi Bridge to the Navotas Bus Terminal and hosts concerts, weekend exercise sessions and the Pangisdaan Festival.",
+        "tip": "It is open all day with free entry; come in the late afternoon for the sunset over the bay.",
+        "photo_query": "Navotas Centennial Park"
+      },
+      {
+        "name": "San Jose de Navotas Church",
+        "type": "church",
+        "desc": "The Diocesan Shrine and Parish of San Jose de Navotas was canonically erected on July 1, 1859, the year Navotas split from Malabon. The present church was begun in June 1892 with its altar finished by 1895, and it has since come through storms and war; Barangay San Jose takes its name from it.",
+        "tip": "It is on M. Naval Street; visit on March 19, the feast of Saint Joseph, to see the parish at its busiest.",
+        "photo_query": "San Jose de Navotas Church"
+      },
+      {
+        "name": "Tanza Marine Tree Park",
+        "type": "park",
+        "desc": "A strip of mangrove forest on the Manila Bay side of Barangay Tanza, locally called Isla Pulo, planted to shield the city from waves and storm surge. Its mangroves and mudflats draw migratory birds such as egrets, terns and kingfishers.",
+        "tip": "The easiest way in is to join one of the mangrove planting or coastal clean-up days that local groups and the DENR hold from time to time.",
+        "photo_query": "Tanza Marine Tree Park Navotas"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Bagoong alamang",
+        "desc": "Salted, fermented tiny shrimp paste, made by Navotas households and producers along with other fish preparations."
+      },
+      {
+        "name": "Tahong chips",
+        "desc": "Crisp chips made from mussels, a Navotas product that won a round of the city's One Barangay One Product competition in 2017."
+      },
+      {
+        "name": "Fresh seafood from the port",
+        "desc": "Fish, squid and shellfish sold straight from the wholesale stalls and cooked at the small eateries near the wharf.",
+        "where": "Around the Navotas Fish Port Complex"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Pangisdaan Festival",
+        "when": "January",
+        "desc": "Held for the January 16 founding anniversary of the fishing city, with events at Navotas Centennial Park."
+      },
+      {
+        "name": "Barangay San Roque fiesta",
+        "when": "Last Saturday and Sunday of January",
+        "desc": "Stalls fill the streets of San Roque and the Tangos area, and vendors sell kalamay along A. Dela Cruz Street."
+      },
+      {
+        "name": "Feast of San Jose",
+        "when": "March 19",
+        "desc": "The parish of San Jose de Navotas honors its patron saint."
+      }
+    ],
+    "history": {
+      "heading": "Born from a breach in the shore",
+      "body": "The name is linked to butas, Tagalog for a breach or hole, after the sea cut an opening through the land that became the Navotas River. The area belonged to Tambobong, now Malabon, until February 16, 1859, when it became a separate town, and its parish of San Jose was established the same year. Navotas joined Aguinaldo's revolutionary government on August 6, 1898.\n\nIt became a separate municipality again on January 16, 1906, the date still celebrated as its founding day. Land reclamation, including the fish port complex, later enlarged the town, and Navotas joined Metro Manila in 1975 and became a city on June 24, 2007.",
+      "source": "https://en.wikipedia.org/wiki/Navotas"
+    },
+    "getting_there": {
+      "intro": "Navotas sits on the bay shore northwest of Manila's Tondo district, about 1 to 1.5 hours from NAIA by car.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By city bus to the Navotas terminal",
+          "subtitle": "from EDSA and Manila",
+          "detail": "City buses end at the government terminal at the end of R-10, right beside Navotas Centennial Park."
+        },
+        {
+          "icon": "car",
+          "title": "By car via R-10",
+          "subtitle": "1 to 1.5 hours from NAIA",
+          "detail": "Follow Roxas Boulevard north past the Port of Manila and Tondo onto R-10, the coastal road into Navotas."
+        },
+        {
+          "icon": "boat",
+          "title": "By river boat",
+          "subtitle": "a few minutes",
+          "detail": "Small boats cross from Malabon, and commuter boats from the San Roque pier serve Barangay Tanza, which is cut off by water."
+        }
+      ],
+      "footer": "Tricycles and pedicabs cover the narrow streets, and jeepneys link Navotas with Malabon, Monumento and Manila."
+    },
+    "local_tip": "Pair Navotas with Malabon on the same day: see the fish port at dawn, eat a seafood breakfast near the wharf, then cross by small boat or jeepney to Malabon for kakanin and heritage houses.",
+    "faq": [
+      {
+        "question": "Can tourists visit the Navotas Fish Port?",
+        "answer": "It is a working wholesale port rather than a tourist site, so go as a buyer would: early, in closed shoes, and keeping clear of the porters."
+      },
+      {
+        "question": "What else is there to do in Navotas?",
+        "answer": "Walk Navotas Centennial Park by the bay, visit the San Jose de Navotas church, and join a mangrove planting at Tanza Marine Tree Park if one is scheduled."
+      },
+      {
+        "question": "When is the best time to see the fish port?",
+        "answer": "From late night to early morning, when boats unload and the auctions run."
+      }
+    ],
+    "tags": ["Fish port", "Seafood", "Bay park", "Mangroves", "Churches"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Navotas",
+      "https://en.wikipedia.org/wiki/Navotas_Centennial_Park",
+      "https://en.wikivoyage.org/wiki/Navotas",
+      "https://dioceseofkalookan.ph/dok-san-jose-de-navotas-parish/",
+      "https://ph.oceana.org/blog/bulungan-navotas-fish-complex/",
+      "https://www.britannica.com/place/Navotas",
+      "https://www.pressreader.com/philippines/manila-times/20171213/282037622508125",
+      "https://mb.com.ph/2026/07/12/marcos-inspects-navotas-fish-port-rehabilitation"
+    ]
+  }
+]
