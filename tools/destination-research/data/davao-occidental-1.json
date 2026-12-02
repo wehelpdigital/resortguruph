@@ -1,0 +1,785 @@
+[
+    {
+        "psgc": "118601000",
+        "town": "Don Marcelino",
+        "province": "Davao Occidental",
+        "thin": true,
+        "lede": "Don Marcelino is a quiet coconut and farming town on the Davao Gulf coast between Malita and Jose Abad Santos, carved out of Malita in 1979. Most travelers pass through on the road south, and those who stop can see a 1930 house that holds Manobo and B'laan artifacts and a hilltop town hall with views of the sea.",
+        "summary": [
+            "Don Marcelino sits on the coastal highway south of Malita, on the way to Jose Abad Santos and the pump boats to the Sarangani Islands.",
+            "It has 15 barangays; Kinanga is the poblacion, and North Lamidan is the easternmost barangay in the province.",
+            "The sights are few: the Big House, the oldest building in town, and the Old Municipal Hall on a hilltop in Kinanga.",
+            "South of town several rivers have no bridges, and hard rain can cut off the southern end of Don Marcelino and all of Jose Abad Santos until the water drops.",
+            "Malita, the provincial capital to the north, has far more places to stay and eat, so most visitors base there."
+        ],
+        "why": "Don Marcelino is a stop on the long coastal drive to the southern tip of Mindanao rather than a destination on its own. Its American-era Big House and the story of the Maruya family's plantation days add some history to the trip, and the coconut-lined coast is picturesque on a clear day.",
+        "when": "Come between February and May; February is usually the driest month, and June to August brings the most rain. Heavy rain floods the unbridged river crossings on the highway south, so a dry spell also makes the onward trip easier.",
+        "where_to_base": "Base in Malita, which has hotels, banks and restaurants, and see Don Marcelino on the way to or from Jose Abad Santos.",
+        "who": "Road trippers heading for Mindanao's southern tip and travelers interested in local history and lumad culture.",
+        "spots": [
+            {
+                "name": "Big House",
+                "type": "heritage",
+                "desc": "The oldest building in Don Marcelino, built in 1930 by an American soldier named Paul and later awarded to William Joyce Sr. It served as a meeting place and a garrison for soldiers, and its design mixes Japanese and American influences. Today it keeps a collection of Manobo and B'laan artifacts, among them an agong, a bow and spear, a takmon (woman's dress) and old rifles.",
+                "tip": "The provincial government lists it as a heritage site but gives no visiting hours, so ask at the municipal hall in Kinanga before you go.",
+                "photo_query": "Big House Don Marcelino Davao Occidental"
+            },
+            {
+                "name": "Old Municipal Hall",
+                "type": "heritage",
+                "desc": "The first municipal hall built in Don Marcelino, finished in 1983 under Mayor Vicente Maruya Sr. on about 5.8 hectares of hilly land given by several landowners. It sits on a hilltop in Barangay Kinanga and looks out over the town, the mountains and the sea.",
+                "tip": "It is in the poblacion, a short tricycle ride from the highway; late afternoon gives the clearest view over the coast.",
+                "photo_query": "Old Municipal Hall Kinanga Don Marcelino"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Buko (young coconut)",
+                "desc": "Coconut plantations line much of the highway through Don Marcelino, and coconuts are one of the province's main products, shipped north to Davao City. A fresh buko is the easy snack on the drive."
+            }
+        ],
+        "festivals": [
+            {
+                "name": "Pagsabadan Festival",
+                "when": "December",
+                "desc": "Listed by the provincial government as Don Marcelino's town festival. Ask the municipal hall for the program and exact dates."
+            }
+        ],
+        "history": {
+            "heading": "A town named for a planter",
+            "body": "Don Marcelino was once the forested interior of Malita, home to Tagakaulo, B'laan and Manobo communities. Don Marcelino Maruya, the first Filipino plantation owner in Malita, opened these lands, settled in what is now Barangay Talaguton and started schooling for the hill tribes. The town carries his name, and his son Vicente S. Maruya became its first appointed mayor.\n\nAssemblyman Benjamin V. Bautista Sr. filed the bill for the new town, and Batas Pambansa Bilang 47 was signed on December 19, 1979, separating six barangays from Malita: Talaguton, Lawa, Nueva Villa, Calian, Lamidan and Kiobog. The municipality was inaugurated on April 1, 1980, with Lawa as its first seat of government, and it moved from Davao del Sur to the new province of Davao Occidental after the October 28, 2013 plebiscite.",
+            "source": "https://davaooccidental.gov.ph/municipalities-don-marcelino/"
+        },
+        "getting_there": {
+            "intro": "Don Marcelino is on the coastal highway south of Malita. From Davao City, ride to Malita first, then continue south.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "By bus from Davao City to Malita",
+                    "subtitle": "about 3 to 4 hours",
+                    "detail": "Buses and vans for Malita leave the Ecoland terminal in Davao City and pass Digos and Santa Maria on the way."
+                },
+                {
+                    "icon": "bus",
+                    "title": "By bus or habal-habal from Malita",
+                    "subtitle": "south along the coast",
+                    "detail": "Buses run from Malita to Don Marcelino, and habal-habal drivers make the trip too. The road gets rougher the farther south you go."
+                }
+            ],
+            "footer": "Tricycles and habal-habal cover the poblacion and the barangays."
+        },
+        "local_tip": "Watch the sky before heading south of Don Marcelino. Several river crossings on the highway have no bridge, and after a downpour locals simply wait for the water to go down rather than risk it.",
+        "faq": [
+            {
+                "question": "What is there to see in Don Marcelino?",
+                "answer": "The Big House, a 1930 building with a collection of Manobo and B'laan artifacts, and the Old Municipal Hall on a hilltop in Kinanga. Both fit into a few hours on the way to Jose Abad Santos."
+            },
+            {
+                "question": "Where should I stay when visiting Don Marcelino?",
+                "answer": "Malita, the provincial capital to the north, has the most lodging and restaurants. Treat Don Marcelino as a half-day stop."
+            },
+            {
+                "question": "How do I get to Don Marcelino from Davao City?",
+                "answer": "Take a bus or van from the Ecoland terminal to Malita, about 3 to 4 hours, then a bus or habal-habal south along the coast."
+            },
+            {
+                "question": "When is the Don Marcelino festival?",
+                "answer": "The provincial government lists the Pagsabadan Festival in December. Confirm the dates with the municipal hall."
+            },
+            {
+                "question": "Is the road through Don Marcelino passable in the rainy season?",
+                "answer": "Heavy rain is the main problem. South of town several rivers have no bridges, and the road can close until the water drops, so travel in daylight and in dry weather."
+            }
+        ],
+        "tags": [
+            "Heritage house",
+            "Lumad culture",
+            "Coastal road",
+            "Davao Gulf"
+        ],
+        "sources": [
+            "https://davaooccidental.gov.ph/municipalities-don-marcelino/",
+            "https://davaooccidental.gov.ph/big-house/",
+            "https://davaooccidental.gov.ph/old-municipal-hall/",
+            "https://davaooccidental.gov.ph/?p=6555",
+            "https://en.wikipedia.org/wiki/Don_Marcelino",
+            "https://en.wikipedia.org/wiki/Jose_Abad_Santos,_Davao_Occidental",
+            "https://www.ivanhenares.com/2013/02/davao-occidental-road-adventure-to.html"
+        ]
+    },
+    {
+        "psgc": "118602000",
+        "town": "Jose Abad Santos",
+        "province": "Davao Occidental",
+        "thin": false,
+        "lede": "Jose Abad Santos, or JAS, is the southernmost town on mainland Mindanao, a long coastal municipality that ends at Tinaca Point and faces the Sarangani Islands across the strait. It suits travelers after empty beaches of black, brown and white sand, a lighthouse at the tip of Mindanao and the short boat crossing to Balut Island.",
+        "summary": [
+            "JAS is the southernmost municipality on mainland Mindanao and the second largest town in Davao Occidental, with 26 barangays and Caburan Small as its poblacion.",
+            "Tinaca Point, the southernmost point of Mindanao, has had a light station since 1916 and looks out over the Celebes Sea toward Balut and Sarangani islands.",
+            "Balangonan, near the tip of the peninsula, is the jump-off for pump boats to Mabila on Balut Island, about 1.5 hours across the strait.",
+            "Roads are rough: many stretches are unpaved, some rivers have no bridges, and heavy rain can leave the town cut off for hours.",
+            "The Kap'yaan Festival, also spelled Kepiyaan, is the town's big cultural celebration, usually held in February."
+        ],
+        "why": "JAS is as far south as you can drive in Mindanao, and its beaches see few visitors. It is also the shortest sea route to the Sarangani Islands, so it pairs well with a trip to Balut.",
+        "when": "February to May is the safer window; June and July are the wettest months, and the southwest monsoon raises the waves in the strait to Balut. Rain can also close the unbridged river crossings on the highway, so leave a spare day in your plans.",
+        "where_to_base": "Lodging in JAS is limited and basic, so book ahead or base in Malita, about three hours north by road. Spend a night in JAS if you are catching a boat to Balut from Balangonan.",
+        "who": "Road trippers chasing Mindanao's southern tip, beach campers and island hoppers bound for Balut who can handle rough roads.",
+        "spots": [
+            {
+                "name": "Tinaca Point Lighthouse",
+                "type": "landmark",
+                "desc": "Tinaca Point is the southernmost point of Mindanao and marks the line between the Celebes Sea to the west and the Philippine Sea to the east. A light station has stood here since 1916; the present tower is an 11-meter white concrete lighthouse with a buttressed base, beside a coastwatch station. From the grounds you look across the water to Balut and Sarangani islands.",
+                "tip": "The grounds are open but the tower is closed to climbers, and there are no stores or toilets near the point, so bring water and snacks.",
+                "photo_query": "Tinaca Point Lighthouse Jose Abad Santos"
+            },
+            {
+                "name": "Culaman Beach",
+                "type": "beach",
+                "desc": "A shoreline of mixed sand and rock in Barangay Culaman, beside the ancestral house of the Joyce family, the clan that has given the town several of its mayors. A newer lighthouse on the point above gives a wide view of the Culaman shore, and a small cove of fairly white sand lies farther down the coast.",
+                "tip": "Wear water shoes for the rocky stretches and ask locals to point you to the cove.",
+                "photo_query": "Culaman Beach Jose Abad Santos Davao Occidental"
+            },
+            {
+                "name": "JAS Baywalk",
+                "type": "beach",
+                "desc": "A seaside leisure area in Barangay Caburan Small, the poblacion, that the municipal government began promoting as a surfing spot to bring visitors back after the pandemic. It is the town's main place for an evening walk by the sea.",
+                "tip": "Waves depend on the season, so ask locally about surf conditions before you haul a board down.",
+                "photo_query": "Jose Abad Santos Baywalk Caburan"
+            },
+            {
+                "name": "Old Municipal Hall",
+                "type": "heritage",
+                "desc": "The town's old municipal hall, already more than fifty years old in 2013, which residents have kept standing a few meters from the new building. JAS set up its seat of government in what is now Caburan Small in 1958, under Mayor John Joyce.",
+                "tip": "It stands beside the new municipal hall in the poblacion, an easy stop before you head to the beaches.",
+                "photo_query": "Old Municipal Hall Jose Abad Santos Davao Occidental"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Lansones",
+                "desc": "In season, Manobo children sell bags of lansones along the road south to JAS, a sweet snack for the long ride.",
+                "where": "Roadside sellers on the highway from Malita"
+            },
+            {
+                "name": "Bangus (milkfish)",
+                "desc": "Milkfish and tilapia farming, together with copra, are the town's main sources of income, so fresh bangus from local fishponds is easy to find."
+            }
+        ],
+        "festivals": [
+            {
+                "name": "Kap'yaan Festival (Kepiyaan Festival)",
+                "when": "Usually February (2026 edition: April 18 to 20)",
+                "desc": "The town's yearly cultural festival, with a float parade, a cultural dance competition and the B'ya te Jose Abad Santos pageant. The 15th edition was held on February 18 and 19, 2025."
+            }
+        ],
+        "history": {
+            "heading": "Named for a wartime Chief Justice",
+            "body": "JAS began as the barrios of Batulaki and Caburan in Malita, home to Manobo and B'laan communities who were later joined by settlers from Bohol, Cebu and Luzon. The two barrios broke away in 1948 to form a new town called Trinidad, with Caburan as its poblacion, and in 1955 Republic Act 1206 renamed it after José Abad Santos, the Chief Justice of the Supreme Court executed by Japanese forces during World War II.\n\nThe Sarangani and Balut islands belonged to the town until June 11, 1978, when they became the separate municipality of Sarangani. JAS stayed with Davao del Sur until the October 28, 2013 plebiscite moved it to the new province of Davao Occidental.",
+            "source": "https://en.wikipedia.org/wiki/Jose_Abad_Santos,_Davao_Occidental"
+        },
+        "getting_there": {
+            "intro": "JAS is at the end of the coastal highway, roughly three hours south of Malita by way of Don Marcelino. Most travelers start in Davao City.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "By bus to Malita, then van south",
+                    "subtitle": "5 hours or more from Davao City",
+                    "detail": "Take a bus from Davao City's Ecoland terminal to Malita, then a van or habal-habal for the ride of about three hours south through Don Marcelino. Vans from Malita do not keep a fixed schedule."
+                },
+                {
+                    "icon": "car",
+                    "title": "By private van from Davao City",
+                    "subtitle": "5 hours or more",
+                    "detail": "Private vans run between Davao City and JAS and pick passengers up at their hotels; arrange the pickup with the driver ahead of time."
+                }
+            ],
+            "footer": "Habal-habal handle most trips between barangays. Pump boats to Mabila on Balut Island leave from Balangonan and take about 1.5 hours in calm weather."
+        },
+        "local_tip": "Skip the pump boat from Balangonan to Balut during the monsoon months, when waves from different directions meet in the strait. The overnight ferry from General Santos is the steadier choice then.",
+        "faq": [
+            {
+                "question": "Where is the southernmost point of Mindanao?",
+                "answer": "Tinaca Point in Jose Abad Santos, Davao Occidental. A lighthouse stands on the point, looking out over the Celebes Sea to Balut and Sarangani islands."
+            },
+            {
+                "question": "How do I get to Jose Abad Santos from Davao City?",
+                "answer": "Ride a bus from Ecoland to Malita, then a van or habal-habal for about three more hours south. Expect five hours or more in total, longer after heavy rain."
+            },
+            {
+                "question": "Can I go to Balut Island from JAS?",
+                "answer": "Yes. Pump boats cross from Balangonan to Mabila in about 1.5 hours, but avoid the crossing in monsoon weather."
+            },
+            {
+                "question": "When is the Kap'yaan Festival?",
+                "answer": "It is usually held in February, as in 2025 (February 18 and 19). The 2026 edition ran April 18 to 20, so confirm the dates with the municipality."
+            },
+            {
+                "question": "Is there a place to stay in JAS?",
+                "answer": "Yes, but options are few and simple. Book ahead, or stay in Malita and make JAS a long day trip."
+            }
+        ],
+        "tags": [
+            "Southern tip of Mindanao",
+            "Lighthouse",
+            "Beaches",
+            "Surfing",
+            "Gateway to Balut"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Jose_Abad_Santos,_Davao_Occidental",
+            "https://davaooccidental.gov.ph/municipalities-jose-abad-santos/",
+            "https://www.ivanhenares.com/2013/02/davao-occidental-adventure-in-jose-abad.html",
+            "https://en.wikipedia.org/wiki/Tinaca_Point",
+            "https://www.ibiblio.org/lighthouse/phms.htm",
+            "https://sandee.com/philippines/davao-region/jose-abad-santos/tinaca-beach",
+            "https://www.pna.gov.ph/articles/1168069",
+            "https://www2.spamast.edu.ph/spamast-jas-extension-campus-shines-at-15th-kapyaan-festival-secure-2nd-runner-up-in-float-competition",
+            "https://www2.spamast.edu.ph/spamast-jas-extension-shines-at-16th-kepiyaan-festival-2026/",
+            "https://airplanemodetravel.blogspot.com/2018/02/municipality-of-sarangani-davao.html"
+        ]
+    },
+    {
+        "psgc": "118603000",
+        "town": "Malita",
+        "province": "Davao Occidental",
+        "thin": false,
+        "lede": "Malita is the capital and largest town of Davao Occidental, a fishing and farming center on the western shore of the Davao Gulf with strong lumad and Muslim communities. Travelers use it as the base for the province and come for the full-moon Gaginaway Festival in November, a protected cove for snorkeling and diving, and the century-old image of the Virgin of the Rosary.",
+        "summary": [
+            "Malita is the provincial capital and commercial hub, with hospitals, banks, colleges and shops, which makes it the natural base for the province.",
+            "Tagakaulo, B'laan, Manobo and Muslim communities live alongside Visayan settlers, and all four groups take part in the Gaginaway Festival on the full moon of November.",
+            "Tubalan Cove is a marine sanctuary watched over by Bantay Dagat boats, with corals and a prewar Japanese plane wreck for divers.",
+            "Buses from Davao City's Ecoland terminal reach Malita in about 3 to 4 hours.",
+            "Try the town's adlai and the ice cream made by women in Barangay Buhangin, in flavors like malunggay, durian and spicy sili."
+        ],
+        "why": "Malita has the most services in Davao Occidental and sits midway down the coast, so every other town is a day trip or an onward leg from here. It also puts the province's cultures in front of you, from the blue and gold mosque of the fishing village to the torch parade of Gaginaway.",
+        "when": "February is the driest month and June to September the wettest, so plan beach and boat days for the first half of the year. Come in November for the Gaginaway Festival on the full moon and Araw ng Malita on November 17.",
+        "where_to_base": "Stay in the poblacion for easy access to buses, the market and the tourism office, or at one of the small beach resorts along the coast if you want the sea outside your door.",
+        "who": "Travelers who want a practical base for the province, festival goers, snorkelers and divers, and anyone curious about lumad and Muslim Mindanao.",
+        "spots": [
+            {
+                "name": "Santo Rosario Parish Church",
+                "type": "church",
+                "desc": "Malita's Catholic parish, established in 1947 and home of the Birhen sa Santo Rosario de Malita, a century-old image of the Virgin. Bishop Guillermo Afable crowned the image during the parish's diamond jubilee in October 2022, the first episcopal coronation of an image in Southern Mindanao, and the provincial government named Our Lady of the Rosary of Malita patroness of Davao Occidental in 2024.",
+                "tip": "Visit around October 7, the parish fiesta, or on Easter Sunday, when devotees gather petals from the image during the Sugat procession.",
+                "photo_query": "Santo Rosario Parish Malita Davao Occidental"
+            },
+            {
+                "name": "Jamiri Musa Mosque",
+                "type": "landmark",
+                "desc": "A bright blue and gold mosque in the coastal Musa Compound and Fishing Village area, where several mosques serve Malita's Muslim community. It is the most striking of them, and it shows a side of the town that visitors coming only for the beaches miss.",
+                "tip": "Dress modestly, ask before going inside or taking photos of people, and avoid the Friday midday prayers.",
+                "photo_query": "Jamiri Musa Mosque Malita"
+            },
+            {
+                "name": "Tubalan Cove",
+                "type": "dive site",
+                "desc": "A cove on the Malita coast that the municipal government declared a marine sanctuary, patrolled by Bantay Dagat boats run by local fishermen. The water is clear, with healthy corals and fish, and divers can visit a prewar Japanese plane wreck. Malita Dives, a boat-shaped beach house on stilts beside a large rock, offers snorkeling, diving and boat rides on request.",
+                "tip": "Arrange your visit ahead with the resort or the Malita Tourism Office, since the cove is a protected area.",
+                "photo_query": "Tubalan Cove Malita"
+            },
+            {
+                "name": "Lais Beach",
+                "type": "beach",
+                "desc": "A beach in Barangay Lais, where the Davao Occidental Provincial Capitol stands, and the spot where Malita locals learn to surf.",
+                "tip": "Ask around the beach or at the tourism office about boards and the season for waves before you go.",
+                "photo_query": "Lais Beach Malita"
+            },
+            {
+                "name": "Divine Mercy Shrine",
+                "type": "church",
+                "desc": "A shrine and chapel on a hill overlooking the bay, with a cross that lights up at night to guide fishermen home. The hilltop gives a wide view of the Malita coast.",
+                "tip": "Go in the late afternoon and stay until dark to see the cross lit.",
+                "photo_query": "Divine Mercy Shrine Malita Davao Occidental"
+            },
+            {
+                "name": "Kablolan Falls",
+                "type": "waterfall",
+                "desc": "One of several waterfalls in Malita's uplands, made up of two drops of about 30 and 50 feet. The highland barangays also hold Kipanan Falls, a set of ten falls of different widths and heights, and the 80-foot Indalugong Falls, in forests that upland communities help protect.",
+                "tip": "Access to the upland barangays is rough, so arrange a local guide through the Malita Tourism Office first.",
+                "photo_query": "Kablolan Falls Malita Davao Occidental"
+            },
+            {
+                "name": "Women's Pasalubong Center",
+                "type": "market",
+                "desc": "A souvenir center in Barangay Lacaron, opened in May 2025 by the Malita Tourism Office and the Federation of Women. It gathers local products in one place for visitors looking for pasalubong.",
+                "tip": "Stop on your way out of town so your purchases don't ride around with you for days.",
+                "photo_query": "Malita Women's Pasalubong Center Lacaron"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Malita adlai",
+                "desc": "Adlai is a grain grown in Malita and eaten in place of rice. It is gluten-free, low on the glycemic index and high in protein and fiber."
+            },
+            {
+                "name": "Buhangin ice cream (WEBB Ice Cream)",
+                "desc": "Ice cream made by a women's group in Barangay Buhangin, in local flavors such as kalabasa, malunggay, durian and spicy sili."
+            },
+            {
+                "name": "Malita native coffee",
+                "desc": "Coffee grown in Malita, known for a strong but gentle flavor."
+            }
+        ],
+        "festivals": [
+            {
+                "name": "Gaginaway Festival",
+                "when": "Full moon of November",
+                "desc": "A celebration of unity and good harvests among Malita's four main groups, the Tagakaulo, B'laan, Muslim and Manobo, with cultural dances and a torch parade under the full moon. In Tagakaulo the name means a gathering."
+            },
+            {
+                "name": "Araw ng Malita",
+                "when": "November 17",
+                "desc": "The founding anniversary of the town, which became a municipality in 1936."
+            },
+            {
+                "name": "Feast of Our Lady of the Holy Rosary",
+                "when": "October 7",
+                "desc": "Malita's parish fiesta, honoring the Birhen sa Santo Rosario de Malita, now patroness of the province."
+            }
+        ],
+        "history": {
+            "heading": "From a lost suitcase to a provincial capital",
+            "body": "Tagakaulo, B'laan and Manobo communities lived on this coast long before the Spanish came; in 1887 the Jesuit Pablo Pastells counted almost 7,000 Tagakaulo in Malita, Malalag and Lais. A popular story says the name comes from maleta, Spanish for suitcase, after Don Mariano Peralta, a veteran of the Spanish-American War, lost his bag crossing a river and shouted for help. Migrants from the Visayas, mostly from Cebu, arrived under American rule, followed by settlers from Luzon.\n\nPresident Manuel Quezon made Malita a municipality in November 1936, the first town established in this part of Davao. It later gave up land to form Trinidad, now Jose Abad Santos, in 1948 and Don Marcelino in 1979. After the October 28, 2013 plebiscite, Malita became the capital of the new province of Davao Occidental.",
+            "source": "https://en.wikipedia.org/wiki/Malita"
+        },
+        "getting_there": {
+            "intro": "Malita is about 62 km south of Digos on the coastal highway, and regular buses run there from Davao City.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "By bus from Davao City",
+                    "subtitle": "about 3 to 4 hours",
+                    "detail": "Air-conditioned and ordinary buses leave Davao City's Ecoland terminal for Malita, passing Digos and Santa Maria and stopping in most towns along the way."
+                },
+                {
+                    "icon": "car",
+                    "title": "By car via Digos and Sulop",
+                    "subtitle": "about 2.5 to 3 hours",
+                    "detail": "Drive south on the Pan-Philippine Highway to Sulop, then take the provincial highway down the coast through Santa Maria to Malita."
+                }
+            ],
+            "footer": "Tricycles and habal-habal cover the poblacion and nearby barangays; buses, vans and habal-habal continue south to Don Marcelino and Jose Abad Santos."
+        },
+        "local_tip": "The Municipal Tourism Office at the Municipal Hall in the poblacion is the place to ask about guides for the upland falls and visits to Tubalan Cove. It is open on weekdays only.",
+        "faq": [
+            {
+                "question": "What is Malita known for?",
+                "answer": "It is the capital of Davao Occidental, known for the full-moon Gaginaway Festival, the crowned image of the Birhen sa Santo Rosario de Malita and the marine sanctuary at Tubalan Cove."
+            },
+            {
+                "question": "How long is the trip from Davao City to Malita?",
+                "answer": "About 3 to 4 hours by bus from the Ecoland terminal, or around 2.5 hours by private van."
+            },
+            {
+                "question": "When is the Gaginaway Festival?",
+                "answer": "On the full moon of November each year, close to Araw ng Malita on November 17."
+            },
+            {
+                "question": "Can I snorkel or dive in Malita?",
+                "answer": "Yes, at Tubalan Cove, a marine sanctuary with corals and a prewar Japanese plane wreck. Arrange the trip ahead through the resort there or the tourism office."
+            },
+            {
+                "question": "What should I buy in Malita?",
+                "answer": "Adlai, native coffee and the Buhangin women's ice cream. The Women's Pasalubong Center in Lacaron gathers local products in one stop."
+            }
+        ],
+        "tags": [
+            "Provincial capital",
+            "Gaginaway Festival",
+            "Marine sanctuary",
+            "Lumad culture",
+            "Waterfalls",
+            "Adlai"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Malita",
+            "https://davaooccidental.gov.ph/municipalities-malita/",
+            "https://malita.gov.ph/?p=1336",
+            "https://malita.gov.ph/directory/municipal-tourism-office/",
+            "https://malita.gov.ph/?p=3476",
+            "https://www.sunstar.com.ph/davao/lifestyle/alcantara-malita-dives-resort-in-a-sanctuary",
+            "https://www.davaocatholicherald.com/2022/10/episcopal-coronation-of-sto-rosario-de-malita/",
+            "https://www.ivanhenares.com/2013/02/davao-occidental-road-adventure-to.html",
+            "https://edgedavao.net/destinations/2010/05/davao-del-sur-the-pride-of-the-south",
+            "https://ditosapilipinas.com/mindanao/lifestyle-features/article/08/01/2024/davao-occidental-ph-ecotourism/851"
+        ]
+    },
+    {
+        "psgc": "118604000",
+        "town": "Santa Maria",
+        "province": "Davao Occidental",
+        "thin": false,
+        "lede": "Santa Maria is the first Davao Occidental town on the road from Davao City, a coastal municipality on Malalag Bay and the Davao Gulf. Travelers stop for its white sand coves, nicknamed Little Boracay, and the short climb up Mount Monkeyawa for a view over the bay.",
+        "summary": [
+            "Santa Maria is about 90 km and 2.5 hours from Davao City on the bus line to Malita, and about 40 km before Malita itself.",
+            "Mount Monkeyawa (also spelled Monkyawa) rises behind the municipal hall; a 2 to 3 hour hike reaches a summit shrine with views of Malalag Bay and the Davao Gulf.",
+            "The white sand around Sitio Colagsing in Barangay Tanglad earned the town its Little Boracay nickname, and small beach resorts line the coast.",
+            "Mobile data is weak near the beaches, with only some networks getting a signal, so download maps before you go.",
+            "The town's festival, the Pangapog Festival, is held in October."
+        ],
+        "why": "Santa Maria is the closest Davao Occidental beach town to Davao City, near enough for a weekend. You can climb Monkeyawa in the morning and spend the afternoon on a white sand cove.",
+        "when": "February is the driest month and July the wettest, so the first half of the year is best for the hike and the beaches. After heavy rain the dirt roads down to the coves turn muddy.",
+        "where_to_base": "Stay at one of the small beach resorts on the coast, such as Splash Blue Beach Resort at the end of the traverse trail from Monkeyawa, or base in Malita, about 40 km south, for more choices.",
+        "who": "Weekend beachgoers from Davao City, casual hikers and families who want a simple, quiet resort.",
+        "spots": [
+            {
+                "name": "Mount Monkeyawa",
+                "type": "mountain",
+                "desc": "A low mountain of about 430 meters that rises behind the Santa Maria municipal hall. The 3 km trail climbs past slopes planted with corn to a summit with a Santo Niño shrine and a 360-degree view of Malita, Malalag, Sulop, Padada, Malalag Bay and the Davao Gulf. Hikers rate it an easy climb, about 2 to 3 hours up.",
+                "tip": "Start early from the poblacion with a local guide; habal-habal can ride the dirt road halfway up, and a traverse trail drops down the other side to the beach resorts.",
+                "photo_query": "Mount Monkeyawa Santa Maria Davao Occidental"
+            },
+            {
+                "name": "Little Boracay (Kulagsing Beach)",
+                "type": "beach",
+                "desc": "The white sand coast around Sitio Colagsing, also written Kulagsing, a fishing village in Barangay Tanglad that picked up the Little Boracay nickname for its pale sand and clear water. Several small resorts trade on the name, including Mariscal Beach Resort, about 6 km from the town proper, with open cottages and a canteen. Bitaug Beach lies on the far side of a small hill that runs into the sea.",
+                "tip": "From the highway it is several kilometers of rough road, easiest by habal-habal; you can also come by pump boat from Malalag in about 30 minutes.",
+                "photo_query": "Little Boracay Santa Maria Davao Occidental"
+            },
+            {
+                "name": "Our Lady of the Assumption Parish",
+                "type": "church",
+                "desc": "Santa Maria's parish church, founded in 1965 and dedicated to Our Lady of the Assumption, with the Holy Cross of Santa Maria school behind it.",
+                "tip": "Mass schedules change on feast days, so check with the parish office if you want to attend a service.",
+                "photo_query": "Our Lady of the Assumption Parish Santa Maria Davao Occidental"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Buko (young coconut)",
+                "desc": "Coconuts grow all over Santa Maria's slopes and shore, and the caretakers of the summit shrine on Monkeyawa have greeted hikers with giant buko."
+            },
+            {
+                "name": "Fresh catch",
+                "desc": "Fishing is one of Santa Maria's main livelihoods, with fish sanctuaries along the coast, so fresh fish is the everyday meal in town."
+            }
+        ],
+        "festivals": [
+            {
+                "name": "Pangapog Festival",
+                "when": "October",
+                "desc": "Santa Maria's town festival, listed by the provincial government. Ask the municipal hall for the program and exact dates."
+            },
+            {
+                "name": "Feast of the Assumption",
+                "when": "August 15",
+                "desc": "Feast day of the parish patroness, Our Lady of the Assumption."
+            }
+        ],
+        "history": {
+            "heading": "From Kibulan to Santa Maria",
+            "body": "The area was first called Kibulan, after its many streams and creeks, and the Tagakaulo who lived here are said to have chosen the name Dool before Santa Maria took hold. It grew as part of Malalag, and an executive order under President Diosdado Macapagal in 1965 first tried to make it a separate town.\n\nRepublic Act 4743 created the municipality on June 18, 1966, from barangays and barrios of Malalag, with Basiawan as its first seat. Santa Maria joined Davao del Sur when the old Davao province was split in 1967 and moved to Davao Occidental after the October 28, 2013 plebiscite. Its municipal hall stands at the foot of Mount Monkeyawa.",
+            "source": "https://en.wikipedia.org/wiki/Santa_Maria,_Davao_Occidental"
+        },
+        "getting_there": {
+            "intro": "Santa Maria is the first Davao Occidental town on the coastal highway south from Davao City, about 90 km away.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "By bus from Davao City",
+                    "subtitle": "about 2.5 hours",
+                    "detail": "Take any Malita-bound bus from the Ecoland terminal and get off at the Santa Maria poblacion. Habal-habal and tricycles wait on the highway for the ride to the resorts."
+                },
+                {
+                    "icon": "boat",
+                    "title": "By pump boat from Malalag",
+                    "subtitle": "about 30 minutes",
+                    "detail": "Pump boats from Malalag in Davao del Sur cross to the Little Boracay coast and skip the rough road."
+                }
+            ],
+            "footer": "Habal-habal, also called skylab here, and tricycles are the way around town; the roads to the beaches are rough and partly unpaved."
+        },
+        "local_tip": "Bring cash and download offline maps. Signal is patchy near the beaches, and the resorts may not have internet.",
+        "faq": [
+            {
+                "question": "How do I get to Santa Maria, Davao Occidental from Davao City?",
+                "answer": "Ride a Malita-bound bus from the Ecoland terminal and get off at the Santa Maria poblacion, about 2.5 hours. A habal-habal takes you on to the beach resorts."
+            },
+            {
+                "question": "Where is Little Boracay in Santa Maria?",
+                "answer": "It is the white sand coast around Sitio Colagsing in Barangay Tanglad, reached by several kilometers of rough road from the highway or a 30-minute pump boat ride from Malalag."
+            },
+            {
+                "question": "How hard is the Mount Monkeyawa hike?",
+                "answer": "It is an easy climb of about 3 km and 2 to 3 hours to the summit shrine. Hire a local guide and start early to beat the midday heat."
+            },
+            {
+                "question": "Is Santa Maria good for a weekend trip?",
+                "answer": "Yes. Two days covers the Monkeyawa hike and a night at a beach resort."
+            },
+            {
+                "question": "When is the Santa Maria festival?",
+                "answer": "The Pangapog Festival is held in October."
+            }
+        ],
+        "tags": [
+            "Beaches",
+            "Little Boracay",
+            "Hiking",
+            "Malalag Bay",
+            "Weekend trip"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Santa_Maria,_Davao_Occidental",
+            "https://davaooccidental.gov.ph/sta-maria/",
+            "https://davaooccidental.gov.ph/?p=6555",
+            "https://transitpinas.com/monkyawa-davao-occidental/",
+            "https://www.ivanhenares.com/2013/02/davao-occidental-road-adventure-to.html",
+            "https://edgedavao.net/destinations/2010/05/davao-del-sur-the-pride-of-the-south",
+            "https://mindanews.com/?p=101410",
+            "https://beachanatic.blogspot.com/2024/12/santa-maria-davao-occidental.html"
+        ]
+    },
+    {
+        "psgc": "118605000",
+        "town": "Sarangani",
+        "province": "Davao Occidental",
+        "thin": false,
+        "lede": "Sarangani is the island town at the bottom of Davao Occidental, made up of Balut Island, Sarangani Island and the islet of Olanivan in the Celebes Sea, close to Indonesia's Sangihe Islands. It rewards patient travelers with a ring of white sand on Olanivan, hot springs on the slopes of the potentially active Balut volcano and a Sangil culture that crosses the border.",
+        "summary": [
+            "The municipality has 12 barangays on two main islands; Mabila on Balut Island is the town center and main port.",
+            "The overnight ferry from Makar Wharf in General Santos takes about 6 to 9 hours and sails only a few days a week; a pump boat from Balangonan in Jose Abad Santos takes about 1.5 hours in calm seas.",
+            "Highlights are Olanivan Island's 3 km ring of white sand, the Sabang hot springs, the rock fort on Marorong islet, the coves and sea arches of Sarangani Island and a guided hike up Mount Balut.",
+            "Power is not available around the clock and stores carry little, so bring enough cash, a power bank and food for day trips.",
+            "Many residents are Sangil, with roots in Indonesia's Sangihe Islands, living alongside B'laan and Muslim neighbors."
+        ],
+        "why": "The Sarangani Islands are about as far south as you can travel in this part of the Philippines, with white sand islets, sea arches and hot springs and very few other visitors. The islands also carry the story of a Spanish landing in 1543 and a Sangil heritage shared with Indonesia.",
+        "when": "Aim for February to May, before the southwest monsoon. Rain falls through the year, and the habagat, roughly June to September, brings bigger waves that can cancel pump-boat trips.",
+        "where_to_base": "Stay in Mabila, the town center on Balut Island, where the ferry docks and most cottages and small resorts are. Campers can pitch a tent at Tuke Maklang beach.",
+        "who": "Adventurous island hoppers, campers, snorkelers and divers, and travelers who can plan around irregular boats.",
+        "spots": [
+            {
+                "name": "Olanivan Island",
+                "type": "island",
+                "desc": "A coconut-covered islet of about 16 hectares off the north end of Sarangani Island, in Barangay Patuco, ringed by about 3 km of fine white sand. Walking the whole shore takes around 45 minutes. A white light tower marks the island, and locals say the first lighthouse here went up during the American period.",
+                "tip": "Rent a pump boat from Mabila for the trip of about 1.5 hours, and plan to leave before noon, since low tide forces boats to anchor far from shore.",
+                "photo_query": "Olanivan Island Sarangani Davao Occidental"
+            },
+            {
+                "name": "Sabang Hot Spring",
+                "type": "spring",
+                "desc": "Steaming springs in Sitio Sabang, Barangay Lipol, part of the geothermal field around Mount Balut, where hot springs and heated ground reach about 95 degrees Celsius on the volcano's lower slopes. Most of the pools are far too hot to bathe in, and an old resort beside them has been abandoned. Another spring bubbles up on the tidal flat at Barangay Tagen.",
+                "tip": "Test the water with your hand before stepping anywhere near it, and keep children away from the hottest pools.",
+                "photo_query": "Sabang Hot Spring Balut Island"
+            },
+            {
+                "name": "Fort Villalobos (Marorong Islet)",
+                "type": "heritage",
+                "desc": "A small islet in front of Mabila port, also called Marorong or Balistic Island, where Sangil and B'laan defenders built a rock fortress. Local tradition holds that they fought the Spanish expedition of Ruy López de Villalobos here in 1543. Ruined rock walls and old kalachuchi trees remain, along with a grassy field and picnic huts.",
+                "tip": "Hire a boat at Mabila port for the short hop and bring drinking water; the islet's only water source is a hand pump.",
+                "photo_query": "Fort Villalobos Marorong Balut Island"
+            },
+            {
+                "name": "Mount Balut",
+                "type": "mountain",
+                "desc": "The volcano at the heart of Balut Island, 862 meters high and classed by PHIVOLCS as potentially active, with fumaroles but no recorded eruption. Hikes start in Barangay Gomtago, and a motorcycle ride of about 30 minutes reaches the peak area. Balut is one of the few places in the Philippines where both Polaris and the Magellanic Clouds can be seen.",
+                "tip": "Sign in at the Gomtago barangay hall and take a local guide for the climb.",
+                "photo_query": "Mount Balut volcano Sarangani Davao Occidental"
+            },
+            {
+                "name": "Sarangani Island",
+                "type": "island",
+                "desc": "The eastern of the two main islands, a few kilometers from Balut, with wide white sand beaches such as Laker, sea cliffs, sea arches, sea caves and coves, and coral reefs that are still in good shape. Its four barangays are Camahual, Camalig, Laker and Patuco.",
+                "tip": "Rent a pump boat in Mabila for a full day and combine the island with Olanivan, which lies just off its north end.",
+                "photo_query": "Sarangani Island Davao Occidental beach"
+            },
+            {
+                "name": "Bolae Cove and Tuke Nonsul",
+                "type": "dive site",
+                "desc": "Bolae (or Bolay) Cove in Barangay Camahual on Sarangani Island is a narrow inlet backed by coconut forest, with reefs that local divers visit in fair weather. Nearby Tuke Nonsul is a sea arch in the limestone cliffs with clear water for snorkeling, and sea caves are cut into the cliffs at Camalig.",
+                "tip": "Go only on calm days with a boatman who knows the reefs, and bring your own mask and fins.",
+                "photo_query": "Bolae Cove Sarangani Island"
+            },
+            {
+                "name": "Manamil Islet",
+                "type": "landmark",
+                "desc": "A small sea stack off the southwest tip of Balut Island, carved by the waves, with a light tower on top. Islanders call it Bato Manamil and say a Sangil sultan was born there.",
+                "tip": "It is reachable only by boat, so ask your boatman to pass by on a trip around the island.",
+                "photo_query": "Manamil Lighthouse Balut Island"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Fresh crab and lobster",
+                "desc": "Fishermen on Balut and Sarangani bring in fish, crabs, shrimp and lobster, and visitors buy straight from the port, the public market or the fishpond operators.",
+                "where": "Mabila port and public market"
+            },
+            {
+                "name": "Grilled fish on the beach",
+                "desc": "On island-hopping days, boatmen and caretakers grill fish caught that morning over coals right on the sand, a simple lunch on Olanivan."
+            }
+        ],
+        "festivals": [
+            {
+                "name": "Masbol Festival",
+                "when": "June",
+                "desc": "Listed by the provincial government as Sarangani's municipal festival. Check with the municipal hall in Mabila for the dates."
+            }
+        ],
+        "history": {
+            "heading": "Sangil islands at the edge of the Celebes Sea",
+            "body": "Most islanders are Sangil, whose ancestors came from the Sangihe Islands of present-day Indonesia and intermarried with B'laan families; a Sangil account traces the name Sarangani to sarang-ine, meaning we stop here. In 1543 the Spanish fleet of Ruy López de Villalobos reached Sarangani and lost six men raiding a village for supplies, and local tradition says the islanders fought the Spanish from the rock fort on Marorong islet off Mabila.\n\nIndonesians were planting coconuts on the islands as early as 1918, and the Americans built the first lighthouse on Olanivan. The islands were part of Jose Abad Santos until June 11, 1978, when Presidential Decree 1550 made them a separate municipality, which joined the new province of Davao Occidental in 2013.",
+            "source": "https://en.wikipedia.org/wiki/Sarangani,_Davao_Occidental"
+        },
+        "getting_there": {
+            "intro": "The islands are reached only by sea, either on the overnight ferry from General Santos City or by pump boat from the southern tip of Jose Abad Santos.",
+            "methods": [
+                {
+                    "icon": "ferry",
+                    "title": "By overnight ferry from General Santos",
+                    "subtitle": "about 6 to 9 hours",
+                    "detail": "Ferries leave Makar Wharf in General Santos around 10 pm a few days a week and dock at Mabila port on Balut Island. Schedules change, so call the operator ahead and buy tickets at the wharf."
+                },
+                {
+                    "icon": "boat",
+                    "title": "By pump boat from Balangonan, Jose Abad Santos",
+                    "subtitle": "about 1.5 hours",
+                    "detail": "After the drive down from Malita, small pump boats cross the Sarangani Strait to Mabila. Skip this route in the monsoon, when the strait gets rough."
+                },
+                {
+                    "icon": "boat",
+                    "title": "By chartered bangka from Glan",
+                    "subtitle": "charter only",
+                    "detail": "Outrigger boats for up to four passengers can be chartered to Mabila from Barangay Margus or Gumasa Beach in Glan, Sarangani Province, one to two hours by road from General Santos."
+                }
+            ],
+            "footer": "On Balut, habal-habal and motorcycles handle the roads; rent a pump boat in Mabila for Olanivan, Sarangani Island and the coves."
+        },
+        "local_tip": "Bring enough cash for your whole stay, plus a power bank. Electricity is not on 24 hours, and the small stores carry little, so pack snacks and drinks for island hopping.",
+        "faq": [
+            {
+                "question": "How do I get to Balut Island?",
+                "answer": "Take the overnight ferry from Makar Wharf in General Santos to Mabila, about 6 to 9 hours, or a pump boat from Balangonan in Jose Abad Santos, about 1.5 hours in calm seas."
+            },
+            {
+                "question": "How many days do I need in Sarangani?",
+                "answer": "Plan three to four days, since the ferry does not sail daily. That leaves time for Olanivan and Sarangani Island, the hot springs and Marorong, and a spare day for weather."
+            },
+            {
+                "question": "Can you swim in the Sabang Hot Spring?",
+                "answer": "Most of the pools are too hot to bathe in. Treat it as a place to look, not a soak."
+            },
+            {
+                "question": "Is the Balut Island volcano active?",
+                "answer": "PHIVOLCS classifies Mount Balut as potentially active. It has fumaroles and hot springs but no recorded eruption."
+            },
+            {
+                "question": "Is it safe to visit the Sarangani Islands?",
+                "answer": "The main practical risks are rough seas and limited services. Check the weather before any crossing and read your government's current travel advice for Mindanao before you book."
+            }
+        ],
+        "tags": [
+            "Island hopping",
+            "Hot springs",
+            "Volcano",
+            "White sand",
+            "Sangil culture",
+            "Snorkeling"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Sarangani,_Davao_Occidental",
+            "https://en.wikipedia.org/wiki/Balut_Island",
+            "https://en.wikipedia.org/wiki/Ruy_L%C3%B3pez_de_Villalobos",
+            "https://airplanemodetravel.blogspot.com/2018/02/municipality-of-sarangani-davao.html",
+            "https://gensantos.com/my-journey-to-balut-island-part-2-olaniban-island-paradise/",
+            "https://gensantos.com/my-journey-to-balut-island-part-4-villalobos-or-marorong-island",
+            "https://jessemaronline.blogspot.com/2012/01/history-of-balut-island.html",
+            "https://journeyingsarah.blogspot.com/2011/04/balut-island-sarangani-davao-del-sur.html",
+            "https://www.philippinebeaches.org/?p=7872",
+            "https://busesandferries.com/?p=5777",
+            "https://www.ibiblio.org/lighthouse/phms.htm",
+            "https://davaooccidental.gov.ph/sabang-hotspring/",
+            "https://davaooccidental.gov.ph/?p=6555"
+        ]
+    },
+    {
+        "type": "province",
+        "province": "Davao Occidental",
+        "lede": "Davao Occidental is the southwestern tip of the Davao Region, where mainland Mindanao runs out at Tinaca Point and the Sarangani Islands sit in the Celebes Sea near Indonesia. It is a quiet coast of white sand coves, fishing villages and lumad and Muslim communities, for travelers who want to see a part of Mindanao few tourists reach.",
+        "summary": [
+            "Four towns line the west shore of the Davao Gulf (Santa Maria, Malita, Don Marcelino and Jose Abad Santos), and the island town of Sarangani lies off the tip in the Celebes Sea.",
+            "Plan four to six days: one or two in Santa Maria and Malita, a day down the coast to Tinaca Point in Jose Abad Santos, and two or three on Balut Island, since the ferry does not sail daily.",
+            "Base in Malita, the capital, about 3 to 4 hours by bus from Davao City's Ecoland terminal.",
+            "Reach Balut Island by overnight ferry from General Santos City or by pump boat from Balangonan at the tip of Jose Abad Santos.",
+            "Several foreign governments include Davao Occidental in their Mindanao travel warnings, so check your own government's advice and your insurance before you go."
+        ],
+        "why": "Davao Occidental is one road down one coast, each town a little more remote than the last, ending at the southernmost point of Mindanao and a boat to islands near Indonesia. It suits travelers who want beaches, lumad festivals and island hopping without crowds and who are fine with basic lodging.",
+        "when": "February to May is the best window. February is usually the driest month on the mainland, while June to September brings the most rain and the southwest monsoon swells that disrupt boats to Balut. Come in November for Malita's Gaginaway Festival under the full moon, or in February for the Kap'yaan Festival in Jose Abad Santos.",
+        "where_to_base": "Malita is the base, with the most lodging, banks, hospitals and transport in the province. Santa Maria's beach resorts work for a first night out of Davao City, a simple inn in Jose Abad Santos sets you up for the pump boat to Balut, and Mabila is where you sleep on the islands.",
+        "who": "Independent travelers, beach campers, divers and island hoppers who are comfortable with rough roads, irregular boats and few facilities.",
+        "history": {
+            "heading": "The newest province of the Davao Region",
+            "body": "The coast was once part of the Sultanate of Maguindanao, with Sarangani later under the Buayan Sultanate, and the Tagakaulo, B'laan and Manobo lived in its hills and along its shore, while Sangil settlers from the islands to the south made their home on Balut and Sarangani. Under American rule the area belonged to the old Davao Province, and Malita, founded in 1936, was the first town established here. Migrants from the Visayas and Luzon came from the early 1900s and are now the majority.\n\nThe old Davao Province was split in 1967, and these towns became part of Davao del Sur. Republic Act 10360 carved Davao Occidental out of five of its municipalities, voters ratified the new province in a plebiscite on October 28, 2013, and Malita became the capital. The first elected provincial officials took office on June 30, 2016.",
+            "source": "https://en.wikipedia.org/wiki/Davao_Occidental"
+        },
+        "getting_there": {
+            "intro": "Davao City is the gateway to the mainland towns and General Santos City to the Sarangani Islands. A single, mostly inland highway runs down the province from Sulop in Davao del Sur to Jose Abad Santos.",
+            "methods": [
+                {
+                    "icon": "plane",
+                    "title": "By plane to Davao City or General Santos",
+                    "subtitle": "about 2 hours from Manila",
+                    "detail": "Fly into Francisco Bangoy International Airport in Davao City for the mainland towns, or into General Santos for the ferry to Balut Island."
+                },
+                {
+                    "icon": "bus",
+                    "title": "By bus from Davao City to Malita",
+                    "subtitle": "about 3 to 4 hours",
+                    "detail": "Buses and vans leave the Ecoland terminal for Santa Maria, about 2.5 hours, and Malita. From Malita, buses, vans and habal-habal continue to Don Marcelino and Jose Abad Santos."
+                },
+                {
+                    "icon": "ferry",
+                    "title": "By ferry or pump boat to Balut Island",
+                    "subtitle": "6 to 9 hours, or 1.5 hours",
+                    "detail": "The overnight ferry from Makar Wharf in General Santos docks at Mabila a few times a week. From Balangonan in Jose Abad Santos, pump boats cross the strait in about 1.5 hours when the sea is calm."
+                }
+            ],
+            "footer": "Habal-habal and tricycles are the main local transport. South of Malita the road is rough, partly unpaved and crosses rivers without bridges, so leave room in your plans for rain delays."
+        },
+        "local_tip": "Travel north to south and finish on the islands: Santa Maria, Malita, the drive to Jose Abad Santos and the pump boat to Balut, then the overnight ferry to General Santos for your flight out. You never backtrack on the slow southern road.",
+        "faq": [
+            {
+                "question": "How many days do I need for Davao Occidental?",
+                "answer": "Four to six days covers Santa Maria, Malita, the drive to Tinaca Point and two or three days on Balut Island. Add a day if the boat schedule does not line up."
+            },
+            {
+                "question": "What is the capital of Davao Occidental?",
+                "answer": "Malita, which is also the largest town and the province's commercial center."
+            },
+            {
+                "question": "How do I get to Davao Occidental from Davao City?",
+                "answer": "Take a bus or van from the Ecoland terminal. Santa Maria is about 2.5 hours away and Malita about 3 to 4 hours."
+            },
+            {
+                "question": "How do I get to Balut Island?",
+                "answer": "Take the overnight ferry from Makar Wharf in General Santos to Mabila, about 6 to 9 hours, or a pump boat of about 1.5 hours from Balangonan in Jose Abad Santos when the sea is calm."
+            },
+            {
+                "question": "Is Davao Occidental safe for tourists?",
+                "answer": "Several foreign governments include parts of Mindanao, this province among them, in their travel warnings, and the levels change. Check your own government's current advice and your insurance, watch the weather before any sea crossing, and note that PHIVOLCS lists Balut's volcano as potentially active."
+            }
+        ],
+        "tags": [
+            "Davao Gulf",
+            "Sarangani Islands",
+            "Southern tip of Mindanao",
+            "Lumad festivals",
+            "Beaches",
+            "Island hopping"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Davao_Occidental",
+            "https://davaooccidental.gov.ph/?p=6555",
+            "https://www.sunstar.com.ph/davao/feature/davao-occidental-a-southern-gem",
+            "https://en.wikipedia.org/wiki/Tinaca_Point",
+            "https://en.wikipedia.org/wiki/Balut_Island",
+            "https://transitpinas.com/monkyawa-davao-occidental/",
+            "https://www.ivanhenares.com/2013/02/davao-occidental-road-adventure-to.html",
+            "https://busesandferries.com/?p=5777",
+            "https://airplanemodetravel.blogspot.com/2018/02/municipality-of-sarangani-davao.html",
+            "https://www.gov.uk/foreign-travel-advice/philippines",
+            "https://travel.state.gov/en/international-travel/travel-advisories/philippines.html",
+            "https://www.davao.ph.emb-japan.go.jp/itpr_ja/11_000001_01028.html"
+        ]
+    }
+]
