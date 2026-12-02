@@ -18,7 +18,7 @@ return [
     ],
     'mindanao' => [
         'Davao del Sur', 'Davao Oriental', 'Davao del Norte', 'Davao de Oro', 'Davao Occidental', 'Misamis Oriental', 'Misamis Occidental',
-        'Bukidnon', 'Lanao del Norte', 'Lanao del Sur', 'South Cotabato', 'Sarangani', 'Cotabato', 'Sultan Kudarat', 'Maguindanao',
+        'Bukidnon', 'Lanao del Norte', 'Lanao del Sur', 'South Cotabato', 'Sarangani', 'Cotabato', 'Sultan Kudarat', 'Maguindanao', 'Maguindanao del Norte', 'Maguindanao del Sur',
         'Zamboanga del Norte', 'Zamboanga del Sur', 'Zamboanga Sibugay', 'Surigao del Norte', 'Surigao del Sur', 'Agusan del Norte', 'Agusan del Sur',
     ],
     'towns' => [
@@ -38,7 +38,26 @@ return [
         'Albay' => ['Rapu-Rapu' => 'rapu-rapu'],
         'Batangas' => ['Tingloy' => 'maricaban'],
         'Quezon' => ['Polillo' => 'polillo', 'Burdeos' => 'polillo', 'Panukulan' => 'polillo', 'Patnanungan' => 'polillo', 'Jomalig' => 'jomalig'],
-        'Masbate' => ['Claveria' => 'burias', 'San Pascual' => 'burias'],
+        'Masbate' => [
+            'Claveria' => 'burias', 'San Pascual' => 'burias',
+            'Batuan' => 'ticao', 'Monreal' => 'ticao', 'San Fernando' => 'ticao', 'San Jacinto' => 'ticao',
+        ],
+        'Samar' => [
+            'Daram' => 'daram', 'Zumarraga' => 'buad', 'Tagapul-an' => 'tagapul-an', 'Santo Niño' => 'santo-nino-samar', 'Almagro' => 'almagro',
+        ],
+        'Northern Samar' => [
+            'Biri' => 'biri', 'Capul' => 'capul', 'San Antonio' => 'dalupiri', 'San Vicente' => 'san-vicente-nsamar', 'Laoang' => 'laoang',
+        ],
+        'Southern Leyte' => ['Limasawa' => 'limasawa'],
+        'Biliran' => ['Maripipi' => 'maripipi'],
+        'Sulu' => [
+            'Siasi' => 'siasi', 'Pangutaran' => 'pangutaran', 'Pata' => 'pata', 'Tapul' => 'tapul', 'Lugus' => 'lugus',
+            'Pandami' => 'pandami', 'Tongkil' => 'tongkil', 'Hadji Panglima Tahil' => 'marunggas',
+        ],
+        'Tawi-Tawi' => [
+            'Bongao' => 'bongao', 'Simunul' => 'simunul', 'Sitangkai' => 'sitangkai', 'Sibutu' => 'sibutu', 'Mapun' => 'mapun',
+            'Turtle Islands' => 'turtle-islands',
+        ],
         'Romblon' => [
             'Romblon' => 'romblon', 'Banton' => 'banton', 'Concepcion' => 'maestre-de-campo', 'Corcuera' => 'simara',
             'Cajidiocan' => 'sibuyan', 'Magdiwang' => 'sibuyan', 'San Fernando' => 'sibuyan',

@@ -1,0 +1,1258 @@
+[
+  {
+    "psgc": "150702000",
+    "town": "Lamitan",
+    "province": "Basilan",
+    "thin": false,
+    "lede": "Lamitan is the capital of Basilan and the home base of the Yakan, a city on the island's north shore facing the Basilan Strait. Travelers come for Bulingan Falls, the Yakan weavers of Parangbasak, market snacks like lokot-lokot and the Lami-Lamihan Festival in late June.",
+    "summary": [
+      "Boats from Zamboanga City cross straight to Lamitan in about 1 to 1.5 hours, or you can land in Isabela City and take the bus, about an hour.",
+      "The City Tourism Office runs half-day tours with a guide and transport, so contact it a few days ahead.",
+      "Bulingan Falls is a wide, low cascade over columns of stone, with cottages and a restroom but no water for rinsing off.",
+      "The GAMABA Weaving Center and Ambalang Museum in Barangay Parangbasak, opened in June 2024, honors the Yakan master weaver Ambalang Ausalin.",
+      "The Lami-Lamihan Festival, the city's Yakan celebration, takes over the last week of June."
+    ],
+    "why": "Lamitan is where Yakan tennun is woven at home, on the looms of Parangbasak, and where you can watch lokot-lokot and panyalam being cooked in the palengke. The main sights fit into one morning, so it pairs easily with Isabela City or a trip from Zamboanga.",
+    "when": "Rain is spread across the year, with the wettest months from June to August, so pick a dry spell for Bulingan Falls, since rain turns the pool murky. The last week of June brings the Lami-Lamihan Festival, when Yakan families come in full regalia.",
+    "where_to_base": "Lamitan has a few simple places to stay, such as the Lamitan Hostel near the public market, plus private beach resorts on the coast. Many visitors sleep in Isabela City or go back to Zamboanga City the same day.",
+    "who": "Travelers interested in textiles and Indigenous culture, and anyone adding a half day of falls and market food to an Isabela or Zamboanga trip.",
+    "spots": [
+      {
+        "name": "Bulingan Falls",
+        "type": "waterfall",
+        "desc": "A wide waterfall in Barangay Bulingan, about 30 feet tall and 40 meters across, pouring over rock columns so regular they almost look man-made. The water collects in a natural pool, with cottages and a restroom beside it.",
+        "tip": "Book it through the City Tourism Office, which arranges the ride, go after a few dry days for clear water, and bring a change of clothes since there is no water for rinsing.",
+        "photo_query": "Bulingan Falls Lamitan Basilan"
+      },
+      {
+        "name": "GAMABA Weaving Center and Ambalang Museum",
+        "type": "museum",
+        "desc": "Opened in June 2024 in Barangay Parangbasak, which has the largest concentration of Yakan weavers, the center honors Ambalang Ausalin, the master of Yakan tennun who received the National Living Treasures Award in 2016 and died in 2022. Weaving is taught there as a School of Living Tradition, and visitors can buy Yakan weaves.",
+        "tip": "Parangbasak is about 14.6 km from the city center, so go with the tourism office tour or a hired ride, and ask before photographing weavers at work.",
+        "photo_query": "Yakan weaving Parangbasak Lamitan"
+      },
+      {
+        "name": "Datu Kalun Shrine",
+        "type": "heritage",
+        "desc": "A small park in Barangay Malinis, in downtown Lamitan, with the statue and tomb of Pedro Javier Cuevas, the Caviteño who became the Yakan leader Datu Kalun and founded Lamitan in 1886. The Lami-Lamihan Festival opens with rites at the shrine.",
+        "tip": "It is in the poblacion, so walk or take a tricycle and pair it with the museum and the market.",
+        "photo_query": "Datu Kalun Shrine Lamitan"
+      },
+      {
+        "name": "Lamitan City Library and Museum",
+        "type": "museum",
+        "desc": "A small museum with historical and cultural pieces, including traditional Yakan textiles and displays on the Lami-Lamihan Festival. It shares the building with a public library and doubles as the city's information center.",
+        "tip": "Make it your first stop on the city tour to get your bearings.",
+        "photo_query": "Lamitan City museum Basilan"
+      },
+      {
+        "name": "Lamitan Public Market",
+        "type": "market",
+        "desc": "The city palengke sells local produce alongside imported goods, including clothes from Malaysia. In the food section you can watch cooks make lokot-lokot and panyalam.",
+        "tip": "It is in the poblacion near the Lamitan Hostel, an easy first stop if you arrive on the early boat.",
+        "photo_query": "Lamitan public market Basilan"
+      },
+      {
+        "name": "Monte Santo Shrine",
+        "type": "church",
+        "desc": "A pilgrimage site on top of Mount Ubit. During Holy Week the faithful climb to it for the Stations of the Cross.",
+        "tip": "Ask the City Tourism Office about the road and the climb before going.",
+        "photo_query": "Monte Santo Mount Ubit Lamitan"
+      },
+      {
+        "name": "Lamitan City Tulips Garden",
+        "type": "park",
+        "desc": "A garden of about 30,000 tulips made from recycled materials, added to the city tour as a photo stop.",
+        "tip": "Ask the tourism office to include it in your city tour, since it sits on the usual route.",
+        "photo_query": "Lamitan Tulips Garden Basilan"
+      },
+      {
+        "name": "Calugusan Beach",
+        "type": "beach",
+        "desc": "A beach in Barangay Calugusan that the tourism office adds to tours on request. At low tide the water pulls far back, and small islands can be seen offshore, though they are not open to visitors.",
+        "tip": "Check the tide before you go if you want to swim, and ask for it when you book the city tour.",
+        "photo_query": "Calugusan Beach Lamitan Basilan"
+      },
+      {
+        "name": "Palm Beach",
+        "type": "beach",
+        "desc": "Also called People's Paradise Beach, a fine-sand beach about five minutes from the city center. Locals favor it for its fine sand and short ride from town.",
+        "tip": "Take a tricycle from the poblacion and agree on a pickup time with the driver.",
+        "photo_query": "Palm Beach Lamitan Basilan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Lokot-lokot",
+        "desc": "Fried strands of rice flour batter shaped into a roll or a triangle and cooked until golden and crunchy. It is a festive snack, served at Eid al-Fitr and other special days.",
+        "where": "Lamitan Public Market"
+      },
+      {
+        "name": "Panyalam",
+        "desc": "A fried rice pancake, often made for Eid al-Fitr and family celebrations, cooked in the market's food section.",
+        "where": "Lamitan Public Market"
+      },
+      {
+        "name": "Tiyula itum",
+        "desc": "Meat braised in a dark, nearly black soup, one of the Muslim dishes served to guests in Basilan. It was part of the lunch spread at Bulingan Falls on a tourism office tour.",
+        "where": "Ask the City Tourism Office or a local carinderia"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Lami-Lamihan Festival",
+        "when": "Last week of June",
+        "desc": "Lamitan's founding festival grew from the 1886 harvest gathering Datu Kalun called for 25 communities and was revived in 1983. It has rites at the Datu Kalun Shrine, a civic parade, cultural dances and floats showing Yakan tennun and weavers at work."
+      }
+    ],
+    "history": {
+      "heading": "Datu Kalun's merrymaking town",
+      "body": "Lamitan dates its founding to June 1886, when Pedro Javier Cuevas, a Caviteño who rose to lead the Yakan as Datu Kalun, took over from the local chieftains. He gathered 25 communities for a harvest thanksgiving called Paglami-lamihan, and both the city's name and its festival come from that word for merrymaking and gathering.\n\nIn the Spanish period Lamitan was one of Basilan's municipal districts under Zamboanga. Its cityhood law, Republic Act No. 9393, was approved by voters in June 2007 and upheld by the Supreme Court in February 2011. In 2017 Lamitan replaced Isabela as the provincial capital, with a new capitol in Barangay Santa Clara.",
+      "source": "https://en.wikipedia.org/wiki/Lamitan"
+    },
+    "getting_there": {
+      "intro": "Lamitan faces Zamboanga City across the Basilan Strait. Fly into Zamboanga International Airport and take a boat from the Zamboanga City port.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By boat from Zamboanga City",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Several boats a day cross straight to Lamitan, the first in the early morning. Confirm the day's schedule at the port, since departures change."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Isabela City",
+          "subtitle": "about 1 hour",
+          "detail": "Buses on the Isabela-Lamitan route leave about every hour or when full, handy if your boat lands in Isabela."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion. For Bulingan Falls and Parangbasak, the City Tourism Office arranges a habal-habal, car or van depending on group size."
+    },
+    "local_tip": "Take the first boat from Zamboanga and message the City Tourism Office the day before. Its half-day tour usually wraps up by early afternoon, leaving time to cross to Isabela City or head back.",
+    "faq": [
+      {
+        "question": "How much time do I need in Lamitan?",
+        "answer": "A half day covers the museum, the Datu Kalun Shrine, the market and Bulingan Falls when the City Tourism Office sets up the tour. Add time for the weaving center in Parangbasak or the beaches."
+      },
+      {
+        "question": "Do I need to coordinate with the tourism office?",
+        "answer": "It is the usual way to visit. The City Tourism Office provides a guide and transport, and travel writers advise contacting it before going outside the city center."
+      },
+      {
+        "question": "Where can I buy Yakan weaving in Lamitan?",
+        "answer": "At the GAMABA Weaving Center in Barangay Parangbasak, where you can also see tennun being made. The city museum shows traditional Yakan textiles."
+      },
+      {
+        "question": "When is the Lami-Lamihan Festival?",
+        "answer": "During the last week of June. In 2025 it opened on June 26 with rites at the Datu Kalun Shrine and a parade in traditional Yakan dress."
+      },
+      {
+        "question": "Can you swim at Bulingan Falls?",
+        "answer": "Yes, the falls form a natural pool, clearest after dry weather. There are cottages and a restroom but no water for rinsing, so bring a change of clothes."
+      }
+    ],
+    "tags": ["Yakan weaving", "Waterfalls", "Lami-Lamihan Festival", "Provincial capital", "Halal food"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lamitan",
+      "https://www.taraletsanywhere.com/travel-guide-lamitan-city",
+      "https://www.taraletsanywhere.com/travel-guide-basilan",
+      "https://philstar.com/nation/2016/09/14/1623739/basilan-village-develops-bulingan-falls-eco-tourism-spot",
+      "https://langyaw.com/2015/06/16/charming-bulingan-falls-in-lamitan-city/",
+      "https://www.nomadicexperiences.com/2021/09/lunch-situation-at-bulingan-falls.html",
+      "https://mindanews.com/top-stories/2026/06/lamitan-celebrates-43rd-lami-lamihan-festival/",
+      "https://www.sunstar.com.ph/zamboanga/lami-lamihan-festival-2025-reels-off",
+      "https://en.wikipedia.org/wiki/Ambalang_Ausalin",
+      "https://newsinfo.inquirer.net/?p=1950987",
+      "https://tribune.net.ph/2024/08/02/the-tennun-weavers-of-akbar-basilan",
+      "https://nomadicexperiences.com/2021/09/in-presence-of-national-living-treasure.html",
+      "https://7641islands.ph/?p=23",
+      "https://tribune.net.ph/2025/10/01/tabiawan-falls-offers-tranquil-atmosphere",
+      "https://en.wikipedia.org/wiki/Basilan",
+      "https://www.philatlas.com/mindanao/barmm/basilan/lamitan.html"
+    ]
+  },
+  {
+    "psgc": "150703000",
+    "town": "Lantawan",
+    "province": "Basilan",
+    "thin": true,
+    "lede": "Lantawan is a farming municipality on the western side of Basilan Island, between Isabela City and Maluso, where Chavacano is the shared everyday language. It has no developed tourist sites.",
+    "summary": [
+      "Lantawan has 25 barangays on Basilan Island and a coast on the Sulu Sea.",
+      "Its 10 island barangays were split off in 2007 to form Hadji Muhtamad.",
+      "Copra and rubber are the main crops.",
+      "Isabela City, about 16 km away in a straight line, is the nearest place with hotels.",
+      "A travel guide names a beach at Barangay Atong-atong, but no visitor information for it is published."
+    ],
+    "why": "Lantawan shows the coconut and rubber country of western Basilan, away from any tourist circuit. Go only with a local contact or a clear reason to be there.",
+    "when": "Rain falls in most months, heaviest in July and August, while February is usually the driest.",
+    "where_to_base": "Stay in Isabela City, which has hotels and pension houses near the port.",
+    "who": "Travelers with local contacts or a real interest in rural Basilan.",
+    "spots": [],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "Rubber farms and a preacher's resting place",
+      "body": "Lantawan is a multi-ethnic town where Chavacano is the main lingua franca and Yakan is also spoken. Its farms grow copra and rubber, the crops that have shaped Basilan since the American plantation era. The Islamic preacher Imam Akbar Marani, after whom the town of Akbar is named, is said to have moved to Lantawan and been buried at Kanibungan.\n\nOn August 25, 2007, the 10 barangays of Lantawan that lie off Basilan Island, in the Pilas island group, were separated to form the new municipality of Hadji Muhtamad. Lantawan Proper remains the town center.",
+      "source": "https://en.wikipedia.org/wiki/Lantawan"
+    },
+    "getting_there": {
+      "intro": "Lantawan is on the west side of Basilan Island, reached by road from Isabela City, where the ferries from Zamboanga City land.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By ferry from Zamboanga City to Isabela",
+          "subtitle": "about 1 to 2 hours",
+          "detail": "Fast craft and regular ferries leave the Zamboanga City port for Isabela City several times a day."
+        },
+        {
+          "icon": "car",
+          "title": "By van or tricycle from Isabela City",
+          "subtitle": "check locally",
+          "detail": "Ask at the Isabela terminals for a ride to Lantawan and arrange the return trip before you leave."
+        }
+      ],
+      "footer": "Tricycles and habal-habal reach the barangays."
+    },
+    "local_tip": "Check in with the Isabela City Tourism Office or the Basilan Provincial Tourism Office before heading out of the city, and plan to be back in Isabela before dark.",
+    "faq": [
+      {
+        "question": "Are there tourist spots in Lantawan?",
+        "answer": "No developed sites are listed. A travel guide names a beach at Barangay Atong-atong, but there is no published information on access or facilities."
+      },
+      {
+        "question": "Where should I stay?",
+        "answer": "In Isabela City, the nearest city, which has hotels and pension houses near the port."
+      },
+      {
+        "question": "How do I get to Lantawan?",
+        "answer": "Take a boat from Zamboanga City to Isabela City, then a van or tricycle west to Lantawan."
+      }
+    ],
+    "tags": ["Rural Basilan", "Rubber and copra", "Off the beaten path"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lantawan",
+      "https://www.philatlas.com/mindanao/barmm/basilan/lantawan.html",
+      "https://en.wikipedia.org/wiki/Basilan",
+      "https://en.wikipedia.org/wiki/Akbar,_Basilan",
+      "https://en.wikipedia.org/wiki/Hadji_Muhtamad",
+      "https://transitpinas.com/basilan-travel-guide/"
+    ]
+  },
+  {
+    "psgc": "150704000",
+    "town": "Maluso",
+    "province": "Basilan",
+    "thin": false,
+    "lede": "Maluso is the port town on the southwestern part of Basilan, facing the Sulu Sea, with a RoRo port at Port Holland and small islands offshore. Langgas Island, known as Maluso's pink beach, a turtle sanctuary and two waterfalls are its main trips.",
+    "summary": [
+      "Vans run from the Maluso terminal in Isabela City to Maluso, and tricycles can be chartered around town.",
+      "Langgas Island has pinkish sand from crushed red coral, and boats leave from Maluso Port once you have a permit.",
+      "Kayumkuman Island is the municipality's fish and turtle sanctuary.",
+      "The Municipal Tourism Office's tour package covers Garlayan Falls, Mahayahay Falls and visits to Yakan and Bajau villages.",
+      "On July 1, 2022, the town launched Marayaw Maluso, a program promoting it as a peace and eco-tourism hub."
+    ],
+    "why": "Maluso is the island-hopping corner of Basilan, with a pink-sand island, a turtle sanctuary and two waterfalls in one municipality. Yakan, Tausug, Iranun and Banguingui communities live here alongside families who settled during the Commonwealth years.",
+    "when": "Rain can fall in any month on Basilan and is heaviest in mid-year, so plan boat trips for calm mornings and keep a spare day. Fiesta dates are not published online, so ask the tourism office.",
+    "where_to_base": "Isabela City, about 21 km to the north-northeast in a straight line, has the most rooms, and Maluso works as a day trip from there.",
+    "who": "Beachgoers and island hoppers who are fine arranging permits and boats through the local offices.",
+    "spots": [
+      {
+        "name": "Langgas Island",
+        "type": "island",
+        "desc": "Maluso's pink beach, a small island with fine sand tinted pink by crushed red coral. The Municipal Tourism Office calls it a virgin island, and local swimmers like it because it is easy to reach.",
+        "tip": "From Isabela City, take a tricycle to the Maluso terminal and a van to town, walk to Maluso Port, secure a permit and then hire a boat.",
+        "photo_query": "Langgas Island Maluso Basilan pink beach"
+      },
+      {
+        "name": "Kayumkuman Island",
+        "type": "island",
+        "desc": "The fish and turtle sanctuary of Maluso, an island where many species of fish and turtles are protected. It is part of the tourism office's island circuit.",
+        "tip": "Arrange the trip through the Municipal Tourism Office, and do not touch or feed the turtles.",
+        "photo_query": "Kayumkuman Island Maluso Basilan"
+      },
+      {
+        "name": "Garlayan Falls",
+        "type": "waterfall",
+        "desc": "One of the two waterfalls in the Municipal Tourism Office's tour package; Upper Garlayan is one of Maluso's barangays. Little else about the falls is published.",
+        "tip": "Ask the tourism office about the trail and water level before going, especially after heavy rain.",
+        "photo_query": "Garlayan Falls Maluso Basilan"
+      },
+      {
+        "name": "Mahayahay Falls",
+        "type": "waterfall",
+        "desc": "The second waterfall on Maluso's tour package, listed by the tourism office together with Garlayan Falls. Maluso has two barangays named Mahayahay, Lower and Upper.",
+        "tip": "Book it with Garlayan Falls on the same tour, and wear sandals with good grip.",
+        "photo_query": "Mahayahay Falls Maluso Basilan"
+      },
+      {
+        "name": "Yakan and Bajau villages",
+        "type": "other",
+        "desc": "Community visits on the Maluso tour, where you see native dress, clothing and antiques and taste home cooking. The tourism office notes that each barangay has its own delicacies and products.",
+        "tip": "Go with the tourism office guide, dress modestly and ask before taking photos of people or homes.",
+        "photo_query": "Bajau village Maluso Basilan"
+      }
+    ],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "Fresh water at the edge of the Sulu Sea",
+      "body": "Maluso sits on the southwestern part of Basilan near the Sulu group and the Banguingui Isles, and the Maluso River, called Subah Maluso, was known as a source of fresh water for passing European sailors. Yakan, Iranun, Banguingui and Tausug communities live here, joined by settlers from Luzon and the Visayas, many of whom came during the Commonwealth era and stayed.\n\nThe poblacion spreads across the Port Holland zones, and the Port Holland RoRo port, built along with those of Isabela and Lamitan, linked Basilan to the Western Nautical Highway. On July 1, 2022, the municipality launched Marayaw Maluso, which brands the town as a peace and eco-tourism hub of the south.",
+      "source": "https://en.wikipedia.org/wiki/Maluso"
+    },
+    "getting_there": {
+      "intro": "Maluso is on the southwest coast of Basilan, reached by road from Isabela City, where most ferries from Zamboanga City land.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By ferry from Zamboanga City to Isabela",
+          "subtitle": "about 1 to 2 hours",
+          "detail": "Fast craft and regular ferries cross the Basilan Strait to Isabela City several times a day."
+        },
+        {
+          "icon": "bus",
+          "title": "By van from Isabela City",
+          "subtitle": "one van ride",
+          "detail": "Take a tricycle to the Maluso terminal in Isabela, then a van to Maluso. Franchised vans run the Isabela-Maluso route."
+        }
+      ],
+      "footer": "Tricycles can be chartered within town, and boats to Langgas and the other islands leave from Maluso Port."
+    },
+    "local_tip": "Sort out the Langgas Island permit at Maluso Port before looking for a boat, and bring your own food and water to the island.",
+    "faq": [
+      {
+        "question": "How do I get to Langgas Island?",
+        "answer": "Travel from Isabela City to Maluso by tricycle and van, walk to Maluso Port, secure a permit and hire a boat to the island."
+      },
+      {
+        "question": "Can I visit Maluso as a day trip?",
+        "answer": "Yes, from Isabela City. Leave early, since you need time for the van ride, the permit and the boat."
+      },
+      {
+        "question": "What is Maluso known for?",
+        "answer": "Langgas Island's pink sand, the Kayumkuman Island turtle sanctuary, Garlayan and Mahayahay Falls, and its Yakan and Bajau communities."
+      },
+      {
+        "question": "Who arranges tours in Maluso?",
+        "answer": "The Municipal Tourism Office offers a tour package that covers the falls and the village visits. Contact it before you go."
+      }
+    ],
+    "tags": ["Pink beach", "Island hopping", "Waterfalls", "Turtle sanctuary", "Yakan and Bajau culture"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maluso",
+      "https://rebuildmaluso.blogspot.com/2018/08/maluso-receives-17000-tourist-arrivals.html",
+      "https://www.taraletsanywhere.com/travel-guide-basilan",
+      "https://www.philatlas.com/mindanao/barmm/basilan/maluso.html",
+      "https://en.wikivoyage.org/wiki/Basilan",
+      "https://en.wikipedia.org/wiki/Isabela,_Basilan",
+      "https://transitpinas.com/basilan-travel-guide/"
+    ]
+  },
+  {
+    "psgc": "150705000",
+    "town": "Sumisip",
+    "province": "Basilan",
+    "thin": true,
+    "lede": "Sumisip is one of Basilan's largest municipalities, on the south side of the island, facing the Sulu Sea. Tenusa Island, a small white-sand island about five minutes offshore, is its best-known spot for visitors.",
+    "summary": [
+      "Tenusa Island, also spelled Tinusa or Tinuse, has white sand and coconut trees and is about five minutes by boat from the mainland.",
+      "Sumisip once had what was described as the largest rubber plantation in the Philippines.",
+      "Its 12 island barangays became the separate municipality of Tabuan-Lasa in 2008.",
+      "A travel guide lists a town tour with the grand mosque, a mat-weaving center and a Sama-Bajau village, plus Besse Janitla Falls; ask the Sumisip Tourism Office which are open.",
+      "Lamitan and Isabela City, each about 30 km away in a straight line, are the bases."
+    ],
+    "why": "Sumisip has an uncrowded island beach and a coast lived in by Sama and Yakan communities, with almost no tourist traffic. It suits travelers who are happy to plan each leg through local offices.",
+    "when": "June and July are the wettest months, so plan the island crossing for a calm, dry day.",
+    "where_to_base": "Base in Lamitan or Isabela City and set up the trip through the Sumisip Tourism Office, which can be reached on Facebook.",
+    "who": "Seasoned Mindanao travelers who want a quiet island and do not mind arranging things ahead.",
+    "spots": [
+      {
+        "name": "Tenusa Island",
+        "type": "island",
+        "desc": "A small island off Sumisip with white sand and coconut trees, featured in news stories as one of the finest beaches in Basilan. Regional officials have spoken of developing it for tourism.",
+        "tip": "The boat from the mainland takes about five minutes; arrange it through the Sumisip Tourism Office and bring your own food and water.",
+        "photo_query": "Tenusa Island Sumisip Basilan"
+      },
+      {
+        "name": "Besse Janitla Falls",
+        "type": "waterfall",
+        "desc": "A waterfall listed among Sumisip's sights in a 2023 Basilan travel guide, which also notes that some sites in the province are not yet open to the public. No description of the falls or trail is published.",
+        "tip": "Confirm with the Sumisip Tourism Office that the falls are open before planning a visit.",
+        "photo_query": "Besse Janitla Falls Sumisip Basilan"
+      },
+      {
+        "name": "Sumisip mat-weaving center and Sama-Bajau village",
+        "type": "other",
+        "desc": "Stops on the Sumisip town tour listed by a 2023 travel guide, along with the town's grand mosque. They show the mat weaving and coastal Sama-Bajau life of the area.",
+        "tip": "Go with a local guide, dress modestly for the mosque and ask before photographing homes or people.",
+        "photo_query": "Sumisip Basilan Sama Bajau village"
+      }
+    ],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "Rubber estates and island barangays",
+      "body": "Sumisip, Bulak Sumisip in Yakan, has 29 barangays on Basilan Island. It once hosted what was described as the largest rubber plantation in the Philippines, and rubber and copra remain the province's main crops.\n\nIn 2008 the 12 barangays of Sumisip that are not on Basilan Island separated to form the municipality of Tabuan-Lasa, under Muslim Mindanao Autonomy Act No. 187, ratified in a plebiscite on March 29, 2008.",
+      "source": "https://en.wikipedia.org/wiki/Sumisip"
+    },
+    "getting_there": {
+      "intro": "Sumisip is on the south side of Basilan Island. Ferries from Zamboanga City land in Isabela City and Lamitan, and the trip continues by road.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By ferry from Zamboanga City",
+          "subtitle": "about 1 to 2 hours",
+          "detail": "Boats cross the Basilan Strait to Isabela City and Lamitan several times a day."
+        },
+        {
+          "icon": "car",
+          "title": "By hired vehicle from Isabela City or Lamitan",
+          "subtitle": "check locally",
+          "detail": "Arrange a van, car or habal-habal through the tourism office or your hotel, since public trips to Sumisip are not well documented online."
+        }
+      ],
+      "footer": "Boats to Tenusa Island leave from the Sumisip shore."
+    },
+    "local_tip": "Message the Sumisip Tourism Office on Facebook a few days ahead; it can tell you which sites are open and set up the boat to Tenusa.",
+    "faq": [
+      {
+        "question": "Where is Tenusa Island?",
+        "answer": "Off the coast of Sumisip, about five minutes by boat from the mainland. It has white sand and coconut trees."
+      },
+      {
+        "question": "How do I get to Sumisip?",
+        "answer": "Take a boat from Zamboanga City to Isabela City or Lamitan, then arrange a vehicle to Sumisip through the tourism office or your hotel."
+      },
+      {
+        "question": "Is Sumisip worth visiting?",
+        "answer": "For a quiet island day, yes, if you plan ahead. Facilities are few, and you need local coordination for transport and boats."
+      }
+    ],
+    "tags": ["Island beach", "Rubber country", "Sama-Bajau culture", "Off the beaten path"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sumisip",
+      "https://www.philatlas.com/mindanao/barmm/basilan/sumisip.html",
+      "https://www.taraletsanywhere.com/travel-guide-basilan",
+      "https://en.wikipedia.org/wiki/Basilan",
+      "https://globalnation.inquirer.net/122307/a-look-at-a-basilan-beach",
+      "https://business.inquirer.net/?p=165193",
+      "https://transitpinas.com/basilan-travel-guide/"
+    ]
+  },
+  {
+    "psgc": "150706000",
+    "town": "Tipo-Tipo",
+    "province": "Basilan",
+    "thin": true,
+    "lede": "Tipo-Tipo is a small municipality in south-central Basilan, south of Lamitan, with its town center up in the hills and a stretch of coast on the Celebes Sea. It has no developed tourist sites.",
+    "summary": [
+      "Tipo-Tipo has 11 barangays after Al-Barka and Ungkaya Pukan were carved out of it in 2006.",
+      "The town center sits at roughly 400 m above sea level, by PhilAtlas's estimate.",
+      "Lamitan, about 18 km north in a straight line, is the nearest base.",
+      "Yakan and Chavacano are listed among its native languages.",
+      "No visitor sites or lodging are listed, so coordinate with the provincial tourism office before going."
+    ],
+    "why": "There is nothing set up for tourists. Tipo-Tipo matters mostly to travelers with family or work ties in the area.",
+    "when": "June to August brings the most rain, and February is usually the driest month.",
+    "where_to_base": "Lamitan, the provincial capital, is the closest place with lodging.",
+    "who": "Travelers with local contacts in the area.",
+    "spots": [],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "From thirty-nine barangays to eleven",
+      "body": "Tipo-Tipo is one of Basilan's older municipalities, created by presidential decree under Ferdinand Marcos, and it once had 39 barangays.\n\nIn 2006 two new municipalities, Al-Barka and Ungkaya Pukan, were formed from its territory under Muslim Mindanao autonomy acts ratified in plebiscites on May 22, 2006. That left Tipo-Tipo with 11 barangays, among them Badja, Bohe-Tambak, Lagayas and Tipo-tipo Proper.",
+      "source": "https://en.wikipedia.org/wiki/Tipo-Tipo"
+    },
+    "getting_there": {
+      "intro": "Tipo-Tipo is inland in south-central Basilan, reached by road from Lamitan.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By boat from Zamboanga City to Lamitan",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Boats cross the Basilan Strait to Lamitan several times a day."
+        },
+        {
+          "icon": "car",
+          "title": "By habal-habal or hired vehicle from Lamitan",
+          "subtitle": "check locally",
+          "detail": "Ask in Lamitan for a ride and agree on the return trip before you leave."
+        }
+      ],
+      "footer": "Ask in Lamitan about current transport and road conditions."
+    },
+    "local_tip": "Tell the Lamitan City Tourism Office or the provincial tourism office about your plans before heading inland; they can advise on current conditions.",
+    "faq": [
+      {
+        "question": "Are there tourist spots in Tipo-Tipo?",
+        "answer": "None are listed. The town is mainly farmland in the hills of south-central Basilan."
+      },
+      {
+        "question": "Where should I stay?",
+        "answer": "In Lamitan, the nearest city, or in Isabela City."
+      },
+      {
+        "question": "How far is Tipo-Tipo from Lamitan?",
+        "answer": "About 18 km south in a straight line, reached by road."
+      }
+    ],
+    "tags": ["Upland Basilan", "Rural Basilan", "Off the beaten path"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tipo-Tipo",
+      "https://www.philatlas.com/mindanao/barmm/basilan/tipo-tipo.html",
+      "https://en.wikipedia.org/wiki/Basilan",
+      "https://en.wikipedia.org/wiki/Al-Barka",
+      "https://en.wikipedia.org/wiki/Ungkaya_Pukan"
+    ]
+  },
+  {
+    "psgc": "150707000",
+    "town": "Tuburan",
+    "province": "Basilan",
+    "thin": true,
+    "lede": "Tuburan is a large rural municipality southeast of Lamitan, running from the hills to the Celebes Sea. It has no developed visitor sites, though travel guides mention a surf point called Punta Matangal on its coast.",
+    "summary": [
+      "Tuburan covers about 546 sq km but has only 10 barangays after two new towns were carved from it.",
+      "Akbar and Hadji Mohammad Ajul were split off in 2005 and 2006, cutting its barangays from 30 to 10.",
+      "Lamitan is about 8 km away in a straight line.",
+      "Wikivoyage describes Punta Matangal in Tuburan as a surfing point, but no recent reports on conditions or access are published.",
+      "Yakan and Chavacano are listed among its native languages."
+    ],
+    "why": "Tuburan is quiet farm and coast country close to the capital. Surfers curious about Punta Matangal should plan it only with local help.",
+    "when": "June to August is the wettest stretch, so plan around the mid-year rains.",
+    "where_to_base": "Lamitan is the nearest base, with Isabela City an hour farther by bus.",
+    "who": "Travelers with local contacts, and surfers willing to scout with a local guide.",
+    "spots": [],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "Two towns carved from one",
+      "body": "Tuburan is one of Basilan's original municipalities. Two newer towns were formed from its land: Akbar, under Muslim Mindanao Autonomy Act No. 193 of December 20, 2005, and Hadji Mohammad Ajul, under Act No. 192, ratified in a plebiscite on May 22, 2006.\n\nThe splits cut Tuburan from 30 barangays to 10, among them Calut, Duga-a, Katipunan, Lahi-lahi and Mahawid. Its Tausug name is Lupah Tuburan.",
+      "source": "https://en.wikipedia.org/wiki/Tuburan,_Basilan"
+    },
+    "getting_there": {
+      "intro": "Tuburan is southeast of Lamitan, reached by road from the capital.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By boat from Zamboanga City to Lamitan",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Boats cross the Basilan Strait to Lamitan several times a day."
+        },
+        {
+          "icon": "car",
+          "title": "By habal-habal or hired vehicle from Lamitan",
+          "subtitle": "check locally",
+          "detail": "Arrange the ride in Lamitan and settle the return before you go."
+        }
+      ],
+      "footer": "Ask in Lamitan about current transport to the Tuburan barangays."
+    },
+    "local_tip": "If you are after the surf at Punta Matangal, ask the Lamitan City Tourism Office first whether it can connect you with someone who knows the point.",
+    "faq": [
+      {
+        "question": "Is there surfing in Tuburan?",
+        "answer": "Wikivoyage describes Punta Matangal in Tuburan as a surfing point, but there are no recent reports on waves or access. Ask in Lamitan before going."
+      },
+      {
+        "question": "Where should I stay?",
+        "answer": "In Lamitan, about 8 km away in a straight line, or in Isabela City."
+      },
+      {
+        "question": "Are there tourist spots in Tuburan?",
+        "answer": "No developed sites are listed. The town is mainly farmland and coast."
+      }
+    ],
+    "tags": ["Rural Basilan", "Surf point", "Off the beaten path"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tuburan,_Basilan",
+      "https://www.philatlas.com/mindanao/barmm/basilan/tuburan.html",
+      "https://en.wikivoyage.org/wiki/Basilan",
+      "https://en.wikipedia.org/wiki/Akbar,_Basilan",
+      "https://en.wikipedia.org/wiki/Hadji_Mohammad_Ajul"
+    ]
+  },
+  {
+    "psgc": "150708000",
+    "town": "Akbar",
+    "province": "Basilan",
+    "thin": true,
+    "lede": "Akbar is a small coastal municipality just east of Lamitan, named after a 17th-century Islamic preacher. Its barangay Paguengan is home to a respected circle of Yakan tennun weavers, but there are no visitor facilities.",
+    "summary": [
+      "Akbar was created in December 2005 from nine barangays of Tuburan, one of them an island barangay.",
+      "The town is named after Imam Akbar Marani, a preacher said to have landed at Taguime in the 17th century.",
+      "Paguengan's weavers, led by Mariyam Sulayman Sapie, use motifs and design elements found only in their community.",
+      "Lamitan is about 6 km west in a straight line.",
+      "No inns are listed; stay in Lamitan."
+    ],
+    "why": "Akbar is known among textile lovers for the weavers of Paguengan, who make bunga-sama, considered the most intricate of Yakan weaves. Any visit has to be arranged through local contacts.",
+    "when": "Rain is heaviest from June to August.",
+    "where_to_base": "Stay in Lamitan, the nearest city, a short ride west.",
+    "who": "Textile lovers who can set up a community visit through local offices.",
+    "spots": [],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "Named for a preacher",
+      "body": "Akbar takes its name from Imam Akbar Marani, an Islamic preacher and descendant of Kuddarat who is said to have landed at Taguime in the 17th century. He later moved to Lantawan, where he was buried.\n\nThe municipality was created under Muslim Mindanao Autonomy Act No. 193, dated December 20, 2005, from nine barangays of Tuburan, among them Caddayan, Linongan, Mangalut, Paguengan and Semut. In Paguengan, weavers work suwah pendan and suwah bekkat embellishments on the warp to make bunga-sama cloth.",
+      "source": "https://en.wikipedia.org/wiki/Akbar,_Basilan"
+    },
+    "getting_there": {
+      "intro": "Akbar is just east of Lamitan on the north side of Basilan, reached by road from the capital.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By boat from Zamboanga City to Lamitan",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Boats cross the Basilan Strait to Lamitan several times a day."
+        },
+        {
+          "icon": "car",
+          "title": "By tricycle or habal-habal from Lamitan",
+          "subtitle": "check locally",
+          "detail": "Arrange the ride in Lamitan, ideally through the City Tourism Office."
+        }
+      ],
+      "footer": "There is no published public transport schedule within Akbar."
+    },
+    "local_tip": "Ask the Lamitan City Tourism Office whether a visit to the Paguengan weavers can be arranged, and buy directly from the weavers if pieces are offered.",
+    "faq": [
+      {
+        "question": "What is Akbar known for?",
+        "answer": "Its Yakan weavers in Barangay Paguengan, led by Mariyam Sulayman Sapie, whose motifs are found only in their community."
+      },
+      {
+        "question": "Can I visit the weavers in Akbar?",
+        "answer": "There is no visitor center. Ask the Lamitan City Tourism Office whether a visit can be arranged."
+      },
+      {
+        "question": "Where should I stay?",
+        "answer": "In Lamitan, about 6 km west in a straight line."
+      }
+    ],
+    "tags": ["Yakan weaving", "Rural Basilan", "Off the beaten path"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Akbar,_Basilan",
+      "https://www.philatlas.com/mindanao/barmm/basilan/akbar.html",
+      "https://tribune.net.ph/2024/08/02/the-tennun-weavers-of-akbar-basilan",
+      "https://en.wikipedia.org/wiki/Basilan"
+    ]
+  },
+  {
+    "psgc": "150709000",
+    "town": "Al-Barka",
+    "province": "Basilan",
+    "thin": true,
+    "lede": "Al-Barka is an upland municipality in south-central Basilan, south of Lamitan, created from Tipo-Tipo in 2006. A waterfall called Macalang Falls is its one listed natural site.",
+    "summary": [
+      "Al-Barka was created under Muslim Mindanao Autonomy Act No. 191, ratified on May 22, 2006, from 16 barangays of Tipo-Tipo.",
+      "Two barangays, Lookbisaya and Sangkahan, are on Kaulungan Island.",
+      "A 2023 travel guide lists Macalang Falls among Basilan's sights; check first, since some sites are not yet open to the public.",
+      "Lamitan, about 19 km north in a straight line, is the nearest base."
+    ],
+    "why": "Al-Barka is rural upland country with a waterfall few outsiders have written about. It is for travelers who plan everything through local offices.",
+    "when": "June to August is the wettest stretch; February and March are usually the driest months.",
+    "where_to_base": "Stay in Lamitan, the nearest city.",
+    "who": "Waterfall hunters with local contacts and patience for planning.",
+    "spots": [
+      {
+        "name": "Macalang Falls",
+        "type": "waterfall",
+        "desc": "A waterfall listed under Al-Barka in a 2023 Basilan travel guide; Macalang is also the name of one of the town's barangays. No description of the falls or the trail has been published.",
+        "tip": "Ask the Lamitan City Tourism Office or the Basilan Provincial Tourism Office whether it is open to visitors and how to get there.",
+        "photo_query": "Macalang Falls Al-Barka Basilan"
+      }
+    ],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "Carved from Tipo-Tipo",
+      "body": "Al-Barka was created by Muslim Mindanao Autonomy Act No. 191, ratified in a plebiscite on May 22, 2006, from 16 barangays that used to belong to Tipo-Tipo.\n\nIts barangays include Macalang, Linuan, Guinanta and Kuhon, and two of them, Lookbisaya and Sangkahan, are on Kaulungan Island. The town's Tausug name is Lupah Al-Barka.",
+      "source": "https://en.wikipedia.org/wiki/Al-Barka"
+    },
+    "getting_there": {
+      "intro": "Al-Barka is in the hills south of Lamitan, reached by road from the capital.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By boat from Zamboanga City to Lamitan",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Boats cross the Basilan Strait to Lamitan several times a day."
+        },
+        {
+          "icon": "car",
+          "title": "By habal-habal or hired vehicle from Lamitan",
+          "subtitle": "check locally",
+          "detail": "Arrange transport in Lamitan, preferably through the tourism office."
+        }
+      ],
+      "footer": "Ask in Lamitan about current transport into the uplands."
+    },
+    "local_tip": "Do not head to Macalang Falls on your own; confirm with the tourism office first that the site is open and who can guide you.",
+    "faq": [
+      {
+        "question": "Are there tourist spots in Al-Barka?",
+        "answer": "Macalang Falls is the only listed site, and little is published about it. Check with the tourism office before going."
+      },
+      {
+        "question": "Where should I stay?",
+        "answer": "In Lamitan, about 19 km north in a straight line."
+      },
+      {
+        "question": "When was Al-Barka created?",
+        "answer": "Its creation was ratified in a plebiscite on May 22, 2006, from barangays of Tipo-Tipo."
+      }
+    ],
+    "tags": ["Waterfalls", "Upland Basilan", "Off the beaten path"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Barka",
+      "https://www.philatlas.com/mindanao/barmm/basilan/al-barka.html",
+      "https://www.taraletsanywhere.com/travel-guide-basilan"
+    ]
+  },
+  {
+    "psgc": "150710000",
+    "town": "Hadji Mohammad Ajul",
+    "province": "Basilan",
+    "thin": true,
+    "lede": "Hadji Mohammad Ajul is a small coastal municipality at the eastern end of Basilan Island, east of Lamitan and Akbar. It was formed from Tuburan in 2006 and has no listed tourist sites.",
+    "summary": [
+      "It was created under Muslim Mindanao Autonomy Act No. 192, ratified on May 22, 2006.",
+      "It has 11 barangays, among them Buton, Languyan, Sulutan Matangal and Tuburan Proper.",
+      "Lamitan is about 14 km west in a straight line.",
+      "No visitor sites or lodging are listed."
+    ],
+    "why": "Nothing here is set up for tourists. The town matters mainly to people with ties to the area or business on the east coast.",
+    "when": "Rain is heaviest from May to October.",
+    "where_to_base": "Stay in Lamitan, the nearest city.",
+    "who": "Travelers with local contacts.",
+    "spots": [],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "A young town on the east coast",
+      "body": "Hadji Mohammad Ajul was created by Muslim Mindanao Autonomy Act No. 192, ratified in a plebiscite on May 22, 2006, from barangays that used to belong to Tuburan.\n\nIt has 11 barangays, and the largest by population are Buton and Tuburan Proper. Yakan, Chavacano and Tagalog are listed as its native languages, and its Tausug name is Lupah Hadji Mohammad Ajul.",
+      "source": "https://en.wikipedia.org/wiki/Hadji_Mohammad_Ajul"
+    },
+    "getting_there": {
+      "intro": "Hadji Mohammad Ajul is east of Lamitan on Basilan Island, reached by road from the capital.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By boat from Zamboanga City to Lamitan",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Boats cross the Basilan Strait to Lamitan several times a day."
+        },
+        {
+          "icon": "car",
+          "title": "By habal-habal or hired vehicle from Lamitan",
+          "subtitle": "check locally",
+          "detail": "Arrange the ride in Lamitan and settle the return before leaving."
+        }
+      ],
+      "footer": "Ask in Lamitan about current transport to the east coast."
+    },
+    "local_tip": "Let the Lamitan City Tourism Office or the provincial tourism office know your plans before traveling east of Lamitan.",
+    "faq": [
+      {
+        "question": "Are there tourist spots in Hadji Mohammad Ajul?",
+        "answer": "None are listed. The town is a small coastal and farming community."
+      },
+      {
+        "question": "Where should I stay?",
+        "answer": "In Lamitan, about 14 km west in a straight line."
+      },
+      {
+        "question": "When was the town created?",
+        "answer": "Its creation from Tuburan was ratified in a plebiscite on May 22, 2006."
+      }
+    ],
+    "tags": ["Rural Basilan", "East coast", "Off the beaten path"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hadji_Mohammad_Ajul",
+      "https://www.philatlas.com/mindanao/barmm/basilan/hadji-mohammad-ajul.html",
+      "https://en.wikipedia.org/wiki/Tuburan,_Basilan"
+    ]
+  },
+  {
+    "psgc": "150711000",
+    "town": "Ungkaya Pukan",
+    "province": "Basilan",
+    "thin": true,
+    "lede": "Ungkaya Pukan is an upland municipality in south-central Basilan, next to Tipo-Tipo, named after a Yakan chieftain. It has no developed visitor sites.",
+    "summary": [
+      "It was created under Muslim Mindanao Autonomy Act No. 190, ratified on May 22, 2006, from barangays of Tipo-Tipo.",
+      "The name honors Orang Kaya Pukan, a Yakan chieftain who resisted Datu Kalun of Lamitan.",
+      "It has 12 barangays, and its town center sits at around 300 m above sea level by PhilAtlas's estimate.",
+      "Lamitan is about 18 km north in a straight line."
+    ],
+    "why": "Ungkaya Pukan has nothing set up for visitors, but its name keeps alive a story of Yakan resistance from the late 1800s. It matters mostly to people with ties to the area.",
+    "when": "June to August is the wettest stretch.",
+    "where_to_base": "Stay in Lamitan, the nearest city.",
+    "who": "Travelers with local contacts and an interest in Yakan history.",
+    "spots": [],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "Named for Orang Kaya Pukan",
+      "body": "The town is named after Orang Kaya Pukan, a Yakan chieftain (orang kaya means nobleman) who resisted Pedro Javier Cuevas, the Datu Kalun of Lamitan, and his Christianized Yakan warriors, who had Spanish backing.\n\nUngkaya Pukan was created by Muslim Mindanao Autonomy Act No. 190, ratified in a plebiscite on May 22, 2006, from barangays that used to belong to Tipo-Tipo. It has 12 barangays, including Amaloy, Cabangalan, Matata and Ulitan.",
+      "source": "https://en.wikipedia.org/wiki/Ungkaya_Pukan"
+    },
+    "getting_there": {
+      "intro": "Ungkaya Pukan is in the hills of south-central Basilan, reached by road from Lamitan.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By boat from Zamboanga City to Lamitan",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Boats cross the Basilan Strait to Lamitan several times a day."
+        },
+        {
+          "icon": "car",
+          "title": "By habal-habal or hired vehicle from Lamitan",
+          "subtitle": "check locally",
+          "detail": "Arrange the ride in Lamitan and agree on the return before you go."
+        }
+      ],
+      "footer": "Ask in Lamitan about current transport into the uplands."
+    },
+    "local_tip": "Talk to the Lamitan City Tourism Office before going; it can advise on current conditions inland.",
+    "faq": [
+      {
+        "question": "Who is Ungkaya Pukan named after?",
+        "answer": "Orang Kaya Pukan, a Yakan chieftain who resisted Datu Kalun and his Spanish-backed warriors."
+      },
+      {
+        "question": "Are there tourist spots in Ungkaya Pukan?",
+        "answer": "None are listed. The town is upland farming country."
+      },
+      {
+        "question": "Where should I stay?",
+        "answer": "In Lamitan, about 18 km north in a straight line."
+      }
+    ],
+    "tags": ["Yakan history", "Upland Basilan", "Off the beaten path"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ungkaya_Pukan",
+      "https://www.philatlas.com/mindanao/barmm/basilan/ungkaya-pukan.html",
+      "https://en.wikipedia.org/wiki/Tipo-Tipo"
+    ]
+  },
+  {
+    "psgc": "150712000",
+    "town": "Hadji Muhtamad",
+    "province": "Basilan",
+    "thin": true,
+    "lede": "Hadji Muhtamad is an island municipality west of Basilan Island, made up of Pilas Island and the islets around it. It was split from Lantawan in 2007 and has no tourist facilities.",
+    "summary": [
+      "It was created under Muslim Mindanao Autonomy Act No. 200, ratified on August 25, 2007, from Lantawan's 10 island barangays.",
+      "Pilas Island, where the town center is, covers about 26 sq km.",
+      "Sama Bangingi communities live on Pilas Island.",
+      "Isabela City is about 43 km east in a straight line.",
+      "No regular passenger schedule or visitor services are published."
+    ],
+    "why": "Hadji Muhtamad is a remote island town with no tourist setup. It is only for travelers with local contacts or official business.",
+    "when": "June to August is the wettest stretch, and sea crossings are best planned for calm weather.",
+    "where_to_base": "Stay in Isabela City and arrange any trip from there.",
+    "who": "Travelers with local contacts on Pilas.",
+    "spots": [],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "The Pilas islands",
+      "body": "Hadji Muhtamad was created by Muslim Mindanao Autonomy Act No. 200 from the 10 barangays of Lantawan that are not on Basilan Island, and voters ratified it in a plebiscite on August 25, 2007.\n\nThe municipality covers Pilas Island and nearby islets west of Basilan, with barangays such as Baluk-baluk, Lubukan, Palahangan and Tausan. Sama Bangingi communities on Pilas have pursued an ancestral domain claim there.",
+      "source": "https://en.wikipedia.org/wiki/Hadji_Muhtamad"
+    },
+    "getting_there": {
+      "intro": "Hadji Muhtamad is a group of islands west of Basilan, and no regular passenger schedule is published.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By ferry from Zamboanga City to Isabela",
+          "subtitle": "about 1 to 2 hours",
+          "detail": "Fast craft and regular ferries cross to Isabela City several times a day."
+        },
+        {
+          "icon": "boat",
+          "title": "By hired boat to Pilas",
+          "subtitle": "check locally",
+          "detail": "Ask the Isabela City Tourism Office or the Lantawan municipal hall how to arrange a boat."
+        }
+      ],
+      "footer": "Getting around the islands is by local boat."
+    },
+    "local_tip": "Do not plan a crossing to Pilas without a local host; coordinate with the provincial tourism office in advance.",
+    "faq": [
+      {
+        "question": "Where is Hadji Muhtamad?",
+        "answer": "On Pilas Island and nearby islets west of Basilan Island, about 43 km west of Isabela City in a straight line."
+      },
+      {
+        "question": "Are there tourist spots in Hadji Muhtamad?",
+        "answer": "None are listed, and there are no visitor facilities."
+      },
+      {
+        "question": "How do I get there?",
+        "answer": "There is no published passenger service. Ask in Isabela City or Lantawan about hiring a boat."
+      }
+    ],
+    "tags": ["Island town", "Sama Bangingi", "Off the beaten path"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hadji_Muhtamad",
+      "https://www.philatlas.com/mindanao/barmm/basilan/hadji-muhtamad.html",
+      "https://www.philatlas.com/physical/islands/pilas.html",
+      "https://www.giz.de/sites/default/files/media/els-document/2026-03/kalluman-ethnographic-report-sama-bangingi-and-dilaut.pdf",
+      "https://en.wikipedia.org/wiki/Lantawan"
+    ]
+  },
+  {
+    "psgc": "150713000",
+    "town": "Tabuan-Lasa",
+    "province": "Basilan",
+    "thin": true,
+    "lede": "Tabuan-Lasa is an island municipality off the south coast of Basilan, with its town center on Lanawan Island and barangays on Tapiantana and Babuan. It was carved from Sumisip in 2008 and has no tourist facilities.",
+    "summary": [
+      "It was created under Muslim Mindanao Autonomy Act No. 187, ratified on March 29, 2008, from the 12 Sumisip barangays not on Basilan Island.",
+      "Tapiantana Island, about 12 sq km, holds Barangay Sulloh, formerly called Tapiantana.",
+      "Babag and Suligan are on Babuan Island.",
+      "Sumisip is about 16 km away in a straight line; Isabela City and Lamitan are both about 43 to 44 km.",
+      "No regular passenger schedule or visitor services are published."
+    ],
+    "why": "Tabuan-Lasa is a cluster of small inhabited islands with no tourist setup. It is only for travelers with local contacts.",
+    "when": "June and July are the wettest months; plan any sea crossing for calm weather.",
+    "where_to_base": "Stay in Isabela City or Lamitan and arrange any trip through local offices.",
+    "who": "Travelers with family or work ties on the islands.",
+    "spots": [],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "Islands south of Sumisip",
+      "body": "Tabuan-Lasa was created by Muslim Mindanao Autonomy Act No. 187 out of the 12 barangays of Sumisip that are not on Basilan Island, and it was ratified in a plebiscite on March 29, 2008.\n\nThe municipal center is on Lanawan Island. Other barangays sit on Tapiantana, where Sulloh used to carry the island's name, and on Babuan Island, which holds Babag and Suligan.",
+      "source": "https://en.wikipedia.org/wiki/Tabuan-Lasa"
+    },
+    "getting_there": {
+      "intro": "Tabuan-Lasa lies in the sea south of Sumisip, and no regular passenger schedule is published.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By ferry from Zamboanga City",
+          "subtitle": "about 1 to 2 hours",
+          "detail": "Boats cross the Basilan Strait to Isabela City and Lamitan several times a day."
+        },
+        {
+          "icon": "boat",
+          "title": "By hired boat via Sumisip",
+          "subtitle": "check locally",
+          "detail": "Ask the Sumisip Tourism Office or the Tabuan-Lasa municipal government about boats to the islands."
+        }
+      ],
+      "footer": "Getting around between the islands is by local boat."
+    },
+    "local_tip": "Plan any visit with a local host and coordinate with the provincial tourism office first.",
+    "faq": [
+      {
+        "question": "Where is Tabuan-Lasa?",
+        "answer": "On a group of islands south of Sumisip, with the town center on Lanawan Island."
+      },
+      {
+        "question": "Are there tourist spots in Tabuan-Lasa?",
+        "answer": "None are listed, and there are no visitor facilities."
+      },
+      {
+        "question": "How do I get there?",
+        "answer": "There is no published passenger service. Ask in Sumisip about hiring a boat."
+      }
+    ],
+    "tags": ["Island town", "Sulu Archipelago", "Off the beaten path"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tabuan-Lasa",
+      "https://www.philatlas.com/mindanao/barmm/basilan/tabuan-lasa.html",
+      "https://www.philatlas.com/physical/islands/tapiantana.html",
+      "https://www.philatlas.com/mindanao/armm/basilan/tabuan-lasa/sulloh.html",
+      "https://en.wikipedia.org/wiki/Sumisip"
+    ]
+  },
+  {
+    "psgc": "099701000",
+    "town": "Isabela City",
+    "province": "Basilan",
+    "thin": false,
+    "lede": "Isabela City is Basilan's main port and former capital, a Chavacano-speaking city on the island's north shore where most boats from Zamboanga City land. Malamawi Island's white beach is a short boat ride from the wharf, and the Kaum Purnah Mosque is the landmark ferries pass on the way in.",
+    "summary": [
+      "Fast craft from Zamboanga City take about 1 hour and regular ferries about 1.5 to 2 hours; the port is a walk from shops, hotels and the boats to Malamawi.",
+      "Isabela is administered under the Zamboanga Peninsula region, while the rest of Basilan belongs to BARMM; the provincial capital moved to Lamitan in 2017.",
+      "Malamawi White Beach is a private resort, so reserve a cottage ahead, even for a day visit.",
+      "Lampinigan Island needs a permit from the City Tourism Office at least a day before the trip.",
+      "Chavacano is the lingua franca, and Tagalog and English are widely understood."
+    ],
+    "why": "Isabela puts a long white beach, a mangrove lunch cooked by Sama Banguingui women and a modern cathedral with an Italian mosaic within a short ride of each other. It is also the easiest base on Basilan, with frequent boats to Zamboanga City.",
+    "when": "Rain falls in every month and is heaviest from about June to October, so plan island days for calm mornings. Late April brings the Sakayan Festival for the cityhood anniversary, and July 8 is the fiesta of Santa Isabel.",
+    "where_to_base": "Stay near the port, where hotels and pension houses are within walking distance of the ferries and the Malamawi boats. Resorts such as The Farmland Resort are in Lanote, away from the center.",
+    "who": "Beachgoers, food-curious travelers and anyone doing Basilan as a short trip from Zamboanga City.",
+    "spots": [
+      {
+        "name": "Malamawi White Beach",
+        "type": "beach",
+        "desc": "A long stretch of fine, creamy white sand on Malamawi Island, about a kilometer across the channel from the city. The beach is run as a private resort with cottages, a boardwalk, a canteen, toilets and a view deck, and the water is shallow at both ends and deeper in the middle, with corals and fish near shore.",
+        "tip": "Take a passenger boat from the Isabela wharf to Malamawi, a crossing of roughly 5 to 20 minutes, then a habal-habal to the resort, and reserve a cottage ahead since weekends fill up.",
+        "photo_query": "Malamawi White Beach Isabela Basilan"
+      },
+      {
+        "name": "Lampinigan Island",
+        "type": "island",
+        "desc": "A small community island about 45 minutes by boat from Isabela Port, with clear water, a snorkeling area on the far side and rock formations at the end of the beach. Visitors may camp overnight with their own tents, and a mangrove visit can be added.",
+        "tip": "Get a permit from the Isabela City Tourism Office at least a day ahead with your group's names and IDs, show copies to the maritime police and coast guard at the port, and bring lunch, since there are no restaurants.",
+        "photo_query": "Lampinigan Island Isabela Basilan"
+      },
+      {
+        "name": "Marang-Marang Floating Cottage",
+        "type": "other",
+        "desc": "Floating bamboo cottages in a mangrove wetpark in Barangay Marang-Marang on Malamawi Island, run by the Marang-Marang Women's Association as part of the city's tourism circuit. Visitors are served Sama and Tausug seafood dishes such as utak-utak, oko-oko and junay, and can tour the mangroves on a papet, a local boat without outriggers.",
+        "tip": "It is about 20 minutes by boat from Port Isabela; book through the Isabela City Tourism Office so the women can prepare the meal.",
+        "photo_query": "Marang-Marang floating cottage Malamawi Basilan"
+      },
+      {
+        "name": "Santa Isabel Cathedral",
+        "type": "church",
+        "desc": "The seat of the Territorial Prelature of Isabela, dedicated to Saint Elizabeth of Portugal and completed in 1970 after a fire destroyed the old wooden church in 1962. A large mosaic of Christ flanked by six apostles on each side, imported from Italy, fills the sanctuary, and stained glass lines the side walls.",
+        "tip": "It is in Seaside Poblacion near the city center, easy to reach by tricycle from the port; visit outside Mass times and dress modestly.",
+        "photo_query": "Santa Isabel Cathedral Isabela Basilan"
+      },
+      {
+        "name": "Kaum Purnah Mosque",
+        "type": "heritage",
+        "desc": "Described as the oldest masjid on Basilan, this mosque is the landmark ferries pass as they sail the channel into Isabela. It stands beside a Muslim village of houses on stilts.",
+        "tip": "Watch for it from the ferry deck on arrival; if you go up close, avoid prayer times, dress modestly and ask permission before entering or taking photos.",
+        "photo_query": "Kaum Purnah Mosque Isabela Basilan"
+      },
+      {
+        "name": "Old Basilan Provincial Capitol",
+        "type": "heritage",
+        "desc": "The capitol stands on the highest point of the city proper, on the site of the Spanish stone fort Fuerte de la Reina Isabel Segunda, finished in 1848 and destroyed by American bombing in World War II. Its design has Middle Eastern lines that nod to the island's Muslim majority.",
+        "tip": "Combine it with the city plaza and the cathedral on a morning tricycle loop.",
+        "photo_query": "Basilan Provincial Capitol Isabela City"
+      },
+      {
+        "name": "Calvario Peak and the Chapel of Peace",
+        "type": "viewpoint",
+        "desc": "A chapel on Calvario Peak, about 400 meters above sea level and roughly 15 minutes from the town proper.",
+        "tip": "Go in the early morning for cooler air and hire a tricycle for the round trip.",
+        "photo_query": "Calvario Peak Chapel of Peace Isabela Basilan"
+      },
+      {
+        "name": "Cabunbata Falls",
+        "type": "waterfall",
+        "desc": "A tall, multi-tiered waterfall near the main road in Barangay Cabunbata, surrounded by rubber plantations. Basilan's rubber plantations, which stretch for miles, surround it.",
+        "tip": "Ask the City Tourism Office about the trail and water level, and bring a change of clothes.",
+        "photo_query": "Cabunbata Falls Isabela Basilan"
+      },
+      {
+        "name": "Tabiawan Falls",
+        "type": "waterfall",
+        "desc": "A waterfall a few kilometers from the city center, set in thick greenery and described as one of the most accessible natural spots in Basilan.",
+        "tip": "Hire a tricycle or habal-habal from the city and go on a dry morning.",
+        "photo_query": "Tabiawan Falls Isabela Basilan"
+      },
+      {
+        "name": "Tampalan mat weavers",
+        "type": "other",
+        "desc": "Houses in Barangay Tampalan where families weave mats, a stop on Isabela City tours.",
+        "tip": "Visit with the tourism office guide and ask before photographing the weavers.",
+        "photo_query": "Tampalan mat weaving Isabela Basilan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Utak-utak",
+        "desc": "Yellowfin or mackerel tuna cooked in coconut with onion, garlic, black pepper and turmeric, part of the Sama and Tausug spread served on the mangroves.",
+        "where": "Marang-Marang Floating Cottage"
+      },
+      {
+        "name": "Oko-oko",
+        "desc": "Rice cooked with sea urchin and coconut and served in the urchin shell, a seafood dish of the Sama Banguingui women of Marang-Marang.",
+        "where": "Marang-Marang Floating Cottage"
+      },
+      {
+        "name": "Junay",
+        "desc": "Rice cooked with burnt coconut and spices and wrapped in banana leaves.",
+        "where": "Marang-Marang Floating Cottage"
+      },
+      {
+        "name": "Putli mandi",
+        "desc": "Steamed rice cakes served with mangoes as the sweet at the end of a Marang-Marang meal.",
+        "where": "Marang-Marang Floating Cottage"
+      },
+      {
+        "name": "Satti",
+        "desc": "Zamboanga City's breakfast of grilled skewers in sauce, served at satti restaurants in Isabela too.",
+        "where": "Satti restaurants in the city center"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Sakayan Festival",
+        "when": "April 25 to early May",
+        "desc": "Isabela's cityhood festival, named for the sakayan or vinta, opens on April 25, the date of the 2001 cityhood plebiscite. Recent editions had a parade of lights with vinta floats and a parade of decorated fishing boats on the Basilan Strait; earlier years marked the anniversary with the Cocowayan Festival."
+      },
+      {
+        "name": "Fiesta Santa Isabel",
+        "when": "July 8",
+        "desc": "The yearly feast of the city's patroness, Saint Elizabeth of Portugal, centered on the cathedral."
+      }
+    ],
+    "history": {
+      "heading": "Queen Isabella's fort on the strait",
+      "body": "Before the Spanish arrived, the Yakan, Sama Bangingi, Badjao and Tausug knew this shore as Pasangan, a market by the sea. Jesuits set up a mission here, and the stone fort Fuerte de la Reina Isabel Segunda, begun in 1845 and finished in 1848, gave the settlement its name after Queen Isabella II of Spain. American bombing destroyed the fort in World War II, and the provincial capitol now stands on its site.\n\nUnder the Americans, rubber planting began on Basilan, and Barangay Baluno has a shrine to the rubber pioneer Dr. James Strong. Isabela was the provincial capital until 2017, became a component city after a plebiscite on April 25, 2001, and is administered under the Zamboanga Peninsula region rather than BARMM.",
+      "source": "https://en.wikipedia.org/wiki/Isabela,_Basilan"
+    },
+    "getting_there": {
+      "intro": "Isabela City faces Zamboanga City across the Basilan Strait. Fly into Zamboanga International Airport, then take a boat from the Zamboanga City port.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By fast craft from Zamboanga City",
+          "subtitle": "about 1 hour",
+          "detail": "Fast craft such as Weesam Express run several trips a day, starting early in the morning, with the last returns to Zamboanga in the late afternoon."
+        },
+        {
+          "icon": "ferry",
+          "title": "By regular ferry or RoRo",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Slower ferries, including RoRo boats that carry vehicles, make the same crossing to Isabela port."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Lamitan",
+          "subtitle": "about 1 hour",
+          "detail": "Buses on the Isabela-Lamitan route leave about every hour or when full."
+        }
+      ],
+      "footer": "Tricycles work as the city's taxis. Passenger boats to Malamawi leave from the city wharf, and vans run to Lamitan and Maluso."
+    },
+    "local_tip": "Before the Lampinigan trip, buy seafood at the market near the port and a packed lunch; the island has no restaurants, and boatmen can cook the seafood for you there.",
+    "faq": [
+      {
+        "question": "How do I get from Zamboanga City to Isabela City?",
+        "answer": "Take a fast craft from the Zamboanga City port, about 1 hour, or a regular ferry or RoRo, about 1.5 to 2 hours. Several trips run every day."
+      },
+      {
+        "question": "Can I visit Malamawi as a day trip?",
+        "answer": "Yes. Take a passenger boat from the Isabela wharf and a habal-habal to the beach, and reserve a cottage ahead because the resort can fill up on weekends."
+      },
+      {
+        "question": "Do I need a permit for Lampinigan Island?",
+        "answer": "Yes. Get it from the Isabela City Tourism Office at least a day ahead and show copies at the port before the boat leaves."
+      },
+      {
+        "question": "Is Isabela City part of BARMM?",
+        "answer": "No. Isabela is administered under the Zamboanga Peninsula region, while the rest of Basilan belongs to BARMM."
+      },
+      {
+        "question": "What should I wear in Isabela?",
+        "answer": "Dress conservatively in town, with no sleeveless tops or very short bottoms, especially near mosques and the cathedral. Swimwear is fine at the beach."
+      }
+    ],
+    "tags": ["White sand beach", "Island hopping", "Mangroves", "Seafood", "Cathedral", "Chavacano"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Isabela,_Basilan",
+      "https://en.wikipedia.org/wiki/Isabela_Cathedral",
+      "https://en.wikipedia.org/wiki/Basilan",
+      "https://isabelacity.gov.ph/about-us/",
+      "https://www.taraletsanywhere.com/isabela-city-day-trip",
+      "https://www.taraletsanywhere.com/travel-guide-basilan",
+      "https://www.pinoyadventurista.com/2017/01/malamawi-island-white-beach-basilan-guide.html",
+      "https://outoftownblog.com/pahali-white-beach/",
+      "https://coconuts.co/manila/lifestyle/floating-restaurant-by-the-mangroves-in-basilan-gives-a-taste-of-sama-and-tausug-dishes",
+      "https://www.ironwulf.net/2021/10/things-to-see-and-do-in-isabela-de.html",
+      "https://www.ironwulf.net/2021/09/travel-safely-guide-to-basilan-province.html",
+      "https://tribune.net.ph/2025/10/01/tabiawan-falls-offers-tranquil-atmosphere",
+      "https://transitpinas.com/basilan-travel-guide/",
+      "https://www.sunstar.com.ph/zamboanga/sakayan-festival-marks-25th-cityhood-celebration-of-isabela-city",
+      "https://piazampen.blogspot.com/2012/04/street-dancing-highlights-isabela-citys.html",
+      "https://en.wikivoyage.org/wiki/Isabela_City"
+    ]
+  },
+  {
+    "type": "province",
+    "province": "Basilan",
+    "lede": "Basilan is the largest and northernmost island of the Sulu Archipelago, a short boat ride across the Basilan Strait from Zamboanga City. It is the homeland of the Yakan weavers, with Lamitan as the capital and Isabela City as the main port, and its best-known trips are Malamawi's white beach, Bulingan Falls and the small islands off Isabela.",
+    "summary": [
+      "Boats from the Zamboanga City port reach Isabela City in about 1 hour by fast craft or 1.5 to 2 hours by regular ferry or RoRo, and Lamitan in about 1 to 1.5 hours.",
+      "Lamitan has been the provincial capital since 2017; Isabela City, the old capital, is administered under the Zamboanga Peninsula region but remains the island's main port.",
+      "Two days covers Lamitan's falls, market and Yakan weaving and Isabela's islands; Isabela alone works as a day trip from Zamboanga.",
+      "Contact the Isabela City and Lamitan City tourism offices before going; they arrange guides, island permits and transport.",
+      "Dress modestly in town and expect halal food almost everywhere; pork and alcohol are hard to find."
+    ],
+    "why": "Basilan pairs easy beaches and waterfalls with a living weaving culture, all within an hour or two of Zamboanga City. Tourism is small and mostly arranged through the city tourism offices, so days run at a local pace.",
+    "when": "Basilan lies outside the typhoon belt. March to May is hot and dry, and June to October is the rainy season, so plan boat trips for calm mornings in those months. Araw ng Basilan on March 7 closes the Tennun Pakaradjaan festival, Isabela's Sakayan Festival starts on April 25, Lamitan's Lami-Lamihan Festival fills the last week of June, and Isabela's fiesta falls on July 8.",
+    "where_to_base": "Isabela City has the most hotels and the boats to Malamawi, Lampinigan and Marang-Marang. Lamitan has a hostel near the market and beach resorts and suits an early start for Bulingan Falls; the two cities are about an hour apart by bus.",
+    "who": "Culture-minded travelers, beachgoers and anyone already in Zamboanga City who wants a short island trip with a strong local flavor.",
+    "history": {
+      "heading": "Yakan homeland, Spanish fort, island province",
+      "body": "Basilan is the home of the Yakan, who live mostly inland, while Tausug and Sama communities live along the coasts and the mainly Catholic Chavacano speakers make up the Christian minority. Spain set up a Jesuit mission in 1637, received the island from the Sulu Sultanate in 1726 and finished a stone fort at Isabela in 1848. Under the Americans, rubber and copra plantations spread across the island.\n\nBasilan became a province separate from Zamboanga del Sur in 1973, and March 7, its foundation anniversary, is kept as Araw ng Basilan. The province joined the ARMM in 2001 and is now part of BARMM except for Isabela City, the capital moved to Lamitan in 2017, and Republic Act No. 12143 of 2025 made March 7 a special holiday and named the Tennun Pakaradjaan the official provincial festival.",
+      "source": "https://en.wikipedia.org/wiki/Basilan"
+    },
+    "getting_there": {
+      "intro": "Zamboanga City is the gateway. Fly into Zamboanga International Airport, then take a boat from the Zamboanga City port across the Basilan Strait.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By fast craft to Isabela City",
+          "subtitle": "about 1 hour",
+          "detail": "Several fast craft trips run daily from the Zamboanga City port, the first in the early morning and the last return in the late afternoon."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry or RoRo to Isabela City or Lamitan",
+          "subtitle": "about 1 to 2 hours",
+          "detail": "Regular ferries and RoRo boats carry passengers and vehicles to Isabela and Lamitan. Basilan also has a RoRo port at Port Holland in Maluso."
+        },
+        {
+          "icon": "bus",
+          "title": "Between Isabela City and Lamitan",
+          "subtitle": "about 1 hour by bus",
+          "detail": "Buses and vans link the two cities, leaving about every hour or when full, and vans also run from Isabela to Maluso."
+        }
+      ],
+      "footer": "Tricycles are the main transport in the cities. Habal-habal, vans or cars arranged through the tourism offices reach the falls and villages, and boats from Isabela go to Malamawi, Marang-Marang and Lampinigan."
+    },
+    "local_tip": "Message the Isabela City and Lamitan City tourism offices on Facebook a few days before your trip. They set up guides, island permits and transport, and can tell you which areas outside the cities need prior coordination or an escort.",
+    "faq": [
+      {
+        "question": "How many days do you need in Basilan?",
+        "answer": "Two days works well: an early boat to Lamitan for the city tour and Bulingan Falls, a bus to Isabela in the afternoon, then Lampinigan and Malamawi the next day before the last boat to Zamboanga. Isabela alone can be done as a day trip."
+      },
+      {
+        "question": "Do I need to coordinate before visiting Basilan?",
+        "answer": "Yes. Travel writers who visited with the tourism offices of Isabela and Lamitan reported smooth trips, and the offices advise coordinating first because some areas still require an escort. Check current advisories before you go."
+      },
+      {
+        "question": "Where can I buy Yakan weaving?",
+        "answer": "In Lamitan at the GAMABA Weaving Center in Barangay Parangbasak, and in Isabela City at the Isabela City Pasalubong Center and Yakan craft shops."
+      },
+      {
+        "question": "Where should I base myself?",
+        "answer": "Isabela City, for the most hotels and the island boats. Lamitan works for an early start at Bulingan Falls and the weaving center."
+      },
+      {
+        "question": "What is the best time to visit Basilan?",
+        "answer": "March to May is the dry season. Late June is good for the Lami-Lamihan Festival in Lamitan, and early March for the Tennun Pakaradjaan."
+      }
+    ],
+    "tags": ["Yakan weaving", "Island hopping", "Waterfalls", "White sand beaches", "Halal food", "Day trip from Zamboanga"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Basilan",
+      "https://en.wikivoyage.org/wiki/Basilan",
+      "https://lawphil.net/statutes/repacts/ra2025/ra_12143_2025.html",
+      "https://philstar.com/nation/2024/02/29/2337106/basilan-residents-embark-tennun-festival-attract-investors",
+      "https://www.taraletsanywhere.com/travel-guide-basilan",
+      "https://www.taraletsanywhere.com/travel-guide-lamitan-city",
+      "https://www.taraletsanywhere.com/isabela-city-day-trip",
+      "https://www.ironwulf.net/2021/09/travel-safely-guide-to-basilan-province.html",
+      "https://transitpinas.com/basilan-travel-guide/",
+      "https://en.wikipedia.org/wiki/Lamitan",
+      "https://en.wikipedia.org/wiki/Isabela,_Basilan"
+    ]
+  }
+]
