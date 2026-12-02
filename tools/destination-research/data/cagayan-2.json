@@ -1,0 +1,1186 @@
+[
+  {
+    "psgc": "021511000",
+    "town": "Claveria",
+    "province": "Cagayan",
+    "thin": false,
+    "lede": "Claveria is a coastal town on Cagayan's northwest shore, facing the Babuyan Channel between Santa Praxedes and Sanchez-Mira. People come for its long cove, the rock formations of Taggat and Sentinela, and the boats that leave Taggat for Calayan.",
+    "summary": [
+      "The poblacion faces Claveria Cove, a brown-sand beach about 4 km long with a seaside boulevard.",
+      "The rocks called Lakay-Lakay (old man) and Baket-Baket (old woman) come from a local legend about a couple turned to stone for refusing food to a beggar.",
+      "Taggat Lagoon is the port for boats to Calayan and Fuga islands.",
+      "Claveria is about 180 km from Tuguegarao, so many travelers arrive from the Ilocos Norte side instead.",
+      "Tricycles and jeepneys bound for Sanchez-Mira cover the beaches outside the town proper."
+    ],
+    "why": "The coast is long and mostly local, with sunsets over Claveria Cove and calm water inside Taggat Lagoon. It is also where you catch the boat to Calayan.",
+    "when": "The drier first months of the year are the easiest for swimming and boat crossings, and one travel guide singles out January to March. The Labig Festival is held in May, and typhoons can stop boats to Calayan in the second half of the year.",
+    "where_to_base": "Stay in the town proper near the cove, close to the market and the tricycle stands. Ask the municipal hall for current inns if you are waiting for a Calayan boat.",
+    "who": "Beach-goers who like empty sand, photographers and travelers on their way to Calayan.",
+    "spots": [
+      {
+        "name": "Taggat Lagoon",
+        "type": "beach",
+        "desc": "A cove in the fishing village of Taggat where a natural breakwater of rocks keeps the water calm. Cliffs rise on both sides, the Lakay-Lakay rock formation stands near the mouth, and there is a small waterfall and a landing where fishermen sell their catch. Boats bound for Calayan and Fuga islands leave from here.",
+        "tip": "Taggat is 15 to 20 minutes from the town proper by tricycle; swim out toward the rocky islets only at low tide in calm weather.",
+        "photo_query": "Taggat Lagoon Claveria Cagayan"
+      },
+      {
+        "name": "Claveria Cove (Claveria Beach)",
+        "type": "beach",
+        "desc": "The town's main beach, a long cove of brown sand with a boulevard along the poblacion. From the sand you can make out the Lakay-Lakay, Baket-Baket and Ubing-Ubing points along the coast, and it is the usual place in town to watch the sunset.",
+        "tip": "Waves get rough in windy weather, so look at the sea before swimming and save the boulevard walk for late afternoon.",
+        "photo_query": "Claveria Cove Cagayan beach"
+      },
+      {
+        "name": "Sentinela Beach",
+        "type": "beach",
+        "desc": "A white-sand beach toward Sanchez-Mira, framed by rock formations that locals tie to the Lakay-Lakay legend. The water here is gentler than on the poblacion coast, which makes it the better swimming beach.",
+        "tip": "Take a jeepney bound for Sanchez-Mira from the market and get off at Barangay Calamaggoan, or hire a tricycle for the 15 to 20 minute ride.",
+        "photo_query": "Sentinela Beach Claveria Cagayan"
+      },
+      {
+        "name": "Bantay Kalbo",
+        "type": "viewpoint",
+        "desc": "A bare hill beside Sentinela Beach with a short, easy climb to a view over the coast and Sentinela Cove. An abandoned telecommunications tower stands near the top, and white-collared kingfishers can be seen on the way.",
+        "tip": "Climb it early in the morning or late in the afternoon and finish with a swim at Sentinela.",
+        "photo_query": "Bantay Kalbo Claveria Cagayan"
+      },
+      {
+        "name": "Pata Lighthouse",
+        "type": "landmark",
+        "desc": "A lighthouse on a hill in Barangay Pata, about 1.7 km off the highway, standing roughly 20 meters above sea level near the river that separates Claveria from Sanchez-Mira. It looks out over the sea and the mountains behind the coast.",
+        "tip": "Go on a clear day and bring water; a tricycle from the highway covers the short access road.",
+        "photo_query": "Pata Lighthouse Claveria Cagayan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Fresh catch from Taggat",
+        "desc": "Taggat Lagoon doubles as a small fishing port, and fresh fish can be bought there straight from the boats.",
+        "where": "The fish landing at Taggat Lagoon"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Labig (Palma Brava) Festival",
+        "when": "May; confirm the exact dates with the municipal hall",
+        "desc": "A yearly festival for the labig or palma brava palm, one of Claveria's forest products, held with the town's founding anniversary. The municipality launched its new seal during the festival on May 7, 2015."
+      }
+    ],
+    "history": {
+      "heading": "A 1633 mission renamed for a governor-general",
+      "body": "Claveria began as the Spanish mission of Cabicungan, founded on 17 April 1633 and named after the river that runs through it. In 1661, rebels from the Ilocos led by Pedro Almazan attacked the town and killed its missionary, and in the 18th century the Spanish kept a garrison here for campaigns against the Isneg of Apayao and to guard the mountain route to the Ilocos.\n\nThe town became a civil municipality on 9 March 1865 and was renamed in the 19th century after Governor-General Narciso Clavería. It now has 41 barangays and counted 32,997 people in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/Claveria,_Cagayan"
+    },
+    "getting_there": {
+      "intro": "Claveria is on the north coast road, about 180 km from Tuguegarao and about 609 km from Manila. Travelers from the Ilocos side come in through Pagudpud and Santa Praxedes.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Laoag or Tuguegarao",
+          "subtitle": "then continue by bus or van",
+          "detail": "Both cities have flights from Manila. From either, continue along the north coast road; ask at the terminals which trips reach Claveria."
+        },
+        {
+          "icon": "bus",
+          "title": "Overnight bus from Manila",
+          "subtitle": "a long overnight ride",
+          "detail": "Some buses on the Ilocos route continue past Laoag to Claveria and Sanchez-Mira. Check current routes with the bus lines before you book."
+        }
+      ],
+      "footer": "Tricycles reach Taggat and Sentinela in 15 to 20 minutes from the town proper, and jeepneys bound for Sanchez-Mira pass Barangay Calamaggoan."
+    },
+    "local_tip": "If you are heading on to Calayan, get to Taggat a day early and ask the boatmen about the crossing; the sea decides when boats leave, and the lagoon is a pleasant place to wait.",
+    "faq": [
+      {
+        "question": "What is Claveria, Cagayan known for?",
+        "answer": "Its coast: the long cove in the town proper, the calm water of Taggat Lagoon and the Lakay-Lakay and Baket-Baket rock formations. Taggat is also where boats leave for Calayan and Fuga islands."
+      },
+      {
+        "question": "How do I get to Calayan from Claveria?",
+        "answer": "Boats for Calayan leave from Taggat Lagoon, a short tricycle ride from the town proper. Crossings depend on the weather, so ask at Taggat or the municipal hall about the schedule a day ahead."
+      },
+      {
+        "question": "How many days do I need in Claveria?",
+        "answer": "One full day covers Claveria Cove, Taggat Lagoon, Sentinela Beach and Bantay Kalbo. Add a night if you are waiting for a boat to Calayan."
+      },
+      {
+        "question": "How far is Claveria from Tuguegarao?",
+        "answer": "About 180 km by road. Laoag, on the Ilocos Norte side, also has flights from Manila and is the other common way in."
+      }
+    ],
+    "tags": ["Beaches", "Rock formations", "Lighthouse", "Gateway to Calayan", "North coast"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Claveria,_Cagayan",
+      "https://thepinaysolobackpacker.com/?p=19028",
+      "https://benjielayug.com/?p=147",
+      "https://claveriacagayannorth.gov.ph/municipal-profile/",
+      "https://visitcagayan.ph/?p=235",
+      "https://visit.cagayan.gov.ph/?p=565",
+      "https://ironwulf.net/2011/07/in-transit-manila-to-claveria-cagayan.html"
+    ]
+  },
+  {
+    "psgc": "021512000",
+    "town": "Enrile",
+    "province": "Cagayan",
+    "thin": true,
+    "lede": "Enrile is a farming town on the west bank of the Cagayan River, about 13 km south of Tuguegarao, named the peanut capital of the Philippines by the Department of Agriculture. Its old parish church and its August peanut festival are the reasons to stop.",
+    "summary": [
+      "The Department of Agriculture declared Enrile the peanut capital of the Philippines in 2015.",
+      "Peanut planting has shrunk since, to about 250 hectares in nine barangays by early 2024, mainly because of labor costs.",
+      "The Our Lady of Snows church still keeps a bell engraved with Cabug, the town's old name, in its steeple.",
+      "The Peanut Festival runs with the feast of Our Lady of Snows on August 5.",
+      "Tuguegarao is close enough that you do not need to stay overnight."
+    ],
+    "why": "Come for the early August fiesta and Peanut Festival, or to see the farms behind the town's peanut capital title. The church with its old Cabug bell is a short stop on a day around Tuguegarao.",
+    "when": "Early August, when the Peanut Festival and the feast of Our Lady of Snows (August 5) are held together. Any dry day works for a short visit the rest of the year.",
+    "where_to_base": "Stay in Tuguegarao, about 13 km north, where the airport, inns and transport terminals are.",
+    "who": "Travelers in Tuguegarao with half a day to spare, and anyone curious about Cagayan's peanut farming.",
+    "spots": [
+      {
+        "name": "Our Lady of Snows Parish Church (Enrile Church)",
+        "type": "church",
+        "desc": "The parish church of Enrile under the Archdiocese of Tuguegarao, with a parish dating to 1849, when the town separated from Tuguegarao. The first church bell, engraved with the old name Cabug, still hangs in the steeple, and during the Philippine-American War the church sheltered Emilio Aguinaldo and his forces.",
+        "tip": "Visit outside mass times and ask at the parish office if you would like a look at the old bell.",
+        "photo_query": "Enrile Church Our Lady of Snows Cagayan"
+      },
+      {
+        "name": "Enrile peanut farms",
+        "type": "farm",
+        "desc": "Peanuts are grown in nine of Enrile's barangays, and local growers have sold to national food makers. The crop is the reason for the town's title and its yearly festival, although the planted area has dropped in recent years.",
+        "tip": "There is no organized farm tour; ask the municipal agriculture office which barangays are planting or harvesting when you visit.",
+        "photo_query": "Enrile Cagayan peanut farm"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Enrile peanuts",
+        "desc": "Peanuts from the town's farms, the crop behind Enrile's peanut capital title and its August festival."
+      },
+      {
+        "name": "Pancit batil patong",
+        "desc": "Tuguegarao's noodle dish, topped with seasoned minced beef, sauteed vegetables and a poached egg, with an egg-drop soup on the side. Have it in Tuguegarao on the way in or out.",
+        "where": "Panciterias in Tuguegarao"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Peanut Festival (Mappalabbet)",
+        "when": "Early August, with the patronal fiesta on August 5",
+        "desc": "First held in 2019, the festival celebrates Enrile's peanut growers and runs together with the feast of Our Lady of Snows. Confirm the program with the municipal hall."
+      }
+    ],
+    "history": {
+      "heading": "Cabug, the barrio that became Enrile",
+      "body": "Enrile was first known as Cabug, after a local word for hunchback said to describe an early settler, and in 1718 the colonial government made it a barrio of Tuguegarao. It became a separate town in September 1849, named after Governor-General Pascual Enrile, who built roads in northern Luzon. Its patron changed then from Nuestra Señora de las Caldas to Our Lady of Snows.\n\nDuring the Philippine-American War, the parish church and the hinterland of Sinupac sheltered Emilio Aguinaldo and his forces as they evaded American pursuit. Enrile now has 22 barangays and counted 36,481 people in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/Enrile,_Cagayan"
+    },
+    "getting_there": {
+      "intro": "Enrile is about 13 km south of Tuguegarao, which has the province's main airport and the bus terminals for Manila.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Tuguegarao",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Tuguegarao has regular flights from Manila. Enrile is a short ride south of the city."
+        },
+        {
+          "icon": "car",
+          "title": "By tricycle or van from Tuguegarao",
+          "subtitle": "about 13 km",
+          "detail": "Ask at the Tuguegarao terminals for vans or jeepneys to Enrile, or hire a tricycle for the short trip."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion and the farm barangays."
+    },
+    "local_tip": "Enrile on its own is a short stop, so pair it with Callao Cave in Peñablanca or a pancit batil patong lunch in Tuguegarao.",
+    "faq": [
+      {
+        "question": "Why is Enrile called the peanut capital of the Philippines?",
+        "answer": "The Department of Agriculture gave it the title in 2015 for its contribution to the country's peanut industry. Planting has declined since, but peanuts are still grown in several barangays."
+      },
+      {
+        "question": "When is the Enrile Peanut Festival?",
+        "answer": "In early August, together with the feast of Our Lady of Snows on August 5. Confirm the program with the municipal hall."
+      },
+      {
+        "question": "Is Enrile worth a day trip from Tuguegarao?",
+        "answer": "It is a half-day stop at most. Outside the August festival the church is the main sight, so combine Enrile with other trips around Tuguegarao."
+      },
+      {
+        "question": "How far is Enrile from Tuguegarao?",
+        "answer": "About 13 km, a short tricycle or van ride."
+      }
+    ],
+    "tags": ["Peanuts", "Churches", "Farm town", "Day trip from Tuguegarao"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Enrile,_Cagayan",
+      "https://gcatholic.org/churches/asia-east/59691",
+      "https://visit.cagayan.gov.ph/news_updates/146th-patronal-town-fiesta-and-5th-peanut-festival-%F0%9F%A5%9C",
+      "https://www.philstar.com/nation/2024/01/26/2328533/cagayan-town-peanut-production-declining",
+      "https://cagayanvalley.da.gov.ph/2019/10/09/da-enrile-town-eye-agri-complex-for-peanut-mama-sitas-needs-20-mt-monthly/",
+      "https://www.nomadicexperiences.com/2024/03/cagayan-travel-guide-nature-spots-and.html"
+    ]
+  },
+  {
+    "psgc": "021513000",
+    "town": "Gattaran",
+    "province": "Cagayan",
+    "thin": false,
+    "lede": "Gattaran is a large town on the east side of the Cagayan River, about 66 km north of Tuguegarao, put together from three Dominican missions. Visitors come for Tanglagan Falls, where warm and cold streams meet, and for the church ruins of Nassiping, one of the oldest missions in Cagayan.",
+    "summary": [
+      "Tanglagan Falls, in the barangay of the same name, is where warm and cold waters meet and flow on together as the Dummun River.",
+      "A paved access road finished in 2022 cut the trip to the falls by about 45 minutes.",
+      "Nassiping, founded as a mission in 1596, keeps the ruins of its church and holds the Djanggo Festival every September 28 and 29.",
+      "The town also lists the Mapaso Hot Spring and the Maduppaper Caves among its landmarks; ask the tourism office about access.",
+      "Part of the Lal-lo and Gattaran Shell Middens, ancient mounds of river clam shells, lies in Gattaran."
+    ],
+    "why": "Gattaran gives you a waterfall day and a look at early mission history away from the busier sights near Tuguegarao. The new road has made Tanglagan Falls much easier to reach.",
+    "when": "The dry months early in the year are best for the falls, since streams swell and back roads turn muddy in the rainy season. May 20 (founding anniversary) and the Djanggo Festival in late September bring the town's celebrations.",
+    "where_to_base": "Most visitors stay in Tuguegarao and do Gattaran as a day trip. Ask the municipal hall if you want to stay in town.",
+    "who": "Waterfall hunters, church-history fans and road-trippers heading north toward Lal-lo and Aparri.",
+    "spots": [
+      {
+        "name": "Tanglagan Falls",
+        "type": "waterfall",
+        "desc": "A waterfall in Barangay Tanglagan where warm and cold waters meet and flow together on one bed to become the Dummun River. The DPWH paved a one-lane access road of about a kilometer in 2022, which shortened the trip to the falls by about 45 minutes.",
+        "tip": "Hire a tricycle or habal-habal from the town center, and check road conditions with the municipal tourism office after heavy rain.",
+        "photo_query": "Tanglagan Falls Gattaran Cagayan"
+      },
+      {
+        "name": "Nassiping Church Ruins",
+        "type": "heritage",
+        "desc": "The remains of the church of Nassiping, traditionally called Najiping, a Dominican mission founded on June 15, 1596, with Santa Catalina as patron. It is the oldest of the three missions that became Gattaran and was a town in its own right until 1906, when it was reduced to a barrio.",
+        "tip": "Go in daylight and ask in Barangay Nassiping for the way; late September, during the Djanggo Festival, is when the barangay celebrates.",
+        "photo_query": "Nassiping Church Ruins Gattaran"
+      },
+      {
+        "name": "Mapaso Hot Spring",
+        "type": "spring",
+        "desc": "A hot spring that Gattaran lists among its historic spots and landmarks, along with Tanglagan Falls and the Maduppaper Caves. Little is published about it.",
+        "tip": "Ask the municipal tourism office for directions and whether the spring is open to visitors before you go.",
+        "photo_query": "Mapaso Hot Spring Gattaran Cagayan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pancit batil patong",
+        "desc": "Cagayan's best-known noodle dish, from Tuguegarao, topped with minced beef, vegetables and a poached egg. Panciterias around the province make their own versions.",
+        "where": "Panciterias in Tuguegarao"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Djanggo Festival",
+        "when": "September 28 and 29",
+        "desc": "Held in Barangay Nassiping, it commemorates a centuries-old religious and cultural tradition based on the life of St. Michael."
+      },
+      {
+        "name": "Gattaran Founding Anniversary",
+        "when": "May 20",
+        "desc": "The town marks its founding on May 20, the date the Gattaran mission was founded in 1623. The day has been declared a special non-working day in the municipality."
+      }
+    ],
+    "history": {
+      "heading": "Three missions, one town",
+      "body": "Gattaran was put together from three Dominican missions. Nassiping, traditionally known as Najiping, is the oldest, founded on June 15, 1596, with Santa Catalina as patron. Dummun followed on May 24, 1598, and Gattaran proper on May 20, 1623. A diocesan order from the Bishop of Nueva Segovia merged the three in 1877.\n\nGattaran annexed Nassiping as a barrio in 1906, and in 1950 its barrios west of the Cagayan River were separated to form the town of Lasam. Gattaran counted 59,704 people in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/Gattaran"
+    },
+    "getting_there": {
+      "intro": "Gattaran is about 66 km north of Tuguegarao, the nearest airport with flights from Manila.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Tuguegarao",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Tuguegarao has regular flights from Manila. Continue north by bus or van."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus or van from Tuguegarao",
+          "subtitle": "about 66 km",
+          "detail": "Ask at the Tuguegarao terminals which northbound trips pass through Gattaran, and get off in the poblacion."
+        }
+      ],
+      "footer": "Tricycles and habal-habal handle the barangay roads; agree on a return ride before heading out to the falls."
+    },
+    "local_tip": "At Tanglagan, wade in at different spots below the falls; the warm and cold streams meeting in one bed is what the place is known for.",
+    "faq": [
+      {
+        "question": "What is special about Tanglagan Falls?",
+        "answer": "Warm and cold waters meet at the falls and flow together on one bed into the Dummun River. A paved access road finished in 2022 has made it easier to reach."
+      },
+      {
+        "question": "When is the Djanggo Festival?",
+        "answer": "Every September 28 and 29 in Barangay Nassiping. It is tied to a religious tradition based on the life of St. Michael."
+      },
+      {
+        "question": "How far is Gattaran from Tuguegarao?",
+        "answer": "About 66 km. Tuguegarao has the nearest airport, so most visitors come up for the day."
+      },
+      {
+        "question": "What else is there besides the falls?",
+        "answer": "The Nassiping church ruins and, with the tourism office's help, the Mapaso Hot Spring. The town fiesta for its founding is on May 20."
+      }
+    ],
+    "tags": ["Waterfalls", "Church ruins", "Hot spring", "Mission history", "Festivals"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gattaran",
+      "https://dpwh.gov.ph/DPWH/news/26309",
+      "https://tpb.gov.ph/events/djanggo-festival/",
+      "https://lawphil.net/executive/proc/proc2025/proc_866_2025.html",
+      "https://en.wikipedia.org/wiki/Lal-lo_and_Gattaran_Shell_Middens",
+      "https://www.nomadicexperiences.com/2024/03/cagayan-travel-guide-nature-spots-and.html"
+    ]
+  },
+  {
+    "psgc": "021514000",
+    "town": "Gonzaga",
+    "province": "Cagayan",
+    "thin": false,
+    "lede": "Gonzaga is a coastal town in northeast Cagayan, facing the Babuyan Channel and the Philippine Sea, and the base for climbing Mount Cagua, an active volcano with a campsite inside its crater. Its own beaches at Matara and Tallag make a good rest day after the hike.",
+    "summary": [
+      "Mount Cagua rises to about 1,130 meters in Barangay Magrafil; the climb is usually two days with a night camped in the crater.",
+      "Climbers register ahead with the municipal tourism office and go with local guides.",
+      "Matara Beach in Barangay San Jose has white sand and a coral reef; Tallag Beach in Cabanbanan Norte has black sand and rock formations.",
+      "Anguib Beach and Palaui Island are in neighboring Santa Ana, not in Gonzaga.",
+      "Gonzaga is about 123 km from Tuguegarao, around two to three hours by van."
+    ],
+    "why": "Gonzaga is the jump-off for Cagayan's volcano climb, a forest trail to a steaming caldera with fumaroles and a waterfall nearby. Its quiet beaches give you somewhere to rest after.",
+    "when": "February and March are the usual months for Cagua, with firmer trails and clearer crater views; from about May to October the trail is muddy and the crater often clouds over. The town fiesta for San Roque is on August 16.",
+    "where_to_base": "Stay in the poblacion near the public market, where tricycles and habal-habal leave for Magrafil, or in Santa Ana if you also want to visit Palaui.",
+    "who": "Hikers, beach-goers who do not need resort comforts, and travelers combining Cagua with Palaui.",
+    "spots": [
+      {
+        "name": "Mount Cagua (Cagua Volcano)",
+        "type": "mountain",
+        "desc": "An active volcano in Barangay Magrafil, about 1,130 meters high, with a crater roughly 1.5 km across. Climbers camp in a forested clearing on the crater floor near the fumaroles and boiling sulfur pools, and the north rim looks out over the coast and Palaui Island.",
+        "tip": "Register with the Gonzaga tourism office at least a week ahead, check the PHIVOLCS bulletin, and bring a face mask for the sulfur fumes.",
+        "photo_query": "Mount Cagua crater Gonzaga Cagayan"
+      },
+      {
+        "name": "Cagua Falls",
+        "type": "waterfall",
+        "desc": "A tall waterfall on Mount Cagua, reached by about an hour of scrambling over boulders from the crater, with a pool where climbers take a dip. It is part of the volcano climb rather than a separate trip.",
+        "tip": "Ask for it when you register so your guide can fit it in, and take care on the rocks after rain.",
+        "photo_query": "Cagua Falls Gonzaga Cagayan"
+      },
+      {
+        "name": "Matara Beach",
+        "type": "beach",
+        "desc": "A beach in Barangay San Jose with white sand, shallow water and a coral reef offshore. It is used for swimming, kayaking and snorkeling.",
+        "tip": "Ask a tricycle driver in the poblacion for Matara in San Jose, and bring your own food and water.",
+        "photo_query": "Matara Beach Gonzaga Cagayan"
+      },
+      {
+        "name": "Tallag Beach and Rock Formations",
+        "type": "beach",
+        "desc": "A black-sand beach reached by road from Barangay Cabanbanan Norte, backed by rock formations that people climb and photograph. The sand catches the light at sunset.",
+        "tip": "There are no lifeguards or restrooms, so swim with care and bring what you need.",
+        "photo_query": "Tallag Beach Gonzaga Cagayan"
+      },
+      {
+        "name": "Beaches of Amunitan",
+        "type": "beach",
+        "desc": "The shoreline of Barangay Amunitan, which the provincial tourism office calls the town's preferred summer destination.",
+        "tip": "Ask in the poblacion which stretch is calm for swimming that day.",
+        "photo_query": "Amunitan beach Gonzaga Cagayan"
+      },
+      {
+        "name": "St. Roch Parish Church",
+        "type": "church",
+        "desc": "The San Roque parish in Barangay Centro, established in 1918, the year Gonzaga became a town. Its patronal fiesta on August 16 is the town fiesta.",
+        "tip": "It is in the poblacion, so stop by before or after picking up supplies at the market.",
+        "photo_query": "St. Roch Parish Church Gonzaga Cagayan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Gonzaga seafood",
+        "desc": "Steamed shrimp, crabs and grilled or sweet-and-sour fish are what the town served visitors at a beach dinner at Matara, and seafood is the thing to eat on this coast."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "San Roque Patronal Fiesta",
+        "when": "August 16",
+        "desc": "The town fiesta in honor of San Roque, patron saint of Gonzaga, centered on the parish in Barangay Centro."
+      }
+    ],
+    "history": {
+      "heading": "Gampao, Wangag, Rumang-ay, then Gonzaga",
+      "body": "The earliest known people here were Aeta, and the area was first called Gampao, an Aeta term for mountainous. It was later renamed Wangag, meaning river, and became a barrio of Buguey in 1869. In 1917 the American colonial government renamed it Rumang-ay, an Ilocano phrase meaning to be progressive.\n\nIn 1918 the town separated from Buguey and took the name Gonzaga, after Gracio P. Gonzaga, the first Filipino governor of Cagayan. It counted 41,994 people in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/Gonzaga,_Cagayan"
+    },
+    "getting_there": {
+      "intro": "Gonzaga is about 123 km from Tuguegarao, which has the nearest airport with flights from Manila.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Tuguegarao",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Tuguegarao has regular flights from Manila. Continue to Gonzaga by van."
+        },
+        {
+          "icon": "bus",
+          "title": "By van from Tuguegarao",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Passenger vans run from Tuguegarao to Gonzaga town. Ask at the terminal for the next departure."
+        },
+        {
+          "icon": "car",
+          "title": "Tricycle or habal-habal to Magrafil",
+          "subtitle": "about 30 to 45 minutes",
+          "detail": "From near the Gonzaga public market, hire a ride to Barangay Magrafil, the main jump-off for Mount Cagua."
+        }
+      ],
+      "footer": "Tricycles and habal-habal from the market reach the beaches and the jump-off; settle the return trip before you go."
+    },
+    "local_tip": "There is no cell signal from the Cagua trailhead onward, so arrange your pickup in Magrafil before you start the climb.",
+    "faq": [
+      {
+        "question": "Is Anguib Beach in Gonzaga?",
+        "answer": "No. Anguib Beach is in neighboring Santa Ana, as is Palaui Island. Gonzaga's own beaches include Matara in Barangay San Jose and Tallag in Cabanbanan Norte."
+      },
+      {
+        "question": "Do I need a guide to climb Mount Cagua?",
+        "answer": "Yes. Register with the Gonzaga tourism office at least a week ahead so they can assign guides, and check the PHIVOLCS bulletin before you go."
+      },
+      {
+        "question": "When is the best time to climb Mount Cagua?",
+        "answer": "February and March usually have firmer trails and clearer crater views. From about May to October the trail is muddy, and the town can close it after volcanic advisories or bad weather."
+      },
+      {
+        "question": "How many days should I plan for Gonzaga?",
+        "answer": "Two days for the Cagua climb with a night in the crater, plus a day for the beaches or for Palaui in Santa Ana."
+      }
+    ],
+    "tags": ["Volcano hike", "Beaches", "Waterfalls", "Camping", "Northeast coast"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gonzaga,_Cagayan",
+      "https://www.pinoymountaineer.com/2016/01/hiking-matters-497-exploring-cagua-volcano-in-the-northern-sierra-madre-cagayan.html",
+      "https://lakbaypinas.com/?p=18172",
+      "https://www.volcanodiscovery.com/cagua.html",
+      "https://www.nomadicexperiences.com/2024/03/cagayan-travel-guide-nature-spots-and.html",
+      "https://benjielayug.com/?p=152",
+      "https://www.parishph.com/2022/07/st-roch-parish-centro-gonzaga-cagayan.html",
+      "https://visit.cagayan.gov.ph/?p=625",
+      "https://visit.cagayan.gov.ph/?p=2158",
+      "https://sandee.com/philippines/cagayan-valley/gonzaga/tallag-beach-and-rock-formations",
+      "https://www.philatlas.com/luzon/r02/cagayan/gonzaga.html"
+    ]
+  },
+  {
+    "psgc": "021515000",
+    "town": "Iguig",
+    "province": "Cagayan",
+    "thin": false,
+    "lede": "Iguig is a river town 14 km north of Tuguegarao, known for the life-size Stations of the Cross on Calvary Hills and a red-brick church above the Cagayan River. Its potters in Barangay Atulu earned it the name Pottery Center of Cagayan.",
+    "summary": [
+      "Calvary Hills, opened in 1982, sets the fourteen Stations of the Cross as life-size concrete statues on a hillside over the Cagayan River.",
+      "The St. James the Apostle Parish Church beside it was completed in 1787 in red brick and was made a national landmark in 1939.",
+      "A 17th-century well and an old brick stairway that once led to the river are close to the church.",
+      "Families in Barangay Atulu still shape clay pots, stoves and ovens by hand.",
+      "Holy Week brings crowds of pilgrims; the rest of the year it makes an easy half-day trip from Tuguegarao."
+    ],
+    "why": "The church and Calvary Hills sit on one of the best spots on the Cagayan River, and the Stations make a quiet walk with a view. It is also where you can see Cagayan pottery made by hand.",
+    "when": "Holy Week is the peak, when pilgrims walk the Stations; come outside it for a quieter visit. Early morning and late afternoon are the cooler times for the hillside.",
+    "where_to_base": "Stay in Tuguegarao, 14 km south, which has the airport and most of the hotels.",
+    "who": "Pilgrims, heritage travelers, photographers and anyone looking for handmade clay pots.",
+    "spots": [
+      {
+        "name": "Calvary Hills",
+        "type": "landmark",
+        "desc": "A hillside pilgrimage site opened in 1982, with the fourteen Stations of the Cross shown as life-size concrete statues on the grassy slopes beside the church. It looks down on the Cagayan River and fills with pilgrims during Holy Week.",
+        "tip": "Walk it in the early morning or late afternoon, and expect crowds during Holy Week.",
+        "photo_query": "Calvary Hills Iguig Cagayan"
+      },
+      {
+        "name": "St. James the Apostle Parish Church (Iguig Church)",
+        "type": "church",
+        "desc": "A Spanish-era church completed in 1787, built almost entirely of red brick, with arched buttresses supporting its walls. The National Historical Commission declared it a national landmark in 1939.",
+        "tip": "Walk around the outside to see the brick buttresses, then continue to Calvary Hills next door.",
+        "photo_query": "Iguig Church St. James the Apostle Cagayan"
+      },
+      {
+        "name": "Old Spanish Well",
+        "type": "heritage",
+        "desc": "A 17th-century well of limestone and brick that was the town's main source of drinking water in the Spanish period. It is in the poblacion, a few minutes from the church and Calvary Hills.",
+        "tip": "Ask at the church or a nearby store for directions; it is about ten minutes from Calvary Hills.",
+        "photo_query": "Iguig old Spanish well Cagayan"
+      },
+      {
+        "name": "Brick Stairway",
+        "type": "heritage",
+        "desc": "An old brick stairway between Calvary Hills and the church that once led down to the Cagayan River, where goods were loaded in the Spanish period. The river has since shifted its course away from the steps.",
+        "tip": "See it on the same walk as the church and the well.",
+        "photo_query": "Iguig brick stairway Cagayan"
+      },
+      {
+        "name": "Atulu Pottery and Brickmaking",
+        "type": "other",
+        "desc": "Barangay Atulu, near the Cagayan River, is where Iguig's potters and brickmakers work. Artisans mix the raw clay, shape palayok (clay pots), kalan (stoves) and pugon (ovens) by hand and with wooden tools, and fire them in traditional kilns, a craft that dates to before the Second World War.",
+        "tip": "Ask before photographing inside a workshop, and buy pieces directly from the makers.",
+        "photo_query": "Atulu pottery Iguig Cagayan"
+      },
+      {
+        "name": "Dabbay Falls",
+        "type": "waterfall",
+        "desc": "A waterfall in Barangay Gurab, about 5 km from the Maharlika Highway, fed by water from the foothills of the Sierra Madre.",
+        "tip": "Little is published about the trail, so ask at the municipal hall and go with someone from Gurab.",
+        "photo_query": "Dabbay Falls Iguig Cagayan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Chicharabao",
+        "desc": "Chicharon made from carabao, sold in regular, garlic and spicy flavors and one of the most popular Cagayan pasalubong.",
+        "where": "Pasalubong shops in Tuguegarao, 14 km south"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Holy Week at Calvary Hills",
+        "when": "Holy Week (March or April)",
+        "desc": "Pilgrims walk the Stations of the Cross on Calvary Hills and visit the old church, the busiest days of the year in Iguig."
+      },
+      {
+        "name": "Minabbanga Festival",
+        "when": "Dates vary; confirm with the municipal tourism office",
+        "desc": "Iguig's town festival, opened by the local government and featured by the Cagayan tourism office. Ask the municipal hall for the current program."
+      }
+    ],
+    "history": {
+      "heading": "A 1608 mission above the river",
+      "body": "Iguig was established as a Spanish mission on 16 April 1608, with St. James the Apostle as patron. Its name is said to mean the place of Ig, after a native chieftain and warrior. The red-brick church that stands today was completed in 1787 and was made a national landmark in 1939.\n\nCalvary Hills was added in 1982 and turned the hillside beside the church into a pilgrimage site. Iguig counted 31,342 people in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/Iguig"
+    },
+    "getting_there": {
+      "intro": "Iguig is 14 km north of Tuguegarao, which has the airport and the bus terminals for Manila.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Tuguegarao",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Tuguegarao has regular flights from Manila. Iguig is a short ride north."
+        },
+        {
+          "icon": "car",
+          "title": "By jeepney, van or tricycle from Tuguegarao",
+          "subtitle": "about 14 km",
+          "detail": "Take a northbound jeepney or van and ask to be dropped at the Iguig church and Calvary Hills, or hire a tricycle."
+        }
+      ],
+      "footer": "The church, Calvary Hills, the old well and the brick stairway are within walking distance of each other; take a tricycle to Atulu or Gurab."
+    },
+    "local_tip": "Walk the Stations in the late afternoon, when the light falls on the Cagayan River below the hill.",
+    "faq": [
+      {
+        "question": "What is Iguig, Cagayan known for?",
+        "answer": "Calvary Hills with its life-size Stations of the Cross, the red-brick St. James the Apostle church, and pottery from Barangay Atulu."
+      },
+      {
+        "question": "When is Calvary Hills busiest?",
+        "answer": "Holy Week, when pilgrims walk the Stations. Come outside it for a quieter visit."
+      },
+      {
+        "question": "How far is Iguig from Tuguegarao?",
+        "answer": "About 14 km north, so it fits easily into half a day."
+      },
+      {
+        "question": "Where can I buy Iguig pottery?",
+        "answer": "In Barangay Atulu, where households make clay pots, stoves and ovens by hand. Buy directly from the makers."
+      }
+    ],
+    "tags": ["Pilgrimage", "Heritage churches", "Pottery", "Cagayan River", "Day trip from Tuguegarao"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Iguig",
+      "https://en.wikipedia.org/wiki/Iguig_Church",
+      "https://tribune.net.ph/2025/08/16/iguig-where-bricks-faith-and-clay-shape-a-towns-soul",
+      "https://mariaronabeltran.com/2017/02/town-of-iguig-cagayan-where-to-go-what.html",
+      "https://7641islands.ph/explore/want-to-go-soul-searching-heres-calvary-hills-in-iguig/",
+      "https://visit.cagayan.gov.ph/?p=578",
+      "https://visit.cagayan.gov.ph/?p=5746",
+      "https://www.lakadpilipinas.com/2015/04/tuguegarao-souvenirs-pasalubong.html"
+    ]
+  },
+  {
+    "psgc": "021516000",
+    "town": "Lal-lo",
+    "province": "Cagayan",
+    "thin": false,
+    "lede": "Lal-lo was Nueva Segovia, the Spanish city that held the first bishop's seat of northern Luzon and stayed the capital of Cagayan until 1839. Today it is a river town on the lower Cagayan with an old Dominican church, the Magapit suspension bridge and some of the largest shell middens in the country.",
+    "summary": [
+      "Founded as Nueva Segovia in 1581, it was the seat of the Diocese of Nueva Segovia from 1595 until the seat moved to Vigan in 1758.",
+      "The St. Dominic de Guzman Parish Church dates to 1596 and was declared a national landmark in 1939.",
+      "The Magapit Suspension Bridge, opened in 1978, carries the Maharlika Highway over the Cagayan River.",
+      "The cabibi, a freshwater clam, is a major livelihood and gives its name to the town's August festival.",
+      "The Tocolana Ruins were closed for restoration after the July 2022 earthquake; check whether they have reopened."
+    ],
+    "why": "Lal-lo is where Spanish rule in the north began, and the old church in Centro still shows it, while the shell middens point to communities far older. It sits on the highway north, so it fits into a drive along the river.",
+    "when": "August brings the town fiesta and the Cabibi Festival. The dry months early in the year are easier for river views and back roads.",
+    "where_to_base": "Stay in Tuguegarao, about 85 km south, or farther north in Aparri; Lal-lo works as a stop between the two.",
+    "who": "History lovers, church visitors and road-trippers heading for the north coast.",
+    "spots": [
+      {
+        "name": "Lal-lo Church (St. Dominic de Guzman Parish Church)",
+        "type": "church",
+        "desc": "The parish church in Centro, built by the Dominicans in 1596 when Lal-lo was the city of Nueva Segovia. Its neo-Renaissance facade may date from repairs after an 1845 storm, an old evangelization cross stands in front, and the church holds the remains of three bishops. A national historical marker was placed on the facade in 1939.",
+        "tip": "Visit outside mass times and look for the colonial-era cross in front of the church.",
+        "photo_query": "Lal-lo Church St. Dominic de Guzman Cagayan"
+      },
+      {
+        "name": "Tocolana Ruins",
+        "type": "heritage",
+        "desc": "Brick ruins that were part of an old church of Lal-lo, kept as a heritage area. The magnitude 7 earthquake of July 2022 scattered debris across the site, and the local government closed it for restoration.",
+        "tip": "Ask the municipal tourism office whether the site has reopened before you go.",
+        "photo_query": "Tocolana Ruins Lal-lo Cagayan"
+      },
+      {
+        "name": "Magapit Suspension Bridge",
+        "type": "landmark",
+        "desc": "A steel suspension bridge over the Cagayan River, opened in 1978, linking Barangays Bangag and Magapit on the Maharlika Highway. Its main span is 257 meters, and locals call it the Golden Gate of Cagayan.",
+        "tip": "You cross it on the highway; pull over only where it is safe if you want photos of the river.",
+        "photo_query": "Magapit Suspension Bridge Lal-lo"
+      },
+      {
+        "name": "Lal-lo and Gattaran Shell Middens",
+        "type": "heritage",
+        "desc": "Mounds of freshwater clam shells, mostly Batissa childreni, left by communities along the lower Cagayan River and dated to as early as 2000 BC; the biggest deposits are at Magapit and Bangag. Remains of early rice have also been found at Magapit, and the sites were placed on the UNESCO World Heritage tentative list in 2006.",
+        "tip": "These are archaeological sites, not a developed attraction, so ask the municipal hall before visiting.",
+        "photo_query": "Lal-lo shell midden Magapit Cagayan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Cabibi",
+        "desc": "A freshwater clam from the Cagayan River and a major livelihood in Lal-lo, which keeps a cabibi sanctuary on the river and names its August festival after it. Locals also take pride in the river's freshwater fish."
+      },
+      {
+        "name": "Pancit batil patong",
+        "desc": "Cagayan's famous noodle dish, topped with minced beef, vegetables and a poached egg; a writer on Lal-lo's food singled it out among the town's favorites."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Cabibi Festival",
+        "when": "August, with the patronal town fiesta; confirm dates with the municipal hall",
+        "desc": "A week of events celebrating the cabibi clam, climaxed by dance competitions in front of the municipal hall. It runs with the fiesta of St. Dominic; the 2019 edition was the 19th."
+      }
+    ],
+    "history": {
+      "heading": "From Nueva Segovia to Lal-lo",
+      "body": "Juan de Salcedo reached the site in 1572, and in 1581 Juan Pablo Carrión founded the Spanish settlement here as Nueva Segovia. Pope Clement VIII created the Diocese of Nueva Segovia in 1595 with its seat in the town. The seat moved to Vigan in 1758, and Lal-lo stayed the capital of Cagayan until 1839, when the provincial government moved to Tuguegarao.\n\nThe name Lal-lo is said to mean twisting two strands to make a rope. Long before the Spanish came, hunter-gatherers along the river piled up the shell middens of Magapit and Bangag, the largest group of such sites in the country. The town counted 48,404 people in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/Lal-lo"
+    },
+    "getting_there": {
+      "intro": "Lal-lo is about 85 km north of Tuguegarao on the Maharlika Highway, which crosses the Cagayan River here on the Magapit bridge.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Tuguegarao",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Tuguegarao has regular flights from Manila. The Cagayan North International Airport in Lal-lo has served mainly charter flights."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus or van from Tuguegarao",
+          "subtitle": "about 85 km",
+          "detail": "Take a northbound trip on the Maharlika Highway and ask to be dropped in Centro, near the church."
+        }
+      ],
+      "footer": "Tricycles, not jeepneys, are how people get around town."
+    },
+    "local_tip": "Ask locals in Centro where to try cabibi; the freshwater clam is what Lal-lo is proudest of.",
+    "faq": [
+      {
+        "question": "What was Lal-lo's old name?",
+        "answer": "Nueva Segovia. It was founded under that name in 1581 and was the first seat of the Diocese of Nueva Segovia before the seat moved to Vigan in 1758."
+      },
+      {
+        "question": "What is there to see in Lal-lo?",
+        "answer": "The St. Dominic de Guzman church in Centro, the Magapit Suspension Bridge and, if they have reopened, the Tocolana Ruins. The shell middens are archaeological sites rather than a developed attraction."
+      },
+      {
+        "question": "When is the Cabibi Festival?",
+        "answer": "In August, together with the town fiesta. Check the exact dates with the municipal hall."
+      },
+      {
+        "question": "Is there an airport in Lal-lo?",
+        "answer": "Cagayan North International Airport is in Lal-lo, but it has served mainly charter flights. Most travelers fly to Tuguegarao, about 85 km south."
+      }
+    ],
+    "tags": ["Spanish history", "Heritage churches", "Cagayan River", "Archaeology", "Festivals"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lal-lo",
+      "https://en.wikipedia.org/wiki/Lal-lo_Church",
+      "https://en.wikipedia.org/wiki/Magapit_Suspension_Bridge",
+      "https://en.wikipedia.org/wiki/Lal-lo_and_Gattaran_Shell_Middens",
+      "https://en.wikipedia.org/wiki/Cagayan_North_International_Airport",
+      "https://mb.com.ph/2022/7/30/heritage-ruins-in-lal-lo-cagayan-sustain-earthquake-damage",
+      "https://www.sunstar.com.ph/article/1817032/Pampanga/Opinion/Pelayo-Lal-lo-continues-to-shine",
+      "https://business.inquirer.net/?p=15341"
+    ]
+  },
+  {
+    "psgc": "021517000",
+    "town": "Lasam",
+    "province": "Cagayan",
+    "thin": true,
+    "lede": "Lasam is a farming town on the west side of the Cagayan River, about 88 km from Tuguegarao, carved out of Gattaran in 1950. The few visitors it gets come for the waterfalls of Barangay Sicalao, its largest and most remote barangay.",
+    "summary": [
+      "Lasam became a separate town on June 13, 1950, named after former Cagayan governor Honorio Lasam.",
+      "Local hikers have documented more than ten waterfalls in Sicalao, Peru, Cabatacan West and Cabatacan East.",
+      "Nangaribuan Falls in Sicalao is a 10-meter falls that splits into twin curtains, reached by a long, rough river trek.",
+      "There is little set up for tourists, so go with a local guide and bring your own food and water."
+    ],
+    "why": "Go if you collect waterfalls that see few visitors and do not mind a hard walk to reach them. The hiker who documented Sicalao calls it the last ecological frontier of Lasam.",
+    "when": "Go in the dry months, when river crossings are easier and the paths less muddy. In summer, Nangaribuan thins to a single ribbon of water.",
+    "where_to_base": "Tuguegarao has the nearest wide choice of rooms. Arrange guides for Sicalao through the municipal hall before you go.",
+    "who": "Experienced hikers and waterfall collectors; it does not suit travelers looking for easy sights.",
+    "spots": [
+      {
+        "name": "Nangaribuan Falls",
+        "type": "waterfall",
+        "desc": "A 10-meter waterfall in the western part of Barangay Sicalao, fed by a stream uphill. A rock at the brink splits the flow into twin curtains, and the waist-deep plunge pool drains into the Sicalao River.",
+        "tip": "The trek starts at the Sicalao Bridge, about 10 km from the falls, over strong currents and slippery rocks; go only with a local guide, and rest at the round boulder called nagbukel a bato about halfway.",
+        "photo_query": "Nangaribuan Falls Sicalao Lasam Cagayan"
+      },
+      {
+        "name": "Bagi Falls",
+        "type": "waterfall",
+        "desc": "A waterfall in Barangay Sicalao that the Philippine Information Agency names, with Nangaribuan, as one of the two most accessible of Lasam's many falls.",
+        "tip": "Little is published about the trail, so ask in Sicalao for a guide.",
+        "photo_query": "Bagi Falls Lasam Cagayan"
+      },
+      {
+        "name": "Kama Falls",
+        "type": "waterfall",
+        "desc": "A waterfall about 1.5 km south of Nangaribuan Falls in Sicalao, one of the many falls local hikers have recorded in the barangay.",
+        "tip": "Add it to a Nangaribuan trek only if your guide knows the route and the weather is dry.",
+        "photo_query": "Kama Falls Sicalao Lasam"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Carabeef tapa and longganisa",
+        "desc": "Carabao meat products are found all over Cagayan, and tapa and longganisa made from carabeef are the usual buys from the province.",
+        "where": "Pasalubong shops in Tuguegarao"
+      }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "A town split from Gattaran in 1950",
+      "body": "Lasam was once part of Gattaran, cut off from the mother town by the wide Cagayan River. Republic Act No. 507, signed by President Elpidio Quirino, made it a separate town on June 13, 1950.\n\nThe town was named after Honorio Lasam, a former governor of Cagayan. It counted 42,042 people in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/Lasam"
+    },
+    "getting_there": {
+      "intro": "Lasam is about 88 km from Tuguegarao by road, on the west side of the Cagayan River.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Tuguegarao",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Tuguegarao has regular flights from Manila and is the nearest airport."
+        },
+        {
+          "icon": "car",
+          "title": "By van or hired car from Tuguegarao",
+          "subtitle": "about 88 km",
+          "detail": "Ask at the Tuguegarao terminals which vans serve Lasam, or hire a car if you are heading straight to Sicalao."
+        }
+      ],
+      "footer": "Arrange the ride to Sicalao through your guide or the municipal hall; the falls are reached on foot."
+    },
+    "local_tip": "Start at first light and plan for a full day; the trek from the Sicalao Bridge to Nangaribuan Falls is about 10 km each way with many river crossings.",
+    "faq": [
+      {
+        "question": "What is there to do in Lasam, Cagayan?",
+        "answer": "Waterfall trekking in Barangay Sicalao, where Nangaribuan, Bagi and Kama falls are found. Outside the falls there is little set up for visitors."
+      },
+      {
+        "question": "How hard is the trek to Nangaribuan Falls?",
+        "answer": "Hard. The route from the Sicalao Bridge runs about 10 km along the river, with strong currents, slippery rocks and muddy, thorny paths."
+      },
+      {
+        "question": "Do I need a guide in Lasam?",
+        "answer": "Yes. Ask the municipal hall to connect you with a local guide from Sicalao."
+      },
+      {
+        "question": "How far is Lasam from Tuguegarao?",
+        "answer": "About 88 km by road."
+      }
+    ],
+    "tags": ["Waterfalls", "Trekking", "Rivers", "Off the beaten path"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lasam",
+      "https://sonnyboypacursa.blogspot.com/2023/12/sicalao-last-ecological-frontier-of.html",
+      "https://pia.gov.ph/features/2024/02/07/falls-in-love-with-cagayan",
+      "https://www.lakadpilipinas.com/2015/04/tuguegarao-souvenirs-pasalubong.html"
+    ]
+  },
+  {
+    "psgc": "021518000",
+    "town": "Pamplona",
+    "province": "Cagayan",
+    "thin": true,
+    "lede": "Pamplona is a small fishing and farming town on Cagayan's north coast, where nipa palms line the Pamplona River and families run floating cottages out to the beach. It makes a slow river day about three hours from Tuguegarao.",
+    "summary": [
+      "Brightly painted floating cottages take groups along the nipa-lined Pamplona River, past cultured oysters, to the beach and back.",
+      "Nagattatan Beach is a public beach where people gather for the sunset.",
+      "Barangay Cabaggan taps nipa sap for molasses, vinegar and nipa wine, and has a facility built to turn the sap into bio-ethanol.",
+      "The town fiesta around April 29 carries the images of both patron saints in procession.",
+      "Juan de Salcedo began his 1572 exploration of Cagayan at the mouth of the Pamplona River."
+    ],
+    "why": "A day on a floating cottage, cooking your own food on board and stopping at the beach, is the reason to come. Cabaggan's nipa products make an unusual thing to bring home.",
+    "when": "Come in the dry months; the river trip runs during the day, and roads can be tricky in the rainy season. The town fiesta is around April 29.",
+    "where_to_base": "Aparri and Claveria, both on the north coast road, have more places to stay. Ask the municipal hall if you want to sleep in town.",
+    "who": "Families and barkadas who want a slow river day, and travelers on the north coast road.",
+    "spots": [
+      {
+        "name": "Pamplona River floating cottages",
+        "type": "river",
+        "desc": "Painted floating cottages with cooking facilities and videoke on board cross the Pamplona River, stop at the beach and come back, passing stretches of nipa palm and cultured oysters. A cottage fits a large group, and trips run through the day, roughly 8 a.m. to 4 p.m.",
+        "tip": "Only a few cottages operate, so book early and bring your own food to cook on board.",
+        "photo_query": "Pamplona River floating cottage Cagayan"
+      },
+      {
+        "name": "Nagattatan Beach",
+        "type": "beach",
+        "desc": "A public beach in Barangay Nagattatan where locals and visitors come to watch the sunset.",
+        "tip": "Go in the late afternoon and bring your own drinks and snacks.",
+        "photo_query": "Nagattatan Beach Pamplona Cagayan"
+      },
+      {
+        "name": "St. Peter the Martyr Parish Church",
+        "type": "church",
+        "desc": "The parish church of Pamplona, honoring San Pedro Martir, one of the town's two patrons with San Juan Nepomuceno. Both images are carried in procession at the town fiesta.",
+        "tip": "Visit around April 29 for the fiesta processions, or on a weekday for a quiet look.",
+        "photo_query": "St. Peter the Martyr Parish Church Pamplona Cagayan"
+      },
+      {
+        "name": "Malagabavi Cave",
+        "type": "cave",
+        "desc": "A cave at the foot of a mountain that locals say is shaped like a pig.",
+        "tip": "Little is published about the trail, so ask the municipal hall for a local guide.",
+        "photo_query": "Malagabavi Cave Pamplona Cagayan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Nipa sap products",
+        "desc": "In Barangay Cabaggan the first tapping of nipa sap goes to molasses, the second to vinegar and the last to nipa wine. The nipa fruit is also eaten as a snack with a jelly-like texture that tastes a little like young coconut.",
+        "where": "Barangay Cabaggan"
+      },
+      {
+        "name": "Pamplona River oysters",
+        "desc": "Oysters are cultured along the Pamplona River, part of the seafood that keeps this fishing town going."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Pamplona Town Fiesta",
+        "when": "Around April 29, over two days",
+        "desc": "The yearly fiesta honoring San Juan Nepomuceno and San Pedro Martir, with processions carrying the images of both patron saints."
+      }
+    ],
+    "history": {
+      "heading": "Two villages joined in 1842",
+      "body": "Pamplona grew from two Spanish-era villages. Abulacan, now the barrio of San Juan, was founded on April 30, 1757, with San Juan Nepomuceno as patron. In 1842 the vicar, Fr. Pedro Montenegro, O.P., united the two and named the town after his hometown of Pamplona in Spain.\n\nThe mouth of the Pamplona River is where Juan de Salcedo's expedition began its exploration of Cagayan in 1572. The seat of government moved to Bidduang in 1919 and returned in 1928. Pamplona counted 25,182 people in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/Pamplona,_Cagayan"
+    },
+    "getting_there": {
+      "intro": "Pamplona is about 140 km from Tuguegarao, roughly three hours by road; from Manila the bus ride takes around 14 hours.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Tuguegarao, then van",
+          "subtitle": "about 3 hours by road from Tuguegarao",
+          "detail": "Tuguegarao has regular flights from Manila. Continue by van toward the north coast; roads can be rough in the rainy season."
+        },
+        {
+          "icon": "bus",
+          "title": "Bus from Manila",
+          "subtitle": "about 14 hours",
+          "detail": "Long-distance buses run to Cagayan's north coast. Check which lines pass through Pamplona before you book."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion and the beach; floating cottages are arranged with their owners."
+    },
+    "local_tip": "The floating cottages only run in daylight, so leave Tuguegarao early or spend the night on the coast before your river day.",
+    "faq": [
+      {
+        "question": "What is there to do in Pamplona, Cagayan?",
+        "answer": "Rent a floating cottage for a day on the Pamplona River with a stop at the beach, watch the sunset at Nagattatan, and pick up nipa products from Barangay Cabaggan."
+      },
+      {
+        "question": "How do I book a floating cottage?",
+        "answer": "Only a few cottages operate, so book early; ask the municipal hall who runs them. Trips run during the day, roughly 8 a.m. to 4 p.m."
+      },
+      {
+        "question": "When is the Pamplona town fiesta?",
+        "answer": "Around April 29, over two days, with processions for San Juan Nepomuceno and San Pedro Martir."
+      },
+      {
+        "question": "How far is Pamplona from Tuguegarao?",
+        "answer": "About 140 km, roughly three hours by road."
+      }
+    ],
+    "tags": ["River cruise", "Nipa", "Beaches", "North coast", "Seafood"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pamplona,_Cagayan",
+      "https://www.wheninmanila.com/crossing-the-pamplona-river-in-true-northern-fashion/",
+      "https://www.wheninmanila.com/?p=294556",
+      "https://nz.trip.com/moments/pamplona-1475380"
+    ]
+  },
+  {
+    "psgc": "021519000",
+    "town": "Peñablanca",
+    "province": "Cagayan",
+    "thin": false,
+    "lede": "Peñablanca, just east of Tuguegarao, is limestone country at the foot of the Sierra Madre, home to Callao Cave, the Pinacanauan River and more than 300 caves inside a protected landscape. Fossils of Homo luzonensis, an extinct human species, were found here.",
+    "summary": [
+      "Callao Cave has seven chambers, reached by 184 concrete steps; the largest has been turned into a chapel.",
+      "Fossils found in the cave from 2007 were named in 2019 as Homo luzonensis.",
+      "At dusk, bats stream out of a cave above the Pinacanauan River, a short boat ride from Callao.",
+      "The Peñablanca Protected Landscape and Seascape covers about 118,782 hectares of the northern Sierra Madre, with caving, rafting and kayaking.",
+      "Callao Cave reopened in October 2023 after a closure that began in 2020."
+    ],
+    "why": "Callao Cave is the easiest big cave to visit in the north, and the bat flight over the river at dusk is short but memorable. Experienced cavers come for Sierra, San Carlos and Odessa-Tumbali caves.",
+    "when": "Go in the dry months, when the river is calmer, and stay at Callao until dusk for the bats. The Kilingkingan Festival is held in late November.",
+    "where_to_base": "Stay in Tuguegarao, about 15 km by tricycle from Callao Cave.",
+    "who": "Families, cave and nature lovers, and anyone with a spare afternoon in Tuguegarao.",
+    "spots": [
+      {
+        "name": "Callao Cave",
+        "type": "cave",
+        "desc": "A seven-chamber limestone cave in Barangays Magdalo and Quibal, entered by climbing 184 concrete steps. The first and largest chamber, tall like a cathedral, has been turned into a chapel by local people, and fossils of Homo luzonensis were dug up here.",
+        "tip": "Wear shoes with grip for the steps and the damp cave floor, and confirm opening hours with the tourism office.",
+        "photo_query": "Callao Cave Peñablanca Cagayan"
+      },
+      {
+        "name": "Pinacanauan River",
+        "type": "river",
+        "desc": "A major tributary of the Cagayan River that runs past limestone cliffs below Callao Cave and through the protected landscape. Boats take visitors along it, and stretches are used for rafting and kayaking.",
+        "tip": "Arrange boats near Callao Cave, and ask about water levels after heavy rain.",
+        "photo_query": "Pinacanauan River Peñablanca Cagayan"
+      },
+      {
+        "name": "Bat flight over the Pinacanauan",
+        "type": "viewpoint",
+        "desc": "At dusk, bats pour out of a cave mouth about 40 feet up a limestone wall above the Pinacanauan River and fly off to feed. The flight lasts only five to seven minutes and is watched from boats or a rocky islet in the river.",
+        "tip": "Be on the water before sunset; the bats do not appear every day, but on most days they do.",
+        "photo_query": "Callao bat cave Pinacanauan River bats"
+      },
+      {
+        "name": "Sierra Cave",
+        "type": "cave",
+        "desc": "A cave in the protected landscape with separate entrances for regular visitors and for experienced cavers.",
+        "tip": "Go with an accredited local guide; the Sierra Madre Outdoor Club is one group that leads trips in the area.",
+        "photo_query": "Sierra Cave Peñablanca Cagayan"
+      },
+      {
+        "name": "San Carlos Cave",
+        "type": "cave",
+        "desc": "Counted among the toughest caves in the country, with more than half of it covered by a cold underground river.",
+        "tip": "Only for experienced cavers with a guide and proper gear.",
+        "photo_query": "San Carlos Cave Peñablanca Cagayan"
+      },
+      {
+        "name": "Odessa-Tumbali Cave",
+        "type": "cave",
+        "desc": "One of the longest cave systems in the Philippines, inside the Peñablanca Protected Landscape and Seascape.",
+        "tip": "Treat it as an expedition and arrange it well ahead with experienced local caving guides.",
+        "photo_query": "Odessa Tumbali Cave Peñablanca"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pancit batil patong",
+        "desc": "Tuguegarao's signature noodle dish, topped with seasoned minced beef, vegetables and a poached egg and served with an egg-drop soup. The city's panciterias are a short ride from Callao.",
+        "where": "Panciterias in Tuguegarao"
+      },
+      {
+        "name": "Honey from the Callao area",
+        "desc": "Honey is sold near Callao Cave, and some buyers rate it above what they find in Tuguegarao's shops.",
+        "where": "Vendors near Callao Cave"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Kilingkingan Festival",
+        "when": "Late November, around the town's founding anniversary",
+        "desc": "Celebrates Peñablanca's founding and Ibanag culture. Its name comes from an Ibanag courtship dance."
+      }
+    ],
+    "history": {
+      "heading": "From barrio Bubug to cave country",
+      "body": "Peñablanca was once a barrio of Tuguegarao called Bubug, and was also known as Alimannao and Camasi, both now barangay names. Its first inhabitants were Kalinga and Negrito people, and the Spanish made it a separate municipality on November 20, 1886.\n\nCallao Cave became one of the country's first national parks on July 16, 1935, and the area was enlarged in 2003 into the Peñablanca Protected Landscape and Seascape. In 2007 a team led by Armand Salvador Mijares found human fossils in the cave, which were described in 2019 as a new species, Homo luzonensis. The town counted 50,856 people in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/Pe%C3%B1ablanca"
+    },
+    "getting_there": {
+      "intro": "Peñablanca town is about 7 km from Tuguegarao, and Callao Cave is about 15 km from the city center. Tuguegarao has the nearest airport.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Tuguegarao",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Tuguegarao has regular flights from Manila, and Callao is an easy half-day trip from the city."
+        },
+        {
+          "icon": "car",
+          "title": "By tricycle or hired van from Tuguegarao",
+          "subtitle": "about 15 km to Callao Cave",
+          "detail": "Tricycles and hired vans make the scenic run from the city to the Callao Cave area."
+        }
+      ],
+      "footer": "Boats for the river and the bat flight are arranged near Callao Cave."
+    },
+    "local_tip": "Visit Callao Cave in the late afternoon and stay for the bats; the two fit into one trip from Tuguegarao.",
+    "faq": [
+      {
+        "question": "Is Callao Cave open to visitors?",
+        "answer": "It reopened in October 2023 after a closure that began in 2020. Confirm the hours with the tourism office before you go."
+      },
+      {
+        "question": "What time do the bats come out at Callao?",
+        "answer": "At dusk; one group saw them leave at about 5:45 p.m. The flight lasts only a few minutes, and on some days the bats do not show."
+      },
+      {
+        "question": "How do I get to Callao Cave from Tuguegarao?",
+        "answer": "Take a tricycle or hired van for the roughly 15 km ride. Boats for the river and the bat viewing are arranged near the cave."
+      },
+      {
+        "question": "Can beginners go caving in Peñablanca?",
+        "answer": "Callao Cave suits anyone who can climb 184 steps. San Carlos and Odessa-Tumbali are for experienced cavers with guides."
+      },
+      {
+        "question": "What is Homo luzonensis?",
+        "answer": "An extinct human species described in 2019 from fossils found in Callao Cave from 2007 onward."
+      }
+    ],
+    "tags": ["Caves", "River trips", "Bat watching", "Archaeology", "Sierra Madre"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pe%C3%B1ablanca",
+      "https://en.wikipedia.org/wiki/Callao_Cave",
+      "https://en.wikipedia.org/wiki/Pe%C3%B1ablanca_Protected_Landscape",
+      "https://www.nomadicexperiences.com/2010/12/circadian-bat-flights-over-pinacanauan.html",
+      "https://mirror.pia.gov.ph/news/2023/10/17/callao-cave-reopens-today-after-closure-in-2020",
+      "https://visitcagayan.ph/events/kilingkingan-festival",
+      "https://newsinfo.inquirer.net/848273/this-weeks-festivals-nov-27-to-dec-3",
+      "https://www.lakadpilipinas.com/2015/04/tuguegarao-souvenirs-pasalubong.html"
+    ]
+  },
+  {
+    "psgc": "021520000",
+    "town": "Piat",
+    "province": "Cagayan",
+    "thin": false,
+    "lede": "Piat is the pilgrimage town of Cagayan Valley, home to the Basilica Minore of Our Lady of Piat and its dark image of the Virgin brought from Macau in 1604. It is about 40 km from Tuguegarao, and its busiest weeks run from the Sambali Festival in late June to the feast on July 1 and 2.",
+    "summary": [
+      "The basilica stands on a hill in the poblacion, built there to stay clear of floods from the Chico River.",
+      "Dominicans brought the image from Macau in 1604; it was kept first in Lal-lo and moved to Piat in 1622, and it was canonically crowned in 1954.",
+      "Pope John Paul II raised the shrine to a minor basilica in 1997.",
+      "Pilgrims also visit the Ubbug, or Bukal ng Buhay, a spring whose water devotees believe heals.",
+      "Pawa, glutinous rice wrapped around sweet ground peanuts, is the treat to take home."
+    ],
+    "why": "Come for the basilica and the devotion around it, ideally during the novena or the feast. The rest of the year the town is quiet and easy to walk.",
+    "when": "Late June to early July is the peak, with the Sambali Festival from June 23 and the feast on July 1 and 2; book rooms in Tuguegarao early. Sunday Masses draw large crowds all year.",
+    "where_to_base": "Stay in Tuguegarao, about 40 km away, which has the hotels and the airport.",
+    "who": "Pilgrims, families, and travelers interested in Cagayan's church history.",
+    "spots": [
+      {
+        "name": "Basilica Minore of Our Lady of Piat",
+        "type": "church",
+        "desc": "A hilltop shrine in the poblacion that keeps the dark image of Nuestra Señora de la Visitacion de Piat under glass at the main altar. A staircase behind the altar lets devotees touch her dress, and the curved wooden ceiling carries painted panels of biblical and historical scenes. The sanctuary was restored in 1875 and raised to a minor basilica in 1997.",
+        "tip": "Go on a weekday morning if you want time near the image without the Sunday crowds.",
+        "photo_query": "Basilica of Our Lady of Piat Cagayan"
+      },
+      {
+        "name": "Bukal ng Buhay (Ubbug Spring)",
+        "type": "spring",
+        "desc": "A spring near the sanctuary, called Ubbug in Ibanag, whose water devotees drink and wash with in the belief that it heals.",
+        "tip": "Bring a clean bottle if you want to take some water home.",
+        "photo_query": "Bukal ng Buhay spring Piat Cagayan"
+      },
+      {
+        "name": "Black Water Lagoon",
+        "type": "park",
+        "desc": "A lagoon in the People's Integrated Agri Tourism Center, about ten minutes' walk from the basilica, with paths for walking and biking, boating, fishing and a bike zipline over the water. It is lit with decorative lights at night.",
+        "tip": "Walk over after the basilica; it is a popular spot for an evening stroll.",
+        "photo_query": "Black Water Lagoon Piat Cagayan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pawa",
+        "desc": "A sweet of glutinous rice wrapped around ground peanuts and muscovado sugar, its name taken from a Chinese word meaning to wrap. Pilgrims often bring it home from Piat.",
+        "where": "Street vendors in Piat, especially during the feast"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Sambali Festival",
+        "when": "From June 23, the start of the novena, to the feast on July 1 and 2",
+        "desc": "Recalls the conversion of the Itawes region to Christianity, with street dances based on the sambali, an Itawes war dance now performed as an offering of thanks, plus processions and novenas."
+      },
+      {
+        "name": "Feast of Our Lady of Piat",
+        "when": "July 1 and 2",
+        "desc": "The main feast at the basilica, the high point of the pilgrimage season in what is called the pilgrimage center of northeast Luzon."
+      }
+    ],
+    "history": {
+      "heading": "A dark Virgin from Macau",
+      "body": "The Itawes were the first people of Piat, and in 1596 the Dominican provincial Fr. Miguel de San Jacinto named it a mission. In 1604 the Dominicans brought a dark image of the Virgin from Macau; it was kept first in Lal-lo and brought to Piat in 1622. Local tradition credits her with ending a drought with rain in 1624 and calming a storm in 1735.\n\nIn the 1700s the people built a larger church of more durable materials on a hill about a mile from the parish church of Santo Domingo, above the Chico River's seasonal floods; it was restored in 1875. The image was canonically crowned on June 20, 1954, and Pope John Paul II raised the shrine to a minor basilica in 1997.",
+      "source": "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Piat"
+    },
+    "getting_there": {
+      "intro": "Piat is about 40 km from Tuguegarao, around 30 minutes to an hour by road.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Tuguegarao",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Tuguegarao has regular flights from Manila and is the base for a day trip to Piat."
+        },
+        {
+          "icon": "car",
+          "title": "By van or jeepney from Tuguegarao",
+          "subtitle": "about 40 km",
+          "detail": "Ask at the Tuguegarao terminals for trips to Piat; transport is busiest around the feast in late June and early July."
+        }
+      ],
+      "footer": "The basilica, the spring and the Black Water Lagoon are within walking distance of each other."
+    },
+    "local_tip": "During the Sambali and feast weeks, arrive early in the day; pilgrims start coming as much as two weeks before June 23.",
+    "faq": [
+      {
+        "question": "When is the feast of Our Lady of Piat?",
+        "answer": "July 1 and 2. The Sambali Festival starts on June 23 with the novena and leads up to the feast."
+      },
+      {
+        "question": "How far is Piat from Tuguegarao?",
+        "answer": "About 40 km, around 30 minutes to an hour by road."
+      },
+      {
+        "question": "What should I buy in Piat?",
+        "answer": "Pawa, the glutinous rice sweet filled with ground peanuts and muscovado, sold by vendors in town."
+      },
+      {
+        "question": "Is Piat good for families?",
+        "answer": "Yes. The basilica, the spring and the Black Water Lagoon are close together, and the lagoon has boating and biking."
+      }
+    ],
+    "tags": ["Pilgrimage", "Basilica", "Festivals", "Itawes culture", "Day trip from Tuguegarao"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Piat",
+      "https://en.wikipedia.org/wiki/Piat,_Cagayan",
+      "https://tribune.net.ph/2025/08/17/piat-cagayan-pilgrimage-heart-of-the-north",
+      "https://newsinfo.inquirer.net/226780/devotion-to-lady-of-piat",
+      "https://www.livelifeandlove.com/2018/12/03"
+    ]
+  }
+]

@@ -1,0 +1,962 @@
+[
+    {
+        "psgc": "025009000",
+        "town": "Kasibu",
+        "province": "Nueva Vizcaya",
+        "thin": false,
+        "lede": "Kasibu is an upland town in eastern Nueva Vizcaya whose Malabing Valley supplies most of the Cagayan Valley's citrus, which earned it the Department of Agriculture's 'Citrus Capital of Luzon' title in 2022. Travelers come for the orchards and for Capisaan, a cave system with more than four kilometers of passages.",
+        "summary": [
+            "The Capisaan Cave System in Barangay Capisaan has about 4.2 km of passages and an underground river, and it is counted as the fifth longest cave system in the country.",
+            "Malabing Valley's farms grow satsuma and ponkan mandarins and pomelos, and the town runs a citrus farm tour and a Citrus Festival in August.",
+            "Edralin Falls in Antutot and Machalet Falls in Biyoy are each about a 20-minute walk from their jump-off points.",
+            "The town sits on uplands roughly 700 to 1,200 meters above sea level, about 46 km from Bayombong, so the evenings are cool.",
+            "Trip reports note no ATM and weak or no mobile signal in Capisaan, so bring cash from Bambang or Solano."
+        ],
+        "why": "Few places in North Luzon pair a long, river-cut cave with fruit orchards in the same valley. Kasibu gives you a day underground at Capisaan and a slower day among the satsuma and ponkan trees of Malabing Valley.",
+        "when": "Rain is heaviest from July to September, which raises the water inside Capisaan and turns the farm roads to mud, so the drier months are better for caving. Come in August for the Citrus Festival, and ask the farms ahead when their fruit is ready.",
+        "where_to_base": "Stay in Kasibu if you plan to cave: the provincial tourism office lists The Heartland Farm and Hotel and several homestays, including cooperative-run inns in Malabing Valley. Bambang on the Maharlika Highway is the nearest bigger town with hotels.",
+        "who": "Cavers, hikers and farm-tour travelers who are fine with rough roads and simple homestays.",
+        "spots": [
+            {
+                "name": "Capisaan Cave System",
+                "type": "cave",
+                "desc": "A limestone cave system in Barangay Capisaan with about 4.2 km of passages, several entrances including Alayan, Lion and Sabrina, and an active underground river. The usual tour runs from Alayan Cave to Lion Cave past stalactites, stalagmites, straws and helictites, with stretches of wading in cold, chest-deep water. It opened to tourists in 1992 and is a local conservation area of Kasibu.",
+                "tip": "Register at the Capisaan caves office, which assigns a guide, wear shoes that can get wet, and skip the cave after days of heavy rain.",
+                "photo_query": "Capisaan Cave Kasibu Nueva Vizcaya"
+            },
+            {
+                "name": "Malabing Valley Citrus Farms",
+                "type": "farm",
+                "desc": "Malabing Valley is the center of Kasibu's citrus country, planted mostly to satsuma and ponkan mandarins along with pomelos. The growers' cooperative here was set up in 1990, and the town now runs a citrus farm tour and fruit-picking circuit that includes farms such as EHB Farm.",
+                "tip": "Book a farm visit through the municipal tourism office and ask whether fruit is ready to pick, since timing differs by variety.",
+                "photo_query": "Malabing Valley citrus farm Kasibu"
+            },
+            {
+                "name": "Edralin Falls",
+                "type": "waterfall",
+                "desc": "A multi-tiered waterfall reached from Barangay Antutot, with a two-layered cascade falling into clear pools. Birds and butterflies are common along the short trail.",
+                "tip": "Take a jeepney to Antutot and walk about 20 minutes to the falls; wear sandals with grip for the wet rocks.",
+                "photo_query": "Edralin Falls Kasibu Nueva Vizcaya"
+            },
+            {
+                "name": "Machalet Falls",
+                "type": "waterfall",
+                "desc": "A series of four visible drops in Sitio Papalungan, Barangay Biyoy, in the hinterlands of Kasibu. The second and third tiers have wide pools for swimming.",
+                "tip": "The walk from the jump-off takes about 20 minutes; ask in Biyoy for the way to Sitio Papalungan before heading out.",
+                "photo_query": "Machalet Falls Kasibu"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Kasibu satsuma and ponkan",
+                "desc": "Mandarin oranges from Malabing Valley, where satsuma and ponkan make up most of the town's 529 hectares of citrus. This fruit is why the Department of Agriculture named Kasibu the Citrus Capital of Luzon in June 2022.",
+                "where": "Farms in Malabing Valley and fruit vendors in Bayombong"
+            },
+            {
+                "name": "Pomelo",
+                "desc": "Kasibu's growers also raise pomelos, including the Red Chandler variety, which travel well as pasalubong.",
+                "where": "Farms and cooperatives in Malabing Valley"
+            }
+        ],
+        "festivals": [
+            {
+                "name": "Citrus Festival",
+                "when": "August (the 2024 edition was held on August 8; dates change each year)",
+                "desc": "A celebration of the farmers behind Kasibu's citrus, with fruit displays and farm activities. It is a young festival: the 2024 edition was only the second."
+            }
+        ],
+        "history": {
+            "heading": "A Bugkalot meeting ground that became citrus country",
+            "body": "Kasibu takes its name from an Ilongot (Bugkalot) word for a place where people settle their differences. Before it became a municipal district there was already a school and a constabulary detachment for the Ilongots, and under Governor Alfonso Castañeda the provincial board asked for a district of its own. An executive order of Governor-General Leonard Wood dated January 1, 1926 first organized the area, and it became a separate municipal district in 1933.\n\nPresident Elpidio Quirino abolished the district in 1950, and unrest in the early 1950s drove many residents away. President Ramon Magsaysay recreated Kasibu as a municipality on January 9, 1956. Today it has 30 barangays and counted 46,845 people in 2024; the Didipio gold and copper mine and the citrus farms of Malabing Valley are its two big industries.",
+            "source": "https://en.wikipedia.org/wiki/Kasibu"
+        },
+        "getting_there": {
+            "intro": "Kasibu is about 46 km from Bayombong on mountain roads east of the Maharlika Highway. Most travelers come up through Bambang.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "By bus from Manila to Bambang",
+                    "subtitle": "about 6 to 7 hours",
+                    "detail": "Buses bound for Isabela and Cagayan pass through Bambang on the Maharlika Highway. Get off in the town proper, where the jeepneys to Kasibu leave."
+                },
+                {
+                    "icon": "car",
+                    "title": "By jeepney from Bambang",
+                    "subtitle": "about 3 hours",
+                    "detail": "Jeepneys run from Bambang into Kasibu and on to Capisaan. Departures are limited, so ask the schedule in Bambang and leave early."
+                }
+            ],
+            "footer": "Hired motorcycles take visitors from the Capisaan caves office to the cave entrances; for the falls and farms, hire a tricycle or habal-habal for the day."
+        },
+        "local_tip": "Withdraw cash in Bambang or Solano and agree on a meeting time with your cave guide before you go, because Capisaan has no ATM and the signal drops out.",
+        "faq": [
+            {
+                "question": "What is Kasibu, Nueva Vizcaya known for?",
+                "answer": "Its citrus, mainly satsuma and ponkan from Malabing Valley, and the Capisaan Cave System, one of the longest cave systems in the country at about 4.2 km."
+            },
+            {
+                "question": "How long is a Capisaan cave tour?",
+                "answer": "The common Alayan to Lion route takes a few hours inside the cave, and some visitors spend around five hours exploring. Plan half a day, including the briefing and the ride to the entrance."
+            },
+            {
+                "question": "Is Capisaan Cave suitable for beginners?",
+                "answer": "Yes, with a guide, if you are reasonably fit and not claustrophobic. Expect to wade through cold, chest-deep water and to scramble over wet rock."
+            },
+            {
+                "question": "When is the Kasibu Citrus Festival?",
+                "answer": "It is held in August, but the exact dates change each year, so check with the municipal government before planning around it."
+            },
+            {
+                "question": "How many days should I spend in Kasibu?",
+                "answer": "Stay at least one night: a day for Capisaan, and half a day for Edralin or Machalet Falls or a farm visit in Malabing Valley."
+            }
+        ],
+        "tags": [
+            "Caves",
+            "Citrus farms",
+            "Waterfalls",
+            "Spelunking",
+            "Farm tourism"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Kasibu",
+            "https://businessmirror.com.ph/2020/11/15/capisaan-cave-system-a-critical-habitat-with-vast-eco-tourism-potential/",
+            "https://kasibutourism.netlify.app/others/about",
+            "https://kasibutourism.netlify.app/others/attractions",
+            "https://www.lakwatsero.com/?p=18357",
+            "https://www.freshplaza.com/article/9441952/kasibu-is-the-citrus-capital-of-luzon",
+            "https://mirror.pia.gov.ph/news/2023/08/01/kasibu-town-to-hold-citrus-festival",
+            "https://nuevavizcaya.gov.ph/tourism/"
+        ]
+    },
+    {
+        "psgc": "025010000",
+        "town": "Kayapa",
+        "province": "Nueva Vizcaya",
+        "thin": false,
+        "lede": "Kayapa is a highland town on the Benguet-Nueva Vizcaya Road, where pine ridges and terraced vegetable farms climb toward the Cordillera. Hikers know it as the usual starting point for Mount Ugo and a back way toward Mount Pulag.",
+        "summary": [
+            "Mount Ugo, a peak of about 2,150 meters on the Benguet border, is usually climbed over two days from Kayapa through the villages of Indupit and Domolpos.",
+            "The town proper sits above 1,100 meters, so expect cool days and cold nights.",
+            "Vegetables are the main crop, and the provincial farm tourism list includes organic farms, cut-flower growers and a campsite.",
+            "Owag shi Kayapa, the harvest thanksgiving festival, falls in late January.",
+            "Lodging is mostly homestays; the provincial tourism office lists about a dozen."
+        ],
+        "why": "Kayapa is a quiet, green way into the Cordillera from the Cagayan Valley side, with pine forest and farm villages and very few crowds. It is the jump-off for the classic Mount Ugo traverse and for shorter ridge hikes around Alang-Salacsac.",
+        "when": "Rain is heaviest from about May to October, when trails turn muddy and the mountain road can have slides, so November to April is the better window. Late January brings the Owag shi Kayapa festival.",
+        "where_to_base": "Stay in a homestay in the town proper; the provincial list includes Bantayan, Mer's and Highland homestays among others, and St. Joseph Parish also takes guests. Aritao and Bambang on the highway have hotels if you only come up for the day.",
+        "who": "Hikers, campers and travelers who like cold mornings, farm villages and simple lodging.",
+        "spots": [
+            {
+                "name": "Mount Ugo",
+                "type": "mountain",
+                "desc": "A pine-covered peak of about 2,150 meters on the Nueva Vizcaya-Benguet border, climbed from Kayapa and usually finished in Tinongdan, Itogon. The trail climbs steadily through pine forest to Indupit village, then on to Domolpos, the last water source and the usual campsite, and the summit looks out to Mount Pulag and, on clear days, Baguio. In June 1987 a Philippine Airlines flight to Baguio crashed on its slopes, and the climb is tied to that history.",
+                "tip": "Plan two days with a night at Domolpos, register in Kayapa before starting (hikers have registered at the police station, where guides can be arranged), and pack warm layers for the summit.",
+                "photo_query": "Mount Ugo Kayapa Nueva Vizcaya"
+            },
+            {
+                "name": "Kayapa Trilogy (Mounts Tugew, Cabo and Kabuan)",
+                "type": "mountain",
+                "desc": "A day hike from Barangay Alang-Salacsac that links three pine-topped peaks, Tugew (about 1,460 m), Cabo (about 1,408 m) and Kabuan (about 1,457 m), over roughly 13 km. Hiking groups rate it anywhere from a minor to a semi-major climb.",
+                "tip": "Start early, since the loop takes most of a day, and arrange the required barangay guide in Alang-Salacsac.",
+                "photo_query": "Kayapa trilogy Mt Tugew Nueva Vizcaya"
+            },
+            {
+                "name": "Ugo-Pulag Traverse (Cabayo and Balete)",
+                "type": "mountain",
+                "desc": "Experienced hikers extend Mount Ugo into a multi-day traverse to Mount Pulag, crossing the Kayapa villages of Cabayo and Balete past small rice terraces and old hanging bridges. From Balete a rough road climbs about 15 km through mossy forest to the Babadak Ranger Station on Pulag's Ambangeg side.",
+                "tip": "Mount Pulag needs advance registration with the park office and a medical certificate, so sort permits before you start and hire a guide who knows the Cabayo crossings.",
+                "photo_query": "Ugo Pulag traverse Kayapa Balete"
+            },
+            {
+                "name": "Dumanling Falls",
+                "type": "waterfall",
+                "desc": "A waterfall near Barangay Balete that hikers pass on the route toward Mount Pulag; locals call it Dumanling Falls, and some lists spell it Dumli-ing.",
+                "tip": "Balete is far from the town proper on rough road, so see it as part of a Pulag-bound hike or with a hired habal-habal and a local guide.",
+                "photo_query": "Dumanling Falls Balete Kayapa"
+            },
+            {
+                "name": "Kayapa vegetable farms and COLD Campsite",
+                "type": "farm",
+                "desc": "Terraced vegetable farms cover the slopes around the town, and vegetables are Kayapa's main crop. The provincial farm tourism list includes organic farms, the Kayapa Cut Flower and Producers Association and Camp Oliweg Landing Destination (COLD Campsite), which takes overnight campers.",
+                "tip": "Message the farm or campsite before going, since these are working farms that set their own visiting hours.",
+                "photo_query": "Kayapa Nueva Vizcaya vegetable terraces"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Kayapa highland vegetables",
+                "desc": "Kayapa is a major source of highland vegetables, grown on terraced slopes in the cool air around the town.",
+                "where": "Kayapa public market"
+            },
+            {
+                "name": "Kayapa coffee",
+                "desc": "Kalanguya farmers in Kayapa grow coffee, and a processing facility opened in Barangay Nansiakan in September 2023 to support growers in the watershed."
+            }
+        ],
+        "festivals": [
+            {
+                "name": "Owag shi Kayapa",
+                "when": "Late January (the 2019 edition opened on January 28)",
+                "desc": "A harvest thanksgiving festival whose name means 'shout for victory'; it opens with a crowd shout at the municipal hall grounds, followed by music, prayers and thanks for the year's harvest."
+            }
+        ],
+        "history": {
+            "heading": "A frontier post passed between provinces",
+            "body": "Kayapa was founded in 1754 by its first commandante, Dovilla, as a base for spreading Christianity and setting up civil government in the mountains. The provincial government's history says the valley was home to the Alagot, descendants of Bomangi and Owac, along with Kalahan, Ibaloi, Ilo-o and Karao settlers, and that the name was coined from native words for an orange tree and a valley.\n\nFor most of the Spanish period the area belonged to Pangasinan; it went to Benguet in 1881 and briefly to Tayug in the early 1900s. On January 23, 1915, Governor-General Francis Burton Harrison moved the former Commandancia of Kayapa to Nueva Vizcaya, except the part draining to the Agno River. After the war the area was split into Pingkian and Kayapa, which merged again after the December 5, 1950 election. The town counted 27,865 people in 2024.",
+            "source": "https://nuevavizcaya.gov.ph/kayapa/"
+        },
+        "getting_there": {
+            "intro": "Kayapa is on the Benguet-Nueva Vizcaya Road, which leaves the Maharlika Highway at Aritao and climbs west toward Bokod and Baguio. It is about 54 km from Bayombong.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "By bus from Manila to Aritao or Bambang",
+                    "subtitle": "about 6 to 7 hours",
+                    "detail": "Take a bus bound for Isabela or Cagayan and get off at Aritao or Bambang, then go up to Kayapa by jeepney or rented vehicle."
+                },
+                {
+                    "icon": "car",
+                    "title": "By car or van from Baguio",
+                    "subtitle": "about 2 hours, roughly 80 km",
+                    "detail": "The paved zigzag road from Baguio passes Ambuklao and Binga dams before crossing into Kayapa. Vans from Baguio also serve Kayapa and other Nueva Vizcaya towns."
+                }
+            ],
+            "footer": "Jeepneys link the town proper with the barangays; for trailheads such as Balete or Alang-Salacsac, hire a jeepney or habal-habal."
+        },
+        "local_tip": "Register before any climb and bring a warm layer even in April: nights in the town proper get cold, and the top of Mount Ugo is colder still.",
+        "faq": [
+            {
+                "question": "How do I climb Mount Ugo from Kayapa?",
+                "answer": "Start from the town proper with a local guide, walk up to Indupit and on to Domolpos to camp, then summit the next morning and descend to Tinongdan in Itogon, Benguet. Fast groups do it in a very long day, but two days is the usual plan."
+            },
+            {
+                "question": "Can I visit Kayapa on a day trip from Baguio?",
+                "answer": "Yes for a drive to see the farms and pine country, since the paved road takes about two hours each way. Mount Ugo and the Pulag traverse need at least an overnight."
+            },
+            {
+                "question": "When is the Owag shi Kayapa festival?",
+                "answer": "It is held in late January; the 2019 edition opened on January 28. Confirm the dates with the municipal hall."
+            },
+            {
+                "question": "Where can I stay in Kayapa?",
+                "answer": "Homestays in the town proper are the main option, and the provincial tourism office lists about a dozen. Campers can use the COLD Campsite or the campsites on Mount Ugo."
+            }
+        ],
+        "tags": [
+            "Mountain hiking",
+            "Mount Ugo",
+            "Pine forests",
+            "Highland farms",
+            "Cool climate",
+            "Kalanguya culture"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Kayapa",
+            "https://nuevavizcaya.gov.ph/kayapa/",
+            "https://www.pinoymountaineer.com/?p=1294",
+            "https://www.pinoymountaineer.com/2013/02/hiking-matters-322-ugo-pulag-traverse.html",
+            "https://cagayanvalley.da.gov.ph/2019/01/30/da-joins-kayapas-annual-owag-shi-festival/",
+            "https://en.wikivoyage.org/wiki/Southern_Nueva_Vizcaya",
+            "https://www.meetup.com/pinoy-travellers-meetup-group/events/307250131/",
+            "https://www.jica.go.jp/english/overseas/philippine/information/press/2023/1517669_16864.html",
+            "https://www.taraletsanywhere.com/mount-pulag-philippines",
+            "https://nuevavizcaya.gov.ph/tourism/"
+        ]
+    },
+    {
+        "psgc": "025011000",
+        "town": "Quezon",
+        "province": "Nueva Vizcaya",
+        "thin": false,
+        "lede": "Quezon is a farming town in the hills east of Solano, carved out of Solano in 1961, with waterfalls and the forested Mount Palali within reach of the provincial center. Most visitors come on a day trip from Solano or Bayombong.",
+        "summary": [
+            "Mapalyao Falls in Barangay Buliwao is a short drop over a wide, swimmable pool, reached by an easy walk of 45 minutes to an hour.",
+            "Mount Palali (1,715 m) is climbed from Purok 5, Barangay Maddiangat, as a long day hike or an overnight.",
+            "Lintungan Falls in Barangay Runruno is a remote, multi-tiered falls whose forest is known for fireflies.",
+            "The town has no hotels on the provincial tourism list; sleep in Solano, about half an hour away.",
+            "The town fiesta, the Tangguyob Festival, is held in mid-June; confirm dates with the municipal hall."
+        ],
+        "why": "Quezon packs a swimming falls and a proper forest climb into a short ride from Solano. It suits travelers based in the provincial center who want a half day outdoors without a long drive.",
+        "when": "Rain can come in any month here, and wet days turn the Mapalyao path muddy and the Palali slopes slippery, so go after a dry spell and check the forecast before a climb.",
+        "where_to_base": "Solano, about 30 minutes away by tricycle or jeepney, has the nearest lodges and restaurants. Bayombong, about 15 km away, is the other option.",
+        "who": "Day-trippers from Solano and Bayombong, waterfall swimmers and hikers looking for a forest climb.",
+        "spots": [
+            {
+                "name": "Mapalyao Falls",
+                "type": "waterfall",
+                "desc": "A short, wide falls in Sitio San Juan, Barangay Buliwao, with a strong current and a big pool used for swimming and picnics. Large rocks frame the basin, and the walk in starts with a hanging bridge over the river and passes rice fields.",
+                "tip": "From Solano, ride a tricycle for Buliwao from behind Aldersgate College, get off at the San Juan bridge and walk 45 minutes to an hour; the mostly cemented path is slippery after rain.",
+                "photo_query": "Mapalyao Falls Quezon Nueva Vizcaya"
+            },
+            {
+                "name": "Mount Palali",
+                "type": "mountain",
+                "desc": "A 1,715-meter forested peak climbed from Purok 5, Barangay Maddiangat. The trail passes a big rock called Haring Bato on the way to Camp 2, the main campsite with water, and the forested summit has pitcher plants and wildflowers; views along the way take in the Magat River and, on clear days, Mount Pulag.",
+                "tip": "Hire a local guide in Maddiangat and register at the jump-off; strong hikers do it in a long day, others camp at Camp 2, where the campsites are small.",
+                "photo_query": "Mount Palali Quezon Nueva Vizcaya"
+            },
+            {
+                "name": "Lintungan Falls",
+                "type": "waterfall",
+                "desc": "A remote, multi-tiered falls in Barangay Runruno with several catch basins; local guides count six basins, four mini falls and four main drops. The surrounding forest is known for fireflies at night, which draws overnight campers.",
+                "tip": "Access is long and rough, so go with a local guide and set aside most of a day, or plan to camp.",
+                "photo_query": "Lintungan Falls Runruno Quezon Nueva Vizcaya"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Buridibud",
+                "desc": "A plain Ilocano-style vegetable dish served in Nueva Vizcaya homes; inabraw is its close cousin cooked with fish."
+            }
+        ],
+        "festivals": [
+            {
+                "name": "Tangguyob Festival",
+                "when": "June 16 to 18, according to a local history source; confirm with the municipal hall",
+                "desc": "Quezon's town fiesta. Program details are not published online, so ask the municipal hall for the schedule."
+            }
+        ],
+        "history": {
+            "heading": "A municipal district cut from Solano",
+            "body": "Quezon was created out of Solano by a law dated June 18, 1961, as a municipal district of six barrios: Baresbes, Caliat, Buliwao, Darubba, Maddiangat and Nalubbunan. Its residents elected their first municipal district mayor and council on November 12, 1963.\n\nMaasin, Calaocan, Bonifacio, Aurora and Runruno were added in 1967, and Dagupan, created in 1979, completed today's 12 barangays. Wikipedia dates its conversion into a full municipality to 1968. The town counted 25,306 people in the 2024 census, and Ilocano, Gaddang and Bugkalot are among the languages spoken here.",
+            "source": "https://nuevavizcaya.gov.ph/?p=2737"
+        },
+        "getting_there": {
+            "intro": "Quezon lies about 15 km from Bayombong, on the eastern side of the valley past Solano. Most travelers come through Solano, where buses from Manila stop.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "By bus from Manila to Solano",
+                    "subtitle": "about 6 to 7 hours",
+                    "detail": "Victory Liner and other buses bound for the Cagayan Valley stop in Solano. From there, Quezon is a short tricycle or jeepney ride."
+                },
+                {
+                    "icon": "car",
+                    "title": "By tricycle or jeepney from Solano",
+                    "subtitle": "about 30 minutes",
+                    "detail": "Tricycles for Buliwao, Caliat, Baresbes and Maddiangat leave from behind Aldersgate College in Solano. Tell the driver whether you want Mapalyao Falls or the Palali jump-off."
+                }
+            ],
+            "footer": "Tricycles are the way around the barangays; arrange your return ride before heading up Palali or out to Lintungan."
+        },
+        "local_tip": "Tell the tricycle driver your exact stop, the San Juan bridge for Mapalyao or Purok 5 in Maddiangat for Palali, since the two routes split past Maddiangat.",
+        "faq": [
+            {
+                "question": "How do I get to Mapalyao Falls from Solano?",
+                "answer": "Take a tricycle bound for Buliwao from behind Aldersgate College, get off at the San Juan bridge and walk 45 minutes to an hour on an easy, mostly cemented path."
+            },
+            {
+                "question": "Can Mount Palali be done as a day hike?",
+                "answer": "Yes, if you are fit and start early; the summit is about 6 to 8 hours from the Maddiangat jump-off at an ordinary pace. Many groups camp overnight at Camp 2 instead."
+            },
+            {
+                "question": "Where can I stay near Quezon?",
+                "answer": "Solano is the nearest place with lodges and restaurants, about half an hour away. Bayombong is about 15 km from Quezon."
+            },
+            {
+                "question": "Is Mapalyao Falls good for kids?",
+                "answer": "The wide pool is fine for supervised swimming, but the current near the drop is strong and the rocks are slippery, so keep children close."
+            }
+        ],
+        "tags": [
+            "Waterfalls",
+            "Mountain hiking",
+            "Mount Palali",
+            "Day trips"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Quezon,_Nueva_Vizcaya",
+            "https://nuevavizcaya.gov.ph/?p=2737",
+            "https://wanderingden.blogspot.com/2014/12/mapalyao-falls.html",
+            "https://www.pinoymountaineer.com/2007/09/mt-palali-1715.html",
+            "https://www.realjourneytravels.com/places/lintungan-fallsa-place-to-unwind-with-nature/",
+            "https://www.philatlas.com/lists/physical/waterfalls-r02.html",
+            "https://vandeweybalao.blogspot.com/2018/04/history-of-quezon-nueva-vizcaya.html"
+        ]
+    },
+    {
+        "psgc": "025012000",
+        "town": "Santa Fe",
+        "province": "Nueva Vizcaya",
+        "thin": false,
+        "lede": "Santa Fe is the first Nueva Vizcaya town you reach coming up from Nueva Ecija, at the top of Dalton Pass, where buses to the Cagayan Valley stop to rest. Beyond the pasalubong stalls are the Balete Pass shrine, Imugan Falls and Kalanguya villages in cool pine country.",
+        "summary": [
+            "The Balete Pass National Shrine at the top of Dalton Pass remembers the battle of 1945 and has a viewdeck over the zigzag road.",
+            "Imugan Falls, a two-level falls of about 35 feet, is a 20 to 30 minute walk from the jump-off in Imugan.",
+            "Highway stalls and the public market sell brooms, baskets and local jams; Santa Fe's products include brooms, strawberry jam, peanut butter and quilts.",
+            "The Kalanguya, also called Ikalahan, are the largest group in town, and their Kalanguya Festival fills March.",
+            "At around 900 meters the town is nicknamed 'Little Baguio' and stays cooler than the lowlands."
+        ],
+        "why": "Santa Fe turns the usual bus stop into a proper day: war history at the pass, a cold swim at Imugan and a look at Kalanguya life above the highway. It is also the start of the Malico road, a mountain route over Salacsac Pass to Pangasinan.",
+        "when": "The provincial tourism pitch puts October to May as the best months for outdoor trips, when it is drier and cooler; heavy rain brings landslides on Dalton Pass and the Malico road. Come in March for the Kalanguya Festival.",
+        "where_to_base": "The provincial tourism office lists about a dozen homestays and inns in town and in Malico, and the Santa Fe Forest Park also takes guests. For bigger hotels, continue to Aritao, Bambang or Solano.",
+        "who": "Road-trippers, World War II history travelers, waterfall swimmers and anyone curious about Kalanguya culture.",
+        "spots": [
+            {
+                "name": "Balete Pass National Shrine (Dalton Pass)",
+                "type": "heritage",
+                "desc": "The summit of Dalton Pass, at about 900 meters, holds the shrine for the Battle of Balete Pass, a marker for the soldiers of the US 25th Division, a memorial to the Chinese Overseas Wartime Hsuehkan Militia and a Japanese memorial with a white cross inscribed 'Peace Forever'. The pass is named for Brig. Gen. James Dalton II, killed by a sniper on May 16, 1945, and a 2016 law made it a national shrine under the Philippine Veterans Affairs Office. A viewdeck looks down on the zigzag road climbing from Nueva Ecija.",
+                "tip": "It sits beside the Maharlika Highway in Barangay Tactac, so drivers can pull in at the viewdeck; go in the morning, before fog or rain closes in on the pass.",
+                "photo_query": "Balete Pass Dalton Pass shrine Santa Fe Nueva Vizcaya"
+            },
+            {
+                "name": "Imugan Falls",
+                "type": "waterfall",
+                "desc": "A 35-foot, two-level waterfall between two mountains, about 1 km from the Imugan barangay proper, falling into a clean, cold basin shallow enough for swimming. The local government built the trail and a bath and toilet near the falls, and flat rocks along the bank serve as a picnic area. The current is strong, so footing in the basin takes care.",
+                "tip": "Ride a tricycle from the poblacion to Imugan, register and pay the small entrance fee at the barangay hall, then walk about 30 minutes from the jump-off in the Halong area.",
+                "photo_query": "Imugan Falls Santa Fe Nueva Vizcaya"
+            },
+            {
+                "name": "Santa Fe Forest Park",
+                "type": "park",
+                "desc": "An ecotourism park planted with groves of trees native to the Caraballo and Cordillera ranges. The municipal tourism office is inside the park, and the provincial tourism office lists it among Santa Fe's places to stay.",
+                "tip": "Stop here first to ask the tourism office about current conditions at Imugan and on the Malico road.",
+                "photo_query": "Santa Fe Forest Park Nueva Vizcaya"
+            },
+            {
+                "name": "Salacsac Pass and Malico",
+                "type": "viewpoint",
+                "desc": "The Pangasinan-Nueva Vizcaya Road climbs from Santa Fe over Salacsac Pass at about 1,200 meters, past a World War II memorial, a Sherman tank and stalls selling coffee and farm goods. Malico, the pine-forest barangay along the road, is known for sunset views over the Agno River valley and is claimed by both Santa Fe and San Nicolas, Pangasinan. Salacsac Pass was a battleground on the Villa Verde Trail in 1945, and American forces took the First Salacsac Pass on May 24 of that year.",
+                "tip": "The road is for light vehicles only, with sharp switchbacks and few guardrails, so drive it in daylight and skip it in typhoon weather.",
+                "photo_query": "Malico Salacsac Pass Nueva Vizcaya"
+            },
+            {
+                "name": "Santa Fe Public Market and highway stalls",
+                "type": "market",
+                "desc": "The public market in the poblacion and the stalls along the highway sell what Santa Fe makes: rattan and soft brooms, baskets, strawberry jam and wine, peanut butter and quilts. Kalanguya households are known for their baskets and brooms.",
+                "tip": "Brooms are bulky, so ask the seller to tie yours into a bundle you can carry onto the bus.",
+                "photo_query": "Santa Fe Nueva Vizcaya brooms pasalubong"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Strawberry jam and strawberry wine",
+                "desc": "Santa Fe's cool uplands grow strawberries, and the town counts strawberry jam and strawberry wine among its local products.",
+                "where": "Highway stalls and the public market"
+            },
+            {
+                "name": "Imugan fruit jams",
+                "desc": "A small factory in Imugan makes jams and fruit spreads, and the Kalahan Educational Foundation based there has brought wild and common fruits such as guava, passion fruit and dagwey into use.",
+                "where": "Imugan, near the falls"
+            },
+            {
+                "name": "Peanut butter",
+                "desc": "Listed with the brooms and jams among Santa Fe's local products and sold as pasalubong alongside them.",
+                "where": "Highway stalls and the public market"
+            }
+        ],
+        "festivals": [
+            {
+                "name": "Kalanguya Festival",
+                "when": "March, together with the town fiesta (the 2025 edition ran March 12 to 15)",
+                "desc": "Started in 1996 to keep Kalanguya traditions alive, it fills the town with dance competitions, a float parade, pageants and traditional games such as hanggol arm wrestling and pig catching."
+            }
+        ],
+        "history": {
+            "heading": "Imugan, the pass and the fighting of 1945",
+            "body": "Santa Fe began as Imugan, an Igorot settlement that belonged to Aritao in the Spanish period. Governor-General Francis Burton Harrison created the Municipal District of Imugan in 1917, the San Jose-Santa Fe road (Route 5, now part of the Maharlika Highway) opened on November 7, 1923, and Republic Act No. 2179 renamed the town Santa Fe on May 6, 1959. It became a regular municipality on July 18, 1967.\n\nIn 1945 US 25th Division troops fought up the road against Japanese forces making a delaying stand at Balete Pass. Brig. Gen. James Dalton II was killed there by a sniper on May 16, 1945, and the pass has carried his name since. The Kalanguya remain the largest group in town; their Kalahan Educational Foundation, set up in 1972, worked to secure their ancestral lands. Santa Fe counted 18,950 people in 2024.",
+            "source": "https://en.wikipedia.org/wiki/Santa_Fe,_Nueva_Vizcaya"
+        },
+        "getting_there": {
+            "intro": "Santa Fe is on the Maharlika Highway at the Nueva Ecija border, about 309 km from Manila and 53 km from Bayombong. Buses between Manila and the Cagayan Valley pass through, and many stop here to rest.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "By bus from Manila",
+                    "subtitle": "about 5 to 7 hours",
+                    "detail": "Take a bus signed for Tuguegarao, Santiago, Isabela or Banaue and get off in Santa Fe. The route climbs Dalton Pass from San Jose and Carranglan in Nueva Ecija."
+                },
+                {
+                    "icon": "car",
+                    "title": "By car via TPLEX and Dalton Pass",
+                    "subtitle": "through San Jose City",
+                    "detail": "Drivers can take NLEX, SCTEX and TPLEX, then go through San Jose City and Carranglan to the pass. Light vehicles can also come up from San Nicolas, Pangasinan on the Malico road."
+                }
+            ],
+            "footer": "Tricycles go to the barangays, including Imugan, and Santa Fe is the southern end of the jeepney line that runs up the valley."
+        },
+        "local_tip": "If you are driving up from Nueva Ecija, watch the temperature gauge on the long climb; enough engines overheat that highland barangays sell spring water for radiators.",
+        "faq": [
+            {
+                "question": "What is Santa Fe, Nueva Vizcaya known for?",
+                "answer": "Dalton Pass and the Balete Pass National Shrine, Imugan Falls, its brooms and jams, and its Kalanguya community, whose festival is held every March."
+            },
+            {
+                "question": "How do I get to Imugan Falls?",
+                "answer": "Take a tricycle from the poblacion to Barangay Imugan, register and pay the small entrance fee at the barangay hall, then walk about 30 minutes from the jump-off. A guide is not usually needed."
+            },
+            {
+                "question": "What should I buy in Santa Fe?",
+                "answer": "Brooms and baskets, strawberry jam or wine, Imugan fruit jams and peanut butter, all sold at the highway stalls and the public market."
+            },
+            {
+                "question": "Can any vehicle use the Malico road to Pangasinan?",
+                "answer": "No. The Pangasinan-Nueva Vizcaya Road over Salacsac Pass is open to light vehicles only, and it can close during typhoons."
+            },
+            {
+                "question": "When is the Kalanguya Festival?",
+                "answer": "It runs with the town fiesta in March. The 2025 edition was held March 12 to 15, and dates shift a little each year."
+            }
+        ],
+        "tags": [
+            "World War II history",
+            "Waterfalls",
+            "Pasalubong",
+            "Kalanguya culture",
+            "Mountain roads"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Santa_Fe,_Nueva_Vizcaya",
+            "https://en.wikivoyage.org/wiki/Santa_Fe_(Nueva_Vizcaya)",
+            "https://www.philstar.com/nation/2016/05/18/1584136/dalton-pass-declared-national-shrine",
+            "https://www.backpackingphilippines.com/2008/08/balete-dalton-pass-shrine-nueva-vizcaya.html",
+            "https://phtraveldestinations.blogspot.com/2020/09/discover-imugan-falls-of-sta-fe-nueva.html",
+            "https://cagayanvalley.da.gov.ph/2025/03/12/santa-fe-celebrates-27th-festival-and-town-fiesta-red-aquino-announces-strong-support-from-da/",
+            "https://rsisinternational.org/journals/ijriss/article.php?id=12333",
+            "https://en.wikipedia.org/wiki/Battle_of_Villa_Verde_Trail",
+            "https://newsinfo.inquirer.net/?p=1130496",
+            "https://nuevavizcaya.gov.ph/tourism/"
+        ]
+    },
+    {
+        "psgc": "025013000",
+        "town": "Solano",
+        "province": "Nueva Vizcaya",
+        "thin": false,
+        "lede": "Solano is the commercial and financial center of Nueva Vizcaya, a busy market town a few kilometers from the capital, Bayombong. It is the practical base for the middle of the valley, with a Black Nazarene shrine in town and waterfalls in the upland barangays.",
+        "summary": [
+            "Solano has the province's widest choice of banks, restaurants and lodges, so it is where many travelers sleep and stock up.",
+            "The St. Louis Beltran Parish was declared a shrine to Jesus Nazareno in 2014, and the Black Nazarene shrine beside the church is called the 'Quiapo of the North'.",
+            "Uddiawan Falls and Pa-id Falls in the upland barangays are 12 to 17 km from the poblacion.",
+            "The Heroes Memorial Park in the town center has a World War II cannon and a food bazaar selling tupig and bugnay wine.",
+            "The Pagbiagan Festival around the town anniversary runs from late September into October."
+        ],
+        "why": "Solano puts you a short ride from Bayombong, Quezon and Villaverde, with the best spread of food and lodging in the province. Between day trips there is enough in town for an evening: the Nazarene shrine, the park and the food bazaar.",
+        "when": "Late September to October brings the Pagbiagan Festival. For the waterfalls, go after a dry spell, since the upland trails get slippery in rain.",
+        "where_to_base": "Stay in the poblacion. The provincial tourism office lists more than 20 lodges and hotels here, including DOT-accredited ones such as Balai Gloria, Meaco Royal Hotel, Valentina Hotel, Highlander Hotel and Resort, and AM/PM Lodge.",
+        "who": "Travelers who want a comfortable base with banks and restaurants, pilgrims, and families doing day trips around the valley.",
+        "spots": [
+            {
+                "name": "St. Louis Beltran Parish Church and Shrine of Jesus Nazareno",
+                "type": "church",
+                "desc": "Solano's parish church, dedicated to the Dominican saint Louis Bertrand, was declared a shrine to Jesus Nazareno in 2014. Beside it stand the Black Nazarene shrine and a bell tower with three large bells, and locals call the shrine the Quiapo of the North. A giant butaka, the old-style wooden lounge chair, sits in front of the church.",
+                "tip": "It is in the poblacion, so pair it with the Heroes Memorial Park and its food bazaar on the same walk or tricycle ride.",
+                "photo_query": "Saint Louis Beltran Church Solano Nueva Vizcaya"
+            },
+            {
+                "name": "Heroes Memorial Park",
+                "type": "park",
+                "desc": "A park in the center of Solano used for town events, with large hero sculptures and a cannon that guerrillas of the 25th Philippine Army Division used against Japanese forces in World War II. A food bazaar beside it sells tupig and bugnay wine.",
+                "tip": "Come hungry: the bazaar is the easiest place in town to try tupig.",
+                "photo_query": "Heroes Memorial Park Solano Nueva Vizcaya cannon"
+            },
+            {
+                "name": "Uddiawan Falls",
+                "type": "waterfall",
+                "desc": "A 3 to 4 meter falls in Upper Communal, about 12 km from the poblacion, dropping into a lagoon of roughly 100 square meters. The area is part of the ancestral domain of the local Ayangan community, and stone formations at Sitio Santol line the river beside it.",
+                "tip": "Arrange the visit through the barangay or the municipal tourism office, since the falls is on ancestral land.",
+                "photo_query": "Uddiawan Falls Solano Nueva Vizcaya"
+            },
+            {
+                "name": "Pa-id Falls (Mighty Warren Falls)",
+                "type": "waterfall",
+                "desc": "A falls about 17 km from the poblacion, reached by a climb of more than an hour and a half from the center of Barangay Communal. It belongs to the same group of falls as Communal and Uddiawan, and local Ayangan families and the town look after it.",
+                "tip": "Find a local guide in Communal and start early to leave time for the climb back.",
+                "photo_query": "Pa-id Falls Communal Solano Nueva Vizcaya"
+            },
+            {
+                "name": "Bangaan Rolling Hills",
+                "type": "viewpoint",
+                "desc": "Grassy, rounded hills in Barangay Bangaan that began drawing visitors in 2020; many call them a mini Chocolate Hills for their shape.",
+                "tip": "Go early in the morning for softer light and cooler air.",
+                "photo_query": "Bangaan Rolling Hills Solano"
+            },
+            {
+                "name": "Spanish Bridge of San Luis",
+                "type": "heritage",
+                "desc": "A Spanish-era bridge in Barangay San Luis credited to the missionary Fr. Juan Fernandez Villaverde, who is also credited with Solano's wide roads and planned streets. The barangay renovated it in 2000.",
+                "tip": "It is a short stop, so fit it into a tricycle loop with the church and the park.",
+                "photo_query": "Spanish bridge San Luis Solano Nueva Vizcaya"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Tupig",
+                "desc": "Sticky rice with coconut wrapped in banana leaf and cooked over coals, an Ilocano kakanin that Solano treats as a town delicacy.",
+                "where": "Food bazaar beside the Heroes Memorial Park"
+            },
+            {
+                "name": "Bugnay wine",
+                "desc": "A sweet fruit wine made from bugnay berries, sold with the tupig at the town's food bazaar.",
+                "where": "Food bazaar beside the Heroes Memorial Park"
+            }
+        ],
+        "festivals": [
+            {
+                "name": "Pagbiagan Festival",
+                "when": "Around the town anniversary, late September into October (the 2024 edition ran September 29 to October 2)",
+                "desc": "Solano's yearly town festival, with a drum and lyre competition and a grand parade. In 2024 October 2 was a special non-working day for Solano Day."
+            }
+        ],
+        "history": {
+            "heading": "From Bintauan to the valley's trading town",
+            "body": "Solano began as Bintauan, a Gaddang settlement later known as Lungabang and then Lumabang. The Dominican Fr. Alejandro Vidal formally founded the town in 1767, and in 1889 it was renamed for Governor-General Ramon Solano y Llanderal. Fr. Juan Fernandez Villaverde, the missionary behind the San Luis bridge, is remembered for laying out its broad roads.\n\nTwo of today's neighbors were carved out of Solano's old barrios: Ibung, now Villaverde, and the municipal district of Quezon in 1961. Over the 20th century the town grew into the commercial and financial center of Nueva Vizcaya, and it counted 69,296 people in 2024 across 22 barangays.",
+            "source": "https://en.wikipedia.org/wiki/Solano,_Nueva_Vizcaya"
+        },
+        "getting_there": {
+            "intro": "Solano is about 5.6 km from Bayombong and about 298 km from Manila. Buses on the Maharlika Highway stop here.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "By bus from Manila",
+                    "subtitle": "about 6 to 7 hours",
+                    "detail": "Victory Liner runs buses to Solano from its Kamias terminal in Quezon City, and other buses bound for Isabela and Cagayan stop in town."
+                },
+                {
+                    "icon": "plane",
+                    "title": "Fly to Cauayan",
+                    "subtitle": "then about 3 hours by land",
+                    "detail": "Cauayan City Airport in Isabela is the nearest commercial airport. Take a southbound bus or hire a van to Solano."
+                }
+            ],
+            "footer": "Tricycles cover the town and nearby barangays, and jeepneys run to Bayombong, Quezon and the other valley towns."
+        },
+        "local_tip": "Do your banking and errands in Solano before heading up to Kasibu, Kayapa or the upland falls; ATMs and shops get scarce once you leave the valley floor.",
+        "faq": [
+            {
+                "question": "Is Solano a good base for exploring Nueva Vizcaya?",
+                "answer": "Yes. It has the most lodges, restaurants and banks in the province and sits a short ride from Bayombong, Quezon and Villaverde."
+            },
+            {
+                "question": "What is the 'Quiapo of the North'?",
+                "answer": "The Black Nazarene shrine beside the St. Louis Beltran Parish Church in Solano, which was declared a shrine to Jesus Nazareno in 2014."
+            },
+            {
+                "question": "When is the Pagbiagan Festival?",
+                "answer": "It is held around the town anniversary between late September and October; the 2024 edition ran September 29 to October 2. Check the municipal calendar for the current year."
+            },
+            {
+                "question": "What can I do near Solano in a day?",
+                "answer": "Swim at Mapalyao Falls in neighboring Quezon, visit the St. Dominic Cathedral in Bayombong, or go up to Uddiawan Falls in Solano's own Upper Communal."
+            }
+        ],
+        "tags": [
+            "Town base",
+            "Churches",
+            "Black Nazarene",
+            "Waterfalls",
+            "Food bazaar"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Solano,_Nueva_Vizcaya",
+            "https://rsisinternational.org/journals/ijriss/articles/heritage-related-resources-in-solano-nueva-vizcaya-philippines-as-potential-heritage-tourism-sites/",
+            "https://en.wikipedia.org/wiki/Black_Nazarene",
+            "https://nuevavizcaya.gov.ph/?p=17740",
+            "https://nuevavizcaya.gov.ph/tourism/",
+            "https://www.pinoymountaineer.com/2007/09/mt-palali-1715.html"
+        ]
+    },
+    {
+        "psgc": "025014000",
+        "town": "Villaverde",
+        "province": "Nueva Vizcaya",
+        "thin": true,
+        "lede": "Villaverde is the smallest town in Nueva Vizcaya by land area, a quiet farming municipality of nine barangays just north of Solano on the way to Ifugao. There is little set up for tourists, but it carries the name of the Dominican missionary who first organized it as a town in 1872.",
+        "summary": [
+            "The town was called Ibung until 1959, when it was renamed for Fr. Juan Villaverde, the Dominican who organized it as a town in 1872.",
+            "It covers 81.5 square kilometers, the smallest area of any town in the province, and borders Ifugao to the north.",
+            "The provincial tourism office lists a few farm tourism sites here, including Malashakit Agro Ecotourism Park, Inner Earth Farm and Camp Ruque.",
+            "There are no listed hotels; Solano, about 8 km south, is the place to sleep and eat.",
+            "Treat Villaverde as a short side trip from Solano."
+        ],
+        "why": "Come for a slow look at a farming town between Solano and the Ifugao border and for its farm tourism sites. Its story, a mission town that lost its status under the Americans and won it back in 1957, is the main thing to learn here.",
+        "when": "Climate records put April as the driest month and December as the wettest, so the dry months are easiest for farm visits.",
+        "where_to_base": "Stay in Solano, about 8 km south, which has the nearest lodges and restaurants; Bayombong is about 16 km away.",
+        "who": "Travelers based in Solano who want a quiet side trip and a farm visit.",
+        "spots": [
+            {
+                "name": "Our Lady of Fatima Parish Church",
+                "type": "church",
+                "desc": "The parish church of Villaverde, under the Diocese of Bayombong's northern Nueva Vizcaya vicariate. A parish profile gives 1959 as the year the parish was established, the same year Ibung was renamed Villaverde.",
+                "tip": "Check mass times with the parish if you want to see the church open.",
+                "photo_query": "Our Lady of Fatima Parish Villaverde Nueva Vizcaya"
+            },
+            {
+                "name": "Malashakit Agro Ecotourism Park",
+                "type": "farm",
+                "desc": "A farm tourism site in Villaverde on the Nueva Vizcaya provincial tourism office's list, along with Inner Earth Farm, Camp Ruque and Arboleda's Farm. Little is published online about what each offers, so treat them as farm visits rather than resorts.",
+                "tip": "Contact the farm or the municipal tourism office before going, since farm sites set their own visiting hours.",
+                "photo_query": "Malashakit Agro Ecotourism Park Villaverde"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Nueva Vizcaya citrus",
+                "desc": "Satsuma, ponkan and pomelo from the province's orchards, the crop behind Nueva Vizcaya's 'Citrus Capital of Luzon' branding.",
+                "where": "Fruit vendors in Bayombong"
+            }
+        ],
+        "festivals": [],
+        "history": {
+            "heading": "Ibung, the town renamed for a missionary",
+            "body": "Villaverde began as Ibung, a barrio of Solano founded by the Dominican Fr. Alejandro Vidal in 1767. A Spanish government order directed Fr. Juan Villaverde to organize the place as a town, and Ibung became a town of Nueva Vizcaya on May 28, 1872.\n\nUnder American rule Ibung lost its town status for lack of funds and went back to being part of Solano. A law dated June 17, 1957 recreated the town of Ibung from the barrios of Ibung and Bintawan, with Antonio B. Aquino as its first mayor, and Republic Act No. 2515 renamed it Villaverde on June 21, 1959. It counted 21,001 people in the 2024 census.",
+            "source": "https://nuevavizcaya.gov.ph/villaverde/"
+        },
+        "getting_there": {
+            "intro": "Villaverde is about 8 km north of Solano and about 16 km from Bayombong, between Solano and Lamut in Ifugao.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "By bus from Manila to Solano",
+                    "subtitle": "about 6 to 7 hours",
+                    "detail": "Ride a bus bound for the Cagayan Valley to Solano, then take a tricycle or jeepney north to Villaverde."
+                }
+            ],
+            "footer": "Tricycles are the usual way around the nine barangays."
+        },
+        "local_tip": "Ask at the municipal hall in the poblacion, also called Turod, which farm sites are taking visitors that week before you set out.",
+        "faq": [
+            {
+                "question": "Why is the town called Villaverde?",
+                "answer": "It was renamed in 1959 for Fr. Juan Villaverde, the Dominican missionary who organized Ibung as a town in 1872. Before that it was known as Ibung."
+            },
+            {
+                "question": "Is Villaverde worth a visit?",
+                "answer": "As a short side trip from Solano, yes, for a farm visit and a look at a quiet valley town. It has no hotels or big attractions of its own."
+            },
+            {
+                "question": "Where should I stay when visiting Villaverde?",
+                "answer": "Stay in Solano, about 8 km south, which has the nearest lodges and restaurants."
+            }
+        ],
+        "tags": [
+            "Farm tourism",
+            "Small town",
+            "Spanish-era history",
+            "Side trip from Solano"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Villaverde,_Nueva_Vizcaya",
+            "https://nuevavizcaya.gov.ph/villaverde/",
+            "https://www.philatlas.com/luzon/r02/nueva-vizcaya/villaverde.html",
+            "https://gcatholic.org/churches/asia-east/58966",
+            "https://www.parishph.com/2022/07/our-lady-of-fatima-parish-villaverde.html",
+            "https://nuevavizcaya.gov.ph/tourism/"
+        ]
+    },
+    {
+        "psgc": "025015000",
+        "town": "Alfonso Castañeda",
+        "province": "Nueva Vizcaya",
+        "thin": true,
+        "lede": "Alfonso Castañeda is Nueva Vizcaya's most isolated town, a Sierra Madre municipality of six barangays reached only by road from Nueva Ecija and Aurora. It is Bugkalot country, with forested peaks, rivers and falls that see few outside visitors.",
+        "summary": [
+            "The town lies on the road between Pantabangan, Nueva Ecija and Maria Aurora, Aurora; the drive to Bayombong loops around through Nueva Ecija and Dalton Pass.",
+            "Mount Guiwan, a big Sierra Madre peak seen from the town hall, is climbed only on multi-day trips with Bugkalot guides.",
+            "La Fortuna Falls, a falls of several drops, and Canili Lake are in Barangay Galintuja.",
+            "The Kasipegan Festival in the third week of April celebrates the town's tribes, and the Black Nazarene fiesta falls on January 9.",
+            "It is the least populated town in the province, with 8,933 people in 2024, and has no lodging on the provincial tourism list."
+        ],
+        "why": "Few travelers come here, and that is the draw: a Bugkalot town in the Sierra Madre with rivers, falls and forested mountains. It also makes an unusual stop on the back road from Nueva Ecija to Baler.",
+        "when": "June to September brings the heaviest rain, and the road toward Maria Aurora has closed before because of floods and mudflows, so travel in the drier months. Come in the third week of April for the Kasipegan Festival.",
+        "where_to_base": "The provincial tourism office lists no accommodation in town, only a few cafeterias and bakeries. Plan to sleep in Baler or elsewhere along the Nueva Ecija-Aurora road, or ask the municipal hall about local lodging before you go.",
+        "who": "Adventurous travelers, mountaineers and road-trippers on the back road to Baler.",
+        "spots": [
+            {
+                "name": "Mount Guiwan",
+                "type": "mountain",
+                "desc": "A big forested Sierra Madre peak that fills the view from the municipal hall. A Nueva Vizcaya Mountaineering Society expedition in 2012 recorded civets, monkeys and streams full of eels, and a later group reached the summit by the Zamora Trail with Bugkalot guides, a three-day ascent from the jump-off.",
+                "tip": "Treat it as an expedition and arrange Bugkalot guides through the municipal hall well ahead; if you are only passing, the town hall gives the best view.",
+                "photo_query": "Mount Guiwan Alfonso Castaneda Nueva Vizcaya"
+            },
+            {
+                "name": "La Fortuna Falls",
+                "type": "waterfall",
+                "desc": "A falls with a series of drops in Sitio Delactan, Barangay Galintuja; travel write-ups on the town show its seventh drop.",
+                "tip": "Trail details are not published, so ask at the municipal hall for a guide to Galintuja.",
+                "photo_query": "La Fortuna Falls Alfonso Castaneda"
+            },
+            {
+                "name": "Canili Lake",
+                "type": "lake",
+                "desc": "A lake in Barangay Galintuja that appears in provincial tourism photos and local lists of the town's attractions.",
+                "tip": "Visit with a local guide and combine it with La Fortuna Falls in the same barangay.",
+                "photo_query": "Canili Lake Alfonso Castaneda Nueva Vizcaya"
+            },
+            {
+                "name": "Black Nazarene Parish Church",
+                "type": "church",
+                "desc": "The parish church of the town, dedicated to the Black Nazarene. With the municipal hall and the town plaza, it makes up the small town center in Lublub, the poblacion.",
+                "tip": "January 9, the patronal fiesta, is the liveliest day to visit.",
+                "photo_query": "Black Nazarene Parish Church Alfonso Castaneda"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Inabraw",
+                "desc": "An Ilocano vegetable dish cooked with fish, served in Nueva Vizcaya homes. Ilocano is the main language in town, where settlers from Batac, Ilocos Norte arrived in 1930."
+            }
+        ],
+        "festivals": [
+            {
+                "name": "Kasipegan Festival",
+                "when": "Third week of April (the 2017 edition ran April 18 to 20)",
+                "desc": "The town fiesta, held with the founding anniversary celebrations, meant to show the industriousness of the municipality's tribes."
+            },
+            {
+                "name": "Black Nazarene Fiesta",
+                "when": "January 9",
+                "desc": "The patronal fiesta of the parish in Lublub."
+            }
+        ],
+        "history": {
+            "heading": "Bugkalot land, Ilocano settlers and a new town in 1979",
+            "body": "The area was Bugkalot territory within the old domain of Dupax, which in the early 18th century was home to the Bugkalot, Malaat and Carao peoples. Settlers from Batac, Ilocos Norte arrived in 1930 at Lublub, a Bugkalot area that is now the poblacion.\n\nBatas Pambansa Blg. 27, authored by Assemblyman Carlos Padilla, separated the new town from Dupax in 1979, and a plebiscite was held on July 10 that year. The town is named for Alfonso Castañeda, remembered as the first Nueva Vizcaya governor from a cultural minority, and Alfredo Castillo Sr., who led the push for township, became its first mayor. It counted 8,933 people in 2024.",
+            "source": "https://en.wikipedia.org/wiki/Alfonso_Casta%C3%B1eda,_Nueva_Vizcaya"
+        },
+        "getting_there": {
+            "intro": "Alfonso Castañeda sits in the Sierra Madre on the road between Pantabangan in Nueva Ecija and Maria Aurora in Aurora, cut off by mountains from the rest of Nueva Vizcaya.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "By bus or van toward Baler",
+                    "subtitle": "via Nueva Ecija",
+                    "detail": "The town is served by buses bound for Baler that take the Pantabangan road. Confirm the route at the terminal before boarding."
+                },
+                {
+                    "icon": "car",
+                    "title": "By car from Nueva Ecija",
+                    "subtitle": "via Pantabangan",
+                    "detail": "Drive to Pantabangan and continue on the Alfonso Castañeda-Maria Aurora-San Luis road. Floods and mudflows have closed this road during past typhoons, so check conditions in the rainy season."
+                }
+            ],
+            "footer": "Tricycles and motorcycles cover the six barangays; trips to Galintuja or Pelaway are easier with a hired ride and a local guide."
+        },
+        "local_tip": "Fill your tank and bring enough cash before leaving Pantabangan or Baler; the town is small and far from the provincial centers.",
+        "faq": [
+            {
+                "question": "How do I get to Alfonso Castañeda?",
+                "answer": "Only by road from Nueva Ecija or Aurora, on the Pantabangan to Maria Aurora route. Buses bound for Baler serve the town, or you can drive from Pantabangan."
+            },
+            {
+                "question": "Can I climb Mount Guiwan?",
+                "answer": "Only as a multi-day expedition with Bugkalot guides; one group took three days to reach the summit by the Zamora Trail. Arrange it through the municipal hall well ahead."
+            },
+            {
+                "question": "When is the Alfonso Castañeda town fiesta?",
+                "answer": "The Kasipegan Festival is held in the third week of April, and the Black Nazarene fiesta falls on January 9. Confirm current programs with the municipal government."
+            },
+            {
+                "question": "Is there a place to stay in Alfonso Castañeda?",
+                "answer": "The provincial tourism office lists no accommodation in town. Ask the municipal hall about local lodging, or plan to sleep in Baler or elsewhere along the route."
+            }
+        ],
+        "tags": [
+            "Sierra Madre",
+            "Bugkalot culture",
+            "Mountaineering",
+            "Waterfalls",
+            "Back roads"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Alfonso_Casta%C3%B1eda,_Nueva_Vizcaya",
+            "https://triptheislands.com/?p=11312",
+            "https://en.wikivoyage.org/wiki/Southern_Nueva_Vizcaya",
+            "https://www.dti.gov.ph/archives/regional-archives/region-2-news-archives/dti-nueva-vizcaya-joins-celebration-of-kasipegan-festival-2017/",
+            "https://vandeweybalao.blogspot.com/2018/02/history-of-alfonso-castaneda-nueva-vizcaya.html",
+            "https://miaaucat.blogspot.com/2020/09/directory-of-nueva-vizcaya-tourist.html",
+            "https://dpwh.gov.ph/DPWH/news/1026",
+            "https://nuevavizcaya.gov.ph/tourism/"
+        ]
+    },
+    {
+        "type": "province",
+        "province": "Nueva Vizcaya",
+        "lede": "Nueva Vizcaya is the landlocked gateway between Central Luzon and the Cagayan Valley, a high valley ringed by the Caraballo, Cordillera and Sierra Madre ranges, with Bayombong as its capital. Travelers come for the Dalton Pass shrine, 18th-century Dominican churches, citrus farms, caves and cool mountain trails.",
+        "summary": [
+            "The Maharlika Highway enters at Dalton Pass in Santa Fe, where the Balete Pass National Shrine remembers the battle of 1945, and runs north through Aritao, Bambang, Bayombong and Solano.",
+            "Dupax del Sur's San Vicente Ferrer Church, built by the Dominicans in the 18th century, is a National Cultural Treasure, and Bambang's Saint Catherine of Siena Church and Bayombong's St. Dominic Cathedral date from the same century.",
+            "Imugan Falls in Santa Fe and the Capisaan Cave System in Kasibu are the best-known nature trips, and Kasibu is the Citrus Capital of Luzon.",
+            "Mount Pulag, the province's highest point at 2,928 meters, can be climbed from the Ambaguio side, the longest and least used trail; Kayapa is the jump-off for Mount Ugo.",
+            "The Grand Ammungan Festival in late May, around the May 24 foundation day, brings all 15 towns and their indigenous groups to Bayombong."
+        ],
+        "why": "On a single trip through Nueva Vizcaya you can see a war shrine, an 18th-century church, a cave river and a citrus orchard. The cool uplands and some 18 indigenous peoples, among them the Gaddang, Isinai, Kalanguya and Bugkalot, give it a different feel from the lowland provinces on either side.",
+        "when": "October to May is the usual window for outdoor trips, when it is drier and cooler; the rainy months bring landslides on Dalton Pass and the mountain roads. Late May has the Ammungan Festival, March the Kalanguya Festival in Santa Fe, and August the Citrus Festival in Kasibu.",
+        "where_to_base": "Base in Solano or Bayombong for the middle of the valley and the Bayombong churches, in Bambang or Aritao for Dupax, Kayapa and Kasibu, and in Santa Fe for Dalton Pass and Imugan. Kasibu and Kayapa have homestays for cavers and hikers who want to sleep up the mountain.",
+        "who": "Road-trippers bound for the Cagayan Valley, church and World War II history travelers, hikers, cavers and families on farm tours.",
+        "history": {
+            "heading": "Mission valley, crossroads and battleground",
+            "body": "Dominican missionaries reached the valley in the early 1600s and built a convent at Burubur, now in Aritao, in 1702. The big churches that still stand went up in the second half of the 18th century: Bambang's, begun in 1772, Bayombong's in 1780, and the San Vicente Ferrer complex in Dupax del Sur, now home to the Museo Dupax ecclesiastical museum. The province was created in 1839, approved by royal decree on April 10, 1841, and keeps May 24 as its foundation day.\n\nIn 1945 the road over Balete Pass saw heavy fighting as US and Filipino forces pushed north against Japanese troops making a delaying stand, and close to 10,000 soldiers died in the area. The pass was renamed for Brig. Gen. James Dalton II, killed there on May 16, 1945, and a 2016 law made it a national shrine. Today the province has 15 towns and counted 530,106 people in 2024, and its farms are known for citrus and ginger.",
+            "source": "https://en.wikipedia.org/wiki/Nueva_Vizcaya"
+        },
+        "getting_there": {
+            "intro": "Nueva Vizcaya is about 268 km north of Metro Manila, roughly 6 to 7 hours by land on the Maharlika Highway (Cagayan Valley Road). The nearest commercial airport is Cauayan in Isabela, about 3 hours away by land.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "By bus from Manila",
+                    "subtitle": "about 6 to 7 hours",
+                    "detail": "Air-conditioned buses such as Victory Liner and Florida, bound for Isabela, Cagayan and Banaue, run along the Maharlika Highway and stop in Santa Fe, Aritao, Bambang, Bayombong and Solano."
+                },
+                {
+                    "icon": "car",
+                    "title": "By car via NLEX or TPLEX",
+                    "subtitle": "about 6 to 7 hours",
+                    "detail": "Take NLEX and the Cagayan Valley Road through Nueva Ecija, or SCTEX and TPLEX, then San Jose City and Carranglan up to Dalton Pass. From Baguio, the Benguet-Nueva Vizcaya Road through Kayapa meets the highway at Aritao."
+                },
+                {
+                    "icon": "plane",
+                    "title": "Fly to Cauayan",
+                    "subtitle": "then about 3 hours by land",
+                    "detail": "Flights from Manila land at Cauayan City Airport in Isabela. Take a southbound bus or hire a van to Solano or Bayombong."
+                }
+            ],
+            "footer": "Jeepneys run between the towns, tricycles work inside each one, and vans and cars can be hired; the provincial government points visitors to DOT-accredited transport cooperatives for tours."
+        },
+        "local_tip": "Start early and leave slack in your plans when crossing Dalton Pass, since traffic there can stall for hours after a breakdown or landslide. In heavy rain, check road advisories for Dalton Pass, the Malico road and the Kayapa road before setting out.",
+        "faq": [
+            {
+                "question": "How many days do I need for Nueva Vizcaya?",
+                "answer": "Two days covers the highway towns: Dalton Pass and Imugan Falls on the first, the Dupax, Bambang and Bayombong churches and Solano on the second. Add a day each for Capisaan Cave in Kasibu or a farm tour, and two or more for Mount Ugo or Mount Pulag via Ambaguio."
+            },
+            {
+                "question": "Where should I stay in Nueva Vizcaya?",
+                "answer": "Solano and Bayombong have the most hotels and restaurants. Bambang and Aritao suit trips to Dupax, Kayapa and Kasibu, and Santa Fe has homestays near Dalton Pass and Imugan."
+            },
+            {
+                "question": "What is the best time to visit Nueva Vizcaya?",
+                "answer": "October to May is drier and cooler and better for hiking and caving. Late May brings the Grand Ammungan Festival in Bayombong."
+            },
+            {
+                "question": "How do I get around Nueva Vizcaya?",
+                "answer": "Buses and jeepneys run up and down the Maharlika Highway between the towns, and tricycles handle short trips. For Kasibu or Kayapa, take a jeepney from Bambang or Aritao, or hire a van; Dupax is a tricycle ride from either town."
+            },
+            {
+                "question": "What should I buy in Nueva Vizcaya?",
+                "answer": "Citrus from Kasibu, brooms and jams from Santa Fe, and tupig and bugnay wine from the food bazaar in Solano."
+            }
+        ],
+        "tags": [
+            "Road trips",
+            "Spanish-era churches",
+            "World War II history",
+            "Citrus farms",
+            "Mountain hiking",
+            "Caves"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Nueva_Vizcaya",
+            "https://nuevavizcaya.gov.ph/tourism/",
+            "https://nuevavizcaya.gov.ph/kayapa/",
+            "https://en.wikipedia.org/wiki/Saint_Vincent_Ferrer_Church_(Dupax_del_Sur)",
+            "https://interaksyon.philstar.com/trends-spotlights/2025/04/09/294462/ecclesiastical-museum-opens-in-nueva-vizcaya",
+            "https://en.wikipedia.org/wiki/Saint_Catherine_of_Siena_Church_(Bambang)",
+            "https://en.wikipedia.org/wiki/Bayombong_Cathedral",
+            "https://www.philstar.com/nation/2016/05/18/1584136/dalton-pass-declared-national-shrine",
+            "https://www.taraletsanywhere.com/mount-pulag-philippines",
+            "https://abs-cbn.com/lifestyle/2024/5/27/nueva-vizcaya-holds-15th-ammungan-festival-1622",
+            "https://en.wikivoyage.org/wiki/Southern_Nueva_Vizcaya"
+        ]
+    }
+]

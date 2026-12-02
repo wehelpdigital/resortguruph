@@ -1,0 +1,998 @@
+[
+  {
+    "psgc": "023121000",
+    "town": "Palanan",
+    "province": "Isabela",
+    "thin": false,
+    "lede": "Palanan is Isabela's remote Pacific coast town, cut off from the rest of the province by the Sierra Madre and reached only by small plane or boat. It is where American forces captured Emilio Aguinaldo in 1901, and it sits inside the Northern Sierra Madre Natural Park, with long beaches, clear rivers and forest behind them.",
+    "summary": [
+      "No road reaches Palanan. You fly in on a light aircraft from Cauayan City, about 25 to 35 minutes over the mountains, or come by boat from Divilacan or from Aurora.",
+      "American troops under Frederick Funston captured Aguinaldo here on March 23, 1901. A bust and a National Historical Institute marker stand on the spot in the town proper.",
+      "The town lies within the Northern Sierra Madre Natural Park, the largest protected area in the Philippines, home to the Philippine eagle, the Isabela oriole and the Philippine crocodile.",
+      "Dicotcotan, Didadungan and Diago beaches, the Blue Lagoon, Disadsad Falls and the Palanan River are the main natural stops.",
+      "Agta (Dumagat) communities live along the coast. Visit with a local guide and be respectful of their homes and way of life."
+    ],
+    "why": "Few places in Luzon feel this far from the highway: a quiet coast where the last stand of the First Philippine Republic happened, backed by one of the largest forests left in the country. You come for the history, the beaches and the river, and for the trip itself.",
+    "when": "Summer, roughly March to May, is the usual time to go, and it is when humpback whales are reported passing near Palanan Bay. The typhoon months, roughly July to November, can ground the small planes and keep boats in port, so leave spare days in your plan.",
+    "where_to_base": "Stay at one of the simple beach resorts on Dicotcotan Beach, such as Bilay Makadawi, or ask the municipal tourism office about lodging in the town proper. Expect basic rooms and cottages rather than hotels.",
+    "who": "Travelers with time to spare who want history, empty beaches and forest more than comfort.",
+    "spots": [
+      {
+        "name": "Aguinaldo Shrine",
+        "type": "heritage",
+        "desc": "The monument marks the house site where General Emilio Aguinaldo was captured on the afternoon of March 23, 1901, by Macabebe scouts led by Brigadier General Frederick Funston. The first bust and marker were set up in 1962, and for the centennial in 2001 the bust was moved to a new base and the National Historical Institute installed an official marker.",
+        "tip": "It is in the town proper, across from St. Mary Magdalene Church, so see both in one short walk.",
+        "photo_query": "Aguinaldo Shrine Palanan Isabela"
+      },
+      {
+        "name": "St. Mary Magdalene Parish Church",
+        "type": "church",
+        "desc": "The parish church of Palanan, whose belfry holds bells said to be three centuries old. Remains of the old Spanish-period church can also be seen. Palanan became a pueblo on July 22, 1609, the feast of St. Mary Magdalene.",
+        "tip": "Go outside mass times if you want to look at the bells and the old church remains.",
+        "photo_query": "St. Mary Magdalene Church Palanan Isabela"
+      },
+      {
+        "name": "Dicotcotan Beach",
+        "type": "beach",
+        "desc": "A beach about three kilometers long in Barangay San Isidro, with sandy shores, seagrass beds and corals offshore where fish and sea turtles are seen. Dicotcotan is a Palanan word meaning to sink, after the soft sand that swallows your feet, and the town's beach resorts are here.",
+        "tip": "Use it as your base for Diago Beach, the Agta village and the boat to Disadsad Falls.",
+        "photo_query": "Dicotcotan Beach Palanan Isabela"
+      },
+      {
+        "name": "Didadungan Beach",
+        "type": "beach",
+        "desc": "A white sand beach in Barangay Didaddungan, also called White Sand Beach. Its clear water is good for snorkeling, with fish and other sea life close to shore.",
+        "tip": "Bring your own snorkel and mask, and ask the tourism office about the best way to get there from town.",
+        "photo_query": "Didadungan Beach Palanan Isabela"
+      },
+      {
+        "name": "Diago Beach",
+        "type": "beach",
+        "desc": "A beach with finer, whiter sand than Dicotcotan and scattered rock formations, across from an Agta (Dumagat) village. The walk from Dicotcotan takes about 30 minutes past rice paddies, low hills and a few houses.",
+        "tip": "Go with a local guide, and keep in mind the village is people's home: ask before taking photos.",
+        "photo_query": "Diago Beach Palanan Isabela"
+      },
+      {
+        "name": "Blue Lagoon (Diminalno Lake)",
+        "type": "lake",
+        "desc": "A lagoon of clear water where fish can be seen, which suggests it connects to the sea. Simple cottages stand beside it where you can leave your things and swim for an hour or two.",
+        "tip": "It is about 20 minutes from the town proper by tricycle; check with the municipal tourism office that it is open to visitors before going.",
+        "photo_query": "Blue Lagoon Palanan Isabela"
+      },
+      {
+        "name": "Disadsad Falls",
+        "type": "waterfall",
+        "desc": "A clear waterfall in Barangay Maligaya, a cool stop after a day on the beach. Reaching it takes a short boat ride and a forest walk.",
+        "tip": "From Dicotcotan Beach, take a boat for 15 to 20 minutes to the jump-off point, then trek for about an hour.",
+        "photo_query": "Disadsad Falls Palanan Isabela"
+      },
+      {
+        "name": "Palanan River",
+        "type": "river",
+        "desc": "The largest of the fourteen river systems that drain the Northern Sierra Madre Natural Park, with clear water and forest along its banks. People swim and raft here, and a motorized banca along the river is one way to reach Dicotcotan Beach.",
+        "tip": "Ask the tourism office to arrange a banca ride on the river; it is one of the easiest ways to see the forest.",
+        "photo_query": "Palanan River Isabela"
+      },
+      {
+        "name": "Digoyo Point and the MV Karagatan wreck",
+        "type": "dive site",
+        "desc": "Off Digoyo Point lie the remains of the MV Karagatan, a ship used in the 1970s to bring in arms for communist rebels. The point also has coral gardens for swimming and snorkeling.",
+        "tip": "Arrange a boat and a local guide in town, and go on a calm day.",
+        "photo_query": "Digoyo Point Palanan Isabela"
+      },
+      {
+        "name": "Northern Sierra Madre Natural Park",
+        "type": "park",
+        "desc": "Proclaimed a natural park in 1997, it covers 359,486 hectares of forest and coastal water across Palanan, Divilacan, Maconacon and parts of six other towns, the largest protected area in the Philippines. Its wildlife includes the Philippine eagle, the Isabela oriole, the Philippine crocodile, sea turtles and dugong, and it is home to Agta and Dumagat communities.",
+        "tip": "Treks and river trips in the park should go through the municipal tourism office and local guides.",
+        "photo_query": "Northern Sierra Madre Natural Park Palanan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Palanan seafood",
+        "desc": "Fishers bring in lapu-lapu, tuna, Spanish mackerel, crabs and lobster from the waters off Palanan, and guests can be served the catch as sashimi or steamed lobster.",
+        "where": "Ask your resort on Dicotcotan Beach to cook the day's catch."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Sabutan Festival",
+        "when": "March (one listing gives March 17 to 19); confirm with the municipal hall",
+        "desc": "Marks the founding of the town's civil government and the capture of Aguinaldo, and shows off mats, fans and bags woven from sabutan grass, with a trade fair, street dancing and evening programs."
+      }
+    ],
+    "history": {
+      "heading": "The last capital of the First Republic",
+      "body": "Spanish forces arriving by boat from Baler founded Palanan on July 22, 1609. Its first people were Paranan, later joined by local Negrito groups, Tagalog settlers from Baler and others from the Cagayan Valley, which is why Tagalog became the common language here rather than Ilocano or Ibanag.\n\nPalanan was the final seat of the First Philippine Republic. Aguinaldo crossed the Sierra Madre to reach it, and on March 23, 1901, Funston's force got into his camp through a ruse and captured him. In 1997 the forests around the town became the Northern Sierra Madre Natural Park.",
+      "source": "https://en.wikipedia.org/wiki/Palanan"
+    },
+    "getting_there": {
+      "intro": "There is no road into Palanan. Most visitors fly in from Cauayan City, which has flights from Manila, and a few come by boat along the Pacific coast.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "By light aircraft from Cauayan",
+          "subtitle": "about 25 to 35 minutes",
+          "detail": "Small single-engine planes fly over the Sierra Madre to Palanan Airport; some flights have also run from Tuguegarao. Operators and schedules change, so confirm before you book."
+        },
+        {
+          "icon": "boat",
+          "title": "By boat from Divilacan",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Bancas link Palanan with Divilacan to the north. Longer boat trips of about 6 to 7 hours run from Baler in Aurora, and some travelers come by lancha from Dilasag."
+        },
+        {
+          "icon": "car",
+          "title": "On foot from San Mariano",
+          "subtitle": "3 to 5 days",
+          "detail": "A multi-day trek crosses the Sierra Madre from San Mariano, the same direction Aguinaldo came from. Do it only with experienced local guides."
+        }
+      ],
+      "footer": "In town, people get around by tricycle, motorcycle, horse and kuliglig, the improvised motorized carts."
+    },
+    "local_tip": "Keep a free day at the end of your trip, since flights and boats wait out bad weather, and look for sabutan mats, fans and bags from the town's weavers' associations as pasalubong.",
+    "faq": [
+      {
+        "question": "How do I get to Palanan, Isabela?",
+        "answer": "By light aircraft from Cauayan City, about 25 to 35 minutes, or by boat from Divilacan or Aurora. No road connects Palanan to the rest of the province."
+      },
+      {
+        "question": "What is Palanan known for?",
+        "answer": "It is where Emilio Aguinaldo was captured on March 23, 1901, and it lies within the Northern Sierra Madre Natural Park. Visitors also come for Dicotcotan Beach, the Blue Lagoon and the Palanan River."
+      },
+      {
+        "question": "When is the best time to visit Palanan?",
+        "answer": "Summer, roughly March to May. Avoid the typhoon months, roughly July to November, when planes and boats may not run."
+      },
+      {
+        "question": "How many days should I spend in Palanan?",
+        "answer": "Plan on at least three or four days, plus a spare day for weather. That covers the shrine, the beaches, the Blue Lagoon and a trip to Disadsad Falls."
+      },
+      {
+        "question": "Where can I stay in Palanan?",
+        "answer": "Simple beach resorts on Dicotcotan Beach, such as Bilay Makadawi, are the usual choice. Ask the municipal tourism office about other lodging."
+      }
+    ],
+    "tags": ["Aguinaldo history", "Pacific beaches", "Sierra Madre", "Rivers and lagoons", "Remote travel"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Palanan",
+      "https://en.wikipedia.org/wiki/Northern_Sierra_Madre_Natural_Park",
+      "https://www.taraletsanywhere.com/top-attractions-palanan-isabela",
+      "https://anghistorya.blogspot.com/2018/07/69-palanan-last-stand-of-first.html",
+      "https://businessmirror.com.ph/?p=158539",
+      "https://www.puertoparrot.com/articles/unveil-the-hidden-paradise-of-palanan",
+      "https://provinceofisabela.ph/index.php/tourism/attractions-and-tourist-destinations",
+      "https://provinceofisabela.ph/images/PGI-offices/ITO/Accomplishment_Reports/2022/2022_ITO%20Consolidated%20Accomplishment%20Report.pdf",
+      "https://sites.google.com/view/isabela-province/home"
+    ]
+  },
+  {
+    "psgc": "023122000",
+    "town": "Quezon",
+    "province": "Isabela",
+    "thin": true,
+    "lede": "Quezon is a landlocked farming town in northwestern Isabela, on the way to Tabuk in Kalinga. Travelers mostly know it for its loom weavers, who make modern versions of the Ilocano inabel.",
+    "summary": [
+      "Quezon is about 48 km from Ilagan and borders Tabuk City in Kalinga to the west.",
+      "Most residents speak Ilocano, and Barangay Samonte is nicknamed Little Pangasinan.",
+      "Local weavers, among them the Indigenous Enabel Craft group, weave inabel on wooden handlooms, including bamboo and cotton blend fabrics.",
+      "Barangays Minagbag and Alunan produce balut.",
+      "There is little sightseeing here; it fits best as a short stop on a drive through western Isabela or to Kalinga."
+    ],
+    "why": "Come if you are interested in weaving: Quezon is one of the places in Isabela where the Ilocano loom tradition is kept up and given new designs. It is also on the road between the Cagayan Valley and Tabuk.",
+    "when": "December to April is the relatively dry season in this part of Isabela. May to November is wet, and typhoons pass through in the later months.",
+    "where_to_base": "Stay in Ilagan, about 48 km away, or in Tuguegarao, and come for a few hours. Roxas, the commercial center of the Mallig Plains, is another option to the south.",
+    "who": "Textile and craft lovers, and road trippers passing between Isabela and Kalinga.",
+    "spots": [
+      {
+        "name": "Inabel weaving in Quezon",
+        "type": "other",
+        "desc": "Quezon's weavers, including the Indigenous Enabel Craft group founded by Andrea Aswigue, work on wooden handlooms and weave modern inabel designs for clothing and home use. They have also woven bamboo and cotton blend fabrics with yarns from the Philippine Textile Research Institute.",
+        "tip": "Contact the weavers or the municipal hall ahead of time if you want to see the looms or buy fabric.",
+        "photo_query": "inabel weaving Quezon Isabela"
+      },
+      {
+        "name": "St. John Bosco Parish Church",
+        "type": "church",
+        "desc": "The Catholic parish church of Quezon, part of the Diocese of Ilagan. About six in ten residents are Catholic, and the town also has Episcopal, Aglipayan, Iglesia ni Cristo and other churches.",
+        "tip": "Combine it with a walk through the public market in the Poblacion.",
+        "photo_query": "St. John Bosco Church Quezon Isabela"
+      },
+      {
+        "name": "Quezon Public Market",
+        "type": "market",
+        "desc": "The public market in the Poblacion is the economic center of this rice and corn town.",
+        "tip": "Go early in the morning, when the market is busiest.",
+        "photo_query": "Quezon Isabela public market"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Balut",
+        "desc": "Fertilized duck eggs, boiled and eaten warm. Barangays Minagbag and Alunan are the town's balut producers.",
+        "where": "Vendors in the Poblacion and along the highway."
+      }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "From the Nalabangan mission to a 1959 town",
+      "body": "The area was once a Spanish mission called Nalabangan, founded in 1598. Centuries later it was part of Mallig.\n\nQuezon became its own municipality on June 21, 1959, under Republic Act No. 2418, and was named after President Manuel L. Quezon. It has 15 barangays and counted 28,376 people in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/Quezon,_Isabela"
+    },
+    "getting_there": {
+      "intro": "Quezon sits on the national road between Santiago and Tuguegarao, about 48 km from Ilagan, with the Isabela to Kalinga road heading west to Tabuk.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Tuguegarao or Cauayan",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Both airports have flights from Manila. Continue to Quezon by bus or mini-bus."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus",
+          "subtitle": "on the Santiago to Tuguegarao road",
+          "detail": "Mini-buses between Tuguegarao and Santiago City pass through, and buses on the Tabuk to Manila route serve the town."
+        }
+      ],
+      "footer": "Tricycles cover the Poblacion and nearby barangays."
+    },
+    "local_tip": "If you want inabel, ask in town for the weavers directly; buying from them keeps the local looms working.",
+    "faq": [
+      {
+        "question": "What is Quezon, Isabela known for?",
+        "answer": "Rice farming, loom weaving of modern inabel, and balut from Barangays Minagbag and Alunan."
+      },
+      {
+        "question": "How far is Quezon from Ilagan?",
+        "answer": "About 48 km by road. It is on the national road between Santiago and Tuguegarao."
+      },
+      {
+        "question": "Is Quezon, Isabela worth a visit?",
+        "answer": "It is a short stop rather than a destination. Craft lovers can visit the weavers, and it is on the way to Tabuk in Kalinga."
+      }
+    ],
+    "tags": ["Inabel weaving", "Balut", "Road trips", "Rice country"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Quezon,_Isabela",
+      "https://www.panublix.com/blogs/weaver-of-the-month/jocelyn-mayao",
+      "https://onepropertee.com/unheard-stories-inabel-weavers-isabela-topic",
+      "https://provinceofisabela.ph/images/PGI-offices/ITO/Accomplishment_Reports/2025/2025-023_2ITO%20IML_ACCOMPLISHMENT%20REPORT_FEBRUARY.pdf",
+      "https://gcatholic.org/churches/local/ilag0"
+    ]
+  },
+  {
+    "psgc": "023123000",
+    "town": "Quirino",
+    "province": "Isabela",
+    "thin": true,
+    "lede": "Quirino is a small farming town in the Mallig Plains of western Isabela, about 20 km from Ilagan. It is a working rice and corn town with very little set up for visitors.",
+    "summary": [
+      "Not to be confused with Quirino province, which lies south of Isabela.",
+      "The town was created in 1967 and named after President Elpidio Quirino.",
+      "Farms grow rice, peanuts, corn, tobacco and vegetables, and a solar-powered pump irrigation project in Barangay Cabaruan, opened in 2024, waters 350 hectares of rice fields.",
+      "The St. John the Evangelist parish was established in 1994.",
+      "Ibanag, Ilocano and Tagalog are spoken."
+    ],
+    "why": "Quirino suits travelers who want to see the farm towns of the Mallig Plains up close. There are no major sights, so treat it as a stop between Ilagan and Roxas.",
+    "when": "December to April is the drier part of the year and the easiest time to drive the farm roads. Heat peaks around April to June, and typhoons come in the second half of the year.",
+    "where_to_base": "Stay in Ilagan, about 20 km away, which has the province's capitol and more lodging.",
+    "who": "Road trippers and travelers curious about farm life in the Mallig Plains.",
+    "spots": [
+      {
+        "name": "St. John the Evangelist Parish Church",
+        "type": "church",
+        "desc": "The town's Catholic parish, established in 1994 under the Diocese of Ilagan. It is one of the places the provincial tourism office looked at when it assessed the town's tourism sites in 2022.",
+        "tip": "Stop on the way between Ilagan and Roxas; ask in town about mass times.",
+        "photo_query": "St. John the Evangelist Church Quirino Isabela"
+      }
+    ],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "A farm town of the Mallig Plains",
+      "body": "Quirino was established by Republic Act No. 4901, dated June 17, 1967, and named in honor of President Elpidio Quirino. It borders Delfin Albano, Mallig, Roxas, Burgos, Gamu and the City of Ilagan.\n\nAgriculture is the main industry. The town has 21 barangays and counted 25,205 people in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/Quirino,_Isabela"
+    },
+    "getting_there": {
+      "intro": "Quirino is about 20 km from Ilagan, the provincial capital, and about 428 km from Manila.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Cauayan",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Cauayan has flights from Manila. Continue by road to Ilagan and on to Quirino."
+        },
+        {
+          "icon": "car",
+          "title": "By road from Ilagan",
+          "subtitle": "about 20 km",
+          "detail": "Ask at the Ilagan terminals for jeepneys or vans heading to Quirino, Mallig or Roxas, or hire a vehicle."
+        }
+      ],
+      "footer": "Tricycles serve the town and its barangays."
+    },
+    "local_tip": "If you are searching online, add Isabela to the name; most results for Quirino are about the province of Quirino.",
+    "faq": [
+      {
+        "question": "Is Quirino, Isabela the same as Quirino province?",
+        "answer": "No. Quirino is a municipality in western Isabela, while Quirino province is a separate province to the south."
+      },
+      {
+        "question": "How far is Quirino from Ilagan?",
+        "answer": "About 20 km by road."
+      },
+      {
+        "question": "Are there tourist spots in Quirino, Isabela?",
+        "answer": "Very few. The parish church and the surrounding farmland are the main things to see, so most visitors stay in Ilagan."
+      }
+    ],
+    "tags": ["Farm towns", "Mallig Plains", "Road trips"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Quirino,_Isabela",
+      "https://gcatholic.org/churches/local/ilag0",
+      "https://provinceofisabela.ph/images/PGI-offices/ITO/Accomplishment_Reports/2022/2022_ITO%20Consolidated%20Accomplishment%20Report.pdf"
+    ]
+  },
+  {
+    "psgc": "023124000",
+    "town": "Ramon",
+    "province": "Isabela",
+    "thin": false,
+    "lede": "Ramon is the Isabela town of Magat Dam, the big multipurpose dam on the Magat River at the border with Ifugao. Visitors come for the dam and its reservoir, the riverside Camp Vizcarra Ecology Park and the rolling hills of Planas.",
+    "summary": [
+      "Magat Dam, inaugurated in 1982, is 114 m high and 4,160 m long; it irrigates about 85,000 hectares and feeds a 360 MW power plant.",
+      "Boats take visitors around the reservoir past the fish cages that make Ramon the Tilapia Capital of Isabela.",
+      "Camp Vizcarra Ecology Park, about 10 minutes from the dam, has a hanging bridge over the Magat River and a 1,000-step stairway to Mary Hill.",
+      "The Planas Rolling Hills got a new tourism access road from the DPWH in 2025.",
+      "Ramon is a satellite town of Santiago City, the easiest place to base yourself."
+    ],
+    "why": "It is the easiest big-engineering day trip in southern Isabela: a huge dam, a lake you can tour by boat and a riverside park in one afternoon. Grilled tilapia from the reservoir is the natural lunch.",
+    "when": "Rain peaks from June to September, so the months outside that stretch are easier for boat rides and the hills. Mid-June brings the Tilapia Festival around Ramon Day on June 18.",
+    "where_to_base": "Stay in Santiago City, the growth center of southern Isabela, and come out for the day. Cauayan City, about 40 km from the dam, also works.",
+    "who": "Families, day trippers from Santiago or Cauayan, and anyone curious about the dam that waters the valley.",
+    "spots": [
+      {
+        "name": "Magat Dam",
+        "type": "landmark",
+        "desc": "A large multipurpose dam on the Magat River between Ramon and Alfonso Lista, Ifugao, built from 1978 and inaugurated on October 27, 1982. It stands 114 m high and 4,160 m long, has a 500-meter spillway with seven radial gates, and serves irrigation, flood control and a 360 MW hydroelectric plant.",
+        "tip": "A tricycle from the Ramon town center can take you there; it is a working facility, so ask at the gate about visiting rules.",
+        "photo_query": "Magat Dam Ramon Isabela"
+      },
+      {
+        "name": "Magat Reservoir",
+        "type": "lake",
+        "desc": "The reservoir behind the dam covers about 11.7 square kilometers, with mountains around it and floating fish cages raising tilapia and other freshwater fish. The tourism complex at the lake has public cottages and sheds, and boats take visitors around the water.",
+        "tip": "Take a boat ride in the morning, before the midday heat, to see the dam structures and fish pens up close.",
+        "photo_query": "Magat Reservoir fish cages Ramon Isabela"
+      },
+      {
+        "name": "Camp Vizcarra Ecology Park",
+        "type": "park",
+        "desc": "A 30-hectare park in Barangay General Aguinaldo along the Magat River, named after Ramon's first mayor. A steel-wire hanging bridge crosses the river, and a 1,000-step concrete stairway climbs past a gazebo and a Lourdes grotto to Mary Hill. There are picnic huts along the riverbank and a campsite for scout jamborees.",
+        "tip": "It is about 10 minutes by road from Magat Dam, so visit both on the same trip.",
+        "photo_query": "Camp Vizcarra Ramon Isabela"
+      },
+      {
+        "name": "Planas Rolling Hills",
+        "type": "viewpoint",
+        "desc": "Rolling hills that the DPWH describes as a popular stop in Ramon. In 2025 it finished a concrete access road to the hills under its tourism roads program, and in February 2025 the British ambassador's visit to Ramon covered the hills and Magat Dam.",
+        "tip": "Go late in the afternoon for softer light, and ask in town for directions to the hills.",
+        "photo_query": "Planas Rolling Hills Ramon Isabela"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Tilapia",
+        "desc": "Ramon calls itself the Tilapia Capital of Isabela, thanks to the fish cages in the Magat reservoir. Grilled tilapia is the centerpiece of the town's festival.",
+        "where": "Eateries around the town center and near the dam."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Tilapia Festival",
+        "when": "Mid-June, around Ramon Day on June 18",
+        "desc": "The town fiesta and founding day celebration, with a street dance, a parade of Mutya ng Ramon candidates, tilapia grilling and cooking contests."
+      }
+    ],
+    "history": {
+      "heading": "From Oscariz to Ramon",
+      "body": "A settlement grew around a Spanish fort built in 1846 and was renamed Oscariz in 1882. From January to February 1900, President Emilio Aguinaldo stayed in Oscariz while fleeing American forces, before crossing the Sierra Madre to Palanan.\n\nThe town became a municipality on June 18, 1961, under Republic Act No. 3320, named after President Ramon Magsaysay. Magat Dam was inaugurated in 1982. Ramon has 19 barangays and counted 57,412 people in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/Ramon,_Isabela"
+    },
+    "getting_there": {
+      "intro": "Ramon is a satellite town of Santiago City, about 70 km from Ilagan and about 368 km from Manila.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila to Santiago",
+          "subtitle": "about 8 hours",
+          "detail": "Buses from Manila serve Santiago City. From there, ask at the terminals for vans or jeepneys to Ramon."
+        },
+        {
+          "icon": "plane",
+          "title": "Fly to Cauayan",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Cauayan City is about 40 km from Magat Dam by road. Hire a car or take public transport via Santiago."
+        }
+      ],
+      "footer": "Tricycles run from the Ramon town center to Magat Dam."
+    },
+    "local_tip": "Do Magat Dam, a boat ride on the reservoir and Camp Vizcarra in one trip; they are about 10 minutes apart, so ask a tricycle driver in the town center to take you around all three.",
+    "faq": [
+      {
+        "question": "Where is Magat Dam?",
+        "answer": "On the Magat River at the boundary of Ramon, Isabela and Alfonso Lista, Ifugao. It is reached by an all-weather road from Oscariz in Ramon."
+      },
+      {
+        "question": "What can you do at Magat Dam?",
+        "answer": "See the dam and spillway, take a boat around the reservoir past the fish cages, and picnic in the cottages by the lake. Camp Vizcarra Ecology Park is about 10 minutes away."
+      },
+      {
+        "question": "When is the Tilapia Festival in Ramon?",
+        "answer": "In mid-June, around Ramon Day on June 18. Confirm the program with the municipal hall."
+      },
+      {
+        "question": "Where should I stay when visiting Ramon?",
+        "answer": "Santiago City is the closest base with plenty of lodging. Cauayan City also works."
+      }
+    ],
+    "tags": ["Magat Dam", "Tilapia", "Rolling hills", "Day trips", "Families"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ramon,_Isabela",
+      "https://en.wikipedia.org/wiki/Magat_Dam",
+      "https://benjielayug.com/2024/01/magat-dam-ramon-isabela-and-alfonso-lista-ifugao.html",
+      "https://benjielayug.com/?p=27773",
+      "https://dpwh.gov.ph/DPWH/news/37372",
+      "https://www.taraletsanywhere.com/best-isabela-tourist-spots",
+      "https://provinceofisabela.ph/images/PGI-offices/ITO/Accomplishment_Reports/2025/2025-023_2ITO%20IML_ACCOMPLISHMENT%20REPORT_FEBRUARY.pdf",
+      "https://sites.google.com/view/ramonisabela/customs-and-traditions"
+    ]
+  },
+  {
+    "psgc": "023125000",
+    "town": "Reina Mercedes",
+    "province": "Isabela",
+    "thin": true,
+    "lede": "Reina Mercedes is a small town on the national highway between Cauayan and Ilagan, named in 1886 after a Spanish queen. Its one real draw for visitors is Meraki Garden, a large bougainvillea garden along the highway.",
+    "summary": [
+      "The town is about 10 km north of Cauayan and about 23 km south of Ilagan on the national highway.",
+      "It is named after Queen Mercedes of Orléans, first wife of King Alfonso XII of Spain.",
+      "Meraki Garden is a 4.2-hectare garden with a large bougainvillea collection and a blue and white Greek-inspired design.",
+      "The Shrine of St. Anthony of Padua is the town's parish; diocesan records date it to 1885.",
+      "The Cagayan River forms the town's eastern boundary."
+    ],
+    "why": "It makes an easy stop on the highway between Cauayan and Ilagan, especially for families and garden lovers. Meraki Garden is the reason most people pull over.",
+    "when": "December to April is the drier season. April to June is the hottest stretch, so visit the garden early in the morning or late in the afternoon.",
+    "where_to_base": "Stay in Cauayan City, about 10 km south, which also has the nearest airport.",
+    "who": "Families with kids, garden lovers and travelers driving the highway between Cauayan and Ilagan.",
+    "spots": [
+      {
+        "name": "Meraki Garden",
+        "type": "park",
+        "desc": "A 4.2-hectare garden in Barangay Napaaccu Pequeno, opened on September 28, 2021, after the owner began grafting bougainvilleas during the pandemic lockdown. It is known for its bougainvillea collection and blue and white Greek-inspired design, with a playground, kiddie train rides, an events hall and a cafe nearby.",
+        "tip": "It is along the highway, about 30 minutes from Cauayan City; local bands play on weekday evenings.",
+        "photo_query": "Meraki Garden Reina Mercedes Isabela"
+      },
+      {
+        "name": "Shrine of St. Anthony of Padua",
+        "type": "church",
+        "desc": "The parish church of Reina Mercedes, which also serves as a shrine to St. Anthony of Padua. The diocesan listing dates the parish to 1885, around the time the town was created.",
+        "tip": "Stop on the way through town; ask locally about mass and novena schedules.",
+        "photo_query": "St. Anthony of Padua Shrine Reina Mercedes Isabela"
+      }
+    ],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "Named for a queen",
+      "body": "The town grew from an early Gaddang settlement called Abbag, which means on the other side of the river, later known as Calering and Calanusian. It was separated from Cauayan on January 20, 1886.\n\nAt that partition, Fray Pedro Jimenez named it after Queen Mercedes of Orléans, first consort of Alfonso XII, who had died in 1878. Reina Mercedes has 20 barangays and counted 28,222 people in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/Reina_Mercedes,_Isabela"
+    },
+    "getting_there": {
+      "intro": "Reina Mercedes is on the national highway about 10 km north of Cauayan City, which has the nearest airport, and about 407 km from Manila.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Cauayan",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Cauayan has flights from Manila. From the city it is a short ride north on the highway."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus on the national highway",
+          "subtitle": "about 9 hours by road from Manila",
+          "detail": "Take a bus or jeepney heading north from Cauayan toward Ilagan and ask to be dropped at Reina Mercedes."
+        }
+      ],
+      "footer": "Tricycles serve the town and the barangays off the highway."
+    },
+    "local_tip": "Combine Meraki Garden with a day in Cauayan City or Ilagan; the garden takes an hour or two, and the highway makes the stop easy.",
+    "faq": [
+      {
+        "question": "Where is Meraki Garden?",
+        "answer": "In Barangay Napaaccu Pequeno, Reina Mercedes, along the highway about 30 minutes from Cauayan City."
+      },
+      {
+        "question": "Why is the town called Reina Mercedes?",
+        "answer": "It was named in 1886 after Queen Mercedes of Orléans, the first wife of King Alfonso XII of Spain."
+      },
+      {
+        "question": "Is Reina Mercedes good for families?",
+        "answer": "Yes for a short stop. Meraki Garden has a playground, kiddie train rides and open lawns."
+      }
+    ],
+    "tags": ["Gardens", "Bougainvillea", "Families", "Highway stops"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Reina_Mercedes,_Isabela",
+      "https://benjielayug.com/?p=27751",
+      "https://gcatholic.org/churches/asia-east/54205",
+      "https://elgu-reina-mercedes-isabela-news.e.gov.ph/about"
+    ]
+  },
+  {
+    "psgc": "023126000",
+    "town": "Roxas",
+    "province": "Isabela",
+    "thin": true,
+    "lede": "Roxas is the busy market town of the Mallig Plains in western Isabela, a rice center with bus and jeepney terminals for the surrounding towns. It has a memorial park for President Manuel Roxas, a viewdeck at the Mountain Province border and a harvest festival every July 4.",
+    "summary": [
+      "Roxas is about 39 km from Ilagan and is the commercial center of the Mallig Plains.",
+      "Rice is planted twice a year, and the Binnadangan Festival every July 4 celebrates the harvest with a giant rice cake and a kuliglig contest.",
+      "Roxas Freedom Park, completed in 2010, is a memorial park for President Manuel A. Roxas.",
+      "A viewdeck in Barangay Simimbaan looks out at the boundary with Mountain Province.",
+      "The town has lodging downtown, which makes it a base for the farm towns around it."
+    ],
+    "why": "Roxas is the practical hub of western Isabela, with a big market and transport to the nearby towns. Time a visit with the Binnadangan Festival to see it at its liveliest.",
+    "when": "Early July, for the Binnadangan Festival on July 4. December to April is the drier season, while typhoons come in the second half of the year.",
+    "where_to_base": "Stay in town; there are hotels downtown, including Bethany Garden Hotel. It works as a base for Quirino, San Manuel and Mallig.",
+    "who": "Travelers exploring the farm towns of western Isabela, and festival goers in early July.",
+    "spots": [
+      {
+        "name": "Roxas Freedom Park",
+        "type": "park",
+        "desc": "A memorial park for President Manuel A. Roxas, after whom the town was named, completed in 2010.",
+        "tip": "Visit in the late afternoon, when it is cooler and families are out.",
+        "photo_query": "Roxas Freedom Park Isabela"
+      },
+      {
+        "name": "Our Lady of La Salette Parish Church",
+        "type": "church",
+        "desc": "The parish church in Barangay Vira, the old name of the town, built in 1970 and renovated in 2011.",
+        "tip": "Combine it with a walk through the public market nearby.",
+        "photo_query": "Our Lady of La Salette Church Roxas Isabela"
+      },
+      {
+        "name": "Mountain Province to Isabela Boundary Viewdeck",
+        "type": "viewpoint",
+        "desc": "A viewdeck in Barangay Simimbaan, opened in 2017, at the western edge of town where Isabela meets Mountain Province.",
+        "tip": "Go on a clear morning for the best view of the uplands to the west.",
+        "photo_query": "Simimbaan viewdeck Roxas Isabela"
+      },
+      {
+        "name": "Borubor Falls",
+        "type": "waterfall",
+        "desc": "A waterfall in Barangay Sinamar listed among the town's attractions. Little is published about it online.",
+        "tip": "Ask the municipal tourism office about the trail and water conditions before going.",
+        "photo_query": "Borubor Falls Roxas Isabela"
+      },
+      {
+        "name": "Roxas Public Market",
+        "type": "market",
+        "desc": "Said to be the largest public market in the Mallig Plains, in the town that serves as the region's commercial center.",
+        "tip": "Go in the morning for the freshest produce and the busiest stalls.",
+        "photo_query": "Roxas Isabela public market"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Binnadangan Festival",
+        "when": "July 4",
+        "desc": "Celebrates the town's rice harvest with a parade, a kuliglig contest, a giant rice cake, a street dance competition and Palarong Bayan, ending with a pyromusical. It was formerly the Pagay Festival; binnadangan is an Ilocano word for bayanihan."
+      }
+    ],
+    "history": {
+      "heading": "From Bindang to Roxas",
+      "body": "The area was once called Bindang, and later Barrio Vira. President Elpidio Quirino made it a municipality through Executive Order 136 on July 1, 1948, naming it after his predecessor, Manuel Roxas.\n\nThe town was inaugurated on July 4, 1948, with Rafael Lintao as its first mayor. The date is still the town's day, once marked as the Araw ng Roxas and now as the Binnadangan Festival. Roxas has 26 barangays and counted 66,593 people in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/Roxas,_Isabela"
+    },
+    "getting_there": {
+      "intro": "Roxas is about 39 km from Ilagan and about 416 km from Manila, in the middle of the Mallig Plains.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus",
+          "subtitle": "from Manila or Santiago",
+          "detail": "Roxas has several bus and jeepney terminals linking it with Manila, Santiago City and the nearby towns."
+        },
+        {
+          "icon": "plane",
+          "title": "Fly to Cauayan",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Cauayan has flights from Manila. Continue to Roxas by road."
+        }
+      ],
+      "footer": "Tricycles are the main way to get around town."
+    },
+    "local_tip": "Book a room early if you are coming for the Binnadangan Festival on July 4; it is the town's biggest day.",
+    "faq": [
+      {
+        "question": "When is the Binnadangan Festival?",
+        "answer": "Every July 4, the anniversary of the town's inauguration in 1948."
+      },
+      {
+        "question": "What is there to see in Roxas, Isabela?",
+        "answer": "Roxas Freedom Park, the La Salette church in Vira, the boundary viewdeck in Simimbaan, Borubor Falls and the public market."
+      },
+      {
+        "question": "Is Roxas a good base for western Isabela?",
+        "answer": "Yes. It is the commercial center of the Mallig Plains, with hotels and transport terminals for the nearby towns."
+      }
+    ],
+    "tags": ["Rice harvest festival", "Mallig Plains", "Markets", "Viewdecks"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roxas,_Isabela",
+      "https://www.provinceofisabela.ph/index.php/tourism/festivals",
+      "https://provinceofisabela.ph/index.php/municipalities/fifth-district/2013-07-10-15-04-27",
+      "https://gcatholic.org/churches/local/ilag0"
+    ]
+  },
+  {
+    "psgc": "023127000",
+    "town": "San Agustin",
+    "province": "Isabela",
+    "thin": true,
+    "lede": "San Agustin is Isabela's southernmost town, split in two by the Cagayan River and known as the Crossbred Capital of the Philippines for its dairy carabaos. Its Nuang Festival in late September parades the town's best carabaos through the streets.",
+    "summary": [
+      "The Cagayan River runs through the town, with 14 barangays on the east bank and 9 on the west, where the Masaya Centro poblacion sits.",
+      "Farmers here have upgraded their carabaos through artificial insemination since 1993, and the animals are now raised for milk and meat rather than plowing.",
+      "The Nuang Festival, held with the town's foundation day in late September, has a carabao parade and contests such as Best Milking Cow.",
+      "Dimasilong Ecotourism Park, called Binombong by locals, has clear streams for swimming, rock formations and bat caves.",
+      "San Agustin is about 93 km from Ilagan, at the southern edge of the province."
+    ],
+    "why": "Come in late September to see a festival built around carabaos, an animal most towns now take for granted. Outside festival time, the streams of Dimasilong are the main draw.",
+    "when": "Late September, for the Nuang Festival and foundation day. Typhoons are possible then, so watch the weather before you travel.",
+    "where_to_base": "Stay in Santiago City, the nearest city with a good range of lodging, and come down for the day.",
+    "who": "Travelers interested in farm culture and festivals, and locals looking for a river swim.",
+    "spots": [
+      {
+        "name": "Dimasilong Ecotourism Park (Binombong)",
+        "type": "river",
+        "desc": "A nature park that locals call Binombong, with clear streams good for swimming and unusual rock formations. Nearby caves hold bats.",
+        "tip": "Ask at the municipal hall for directions and whether a guide is needed, and bring water shoes for the streambed.",
+        "photo_query": "Dimasilong Ecotourism Park San Agustin Isabela"
+      },
+      {
+        "name": "St. Augustine Parish Church",
+        "type": "church",
+        "desc": "The parish church of San Agustin, under the Diocese of Ilagan. The town takes its name from its patron saint, St. Augustine.",
+        "tip": "Ask in town about mass times, or stop by during the festival week.",
+        "photo_query": "St. Augustine Parish Church San Agustin Isabela"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Carabao milk and carabeef dishes",
+        "desc": "With its crossbred dairy carabaos, San Agustin produces carabao milk, and the Nuang Festival holds cooking contests using carabao milk or meat. A local dairy cooperative supports the farmers."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Nuang Festival",
+        "when": "Late September, together with the town's foundation day (the town was created on September 28, 1949)",
+        "desc": "Nuang is Ilocano for carabao. Farmers parade around a hundred of their best carabaos and compete in categories like Best Milking Cow, Best Draft and Best Dressed, with street dancing and cooking contests."
+      }
+    ],
+    "history": {
+      "heading": "A town of pioneers and carabaos",
+      "body": "The area was once the hinterland of the Ilongot and Aeta. Pioneers from Echague, among them Juan Gumpal, Antonio Pintang and Vicente Taguiam, settled the valleys along the Cagayan River, and their settlement is now Masaya, the seat of government.\n\nPresident Elpidio Quirino created the town from the southern part of Jones through Executive Order No. 269 on September 28, 1949. San Agustin has 23 barangays and counted 22,228 people in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/San_Agustin,_Isabela"
+    },
+    "getting_there": {
+      "intro": "San Agustin is at the southern tip of Isabela, about 93 km from Ilagan and about 399 km from Manila, bordering Jones, Echague and the province of Quirino.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus to Santiago City",
+          "subtitle": "about 8 hours from Manila",
+          "detail": "Buses from Manila serve Santiago City. From there, continue by road through Echague or Jones."
+        },
+        {
+          "icon": "car",
+          "title": "By car",
+          "subtitle": "from Santiago or Echague",
+          "detail": "A hired car is the easiest way to reach the town and the park, especially during the festival."
+        }
+      ],
+      "footer": "Tricycles serve the poblacion and the barangays on each side of the river."
+    },
+    "local_tip": "Watch the carabao contests on festival day; the Best Milking Cow judging shows how far the town's dairy program has come.",
+    "faq": [
+      {
+        "question": "When is the Nuang Festival in San Agustin?",
+        "answer": "In late September, together with the town's foundation day; the 2023 carabao parade was on September 27. Confirm the program with the municipal hall."
+      },
+      {
+        "question": "Why is San Agustin called the Crossbred Capital?",
+        "answer": "The town has upgraded its carabaos through crossbreeding since 1993, and its crossbred animals are raised for milk and meat."
+      },
+      {
+        "question": "Where can I swim in San Agustin?",
+        "answer": "Dimasilong Ecotourism Park, known locally as Binombong, has clear streams for swimming. Ask at the municipal hall for directions."
+      }
+    ],
+    "tags": ["Carabao festival", "Dairy", "Rivers", "Farm culture"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Agustin,_Isabela",
+      "https://www.pcc.gov.ph/100-carabaos-star-in-san-agustin-isabelas-nuang-fest/",
+      "https://anghistorya.blogspot.com/2018/07/44-nuang-and-festival-of-san-agustin.html",
+      "https://www.taraletsanywhere.com/best-isabela-tourist-spots",
+      "https://www.provinceofisabela.ph/index.php/municipalities/fourth-district/2013-07-10-15-18-18"
+    ]
+  },
+  {
+    "psgc": "023128000",
+    "town": "San Guillermo",
+    "province": "Isabela",
+    "thin": true,
+    "lede": "San Guillermo is a farming and forestry town east of Cauayan, on the edge of the Sierra Madre foothills. Bananas cover its hillsides, and the Kasabbaan harvest festival is its main celebration.",
+    "summary": [
+      "The town borders Cauayan, Angadanan, Echague, San Mariano and Dinapigue, about 70 km from Ilagan.",
+      "Corn, bananas and pineapples are the main crops, and banana plantations on the hillsides are the centerpiece of the Kasabbaan Festival.",
+      "Kasabbaan comes from kasaba, the Gaddang word for harvest.",
+      "The town was created in 1967 from barangays of Angadanan and Echague.",
+      "There are few visitor facilities; plan it as a short trip from Cauayan."
+    ],
+    "why": "San Guillermo is for travelers who want to see the farm country between the Cagayan Valley and the Sierra Madre. Its harvest festival is the best time to come.",
+    "when": "The heaviest rain falls from about July to October, so the drier months from December to April are easier for travel.",
+    "where_to_base": "Stay in Cauayan City, which borders the town and has the nearest airport.",
+    "who": "Travelers curious about farm life on the edge of the Sierra Madre.",
+    "spots": [
+      {
+        "name": "San Isidoro Labrador Parish Church",
+        "type": "church",
+        "desc": "The town's Catholic parish, dedicated to St. Isidore the Farmer and part of the Diocese of Ilagan. The diocesan listing dates the parish to 1998.",
+        "tip": "Ask in town about mass times.",
+        "photo_query": "San Guillermo Isabela church"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Bananas",
+        "desc": "Banana plantations cover the town's hillsides and are the centerpiece of its harvest festival."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Kasabbaan Festival",
+        "when": "Yearly, about a week long; dates are not published online, so check with the municipal hall",
+        "desc": "A harvest thanksgiving with parades, street dances and floats decorated with fruits and vegetables. The name comes from kasaba, the Gaddang word for harvest."
+      }
+    ],
+    "history": {
+      "heading": "A 1967 town on the Sierra Madre edge",
+      "body": "San Guillermo was created on June 17, 1967, under Republic Act No. 4906, from 15 barangays of Angadanan and four of Echague. Its name is Spanish for Saint William, and it also honors Eugenio Guillermo, a former mayor of Angadanan.\n\nThe economy rests on farming and forestry: corn, bananas, pineapples, livestock, timber, rattan and bamboo. The town has 26 barangays and counted 21,043 people in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/San_Guillermo,_Isabela"
+    },
+    "getting_there": {
+      "intro": "San Guillermo is about 70 km from Ilagan and about 400 km from Manila, next to Cauayan City.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Cauayan",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Cauayan has flights from Manila. Continue east to San Guillermo by road."
+        },
+        {
+          "icon": "car",
+          "title": "By road from Cauayan or Echague",
+          "subtitle": "short drive",
+          "detail": "Ask at the Cauayan terminals for vans or jeepneys to San Guillermo, or hire a vehicle."
+        }
+      ],
+      "footer": "Tricycles serve the town center; ask there for rides out to the barangays."
+    },
+    "local_tip": "Call the municipal hall before planning around the Kasabbaan Festival, since its dates are not posted online.",
+    "faq": [
+      {
+        "question": "What is San Guillermo, Isabela known for?",
+        "answer": "Farming, especially bananas, corn and pineapples, and the Kasabbaan harvest festival."
+      },
+      {
+        "question": "What does Kasabbaan mean?",
+        "answer": "It comes from kasaba, the Gaddang word for harvest."
+      },
+      {
+        "question": "Where should I stay when visiting San Guillermo?",
+        "answer": "Cauayan City, the neighboring city with the nearest airport."
+      }
+    ],
+    "tags": ["Harvest festival", "Bananas", "Farm towns", "Sierra Madre foothills"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Guillermo,_Isabela",
+      "https://sites.google.com/view/san-guillermo-isabela/customs-and-traditions",
+      "https://gcatholic.org/churches/local/ilag0",
+      "https://www.pressreader.com/philippines/the-philippine-star/20240204/282114936468091"
+    ]
+  },
+  {
+    "psgc": "023129000",
+    "town": "San Isidro",
+    "province": "Isabela",
+    "thin": true,
+    "lede": "San Isidro is a small duck-raising town next to Santiago City, known for its red salted eggs. Its barangay of Camarag was once an important Spanish-era town, and ruins from that time still stand.",
+    "summary": [
+      "San Isidro borders Santiago City, Alicia, Ramon and Echague, about 63 km from Ilagan.",
+      "Ducks (pato and itik) are a main livelihood, and the town's Patik red eggs are its signature product.",
+      "Camarag, now a barangay, was a Spanish-era town with a large church and a road to Santiago and Nueva Vizcaya; ruins of these remain.",
+      "The town was created in 1967 from Echague and inaugurated on January 1, 1968.",
+      "There is little set up for tourists; it is a short side trip from Santiago."
+    ],
+    "why": "Come for the red eggs and the duck dishes, and for a look at the remains of old Camarag. It is easy to add to a stay in Santiago City.",
+    "when": "December to April is the drier season. Typhoons pass through in the second half of the year.",
+    "where_to_base": "Stay in Santiago City, which borders the town.",
+    "who": "Food travelers and history buffs based in Santiago.",
+    "spots": [
+      {
+        "name": "Camarag ruins",
+        "type": "heritage",
+        "desc": "Camarag had a large Roman Catholic church and a road linking it to Santiago and Nueva Vizcaya, built during the Spanish period, and ruins of these still exist. In 1863 the town seat moved to Katuray and was renamed Echague, and Camarag became a barrio.",
+        "tip": "Little is posted online about the site, so ask at the Camarag barangay hall for directions and permission before visiting.",
+        "photo_query": "Camarag ruins San Isidro Isabela"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Patik red eggs",
+        "desc": "Salted duck eggs with a reddish shell, the town's signature product and a source of income for many families. Patik joins pato and itik, the two kinds of ducks raised here.",
+        "where": "Ask in the poblacion for local egg producers."
+      },
+      {
+        "name": "Fried itik",
+        "desc": "Fried native duck, one of the duck dishes the town shows off at its festival and at the provincial Bambanti Festival."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Patik Festival",
+        "when": "Check dates with the municipal hall; the town also shows Patik at the provincial Bambanti Festival in January",
+        "desc": "Celebrates duck and itik farming with dances, duck-based products and a food and drink contest built around duck and red eggs."
+      }
+    ],
+    "history": {
+      "heading": "From Camarag to San Isidro",
+      "body": "The settlement of Camarag dates to the Spanish period, when it had a significant church and a road to Santiago and Nueva Vizcaya. In 1863 it became a barrio of Echague, which remained its mother town for a century.\n\nSan Isidro was created on June 17, 1967, under Republic Act No. 5139, and inaugurated on January 1, 1968. It has 13 barangays and counted 27,326 people in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/San_Isidro,_Isabela"
+    },
+    "getting_there": {
+      "intro": "San Isidro is next to Santiago City, about 63 km from Ilagan and about 375 km from Manila.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus to Santiago City",
+          "subtitle": "about 8 hours from Manila",
+          "detail": "Buses from Manila serve Santiago City. From there, ask at the terminals for jeepneys or tricycles to San Isidro."
+        },
+        {
+          "icon": "plane",
+          "title": "Fly to Cauayan",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Cauayan has flights from Manila. Continue south by road."
+        }
+      ],
+      "footer": "Tricycles serve the town and its 13 barangays."
+    },
+    "local_tip": "Ask locals which households sell Patik red eggs; buying from the producers is the surest way to get them fresh.",
+    "faq": [
+      {
+        "question": "What is San Isidro, Isabela known for?",
+        "answer": "Duck raising and its Patik red eggs, salted duck eggs with a reddish shell."
+      },
+      {
+        "question": "What does Patik mean?",
+        "answer": "It combines pato and itik, the two kinds of ducks raised in the town."
+      },
+      {
+        "question": "Where should I stay when visiting San Isidro?",
+        "answer": "Santiago City, which borders the town."
+      }
+    ],
+    "tags": ["Salted eggs", "Duck dishes", "Spanish-era ruins", "Day trips from Santiago"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Isidro,_Isabela",
+      "https://sites.google.com/view/patik--festival/festival",
+      "https://sites.google.com/view/patik--festival/history",
+      "https://sites.google.com/view/ruinsofoldsanisdiro/traditions/patik-festival",
+      "https://www.philatlas.com/luzon/r02/isabela/san-isidro/camarag.html"
+    ]
+  },
+  {
+    "psgc": "023130000",
+    "town": "San Manuel",
+    "province": "Isabela",
+    "thin": true,
+    "lede": "San Manuel, once called Callang, is a farming town in western Isabela settled by migrants from Central Luzon in the 1920s. Most visitors come for The Last Regnant Leisure Hub, a large resort with pools and gardens in Barangay Santa Cruz.",
+    "summary": [
+      "San Manuel is about 40 km from Ilagan, bordering Roxas, Burgos, Aurora and Alfonso Lista in Ifugao.",
+      "The old name Callang is believed to come from a Kalinga word for the molave tree; the town became San Manuel in 1965.",
+      "The Last Regnant Leisure Hub is a 4.4-hectare resort with a wave pool, slides, gardens, a small zoo and cabanas.",
+      "The Cariada Festival in June shows off the town's farm products, crafts and arts.",
+      "Farming is the main livelihood."
+    ],
+    "why": "It is the place to go in western Isabela for a resort day with the kids. The rest of the town is quiet farm country.",
+    "when": "March to May is the hot season and good for a pool day. June brings the Cariada Festival, and typhoons come later in the year.",
+    "where_to_base": "Stay at the resort's cabanas, or in Roxas, the next town north, which has more hotels.",
+    "who": "Families and groups looking for a pool and garden day in western Isabela.",
+    "spots": [
+      {
+        "name": "The Last Regnant Leisure Hub",
+        "type": "resort area",
+        "desc": "A 4.4-hectare resort in Purok 4, Barangay Santa Cruz, about 10 minutes from the main highway. It has a wave pool, an infinity pool and water slides, a bougainvillea garden and greenhouse, a zoo, play areas, restaurants and A-frame cabanas.",
+        "tip": "Check opening hours and day-use rules with the resort before you drive out.",
+        "photo_query": "Last Regnant Leisure Hub San Manuel Isabela"
+      },
+      {
+        "name": "Our Lady of Lourdes Parish Church",
+        "type": "church",
+        "desc": "The town's Catholic parish, part of the Diocese of Ilagan.",
+        "tip": "Ask in town about mass times.",
+        "photo_query": "Our Lady of Lourdes Parish San Manuel Isabela"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Cariada Festival",
+        "when": "June (the 2022 competition was judged on June 21)",
+        "desc": "A town festival and competition held at the municipal grounds to show off San Manuel's farm and cultural goods and its arts and crafts."
+      }
+    ],
+    "history": {
+      "heading": "From Callang to San Manuel",
+      "body": "Callang was a barrio of Gamu. Settlers from Central Luzon arrived in the early 1920s, and the name is believed to come from a Kalinga word for the molave tree.\n\nThe town was founded as a municipality on June 23, 1957, inaugurated on October 12, 1957, and renamed San Manuel on June 19, 1965, under Republic Act No. 4600. It has 19 barangays and counted 34,740 people in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/San_Manuel,_Isabela"
+    },
+    "getting_there": {
+      "intro": "San Manuel is about 40 km from Ilagan and about 404 km from Manila, just south of Roxas.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus to Roxas",
+          "subtitle": "from Manila or Santiago",
+          "detail": "Buses serve Roxas, the transport hub of the Mallig Plains. Continue to San Manuel by jeepney or tricycle."
+        },
+        {
+          "icon": "plane",
+          "title": "Fly to Cauayan",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Cauayan has flights from Manila. Continue to San Manuel by road."
+        }
+      ],
+      "footer": "The resort is about 10 minutes off the main highway; tricycles serve the town."
+    },
+    "local_tip": "Pair a day at The Last Regnant with Roxas, the next town north, for its big public market and more places to eat.",
+    "faq": [
+      {
+        "question": "What is The Last Regnant Leisure Hub?",
+        "answer": "A large resort in Barangay Santa Cruz, San Manuel, with pools, slides, gardens, a small zoo and cabanas."
+      },
+      {
+        "question": "What was San Manuel's old name?",
+        "answer": "Callang. It was renamed San Manuel in 1965."
+      },
+      {
+        "question": "Is San Manuel good for families?",
+        "answer": "Yes, mainly for The Last Regnant Leisure Hub, which has pools, play areas and a small zoo."
+      }
+    ],
+    "tags": ["Resorts", "Families", "Farm towns", "Mallig Plains"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Manuel,_Isabela",
+      "https://benjielayug.com/2025/01/the-last-regnant-leisure-hub-san-manuel-isabela.html",
+      "https://provinceofisabela.ph/images/PGI-offices/ITO/Accomplishment_Reports/2022/2022_ITO%20Consolidated%20Accomplishment%20Report.pdf",
+      "https://gcatholic.org/churches/local/ilag0"
+    ]
+  }
+]

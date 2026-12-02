@@ -1,0 +1,1081 @@
+[
+  {
+    "psgc": "021521000",
+    "town": "Rizal",
+    "province": "Cagayan",
+    "thin": false,
+    "lede": "Rizal, the old Malaueg, is an upland town in the hills of western Cagayan, about 64 km from Tuguegarao. Its small brick Malaueg Church is a National Cultural Treasure, and a trail in Barangay Anagguan leads to Alsung Cave, its spring and Bassao Falls.",
+    "summary": [
+      "Until 1903 the town was called Malaueg, from ueg, the local word for creek or river. It was renamed in honor of José Rizal.",
+      "The Saint Raymond of Peñafort Church in the Poblacion, better known as Malaueg Church, was declared a National Cultural Treasure by the National Museum in 2001.",
+      "The Alsung complex in Barangay Anagguan, about 4 km from the Poblacion, has a cave with eight explored chambers, a spring and the 30-meter Bassao Falls, reached on foot or on horseback.",
+      "The Padekat Festival in late April celebrates the Malaueg people and their many kinds of rice cakes.",
+      "Most visitors come on a day trip from Tuguegarao, often together with Tuao and the Basilica of Piat."
+    ],
+    "why": "The church alone is worth the drive: a compact, earthy brick church that Dominican missionaries began in the early 1600s and that still holds services. Add the walk to Alsung Cave and Bassao Falls and you have a full day in the hills.",
+    "when": "March and April have the fewest rainy days in Cagayan, the easiest time for the Alsung trail, which crosses the Anagguan Brook again and again. Late April brings the Padekat Festival, and typhoon season, roughly July to November, can make the trail and river crossings difficult.",
+    "where_to_base": "Stay in Tuguegarao and come out for the day. A hired van or car lets you add Tuao and the Basilica of Piat on the same trip.",
+    "who": "Church and heritage travelers, hikers who don't mind a rough trail, and anyone curious about the Malaueg people.",
+    "spots": [
+      {
+        "name": "Malaueg Church (Saint Raymond of Peñafort Parish Church)",
+        "type": "church",
+        "desc": "A small early Baroque church of fired brick in the Poblacion, built by Dominican missionaries; sources date its foundations to 1597 or 1617. A plastered white facade with saints' niches stands beside a three-level bell tower with a conical roof, and the National Museum declared the church a National Cultural Treasure in 2001.",
+        "tip": "Read the National Historical Commission marker on the facade for the short history, and visit outside mass times to look at the brickwork up close.",
+        "photo_query": "Malaueg Church Rizal Cagayan"
+      },
+      {
+        "name": "Alsung Cave",
+        "type": "cave",
+        "desc": "A cave system in the mountains of Barangay Anagguan with an unknown number of chambers, eight of them explored, full of stalactites, stalagmites and bats. Alsung is the Malaueg word for mortar, after the shape of the spring at the entrance, which supplies drinking water to the Poblacion, Anagguan and Batu.",
+        "tip": "It is about 4 km from the Poblacion on foot or horseback; arrange a local guide at the municipal hall and bring a headlamp.",
+        "photo_query": "Alsung Cave Rizal Cagayan"
+      },
+      {
+        "name": "Bassao Falls",
+        "type": "waterfall",
+        "desc": "A waterfall about 30 meters high in dense forest roughly 500 meters uphill from Alsung Cave. The water spreads over the rock and drops into a cool pool at the base.",
+        "tip": "Do it on the same walk as the cave; the last stretch is a steep forest climb, so wear shoes with good grip.",
+        "photo_query": "Bassao Falls Rizal Cagayan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Malaueg rice cakes",
+        "desc": "The Malaueg people prepare many kinds of rice cakes, and the town set up the Padekat Festival in 2016 to show them off along with Malaueg culture."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Padekat Festival",
+        "when": "Late April (April 26 on the provincial calendar)",
+        "desc": "Established in 2016 to celebrate the cultural identity of the Malaueg people and their rice cakes. Some sources call the April event the Sinabalu Festival, so confirm the name and program with the municipal hall."
+      }
+    ],
+    "history": {
+      "heading": "Malaueg, a Dominican mission in the hills",
+      "body": "The town was known as Malaueg, from ueg, meaning creek or river. Dominican friars took charge of the mission in 1590, and in 1607 the area saw Caquenga's revolt against a friar. The brick church they built has been destroyed and rebuilt several times, and in 2001 it was named a National Cultural Treasure.\n\nIn 1903 the town was renamed in honor of José Rizal. For decades vehicles crossed the Matalag River on a ferry of bamboo and drums that carried one jeep or bus at a time, and it stayed in use until 1986. Rizal has 29 barangays and counted 19,577 people in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/Rizal,_Cagayan"
+    },
+    "getting_there": {
+      "intro": "Rizal is about 64 km by road from Tuguegarao, which has the nearest airport.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Tuguegarao",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Tuguegarao has regular flights from Manila. Continue to Rizal by road."
+        },
+        {
+          "icon": "car",
+          "title": "By van or hired car from Tuguegarao",
+          "subtitle": "about 64 km",
+          "detail": "Ask at the Tuguegarao terminals for trips to Rizal, or hire a vehicle for a day loop that also covers Tuao and Piat."
+        }
+      ],
+      "footer": "Tricycles cover the Poblacion. Alsung is reached on foot or on horseback from Anagguan."
+    },
+    "local_tip": "Stop at the municipal hall before heading to Alsung: ask for a guide from Anagguan and check the trail after rain, since the path crosses the brook many times.",
+    "faq": [
+      {
+        "question": "What is Rizal, Cagayan known for?",
+        "answer": "Malaueg Church, a National Cultural Treasure, and the Alsung complex of cave, spring and Bassao Falls in Barangay Anagguan. The town is also the home of the Malaueg people and their rice cakes."
+      },
+      {
+        "question": "How far is Rizal from Tuguegarao?",
+        "answer": "About 64 km by road. Most visitors make it a day trip from the city."
+      },
+      {
+        "question": "How do I get to Alsung Cave?",
+        "answer": "It is about 4 km from the Poblacion in Barangay Anagguan, on foot or horseback. Go with a local guide arranged at the municipal hall."
+      },
+      {
+        "question": "When is the Padekat Festival?",
+        "answer": "In late April; the provincial calendar gives April 26. Confirm the program with the municipal hall."
+      }
+    ],
+    "tags": ["Heritage churches", "Caves", "Waterfalls", "Malaueg culture", "Day trips"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rizal,_Cagayan",
+      "https://en.wikipedia.org/wiki/Saint_Raymond_of_Pe%C3%B1afort_Parish_Church_(Malaueg)",
+      "https://icagayano.blogspot.com/2012/07/alsung-complex-at-rizal-cagayan.html",
+      "https://visitcagayan.ph/?p=232",
+      "https://sanjosenyonggala.blogspot.com/2014/09/malaueg-tuao-and-piat-itawes-towns.html"
+    ]
+  },
+  {
+    "psgc": "021522000",
+    "town": "Sanchez-Mira",
+    "province": "Cagayan",
+    "thin": true,
+    "lede": "Sanchez-Mira is a quiet town on Cagayan's north coast, between Pamplona and Claveria, where the Minanga River meets the sea. It makes a slow stop for the estuary, the overgrown ruins of an old church and small home wineries.",
+    "summary": [
+      "The town is named after Manuel Sanchez Mira, a Spanish brigadier general who served as alcalde mayor of Cagayan.",
+      "The Minanga River estuary is a marine protected area where you can swim and hire a boat for a river trip.",
+      "The ruins of the Nagsimbaanan Church in Barangay Namuac, near the Claveria boundary, are overgrown and have worn down further from typhoons, earthquakes and treasure hunting.",
+      "Small wineries in Barangay Magacan make bugnay, calamansi, dragon fruit and malubeg wines.",
+      "Tourism here is still young and there are few organized tours; the town is about 158 km from Tuguegarao."
+    ],
+    "why": "Come for an unhurried north coast stop: an estuary, a ruined church with centuries behind it and homemade fruit wine. It also breaks up the long drive between Aparri and the Ilocos Norte border.",
+    "when": "March and April have the fewest rainy days in Cagayan. Typhoons cross northern Luzon most often from about July to September, and mid-September brings the town's founding anniversary.",
+    "where_to_base": "Sanchez-Mira has a few hotels and inns, among them Baggak Son'z Hotel and Restaurant. You can also base in neighboring Claveria and visit as a side trip.",
+    "who": "Road-trippers on the north coast highway, heritage hunters and anyone curious about country fruit wines.",
+    "spots": [
+      {
+        "name": "Minanga River Estuary",
+        "type": "river",
+        "desc": "The mouth of the Minanga River, where it meets the sea. Tourism staff treat it as a marine protected area, so only low-impact activities are allowed, mainly swimming and boat rides up the river.",
+        "tip": "Boats are arranged on the spot, so agree on the route and the time with the boatman before you leave.",
+        "photo_query": "Minanga River Sanchez Mira Cagayan"
+      },
+      {
+        "name": "Nagsimbaanan Church Ruins",
+        "type": "heritage",
+        "desc": "The remains of an old church on a six-hectare property in Sitio Nagsimbaanan, Barangay Namuac, near the boundary with Claveria, reported to be about 430 years old. The walls are overgrown with plants and grass, and typhoons, earthquakes and treasure hunters have worn them down further; the town has sought to take over the land to maintain it.",
+        "tip": "Ask the municipal tourism office for directions first, since the site is unmaintained, and wear long pants for the overgrowth.",
+        "photo_query": "Nagsimbaanan Church Ruins Sanchez Mira"
+      },
+      {
+        "name": "Magacan Home Wineries",
+        "type": "farm",
+        "desc": "Several small wineries in Barangay Magacan make wine from bugnay, calamansi, dragon fruit and malubeg. At least one home winery lets visitors taste before they buy.",
+        "tip": "These are family operations, not shops with fixed hours, so ask the tourism office to set up a visit.",
+        "photo_query": "bugnay wine Sanchez Mira Cagayan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Bugnay wine",
+        "desc": "A red wine made from bugnay, a small berry that turns deep red when ripe. Magacan's wineries make it alongside calamansi, dragon fruit and malubeg wines.",
+        "where": "Home wineries in Barangay Magacan"
+      },
+      {
+        "name": "Sanchez-Mira longganisa",
+        "desc": "The town's own longganisa, served with lechon, igado and pancit at the street feast for the founding anniversary."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Aldaw ti Sanchez Mira (founding anniversary)",
+        "when": "September 14",
+        "desc": "The town's founding day, a local holiday under Republic Act No. 7809. In 2025 it included Kamayan sa Daan, a boodle-fight meal on long tables in the street that was open to visitors."
+      }
+    ],
+    "history": {
+      "heading": "Named for a Spanish governor",
+      "body": "Sanchez-Mira was once called Malukkit or Naluqui, said to mean a place of conflict or destruction. It takes its present name from Manuel Sanchez Mira, a Spanish brigadier general who served as alcalde mayor of Cagayan, and most of its first settlers were Ilocanos from Paoay, Ilocos Norte.\n\nRepublic Act No. 7809 sets September 14 as the town's founding day, a local holiday called Aldaw ti Sanchez Mira. The town has 18 barangays and counted 26,292 people in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/Sanchez-Mira"
+    },
+    "getting_there": {
+      "intro": "Sanchez-Mira is on the north coast highway, about 158 km from Tuguegarao. Laoag airport is the other option if you come from the Ilocos side.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Tuguegarao or Laoag",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Both cities have flights from Manila. Continue by bus or van along the coast."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus or van along the north coast",
+          "subtitle": "about 158 km from Tuguegarao",
+          "detail": "Take a trip bound for Claveria and get off in Sanchez-Mira. Ask at the terminal which trips pass through the town."
+        }
+      ],
+      "footer": "Tricycles cover the town center. Boats for the estuary are hired at the Minanga River."
+    },
+    "local_tip": "Bugnay wine from Magacan is the pasalubong to bring home; buy it at the winery, where you can taste first.",
+    "faq": [
+      {
+        "question": "What is Sanchez-Mira, Cagayan known for?",
+        "answer": "The Minanga River estuary, the ruins of the Nagsimbaanan Church in Namuac and the fruit wines of Barangay Magacan, especially bugnay wine."
+      },
+      {
+        "question": "How far is Sanchez-Mira from Tuguegarao?",
+        "answer": "About 158 km by road along the valley and the north coast. Buses and vans bound for Claveria pass through."
+      },
+      {
+        "question": "Can you swim at the Minanga River?",
+        "answer": "Yes, the estuary is used for swimming and river boat rides. It is a marine protected area, so only low-impact activities are allowed."
+      },
+      {
+        "question": "When is the Sanchez-Mira town anniversary?",
+        "answer": "September 14, a local holiday. In 2025 the town marked it with a Kamayan sa Daan street feast open to visitors."
+      }
+    ],
+    "tags": ["North coast", "River estuary", "Church ruins", "Fruit wine"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sanchez-Mira",
+      "https://www.wheninmanila.com/?p=294727",
+      "https://www.gmanetwork.com/news/lifestyle/food/958855/sanchez-mira-cagayan-residents-celebrate-town-s-131-years-with-kamayan-sa-daan/story",
+      "https://lawyerly.ph/laws/view/l969",
+      "https://plus.inquirer.net/?p=339268"
+    ]
+  },
+  {
+    "psgc": "021523000",
+    "town": "Santa Ana",
+    "province": "Cagayan",
+    "thin": false,
+    "lede": "Santa Ana sits at the northeastern tip of Luzon, and its port of San Vicente is the jump-off for Palaui Island, the Cape Engaño Lighthouse and the white sand of Anguib Beach. It is Cagayan's main beach and island town.",
+    "summary": [
+      "Boats to Palaui, Crocodile Island and Anguib leave from San Vicente port, a short tricycle ride from the town center. Register at the port and charter a boat; each takes up to eight passengers.",
+      "Palaui Island is a protected landscape and seascape with no electricity and no resorts. Overnight stays are homestays or tents at Punta Verde.",
+      "The Cape Engaño Lighthouse, finished in 1892, stands on a hill at Palaui's northern tip above the Dos Hermanos islets.",
+      "The Viray Festival, May 26 to 30, celebrates the town's traditional wooden sailing boats.",
+      "Tuguegarao is about 3 hours away by van or bus, and the last vans back leave early in the day, so plan to stay at least one night."
+    ],
+    "why": "Few places in northern Luzon fit this much coast into one stop: a Spanish-era lighthouse on a protected island, a long white beach, coral reefs and a working fishing port. Days here are simple, built around boat rides, trail walks and seafood.",
+    "when": "March to May is the driest stretch and the usual time for calm seas, and the Viray Festival runs from May 26 to 30. From about July to November, typhoons and rough water can cancel boats to Palaui, so keep a spare day.",
+    "where_to_base": "Stay in Santa Ana town, where there are inns and lodges close to San Vicente port. On Palaui itself, camping and homestays are limited to Punta Verde.",
+    "who": "Beach lovers, hikers, campers, snorkelers and anglers, and families comfortable with very simple island facilities.",
+    "spots": [
+      {
+        "name": "Palaui Island",
+        "type": "island",
+        "desc": "A protected island off San Vicente, declared a national marine reserve in 1994 and now a protected landscape and seascape. It has rocky coves, grassy hill trails and about 50 hectares of undisturbed coral, and it was a filming location for two Survivor seasons in 2013.",
+        "tip": "Register before crossing, hire a local guide for the trails, and bring food and water from town; there is no electricity on the island.",
+        "photo_query": "Palaui Island Santa Ana Cagayan"
+      },
+      {
+        "name": "Cape Engaño Lighthouse",
+        "type": "heritage",
+        "desc": "A Spanish-era lighthouse built from 1888 to 1892 on a hill about 92 meters above the sea at Palaui's northern tip. It is an Important Cultural Property with an NHCP marker at its base, and from the hilltop you look over the Dos Hermanos islets and the open sea.",
+        "tip": "Boats land at the cove below for a short, steep climb; the trail across the island from Punta Verde takes two to four hours with a guide.",
+        "photo_query": "Cape Engaño Lighthouse Palaui"
+      },
+      {
+        "name": "Anguib Beach",
+        "type": "beach",
+        "desc": "A long stretch of powdery white sand on the mainland coast, about 25 minutes by boat from San Vicente port. It has hosted kiteboarding and windsurfing competitions and a beach volleyball leg.",
+        "tip": "There are no stores on the beach, so buy food and water in town, and expect a small entrance fee for day visitors.",
+        "photo_query": "Anguib Beach Santa Ana Cagayan"
+      },
+      {
+        "name": "Crocodile Island",
+        "type": "island",
+        "desc": "A small rocky islet, officially Manidad Island, about 5 to 10 minutes by boat from San Vicente port, named for its outline of a crocodile resting on a sandbar. The shallow reef around it is used for snorkeling.",
+        "tip": "Go at low tide, when the sandbar shows, and stay off the soft rock formations, which are unstable.",
+        "photo_query": "Crocodile Island Santa Ana Cagayan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Lumot",
+        "desc": "A green sea algae with a salty, briny taste, served in Santa Ana with fried fish and lobster.",
+        "where": "Beach resorts and eateries in Santa Ana"
+      },
+      {
+        "name": "Palaui seafood spread",
+        "desc": "Lobster, shrimp sinigang, seaweed and fried fish, the kind of meal served to visitors after a boat ride around Palaui."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Viray Festival",
+        "when": "May 26 to 30",
+        "desc": "Launched in 2005 to celebrate the viray, a traditional wooden sailing boat, with a fluvial boat parade, a carabao parade and street dancing."
+      }
+    ],
+    "history": {
+      "heading": "From Palawig to Santa Ana",
+      "body": "The area was known as Palawig, and settlers from Ilocos arrived in the 1890s, the same decade the Spanish finished the Cape Engaño Lighthouse on Palaui. The cape later gave its name to the Battle off Cape Engaño in October 1944, part of the Battle of Leyte Gulf, although the fighting took place some 320 km out to sea.\n\nA 1935 proposal for a separate town was suspended during World War II, and President Elpidio Quirino created Santa Ana by Executive Order No. 289 on October 21, 1949. Port Irene and the Cagayan Special Economic Zone are in Barangay Casambalangan, and the town counted 34,595 people in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/Santa_Ana,_Cagayan"
+    },
+    "getting_there": {
+      "intro": "Santa Ana is about 148 km from Tuguegarao, which has the nearest regular flights.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Tuguegarao",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Tuguegarao has regular flights from Manila. Continue north by van or bus."
+        },
+        {
+          "icon": "bus",
+          "title": "By van or bus from Tuguegarao",
+          "subtitle": "about 3 hours",
+          "detail": "Vans and buses run to Santa Ana during the day. The last trips leave in the late afternoon, and the last van back to Tuguegarao has been reported to leave around 1 p.m."
+        },
+        {
+          "icon": "boat",
+          "title": "By boat from San Vicente port",
+          "subtitle": "5 to 30 minutes",
+          "detail": "Charter a boat at the port for Palaui, Crocodile Island or Anguib, after registering. Combine stops in one trip if you plan the route ahead."
+        }
+      ],
+      "footer": "Tricycles run between the town center and San Vicente port."
+    },
+    "local_tip": "Stock up in Santa Ana before crossing: Anguib has no stores, Palaui has no electricity, and the island trails are hot and long.",
+    "faq": [
+      {
+        "question": "How do I get to Palaui Island?",
+        "answer": "Take a van or bus from Tuguegarao to Santa Ana (about 3 hours), a tricycle to San Vicente port, then a chartered boat after registering at the port."
+      },
+      {
+        "question": "Can I stay overnight on Palaui?",
+        "answer": "Yes, but only at Punta Verde, in a homestay or a tent. The island has no resorts and no electricity."
+      },
+      {
+        "question": "How long is the hike to the Cape Engaño Lighthouse?",
+        "answer": "From Punta Verde the trail takes two to four hours with a guide. Boats can also drop you at the cove below for a short, steep climb."
+      },
+      {
+        "question": "When is the best time to visit Santa Ana?",
+        "answer": "March to May, when it is driest and the sea is usually calm. The Viray Festival runs from May 26 to 30."
+      },
+      {
+        "question": "Is Anguib Beach on Palaui Island?",
+        "answer": "No, it is on the mainland coast of Santa Ana, about 25 minutes by boat from San Vicente port."
+      }
+    ],
+    "tags": ["Palaui Island", "Lighthouses", "White sand beaches", "Island hopping", "Snorkeling", "Camping"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Santa_Ana,_Cagayan",
+      "https://en.wikipedia.org/wiki/Palaui_Island_Protected_Landscape_and_Seascape",
+      "https://en.wikipedia.org/wiki/Cape_Enga%C3%B1o_Lighthouse",
+      "https://en.wikipedia.org/wiki/Cape_Enga%C3%B1o_(Luzon)",
+      "https://www.lakwatsero.com/destinations/travel-guide-palaui-island/",
+      "https://www.pinoyadventurista.com/2013/02/pristine-white-sand-beach-of-anguib-sta-ana-cagayan.html",
+      "https://www.pinasmuna.com/2012/01/santa-ana-crocodile-island.html",
+      "https://lakadpilipinas.com/2017/03/cagayan-food-trip.html"
+    ]
+  },
+  {
+    "psgc": "021524000",
+    "town": "Santa Praxedes",
+    "province": "Cagayan",
+    "thin": false,
+    "lede": "Santa Praxedes is Cagayan's smallest town by population, a green corner on the Ilocos Norte border beside Pagudpud. It is a town of waterfalls, led by Portabaga Falls, with rocky coves like Mingay and Kimmansir on its short coast.",
+    "summary": [
+      "Portabaga Falls, developed by the town as a park and resort with pools, is about 20 minutes by tricycle from Claveria's town center.",
+      "Other falls include Macatel Falls near Portabaga and the chain of 11 falls at Kimmatiguid in Barangay Salungsong, used for canyoneering.",
+      "Mingay Beach is a pair of coves reached by a downhill walk of about 40 minutes from the drop-off point, and visits are booked ahead.",
+      "The town counted 4,643 people in the 2024 census, the fewest of any town in Cagayan.",
+      "It borders Pagudpud, so you can come in from Laoag as easily as from Tuguegarao, which is more than 190 km away."
+    ],
+    "why": "Come for waterfalls and rocky coves at the far northwestern edge of Cagayan, an easy add-on to a Pagudpud or Claveria trip. Portabaga is set up for families, while Mingay and Kimmatiguid reward people who like a walk.",
+    "when": "March and April have the fewest rainy days in Cagayan and the easiest walks to Mingay. Avoid the typhoon months, roughly July to November, when trails get slippery and the coast road can be hit.",
+    "where_to_base": "Portabaga Falls has an inn run by the town, and there are homestays. Otherwise base in Claveria or Pagudpud and come for the day.",
+    "who": "Waterfall hunters, beach campers and road-trippers on the coastal road between Ilocos Norte and Cagayan.",
+    "spots": [
+      {
+        "name": "Portabaga Falls",
+        "type": "waterfall",
+        "desc": "A single-drop waterfall with catch pools below it, developed by the town into a park and resort with swimming pools for different ages and huts for rent.",
+        "tip": "It is about 20 minutes by tricycle from Claveria's town center, and Macatel Falls is close by for a second stop.",
+        "photo_query": "Portabaga Falls Santa Praxedes Cagayan"
+      },
+      {
+        "name": "Macatel Falls",
+        "type": "waterfall",
+        "desc": "A smaller waterfall among rice fields near Portabaga, partly tucked out of sight; you find it by following the sound of the water. It is quieter than Portabaga.",
+        "tip": "Ask in Barangay Macatel for someone to walk you to it.",
+        "photo_query": "Macatel Falls Santa Praxedes"
+      },
+      {
+        "name": "Mingay Beach",
+        "type": "beach",
+        "desc": "An off-grid stretch of coast split into a larger and a smaller cove, Mingay Dakkel and Mingay Bassit. The twin Bilbilagot Falls are a short forest walk away.",
+        "tip": "From the drop-off point at Sitio Mingay it is a downhill walk of about 40 minutes, and visits need advance booking with the town.",
+        "photo_query": "Mingay Beach Santa Praxedes Cagayan"
+      },
+      {
+        "name": "Kimmansir Beach",
+        "type": "beach",
+        "desc": "A white-rock beach near the Cagayan and Ilocos Norte boundary, close to the Mingay and Nanaplaan coves.",
+        "tip": "Wear reef shoes; this is a shore of white rocks and pebbles rather than sand.",
+        "photo_query": "Kimmansir Beach Santa Praxedes"
+      },
+      {
+        "name": "Kimmatiguid Falls",
+        "type": "waterfall",
+        "desc": "A series of 11 waterfalls in Barangay Salungsong, suited to canyoneering.",
+        "tip": "Go only with a local guide and proper gear, arranged through the municipal tourism office.",
+        "photo_query": "Kimmatiguid Falls Salungsong Santa Praxedes"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Gamet (seaweed)",
+        "desc": "A seaweed, also called nori, that grows on the town's rocky coast in the later months of the wet season and is gathered by locals."
+      }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "From Langangan to Santa Praxedes",
+      "body": "The town was once known as Capan-awan and Langangan and was part of Claveria until 1922. Its first settlers are said to have come from Ilocos Norte and Ilocos Sur, and a boundary dispute between Cagayan and Ilocos Norte in the early 1900s ended with the area staying in Cagayan.\n\nRepublic Act No. 4149 renamed the town Santa Praxedes in honor of the mother of Congressman Benjamin Ligot. With 10 barangays and 4,643 people in the 2024 census, it is the least populated town in the province.",
+      "source": "https://en.wikipedia.org/wiki/Santa_Praxedes,_Cagayan"
+    },
+    "getting_there": {
+      "intro": "Santa Praxedes is on the coastal road between Claveria and Pagudpud, about 192 km from Tuguegarao.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Laoag or Tuguegarao",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Laoag is the airport on the Ilocos Norte side, Tuguegarao on the Cagayan side. Continue by bus or van along the coast."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus or van to Claveria, then tricycle",
+          "subtitle": "about 20 minutes from Claveria to Portabaga",
+          "detail": "Ride to Claveria's town center and take a tricycle west to Portabaga Falls and the town proper."
+        }
+      ],
+      "footer": "Tricycles and hired vehicles are the way around. Mingay and the falls need a walk from the road."
+    },
+    "local_tip": "Book Mingay ahead through the municipal tourism office; it is an off-grid site, and visits are arranged in advance.",
+    "faq": [
+      {
+        "question": "What is Santa Praxedes, Cagayan known for?",
+        "answer": "Waterfalls, led by Portabaga Falls, plus Macatel and the 11 falls of Kimmatiguid, and remote coves such as Mingay and Kimmansir."
+      },
+      {
+        "question": "How do I get to Portabaga Falls?",
+        "answer": "Go to Claveria's town center and take a tricycle; the ride takes about 20 minutes."
+      },
+      {
+        "question": "Is Santa Praxedes near Pagudpud?",
+        "answer": "Yes, it borders Pagudpud in Ilocos Norte, so it fits easily into a Pagudpud trip."
+      },
+      {
+        "question": "Where can I stay in Santa Praxedes?",
+        "answer": "The town runs an inn at Portabaga Falls, and there are homestays. Claveria and Pagudpud have more choices."
+      }
+    ],
+    "tags": ["Waterfalls", "Coves", "Canyoneering", "Ilocos Norte border"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Santa_Praxedes,_Cagayan",
+      "https://triptheislands.com/?p=10787",
+      "https://alpha.pna.gov.ph/articles/1221724",
+      "https://www.vigattintourism.com/tourism/articles/Portabaga-Falls"
+    ]
+  },
+  {
+    "psgc": "021525000",
+    "town": "Santa Teresita",
+    "province": "Cagayan",
+    "thin": true,
+    "lede": "Santa Teresita is a small farming and fishing town on Cagayan's north coast, created in 1963 and known for its caves, Lake Bangalao and shrimp farms. Most visitors are cavers or guests of the Namunit Festival in March.",
+    "summary": [
+      "It was carved out of Buguey by Republic Act No. 3728 in 1963, with Barrio Namunit as its seat, and goes by the nickname Youngest Town of Cagayan.",
+      "Lake Bangalao, also written Banglau and formerly called Laguna de Cagayan, is a small lake used for boating and bird watching.",
+      "Cavers have explored the Bangalao, Tabaco, Karkarato, Maquera, Marciano and Sinangraban caves; Bangalao Cave is a 10-minute walk from the road.",
+      "The Namunit Festival in March has doubled as the National Ecotourism Festival, with boat races, eel catching and a carabao fashion show.",
+      "It is about 107 km from Tuguegarao, between Buguey and Gonzaga, and visitor services are limited."
+    ],
+    "why": "Go for caves and a quiet lake in a town few travelers stop at, ideally during the Namunit Festival. It sits on the coast road toward Gonzaga and Santa Ana, so it works as a stop on the way to Palaui.",
+    "when": "March is the month to go, for the Namunit Festival (held March 7 to 11 in 2018). March and April also have the fewest rainy days in Cagayan, which suits caving; stay out of caves in heavy rain.",
+    "where_to_base": "Base in Aparri or Santa Ana, which have more places to stay, and stop in Santa Teresita on the way between them.",
+    "who": "Cavers, birdwatchers and travelers who like small-town festivals.",
+    "spots": [
+      {
+        "name": "Lake Bangalao",
+        "type": "lake",
+        "desc": "A small lake of about 6 hectares, formerly called Laguna de Cagayan and also written Banglau. During the Namunit Festival it hosts boating and bird watching.",
+        "tip": "Ask the municipal tourism office about boats and the best time of day for birds.",
+        "photo_query": "Lake Bangalao Santa Teresita Cagayan"
+      },
+      {
+        "name": "Bangalao Cave",
+        "type": "cave",
+        "desc": "One of the caves that drew foreign and Filipino cavers to Santa Teresita, about a 10-minute walk from the road.",
+        "tip": "Go with a local guide arranged at the municipal hall, and bring a headlamp and shoes with good grip.",
+        "photo_query": "Bangalao Cave Santa Teresita Cagayan"
+      },
+      {
+        "name": "Tabaco, Karkarato and Sinangraban caves",
+        "type": "cave",
+        "desc": "Cave tours run during the Namunit Festival have covered the Tabaco, Karkarato, Maquera, Marciano and Sinangraban caves. The town credits visiting cavers with putting these caves on the map.",
+        "tip": "These are wild caves, not show caves; go only with guides arranged through the town.",
+        "photo_query": "Santa Teresita Cagayan caves"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Vannamei shrimp",
+        "desc": "Santa Teresita calls itself the Vannamei Capital of the Philippines, after the whiteleg shrimp farmed in the town."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Namunit Festival",
+        "when": "March (March 7 to 11 in 2018)",
+        "desc": "A week of events that in 2018 doubled as the 6th National Ecotourism Festival, with kayak and boat races, fishing, bird watching, eel catching, street dancing, cave tours and a carabao fashion show. Confirm each year's dates with the municipal hall."
+      }
+    ],
+    "history": {
+      "heading": "Cagayan's youngest town",
+      "body": "Santa Teresita was part of Buguey until Republic Act No. 3728, approved on June 22, 1963, created a new town from several of its barrios. Barrio Namunit was chosen as the seat, and the town's festival carries its name.\n\nSanta Teresita has 13 barangays and counted 19,476 people in the 2024 census. Shrimp farming and bakong, an aquatic plant whose leaf and fiber are made into handicrafts, are part of its economy, and its caves have drawn cavers from abroad.",
+      "source": "https://lawphil.net/statutes/repacts/ra1963/ra_3728_1963.html"
+    },
+    "getting_there": {
+      "intro": "Santa Teresita is on Cagayan's north coast between Buguey and Gonzaga, about 107 km from Tuguegarao.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Tuguegarao",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Tuguegarao has regular flights from Manila. Continue north by van or bus."
+        },
+        {
+          "icon": "bus",
+          "title": "By van from Tuguegarao",
+          "subtitle": "about 107 km",
+          "detail": "Take a van bound for Gonzaga or Santa Ana and ask to be dropped in Santa Teresita; confirm at the terminal that the trip passes through."
+        }
+      ],
+      "footer": "Tricycles serve the town. Cave guides and lake boats are arranged through the municipal hall."
+    },
+    "local_tip": "Look for handicrafts woven from bakong, an aquatic plant that grows thickly in the town; they pack flat and make a better pasalubong than shrimp.",
+    "faq": [
+      {
+        "question": "Is there a lake in Santa Teresita, Cagayan?",
+        "answer": "Yes, Lake Bangalao (also written Banglau), formerly called Laguna de Cagayan. It is small, about 6 hectares, and used for boating and bird watching."
+      },
+      {
+        "question": "Can I go caving in Santa Teresita?",
+        "answer": "Yes, with local guides arranged through the town. Bangalao Cave is the closest to the road, about a 10-minute walk."
+      },
+      {
+        "question": "When is the Namunit Festival?",
+        "answer": "In March; the 2018 edition ran from March 7 to 11. Check the current year's dates with the municipal hall."
+      },
+      {
+        "question": "How far is Santa Teresita from Tuguegarao?",
+        "answer": "About 107 km. It sits between Buguey and Gonzaga on the north coast."
+      }
+    ],
+    "tags": ["Caves", "Lake Bangalao", "Namunit Festival", "Shrimp", "Bird watching"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Santa_Teresita,_Cagayan",
+      "https://lawphil.net/statutes/repacts/ra1963/ra_3728_1963.html",
+      "https://www.philatlas.com/lists/physical/lakes-r02.html",
+      "https://ptvnews.ph/thousands-flock-cagayan-ahead-6th-natl-eco-tourism-fest/",
+      "https://visit.cagayan.gov.ph/?p=499"
+    ]
+  },
+  {
+    "psgc": "021526000",
+    "town": "Santo Niño",
+    "province": "Cagayan",
+    "thin": true,
+    "lede": "Santo Niño, still often called by its old name Faire, is a quiet farming town of Itawes and Ilocano heritage about 53 km from Tuguegarao. There is little organized tourism; visitors come for the January fiesta, the parish church and Caddud Falls.",
+    "summary": [
+      "The town has gone by Tabang, Cabarungan and Faire. It was named Faire in 1914 after Don Manuel Faire, an Ilocano settler who pushed for its creation.",
+      "A Spanish royal decree of November 27, 1897 established it as the town of Santo Niño.",
+      "The provincial tourism office points visitors to Caddud Falls, reported to be in Barangay Calassitan.",
+      "The Sagat Festival is the patronal fiesta on January 16.",
+      "The Basilica of Our Lady of Piat is about 14 km away, so the town pairs easily with a pilgrimage trip."
+    ],
+    "why": "Santo Niño suits travelers who want a quiet farm town near Piat, with a waterfall and a January fiesta. It works best as a short add-on to a Piat visit rather than a trip of its own.",
+    "when": "Mid-January for the Sagat Festival, or March and April, the months with the fewest rainy days in Cagayan, for Caddud Falls.",
+    "where_to_base": "Stay in Tuguegarao, about 53 km away, and visit Santo Niño and Piat on the same day.",
+    "who": "Pilgrims on the way to Piat, fiesta-goers and travelers looking for quiet countryside.",
+    "spots": [
+      {
+        "name": "Church of Santo Niño",
+        "type": "church",
+        "desc": "The town's parish church, a parish since 1890 and part of the Itawes vicariate of the Archdiocese of Tuguegarao. It is the center of the patronal fiesta in January.",
+        "tip": "Combine it with the Basilica of Our Lady of Piat, about 14 km away.",
+        "photo_query": "Santo Niño Church Faire Cagayan"
+      },
+      {
+        "name": "Caddud Falls",
+        "type": "waterfall",
+        "desc": "A waterfall the provincial tourism office lists for Santo Niño, reported to be in Barangay Calassitan. Little has been published about its height or the trail.",
+        "tip": "Ask at the municipal hall for directions and a local guide before heading out.",
+        "photo_query": "Caddud Falls Santo Niño Cagayan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pawa",
+        "desc": "Bite-sized steamed glutinous rice cakes filled with sweetened ground peanuts, a specialty of neighboring Piat.",
+        "where": "Stalls near the Basilica of Our Lady of Piat"
+      },
+      {
+        "name": "Ybanag longganisa",
+        "desc": "Cagayan's garlicky longganisa, made with carabeef or pork, sold at public markets around the province."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Sagat Festival",
+        "when": "January 16",
+        "desc": "The town's patronal fiesta, listed on the provincial tourism calendar. The program is not published online, so check with the municipal hall."
+      }
+    ],
+    "history": {
+      "heading": "Tabang, Cabarungan, Faire, Santo Niño",
+      "body": "The town has carried several names, among them Tabang, Cabarungan and Faire. Its parish dates from 1890, and a Spanish royal decree dated November 27, 1897 established it as the town of Santo Niño.\n\nIn 1914 the town was renamed Faire in honor of Don Manuel Faire, an Ilocano immigrant who had pushed for its creation, and the old name is still attached to it. It later returned to the name Santo Niño. The town has 31 barangays and counted 29,066 people in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/Santo_Ni%C3%B1o,_Cagayan"
+    },
+    "getting_there": {
+      "intro": "Santo Niño is about 53 km from Tuguegarao, in the farm country near Piat and Alcala.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Tuguegarao",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Tuguegarao has regular flights from Manila. Continue by road."
+        },
+        {
+          "icon": "car",
+          "title": "By van, jeepney or hired car from Tuguegarao",
+          "subtitle": "about 53 km",
+          "detail": "Ask at the Tuguegarao terminals for trips to Santo Niño (Faire), or hire a vehicle and combine the town with Piat."
+        }
+      ],
+      "footer": "Tricycles serve the town center and nearby barangays."
+    },
+    "local_tip": "Pair the town with the Basilica of Our Lady of Piat, 14 km away, and buy pawa near the basilica on the way.",
+    "faq": [
+      {
+        "question": "Is Santo Niño the same as Faire?",
+        "answer": "Yes. The town was named Faire in 1914 after Don Manuel Faire and later returned to the name Santo Niño, but the old name is still used alongside it."
+      },
+      {
+        "question": "What can I see in Santo Niño, Cagayan?",
+        "answer": "The parish church and Caddud Falls in Barangay Calassitan. Half a day is enough, best combined with Piat."
+      },
+      {
+        "question": "When is the Santo Niño town fiesta?",
+        "answer": "The Sagat Festival, the patronal fiesta, is on January 16."
+      },
+      {
+        "question": "How far is Santo Niño from Tuguegarao?",
+        "answer": "About 53 km by road."
+      }
+    ],
+    "tags": ["Countryside", "Waterfalls", "Fiesta", "Near Piat"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Santo_Ni%C3%B1o,_Cagayan",
+      "https://gcatholic.org/churches/asia-east/59697",
+      "https://visitcagayan.ph/?p=229",
+      "https://pia.gov.ph/features/2024/02/07/falls-in-love-with-cagayan",
+      "https://lakadpilipinas.com/2017/03/cagayan-food-trip.html"
+    ]
+  },
+  {
+    "psgc": "021527000",
+    "town": "Solana",
+    "province": "Cagayan",
+    "thin": true,
+    "lede": "Solana is Tuguegarao's neighbor across the Cagayan River, a farm and commuter town reached over the Buntun Bridge. Most travelers pass through on the highway, but its Awidon Mesa holds dozens of Paleolithic sites on the country's tentative UNESCO list.",
+    "summary": [
+      "Solana is about 11 km from Tuguegarao, across the Buntun Bridge, an easy side trip from the city.",
+      "It became a town separate from Tuguegarao on August 18, 1852, named after Governor General Juan Antonio de Urbiztondo, Marquis of La Solana.",
+      "The Awidon Mesa Formation has at least 68 Paleolithic sites, where stone tools and fossils of stegodons, elephants, rhinoceros and large tortoises were found. The sites are not set up for visitors.",
+      "The parish of St. Vincent Ferrer dates from 1855.",
+      "The town sits on the river plain, which usually floods in typhoon season."
+    ],
+    "why": "Solana is a short hop from Tuguegarao for the river view from the Buntun Bridge and an old parish town with a very long human story. It suits half a day, not a full trip.",
+    "when": "March and April have the fewest rainy days, though the valley is hot in April and May. Avoid typhoon season, when the river plain often floods.",
+    "where_to_base": "Stay in Tuguegarao and cross the bridge for a few hours.",
+    "who": "Travelers based in Tuguegarao with half a day to spare, and anyone interested in archaeology.",
+    "spots": [
+      {
+        "name": "Church of St. Vincent Ferrer",
+        "type": "church",
+        "desc": "Solana's parish church, a parish since 1855 in the Itawes vicariate of the Archdiocese of Tuguegarao. The town has both an old church and a newer one.",
+        "tip": "Ask locals to point you to the old church as well as the new one.",
+        "photo_query": "Solana Church Cagayan"
+      },
+      {
+        "name": "Buntun Bridge",
+        "type": "landmark",
+        "desc": "The bridge that carries the highway over the Cagayan River between Tuguegarao and Solana, opened in 1969 and more than a kilometer long. From the span you get a wide view of the country's longest river.",
+        "tip": "Come in the late afternoon for the light on the river, and keep to the side, since traffic on the bridge is heavy.",
+        "photo_query": "Buntun Bridge Cagayan River"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pancit batil patong",
+        "desc": "Cagayan's best-known noodle dish: miki with minced carabeef and a fried egg on top, with an egg-drop soup on the side. It comes from Tuguegarao, just across the bridge.",
+        "where": "Panciterias in Tuguegarao"
+      }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "Marague becomes Solana",
+      "body": "The area was part of Tuguegarao and was called Marague, after a rich widower named Francisco Marague. On August 18, 1852 it became a separate town, named for Governor General Juan Antonio de Urbiztondo, Marquis of La Solana, and the parish of St. Vincent Ferrer followed in 1855.\n\nLong before the Spanish, people lived on the Awidon Mesa, where at least 68 Paleolithic sites have yielded stone tools and the fossils of stegodons, elephants, rhinoceros and large tortoises. Today Solana has 38 barangays and counted 89,840 people in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/Solana,_Cagayan"
+    },
+    "getting_there": {
+      "intro": "Solana is about 11 km from Tuguegarao, across the Cagayan River on the Buntun Bridge.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Tuguegarao",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Tuguegarao has regular flights from Manila."
+        },
+        {
+          "icon": "car",
+          "title": "By jeepney, van or tricycle from Tuguegarao",
+          "subtitle": "about 11 km",
+          "detail": "The highway from Tuguegarao crosses the Buntun Bridge into Solana; a hired tricycle works well for a short visit."
+        }
+      ],
+      "footer": "Tricycles cover the town."
+    },
+    "local_tip": "Cross the Buntun Bridge late in the afternoon for the river view, then head back to Tuguegarao for pancit batil patong at dinner.",
+    "faq": [
+      {
+        "question": "How far is Solana from Tuguegarao?",
+        "answer": "About 11 km, across the Buntun Bridge over the Cagayan River."
+      },
+      {
+        "question": "What is there to see in Solana, Cagayan?",
+        "answer": "The parish church of St. Vincent Ferrer and the view of the Cagayan River from the Buntun Bridge. Half a day is enough."
+      },
+      {
+        "question": "What are the Awidon Mesa sites?",
+        "answer": "At least 68 Paleolithic sites in Solana with stone tools and fossils of extinct animals such as stegodons and rhinoceros. They are on the Philippines' tentative list for UNESCO World Heritage but are not set up for visitors."
+      }
+    ],
+    "tags": ["Cagayan River", "Buntun Bridge", "Archaeology", "Day trip from Tuguegarao"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Solana,_Cagayan",
+      "https://gcatholic.org/churches/asia-east/59696",
+      "https://outoftownblog.com/tuguegarao-tourist-spots/amp/"
+    ]
+  },
+  {
+    "psgc": "021528000",
+    "town": "Tuao",
+    "province": "Cagayan",
+    "thin": true,
+    "lede": "Tuao is an old river town in the valley between the Cordillera and the Sierra Madre, crossed by the Chico River, about 42 km from Tuguegarao. It rewards a slow walk past its ancestral houses and its church of the Holy Guardian Angels, a parish since the early 1600s.",
+    "summary": [
+      "The brick church, rectory and fort built by the Dominicans were destroyed by an earthquake on December 29, 1949; a newer church now serves the parish.",
+      "The provincial tourism office points visitors to the town's ancestral houses, among them the Mamba House, and to Lake Cassily.",
+      "During World War II, Tuao was the seat of Cagayan's resistance government until the Japanese took it in 1943.",
+      "The San Roque fiesta in mid-August includes street dancing for the Parabur Festival.",
+      "A 2014 visitor noted calesas as a common way to get around town."
+    ],
+    "why": "Tuao is for travelers who like old towns: a parish with roots in the 1600s, ancestral houses and a long Itawes history. It pairs well with Piat and Rizal on a day loop from Tuguegarao.",
+    "when": "Mid-August brings the San Roque fiesta and the Parabur Festival. March and April have the fewest rainy days, and the valley is hottest in April and May.",
+    "where_to_base": "Stay in Tuguegarao and visit for the day, combining Tuao with the Basilica of Our Lady of Piat.",
+    "who": "Heritage walkers, history buffs and pilgrims doing the Piat circuit.",
+    "spots": [
+      {
+        "name": "Church of the Holy Guardian Angels",
+        "type": "church",
+        "desc": "The parish of Tuao, whose patrons, the Holy Guardian Angels, were chosen by the Dominican Fr. Miguel de San Jacinto. The brick church, rectory and fort built by Fr. Gabriel Serrano were destroyed by an earthquake in 1949, and a newer church replaced them.",
+        "tip": "Visit outside mass times for a quiet look; the feast of the Holy Guardian Angels falls on October 2.",
+        "photo_query": "Holy Guardian Angels Church Tuao Cagayan"
+      },
+      {
+        "name": "Tuao ancestral houses",
+        "type": "heritage",
+        "desc": "Old family homes in Tuao, among them the Mamba House, recommended by the provincial tourism office and by heritage bloggers who walked the town.",
+        "tip": "Most are private homes, so admire them from the street unless the owners invite you in.",
+        "photo_query": "Tuao Cagayan ancestral house"
+      },
+      {
+        "name": "Lake Cassily",
+        "type": "lake",
+        "desc": "A lake in Tuao that appears in national lake lists and that the provincial tourism office recommends. Little has been published about it for visitors.",
+        "tip": "Ask at the municipal hall how to reach it and whether the road is passable.",
+        "photo_query": "Lake Cassily Tuao Cagayan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pawa",
+        "desc": "Bite-sized steamed glutinous rice cakes filled with sweetened ground peanuts, a specialty of nearby Piat.",
+        "where": "Stalls near the Basilica of Our Lady of Piat"
+      },
+      {
+        "name": "Pancit batil patong",
+        "desc": "Cagayan's signature noodles from Tuguegarao, about 42 km away: miki with minced carabeef, an egg on top and an egg-drop soup on the side.",
+        "where": "Panciterias in Tuguegarao"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "San Roque Fiesta and Parabur Festival",
+        "when": "Mid-August, around August 19",
+        "desc": "A week-long patronal fiesta for San Roque with masses, novenas, an agro-industrial fair and street dancing for the Parabur Festival. In 2023 it opened on August 13 with a mass and tree planting; confirm the dates with the municipal hall."
+      }
+    ],
+    "history": {
+      "heading": "A Dominican mission and a wartime capital",
+      "body": "Civil authorities founded Tuao in 1604, and the Church formally accepted it in 1612. Dominican missionaries served there, among them Fr. Francisco Capillas, who later became the first martyr in China, and in 1718 residents rose against Spanish abuses under Luis Magtangaga and Tomas Sinaguinga.\n\nDuring World War II, Tuao was the seat of the provincial resistance government under Governor Marcelo Adduru until the Japanese captured it in 1943, and the American guerrilla leader Donald Blackburn used it as his headquarters. An earthquake on December 29, 1949 destroyed the old brick church, rectory and fort. The town has 32 barangays and counted 66,147 people in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/Tuao"
+    },
+    "getting_there": {
+      "intro": "Tuao is about 42 km by road from Tuguegarao, which has the nearest airport.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Tuguegarao",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Tuguegarao has regular flights from Manila. Continue by road."
+        },
+        {
+          "icon": "car",
+          "title": "By van, jeepney or hired car from Tuguegarao",
+          "subtitle": "about 42 km",
+          "detail": "Ask at the Tuguegarao terminals for trips to Tuao, or hire a vehicle for a loop that includes Piat and Rizal."
+        }
+      ],
+      "footer": "Tricycles serve the town, and calesas have been seen in the town center."
+    },
+    "local_tip": "Tuao, the Basilica of Piat and Malaueg Church in Rizal make a good one-day heritage loop by hired vehicle from Tuguegarao; start early to beat the valley heat.",
+    "faq": [
+      {
+        "question": "What can I see in Tuao, Cagayan?",
+        "answer": "The Church of the Holy Guardian Angels, ancestral houses such as the Mamba House, and Lake Cassily. A few hours is enough for the town center."
+      },
+      {
+        "question": "How far is Tuao from Tuguegarao?",
+        "answer": "About 42 km by road. It is an easy day trip, often combined with Piat."
+      },
+      {
+        "question": "When is the Tuao town fiesta?",
+        "answer": "The San Roque fiesta with the Parabur Festival runs for about a week in mid-August, around August 19."
+      },
+      {
+        "question": "Why is Tuao important in Cagayan history?",
+        "answer": "It is one of the early Dominican missions, the site of a 1718 revolt, and the seat of Cagayan's resistance government during World War II until 1943."
+      }
+    ],
+    "tags": ["Heritage town", "Churches", "Ancestral houses", "Itawes culture", "Chico River"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tuao",
+      "https://gcatholic.org/churches/asia-east/59698",
+      "https://visit.cagayan.gov.ph/?p=810",
+      "https://sanjosenyonggala.blogspot.com/2014/09/malaueg-tuao-and-piat-itawes-towns.html",
+      "https://www.filipinaslibrary.org.ph/biblio/6754",
+      "https://www.philatlas.com/lists/physical/lakes-r02.html",
+      "https://visitcagayan.ph/events/san-roque-patronal-fiesta"
+    ]
+  },
+  {
+    "psgc": "021529000",
+    "town": "Tuguegarao",
+    "province": "Cagayan",
+    "thin": false,
+    "lede": "Tuguegarao is the capital of Cagayan and the gateway to the province through its airport, a valley city on the Cagayan River. It is the base for Callao Cave and the Basilica of Piat, and the home of pancit batil patong.",
+    "summary": [
+      "Flights from Manila take about an hour; buses take about 10 hours or more.",
+      "The St. Peter Metropolitan Cathedral, built from 1761 to 1768 with bricks from the city's own kiln, is the biggest Spanish colonial church in the Cagayan Valley.",
+      "Pancit batil patong, noodles with carabeef and an egg on top and an egg-drop soup on the side, is the dish to order, and panciterias all over the city serve it.",
+      "The Pavvurulun Afi Festival fills much of August, around the August 16 feast of San Jacinto.",
+      "Tuguegarao holds the country's highest recorded temperature, 42.2 °C, set on May 11, 1969."
+    ],
+    "why": "Most Cagayan trips start here, and the city deserves a day of its own: an 18th-century brick cathedral, the provincial museum, sunset on the Buntun Bridge and a plate of pancit batil patong at night. Callao Cave is only about 24 km away.",
+    "when": "December to May is the dry season, but April and May are very hot, so do outdoor sightseeing early in the day. Come in August for the Pavvurulun Afi Festival, and watch typhoon forecasts from July to November.",
+    "where_to_base": "Stay in or near the city center, close to the cathedral and the panciterias; tricycles get you to the airport and the bus and van terminals.",
+    "who": "Every Cagayan traveler passes through; it suits food lovers, church and history fans, and anyone using it as a base for day trips.",
+    "spots": [
+      {
+        "name": "St. Peter Metropolitan Cathedral",
+        "type": "church",
+        "desc": "The seat of the Archdiocese of Tuguegarao, built from 1761 to 1768 and counted as the biggest Spanish colonial church in the Cagayan Valley. Its brick facade has a deep oculus and molded symbols such as roosters, papal tiaras and keys, with a five-storey bell tower beside it; it was rebuilt after heavy damage in World War II.",
+        "tip": "Look closely at the facade bricks for the molded symbols, and read the 1982 historical marker.",
+        "photo_query": "Tuguegarao Cathedral St. Peter Metropolitan Cathedral"
+      },
+      {
+        "name": "Ermita de San Jacinto",
+        "type": "heritage",
+        "desc": "A small Spanish-era brick chapel dedicated to San Jacinto, the city's patron, whose brickwork echoes the cathedral's. It came through World War II largely intact and keeps an old wooden altarpiece.",
+        "tip": "Visit in August, when the city honors San Jacinto with the Pavvurulun Afi Festival.",
+        "photo_query": "San Jacinto Chapel Tuguegarao"
+      },
+      {
+        "name": "Tuguegarao Horno Ruins",
+        "type": "heritage",
+        "desc": "The ruins of a Spanish-era brick kiln, one of three in the city, that baked bricks for colonial churches in Cagayan and southern Isabela, the cathedral among them. Accounts say people lined up and passed the bricks hand to hand from the kiln to the church site.",
+        "tip": "Ask a tricycle driver to take you to the horno, and go in the late afternoon when the heat eases.",
+        "photo_query": "Tuguegarao horno ruins"
+      },
+      {
+        "name": "Cagayan Museum and Historical Research Center",
+        "type": "museum",
+        "desc": "The provincial museum, opened in 1973, with prehistoric artifacts and fossils, ethnographic and church pieces, Spanish-era archives and material on the discovery of Callao Man. The original Callao Man fossil is with the National Museum in Manila; the museum shows a replica.",
+        "tip": "It reopened in 2023 and opens on weekdays; check the hours before you go.",
+        "photo_query": "Cagayan Museum Tuguegarao"
+      },
+      {
+        "name": "Buntun Bridge",
+        "type": "landmark",
+        "desc": "The long bridge over the Cagayan River linking Tuguegarao and Solana, opened in 1969 and often described as one of the longest river bridges in the country. People come in the late afternoon for the river view and the sunset.",
+        "tip": "Go before sunset and stay to the side; traffic on the bridge is heavy at rush hour.",
+        "photo_query": "Buntun Bridge Tuguegarao"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pancit batil patong",
+        "desc": "The city's signature: stir-fried miki with minced carabeef, vegetables and crunchy carajay, an egg on top (the patong) and an egg-drop soup on the side (the batil), with chopped onions. It grew from 1970s carinderia fare into the dish that put Tuguegarao on the map.",
+        "where": "Panciterias around the city, such as Jomar's on Luna Street, Eva's and Criselda's"
+      },
+      {
+        "name": "Tuguegarao longganisa",
+        "desc": "The Ybanag longganisa: a salty, garlicky sausage made with pork or carabeef, a favorite pasalubong.",
+        "where": "Public market and pasalubong shops"
+      },
+      {
+        "name": "Chicharabao",
+        "desc": "Crackling made from carabao skin instead of pork, lighter than regular chicharon and sold in garlic, onion and vinegar, and spicy flavors.",
+        "where": "Pasalubong shops in the city"
+      },
+      {
+        "name": "Sinanta",
+        "desc": "An Ybanag noodle soup of miki and bihon with chicken and river clams in an annatto-colored broth, once kept for blessings and special occasions.",
+        "where": "Local restaurants such as Lokal near the airport"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Pavvurulun Afi Festival",
+        "when": "August, for about a week around the August 16 feast of San Jacinto",
+        "desc": "The city festival for its patron San Jacinto de Polonia, with torch-lit parades, street dancing, concerts and a pancit festival built around pancit batil patong. Pavvurulun means fellowship and afi means fire in Ibanag, and officials tie the fire to the city's name."
+      }
+    ],
+    "history": {
+      "heading": "A 1604 mission that became the valley's biggest city",
+      "body": "Tuguegarao began on May 9, 1604, as a Dominican mission-pueblo under Fray Tomas Villa, who put up a temporary church for Saints Peter and Paul. The present cathedral was built from 1761 to 1768 with bricks baked in the city's horno, and Bishop Constance Jurgens rebuilt it after heavy damage in World War II.\n\nTuguegarao became a city after a plebiscite on December 18, 1999. It counted 167,297 people in the 2024 census, the most of any city in Cagayan and the Cagayan Valley, and it still holds the country's highest recorded temperature, 42.2 °C, from May 11, 1969.",
+      "source": "https://en.wikipedia.org/wiki/Tuguegarao"
+    },
+    "getting_there": {
+      "intro": "Tuguegarao is about 486 km north of Manila and has the province's main airport.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "By plane from Manila",
+          "subtitle": "about 1 hour",
+          "detail": "Cebu Pacific and PAL Express fly from Manila to Tuguegarao Airport."
+        },
+        {
+          "icon": "bus",
+          "title": "Overnight bus from Manila",
+          "subtitle": "about 10 to 12 hours",
+          "detail": "Victory Liner, Florida and other northern Luzon lines run daily trips. Book a seat ahead for the evening departures."
+        }
+      ],
+      "footer": "Tricycles are the way around the city. Vans and buses from the terminals go to Santa Ana, Aparri, Claveria and the Itawes towns, and Callao Cave in Peñablanca is about 24 km away."
+    },
+    "local_tip": "From March to May, do your walking before 10 in the morning and save the afternoon for the museum; this is the city with the national heat record.",
+    "faq": [
+      {
+        "question": "What is Tuguegarao known for?",
+        "answer": "Pancit batil patong, the St. Peter Metropolitan Cathedral and its summer heat. It is also the gateway to Callao Cave and the rest of Cagayan."
+      },
+      {
+        "question": "How far is Callao Cave from Tuguegarao?",
+        "answer": "About 24 km, in Peñablanca. Jeepneys and tricycles go there, and the cave entrance is up 184 steps."
+      },
+      {
+        "question": "Where can I eat pancit batil patong in Tuguegarao?",
+        "answer": "Panciterias all over the city serve it; locals often name Jomar's on Luna Street, Eva's and Criselda's. Every resident has a favorite."
+      },
+      {
+        "question": "When is the Pavvurulun Afi Festival?",
+        "answer": "In August, for about a week around the August 16 feast of San Jacinto. Exact dates change each year."
+      },
+      {
+        "question": "How do I get to Tuguegarao from Manila?",
+        "answer": "Fly in about an hour, or take an overnight bus of about 10 to 12 hours."
+      }
+    ],
+    "tags": ["Pancit batil patong", "Churches", "Cagayan River", "Food trip", "Gateway city"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tuguegarao",
+      "https://en.wikipedia.org/wiki/Tuguegarao_Cathedral",
+      "https://outoftownblog.com/tuguegarao-tourist-spots/amp/",
+      "https://tribune.net.ph/2025/08/26/flavors-of-cagayan-tuguegaraos-beloved-tables-timeless-recipes",
+      "https://lakadpilipinas.com/2017/03/cagayan-food-trip.html",
+      "https://mirror.pia.gov.ph/features/2023/07/21/pansit-batil-patung-remembering-how-it-all-began",
+      "https://mirror.pia.gov.ph/news/2023/06/26/cagayan-museum-reopens-to-public",
+      "https://manilatimes.net/2023/08/10/regions/pavvurulun-afi-festival-kicks-off-in-tuguegarao/1904648",
+      "https://www.rappler.com/life-and-style/travel/142943-tuguegarao-city-fire-afi-festival-photos/"
+    ]
+  },
+  {
+    "type": "province",
+    "province": "Cagayan",
+    "lede": "Cagayan covers the northeastern tip of Luzon, from the Cagayan River valley and the Sierra Madre to the north coast and the Babuyan Islands. Fly into Tuguegarao for Callao Cave and the Basilica of Piat, then head north to Santa Ana for Palaui Island and the Cape Engaño Lighthouse.",
+    "summary": [
+      "Tuguegarao, the capital, has the airport and is the base for Callao Cave in Peñablanca (about 24 km) and the Basilica of Our Lady of Piat (about 41 km).",
+      "Santa Ana, about 3 hours north by van, is the jump-off for Palaui Island, the Cape Engaño Lighthouse, Crocodile Island and Anguib Beach.",
+      "The Cagayan River, the longest in the country, runs the length of the valley and reaches the sea at Aparri.",
+      "The Babuyan Islands belong to Calayan, reached only by a long boat ride from Claveria or Aparri; leave spare days for the weather.",
+      "Typhoons and river floods can close roads and cancel boats, so check PAGASA advisories before long drives and crossings."
+    ],
+    "why": "Cagayan pairs very old history with a wild coast: a cave where remains of a new human species at least 67,000 years old were found, Spanish brick churches along the river, and a protected island with a 19th-century lighthouse. The food, from pancit batil patong to Santa Ana seafood, is its own reason to go.",
+    "when": "March and April have the fewest rainy days, the best time for the Palaui boats and the long drives north, but Tuguegarao is at its hottest in April and May. Typhoons cross northern Luzon most often from about July to September, and late storms still come (Marce made landfall in Cagayan on November 7, 2024). For festivals, Piat celebrates its Virgin on July 1 and 2, and Tuguegarao holds the Pavvurulun Afi Festival in August.",
+    "where_to_base": "Base in Tuguegarao for Callao Cave, Piat and the old Itawes towns such as Tuao and Rizal, then move to Santa Ana for Palaui and Anguib. Aparri or Claveria are the bases for the north coast and the Calayan boats.",
+    "who": "Road-trippers, beach and island travelers, cavers, pilgrims, food lovers and history fans who don't mind long distances.",
+    "history": {
+      "heading": "A Spanish province since 1583",
+      "body": "People lived in the valley long before the Spanish. Fossils of Homo luzonensis from Callao Cave are at least 67,000 years old, and the Awidon Mesa in Solana holds dozens of Paleolithic sites with stone tools and the bones of stegodons and rhinoceros. Captain Juan Pablo Carreon arrived in 1581, and a royal decree in 1583 organized northeastern Luzon as La Provincia de Cagayán, with Nueva Segovia, now Lal-lo, as its capital and the seat of a diocese.\n\nDominican friars built missions along the river, among them Tuguegarao in 1604, the same year they brought the image of Our Lady of Piat from Macau. Tuguegarao is now the capital, and the yearly Aggao Nac Cagayan celebrations mark the founding of the civil government in 1583.",
+      "source": "https://en.wikipedia.org/wiki/Cagayan"
+    },
+    "getting_there": {
+      "intro": "Tuguegarao is the gateway, with flights from Manila. Laoag in Ilocos Norte is an option for the northwest corner around Santa Praxedes and Claveria.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "By plane to Tuguegarao",
+          "subtitle": "about 1 hour from Manila",
+          "detail": "Cebu Pacific and PAL Express fly from Manila. Continue by van or bus to the rest of the province."
+        },
+        {
+          "icon": "bus",
+          "title": "Overnight bus from Manila",
+          "subtitle": "about 10 to 12 hours to Tuguegarao",
+          "detail": "Victory Liner, Florida and other northern Luzon lines run daily trips to Tuguegarao, and some go on to Aparri and the north coast."
+        },
+        {
+          "icon": "boat",
+          "title": "By boat to Calayan and the Babuyan Islands",
+          "subtitle": "about 3.5 to 7 hours from Claveria",
+          "detail": "Boats leave Claveria's Taggat port, or Aparri, in the morning and only in good weather."
+        }
+      ],
+      "footer": "Vans and buses link Tuguegarao with Santa Ana (about 3 hours), Aparri (about 2.5 to 3 hours) and the Itawes towns. Tricycles cover each town, and boats for Palaui leave San Vicente port in Santa Ana."
+    },
+    "local_tip": "Start early everywhere: the valley heat builds by midday, and the last vans out of the far towns, Santa Ana included, leave in the early afternoon.",
+    "faq": [
+      {
+        "question": "How many days do I need for Cagayan?",
+        "answer": "Five to seven days covers Tuguegarao, Callao Cave, Piat and two nights in Santa Ana for Palaui. Add three or four days, with a weather buffer, for Calayan and the Babuyan Islands."
+      },
+      {
+        "question": "Where should I stay in Cagayan?",
+        "answer": "Tuguegarao for Callao Cave, Piat and the valley towns, Santa Ana for Palaui and Anguib, and Aparri or Claveria for the north coast and the boats to Calayan."
+      },
+      {
+        "question": "How do I get to Palaui Island?",
+        "answer": "Take a van or bus from Tuguegarao to Santa Ana (about 3 hours), a tricycle to San Vicente port, then a chartered boat after registering at the port."
+      },
+      {
+        "question": "When is the best time to visit Cagayan?",
+        "answer": "March and April, the months with the fewest rainy days, though Tuguegarao is very hot then. Avoid the typhoon months, roughly July to November, especially for boat trips."
+      },
+      {
+        "question": "How far is Callao Cave from Tuguegarao?",
+        "answer": "About 24 km, in Peñablanca. The entrance is up 184 steps, and the first of its seven chambers holds a chapel."
+      }
+    ],
+    "tags": ["Palaui Island", "Callao Cave", "Basilica of Piat", "Cagayan River", "Babuyan Islands", "Pancit batil patong"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cagayan",
+      "https://en.wikipedia.org/wiki/Callao_Cave",
+      "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Piat",
+      "https://en.wikipedia.org/wiki/Palaui_Island_Protected_Landscape_and_Seascape",
+      "https://en.wikipedia.org/wiki/Cape_Enga%C3%B1o_Lighthouse",
+      "https://en.wikipedia.org/wiki/Tuguegarao",
+      "https://www.lakwatsero.com/destinations/travel-guide-palaui-island/",
+      "https://blog.wego.com/philippines-typhoon-season/",
+      "https://newsinfo.inquirer.net/2005637/cagayans-agri-damage-from-4-typhoons-reaches-p1-4-b"
+    ]
+  }
+]
