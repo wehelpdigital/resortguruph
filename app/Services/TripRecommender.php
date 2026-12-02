@@ -81,12 +81,12 @@ class TripRecommender
      */
     public function candidates(string $prov): array
     {
-        return Cache::remember('trip_cands_v6_' . md5($prov), 600, fn () => $this->buildCandidates($prov));
+        return Cache::remember('trip_cands_v7_' . md5($prov), 600, fn () => $this->buildCandidates($prov));
     }
 
     private function buildCandidates(string $prov): array
     {
-        $out = []; $seen = []; $byTown = []; $seenImg = [];
+        $out = []; $seen = []; $byTown = []; $seenImg = []; $seenLl = [];
         $rows = DB::table('rg_tourist_spots as s')->join('rg_media as m', 'm.id', '=', 's.media_id')
             ->leftJoin('rg_seo_pages as p', 'p.keyword_id', '=', 's.keyword_id')->leftJoin('rg_keywords as k', 'k.id', '=', 's.keyword_id')
             ->where('s.status', 'published')
@@ -106,6 +106,12 @@ class TripRecommender
             // the same place in the older library and in a town guide shows once (the town guide's)
             $nk = self::canon($name);
             if (isset($seen[$nk]) && ($s->notes !== 'town-research' || $seen[$nk] === ($g['k'] ?? ''))) continue;
+            // one place listed by two neighbouring towns (Masungi Georeserve from Tanay and from Baras); a common
+            // name ("Rizal Monument", "San Isidro Parish Church") in another town is another place
+            if (isset($seen[$nk], $seenLl[$nk]) && !preg_match(self::COMMON_NAME, $nk) && TravelGeo::km($seenLl[$nk], $g['ll']) < 30) {
+                self::$dropped[] = $name . ' @ ' . ($g['town'] ?? '') . ' (listed by another town)';
+                continue;
+            }
             // "Hidden Beach and Secret Lagoon (Tour C)" when "Hidden Beach" is already in: one card
             foreach (array_keys($seen) as $sk) {
                 $sk = (string) $sk;
@@ -123,6 +129,7 @@ class TripRecommender
             $sig = self::sig($name, (string) ($g['town'] ?? ''), $prov);
             if ($tk !== '' && self::sameAs($sig, $type, $byTown[$tk] ?? [])) { self::$dropped[] = $name . ' @ ' . ($g['town'] ?? ''); continue; }
             $seen[$nk] = $g['k'] ?? '';
+            $seenLl[$nk] = $g['ll'];
             if ($tk !== '') $byTown[$tk][] = ['sig' => $sig, 'type' => $type];
             $seenImg[$src] = true;
             $out[] = [
@@ -208,6 +215,9 @@ class TripRecommender
 
     /** Names left out as the same place as one already kept (for checking the dedupe). */
     public static array $dropped = [];
+
+    /** Names many towns have, so the same name in another town is another place. */
+    private const COMMON_NAME = '~\b(church|parish|cathedral|chapel|shrine|plaza|hall|capitol|market|palengke|monument|school|park|museum|port|pier|wharf|bridge|cemetery|boulevard|baywalk|public|municipal|town|poblacion)\b~';
 
     /** Words that do not tell two places apart (kept out of a name's signature). */
     private const SIG_SKIP = ['the', 'of', 'and', 'de', 'del', 'dela', 'la', 'las', 'los', 'el', 'ng', 'sa', 'san', 'santa', 'santo', 'sto', 'sta', 'st', 'saint',
