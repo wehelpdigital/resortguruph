@@ -761,6 +761,14 @@
         var ox = (W - (maxx - minx) * sc) / 2, oy = (H - (maxy - miny) * sc) / 2;
         return function (p) { return [ox + (p.ll[1] * kx - minx) * sc, oy + (-p.ll[0] - miny) * sc]; };
     }
+    // the road between two stops, drawn from pin to pin through the projected road shape
+    function roadPath(a, b, line, P) {
+        var pts = [a], last = a, len = 0;
+        line.forEach(function (ll) { var q = P({ ll: ll }); if (Math.abs(q[0] - last[0]) + Math.abs(q[1] - last[1]) >= 1.2) { len += Math.abs(q[0] - last[0]) + Math.abs(q[1] - last[1]); pts.push(q); last = q; } });
+        pts.push(b);
+        if (len < 8) return null; // the road is too short to show at this zoom: the curve reads better
+        return 'M' + pts.map(function (p) { return p[0].toFixed(1) + ' ' + p[1].toFixed(1); }).join(' L');
+    }
     function curve(a, b, n) {
         var dx = b[0] - a[0], dy = b[1] - a[1], len = Math.sqrt(dx * dx + dy * dy) || 1, bend = Math.min(60, len * .16) * (n % 2 ? 1 : -1);
         var cx = (a[0] + b[0]) / 2 - dy / len * bend, cy = (a[1] + b[1]) / 2 + dx / len * bend;
@@ -797,7 +805,8 @@
         var gRoads = el('g', {}, svg), gProg = el('g', {}, svg), gArrows = el('g', {}, svg), gPins = el('g', {}, svg), gLabels = el('g', {}, svg), gVeh = el('g', {}, svg);
         var drawn = [];
         segs.forEach(function (s, n) {
-            var a = L.pos[s.fromId], b = L.pos[s.toId], d = curve(a, b, n), col = COLORS[s.day % COLORS.length], sea = s.mode === 'boat' || s.mode === 'flight';
+            var a = L.pos[s.fromId], b = L.pos[s.toId], col = COLORS[s.day % COLORS.length], sea = s.mode === 'boat' || s.mode === 'flight';
+            var d = (!sea && opt.roads && opt.roads[n]) ? (roadPath(a, b, opt.roads[n], P) || curve(a, b, n)) : curve(a, b, n);
             if (sea) el('path', { d: d, 'class': 'rd-sea' }, gRoads);
             else { el('path', { d: d, 'class': 'rd-road', style: mini ? 'stroke-width:7' : '' }, gRoads); if (!mini) el('path', { d: d, 'class': 'rd-dash' }, gRoads); }
             var prog = el('path', { d: d, 'class': 'rd-prog', stroke: col, style: (mini ? 'stroke-width:3.5;' : '') + (s.home ? 'stroke-dasharray:2 8;opacity:.6;' : '') }, gProg);
@@ -985,15 +994,52 @@
         var cx = (minx + maxx) / 2, cy = (miny + maxy) / 2, k = Math.pow(2, z);
         return { z: z, c: unmerc(cx, cy), P: function (p) { var m = merc(p.ll); return [(m[0] - cx) * k + W / 2, (m[1] - cy) * k + H / 2]; } };
     }
+    // road shapes for the animated map: one request per run of road legs (a day's stops in order), cached
+    // here and on the server; anything that fails falls back to the sketch's curves
+    var ROADS = {};
+    function roadsFor(segs) {
+        var runs = [], at = [], cur = null;
+        segs.forEach(function (s, n) {
+            if (s.mode === 'boat' || s.mode === 'flight') { cur = null; return; }
+            if (!cur || cur.day !== s.day || cur.last !== n - 1) { cur = { day: s.day, pts: [s.from.ll], last: n }; runs.push(cur); }
+            cur.pts.push(s.to.ll); cur.last = n;
+            at[n] = [runs.length - 1, cur.pts.length - 2];
+        });
+        if (!runs.length || !root.dataset.roads) return Promise.resolve([]);
+        var body = runs.map(function (r) { return r.pts.map(function (p) { return [+(+p[0]).toFixed(5), +(+p[1]).toFixed(5)]; }); });
+        var key = JSON.stringify(body);
+        var done = function (res) { return segs.map(function (s, n) { var a = at[n], legs = a && res[a[0]]; return legs && legs[a[1]] ? legs[a[1]] : null; }); };
+        if (ROADS[key]) return Promise.resolve(done(ROADS[key]));
+        var call = fetch(root.dataset.roads, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json', 'X-CSRF-TOKEN': csrf }, body: JSON.stringify({ runs: body }) })
+            .then(function (r) { if (!r.ok) throw new Error('roads'); return r.json(); })
+            .then(function (d) { ROADS[key] = d.runs || []; return done(ROADS[key]); });
+        var late = new Promise(function (ok) { setTimeout(function () { ok(null); }, 9000); });
+        return Promise.race([call, late]).then(function (r) { return r || []; }, function () { return []; });
+    }
     function play() {
-        var token = ++playToken, box = $('[data-p-gm]'), svg = $('[data-p-map]');
+        var token = ++playToken, box = $('[data-p-gm]'), svg = $('[data-p-map]'), wait = $('[data-p-wait]');
+        var segs0 = segments();
+        wait.textContent = 'Finding the roads…'; wait.hidden = reduce;
+        roadsFor(segs0).then(function (roads) {
+            if (token !== playToken) return;
+            wait.hidden = true; wait.textContent = 'Loading Google Maps…';
+            playOn(token, box, svg, segs0, roads);
+        });
+    }
+    function playOn(token, box, svg, segs0, roads) {
         var W = Math.round(box.clientWidth) || 1000, H = Math.round(box.clientHeight) || 620;
-        var segs0 = segments(), v = fitView([R.start].concat(segs0.map(function (s) { return s.to; })), W, H);
+        var fitPts = [R.start].concat(segs0.map(function (s) { return s.to; }));
+        roads.forEach(function (line) { if (line) for (var j = 0; j < line.length; j += 12) fitPts.push({ ll: line[j] }); });
+        var v = fitView(fitPts, W, H);
         var base = $('[data-p-base]'), src = 'https://maps.google.com/maps?ll=' + v.c[0].toFixed(6) + ',' + v.c[1].toFixed(6) + '&z=' + v.z + '&t=m&hl=en&output=embed';
         if (base.getAttribute('src') !== src) base.src = src;
         svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
         PLAYED = W + 'x' + H;
-        MAP = drawMap(svg, { w: W, h: H, animate: !reduce, P: v.P });
+        var onRoads = roads.some(function (l) { return !!l; });
+        setNote(onRoads
+            ? 'Your route on Google Maps, stop by stop along the roads (road shapes from OpenStreetMap). For turn-by-turn directions, open Road directions. Times are estimates.'
+            : 'Your route on Google Maps, stop by stop. The lines join your stops in order; for the actual roads, open Road directions. Times are estimates.');
+        MAP = drawMap(svg, { w: W, h: H, animate: !reduce, P: v.P, roads: roads });
         if (!MAP || reduce) return;
         var segs = MAP.drawn, i = 0, veh = null, vehKind = '';
         $$('[data-seg-row]').forEach(function (r) { r.classList.remove('is-now'); });

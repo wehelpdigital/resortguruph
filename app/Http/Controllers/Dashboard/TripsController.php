@@ -202,6 +202,13 @@ class TripsController extends Controller
         return response()->json($rec->fit($d['prov'], $d['base'] ?? null, $d['days'], $d['pace'] ?? 'balanced', $d['keys'] ?? [], $d['visits'] ?? []));
     }
 
+    /** Road shapes for the preview's animated map (runs of [lat, lng] points, one line per leg). */
+    public function roads(Request $request, \App\Services\RoadRoutes $roads)
+    {
+        $d = $request->validate(['runs' => 'required|array|max:40', 'runs.*' => 'array|min:2|max:25', 'runs.*.*' => 'array|size:2', 'runs.*.*.*' => 'numeric|between:-180,180']);
+        return response()->json(['runs' => $roads->lines($d['runs'])]);
+    }
+
     /** Create the trip from the builder: the chosen places, arranged into days. */
     public function storePlan(Request $request, TripRecommender $rec, TravelGeo $geo)
     {

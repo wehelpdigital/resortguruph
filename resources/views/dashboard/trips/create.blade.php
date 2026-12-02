@@ -32,7 +32,8 @@
      data-recommend="{{ route('dashboard.trips.plan.recommend') }}"
      data-fit="{{ route('dashboard.trips.plan.fit') }}"
      data-store="{{ route('dashboard.trips.plan.store') }}"
-     data-gmaps-key="{{ config('services.google_maps.key') }}">
+     data-gmaps-key="{{ config('services.google_maps.key') }}"
+     data-roads="{{ route('dashboard.trips.plan.roads') }}">
 
     {{-- progress --}}
     <nav class="tw-progress" aria-label="Trip builder steps">

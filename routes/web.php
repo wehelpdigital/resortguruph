@@ -114,6 +114,7 @@ Route::middleware('auth')->prefix('dashboard')->name('dashboard.')->group(functi
     Route::get('/trips-plan/recommend', [\App\Http\Controllers\Dashboard\TripsController::class, 'recommend'])->middleware('throttle:120,1')->name('trips.plan.recommend');
     Route::post('/trips-plan/fit', [\App\Http\Controllers\Dashboard\TripsController::class, 'fit'])->middleware('throttle:240,1')->name('trips.plan.fit');
     Route::post('/trips-plan', [\App\Http\Controllers\Dashboard\TripsController::class, 'storePlan'])->middleware('throttle:20,1')->name('trips.plan.store');
+    Route::post('/trips-plan/roads', [\App\Http\Controllers\Dashboard\TripsController::class, 'roads'])->middleware('throttle:40,1')->name('trips.plan.roads');
     Route::get('/trips-search', [\App\Http\Controllers\Dashboard\TripsController::class, 'search'])->name('trips.search');
     Route::get('/trips-mine', [\App\Http\Controllers\Dashboard\TripsController::class, 'mineJson'])->name('trips.mine');
     Route::get('/trips-return', [\App\Http\Controllers\Dashboard\TripsController::class, 'returnTo'])->name('trips.return');
