@@ -696,10 +696,10 @@
     }
     // the whole trip, grouped by location: nearby places share a day, each day in the shortest order, and a
     // far cluster gets a night nearby (the same planner the server uses)
-    function autoArrangeAll() {
+    function autoArrangeAll(btn) {
         var keys = []; R.days.forEach(function (d) { keys = keys.concat(d.stops); });
         if (keys.length < 2) return;
-        var btn = $('[data-r-arrange]'); btn.disabled = true; btn.classList.add('is-busy');
+        btn = btn || $('[data-r-arrange]'); btn.disabled = true; btn.classList.add('is-busy');
         var body = { prov: S.prov, base: R.start.k, days: S.days, pace: S.pace, transport: S.transport, interests: S.interests, keys: keys, visits: routeVisits() };
         fetch(root.dataset.fit, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json', 'X-CSRF-TOKEN': csrf }, body: JSON.stringify(body) })
             .then(function (r) { if (!r.ok) throw new Error('fit'); return r.json(); })
@@ -718,11 +718,12 @@
                 sync();
                 R.reordered = false;
                 renderPick();
+                if (S.step === 5) refreshPreview();
                 var left = (f.overflow || []).length;
                 hint(left ? plural(left, 'place does', 'places do') + ' not fit in ' + plural(S.days, 'day', 'days') + ' and went back to the list.' : 'Arranged by location: nearby places share a day, each day in the shortest order. Drag any stop to change it.');
             })
             .catch(function () { hint('<span style="color:#fca5a5;font-weight:700">Could not arrange the trip just now. Please try again.</span>'); })
-            .then(function () { btn.disabled = false; btn.classList.remove('is-busy'); });
+            .then(function () { if (btn.isConnected) { btn.disabled = false; btn.classList.remove('is-busy'); } });
     }
 
     // ------------------------------------------------------------ map drawing
@@ -895,11 +896,12 @@
     var MAP = null, playToken = 0, VIEW = 'anim', GDAY = 0, PLAYED = '';
     function preview() {
         if (!R || !R.start) { go(4); return; }
-        $('[data-p-days]').innerHTML = R.days.map(function (d, di) {
-            return d.stops.length ? '<button type="button" data-pday="' + di + '"><i style="background:' + COLORS[di % COLORS.length] + '"></i>Day ' + (di + 1) + '</button>' : '';
-        }).join('');
         $('[data-p-mode]').textContent = MODE_LABEL[S.transport];
+        var box = $('[data-p-itin]');
+        box.classList.add('is-fresh'); box.scrollTop = 0;
+        setTimeout(function () { box.classList.remove('is-fresh'); }, 1200);
         itinerary();
+        dayChips();
         foods();
         GDAY = 0;
         for (var i = 0; i < R.days.length; i++) if (R.days[i].stops.length) { GDAY = i; break; }
@@ -945,13 +947,13 @@
         var nt = nightOf(di); if (!nt || !nt.k) return '';
         var list = (D.stays || {})[nt.k] || [];
         var more = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('hotels and resorts in ' + nt.n + ', ' + S.prov);
-        if (!list.length) return '<li class="tw-itin__stay"><span>Places to stay in ' + esc(nt.n) + ':</span> <a href="' + more + '" target="_blank" rel="noopener nofollow">see them on Google Maps</a></li>';
+        if (!list.length) return '<div class="tw-itin__stay"><span>Places to stay in ' + esc(nt.n) + ':</span> <a href="' + more + '" target="_blank" rel="noopener nofollow">see them on Google Maps</a></div>';
         var pick = (S.stay || {})[di];
-        return '<li class="tw-itin__stay"><span>Places to stay in ' + esc(nt.n) + ' (tap one to add it to the trip):</span><div class="tw-stays">'
+        return '<div class="tw-itin__stay"><span>Places to stay in ' + esc(nt.n) + ' (tap one to add it to the trip):</span><div class="tw-stays">'
             + list.slice(0, 4).map(function (s, i) {
                 return '<button type="button" class="tw-stay" data-stay="' + di + '|' + i + '" aria-pressed="' + (pick === i) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18V7M3 13h18v5M21 18v-4a3 3 0 0 0-3-3h-7v2"/><circle cx="7" cy="10" r="1.6"/></svg><b>' + esc(s[0]) + '</b><small>' + esc(s[1]) + (s[4] ? ' · ' + esc(s[4]) : '') + '</small></button>';
             }).join('')
-            + '</div><a href="' + more + '" target="_blank" rel="noopener nofollow">More places to stay on Google Maps</a> <em>Listings from OpenStreetMap</em></li>';
+            + '</div><a href="' + more + '" target="_blank" rel="noopener nofollow">More places to stay on Google Maps</a> <em>Listings from OpenStreetMap</em></div>';
     }
     function chosenStays() {
         var out = {};
@@ -961,33 +963,159 @@
         });
         return out;
     }
+    // ---- the plan, day by day: every stop is a card that can be dragged to another place in its day or to
+    // another day; - / + sets the time there, x takes it out. Every change re-times the days and replays the map.
+    var PSORTS = [], PFLASH = null, PREPLAY = 0;
+    var PI = {
+        home: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>',
+        moon: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>',
+        spark: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7-4.7-1.8 4.7-1.8z"/><path d="M19 15l.8 2.2 2.2.8-2.2.8L19 21l-.8-2.2-2.2-.8 2.2-.8z"/></svg>',
+        undo: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg>',
+        grip: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="6" r="1.6"/><circle cx="15" cy="6" r="1.6"/><circle cx="9" cy="12" r="1.6"/><circle cx="15" cy="12" r="1.6"/><circle cx="9" cy="18" r="1.6"/><circle cx="15" cy="18" r="1.6"/></svg>',
+        walk: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="13" cy="4" r="2"/><path d="M10 21l2-6 3 3v3M8 12l3-4 4 3 3 1M11 8l-2 7"/></svg>',
+        plane: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14l-7-2 1-2 8 .5L16 5a1.5 1.5 0 0 1 3 3l-5.5 4 .5 8-2 1-2-7z"/></svg>'
+    };
+    // the travel before a stop: a small pill on the line between two cards
+    function legChip(l, from, back) {
+        var m = l[1], verb = S.transport === 'car' ? 'Drive' : 'Ride';
+        var icon = m === 'boat' ? ICON.boat : (m === 'flight' ? PI.plane : (m === 'near' ? PI.walk : ICON.car));
+        var what = m === 'boat' ? 'Boat crossing, ' + short(l[0]) : (m === 'flight' ? 'Flight, ' + short(l[0]) : (m === 'near' ? 'A short hop, ' + short(l[0]) : verb + ' ' + short(l[0])));
+        return '<div class="tw-pleg tw-pleg--' + m + '">' + icon + '<span>' + esc(what) + (from ? ' from ' + esc(from) : '') + (back ? ' back' : '') + '</span></div>';
+    }
     function itinerary() {
-        var h = '';
+        // every day of the trip gets a list, so a stop can be dragged into a free day too
+        while (R.days.length < S.days) R.days.push(newDay());
+        var h = '<div class="tw-plan__bar"><div class="tw-plan__intro"><h3>Your days</h3><p>Drag a card to change the order or move it to another day. Use <b>&minus;</b> and <b>+</b> for the time there.</p></div>'
+            + '<div class="tw-plan__tools"><button type="button" class="tw-plan__undo" data-p-undo' + (R.history.length ? '' : ' hidden') + '>' + PI.undo + 'Undo</button>'
+            + '<button type="button" class="tw-plan__auto" data-p-arrange title="Group nearby places on the same day, each day in the order with the least travel">' + PI.spark + '<span>Auto-arrange</span></button></div></div>'
+            + '<div class="tw-plan__days">';
         R.days.forEach(function (d, di) {
-            var col = COLORS[di % COLORS.length], t = (START_HOUR[S.pace] || 8) * 60, drive = 0;
-            var from = di === 0 ? R.start.n : (R.days[di - 1].night || R.start.n), towns = [], rows = '';
+            var col = COLORS[di % COLORS.length], t0 = (START_HOUR[S.pace] || 8) * 60, t = t0, drive = 0;
+            var from = dayStart(di).n, towns = [], cards = '';
             d.stops.forEach(function (k) { var c = D.byKey[k]; if (c && towns.indexOf(c.place) === -1) towns.push(c.place); });
-            if (!d.stops.length) rows = '<li style="--c:' + col + '">A free day. Rest, swim, or wander around ' + esc(from) + '.</li>';
-            else {
-                rows += '<li style="--c:' + col + '"><time>' + clock(t) + '</time>Leave <b>' + esc(from) + '</b></li>';
-                d.stops.forEach(function (k, si) {
-                    var c = D.byKey[k], l = d.legs[si] || [0, 'drive'];
-                    drive += l[0]; t += l[0];
-                    if (l[0] > 10) rows += '<li class="is-drive">' + (l[1] === 'boat' ? 'Boat crossing, ' : (S.transport === 'car' ? 'Drive ' : 'Ride ')) + esc(label(l[0])) + '</li>';
-                    rows += '<li style="--c:' + col + '" data-seg-row="' + di + '-' + esc(k) + '"><time>' + clock(t) + '</time>' + typeIcon(c, 'tw-ticon tw-tone-ink--' + typeOf(c)[1]) + '<b>' + esc(c.title) + '</b> · ' + esc(short(vis(k)) + ' there') + (c.kind === 'eat' && c.where ? '<small class="tw-itin__where">' + esc(c.where) + '</small>' : '') + '</li>';
-                    t += vis(k);
-                });
-                if (d.moved) rows += '<li style="--c:#7c3aed"><time>' + clock(t) + '</time>Overnight in <b>' + esc(d.night) + '</b></li>';
+            d.stops.forEach(function (k, si) {
+                var c = D.byKey[k]; if (!c) return;
+                var l = d.legs[si] || [0, 'drive'], ty = typeOf(c);
+                drive += l[0]; t += l[0];
+                var a = t; t += vis(k);
+                cards += '<li class="tw-pstop' + (PFLASH === k ? ' is-flash' : '') + '" data-stop-k="' + esc(k) + '" data-seg-row="' + di + '-' + esc(k) + '" style="--i:' + si + '">'
+                    + legChip(l, si === 0 ? from : null)
+                    + '<div class="tw-pstop__card">'
+                    + '<span class="tw-pstop__grip" title="Drag to move">' + PI.grip + '</span>'
+                    + '<span class="tw-pstop__img tw-tone--' + ty[1] + '">' + (c.image ? '<img src="' + esc(c.image) + '" alt="" loading="lazy" draggable="false">' : typeIcon(c, 'tw-pstop__ph')) + '<b>' + (si + 1) + '</b></span>'
+                    + '<span class="tw-pstop__body"><span class="tw-pstop__time">' + clock(a) + ' to ' + clock(t) + '</span>'
+                    + '<strong>' + esc(c.title) + '</strong>'
+                    + '<span class="tw-pstop__meta tw-tone-ink--' + ty[1] + '">' + typeIcon(c, 'tw-ticon') + esc(c.type_label || 'Place') + '<em>' + esc(c.place) + '</em></span>'
+                    + (c.kind === 'eat' && c.where ? '<span class="tw-itin__where">' + esc(c.where) + '</span>' : '') + '</span>'
+                    + '<span class="tw-pstop__side"><span class="tw-dur" data-dur-k="' + esc(k) + '"><button type="button" data-pdur="-1" aria-label="Less time at ' + esc(c.title) + '">&minus;</button><b title="Time at this stop">' + esc(short(vis(k))) + '</b><button type="button" data-pdur="1" aria-label="More time at ' + esc(c.title) + '">+</button></span>'
+                    + '<button type="button" class="tw-pstop__x" data-p-remove="' + esc(k) + '" title="Take it out of the trip" aria-label="Remove ' + esc(c.title) + '">&times;</button></span>'
+                    + '</div></li>';
+            });
+            var end = '';
+            if (d.stops.length) {
+                if (d.moved) end = '<div class="tw-pday__end is-night"><time>' + clock(t) + '</time>' + PI.moon + '<span>Overnight in <b>' + esc(d.night) + '</b></span></div>';
                 else {
-                    var bk = d.back || 0; drive += bk; t += bk;
-                    rows += (bk > 10 ? '<li class="is-drive">' + (S.transport === 'car' ? 'Drive ' : 'Ride ') + esc(label(bk)) + ' back</li>' : '') + '<li style="--c:' + col + '"><time>' + clock(t) + '</time>Back in <b>' + esc(d.night || from) + '</b></li>';
+                    var bk = d.back || 0; drive += bk;
+                    end = (bk > 10 ? legChip([bk, 'drive'], null, true) : '') + '<div class="tw-pday__end"><time>' + clock(t + bk) + '</time>' + PI.home + '<span>Back in <b>' + esc(d.night || from) + '</b></span></div>';
                 }
-                rows += stayRow(di);
             }
-            h += '<div class="tw-itin__day"><h4><i style="background:' + col + '"></i>Day ' + (di + 1) + (towns.length ? ' · ' + esc(towns.slice(0, 2).join(' and ')) : '') + (d.stops.length ? ' <span>' + esc(label(drive)) + ' on the road</span>' : '') + '</h4><ol>' + rows + '</ol></div>';
+            var used = d.stops.length ? dayUsed(d) : 0, over = used - D.budget, pct = Math.min(100, Math.round(used / D.budget * 100));
+            h += '<section class="tw-pday' + (d.stops.length ? '' : ' is-free') + (over > 0 ? ' is-over' : '') + '" style="--c:' + col + '" data-pday-card="' + di + '">'
+                + '<header class="tw-pday__h"><span class="tw-pday__n">Day<b>' + (di + 1) + '</b></span>'
+                + '<span class="tw-pday__t"><b>' + (towns.length ? esc(towns.slice(0, 2).join(' and ')) + (towns.length > 2 ? ' +' + (towns.length - 2) : '') : 'Free day') + '</b>'
+                + '<small>' + (d.stops.length ? plural(d.stops.length, 'stop', 'stops') + ' · ' + esc(short(drive)) + ' on the road' : 'Rest, swim or wander around ' + esc(from) + '. Or drag a stop here.') + '</small></span>'
+                + (d.manual && d.stops.length > 1 ? '<button type="button" class="tw-pday__auto" data-p-auto="' + di + '" title="Put this day back in the order with the least travel">' + PI.spark + 'Shortest order</button>' : '')
+                + '</header>'
+                + (d.stops.length ? '<div class="tw-pday__meter' + (over > 0 ? ' is-over' : '') + '"><span><i style="width:' + pct + '%"></i></span><em>' + (over > 0 ? esc(short(over)) + ' over a ' + esc(short(D.budget)) + ' day' : esc(short(used)) + ' of ' + esc(short(D.budget))) + '</em></div>'
+                    + '<div class="tw-pday__start"><time>' + clock(t0) + '</time>' + PI.home + '<span>Leave <b>' + esc(from) + '</b></span></div>' : '')
+                + '<ol class="tw-pday__list" data-p-list="' + di + '">' + cards + '</ol>'
+                + end + (d.stops.length ? stayRow(di) : '')
+                + '</section>';
         });
-        for (var x = R.days.length; x < S.days; x++) h += '<div class="tw-itin__day"><h4><i style="background:#cbd5e1"></i>Day ' + (x + 1) + ' <span>free</span></h4></div>';
+        h += '</div>';
         $('[data-p-itin]').innerHTML = h;
+        PFLASH = null;
+        bindPlanSort();
+    }
+    function bindPlanSort() {
+        PSORTS.forEach(function (s) { try { s.destroy(); } catch (e) {} });
+        PSORTS = [];
+        if (!window.Sortable) return;
+        $$('[data-p-list]').forEach(function (ol) {
+            PSORTS.push(Sortable.create(ol, {
+                group: 'plan', draggable: '.tw-pstop', handle: '.tw-pstop__card', filter: 'button, .tw-dur', preventOnFilter: false,
+                animation: 200, easing: 'cubic-bezier(.22, 1, .36, 1)', forceFallback: true, fallbackTolerance: 4, delay: 160, delayOnTouchOnly: true,
+                emptyInsertThreshold: 36, scroll: true, scrollSensitivity: 90, scrollSpeed: 16, bubbleScroll: true,
+                ghostClass: 'is-ghost', chosenClass: 'is-chosen', dragClass: 'is-drag', fallbackClass: 'tw-pstop--float',
+                onStart: function () { root.classList.add('is-planning'); },
+                onEnd: planDropped
+            }));
+        });
+    }
+    // a card was dropped: read the changed days back from the lists, keep the order the traveler chose
+    function planDropped(ev) {
+        root.classList.remove('is-planning');
+        var from = +ev.from.dataset.pList, to = +ev.to.dataset.pList;
+        if (from === to && ev.oldIndex === ev.newIndex) return;
+        var read = function (ol) { return [].map.call(ol.querySelectorAll('[data-stop-k]'), function (li) { return li.dataset.stopK; }); };
+        snapshot();
+        R.days[to].stops = read(ev.to);
+        R.days[to].manual = R.days[to].stops.length > 1;
+        if (from !== to) R.days[from].stops = read(ev.from);
+        settle(Math.min(from, to), ev.item.dataset.stopK);
+    }
+    function dayOf(k) { for (var i = 0; i < R.days.length; i++) if (R.days[i].stops.indexOf(k) !== -1) return i; return -1; }
+    // after a change on the preview: re-plan from the first changed day, give every day with stops a place to
+    // sleep (as "See my route" does), keep step 4 in step, then redraw the plan and replay the map
+    function settle(fromDay, flashKey) {
+        replanFrom(Math.max(0, fromDay));
+        R.days.forEach(function (d, i) {
+            if (!d.stops.length || d.night) return;
+            var p = planFor(i, d.stops, 'auto');
+            d.moved = p.open; d.night = 'x'; if (!p.open) d.nightPt = null;
+            replanFrom(i);
+        });
+        R.d = Math.min(R.d, R.days.length - 1);
+        sync();
+        R.reordered = false;
+        renderPick();
+        PFLASH = flashKey || null;
+        refreshPreview();
+    }
+    function dayChips() {
+        $('[data-p-days]').innerHTML = R.days.map(function (d, di) {
+            return d.stops.length ? '<button type="button" data-pday="' + di + '"><i style="background:' + COLORS[di % COLORS.length] + '"></i>Day ' + (di + 1) + '</button>' : '';
+        }).join('');
+    }
+    function refreshPreview() {
+        dayChips();
+        itinerary();
+        foods();
+        var stops = R.days.reduce(function (n, d) { return n + d.stops.length; }, 0);
+        if (!stops) { $('[data-next]').disabled = true; hint('No stops left. Go back to add some, or tap Undo.'); }
+        else chrome();
+        if (!GM.state || GM.state === 'off' || GM.state === 'failed' || !R.days[GDAY] || !R.days[GDAY].stops.length) {
+            GDAY = 0; for (var i = 0; i < R.days.length; i++) if (R.days[i].stops.length) { GDAY = i; break; }
+        }
+        clearTimeout(PREPLAY);
+        PREPLAY = setTimeout(function () { if (S.step === 5) showView(VIEW); }, reduce ? 0 : 450);
+    }
+    // hovering a card lights up its pin on the map
+    function hotPin(k) {
+        var list = (MAP && MAP.drawn || []).concat(GM.drawn || []);
+        list.forEach(function (o) {
+            if (!o.pin) return;
+            var el = o.pin.el || o.pin, on = !!k && o.s.key === k;
+            el.classList.toggle('is-hot', on);
+            if (o.label) o.label.classList.toggle('is-hot', on);
+        });
+    }
+    // the plan box follows the map animation without moving the page
+    function focusRow(row) {
+        var box = $('[data-p-itin]');
+        if (!box || root.classList.contains('is-planning') || box.scrollHeight <= box.clientHeight + 4) return;
+        var a = box.getBoundingClientRect(), b = row.getBoundingClientRect();
+        box.scrollTo({ top: box.scrollTop + (b.top - a.top) - box.clientHeight / 2 + b.height / 2, behavior: reduce ? 'auto' : 'smooth' });
     }
     function foods() {
         var towns = {}, stops = [], eaten = {};
@@ -1005,6 +1133,28 @@
         }).join('');
     }
     root.addEventListener('click', function (e) {
+        if (S.step === 5 && R) {
+            if (e.target.closest('[data-p-undo]')) {
+                if (!R.history.length) return;
+                var st = JSON.parse(R.history.pop());
+                R.days = st.days; R.d = Math.min(st.d, R.days.length - 1); R.reordered = false; if (st.visit) S.visit = st.visit;
+                sync(); renderPick(); refreshPreview(); return;
+            }
+            var pa = e.target.closest('[data-p-arrange]'); if (pa) { autoArrangeAll(pa); return; }
+            var pau = e.target.closest('[data-p-auto]'); if (pau) { var ad = +pau.dataset.pAuto; snapshot(); R.days[ad].manual = false; settle(ad); return; }
+            var pdu = e.target.closest('[data-pdur]'); if (pdu) {
+                var dk = pdu.closest('[data-dur-k]').dataset.durK, cur = vis(dk), nx = stepDur(cur, +pdu.dataset.pdur);
+                if (nx === cur) return;
+                snapshot(); S.visit[dk] = nx; settle(dayOf(dk), dk); return;
+            }
+            var prm = e.target.closest('[data-p-remove]'); if (prm) {
+                var rk = prm.dataset.pRemove, rd = dayOf(rk); if (rd < 0) return;
+                var li = prm.closest('.tw-pstop');
+                var go2 = function () { snapshot(); R.days[rd].stops = R.days[rd].stops.filter(function (x) { return x !== rk; }); settle(rd); hint('Taken out. Tap Undo to bring it back.'); };
+                if (li && !reduce) { li.classList.add('is-leaving'); setTimeout(go2, 260); } else go2();
+                return;
+            }
+        }
         var sy = e.target.closest('[data-stay]'); if (sy) {
             var parts = sy.dataset.stay.split('|'), sd = +parts[0], si = +parts[1];
             S.stay = S.stay || {};
@@ -1037,6 +1187,12 @@
                 o.path.classList.toggle('rd-dim', dim); if (o.pin) o.pin.classList.toggle('rd-dim', dim); if (o.label) o.label.classList.toggle('rd-dim', dim); if (o.arrow) o.arrow.classList.toggle('rd-dim', dim);
             });
         }
+    });
+    root.addEventListener('mouseover', function (e) {
+        if (S.step !== 5) return;
+        var c = e.target.closest('.tw-pstop'), k = c ? c.dataset.stopK : null;
+        if (k === root._hot) return;
+        root._hot = k; hotPin(k);
     });
     function ease(t) { return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
     // Google's keyless map is shown at a centre and a whole zoom level, so the sketch is drawn with the same
@@ -1126,7 +1282,7 @@
                 if (o.pin) { o.pin.classList.add('is-on'); if (o.label) o.label.classList.add('is-on'); }
                 $$('[data-seg-row]').forEach(function (r) { r.classList.remove('is-now'); });
                 var row = o.s.key ? root.querySelector('[data-seg-row="' + o.s.day + '-' + o.s.key + '"]') : null;
-                if (row) { row.classList.add('is-now'); var box = $('[data-p-itin]'); box.scrollTop = Math.max(0, row.offsetTop - box.clientHeight / 2); }
+                if (row) { row.classList.add('is-now'); focusRow(row); }
                 var endOfDay = !segs[i + 1] || segs[i + 1].s.day !== o.s.day;
                 if (endOfDay && MAP.moons[o.s.day]) MAP.moons[o.s.day].classList.add('is-on');
                 i++;
@@ -1365,7 +1521,7 @@
             if (o.pin) o.pin.el.classList.add('is-on');
             $$('[data-seg-row]').forEach(function (r) { r.classList.remove('is-now'); });
             var row = o.s.key ? root.querySelector('[data-seg-row="' + o.s.day + '-' + o.s.key + '"]') : null;
-            if (row) { row.classList.add('is-now'); var box = $('[data-p-itin]'); box.scrollTop = Math.max(0, row.offsetTop - box.clientHeight / 2); }
+            if (row) { row.classList.add('is-now'); focusRow(row); }
         }
         function next() {
             if (token !== playToken) return;

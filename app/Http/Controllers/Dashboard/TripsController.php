@@ -228,7 +228,11 @@ class TripsController extends Controller
         $base = !empty($d['base']) ? $geo->town($d['prov'], $d['base']) : null;
 
         if (!empty($d['route'])) {
-            $route = array_slice(array_values($d['route']), 0, $d['days']);
+            // validation rebuilds the array in rule order (a day with no stops can come before Day 1), so put
+            // the days back in their order before reading them by position
+            $route = $d['route'];
+            ksort($route, SORT_NUMERIC);
+            $route = array_slice(array_values($route), 0, $d['days']);
             if (!array_filter($route, fn ($day) => !empty($day['stops']))) return response()->json(['message' => 'Add at least one stop to your route.'], 422);
             $trip = RgTrip::create([
                 'owner_id' => Auth::id(),
