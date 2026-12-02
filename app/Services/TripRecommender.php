@@ -169,7 +169,7 @@ class TripRecommender
         foreach (RgResort::real()->where('status', 'published')->where('province', $prov)->limit(12)->get() as $r) {
             $t = $this->geo->findTown($r->city, $prov);
             $ll = ($r->lat && $r->lng) ? [(float) $r->lat, (float) $r->lng] : ($t['ll'] ?? null);
-            if (!$ll) continue;
+            if (!$ll || !$r->hero_path) continue; // every card in the planner has a picture
             $out[] = [
                 'key' => 'r' . $r->id, 'kind' => 'stay', 'title' => (string) $r->name, 'place' => $t['n'] ?? (string) $r->city, 'province' => $prov,
                 'type' => 'stay', 'visit' => 0, 'tags' => [], 'll' => $ll, 'i' => $t['i'] ?? ($this->geo->province($prov)['i'] ?? 'luzon'), 'town' => $t['k'] ?? null,
