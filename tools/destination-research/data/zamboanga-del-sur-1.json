@@ -1,0 +1,942 @@
+[
+  {
+    "psgc": "097302000",
+    "town": "Aurora",
+    "province": "Zamboanga del Sur",
+    "thin": true,
+    "lede": "Aurora is a large farming town on the eastern edge of Zamboanga del Sur, where the province meets Lanao del Norte near Panguil Bay. It was named after First Lady Aurora Quezon, and with few set-up attractions it works best as a short stop from Pagadian City.",
+    "summary": [
+      "Aurora is the easternmost town of Zamboanga del Sur and borders Kapatagan in Lanao del Norte, with Panguil Bay on its coast.",
+      "President Manuel L. Quezon created the town in 1941 and named it after his wife, Aurora Quezon.",
+      "It has 44 barangays and about 52,700 people as of the 2024 census, most of them in farming.",
+      "The Catholic parish of San Isidro Labrador dates from 1948 and belongs to the Diocese of Pagadian.",
+      "Hotels and the nearest airport are in Pagadian City, the provincial capital."
+    ],
+    "why": "Aurora is a stop for travelers curious about how the Zamboanga del Sur interior was settled, since Molave, Tambulig, Ramon Magsaysay and Mahayag were all carved out of its original territory. Food lovers can also ask about the yearly lechon contest the town holds.",
+    "when": "Any dry day works for a short visit. The lechon contest is held once a year, so confirm its date with the municipal hall before planning around it.",
+    "where_to_base": "Stay in Pagadian City, which has the widest choice of hotels in the province and regular buses and vans to the eastern towns.",
+    "who": "Road trippers on the eastern side of the province and travelers interested in Mindanao's settler towns.",
+    "spots": [
+      {
+        "name": "San Isidro Labrador Parish Church",
+        "type": "church",
+        "desc": "The Catholic parish church of Aurora, dedicated to San Isidro Labrador, the patron saint of farmers. Its parish history is listed from 1948, a few years after the town was created, and it belongs to the Diocese of Pagadian.",
+        "tip": "Time your visit around a Sunday Mass if you want to see the church open and full.",
+        "photo_query": "San Isidro Labrador Parish Church Aurora Zamboanga del Sur"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Lechon",
+        "desc": "Whole pig roasted over coals. Aurora holds a yearly lechon contest, which says a lot about how seriously the town takes its roast pig.",
+        "where": "Pagadian City, about 45 minutes away, is where most people buy lechon to take home as pasalubong."
+      }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "Named for a First Lady",
+      "body": "Aurora was created by Executive Order No. 353, signed by President Manuel L. Quezon on July 1, 1941, from the Pagadian barrios of Cebuano Barracks, Parasan and Tambulig, with Cebuano Barracks as the seat. The order took effect on January 1, 1942, and the town took the name of the president's wife, Aurora Quezon. It became part of the new province of Zamboanga del Sur in 1952.\n\nAs settlers filled the interior, Aurora gave up land to newer towns. Part of it became Molave in 1948, eight barrios went to the new town of Tambulig in 1957, and in 1960 another group of its barrios became the town now called Ramon Magsaysay. Mahayag, too, began as a sitio of Molave when Molave was still part of Aurora.",
+      "source": "https://en.wikipedia.org/wiki/Aurora,_Zamboanga_del_Sur"
+    },
+    "getting_there": {
+      "intro": "Aurora is reached by road from Pagadian City, the provincial capital, which has the nearest airport.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Pagadian",
+          "subtitle": "then continue by road",
+          "detail": "Pagadian Airport has direct flights from Manila. From the city, take a bus, van or hired car to Aurora."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus or van from Pagadian",
+          "subtitle": "about 45 minutes to 1 hour",
+          "detail": "Eastbound buses and vans leave from the Pagadian City Integrated Bus Terminal. Tell the conductor you are getting off in Aurora."
+        }
+      ],
+      "footer": "Tricycles and habal-habal cover the poblacion and the barangays."
+    },
+    "local_tip": "Ask the municipal hall when the yearly lechon contest is on. It is the one event that gives an outsider a clear reason to plan a stop in Aurora.",
+    "faq": [
+      {
+        "question": "Is Aurora, Zamboanga del Sur worth visiting?",
+        "answer": "It is a quiet farming town with few set-up attractions. Most visitors stop briefly and stay in Pagadian City."
+      },
+      {
+        "question": "Who was Aurora, Zamboanga del Sur named after?",
+        "answer": "Aurora Quezon, wife of President Manuel L. Quezon, who signed the order creating the town in 1941."
+      },
+      {
+        "question": "Where should I stay when visiting Aurora?",
+        "answer": "Pagadian City has the most hotels and the nearest airport, and buses and vans run from there to Aurora."
+      },
+      {
+        "question": "How do I get around Aurora?",
+        "answer": "Tricycles handle the poblacion, and habal-habal go out to the barangays."
+      }
+    ],
+    "tags": ["Farm town", "Quezon-era history", "Lechon", "Stop from Pagadian"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aurora,_Zamboanga_del_Sur",
+      "https://www.philatlas.com/mindanao/r09/zamboanga-del-sur/aurora.html",
+      "https://gcatholic.org/churches/asia-east/64173.htm",
+      "https://clementine-salamander-b8ag.squarespace.com/blog/zamboanga-del-sur-diy-travel-guide",
+      "https://www.mahayag.gov.ph/history/"
+    ]
+  },
+  {
+    "psgc": "097303000",
+    "town": "Bayog",
+    "province": "Zamboanga del Sur",
+    "thin": false,
+    "lede": "Bayog is the westernmost town of Zamboanga del Sur, a rice and mining town in the Sibuguey Valley and the only one in the province that borders both Zamboanga del Norte and Zamboanga Sibugay. Its outlying barangays hold a cluster of caves, a hot spring and several waterfalls that mostly see local visitors.",
+    "summary": [
+      "Bayog sits partly in the Sibuguey Valley, drained by the Sibuguey, Dipili and Depore rivers, and about three quarters of its land is rugged.",
+      "Barangay Lamare has the Escalante Caves, around 60 caves in one area.",
+      "Buko Falls is in Kahayagan, Lupisan Falls in Datagan, and Sigacad has a hot spring.",
+      "Most barangay roads are gravel or dirt, so habal-habal are the practical way to reach the sites.",
+      "The town is named after the bayog tree, Pterospermum diversifolium, which once grew thickly in the area."
+    ],
+    "why": "Bayog suits travelers who prefer caves and rivers to beaches, with sites spread across farm barangays that rarely see outsiders. It is also a working rice town, often called the Rice Granary of Region IX, so the drive in runs past paddies fed by the Sibuguey and Dipili irrigation dams.",
+    "when": "Go in the drier months for the caves and falls, since gravel roads and river crossings get harder after heavy rain. In May the town marks its founding anniversary with the Palad-Palad street dancing.",
+    "where_to_base": "Bayog has little lodging, so most visitors sleep in Pagadian City or in Ipil, Zamboanga Sibugay, and drive in. Ask the municipal hall whether the hilltop guesthouse at the Western Mindanao Livestock Development Center in Kahayagan takes guests.",
+    "who": "Cavers, river swimmers and travelers who are comfortable arranging a local guide on arrival.",
+    "spots": [
+      {
+        "name": "Escalante Caves",
+        "type": "cave",
+        "desc": "A cave area in Barangay Lamare with roughly 60 caves in one setting, the largest cluster in the town. Little has been published about the individual chambers, so treat a visit as an exploration with someone who knows the ground.",
+        "tip": "Arrange a guide through the Lamare barangay hall and bring a headlamp, gloves and shoes with good grip.",
+        "photo_query": "Escalante Caves Lamare Bayog Zamboanga del Sur"
+      },
+      {
+        "name": "Buko Falls",
+        "type": "waterfall",
+        "desc": "A waterfall in Barangay Kahayagan that the province lists at about 30 meters tall. Kahayagan is also home to the Western Mindanao Livestock Development Center and an agro-tourism ecological park.",
+        "tip": "Hire a habal-habal from the poblacion and go in the morning, before the afternoon rain sets in.",
+        "photo_query": "Buko Falls Kahayagan Bayog"
+      },
+      {
+        "name": "Sigacad Hot Spring",
+        "type": "spring",
+        "desc": "A natural hot spring in Barangay Sigacad, one of the sites the town and province list for visitors. A warm soak here is a good way to end a day of caves and falls.",
+        "tip": "Ask in the poblacion about the road to Sigacad before setting out, especially after rain.",
+        "photo_query": "Sigacad Hot Spring Bayog Zamboanga del Sur"
+      },
+      {
+        "name": "Balumbunan Cave and Submerged River",
+        "type": "cave",
+        "desc": "A cave system in Barangay Balumbunan where a river runs underground. The local government profile lists the submerged river, and town accounts describe caves where many birds roost.",
+        "tip": "Go only in dry weather and with a local guide, since water levels rise quickly after rain.",
+        "photo_query": "Balumbunan Cave Bayog"
+      },
+      {
+        "name": "Lupisan Falls",
+        "type": "waterfall",
+        "desc": "A waterfall in Barangay Datagan, listed among Bayog's tourist destinations in its local government profile. Few details are published about the trail, so local help is needed to find it.",
+        "tip": "Stop at the Datagan barangay hall to ask for someone who can walk you to the falls.",
+        "photo_query": "Lupisan Falls Datagan Bayog"
+      },
+      {
+        "name": "Dipili River",
+        "type": "river",
+        "desc": "A tributary of the Sibuguey River known for its clean water. A dam on the Dipili also irrigates part of Bayog's ricefields.",
+        "tip": "Ask residents where it is safe to wade or swim, and stay out when the water turns brown after rain.",
+        "photo_query": "Dipili River Bayog Zamboanga del Sur"
+      },
+      {
+        "name": "Bayog Municipal Plaza",
+        "type": "landmark",
+        "desc": "The town plaza has a twin fountain, flagpoles and the old bayog trees that gave the town its name. The trees are said to mark the burial site of an early Subanen datu.",
+        "tip": "Start your visit here, then ask at the municipal hall about guides and road conditions.",
+        "photo_query": "Bayog Municipal Plaza Zamboanga del Sur"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Palad-Palad Festival",
+        "when": "May, during Araw ng Bayog (May 8)",
+        "desc": "A street dancing competition held as part of the town's founding anniversary celebration."
+      }
+    ],
+    "history": {
+      "heading": "A logging-road town made twice",
+      "body": "Settlers began arriving in 1953, when Bayog was still a barrio of Malangas, and the place grew quickly after the Samar Mining Company built a 42 km road through the area in the late 1950s. The name comes from the bayog trees that grew thick in the valley, and logging once earned the town the nickname Timbermines Country.\n\nBayog first became a municipality by executive order in 1964, but a 1966 Supreme Court decision dissolved it. Congress recreated it through Republic Act No. 4872 on May 8, 1967, from twenty barrios of Buug. Today rice, corn, livestock and mining carry the economy.",
+      "source": "https://en.wikipedia.org/wiki/Bayog"
+    },
+    "getting_there": {
+      "intro": "Bayog is in the far west of the province, reached by road from Pagadian City or from Ipil in Zamboanga Sibugay. It has no airport or seaport of its own.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Pagadian",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Buses and vans to Bayog leave from the Pagadian City Integrated Bus Terminal. Expect slower going on the gravel roads beyond the poblacion."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Ipil",
+          "subtitle": "about 1.5 hours",
+          "detail": "Ipil, the capital of Zamboanga Sibugay, is roughly 73 km from Bayog by road, a handy approach if you are coming from Zamboanga City."
+        }
+      ],
+      "footer": "Habal-habal are the practical way to reach Lamare, Kahayagan, Datagan and Sigacad."
+    },
+    "local_tip": "Check in at the municipal hall before heading out. Most caves and falls are on farmland or barangay land, and the staff can point you to a barangay official who knows the trail.",
+    "faq": [
+      {
+        "question": "What is Bayog, Zamboanga del Sur known for?",
+        "answer": "Rice farming and mining, plus caves and falls in its outlying barangays, including the Escalante Caves in Lamare and Buko Falls in Kahayagan."
+      },
+      {
+        "question": "How long is the trip from Pagadian to Bayog?",
+        "answer": "About 2 to 3 hours by bus or van from the Pagadian City Integrated Bus Terminal."
+      },
+      {
+        "question": "Do I need a guide in Bayog?",
+        "answer": "Yes for the caves and the smaller falls. Ask at the municipal hall or the barangay hall of the site you want to see."
+      },
+      {
+        "question": "When is the Palad-Palad Festival?",
+        "answer": "It is held in May as part of Araw ng Bayog, the town's founding anniversary on May 8."
+      }
+    ],
+    "tags": ["Caves", "Waterfalls", "Hot spring", "Rice country", "Off the beaten path"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bayog",
+      "https://www.philatlas.com/mindanao/r09/zamboanga-del-sur/bayog.html",
+      "https://region9.dilg.gov.ph/bayog",
+      "https://zamboanga.com/?p=3685725",
+      "https://piazampen.blogspot.com/2015/05/palad-palad-festival-highlights-bayog.html",
+      "https://www.rome2rio.com/s/Ipil/Bayog"
+    ]
+  },
+  {
+    "psgc": "097305000",
+    "town": "Dimataling",
+    "province": "Zamboanga del Sur",
+    "thin": true,
+    "lede": "Dimataling is a coastal farming and fishing town on the Baganian Peninsula, facing Illana Bay south of Pagadian City. It has no developed tourist sites, so it fits best as a quiet stop on a drive around the peninsula.",
+    "summary": [
+      "Dimataling sits on Illana Bay, between Dinas, San Miguel, Margosatubig, Pitogo and Tabina.",
+      "It became a town on June 17, 1950, made from barrios of Pagadian and Margosatubig.",
+      "Banana and corn are the main crops, and fishing supports the coastal barangays.",
+      "Araw ng Dimataling, the founding anniversary, is every June 17.",
+      "The Catholic parish of Our Lady of Fatima dates from 1961."
+    ],
+    "why": "Dimataling shows everyday life on the Baganian coast, away from the main routes. Pair it with Tambunan Beach in neighboring Tabina if you want a swim.",
+    "when": "June 17 is the town's founding anniversary, the busiest day on its calendar. Mornings are the calmest time along the bay.",
+    "where_to_base": "Pagadian City is the practical base, a little over an hour away by road. Lodging in Dimataling itself is limited.",
+    "who": "Travelers circling the Baganian Peninsula by car or motorbike who like small coastal towns.",
+    "spots": [
+      {
+        "name": "Our Lady of Fatima Parish Church",
+        "type": "church",
+        "desc": "The Catholic parish of Dimataling, under the Diocese of Pagadian, with its history listed from 1961. It is a parish of the post-war settler era rather than a Spanish-period church.",
+        "tip": "Sunday morning Mass is when you will find it open.",
+        "photo_query": "Our Lady of Fatima Parish Dimataling Zamboanga del Sur"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Araw ng Dimataling",
+        "when": "June 17",
+        "desc": "The town's founding anniversary, marking its creation as a municipality on June 17, 1950."
+      }
+    ],
+    "history": {
+      "heading": "Carved from two older towns",
+      "body": "Dimataling was created on June 17, 1950 from barrios that belonged to Pagadian and Margosatubig. From the Pagadian side came Dinas, Legarda, Mirapao, Tabina and Dimataling itself, among others, and from Margosatubig came Punta Flecha, Pitogo, Libertad and Dumanguilas.\n\nSeveral of those old barrios, Dinas, Tabina and Pitogo among them, are now towns of their own. Dimataling today has 24 barangays and about 33,000 people, most of them living from farming and the sea.",
+      "source": "https://en.wikipedia.org/wiki/Dimataling"
+    },
+    "getting_there": {
+      "intro": "Dimataling is on the Baganian Peninsula south of Pagadian City, reached by road through the peninsula towns.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Pagadian",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Ride a peninsula-bound bus or van from the Pagadian City Integrated Bus Terminal and get off at Dimataling poblacion."
+        }
+      ],
+      "footer": "Tricycles and habal-habal handle short trips within town."
+    },
+    "local_tip": "If you are driving the peninsula, combine Dimataling with Tambunan Beach in neighboring Tabina, and plan to be back in Pagadian by evening.",
+    "faq": [
+      {
+        "question": "What is there to do in Dimataling?",
+        "answer": "Very little is set up for visitors. People come for a quiet look at a coastal farm town, its parish church and the shore of Illana Bay."
+      },
+      {
+        "question": "When is Araw ng Dimataling?",
+        "answer": "Every June 17, the anniversary of the town's creation in 1950."
+      },
+      {
+        "question": "Where is the nearest beach to Dimataling?",
+        "answer": "Tambunan Beach and Marine Sanctuary in neighboring Tabina is the closest established beach stop."
+      },
+      {
+        "question": "Where should I stay?",
+        "answer": "Pagadian City, a little over an hour away, has the most hotels in the province."
+      }
+    ],
+    "tags": ["Coastal town", "Illana Bay", "Baganian Peninsula", "Quiet stop"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dimataling",
+      "https://www.philatlas.com/mindanao/r09/zamboanga-del-sur/dimataling.html",
+      "https://region9.dilg.gov.ph/?p=362",
+      "https://gcatholic.org/churches/asia-east/64187.htm"
+    ]
+  },
+  {
+    "psgc": "097306000",
+    "town": "Dinas",
+    "province": "Zamboanga del Sur",
+    "thin": true,
+    "lede": "Dinas is a coastal town on the Baganian Peninsula with river mouths opening to Illana Bay. It has no developed tourist sites, but its past as a center of Maguindanao influence on the peninsula gives it a story its neighbors lack.",
+    "summary": [
+      "Dinas borders Guipos, San Pablo, San Miguel and Dimataling, with Illana Bay on its coast.",
+      "It was one of the centers of Islamic influence of the Maguindanao Sultanate on the Baganian Peninsula, with Subanen communities living alongside.",
+      "The town marks its foundation day in November, and the Damakayu Festival falls on November 9.",
+      "The Catholic parish of St. Isidore Labrador dates from 1954.",
+      "There is little lodging in town, and Pagadian City is about an hour away."
+    ],
+    "why": "Dinas is for travelers interested in the peninsula's Muslim and Subanen past rather than sights. The two stories behind its name, one Maguindanaon and one about a can of sardines, sum up its mixed history.",
+    "when": "November is the month to come, when the town celebrates its foundation day and the Damakayu Festival. Otherwise any dry day works for a short stop.",
+    "where_to_base": "Base in Pagadian City and visit as a day trip, combined with Dimataling or San Miguel.",
+    "who": "History-minded travelers and road trippers exploring the Baganian Peninsula.",
+    "spots": [
+      {
+        "name": "St. Isidore Labrador Parish Church",
+        "type": "church",
+        "desc": "The Catholic parish church of Dinas, under the Diocese of Pagadian, with its parish history listed from 1954. St. Isidore, patron of farmers, is a common choice of patron in the province's farming towns.",
+        "tip": "Visit around Sunday Mass if you want to see the inside.",
+        "photo_query": "St. Isidore Labrador Parish Dinas Zamboanga del Sur"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Damakayu Festival",
+        "when": "November 9",
+        "desc": "The festival listed by the local government, held during the town's foundation day celebration in November."
+      }
+    ],
+    "history": {
+      "heading": "Sardines, luck and a sultanate",
+      "body": "Dinas was one of the centers of Islamic influence of the Maguindanao Sultanate on the Baganian Peninsula, and accounts describe it as a stronghold against Spanish colonization. Subanen communities lived in the area alongside the Maguindanao settlers, and Chinese traders, often from Zamboanga City, supplied the local shops. Dinas became a municipality in 1950.\n\nTwo stories explain the name. One ties it to the Maguindanaon phrase di nas and to settlers from Cotabato who read meaning into the town's river mouths facing Illana Bay. The more popular one says a shopkeeper answered a Spaniard's question with sardinas, and the Spaniard repeated it as Dinas.",
+      "source": "https://en.wikipedia.org/wiki/Dinas,_Zamboanga_del_Sur"
+    },
+    "getting_there": {
+      "intro": "Dinas is on the road south from Pagadian City into the Baganian Peninsula.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Pagadian",
+          "subtitle": "about 1 hour",
+          "detail": "Take a peninsula-bound bus or van from the Pagadian City Integrated Bus Terminal and get off at Dinas."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion and nearby barangays."
+    },
+    "local_tip": "Dinas has Muslim communities, so dress modestly around the poblacion and mosques, and expect a quieter midday on Fridays during prayers.",
+    "faq": [
+      {
+        "question": "Are there tourist spots in Dinas, Zamboanga del Sur?",
+        "answer": "Not many. The town has no developed attractions, so visitors usually pass through on a peninsula drive or come for the November festivities."
+      },
+      {
+        "question": "When is the Damakayu Festival?",
+        "answer": "November 9, during the town's foundation day celebration."
+      },
+      {
+        "question": "Where does the name Dinas come from?",
+        "answer": "One story links it to the Maguindanaon phrase di nas. The more popular one says a Spaniard misheard a shopkeeper's answer, sardinas, as Dinas."
+      },
+      {
+        "question": "How far is Dinas from Pagadian?",
+        "answer": "About an hour by bus or van from the Pagadian City Integrated Bus Terminal."
+      }
+    ],
+    "tags": ["Baganian Peninsula", "Maguindanaon heritage", "Illana Bay", "Quiet stop"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dinas,_Zamboanga_del_Sur",
+      "https://region9.dilg.gov.ph/dinas",
+      "https://elibrary.judiciary.gov.ph/thebookshelf/showdocsfriendly/42/41660",
+      "https://gcatholic.org/churches/asia-east/64188.htm"
+    ]
+  },
+  {
+    "psgc": "097307000",
+    "town": "Dumalinao",
+    "province": "Zamboanga del Sur",
+    "thin": true,
+    "lede": "Dumalinao is a rice and corn town on Pagadian Bay, right next to Pagadian City. A rock formation and cave in Barangay Cuatro-Cuatro is being built up as an ecotourism park, but for now the town is mostly farms and shoreline.",
+    "summary": [
+      "Dumalinao is one of the main rice granaries of Zamboanga del Sur, and corn, often harvested twice a year, is its biggest crop.",
+      "The Subeza Rock Formation and Subeza Cave in Cuatro-Cuatro are the site of an ecotourism park with a planned rope course, still under construction in 2025.",
+      "The town was created on June 16, 1956 from 18 barrios of Pagadian.",
+      "It borders Pagadian City, so it is easy to see in half a day.",
+      "The parish church is dedicated to St. Isidore, patron of farmers."
+    ],
+    "why": "Dumalinao shows the farm country just outside the capital, with ricefields and cornfields running down toward the bay. Keep an eye on the Cuatro-Cuatro park, which should add a reason to stay longer once it opens.",
+    "when": "Go on a dry morning for the fields and the drive. June brings the town's founding anniversary.",
+    "where_to_base": "Stay in Pagadian City, a short ride away, and visit as a half-day trip.",
+    "who": "Travelers based in Pagadian who want a look at farm life, and anyone following the progress of the Cuatro-Cuatro park.",
+    "spots": [
+      {
+        "name": "Subeza Rock Formation and Cave",
+        "type": "cave",
+        "desc": "A rock formation and cave in Barangay Cuatro-Cuatro chosen as the site of Dumalinao's ecotourism park, with a rope course planned at the Subeza Cave site. The DILG regional office inspected the ongoing construction in March 2025.",
+        "tip": "Ask the municipal hall whether the park is open before making the trip out.",
+        "photo_query": "Subeza Rock Formation Cuatro-Cuatro Dumalinao"
+      },
+      {
+        "name": "St. Isidore Parish Church",
+        "type": "church",
+        "desc": "The Catholic parish of Dumalinao, dedicated to St. Isidore, with its parish history listed from 1957, a year after the town was created. It belongs to the Diocese of Pagadian.",
+        "tip": "Ask any tricycle driver in the poblacion for the simbahan.",
+        "photo_query": "St. Isidore Parish Dumalinao Zamboanga del Sur"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Araw ng Dumalinao",
+        "when": "June (the town was created on June 16, 1956)",
+        "desc": "The town's founding anniversary and its main yearly celebration."
+      }
+    ],
+    "history": {
+      "heading": "Split from Pagadian in 1956",
+      "body": "Dumalinao was created on June 16, 1956, when 18 barrios were separated from Pagadian under Republic Act No. 1593. Because Zamboanga del Sur had no congressman at the time, the bill was sponsored by Congressman Alberto Ubay of Zamboanga del Norte.\n\nMartin D. Raluto was appointed the first mayor, with Guillermo Talaid as vice mayor. Though the town has a coastline, farming has always led its economy, with about 6,000 hectares of farmland planted to rice, corn, coconut, banana and root crops.",
+      "source": "https://en.wikipedia.org/wiki/Dumalinao"
+    },
+    "getting_there": {
+      "intro": "Dumalinao borders Pagadian City, so it is a short ride from the capital and its airport.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Pagadian",
+          "subtitle": "about 20 to 30 minutes",
+          "detail": "Westbound buses and vans from the Pagadian City Integrated Bus Terminal can drop you in Dumalinao. Continue to Cuatro-Cuatro by habal-habal."
+        }
+      ],
+      "footer": "Habal-habal are the usual ride to the upland barangays."
+    },
+    "local_tip": "Because the town is so close to the city, pair a morning in Dumalinao with sunset on the Pagadian Boulevard, where locals gather in the late afternoon.",
+    "faq": [
+      {
+        "question": "Is Dumalinao worth visiting?",
+        "answer": "It is a quiet farm town with no finished attractions yet. The ecotourism park at Cuatro-Cuatro may change that, so check its status first."
+      },
+      {
+        "question": "How far is Dumalinao from Pagadian?",
+        "answer": "It borders the city, about 20 to 30 minutes by road."
+      },
+      {
+        "question": "What is the Subeza Rock Formation?",
+        "answer": "A rock formation and cave in Barangay Cuatro-Cuatro that the town is developing into an ecotourism park with a rope course."
+      },
+      {
+        "question": "When is Araw ng Dumalinao?",
+        "answer": "In June, around June 16, the date the town was created in 1956."
+      }
+    ],
+    "tags": ["Farm town", "Ecotourism park", "Near Pagadian", "Rice and corn"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dumalinao",
+      "https://region9.dilg.gov.ph/?p=4066",
+      "https://region9.dilg.gov.ph/pdmu-inspects-cuatro-cuatro-dumalinao-ecotourism-park-progress",
+      "https://gcatholic.org/churches/asia-east/64181.htm",
+      "https://clementine-salamander-b8ag.squarespace.com/blog/zamboanga-del-sur-diy-travel-guide"
+    ]
+  },
+  {
+    "psgc": "097308000",
+    "town": "Dumingag",
+    "province": "Zamboanga del Sur",
+    "thin": false,
+    "lede": "Dumingag is the northernmost town of Zamboanga del Sur, an upland farming town near the Salug Valley that has made its name in organic agriculture. Visitors come to see working organic farms, learn how the program won the town an international award, and meet the Subanen communities that live across its 44 barangays.",
+    "summary": [
+      "Dumingag runs an organic farming program under its Genuine People's Agenda, which earned Mayor Nacianceno Pacalioga the One World Award in 2012.",
+      "Its farmers keep about 98 local rice varieties, so they no longer buy seed from large seed companies.",
+      "Umaleng Organic Diversified Farm in Lower Landing is a certified organic farm that trains interns and makes a handmade soap wrapped in banana leaves.",
+      "The Pakano Festival on December 27, the town's founding anniversary, celebrates Subanen culture.",
+      "It rains on about 270 days a year here, so pack a rain jacket and boots."
+    ],
+    "why": "Dumingag is one of the few towns in Mindanao that has organized itself around organic farming, and several farms take visitors. It makes a good stop for anyone interested in food, seeds and how a small municipality changed the way its people farm.",
+    "when": "Rain falls through much of the year, so plan farm visits for the morning. Come on December 27 for the Pakano Festival.",
+    "where_to_base": "Lodging in town is limited. Most visitors sleep in Pagadian City or come in from Dipolog, about two hours away by van.",
+    "who": "Farmers, students, food lovers and travelers interested in sustainable agriculture and Subanen culture.",
+    "spots": [
+      {
+        "name": "Umaleng Organic Diversified Farm",
+        "type": "farm",
+        "desc": "A diversified organic farm in Mauswagon, Lower Landing, started in 2016 by Girlyn Pacalioga, raising rice, vegetables, fruit trees, native chicken, goats and fish in ponds. It holds a participatory guarantee system organic certification and serves as a learning site for youth interns in organic agriculture. The farm also makes Umaleng Soap, a handmade soap packed in banana leaves.",
+        "tip": "Message the farm ahead to arrange a visit, and ask whether a soap-making session can be included.",
+        "photo_query": "Umaleng Organic Farm Dumingag"
+      },
+      {
+        "name": "Paglinawan Organic Eco Farm",
+        "type": "farm",
+        "desc": "A family-run eco-tourism farm that offers half-day tours: a welcome drink, an introduction to the farm and its products, a walk past the animals, gardens and fishponds, and a farm-to-table lunch made with vegetables from its garden.",
+        "tip": "Book the tour ahead and arrange your own transport; if you get lost, ask anyone in town for Paglinawan Farm.",
+        "photo_query": "Paglinawan Organic Eco Farm Dumingag"
+      },
+      {
+        "name": "Organic Training Post",
+        "type": "market",
+        "desc": "A showroom and training center that displays Dumingag Organics and other local organic products, including the Bukid ni Bogs brand. It is a good first stop to see what the town's farmers make.",
+        "tip": "Shop here for organic products to take home, and ask the staff which farms are receiving visitors that week.",
+        "photo_query": "Dumingag Organic Training Post"
+      },
+      {
+        "name": "St. Joseph Parish Church",
+        "type": "church",
+        "desc": "The Catholic parish of Dumingag under the Diocese of Pagadian, with its parish history listed from 1959, two years after the town was created.",
+        "tip": "Drop by on a Sunday morning, when the parish is busiest.",
+        "photo_query": "St. Joseph Parish Church Dumingag"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Dumingag heirloom rice",
+        "desc": "Rice from the roughly 98 local varieties that Dumingag farmers grow and keep themselves under the town's organic program, with no seed bought from large companies.",
+        "where": "Ask at the Organic Training Post or the farms you visit."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Pakano Festival",
+        "when": "December 27",
+        "desc": "A Subanen festival held on the town's founding anniversary, meant to keep Subanen culture alive."
+      }
+    ],
+    "history": {
+      "heading": "From Little Dumangas to an organic town",
+      "body": "The first people here were Subanen who moved up from the coast and from neighboring Misamis Occidental into what was then jungle and marshland. Settlers from Dumangas in Iloilo are said to have called the place Little Dumangas, the most convincing of several stories behind the name. Dumingag was a barrio of Molave, created in 1950, until President Carlos P. Garcia made it a municipality on December 27, 1957.\n\nUnder Mayor Nacianceno Pacalioga the town turned to organic farming. Teachers were trained in organic methods, the subject entered the schools, farmers formed a marketing cooperative, and the number of organic farmers grew from 20 to about 500 in the first phase. The program won him the One World Award in 2012.",
+      "source": "https://en.wikipedia.org/wiki/Dumingag"
+    },
+    "getting_there": {
+      "intro": "Dumingag is in the north of the province, reachable from Dipolog in Zamboanga del Norte as well as from Pagadian City.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Dipolog",
+          "subtitle": "then about 2 hours by van",
+          "detail": "Dipolog has the closest airport on the northern side. Vans run from Dipolog City to Dumingag."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus or van from Pagadian",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Buses and vans heading north to the Salug Valley towns leave from the Pagadian City Integrated Bus Terminal."
+        }
+      ],
+      "footer": "Habal-habal reach the upland barangays; arrange farm transfers with your host."
+    },
+    "local_tip": "Call ahead before visiting any farm. They are working farms with their own schedules, and the hosts can tell you what is being planted or harvested that week.",
+    "faq": [
+      {
+        "question": "Why is Dumingag called an organic town?",
+        "answer": "Since the late 2000s the town has trained teachers and farmers in organic methods, taught the subject in schools and kept its own local rice seed. The program won the One World Award in 2012."
+      },
+      {
+        "question": "Can I visit organic farms in Dumingag?",
+        "answer": "Yes. Umaleng Organic Diversified Farm and Paglinawan Organic Eco Farm receive visitors by arrangement, so contact them before you go."
+      },
+      {
+        "question": "How do I get to Dumingag?",
+        "answer": "Fly to Dipolog and take a van for about 2 hours, or ride a bus or van from Pagadian City for about 1.5 to 2 hours."
+      },
+      {
+        "question": "When is the Pakano Festival?",
+        "answer": "December 27, the town's founding anniversary."
+      }
+    ],
+    "tags": ["Organic farming", "Farm tours", "Subanen culture", "Agri-tourism"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dumingag",
+      "https://one-world-award.com/nacianceno-mejos-pacalioga.html?lg=d",
+      "https://permacultureresearchph.blogspot.com/2019/01/dumingag-sneak-peak-into-organic-town.html",
+      "https://ati2.da.gov.ph/ati-9/content/article/judith-f-igasan/where-passion-meets-land-umalengs-commitment-organic-farming",
+      "https://lokalee.app/tours/farm-day-tour-with-dining-experience",
+      "https://vigattintourism.com/tourism/articles/The-Great-Festivals-of-Zamboanga-Del-Sur",
+      "https://gcatholic.org/churches/asia-east/64170.htm"
+    ]
+  },
+  {
+    "psgc": "097311000",
+    "town": "Kumalarang",
+    "province": "Zamboanga del Sur",
+    "thin": true,
+    "lede": "Kumalarang is a coastal town on Dumanquilas Bay in southwestern Zamboanga del Sur, living from fishing, rice and coconut. Its name is far older than the town: Ming dynasty records describe a kingdom called Kumalarang whose ruler sailed to China in 1420.",
+    "summary": [
+      "Kumalarang lies on Dumanquilas Bay, between Lapuyan, Lakewood, Bayog and Buug in Zamboanga Sibugay.",
+      "Fish, rice and coconut are its main products.",
+      "The name is linked to a Subanon kingdom that sent missions to the Ming court in the 1400s.",
+      "The modern town was created on August 28, 1959 from barrios of Lapuyan and Malangas.",
+      "There are no developed attractions; base in Pagadian City and pair it with Lapuyan or Lakewood."
+    ],
+    "why": "Kumalarang suits travelers who like history in quiet places. Chinese court records describe a king of Kumalarang who traveled to the Ming court in 1420 and died in Fujian on the way home, and the modern town still carries his kingdom's name.",
+    "when": "Any dry day works. Start early from Pagadian so you can add Lapuyan or Lakewood on the same trip.",
+    "where_to_base": "Pagadian City is the usual base. Travelers coming from the west can also stay in Ipil, Zamboanga Sibugay.",
+    "who": "History buffs and road trippers covering the Dumanquilas Bay towns.",
+    "spots": [
+      {
+        "name": "St. Isidore the Farmer Parish Church",
+        "type": "church",
+        "desc": "The Catholic parish of Kumalarang, which belongs to the Diocese of Ipil rather than Pagadian. Its parish history is listed from 1981.",
+        "tip": "Look in around a weekend Mass, when the church is sure to be open.",
+        "photo_query": "St. Isidore the Farmer Parish Kumalarang"
+      }
+    ],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "A name from the Ming records",
+      "body": "Chinese records from the Ming dynasty name a Subanon kingdom called Kumalarang, written Gumalalang in Chinese, that already existed by the early 15th century. Its ruler, Kanlai Ipentun, received a Ming envoy in 1417, sailed to China with his family in 1420 and died in Fujian in 1421. His son Lapi sent another mission in 1424. Later accounts say the kingdom became a vassal of the Sultanate of Maguindanao.\n\nThe modern municipality was organized on August 28, 1959 through Executive Order No. 356 of President Carlos P. Garcia. It was formed from seven barrios and sitios of Lapuyan, including Barrio Kumalarang as the seat, and six from Malangas.",
+      "source": "https://en.wikipedia.org/wiki/Kingdom_of_Kumalarang"
+    },
+    "getting_there": {
+      "intro": "Kumalarang is on the west side of the province, reached by road from Pagadian City.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus, van or jeepney from Pagadian",
+          "subtitle": "about 2 hours",
+          "detail": "Ask at the Pagadian City Integrated Bus Terminal for the next trip to Kumalarang. Some routes need a transfer along the way."
+        }
+      ],
+      "footer": "Tricycles handle trips around the poblacion."
+    },
+    "local_tip": "Kumalarang sits between Lapuyan and Lakewood, so pair it with the Subanen Heritage House and falls in Lapuyan or the mountain lake at Lakewood to make the drive worth it.",
+    "faq": [
+      {
+        "question": "What is Kumalarang known for?",
+        "answer": "Fishing, rice and coconut farming, and its link to the old Kingdom of Kumalarang named in Ming dynasty records."
+      },
+      {
+        "question": "Are there tourist spots in Kumalarang?",
+        "answer": "Few are developed. Neighboring Lapuyan has a waterfall park and a Subanen heritage house, and Lakewood has its mountain lake."
+      },
+      {
+        "question": "Where should I stay when visiting Kumalarang?",
+        "answer": "Pagadian City, or Ipil in Zamboanga Sibugay if you are coming from the west."
+      }
+    ],
+    "tags": ["Dumanquilas Bay", "Precolonial history", "Coastal town", "Quiet stop"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kumalarang",
+      "https://en.wikipedia.org/wiki/Kingdom_of_Kumalarang",
+      "https://region9.dilg.gov.ph/?p=385",
+      "https://gcatholic.org/churches/asia-east/64482.htm",
+      "https://lagawmindanao.blogspot.com/2012/03/zamboanga-del-sur.html"
+    ]
+  },
+  {
+    "psgc": "097312000",
+    "town": "Labangan",
+    "province": "Zamboanga del Sur",
+    "thin": true,
+    "lede": "Labangan is a town of Subanen, Moro and settler families just northeast of Pagadian City, known to travelers for Pulacan Falls beside the highway. Instead of the usual Christian fiesta it holds the Kalilintad Festival, named for the Meranaw word for peace.",
+    "summary": [
+      "Pulacan Falls in Upper Pulacan is about 12 km from Pagadian City, beside the highway near Camp Major Cesar Sang-an of the Army's 1st Infantry Division.",
+      "The falls feed the Labangan irrigation system and have a permanent Scout campsite that hosts jamborees.",
+      "The Kalilintad Festival in the first week of March celebrates peace among the town's three peoples.",
+      "The poblacion is made up of Upper and Lower Campo Islam.",
+      "Pagadian is close enough for a half-day trip."
+    ],
+    "why": "Labangan gives Pagadian visitors an easy waterfall stop and a look at a town that built its yearly celebration around peace among Subanen, Moro and settler families.",
+    "when": "Come in the first week of March for the Kalilintad Festival. Pulacan Falls carries more water after a few rainy days, but the path in gets slippery then.",
+    "where_to_base": "Stay in Pagadian City, about 20 minutes away, and ride out for the falls.",
+    "who": "Day-trippers from Pagadian, Scouts and campers, and travelers interested in Mindanao's tri-people towns.",
+    "spots": [
+      {
+        "name": "Pulacan Falls",
+        "type": "waterfall",
+        "desc": "A low, wide waterfall in Upper Pulacan where the water drops a few meters and fans out over layers of rock into a catch basin, the whole area covering about 400 square meters. Dense trees and mossy boulders surround it, and it supplies water to the Labangan irrigation system. A permanent Boy and Girl Scout campsite here has hosted regional and provincial jamborees.",
+        "tip": "Ride an Ozamiz-bound bus from the Pagadian terminal, get off near Camp Major Cesar Sang-an and follow the dirt path from the highway, with an offline map in case the conductor does not know the stop.",
+        "photo_query": "Pulacan Falls Labangan Zamboanga del Sur"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Kalilintad Festival",
+        "when": "First week of March",
+        "desc": "Labangan's town celebration, set by municipal ordinance in place of a Christian-style fiesta. Kalilintad is the Meranaw word for peace, and the festival honors the unity of the Subanen, Moro and settler communities."
+      }
+    ],
+    "history": {
+      "heading": "Three peoples, one festival",
+      "body": "Labangan was founded on July 20, 1949 and lies between Pagadian, Tukuran, Midsalip and Sominot. Its people are Subanen, Moro and settler families, and the poblacion itself is made up of Upper and Lower Campo Islam. The 1st Infantry Tabak Division of the Philippine Army is based at Camp Major Cesar Sang-an near Pulacan.\n\nThe town once had a reputation for insecurity and crime, and local leaders credit unity among its three peoples with changing that. The mayor made the Kalilintad Festival official through a municipal ordinance, and because of the town's mix of faiths it takes the place of the Christian-style fiesta most towns in the province hold.",
+      "source": "https://alpha.pna.gov.ph/articles/1220102"
+    },
+    "getting_there": {
+      "intro": "Labangan borders Pagadian City, so the falls and the poblacion are a short ride from the capital and its airport.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Pagadian",
+          "subtitle": "about 20 minutes",
+          "detail": "Take an Ozamiz-bound bus via Osmeña from the Pagadian City Integrated Bus Terminal. Get off at Camp Major Cesar Sang-an for the falls, or at the Labangan stop near the poblacion."
+        }
+      ],
+      "footer": "Tricycles run between the highway and the poblacion."
+    },
+    "local_tip": "Pack water and snacks for Pulacan Falls, since it is a forest path off the highway rather than a resort, and carry your trash back out.",
+    "faq": [
+      {
+        "question": "How far is Pulacan Falls from Pagadian?",
+        "answer": "About 12 km, roughly 20 minutes by bus from the Pagadian City Integrated Bus Terminal."
+      },
+      {
+        "question": "What is the Kalilintad Festival?",
+        "answer": "Labangan's festival of peace, held in the first week of March to celebrate the unity of its Subanen, Moro and settler communities."
+      },
+      {
+        "question": "Can you camp at Pulacan Falls?",
+        "answer": "The area has a permanent Boy and Girl Scout campsite used for jamborees. Ask the municipal hall about permission before pitching a tent."
+      },
+      {
+        "question": "Is Labangan good for a day trip?",
+        "answer": "Yes. Half a day is enough for the falls, with time to return to Pagadian for lunch."
+      }
+    ],
+    "tags": ["Waterfall", "Kalilintad Festival", "Tri-people culture", "Day trip from Pagadian"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Labangan",
+      "https://en.wikipedia.org/wiki/Pulacan_Falls",
+      "https://transitpinas.com/pulacan-falls/",
+      "https://alpha.pna.gov.ph/articles/1220102",
+      "https://lagawmindanao.blogspot.com/2012/03/zamboanga-del-sur.html"
+    ]
+  },
+  {
+    "psgc": "097313000",
+    "town": "Lapuyan",
+    "province": "Zamboanga del Sur",
+    "thin": false,
+    "lede": "Lapuyan is a Subanen town on the northern shore of Dumanquilas Bay, about an hour's drive from Pagadian City. It has a waterfall park, a Subanen heritage house where visitors can eat traditional food and see a small museum, and a harvest festival every October.",
+    "summary": [
+      "The name comes from the Subanen gepuyan, an act of cooking, after hunters who cooked and rested by the river.",
+      "The Subanen Heritage House, set up by the community with the local government, has a mini-museum, Subanen food, hilot massage and rooms.",
+      "Lapuyan Water Falls Park doubles as a venue for meetings and events.",
+      "Kabug Island is a municipal fish sanctuary.",
+      "The Kamgbegu Festival every October 16 marks the harvest and the town's founding day."
+    ],
+    "why": "Lapuyan is one of the easiest places in Zamboanga del Sur to learn about Subanen life from Subanen hosts, with food, healing and history under one roof. The falls and the bay fill out the rest of the day.",
+    "when": "Come on October 16 for the Kamgbegu Festival, when families gather for the harvest with singing, dancing and pangase rice wine. July and August are the wettest months.",
+    "where_to_base": "The Heritage House has air-conditioned family rooms, so you can stay overnight in town. Otherwise base in Pagadian City, about an hour away.",
+    "who": "Culture-minded travelers, families, and anyone who wants to understand the Subanen beyond a festival stage.",
+    "spots": [
+      {
+        "name": "Subanen Heritage House",
+        "type": "museum",
+        "desc": "A heritage house that the Subanen of Lapuyan set up with the local government to show their art, history and cooking. Visitors can tour a mini-museum on Subanen heritage, taste dishes prepared by community cooks and book a hilot massage on a suspended bed. It stands in the Subanen Cultural Village at the municipal compound, which has also hosted a School of Living Tradition.",
+        "tip": "Coordinate with the Lapuyan tourism officer a few days ahead so a host and a meal can be prepared.",
+        "photo_query": "Subanen Heritage House Lapuyan"
+      },
+      {
+        "name": "Lapuyan Falls",
+        "type": "waterfall",
+        "desc": "A waterfall park that the town also uses as a venue for meetings and conferences. Older guides describe the falls as a favorite spot of young Subanen women from Sitio Baga and the nearby sitios.",
+        "tip": "Follow the local road signs to the falls once you reach town, and check with the tourism office whether an event is booked that day.",
+        "photo_query": "Lapuyan Falls Zamboanga del Sur"
+      },
+      {
+        "name": "Kabug Island",
+        "type": "island",
+        "desc": "An island in Lapuyan's municipal waters that the town has declared a fish sanctuary. Lapuyan's fishing grounds and fishponds also supply bangus and prawns.",
+        "tip": "Ask the tourism office about boat hire and sanctuary rules before going, since fishing inside a sanctuary is not allowed.",
+        "photo_query": "Kabug Island Lapuyan"
+      },
+      {
+        "name": "Lapuyan River",
+        "type": "river",
+        "desc": "The widest river in the area, flowing past the poblacion, which grew up on its banks. Subanen tradition says hunters cooked and rested at a spot called Thubig-gepuyan, which gave the river and the town their name.",
+        "tip": "Walk down to the riverbank in the late afternoon, when the heat eases.",
+        "photo_query": "Lapuyan River Zamboanga del Sur"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pangase",
+        "desc": "Subanen rice wine fermented by a traditional process handed down through families. It is shared at the Kamgbegu harvest festival.",
+        "where": "Festival gatherings in October; ask at the Heritage House at other times."
+      },
+      {
+        "name": "Lapuyan bangus",
+        "desc": "Milkfish from Lapuyan's fishponds, one of the town's main fishery products along with prawns raised for export."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Kamgbegu Festival",
+        "when": "October 16",
+        "desc": "A Subanen harvest thanksgiving held on the town's founding day, Gendaw Dlepuyan. Families share home-made food and pangase rice wine with singing, dancing and chanting."
+      }
+    ],
+    "history": {
+      "heading": "Subanen roots and an early mission",
+      "body": "The Subanen are the original people of Lapuyan. They lived upstream along the rivers to stay clear of coastal raiders, and in the Spanish period the area was called Pengolis, from a Subanen phrase for patches of clearing in the forest. Thimuay Imbing was the best known Subanen leader of the region and was visited by General Leonard Wood, and the Mount Imbing range carries his name. A Christian and Missionary Alliance mission school opened in 1912, and missionaries went on to found the first Bible school on the peninsula.\n\nLapuyan was a large barrio of Margosatubig until Executive Order No. 273 made it a municipality on October 16, 1957. Coco Imbing Sia served as the first appointed mayor, and the town was formally inaugurated on April 21, 1958. Its land area shrank when Kumalarang, in 1959, and later Lakewood became towns of their own.",
+      "source": "https://www.lapuyan.gov.ph/about-lapuyan/"
+    },
+    "getting_there": {
+      "intro": "Lapuyan is on the south side of the province, about an hour's drive from Pagadian City.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Pagadian",
+          "subtitle": "about 1 hour",
+          "detail": "Regular trips run on the Pagadian to Lapuyan route from the city's integrated bus terminal."
+        },
+        {
+          "icon": "boat",
+          "title": "By pump boat from Margosatubig",
+          "subtitle": "across Dumanquilas Bay",
+          "detail": "Pump boats link Lapuyan with neighboring Margosatubig across the bay, an alternative if you are already on the Baganian Peninsula."
+        }
+      ],
+      "footer": "Tricycles and habal-habal run to the falls and the barangays."
+    },
+    "local_tip": "Call the municipal tourism office a few days ahead. Meals, hilot sessions and rooms at the Heritage House are arranged by the community, and a heads-up lets them prepare.",
+    "faq": [
+      {
+        "question": "What is Lapuyan known for?",
+        "answer": "Subanen culture, shown at the Subanen Heritage House, plus Lapuyan Falls and the Kamgbegu harvest festival."
+      },
+      {
+        "question": "Can you stay overnight in Lapuyan?",
+        "answer": "Yes. The Subanen Heritage House has air-conditioned family rooms; book through the tourism office."
+      },
+      {
+        "question": "When is the Kamgbegu Festival?",
+        "answer": "Every October 16, the town's founding day."
+      },
+      {
+        "question": "How far is Lapuyan from Pagadian?",
+        "answer": "About an hour by road."
+      },
+      {
+        "question": "Is Lapuyan good for families?",
+        "answer": "Yes. The heritage house and the falls park are easy outings for all ages."
+      }
+    ],
+    "tags": ["Subanen culture", "Waterfall", "Harvest festival", "Heritage house", "Dumanquilas Bay"],
+    "sources": [
+      "https://www.lapuyan.gov.ph/about-lapuyan/",
+      "https://www.lapuyan.gov.ph/lgu-profile/",
+      "https://www.lapuyan.gov.ph/?p=74763",
+      "https://lapuyan.gov.ph/category/latest-events",
+      "https://7641islands.ph/?p=3732",
+      "https://tpb.gov.ph/?p=83806",
+      "https://festivalscape.com/category/philippines/zamboanga-del-sur",
+      "https://lagawmindanao.blogspot.com/2012/03/zamboanga-del-sur.html",
+      "https://en.wikipedia.org/wiki/Lapuyan"
+    ]
+  },
+  {
+    "psgc": "097315000",
+    "town": "Mahayag",
+    "province": "Zamboanga del Sur",
+    "thin": false,
+    "lede": "Mahayag is a farming town in the inland north of Zamboanga del Sur, known around the province for the cold spring resorts of Barangay Tuboran. Spring-fed pools and shaded cottages draw families from nearby towns on weekends and holidays.",
+    "summary": [
+      "Tuboran, 6 to 7 km from the town proper, has spring-fed resorts with cold, clear water; Eriberta and Mabanag sit side by side.",
+      "The road to the springs is mostly cemented and passable by vans, jeeps and habal-habal.",
+      "The resorts get crowded on weekends, holidays and summer breaks; early morning and late afternoon are quieter.",
+      "The Salug River runs through the town, and Barangay Kaangayan has a cave system, neither developed for visitors yet.",
+      "Sunshine Suites and Resort near the Municipal Mall is a DOT-accredited place to stay in town."
+    ],
+    "why": "Mahayag offers an easy cold-water swim in the Zamboanga del Sur uplands, with spring water running straight into big pools. It pairs well with a farm visit in Dumingag, the neighboring town to the west.",
+    "when": "Weekdays are calmest at the springs, since cottages fill up on weekends, holidays and in summer. Go in the morning or late afternoon for cooler air and fewer people.",
+    "where_to_base": "Sunshine Suites and Resort near the Municipal Mall has air-conditioned rooms and two pools, and Eriberta Spring Resort has a few rooms at the springs. Pagadian City has more choice.",
+    "who": "Families with kids, groups of friends on a weekend swim and anyone who prefers cold spring water to the beach.",
+    "spots": [
+      {
+        "name": "Eriberta Spring Resort",
+        "type": "spring",
+        "desc": "An 8-hectare spring resort in Barangay Tuboran, about 7 km from the town proper, fed by a natural spring whose cold, clear water runs down like a river into four large pools for adults and children. Terraced cottages climb the slope above ponds of colorful fish, and there are a few rooms and an on-site kitchen.",
+        "tip": "Reserve a cottage ahead for weekends and holidays, when they are often fully booked.",
+        "photo_query": "Eriberta Spring Resort Mahayag"
+      },
+      {
+        "name": "Mabanag Spring Resort",
+        "type": "spring",
+        "desc": "Next door to Eriberta and the first one you pass on the way in, this 9.7-hectare resort has spring-fed pools with a gentle current, a children's pool and a bridge built across the main swimming pool. Kayaking and videoke cottages are also on offer.",
+        "tip": "Bring a packed lunch and a trash bag, and arrive early in the morning or late in the afternoon to avoid the crowds.",
+        "photo_query": "Mabanag Spring Resort Mahayag"
+      },
+      {
+        "name": "St. Michael Parish Church",
+        "type": "church",
+        "desc": "The Catholic parish of Mahayag under the Diocese of Pagadian, with its parish history listed from 1965. Most households in town are Roman Catholic.",
+        "tip": "Stop by in the town proper on the way back from the springs.",
+        "photo_query": "St. Michael Parish Church Mahayag"
+      }
+    ],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "Where the big trees fell",
+      "body": "The Subanen lived first along Mahayag's riverbanks. Christian settlers set up permanent farms on the plains in 1939, more Visayan migrants came after World War II when the land was still heavy forest, and the Subanen moved up into the hills. The name is traced to the Subanen Boyed Mahayag, a forested and mountainous place, and to the Cebuano mahayag, to become bright, after the big dao trees were cut and sunlight reached the ground.\n\nMahayag began as a sitio of Barangay Molave, then part of Aurora. Executive Order No. 393 of President Carlos P. Garcia made it a separate municipality on May 9, 1960, on a town site donated by Zacarias dela Torre and Pedro Alquizar. Saturnino Mendoza was its first appointed mayor.",
+      "source": "https://www.mahayag.gov.ph/history/"
+    },
+    "getting_there": {
+      "intro": "Mahayag is in the inland north of the province, reached by road from Pagadian City.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Pagadian",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Buses and vans to Mahayag and the other Salug Valley towns leave from the Pagadian City Integrated Bus Terminal."
+        },
+        {
+          "icon": "car",
+          "title": "To the Tuboran springs",
+          "subtitle": "about 15 minutes from the town proper",
+          "detail": "The springs are 6 to 7 km from the poblacion on a mostly cemented road that vans, jeeps and habal-habal can handle."
+        }
+      ],
+      "footer": "Without a car, habal-habal are the easiest way to reach Tuboran."
+    },
+    "local_tip": "Call the resort before a holiday trip, since cottages can be fully booked, and bring a light jacket for the late afternoon because the spring water stays cold.",
+    "faq": [
+      {
+        "question": "What is Mahayag known for?",
+        "answer": "The cold spring resorts of Barangay Tuboran, especially Eriberta and Mabanag."
+      },
+      {
+        "question": "How far are the springs from the town proper?",
+        "answer": "About 6 to 7 km, roughly 15 minutes by vehicle on a mostly cemented road."
+      },
+      {
+        "question": "Is Mahayag good for families?",
+        "answer": "Yes. Both spring resorts have children's pools and cottages, and Eriberta has a kitchen on site."
+      },
+      {
+        "question": "Where can I stay in Mahayag?",
+        "answer": "Sunshine Suites and Resort in town, or one of the rooms at Eriberta Spring Resort. Pagadian City has more choice."
+      },
+      {
+        "question": "Is there an entrance fee at the springs?",
+        "answer": "The resorts are privately run and charge a small entrance fee, with cottages for rent."
+      }
+    ],
+    "tags": ["Cold springs", "Family day trip", "Swimming", "Upland town"],
+    "sources": [
+      "https://www.mahayag.gov.ph/eriberta-spring-resort/",
+      "https://www.mahayag.gov.ph/mabanag-spring-resort/",
+      "https://www.mahayag.gov.ph/sunshine-suits-and-resort/",
+      "https://www.mahayag.gov.ph/history/",
+      "https://discovermabanag.blogspot.com/2025/10/mabanag-spring-resort-hidden-oasis-of.html",
+      "https://en.wikipedia.org/wiki/Mahayag",
+      "https://gcatholic.org/churches/asia-east/64168.htm"
+    ]
+  }
+]

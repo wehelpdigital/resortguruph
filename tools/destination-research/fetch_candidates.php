@@ -201,6 +201,24 @@ foreach ($subjects as $s) {
         $f = array_merge($f, flickr($s['alt_query'], $ctx, $FLICKR_LIC));
         sleep(2);
     }
+    // still little: the research queries can carry extra words (a barangay, "chocolate museum") that no
+    // photo title has, so ask both sources again with the bare name and the town, then (places and foods)
+    // the bare name and "Philippines"
+    if (count($f) + count($c) < 2) {
+        $nm = trim(preg_replace('~\s*\(.*?\)~', '', (string) $s['name']));
+        $more = [trim($nm . ' ' . ($s['place'] ?? ''))];
+        if ($s['kind'] !== 'festival' && str_word_count($nm) >= 2) $more[] = $nm . ' Philippines';
+        // a long name's head ("Malagos Garden Resort" of "... and Chocolate Museum", "Mount Apo" of "... via the X Trail")
+        $head = trim(preg_split('~\s+(?:and|via|at|in|on)\s+~i', $nm)[0]);
+        if ($head !== $nm && str_word_count($head) >= 2) $more[] = trim($head . ' ' . ($s['place'] ?? ''));
+        foreach (array_unique($more) as $q2) {
+            if (count($f) + count($c) >= 2) break;
+            if (strcasecmp($q2, $s['query']) === 0 || strcasecmp($q2, (string) ($s['alt_query'] ?? '')) === 0) continue;
+            $f = array_merge($f, flickr($q2, $ctx, $FLICKR_LIC));
+            sleep(2);
+            if ($commonsOk) { $c = array_merge($c, commons($q2, $ctx, $commonsOk, $bad)); sleep((int) (getenv('COMMONS_GAP') ?: 2)); }
+        }
+    }
     // alternate the two sources so each shows in the first cells of the review sheet
     $list = []; $seenPage = [];
     for ($i = 0; $i < 4 && count($list) < 4; $i++) foreach ([$c[$i] ?? null, $f[$i] ?? null] as $x) if ($x && !isset($seenPage[$x['page']]) && count($list) < 4) { $seenPage[$x['page']] = 1; $list[] = $x; }

@@ -1,0 +1,785 @@
+[
+  {
+    "psgc": "098301000",
+    "town": "Alicia",
+    "province": "Zamboanga Sibugay",
+    "thin": true,
+    "lede": "Alicia is a coastal town in the south of Zamboanga Sibugay and the jumping-off point for Olutanga Island, across the narrow Canalizo Strait at Guicam. It has a few white-sand spots offshore and is one of the province's oyster-farming towns.",
+    "summary": [
+      "Alicia was created in 1951 and marks Araw ng Alicia every August 22.",
+      "Barangay Guicam is the crossing point to Olutanga Island, where the Guicam Bridge has been built over the Canalizo Strait.",
+      "Litayon Island has a white-sand beach and is the town's best-known island.",
+      "Alicia is one of the three main talaba (oyster) farming towns in the province, with Kabasalan and Siay.",
+      "Expect carinderias rather than restaurants; Ipil and Pagadian have the wider choice of rooms and food."
+    ],
+    "why": "Alicia suits travelers bound for Olutanga Island or looking for a simple beach day off the main highway. It is also one of the towns behind Zamboanga Sibugay's name for talaba.",
+    "when": "Weather is fairly even through the year, so pick a calm morning for any boat ride. August 22 brings Araw ng Alicia and December 8 the patronal fiesta.",
+    "where_to_base": "Ipil, about 1.5 hours away by road, and Pagadian, about 2 hours away, have the most rooms. Ask locally about small beach lodgings near Litayon if you want to stay on the coast.",
+    "who": "Island-hoppers heading to Olutanga and travelers happy with plain beaches and fresh seafood.",
+    "spots": [
+      {
+        "name": "Litayon Island",
+        "type": "island",
+        "desc": "A white-sand island tied to Barangay Litayon, named in provincial write-ups beside Pandilusan Island in Payao for its beaches. People come for a swim and for the sunset over the water.",
+        "tip": "Hire a boat in Litayon or ask the municipal hall to point you to a boatman, and bring water, food and sun protection.",
+        "photo_query": "Litayon Island Alicia Zamboanga Sibugay"
+      },
+      {
+        "name": "Guicam Port and the Canalizo Strait",
+        "type": "landmark",
+        "desc": "Barangay Guicam is Alicia's gateway to Olutanga Island, facing Mabuhay across the Canalizo Strait. The Guicam Bridge, about 1.2 km long with its approaches, was built here to link the island's three towns with the mainland.",
+        "tip": "Ask in Alicia whether the bridge is open to traffic before you plan the crossing; otherwise boats leave from Guicam Port.",
+        "photo_query": "Guicam Bridge Alicia Olutanga"
+      },
+      {
+        "name": "Whitesand Atoll",
+        "type": "beach",
+        "desc": "A white-sand spot that the municipality lists among Alicia's tourist destinations. Little is published about it beyond that listing.",
+        "tip": "Ask the municipal hall for directions and a boat contact, and settle the return pickup time before you leave the shore.",
+        "photo_query": "Whitesand Atoll Alicia Zamboanga Sibugay"
+      },
+      {
+        "name": "Kapatagan Ridge",
+        "type": "mountain",
+        "desc": "A ridge that the municipality lists as one of its tourist destinations. Details about the trail and the view have not been published, so treat it as a local walk with a guide.",
+        "tip": "Ask in the poblacion for someone who knows the way and start early, before the midday heat.",
+        "photo_query": "Kapatagan Ridge Alicia Zamboanga Sibugay"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Talaba (oysters)",
+        "desc": "Alicia is one of the three main talaba farming towns of Zamboanga Sibugay, which calls itself the Talaba Capital of the Philippines. The oysters are usually grilled and eaten hot from the shell."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Araw ng Alicia",
+        "when": "August 22",
+        "desc": "The town's founding anniversary, on the date in 1951 when the executive order creating the municipality was signed."
+      },
+      {
+        "name": "Alicia Patronal Fiesta",
+        "when": "December 8",
+        "desc": "The town's patronal fiesta, listed by the municipality for December 8."
+      }
+    ],
+    "history": {
+      "heading": "First proposed as Naga-Naga",
+      "body": "President Elpidio Quirino signed Executive Order No. 468 on August 22, 1951, organizing Alicia out of Margosatubig in the old province of Zamboanga. The new town was first proposed under the name Naga-Naga, which remained the seat of government.\n\nIn 1977 three of its barangays went to the new municipality of Imelda. Alicia now has 27 barangays and serves as the gateway to Olutanga Island through Guicam.",
+      "source": "https://en.wikipedia.org/wiki/Alicia,_Zamboanga_Sibugay"
+    },
+    "getting_there": {
+      "intro": "Alicia is on the south coast of the province, roughly 70 km by road from Ipil and about 100 km from Pagadian. The nearest airports with regular flights are in Pagadian and Zamboanga City.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van or bus from Pagadian",
+          "subtitle": "about 2 hours",
+          "detail": "Vans and buses run from Pagadian toward the Sibugay towns. Ask at the terminal for a trip to Alicia or the nearest transfer point."
+        },
+        {
+          "icon": "car",
+          "title": "By road from Ipil",
+          "subtitle": "about 1.5 hours",
+          "detail": "Roughly 70 km by road from the provincial capital. Ask at the Ipil terminal for vans bound for Alicia."
+        }
+      ],
+      "footer": "Tricycles and habal-habal cover the poblacion and coastal barangays; boats for the islands are hired locally."
+    },
+    "local_tip": "Agree on the return pickup time with your boatman before leaving for Litayon or the atoll, and keep his number with you.",
+    "faq": [
+      {
+        "question": "Where is the jump-off point to Olutanga Island?",
+        "answer": "Barangay Guicam in Alicia, across the Canalizo Strait from Mabuhay. Ask locally whether the Guicam Bridge is open; otherwise take a boat from Guicam Port."
+      },
+      {
+        "question": "Does Alicia have beaches?",
+        "answer": "Yes, offshore. Litayon Island has a white-sand beach, and the municipality also lists a spot called Whitesand Atoll. Both need a hired boat."
+      },
+      {
+        "question": "When is Araw ng Alicia?",
+        "answer": "August 22, the date the town was created in 1951. The patronal fiesta follows on December 8."
+      },
+      {
+        "question": "Where should I stay when visiting Alicia?",
+        "answer": "Ipil, about 1.5 hours away, has the widest choice of rooms. Ask locally about small lodgings near Litayon if you want to stay by the sea."
+      }
+    ],
+    "tags": ["Islands", "Beaches", "Oysters", "Olutanga gateway"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alicia,_Zamboanga_Sibugay",
+      "https://en.wikipedia.org/wiki/Zamboanga_Sibugay",
+      "https://en.wikipedia.org/wiki/Guicam_Bridge",
+      "https://region9.dilg.gov.ph/index.php/lgu/lgu-profile/zamboanga-sibugay/509-alicia",
+      "https://www.philatlas.com/mindanao/r09/zamboanga-sibugay/alicia/litayon.html",
+      "https://sandee.com/philippines/zamboanga-peninsula/alicia/litayun-island",
+      "https://mellecphilippinefestivals.blogspot.com/2010/06/sibug-sibug-festival.html"
+    ]
+  },
+  {
+    "psgc": "098302000",
+    "town": "Buug",
+    "province": "Zamboanga Sibugay",
+    "thin": true,
+    "lede": "Buug is a farming town on the national highway about an hour from Pagadian, on the Dumanquilas Bay side of Zamboanga Sibugay. Its tourism office is building up a cave and waterfall site at Muyo, and the town dances through the Bog Festival in February.",
+    "summary": [
+      "Buug sits on the Pan-Philippine Highway, about 1 to 1.5 hours from Pagadian and close to 2 hours from Ipil.",
+      "The name comes from bog, a Subanen word for secondary forest.",
+      "Muyo Cave and Falls got a concrete access road from the national road in 2023.",
+      "The Bog Festival brings street dancing in late February.",
+      "Rubber and coconut are the main farm products."
+    ],
+    "why": "Buug is an easy stop if you are already on the road between Pagadian and Ipil. The cave and falls at Muyo give a reason to step off the bus for half a day.",
+    "when": "Rain is spread fairly evenly through the year and the town lies outside the typhoon belt. Late February brings the Bog Festival.",
+    "where_to_base": "Pagadian, about an hour away, has the most hotels and restaurants. Buug has a few budget rooms if you want to break the trip.",
+    "who": "Road-trippers on the Pagadian to Zamboanga route and travelers curious about small-town Mindanao.",
+    "spots": [
+      {
+        "name": "Muyo Cave and Falls",
+        "type": "cave",
+        "desc": "A cave and waterfall site that Buug promotes as one of its tourist destinations. In 2023 DPWH concreted a 406-meter access road from the national road junction, which cut the travel time to the site.",
+        "tip": "Hire a tricycle or habal-habal from the poblacion, bring a flashlight for the cave, and ask the municipal tourism office about a guide.",
+        "photo_query": "Muyo Cave and Falls Buug Zamboanga Sibugay"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Bog Festival",
+        "when": "Late February (listed for February 25 to 26)",
+        "desc": "Buug's festival, named after the Subanen word that gave the town its name, with street dance performances."
+      }
+    ],
+    "history": {
+      "heading": "Named for the Subanen forest",
+      "body": "Buug began as a barangay of Margosatubig and passed to Malangas when Margosatubig was divided in 1951. Settlement picked up after the Samar Mining Company opened its Sibuguey project in 1957 and the Pagadian to Zamboanga highway reached the area in 1958.\n\nPresident Carlos P. Garcia created the municipality through Executive Order No. 380 on February 2, 1960. Quirino M. Gonzales, a fisherman and Malangas councilor who pushed for the new town, became its first appointed mayor and is remembered as the Father of Buug. The name comes from bog, a Subanen word for secondary forest, after the forest and stream early travelers found here.",
+      "source": "https://en.wikipedia.org/wiki/Buug"
+    },
+    "getting_there": {
+      "intro": "Buug is on the national highway between Pagadian and Ipil, about 57 km from Pagadian. Pagadian has the nearest airport.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Pagadian",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Buses and vans bound for Ipil and Zamboanga City pass through Buug."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Zamboanga City",
+          "subtitle": "about 5 hours",
+          "detail": "Take a Pagadian-bound bus from Zamboanga City and get off at Buug. The trip passes Ipil about 1 hour 45 minutes before Buug."
+        }
+      ],
+      "footer": "Tricycles and habal-habal handle trips within town and out to Muyo."
+    },
+    "local_tip": "Stop by the municipal tourism office first. It has been working to promote Buug's sites and can connect you with someone who knows the way to Muyo.",
+    "faq": [
+      {
+        "question": "What is Buug known for?",
+        "answer": "It is a highway farming town known for rubber and coconut, the Bog Festival in late February, and Muyo Cave and Falls."
+      },
+      {
+        "question": "How far is Buug from Pagadian?",
+        "answer": "About 57 km, around 1 to 1.5 hours by bus or van."
+      },
+      {
+        "question": "What does the name Buug mean?",
+        "answer": "It comes from bog, a Subanen word for secondary forest. Early Subanen travelers named the place after the forest and stream they found there."
+      }
+    ],
+    "tags": ["Caves", "Waterfalls", "Festivals", "Highway stopover"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Buug",
+      "https://dpwh.gov.ph/DPWH/news/31734",
+      "https://region9.dilg.gov.ph/buug/",
+      "https://mirror.pia.gov.ph/features/2023/08/10/buug-zamboanga-sibugay-fostering-tourism-for-a-brighter-future"
+    ]
+  },
+  {
+    "psgc": "098303000",
+    "town": "Diplahan",
+    "province": "Zamboanga Sibugay",
+    "thin": true,
+    "lede": "Diplahan is a landlocked rice town in the Sibuguey Valley, on the road between Buug and Ipil. Most travelers pass straight through, though the municipality lists a hot spring in Barangay Guinoman.",
+    "summary": [
+      "Diplahan has no coastline; its 22 barangays are mostly farmland.",
+      "The town describes itself as the food production center of the Sibuguey Valley, with palay (rice) as its main crop.",
+      "Guinoman Hot Spring, in the barangay of the same name, is its listed attraction.",
+      "It has an integrated bus terminal on the Pagadian to Ipil route.",
+      "Pagadian is about 1.5 hours away and Ipil a little over an hour."
+    ],
+    "why": "Diplahan is for travelers who would rather see farm country and take a warm soak than lie on a beach. It makes a short rural stop between Buug and the western towns.",
+    "when": "Rain is spread through the year, so check the road to Guinoman after heavy downpours. Any month works for a short stop.",
+    "where_to_base": "Pagadian and Ipil, each roughly 1 to 1.5 hours away by road, have the most lodging. Diplahan works best as a stop on the way.",
+    "who": "Travelers driving the highway who want a short look at the valley's rice country.",
+    "spots": [
+      {
+        "name": "Guinoman Hot Spring",
+        "type": "spring",
+        "desc": "A hot spring in Barangay Guinoman that the municipality lists among Diplahan's tourist destinations. Little else is published, so expect a simple local site rather than a developed resort.",
+        "tip": "Hire a habal-habal from the poblacion and bring a change of clothes.",
+        "photo_query": "Guinoman Hot Spring Diplahan Zamboanga Sibugay"
+      }
+    ],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "A town created twice",
+      "body": "Executive Order No. 180 of October 9, 1965 first created the Municipality of Diplahan in Zamboanga del Sur, from barrios of Malangas, Buug and Siay.\n\nThe town was set up again by law through Batas Pambansa Blg. 48, approved on December 19, 1979, with the seat of government in Barangay Diplahan, and a plebiscite was called for February 21, 1980. Diplahan became part of Zamboanga Sibugay when the province was created in 2001.",
+      "source": "https://www.lawphil.net/statutes/bataspam/bp1979/bp_48_1979.html"
+    },
+    "getting_there": {
+      "intro": "Diplahan is on the road between Pagadian and Ipil, about 72 km from Pagadian and 61 km from Ipil. Pagadian has the nearest airport.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Pagadian",
+          "subtitle": "about 1.5 hours",
+          "detail": "Take a bus or van on the Pagadian to Ipil route and get off at Diplahan."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus or van from Ipil",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Pagadian-bound trips from Ipil pass through Diplahan."
+        }
+      ],
+      "footer": "Habal-habal are the practical ride out to Guinoman and the other barangays."
+    },
+    "local_tip": "Ask at the municipal hall before heading out to Guinoman. Staff can tell you whether the barangay road is passable after rain.",
+    "faq": [
+      {
+        "question": "What is there to see in Diplahan?",
+        "answer": "Mostly rice country and Guinoman Hot Spring. It pairs easily with a stop in Buug or a side trip to Malangas."
+      },
+      {
+        "question": "How do I get to Diplahan?",
+        "answer": "Take a bus or van on the Pagadian to Ipil route. It is about 1.5 hours from Pagadian."
+      },
+      {
+        "question": "Does Diplahan have a beach?",
+        "answer": "No. It is landlocked, so for the sea head to Malangas or Alicia."
+      }
+    ],
+    "tags": ["Hot springs", "Rice farms", "Sibuguey Valley"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diplahan",
+      "https://www.philatlas.com/mindanao/r09/zamboanga-sibugay/diplahan.html",
+      "https://region9.dilg.gov.ph/diplahan/",
+      "https://lawphil.net/executive/execord/eo1965/eo_180_1965.html",
+      "https://www.lawphil.net/statutes/bataspam/bp1979/bp_48_1979.html"
+    ]
+  },
+  {
+    "psgc": "098304000",
+    "town": "Imelda",
+    "province": "Zamboanga Sibugay",
+    "thin": true,
+    "lede": "Imelda is a small, landlocked farming town in the middle of Zamboanga Sibugay, created in 1977 and named after First Lady Imelda Marcos. It has no developed tourist sites, so it is mostly a place you pass on the way to Alicia, Malangas or the highway towns.",
+    "summary": [
+      "Imelda has 18 barangays and is among the least populous towns in the province.",
+      "The municipality was formed from parts of Malangas, Siay and Alicia.",
+      "The town lists no tourist sites, so plan it as a stop rather than a destination.",
+      "Ipil is about an hour away by road and Pagadian a little under 2 hours.",
+      "Low-lying areas can flood in heavy rain, as happened in July 2026."
+    ],
+    "why": "Imelda shows the plain, rural side of Zamboanga Sibugay, with farmland between the larger towns. It works as a waypoint rather than a destination.",
+    "when": "Any month works for a short stop, but avoid spells of heavy rain, when low areas can flood.",
+    "where_to_base": "Stay in Ipil, about an hour away, or in Pagadian. Imelda is better seen on a day trip.",
+    "who": "Travelers curious about small farm towns, or passing through on the way to Alicia and Olutanga Island.",
+    "spots": [],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "A 1977 town named for a First Lady",
+      "body": "Imelda was established on November 11, 1977 through Presidential Decree No. 1239, which took barangays from Malangas, Siay and Alicia, all then in Zamboanga del Sur. The town was named after First Lady Imelda Marcos, and Frank C. Piesta Sr. served as its first mayor.\n\nA long boundary dispute with neighboring Payao over Barangay Guintolan ended in Imelda's favor. The petition was granted in 2015, and the Supreme Court affirmed the decision in 2021.",
+      "source": "https://en.wikipedia.org/wiki/Imelda,_Zamboanga_Sibugay"
+    },
+    "getting_there": {
+      "intro": "Imelda is in the center of the province, roughly 52 km by road from Ipil and 82 km from Pagadian.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By road from Ipil",
+          "subtitle": "about 1 hour",
+          "detail": "Roughly 52 km by road from the provincial capital."
+        },
+        {
+          "icon": "bus",
+          "title": "By van from Pagadian",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Ask at the Pagadian terminal for vans serving Imelda or a nearby town on the way."
+        }
+      ],
+      "footer": "Tricycles and habal-habal serve the poblacion and barangays."
+    },
+    "local_tip": "If you want to see more than the poblacion, ask at the municipal hall for a barangay worth visiting and a driver who knows the farm roads.",
+    "faq": [
+      {
+        "question": "Are there tourist spots in Imelda?",
+        "answer": "The municipality does not list any developed attractions. Nearby Malangas and Alicia have beaches and islands."
+      },
+      {
+        "question": "Why is the town called Imelda?",
+        "answer": "It was named after First Lady Imelda Marcos when it was created in 1977."
+      },
+      {
+        "question": "How do I get to Imelda?",
+        "answer": "By road, about an hour from Ipil or 1.5 to 2 hours from Pagadian."
+      }
+    ],
+    "tags": ["Farm town", "History", "Stopover"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Imelda,_Zamboanga_Sibugay",
+      "https://philatlas.com/mindanao/r09/zamboanga-sibugay/imelda.html",
+      "https://region9.dilg.gov.ph/imelda/",
+      "https://tribune.net.ph/2026/07/12/over-2000-families-affected-by-flooding-in-zamboanga-sibugay"
+    ]
+  },
+  {
+    "psgc": "098305000",
+    "town": "Ipil",
+    "province": "Zamboanga Sibugay",
+    "thin": false,
+    "lede": "Ipil is the capital of Zamboanga Sibugay and the main stop on the highway between Zamboanga City and Pagadian, a working town of banks, terminals and rubber country. Travelers use it as a base for Buluan Island in Sibuguey Bay and for the February oyster grill at the capitol.",
+    "summary": [
+      "Ipil is roughly 135 km by road from Zamboanga City and about the same from Pagadian, around 2.5 to 3 hours either way.",
+      "Buluan Island, a small white-sand island inside a marine sanctuary, is a short boat ride from Barangay Buluan.",
+      "The provincial capitol stands on a hill in Ipil Heights overlooking Sibuguey Bay.",
+      "Every February the province marks its founding here with the Sibug-Sibug Festival and a long talaba (oyster) grill.",
+      "Cebuano is the common language; tricycles and habal-habal handle short trips."
+    ],
+    "why": "Ipil has the most lodging, banks and transport links in the province, which makes it the practical base for the Sibuguey Bay coast. It also hosts the province's biggest celebration, when oysters from the bay's farms are grilled along the capitol grounds.",
+    "when": "Rain is spread through the year and the province sits outside the typhoon belt, so there is no sharp dry season. Come in February for the Sibug-Sibug Festival and the talaba grill, or on May 1 for the town fiesta.",
+    "where_to_base": "Stay in the poblacion near the national highway, where most hotels, banks and the bus and van terminals are. Buluan Island and Kabasalan are short trips from there.",
+    "who": "Travelers crossing western Mindanao by road, and anyone after a quiet island day plus a provincial festival.",
+    "spots": [
+      {
+        "name": "Buluan Island",
+        "type": "island",
+        "desc": "A small, teardrop-shaped island about 2 km off Barangay Buluan in Sibuguey Bay, with a white-sand beach at one end and water clear enough to see your feet. The waters around it are a managed marine sanctuary, and the island itself has only a few huts and a military detachment.",
+        "tip": "The island is privately owned, so arrange the visit with the Provincial Tourism Office at the capitol, then ride a habal-habal to the Buluan port for the 15 to 20 minute boat crossing.",
+        "photo_query": "Buluan Island Ipil Zamboanga Sibugay"
+      },
+      {
+        "name": "Zamboanga Sibugay Provincial Capitol",
+        "type": "landmark",
+        "desc": "The seat of the provincial government stands on a hill in Barangay Ipil Heights, overlooking Sibuguey Bay. Its design draws on Muslim and Subanen motifs, and its grounds host the Sibug-Sibug Festival and the provincial oyster grill each February.",
+        "tip": "Go late in the afternoon for the view over the bay, and stop at the Provincial Tourism Office there if you plan to visit Buluan Island.",
+        "photo_query": "Zamboanga Sibugay Provincial Capitol Ipil"
+      },
+      {
+        "name": "Cathedral of St. Joseph the Worker",
+        "type": "church",
+        "desc": "The seat of the Diocese of Ipil, dedicated to St. Joseph the Worker. Jesuit missionaries dedicated Ipil to St. Joseph in the early 1950s, and the parish church became a cathedral in 1981.",
+        "tip": "Visit on a weekday morning for a quiet look inside, or come on May 1 for the feast, which is also the town fiesta.",
+        "photo_query": "Cathedral of St. Joseph the Worker Ipil"
+      },
+      {
+        "name": "Ipil Rotonda",
+        "type": "landmark",
+        "desc": "The roundabout on the national road, marked by an obelisk, is the town's best-known landmark. In February 2026 its grounds held a 1.3 km line of 24,222 oyster shells that earned the province a Guinness World Records title.",
+        "tip": "Pass by in late February, when festival events spill onto the Rotonda grounds.",
+        "photo_query": "Ipil Rotonda obelisk Zamboanga Sibugay"
+      },
+      {
+        "name": "Doña Josefa Falls",
+        "type": "waterfall",
+        "desc": "A waterfall in Barangay Doña Josefa, listed by the municipality among Ipil's tourist destinations. Little is published about the trail, so expect a rural walk rather than a developed park.",
+        "tip": "Ask at the Doña Josefa barangay hall for someone who knows the trail, and wear shoes that grip on wet rock.",
+        "photo_query": "Dona Josefa Falls Ipil Zamboanga Sibugay"
+      },
+      {
+        "name": "Timalang Cave",
+        "type": "cave",
+        "desc": "A cave in Barangay Timalang, also on the municipality's list of tourist destinations. There is little published detail about its chambers, so treat a visit as a guided exploration.",
+        "tip": "Bring a headlamp and go only with a local guide arranged through the barangay.",
+        "photo_query": "Timalang Cave Ipil Zamboanga Sibugay"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Talaba (grilled oysters)",
+        "desc": "Zamboanga Sibugay calls itself the Talaba Capital of the Philippines, and oysters from the bay's farms are grilled and eaten hot from the shell. In Ipil they star at the February festival, when a line of grills runs along the capitol grounds.",
+        "where": "Capitol grounds during the Sibug-Sibug Festival"
+      },
+      {
+        "name": "Lokot-lokot",
+        "desc": "A crunchy, net-like snack of fried rice-flour batter, made across the Zamboanga Peninsula and counted among Zamboanga Sibugay's local eats."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Sibug-Sibug Festival",
+        "when": "Second half of February, around the province's founding anniversary",
+        "desc": "The province's foundation celebration in Ipil, with street dancing that draws on wedding, healing and harvest rituals, an agri-trade fair of products from the 16 towns, and the Talaba Longest Grill on the capitol grounds."
+      },
+      {
+        "name": "Ipil Town Fiesta",
+        "when": "May 1",
+        "desc": "The feast of St. Joseph the Worker, patron of the cathedral and of the town."
+      }
+    ],
+    "history": {
+      "heading": "From Sanito landing to provincial capital",
+      "body": "Before 1949 the place was Sanito, a swampy landing under barrio Bacalan of Kabasalan that Ilocano settlers used as a docking point. It became a town on July 26, 1949 and was renamed Ipil after the ipil trees that grew there, with Gregorio Dar, an Ilocano from Titay, as its first mayor.\n\nIn 1982 fourteen barangays were split off to form Roseller Lim. On April 4, 1995 about 200 Abu Sayyaf fighters raided Ipil and burned its town center. The town rebuilt, and when Zamboanga Sibugay was carved out of Zamboanga del Sur in 2001, Ipil became the new province's capital.",
+      "source": "https://en.wikipedia.org/wiki/Ipil,_Zamboanga_Sibugay"
+    },
+    "getting_there": {
+      "intro": "Ipil is on the Pan-Philippine Highway between Zamboanga City and Pagadian, and buses run the route through the day. The nearest airports with regular flights are in Zamboanga City and Pagadian.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Zamboanga City",
+          "subtitle": "about 2.5 to 3 hours",
+          "detail": "Buses and UV Express vans leave the Integrated Bus Terminal in Zamboanga City for Ipil and Pagadian. The road distance is roughly 135 km."
+        },
+        {
+          "icon": "bus",
+          "title": "By van from Pagadian",
+          "subtitle": "about 2.5 to 3 hours",
+          "detail": "Vans to Ipil leave from the Pagadian terminal, and Zamboanga-bound buses also stop in Ipil."
+        },
+        {
+          "icon": "plane",
+          "title": "By air via Zamboanga City",
+          "subtitle": "flight, then about 3 hours by road",
+          "detail": "Zamboanga International Airport has regular flights from Manila. Continue to Ipil by bus or van from the city's Integrated Bus Terminal."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion; habal-habal go out to the Buluan port and the barangays."
+    },
+    "local_tip": "See the Provincial Tourism Office at the capitol before heading to Buluan Island. The island is privately owned, and the office arranges visits and can give you a boat contact.",
+    "faq": [
+      {
+        "question": "Is Ipil worth a stop?",
+        "answer": "As a base, yes. It has most of the province's hotels, banks and transport, plus Buluan Island and the capitol view over Sibuguey Bay. One or two nights covers the town and an island day."
+      },
+      {
+        "question": "How do I get to Buluan Island from Ipil?",
+        "answer": "Ride a habal-habal to the port in Barangay Buluan, then take a boat for the 15 to 20 minute crossing. Arrange the visit first with the Provincial Tourism Office, since the island is private."
+      },
+      {
+        "question": "When is the Sibug-Sibug Festival?",
+        "answer": "In the second half of February, around the province's founding anniversary. The highlight is the long talaba grill on the capitol grounds."
+      },
+      {
+        "question": "How far is Ipil from Zamboanga City?",
+        "answer": "About 135 km by road, roughly 2.5 to 3 hours by bus or van from the Integrated Bus Terminal."
+      },
+      {
+        "question": "What should I eat in Ipil?",
+        "answer": "Grilled talaba from the Sibuguey Bay farms, best during the February festival, and lokot-lokot, the fried rice-flour snack of the peninsula."
+      }
+    ],
+    "tags": ["Provincial capital", "Islands", "Oysters", "Festivals", "Sibuguey Bay"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ipil,_Zamboanga_Sibugay",
+      "https://langyaw.com/2012/04/16/buluan-island-beautiful-pristine-relaxing",
+      "https://transitpinas.com/into-the-tranquil-waters-of-buluan-island-zamboanga-sibugay/",
+      "https://langyaw.com/2013/05/28/zamboanga-sibugay-at-the-crossroads/",
+      "https://region9.dilg.gov.ph/ipil/",
+      "https://gcatholic.org/churches/asia/1877.htm",
+      "https://en.wikipedia.org/wiki/Diocese_of_Ipil",
+      "https://tpb.gov.ph/?p=83814",
+      "https://tribune.net.ph/2025/02/18/zambos-sibug-sibug-festival-opens",
+      "https://newsline.ph/zamboanga-sibugay-breaks-guinness-record-with-24222-talaba-shells/",
+      "https://en.wikivoyage.org/wiki/Zamboanga_Sibugay"
+    ]
+  },
+  {
+    "psgc": "098306000",
+    "town": "Kabasalan",
+    "province": "Zamboanga Sibugay",
+    "thin": true,
+    "lede": "Kabasalan is a coastal town on Sibuguey Bay, about half an hour east of Ipil, known for big mud-grown oysters and for the old Goodyear rubber plantation now owned by its former workers.",
+    "summary": [
+      "Kabasalan oysters are buried in mud until mature instead of hung on sticks, and residents call them the biggest in the country.",
+      "Barangay Goodyear holds a rubber estate of about 1,000 hectares, once run by a Goodyear subsidiary and owned since 1992 by its farmworkers' cooperative.",
+      "The name comes from basal, the Subanen word for playing the agung.",
+      "Kabungbungan Falls is the waterfall the municipality lists for visitors.",
+      "Ipil is about 21 km away, so Kabasalan is an easy half-day trip from the capital."
+    ],
+    "why": "Come for the oysters and the rubber country, the two things that shaped how this part of Sibugay makes a living. It is close enough to Ipil to visit without changing hotels.",
+    "when": "Weather is fairly even through the year. February 10 brings the Kalasikas Festival, and the provincial oyster grill in Ipil follows later that month.",
+    "where_to_base": "Ipil, about 30 minutes away, has the most rooms. The old expatriate residence at the Goodyear plantation has been turned into a resort with a pool and bar; ask locally whether it takes overnight guests.",
+    "who": "Food travelers after fresh oysters and anyone interested in plantation history.",
+    "spots": [
+      {
+        "name": "Goodyear Rubber Plantation",
+        "type": "farm",
+        "desc": "A rubber estate of about 1,000 hectares in Barangay Goodyear, once run by the Philippine Rubber Project Co., a subsidiary of Goodyear. Since 1992 it has belonged to 312 agrarian reform beneficiaries organized as the GARBEMCO cooperative, who still tap and replant the trees.",
+        "tip": "It is a working farm, so check in at the cooperative office in Goodyear before walking into the plantation.",
+        "photo_query": "Goodyear rubber plantation Kabasalan Zamboanga Sibugay"
+      },
+      {
+        "name": "Kabungbungan Falls",
+        "type": "waterfall",
+        "desc": "A waterfall that the municipality lists as Kabasalan's tourist destination. Few details are published about the trail or the falls themselves.",
+        "tip": "Ask at the municipal hall for directions and a local guide before setting out.",
+        "photo_query": "Kabungbungan Falls Kabasalan Zamboanga Sibugay"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Kabasalan talaba (oysters)",
+        "desc": "Kabasalan's oysters are grown buried in mud rather than on sticks, which residents credit for their size, and they are grilled and eaten hot from the shell. The oyster beds in Barangay Concepcion also supply seed oysters to farms elsewhere in the province."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Kalasikas Festival",
+        "when": "February 10",
+        "desc": "Kabasalan's town festival, listed by the municipality for February 10. Ask at the municipal hall for the year's program."
+      }
+    ],
+    "history": {
+      "heading": "Agung country turned rubber country",
+      "body": "Kabasalan's first inhabitants were Subanen, and the name comes from basal, their word for playing the agung, a gong they favor. The town counts 1917 as its founding year, and in 1956 part of its territory went to the new town of Siay.\n\nThe Philippine Rubber Project Co., a subsidiary of Goodyear International of Akron, Ohio, ran a rubber plantation of about 1,000 hectares here. The government acquired it through agrarian reform in 1992 and turned it over to 312 farmworker beneficiaries, whose cooperative still runs the estate.",
+      "source": "https://en.wikipedia.org/wiki/Kabasalan"
+    },
+    "getting_there": {
+      "intro": "Kabasalan is on the national highway about 21 km east of Ipil and roughly 156 km from Zamboanga City.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Ipil",
+          "subtitle": "about 30 minutes",
+          "detail": "Pagadian-bound buses and vans from Ipil pass through Kabasalan."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Zamboanga City",
+          "subtitle": "about 3 to 3.5 hours",
+          "detail": "Take a bus bound for Ipil or Pagadian from the Integrated Bus Terminal and get off at Kabasalan."
+        }
+      ],
+      "footer": "Tricycles and habal-habal reach Goodyear and the coastal barangays."
+    },
+    "local_tip": "Time your trip for February. The Kalasikas Festival on the 10th and the provincial talaba grill in Ipil later in the month fit into one visit.",
+    "faq": [
+      {
+        "question": "What is Kabasalan known for?",
+        "answer": "Its oysters, grown buried in mud, and the former Goodyear rubber plantation in Barangay Goodyear."
+      },
+      {
+        "question": "How far is Kabasalan from Ipil?",
+        "answer": "About 21 km, roughly 30 minutes by bus or van."
+      },
+      {
+        "question": "When is the Kalasikas Festival?",
+        "answer": "The municipality lists it for February 10."
+      },
+      {
+        "question": "Can I visit the rubber plantation?",
+        "answer": "It is a working cooperative farm, so ask at the cooperative office in Goodyear before going in."
+      }
+    ],
+    "tags": ["Oysters", "Rubber plantation", "Sibuguey Bay", "Farm visits"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kabasalan",
+      "https://philstar.com/lifestyle/travel-and-tourism/2004/03/21/243400/world-sibugay146s-oyster",
+      "https://cda.gov.ph/region-9/goodyear-agrarian-reform-beneficiaries-multi-purpose-cooperative-story-and-its-impact-on-peoples-lives/",
+      "https://region9.bfar.da.gov.ph/?p=1808",
+      "https://region9.dilg.gov.ph/kabasalan/",
+      "https://en.wikivoyage.org/wiki/Zamboanga_Sibugay"
+    ]
+  },
+  {
+    "psgc": "098307000",
+    "town": "Mabuhay",
+    "province": "Zamboanga Sibugay",
+    "thin": true,
+    "lede": "Mabuhay covers the northeastern part of Olutanga Island, facing Alicia across the Canalizo Strait. It is a small fishing and farming town and the first step onto an island that is working to open up to visitors.",
+    "summary": [
+      "Mabuhay is one of three towns on Olutanga Island, with Talusan and Olutanga.",
+      "It faces the Moro Gulf and has 18 barangays.",
+      "The town lists Simangol Island as its attraction; the dive islets and sea snake sanctuary at Pulo Mabao and Pulo Laum are in neighboring Olutanga town.",
+      "Mabuhay is one of the coastal towns that supply oysters for the province's talaba celebration.",
+      "Access is through Guicam in Alicia, where a bridge has been built across the strait."
+    ],
+    "why": "Mabuhay suits travelers who want island life without a long sea crossing, with the rest of Olutanga Island's coast and islets within reach.",
+    "when": "Pick calm-weather days for boat trips around the island. Araw ng Mabuhay falls in late January.",
+    "where_to_base": "Lodging on Olutanga Island is limited, so most travelers base in Ipil or Pagadian. Ask at the municipal hall about small local lodgings if you want to stay on the island.",
+    "who": "Patient travelers comfortable with simple facilities and arranging boats on the spot.",
+    "spots": [
+      {
+        "name": "Simangol Island",
+        "type": "island",
+        "desc": "An island that the municipality lists as its tourist destination. Little is published about it beyond that listing.",
+        "tip": "Hire a boat through the municipal hall or barangay officials and agree on a pickup time before you go.",
+        "photo_query": "Simangol Island Mabuhay Zamboanga Sibugay"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Talaba (oysters)",
+        "desc": "Mabuhay is among the coastal towns whose oyster farms supply the province's February talaba celebration in Ipil. Oyster farming is a household income for many families on the coast."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Araw ng Mabuhay",
+        "when": "January 24 to 25",
+        "desc": "The town's anniversary celebration, as listed by the municipality."
+      }
+    ],
+    "history": {
+      "heading": "Carved from Olutanga",
+      "body": "Mabuhay was first created by Executive Order No. 176 on October 9, 1965, from barrios of the municipality of Olutanga, then part of Zamboanga del Sur. Republic Act No. 4876 of 1967 set it up by law, with the seat of government at Barrio Mabuhay.\n\nOlutanga Island was long seen as a hiding place for lawless groups, which kept visitors away. In 2021 the island's three towns began work with the Mindanao Development Authority on a master plan to make the island a tourism and agro-fishery hub.",
+      "source": "https://lawphil.net/statutes/repacts/ra1967/ra_4876_1967.html"
+    },
+    "getting_there": {
+      "intro": "Mabuhay is reached from mainland Zamboanga Sibugay through Guicam in Alicia, across the Canalizo Strait.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By road from Ipil via Alicia",
+          "subtitle": "about 2 hours, more with a boat crossing",
+          "detail": "Travel by van or car to Alicia, then cross to Olutanga Island at Guicam."
+        },
+        {
+          "icon": "boat",
+          "title": "By boat from Guicam Port",
+          "subtitle": "short crossing",
+          "detail": "Boats cross the Canalizo Strait from Guicam Port in Alicia. Ask whether the Guicam Bridge is open to vehicles before you go."
+        }
+      ],
+      "footer": "Habal-habal and tricycles get around the island."
+    },
+    "local_tip": "Check the status of the Guicam Bridge with the Alicia or Mabuhay municipal hall before setting out, since it decides whether you drive across or take a boat.",
+    "faq": [
+      {
+        "question": "How do I get to Mabuhay?",
+        "answer": "Travel to Alicia, then cross the Canalizo Strait at Guicam, by boat or over the Guicam Bridge if it is open."
+      },
+      {
+        "question": "What is there to see in Mabuhay?",
+        "answer": "The town lists Simangol Island. The dive islets of Pulo Mabao and Pulo Laum, with their sea snake sanctuary, are in neighboring Olutanga town."
+      },
+      {
+        "question": "When is Araw ng Mabuhay?",
+        "answer": "The municipality lists it for January 24 to 25."
+      }
+    ],
+    "tags": ["Olutanga Island", "Islands", "Oysters", "Fishing town"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mabuhay,_Zamboanga_Sibugay",
+      "https://www.philatlas.com/mindanao/r09/zamboanga-sibugay/mabuhay.html",
+      "https://region9.dilg.gov.ph/mabuhay/",
+      "https://lawphil.net/statutes/repacts/ra1967/ra_4876_1967.html",
+      "https://lawphil.net/executive/execord/eo1965/eo_176_1965.html",
+      "https://mb.com.ph/2021/05/03/olutanga-island-from-pirates-lair-to-mindanaos-next-tourism-destination",
+      "https://en.wikipedia.org/wiki/Guicam_Bridge",
+      "https://newsline.ph/?p=66194"
+    ]
+  },
+  {
+    "psgc": "098308000",
+    "town": "Malangas",
+    "province": "Zamboanga Sibugay",
+    "thin": false,
+    "lede": "Malangas is a coal and harbor town on Dumanquilas Bay, at the southeastern end of Zamboanga Sibugay. Its coast has a white-sand sandbar at Kigay, an islet called Muyong and a lighthouse on the heights east of town.",
+    "summary": [
+      "Coal has been mined here since the early 1930s, and the town has twin ports, one for coal and one for passengers.",
+      "Kigay Sandbar Beach got a concrete access road in 2022.",
+      "Isla Muyong is an offshore islet with white-sand beaches.",
+      "The municipal beach resort at Bunker, beside the coal port, is the town's best-known beach.",
+      "Araw ng Malangas is celebrated on July 23."
+    ],
+    "why": "Malangas pairs a working coal port with quiet beaches and islets that see mostly local visitors. It makes a good add-on if you are already in Buug, Diplahan or Imelda.",
+    "when": "Go on a calm, clear day for the sandbar and the islets; rain falls through the year, so check the forecast. July 23 brings the town's anniversary.",
+    "where_to_base": "Pagadian has the widest choice of rooms, and Ipil works if you are coming from the west. Malangas itself is easiest as a day trip.",
+    "who": "Beachgoers who like uncrowded spots and travelers interested in mining towns and lighthouses.",
+    "spots": [
+      {
+        "name": "Kigay Sandbar Beach",
+        "type": "beach",
+        "desc": "A white-sand sandbar and beach in Barangay Kigay that DPWH called an emerging tourist spot when it finished a 930-meter access road in 2022. Facilities are minimal, so it suits a swim and a picnic.",
+        "tip": "Bring water, food and shade, and ask locals about the tide, since a sandbar shows best when the water is low.",
+        "photo_query": "Kigay Sandbar Malangas Zamboanga Sibugay"
+      },
+      {
+        "name": "Isla Muyong",
+        "type": "island",
+        "desc": "An islet off Malangas with white-sand beaches, one of several small, uninhabited islands near the town's shoreline.",
+        "tip": "Hire a boat on the shore and agree on the return time before you leave.",
+        "photo_query": "Muyong Island Malangas Zamboanga Sibugay"
+      },
+      {
+        "name": "Malangas Lighthouse",
+        "type": "landmark",
+        "desc": "A round light tower of white steel and fiberglass, about 14 meters tall, on the heights east of town in Barangay Dansulao. It is an active light marking the harbor on the west side of Dumanquilas Bay.",
+        "tip": "Ask locals before walking up to the tower, since access to the site is not well documented.",
+        "photo_query": "Malangas Lighthouse Dansulao"
+      },
+      {
+        "name": "Bunker Municipal Beach Resort",
+        "type": "beach",
+        "desc": "The best-known beach in Malangas is the municipal government's beach resort at Bunker, the site of the town's coal port. Nearby residents come here often to swim.",
+        "tip": "Ask at the municipal hall about opening hours before going.",
+        "photo_query": "Malangas Bunker beach resort Zamboanga Sibugay"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Araw ng Malangas",
+        "when": "July 23",
+        "desc": "The town's founding anniversary, as listed by the municipality."
+      }
+    ],
+    "history": {
+      "heading": "Taro, coal and a harbor",
+      "body": "Malangas was created by Republic Act No. 654 in 1951 from twenty barrios of Margosatubig. The name is probably from malanga, taro, which residents are said to have planted when the Spaniards visited. Parts of its territory later went to Siay in 1956 and to Imelda in 1977.\n\nCoal mining began in the early 1930s, and the Malangas Coal Reservation was set up in 1938. PNOC-EC, the exploration arm of the state oil company, has operated the mines here, including the Integrated Little Baguio colliery, an underground mine.",
+      "source": "https://en.wikipedia.org/wiki/Malangas"
+    },
+    "getting_there": {
+      "intro": "Malangas is at the southeastern tip of the province on Dumanquilas Bay, about 79 km by road from Pagadian and 67 km from Ipil.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van from Pagadian",
+          "subtitle": "about 1.5 to 2.5 hours",
+          "detail": "Vans run from Pagadian toward the Sibugay towns. Ask at the terminal for one serving Malangas."
+        },
+        {
+          "icon": "car",
+          "title": "By road from Ipil",
+          "subtitle": "about 1.5 hours",
+          "detail": "Roughly 67 km by road from the provincial capital."
+        }
+      ],
+      "footer": "Tricycles and habal-habal go to Kigay and Dansulao; boats for the islets are hired on the shore."
+    },
+    "local_tip": "Hire one habal-habal driver for the day. He can take you to Kigay, the lighthouse road and the Bunker beach and wait while you swim.",
+    "faq": [
+      {
+        "question": "What is Malangas known for?",
+        "answer": "Coal mining since the 1930s, its twin coal and passenger ports, and quiet beaches like Kigay Sandbar."
+      },
+      {
+        "question": "Are there beaches in Malangas?",
+        "answer": "Yes. Kigay Sandbar Beach and the municipal beach resort at Bunker are the main ones, and Isla Muyong has white sand offshore."
+      },
+      {
+        "question": "How do I get to Malangas from Pagadian?",
+        "answer": "By van or car, roughly 1.5 to 2.5 hours on about 79 km of road."
+      },
+      {
+        "question": "When is Araw ng Malangas?",
+        "answer": "July 23."
+      }
+    ],
+    "tags": ["Beaches", "Sandbar", "Lighthouse", "Coal history", "Dumanquilas Bay"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Malangas",
+      "https://dpwh.gov.ph/DPWH/news/26963",
+      "https://ibiblio.org/lighthouse/phmz.htm",
+      "https://region9.dilg.gov.ph/malangas/",
+      "https://sandee.com/philippines/zamboanga-peninsula/malangas/malangas-kigay-sandbar"
+    ]
+  }
+]

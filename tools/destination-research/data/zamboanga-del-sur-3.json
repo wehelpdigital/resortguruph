@@ -1,0 +1,853 @@
+[
+  {
+    "psgc": "097332000",
+    "town": "Zamboanga City",
+    "province": "Zamboanga del Sur",
+    "thin": false,
+    "lede": "Zamboanga City sits at the southern tip of the Zamboanga Peninsula, a port city of about a million people where Chavacano, a Spanish-based creole, is the everyday language. Travelers come for Fort Pilar, the pink sand of Great Santa Cruz Island, the Once Islas off the east coast and a seafood table built around curacha.",
+    "summary": [
+      "Fort Pilar dates from 1635 and holds an open-air shrine to Our Lady of the Pillar and a regional branch of the National Museum.",
+      "Boats to Great Santa Cruz Island leave from the Paseo del Mar jetty, about 15 minutes each way, and the island takes visitors from morning to early afternoon.",
+      "Once Islas trips need registration at the City Tourism Office on Paseo del Mar at least a day ahead.",
+      "October is festival month, with the Zamboanga Hermosa Festival and the vinta race of the Regatta de Zamboanga.",
+      "Chavacano is the common language, with Tausug and Cebuano also widely spoken, and Filipino and English understood."
+    ],
+    "why": "Few Philippine cities put Spanish-era stone, Moro and Sama sea culture and Yakan weaving within a short ride of each other the way Zamboanga does. The islands add pink sand, sandbars and snorkeling without another flight.",
+    "when": "February is the driest month and October the wettest, though rain here is light by Philippine standards. October is also Hermosa Festival month, so book rooms early if you come then.",
+    "where_to_base": "Stay downtown, near Fort Pilar and Paseo del Mar, since the Santa Cruz boats and the Once Islas registration both start there and the heritage sites are within walking distance.",
+    "who": "History buffs, food travelers and beach lovers who want islands and a city in one trip.",
+    "spots": [
+      {
+        "name": "Fort Pilar",
+        "type": "heritage",
+        "desc": "The Jesuit engineer Melchor de Vera laid the cornerstone of the Real Fuerte de San José on June 23, 1635, and the fort was rebuilt in 1718 to 1719 and renamed for Our Lady of the Pillar. A relief of the Virgin set on the eastern wall in 1734 is now an open-air shrine where people light candles, and the National Museum branch inside shows relics from the Griffin shipwreck and a gallery of the marine life of Zamboanga, Basilan and Sulu. It has been a National Cultural Treasure since 1973.",
+        "tip": "See the museum first, then walk out to Paseo del Mar next door for sunset.",
+        "photo_query": "Fort Pilar Zamboanga City"
+      },
+      {
+        "name": "Paseo del Mar",
+        "type": "park",
+        "desc": "The seaside esplanade beside Fort Pilar is where the city comes out in the evening, with food stalls, a playground and a wide view of the water toward Santa Cruz Island. The jetty for the Santa Cruz boats and the City Tourism Office are here, and some stalls cook curacha.",
+        "tip": "Come around sunset and stay for dinner at the stalls; it is a short walk from City Hall and Plaza Pershing.",
+        "photo_query": "Paseo del Mar Zamboanga City"
+      },
+      {
+        "name": "Great Santa Cruz Island",
+        "type": "beach",
+        "desc": "A small inhabited island about 4 km off downtown, known for sand tinted pink by crushed red organ pipe coral, which shows best on wet sand. It is part of the Great and Little Santa Cruz Islands Protected Landscape and Seascape, and tours include a paddle boat ride through the mangrove lagoon and a stop at the Sama-Bajau cemetery with its wooden boat-shaped grave markers. Currents off the beach are strong, so swim close to shore.",
+        "tip": "Book at the tourism office inside Paseo del Mar, take an early boat since the island closes in the early afternoon, and leave sand, shells and single-use plastic behind as the rules require.",
+        "photo_query": "Great Santa Cruz Island pink beach Zamboanga"
+      },
+      {
+        "name": "Once Islas",
+        "type": "island",
+        "desc": "A group of eleven islands off the city's east coast, of which Bisaya-Bisaya, Sirommon and Baung-Baung are the ones open to visitors. Expect sandbars at low tide, a snorkeling spot off Sirommon, a trail around part of Bisaya-Bisaya and a viewdeck on Baung-Baung reached by 248 steps. Daily visitor numbers are capped.",
+        "tip": "Register at the City Tourism Office on Paseo del Mar at least a day ahead, then ride about an hour to the jump-off pier in Barangay Panubigan; trips do not run on Fridays, so confirm the schedule.",
+        "photo_query": "Once Islas Zamboanga City"
+      },
+      {
+        "name": "Pasonanca Park",
+        "type": "park",
+        "desc": "Laid out in 1912 in the higher ground north of downtown, Pasonanca Park has public swimming pools, picnic cottages, a butterfly garden and a tree house built in 1960 that can be borrowed for a night. Beyond it lies Pasonanca Natural Park, a 12,107-hectare forest watershed that was inaugurated as an ASEAN Heritage Park in 2024.",
+        "tip": "Go on a weekday morning when the pools are quieter, and ask the Office of the Mayor ahead of time if you want to stay in the tree house.",
+        "photo_query": "Pasonanca Park tree house Zamboanga"
+      },
+      {
+        "name": "Yakan Weaving Village",
+        "type": "heritage",
+        "desc": "In Upper Calarian, about 7 km from City Hall on the west coast road, Yakan families weave on large looms and sell their cloth from small stalls. The bold geometric patterns turn up as table runners, bags, blankets and the semmek used for traditional dress, and a single meter of cloth takes a week or more to weave.",
+        "tip": "It is open from morning into the evening; ask before photographing the weavers and buy straight from them.",
+        "photo_query": "Yakan Weaving Village Zamboanga City"
+      },
+      {
+        "name": "Taluksangay Mosque",
+        "type": "heritage",
+        "desc": "In Barangay Taluksangay on the east coast, about 30 minutes from downtown, this mosque was built in 1885 and is counted as the oldest in western Mindanao. It is still a working mosque for the coastal community around it.",
+        "tip": "Dress modestly, avoid prayer times, especially Friday midday, and ask permission before going in or taking photos.",
+        "photo_query": "Taluksangay Mosque Zamboanga City"
+      },
+      {
+        "name": "Merloquet Falls",
+        "type": "waterfall",
+        "desc": "A two-tiered waterfall in Barangay Sibulao, near the city's border with Zamboanga Sibugay, where water spreads over layered rock like a pleated curtain. A stairway of more than 300 steps leads down to the pool, so the climb back up is the real workout.",
+        "tip": "Plan a full day: take a bus or van bound for Ipil, Pagadian or Dipolog, get off at Barangay Vitali, then ride a habal-habal about 14 km to the jump-off.",
+        "photo_query": "Merloquet Falls Zamboanga City"
+      },
+      {
+        "name": "Canelar Barter Trade",
+        "type": "market",
+        "desc": "An open-air market in Barangay Camino Nuevo selling goods brought in from Malaysia: batik shirts, scarves and other textiles, coffee, chocolates and instant noodles. Many visitors stop here for pasalubong before flying out.",
+        "tip": "Go before mid-afternoon, since stalls close around 5:30 PM.",
+        "photo_query": "Canelar Barter Trade Center Zamboanga"
+      },
+      {
+        "name": "R.T. Lim Boulevard",
+        "type": "viewpoint",
+        "desc": "The seaside boulevard, formerly Cawa-Cawa, is where locals walk at sunset and vendors set up at night with balut, mee goreng and other street food. It is also the course of the Regatta de Zamboanga, when vintas race along the shore with their colored sails.",
+        "tip": "Come before sunset and stay for street food; jeepneys from the public market near City Hall run along it.",
+        "photo_query": "R.T. Lim Boulevard Zamboanga City sunset"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Curacha with Alavar sauce",
+        "desc": "Curacha is the spanner crab, steamed or boiled and served in Alavar sauce, a rich mix of coconut milk and crab fat. It is the seafood dish the city is best known for.",
+        "where": "Alavar's Seafood House in Tetuan, Vista del Mar, and some stalls at Paseo del Mar"
+      },
+      {
+        "name": "Knickerbocker",
+        "desc": "Zamboanga's cold dessert of chopped fruit, gulaman and nata de coco in condensed milk, topped with strawberry ice cream. It was created at Hacienda de Palmeras and spread to dessert spots across the city.",
+        "where": "Hacienda de Palmeras and dessert shops around the city"
+      },
+      {
+        "name": "Satti",
+        "desc": "A Tausug breakfast of small grilled meat skewers in a spicy red sauce, eaten with rice cakes, and a staple of the city's Moro cooking.",
+        "where": "Satti houses such as Jimmy's Satti and Andi's Special Satti"
+      },
+      {
+        "name": "Chupa kulo",
+        "desc": "Mangrove snails (bagungon) simmered in coconut milk with squash and pako fern, a specialty of Santa Cruz Island.",
+        "where": "Ask on a Santa Cruz Island tour"
+      },
+      {
+        "name": "Apa",
+        "desc": "A crisp, rolled wafer sold as a snack and pasalubong, closely tied to the plaza across from Fort Pilar.",
+        "where": "Plaza Pilar, across from Fort Pilar"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Zamboanga Hermosa Festival",
+        "when": "Late September through October, peaking on October 12",
+        "desc": "The city's month-long fiesta for Our Lady of the Pillar, patroness of Fort Pilar, with a fluvial parade, street dancing, a lechon festival, a regional trade fair and the Mascota de Zamboanga, a pageant of Spanish-era terno gowns."
+      },
+      {
+        "name": "Regatta de Zamboanga",
+        "when": "The Sunday before October 12",
+        "desc": "Vintas race along R.T. Lim Boulevard under paddle power, with their colored sails on show. The vinta is the traditional boat of the Sama-Bajau and other Moro peoples, and the race is the high point of Hermosa month."
+      }
+    ],
+    "history": {
+      "heading": "A fort city with its own Spanish",
+      "body": "Spain chose this tip of the peninsula for a garrison in 1569, and on June 23, 1635, the cornerstone of Fort San José, now Fort Pilar, was laid, the date the city counts as its founding. The fort guarded the south against Moro raids, was abandoned in 1662 when the troops were pulled back to Manila to face Koxinga, and was rebuilt in 1718 to 1719 under the name of Our Lady of the Pillar.\n\nThe Spanish past lives on in Chavacano, a creole that takes most of its words from Spanish and much of its grammar from local languages such as Subanon. Zamboanga became a chartered city through Commonwealth Act No. 39, signed on October 12, 1936, and was inaugurated on February 26, 1937.",
+      "source": "https://en.wikipedia.org/wiki/Zamboanga_City"
+    },
+    "getting_there": {
+      "intro": "Most visitors fly into Zamboanga International Airport in Barangay Canelar, a short ride from downtown. The city is also a major port and the end of the bus line down the peninsula.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "By plane from Manila, Cebu or Davao",
+          "subtitle": "daily domestic flights",
+          "detail": "Philippine Airlines and Cebu Pacific fly in from Manila and Cebu, with other routes from Davao, Iloilo and Tawi-Tawi. The airport is about 3 km from the main port."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ship",
+          "subtitle": "from the Visayas, Basilan, Sulu and Sandakan",
+          "detail": "Ships link the port with Manila, Cebu, Iloilo, Dumaguete, Dipolog, Isabela City in Basilan, Jolo and Bongao, and a ferry runs to Sandakan in Malaysia. Schedules change, so check with the shipping lines."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Pagadian, Dipolog or Cagayan de Oro",
+          "subtitle": "8 to 9 hours from Cagayan de Oro",
+          "detail": "Rural Transit and other lines end at the Integrated Bus Terminal in Divisoria, with trips from Ipil, Pagadian, Dipolog, Ozamiz, Iligan and Cagayan de Oro."
+        }
+      ],
+      "footer": "Jeepneys, tricycles and bajaj cover the city, taxis gather at the malls and airport, and tricycles can be booked through Grab. Keep valuables close in the crowded downtown area, as in any big city."
+    },
+    "local_tip": "Go to the tourism office at Paseo del Mar early: book the Santa Cruz boat for that morning and register for Once Islas for the next day in the same visit, since both islands only take visitors until early afternoon.",
+    "faq": [
+      {
+        "question": "How many days do I need in Zamboanga City?",
+        "answer": "Three days covers the main sights: downtown and Santa Cruz Island, a day at Once Islas, and Pasonanca with the Yakan village. Add a fourth for Merloquet Falls, which takes a full day."
+      },
+      {
+        "question": "How do I get to Great Santa Cruz Island?",
+        "answer": "Book at the tourism office inside Paseo del Mar, attend the short briefing and take the boat from the jetty there, about 15 minutes each way. The island receives visitors from morning to early afternoon."
+      },
+      {
+        "question": "What language do people speak in Zamboanga City?",
+        "answer": "Chavacano, a Spanish-based creole, is the common language. Tausug and Cebuano are also widely spoken, and Filipino and English are understood."
+      },
+      {
+        "question": "What should I buy in Zamboanga City?",
+        "answer": "Yakan weaving from the weaving village in Upper Calarian, batik and Malaysian snacks from Canelar Barter Trade, and apa wafers from Plaza Pilar."
+      },
+      {
+        "question": "When is the Hermosa Festival?",
+        "answer": "From late September through October, building up to the October 12 feast of Our Lady of the Pillar. The vinta regatta falls on the Sunday before the feast."
+      }
+    ],
+    "tags": ["Fort Pilar", "Pink sand beach", "Island hopping", "Chavacano", "Curacha", "Yakan weaving"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zamboanga_City",
+      "https://en.wikipedia.org/wiki/Fort_Pilar",
+      "https://en.wikipedia.org/wiki/Great_Santa_Cruz_Island",
+      "https://en.wikipedia.org/wiki/Pasonanca_Natural_Park",
+      "https://en.wikivoyage.org/wiki/Zamboanga_City",
+      "https://www.lakadpilipinas.com/2023/08/things-to-do-in-zamboanga-city.html",
+      "https://newsinfo.inquirer.net/1141403/swim-snorkel-trek-in-zamboanga-citys-11-isles",
+      "https://vismin.ph/2025/your-ultimate-guide-to-the-best-waterfalls-in-zamboanga-del-sur",
+      "https://en.wikipedia.org/wiki/Knickerbocker_(Zamboanga)",
+      "https://zamboangacity.gov.ph/zambo-hermosa-opening-salvo-set-sept-27-at-r-t-lim-boulevard/",
+      "https://mb.com.ph/2025/10/06/200-vintas-sail-in-regatta-de-zamboanga-race"
+    ]
+  },
+  {
+    "psgc": "097333000",
+    "town": "Lakewood",
+    "province": "Zamboanga del Sur",
+    "thin": false,
+    "lede": "Lakewood is the upland town on the shore of Lake Wood, the largest lake in Zamboanga del Sur and part of the Subanen ancestral domain. It is an easy day trip west of Pagadian for kayaking, lake views and cooler air.",
+    "summary": [
+      "Lake Wood covers about 738 hectares at about 320 meters above sea level and is up to 85 meters deep.",
+      "The Subanen call the lake Danaw, and the town's old name was Danaw Likowai.",
+      "Vans from Pagadian take about 1.5 hours; buses on the Pagadian to Ipil highway stop at the Lakewood junction, where habal-habal finish the trip.",
+      "Lakeshore resorts in Poblacion and Biswangan rent kayaks and serve meals with a lake view.",
+      "Locals say not to sing while out on the lake, because of the legend of the Busiso."
+    ],
+    "why": "Lake Wood is a big, quiet body of water ringed by farms and hills, with none of the crowds of Mindanao's better-known lakes. You can paddle, eat lake fish and be back in Pagadian by dark.",
+    "when": "March and April are the driest months in the province and the best for clear views and dry roads. June to August bring the most rain, when unpaved stretches turn muddy.",
+    "where_to_base": "Most people visit from Pagadian as a day trip. For a night by the water, the lakeshore resorts in Biswangan and Poblacion have rooms.",
+    "who": "Families, kayakers and anyone who wants a slow lake day away from the coast.",
+    "spots": [
+      {
+        "name": "Lake Wood",
+        "type": "lake",
+        "desc": "The largest lake in the province, about 738 hectares, at the foot of Mount Serongan with Lakewood and Kumalarang on its shores. A U.S. Army officer named it Lake Leonard Wood in 1904 after the governor of the day, but the Subanen still call it Danaw, and its only outlet, the Biswangan River, drains to Dumanquilas Bay. Porang, the Mindanao rasbora, is the lake's one known native fish.",
+        "tip": "Mornings are usually calmest for paddling; rent a kayak or join a lake tour at one of the lakeshore resorts.",
+        "photo_query": "Lake Wood Lakewood Zamboanga del Sur"
+      },
+      {
+        "name": "Lakewood Lakeside Walkway",
+        "type": "park",
+        "desc": "A paved walkway follows the water's edge in the poblacion, the simplest way to see Lake Wood without booking a resort. Small boats tie up along this shore and carry people across the lake to other barangays.",
+        "tip": "Walk it in the late afternoon, then catch a ride back to the highway junction before dark.",
+        "photo_query": "Lakewood poblacion lake walkway Zamboanga del Sur"
+      },
+      {
+        "name": "Alindahaw Lakeview Resort",
+        "type": "resort area",
+        "desc": "The best known lakeshore resort, in Barangay Biswangan, with an infinity pool facing the lake, a floating restaurant, kayaks, jet skis and water bikes, and a zip line with a view over the whole lake. It works for a day visit or an overnight stay.",
+        "tip": "Weekends can be loud with videoke, so come on a weekday for a quieter lake.",
+        "photo_query": "Alindahaw Lakewood resort Zamboanga del Sur"
+      },
+      {
+        "name": "Mount Sirungan",
+        "type": "mountain",
+        "desc": "Lakewood's highest peak, spelled Serongan in some sources, rises above the lake and is climbed by local trekkers for the view over Lake Wood. Another walking route runs from Sitio Sawá through Pegampuan to Biswangan.",
+        "tip": "Ask the municipal hall or the barangay for a local guide before you go.",
+        "photo_query": "Mount Sirungan Lakewood Zamboanga del Sur"
+      },
+      {
+        "name": "Baka Falls",
+        "type": "waterfall",
+        "desc": "A waterfall in Barangay Gasa, one of the town's upland barangays. Gasa also has a second set of falls in Sitio Lanayan, and the road from Biswangan to Gasa is used by cyclists.",
+        "tip": "Ask at the Gasa barangay hall for a guide, and skip it after heavy rain.",
+        "photo_query": "Baka Falls Gasa Lakewood Zamboanga del Sur"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Porang and carpa",
+        "desc": "Porang, a small native fish, and carpa (carp) are the catch of Lake Wood and the province's best known freshwater fish."
+      }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "Danaw, then Lake Leonard Wood",
+      "body": "The Subanen have long lived around the lake and still use their own name for it, Danaw; the area is part of their ancestral domain. In 1904 Captain Cornelius C. Smith of the U.S. Army reached the lake and named it Lake Leonard Wood after the governor, a name later shortened to Lake Wood.\n\nThe municipality was created on November 11, 1977, from barangays of Kumalarang and Lapuyan, and took the lake's name. Its older name was Danaw Likowai, and Subanen families in the upland barangays still farm corn and vegetables and speak their own language alongside Cebuano.",
+      "source": "https://en.wikipedia.org/wiki/Lake_Wood_(Philippines)"
+    },
+    "getting_there": {
+      "intro": "Lakewood lies west of Pagadian, inland from the highway that runs to Ipil and Zamboanga City, about 1.5 hours from the capital by road.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van from Pagadian",
+          "subtitle": "about 1.5 hours",
+          "detail": "Vans to Lakewood leave Pagadian through the day, with stops for passengers and cargo along the way."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus to the Lakewood junction",
+          "subtitle": "then a habal-habal",
+          "detail": "Buses between Pagadian and Ipil or Zamboanga City pass the Lakewood junction on the highway. The town proper and the resorts are several kilometers in, so ride a habal-habal from there."
+        }
+      ],
+      "footer": "Habal-habal and tricycles get around the lakeshore barangays, and small boats cross the lake."
+    },
+    "local_tip": "Do not sing while out on a boat. It is an old local belief tied to the Busiso, a creature said to live in the lake, and it is polite to go along with it.",
+    "faq": [
+      {
+        "question": "Where is Lake Wood?",
+        "answer": "In Lakewood, Zamboanga del Sur, west of Pagadian City. It is the province's largest lake and its shore is shared with Kumalarang."
+      },
+      {
+        "question": "How do I get to Lake Wood from Pagadian?",
+        "answer": "Take a van to Lakewood, about 1.5 hours, or a bus toward Ipil to the Lakewood junction and a habal-habal from there."
+      },
+      {
+        "question": "Can you kayak or swim in Lake Wood?",
+        "answer": "Yes. Lakeshore resorts rent kayaks and offer swimming, lake tours, jet skis and water bikes."
+      },
+      {
+        "question": "Is Lakewood good for a day trip?",
+        "answer": "Yes. Most visitors come from Pagadian in the morning, spend the day by the lake and head back before dark; resorts have rooms if you want to stay."
+      }
+    ],
+    "tags": ["Lake", "Kayaking", "Subanen", "Day trip from Pagadian"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lakewood,_Zamboanga_del_Sur",
+      "https://en.wikipedia.org/wiki/Lake_Wood_(Philippines)",
+      "https://www.ivanhenares.com/2010/09/zamboanga-del-sur-scenic-lake-wood-in.html",
+      "https://www.sunstar.com.ph/more-articles/-lake-of-alindahaw-lakewood"
+    ]
+  },
+  {
+    "psgc": "097337000",
+    "town": "Josefina",
+    "province": "Zamboanga del Sur",
+    "thin": true,
+    "lede": "Josefina is a small, landlocked farming town in the hills of northern Zamboanga del Sur, still known locally as Gumahan after the rubber plantation it grew from. The one reason travelers come is Masapak Falls in Barangay Ebarle, a forest waterfall reached on foot.",
+    "summary": [
+      "Josefina is the least populated municipality in the province, with about 11,000 people in 14 barangays at the 2024 census.",
+      "The land rises from about 288 m to over 1,400 m, so the town is hilly and green.",
+      "Masapak Falls in Barangay Ebarle needs about an hour of trekking with a local guide.",
+      "There are no tourist facilities to speak of, so bring food and water and base yourself in Pagadian.",
+      "The town is named after Josefina Herrera Cerilles, an educator in the province."
+    ],
+    "why": "Josefina is for travelers who want a rough, guided trek to a waterfall in the uplands, far from any crowd. Expect farm roads and forest rather than resorts.",
+    "when": "Go in March or April, the province's driest months, since the last kilometers of road to Ebarle and the trail itself get muddy and slippery after rain.",
+    "where_to_base": "Stay in Pagadian City, the provincial capital, and make Josefina a long day trip by car or habal-habal.",
+    "who": "Hikers and waterfall chasers who do not mind mud and a steep trail.",
+    "spots": [
+      {
+        "name": "Masapak Falls",
+        "type": "waterfall",
+        "desc": "A waterfall in Barangay Ebarle where the water cascades down through rugged, forested terrain. The way in is a steep trek of about an hour from the end of the road, and sections of the path are slippery or uneven.",
+        "tip": "Arrange a guide through Barangay Ebarle, follow the roadside sign for Masapak Falls through Barangay Moradji, and wear shoes with grip, since the last 3 km of road can be muddy after rain.",
+        "photo_query": "Masapak Falls Josefina Zamboanga del Sur"
+      }
+    ],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "Gumahan, a rubber plantation town",
+      "body": "Visayan settlers from Tudela in Misamis Occidental opened this area, and the Paredes family developed a rubber plantation here, which is why the town is still widely called Gumahan. The land passed through Aurora, Molave and then Tambulig before it became a municipality of its own.\n\nPresidential Decree 1240 created Josefina in the late 1970s, with Nicholas Paredes, who led the push for township, as its first appointed mayor. The name honors Josefina Herrera Cerilles, an educator in Zamboanga del Sur and the mother of Congressman Cerilles.",
+      "source": "https://en.wikipedia.org/wiki/Josefina,_Zamboanga_del_Sur"
+    },
+    "getting_there": {
+      "intro": "Josefina is an inland town north of Pagadian, bordering Molave and Tambulig on one side and Zamboanga del Norte and Misamis Occidental on the other.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By road from Pagadian",
+          "subtitle": "through Molave or Tambulig",
+          "detail": "Head north from Pagadian toward Josefina. For the falls, a branch road marked for Masapak Falls runs through Barangay Moradji to Ebarle, where the trek starts."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus and habal-habal",
+          "subtitle": "change at the Masapak Falls sign",
+          "detail": "Ask a bus or van on the route to drop you at the Masapak Falls sign near Josefina, then take a habal-habal toward Moradji and Ebarle."
+        }
+      ],
+      "footer": "Habal-habal are the practical ride between the barangays."
+    },
+    "local_tip": "In Ebarle, ask for the guide's house by the big buongon (pomelo) tree; that is the usual starting point for the walk to the falls.",
+    "faq": [
+      {
+        "question": "Where is Masapak Falls?",
+        "answer": "In Barangay Ebarle, Josefina, reached by road through Barangay Moradji and then about an hour on foot."
+      },
+      {
+        "question": "Do I need a guide for Masapak Falls?",
+        "answer": "It is best to go with a local guide arranged through the barangay, since the trail is steep and can be slippery."
+      },
+      {
+        "question": "Where can I stay near Josefina?",
+        "answer": "Few or no rooms are listed in town. Stay in Pagadian and go as a day trip."
+      },
+      {
+        "question": "What is Gumahan?",
+        "answer": "The old and still common name for Josefina, after the rubber plantation the town grew around. It is also the name of the poblacion barangay."
+      }
+    ],
+    "tags": ["Waterfalls", "Trekking", "Uplands", "Farm town"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Josefina,_Zamboanga_del_Sur",
+      "https://vismin.ph/2025/your-ultimate-guide-to-the-best-waterfalls-in-zamboanga-del-sur"
+    ]
+  },
+  {
+    "psgc": "097338000",
+    "town": "Pitogo",
+    "province": "Zamboanga del Sur",
+    "thin": true,
+    "lede": "Pitogo is a coastal town at the southern end of the Baganian Peninsula, facing the Moro Gulf. It is known for Panikian Island, a green sea turtle nesting island that the DENR has closed to tourists to protect the nests.",
+    "summary": [
+      "Pitogo has 15 barangays, among them Upper and Lower Paniki-an, at the southern end of the peninsula.",
+      "Panikian Island, locally called turtle island, has a marine turtle hatchery set up by the DENR in 2017 and supported by the municipal government.",
+      "The island was closed to tourists, and its reopening depends on an approved ecotourism management plan, so check before you go.",
+      "There are no developed tourist facilities, so arrange food and lodging in Pagadian.",
+      "Mini buses for the Baganian Peninsula towns leave from Pagadian's bus terminal annex in Sta. Lucia."
+    ],
+    "why": "Pitogo is for travelers interested in sea turtle conservation and the far end of the Baganian Peninsula. It fits into a slow coastal loop with neighboring Dimataling, Tabina and Vincenzo A. Sagun.",
+    "when": "March and April are the driest months in the province, and June to August the wettest.",
+    "where_to_base": "Base in Pagadian, the nearest city, and come as a long day trip; few rooms are listed in Pitogo itself.",
+    "who": "Wildlife-minded travelers and road trippers exploring the Baganian Peninsula.",
+    "spots": [
+      {
+        "name": "Panikian Island",
+        "type": "island",
+        "desc": "A small island off Pitogo where green sea turtles come ashore to lay eggs, which is why locals call it turtle island. The DENR set up a marine turtle hatchery there in 2017 and later closed the island to tourists to protect the nesting beach, with the municipal government helping run the hatchery.",
+        "tip": "Ask the Pitogo municipal office whether visits are allowed before you go, and if you see nests or hatchlings anywhere on the coast, keep your distance and tell the barangay.",
+        "photo_query": "Panikian Island Pitogo Zamboanga del Sur"
+      }
+    ],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "A young town on the Moro Gulf",
+      "body": "Pitogo became a municipality on July 16, 1978. It lies at the southern end of the Baganian Peninsula, between Dimataling, Tabina and Vincenzo A. Sagun, with the Moro Gulf beyond its shore.\n\nThe town has grown from about 14,000 people in 1980 to more than 28,000 in 2024. In 2017 the DENR set up a marine turtle hatchery on Panikian Island, which it counts among the country's important nesting sites for green sea turtles, and the town has since shared in protecting it.",
+      "source": "https://en.wikipedia.org/wiki/Pitogo,_Zamboanga_del_Sur"
+    },
+    "getting_there": {
+      "intro": "Pitogo is at the far southern end of the Baganian Peninsula, reached by road from Pagadian City through the peninsula towns.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By mini bus from Pagadian",
+          "subtitle": "from the Annex Palacio terminal",
+          "detail": "Mini buses for the Baganian Peninsula towns leave from the bus terminal annex in Sta. Lucia, Pagadian. Ask for a trip that reaches Pitogo, or change in a neighboring town."
+        },
+        {
+          "icon": "plane",
+          "title": "By plane to Pagadian",
+          "subtitle": "flights from Manila and Cebu",
+          "detail": "Pagadian Airport in Barangay Muricay, about 5 km from the city proper, is the nearest airport."
+        }
+      ],
+      "footer": "Tricycles and habal-habal serve the barangays; a boat to Panikian Island can only be arranged locally if visits are allowed."
+    },
+    "local_tip": "Call the municipal office before the long ride down the peninsula, both to ask about Panikian Island and to find a local contact for meals, since the town has few visitor services.",
+    "faq": [
+      {
+        "question": "Can I visit Panikian Island?",
+        "answer": "The DENR closed it to tourists to protect green sea turtle nests, and reopening depends on an approved ecotourism plan. Check with the Pitogo municipal office before going."
+      },
+      {
+        "question": "How do I get to Pitogo?",
+        "answer": "Fly or take a bus to Pagadian, then a mini bus from the terminal annex in Sta. Lucia toward the Baganian Peninsula towns."
+      },
+      {
+        "question": "Where can I stay near Pitogo?",
+        "answer": "Pagadian has the nearest wide choice of hotels; ask the municipal office about anything closer."
+      }
+    ],
+    "tags": ["Sea turtles", "Baganian Peninsula", "Moro Gulf", "Remote town"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pitogo,_Zamboanga_del_Sur",
+      "https://newsinfo.inquirer.net/1524339/denr-orders-closure-to-tourists-of-turtle-island-in-zamboanga-sur",
+      "https://newsinfo.inquirer.net/1190066/denr-bars-visitors-from-zambos-turtle-isle",
+      "https://pitogoatrueparadiseinthephilippines.blogspot.com/2024/05/pitogo-true-hidden-paradise-in.html",
+      "https://en.wikipedia.org/wiki/Pagadian"
+    ]
+  },
+  {
+    "psgc": "097340000",
+    "town": "Sominot",
+    "province": "Zamboanga del Sur",
+    "thin": true,
+    "lede": "Sominot is a small, landlocked farming town in the hills north of Pagadian, first created as Don Mariano Marcos in 1980. It has no developed tourist sites and is mostly a stop on the inland road toward Midsalip and Dumingag.",
+    "summary": [
+      "Sominot lies about 25 km from Pagadian City and has 18 barangays.",
+      "It was carved in 1980 from parts of Dumingag, Mahayag, Midsalip, Ramon Magsaysay and Tukuran, and renamed Sominot in 1988.",
+      "Farming is the main livelihood, with rice, corn and coconut.",
+      "The town held a coconut festival in 2014 to promote its coconut products.",
+      "There are no listed tourist spots or lodging, so base yourself in Pagadian."
+    ],
+    "why": "Sominot is worth a stop only if you are driving the inland road through the province's farm country. It shows the quieter, agricultural side of Zamboanga del Sur.",
+    "when": "March and April are the driest months in the province and the easiest for upland roads. Expect heavier rain from June to August.",
+    "where_to_base": "Stay in Pagadian City and pass through as part of a drive through the inland towns.",
+    "who": "Road trippers curious about the province's farming interior.",
+    "spots": [],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "From Don Mariano Marcos to Sominot",
+      "body": "Batas Pambansa Blg. 60 created the town on March 27, 1980, as Don Mariano Marcos, named after the father of President Ferdinand Marcos. Its barangays were taken from five older towns: Dumingag, Mahayag, Midsalip, Ramon Magsaysay and Tukuran.\n\nIn 1988, two years after the Marcos government fell, the town was renamed Sominot. It remains a small farming community of about 17,000 people at the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/Sominot"
+    },
+    "getting_there": {
+      "intro": "Sominot is an inland town north of Pagadian City, about 25 km away, and the capital is the nearest airport and bus hub.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By road from Pagadian",
+          "subtitle": "about 25 km",
+          "detail": "Sominot sits on the road that runs from Bobongan through Sominot to Midsalip and Dumingag, linking it with the inland towns to the north and west."
+        }
+      ],
+      "footer": "Habal-habal and tricycles cover the barangays."
+    },
+    "local_tip": "Combine Sominot with Midsalip and Dumingag on one farm-country drive, and carry water and snacks for the road.",
+    "faq": [
+      {
+        "question": "Is Sominot worth visiting?",
+        "answer": "Only as part of a drive through the inland towns. It has no developed tourist sites or listed lodging."
+      },
+      {
+        "question": "What was Sominot's old name?",
+        "answer": "Don Mariano Marcos, after the father of President Ferdinand Marcos. The town was renamed Sominot in 1988."
+      },
+      {
+        "question": "How far is Sominot from Pagadian?",
+        "answer": "About 25 km, which makes Pagadian the nearest city for rooms, food and transport."
+      }
+    ],
+    "tags": ["Farm town", "Inland Zamboanga del Sur", "Road trip"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sominot",
+      "https://www.philatlas.com/mindanao/r09/zamboanga-del-sur/sominot.html",
+      "https://dpwh.gov.ph/DPWH/news/12981",
+      "https://piazampen.blogspot.com/2014/04/sominot-town-holds-coconut-festival.html"
+    ]
+  },
+  {
+    "psgc": "097341000",
+    "town": "Vincenzo A. Sagun",
+    "province": "Zamboanga del Sur",
+    "thin": true,
+    "lede": "Vincenzo A. Sagun is a fishing town on the Baganian Peninsula, where most barangays face Maligay Bay or Dumanquilas Bay. Its draws are small and local: a protected marine sanctuary, the white sand of Triton Island and the beach at Ambulon.",
+    "summary": [
+      "Eleven of the town's 14 barangays are on the coast, and fishing is the main living.",
+      "Triton Island is about 20 minutes by motorized banca from Barangay Danan.",
+      "A 25-hectare marine fish sanctuary set up in the late 1990s has recovered with help from an NGO and the local government.",
+      "Dried fish is the town's featured product and is sent to markets elsewhere in the country.",
+      "The town is about 60 km from Pagadian City, next to Margosatubig."
+    ],
+    "why": "Vincenzo A. Sagun is for travelers who want a quiet bay town with an island and a reef, far from resort crowds. It pairs well with Margosatubig and Pitogo on a peninsula loop.",
+    "when": "March and April are the driest months in the province and the easiest for boat trips; June to August are the wettest.",
+    "where_to_base": "Stay in Pagadian, or ask the municipal office about rooms in town before you travel.",
+    "who": "Snorkelers, divers and slow travelers exploring the Baganian Peninsula.",
+    "spots": [
+      {
+        "name": "Triton Island",
+        "type": "island",
+        "desc": "One of several small islands on the eastern side of Dumanquilas Bay that belong to the town, along with Cabo, Putili and Dayana. It has white sand and cool, clear water, and it is among the islets the town set aside as protected coastal sites around its sanctuary.",
+        "tip": "Hire a motorized banca from Barangay Danan, about a 20-minute ride, and go early in the day.",
+        "photo_query": "Triton Island Vincenzo Sagun Zamboanga del Sur"
+      },
+      {
+        "name": "Vincenzo Sagun Marine Fish Sanctuary",
+        "type": "dive site",
+        "desc": "A 25-hectare coastal and marine habitat that the municipal government made a fish sanctuary in the late 1990s. Illegal and destructive fishing once stripped it, and an NGO working with the local government helped bring the reef and fish back, so it is now the town's diving spot.",
+        "tip": "Arrange snorkeling or diving through the municipal office and follow the sanctuary rules on fishing and anchoring.",
+        "photo_query": "Vincenzo Sagun marine sanctuary Zamboanga del Sur"
+      },
+      {
+        "name": "Ambulon Beach",
+        "type": "beach",
+        "desc": "The beach in Barangay Ambulon is one of the spots the town has identified for sea-based recreation. It is a local beach rather than a developed resort.",
+        "tip": "Bring your own food and water, and ask in the barangay where it is best to swim.",
+        "photo_query": "Ambulon beach Vincenzo Sagun Zamboanga del Sur"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Dried fish",
+        "desc": "The town's featured product, made from the catch of its coastal barangays and sold to markets elsewhere in the Philippines.",
+        "where": "Ask in the coastal barangays or at the town market"
+      }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "Named for a Zamboanga del Sur lawmaker",
+      "body": "Vincenzo A. Sagun was carved from Margosatubig by Batas Pambansa Blg. 173, approved on February 8, 1982, and ratified in a plebiscite on May 17, 1982. Thirteen barangays of the mother town formed the new municipality, with Kabatan as the seat of government.\n\nThe name honors Vincenzo Almonte Sagun, born in Labangan in 1928, who served as vice governor of Zamboanga del Sur from 1955 to 1959 and as the province's congressman from 1961 to 1969.",
+      "source": "https://en.wikipedia.org/wiki/Vincenzo_A._Sagun,_Zamboanga_del_Sur"
+    },
+    "getting_there": {
+      "intro": "Vincenzo A. Sagun is on the Baganian Peninsula, about 60 km from Pagadian City, next to Margosatubig.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By mini bus from Pagadian",
+          "subtitle": "from the Annex Palacio terminal",
+          "detail": "Mini buses for the Baganian Peninsula leave from the bus terminal annex in Sta. Lucia, Pagadian. Get off in Margosatubig or Kabatan and take a tricycle onward."
+        },
+        {
+          "icon": "plane",
+          "title": "By plane to Pagadian",
+          "subtitle": "flights from Manila and Cebu",
+          "detail": "Pagadian Airport is the nearest airport. From there it is a road trip down the peninsula."
+        }
+      ],
+      "footer": "Tricycles and habal-habal cover the barangays, and bancas for Triton Island leave from Barangay Danan."
+    },
+    "local_tip": "Stop at the municipal hall in Kabatan before heading out to Triton Island; staff can point you to a boatman, explain the sanctuary rules and tell you who makes dried fish.",
+    "faq": [
+      {
+        "question": "How do I get to Triton Island?",
+        "answer": "Take a motorized banca from Barangay Danan, about 20 minutes. Arrange the boat locally or through the municipal office."
+      },
+      {
+        "question": "Can I dive in Vincenzo A. Sagun?",
+        "answer": "The town's 25-hectare marine fish sanctuary is its dive spot. Arrange it locally and follow the sanctuary rules."
+      },
+      {
+        "question": "Where is Vincenzo A. Sagun?",
+        "answer": "On the Baganian Peninsula in southern Zamboanga del Sur, between Maligay Bay and Dumanquilas Bay, next to Margosatubig and Dimataling."
+      },
+      {
+        "question": "What can I buy there?",
+        "answer": "Dried fish, the town's featured product."
+      }
+    ],
+    "tags": ["Island", "Marine sanctuary", "Baganian Peninsula", "Dried fish"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vincenzo_A._Sagun,_Zamboanga_del_Sur",
+      "https://en.wikipedia.org/wiki/Vincenzo_A._Sagun",
+      "https://en.wikipedia.org/wiki/Dumanquilas_Bay",
+      "https://triptheislands.com/?p=9867",
+      "https://piazampen.blogspot.com/2012/04/triton-island-beckoning-nature-lovers.html"
+    ]
+  },
+  {
+    "psgc": "097343000",
+    "town": "Guipos",
+    "province": "Zamboanga del Sur",
+    "thin": true,
+    "lede": "Guipos is a young inland town southwest of Pagadian, formed in 1991 from parts of four older municipalities. It has no developed tourist sites of its own; its upland barangay of Datagan reaches into the Mount Timolan Protected Landscape, whose trails start in neighboring Tigbao.",
+    "summary": [
+      "Guipos has 17 barangays and borders Tigbao, Dumalinao, San Miguel, Dinas and San Pablo.",
+      "Barangay Datagan is part of the Mount Timolan Protected Landscape.",
+      "The town fiesta honors San Isidro Labrador on May 15, and Araw ng Guipos falls on October 7.",
+      "The trailheads for Mt. Timolan and Lake Maragang are next door in Tigbao.",
+      "Pagadian is the nearest city for rooms, food and transport."
+    ],
+    "why": "Guipos is a quiet farm town that makes sense mostly as part of a Mt. Timolan trip or a drive between Pagadian and the southern towns. Come for the fiesta if you want to see it at its liveliest.",
+    "when": "March and April bring the driest roads, and May 15 is the town fiesta. June to August is the wettest stretch.",
+    "where_to_base": "Stay in Pagadian City, the nearest city with hotels.",
+    "who": "Travelers already around Pagadian who want to see an ordinary inland town, and hikers bound for Mt. Timolan.",
+    "spots": [],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Guipos Town Fiesta",
+        "when": "May 15",
+        "desc": "The town fiesta in honor of San Isidro Labrador, patron saint of farmers."
+      },
+      {
+        "name": "Araw ng Guipos",
+        "when": "October 7",
+        "desc": "The town's founding anniversary, marking the 1991 law that created Guipos. In 2024 the 33rd celebration was declared a special non-working day in town."
+      }
+    ],
+    "history": {
+      "heading": "A 1991 town from four neighbors",
+      "body": "Guipos was created by Republic Act No. 7159 in October 1991, carved from parts of San Miguel, Dumalinao, Dinas and San Pablo. Its founding is marked each year on October 7 as Araw ng Guipos.\n\nThe town has 17 barangays and about 22,000 people at the 2024 census. Its upland barangay of Datagan lies inside the Mount Timolan Protected Landscape, a forest reserve shared with Tigbao and San Miguel.",
+      "source": "https://en.wikipedia.org/wiki/Guipos"
+    },
+    "getting_there": {
+      "intro": "Guipos is an inland town southwest of Pagadian City, which has the nearest airport and bus terminals.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By road from Pagadian",
+          "subtitle": "southwest of the capital",
+          "detail": "Go by private vehicle, or ask at Pagadian's terminals for a van, multicab or habal-habal heading toward Guipos."
+        }
+      ],
+      "footer": "Tricycles and habal-habal serve the barangays."
+    },
+    "local_tip": "If you are going to Mt. Timolan or Lake Maragang, set it up through the Tigbao side, where the jump-off points in Barangay Limas and Barangay Timolan are.",
+    "faq": [
+      {
+        "question": "Are there tourist spots in Guipos?",
+        "answer": "No developed ones. Barangay Datagan is part of the Mount Timolan Protected Landscape, but the usual trailheads are in Tigbao."
+      },
+      {
+        "question": "When is the Guipos fiesta?",
+        "answer": "May 15, the feast of San Isidro Labrador. Araw ng Guipos, the founding anniversary, is on October 7."
+      },
+      {
+        "question": "Where can I stay near Guipos?",
+        "answer": "Pagadian City, the provincial capital, has the nearest choice of hotels."
+      }
+    ],
+    "tags": ["Farm town", "Mt. Timolan", "Town fiesta"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guipos",
+      "https://en.wikipedia.org/wiki/Mount_Timolan_Protected_Landscape",
+      "https://region9.dilg.gov.ph/guipos"
+    ]
+  },
+  {
+    "psgc": "097344000",
+    "town": "Tigbao",
+    "province": "Zamboanga del Sur",
+    "thin": false,
+    "lede": "Tigbao is an upland town just west of Pagadian, named after the wild tigbao grass of its hills, and the gateway to Mount Timolan and its crater lake, Lake Maragang. It suits hikers and birdwatchers more than beachgoers.",
+    "summary": [
+      "Mount Timolan rises to 1,177 m and is protected as the Mount Timolan Protected Landscape, about 1,995 hectares of mostly lowland dipterocarp forest.",
+      "Lake Maragang is a crater lake of about 20 hectares on the mountain, with space for tents, small huts and a lookout tower.",
+      "The trail to the lake starts in Barangay Limas, about 30 minutes by road from Pagadian City.",
+      "Birds here include the Philippine duck, hornbills and the Zamboanga bulbul, and the Philippine eagle is on the park's list.",
+      "There is no electricity at the lake camp, so bring all your food and supplies."
+    ],
+    "why": "Tigbao puts a forest hike to a quiet crater lake within an hour of a provincial capital and its airport. From the top of Mt. Timolan you can see Lake Wood and the northern mountains.",
+    "when": "March and April are the driest months and the best for the steep, loose-soil trails. Avoid June to August, the wettest stretch, when the trails turn slippery.",
+    "where_to_base": "Stay in Pagadian City and start early, or camp overnight at Lake Maragang after arranging it with the park office.",
+    "who": "Hikers, campers and birdwatchers who are fine with basic facilities.",
+    "spots": [
+      {
+        "name": "Lake Maragang",
+        "type": "lake",
+        "desc": "A heart-shaped crater lake of about 20 hectares on Mount Timolan, inside the protected landscape. A clearing by the shore has room for tents, with small huts, picnic sheds, toilets and a lookout tower, and flocks of Philippine ducks feed on the water.",
+        "tip": "Start from Barangay Limas, about 30 minutes from Pagadian, and allow two to four hours on foot, or ride a habal-habal part of the way; contact the park office a few days ahead for guides and supplies.",
+        "photo_query": "Lake Maragang Tigbao Zamboanga del Sur"
+      },
+      {
+        "name": "Mount Timolan",
+        "type": "mountain",
+        "desc": "A 1,177 m mountain whose forests feed the Dinas and Labangan rivers. The trail from Barangay Timolan crosses vegetable fields, then climbs steep, loose-soil forest of rattan and lipa to a summit plateau that once held a military outpost, with views of Mt. Pinukis and Lake Wood.",
+        "tip": "Register at the municipal hall first, hire a local guide, and expect more than three hours up and a slippery way down.",
+        "photo_query": "Mount Timolan Tigbao Zamboanga del Sur"
+      }
+    ],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "Named for a wild grass",
+      "body": "Tigbao was part of Dumalinao until Republic Act No. 7162 made it a separate municipality on November 8, 1991. Its name comes from tigbao, the wild cane grass Saccharum spontaneum that once grew thickly here.\n\nMount Timolan, which rises over the town, became a provincial park and wildlife sanctuary in 1992 and a national protected landscape on August 14, 2000. Six of Tigbao's barangays, including Limas, Maragang and Timolan, lie within it.",
+      "source": "https://en.wikipedia.org/wiki/Tigbao,_Zamboanga_del_Sur"
+    },
+    "getting_there": {
+      "intro": "Tigbao lies just west of Pagadian City, and the jump-off points for Mt. Timolan and Lake Maragang are about half an hour from the capital by road.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By road from Pagadian",
+          "subtitle": "about 30 minutes to Barangay Limas",
+          "detail": "Hire a vehicle or habal-habal from Pagadian to Limas for the lake trail, or to Barangay Timolan for the summit climb."
+        },
+        {
+          "icon": "plane",
+          "title": "By plane to Pagadian",
+          "subtitle": "flights from Manila and Cebu",
+          "detail": "Pagadian Airport in Barangay Muricay is the nearest airport."
+        }
+      ],
+      "footer": "Habal-habal can take you partway toward the lake; the rest is on foot."
+    },
+    "local_tip": "Go birding early on the lake trail: it is wide enough to watch the canopy, and the birds here have a reputation for being unusually tolerant of people.",
+    "faq": [
+      {
+        "question": "How long is the hike to Lake Maragang?",
+        "answer": "About two to four hours one way from Barangay Limas, depending on pace. A habal-habal can shorten part of it."
+      },
+      {
+        "question": "Can I camp at Lake Maragang?",
+        "answer": "Yes. There is space for tents and a few small huts, but no electricity, so bring all food and supplies and arrange your visit with the park office ahead of time."
+      },
+      {
+        "question": "How hard is the Mt. Timolan climb?",
+        "answer": "It is a steep day hike of more than three hours to the summit on loose soil, with a slippery descent. Go with a local guide."
+      },
+      {
+        "question": "How far is Tigbao from Pagadian?",
+        "answer": "Close. The trailhead in Barangay Limas is about 30 minutes by road from the city."
+      }
+    ],
+    "tags": ["Hiking", "Crater lake", "Camping", "Birdwatching", "Mt. Timolan"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tigbao,_Zamboanga_del_Sur",
+      "https://en.wikipedia.org/wiki/Mount_Timolan_Protected_Landscape",
+      "https://www.pinoymountaineer.com/?p=280",
+      "http://birdwatch.ph/home/?p=5999",
+      "https://newsinfo.inquirer.net/992408/embracing-nature-in-a-mountain-lake"
+    ]
+  },
+  {
+    "type": "province",
+    "province": "Zamboanga del Sur",
+    "lede": "Zamboanga del Sur covers the southern half of the Zamboanga Peninsula, from the Subanen hill country down to Illana Bay and the Baganian Peninsula, with Pagadian as its capital. Zamboanga City, at the far tip, governs itself but is the region's main gateway, so most trips here combine the two.",
+    "summary": [
+      "Pagadian Airport has direct flights from Manila and Cebu; Zamboanga City's airport and port are the other main entry points.",
+      "Around Pagadian, the Dao-Dao Islands are a 7 to 10 minute boat ride from the city port, Pulacan Falls is about 12 km away in Labangan, and Lake Wood is about 1.5 hours west in Lakewood.",
+      "Tigbao, next to Pagadian, is the jump-off for Mt. Timolan and its crater lake, Lake Maragang.",
+      "The Baganian Peninsula towns, from Margosatubig and Vincenzo A. Sagun to Pitogo, are quiet coastal towns reached by mini bus from Pagadian.",
+      "Zamboanga City has Fort Pilar, the pink sand of Great Santa Cruz Island and the Once Islas, and speaks Chavacano."
+    ],
+    "why": "The province pairs a big upland lake, a forest crater lake and small islands around a compact capital, with Zamboanga City and its Spanish creole and Moro sea culture at the end of the road. Visitors are few, so the sights stay quiet.",
+    "when": "Rain is lightest in March and April and heaviest from June to August. For festivals, Pagadian holds the Pasalamat Festival on the third Sunday of January and the Megayon Festival in September, and Zamboanga City has the Hermosa Festival in October.",
+    "where_to_base": "Base in Pagadian for Lake Wood, Mt. Timolan, Pulacan Falls, the Dao-Dao Islands and the Baganian Peninsula, and in downtown Zamboanga City for Fort Pilar and the islands there. The two cities are a long bus ride apart, by way of Ipil in Zamboanga Sibugay.",
+    "who": "Travelers who like lakes, hikes and island day trips without crowds, and anyone curious about Mindanao's mix of Subanen, Moro and settler cultures.",
+    "history": {
+      "heading": "A province split from old Zamboanga",
+      "body": "The Subanen were the first people of the interior river valleys, while Sama-Bajau and Yakan communities lived on the coasts and Tausug settlers came later. Spanish Zamboanga grew around the fort at the tip of the peninsula from 1635, and after the Second World War large numbers of migrants, mostly from the Visayas, settled the farmlands, which is why Cebuano is the most common first language today.\n\nRepublic Act No. 711, dated June 6, 1952, split the old Zamboanga province into Zamboanga del Norte and Zamboanga del Sur, and the province marks its founding each September with the Megayon Festival, from the Subanen word for unity. Pagadian, a town since 1937 and a chartered city since 1969, is the capital, and in 2001 the western towns became the new province of Zamboanga Sibugay.",
+      "source": "https://en.wikipedia.org/wiki/Zamboanga_del_Sur"
+    },
+    "getting_there": {
+      "intro": "Fly into Pagadian for the central towns or into Zamboanga City for the city and its islands; buses link both with the rest of western Mindanao.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "By plane to Pagadian",
+          "subtitle": "flights from Manila and Cebu",
+          "detail": "Pagadian Airport is in Barangay Muricay, about 5 km from the city proper, and is the only airport in the province itself."
+        },
+        {
+          "icon": "ferry",
+          "title": "By plane or ship to Zamboanga City",
+          "subtitle": "the region's main hub",
+          "detail": "Zamboanga International Airport has flights from Manila, Cebu and Davao, and the port has ships to the Visayas, Basilan, Sulu and Tawi-Tawi and a ferry to Sandakan in Malaysia."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus",
+          "subtitle": "from across western Mindanao",
+          "detail": "Pagadian's hilltop Integrated Bus Terminal has buses and vans to Zamboanga City, Dipolog, Cotabato City and Davao City. Between Pagadian and Zamboanga City, plan on most of a day, with Ipil about halfway."
+        }
+      ],
+      "footer": "Mini buses for the Baganian Peninsula leave from the Annex Palacio terminal in Sta. Lucia, Pagadian. In the city, Pagadian's tilted tricycles, built for its steep streets, and the newer bao-bao do the short hops, and habal-habal reach the upland barangays. Facilities are thin in the remote upland and island barangays, so check with the municipal office before heading out."
+    },
+    "local_tip": "Ride one of Pagadian's tilted tricycles at least once: the cab is built at an angle for the city's steep streets, and they are slowly giving way to bao-bao.",
+    "faq": [
+      {
+        "question": "How many days do I need in Zamboanga del Sur?",
+        "answer": "Three to four days around Pagadian covers the Dao-Dao Islands, Pulacan Falls, a day at Lake Wood and an overnight at Lake Maragang. Add two to three days for Zamboanga City."
+      },
+      {
+        "question": "Where should I base myself?",
+        "answer": "Pagadian for the lake, the mountain and the Baganian Peninsula; downtown Zamboanga City for Fort Pilar, Santa Cruz Island and Once Islas."
+      },
+      {
+        "question": "How do I travel between Pagadian and Zamboanga City?",
+        "answer": "By bus or van along the highway through Ipil in Zamboanga Sibugay. It is a long ride, so plan on most of a day."
+      },
+      {
+        "question": "When is the best time to visit?",
+        "answer": "March and April are the driest. September brings the Megayon Festival in Pagadian, and October the Hermosa Festival in Zamboanga City."
+      },
+      {
+        "question": "Is Zamboanga City part of Zamboanga del Sur?",
+        "answer": "Not politically. It is an independent, highly urbanized city at the tip of the peninsula, grouped with the province for statistics, and it is the main gateway for many visitors."
+      }
+    ],
+    "tags": ["Lake Wood", "Island hopping", "Waterfalls", "Mt. Timolan", "Subanen culture", "Chavacano"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zamboanga_del_Sur",
+      "https://en.wikipedia.org/wiki/Pagadian",
+      "https://en.wikipedia.org/wiki/Pulacan_Falls",
+      "https://en.wikipedia.org/wiki/Lake_Wood_(Philippines)",
+      "https://en.wikipedia.org/wiki/Mount_Timolan_Protected_Landscape",
+      "https://en.wikipedia.org/wiki/Zamboanga_City",
+      "https://en.wikivoyage.org/wiki/Zamboanga_City",
+      "https://www.tpb.gov.ph/?p=4764"
+    ]
+  }
+]
