@@ -314,12 +314,13 @@
     // mode: 'loop' (back to where you slept), 'open' (sleep near the last stop), 'auto' (loop unless the
     // way back is too long)
     function planFor(i, keys, mode) {
-        var start = dayStart(i);
+        var start = dayStart(i), fixed = !!(R.days[i] && R.days[i].manual);
+        var order = function (loop) { return fixed ? keys.slice() : bestOrder(start, keys, loop); };
         if (mode !== 'open') {
-            var lo = bestOrder(start, keys, true), lc = cost(start, lo, true);
+            var lo = order(true), lc = cost(start, lo, true);
             if (mode === 'loop' || !keys.length || lc.back <= D.maxReturn) return { order: lo, legs: lc.legs, back: lc.back, used: lc.drive + visits(lo), open: false };
         }
-        var oo = bestOrder(start, keys, false), oc = cost(start, oo, false);
+        var oo = order(false), oc = cost(start, oo, false);
         return { order: oo, legs: oc.legs, back: 0, used: oc.drive + visits(oo), open: true };
     }
     function modeOf(d) { return d.night ? (d.moved ? 'open' : 'loop') : 'auto'; }
@@ -452,7 +453,15 @@
         var c = D.byKey[key]; if (!c || !R) return;
         snapshot();
         var day = R.days[R.d], before = day.stops.concat([key]).join('|');
-        day.stops = day.stops.concat([key]);
+        if (day.manual && day.stops.length) {
+            var st = dayStart(R.d), pts = [st].concat(day.stops.map(ptOf)), cp = ptOf(key), at = day.stops.length, best = Infinity;
+            for (var i = 0; i < pts.length; i++) {
+                var a = pts[i], b = i + 1 < pts.length ? pts[i + 1] : st;
+                var extra = leg(a, cp)[0] + leg(cp, b)[0] - leg(a, b)[0];
+                if (extra < best) { best = extra; at = i; }
+            }
+            day.stops = day.stops.slice(0, at).concat([key], day.stops.slice(at));
+        } else day.stops = day.stops.concat([key]);
         replan(R.d);
         R.reordered = day.stops.length > 1 && day.stops.join('|') !== before;
         replanFrom(R.d + 1);
@@ -544,6 +553,8 @@
         var g = e.target.closest('[data-go]'); if (g) { addStop(g.dataset.go, g.closest('.tw-card')); return; }
         var b = e.target.closest('[data-endday]'); if (b) { endDay(b.dataset.endday); return; }
         var rm = e.target.closest('[data-r-remove]'); if (rm) { removeStop(rm.dataset.rRemove); return; }
+        var ar = e.target.closest('[data-r-auto]'); if (ar) { autoArrangeDay(+ar.dataset.rAuto); return; }
+        if (e.target.closest('[data-r-arrange]')) { autoArrangeAll(); return; }
         var du = e.target.closest('[data-dur]'); if (du) { setDur(du.closest('[data-dur-k]').dataset.durK, +du.dataset.dur); return; }
     });
     $('[data-r-undo]').addEventListener('click', function () {
@@ -569,6 +580,9 @@
     });
 
     // ------------------------------------------------------------ the route so far (side panel)
+    // the route so far: one list per day. Stops can be dragged to another place in the day or to another
+    // day; a day you reorder by hand keeps your order until you tap "Auto-arrange".
+    var SORTS = [];
     function renderSide() {
         var h = '', verb = S.transport === 'car' ? 'drive' : 'ride';
         if (R.reordered) h += '<li class="tw-legs__note"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v16M7 20l-3-3M7 20l3-3M17 20V4M17 4l-3 3M17 4l3 3"/></svg>Reordered for the shortest ' + (S.transport === 'car' ? 'drive' : 'trip') + '</li>';
@@ -576,21 +590,90 @@
             var col = COLORS[di % COLORS.length], today = di === R.d;
             var start = dayStart(di).n;
             var over = d.stops.length ? dayUsed(d) - D.budget : 0;
-            h += '<li class="tw-legs__day" style="color:' + col + '"><button type="button" data-r-day-go="' + di + '">Day ' + (di + 1) + ' · from ' + esc(start) + (di !== R.d ? ' <span>Edit</span>' : '') + '</button>' + (over > 0 ? '<em class="tw-legs__over">' + esc(short(over)) + ' over</em>' : '') + '</li>';
+            h += '<li class="tw-legs__day" style="color:' + col + '"><button type="button" data-r-day-go="' + di + '">Day ' + (di + 1) + ' · from ' + esc(start) + (di !== R.d ? ' <span>Edit</span>' : '') + '</button>'
+                + (over > 0 ? '<em class="tw-legs__over">' + esc(short(over)) + ' over</em>' : '')
+                + (d.manual && d.stops.length > 1 ? '<button type="button" class="tw-legs__auto" data-r-auto="' + di + '" title="Put this day back in the order with the least travel">Auto-arrange</button>' : '')
+                + '</li>';
+            h += '<li class="tw-legs__daylist"><ol class="tw-legs__stops" data-day-list="' + di + '">';
             d.stops.forEach(function (k, si) {
                 var c = D.byKey[k]; if (!c) return;
-                var l = d.legs[si];
-                h += '<li class="tw-legs__drive">' + (l[1] === 'boat' ? 'Boat, ' : '') + esc(label(l[0])) + '</li>';
-                h += '<li class="tw-legs__stop"><span class="tw-legs__n" style="background:' + col + '">' + (si + 1) + '</span><span>' + typeIcon(c, 'tw-ticon tw-tone-ink--' + typeOf(c)[1]) + esc(c.title) + '</span>'
+                var l = d.legs[si] || [0, 'drive'];
+                h += '<li class="tw-legs__stop" data-stop-k="' + esc(k) + '">'
+                    + '<span class="tw-legs__grip" data-grip title="Drag to move" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="6" r="1.6"/><circle cx="15" cy="6" r="1.6"/><circle cx="9" cy="12" r="1.6"/><circle cx="15" cy="12" r="1.6"/><circle cx="9" cy="18" r="1.6"/><circle cx="15" cy="18" r="1.6"/></svg></span>'
+                    + '<span class="tw-legs__n" style="background:' + col + '">' + (si + 1) + '</span>'
+                    + '<span class="tw-legs__what">' + typeIcon(c, 'tw-ticon tw-tone-ink--' + typeOf(c)[1]) + esc(c.title)
+                    + '<small>' + (l[1] === 'boat' ? 'Boat, ' : '') + esc(label(l[0])) + (si === 0 ? ' from ' + esc(start) : '') + '</small></span>'
                     + '<span class="tw-dur" data-dur-k="' + esc(k) + '"><button type="button" data-dur="-1" aria-label="Less time at ' + esc(c.title) + '">&minus;</button><b title="Time at this stop">' + esc(short(vis(k))) + '</b><button type="button" data-dur="1" aria-label="More time at ' + esc(c.title) + '">+</button></span>'
                     + (today ? '<button type="button" class="tw-legs__x" data-r-remove="' + esc(k) + '" aria-label="Remove ' + esc(c.title) + '">&times;</button>' : '') + '</li>';
             });
+            h += '</ol></li>';
             if (d.night) h += '<li class="tw-legs__night">' + (d.moved ? 'Overnight in ' : 'Back to ') + esc(d.night) + '</li>';
             else if (today && d.stops.length && !d.night) h += '<li class="tw-legs__drive">' + (R.open ? 'Then sleep near ' + esc(R.cur.n) : 'Then ' + esc(label(d.back || 0)) + ' ' + verb + ' back to ' + esc(R.night.n)) + '</li>';
         });
+        SORTS.forEach(function (s) { try { s.destroy(); } catch (e) {} });
+        SORTS = [];
         $('[data-r-legs]').innerHTML = h;
         $('[data-r-undo]').hidden = !R.history.length;
+        $('[data-r-arrange]').hidden = Object.keys(picked()).length < 2;
+        if (window.Sortable) {
+            $$('[data-day-list]').forEach(function (ol) {
+                SORTS.push(Sortable.create(ol, { group: 'route', handle: '[data-grip]', animation: 160, forceFallback: true, fallbackTolerance: 3, ghostClass: 'is-ghost', chosenClass: 'is-chosen', onEnd: dropped }));
+            });
+        }
         drawMap($('[data-r-mini]'), { w: 400, h: 260, mini: true });
+    }
+    // a stop was dragged: read each changed day back from the lists, keep the order the traveler chose
+    function dropped(ev) {
+        var from = +ev.from.dataset.dayList, to = +ev.to.dataset.dayList;
+        if (from === to && ev.oldIndex === ev.newIndex) return;
+        var read = function (ol) { return [].map.call(ol.querySelectorAll('[data-stop-k]'), function (li) { return li.dataset.stopK; }); };
+        snapshot();
+        R.days[to].stops = read(ev.to);
+        R.days[to].manual = R.days[to].stops.length > 1;
+        if (from !== to) R.days[from].stops = read(ev.from);
+        replanFrom(Math.min(from, to));
+        sync();
+        R.reordered = false;
+        renderPick();
+    }
+    function autoArrangeDay(di) {
+        var d = R.days[di]; if (!d) return;
+        snapshot();
+        d.manual = false;
+        replanFrom(di);
+        sync();
+        R.reordered = false;
+        renderPick();
+    }
+    // the whole trip, grouped by location: nearby places share a day, each day in the shortest order, and a
+    // far cluster gets a night nearby (the same planner the server uses)
+    function autoArrangeAll() {
+        var keys = []; R.days.forEach(function (d) { keys = keys.concat(d.stops); });
+        if (keys.length < 2) return;
+        var btn = $('[data-r-arrange]'); btn.disabled = true; btn.classList.add('is-busy');
+        var body = { prov: S.prov, base: R.start.k, days: S.days, pace: S.pace, transport: S.transport, interests: S.interests, keys: keys, visits: routeVisits() };
+        fetch(root.dataset.fit, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json', 'X-CSRF-TOKEN': csrf }, body: JSON.stringify(body) })
+            .then(function (r) { if (!r.ok) throw new Error('fit'); return r.json(); })
+            .then(function (f) {
+                var plan = (f.plan || []).filter(function (p) { return p.stops && p.stops.length; });
+                if (!plan.length) throw new Error('empty');
+                snapshot();
+                R.days = plan.map(function (p) { return { stops: p.stops.filter(function (k) { return D.byKey[k]; }), legs: [], night: null, moved: !!p.moved, back: 0, nightPt: null, manual: false }; });
+                // every arranged day is planned: it ends where the plan says you sleep
+                R.days.forEach(function (d, i) {
+                    if (d.moved) { var e = ptOf(d.stops[d.stops.length - 1]); d.night = e.n; d.nightPt = e; }
+                    else d.night = dayStart(i).n;
+                });
+                replanFrom(0);
+                R.d = Math.min(R.d, R.days.length - 1);
+                sync();
+                R.reordered = false;
+                renderPick();
+                var left = (f.overflow || []).length;
+                hint(left ? plural(left, 'place does', 'places do') + ' not fit in ' + plural(S.days, 'day', 'days') + ' and went back to the list.' : 'Arranged by location: nearby places share a day, each day in the shortest order. Drag any stop to change it.');
+            })
+            .catch(function () { hint('<span style="color:#fca5a5;font-weight:700">Could not arrange the trip just now. Please try again.</span>'); })
+            .then(function () { btn.disabled = false; btn.classList.remove('is-busy'); });
     }
 
     // ------------------------------------------------------------ map drawing

@@ -197,8 +197,9 @@ class TripsController extends Controller
 
     public function fit(Request $request, TripRecommender $rec, TravelGeo $geo)
     {
-        $d = $this->planInput($request, $geo) + $request->validate(['keys' => 'array|max:120', 'keys.*' => 'string|max:20']);
-        return response()->json($rec->fit($d['prov'], $d['base'] ?? null, $d['days'], $d['pace'] ?? 'balanced', $d['keys'] ?? []));
+        $d = $this->planInput($request, $geo) + $request->validate(['keys' => 'array|max:120', 'keys.*' => 'string|max:20',
+            'visits' => 'nullable|array|max:200', 'visits.*' => 'integer|min:10|max:720']);
+        return response()->json($rec->fit($d['prov'], $d['base'] ?? null, $d['days'], $d['pace'] ?? 'balanced', $d['keys'] ?? [], $d['visits'] ?? []));
     }
 
     /** Create the trip from the builder: the chosen places, arranged into days. */

@@ -213,6 +213,7 @@
                     <p class="tw-side__hint">Use &minus; and + beside a stop to set how long you will stay there. The hours left in the day follow.</p>
                     <ol class="tw-legs" data-r-legs></ol>
                     <div class="tw-side__actions">
+                        <button type="button" class="tw-soft" data-r-arrange hidden title="Group your stops by location across the days"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M4 12h7M4 18h4"/><path d="M17 4v16M17 20l-3-3M17 20l3-3"/></svg>Auto-arrange by location</button>
                         <button type="button" class="tw-soft" data-r-suggest><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg>Fill this day for me</button>
                         <button type="button" class="tw-soft tw-soft--ink" data-r-end>End this day</button>
                     </div>
@@ -298,5 +299,6 @@
 @endsection
 
 @push('scripts')
+<script src="{{ asset('vendor/sortable/Sortable.min.js') }}"></script>
 @include('dashboard.trips.builder-script')
 @endpush

@@ -321,12 +321,14 @@ class TripRecommender
     }
 
     /** Plan check for a chosen set of candidate keys (the builder calls this as the traveler picks). */
-    public function fit(string $prov, ?string $baseKey, int $days, string $pace, array $keys): array
+    public function fit(string $prov, ?string $baseKey, int $days, string $pace, array $keys, array $visits = []): array
     {
         $pace = isset(self::DAY_BUDGET[$pace]) ? $pace : 'balanced';
         $cands = $this->candidates($prov);
         $base = $this->baseFor($prov, $baseKey, $cands);
-        return $this->fitSummary($this->planDays($this->timed($cands, $keys), $base, max(1, min(30, $days)), $pace), $days, $pace);
+        // the traveler's own time at a stop counts instead of the usual time
+        $stops = array_map(fn ($c) => isset($visits[$c['key']]) ? ['visit' => max(10, min(720, (int) $visits[$c['key']]))] + $c : $c, $this->timed($cands, $keys));
+        return $this->fitSummary($this->planDays($stops, $base, max(1, min(30, $days)), $pace), $days, $pace);
     }
 
     /** The chosen candidates that take time on the road and on site (not food, not stays). */
