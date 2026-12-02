@@ -1,0 +1,1576 @@
+[
+  {
+    "psgc": "031413000",
+    "town": "Norzagaray",
+    "province": "Bulacan",
+    "thin": false,
+    "lede": "Norzagaray is the Sierra Madre end of Bulacan, where the Angat River comes out of the mountains past the two dams that hold most of Metro Manila's water. People come for river days at Bakas and Bitbit, the cooler air and dam views around Hilltop, and Pinagrealan Cave, a hideout in three wars.",
+    "summary": [
+      "Angat Dam, opened in 1967 in Barangay San Lorenzo, supplies about 90 percent of Metro Manila's raw water, which flows down to Ipo Dam 7.5 km downstream and on to La Mesa in Quezon City.",
+      "Both dams sit inside the Angat Watershed Forest Reserve and the NAPOCOR power plant is off-limits, so visitors see them from viewpoints: Hilltop for Angat and a roadside viewdeck in Barangay San Mateo for Ipo.",
+      "The river spots are all on the Angat system: Bakas in Barangay Matictic, the pools under Bitbit Bridge, and the limestone-walled Maramo stretch that bills in Congress want declared a nature reserve.",
+      "Pinagrealan Cave in Barangay Bigte sheltered Katipuneros in 1896, Emilio Aguinaldo in 1898 and Japanese troops in 1945.",
+      "Public transport past the town proper is rare, so a car, motorbike or bicycle makes the dam loop much easier."
+    ],
+    "why": "Within a couple of hours of Quezon City you get cool upland air, clear river pools between big white boulders and long views over the Angat reservoir. The town also holds Pinagrealan Cave, used as a refuge in the 1896 revolution, the war against the Americans and World War II.",
+    "when": "December to May is the time for the river, when the water runs low and clear; Bakas gets crowded on summer weekends. Rain peaks in July, and from June to October the Angat can rise quickly after storms in the mountains, so skip swimming during and after heavy rain.",
+    "where_to_base": "Most people come on a day trip from Metro Manila, about 47 km away. If you want to stay over, San Jose del Monte, 17 km south, is the nearest city with a good number of hotels.",
+    "who": "Cyclists, river swimmers, beginner cavers and anyone after a green day trip north of Quezon City.",
+    "spots": [
+      {
+        "name": "Angat Dam",
+        "type": "landmark",
+        "desc": "A 131-meter concrete embankment dam on the Angat River, built from November 1961 and opened on October 16, 1967 in Barangay San Lorenzo. Its reservoir stretches about 37 km into forested Sierra Madre slopes, and besides Manila's water it irrigates some 28,000 hectares of farms in Bulacan and Pampanga. The National Power Corporation runs it and the power plant area is closed to visitors, so most people take in the dam and lake from the viewpoints around Hilltop.",
+        "tip": "Bring a valid ID, since the road up passes guarded NAPOCOR gates, and come in the morning when the reservoir is usually clearer.",
+        "photo_query": "Angat Dam Norzagaray Bulacan"
+      },
+      {
+        "name": "Hilltop (Barangay San Lorenzo)",
+        "type": "viewpoint",
+        "desc": "A small community inside the NAPOCOR-managed area that the provincial government calls the Baguio of Bulacan for its cooler air and views of the Sierra Madre. The winding road up is a favorite of cyclists, and roadside huts sell cold buko juice and snacks with a view down to Ipo Dam.",
+        "tip": "Ride or drive up early before the midday heat and bring cash for the huts at the top.",
+        "photo_query": "Hilltop Norzagaray Bulacan Sierra Madre"
+      },
+      {
+        "name": "Ipo Dam Viewdeck",
+        "type": "viewpoint",
+        "desc": "Ipo Dam crosses the Angat River in Barangay San Mateo and sends water through tunnels and aqueducts to La Mesa Dam. The present dam opened in January 1984, about 200 meters below the original 1938 structure, and on May 19, 1945 Filipino guerrillas of the Marking unit and the US 43rd Division took it intact from Japanese defenders. Visitors view it from a roadside spot, as the dam compound is closed without prior arrangement.",
+        "tip": "Loop it with Hilltop and Bitbit River on the same trip, and do not try to enter the dam area without a permit.",
+        "photo_query": "Ipo Dam Norzagaray Bulacan"
+      },
+      {
+        "name": "Bakas",
+        "type": "river",
+        "desc": "A stretch of the Angat River in Barangay Matictic known for its big white boulders, green banks and a cool, slow current that pulls in picnickers from Metro Manila every summer. Bakas means footprints: local legend says hollows in the riverside rock were left by the giant Bernardo Carpio and his animals.",
+        "tip": "Come on a weekday morning in the dry months, wear sandals with grip for the smooth rocks, and stay out if the water turns brown or starts rising.",
+        "photo_query": "Bakas Angat River Norzagaray"
+      },
+      {
+        "name": "Bitbit River and Bitbit Bridge",
+        "type": "river",
+        "desc": "Bitbit is an upper section of the Angat system, crossed by a tall bridge on the road toward the dams. Mountaineers use the bridge for rappelling practice, and the pools below are a regular swimming spot for locals and passing cyclists.",
+        "tip": "Swim only where locals swim and only when the water is low and clear; there are no lifeguards.",
+        "photo_query": "Bitbit Bridge Norzagaray Bulacan"
+      },
+      {
+        "name": "Maramo",
+        "type": "river",
+        "desc": "The Maramo section of the Angat River system, placed in Barangay San Mateo by bills filed in Congress, has towering limestone cliffs and clear water that earned it the nickname Little Palawan of Bulacan. A Senate bill in 2024 and a House bill in 2025 propose declaring it the Maramo Nature Reserve, since it still has no formal management or facilities.",
+        "tip": "Ask at the barangay or go with a local guide, as access and river levels change with the season.",
+        "photo_query": "Maramo Norzagaray Bulacan"
+      },
+      {
+        "name": "Pinagrealan Cave",
+        "type": "cave",
+        "desc": "A network of caverns in Barangay Bigte that runs more than a kilometer into the hill. Katipunero revolutionaries camped here in 1896, General Emilio Aguinaldo used it as a hideout in 1898, and the Japanese Imperial Army sheltered inside when American forces returned in 1945.",
+        "tip": "It is about 300 meters off the main road; go with a local guide and a headlamp, and never enter alone.",
+        "photo_query": "Pinagrealan Cave Norzagaray Bulacan"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Feast of Saint Andrew the Apostle",
+        "when": "November 30",
+        "desc": "The parish fiesta of the Poblacion church, held on the feast day of its patron."
+      }
+    ],
+    "history": {
+      "heading": "From Casay to Norzagaray",
+      "body": "Before it became a town, this was a remote, forested barrio of Angat called Casay, administered together with Matictic. Residents pushed for their own town, and on August 13, 1860 Governor-General Fernando Norzagaray y Escudero signed the decree that created it and gave it his name. The Americans merged it back with Angat from 1903 for a time, and in 1977 its barangays Bayabas and Kabayunan went to the new town of Doña Remedios Trinidad.\n\nThe hills made it a refuge. Pinagrealan Cave sheltered the Katipunan and later Aguinaldo, and in May 1945 guerrillas and American troops took Ipo Dam from the Japanese. In the 1960s the government built Angat Dam in San Lorenzo, and the town's uplands, part of the homeland of the Alta Kabulowan, whose language is now endangered, still lie inside the watershed reserve that protects Manila's water.",
+      "source": "https://en.wikipedia.org/wiki/Norzagaray"
+    },
+    "getting_there": {
+      "intro": "Norzagaray is about 47 km northeast of Manila. You reach it either through San Jose del Monte on the Quirino Highway side or from NLEX through Santa Maria.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By car via Quirino Highway",
+          "subtitle": "about 1 to 3 hours from Quezon City",
+          "detail": "Take Commonwealth Avenue to Fairview, then Quirino Highway and the Del Monte to Norzagaray road. Past the town roundabout and municipal hall annex, cross Bitbit Bridge toward Hilltop and the dams."
+        },
+        {
+          "icon": "car",
+          "title": "By car via NLEX and Santa Maria",
+          "subtitle": "about 1.5 to 2.5 hours",
+          "detail": "Exit NLEX at Bocaue, follow Governor Fortunato Halili Avenue and the Santa Maria bypass, then the Norzagaray to Santa Maria road to the town roundabout."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney from Monumento",
+          "subtitle": "2 to 3 hours with transfers",
+          "detail": "Ride a Monumento to Santa Maria jeepney, then a Santa Maria to Norzagaray jeepney, and take a tricycle from the town proper to the river spots."
+        }
+      ],
+      "footer": "Tricycles wait in the town proper, but the dams, Hilltop and the river spots are far apart and public transport toward them is rare."
+    },
+    "local_tip": "Do Hilltop and the Ipo viewdeck first while the air is still cool, then finish in the river at Bakas or under Bitbit Bridge. Pack your food and water before leaving the town proper, since there is little to buy up near the dams.",
+    "faq": [
+      {
+        "question": "Can you go inside Angat Dam?",
+        "answer": "The dam lies inside a restricted NAPOCOR area and the power plant is off-limits. Most visitors see the dam and reservoir from Hilltop and the roadside viewpoints, passing gates where an ID is checked."
+      },
+      {
+        "question": "Can you swim at Bakas River?",
+        "answer": "Yes, in the dry months the current is slow and families picnic on the rocks. Stay out after heavy rain, when the Angat can rise fast, and watch children on the smooth boulders."
+      },
+      {
+        "question": "How far is Norzagaray from Manila?",
+        "answer": "About 47 km, which takes 1 to 3 hours by car depending on traffic on Quirino Highway or NLEX."
+      },
+      {
+        "question": "What is Pinagrealan Cave known for?",
+        "answer": "It sheltered Katipunero revolutionaries in 1896, Emilio Aguinaldo in 1898 and Japanese troops in 1945. Visit with a local guide and bring a headlamp."
+      }
+    ],
+    "tags": ["Angat Dam", "River swimming", "Sierra Madre", "Caves", "Cycling routes", "Day trips from Manila"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Norzagaray",
+      "https://en.wikipedia.org/wiki/Angat_Dam",
+      "https://en.wikipedia.org/wiki/Ipo_Dam",
+      "https://bulacan.gov.ph/?p=245",
+      "https://bulacan.gov.ph/?p=724",
+      "https://traveling-up.com/ride-to-angat-rainforest-and-eco-park-bulacan",
+      "https://legacy.senate.gov.ph/lisdata/4425340218!.pdf",
+      "https://www.parishph.com/2021/08/st-andrew-apostle-parish-norzagaray.html"
+    ]
+  },
+  {
+    "psgc": "031414000",
+    "town": "Obando",
+    "province": "Bulacan",
+    "thin": false,
+    "lede": "Obando is a small fishing town on the Manila Bay edge of Bulacan, just past Malabon and Valenzuela, known across the country for the fertility dance in its church every May. Couples hoping for a child, singles hoping for a spouse and farmers giving thanks dance in procession for three patron saints.",
+    "summary": [
+      "The Obando Fertility Rites fall on May 17, 18 and 19, for San Pascual Baylon, Santa Clara and Our Lady of Salambao, each day with a Mass, a procession and fandango dancing.",
+      "The church became a National Shrine by vote of the Catholic bishops in January 2021 and was solemnly declared on March 25, 2022.",
+      "Outside May, the dance is usually performed on Sundays after the 8 a.m. Mass, and the convent has a small ecclesiastical museum open on Sunday mornings.",
+      "Obando is about 16 km from Manila, and jeepneys leave from Monumento in Caloocan.",
+      "The town has no hotels; the nearest lodging is in Malabon and Valenzuela."
+    ],
+    "why": "It is one of the few Philippine fiestas where a pre-colonial fertility rite lives on inside Catholic devotion, and Rizal wrote it into Noli Me Tangere. The rest of the year Obando is a quiet bayside town of fishponds, mangroves and seafood products from its coastal barangays.",
+    "when": "Go on May 17 to 19 for the full rites and arrive early, since the narrow streets fill up. Avoid typhoon days and very high tides, when parts of the causeway from Bulakan town can go under water.",
+    "where_to_base": "Obando works as a half-day trip from Metro Manila, so stay in Manila, Quezon City, Malabon or Valenzuela.",
+    "who": "Couples praying for a child, single devotees, photographers and anyone curious about Philippine folk religion.",
+    "spots": [
+      {
+        "name": "Obando Church (San Pascual Baylon Parish and National Shrine)",
+        "type": "church",
+        "desc": "Franciscans led by Fr. Manuel de Olivencia founded the parish on April 29, 1754. The church burned during the fighting of World War II and was rebuilt in 1947 in its old design, with flat columns, an octagonal bell tower beside the facade and a main altar believed to be gilded with silver. It keeps the images of San Pascual Baylon, Santa Clara and Our Lady of Salambao, the three saints at the heart of the fertility dance.",
+        "tip": "Outside the May fiesta, come to the Sunday 8 a.m. Mass, after which the dance is usually held, and see the ecclesiastical museum on the convent's second floor while you are there.",
+        "photo_query": "Obando Church Bulacan"
+      },
+      {
+        "name": "Binuangan",
+        "type": "other",
+        "desc": "A coastal barangay on the Paliwas River that can be reached only by motorized boat. Legend says three fishermen, Juan, Julian and Diego de la Cruz, found the image of Our Lady of Salambao in a salambaw fishing net off Binuangan, and its former chapel is now the Parish of Our Lady of Salambao. Home producers here make atsarang dampalit and bagoong alamang.",
+        "tip": "Ask at the municipal fishport in Paliwas about boats, and go only in daylight and calm weather.",
+        "photo_query": "Binuangan Obando Bulacan"
+      },
+      {
+        "name": "Paliwas Fishport and Mangroves",
+        "type": "other",
+        "desc": "Paliwas Road runs beside mangroves to the municipal fishport in Barangay Paliwas, a working landing for the town's fishing boats. It is the easiest place to see the fishing and fishpond economy that still drives much of Obando.",
+        "tip": "Combine it with the public market and the church on a morning visit.",
+        "photo_query": "Paliwas Obando Bulacan mangroves"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Atsarang dampalit",
+        "desc": "Pickled dampalit, a salty coastal succulent, made by home producers on the bayside and listed among Bulacan's Tatak Bulakenyo products.",
+        "where": "Meding's Atsarang Dampalit in Binuangan"
+      },
+      {
+        "name": "Bagoong alamang",
+        "desc": "Fermented tiny shrimp, part of a local bagoong industry that the town and province have been helping to grow.",
+        "where": "Emma's Native Products in Binuangan"
+      },
+      {
+        "name": "Pinipig de leche",
+        "desc": "A milk sweet made with pinipig, pounded young rice, from home kitchens in Barangay San Pascual.",
+        "where": "3J Homemade Products, San Pascual"
+      },
+      {
+        "name": "Bibingkang kamoteng kahoy",
+        "desc": "Baked cassava cake, sold by home bakers in San Pascual.",
+        "where": "Mary Ann's Delicacies, San Pascual"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Obando Fertility Rites (Sayaw sa Obando)",
+        "when": "May 17 to 19",
+        "desc": "Three days of Mass, processions and fandango dancing for San Pascual Baylon on May 17, Santa Clara on May 18 and Our Lady of Salambao on May 19. Church authorities banned the dance after World War II for its pagan roots, and the parish revived it in 1972."
+      }
+    ],
+    "history": {
+      "heading": "Binuwangan and the three saints",
+      "body": "Eighteenth-century maps show the place as Binuwangan. It was separated from its mother town of Polo, now Valenzuela, on May 14, 1753, and named after Governor-General Francisco Jose de Ovando. The Franciscans founded the parish a year later and brought the cult of San Pascual Baylon, whose surname locals took to mean one who likes to dance, and in 1763 they enshrined Our Lady of Salambao, said to have been netted by fishermen off Binuwangan.\n\nThe dance is older than the church. It grew from Tagalog rites to fertility deities, which the friars turned toward Santa Clara. Rizal mentions it in Noli Me Tangere as the reason Capitan Tiago's wife finally conceived Maria Clara. The 1945 fighting burned the church and the old images, a post-war ban stopped the dance, and in 1972 the parish priest and the town's culture commission brought it back.",
+      "source": "https://en.wikipedia.org/wiki/Obando_Fertility_Rites"
+    },
+    "getting_there": {
+      "intro": "Obando lies about 16 km north of Manila, past Malabon and Valenzuela, at the end of a spit along Manila Bay.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney from Monumento",
+          "subtitle": "about 45 minutes to 1.5 hours",
+          "detail": "Jeepneys leave from the terminal behind Victory Mall in Caloocan and end at Paco, at the far end of town. Get off at the church on J.P. Rizal Street."
+        },
+        {
+          "icon": "bus",
+          "title": "By van from SM North EDSA",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Passenger vans run from SM North EDSA in Quezon City to Obando."
+        },
+        {
+          "icon": "car",
+          "title": "By car or ride-hailing",
+          "subtitle": "about 45 minutes to 1.5 hours",
+          "detail": "Drive through Malabon or Valenzuela. Some taxi and app drivers decline the trip because of narrow streets and flooding, and the causeway from Bulakan town lacks guardrails in parts and can flood at high tide."
+        }
+      ],
+      "footer": "Tricycles cover the town; Binuangan and Salambao are reached only by motorized boat."
+    },
+    "local_tip": "Some devotees hold eggs while they dance for Santa Clara, whose name also means egg white in Spanish and who is asked for good weather, a spouse and children. Bring a few if you plan to join, and dance rather than just watch; that is the point of the rite.",
+    "faq": [
+      {
+        "question": "When is the Obando fertility dance?",
+        "answer": "Every May 17 to 19, one day for each patron saint. Outside the fiesta, the dance is usually held on Sundays after the 8 a.m. Mass."
+      },
+      {
+        "question": "Which saint do couples pray to for a child?",
+        "answer": "Devotees dance for all three, but tradition links San Pascual Baylon with childless couples hoping for a son and Santa Clara with those hoping for a daughter or a spouse."
+      },
+      {
+        "question": "How do I get to Obando from Manila?",
+        "answer": "Take an Obando jeepney from the terminal behind Victory Mall in Monumento, or a van from SM North EDSA. The trip is about 16 km."
+      },
+      {
+        "question": "Are there hotels in Obando?",
+        "answer": "No. The nearest places to stay are in Malabon and Valenzuela, a short ride south."
+      }
+    ],
+    "tags": ["Fertility dance", "National shrine", "Folk religion", "Manila Bay", "May fiestas"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Obando,_Bulacan",
+      "https://en.wikipedia.org/wiki/Obando_Fertility_Rites",
+      "https://en.wikipedia.org/wiki/Obando_Church",
+      "https://en.wikivoyage.org/wiki/Obando",
+      "https://bulacan.gov.ph/tourism/festivals/",
+      "https://bulacan.gov.ph/cities-and-municipalities/obando",
+      "https://bulacan.gov.ph/tatak-bulakenyo-products/"
+    ]
+  },
+  {
+    "psgc": "031415000",
+    "town": "Pandi",
+    "province": "Bulacan",
+    "thin": true,
+    "lede": "Pandi is a fast-growing town in central Bulacan that calls itself Bayan ng Kasaysayan, for the Katipunan fort of Kakarong de Sili that Spanish troops destroyed on New Year's Day 1897. Visitors come either for that shrine or for the wave-pool resorts in Bagong Barrio.",
+    "summary": [
+      "The Inang Filipina Shrine in Barangay Real de Kakarong stands where thousands of Katipuneros under Eusebio Roque, known as Maestrong Sebio, held a fort until January 1, 1897.",
+      "Accounts of the dead range from about 1,200 to more than 3,000; the 1924 monument was raised in memory of 1,200.",
+      "Gregorio del Pilar, later the young general of Tirad Pass, was wounded at Kakarong in his first battle.",
+      "Amana Water Park and Sitio Antonio in Bagong Barrio are day resorts with wave pools and big slides.",
+      "Pandi became a separate town only on April 17, 1946, after centuries as part of the Santa Maria de Pandi estate and then Bigaa, now Balagtas."
+    ],
+    "why": "The Kakarong shrine tells a part of the revolution that most textbooks pass over: a short-lived republic in the Bulacan forest that ended in one of the province's bloodiest battles. It is also an easy family day out from Metro Manila when the kids want a wave pool.",
+    "when": "The fiesta of the Immaculate Conception fills the poblacion with bands and banderitas on a weekend in the first week of December. The resorts are busiest in the hot months from March to May, so a weekday visit gives you more room.",
+    "where_to_base": "Pandi is about 31 km from Manila and most people come for the day. Amana Water Park has rooms on its grounds, and Malolos, 22 km away, has more hotels.",
+    "who": "History buffs, families with kids and groups planning a resort outing near Manila.",
+    "spots": [
+      {
+        "name": "Inang Filipina Shrine (Kakarong de Sili)",
+        "type": "heritage",
+        "desc": "The Mother Philippines Shrine marks the site of the Real de Kakarong de Sili fort in Barangay Real de Kakarong. Kakarong Lodge No. 168 of the Legionarios del Trabajo built it in 1924: a female figure for the motherland stands at the top between two sphinxes, and a long wall at the entrance shows Katipuneros fighting Spanish soldiers. Locals often call the site Logia.",
+        "tip": "It is a small, tree-shaded park with a few benches, so an hour is plenty; ride a tricycle from the poblacion.",
+        "photo_query": "Inang Filipina Shrine Kakarong Pandi Bulacan"
+      },
+      {
+        "name": "Rizal Park Pandi",
+        "type": "park",
+        "desc": "The town park in the poblacion, centered on a large Rizal monument that closely copies the one at Luneta in Manila.",
+        "tip": "Pass by on the way to or from the shrine; it is busiest during the December fiesta.",
+        "photo_query": "Rizal Park Pandi Bulacan monument"
+      },
+      {
+        "name": "Amana Water Park",
+        "type": "resort area",
+        "desc": "A wave-pool resort of nearly 10 hectares in Bagong Barrio, with slides, pools, rooms and food outlets. Sitio Antonio, a newer resort nearby with giant slides, is used a lot for company team-building days.",
+        "tip": "Check the park's official page for opening days before you go, and arrive at opening time on weekends.",
+        "photo_query": "Amana Water Park Pandi Bulacan"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Fiesta ng Pandi",
+        "when": "First week of December, over a Saturday and Sunday",
+        "desc": "The town fiesta for Our Lady of the Immaculate Conception, with marching bands through the poblacion and banderitas strung over the streets."
+      },
+      {
+        "name": "Lantern Parade",
+        "when": "Before the Christmas school break",
+        "desc": "A yearly parade and lantern-making contest for elementary pupils, organized with the Mamerto C. Bernardo Memorial Central School."
+      }
+    ],
+    "history": {
+      "heading": "The republic in the forest",
+      "body": "In the Spanish period Pandi was part of the friar estate of Santa Maria de Pandi; the name is traced to the Kapampangan pande, blacksmith. In 1896 Katipuneros from across Bulacan, led by Eusebio Roque, built a fort at Kakarong de Sili and set up the Republic of Real de Kakarong de Sili, one of the earliest revolutionary governments of the period. On January 1, 1897 a Spanish force under General Olaguer-Feliu stormed and destroyed it, and the young Gregorio del Pilar was wounded there in his first battle.\n\nIn 1924 the Legionarios del Trabajo raised the Inang Filipina monument on the site, and Emilio Aguinaldo visited it in the late 1950s. Pandi stayed part of Bigaa, now Balagtas, until April 17, 1946, when it became a town of its own.",
+      "source": "https://en.wikipedia.org/wiki/Pandi,_Bulacan"
+    },
+    "getting_there": {
+      "intro": "Pandi is about 31 km north of Manila in central Bulacan, surrounded by Santa Maria, Bustos, Angat and Balagtas.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By car via NLEX",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Exit NLEX at Bocaue or Balagtas and drive east through Santa Maria or Balagtas into Pandi."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus and jeepney",
+          "subtitle": "about 1.5 to 2.5 hours",
+          "detail": "Take a bus or jeepney from Manila toward Balagtas or Santa Maria, then transfer to a Pandi jeepney or tricycle."
+        }
+      ],
+      "footer": "Tricycles from the poblacion go to the shrine and the resorts."
+    },
+    "local_tip": "Pair the Kakarong shrine with the Bulacan Museum in Malolos, 22 km away, whose revolution-era relics give the battle its context. The shrine itself has little explanation on site.",
+    "faq": [
+      {
+        "question": "What is Pandi, Bulacan known for?",
+        "answer": "The Kakarong de Sili battle of January 1, 1897, remembered at the Inang Filipina Shrine, and its wave-pool resorts such as Amana Water Park."
+      },
+      {
+        "question": "Where is the Kakarong de Sili shrine?",
+        "answer": "In Barangay Real de Kakarong, a short tricycle ride from the Pandi poblacion."
+      },
+      {
+        "question": "Is Pandi good for families?",
+        "answer": "Yes. The resorts in Bagong Barrio have wave pools and slides, and Amana Water Park has rooms for an overnight stay."
+      },
+      {
+        "question": "When is the Pandi town fiesta?",
+        "answer": "On a weekend in the first week of December, for the Immaculate Conception."
+      }
+    ],
+    "tags": ["Revolution history", "Kakarong de Sili", "Water parks", "Day trips from Manila"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pandi,_Bulacan",
+      "https://bulacan.gov.ph/?p=728",
+      "https://larawanismo1898.substack.com/p/inang-filipina-shrine-a-historical",
+      "https://bulacan.gov.ph/tourism/historical-sites/"
+    ]
+  },
+  {
+    "psgc": "031416000",
+    "town": "Paombong",
+    "province": "Bulacan",
+    "thin": true,
+    "lede": "Paombong is a low, river-crossed town west of Malolos that gave the country sukang Paombong, the nipa palm vinegar found on dining tables across Luzon. It is also where penitents are nailed to crosses in Barangay Kapitangan every Good Friday.",
+    "summary": [
+      "The town is nicknamed the Vinegar Capital of the Philippines, and its name is traced to bumbong, the bamboo tubes once used to collect nipa sap.",
+      "Barangay San Jose has the largest sasahan, as the vinegar-making yards are called, though many nipa groves have been turned into fishponds.",
+      "Kapitangan's Good Friday crucifixions and Passion reenactments draw pilgrims and onlookers during Holy Week.",
+      "Bancas from the San Jose Fishport in Sitio Wawa serve the coastal barangays of Santa Cruz, Masukol and Binakod, known for fishponds and salt beds.",
+      "Malolos borders Paombong on the east and is the easiest jumping-off point."
+    ],
+    "why": "Come to see where the vinegar in your sawsawan comes from and to bring a few bottles home from the town that made it famous. Holy Week brings a very different crowd, for the penitents of Kapitangan.",
+    "when": "Holy Week is the busy time, above all Good Friday in Kapitangan. The rest of the year is quiet; go in the dry months from December to May, as the rainy season is hard on this low, marshy coast.",
+    "where_to_base": "Stay in Malolos, the provincial capital next door, and treat Paombong as a half-day side trip.",
+    "who": "Food travelers, Holy Week pilgrims and anyone curious about traditional vinegar making.",
+    "spots": [
+      {
+        "name": "Saint James the Apostle Parish Church",
+        "type": "church",
+        "desc": "Paombong's parish church started as a visita of Malolos in 1580 and became a parish in 1639, first built of light materials. A large fire later destroyed the old structure, and the church was rebuilt in the 1970s and again in 2003.",
+        "tip": "It is in the poblacion, so stop on the way in from Malolos.",
+        "photo_query": "Paombong Church Saint James Bulacan"
+      },
+      {
+        "name": "Kapitangan Holy Week Rites",
+        "type": "other",
+        "desc": "Barangay Kapitangan is one of the places in Bulacan where penitents whip themselves and a few are nailed to crosses on Good Friday, alongside a reenactment of the Passion. It has become a pilgrimage site during Holy Week.",
+        "tip": "Arrive early on Good Friday, keep behind the marshals, and remember that for the penitents it is a vow.",
+        "photo_query": "Kapitangan Paombong Good Friday"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Sukang Paombong",
+        "desc": "Naturally fermented vinegar from the sap of the nipa palm, also called sukang sasa or sukang nipa, made here for generations. In 2026 the province launched Project S.A.S.A. to protect its authenticity and support the sasa farmers who tap the sap.",
+        "where": "Vinegar makers around town, especially in Barangay San Jose"
+      },
+      {
+        "name": "Asin (sea salt)",
+        "desc": "Salt from the salt beds of the coastal barangays; Santa Cruz is known for its salt flats and Binakod for rock salt."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Holy Week in Kapitangan",
+        "when": "Holy Week, mainly Good Friday",
+        "desc": "Flagellants walk the barangay and a few penitents are nailed to crosses as an act of repentance, with a Passion play."
+      }
+    ],
+    "history": {
+      "heading": "Bumbong and nipa",
+      "body": "Paombong was once marsh, covered with tall grass, mangroves and nipa palms, and the nipa trade fed families here and in the towns around it. Legend says traders named the settlement after its many bumbong, bamboo tubes that collected the sap. The Augustinians set up a convent in 1619 under Malolos, and the town got its own civil government on November 28, 1650.\n\nDuring the revolution the barrios of Binakod and Masukol saw skirmishes, and locals link their names to those days: binakuran, fenced in, and nasukol, cornered. The vinegar trade has shrunk as nipa land gave way to fishponds, and the first Sukang Paombong Festival in 2006 and a provincial project in 2026 were both meant to keep it going.",
+      "source": "https://en.wikipedia.org/wiki/Paombong"
+    },
+    "getting_there": {
+      "intro": "Paombong is about 47 km from Metro Manila, just west of Malolos, off the NLEX and MacArthur Highway corridor.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By car via NLEX and Malolos",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Exit NLEX toward Malolos, cross the city and continue west to the Paombong poblacion."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus and jeepney via Malolos",
+          "subtitle": "about 2 to 2.5 hours",
+          "detail": "Take a Malolos-bound bus from Manila, then a local jeepney or tricycle west to Paombong."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion and Kapitangan; bancas from the San Jose Fishport in Sitio Wawa go to Santa Cruz, Masukol and Binakod."
+    },
+    "local_tip": "Bring an empty bottle or a small jug if you plan to buy vinegar from a maker in town, and make it your last stop so the containers are not rolling around the car all day.",
+    "faq": [
+      {
+        "question": "Why is Paombong called the Vinegar Capital of the Philippines?",
+        "answer": "For its long tradition of making vinegar from nipa palm sap, sold as sukang Paombong. Even the town's name comes from the bamboo tubes used to collect the sap."
+      },
+      {
+        "question": "What is sukang Paombong made of?",
+        "answer": "Sap tapped from the nipa palm, which is left to ferment naturally into vinegar."
+      },
+      {
+        "question": "Where are the Good Friday crucifixions in Paombong?",
+        "answer": "In Barangay Kapitangan, where penitents are nailed to crosses during Holy Week, mainly on Good Friday."
+      },
+      {
+        "question": "How do I get to Paombong?",
+        "answer": "Go to Malolos by bus or car, then take a jeepney or tricycle west to Paombong."
+      }
+    ],
+    "tags": ["Nipa vinegar", "Holy Week", "Food heritage", "Near Malolos"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paombong",
+      "https://bulacan.gov.ph/cities-and-municipalities/paombong/",
+      "https://bulacan.gov.ph/tourism/festivals/",
+      "https://tribune.net.ph/2026/03/08/bulacan-preserves-sukang-paombongs-iconic-tradition",
+      "https://www.philstar.com/nation/2006/12/29/377241/paombong-holds-first-suka-fest"
+    ]
+  },
+  {
+    "psgc": "031417000",
+    "town": "Plaridel",
+    "province": "Bulacan",
+    "thin": false,
+    "lede": "Plaridel, called Quingua until 1936, is an old Augustinian town whose barn-style church carries Moorish ornament rare in Bulacan. It is known for its December 29 horse festival for Santiago Apostol and for the 1899 Battle of Quingua.",
+    "summary": [
+      "The Santiago Apostol Church dates from 1602 and has a five-storey bell tower and a trefoil-arched doorway; a 1961 marker says American troops used it as a hospital and barracks in 1899.",
+      "On December 29, horsemen bring the image of Saint James from Barangay Sipat to the poblacion with a parade of calesas, tiburin carriages, cocheros and jockeys, followed by an afternoon race.",
+      "A monument in Barangay Agnaya marks the Battle of Quingua on April 23, 1899, where Col. John Stotsenberg was killed.",
+      "The town took the name Plaridel in 1936, after the pen name of Marcelo H. del Pilar.",
+      "It is 41 km from Manila and 2 km from Pulilan, so the two towns fit easily into one day."
+    ],
+    "why": "The church is one of the most distinctive in the province, and the small octagonal Simborio Chapel near it is believed to date from the 1800s. Time your visit for December 29 and you catch a small-town parade of horses, calesas and tiburin carriages.",
+    "when": "Late December is the best time, for the Salubong and horse festival on December 29. Holy Week also brings religious processions here, as in neighboring Malolos and Pulilan.",
+    "where_to_base": "Plaridel is an easy day trip from Manila. For an overnight, Malolos, 18 km away, has more hotels.",
+    "who": "Church and heritage lovers, history readers and anyone who wants to see a small-town horse festival.",
+    "spots": [
+      {
+        "name": "Santiago Apostol Church",
+        "type": "church",
+        "desc": "Building started in 1602 with adobe from Meycauayan and bricks from Barangay Sta. Ines and took 15 years; the church burned after a lightning strike, was rebuilt in 1722, burned again in 1772 and was repaired after the 1863 earthquake. It is barn-style Baroque with Moorish ornament: a trefoil arch doorway, a pediment carved with cherubs and saints around a rose window, and a five-storey bell tower with octagonal upper levels and a cone-shaped dome. The painted ceiling was restored in a two-year project finished in 2013.",
+        "tip": "Look for the 1961 historical marker, which notes that the Americans used the church as a military hospital and barracks in 1899.",
+        "photo_query": "Plaridel Church Santiago Apostol Bulacan"
+      },
+      {
+        "name": "Simborio Chapel",
+        "type": "heritage",
+        "desc": "A small octagonal chapel near the parish church, believed to date from the 1800s and unusually low in height. The provincial government lists it among the oldest surviving Spanish-era structures in Bulacan.",
+        "tip": "It is close to the church, so see both on one walk.",
+        "photo_query": "Simborio Chapel Plaridel Bulacan"
+      },
+      {
+        "name": "Battle of Quingua Monument",
+        "type": "landmark",
+        "desc": "A monument in Barangay Agnaya at the site of the April 23, 1899 battle, where Filipino troops under Gregorio del Pilar, with Pablo Tecson, fought American forces and Col. John Stotsenberg was killed.",
+        "tip": "Take a short tricycle ride from the poblacion and combine it with the church.",
+        "photo_query": "Battle of Quingua monument Plaridel"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Cassava cake",
+        "desc": "Baked cassava cake, one of Plaridel's products on the provincial Tatak Bulakenyo list.",
+        "where": "Rosa Special Cassava Cake in Barangay Tabang"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Salubong and Horse Festival (Pintakasi ng mga Caballero)",
+        "when": "December 29",
+        "desc": "The image of Saint James is brought from Sipat to the poblacion with a parade of calesas, tiburins, cocheros, jockeys and riders, and the day ends with a tilbury race. Santiago is treated as the unofficial patron of cocheros and jockeys."
+      }
+    ],
+    "history": {
+      "heading": "From Quingua to Plaridel",
+      "body": "The town began as a visita of Malolos and became a separate pueblo named Quingua on September 27, 1602, and a full parish in 1605 under the Augustinian Fray Diego Pardo. The friars spent the next 15 years building the stone church and rebuilt it after fires in the 1600s and in 1772.\n\nOn April 23, 1899, Filipino forces under Gregorio del Pilar and Pablo Tecson met the Americans at Quingua, and Col. John Stotsenberg was killed; the army post later named for him in Pampanga became Clark. On December 29, 1936 the town was renamed Plaridel, the pen name of the Bulacan propagandist Marcelo H. del Pilar.",
+      "source": "https://en.wikipedia.org/wiki/Plaridel,_Bulacan"
+    },
+    "getting_there": {
+      "intro": "Plaridel is about 41 km north of Manila, 18 km from Malolos and 7 km from Guiguinto.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By car via NLEX",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Exit NLEX at Sta. Rita and drive through Guiguinto into Plaridel, or take the Plaridel Bypass Road."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus and jeepney",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Take a bus from Manila to Malolos or Baliwag, then a jeepney or tricycle to Plaridel."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion, Agnaya and Sipat."
+    },
+    "local_tip": "On December 29, stake out a spot along the route from Sipat to the poblacion in the morning for the Salubong, then stay for the tilbury race in the afternoon.",
+    "faq": [
+      {
+        "question": "What was Plaridel's old name?",
+        "answer": "Quingua. It was renamed Plaridel on December 29, 1936, after the pen name of Marcelo H. del Pilar."
+      },
+      {
+        "question": "When is the Plaridel horse festival?",
+        "answer": "On December 29, with the Salubong of Saint James from Sipat, a parade of horses and carriages and an afternoon race."
+      },
+      {
+        "question": "How old is the Plaridel church?",
+        "answer": "Construction began in 1602. It burned and was rebuilt more than once, most notably in 1722 and after 1772."
+      },
+      {
+        "question": "What can I combine with Plaridel?",
+        "answer": "Pulilan, 2 km away, for its museums and old houses, and Malolos, 18 km away, for Barasoain Church."
+      }
+    ],
+    "tags": ["Heritage church", "Horse festival", "Philippine-American War", "Near Malolos"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Plaridel,_Bulacan",
+      "https://en.wikipedia.org/wiki/Santiago_Apostol_Church_(Plaridel)",
+      "https://bulacan.gov.ph/tourism/festivals/",
+      "https://bulacan.gov.ph/tourism/heritage-sites/",
+      "https://bulacan.gov.ph/tourism/historical-sites/",
+      "https://bulacan.gov.ph/tatak-bulakenyo-products/"
+    ]
+  },
+  {
+    "psgc": "031418000",
+    "town": "Pulilan",
+    "province": "Bulacan",
+    "thin": false,
+    "lede": "Pulilan is a rice-farming town on the Angat River in central Bulacan, famous for the carabaos that kneel before its church every May 14. Outside the fiesta it makes a pleasant heritage walk, with old houses, a Gabaldon school turned museum and a 19th-century Baroque church.",
+    "summary": [
+      "The Kneeling Carabao Festival is on May 14, the eve of the May 15 feast of San Isidro Labrador; farmers parade shaved, garlanded carabaos and have them kneel in front of the church.",
+      "The town counts five museums, among them the Museo de Pulilan in a 1908 Gabaldon school and the Museo San Ysidro Labrador at the church.",
+      "Old houses in the poblacion include the Casanova-Aguirre House, the location of the 2006 film Moments of Love, and the Adriano Salvador House, used as the town hall in 1908.",
+      "Its Holy Week procession has more than 110 carrozas, a number matched in Bulacan only by Baliuag.",
+      "Pulilan is 43 km from Manila and 2 km from Plaridel."
+    ],
+    "why": "The kneeling carabaos are a farmers' thanksgiving built around the animal that pulled their plows, and the town stages it with real pride. The rest of the year, its museums and old houses make an easy heritage stop paired with Plaridel.",
+    "when": "Come on May 14 for the carabaos; the Mandala art festival runs through May around the fiesta. Holy Week is the other big draw, for the long procession of carrozas.",
+    "where_to_base": "Pulilan is a day trip from Metro Manila. For the May 14 fiesta, staying the night before in Malolos, 20 km away, saves you from festival traffic.",
+    "who": "Festival photographers, families and anyone interested in farm culture and old houses.",
+    "spots": [
+      {
+        "name": "San Isidro Labrador Parish Church",
+        "type": "church",
+        "desc": "A 19th-century Baroque church in the poblacion dedicated to the patron of farmers; the Augustinians named the town itself San Isidro in 1794. The carabaos kneel in front of it every May 14, and it is a pilgrimage stop in Holy Week, when its procession has more than 110 carrozas.",
+        "tip": "See the Museo San Ysidro Labrador on the church grounds too, and check Mass times, since the church can be closed between services.",
+        "photo_query": "Pulilan Church San Isidro Labrador"
+      },
+      {
+        "name": "Museo de Pulilan (Gabaldon Building)",
+        "type": "museum",
+        "desc": "A Gabaldon school built in 1908 to designs by architect William Parsons, the town's first primary school of the American period, restored in 2013. It now holds the Museo de Pulilan, with sculptures, paintings and old documents, together with the municipal trial court and the municipal tourism office.",
+        "tip": "Start your walk here; the tourism office in the same building can point you to the old houses.",
+        "photo_query": "Museo de Pulilan Gabaldon Bulacan"
+      },
+      {
+        "name": "Casanova-Aguirre House",
+        "type": "heritage",
+        "desc": "One of the best-preserved old houses in Bulacan, near the boundary of Poblacion and Barangay Lumbac. It was the main location of the 2006 film Moments of Love.",
+        "tip": "It is a private home, so view it from the street unless the tourism office arranges a visit.",
+        "photo_query": "Casanova Aguirre House Pulilan"
+      },
+      {
+        "name": "Adriano Salvador House",
+        "type": "heritage",
+        "desc": "An old house nicknamed the Malacañang of Pulilan, which served as a joint municipal building in 1908.",
+        "tip": "Include it on the same poblacion walk as the Gabaldon museum and the church.",
+        "photo_query": "Adriano Salvador House Pulilan"
+      },
+      {
+        "name": "Kneeling Carabao Monument",
+        "type": "landmark",
+        "desc": "A monument to the kneeling carabao on the boundary of Pulilan and Plaridel, serving as the town's welcome marker.",
+        "tip": "You pass it on the road from Plaridel, so it makes a quick photo stop on the way in.",
+        "photo_query": "Kneeling Carabao Monument Pulilan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Sumang bulagta",
+        "desc": "Also called suman sa lihiya: glutinous rice mixed with a little lye water, wrapped in banana leaves and boiled, eaten for breakfast or merienda with white sugar."
+      },
+      {
+        "name": "Pritong itik",
+        "desc": "Fried native duck sold by sidewalk vendors; Pulilan now has its own version of the fried itik better known from Angono, Rizal."
+      },
+      {
+        "name": "Tinapang tilapia",
+        "desc": "Smoked tilapia from Barangay Lumbac, one of the town's Tatak Bulakenyo products.",
+        "where": "Jhun & Lucy Tinapa Maker, Lumbac"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Kneeling Carabao Festival",
+        "when": "May 14",
+        "desc": "Farmers hang fruits, candies, crops and kiping on bamboo poles in thanks for the harvest, then parade carabaos with street dancers, bands and floats; the animals kneel in front of the church for San Isidro Labrador, whose feast follows on May 15."
+      },
+      {
+        "name": "Mandala Art Festival",
+        "when": "May, during the town fiesta",
+        "desc": "Exhibits and street mural painting, or Kalye Art; the name is said to mean the best of the harvest."
+      },
+      {
+        "name": "Pista sa Ilog (Libad sa Tibag)",
+        "when": "Feast of Saint Peter (June 29)",
+        "desc": "A recently started river procession on the Angat River in Barangay Tibag, held by fisherfolk to give thanks for the river."
+      }
+    ],
+    "history": {
+      "heading": "Puliran and San Isidro",
+      "body": "A place called Puliran is named in the Laguna Copperplate Inscription of 900 AD, the oldest known Philippine document, and it is linked to Pulilan. Locals also tell of a pulo ng ilan, though no record explains the name. The Augustinians organized the settlement as San Isidro in 1794, and it became the town of Pulilan on January 20, 1796.\n\nIn 1908 the Americans built its Gabaldon school, and the Adriano Salvador House served as the town hall. Farming shaped its best-known fiesta: since the patron is San Isidro Labrador, farmers bring their carabaos to the church every May to give thanks for the harvest.",
+      "source": "https://en.wikipedia.org/wiki/Pulilan"
+    },
+    "getting_there": {
+      "intro": "Pulilan is 43 km northwest of Manila and 20 km from Malolos, next to Plaridel and Calumpit.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By car via NLEX",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Exit NLEX at Sta. Rita and drive through Plaridel to Pulilan. On May 14, expect heavy traffic around the poblacion."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus and jeepney via Malolos or Plaridel",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Take a bus from Manila to Malolos, then a jeepney or tricycle through Plaridel to Pulilan."
+        }
+      ],
+      "footer": "The church, museum and old houses are within walking distance in the poblacion; tricycles go to the barangays."
+    },
+    "local_tip": "On May 14, get a spot near the church early. Not every carabao kneels, so the front of the church, where the trained ones go down, is where the crowd packs in first.",
+    "faq": [
+      {
+        "question": "When is the Pulilan kneeling carabao festival?",
+        "answer": "Every May 14, the day before the feast of San Isidro Labrador on May 15."
+      },
+      {
+        "question": "Do all the carabaos kneel?",
+        "answer": "No. Only some of the animals in the parade are trained to kneel in front of the church, and in some years it is a small share."
+      },
+      {
+        "question": "What museums are in Pulilan?",
+        "answer": "The Museo de Pulilan in the restored 1908 Gabaldon building and the Museo San Ysidro Labrador at the church are the easiest to visit."
+      },
+      {
+        "question": "What food is Pulilan known for?",
+        "answer": "Sumang bulagta, fried native duck and smoked tilapia from Barangay Lumbac."
+      }
+    ],
+    "tags": ["Kneeling carabaos", "May festivals", "Heritage houses", "Museums", "Farm town"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pulilan",
+      "https://celebrate.pulilan.gov.ph/tourism/Gabaldon-Museo-de-PulilanTrial-Court/25",
+      "https://celebrate.pulilan.gov.ph/tourism/Old-House-Casanova-Aguirre-House/5",
+      "https://celebrate.pulilan.gov.ph/tourism/Kneeling-Carabao-Monument/60",
+      "https://celebrate.pulilan.gov.ph/tourism/Sumang-Bulagta/6",
+      "https://celebrate.pulilan.gov.ph/tourism/Fried-Duck-Pritong-Itik/7",
+      "https://celebrate.pulilan.gov.ph/tourism/Pista-sa-Ilog-Libad-sa-Tibag/9",
+      "https://bulacan.gov.ph/tourism/festivals/",
+      "https://bulacan.gov.ph/tatak-bulakenyo-products/"
+    ]
+  },
+  {
+    "psgc": "031419000",
+    "town": "San Ildefonso",
+    "province": "Bulacan",
+    "thin": true,
+    "lede": "San Ildefonso is a farming town on the national highway between Baliwag and San Miguel, first called Bulak for the kapok trees on its hill. Few travelers stop, but it carries a heavy war memory in the Bahay na Pula, makes good pastillas and longganisa, and sits on the back road through Barangay Akle to the falls of Doña Remedios Trinidad.",
+    "summary": [
+      "The parish of Saint Ildephonsus of Toledo in the poblacion dates from 1885, and the town fiesta falls on January 23.",
+      "Bahay na Pula, the red Ilusorio house in Barangay Anyatam, was a Japanese garrison where women and girls from Mapaniqui were held and raped in November 1944; it was partly torn down in 2016.",
+      "Home producers make pastillas in Bagong Barrio and Pala-pala and longganisa in Sapang Putol, and chicharon is another local product.",
+      "Craftspeople in Malipampang make bags from sabutan and buntal fibers.",
+      "The road through Barangay Akle climbs to Camachin in DRT, the registration point for the 13 Falls."
+    ],
+    "why": "Stop here on the way north to Biak-na-Bato or the DRT falls for pasalubong and a sobering piece of history. Survivors and historians have long asked that the Bahay na Pula be kept as a memorial.",
+    "when": "The town fiesta is on January 23. For the DRT falls beyond Akle, go in the dry months from December to May.",
+    "where_to_base": "Most visitors pass through on day trips. Baliwag and Malolos have more places to stay, or continue north to San Miguel.",
+    "who": "Road-trippers heading north, history readers and pasalubong shoppers.",
+    "spots": [
+      {
+        "name": "St. Ildephonsus Parish Church",
+        "type": "church",
+        "desc": "The poblacion's parish church, established in 1885 and dedicated to Ildephonsus of Toledo, whose feast on January 23 is the town fiesta. The town's name came from a parish priest who renamed the old friar hacienda after the saint.",
+        "tip": "Visit on or around January 23 to see the church at its busiest.",
+        "photo_query": "San Ildefonso Church Bulacan"
+      },
+      {
+        "name": "Bahay na Pula",
+        "type": "heritage",
+        "desc": "A wooden house painted red, built in 1929 by Don Ramon Ilusorio on the family hacienda in Barangay Anyatam. The Japanese army took it over as a garrison, and after the November 23, 1944 attack on Mapaniqui in Candaba, Pampanga, women and girls from the village were brought here and repeatedly raped. It was partly demolished in 2016; the frame and roof still stand.",
+        "tip": "It is a ruin on private land, so view it from the road and treat it as a place of mourning.",
+        "photo_query": "Bahay na Pula San Ildefonso Bulacan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pastillas de leche",
+        "desc": "Soft milk candy made by home producers in town, two of them on the province's Tatak Bulakenyo list.",
+        "where": "Lorries Sweets in Bagong Barrio and Tita's Pastillas in Pala-pala"
+      },
+      {
+        "name": "Longganisa",
+        "desc": "Local pork sausage from the town's meat processors.",
+        "where": "Esperanza Meat Products, Sapang Putol"
+      },
+      {
+        "name": "Chicharon",
+        "desc": "Pork crackling, listed with sweet preserves among the town's main food products."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of Saint Ildephonsus",
+        "when": "January 23",
+        "desc": "The town fiesta for its patron, Ildephonsus of Toledo, centered on the poblacion parish church."
+      }
+    ],
+    "history": {
+      "heading": "From Bulak to San Ildefonso",
+      "body": "The first settlers called the place Bulak, after the kapok trees on the hill where the town center now stands. Under Spain the land became friar haciendas, first San Juan de Dios and then Buenavista, until a parish priest renamed it for Ildephonsus of Toledo. It became a town in 1877.\n\nIn 1942 the Japanese army seized the Ilusorio family's Bahay na Pula in Anyatam as a garrison. After troops attacked Mapaniqui in Candaba in November 1944, killing the men and boys, they took the women and girls to the house, where many were raped; survivors and historians have since called for the house to be kept as a memorial.",
+      "source": "https://en.wikipedia.org/wiki/San_Ildefonso,_Bulacan"
+    },
+    "getting_there": {
+      "intro": "San Ildefonso is about 66 km north of Manila and 43 km from Malolos, on the national highway between Baliwag and San Miguel.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By car via NLEX",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Exit NLEX at Sta. Rita, take the Plaridel Bypass Road north, then the national highway into San Ildefonso."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Cubao",
+          "subtitle": "about 2 to 2.5 hours",
+          "detail": "Cabanatuan- or Gapan-bound buses on the Bulacan route rather than SCTEX, such as Five Star, Baliwag Transit and ES Transport, pass through town."
+        }
+      ],
+      "footer": "Tricycles serve the barangays, including Anyatam and the road toward Akle."
+    },
+    "local_tip": "Buy your pastillas and longganisa here on the way home from Biak-na-Bato or the DRT falls; ask in the poblacion for the home producers in Bagong Barrio, Pala-pala and Sapang Putol.",
+    "faq": [
+      {
+        "question": "What is San Ildefonso, Bulacan known for?",
+        "answer": "Pastillas, longganisa and chicharon, sabutan and buntal bags from Malipampang, and the wartime Bahay na Pula in Anyatam."
+      },
+      {
+        "question": "What is the Bahay na Pula?",
+        "answer": "A red wooden house built in 1929 that the Japanese army used as a garrison, where women and girls from Mapaniqui were held and raped in 1944. It was partly demolished in 2016."
+      },
+      {
+        "question": "When is the San Ildefonso town fiesta?",
+        "answer": "January 23, the feast of Saint Ildephonsus of Toledo."
+      },
+      {
+        "question": "How do I get to San Ildefonso by bus?",
+        "answer": "From Cubao, ride a Cabanatuan- or Gapan-bound bus that uses the Bulacan route, not SCTEX, and get off in San Ildefonso."
+      }
+    ],
+    "tags": ["Pasalubong", "WWII history", "Road trip stop", "Gateway to DRT"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Ildefonso,_Bulacan",
+      "https://en.wikipedia.org/wiki/Bahay_na_Pula",
+      "https://www.parishph.com/2021/08/san-ildefonso-parish-san-ildefonso-bulacan.html",
+      "https://bulacan.gov.ph/tatak-bulakenyo-products/"
+    ]
+  },
+  {
+    "psgc": "031420000",
+    "town": "San Jose Del Monte",
+    "province": "Bulacan",
+    "thin": false,
+    "lede": "San Jose del Monte is Bulacan's largest city, a hilly suburb on the Quezon City border that rises east into the Sierra Madre foothills. Visitors come for the Lourdes Grotto Shrine, the giant Padre Pio statue on its hill, and the trails to Kaytitinga Falls and Mount Balagbag.",
+    "summary": [
+      "With about 686,000 people in 2024 it is the most populous local government in Bulacan and Central Luzon, about 30 km from Manila.",
+      "The Our Lady of Lourdes Grotto Shrine in Graceville opened on February 11, 1965, with a church modeled on the Rosary Basilica in Lourdes; since 1966 devotees have walked to it from northern Metro Manila on Maundy Thursday.",
+      "Kaytitinga Falls, a three-level waterfall in Barangay San Isidro, and Mount Balagbag, a grassy peak on the boundary with Rodriguez, Rizal, both start from the Licao-Licao area.",
+      "Balagbag hikers register in Licao-Licao, where guides are assigned.",
+      "SM Tungko, at the Quezon City end of the city, is where jeepneys leave for Licao-Licao and the eastern barangays."
+    ],
+    "why": "Right on the edge of north Metro Manila, it lets you climb a grassy summit, swim under a forest waterfall and visit a major pilgrimage shrine in one weekend. The shrine also has a moving origin: a cancer patient built it in thanks after a pilgrimage to Lourdes.",
+    "when": "November to May is best for Balagbag and Kaytitinga, when trails are dry; rain makes the rough Kaytitinga trail slippery. The Grotto is busiest in Lent, above all on Maundy Thursday, and on February 11, the feast of Our Lady of Lourdes.",
+    "where_to_base": "The city has malls and hotels and works as its own base, also for Norzagaray 17 km north. Many visitors simply come for the day from Quezon City.",
+    "who": "Pilgrims, beginner hikers, families and day trippers from north Metro Manila.",
+    "spots": [
+      {
+        "name": "Our Lady of Lourdes Grotto Shrine",
+        "type": "church",
+        "desc": "Horacio and Anita Guanzon turned their farm in Graceville into this shrine after Anita, given about six months to live, recovered from cancer following a 1961 pilgrimage to Lourdes; it opened on February 11, 1965. The grounds hold a church built as a replica of the Rosary Basilica in Lourdes, a grotto behind it, an adoration chapel and, per the provincial government, a mock Calvary hill with life-size statues of the Passion. The family handed the shrine to the Diocese of Malolos in July 2024.",
+        "tip": "Avoid Maundy Thursday unless you are joining the walk; a weekday visit is much quieter.",
+        "photo_query": "Lourdes Grotto Shrine San Jose del Monte Bulacan"
+      },
+      {
+        "name": "Padre Pio Mountain of Healing",
+        "type": "landmark",
+        "desc": "A 50-foot statue of Saint Padre Pio stands on a hilltop in Paradise 3, where people come to pray for healing. A reliquary holds local paintings of the saint and a third-class relic, and visitors leave rosaries at the foot of the statue as prayers.",
+        "tip": "From SM Tungko, take a Licao-Licao jeepney, get off at the Padre Pio tricycle terminal, and ride up to the foot of the hill.",
+        "photo_query": "Padre Pio Mountain of Healing San Jose del Monte"
+      },
+      {
+        "name": "Kaytitinga Falls",
+        "type": "waterfall",
+        "desc": "A three-level waterfall at the city's eastern edge in Barangay San Isidro, about an hour's trek through forest that residents, including Dumagat families, help protect. The trail is rough and there are no toilets or showers at the falls.",
+        "tip": "Ride a Licao-Licao jeepney from SM Tungko and start early; some hikers end a Mount Balagbag climb here.",
+        "photo_query": "Kaytitinga Falls San Jose del Monte"
+      },
+      {
+        "name": "Mount Balagbag",
+        "type": "mountain",
+        "desc": "A grassy Sierra Madre peak on the boundary of San Jose del Monte and Rodriguez, Rizal, used for beginner day hikes and overnight camping. From the top you see the Sierra Madre ridges by day and the lights of Metro Manila at night.",
+        "tip": "Register at the barangay in Licao-Licao with a valid ID and take the assigned guide; check with the city tourism office first, since the mountain has been closed at times.",
+        "photo_query": "Mount Balagbag San Jose del Monte"
+      },
+      {
+        "name": "St. Joseph the Worker Parish Church",
+        "type": "church",
+        "desc": "The old parish church in Poblacion, the city's main historical pilgrimage site, standing where tradition says a priest built a stone church for a statue of Saint Joseph found by hunters in the forest. Church records name Fr. Antonio de Moral as the first parish priest, in 1845.",
+        "tip": "It is in the old town center, a short ride from Tungko, and easy to add on the way to the Grotto.",
+        "photo_query": "St. Joseph the Worker Parish San Jose del Monte"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Maundy Thursday walk to the Grotto",
+        "when": "Maundy Thursday, Holy Week",
+        "desc": "Since 1966 devotees have walked from Malinta in Valenzuela or Balintawak in Quezon City to the Lourdes Grotto Shrine as a Lenten penance."
+      },
+      {
+        "name": "Feast of Our Lady of Lourdes",
+        "when": "February 11",
+        "desc": "The feast and anniversary of the Grotto Shrine, which opened on this day in 1965."
+      },
+      {
+        "name": "City Foundation Day",
+        "when": "September 10",
+        "desc": "The city's foundation day, a local special non-working holiday since 2007."
+      }
+    ],
+    "history": {
+      "heading": "Saint Joseph of the Mountain",
+      "body": "Tradition says hunters found a statue of Saint Joseph in the forest here and called the place San Jose del Monte, Saint Joseph of the Mountain; a priest later built a stone church where the old town center stands. The town was founded on March 2, 1752, and church records list Fr. Antonio de Moral as its first parish priest in 1845.\n\nFor most of its history it was a quiet upland town of farms and forest. That changed when Sapang Palay became a resettlement area for families moved out of Manila, and again as subdivisions spread north from Quezon City. It became a city in 2000 and now has more people than any other local government in Central Luzon.",
+      "source": "https://en.wikipedia.org/wiki/San_Jose_del_Monte"
+    },
+    "getting_there": {
+      "intro": "San Jose del Monte borders Quezon City and Caloocan, about 30 km from Manila.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By city bus",
+          "subtitle": "about 1 to 2 hours",
+          "detail": "Buses run to the city from PITX in Parañaque, Santa Cruz in Manila, Quezon City and NAIA, mostly by way of Quirino Highway and Tungko."
+        },
+        {
+          "icon": "car",
+          "title": "By car via Quirino Highway or NLEX",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "From Quezon City, follow Commonwealth Avenue and Quirino Highway to Tungko; from the north, leave NLEX at Bocaue and take the Bocaue to San Jose Road."
+        }
+      ],
+      "footer": "From SM Tungko, Licao-Licao jeepneys serve Padre Pio, Kaytitinga and Balagbag; tricycles and jeepneys cover the rest of the city."
+    },
+    "local_tip": "Start Balagbag before dawn so you reach the top before the sun gets strong; the grassland has almost no shade, and you can cool off afterward at Kaytitinga.",
+    "faq": [
+      {
+        "question": "How do I get to Kaytitinga Falls?",
+        "answer": "Take a Licao-Licao jeepney from SM Tungko to Barangay San Isidro, then trek about an hour to the falls."
+      },
+      {
+        "question": "Is Mount Balagbag good for beginners?",
+        "answer": "Yes, it is a common first hike and camping spot. Register in Licao-Licao with a valid ID, where a guide is assigned."
+      },
+      {
+        "question": "When is the Lourdes Grotto in San Jose del Monte busiest?",
+        "answer": "During Lent, especially Maundy Thursday when devotees walk from Valenzuela and Quezon City, and on February 11, the feast of Our Lady of Lourdes."
+      },
+      {
+        "question": "Is San Jose del Monte part of Metro Manila?",
+        "answer": "No, it is a city in Bulacan, but it borders Quezon City and Caloocan and is about 30 km from Manila."
+      }
+    ],
+    "tags": ["Pilgrimage", "Day hikes", "Waterfalls", "Near Quezon City", "Sierra Madre foothills"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Jose_del_Monte",
+      "https://en.wikipedia.org/wiki/Kaytitinga_Falls",
+      "https://en.wikipedia.org/wiki/Our_Lady_of_Lourdes_Grotto_Shrine,_San_Jose_del_Monte",
+      "https://villagepipol.com/?p=213591",
+      "https://bulacan.gov.ph/?p=245",
+      "https://philstar.com/lifestyle/2024/04/27/2350646/lourdes-grotto-shrine-bulacan-glows-devotion"
+    ]
+  },
+  {
+    "psgc": "031421000",
+    "town": "San Miguel",
+    "province": "Bulacan",
+    "thin": false,
+    "lede": "San Miguel is the big farm town at Bulacan's northern edge, where Emilio Aguinaldo made the caves of Biak-na-Bato his headquarters in 1897. Today it is the gateway to the caves and river of Biak-na-Bato National Park and Madlum, and the home of carabao-milk pastillas.",
+    "summary": [
+      "Biak-na-Bato National Park covers 2,117 hectares, mostly in Barangay Biak-na-Bato, and has more than 100 caves; Aguinaldo Cave, Bahay Paniki and Tanggapan are the best known.",
+      "The Pact of Biak-na-Bato, the truce that sent Aguinaldo into exile in Hong Kong, was signed on December 14, 1897; the Tecson house on Rizal Street keeps furniture and an inkwell from that time.",
+      "Sitio Madlum in Barangay Sibul is the registration point for Madlum Cave, the Bayukbok caves and the twin hike of Mount Manalmon and Mount Gola, just across the line in Doña Remedios Trinidad.",
+      "Guides are required for the caves and the peaks; arrange one when you register.",
+      "The Madlum River floods fast after rain upstream: eight picnickers drowned in 2004 and seven students died in 2014."
+    ],
+    "why": "Revolutionary history and real caving sit side by side here: in one day you can stand in the cave Aguinaldo used, crawl through Bayukbok and swim in the Madlum River. Back in the poblacion, old family houses line the streets of what was once San Miguel de Mayumo.",
+    "when": "December to May is the time to go, when the river is low enough to cross on stones; summer weekends and Holy Week get crowded. Skip the river and caves from June to September, the wettest months, and any day rain is falling in the mountains.",
+    "where_to_base": "Most visitors drive up from Manila for the day, about 76 km. For an early start, stay in San Miguel itself or in Baliwag to the south.",
+    "who": "History buffs, beginner cavers and hikers, school groups and pastillas lovers.",
+    "spots": [
+      {
+        "name": "Biak-na-Bato National Park",
+        "type": "park",
+        "desc": "A 2,117-hectare park in a Sierra Madre gorge cut by the Balaong River, declared on November 16, 1937 for its link to Aguinaldo's revolutionary republic. Trails, hanging bridges and stairways cross the river to caves such as Bahay Paniki, named for its bats, and Tanggapan, and lead to Tilandong Falls and the ruins of the republic's stone fortifications and lookouts.",
+        "tip": "Get off the bus at Barangay Kamias (Camias) and ride a tricycle to the park, register and take a guide, and bring food and water, since stores end near the registration area.",
+        "photo_query": "Biak-na-Bato National Park San Miguel Bulacan"
+      },
+      {
+        "name": "Aguinaldo Cave",
+        "type": "cave",
+        "desc": "The cave inside Biak-na-Bato that served as Emilio Aguinaldo's headquarters in 1897, after he moved his forces into these mountains from Cavite.",
+        "tip": "Ask your park guide to include it, and bring a headlamp.",
+        "photo_query": "Aguinaldo Cave Biak-na-Bato"
+      },
+      {
+        "name": "Madlum Cave and Madlum River",
+        "type": "cave",
+        "desc": "At Sitio Madlum in Barangay Sibul, a clear, sandy-bottomed river runs between rock walls with several caves a short walk away. Madlum Cave, a hideout in World War II and a set for the TV series Mulawin, takes one to two hours to explore, and the nearby Bayukbok caves add crawling, sliding and a short rappel.",
+        "tip": "Register at Madlum and take a guide, and stay out of the river when it turns from jade green to muddy brown after rain.",
+        "photo_query": "Madlum Cave San Miguel Bulacan"
+      },
+      {
+        "name": "San Miguel Arcangel Church",
+        "type": "church",
+        "desc": "The parish church of Saint Michael the Archangel, built by Augustinian friars more than 200 years ago. Its Holy Week procession has about 60 carrozas.",
+        "tip": "Come for the May 8 fiesta or the September 29 feast, or during Holy Week for the procession.",
+        "photo_query": "San Miguel Arcangel Church San Miguel Bulacan"
+      },
+      {
+        "name": "Tecson House and the San Miguel ancestral houses",
+        "type": "heritage",
+        "desc": "The Tecson family house on Rizal Street in Barangay San Vicente hosted Aguinaldo in 1897 and keeps the bedroom furniture he used and an inkwell from the signing of the Pact of Biak-na-Bato; it is the only old house in town with a historical marker. Other ancestral homes such as the Sevilla, de Leon and Sempio houses stand nearby, many of them private and some in disrepair.",
+        "tip": "Walk the poblacion and admire the houses from the street; walk-in visitors are generally not allowed inside.",
+        "photo_query": "Tecson House San Miguel Bulacan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pastillas de leche",
+        "desc": "Soft milk candy of carabao's milk and sugar, the town's signature pasalubong, in plain, ube and yema flavors. The old name of the town, Mayumo, means sweet in Kapampangan.",
+        "where": "Alice Pastillas and RIC-MAR Sweets in Barangay Buliran, plus shops such as Sevilla's Sweets and Cristy's Pastillas"
+      },
+      {
+        "name": "Chicharon",
+        "desc": "Pork crackling, one of the town's main products, sold in kinds such as kulurot, bula and chicharong may laman.",
+        "where": "Inay Goyena's"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "San Miguel town fiesta",
+        "when": "May 8",
+        "desc": "The yearly town fiesta of San Miguel."
+      },
+      {
+        "name": "Feast of Saint Michael the Archangel (Pistang Patron)",
+        "when": "September 29",
+        "desc": "The feast of the town's patron saint at San Miguel Arcangel Church."
+      },
+      {
+        "name": "Holy Week procession",
+        "when": "Holy Week",
+        "desc": "About 60 carrozas with images of the Passion leave the mother church in procession."
+      }
+    ],
+    "history": {
+      "heading": "Mayumo and the mountain republic",
+      "body": "San Miguel was established in 1763, though some records give 1725, and was first known as Mayumo, from a Kapampangan word for sweet. Augustinian missionaries added the name San Miguel and made Michael the Archangel its patron; another account credits the name to Miguel Pineda, its first gobernadorcillo.\n\nIn 1897, after defeats in Cavite, Emilio Aguinaldo moved his forces to the caves of Biak-na-Bato and set up the Republic of Biak-na-Bato. On December 14, 1897 he agreed to the Pact of Biak-na-Bato with Governor-General Fernando Primo de Rivera, a truce under which he and about 25 leaders went into exile in Hong Kong, though the fighting never fully stopped. President Manuel Quezon declared Biak-na-Bato a national park in 1937.",
+      "source": "https://en.wikipedia.org/wiki/San_Miguel,_Bulacan"
+    },
+    "getting_there": {
+      "intro": "San Miguel is about 76 km north of Manila, the last Bulacan town on the road to Nueva Ecija.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus toward Cabanatuan or Gapan",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "From Cubao, take a Five Star, Baliwag Transit or ES Transport bus on the Bulacan route, not SCTEX, and get off at Camias. Tricycles there go to Biak-na-Bato and, in 30 to 40 minutes, to Madlum."
+        },
+        {
+          "icon": "car",
+          "title": "By car via NLEX",
+          "subtitle": "about 2 hours",
+          "detail": "Exit NLEX at Sta. Rita, follow the Plaridel Bypass Road to San Miguel, and turn off at Camias for the park and Madlum."
+        }
+      ],
+      "footer": "Tricycles wait at the Camias junction and at the Madlum jump-off for the ride back to the highway."
+    },
+    "local_tip": "Do the caves in the cool morning and save the Madlum River swim for after, then pick up pastillas in the poblacion on the drive home.",
+    "faq": [
+      {
+        "question": "Do I need a guide at Biak-na-Bato and Madlum?",
+        "answer": "Yes. Register at the park or at Sitio Madlum and take a local guide for the caves and for Mount Manalmon and Mount Gola."
+      },
+      {
+        "question": "How do I commute to Biak-na-Bato?",
+        "answer": "Take a Cabanatuan- or Gapan-bound bus on the Bulacan route from Cubao, get off at Camias in San Miguel, then ride a tricycle to the park or to Madlum."
+      },
+      {
+        "question": "Is it safe to swim in the Madlum River?",
+        "answer": "In the dry season the river is clear and calm. It can flood fast after rain upstream, as it did in 2004 and 2014 when visitors died, so stay out if the water is brown or rising."
+      },
+      {
+        "question": "What should I buy in San Miguel?",
+        "answer": "Carabao-milk pastillas de leche from producers in Buliran or the town's sweet shops, and chicharon."
+      }
+    ],
+    "tags": ["Biak-na-Bato", "Caves", "Revolution history", "Pastillas", "Heritage houses"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Miguel,_Bulacan",
+      "https://en.wikipedia.org/wiki/Biak-na-Bato_National_Park",
+      "https://en.wikipedia.org/wiki/Pact_of_Biak-na-Bato",
+      "https://twomonkeystravelgroup.com/biak-na-bato-national-park-philippines/",
+      "https://www.pinoytravelogue.com/2018/10/travel-guide-manalmon-gola-twin-hike.html",
+      "https://bulacan.gov.ph/?p=245",
+      "https://bulacan.gov.ph/cities-and-municipalities/san-miguel/",
+      "https://www.gmanetwork.com/entertainment/celebritylife/food/67377/5-must-buy-pasalubong-in-bulacan/story",
+      "https://bulacan.gov.ph/tatak-bulakenyo-products/",
+      "https://tribune.net.ph/2025/08/19/destination-bulacan"
+    ]
+  },
+  {
+    "psgc": "031422000",
+    "town": "San Rafael",
+    "province": "Bulacan",
+    "thin": false,
+    "lede": "San Rafael is a farm town in northern Bulacan whose Partido Baroque church was the scene of one of the bloodiest battles of the 1896 revolution. Its eastern barangays rise into limestone country, with the easy climb of Mount Secret and the river cave of Malangaan.",
+    "summary": [
+      "On November 30, 1896, Spanish troops broke into the San Juan de Dios Church where Katipuneros under Anacleto Enriquez had retreated and killed an estimated 800 people, many of them women and children; a national marker from 1997 stands in front.",
+      "The Museo San Rafael on the convent's second floor, opened in 2006, has rooms on the town, the church and the archangels.",
+      "The Angel Festival every September 29 honors the archangels and the town's second patron, Saint Raphael.",
+      "Casa dela Fuente in Barangay Caingin, built in 1890, was declared a heritage house by the National Historical Commission in 2022.",
+      "Malangaan Cave and spring in Barangay Tukod are about 30 minutes from the town proper, and Mount Secret is a beginner hike of under an hour to the summit."
+    ],
+    "why": "The church is both handsome, with a curved facade unusual in the country, and heavy with history. Add an easy hike or a cave and spring in the east and you have a full day out of Manila.",
+    "when": "September 29 brings the Angel Festival and the feast of San Rafael. For Mount Secret and Malangaan, go in the dry months from December to May, since trails turn muddy after rain.",
+    "where_to_base": "Most visitors come for the day. 8 Waves Waterpark and Hotel in Barangay Ulingao has rooms if you want to stay over.",
+    "who": "History buffs, church lovers, beginner hikers and families looking for a resort.",
+    "spots": [
+      {
+        "name": "San Juan de Dios Church",
+        "type": "church",
+        "desc": "An 18th-century church in the poblacion and a classic example of Partido Baroque, with a curved facade and a three-level octagonal bell tower. On November 30, 1896, Katipuneros fell back inside after a morning battle, and around noon Spanish troops forced the doors and killed those sheltering there; tradition says the blood on the floor ran ankle-deep. Inside are a silver altarpiece, Stations of the Cross reliefs and life-size Last Supper figures.",
+        "tip": "Read the 1997 NHCP marker in front before going in, then climb to the museum in the convent.",
+        "photo_query": "San Rafael Church Bulacan San Juan de Dios"
+      },
+      {
+        "name": "Museo San Rafael",
+        "type": "museum",
+        "desc": "Opened on September 29, 2006, the town's 256th founding anniversary, on the second floor of the church convent. Its three rooms are the Museo ng Bayan on the town, the Museo ng Simbahan on the church and the Museo ng mga Anghel on the archangels.",
+        "tip": "If it is closed when you arrive, ask at the parish office.",
+        "photo_query": "Museo San Rafael Bulacan"
+      },
+      {
+        "name": "Casa dela Fuente",
+        "type": "heritage",
+        "desc": "The Dela Fuente-Villaroman Ancestral House in Barangay Caingin, built in 1890 and declared a Heritage House by the National Historical Commission of the Philippines in 2022. Its marker went up on August 17, 2022.",
+        "tip": "It is a private home, so view it from outside.",
+        "photo_query": "Casa dela Fuente San Rafael Bulacan"
+      },
+      {
+        "name": "Mount Secret",
+        "type": "mountain",
+        "desc": "A 376-meter beginner climb on a wide, mostly gentle trail with a short ladder near the top. The rocky summit gives a 360-degree view of the Bulacan plains, with Mount Arayat on clear days, and a white rock formation sits along the way down.",
+        "tip": "Register at the jump-off, which has parking, toilets and small stores, and take a guide; the round trip takes under two hours.",
+        "photo_query": "Mount Secret San Rafael Bulacan"
+      },
+      {
+        "name": "Malangaan Cave and Spring",
+        "type": "cave",
+        "desc": "A river cave in Barangay Tukod with jagged rock at the entrance and karst above, said to have hidden guerrillas during World War II. Walking through takes under an hour, and a spring beside the river, with huts for rent, is good for a swim.",
+        "tip": "Local kids offer to guide; agree on the route before setting off and wear shoes you can get wet.",
+        "photo_query": "Malangaan Cave San Rafael Bulacan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Banana chips",
+        "desc": "Fried banana chips from Barangay Pantubig, a Tatak Bulakenyo product.",
+        "where": "Criselda's Banana Chips, Pantubig"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Angel Festival",
+        "when": "September 29",
+        "desc": "Held since 2002 for the Seven Archangels and the town's second patron, Saint Raphael, with a parade of schoolchildren and an interpretive dance contest."
+      }
+    ],
+    "history": {
+      "heading": "The church that remembers",
+      "body": "San Rafael was set up as a pueblo in 1750 on land owned by the Brothers of San Juan de Dios, while the Augustinians ran the mission; the town was separated from Baliuag and given its own charter on March 21, 1907.\n\nOn November 30, 1896, three months into the revolution, Katipuneros under Gen. Anacleto Enriquez fought Spanish troops under Commandant Lopez Arteaga here. When the Spanish advance proved too strong, Enriquez fell back to the church, where soldiers broke in at noon and killed about 800 people, mostly women, children and townsfolk; a mass grave was dug beside the church. The massacre is said to have pushed the young Gregorio del Pilar to join the revolution.",
+      "source": "https://en.wikipedia.org/wiki/San_Juan_de_Dios_Church_(San_Rafael)"
+    },
+    "getting_there": {
+      "intro": "San Rafael is about 60 km north of Manila and 9 km past Baliwag.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Cubao to Baliwag",
+          "subtitle": "about 2 to 2.5 hours",
+          "detail": "Take a bus to Baliwag, then a jeepney or tricycle to San Rafael. For Mount Secret and Malangaan, continue by jeepney to Pulo and by tricycle to Tukod."
+        },
+        {
+          "icon": "car",
+          "title": "By car via NLEX",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Exit NLEX at Sta. Rita and take the Plaridel Bypass Road north. For Tukod, the road from Angat via Binagbag has fewer climbs."
+        }
+      ],
+      "footer": "Tricycles serve the barangays; the last stretch to Malangaan Cave is rough road."
+    },
+    "local_tip": "Climb Mount Secret early, cool off at the Malangaan spring at midday, and stop at the church and museum on the way home.",
+    "faq": [
+      {
+        "question": "What happened at San Rafael Church in 1896?",
+        "answer": "On November 30, 1896, Spanish troops broke into the church where Katipuneros and townsfolk had taken refuge and killed about 800 people. A national marker stands in front."
+      },
+      {
+        "question": "Is Mount Secret good for beginners?",
+        "answer": "Yes. The trail is wide and mostly gentle, the summit is reached in under an hour, and the round trip takes under two hours."
+      },
+      {
+        "question": "When is the San Rafael Angel Festival?",
+        "answer": "Every September 29, the feast of the archangels and of San Rafael."
+      },
+      {
+        "question": "How do I get to Malangaan Cave?",
+        "answer": "Go to Barangay Tukod, about 30 minutes from the town proper, then follow the signs down a rough road. From Angat, the Binagbag to Tukod road is about 13 km."
+      }
+    ],
+    "tags": ["Revolution history", "Baroque church", "Beginner hikes", "Caves", "Angel Festival"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Rafael,_Bulacan",
+      "https://en.wikipedia.org/wiki/San_Juan_de_Dios_Church_(San_Rafael)",
+      "https://sanrafael.gov.ph/what_to_see/historical",
+      "https://transitpinas.com/malangaan-cave/",
+      "https://hiketomountains.com/?p=1128",
+      "https://bulacan.gov.ph/tourism/religious-sites/",
+      "https://bulacan.gov.ph/tatak-bulakenyo-products/"
+    ]
+  },
+  {
+    "psgc": "031423000",
+    "town": "Santa Maria",
+    "province": "Bulacan",
+    "thin": true,
+    "lede": "Santa Maria is a large town in southeastern Bulacan known across the country as the Chicharon Capital of the Philippines. Its old church of La Purisima Concepcion, a month-long February fiesta and the huge Philippine Arena on its border are the main reasons to stop.",
+    "summary": [
+      "Chicharon has been made here for about a century, and a bill in the House of Representatives seeks to make the Chicharon Capital title official.",
+      "The fiesta of La Purisima Concepcion runs through February, with the main feast on the Thursday after February 2 and the Chicharon Festival held as part of it.",
+      "The Philippine Arena, a 55,000-seat indoor arena owned by the Iglesia ni Cristo's New Era University, stands in Ciudad de Victoria on the Santa Maria and Bocaue border.",
+      "Old Santa Maria cooking includes pansit papaya, valenciana made with ordinary rice, and kokosirup, a coconut-milk spread for pandesal.",
+      "The town has about ten private resorts, among them 4K Garden Resort in Catmon with its wave pool."
+    ],
+    "why": "Come hungry: this is where you buy chicharon from the people who make it, along with kakanin and sweets from the home kitchens of Catmon. The church, or a concert at the Philippine Arena, rounds out a short visit.",
+    "when": "February is fiesta month, when street vendors sell tuge and the Chicharon Festival takes place. Holy Week has its own revived Lenten traditions, linked since 2008 to the Hermandad de la Macarena in Seville.",
+    "where_to_base": "Most people come for the day from Metro Manila, about 30 km away. Malolos, 21 km away, has more hotels.",
+    "who": "Food lovers, pasalubong shoppers, concertgoers and families after a resort day.",
+    "spots": [
+      {
+        "name": "La Purisima Concepcion Parish Church",
+        "type": "church",
+        "desc": "The Immaculate Conception Parish Church in the poblacion was begun under the Franciscan Fray Francisco Javier, who led the town when it became independent in 1793, and finished in the early 1800s under Fray Tomas Marti. It is the center of the February fiesta and of the parish's Grand Marian Exhibit, which reached its 16th edition in 2020.",
+        "tip": "Visit during February, especially on the Thursday after February 2 for the main feast.",
+        "photo_query": "Santa Maria Church Bulacan Immaculate Conception"
+      },
+      {
+        "name": "Philippine Arena",
+        "type": "landmark",
+        "desc": "A 55,000-seat indoor arena in the Ciudad de Victoria zone shared with Bocaue, inaugurated on July 21, 2014 and owned by New Era University of the Iglesia ni Cristo. It hosted the Philippines' opening game of the 2023 FIBA Basketball World Cup.",
+        "tip": "It opens for events, so check the schedule and leave extra time for traffic on concert nights.",
+        "photo_query": "Philippine Arena Bulacan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Chicharon",
+        "desc": "Crisp pork crackling, the product that gives the town its nickname and a popular pasalubong across the country.",
+        "where": "Makers on the Tatak Bulakenyo list include Jennie's Chicharon in Bagbaguin and Obet's Special Chicharon on Ricardo Nicolas Street"
+      },
+      {
+        "name": "Pansit papaya",
+        "desc": "Also called kinilaw na papaya: grated unripe papaya sauteed with onion, garlic, pepper and pork fat, once served at wakes and during Lent and now an everyday dish."
+      },
+      {
+        "name": "Kokosirup",
+        "desc": "A spread of coconut milk and sugar eaten with pandesal, close to coco jam but different in color, texture and taste."
+      },
+      {
+        "name": "Catmon kakanin and sweets",
+        "desc": "Barangay Catmon is full of home producers making puto pao, custard cake, macapuno and langka preserves, salabat and lechon sauce.",
+        "where": "Home producers in Catmon"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Fiesta of La Purisima Concepcion and Chicharon Festival",
+        "when": "February, main feast on the Thursday after February 2",
+        "desc": "A month of novenas, High Masses, processions, concerts and cultural shows, with the Chicharon Festival as part of it and vendors selling tuge, a ready-to-eat root crop."
+      },
+      {
+        "name": "Holy Week in Santa Maria",
+        "when": "Holy Week",
+        "desc": "Lenten traditions revived in 1999 by a local confraternity, affiliated since 2008 with the Hermandad de la Macarena in Seville."
+      }
+    ],
+    "history": {
+      "heading": "Santa Maria de Pandi",
+      "body": "Santa Maria began as a barrio of Bocaue, traced to 1647, and was known as Santa Maria de Pandi; pandi comes from the Kapampangan pande, blacksmith. It became a separate town on November 26, 1793 under the Franciscan friar Francisco Dominguez Javier, who began the stone church that was finished in the early 1800s.\n\nHistorical markers in town honor two artists tied to Santa Maria, the poet Jose Corazon de Jesus, known as Huseng Batute, and the composer Francisco Santiago. Its poultry farms once earned it the name Egg Basket of the Philippines, and today the town's name is tied to chicharon.",
+      "source": "https://en.wikipedia.org/wiki/Santa_Maria,_Bulacan"
+    },
+    "getting_there": {
+      "intro": "Santa Maria is about 30 km northeast of Manila and 21 km from Malolos, east of NLEX at Bocaue.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By car via NLEX",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Exit NLEX at Bocaue and take Governor Fortunato Halili Avenue and the Santa Maria bypass into town."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney from Monumento",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Jeepneys run from Monumento in Caloocan to Santa Maria."
+        }
+      ],
+      "footer": "Tricycles cover the barangays, including Bagbaguin and Catmon."
+    },
+    "local_tip": "Buy chicharon on your way out of town so it stays crisp, and keep the bag open in the car so it does not sweat on the drive home.",
+    "faq": [
+      {
+        "question": "Why is Santa Maria called the Chicharon Capital of the Philippines?",
+        "answer": "For its century-old chicharon industry, whose products are sold as pasalubong across the country. A bill in the House of Representatives seeks to make the title official."
+      },
+      {
+        "question": "Where is the Philippine Arena?",
+        "answer": "In Ciudad de Victoria, a zone shared by Santa Maria and Bocaue, about 30 km north of Manila."
+      },
+      {
+        "question": "When is the Santa Maria fiesta?",
+        "answer": "It runs through February, with the main feast on the Thursday after February 2 and the Chicharon Festival held as part of it."
+      },
+      {
+        "question": "What else should I eat in Santa Maria?",
+        "answer": "Pansit papaya, valenciana, pandesal with kokosirup, and kakanin such as puto pao and custard cake from Catmon."
+      }
+    ],
+    "tags": ["Chicharon", "Pasalubong", "Philippine Arena", "February fiesta", "Heritage church"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Santa_Maria,_Bulacan",
+      "https://en.wikipedia.org/wiki/Philippine_Arena",
+      "https://bulacan.gov.ph/tatak-bulakenyo-products/",
+      "https://tribune.net.ph/2019/11/14/culinaria-santa-maria",
+      "https://bulacan.gov.ph/tourism/religious-sites/"
+    ]
+  },
+  {
+    "psgc": "031424000",
+    "town": "Doña Remedios Trinidad",
+    "province": "Bulacan",
+    "thin": false,
+    "lede": "Doña Remedios Trinidad, or DRT, is Bulacan's largest and least populated town, a spread of Sierra Madre foothills, limestone hills and cold rivers on the province's northeastern edge. It is where Bulacan goes to hike and swim: Mount Manalmon and Mount Gola, Puning Cave, and falls from Verdivia to the 13 Falls.",
+    "summary": [
+      "DRT was created in 1977 from barangays of Angat, Norzagaray and San Miguel and named after the mother of Imelda Marcos; parts of it lie in the Angat watershed and Biak-na-Bato National Park.",
+      "Mount Manalmon and Mount Gola, both under 200 meters, make the classic twin hike; registration and guides are at Sitio Madlum, Barangay Sibul, San Miguel, and the Madlum River lies between the two peaks.",
+      "Waterfalls include Verdivia Falls in Talbak, Secret Falls in Camachile, the 13 Falls in Camachin, and Talon ni Eva and the twin Talon ni Lukab and Talon ni Pedro in Kalawakan.",
+      "Most trails and falls need a local guide, arranged at barangay registration points such as the Camachin checkpoint for the 13 Falls.",
+      "Puning Cave in Bayabas, the Tila Pilon Hills in Kalawakan and the Candle Monument on Mount Lumot in Camachin round out the list."
+    ],
+    "why": "The province calls DRT Bulacan's last frontier, and it feels like it: real forest, cold clear water and trails short enough for first-timers. The falls are spread over so many barangays that you can come back several times and still see something new.",
+    "when": "Come from December to May, when river crossings are shallow and trails are dry; in summer start early, since bare rock summits like Manalmon get very hot by midday. Stay away from rivers and falls during and after heavy rain, as flash floods on the Madlum have killed visitors.",
+    "where_to_base": "Most hikers come for the day from Manila, San Miguel or Baliwag. For an overnight, there are resorts in the poblacion, Pulong Sampaloc, and huts and solar-powered rooms at Secret Falls.",
+    "who": "Beginner hikers, waterfall chasers, mountain bikers and groups on a nature weekend.",
+    "spots": [
+      {
+        "name": "Mount Manalmon",
+        "type": "mountain",
+        "desc": "A limestone peak under 200 meters in Barangay Kalawakan, within the Biak-na-Bato area, and a favorite first climb near Manila. The trail passes the lobby of Madlum Cave, and the climb takes one to two hours up and about an hour down; in Holy Week hikers may queue to stand on the summit rock.",
+        "tip": "Register and hire a guide at Sitio Madlum in Barangay Sibul, San Miguel, and start early before the summit rock heats up.",
+        "photo_query": "Mount Manalmon Bulacan"
+      },
+      {
+        "name": "Mount Gola",
+        "type": "mountain",
+        "desc": "Manalmon's twin across the Madlum River, short but much steeper, with trail sections angled at 65 degrees or more. It is 30 minutes to an hour from the fork before the river.",
+        "tip": "In the dry season you cross the river on stones; in the rainy season the water can reach your waist, so ask your guide first.",
+        "photo_query": "Mount Gola Bulacan"
+      },
+      {
+        "name": "Puning Cave",
+        "type": "cave",
+        "desc": "Caves in Barangay Bayabas reached by trekking up forested slopes, where the provincial government notes wild boar, monkeys, deer and birds in the surrounding rainforest.",
+        "tip": "Go with a local guide and bring a headlamp and extra water.",
+        "photo_query": "Puning Cave Dona Remedios Trinidad"
+      },
+      {
+        "name": "Verdivia Falls",
+        "type": "waterfall",
+        "desc": "A waterfall with a calm pool in Barangay Talbak, reached by a trek of about an hour of moderate difficulty.",
+        "tip": "The road to Talbak passes the pineapple fields the barangay is known for.",
+        "photo_query": "Verdivia Falls Dona Remedios Trinidad Bulacan"
+      },
+      {
+        "name": "Secret Falls",
+        "type": "waterfall",
+        "desc": "A waterfall in Barangay Camachile with a natural pool suited to adults and kids, about 15 minutes' walk from the parking and registration area. Bamboo rafts, huts and solar-powered rooms are available nearby.",
+        "tip": "It is the shortest walk of the DRT falls, so bring the family here, and come on a weekday for space.",
+        "photo_query": "Secret Falls Camachile DRT Bulacan"
+      },
+      {
+        "name": "13 Falls",
+        "type": "waterfall",
+        "desc": "A chain of small falls in Barangay Camachin, reached by a trek of about an hour and a half, with wooden ladders and bamboo rails put in by the barangay. Falls 4, called Adarna, and Falls 8 pour into wide basins.",
+        "tip": "Drive up from Angat or San Ildefonso through Barangay Akle and register at the Camachin checkpoint, where guides are assigned.",
+        "photo_query": "13 Falls Camachin DRT Bulacan"
+      },
+      {
+        "name": "Talon ni Lukab and Talon ni Pedro",
+        "type": "waterfall",
+        "desc": "Twin falls in Barangay Kalawakan, about 30 minutes' walk in, where water spills over rock into a basin you can cross on a bamboo raft. They opened to visitors in November 2020.",
+        "tip": "Pair them with Balistada Hill in Kalawakan, a 20 to 30-minute climb to a view of the Sierra Madre.",
+        "photo_query": "Talon ni Lukab Talon ni Pedro Kalawakan"
+      },
+      {
+        "name": "Talon ni Eva",
+        "type": "waterfall",
+        "desc": "A falls in Barangay Kalawakan that drops about 30 meters into a calm pool, reached by a moderately hard trek of about an hour and a half from Sitio Kamatis.",
+        "tip": "Hire a guide at the start of the trail, and expect company on weekends.",
+        "photo_query": "Talon ni Eva Dona Remedios Trinidad"
+      },
+      {
+        "name": "Tila Pilon Hills",
+        "type": "viewpoint",
+        "desc": "Rounded grassy hills in Barangay Kalawakan that locals compare to the Chocolate Hills of Bohol.",
+        "tip": "Go early in the morning or late in the afternoon for softer light and less heat.",
+        "photo_query": "Tila Pilon Hills Bulacan"
+      },
+      {
+        "name": "Mount Lumot and the Candle Monument",
+        "type": "viewpoint",
+        "desc": "Mount Lumot, 544 meters, in Barangay Camachin gives views over parts of Bulacan and Pampanga and, on clear days, the towers of Manila and Makati. The Candle Monument on it is a memorial to lives lost in fighting in the area.",
+        "tip": "It is also the starting point of the Lakbike downhill race, so watch for riders on race weekends.",
+        "photo_query": "Candle Monument Camachin DRT Bulacan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Kapeng Tagalog",
+        "desc": "Local coffee packed by the women's cooperative of DRT and listed among the province's Tatak Bulakenyo products.",
+        "where": "Samahang Kababaihan ng DRT cooperative"
+      },
+      {
+        "name": "Tomato jam",
+        "desc": "A sweet jam of local tomatoes made by a producer group in Barangay Bayabas.",
+        "where": "Selda Bayabas, Barangay Bayabas"
+      },
+      {
+        "name": "Papaitang kambing",
+        "desc": "Goat stew soured and made bitter with bile, cooked here with alibangbang leaves and served to hikers in Kalawakan."
+      },
+      {
+        "name": "Ginataang laing with suso",
+        "desc": "Taro leaves stewed in coconut milk with freshwater snails."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Lakbike Festival",
+        "when": "December (the seventh edition ran on December 7, 2025)",
+        "desc": "A downhill mountain bike race run by the provincial tourism office with the Bulacan Gravity Crew, with stages from the Candle Monument in Camachin to the Teban Trail in Talbak."
+      }
+    ],
+    "history": {
+      "heading": "The youngest town in Bulacan",
+      "body": "DRT was created on September 13, 1977 by Presidential Decree No. 1196, during martial law, by joining Pulong Sampaloc and Camachile from Angat, Bayabas and Kabayunan from Norzagaray, and Talbak, Camachin and Kalawakan from San Miguel. It was named after Remedios Trinidad Romualdez, mother of First Lady Imelda Marcos, whose family came from Baliuag.\n\nLong before that, these hills were part of the homeland of the Alta Kabulowan, counted among Bulacan's first inhabitants, whose language is now endangered. DRT is still the least populated town in the province, with about 30,000 people in 2024, and much of its land lies inside the Angat watershed, Biak-na-Bato National Park and the Doña Remedios-General Tinio watershed reserve.",
+      "source": "https://en.wikipedia.org/wiki/Do%C3%B1a_Remedios_Trinidad,_Bulacan"
+    },
+    "getting_there": {
+      "intro": "DRT is about 60 km north of Manila. The town is big, so choose your entry by trail: through San Miguel for Madlum, Manalmon and Gola, or through Angat or San Ildefonso for Camachin and Kalawakan.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus to Camias, San Miguel",
+          "subtitle": "about 2 to 3 hours, plus 30 to 40 minutes by tricycle",
+          "detail": "Take a Cabanatuan-bound Five Star, Baliwag Transit or ES Transport bus on the Bulacan route and get off at Camias, then ride a tricycle to Sitio Madlum."
+        },
+        {
+          "icon": "car",
+          "title": "By car via NLEX",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Exit NLEX at Sta. Rita and follow the Plaridel Bypass Road to San Miguel for Madlum, or drive through Angat or San Ildefonso and up via Barangay Akle to Camachin. The Eastern Bulacan Road links the barangays from Sapang Bulak to Camachile."
+        }
+      ],
+      "footer": "Public transport inside DRT is limited; tricycles wait at the Madlum jump-off, but a private vehicle makes it much easier to combine falls in different barangays."
+    },
+    "local_tip": "Pick one area per trip: Madlum for Manalmon, Gola and the caves, or Kalawakan for Balistada Hill, Talon ni Eva and the Lukab and Pedro falls. The barangays are far apart on mountain roads, and trying to cover everything in a day means more driving than swimming.",
+    "faq": [
+      {
+        "question": "Is Mount Manalmon good for beginners?",
+        "answer": "Yes. It is under 200 meters and takes one to two hours to climb, though the summit rock gets very hot by midday. Mount Gola next to it is steeper."
+      },
+      {
+        "question": "Do I need a guide in DRT?",
+        "answer": "For most trails, caves and falls, yes. Guides are assigned at registration points such as Sitio Madlum for Manalmon and the Camachin checkpoint for the 13 Falls."
+      },
+      {
+        "question": "Which DRT waterfall is easiest to reach?",
+        "answer": "Secret Falls in Camachile, about a 15-minute walk from the parking and registration area, with a natural pool suited to kids."
+      },
+      {
+        "question": "How do I commute to Mount Manalmon?",
+        "answer": "From Cubao, take a Cabanatuan-bound bus on the Bulacan route, get off at Camias in San Miguel, then ride a tricycle for 30 to 40 minutes to Sitio Madlum."
+      },
+      {
+        "question": "Is it safe to swim in DRT's rivers?",
+        "answer": "In the dry season the rivers and falls are calm. Flash floods can come quickly after rain upstream, so stay out when the water is brown or rising."
+      }
+    ],
+    "tags": ["Waterfalls", "Day hikes", "Caves", "Sierra Madre", "Mountain biking"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Do%C3%B1a_Remedios_Trinidad,_Bulacan",
+      "https://bulacan.gov.ph/?p=245",
+      "https://bulacan.gov.ph/?p=5189",
+      "https://www.gmanetwork.com/news/lifestyle/travel/776336/looking-to-recharge-be-one-with-nature-in-dona-remedios-trinidad-bulacan/story",
+      "https://dpwh.gov.ph/DPWH/news/28509",
+      "https://villagepipol.com/?p=256359",
+      "https://www.pinoytravelogue.com/2018/10/travel-guide-manalmon-gola-twin-hike.html",
+      "https://twomonkeystravelgroup.com/biak-na-bato-national-park-philippines/",
+      "https://bulacan.gov.ph/elevating-bulacans-eco-sports-tourismfilipino-cyclists-from-ph-abroad-conquer-drts-mountainous-trails-in-lakbike-festival-teban-7/",
+      "https://bulacan.gov.ph/tatak-bulakenyo-products/"
+    ]
+  },
+  {
+    "type": "province",
+    "province": "Bulacan",
+    "lede": "Bulacan, just north of Metro Manila, is where much of the Philippine Revolution played out, from the Katipunan fort at Kakarong and Aguinaldo's caves at Biak-na-Bato to the Malolos Congress at Barasoain Church. In a few days you can walk its old church towns, eat your way through pastillas and chicharon, and hike or swim in the Sierra Madre foothills of Norzagaray and Doña Remedios Trinidad.",
+    "summary": [
+      "Bulacan has 20 towns and four cities: Malolos, the capital, Meycauayan, San Jose del Monte and Baliwag. Most are one to two hours from Manila on NLEX.",
+      "Heritage is concentrated in the west and center: Barasoain Church and the old houses of Malolos, the 1572 church of Calumpit, and the Baroque churches of Baliuag, Plaridel and San Rafael, plus the Obando shrine on the bay.",
+      "The history trail runs from Kakarong de Sili in Pandi (1896 to 1897) and Biak-na-Bato in San Miguel (1897) to the Battle of Quingua in Plaridel (1899) and Barasoain, where the First Philippine Republic was inaugurated on January 23, 1899.",
+      "Nature is in the east: Angat and Ipo dams and the Angat River pools of Norzagaray, Kaytitinga Falls and Mount Balagbag in San Jose del Monte, and the caves, low peaks and waterfalls of San Miguel and DRT.",
+      "Food to bring home: carabao-milk pastillas from San Miguel and San Ildefonso, chicharon from Santa Maria, minasa and barquillos from Bustos, and sukang Paombong."
+    ],
+    "why": "Few places this close to Manila hold so much of the country's founding story, and Bulacan keeps it alive in working churches, museums and fiestas rather than behind glass. Add the sweets and the cold waterfalls of the Sierra Madre side, and the province rewards more than the usual quick stop at Barasoain.",
+    "when": "December to May is the dry season and the time for the eastern rivers, caves and trails; from June to October flash floods can hit the Madlum and Angat rivers, so watch the weather. Dates to plan around: the Santo Niño festival in Malolos on the last Sunday of January, Holy Week processions in Baliuag, Malolos and Pulilan, the Pulilan kneeling carabaos on May 14, the Obando fertility dance on May 17 to 19, the Calumpit Libad on June 23, the Bocaue river pagoda on the first Sunday of July, the provincial Singkaban Festival in September and the Plaridel horse festival on December 29.",
+    "where_to_base": "Malolos is the natural base for the heritage towns of the west and center, with Barasoain, the capital's museums and short rides to Paombong, Plaridel, Pulilan and Calumpit. For the north, stay in Baliwag or San Miguel to reach Biak-na-Bato and DRT early, and use San Jose del Monte for Norzagaray, Kaytitinga and Balagbag.",
+    "who": "History lovers, church and heritage fans, food travelers, festival photographers and weekend hikers from Metro Manila.",
+    "history": {
+      "heading": "From friar towns to the Malolos Republic",
+      "body": "Spanish forces reached the area in the early 1570s; Calumpit and Malolos were among the first towns, and the Augustinians said the province's first Mass at Meyto in Calumpit in 1572. For three centuries friars and their estates shaped the towns, and when the revolution broke out in 1896 Bulacan was one of the eight provinces placed under martial law, remembered in the eight rays of the sun on the Philippine flag.\n\nThe province became a stronghold of the revolution. Katipuneros built the fort of Kakarong de Sili in Pandi in 1896, Emilio Aguinaldo set up the Republic of Biak-na-Bato in San Miguel in 1897, and from September 15, 1898 the Malolos Congress met at Barasoain Church, where the First Philippine Republic was inaugurated on January 23, 1899. Today Bulacan is the country's second most populous province, with about 3.9 million people in 2024, and its southern towns are part of Greater Manila.",
+      "source": "https://en.wikipedia.org/wiki/Bulacan"
+    },
+    "getting_there": {
+      "intro": "Bulacan begins where Caloocan, Valenzuela and Quezon City end, so you arrive by road. NAIA in Manila and Clark in Pampanga are the nearest airports.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By car on NLEX and Quirino Highway",
+          "subtitle": "30 minutes to 2.5 hours",
+          "detail": "NLEX runs from Balintawak past Meycauayan, Marilao, Bocaue, Balagtas and Guiguinto, with exits toward Malolos and, at Sta. Rita, the Plaridel Bypass Road to Baliwag, San Rafael, San Ildefonso and San Miguel. Quirino Highway from Fairview leads to San Jose del Monte and Norzagaray."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus and jeepney",
+          "subtitle": "1 to 3 hours",
+          "detail": "Bulacan-route buses such as Baliwag Transit, Five Star and ES Transport serve the northern towns from Cubao, jeepneys from Monumento reach Obando and Santa Maria, and city buses run from PITX, NAIA and Quezon City to San Jose del Monte."
+        }
+      ],
+      "footer": "Jeepneys and tricycles link neighboring towns, with hubs in Malolos, Baliwag and Tungko in San Jose del Monte. A car makes the eastern falls and caves far easier, since public transport thins out past the highways."
+    },
+    "local_tip": "Split the province by direction: one day for Malolos and the river towns of the west, one for Plaridel, Pulilan, Baliwag and San Rafael in the center, and an early start for the caves and falls of San Miguel and DRT. Buy your pastillas and chicharon on the last day so they reach home fresh.",
+    "faq": [
+      {
+        "question": "How many days do I need for Bulacan?",
+        "answer": "Two to three days: one for Malolos and its heritage, one for the church towns of the center, and one for the caves and falls of San Miguel and DRT. Each also works as a separate day trip from Manila."
+      },
+      {
+        "question": "What is Bulacan famous for?",
+        "answer": "Its role in the revolution and the First Philippine Republic at Barasoain, its old churches and religious fiestas, and its sweets, especially carabao-milk pastillas, plus chicharon from Santa Maria."
+      },
+      {
+        "question": "Which Bulacan festivals are worth planning a trip around?",
+        "answer": "The Pulilan kneeling carabaos on May 14, the Obando fertility dance on May 17 to 19, the Bocaue river pagoda on the first Sunday of July, the Singkaban Festival in September and the Plaridel horse festival on December 29."
+      },
+      {
+        "question": "Can I tour Bulacan by public transport?",
+        "answer": "Yes for the main towns, by bus from Cubao or Monumento and then jeepneys and tricycles. For Biak-na-Bato and Madlum, take a Cabanatuan-bound bus to Camias and a tricycle; the remote DRT falls are much easier by car."
+      },
+      {
+        "question": "Where can I hike or swim in Bulacan?",
+        "answer": "Mount Manalmon and Mount Gola with the Madlum River in DRT and San Miguel, Biak-na-Bato's caves, the DRT waterfalls, Mount Balagbag and Kaytitinga Falls in San Jose del Monte, and the Angat River at Bakas in Norzagaray."
+      }
+    ],
+    "tags": ["Revolution history", "Heritage churches", "Pastillas and sweets", "Festivals", "Sierra Madre", "Day trips from Manila"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bulacan",
+      "https://en.wikipedia.org/wiki/Barasoain_Church",
+      "https://en.wikipedia.org/wiki/Biak-na-Bato_National_Park",
+      "https://en.wikipedia.org/wiki/Pact_of_Biak-na-Bato",
+      "https://bulacan.gov.ph/tourism/festivals/",
+      "https://bulacan.gov.ph/tourism/religious-sites/",
+      "https://bulacan.gov.ph/tourism/heritage-sites/",
+      "https://bulacan.gov.ph/?p=245",
+      "https://tribune.net.ph/2026/09/08/bulacan-kicks-off-singkaban-festival-2026",
+      "https://bulacan.gov.ph/phacto-launches-pasyal-saya-sa-bulacan-heritage-tour/",
+      "https://www.gmanetwork.com/entertainment/celebritylife/food/67377/5-must-buy-pasalubong-in-bulacan/story"
+    ]
+  }
+]

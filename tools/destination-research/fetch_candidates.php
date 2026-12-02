@@ -2,8 +2,8 @@
 /**
  * Photo candidates for photo subjects: Flickr (licences that allow commercial reuse and edits:
  * CC BY, CC BY-SA, CC0, Public Domain Mark, no known copyright restrictions) and Wikimedia
- * Commons (CC BY / CC BY-SA / CC0 / public domain). Commons is skipped for the rest of the run
- * once it starts refusing requests. Writes <candDir>/cand-<tag>.jsonl in the image-audit format
+ * Commons (CC BY / CC BY-SA / CC0 / public domain). When Commons throttles, the run waits and
+ * retries; after three refusals in a row Commons is skipped for the rest of the run. Writes <candDir>/cand-<tag>.jsonl in the image-audit format
  * (subject_sheets.php shows them, apply_subjects.php downloads the pick with its credit).
  *
  *   php tools/destination-research/fetch_candidates.php <subjects.json> <candDir> <tag>
@@ -59,16 +59,35 @@ function flickr(string $q, $ctx, array $lic): array
     return $out;
 }
 
+
+/**
+ * A Commons API call, decoded. When Commons throttles (a 429, or a 200 with a plain-text "too many
+ * requests" page instead of JSON) wait and try again, longer each time; after three refusals in a
+ * row Commons is skipped for the rest of the run.
+ */
+function commonsApi(array $params, $ctx, bool &$ok): ?array
+{
+    if (!$ok) return null;
+    foreach ([0, 90, 240, 600] as $wait) {
+        if ($wait) { fwrite(STDERR, "  commons throttled, waiting {$wait}s\n"); sleep($wait); }
+        $st = 0;
+        $raw = http('https://commons.wikimedia.org/w/api.php?' . http_build_query($params), $ctx, $st);
+        $d = $raw === false ? null : json_decode($raw, true);
+        if (is_array($d)) return $d;
+        if ($raw === false && $st !== 429 && $st < 500 && $st !== 0) return null; // a plain error, not throttling
+    }
+    $ok = false;
+    fwrite(STDERR, "  commons refused, Flickr only from here\n");
+    return null;
+}
 function commons(string $q, $ctx, bool &$ok, string $bad): array
 {
     if (!$ok) return [];
-    $st = 0;
-    $raw = http('https://commons.wikimedia.org/w/api.php?' . http_build_query([
+    $d = commonsApi([
         'action' => 'query', 'format' => 'json', 'generator' => 'search', 'gsrnamespace' => 6, 'gsrsearch' => "$q filetype:bitmap", 'gsrlimit' => 12,
         'prop' => 'imageinfo', 'iiprop' => 'url|size|mime|extmetadata', 'iiextmetadatafilter' => 'LicenseShortName|Artist|LicenseUrl|ImageDescription',
-    ]), $ctx, $st);
-    if ($raw === false) { if ($st === 429 || $st >= 500 || $st === 0) { $ok = false; fwrite(STDERR, "  commons refused ($st), Flickr only from here\n"); } return []; }
-    $pages = json_decode($raw, true)['query']['pages'] ?? [];
+    ], $ctx, $ok);
+    $pages = $d['query']['pages'] ?? [];
     uasort($pages, fn ($a, $b) => ($a['index'] ?? 0) <=> ($b['index'] ?? 0));
     $out = [];
     foreach ($pages as $p) {
@@ -99,12 +118,10 @@ function commonsCategory(array $s, string $prov, $ctx, bool &$ok, string $bad): 
     if (!$ok || $s['kind'] !== 'place' || trim($s['place']) === '') return [];
     $list = function (string $cat) use (&$cache, $ctx, &$ok) {
         if (isset($cache[$cat])) return $cache[$cat];
-        $st = 0;
-        $raw = http('https://commons.wikimedia.org/w/api.php?' . http_build_query(['action' => 'query', 'format' => 'json', 'list' => 'categorymembers',
-            'cmtitle' => 'Category:' . $cat, 'cmlimit' => 200, 'cmtype' => 'file|subcat']), $ctx, $st);
+        $d = commonsApi(['action' => 'query', 'format' => 'json', 'list' => 'categorymembers',
+            'cmtitle' => 'Category:' . $cat, 'cmlimit' => 200, 'cmtype' => 'file|subcat'], $ctx, $ok);
         sleep((int) (getenv('COMMONS_GAP') ?: 2));
-        if ($raw === false) { if ($st === 429 || $st >= 500 || $st === 0) $ok = false; return $cache[$cat] = []; }
-        return $cache[$cat] = array_column(json_decode($raw, true)['query']['categorymembers'] ?? [], 'title');
+        return $cache[$cat] = array_column($d['query']['categorymembers'] ?? [], 'title');
     };
     $words = fn (string $t) => array_values(array_filter(preg_split('~[^a-z0-9]+~', strtolower(strtr($t, ['ñ' => 'n', 'Ñ' => 'n']))), fn ($w) => strlen($w) > 2));
     $generic = array_flip(['the', 'and', 'of', 'parish', 'church', 'saint', 'san', 'santa', 'santo', 'our', 'lady', 'national', 'shrine', 'old', 'park', 'beach', 'falls', 'island', 'spring', 'cave', 'hill', 'hills', 'view', 'deck', 'town', 'municipal', 'plaza', 'museum', 'river', 'bohol', strtolower($s['place']), strtolower($prov)]);
@@ -127,13 +144,11 @@ function commonsCategory(array $s, string $prov, $ctx, bool &$ok, string $bad): 
     }
     $files = array_slice(array_values(array_unique(array_filter($files, fn ($f) => preg_match('~\.(jpe?g|png|webp)$~i', $f) && !preg_match($bad, $f)))), 0, 8);
     if (!$files) return [];
-    $st = 0;
-    $raw = http('https://commons.wikimedia.org/w/api.php?' . http_build_query(['action' => 'query', 'format' => 'json', 'titles' => implode('|', $files),
-        'prop' => 'imageinfo', 'iiprop' => 'url|size|mime|extmetadata', 'iiextmetadatafilter' => 'LicenseShortName|Artist|LicenseUrl|ImageDescription']), $ctx, $st);
+    $d = commonsApi(['action' => 'query', 'format' => 'json', 'titles' => implode('|', $files),
+        'prop' => 'imageinfo', 'iiprop' => 'url|size|mime|extmetadata', 'iiextmetadatafilter' => 'LicenseShortName|Artist|LicenseUrl|ImageDescription'], $ctx, $ok);
     sleep((int) (getenv('COMMONS_GAP') ?: 2));
-    if ($raw === false) { if ($st === 429 || $st >= 500 || $st === 0) $ok = false; return []; }
     $out = [];
-    foreach (json_decode($raw, true)['query']['pages'] ?? [] as $p) {
+    foreach ($d['query']['pages'] ?? [] as $p) {
         $i = $p['imageinfo'][0] ?? null;
         if (!$i) continue;
         $thumb = preg_replace('~^https://upload\.wikimedia\.org/wikipedia/commons/([0-9a-f])/([0-9a-f]{2})/([^/?]+).*$~', 'https://thumb.wikimedia.org/wikipedia/commons/thumb/$1/$2/$3/330px-$3', (string) $i['url']);
