@@ -1,0 +1,1207 @@
+[
+  {
+    "psgc": "043411000",
+    "town": "Los Baños",
+    "province": "Laguna",
+    "thin": false,
+    "lede": "Los Baños sits on the northern slopes of Mount Makiling, a university town known for its hot springs, the UP Los Baños campus and the rainforest above it. Come for a guided hike toward Peak 2, a walk in the botanic gardens, a soak in a thermal pool and a box of buko pie for the drive home.",
+    "summary": [
+      "The town takes its name from the Spanish for 'the baths', after the thermal springs at the foot of Mount Makiling that still feed many private pool resorts along the national highway.",
+      "Mount Makiling (1,090 m) is a forest reserve run by UPLB. The Mariang Makiling Trail admits hikers from 6 AM to 2 PM, the cutoff for Peak 2 is 9 AM, and you register with a physical ID before going up.",
+      "The UPLB campus holds Baker Hall, the surviving building of the Japanese internment camp freed in the raid of February 23, 1945, along with Freedom Park and the Makiling Botanic Gardens.",
+      "IRRI, the International Rice Research Institute, receives visitors only by prior arrangement; its old RiceWorld museum closed in 2019.",
+      "Buko pie is credited to the Pahud sisters of Los Baños, and bakeshops on the national highway still sell it warm from the oven."
+    ],
+    "why": "Few places this close to Manila put a protected rainforest, a working science campus and hot water side by side, so you can hike in the morning and soak by afternoon. The town also carries a strong World War II story, which UPLB still marks every February.",
+    "when": "November to May is the drier stretch and the best time for Makiling; from June to November the trail turns muddy, leeches come out and the forest reserve can close it on short notice during storms. Holy Week brings UPLB's Make It Makiling crowd management, and September 17 brings the Bañamos Festival.",
+    "where_to_base": "Stay in town, either at a hot spring resort along the national highway or at an inn near the UPLB campus so you can reach the trailhead at opening time. Calamba, next door, has the bigger hotels.",
+    "who": "Hikers, nature walkers, families on a pool weekend and travelers curious about World War II and farm science.",
+    "spots": [
+      {
+        "name": "Mount Makiling (Mariang Makiling Trail)",
+        "type": "mountain",
+        "desc": "An inactive volcano rising to 1,090 m, Mount Makiling is a forest reserve administered by UPLB and an ASEAN Heritage Park since 2013. The Mariang Makiling Trail starts at Station 1 in Barangay Batong Malake, follows a paved road to Agila Base and climbs through forest to Peak 2, about 19 km out and back and 7 to 8 hours for most groups. Local lore says the diwata Maria Makiling lives on the mountain, whose outline is likened to her reclining figure.",
+        "tip": "Register online or at Station 1, bring one physical government ID, attend the briefing and reach Agila Base before the 9 AM cutoff; check the Makiling Center's website or Facebook page first, since the trail closes in bad weather and the Santo Tomas traverse had not reopened in 2026.",
+        "photo_query": "Mount Makiling Los Banos"
+      },
+      {
+        "name": "Mud Spring and Flat Rocks",
+        "type": "spring",
+        "desc": "Two side stops along the Makiling trail. The Mud Spring, known as Natugnos and often mistaken for the volcano's crater, is a steaming, sulfur-smelling mud pit about 6 km from the first checkpoint, while Flat Rocks is a stream lined with huge flat slabs. Both make a shorter goal for groups who miss the Peak 2 cutoff.",
+        "tip": "Keep well back from the mud, which is hot enough to burn skin, and stay out of the stream at Flat Rocks, where wading is not allowed and flash floods happen in the rainy season.",
+        "photo_query": "Mudspring Mount Makiling"
+      },
+      {
+        "name": "Makiling Botanic Gardens",
+        "type": "park",
+        "desc": "A shaded garden and arboretum at the foot of the mountain inside the UPLB campus, run by the Makiling Center for Mountain Ecosystems. Paths and stairways wind under tall native trees and along a creek, and the center features a different plant and wild animal of the month.",
+        "tip": "Go on a weekday morning when school groups are fewer, pay the small entrance fee at the gate, and wear shoes with grip since the paths get slick after rain.",
+        "photo_query": "Makiling Botanic Gardens UPLB"
+      },
+      {
+        "name": "UPLB Campus and Baker Hall",
+        "type": "heritage",
+        "desc": "The University of the Philippines Los Baños spreads over the lower slopes of Makiling. Baker Hall, one of its oldest buildings, held Allied civilians in the Japanese internment camp that U.S. forces and Filipino guerrillas freed on February 23, 1945; it was the only camp building to survive the fire that followed, and a historical marker stands nearby. Freedom Park and the Oblation statue are the other usual photo stops.",
+        "tip": "The campus is open to everyone; walk it in the cool early morning, and come around April, when cotton from the kapok trees drifts over the upper grounds of Freedom Park.",
+        "photo_query": "Baker Hall UPLB Los Banos"
+      },
+      {
+        "name": "International Rice Research Institute (IRRI)",
+        "type": "other",
+        "desc": "The International Rice Research Institute keeps its headquarters and research grounds beside the UPLB campus, with programs on rice breeding and climate-resilient farming. Its RiceWorld museum ran for more than two decades until 2019 and is being turned into a visitor center on rice science from seed to plate.",
+        "tip": "Visits are by arrangement only; email IRRI with your name, affiliation and purpose at least 15 working days ahead.",
+        "photo_query": "International Rice Research Institute Los Banos"
+      },
+      {
+        "name": "Los Baños hot spring resorts",
+        "type": "resort area",
+        "desc": "The thermal water that named the town still fills the pools of private resorts along the national highway, many with views of Makiling. Hand-painted signs for pools and resorts start lining the road as you enter town, and most rent by the day or by the night to families and barkadas.",
+        "tip": "Ask how warm the pools run and when they are drained and refilled, and book ahead for weekends and holidays.",
+        "photo_query": "Los Banos hot spring resort Laguna"
+      },
+      {
+        "name": "Tadlac Lake (Alligator Lake)",
+        "type": "lake",
+        "desc": "A small volcanic crater lake in Barangay Tadlac, also called Alligator Lake or Crocodile Lake even though no crocodiles live in it. A viewing deck looks down on the water ringed by trees, a quiet contrast to the busier campus and resorts.",
+        "tip": "Hire a tricycle from the highway to the viewing deck and ask it to wait, and wear non-slip footwear for the steps near the water.",
+        "photo_query": "Tadlac Lake Los Banos"
+      },
+      {
+        "name": "Paciano Rizal Shrine",
+        "type": "heritage",
+        "desc": "The home of Paciano Rizal, José Rizal's elder brother and a general of the revolution, stands beside the old municipal building on the shore of Laguna de Bay. The present house dates from 1927, and its garden holds the graves of Rizal's sisters Josefa and Trinidad and a bronze statue of Paciano in uniform.",
+        "tip": "Visitors have reported that the house receives guests by appointment, so ask at the municipal hall before going.",
+        "photo_query": "Paciano Rizal Shrine Los Banos"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Buko pie",
+        "desc": "A pie filled with tender young coconut meat, credited to the Pahud sisters of Los Baños. Several bakeshops, among them The Original (Orient) and Lety's, bake it all day, and fresh batches go fast.",
+        "where": "Bakeshops on the national highway in Barangays Malinta and Anos"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Bañamos Festival",
+        "when": "September 17",
+        "desc": "Named from the Spanish for 'we bathe', it marks the town's founding anniversary with a water-themed parade, street dancing and a buko pie fest."
+      }
+    ],
+    "history": {
+      "heading": "The baths at the foot of Makiling",
+      "body": "The settlement was first called Mainit for its hot springs, and the Spanish name Los Baños, 'the baths', dates to 1589. Friars set up baths and a hospital around the springs, and the town separated from Bay on September 17, 1615. The present church dates to 1851.\n\nIn the 20th century the UP College of Agriculture made Los Baños a center of farm science, later joined by IRRI and other research bodies, and a 2000 proclamation named it a Special Science and Nature City. During World War II the Japanese turned the campus into an internment camp, and on February 23, 1945 U.S. forces and Filipino guerrillas rescued more than 2,000 Allied nationals held there.",
+      "source": "https://en.wikipedia.org/wiki/Los_Baños,_Laguna"
+    },
+    "getting_there": {
+      "intro": "Los Baños is about 63 km southeast of Manila, just past Calamba on the road to Santa Cruz.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus toward Santa Cruz",
+          "subtitle": "about 1.5 to 3 hours",
+          "detail": "Buses bound for Santa Cruz leave from PITX, Buendia and Cubao and pass through Los Baños on the national highway; ask to be dropped at UPLB or the town proper."
+        },
+        {
+          "icon": "car",
+          "title": "By car via SLEX",
+          "subtitle": "about 1.5 to 2.5 hours",
+          "detail": "Exit SLEX at Calamba and follow the national highway east to Los Baños; traffic through Calamba is the slowest part."
+        }
+      ],
+      "footer": "Jeepneys and tricycles run along the highway and into the campus; for the Makiling trail, take a tricycle to Station 1 in Batong Malake."
+    },
+    "local_tip": "Hike first and soak after. Be at Station 1 when the gate opens at 6 AM, come down by early afternoon, then check into a hot spring resort for the night and buy buko pie the next morning when the first batch comes out.",
+    "faq": [
+      {
+        "question": "Is Mount Makiling open for hiking?",
+        "answer": "The Mariang Makiling Trail from Station 1 at UPLB was open in late 2026, with registration, an ID and a briefing required. It closes during storms and heavy rain, so check the Makiling Center's website or Facebook page before you go. The Santo Tomas traverse had not reopened."
+      },
+      {
+        "question": "Can I visit UPLB and IRRI?",
+        "answer": "The UPLB campus, Freedom Park and the botanic gardens are open to the public. IRRI receives visitors only by prior arrangement, so email at least 15 working days ahead."
+      },
+      {
+        "question": "Where do I buy buko pie in Los Baños?",
+        "answer": "At the bakeshops along the national highway, including The Original and Lety's. Go early or expect a short wait for a fresh batch."
+      },
+      {
+        "question": "Is Los Baños good for families?",
+        "answer": "Yes. Hot spring resorts, the botanic gardens, Tadlac Lake and the campus parks suit children, while the full hike to Peak 2 is better for fit teens and adults."
+      },
+      {
+        "question": "How many days do I need in Los Baños?",
+        "answer": "One day covers the gardens, the campus and a soak. Add a second day if you plan to hike to Peak 2."
+      }
+    ],
+    "tags": ["Mount Makiling", "Hot springs", "UPLB", "Buko pie", "Hiking", "WWII history"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Los_Baños,_Laguna",
+      "https://en.wikipedia.org/wiki/Mount_Makiling",
+      "https://makiling.center/please-be-guided-access-protocol-along-the-mariang-makiling-trail-mmt/",
+      "https://makiling.center/joint-trail-assessment-at-mount-makiling-forest-reserve-in-preparation-for-the-make-it-makiling-2026/",
+      "https://makiling.center/?p=2555",
+      "https://lakbaypinas.com/?p=17141",
+      "https://www.irri.org/news-and-events/experience-irri",
+      "https://irri.org/node/424",
+      "https://en.wikipedia.org/wiki/Buko_pie",
+      "https://www.backpackingphilippines.com/2009/01/original-buko-pie-recipe-losbanos.html",
+      "https://www.beautyofthephilippines.com/?p=20913",
+      "https://www.thebackpackadventures.com/2021/10/alligator-lake-laguna.html",
+      "https://benjielayug.com/?p=90",
+      "https://en.wikipedia.org/wiki/Baker_Memorial_Hall",
+      "https://mb.com.ph/2018/06/16/uplb-parks-and-reqts/"
+    ]
+  },
+  {
+    "psgc": "043412000",
+    "town": "Luisiana",
+    "province": "Laguna",
+    "thin": false,
+    "lede": "Luisiana is a quiet upland town in eastern Laguna on the road to Lucban, best known for Hulugan Falls and for the pandan weaving that has long fed local households. It makes a half-day waterfall stop for travelers moving between Laguna and Quezon.",
+    "summary": [
+      "Hulugan Falls in Barangay San Salvador drops about 71 m into a swimmable pool and is counted among the tallest waterfalls in Laguna.",
+      "A guided route links Hulugan with the smaller, two-tiered Talay Falls and the steeper Hidden Falls; doing all three takes about 1.5 hours one way.",
+      "Every group registers at the San Salvador information desk and goes down with an assigned local guide.",
+      "Pandan weaving is the town's traditional craft, celebrated each April around the April 3 founding anniversary.",
+      "Bibingka made with shredded young coconut is sold along the highway in Barangay San Antonio."
+    ],
+    "why": "Hulugan is a tall, powerful waterfall that still feels local, reached by a forest trail rather than paved steps. Add a bibingka stop and the farm roads toward Lucban and the drive becomes part of the trip.",
+    "when": "November to May is the safer window, when the trail is drier; after heavy rain the path from Talay to Hidden Falls turns muddy and risky. Weekdays are far quieter than weekends.",
+    "where_to_base": "Luisiana has few rooms, so most visitors sleep in Pagsanjan or in Lucban, Quezon, and drive in for the morning. Campers can pitch their own tent near the falls.",
+    "who": "Day-trippers, waterfall swimmers and hikers who do not mind a steep climb back up.",
+    "spots": [
+      {
+        "name": "Hulugan Falls",
+        "type": "waterfall",
+        "desc": "A waterfall of about 71 m in the forest of Barangay San Salvador, one of the tallest in Laguna. Local accounts say the name recalls a carabao swept over the edge by the current. The trail down takes about 30 minutes, and you can swim in the pool at the base except near the rocks your guide marks off-limits.",
+        "tip": "Register and get your guide at the information desk by the corner waiting shed, wear shoes with grip, and save energy for the climb back up.",
+        "photo_query": "Hulugan Falls Luisiana Laguna"
+      },
+      {
+        "name": "Talay Falls",
+        "type": "waterfall",
+        "desc": "A smaller, two-tiered waterfall in the San Salvador forest, reached from Hulugan on a rough trail of about 30 minutes. It is usually done on the same guided route as Hulugan and Hidden Falls.",
+        "tip": "Ask for the three-falls route when you register and start before noon so you finish in daylight.",
+        "photo_query": "Talay Falls Luisiana Laguna"
+      },
+      {
+        "name": "Hidden Falls",
+        "type": "waterfall",
+        "desc": "The last falls on the San Salvador route, named for its tucked-away setting in the forest. The path from Talay Falls is the steepest and hardest part of the trail.",
+        "tip": "Skip it after heavy rain, when the steep section turns slippery and dangerous.",
+        "photo_query": "Hidden Falls San Salvador Luisiana"
+      },
+      {
+        "name": "Our Lady of the Holy Rosary Parish Church",
+        "type": "church",
+        "desc": "The town church faces the plaza near the municipal hall, with the Liceo de Luisiana, formerly Our Lady of the Holy Rosary Academy, beside it. Luisiana became its own parish on April 3, 1854, after years as part of Majayjay.",
+        "tip": "It is a short stop in the poblacion on the way to or from the falls; visit between Masses.",
+        "photo_query": "Luisiana Church Laguna"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Bibingka with buko",
+        "desc": "Luisiana's rice cake mixes ground glutinous rice, sugar and shredded young coconut, so it comes out moist and dense, somewhere between bibingka and buko pie. Several related families sell their own versions, each claiming the original recipe.",
+        "where": "Stalls along the highway in Barangay San Antonio, including Sitio Dapi"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Pandanan Festival",
+        "when": "Week around April 3",
+        "desc": "A week of parades, a town pageant and houses decorated with pandan crafts, held with the town's April 3 founding anniversary, a local special holiday. The 2024 edition was the 25th."
+      }
+    ],
+    "history": {
+      "heading": "Named for a couple, kept by pandan",
+      "body": "Luisiana was once part of Majayjay, a farm area known as Terreno de Nasunog. It took its name from Don Luis Bernardo and his wife Doña Ana Esperanza, first as Luis y Ana, which later ran together into Luisiana. It became a separate parish on April 3, 1854, the date the town still celebrates.\n\nUnder the Americans it was merged with Cavinti in 1903, and the two split again in 1907. Farming and pandan weaving have carried the local economy for generations, though the local government now calls weaving a dying craft and is reaching out to the youth to keep it alive.",
+      "source": "https://en.wikipedia.org/wiki/Luisiana"
+    },
+    "getting_there": {
+      "intro": "Luisiana is about 109 km from Manila and 22 km from Santa Cruz, on the road that climbs from Cavinti toward Lucban.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus and jeepney via Santa Cruz",
+          "subtitle": "about 3 to 4 hours",
+          "detail": "Take a bus to Santa Cruz from Cubao or Taft, then a jeepney bound for Lucban or Lucena; ask to be dropped at Barangay San Salvador for Hulugan Falls."
+        },
+        {
+          "icon": "car",
+          "title": "By car via SLEX",
+          "subtitle": "about 2.5 to 3.5 hours",
+          "detail": "Exit at Calamba and follow the national highway through Los Baños, Bay and Santa Cruz to Pagsanjan; before Cavinti town proper, turn right onto the Cavinti-Luisiana road and watch for the San Salvador sign."
+        }
+      ],
+      "footer": "Tricycles serve the poblacion; arrange your ride back before you head down to the falls."
+    },
+    "local_tip": "Commit to the three-falls route only if you start before noon and the trail is dry. Otherwise do Hulugan alone, swim, and leave time for a bibingka stop in San Antonio on the drive out.",
+    "faq": [
+      {
+        "question": "Do I need a guide for Hulugan Falls?",
+        "answer": "Yes. A local guide is assigned to each group at the San Salvador information desk, and you register at the barangay before going down."
+      },
+      {
+        "question": "Can you swim at Hulugan Falls?",
+        "answer": "Yes, in the natural pool below the falls. Some rocks are off-limits, so follow your guide's instructions."
+      },
+      {
+        "question": "How long is the hike to Hulugan Falls?",
+        "answer": "About 30 minutes down. The full Hulugan, Talay and Hidden Falls route takes about 1.5 hours one way, with a steep stretch after Talay."
+      },
+      {
+        "question": "Where can I stay near Hulugan Falls?",
+        "answer": "Pagsanjan and Lucban have the most rooms. Camping near the falls is possible if you bring your own tent."
+      }
+    ],
+    "tags": ["Waterfalls", "Hulugan Falls", "Pandan weaving", "Bibingka", "Day trip"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luisiana",
+      "https://thepoortraveler.net/?p=20051",
+      "https://opinyon.net/national/luisiana-s-hidden-hulugan-falls",
+      "https://fringemag.net/discovering-the-mouthwatering-bibingka-a-la-luisiana-laguna-and-getting-life-lessons-along-the-way/",
+      "https://www.philstar.com/nation/2024/04/05/2345400/go-attends-pandanan-festival-luisiana",
+      "https://mirror.pia.gov.ph/features/2024/02/07/laguna-town-taps-youth-in-preserving-pandan-craft",
+      "https://ldr.senate.gov.ph/subject/holidays-luisiana-laguna"
+    ]
+  },
+  {
+    "psgc": "043413000",
+    "town": "Lumban",
+    "province": "Laguna",
+    "thin": false,
+    "lede": "Lumban is a riverside town just east of Santa Cruz, called the embroidery capital of the Philippines for the hand-stitched piña and jusi that become barong tagalog, ternos and wedding gowns. It also keeps Laguna's first stone church and a share of Lake Caliraya's shoreline in the hills.",
+    "summary": [
+      "Embroidery shops line Rizal Street in the town center and the national highway past the welcome arch, selling ready-made barong, ternos, linens and made-to-order pieces.",
+      "Lumban artisans embroider by hand on piña, jusi, organza and fine cotton, including calado, where threads are pulled from the cloth before the design is stitched back in.",
+      "San Sebastian Church, finished in stone in 1600, is described as the first stone church in Laguna and outside Manila.",
+      "Lake Caliraya, a reservoir created in 1939, has resorts in Barangay Lewin with kayaking, wakeboarding and fishing.",
+      "The Burdang Lumban Festival runs in the third week of September, and January brings the San Sebastian river procession on the Pagsanjan River."
+    ],
+    "why": "This is the place to buy a barong from the people who stitch it and to learn the difference between hand and machine work. The old church and the January river fiesta give the town a story beyond shopping.",
+    "when": "Shops open year-round, so time your visit to the third week of September for the Burdang Lumban Festival or to around January 20 for the San Sebastian fiesta. Lake Caliraya is best on dry-season weekdays, when resorts are calm.",
+    "where_to_base": "Santa Cruz and Pagsanjan, both a few minutes away, have more places to stay; a Caliraya lakeside resort suits an overnight built around water sports.",
+    "who": "Shoppers after a barong or Filipiniana, church visitors and groups planning a lake weekend.",
+    "spots": [
+      {
+        "name": "San Sebastian Church (Lumban Church)",
+        "type": "church",
+        "desc": "The Franciscans founded the parish in 1578, and after earlier churches of nipa and wood were lost to flood and fire, a stone church was finished in 1600, described as the first in Laguna and outside Manila. The parish also claims the first Eucharistic procession outside Manila, held that same year, and a school of church music opened in 1606. A three-storey facade and an octagonal bell tower topped by a statue of San Sebastian face the town.",
+        "tip": "It is in the poblacion, a short walk from the embroidery shops; visit between Masses.",
+        "photo_query": "Lumban Church Laguna"
+      },
+      {
+        "name": "Lumban embroidery shops",
+        "type": "market",
+        "desc": "Family workshops and stores in the poblacion and along the national highway sell barong in piña and jusi, baro't saya, ternos, embroidered wedding gowns, table linens, handkerchiefs, purses and fans. Many pieces are still embroidered by hand in calado and sombrado work, while others come off machines, and most stores also take custom orders and wedding packages.",
+        "tip": "From Santa Cruz take a jeepney bound for Siniloan or Paete, get off after the bridge over the Pagsanjan River and walk Rizal Street; compare several shops, since prices are negotiable.",
+        "photo_query": "Lumban embroidery barong Laguna"
+      },
+      {
+        "name": "Lake Caliraya",
+        "type": "lake",
+        "desc": "A man-made lake formed in 1939 behind the Caliraya dam, shared with neighboring Cavinti. On the Lumban side, resorts in Barangay Lewin offer kayaking, jet skis, wakeboarding, fishing and horseback rides.",
+        "tip": "Resorts run most of the activities, so arrange a day pass or room ahead; it is a separate trip uphill from the town center.",
+        "photo_query": "Caliraya Lake Lumban Laguna"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Kesong puti",
+        "desc": "Laguna's soft white cheese, traditionally made with rennet and sold wrapped in banana leaf. Its production centers on Santa Cruz, Pagsanjan and Lumban, and part of the milk comes from Lumban itself."
+      },
+      {
+        "name": "Seasonal roadside fruit",
+        "desc": "In season, stands along the road through Lumban sell rambutan, lanzones and marang from nearby farms.",
+        "where": "Roadside stands on the national highway"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "San Sebastian Fiesta and Paligong Poon",
+        "when": "Around January 20, with river processions on later January Sundays",
+        "desc": "The image of San Sebastian is bathed and carried on decorated boats called kaskitos along the Pagsanjan River while crowds splash water, spray foam and sing. In January 2026 a boat sank during the fluvial parade and 40 people were rescued, so board only boats that are not overloaded."
+      },
+      {
+        "name": "Burdang Lumban Festival",
+        "when": "Third week of September",
+        "desc": "A week celebrating the town's embroidery, with an embroidery contest, a product exhibit and street dancing by schoolchildren in costumes inspired by the barong."
+      }
+    ],
+    "history": {
+      "heading": "The first stone church of Laguna",
+      "body": "Franciscan friars Juan de Plasencia and Diego de Oropesa founded Lumban on September 22, 1578. Its first church burned in 1586, a stone church was completed in 1600, and in 1606 the friars opened a school of church music here. The town's name is traced to the lumbang, or candlenut, tree.\n\nEmbroidery arrived with the missionaries, who taught needlework to the wives and daughters of local farmers and fishermen. The skill passed down through families until Lumban became known as the embroidery capital of the Philippines, though keeping young people in the craft is now its biggest worry.",
+      "source": "https://en.wikipedia.org/wiki/Lumban"
+    },
+    "getting_there": {
+      "intro": "Lumban is about 94 km southeast of Manila and 7 km from Santa Cruz, the provincial capital.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus to Santa Cruz",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Buses to Santa Cruz leave from Cubao, Taft and Pasay, with more options from Alabang; at the Santa Cruz terminal, cross the street for a jeepney bound for Siniloan or Paete, which passes through Lumban."
+        },
+        {
+          "icon": "car",
+          "title": "By car via SLEX",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Exit at Calamba and follow the national highway through Los Baños, Bay and Santa Cruz, then continue east across the Pagsanjan River into Lumban."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion; for Caliraya, hire a tricycle or drive up to Barangay Lewin."
+    },
+    "local_tip": "Ask each shop whether a piece is hand or machine embroidered and look closely at the work before you pay. Shops will adjust custom pieces to your budget, so bring a photo of the style you want and visit two or three before ordering.",
+    "faq": [
+      {
+        "question": "Where can I buy a barong in Lumban?",
+        "answer": "In the shops along Rizal Street in the town center and on the national highway past the welcome arch. Walk-ins can buy ready-made pieces, and most shops take made-to-order work."
+      },
+      {
+        "question": "Is all Lumban embroidery done by hand?",
+        "answer": "No. Many shops use machines, but many artisans still embroider by hand, especially calado on piña and jusi. Ask which kind you are looking at."
+      },
+      {
+        "question": "When is the Burdang Lumban Festival?",
+        "answer": "Every third week of September, with an embroidery contest, exhibits and street dancing."
+      },
+      {
+        "question": "Is Lake Caliraya in Lumban?",
+        "answer": "Part of it is. The Lumban side is in Barangay Lewin, where several resorts sit, and the lake is shared with neighboring Cavinti."
+      }
+    ],
+    "tags": ["Embroidery", "Barong tagalog", "Heritage church", "Lake Caliraya", "River fiesta"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lumban",
+      "https://en.wikipedia.org/wiki/Lumban_Church",
+      "https://penfires.com/lumban-laguna-embroidery-barong-tagalog-terno-wedding-gowns-and-more/",
+      "https://narrastudio.com/blogs/journal/the-hand-embroidery-of-lumban",
+      "https://ditosapilipinas.com/national/lifestyle-features/article/01/30/2026/lumban-lupi-festival/2467",
+      "https://mb.com.ph/2026/01/25/40-rescued-from-sunken-boat-during-fluvial-parade-in-laguna",
+      "https://lagunatoptenfestivals.blogspot.com/2017/04/lumban-laguna-burdang-lumban-festival.html",
+      "https://en.wikipedia.org/wiki/Kesong_puti",
+      "https://philstarlife.com/geeky/461171-lady-of-turumba-church"
+    ]
+  },
+  {
+    "psgc": "043414000",
+    "town": "Mabitac",
+    "province": "Laguna",
+    "thin": true,
+    "lede": "Mabitac is a small lakeshore town at the northern edge of Laguna, where Filipino troops beat an American column in 1900 and a hilltop church waits at the top of 126 steps. It is a short, rewarding stop on the Manila East Road loop around Laguna de Bay.",
+    "summary": [
+      "Nuestra Señora de Candelaria Church sits on Kalbaryo Hill, reached by a staircase of 126 steps with views of Laguna de Bay.",
+      "Only the belfry survives from the stone church of 1618; earthquakes in 1880 and 1937 took much of the rest.",
+      "A mural and a national historical marker at the foot of the hill recall the Battle of Mabitac of September 17, 1900.",
+      "The Three Kings festivity in early January is the town's big celebration.",
+      "Most visitors pass through by car, motorcycle or bicycle on the Manila East Road between Rizal and eastern Laguna."
+    ],
+    "why": "The church steps and the battle mural tell two very different stories within a ten-minute walk, and the hilltop looks over the town, the mountains and the lake. It is an easy break on a lakeshore road trip.",
+    "when": "December to May gives clearer lake views and dry steps, and January 6 brings the Three Kings procession. Holy Week fills the church with Visita Iglesia groups.",
+    "where_to_base": "Mabitac has few places to stay, so most people visit on a day loop from Manila or stay in Pagsanjan or Santa Cruz.",
+    "who": "Road trippers, cyclists, history readers and churchgoers on a Visita Iglesia route.",
+    "spots": [
+      {
+        "name": "Mabitac Church (Nuestra Señora de Candelaria Parish)",
+        "type": "church",
+        "desc": "The Franciscans moved the church up to Kalbaryo Hill in 1618 after floods on the lowland site, and the belfry is all that remains of that stone church. A staircase of 126 steps, once 96, climbs from the road to the side door, and the patio holds a life-size statue of San Lorenzo Ruiz and Stations of the Cross. The 17th-century image of the Virgin of Candles stands on the lower level of the retablo.",
+        "tip": "Climb in the late afternoon when the steps are shaded, and look back from the top for the view toward Santa Maria and Laguna de Bay.",
+        "photo_query": "Mabitac Church steps Laguna"
+      },
+      {
+        "name": "Battle of Mabitac Mural and Marker",
+        "type": "heritage",
+        "desc": "On September 17, 1900, Filipino revolutionaries under General Juan Cailles defeated an American force at the town's entrance from Siniloan. A colorful mural with high-relief scenes of the fight stands in the town center beside the event platform, with the 'Labanan sa Mabitac' marker below it.",
+        "tip": "Start here, then take the path beside the mural up to the church on the hill above.",
+        "photo_query": "Battle of Mabitac mural"
+      },
+      {
+        "name": "Mabitac Marker on the Manila East Road",
+        "type": "viewpoint",
+        "desc": "An 'I Love Mabitac' sign near the boundary with Pililla, Rizal, where the Manila East Road winds high over the hills, is a regular stop for cyclists and motorcyclists. A roadside eatery a few meters away serves as the usual rest stop.",
+        "tip": "The road here is steep, winding and dark at night, so drive or ride it in daylight.",
+        "photo_query": "Mabitac marker Manila East Road"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Kesong puti",
+        "desc": "Mabitac is not known for a dish of its own, so travelers on the lakeshore loop usually pick up Laguna's soft white cheese, made mainly in Santa Cruz, Pagsanjan and Lumban further down the road."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Three Kings Festival",
+        "when": "January 6 (some years the first Sunday of January)",
+        "desc": "The town re-enacts the journey of the Magi with costumed children on horseback and a procession through town, and officials toss coins and bills to the crowd."
+      }
+    ],
+    "history": {
+      "heading": "A place of traps and a battle won",
+      "body": "Mabitac began as a barrio of Siniloan and became a separate town in 1611 by agreement between the friars of the two towns, partly because locals insisted on venerating their own image of the Virgin of Candles. The name is said to come from bitag, the traps early settlers set for the wild game that once filled the area, so Mabitag meant a place of many traps.\n\nDuring the Philippine-American War, on September 17, 1900, Filipino forces under Juan Cailles defeated an American force led by Col. Benjamin F. Cheatham at the edge of town. Japanese troops occupied Mabitac in 1942, and guerrillas liberated it in 1945.",
+      "source": "https://en.wikipedia.org/wiki/Mabitac"
+    },
+    "getting_there": {
+      "intro": "Mabitac is about 76 km east of Manila, where the Manila East Road leaves Rizal and enters Laguna.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By car via the Manila East Road",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Follow the Manila East Road along the lake through Rizal towns such as Binangonan, Tanay and Pililla; the climb over the Pililla-Mabitac boundary is steep and winding."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus and jeepney via Santa Cruz",
+          "subtitle": "about 3.5 to 4.5 hours",
+          "detail": "Take a bus to Santa Cruz, then a jeepney up the eastern lakeshore toward Siniloan and change there for Mabitac."
+        }
+      ],
+      "footer": "Tricycles serve the town center; the mural and the church are next to each other."
+    },
+    "local_tip": "Pair Mabitac with Pakil and Paete on the same lakeshore drive. The Turumba shrine, the woodcarving shops and this hilltop church fit into one unhurried day.",
+    "faq": [
+      {
+        "question": "How many steps lead to Mabitac Church?",
+        "answer": "There are 126 steps from the road to the side entrance, up from the original 96 after later improvements."
+      },
+      {
+        "question": "What happened at the Battle of Mabitac?",
+        "answer": "On September 17, 1900, Filipino forces under Gen. Juan Cailles defeated an American force at the town's entrance. A mural and a historical marker at the foot of the church hill tell the story."
+      },
+      {
+        "question": "How long should I stay in Mabitac?",
+        "answer": "About an hour covers the mural, the steps and the church, which makes it a good stop on a lakeshore road trip."
+      }
+    ],
+    "tags": ["Heritage church", "Philippine-American War", "Road trip", "Lake views"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mabitac",
+      "https://en.wikipedia.org/wiki/Nuestra_Señora_de_Candelaria_Parish_Church_(Mabitac)",
+      "https://www.pinoytravelogue.com/2021/01/mabitac-church-battle-of-mabitac-mural-laguna.html",
+      "https://lagunatoptenfestivals.blogspot.com/2017/04/mabitac-laguna-3-kings-festival.html",
+      "https://www.beautyofthephilippines.com/three-kings-festival/"
+    ]
+  },
+  {
+    "psgc": "043415000",
+    "town": "Magdalena",
+    "province": "Laguna",
+    "thin": true,
+    "lede": "Magdalena is a small upland town between Liliw and Majayjay, built around a sandstone church where the revolutionary Emilio Jacinto took refuge in 1898. Its plaza has stood in for so many film towns that locals call it the Little Hollywood of Laguna.",
+    "summary": [
+      "Santa Maria Magdalena Church, finished in 1855 with a bell tower completed in 1861, faces a classic Spanish-era plaza.",
+      "In February 1898 Emilio Jacinto, wounded at the nearby Maimpis River, sheltered in the church convent, where floor stains are believed to be his blood.",
+      "The church, plaza and stone town hall have appeared in films such as Heneral Luna, and a short Walk of Fame honors visiting stars.",
+      "Bahay Laguna in Barangay Bungkol is a small museum on Governor Felicisimo San Luis and Laguna crafts; arrange a visit ahead.",
+      "Magdalena works best as a one-hour stop on a loop with Liliw, Nagcarlan and Majayjay."
+    ],
+    "why": "Few churches in Laguna hold such a direct link to the revolution, and the plaza keeps the old church, square and town hall layout intact. It takes about an hour and sits right on the upland loop.",
+    "when": "Any dry month works for a short visit; mid-January brings the Kawayan Festival around the town's founding anniversary on January 18.",
+    "where_to_base": "Stay in Pagsanjan, San Pablo or a resort in Nagcarlan and visit Magdalena as part of a loop through the upland towns.",
+    "who": "History readers, film buffs and churchgoers on a Laguna heritage loop.",
+    "spots": [
+      {
+        "name": "Santa Maria Magdalena Church and Emilio Jacinto Shrine",
+        "type": "church",
+        "desc": "A Baroque sandstone church raised on a flight of steps above the plaza, begun in 1829 and finished in 1855, with a four-storey octagonal bell tower completed in 1861. In February 1898 General Emilio Jacinto, wounded in a fight at the Maimpis River, was held in the convent, and smudges on the floor near a staircase are believed by locals to be his blood. A small shrine behind iron railings keeps a straw hat and bolo linked to him.",
+        "tip": "Ask at the parish office to see the convent floor, and visit outside Mass times.",
+        "photo_query": "Magdalena Church Laguna"
+      },
+      {
+        "name": "Magdalena Town Plaza and Walk of Fame",
+        "type": "heritage",
+        "desc": "The plaza lies between the church and the stone Presidencia, begun in 1871 and finished in 1916, following the layout set by the Spanish Laws of the Indies. It holds statues of Rizal and Jacinto, a World War II veterans' pillar and a short cobbled Walk of Fame with star tiles for film stars such as Fernando Poe Jr. and Vilma Santos.",
+        "tip": "Walk it in the early morning or late afternoon, when the light suits photos of the church facade.",
+        "photo_query": "Magdalena Laguna town plaza"
+      },
+      {
+        "name": "Bahay Laguna",
+        "type": "museum",
+        "desc": "A community museum in Barangay Bungkol dedicated to Felicisimo T. San Luis, who governed Laguna for more than 30 years. It shows his memorabilia alongside crafts and products from Laguna towns, such as Paete woodcarvings and Alaminos preserved fruits.",
+        "tip": "Visits have been by prior arrangement, so ask at the municipal hall before going; some tricycle drivers know the spot by the rehabilitation center beside it.",
+        "photo_query": "Bahay Laguna Magdalena"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Espasol",
+        "desc": "Magdalena has no dish it is known for, so most visitors pick up espasol, the soft toasted rice-flour and coconut roll made in neighboring Nagcarlan and sold across Laguna."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Kawayan Festival",
+        "when": "Mid-January, around the January 18 founding anniversary",
+        "desc": "First held for the town's 185th foundation day, it celebrates bamboo and its place in local life and livelihood."
+      }
+    ],
+    "history": {
+      "heading": "A refuge for Emilio Jacinto",
+      "body": "Magdalena was a barrio of Majayjay until it became a town on January 18, 1820, first named Magdalena de Ambling. Its first church of cogon and wood went up that year, and the stone church followed between 1829 and 1855, paid for with local taxes and built with sand and stone that residents quarried.\n\nMen from Magdalena joined the revolution in November 1896. In February 1898 Emilio Jacinto was wounded in a battle at the Maimpis River and sought shelter in the church. After World War II the old town center became a favorite film location, which earned it the nickname Little Hollywood of Laguna.",
+      "source": "https://en.wikipedia.org/wiki/Magdalena,_Laguna"
+    },
+    "getting_there": {
+      "intro": "Magdalena sits in the uplands south of Pagsanjan, on the road toward Liliw and Majayjay.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus and jeepney via Santa Cruz",
+          "subtitle": "about 3 to 4 hours",
+          "detail": "Take a bus to Santa Cruz, ride on to the Arreza stop in Pagsanjan, and catch a jeepney bound for Magdalena or Liliw."
+        },
+        {
+          "icon": "car",
+          "title": "By car via SLEX",
+          "subtitle": "about 2.5 to 3.5 hours",
+          "detail": "Exit at Calamba, follow the national highway to Santa Cruz and Pagsanjan, then head south on the road to Magdalena."
+        }
+      ],
+      "footer": "The church, plaza and town hall stand side by side; take a tricycle for Bahay Laguna in Bungkol."
+    },
+    "local_tip": "Do Magdalena in the same morning as Liliw's slipper shops and Nagcarlan's underground cemetery. The three towns sit close together, so you can be back in Pagsanjan or San Pablo by mid-afternoon.",
+    "faq": [
+      {
+        "question": "Where are Emilio Jacinto's bloodstains?",
+        "answer": "On the floor of the convent of Santa Maria Magdalena Church, near a staircase. Locals believe they are from Jacinto, who sheltered there after being wounded at the Maimpis River in 1898."
+      },
+      {
+        "question": "Why is Magdalena called the Little Hollywood of Laguna?",
+        "answer": "Its plaza, church and old town hall have been used in many films, including Heneral Luna, and a Walk of Fame in the plaza honors visiting stars."
+      },
+      {
+        "question": "Is Magdalena worth a full day?",
+        "answer": "It is better as a one-hour stop on a loop with Liliw, Nagcarlan or Majayjay."
+      }
+    ],
+    "tags": ["Revolution history", "Heritage church", "Film locations", "Day trip"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Magdalena,_Laguna",
+      "https://en.wikipedia.org/wiki/Santa_Maria_Magdalena_Parish_Church_(Magdalena,_Laguna)",
+      "https://www.pinoytravelogue.com/2021/11/magdalena-laguna.html",
+      "https://pransisempilipinas.blogspot.com/2013/04/home-away-from-home-bahay-laguna-in.html",
+      "https://lagunatoptenfestivals.blogspot.com/2017/04/magdalena-laguna-kawayan-festival.html"
+    ]
+  },
+  {
+    "psgc": "043416000",
+    "town": "Majayjay",
+    "province": "Laguna",
+    "thin": false,
+    "lede": "Majayjay is a cool upland town at the foot of Mount Banahaw, home to the largest parish church in Laguna, now a minor basilica, and to the cold pool of Taytay Falls. It makes a good half-day stop on the way to Lucban, Quezon, 12 km away.",
+    "summary": [
+      "The Minor Basilica of Saint Gregory the Great, built in stone from 1616 and enlarged by 1730, is a National Cultural Treasure and became Laguna's first minor basilica in 2025.",
+      "Taytay Falls, also called Majayjay Falls or Imelda Falls, is about a 10-minute walk on a paved path in Barangay Gagalot, which locals call Taytay.",
+      "Puente del Capricho, an unfinished stone bridge from the 1850s over the Olla River, appears in the first chapter of Rizal's El Filibusterismo.",
+      "The town sits about 1,000 feet up on the slopes of Banahaw, so mornings are cool and vegetables grow well.",
+      "Jeepneys marked Majayjay run from Santa Cruz in about 45 to 60 minutes."
+    ],
+    "why": "A massive stone church, a Spanish-era ruin straight out of Rizal's novel and a cold, clear waterfall fit into one unhurried morning. Lucban's food and the Kamay ni Hesus shrine are next door if you want to stretch the day.",
+    "when": "November to April is the safer time for Taytay Falls, when the trail is drier and the water clearer; go on a weekday and early in the day. Majayjay Day on October 2 brings the AniLinang harvest festival.",
+    "where_to_base": "Majayjay has a few farm resorts, but most visitors sleep in Lucban or Pagsanjan and come for the day.",
+    "who": "Church and heritage lovers, families after a cold-water swim and road trippers heading into Quezon.",
+    "spots": [
+      {
+        "name": "Majayjay Church (Minor Basilica of Saint Gregory the Great)",
+        "type": "church",
+        "desc": "Stone construction began in 1616, and after a fire the church was rebuilt from 1711 to 1730 with walls about 3 m thick; at 60 m long it is the largest parish church in Laguna. A three-level facade with a triangular pediment stands beside a five-storey bell tower. It was declared a National Cultural Treasure in 2001, and the Vatican named it a minor basilica by a decree dated January 25, 2025, the first in the Diocese of San Pablo.",
+        "tip": "It stands in the town center; go in the morning before the heat and take time to walk the length of the nave.",
+        "photo_query": "Majayjay Church Laguna"
+      },
+      {
+        "name": "Taytay Falls (Majayjay Falls)",
+        "type": "waterfall",
+        "desc": "A cold, two-level waterfall fed by streams from Mount Banahaw, in the forest of Barangay Gagalot, better known as Taytay. A paved path of about 10 minutes leads from the registration area to the pool. Swimming is allowed, but diving and cliff jumping are not, and soap and shampoo are banned in the river.",
+        "tip": "Take a tricycle from the town center, sign the barangay logbook, and bring snacks on weekdays, when the food stalls by the entrance are often closed.",
+        "photo_query": "Taytay Falls Majayjay"
+      },
+      {
+        "name": "Puente del Capricho (Tulay ng Pige)",
+        "type": "heritage",
+        "desc": "A lone stone arch over the Olla River, all that was built of a bridge begun in 1851 under the Franciscan friar Victoriano del Moral and abandoned by 1852. Locals call it Tulay ng Pige, a name oral tradition ties to workers being whipped, while officials in Manila mocked it as the 'bridge of whim'. Rizal mentions it in the opening chapter of El Filibusterismo.",
+        "tip": "Ask a tricycle driver for Tulay ng Pige, since few signs point to it, and mind the slippery river banks.",
+        "photo_query": "Puente del Capricho Majayjay"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Highland greens (pako, alugbati, ubod)",
+        "desc": "Majayjay's cool, Tagaytay-like climate supports a lot of vegetable farming, and its fern shoots, alugbati and coconut pith often end up in a fresh salad with salted egg and tomato. The October harvest festival puts the town's produce on display."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "AniLinang Festival",
+        "when": "Around October 2 (Majayjay Day)",
+        "desc": "Started in 2016 for the founding anniversary, it honors the town's farmers with fruits and vegetables from the barangays and contests such as the longest banana bunch."
+      },
+      {
+        "name": "SaGreMa Festival",
+        "when": "September 3 and March 12",
+        "desc": "Celebrations in honor of the town's patron, Saint Gregory the Great."
+      }
+    ],
+    "history": {
+      "heading": "A mission town at the foot of Banahaw",
+      "body": "Majayjay was a Tagalog settlement before the Spanish arrived, and its founding is dated to October 2, 1571. Its early churches of nipa and bamboo burned in 1576 and 1606, so the friars turned to stone in 1616, and the church reached its present size during the rebuilding of 1711 to 1730. Neighboring towns such as Luisiana and Magdalena were once part of its territory.\n\nIn the 1850s the Franciscan Victoriano del Moral began a stone bridge over the Olla River that was never finished, and Rizal later used it in El Filibusterismo as a picture of forced labor under the friars. In January 2025 the old church was raised to a minor basilica.",
+      "source": "https://en.wikipedia.org/wiki/Majayjay"
+    },
+    "getting_there": {
+      "intro": "Majayjay is about 107 km from Manila and 12 km from Lucban, Quezon, in the southeastern uplands of Laguna.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus and jeepney via Santa Cruz",
+          "subtitle": "about 3 to 4 hours",
+          "detail": "Take a bus to Santa Cruz, then a jeepney marked Majayjay for the last 45 to 60 minutes; tricycles continue to Taytay Falls."
+        },
+        {
+          "icon": "car",
+          "title": "By car via SLEX",
+          "subtitle": "about 2.5 to 3.5 hours",
+          "detail": "Exit at Calamba, follow the national highway east to Santa Cruz, then head south through the upland towns to Majayjay."
+        }
+      ],
+      "footer": "Tricycles wait in the town center for the falls and the bridge."
+    },
+    "local_tip": "Go to Taytay Falls first thing in the morning, then see the church and the bridge on your way out. By late morning on weekends the pool fills up, while the town center stays quiet after lunch.",
+    "faq": [
+      {
+        "question": "Is Majayjay Church a basilica?",
+        "answer": "Yes. Pope Francis named it a minor basilica by a decree dated January 25, 2025, the first in the Diocese of San Pablo. It is also a National Cultural Treasure."
+      },
+      {
+        "question": "How do I get to Taytay Falls?",
+        "answer": "Take a jeepney marked Majayjay from Santa Cruz, then a tricycle to Barangay Gagalot (Taytay). The falls are about 10 minutes from registration on a paved path."
+      },
+      {
+        "question": "Can you swim at Taytay Falls?",
+        "answer": "Yes, but diving and cliff jumping are not allowed, and neither are soap and shampoo. The water is cold, so ease in slowly."
+      },
+      {
+        "question": "What is Puente del Capricho?",
+        "answer": "An unfinished Spanish-era stone bridge over the Olla River, begun in 1851. Locals call it Tulay ng Pige, and Rizal wrote about it in El Filibusterismo."
+      }
+    ],
+    "tags": ["Heritage church", "Waterfalls", "Spanish-era bridge", "Cool climate", "Mount Banahaw"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Majayjay",
+      "https://en.wikipedia.org/wiki/Saint_Gregory_the_Great_Parish_Church_(Majayjay)",
+      "https://newsinfo.inquirer.net/2030419/vatican-names-majayjay-church-in-laguna-as-a-minor-basilica",
+      "https://lakbaypinas.com/?p=18947",
+      "https://philstar.com/travel-and-tourism/2023/04/30/2261601/visit-forgotten-bridge-rizals-el-filibusterismo-taytay-falls-majayjay-laguna",
+      "https://philstar.com/travel-and-tourism/2023/04/14/2258649/forgotten-bridge-rizals-el-filibusterismostill-stands-spanish-era-reminder",
+      "https://mirror.pia.gov.ph/features/2023/10/04/majayjays-anilinang-festival-pays-tribute-to-abundant-harvest",
+      "https://philstar.com/opinion/2023/10/07/2301762/other-side-laguna"
+    ]
+  },
+  {
+    "psgc": "043417000",
+    "town": "Nagcarlan",
+    "province": "Laguna",
+    "thin": false,
+    "lede": "Nagcarlan is an upland town at the foot of Mount Banahaw and Mount San Cristobal, known for its 19th-century underground cemetery, a Franciscan church with an octagonal bell tower and the twin curtain of Bunga Falls. San Pablo is close by, so it fits easily into a trip to the seven lakes.",
+    "summary": [
+      "The Nagcarlan Underground Cemetery, built in 1845, has a chapel above a crypt about 15 feet down with 36 tombs, and has been a National Historical Landmark since 1981.",
+      "Katipunan leaders met in the crypt in 1896, and guerrillas hid there during World War II.",
+      "The NHCP museum across the road reopened in December 2025; the site has been free to enter with donations welcome, and it closes on Mondays.",
+      "Bunga Falls, a twin waterfall in Barangay Bunga, is a 5 to 10 minute walk from the road, with rafts and cottages by the pool.",
+      "Family makers such as Amie's, just behind the cemetery, sell espasol you can watch being made."
+    ],
+    "why": "The underground cemetery is like no other burial ground in the country, and it carries a real revolutionary story. Add a swim at Bunga Falls and a walk past the old houses of Rizal Avenue and you have a full, easy day.",
+    "when": "The dry months from November to May are best for the falls. The cemetery and museum close on Mondays and may change hours around November 1 and 2, and the Ana Kalang Festival takes over the third week of April.",
+    "where_to_base": "Nagcarlan has a few resorts, such as Green Nature Resort with its water park, but San Pablo City, about 35 minutes away by jeepney, has more choice.",
+    "who": "History lovers, families and travelers who like a heritage stop followed by a swim.",
+    "spots": [
+      {
+        "name": "Nagcarlan Underground Cemetery",
+        "type": "heritage",
+        "desc": "The Franciscan Fr. Vicente Velloc built this walled cemetery in 1845 in Barangay Bambang, about 2 km south of the town center, following rules meant to curb diseases such as cholera. Inside octagonal red-brick walls, a chapel with a neoclassical altar sits above a crypt reached by two flights of steps, where 36 tombs were set aside for friars and leading families. Katipunan leaders met here in 1896, a meeting held here helped plan the Pact of Biak-na-Bato in 1897, and guerrillas hid here in World War II.",
+        "tip": "It is open Tuesday to Sunday from about 8 AM to 4 PM; confirm with the NHCP before a holiday visit and keep your voice low, since requiem Masses are still held in the chapel.",
+        "photo_query": "Nagcarlan Underground Cemetery"
+      },
+      {
+        "name": "Museo ng Libingan sa Ilalim ng Lupa ng Nagcarlan",
+        "type": "museum",
+        "desc": "The National Historical Commission's site museum across the road from the cemetery explains the crypt's history and Filipino death care and funeral customs. It reopened on December 11, 2025, after rehabilitation, with new galleries.",
+        "tip": "See the museum first for context, then cross over to the cemetery.",
+        "photo_query": "Nagcarlan Underground Cemetery museum"
+      },
+      {
+        "name": "San Bartolome Apostol Church (Nagcarlan Church)",
+        "type": "church",
+        "desc": "A Baroque church on raised ground overlooking the town, built of volcanic tuff and multicolored brick in 1752 and repaired after a fire in 1781. Its octagonal four-storey bell tower holds seven bells marked with the Franciscan coat of arms, and the church was restored in the 1990s. It served as a location for the television series Kampanerang Kuba.",
+        "tip": "It is in the poblacion, a short tricycle ride from the cemetery; the parish fiesta falls on August 24.",
+        "photo_query": "Nagcarlan Church Laguna"
+      },
+      {
+        "name": "Bunga Falls (Bunga Twin Falls)",
+        "type": "waterfall",
+        "desc": "A waterfall about 10 to 15 m high in Barangay Bunga, split by a large rock so two streams pour side by side into one green pool. You can swim or sit on bamboo rafts, and cottages line the bank.",
+        "tip": "Take a tricycle from the town hall or market, about 10 to 15 minutes, then walk 5 to 10 minutes down; the pool edge is shallow but drops suddenly, so keep children and non-swimmers in vests.",
+        "photo_query": "Bunga Falls Nagcarlan"
+      },
+      {
+        "name": "Rizal Avenue heritage houses",
+        "type": "heritage",
+        "desc": "Houses built in the 1920s and 1930s line Rizal Avenue in the poblacion, some rising more than two floors on narrow lots. They make a short walk between the church and the market.",
+        "tip": "Most are private homes, so admire them from the street.",
+        "photo_query": "Nagcarlan Rizal Avenue ancestral houses"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Espasol",
+        "desc": "Soft rolls of toasted rice flour and coconut, dusted in more flour. In Nagcarlan, family makers such as Amie's Espasol, started more than 30 years ago, let visitors watch the process and sell it by the box.",
+        "where": "Amie's Espasol, behind the Underground Cemetery"
+      },
+      {
+        "name": "Lanzones",
+        "desc": "The town's harvest festival began in 1987 as a lanzones festival, and the fruit still turns up at roadside stalls when in season."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Ana Kalang Festival",
+        "when": "Third week of April",
+        "desc": "A five-day harvest and culture festival with street dancing, named after Ana Kalang, the leader in the town's founding legend. It began as the Lanzones Festival in 1987 and took its present name in 1989."
+      },
+      {
+        "name": "Feast of San Bartolome",
+        "when": "August 24",
+        "desc": "The parish fiesta at the old Franciscan church."
+      }
+    ],
+    "history": {
+      "heading": "Named for a leader, marked by a crypt",
+      "body": "Franciscans brought Christianity in 1578, and Nagcarlan became a town in 1583 and an independent pueblo in 1595. Legend says the name comes from Ana Kalang, a respected local leader, after a Spanish visitor garbled a phrase he heard. The first stone church went up in 1752.\n\nIn 1845 Fr. Vicente Velloc built the cemetery outside town, with a crypt beneath its chapel. Katipunan leaders met there in 1896, and in World War II it sheltered guerrillas. The last burial took place in 1981, the year it was declared a National Historical Landmark, and the site is now owned by the Diocese of San Pablo and managed by the NHCP.",
+      "source": "https://en.wikipedia.org/wiki/Nagcarlan_Underground_Cemetery"
+    },
+    "getting_there": {
+      "intro": "Nagcarlan is about 97 km from Manila, and its nearest city is San Pablo.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus to San Pablo, then jeepney",
+          "subtitle": "about 3 to 3.5 hours",
+          "detail": "Take a bus to San Pablo, about 2 to 3 hours from Manila, then a Nagcarlan or Liliw jeepney from the street by the cathedral, about 35 minutes."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus via Santa Cruz",
+          "subtitle": "about 3 to 4 hours",
+          "detail": "Buses to Santa Cruz leave from Cubao, Buendia and PITX; jeepneys continue from Santa Cruz to Nagcarlan."
+        }
+      ],
+      "footer": "Tricycles from the town hall and market reach the cemetery, the church and Bunga Falls."
+    },
+    "local_tip": "Visit the cemetery when it opens on a weekday, when you may have the crypt to yourself, then buy espasol from the makers just behind it before heading to Bunga Falls for a midday swim.",
+    "faq": [
+      {
+        "question": "Is the Nagcarlan Underground Cemetery open?",
+        "answer": "Yes. The cemetery and the NHCP museum across the road open Tuesday to Sunday, roughly 8 AM to 4 PM, and close on Mondays. Hours can change around November 1 and 2, so check with the NHCP."
+      },
+      {
+        "question": "Is there an entrance fee?",
+        "answer": "Admission has been free, with donations welcome for the upkeep of the landmark."
+      },
+      {
+        "question": "Can you swim at Bunga Falls?",
+        "answer": "Yes. The pool has shallow edges but drops suddenly into deep water, so non-swimmers and children should wear vests."
+      },
+      {
+        "question": "Is Lake Yambo in Nagcarlan?",
+        "answer": "It is close by, on the road from Nagcarlan toward Calauan, but it lies within San Pablo City."
+      }
+    ],
+    "tags": ["Underground cemetery", "Heritage church", "Waterfalls", "Espasol", "Revolution history"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nagcarlan",
+      "https://en.wikipedia.org/wiki/Nagcarlan_Underground_Cemetery",
+      "https://en.wikipedia.org/wiki/Nagcarlan_Church",
+      "https://suroy.ph/the-underground-cemetery-in-nagcarlan-laguna/",
+      "https://suroy.ph/bunga-falls-is-the-twin-falls-of-nagcarlan-laguna/",
+      "https://www.nomadicexperiences.com/2026/05/travel-guide-to-nagcarlan-laguna.html",
+      "https://beautyofthephilippines.com/?p=20451",
+      "https://lagunatoptenfestivals.blogspot.com/2017/04/nagcarlan-laguna-ana-kalang-festival.html"
+    ]
+  },
+  {
+    "psgc": "043418000",
+    "town": "Paete",
+    "province": "Laguna",
+    "thin": false,
+    "lede": "Paete is a lakeshore town in eastern Laguna proclaimed the carving capital of the Philippines, where workshops turn out saints, furniture and the bright papier-mache figures called taka. Its old church holds murals painted with natural pigments, and a long stairway behind town climbs to the Three Crosses.",
+    "summary": [
+      "Woodcarving shops line the main road and the side streets, selling religious images, figures and furniture made by local carvers.",
+      "Taka, papier-mache formed over carved wooden molds, began in Paete; classic pieces are horses, carabaos, chickens and maidens.",
+      "St. James the Apostle Church has Luciano Dans's Langit, Lupa at Impiyerno murals and a Last Judgment from about 1720; its sacred art is a National Cultural Treasure.",
+      "Tatlong Krus on Mount Humarap is about 1,000 concrete steps from Barangay Ilaya Norte, with a view over the town and Laguna de Bay.",
+      "Jeepneys bound for Siniloan or Paete leave from Santa Cruz, about 15 km away."
+    ],
+    "why": "You can watch carvers at work, buy straight from their workshops and then see centuries of their craft inside the church. The Three Crosses climb adds an easy lake view before lunch.",
+    "when": "Go on a dry-season weekday, when shops are open and the steps to Tatlong Krus are not slippery. Lent is the carvers' busiest season, January brings the Salibanda water festival, and July 25 is the feast of St. James.",
+    "where_to_base": "Paete has few lodgings, so most visitors stay in Pagsanjan or Santa Cruz and come for the day.",
+    "who": "Art lovers, collectors, church visitors and light hikers.",
+    "spots": [
+      {
+        "name": "St. James the Apostle Church (Paete Church)",
+        "type": "church",
+        "desc": "First built in stone in 1646 and rebuilt after the earthquakes of 1717 and 1880, this Baroque church of volcanic tuff has a facade relief of Santiago Matamoros dating from 1804. Inside are wall paintings by the local artist Luciano Dans, among them Langit, Lupa at Impiyerno (Heaven, Earth and Hell) and two large San Cristobal murals made with natural pigments mixed with volcanic ash, plus a Juicio Final from about 1720 near the altar. The National Museum declared the church's sacred art a National Cultural Treasure in 2015.",
+        "tip": "It stands in the poblacion near the carving shops; the old murals are fragile, so look without touching and visit between Masses.",
+        "photo_query": "Paete Church Laguna"
+      },
+      {
+        "name": "Paete woodcarving and taka shops",
+        "type": "market",
+        "desc": "Workshops and stores along the main road and in the side streets of the poblacion sell carved saints, figures, furniture and taka papier-mache, and many carvers take custom orders. Master carver Luisito Ac-ac opened Museo Ac-ac in 2017 to show his own work and keep interest in the craft alive.",
+        "tip": "Walk the side streets as well as the highway, since some workshops are tucked away, and ask before photographing carvers at work.",
+        "photo_query": "Paete woodcarving shop"
+      },
+      {
+        "name": "Tatlong Krus (Three Crosses of Paete)",
+        "type": "viewpoint",
+        "desc": "Three concrete crosses, which replaced the original wooden ones, stand on Mount Humarap facing north over Paete, Laguna de Bay and Mount Sembrano. About 300 steps lead from Barangay Ilaya Norte to a fork and roughly 700 more to the summit, mostly in shade, and the hill is a local Holy Week pilgrimage site.",
+        "tip": "Take a tricycle or walk to Ilaya Norte and start early; the climb takes about 45 minutes at an easy pace.",
+        "photo_query": "Tatlong Krus Paete"
+      },
+      {
+        "name": "Matabungka Falls",
+        "type": "waterfall",
+        "desc": "A steep cascade of about 20 to 25 m off the Tatlong Krus trail, reached by turning right at the fork. A small pool at its base holds a few swimmers, and locals simply call it Talon.",
+        "tip": "Ask in Ilaya Norte whether the side trail is in good shape, since recent reports are scarce, and skip it after heavy rain.",
+        "photo_query": "Matabungka Falls Paete"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Bibingkang hipon",
+        "desc": "Despite the name it is a shrimp fritter, not a rice cake, and a FEATR food feature on Paete singled it out as one of Laguna's rarer dishes."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Salibanda Festival",
+        "when": "Sundays of January, the last usually the biggest",
+        "desc": "A water-splashing celebration for the Santo Niño, with devotees in red dousing each other along the procession."
+      },
+      {
+        "name": "Paet Taka Festival",
+        "when": "September (dates vary by year)",
+        "desc": "Named after the chisel and the papier-mache, it shows off the town's carving and taka with street dancing, exhibits and a local pageant."
+      },
+      {
+        "name": "Feast of St. James the Apostle",
+        "when": "July 25",
+        "desc": "The town fiesta at the old church of Santiago."
+      }
+    ],
+    "history": {
+      "heading": "The chisel town",
+      "body": "The Franciscan Juan de Plasencia founded Paete in 1580, first naming it Pueblo de San Lorenzo Diacono, and it got its own parish priest in 1602. The name is usually traced to paet, the Tagalog word for chisel, and a popular story tells of a friar who mistook a local man's answer about his tool for the name of the place.\n\nCarving made the town's name: Paete artisans carved the retablos of their own church, and their work went to churches and museums at home and abroad. Taka began here when Maria Piday, in charge of the church's Christmas decorations, made light papier-mache figures to replace heavy wooden angels. In 2005 Paete was proclaimed the carving capital of the Philippines, and the carver Mariano B. Madriñan is its official town hero.",
+      "source": "https://en.wikipedia.org/wiki/Paete"
+    },
+    "getting_there": {
+      "intro": "Paete is about 102 km from Manila and 15 km from Santa Cruz, on the eastern shore of Laguna de Bay.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus to Santa Cruz, then jeepney",
+          "subtitle": "about 2.5 to 3.5 hours",
+          "detail": "Take a bus to Santa Cruz from Cubao, Buendia or PITX, then a jeepney bound for Siniloan or Paete for the last stretch along the lake."
+        },
+        {
+          "icon": "car",
+          "title": "By car via SLEX or the Manila East Road",
+          "subtitle": "about 2.5 to 3.5 hours",
+          "detail": "Go south on SLEX to Calamba and along the national highway past Santa Cruz and Lumban, or loop east through Rizal on the Manila East Road via Siniloan and Pakil."
+        }
+      ],
+      "footer": "The church and the main shops are walkable; take a tricycle to Ilaya Norte for the Tatlong Krus steps."
+    },
+    "local_tip": "Order custom carvings well before Holy Week, the carvers' busiest season, and ask the workshop to pack the piece for travel before you leave town.",
+    "faq": [
+      {
+        "question": "Why is Paete called the carving capital of the Philippines?",
+        "answer": "Its people have carved wood for centuries, from church retablos to saints and furniture, and the town was proclaimed the carving capital of the Philippines in 2005."
+      },
+      {
+        "question": "What is taka?",
+        "answer": "Papier-mache built up over a carved wooden mold, invented in Paete. Classic pieces are horses, carabaos, chickens and maidens, painted in bright primary colors."
+      },
+      {
+        "question": "How long is the Tatlong Krus climb?",
+        "answer": "About 45 minutes from Barangay Ilaya Norte on roughly 1,000 concrete steps, with views over the town and the lake."
+      },
+      {
+        "question": "Is Paete a good day trip from Manila?",
+        "answer": "Yes. Spend the morning in the church and shops, climb Tatlong Krus, then add Pakil or Lumban on the way back."
+      }
+    ],
+    "tags": ["Woodcarving", "Taka papier-mache", "Heritage church", "Tatlong Krus", "Lake views"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paete",
+      "https://en.wikipedia.org/wiki/Paete_Church",
+      "https://en.wikipedia.org/wiki/Taka_(paper_mache)",
+      "https://en.wikipedia.org/wiki/Three_Crosses_of_Paete",
+      "https://www.pinoymountaineer.com/2007/12/tatlong-krus-and-matabungka-falls.html",
+      "https://www.backpackingphilippines.com/2013/03/trek-to-holy-cross-on-mt-ping-as-pakil.html",
+      "https://newsinfo.inquirer.net/?p=1111371",
+      "https://newsinfo.inquirer.net/?p=382073",
+      "https://lagunatoptenfestivals.blogspot.com/2017/04/paete-laguna-paet-taka-festival.html",
+      "https://featrmedia.com/paete-laguna/"
+    ]
+  },
+  {
+    "psgc": "043419000",
+    "town": "Pagsanjan",
+    "province": "Laguna",
+    "thin": false,
+    "lede": "Pagsanjan is the old capital of Laguna and the starting point of the shooting-the-rapids boat ride to Pagsanjan Falls. Between trips upriver it offers a three-arched Spanish gate, a rebuilt colonial church and streets of ancestral houses.",
+    "summary": [
+      "The boat ride starts in Pagsanjan, but the falls stand about 6 km upstream in Barangay Tibatib, Cavinti; two bangkeros paddle each canoe up the gorge and ride the rapids back down.",
+      "The river trip takes about 2 hours round trip, plus time at the pool and a bamboo raft ride under the falls into the Devil's Cave.",
+      "Register at the municipal tourism office or an accredited resort; in the rainy season the office posts a go or no-go update each morning.",
+      "The Pagsanjan Arch, built from 1878 to 1880, guards the western entrance to town and was declared a historic structure in 2018.",
+      "Heritage houses cluster on Rizal, Mabini and Caballes streets near the Our Lady of Guadalupe Church."
+    ],
+    "why": "The paddle up the Pagsanjan Gorge is one of the classic Philippine trips, and it still feels like an adventure when your two boatmen haul the canoe over the rocks. The old town fills a slow afternoon once you dry off.",
+    "when": "December to May gives the most reliable river conditions, while August and September carry the highest risk of closures after heavy rain. Arrive by 7 or 8 AM on a weekday, and expect queues during Holy Week and the December to January holidays.",
+    "where_to_base": "Stay in Pagsanjan itself, at a riverside resort or a converted heritage house in the poblacion, so you can reach the boat landing early. Santa Cruz, a short jeepney ride away, has more options.",
+    "who": "First-time visitors to Laguna, families with older children, couples and anyone happy to get soaked.",
+    "spots": [
+      {
+        "name": "Pagsanjan Falls (Shooting the Rapids)",
+        "type": "waterfall",
+        "desc": "Also called Magdapio or Cavinti Falls, the falls lie in neighboring Cavinti, but the classic trip starts from the landings along the Bumbungan and Balanac rivers in Pagsanjan. Two licensed bangkeros paddle and push a long canoe upstream through the gorge for about an hour, past some 14 rapids, to a pool where a bamboo raft takes you through the falling water into the Devil's Cave. The ride back down the rapids is the fast, wet part.",
+        "tip": "Book at the tourism office or an accredited resort and ask for a receipt, bring a dry bag and sandals with a back strap, and note that canoes are balanced for at least two passengers, so solo travelers should ask how they will be paired.",
+        "photo_query": "Pagsanjan Falls boat ride"
+      },
+      {
+        "name": "Pagsanjan Arch (Puerto Real)",
+        "type": "landmark",
+        "desc": "Townspeople built this three-arched gate of adobe, lime and carabao milk from 1878 to 1880 under forced labor, supervised by the Franciscan Cipriano Bac, to thank the patroness for sparing the town from bandits in 1877. The royal coat of arms of Spain flanked by two lions crowns it. It was restored in 1975 and declared a historic structure by the National Historical Commission in 2018.",
+        "tip": "It stands on the national highway at the head of Rizal Street; take photos from the sidewalk and mind the traffic.",
+        "photo_query": "Pagsanjan Arch"
+      },
+      {
+        "name": "Our Lady of Guadalupe Church",
+        "type": "church",
+        "desc": "Founded in 1687, the parish raised an adobe church in 1690 and added a stone belfry and a dome in the mid-1800s. Bombing in March 1945 wrecked it, and the replica that replaced it has no dome. The life-sized image of Our Lady of Guadalupe was a 1958 gift from Mexican Catholics, and the church was declared a diocesan shrine in 2012.",
+        "tip": "It is a short walk from the arch along the heritage streets; visit before or after the boat ride.",
+        "photo_query": "Pagsanjan Church Our Lady of Guadalupe"
+      },
+      {
+        "name": "Pagsanjan heritage houses",
+        "type": "heritage",
+        "desc": "Despite wartime bombing, Pagsanjan kept a good number of bahay na bato and wooden houses from the Spanish and American periods, mostly on J.P. Rizal, Mabini and P. Caballes streets. Some now serve as restaurants and inns, such as Calle Arco on the national highway, set in a former Jardin family home.",
+        "tip": "Walk Rizal Street from the arch in the late afternoon; most houses are private, so admire them from the street.",
+        "photo_query": "Pagsanjan ancestral houses Rizal Street"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Halo-halo at Aling Taleng's",
+        "desc": "A Pagsanjan merienda stop since 1933, known for halo-halo that includes sweetened heart of palm.",
+        "where": "Aling Taleng's, General Luna Street"
+      },
+      {
+        "name": "Kesong puti",
+        "desc": "Laguna's soft white cheese, sold wrapped in banana leaf; Pagsanjan is one of its three production centers with Santa Cruz and Lumban. Eat it with hot pandesal for breakfast."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Bangkero Festival",
+        "when": "Usually March or April (dates vary)",
+        "desc": "Dedicated to the town's boatmen and held in honor of the patroness, it brings boat races on the Bumbungan River toward the falls, street dancing, float parades and trade fairs."
+      },
+      {
+        "name": "Feast of Our Lady of Guadalupe and Foundation Day",
+        "when": "December 12",
+        "desc": "The patroness's feast falls on the day Pagsanjan was made a town in 1668; the town marked its 350th year in December 2018."
+      }
+    ],
+    "history": {
+      "heading": "The old capital at the fork of two rivers",
+      "body": "Pagsanjan grew where two rivers meet and was made a town on December 12, 1668. From 1688 to 1858 it served as the capital of Laguna and its center of trade and learning, until Santa Cruz took over. The Franciscans founded its parish in 1687, and from 1878 to 1880 the townspeople built the royal gate that still marks the entrance.\n\nThe church was heavily damaged by bombing in March 1945 and rebuilt without its dome, but many colonial houses survived the war. The gorge and falls upriver were declared a national park in 1939, and the boat ride run by local bangkeros made Pagsanjan the tourist capital of Laguna.",
+      "source": "https://en.wikipedia.org/wiki/Pagsanjan"
+    },
+    "getting_there": {
+      "intro": "Pagsanjan is about 91 km southeast of Manila, just past Santa Cruz.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus to Santa Cruz",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Buses bound for Santa Cruz leave from Cubao and Buendia; from Santa Cruz a jeepney or tricycle covers the last few kilometers to Pagsanjan."
+        },
+        {
+          "icon": "car",
+          "title": "By car via SLEX",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Exit at Calamba and follow the national highway through Los Baños, Bay and Santa Cruz to the Pagsanjan Arch."
+        }
+      ],
+      "footer": "Tricycles run between the arch, the town center and the boat landings."
+    },
+    "local_tip": "Wear swimwear under your clothes, keep your phone in a dry bag or leave it with your driver, and bring cash, since ATMs near the landings are few. Tipping each of your two boatmen is customary; they do the heavy work against the current.",
+    "faq": [
+      {
+        "question": "Is Pagsanjan Falls in Pagsanjan?",
+        "answer": "No. The falls are in neighboring Cavinti, about 6 km upstream, but the famous boat ride starts from landings in Pagsanjan, which is why the falls carry its name."
+      },
+      {
+        "question": "How long is the Pagsanjan Falls boat ride?",
+        "answer": "About 2 hours round trip, with roughly an hour paddling upstream and a faster ride down through the rapids. Plan three to four hours on site."
+      },
+      {
+        "question": "Is there another way to reach Pagsanjan Falls?",
+        "answer": "Yes. From Cavinti, a guided trek with steep metal ladders descends to the falls from Pueblo El Salvador Nature's Park in Barangay Tibatib, open to ages 12 to 59."
+      },
+      {
+        "question": "When is the river closed?",
+        "answer": "The gorge can close without warning after heavy rain. In the rainy season the tourism office posts a go or no-go update each morning."
+      },
+      {
+        "question": "Is the boat ride suitable for kids?",
+        "answer": "Life vests and helmets are provided, but it is a physical trip through rapids, better for older children who can sit still. People with limited mobility are advised against the canoe route."
+      }
+    ],
+    "tags": ["Pagsanjan Falls", "Shooting the rapids", "Heritage town", "Bangkero Festival", "Halo-halo"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pagsanjan",
+      "https://en.wikipedia.org/wiki/Pagsanjan_Falls",
+      "https://en.wikipedia.org/wiki/Pagsanjan_Arch",
+      "https://en.wikipedia.org/wiki/Pagsanjan_Church",
+      "https://lakbaypinas.com/?p=14490",
+      "https://en.wikivoyage.org/wiki/Pagsanjan",
+      "https://www.thevisualtraveler.net/2018/03/eating-my-way-through-pagsanjan-laguna.html",
+      "https://philstar.com/travel-and-tourism/2015/03/08/1431121/pagsanjan-sets-bangkero-fest",
+      "https://www.bworldonline.com/the-nation/2018/12/05/202980/pagsanjan-celebrates-350th-anniversary",
+      "https://journalnews.com.ph/pagsanjan-lagunas-bangkero-festival-2024-starts-today/",
+      "https://philstarlife.com/geeky/461171-lady-of-turumba-church",
+      "https://en.wikipedia.org/wiki/Kesong_puti"
+    ]
+  },
+  {
+    "psgc": "043420000",
+    "town": "Pakil",
+    "province": "Laguna",
+    "thin": false,
+    "lede": "Pakil is a lakeshore pilgrimage town in eastern Laguna, home to the image of Our Lady of Turumba and a feast of song and dance that returns seven times between Lent and Pentecost. A hilltop cross on Mount Ping-as gives one of the best views of Laguna de Bay.",
+    "summary": [
+      "St. Peter of Alcantara Church, finished in 1767, is the diocesan shrine of Our Lady of Sorrows of Turumba.",
+      "The original Turumba icon is a small oil painting that fishermen found in the lake in 1788; it is kept in a chapel on the second floor of the convent.",
+      "The Turumba Festival holds seven fiestas, called lupi, from the Friday before Palm Sunday to Pentecost, with processions, drums and dancing.",
+      "Mount Ping-as, about 500 m high, is climbed on a road and trail lined with the 14 Stations of the Cross, with a cross and view deck at the top.",
+      "During the feasts, look for birhen-birhenan, Turumba cookies shaped like the Virgin, sold outside the church."
+    ],
+    "why": "The Turumba is one of the oldest and most joyful devotions in Laguna, and visitors can join a procession on any of its seven feast days. On other days the church and the climb up Ping-as make a calm half-day by the lake.",
+    "when": "Come between March and June for the Turumba feasts, which follow the Easter calendar, or on the Sunday nearest September 15 for the feast of the image's finding. Climb Ping-as on a dry morning; the last Saturday of May brings a community climb with a Mass at the top.",
+    "where_to_base": "Pakil has few rooms, so stay in Pagsanjan or Santa Cruz and visit together with Paete next door.",
+    "who": "Pilgrims, festival lovers, light hikers and anyone touring the eastern lakeshore.",
+    "spots": [
+      {
+        "name": "St. Peter of Alcantara Church (Diocesan Shrine of Our Lady of Turumba)",
+        "type": "church",
+        "desc": "Pakil's stone church was begun in 1732, burned in 1739 and finished in 1767, with a bell tower added in 1777. Corinthian columns and a floral stone relief mark the facade, the white main retablo holds 14 saints beneath the Archangel Michael, and a Judicium Finale by the 19th-century Paete artist Jose Dans hangs inside. A historical marker was installed in 1988.",
+        "tip": "It faces the town plaza on the main road; on feast days come early to find space before the procession.",
+        "photo_query": "Pakil Church Laguna"
+      },
+      {
+        "name": "Shrine of the Turumba icon",
+        "type": "heritage",
+        "desc": "The original painting, about 9 by 11 inches, shows the Sorrowful Virgin with a dagger in her heart and is enshrined in a second-floor convent chapel with an ornate retablo carved with the Seven Sorrows. A statue modeled on it stands on the main altar, usually dressed in violet, and pilgrims receive tokens holding shreds of its old dresses.",
+        "tip": "Ask at the parish office how to reach the chapel, dress modestly and keep quiet if others are praying.",
+        "photo_query": "Our Lady of Turumba Pakil"
+      },
+      {
+        "name": "Mount Ping-as and the Holy Cross",
+        "type": "viewpoint",
+        "desc": "A hill of about 500 m behind town, topped by a concrete cross that replaced an old wooden one and a view deck over Pakil, its rice fields and Laguna de Bay, with Mount Tagapo, Mount Sembrano and the Jalajala peninsula beyond. The 14 Stations of the Cross line the road and trail, and a glass case near the top holds an image of the Virgin of Turumba.",
+        "tip": "The trail starts near the Paete-Pakil boundary close to the Pakil Cemetery, at a road marked 'Ahunan sa Mt. Ping-as'; accounts range from an easy family walk to a nearly three-hour climb with a steep, slippery start, so go early and wear good shoes.",
+        "photo_query": "Mount Ping-as Pakil cross"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Turumba cookies (birhen-birhenan)",
+        "desc": "Cookies shaped like the Virgin of Turumba, made slowly by hand as a kind of offering and sold during the Turumba feasts. Very few home bakers still make them, so they are not always available.",
+        "where": "Outside St. Peter of Alcantara Church on feast days"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Turumba Festival",
+        "when": "Seven feasts from the Friday before Palm Sunday to Pentecost (about March to June)",
+        "desc": "Each lupi honors one of the Seven Sorrows of Mary and ends with a Mass and a procession in which devotees sing 'Turumba sa Birhen', dance and shout to the drums. The name is traced to 'natumba sa laki ng tuwa', fell down in great joy."
+      },
+      {
+        "name": "Feast of the Finding of the Image",
+        "when": "Sunday nearest September 15",
+        "desc": "Marks the discovery of the icon in 1788; the original painting was canonically crowned on September 15, 2023."
+      },
+      {
+        "name": "Ahunan sa Ping-as",
+        "when": "Last Saturday of May",
+        "desc": "Townspeople climb Mount Ping-as for a Santacruzan and a Mass at the summit."
+      }
+    ],
+    "history": {
+      "heading": "The Virgin from the lake",
+      "body": "Franciscans reached the area in 1578, and Pakil was a visita of Paete before becoming its own town and parish in 1676. A music academy started by San Pedro Bautista in 1586 is remembered as the root of the town's brass band tradition. Under the Americans Pakil was merged with Pangil, and it was restored as a municipality in 1927.\n\nTradition says that in 1788 fishermen netted a small painting of the Sorrowful Virgin from Laguna de Bay. It grew too heavy to carry until the priest gathered the churchgoers, and the people who brought it to the church sang and danced so hard that they tumbled, the story behind the word turumba. The first turumba was held that September, and the dances are repeated every year.",
+      "source": "https://en.wikipedia.org/wiki/Our_Lady_of_Turumba"
+    },
+    "getting_there": {
+      "intro": "Pakil is about 106 km from Manila and 19 km from Santa Cruz, on the eastern shore of Laguna de Bay.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus to Santa Cruz, then jeepney",
+          "subtitle": "about 3 to 4 hours",
+          "detail": "Take a bus to Santa Cruz, then a jeepney bound for Siniloan, which runs along the lake through Lumban and Paete to Pakil."
+        },
+        {
+          "icon": "car",
+          "title": "By car via the Manila East Road or SLEX",
+          "subtitle": "about 2.5 to 3.5 hours",
+          "detail": "Drive through Rizal on the Manila East Road to Mabitac and Siniloan, then south along the lake to Pakil; or take SLEX to Calamba and go around through Santa Cruz."
+        }
+      ],
+      "footer": "The church and plaza sit on the main road; tricycles go to the start of the Ping-as trail."
+    },
+    "local_tip": "On a Turumba day, arrive before the afternoon Mass, pick a spot along the procession route, and buy Turumba cookies as soon as you see them, since the few makers sell out early.",
+    "faq": [
+      {
+        "question": "When is the Turumba Festival?",
+        "answer": "It has seven feasts, called lupi, from the Friday before Palm Sunday to Pentecost, so the dates move with Easter each year, roughly March to June."
+      },
+      {
+        "question": "What is the Turumba?",
+        "answer": "A devotion to Our Lady of Sorrows of Turumba, whose image fishermen found in Laguna de Bay in 1788. Devotees sing, dance and shout in procession, and the word is traced to 'natumba sa laki ng tuwa'."
+      },
+      {
+        "question": "How hard is the Mount Ping-as climb?",
+        "answer": "It is a hill of about 500 m with a road and trail lined with Stations of the Cross. Some find it easy, others say the start is steep and slippery, so go early and wear good shoes."
+      },
+      {
+        "question": "Where can I buy Turumba cookies?",
+        "answer": "Outside the church during the Turumba feasts. Very few people still make them, so they can run out."
+      }
+    ],
+    "tags": ["Turumba Festival", "Pilgrimage", "Heritage church", "Mount Ping-as", "Lake views"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pakil",
+      "https://en.wikipedia.org/wiki/Our_Lady_of_Turumba",
+      "https://en.wikipedia.org/wiki/Saint_Peter_of_Alcantara_Parish_Church_(Pakil)",
+      "https://philstarlife.com/geeky/461171-lady-of-turumba-church",
+      "https://www.backpackingphilippines.com/2013/03/trek-to-holy-cross-on-mt-ping-as-pakil.html",
+      "https://ofa.upd.edu.ph/?p=157281",
+      "https://plus.inquirer.net/?p=334905",
+      "https://www.beautyofthephilippines.com/?p=20952"
+    ]
+  }
+]
