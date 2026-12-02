@@ -1,0 +1,924 @@
+[
+  {
+    "psgc": "128001000",
+    "town": "Alabel",
+    "province": "Sarangani",
+    "thin": false,
+    "lede": "Alabel is the capital of Sarangani, at the head of Sarangani Bay right next to General Santos. Most visitors come for the provincial capitol and the MunaTo Festival in November. If you stay longer, there are public beaches at Ladol and Kawas and a long river trek to Atnayan Falls.",
+    "summary": [
+      "Alabel borders General Santos, about 30 minutes away by van, jeepney or tricycle.",
+      "The provincial capitol grounds host the MunaTo Festival every November, around the province's founding day on November 28.",
+      "Ladol Beach is a free public beach in Barangay Ladol where local families swim, picnic and play beach volleyball.",
+      "Atnayan Falls in the New Canaan area takes a full, hard day: a long truck ride, then a trek of up to four hours with many river crossings.",
+      "The town celebrates its own founding with the Kasadyaan Festival on September 10."
+    ],
+    "why": "Alabel is the seat of the province, and during MunaTo it is where Sarangani shows off Blaan, T'boli and Tagakaulo crafts at the capitol. Its bayside beaches are simple and close to General Santos, so they make an easy afternoon swim.",
+    "when": "Come in November for MunaTo and the provincial anniversary on November 28. For the beaches and the Atnayan trek, the drier months from about November to April are best. June and July are the wettest, and river crossings get risky after heavy rain.",
+    "where_to_base": "Most people sleep in General Santos and ride over, since the city has far more hotels and the trip takes about half an hour. Alabel also works as a stop on the bay road to Malapatan and Glan.",
+    "who": "Festival goers, families who want a simple public beach near General Santos, and fit hikers ready for a long river trek.",
+    "spots": [
+      {
+        "name": "Sarangani Provincial Capitol Complex",
+        "type": "landmark",
+        "desc": "The seat of the provincial government, a group of neoclassical buildings set in gardens. Kasfala Hall has hosted craft exhibits during MunaTo, and travel writers have noted a marine museum on the sea life of Sarangani Bay. The grounds are the main stage of the MunaTo Festival every November.",
+        "tip": "Visit in the last week of November to catch the MunaTo exhibits and performances. On other days, go during office hours to walk the grounds.",
+        "photo_query": "Sarangani Provincial Capitol Alabel"
+      },
+      {
+        "name": "Ladol Beach",
+        "type": "beach",
+        "desc": "A public beach in Barangay Ladol, once part of the poblacion, used by local families for swimming, picnics and beach volleyball. There is no entrance fee and cottages are for rent. Divers have found coral close to shore, inside the Sarangani Bay Protected Seascape.",
+        "tip": "Go on a weekday morning. Weekends and holidays draw big local crowds, and the beach set a town record for day visitors in 2019.",
+        "photo_query": "Ladol Beach Alabel Sarangani"
+      },
+      {
+        "name": "Kawas Beach (Half Moon Beach)",
+        "type": "beach",
+        "desc": "A bayside beach in Barangay Kawas, known locally as Half Moon Beach. It is one of the two beaches Alabel points visitors to, along with Ladol, and it mostly sees local day trippers.",
+        "tip": "Bring your own food and water, and hire a tricycle from the poblacion for the round trip.",
+        "photo_query": "Kawas Beach Alabel Sarangani"
+      },
+      {
+        "name": "Lake Beto",
+        "type": "lake",
+        "desc": "An inland lake in Barangay Spring that looks like a heart when seen from the air. In the 1980s it was a camping ground for school scouting trips and family outings. Residents now fish there for tilapia, catfish and milkfish, and the town plans to develop it for visitors.",
+        "tip": "Treat it as a short stop paired with Ladol Beach, since there are few facilities.",
+        "photo_query": "Lake Beto Alabel Sarangani"
+      },
+      {
+        "name": "Atnayan Falls",
+        "type": "waterfall",
+        "desc": "A waterfall in the New Canaan area of Barangay Pag-asa, with three smaller cascades along the trail. Getting there takes about two hours by truck from the poblacion to a drop-off called Star Apple, then a trek of three and a half to four hours that crosses the river about 23 times. Basyawan Falls, in the same area, is harder still.",
+        "tip": "Go only with a local guide arranged through the municipal tourism office or a hiking group, start at dawn, and cancel if heavy rain is forecast.",
+        "photo_query": "Atnayan Falls Alabel Sarangani"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Kasadyaan Festival",
+        "when": "September 10",
+        "desc": "Alabel's foundation day festival, first held on September 10, 2001. Kasadyaan means bliss, and the program gives thanks for the harvest and shows off local products and culture."
+      },
+      {
+        "name": "MunaTo Festival",
+        "when": "November, around November 28",
+        "desc": "The province's founding anniversary celebration, held at the capitol grounds. MunaTo means first people, and the festival honors Sarangani's indigenous groups with exhibits, crafts and performances."
+      },
+      {
+        "name": "Alabel Town Fiesta",
+        "when": "May 15",
+        "desc": "The feast of San Isidro Labrador, the town's patron saint."
+      }
+    ],
+    "history": {
+      "heading": "Named for two pioneer families",
+      "body": "Alabel takes its name from two families, the Alabas and the Beldads, who settled in the Buayan area in 1947. It became a barrio of Dadiangas, now General Santos, on September 17, 1956, and a municipality under Republic Act No. 6393 on September 10, 1971.\n\nWhen Republic Act No. 7228 created Sarangani Province on March 16, 1992, Alabel was named its capital. The provincial capitol now stands in the town, which is why the province's own anniversary festival, MunaTo, is held here every November.",
+      "source": "https://en.wikipedia.org/wiki/Alabel"
+    },
+    "getting_there": {
+      "intro": "Alabel is next door to General Santos, whose airport is the gateway to the province. The ride takes about 30 minutes.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van or jeepney from General Santos",
+          "subtitle": "about 30 minutes",
+          "detail": "Public vans and jeepneys run to Alabel, and vans for Malapatan and Glan from the KCC Mall terminal pass through on the bay road."
+        },
+        {
+          "icon": "car",
+          "title": "By taxi or car from General Santos",
+          "subtitle": "about 30 minutes",
+          "detail": "A taxi or rented car takes you straight to the capitol or the beaches and makes it easy to continue to Malapatan."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion and the beaches. Atnayan Falls needs a hired truck or habal-habal and a guide."
+    },
+    "local_tip": "For MunaTo, check the provincial government's announcements for the program first. Exhibits, trade fairs and shows are spread over several days at the capitol, and the best ones fill up in the evenings.",
+    "faq": [
+      {
+        "question": "How far is Alabel from General Santos?",
+        "answer": "About 30 minutes by van, jeepney or tricycle. The two share a border at the head of Sarangani Bay."
+      },
+      {
+        "question": "When is the MunaTo Festival?",
+        "answer": "Every November, built around the province's founding anniversary on November 28, at the provincial capitol grounds in Alabel."
+      },
+      {
+        "question": "Is there an entrance fee at Ladol Beach?",
+        "answer": "The town says Ladol Beach has no entrance fee, and cottages are for rent. It gets crowded with local families on weekends."
+      },
+      {
+        "question": "Can beginners hike to Atnayan Falls?",
+        "answer": "It is a hard trip: about two hours by truck and up to four hours on foot with many river crossings. Go with a guide and only if you are used to long hikes."
+      }
+    ],
+    "tags": ["Provincial capital", "MunaTo Festival", "Public beaches", "Waterfall trek"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alabel",
+      "https://alabel.gov.ph/tourism/",
+      "https://www.gmanetwork.com/news/lifestyle/travel/353639/four-hidden-hiking-sites-in-sarangani-province/story",
+      "https://outoftownblog.com/the-eight-knockout-punches-of-sarangani/",
+      "https://www.philstar.com/lifestyle/travel-and-tourism/2014/05/16/1323444/exploring-beauty-sarangani-its-beaches-and-beyond"
+    ]
+  },
+  {
+    "psgc": "128002000",
+    "town": "Glan",
+    "province": "Sarangani",
+    "thin": false,
+    "lede": "Glan is the oldest town in Sarangani, on the eastern shore of Sarangani Bay, and home of Gumasa, the long white-sand beach that hosts the province's summer festivals. Beyond the beach it has prewar ancestral houses in the poblacion and reefs newly opened to divers.",
+    "summary": [
+      "Gumasa Beach is about a mile of fine white sand lined with resorts, 10 to 15 minutes by tricycle from the Glan poblacion.",
+      "Vans from the KCC Mall terminal in General Santos reach Glan in about 1 to 1.5 hours.",
+      "April brings the Mahin beach festival and late May the Sarangani Bay Festival, both at Gumasa, so resorts fill up on those weekends.",
+      "The poblacion keeps a group of American-era and art deco houses, and the town is working to protect them.",
+      "Dives at Sumbang Point and Binuni Reef are booked through Sarangani Divers in General Santos."
+    ],
+    "why": "Gumasa is the best white-sand beach within easy reach of General Santos, and it is long enough to find an empty stretch on a weekday. Glan also rewards a slower look, with century-old houses built by the first Cebuano settlers and reefs the town opened to divers in 2021.",
+    "when": "The drier months from about November to April are best for the beach, and February is usually the driest. June and July bring the most rain. Book early for the Mahin festival in April and the Sarangani Bay Festival in late May, when Gumasa fills with partygoers.",
+    "where_to_base": "Stay at one of the Gumasa resorts to have the beach at your door, or in the poblacion near the van terminal. Several Gumasa resorts allow camping.",
+    "who": "Beach lovers, groups of friends and festival crowds, divers, and travelers curious about old houses and settler history.",
+    "spots": [
+      {
+        "name": "Gumasa Beach",
+        "type": "beach",
+        "desc": "About a mile of fine white sand in Barangay Gumasa, often compared to Boracay but far less built up, with coconut trees and a row of resorts behind it. Visitors swim, snorkel and camp here, and it is the main venue of the Mahin and Sarangani Bay festivals.",
+        "tip": "Each resort charges its own entrance and cottage fees, while the far end of the beach has no entrance fee. Weekdays are quiet enough to have long stretches to yourself.",
+        "photo_query": "Gumasa Beach Glan Sarangani"
+      },
+      {
+        "name": "Glan Ancestral Houses",
+        "type": "heritage",
+        "desc": "The poblacion has scores of American-era houses, several in art deco style, built by the families who settled the town from 1914. Among them is the Dr. Joe Ruiz residence, filled with antique furnishings and called a living museum by local writers. The NCCA counts Glan as a heritage town, and the town and homeowners have been drafting rules to conserve the houses.",
+        "tip": "Most are private homes, so view them from the street unless the owners or the municipal tourism office arrange a visit.",
+        "photo_query": "Glan Sarangani ancestral house"
+      },
+      {
+        "name": "Hacienda Don Juan",
+        "type": "heritage",
+        "desc": "A private farm ranch with a beachfront ancestral house-museum, a two-storey Spanish-style home almost a century old with eight verandas looking over the hacienda and the bay. It is one of the bayside places promoted under the town's culinary tourism program.",
+        "tip": "It is private property, so call ahead to ask about visits or meals before driving out.",
+        "photo_query": "Hacienda Don Juan Glan Sarangani"
+      },
+      {
+        "name": "Burias beaches",
+        "type": "beach",
+        "desc": "Barangay Burias, about 15 km past Gumasa, is drawing visitors who want quieter, secluded swimming spots away from the main beach. Small beach resorts there, such as Kingkim, allow camping.",
+        "tip": "Hire a tricycle or habal-habal from the poblacion for the round trip, since public transport this far out is scarce.",
+        "photo_query": "Burias Glan Sarangani beach"
+      },
+      {
+        "name": "Sumbang Point and Binuni Reef",
+        "type": "dive site",
+        "desc": "Two dive sites checked by dive professionals and opened during the town's 2021 dive tourism launch. Sumbang Point, near Belimac Beach Resort, has 16 hard coral genera and about 100 marine species, including hawksbill turtles, giant clams and nudibranchs. Binuni Reef reaches about 12 meters, with seagrass and hard corals, and Kapatan-Lago is a shore dive beside a sergeant fish farm.",
+        "tip": "Book through Sarangani Divers in General Santos, the accredited dive center that handles the paperwork for dives in Glan.",
+        "photo_query": "Glan Sarangani dive site coral"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Fresh buko and coconut desserts",
+        "desc": "Glan is the coconut capital of Sarangani, with about 90 percent of its land planted to coconut. Fresh buko is everywhere, and bayside restaurants serve buko halo-halo.",
+        "where": "Beach stalls at Gumasa and restaurants along the bay road"
+      },
+      {
+        "name": "Sarangani Bay tuna",
+        "desc": "Tuna and other seafood from Sarangani Bay are the specialty of Glan's clifftop and bayside restaurants.",
+        "where": "Bay road restaurants and Gumasa resorts"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Lubi-Lubi Festival",
+        "when": "October 8",
+        "desc": "Glan's founding anniversary festival, honoring the coconut, its main crop. The centerpiece is a street dance in costumes made of lubi, or coconut, with dances drawn from Moro and lumad traditions."
+      },
+      {
+        "name": "Mahin Festival",
+        "when": "April",
+        "desc": "A beach festival started in 2011 to open the summer season at Gumasa, with water sports, kite flying, boat races and concerts. Mahin is the Blaan word for beach."
+      },
+      {
+        "name": "Sarangani Bay Festival (SarBay)",
+        "when": "Late May",
+        "desc": "The province's biggest beach festival, held since 2006 around the provincial charter anniversary, with beach sports, concerts and a relay swim across the bay from Maasim to Glan."
+      }
+    ],
+    "history": {
+      "heading": "Colony No. 9 and the Carcar settlers",
+      "body": "Glan began as an agricultural colony. On October 8, 1914, a ship landed the first batch of settlers from Carcar, Cebu, and a second group followed in March 1915. One story says a survey party asked a Maguindanaon man the name of the place; his answer, galang, means sharpening, and the name stuck as Colony No. 9, Glan.\n\nGlan became a municipality under Executive Order No. 250 of President Elpidio Quirino in July 1949, which makes it the oldest town in today's Sarangani. Its people trace their roots to Maguindanaon, Tausug, Blaan, T'boli and Cebuano families, and to Indonesian settlers from North Sulawesi.",
+      "source": "https://en.wikipedia.org/wiki/Glan,_Sarangani"
+    },
+    "getting_there": {
+      "intro": "Glan is on the eastern side of Sarangani Bay, reached from General Santos by the coastal road through Alabel and Malapatan.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van from the KCC Mall terminal, General Santos",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Vans leave when full from the public terminal behind KCC Mall and end at the E. Alegado transport terminal in the poblacion. Last trips back leave in the late afternoon, around 4 pm."
+        },
+        {
+          "icon": "car",
+          "title": "By car or taxi from General Santos",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Driving lets you stop in Alabel and Malapatan on the bay road and reach Burias without waiting for rides."
+        }
+      ],
+      "footer": "Tricycles and habal-habal wait at the Glan terminal for the 10 to 15 minute ride to Gumasa. Arrange your return ride ahead, since few vehicles run out to the beach."
+    },
+    "local_tip": "Book a tricycle the day before for your trip back from Gumasa to the terminal, and aim to be at the terminal well before 4 pm, when the last vans to General Santos start leaving.",
+    "faq": [
+      {
+        "question": "How do I get to Gumasa Beach from General Santos?",
+        "answer": "Take a van from the KCC Mall public terminal to the Glan poblacion, about 1 to 1.5 hours, then a tricycle or habal-habal for 10 to 15 minutes to your resort."
+      },
+      {
+        "question": "When is the Sarangani Bay Festival?",
+        "answer": "Usually in late May at Gumasa, around the province's charter anniversary on May 19. The 2024 edition ran May 24 to 26."
+      },
+      {
+        "question": "Is there an entrance fee at Gumasa Beach?",
+        "answer": "Each resort charges its own entrance and cottage fees. The far end of the beach has no entrance fee, but bring your own shade and food."
+      },
+      {
+        "question": "Can I go diving in Glan?",
+        "answer": "Yes. Sumbang Point, Binuni Reef and Kapatan-Lago are open to divers, booked through Sarangani Divers in General Santos."
+      },
+      {
+        "question": "How many days should I spend in Glan?",
+        "answer": "One night at Gumasa covers the beach. Add a day for Burias, the old houses or a dive."
+      }
+    ],
+    "tags": ["White sand beach", "Gumasa", "Heritage houses", "Diving", "Beach festivals"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glan,_Sarangani",
+      "https://businessmirror.com.ph/2016/10/15/gorgeous-glan/",
+      "https://www.philstar.com/business/agriculture/2015/11/21/1524443/glan-celebrates-agricultural-bounty",
+      "https://transitpinas.com/gumasa-glan-sarangani-2023/",
+      "https://www.philippinebeaches.org/?p=6669",
+      "https://rpnradio.com/mindanao-beach-haven-is-now-a-dive-spot/",
+      "https://edgedavao.net/destinations/2011/05/sarangani-bay-festival-2011-biggest-beach-party-in-the-south",
+      "https://outoftownblog.com/the-eight-knockout-punches-of-sarangani/"
+    ]
+  },
+  {
+    "psgc": "128003000",
+    "town": "Kiamba",
+    "province": "Sarangani",
+    "thin": false,
+    "lede": "Kiamba is a west-coast town of Sarangani facing the Celebes Sea, about 98 km west of General Santos. It is known for Tuka Marine Park, a protected white-sand cove reached by boat, and for the waterfalls of Barangay Nalus, a short ride from the poblacion.",
+    "summary": [
+      "Tuka Marine Park has four protected coves, and only one is open to visitors; the Kiamba Tourism Office arranges the boat.",
+      "Nalus Falls and the twin Bocay-il Falls are about 10 minutes from the town center.",
+      "Mount Busa, the highest peak in Sarangani, is climbed from Kiamba over two days with T'boli hosts.",
+      "The Timpuyog Festival marks the town's founding every February 14.",
+      "Vans from General Santos take about 1.5 to 2 hours."
+    ],
+    "why": "Tuka is one of the quietest and cleanest beaches on Sarangani's coast, a cove backed by forested cliffs with corals close to shore. Add Nalus and Bocay-il and you get sea and waterfalls in one easy weekend.",
+    "when": "Go in the drier months, roughly November to April, when the sea is calmer for the boat to Tuka, since trips are canceled in rough weather. Rain can come in any month here, so leave a spare day in your plans.",
+    "where_to_base": "Spend a night at Tuka, where you can camp or rent a hut or room, or stay in the poblacion near Lourdes Park. Kiamba is also a good overnight stop between Maasim and Maitum.",
+    "who": "Snorkelers, couples after a quiet beach, waterfall chasers and experienced hikers eyeing Mount Busa.",
+    "spots": [
+      {
+        "name": "Tuka Marine Park",
+        "type": "beach",
+        "desc": "A protected marine sanctuary of four coves cut into the Kiamba coast, where fishing is banned and only one cove is open to the public. It has white sand, clear water and corals for snorkeling, with forested cliffs and no road access. You can camp or rent a hut, a fan room or an air-conditioned room, including rooms in the former beach house of Manny Pacquiao.",
+        "tip": "Book with the Kiamba Tourism Office ahead of time, take the boat from Lourdes Park, about 20 to 30 minutes, and bring a trash bag since nothing may be left on the beach.",
+        "photo_query": "Tuka Marine Park Kiamba Sarangani"
+      },
+      {
+        "name": "Nalus Falls",
+        "type": "waterfall",
+        "desc": "A waterfall in a patch of rainforest in Barangay Nalus, with granite boulders and pools for swimming. The provincial tourism office promotes it for scrambling and rappelling, and a landscaped private fishpond sits beside it.",
+        "tip": "It is about 10 minutes from the poblacion by tricycle. The owner collects a small visitor fee, and jumping from the top is at your own risk.",
+        "photo_query": "Nalus Falls Kiamba Sarangani"
+      },
+      {
+        "name": "Bocay-il Falls",
+        "type": "waterfall",
+        "desc": "Twin falls near Nalus whose T'boli name means clear water. A local legend tells of the siblings Linaw Gawan and Linaw Alida, who leapt into the two neighboring falls to stay together. The walk in crosses three narrow brooks.",
+        "tip": "Pair it with Nalus Falls in one morning and wear sandals you can get wet.",
+        "photo_query": "Bocay-il Falls Kiamba Sarangani"
+      },
+      {
+        "name": "Lourdes Park and Kiamba Baywalk",
+        "type": "park",
+        "desc": "A landscaped park near the town plaza and the jump-off for boats to Tuka. A bridge leads to the baywalk, where people gather for the sunset, and stalls sell isaw, chicharon, balut and barbecue.",
+        "tip": "Come back at dusk after a day at Tuka for street food and the sunset.",
+        "photo_query": "Kiamba Baywalk Lourdes Park Sarangani"
+      },
+      {
+        "name": "Mount Busa",
+        "type": "mountain",
+        "desc": "The highest mountain in Sarangani at a little over 2,000 meters, held sacred by the T'boli, who call it Bulul Tembob. One route starts from the T'boli village of Tulad, reached from Kiamba by habal-habal and a two-hour walk, followed by a long, steep forest trail with over 1,000 meters of gain to a forested summit.",
+        "tip": "Plan two days, get permission from the municipality and the Kiamba Tourism Office first, and hire T'boli guides in Tulad.",
+        "photo_query": "Mount Busa Kiamba Sarangani"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Timpuyog Festival",
+        "when": "February 14",
+        "desc": "Kiamba's week-long founding anniversary festival, ending on Valentine's Day. Timpuyog is an Ilocano word for unity, and the program has tribal shows, a carnival and the yearly Kiambayani awards for model residents."
+      }
+    ],
+    "history": {
+      "heading": "T'boli hills and Ilocano rice fields",
+      "body": "The T'boli were the first people of Kiamba's highlands, while Maguindanaon and Sangil communities, under the sultanates of Maguindanao and Buayan, held the coast. Ilocano families arrived from the 1920s under government homestead and resettlement programs, followed by Visayan settlers.\n\nExecutive Order No. 82 of 1947 merged the municipal districts of Kraan and Kling into the town of Kiamba, which marks its founding every February 14. The town was once much larger: Maitum was split off in 1959 and Maasim later, leaving Kiamba between the two on the Celebes Sea coast.",
+      "source": "https://en.wikipedia.org/wiki/Kiamba,_Sarangani"
+    },
+    "getting_there": {
+      "intro": "Kiamba lies about 98 km west of General Santos along the coastal highway through Maasim.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van from General Santos",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Vans bound for Kiamba and Maitum leave from terminals in the city and drop you in the poblacion."
+        },
+        {
+          "icon": "boat",
+          "title": "By boat from Lourdes Park to Tuka",
+          "subtitle": "about 20 to 30 minutes",
+          "detail": "The tourism office arranges a banca that holds up to about 15 people. Expect to get wet on the way."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion and Nalus, and habal-habal go up to the T'boli villages."
+    },
+    "local_tip": "Message the Kiamba Tourism Office through its official Facebook page a few days before going to Tuka. Non-residents need a booking, and the office can also arrange packed meals if you do not want to grill your own.",
+    "faq": [
+      {
+        "question": "Do I need to book Tuka Marine Park?",
+        "answer": "Yes. Visits are regulated, and the Kiamba Tourism Office arranges the boat from Lourdes Park, so contact it a few days ahead."
+      },
+      {
+        "question": "Can I stay overnight at Tuka?",
+        "answer": "Yes. You can pitch a tent or rent a hut or room at the cove, including rooms in the former Pacquiao beach house."
+      },
+      {
+        "question": "How far is Kiamba from General Santos?",
+        "answer": "About 98 km, or 1.5 to 2 hours by van along the coastal highway."
+      },
+      {
+        "question": "Can I climb Mount Busa?",
+        "answer": "Yes, with permission from the municipality and T'boli guides. Plan for two days from Kiamba by way of Tulad village."
+      },
+      {
+        "question": "Is Kiamba good for families?",
+        "answer": "Yes for Tuka and Nalus Falls, which are easy trips. Mount Busa is only for experienced hikers."
+      }
+    ],
+    "tags": ["Marine sanctuary", "Snorkeling", "Waterfalls", "Mount Busa", "T'boli culture"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kiamba,_Sarangani",
+      "https://www.philippinebeaches.org/quick-guide-tuka-marine-park-in-kiamba-sarangani/",
+      "https://www.gmanetwork.com/news/lifestyle/content/64916/sun-star-falling-in-love-with-kiamba/story",
+      "https://twomonkeystravelgroup.com/amazing-places-to-explore-in-kiamba-philippines/",
+      "https://www.pinoymountaineer.com/2016/02/hiking-matters-476-mt-busa-the-highest-mountain-in-saranggani.html",
+      "https://saranganiphotonews.blogspot.com/2010/02/town-culminates-festival-f-love-and.html"
+    ]
+  },
+  {
+    "psgc": "128004000",
+    "town": "Maasim",
+    "province": "Sarangani",
+    "thin": false,
+    "lede": "Maasim covers the western shore of Sarangani Bay where it meets the Celebes Sea, about 30 minutes from the General Santos airport. It is the province's base for diving and paragliding, and it keeps the Tampat shrine, an old burial mound of a Blaan and Maguindanaon navigator.",
+    "summary": [
+      "The Tinoto coast, including the Tinoto Wall off Lemlunay Resort, has the province's best-known dive sites.",
+      "The SAFI Ranch hill in Barangay Tinoto hosted the Paragliding Accuracy World Cup in 2015, with take-off about 950 feet above the bay.",
+      "Siniel Falls in Barangay Kamanga is the tallest waterfall in town, a 30-minute trek over big boulders.",
+      "Malagaring Rock Formation is a community eco-park of limestone cliffs with views of the bay.",
+      "The Kestebeng Festival runs in the third week of June, ending on the town's founding day, June 21."
+    ],
+    "why": "Maasim has coral walls minutes from shore, which is why divers base here, and its hills give some of the widest views over Sarangani Bay. It also holds one of the province's oldest sacred sites at Tampat.",
+    "when": "Dive and beach trips are best in the drier months, about November to April. Visit in mid to late June for Kestebeng, or in late May, when the Sarangani Bay Festival's swim across the bay starts from Tinoto.",
+    "where_to_base": "Divers stay at the dive resorts along the Tinoto coast. Everyone else can base in General Santos, which is close enough for day trips.",
+    "who": "Divers, paragliding fans, waterfall hikers and travelers interested in Blaan and Moro heritage.",
+    "spots": [
+      {
+        "name": "Tinoto Wall and the Maasim reefs",
+        "type": "dive site",
+        "desc": "A dive site just off Lemlunay Resort in Barangay Tinoto, with a coral wall and plenty of reef fish. Sigil Cove, home of the South Point dive spot, and other reefs along the Maasim coast make this the main diving area of the Sarangani Bay Protected Seascape.",
+        "tip": "Book dives through the resorts on the Tinoto coast. Non-divers can try helmet diving or kayaks at beach resorts such as Pacman.",
+        "photo_query": "Tinoto Wall Maasim Sarangani dive"
+      },
+      {
+        "name": "SAFI Ranch paragliding site",
+        "type": "viewpoint",
+        "desc": "A hilltop ranch of San Andres Fishing Industries in Sitio Seguil, Barangay Tinoto, about 950 feet above Sarangani Bay. Steady winds made it the venue of the 2014 International Paragliding Accuracy Championship and the first leg of the 2015 Paragliding Accuracy World Cup, with pilots aiming for a target on the landing field below.",
+        "tip": "It is private land, so check with the provincial tourism office whether flights for visitors are running before you go.",
+        "photo_query": "SAFI Ranch paragliding Maasim Sarangani"
+      },
+      {
+        "name": "Tampat Shrine (Toke'Alfo)",
+        "type": "heritage",
+        "desc": "A sacred burial site on the shore where the Celebes Sea meets Sarangani Bay, beside Sigil Cove. It is a mound of stones over three meters high, built up over the years by visitors laying rocks in tribute, and legend says the Blaan and Maguindanaon navigator Sultan Falalisan is buried there. Its keepers are a family of Blaan descent who practice Islam.",
+        "tip": "Call out to the caretakers at the gate off the highway and ask permission, dress modestly, and expect a rocky walk down to the shore.",
+        "photo_query": "Tampat Shrine Maasim Sarangani"
+      },
+      {
+        "name": "Siniel Falls",
+        "type": "waterfall",
+        "desc": "The tallest waterfall in Maasim, in Sitio Siniel, Barangay Kamanga, known for large boulders smoothed like marble by the water. From the highway it is about a 15-minute drive to the jump-off, then a 30-minute trek.",
+        "tip": "Expect rock hopping and steep sections; local hikers advise going with a guide and some hiking experience.",
+        "photo_query": "Siniel Falls Maasim Sarangani"
+      },
+      {
+        "name": "Malagaring Rock Formation",
+        "type": "viewpoint",
+        "desc": "A hilltop of tall limestone cliffs and greenery with views over Sarangani Bay. It is run as a community eco-park, and local guides lead eco tours that explain how the site is protected.",
+        "tip": "Go at sunrise or late afternoon for the best light, and take a habal-habal from the poblacion if you have no car.",
+        "photo_query": "Malagaring Rock Formation Maasim Sarangani"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Kestebeng Festival",
+        "when": "Third week of June, ending June 21",
+        "desc": "A week of thanksgiving that ends on Maasim's founding anniversary. Kestebeng is a T'boli and Blaan word for teamwork and unity, and the week shows off the town's products, culture and skills."
+      }
+    ],
+    "history": {
+      "heading": "A town created twice",
+      "body": "President Diosdado Macapagal first created Maasim on October 1, 1964, through Executive Order No. 113, from 20 barrios of Kiamba and two sitios of General Santos. The Supreme Court declared that order void in December 1965, and the town was created again by Republic Act No. 5866 on June 21, 1969, the date it still celebrates.\n\nLong before that, the coast belonged to Blaan and Moro communities linked to the Sultanate of Maguindanao, and the Tampat shrine beside Sigil Cove recalls the seafarers buried there. Maasim joined the new province of Sarangani in 1992.",
+      "source": "https://en.wikipedia.org/wiki/Maasim"
+    },
+    "getting_there": {
+      "intro": "Maasim begins just west of General Santos and runs along the coastal highway toward Kiamba. The resorts are about 30 minutes from the General Santos airport.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van from General Santos",
+          "subtitle": "about 30 minutes to 1 hour",
+          "detail": "Vans bound for Maasim, Kiamba and Maitum use the western highway; tell the driver your resort or barangay."
+        },
+        {
+          "icon": "car",
+          "title": "By car from General Santos",
+          "subtitle": "about 30 minutes",
+          "detail": "The easiest way to reach the resorts and trailheads, which sit off the highway, especially with dive gear."
+        }
+      ],
+      "footer": "Habal-habal and tricycles take you from the highway to the falls, the eco-park and the beach resorts."
+    },
+    "local_tip": "At Tampat, follow the caretakers' lead. Visitors walk around the stone mound and may add a stone as a sign of respect, and it is polite to wait at the gate until you are let in.",
+    "faq": [
+      {
+        "question": "Is Maasim good for diving?",
+        "answer": "Yes. The Tinoto coast has the province's best-known dive sites, including the Tinoto Wall, and the dive resorts there run trips."
+      },
+      {
+        "question": "Can I try paragliding in Maasim?",
+        "answer": "The SAFI Ranch hill is a known flying site that has hosted world cup events. Ask the provincial tourism office whether flights for visitors are available before going."
+      },
+      {
+        "question": "How long is the hike to Siniel Falls?",
+        "answer": "About 30 minutes on foot from the jump-off, which is a 15-minute drive from the highway. The trail has boulders and steep parts."
+      },
+      {
+        "question": "When is the Kestebeng Festival?",
+        "answer": "In the third week of June, ending on Maasim's founding anniversary on June 21."
+      }
+    ],
+    "tags": ["Diving", "Paragliding", "Waterfalls", "Blaan heritage", "Sarangani Bay"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maasim",
+      "https://edgedavao.net/destinations/2009/05/tokealfo-the-mysterious-shrine/",
+      "https://www.gmanetwork.com/news/lifestyle/travel/353639/four-hidden-hiking-sites-in-sarangani-province/story",
+      "https://www.mindanews.com/sports/2014/12/sarangani-bags-hosting-of-2015-paragliding-world-cup/",
+      "https://vismin.ph/2025/witness-the-majestic-malagaring-rock-formation-in-sarangani",
+      "https://outoftownblog.com/the-eight-knockout-punches-of-sarangani/",
+      "https://www.philstar.com/lifestyle/travel-and-tourism/2014/05/16/1323444/exploring-beauty-sarangani-its-beaches-and-beyond"
+    ]
+  },
+  {
+    "psgc": "128005000",
+    "town": "Maitum",
+    "province": "Sarangani",
+    "thin": false,
+    "lede": "Maitum is the westernmost town of Sarangani, about 107 km from General Santos, where villagers found the Maitum anthropomorphic burial jars in 1991. Today it is also known for bangsi, its dried flying fish, a cold whitewater tube ride on the Pangi River, and a sea turtle sanctuary.",
+    "summary": [
+      "Most of the original Maitum jars are in the National Museum in Manila; the town museum shows replicas and a model of the burial cave.",
+      "The Pangi River tube ride in New La Union covers about 1.6 to 2 km of cold water and rapids in roughly 30 minutes.",
+      "Bangsi, marinated and dried flying fish, is the town's signature product and has its own festival in late January.",
+      "Hawksbill, green and other sea turtles nest on the dark-sand shores, with a pawikan sanctuary in Old Poblacion since 2003.",
+      "Plan to stay a night; the drive from General Santos takes about 2 to 3 hours."
+    ],
+    "why": "Maitum is the source of one of the most important archaeological finds in the Philippines, and the tourism office can show you where the jars came from. It also packs river tubing, sea turtles, flying foxes and waterfalls into a small, quiet town.",
+    "when": "Come in the drier months, roughly November to April, when the river is safer for tubing and trails to the falls are less muddy. The Bangsi Festival is in the last week of January and the Binuyugan Festival in the fourth week of May.",
+    "where_to_base": "Stay in the poblacion, which has small inns and lodging houses. Maitum is too far from General Santos for a comfortable day trip.",
+    "who": "History and archaeology buffs, adventure travelers and families who want a quiet coastal town.",
+    "spots": [
+      {
+        "name": "Maitum Municipal Museum",
+        "type": "museum",
+        "desc": "A small museum at the municipal hall with replicas of the Maitum jars, whose covers are shaped like human heads, and a model of a burial cave. It also shows traditional costumes and musical instruments, and the tourism staff explain how the jars were found.",
+        "tip": "Start here and book the tourism office's day tour of the town's sites at the same time.",
+        "photo_query": "Maitum anthropomorphic jars museum Sarangani"
+      },
+      {
+        "name": "Ayub Cave, Pinol",
+        "type": "cave",
+        "desc": "The cave in Barangay Pinol where villagers searching for birds' nests found the burial jars in 1991, dated to roughly 5 BC to AD 370. The main burial cave is restricted because it still holds ancient remains and is sacred to the Maguindanaon, but guides can take visitors to a smaller burial cave nearby.",
+        "tip": "Go only with the tourism office and a local Maguindanaon guide, and leave every jar fragment and bone where it lies.",
+        "photo_query": "Ayub Cave Pinol Maitum Sarangani"
+      },
+      {
+        "name": "Pangi River Tubing",
+        "type": "river",
+        "desc": "A whitewater tube ride on the Pangi River in Barangay New La Union, about 1.6 to 2 km long and roughly 30 minutes on the water. The current is strong and the water cold, with boulders to steer around, and it is the province's signature adventure activity.",
+        "tip": "Ride with the local operators and their gear, and skip it after heavy rain upriver.",
+        "photo_query": "Pangi River tubing Maitum Sarangani"
+      },
+      {
+        "name": "Maitum Pawikan Sanctuary",
+        "type": "other",
+        "desc": "A sea turtle nesting site and hatchery in Barangay Old Poblacion, started in 2003 by the late mayor George Yabes. Hawksbill, green, olive ridley and loggerhead turtles nest on Maitum's dark-sand beaches, and thousands of hatchlings have been released to the sea.",
+        "tip": "Ask the tourism office whether a hatchling release is planned during your stay.",
+        "photo_query": "Maitum pawikan sanctuary Sarangani"
+      },
+      {
+        "name": "M'langen and Kamlayaman Falls",
+        "type": "waterfall",
+        "desc": "Waterfalls in Barangay Tuanadatu, the town's farthest village on the border with Palimbang and Lake Sebu, opened to visitors in 2018 together with Yama Cave. Visitors swim in the lagoons and picnic on the rocks.",
+        "tip": "There are no canteens, so pack food and water, and arrange a guide and habal-habal through the tourism office.",
+        "photo_query": "Mlangen Falls Tuanadatu Maitum"
+      },
+      {
+        "name": "Maitum flying fox roosts",
+        "type": "other",
+        "desc": "Colonies of large flying foxes, one of the world's biggest bat species, roost in Maitum's trees, and Pinol has a bat sanctuary. A 2010 report counted about 22,000 leaving at twilight near the town, and in 2026 environment officers documented 200 to 300 bats on each talisay tree they checked.",
+        "tip": "Watch at dusk when they fly out to feed, keep your distance and keep noise down; ask the tourism office where they are roosting.",
+        "photo_query": "flying foxes Maitum Sarangani"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Bangsi",
+        "desc": "Flying fish split in half, marinated and dried on nets, Maitum's main product and its best-known pasalubong. About a thousand households have depended on the catch.",
+        "where": "Dried fish sellers in the poblacion and the public market"
+      },
+      {
+        "name": "Rice and corn coffee",
+        "desc": "Roasted rice and corn brewed like coffee, a local drink sold as pasalubong along with herbal tea and coco sugar.",
+        "where": "Local food processors and pasalubong shops in the poblacion"
+      },
+      {
+        "name": "Tinagtag",
+        "desc": "A lacy Maguindanaon snack of rice-flour batter drizzled into hot oil in a net pattern, listed among Maitum's pasalubong with banana chips and rice cakes such as tupig and bibingka.",
+        "where": "Market stalls in the poblacion"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Bangsi Festival",
+        "when": "Last week of January",
+        "desc": "Honors the flying fish and the fishing families behind Maitum's best-known product."
+      },
+      {
+        "name": "Binuyugan Festival",
+        "when": "Fourth week of May",
+        "desc": "The town festival, with street dancing, an agro-trade fair, a tupa derby and the Miss Maitum search."
+      }
+    ],
+    "history": {
+      "heading": "Black stones and burial jars",
+      "body": "Local folklore traces the name to black stones in the Saub River, from the Visayan maitom, black; the stones are said to have darkened when a native princess and her lover eloped down the river. Maitum was carved out of 21 barrios of Kiamba and became a town under Republic Act No. 2189 in 1959.\n\nIn 1991, villagers in Barangay Pinol found Ayub Cave filled with earthenware burial jars with covers shaped like human heads. National Museum archaeologists dated them to roughly 5 BC to AD 370, in the Metal Age, and most now sit in the National Museum in Manila. More jars found in Sagel Cave in 2008 led to its declaration as a national historical site.",
+      "source": "https://en.wikipedia.org/wiki/Maitum"
+    },
+    "getting_there": {
+      "intro": "Maitum is the last Sarangani town on the western coastal highway, about 107 km from General Santos and next to Sultan Kudarat province.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van from General Santos",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Air-conditioned vans run along the highway through Maasim and Kiamba to the Maitum poblacion."
+        },
+        {
+          "icon": "car",
+          "title": "By car from General Santos",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "A car lets you stop at Maasim and Kiamba on the way and reach Pinol and New La Union easily."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion, and habal-habal reach Pinol, New La Union and Tuanadatu."
+    },
+    "local_tip": "Arrive the afternoon before and book the tourism office's day tour. It can link the museum, a burial cave, the tubing, the turtle sanctuary and the bats in one day, which is hard to arrange on your own.",
+    "faq": [
+      {
+        "question": "Where are the Maitum jars now?",
+        "answer": "Most are in the National Museum in Manila. The museum at Maitum's municipal hall has replicas and a model of the burial cave."
+      },
+      {
+        "question": "What is bangsi?",
+        "answer": "Flying fish split, marinated and dried, Maitum's signature product. Buy it in the poblacion as pasalubong."
+      },
+      {
+        "question": "Is the Pangi River tubing safe for beginners?",
+        "answer": "It is a strong, cold ride with rapids and boulders, so you need to be comfortable in water. Go with the local operators and skip it after heavy rain."
+      },
+      {
+        "question": "How long does it take to get to Maitum?",
+        "answer": "About 2 to 3 hours by van from General Santos, so plan to stay at least one night."
+      }
+    ],
+    "tags": ["Archaeology", "Maitum jars", "River tubing", "Sea turtles", "Bangsi"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maitum",
+      "https://edgedavao.net/destinations/2010/02/maitum-mindanaos-old-world/",
+      "https://trekero.blogspot.com/2012/09/maitum-hidden-gem-of-saranggani.html",
+      "https://www.gmanetwork.com/news/topstories/regions/995185/flying-foxes-maitum-sarangani/story",
+      "https://outoftownblog.com/the-eight-knockout-punches-of-sarangani/",
+      "https://www.philstar.com/lifestyle/travel-and-tourism/2014/05/16/1323444/exploring-beauty-sarangani-its-beaches-and-beyond"
+    ]
+  },
+  {
+    "psgc": "128006000",
+    "town": "Malapatan",
+    "province": "Sarangani",
+    "thin": true,
+    "lede": "Malapatan is a quiet farming and coconut town on the eastern shore of Sarangani Bay, between Alabel and Glan. Its draw is culture: Blaan igem mat weaving in Upper Lasang, home of national living treasure Estelita Bantilan, and the Pakaradyan Festival with its parade of decorated boats in June.",
+    "summary": [
+      "The town sits on the bay road between Alabel and Glan, so Glan-bound vans from General Santos pass through.",
+      "Sitio Upper Lasang in Barangay Sapu Masla has a mat weaving center set up with the NCCA for Blaan igem mats.",
+      "The Pakaradyan Festival around the June 21 foundation day features the Guinakit boat parade and tribal days.",
+      "There are few visitor facilities, so most people pair Malapatan with Gumasa Beach in Glan."
+    ],
+    "why": "Malapatan is where one of the country's finest mat weaving traditions is still taught, by a GAMABA awardee to young Blaan weavers. In June its festival brings Blaan, Maguindanaon and settler traditions together in one week.",
+    "when": "Go in June for Pakaradyan. Otherwise the drier months, about November to April, make the upland road to Upper Lasang easier.",
+    "where_to_base": "Most visitors stay at Gumasa in Glan or in General Santos and stop in Malapatan on the way.",
+    "who": "Travelers interested in weaving and indigenous culture, and festival goers.",
+    "spots": [
+      {
+        "name": "Upper Lasang igem weaving village",
+        "type": "heritage",
+        "desc": "A Blaan mountainside village in Sitio Upper Lasang, Barangay Sapu Masla, overlooking Sarangani Bay and home of Estelita Bantilan, named a Gawad sa Manlilikha ng Bayan awardee in 2016 for igem mat weaving. With the NCCA she set up a weaving center where young Blaan learn to weave mats from shredded, dried romblon leaves colored with natural dyes.",
+        "tip": "Arrange your visit through the municipal or provincial tourism office, since this is a working village, and buy directly from the weavers.",
+        "photo_query": "Estelita Bantilan igem mat Blaan Malapatan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Tinagtag",
+        "desc": "A lacy rice-flour snack fried in a net pattern, brought by the town's Maguindanaon families and served during Pakaradyan.",
+        "where": "Festival food stalls in the poblacion"
+      },
+      {
+        "name": "Tangigue steak",
+        "desc": "Thick slices of Spanish mackerel from Sarangani Bay, one of the dishes the town features at its festival.",
+        "where": "Carinderias and festival stalls in the poblacion"
+      },
+      {
+        "name": "Palapa",
+        "desc": "A spicy condiment of scallions, ginger, chili and toasted coconut from Muslim Mindanao cooking, served alongside rice and grilled fish during Pakaradyan."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Pakaradyan Festival",
+        "when": "Mid to late June, around June 21",
+        "desc": "A five-day festival for the town's foundation day; pakaradyan means festivities. It features the Guinakit, a parade of decorated boats recalling the arrival of Shariff Kabungsuan, a day for each tribe, and street dancing called Kadindang sa Lalan."
+      }
+    ],
+    "history": {
+      "heading": "The place of peppers",
+      "body": "Malapatan's name comes from two Blaan words, mala for pepper and fatan for place. The Blaan were the first people here, Maguindanaon families came later, and Christian settlers arrived during the land settlement years. The Blaan are still a large share of the town today.\n\nThe town marks its founding every June 21 and counts its years from 1969. It was part of South Cotabato until Sarangani became a province in 1992, and its Guinakit boat parade recalls Shariff Kabungsuan, who founded the Sultanate of Maguindanao in the 16th century.",
+      "source": "https://saranganitoday.blogspot.com/2014/06/malapatan-rich-tapestry-of-colors.html"
+    },
+    "getting_there": {
+      "intro": "Malapatan is on the coastal road along the eastern side of Sarangani Bay, past Alabel on the way to Glan.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van from the KCC Mall terminal, General Santos",
+          "subtitle": "under 1 hour",
+          "detail": "Glan-bound vans pass through the Malapatan poblacion; tell the driver where to drop you."
+        }
+      ],
+      "footer": "Habal-habal are the way up to upland villages such as Upper Lasang."
+    },
+    "local_tip": "The young weavers start on placemats, which make a light, easy souvenir. A full igem mat takes a master weaver a month or more, so do not expect one to be ready on the day.",
+    "faq": [
+      {
+        "question": "What is Malapatan known for?",
+        "answer": "Blaan igem mat weaving, led by GAMABA awardee Estelita Bantilan in Upper Lasang, and the Pakaradyan Festival in June."
+      },
+      {
+        "question": "When is the Pakaradyan Festival?",
+        "answer": "In June, around the town's foundation day on June 21. It runs about five days."
+      },
+      {
+        "question": "Is Malapatan worth a stop on the way to Glan?",
+        "answer": "Yes if you care about weaving or come in June. Otherwise it is a short stop on the road to Gumasa Beach."
+      }
+    ],
+    "tags": ["Blaan weaving", "Igem mats", "Pakaradyan Festival", "Culture"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Malapatan",
+      "https://mindanews.com/feature/2023/12/elderly-blaan-traditional-weavers-race-against-time-to-preserve-tradition/",
+      "https://en.wikipedia.org/wiki/Estelita_Bantilan",
+      "https://saranganitoday.blogspot.com/2014/06/malapatan-rich-tapestry-of-colors.html",
+      "https://outoftownblog.com/the-eight-knockout-punches-of-sarangani/"
+    ]
+  },
+  {
+    "psgc": "128007000",
+    "town": "Malungon",
+    "province": "Sarangani",
+    "thin": false,
+    "lede": "Malungon is Sarangani's only landlocked town, an upland of farms and Blaan and Tagakaulo villages on the highway between General Santos and Davao. Visitors come for the view deck at Kalon Barak Skyline Ridge and for the Lamlifew Village Museum, where Blaan women keep tabih weaving alive.",
+    "summary": [
+      "Kalon Barak Skyline Ridge looks over Sarangani Bay, Mount Matutum and, on clear days, Mount Apo, with huts and campsites for overnight stays.",
+      "The Lamlifew Village Museum in Barangay Datal Tampal, launched in 2007, is run by the Lamlifew Tribal Women's Association.",
+      "From General Santos, vans or Davao-bound buses reach Malungon in about 45 minutes to 1 hour; habal-habal do the last leg.",
+      "Pink tabebuia trees along the national highway in Nagpan draw photographers when they bloom.",
+      "The S'lang Festival is held in July for the town's founding anniversary."
+    ],
+    "why": "Malungon is the cool upland side of Sarangani, with sunrise views over the bay and a chance to meet Blaan and Tagakaulo communities in their own villages. It is also an easy detour on the drive between General Santos and Davao.",
+    "when": "The dry season gives the clearest views from Kalon Barak, and nights up there are cool and windy. Malungon gets less rain than the coast, though trails turn muddy after heavy downpours.",
+    "where_to_base": "Stay a night at Kalon Barak, which has huts, rooms and campsites, to catch the sunrise. Otherwise base in General Santos, about an hour away.",
+    "who": "Campers, sunrise chasers, and travelers interested in Blaan and Tagakaulo culture.",
+    "spots": [
+      {
+        "name": "Kalon Barak Skyline Ridge",
+        "type": "viewpoint",
+        "desc": "An eco-cultural park on a ridge about 2,677 feet up, with a 360-degree view deck over Sarangani Bay, Mount Matutum, Mount Parker and, on clear days, Mount Apo and the Davao Gulf. It has campsites under pine trees, bahay kubo huts and rooms, and vendors sell local coffee, tablea and herbal teas.",
+        "tip": "Take a habal-habal from the Malungon terminal, about 15 to 20 minutes, and stay the night for the sunrise above the clouds.",
+        "photo_query": "Kalon Barak Skyline Ridge Malungon Sarangani"
+      },
+      {
+        "name": "Lamlifew Village Museum",
+        "type": "museum",
+        "desc": "A Blaan village museum in Barangay Datal Tampal run by the Lamlifew Tribal Women's Association, launched in 2007 as the first village museum of its kind in the country. The gumusek, built like a Blaan house, holds handwoven clothing, musical instruments and household tools, and in the gumabal weaving room the Blaan School of Living Traditions weaves mabal tabih, the Blaan abaca cloth.",
+        "tip": "Arrange your visit ahead with the association or the tourism office. The motorbike ride from the Malungon terminal takes about 30 to 45 minutes depending on the road.",
+        "photo_query": "Lamlifew Village Museum Malungon Sarangani"
+      },
+      {
+        "name": "Pink tabebuia trees of Nagpan",
+        "type": "landmark",
+        "desc": "A row of pink tabebuia trees along the national highway in Nagpan, often compared to Japan's cherry blossoms when in flower. Travelers stop at the roadside to photograph them during the blooming weeks.",
+        "tip": "Blooms have been reported in March and May, so check local pages before making the drive, and stay well off the highway when taking photos.",
+        "photo_query": "pink tabebuia Nagpan Malungon"
+      },
+      {
+        "name": "Tagakaulo School of Living Traditions",
+        "type": "museum",
+        "desc": "A village museum in Barangay Upper Lumabat opened by the Tagakaulo community, who live almost entirely in Malungon within Sarangani. It is one of the few places to learn about this group's crafts and customs.",
+        "tip": "Coordinate with the municipal tourism office first, since it is a community site rather than a regular museum.",
+        "photo_query": "Tagakaulo Upper Lumabat Malungon"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Blaan black rice",
+        "desc": "Organically grown upland black rice from Lamlifew, one of the community's best-known products.",
+        "where": "Lamlifew Village Museum"
+      },
+      {
+        "name": "Upland coffee and tablea",
+        "desc": "Coffee and cacao grown by Blaan and Tagakaulo farmers in Malungon's hills, sold as ground coffee and tablea.",
+        "where": "Vendors at Kalon Barak Skyline Ridge"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "S'lang Festival",
+        "when": "July",
+        "desc": "A week-long festival for the town's foundation anniversary, based on the old practice of barter trading among the Blaan, Kalagan and Tagakaulo, with an agro-trade fair, sports and the Mutya ng Malungon pageant."
+      }
+    ],
+    "history": {
+      "heading": "Ancestral land of the Blaan and Tagakaulo",
+      "body": "Malungon is the ancestral domain of the Blaan and Tagakaulo peoples, and the Tagakaulo of Sarangani live almost entirely within its borders. The area was once part of General Santos and became a municipality of South Cotabato under Republic Act No. 5522 in 1969.\n\nIt became one of the seven towns of Sarangani in 1992. A modern highway now links it to General Santos and Davao, and community sites such as Lamlifew and Kalon Barak have put its uplands on the provincial tourism map.",
+      "source": "https://en.wikipedia.org/wiki/Malungon"
+    },
+    "getting_there": {
+      "intro": "Malungon sits on the national highway between General Santos and Davao, north of Alabel.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van or bus from General Santos",
+          "subtitle": "about 45 minutes to 1 hour",
+          "detail": "Vans leave from the KCC Mall terminal and Davao-bound buses from the Bulaong terminal; get off at the Malungon terminal."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Davao City",
+          "subtitle": "about 2.5 to 3 hours",
+          "detail": "General Santos-bound buses from the Ecoland terminal stop at Malungon."
+        }
+      ],
+      "footer": "Habal-habal from the Malungon terminal go to Kalon Barak and the upland villages."
+    },
+    "local_tip": "Pack a jacket and a rain layer for Kalon Barak. The ridge gets cold and windy at night and the weather turns quickly, even in the dry months.",
+    "faq": [
+      {
+        "question": "How do I get to Kalon Barak Skyline Ridge?",
+        "answer": "Ride a van or Davao-bound bus from General Santos to the Malungon terminal, then a habal-habal for 15 to 20 minutes up to the ridge."
+      },
+      {
+        "question": "Can I camp at Kalon Barak?",
+        "answer": "Yes. There are campsites under the pines as well as huts and rooms."
+      },
+      {
+        "question": "What is the Lamlifew Village Museum?",
+        "answer": "A Blaan community museum in Datal Tampal, run by local women, showing traditional clothing, instruments and tabih weaving."
+      },
+      {
+        "question": "When do the pink trees in Malungon bloom?",
+        "answer": "They have been photographed in bloom in March and May along the highway in Nagpan. Check local pages before going."
+      }
+    ],
+    "tags": ["Mountain views", "Camping", "Blaan weaving", "Tagakaulo culture", "Farm tourism"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Malungon",
+      "https://businessmirror.com.ph/2019/08/25/lets-unveil-malungons-golden-surprises/",
+      "https://businessmirror.com.ph/2019/09/15/blaan-tribal-museum-gets-csr-award/",
+      "https://ahroundph.com/blog/2023/05/17/kalon-barak-skyline-ridge/",
+      "https://mindanews.com/photo-of-the-day/2024/05/blooming/",
+      "https://malungon.blogspot.com/2011/07/malungon-celebrates-star-studded-slang.html"
+    ]
+  },
+  {
+    "type": "province",
+    "province": "Sarangani",
+    "lede": "Sarangani wraps around Sarangani Bay at the southern tip of Mindanao, with General Santos City in the middle and seven towns along 230 km of coast and upland. Travelers come for the white sand of Gumasa, the reefs and paragliding hills of Maasim, Tuka cove in Kiamba, the Maitum jars and the cool ridges of Malungon.",
+    "summary": [
+      "Fly into General Santos, then take vans east to Malungon, Alabel, Malapatan and Glan, or west to Maasim, Kiamba and Maitum.",
+      "Give it 4 to 5 days to see both sides of the bay; 2 days covers Gumasa Beach and one other town.",
+      "Gumasa Beach in Glan hosts the Mahin festival in April and the Sarangani Bay Festival in late May; MunaTo at the capitol in Alabel marks the province's founding in November.",
+      "Falls you can reach include Nalus and Bocay-il in Kiamba, Siniel in Maasim, Atnayan in Alabel and M'langen in Maitum.",
+      "Blaan, T'boli, Tagakaulo and Maguindanaon communities live here, and their weaving is a highlight of any visit."
+    ],
+    "why": "Sarangani gives you beach, reef, waterfalls, mountains and living indigenous crafts within a few hours of one airport. The bay is a protected seascape where tuna, dolphins, whales and sea turtles live, and its coast is still lightly developed.",
+    "when": "The drier months from about November to April are best; February tends to be the driest month on the coast and June to July the wettest. Late May (Sarangani Bay Festival) and late November (MunaTo) are the liveliest times, and Gumasa resorts fill up on April and May weekends.",
+    "where_to_base": "General Santos is the easiest base for day trips to Malungon, Alabel, Malapatan and Maasim. Spend a night at Gumasa in Glan for the beach and a night in Kiamba or Maitum for the far west, which is 2 to 3 hours from the city.",
+    "who": "Beach and dive travelers, hikers, festival goers and anyone interested in Mindanao's indigenous cultures.",
+    "history": {
+      "heading": "A province born in 1992",
+      "body": "Sarangani was the third district of South Cotabato until Republic Act No. 7228 made it a province on March 16, 1992. Voters ratified it in a plebiscite on May 19, 1992, a date the Sarangani Bay Festival still marks, and the first provincial officials took office on November 28, which is why MunaTo falls in November. Alabel became the capital.\n\nBefore American rule the coast came under the Sultanate of Buayan, while the Blaan, T'boli and Tagakaulo held the uplands. Far older are the Maitum jars, earthenware burial jars with human faces found in a Maitum cave in 1991 and dated to about 5 BC to AD 370, now kept at the National Museum.",
+      "source": "https://en.wikipedia.org/wiki/Sarangani"
+    },
+    "getting_there": {
+      "intro": "General Santos City, in the middle of the province, has the nearest airport and the main bus and van terminals.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "By air to General Santos",
+          "subtitle": "about 2 hours from Manila",
+          "detail": "General Santos International Airport has direct flights from Manila and Cebu. Taxis are the easiest way into the city or straight to Maasim."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Davao City",
+          "subtitle": "about 3 to 4 hours to General Santos",
+          "detail": "Buses from the Ecoland terminal pass Malungon, about 2.5 to 3 hours out, before reaching General Santos."
+        },
+        {
+          "icon": "bus",
+          "title": "By van to the towns",
+          "subtitle": "30 minutes to 3 hours",
+          "detail": "Vans from the KCC Mall terminal serve Malungon, Alabel, Malapatan and Glan, while vans for Maasim, Kiamba and Maitum run west along the coastal highway."
+        }
+      ],
+      "footer": "In each town, tricycles and habal-habal cover the last leg to beaches, falls and villages. Public transport thins out by late afternoon, so start back early or hire a car with a driver."
+    },
+    "local_tip": "Split the trip by side of the bay: one run through Malungon, Alabel and Malapatan ending at Gumasa, and a separate run west through Maasim to Kiamba and Maitum. Going from Glan to Maitum means doubling back through General Santos.",
+    "faq": [
+      {
+        "question": "How many days do I need for Sarangani?",
+        "answer": "Four to five days lets you see both sides of the bay. With two days, pick Gumasa Beach plus Maasim or Kiamba."
+      },
+      {
+        "question": "Where should I base myself in Sarangani?",
+        "answer": "General Santos for day trips, Gumasa in Glan for the beach, and Kiamba or Maitum for the west coast."
+      },
+      {
+        "question": "When is the Sarangani Bay Festival?",
+        "answer": "Usually in late May at Gumasa Beach in Glan, around the province's charter anniversary on May 19."
+      },
+      {
+        "question": "Is Sarangani safe to visit?",
+        "answer": "The beach towns and main highways see regular visitors. For upland hikes, register with the municipal tourism office and go with a local guide."
+      },
+      {
+        "question": "What should I buy in Sarangani?",
+        "answer": "Bangsi dried flying fish from Maitum, Blaan woven mats and tabih cloth, and upland coffee from Malungon."
+      }
+    ],
+    "tags": ["Beaches", "Diving", "Indigenous culture", "Waterfalls", "Festivals", "Sarangani Bay"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sarangani",
+      "https://www.philstar.com/lifestyle/travel-and-tourism/2014/05/16/1323444/exploring-beauty-sarangani-its-beaches-and-beyond",
+      "https://outoftownblog.com/the-eight-knockout-punches-of-sarangani/",
+      "https://edgedavao.net/destinations/2011/05/sarangani-bay-festival-2011-biggest-beach-party-in-the-south",
+      "https://rpnradio.com/mindanao-beach-haven-is-now-a-dive-spot/"
+    ]
+  }
+]
