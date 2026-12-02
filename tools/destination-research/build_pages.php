@@ -13,6 +13,14 @@
  *   php tools/destination-research/build_pages.php <data.json> [more.json ...] --apply
  */
 require __DIR__ . '/../../vendor/autoload.php';
+// rg_seo_pages.subtitle is varchar(400): a longer lede is cut at its last full sentence (the page still shows it all)
+$fitSubtitle = function (string $s): string {
+    $s = trim($s);
+    if (mb_strlen($s) <= 400) return $s;
+    $cut = mb_substr($s, 0, 400);
+    $end = max(mb_strrpos($cut, '. ') ?: 0, mb_strrpos($cut, '? ') ?: 0);
+    return $end > 120 ? mb_substr($cut, 0, $end + 1) : rtrim(mb_substr($s, 0, 397)) . '...';
+};
 $app = require __DIR__ . '/../../bootstrap/app.php';
 $app->make(Illuminate\Contracts\Console\Kernel::class)->bootstrap();
 
@@ -149,7 +157,7 @@ foreach ($files as $file) {
         $built[] = "$place -> /$slug ($withPhoto/" . count($spots) . ' spot photos, ' . count($blocks) . ' blocks)';
         if (!$apply) continue;
 
-        DB::transaction(function () use ($phrase, $slug, $cl, $h1, $metaTitle, $metaDesc, $t, $faq, $blocks, $enc, $authorId, $spots, $town, $prov, $display) {
+        DB::transaction(function () use ($phrase, $slug, $cl, $h1, $metaTitle, $metaDesc, $t, $faq, $blocks, $enc, $authorId, $spots, $town, $prov, $display, $fitSubtitle) {
             $kw = DB::table('rg_keywords')->where('slug', $slug)->first();
             if ($kw && ($kw->notes ?? '') !== 'town-research') throw new RuntimeException("$slug exists and was not made by this tool");
             $kwId = $kw ? $kw->id : DB::table('rg_keywords')->insertGetId([
@@ -159,7 +167,7 @@ foreach ($files as $file) {
             ]);
             $pageRow = [
                 'keyword_id' => $kwId, 'author_id' => $authorId($cl), 'slug' => $slug, 'title' => $h1, 'meta_title' => $metaTitle, 'meta_description' => $metaDesc,
-                'h1' => $h1, 'subtitle' => $t['lede'], 'tldr' => implode("\n", array_map(fn ($b) => '* ' . rtrim(trim($b), '.') . '.', $t['summary'] ?? [])),
+                'h1' => $h1, 'subtitle' => $fitSubtitle($t['lede']), 'tldr' => implode("\n", array_map(fn ($b) => '* ' . rtrim(trim($b), '.') . '.', $t['summary'] ?? [])),
                 'wwww_json' => $enc(['why' => $t['why'] ?? '', 'when' => $t['when'] ?? '', 'where' => $t['where_to_base'] ?? '', 'whom' => $t['who'] ?? '']),
                 'faq_json' => $enc($faq), 'is_published' => 1, 'is_primary' => 1, 'updated_at' => now(),
             ];

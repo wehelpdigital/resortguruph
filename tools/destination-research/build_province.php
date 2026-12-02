@@ -9,6 +9,14 @@
  *   php tools/destination-research/build_province.php <data.json> [more.json ...] [--apply]
  */
 require __DIR__ . '/../../vendor/autoload.php';
+// rg_seo_pages.subtitle is varchar(400): a longer lede is cut at its last full sentence (the page still shows it all)
+$fitSubtitle = function (string $s): string {
+    $s = trim($s);
+    if (mb_strlen($s) <= 400) return $s;
+    $cut = mb_substr($s, 0, 400);
+    $end = max(mb_strrpos($cut, '. ') ?: 0, mb_strrpos($cut, '? ') ?: 0);
+    return $end > 120 ? mb_substr($cut, 0, $end + 1) : rtrim(mb_substr($s, 0, 397)) . '...';
+};
 $app = require __DIR__ . '/../../bootstrap/app.php';
 $app->make(Illuminate\Contracts\Console\Kernel::class)->bootstrap();
 
@@ -172,14 +180,14 @@ foreach (array_keys($wanted) as $prov) {
     $metaDesc = $clip('Where to go in ' . $prov . ': ' . implode(', ', array_slice(array_column($spots, 'name'), 0, 3)) . ', plus a guide to every town, local food and festivals.', 156);
     $report[] = "$prov -> /$slug (" . count($spots) . ' spots, ' . count($townPages) . ' town guides, ' . count($blocks) . ' blocks)';
     if (!$apply) continue;
-    DB::transaction(function () use ($existing, $slug, $prov, $cl, $h1, $metaTitle, $metaDesc, $ov, $faq, $blocks, $enc, $aname) {
+    DB::transaction(function () use ($existing, $slug, $prov, $cl, $h1, $metaTitle, $metaDesc, $ov, $faq, $blocks, $enc, $aname, $fitSubtitle) {
         $kwId = $existing ? $existing->id : DB::table('rg_keywords')->insertGetId([
             'phrase' => 'tourist spots in ' . strtolower($prov), 'slug' => $slug, 'search_volume_monthly' => 0, 'keyword_difficulty' => 0, 'cluster_tag' => $cl,
             'category' => 'resort', 'intent' => 'informational', 'notes' => 'town-research', 'status' => 'active', 'listing_capacity_top' => 10, 'base_price_gp' => 100,
             'created_at' => now(), 'updated_at' => now(),
         ]);
         $row = ['keyword_id' => $kwId, 'author_id' => DB::table('rg_authors')->where('name', $aname)->value('id'), 'slug' => $slug, 'title' => $h1, 'meta_title' => $metaTitle,
-            'meta_description' => $metaDesc, 'h1' => $h1, 'subtitle' => $ov['lede'], 'tldr' => implode("\n", array_map(fn ($b) => '* ' . rtrim(trim($b), '.') . '.', $ov['summary'] ?? [])),
+            'meta_description' => $metaDesc, 'h1' => $h1, 'subtitle' => $fitSubtitle($ov['lede']), 'tldr' => implode("\n", array_map(fn ($b) => '* ' . rtrim(trim($b), '.') . '.', $ov['summary'] ?? [])),
             'wwww_json' => $enc(['why' => $ov['why'] ?? '', 'when' => $ov['when'] ?? '', 'where' => $ov['where_to_base'] ?? '', 'whom' => $ov['who'] ?? '']),
             'faq_json' => $enc($faq), 'is_published' => 1, 'is_primary' => 1, 'updated_at' => now()];
         $page = DB::table('rg_seo_pages')->where('slug', $slug)->first();
