@@ -81,7 +81,7 @@ class TripRecommender
      */
     public function candidates(string $prov): array
     {
-        return Cache::remember('trip_cands_v3_' . md5($prov), 600, fn () => $this->buildCandidates($prov));
+        return Cache::remember('trip_cands_v4_' . md5($prov), 600, fn () => $this->buildCandidates($prov));
     }
 
     private function buildCandidates(string $prov): array
@@ -128,8 +128,13 @@ class TripRecommender
             $t = $this->geo->town($prov, $f['town']);
             $photo = GuideHtml::subjectPhoto('food', $f['n'], $f['town']);
             $photo = ($photo !== '' && GuideHtml::usable($photo)) ? $photo : '';
-            // where to buy or eat it: a stop of its own on a food trip (with or without a photo)
-            if ($t && trim((string) ($f['w'] ?? '')) !== '') {
+            // the planner shows a picture of every dish: a checked photo of the dish itself when the local one is missing
+            if ($photo === '') {
+                $dish = GuideHtml::subjectPhoto('dish', $f['n']);
+                $photo = ($dish !== '' && GuideHtml::usable($dish)) ? $dish : '';
+            }
+            // where to buy or eat it: a stop of its own on a food trip (only with a photo, like every card)
+            if ($t && $photo !== '' && trim((string) ($f['w'] ?? '')) !== '') {
                 $out[] = [
                     'key' => 'g' . substr(md5($prov . '|' . $f['n']), 0, 10), 'kind' => 'eat', 'title' => $f['n'], 'place' => $t['n'], 'province' => $prov,
                     'type' => 'food', 'visit' => TravelGeo::visit('food'), 'tags' => ['food'], 'll' => $t['ll'], 'i' => $t['i'], 'town' => $t['k'],
