@@ -30,8 +30,9 @@ class KeywordPageController extends Controller
         if (!$page->is_published) abort(404);
         $keyword = RgKeyword::find($page->keyword_id);
         if (!$keyword) abort(404);
-        // Local only: ?preview_listings=1 also shows expired listings, so the
-        // listings design can be checked without editing listing data.
+        // Local only: ?preview_listings=1 also shows expired listings and the
+        // seeded sample properties, so the listings design can be checked
+        // without editing listing data.
         $previewListings = app()->isLocal() && $request->boolean('preview_listings');
 
         $listingsPerPage = (int) RgSetting::get('listings_per_page_default', 10);
@@ -44,7 +45,7 @@ class KeywordPageController extends Controller
                 $q->whereNull('expires_at')->orWhere('expires_at', '>', now());
             })
             ->with(['resort' => fn($q) => $q->where('status', 'published')])
-            ->whereHas('resort', fn ($q) => $q->where('status', 'published')->real())
+            ->whereHas('resort', fn ($q) => $previewListings ? $q->where('status', 'published') : $q->where('status', 'published')->real())
             ->orderByDesc('bid_gp')
             ->orderBy('last_bid_at')
             ->paginate($listingsPerPage)
