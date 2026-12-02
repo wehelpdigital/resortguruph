@@ -382,7 +382,7 @@
         var tag = o.night ? short(o.extra) + ' one way' : (o.extra <= 12 ? 'on the way' : '+' + short(o.extra) + (sea ? ' by boat' : ' travel'));
         return '<article class="tw-card" data-key="' + esc(c.key) + '" style="--i:' + n + '">'
             + (dim ? '' : '<button type="button" class="tw-card__hit" data-go="' + esc(c.key) + '" aria-label="Add ' + esc(c.title) + ' to Day ' + (R.d + 1) + '"></button>')
-            + '<div class="tw-card__img tw-tone--' + typeOf(c)[1] + '">' + (c.image ? '<img src="' + esc(c.image) + '" alt="" loading="lazy">' : typeIcon(c, 'tw-card__ph')) + typeBadge(c)
+            + '<div class="tw-card__img tw-tone--' + typeOf(c)[1] + '">' + (c.image ? '<img src="' + esc(c.image) + '" alt="" loading="lazy">' : typeIcon(c, 'tw-card__ph')) + typeBadge(c) + (c.credit ? '<span class="tw-card__credit" title="' + esc(c.credit) + '">' + esc(c.credit.replace(/^Photo:\s*/, '')) + '</span>' : '')
             + '<span class="tw-card__from">' + how + esc(tag) + '</span></div>'
             + '<span class="tw-card__add" aria-hidden="true">' + ICON.plus + '</span>'
             + '<div class="tw-card__body"><h4>' + esc(c.title) + '</h4><p class="tw-card__place">' + esc(c.place) + ' · ' + (c.place === R.night.n ? 'in town' : (o.from[0] <= 15 ? 'near ' + esc(R.night.n) : short(o.from[0]) + ' from ' + esc(R.night.n))) + '</p>'
@@ -832,7 +832,7 @@
         $('[data-p-foods]').hidden = !list.length;
         $('[data-p-foods-list]').innerHTML = list.map(function (i) {
             var on = S.foods.indexOf(i.key) !== -1;
-            return '<button type="button" class="tw-food" data-food="' + esc(i.key) + '" aria-pressed="' + on + '"><img src="' + esc(i.image) + '" alt="" loading="lazy">' + esc(i.title) + ' <small>' + esc(i.place) + '</small></button>';
+            return '<button type="button" class="tw-food" data-food="' + esc(i.key) + '" aria-pressed="' + on + '"' + (i.credit ? ' title="' + esc(i.credit) + '"' : '') + '><img src="' + esc(i.image) + '" alt="" loading="lazy">' + esc(i.title) + ' <small>' + esc(i.place) + '</small></button>';
         }).join('');
     }
     root.addEventListener('click', function (e) {

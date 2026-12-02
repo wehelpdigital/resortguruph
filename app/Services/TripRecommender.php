@@ -81,7 +81,7 @@ class TripRecommender
      */
     public function candidates(string $prov): array
     {
-        return Cache::remember('trip_cands_v4_' . md5($prov), 600, fn () => $this->buildCandidates($prov));
+        return Cache::remember('trip_cands_v5_' . md5($prov), 600, fn () => $this->buildCandidates($prov));
     }
 
     private function buildCandidates(string $prov): array
@@ -177,6 +177,17 @@ class TripRecommender
                 'blurb' => Str::limit((string) $r->tagline, 150), 'guide' => false, 'featured' => false, 'source_type' => 'resort', 'source_id' => (int) $r->id,
             ];
         }
+        // the photo credit for each card (Creative Commons photos are shown with their author and licence)
+        $paths = array_values(array_unique(array_filter(array_map(fn ($c) => isset($c['image']) ? ltrim(preg_replace('~^/storage/~', '', (string) $c['image']), '/') : null, $out))));
+        $credits = [];
+        foreach (array_chunk($paths, 500) as $chunk) {
+            foreach (DB::table('rg_media')->whereIn('path', $chunk)->whereNotNull('credit')->get(['path', 'credit']) as $m) $credits[$m->path] = (string) $m->credit;
+        }
+        foreach ($out as &$c) {
+            $p = isset($c['image']) ? ltrim(preg_replace('~^/storage/~', '', (string) $c['image']), '/') : '';
+            $c['credit'] = $credits[$p] ?? null;
+        }
+        unset($c);
         return $out;
     }
 
@@ -344,7 +355,7 @@ class TripRecommender
             'from' => $from, 'from_label' => $c['kind'] === 'food' ? '' : ($from <= 15 ? 'in town' : TravelGeo::label($from) . ($c['mode'] === 'boat' ? ' by boat' : ($c['mode'] === 'flight' ? ' with a flight' : ''))),
             'band' => $band, 'image' => $c['image'], 'url' => $c['url'], 'blurb' => $c['blurb'], 'match' => $c['match'] ?? [], 'tags' => $c['tags'],
             'when' => $c['when'] ?? null, 'month' => $c['month'] ?? null, 'where' => $c['where'] ?? null,
-            'll' => $c['ll'], 'i' => $c['i'], 'town' => $c['town'] ?? null, 'score' => round($c['score'] ?? 0, 2),
+            'll' => $c['ll'], 'i' => $c['i'], 'town' => $c['town'] ?? null, 'score' => round($c['score'] ?? 0, 2), 'credit' => $c['credit'] ?? null,
         ];
     }
 

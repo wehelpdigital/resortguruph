@@ -157,6 +157,7 @@
     .tw-itin__where { display: block; font-size: .72rem; color: #9a3412; margin-top: .1rem; }
     .tw-card__from { position: absolute; left: .65rem; bottom: .65rem; display: inline-flex; align-items: center; gap: .3rem; border-radius: 999px; padding: .22rem .6rem; font-size: .72rem; font-weight: 700; background: rgba(11, 27, 43, .78); color: #fff; backdrop-filter: blur(4px); }
     .tw-card__from svg { width: .85rem; height: .85rem; }
+    .tw-card__credit { position: absolute; right: .45rem; bottom: .5rem; max-width: 42%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; border-radius: .4rem; padding: .1rem .35rem; font-size: .56rem; font-weight: 600; color: rgba(255, 255, 255, .92); background: rgba(11, 27, 43, .5); }
     .tw-card__body { padding: .9rem 1rem 1rem; display: flex; flex-direction: column; gap: .3rem; flex: 1; }
     .tw-card__body h4 { font-weight: 800; color: var(--ink); line-height: 1.25; font-size: .98rem; padding-right: 2.4rem; }
     .tw-card__place { font-size: .76rem; color: #64748b; font-weight: 600; }
