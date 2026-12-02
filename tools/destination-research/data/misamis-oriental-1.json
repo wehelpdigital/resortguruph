@@ -1,1154 +1,1206 @@
 [
-  {
-    "psgc": "104301000",
-    "town": "Alubijid",
-    "province": "Misamis Oriental",
-    "thin": false,
-    "lede": "Alubijid is a coastal town on Macajalar Bay, about 10 minutes from Laguindingan Airport on the western side of Misamis Oriental. People come for a morning on the bay: a walk through the mangroves of Barangay Baybay, then a day on a floating bamboo cottage anchored offshore.",
-    "summary": [
-      "Alubijid is about 30 to 45 minutes by road from Cagayan de Oro and roughly 10 minutes from Laguindingan Airport.",
-      "The mangrove boardwalk in Barangay Baybay is the jump-off for the balsa, floating cottages that local fishermen build and rent out by the day.",
-      "The rafts have no toilets, so plan a restroom stop before the bangka ride out.",
-      "Renters carry their garbage back to shore and get a short briefing on the rules before boarding.",
-      "The town is small and quiet, so most travelers treat it as a half-day trip from Cagayan de Oro or a stop before or after a flight."
-    ],
-    "why": "Alubijid gives you an easy sea day close to the airport: a short boardwalk through the mangroves, then hours on a raft with your own food, a grill and calm bay water around you. It works well for a first or last day in Northern Mindanao.",
-    "when": "Go early, between sunrise and about 10 a.m., when the bay is cool and the cottages are less crowded. The drier months around March to May are the safer bet for a full day on the water.",
-    "where_to_base": "Most visitors sleep in Cagayan de Oro and drive out for the day. New inns have opened on the roads near Laguindingan Airport, which helps if you have an early flight.",
-    "who": "Families and barkadas who want a relaxed sea picnic, and travelers with a few spare hours near Laguindingan Airport.",
-    "spots": [
-      {
-        "name": "Alubijid Mangrove Boardwalk",
-        "type": "park",
-        "desc": "A boardwalk on bamboo stilts and platforms that runs about 200 meters into the mangroves of Barangay Baybay. The mangroves protect the shoreline, and young seedlings have been planted along parts of the path. It is also where bangkas leave for the floating cottages offshore.",
-        "tip": "Set your map app to Alubijid Boardwalk; the access road is rough, but there is fenced parking near the entrance.",
-        "photo_query": "Alubijid mangrove boardwalk Baybay Misamis Oriental"
-      },
-      {
-        "name": "Alubijid floating cottages (balsa)",
-        "type": "other",
-        "desc": "Bamboo rafts anchored a short way off the Alubijid and Laguindingan coast, opened in late 2020 and quickly filled by day-trippers. Most have tables and benches, a grilling area, a changing area and a small pool, and kayaks and paddleboards can be rented by the hour. Only townspeople may build and run them, most of them fishermen, so the business stays local.",
-        "tip": "Book ahead through the operators' pages, bring your own food and drinks, and wear the life vests provided on the boat ride out.",
-        "photo_query": "balsa floating cottage Alubijid Misamis Oriental"
-      },
-      {
-        "name": "Church of the Holy Cross",
-        "type": "church",
-        "desc": "Alubijid's Catholic parish under the Archdiocese of Cagayan de Oro, with a history the archdiocese dates to 1751. It served as a Jubilee Church during the 2016 Extraordinary Jubilee of Mercy.",
-        "tip": "Drop by on the way back from the boardwalk and visit between Masses.",
-        "photo_query": "Holy Cross Parish Church Alubijid"
-      }
-    ],
-    "foods": [
-      {
-        "name": "Grilled fresh catch on the balsa",
-        "desc": "Fishermen around Baybay sell their catch directly to visitors, and most rafts have a grill, so lunch is usually fish cooked right on the water.",
-        "where": "Buy from fishermen near the Baybay boardwalk before boarding"
-      }
-    ],
-    "festivals": [
-      {
-        "name": "Araw ng Alubijid",
-        "when": "July 1",
-        "desc": "The town's founding anniversary, marking its inauguration as a municipality on July 1, 1940."
-      },
-      {
-        "name": "Pista sa Dagat",
-        "when": "August",
-        "desc": "A sea festival the town started in 2013 with its coastal barangays, held with a marine conservation theme. Check with the municipal hall whether it runs in a given year."
-      }
-    ],
-    "history": {
-      "heading": "Named for the hog plum tree",
-      "body": "Alubijid takes its name from the hog plum tree, Spondias pinnata, which locals call alubijid or alubihod. Oral tradition says these trees grew along the shore and traders used them as landmarks when they landed here before the Spanish period. The Catholic parish, now dedicated to the Holy Cross, traces its history to 1751.\n\nDuring the American period Alubijid was a barrio of Cagayan. The Cagayan council recommended separating it in 1933, and Executive Order No. 266 of April 5, 1940 created the municipality, which was inaugurated on July 1 that year.",
-      "source": "https://en.wikipedia.org/wiki/Alubijid"
-    },
-    "getting_there": {
-      "intro": "Alubijid is on the national highway west of Cagayan de Oro, about 31 km from the provincial capitol and next to Laguindingan, where the region's airport is.",
-      "methods": [
-        {
-          "icon": "car",
-          "title": "By taxi from Laguindingan Airport",
-          "subtitle": "about 10 minutes",
-          "detail": "Taxi and shuttle drivers wait outside the baggage claim exit and can take you straight to the Alubijid Boardwalk in Barangay Baybay."
+    {
+        "psgc": "104301000",
+        "town": "Alubijid",
+        "province": "Misamis Oriental",
+        "thin": false,
+        "lede": "Alubijid is a coastal town on Macajalar Bay, about 10 minutes from Laguindingan Airport on the western side of Misamis Oriental. People come for a morning on the bay: a walk through the mangroves of Barangay Baybay, then a day on a floating bamboo cottage anchored offshore.",
+        "summary": [
+            "Alubijid is about 30 to 45 minutes by road from Cagayan de Oro and roughly 10 minutes from Laguindingan Airport.",
+            "The mangrove boardwalk in Barangay Baybay is the jump-off for the balsa, floating cottages that local fishermen build and rent out by the day.",
+            "The rafts have no toilets, so plan a restroom stop before the bangka ride out.",
+            "Renters carry their garbage back to shore and get a short briefing on the rules before boarding.",
+            "The town is small and quiet, so most travelers treat it as a half-day trip from Cagayan de Oro or a stop before or after a flight."
+        ],
+        "why": "Alubijid gives you an easy sea day close to the airport: a short boardwalk through the mangroves, then hours on a raft with your own food, a grill and calm bay water around you. It works well for a first or last day in Northern Mindanao.",
+        "when": "Go early, between sunrise and about 10 a.m., when the bay is cool and the cottages are less crowded. The drier months around March to May are the safer bet for a full day on the water.",
+        "where_to_base": "Most visitors sleep in Cagayan de Oro and drive out for the day. New inns have opened on the roads near Laguindingan Airport, which helps if you have an early flight.",
+        "who": "Families and barkadas who want a relaxed sea picnic, and travelers with a few spare hours near Laguindingan Airport.",
+        "spots": [
+            {
+                "name": "Alubijid Mangrove Boardwalk",
+                "type": "park",
+                "desc": "A boardwalk on bamboo stilts and platforms that runs about 200 meters into the mangroves of Barangay Baybay. The mangroves protect the shoreline, and young seedlings have been planted along parts of the path. It is also where bangkas leave for the floating cottages offshore.",
+                "tip": "Set your map app to Alubijid Boardwalk; the access road is rough, but there is fenced parking near the entrance.",
+                "photo_query": "Alubijid mangrove boardwalk Baybay Misamis Oriental"
+            },
+            {
+                "name": "Alubijid floating cottages (balsa)",
+                "type": "other",
+                "desc": "Bamboo rafts anchored a short way off the Alubijid and Laguindingan coast, opened in late 2020 and quickly filled by day-trippers. Most have tables and benches, a grilling area, a changing area and a small pool, and kayaks and paddleboards can be rented by the hour. Only townspeople may build and run them, most of them fishermen, so the business stays local.",
+                "tip": "Book ahead through the operators' pages, bring your own food and drinks, and wear the life vests provided on the boat ride out.",
+                "photo_query": "balsa floating cottage Alubijid Misamis Oriental"
+            },
+            {
+                "name": "Church of the Holy Cross",
+                "type": "church",
+                "desc": "Alubijid's Catholic parish under the Archdiocese of Cagayan de Oro, with a history the archdiocese dates to 1751. It served as a Jubilee Church during the 2016 Extraordinary Jubilee of Mercy.",
+                "tip": "Drop by on the way back from the boardwalk and visit between Masses.",
+                "photo_query": "Holy Cross Parish Church Alubijid"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Grilled fresh catch on the balsa",
+                "desc": "Fishermen around Baybay sell their catch directly to visitors, and most rafts have a grill, so lunch is usually fish cooked right on the water.",
+                "where": "Buy from fishermen near the Baybay boardwalk before boarding"
+            }
+        ],
+        "festivals": [
+            {
+                "name": "Araw ng Alubijid",
+                "when": "July 1",
+                "desc": "The town's founding anniversary, marking its inauguration as a municipality on July 1, 1940."
+            },
+            {
+                "name": "Pista sa Dagat",
+                "when": "August",
+                "desc": "A sea festival the town started in 2013 with its coastal barangays, held with a marine conservation theme. Check with the municipal hall whether it runs in a given year."
+            }
+        ],
+        "history": {
+            "heading": "Named for the hog plum tree",
+            "body": "Alubijid takes its name from the hog plum tree, Spondias pinnata, which locals call alubijid or alubihod. Oral tradition says these trees grew along the shore and traders used them as landmarks when they landed here before the Spanish period. The Catholic parish, now dedicated to the Holy Cross, traces its history to 1751.\n\nDuring the American period Alubijid was a barrio of Cagayan. The Cagayan council recommended separating it in 1933, and Executive Order No. 266 of April 5, 1940 created the municipality, which was inaugurated on July 1 that year.",
+            "source": "https://en.wikipedia.org/wiki/Alubijid"
         },
-        {
-          "icon": "bus",
-          "title": "By jeepney or bus from Cagayan de Oro",
-          "subtitle": "about 45 minutes to 1 hour",
-          "detail": "Ride a westbound jeepney or bus bound for Alubijid, Initao or Iligan, get off at the Alubijid public market, then take a habal-habal to the boardwalk."
-        }
-      ],
-      "footer": "Habal-habal and tricycles cover short rides from the highway, and a bangka takes you from the boardwalk to the floating cottages."
-    },
-    "local_tip": "Leave Cagayan de Oro before sunrise. You get the coolest hours on the bay, fewer neighbors on the water, and you can still be back in the city for a late lunch.",
-    "faq": [
-      {
-        "question": "How far is Alubijid from Laguindingan Airport?",
-        "answer": "About 10 minutes by car. Taxis and shuttle drivers wait at the airport and can drop you at the boardwalk in Barangay Baybay."
-      },
-      {
-        "question": "What is there to do in Alubijid?",
-        "answer": "Walk the mangrove boardwalk in Baybay, then rent a floating cottage for the day to swim, grill fresh fish, kayak or paddleboard."
-      },
-      {
-        "question": "Do I need to book the floating cottages?",
-        "answer": "Booking ahead is the safer choice, especially on weekends. Each raft takes a group of about 20 to 30 people, and you bring your own food and drinks."
-      },
-      {
-        "question": "Is Alubijid good for families with kids?",
-        "answer": "Yes. The bay water is calm, life vests are provided and many rafts have a small pool, but there are no toilets on board, so plan restroom stops before leaving shore."
-      }
-    ],
-    "tags": ["Mangroves", "Floating cottages", "Day trip", "Near the airport", "Macajalar Bay"],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Alubijid",
-      "https://www.philatlas.com/mindanao/r10/misamis-oriental/alubijid.html",
-      "https://newsline.ph/tourism-boom-in-misor-town-despite-pandemic",
-      "https://whatalife.ph/balsa-sa-laguindingan-misamis-oriental",
-      "https://newtiptechs.blogspot.com/2017/02/boardwalk-mangrove-eco-park.html",
-      "https://gcatholic.org/churches/asia-east/44794.htm",
-      "https://www.xu.edu.ph/xavier-news/24-2014-2015/1225-2nd-pista-sa-dagat-at-alubijid"
-    ]
-  },
-  {
-    "psgc": "104302000",
-    "town": "Balingasag",
-    "province": "Misamis Oriental",
-    "thin": false,
-    "lede": "Balingasag is an old coastal town east of Cagayan de Oro whose Poblacion still keeps a Jesuit brick church, a Gabaldon schoolhouse and many Spanish and American era ancestral houses. It rewards a slow morning on foot, and it sits on the road to Balingoan port and Camiguin.",
-    "summary": [
-      "Balingasag is about 1 to 1.5 hours by bus east of Cagayan de Oro, on the highway to Balingoan and Butuan.",
-      "The Vega Ancestral House, Santa Rita de Cascia Church and Balingasag Central Elementary School are a short walk apart in the Poblacion.",
-      "Most ancestral houses are family homes, so plan to see them from the street unless the owners invite you in.",
-      "The town fiesta in January honors the Santo Niño and ends with the Sakay-Sakay, when the image is carried from the church toward the sea.",
-      "Local officials are pushing for UNESCO World Heritage recognition of the town's colonial buildings; it is a proposal, not a listing."
-    ],
-    "why": "Balingasag is the place in Misamis Oriental to see old wooden houses and a church with a long, unfinished story: Jesuits began the brick church in the late 1800s, and Emilio Aguinaldo and Sergio Osmeña both visited the Vega house. It is also an easy stop on the way to the Camiguin ferry.",
-    "when": "Come in January for the Santo Niño fiesta and the Sakay-Sakay finale, or in the drier weeks around April for comfortable walking. Rain falls through the year, so carry an umbrella either way.",
-    "where_to_base": "Cagayan de Oro has the widest choice of hotels and is close enough for a day trip. If you are bound for Camiguin, Balingasag fits as a morning stop before the ferry at Balingoan.",
-    "who": "Heritage walkers, church visitors and road trippers headed for Camiguin.",
-    "spots": [
-      {
-        "name": "Vega Ancestral House",
-        "type": "heritage",
-        "desc": "A 19th-century transitional bahay-na-bato at the corner of Rizal and Regalado Streets, built of molave, balayong and tugas hardwood. Three carved wooden figures, said to represent the owner's three sons, appear to hold up the second floor, and the beams carry a chambered nautilus motif. Emilio Aguinaldo and Sergio Osmeña visited, and broadcaster Inday Badiday once lived here.",
-        "tip": "It is about 1 km from the Balingasag bus terminal, a 5 to 10 minute tricycle ride; ask locally whether the house is open before expecting to go inside.",
-        "photo_query": "Vega Ancestral House Balingasag"
-      },
-      {
-        "name": "Santa Rita de Cascia Parish Church",
-        "type": "church",
-        "desc": "Jesuits began this brick church in the late 19th century and kept building in stages until the Revolution stopped work in 1899. After World War II only the lower brick story was left, so the church today is low and broad under a newer roof, with a tile-clad bell tower beside it. Inside are carved and painted Stations of the Cross commissioned in 1964 and two old light-bearing angels.",
-        "tip": "Visit on a weekday morning when it is quiet; the Vega, Moreno and Ludeña houses are a short walk away.",
-        "photo_query": "Santa Rita de Cascia Church Balingasag"
-      },
-      {
-        "name": "Balingasag Central Elementary School",
-        "type": "heritage",
-        "desc": "An American-era Gabaldon-type school building, one of the colonial structures named in the town's heritage push. Gabaldon schoolhouses were built across the country from the 1900s with high ceilings and large windows for airflow.",
-        "tip": "It is a working school, so view it from outside and avoid class hours.",
-        "photo_query": "Balingasag Central Elementary School Gabaldon"
-      },
-      {
-        "name": "Balingasag heritage houses",
-        "type": "heritage",
-        "desc": "Beyond the Vega house, the Poblacion has many listed ancestral homes, among them the Delos Santos House from 1910, the Roque Valmores Ancestral House completed in 1938 and the Bahica House from 1945. Others on the town's cultural properties list include the Abuzo, Acantilado, Pimentel and Ludeña houses and the Capitan Leon Valmores Ancestral House.",
-        "tip": "Walk the streets around the church in the morning and take photos from the sidewalk, since most are still lived in.",
-        "photo_query": "Balingasag ancestral house Misamis Oriental"
-      }
-    ],
-    "foods": [
-      {
-        "name": "Kuyamis coconut",
-        "desc": "A small, sweet, golden coconut common across Misamis Oriental and the namesake of the province's January festival. Its young fruit is the refreshment of choice along this coast.",
-        "where": "Public markets in Balingasag and nearby towns"
-      }
-    ],
-    "festivals": [
-      {
-        "name": "Feast of the Santo Niño and Sakay-Sakay",
-        "when": "January",
-        "desc": "A week-long town fiesta for the Santo Niño that ends with the Sakay-Sakay, when the image goes from the church toward the sea and residents give thanks with offerings of chickens and food. The Diyandi Festival, a barangay dance contest, follows."
-      }
-    ],
-    "history": {
-      "heading": "A net and a crab",
-      "body": "Balingasag's name joins two Cebuano words, baling, a fish net, and kasag, a crab. The local story says a Spanish guardia civil asked a fisherman for the name of the place, and the fisherman, not understanding, pointed to his net and then to his catch. The settlement was already here before the Spanish arrived, and they recognized the name in 1749.\n\nA flood in 1790 pushed residents to move to Gumpot Kitagtag, a relocation completed by 1810. Mamerto Manuel Valmores became the first gobernadorcillo in 1820, and a royal decree recognized Balingasag as a town in 1842. The Jesuits began the brick church late in the 19th century, and the colonial buildings that survived are now the basis of the town's bid for UNESCO recognition.",
-      "source": "https://en.wikipedia.org/wiki/Balingasag"
-    },
-    "getting_there": {
-      "intro": "Balingasag is on the coastal highway east of Cagayan de Oro, on the bus route to Balingoan port and Butuan.",
-      "methods": [
-        {
-          "icon": "bus",
-          "title": "By bus from Agora terminal, Cagayan de Oro",
-          "subtitle": "about 1 to 1.5 hours",
-          "detail": "Take a bus bound for Balingoan or Butuan from the Agora (Eastbound) terminal and ask to get off at the Balingasag Integrated Bus Terminal."
+        "getting_there": {
+            "intro": "Alubijid is on the national highway west of Cagayan de Oro, about 31 km from the provincial capitol and next to Laguindingan, where the region's airport is.",
+            "methods": [
+                {
+                    "icon": "car",
+                    "title": "By taxi from Laguindingan Airport",
+                    "subtitle": "about 10 minutes",
+                    "detail": "Taxi and shuttle drivers wait outside the baggage claim exit and can take you straight to the Alubijid Boardwalk in Barangay Baybay."
+                },
+                {
+                    "icon": "bus",
+                    "title": "By jeepney or bus from Cagayan de Oro",
+                    "subtitle": "about 45 minutes to 1 hour",
+                    "detail": "Ride a westbound jeepney or bus bound for Alubijid, Initao or Iligan, get off at the Alubijid public market, then take a habal-habal to the boardwalk."
+                }
+            ],
+            "footer": "Habal-habal and tricycles cover short rides from the highway, and a bangka takes you from the boardwalk to the floating cottages."
         },
-        {
-          "icon": "plane",
-          "title": "From Laguindingan Airport",
-          "subtitle": "about 2.5 hours in total",
-          "detail": "Take a shuttle van or taxi to the Agora terminal in Cagayan de Oro, then continue east by bus."
-        }
-      ],
-      "footer": "Tricycles run between the bus terminal and the Poblacion; the church, school and old houses are close enough to walk."
+        "local_tip": "Leave Cagayan de Oro before sunrise. You get the coolest hours on the bay, fewer neighbors on the water, and you can still be back in the city for a late lunch.",
+        "faq": [
+            {
+                "question": "How far is Alubijid from Laguindingan Airport?",
+                "answer": "About 10 minutes by car. Taxis and shuttle drivers wait at the airport and can drop you at the boardwalk in Barangay Baybay."
+            },
+            {
+                "question": "What is there to do in Alubijid?",
+                "answer": "Walk the mangrove boardwalk in Baybay, then rent a floating cottage for the day to swim, grill fresh fish, kayak or paddleboard."
+            },
+            {
+                "question": "Do I need to book the floating cottages?",
+                "answer": "Booking ahead is the safer choice, especially on weekends. Each raft takes a group of about 20 to 30 people, and you bring your own food and drinks."
+            },
+            {
+                "question": "Is Alubijid good for families with kids?",
+                "answer": "Yes. The bay water is calm, life vests are provided and many rafts have a small pool, but there are no toilets on board, so plan restroom stops before leaving shore."
+            }
+        ],
+        "tags": [
+            "Mangroves",
+            "Floating cottages",
+            "Day trip",
+            "Near the airport",
+            "Macajalar Bay"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Alubijid",
+            "https://www.philatlas.com/mindanao/r10/misamis-oriental/alubijid.html",
+            "https://newsline.ph/tourism-boom-in-misor-town-despite-pandemic",
+            "https://whatalife.ph/balsa-sa-laguindingan-misamis-oriental",
+            "https://newtiptechs.blogspot.com/2017/02/boardwalk-mangrove-eco-park.html",
+            "https://gcatholic.org/churches/asia-east/44794.htm",
+            "https://www.xu.edu.ph/xavier-news/24-2014-2015/1225-2nd-pista-sa-dagat-at-alubijid"
+        ]
     },
-    "local_tip": "Ask the tricycle driver to drop you at the Vega house and do the rest on foot. The church and the Moreno and Ludeña houses are a few minutes' walk from there.",
-    "faq": [
-      {
-        "question": "What is Balingasag known for?",
-        "answer": "Its colonial-era buildings: the Vega Ancestral House, the Jesuit brick church of Santa Rita de Cascia, a Gabaldon school and many listed ancestral homes in the Poblacion."
-      },
-      {
-        "question": "How do I get to Balingasag from Cagayan de Oro?",
-        "answer": "Take a Balingoan or Butuan bus from the Agora terminal and get off at the Balingasag Integrated Bus Terminal, about 1 to 1.5 hours away."
-      },
-      {
-        "question": "Can you go inside the Vega Ancestral House?",
-        "answer": "It is a private heritage house, so access depends on the family. You can always view the facade and its carved details from the corner of Rizal and Regalado Streets."
-      },
-      {
-        "question": "When is the Balingasag fiesta?",
-        "answer": "In January, for the Santo Niño. The week ends with the Sakay-Sakay procession toward the sea."
-      }
-    ],
-    "tags": ["Heritage houses", "Spanish-era church", "Walking tour", "Santo Niño fiesta", "Road to Camiguin"],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Balingasag",
-      "https://transitpinas.com/misamis-oriental-vega-house",
-      "https://akyat-bahay-gangster.blogspot.com/2015/12/lvii-hidden-balingasag-part-three-santa.html",
-      "https://www.sunstar.com.ph/cagayan-de-oro/local-news/sakay-sakay-festival-propels-tourism-in-balingasag",
-      "https://triptheislands.com/?p=10771",
-      "https://philstar.com/nation/2025/01/12/2413515/kuyamis-festival-recognized-major-feast"
-    ]
-  },
-  {
-    "psgc": "104303000",
-    "town": "Balingoan",
-    "province": "Misamis Oriental",
-    "thin": true,
-    "lede": "Balingoan is a small coastal town about 86 km east of Cagayan de Oro and the ferry port for Camiguin. Most travelers only pass through on the way to the island, though divers also stay on its Mantangale coast.",
-    "summary": [
-      "Balingoan Port is the main departure point for Camiguin, with roll-on/roll-off ferries to Benoni port in Mahinog.",
-      "The crossing takes about 1 to 1.5 hours; Super Shuttle Ferry and St. Benedict Ocean Shipping Lines both sail daily.",
-      "Check in at least 30 minutes before departure and bring a government ID that matches your booking.",
-      "Barangay Mantangale has a family-run PADI dive resort that has dived Camiguin and the Misamis Oriental coast since 1994.",
-      "The town fiesta is on May 29, in honor of San Alonzo Rodriguez."
-    ],
-    "why": "Balingoan is where the highway meets the sea crossing to Camiguin, so timing your bus to the ferry schedule makes the whole trip smoother. Divers can also base themselves at Mantangale and reach both mainland reefs and Camiguin.",
-    "when": "Travel early in the day: the first ferries leave before sunrise and the last ones to Camiguin go in mid-afternoon. Expect more passengers on long weekends, Holy Week and during Camiguin's Lanzones Festival in October.",
-    "where_to_base": "Most travelers sleep in Cagayan de Oro and catch an early bus, or cross the same day and stay on Camiguin. Divers stay in Barangay Mantangale.",
-    "who": "Camiguin-bound travelers, road trippers taking a car or motorbike across, and divers.",
-    "spots": [
-      {
-        "name": "Balingoan Port",
-        "type": "landmark",
-        "desc": "The ferry port for Camiguin, where roll-on/roll-off ships carry passengers, motorcycles and cars to Benoni port in Mahinog. Super Shuttle Ferry runs several trips a day from about 5 a.m. to mid-afternoon, and St. Benedict Ocean Shipping Lines also sails the route.",
-        "tip": "Confirm the day's schedule with the operators; boarding gates close 30 minutes before departure and late passengers are refused.",
-        "photo_query": "Balingoan Port ferry Camiguin"
-      },
-      {
-        "name": "Mantangale dive sites",
-        "type": "dive site",
-        "desc": "Barangay Mantangale is home to Mantangale Alibuag Dive Resort, a family-run PADI center with a house reef and its own dive boat. Nearby sites include a shallow coral garden with clownfish and damselfish where mandarinfish mate on late-afternoon dives, Bugtong Bato, a lone rock about seven minutes away by boat, and freshwater vents with large gorgonian fans.",
-        "tip": "Book dives ahead with the resort and ask about pairing mainland sites with a Camiguin dive day.",
-        "photo_query": "Mantangale Balingoan dive"
-      },
-      {
-        "name": "San Alonzo Rodriguez Parish Church",
-        "type": "church",
-        "desc": "Balingoan's Catholic parish, dedicated to San Alonzo Rodriguez, the town's patron. The town fiesta in his honor falls on May 29.",
-        "tip": "Ask a tricycle driver at the port to take you there if you have time before your ferry.",
-        "photo_query": "San Alonzo Rodriguez Church Balingoan"
-      }
-    ],
-    "foods": [
-      {
-        "name": "Kuyamis coconut",
-        "desc": "The small, golden, sweet coconut of Misamis Oriental, which gave its name to the provincial festival. Buko from it makes a good drink while waiting for the boat.",
-        "where": "Vendors and stores around the port and the public market"
-      }
-    ],
-    "festivals": [
-      {
-        "name": "Balingoan Town Fiesta",
-        "when": "May 29",
-        "desc": "The feast of San Alonzo Rodriguez, the town's patron saint."
-      }
-    ],
-    "history": {
-      "heading": "John's fishing net",
-      "body": "Local legend traces the name to baling ni Juan, John's fishing net, later shortened to Balingoan. The area belonged to the town of Talisayan until March 1, 1952, when it became a municipality of its own.\n\nIt remains one of the smaller towns of Misamis Oriental, with nine barangays including the twin poblacions of Baukbauk and Lapinig. Its port became the main departure point for Camiguin, the island province across the strait, and most of the town's visitors still arrive by bus on their way to the ferry.",
-      "source": "https://en.wikipedia.org/wiki/Balingoan"
-    },
-    "getting_there": {
-      "intro": "Balingoan is about 86 km east of Cagayan de Oro on the coastal highway to Butuan, and buses from Butuan also stop here.",
-      "methods": [
-        {
-          "icon": "bus",
-          "title": "By bus from Agora terminal, Cagayan de Oro",
-          "subtitle": "about 1.5 to 2 hours",
-          "detail": "Buses bound for Balingoan or Butuan leave from the Agora (Eastbound) terminal; tell the conductor you are getting off at the port."
+    {
+        "psgc": "104302000",
+        "town": "Balingasag",
+        "province": "Misamis Oriental",
+        "thin": false,
+        "lede": "Balingasag is an old coastal town east of Cagayan de Oro whose Poblacion still keeps a Jesuit brick church, a Gabaldon schoolhouse and many Spanish and American era ancestral houses. It rewards a slow morning on foot, and it sits on the road to Balingoan port and Camiguin.",
+        "summary": [
+            "Balingasag is about 1 to 1.5 hours by bus east of Cagayan de Oro, on the highway to Balingoan and Butuan.",
+            "The Vega Ancestral House, Santa Rita de Cascia Church and Balingasag Central Elementary School are a short walk apart in the Poblacion.",
+            "Most ancestral houses are family homes, so plan to see them from the street unless the owners invite you in.",
+            "The town fiesta in January honors the Santo Niño and ends with the Sakay-Sakay, when the image is carried from the church toward the sea.",
+            "Local officials are pushing for UNESCO World Heritage recognition of the town's colonial buildings; it is a proposal, not a listing."
+        ],
+        "why": "Balingasag is the place in Misamis Oriental to see old wooden houses and a church with a long, unfinished story: Jesuits began the brick church in the late 1800s, and Emilio Aguinaldo and Sergio Osmeña both visited the Vega house. It is also an easy stop on the way to the Camiguin ferry.",
+        "when": "Come in January for the Santo Niño fiesta and the Sakay-Sakay finale, or in the drier weeks around April for comfortable walking. Rain falls through the year, so carry an umbrella either way.",
+        "where_to_base": "Cagayan de Oro has the widest choice of hotels and is close enough for a day trip. If you are bound for Camiguin, Balingasag fits as a morning stop before the ferry at Balingoan.",
+        "who": "Heritage walkers, church visitors and road trippers headed for Camiguin.",
+        "spots": [
+            {
+                "name": "Vega Ancestral House",
+                "type": "heritage",
+                "desc": "A 19th-century transitional bahay-na-bato at the corner of Rizal and Regalado Streets, built of molave, balayong and tugas hardwood. Three carved wooden figures, said to represent the owner's three sons, appear to hold up the second floor, and the beams carry a chambered nautilus motif. Emilio Aguinaldo and Sergio Osmeña visited, and broadcaster Inday Badiday once lived here.",
+                "tip": "It is about 1 km from the Balingasag bus terminal, a 5 to 10 minute tricycle ride; ask locally whether the house is open before expecting to go inside.",
+                "photo_query": "Vega Ancestral House Balingasag"
+            },
+            {
+                "name": "Santa Rita de Cascia Parish Church",
+                "type": "church",
+                "desc": "Jesuits began this brick church in the late 19th century and kept building in stages until the Revolution stopped work in 1899. After World War II only the lower brick story was left, so the church today is low and broad under a newer roof, with a tile-clad bell tower beside it. Inside are carved and painted Stations of the Cross commissioned in 1964 and two old light-bearing angels.",
+                "tip": "Visit on a weekday morning when it is quiet; the Vega, Moreno and Ludeña houses are a short walk away.",
+                "photo_query": "Santa Rita de Cascia Church Balingasag"
+            },
+            {
+                "name": "Balingasag Central Elementary School",
+                "type": "heritage",
+                "desc": "An American-era Gabaldon-type school building, one of the colonial structures named in the town's heritage push. Gabaldon schoolhouses were built across the country from the 1900s with high ceilings and large windows for airflow.",
+                "tip": "It is a working school, so view it from outside and avoid class hours.",
+                "photo_query": "Balingasag Central Elementary School Gabaldon"
+            },
+            {
+                "name": "Balingasag heritage houses",
+                "type": "heritage",
+                "desc": "Beyond the Vega house, the Poblacion has many listed ancestral homes, among them the Delos Santos House from 1910, the Roque Valmores Ancestral House completed in 1938 and the Bahica House from 1945. Others on the town's cultural properties list include the Abuzo, Acantilado, Pimentel and Ludeña houses and the Capitan Leon Valmores Ancestral House.",
+                "tip": "Walk the streets around the church in the morning and take photos from the sidewalk, since most are still lived in.",
+                "photo_query": "Balingasag ancestral house Misamis Oriental"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Kuyamis coconut",
+                "desc": "A small, sweet, golden coconut common across Misamis Oriental and the namesake of the province's January festival. Its young fruit is the refreshment of choice along this coast.",
+                "where": "Public markets in Balingasag and nearby towns"
+            }
+        ],
+        "festivals": [
+            {
+                "name": "Feast of the Santo Niño and Sakay-Sakay",
+                "when": "January",
+                "desc": "A week-long town fiesta for the Santo Niño that ends with the Sakay-Sakay, when the image goes from the church toward the sea and residents give thanks with offerings of chickens and food. The Diyandi Festival, a barangay dance contest, follows."
+            }
+        ],
+        "history": {
+            "heading": "A net and a crab",
+            "body": "Balingasag's name joins two Cebuano words, baling, a fish net, and kasag, a crab. The local story says a Spanish guardia civil asked a fisherman for the name of the place, and the fisherman, not understanding, pointed to his net and then to his catch. The settlement was already here before the Spanish arrived, and they recognized the name in 1749.\n\nA flood in 1790 pushed residents to move to Gumpot Kitagtag, a relocation completed by 1810. Mamerto Manuel Valmores became the first gobernadorcillo in 1820, and a royal decree recognized Balingasag as a town in 1842. The Jesuits began the brick church late in the 19th century, and the colonial buildings that survived are now the basis of the town's bid for UNESCO recognition.",
+            "source": "https://en.wikipedia.org/wiki/Balingasag"
         },
-        {
-          "icon": "ferry",
-          "title": "By ferry from Benoni, Camiguin",
-          "subtitle": "about 1 to 1.5 hours",
-          "detail": "Super Shuttle Ferry and St. Benedict ferries cross daily between Benoni in Mahinog and Balingoan, and both carry vehicles."
-        }
-      ],
-      "footer": "Tricycles wait at the port and along the highway for short rides around town."
-    },
-    "local_tip": "Catch the earliest bus you can from Cagayan de Oro. Reaching the port before noon leaves room for a later boat if the one you wanted is full.",
-    "faq": [
-      {
-        "question": "How long is the ferry from Balingoan to Camiguin?",
-        "answer": "About 1 to 1.5 hours to Benoni port in Mahinog, depending on the operator."
-      },
-      {
-        "question": "How do I get from Cagayan de Oro to Balingoan port?",
-        "answer": "Take a Balingoan or Butuan bus from the Agora terminal, about 1.5 to 2 hours, and get off at the port."
-      },
-      {
-        "question": "Can I bring a car or motorbike to Camiguin?",
-        "answer": "Yes. The ferries are roll-on/roll-off and take cars and motorcycles for a separate fee."
-      },
-      {
-        "question": "Is there anything to do in Balingoan itself?",
-        "answer": "Diving at Mantangale is the main activity. Otherwise the town is mostly a transit stop for Camiguin."
-      }
-    ],
-    "tags": ["Camiguin ferry", "Port town", "Diving", "Road trip"],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Balingoan",
-      "https://pamasahe.com/routes/benoni-balingoan-super-shuttle-ferry-schedule-fares",
-      "https://pamasahe.com/routes/benoni-camiguin-balingoan-misamis-st-benedict-ocean-shipping-lines-corp-schedule-fares",
-      "https://www.mantangale.com/?p=2096",
-      "https://travel.padi.com/dive-center/philippines/mantangale-alibuag-dive-resort-inc/",
-      "https://gcatholic.org/churches/asia-east/59438"
-    ]
-  },
-  {
-    "psgc": "104304000",
-    "town": "Binuangan",
-    "province": "Misamis Oriental",
-    "thin": true,
-    "lede": "Binuangan is the least populated town in Misamis Oriental, a small coastal municipality east of Cagayan de Oro. Pilgrims come for its Archdiocesan Shrine of Our Lady of Lourdes, the patunob blessing and a spring-fed pool by the bay that devotees believe heals.",
-    "summary": [
-      "Binuangan has eight barangays and about 8,300 residents, so the town proper is quiet and compact.",
-      "The Lourdes shrine is known for the patunob, when the image of the Virgin is set on a devotee's head and shoulders.",
-      "Devotees bathe in and drink from a pool beside the shrine, fed by a cold spring along the bay.",
-      "Crowds peak during Holy Week and the Patunob Festival in February.",
-      "It lies on the coastal highway between Salay and Sugbongcogon, on the bus route from Cagayan de Oro to Balingoan."
-    ],
-    "why": "Binuangan is a pilgrimage stop: people come to pray at the Lourdes shrine, receive the patunob and take home water from the pool. It fits easily into a drive east toward Balingoan and Camiguin.",
-    "when": "Holy Week and the Patunob Festival on the second Friday of February bring the biggest crowds. Come on an ordinary weekday for a calmer visit.",
-    "where_to_base": "Most visitors come on a day trip from Cagayan de Oro or stop on the way to Balingoan port, then stay in the city or on Camiguin.",
-    "who": "Catholic pilgrims, families seeking a blessing and travelers on the eastern coastal road.",
-    "spots": [
-      {
-        "name": "Archdiocesan Shrine of Our Lady of Lourdes",
-        "type": "church",
-        "desc": "Binuangan's parish church and shrine, named one of the pilgrim churches for the Jubilee Year 2025. It is known for the patunob, a blessing in which the image of the Virgin is placed on a devotee's head and shoulders, a practice locals believe began in the 1960s.",
-        "tip": "Dress modestly and ask at the parish office when the patunob is done; avoid Holy Week if you want a quiet visit.",
-        "photo_query": "Our Lady of Lourdes Shrine Binuangan Misamis Oriental"
-      },
-      {
-        "name": "Binuangan healing water pool",
-        "type": "spring",
-        "desc": "A pool beside the shrine and close to the beach, fed by water that flows from the feet of the shrine's image of the Birhen sa Lourdes. Devotees bathe in it and drink the water, which many believe has healing power.",
-        "tip": "Bring a clean bottle if you want to take water home, and a change of clothes if you plan to bathe.",
-        "photo_query": "Binuangan Lourdes healing pool"
-      }
-    ],
-    "foods": [
-      {
-        "name": "Kuyamis coconut",
-        "desc": "Misamis Oriental's small, sweet, golden-colored coconut, common in the coastal towns and celebrated in the province's Kuyamis Festival.",
-        "where": "Stores and markets along the coastal highway"
-      }
-    ],
-    "festivals": [
-      {
-        "name": "Patunob Festival",
-        "when": "Second Friday of February",
-        "desc": "The feast of Our Lady of Lourdes, with a nine-day novena, a pontifical Mass, a drum and lyre competition among schools, the Patunob sa Birhen dance contest and a procession caravan."
-      }
-    ],
-    "history": {
-      "heading": "A young town with an older devotion",
-      "body": "Binuangan was founded on June 15, 1968. It has eight barangays, Dampias, Kitamban, Kitambis, Mabini, Mosangot, Nabataan, Poblacion and Valdeconcha, and with about 8,300 people in the 2024 census it is the least populated town in Misamis Oriental.\n\nIts parish is dedicated to Our Lady of Lourdes, and the patunob blessing performed there is believed to date to the 1960s. The devotion grew into the February Patunob Festival, and the church, now an archdiocesan shrine, was named a Jubilee 2025 pilgrim church by the Catholic bishops.",
-      "source": "https://en.wikipedia.org/wiki/Binuangan"
-    },
-    "getting_there": {
-      "intro": "Binuangan is on the coastal highway east of Cagayan de Oro, between Salay and Sugbongcogon.",
-      "methods": [
-        {
-          "icon": "bus",
-          "title": "By bus from Agora terminal, Cagayan de Oro",
-          "subtitle": "about 1.5 to 2 hours",
-          "detail": "Take a bus bound for Balingoan or Butuan and ask to get off at Binuangan; the shrine is by the shore."
+        "getting_there": {
+            "intro": "Balingasag is on the coastal highway east of Cagayan de Oro, on the bus route to Balingoan port and Butuan.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "By bus from Agora terminal, Cagayan de Oro",
+                    "subtitle": "about 1 to 1.5 hours",
+                    "detail": "Take a bus bound for Balingoan or Butuan from the Agora (Eastbound) terminal and ask to get off at the Balingasag Integrated Bus Terminal."
+                },
+                {
+                    "icon": "plane",
+                    "title": "From Laguindingan Airport",
+                    "subtitle": "about 2.5 hours in total",
+                    "detail": "Take a shuttle van or taxi to the Agora terminal in Cagayan de Oro, then continue east by bus."
+                }
+            ],
+            "footer": "Tricycles run between the bus terminal and the Poblacion; the church, school and old houses are close enough to walk."
         },
-        {
-          "icon": "car",
-          "title": "By car on the coastal highway",
-          "subtitle": "east of Balingasag",
-          "detail": "Drive east past Balingasag and Salay; Binuangan is the next town, a short way before Sugbongcogon and Balingoan."
-        }
-      ],
-      "footer": "Tricycles and habal-habal handle short trips from the highway."
+        "local_tip": "Ask the tricycle driver to drop you at the Vega house and do the rest on foot. The church and the Moreno and Ludeña houses are a few minutes' walk from there.",
+        "faq": [
+            {
+                "question": "What is Balingasag known for?",
+                "answer": "Its colonial-era buildings: the Vega Ancestral House, the Jesuit brick church of Santa Rita de Cascia, a Gabaldon school and many listed ancestral homes in the Poblacion."
+            },
+            {
+                "question": "How do I get to Balingasag from Cagayan de Oro?",
+                "answer": "Take a Balingoan or Butuan bus from the Agora terminal and get off at the Balingasag Integrated Bus Terminal, about 1 to 1.5 hours away."
+            },
+            {
+                "question": "Can you go inside the Vega Ancestral House?",
+                "answer": "It is a private heritage house, so access depends on the family. You can always view the facade and its carved details from the corner of Rizal and Regalado Streets."
+            },
+            {
+                "question": "When is the Balingasag fiesta?",
+                "answer": "In January, for the Santo Niño. The week ends with the Sakay-Sakay procession toward the sea."
+            }
+        ],
+        "tags": [
+            "Heritage houses",
+            "Spanish-era church",
+            "Walking tour",
+            "Santo Niño fiesta",
+            "Road to Camiguin"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Balingasag",
+            "https://transitpinas.com/misamis-oriental-vega-house",
+            "https://akyat-bahay-gangster.blogspot.com/2015/12/lvii-hidden-balingasag-part-three-santa.html",
+            "https://www.sunstar.com.ph/cagayan-de-oro/local-news/sakay-sakay-festival-propels-tourism-in-balingasag",
+            "https://triptheislands.com/?p=10771",
+            "https://philstar.com/nation/2025/01/12/2413515/kuyamis-festival-recognized-major-feast"
+        ]
     },
-    "local_tip": "If you are heading to Camiguin, stop here on the way out from Cagayan de Oro and catch a later bus to Balingoan, since the same buses pass through.",
-    "faq": [
-      {
-        "question": "What is the patunob in Binuangan?",
-        "answer": "A blessing at the Lourdes shrine in which the image of the Virgin is placed on a devotee's head and shoulders. Locals believe the practice dates to the 1960s."
-      },
-      {
-        "question": "When is the Patunob Festival?",
-        "answer": "On the second Friday of February, after a nine-day novena for Our Lady of Lourdes."
-      },
-      {
-        "question": "How do I get to Binuangan from Cagayan de Oro?",
-        "answer": "Take a Balingoan or Butuan bus from the Agora terminal and get off at Binuangan, roughly 1.5 to 2 hours away."
-      },
-      {
-        "question": "Can you swim in the healing pool?",
-        "answer": "Devotees bathe in it and drink the water. Bring a change of clothes and treat it as a place of prayer."
-      }
-    ],
-    "tags": ["Pilgrimage", "Marian shrine", "Healing water", "Patunob"],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Binuangan",
-      "https://www.festivalscape.com/?p=2040",
-      "https://www.gmanetwork.com/news/balitambayan/trending/942888/patunob-o-pagpatong-ng-imahen-ng-birheng-maria-sa-ulo-at-balikat-nakagagaling-umano-ng-karamdaman/story/",
-      "https://www.projectlupad.com/?p=8378",
-      "https://mindanews.com/top-stories/2025/04/50-foot-statue-of-jesus-is-misamis-orientals-top-pilgrimage-spot/",
-      "https://gcatholic.org/churches/asia-east/59435.htm"
-    ]
-  },
-  {
-    "psgc": "104305000",
-    "town": "Cagayan De Oro",
-    "province": "Misamis Oriental",
-    "thin": false,
-    "lede": "Cagayan de Oro is the capital of Misamis Oriental and the main gateway to Northern Mindanao, a port city built along the Cagayan de Oro River. Visitors come to raft the river's rapids, explore forest parks in the hills above the city and use it as a base for Bukidnon and Camiguin.",
-    "summary": [
-      "Laguindingan Airport is about 46 km northwest of the city, and shuttle vans and taxis run to downtown.",
-      "Whitewater rafting runs year-round, with a beginner course of 14 rapids and advanced runs of 21.",
-      "Gaston Park, St. Augustine Cathedral, Plaza Divisoria and Museo de Oro are all downtown and easy to see in one morning.",
-      "Mapawa and the Gardens of Malasag are in the hills of Cugman, and Macahambus is in the uplands of Lumbia.",
-      "Eastbound buses (Balingoan for Camiguin, Gingoog, Butuan) and Bukidnon buses leave from Agora; westbound ones leave from the terminal in Bulua."
-    ],
-    "why": "Cagayan de Oro mixes city comforts with real adventure: you can raft in the morning, eat sinuglaw for lunch and walk the old plaza in the evening. It is also the practical hub for side trips to Dahilayan and Bukidnon and for the ferry to Camiguin.",
-    "when": "Rafting runs all year, and some guides prefer July to December when the river is higher; after heavy rain, check with your operator first. Come in the last week of August for the Higalaay Festival, which ends on August 28.",
-    "where_to_base": "Downtown around Divisoria and Gaston Park puts you near the old sights and the evening grill stalls. The Limketkai area in Lapasan has newer hotels and malls and is close to the Agora bus terminal.",
-    "who": "Adventure seekers, families, food lovers and travelers using the city as a jump-off for Bukidnon and Camiguin.",
-    "spots": [
-      {
-        "name": "Cagayan de Oro River whitewater rafting",
-        "type": "river",
-        "desc": "The city calls itself the whitewater rafting capital of the Philippines, and trips run all year on the Cagayan de Oro River. The beginner course starts at Mambuaya and covers 14 rapids in about 3 hours, while the advanced course from Ugiaban takes about 5 hours and runs all 21. A guide rides in every raft, and operators offer morning and afternoon schedules.",
-        "tip": "Mambuaya is about 30 to 45 minutes from the city proper; book with an accredited operator and keep your phone in a dry bag.",
-        "photo_query": "Cagayan de Oro River whitewater rafting"
-      },
-      {
-        "name": "Dahilayan Adventure Park",
-        "type": "park",
-        "desc": "This adventure park is in Barangay Dahilayan, Manolo Fortich, in the province of Bukidnon, not in Cagayan de Oro itself, but it is an easy day trip from the city. It has an 840-meter dual zipline, the Dropzone, a 120-foot freefall toward a man-made lake, and a ropes course in cool upland air.",
-        "tip": "Allow about 1.5 hours each way; vans from Agora go toward Camp Phillips, where habal-habal take you up, and the park closes around 5 p.m.",
-        "photo_query": "Dahilayan Adventure Park Bukidnon zipline"
-      },
-      {
-        "name": "Plaza Divisoria (Golden Friendship Park)",
-        "type": "park",
-        "desc": "Built in 1902 as a fire break, Divisoria is a long downtown park of five islands with monuments to Rizal, Bonifacio and Magsaysay and the Kiosko Kagawasan, which holds Napoleon Abueva's bronze statue of Mayor Justiniano Borja. After dark, stalls around the plaza grill chicken isaw, pork barbecue and tuna collars over charcoal. The Friday and Saturday Night Café that used to close the streets here may not run every week, so ask locally.",
-        "tip": "Come after sunset for the grill stalls and bring small bills.",
-        "photo_query": "Plaza Divisoria Cagayan de Oro"
-      },
-      {
-        "name": "Museo de Oro",
-        "type": "museum",
-        "desc": "The museum of Xavier University-Ateneo de Cagayan, founded in 1968 by Fr. Francisco Demetrio, SJ, as the Philippine Folklife Museum and Archives. It shows artifacts dug from the Huluga Caves and other Mindanao sites, Bukidnon and Maranao material culture, colonial-era relics and the city's history. It belongs to the campus heritage zone with the Immaculate Conception Church and Lucas Hall.",
-        "tip": "It is on the main campus downtown; check opening hours with the university before you go.",
-        "photo_query": "Museo de Oro Xavier University Cagayan de Oro"
-      },
-      {
-        "name": "Saint Augustine Metropolitan Cathedral",
-        "type": "church",
-        "desc": "The seat of the Archdiocese of Cagayan de Oro stands where Fray Agustín de San Pedro built the town's first church in 1624. The stone church raised between 1843 and 1851 was bombed in 1942, and the present Neo-Gothic cathedral was built after the war. It stands beside Gaston Park.",
-        "tip": "Visit between Masses and walk across to Gaston Park.",
-        "photo_query": "Saint Augustine Metropolitan Cathedral Cagayan de Oro"
-      },
-      {
-        "name": "Gaston Park",
-        "type": "park",
-        "desc": "The town's main plaza in the Spanish period, now named after pre-war mayor Segundo Gaston. Local patriots trained here during the Philippine-American War, and it was the site of the Battle of Cagayan de Misamis on April 7, 1900, recalled by a National Historical Institute marker placed in 2000. The round park sits between the cathedral and city hall, the old Casa Real.",
-        "tip": "Go in the late afternoon when it is cooler; Plaza Divisoria is a short walk away.",
-        "photo_query": "Gaston Park Cagayan de Oro"
-      },
-      {
-        "name": "Macahambus Cave and Gorge",
-        "type": "cave",
-        "desc": "On June 4, 1900, Filipino forces under Col. Apolinar Velez beat back American troops at Macahambus Hill, and a historical plaque marks the cave entrance. The short cave opens onto a view of the Cagayan de Oro River far below. The adventure park beside it adds a forest trail, a sky bridge over the gorge, rappelling and ziplines.",
-        "tip": "It is in the uplands of Barangay Lumbia; arrange a taxi or tour for the round trip and wear shoes with good grip.",
-        "photo_query": "Macahambus Cave Cagayan de Oro"
-      },
-      {
-        "name": "Mapawa Nature Park",
-        "type": "park",
-        "desc": "A 2,500-hectare forest reserve in the hills of Cugman, about 30 minutes from the city. Visitors rappel down a 65-foot waterfall, swim in spring-fed pools, ride horses, zipline and bike or hike to an old dao tree said to be 350 years old.",
-        "tip": "Go on a weekday morning, book rappelling ahead and bring a change of clothes for the pools.",
-        "photo_query": "Mapawa Nature Park Cagayan de Oro"
-      },
-      {
-        "name": "Gardens of Malasag Eco-Tourism Village",
-        "type": "park",
-        "desc": "Gardens on the slopes of the Cugman watershed overlooking Macajalar Bay, with a botanical garden, a mini-zoo, a small museum, a hanging bridge and a canopy walk. Villas, cottages and tents are available for overnight stays, and the restaurant serves Higaonon dishes.",
-        "tip": "Pair it with Mapawa, which is also in Cugman, for a full day in the hills.",
-        "photo_query": "Gardens of Malasag Cagayan de Oro"
-      },
-      {
-        "name": "Cogon Market",
-        "type": "market",
-        "desc": "A downtown public market where Kagay-anons go for a breakfast of sikwate, thick tablea hot chocolate, with puto maya, sticky rice. In 2024 vendors were also setting up a night market at dusk on nearby Lt. Guillermo Street, selling balut, pancit and lechon.",
-        "tip": "Come early in the morning for sikwate and puto maya, and keep an eye on your bag in the crowd.",
-        "photo_query": "Cogon Market Cagayan de Oro"
-      }
-    ],
-    "foods": [
-      {
-        "name": "Sinuglaw",
-        "desc": "Tuna kinilaw mixed with grilled pork belly, a Northern Mindanao pairing of sugba and kinilaw served as a starter around the city.",
-        "where": "Cucina Higala, a restaurant in a restored heritage house downtown"
-      },
-      {
-        "name": "Sikwate and puto maya",
-        "desc": "Hot chocolate made from tablea with sticky rice, the classic Kagay-anon breakfast or merienda.",
-        "where": "Cogon Market"
-      },
-      {
-        "name": "Pastel",
-        "desc": "Soft buns filled with yema custard, from neighboring Camiguin and sold all over the city as pasalubong.",
-        "where": "Pasalubong shops around Limketkai Center and the malls"
-      },
-      {
-        "name": "Jamon de Cagayan",
-        "desc": "A sweet-cured ham the city is known for and a common pasalubong to take home.",
-        "where": "Pasalubong shops and delis in the city"
-      },
-      {
-        "name": "Binaki",
-        "desc": "A steamed sweet corn cake wrapped in corn husk, a Northern Mindanao snack served in some city restaurants with vanilla ice cream.",
-        "where": "Cucina Higala and pasalubong stalls"
-      }
-    ],
-    "festivals": [
-      {
-        "name": "Higalaay Festival",
-        "when": "Week ending August 28",
-        "desc": "The city fiesta for St. Augustine, with the Kahimunan trade fair, a parade and the Kumbira culinary competition."
-      },
-      {
-        "name": "Kuyamis Festival",
-        "when": "Second week of January",
-        "desc": "Misamis Oriental's provincial festival, named after a small sweet coconut, which brings the towns of the province to Cagayan de Oro for a week of street dancing on the province's founding anniversary."
-      },
-      {
-        "name": "Pasko de Oro",
-        "when": "December",
-        "desc": "A Christmas festival on the Rio de Oro Boulevard along the river, with dragon boat races, street dancing and a trade fair."
-      }
-    ],
-    "history": {
-      "heading": "From Himologan to the city of gold",
-      "body": "Before the Spanish came, the people here lived in the hilltop settlement of Himologan, also called Huluga. Augustinian Recollect friars reached it in 1622, and in 1626 Fray Agustín de San Pedro persuaded Datu Salangsang to move the community down to the site of today's Gaston Park, which the friar fortified against raiders. The town grew around that plaza and the church beside it.\n\nOn June 4, 1900, local forces under Col. Apolinar Velez defeated American troops at Macahambus Hill. Cagayan became a chartered city under Republic Act No. 521, signed by President Elpidio Quirino on June 15, 1950. Emmanuel Pelaez is credited with adding de Oro to the old name Cagayan, a word for river, and the city now calls itself the City of Golden Friendship.",
-      "source": "https://en.wikipedia.org/wiki/Cagayan_de_Oro"
-    },
-    "getting_there": {
-      "intro": "Cagayan de Oro is the air, sea and road hub of Northern Mindanao, with flights from Manila, Cebu, Davao and Iloilo into Laguindingan Airport.",
-      "methods": [
-        {
-          "icon": "plane",
-          "title": "By plane to Laguindingan Airport",
-          "subtitle": "46 km, about 1 to 1.5 hours to downtown",
-          "detail": "Shuttle vans, metered taxis and yellow airport taxis wait outside the baggage claim exit and run to the city."
+    {
+        "psgc": "104303000",
+        "town": "Balingoan",
+        "province": "Misamis Oriental",
+        "thin": true,
+        "lede": "Balingoan is a small coastal town about 86 km east of Cagayan de Oro and the ferry port for Camiguin. Most travelers only pass through on the way to the island, though divers also stay on its Mantangale coast.",
+        "summary": [
+            "Balingoan Port is the main departure point for Camiguin, with roll-on/roll-off ferries to Benoni port in Mahinog.",
+            "The crossing takes about 1 to 1.5 hours; Super Shuttle Ferry and St. Benedict Ocean Shipping Lines both sail daily.",
+            "Check in at least 30 minutes before departure and bring a government ID that matches your booking.",
+            "Barangay Mantangale has a family-run PADI dive resort that has dived Camiguin and the Misamis Oriental coast since 1994.",
+            "The town fiesta is on May 29, in honor of San Alonzo Rodriguez."
+        ],
+        "why": "Balingoan is where the highway meets the sea crossing to Camiguin, so timing your bus to the ferry schedule makes the whole trip smoother. Divers can also base themselves at Mantangale and reach both mainland reefs and Camiguin.",
+        "when": "Travel early in the day: the first ferries leave before sunrise and the last ones to Camiguin go in mid-afternoon. Expect more passengers on long weekends, Holy Week and during Camiguin's Lanzones Festival in October.",
+        "where_to_base": "Most travelers sleep in Cagayan de Oro and catch an early bus, or cross the same day and stay on Camiguin. Divers stay in Barangay Mantangale.",
+        "who": "Camiguin-bound travelers, road trippers taking a car or motorbike across, and divers.",
+        "spots": [
+            {
+                "name": "Balingoan Port",
+                "type": "landmark",
+                "desc": "The ferry port for Camiguin, where roll-on/roll-off ships carry passengers, motorcycles and cars to Benoni port in Mahinog. Super Shuttle Ferry runs several trips a day from about 5 a.m. to mid-afternoon, and St. Benedict Ocean Shipping Lines also sails the route.",
+                "tip": "Confirm the day's schedule with the operators; boarding gates close 30 minutes before departure and late passengers are refused.",
+                "photo_query": "Balingoan Port ferry Camiguin"
+            },
+            {
+                "name": "Mantangale dive sites",
+                "type": "dive site",
+                "desc": "Barangay Mantangale is home to Mantangale Alibuag Dive Resort, a family-run PADI center with a house reef and its own dive boat. Nearby sites include a shallow coral garden with clownfish and damselfish where mandarinfish mate on late-afternoon dives, Bugtong Bato, a lone rock about seven minutes away by boat, and freshwater vents with large gorgonian fans.",
+                "tip": "Book dives ahead with the resort and ask about pairing mainland sites with a Camiguin dive day.",
+                "photo_query": "Mantangale Balingoan dive"
+            },
+            {
+                "name": "San Alonzo Rodriguez Parish Church",
+                "type": "church",
+                "desc": "Balingoan's Catholic parish, dedicated to San Alonzo Rodriguez, the town's patron. The town fiesta in his honor falls on May 29.",
+                "tip": "Ask a tricycle driver at the port to take you there if you have time before your ferry.",
+                "photo_query": "San Alonzo Rodriguez Church Balingoan"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Kuyamis coconut",
+                "desc": "The small, golden, sweet coconut of Misamis Oriental, which gave its name to the provincial festival. Buko from it makes a good drink while waiting for the boat.",
+                "where": "Vendors and stores around the port and the public market"
+            }
+        ],
+        "festivals": [
+            {
+                "name": "Balingoan Town Fiesta",
+                "when": "May 29",
+                "desc": "The feast of San Alonzo Rodriguez, the town's patron saint."
+            }
+        ],
+        "history": {
+            "heading": "John's fishing net",
+            "body": "Local legend traces the name to baling ni Juan, John's fishing net, later shortened to Balingoan. The area belonged to the town of Talisayan until March 1, 1952, when it became a municipality of its own.\n\nIt remains one of the smaller towns of Misamis Oriental, with nine barangays including the twin poblacions of Baukbauk and Lapinig. Its port became the main departure point for Camiguin, the island province across the strait, and most of the town's visitors still arrive by bus on their way to the ferry.",
+            "source": "https://en.wikipedia.org/wiki/Balingoan"
         },
-        {
-          "icon": "ferry",
-          "title": "By ferry to Macabalan port",
-          "subtitle": "overnight from Cebu",
-          "detail": "Ferries from Cebu and Manila dock at Macabalan, one of the busiest ports in Mindanao, a short taxi or jeepney ride from downtown."
+        "getting_there": {
+            "intro": "Balingoan is about 86 km east of Cagayan de Oro on the coastal highway to Butuan, and buses from Butuan also stop here.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "By bus from Agora terminal, Cagayan de Oro",
+                    "subtitle": "about 1.5 to 2 hours",
+                    "detail": "Buses bound for Balingoan or Butuan leave from the Agora (Eastbound) terminal; tell the conductor you are getting off at the port."
+                },
+                {
+                    "icon": "ferry",
+                    "title": "By ferry from Benoni, Camiguin",
+                    "subtitle": "about 1 to 1.5 hours",
+                    "detail": "Super Shuttle Ferry and St. Benedict ferries cross daily between Benoni in Mahinog and Balingoan, and both carry vehicles."
+                }
+            ],
+            "footer": "Tricycles wait at the port and along the highway for short rides around town."
         },
-        {
-          "icon": "bus",
-          "title": "By bus from Butuan, Iligan, Bukidnon or Davao",
-          "subtitle": "two main terminals",
-          "detail": "Eastbound and Bukidnon buses use the Agora terminal, and westbound buses from Iligan and the western coast arrive at the terminal in Bulua."
-        }
-      ],
-      "footer": "Fixed-route jeepneys, metered taxis, motorelas and Grab cover the city; habal-habal serve the upland barangays."
+        "local_tip": "Catch the earliest bus you can from Cagayan de Oro. Reaching the port before noon leaves room for a later boat if the one you wanted is full.",
+        "faq": [
+            {
+                "question": "How long is the ferry from Balingoan to Camiguin?",
+                "answer": "About 1 to 1.5 hours to Benoni port in Mahinog, depending on the operator."
+            },
+            {
+                "question": "How do I get from Cagayan de Oro to Balingoan port?",
+                "answer": "Take a Balingoan or Butuan bus from the Agora terminal, about 1.5 to 2 hours, and get off at the port."
+            },
+            {
+                "question": "Can I bring a car or motorbike to Camiguin?",
+                "answer": "Yes. The ferries are roll-on/roll-off and take cars and motorcycles for a separate fee."
+            },
+            {
+                "question": "Is there anything to do in Balingoan itself?",
+                "answer": "Diving at Mantangale is the main activity. Otherwise the town is mostly a transit stop for Camiguin."
+            }
+        ],
+        "tags": [
+            "Camiguin ferry",
+            "Port town",
+            "Diving",
+            "Road trip"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Balingoan",
+            "https://pamasahe.com/routes/benoni-balingoan-super-shuttle-ferry-schedule-fares",
+            "https://pamasahe.com/routes/benoni-camiguin-balingoan-misamis-st-benedict-ocean-shipping-lines-corp-schedule-fares",
+            "https://www.mantangale.com/?p=2096",
+            "https://travel.padi.com/dive-center/philippines/mantangale-alibuag-dive-resort-inc/",
+            "https://gcatholic.org/churches/asia-east/59438"
+        ]
     },
-    "local_tip": "Flying out of Laguindingan? Leave early and stop at the Divine Mercy Shrine in El Salvador on the way, and wear long pants or a skirt so you do not have to borrow a cover-up.",
-    "faq": [
-      {
-        "question": "How do I get from Laguindingan Airport to Cagayan de Oro?",
-        "answer": "Take a shuttle van or taxi from outside the baggage claim exit. The airport is about 46 km from the city, roughly 1 to 1.5 hours depending on traffic."
-      },
-      {
-        "question": "Is whitewater rafting in Cagayan de Oro OK for beginners?",
-        "answer": "Yes. The beginner course from Mambuaya runs 14 rapids in about 3 hours with a guide in every raft. The 21-rapid advanced course is longer and rougher."
-      },
-      {
-        "question": "How many days do I need in Cagayan de Oro?",
-        "answer": "Two to three days covers rafting and the downtown sights, a day in the hills at Mapawa or Macahambus, and a Dahilayan side trip. Add days if you are crossing to Camiguin."
-      },
-      {
-        "question": "Is Dahilayan in Cagayan de Oro?",
-        "answer": "No. Dahilayan Adventure Park is in Manolo Fortich, Bukidnon, about 1.5 hours away by road, but most visitors go on a day trip from Cagayan de Oro."
-      },
-      {
-        "question": "What pasalubong should I buy in Cagayan de Oro?",
-        "answer": "Pastel buns, jamon de Cagayan and binaki are the usual choices, sold in pasalubong shops around Limketkai and the malls."
-      }
-    ],
-    "tags": ["Whitewater rafting", "Adventure parks", "Heritage", "Street food", "Gateway city"],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Cagayan_de_Oro",
-      "https://en.wikipedia.org/wiki/Saint_Augustine_Metropolitan_Cathedral",
-      "https://en.wikipedia.org/wiki/Laguindingan_International_Airport",
-      "https://cagayandeoro.gov.ph/index.php/item/371-whitewater-rafting-adventure.html",
-      "https://cagayandeoro.gov.ph/index.php/item/372-gaston-park.html",
-      "https://cagayandeoro.gov.ph/index.php/item/369-golden-friendship-park-divisoria.html",
-      "https://cagayandeoro.gov.ph/index.php/item/367-mapawa-nature-park.html",
-      "https://cagayandeoro.gov.ph/index.php/item/366-macahambus-cave.html",
-      "https://cagayandeoro.gov.ph/index.php/item/363-higalaay-festival-city-fiesta.html",
-      "https://www.taraletsanywhere.com/things-to-do-in-cdo",
-      "https://www.sunstar.com.ph/cebu/eating-through-downtown-cdo-a-cebuana-food-crawl",
-      "https://www.xu.edu.ph/xavier-news/24-2014-2015/1278-rediscovering-the-country-s-first-folkloric-museum",
-      "https://mindanews.com/photo-of-the-day/2024/05/night-market-2/"
-    ]
-  },
-  {
-    "psgc": "104306000",
-    "town": "Claveria",
-    "province": "Misamis Oriental",
-    "thin": false,
-    "lede": "Claveria is the only landlocked town of Misamis Oriental, a cool upland municipality about an hour from Cagayan de Oro. Travelers stop at its view deck on the Villanueva-Claveria-Gingoog road, look for waterfalls in the barangays and visit the memorial to Cebu Pacific Flight 387.",
-    "summary": [
-      "Claveria sits at an average of about 650 meters above sea level, so it is noticeably cooler than the coast.",
-      "Vans and jeepneys from Cagayan de Oro reach the Poblacion in about an hour by way of Villanueva.",
-      "The Claveria View Deck in Barangay Lanise looks out over the Balatukan range and Mount Sumagaya.",
-      "Locals count around 200 waterfalls in the town; the municipal tourist office can tell you which ones are open to visitors.",
-      "Corn is the main crop, celebrated in the MAIS Festival on Araw ng Claveria, July 22."
-    ],
-    "why": "Claveria is a highland break close to the city: cool air, mountain views and waterfalls a short habal-habal ride from the road. It also sits on Route 955, the inland road to Gingoog, so it fits a loop through eastern Misamis Oriental.",
-    "when": "Claveria is wet for much of the year, with only two or three drier months, so aim for around March and April for clearer views and drier trails. July 22 brings the MAIS Festival street dancing.",
-    "where_to_base": "Most visitors come on a day trip from Cagayan de Oro. Road trippers headed east can continue along Route 955 and spend the night in Gingoog.",
-    "who": "Road trippers, waterfall hunters, mountaineers and anyone who wants cool weather near Cagayan de Oro.",
-    "spots": [
-      {
-        "name": "Claveria View Deck",
-        "type": "viewpoint",
-        "desc": "A roadside view deck in Barangay Lanise on Route 955, the Villanueva-Claveria-Gingoog road. It looks over the Balatukan Mountain Range and Mount Sumagaya and is a regular rest stop for motorists, with parking and a small entrance fee. It opens daily from 9 a.m. to 5 p.m.",
-        "tip": "Come early in the day and bring a jacket; it is much cooler here than in Cagayan de Oro.",
-        "photo_query": "Claveria View Deck Misamis Oriental"
-      },
-      {
-        "name": "Mount Sumagaya",
-        "type": "mountain",
-        "desc": "A 2,248-meter peak of the Central Mindanao Cordillera within Claveria's jurisdiction, with the Mat-i Trail as the easiest route up. Cebu Pacific Flight 387 crashed on its slopes on February 2, 1998, killing all 104 people aboard. Its high point on the Gingoog side is known as Mount Lumot, and climbers often traverse the two.",
-        "tip": "This is a multi-day climb: register with the barangay, hire a local guide and confirm that the trail is open before you go.",
-        "photo_query": "Mount Sumagaya Claveria"
-      },
-      {
-        "name": "Kilobag Falls",
-        "type": "waterfall",
-        "desc": "A cool-water waterfall in Barangay Mat-i, roughly 3 km from the highway, where locals swim and picnic. Its name comes from Lumad folklore about a huge eel that twisted the fishermen's hooks, nalobag. The Mat-i Twin Falls are in the same barangay.",
-        "tip": "Ask in Mat-i for the path and wear sandals or shoes with good grip.",
-        "photo_query": "Kilobag Falls Claveria Misamis Oriental"
-      },
-      {
-        "name": "Aposkahoy waterfalls",
-        "type": "waterfall",
-        "desc": "Barangay Aposkahoy has several waterfalls, among them Danggayon (San Rico) Falls, San Roque Falls, Kilome (Man-ibay) Falls and Lantawon Falls. Some are close to the road and others need a harder trail, and a few are closed to visitors.",
-        "tip": "Check with the municipal tourist office which falls are open and arrange a local guide.",
-        "photo_query": "Danggayon Falls Aposkahoy Claveria"
-      },
-      {
-        "name": "Misamis Oriental Flight 387 Shrine",
-        "type": "landmark",
-        "desc": "A memorial to the 104 passengers and crew of Cebu Pacific Flight 387, near the Villanueva-Claveria-Gingoog road in the Aposkahoy area. The provincial government opened a tourism complex with a botanical garden around it in February 2021 and renamed and rehabilitated the shrine in 2023. Gingoog also claims the site, so you may see it listed under either place.",
-        "tip": "Visit quietly; families and officials gather here every February 2 for the anniversary of the crash.",
-        "photo_query": "Flight 387 Shrine Misamis Oriental"
-      }
-    ],
-    "foods": [
-      {
-        "name": "Claveria corn",
-        "desc": "Corn is the town's main crop and the reason for the MAIS Festival. Fresh ears are easy to find in season.",
-        "where": "Claveria public market"
-      },
-      {
-        "name": "Highland vegetables and onions",
-        "desc": "The cool farms here grow tomatoes, bell peppers and onions, and the Department of Agriculture has held an allium harvest festival in Claveria.",
-        "where": "Claveria public market and farm stands"
-      }
-    ],
-    "festivals": [
-      {
-        "name": "Araw ng Claveria and MAIS Festival",
-        "when": "July 22",
-        "desc": "The founding anniversary, a local holiday by law, celebrated with the MAIS Festival street dancing competition in honor of corn."
-      },
-      {
-        "name": "Claveria Town Fiesta",
-        "when": "February",
-        "desc": "The town fiesta, with a parade through the Poblacion, whose mother parish is Our Lady of Lourdes."
-      }
-    ],
-    "history": {
-      "heading": "From Tikala to Claveria",
-      "body": "The area was once called Tikala, a native term for wonder. In 1912 Fr. Juan Yras renamed it Claveria after the Spanish Governor-General Narciso Clavería y Zaldúa. It became a separate municipality on July 22, 1950, through Executive Order No. 334, and that date is now a local holiday under Republic Act No. 11133.\n\nClaveria covers the largest land area in Misamis Oriental and is its only landlocked town, with elevations from about 290 to 955 meters. On February 2, 1998, Cebu Pacific Flight 387 from Manila by way of Tacloban crashed on Mount Sumagaya as it approached Lumbia Airport in Cagayan de Oro, and the province marks the date every year.",
-      "source": "https://en.wikipedia.org/wiki/Claveria,_Misamis_Oriental"
-    },
-    "getting_there": {
-      "intro": "Claveria is inland, up the mountain road from Villanueva and about an hour by road from Cagayan de Oro.",
-      "methods": [
-        {
-          "icon": "bus",
-          "title": "By van or jeepney from Cagayan de Oro",
-          "subtitle": "about 1 hour",
-          "detail": "Vans for hire and jeepneys bound for Claveria run from Cagayan de Oro, leaving the coastal highway at Villanueva and climbing to the Poblacion."
+    {
+        "psgc": "104304000",
+        "town": "Binuangan",
+        "province": "Misamis Oriental",
+        "thin": true,
+        "lede": "Binuangan is the least populated town in Misamis Oriental, a small coastal municipality east of Cagayan de Oro. Pilgrims come for its Archdiocesan Shrine of Our Lady of Lourdes, the patunob blessing and a spring-fed pool by the bay that devotees believe heals.",
+        "summary": [
+            "Binuangan has eight barangays and about 8,300 residents, so the town proper is quiet and compact.",
+            "The Lourdes shrine is known for the patunob, when the image of the Virgin is set on a devotee's head and shoulders.",
+            "Devotees bathe in and drink from a pool beside the shrine, fed by a cold spring along the bay.",
+            "Crowds peak during Holy Week and the Patunob Festival in February.",
+            "It lies on the coastal highway between Salay and Sugbongcogon, on the bus route from Cagayan de Oro to Balingoan."
+        ],
+        "why": "Binuangan is a pilgrimage stop: people come to pray at the Lourdes shrine, receive the patunob and take home water from the pool. It fits easily into a drive east toward Balingoan and Camiguin.",
+        "when": "Holy Week and the Patunob Festival on the second Friday of February bring the biggest crowds. Come on an ordinary weekday for a calmer visit.",
+        "where_to_base": "Most visitors come on a day trip from Cagayan de Oro or stop on the way to Balingoan port, then stay in the city or on Camiguin.",
+        "who": "Catholic pilgrims, families seeking a blessing and travelers on the eastern coastal road.",
+        "spots": [
+            {
+                "name": "Archdiocesan Shrine of Our Lady of Lourdes",
+                "type": "church",
+                "desc": "Binuangan's parish church and shrine, named one of the pilgrim churches for the Jubilee Year 2025. It is known for the patunob, a blessing in which the image of the Virgin is placed on a devotee's head and shoulders, a practice locals believe began in the 1960s.",
+                "tip": "Dress modestly and ask at the parish office when the patunob is done; avoid Holy Week if you want a quiet visit.",
+                "photo_query": "Our Lady of Lourdes Shrine Binuangan Misamis Oriental"
+            },
+            {
+                "name": "Binuangan healing water pool",
+                "type": "spring",
+                "desc": "A pool beside the shrine and close to the beach, fed by water that flows from the feet of the shrine's image of the Birhen sa Lourdes. Devotees bathe in it and drink the water, which many believe has healing power.",
+                "tip": "Bring a clean bottle if you want to take water home, and a change of clothes if you plan to bathe.",
+                "photo_query": "Binuangan Lourdes healing pool"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Kuyamis coconut",
+                "desc": "Misamis Oriental's small, sweet, golden-colored coconut, common in the coastal towns and celebrated in the province's Kuyamis Festival.",
+                "where": "Stores and markets along the coastal highway"
+            }
+        ],
+        "festivals": [
+            {
+                "name": "Patunob Festival",
+                "when": "Second Friday of February",
+                "desc": "The feast of Our Lady of Lourdes, with a nine-day novena, a pontifical Mass, a drum and lyre competition among schools, the Patunob sa Birhen dance contest and a procession caravan."
+            }
+        ],
+        "history": {
+            "heading": "A young town with an older devotion",
+            "body": "Binuangan was founded on June 15, 1968. It has eight barangays, Dampias, Kitamban, Kitambis, Mabini, Mosangot, Nabataan, Poblacion and Valdeconcha, and with about 8,300 people in the 2024 census it is the least populated town in Misamis Oriental.\n\nIts parish is dedicated to Our Lady of Lourdes, and the patunob blessing performed there is believed to date to the 1960s. The devotion grew into the February Patunob Festival, and the church, now an archdiocesan shrine, was named a Jubilee 2025 pilgrim church by the Catholic bishops.",
+            "source": "https://en.wikipedia.org/wiki/Binuangan"
         },
-        {
-          "icon": "car",
-          "title": "By car on Route 955",
-          "subtitle": "Villanueva-Claveria-Gingoog road",
-          "detail": "The road continues east through the uplands to Gingoog, a scenic inland alternative to the coastal highway for travelers bound for Butuan."
-        }
-      ],
-      "footer": "Habal-habal are the usual ride to the waterfalls and the upland barangays."
-    },
-    "local_tip": "Pack a light jacket and rain gear even in summer. Claveria is cooler and wetter than Cagayan de Oro, and a habal-habal ride to the falls gets cold fast.",
-    "faq": [
-      {
-        "question": "How far is Claveria from Cagayan de Oro?",
-        "answer": "About an hour by van or jeepney, by way of Villanueva."
-      },
-      {
-        "question": "What is Claveria known for?",
-        "answer": "Cool upland weather, the view deck on Route 955, its many waterfalls, Mount Sumagaya and its corn and vegetable farms."
-      },
-      {
-        "question": "Where is the Flight 387 memorial?",
-        "answer": "Near the Villanueva-Claveria-Gingoog road in the Aposkahoy area, inside a tourism complex the province opened in 2021. Gingoog also claims the site."
-      },
-      {
-        "question": "Can I do Claveria as a day trip?",
-        "answer": "Yes. Leave Cagayan de Oro early, stop at the view deck and one or two waterfalls, and be back by evening."
-      }
-    ],
-    "tags": ["Highlands", "Waterfalls", "View deck", "Mountain climbing", "Route 955"],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Claveria,_Misamis_Oriental",
-      "https://en.wikipedia.org/wiki/Mount_Sumagaya",
-      "https://en.wikipedia.org/wiki/Cebu_Pacific_Flight_387",
-      "https://mindanews.com/photo-of-the-day/2024/07/kilobag-falls/",
-      "https://abipolph.blogspot.com/2022/10/11-majestic-waterfalls-in-claveria.html",
-      "https://www.sunstar.com.ph/cagayan-de-oro/local-news/capitol-to-transform-cebu-pacific-flight-387-shrine-into-agri-tourism-site",
-      "https://www.ustp.edu.ph/ustp-claveria-joins-75th-araw-ng-claveria-festive-march/",
-      "https://cagayandeoro.da.gov.ph/?p=87263"
-    ]
-  },
-  {
-    "psgc": "104307000",
-    "town": "El Salvador",
-    "province": "Misamis Oriental",
-    "thin": false,
-    "lede": "El Salvador is a small coastal city on Macajalar Bay between Cagayan de Oro and Laguindingan Airport. Its draw is the Divine Mercy Shrine, a 50-foot statue of Christ on a hill above the bay, and since 2024 it also has the first planetarium in Mindanao.",
-    "summary": [
-      "The Divine Mercy Shrine in Barangay PSB-Ulaliman is about 30 minutes by taxi from Laguindingan Airport, so many travelers visit on arrival or before a flight.",
-      "Dress modestly: visitors in shorts or revealing clothes are handed a blue cloth to cover up.",
-      "Holy Week is the busiest time at the shrine, and devotees also crowd it on Divine Mercy Sunday, the Sunday after Easter.",
-      "The DOST-PAGASA Mindanao Planetarium in Barangay Molugan opened in May 2024 and runs shows by reservation.",
-      "The El Salvador Night Café in the Poblacion serves barbecue and beer with live bands."
-    ],
-    "why": "El Salvador is an easy and meaningful stop for pilgrims and for anyone with a few hours near Laguindingan Airport. The view of Macajalar Bay from the hilltop statue is worth the steps even if you are not on a pilgrimage.",
-    "when": "Skip Holy Week if you want a quiet visit, since the shrine is the province's main Holy Week pilgrimage site. Mornings and late afternoons are cooler for the climb to the statue.",
-    "where_to_base": "Cagayan de Oro, a short drive east, has the most hotels. El Salvador works best as a stop between the city and the airport.",
-    "who": "Pilgrims, families and travelers with a layover near Laguindingan Airport.",
-    "spots": [
-      {
-        "name": "Divine Mercy Shrine",
-        "type": "church",
-        "desc": "A 50-foot statue of Jesus as the Divine Mercy stands on Divine Mercy Hills, a nine-hectare complex in Barangay PSB-Ulaliman overlooking Macajalar Bay. It was finished in 2008 with donations from devotees, and about 200 steps lead up to the statue. Visitors hear Mass, pray the Stations of the Cross and give a small donation instead of an entrance fee.",
-        "tip": "Ride a bus or jeepney to the turnoff on the highway and a motorcycle up the hill, or take a taxi from Laguindingan Airport in about 30 minutes; wear long pants or a skirt.",
-        "photo_query": "Divine Mercy Shrine El Salvador Misamis Oriental"
-      },
-      {
-        "name": "DOST-PAGASA Mindanao Planetarium",
-        "type": "museum",
-        "desc": "PAGASA opened this planetarium on May 17, 2024, at its station in Barangay Molugan, the first one in Mindanao. It has a dome theater for astronomy shows and telescopes for stargazing sessions.",
-        "tip": "Reserve ahead through the PAGASA Mindanao regional office, since shows are scheduled by booking.",
-        "photo_query": "PAGASA Mindanao Planetarium El Salvador"
-      },
-      {
-        "name": "Our Lady of the Snows Parish Church",
-        "type": "church",
-        "desc": "A newly built parish church in the city, dedicated to Our Lady of the Snows, whose feast on August 5 is one of El Salvador's fiestas.",
-        "tip": "Visit on the same morning as the Divine Mercy Shrine.",
-        "photo_query": "Our Lady of Snows Parish El Salvador Misamis Oriental"
-      },
-      {
-        "name": "El Salvador Night Café",
-        "type": "market",
-        "desc": "An open-air night spot in the Poblacion where stalls grill Filipino barbecue and serve beer, often with a live band.",
-        "tip": "Come after sunset on your way back from the shrine or the airport.",
-        "photo_query": "El Salvador Night Cafe Misamis Oriental"
-      },
-      {
-        "name": "Abaga and Sikiop Falls",
-        "type": "waterfall",
-        "desc": "Two waterfalls in the upland barangay of San Francisco de Asis, listed among the city's nature spots along with Tag-ilas Falls in Hinigdaan and Tuburan Spring in the Poblacion.",
-        "tip": "Ask at city hall for a guide and the current state of the trail before heading up.",
-        "photo_query": "Abaga Falls El Salvador Misamis Oriental"
-      }
-    ],
-    "foods": [
-      {
-        "name": "Barbecue at the Night Café",
-        "desc": "Skewers of Filipino pork barbecue grilled to order and eaten with rice or a cold beer, the main reason locals head to the Night Café.",
-        "where": "El Salvador Night Café, Poblacion"
-      }
-    ],
-    "festivals": [
-      {
-        "name": "Divine Mercy Sunday",
-        "when": "Sunday after Easter",
-        "desc": "The feast of the city's patron, the Divine Mercy, when thousands of devotees gather at the shrine."
-      },
-      {
-        "name": "Feast of Our Lady of the Snows",
-        "when": "August 5",
-        "desc": "The parish fiesta of Our Lady of the Snows."
-      },
-      {
-        "name": "Charter Day",
-        "when": "June 27",
-        "desc": "The anniversary of El Salvador's cityhood law, ratified in 2007."
-      }
-    ],
-    "history": {
-      "heading": "The town that fed its neighbors",
-      "body": "The area was first known as Taganipa, Tagnipa or Taguipa, after its many nipa huts. Its later name, El Salvador or the savior, is said to come from a time when it supplied crops to neighboring towns hit by famine. The municipality was created on June 15, 1948, from the barrios of El Salvador and Molugan.\n\nCityhood came through Republic Act No. 9435, ratified on June 27, 2007. The Supreme Court reversed it in rulings in 2008 and 2010 before affirming it on February 15, 2011. The Divine Mercy Shrine, finished in 2008, has since become the city's best-known landmark.",
-      "source": "https://en.wikipedia.org/wiki/El_Salvador,_Misamis_Oriental"
-    },
-    "getting_there": {
-      "intro": "El Salvador is on the national highway between Cagayan de Oro and Laguindingan Airport.",
-      "methods": [
-        {
-          "icon": "car",
-          "title": "By taxi from Laguindingan Airport",
-          "subtitle": "about 30 minutes to the shrine",
-          "detail": "Taxis and Grab cars from the airport can take you to the Divine Mercy Shrine and on to Cagayan de Oro afterward."
+        "getting_there": {
+            "intro": "Binuangan is on the coastal highway east of Cagayan de Oro, between Salay and Sugbongcogon.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "By bus from Agora terminal, Cagayan de Oro",
+                    "subtitle": "about 1.5 to 2 hours",
+                    "detail": "Take a bus bound for Balingoan or Butuan and ask to get off at Binuangan; the shrine is by the shore."
+                },
+                {
+                    "icon": "car",
+                    "title": "By car on the coastal highway",
+                    "subtitle": "east of Balingasag",
+                    "detail": "Drive east past Balingasag and Salay; Binuangan is the next town, a short way before Sugbongcogon and Balingoan."
+                }
+            ],
+            "footer": "Tricycles and habal-habal handle short trips from the highway."
         },
-        {
-          "icon": "bus",
-          "title": "By bus or jeepney from Cagayan de Oro",
-          "subtitle": "westbound from Bulua",
-          "detail": "Westbound buses and jeepneys pass El Salvador; get off at the shrine turnoff and take a motorcycle up the hill."
-        }
-      ],
-      "footer": "Tricycles and habal-habal handle short trips around the Poblacion and up to the shrine."
+        "local_tip": "If you are heading to Camiguin, stop here on the way out from Cagayan de Oro and catch a later bus to Balingoan, since the same buses pass through.",
+        "faq": [
+            {
+                "question": "What is the patunob in Binuangan?",
+                "answer": "A blessing at the Lourdes shrine in which the image of the Virgin is placed on a devotee's head and shoulders. Locals believe the practice dates to the 1960s."
+            },
+            {
+                "question": "When is the Patunob Festival?",
+                "answer": "On the second Friday of February, after a nine-day novena for Our Lady of Lourdes."
+            },
+            {
+                "question": "How do I get to Binuangan from Cagayan de Oro?",
+                "answer": "Take a Balingoan or Butuan bus from the Agora terminal and get off at Binuangan, roughly 1.5 to 2 hours away."
+            },
+            {
+                "question": "Can you swim in the healing pool?",
+                "answer": "Devotees bathe in it and drink the water. Bring a change of clothes and treat it as a place of prayer."
+            }
+        ],
+        "tags": [
+            "Pilgrimage",
+            "Marian shrine",
+            "Healing water",
+            "Patunob"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Binuangan",
+            "https://www.festivalscape.com/?p=2040",
+            "https://www.gmanetwork.com/news/balitambayan/trending/942888/patunob-o-pagpatong-ng-imahen-ng-birheng-maria-sa-ulo-at-balikat-nakagagaling-umano-ng-karamdaman/story/",
+            "https://www.projectlupad.com/?p=8378",
+            "https://mindanews.com/top-stories/2025/04/50-foot-statue-of-jesus-is-misamis-orientals-top-pilgrimage-spot/",
+            "https://gcatholic.org/churches/asia-east/59435.htm"
+        ]
     },
-    "local_tip": "If you are flying out of Laguindingan, leave Cagayan de Oro a couple of hours early and stop at the shrine; it is right on the way to the airport.",
-    "faq": [
-      {
-        "question": "Is there an entrance fee at the Divine Mercy Shrine?",
-        "answer": "No. Visitors give a small donation to enter and pray."
-      },
-      {
-        "question": "What should I wear to the Divine Mercy Shrine?",
-        "answer": "Modest clothes. Visitors in shorts or revealing outfits are given a blue cloth to cover up."
-      },
-      {
-        "question": "How far is El Salvador from Laguindingan Airport?",
-        "answer": "About 30 minutes by taxi or Grab to the shrine."
-      },
-      {
-        "question": "Can I visit the Mindanao Planetarium?",
-        "answer": "Yes, by reservation through the PAGASA Mindanao regional office, which schedules shows and stargazing sessions."
-      }
-    ],
-    "tags": ["Pilgrimage", "Divine Mercy", "Planetarium", "Near the airport", "Macajalar Bay"],
-    "sources": [
-      "https://en.wikipedia.org/wiki/El_Salvador,_Misamis_Oriental",
-      "https://en.wikipedia.org/wiki/Divine_Mercy_Shrine_(Misamis_Oriental)",
-      "https://mindanews.com/top-stories/2025/04/50-foot-statue-of-jesus-is-misamis-orientals-top-pilgrimage-spot/",
-      "https://pagasa.dost.gov.ph/press-release/156",
-      "https://mb.com.ph/2024/5/19/explore-the-universe-at-mindanao-s-1st-planetarium"
-    ]
-  },
-  {
-    "psgc": "104308000",
-    "town": "Gingoog",
-    "province": "Misamis Oriental",
-    "thin": false,
-    "lede": "Gingoog is a coastal city on Gingoog Bay at the eastern end of Misamis Oriental, about 122 km from Cagayan de Oro and 74 km from Butuan. It is a base for waterfalls, a hilltop Christ the King shrine, an upland oolong tea farm and long climbs on Mount Lumot and Mount Balatukan.",
-    "summary": [
-      "Buses from Cagayan de Oro take about 3 to 4 hours, and from Butuan about 2 hours.",
-      "Tiklas Falls, the waterfall most visitors go to, is a 15 to 20 minute ride from the city proper and has cottages for picnics.",
-      "The Christ the King Shrine in Barangay Samay has a towering statue that faces east to the sunrise.",
-      "Mount Lumot and Mount Balatukan are multi-day climbs that need registration and local guides.",
-      "The city fiesta on May 22 honors Santa Rita de Cascia with the Sayaw Lubi-Lubi coconut dance."
-    ],
-    "why": "Gingoog has waterfalls, a mountain skyline and a calm bay, all on the road between Cagayan de Oro and Butuan. It is also the eastern end of Route 955, the inland road through Claveria, which makes for a good loop.",
-    "when": "Come in May for the city fiesta and the Sayaw Lubi-Lubi on May 22, or in the drier weeks around March and April for hikes and waterfalls. Ask about trail status before planning a climb, since the Lumot-Sumagaya-Balatukan routes have been closed at times.",
-    "where_to_base": "Stay in the city proper, which has hotels and inns; there is no lodging at Tiklas Falls, so day trips start from town.",
-    "who": "Road trippers between Cagayan de Oro and Butuan, waterfall lovers, pilgrims and experienced mountaineers.",
-    "spots": [
-      {
-        "name": "Tiklas Falls",
-        "type": "waterfall",
-        "desc": "Gingoog's best-known waterfall, a short ride from the city proper down a dirt road that turns off at a large roadside sign. Cottages near the water let you bring your own food and spend a few hours picnicking and swimming.",
-        "tip": "Go early on a weekday to have it mostly to yourself; there is a small entrance fee and no lodging on site.",
-        "photo_query": "Tiklas Falls Gingoog"
-      },
-      {
-        "name": "Christ the King Shrine",
-        "type": "church",
-        "desc": "A hilltop shrine in Barangay Samay with a towering statue of Christ the King, reported at 65 to 75 feet, that faces east to greet the sunrise. The site has an Art Deco style sanctuary and wide views from the top of the hill.",
-        "tip": "Come early in the morning for soft light on the statue, or in the late afternoon when it is cooler.",
-        "photo_query": "Christ the King Shrine Samay Gingoog"
-      },
-      {
-        "name": "Mount Lumot",
-        "type": "mountain",
-        "desc": "The 2,320-meter high point of the Sumagaya massif on the Gingoog side, climbed from Sitio Harrohay in Barangay Lunotan. The trail passes mossy forest, streams and the site where Cebu Pacific Flight 387 crashed in 1998, and the summit looks across to Mount Dulang-Dulang and the Kitanglad range. Most groups take three days.",
-        "tip": "Register with the barangay in Lunotan, hire a guide through the local KAPLAG Mountaineers and confirm the trail is open.",
-        "photo_query": "Mount Lumot Gingoog"
-      },
-      {
-        "name": "Mount Balatukan",
-        "type": "mountain",
-        "desc": "A 2,450-meter, potentially active stratovolcano with a caldera about 15 km long, protected since 2007 as the Mount Balatukan Range Natural Park. The park takes in parts of Gingoog, Claveria, Medina and Balingasag, and in Bukidnon belief the soul's journey after death ends at its summit.",
-        "tip": "Climbs take several days and need permits and guides; start with the city tourism office.",
-        "photo_query": "Mount Balatukan Misamis Oriental"
-      },
-      {
-        "name": "Kalagonoy Oolong Tea Plantation",
-        "type": "farm",
-        "desc": "An oolong plantation of about three hectares in Barangay Kalagonoy, which the province describes as the first oolong tea farm in the country, with a processing center built by the provincial government. A local cooperative produces the tea, and it received FDA registration in 2022.",
-        "tip": "Coordinate with the city tourism office before going up, and buy a pack of Kalagonoy oolong to take home.",
-        "photo_query": "Kalagonoy oolong tea plantation Gingoog"
-      },
-      {
-        "name": "Badiangon Water Park",
-        "type": "park",
-        "desc": "A city-run water park in Barangay San Juan with a swimming pool and a lagoon, open daily from 7 a.m. to 8 p.m. Outside food is not allowed, and proper swimwear is required.",
-        "tip": "Go on a weekday morning, and eat before you come since you cannot bring food in.",
-        "photo_query": "Badiangon Water Park Gingoog"
-      },
-      {
-        "name": "Old Poblacion ancestral houses",
-        "type": "heritage",
-        "desc": "Gingoog began as a Spanish mission in 1750, and two-story wooden ancestral houses in the Spanish colonial style still stand in the old downtown Poblacion.",
-        "tip": "Walk the downtown streets in the morning and view the houses from outside, since they are private homes.",
-        "photo_query": "Gingoog ancestral house Poblacion"
-      }
-    ],
-    "foods": [
-      {
-        "name": "Kalagonoy oolong tea",
-        "desc": "Oolong grown and processed in Barangay Kalagonoy by the Blooming Forest Workers Multi-Purpose Cooperative, the city's newest pasalubong.",
-        "where": "Ask at the Tatak Gingoog Arcade or the city tourism office"
-      }
-    ],
-    "festivals": [
-      {
-        "name": "Gingoog City Fiesta and Sayaw Lubi-Lubi",
-        "when": "May 22",
-        "desc": "The feast of Santa Rita de Cascia, the city's patroness, with the Sayaw Lubi-Lubi street dance built around coconut materials. The fiesta week also has the Bay-rotorera boat race and sail showcase on Gingoog Bay on May 20."
-      },
-      {
-        "name": "Singampo",
-        "when": "July 22",
-        "desc": "A Higaonon ritual held during the city's founding anniversary, with support from the city government."
-      }
-    ],
-    "history": {
-      "heading": "The City of Good Luck",
-      "body": "Gingoog takes its name from Hingoog, which means good luck in the language of a Manobo group, and the city still calls itself the City of Good Luck. Spanish missionaries established a mission here in 1750, and the settlement grew along the shore of Gingoog Bay.\n\nGingoog became a city through Republic Act No. 2668 in June 1960. Its economy was built on coconut, coffee and logging, and two-story wooden houses from that era still stand in the old Poblacion. Higaonon and Manobo communities in the uplands keep rituals such as the Singampo, which now forms part of the city's founding anniversary.",
-      "source": "https://en.wikipedia.org/wiki/Gingoog"
-    },
-    "getting_there": {
-      "intro": "Gingoog is on the coastal highway between Cagayan de Oro, about 122 km west, and Butuan, about 74 km east; the nearest airports are Laguindingan and Bancasi in Butuan.",
-      "methods": [
-        {
-          "icon": "bus",
-          "title": "By bus from Cagayan de Oro",
-          "subtitle": "about 3 to 4 hours",
-          "detail": "Buses bound for Butuan, including Bachelor Express, leave from the Agora terminal and stop in Gingoog; vans for hire also run the route."
+    {
+        "psgc": "104305000",
+        "town": "Cagayan de Oro",
+        "province": "Misamis Oriental",
+        "thin": false,
+        "lede": "Cagayan de Oro is the capital of Misamis Oriental and the main gateway to Northern Mindanao, a port city built along the Cagayan de Oro River. Visitors come to raft the river's rapids, explore forest parks in the hills above the city and use it as a base for Bukidnon and Camiguin.",
+        "summary": [
+            "Laguindingan Airport is about 46 km northwest of the city, and shuttle vans and taxis run to downtown.",
+            "Whitewater rafting runs year-round, with a beginner course of 14 rapids and advanced runs of 21.",
+            "Gaston Park, St. Augustine Cathedral, Plaza Divisoria and Museo de Oro are all downtown and easy to see in one morning.",
+            "Mapawa and the Gardens of Malasag are in the hills of Cugman, and Macahambus is in the uplands of Lumbia.",
+            "Eastbound buses (Balingoan for Camiguin, Gingoog, Butuan) and Bukidnon buses leave from Agora; westbound ones leave from the terminal in Bulua."
+        ],
+        "why": "Cagayan de Oro mixes city comforts with real adventure: you can raft in the morning, eat sinuglaw for lunch and walk the old plaza in the evening. It is also the practical hub for side trips to Dahilayan and Bukidnon and for the ferry to Camiguin.",
+        "when": "Rafting runs all year, and some guides prefer July to December when the river is higher; after heavy rain, check with your operator first. Come in the last week of August for the Higalaay Festival, which ends on August 28.",
+        "where_to_base": "Downtown around Divisoria and Gaston Park puts you near the old sights and the evening grill stalls. The Limketkai area in Lapasan has newer hotels and malls and is close to the Agora bus terminal.",
+        "who": "Adventure seekers, families, food lovers and travelers using the city as a jump-off for Bukidnon and Camiguin.",
+        "spots": [
+            {
+                "name": "Cagayan de Oro River whitewater rafting",
+                "type": "river",
+                "desc": "The city calls itself the whitewater rafting capital of the Philippines, and trips run all year on the Cagayan de Oro River. The beginner course starts at Mambuaya and covers 14 rapids in about 3 hours, while the advanced course from Ugiaban takes about 5 hours and runs all 21. A guide rides in every raft, and operators offer morning and afternoon schedules.",
+                "tip": "Mambuaya is about 30 to 45 minutes from the city proper; book with an accredited operator and keep your phone in a dry bag.",
+                "photo_query": "Cagayan de Oro River whitewater rafting"
+            },
+            {
+                "name": "Dahilayan Adventure Park",
+                "type": "park",
+                "desc": "This adventure park is in Barangay Dahilayan, Manolo Fortich, in the province of Bukidnon, not in Cagayan de Oro itself, but it is an easy day trip from the city. It has an 840-meter dual zipline, the Dropzone, a 120-foot freefall toward a man-made lake, and a ropes course in cool upland air.",
+                "tip": "Allow about 1.5 hours each way; vans from Agora go toward Camp Phillips, where habal-habal take you up, and the park closes around 5 p.m.",
+                "photo_query": "Dahilayan Adventure Park Bukidnon zipline"
+            },
+            {
+                "name": "Plaza Divisoria (Golden Friendship Park)",
+                "type": "park",
+                "desc": "Built in 1902 as a fire break, Divisoria is a long downtown park of five islands with monuments to Rizal, Bonifacio and Magsaysay and the Kiosko Kagawasan, which holds Napoleon Abueva's bronze statue of Mayor Justiniano Borja. After dark, stalls around the plaza grill chicken isaw, pork barbecue and tuna collars over charcoal. The Friday and Saturday Night Café that used to close the streets here may not run every week, so ask locally.",
+                "tip": "Come after sunset for the grill stalls and bring small bills.",
+                "photo_query": "Plaza Divisoria Cagayan de Oro"
+            },
+            {
+                "name": "Museo de Oro",
+                "type": "museum",
+                "desc": "The museum of Xavier University-Ateneo de Cagayan, founded in 1968 by Fr. Francisco Demetrio, SJ, as the Philippine Folklife Museum and Archives. It shows artifacts dug from the Huluga Caves and other Mindanao sites, Bukidnon and Maranao material culture, colonial-era relics and the city's history. It belongs to the campus heritage zone with the Immaculate Conception Church and Lucas Hall.",
+                "tip": "It is on the main campus downtown; check opening hours with the university before you go.",
+                "photo_query": "Museo de Oro Xavier University Cagayan de Oro"
+            },
+            {
+                "name": "Saint Augustine Metropolitan Cathedral",
+                "type": "church",
+                "desc": "The seat of the Archdiocese of Cagayan de Oro stands where Fray Agustín de San Pedro built the town's first church in 1624. The stone church raised between 1843 and 1851 was bombed in 1942, and the present Neo-Gothic cathedral was built after the war. It stands beside Gaston Park.",
+                "tip": "Visit between Masses and walk across to Gaston Park.",
+                "photo_query": "Saint Augustine Metropolitan Cathedral Cagayan de Oro"
+            },
+            {
+                "name": "Gaston Park",
+                "type": "park",
+                "desc": "The town's main plaza in the Spanish period, now named after pre-war mayor Segundo Gaston. Local patriots trained here during the Philippine-American War, and it was the site of the Battle of Cagayan de Misamis on April 7, 1900, recalled by a National Historical Institute marker placed in 2000. The round park sits between the cathedral and city hall, the old Casa Real.",
+                "tip": "Go in the late afternoon when it is cooler; Plaza Divisoria is a short walk away.",
+                "photo_query": "Gaston Park Cagayan de Oro"
+            },
+            {
+                "name": "Macahambus Cave and Gorge",
+                "type": "cave",
+                "desc": "On June 4, 1900, Filipino forces under Col. Apolinar Velez beat back American troops at Macahambus Hill, and a historical plaque marks the cave entrance. The short cave opens onto a view of the Cagayan de Oro River far below. The adventure park beside it adds a forest trail, a sky bridge over the gorge, rappelling and ziplines.",
+                "tip": "It is in the uplands of Barangay Lumbia; arrange a taxi or tour for the round trip and wear shoes with good grip.",
+                "photo_query": "Macahambus Cave Cagayan de Oro"
+            },
+            {
+                "name": "Mapawa Nature Park",
+                "type": "park",
+                "desc": "A 2,500-hectare forest reserve in the hills of Cugman, about 30 minutes from the city. Visitors rappel down a 65-foot waterfall, swim in spring-fed pools, ride horses, zipline and bike or hike to an old dao tree said to be 350 years old.",
+                "tip": "Go on a weekday morning, book rappelling ahead and bring a change of clothes for the pools.",
+                "photo_query": "Mapawa Nature Park Cagayan de Oro"
+            },
+            {
+                "name": "Gardens of Malasag Eco-Tourism Village",
+                "type": "park",
+                "desc": "Gardens on the slopes of the Cugman watershed overlooking Macajalar Bay, with a botanical garden, a mini-zoo, a small museum, a hanging bridge and a canopy walk. Villas, cottages and tents are available for overnight stays, and the restaurant serves Higaonon dishes.",
+                "tip": "Pair it with Mapawa, which is also in Cugman, for a full day in the hills.",
+                "photo_query": "Gardens of Malasag Cagayan de Oro"
+            },
+            {
+                "name": "Cogon Market",
+                "type": "market",
+                "desc": "A downtown public market where Kagay-anons go for a breakfast of sikwate, thick tablea hot chocolate, with puto maya, sticky rice. In 2024 vendors were also setting up a night market at dusk on nearby Lt. Guillermo Street, selling balut, pancit and lechon.",
+                "tip": "Come early in the morning for sikwate and puto maya, and keep an eye on your bag in the crowd.",
+                "photo_query": "Cogon Market Cagayan de Oro"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Sinuglaw",
+                "desc": "Tuna kinilaw mixed with grilled pork belly, a Northern Mindanao pairing of sugba and kinilaw served as a starter around the city.",
+                "where": "Cucina Higala, a restaurant in a restored heritage house downtown"
+            },
+            {
+                "name": "Sikwate and puto maya",
+                "desc": "Hot chocolate made from tablea with sticky rice, the classic Kagay-anon breakfast or merienda.",
+                "where": "Cogon Market"
+            },
+            {
+                "name": "Pastel",
+                "desc": "Soft buns filled with yema custard, from neighboring Camiguin and sold all over the city as pasalubong.",
+                "where": "Pasalubong shops around Limketkai Center and the malls"
+            },
+            {
+                "name": "Jamon de Cagayan",
+                "desc": "A sweet-cured ham the city is known for and a common pasalubong to take home.",
+                "where": "Pasalubong shops and delis in the city"
+            },
+            {
+                "name": "Binaki",
+                "desc": "A steamed sweet corn cake wrapped in corn husk, a Northern Mindanao snack served in some city restaurants with vanilla ice cream.",
+                "where": "Cucina Higala and pasalubong stalls"
+            }
+        ],
+        "festivals": [
+            {
+                "name": "Higalaay Festival",
+                "when": "Week ending August 28",
+                "desc": "The city fiesta for St. Augustine, with the Kahimunan trade fair, a parade and the Kumbira culinary competition."
+            },
+            {
+                "name": "Kuyamis Festival",
+                "when": "Second week of January",
+                "desc": "Misamis Oriental's provincial festival, named after a small sweet coconut, which brings the towns of the province to Cagayan de Oro for a week of street dancing on the province's founding anniversary."
+            },
+            {
+                "name": "Pasko de Oro",
+                "when": "December",
+                "desc": "A Christmas festival on the Rio de Oro Boulevard along the river, with dragon boat races, street dancing and a trade fair."
+            }
+        ],
+        "history": {
+            "heading": "From Himologan to the city of gold",
+            "body": "Before the Spanish came, the people here lived in the hilltop settlement of Himologan, also called Huluga. Augustinian Recollect friars reached it in 1622, and in 1626 Fray Agustín de San Pedro persuaded Datu Salangsang to move the community down to the site of today's Gaston Park, which the friar fortified against raiders. The town grew around that plaza and the church beside it.\n\nOn June 4, 1900, local forces under Col. Apolinar Velez defeated American troops at Macahambus Hill. Cagayan became a chartered city under Republic Act No. 521, signed by President Elpidio Quirino on June 15, 1950. Emmanuel Pelaez is credited with adding de Oro to the old name Cagayan, a word for river, and the city now calls itself the City of Golden Friendship.",
+            "source": "https://en.wikipedia.org/wiki/Cagayan_de_Oro"
         },
-        {
-          "icon": "bus",
-          "title": "By bus from Butuan",
-          "subtitle": "about 2 hours",
-          "detail": "Westbound buses toward Cagayan de Oro pass through Gingoog."
+        "getting_there": {
+            "intro": "Cagayan de Oro is the air, sea and road hub of Northern Mindanao, with flights from Manila, Cebu, Davao and Iloilo into Laguindingan Airport.",
+            "methods": [
+                {
+                    "icon": "plane",
+                    "title": "By plane to Laguindingan Airport",
+                    "subtitle": "46 km, about 1 to 1.5 hours to downtown",
+                    "detail": "Shuttle vans, metered taxis and yellow airport taxis wait outside the baggage claim exit and run to the city."
+                },
+                {
+                    "icon": "ferry",
+                    "title": "By ferry to Macabalan port",
+                    "subtitle": "overnight from Cebu",
+                    "detail": "Ferries from Cebu and Manila dock at Macabalan, one of the busiest ports in Mindanao, a short taxi or jeepney ride from downtown."
+                },
+                {
+                    "icon": "bus",
+                    "title": "By bus from Butuan, Iligan, Bukidnon or Davao",
+                    "subtitle": "two main terminals",
+                    "detail": "Eastbound and Bukidnon buses use the Agora terminal, and westbound buses from Iligan and the western coast arrive at the terminal in Bulua."
+                }
+            ],
+            "footer": "Fixed-route jeepneys, metered taxis, motorelas and Grab cover the city; habal-habal serve the upland barangays."
         },
-        {
-          "icon": "car",
-          "title": "By car on Route 955",
-          "subtitle": "inland via Claveria",
-          "detail": "Drivers from Cagayan de Oro can take the Villanueva-Claveria-Gingoog road through the uplands instead of the coastal highway."
-        }
-      ],
-      "footer": "Tricycles and jeepneys cover the city proper; habal-habal go to upland barangays like Lunotan and Kalagonoy."
+        "local_tip": "Flying out of Laguindingan? Leave early and stop at the Divine Mercy Shrine in El Salvador on the way, and wear long pants or a skirt so you do not have to borrow a cover-up.",
+        "faq": [
+            {
+                "question": "How do I get from Laguindingan Airport to Cagayan de Oro?",
+                "answer": "Take a shuttle van or taxi from outside the baggage claim exit. The airport is about 46 km from the city, roughly 1 to 1.5 hours depending on traffic."
+            },
+            {
+                "question": "Is whitewater rafting in Cagayan de Oro OK for beginners?",
+                "answer": "Yes. The beginner course from Mambuaya runs 14 rapids in about 3 hours with a guide in every raft. The 21-rapid advanced course is longer and rougher."
+            },
+            {
+                "question": "How many days do I need in Cagayan de Oro?",
+                "answer": "Two to three days covers rafting and the downtown sights, a day in the hills at Mapawa or Macahambus, and a Dahilayan side trip. Add days if you are crossing to Camiguin."
+            },
+            {
+                "question": "Is Dahilayan in Cagayan de Oro?",
+                "answer": "No. Dahilayan Adventure Park is in Manolo Fortich, Bukidnon, about 1.5 hours away by road, but most visitors go on a day trip from Cagayan de Oro."
+            },
+            {
+                "question": "What pasalubong should I buy in Cagayan de Oro?",
+                "answer": "Pastel buns, jamon de Cagayan and binaki are the usual choices, sold in pasalubong shops around Limketkai and the malls."
+            }
+        ],
+        "tags": [
+            "Whitewater rafting",
+            "Adventure parks",
+            "Heritage",
+            "Street food",
+            "Gateway city"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Cagayan_de_Oro",
+            "https://en.wikipedia.org/wiki/Saint_Augustine_Metropolitan_Cathedral",
+            "https://en.wikipedia.org/wiki/Laguindingan_International_Airport",
+            "https://cagayandeoro.gov.ph/index.php/item/371-whitewater-rafting-adventure.html",
+            "https://cagayandeoro.gov.ph/index.php/item/372-gaston-park.html",
+            "https://cagayandeoro.gov.ph/index.php/item/369-golden-friendship-park-divisoria.html",
+            "https://cagayandeoro.gov.ph/index.php/item/367-mapawa-nature-park.html",
+            "https://cagayandeoro.gov.ph/index.php/item/366-macahambus-cave.html",
+            "https://cagayandeoro.gov.ph/index.php/item/363-higalaay-festival-city-fiesta.html",
+            "https://www.taraletsanywhere.com/things-to-do-in-cdo",
+            "https://www.sunstar.com.ph/cebu/eating-through-downtown-cdo-a-cebuana-food-crawl",
+            "https://www.xu.edu.ph/xavier-news/24-2014-2015/1278-rediscovering-the-country-s-first-folkloric-museum",
+            "https://mindanews.com/photo-of-the-day/2024/05/night-market-2/"
+        ]
     },
-    "local_tip": "Coming from Cagayan de Oro by car, take Route 955 through Claveria one way and the coastal highway the other, so you see both the uplands and the bay.",
-    "faq": [
-      {
-        "question": "How do I get to Gingoog from Cagayan de Oro?",
-        "answer": "Take a Butuan-bound bus from the Agora terminal, about 3 to 4 hours. With a car you can also use the inland road through Claveria."
-      },
-      {
-        "question": "What is Gingoog known for?",
-        "answer": "Tiklas Falls, the Christ the King Shrine in Samay, climbs on Mount Lumot and Mount Balatukan, and the oolong tea of Kalagonoy."
-      },
-      {
-        "question": "Can I climb Mount Lumot without a guide?",
-        "answer": "No. Register in Barangay Lunotan, hire a guide through KAPLAG Mountaineers and check that the trail is open before going."
-      },
-      {
-        "question": "When is the Gingoog fiesta?",
-        "answer": "May 22, the feast of Santa Rita de Cascia, with the Sayaw Lubi-Lubi street dance."
-      }
-    ],
-    "tags": ["Waterfalls", "Mountain climbing", "Pilgrimage", "Oolong tea", "Gingoog Bay"],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gingoog",
-      "https://en.wikivoyage.org/wiki/Gingoog",
-      "https://gingoog.gov.ph/?p=853",
-      "https://gingoog.gov.ph/?p=857",
-      "https://dreadrazz.blogspot.com/2015/02/tiklas-falls-and-how-to-get-there.html",
-      "https://www.projectlupad.com/transformation-of-christ-the-king-statue-in-the-philippines",
-      "https://www.pinoymountaineer.com/?p=1266",
-      "https://en.wikipedia.org/wiki/Mount_Balatukan",
-      "https://www.sunstar.com.ph/cagayan-de-oro/local-news/misors-1st-oolong-tea-processing-center-in-gingoog",
-      "https://mirror.pia.gov.ph/news/2022/10/21/fda-approves-sale-of-kalagonoy-oolong-tea-in-markets"
-    ]
-  },
-  {
-    "psgc": "104309000",
-    "town": "Gitagum",
-    "province": "Misamis Oriental",
-    "thin": true,
-    "lede": "Gitagum is a quiet coconut-farming town on the western coast of Misamis Oriental, about 40 km from Cagayan de Oro. Hikers come for the grassy twin peaks of Mount Anggas, a short sunrise climb about 25 minutes from Laguindingan Airport.",
-    "summary": [
-      "Gitagum is about 40 km west of Cagayan de Oro and borders Laguindingan, where the region's airport is.",
-      "Mount Anggas in Barangay Gregorio Pelaez is an open grassland range that suits beginners.",
-      "The traverse to Mount Kalinaw on the Libertad side takes about 1 to 2 hours, with no shade and no water along the way.",
-      "The coastal barangays of Burnay and Pangayawan have protected mangroves.",
-      "The town fiesta for the Santo Niño falls on the third Sunday of January."
-    ],
-    "why": "Gitagum is for travelers who want an easy sunrise hike with wide views, close to the airport. After the climb, the rest of the town is slow and rural, with coconut farms and a mangrove-lined shore.",
-    "when": "Hike in the drier months, around March to May, and start before dawn; the open grassland heats up fast once the sun is out. January brings the Santo Niño fiesta.",
-    "where_to_base": "Stay in Cagayan de Oro or near Laguindingan Airport and drive out before dawn for the hike.",
-    "who": "Beginner hikers, sunrise chasers and travelers with a free morning near Laguindingan Airport.",
-    "spots": [
-      {
-        "name": "Mount Anggas",
-        "type": "mountain",
-        "desc": "A grassland mountain range and nature preserve in Barangay Gregorio Pelaez, used for trekking and camping. Locals call it the Mineral Mountain for its rocky soil, and the open ridge gives a 360-degree view of the surrounding hills and, on clear days, the sea.",
-        "tip": "Start between 4 and 4:30 a.m. for sunrise and carry all the water you need, since there is none on the trail.",
-        "photo_query": "Mount Anggas Gitagum Misamis Oriental"
-      },
-      {
-        "name": "Mount Anggas-Mount Kalinaw traverse",
-        "type": "mountain",
-        "desc": "A beginner-friendly traverse, rated 3/9, that links Mount Anggas with Mount Kalinaw, also called Mount Peace, along the boundary of Gitagum and Libertad. The walk takes about 1 to 2 hours over open grass, and some hikers camp on the summit for sunset and sunrise.",
-        "tip": "Wear a hat and long sleeves; there is almost no tree cover.",
-        "photo_query": "Mount Kalinaw Mount Anggas traverse"
-      },
-      {
-        "name": "Burnay and Pangayawan mangroves",
-        "type": "other",
-        "desc": "The coastal barangays of Burnay and Pangayawan have mangrove stands that the town keeps protected. Burnay is also where the municipal tourism page points visitors for a beach day, at Burnay Sands Resort.",
-        "tip": "Ask at the barangay hall before walking into the mangroves, and stay out of protected areas.",
-        "photo_query": "Burnay Gitagum mangroves"
-      }
-    ],
-    "foods": [
-      {
-        "name": "Kuyamis coconut",
-        "desc": "Coconut is Gitagum's main crop, and the kuyamis, a small, sweet, golden variety, is the one Misamis Oriental names its provincial festival after.",
-        "where": "Gitagum public market"
-      },
-      {
-        "name": "Seniguelas and mango",
-        "desc": "Town farms also grow mango, banana and seniguelas, the small tart-sweet Spanish plum.",
-        "where": "Gitagum public market in season"
-      }
-    ],
-    "festivals": [
-      {
-        "name": "Feast of the Santo Niño",
-        "when": "Third Sunday of January",
-        "desc": "The town fiesta for Gitagum's patron, the Santo Niño, chosen by the early settlers."
-      }
-    ],
-    "history": {
-      "heading": "Named for a healing leaf",
-      "body": "Local tradition says a sick native was once treated by a healer using leaves of the tagum-tagum plant, and the place came to be called Gitagum. The early settlers also agreed on the Santo Niño as their patron, and his feast is still the town fiesta.\n\nExecutive Order No. 430 created the municipality on June 8, 1961, and it was inaugurated on July 17 that year. Today it is a farming town of eleven barangays, with coconut as the main crop alongside corn, tobacco, mango and banana, and small-scale fishing along its shore.",
-      "source": "https://en.wikipedia.org/wiki/Gitagum"
-    },
-    "getting_there": {
-      "intro": "Gitagum is on the national highway west of Cagayan de Oro, past El Salvador, Alubijid and Laguindingan.",
-      "methods": [
-        {
-          "icon": "car",
-          "title": "By car from Laguindingan Airport",
-          "subtitle": "about 25 minutes to Mount Anggas",
-          "detail": "Drive west along the highway into Gitagum, then inland to Barangay Gregorio Pelaez for the trail."
+    {
+        "psgc": "104306000",
+        "town": "Claveria",
+        "province": "Misamis Oriental",
+        "thin": false,
+        "lede": "Claveria is the only landlocked town of Misamis Oriental, a cool upland municipality about an hour from Cagayan de Oro. Travelers stop at its view deck on the Villanueva-Claveria-Gingoog road, look for waterfalls in the barangays and visit the memorial to Cebu Pacific Flight 387.",
+        "summary": [
+            "Claveria sits at an average of about 650 meters above sea level, so it is noticeably cooler than the coast.",
+            "Vans and jeepneys from Cagayan de Oro reach the Poblacion in about an hour by way of Villanueva.",
+            "The Claveria View Deck in Barangay Lanise looks out over the Balatukan range and Mount Sumagaya.",
+            "Locals count around 200 waterfalls in the town; the municipal tourist office can tell you which ones are open to visitors.",
+            "Corn is the main crop, celebrated in the MAIS Festival on Araw ng Claveria, July 22."
+        ],
+        "why": "Claveria is a highland break close to the city: cool air, mountain views and waterfalls a short habal-habal ride from the road. It also sits on Route 955, the inland road to Gingoog, so it fits a loop through eastern Misamis Oriental.",
+        "when": "Claveria is wet for much of the year, with only two or three drier months, so aim for around March and April for clearer views and drier trails. July 22 brings the MAIS Festival street dancing.",
+        "where_to_base": "Most visitors come on a day trip from Cagayan de Oro. Road trippers headed east can continue along Route 955 and spend the night in Gingoog.",
+        "who": "Road trippers, waterfall hunters, mountaineers and anyone who wants cool weather near Cagayan de Oro.",
+        "spots": [
+            {
+                "name": "Claveria View Deck",
+                "type": "viewpoint",
+                "desc": "A roadside view deck in Barangay Lanise on Route 955, the Villanueva-Claveria-Gingoog road. It looks over the Balatukan Mountain Range and Mount Sumagaya and is a regular rest stop for motorists, with parking and a small entrance fee. It opens daily from 9 a.m. to 5 p.m.",
+                "tip": "Come early in the day and bring a jacket; it is much cooler here than in Cagayan de Oro.",
+                "photo_query": "Claveria View Deck Misamis Oriental"
+            },
+            {
+                "name": "Mount Sumagaya",
+                "type": "mountain",
+                "desc": "A 2,248-meter peak of the Central Mindanao Cordillera within Claveria's jurisdiction, with the Mat-i Trail as the easiest route up. Cebu Pacific Flight 387 crashed on its slopes on February 2, 1998, killing all 104 people aboard. Its high point on the Gingoog side is known as Mount Lumot, and climbers often traverse the two.",
+                "tip": "This is a multi-day climb: register with the barangay, hire a local guide and confirm that the trail is open before you go.",
+                "photo_query": "Mount Sumagaya Claveria"
+            },
+            {
+                "name": "Kilobag Falls",
+                "type": "waterfall",
+                "desc": "A cool-water waterfall in Barangay Mat-i, roughly 3 km from the highway, where locals swim and picnic. Its name comes from Lumad folklore about a huge eel that twisted the fishermen's hooks, nalobag. The Mat-i Twin Falls are in the same barangay.",
+                "tip": "Ask in Mat-i for the path and wear sandals or shoes with good grip.",
+                "photo_query": "Kilobag Falls Claveria Misamis Oriental"
+            },
+            {
+                "name": "Aposkahoy waterfalls",
+                "type": "waterfall",
+                "desc": "Barangay Aposkahoy has several waterfalls, among them Danggayon (San Rico) Falls, San Roque Falls, Kilome (Man-ibay) Falls and Lantawon Falls. Some are close to the road and others need a harder trail, and a few are closed to visitors.",
+                "tip": "Check with the municipal tourist office which falls are open and arrange a local guide.",
+                "photo_query": "Danggayon Falls Aposkahoy Claveria"
+            },
+            {
+                "name": "Misamis Oriental Flight 387 Shrine",
+                "type": "landmark",
+                "desc": "A memorial to the 104 passengers and crew of Cebu Pacific Flight 387, near the Villanueva-Claveria-Gingoog road in the Aposkahoy area. The provincial government opened a tourism complex with a botanical garden around it in February 2021 and renamed and rehabilitated the shrine in 2023. Gingoog also claims the site, so you may see it listed under either place.",
+                "tip": "Visit quietly; families and officials gather here every February 2 for the anniversary of the crash.",
+                "photo_query": "Flight 387 Shrine Misamis Oriental"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Claveria corn",
+                "desc": "Corn is the town's main crop and the reason for the MAIS Festival. Fresh ears are easy to find in season.",
+                "where": "Claveria public market"
+            },
+            {
+                "name": "Highland vegetables and onions",
+                "desc": "The cool farms here grow tomatoes, bell peppers and onions, and the Department of Agriculture has held an allium harvest festival in Claveria.",
+                "where": "Claveria public market and farm stands"
+            }
+        ],
+        "festivals": [
+            {
+                "name": "Araw ng Claveria and MAIS Festival",
+                "when": "July 22",
+                "desc": "The founding anniversary, a local holiday by law, celebrated with the MAIS Festival street dancing competition in honor of corn."
+            },
+            {
+                "name": "Claveria Town Fiesta",
+                "when": "February",
+                "desc": "The town fiesta, with a parade through the Poblacion, whose mother parish is Our Lady of Lourdes."
+            }
+        ],
+        "history": {
+            "heading": "From Tikala to Claveria",
+            "body": "The area was once called Tikala, a native term for wonder. In 1912 Fr. Juan Yras renamed it Claveria after the Spanish Governor-General Narciso Clavería y Zaldúa. It became a separate municipality on July 22, 1950, through Executive Order No. 334, and that date is now a local holiday under Republic Act No. 11133.\n\nClaveria covers the largest land area in Misamis Oriental and is its only landlocked town, with elevations from about 290 to 955 meters. On February 2, 1998, Cebu Pacific Flight 387 from Manila by way of Tacloban crashed on Mount Sumagaya as it approached Lumbia Airport in Cagayan de Oro, and the province marks the date every year.",
+            "source": "https://en.wikipedia.org/wiki/Claveria,_Misamis_Oriental"
         },
-        {
-          "icon": "bus",
-          "title": "By bus or jeepney from Cagayan de Oro",
-          "subtitle": "about 40 km",
-          "detail": "Westbound buses and jeepneys toward Initao and Iligan pass through Gitagum; take a habal-habal from the highway to Gregorio Pelaez."
-        }
-      ],
-      "footer": "Habal-habal and tricycles are the way around the barangays."
+        "getting_there": {
+            "intro": "Claveria is inland, up the mountain road from Villanueva and about an hour by road from Cagayan de Oro.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "By van or jeepney from Cagayan de Oro",
+                    "subtitle": "about 1 hour",
+                    "detail": "Vans for hire and jeepneys bound for Claveria run from Cagayan de Oro, leaving the coastal highway at Villanueva and climbing to the Poblacion."
+                },
+                {
+                    "icon": "car",
+                    "title": "By car on Route 955",
+                    "subtitle": "Villanueva-Claveria-Gingoog road",
+                    "detail": "The road continues east through the uplands to Gingoog, a scenic inland alternative to the coastal highway for travelers bound for Butuan."
+                }
+            ],
+            "footer": "Habal-habal are the usual ride to the waterfalls and the upland barangays."
+        },
+        "local_tip": "Pack a light jacket and rain gear even in summer. Claveria is cooler and wetter than Cagayan de Oro, and a habal-habal ride to the falls gets cold fast.",
+        "faq": [
+            {
+                "question": "How far is Claveria from Cagayan de Oro?",
+                "answer": "About an hour by van or jeepney, by way of Villanueva."
+            },
+            {
+                "question": "What is Claveria known for?",
+                "answer": "Cool upland weather, the view deck on Route 955, its many waterfalls, Mount Sumagaya and its corn and vegetable farms."
+            },
+            {
+                "question": "Where is the Flight 387 memorial?",
+                "answer": "Near the Villanueva-Claveria-Gingoog road in the Aposkahoy area, inside a tourism complex the province opened in 2021. Gingoog also claims the site."
+            },
+            {
+                "question": "Can I do Claveria as a day trip?",
+                "answer": "Yes. Leave Cagayan de Oro early, stop at the view deck and one or two waterfalls, and be back by evening."
+            }
+        ],
+        "tags": [
+            "Highlands",
+            "Waterfalls",
+            "View deck",
+            "Mountain climbing",
+            "Route 955"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Claveria,_Misamis_Oriental",
+            "https://en.wikipedia.org/wiki/Mount_Sumagaya",
+            "https://en.wikipedia.org/wiki/Cebu_Pacific_Flight_387",
+            "https://mindanews.com/photo-of-the-day/2024/07/kilobag-falls/",
+            "https://abipolph.blogspot.com/2022/10/11-majestic-waterfalls-in-claveria.html",
+            "https://www.sunstar.com.ph/cagayan-de-oro/local-news/capitol-to-transform-cebu-pacific-flight-387-shrine-into-agri-tourism-site",
+            "https://www.ustp.edu.ph/ustp-claveria-joins-75th-araw-ng-claveria-festive-march/",
+            "https://cagayandeoro.da.gov.ph/?p=87263"
+        ]
     },
-    "local_tip": "Buy your water and snacks the night before. You will be starting the climb long before the stores in town open.",
-    "faq": [
-      {
-        "question": "How long is the Mount Anggas hike?",
-        "answer": "The traverse to Mount Kalinaw takes about 1 to 2 hours. Most hikers start around 4 a.m. to reach the top by sunrise."
-      },
-      {
-        "question": "Is Mount Anggas good for beginners?",
-        "answer": "Yes. It is rated 3/9 and the climb is gentle, but the trail is exposed and has no water, so bring plenty."
-      },
-      {
-        "question": "How do I get to Gitagum from Cagayan de Oro?",
-        "answer": "Take a westbound bus or jeepney toward Initao or Iligan, about 40 km, then a habal-habal to the trail."
-      },
-      {
-        "question": "When is the Gitagum fiesta?",
-        "answer": "On the third Sunday of January, for the Santo Niño."
-      }
-    ],
-    "tags": ["Sunrise hike", "Grasslands", "Camping", "Near the airport", "Mangroves"],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gitagum",
-      "https://www.philatlas.com/mindanao/r10/misamis-oriental/gitagum.html",
-      "https://proudbisayabai.ph/destination/2025/11/04/conquer-misamis-oriental-s-gentle-giant-the-mt-anggas-mt-kalinaw-traverse",
-      "https://snapshot.canon-asia.com/eng/mystory/view/3911-mount-peace-mount-anggas-traverse",
-      "https://philstar.com/nation/2025/01/12/2413515/kuyamis-festival-recognized-major-feast"
-    ]
-  }
+    {
+        "psgc": "104307000",
+        "town": "El Salvador",
+        "province": "Misamis Oriental",
+        "thin": false,
+        "lede": "El Salvador is a small coastal city on Macajalar Bay between Cagayan de Oro and Laguindingan Airport. Its draw is the Divine Mercy Shrine, a 50-foot statue of Christ on a hill above the bay, and since 2024 it also has the first planetarium in Mindanao.",
+        "summary": [
+            "The Divine Mercy Shrine in Barangay PSB-Ulaliman is about 30 minutes by taxi from Laguindingan Airport, so many travelers visit on arrival or before a flight.",
+            "Dress modestly: visitors in shorts or revealing clothes are handed a blue cloth to cover up.",
+            "Holy Week is the busiest time at the shrine, and devotees also crowd it on Divine Mercy Sunday, the Sunday after Easter.",
+            "The DOST-PAGASA Mindanao Planetarium in Barangay Molugan opened in May 2024 and runs shows by reservation.",
+            "The El Salvador Night Café in the Poblacion serves barbecue and beer with live bands."
+        ],
+        "why": "El Salvador is an easy and meaningful stop for pilgrims and for anyone with a few hours near Laguindingan Airport. The view of Macajalar Bay from the hilltop statue is worth the steps even if you are not on a pilgrimage.",
+        "when": "Skip Holy Week if you want a quiet visit, since the shrine is the province's main Holy Week pilgrimage site. Mornings and late afternoons are cooler for the climb to the statue.",
+        "where_to_base": "Cagayan de Oro, a short drive east, has the most hotels. El Salvador works best as a stop between the city and the airport.",
+        "who": "Pilgrims, families and travelers with a layover near Laguindingan Airport.",
+        "spots": [
+            {
+                "name": "Divine Mercy Shrine",
+                "type": "church",
+                "desc": "A 50-foot statue of Jesus as the Divine Mercy stands on Divine Mercy Hills, a nine-hectare complex in Barangay PSB-Ulaliman overlooking Macajalar Bay. It was finished in 2008 with donations from devotees, and about 200 steps lead up to the statue. Visitors hear Mass, pray the Stations of the Cross and give a small donation instead of an entrance fee.",
+                "tip": "Ride a bus or jeepney to the turnoff on the highway and a motorcycle up the hill, or take a taxi from Laguindingan Airport in about 30 minutes; wear long pants or a skirt.",
+                "photo_query": "Divine Mercy Shrine El Salvador Misamis Oriental"
+            },
+            {
+                "name": "DOST-PAGASA Mindanao Planetarium",
+                "type": "museum",
+                "desc": "PAGASA opened this planetarium on May 17, 2024, at its station in Barangay Molugan, the first one in Mindanao. It has a dome theater for astronomy shows and telescopes for stargazing sessions.",
+                "tip": "Reserve ahead through the PAGASA Mindanao regional office, since shows are scheduled by booking.",
+                "photo_query": "PAGASA Mindanao Planetarium El Salvador"
+            },
+            {
+                "name": "Our Lady of the Snows Parish Church",
+                "type": "church",
+                "desc": "A newly built parish church in the city, dedicated to Our Lady of the Snows, whose feast on August 5 is one of El Salvador's fiestas.",
+                "tip": "Visit on the same morning as the Divine Mercy Shrine.",
+                "photo_query": "Our Lady of Snows Parish El Salvador Misamis Oriental"
+            },
+            {
+                "name": "El Salvador Night Café",
+                "type": "market",
+                "desc": "An open-air night spot in the Poblacion where stalls grill Filipino barbecue and serve beer, often with a live band.",
+                "tip": "Come after sunset on your way back from the shrine or the airport.",
+                "photo_query": "El Salvador Night Cafe Misamis Oriental"
+            },
+            {
+                "name": "Abaga and Sikiop Falls",
+                "type": "waterfall",
+                "desc": "Two waterfalls in the upland barangay of San Francisco de Asis, listed among the city's nature spots along with Tag-ilas Falls in Hinigdaan and Tuburan Spring in the Poblacion.",
+                "tip": "Ask at city hall for a guide and the current state of the trail before heading up.",
+                "photo_query": "Abaga Falls El Salvador Misamis Oriental"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Barbecue at the Night Café",
+                "desc": "Skewers of Filipino pork barbecue grilled to order and eaten with rice or a cold beer, the main reason locals head to the Night Café.",
+                "where": "El Salvador Night Café, Poblacion"
+            }
+        ],
+        "festivals": [
+            {
+                "name": "Divine Mercy Sunday",
+                "when": "Sunday after Easter",
+                "desc": "The feast of the city's patron, the Divine Mercy, when thousands of devotees gather at the shrine."
+            },
+            {
+                "name": "Feast of Our Lady of the Snows",
+                "when": "August 5",
+                "desc": "The parish fiesta of Our Lady of the Snows."
+            },
+            {
+                "name": "Charter Day",
+                "when": "June 27",
+                "desc": "The anniversary of El Salvador's cityhood law, ratified in 2007."
+            }
+        ],
+        "history": {
+            "heading": "The town that fed its neighbors",
+            "body": "The area was first known as Taganipa, Tagnipa or Taguipa, after its many nipa huts. Its later name, El Salvador or the savior, is said to come from a time when it supplied crops to neighboring towns hit by famine. The municipality was created on June 15, 1948, from the barrios of El Salvador and Molugan.\n\nCityhood came through Republic Act No. 9435, ratified on June 27, 2007. The Supreme Court reversed it in rulings in 2008 and 2010 before affirming it on February 15, 2011. The Divine Mercy Shrine, finished in 2008, has since become the city's best-known landmark.",
+            "source": "https://en.wikipedia.org/wiki/El_Salvador,_Misamis_Oriental"
+        },
+        "getting_there": {
+            "intro": "El Salvador is on the national highway between Cagayan de Oro and Laguindingan Airport.",
+            "methods": [
+                {
+                    "icon": "car",
+                    "title": "By taxi from Laguindingan Airport",
+                    "subtitle": "about 30 minutes to the shrine",
+                    "detail": "Taxis and Grab cars from the airport can take you to the Divine Mercy Shrine and on to Cagayan de Oro afterward."
+                },
+                {
+                    "icon": "bus",
+                    "title": "By bus or jeepney from Cagayan de Oro",
+                    "subtitle": "westbound from Bulua",
+                    "detail": "Westbound buses and jeepneys pass El Salvador; get off at the shrine turnoff and take a motorcycle up the hill."
+                }
+            ],
+            "footer": "Tricycles and habal-habal handle short trips around the Poblacion and up to the shrine."
+        },
+        "local_tip": "If you are flying out of Laguindingan, leave Cagayan de Oro a couple of hours early and stop at the shrine; it is right on the way to the airport.",
+        "faq": [
+            {
+                "question": "Is there an entrance fee at the Divine Mercy Shrine?",
+                "answer": "No. Visitors give a small donation to enter and pray."
+            },
+            {
+                "question": "What should I wear to the Divine Mercy Shrine?",
+                "answer": "Modest clothes. Visitors in shorts or revealing outfits are given a blue cloth to cover up."
+            },
+            {
+                "question": "How far is El Salvador from Laguindingan Airport?",
+                "answer": "About 30 minutes by taxi or Grab to the shrine."
+            },
+            {
+                "question": "Can I visit the Mindanao Planetarium?",
+                "answer": "Yes, by reservation through the PAGASA Mindanao regional office, which schedules shows and stargazing sessions."
+            }
+        ],
+        "tags": [
+            "Pilgrimage",
+            "Divine Mercy",
+            "Planetarium",
+            "Near the airport",
+            "Macajalar Bay"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/El_Salvador,_Misamis_Oriental",
+            "https://en.wikipedia.org/wiki/Divine_Mercy_Shrine_(Misamis_Oriental)",
+            "https://mindanews.com/top-stories/2025/04/50-foot-statue-of-jesus-is-misamis-orientals-top-pilgrimage-spot/",
+            "https://pagasa.dost.gov.ph/press-release/156",
+            "https://mb.com.ph/2024/5/19/explore-the-universe-at-mindanao-s-1st-planetarium"
+        ]
+    },
+    {
+        "psgc": "104308000",
+        "town": "Gingoog",
+        "province": "Misamis Oriental",
+        "thin": false,
+        "lede": "Gingoog is a coastal city on Gingoog Bay at the eastern end of Misamis Oriental, about 122 km from Cagayan de Oro and 74 km from Butuan. It is a base for waterfalls, a hilltop Christ the King shrine, an upland oolong tea farm and long climbs on Mount Lumot and Mount Balatukan.",
+        "summary": [
+            "Buses from Cagayan de Oro take about 3 to 4 hours, and from Butuan about 2 hours.",
+            "Tiklas Falls, the waterfall most visitors go to, is a 15 to 20 minute ride from the city proper and has cottages for picnics.",
+            "The Christ the King Shrine in Barangay Samay has a towering statue that faces east to the sunrise.",
+            "Mount Lumot and Mount Balatukan are multi-day climbs that need registration and local guides.",
+            "The city fiesta on May 22 honors Santa Rita de Cascia with the Sayaw Lubi-Lubi coconut dance."
+        ],
+        "why": "Gingoog has waterfalls, a mountain skyline and a calm bay, all on the road between Cagayan de Oro and Butuan. It is also the eastern end of Route 955, the inland road through Claveria, which makes for a good loop.",
+        "when": "Come in May for the city fiesta and the Sayaw Lubi-Lubi on May 22, or in the drier weeks around March and April for hikes and waterfalls. Ask about trail status before planning a climb, since the Lumot-Sumagaya-Balatukan routes have been closed at times.",
+        "where_to_base": "Stay in the city proper, which has hotels and inns; there is no lodging at Tiklas Falls, so day trips start from town.",
+        "who": "Road trippers between Cagayan de Oro and Butuan, waterfall lovers, pilgrims and experienced mountaineers.",
+        "spots": [
+            {
+                "name": "Tiklas Falls",
+                "type": "waterfall",
+                "desc": "Gingoog's best-known waterfall, a short ride from the city proper down a dirt road that turns off at a large roadside sign. Cottages near the water let you bring your own food and spend a few hours picnicking and swimming.",
+                "tip": "Go early on a weekday to have it mostly to yourself; there is a small entrance fee and no lodging on site.",
+                "photo_query": "Tiklas Falls Gingoog"
+            },
+            {
+                "name": "Christ the King Shrine",
+                "type": "church",
+                "desc": "A hilltop shrine in Barangay Samay with a towering statue of Christ the King, reported at 65 to 75 feet, that faces east to greet the sunrise. The site has an Art Deco style sanctuary and wide views from the top of the hill.",
+                "tip": "Come early in the morning for soft light on the statue, or in the late afternoon when it is cooler.",
+                "photo_query": "Christ the King Shrine Samay Gingoog"
+            },
+            {
+                "name": "Mount Lumot",
+                "type": "mountain",
+                "desc": "The 2,320-meter high point of the Sumagaya massif on the Gingoog side, climbed from Sitio Harrohay in Barangay Lunotan. The trail passes mossy forest, streams and the site where Cebu Pacific Flight 387 crashed in 1998, and the summit looks across to Mount Dulang-Dulang and the Kitanglad range. Most groups take three days.",
+                "tip": "Register with the barangay in Lunotan, hire a guide through the local KAPLAG Mountaineers and confirm the trail is open.",
+                "photo_query": "Mount Lumot Gingoog"
+            },
+            {
+                "name": "Mount Balatukan",
+                "type": "mountain",
+                "desc": "A 2,450-meter, potentially active stratovolcano with a caldera about 15 km long, protected since 2007 as the Mount Balatukan Range Natural Park. The park takes in parts of Gingoog, Claveria, Medina and Balingasag, and in Bukidnon belief the soul's journey after death ends at its summit.",
+                "tip": "Climbs take several days and need permits and guides; start with the city tourism office.",
+                "photo_query": "Mount Balatukan Misamis Oriental"
+            },
+            {
+                "name": "Kalagonoy Oolong Tea Plantation",
+                "type": "farm",
+                "desc": "An oolong plantation of about three hectares in Barangay Kalagonoy, which the province describes as the first oolong tea farm in the country, with a processing center built by the provincial government. A local cooperative produces the tea, and it received FDA registration in 2022.",
+                "tip": "Coordinate with the city tourism office before going up, and buy a pack of Kalagonoy oolong to take home.",
+                "photo_query": "Kalagonoy oolong tea plantation Gingoog"
+            },
+            {
+                "name": "Badiangon Water Park",
+                "type": "park",
+                "desc": "A city-run water park in Barangay San Juan with a swimming pool and a lagoon, open daily from 7 a.m. to 8 p.m. Outside food is not allowed, and proper swimwear is required.",
+                "tip": "Go on a weekday morning, and eat before you come since you cannot bring food in.",
+                "photo_query": "Badiangon Water Park Gingoog"
+            },
+            {
+                "name": "Old Poblacion ancestral houses",
+                "type": "heritage",
+                "desc": "Gingoog began as a Spanish mission in 1750, and two-story wooden ancestral houses in the Spanish colonial style still stand in the old downtown Poblacion.",
+                "tip": "Walk the downtown streets in the morning and view the houses from outside, since they are private homes.",
+                "photo_query": "Gingoog ancestral house Poblacion"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Kalagonoy oolong tea",
+                "desc": "Oolong grown and processed in Barangay Kalagonoy by the Blooming Forest Workers Multi-Purpose Cooperative, the city's newest pasalubong.",
+                "where": "Ask at the Tatak Gingoog Arcade or the city tourism office"
+            }
+        ],
+        "festivals": [
+            {
+                "name": "Gingoog City Fiesta and Sayaw Lubi-Lubi",
+                "when": "May 22",
+                "desc": "The feast of Santa Rita de Cascia, the city's patroness, with the Sayaw Lubi-Lubi street dance built around coconut materials. The fiesta week also has the Bay-rotorera boat race and sail showcase on Gingoog Bay on May 20."
+            },
+            {
+                "name": "Singampo",
+                "when": "July 22",
+                "desc": "A Higaonon ritual held during the city's founding anniversary, with support from the city government."
+            }
+        ],
+        "history": {
+            "heading": "The City of Good Luck",
+            "body": "Gingoog takes its name from Hingoog, which means good luck in the language of a Manobo group, and the city still calls itself the City of Good Luck. Spanish missionaries established a mission here in 1750, and the settlement grew along the shore of Gingoog Bay.\n\nGingoog became a city through Republic Act No. 2668 in June 1960. Its economy was built on coconut, coffee and logging, and two-story wooden houses from that era still stand in the old Poblacion. Higaonon and Manobo communities in the uplands keep rituals such as the Singampo, which now forms part of the city's founding anniversary.",
+            "source": "https://en.wikipedia.org/wiki/Gingoog"
+        },
+        "getting_there": {
+            "intro": "Gingoog is on the coastal highway between Cagayan de Oro, about 122 km west, and Butuan, about 74 km east; the nearest airports are Laguindingan and Bancasi in Butuan.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "By bus from Cagayan de Oro",
+                    "subtitle": "about 3 to 4 hours",
+                    "detail": "Buses bound for Butuan, including Bachelor Express, leave from the Agora terminal and stop in Gingoog; vans for hire also run the route."
+                },
+                {
+                    "icon": "bus",
+                    "title": "By bus from Butuan",
+                    "subtitle": "about 2 hours",
+                    "detail": "Westbound buses toward Cagayan de Oro pass through Gingoog."
+                },
+                {
+                    "icon": "car",
+                    "title": "By car on Route 955",
+                    "subtitle": "inland via Claveria",
+                    "detail": "Drivers from Cagayan de Oro can take the Villanueva-Claveria-Gingoog road through the uplands instead of the coastal highway."
+                }
+            ],
+            "footer": "Tricycles and jeepneys cover the city proper; habal-habal go to upland barangays like Lunotan and Kalagonoy."
+        },
+        "local_tip": "Coming from Cagayan de Oro by car, take Route 955 through Claveria one way and the coastal highway the other, so you see both the uplands and the bay.",
+        "faq": [
+            {
+                "question": "How do I get to Gingoog from Cagayan de Oro?",
+                "answer": "Take a Butuan-bound bus from the Agora terminal, about 3 to 4 hours. With a car you can also use the inland road through Claveria."
+            },
+            {
+                "question": "What is Gingoog known for?",
+                "answer": "Tiklas Falls, the Christ the King Shrine in Samay, climbs on Mount Lumot and Mount Balatukan, and the oolong tea of Kalagonoy."
+            },
+            {
+                "question": "Can I climb Mount Lumot without a guide?",
+                "answer": "No. Register in Barangay Lunotan, hire a guide through KAPLAG Mountaineers and check that the trail is open before going."
+            },
+            {
+                "question": "When is the Gingoog fiesta?",
+                "answer": "May 22, the feast of Santa Rita de Cascia, with the Sayaw Lubi-Lubi street dance."
+            }
+        ],
+        "tags": [
+            "Waterfalls",
+            "Mountain climbing",
+            "Pilgrimage",
+            "Oolong tea",
+            "Gingoog Bay"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Gingoog",
+            "https://en.wikivoyage.org/wiki/Gingoog",
+            "https://gingoog.gov.ph/?p=853",
+            "https://gingoog.gov.ph/?p=857",
+            "https://dreadrazz.blogspot.com/2015/02/tiklas-falls-and-how-to-get-there.html",
+            "https://www.projectlupad.com/transformation-of-christ-the-king-statue-in-the-philippines",
+            "https://www.pinoymountaineer.com/?p=1266",
+            "https://en.wikipedia.org/wiki/Mount_Balatukan",
+            "https://www.sunstar.com.ph/cagayan-de-oro/local-news/misors-1st-oolong-tea-processing-center-in-gingoog",
+            "https://mirror.pia.gov.ph/news/2022/10/21/fda-approves-sale-of-kalagonoy-oolong-tea-in-markets"
+        ]
+    },
+    {
+        "psgc": "104309000",
+        "town": "Gitagum",
+        "province": "Misamis Oriental",
+        "thin": true,
+        "lede": "Gitagum is a quiet coconut-farming town on the western coast of Misamis Oriental, about 40 km from Cagayan de Oro. Hikers come for the grassy twin peaks of Mount Anggas, a short sunrise climb about 25 minutes from Laguindingan Airport.",
+        "summary": [
+            "Gitagum is about 40 km west of Cagayan de Oro and borders Laguindingan, where the region's airport is.",
+            "Mount Anggas in Barangay Gregorio Pelaez is an open grassland range that suits beginners.",
+            "The traverse to Mount Kalinaw on the Libertad side takes about 1 to 2 hours, with no shade and no water along the way.",
+            "The coastal barangays of Burnay and Pangayawan have protected mangroves.",
+            "The town fiesta for the Santo Niño falls on the third Sunday of January."
+        ],
+        "why": "Gitagum is for travelers who want an easy sunrise hike with wide views, close to the airport. After the climb, the rest of the town is slow and rural, with coconut farms and a mangrove-lined shore.",
+        "when": "Hike in the drier months, around March to May, and start before dawn; the open grassland heats up fast once the sun is out. January brings the Santo Niño fiesta.",
+        "where_to_base": "Stay in Cagayan de Oro or near Laguindingan Airport and drive out before dawn for the hike.",
+        "who": "Beginner hikers, sunrise chasers and travelers with a free morning near Laguindingan Airport.",
+        "spots": [
+            {
+                "name": "Mount Anggas",
+                "type": "mountain",
+                "desc": "A grassland mountain range and nature preserve in Barangay Gregorio Pelaez, used for trekking and camping. Locals call it the Mineral Mountain for its rocky soil, and the open ridge gives a 360-degree view of the surrounding hills and, on clear days, the sea.",
+                "tip": "Start between 4 and 4:30 a.m. for sunrise and carry all the water you need, since there is none on the trail.",
+                "photo_query": "Mount Anggas Gitagum Misamis Oriental"
+            },
+            {
+                "name": "Mount Anggas-Mount Kalinaw traverse",
+                "type": "mountain",
+                "desc": "A beginner-friendly traverse, rated 3/9, that links Mount Anggas with Mount Kalinaw, also called Mount Peace, along the boundary of Gitagum and Libertad. The walk takes about 1 to 2 hours over open grass, and some hikers camp on the summit for sunset and sunrise.",
+                "tip": "Wear a hat and long sleeves; there is almost no tree cover.",
+                "photo_query": "Mount Kalinaw Mount Anggas traverse"
+            },
+            {
+                "name": "Burnay and Pangayawan mangroves",
+                "type": "other",
+                "desc": "The coastal barangays of Burnay and Pangayawan have mangrove stands that the town keeps protected. Burnay is also where the municipal tourism page points visitors for a beach day, at Burnay Sands Resort.",
+                "tip": "Ask at the barangay hall before walking into the mangroves, and stay out of protected areas.",
+                "photo_query": "Burnay Gitagum mangroves"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Kuyamis coconut",
+                "desc": "Coconut is Gitagum's main crop, and the kuyamis, a small, sweet, golden variety, is the one Misamis Oriental names its provincial festival after.",
+                "where": "Gitagum public market"
+            },
+            {
+                "name": "Seniguelas and mango",
+                "desc": "Town farms also grow mango, banana and seniguelas, the small tart-sweet Spanish plum.",
+                "where": "Gitagum public market in season"
+            }
+        ],
+        "festivals": [
+            {
+                "name": "Feast of the Santo Niño",
+                "when": "Third Sunday of January",
+                "desc": "The town fiesta for Gitagum's patron, the Santo Niño, chosen by the early settlers."
+            }
+        ],
+        "history": {
+            "heading": "Named for a healing leaf",
+            "body": "Local tradition says a sick native was once treated by a healer using leaves of the tagum-tagum plant, and the place came to be called Gitagum. The early settlers also agreed on the Santo Niño as their patron, and his feast is still the town fiesta.\n\nExecutive Order No. 430 created the municipality on June 8, 1961, and it was inaugurated on July 17 that year. Today it is a farming town of eleven barangays, with coconut as the main crop alongside corn, tobacco, mango and banana, and small-scale fishing along its shore.",
+            "source": "https://en.wikipedia.org/wiki/Gitagum"
+        },
+        "getting_there": {
+            "intro": "Gitagum is on the national highway west of Cagayan de Oro, past El Salvador, Alubijid and Laguindingan.",
+            "methods": [
+                {
+                    "icon": "car",
+                    "title": "By car from Laguindingan Airport",
+                    "subtitle": "about 25 minutes to Mount Anggas",
+                    "detail": "Drive west along the highway into Gitagum, then inland to Barangay Gregorio Pelaez for the trail."
+                },
+                {
+                    "icon": "bus",
+                    "title": "By bus or jeepney from Cagayan de Oro",
+                    "subtitle": "about 40 km",
+                    "detail": "Westbound buses and jeepneys toward Initao and Iligan pass through Gitagum; take a habal-habal from the highway to Gregorio Pelaez."
+                }
+            ],
+            "footer": "Habal-habal and tricycles are the way around the barangays."
+        },
+        "local_tip": "Buy your water and snacks the night before. You will be starting the climb long before the stores in town open.",
+        "faq": [
+            {
+                "question": "How long is the Mount Anggas hike?",
+                "answer": "The traverse to Mount Kalinaw takes about 1 to 2 hours. Most hikers start around 4 a.m. to reach the top by sunrise."
+            },
+            {
+                "question": "Is Mount Anggas good for beginners?",
+                "answer": "Yes. It is rated 3/9 and the climb is gentle, but the trail is exposed and has no water, so bring plenty."
+            },
+            {
+                "question": "How do I get to Gitagum from Cagayan de Oro?",
+                "answer": "Take a westbound bus or jeepney toward Initao or Iligan, about 40 km, then a habal-habal to the trail."
+            },
+            {
+                "question": "When is the Gitagum fiesta?",
+                "answer": "On the third Sunday of January, for the Santo Niño."
+            }
+        ],
+        "tags": [
+            "Sunrise hike",
+            "Grasslands",
+            "Camping",
+            "Near the airport",
+            "Mangroves"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Gitagum",
+            "https://www.philatlas.com/mindanao/r10/misamis-oriental/gitagum.html",
+            "https://proudbisayabai.ph/destination/2025/11/04/conquer-misamis-oriental-s-gentle-giant-the-mt-anggas-mt-kalinaw-traverse",
+            "https://snapshot.canon-asia.com/eng/mystory/view/3911-mount-peace-mount-anggas-traverse",
+            "https://philstar.com/nation/2025/01/12/2413515/kuyamis-festival-recognized-major-feast"
+        ]
+    }
 ]

@@ -1,0 +1,1327 @@
+[
+    {
+        "psgc": "084801000",
+        "town": "Allen",
+        "province": "Northern Samar",
+        "thin": false,
+        "lede": "Allen is the port town on the northwestern tip of Samar where roll-on/roll-off ferries from Matnog, Sorsogon, come in, so nearly everyone traveling overland from Luzon passes through. Give it a night and you can watch the sunset at Caba Beach, where longboard surfers ride the waves, or take a boat across to Capul Island.",
+        "summary": [
+            "Allen faces the San Bernardino Strait, across from Matnog in Sorsogon, and is the main ferry link between Samar and Luzon.",
+            "Buses from Manila bound for the Visayas and Mindanao ride the ferries and roll through Allen.",
+            "Caba Beach in Barangay Cabacungan, about nine kilometers from the town proper, is known for longboard surfing.",
+            "Passenger boats to Capul Island leave from Allen's ports on a limited daily schedule.",
+            "Ferries stop crossing when the waves are high, and stranded passengers fill the town's inns, so keep a spare day."
+        ],
+        "why": "Allen is where Samar begins for anyone coming down from Luzon by land, and it is the jump-off for Capul's fortress church and lighthouse. Caba Beach gives you a reason to stay, with long waves for longboarders and wide sunsets over the strait.",
+        "when": "April is the driest month, and the drier first half of the year is the safer time for boat trips out of Allen. Rain peaks around July, September and October, and ferries do not sail in bad weather, so check the forecast before you go.",
+        "where_to_base": "Inns near the port suit an overnight between ferry and bus. For a beach stay, Caba Beach has a beach house with rooms and a few cottages run by local owners, while Catarman has more hotels.",
+        "who": "Overland travelers between Luzon and the Visayas, longboard surfers, and anyone heading on to Capul.",
+        "spots": [
+            {
+                "name": "Caba Beach",
+                "type": "beach",
+                "desc": "A long, undeveloped beach in Barangay Cabacungan, about nine kilometers from the Allen town proper, that the community has turned from a backyard into a small tourist area. Local officials say it has one of the longest longboard surfing seasons in the country, and an international competition is held here every year. Paddle boarding, free-diving lessons and guided walks are also offered.",
+                "tip": "Take a tricycle or habal-habal from town and stay through the late afternoon for the sunset over the water.",
+                "photo_query": "Caba Beach Cabacungan Allen Northern Samar"
+            },
+            {
+                "name": "Imaga Beach",
+                "type": "beach",
+                "desc": "A beach near Caba that Barangay Cabacungan is developing as a second destination, along with Kamalugay. Guided tours from Caba often take in Imaga as well.",
+                "tip": "Ask at Caba Beach for a local guide, since paths and facilities at Imaga are still being built.",
+                "photo_query": "Imaga Beach Allen Northern Samar"
+            },
+            {
+                "name": "Florentino Das Marker and Statue",
+                "type": "landmark",
+                "desc": "Allen is the hometown of Florentino Das, who sailed a 24-foot boat he named Lady Timarau from Hawaii to the Philippines, setting out in May 1955. The town honors the crossing with a historical marker and a statue.",
+                "tip": "It makes an easy stop while you wait for a ferry or bus; any tricycle driver can take you there.",
+                "photo_query": "Florentino Das monument Allen Northern Samar"
+            }
+        ],
+        "foods": [],
+        "festivals": [
+            {
+                "name": "Feast of St. James the Greater",
+                "when": "July 25",
+                "desc": "The parish of Allen is dedicated to St. James the Greater, whose feast falls on July 25. Check the fiesta program with the parish or the municipal office."
+            }
+        ],
+        "history": {
+            "heading": "From Minapa-a and La Granja to Allen",
+            "body": "Before the Spanish came, the settlement was called Minapa-a, and in the Spanish period it became La Granja. Neighboring Lavezares started out as one of its visitas and became a separate pueblo in 1875. The Americans renamed the town after General Henry T. Allen, military governor of the Visayas after the Spanish-American War, and during the Japanese occupation it was briefly called Tanaman.\n\nAllen is also the hometown of the sailor Florentino Das, whose trans-Pacific crossing from Hawaii in 1955 and 1956 is honored with a marker and statue in town. Today Allen is best known as the ferry gateway between Samar and Luzon, which earned it the nickname Gateway to Eastern Visayas.",
+            "source": "https://en.wikipedia.org/wiki/Allen,_Northern_Samar"
+        },
+        "getting_there": {
+            "intro": "Allen is the Samar end of the ferry crossing from Matnog, Sorsogon, and about 45 minutes to an hour by road from the airport in Catarman.",
+            "methods": [
+                {
+                    "icon": "ferry",
+                    "title": "By ferry from Matnog",
+                    "subtitle": "about 1 to 2 hours",
+                    "detail": "Roll-on/roll-off ferries cross the San Bernardino Strait from Matnog to Allen, and the time depends on the vessel. Long-haul buses from Manila ride the same ferries, with terminals and booking offices at the ports."
+                },
+                {
+                    "icon": "plane",
+                    "title": "Fly to Catarman",
+                    "subtitle": "then about 45 minutes to 1 hour by road",
+                    "detail": "Philippine Airlines flies to Catarman from Manila and Cebu. From the terminal in town, vans and jeepneys run to Allen."
+                }
+            ],
+            "footer": "Tricycles and habal-habal cover the town and the beaches. Boats to Capul leave from the ports in Allen, so confirm the day's departure time early."
+        },
+        "local_tip": "If the forecast looks rough, book your room early: when ferries stop crossing, stranded bus passengers take the inns near the port fast.",
+        "faq": [
+            {
+                "question": "How long is the ferry from Matnog to Allen?",
+                "answer": "About one to two hours, depending on the ferry. Crossings are cancelled when the strait is rough."
+            },
+            {
+                "question": "Is there a good beach in Allen?",
+                "answer": "Yes. Caba Beach in Barangay Cabacungan, about nine kilometers from the town proper, is the main one, known for longboard surfing and sunsets. Imaga Beach is nearby."
+            },
+            {
+                "question": "How do I get to Capul from Allen?",
+                "answer": "Take a public boat from one of Allen's ports; the crossing takes roughly 30 minutes to an hour. Trips are few and depend on the sea, so plan at least one night on Capul."
+            },
+            {
+                "question": "Where should I stay in Allen?",
+                "answer": "Inns near the port work for an overnight between ferry and bus. Caba Beach has a beach house with rooms, and Catarman has a wider choice of hotels."
+            }
+        ],
+        "tags": [
+            "Ferry port",
+            "Surfing",
+            "Beaches",
+            "Gateway to Capul"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Allen,_Northern_Samar",
+            "https://mb.com.ph/2024/8/8/coastal-community-in-northern-samar-showcases-hidden-gem-to-the-world",
+            "https://en.wikipedia.org/wiki/Florentino_Das",
+            "https://gcatholic.org/churches/asia-east/64504",
+            "https://en.wikivoyage.org/wiki/Northern_Samar",
+            "https://www.lakwatsero.com/destinations/travel-guide-capul-island/"
+        ]
+    },
+    {
+        "psgc": "084802000",
+        "town": "Biri",
+        "province": "Northern Samar",
+        "thin": false,
+        "lede": "Biri is a cluster of islands off the northern tip of Samar, between the Pacific and the San Bernardino Strait, and the north shore of its main island is lined with huge rock formations shaped by the waves. Visitors cross by boat from Lavezares and spend a day or two walking and wading between the rocks with a local guide.",
+        "summary": [
+            "Boats to Biri leave from the Lavezares fish port, and the crossing takes about 45 minutes to an hour.",
+            "Visitors register at the municipal tourism office and go with an accredited guide; habal-habal is the way around the island.",
+            "The main formations are Magasang, Magsapad, Macadlaw, Puhunan, Bel-at, Caranas and Pinanahawan.",
+            "Go at low tide and early in the day, since some formations are reached by wading.",
+            "There are no ATMs on the island, so bring enough cash."
+        ],
+        "why": "The rocks are the reason to come: tall, layered sea stacks and cliffs along a rough shore, with a natural tidal pool where you can swim when the sea is calm. The islands lie inside the Biri Larosa Protected Landscape and Seascape, and visits are kept guided.",
+        "when": "February to June usually brings calmer water, which matters for both the boat ride and the wading. Plan each day around the tide table, and skip the trip around September and October, the rainiest months, or when a typhoon is forecast.",
+        "where_to_base": "Stay on Biri so you can reach the rocks early; the town proper has homestays, inns and a small dive resort with simple rooms. Lavezares or Catarman works if you only have a day.",
+        "who": "Walkers and photographers who do not mind wading, scrambling over wet rock and simple island lodging.",
+        "spots": [
+            {
+                "name": "Magasang Rock Formation",
+                "type": "landmark",
+                "desc": "One of the cliff-like formations on Biri's northern shore, with a rock that looks like a lion's head and a covered passage through the stone. Travel writers often single it out, along with Magsapad, as the most striking of the group.",
+                "tip": "Go with your guide at low tide and wear shoes that grip wet rock.",
+                "photo_query": "Magasang rock formation Biri Northern Samar"
+            },
+            {
+                "name": "Magsapad Rock Formation",
+                "type": "landmark",
+                "desc": "A broad formation with walls of layered sedimentary rock and a shape locals compare to an elephant's tusk. Getting there involves wading, and the water can rise quickly as the tide turns.",
+                "tip": "Visit right after Magasang on the same low tide, and keep an eye on the water with your guide.",
+                "photo_query": "Magsapad rock formation Biri"
+            },
+            {
+                "name": "Macadlaw Rock Formation",
+                "type": "viewpoint",
+                "desc": "Its name comes from the local word for sun, and it is Biri's sunrise spot. You reach it on foot before dawn, wading through shallow water and mangroves, and it gives the best view of the other formations except Magasang.",
+                "tip": "Book the sunrise trip with your guide the night before and wear aqua shoes.",
+                "photo_query": "Macadlaw rock formation Biri sunrise"
+            },
+            {
+                "name": "Bel-at Rock Formation and Tidal Pool",
+                "type": "landmark",
+                "desc": "Bel-at is named for a bell-like sound people say they heard here during World War II, and strong wind passing through a vertical gap in the rock still makes noise. Between Bel-at and Caranas lies a natural tidal pool, reached by a long footbridge through the mangroves, where you can swim when the sea is calm.",
+                "tip": "Leave it for last so you can end the day with a swim, and pack a picnic since food stalls are few.",
+                "photo_query": "Bel-at tidal pool Biri Northern Samar"
+            },
+            {
+                "name": "Puhunan Rock Formation",
+                "type": "landmark",
+                "desc": "Puhunan means capital or investment, and locals believe it once hid part of the Yamashita treasure, later dug up by the Japanese. It is on the eastern group of formations, reached by the same trail from Barangay Progress as Bel-at and Caranas.",
+                "tip": "See it on the same run as Bel-at and Caranas to save time on the habal-habal.",
+                "photo_query": "Puhunan rock formation Biri"
+            },
+            {
+                "name": "Caranas Rock Formation",
+                "type": "landmark",
+                "desc": "Named after a kind of bamboo that once grew here, Caranas has a heart shape cut into the stone and a cavity shaped like a papaya. It sits beside the tidal pool at the eastern end of the formations.",
+                "tip": "Let your guide pick the route over the rocks, and stay off the edges when waves are big.",
+                "photo_query": "Caranas rock formation Biri"
+            },
+            {
+                "name": "Busay Hills",
+                "type": "viewpoint",
+                "desc": "Green, grassy hills on Biri Island with open views of the sea and the surrounding islands. It is a favorite spot for watching the sunset after a day at the rocks.",
+                "tip": "Ask your habal-habal driver to stop here in the late afternoon on the way back to town.",
+                "photo_query": "Busay Hills Biri Northern Samar"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Inakob",
+                "desc": "A Waray dish of grated gabi (taro) cooked with coconut milk, sugar and eggs, then packed into peeled gabi shells and boiled in coconut milk. It is traditionally eaten hot in the rainy months."
+            },
+            {
+                "name": "Saang and crabs",
+                "desc": "Saang, a shelled mollusk, and crabs are the seafood travelers look for on Biri, cooked at the small seaside eateries.",
+                "where": "Seafood eateries between the two groups of rock formations; travel writers have named Lawud Park Restaurant"
+            }
+        ],
+        "festivals": [],
+        "history": {
+            "heading": "From a Bobon barrio to an island town",
+            "body": "Biri was a barrio under Bobon from as early as 1649. On June 21, 1969, Republic Act No. 5500 separated eight barrios from Bobon to create the municipality, and its first officials were elected in November of that year.\n\nIn April 2000, Proclamation No. 291 placed Biri and nearby coasts of Lavezares, Rosario and San Jose inside the Biri Larosa Protected Landscape and Seascape, about 33,492 hectares of reefs, mangroves and seagrass beds protected under the national parks law.",
+            "source": "https://en.wikipedia.org/wiki/Biri,_Northern_Samar"
+        },
+        "getting_there": {
+            "intro": "Biri is reached by public boat from the fish port in Lavezares, which is about an hour by jeepney from Catarman or a jeepney ride from the Allen ferry port.",
+            "methods": [
+                {
+                    "icon": "plane",
+                    "title": "Fly to Catarman",
+                    "subtitle": "then about 1 hour by jeepney",
+                    "detail": "From Catarman's airport, take a tricycle to the main terminal and a jeepney to Lavezares. Say Lavezares port, or you may be dropped at the bigger port in Allen."
+                },
+                {
+                    "icon": "boat",
+                    "title": "Boat from Lavezares fish port",
+                    "subtitle": "about 45 minutes to 1 hour",
+                    "detail": "Register at the Lavezares tourism office at the fish port before boarding. Public boats leave once they fill up, so arrive early in the day."
+                },
+                {
+                    "icon": "bus",
+                    "title": "Overland via Matnog and Allen",
+                    "subtitle": "long-haul bus and ferry",
+                    "detail": "Buses from Manila cross from Matnog, Sorsogon, to Allen by ferry. From Allen, take a jeepney to Lavezares, the next town east."
+                }
+            ],
+            "footer": "Boats land at the Santo Niño or Sawangan ports. On the island, habal-habal is the only way to the formations; register at the tourism office across from the municipal hall to be assigned a guide."
+        },
+        "local_tip": "Ask your guide for the tide times the night before and split the rocks into two trips: Magasang, Magsapad and Macadlaw on one side, then Puhunan, Bel-at and Caranas on the other.",
+        "faq": [
+            {
+                "question": "Do I need a guide in Biri?",
+                "answer": "Yes. Visitors register at the tourism office and are assigned an accredited guide, who also tells you when the tide and currents are safe."
+            },
+            {
+                "question": "How many days do I need for Biri?",
+                "answer": "A weekend, or one full day plus a night on the island, covers the main rock formations. Add a day if you want sunrise at Macadlaw and a slow afternoon at the tidal pool."
+            },
+            {
+                "question": "When is the best time to visit Biri?",
+                "answer": "February to June usually has calmer water for the boat ride and for wading. On the day itself, go at low tide and in the morning."
+            },
+            {
+                "question": "Are there ATMs on Biri Island?",
+                "answer": "No. Bring enough cash for the boat, guide, habal-habal and lodging, since most places do not take cards."
+            }
+        ],
+        "tags": [
+            "Rock formations",
+            "Island trip",
+            "Tidal pool",
+            "Sunrise",
+            "Protected seascape"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Biri,_Northern_Samar",
+            "https://www.tripzilla.com/guide-biri-island-samar/92560",
+            "https://www.thepoortraveler.net/2013/03/biri-island-tour-northern-samar/",
+            "https://www.sunstar.com.ph/cebu/where-the-sea-whispers-secrets-of-northern-samar",
+            "https://en.wikipedia.org/wiki/Biri_Larosa_Protected_Landscape_and_Seascape"
+        ]
+    },
+    {
+        "psgc": "084803000",
+        "town": "Bobon",
+        "province": "Northern Samar",
+        "thin": true,
+        "lede": "Bobon is a small town right next to Catarman, known for its old stone church of the Most Holy Name of Jesus and the Agta Festival each January. There is little else set up for visitors, so it works best as a short trip from the capital.",
+        "summary": [
+            "Bobon borders Catarman, the provincial capital, on Catarman's western side.",
+            "Its stone church, begun by the Jesuits and finished by the Franciscans in 1892, is one of the oldest in the province.",
+            "The Agta Festival in January honors the black Santo Niño with a tribal dance contest and boat races.",
+            "The islands that now make up Biri were part of Bobon until 1969.",
+            "Catarman, next door, is the place for hotels, banks and flights."
+        ],
+        "why": "Come for the church, a Baroque stone building whose thick walls once sheltered townspeople from Moro raids, and time the visit with the Agta Festival if you can. It is an easy half day from Catarman.",
+        "when": "January, during the Agta Festival, is the most festive time. April is the driest month and October the wettest.",
+        "where_to_base": "Sleep in Catarman, which has the most hotels in the province, and come over by jeepney or tricycle.",
+        "who": "Old-church fans and festival-goers in January.",
+        "spots": [
+            {
+                "name": "Bobon Church (Most Holy Name of Jesus Parish)",
+                "type": "church",
+                "desc": "A Baroque stone church in Barangay General Lucban, founded in the Jesuit period, with a foundation laid by the Jesuits and the rest built by the Franciscans until 1892. The pediment carries angels with trumpets and a niche for the Holy Child between two round windows, and the bell tower stands on the Gospel side. Its thick walls served as a refuge in Moro raids, and the bells warned people to flee.",
+                "tip": "Visit outside Mass times and ask at the parish about the black Santo Niño honored during the Agta Festival.",
+                "photo_query": "Bobon Church Northern Samar"
+            }
+        ],
+        "foods": [],
+        "festivals": [
+            {
+                "name": "Agta Festival",
+                "when": "January, around the second week (sources give different days; confirm locally)",
+                "desc": "Held in honor of the black Santo Niño de Bobon, with a tribal dance contest that draws groups from other towns, plus races of motorized bancas and balsa rafts."
+            },
+            {
+                "name": "Feast of the Most Holy Name of Jesus",
+                "when": "August 10",
+                "desc": "The parish feast of Bobon's church, which is dedicated to the Most Holy Name of Jesus."
+            }
+        ],
+        "history": {
+            "heading": "An old parish that gave rise to two towns",
+            "body": "Bobon's parish goes back to the Jesuit missions, and by 1696 it shared a priest with Catarman. The Franciscans took over after the Jesuits left in 1768 and finished the stone church in 1892, on foundations the Jesuits had laid.\n\nThe town later gave up land to two new neighbors. Several of its barrios became San Jose in 1949 under Executive Order No. 248, and in 1969 its northern island barrios became the municipality of Biri under Republic Act No. 5500.",
+            "source": "https://theoldchurches.com/?p=4109"
+        },
+        "getting_there": {
+            "intro": "Bobon shares a border with Catarman, so most visitors come through Catarman's airport and terminals.",
+            "methods": [
+                {
+                    "icon": "plane",
+                    "title": "Fly to Catarman",
+                    "subtitle": "nearest airport",
+                    "detail": "Philippine Airlines flies to Catarman from Manila and Cebu. From there, Bobon is the neighboring town."
+                },
+                {
+                    "icon": "car",
+                    "title": "Jeepney or van from Catarman",
+                    "subtitle": "from the capital next door",
+                    "detail": "Jeepneys and vans link Catarman with the nearby towns; ask at the Catarman terminal for one going to Bobon and get off near the church."
+                }
+            ],
+            "footer": "Tricycles and pedicabs get you around the town center."
+        },
+        "local_tip": "If you are coming for the Agta Festival, confirm the date with the municipal tourism office first, since published dates in January do not agree.",
+        "faq": [
+            {
+                "question": "What is Bobon known for?",
+                "answer": "Its old stone church of the Most Holy Name of Jesus, one of the oldest in the province, and the Agta Festival in January for the black Santo Niño."
+            },
+            {
+                "question": "When is the Agta Festival in Bobon?",
+                "answer": "It falls in January, usually around the second week, with a dance contest and boat races. Check the exact day locally before you go."
+            },
+            {
+                "question": "Where should I stay when visiting Bobon?",
+                "answer": "Most visitors stay in Catarman next door, which has the province's widest choice of hotels, and visit Bobon as a short side trip."
+            }
+        ],
+        "tags": [
+            "Heritage church",
+            "Agta Festival",
+            "Santo Niño",
+            "Side trip from Catarman"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Bobon,_Northern_Samar",
+            "https://theoldchurches.com/?p=4109",
+            "https://leytesamardailynews.com/n-samar-town-marks-agta-festival-in-honor-of-sto-nino-de-bobon",
+            "https://gcatholic.org/churches/asia-east/64490"
+        ]
+    },
+    {
+        "psgc": "084804000",
+        "town": "Capul",
+        "province": "Northern Samar",
+        "thin": false,
+        "lede": "Capul is a small island at the western mouth of the San Bernardino Strait, remembered as the last Philippine stop of the Manila galleons before the Pacific crossing. It keeps a Jesuit church inside stone walls, a watchtower on a rock and a lighthouse first lit in 1896, and its people speak Inabaknon, the only language of its kind in the province.",
+        "summary": [
+            "Public boats reach Capul from Allen in about 30 minutes to an hour, but trips are few and depend on the weather.",
+            "The church of St. Ignatius of Loyola is ringed by stone walls and bastions built against Moro raids, and is a National Cultural Treasure.",
+            "The lighthouse on the island's northern tip has been a National Historical Landmark since 2013.",
+            "There are no ATMs, cards are not accepted, and power has run only part of the day, so bring cash and a power bank.",
+            "Plan to stay at least one night, since the return boat often leaves the next morning."
+        ],
+        "why": "Few small islands hold this much colonial history within walking distance: a church inside a fort, a stone sentry tower and a lighthouse that guided ships into the strait. The rest of the island is quiet coves, beaches and rock formations, with homestays and simple resorts.",
+        "when": "December to May is the drier stretch and the safest time for the boat crossing, with April the driest month. Avoid stormy weeks, especially September and October, when the strait turns rough and trips are cancelled.",
+        "where_to_base": "Stay on the island in a homestay or one of the basic beach resorts, such as those in Barangays Oson and San Luis. Allen is the fallback if boats are not running.",
+        "who": "History lovers, lighthouse fans and travelers who are happy with simple island lodging.",
+        "spots": [
+            {
+                "name": "Capul Church and Fort (St. Ignatius of Loyola Parish)",
+                "type": "church",
+                "desc": "A Jesuit mission church founded in the late 1500s, destroyed more than once by Moro raiders and completed again in 1781 with an 11-meter bell tower. Stone walls with bastions of different designs surround it, and the townspeople took shelter inside during attacks. Typhoons in 1947 and 1987 took its altar and roof, so the interior is plain, but the National Museum declared it a National Cultural Treasure in 2014.",
+                "tip": "Walk the outer walls first to see how the bastions differ, then head up to the watchtower nearby.",
+                "photo_query": "Capul Church fortress Northern Samar"
+            },
+            {
+                "name": "Capul Watchtower",
+                "type": "heritage",
+                "desc": "A stone sentry tower on a large rock near the church, overlooking the town harbor. It was used to watch for raiders and also served as a refuge during attacks.",
+                "tip": "Go up in the late afternoon for the view over the harbor, and take care on the steps after rain.",
+                "photo_query": "Capul watchtower Northern Samar"
+            },
+            {
+                "name": "Capul Island Lighthouse",
+                "type": "landmark",
+                "desc": "A Spanish-era lighthouse on Titoog Point in San Luis, at the island's northern tip, marking the western entrance to the San Bernardino Strait. Work began in 1893, the light was first lit in December 1896, and the station was finished in the American period. Below the lighthouse hill are a rock formation known as Big Foot and a natural saltwater pool.",
+                "tip": "Hire a habal-habal from the town center and go in the early morning or near sunset when it is cooler.",
+                "photo_query": "Capul Island Lighthouse Northern Samar"
+            },
+            {
+                "name": "Timon-Timon Rock Formation",
+                "type": "landmark",
+                "desc": "A rock formation shaped like a ship's rudder, or timon, near the island's southern point. It is one of the coastal stops on a loop around the island.",
+                "tip": "Pair it with the beaches on a half-day habal-habal loop, and bring water since there are few stores outside the town center.",
+                "photo_query": "Timon-Timon rock Capul Island"
+            },
+            {
+                "name": "Bito Cave",
+                "type": "cave",
+                "desc": "A cave in Barangay Sawang, also spelled Beto or Vito, with stalactites and stalagmites inside.",
+                "tip": "Go with a local guide and bring your own flashlight.",
+                "photo_query": "Bito Cave Capul Northern Samar"
+            }
+        ],
+        "foods": [],
+        "festivals": [
+            {
+                "name": "Feast of St. Ignatius of Loyola",
+                "when": "July 31",
+                "desc": "Capul's fortress church is dedicated to St. Ignatius of Loyola, whose feast falls on July 31. Check the fiesta program with the parish or municipal office."
+            }
+        ],
+        "history": {
+            "heading": "Galleon stop and fortress island",
+            "body": "Oral history says the Abaknon people came from Balabac, off Palawan, under a datu named Abak, and settled on Capul. The Jesuits had a mission here by the late 1500s; the national historical marker gives 1596. Moro raiders destroyed the early churches, including attacks in 1615 and 1768, and by 1781 the rebuilt church stood inside stone walls modeled on a fort. Capul served as the capital of the old province of Samar from 1848 to 1852.\n\nFor galleons sailing between Manila and Acapulco, Capul was the last Philippine stop before the open Pacific. The lighthouse on its northern tip, first lit in 1896, was later made a National Historical Landmark, and in 1966 several barrios were split off to form the town of San Vicente.",
+            "source": "https://en.wikipedia.org/wiki/Capul,_Northern_Samar"
+        },
+        "getting_there": {
+            "intro": "Capul is reached by boat from Allen, the ferry town on Samar's northwestern tip, which you reach by ferry from Matnog or by road from Catarman's airport.",
+            "methods": [
+                {
+                    "icon": "boat",
+                    "title": "Public boat from Allen",
+                    "subtitle": "about 30 minutes to 1 hour",
+                    "detail": "Passenger boats have left Looc port in Allen daily around midday, and Dapdap port on some afternoons. Times change with the weather, so confirm the day before."
+                },
+                {
+                    "icon": "boat",
+                    "title": "Boat from Matnog",
+                    "subtitle": "at least 45 minutes",
+                    "detail": "A passenger boat has run to Capul in the late morning from a beach near the Matnog bus terminal, not from the main ferry terminal."
+                },
+                {
+                    "icon": "plane",
+                    "title": "Fly to Catarman",
+                    "subtitle": "then by road to Allen",
+                    "detail": "Fly into Catarman, then take a van or jeepney to Allen for the boat."
+                }
+            ],
+            "footer": "The church and watchtower are walkable from the town center; habal-habal drivers take visitors to the lighthouse, beaches and caves."
+        },
+        "local_tip": "Bring all the cash you need from the mainland and a full power bank: there are no ATMs, cards are not accepted and electricity has run only part of the day.",
+        "faq": [
+            {
+                "question": "How do I get to Capul Island?",
+                "answer": "Take a public boat from Allen, Northern Samar, roughly 30 minutes to an hour across. A boat has also run from near the Matnog bus terminal in Sorsogon."
+            },
+            {
+                "question": "Can I visit Capul as a day trip?",
+                "answer": "It is difficult, since boats are few and the return trip often leaves the next morning. Plan on at least one night."
+            },
+            {
+                "question": "What is special about the Capul church?",
+                "answer": "It is a Jesuit-founded church enclosed by stone walls and bastions, built as a refuge from Moro raids. The National Museum declared it a National Cultural Treasure in 2014."
+            },
+            {
+                "question": "What language do people speak on Capul?",
+                "answer": "Inabaknon, a Sama-Bajaw language that sets Capul apart from the Waray-speaking rest of the province. Most residents also speak Waray and Tagalog."
+            }
+        ],
+        "tags": [
+            "Fortress church",
+            "Lighthouse",
+            "Galleon history",
+            "Island",
+            "Inabaknon"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Capul,_Northern_Samar",
+            "https://en.wikipedia.org/wiki/Capul_Church",
+            "https://en.wikipedia.org/wiki/Capul_Island_Lighthouse",
+            "https://www.lakwatsero.com/destinations/travel-guide-capul-island/",
+            "https://gcatholic.org/churches/asia-east/64506"
+        ]
+    },
+    {
+        "psgc": "084805000",
+        "town": "Catarman",
+        "province": "Northern Samar",
+        "thin": false,
+        "lede": "Catarman is the capital of Northern Samar and its practical center, with the airport, the University of Eastern Philippines and most of the province's hotels. It has a handful of sights of its own, but its real use is as the base for Biri, Capul, Laoang and the Pacific coast towns.",
+        "summary": [
+            "Catarman has the province's airport, with Philippine Airlines flights from Manila and Cebu.",
+            "Vans, jeepneys and buses connect it with the other towns and with Calbayog, Catbalogan and Tacloban.",
+            "The Catarman River divides the town into eastern and western halves.",
+            "The cathedral of Our Lady of the Annunciation traces its parish to a Jesuit chapel of 1596.",
+            "The Tarum Festival comes with the Santo Niño feast in late January, and the provincial Ibabao Festival fills June."
+        ],
+        "why": "Catarman is where you sort out the logistics of a Northern Samar trip: flights, cash, vans to the outer towns and a choice of hotels and carinderias. In between, there is a cathedral with a long history, a large university campus and a Pacific-facing beach at Dalakit.",
+        "when": "Rain falls all year and is heaviest from October to December, with December the wettest month. Late January, for the Santo Niño and Tarum Festival, and June, for the Ibabao Festival, are the most festive times to be in town.",
+        "where_to_base": "Stay in the town proper near the cathedral and the transport terminals for easy van and jeepney connections. Catarman has the most hotels in the province, which is why many visitors sleep here and day-trip out.",
+        "who": "Travelers who want one comfortable base for exploring the rest of Northern Samar.",
+        "spots": [
+            {
+                "name": "Catarman Cathedral (Our Lady of the Annunciation)",
+                "type": "church",
+                "desc": "The seat of the Diocese of Catarman, on Osmeña Street. The parish began in 1596 as a wood-and-nipa chapel the Jesuits built as an outpost of Palapag; it was burned in the Sumuroy uprising of 1649 and rebuilt, and after typhoon damage it was reconstructed in 1854. It became a cathedral when the diocese was created in 1974.",
+                "tip": "Hear Mass on a Sunday morning for a feel of town life, and look for the provincial historical marker on the grounds.",
+                "photo_query": "Catarman Cathedral Northern Samar"
+            },
+            {
+                "name": "University of Eastern Philippines",
+                "type": "landmark",
+                "desc": "UEP, described as the first state university in the Visayas, has its main campus in Catarman and branches in Laoang and Catubig. Its grandstand hosts the Festival of Festivals street-dance contest during the provincial Ibabao Festival in June.",
+                "tip": "Come in June if you want to catch the street-dance contest at the grandstand; on other days, keep to the public areas of the campus.",
+                "photo_query": "University of Eastern Philippines Catarman campus"
+            },
+            {
+                "name": "Dalakit Beach",
+                "type": "beach",
+                "desc": "A beach in Barangay Dalakit facing the open Pacific, where the waves can run high. Dalakit Boulevard, listed among the town's sights, runs nearby.",
+                "tip": "Swim only when the sea is calm, and come in the late afternoon when the heat eases.",
+                "photo_query": "Dalakit Beach Catarman"
+            },
+            {
+                "name": "Macagtas Dam Eco Park",
+                "type": "park",
+                "desc": "An eco park at the Macagtas Dam in Barangay Macagtas, promoted by the province as an emerging tourist spot. Its 700-meter access road was concreted in 2019 under the national tourism road program, with waiting sheds and solar street lights.",
+                "tip": "Hire a tricycle or habal-habal from town and arrange the ride back before you go in.",
+                "photo_query": "Macagtas Dam Catarman Northern Samar"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Piñato",
+                "desc": "A crunchy Samar snack of puffed rice and peanuts held together with syrup, made by home producers around Catarman and neighboring Rosario.",
+                "where": "The pasalubong center at Catarman airport"
+            }
+        ],
+        "festivals": [
+            {
+                "name": "Tarum Festival",
+                "when": "Late January, with the feast of the Santo Niño de Catarman",
+                "desc": "Barangay groups dance through the streets to drums, with moves that copy waves, planting and harvest; tarum is a local word tied to the flow of water. It runs alongside the Santo Niño celebration, which includes a river and street procession."
+            },
+            {
+                "name": "Ibabao Festival",
+                "when": "June, leading up to the province's founding anniversary on June 19",
+                "desc": "The provincial festival, first held in 2023, opens with a float parade of the towns around Catarman and includes a trade fair at the capitol grounds and a Festival of Festivals dance contest at the UEP grandstand."
+            }
+        ],
+        "history": {
+            "heading": "Calatman by the river mouth",
+            "body": "Before the Spanish arrived, the settlement at the mouth of the river was known as Calatman or Cataruman, in the old region called Ibabao. In 1596 the Jesuits built a wood-and-nipa chapel here as an outpost of the parish of Palapag. It was burned during the Sumuroy uprising of 1649 and rebuilt, and after the Franciscans took over in 1768 a fort was built against Moro raids.\n\nWhen Samar was divided into three provinces in 1965, Catarman became the capital of the new Northern Samar, and in 1974 it became the seat of the Diocese of Catarman. Today it is the province's center for government, schools and trade.",
+            "source": "https://en.wikipedia.org/wiki/Catarman_Cathedral"
+        },
+        "getting_there": {
+            "intro": "Catarman has the province's airport and is also reached by road from the Allen ferry port and from Calbayog, Catbalogan and Tacloban.",
+            "methods": [
+                {
+                    "icon": "plane",
+                    "title": "Fly to Catarman",
+                    "subtitle": "flights from Manila and Cebu",
+                    "detail": "Philippine Airlines flies to Catarman National Airport from Manila and Cebu a few times a week. Check current schedules before planning around them."
+                },
+                {
+                    "icon": "bus",
+                    "title": "Bus via Matnog and Allen",
+                    "subtitle": "about 45 minutes to 1 hour from Allen",
+                    "detail": "Buses from Manila cross from Matnog, Sorsogon, to Allen by ferry. From Allen, vans and jeepneys continue to Catarman."
+                },
+                {
+                    "icon": "bus",
+                    "title": "Van from elsewhere on Samar or Leyte",
+                    "subtitle": "by land",
+                    "detail": "Vans and buses link Catarman with Calbayog, Catbalogan and Tacloban, and several companies run trips all the way to Manila."
+                }
+            ],
+            "footer": "Pedicabs and tricycles cover the town; jeepneys and vans to the other towns leave from the main terminal."
+        },
+        "local_tip": "Withdraw all the cash you need in Catarman before heading out; Biri and Capul have no ATMs.",
+        "faq": [
+            {
+                "question": "Is Catarman worth a visit?",
+                "answer": "It has a few sights, like the cathedral and Dalakit Beach, but its main value is as a base. The airport, most hotels and the vans to Biri, Capul, Laoang and the Pacific coast are all here."
+            },
+            {
+                "question": "How do I get from Catarman to Biri?",
+                "answer": "Take a jeepney to the Lavezares fish port, about an hour, then a public boat to Biri for another 45 minutes to an hour."
+            },
+            {
+                "question": "Are there flights to Catarman?",
+                "answer": "Yes, Philippine Airlines flies in from Manila and Cebu. Schedules change, so check before you book."
+            },
+            {
+                "question": "When are the festivals in Catarman?",
+                "answer": "The Tarum Festival comes with the Santo Niño feast in late January, and the provincial Ibabao Festival runs through much of June."
+            }
+        ],
+        "tags": [
+            "Provincial capital",
+            "Travel hub",
+            "Cathedral",
+            "Festivals",
+            "Pasalubong"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Catarman,_Northern_Samar",
+            "https://en.wikipedia.org/wiki/Catarman_Cathedral",
+            "https://opinyon.net/national/where-faith-flows-and-culture-dances",
+            "https://mb.com.ph/2023/5/23/northern-samar-celebrates-ibabao-festival-in-june",
+            "https://dpwh.gov.ph/dpwh/news/16030",
+            "https://en.wikivoyage.org/wiki/Northern_Samar",
+            "https://www.sunstar.com.ph/cebu/where-the-sea-whispers-secrets-of-northern-samar"
+        ]
+    },
+    {
+        "psgc": "084806000",
+        "town": "Catubig",
+        "province": "Northern Samar",
+        "thin": true,
+        "lede": "Catubig is a river town in the Catubig Valley, remembered for the Siege of Catubig in April 1900, when Filipino guerrillas forced an American garrison out of town. Its church of St. Joseph, built in 1888, carries the historical marker for the battle.",
+        "summary": [
+            "Catubig lies inland in the Catubig Valley, bordered by Laoang, Palapag, Mapanas, Gamay, Las Navas and Pambujan.",
+            "The present St. Joseph church dates from 1888, with a belfry added in 1892.",
+            "A 2007 marker on the church grounds recalls the four-day Siege of Catubig in 1900.",
+            "Motorboats run upriver from Catubig to Las Navas, the jump-off for Pinipisakan Falls, in about 30 minutes.",
+            "Catarman is the usual place to stay."
+        ],
+        "why": "Catubig is a stop for history: the church and its marker tell the story of a Filipino victory in the Philippine-American War. It is also on the river route to Las Navas and Pinipisakan Falls.",
+        "when": "April is the driest month, and the siege anniversary falls in mid-April. October to December are the wettest months.",
+        "where_to_base": "Base yourself in Catarman and come by van or jeepney, ideally as a stop on the way to Las Navas.",
+        "who": "History travelers and anyone heading up the river to Las Navas.",
+        "spots": [
+            {
+                "name": "St. Joseph Church, Catubig",
+                "type": "church",
+                "desc": "The present church was built in 1888 under Fr. Vicente Zamora, with a belfry added in 1892 and a convent in 1895, for a parish the Jesuits began in the late 1500s. The masonry facade has an arched entrance, three niches and a single belfry. During the 1900 siege the American garrison was driven into this church, and a historical marker on the grounds tells the story.",
+                "tip": "Read the marker before you go in, and ask at the parish office about Mass times if you want to see the interior.",
+                "photo_query": "Catubig Church Northern Samar"
+            },
+            {
+                "name": "Catubig River",
+                "type": "river",
+                "desc": "The river that gives the valley its name runs past the town and is wide enough for small motorboats to travel far upstream. Passenger boats use it to carry people to Las Navas, starting early in the morning.",
+                "tip": "Ride a passenger boat to Las Navas for a look at the river, and keep phones and cameras in a dry bag.",
+                "photo_query": "Catubig River Northern Samar"
+            }
+        ],
+        "foods": [],
+        "festivals": [],
+        "history": {
+            "heading": "The Siege of Catubig, April 1900",
+            "body": "Jesuit missionaries began a mission at Catubig in 1596. After the Jesuits were expelled in 1768 the Franciscans took over, Moro raids pushed the town to its present site in 1775, and the present church went up in 1888.\n\nOn April 15, 1900, during the Philippine-American War, Filipino guerrillas under Col. Enrique Daguhob attacked Company H of the U.S. 43rd Infantry and drove the soldiers into the church. After about two days the Americans burned their barracks and fell back to trenches by the river, where they held out until a steamer came to rescue them, and they then abandoned the town. A historical marker was placed on the church grounds in 2007.",
+            "source": "https://en.wikipedia.org/wiki/Siege_of_Catubig"
+        },
+        "getting_there": {
+            "intro": "Catubig is inland on the Catubig River and is usually reached by road from Catarman.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "Van or jeepney from Catarman",
+                    "subtitle": "by road",
+                    "detail": "Vans and jeepneys link Catarman with the towns of the province; ask at the Catarman terminal for one bound for Catubig."
+                },
+                {
+                    "icon": "boat",
+                    "title": "Motorboat to Las Navas",
+                    "subtitle": "about 30 minutes",
+                    "detail": "Motorboats travel daily between Catubig and Las Navas, with the first trips from around 5 a.m."
+                }
+            ],
+            "footer": "Pedicabs and motorcycles serve the town center."
+        },
+        "local_tip": "If Pinipisakan Falls is your goal, take an early boat from Catubig to Las Navas so you still have the day to go further upriver.",
+        "faq": [
+            {
+                "question": "What is Catubig known for?",
+                "answer": "The Siege of Catubig in April 1900, when Filipino guerrillas forced an American garrison out of town during the Philippine-American War. The church the soldiers were driven into still stands."
+            },
+            {
+                "question": "How do I get from Catubig to Las Navas?",
+                "answer": "Motorboats run daily up the river, about 30 minutes, with the first trips around 5 a.m."
+            },
+            {
+                "question": "Where should I stay?",
+                "answer": "Catarman has the widest choice of hotels; treat Catubig as a stop on the way to Las Navas."
+            }
+        ],
+        "tags": [
+            "Philippine-American War",
+            "Heritage church",
+            "River town",
+            "Gateway to Las Navas"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Catubig,_Northern_Samar",
+            "https://en.wikipedia.org/wiki/Siege_of_Catubig",
+            "https://www.theoldchurches.com/?p=4141",
+            "https://en.wikipedia.org/wiki/Las_Navas,_Northern_Samar"
+        ]
+    },
+    {
+        "psgc": "084807000",
+        "town": "Gamay",
+        "province": "Northern Samar",
+        "thin": true,
+        "lede": "Gamay is a Pacific coast town in the east of Northern Samar that was once a barrio of Palapag. It is one of the province's newer destinations, made known mostly through social media, and Araw Beach, which the provincial tourism office recommends for surfing, is the main draw.",
+        "summary": [
+            "Gamay faces the Pacific, with Lapinig to the south and Mapanas and Catubig to the northwest.",
+            "Its name is said to come from the word for the finest strands of abaca.",
+            "Araw Beach is where the provincial tourism office points surfers.",
+            "Gamay became its own municipality in 1947.",
+            "Facilities are few; most visitors sleep and hire vehicles in Catarman."
+        ],
+        "why": "Come for a quiet stretch of Pacific shore and surf at Araw Beach. Gamay pairs well with Mapanas and its Pinusilan lagoon, its neighbor to the northwest.",
+        "when": "April is usually the driest month. October to December are the wettest, with November the peak, and typhoons can hit this exposed coast, so check forecasts.",
+        "where_to_base": "A small beach resort operates in Gamay, but Catarman is where most visitors stay, eat and hire vehicles.",
+        "who": "Surfers and travelers who like out-of-the-way coastal towns.",
+        "spots": [
+            {
+                "name": "Araw Beach",
+                "type": "beach",
+                "desc": "A beach on Gamay's Pacific coast that the provincial tourism office recommends for surfing. Little else has been written about it, so treat a visit as exploring.",
+                "tip": "Ask at the municipal hall about wave conditions and access before you go, and bring your own food and water.",
+                "photo_query": "Araw Beach Gamay Northern Samar"
+            }
+        ],
+        "foods": [],
+        "festivals": [],
+        "history": {
+            "heading": "From Binongto-an to Gamay",
+            "body": "Local accounts trace the first settlement, Binongto-an, to descendants of seafaring Malays, and say the people later moved to the river mouth by the sea to escape raids. The name Gamay is said to come from a story about a weaver who answered a Spaniard's question with the word for the finest abaca strand.\n\nFor a long time Gamay was a barrio of Palapag. Republic Act No. 90, approved on February 26, 1947, made it a municipality, and in 1966 several of its barrios were separated to form Mapanas.",
+            "source": "https://en.wikipedia.org/wiki/Gamay,_Northern_Samar"
+        },
+        "getting_there": {
+            "intro": "Gamay is on the Pacific coast in the east of the province; the usual approach is by road from Catarman.",
+            "methods": [
+                {
+                    "icon": "plane",
+                    "title": "Fly to Catarman",
+                    "subtitle": "nearest airport",
+                    "detail": "Philippine Airlines flies to Catarman from Manila and Cebu. From there, continue by road to the eastern towns."
+                },
+                {
+                    "icon": "car",
+                    "title": "Van or hired vehicle from Catarman",
+                    "subtitle": "by road",
+                    "detail": "Ask at the Catarman terminal for vans bound for Gamay, or hire a vehicle and combine Gamay with Mapanas."
+                }
+            ],
+            "footer": "Tricycles and habal-habal get you around town and to the beach."
+        },
+        "local_tip": "Do Gamay and Mapanas as one trip: hire a vehicle in Catarman, swim at Pinusilan in the morning and continue to Gamay for the afternoon.",
+        "faq": [
+            {
+                "question": "What is there to do in Gamay?",
+                "answer": "The main draw is Araw Beach, which the provincial tourism office recommends for surfing. The town is quiet, so pair it with Mapanas next door."
+            },
+            {
+                "question": "Where do I stay?",
+                "answer": "Most visitors sleep in Catarman, which has the province's widest choice of hotels, though there is a small beach resort in Gamay."
+            },
+            {
+                "question": "When is the best time to go?",
+                "answer": "April is usually the driest month. Avoid October to December, the wettest stretch, and any week with a typhoon warning."
+            }
+        ],
+        "tags": [
+            "Pacific coast",
+            "Surfing",
+            "Off the beaten path"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Gamay,_Northern_Samar",
+            "https://lawphil.net/statutes/repacts/ra1947/ra_90_1947.html",
+            "https://plus.inquirer.net/news/commune-with-nature-in-northern-samar/",
+            "https://lawphil.net/statutes/repacts/ra1966/ra_4762_1966.html"
+        ]
+    },
+    {
+        "psgc": "084808000",
+        "town": "Laoang",
+        "province": "Northern Samar",
+        "thin": false,
+        "lede": "Laoang is an island town at the mouth of the Catubig River, a ten-minute banca ride from Rawis on the mainland. An old church of St. Michael with fort ruins beside it, a few easy swimming beaches and the tall Batag Island Lighthouse make it worth a night or two.",
+        "summary": [
+            "The town proper is on Laoang Island; cross from Barangay Rawis on the mainland by motorized banca in about ten minutes.",
+            "The municipality also covers Batag Island, where a lighthouse in service since 1908 marks the northeastern corner of Samar.",
+            "Habal-habal and tricycles are the usual rides on the island, and the main roads are concrete.",
+            "Onay Beach is the island's favorite swimming spot.",
+            "The town fiesta for St. Michael the Archangel is held on September 28 and 29."
+        ],
+        "why": "Laoang packs heritage and beaches into a small island: a Franciscan-era church with a ruined fort beside it, quiet coves and an old concrete lighthouse on Batag. It feels far from the usual tourist circuit.",
+        "when": "Rain peaks from October to December, when typhoons and floods are a risk, so plan around those months. Late September brings the town fiesta.",
+        "where_to_base": "Stay on Laoang Island to see the church early and catch the sunset at Onay Beach, or day-trip from Catarman, which has more hotels.",
+        "who": "Travelers who like old churches and lighthouses, and beachgoers who prefer quiet places.",
+        "spots": [
+            {
+                "name": "Laoang Church (St. Michael the Archangel Parish)",
+                "type": "church",
+                "desc": "The center of Catholic life on the island, with an old facade under a large triangular gable and statues including St. Michael. The parish was placed under St. Michael when the Franciscans arrived in 1768, taking over a mission the Jesuits had started in 1605, and its roof was rebuilt after a fire in 1869.",
+                "tip": "Go early in the morning, then walk next door to the Almuraya ruins.",
+                "photo_query": "Laoang Church Northern Samar"
+            },
+            {
+                "name": "Almuraya Fortress",
+                "type": "heritage",
+                "desc": "The ruins of a watchtower and cobblestone wall beside the church, built to defend the town against pirates. Only parts remain, and the tower is hard to make out.",
+                "tip": "Ask someone from town to point out what is left of the walls.",
+                "photo_query": "Almuraya Fortress Laoang"
+            },
+            {
+                "name": "Onay Beach",
+                "type": "beach",
+                "desc": "The island's most popular swimming spot, a long stretch of sand with turquoise water. At the south end, a cliff and two rocks are used for jumping and exploring, and a small islet can be reached on foot. The name is said to mean suicide in the local language, but locals say the beach is safe.",
+                "tip": "Stay for the sunset, and check the tide before walking out to the islet.",
+                "photo_query": "Onay Beach Laoang Northern Samar"
+            },
+            {
+                "name": "Calomotan Beach",
+                "type": "beach",
+                "desc": "A crescent-shaped, off-white beach in Barangay Calomotan, bordered by coconut trees and ferns, with medium-sized rocks along one side of the cove.",
+                "tip": "The last stretch is a dirt road, so go by habal-habal and avoid it right after heavy rain.",
+                "photo_query": "Calomotan Beach Laoang"
+            },
+            {
+                "name": "Magsaysay Beach",
+                "type": "beach",
+                "desc": "A calm beach with soft sand, shallow water, gentle waves and a sandbar. It is a quiet place for a swim and a fresh buko.",
+                "tip": "Go at low tide if you want to walk out on the sandbar.",
+                "photo_query": "Magsaysay Beach Laoang"
+            },
+            {
+                "name": "Batag Island Lighthouse",
+                "type": "landmark",
+                "desc": "A 30.8-meter cylindrical concrete tower on Culipapa Hill on Batag Island, in service by January 1908 to guide ships toward the San Bernardino Strait. Its light went dark after Typhoon Milenyo in 2006 and the unpainted tower is now weathered. The province declared it a historical landmark in 2008.",
+                "tip": "Hire a boat from Laoang to Batag, then a motorbike up the hill; the track gets muddy after rain.",
+                "photo_query": "Batag Island Lighthouse Laoang"
+            },
+            {
+                "name": "Nuestra Señora de Salvacion Chapel, Batag Island",
+                "type": "church",
+                "desc": "A chapel in Barangay Napotiocan, also called Salvacion, on Batag Island, known as a pilgrimage site. Devotees line up to venerate its image of Our Lady of Salvacion.",
+                "tip": "Combine it with the lighthouse on a Batag day trip, and dress modestly.",
+                "photo_query": "Salvacion chapel Batag Island Laoang"
+            }
+        ],
+        "foods": [],
+        "festivals": [
+            {
+                "name": "Feast of St. Michael the Archangel",
+                "when": "September 28 to 29; confirm the dates locally",
+                "desc": "Laoang's town fiesta honors its patron, St. Michael the Archangel, to whom the parish has been dedicated since 1768."
+            }
+        ],
+        "history": {
+            "heading": "Lawang, an island mission town",
+            "body": "The island was once known as Lawang, which became Laoang, and the town center was called Makarato. Jesuit missionaries set up a mission station here in 1605. After King Charles III expelled the Jesuits in 1767, Franciscans arrived in 1768 and placed the parish under St. Michael the Archangel.\n\nA fire in 1869 destroyed the church roof, which was rebuilt about five years later. Out on Batag Island, the American colonial government built a lighthouse in 1907 and 1908 to mark the northeastern corner of Samar for ships bound for the San Bernardino Strait.",
+            "source": "https://en.wikipedia.org/wiki/Laoang"
+        },
+        "getting_there": {
+            "intro": "Laoang sits on an island just off Samar's northeast coast; ride to Rawis on the mainland, then cross by banca.",
+            "methods": [
+                {
+                    "icon": "car",
+                    "title": "Jeepney from Catarman to Rawis",
+                    "subtitle": "by road",
+                    "detail": "From the main terminal in Catarman, take a jeepney to Barangay Rawis, the mainland landing for Laoang."
+                },
+                {
+                    "icon": "boat",
+                    "title": "Banca from Rawis",
+                    "subtitle": "about 10 minutes",
+                    "detail": "Motorized bancas cross the roughly 300-meter channel to the town proper on Laoang Island."
+                },
+                {
+                    "icon": "boat",
+                    "title": "Boat to Batag Island",
+                    "subtitle": "hired boat",
+                    "detail": "For the lighthouse and the Salvacion chapel, hire a boat from Laoang Island to Batag, then a motorbike on the island."
+                }
+            ],
+            "footer": "On the island, habal-habal and tricycles are the usual rides, and the town center is small enough to walk."
+        },
+        "local_tip": "Do as the locals do: they leave their cars in Rawis and use motorcycles on the island, so park on the mainland and hire a habal-habal once you cross.",
+        "faq": [
+            {
+                "question": "How do I get to Laoang?",
+                "answer": "Take a jeepney from Catarman to Rawis, then a motorized banca across to Laoang Island, about ten minutes."
+            },
+            {
+                "question": "Can you visit the Batag Island Lighthouse?",
+                "answer": "Yes, by hiring a boat from Laoang to Batag and a motorbike up the hill. The light has been out since 2006 and the tower is weathered, so take care around it."
+            },
+            {
+                "question": "Which beach in Laoang is best for swimming?",
+                "answer": "Onay Beach is the island's favorite, with turquoise water and rocks at the south end. Magsaysay Beach is calmer, with a sandbar at low tide."
+            },
+            {
+                "question": "When is the Laoang fiesta?",
+                "answer": "The town fiesta for St. Michael the Archangel is held on September 28 and 29."
+            }
+        ],
+        "tags": [
+            "Island town",
+            "Heritage church",
+            "Lighthouse",
+            "Beaches",
+            "Batag Island"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Laoang",
+            "https://www.thepoortraveler.net/2013/03/laoang-island-tour-northern-samar/",
+            "https://en.wikipedia.org/wiki/Batag_Island_Lighthouse",
+            "https://beachanatic.blogspot.com/2022/03/batag-island-laoang-northern-samar.html",
+            "https://delahyde.com/lubang/pagesl/Rawis_to_Laoang.html"
+        ]
+    },
+    {
+        "psgc": "084809000",
+        "town": "Lapinig",
+        "province": "Northern Samar",
+        "thin": true,
+        "lede": "Lapinig is Northern Samar's last town on the Pacific coast before Eastern Samar, a small municipality created in 1956. Its draw is Canawayon Island, where black-tipped baby sharks and sea turtles swim close to shore.",
+        "summary": [
+            "Lapinig borders Arteche in Eastern Samar to the south and Gamay to the northwest.",
+            "The town was formed in 1956 from parts of Gamay and Oras.",
+            "Canawayon Island is known for baby shark watching and has been made a sanctuary.",
+            "The newer spots on this coast still lack hotels, so most visitors base in Catarman.",
+            "The parish is dedicated to St. Bonaventure."
+        ],
+        "why": "Come for Canawayon Island, where young black-tipped sharks and sea turtles come into the calm shallows. It is a simple, quiet place with no resort scene.",
+        "when": "April is usually the driest month; October and November bring the most rain. Skip the trip when a typhoon is forecast, since the coast faces the open Pacific.",
+        "where_to_base": "Catarman, at the other end of the province, has the hotels. Ask the municipal office in Lapinig about homestays before you go.",
+        "who": "Wildlife lovers who are fine with very basic facilities.",
+        "spots": [
+            {
+                "name": "Canawayon Island",
+                "type": "island",
+                "desc": "An island off Lapinig where black-tipped baby sharks and sea turtles swim in calm, clear water close to shore. Conservation work has made it a sanctuary, and it is promoted as a quiet retreat with a spartan way of life.",
+                "tip": "Arrange the boat and a guide through the municipal office, and do not touch or feed the sharks.",
+                "photo_query": "Canawayon Island Lapinig Northern Samar"
+            }
+        ],
+        "foods": [],
+        "festivals": [
+            {
+                "name": "Feast of St. Bonaventure",
+                "when": "July (July 14 in one parish listing; confirm locally)",
+                "desc": "The parish of Lapinig, established in 1963, is dedicated to St. Bonaventure."
+            }
+        ],
+        "history": {
+            "heading": "A town named for a wasp",
+            "body": "Lapinig takes its name from the lapinig, a local wasp or bee. It was created on June 14, 1956, through Republic Act No. 1428, from portions of Gamay and Oras, and it marks its founding day on June 14.\n\nThe town began as part of the undivided province of Samar and joined the new province of Northern Samar in 1965. Its coast is the province's boundary with Eastern Samar on the Pacific side.",
+            "source": "https://en.wikipedia.org/wiki/Lapinig"
+        },
+        "getting_there": {
+            "intro": "Lapinig is at the far eastern edge of Northern Samar, on the Pacific coast next to Eastern Samar.",
+            "methods": [
+                {
+                    "icon": "plane",
+                    "title": "Fly to Catarman",
+                    "subtitle": "nearest airport",
+                    "detail": "Philippine Airlines flies to Catarman from Manila and Cebu. From there, ask at the terminal for vans to Lapinig or hire a vehicle."
+                }
+            ],
+            "footer": "Boats to Canawayon Island are arranged locally in town."
+        },
+        "local_tip": "Message the municipal tourism office before going; boats and guides for Canawayon are arranged locally, and they can tell you which days the water is calm.",
+        "faq": [
+            {
+                "question": "What is Lapinig known for?",
+                "answer": "Canawayon Island, where baby sharks and sea turtles swim close to shore in a protected area."
+            },
+            {
+                "question": "How do I get to Lapinig?",
+                "answer": "Travel to Catarman first, then take a van or hired vehicle to Lapinig. Boats to Canawayon are arranged in town."
+            },
+            {
+                "question": "Is there a hotel in Lapinig?",
+                "answer": "Lodging is very limited, so ask the municipality about homestays or base yourself in Catarman."
+            }
+        ],
+        "tags": [
+            "Baby sharks",
+            "Island",
+            "Pacific coast",
+            "Wildlife"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Lapinig",
+            "https://www.sunstar.com.ph/cebu/where-the-sea-whispers-secrets-of-northern-samar",
+            "https://plus.inquirer.net/news/commune-with-nature-in-northern-samar/",
+            "https://gcatholic.org/churches/asia-east/64513",
+            "https://www.theoldchurches.com/?p=4145"
+        ]
+    },
+    {
+        "psgc": "084810000",
+        "town": "Las Navas",
+        "province": "Northern Samar",
+        "thin": false,
+        "lede": "Las Navas is an inland river town in the Catubig Valley, at the heart of Samar Island, and the starting point for Pinipisakan Falls, about 15 kilometers upstream. Most of the trip is a boat ride up a wide river under green banks.",
+        "summary": [
+            "Las Navas lies on the Catubig River, called the Las Navas River here, in the lowland Catubig Valley.",
+            "Pinipisakan Falls is about 15 kilometers upstream from the town proper, by banca or habal-habal.",
+            "Motorboats run daily between Catubig and Las Navas in about 30 minutes, and a bridge links the town to the national road.",
+            "There are no stores near the falls, so bring food and water.",
+            "The town fiesta on September 8 honors the Nativity of Mary."
+        ],
+        "why": "Pinipisakan is a cold, clear river and waterfall spot under a green forest canopy, with floating cottages for rent. The ride upriver to get there is a good part of the experience.",
+        "when": "Go in the drier months, with April usually the driest in this part of the province. Avoid spells of heavy rain, since the trip depends on the river and a rough road.",
+        "where_to_base": "Catarman has the most hotels and vans to Las Navas. Staying in Las Navas lets you start upriver early, but ask the municipal office about lodging first.",
+        "who": "Swimmers and nature lovers who do not mind a long, rough trip.",
+        "spots": [
+            {
+                "name": "Pinipisakan Falls",
+                "type": "waterfall",
+                "desc": "Northern Samar's best-known waterfall, about 15 kilometers upriver from the town proper, with cold, turquoise water and green canopy all around. Visitors swim in the river below the falls, and floating cottages, life vests and rescue buoys can be rented. The province named it a top tourist attraction in 2009, and kayaking and rappelling have been offered at times.",
+                "tip": "Hire a banca from town, about 45 minutes to an hour upriver, or a habal-habal over a rough road; either way, bring food and have your boatman or driver wait for you.",
+                "photo_query": "Pinipisakan Falls Las Navas Northern Samar"
+            },
+            {
+                "name": "Las Navas River",
+                "type": "river",
+                "desc": "The upper Catubig River, known here as the Las Navas River, is wide enough for small motorboats to go far upstream. Passenger boats from Catubig and hired bancas to the falls are the way to see it.",
+                "tip": "Sit near the front for the view and keep phones and cameras in a dry bag.",
+                "photo_query": "Las Navas River Northern Samar boat"
+            },
+            {
+                "name": "Our Lady of the Nativity Church",
+                "type": "church",
+                "desc": "The town's parish church, dedicated to Our Lady of the Nativity, recently renovated with a European-style facade. It is the center of the September 8 fiesta.",
+                "tip": "Drop by early in the morning before heading upriver.",
+                "photo_query": "Las Navas church Northern Samar"
+            },
+            {
+                "name": "Lomalaog Hanging Bridge",
+                "type": "landmark",
+                "desc": "A hanging footbridge across the river that links Barangay Lomalaog to the town proper.",
+                "tip": "Walk across for a view of the river from above, and cross slowly when others are on it.",
+                "photo_query": "Las Navas hanging bridge Lomalaog"
+            }
+        ],
+        "foods": [],
+        "festivals": [
+            {
+                "name": "Las Navas Town Fiesta",
+                "when": "September 8",
+                "desc": "Held on the feast of the Nativity of Mary, with a parade, the search for Mutya san Las Navas, a carnival, baratillos, morning novenas and, every other year, the Baranding."
+            }
+        ],
+        "history": {
+            "heading": "Bungto on the river",
+            "body": "Las Navas was recognized as a town during the Spanish period, when it was still called Bungto, and a parish church was built. Local accounts link its present name to a Spanish colonel surnamed De Las Navas who explored northern Samar.\n\nMoro raiders attacked the town in the late 18th century, and residents later returned to rebuild. Archival papers from 1832 and 1848 mention the town, and a bridge inaugurated on June 16, 2009, linked it to the national road system.",
+            "source": "https://en.wikipedia.org/wiki/Las_Navas,_Northern_Samar"
+        },
+        "getting_there": {
+            "intro": "Las Navas is inland on the Catubig River; most travelers come by road from Catarman or up the river from Catubig.",
+            "methods": [
+                {
+                    "icon": "bus",
+                    "title": "Van or jeepney from Catarman",
+                    "subtitle": "by road",
+                    "detail": "Vans leave from the Turbanada area and jeepneys from the main Catarman terminal for Las Navas."
+                },
+                {
+                    "icon": "boat",
+                    "title": "Motorboat from Catubig",
+                    "subtitle": "about 30 minutes",
+                    "detail": "Boats run daily between Catubig and Las Navas, starting from around 5 a.m."
+                },
+                {
+                    "icon": "boat",
+                    "title": "Banca to Pinipisakan Falls",
+                    "subtitle": "about 45 minutes to 1 hour",
+                    "detail": "Hire a banca in the town proper for the trip upstream. Some boats go as far as Barangay San Isidro, and habal-habal drivers also take the rough road to the falls."
+                }
+            ],
+            "footer": "Pedicabs and motorcycles serve the barangays near the town proper; remote barangays are reached by banca."
+        },
+        "local_tip": "There is a better-known Pinipisakan Falls in San Jorge, Samar, so always say Las Navas, Northern Samar, when you ask for directions or book a ride.",
+        "faq": [
+            {
+                "question": "How do I get to Pinipisakan Falls in Las Navas?",
+                "answer": "From the Las Navas town proper, hire a banca for the trip about 15 kilometers upriver, roughly 45 minutes to an hour. A habal-habal over a rough road is the other option."
+            },
+            {
+                "question": "Are there stores at Pinipisakan Falls?",
+                "answer": "No. Bring your own food and water, and carry your trash back out."
+            },
+            {
+                "question": "Is Pinipisakan Falls safe for children?",
+                "answer": "The water is cold and deep in places, so children and non-swimmers should wear the life vests that can be rented there."
+            },
+            {
+                "question": "When is the Las Navas fiesta?",
+                "answer": "September 8, on the feast of the Nativity of Mary."
+            }
+        ],
+        "tags": [
+            "Waterfall",
+            "River trip",
+            "Swimming",
+            "Inland Samar"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Las_Navas,_Northern_Samar",
+            "https://trailsofabigael.blogspot.com/2015/06/wonders-of-samar-pinipisakan-falls-las.html",
+            "https://ivanhenares.com/search/label/Las%20Navas",
+            "https://gcatholic.org/churches/local/cata3"
+        ]
+    },
+    {
+        "psgc": "084811000",
+        "town": "Lavezares",
+        "province": "Northern Samar",
+        "thin": false,
+        "lede": "Lavezares is a coastal town on the San Bernardino Strait, best known as the jump-off for Biri, with a large mangrove park and island beaches of its own. Most people only pass through its fish port, but its islands and sunsets deserve a slower look.",
+        "summary": [
+            "Boats to Biri leave from the Lavezares fish port, where visitors register at the tourism office first.",
+            "Lalaguna Mangrove Eco Park covers about 300 hectares of mangroves and clear water; visits are booked ahead.",
+            "The town's three main islands are Maravilla, San Juan and Bani.",
+            "White sand beach resorts sit in Barangays Urdaneta and Barobaybay, but some waters have strong currents.",
+            "The Pinonayan Festival honors the Santo Niño in January."
+        ],
+        "why": "Lavezares offers more than the boat to Biri: a mangrove park with kayaking, reefs around its islands and sunsets over the strait. Part of its coast lies inside the Biri Larosa Protected Landscape and Seascape.",
+        "when": "April is the driest month, and the calmer sea from about February to June suits boat trips. September and October are the wettest months.",
+        "where_to_base": "Beach resorts in Urdaneta and Barobaybay work for a night before or after Biri. Catarman, about an hour away by jeepney, has more hotels.",
+        "who": "Biri-bound travelers, kayakers and anyone after island beaches and mangroves.",
+        "spots": [
+            {
+                "name": "Lalaguna Mangrove Eco Park",
+                "type": "park",
+                "desc": "About 300 hectares of mangroves and clear water around Lalaguna Bay, home to fish, crabs, birds, fruit bats and monkeys, inside the Biri Larosa protected area. Visitors kayak and trek, and a women's group from San Isidro village helps run it. Locally made bagongon crackers are sold to visitors.",
+                "tip": "Visits are capped at about 100 people a day, so book ahead by phone through the provincial or municipal tourism office.",
+                "photo_query": "Lalaguna Mangrove Eco Park Lavezares"
+            },
+            {
+                "name": "Bani Island",
+                "type": "island",
+                "desc": "The largest barangay of Lavezares, an island with quiet beaches and coral reefs good for scuba diving, about half an hour by motorboat from town. The beach has no restrooms, lifeguards or food stalls.",
+                "tip": "Bring food and water, and arrange the boat and the return time before you leave town.",
+                "photo_query": "Bani Island Lavezares Northern Samar"
+            },
+            {
+                "name": "Maravilla",
+                "type": "viewpoint",
+                "desc": "An island barangay whose north-to-south shape gives what is considered the best sunset view in Lavezares. The reefs around it are among the town's dive spots.",
+                "tip": "Time the boat ride to arrive before sunset and confirm your ride back.",
+                "photo_query": "Maravilla Lavezares sunset"
+            },
+            {
+                "name": "Urdaneta and Barobaybay beaches",
+                "type": "resort area",
+                "desc": "Barangays Urdaneta and Barobaybay have the town's white sand beach resorts, with beachfront huts and inns for overnight stays. The water between Bani Island and Barobaybay also has fine sand, but some stretches have strong currents.",
+                "tip": "Ask your resort where it is safe to swim before going in.",
+                "photo_query": "Barobaybay beach Lavezares Northern Samar"
+            },
+            {
+                "name": "Our Lady of the Assumption Parish Church",
+                "type": "church",
+                "desc": "Lavezares' parish church, established in 1895. Its fiesta is held on August 22, moved from the original date to coincide with the feast of Nuestra Señora de Salvacion.",
+                "tip": "Stop by on the way to or from the fish port.",
+                "photo_query": "Lavezares church Northern Samar"
+            }
+        ],
+        "foods": [
+            {
+                "name": "Bagongon crackers",
+                "desc": "Crackers made locally with bagongon, a kind of sea snail, sold as a snack to visitors.",
+                "where": "Lalaguna Mangrove Eco Park"
+            }
+        ],
+        "festivals": [
+            {
+                "name": "Pinonayan Festival",
+                "when": "January, on the feast of the Santo Niño (listed for the third Sunday)",
+                "desc": "First staged in January 2005 to replace the town's long-running Ati-Atihan, it features dances of thanks to the Santo Niño that show the livelihoods of each barangay. Pinonayan is the town's old name."
+            },
+            {
+                "name": "Feast of Our Lady of the Assumption",
+                "when": "August 22",
+                "desc": "The parish fiesta, moved from August 16 to coincide with the feast of Nuestra Señora de Salvacion."
+            }
+        ],
+        "history": {
+            "heading": "Pinonayan becomes Lavezares",
+            "body": "The first settlers, led by Mariano Ubas, built near a balete tree on the Sabang River, now the Pinonayan River, where a songbird called ponay was common, and called the place Pinonayan. It was a visita of La Granja, today's Allen, until a decree of January 7, 1875, made it a pueblo, confirmed by a royal cedula on November 26, 1878.\n\nThe Spanish renamed it after Guido de Lavezaris, the second Spanish governor-general of the Philippines, and Silvino Flores served as its first capitan. The town now celebrates its founding on November 26.",
+            "source": "https://lavezares.blogspot.com/2009/08/creation-of-municipality.html"
+        },
+        "getting_there": {
+            "intro": "Lavezares is on Samar's north coast next to Allen, about an hour by jeepney from Catarman.",
+            "methods": [
+                {
+                    "icon": "plane",
+                    "title": "Fly to Catarman",
+                    "subtitle": "then about 1 hour by jeepney",
+                    "detail": "From Catarman's airport, ride a tricycle to the terminal and a jeepney to Lavezares; ask for the Lavezares port."
+                },
+                {
+                    "icon": "ferry",
+                    "title": "Ferry from Matnog to Allen",
+                    "subtitle": "then a jeepney to Lavezares",
+                    "detail": "Roll-on/roll-off ferries cross from Matnog, Sorsogon, to Allen, and jeepneys continue to Lavezares."
+                },
+                {
+                    "icon": "boat",
+                    "title": "Boat to Biri",
+                    "subtitle": "about 45 minutes to 1 hour",
+                    "detail": "Public boats to Biri leave from the fish port once full; register at the tourism office there before boarding."
+                }
+            ],
+            "footer": "Tricycles serve the town; boats to the islands are hired at the port."
+        },
+        "local_tip": "Catch the Biri boat in the morning; boats leave when they fill up, and late departures are not guaranteed.",
+        "faq": [
+            {
+                "question": "How do I get from Lavezares to Biri?",
+                "answer": "Register at the tourism office at the Lavezares fish port, then take a public boat; the crossing is about 45 minutes to an hour."
+            },
+            {
+                "question": "What is there to do in Lavezares itself?",
+                "answer": "Kayak and walk in Lalaguna Mangrove Eco Park, take a boat to the beaches of Bani Island or the sunset at Maravilla, or stay at a resort in Urdaneta or Barobaybay."
+            },
+            {
+                "question": "Do I need to book Lalaguna Mangrove Eco Park?",
+                "answer": "Yes. It takes about 100 visitors a day, and bookings are made ahead by phone."
+            },
+            {
+                "question": "When is the Pinonayan Festival?",
+                "answer": "In January, for the feast of the Santo Niño; listings put it on the third Sunday of the month."
+            }
+        ],
+        "tags": [
+            "Gateway to Biri",
+            "Mangroves",
+            "Kayaking",
+            "Islands",
+            "Sunsets"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Lavezares",
+            "https://lavezares.blogspot.com/2009/08/creation-of-municipality.html",
+            "https://rodelcanalescuyco.blogspot.com/2026/02/pinonayan-festival.html",
+            "https://parishph.com/2022/07/our-lady-of-assumption-parish-lavezares.html",
+            "https://www.sunstar.com.ph/cebu/where-the-sea-whispers-secrets-of-northern-samar",
+            "https://pna.gov.ph/index.php/articles/1152681",
+            "https://www.tripzilla.com/guide-biri-island-samar/92560"
+        ]
+    },
+    {
+        "psgc": "084812000",
+        "town": "Mapanas",
+        "province": "Northern Samar",
+        "thin": false,
+        "lede": "Mapanas is a small town on Northern Samar's Pacific coast, known for the dark rock formations and blue lagoon at Pinusilan. It only became a separate town in 1966 and is one of the province's newer destinations.",
+        "summary": [
+            "Pinusilan Blue Lagoon is a calm, heart-shaped pool enclosed by rock formations facing the Pacific.",
+            "Naputad Beach is about a ten-minute walk along the shore from the lagoon.",
+            "Mapanas is about three hours by car from Catarman, the usual base.",
+            "Facilities at the lagoon are basic, without showers or restrooms, and parking is limited.",
+            "A bill in Congress seeks to declare the lagoon an official ecotourism site."
+        ],
+        "why": "The lagoon is the reason to come: a calm pool of clear blue water inside dark rocks, with Pacific waves breaking just outside. A short walk away is a white sand beach split by boulders.",
+        "when": "April is the driest month, while October and November are the wettest. Pick calm, sunny days for swimming in the lagoon and skip it when the sea is rough.",
+        "where_to_base": "Catarman has the most hotels and vehicles for hire, so many visitors make a long day trip. There is a small beach resort near Naputad if you want to stay over.",
+        "who": "Swimmers, snorkelers and photographers who do not mind a long drive.",
+        "spots": [
+            {
+                "name": "Pinusilan Rock Formations and Blue Lagoon",
+                "type": "lake",
+                "desc": "A heart-shaped natural pool enclosed by dark, jagged rock formations in Barangay Magtaon, linked to the Pacific by an underwater tunnel. The water inside is calm and clear, good for swimming and snorkeling, and a bridge leads to it. The name is said to come from the Waray word for gunshot, after a wartime story locals tell.",
+                "tip": "Hire a local guide in Mapanas and stay away from the tunnel opening, where currents are strong.",
+                "photo_query": "Pinusilan Blue Lagoon Mapanas Northern Samar"
+            },
+            {
+                "name": "Naputad Beach",
+                "type": "beach",
+                "desc": "A stretch of white sand a short walk from Pinusilan, partly divided by large rocks, with secluded corners for swimming and for watching the sunrise.",
+                "tip": "Walk the shallow shoreline from the lagoon, about ten minutes, or have your tricycle drop you there.",
+                "photo_query": "Naputad Beach Mapanas"
+            }
+        ],
+        "foods": [],
+        "festivals": [],
+        "history": {
+            "heading": "Carved out of Gamay in 1966",
+            "body": "Mapanas was a barrio of Gamay until Republic Act No. 4762, enacted on June 18, 1966, joined it with Magtaon, Magsaysay, Jubasan, Quezon, San Jose and Siljagon to form a new municipality, with the seat of government at the barrio of Mapanas.\n\nPinusilan, its best-known spot, takes its name from the Waray word for gunshot; locals say it was where enemies were brought to be executed during World War II. In 2025 the district's congressman filed House Bill No. 605 to make the lagoon an official ecotourism site.",
+            "source": "https://lawphil.net/statutes/repacts/ra1966/ra_4762_1966.html"
+        },
+        "getting_there": {
+            "intro": "Mapanas is on the Pacific coast of Northern Samar, about three hours by car from Catarman.",
+            "methods": [
+                {
+                    "icon": "plane",
+                    "title": "Fly to Catarman",
+                    "subtitle": "nearest airport",
+                    "detail": "Philippine Airlines flies to Catarman from Manila and Cebu. From there, hire a van or take public transport toward Mapanas."
+                },
+                {
+                    "icon": "car",
+                    "title": "By car from Catarman",
+                    "subtitle": "about 3 hours",
+                    "detail": "Roads are mostly paved, with some rough patches near the town proper. A private car or rented van gives you the most freedom."
+                },
+                {
+                    "icon": "bus",
+                    "title": "Public transport",
+                    "subtitle": "plus 15 to 20 minutes by tricycle",
+                    "detail": "Take a bus or van toward Mapanas, then a tricycle or habal-habal from the town proper to Pinusilan."
+                }
+            ],
+            "footer": "Tricycles and habal-habal take you from town to the lagoon and Naputad Beach."
+        },
+        "local_tip": "Bring water, snacks and a change of clothes; there are no showers or restrooms at the lagoon, and parking near it is limited.",
+        "faq": [
+            {
+                "question": "Where is Pinusilan Blue Lagoon?",
+                "answer": "In Barangay Magtaon, Mapanas, on the Pacific coast of Northern Samar, about 15 to 20 minutes by tricycle or habal-habal from the town proper."
+            },
+            {
+                "question": "Can you swim in Pinusilan Blue Lagoon?",
+                "answer": "Yes, the water inside the rocks is calm and clear. Keep away from the underwater tunnel to the sea, where currents are strong."
+            },
+            {
+                "question": "How far is Mapanas from Catarman?",
+                "answer": "About three hours by car. Most visitors come on a long day trip from Catarman or combine Mapanas with Gamay."
+            }
+        ],
+        "tags": [
+            "Lagoon",
+            "Rock formations",
+            "Pacific coast",
+            "Beach",
+            "Snorkeling"
+        ],
+        "sources": [
+            "https://en.wikipedia.org/wiki/Mapanas",
+            "https://lawphil.net/statutes/repacts/ra1966/ra_4762_1966.html",
+            "https://vismin.ph/2026/pinusilan-rock-formations-and-blue-lagoon-travel-guide",
+            "https://tribune.net.ph/2025/07/06/pinusilan-blue-lagoon-eyes-ecotourism-status",
+            "https://www.sunstar.com.ph/cebu/where-the-sea-whispers-secrets-of-northern-samar"
+        ]
+    }
+]

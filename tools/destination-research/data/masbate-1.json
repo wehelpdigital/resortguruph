@@ -1,0 +1,863 @@
+[
+  {
+    "psgc": "054101000",
+    "town": "Aroroy",
+    "province": "Masbate",
+    "thin": false,
+    "lede": "Aroroy is the gold-mining town at the northwestern end of Masbate Island, about 50 km from Masbate City. Travelers come for Bugui Point Lighthouse on the island's northern tip, the white sand of Tinigban Beach and the archaeology of Kalanay Cave.",
+    "summary": [
+      "Aroroy sits on Masbate Island itself, about an hour by van from Masbate City.",
+      "The town's name traces back to the Spanish word for gold, oro, and gold mining still drives the local economy.",
+      "Bugui Point Lighthouse, begun by the Spanish in 1893 and lit in 1902, is reached by boat from Aroroy port.",
+      "Kalanay Cave gave its name to the Kalanay pottery tradition known to archaeologists across Southeast Asia.",
+      "Aroroy port has boats to Pio Duran in Albay and to Lucena and Calbayog, so you can arrive without passing through Masbate City."
+    ],
+    "why": "Aroroy pairs a long, quiet coastline with two pieces of history you will not find elsewhere in Bicol: an old first-order lighthouse and the cave that named a pottery tradition. It is also an easy road trip from the capital.",
+    "when": "January to April is the driest stretch and the best time for the boat to Bugui Point. June to October brings the most rain and rougher seas, so keep a spare day in case boats do not sail.",
+    "where_to_base": "Stay in a beach resort near Tinigban or in the town proper if you plan to take the morning boat to the lighthouse. Masbate City works as a base for a long day trip.",
+    "who": "Lighthouse hunters, history buffs and beachgoers who do not mind basic facilities.",
+    "spots": [
+      {
+        "name": "Bugui Point Lighthouse",
+        "type": "heritage",
+        "desc": "A tapered 15 m tower on a narrow plateau at the northern tip of Masbate Island, overlooking the Sibuyan Sea and Masbate Pass. Spanish builders started it in October 1893, work stopped during the Revolution in 1896, and the Americans lit it on December 1, 1902. The old tower is decommissioned, the keeper's house is in ruins and a newer light stands beside it, with a beach below the hill.",
+        "tip": "Charter a boat from Aroroy port for the hour-long ride; the public boat leaves late morning and only returns early the next day, so plan to stay overnight if you take it.",
+        "photo_query": "Bugui Point Lighthouse Aroroy Masbate"
+      },
+      {
+        "name": "Kalanay Cave",
+        "type": "cave",
+        "desc": "A cave on the northwest coast of Masbate Island, within Aroroy, first excavated in 1951. Pottery found here, dated from about 400 BC to AD 1500, gave its name to the Kalanay pottery complex, which archaeologists use for decorated pottery across Southeast Asia. A 1935 earthquake brought down parts of the cave roof before the digs.",
+        "tip": "There is little signage or facilities, so ask the municipal tourism office for a local guide and bring your own water.",
+        "photo_query": "Kalanay Cave Aroroy Masbate"
+      },
+      {
+        "name": "Tinigban Beach",
+        "type": "beach",
+        "desc": "A white-sand beach with coconut trees and clear water, popular with locals. A beach club resort here serves seafood lunches and has a pool, and one travel writer compared its sand and sea to Boracay before the crowds.",
+        "tip": "Food options right on the sand are limited, so eat at the resort or bring snacks from town.",
+        "photo_query": "Tinigban Beach Aroroy Masbate"
+      }
+    ],
+    "foods": [
+      { "name": "Seafood lunch", "desc": "Grilled fish, shrimp and crabs from Aroroy's fishing grounds are what the beach resorts serve, usually as a shared spread.", "where": "Beach resorts around Tinigban" },
+      { "name": "Masbate beef tapa", "desc": "Sun-dried beef tapa from the province's cattle country, a recognized One Town, One Product item of Masbate.", "where": "Pasalubong stalls in Masbate City on your way in or out" }
+    ],
+    "festivals": [
+      { "name": "Pagdulang Festival", "when": "Check the date with the municipal tourism office", "desc": "Aroroy's town festival; its street dancers have also performed at the opening of the Rodeo Masbateño in Masbate City." },
+      { "name": "Aroroy Founding Anniversary", "when": "November 17", "desc": "The town's founding anniversary, declared a special non-working day in Aroroy in several years." }
+    ],
+    "history": {
+      "heading": "A town named for gold",
+      "body": "Local history says a Chinese expedition arrived near the Lanang River in 1822 looking for gold, and the settlement became known as Al-Oroy, from the Spanish oro. A Spanish expedition led by Sarmiento searched for gold here in 1861 and ended in deadly attacks, after which the river was called Rio Guinobatan.\n\nAl-Oroy became Aroroy in 1904, when nearby settlements including San Agustin were combined into one municipality. Far older traces of settlement come from Kalanay Cave, excavated from 1951, where pottery dated from about 400 BC to AD 1500 was found.",
+      "source": "https://en.wikipedia.org/wiki/Aroroy"
+    },
+    "getting_there": {
+      "intro": "Most travelers fly or sail into Masbate City and continue to Aroroy by road. Aroroy also has its own port with boats from Albay and Quezon.",
+      "methods": [
+        { "icon": "bus", "title": "By van from Masbate City", "subtitle": "about 1 hour", "detail": "Vans and single motorcycles run between Masbate City and Aroroy, about 50 km by road." },
+        { "icon": "ferry", "title": "By boat from Pio Duran, Albay", "subtitle": "direct to Aroroy port", "detail": "Montenegro Shipping serves Pio Duran to Aroroy, and Starhorse Shipping links Aroroy with Lucena and Calbayog. Check schedules before you go." }
+      ],
+      "footer": "Tricycles and habal-habal cover the town; hire a boat at Aroroy port for Bugui Point."
+    },
+    "local_tip": "If you only have one day, charter the boat to Bugui Point first thing in the morning so you are back by midafternoon, then finish the day on Tinigban Beach.",
+    "faq": [
+      { "question": "How do I get to Bugui Point Lighthouse?", "answer": "Take a boat from Aroroy port, about an hour each way. A chartered boat lets you return the same day; the public boat comes back only the next morning." },
+      { "question": "How far is Aroroy from Masbate City?", "answer": "About 50 km, roughly an hour by van." },
+      { "question": "Can I visit Kalanay Cave?", "answer": "The cave is known mainly as an archaeological site and has few facilities. Ask the municipal tourism office for a guide before going." },
+      { "question": "When is the best time to visit Aroroy?", "answer": "January to April is the driest period and the best time for boat trips. June to October is the wettest." }
+    ],
+    "tags": ["Lighthouse", "Archaeology", "Beaches", "Gold mining town"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aroroy",
+      "https://en.wikipedia.org/wiki/Bugui_Point_Lighthouse",
+      "https://www.lakwatsero.com/spots/bugui-lighthouse-aroroy-masbate/",
+      "https://ibiblio.org/lighthouse/phmas.htm",
+      "https://en.wikipedia.org/wiki/Kalanay_Cave",
+      "https://dateline-ibalon.com/2023/07/masbate-making-waves-as-an-aquacentric-destination-jp-ordona/",
+      "https://dateline-ibalon.com/2026/01/the-seaports-of-masbate-gateways-of-commerce-culture-and-history/",
+      "https://newsinfo.inquirer.net/889877/rodeo-masbateno-opens-in-masbate-with-showcase-of-local-festivals"
+    ]
+  },
+  {
+    "psgc": "054102000",
+    "town": "Baleno",
+    "province": "Masbate",
+    "thin": true,
+    "lede": "Baleno is a small farming and fishing town on the north coast of Masbate Island, on the road between Masbate City and Aroroy. Most travelers pass through on the way west; the town itself has a parish church and a plaza.",
+    "summary": [
+      "Baleno is on Masbate Island, facing Masbate Pass, about 35 km by road from Masbate City.",
+      "Buses from Manila and Bicol bound for Aroroy, Balud and Mandaon stop here.",
+      "The parish in the poblacion is dedicated to Our Lady of the Pillar.",
+      "There are few tourist facilities; stay in Masbate City or Aroroy.",
+      "Baleno became its own municipality in 1949."
+    ],
+    "why": "Baleno is a quiet stop on the north-coast road, useful for a break on the way to Aroroy's lighthouse and beaches. It shows ordinary town life in Masbate, away from the capital.",
+    "when": "January to April is the driest stretch. June to October is the wettest and can bring typhoons.",
+    "where_to_base": "Stay in Masbate City or Aroroy; Baleno has very little lodging for visitors.",
+    "who": "Road trippers heading to Aroroy, Balud or Mandaon who want a short stop.",
+    "spots": [
+      {
+        "name": "Our Lady of the Pillar Parish Church",
+        "type": "church",
+        "desc": "The parish church of Baleno in Barangay Poblacion, dedicated to Our Lady of the Pillar.",
+        "tip": "It is in the poblacion, so you can see it and the plaza on the same short stop.",
+        "photo_query": "Baleno Masbate church Our Lady of the Pillar"
+      },
+      {
+        "name": "Plaza Valdemoro",
+        "type": "park",
+        "desc": "The town plaza in Barangay Poblacion, the seat of Baleno's municipal government.",
+        "tip": "Come in the late afternoon, when it is cooler for a walk around the poblacion.",
+        "photo_query": "Plaza Valdemoro Baleno Masbate"
+      }
+    ],
+    "foods": [
+      { "name": "Masbate beef tapa", "desc": "Marinated, sun-dried beef from Masbate's cattle ranches, cut into strips and fried in seconds.", "where": "Pasalubong stalls at Masbate airport and seaport" }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "A 1949 town on the north coast",
+      "body": "Baleno was created as a municipality by Executive Order No. 244, signed by President Elpidio Quirino on July 18, 1949.\n\nThe town has 24 barangays along Masbate Pass, and its population has grown from 1,955 in 1903 to 28,787 in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/Baleno,_Masbate"
+    },
+    "getting_there": {
+      "intro": "Baleno is on the main road west of Masbate City, which has the province's airport and main seaport.",
+      "methods": [
+        { "icon": "bus", "title": "By van or bus from Masbate City", "subtitle": "about 35 km", "detail": "Take any van or bus heading to Aroroy, Balud or Mandaon and get off in Baleno." },
+        { "icon": "bus", "title": "By bus from Manila or Bicol", "subtitle": "with a ferry crossing", "detail": "Long-distance buses bound for Aroroy, Balud and Mandaon cross to Masbate by ferry and stop in Baleno on the way." }
+      ],
+      "footer": "Tricycles serve the poblacion."
+    },
+    "local_tip": "Pair a Baleno stop with Aroroy, a short drive west, since the bigger sights on this coast are there.",
+    "faq": [
+      { "question": "Is Baleno worth a visit?", "answer": "It is a short stop rather than a destination: a parish church and a plaza. Most travelers combine it with Aroroy." },
+      { "question": "How far is Baleno from Masbate City?", "answer": "About 35 km by road, on the route to Aroroy." },
+      { "question": "Where should I stay?", "answer": "Masbate City or Aroroy, which have more lodging." }
+    ],
+    "tags": ["Small town", "Church", "North coast road"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baleno,_Masbate",
+      "https://www.philatlas.com/luzon/r05/masbate/baleno.html",
+      "https://www.pinasmuna.com/search/label/Delicacies"
+    ]
+  },
+  {
+    "psgc": "054103000",
+    "town": "Balud",
+    "province": "Masbate",
+    "thin": false,
+    "lede": "Balud is at the southwestern tip of Masbate Island, where Palani Beach runs for about 10 km of white sand facing the sunset. Offshore, Jintotolo Island holds one of the few Spanish lighthouses still working in the country.",
+    "summary": [
+      "Balud is on Masbate Island itself, at its southwestern tip, about 1.5 hours by van from Masbate City.",
+      "Palani Beach is long, wide and quiet, with few stores, so bring your own food and water.",
+      "Jintotolo Island, two barangays of Balud, has a lighthouse built in 1895.",
+      "Fast craft from Culasi Port in Roxas City, Capiz reach Calumpang Port in Balud in about three hours.",
+      "Hiligaynon and Capiznon are among the languages spoken in Balud."
+    ],
+    "why": "Palani is one of the longest empty beaches in the province, and the boat to Jintotolo adds a real old lighthouse to a beach trip. Balud is also the easiest way into Masbate from Panay.",
+    "when": "January to April is the driest period, with calmer seas for the Jintotolo crossing. June to October is the wettest; check the weather before taking a boat.",
+    "where_to_base": "Stay at a resort on Palani Beach for sunsets and a quick start to the Jintotolo boat. Masbate City works for a long day trip.",
+    "who": "Beachgoers who like space and quiet, lighthouse fans and travelers coming over from Panay.",
+    "spots": [
+      {
+        "name": "Palani Beach",
+        "type": "beach",
+        "desc": "A wide stretch of white sand about 10 km long in a cove on Balud's coast, facing west toward the sunset. It is usually uncrowded, with a few resorts such as Paraiso de Palani.",
+        "tip": "The access road branches off the national highway about 10 km before Balud town proper; hire a habal-habal from the junction and bring your own food and drinks.",
+        "photo_query": "Palani Beach Balud Masbate"
+      },
+      {
+        "name": "Jintotolo Island Lighthouse",
+        "type": "heritage",
+        "desc": "A square stone tower about 15.5 m tall on the highest point of Jintotolo Island, built in 1895 as one of the Spanish first-order lights guiding ships through the Jintotolo Channel. It still works on a solar lantern, while the attached keeper's house is in ruins. The island around it is a fishing community with white-sand shores.",
+        "tip": "Take a boat from Barangay Calumpang or the 30-minute boat from Bongcanaway Port in the town proper, and walk up early before the midday heat.",
+        "photo_query": "Jintotolo Island Lighthouse Balud Masbate"
+      }
+    ],
+    "foods": [
+      { "name": "Crabs and grilled seafood", "desc": "Jintotolo and the Balud coast live from the sea, and island feasts center on crabs and grilled fish.", "where": "Resorts on Palani Beach and carinderias near the ports" }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "The town of the pigeon",
+      "body": "Balud takes its name from the pink-bellied imperial pigeon, called balud locally. It became a separate municipality through Executive Order No. 244, signed by President Elpidio Quirino on July 18, 1949.\n\nIn 1895 the Spanish built one of their first-order lighthouses on Jintotolo Island to guide ships through the Sibuyan and Visayan seas and the Jintotolo Channel. It is still in use.",
+      "source": "https://en.wikipedia.org/wiki/Balud,_Masbate"
+    },
+    "getting_there": {
+      "intro": "Balud can be reached by road from Masbate City or by sea from Roxas City on Panay.",
+      "methods": [
+        { "icon": "bus", "title": "By van from Masbate City", "subtitle": "about 1.5 hours", "detail": "Vans to Balud leave from Masbate City; for Palani, get off at the beach junction before the town proper." },
+        { "icon": "ferry", "title": "By fast craft from Roxas City", "subtitle": "about 3 hours", "detail": "Daily passenger boats run from Culasi Port in Roxas City, Capiz to Calumpang Port in Balud; some boats from Roxas also stop at Jintotolo." }
+      ],
+      "footer": "Habal-habal and tricycles cover the town and the beach road; boats to Jintotolo leave from Calumpang and Bongcanaway."
+    },
+    "local_tip": "Stores are scarce at Palani, so stock up on water and food in Masbate City or Balud town before heading to the beach.",
+    "faq": [
+      { "question": "How long is Palani Beach?", "answer": "About 10 km of white sand along a cove in Balud." },
+      { "question": "How do I get to Jintotolo Lighthouse?", "answer": "Take a boat from Barangay Calumpang or from Bongcanaway Port in the town proper, about 30 minutes, then walk up to the lighthouse on the island's highest point." },
+      { "question": "Can I reach Balud from Iloilo or Capiz?", "answer": "Yes. Fast craft run from Culasi Port in Roxas City to Calumpang Port in Balud, about three hours." },
+      { "question": "Is Palani Beach good for families?", "answer": "The water and sand are suited to families, but facilities are few, so bring food, water and shade." }
+    ],
+    "tags": ["Long beach", "Spanish lighthouse", "Sunsets", "Gateway from Panay"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Balud,_Masbate",
+      "https://en.wikipedia.org/wiki/Jintotolo",
+      "https://www.lakwatsero.com/spots/jintotolo-island-lightouse/",
+      "https://ibiblio.org/lighthouse/phmas.htm",
+      "https://idreamedofthis.com/2015/09/18/masbate-best-tourist-free-beaches-philippines/",
+      "https://philtourist101.blogspot.com/2012/11/palani-beach-of-masbate.html",
+      "https://dateline-ibalon.com/2026/01/the-seaports-of-masbate-gateways-of-commerce-culture-and-history/",
+      "https://www.nomadicexperiences.com/2023/05/island-hopping-and-seafood-feasting-our.html"
+    ]
+  },
+  {
+    "psgc": "054104000",
+    "town": "Batuan",
+    "province": "Masbate",
+    "thin": false,
+    "lede": "Batuan is the smallest town in Masbate, on the southern point of Ticao Island, and its Lagundi Port is the fast-craft landing from Masbate City. It holds Bongsanglay Natural Park, an old-growth mangrove forest, and Minalayo, the islet known as Snake Island.",
+    "summary": [
+      "Batuan is on Ticao Island, not on mainland Masbate; boats from Masbate City land at Lagundi Port in Batuan.",
+      "Bongsanglay Natural Park protects about 245 hectares of mangroves, with Avicennia trees more than a century old.",
+      "Minalayo Islet, or Snake Island, is home to banded sea kraits; they are venomous but shy.",
+      "Matabao Island, one of Batuan's barangays, marks the channel between Masbate and Ticao with a lighthouse.",
+      "From Batuan you can continue overland to Monreal and San Jacinto for the rest of Ticao."
+    ],
+    "why": "Batuan is the doorway to Ticao, and it has the island's most unusual nature stops: a primary-growth mangrove forest you can kayak or walk through and an islet full of sea snakes. It is close enough to Masbate City to see in a day.",
+    "when": "January to April is the driest stretch and the calmest for small boats. June to October is the wet season, and typhoons can cut ferry service.",
+    "where_to_base": "Most visitors stay in Masbate City and cross for the day, or base on Ticao in Monreal or San Jacinto. Bongsanglay has offered overnight stays; ask the park before you go.",
+    "who": "Nature lovers, birders and island hoppers working their way around Ticao.",
+    "spots": [
+      {
+        "name": "Bongsanglay Natural Park",
+        "type": "park",
+        "desc": "A protected mangrove forest in Barangay Royroy, near Ticao's southern tip, first declared a reserve in 1981 and a natural park in 2000. It is described as the only remaining primary-growth mangrove forest in Bicol, with 36 mangrove species, Avicennia trees more than 125 years old and 68 recorded bird species, including the Philippine duck. Visitors walk a trail and boardwalk or paddle the canals by kayak or boat.",
+        "tip": "Message the park's Facebook page or the Batuan municipal office ahead to arrange a guide, and keep quiet in the mangroves so you do not disturb the birds.",
+        "photo_query": "Bongsanglay Natural Park mangrove Batuan Ticao"
+      },
+      {
+        "name": "Minalayo Islet (Snake Island)",
+        "type": "island",
+        "desc": "A small islet off Batuan, also spelled Tatus or Tattoo Island, where banded sea kraits breed. Openings in the rock lead to a cave and lagoon with bats and sea snakes, and the surrounding reef is good for snorkeling. The kraits are venomous but reclusive and not aggressive.",
+        "tip": "It is often combined with Buntod Sandbar on a boat trip from Masbate City; look but never touch the snakes.",
+        "photo_query": "Minalayo Island snake island Masbate"
+      },
+      {
+        "name": "Matabao Island",
+        "type": "island",
+        "desc": "An island barangay of Batuan with coral reefs, clear water, beaches and sandbars. A light station on its southeastern end, set up in 1907, marks the channel between Masbate and Ticao, and a World War II shipwreck nearby is a dive site.",
+        "tip": "Reach it by hired banca from the Batuan coast; arrange dives with an operator on Ticao or in Masbate City.",
+        "photo_query": "Matabao Island Batuan Masbate"
+      }
+    ],
+    "foods": [
+      { "name": "Batwan", "desc": "The sour fruit of the batwan tree, which gave the town its name; in Visayan kitchens it is used to sour soups and stews.", "where": "Ask at the town market when in season" },
+      { "name": "Fresh seafood", "desc": "Crabs, fish and shellfish from the waters around Ticao, usually grilled or cooked into soup.", "where": "Carinderias near Lagundi Port" }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "Named after the batwan tree",
+      "body": "Batuan's bay was a sheltered harbor for trading ships as early as the 18th century, and the place was first called Zaragosa, then Lorcha. In 1887 fishermen who landed during bad weather found a tree with a sweet-and-sour fruit called batwan, and the name stuck.\n\nBatuan was once a sitio of Barangay Buyo in neighboring San Fernando. Its barrios were separated to form a new town under Republic Act No. 642 in the early 1950s.",
+      "source": "https://en.wikipedia.org/wiki/Batuan,_Masbate"
+    },
+    "getting_there": {
+      "intro": "Batuan is a short sea crossing from Masbate City, the provincial capital with the airport and main port.",
+      "methods": [
+        { "icon": "ferry", "title": "By fast craft from Masbate City", "subtitle": "about 30 minutes to 1 hour", "detail": "Montenegro Shipping runs daily passenger trips from Masbate City port to Lagundi Port in Batuan, with the last trips in the afternoon." },
+        { "icon": "boat", "title": "By banca on a Ticao tour", "subtitle": "varies", "detail": "Island-hopping boats from Masbate City or from Donsol and Pilar in Sorsogon can include Minalayo and Bongsanglay." }
+      ],
+      "footer": "Roads link Lagundi with Batuan town, Monreal and San Jacinto; arrange a ride at the port."
+    },
+    "local_tip": "Catch an early fast craft from Masbate City, since the last return trips leave Lagundi in the afternoon.",
+    "faq": [
+      { "question": "Is Batuan on Ticao Island?", "answer": "Yes. Batuan is at the southern point of Ticao Island, and its Lagundi Port is the fast-craft landing from Masbate City." },
+      { "question": "Are the sea snakes on Minalayo dangerous?", "answer": "The banded sea kraits are venomous but shy and not aggressive. Keep your distance and do not handle them." },
+      { "question": "Can I stay overnight at Bongsanglay?", "answer": "The park has offered day tours and overnight stays; confirm through its Facebook page or the Batuan municipal office before going." },
+      { "question": "Can Batuan be a day trip from Masbate City?", "answer": "Yes, if you take a morning fast craft and catch an afternoon boat back." }
+    ],
+    "tags": ["Ticao Island", "Mangroves", "Snake Island", "Birdwatching", "Snorkeling"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Batuan,_Masbate",
+      "https://en.wikipedia.org/wiki/Bongsanglay_Natural_Park",
+      "https://ding-explore.blogspot.com/2012/06/ticao-island-exploring-bongsalay.html",
+      "https://www.philatlas.com/luzon/r05/masbate/batuan.html",
+      "https://ibiblio.org/lighthouse/phmas.htm",
+      "https://www.bicolmail.net/single-post/2017/05/04/masbate-discovering-the-center-of-ph-archipelago",
+      "https://travelingboy.com/travel/masbate-philippines-eden-off-the-tourist-trail/",
+      "https://dateline-ibalon.com/2026/01/the-seaports-of-masbate-gateways-of-commerce-culture-and-history/",
+      "https://pamasahe.com/routes/masbate-lagundi-montenegro-shipping-schedule-fares"
+    ]
+  },
+  {
+    "psgc": "054105000",
+    "town": "Cataingan",
+    "province": "Masbate",
+    "thin": false,
+    "lede": "Cataingan is a port town on the southeastern coast of Masbate Island, facing the Samar Sea, 76 km from Masbate City. It is known for Matayum Lagoon, home of the Bagat-Dagat Festival every June, and for the Curvada livestock auction.",
+    "summary": [
+      "Cataingan is on Masbate Island, on the southeast coast; vans run from the Masbate City terminal.",
+      "Matayum Lagoon is the venue for the Bagat-Dagat Festival in late June.",
+      "The Curvada livestock market is a working auction for cattle, goats, pigs and horses.",
+      "Mintac Port has ships to Bogo in Cebu.",
+      "Lodging is mostly small beach resorts; the town works as a base for the southeastern coast."
+    ],
+    "why": "Cataingan shows the working side of Masbate's cattle country at the Curvada auction, then lets you cool off at Matayum Lagoon. In June the Bagat-Dagat Festival brings boat races and a fluvial parade to the lagoon.",
+    "when": "Late June brings the Bagat-Dagat Festival, the liveliest time to visit. January to April is the driest stretch; June to October is the wettest.",
+    "where_to_base": "Stay at a beach resort in Cataingan, such as Bahia Vista Resort, and use it as a base for Matayum and the nearby coast of Pio V. Corpuz.",
+    "who": "Travelers curious about Masbate's cattle trade and those who like town festivals on the water.",
+    "spots": [
+      {
+        "name": "Matayum Lagoon",
+        "type": "lake",
+        "desc": "A calm lagoon in Matayum used for swimming, fishing, boat rides and picnics, and the venue of the Bagat-Dagat Festival every June. The Matayum Peninsula, which shelters Cataingan harbor, ends at a small navigation light you can see by boat.",
+        "tip": "Rent a motorboat at the Cataingan pier, or drive there; the lagoon is just past Matayum Elementary School.",
+        "photo_query": "Matayum Lagoon Cataingan Masbate"
+      },
+      {
+        "name": "Curvada Livestock Market",
+        "type": "market",
+        "desc": "A livestock auction in Barangay Curvada where traders buy and sell cows, horses, goats, pigs and chickens, some shipped out of the province. Bidding follows the bulungan style, with buyers whispering offers to the seller and haggling until a deal is struck.",
+        "tip": "The auction runs on a set day each week; ask locally which day, arrive early, and stay out of the way of the animals.",
+        "photo_query": "Curvada livestock market Cataingan Masbate"
+      }
+    ],
+    "foods": [
+      { "name": "Grilled seafood", "desc": "Fish and shellfish landed on Cataingan's side of the Samar Sea, cooked simply over coals.", "where": "Carinderias near the Cataingan pier" }
+    ],
+    "festivals": [
+      { "name": "Bagat-Dagat Festival", "when": "Late June, around June 23 to 24", "desc": "A festival at Matayum Lagoon whose name means to meet and celebrate, with a fluvial parade, float contest, dragon boat races and beach volleyball." }
+    ],
+    "history": {
+      "heading": "The mother town of the southeast",
+      "body": "Cataingan once covered much of southeastern Masbate. Placer, then one of its barrios, became a separate town under Republic Act No. 292 in June 1948, and in 1951 ten more barrios were split off to form Limbuhan, now Pio V. Corpuz.\n\nDuring the Spanish period, the Pulahan leader Pedro Kipte kept his stronghold in Malobago, Cataingan, and his forces are remembered for driving the Spanish from the provincial capital.",
+      "source": "https://en.wikipedia.org/wiki/Cataingan"
+    },
+    "getting_there": {
+      "intro": "Cataingan is 76 km southeast of Masbate City by road and also has its own port facing Cebu.",
+      "methods": [
+        { "icon": "bus", "title": "By van from Masbate City", "subtitle": "76 km by road", "detail": "Vans leave the Masbate City terminal for Cataingan; from the Cataingan terminal, walk to the pier for boats." },
+        { "icon": "ferry", "title": "By ship from Bogo, Cebu", "subtitle": "to Mintac Port", "detail": "Montenegro and Kho Shipping serve the route between Bogo in Cebu and Mintac Port in Cataingan. Check current schedules." }
+      ],
+      "footer": "Tricycles and habal-habal run around town; hire a motorboat at the pier for the lagoon."
+    },
+    "local_tip": "Book your room early if you are coming for Bagat-Dagat, since the small resorts fill up with visitors from around the province.",
+    "faq": [
+      { "question": "When is the Bagat-Dagat Festival?", "answer": "In late June, around June 23 to 24, at Matayum Lagoon." },
+      { "question": "How do I get to Matayum Lagoon?", "answer": "Take a motorboat from the Cataingan pier, or drive; it is just past Matayum Elementary School." },
+      { "question": "Can tourists watch the Curvada livestock auction?", "answer": "Yes, visitors have watched the trading. Ask locally which day of the week it runs." },
+      { "question": "How far is Cataingan from Masbate City?", "answer": "About 76 km southeast by road, with vans from the Masbate City terminal." }
+    ],
+    "tags": ["Lagoon", "Festival", "Livestock auction", "Port town"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cataingan",
+      "https://vismin.ph/2024/masbate-matayum-lagoon-cataingan",
+      "https://tribune.net.ph/2024/06/25/bong-go-joins-bagat-dagat-festival-in-masbate",
+      "https://dateline-ibalon.com/2023/07/masbate-making-waves-as-an-aquacentric-destination-jp-ordona/",
+      "https://dateline-ibalon.com/2026/01/the-seaports-of-masbate-gateways-of-commerce-culture-and-history/",
+      "https://www.ironwulf.net/2024/09/epic-masbate-adventure-discovering.html",
+      "https://ibiblio.org/lighthouse/phmas.htm",
+      "https://www.scribd.com/document/344946939/Masbate-Goat-VCA"
+    ]
+  },
+  {
+    "psgc": "054106000",
+    "town": "Cawayan",
+    "province": "Masbate",
+    "thin": false,
+    "lede": "Cawayan is a fishing town on the southern coast of Masbate Island, about 64 km from Masbate City. Its boats take visitors to white-sand islets and the Kurukabayo Sandbar, and its dried fish and scallops are known around the province.",
+    "summary": [
+      "Cawayan is on Masbate Island, about 1.5 hours by road south of Masbate City.",
+      "Island hopping covers Guinlubngan Island, Isla Florencia and the long Kurukabayo Sandbar.",
+      "The town is known for bulad (dried fish), scallops and other seafood.",
+      "A RORO ship links Cawayan with Bogo in Cebu.",
+      "Book island tours through the Masbate Provincial Tourism, Culture and Arts Office or a local resort."
+    ],
+    "why": "Cawayan has some of the best island hopping on mainland Masbate, with sandbars and coconut islets a short boat ride from shore. The seafood is fresh and the dried fish trade is part of daily life.",
+    "when": "January to April is the driest period and the best for sandbars and boats. June to October is the wettest; low tide is the time to walk the sandbars.",
+    "where_to_base": "Stay at a beach resort in Cawayan, such as Bitlig Beach Resort, which island-hopping groups have used as a jump-off point.",
+    "who": "Island hoppers, seafood lovers and travelers coming over from Cebu.",
+    "spots": [
+      {
+        "name": "Kurukabayo Sandbar",
+        "type": "beach",
+        "desc": "A long sandbar off Cawayan, named for the seahorse its shape is said to resemble. Accounts put its length anywhere from about 1.5 km to 2.8 km, and it is often called the longest in Masbate. Reaching the trees at one end can mean wading through knee-deep water.",
+        "tip": "Time your visit for low tide, when most of the sandbar is exposed, and wear water shoes.",
+        "photo_query": "Kurukabayo sandbar Cawayan Masbate"
+      },
+      {
+        "name": "Guinlubngan Island",
+        "type": "island",
+        "desc": "A small crescent-shaped islet between Guilutugan and Tagauayan islands, with coconut palms, white sand, a short sandbar and clear water. There are no resorts, so groups picnic under the palms.",
+        "tip": "Bring lunch and drinking water from the mainland; the boat crew can help set up a picnic.",
+        "photo_query": "Guinlubngan Island Cawayan Masbate"
+      },
+      {
+        "name": "Isla Florencia (Namatyan Island)",
+        "type": "island",
+        "desc": "A privately owned island with white sand and thick vegetation, used as a lunch and rest stop on Cawayan island tours. Simple rooms made from shipping containers have been set up for guests.",
+        "tip": "Visits are arranged through tour operators, so ask before landing.",
+        "photo_query": "Isla Florencia Namatyan Island Cawayan Masbate"
+      },
+      {
+        "name": "Divisoria Market",
+        "type": "market",
+        "desc": "A large open market in Barangay Divisoria, busiest on Sundays, when barter trade still takes place.",
+        "tip": "Go on a Sunday morning for the full market and the best choice of dried fish.",
+        "photo_query": "Divisoria market Cawayan Masbate"
+      },
+      {
+        "name": "Mount Begia Stations of the Cross",
+        "type": "mountain",
+        "desc": "Stations of the Cross set along Mount Begia, a hill best seen from the Mahayahay coastline.",
+        "tip": "Ask in town for the start of the path and climb in the cool of the early morning.",
+        "photo_query": "Mount Begia Cawayan Masbate"
+      }
+    ],
+    "foods": [
+      { "name": "Bulad (dried fish)", "desc": "Cawayan's dried fish industry is one of its main livelihoods, and the town tourism office promotes many kinds of bulad.", "where": "Divisoria Market and stalls in the poblacion" },
+      { "name": "Scallops", "desc": "Scallops are plentiful in Cawayan's waters and turn up grilled or in soup on island-hopping lunches.", "where": "Resorts and seafood stalls by the shore" },
+      { "name": "Corn coffee", "desc": "A local brew of roasted corn, sold by the town as one of its products along with kakanin.", "where": "Ask at the municipal tourism office or the market" }
+    ],
+    "festivals": [
+      { "name": "Kahamugaway Festival", "when": "Check the date with the municipal tourism office", "desc": "Cawayan's town festival; kahamugaway is translated as peace and prosperity." }
+    ],
+    "history": {
+      "heading": "Carved out of Milagros",
+      "body": "Cawayan was formed from parts of Milagros through Executive Order No. 244, signed by President Elpidio Quirino on July 18, 1949. It now has 37 barangays, and seven islands and islets lie within the municipality.\n\nFishing has always shaped the town, and dried fish processing grew into one of its main industries, with crab meat processed on Peña Island.",
+      "source": "https://en.wikipedia.org/wiki/Cawayan,_Masbate"
+    },
+    "getting_there": {
+      "intro": "Cawayan is a road trip south from Masbate City, and its port faces Cebu.",
+      "methods": [
+        { "icon": "car", "title": "By road from Masbate City", "subtitle": "about 1.5 hours", "detail": "Vans and buses run the 64 km from Masbate City to Cawayan." },
+        { "icon": "ferry", "title": "By RORO from Bogo, Cebu", "subtitle": "about 6 hours", "detail": "Kho Shipping runs between Cawayan Port and Bogo in Cebu. Check current departure times." }
+      ],
+      "footer": "Tricycles serve the town; island tours leave by banca from beach resorts."
+    },
+    "local_tip": "Sunday is market day, so plan your island hopping for another day and spend Sunday morning at Divisoria.",
+    "faq": [
+      { "question": "How long is the Kurukabayo Sandbar?", "answer": "Sources give between about 1.5 km and 2.8 km; its exposed length depends on the tide." },
+      { "question": "How do I book island hopping in Cawayan?", "answer": "Through the Masbate Provincial Tourism, Culture and Arts Office or a Cawayan beach resort, which arrange boats." },
+      { "question": "Can I reach Cawayan from Cebu?", "answer": "Yes, Kho Shipping runs a RORO between Bogo, Cebu and Cawayan, about six hours." },
+      { "question": "What should I buy in Cawayan?", "answer": "Bulad (dried fish), kakanin and corn coffee." }
+    ],
+    "tags": ["Island hopping", "Sandbar", "Seafood", "Dried fish"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cawayan,_Masbate",
+      "https://www.ironwulf.net/2024/09/epic-masbate-adventure-island-hopping.html",
+      "https://www.nomadicexperiences.com/2023/05/island-hopping-and-seafood-feasting-our.html",
+      "https://mb.com.ph/2023/5/18/article-521",
+      "https://dateline-ibalon.com/2023/07/masbate-making-waves-as-an-aquacentric-destination-jp-ordona/",
+      "https://dateline-ibalon.com/2026/01/the-seaports-of-masbate-gateways-of-commerce-culture-and-history/",
+      "https://twibbonize.com/kahamugawayfestival"
+    ]
+  },
+  {
+    "psgc": "054107000",
+    "town": "Claveria",
+    "province": "Masbate",
+    "thin": true,
+    "lede": "Claveria is the southern of the two towns on Burias Island, one of Masbate's three main islands. It is a quiet town with cattle ranches along the road north and a RORO port linked to Pio Duran in Albay; the well-known Burias island-hopping spots belong to neighboring San Pascual.",
+    "summary": [
+      "Claveria is on Burias Island, not on mainland Masbate; San Pascual is the other Burias town.",
+      "Animasola, Sombrero and Tinalisayan islands are in San Pascual, a drive north from Claveria.",
+      "Kho Shipping RORO ferries connect Pio Duran, Albay with Claveria.",
+      "Cattle ranches line the road between Claveria and San Pascual.",
+      "Mount Engañoso, the highest point on Burias, rises near Barangay Boca Engaño."
+    ],
+    "why": "Claveria is a quiet entry point to Burias and a chance to see rural Masbate, with ranches and a fish market, before heading north to San Pascual's islands.",
+    "when": "January to April is the driest stretch and the best for sea crossings. June to October is the wettest and can disrupt the ferries.",
+    "where_to_base": "Most visitors stay in San Pascual for the island hopping; Claveria has a few beach resorts, including in Barangay San Isidro.",
+    "who": "Travelers crossing to Burias from Albay who want a slower look at the island.",
+    "spots": [
+      {
+        "name": "Claveria Public Market",
+        "type": "market",
+        "desc": "The town market sells fresh fish and seafood caught off the coast of Burias Island.",
+        "tip": "Go in the morning for the best choice.",
+        "photo_query": "Claveria Burias Island Masbate market"
+      },
+      {
+        "name": "San Isidro Beach",
+        "type": "beach",
+        "desc": "A white-sand shore in Barangay San Isidro on Claveria's coast, where several small resorts are found.",
+        "tip": "Ask in the town proper for a tricycle or habal-habal to the resorts.",
+        "photo_query": "San Isidro beach Claveria Burias Masbate"
+      },
+      {
+        "name": "Boca Engaño Underwater Cave",
+        "type": "cave",
+        "desc": "A cave in Barangay Boca Engaño whose entrance lies under the sea; at low tide the water at the mouth is about neck-deep. It holds old wooden burial caskets with human remains, so it is a burial site as much as an attraction.",
+        "tip": "Go only with a local guide and at the tide they recommend, and leave the caskets untouched.",
+        "photo_query": "Boca Engano Claveria Burias underwater cave"
+      }
+    ],
+    "foods": [
+      { "name": "Fresh seafood", "desc": "Fish and shellfish from the waters around Burias, sold each morning at the Claveria market.", "where": "Claveria Public Market" }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "Named for a governor-general",
+      "body": "Bicolano and Tagalog settlers were the first to live on Burias, in a village called Matandang Nayon near the Siargao River. In 1844 Governor-General Narciso Clavería anchored nearby while chasing Moro raiders, and the place was named after him.\n\nClaveria became a town in 1898, slipped back to a barrio after a cholera epidemic in 1901, and was restored as a municipality, inaugurated on September 5, 1959.",
+      "source": "https://en.wikipedia.org/wiki/Claveria,_Masbate"
+    },
+    "getting_there": {
+      "intro": "Claveria is reached by sea from the Bicol mainland, most directly from Pio Duran in Albay.",
+      "methods": [
+        { "icon": "ferry", "title": "By RORO from Pio Duran, Albay", "subtitle": "direct to Claveria", "detail": "Kho Shipping runs RORO ferries between Pio Duran and Claveria. Check the schedule ahead." },
+        { "icon": "car", "title": "By van from San Pascual", "subtitle": "across Burias", "detail": "Vans run between Claveria and San Pascual, which has boats from Pasacao, Camarines Sur." }
+      ],
+      "footer": "Tricycles and habal-habal cover the town and nearby barangays."
+    },
+    "local_tip": "Confirm the RORO schedule from Pio Duran a day before, since weather can cancel crossings to Burias.",
+    "faq": [
+      { "question": "Is Claveria on Burias Island?", "answer": "Yes. Claveria is on the southern part of Burias Island; San Pascual is the island's other town." },
+      { "question": "Are Animasola and Sombrero islands in Claveria?", "answer": "No, they belong to San Pascual in northern Burias. You can drive there from Claveria and hire a boat." },
+      { "question": "How do I get to Claveria?", "answer": "Take the Kho Shipping RORO from Pio Duran, Albay, or cross Burias by road from San Pascual." }
+    ],
+    "tags": ["Burias Island", "Ranch country", "Seafood market", "Ferry from Albay"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Claveria,_Masbate",
+      "https://en.wikipedia.org/wiki/Burias_(island)",
+      "https://www.philatlas.com/luzon/r05/masbate/claveria.html",
+      "https://islandsphilippines.com/bicol/masbate/interest-underwatercave.php",
+      "https://globetrotterphilippines.blogspot.com/search/label/claveria",
+      "https://dateline-ibalon.com/2026/01/the-seaports-of-masbate-gateways-of-commerce-culture-and-history/"
+    ]
+  },
+  {
+    "psgc": "054108000",
+    "town": "Dimasalang",
+    "province": "Masbate",
+    "thin": false,
+    "lede": "Dimasalang is a fishing town on Naro Bay in southern Masbate Island, about 46 km from Masbate City. Its port is the jump-off for Porta Vega Beach and a cluster of small islands, including Hamorawon with its pink-tinged sand.",
+    "summary": [
+      "Dimasalang is on Masbate Island, about an hour by bus or jeepney from Masbate City.",
+      "Porta Vega Beach in Barangay Cadulan is reached by motorboat from the town port.",
+      "Hamorawon (Jamorawon), Deagan and Magcaraguit islands are all within reach of the port.",
+      "Facilities on the beaches are few, so bring food, water and shade.",
+      "The town is named after Dimasalang, a pen name of Jose Rizal."
+    ],
+    "why": "Dimasalang gives you uncrowded white-sand beaches and small islands without a long trip from the capital. Porta Vega and Hamorawon see few visitors and still feel like fishing country.",
+    "when": "January to April is the driest stretch and the calmest for boats. June to October is the wettest; avoid crossing when the bay is rough.",
+    "where_to_base": "Masbate City is the easiest base for a day trip; simple nipa huts at Porta Vega suit those who want to stay on the beach.",
+    "who": "Beachgoers and island hoppers who are happy without resorts or crowds.",
+    "spots": [
+      {
+        "name": "Porta Vega Beach",
+        "type": "beach",
+        "desc": "A white-sand beach in Barangay Cadulan with clear water, dwarf coconut trees and rock formations. A small chapel stands behind the beach, and the only shelter is a few nipa huts.",
+        "tip": "Hire a motorboat at the Dimasalang port and bring all your food and water.",
+        "photo_query": "Porta Vega Beach Dimasalang Masbate"
+      },
+      {
+        "name": "Hamorawon Island",
+        "type": "island",
+        "desc": "An island less than an hour by boat from Porta Vega, known locally for its pink-tinged sand beach. Deagan Island, with a small fishing village, is in the same group and often visited on the same trip.",
+        "tip": "Arrange Hamorawon and Deagan with the same boat you hire for Porta Vega, and set a pick-up time before you land.",
+        "photo_query": "Hamorawon Island pink sand Dimasalang Masbate"
+      },
+      {
+        "name": "Magcaraguit Island",
+        "type": "island",
+        "desc": "One of the islands reached from the Dimasalang port, with white-sand beaches.",
+        "tip": "Ask boatmen at the port for a half-day trip and bring your own snacks and water.",
+        "photo_query": "Magcaraguit Island Dimasalang Masbate"
+      }
+    ],
+    "foods": [
+      { "name": "Grilled fish", "desc": "Dimasalang's fishermen work Naro Bay, and fresh fish grilled on the beach is the usual island-hopping lunch.", "where": "Buy at the town market before boarding" }
+    ],
+    "festivals": [
+      { "name": "Naro Festival", "when": "Check the date with the municipal hall", "desc": "A town festival named after Naro, the old name of Dimasalang." }
+    ],
+    "history": {
+      "heading": "From Naro to a Rizal pen name",
+      "body": "In the early 1800s Dimasalang was a barangay of Pueblo Palanas called Naro. It became a pueblo around 1875, but Moro raids left it deserted, and around 1880 settlers founded a new fishing village, Bag-ong Naro, between Palanas and Uson.\n\nIn 1904 the village became the seat of government and was renamed Dimasalang, after a pen name of Jose Rizal. Uson was merged into it in 1911, and both Uson and Palanas later became separate towns again.",
+      "source": "https://discoverdimasalang01.blogspot.com"
+    },
+    "getting_there": {
+      "intro": "Dimasalang is on the road south from Masbate City, which has the province's airport and main port.",
+      "methods": [
+        { "icon": "bus", "title": "By bus or jeepney from Masbate City", "subtitle": "about 1 hour", "detail": "Buses and jeepneys heading south pass through Dimasalang, about 46 km from the city." },
+        { "icon": "boat", "title": "By motorboat from Dimasalang port", "subtitle": "to the islands", "detail": "Hire a boat at the port for Porta Vega in Cadulan and the islands of Hamorawon, Deagan and Magcaraguit." }
+      ],
+      "footer": "Tricycles serve the town proper and the port."
+    },
+    "local_tip": "Agree on the route and pick-up time with the boatman before leaving the port, since there are no other boats waiting on the islands.",
+    "faq": [
+      { "question": "How do I get to Porta Vega Beach?", "answer": "Take a motorboat from the Dimasalang port to Barangay Cadulan." },
+      { "question": "Is Hamorawon's sand really pink?", "answer": "It is known locally for a pink-tinged beach, less than an hour by boat from Porta Vega." },
+      { "question": "Are there resorts on the islands?", "answer": "Facilities are basic, mostly nipa huts at Porta Vega. Bring food, water and sun protection." },
+      { "question": "How far is Dimasalang from Masbate City?", "answer": "About 46 km, roughly an hour by bus or jeepney." }
+    ],
+    "tags": ["Island hopping", "White sand", "Pink sand", "Fishing town"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dimasalang,_Masbate",
+      "https://discoverdimasalang01.blogspot.com",
+      "https://travelingboy.com/travel/masbate-philippines-eden-off-the-tourist-trail/",
+      "https://idreamedofthis.com/2015/09/18/masbate-best-tourist-free-beaches-philippines/",
+      "https://dateline-ibalon.com/2026/01/the-seaports-of-masbate-gateways-of-commerce-culture-and-history/"
+    ]
+  },
+  {
+    "psgc": "054109000",
+    "town": "Esperanza",
+    "province": "Masbate",
+    "thin": true,
+    "lede": "Esperanza is a small fishing town at the southern end of Masbate Island, settled by Cebuano families who arrived by banca in 1915. It has a long shoreline with a few quiet beaches and little in the way of tourism.",
+    "summary": [
+      "Esperanza is on Masbate Island, about four hours by road south of Masbate City.",
+      "Most residents are fisherfolk, and about 60 percent live along the coast.",
+      "The beaches include Gamay na Baybay, Talisay (Punta) and Manok Manok.",
+      "Bancas, sailing paraws, mountain bikes and motorbikes can be rented locally.",
+      "The town has 20 barangays, 11 of them along the coast."
+    ],
+    "why": "Esperanza is for travelers who want a quiet coastal town far from the capital, with bancas and paraws on the beach and almost no other visitors.",
+    "when": "January to April is the driest stretch. June to October is the wettest, and some roads south are still rough.",
+    "where_to_base": "There are few places to stay, so arrange a room before you go or base in Cataingan to the north.",
+    "who": "Slow travelers and those exploring the whole southern coast of Masbate.",
+    "spots": [
+      {
+        "name": "Esperanza beachfront",
+        "type": "beach",
+        "desc": "The long shoreline of the town proper, which gave the settlement its first name, Halabangbaybay or long beach. Pedicabs run along the beachfront path, and motorized bancas and sailing paraws can be rented to explore the coast.",
+        "tip": "Paraws are fast downwind but hard to handle, so go out with the owner or a local boatman.",
+        "photo_query": "Esperanza Masbate beach"
+      },
+      {
+        "name": "Manok Manok, Gamay na Baybay and Talisay beaches",
+        "type": "beach",
+        "desc": "The three beaches Esperanza is best known for. Expect simple local beaches rather than resorts.",
+        "tip": "Hire a tricycle or rent a motorbike in town and ask the driver which beach has the calmest water that day.",
+        "photo_query": "Manok Manok beach Esperanza Masbate"
+      }
+    ],
+    "foods": [
+      { "name": "Fresh fish", "desc": "With most of the town in fishing, the day's catch is the everyday meal, usually grilled or in a sour soup.", "where": "The town market in the morning" }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "Settled by Cebuano fishermen",
+      "body": "In early 1915 a group of settlers from northern Cebu crossed by paddled banca and began farming and fishing here. They called the place Halabangbaybay, meaning long beach.\n\nThe settlement became the barrio of Esperanza, meaning hope, under Placer, and Executive Order No. 337 made it an independent municipality on May 7, 1959. Electricity from MASELCO reached the town in 2000.",
+      "source": "https://en.wikipedia.org/wiki/Esperanza,_Masbate"
+    },
+    "getting_there": {
+      "intro": "Esperanza is at the far southern end of Masbate Island, a long drive from Masbate City.",
+      "methods": [
+        { "icon": "bus", "title": "By road from Masbate City", "subtitle": "about 4 hours", "detail": "Vans and buses run south from Masbate City; some stretches of road are still rough." },
+        { "icon": "ferry", "title": "By ship via Cebu", "subtitle": "through Bogo", "detail": "Ships from Bogo in Cebu dock at ports on the southern coast such as Cataingan, from where you continue to Esperanza by road." }
+      ],
+      "footer": "Motor-tricycles run along the main road, and pedicabs use the beachfront path."
+    },
+    "local_tip": "Leave Masbate City early in the morning, since the trip south takes about four hours and you will want daylight for the beaches.",
+    "faq": [
+      { "question": "How far is Esperanza from Masbate City?", "answer": "About four hours by road to the south." },
+      { "question": "What can I do in Esperanza?", "answer": "Swim at the beaches, rent a banca or paraw along the coast, or explore by rented motorbike or mountain bike." },
+      { "question": "Is there lodging in Esperanza?", "answer": "Very little, so arrange a room ahead or base in Cataingan." }
+    ],
+    "tags": ["Quiet beaches", "Fishing town", "Paraw sailing"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Esperanza,_Masbate",
+      "https://dateline-ibalon.com/2026/01/the-seaports-of-masbate-gateways-of-commerce-culture-and-history/"
+    ]
+  },
+  {
+    "psgc": "054110000",
+    "town": "Mandaon",
+    "province": "Masbate",
+    "thin": false,
+    "lede": "Mandaon is a ranch and farming town on the west coast of Masbate Island, on Nin Bay facing the Sibuyan Sea. It has Bat-ongan Cave, a prehistoric burial site, a working Brahman cattle ranch open to riders, and a mangrove river cruise on the Lumawig River.",
+    "summary": [
+      "Mandaon is on Masbate Island, about 64 km by road from Masbate City.",
+      "Bat-ongan Cave, a limestone monolith about 1.5 km from the town proper, was a prehistoric burial ground.",
+      "Sese Brahman's Ranch in Barangay San Juan offers horseback riding on a working cattle ranch.",
+      "Lumawig Land and Water Adventure, on the Balud boundary, runs river cruises through old mangroves.",
+      "Mandaon's port has ferries to Culasi Port in Roxas City."
+    ],
+    "why": "Mandaon is where you see Masbate's cowboy country up close, with horseback riding on a real ranch, and it adds a cave with deep history and a calm river cruise.",
+    "when": "January to April is the driest stretch and best for riding and the cave. Holy Week and the summer months bring the biggest crowds to Bat-ongan; June to October is the wettest.",
+    "where_to_base": "Base in Masbate City for day trips, or stay in Balud near Palani Beach, which is close to the Lumawig and the ranch roads.",
+    "who": "Travelers who want horses, ranch life and a bit of archaeology.",
+    "spots": [
+      {
+        "name": "Bat-ongan Cave",
+        "type": "cave",
+        "desc": "A limestone monolith rising above rice fields about 1.5 km from Mandaon's town proper, with several chambers and a cathedral-like dome inside. It was a burial ground in prehistoric times, and American archaeologist Wilhelm Solheim took artifacts from it in 1953. On Good Friday faith healers and pilgrims gather here.",
+        "tip": "Visit outside Holy Week for a quieter trip, bring a flashlight and carry out all your trash.",
+        "photo_query": "Bat-ongan Cave Mandaon Masbate"
+      },
+      {
+        "name": "Bat-ongan Falls",
+        "type": "waterfall",
+        "desc": "A waterfall beyond Bat-ongan Cave, reached on the all-terrain vehicle route the Mandaon tourism council opened after the Bat-ongan Bridge was finished in late 2017.",
+        "tip": "Ask the municipal tourism office whether the ATV tours are running before you go.",
+        "photo_query": "Bat-ongan Falls Mandaon Masbate"
+      },
+      {
+        "name": "Sese Brahman's Ranch",
+        "type": "farm",
+        "desc": "A large Brahman cattle ranch in Barangay San Juan, run by the family of Judge Manuel Sese, a longtime leader of the Rodeo Masbateño. Visitors ride horses across the rolling pasture to a hilltop with views of the countryside, watch daily ranch work and can camp on the hill.",
+        "tip": "Arrange your visit ahead through the ranch's Facebook page; group barbecues can be set up with notice.",
+        "photo_query": "Sese Brahman Ranch Mandaon Masbate"
+      },
+      {
+        "name": "Lumawig Land and Water Adventure",
+        "type": "river",
+        "desc": "A community-run park in Barangay Looc, on the boundary with Balud, where a floating cabana carries 20 to 25 people on a cruise of about 30 minutes along a river lined with century-old mangroves. Seafood, including shellfish dishes, is served during the cruise, and pedal boats are available.",
+        "tip": "It is open daily from morning to early evening; book through the Lumawig Land and Water Adventure Facebook page, and plan on a private van or motorcycle to get there.",
+        "photo_query": "Lumawig river cruise Mandaon Masbate"
+      }
+    ],
+    "foods": [
+      { "name": "Ranch barbecue", "desc": "A barbecue lunch the ranch can set up for groups, in a province where cattle raising is a way of life.", "where": "Sese Brahman's Ranch, arranged ahead" },
+      { "name": "Seashell dishes", "desc": "Shellfish dishes are the signature of the Lumawig cruise, served on the floating cabana as it moves through the mangroves.", "where": "Lumawig Land and Water Adventure" }
+    ],
+    "festivals": [
+      { "name": "Pamasayan Festival", "when": "Check the date with the municipal tourism office", "desc": "Mandaon's town festival; its street dancers also take part in the Rodeo Masbateño street dancing in Masbate City in April." }
+    ],
+    "history": {
+      "heading": "From barrio of Milagros to cattle town",
+      "body": "Mandaon began as a barrio of Milagros, set up by barrio lieutenant Feliciano Aquillo Sr. In 1948 Juan Valencia, a settler from Pampanga, pushed for it to become a town, and on July 18, 1949 President Elpidio Quirino recognized it as a municipality through Executive Order No. 244.\n\nThe area's human story is far older: Bat-ongan Cave was used for burials in prehistoric times, and burial jars have been found on top of its dome.",
+      "source": "https://en.wikipedia.org/wiki/Mandaon"
+    },
+    "getting_there": {
+      "intro": "Mandaon is on the west coast road from Masbate City and has its own port facing Panay.",
+      "methods": [
+        { "icon": "car", "title": "By road from Masbate City", "subtitle": "about 64 km", "detail": "Vans and buses run from Masbate City; Lumawig is about 1.5 hours from Masbate Airport by private van or motorcycle." },
+        { "icon": "ferry", "title": "By ferry from Roxas City", "subtitle": "to Mandaon port", "detail": "Kho Shipping links Culasi Port in Roxas City, Capiz with Mandaon on Nin Bay. Check current schedules." }
+      ],
+      "footer": "Hire a tricycle or habal-habal for the cave and the ranch; a private van is easiest for Lumawig."
+    },
+    "local_tip": "Book the ranch ride for the morning, before the midday heat, and save the river cruise for the afternoon.",
+    "faq": [
+      { "question": "Can tourists ride horses in Mandaon?", "answer": "Yes, Sese Brahman's Ranch in Barangay San Juan offers horseback rides; book ahead through the ranch." },
+      { "question": "Where is Bat-ongan Cave?", "answer": "About 1.5 km from Mandaon's town proper. It is busiest during Holy Week and summer." },
+      { "question": "How long is the Lumawig river cruise?", "answer": "About 30 minutes on a floating cabana through old mangroves, with seafood served on board." },
+      { "question": "Can I get to Mandaon from Panay?", "answer": "Yes, ferries run from Culasi Port in Roxas City to Mandaon." }
+    ],
+    "tags": ["Ranch tourism", "Horseback riding", "Cave", "Mangrove river cruise"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mandaon",
+      "https://www.philatlas.com/luzon/r05/masbate/mandaon.html",
+      "https://ptvnews.ph/masbate-town-tries-save-prehistoric-bat-ongan-cave/",
+      "https://www.bicolmail.net/single-post/2017/05/04/masbate-discovering-the-center-of-ph-archipelago",
+      "https://ivanhenares.com/2014/11/ranch-tourism-in-masbate-be-ranchero.html",
+      "https://newsinfo.inquirer.net/790938/masbates-ranch-tour-offers-slices-of-cowboy-life",
+      "https://newsinfo.inquirer.net/979326/masbate-beyond-cattle-cowboys",
+      "https://7641islands.ph/explore/experience-thrill-and-serenity-at-masbates-lumawig-land-and-water-adventure/",
+      "https://dateline-ibalon.com/2026/01/the-seaports-of-masbate-gateways-of-commerce-culture-and-history/"
+    ]
+  },
+  {
+    "psgc": "054111000",
+    "town": "Masbate City",
+    "province": "Masbate",
+    "thin": false,
+    "lede": "Masbate City is the provincial capital, port and airport town, on the coast of Masbate Island facing Ticao. Every April it hosts the Rodeo Masbateño, and boats from its waterfront reach Buntod Sandbar in minutes.",
+    "summary": [
+      "Masbate City is on Masbate Island; its harbor is sheltered by Ticao Island.",
+      "Moises R. Espinosa Airport is in the city, with flights from Manila.",
+      "The Rodeo Masbateño, started in 1993, is held in April, usually in the second week.",
+      "Buntod Sandbar and Marine Sanctuary is a short boat ride from Rendezvous Beach Resort.",
+      "Fast craft leave for Lagundi on Ticao, and ferries run to Pilar, Pio Duran and Cebu City."
+    ],
+    "why": "The city is the hub for every trip around Masbate, and it has its own draws: a rodeo that celebrates the province's cattle culture, a reef sanctuary run by former dynamite fishermen and a long mangrove boardwalk. Beef tapa and dried fish make easy pasalubong.",
+    "when": "April is rodeo month and the busiest time, so book rooms early. January to April is the driest stretch for boat trips; June to October is the wettest.",
+    "where_to_base": "Stay in the city center near Quezon Street and the port for easy access to boats and vans, or at Rendezvous Beach Resort for Buntod.",
+    "who": "First-time visitors to Masbate, festival goers and travelers using the city as a base for Ticao and the mainland towns.",
+    "spots": [
+      {
+        "name": "Buntod Reef Marine Sanctuary and Sandbar",
+        "type": "island",
+        "desc": "A white sandbar about a kilometer off the city's coast inside a reef sanctuary. The reef was damaged by dynamite fishing, and the local fisherfolk group SAMAPUSI now protects it and runs the site, with fishing banned. Day visitors swim, snorkel, rent gazebos and can bring their own lunch.",
+        "tip": "Boats leave from Rendezvous Beach Resort; arrange the transfer through SAMAPUSI and bring fresh water, since there is none on the sandbar.",
+        "photo_query": "Buntod Sandbar Masbate City"
+      },
+      {
+        "name": "Pawa Mangrove Nature Park",
+        "type": "park",
+        "desc": "A mangrove forest of a few hundred hectares crossed by a 1.3 km bamboo boardwalk linking Barangay Pawa with Barangay Usad. It is looked after by SAMAPUSI and the women of the two barangays, and birds are easiest to see at low tide.",
+        "tip": "Tricycle drivers may not know the park by name, so ask to be dropped at the elementary school near the boardwalk.",
+        "photo_query": "Pawa Mangrove Nature Park Masbate"
+      },
+      {
+        "name": "Masbate Cathedral",
+        "type": "church",
+        "desc": "The Cathedral-Parish of Saint Anthony of Padua on Quezon Street, seat of the Diocese of Masbate. The parish traces its founding by Spanish missionaries to 1578, and it is the usual starting point of a city walking tour.",
+        "tip": "Visit around June 13, the feast of Saint Anthony, to see the city fiesta.",
+        "photo_query": "Masbate Cathedral Saint Anthony of Padua"
+      },
+      {
+        "name": "Masbate Rodeo Arena",
+        "type": "landmark",
+        "desc": "The arena in the heart of the city where the Rodeo Masbateño events are held, from cattle wrestling and casting down to bull riding. Filipino rodeo events are mostly team events based on everyday ranch work.",
+        "tip": "Bring a hat and water; the bleachers are hot in April.",
+        "photo_query": "Rodeo Masbateno arena Masbate City"
+      },
+      {
+        "name": "Masbate City Saud (public market)",
+        "type": "market",
+        "desc": "The city market, called saud locally, with rows of stalls selling dried fish, tiny anchovies and squid from around the province.",
+        "tip": "Ask vendors to pack dried fish in sealed bags if you are flying home.",
+        "photo_query": "Masbate City public market dried fish"
+      },
+      {
+        "name": "Jesse Robredo Boulevard",
+        "type": "landmark",
+        "desc": "The city's waterfront road, lined with restaurants and named after Interior Secretary Jesse Robredo, who died when his plane crashed off Masbate City on August 18, 2012.",
+        "tip": "Walk it in the late afternoon, then stay for a seafood dinner along the strip.",
+        "photo_query": "Jesse Robredo Boulevard Masbate City"
+      }
+    ],
+    "foods": [
+      { "name": "Masbate beef tapa", "desc": "Beef marinated for a day, dried in the sun and vacuum-packed; it is a recognized One Town, One Product item of Masbate City and fries in seconds.", "where": "Stalls at the airport parking area and seaport; Tio Jose Cafe and Bar serves it cooked" },
+      { "name": "Carmelado", "desc": "A firm milk candy made from milk and sugar, Masbate's version of pastillas, mostly produced in nearby Milagros.", "where": "One Town, One Product stalls at the airport and the seaport" },
+      { "name": "Beef bulalo", "desc": "Masbate's bulalo is cooked with fresh beef from the province's ranches and a spicier broth than the usual version.", "where": "Carinderias and restaurants in the city center" },
+      { "name": "Sutukil seafood", "desc": "Fresh catch such as scallops, tuna and mussels cooked three ways: grilled, stewed or raw as kinilaw.", "where": "SuTuKil and other seafood restaurants in the city" }
+    ],
+    "festivals": [
+      { "name": "Rodeo Masbateño", "when": "April, usually the second week", "desc": "A week of rodeo started in 1993, with cattle wrestling, load-carrying relays, carambola and bull riding, plus street dancing by towns from around the province." },
+      { "name": "Feast of Saint Anthony of Padua", "when": "June 13", "desc": "The city fiesta in honor of its patron, with festival events in the days before the feast." },
+      { "name": "Lapay Bantigue Dance Festival", "when": "September 30", "desc": "The highlight of the cityhood anniversary, built on a folk dance that imitates the movements of the seagull, or lapay." }
+    ],
+    "history": {
+      "heading": "From mission town to rodeo capital",
+      "body": "Spanish missionaries founded the parish of Saint Anthony of Padua here in 1578, and the town of Masbate was formally established in 1864. Its harbor, sheltered by Ticao Island, made it the province's main port and trading center.\n\nRepublic Act No. 8807, signed on August 16, 2000, made Masbate a component city, and it was proclaimed on September 30, 2000 after a plebiscite. The Rodeo Masbateño, begun in 1993, turned the province's cattle trade into its best-known festival.",
+      "source": "https://en.wikipedia.org/wiki/Masbate_City"
+    },
+    "getting_there": {
+      "intro": "Masbate City is the main gateway to the province by air and sea.",
+      "methods": [
+        { "icon": "plane", "title": "By air from Manila", "subtitle": "daily flight", "detail": "Moises R. Espinosa Airport is inside the city, with usually one flight a day from Manila; check schedules." },
+        { "icon": "ferry", "title": "By fast craft or RORO from Pilar, Sorsogon", "subtitle": "about 2 hours", "detail": "Montenegro Shipping runs fast craft and RORO trips from Pilar; ferries also come from Pio Duran, Albay." },
+        { "icon": "ferry", "title": "By ship from Cebu City", "subtitle": "Cokaliong or Trans-Asia", "detail": "Cokaliong and Trans-Asia ships link Cebu City with the Port of Masbate; check the current sailing days." }
+      ],
+      "footer": "Tricycles cover the city; vans to the other towns leave from the terminal, and fast craft to Lagundi on Ticao leave from the port."
+    },
+    "local_tip": "Buy beef tapa in vacuum-sealed packs, which keep for the trip home, and keep them cold if you can.",
+    "faq": [
+      { "question": "When is the Masbate Rodeo?", "answer": "The Rodeo Masbateño is held in April, usually in the second week, at the arena in the city." },
+      { "question": "How do I get to Buntod Sandbar?", "answer": "Take a boat from Rendezvous Beach Resort, a short ride; transfers are arranged through the fisherfolk group SAMAPUSI." },
+      { "question": "How many days do I need in Masbate City?", "answer": "One to two days covers Buntod, the mangrove park and the city; add more if you are using it as a base for Ticao or the mainland towns." },
+      { "question": "What pasalubong should I buy?", "answer": "Masbate beef tapa, carmelado milk candy and dried fish from the saud." },
+      { "question": "Can I visit Ticao Island from the city?", "answer": "Yes, fast craft run daily from the city port to Lagundi Port in Batuan on Ticao." }
+    ],
+    "tags": ["Rodeo", "Sandbar", "Mangroves", "Beef tapa", "Gateway city"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Masbate_City",
+      "https://www.pinasmuna.com/2020/06/buntod-reef-marine-sanctuary-sandbar.html",
+      "https://idreamedofthis.com/2015/09/18/masbate-best-tourist-free-beaches-philippines/",
+      "https://www.lonelyplanet.com/points-of-interest/pawa-mangrove-nature-park/1501645",
+      "https://newsinfo.inquirer.net/596627/wild-west-masbates-pristine-marine-gems",
+      "https://www.gmanetwork.com/news/lifestyle/travel/303485/masbate-s-cowboy-festival-pinoy-and-wildly-western-at-the-same-time/story",
+      "https://www.bicolmail.net/single-post/2017/05/04/masbate-discovering-the-center-of-ph-archipelago",
+      "https://www.pinasmuna.com/search/label/Delicacies",
+      "https://www.lakwatsero.com/spots/where-to-eat-in-masbate-city/",
+      "https://ivanhenares.com/2014/11/ranch-tourism-in-masbate-be-ranchero.html",
+      "https://mb.com.ph/2023/5/18/article-521",
+      "https://dateline-ibalon.com/2026/01/the-seaports-of-masbate-gateways-of-commerce-culture-and-history/"
+    ]
+  }
+]

@@ -1,0 +1,982 @@
+[
+  {
+    "psgc": "086010000",
+    "town": "Marabut",
+    "province": "Samar",
+    "thin": false,
+    "lede": "Marabut is a coastal town on Samar's southern shore, about an hour's drive from Tacloban across the San Juanico Bridge. People come for its limestone rock islets, which stand in the bay and right beside the highway, and for kayaking, a lagoon tucked behind the rocks and quiet beach resorts.",
+    "summary": [
+      "Marabut faces San Pedro Bay and the Leyte Gulf, about 62 km by road from Tacloban.",
+      "The limestone rock islands off the coast, about 15 of them by one 2014 count, are best explored by kayak or banca.",
+      "Tinago Lagoon is reached by paddling through a low, tunnel-like opening in the rocks.",
+      "Vans and buses bound for Eastern Samar leave Tacloban's new bus terminal and pass through Basey and Marabut.",
+      "Lodging is mostly beach resorts along the coast, such as those in Barangay Caluwayan."
+    ],
+    "why": "Marabut gives you sea-stack scenery without a long trip: you can be paddling among rock islets about an hour after landing in Tacloban. Its rock formations were one of the three original stops on the province's Tandaya Trail, with Sohoton in Basey and the Ulot River in Paranas.",
+    "when": "Rain falls through the year, but February to May tends to be drier and is the better window for kayaking and island hopping. Strong typhoons can reach this coast late in the year, as Yolanda did in November 2013, so watch the forecast and skip the islets on windy days.",
+    "where_to_base": "Stay at a beach resort on the Marabut coast, such as in Barangay Caluwayan, to be near the islets early in the morning. Tacloban, about an hour away, has far more hotels if you would rather do a day trip.",
+    "who": "Kayakers, snorkelers and anyone after an easy beach and island day out of Tacloban.",
+    "spots": [
+      {
+        "name": "Marabut Rock Islands",
+        "type": "island",
+        "desc": "A cluster of limestone rock islands rising from the bay off Marabut, each with its own shape, some with coral gardens, greenery and short strips of white sand. Named groups include the Kapuruan islets off Barangay Osmeña and the Madung-Badong and Tooth islets.",
+        "tip": "Paddle out from a resort or hire a banca; the Kapuruan islets are about 20 minutes by boat, and Puro beach is a common lunch stop.",
+        "photo_query": "Marabut limestone rocks in the sea Samar"
+      },
+      {
+        "name": "Tinago Lagoon",
+        "type": "lake",
+        "desc": "A lagoon hidden behind tall rock formations, entered by paddling through a low, tunnel-like opening. Inside are mangroves where fish and birds gather toward dusk, and a cave sits close by.",
+        "tip": "It is about a 30-minute paddle by kayak; go with a local guide, since the entrance is low and narrow.",
+        "photo_query": "Tinago Lagoon Marabut Samar"
+      },
+      {
+        "name": "Marabut Rock Formations along the National Highway",
+        "type": "landmark",
+        "desc": "Tall limestone formations standing beside the national road, some rising out of mangroves, within walking distance of the beach resorts. They are the formations most people see first, often from the van window.",
+        "tip": "Ask the driver to let you off near them, take photos in the soft morning light, then walk or flag a ride to your resort.",
+        "photo_query": "Marabut rock formations highway Samar"
+      },
+      {
+        "name": "Caluwayan Beach",
+        "type": "resort area",
+        "desc": "A secluded cove in Barangay Caluwayan facing San Pedro Bay, with rock islets visible a short distance offshore. Caluwayan Palm Island Resort sits here and offers snorkeling, sailing and kayaking.",
+        "tip": "Vans from Tacloban stop at the resort gate on the highway if you tell the conductor where you are going.",
+        "photo_query": "Caluwayan Marabut Samar beach"
+      },
+      {
+        "name": "Kadongos Falls",
+        "type": "waterfall",
+        "desc": "A waterfall reached on foot, with cascades and a cold pool for a dip after the trek. It is one of the inland side trips travel writers have paired with a Marabut beach stay.",
+        "tip": "Ask your resort or the municipal tourism office to arrange a guide, and skip it right after heavy rain.",
+        "photo_query": "Kadongos Falls Marabut Samar"
+      },
+      {
+        "name": "Cuatro Marias Rock Garden",
+        "type": "farm",
+        "desc": "A former beach resort in Barangay Malabago turned agri-tourism farm and training site, certified by the Agricultural Training Institute in 2022. Its rocky seaside grounds face the Leyte Gulf at sunrise and host groups, youth camps and courses in landscaping and crop production.",
+        "tip": "It caters mainly to groups and trainees, so message ahead before dropping by.",
+        "photo_query": "Cuatro Marias Rock Garden Marabut"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Binagol",
+        "desc": "A sticky sweet of grated talyan root steamed in a coconut shell, one of the best-known delicacies of Samar and Leyte.",
+        "where": "Pasalubong shops in Tacloban and around Samar"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Santo Niño Town Fiesta",
+        "when": "January (January 15 in the parish listing; confirm locally)",
+        "desc": "Marabut's parish church is dedicated to the Santo Niño, and the town fiesta falls on his feast in January."
+      }
+    ],
+    "history": {
+      "heading": "From a barrio of Basey to the town of Marabut",
+      "body": "Before Basey built its church in 1846, this coast was home to people known as the Umhanan or Tinawagan, and the place went by names such as Umhanan, Tinawgan and Lipata. It later became Barrio Santo Niño of Basey.\n\nOn July 22, 1949, President Elpidio Quirino signed Executive Order No. 247 creating the municipality, named after Congressman Serafin Marabut of Basey. Typhoon Yolanda (Haiyan) struck in November 2013 and damaged several resorts; by 2014 local businesses were reopening, and tourism has picked up again in recent years on the strength of the beaches and rock formations.",
+      "source": "https://en.wikipedia.org/wiki/Marabut,_Samar"
+    },
+    "getting_there": {
+      "intro": "Fly into Tacloban, then go east across the San Juanico Bridge and through Basey; the drive takes about an hour.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Tacloban",
+          "subtitle": "nearest airport",
+          "detail": "Tacloban's Daniel Z. Romualdez Airport has flights from Manila and Cebu. From the city, take a van or hire a car to Marabut."
+        },
+        {
+          "icon": "bus",
+          "title": "Van from Tacloban",
+          "subtitle": "about 1 hour",
+          "detail": "Vans and buses heading to Eastern Samar leave Tacloban's new bus terminal and pass through Marabut. Vans may wait until full; tell the conductor your resort and you will be dropped at its gate."
+        }
+      ],
+      "footer": "Jeepneys and tricycles run around the town center. Arrange bancas and kayaks for the islets through your resort or the municipal tourism office."
+    },
+    "local_tip": "Most of the resorts sit right on the highway, so ask the van conductor to drop you at your resort's gate instead of riding into town and backtracking.",
+    "faq": [
+      {
+        "question": "How do I get to Marabut from Tacloban?",
+        "answer": "Take a van or bus bound for Eastern Samar from Tacloban's new bus terminal. It crosses the San Juanico Bridge, passes Basey and reaches Marabut in about an hour."
+      },
+      {
+        "question": "Can I visit Marabut on a day trip?",
+        "answer": "Yes. At about an hour from Tacloban, you can kayak the islets, have lunch on a beach and be back in the city by evening. Stay overnight at a resort if you want the islets in early morning light."
+      },
+      {
+        "question": "When is the best time to go to Marabut?",
+        "answer": "February to May is usually drier, with calmer water for kayaking and banca rides. Avoid going when a typhoon is in the forecast, since this coast faces the Leyte Gulf."
+      },
+      {
+        "question": "Is Marabut good for families?",
+        "answer": "Yes, for families at ease in the water. Resort beaches and short banca rides suit children, while the paddle into Tinago Lagoon is better for older kids with a guide."
+      }
+    ],
+    "tags": ["Rock islets", "Kayaking", "Beach resorts", "Snorkeling", "Lagoon"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marabut,_Samar",
+      "https://www.philatlas.com/visayas/r08/samar/marabut.html",
+      "https://ati2.da.gov.ph/ati-8/content/node/395",
+      "https://positivelyfilipino.squarespace.com/magazine/2012/10/29/samar-out-there",
+      "https://featuringphilippines.blogspot.com/2013/02/the-marvel-of-marabut.html",
+      "https://www.thepoortraveler.net/?p=450",
+      "https://www.philstar.com/lifestyle/travel-and-tourism/2014/09/12/1367915/some-more-samar",
+      "https://marabut-samar.blogspot.com/2011/09/tour-packages-to-marabut-samar.html",
+      "https://www.theoldchurches.com/?p=4000",
+      "https://en.wikivoyage.org/wiki/Marabut",
+      "https://mb.com.ph/2024/4/20/samar-launches-3-new-tourism-circuits",
+      "https://www.traveling-up.com/travel-guide-western-samar"
+    ]
+  },
+  {
+    "psgc": "086011000",
+    "town": "Matuguinao",
+    "province": "Samar",
+    "thin": false,
+    "lede": "Matuguinao is a small, landlocked town in the uplands where Samar, Northern Samar and Eastern Samar meet. Its name comes from the Waray word for cold, and cold springs are what bring visitors up the road from Gandara.",
+    "summary": [
+      "Matuguinao is the least populated town in Samar province, with about 7,700 people in 2024.",
+      "A road finished in 2017 replaced the old upriver boat trip from Gandara, which took five to six hours.",
+      "Maslog Cold Spring and Matugnaw Spring are the two developed spring sites; Salpan Cave in Barangay Barruz is being prepared for visitors.",
+      "The town fiesta for St. Isidore the Farmer falls in May.",
+      "The town was long affected by the insurgency; officials now say its villages are free of rebel influence."
+    ],
+    "why": "It is a quiet upland town with cold, clear spring water to swim in and few outsiders around. In 2026 the province chose it to pilot Pamatron, a fiesta-stay tour that lets visitors join the town's May celebration.",
+    "when": "Rain is heaviest from June to October, so the drier months make the roads and cave paths easier. Time a visit for the May fiesta if you want to see the town at its busiest.",
+    "where_to_base": "Calbayog, about an hour and a half away by car, has the nearest good range of hotels. Gandara, less than an hour down the road, is the closer town for supplies.",
+    "who": "Travelers who like springs, caves and small-town fiestas off the usual Samar route.",
+    "spots": [
+      {
+        "name": "Maslog Cold Spring",
+        "type": "spring",
+        "desc": "A spring resort in Mabuligon village fed by water flowing from an underground river, with pools for swimming and picnic spots under tall, decades-old trees. It opened in 2021 along the Gandara to Matuguinao road as the town's second developed attraction.",
+        "tip": "It is a day-use site, open roughly 7 a.m. to 6 p.m. when it launched; bring a picnic and a change of clothes.",
+        "photo_query": "Maslog Cold Spring Matuguinao Samar"
+      },
+      {
+        "name": "Matugnaw Spring",
+        "type": "spring",
+        "desc": "The first spring the town developed for visitors, close to the town center. Its name echoes the Waray word for cold that gave Matuguinao its name.",
+        "tip": "Ask at the municipal hall for directions; it is a short ride from the poblacion.",
+        "photo_query": "Matugnaw Spring Matuguinao Samar"
+      },
+      {
+        "name": "Salpan Cave and Cold Spring",
+        "type": "cave",
+        "desc": "A cave with a cold spring in Barangay Barruz, about 3 km from the town proper, which the town is fitting with a footbridge, a pathway and solar lights. In 2025 the council set rules for its use together with nearby Maleho Cave.",
+        "tip": "Check with the municipal tourism office that it is open, and go in only with a local guide.",
+        "photo_query": "Sulpan Cave Barruz Matuguinao"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Queseo (kiseyo)",
+        "desc": "A salty fresh white cheese of carabao's milk, sliced into thin rounds, made in Gandara, the town you pass through on the way up to Matuguinao.",
+        "where": "Gandara, or the Samar pasalubong center near the San Juanico Bridge"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Matuguinao Town Fiesta",
+        "when": "May (held May 18 and 19 in 2026)",
+        "desc": "The fiesta of the town's patron, St. Isidore the Farmer. In 2026 the province launched its Pamatron fiesta tour here, with house-to-house dining, street parties, traditional dances and church activities."
+      }
+    ],
+    "history": {
+      "heading": "The cold-water town at the end of the river",
+      "body": "Matuguinao was a municipal district of Gandara before Republic Act No. 4221 made it a municipality, and it counts June 19, 1965 as its founding. Its name comes from the Waray word for cold, fitting for a town with both cold and hot water sources.\n\nFor years it was a stronghold of the New People's Army and could be reached only by a long boat ride up the river from Gandara. A road funded under the government's peace program was completed in 2017, cutting the trip to under an hour, and the town opened its first spring resorts in 2021.",
+      "source": "https://mb.com.ph/2021/05/07/matuguinao-from-terrorist-lair-to-tourist-haven"
+    },
+    "getting_there": {
+      "intro": "Matuguinao is reached by road through Gandara, about an hour and a half from Calbayog and around four hours from Tacloban.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Calbayog or Tacloban",
+          "subtitle": "Calbayog is closer",
+          "detail": "Calbayog has a small airport with flights from Manila; check current schedules. Tacloban has more flights but is about four hours away by car."
+        },
+        {
+          "icon": "car",
+          "title": "By road via Gandara",
+          "subtitle": "about 1.5 hours from Calbayog",
+          "detail": "Head to Gandara, then take the concrete road inland to Matuguinao, less than an hour away. Ask at the Gandara terminal about vans or habal-habal going up."
+        }
+      ],
+      "footer": "Habal-habal is the practical way to reach the springs and Barangay Barruz."
+    },
+    "local_tip": "For the May fiesta, ask the provincial or municipal tourism office about the Pamatron package, which arranges meals with local households and a place in the fiesta program.",
+    "faq": [
+      {
+        "question": "Is Matuguinao safe to visit?",
+        "answer": "The town was long affected by the insurgency, but officials say all its villages are now free of rebel influence, and the province is promoting it for tourism. Check with the municipal tourism office before going to outlying barangays."
+      },
+      {
+        "question": "How do I get to Matuguinao?",
+        "answer": "Go to Gandara, then take the road inland; the drive from Gandara takes less than an hour, and about an hour and a half from Calbayog."
+      },
+      {
+        "question": "What is there to do in Matuguinao?",
+        "answer": "Swim in Maslog Cold Spring and Matugnaw Spring, and ask about Salpan Cave in Barangay Barruz. In May you can join the town fiesta."
+      },
+      {
+        "question": "When is the Matuguinao fiesta?",
+        "answer": "It honors St. Isidore the Farmer in May; in 2026 it was held on May 18 and 19. Confirm the dates with the municipal hall."
+      }
+    ],
+    "tags": ["Cold springs", "Caves", "Town fiesta", "Upland town"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matuguinao",
+      "https://mb.com.ph/2021/05/07/matuguinao-from-terrorist-lair-to-tourist-haven",
+      "https://www.ntfelcac.gov.ph/post/news-pna-1139298",
+      "https://asianews.network/?p=132515",
+      "https://opinyon.net/national/matuguinao-touts-new-tourist-destinations",
+      "https://www.leytesamardailynews.com/samar-launches-pamatron-fiesta-tour-to-boost-cultural-tourism-in-matuguinao/",
+      "https://beachanatic.blogspot.com/2024/05",
+      "https://www.gmanetwork.com/news/lifestyle/food/324580/rice-cakes-roscas-and-more-eats-at-the-samar-food-fest/story/"
+    ]
+  },
+  {
+    "psgc": "086012000",
+    "town": "Motiong",
+    "province": "Samar",
+    "thin": false,
+    "lede": "Motiong is a coastal farming town on the Samar Sea, about 13 km from Catbalogan. Visitors come mainly for Paglantuyan Falls, the last drop in a chain of waterfalls in the hills of Barangay Calantawan.",
+    "summary": [
+      "Motiong sits between Paranas and Jiabong, close to the provincial capital, Catbalogan.",
+      "Paglantuyan Falls has a small natural pool and two small caves; the Kimit and Kalipkipon falls are upstream.",
+      "Two trails lead to the falls: an easier one from Jiabong through Barangay Victory and a steeper one from Motiong through Calantawan.",
+      "The parish is dedicated to the Immaculate Conception, whose feast is December 8.",
+      "Motiong became a separate municipality in 1948."
+    ],
+    "why": "Paglantuyan is a proper adventure waterfall, and experienced groups can rappel and canyon down the whole chain of falls from Kimit. It also makes an easy half-day trip from Catbalogan.",
+    "when": "A local hiking blog recommends June to December, when the falls run fuller, but the steep path turns muddy in the rain, and October is usually the wettest month. Go after a few dry days.",
+    "where_to_base": "Stay in Catbalogan, about 13 km away, which has the nearest choice of hotels, and visit the falls as a day trip.",
+    "who": "Waterfall chasers and hikers who do not mind a steep, muddy descent.",
+    "spots": [
+      {
+        "name": "Paglantuyan Falls",
+        "type": "waterfall",
+        "desc": "The last waterfall in a series in Barangay Calantawan, with a small swimming pool at its base and two small caves. Locals treat the spot as enchanted, so guides ask visitors to keep their voices down and leave no trace.",
+        "tip": "From Jiabong's public market, ride a habal-habal to the jump-off at Barangay Victory, then walk 20 to 30 minutes down past rice paddies and along a stream with a hired local guide.",
+        "photo_query": "Paglantuyan Falls Motiong Samar"
+      },
+      {
+        "name": "Kimit and Kalipkipon Falls",
+        "type": "waterfall",
+        "desc": "Two waterfalls upstream of Paglantuyan on the same stream. Groups with rope experience rappel and canyon from Kimit down to Kalipkipon and on to Paglantuyan.",
+        "tip": "Do the descent only with a guide and proper gear; the last stretch down to Paglantuyan is near vertical, with only soil and roots to hold, and risky when wet.",
+        "photo_query": "Kimit Falls Calantawan Motiong"
+      },
+      {
+        "name": "Immaculate Conception Parish Church",
+        "type": "church",
+        "desc": "The parish church of Motiong, dedicated to the Immaculate Conception and part of the Diocese of Calbayog. The parish dates its history to 1958.",
+        "tip": "Visit on or around December 8, the feast of the Immaculate Conception.",
+        "photo_query": "Immaculate Conception Church Motiong Samar"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Tamalos",
+        "desc": "Rice dough filled with pork, steamed in banana leaves and topped with a spicy peanut sauce. It is Samar's take on the tamale and closely tied to nearby Catbalogan, where homemade batches usually have to be ordered ahead.",
+        "where": "Catbalogan, about 13 km away"
+      },
+      {
+        "name": "Tahong dishes",
+        "desc": "Mussels from neighboring Jiabong, where mussel farming is a major industry, served grilled, rolled into lumpia or stuffed as relyeno nga tahong.",
+        "where": "Eateries in Catbalogan and the pasalubong shop near the Provincial Capitol, which sells adobong tahong in jars"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Sadukan Festival",
+        "when": "Check the date with the municipal hall; the town's contingent also performs at Samar Day in August",
+        "desc": "Motiong's festival dance, which placed second at the province's Tandaya Festival of Festivals during the 2015 Samar Day celebration."
+      },
+      {
+        "name": "Feast of the Immaculate Conception",
+        "when": "December 8",
+        "desc": "The patronal feast of Motiong's parish."
+      }
+    ],
+    "history": {
+      "heading": "A pearl called Mutya",
+      "body": "Local tradition says a man found a pearl in an oyster and named it Mutya, and the settlers, believing the place was full of treasure, took the name for their village. During World War II, the bridge near Motiong was used to ambush Japanese troops.\n\nRepublic Act No. 290, approved on June 16, 1948, separated Motiong from the town of Wright and created the municipality, with Mariano Sapetin and Antonio Uy appointed as its first mayor and vice mayor.",
+      "source": "https://en.wikipedia.org/wiki/Motiong"
+    },
+    "getting_there": {
+      "intro": "Motiong is about 13 km from Catbalogan, which is two to two and a half hours by van or bus from Tacloban.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "Van to Catbalogan, then jeepney",
+          "subtitle": "2 to 2.5 hours from Tacloban",
+          "detail": "Vans and buses link Tacloban and Catbalogan. From Catbalogan, take a jeepney to Motiong, or to Jiabong for the easier trail to the falls."
+        },
+        {
+          "icon": "car",
+          "title": "Habal-habal to Calantawan",
+          "subtitle": "uphill ride",
+          "detail": "For the Motiong trail, get off the jeepney at the second waiting shed at the crossing where habal-habal wait, ride uphill past Barangay New Minarog to Calantawan, and arrange a guide at the barangay captain's house."
+        }
+      ],
+      "footer": "Jiabong's public market is the starting point for the gentler trail via Barangay Victory."
+    },
+    "local_tip": "Go down to the falls from Barangay Victory and come back out through Camarubu-an; that traverse spares you the steep climb back up to Calantawan.",
+    "faq": [
+      {
+        "question": "How do I get to Paglantuyan Falls?",
+        "answer": "The easier way is from Jiabong: a habal-habal from the public market to Barangay Victory, then a 20 to 30 minute walk down with a guide. The other trail starts in Motiong and goes up to Calantawan, with a long, steep descent."
+      },
+      {
+        "question": "Is Paglantuyan Falls good for beginners?",
+        "answer": "The Victory trail is manageable for most fit walkers. The Calantawan route and the canyoning descent from Kimit are for experienced hikers with a guide and gear."
+      },
+      {
+        "question": "When is the best time to visit the falls?",
+        "answer": "June to December brings fuller falls, but the trail is slippery in the rain. Pick a spell of dry days, and avoid the steep sections right after a downpour."
+      },
+      {
+        "question": "Where should I stay?",
+        "answer": "Catbalogan, about 13 km away, is the usual base, and the falls work as a half-day or day trip from there."
+      }
+    ],
+    "tags": ["Waterfalls", "Canyoneering", "Day trip from Catbalogan", "Rice fields"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Motiong",
+      "https://www.philatlas.com/visayas/r08/samar/motiong.html",
+      "https://bryllegeneral.blogspot.com/2016/08",
+      "https://gcatholic.org/churches/asia-east/63838",
+      "https://www.philstar.com/region/2015/08/12/1487590/samar-province-celebrates-147th-founding-anniversary",
+      "https://www.traveling-up.com/travel-guide-western-samar",
+      "https://businessmirror.com.ph/2020/03/15/some-more-tastes-of-samar/",
+      "https://opinyon.net/national/samar-s-street-food-shines-at-eastern-visayas-festival"
+    ]
+  },
+  {
+    "psgc": "086013000",
+    "town": "Pinabacdao",
+    "province": "Samar",
+    "thin": true,
+    "lede": "Pinabacdao is a rice-growing town on the Maharlika Highway between Santa Rita and Calbiga, known in Samar as the home of the Mayaw-Mayaw Festival. Little is set up for visitors yet, though a large mangrove forest on its coast is being prepared for tours.",
+    "summary": [
+      "Pinabacdao is considered the center of rice production in Samar province.",
+      "The Mayaw-Mayaw Festival is held every May 10.",
+      "The province is developing about 575 hectares of mangroves here as the Pinabacdao Mangrove Safari, with kayaking and boat tours planned.",
+      "Lulugayan Falls, one of Samar's best-known waterfalls, is in Calbiga, the next town north.",
+      "The parish of Our Lady of Sorrows keeps its feast on September 15."
+    ],
+    "why": "Stop here for the Mayaw-Mayaw Festival in May or, once they open, the mangrove tours. The rest of the year it is a quiet highway town on the way to Calbiga's falls.",
+    "when": "Come on May 10 for the Mayaw-Mayaw Festival. The mangrove site was still being developed in 2026, so check that tours have started before planning around it.",
+    "where_to_base": "Catbalogan to the north and Tacloban to the south both have plenty of hotels; Pinabacdao works as a stop on the road between them.",
+    "who": "Festival goers and travelers on the Tacloban to Catbalogan road who want a short stop.",
+    "spots": [
+      {
+        "name": "Our Lady of Sorrows Parish Church",
+        "type": "church",
+        "desc": "The town's Marian parish, canonically erected on September 15, 1957. An earlier church, then a visita of Calbiga, was burned to the ground during the Philippine-American War.",
+        "tip": "Drop by on September 15 for the parish feast, or as a quiet stop on the highway drive.",
+        "photo_query": "Our Lady of Sorrows Parish Pinabacdao Samar"
+      },
+      {
+        "name": "Pinabacdao Mangrove Safari",
+        "type": "park",
+        "desc": "About 575 hectares of mangrove forest with 19 to 20 mangrove species, spread along the town's coastal barangays. The provincial government is developing it for kayaking, boating and guided educational tours.",
+        "tip": "It was not yet open as of April 2026; ask the Samar provincial tourism office about its status before going.",
+        "photo_query": "Pinabacdao mangrove Samar"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Sagmani",
+        "desc": "A steamed cake of grated root crops such as talyan or gabi, wrapped in banana leaves. The province's Secret Kitchens of Samar project lists the sagmani of Pinabacdao among Samar's ancestral dishes, next to the binagol of neighboring Calbiga.",
+        "where": "Pasalubong shops and food fairs around Samar"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Mayaw-Mayaw Festival",
+        "when": "May 10",
+        "desc": "An ethnic dance festival that gives Pinabacdao its tagline, the Home of the Mayaw-Mayaw Festival. Its contingent placed in the dance competition and won first prize for float design at the 2015 Aliwan Fiesta."
+      },
+      {
+        "name": "Feast of Our Lady of Sorrows",
+        "when": "September 15",
+        "desc": "The patronal feast of the town's parish."
+      }
+    ],
+    "history": {
+      "heading": "The town told to stand",
+      "body": "Migrants from Bohol were the first to settle Pinabacdao in the 18th century, and the town is listed as established in 1749. Its name is linked to the Waray word pinabakdaw, roughly asked to stand; one folktale tells of a founder, Capitan Doquerez, who punished wrongdoers by making them stand on an ant colony, though no official record backs either story told about the name.\n\nIts church, a visita of Calbiga, was burned during the Philippine-American War, and Act No. 960 merged the town with Calbiga in 1903. Executive Order No. 2 of President Manuel Roxas restored Pinabacdao as a municipality, effective July 16, 1946, and its own parish followed in 1957.",
+      "source": "https://www.theoldchurches.com/?p=4022"
+    },
+    "getting_there": {
+      "intro": "Pinabacdao lies on the Maharlika Highway north of the San Juanico Bridge, between Santa Rita to the south and Calbiga to the north.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Tacloban",
+          "subtitle": "nearest airport",
+          "detail": "Tacloban has flights from Manila and Cebu. From the city, cross the San Juanico Bridge and head north on the highway."
+        },
+        {
+          "icon": "bus",
+          "title": "Bus or van toward Catbalogan",
+          "subtitle": "on the highway",
+          "detail": "Vans and buses between Tacloban and Catbalogan run on the Maharlika Highway through Pinabacdao; tell the conductor to drop you in town."
+        }
+      ],
+      "footer": ""
+    },
+    "local_tip": "Pair a stop here with Lulugayan Falls in Calbiga, the next town up the highway, so the trip north is worth the detour.",
+    "faq": [
+      {
+        "question": "What is Pinabacdao known for?",
+        "answer": "Rice farming and the Mayaw-Mayaw Festival, held every May 10. A mangrove tour site is also being developed on its coast."
+      },
+      {
+        "question": "When is the Mayaw-Mayaw Festival?",
+        "answer": "Every May 10. The parish feast of Our Lady of Sorrows follows on September 15."
+      },
+      {
+        "question": "Is the Pinabacdao Mangrove Safari open?",
+        "answer": "As of April 2026 it was still being developed by the provincial government. Ask the Samar provincial tourism office whether tours have started."
+      },
+      {
+        "question": "How do I get to Pinabacdao?",
+        "answer": "Take any bus or van running between Tacloban and Catbalogan; they use the Maharlika Highway through town."
+      }
+    ],
+    "tags": ["Festival", "Mangroves", "Rice farming", "Highway stop"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pinabacdao",
+      "https://www.philatlas.com/visayas/r08/samar/pinabacdao.html",
+      "https://www.theoldchurches.com/?p=4022",
+      "https://opinyon.net/national/samar-s-mangrove-safari-new-eco-tourism-destination",
+      "https://www.sunstar.com.ph/more-articles/carabao-festival-triumphs-in-samar-day",
+      "https://businessmirror.com.ph/2020/03/15/some-more-tastes-of-samar/",
+      "https://www.gmanetwork.com/news/lifestyle/food/324580/rice-cakes-roscas-and-more-eats-at-the-samar-food-fest/story/"
+    ]
+  },
+  {
+    "psgc": "086014000",
+    "town": "San Jose de Buan",
+    "province": "Samar",
+    "thin": true,
+    "lede": "San Jose de Buan is a landlocked upland town in the middle of Samar Island and the home of Mount Huraw, the island's highest peak. Tourism here is just starting, built around guided climbs into the Samar Island Natural Park.",
+    "summary": [
+      "At about 890 meters, Mount Huraw is the highest peak on Samar Island.",
+      "The mountain lies at the center of the Samar Island Natural Park, a UNESCO World Heritage tentative site.",
+      "The Department of Tourism trained local mountain guides in the town in 2025.",
+      "The town calls itself the Heart of Samar Island and had about 7,900 residents in 2024.",
+      "Its Kalinayan Festival was named champion of the province's Festival of Festivals in 2015."
+    ],
+    "why": "It is the jump-off town for Samar's highest mountain, in a protected forest park. Go if you want to be among the early climbers on a trail the town is still building, with guides the Department of Tourism has trained.",
+    "when": "Rain is heaviest from June to October and April is usually the driest month, so plan a climb for the first half of the year.",
+    "where_to_base": "Catbalogan, about 34 km away as the crow flies, is the nearest city with a range of hotels. For an overnight stay in town, ask the municipal tourism office what is available.",
+    "who": "Hikers and nature lovers ready for a remote, guided climb.",
+    "spots": [
+      {
+        "name": "Mount Huraw",
+        "type": "mountain",
+        "desc": "Samar Island's highest peak at about 890 meters, rising at the center of the Samar Island Natural Park and a source of spring water for San Jose de Buan and its neighbors. The Department of Tourism and the town are developing it as a mountaineering and ecotourism destination.",
+        "tip": "Climb only with a local guide arranged through the municipal tourism office, which can also tell you the current requirements for the trail.",
+        "photo_query": "Mount Huraw San Jose de Buan Samar"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Bola Catalana",
+        "desc": "Catbalogan's version of embutido: ground pork with pickles, breadcrumbs, eggs, cheese and raisins wrapped in leaf lard, then steamed and baked.",
+        "where": "Catbalogan, the nearest city"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Kalinayan Festival",
+        "when": "Check the date with the municipal hall; the town's contingent also performs at Samar Day in August",
+        "desc": "San Jose de Buan's festival dance, which won the Tandaya Festival of Festivals at the 2015 Samar Day celebration."
+      }
+    ],
+    "history": {
+      "heading": "A young town on the Huraw range",
+      "body": "San Jose de Buan was a municipal district of Gandara from 1948 until Republic Act No. 5868 made it a municipality on June 21, 1969. It is named for St. Joseph.\n\nThe town lies on the Huraw mountain range, with its center about 140 meters above sea level. Since 2025 it has worked with the Department of Tourism, local guides and the Philippine Army to open Mount Huraw to climbers.",
+      "source": "https://en.wikipedia.org/wiki/San_Jose_de_Buan"
+    },
+    "getting_there": {
+      "intro": "San Jose de Buan is an inland town reached by road; Catbalogan and Calbayog are the nearest cities.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Tacloban or Calbayog",
+          "subtitle": "then continue by road",
+          "detail": "Tacloban has the most flights; Calbayog's smaller airport is closer. From either, the rest of the trip is by road."
+        },
+        {
+          "icon": "car",
+          "title": "By road from Catbalogan or Calbayog",
+          "subtitle": "ask locally for current routes",
+          "detail": "Little is published on public transport here. Ask at the terminals in Catbalogan or Calbayog for vans or jeepneys to San Jose de Buan, which has its own land transport terminal."
+        }
+      ],
+      "footer": "Arrange transport to the trailhead together with your guide."
+    },
+    "local_tip": "Contact the municipal tourism office before you go; the Mount Huraw guide program is new, and they can line up guides and an itinerary for you.",
+    "faq": [
+      {
+        "question": "How high is Mount Huraw?",
+        "answer": "About 890 meters above sea level, the highest point on Samar Island."
+      },
+      {
+        "question": "Can I climb Mount Huraw without a guide?",
+        "answer": "Plan on a local guide. The trail is still being developed, and the town has trained guides for it with the Department of Tourism."
+      },
+      {
+        "question": "How do I get to San Jose de Buan?",
+        "answer": "Go to Catbalogan or Calbayog first, then ask at the terminals for vans or jeepneys to San Jose de Buan."
+      },
+      {
+        "question": "When is the best time to climb?",
+        "answer": "The first half of the year, when rain is lighter; April is usually the driest month."
+      }
+    ],
+    "tags": ["Mountain hiking", "Mount Huraw", "Samar Island Natural Park", "Festival"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Jose_de_Buan",
+      "https://www.philatlas.com/visayas/r08/samar/san-jose-de-buan.html",
+      "https://opinyon.net/national/mt-huraw-new-mountaineering-destination",
+      "https://ditosapilipinas.com/visayas/news/article/09/24/2025/mount-huraw-samar-eco-tourism/2007",
+      "https://www.philstar.com/region/2015/08/12/1487590/samar-province-celebrates-147th-founding-anniversary",
+      "https://businessmirror.com.ph/2020/03/15/some-more-tastes-of-samar/"
+    ]
+  },
+  {
+    "psgc": "086015000",
+    "town": "San Sebastian",
+    "province": "Samar",
+    "thin": true,
+    "lede": "San Sebastian is a small coastal town at the mouth of the Balugo River, on the Samar Sea between Calbiga and Paranas. There is little here for tourists beyond its parish church, but it sits a short ride from Catbalogan and the rivers and waterfalls of the neighboring towns.",
+    "summary": [
+      "San Sebastian is one of Samar's smallest towns, about 39 square kilometers with some 9,100 people in 2024.",
+      "It was first called Balugo, after the river along which the settlement grew.",
+      "The parish is dedicated to St. Michael the Archangel, whose feast is September 29.",
+      "Catbalogan, the provincial capital, is about 16 km away as the crow flies.",
+      "Paranas, the next town north, has the Ulot River, and Calbiga to the south has Lulugayan Falls."
+    ],
+    "why": "Come for a short look at a small Samar Sea town and its parish, or pass through on the way to the Ulot River in Paranas and Lulugayan Falls in Calbiga. Its history, from a Franciscan visita to a town made independent twice, is a small window on this coast.",
+    "when": "Heavy rain is most likely from June to October. September 29, the feast of St. Michael, is the parish fiesta.",
+    "where_to_base": "Stay in Catbalogan, which has the nearest choice of hotels, and visit on a day trip.",
+    "who": "Travelers already in Catbalogan who want to see a small town on the Samar Sea coast.",
+    "spots": [
+      {
+        "name": "St. Michael the Archangel Parish Church",
+        "type": "church",
+        "desc": "The parish church of San Sebastian, in the Diocese of Calbayog. The church began as a visita of Paranas before the town became its own parish in the 1890s.",
+        "tip": "Visit for the September 29 feast or on a Sunday morning, and ask the parish office for Mass times.",
+        "photo_query": "St. Michael the Archangel Church San Sebastian Samar"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Baduya nga pasayan",
+        "desc": "Shrimp fritters of flour, water and minced green onion, a tempura-like snack that vendors from Calbiga, Jiabong and Catbalogan bring to Samar food fairs.",
+        "where": "Catbalogan and neighboring Calbiga"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of St. Michael the Archangel",
+        "when": "September 29",
+        "desc": "The patronal feast of San Sebastian's parish."
+      }
+    ],
+    "history": {
+      "heading": "Balugo becomes San Sebastian",
+      "body": "The settlement began as Balugo, named for the river along which it grew, and its church was a visita of Paranas. Fray Domingo Ruiz renamed it San Sebastian after his birthplace, a coastal city in Spain, and between 1894 and 1895 it became a pueblo and a parish separate from Paranas.\n\nThe independence did not last. During the Revolution it again became a barrio of Paranas, and Act No. 960 absorbed it into Paranas on October 23, 1903. Republic Act No. 543 restored it as a municipality on June 17, 1950.",
+      "source": "https://www.theoldchurches.com/?p=4027"
+    },
+    "getting_there": {
+      "intro": "San Sebastian is about 16 km from Catbalogan, which is two to two and a half hours by van from Tacloban.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "Van via Catbalogan",
+          "subtitle": "2 to 2.5 hours from Tacloban",
+          "detail": "Vans and buses link Tacloban and Catbalogan. From Catbalogan, ask at the terminal for a van or jeepney going to San Sebastian."
+        },
+        {
+          "icon": "plane",
+          "title": "Fly to Tacloban",
+          "subtitle": "nearest major airport",
+          "detail": "Tacloban has flights from Manila and Cebu; continue by road across the San Juanico Bridge."
+        }
+      ],
+      "footer": ""
+    },
+    "local_tip": "Pair San Sebastian with the Ulot River in Paranas, the next town north, which is one of the stops on the province's Tandaya Trail.",
+    "faq": [
+      {
+        "question": "Is San Sebastian worth visiting?",
+        "answer": "Only as a short stop. It has a parish church and a quiet coast, and it is close to the Ulot River in Paranas and Lulugayan Falls in Calbiga."
+      },
+      {
+        "question": "When is the San Sebastian fiesta?",
+        "answer": "The parish fiesta is on September 29, the feast of St. Michael the Archangel."
+      },
+      {
+        "question": "How do I get to San Sebastian?",
+        "answer": "Go to Catbalogan, about 16 km away, then ask at the terminal for a van or jeepney to San Sebastian."
+      }
+    ],
+    "tags": ["Parish church", "Coastal town", "Day trip from Catbalogan"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Sebastian,_Samar",
+      "https://www.philatlas.com/visayas/r08/samar/san-sebastian.html",
+      "https://www.theoldchurches.com/?p=4027",
+      "https://gcatholic.org/churches/asia-east/63846",
+      "https://www.gmanetwork.com/news/lifestyle/food/324580/rice-cakes-roscas-and-more-eats-at-the-samar-food-fest/story/",
+      "https://www.wheninmanila.com/sparksamar-bringing-out-best-in-samar/2",
+      "https://www.traveling-up.com/travel-guide-western-samar"
+    ]
+  },
+  {
+    "psgc": "086016000",
+    "town": "Santa Margarita",
+    "province": "Samar",
+    "thin": true,
+    "lede": "Santa Margarita is a fishpond town on the Samar Sea just south of Calbayog, and its mud crabs are what it is known for. Come on July 25 for the Alimango Festival, when the town cooks hundreds of kilos of crab for a long-table lunch.",
+    "summary": [
+      "Crab farming is the town's main livelihood, with more than 2,000 hectares of crab farms.",
+      "The Alimango Festival is held every July 25, the feast of the parish patron, St. James the Greater.",
+      "Mud crabs are raised year-round, so there is no off season for eating them.",
+      "The town sits on the Maharlika Highway, about 8 km from Calbayog as the crow flies.",
+      "It became a pueblo separate from Calbayog by royal decree in 1892."
+    ],
+    "why": "This is the place in Samar to eat mud crab where it is raised, steamed plain or cooked in coconut milk. Festival day adds crab races, a crab-tying contest and a weigh-in for the heaviest crabs.",
+    "when": "July 25 is the day to be here for the Alimango Festival. Crabs are available all year, though demand peaks from November to February ahead of Chinese New Year.",
+    "where_to_base": "Calbayog, a short drive north, has the nearest range of hotels and a small airport.",
+    "who": "Seafood lovers and festival goers, especially anyone on the road between Calbayog and Catbalogan.",
+    "spots": [
+      {
+        "name": "St. James the Greater Parish Church",
+        "type": "church",
+        "desc": "The town's parish church in the Diocese of Calbayog, dedicated to St. James the Greater. It was rebuilt in 2009 and given a new design starting in 2017.",
+        "tip": "Visit on July 25, when the patron's feast and the Alimango Festival fall on the same day.",
+        "photo_query": "St. James the Greater Parish Santa Margarita Samar"
+      },
+      {
+        "name": "Santa Margarita Mud Crab Farms",
+        "type": "farm",
+        "desc": "Fishponds where operators raise alimango (mud crabs), along with prawns, bangus and tilapia. Much of the crab harvest is shipped to other parts of the country, including seafood and Chinese restaurants in Metro Manila.",
+        "tip": "The festival is the easiest way to see the crab trade up close; at other times, ask the municipal hall whether a fishpond operator can show you around.",
+        "photo_query": "Santa Margarita Samar crab fishpond"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Steamed alimango",
+        "desc": "Mud crabs steamed whole and eaten by hand with a vinegar dip, the plainest way to taste the town's crab.",
+        "where": "The Alimango Festival long-table lunch"
+      },
+      {
+        "name": "Ginataang alimango",
+        "desc": "Crab cooked in coconut milk with garlic, ginger, spices and malunggay."
+      },
+      {
+        "name": "Kalderetang alimango",
+        "desc": "Crab stewed in a spicy, tomato-based sauce."
+      },
+      {
+        "name": "Inutok",
+        "desc": "Crabmeat cooked with young coconut and wrapped in banana leaves, a regional specialty served alongside the other crab dishes at the festival."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Alimango Festival",
+        "when": "July 25",
+        "desc": "A thanksgiving for the town's crabs: a Mass, a street dance where performers in crab suits act out the courtship of a female and male crab and their capture with bobo and bentol traps, then a long-table crab lunch, crab races and a crab-tying contest."
+      }
+    ],
+    "history": {
+      "heading": "Magsohong, the barrio that asked to leave Calbayog",
+      "body": "Santa Margarita was once Magsohong, a barrio of Calbayog. In 1878 its principales petitioned to become a separate pueblo, arguing that Calbayog was four hours away and that Magsohong already had its own church, convent and school.\n\nRoyal Decree No. 25, dated September 25, 1892, approved the new pueblo and renamed it Santa Margarita, with Balud, San Bernardo and Londara as its visitas. The town stayed under the parish of Calbayog at first.",
+      "source": "https://en.wikipedia.org/wiki/Santa_Margarita,_Samar"
+    },
+    "getting_there": {
+      "intro": "Santa Margarita is on the Maharlika Highway just south of Calbayog.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Calbayog",
+          "subtitle": "nearest airport",
+          "detail": "Calbayog has a small airport with flights from Manila; check current schedules. Tacloban has more flights but is a much longer drive."
+        },
+        {
+          "icon": "bus",
+          "title": "Van between Catbalogan and Calbayog",
+          "subtitle": "about 1.5 hours end to end",
+          "detail": "Vans running between Catbalogan and Calbayog pass through Santa Margarita; ask to be dropped in the town proper or at Barangay Napuro."
+        }
+      ],
+      "footer": ""
+    },
+    "local_tip": "Older lists of local attractions name Arapison Falls, Calvary Hill and Burabod Picnic Grove, but little has been published about them; ask at the municipal hall whether they are open and how to reach them.",
+    "faq": [
+      {
+        "question": "When is the Alimango Festival?",
+        "answer": "Every July 25, the same day as the feast of St. James the Greater, the parish patron."
+      },
+      {
+        "question": "Can I buy crabs to take home?",
+        "answer": "Yes. Crabs are raised year-round, and at the festival guests take crabs home as pasalubong."
+      },
+      {
+        "question": "How far is Santa Margarita from Calbayog?",
+        "answer": "It is the next town south of Calbayog on the Maharlika Highway, about 8 km away as the crow flies."
+      },
+      {
+        "question": "Is there anything to see besides the crabs?",
+        "answer": "The parish church of St. James the Greater. Other local spots are poorly documented, so ask at the municipal hall before going."
+      }
+    ],
+    "tags": ["Mud crabs", "Alimango Festival", "Seafood", "Fishponds"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Santa_Margarita,_Samar",
+      "https://www.philatlas.com/visayas/r08/samar/santa-margarita.html",
+      "https://marvenrosales.blogspot.com/2018/07/history-of-sta-margarita-samar.html",
+      "https://traveling-up.com/crab-overload-in-samars-alimango-festival",
+      "https://ifexconnect.com/story/celebrating-crabs-in-samar",
+      "https://www.theoldchurches.com/?p=3931",
+      "https://www.traveling-up.com/travel-guide-western-samar"
+    ]
+  },
+  {
+    "psgc": "086017000",
+    "town": "Santa Rita",
+    "province": "Samar",
+    "thin": false,
+    "lede": "Santa Rita is the Samar end of the San Juanico Bridge, the first town you reach after crossing from Tacloban. It is a quick stop for bridge views, Samar pasalubong and seafood by the strait, and the gateway for day trips to Basey and Marabut.",
+    "summary": [
+      "The 2,164-meter San Juanico Bridge links Santa Rita with Tacloban across the San Juanico Strait.",
+      "A provincial pasalubong center and showroom stands a few meters from the Samar end of the bridge.",
+      "The parish of St. Rita of Cascia became independent from Basey on January 2, 1864.",
+      "Repairs since 2025 have brought load limits on the bridge; check the current rule on walking across.",
+      "The town fiesta for St. Rita falls in May, with the Patiklos Festival."
+    ],
+    "why": "Most travelers pass through without stopping, but the bridge is best appreciated from its Samar side, and the pasalubong center gathers products from across the province in one place. Santa Rita is also the first leg of the province's Tandaya Trail day tour with Basey and Marabut.",
+    "when": "Any dry day works for the bridge, which has been lit at night since October 2022, so late afternoon into evening is a good time to stop. May brings the fiesta for St. Rita of Cascia.",
+    "where_to_base": "Tacloban, just across the bridge, has the widest range of hotels and is the usual base. Marabut's beach resorts, further east, are the alternative if you want the sea.",
+    "who": "Road trippers crossing into Samar, bridge photographers and pasalubong shoppers.",
+    "spots": [
+      {
+        "name": "San Juanico Bridge",
+        "type": "landmark",
+        "desc": "The 2,164-meter bridge over the San Juanico Strait joins Santa Rita to Tacloban, and it was the longest bridge in the country when it opened on July 2, 1973. Since October 2022 it has been lit at night.",
+        "tip": "Repairs from May 2025 brought load limits and, for a time, a ban on crossing on foot; check the current rule before planning a walk, or take in the view from the Santa Rita shore.",
+        "photo_query": "San Juanico Bridge Santa Rita Samar"
+      },
+      {
+        "name": "Samar Pasalubong Center and OTOP Showroom",
+        "type": "market",
+        "desc": "A tourism center and showroom a few meters from the bridge, opened in December 2022, with products from 34 Samar producer groups. Look for Gandara queseo, Jiabong tahong crackers, karlang and camote chips, dried danggit and squid, and Lara bags woven from Basey tikog banig.",
+        "tip": "Make it your first or last stop on the Samar side so you are not carrying pasalubong all day.",
+        "photo_query": "pasalubong center San Juanico Bridge Santa Rita"
+      },
+      {
+        "name": "St. Rita of Cascia Parish Church",
+        "type": "church",
+        "desc": "The town's parish church, first set up by the Augustinians as a visita of Basey. It became an independent parish on January 2, 1864, and the town later took the name of its patron, St. Rita of Cascia.",
+        "tip": "Combine it with the bridge and the pasalubong center on a short stop, and check Mass times with the parish.",
+        "photo_query": "St. Rita of Cascia Church Santa Rita Samar"
+      },
+      {
+        "name": "Santa Rita Watchtower Ruins",
+        "type": "heritage",
+        "desc": "Remains of a watchtower and fortifications, locally called barawalte, from the years when Moro raiders attacked the settlement and carried off its church bell. Samar State University researchers have included the Santa Rita fortifications in their survey of the province's colonial defenses.",
+        "tip": "The ruins are not signposted, so ask at the parish or the municipal hall for directions.",
+        "photo_query": "Santa Rita Samar watchtower ruins"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Karlang chips",
+        "desc": "Crisp chips made from karlang, a root crop processed at a community center in Santa Rita as one of the first products of the province's Secret Kitchens of Samar program.",
+        "where": "The pasalubong center near the San Juanico Bridge"
+      },
+      {
+        "name": "Queseo (kiseyo)",
+        "desc": "A salty white cheese of carabao's milk from Gandara in northern Samar, sliced into thin rounds.",
+        "where": "The pasalubong center near the San Juanico Bridge"
+      },
+      {
+        "name": "Tahong crackers",
+        "desc": "Crackers made with mussels from Jiabong, Samar's mussel-farming town.",
+        "where": "The pasalubong center near the San Juanico Bridge"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Patiklos Festival",
+        "when": "May, with the town fiesta for St. Rita of Cascia (confirm the date locally)",
+        "desc": "Santa Rita's festival dance. It has competed in the Samar Day Festival of Festivals and has been invited to perform at festival lineups in Tacloban."
+      }
+    ],
+    "history": {
+      "heading": "Puro, Tabucan and a saint found in a log",
+      "body": "Oral tradition places a settlement here by the 18th century, first on a small island called Puro, then at a place called Tabucan, a name tied to the act of crossing. Moro raiders struck the community, at one point taking the church bell, and ruins of a watchtower remain from that time. The town later moved across to Lalawiton, its present site.\n\nThe church began as an Augustinian visita of Basey, and on January 2, 1864, Santa Rita was separated from Basey as its own parish and town. Local accounts say the first patron was San Roque, until an image of St. Rita of Cascia was found inside a log and the town took her name.",
+      "source": "https://en.wikipedia.org/wiki/Santa_Rita,_Samar"
+    },
+    "getting_there": {
+      "intro": "Santa Rita is the first town on the Samar side of the San Juanico Bridge, a short drive from Tacloban.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Tacloban",
+          "subtitle": "then cross the bridge",
+          "detail": "Tacloban's airport has flights from Manila and Cebu. Santa Rita is across the San Juanico Strait on the Maharlika Highway."
+        },
+        {
+          "icon": "bus",
+          "title": "Van or bus from Tacloban",
+          "subtitle": "short ride",
+          "detail": "Vans and buses heading into Samar, toward Catbalogan, Basey or Eastern Samar, cross the bridge into Santa Rita; ask to be dropped at the pasalubong center or the town proper."
+        }
+      ],
+      "footer": ""
+    },
+    "local_tip": "For a seafood meal with the bridge in view, San Juan by the Bay is the stop the provincial Tandaya Trail tour uses.",
+    "faq": [
+      {
+        "question": "Can you walk across the San Juanico Bridge?",
+        "answer": "Walking it was long a favorite way to see the strait, but pedestrians were barred in May 2025 while repairs began. Check Tacloban City or DPWH announcements for the current rule before planning a walk."
+      },
+      {
+        "question": "How far is Santa Rita from Tacloban?",
+        "answer": "It is directly across the San Juanico Strait, joined to Tacloban by the bridge, and most vehicles bound for Samar pass through it."
+      },
+      {
+        "question": "What can I buy in Santa Rita?",
+        "answer": "The pasalubong center near the bridge sells products from 34 Samar groups, including Gandara queseo, Jiabong tahong crackers, karlang and camote chips, dried fish and banig bags from Basey."
+      },
+      {
+        "question": "Is Santa Rita worth a stop?",
+        "answer": "Yes, as a short stop for the bridge, the pasalubong center and a meal by the strait, or as the first leg of a day trip to Basey and Marabut."
+      }
+    ],
+    "tags": ["San Juanico Bridge", "Pasalubong", "Heritage", "Road trip stop"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Santa_Rita,_Samar",
+      "https://en.wikipedia.org/wiki/San_Juanico_Bridge",
+      "https://theoldchurches.com/?p=4006",
+      "https://www.philatlas.com/visayas/r08/samar/santa-rita.html",
+      "https://www.leytesamardailynews.com/sen-marcos-led-inauguration-of-souvenir-shop-in-samar",
+      "https://businessmirror.com.ph/2020/03/15/some-more-tastes-of-samar/",
+      "https://mb.com.ph/2024/4/20/samar-launches-3-new-tourism-circuits",
+      "https://www.ssu.edu.ph/2025/02/19/exploring-samars-colonial-fortifications-a-step-toward-heritage-conservation/",
+      "https://newsinfo.inquirer.net/?p=467257",
+      "https://mb.com.ph/2025/05/18/pedestrians-barred-from-crossing-san-juanico-bridge-as-govt-moves-to-address-structural-integrity-issue",
+      "https://mb.com.ph/2025/12/12/marcos-reopens-san-juanico-bridge-to-two-way-traffic-vows-full-rehabilitation-by-2026",
+      "https://www.wheninmanila.com/sparksamar-bringing-out-best-in-samar/2"
+    ]
+  },
+  {
+    "psgc": "086018000",
+    "town": "Santo Niño",
+    "province": "Samar",
+    "thin": true,
+    "lede": "Santo Niño is an island town in the Samar Sea made up of Santo Niño, Camandag and Pilar islands, about 24 km southwest of Calbayog. You reach it only by boat, and very little is published about visiting, so the appeal is the crossing and a look at island life.",
+    "summary": [
+      "The town covers three islands: Santo Niño, where the town center is, Camandag to the north and small Pilar between them.",
+      "Boats leave from the port of Calbayog; there is no airport on the islands.",
+      "Santo Niño Island rises to about 470 meters, the highest point in the town.",
+      "The town was once called Limbankawayan, after a reddish bamboo that grew there.",
+      "Its parish of the Holy Infant dates from 1898."
+    ],
+    "why": "Go for the boat ride across the Samar Sea and a look at an island town far from the highway. It suits travelers who are happy to sort out details on arrival.",
+    "when": "Plan the crossing for calm weather, since small-boat trips depend on the sea, and rain is spread through the year. The town fiesta honors the Santo Niño in January.",
+    "where_to_base": "Calbayog, where the boats leave from, has the nearest hotels. If you want to stay on the island overnight, ask the municipal hall about rooms before you cross.",
+    "who": "Island hoppers comfortable with simple boats and few tourist services.",
+    "spots": [
+      {
+        "name": "Holy Infant Parish Church",
+        "type": "church",
+        "desc": "The parish church in the town center on Santo Niño Island, dedicated to the Santo Niño. It began as a visita of Calbayog and became an independent parish on September 29, 1898.",
+        "tip": "Visit during the January fiesta, and ask locally for Mass times, since schedules are not published online.",
+        "photo_query": "Santo Nino Church Santo Nino Island Samar"
+      },
+      {
+        "name": "Camandag Island",
+        "type": "island",
+        "desc": "The town's northern island, roughly round, about 9.8 square kilometers and rising to 429 meters. Six of the town's 13 barangays, including Corocawayan and Lobelobe, are on it.",
+        "tip": "Ask boatmen in the town center about a hop across from Santo Niño Island.",
+        "photo_query": "Camandag Island Samar"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Tinapa",
+        "desc": "Smoked fish, which Calbayog produces in quantity; pick some up in the port city before or after the crossing.",
+        "where": "Calbayog"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Santo Niño Town Fiesta",
+        "when": "January (January 15 in the parish listing; confirm locally)",
+        "desc": "The feast of the town's patron and namesake, the Santo Niño."
+      }
+    ],
+    "history": {
+      "heading": "Limbankawayan, the place of red bamboo",
+      "body": "The town was once called Limbankawayan, from limba (red) and kawayan (bamboo), after a reddish bamboo that grew wild on the islands. It was a visita of Calbayog until the Bishop of Cebu recommended a separate parish in 1895; final approval came from Madrid in 1897.\n\nA Royal Decree dated September 29, 1898 separated it from Calbayog and made it a pueblo and parish under the name Santo Niño.",
+      "source": "https://en.wikipedia.org/wiki/Santo_Niño,_Samar"
+    },
+    "getting_there": {
+      "intro": "Santo Niño is reached only by boat from Calbayog, about 24 km to the northeast.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Calbayog",
+          "subtitle": "nearest airport",
+          "detail": "Calbayog has a small airport with flights from Manila; check current schedules. Tacloban has more flights but is several hours away by road."
+        },
+        {
+          "icon": "boat",
+          "title": "Boat from the port of Calbayog",
+          "subtitle": "ask at the port for schedules",
+          "detail": "Boats to Santo Niño and Camandag leave from Calbayog's port. Schedules are not published online, so ask at the port the day before."
+        }
+      ],
+      "footer": ""
+    },
+    "local_tip": "Confirm your return boat before you cross, since small boats from Calbayog may not sail in rough weather.",
+    "faq": [
+      {
+        "question": "How do I get to Santo Niño, Samar?",
+        "answer": "By boat from the port of Calbayog; there is no airport on the islands. Ask at the port about departure times."
+      },
+      {
+        "question": "Are there resorts on Santo Niño?",
+        "answer": "Little is published about lodging on the islands. Plan to stay in Calbayog and ask the municipal hall about rooms if you want to stay over."
+      },
+      {
+        "question": "When is the best time to go?",
+        "answer": "On calm days, since the crossing is by small boat. January brings the town fiesta for the Santo Niño."
+      }
+    ],
+    "tags": ["Island town", "Samar Sea", "Boat trip"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Santo_Niño,_Samar",
+      "https://www.philatlas.com/visayas/r08/samar/santo-nino.html",
+      "https://www.theoldchurches.com/?p=3935",
+      "https://businessmirror.com.ph/2020/03/15/some-more-tastes-of-samar/",
+      "https://www.traveling-up.com/travel-guide-western-samar"
+    ]
+  }
+]
