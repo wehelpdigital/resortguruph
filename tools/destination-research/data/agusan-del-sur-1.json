@@ -1,0 +1,771 @@
+[
+  {
+    "psgc": "160301000",
+    "town": "Bayugan",
+    "province": "Agusan del Sur",
+    "thin": false,
+    "lede": "Bayugan is the only city in Agusan del Sur, a farm town turned commercial center on the national highway south of Butuan, known in the province as its cut-flower capital. Waterfalls and caves are scattered across its upland barangays, with the rotunda and plazas at its center.",
+    "summary": [
+      "Bayugan became a city under Republic Act No. 9405, which the Supreme Court upheld for the last time in 2011 after several reversals.",
+      "Its highland barangays grow cut flowers, and the city is a main supplier of rice and vegetables to neighboring towns and provinces.",
+      "Falls to ask about include Bayug (Hamogaway) Falls, Pinagalaan Falls, said to be the tallest in the city, and Jordan Waterfalls in Barangay Gethsemane.",
+      "The Diocesan Shrine of San Lorenzo Ruiz de Manila in Barangay Taglatawan holds its fiesta every September 28.",
+      "Little is published online about access to the falls and caves, so check road conditions and guides with the city tourism office before heading out."
+    ],
+    "why": "Bayugan is the most practical place in the province to break a road trip, with city services on the highway and nature spots out in the hill barangays. It also opens up the province's upland farm country, from flower gardens to rice fields.",
+    "when": "January brings the Kahimunan festival for the Holy Child, and the city fiesta for the Sacred Heart of Jesus is listed for June 30. The area has no real dry season, so save the falls for a clear morning and skip them after heavy rain.",
+    "where_to_base": "The city proper along the highway is the practical base, with shops and the bus stops. From there, Prosperidad's falls and the town of Esperanza are within reach for day trips.",
+    "who": "Road trippers on the Butuan to Davao route and travelers who like quiet waterfalls and farm landscapes.",
+    "spots": [
+      {
+        "name": "Bayugan Rotunda",
+        "type": "landmark",
+        "desc": "A landscaped roundabout park at the center of Bayugan and one of the city's landmarks. Local guides list it together with Narra Avenue, the wide main road, and Rizal Park Plaza as the places to see in town.",
+        "tip": "Walk around it in the late afternoon or early evening, when the heat eases.",
+        "photo_query": "Bayugan Rotunda Agusan del Sur"
+      },
+      {
+        "name": "Bayug (Hamogaway) Falls",
+        "type": "waterfall",
+        "desc": "A waterfall in Barangay Hamogaway, also called Bayug Falls, that the city promotes as one of its main attractions. It is one of several falls in Bayugan's upland barangays.",
+        "tip": "Ask the city tourism office or the Hamogaway barangay hall about the road and a local guide before you go.",
+        "photo_query": "Hamogaway Falls Bayugan"
+      },
+      {
+        "name": "Pinagalaan Falls",
+        "type": "waterfall",
+        "desc": "Local tourism write-ups describe Pinagalaan as the biggest and tallest waterfall in Bayugan. Few published details exist on the trail or facilities.",
+        "tip": "Arrange a guide through the city tourism office, since directions are hard to find online.",
+        "photo_query": "Pinagalaan Falls Bayugan Agusan del Sur"
+      },
+      {
+        "name": "Jordan Waterfalls",
+        "type": "waterfall",
+        "desc": "A waterfall in a remote part of Barangay Gethsemane with deep blue water, mountain scenery and forest around it, used for swimming and hiking. The province's representatives have filed bills in Congress to declare it an ecotourism site.",
+        "tip": "Go with a local guide and set aside most of a day, since it is far from the city center.",
+        "photo_query": "Jordan Waterfalls Gethsemane Bayugan"
+      },
+      {
+        "name": "Magkiangkang Cave",
+        "type": "cave",
+        "desc": "A cave in the mountain barangay of Magkiangkang, one of several caves on record in Bayugan along with Ararat, Katam-isan, Masongot and Tandawanan. It is the one most often named in local tourism lists.",
+        "tip": "Enter only with a local guide and bring a headlamp and shoes that can get muddy.",
+        "photo_query": "Magkiangkang Cave Bayugan"
+      },
+      {
+        "name": "Diocesan Shrine of San Lorenzo Ruiz de Manila",
+        "type": "church",
+        "desc": "A shrine and parish in Barangay Taglatawan under the Diocese of Prosperidad, established in 1990 and dedicated to San Lorenzo Ruiz, the first Filipino saint. Its fiesta falls on September 28.",
+        "tip": "The parish lists the shrine office as open Tuesday to Sunday, in the morning and mid-afternoon, and closed on Mondays and holidays.",
+        "photo_query": "San Lorenzo Ruiz Diocesan Shrine Taglatawan Bayugan"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Kahimunan tu Bayugan Festival",
+        "when": "January (sources differ on which Sunday, so confirm locally)",
+        "desc": "A street-dance festival for the Holy Child that locals compare to Cebu's Sinulog."
+      },
+      {
+        "name": "Sacred Heart of Jesus Fiesta",
+        "when": "June 30",
+        "desc": "The city fiesta, in honor of the Sacred Heart of Jesus."
+      },
+      {
+        "name": "Rice, Corn and Flower Festival",
+        "when": "Check the date with the city",
+        "desc": "A newer festival built around the city's main crops, which replaced the old Araw ng Bayugan celebration."
+      }
+    ],
+    "history": {
+      "heading": "From a riverside sitio to the province's only city",
+      "body": "Bayugan began as a sitio of Barangay Maygatasan in Esperanza, beside a river that served as the path to Esperanza. Its name is said to come from a Manobo word for pathway, or from the bayug trees that once grew here in numbers. Japanese troops occupied the area in 1942, and in 1960 residents led by Jose Joson had it made a regular barrio.\n\nA national highway through the barrio brought quick growth, and Executive Order No. 440 made Bayugan a municipality in 1961. Its cityhood law, Republic Act No. 9405, went through several Supreme Court reversals before the court upheld it for the final time on February 15, 2011. The city had about 110,000 people in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/Bayugan"
+    },
+    "getting_there": {
+      "intro": "Bayugan is on the national highway south of Butuan, the nearest airport city, and buses run between the two.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Butuan",
+          "subtitle": "Bancasi Airport",
+          "detail": "Butuan's Bancasi Airport is the closest airport. From there, a multicab takes you to the Langihan bus terminal for the trip south."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Butuan",
+          "subtitle": "south on the highway",
+          "detail": "Buses leaving Langihan terminal for Davao, Mangagoy or Tandag head south on the highway through Bayugan; tell the conductor where you want to get off."
+        }
+      ],
+      "footer": "For the falls and caves in the upland barangays, hire a habal-habal driver who knows the route, ideally through the city tourism office."
+    },
+    "local_tip": "To see the cut-flower farms, ask in the city about the highland barangays, where the cool climate suits flower growing.",
+    "faq": [
+      {
+        "question": "What is Bayugan City known for?",
+        "answer": "It is the only city in Agusan del Sur, the province's cut-flower capital and a major rice and vegetable producer, with waterfalls and caves in its upland barangays."
+      },
+      {
+        "question": "What are the tourist spots in Bayugan?",
+        "answer": "The Bayugan Rotunda in the center, Bayug (Hamogaway) Falls, Pinagalaan Falls, Jordan Waterfalls in Gethsemane, Magkiangkang Cave and the San Lorenzo Ruiz shrine in Taglatawan."
+      },
+      {
+        "question": "How do I get to Bayugan?",
+        "answer": "Fly to Butuan and take a southbound bus from the Langihan terminal. Buses bound for Davao, Mangagoy and Tandag pass through the city."
+      },
+      {
+        "question": "When is the Bayugan fiesta?",
+        "answer": "The city fiesta for the Sacred Heart of Jesus is listed for June 30. The Kahimunan festival for the Holy Child is held in January."
+      }
+    ],
+    "tags": ["City stopover", "Waterfalls", "Caves", "Cut flowers", "Festivals"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bayugan",
+      "https://agusandelsur.gov.ph/the-province/municipalities/bayugan-city/",
+      "https://triptheislands.com/?p=10536",
+      "https://docs.congress.hrep.online/legisdocs/basic_20/HB03567.pdf",
+      "https://www.parishph.com/2022/07/san-lorenzo-ruiz-de-manila-diocesan-shrine-bayugan.html",
+      "https://www.philatlas.com/lists/physical/caves-caraga.html",
+      "https://transitpinas.com/agusan-del-sur-bega-falls/"
+    ]
+  },
+  {
+    "psgc": "160302000",
+    "town": "Bunawan",
+    "province": "Agusan del Sur",
+    "thin": false,
+    "lede": "Bunawan is the river town on the Davao to Butuan road where Lolong, the saltwater crocodile Guinness certified as the largest in captivity, was caught in 2011. Most visitors come to board a pump boat at its Agusan River pier and head into the Agusan Marsh.",
+    "summary": [
+      "Bunawan is a main jump-off point for the Agusan Marsh Wildlife Sanctuary; boats leave from the town's pier (pantalan) on the Agusan River.",
+      "The pump boat ride from Bunawan to the floating Manobo village of Sitio Panlabuhan in Loreto takes roughly 2.5 to 3 hours.",
+      "Lolong died in February 2013, and his preserved remains are at the National Museum of Natural History in Manila, not in Bunawan.",
+      "The Bunawan Eco-Park and Research Center in Barangay Consuelo, where Lolong was kept, has little recent information online, so ask locally before going.",
+      "Arrive in daylight and start the river trip early, because the boat ride takes up most of a day."
+    ],
+    "why": "Bunawan is where the Agusan Marsh trip begins: a long boat ride up the Agusan River past water hyacinths and egrets to floating Manobo homes. It is also the town behind the Lolong story, which still draws curious travelers.",
+    "when": "Migratory birds are in the marsh from about November to March, and late November to early February is the best birding window, though it is also a rainy stretch. In October, thick water lilies and hyacinths can slow pump boats, and travelers sometimes switch to smaller log boats near the marsh entrance.",
+    "where_to_base": "Most visitors come in early from Butuan or Davao City and go straight to the pier, then spend the night out on the marsh at the community-run guesthouse in Sitio Panlabuhan, Loreto. Buy any non-fish food and supplies in Butuan or Bunawan before boarding.",
+    "who": "Birders and culture travelers who do not mind long boat rides and basic facilities.",
+    "spots": [
+      {
+        "name": "Agusan Marsh Wildlife Sanctuary",
+        "type": "lake",
+        "desc": "A protected wetland of about 14,800 hectares spread over Bunawan, La Paz, Loreto, Rosario, San Francisco and Talacogon, proclaimed a sanctuary in 1996 and listed as a Ramsar wetland in 1999. More than 200 bird species spend part of the year here, crocodiles live in its waters, and Manobo families live in houses lashed to logs that rise and fall with the water. From Bunawan you see it by pump boat up the Agusan River.",
+        "tip": "Line up your boat and a local guide ahead of time, keep phones and cameras in dry bags, and bring insect repellent.",
+        "photo_query": "Agusan Marsh Wildlife Sanctuary Bunawan"
+      },
+      {
+        "name": "Bunawan Eco-Park and Research Center",
+        "type": "park",
+        "desc": "The park in Barangay Consuelo where Lolong lived in a pen after his capture in September 2011, drawing visitors and donations to the town until he died there in February 2013. He was first buried in the park before his remains went to Manila for preservation, and in 2013 the town announced plans for a display building and a replica at the site.",
+        "tip": "Ask at the municipal hall whether the park is open and what is on display before making a special trip.",
+        "photo_query": "Bunawan Eco-Park Lolong Agusan del Sur"
+      },
+      {
+        "name": "St. Joseph the Worker Parish",
+        "type": "church",
+        "desc": "Bunawan's Catholic parish, dedicated to St. Joseph the Worker. It belongs to the Diocese of Prosperidad, whose cathedral is in the provincial capital.",
+        "tip": "Drop by before or after the river trip; ask locally for Mass times.",
+        "photo_query": "St. Joseph the Worker Parish Bunawan Agusan del Sur"
+      }
+    ],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "The town that caught Lolong",
+      "body": "Bunawan became a municipality on June 21, 1959, under Republic Act No. 2517. It covers about 512 square kilometers, with a gold mine in Barangay Consuelo, and the marshy lowlands at its edges are crocodile country, where villagers are told to avoid the marshes at night.\n\nIn September 2011, after a three-week hunt involving about 100 people, residents and crocodile hunters caught a saltwater crocodile in a Bunawan creek. Named Lolong, he measured 6.17 meters and weighed 1,075 kilograms, and in 2012 Guinness certified him as the largest crocodile in captivity. He died on February 10, 2013, at the town's eco-park, and his preserved remains have been on display at the National Museum of Natural History in Manila since it opened in 2018.",
+      "source": "https://en.wikipedia.org/wiki/Lolong"
+    },
+    "getting_there": {
+      "intro": "Bunawan is on the road between Davao City and Butuan, and both cities have airports.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Butuan",
+          "subtitle": "about 4 hours",
+          "detail": "Southbound buses from Butuan reach Bunawan in around four hours with stops; a private vehicle can do it in two to three. Leave Butuan before noon so you arrive before dark."
+        },
+        {
+          "icon": "car",
+          "title": "By road from Davao City",
+          "subtitle": "about 4 hours",
+          "detail": "The drive north from Davao City to the river pier in Bunawan takes about four hours."
+        },
+        {
+          "icon": "boat",
+          "title": "By pump boat into the marsh",
+          "subtitle": "2.5 to 3 hours to Panlabuhan",
+          "detail": "Long, narrow pump boats run from the Bunawan pantalan up the Agusan River to Sitio Panlabuhan in Loreto. Arrange the boat ahead with your hosts."
+        }
+      ],
+      "footer": "Settle boat and lodging arrangements before you arrive, since the pier is where the day really starts."
+    },
+    "local_tip": "Bring snacks or canned goods from Butuan or Bunawan if you want anything other than fish out on the marsh; the host community can cook them for you.",
+    "faq": [
+      {
+        "question": "Can I still see Lolong in Bunawan?",
+        "answer": "No. Lolong died in 2013, and his preserved remains are at the National Museum of Natural History in Manila. The eco-park in Barangay Consuelo where he lived is in Bunawan, so ask locally whether it is open."
+      },
+      {
+        "question": "How do I get to the Agusan Marsh from Bunawan?",
+        "answer": "Pump boats leave from the town's pier on the Agusan River. The ride to the floating village of Sitio Panlabuhan in Loreto takes roughly 2.5 to 3 hours."
+      },
+      {
+        "question": "When is the best time to visit the Agusan Marsh?",
+        "answer": "Late November to early February is best for birds, and migrants are around from about November to March. Pack rain gear, since this is also a wet stretch."
+      },
+      {
+        "question": "How many days do I need?",
+        "answer": "Plan at least one night: a day to reach Bunawan and ride up the river, a night on the marsh, and the boat back the next day. A full marsh tour can take two days."
+      }
+    ],
+    "tags": ["Agusan Marsh", "Lolong", "Birdwatching", "River trips", "Manobo culture"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bunawan",
+      "https://en.wikipedia.org/wiki/Lolong",
+      "https://en.wikipedia.org/wiki/Agusan_Marsh_Wildlife_Sanctuary",
+      "https://agusandelsur.gov.ph/municipalities/bunawan/",
+      "https://www.philstar.com/lifestyle/travel-and-tourism/2016/03/05/1559969/agusan-marsh-awakens",
+      "https://www.philstar.com/travel-and-tourism/2016/07/24/1605848/allure-agusan-del-sur",
+      "https://www.ivanhenares.com/2013/11/agusan-marsh-wildlife-sanctuary-tours.html",
+      "https://www.philstar.com/nation/2013/08/17/1098641/lolong-back-bunawan",
+      "https://www.gmanetwork.com/news/news/nation/294871/lolong-buried-in-agusan-sur-bones-to-be-exhumed-for-museum/story/",
+      "https://gcatholic.org/churches/local/pros0.htm"
+    ]
+  },
+  {
+    "psgc": "160303000",
+    "town": "Esperanza",
+    "province": "Agusan del Sur",
+    "thin": true,
+    "lede": "Esperanza is a large upland town south of Bayugan, described as the oldest town in northern Agusan del Sur and known as the place where the Golden Tara was found in 1917. Visitors come mainly for its Higaonon culture and a bee farm in Barangay Hawilian.",
+    "summary": [
+      "The 21-karat gold Golden Tara, dated to around 850 to 950 AD, was found on the banks of the Wawa River in 1917 and is now in the Field Museum in Chicago.",
+      "Higaonon and other lumad groups gather at the Higaonon Tribal Council house in Esperanza for the Kaamulan Festival.",
+      "Happy Bee Farm in Barangay Hawilian is an agri-tourism stop with beehives, a restaurant and rooms.",
+      "PIA Caraga lists Pasiyohan and Mandalisay among the town's popular spots, but little is published about them, so ask in town for directions.",
+      "Little visitor information is published, and Bayugan next door is the nearest city for supplies and lodging."
+    ],
+    "why": "Esperanza is for travelers interested in Higaonon culture and in the story of the Golden Tara, the gold Buddhist figure from the 9th or 10th century found here. Add a slow afternoon at a bee farm and it makes a calm side trip from Bayugan.",
+    "when": "The Kaamulan gathering is the time to see Higaonon rituals; a 2016 provincial feature gives September 23, but confirm the date with the town. Rain falls through the year, so expect muddy farm roads after storms.",
+    "where_to_base": "Base in Bayugan and visit Esperanza as a day trip. Happy Bee Farm also has villa and dorm rooms if you want to stay over.",
+    "who": "Culture-minded and slow travelers, and families looking for a farm stop.",
+    "spots": [
+      {
+        "name": "Happy Bee Farm",
+        "type": "farm",
+        "desc": "An agri-tourism farm and restaurant in a forested part of Barangay Hawilian that keeps Apis cerana honeybees and native stingless bees. Visitors view the apiaries, ask the staff about beekeeping and sometimes catch a harvest. There are mini pools and villa and dormitory rooms for overnight guests, and walk-ins are accepted.",
+        "tip": "It is closed on Mondays; if driving, search for Happy Bee Farm on Waze or Google Maps, and there is parking on site.",
+        "photo_query": "Happy Bee Farm Esperanza Agusan del Sur"
+      },
+      {
+        "name": "Higaonon Tribal Council House",
+        "type": "heritage",
+        "desc": "The council house where Higaonon and other lumad groups converge for the Kaamulan Festival. The gathering features indigenous rituals performed by the baylan.",
+        "tip": "Visit with permission, ideally during Kaamulan; the municipal hall can point you to the right contacts.",
+        "photo_query": "Higaonon Tribal Council House Esperanza Agusan del Sur"
+      },
+      {
+        "name": "St. Ignatius of Loyola Parish",
+        "type": "church",
+        "desc": "Esperanza's Catholic parish, dedicated to St. Ignatius of Loyola. It is one of the parishes of the Diocese of Prosperidad.",
+        "tip": "Pair it with a walk around the town proper and the municipal hall area.",
+        "photo_query": "St. Ignatius of Loyola Parish Esperanza Agusan del Sur"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Kaamulan Festival",
+        "when": "September 23 per a 2016 provincial feature; another source says January, so confirm locally",
+        "desc": "A gathering of Higaonon and other lumad groups at the tribal council house, with rituals performed by the baylan."
+      }
+    ],
+    "history": {
+      "heading": "Where the Golden Tara was found",
+      "body": "In July 1917, after a storm and flood, a Manobo woman named Bilay Ocampo found a gold statue on the banks of the Wawa River in what is now Esperanza. The 21-karat figure of the Bodhisattva Tara weighs about 1.8 kilograms and dates to around 850 to 950 AD. It was later bought by Louise Condit Smith and Fay Cooper-Cole and donated to the Field Museum in Chicago, where it remains, and how it left Ocampo's hands is still debated.\n\nEsperanza was created on September 11, 1953, by Executive Order No. 611 of President Elpidio Quirino, and it started running as a municipality later that month. It is described as the oldest town in northern Agusan del Sur and had about 59,000 people in 47 barangays in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/Esperanza,_Agusan_del_Sur"
+    },
+    "getting_there": {
+      "intro": "Esperanza is reached by road from Bayugan, the city on the national highway just to its north. Butuan's Bancasi Airport is the nearest airport.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus to Bayugan",
+          "subtitle": "from Butuan",
+          "detail": "Take a southbound bus from Butuan's Langihan terminal to Bayugan, then continue to Esperanza by local transport; ask at the Bayugan terminal for vehicles bound for the town."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Bayugan",
+          "subtitle": "via the city",
+          "detail": "Drivers can head south from the highway at Bayugan and follow a map app; Happy Bee Farm is listed by name on Waze and Google Maps."
+        }
+      ]
+    },
+    "local_tip": "Happy Bee Farm is closed on Mondays, so plan an Esperanza day trip for Tuesday to Sunday.",
+    "faq": [
+      {
+        "question": "What is Esperanza, Agusan del Sur known for?",
+        "answer": "It is where the Golden Tara, a gold Bodhisattva figure from around 850 to 950 AD, was found in 1917, and it is a gathering place for Higaonon groups during the Kaamulan Festival."
+      },
+      {
+        "question": "Can I see the Golden Tara in Esperanza?",
+        "answer": "No. The original is in the collection of the Field Museum in Chicago."
+      },
+      {
+        "question": "Is Esperanza good for a day trip?",
+        "answer": "Yes. Base in Bayugan, spend a few hours at Happy Bee Farm, and ask in town about the Higaonon council house and other local spots."
+      }
+    ],
+    "tags": ["Golden Tara", "Higaonon culture", "Farm visit", "Day trip"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Esperanza,_Agusan_del_Sur",
+      "https://www.philstar.com/travel-and-tourism/2016/07/24/1605848/allure-agusan-del-sur",
+      "https://vismin.ph/?p=14779",
+      "https://mirror.pia.gov.ph/features/2023/07/11/retired-govt-workers-prosper-as-beekeepers",
+      "https://gcatholic.org/churches/local/pros0.htm"
+    ]
+  },
+  {
+    "psgc": "160304000",
+    "town": "La Paz",
+    "province": "Agusan del Sur",
+    "thin": true,
+    "lede": "La Paz is a vast, thinly populated town in the Agusan Marsh country of southern Agusan del Sur, the largest municipality in Mindanao by land area. Its draw for visitors is Lake Mambagongon, a marsh lake with Manobo floating households and flocks of migratory birds.",
+    "summary": [
+      "La Paz covers about 1,481 square kilometers but has only about 29,000 people in 15 barangays.",
+      "Lake Mambagongon in the La Paz part of the Agusan Marsh has about 40 floating Manobo households and is a stop for migratory birds from northern Asia and Siberia.",
+      "A woodpecker's park lies along the river channel near the lake.",
+      "Little visitor information is published, so arrange guides and boats through the municipal hall or the provincial tourism office.",
+      "Roads link La Paz to Talacogon and Loreto, and the nearest cities are Bayugan and Butuan."
+    ],
+    "why": "La Paz is a quieter way into the Agusan Marsh, where floating Manobo homes and bird flocks share Lake Mambagongon. It suits travelers who have done Bunawan or Loreto and want more of the wetland.",
+    "when": "Migratory birds are in the marsh from about November to March. The rains raise the water and form seasonal lakes across the marsh, so ask locally about boat access before you go.",
+    "where_to_base": "Little lodging in La Paz is listed online, so most travelers base in Bayugan or Butuan, or pair La Paz with a night at the Panlabuhan floating village in neighboring Loreto.",
+    "who": "Experienced travelers and birders who are comfortable arranging their own guides in remote marsh country.",
+    "spots": [
+      {
+        "name": "Lake Mambagongon",
+        "type": "lake",
+        "desc": "A lake in the La Paz section of the Agusan Marsh that provincial features describe as a bird sanctuary, with more than 200 migratory birds arriving from northern Asia and Siberia. About 40 Manobo households live on the lake in floating houses, and a woodpecker's park lies along the river channel.",
+        "tip": "Arrange a boat and a guide through the municipal hall before you come, and bring binoculars, rain gear and a dry bag.",
+        "photo_query": "Lake Mambagongon La Paz Agusan del Sur"
+      },
+      {
+        "name": "Agusan Marsh Wildlife Sanctuary",
+        "type": "lake",
+        "desc": "La Paz is one of six towns with land inside this protected wetland, a sanctuary since 1996 and a Ramsar site since 1999. At the height of the rains, rising water spreads into large seasonal lakes where ducks come to nest, and in the drier months thousands of birds arrive from Japan, China and Russia.",
+        "tip": "Go in the morning, when birds are most active, and keep your gear in waterproof bags on the boat.",
+        "photo_query": "Agusan Marsh La Paz Agusan del Sur"
+      },
+      {
+        "name": "St. Julian de Toledo Parish",
+        "type": "church",
+        "desc": "The Catholic parish of La Paz, dedicated to St. Julian of Toledo. It is part of the Diocese of Prosperidad.",
+        "tip": "Stop here in the poblacion while you sort out boat arrangements.",
+        "photo_query": "St. Julian de Toledo Parish La Paz Agusan del Sur"
+      }
+    ],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "A young town in marsh country",
+      "body": "La Paz became a municipality on March 31, 1965, through Executive Order No. 147, a day after neighboring Loreto. Its 15 barangays spread across about 1,481 square kilometers, from about 14 meters above sea level in the lowlands to 1,666 meters in the hills, which makes it the largest municipality in Mindanao by land area.\n\nPart of the Agusan Marsh lies inside La Paz. Mostly Manobo families live in the marsh in bamboo and nipa houses lashed to hardwood logs, which rise and fall with the water, and the wetland has been on the Ramsar list of internationally important wetlands since 1999.",
+      "source": "https://en.wikipedia.org/wiki/La_Paz,_Agusan_del_Sur"
+    },
+    "getting_there": {
+      "intro": "La Paz is in the interior of southern Agusan del Sur, about 48 km from Bayugan and 81 km from Butuan as the crow flies. It is reached by road through Talacogon.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By road via Talacogon",
+          "subtitle": "from the national highway",
+          "detail": "Head west from the highway through Talacogon to reach La Paz; the same route continues on to Loreto."
+        }
+      ],
+      "footer": "Ask in Talacogon or the La Paz poblacion about boats into the marsh."
+    },
+    "local_tip": "Pair La Paz with Talacogon's Lake Himbang and Loreto's Panlabuhan village for a fuller look at the Agusan Marsh.",
+    "faq": [
+      {
+        "question": "What is there to see in La Paz, Agusan del Sur?",
+        "answer": "The main attraction is Lake Mambagongon in the Agusan Marsh, with Manobo floating houses and migratory birds."
+      },
+      {
+        "question": "Is La Paz the largest town in Mindanao?",
+        "answer": "By land area, yes. It covers about 1,481 square kilometers, more than any other municipality in Mindanao."
+      },
+      {
+        "question": "When is the best time for birdwatching?",
+        "answer": "About November to March, when migratory birds arrive from northern Asia."
+      }
+    ],
+    "tags": ["Agusan Marsh", "Birdwatching", "Manobo culture", "Off the beaten path"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/La_Paz,_Agusan_del_Sur",
+      "https://agusandelsur.gov.ph/municipalities/la-paz/",
+      "https://www.philstar.com/science-and-environment/2015/10/29/1515854/agusan-marshland-sanctuary-naturalists",
+      "https://www.philstar.com/travel-and-tourism/2016/07/24/1605848/allure-agusan-del-sur",
+      "https://en.wikipedia.org/wiki/Agusan_Marsh_Wildlife_Sanctuary",
+      "https://en.wikipedia.org/wiki/Loreto,_Agusan_del_Sur",
+      "https://gcatholic.org/churches/local/pros0.htm"
+    ]
+  },
+  {
+    "psgc": "160305000",
+    "town": "Loreto",
+    "province": "Agusan del Sur",
+    "thin": false,
+    "lede": "Loreto is a big river town in southwestern Agusan del Sur whose share of the Agusan Marsh holds Sitio Panlabuhan, a floating Manobo village of about 40 houses that takes overnight guests. It is the place to sleep on the marsh itself.",
+    "summary": [
+      "Sitio Panlabuhan sits on the northern edge of Lake Panlabuhan; houses, pig pens, gardens and stores float on rafts of logs, bamboo and barrels.",
+      "Reach it by pump boat, about 90 minutes from Loreto town or about 3 hours from the Bunawan pier.",
+      "Guests take part in the panagtawag, a short Manobo welcome ritual that asks the spirits for safe passage.",
+      "The community guesthouse has a kitchen, mattresses and mosquito nets, with solar lighting and no grid power.",
+      "Lake Panlabuhan Floating Village was first runner-up for community-based tourism at the 2025 national Pearl Awards of tourism officers."
+    ],
+    "why": "Few places in the country let you spend the night in a village that floats, then wake to fog over tea-colored water and birds lifting off the hyacinths. Visits are run with the Manobo hosts, so your stay goes to the people who live there.",
+    "when": "Come from late November to early February for the most birds; migrants pass through from about November to March. In October, thick hyacinths and lilies can slow boats near the marsh entrance.",
+    "where_to_base": "Stay overnight at the community guesthouse in Sitio Panlabuhan, which is the reason to come. Contact the community group that runs visits ahead of time to arrange the boat, meals and the welcome ritual.",
+    "who": "Culture-minded travelers, birders and photographers who can handle basic rooms, mosquitoes and long boat rides.",
+    "spots": [
+      {
+        "name": "Sitio Panlabuhan Floating Village",
+        "type": "other",
+        "desc": "A Manobo fishing community of about 200 people in roughly 40 wooden houses floating on hardwood logs, bamboo and barrels, with a floating primary school and a chapel dedicated to St. Peter. The houses rise and fall with the water, which can shift by up to four meters, and some get moved from time to time. A two-storey community guesthouse takes overnight visitors and runs canoe tours of the village.",
+        "tip": "Arrange your visit with the community ahead of time, and wear sandals and shorts since you may wade on the last stretch.",
+        "photo_query": "Sitio Panlabuhan floating village Loreto Agusan del Sur"
+      },
+      {
+        "name": "Lake Panlabuhan",
+        "type": "lake",
+        "desc": "A floodplain lake in the Agusan Marsh and a habitat for freshwater crocodiles, with Manobo floating houses spread over its sub-lakes and river channels. Visitors swim in its fresh, tea-colored water near the village and paddle around in a bito, the slender Manobo log boat.",
+        "tip": "Let a local paddle the bito for you, since balancing one takes practice.",
+        "photo_query": "Lake Panlabuhan Agusan Marsh Loreto"
+      },
+      {
+        "name": "Lake Kanimbaylan",
+        "type": "lake",
+        "desc": "A marsh lake near Panlabuhan where the village guesthouse takes guests on birdwatching trips. Endemic Philippine ducks and swamphens are among the birds seen here, and migrants pass through from about November to March.",
+        "tip": "Head out early with a local guide and keep binoculars and cameras in a dry bag.",
+        "photo_query": "Lake Kanimbaylan Agusan Marsh"
+      },
+      {
+        "name": "St. Isidore the Farmer Parish",
+        "type": "church",
+        "desc": "Loreto's Catholic parish, dedicated to St. Isidore the Farmer. It belongs to the Diocese of Prosperidad, whose cathedral is in the provincial capital.",
+        "tip": "Visit while waiting for your boat or after you come back from the marsh.",
+        "photo_query": "St. Isidore the Farmer Parish Loreto Agusan del Sur"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Fresh marsh fish",
+        "desc": "Meals in Panlabuhan are built around the day's catch from the marsh: carp, tilapia, snakehead and gourami.",
+        "where": "Cooked by your hosts at the Sitio Panlabuhan guesthouse"
+      },
+      {
+        "name": "Kambu-ay",
+        "desc": "Native apple snails gathered from the marsh, best cooked adobo-style.",
+        "where": "Ask your hosts in Sitio Panlabuhan"
+      }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "A Jesuit's settlement on the upper Agusan",
+      "body": "Spanish explorers reached the upper Agusan around 1600, but the settlement that became Loreto dates to 1879, when the Jesuit Fr. Saturnino Urios persuaded the Manobos of Umajam to live together in one community, which he named Loreto. The municipality was founded on March 30, 1965.\n\nLoreto covers about 1,463 square kilometers, close to 15 percent of the province, bordered by La Paz, Bunawan and Veruela and by Bukidnon and Davao del Norte to the west and south. On January 13, 2012, residents reported fish falling from the sky, which the Bureau of Fisheries and Aquatic Resources put down to a waterspout.",
+      "source": "https://en.wikipedia.org/wiki/Loreto,_Agusan_del_Sur"
+    },
+    "getting_there": {
+      "intro": "Loreto is about 185 km north of Davao City by road, and its marsh village is reached by pump boat from either Loreto town or Bunawan.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Davao City",
+          "subtitle": "about 185 km",
+          "detail": "AC Trans buses have run from the Davao City Overland Transport Terminal to Loreto, with one trip a day reported in 2018; confirm the current schedule before you go."
+        },
+        {
+          "icon": "boat",
+          "title": "By pump boat from Loreto town",
+          "subtitle": "about 90 minutes",
+          "detail": "Chartered pump boats from the community carry visitors from Loreto to Sitio Panlabuhan."
+        },
+        {
+          "icon": "boat",
+          "title": "By pump boat from Bunawan",
+          "subtitle": "about 3 hours",
+          "detail": "Travelers coming from Butuan often start at the Bunawan pier and ride up the Agusan River into the marsh."
+        }
+      ],
+      "footer": "Roads also link Loreto to the provincial capital through Santa Josefa and Trento, or through La Paz and Talacogon."
+    },
+    "local_tip": "Ask your hosts ahead what to bring for the panagtawag welcome ritual (candles and eggs have been used) and take part respectfully; the community believes it keeps guests safe.",
+    "faq": [
+      {
+        "question": "How do I get to the Panlabuhan floating village?",
+        "answer": "Take a pump boat from Loreto town, about 90 minutes, or from the Bunawan pier on the Agusan River, about 3 hours. Arrange the boat and your stay with the community ahead of time."
+      },
+      {
+        "question": "Can I stay overnight on the Agusan Marsh?",
+        "answer": "Yes. Sitio Panlabuhan has a two-storey community guesthouse with a kitchen, mattresses and mosquito nets. Expect simple comforts and solar lighting."
+      },
+      {
+        "question": "When is the best time to see birds?",
+        "answer": "Late November to early February, when migrants are present. Birds pass through from about November to March."
+      },
+      {
+        "question": "What should I bring?",
+        "answer": "Dry bags for gadgets, insect repellent or a mosquito net, sandals, quick-dry clothes, and any non-fish food you want, since meals come from the marsh."
+      }
+    ],
+    "tags": ["Agusan Marsh", "Floating village", "Manobo culture", "Birdwatching", "Community tourism"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loreto,_Agusan_del_Sur",
+      "https://agusandelsur.gov.ph/municipalities/loreto/",
+      "https://silverkris.singaporeair.com/experience/outdoors/agusan-marsh/",
+      "https://www.ivanhenares.com/2010/11/agusan-del-sur-overnight-with-manobo.html",
+      "https://www.ivanhenares.com/2013/11/agusan-marsh-wildlife-sanctuary-tours.html",
+      "https://www.philstar.com/lifestyle/travel-and-tourism/2016/03/05/1559969/agusan-marsh-awakens",
+      "https://www.philstar.com/science-and-environment/2015/10/29/1515854/agusan-marshland-sanctuary-naturalists",
+      "https://mindanews.com/top-stories/2025/10/agusan-del-sur-bags-3-awards-at-national-tourism-tilt/",
+      "https://gcatholic.org/churches/local/pros0.htm"
+    ]
+  },
+  {
+    "psgc": "160306000",
+    "town": "Prosperidad",
+    "province": "Agusan del Sur",
+    "thin": false,
+    "lede": "Prosperidad is the capital of Agusan del Sur, home of the provincial Government Center and the June Naliyagan Festival. Out in its upland barangays are Bega Falls, Tugonan Falls and a string of caves.",
+    "summary": [
+      "The provincial Government Center in Barangay Patin-ay hosts the Naliyagan Festival, held June 12 to 17 to mark the province's founding.",
+      "Bega Falls in Barangay Mabuhay is a four-tier waterfall; you register at the barangay, hire the required local guide and walk down 396 steps.",
+      "Tugonan Falls in Barangay San Lorenzo is about a 25-minute trek from the barangay hall, and a road finished in 2024 serves it along with Ugnop Caves and San Lorenzo Hot Spring.",
+      "Awa Crossing on the national highway is where buses drop you and where habal-habal leave for the falls.",
+      "The climate has no dry season, so expect rain at any time of year and slippery trails."
+    ],
+    "why": "Prosperidad pairs the province's biggest festival with some of its most reachable waterfalls, all within a habal-habal ride of the highway. It is also the natural stop for anyone curious about the Manobo, Higaonon and other indigenous groups the Naliyagan Festival brings together.",
+    "when": "Mid-June is the liveliest time, during the Naliyagan Festival from June 12 to 17, and late September brings the Angot harvest festival. Rain falls year-round, so plan falls trips for dry mornings and wear shoes with grip.",
+    "where_to_base": "Butuan, the regional center to the north, has the widest choice of hotels and works for day trips. If you sleep in Prosperidad, stay near the town proper or the Government Center in Patin-ay, and buy food and water at Awa Crossing before the falls, since Bega has no stores.",
+    "who": "Waterfall and cave hikers, June festival-goers, and travelers interested in Agusan del Sur's indigenous cultures.",
+    "spots": [
+      {
+        "name": "Bega Falls",
+        "type": "waterfall",
+        "desc": "A four-tier waterfall on the Bega River in Barangay Mabuhay, fed by water from Sitio Ugnop near Puting Bato Peak. A paved stairway of 396 steps leads down past the tiers to cottages and the largest pool at the bottom. A local legend about a diwata who lured men to the falls is one of the stories told about its name.",
+        "tip": "Register in Mabuhay, hire the barangay guide, and expect the climb back to take about twice the 10 to 15 minutes it takes to go down; it is open from 8 am to 5 pm.",
+        "photo_query": "Bega Falls Prosperidad Agusan del Sur"
+      },
+      {
+        "name": "Tugonan Falls",
+        "type": "waterfall",
+        "desc": "A forest waterfall in Barangay San Lorenzo, about 29 feet high and 105 feet wide according to a House bill that seeks to declare it an ecotourism site. Its name comes from tugon, meaning to remind, read locally as a reminder to protect the place. Trekking, swimming, birdwatching and picnics are the usual activities.",
+        "tip": "It is about a 25-minute trek from the San Lorenzo barangay hall, where you can ask for a guide.",
+        "photo_query": "Tugonan Falls San Lorenzo Prosperidad"
+      },
+      {
+        "name": "Puting Buhangin Cave",
+        "type": "cave",
+        "desc": "A cave named for the white sand on its floor, one of several caves on record in Prosperidad. It splits into three sections, one of which leads to streams and natural pools of varying depth.",
+        "tip": "Go with a local guide arranged through the municipal tourism office, and bring a headlamp and footwear that can get wet.",
+        "photo_query": "Puting Buhangin Cave Prosperidad"
+      },
+      {
+        "name": "Ognop Cave",
+        "type": "cave",
+        "desc": "A cave in Sitio Ognop, also spelled Ugnop, in the uplands of Prosperidad, reported to be free of vandalism, with rock formations and an opening about 20 meters across. The trek in is demanding.",
+        "tip": "The Mabuhay to San Lorenzo road completed in 2024 runs toward the caves; hire a local guide for the final walk.",
+        "photo_query": "Ognop Cave Prosperidad Agusan del Sur"
+      },
+      {
+        "name": "Los Arcos Hot Spring",
+        "type": "spring",
+        "desc": "A warm spring in Barangay Los Arcos, known for its warm water. It makes an easy soak after a morning on the falls trails.",
+        "tip": "Bring a towel and a change of clothes, and ask in Los Arcos for directions to the spring.",
+        "photo_query": "Los Arcos Hot Spring Prosperidad"
+      },
+      {
+        "name": "Agusan del Sur Government Center",
+        "type": "landmark",
+        "desc": "The provincial capitol complex in Barangay Patin-ay, a government center of about 200 hectares with the capitol, Naliyagan Plaza, a cultural center and the provincial sports complex. It is the main venue of the Naliyagan Festival every June, with the tribal parade and trade fair.",
+        "tip": "Come during festival week in mid-June for the parade and trade fair, or on a weekday for a quiet walk around the grounds.",
+        "photo_query": "Agusan del Sur Provincial Capitol Patin-ay Prosperidad"
+      },
+      {
+        "name": "St. Michael Cathedral",
+        "type": "church",
+        "desc": "The cathedral of the Diocese of Prosperidad, dedicated to St. Michael the Archangel. The town's Angot Festival in late September is held in his honor.",
+        "tip": "Visit it with a walk around the town proper.",
+        "photo_query": "St. Michael Cathedral Prosperidad Agusan del Sur"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Naliyagan Festival",
+        "when": "June 12 to 17",
+        "desc": "Agusan del Sur's founding anniversary festival, opening on Independence Day and ending on June 17, with a tribal parade, a trade fair and presentations by the Manobo, Higaonon, Talaandig and Banwaon at the Government Center."
+      },
+      {
+        "name": "Angot Festival",
+        "when": "Late September, ending on September 28",
+        "desc": "A harvest thanksgiving in honor of St. Michael the Archangel, with food offerings to Ompo, described as the god of abundant harvest."
+      }
+    ],
+    "history": {
+      "heading": "From Culilay to Prosperidad",
+      "body": "Before the Spanish came, a Manobo settlement called Culilay stood where the Sianib and Gibong rivers meet. Missionaries later converted its people and renamed the place Las Navas. During the American period, floods at Las Navas pushed trade to a new center, which grew quickly and took the name Prosperidad, from prospero, meaning progressive.\n\nProsperidad became a municipality on June 18, 1960, under Republic Act No. 2650. It is now the provincial capital, with the Government Center in Barangay Patin-ay, and had about 90,000 people in 32 barangays in the 2024 census.",
+      "source": "https://en.wikipedia.org/wiki/Prosperidad"
+    },
+    "getting_there": {
+      "intro": "Prosperidad is on the national highway south of Butuan, and Bancasi Airport in Butuan is the nearest airport.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Butuan, then bus",
+          "subtitle": "about 1 to 2 hours by road",
+          "detail": "From Bancasi Airport, take a multicab to the Langihan bus terminal, then a bus bound for Davao, Mangagoy or Tandag, and get off at Awa Crossing in Prosperidad."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Davao City",
+          "subtitle": "north on the highway",
+          "detail": "Buses between Davao and Butuan pass through Prosperidad; ask to be dropped at Awa Crossing or the town proper."
+        }
+      ],
+      "footer": "Habal-habal at Awa Crossing take visitors to Barangay Mabuhay for Bega Falls and to the other upland barangays."
+    },
+    "local_tip": "At Bega Falls, mobile data has worked only on Smart and Sun and only near the waterfall, so download maps and message your driver before heading down.",
+    "faq": [
+      {
+        "question": "How do I get to Bega Falls?",
+        "answer": "Ride a bus to Awa Crossing on the national highway, then a habal-habal to Barangay Mabuhay. Register there, hire a local guide, then take the short ride to the jump-off and the 396 steps down."
+      },
+      {
+        "question": "When is the Naliyagan Festival?",
+        "answer": "It runs from June 12 to June 17 every year, ending on the province's founding anniversary, at the Government Center in Barangay Patin-ay."
+      },
+      {
+        "question": "How many days should I spend in Prosperidad?",
+        "answer": "One full day covers Bega Falls and the Government Center. Add a second day for Tugonan Falls and the caves around San Lorenzo."
+      },
+      {
+        "question": "Is Prosperidad good for families?",
+        "answer": "The Government Center grounds are easy for all ages. The falls involve steep stairs and slippery trails, so they suit fit adults and older kids better than small children."
+      }
+    ],
+    "tags": ["Waterfalls", "Caves", "Naliyagan Festival", "Provincial capital", "Hiking"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Prosperidad",
+      "https://transitpinas.com/agusan-del-sur-bega-falls/",
+      "https://docs.congress.hrep.online/legisdocs/basic_20/HB03566.pdf",
+      "https://docs.congress.hrep.online/legisdocs/basic_20/HB03571.pdf",
+      "https://dpwh.gov.ph/DPWH/news/36083",
+      "https://triptheislands.com/off-the-beaten-path/prosperidad-exploring-the-quiet-town-of-heritage-and-culture-in-agusan-del-sur",
+      "https://www.philatlas.com/lists/physical/caves-caraga.html",
+      "https://www.philstar.com/travel-and-tourism/2016/07/24/1605848/allure-agusan-del-sur",
+      "https://caragaphotoreleases.blogspot.com/2025/06/33rd-naliyagan-festival-and-58th.html",
+      "https://gcatholic.org/churches/local/pros0.htm"
+    ]
+  },
+  {
+    "psgc": "160307000",
+    "town": "Rosario",
+    "province": "Agusan del Sur",
+    "thin": true,
+    "lede": "Rosario is a highway town in southern Agusan del Sur, carved out of San Francisco in 1969 and named after its patroness, the Virgen del Rosario. It works as a short stop on the road to the Agusan Marsh rather than a destination of its own.",
+    "summary": [
+      "Rosario became a separate town on June 21, 1969, under Republic Act No. 5760; before that it was part of San Francisco.",
+      "Part of the Agusan Marsh Wildlife Sanctuary lies within the town.",
+      "The town marks Araw ng Rosario every June 21 with the Buyawan Festival, a local special non-working day.",
+      "Lovely Place, a flower-themed stop beside the national highway in Poblacion, is promoted by the municipal tourism office.",
+      "For boat trips into the marsh, the usual jump-off is neighboring Bunawan."
+    ],
+    "why": "Rosario is an easy pause on the highway, with a garden stop by the road and a parish named for the town's patroness. It also borders Bunawan, so it is close to the boat landing for the Agusan Marsh.",
+    "when": "June 21 is the town's big day, with the Buyawan Festival on Araw ng Rosario. For the marsh next door, migratory birds are around from about November to March.",
+    "where_to_base": "Most travelers pass through on the way to Bunawan. Base in Butuan or Davao City and stop here on the road, or spend a night on the marsh at Loreto's Panlabuhan village.",
+    "who": "Road trippers and marsh-bound travelers who want a short stop on the highway.",
+    "spots": [
+      {
+        "name": "Lovely Place Rosario",
+        "type": "park",
+        "desc": "A flower-themed spot right beside the national highway at Purok 5, Poblacion. The municipal tourism office promotes it as one of the town's stops.",
+        "tip": "It is an easy break if you are driving the highway to or from Bunawan.",
+        "photo_query": "Lovely Place Rosario Agusan del Sur"
+      },
+      {
+        "name": "Our Lady of the Rosary Parish",
+        "type": "church",
+        "desc": "Rosario's Catholic parish, dedicated to Our Lady of the Rosary, the patroness the town is named after. It is a parish of the Diocese of Prosperidad.",
+        "tip": "Ask locally for Mass times if you want to see the inside.",
+        "photo_query": "Our Lady of the Rosary Parish Rosario Agusan del Sur"
+      },
+      {
+        "name": "Agusan Marsh Wildlife Sanctuary",
+        "type": "lake",
+        "desc": "Rosario is one of six towns with land inside the Agusan Marsh Wildlife Sanctuary, a protected wetland of about 14,800 hectares. The marsh is home to crocodiles, more than 200 bird species and Manobo families in floating houses.",
+        "tip": "Visitors usually enter the marsh by pump boat from the pier in neighboring Bunawan; arrange the boat ahead.",
+        "photo_query": "Agusan Marsh Wildlife Sanctuary Agusan del Sur"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Buyawan Festival",
+        "when": "June 21",
+        "desc": "Held on Araw ng Rosario, the town's founding day, which presidential proclamations have declared a local special non-working day. A 2017 proclamation for the same date called the celebration the Yagi-Yagi Festival of Native Cultural Heritage."
+      }
+    ],
+    "history": {
+      "heading": "Carved out of San Francisco",
+      "body": "Rosario was part of San Francisco until June 21, 1969, when Republic Act No. 5760 made it a separate municipality. It took its name from its patroness, the Virgen del Rosario, and June 21 is still celebrated as Araw ng Rosario.\n\nToday Rosario covers about 385 square kilometers, with 11 barangays and about 51,000 people in the 2024 census. The field site of Philsaga Mining Corporation, the only large-scale gold miner in Agusan del Sur, is in the town, and part of the Agusan Marsh lies within its borders.",
+      "source": "https://en.wikipedia.org/wiki/Rosario,_Agusan_del_Sur"
+    },
+    "getting_there": {
+      "intro": "Rosario is on the national highway in southern Agusan del Sur, next to Bunawan, so buses between Davao City and Butuan pass through.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Davao City",
+          "subtitle": "about 4 hours",
+          "detail": "Northbound buses toward Butuan reach Rosario just after Bunawan."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Butuan",
+          "subtitle": "south on the highway",
+          "detail": "Southbound buses from Butuan's Langihan terminal toward Davao pass through Rosario before Bunawan."
+        }
+      ]
+    },
+    "local_tip": "The municipal tourism, culture and arts office in the Municipal Building in Poblacion keeps weekday office hours and is the place to ask about current local spots.",
+    "faq": [
+      {
+        "question": "What is there to see in Rosario, Agusan del Sur?",
+        "answer": "It is a short stop: the Lovely Place flower spot by the highway, the Our Lady of the Rosary parish, and access to the Agusan Marsh through neighboring Bunawan."
+      },
+      {
+        "question": "When is the Buyawan Festival?",
+        "answer": "On June 21, Araw ng Rosario, which is a local special non-working day."
+      },
+      {
+        "question": "How do I reach the Agusan Marsh from Rosario?",
+        "answer": "Go to the pier in Bunawan next door and take a pump boat up the Agusan River. Arrange the boat ahead of time."
+      }
+    ],
+    "tags": ["Highway stop", "Agusan Marsh", "Festivals"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rosario,_Agusan_del_Sur",
+      "https://legaldex.com/laws/declaring-wednesday-21-june-2023-a-special-non-working-day-in",
+      "https://jur.ph/law/facts/declaring-21-june-2022-a-special-non-working-day-in-the-municipality-of-rosario-province-of-agusan-del-sur",
+      "https://www.govserv.org/PH/Agusan-del-Sur/445820872880517/Rosario---Agusan-del-Sur%3A-Tourism%2C-Culture-and-Arts-Affairs",
+      "https://en.wikipedia.org/wiki/Agusan_Marsh_Wildlife_Sanctuary",
+      "https://en.wikipedia.org/wiki/Bunawan",
+      "https://gcatholic.org/churches/local/pros0.htm"
+    ]
+  }
+]

@@ -1,0 +1,1487 @@
+[
+  {
+    "psgc": "160201000",
+    "town": "Buenavista",
+    "province": "Agusan del Norte",
+    "thin": true,
+    "lede": "Buenavista is a farming and fishing town on the highway west of Butuan, between the city and the port of Nasipit. Visitors come for the small beach resorts at Tinago, a hilltop lookout and a chain of waterfalls inland, usually as a day trip from Butuan.",
+    "summary": [
+      "The town began in 1877 as Tortosa, a fishing retreat found by nomadic Manobo, and was later called Kihaw-an before taking the name Buenavista, Spanish for good view.",
+      "It became its own municipality on January 1, 1937, under an executive order signed in late 1936.",
+      "Tinago Beach has a row of small resorts facing Butuan Bay, and Sacol Beach is the quieter option with guest houses and cottages.",
+      "The Saging Festival, a banana fair, falls in the second week of January during Araw ng Buenavista.",
+      "Butuan, under an hour east, has the widest choice of hotels."
+    ],
+    "why": "Buenavista is the closest stretch of beach resorts west of Butuan, with waterfalls and springs in the hills behind the coast. It suits a slow day out rather than a long stay.",
+    "when": "The second week of January for the Saging Festival. Rain falls through much of the year in this part of Mindanao and is heaviest from November to January, so beach and waterfall days are easier outside those months.",
+    "where_to_base": "Stay in Butuan and come out by jeepney or van, or book a cottage at one of the Tinago or Sacol beach resorts for a night by the sea.",
+    "who": "Day-trippers from Butuan, families who want a simple beach, and travelers driving the coast road to Cagayan de Oro.",
+    "spots": [
+      {
+        "name": "Tinago Beach",
+        "type": "beach",
+        "desc": "A stretch of the Buenavista shore lined with small beach resorts, the town's busiest swimming spot. The resorts face Butuan Bay and rent cottages for the day.",
+        "tip": "Ask a tricycle in the poblacion for Tinago; each resort sets its own small entrance fee.",
+        "photo_query": "Tinago Beach Buenavista Agusan del Norte"
+      },
+      {
+        "name": "Sacol Beach",
+        "type": "beach",
+        "desc": "A quieter beach with guest houses, inns and cottages, described in the provincial listing as a calm getaway compared with Tinago.",
+        "tip": "Hire a tricycle from the poblacion and agree on a pickup time for the ride back.",
+        "photo_query": "Sacol Beach Buenavista Agusan del Norte"
+      },
+      {
+        "name": "Manlangit Nature Park",
+        "type": "viewpoint",
+        "desc": "A hilltop park that looks over the Buenavista poblacion toward Butuan City. It is listed among the town's attractions by the provincial tourism listing and travel sites.",
+        "tip": "Go in the late afternoon for softer light over the bay, by habal-habal from the town proper.",
+        "photo_query": "Manlangit Nature Park Buenavista Agusan del Norte"
+      },
+      {
+        "name": "Tacub Falls",
+        "type": "waterfall",
+        "desc": "A series of falls about 9 km from the poblacion, with the first two drops in Barangay Rizal and the third in Barangay Macalang.",
+        "tip": "Ride a habal-habal and ask in the barangay for someone to show you the upper falls; skip it after heavy rain.",
+        "photo_query": "Tacub Falls Buenavista Agusan del Norte"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Bananas",
+        "desc": "Buenavista grows bananas, and its Saging Festival in January is an agri fair built around the crop.",
+        "where": "The Saging Festival fair during Araw ng Buenavista in January, or the town market"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Saging Festival",
+        "when": "Second week of January",
+        "desc": "A banana-themed agri fair held during Araw ng Buenavista, the town's foundation celebration."
+      }
+    ],
+    "history": {
+      "heading": "From Tortosa to Buenavista",
+      "body": "In 1877 a group of nomadic Manobo reportedly found a fishing retreat on this shore. Innocentes Paler and Marcelo Dalaguida founded a settlement there called Tortosa, later joined by Luis Gupana and some Manobo families. It was renamed Kihaw-an, then Buenavista, after Adolfo Calo's party exclaimed 'Bien vista', good view, and settlers arrived between 1897 and 1907.\n\nIn the early 1920s Buenavista became a barrio of Butuan, around the time a road first linked it to the city; before that people traveled by banca or on horseback. Executive Order No. 65 of November 19, 1936 made it a municipality, established on January 1, 1937. The 2024 census counted about 70,700 residents in 25 barangays.",
+      "source": "https://en.wikipedia.org/wiki/Buenavista,_Agusan_del_Norte"
+    },
+    "getting_there": {
+      "intro": "Buenavista is on the national highway west of Butuan, on the way to Nasipit and Cagayan de Oro. Bancasi Airport in Butuan is the nearest airport.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney or van from Butuan",
+          "subtitle": "under an hour",
+          "detail": "Rides bound for Nasipit, Carmen and Cagayan de Oro leave Butuan along the western highway and pass through Buenavista."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry to Nasipit",
+          "subtitle": "then a short ride east",
+          "detail": "Ships from Cebu and Bohol dock at Nasipit, the next town west, and jeepneys and vans run back along the highway."
+        }
+      ],
+      "footer": "Tricycles cover the poblacion; the falls and upland barangays need a habal-habal."
+    },
+    "local_tip": "Pair Buenavista with Nasipit in one outing: a beach morning at Tinago, then the Narwhal boardwalk near the Nasipit port before heading back to Butuan.",
+    "faq": [
+      {
+        "question": "What is Buenavista, Agusan del Norte known for?",
+        "answer": "Beach resorts at Tinago and Sacol, waterfalls inland, and the Saging Festival, a banana fair, in January."
+      },
+      {
+        "question": "How far is Buenavista from Butuan?",
+        "answer": "It is on the highway west of the city, under an hour by jeepney or van."
+      },
+      {
+        "question": "Where should I stay?",
+        "answer": "Butuan has the most hotels. Some beach resorts in Buenavista rent cottages and rooms if you want to stay by the sea."
+      },
+      {
+        "question": "Is Buenavista good for families?",
+        "answer": "Yes for a beach day at the resorts. The falls need a habal-habal ride and some walking, so they suit older kids better."
+      }
+    ],
+    "tags": ["Beaches", "Waterfalls", "Viewpoint", "Saging Festival", "Butuan day trip"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Buenavista,_Agusan_del_Norte",
+      "https://caragaregion1.blogspot.com/2016/12/agusan-del-norte-amazing-adventures.html",
+      "https://au.trip.com/travel-guide/destination/buenavista-1475376"
+    ]
+  },
+  {
+    "psgc": "160202000",
+    "town": "Butuan",
+    "province": "Agusan del Norte",
+    "thin": false,
+    "lede": "Butuan is the gateway city of Agusan del Norte, a river port near the mouth of the Agusan River where archaeologists dug up the balangay, plank boats more than a thousand years old. Come for the boat museums, the river and the long local debate over where the first Mass of 1521 was held.",
+    "summary": [
+      "Butuan is a highly urbanized city and the regional center of Caraga; it sits inside Agusan del Norte but governs itself.",
+      "The Balangay Shrine Museum in Barangay Libertad shows Butuan Boat No. 1 where it was found, and the National Museum branch near City Hall holds boat parts, Chinese trade ceramics and burial coffins.",
+      "Song dynasty records list a tribute mission from Butuan to China in 1001, the earliest known reference to the old kingdom.",
+      "Bancasi Airport has flights from Manila and Cebu, and buses to Surigao, Davao and Cagayan de Oro use the integrated terminal in Langihan.",
+      "The Kahimunan Festival for the Santo Niño fills the third week of January and ends with a street dancing contest."
+    ],
+    "why": "Few places in the country let you stand beside a boat buried for centuries, and Butuan has several balangay sites within a tricycle ride of each other. The city is also the practical base for the rest of the province, from Lake Mainit to the beaches of Nasipit and Carmen.",
+    "when": "January for the Kahimunan Festival and May for the Balangay Festival. Rain falls all year and is heaviest from November to January, and the area lies mostly outside the typhoon belt.",
+    "where_to_base": "Downtown hotels around Montilla Boulevard and J.C. Aquino Avenue are close to the malls, restaurants and jeepney routes. The Balangay Shrine is on the airport side, about 5 km east of the center.",
+    "who": "History and museum lovers, food travelers and anyone using Butuan as the hub for Agusan del Norte.",
+    "spots": [
+      {
+        "name": "Balangay Shrine Museum",
+        "type": "museum",
+        "desc": "A field museum of the National Museum built over the site in Sitio Ambangan, Barangay Libertad, where pothunters found the boats in 1976. Butuan Boat No. 1 rests in a glass case beside wooden coffins from the 14th and 15th centuries and skulls showing cranial shaping, and an excavation trench sits behind the hall.",
+        "tip": "It lies between the city and the airport, so take a tricycle from Gaisano Mall or the integrated terminal, or stop on the way to a flight; check opening days before going.",
+        "photo_query": "Balangay Shrine Museum Butuan"
+      },
+      {
+        "name": "National Museum of the Philippines Butuan",
+        "type": "museum",
+        "desc": "The regional branch on J. Rosales Avenue near City Hall shows a balangay scale model and real boat parts (a wingstem, planks and a rib), Chinese jars from pre-Hispanic trade and wooden burial coffins. An ethnographic section has objects from the Higaonon, Mamanwa and other groups, including a tool for making laksoy.",
+        "tip": "Opening hours have changed over the years, so confirm before you go, and pair it with the Balangay Shrine on the same day.",
+        "photo_query": "National Museum Butuan"
+      },
+      {
+        "name": "Banza Church Ruins",
+        "type": "heritage",
+        "desc": "The remains of a coral-stone church that Augustinian Recollects built beside the Agusan River in 1625, burned in a Moro raid in 1753 and abandoned after the town center moved in 1865. A balete tree has wrapped itself around the old bell tower, and a small opening shows the stone wall inside; it is often called the oldest stone church ruin in Mindanao.",
+        "tip": "It is in Lilo, Barangay Banza, about 15 to 20 minutes from downtown; signs are scarce, so go with a tricycle driver who knows the way, and stay for sunset over the river.",
+        "photo_query": "Banza Church Ruins Butuan"
+      },
+      {
+        "name": "Bood Promontory Eco Park",
+        "type": "landmark",
+        "desc": "A wooded hill in Barangay Pinamanculan, at a bend of the Masao River, where Butuan commemorates the Mass of 1521 it believes was held nearby. A memorial cross, statues of Magellan with Rajah Kolambu and Rajah Siyagu, a historical marker and large replicas of the Golden Tara and the Butuan Ivory Seal stand among walking trails and picnic spots.",
+        "tip": "Go in the morning for cooler walking; it opens during the day with a small entrance fee, and the tricycle ride from Masao crosses a hanging bridge.",
+        "photo_query": "Bood Promontory Butuan"
+      },
+      {
+        "name": "Mount Mayapay",
+        "type": "mountain",
+        "desc": "The flat-topped mountain southwest of the city, about 675 m high, has been a landmark for Butuan since the days of the old kingdom. The day hike from the Tower jump-off in Barangay Bonbon ends on a tabletop summit with views of the city, the Agusan River flowing into Butuan Bay and Mount Hilong-hilong.",
+        "tip": "Carry all your water since the trail has none, wear long sleeves or light gloves for the thorny shrubs on the eroded final climb, and ask in Bonbon for a local guide.",
+        "photo_query": "Mount Mayapay Butuan"
+      },
+      {
+        "name": "Balangay Boat Building Site",
+        "type": "other",
+        "desc": "A tree park along the Agusan River in Barangay Bading, inside the Luna compound on R. Calo Street, where replica balangays from the 2009 to 2011 voyages around the Philippines and Southeast Asia sit in drydock. The boats were built with Sama-Bajau master builders from Tawi-Tawi using the old lashed-lug method.",
+        "tip": "It is a private compound, so ask at the gate before walking in; a habal-habal from downtown is the easy way there.",
+        "photo_query": "balangay replica boat Butuan"
+      },
+      {
+        "name": "Langihan Market",
+        "type": "market",
+        "desc": "Butuan's main wet market, where vendors sell fruit, flowers and local kakanin such as palagsing. It is the simplest place to try everyday Butuanon snacks in one stop.",
+        "tip": "Go early in the morning while the kakanin are fresh; the long-distance bus terminal is in the same district.",
+        "photo_query": "Langihan Market Butuan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Palagsing",
+        "desc": "A sticky cake of unaw (sago palm starch), young coconut and brown sugar, wrapped in banana leaves and boiled. It is Butuan's best-known kakanin and is linked to Barangay Banza.",
+        "where": "Langihan Market and pasalubong shops downtown"
+      },
+      {
+        "name": "Bunta'a",
+        "desc": "Crabs stuffed with grated young coconut, crab fat and aromatics, tied with lemongrass and simmered in coconut milk. It was among the heritage dishes cooked at the National Museum Butuan's anniversary in 2025.",
+        "where": "Natad ni Olympia, a restaurant that serves traditional Butuanon dishes"
+      },
+      {
+        "name": "Laksoy",
+        "desc": "A drink made from fermented nipa sap, part of Butuan's food heritage; the National Museum branch displays a tool used to make it."
+      },
+      {
+        "name": "Nilubid",
+        "desc": "A twisted, hard-fried flour snack that has its own Nilubid Festival in late May."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Kahimunan Festival",
+        "when": "Third Sunday of January, after a week of events",
+        "desc": "Butuan's feast of the Santo Niño, centered on the diocesan shrine in Barangay Libertad. It ends with a street dancing contest that draws teams from across Mindanao."
+      },
+      {
+        "name": "Balangay Festival",
+        "when": "May, with the feast of St. Joseph on May 19",
+        "desc": "A month of city events around the feast of St. Joseph; DTI has held its Buy Caraga trade fair of regional products during it."
+      },
+      {
+        "name": "Palagsing Festival",
+        "when": "August 2, Adlaw Hong Butuan",
+        "desc": "The city's charter day celebration, named after its best-known kakanin."
+      }
+    ],
+    "history": {
+      "heading": "A trading kingdom on the Agusan River",
+      "body": "Long before the Spanish came, Butuan was a gold-working and trading port with links to China, Champa and the kingdoms of island Southeast Asia. Song dynasty records note a tribute mission from Butuan in 1001, and the balangay boats found in Barangay Libertad from 1976, the oldest commonly dated to around 320 AD, show how its people sailed. The boats were declared a National Cultural Treasure in 1987.\n\nIn 1521 the Magellan expedition met Rajah Siagu, and Butuan has long held that the first Easter Mass of March 31, 1521 was celebrated on its coast; the National Historical Commission of the Philippines has reaffirmed Limasawa in Southern Leyte as the official site, most recently in 2020. Butuan became a city on August 2, 1950, a highly urbanized city on February 7, 1985, and the regional center of Caraga when the region was created in 1995.",
+      "source": "https://en.wikipedia.org/wiki/Butuan"
+    },
+    "getting_there": {
+      "intro": "Butuan is the air and road hub of Agusan del Norte. Bancasi Airport is a short ride from downtown, and the long-distance bus terminal is in Langihan.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Bancasi Airport",
+          "subtitle": "about 1.5 to 2 hours from Manila",
+          "detail": "Philippine Airlines and Cebu Pacific fly from Manila and Cebu. Tricycles, taxis and vans connect the airport with downtown."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry to Nasipit",
+          "subtitle": "overnight from Cebu",
+          "detail": "Ships from Cebu and from Jagna in Bohol dock at Nasipit, about 24 km west; jeepneys, vans and buses reach Butuan in about 45 minutes."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Cagayan de Oro, Davao or Surigao",
+          "subtitle": "about 5 hours from Cagayan de Oro",
+          "detail": "Buses arrive at the Butuan integrated bus terminal in Langihan."
+        }
+      ],
+      "footer": "Tricycles are the main way around the city; jeepneys, vans and mini-buses run to the neighboring towns."
+    },
+    "local_tip": "Visit the Balangay Shrine on your arrival or departure day, since it sits on the airport side of the city, and keep a full downtown day for the National Museum, Banza ruins and Bood Promontory.",
+    "faq": [
+      {
+        "question": "What is Butuan known for?",
+        "answer": "The balangay boats, described as the oldest watercraft found in Southeast Asia, and its history as a trading kingdom. It is also the hub for the rest of Agusan del Norte."
+      },
+      {
+        "question": "Was the first Mass in the Philippines held in Butuan?",
+        "answer": "Butuan has long claimed it, and Bood Promontory commemorates the event. The National Historical Commission of the Philippines reaffirmed Limasawa in Southern Leyte as the official site in 2020."
+      },
+      {
+        "question": "How many days do I need in Butuan?",
+        "answer": "One full day covers the Balangay Shrine, the National Museum, the Banza ruins and Bood Promontory. Add a morning for Mount Mayapay or a boat trip down the river to Magallanes."
+      },
+      {
+        "question": "How do I get around Butuan?",
+        "answer": "Tricycles cover the city, and jeepneys, vans and mini-buses run to the nearby towns."
+      },
+      {
+        "question": "What should I buy in Butuan?",
+        "answer": "Palagsing from Langihan Market, and products from the province's towns at the IPAADNI Pasalubong Center in front of SM City Butuan or the OTOP hub at Robinsons Place."
+      }
+    ],
+    "tags": ["Balangay", "Museums", "Heritage", "Agusan River", "Mount Mayapay", "Kahimunan Festival"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Butuan",
+      "https://en.wikipedia.org/wiki/Rajahnate_of_Butuan",
+      "https://en.wikipedia.org/wiki/First_Mass_in_the_Philippines",
+      "https://www.tripzilla.com/butuan-city-travel-guide/15839",
+      "https://benjielayug.com/2024/10/balanghai-shrine-museum-butuan-city-agusan-del-norte.html",
+      "https://benjielayug.com/2024/10/banza-church-ruins-butuan-city-agusan-del-norte.html",
+      "https://benjielayug.com/2024/10/bood-promontory-and-eco-park-butuan-city-agusan-del-norte.html",
+      "https://benjielayug.com/2024/10/balangay-boat-building-site-butuan-city-agusan-del-norte.html",
+      "https://pinasmuna.com/2014/09/national-museum-in-butuan-city.html",
+      "https://www.pinoymountaineer.com/2013/08/mt-mayapay-675-butuan-city-agusan-del.html",
+      "https://mindanews.com/feature/2025/09/butuan-museum-showcases-citys-culinary-heritage/",
+      "https://philstarlife.com/living/703230-butuan-beckons",
+      "https://tribune.net.ph/2025/09/16/destination-butuan-city",
+      "https://mb.com.ph/2024/1/11/kahimunan-festival-kicks-off-friday-in-butuan-city",
+      "https://newsinfo.inquirer.net/1213571/400000-expected-at-mindanaos-smaller-sinulog-version",
+      "https://pia.gov.ph/news/2024/04/05/pasalubong-center-exclusively-sells-products-from-agusan-norte"
+    ]
+  },
+  {
+    "psgc": "160203000",
+    "town": "Cabadbaran",
+    "province": "Agusan del Norte",
+    "thin": false,
+    "lede": "Cabadbaran is the capital of Agusan del Norte, a coastal city on Butuan Bay with Mount Hilong-hilong, the highest peak in Caraga, rising behind it. Travelers come for the mountain, tubing on the Cabadbaran River and a quiet center of old ancestral houses.",
+    "summary": [
+      "Republic Act 8811 moved the provincial capital here from Butuan in 2000, though much of the provincial government still works out of Butuan.",
+      "Mount Hilong-hilong, about 2,012 m, is a multi-day climb with Mamanwa guides; its summit, a Mamanwa prayer ground, was off-limits to hikers until 2014.",
+      "Mount Pongkay, the prayer mountain, is a shorter climb with views of the city, Butuan Bay and the Cabadbaran River.",
+      "The Dagkot Festival on February 2 honors Nuestra Señora de Candelaria, the city's patroness.",
+      "Butuan is about 29 km south, so the city works as a day trip or as a quieter base for the north of the province."
+    ],
+    "why": "Cabadbaran is where the province's mountains come down to the sea, with river tubing, a giant boulder and waterfall inland, and a reef sanctuary off Calibunan. It is also the closest base for the Hilong-hilong climb.",
+    "when": "Early February for the Dagkot Festival. The months outside November to January, the rainiest stretch, are better for the mountain and the river.",
+    "where_to_base": "The city has a few hotels and inland resorts, among them Casa Alburo in an old ancestral house; many visitors simply day-trip from Butuan.",
+    "who": "Hikers, river-tubing groups, heritage-house fans and travelers heading north to Lake Mainit.",
+    "spots": [
+      {
+        "name": "Mount Hilong-hilong",
+        "type": "mountain",
+        "desc": "The highest peak in Caraga, about 2,012 m, on the boundary of Cabadbaran and Remedios T. Romualdez. The traditional climb from Purok 3, Barangay Mahaba takes three days through mossy forest, river crossings and Baranas Falls with Mamanwa guides, and hikers are asked to keep quiet near the sacred summit.",
+        "tip": "Arrange the climb weeks ahead through the city government or local climbing groups, and go only if you have multi-day hiking experience.",
+        "photo_query": "Mount Hilong-hilong Cabadbaran"
+      },
+      {
+        "name": "Mount Pongkay Prayer Mountain",
+        "type": "viewpoint",
+        "desc": "A moderate climb near the city proper, also called Pongkay-Mount Agong-ong, with an altar at the top where climbers stop to pray. The view takes in Butuan Bay, Mount Hilong-hilong and the Cabadbaran River.",
+        "tip": "Start early to beat the heat and bring water for the climb.",
+        "photo_query": "Mount Pongkay Cabadbaran"
+      },
+      {
+        "name": "Cabadbaran River tubing",
+        "type": "river",
+        "desc": "The city's main river has a whitewater tubing course that runs for more than an hour, starting in the foothills of Mount Hilong-hilong.",
+        "tip": "Ask the city tourism office who runs tubing trips, wear a helmet and life vest, and skip it after heavy rain.",
+        "photo_query": "Cabadbaran River tubing"
+      },
+      {
+        "name": "Higanteng Bato",
+        "type": "landmark",
+        "desc": "A giant boulder in Sitio Pirada, Barangay Del Pilar, said to be the biggest in northern Mindanao at about 54 m tall. A small waterfall and a cool stream run at its foot.",
+        "tip": "It is in the hinterland, so go by habal-habal with a local who knows the road.",
+        "photo_query": "Higanteng Bato Cabadbaran"
+      },
+      {
+        "name": "Calibunan Marine Protected Area",
+        "type": "dive site",
+        "desc": "An artificial fish sanctuary off Barangay Calibunan with 76 recorded species of marine life. At about 16 m deep it is used for snorkeling and free diving.",
+        "tip": "Check in with the barangay or the city tourism office before swimming, since it is a protected area.",
+        "photo_query": "Calibunan Marine Protected Area Cabadbaran"
+      },
+      {
+        "name": "Atega Ancestral House",
+        "type": "heritage",
+        "desc": "A large white Spanish-American house built around 1904, linked to Don Andres Atega, the revolutionary leader who gave Cabadbaran its name. It has 36 rooms and old furniture, and the family's descendants still live there.",
+        "tip": "It is not open to the public; view it from the street, or arrange a visit with the family in advance.",
+        "photo_query": "Atega Ancestral House Cabadbaran"
+      },
+      {
+        "name": "Nuestra Señora de Candelaria Parish Church",
+        "type": "church",
+        "desc": "The city's Catholic church, a short walk from the town plaza, is home to the patroness honored at the Dagkot Festival every February 2.",
+        "tip": "Combine it with a walk past the ancestral houses around the town center.",
+        "photo_query": "Candelaria Church Cabadbaran"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Coconut products",
+        "desc": "Coconut palms cover nearly a fifth of Cabadbaran's land, the largest share in the province, and the coconut is the city's official tree.",
+        "where": "The IPAADNI Pasalubong Center in Butuan carries products from the province's towns"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Dagkot Festival",
+        "when": "February 2",
+        "desc": "The city's main fiesta honors Nuestra Señora de Candelaria and the light of the child Jesus, with a week of events that ends in a street dancing parade."
+      },
+      {
+        "name": "Charter Day",
+        "when": "July 28",
+        "desc": "The anniversary of the 2007 law that made Cabadbaran a city."
+      }
+    ],
+    "history": {
+      "heading": "From Tolosa to the capital",
+      "body": "Spanish records first mention a reduction called La Reunion de Cabarbaran in 1867, a Manobo settlement on the coast that was disbanded a few years later. Around 1880 the Jesuit Saturnino Urios founded a new mission on the south bank of the Cabadbaran River and named it Tolosa, and the Spanish approved its petition to become a town on January 31, 1894. After the Americans arrived in 1901, Capt. Andres Atega proposed the name Cabadbaran, honoring the old settlement.\n\nIn 2000 Republic Act 8811 made Cabadbaran the provincial capital in place of Butuan. A 2007 law made it a city; the Supreme Court struck the conversion down twice before finally upholding it on February 15, 2011. The 2024 census counted about 82,300 people.",
+      "source": "https://en.wikipedia.org/wiki/Cabadbaran"
+    },
+    "getting_there": {
+      "intro": "Cabadbaran is on the national highway about 29 km north of Butuan, which has the nearest airport. The city has no seaport or airport of its own.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Butuan",
+          "subtitle": "about 45 minutes to 1 hour",
+          "detail": "Bachelor Express, Davao Metro Shuttle and Surigao Bus run the Butuan to Surigao route through the city, and vans and jeepneys use the City Transport Terminal."
+        },
+        {
+          "icon": "plane",
+          "title": "Fly to Butuan",
+          "subtitle": "then about an hour by road",
+          "detail": "Bancasi Airport has flights from Manila and Cebu; take a tricycle to the Butuan terminal and a northbound bus or van."
+        }
+      ],
+      "footer": "Tricycles move around the center; habal-habal go to the upland barangays and the mountain jump-offs."
+    },
+    "local_tip": "Ask about Hilong-hilong at least a few weeks before your trip. The climb depends on Mamanwa guides and the weather, and local groups can tell you whether the trail is open.",
+    "faq": [
+      {
+        "question": "Is Cabadbaran the capital of Agusan del Norte?",
+        "answer": "Yes. A 2000 law moved the capital from Butuan, although many provincial offices still operate in Butuan."
+      },
+      {
+        "question": "How hard is the Mount Hilong-hilong climb?",
+        "answer": "It is a multi-day climb for experienced hikers, traditionally three days from Barangay Mahaba with Mamanwa guides and several river crossings."
+      },
+      {
+        "question": "What can I do in Cabadbaran in one day?",
+        "answer": "Climb Mount Pongkay in the morning, go river tubing or visit Higanteng Bato in the afternoon, and walk past the ancestral houses near the plaza."
+      },
+      {
+        "question": "When is the Dagkot Festival?",
+        "answer": "On February 2, the feast of Nuestra Señora de Candelaria, at the end of a week of events."
+      }
+    ],
+    "tags": ["Provincial capital", "Mount Hilong-hilong", "River tubing", "Ancestral houses", "Dagkot Festival"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cabadbaran",
+      "https://philstar.com/travel-and-tourism/2015/10/31/1516990/southern-serendipity",
+      "https://www.pinoymountaineer.com/?p=7946",
+      "https://scorpio-sojourn.blogspot.com/2016/08/agog-over-agusan-del-norte-part-2.html",
+      "https://caragaregion1.blogspot.com/2016/12/agusan-del-norte-amazing-adventures.html",
+      "https://www.oocities.org/athens/cyprus/8446/cabadbaran.html"
+    ]
+  },
+  {
+    "psgc": "160204000",
+    "town": "Carmen",
+    "province": "Agusan del Norte",
+    "thin": false,
+    "lede": "Carmen is the westernmost town of Agusan del Norte, a coastal mango town on Butuan Bay at the border with Misamis Oriental. Its shore holds white-sand coves, sea caves and reef sanctuaries, from Bolihon Beach to Punta Diwata.",
+    "summary": [
+      "The village of Kabayawa took the name Carmen, after the Virgin of Mount Carmel, at the suggestion of the Jesuit Saturnino Urios, and became a town in 1949.",
+      "About 500 hectares of the town are planted to mango, and the sweet fruit is sold as far as Cebu, Manila and Butuan.",
+      "Bolihon Beach is a remote white-sand cove with rock formations and coral, reached by habal-habal.",
+      "Barangay Vinapor has the 43 caves of Punta Diwata and a beach where hawksbill turtles nest.",
+      "The Mango Festival runs in the first half of July, starting on the town's July 1 anniversary."
+    ],
+    "why": "Carmen's coast has coves, sea caves and about 15 listed dive sites, plus marine sanctuaries in Gosoon, Cahayagan and Tagcatong. Mango season and the July festival give the town a second reason to visit.",
+    "when": "July for the Mango Festival. Rain is spread through the year and heaviest from November to January, and the access road to Bolihon can turn muddy after rain.",
+    "where_to_base": "Beach resorts in Tagcatong, Vinapor and Bolihon suit a night by the sea; otherwise base in Butuan, about 40 minutes to an hour away by car.",
+    "who": "Snorkelers and divers, beach-goers who do not mind a rough road, and families on a mango-season trip.",
+    "spots": [
+      {
+        "name": "Bolihon Beach",
+        "type": "beach",
+        "desc": "A remote cove of white sand and coral with rock formations, good for swimming, kayaking and snorkeling. Mangrove Bay Resort and Cafe sits on the beach facing the mangroves.",
+        "tip": "The last stretch is by habal-habal on a rough road that can be muddy, so pack light and wear sandals you can get wet.",
+        "photo_query": "Bolihon Beach Carmen Agusan del Norte"
+      },
+      {
+        "name": "Punta Diwata Caves",
+        "type": "cave",
+        "desc": "A headland in Barangay Vinapor with 43 caves and a rock formation shaped like the stern of a ship. The coast here is a nesting site for hawksbill turtles, and pilgrims come during Holy Week.",
+        "tip": "Bring a flashlight for the caves and keep off marked nesting areas on the sand; the Vinapor beach resorts are the easiest access point.",
+        "photo_query": "Punta Diwata Carmen Agusan del Norte"
+      },
+      {
+        "name": "Gosoon Fish Sanctuary",
+        "type": "dive site",
+        "desc": "A marine sanctuary of about 10 hectares set up around 2000, with protected coral, seaweed and reef fish about 100 m from the main road. Mangroves have been planted along the shore.",
+        "tip": "Ask at the barangay before snorkeling and bring your own mask and fins.",
+        "photo_query": "Gosoon Fish Sanctuary Carmen Agusan del Norte"
+      },
+      {
+        "name": "Mount Carmel View Park",
+        "type": "viewpoint",
+        "desc": "A hilltop park in San Isidro, Tagcatong, formerly called Marcos Park, with a statue of Our Lady of Lourdes and a view over the coast. It is used for retreats and gatherings.",
+        "tip": "It is near the highway, so it makes a short stop on the drive between Butuan and Cagayan de Oro.",
+        "photo_query": "Mount Carmel View Park Carmen Agusan del Norte"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Carmen mangoes",
+        "desc": "Mango is Carmen's main crop, and about half of its roughly 500 hectares of orchards are bearing sweet fruit shipped to Cebu, Manila and Butuan.",
+        "where": "The town market in season and the Mango Festival fair in July"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Mango Festival",
+        "when": "July 1 to 16 (confirm the year's schedule)",
+        "desc": "Two weeks around the town's founding anniversary with an agri fair, food processing demonstrations, cultural shows and sports, all built around the mango."
+      }
+    ],
+    "history": {
+      "heading": "Kabayawa becomes Carmen",
+      "body": "The first Christian settlers of Kabayawa village were the family of Fulgencio Loque and Demetria Mamba from Jagna, Bohol, who arrived in the early 1900s. The Jesuit missionary Saturnino Urios suggested renaming the village Carmen, in honor of the image of the Virgin of Mount Carmel.\n\nRepublic Act No. 380, approved on June 15, 1949, separated Carmen's barrios from Nasipit, and the town came into being on July 1, 1949. A new municipal hall opened in 2011 and an integrated bus terminal in 2017, and the 2024 census counted about 23,300 residents.",
+      "source": "https://en.wikipedia.org/wiki/Carmen,_Agusan_del_Norte"
+    },
+    "getting_there": {
+      "intro": "Carmen is on the coastal highway west of Nasipit, between Butuan and Cagayan de Oro.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Butuan or Cagayan de Oro",
+          "subtitle": "about 40 minutes to 1 hour from Butuan",
+          "detail": "Buses to Butuan and Cagayan de Oro use the town's integrated bus terminal, which opened in 2017."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry to Nasipit",
+          "subtitle": "then a short ride west",
+          "detail": "Ships from Cebu and Bohol dock at Nasipit next door; trisikad and jeepneys link Nasipit with the Carmen town proper."
+        }
+      ],
+      "footer": "Trisikad cover the town proper; Bolihon and Vinapor need a habal-habal or a hired vehicle."
+    },
+    "local_tip": "Hire your habal-habal for the round trip to Bolihon and agree on the pickup time, since the cove is remote and return rides are hard to find.",
+    "faq": [
+      {
+        "question": "What is Carmen, Agusan del Norte known for?",
+        "answer": "Sweet mangoes, the July Mango Festival, and a coast of coves, caves and dive sites such as Bolihon Beach and Punta Diwata."
+      },
+      {
+        "question": "How do I get to Bolihon Beach?",
+        "answer": "Ride a habal-habal from the highway. The road is rough and can be muddy, so allow extra time."
+      },
+      {
+        "question": "Is there diving or snorkeling in Carmen?",
+        "answer": "Yes. The provincial listing names about 15 dive sites, including the Punta Diwata reefs, and there are sanctuaries in Gosoon, Cahayagan and Tagcatong."
+      },
+      {
+        "question": "Is Carmen good for families?",
+        "answer": "Yes for beach days at the resorts. The caves and the remote coves suit older kids better."
+      }
+    ],
+    "tags": ["Beaches", "Snorkeling", "Caves", "Mangoes", "Sea turtles"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carmen,_Agusan_del_Norte",
+      "https://triptheislands.com/?p=10935",
+      "https://caragaregion1.blogspot.com/2016/12/agusan-del-norte-amazing-adventures.html",
+      "https://tribune.net.ph/2025/09/16/destination-butuan-city"
+    ]
+  },
+  {
+    "psgc": "160205000",
+    "town": "Jabonga",
+    "province": "Agusan del Norte",
+    "thin": false,
+    "lede": "Jabonga is a lakeshore town on the Agusan del Norte side of Lake Mainit, the deepest lake in the Philippines, with small waterfalls in its hills and a parish founded in 1622. Come for the lake, its goby fish and a quiet loop of falls and caves off the road to Surigao.",
+    "summary": [
+      "Jabonga and Kitcharao are the two Agusan del Norte towns on Lake Mainit, the country's fourth largest lake and its deepest at 223 m.",
+      "The Kalinawan River, the lake's main outlet, flows through Jabonga, Santiago and Tubay on its way to Butuan Bay.",
+      "Pijanga, a goby, makes up most of the lake's catch, though researchers have recorded a steep drop in recent years.",
+      "The Sumayajaw Festival marks the August 15 fiesta of Our Lady of the Assumption.",
+      "The town is about 60 km north of Butuan, off the Butuan to Surigao highway."
+    ],
+    "why": "Jabonga puts you on Lake Mainit at water level, with paddling and a lakeside resort near the town proper. Small falls and an easy cave are a short ride away.",
+    "when": "Mid-August for the Sumayajaw Festival and September for the Baoto paddling race. Rain is heaviest from November to January.",
+    "where_to_base": "Lodging in town is limited, so most visitors base in Cabadbaran or Butuan to the south, or Surigao City to the north.",
+    "who": "Road-trippers on the Butuan to Surigao route, paddlers, and anyone curious about Lake Mainit.",
+    "spots": [
+      {
+        "name": "Lake Mainit",
+        "type": "lake",
+        "desc": "A deep lake shared with Surigao del Norte, the fourth largest in the country and the deepest at 223 m. Fishers work it from small boats with the laya cast net, and the Baoto Festival races native wooden canoes on its water.",
+        "tip": "Ask at the lakeside resort near the poblacion or in a lakeshore barangay about hiring a boat, and stay off the water when the wind picks up.",
+        "photo_query": "Lake Mainit Jabonga"
+      },
+      {
+        "name": "Our Lady of the Assumption Parish Church",
+        "type": "church",
+        "desc": "Jabonga's parish church faces the plaza near the municipal hall, and Catholic directories date the parish to 1622. Its patroness is honored every August 15.",
+        "tip": "Stop here before or after a lake trip; the plaza in front is the center of the town proper.",
+        "photo_query": "Our Lady of the Assumption Church Jabonga"
+      },
+      {
+        "name": "Lambingan Falls",
+        "type": "waterfall",
+        "desc": "A waterfall about 5 m high in Barangay San Jose, promoted locally as a spot for couples. Mornings are quietest, and weekends bring more visitors.",
+        "tip": "Wear water shoes for the slippery rocks and go on a weekday if you can.",
+        "photo_query": "Lambingan Falls Jabonga"
+      },
+      {
+        "name": "Mayugda Falls",
+        "type": "waterfall",
+        "desc": "A small three-tiered cascade, about 2 m high, right along the road in Purok 1, Poblacion. It is a quick roadside stop rather than a destination.",
+        "tip": "Ask in the poblacion for directions; it is only a few minutes from the town proper.",
+        "photo_query": "Mayugda Falls Jabonga"
+      },
+      {
+        "name": "Libas Cave",
+        "type": "cave",
+        "desc": "A dry cave in Barangay Libas with stalactites and stalagmites, about 1 km off the national highway. It suits beginners, with bats, crabs and spiders inside.",
+        "tip": "Bring a headlamp and go with a barangay guide.",
+        "photo_query": "Libas Cave Jabonga"
+      },
+      {
+        "name": "Top Ridge Trekking and Camping Site",
+        "type": "viewpoint",
+        "desc": "A ridge used for trekking and camping, with views of Lake Mainit and, on clear days, Camiguin Island. The Dinarawan Trail, a five-hour trek past two waterfalls, is also in Jabonga.",
+        "tip": "Ask at the municipal hall for a guide and camp only with permission.",
+        "photo_query": "Jabonga Lake Mainit view"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pijanga",
+        "desc": "A small goby that makes up most of Lake Mainit's catch, eaten fresh or dried. Researchers have recorded a sharp drop in the catch since 2016.",
+        "where": "Lakeshore barangays and roadside stalls along the highway"
+      },
+      {
+        "name": "Kasili",
+        "desc": "Freshwater eel, one of the fish Lake Mainit is known for alongside pijanga and haluan, the striped snakehead."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Sumayajaw Festival",
+        "when": "August 15",
+        "desc": "The town fiesta of Our Lady of the Assumption, with dance performances by barangay contingents as a thanksgiving."
+      },
+      {
+        "name": "Baoto Festival",
+        "when": "Third week of September (confirm the year's date)",
+        "desc": "A regional race for native wooden baroto canoes on Lake Mainit, led by a 30 km paddling marathon, with trekking, caving and other side events."
+      }
+    ],
+    "history": {
+      "heading": "An old parish on the lake road",
+      "body": "Jabonga's parish of Our Lady of the Assumption traces its founding to 1622. The town once took in the land that is now Kitcharao, which stayed a barrio of Jabonga until it became a municipality in 1963, and people leaving Jabonga in 1898 founded the settlement that grew into Santiago.\n\nThe 1903 census counted 1,450 people in Jabonga; the 2024 census counted about 25,900 in 15 barangays. The 24.9 MW Lake Mainit Hydro Power Plant in Jabonga was inaugurated in 2023.",
+      "source": "https://en.wikipedia.org/wiki/Jabonga"
+    },
+    "getting_there": {
+      "intro": "Jabonga is about 60 km north of Butuan, just off the Butuan to Surigao highway.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Butuan",
+          "subtitle": "about 1.5 hours",
+          "detail": "Bachelor Express, Davao Metro Shuttle and Surigao Bus run the Butuan to Surigao route; get off at the Bangonay terminal and take a motorcycle to the town center."
+        },
+        {
+          "icon": "car",
+          "title": "By van or multicab",
+          "subtitle": "from Butuan or Surigao City",
+          "detail": "Vans, jeeps and multicabs serve Surigao City and Butuan from the Jabonga Integrated Land Transport Terminal."
+        }
+      ],
+      "footer": "Motorcycles and tricycles cover the poblacion and the lakeshore barangays."
+    },
+    "local_tip": "Combine Jabonga and Kitcharao in one trip up the highway: the lake looks its best from the Kitcharao roadside, and dried pijanga is sold at stalls in Barangay San Roque.",
+    "faq": [
+      {
+        "question": "Which towns are on Lake Mainit?",
+        "answer": "Jabonga and Kitcharao in Agusan del Norte, and Mainit and Alegria in Surigao del Norte."
+      },
+      {
+        "question": "Why is it called Lake Mainit?",
+        "answer": "Mainit is the Visayan word for hot, and local accounts link the name to hot springs that feed the lake."
+      },
+      {
+        "question": "When is the Sumayajaw Festival?",
+        "answer": "On August 15, the fiesta of Our Lady of the Assumption."
+      },
+      {
+        "question": "Where can I stay near Jabonga?",
+        "answer": "Lodging in town is limited. Cabadbaran and Butuan to the south and Surigao City to the north have more choice."
+      }
+    ],
+    "tags": ["Lake Mainit", "Waterfalls", "Caves", "Pijanga", "Baoto Festival"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jabonga",
+      "https://en.wikipedia.org/wiki/Lake_Mainit",
+      "https://aroundmindanao.blogspot.com/2019/03/tour-around-jabonga-municipality.html",
+      "https://gcatholic.org/churches/asia-east/63885",
+      "https://www.parishph.com/2022/07/our-lady-of-assumption-jabonga-agusan.html",
+      "https://caragaregion1.blogspot.com/2016/12/agusan-del-norte-amazing-adventures.html",
+      "https://mindanews.com/special-reports/2025/12/special-report-decline-of-lake-mainits-popular-pijanga-linked-to-overfishing-illegal-harvests/",
+      "https://www.realjourneytravels.com/places/lambingan-falls/",
+      "https://scorpio-sojourn.blogspot.com/2016/08/agog-over-agusan-del-norte-part-2.html"
+    ]
+  },
+  {
+    "psgc": "160206000",
+    "town": "Kitcharao",
+    "province": "Agusan del Norte",
+    "thin": true,
+    "lede": "Kitcharao is a lakeshore town on the Butuan to Surigao highway, where the road runs beside Lake Mainit. Most travelers stop for the lake view and the dried fish stalls rather than stay the night.",
+    "summary": [
+      "Kitcharao was a barrio of Jabonga until Republic Act No. 3842 made it a town on June 22, 1963.",
+      "Travel writers say Lake Mainit looks its best from the highway here.",
+      "Roadside stalls in Barangay San Roque sell dried pijanga, the lake's goby.",
+      "Arimbungog Falls in Sitio Zapanta, Barangay Bangayan, is being developed with the Mamanwa and Manobo communities who live there.",
+      "There is little lodging; Surigao City, Cabadbaran and Butuan are the usual bases."
+    ],
+    "why": "Travelers pull over in Kitcharao for wide roadside views of Lake Mainit and a pack of its dried fish, with no detour from the highway. Falls in the hills are slowly opening to visitors.",
+    "when": "Any clear morning suits the lake view; rain peaks from November to January.",
+    "where_to_base": "Stay in Surigao City to the north or in Cabadbaran or Butuan to the south, and stop in Kitcharao on the drive between them.",
+    "who": "Road-trippers between Butuan and Surigao and travelers who like a quiet lake stop.",
+    "spots": [
+      {
+        "name": "Lake Mainit roadside viewpoints",
+        "type": "viewpoint",
+        "desc": "The Maharlika Highway follows the lakeshore through Kitcharao, and travel writers single out this stretch for its views across the water to the mountains. A viewing deck on a hill above the town also looks over the lake.",
+        "tip": "Pull over only where the shoulder is wide, and wear proper shoes if you walk up to the viewing deck, since the path is uneven.",
+        "photo_query": "Lake Mainit Kitcharao"
+      },
+      {
+        "name": "San Roque dried fish stalls",
+        "type": "market",
+        "desc": "Small stalls along the highway in Barangay San Roque sell dried pijanga from the lake, with vendors calling out to passing motorists to buy a piece of the lake.",
+        "tip": "Bring small bills and buy a pack as pasalubong on your way through.",
+        "photo_query": "dried pijanga Kitcharao"
+      },
+      {
+        "name": "Arimbungog Falls",
+        "type": "waterfall",
+        "desc": "A newly promoted waterfall in Sitio Zapanta, Barangay Bangayan, that the Mamanwa and Manobo residents are developing for responsible tourism, led by their barangay IP representative. The provincial governor visited in 2024 to look at ways to develop it.",
+        "tip": "Ask at the municipal hall whether it is open to visitors and arrange a local guide before going.",
+        "photo_query": "Arimbungog Falls Kitcharao"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Dried pijanga",
+        "desc": "Sun-dried goby from Lake Mainit, the lake's main catch.",
+        "where": "Roadside stalls in Barangay San Roque"
+      },
+      {
+        "name": "Igi",
+        "desc": "A freshwater shell gathered along the lakeshore and eaten boiled.",
+        "where": "Lakeshore barangays such as the Sogod, Usa-Usa and Tabunan beachfront"
+      }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "A barrio of Jabonga becomes a town",
+      "body": "Kitcharao grew as a barrio of Jabonga beside Lake Mainit. A resolution led by Jabonga Vice Mayor Francisco M. Tuozo asked Congress to make it a town, and Republic Act No. 3842, sponsored by Congressman Guillermo R. Sánchez, created the municipality on June 22, 1963.\n\nGovernor Democrito Plaza inducted the first municipal officials on August 29, 1963. Barangays Crossing and Songkoy were created in 2005, bringing the total to 11, and the 2024 census counted about 22,700 residents.",
+      "source": "https://en.wikipedia.org/wiki/Kitcharao"
+    },
+    "getting_there": {
+      "intro": "Kitcharao is on the Butuan to Surigao highway, about 1.5 to 2 hours by road from Butuan and its airport.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Butuan",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Surigao-bound buses and vans pass through, and the Kitcharao Land Transport Terminal serves multicabs, buses, vans and jeepneys to Butuan and Surigao."
+        }
+      ],
+      "footer": "Tricycles and habal-habal reach the lakeshore and upland barangays."
+    },
+    "local_tip": "Stop at the San Roque stalls on the way north and keep a pack of dried pijanga for the rest of the trip; they are right on the highway, so there is no detour.",
+    "faq": [
+      {
+        "question": "Where is the best view of Lake Mainit?",
+        "answer": "Travel writers point to the highway stretch through Kitcharao, and there is a viewing deck on a hill above the town."
+      },
+      {
+        "question": "What can I buy in Kitcharao?",
+        "answer": "Dried pijanga from the roadside stalls in Barangay San Roque."
+      },
+      {
+        "question": "Can I visit Arimbungog Falls?",
+        "answer": "It is still being developed with the local Mamanwa and Manobo communities, so ask at the municipal hall before going."
+      },
+      {
+        "question": "How long does it take from Butuan?",
+        "answer": "About 1.5 to 2 hours by bus or van on the Surigao route."
+      }
+    ],
+    "tags": ["Lake Mainit", "Dried fish", "Road trip", "Waterfalls"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kitcharao",
+      "https://scorpio-sojourn.blogspot.com/2016/08/agog-over-agusan-del-norte-part-2.html",
+      "https://mindanews.com/special-reports/2025/12/special-report-decline-of-lake-mainits-popular-pijanga-linked-to-overfishing-illegal-harvests/",
+      "https://ditosapilipinas.com/mindanao/news/article/01/15/2024/arimbungog-falls-agusan-del-norte-tourist-gem/350",
+      "https://evendo.com/locations/philippines/caraga/attraction/kitcharao-viewing-deck",
+      "https://caragaregion1.blogspot.com/2016/12/agusan-del-norte-amazing-adventures.html"
+    ]
+  },
+  {
+    "psgc": "160207000",
+    "town": "Las Nieves",
+    "province": "Agusan del Norte",
+    "thin": true,
+    "lede": "Las Nieves is a quiet, landlocked farming town on the Agusan River south of Butuan, founded as a Jesuit mission village in 1877. Few visitors come; those who do look for its small waterfalls and river country or its August fiesta.",
+    "summary": [
+      "The town began as one of five river villages that the Jesuit Saturnino Urios reported founding in April 1877, on land once called Pinana-an, a hunting ground.",
+      "It is named after Nuestra Señora de las Nieves, Our Lady of the Snows, whose fiesta falls on August 5.",
+      "Las Nieves became a separate municipality on June 25, 1963, split from Esperanza.",
+      "Marang is the town fruit, and the Lubi-Lubi Festival honors the coconut.",
+      "It is about 35 km from Butuan, the nearest base."
+    ],
+    "why": "Las Nieves shows the river country behind Butuan, with small falls and cliffs that see few outsiders. It suits travelers who want a slow day away from the coast.",
+    "when": "August 5 for the fiesta, or late June for the Lubi-Lubi Festival around the town's anniversary. Rain is heaviest from November to January, so visit the falls in drier weather.",
+    "where_to_base": "Base in Butuan, about 35 km away, which has the nearest choice of hotels.",
+    "who": "Unhurried travelers, history fans tracing the Urios missions, and hikers who can arrange their own local guide.",
+    "spots": [
+      {
+        "name": "Ibuan Falls",
+        "type": "waterfall",
+        "desc": "A waterfall about 19 ft high, 150 m from the center of Barangay Ibuan, used for swimming and short treks.",
+        "tip": "Check in at the barangay hall first and bring a local along.",
+        "photo_query": "Ibuan Falls Las Nieves Agusan del Norte"
+      },
+      {
+        "name": "Kamatayan Cliff",
+        "type": "viewpoint",
+        "desc": "A ravine about 2 km long above the Ohot River, listed by the province for bird watching, hiking and rappelling.",
+        "tip": "Go only with a local guide, and with proper gear if you plan to rappel.",
+        "photo_query": "Kamatayan Cliff Las Nieves"
+      },
+      {
+        "name": "Puting Tubig",
+        "type": "spring",
+        "desc": "A cold spring in Barangay Maningalao, whose name means white water, that supplies homes and irrigates rice fields.",
+        "tip": "Treat it as a community water source: no soap and no litter.",
+        "photo_query": "Puting Tubig spring Las Nieves"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Marang",
+        "desc": "A soft, sweet, aromatic fruit that Las Nieves adopted as its official town fruit.",
+        "where": "Local markets in season"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Fiesta of Nuestra Señora de las Nieves",
+        "when": "August 5",
+        "desc": "The town's patronal feast, honoring Our Lady of the Snows."
+      },
+      {
+        "name": "Lubi-Lubi Festival",
+        "when": "Around June 25, the town's founding anniversary",
+        "desc": "Started in 2004 as a tribute to the coconut, the 'tree of life' and one of the town's main crops."
+      }
+    ],
+    "history": {
+      "heading": "A mission village on the Agusan",
+      "body": "In February 1877 the Jesuit Saturnino Urios and his companions traveled up the Agusan River, and in April he reported founding five riverside villages, among them Las Nieves. The place had been called Pinana-an, a hunting ground in the language of its early inhabitants, the Manobo, and traders from Butuan were the first outsiders to arrive.\n\nIn 1943 the town hosted the headquarters of the 110th and 113th Infantry Divisions during the battle at Walao in Loreto. A law creating the municipality passed in 1962, and Executive Order No. 42 formally separated it from Esperanza on June 25, 1963. The 2024 census counted about 32,400 people in 20 barangays.",
+      "source": "https://en.wikipedia.org/wiki/Las_Nieves,_Agusan_del_Norte"
+    },
+    "getting_there": {
+      "intro": "Las Nieves is inland, about 35 km from Butuan, which has the nearest airport and bus terminal.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By road from Butuan",
+          "subtitle": "about 1 hour",
+          "detail": "Ask at the Butuan terminals for rides to Las Nieves, or hire a car or habal-habal for the day."
+        }
+      ],
+      "footer": "Habal-habal are the practical way to reach the barangays and falls."
+    },
+    "local_tip": "Line up a guide through the barangay hall before heading to the falls or the cliff; the sites are rarely visited and trails are not marked.",
+    "faq": [
+      {
+        "question": "What is Las Nieves known for?",
+        "answer": "Its history as an 1877 Jesuit mission village on the Agusan River, its August 5 fiesta, and quiet falls in the barangays."
+      },
+      {
+        "question": "How far is Las Nieves from Butuan?",
+        "answer": "About 35 km, roughly an hour by road."
+      },
+      {
+        "question": "Is Las Nieves worth a visit?",
+        "answer": "For a slow day of falls and river country, yes. If time is short, the Butuan sites come first."
+      }
+    ],
+    "tags": ["Agusan River", "Waterfalls", "Mission history", "Farm town"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Las_Nieves,_Agusan_del_Norte",
+      "https://www.oocities.org/athens/cyprus/8446/lasnieves.html",
+      "https://caragaregion1.blogspot.com/2016/12/agusan-del-norte-amazing-adventures.html"
+    ]
+  },
+  {
+    "psgc": "160208000",
+    "town": "Magallanes",
+    "province": "Agusan del Norte",
+    "thin": false,
+    "lede": "Magallanes is a small delta town at the mouth of the Agusan River, downriver from Butuan and named after Ferdinand Magellan. Its shrine and an 1872 marker commemorate a Mass held during the 1521 expedition, and a centuries-old bitaug tree stands in a coastal barangay.",
+    "summary": [
+      "Much of the town lies about two feet below sea level in the Agusan delta, and the town center is protected by dikes.",
+      "A shrine near the municipal hall and an 1872 Spanish marker commemorate a Mass held on April 8, 1521, which the town calls the first in Mindanao.",
+      "Local tradition long placed the first Mass in the Philippines here, but the National Historical Commission recognizes Limasawa in Southern Leyte as the official site.",
+      "A bitaug tree in Barangay Caloc-an was declared a centennial tree in 1998 and is often said to be about 500 years old.",
+      "The boat ride down the Agusan River from Butuan takes about 45 minutes."
+    ],
+    "why": "Magallanes is the place to see the Agusan River meet Butuan Bay and to weigh the old Magellan stories for yourself. The river trip from Butuan makes it an easy half-day outing.",
+    "when": "October for the fiesta of Nuestra Señora del Rosario on the third Saturday and the Lisagan Festival the next day. Rain peaks from November to January, and the town lies outside the usual typhoon belt.",
+    "where_to_base": "Stay in Butuan and visit on a half day, by boat on the river or by van on the road.",
+    "who": "History buffs, travelers interested in the first Mass debate, and anyone who enjoys a river trip.",
+    "spots": [
+      {
+        "name": "Magellan Shrine",
+        "type": "landmark",
+        "desc": "The shrine near the Municipal Hall in the Poblacion marks the place the town associates with a Mass held by the Magellan expedition on April 8, 1521. The local claim rests on a marker set up in 1872 under the Spanish district governor Jose Maria Carvallo at the mouth of the Agusan River.",
+        "tip": "Ask a pedicab or motorcab driver for the shrine by the municipal hall; it is a short ride from the town center.",
+        "photo_query": "Magellan Shrine Magallanes Agusan del Norte"
+      },
+      {
+        "name": "Bitaug Centennial Tree",
+        "type": "landmark",
+        "desc": "A giant bitaug tree in Barangay Caloc-an, declared a Philippine centennial tree in 1998 and commonly described as more than 500 years old. A 2008 report put its trunk at about 290 cm across.",
+        "tip": "Caloc-an is at the coastal end of the road from the Poblacion; look, take photos, but do not climb or carve the trunk.",
+        "photo_query": "Bitaug centennial tree Magallanes Agusan del Norte"
+      },
+      {
+        "name": "Agusan River mouth",
+        "type": "river",
+        "desc": "The Agusan, the widest and most navigable river in Mindanao, reaches Butuan Bay at Magallanes, where the Baug River joins it and the town center sits behind dikes in the delta. The boat trip from Butuan follows the river for about 45 minutes.",
+        "tip": "Ask along the Butuan riverbank for boats to Magallanes and confirm the last return trip before you go.",
+        "photo_query": "Agusan River Magallanes"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Bunta'a",
+        "desc": "Crabs stuffed with grated young coconut and crab fat, tied with lemongrass and simmered in coconut milk, a heritage dish of the Butuan area.",
+        "where": "Restaurants serving Butuanon food in Butuan, such as Natad ni Olympia"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Fiesta of Nuestra Señora del Rosario",
+        "when": "Third Saturday of October",
+        "desc": "A thanksgiving Mass and parades for the town's patroness; the parish does not allow discos or live bands the night before."
+      },
+      {
+        "name": "Lisagan Festival",
+        "when": "The Sunday after the October fiesta",
+        "desc": "Street dancing and a fluvial procession on the Agusan and Baug rivers."
+      }
+    ],
+    "history": {
+      "heading": "Baug, Magellan and the river mouth",
+      "body": "The town was long known as Baug, after the river that meets the Agusan here, and it was part of Butuan; in 1865 the Spanish governor of Surigao moved the town center from Banza to Baug. It later took the name Magallanes, the Spanish form of Magellan's surname. In 1872 District Governor Jose Maria Carvallo set up a marker at the river mouth recalling a Mass of April 8, 1521.\n\nThe marker fed a long belief that the first Mass in the Philippines was held here. Government historians reviewed the question in 1980, 1995 and 2008, and in 2020 the National Historical Commission again concluded that the Easter Mass of 1521 was held on Limasawa, in Southern Leyte. Magallanes became a separate municipality on June 21, 1969, under Republic Act 5660, and counted about 22,800 people in 2024.",
+      "source": "https://en.wikipedia.org/wiki/Magallanes,_Agusan_del_Norte"
+    },
+    "getting_there": {
+      "intro": "Magallanes sits at the mouth of the Agusan River, a short trip from Butuan by boat or by road.",
+      "methods": [
+        {
+          "icon": "boat",
+          "title": "By boat down the Agusan River",
+          "subtitle": "about 45 minutes",
+          "detail": "Boats from Butuan follow the river down to Magallanes."
+        },
+        {
+          "icon": "car",
+          "title": "By van from Butuan",
+          "subtitle": "a short ride",
+          "detail": "V-hire passenger vans run between Butuan and Magallanes."
+        }
+      ],
+      "footer": "Motorcabs and pedicabs cover the town."
+    },
+    "local_tip": "Go one way by boat and come back by van, so you see both the river and the delta road in one trip.",
+    "faq": [
+      {
+        "question": "Was the first Mass held in Magallanes?",
+        "answer": "Local tradition and an 1872 marker point to a Mass here on April 8, 1521. The National Historical Commission recognizes Limasawa, Southern Leyte, as the site of the first Easter Mass on March 31, 1521."
+      },
+      {
+        "question": "How do I get to Magallanes from Butuan?",
+        "answer": "Take a boat down the Agusan River, about 45 minutes, or a V-hire van by road."
+      },
+      {
+        "question": "What is the Lisagan Festival?",
+        "answer": "A street dancing festival with a fluvial procession on the Agusan and Baug rivers, held the Sunday after the October fiesta."
+      },
+      {
+        "question": "Is the bitaug tree really 500 years old?",
+        "answer": "That is the commonly cited estimate, not a measured age. The tree was declared a centennial tree in 1998 and stands in Barangay Caloc-an."
+      }
+    ],
+    "tags": ["Magellan", "First Mass debate", "Agusan River", "Centennial tree", "Lisagan Festival"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Magallanes,_Agusan_del_Norte",
+      "https://tournowcenter.blogspot.com/2014/12/magallanes-agusan-del-norte-philippines.html",
+      "https://en.wikipedia.org/wiki/First_Mass_in_the_Philippines",
+      "https://caragaregion1.blogspot.com/2016/12/agusan-del-norte-amazing-adventures.html",
+      "https://bookofpinoy.blogspot.com/2008/02/oldest-tree-in-philippines.html",
+      "https://benjielayug.com/2024/10/banza-church-ruins-butuan-city-agusan-del-norte.html"
+    ]
+  },
+  {
+    "psgc": "160209000",
+    "town": "Nasipit",
+    "province": "Agusan del Norte",
+    "thin": false,
+    "lede": "Nasipit is the port town of Agusan del Norte, about 24 km west of Butuan on Butuan Bay, where ships from Cebu and Bohol dock. Beyond the pier it has beach resorts, a boardwalk that remembers a World War II submarine, and a limestone canyon hike.",
+    "summary": [
+      "The Port of Nasipit is the province's main seaport, with ships to Manila, Cebu, Bohol and Cagayan de Oro.",
+      "On November 15, 1943, the US submarine Narwhal docked here to unload supplies and took 32 evacuees to Darwin, Australia; a boardwalk landmark near the port is named after it.",
+      "Barangay Amontay has a beach resort with water sports and the canyon trail to Kasunugan Peak.",
+      "The town fiesta for St. Michael the Archangel is on September 29.",
+      "Jeepneys, vans and buses reach Butuan in about 45 minutes."
+    ],
+    "why": "Many travelers reach the province by sea through Nasipit, and it rewards a half day or a night with an ochre-sand beach and a short canyon hike. The Narwhal boardwalk gives a glimpse of the town's wartime past.",
+    "when": "Late September for the St. Michael fiesta. Ferries to Cebu and Bohol sail only on certain days of the week, so plan around the schedule.",
+    "where_to_base": "Beach resorts in Amontay suit a night by the sea; for more choice, stay in Butuan and come out for the day.",
+    "who": "Ferry travelers, beach-goers, short-hike fans and World War II history buffs.",
+    "spots": [
+      {
+        "name": "USS Narwhal Landmark",
+        "type": "landmark",
+        "desc": "A long boardwalk and gazebo in Barangay Camagong near the international port, built by the Nasipit Tourism Council on the spot once known as Lovers Lane and named after the US submarine that docked here in 1943. The council plants mangrove seedlings around it.",
+        "tip": "It is a short tricycle ride from the port, so it fills the wait before an evening ferry.",
+        "photo_query": "USS Narwhal Landmark Nasipit"
+      },
+      {
+        "name": "Amontay Beach",
+        "type": "resort area",
+        "desc": "Beach resorts on the ochre-colored sand of Barangay Amontay face Butuan Bay, and the main resort offers kayaks, banana boats, jet skis and wakeboarding.",
+        "tip": "Call ahead to check which water sports are running, and go on a weekday for a quieter beach.",
+        "photo_query": "Amontay Beach Nasipit"
+      },
+      {
+        "name": "Kasunugan Peak",
+        "type": "mountain",
+        "desc": "A hill of a little over 340 m in the Amontay range, reached by about an hour of river trekking past small falls, then a climb and a descent through a limestone canyon with a ladder down one narrow ledge. The summit looks over the northern Mindanao coast, Nasipit and Mount Mayapay.",
+        "tip": "The trail is overgrown and hard to follow, so go only with a Nasipit-based guide.",
+        "photo_query": "Kasunugan Peak Nasipit"
+      },
+      {
+        "name": "St. Michael the Archangel Parish Church",
+        "type": "church",
+        "desc": "The parish church in the town center, reportedly built in the 1960s by Dutch MSC priests, is the focus of the September 29 fiesta.",
+        "tip": "Visit on the way to or from the port; it sits in the town proper.",
+        "photo_query": "St. Michael the Archangel Parish Nasipit"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Nangka",
+        "desc": "Jackfruit is Nasipit's official town fruit, eaten ripe as a sweet snack or cooked young as a vegetable."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Fiesta of St. Michael the Archangel",
+        "when": "September 29",
+        "desc": "The town fiesta, with a thanksgiving Mass and a parade."
+      }
+    ],
+    "history": {
+      "heading": "A port town and a wartime landing",
+      "body": "Nasipit was a barrio of Butuan until it became a separate town in 1929. Tradition says the name came from a misunderstanding on the shore, when a native asked about the place answered 'na-sipit', bitten by a crab; others link it to the claw-like curve of the coast. Governor Teofisto Guingona Sr. proposed renaming it Aurora, but residents kept the old name.\n\nOn November 15, 1943, the US submarine Narwhal docked at Nasipit to unload supplies and took on 32 evacuees, among them women and children, for Darwin, Australia. After the war the Nasipit Lumber Company of Fernandez Hermanos began operations in 1946, and in 1949 four barrios were split off to form Carmen. The 2024 census counted about 46,400 people.",
+      "source": "https://en.wikipedia.org/wiki/Nasipit"
+    },
+    "getting_there": {
+      "intro": "Nasipit is about 24 km west of Butuan on the highway to Cagayan de Oro, and its port is the main sea gateway of the province.",
+      "methods": [
+        {
+          "icon": "ferry",
+          "title": "By ferry from Cebu or Bohol",
+          "subtitle": "overnight from Cebu, about 5 to 7 hours from Jagna",
+          "detail": "Cokaliong and Starlite sail from Cebu, and Lite Ferries runs between Jagna in Bohol and Nasipit on set days; confirm current schedules with the lines."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney, van or bus from Butuan",
+          "subtitle": "about 45 minutes",
+          "detail": "Rides leave Butuan along the western highway; buses from Cagayan de Oro take about 4 to 5 hours."
+        },
+        {
+          "icon": "plane",
+          "title": "Fly to Butuan",
+          "subtitle": "then about 45 minutes by road",
+          "detail": "Bancasi Airport in Butuan has flights from Manila and Cebu."
+        }
+      ],
+      "footer": "Tricycles are the usual way around town and to the port."
+    },
+    "local_tip": "If your ferry leaves at night, spend the afternoon at the Narwhal boardwalk or an Amontay beach resort instead of waiting at the terminal.",
+    "faq": [
+      {
+        "question": "What ferries go to Nasipit?",
+        "answer": "Overnight ships from Cebu and Lite Ferries from Jagna, Bohol, on set days of the week. Routes to Manila and Cagayan de Oro have also called here, so check current schedules before travel."
+      },
+      {
+        "question": "How far is Nasipit from Butuan?",
+        "answer": "About 24 km, or roughly 45 minutes by jeepney, van or bus."
+      },
+      {
+        "question": "Are there beaches in Nasipit?",
+        "answer": "Yes. Barangay Amontay has beach resorts on ochre-colored sand with water sports."
+      },
+      {
+        "question": "What is the USS Narwhal Landmark?",
+        "answer": "A boardwalk and gazebo near the port named after the US submarine that docked at Nasipit in November 1943 with supplies and left with evacuees."
+      }
+    ],
+    "tags": ["Port town", "Beaches", "WWII history", "Hiking", "Butuan Bay"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nasipit",
+      "https://en.wikipedia.org/wiki/USS_Narwhal_(SS-167)",
+      "https://fancyjaycee.blogspot.com/2017/03/uss-narwhal-landmark-3-in-1-project-of.html",
+      "https://scorpio-sojourn.blogspot.com/2016/08/agog-over-agusan-del-norte-part-2.html",
+      "https://www.pinoymountaineer.com/?p=8254",
+      "https://caragaregion1.blogspot.com/2016/12/agusan-del-norte-amazing-adventures.html",
+      "https://www.oocities.org/athens/cyprus/8446/nasipit.html",
+      "https://bustickets.ph/?p=2510",
+      "https://bustickets.ph/cokaliong-cebu-to-nasipit-ferry/",
+      "https://12go.asia/travel/Cebu_Starlite_Ferries/Nasipit_Seaport"
+    ]
+  },
+  {
+    "psgc": "160210000",
+    "town": "Santiago",
+    "province": "Agusan del Norte",
+    "thin": true,
+    "lede": "Santiago is an upland town on the national highway north of Cabadbaran, below the rock peak of Mount Mabaho. Its draws are a hot and cold spring in Barangay La Paz and a canoe-and-trek trip to a waterfall, best done as a side trip from Cabadbaran.",
+    "summary": [
+      "People leaving Jabonga settled here in 1898; after floods on the Aciga River in 1924 and 1936 the community moved to Sitio Paypay, now the town center.",
+      "Paypay was renamed Santiago, after Saint James, in 1959 and became a town under Republic Act 5242 in 1969.",
+      "Mapaso Hot and Cold Spring in Barangay La Paz is about 10 to 20 minutes by car from Cabadbaran.",
+      "Mount Mabaho, called Panlabaw by the Manobo and Mamanwa, is a near-vertical rock peak for experienced climbers only.",
+      "Lodging is limited, so Cabadbaran or Butuan make better bases."
+    ],
+    "why": "Santiago offers a soak in a hot and cold spring and a canoe ride to a waterfall, well off the usual tourist trail. It is a short hop from Cabadbaran.",
+    "when": "Rain is heaviest from November to January, so go in drier weather for the river and the falls.",
+    "where_to_base": "Cabadbaran, 10 to 20 minutes from the spring by car, has the nearest hotels; Butuan is about 47 km away.",
+    "who": "Travelers who like springs and river trips, and serious climbers eyeing Mount Mabaho.",
+    "spots": [
+      {
+        "name": "Mapaso Hot and Cold Spring",
+        "type": "spring",
+        "desc": "A geothermal spring in Barangay La Paz with both warm and cool water, named in a House bill that sought to make it a priority tourism site.",
+        "tip": "Drive or hire a habal-habal from Cabadbaran, 10 to 20 minutes away, and ask locally about the state of the pools before going.",
+        "photo_query": "Mapaso Hot Spring Santiago Agusan del Norte"
+      },
+      {
+        "name": "Giniringan Falls",
+        "type": "waterfall",
+        "desc": "Also called Bikangkang Falls, a waterfall reached by about 20 minutes of canoe ride and trek from Barangay La Paz, with boulders and a swimming area in thick vegetation. One provincial listing gives its height as about 10.5 m.",
+        "tip": "Arrange the canoe and a guide in La Paz, and save the trip for a dry day.",
+        "photo_query": "Giniringan Falls Santiago Agusan del Norte"
+      },
+      {
+        "name": "Mount Mabaho",
+        "type": "mountain",
+        "desc": "A steep rock peak with near-vertical faces, listed as the second highest in Caraga and reported as a Philippine Eagle nesting area. The Manobo and Mamanwa call it Panlabaw.",
+        "tip": "It needs technical gear and skills and is not a trekking peak, so admire it from the lowlands unless you are an experienced climber with local guides.",
+        "photo_query": "Mount Mabaho Agusan del Norte"
+      },
+      {
+        "name": "Ka-anislagan Cave",
+        "type": "cave",
+        "desc": "A wet cave in Barangay Tagbuyacan about 400 m long, entered by rope, with knee-deep water and fish and eels inside.",
+        "tip": "Go only with a barangay guide and proper caving gear.",
+        "photo_query": "Ka-anislagan Cave Santiago Agusan del Norte"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Lanzones",
+        "desc": "The sweet, translucent fruit is Santiago's official town fruit."
+      }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "From Paypay to Santiago",
+      "body": "Santiago was first settled in late 1898 by people leaving Jabonga, and Cabadbaran recognized the settlement as barrio Santiago. Floods on the Aciga River in 1924 and 1936 drove residents to move, first to Jagupit and then to Sitio Paypay at the foot of a hill, in country long home to the Manobo and Mamanwa. The national highway later passed through Paypay and drew more settlers.\n\nRepublic Act 2170 of April 26, 1959 changed the name Paypay to Santiago, after Saint James, and Republic Act 5242 created the municipality on June 15, 1969, separating its barrios from Cabadbaran. The 2024 census counted about 33,900 people in nine barangays.",
+      "source": "https://en.wikipedia.org/wiki/Santiago,_Agusan_del_Norte"
+    },
+    "getting_there": {
+      "intro": "Santiago is on the national highway north of Cabadbaran, about 47 km from Butuan.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Butuan",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Surigao-bound buses and vans pass through the town center on the highway."
+        },
+        {
+          "icon": "car",
+          "title": "From Cabadbaran",
+          "subtitle": "10 to 20 minutes to Mapaso",
+          "detail": "Hire a car or habal-habal in Cabadbaran for the spring and the falls."
+        }
+      ],
+      "footer": "Habal-habal and canoes take you on to La Paz and the falls."
+    },
+    "local_tip": "Do Mapaso and Giniringan Falls together: both start from Barangay La Paz, so one guide and one morning can cover them.",
+    "faq": [
+      {
+        "question": "Where is Mapaso Hot Spring?",
+        "answer": "In Barangay La Paz, Santiago, about 10 to 20 minutes by car from Cabadbaran City."
+      },
+      {
+        "question": "Can I climb Mount Mabaho?",
+        "answer": "It is a near-vertical rock peak that needs technical skills and gear, so it is only for experienced climbers with local guides."
+      },
+      {
+        "question": "Where should I stay?",
+        "answer": "Cabadbaran, close to the spring, or Butuan, about 47 km away."
+      }
+    ],
+    "tags": ["Hot spring", "Waterfalls", "Caves", "Mount Mabaho"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Santiago,_Agusan_del_Norte",
+      "https://tournowcenter.blogspot.com/2014/12/santiago-agusan-del-norte-philippines.html",
+      "https://caragaregion1.blogspot.com/2016/12/agusan-del-norte-amazing-adventures.html",
+      "https://www.oocities.org/athens/cyprus/8446/santiago.html",
+      "https://ldr.senate.gov.ph/bills/house-bill-no-1407-17th-congress-republic"
+    ]
+  },
+  {
+    "psgc": "160211000",
+    "town": "Tubay",
+    "province": "Agusan del Norte",
+    "thin": true,
+    "lede": "Tubay is a coastal town on Butuan Bay between Cabadbaran and Santiago, which claims to be the second Spanish settlement in Agusan. Today it is known locally for tamban, a small sardine with its own July festival, and for an easy practice climb.",
+    "summary": [
+      "Tubay claims to be the second Spanish settlement in Agusan and was recorded as a pueblo by 1751.",
+      "In 1903 the Americans reduced it to a barrio of Cabadbaran; it became a town again in 1947.",
+      "The Tamban Festival, first held in 2004, celebrates the small sardine and its dried and bottled products.",
+      "Mount Mina-asug, about 534 m, in Barangay La Fraternidad, is a beginner's practice climb done in less than a day.",
+      "Tubay is about 39 km from Butuan on the national highway."
+    ],
+    "why": "Tubay is an easy stop for tamban products and a beginner's hill climb on the way north to Lake Mainit. Its long history shows in the many moves of its town center.",
+    "when": "Late July for the Tamban Festival. Rain peaks from November to January.",
+    "where_to_base": "Cabadbaran, next door, and Butuan have the nearest hotels.",
+    "who": "Beginner hikers, food shoppers and road-trippers heading to Lake Mainit.",
+    "spots": [
+      {
+        "name": "Mount Mina-asug",
+        "type": "mountain",
+        "desc": "A 534 m hill in Barangay La Fraternidad that local climbers use as a practice climb. It can be done in less than a day.",
+        "tip": "Start early and ask in La Fraternidad for someone to guide you to the trail.",
+        "photo_query": "Mount Mina-asug Tubay"
+      },
+      {
+        "name": "Lucbon Gamay",
+        "type": "beach",
+        "desc": "A small cove lined with coconut trees, listed by the province for swimming and snorkeling.",
+        "tip": "Bring your own snorkel and water, and ask locals for the path down to the cove.",
+        "photo_query": "Lucbon Gamay Tubay Agusan del Norte"
+      },
+      {
+        "name": "Tagbabayong Falls",
+        "type": "waterfall",
+        "desc": "A three-tiered waterfall about 20 ft high, surrounded by mossy rocks.",
+        "tip": "Ask at the municipal hall for directions and a local guide.",
+        "photo_query": "Tagbabayong Falls Tubay"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Tamban",
+        "desc": "A small sardine-type fish caught in abundance off Tubay, sold fresh, dried, made into rolls or packed in olive oil.",
+        "where": "The town market and the Tamban Festival in July"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Tamban Festival",
+        "when": "July 27 (confirm locally)",
+        "desc": "Started in 2004 to celebrate the tamban catch, with dishes and preserved fish products on show."
+      }
+    ],
+    "history": {
+      "heading": "The second Spanish settlement in Agusan",
+      "body": "Tubay takes its name from its legendary founder, Datu Tabay, and claims to be the second Spanish settlement in Agusan, recorded as a pueblo by 1751. Floods and Moro raids forced the town to move several times, from Ilihan to Malabog and Tubay-Tubay, then to Sabang near the mouth of the Jabonga River, before settling at Daang Lungsod.\n\nChinese merchants kept it busy with the copra and abaca trade carried down the river from the Lake Mainit area, until the road through Santiago and Cabadbaran drew the trade away in the 1930s. The Americans made it a barrio of Cabadbaran in 1903, and Republic Act No. 188 restored it as a municipality on June 22, 1947, followed by a proclamation that October. The 2024 census counted about 26,500 people.",
+      "source": "https://en.wikipedia.org/wiki/Tubay"
+    },
+    "getting_there": {
+      "intro": "Tubay is on the national highway north of Cabadbaran, about 39 km from Butuan.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus or van from Butuan",
+          "subtitle": "about 1 hour",
+          "detail": "Buses and vans on the Butuan to Surigao route pass through Tubay."
+        }
+      ],
+      "footer": "Tricycles cover the town; habal-habal reach La Fraternidad and the upland barangays."
+    },
+    "local_tip": "Buy bottled or dried tamban here as pasalubong; it keeps far better than fresh fish on a long bus ride.",
+    "faq": [
+      {
+        "question": "What is Tubay known for?",
+        "answer": "Tamban, a small sardine celebrated in the July Tamban Festival, and its history as an early Spanish settlement."
+      },
+      {
+        "question": "Is there an easy hike in Tubay?",
+        "answer": "Mount Mina-asug in Barangay La Fraternidad, about 534 m, is a climb of less than a day that local hikers use for practice."
+      },
+      {
+        "question": "How do I get to Tubay?",
+        "answer": "Take a Surigao-bound bus or van from Butuan, about an hour."
+      }
+    ],
+    "tags": ["Tamban", "Beginner hike", "Heritage town", "Waterfalls"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tubay",
+      "https://www.oocities.org/athens/cyprus/8446/tubay.html",
+      "https://caragaregion1.blogspot.com/2016/12/agusan-del-norte-amazing-adventures.html"
+    ]
+  },
+  {
+    "psgc": "160212000",
+    "town": "Remedios T. Romualdez",
+    "province": "Agusan del Norte",
+    "thin": false,
+    "lede": "Remedios T. Romualdez, usually shortened to RTR, is the youngest town in Agusan del Norte, a rice-farming town on the Maharlika Highway at the foot of Mount Hilong-hilong. It is the start of the Malvar Trail to the summit and has waterfalls and a cave a short ride from the poblacion.",
+    "summary": [
+      "RTR was created on September 8, 1982, from six barangays of Cabadbaran, and is named after Remedios Trinidad Romualdez, mother of Imelda Marcos.",
+      "The Malvar Trail in Barangay San Antonio is the town's route up Mount Hilong-hilong, a very hard trek of about three days up and one day down.",
+      "Tagnote Falls, about 1.5 km from San Antonio proper, has a pool for about 15 people and flat rocks for picnics.",
+      "The town calls itself the rice granary of the province.",
+      "The Tawu-tawo Festival marks the May 15 fiesta of San Isidro Labrador, patron of farmers."
+    ],
+    "why": "RTR packs two waterfalls and the main trail to Caraga's highest peak into Barangay San Antonio, with a cave close to the town proper. Vans from Butuan make it a simple day trip.",
+    "when": "Mid-May for the fiesta and the Tawu-tawo Festival. For the falls and the mountain, avoid November to January, the rainiest months.",
+    "where_to_base": "Stay in Butuan or Cabadbaran; RTR is on the highway north of Butuan, on the way to Cabadbaran, so it works as a day trip from either.",
+    "who": "Waterfall chasers, cavers and experienced mountaineers preparing for Hilong-hilong.",
+    "spots": [
+      {
+        "name": "Tagnote Falls",
+        "type": "waterfall",
+        "desc": "A two-tiered waterfall in Sitio Tagnote, Barangay San Antonio, about 1.5 km from the barangay proper, with water flowing all year. Its main pool holds about 15 people, and shade trees and flat rocks around it suit a picnic or an overnight camp.",
+        "tip": "A habal-habal from the town proper reaches San Antonio in 15 to 20 minutes, then it is about a 1.5 km walk; there is a small entrance fee.",
+        "photo_query": "Tagnote Falls Remedios T. Romualdez"
+      },
+      {
+        "name": "Sak-a Falls",
+        "type": "waterfall",
+        "desc": "A three-tiered waterfall in Barangay San Antonio, about two hours' trek from the barangay proper. The first tier has a strong current and is unsafe for swimming; the second and third are where people swim and picnic.",
+        "tip": "Hire a guide in San Antonio and stay out of the first tier.",
+        "photo_query": "Sak-a Falls Remedios T. Romualdez"
+      },
+      {
+        "name": "Humilog Cave 1",
+        "type": "cave",
+        "desc": "A cave in Barangay Humilog, about 2 km from the town proper, entered through a tight vertical opening. Inside it is about 4.5 m wide and 300 m long, with an altar-like rock, smaller rocks used as seats, and bats.",
+        "tip": "Go with a local guide and a headlamp, and wear clothes you do not mind getting muddy.",
+        "photo_query": "Humilog Cave Remedios T. Romualdez"
+      },
+      {
+        "name": "Mount Hilong-hilong (Malvar Trail)",
+        "type": "mountain",
+        "desc": "The town's route to the 2,012 m summit, the highest in Caraga, starts in Barangay San Antonio. The municipality describes a very difficult trek of three days to the peak and one day back, past large waterfalls and caves in forest that shelters the Philippine eagle.",
+        "tip": "Coordinate weeks ahead with the municipal government and hire local guides; it is for experienced hikers only.",
+        "photo_query": "Mount Hilong-hilong Agusan del Norte"
+      }
+    ],
+    "foods": [
+      {
+        "name": "RTR rice",
+        "desc": "Rice from the town's farms; RTR is one of the province's leading rice producers and calls itself the rice granary of Agusan del Norte."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Tawu-tawo Festival",
+        "when": "May 15, the town fiesta",
+        "desc": "Held with the fiesta of San Isidro Labrador, patron of farmers, in a town that lives on rice farming."
+      }
+    ],
+    "history": {
+      "heading": "The province's youngest town",
+      "body": "RTR was carved out of Cabadbaran by Batas Pambansa Blg. 236 on September 8, 1982, from the barangays of Agay, Basilisa, Humilog, Tagbongabong, San Antonio and Panaytayon. Barangay Agay, now Poblacion 1, became the seat of government, and the town was named after Remedios Trinidad Romualdez, mother of then First Lady Imelda Romualdez Marcos.\n\nIt is the youngest and least populated town in Agusan del Norte, with about 17,250 people in the 2024 census, and one of the province's leading rice producers. It shares Mount Hilong-hilong with Cabadbaran.",
+      "source": "https://en.wikipedia.org/wiki/Remedios_T._Romualdez,_Agusan_del_Norte"
+    },
+    "getting_there": {
+      "intro": "RTR sits on the Maharlika Highway north of Butuan, the nearest airport and bus hub.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van from Butuan",
+          "subtitle": "under 1 hour",
+          "detail": "Vans run from Butuan City to RTR, and buses on the Butuan to Surigao route pass along the highway."
+        }
+      ],
+      "footer": "Habal-habal take you from the poblacion to San Antonio and Humilog."
+    },
+    "local_tip": "Pair Tagnote Falls with Humilog Cave in one day, and keep Sak-a Falls for a separate trip, since its two-hour trek each way makes for a long day.",
+    "faq": [
+      {
+        "question": "What does RTR stand for?",
+        "answer": "Remedios T. Romualdez, the town's full name, after the mother of Imelda Marcos."
+      },
+      {
+        "question": "How do I get to Tagnote Falls?",
+        "answer": "Ride a habal-habal from the town proper to Barangay San Antonio, 15 to 20 minutes, then walk about 1.5 km to Sitio Tagnote."
+      },
+      {
+        "question": "Can I climb Mount Hilong-hilong from RTR?",
+        "answer": "Yes, by the Malvar Trail in Barangay San Antonio. The town describes it as very difficult, about three days up and one day down, so arrange guides ahead."
+      },
+      {
+        "question": "When is the town fiesta?",
+        "answer": "May 15, the feast of San Isidro Labrador, with the Tawu-tawo Festival."
+      }
+    ],
+    "tags": ["Waterfalls", "Caves", "Mount Hilong-hilong", "Rice town"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Remedios_T._Romualdez,_Agusan_del_Norte",
+      "https://rtradn.gov.ph/tourism-activities/",
+      "https://phtraveldestinations.blogspot.com/2020/11/tagnote-falls-agusan-del-norte.html",
+      "https://caragaregion1.blogspot.com/2016/12/agusan-del-norte-amazing-adventures.html"
+    ]
+  },
+  {
+    "type": "province",
+    "province": "Agusan del Norte",
+    "lede": "Agusan del Norte wraps around Butuan Bay where the Agusan River meets the sea, with Butuan and its balangay boats as the way in and Cabadbaran as the capital. Three or four days cover the boat sites and museums, a river trip to Magallanes, the shore of Lake Mainit and a beach or a hill on the bay; add three or four more for Mount Hilong-hilong.",
+    "summary": [
+      "Butuan, with Bancasi Airport and the main bus terminal, is the gateway; it is an independent city inside the province, while Cabadbaran has been the capital since 2000.",
+      "The Balangay Shrine Museum, the National Museum branch and the Banza ruins in Butuan tell the story of the old Rajahnate of Butuan and its plank boats.",
+      "Lake Mainit, the deepest lake in the country, borders Jabonga and Kitcharao on the road north to Surigao.",
+      "Mount Hilong-hilong, about 2,012 m and the highest peak in Caraga, is a multi-day climb from Cabadbaran or Remedios T. Romualdez.",
+      "Nasipit, west of Butuan, is the province's main seaport, with ferries from Cebu and Bohol."
+    ],
+    "why": "The province pairs the balangay boats and the history of the Rajahnate of Butuan with a deep lake, a high and wild mountain, and quiet coves on Butuan Bay. Distances are short, so one or two bases cover most of it.",
+    "when": "There is no real dry season: rain falls through the year and peaks from November to January, though the province lies mostly outside the typhoon belt. Plan around the Kahimunan Festival in Butuan in January, the Dagkot Festival in Cabadbaran on February 2, the Balangay Festival in Butuan in May and the Mango Festival in Carmen in July.",
+    "where_to_base": "Butuan has the most hotels and transport and works for the museums, Magallanes, Nasipit and the western beaches. Move to Cabadbaran for the north, Lake Mainit and the Hilong-hilong climb, or book a beach resort in Carmen or Nasipit for a night on the bay.",
+    "who": "History and museum lovers, hikers, divers and snorkelers, and road-trippers between Cagayan de Oro and Surigao.",
+    "history": {
+      "heading": "From the Rajahnate of Butuan to two Agusans",
+      "body": "Butuan was a gold-working and trading port that sent tribute missions to Song China from 1001, and the balangay boats found in Barangay Libertad from 1976 are described as the oldest watercraft found in Southeast Asia. Under Spain the area was part of Surigao; in 1907 the Philippine Commission created the province of Agusan, and Japanese forces landed in northern Agusan in 1942 before Filipino and guerrilla forces began liberating it in 1945.\n\nRepublic Act 4979 split Agusan into Agusan del Norte and Agusan del Sur in 1967. Butuan became a highly urbanized city in 1985 and the regional center of Caraga in 1995, and Republic Act 8811 moved the provincial capital to Cabadbaran in 2000, although the provincial offices still work mainly from Butuan.",
+      "source": "https://en.wikipedia.org/wiki/Agusan_del_Norte"
+    },
+    "getting_there": {
+      "intro": "Most travelers fly into Butuan or arrive by ship at Nasipit; buses also link the province with Cagayan de Oro, Davao and Surigao.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "Fly to Butuan (Bancasi Airport)",
+          "subtitle": "about 1.5 to 2 hours from Manila",
+          "detail": "Philippine Airlines and Cebu Pacific fly from Manila and Cebu."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry to Nasipit",
+          "subtitle": "overnight from Cebu",
+          "detail": "Ships from Cebu and from Jagna in Bohol dock at Nasipit, about 45 minutes west of Butuan by road; check current sailing days."
+        },
+        {
+          "icon": "bus",
+          "title": "Moving between towns",
+          "subtitle": "30 minutes to 2 hours",
+          "detail": "From Butuan, buses and vans run north through Cabadbaran, Tubay, Santiago, Jabonga and Kitcharao toward Surigao, and west through Buenavista, Nasipit and Carmen toward Cagayan de Oro."
+        }
+      ],
+      "footer": "Boats run down the Agusan River from Butuan to Magallanes in about 45 minutes. Tricycles work within the towns, and upland falls, caves and trailheads need a habal-habal."
+    },
+    "local_tip": "Spend the first two nights in Butuan and see the balangay sites on arrival day, then work north along the highway to Cabadbaran and Lake Mainit. Upland trails such as Hilong-hilong were closed to hikers for years over access and security, so go through the local tourism office and hire guides from the community.",
+    "faq": [
+      {
+        "question": "How many days do I need in Agusan del Norte?",
+        "answer": "Three to four days: a day for the Butuan balangay sites and museums, a half day for Magallanes or Mount Mayapay, a day north to Cabadbaran and Lake Mainit, and a beach day in Nasipit or Carmen. Add three to four days for Mount Hilong-hilong."
+      },
+      {
+        "question": "Is Butuan part of Agusan del Norte?",
+        "answer": "It lies within the province and is its gateway, but as a highly urbanized city it governs itself. Cabadbaran is the provincial capital."
+      },
+      {
+        "question": "Where was the first Mass in the Philippines held?",
+        "answer": "The National Historical Commission of the Philippines recognizes Limasawa in Southern Leyte. Butuan and Magallanes keep a long local tradition of their own, commemorated at Bood Promontory and the Magellan Shrine."
+      },
+      {
+        "question": "How do I get around the province?",
+        "answer": "Buses and vans run along the highways from Butuan north to Surigao and west to Cagayan de Oro. Boats go down the river to Magallanes, and habal-habal reach the upland sites."
+      },
+      {
+        "question": "Is Agusan del Norte safe to visit?",
+        "answer": "The towns and main sites receive visitors all year. Some upland areas, including Mount Hilong-hilong, were long closed over access and security, so check with the local tourism office and go with community guides."
+      }
+    ],
+    "tags": ["Balangay", "Lake Mainit", "Mount Hilong-hilong", "Museums", "Beaches", "Butuan Bay"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Agusan_del_Norte",
+      "https://en.wikipedia.org/wiki/Butuan",
+      "https://en.wikipedia.org/wiki/Lake_Mainit",
+      "https://en.wikipedia.org/wiki/First_Mass_in_the_Philippines",
+      "https://en.wikipedia.org/wiki/Magallanes,_Agusan_del_Norte",
+      "https://www.tripzilla.com/butuan-city-travel-guide/15839",
+      "https://philstarlife.com/living/703230-butuan-beckons",
+      "https://www.pinoymountaineer.com/?p=7946",
+      "https://caragaregion1.blogspot.com/2016/12/agusan-del-norte-amazing-adventures.html",
+      "https://bustickets.ph/?p=2510"
+    ]
+  }
+]
