@@ -155,6 +155,20 @@
     .tw-card__where { display: flex; gap: .35rem; align-items: flex-start; font-size: .78rem; line-height: 1.4; color: #9a3412; background: #fff7ed; border-radius: .6rem; padding: .35rem .5rem; }
     .tw-card__where .tw-ticon { margin-top: .12rem; }
     .tw-itin__where { display: block; font-size: .72rem; color: #9a3412; margin-top: .1rem; }
+    /* real places to stay for each night */
+    .tw-itin li.tw-itin__stay { font-size: .74rem; color: #475569; padding-top: .45rem; }
+    .tw-itin li.tw-itin__stay::before { display: none; }
+    .tw-itin__stay a { font-weight: 700; color: var(--brand); }
+    .tw-itin__stay em { font-style: normal; font-size: .66rem; color: #94a3b8; margin-left: .3rem; }
+    .tw-stays { display: grid; grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); gap: .4rem; margin: .4rem 0; }
+    .tw-stay { display: grid; grid-template-columns: auto 1fr; column-gap: .45rem; align-items: center; text-align: left; border-radius: .7rem; border: 1.5px solid var(--line); background: #fff; padding: .4rem .55rem; transition: border-color .2s, background .2s; }
+    .tw-stay svg { grid-row: span 2; width: 1.1rem; height: 1.1rem; fill: none; stroke: #0369a1; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .tw-stay b { font-size: .76rem; color: var(--ink); line-height: 1.25; }
+    .tw-stay small { font-size: .66rem; color: #64748b; text-transform: capitalize; }
+    .tw-stay:hover { border-color: #7dd3fc; }
+    .tw-stay[aria-pressed="true"] { border-color: #34d399; background: #ecfdf5; }
+    .tw-stay[aria-pressed="true"] b::after { content: " · added"; color: #047857; font-weight: 700; }
+    .tw-endday__stays { display: block; margin-top: .25rem; font-size: .7rem; color: #0369a1; }
     .tw-card__from { position: absolute; left: .65rem; bottom: .65rem; display: inline-flex; align-items: center; gap: .3rem; border-radius: 999px; padding: .22rem .6rem; font-size: .72rem; font-weight: 700; background: rgba(11, 27, 43, .78); color: #fff; backdrop-filter: blur(4px); }
     .tw-card__from svg { width: .85rem; height: .85rem; }
     .tw-card__credit { position: absolute; right: .45rem; bottom: .5rem; max-width: 42%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; border-radius: .4rem; padding: .1rem .35rem; font-size: .56rem; font-weight: 600; color: rgba(255, 255, 255, .92); background: rgba(11, 27, 43, .5); }
@@ -295,6 +309,15 @@
     .tw-card__fit { display: inline-flex; align-items: center; gap: .3rem; border-radius: 99px; background: #ecfdf5; color: #047857; font-weight: 700; padding: .1rem .5rem; }
     .tw-card__fit.is-night { background: #ede9fe; color: #5b21b6; }
     .tw-cards--dim .tw-card { opacity: .62; filter: saturate(.6); }
+    /* cards grouped by what they are */
+    .tw-group + .tw-group { margin-top: 1.6rem; }
+    .tw-group__h { display: flex; align-items: center; gap: .45rem; margin-bottom: .7rem; font-family: "Plus Jakarta Sans", Inter, sans-serif; font-weight: 800; font-size: 1rem; color: var(--ink); }
+    .tw-group__h .tw-ticon { width: 1.25rem; height: 1.25rem; padding: .2rem; border-radius: .5rem; box-sizing: content-box; }
+    .tw-group__h b { border-radius: 99px; background: #f1f5f9; color: #64748b; font-size: .72rem; padding: .05rem .5rem; }
+    .tw-tone--food .tw-group__h .tw-ticon { background: #fff3e6; color: #c2410c; } .tw-tone--sea .tw-group__h .tw-ticon { background: #e6f6fd; color: #0369a1; }
+    .tw-tone--nature .tw-group__h .tw-ticon { background: #e8f8ef; color: #15803d; } .tw-tone--heritage .tw-group__h .tw-ticon { background: #f1ecfd; color: #6d28d9; }
+    .tw-tone--fest .tw-group__h .tw-ticon { background: #fde8ef; color: #be123c; } .tw-tone--other .tw-group__h .tw-ticon { background: #f1f5f9; color: #475569; }
+    .tw-group__more { margin-top: .8rem; text-align: center; }
     .tw-notyet__more { grid-column: 1 / -1; text-align: center; margin-top: .25rem; }
     .tw-cards--dim .tw-card:hover { opacity: 1; filter: none; }
     .tw-cards--dim .tw-card__add { display: none; }

@@ -220,6 +220,9 @@ class TripsController extends Controller
             'foods' => 'nullable|array|max:30', 'foods.*' => 'string|max:20',
             // minutes the traveler plans to spend at each stop, keyed by stop
             'visits' => 'nullable|array|max:200', 'visits.*' => 'integer|min:10|max:720',
+            // a place to stay picked for a night (from the OpenStreetMap list), keyed by day index
+            'stays' => 'nullable|array|max:30', 'stays.*.name' => 'required_with:stays|string|max:160', 'stays.*.town' => 'required_with:stays|string|max:120',
+            'stays.*.kind' => 'nullable|string|max:20',
             'title' => 'nullable|string|max:160', 'start_date' => 'nullable|date', 'travelers' => 'nullable|string|max:60',
         ]);
         $base = !empty($d['base']) ? $geo->town($d['prov'], $d['base']) : null;
@@ -234,7 +237,7 @@ class TripsController extends Controller
                 'start_date' => $d['start_date'] ?? null, 'days' => $d['days'], 'travelers' => $d['travelers'] ?? null,
                 'pace' => $d['pace'] ?? 'balanced', 'transport' => $d['transport'] ?? 'car', 'interests' => $d['interests'] ?? [],
             ]);
-            $rec->applyRoute($trip, $d['prov'], $route, $d['foods'] ?? [], $d['visits'] ?? []);
+            $rec->applyRoute($trip, $d['prov'], $route, $d['foods'] ?? [], $d['visits'] ?? [], $d['stays'] ?? []);
             RgAuditLog::record('trip_created', ['target_type' => 'trip', 'target_id' => $trip->id]);
             session()->flash('flash', 'Your trip is ready, day by day as you planned it. Drag anything to fine-tune it.');
             return response()->json(['ok' => true, 'redirect' => route('dashboard.trips.show', $trip)]);

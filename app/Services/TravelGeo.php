@@ -147,6 +147,23 @@ class TravelGeo
         return $s + ['ll' => $ll, 'i' => $town['i'] ?? ($this->data()['provinces'][$s['p']]['i'] ?? 'luzon'), 'town' => $town ? self::named($town)['n'] : null];
     }
 
+    /**
+     * Places to stay mapped on OpenStreetMap in a province, by town key (database/data/trip_stays.json,
+     * built by tools/destination-research/osm_stays.php): [[name, kind, lat, lng, barangay], ...].
+     */
+    public function stays(string $prov): array
+    {
+        static $all = null;
+        if ($all === null) {
+            $f = base_path('database/data/trip_stays.json');
+            $all = is_file($f) ? (json_decode((string) file_get_contents($f), true)['towns'] ?? []) : [];
+        }
+        $out = [];
+        $pre = mb_strtolower($prov) . '|';
+        foreach ($all as $k => $list) if (str_starts_with(mb_strtolower($k), $pre)) $out[substr($k, strlen($pre))] = $list;
+        return $out;
+    }
+
     /** @return array<int, array{n: string, town: string, d: string, w: string}> */
     public function foods(string $prov): array
     {

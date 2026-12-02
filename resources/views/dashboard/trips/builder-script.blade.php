@@ -185,6 +185,7 @@
             .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
             .then(function (d) {
                 D.items = d.items || []; D.byKey = {}; D.items.forEach(function (i) { D.byKey[i.key] = i; });
+                D.stays = d.stays || {};
                 D.bases = d.bases || []; D.budget = d.budget || 540; D.maxReturn = d.max_return || 150; if (d.k) D.k = d.k;
                 showStart();
             })
@@ -219,6 +220,14 @@
     function typeOf(c) { return c.kind === 'eat' ? TYPE_OF.food : (c.kind === 'festival' ? TYPE_OF.festival : (TYPE_OF[c.type] || ['pin', 'other'])); }
     function typeIcon(c, cls) { var t = typeOf(c); return '<svg class="' + (cls || 'tw-ticon') + '" viewBox="0 0 24 24" aria-hidden="true">' + TYPE_ICON[t[0]] + '</svg>'; }
     function typeBadge(c) { var t = typeOf(c); return '<span class="tw-card__type tw-tone--' + t[1] + '">' + typeIcon(c) + esc(c.type_label || 'Place') + '</span>'; }
+    // groups for the cards that fit today
+    var GROUP_OF = { market: 'food', farm: 'food', food: 'food', beach: 'sea', island: 'sea', 'dive site': 'sea', 'resort area': 'sea',
+        waterfall: 'water', lake: 'water', river: 'water', spring: 'water', mountain: 'hills', cave: 'hills', viewpoint: 'hills', park: 'parks',
+        church: 'church', museum: 'heritage', heritage: 'heritage', landmark: 'heritage' };
+    var GROUP_LABEL = { food: 'Food stops and markets', sea: 'Beaches and islands', water: 'Waterfalls, lakes and rivers', hills: 'Mountains, caves and viewpoints',
+        parks: 'Parks and plazas', church: 'Churches', heritage: 'Museums and heritage', fest: 'Festivals', other: 'More places' };
+    var GROUP_TONE = { food: 'food', sea: 'sea', water: 'nature', hills: 'nature', parks: 'nature', church: 'heritage', heritage: 'heritage', fest: 'fest', other: 'other' };
+    function groupOf(c) { return c.kind === 'eat' ? 'food' : (c.kind === 'festival' ? 'fest' : (GROUP_OF[c.type] || 'other')); }
     function foodTrip() { return S.interests.indexOf('food') !== -1; }
     // on a food trip the places to buy or eat the local food are stops too
     function places() { return D.items.filter(function (i) { return i.kind === 'place' || (i.kind === 'eat' && foodTrip()) || (i.kind === 'festival' && month() && i.month === month()); }); }
@@ -347,7 +356,7 @@
     }
     function switchDay(i) {
         if (!R || i === R.d || i < 0 || i >= R.days.length) return;
-        R.d = i; R.tab = 'all'; R.more = false; R.laterAll = false; R.reordered = false;
+        R.d = i; R.tab = 'all'; R.more = false; R.gopen = {}; R.laterAll = false; R.reordered = false;
         sync();
         renderPick(true);
     }
@@ -432,10 +441,20 @@
         if (!tabs.some(function (t) { return t[0] === R.tab; })) R.tab = 'all';
         $('[data-r-tabs]').innerHTML = tabs.map(function (t) { return '<button type="button" class="tw-tab' + (R.tab === t[0] ? ' is-on' : '') + '" data-rtab="' + t[0] + '">' + t[1] + '<b>' + (t[0] === 'all' ? o.fits.length : counts[t[0]]) + '</b></button>'; }).join('');
         var list = o.fits.filter(function (f) { return R.tab === 'all' || (R.tab === 'festival' ? f.c.kind === 'festival' : (f.c.tags || []).indexOf(R.tab) !== -1); });
-        var shown = R.more ? list : list.slice(0, 15);
-        $('[data-r-list]').innerHTML = shown.length
-            ? '<div class="tw-cards">' + shown.map(function (f, n) { return stopCard(f, n, false); }).join('') + '</div>'
-              + (list.length > shown.length ? '<p class="mt-4 text-center"><button type="button" class="tw-soft" data-r-more>Show ' + (list.length - shown.length) + ' more that fit</button></p>' : '')
+        // the places that fit, grouped by what they are (food, beaches, parks...), the most relevant group first
+        var groups = {}, order = [];
+        list.forEach(function (f) { var g = groupOf(f.c); if (!groups[g]) { groups[g] = []; order.push(g); } groups[g].push(f); });
+        R.gopen = R.gopen || {};
+        var gh = '', n = 0;
+        order.forEach(function (g) {
+            var items = groups[g], open = R.more || R.gopen[g], show = open ? items : items.slice(0, 6);
+            gh += '<section class="tw-group tw-tone--' + (GROUP_TONE[g] || 'other') + '"><h3 class="tw-group__h">' + typeIcon(items[0].c) + esc(GROUP_LABEL[g]) + '<b>' + items.length + '</b></h3>'
+                + '<div class="tw-cards">' + show.map(function (f) { return stopCard(f, n++, false); }).join('') + '</div>'
+                + (items.length > show.length ? '<p class="tw-group__more"><button type="button" class="tw-soft" data-r-gmore="' + g + '">Show ' + (items.length - show.length) + ' more ' + esc(GROUP_LABEL[g].toLowerCase()) + '</button></p>' : '')
+                + '</section>';
+        });
+        $('[data-r-list]').innerHTML = list.length
+            ? gh
             : '<div class="tw-empty"><b>Nothing else fits on Day ' + (R.d + 1) + '.</b><br>' + (editing ? 'Remove a stop, or move on to the next day.' : 'End the day to rest or move on; tomorrow starts with a full day.') + '</div>';
         var later = $('[data-r-later]');
         later.hidden = !o.later.length;
@@ -495,6 +514,10 @@
         R.reordered = false;
         renderPick();
     }
+    function staysLine(k) {
+        var list = (D.stays || {})[k] || [];
+        return list.length ? '<span class="tw-endday__stays">Places to stay: ' + list.slice(0, 3).map(function (s) { return esc(s[0]); }).join(', ') + (list.length > 3 ? ' and more' : '') + '</span>' : '';
+    }
     function showEndDay(force) {
         var box = $('[data-r-endday]'), day = R.days[R.d], left = D.budget - R.used, lastDay = R.d + 1 >= S.days, h = '';
         var start = R.night, cur = day.night ? (day.moved ? 'stay' : 'back') : '';
@@ -505,8 +528,8 @@
             var lc = cost(start, bestOrder(start, day.stops, true), true);
             var oo = bestOrder(start, day.stops, false), end = ptOf(oo[oo.length - 1]);
             h += '<p>' + (cur ? 'Where you sleep after Day ' + (R.d + 1) + ':' : (left < 40 ? 'Day ' + (R.d + 1) + ' is full.' : 'Done for Day ' + (R.d + 1) + '?') + ' Where do you sleep tonight?') + '</p>';
-            if (lc.back > 15) h += '<button type="button" data-endday="back"' + mark('back') + '><strong>Head back to ' + esc(start.n) + '</strong><small>' + esc(label(lc.back)) + ' back at the end of the day' + (lc.drive + visits(day.stops) > D.budget ? ', a long day' : '') + '</small></button>';
-            else h += '<button type="button" data-endday="back"' + mark('back') + '><strong>Stay in ' + esc(start.n) + ' tonight</strong><small>The day ends close to where it started</small></button>';
+            if (lc.back > 15) h += '<button type="button" data-endday="back"' + mark('back') + '><strong>Head back to ' + esc(start.n) + '</strong><small>' + esc(label(lc.back)) + ' back at the end of the day' + (lc.drive + visits(day.stops) > D.budget ? ', a long day' : '') + '</small>' + staysLine(start.k) + '</button>';
+            else h += '<button type="button" data-endday="back"' + mark('back') + '><strong>Stay in ' + esc(start.n) + ' tonight</strong><small>The day ends close to where it started</small>' + staysLine(start.k) + '</button>';
             // a night in any town the day visits: the day is ordered to end there
             var towns = [], seenT = {};
             day.stops.forEach(function (k) { var c = D.byKey[k]; if (c && c.town && c.town !== start.k && !seenT[c.town]) { seenT[c.town] = true; var p = ptOf(k); towns.push({ t: c.town, n: c.place, far: leg(p, start)[0] }); } });
@@ -514,7 +537,7 @@
             var nights = towns.filter(function (o) { return o.far >= 20; });
             nights.forEach(function (o) {
                 var on = day.moved && day.night === o.n;
-                h += '<button type="button" data-endday="stay:' + esc(o.t) + '"' + (on ? ' class="is-chosen"' : '') + '><strong>Stay overnight in ' + esc(o.n) + '</strong><small>' + esc(short(o.far)) + ' from ' + esc(start.n) + '; the day ends there' + (lastDay ? '' : ' and Day ' + (R.d + 2) + ' starts from there') + '</small></button>';
+                h += '<button type="button" data-endday="stay:' + esc(o.t) + '"' + (on ? ' class="is-chosen"' : '') + '><strong>Stay overnight in ' + esc(o.n) + '</strong><small>' + esc(short(o.far)) + ' from ' + esc(start.n) + '; the day ends there' + (lastDay ? '' : ' and Day ' + (R.d + 2) + ' starts from there') + '</small>' + staysLine(o.t) + '</button>';
             });
             if (!nights.length) h += '<p class="tw-endday__note">Every stop on Day ' + (R.d + 1) + ' is close to ' + esc(start.n) + ', so the night is there. Add a stop farther away to sleep somewhere else.</p>';
         }
@@ -543,7 +566,7 @@
         var next = R.d + 1;
         if (next >= S.days) { go(5); return; }
         if (next >= R.days.length) R.days.push(newDay());
-        R.d = next; R.tab = 'all'; R.more = false; R.reordered = false;
+        R.d = next; R.tab = 'all'; R.more = false; R.gopen = {}; R.reordered = false;
         sync();
         renderPick(true);
         window.scrollTo({ top: root.getBoundingClientRect().top + window.scrollY - 90, behavior: reduce ? 'auto' : 'smooth' });
@@ -570,6 +593,7 @@
         var dg = e.target.closest('[data-r-day-go]'); if (dg) { switchDay(+dg.dataset.rDayGo); return; }
         var t = e.target.closest('[data-rtab]'); if (t) { R.tab = t.dataset.rtab; R.more = false; renderPick(); return; }
         if (e.target.closest('[data-r-more]')) { R.more = true; renderPick(); return; }
+        var gm = e.target.closest('[data-r-gmore]'); if (gm) { R.gopen = R.gopen || {}; R.gopen[gm.dataset.rGmore] = true; renderPick(); return; }
         if (e.target.closest('[data-r-later-more]')) { R.laterAll = true; renderPick(); var lt = $('[data-r-later]'); if (lt) lt.open = true; return; }
         var g = e.target.closest('[data-go]'); if (g) { addStop(g.dataset.go, g.closest('.tw-card')); return; }
         var b = e.target.closest('[data-endday]'); if (b) { endDay(b.dataset.endday); return; }
@@ -910,6 +934,33 @@
     }
     function setNote(t) { var n = $('[data-p-note]'); if (n) n.innerHTML = t; }
     function replayBtn(on) { var b = $('[data-p-replay]'); if (b) b.hidden = !on; }
+    // where each night is spent: the town key and name (the last stop's town after a night away, else where the day began)
+    function nightOf(di) {
+        var d = R.days[di];
+        if (d.moved && d.stops.length) { var c = D.byKey[d.stops[d.stops.length - 1]]; return c ? { k: c.town, n: c.place } : null; }
+        var st = dayStart(di); return st ? { k: st.k, n: st.n } : null;
+    }
+    // real places to stay in that town (OpenStreetMap), to pick one for the night
+    function stayRow(di) {
+        var nt = nightOf(di); if (!nt || !nt.k) return '';
+        var list = (D.stays || {})[nt.k] || [];
+        var more = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('hotels and resorts in ' + nt.n + ', ' + S.prov);
+        if (!list.length) return '<li class="tw-itin__stay"><span>Places to stay in ' + esc(nt.n) + ':</span> <a href="' + more + '" target="_blank" rel="noopener nofollow">see them on Google Maps</a></li>';
+        var pick = (S.stay || {})[di];
+        return '<li class="tw-itin__stay"><span>Places to stay in ' + esc(nt.n) + ' (tap one to add it to the trip):</span><div class="tw-stays">'
+            + list.slice(0, 4).map(function (s, i) {
+                return '<button type="button" class="tw-stay" data-stay="' + di + '|' + i + '" aria-pressed="' + (pick === i) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18V7M3 13h18v5M21 18v-4a3 3 0 0 0-3-3h-7v2"/><circle cx="7" cy="10" r="1.6"/></svg><b>' + esc(s[0]) + '</b><small>' + esc(s[1]) + (s[4] ? ' · ' + esc(s[4]) : '') + '</small></button>';
+            }).join('')
+            + '</div><a href="' + more + '" target="_blank" rel="noopener nofollow">More places to stay on Google Maps</a> <em>Listings from OpenStreetMap</em></li>';
+    }
+    function chosenStays() {
+        var out = {};
+        R.days.forEach(function (d, di) {
+            var i = (S.stay || {})[di], nt = nightOf(di); if (i == null || !nt) return;
+            var s = ((D.stays || {})[nt.k] || [])[i]; if (s) out[di] = { name: s[0], kind: s[1], town: nt.n, lat: s[2], lng: s[3] };
+        });
+        return out;
+    }
     function itinerary() {
         var h = '';
         R.days.forEach(function (d, di) {
@@ -931,6 +982,7 @@
                     var bk = d.back || 0; drive += bk; t += bk;
                     rows += (bk > 10 ? '<li class="is-drive">' + (S.transport === 'car' ? 'Drive ' : 'Ride ') + esc(label(bk)) + ' back</li>' : '') + '<li style="--c:' + col + '"><time>' + clock(t) + '</time>Back in <b>' + esc(d.night || from) + '</b></li>';
                 }
+                rows += stayRow(di);
             }
             h += '<div class="tw-itin__day"><h4><i style="background:' + col + '"></i>Day ' + (di + 1) + (towns.length ? ' · ' + esc(towns.slice(0, 2).join(' and ')) : '') + (d.stops.length ? ' <span>' + esc(label(drive)) + ' on the road</span>' : '') + '</h4><ol>' + rows + '</ol></div>';
         });
@@ -953,6 +1005,13 @@
         }).join('');
     }
     root.addEventListener('click', function (e) {
+        var sy = e.target.closest('[data-stay]'); if (sy) {
+            var parts = sy.dataset.stay.split('|'), sd = +parts[0], si = +parts[1];
+            S.stay = S.stay || {};
+            S.stay[sd] = S.stay[sd] === si ? null : si;
+            root.querySelectorAll('[data-stay^="' + sd + '|"]').forEach(function (b) { b.setAttribute('aria-pressed', +b.dataset.stay.split('|')[1] === S.stay[sd] ? 'true' : 'false'); });
+            return;
+        }
         var f = e.target.closest('[data-food]'); if (f) {
             var k = f.dataset.food, on = S.foods.indexOf(k) === -1;
             S.foods = S.foods.filter(function (x) { return x !== k; }); if (on) S.foods.push(k);
@@ -1361,7 +1420,7 @@
         var started = Date.now(), title = ($('[data-step="5"] [data-title]').value || '').trim() || defaultTitle();
         var body = { prov: S.prov, base: R.start.k, days: S.days, pace: S.pace, transport: S.transport, interests: S.interests, title: title,
                      route: R.days.map(function (d) { return { stops: d.stops, night: d.night, moved: !!d.moved }; }),
-                     visits: routeVisits(), foods: S.foods, start_date: (!S.flexible && S.date) ? S.date : null, travelers: S.who || null };
+                     visits: routeVisits(), stays: chosenStays(), foods: S.foods, start_date: (!S.flexible && S.date) ? S.date : null, travelers: S.who || null };
         if (month()) body.month = month();
         fetch(root.dataset.store, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json', 'X-CSRF-TOKEN': csrf }, body: JSON.stringify(body) })
             .then(function (r) { return r.json().then(function (d) { if (!r.ok) throw d; return d; }); })

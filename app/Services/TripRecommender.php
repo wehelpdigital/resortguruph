@@ -81,12 +81,12 @@ class TripRecommender
      */
     public function candidates(string $prov): array
     {
-        return Cache::remember('trip_cands_v5_' . md5($prov), 600, fn () => $this->buildCandidates($prov));
+        return Cache::remember('trip_cands_v6_' . md5($prov), 600, fn () => $this->buildCandidates($prov));
     }
 
     private function buildCandidates(string $prov): array
     {
-        $out = []; $seen = [];
+        $out = []; $seen = []; $byTown = []; $seenImg = [];
         $rows = DB::table('rg_tourist_spots as s')->join('rg_media as m', 'm.id', '=', 's.media_id')
             ->leftJoin('rg_seo_pages as p', 'p.keyword_id', '=', 's.keyword_id')->leftJoin('rg_keywords as k', 'k.id', '=', 's.keyword_id')
             ->where('s.status', 'published')
@@ -111,10 +111,20 @@ class TripRecommender
                 $sk = (string) $sk;
                 if (mb_strlen($sk) >= 8 && mb_strlen($nk) >= 8 && $sk !== $nk && (str_contains(' ' . $nk . ' ', ' ' . $sk . ' ') || str_contains(' ' . $sk . ' ', ' ' . $nk . ' '))) continue 2;
             }
-            $seen[$nk] = $g['k'] ?? '';
             $src = '/storage/' . ltrim((string) $s->path, '/');
             if (!GuideHtml::usable($src)) continue;
+            // one card per photo: the same picture under a second name is the same place (Apo Island from
+            // Dauin and from Zamboanguita) or a photo that belongs to the first one
+            if (isset($seenImg[$src])) { self::$dropped[] = $name . ' @ ' . ($g['town'] ?? '') . ' (same photo)'; continue; }
             $type = $g['t'] ?? 'other';
+            // the same place under another name in that town ("Cathedral of San John the Evangelist" and
+            // "Santuario de San Juan Evangelista", "Tondaligan Beach Park" and "Bonuan Blue Beach (Tondaligan)")
+            $tk = (string) ($g['k'] ?? '');
+            $sig = self::sig($name, (string) ($g['town'] ?? ''), $prov);
+            if ($tk !== '' && self::sameAs($sig, $type, $byTown[$tk] ?? [])) { self::$dropped[] = $name . ' @ ' . ($g['town'] ?? ''); continue; }
+            $seen[$nk] = $g['k'] ?? '';
+            if ($tk !== '') $byTown[$tk][] = ['sig' => $sig, 'type' => $type];
+            $seenImg[$src] = true;
             $out[] = [
                 'key' => 's' . $s->id, 'kind' => 'place', 'title' => $name, 'place' => $g['town'] ?? (string) $s->location, 'province' => $prov,
                 'type' => $type, 'visit' => TravelGeo::visit($type), 'tags' => TravelGeo::interestsOf($type), 'll' => $g['ll'], 'i' => $g['i'],
@@ -124,7 +134,12 @@ class TripRecommender
             ];
         }
 
+        $seenDish = [];
         foreach ($this->geo->foods($prov) as $f) {
+            // one card per dish in a province (the same dish from two towns would share a key)
+            $dk = GuideHtml::nameKey($f['n']);
+            if ($dk === '' || isset($seenDish[$dk])) continue;
+            $seenDish[$dk] = true;
             $t = $this->geo->town($prov, $f['town']);
             $photo = GuideHtml::subjectPhoto('food', $f['n'], $f['town']);
             $photo = ($photo !== '' && GuideHtml::usable($photo)) ? $photo : '';
@@ -189,6 +204,52 @@ class TripRecommender
         }
         unset($c);
         return $out;
+    }
+
+    /** Names left out as the same place as one already kept (for checking the dedupe). */
+    public static array $dropped = [];
+
+    /** Words that do not tell two places apart (kept out of a name's signature). */
+    private const SIG_SKIP = ['the', 'of', 'and', 'de', 'del', 'dela', 'la', 'las', 'los', 'el', 'ng', 'sa', 'san', 'santa', 'santo', 'sto', 'sta', 'st', 'saint',
+        'our', 'lady', 'church', 'parish', 'cathedral', 'metropolitan', 'minor', 'basilica', 'diocesan', 'national', 'shrine', 'santuario', 'chapel', 'museum',
+        'museo', 'park', 'plaza', 'town', 'city', 'municipal', 'provincial', 'public', 'old', 'new', 'heritage', 'site', 'area', 'center', 'centre',
+        'market', 'palengke', 'beach', 'resort', 'view', 'viewpoint', 'deck', 'spot', 'tourist', 'complex', 'garden', 'gardens', 'philippines', 'its', 'rice', 'terraces', 'terrace', 'surf'];
+    /** Spanish and English names of the same saint count as one. */
+    private const SIG_SAME = ['juan' => 'john', 'evangelista' => 'evangelist', 'pedro' => 'peter', 'pablo' => 'paul', 'jose' => 'joseph',
+        'santiago' => 'james', 'nicolas' => 'nicholas', 'agustin' => 'augustine', 'miguel' => 'michael', 'antonio' => 'anthony',
+        'francisco' => 'francis', 'andres' => 'andrew', 'lorenzo' => 'lawrence', 'tomas' => 'thomas', 'vicente' => 'vincent', 'catalina' => 'catherine',
+        'guillermo' => 'william', 'bautista' => 'baptist', 'inmaculada' => 'immaculate', 'concepcion' => 'conception'];
+
+    /** The words that set a place apart, brackets included ("Bonuan Blue Beach (Tondaligan)"), town and province left out. */
+    private static function sig(string $name, string $town, string $prov): array
+    {
+        $k = mb_strtolower(html_entity_decode($name, ENT_QUOTES | ENT_HTML5, 'UTF-8'));
+        $k = iconv('UTF-8', 'ASCII//TRANSLIT//IGNORE', $k) ?: $k;
+        $drop = array_merge(explode(' ', GuideHtml::nameKey($town)), explode(' ', GuideHtml::nameKey($prov)));
+        $out = [];
+        foreach (preg_split('~[^a-z0-9]+~', $k, -1, PREG_SPLIT_NO_EMPTY) as $w) {
+            $w = self::SIG_SAME[$w] ?? $w;
+            if (strlen($w) < 3 || in_array($w, self::SIG_SKIP, true) || in_array($w, $drop, true)) continue;
+            $out[$w] = true;
+        }
+        return array_keys($out);
+    }
+
+    /** Is a place with this signature and type already among the town's kept places? */
+    private static function sameAs(array $sig, string $type, array $kept): bool
+    {
+        foreach ($kept as $o) {
+            $a = $sig; $b = $o['sig'];
+            if ($a && $b) {
+                $common = count(array_intersect($a, $b));
+                // mostly the same words: the same place (one shared word only counts for the same kind of place)
+                if ($common / count(array_unique(array_merge($a, $b))) >= 0.6 && ($common >= 2 || $type === $o['type'])) return true;
+                if ($type === $o['type'] && $common === min(count($a), count($b))) return true; // one name inside the other
+            } elseif ($type === $o['type'] && $type === 'church') {
+                return true; // "Batac Church" next to "Batac Church (Immaculate Conception Parish)"
+            }
+        }
+        return false;
     }
 
     /** Name key for "is this the same place": no brackets, "St." = "Saint", no possessive s. */
@@ -314,6 +375,8 @@ class TripRecommender
             'bases' => array_map(fn ($b) => ['k' => $b['k'], 'n' => $b['n'], 'count' => $b['count'], 'll' => $b['ll'], 'i' => $b['i']], $bases),
             'budget' => self::DAY_BUDGET[$pace], 'max_return' => self::MAX_RETURN,
             'k' => TravelGeo::profile(),
+            // real places to stay per town, from OpenStreetMap (name, kind, lat, lng, barangay)
+            'stays' => array_map(fn ($l) => array_slice($l, 0, 6), $this->geo->stays($prov)),
             'items' => array_map(fn ($c) => $this->card($c), $cands),
             'picks' => $pickKeys,
             'fit' => $this->fitSummary($fit, $days, $pace),
@@ -655,14 +718,30 @@ class TripRecommender
      * (no re-arranging), dishes go to the day that passes through their town, and the days get
      * their travel summary. $route: [{stops: [key...], night: "Town"|null, moved: bool}, ...]
      */
-    public function applyRoute(RgTrip $trip, string $prov, array $route, array $foodKeys = [], array $visits = []): void
+    public function applyRoute(RgTrip $trip, string $prov, array $route, array $foodKeys = [], array $visits = [], array $stays = []): void
     {
         $payloads = $this->itemsFromKeys($prov, array_merge(...array_map(fn ($d) => $d['stops'] ?? [], $route ?: [[]])) ?: [], true);
         $foods = $this->itemsFromKeys($prov, $foodKeys, true);
         $cands = [];
         foreach ($this->candidates($prov) as $c) $cands[$c['key']] = $c;
 
-        DB::transaction(function () use ($trip, $route, $payloads, $foods, $cands, $visits) {
+        // only places that are on our OpenStreetMap list for that night's town are saved
+        $known = $this->geo->stays($prov);
+        $stayItems = [];
+        foreach ($stays as $di => $st) {
+            $t = $this->geo->findTown((string) ($st['town'] ?? ''), $prov);
+            if (!$t) continue;
+            foreach ($known[$t['k']] ?? [] as $row) {
+                if (mb_strtolower($row[0]) !== mb_strtolower((string) ($st['name'] ?? ''))) continue;
+                $stayItems[(int) $di + 1] = ['kind' => 'stay', 'title' => Str::limit($row[0], 195, ''), 'place' => $t['n'], 'province' => $prov,
+                    'url' => 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode($row[0] . ', ' . $t['n'] . ', ' . $prov),
+                    'image' => null, 'source_type' => 'custom', 'source_id' => null,
+                    'note' => Str::limit(ucfirst($row[1]) . ($row[4] ? ' in ' . $row[4] : '') . '. Listed on OpenStreetMap: check rates and book directly.', 990)];
+                break;
+            }
+        }
+        DB::transaction(function () use ($trip, $route, $payloads, $foods, $cands, $visits, $stayItems) {
+            foreach ($stayItems as $day => $item) RgTripItem::create($item + ['trip_id' => $trip->id, 'day' => $day, 'position' => 99]);
             $dayTowns = [];
             foreach ($route as $d => $day) {
                 foreach (array_values($day['stops'] ?? []) as $p => $key) {
