@@ -1,0 +1,1026 @@
+[
+  {
+    "psgc": "045801000",
+    "town": "Angono",
+    "province": "Rizal",
+    "thin": false,
+    "lede": "Angono is a lakeshore town on the western edge of Laguna de Bay that calls itself the art capital of the Philippines, the hometown of National Artists Carlos \"Botong\" Francisco and Lucio San Pedro. People come for its family-run galleries, the mural street on Doña Aurora, the petroglyphs just over the Binangonan boundary and the Higantes Festival in November.",
+    "summary": [
+      "The galleries are a short tricycle ride apart: the Blanco Family Museum, Nemiranda Arthouse, the Botong Francisco house and the murals of Doña Aurora Street fit into one day.",
+      "The Angono-Binangonan Petroglyphs, the oldest known rock art in the country, sit in Barangay Bilibiran, Binangonan, and were receiving visitors in 2026, Tuesday to Sunday, with free entry and ID registration.",
+      "November is the big month: the Higantes grand parade falls on a Sunday ahead of the November 23 feast of San Clemente, and the feast day itself has a fluvial procession on the lake.",
+      "Expect to get wet during the fiesta, since splashing water on the crowd (basaan) is part of the tradition.",
+      "Fried itik and dishes served with balaw-balaw, a fermented rice and shrimp sauce, are the local food to look for."
+    ],
+    "why": "Angono is a town of working artists, and you see their work in homes and galleries run by the families themselves. Add carvings on a rock wall dated to around 3000 BC and a fiesta built around giant papier-mâché figures, and a day here goes by quickly.",
+    "when": "December to May is the dry season and the easiest time to walk between galleries. Come in the second half of November for the Higantes parade and the November 23 fiesta, but expect crowds and road closures on M.L. Quezon Avenue and Doña Aurora Street.",
+    "where_to_base": "Angono is an easy day trip from Metro Manila, so most visitors sleep in Ortigas, Pasig or Antipolo. Thunderbird Resorts Rizal on Eastridge Avenue in neighboring Binangonan is a full-service hotel near the petroglyphs.",
+    "who": "Art lovers, families on a museum day, festival photographers and anyone who wants a short cultural trip east of Manila.",
+    "spots": [
+      {
+        "name": "Blanco Family Museum",
+        "type": "museum",
+        "desc": "A two-storey family museum holding the paintings of Jose \"Pitok\" Blanco and his children, mostly scenes of Angono's farm life, fiestas and religious celebrations with townsfolk and family members as models. The works are hung by artist, starting with the youngest child and ending with the patriarch.",
+        "tip": "It is usually open Tuesday to Sunday, so skip Mondays, and come in the afternoon when the rooms are quiet.",
+        "photo_query": "Blanco Family Museum Angono"
+      },
+      {
+        "name": "Nemiranda Arthouse",
+        "type": "museum",
+        "desc": "The gallery and art café of painter Nemesio \"Nemi\" Miranda Jr., whose canvases draw on Angono's legends and folk creatures. A large sculpture of the mythical figures Amihan and Habagat stands at the entrance, and the house also holds art workshops and lectures.",
+        "tip": "Plan it as a lunch or merienda stop, since the café serves meals beside the gallery.",
+        "photo_query": "Nemiranda Arthouse Angono"
+      },
+      {
+        "name": "Botong Francisco Ancestral House",
+        "type": "heritage",
+        "desc": "The family home of muralist Carlos \"Botong\" Francisco on Doña Aurora Street, now kept as a small museum by his descendants. Inside are his awards, photographs and personal belongings, and the house received a historical marker in 2024.",
+        "tip": "Entry has been free; avoid Mondays and pair it with the murals on the same street.",
+        "photo_query": "Botong Francisco house Angono"
+      },
+      {
+        "name": "Doña Aurora Street murals",
+        "type": "landmark",
+        "desc": "The walls along Doña Aurora Street carry concrete relief murals based on Botong Francisco's paintings, most of them scenes of rural life. The welcome arch has busts of Botong and the composer Lucio San Pedro, and the murals are restored each year before the November fiesta.",
+        "tip": "Walk it early in the morning before tricycle traffic builds; the street begins near the public market.",
+        "photo_query": "Angono mural street Dona Aurora"
+      },
+      {
+        "name": "Angono-Binangonan Petroglyphs",
+        "type": "heritage",
+        "desc": "A rock shelter wall with 127 engraved human and animal figures, which the National Museum dates to around 3000 BC and calls the oldest known rock art in the Philippines. Botong Francisco reported the site in 1965, it was declared a National Cultural Treasure in 1973, and you now view the carvings from a deck after walking through a short tunnel in the ridge.",
+        "tip": "The site is in Barangay Bilibiran, Binangonan, near the Eastridge golf area, a short drive from Angono; 2026 visitors found it open Tuesday to Sunday, about 9 am to 5 pm, so bring an ID to register and binoculars for the fine lines.",
+        "photo_query": "Angono Petroglyphs"
+      },
+      {
+        "name": "Diocesan Shrine and Parish of St. Clement",
+        "type": "church",
+        "desc": "Angono's parish church in Poblacion Ibaba, dedicated to Pope Saint Clement, patron of fishermen. The November 23 feast starts here with Mass before the image is taken to the lake for the fluvial procession, escorted by parehadoras in wooden clogs carrying boat paddles.",
+        "tip": "Outside fiesta week, combine it with the Botong house and the murals, a short walk or tricycle ride away.",
+        "photo_query": "St. Clement Parish Church Angono"
+      },
+      {
+        "name": "Angono Lakeside Eco Park",
+        "type": "park",
+        "desc": "A municipal park on A. Ibañez Street in Barangay San Vicente, built on a former dumpsite along Laguna de Bay. It has a playground, a jogging lane, a zipline and food stalls, and the Angono Art Center was completed inside the park in 2022.",
+        "tip": "Come for sunset over the lake; parts of the park can flood after heavy rain, so check conditions in the wet season.",
+        "photo_query": "Angono Lakeside Park"
+      },
+      {
+        "name": "Balaw-Balaw Restaurant and Ang Nuno Gallery",
+        "type": "other",
+        "desc": "Opened in 1982 by the late artist Perdigon Vocalan and now run by his family, the restaurant serves old lakeshore cooking such as kanduli, native duck and ginataang kuhol. The attached Ang Nuno Artists Foundation Gallery shows paintings and sculpture by Angono artists and sells small higante figures.",
+        "tip": "Order the minaluto platter if you are a group, and call ahead during fiesta season.",
+        "photo_query": "Balaw-Balaw Restaurant Angono"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Fried itik",
+        "desc": "Native duck fried whole and served with a spicy-sweet sauce, Angono's everyday treat and a fixture of fiesta week.",
+        "where": "Fried Itik Lane beside the Angono Gymnasium on M. Diaz Street"
+      },
+      {
+        "name": "Balaw-balaw",
+        "desc": "A fermented sauce of shrimp and rice colored with angkak, used as a dip for fried and grilled dishes. It gave the town's best-known restaurant its name.",
+        "where": "Balaw-Balaw Restaurant, Doña Justa Subdivision"
+      },
+      {
+        "name": "Minaluto",
+        "desc": "Balaw-Balaw's house specialty, a shared bilao meal meant for a group.",
+        "where": "Balaw-Balaw Restaurant"
+      },
+      {
+        "name": "Kanduli",
+        "desc": "A catfish from Laguna de Bay that turns up throughout the fiesta, from the catch fishermen display during the fluvial procession to the kanduli cooking contest of the festival season.",
+        "where": "Balaw-Balaw and carinderias in the poblacion"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Higantes Festival",
+        "when": "A Sunday in mid to late November, ahead of the November 23 feast; the wider Higantes and Arts Festival runs from late October to January 1",
+        "desc": "Barangays parade papier-mâché giants, some around three meters tall, through the streets with marching bands and constant water splashing. The giants are said to date to the late Spanish period, when townsfolk made them to mock the hacienda owners."
+      },
+      {
+        "name": "Feast of San Clemente",
+        "when": "November 23",
+        "desc": "The patron's feast begins with Mass at the parish, then the image rides a decorated pagoda on Laguna de Bay in a fluvial procession with parehadoras carrying paddles. The day before, Bisperas Mayores fills the streets with barangay marching bands."
+      }
+    ],
+    "history": {
+      "heading": "From lakeshore barrio to art capital",
+      "body": "Angono appears in Spanish records as a pueblo in 1766, but for long stretches it was a barrio of its neighbors, Taytay and later Binangonan. President Manuel L. Quezon proclaimed it a separate municipality in 1938, and the town lived on fishing in Laguna de Bay and farming on the slopes above it.\n\nIn the twentieth century Angono produced two National Artists, the muralist Carlos \"Botong\" Francisco and the composer Lucio San Pedro, and a long line of painters followed. Botong also put the town on the archaeological map: in 1965 he reported a carved rock shelter near the Binangonan boundary to the National Museum, the site now known as the Angono-Binangonan Petroglyphs.",
+      "source": "https://en.wikipedia.org/wiki/Angono"
+    },
+    "getting_there": {
+      "intro": "Angono is about 29 km east of Manila on Manila East Road, between Taytay and Binangonan.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By car via Ortigas Avenue Extension",
+          "subtitle": "about 1 to 1.5 hours from Ortigas",
+          "detail": "Follow Ortigas Avenue Extension to Taytay, then Manila East Road south into Angono. On fiesta days park at SM Center Angono, since the town center closes to cars."
+        },
+        {
+          "icon": "bus",
+          "title": "By UV Express or jeepney",
+          "subtitle": "about 1.5 to 2.5 hours",
+          "detail": "Vans to Angono leave from SM Megamall and Araneta Center Cubao, and jeepneys bound for Binangonan pass through town on Manila East Road."
+        }
+      ],
+      "footer": "Tricycles cover the galleries, the market and the lakeside park; hire one for the uphill ride to the petroglyphs."
+    },
+    "local_tip": "Start early at the Botong house and the Doña Aurora murals, walk to the church, then save the Blanco museum for the afternoon. Most galleries and the petroglyph site rest on Mondays.",
+    "faq": [
+      {
+        "question": "Are the Angono Petroglyphs open to visitors?",
+        "answer": "Yes. Visitor reports from 2026 describe the National Museum site museum as open Tuesday to Sunday, about 9 am to 5 pm, with free entry and ID registration. The site is in Barangay Bilibiran, Binangonan, so confirm hours on the site museum's Facebook page before going."
+      },
+      {
+        "question": "When is the Higantes Festival?",
+        "answer": "In November. The grand parade of giants is held on a Sunday ahead of the November 23 feast of San Clemente, and the feast day has a Mass and a fluvial procession on Laguna de Bay. The parade date shifts each year, so check the town's calendar."
+      },
+      {
+        "question": "Can I see Angono's galleries in one day?",
+        "answer": "Yes. The Botong house, the Doña Aurora murals, Nemiranda Arthouse and the Blanco Family Museum fit into a day by tricycle, with the petroglyphs as a half-day add-on."
+      },
+      {
+        "question": "What should I eat in Angono?",
+        "answer": "Fried itik from the stalls on M. Diaz Street, and a Balaw-Balaw meal with kanduli, minaluto and the balaw-balaw dipping sauce."
+      },
+      {
+        "question": "Is Angono good for kids?",
+        "answer": "Yes, for a museum day. The petroglyphs, the giant higantes and the lakeside park playground hold children's attention, though fiesta crowds and water splashing suit older kids better."
+      }
+    ],
+    "tags": ["Art galleries", "Petroglyphs", "Higantes Festival", "Murals", "Laguna de Bay"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Angono",
+      "https://en.wikipedia.org/wiki/Angono_Petroglyphs",
+      "https://www.nationalmuseum.gov.ph/our-museums/site-area-and-regional-museums/rizal",
+      "https://wanderlog.com/place/details/211207/angono-binangonan-petroglyphs-site",
+      "https://angono.gov.ph/category/tourism/galleries-and-museums-tourism/",
+      "https://angono.gov.ph/blanco-family-museum/",
+      "https://businessmirror.com.ph/2022/09/12/angono-art-capital-of-the-philippines/",
+      "https://en.wikipedia.org/wiki/Higantes_Festival",
+      "https://lakbaypinas.com/?p=11154",
+      "https://rizalprovince.ph/pages/tourism-festival.html",
+      "https://rizalprovince.ph/pages/tourism-museum.html",
+      "https://rizalprovince.ph/pages/tourism-nature.html",
+      "https://rizalprovince.ph/pages/tourism-foods.html",
+      "https://pinoytravelogue.com/2020/11/botong-francisco-house-the-second-gallery-angono.html",
+      "https://tribune.net.ph/2024/04/07/botongs-house-gets-historical-marker",
+      "https://www.ivanhenares.com/2008/04/lunch-at-balaw-balaw-restaurant-in.html"
+    ]
+  },
+  {
+    "psgc": "045802000",
+    "town": "Antipolo City",
+    "province": "Rizal",
+    "thin": false,
+    "lede": "Antipolo City is the hill city just east of Metro Manila, built around the cathedral of Our Lady of Peace and Good Voyage, a pilgrimage site since the 1600s. Day-trippers come for the shrine, Hinulugang Taktak, Pinto Art Museum, garden restaurants, the night view from Sumulong Highway and a bag of suman and kasoy for the ride home.",
+    "summary": [
+      "The cathedral is an international shrine, and pilgrim crowds peak from May to July, especially around May 1 and during Holy Week.",
+      "Pinto Art Museum is closed on Mondays, so spend those days on the shrine, the falls and the pasalubong stalls.",
+      "Hinulugang Taktak is about 1.7 km from the cathedral; the river is closed to swimming, but the park has a separate pool.",
+      "LRT-2 ends at Antipolo station in Masinag, but the downtown and the hill sites still need a jeepney, tricycle or car.",
+      "Buy suman sa ibos, roasted kasoy and, in season, mangoes from the stalls around the cathedral."
+    ],
+    "why": "Antipolo packs a centuries-old pilgrimage, a waterfall park, serious contemporary art and hillside dining into a short drive from Ortigas. It works as an unhurried day trip or a quiet overnight in the Sierra Madre foothills.",
+    "when": "December to April is dry and comfortable for the falls and the trails at Mount Purro. Avoid weekends from May to July and Holy Week if you dislike crowds, since that is pilgrimage season and the roads to the cathedral jam.",
+    "where_to_base": "Most visitors day-trip from Metro Manila. For a night, stay around Sumulong Highway and the downtown for restaurants and views, or book a cottage at Mount Purro Nature Reserve in Barangay Calawis for a forest stay.",
+    "who": "Pilgrims, families on a weekend drive, art lovers and city people who want a short nature break.",
+    "spots": [
+      {
+        "name": "Antipolo Cathedral (International Shrine of Our Lady of Peace and Good Voyage)",
+        "type": "church",
+        "desc": "The image of the Virgin of Antipolo came from Acapulco in 1626 and has drawn pilgrims ever since, and the Holy See made the cathedral an international shrine, solemnly declared in January 2024. The present church, designed by José de Ocampo, was built from 1948 to 1954 after the old one was destroyed in 1945; inside, look for the dome, a painted bas-relief of the image's arrival and a diorama of José Rizal and his father on their 1868 pilgrimage.",
+        "tip": "Weekday mornings are calmest; avoid the eve of May 1 and Holy Week unless you are joining the pilgrimage.",
+        "photo_query": "Antipolo Cathedral"
+      },
+      {
+        "name": "Hinulugang Taktak",
+        "type": "waterfall",
+        "desc": "A waterfall about 21 meters high inside a protected landscape, named after the legend of a church bell that villagers threw into the falls. After years of cleanup it reopened in 2020 with hanging bridges, a spider web platform and a climbing wall; the river is closed to swimming because of pollution, but a separate pool is available.",
+        "tip": "Take a tricycle down Taktak Road from the cathedral and go in the morning, since the park closes in the late afternoon.",
+        "photo_query": "Hinulugang Taktak Antipolo"
+      },
+      {
+        "name": "Pinto Art Museum",
+        "type": "museum",
+        "desc": "Founded in 2010 by physician Joven Cuanang, the museum spreads across six white, open-air buildings in Grand Heights, inside the two-hectare Silangan Gardens. It shows his collection of contemporary Filipino art and indigenous pieces, and its largest space, Gallery 7, opened in 2020.",
+        "tip": "Open Tuesday to Sunday, 10 am to 6 pm; the buildings are not air-conditioned, so dress light and come early on hot days.",
+        "photo_query": "Pinto Art Museum Antipolo"
+      },
+      {
+        "name": "Boso-Boso Church",
+        "type": "church",
+        "desc": "The Nuestra Señora de la Annunciata church in Sitio Old Boso-Boso began as a Franciscan mission for the Dumagat in 1669. An 1880 earthquake and the Japanese occupation left only the lower facade standing, and the 1995 rebuilding kept those ruins in the new walls. Its Marian image was crowned in May 2025.",
+        "tip": "It is in the eastern hills of Barangay San Jose, so go by car or hired tricycle rather than waiting for a jeepney.",
+        "photo_query": "Boso-Boso Church Antipolo"
+      },
+      {
+        "name": "Mount Purro Nature Reserve",
+        "type": "park",
+        "desc": "A family-run eco-park in Purok 5, Barangay Calawis, in the Sierra Madre foothills about 46 km from Manila. Day guests hike to Malvar's Peak (419 m) for sunrise, walk the river and eat at Loli's Kitchen, while overnight guests stay in tents or cottages without air-conditioning and with limited phone signal.",
+        "tip": "Reserve day tours ahead and come in an SUV or MPV, since the access road is rough.",
+        "photo_query": "Mount Purro Nature Reserve Antipolo"
+      },
+      {
+        "name": "Crescent Moon Café and Studio Pottery",
+        "type": "other",
+        "desc": "Potter Lanelle Abueva-Fernando and her husband Bey Fernando opened this garden restaurant on Sapang Buho Road in Barangay Dalig in 1997. Southeast Asian-inspired dishes come on her own stoneware, which is sold in the shop, and pottery workshops can be arranged.",
+        "tip": "It has kept Wednesday to Sunday hours; message ahead for workshops and weekend tables.",
+        "photo_query": "Crescent Moon Cafe Antipolo"
+      },
+      {
+        "name": "Sumulong Highway viewpoints",
+        "type": "viewpoint",
+        "desc": "The winding highway from Marikina up to downtown Antipolo is lined with restaurants and bars that face west over Metro Manila. After dark the city lights spread out below, the view Antipolo is known for.",
+        "tip": "Come on a weekday evening and choose a place with a deck; parking along the highway is tight on weekends.",
+        "photo_query": "Sumulong Highway Antipolo night view"
+      },
+      {
+        "name": "Kasoy and suman stalls",
+        "type": "market",
+        "desc": "Stalls on the side streets around the cathedral, with more near the public market on Sumulong Highway, sell roasted cashews, suman sa ibos and suman sa lihiya, plus mangoes in season.",
+        "tip": "Buy on your way out of town and ask for kasoy roasted that day.",
+        "photo_query": "Antipolo kasoy suman stalls"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Suman sa ibos",
+        "desc": "Glutinous rice cooked in coconut milk and wrapped in palm leaves, the kakanin most tied to Antipolo and a star of its May festival.",
+        "where": "Stalls around Antipolo Cathedral"
+      },
+      {
+        "name": "Kasoy",
+        "desc": "Cashews grown in the area and sold roasted, Antipolo's best-known pasalubong.",
+        "where": "Stalls near the cathedral and by the public market on Sumulong Highway"
+      },
+      {
+        "name": "Mangga",
+        "desc": "Locally grown mangoes, the third product honored in the city's Sumakah festival, sold fresh in season.",
+        "where": "Fruit stalls downtown"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Maytime Festival (Sumakah Festival)",
+        "when": "May, with the grand parade usually on May 1",
+        "desc": "A month of street dancing, food fairs and cultural shows run by the city government. The Sumakah name joins suman, mangga, kasoy and hamaka, and the festival promotes the city's signature products."
+      },
+      {
+        "name": "Pilgrimage season and Alay Lakad",
+        "when": "May to July; the overnight walks are on the nights before Good Friday and May 1",
+        "desc": "Devotees walk from Manila up to the cathedral through the night to pray to the Virgin of Antipolo, protector of travelers since the galleon crossings between Acapulco and Manila."
+      }
+    ],
+    "history": {
+      "heading": "A shrine town in the hills",
+      "body": "Franciscan missionaries reached the area in 1578, and the Jesuits took over in 1591 and organized the settlement into a parish. The town is named after the tipolo, a breadfruit relative that once grew thickly on these slopes. In 1626 Governor-General Juan Niño de Tabora brought the image of Our Lady of Peace and Good Voyage from Acapulco, and its link to safe sea crossings made Antipolo a major pilgrimage town.\n\nThe old church was destroyed in 1945 and rebuilt from 1948 to 1954. Antipolo became a city in 1998 and was later named the capital of Rizal, and its cathedral was solemnly declared an international shrine in 2024.",
+      "source": "https://en.wikipedia.org/wiki/Antipolo"
+    },
+    "getting_there": {
+      "intro": "Antipolo borders Marikina and Pasig on the eastern edge of Metro Manila, up Sumulong Highway, Marcos Highway or Ortigas Avenue Extension.",
+      "methods": [
+        {
+          "icon": "train",
+          "title": "By LRT-2 to Antipolo station",
+          "subtitle": "then a jeepney or tricycle uphill",
+          "detail": "The line ends at Antipolo station in Masinag; from there take a jeepney or tricycle up to the cathedral area."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus or UV Express",
+          "subtitle": "about 1 to 2 hours",
+          "detail": "City buses from Cubao and Quiapo end at the Robinsons mall on Sumulong Circle, and vans leave from Araneta Center Cubao and Shangri-La Plaza."
+        },
+        {
+          "icon": "car",
+          "title": "By car via Sumulong or Marcos Highway",
+          "subtitle": "about 1 hour from Ortigas in light traffic",
+          "detail": "Sumulong Highway passes the viewpoint restaurants on the way up; Marcos Highway is the road toward Boso-Boso and Mount Purro."
+        }
+      ],
+      "footer": "Tricycles are everywhere downtown; hire a car or tricycle for Boso-Boso and Mount Purro, where jeepneys are scarce."
+    },
+    "local_tip": "Pinto is closed on Mondays and Crescent Moon on Mondays and Tuesdays, so give those days to the cathedral and the falls, and keep Sumulong Highway for after dark.",
+    "faq": [
+      {
+        "question": "When is the Antipolo pilgrimage season?",
+        "answer": "May to July. The busiest nights are the overnight walks from Manila before May 1 and before Good Friday."
+      },
+      {
+        "question": "How do I get to Antipolo by train?",
+        "answer": "Take LRT-2 to its last stop, Antipolo station in Masinag, then a jeepney or tricycle uphill to the cathedral and Hinulugang Taktak."
+      },
+      {
+        "question": "Can you swim at Hinulugang Taktak?",
+        "answer": "Not in the river or under the falls, which are closed to bathing because of pollution. The park has a separate swimming pool."
+      },
+      {
+        "question": "What pasalubong should I buy in Antipolo?",
+        "answer": "Suman sa ibos, roasted kasoy and, in season, mangoes, sold at stalls around the cathedral and near the public market."
+      },
+      {
+        "question": "Is one day enough for Antipolo?",
+        "answer": "One day covers the shrine, the falls, Pinto and a dinner with a view. Add a night if you want Mount Purro or Boso-Boso."
+      }
+    ],
+    "tags": ["Pilgrimage", "Art museums", "Waterfalls", "City views", "Suman and kasoy"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Antipolo",
+      "https://en.wikipedia.org/wiki/Antipolo_Cathedral",
+      "https://en.wikipedia.org/wiki/Hinulugang_Taktak",
+      "https://en.wikipedia.org/wiki/Pinto_Art_Museum",
+      "https://www.pintoart.org/museum",
+      "https://en.wikipedia.org/wiki/Bosoboso_Church",
+      "https://en.wikivoyage.org/wiki/Antipolo",
+      "https://news.abs-cbn.com/life/03/20/21/mount-purro-nature-reserve-offers-quick-nature-fix-near-metro-manila",
+      "https://news.abs-cbn.com/life/09/05/20/antipolo-eats-crescent-moon-cafe-offers-artistic-garden-dining-near-the-metro",
+      "https://ptvnews.ph/savoring-antipolos-tasty-kasoy/",
+      "https://philstar.com/opinion/2016/04/12/1572343/national-treasures",
+      "https://rizalprovince.ph/pages/tourism-festival.html",
+      "https://rizalprovince.ph/pages/tourism-churches.html"
+    ]
+  },
+  {
+    "psgc": "045803000",
+    "town": "Baras",
+    "province": "Rizal",
+    "thin": false,
+    "lede": "Baras is a small town on the eastern shore of Laguna de Bay that climbs into the Sierra Madre foothills along Marcos Highway. It is known for Masungi Georeserve, the limestone conservation area with rope courses over the karst, and for its 1686 adobe church, now a National Cultural Treasure.",
+    "summary": [
+      "Masungi Georeserve is by advance booking only, for private groups, at least three days ahead and about a week ahead for weekends.",
+      "The town has two halves: the old poblacion on Manila East Road near the lake, and the upland barangay of Pinugay along Marcos Highway.",
+      "St. Joseph Church in the poblacion was finished in 1686, has no ceiling, and fruit bats roost among its exposed roof trusses.",
+      "The fiesta of San Jose de Baras is on March 19, and the Tromba Festival follows on May 1.",
+      "Places to eat and stay are limited, so plan meals and nights in Antipolo, Tanay or Morong."
+    ],
+    "why": "At Masungi you walk through protected karst forest with a ranger, on trails built around the rocks rather than through them. Down in the poblacion, the barn-like adobe church is one of the oldest in Rizal and an easy stop on the lakeshore road.",
+    "when": "November to April gives the driest trails at Masungi, and those months book up first. March 19, the town fiesta, is the liveliest day in the poblacion.",
+    "where_to_base": "Most visitors drive in from Metro Manila for the day. For an overnight, Antipolo has the most choice on the Marcos Highway side, while Tanay and Morong are closer to the poblacion.",
+    "who": "Hikers and nature lovers who plan ahead, church heritage fans and road-trippers on the Marcos Highway or lakeshore routes.",
+    "spots": [
+      {
+        "name": "Masungi Georeserve",
+        "type": "park",
+        "desc": "A conservation area on a limestone karst ridge at Kilometer 47 of Marcos Highway, set up in 1996 and run by the Masungi Georeserve Foundation. Ranger-led groups follow the Discovery Trail over hanging bridges, a giant rope hammock called Duyan and a net platform called Sapot, while the Legacy Trail leads into tree-planting and restoration areas.",
+        "tip": "Book through the official website at least three days ahead, or a week ahead for weekends, and wear shoes with good grip for the sharp rocks.",
+        "photo_query": "Masungi Georeserve Sapot"
+      },
+      {
+        "name": "Baras Church (Diocesan Shrine and Parish of St. Joseph)",
+        "type": "church",
+        "desc": "Begun in 1682 when the town moved to its present site and finished in 1686, the church mixes fortress and barn-style Baroque with unplastered adobe walls. The ceiling is gone, leaving wooden trusses where fruit bats roost, and the venerated image of San Jose de Baras is often dressed in embroidered capes. It became a diocesan shrine in 2021 and a National Cultural Treasure in 2025.",
+        "tip": "It is on San Jose Street in the poblacion, just off Manila East Road; visit on a weekday when it is quiet.",
+        "photo_query": "Baras Church Rizal"
+      },
+      {
+        "name": "Palo Alto Falls",
+        "type": "waterfall",
+        "desc": "A waterfall of about 60 feet that drops into a concrete pool inside the Palo Alto Leisure and Residential Estates in Barangay Pinugay, near the Tanay boundary off Marcos Highway. A stairway of 249 concrete steps leads from the parking area to the falls, and the estate's clubhouse has pools and picnic huts.",
+        "tip": "The flow is weakest in the dry months and opening days have changed over the years, so check the Palo Alto Rizal Facebook page before driving out.",
+        "photo_query": "Palo Alto Falls Baras Rizal"
+      },
+      {
+        "name": "Baras Kasarinlan Eco-Park",
+        "type": "park",
+        "desc": "A public park in Barangay Santiago, nicknamed Banggandang Baras, or beautiful Baras. The town runs it as a green space with picnic areas, biking paths, renewable energy features and spots for fishing along the lake.",
+        "tip": "Take a tricycle from the poblacion in the late afternoon, when the lake breeze picks up.",
+        "photo_query": "Baras Kasarinlan Eco-Park"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Suman and kasoy",
+        "desc": "We could not confirm a dish that is Baras's own. Rizal's best-known pasalubong, suman and roasted cashews, comes from Antipolo, which you pass on the Marcos Highway route.",
+        "where": "Stalls around Antipolo Cathedral"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of San Jose de Baras",
+        "when": "March 19",
+        "desc": "The town fiesta centers on the centuries-old image of San Jose de Baras, with an evening fiesta Mass at the shrine followed by a solemn procession through the poblacion."
+      },
+      {
+        "name": "Tromba Festival",
+        "when": "May 1",
+        "desc": "A Holy Mass, a pagoda parade on the Baras River, street dancing and a shared meal mark this festival, which the province traces to an old Spanish-era religious celebration."
+      }
+    ],
+    "history": {
+      "heading": "A mission that moved to the lake",
+      "body": "Franciscan missionaries Juan de Placencia and Diego de Oropesa founded the settlement in 1595 as a mission station of Morong, first called Visita de Santiago, at an older site in what is now Boso-Boso, Antipolo. In 1682 the town moved to its present location, and the friars began the adobe church that was finished in 1686 and rededicated to Saint Joseph.\n\nBaras was razed on March 10, 1945, in the last months of the Japanese occupation, but the church still stands as the town's landmark. Its uplands along Marcos Highway later became the Masungi Georeserve, set up in 1996 to protect the limestone karst and its forest.",
+      "source": "https://en.wikipedia.org/wiki/Baras,_Rizal"
+    },
+    "getting_there": {
+      "intro": "Baras is about 49 km east of Manila. Masungi and Pinugay are on Marcos Highway in the uplands, while the poblacion and the church are on Manila East Road by the lake.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By car via Marcos Highway",
+          "subtitle": "about 1.5 to 2 hours from Metro Manila",
+          "detail": "Drive east through Antipolo on Marcos Highway to Kilometer 47 for Masungi, and continue toward the Tanay boundary for Palo Alto."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney from Cogeo",
+          "subtitle": "for Pinugay and Palo Alto",
+          "detail": "Jeepneys bound for Sampaloc, Tanay leave from Cogeo Gate 2 and pass the Palo Alto gate on Marcos Highway; tell the driver your stop."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney along Manila East Road",
+          "subtitle": "about 2 to 3 hours from EDSA",
+          "detail": "Jeepneys from EDSA Crossing and Starmall bound for Tanay run along the lakeshore road through Morong and the Baras poblacion."
+        }
+      ],
+      "footer": "Within the poblacion a tricycle is all you need. A private car or hired van is the easiest way to keep to a Masungi booking time."
+    },
+    "local_tip": "With a car, do Masungi in the morning, then come down through Tanay to Manila East Road and stop at the Baras church on the way home instead of backtracking on Marcos Highway.",
+    "faq": [
+      {
+        "question": "Is Masungi Georeserve in Baras or Tanay?",
+        "answer": "Masungi's address is Kilometer 47, Marcos Highway, Baras. The georeserve reaches toward the Tanay boundary, so some listings place it in Tanay."
+      },
+      {
+        "question": "Do I need a reservation for Masungi?",
+        "answer": "Yes. Visits are arranged ahead through the official website or accredited partners, for private groups only, at least three days ahead and about a week ahead for weekends."
+      },
+      {
+        "question": "What is special about Baras Church?",
+        "answer": "It was finished in 1686, has bare adobe walls and no ceiling, and was declared a National Cultural Treasure in 2025. Fruit bats roost in its exposed roof trusses."
+      },
+      {
+        "question": "Is this the same Baras as the one in Catanduanes?",
+        "answer": "No. This Baras is in Rizal province, east of Metro Manila. Baras in Catanduanes is a separate town in the Bicol region."
+      },
+      {
+        "question": "When is the Baras fiesta?",
+        "answer": "March 19, the feast of San Jose de Baras. The Tromba Festival, with a pagoda parade on the Baras River, is on May 1."
+      }
+    ],
+    "tags": ["Masungi", "Karst trails", "Heritage church", "Waterfalls", "Day trip"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baras,_Rizal",
+      "https://en.wikipedia.org/wiki/Baras_Church",
+      "https://en.wikipedia.org/wiki/Masungi_Georeserve",
+      "https://www.masungigeoreserve.com/georeserve-policies",
+      "https://barasrizal.gov.ph/festivities",
+      "https://barasrizal.gov.ph/where-to-go/eco-nature/",
+      "https://rizalprovince.ph/pages/tourism-nature.html",
+      "https://rizalprovince.ph/pages/tourism-festival.html",
+      "https://rizalprovince.ph/pages/tourism-churches.html",
+      "https://www.traveling-up.com/palo-alto-falls-leisure-park-in-baras-rizal",
+      "https://mb.com.ph/2024/03/18/catholics-celebrate-feast-of-saint-joseph-on-march-19"
+    ]
+  },
+  {
+    "psgc": "045804000",
+    "town": "Binangonan",
+    "province": "Rizal",
+    "thin": false,
+    "lede": "Binangonan is a lakeshore town on the Morong Peninsula and the main jumping-off point for Talim Island, the largest island in Laguna de Bay. Visitors come for the island boats and the Mount Tagapo hike, the Angono-Binangonan Petroglyphs in Barangay Bilibiran, a church from the 1790s and a hilltop Calvary over the lake.",
+    "summary": [
+      "Boats to Talim Island leave from the fish port in the town proper, known locally as Pritil; they go when full, so start early.",
+      "Mount Tagapo is an easy to moderate day hike from Barangay Janosa on Talim, with a bare summit and views all around the lake.",
+      "The petroglyph site, officially in Binangonan, is a National Museum site museum and was receiving visitors Tuesday to Sunday in 2026, with free entry.",
+      "Santa Ursula Church, built from 1792 to 1800, was declared a National Cultural Treasure in 2025.",
+      "Good Friday here is long: the procession of more than 60 floats can run until dawn the next day."
+    ],
+    "why": "Binangonan puts you on the lake itself: the morning catch at the fish port, outrigger boats across to Talim and a mountain climb in the middle of Laguna de Bay. On the mainland, the country's oldest known rock art and a heritage church make it more than a place to catch a boat.",
+    "when": "November to April is best for Talim and Mount Tagapo, when the weather is drier; start hiking by 7:30 am to beat the heat on the exposed summit. Holy Week and the October fiesta of Santa Ursula bring the biggest crowds to the town proper.",
+    "where_to_base": "Thunderbird Resorts Rizal on Eastridge Avenue is the town's best-known hotel, with lake views by day and the Manila skyline at night. Otherwise, day-trip from Metro Manila or stay in Antipolo.",
+    "who": "Day hikers, archaeology and church heritage fans, Holy Week pilgrims and anyone curious about life on Laguna de Bay.",
+    "spots": [
+      {
+        "name": "Angono-Binangonan Petroglyphs",
+        "type": "heritage",
+        "desc": "Though the carvings carry Angono's name, the National Museum's site museum stands in Barangay Bilibiran, Binangonan. A short tunnel through the ridge leads to a rock shelter whose wall bears 127 engraved human and animal figures dated to around 3000 BC, seen from a viewing deck, with an information building that explains the finds.",
+        "tip": "Visitors in 2026 found it open Tuesday to Sunday, about 9 am to 5 pm, with free entry; bring a valid ID to register and binoculars for the faint lines.",
+        "photo_query": "Angono-Binangonan Petroglyphs Site Museum"
+      },
+      {
+        "name": "Santa Ursula Parish Church",
+        "type": "church",
+        "desc": "Binangonan's parish church in Barangay Libid was built between 1792 and 1800 for a parish founded in 1621, and it has carried an NHCP marker since 2021. The facade, the nave and the altar with its image of Saint Ursula are the parts to see, and the church was declared a National Cultural Treasure in 2025.",
+        "tip": "Visit on a weekday morning, then head down to the fish port in the town proper.",
+        "photo_query": "Santa Ursula Parish Church Binangonan"
+      },
+      {
+        "name": "Kalbaryo (Mount Calvary)",
+        "type": "viewpoint",
+        "desc": "A hilltop shrine in Barangay Libid reached by a stairway of more than 288 steps, topped by a large cross and an image of the Virgin Mary. The top looks over the town and Laguna de Bay, and the hill fills with pilgrims during Holy Week.",
+        "tip": "It is a short ride from the parish church or about 30 minutes on foot from the town proper; signs to the entrance are poor, so ask locals, and note it has been closed on Mondays.",
+        "photo_query": "Kalbaryo Binangonan"
+      },
+      {
+        "name": "Binangonan Fish Port (Pritil)",
+        "type": "market",
+        "desc": "The working port in the town center where fishers land the catch from Laguna de Bay and traders bargain for it before it goes to nearby markets. It is also where the large outrigger boats load passengers for the barangays of Talim Island throughout the day.",
+        "tip": "Come at dawn for the freshest fish, or at dusk to watch islanders heading home.",
+        "photo_query": "Binangonan Fish Port Pritil"
+      },
+      {
+        "name": "Mount Tagapo, Talim Island",
+        "type": "mountain",
+        "desc": "Talim is the largest lake island in Laguna de Bay, and 17 of its barangays on the western side belong to Binangonan. Its high point, Mount Tagapo (438 m), locally called Bundok Susong Dalaga, is a climb of about two hours from Barangay Janosa, and the bare summit looks over the lake to the Metro Manila skyline, Makiling, Banahaw and the Sierra Madre.",
+        "tip": "Take a public boat from Pritil to Janosa (about 45 minutes to 1.5 hours with stops), register with an ID and take the assigned guide at the barangay hall, and be back at the Janosa pier by mid-afternoon for the last boat.",
+        "photo_query": "Mount Tagapo Talim Island"
+      },
+      {
+        "name": "Thunderbird Resorts Rizal",
+        "type": "resort area",
+        "desc": "A hotel and casino resort on Eastridge Avenue in the hills above town, close to the East Ridge golf course. It has 43 rooms, an outdoor pool and a casino, with views of Laguna de Bay by day and the Manila skyline at night.",
+        "tip": "It is the most convenient base for an early visit to the petroglyph site nearby; book ahead for weekends.",
+        "photo_query": "Thunderbird Resorts Rizal Binangonan"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Laguna de Bay fish",
+        "desc": "Binangonan is a major source of freshwater fish such as dulong, ayungin, biya, kanduli and gurami, landed every morning at the town's fish port.",
+        "where": "Binangonan Fish Port and the public market"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of Santa Ursula",
+        "when": "October 21, with activities starting about a week before",
+        "desc": "The town's patroness has been honored here for four centuries; the 2025 fiesta marked her 404th feast in Binangonan with several days of activities leading up to the day."
+      },
+      {
+        "name": "Good Friday procession and Gewang-Gewang",
+        "when": "Good Friday, Holy Week",
+        "desc": "Santa Ursula Parish leads a procession of more than 60 pasos that starts in the late afternoon and can end near dawn. Devotees of the Santo Entierro, called the Gewang-Gewang after the swaying of its carroza, keep pulling it through the streets long after the other floats are done."
+      }
+    ],
+    "history": {
+      "heading": "A lake town older than its church",
+      "body": "The carvings at the Angono-Binangonan Petroglyphs show that people were living on this side of the lake in the Neolithic period. In Spanish times Binangonan began as a visita of Morong; Franciscan missionaries helped make it a separate parish in 1621, and the present church of Santa Ursula went up between 1792 and 1800.\n\nThe town's long shoreline, including the western half of Talim Island, made fishing its backbone, and the fish port is still where the island boats come and go. Binangonan today has 40 barangays, 23 on the mainland and 17 on Talim.",
+      "source": "https://en.wikipedia.org/wiki/Binangonan"
+    },
+    "getting_there": {
+      "intro": "Binangonan is about 34 km east of Manila, reached through Taytay and Angono on Manila East Road.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By UV Express or jeepney",
+          "subtitle": "about 1.5 to 2.5 hours",
+          "detail": "Binangonan-bound vans leave from EDSA Shaw, and jeepneys run from Cubao near Farmers Market and Ali Mall; ask to be dropped at Pritil for the port."
+        },
+        {
+          "icon": "car",
+          "title": "By car via Ortigas Avenue Extension",
+          "subtitle": "about 1 to 1.5 hours from Ortigas",
+          "detail": "Take Ortigas Avenue Extension to Taytay, then Manila East Road through Angono into Binangonan."
+        },
+        {
+          "icon": "boat",
+          "title": "By public boat to Talim Island",
+          "subtitle": "about 45 minutes to 1.5 hours",
+          "detail": "Bangkas leave the fish port when full, roughly from 5 am to 6 pm, stopping at island barangays such as Janosa."
+        }
+      ],
+      "footer": "Tricycles connect the highway, the town center, the port and Kalbaryo."
+    },
+    "local_tip": "Ask the boat crew for the last return time the moment you board for Talim, and plan to be back at the island pier an hour before it.",
+    "faq": [
+      {
+        "question": "How do I get to Talim Island from Binangonan?",
+        "answer": "Go to the fish port in the town proper, called Pritil, and take a public bangka. Boats leave when full and stop at several island barangays, so set aside the whole morning."
+      },
+      {
+        "question": "How hard is the Mount Tagapo hike?",
+        "answer": "It is an easy to moderate climb of about two hours from Barangay Janosa. Registration and a local guide at the barangay hall are required, and the summit has no shade."
+      },
+      {
+        "question": "Are the Angono Petroglyphs in Angono or Binangonan?",
+        "answer": "The site museum is in Barangay Bilibiran, Binangonan, near the Angono boundary. It was open Tuesday to Sunday in 2026 with free entry."
+      },
+      {
+        "question": "When is the Binangonan fiesta?",
+        "answer": "The feast of Santa Ursula is on October 21, with activities in the days before. Good Friday also draws crowds for the long procession."
+      }
+    ],
+    "tags": ["Talim Island", "Mount Tagapo", "Petroglyphs", "Heritage church", "Laguna de Bay"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Binangonan",
+      "https://en.wikipedia.org/wiki/Binangonan_Church",
+      "https://en.wikipedia.org/wiki/Angono_Petroglyphs",
+      "https://www.nationalmuseum.gov.ph/our-museums/site-area-and-regional-museums/rizal",
+      "https://en.wikipedia.org/wiki/Mount_Tagapo",
+      "https://en.wikipedia.org/wiki/Talim_Island",
+      "https://lakbaypinas.com/mt-tagapo-hiking-guide-talim-island-rizal/",
+      "https://www.pinoytravelogue.com/2020/07/dapithapon-sa-pritil-binangoan-rizal.html",
+      "https://cvent.com/venues/rizal/resort/thunderbird-resorts-rizal/venue-86507f46-d20d-4ce6-aa34-0dd542d9e988",
+      "https://rizalprovince.ph/pages/tourism-history.html",
+      "https://rizalprovince.ph/pages/tourism-churches.html",
+      "https://wanderlog.com/place/details/5991853/kalbaryo-binangonan",
+      "https://tribune.net.ph/2026/04/06/in-binangonan-good-friday-procession-lasts-almost-12-hours",
+      "https://mb.com.ph/2025/10/18/binangonan-kicks-off-festival-day-activities"
+    ]
+  },
+  {
+    "psgc": "045805000",
+    "town": "Cainta",
+    "province": "Rizal",
+    "thin": true,
+    "lede": "Cainta is a dense suburban town on Metro Manila's eastern edge, along Ortigas Avenue Extension, and the self-styled bibingka capital of the Philippines. Travelers stop for its kakanin, a church whose old facade survived the Philippine-American War, and the SumBingTik festival that peaks every December 1.",
+    "summary": [
+      "Cainta is mostly residential and commercial, so plan half a day for the church, a kakanin stop and the monument at Cainta Junction.",
+      "Cainta bibingka is not the puffed Christmas rice cake: it is sticky and dense, closer to biko, and topped with latik.",
+      "The Our Lady of Light church kept its original facade through the 1899 burning; the rest was rebuilt from 1966 to 1968.",
+      "December 1 is the town's big day, with the feast of Our Lady of Light, the foundation anniversary and the close of the SumBingTik Festival.",
+      "Traffic on Ortigas Avenue Extension is heavy at rush hour, so come mid-morning or on a weekend."
+    ],
+    "why": "Cainta keeps the kakanin tradition of Manila's eastern suburbs alive, and at least one shop still bakes its bibingka in a brick oven. The church facade and the story of the Indian sepoys who settled here in the 1760s give a short stop some depth.",
+    "when": "Any month works for a food stop. Come in the last week of November up to December 1 for SumBingTik, or in Holy Week for the Cenakulo of Barrio Dayap.",
+    "where_to_base": "There is no need to stay overnight; Cainta sits right next to Ortigas and Pasig, which have plenty of hotels.",
+    "who": "Food lovers hunting for kakanin, church heritage visitors and anyone passing through on the way to Antipolo or the lakeshore towns.",
+    "spots": [
+      {
+        "name": "Cainta Church (Diocesan Shrine and Parish of Our Lady of Light)",
+        "type": "church",
+        "desc": "Jesuit Father Gaspar Marco began the stone church in 1707, and a painting of Our Lady of Light arrived from Sicily in 1727 to become the patroness. The church burned in March 1899 during fighting in the Philippine-American War and stood in ruins until it was rebuilt behind the original facade from 1966 to 1968; the present image is a recreation by Fernando Amorsolo.",
+        "tip": "It is on A. Bonifacio Avenue in Barangay San Andres; look for the historical marker, since the church was declared a historical site in 2007 for its role in the war.",
+        "photo_query": "Cainta Church Our Lady of Light"
+      },
+      {
+        "name": "Aling Kika's bibingka",
+        "type": "market",
+        "desc": "A long-running kakanin shop on Bonifacio Avenue in Barangay Santo Domingo that bakes its bibingka in a brick oven, or pugon. Its Cainta-style bibingka is sticky like biko and topped with latik, and the shop also sells coco jam.",
+        "tip": "Go mid-morning on a weekday to avoid the rush-hour crawl, and buy a box for the trip home.",
+        "photo_query": "Aling Kika's bibingka Cainta"
+      },
+      {
+        "name": "Ang Sepoy at ang Maglalatik Monument",
+        "type": "landmark",
+        "desc": "A monument at Cainta Junction that pairs a sepoy, one of the Indian soldiers who deserted the British during the occupation of the 1760s and settled in Cainta, with a maglalatik, a maker of latik. It nods to two things the town is known for: its sepoy descendants in Barrio Dayap and its kakanin.",
+        "tip": "Cainta Junction is a major intersection, so view it from the sidewalk instead of stopping a car there.",
+        "photo_query": "Sepoy Maglalatik monument Cainta"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Cainta bibingka",
+        "desc": "Sticky rice cooked with coconut milk and topped with latik, closer in texture to biko than to the puffed Christmas bibingka. Cainta calls itself the bibingka capital and is said to have baked the biggest rice cake ever made.",
+        "where": "Aling Kika's on Bonifacio Avenue, Santo Domingo"
+      },
+      {
+        "name": "Suman",
+        "desc": "Leaf-wrapped glutinous rice cakes, often eaten with latik, and one of the three kakanin behind the SumBingTik name.",
+        "where": "Kakanin shops around town"
+      },
+      {
+        "name": "Latik and coco jam",
+        "desc": "Toasted coconut curds and the thick coconut jam that go on Cainta kakanin, also sold by the jar.",
+        "where": "Aling Kika's and other kakanin shops"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "SumBingTik Festival",
+        "when": "Late November to December 1",
+        "desc": "First held in 2014, the week-long festival takes its name from suman, bibingka and latik and runs from the November 30 feast of Saint Andrew, the town's first patron, to December 1, the feast of Our Lady of Light and Cainta Day. Expect the Caindakan sa Kalsada street dance parade, contests and plenty of kakanin."
+      },
+      {
+        "name": "Cenakulo of Barrio Dayap",
+        "when": "Holy Week",
+        "desc": "A Lenten passion play that grew out of a 1904 devotion in Barrio Dayap and has been staged in an open field since 1966. Over the years it has expanded to include Old Testament stories."
+      }
+    ],
+    "history": {
+      "heading": "Salcedo, sepoys and a burned church",
+      "body": "Juan de Salcedo's Spanish force fought the village of Cainta in 1571, and the town counts its founding from that year. Jesuits began its first stone church in 1707, and in 1727 a painting of Our Lady of Light arrived and became the patroness. During the British occupation of the 1760s, Indian sepoys who deserted the British army settled in one of Cainta's barrios and married local women, and their descendants are still associated with Barrio Dayap.\n\nIn March 1899, during the Philippine-American War, American troops drove Filipino fighters out of Cainta and the town burned, church included. The church was rebuilt behind its surviving facade in the 1960s, and Cainta has since grown into a dense suburb on Metro Manila's eastern edge.",
+      "source": "https://en.wikipedia.org/wiki/Cainta"
+    },
+    "getting_there": {
+      "intro": "Cainta is about 17 km east of Manila, between Pasig, Marikina, Antipolo and Taytay.",
+      "methods": [
+        {
+          "icon": "train",
+          "title": "By LRT-2 to Marikina-Pasig station",
+          "subtitle": "then a short jeepney or tricycle ride",
+          "detail": "The station sits near Cainta's northern tip; ride south into town for the church and Bonifacio Avenue."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney or UV Express on Ortigas Avenue Extension",
+          "subtitle": "about 45 minutes to 1.5 hours from Ortigas",
+          "detail": "Jeepneys and vans bound for Cainta, Taytay and Antipolo run along Ortigas Avenue Extension; get off at Cainta Junction."
+        }
+      ],
+      "footer": "Off the main roads, hail a tricycle."
+    },
+    "local_tip": "Buy bibingka in the morning when the first batches come out of the oven, and come back on December 1 if you want to see the town at its liveliest.",
+    "faq": [
+      {
+        "question": "Why is Cainta called the bibingka capital?",
+        "answer": "Bibingka has long been the town's signature kakanin, Cainta is said to have baked the biggest rice cake ever, and its yearly SumBingTik festival is built around bibingka, suman and latik."
+      },
+      {
+        "question": "Is Cainta bibingka the same as Christmas bibingka?",
+        "answer": "No. The Cainta kind is sticky and dense, closer to biko, and topped with latik. The rice-flour bibingka sold during Simbang Gabi is a different cake."
+      },
+      {
+        "question": "When is the Cainta fiesta?",
+        "answer": "December 1, the feast of Our Lady of Light and the town's foundation day, at the end of the week-long SumBingTik Festival."
+      },
+      {
+        "question": "How long should I spend in Cainta?",
+        "answer": "Half a day covers the church, the monument at Cainta Junction and a kakanin stop. It pairs well with Antipolo or Angono on the same trip."
+      }
+    ],
+    "tags": ["Kakanin", "Bibingka", "Heritage church", "SumBingTik", "Food trip"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cainta",
+      "https://en.wikipedia.org/wiki/Cainta_Church",
+      "https://en.wikipedia.org/wiki/SumBingTik_Festival",
+      "https://rizalprovince.ph/pages/tourism-festival.html",
+      "https://rizalprovince.ph/pages/tourism-churches.html",
+      "https://www.philstar.com/nation/2020/04/08/2006330/cainta-businesses-and-residents-help-out-any-way-they-kakanin",
+      "https://www.kkday.com/en/blog/39755/asia-philippines-the-best-pasalubong-you-can-bring-home-from-rizal",
+      "https://sites.google.com/view/cainta-rizal-heritage/food",
+      "https://mb.com.ph/2025/11/28/caintas-11th-sumbingtik-festival-2025-showcases-towns-culture-and-tradition"
+    ]
+  },
+  {
+    "psgc": "045806000",
+    "town": "Cardona",
+    "province": "Rizal",
+    "thin": false,
+    "lede": "Cardona is a fishing town on the hilly eastern side of the Morong Peninsula that also governs the eastern part of Talim Island. It is a quiet stop on the lakeshore road, with a shrine to a crowned Marian image, a ferry to the island and handmade bamboo arches every December.",
+    "summary": [
+      "The Cardona ferry port on Santos Street in Barangay Patunhay is where boats leave for the eastern barangays of Talim Island.",
+      "Mount Tagapo can be climbed from Barangay Lambac on the Cardona side; this eastern trail is steeper than the usual Janosa route from Binangonan.",
+      "La Virgen de Sapao, the patroness, received a pontifical coronation on October 7, 2022, and early October is the town's busiest stretch.",
+      "In December the town lights up handmade bamboo arches for the Kaluskos Kawayan festival.",
+      "Skip swimming in Laguna de Bay: the lake is used heavily for fishing and the water is not considered safe."
+    ],
+    "why": "Cardona shows the lakeshore at an easy pace, with fishing boats, hillside streets and a ferry to the quieter eastern side of Talim Island. It is also the start of the quieter eastern trail up Mount Tagapo.",
+    "when": "November to April is the driest time for Talim and the Lambac trail. Come in early October for the Sapao-an celebrations and the lake regatta, or in December to see the bamboo arches lit.",
+    "where_to_base": "Cardona has very little lodging, so most visitors come on a day trip from Metro Manila or Antipolo, often pairing it with Binangonan or Morong.",
+    "who": "Slow travelers, hikers who want a quieter Talim route, Marian devotees and anyone driving the Laguna de Bay towns.",
+    "spots": [
+      {
+        "name": "Cardona Church (Diocesan Shrine and Parish of Our Lady of the Holy Rosary)",
+        "type": "church",
+        "desc": "The main church on Manila East Road in Barangay Real enshrines La Virgen de Sapao, an image of Our Lady of the Holy Rosary that local legend says kept returning to the church with amorseco grass on her robe, a sign linked to the Sapao area. The parish marked its 150th year in 2022, the same year Cardinal José Advincula crowned the image on behalf of Pope Francis.",
+        "tip": "Come around October 6 and 7 for the feast and processions, or on a weekday morning for a quiet visit.",
+        "photo_query": "Cardona Church Rizal Virgen de Sapao"
+      },
+      {
+        "name": "Talim Island (Cardona side)",
+        "type": "island",
+        "desc": "Seven of Talim's 24 barangays, among them Lambac, Balibago, Navotas and Tuna, belong to Cardona and face the town across the water. Islanders live mostly from bamboo furniture-making and lake fishing, and from Lambac a steep trail climbs Mount Tagapo (438 m), the island's highest point.",
+        "tip": "Boats leave from the ferry port on Santos Street in Patunhay; confirm the last return trip before you cross, and arrange a guide if you plan to hike.",
+        "photo_query": "Talim Island Cardona"
+      },
+      {
+        "name": "Cardona Rock Garden",
+        "type": "other",
+        "desc": "A spread of large, naturally shaped boulders and jagged rocks in Barangay Dalig, beside the University of Rizal System campus. The provincial tourism office lists it as an unusual geological site.",
+        "tip": "Go in the early morning or late afternoon, when the light is softer and the rocks are cooler to walk around.",
+        "photo_query": "Cardona Rock Garden Rizal"
+      },
+      {
+        "name": "Cardona Veterans Park",
+        "type": "park",
+        "desc": "A small green space beside the municipal hall on Manila East Road that honors the town's veterans. It has a statue of José Rizal and a sculpture by Angono artist Nemi Miranda showing the Philippines as a mother mourning a fallen son.",
+        "tip": "It is on the same road as the church in Barangay Real, so see both in one stop.",
+        "photo_query": "Cardona Heroes Park Rizal"
+      },
+      {
+        "name": "Cardona Public Market and ferry port",
+        "type": "market",
+        "desc": "The public market and the Talim ferry port share Santos Street in Barangay Patunhay, down by the water. This is where the lake catch is sold and the island boats load passengers and goods.",
+        "tip": "Come in the morning for fish and to watch the boats fill up for Talim.",
+        "photo_query": "Cardona Rizal port Laguna de Bay"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Fresh lake fish",
+        "desc": "Cardona is a fishing town that is planning its future around fish farming, so the morning catch from Laguna de Bay and its fish pens is the food to look for.",
+        "where": "Cardona Public Market, Santos Street"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Sapao-an Festival and feast of La Virgen de Sapao",
+        "when": "October 6, leading into the October 7 feast",
+        "desc": "A thanksgiving celebration for the patroness, followed by the feast of Our Lady of the Holy Rosary on October 7, the date of her 2022 pontifical coronation."
+      },
+      {
+        "name": "Cardona Regatta",
+        "when": "October 5",
+        "desc": "Motorized and paddle boat races on the lake in honor of the feast of Saint Francis, a test of the local boatmen's skill and stamina."
+      },
+      {
+        "name": "Kaluskos Kawayan (Pista ng Arkong Kawayan)",
+        "when": "December, with the arches lit from December 1",
+        "desc": "Artisans build arches from bamboo and cut decorations into them with bolos, the same folk craft used for fiestas and weddings. The name comes from the squeaking sound the bamboo makes as it is worked."
+      }
+    ],
+    "history": {
+      "heading": "A hill town nearly ringed by water",
+      "body": "Cardona was created in 1855 as a town of the old District of Morong. One account says Franciscan friars named it after Cardona in Spain, which also sits on a hill almost surrounded by water; a folk tale instead links the name to caldo, a rice broth, and a local who answered a stranger's question with the words sapao and caldo.\n\nThe Americans annexed Cardona to Morong in 1903, and an executive order of Governor-General Francis Burton Harrison restored it as a separate municipality in 1914. Its parish, founded in 1872, grew around the image now known as La Virgen de Sapao.",
+      "source": "https://en.wikipedia.org/wiki/Cardona,_Rizal"
+    },
+    "getting_there": {
+      "intro": "Cardona is about 40 km east of Manila on Manila East Road, between Binangonan and Morong.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney from EDSA Crossing or Starmall",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Jeepneys bound for Tanay pass through Cardona on Manila East Road; ask to be dropped in the town proper."
+        },
+        {
+          "icon": "car",
+          "title": "By car via Ortigas Avenue Extension",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Follow Ortigas Avenue Extension to Taytay, then Manila East Road through Angono and Binangonan. Downtown streets are hilly, with sharp curves and one-way sections."
+        },
+        {
+          "icon": "boat",
+          "title": "By boat to Talim Island",
+          "subtitle": "from the Cardona ferry port",
+          "detail": "Boats to the island's eastern barangays leave from Santos Street in Barangay Patunhay."
+        }
+      ],
+      "footer": "Tricycles handle trips within town and down to the port."
+    },
+    "local_tip": "To cross Talim on foot, climb Mount Tagapo from Janosa on the Binangonan side and descend to Lambac for a boat to Cardona; guides only cover the uphill leg, so agree on the route before you start.",
+    "faq": [
+      {
+        "question": "How do I get to Talim Island from Cardona?",
+        "answer": "Take a boat from the Cardona ferry port on Santos Street in Barangay Patunhay to the island's eastern barangays. Confirm the last return trip before crossing."
+      },
+      {
+        "question": "Can I climb Mount Tagapo from Cardona?",
+        "answer": "Yes. The eastern trail starts in Barangay Lambac on the Cardona side of Talim and is steeper than the western route from Janosa in Binangonan."
+      },
+      {
+        "question": "When is the Cardona fiesta?",
+        "answer": "Early October. The regatta is on October 5, the Sapao-an Festival on October 6 and the feast of La Virgen de Sapao on October 7."
+      },
+      {
+        "question": "Can you swim in the lake at Cardona?",
+        "answer": "It is not recommended. Laguna de Bay is used heavily for fishing and fish pens, and the water quality is poor."
+      },
+      {
+        "question": "Is Cardona worth a day trip?",
+        "answer": "Yes, as part of a lakeshore drive with Binangonan or Morong, or as a quieter way onto Talim Island."
+      }
+    ],
+    "tags": ["Talim Island", "Laguna de Bay", "Marian shrine", "Bamboo arches", "Mount Tagapo"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cardona,_Rizal",
+      "https://cardonarizal.gov.ph/index.php/about/",
+      "https://cardonarizal.gov.ph/index.php/events/",
+      "https://en.wikivoyage.org/wiki/Cardona_(Rizal)",
+      "https://en.wikipedia.org/wiki/Talim_Island",
+      "https://en.wikipedia.org/wiki/Mount_Tagapo",
+      "https://rizalprovince.ph/pages/tourism-nature.html",
+      "https://rizalprovince.ph/pages/tourism-history.html",
+      "https://rizalprovince.ph/pages/tourism-churches.html",
+      "https://rizalprovince.ph/pages/tourism-festival.html",
+      "https://philstar.com/nation/2022/09/28/2212698/la-virgen-de-sapao-pontifical-coronation-october-7"
+    ]
+  },
+  {
+    "psgc": "045807000",
+    "town": "Jala-Jala",
+    "province": "Rizal",
+    "thin": true,
+    "lede": "Jala-Jala, also spelled Jalajala, is a farming and fishing town at the tip of the peninsula that juts into Laguna de Bay, with the lake on three sides and Mount Sembrano behind it. It is a rural corner of Rizal, worth the drive for lake views, the old parish of St. Michael and a climb up Sembrano on the Pililla boundary.",
+    "summary": [
+      "Jala-Jala is at the far southeastern end of Rizal, about 75 km from Manila; the lakeshore drive is part of the appeal.",
+      "Mount Sembrano (745 m) straddles the Jala-Jala and Pililla boundary, and the usual jump-off is the barangay hall of Malaya in Pililla.",
+      "Jeepneys from Tanay loop around the peninsula, passing Punta on the southern tip and Bagumbong on the northeast.",
+      "The town fiesta and the D'Dalaylay street dance festival fall on September 29, the feast of St. Michael.",
+      "There are few restaurants and lodgings, so bring water and snacks, especially for Sembrano."
+    ],
+    "why": "The roads here are quiet and the lake opens up on almost every side, with Talim Island and Mount Sembrano in view. It shows the rural, lake-and-farm side of Rizal that the western towns have lost to the suburbs.",
+    "when": "November to April is the dry season and the time for Sembrano, whose grassy summit has no shade; June to September is the wettest stretch. Come on September 29 to catch the fiesta street dancing.",
+    "where_to_base": "Most visitors day-trip from Metro Manila or stay in Tanay. The ICM Jalajala Retreat House in Barangay Pagkalinawan takes groups for retreats and events.",
+    "who": "Hikers, road-trippers circling Laguna de Bay and travelers who want rural quiet more than sights.",
+    "spots": [
+      {
+        "name": "St. Michael the Archangel Parish Church",
+        "type": "church",
+        "desc": "The parish church on Ciriaco Villaran Street in the First District is dedicated to the town's patron, Saint Michael. Town history records a bamboo church in the 1670s, soon after Jala-Jala was separated from Pila, and a stone church by 1733.",
+        "tip": "Drop by on September 29 for the fiesta Mass and street dancing, or any morning on your way around the peninsula.",
+        "photo_query": "St. Michael the Archangel Parish Church Jalajala"
+      },
+      {
+        "name": "Mount Sembrano",
+        "type": "mountain",
+        "desc": "A 745-meter extinct volcano at the head of the Jala-Jala peninsula, on the boundary of Jala-Jala, Pililla and Pakil in Laguna, with the lake on three sides. The 3- to 4-hour climb ends on a grassy, exposed summit with views of Laguna de Bay, Talim Island, Makiling, Banahaw and the Sierra Madre.",
+        "tip": "Register at the Malaya barangay hall in Pililla, start at dawn and carry plenty of water, since there is no shade at the top.",
+        "photo_query": "Mount Sembrano Rizal"
+      },
+      {
+        "name": "Punta and the lakeshore road",
+        "type": "lake",
+        "desc": "The road around the peninsula follows the Laguna de Bay shore on the south, east and west sides of town, past fish pens and lakeside villages. Punta, at the southern tip, is the shoreline where, by one local story, the town got its name from the halaan shellfish once gathered there in April and May.",
+        "tip": "Ride the Tanay jeepney that loops around the peninsula, or drive it slowly in the late afternoon for the light on the lake.",
+        "photo_query": "Jalajala Laguna de Bay shore"
+      },
+      {
+        "name": "Santong Lugar",
+        "type": "church",
+        "desc": "A pilgrimage site in Barangay Bagumbong tied to a story from 1909, when a piece of lumber was said to bear an image of the Virgin Mary. The lumber was later enshrined in a mountaintop chapel.",
+        "tip": "Ask in Bagumbong for the path up and go in the cooler morning hours.",
+        "photo_query": "Santong Lugar Jalajala"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Dragon fruit",
+        "desc": "Dragon fruit, or pitaya, is one of Jala-Jala's best-known products, grown in white, red and yellow-fleshed varieties at Dragon Wellness Farm in Barangay Palaypalay.",
+        "where": "Dragon Wellness Farm, Palaypalay (message ahead before visiting)"
+      },
+      {
+        "name": "Fresh milk",
+        "desc": "The Llano Farmers Multi-Purpose Cooperative, a dairy group of local farmers, produces fresh milk sold in town and at trade fairs.",
+        "where": "Llano Village, Barangay Bayugo"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "D'Dalaylay Festival",
+        "when": "September 29",
+        "desc": "Held on the feast of Saint Michael the Archangel, the town's patron, with street dancing by groups from the barangays and schools in colorful, inventive costumes."
+      }
+    ],
+    "history": {
+      "heading": "Halaan, a hacienda and a town reborn",
+      "body": "Jala-Jala was part of Villa de Pila in Laguna until 1676, when it was separated for civil and church administration; a bamboo church followed, then a stone one by 1733. It became a town in 1786 but fell back to being a barrio of Pililla in 1816. In the 1820s the French traveler Paul de la Gironière set up a hacienda here, raising hogs and planting indigo, sugarcane and coffee, and later described it in Twenty Years in the Philippines.\n\nJala-Jala was chartered again as a municipality in 1907. One story traces the name to halaan, the shellfish that once crowded the Punta shoreline; another ties it to a hunters' chant for wild boar.",
+      "source": "https://en.wikipedia.org/wiki/Jalajala"
+    },
+    "getting_there": {
+      "intro": "Jala-Jala is about 75 km southeast of Manila at the tip of the peninsula, reached through Tanay and Pililla, or from Siniloan on the Laguna side.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By car via Manila East Road",
+          "subtitle": "about 2.5 to 3.5 hours from Metro Manila",
+          "detail": "Follow Ortigas Avenue Extension and Manila East Road through the lakeshore towns to Tanay and Pililla, then continue onto the peninsula."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney from Tanay or Pililla",
+          "subtitle": "the most frequent public option",
+          "detail": "Jeepneys run from Tanay and Pililla into the poblacion, and separate Tanay jeepneys loop around the peninsula through Punta and Bagumbong."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney from Siniloan, Laguna",
+          "subtitle": "infrequent",
+          "detail": "SINCRODA jeepneys come in from the Laguna side, useful if you are touring the east shore of the lake."
+        }
+      ],
+      "footer": "The poblacion is compact enough to walk, with tricycles for everything else."
+    },
+    "local_tip": "Climb Sembrano from Malaya in the early morning, then spend the afternoon on the lakeshore loop through Punta, when the heat eases and the light is good over the water.",
+    "faq": [
+      {
+        "question": "How do I climb Mount Sembrano?",
+        "answer": "Most hikers start at the Malaya barangay hall in Pililla, where they register. The climb takes 3 to 4 hours and the summit is fully exposed, so start early."
+      },
+      {
+        "question": "How many days do I need in Jala-Jala?",
+        "answer": "One day is enough: Sembrano in the morning and the lakeshore loop in the afternoon. Stay overnight in Tanay if you want an earlier start on the trail."
+      },
+      {
+        "question": "When is the Jala-Jala fiesta?",
+        "answer": "September 29, the feast of Saint Michael the Archangel, with the D'Dalaylay street dance festival."
+      },
+      {
+        "question": "How do I get to Jala-Jala by public transport?",
+        "answer": "Get to Tanay, then take a Jala-Jala jeepney. Some Tanay jeepneys loop the whole peninsula, and SINCRODA jeepneys come from Siniloan, Laguna."
+      }
+    ],
+    "tags": ["Laguna de Bay", "Mount Sembrano", "Lakeshore drive", "Dragon fruit", "Rural Rizal"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jalajala",
+      "https://en.wikivoyage.org/wiki/Jalajala",
+      "https://en.wikipedia.org/wiki/Mount_Sembrano",
+      "https://en.wikipedia.org/wiki/Paul_de_la_Gironi%C3%A8re",
+      "https://rizalprovince.ph/pages/tourism-festival.html",
+      "https://rizalprovince.ph/pages/tourism-churches.html",
+      "https://rizalprovince.ph/pages/tourism-history.html",
+      "https://rizalprovince.ph/pages/tourism-nature.html",
+      "https://rizalprovince.ph/pages/tourism-foods.html",
+      "https://www.parishph.com/2022/07/st-michael-the-archangel-parish-jalajala.html"
+    ]
+  }
+]

@@ -1,0 +1,965 @@
+[
+  {
+    "psgc": "045808000",
+    "town": "Rodriguez",
+    "province": "Rizal",
+    "thin": false,
+    "lede": "Rodriguez, still called Montalban by almost everyone, is the big upland town at the northern end of Rizal, where the Marikina River cuts a limestone gorge between Mount Pamitinan and Mount Binacayan. Most visitors head to Sitio Wawa for the American-era dam, three short but steep limestone peaks and the cave linked to Andres Bonifacio's Katipunan.",
+    "summary": [
+      "Wawa Dam was built by the American colonial government from 1904 and supplied Manila's water from 1909 until it was abandoned in the 1960s; a new, larger dam, Upper Wawa, began impounding water in 2024.",
+      "Mount Pamitinan (426 m), Mount Binacayan (424 m) and Mount Hapunang Banoi (517 m) all start from Wawa, inside the Pamitinan Protected Landscape, about 600 hectares declared in 1996.",
+      "Register at the DENR station and the barangay or tourism desk in Wawa, and hire a local guide for the peaks and the caves.",
+      "In April 2023 the town closed Wawa and its mountain barangays to tourists after a clash between soldiers and suspected rebels; the area has since reopened, but check with the Montalban tourism office before a trip.",
+      "The town was Montalban from 1871 and Rodriguez from 1982; a 2022 law restores the name Montalban, pending a plebiscite."
+    ],
+    "why": "Wawa is the closest real limestone country to Metro Manila: a gorge, an old stone dam and three peaks you can climb before lunch. It also carries a lot of history, from the Katipunan cave to the 1945 Battle of Wawa Dam, along with the legend of the giant Bernardo Carpio holding the two mountains apart.",
+    "when": "November to May is the dry stretch; February is usually the driest month and July the wettest. Skip the river and the rock trails after heavy rain, when the limestone turns slick and the water below the dam rises fast, and come on a weekday if you can, since weekends are crowded.",
+    "where_to_base": "Most people come for the day, since Wawa is about one to one and a half hours from Quezon City. There is little lodging near the dam, so stay in Quezon City, Marikina or Antipolo for an early start.",
+    "who": "Beginner hikers, rock scramblers, history buffs and families who want a river picnic close to the city.",
+    "spots": [
+      {
+        "name": "Wawa Dam",
+        "type": "heritage",
+        "desc": "An 85-meter gravity dam across the Marikina River in the Montalban Gorge, built by the American colonial government from 1904 and working from 1909 as Manila's water source until it was abandoned in the 1960s. It is about a 500-meter walk from Sitio Wawa, and on hot days people picnic and swim in the river below the spillway. From March to May 1945 the dam was the focus of the Battle of Wawa Dam between American forces and the Japanese Shimbu Group.",
+        "tip": "Take a tricycle or jeepney from the town center to Wawa, wear sandals with grip, and stay out of the water when it is brown or running fast after rain.",
+        "photo_query": "Wawa Dam Montalban Rizal"
+      },
+      {
+        "name": "Montalban Gorge",
+        "type": "landmark",
+        "desc": "Here the Marikina River has cut a water gap through limestone formed some 20 to 25 million years ago, with walls up to about 49 meters high between Mount Pamitinan on the north and Mount Binacayan on the south. The gorge is a declared national geological monument and the core of the Pamitinan Protected Landscape. Local legend says the giant Bernardo Carpio pushed the two mountains apart and is still chained inside one of them, and that every great earthquake is him breaking a chain.",
+        "tip": "The footbridge on the walk to the dam gives a clear view of the gorge walls; come in the morning before the white rock starts to glare.",
+        "photo_query": "Montalban Gorge Wawa Rizal"
+      },
+      {
+        "name": "Mount Pamitinan",
+        "type": "mountain",
+        "desc": "A 426-meter limestone peak on the north side of the gorge and a common first climb for hikers from Metro Manila. The trail from Wawa takes about two hours to the top, with a muddy assault section and rock scrambling on sharp limestone near the summit, which looks over the Sierra Madre and the river below.",
+        "tip": "Register and get a guide in Wawa, start early to beat the heat on the exposed rock, and wear gloves and shoes with grip rather than slippers.",
+        "photo_query": "Mount Pamitinan Rodriguez Rizal"
+      },
+      {
+        "name": "Pamitinan Cave",
+        "type": "cave",
+        "desc": "The cave inside Mount Pamitinan was a secret Katipunan hideout, and the words Viva la Independencia written on its wall are tied to a declaration of independence by Andres Bonifacio and his companions on April 12, 1895. Japanese forces later used it as an armory, and it was fought over during the 1945 battle for the dam. Its main chamber, called Bulwagan, lies about 500 meters from the mouth.",
+        "tip": "Go in only with a Wawa guide and bring a headlamp; the cave is reached by a hanging bridge from the gorge.",
+        "photo_query": "Pamitinan Cave Rodriguez Rizal"
+      },
+      {
+        "name": "Mount Binacayan",
+        "type": "mountain",
+        "desc": "Pamitinan's 424-meter twin on the south side of the gorge, climbed along a ridge of bamboo and jagged limestone. It sees fewer hikers than Pamitinan, and from its summit you look straight across the gorge at its twin. Fit hikers often do both in one day.",
+        "tip": "Allow two to three hours to the summit and save it for a dry day, since the bamboo and limestone sections get slippery when wet.",
+        "photo_query": "Mount Binacayan Rodriguez Rizal"
+      },
+      {
+        "name": "Mount Hapunang Banoi",
+        "type": "mountain",
+        "desc": "At 517 meters, the tallest of the three Wawa peaks, joined to Pamitinan and sharing its trail up to a junction at about 277 meters. The summit is an uneven limestone outcrop with little flat ground and wide views of the Sierra Madre and the Rizal lowlands. It is longer and a little harder than Pamitinan, so many hikers climb it second.",
+        "tip": "Plan on two to three and a half hours to the top, and agree on your route with the guide at registration if you want to add Pamitinan or Binacayan.",
+        "photo_query": "Mount Hapunang Banoi Rizal"
+      },
+      {
+        "name": "Avilon Zoo",
+        "type": "park",
+        "desc": "A privately run zoo on 7.5 hectares in Barangay San Isidro, with more than 3,000 animals from over 500 species of birds, mammals and reptiles. It is the town's easy option for families who are not hiking.",
+        "tip": "The zoo has kept daily hours of about 8 a.m. to 5 p.m.; message or call ahead the day before to confirm your visit, as it asks guests to do.",
+        "photo_query": "Avilon Zoo Rodriguez Rizal"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Pamitinan Festival (Araw ng Montalban)",
+        "when": "April, the founding anniversary month",
+        "desc": "The town marks its 1871 founding with a month of events, including a grand parade with Bernardo Carpio effigies and street dancing, off-road and hiking events at Pamitinan, an agri-trade fair of upland produce and a contest for old native desserts."
+      },
+      {
+        "name": "Feast of Our Lady of the Most Holy Rosary",
+        "when": "October 7",
+        "desc": "The feast of the town's patron, whose parish church was dedicated in 1871, the year Montalban became a separate town."
+      }
+    ],
+    "history": {
+      "heading": "The mountain town",
+      "body": "Montalban, from the Spanish monte for mountain, was carved out of San Mateo in 1871 by a decree of Governor-General Rafael Izquierdo, taking the barrios of Balite, Burgos, Marang and Calipahan. It joined the new province of Rizal in 1901 and was renamed Rodriguez in 1982 after Senate President Eulogio Rodriguez Sr., a native son. A 2022 law restores the old name once a plebiscite is held.\n\nThe mountains made it a refuge. The Katipunan hid in Pamitinan Cave, revolutionaries under Licerio Geronimo beat a Spanish force at Mount Puray on June 14, 1897, and from March to May 1945 American troops fought the Japanese for Wawa Dam in one of the longest battles of the liberation. Today Rodriguez is the largest town in Rizal by area and has more people than any other municipality in the country.",
+      "source": "https://en.wikipedia.org/wiki/Rodriguez,_Rizal"
+    },
+    "getting_there": {
+      "intro": "Rodriguez starts where Quezon City and San Mateo end, northeast of Metro Manila; Wawa is at the far end of town at the foot of the Sierra Madre.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney or UV Express from Cubao",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Ride a Montalban- or Rodriguez-bound jeepney, van or UV Express from Cubao or north Quezon City, then a tricycle or jeepney to Wawa."
+        },
+        {
+          "icon": "car",
+          "title": "By car via Marikina and San Mateo",
+          "subtitle": "about 1 to 2 hours",
+          "detail": "Drive through Marikina or Batasan to San Mateo, continue into Rodriguez and follow the signs to Wawa Dam; there is parking near the jump-off."
+        }
+      ],
+      "footer": "Tricycles wait in the town center and at the Wawa jump-off."
+    },
+    "local_tip": "Start Pamitinan around sunrise and be back down by late morning, before the limestone heats up, then cool off in the river below the spillway where the locals swim. Ask your guide which caves are open that day before you agree on a route.",
+    "faq": [
+      {
+        "question": "Is Wawa Dam open to visitors?",
+        "answer": "Yes, it has reopened after the town closed Wawa and its mountain barangays for a while in April 2023, following a clash between soldiers and suspected rebels. Closures can come back during bad weather or security operations, so check with the Montalban tourism office before going."
+      },
+      {
+        "question": "Do I need a guide for Mount Pamitinan?",
+        "answer": "Yes. Register at the DENR station and the barangay or tourism desk in Wawa, where local guides are assigned for the peaks and the caves."
+      },
+      {
+        "question": "How long is the Pamitinan hike?",
+        "answer": "About two hours up from Wawa for most hikers, with rock scrambling near the summit. Binacayan takes two to three hours and Hapunang Banoi a little longer."
+      },
+      {
+        "question": "Can you swim at Wawa Dam?",
+        "answer": "Locals swim in the river below the spillway on hot days. The water is deep in places and turns strong after rain, so stay out when it is brown or high."
+      },
+      {
+        "question": "Is Rodriguez the same as Montalban?",
+        "answer": "Yes. The town was Montalban until 1982, when it was renamed Rodriguez. A 2022 law restores Montalban pending a plebiscite, and most people never stopped using the old name."
+      }
+    ],
+    "tags": ["Wawa Dam", "Limestone peaks", "Day hikes", "Katipunan history", "Near Manila"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rodriguez,_Rizal",
+      "https://en.wikipedia.org/wiki/Pamitinan_Protected_Landscape",
+      "https://en.wikipedia.org/wiki/Wawa_Dam",
+      "https://businessmirror.com.ph/legend-history-and-adventure-converge-in-wawa/",
+      "https://tribune.net.ph/2024/05/18/montalban-where-culture-and-adventure-come-together",
+      "https://www.gmanetwork.com/news/topstories/regions/865780/wawa-dam-temporarily-closed-to-tourists-due-to-ops-vs-alleged-npa-rebels/story",
+      "https://suroy.ph/wawa-dam-is-a-picturesque-place-in-rodriguez-rizal/",
+      "https://www.pinoymountaineer.com/?p=58",
+      "https://www.pinoymountaineer.com/?p=12",
+      "https://avilonzoo.ph/pages/about",
+      "https://rizalprovince.ph/pages/tourism-festival.html"
+    ]
+  },
+  {
+    "psgc": "045809000",
+    "town": "Morong",
+    "province": "Rizal",
+    "thin": false,
+    "lede": "Before there was a Rizal province, there was the Distrito de Morong, and this lakeshore town in the east was its seat until 1901. Its stone church of St. Jerome, with a three-story baroque facade topped by the bell tower, was declared a National Cultural Treasure in 2025, and the old Comandancia nearby holds the town museum.",
+    "summary": [
+      "St. Jerome Church was built from 1615 to 1620; its baroque facade and octagonal belfry were rebuilt from 1850 to 1853 by Bartolome Palatino of Paete.",
+      "The church became a National Cultural Treasure in 2025 and a diocesan shrine in 2026.",
+      "The Comandancia, seat of the Distrito Politico-Militar de Morong from 1853, houses the Museong Pambayan ng Morong and the municipal tourism office.",
+      "Morong is about 45 km from Manila on the Manila East Road; Morong Junction connects it with Teresa and Antipolo.",
+      "Locals speak a singsong Tagalog that turns d into r, so sandok becomes sanrok, which gives the December festival its name."
+    ],
+    "why": "The church facade, three stories of carved stone with the tower rising from its center, is the reason most people stop, and the museum by the plaza fills in the rest of the story, from the lakeshore settlers to Tomas Claudio, the Morong native killed in France in World War I. It is an easy two-hour stop on a drive around the eastern lakeshore.",
+    "when": "Any dry month from November to May works. Holy Week brings the senakulo and the kordero, a lamb shaped from sweet potato prepared before the Maundy Thursday Mass; the feast of St. Jerome is on September 30, and at the Christmas Eve Mass a star-shaped parol descends inside the church.",
+    "where_to_base": "Morong is a stop rather than a base. Stay in Antipolo, Tanay or Metro Manila and see it in two or three hours on a loop of the eastern towns.",
+    "who": "Church and heritage travelers, history buffs and anyone driving the Rizal lakeshore loop.",
+    "spots": [
+      {
+        "name": "Morong Church (St. Jerome Parish Church)",
+        "type": "church",
+        "desc": "Chinese master craftsmen built the stone church from 1615 to 1620 on raised ground across the Morong River, with stone from a hill called Kay Ngaya and lime from Mount Kay Maputi. Its three-story baroque facade, with an octagonal bell tower and four angels for the cardinal virtues at the tower corners, was rebuilt from 1850 to 1853 by Bartolome Palatino of Paete; the tower's cross is lit at night, and fishermen once steered by it. The NCCA declared the church a National Cultural Treasure in 2025.",
+        "tip": "The church is on Turentigue Street in Barangay San Jose, a short tricycle ride from Morong Junction; come on a weekday to see the interior quietly.",
+        "photo_query": "Morong Church Rizal"
+      },
+      {
+        "name": "Comandancia and Museong Pambayan ng Morong",
+        "type": "museum",
+        "desc": "The old Comandancia on Governor Tupas Street was the seat of government of the Distrito Politico-Militar de Morong, created in 1853, and served as the town hall until 2011. Its second floor is now the municipal museum, formalized by ordinance in 2015, with exhibits on the river and lakeshore people of Laguna de Bay, letters and portraits of Tomas Claudio, finger and palm paintings by Rafael Pacheco and a section on National Artist for Music Francisco Feliciano.",
+        "tip": "The museum has kept Monday to Saturday hours and closes on Sundays; there is a small entrance fee, and the tourism office is in the same building.",
+        "photo_query": "Morong Commandancia Rizal"
+      },
+      {
+        "name": "Morong Park",
+        "type": "park",
+        "desc": "The former town plaza in front of the Comandancia was turned into a park in 2010. It has a statue of Tomas Claudio, the Morong-born soldier killed at Chateau-Thierry in 1918, and Rafael Pacheco's sculpture Ang Pamilyang Magsasaka.",
+        "tip": "Walk over from the museum; the town's main street, which runs off the plaza area, is named after Claudio.",
+        "photo_query": "Morong Park Rizal Tomas Claudio"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Sinigang na kanduli",
+        "desc": "Sour soup made with kanduli, a catfish from Laguna de Bay. The town's tourism office points to Emma's Panciteria, which it calls Morong's oldest native restaurant, also known for ginataang hipon and hototay.",
+        "where": "Emma's Panciteria Restaurant"
+      },
+      {
+        "name": "Warek-warek",
+        "desc": "Crispy deep-fried pig's ear tossed with onions, green chili and mayonnaise, eaten as pulutan or with rice.",
+        "where": "Era Plaza Garden Restaurant, as listed by the municipal tourism office"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of St. Jerome",
+        "when": "September 30",
+        "desc": "The feast of the town's patron saint, observed as a special day in Morong."
+      },
+      {
+        "name": "Sanrok sa Ringring Festival",
+        "when": "December",
+        "desc": "A celebration of the Morong way of speaking, in which d becomes r, so dingding (wall) is ringring and sandok (ladle) is sanrok. The 2025 edition was a stage show at the town plaza on December 19."
+      }
+    ],
+    "history": {
+      "heading": "Seat of the old district",
+      "body": "Captain Juan de Maldonado reached a riverside settlement here in January 1572 and called it Moron, and the Franciscans Juan de Plasencia and Diego de Oropesa began their mission in 1578. A wooden church burned in 1612, and Chinese craftsmen finished the stone church across the river by 1620. The adobe Puente de San Geronimo, built from 1696 to 1701 without metal, stood until guerrillas blew it up in World War II to slow the Japanese advance.\n\nIn 1853 Morong became the seat of the Distrito Politico-Militar de Morong, which covered much of present-day Rizal, until the province was created in 1901. The town's best-known son is Tomas Claudio, who served with the American forces and was killed at the Battle of Chateau-Thierry in France on June 29, 1918.",
+      "source": "https://en.wikipedia.org/wiki/Morong,_Rizal"
+    },
+    "getting_there": {
+      "intro": "Morong is about 45 km east of Manila, where the road from Antipolo and Teresa meets the Manila East Road at Morong Junction.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney or minibus via Teresa",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Tanay-bound jeepneys from EDSA Shaw and Pililla-bound minibuses from SM Masinag in Antipolo pass Morong Junction; take a tricycle from the junction into town."
+        },
+        {
+          "icon": "car",
+          "title": "By car via Antipolo and Teresa",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Take Marcos Highway or Ortigas Avenue Extension to Antipolo, then J. Sumulong Road down through Teresa to Morong Junction. The lakeshore Manila East Road through Binangonan and Cardona also reaches the town."
+        }
+      ],
+      "footer": "Tricycles cover the whole town."
+    },
+    "local_tip": "Come on a weekday or a Saturday, when the Comandancia museum is open, then cross the plaza to the church. The two together take about two hours, which leaves the afternoon for Tanay or Pililla farther east.",
+    "faq": [
+      {
+        "question": "Is Morong Church a National Cultural Treasure?",
+        "answer": "Yes. The NCCA declared St. Jerome Church a National Cultural Treasure in 2025, and the Diocese of Antipolo made it a diocesan shrine in 2026."
+      },
+      {
+        "question": "Is this the same Morong as in Bataan?",
+        "answer": "No. This Morong is in Rizal, on the eastern side of Laguna de Bay. Morong in Bataan is a coastal town on the western side of the Bataan peninsula."
+      },
+      {
+        "question": "How long do I need in Morong?",
+        "answer": "Two to three hours covers the church, the museum and the park. Most visitors fold it into a day around the eastern Rizal towns."
+      },
+      {
+        "question": "What can I eat in Morong?",
+        "answer": "Try sinigang na kanduli, made with Laguna de Bay catfish, at Emma's Panciteria, or warek-warek, fried pig's ear with onions and chili."
+      }
+    ],
+    "tags": ["Baroque church", "Town museum", "Heritage", "Laguna de Bay", "Tomas Claudio"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Morong,_Rizal",
+      "https://en.wikipedia.org/wiki/Morong_Church",
+      "https://morongrizal.gov.ph/tourist",
+      "https://morongrizal.gov.ph/tourist/sanrok-festival",
+      "https://en.wikivoyage.org/wiki/Morong",
+      "https://www.gmanetwork.com/news/lifestyle/travel/663974/morong-rizal-visiting-the-hometown-of-wwi-hero-tomas-claudio/story",
+      "https://rizalprovince.ph/pages/tourism.html"
+    ]
+  },
+  {
+    "psgc": "045810000",
+    "town": "Pililla",
+    "province": "Rizal",
+    "thin": false,
+    "lede": "Pililla is the last Rizal town on the Manila East Road before Laguna, a farming town of low green hills above Laguna de Bay. Visitors come for the 27 wind turbines on the ridges of Barangay Halayhayin, the old stone church of St. Mary Magdalene and the grassy summit of Mount Sembrano.",
+    "summary": [
+      "The Pililla Wind Farm has 27 turbines of 2 megawatts each, 54 MW in all, built by Alternergy from 2013 on the hills of Barangay Halayhayin.",
+      "The church of St. Mary Magdalene was finished in 1673 after fires in 1632 and 1668, and became a diocesan shrine in 2018.",
+      "Mount Sembrano (745 m), shared with Jala-Jala and Pakil in Laguna, is climbed from the Malaya barangay hall with a required local guide.",
+      "Road cyclists like the asphalt climb to Sitio Bugarin below the turbines.",
+      "Pililla is about 57 km from Manila, and its pineapples have a name for sweetness."
+    ],
+    "why": "From the wind farm a wide stretch of Laguna de Bay opens up below you, with the blades turning right over your head. Add a 17th-century stone church and a beginner-friendly mountain with a waterfall near its campsite, and Pililla makes an easy, uncrowded day.",
+    "when": "November to May is the dry season; the cool northeast winds from about November to February make the hilltops pleasant, while June to October brings most of the rain. Late afternoon at the wind farm gives soft light and a sunset over the lake. The town fiesta for St. Mary Magdalene is in July.",
+    "where_to_base": "Pililla is an easy day trip from Metro Manila or from Tanay next door, which has more resorts and the main jeepney terminal.",
+    "who": "Road cyclists, photographers, beginner hikers and families on a lakeshore drive.",
+    "spots": [
+      {
+        "name": "Pililla Wind Farm",
+        "type": "landmark",
+        "desc": "Twenty-seven Gamesa turbines in three clusters stand on the grassy ridges of Barangay Halayhayin, each rated 2 MW for a combined 54 MW, built by Alternergy from 2013. Visitors gather at the viewing area in Sitio Bugarin, where the towers rise overhead and Laguna de Bay spreads out below. Small cafes and private view decks have opened around the site.",
+        "tip": "Take a tricycle from the Pililla public market and agree on a round trip, since few rides wait at the top; go late in the afternoon and stay for sunset.",
+        "photo_query": "Pililla Wind Farm Rizal"
+      },
+      {
+        "name": "Pililla Church (Diocesan Shrine of St. Mary Magdalene)",
+        "type": "church",
+        "desc": "The Franciscans Juan de Plasencia and Diego de Oropesa founded the parish in 1583, and after fires destroyed the church and town in 1632 and again in 1668, the present adobe church went up between 1670 and 1673. The facade and belfry are plain, and the baptistery at the foot of the tower keeps a small retablo of Mary Magdalene. A Spanish-era bahay na bato beside the church has been used as a film location.",
+        "tip": "The church is in Barangay Imatong in the poblacion, a few kilometers from Tanay's church, so the two pair well on one drive.",
+        "photo_query": "Pililla Church Rizal"
+      },
+      {
+        "name": "Mount Sembrano",
+        "type": "mountain",
+        "desc": "A 745-meter grassy peak on the Jala-Jala peninsula, shared by Pililla, Jala-Jala and Pakil in Laguna. From Barangay Malaya the trail climbs through forest to the Manggahan campsite about halfway up, then over open grassland to a summit that looks over Laguna de Bay, Talim Island, Mount Makiling, Mount Banahaw and the Sierra Madre. Most hikers reach the top in two to four hours.",
+        "tip": "Register at the Malaya barangay hall, where a guide is required for every five hikers, and take the short side trail from Manggahan to the small waterfall to cool off; the summit has no shade.",
+        "photo_query": "Mount Sembrano Pililla Rizal"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pililla pineapple",
+        "desc": "Pililla's pineapples are known around Rizal for their sweetness, and the provincial tourism office lists a local farm whose large, sweet fruit has won regional contests."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Feast of St. Mary Magdalene (town fiesta)",
+        "when": "July (feast day July 22)",
+        "desc": "The town fiesta for the patron saint draws visitors from the city, especially for the amateur singing shows at night. Pililla also keeps the Santacruzan and Flores de Mayo in May."
+      }
+    ],
+    "history": {
+      "heading": "From Pilang Morong to Pililla",
+      "body": "Before the Spaniards came, the settlement of Pilang Munti was ruled by Salyan Maginto. Franciscan friars reached Pilang Morong in 1572, and the town became independent on May 5, 1583, taking the name Pililla. Fires in 1632 and 1668 burned the church and much of the town before the present church was finished in 1673.\n\nPililla joined Aguinaldo's revolutionary government on August 6, 1898, and was partly destroyed in a battle with American forces on January 5, 1899. In World War II, bombing and shelling burned nearly three quarters of its houses and public buildings before the town was liberated on March 18, 1945.",
+      "source": "https://en.wikipedia.org/wiki/Pililla"
+    },
+    "getting_there": {
+      "intro": "Pililla is about 57 km east of Manila on the Manila East Road, just past Tanay.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van or jeepney via Tanay",
+          "subtitle": "about 2 to 2.5 hours",
+          "detail": "Take a van, UV Express or jeepney from EDSA Shaw to Tanay Public Market, then a jeepney east to Pililla. For Mount Sembrano, ride the jeepney bound for Malaya, about 20 to 30 minutes from Tanay."
+        },
+        {
+          "icon": "train",
+          "title": "By LRT-2 and minibus",
+          "subtitle": "via Antipolo",
+          "detail": "Ride LRT-2 to Antipolo Station, then a Pililla-bound minibus from SM Masinag through Teresa, Morong, Baras and Tanay."
+        },
+        {
+          "icon": "car",
+          "title": "By car",
+          "subtitle": "about 2 hours",
+          "detail": "Drive Ortigas Avenue Extension through Antipolo, Teresa and Morong, or follow the lakeshore Manila East Road through Taytay, Angono and Binangonan, and continue past Tanay."
+        }
+      ],
+      "footer": "Tricycles from the public market go up to the wind farm. The last jeepney from Malaya back to Tanay has left at around 7 p.m."
+    },
+    "local_tip": "Do Tanay's church and lakeshore in the morning and leave the wind farm for last, so you can watch the sun go down over Laguna de Bay before the drive home.",
+    "faq": [
+      {
+        "question": "Is there an entrance fee at the Pililla Wind Farm?",
+        "answer": "The public viewing area has been free or has charged only a small parking fee. Private view decks and cafes nearby set their own fees."
+      },
+      {
+        "question": "How do I commute to the Pililla windmills?",
+        "answer": "Ride to Tanay Public Market from EDSA Shaw, take a jeepney to Pililla, then hire a tricycle from the Pililla market up to Sitio Bugarin in Barangay Halayhayin. Agree on a round trip."
+      },
+      {
+        "question": "Is Mount Sembrano good for beginners?",
+        "answer": "Yes, it is usually rated a beginner climb, but the upper half is open grassland with no shade. Start early, register at the Malaya barangay hall and carry plenty of water."
+      },
+      {
+        "question": "When is the best time to visit Pililla?",
+        "answer": "November to May for dry weather, with late afternoon the nicest time at the wind farm. July is fiesta month."
+      }
+    ],
+    "tags": ["Wind farm", "Laguna de Bay views", "Old church", "Mount Sembrano", "Road cycling"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pililla",
+      "https://en.wikipedia.org/wiki/Pililla_Church",
+      "https://en.wikipedia.org/wiki/Pililla_Wind_Farm",
+      "https://www.windtech-international.com/projects-and-contracts/gamesa-receives-turnkey-project-for-the-philippines",
+      "https://villagepipol.com/?p=210121",
+      "https://lakbaypinas.com/?p=16131",
+      "https://en.wikipedia.org/wiki/Mount_Sembrano",
+      "http://www.ironwulf.net/2024/07/day-hike-mt-sembrano-in-pililla-rizal.html",
+      "https://rizalprovince.ph/pages/tourism.html",
+      "https://mb.com.ph/2021/11/18/upland-village-in-tanay-eyed-as-agro-tourism-site"
+    ]
+  },
+  {
+    "psgc": "045811000",
+    "town": "San Mateo",
+    "province": "Rizal",
+    "thin": true,
+    "lede": "Just past Marikina and Quezon City, San Mateo fills the upper Marikina Valley, with the Sierra Madre foothills rising on its eastern side. People come for the National Shrine of Our Lady of Aranzazu, the September parade of rice cakes and the mountain bike trails of Timberland.",
+    "summary": [
+      "The church on General Luna Avenue is the only parish in the Philippines dedicated to Our Lady of Aranzazu and was declared a national shrine in 2025.",
+      "On September 9, the Virgin's feast, the town parades suman, puto, kutsinta, palitaw, sapin-sapin and biko on floats and gives them away for free.",
+      "Timberland Mountain Bike Park, inside Timberland Highlands Resort, opened in 2024 with 12 trails, and the roads of Timberland Heights have long been a training ground for cyclists.",
+      "San Mateo is about 24 km east of Manila and 11 km north of Antipolo.",
+      "There is little else for sightseers, so pair it with Wawa in Rodriguez, the next town north."
+    ],
+    "why": "The shrine keeps a Basque devotion found nowhere else in the country, and on its feast day the town feeds anyone who turns up with free rice cakes. Cyclists come for the steep climbs and the purpose-built trails in the hills east of town.",
+    "when": "September is the month to be here, with the kakanin parade on the 9th and the foundation day and old feast of St. Matthew on the 21st. For riding, the dry months from November to May keep the trails firm.",
+    "where_to_base": "San Mateo is a short ride from Quezon City and Marikina, so most visitors stay in Metro Manila and come for the day.",
+    "who": "Pilgrims, mountain bikers and anyone in town for the September fiesta.",
+    "spots": [
+      {
+        "name": "National Shrine of Our Lady of Aranzazu (San Mateo Church)",
+        "type": "church",
+        "desc": "Augustinians founded the parish in 1596, and in 1705 the Jesuit Juan de Echazabal made Our Lady of Aranzazu, a Basque devotion, the town's patron in place of St. Matthew. The first church on this site, built in 1715, was destroyed in the 1863 earthquake; the present brick and concrete church was finished in 1887 and keeps exposed brick walls inside. The image was canonically crowned in 2017, and the bishops declared the church a national shrine in 2025.",
+        "tip": "The church is on General Luna Avenue in Barangay Guitnang Bayan I; come on September 9 for the feast, or on a weekday for a quiet visit.",
+        "photo_query": "San Mateo Church Rizal Aranzazu"
+      },
+      {
+        "name": "Timberland Mountain Bike Park",
+        "type": "park",
+        "desc": "A network of 12 purpose-built trails inside Timberland Highlands Resort in the hills east of town, opened in February 2024, running from flowing forest single track to technical descents; the longest, Enter the Dragon, is 1.9 km. The steep roads of Timberland Heights around it, with climbs riders call The Wall and Shotgun, are why San Mateo bills itself the mountain biking capital of the Philippines.",
+        "tip": "The park has opened Tuesday to Sunday from 7 a.m., with last entry at 1 p.m.; book through its app before you ride.",
+        "photo_query": "Timberland Mountain Bike Park San Mateo Rizal"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Kakanin",
+        "desc": "Rice cakes are a cottage industry in San Mateo: several kinds of suman and puto, kutsinta, palitaw, sapin-sapin and biko, with bibingka and puto bumbong in season. Many families earn a living selling them in baskets, at the market or from their homes.",
+        "where": "Local markets and home sellers, and free during the September 9 parade"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Kakanin Festival (Parada ng Kakanin)",
+        "when": "September 9",
+        "desc": "After a morning Mass on the feast of Our Lady of Aranzazu, parish groups parade floats loaded with rice cakes, with traditional dances, then hand the kakanin out for free. A former parish priest started the parade in the late 1990s."
+      },
+      {
+        "name": "Foundation Day and Feast of St. Matthew",
+        "when": "September 21",
+        "desc": "The feast of the town's first patron is still kept at the Dulongbayan chapel, and the date doubles as San Mateo's founding anniversary."
+      }
+    ],
+    "history": {
+      "heading": "The town of Our Lady of Aranzazu",
+      "body": "San Mateo traces its founding to 1571, and Augustinian friars set up the parish in 1596 under St. Matthew the Apostle. The Jesuits took over in the late 1600s, and in 1705 Father Juan de Echazabal brought in the devotion to Our Lady of Aranzazu, said to come from Arantzazu in the Basque Country of Spain; she has been the town's patron ever since.\n\nThe 1863 Manila earthquake brought down the church, which was rebuilt by 1887, damaged again in 1942 and 1990 and restored in 1993. Montalban, today's Rodriguez, was split off from San Mateo in 1871. The parish became a diocesan shrine in 2004 and a national shrine in 2025.",
+      "source": "https://en.wikipedia.org/wiki/San_Mateo_Church_(Rizal)"
+    },
+    "getting_there": {
+      "intro": "San Mateo is about 24 km east of Manila, past Marikina and Batasan in Quezon City.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney from Cubao or Philcoa",
+          "subtitle": "about 1 hour",
+          "detail": "Montalban-bound jeepneys from Cubao pass through San Mateo, and jeepneys from Commonwealth and Philcoa cross the Batasan-San Mateo bridge; get off near the plaza for the church."
+        },
+        {
+          "icon": "car",
+          "title": "By car via Marikina or Batasan",
+          "subtitle": "about 45 minutes to 1.5 hours",
+          "detail": "Drive through Marikina to General Luna Avenue, or take Batasan-San Mateo Road from Commonwealth Avenue. For Timberland, head east into the hills."
+        }
+      ],
+      "footer": "Jeepneys and tricycles go everywhere in town. Pintong Bukawe, on the far eastern side, is reached only through Antipolo by Marcos Highway."
+    },
+    "local_tip": "On September 9 classes are suspended and the streets around the church fill up, so commute or park well away from the plaza and walk in. Bring a bag for the kakanin handed out after the parade.",
+    "faq": [
+      {
+        "question": "Is San Mateo, Rizal the same as San Mateo, Isabela?",
+        "answer": "No. This San Mateo is in Rizal, just east of Quezon City and Marikina. San Mateo in Isabela is a farming town in the Cagayan Valley."
+      },
+      {
+        "question": "When is the San Mateo kakanin festival?",
+        "answer": "Every September 9, the feast of Our Lady of Aranzazu. The rice cakes are given away for free after the parade."
+      },
+      {
+        "question": "Can anyone ride at Timberland Mountain Bike Park?",
+        "answer": "Yes, it is open to the public by booking through the park's app, Tuesday to Sunday. Riders enter through the resort's Spine Road and are insured while riding."
+      },
+      {
+        "question": "Is San Mateo worth a stop?",
+        "answer": "For the shrine, the September fiesta and the bike trails, yes. Most visitors combine it with Wawa Dam in Rodriguez next door."
+      }
+    ],
+    "tags": ["Marian shrine", "Kakanin", "Mountain biking", "Fiesta", "Near Manila"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Mateo,_Rizal",
+      "https://en.wikipedia.org/wiki/San_Mateo_Church_(Rizal)",
+      "https://aranzazushrine.ph/index.php/2017/09/09/the-origin-of-san-mateos-kakanin-festival",
+      "https://rizalprovince.ph/pages/tourism-festival.html",
+      "https://thepost.ph/lifestyle/timberland-mountain-bike-park-adds-more-excitement-to-san-mateos-biking-scene/",
+      "https://www.spin.ph/cycling/timberland-mountain-bike-park-opening-soon-a1017-20240209"
+    ]
+  },
+  {
+    "psgc": "045812000",
+    "town": "Tanay",
+    "province": "Rizal",
+    "thin": false,
+    "lede": "Tanay runs from the shore of Laguna de Bay up into the Sierra Madre and calls itself the tourism capital of Rizal. In one weekend you can see an 18th-century church known for its carved Stations of the Cross, swim at Daranak Falls, climb Mount Daraitan down to the white boulders of Tinipak River and watch the sea of clouds from the highlands along Marcos Highway.",
+    "summary": [
+      "The lakeside poblacion has the San Ildefonso de Toledo Church, a National Cultural Treasure, and the lakeshore parola; the highland barangays along Marcos Highway hold the viewpoints, farms and trailheads.",
+      "Mount Daraitan (739 m) and Tinipak River are in Barangay Daraitan, a long ride beyond Sampaloc; registration is walk-in at the barangay hall, a local guide is required and the daily number of climbers is capped.",
+      "Masungi Georeserve, whose gate is at Kilometer 47 of Marcos Highway on the Baras side, takes visitors by reservation only.",
+      "The tourism office suspends trekking, swimming and river trips during typhoons and heavy rain, as it did in October 2024 and again in 2025, so check its page before you go.",
+      "Tanay is about 54 km from Manila, roughly two hours by road."
+    ],
+    "why": "Few towns this close to Manila pack in so much: cold falls fed by the Masungi karst, a Sierra Madre river with white boulders, easy peaks with small falls and a Marian sanctuary on a hill. The old town by the lake is worth an hour too, for the church carvings and a Laguna de Bay sunrise.",
+    "when": "Come between November and May, when the trails are drier; the sea of clouds over the highlands shows best on clear mornings from about September into the dry months. Avoid the June to October typhoon season for Daraitan and Tinipak, and expect full trails and resorts on weekends, in Holy Week and during the Hane Festival in November.",
+    "where_to_base": "Stay in the Sampaloc highlands or at a resort along Marcos Highway for early starts to the viewpoints, Daraitan and Masungi. The poblacion near the public market is the better base if you are getting around by jeepney and tricycle.",
+    "who": "Day hikers, waterfall swimmers, pilgrims and anyone who wants cool mountain air within two hours of Manila.",
+    "spots": [
+      {
+        "name": "Tanay Church (San Ildefonso de Toledo Parish Church)",
+        "type": "church",
+        "desc": "The present church was begun in 1773 through the efforts of Alonzo de Fentanes and the townspeople and finished in 1783, with a triangular pediment and a rounded belfry. Along its side walls, behind glass, are 14 bas-relief Stations of the Cross believed to be the work of Tanay artisans, showing Malay faces, a carabao-horn tambuli and a bolo in place of a Roman sword. The NCCA declared it a National Cultural Treasure in 2001.",
+        "tip": "The church is in the poblacion, a short walk from the public market; go between Masses so you can walk the side aisles and look at each station up close.",
+        "photo_query": "Tanay Church Rizal"
+      },
+      {
+        "name": "Daranak Falls",
+        "type": "waterfall",
+        "desc": "A 14-meter plunge into a wide basin of cold, blue-green water, which the town's tourism staff say gets its color from lime in the water flowing down from the Masungi karst. The deepest part is about 25 feet, and the picnic grounds around the basin make it the town's main tourist stop.",
+        "tip": "Take a tricycle from Tanay public market, bring or rent a life vest if you are not a strong swimmer, and come on a weekday morning before the picnic crowds.",
+        "photo_query": "Daranak Falls Tanay Rizal"
+      },
+      {
+        "name": "Batlag Falls",
+        "type": "waterfall",
+        "desc": "A short walk beyond Daranak, Batlag is a privately owned falls with clear blue water, pools about 4 to 14 feet deep and bell-shaped rock formations. A few minutes farther, over rocks and small streams, is a quiet pool locals call the Blue Lagoon.",
+        "tip": "You enter through the Daranak gate and pay a separate small fee at Batlag; wear sandals with grip for the rocks between the pools.",
+        "photo_query": "Batlag Falls Tanay Rizal"
+      },
+      {
+        "name": "Mount Daraitan",
+        "type": "mountain",
+        "desc": "A 739-meter peak above the Tinipak River in Barangay Daraitan, at the edge of the Sierra Madre. The usual loop climbs through farms and forest to a limestone scramble, passes the Heart Peak viewpoint and reaches the summit in about two to three hours in dry weather, then drops to Tinipak; the full traverse takes most of a day.",
+        "tip": "Register early in the morning at the Daraitan barangay hall, since there is no online booking and the daily quota fills on weekends; a guide is required, about one for every five hikers.",
+        "photo_query": "Mount Daraitan Tanay Rizal"
+      },
+      {
+        "name": "Tinipak River",
+        "type": "river",
+        "desc": "A clear Sierra Madre river below Mount Daraitan, lined with huge white limestone and marble boulders and cold, deep pools. Hikers usually reach it on the way down from Daraitan, but river-only guides also take visitors along the bank without the climb. The area is part of the ancestral domain of the Dumagat-Remontado, and the Kaliwa Dam being built nearby has raised concern for the river and the village.",
+        "tip": "Stay out of the roped-off deep pools, ask at the barangay hall whether the small river cave is open, and get onto the high banks at once if the water turns brown.",
+        "photo_query": "Tinipak River Daraitan Tanay"
+      },
+      {
+        "name": "Masungi Georeserve",
+        "type": "park",
+        "desc": "A conservation area in the limestone karst along Marcos Highway, run by the Masungi Georeserve Foundation, which is restoring degraded land that was once part of the Marikina watershed reservation. The guided Discovery Trail, about three to four hours, crosses rope and steel structures over the rock formations, including the Sapot web platform and Duyan, a giant rope hammock; the shorter Origin Trail climbs over 600 carved stone steps to a 360-degree view in under an hour. Its gate is at Kilometer 47 in Baras, and the reserve reaches into Tanay.",
+        "tip": "Book ahead through the official Request to Visit form, since there are no walk-ins and weekend slots go first, and download the visit waiver from the site before you go.",
+        "photo_query": "Masungi Georeserve Rizal"
+      },
+      {
+        "name": "Regina RICA",
+        "type": "landmark",
+        "desc": "A 13.5-hectare pilgrimage sanctuary in Barangay Sampaloc run by the Dominican Sisters of Regina Rosarii, crowned by a 71-foot statue of Our Lady, Queen of the Holy Rosary, holding the child Jesus, inaugurated in 2010. Inside the statue is Sulod, a small adoration chapel kept in silence, and the grounds have Stations of the Cross along the hill roads, gardens, a creek and small waterfalls.",
+        "tip": "Remove your shoes and skip photos inside the chapel; it gets very crowded in Holy Week, so check the sanctuary's schedule before you go.",
+        "photo_query": "Regina RICA Tanay Rizal"
+      },
+      {
+        "name": "Mount Maynoba",
+        "type": "mountain",
+        "desc": "A 728-meter peak in the Tanay highlands, climbed from Barangay Cayabu. The summit takes about two to three hours, and the longer loop of four to six hours passes a string of small waterfalls where hikers stop to swim. It is often paired with neighboring Mount Cayabu, and early starters can catch a sea of clouds.",
+        "tip": "A guide is required at the trailhead; drivers turn off Marcos Highway at Cuyambay, while commuters ride a jeepney to the Batangasan junction and a tricycle from there.",
+        "photo_query": "Mount Maynoba Tanay Rizal"
+      },
+      {
+        "name": "Treasure Mountain",
+        "type": "viewpoint",
+        "desc": "One of the privately run viewpoints in the Tanay highlands off Marcos Highway, known for morning seas of clouds over the Sierra Madre foothills and for its rock formations. There is no real trek, only a short walk from the entrance, and it takes both day visitors and overnight campers, with tents for rent.",
+        "tip": "Go before sunrise on a clear morning, most likely from September into the dry season, and bring a jacket for the early cold.",
+        "photo_query": "Treasure Mountain Tanay Rizal"
+      },
+      {
+        "name": "Calinawan Cave",
+        "type": "cave",
+        "desc": "A multi-level limestone cave in Barangay Tandang Kutyo, with chambers, tunnels and narrow crawls; casual visitors usually see only the first two levels. Local history says Katipuneros met here to plan their revolt against Spain, and townspeople sheltered inside during World War II.",
+        "tip": "The DENR has assessed the cave for conservation and access can change, so ask the Tanay Tourism Office before going and enter only with a local guide.",
+        "photo_query": "Calinawan Cave Tanay Rizal"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Tanay coffee",
+        "desc": "Coffee grown on the Tanay slopes, including by the Bakbak Coffee Farmers' Association in Sitio Bakbak between San Andres and Cuyambay, whose farms have grown to over 100 hectares. Rizal's hills suit robusta, excelsa and liberica.",
+        "where": "The farmers' booth at the Hane Festival trade fair, and coffee shops in Sampaloc"
+      },
+      {
+        "name": "Pineapple",
+        "desc": "Barangay Madilay-dilay has about 150 hectares of pineapple farms known for sweet fruit, much like neighboring Pililla's."
+      },
+      {
+        "name": "Ginger tea, wild honey and cacao tablea",
+        "desc": "Upland farmers' groups make instant ginger and turmeric tea, ginger candy, wild honey, upland rice and cacao tablea.",
+        "where": "The free agri-trade fair during the Hane Festival in November"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Hane Festival",
+        "when": "November",
+        "desc": "The founding anniversary celebration, named after hane, a Tanay word added at the end of a sentence to ask for agreement. Over several days it brings an agri-trade fair, art exhibits, cookfests, a parade and a car show."
+      },
+      {
+        "name": "Tanay Rodeo Festival",
+        "when": "Third week of January",
+        "desc": "Held with the town fiesta for San Ildefonso in late January, the rodeo shows off Tanay's cattle raising and farm tourism."
+      }
+    ],
+    "history": {
+      "heading": "Monte de Tan-ay",
+      "body": "Franciscan missionaries worked along this part of the lake from the 1570s, and Tanay became a separate pueblo in 1606 under the name Monte de Tan-ay. It was burned during a Chinese uprising in the late 1630s and rebuilt in 1640 on its present site, and the stone church that stands today went up between 1773 and 1783.\n\nTanay became a municipality under the Maura Law in 1894, and during the Revolution it was headquarters of the second military area of Aguinaldo's government. A 1959 law set aside the cool Sampaloc highlands as a summer resort, and Typhoon Ondoy hit the town hard in 2009. About a tenth of the people are Dumagat and Remontado, who live mostly in the Sierra Madre villages.",
+      "source": "https://en.wikipedia.org/wiki/Tanay,_Rizal"
+    },
+    "getting_there": {
+      "intro": "Tanay is about 54 km east of Manila. The poblacion is on the Manila East Road by the lake, and the highland spots lie along Marcos Highway (Marilaque) to the north.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van, UV Express or jeepney from EDSA Shaw",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Vans, UV Express and jeepneys leave the terminal in front of Starmall on EDSA Shaw for Tanay Public Market; from the market, jeepneys run up to Sampaloc."
+        },
+        {
+          "icon": "train",
+          "title": "By LRT-2 and minibus",
+          "subtitle": "via Antipolo",
+          "detail": "Ride LRT-2 to Antipolo Station, then a Pililla-bound minibus from SM Masinag, which runs through Teresa, Morong Junction and Baras to Tanay."
+        },
+        {
+          "icon": "car",
+          "title": "By car via Marcos Highway or Ortigas Avenue Extension",
+          "subtitle": "about 2 hours",
+          "detail": "Take Marcos Highway past Antipolo for Masungi, the viewpoints, Sampaloc and the Daraitan turnoff; for the poblacion and Daranak, take Ortigas Avenue Extension through Antipolo and Teresa. Drive slowly through the sharp bends near Palo Alto, the most accident-prone part of Marcos Highway."
+        }
+      ],
+      "footer": "Tricycles from the public market go to Daranak, Calinawan and the poblacion sights. For Daraitan, take a jeepney to Sampaloc and a habal-habal from there, and arrange your ride back, since drivers stop by mid to late afternoon."
+    },
+    "local_tip": "If you stay in the poblacion, walk to the parola on the lakeshore at dawn, where on a clear morning you can see Talim Island, Mount Makiling and Mount Banahaw across Laguna de Bay. Save the highlands for another morning; the lake sunrise and the sea of clouds both happen early, and you cannot catch both in one day.",
+    "faq": [
+      {
+        "question": "Can you walk in at Masungi Georeserve?",
+        "answer": "No. Visits are by reservation only through the official Request to Visit form, and weekend slots fill quickly. The gate is at Kilometer 47 of Marcos Highway on the Baras side."
+      },
+      {
+        "question": "Is Mount Daraitan open to hikers?",
+        "answer": "Yes, for hikers who register at the Daraitan barangay hall and take a local guide. The town suspends trekking and river trips during typhoons and heavy rain, so check the Tanay Tourism page before you go."
+      },
+      {
+        "question": "How many days do I need in Tanay?",
+        "answer": "Two days is comfortable: one for Daraitan and Tinipak, which takes most of a day, and one for Daranak, Batlag, Regina RICA and the town church. Add a morning for Masungi if you have a booking."
+      },
+      {
+        "question": "How do you get around Tanay without a car?",
+        "answer": "Jeepneys link the public market with Sampaloc, and tricycles go from the market to Daranak and Calinawan. For Daraitan, take a habal-habal from Sampaloc and arrange the ride back in advance."
+      },
+      {
+        "question": "Is Daranak Falls safe for kids?",
+        "answer": "Yes, with care. The basin is wide but about 25 feet deep at its deepest, so put children in life vests and keep them close."
+      }
+    ],
+    "tags": ["Waterfalls", "Day hikes", "Sea of clouds", "Heritage church", "Sierra Madre", "Masungi"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tanay,_Rizal",
+      "https://en.wikipedia.org/wiki/Tanay_Church",
+      "https://en.wikipedia.org/wiki/Daranak_Falls",
+      "https://www.gmanetwork.com/news/balitambayan/balita/900693/daranak-at-batlag-falls-sa-tanay-dinarayo-sa-mainit-na-panahon/story/",
+      "https://www.taraletsanywhere.com/?p=16271",
+      "https://lakbaypinas.com/?p=10948",
+      "https://www.masungigeoreserve.com/",
+      "https://en.wikipedia.org/wiki/Masungi_Georeserve",
+      "https://mirror.pia.gov.ph/press-releases/2022/03/17/press-release-on-the-operation-of-masungi-georeserve-in-antipolo-city-and-the-municipalities-of-tanay-and-baras-rizal",
+      "https://pinoytravelogue.com/2015/04/regina-rica-pilgrimage-tanay-rizal.html",
+      "https://www.pinoymountaineer.com/?p=8488",
+      "https://www.manilatimes.net/2022/11/13/opinion/columns/hane-festival-on-tanays-416th-founding-anniversary-celebration/1866118",
+      "https://manilatimes.net/2024/11/10/opinion/columns/brewing-progress-tanays-hane-festival-and-the-rise-of-community-coffee-farming/2001100",
+      "https://rizalprovince.ph/pages/tourism.html",
+      "https://www.gmanetwork.com/news/lifestyle/travel/809802/tourists-can-get-a-breathtaking-view-of-sea-of-clouds-along-marikina-infanta-highway/story",
+      "https://mb.com.ph/2025/10/05/tanay-lgu-lifts-suspension-on-tourism-activities",
+      "https://pcij.org/2024/12/28/kaliwa-dam-philippines-may-submerge-half-homes-sierra-madre-village/"
+    ]
+  },
+  {
+    "psgc": "045813000",
+    "town": "Taytay",
+    "province": "Rizal",
+    "thin": false,
+    "lede": "Taytay sits at the edge of Metro Manila on Ortigas Avenue Extension, and for most visitors it means one thing: the tiangge, where home garment makers sell ready-to-wear clothes wholesale through Monday and Thursday nights. It is also a woodworking town with one of the oldest Jesuit parishes outside Manila, now a minor basilica.",
+    "summary": [
+      "The Taytay Tiangge runs from Monday night to Tuesday morning and from Thursday night to Friday morning, around Club Manila East and the Taytay New Market.",
+      "Taytay calls itself the Garments and Woodworks Capital of the Philippines, and carving shops in town still make doors and furniture.",
+      "The Minor Basilica of St. John the Baptist began as a Franciscan chapel in 1579; its first stone church, finished in 1601, was the first the Jesuits built outside Manila.",
+      "Christ the King Parish, the Church in the Sky, stands on a hill in Barangay San Juan with views over Taytay, Angono and Laguna de Bay.",
+      "Taytay is about 20 km from Manila, by jeepney from Cubao or by bus and UV Express along Ortigas Avenue Extension."
+    ],
+    "why": "If you resell clothes, need shirts for a group or simply like a bargain, the tiangge is the place near Manila to buy in bulk straight from the makers. The two hillside churches give a quieter reason to stay a little longer.",
+    "when": "Go on a Monday or Thursday night into the next morning for the full tiangge. Traffic on Ortigas Avenue Extension is heavy at rush hour, so time your trip around it. The Hamaka Festival for the town's trades is in February, and the feast of St. John the Baptist is on June 24.",
+    "where_to_base": "Taytay is close enough to Pasig, Cainta and Quezon City to come and go the same night. Club Manila East, next to the tiangge, has villas and dormitory rooms if you want to stay over.",
+    "who": "Resellers, bargain shoppers, groups buying uniforms and anyone shopping for wooden furniture or doors.",
+    "spots": [
+      {
+        "name": "Taytay Tiangge",
+        "type": "market",
+        "desc": "A large wholesale market for ready-to-wear clothes and fabric made by Taytay's home garment shops, with fabric often sold by the kilo. Stalls cluster beside Taytay New Market, about five minutes' walk from SM Taytay, and in a string of tiangge buildings around Club Manila East, including the Municipal Tiangge and BAGPI. Most trading happens overnight, from Monday evening to Tuesday morning and from Thursday evening to Friday morning.",
+        "tip": "Bring small bills, a big bag and a list; arrive in the evening when stock is replenished, and take a jeepney to Club Manila East or Taytay Bagong Palengke.",
+        "photo_query": "Taytay Tiangge Rizal"
+      },
+      {
+        "name": "Taytay Church (Minor Basilica of St. John the Baptist)",
+        "type": "church",
+        "desc": "The parish began in 1579 as the Franciscan chapel of Santa Ana de Sapa near the lake. Jesuits took over in 1591 under Pedro Chirino, who moved the town uphill to San Juan del Monte, away from the floods, and the stone church finished there in 1601 is considered the first the Jesuits built outside Manila. That church was ruined in the Philippine-American War; today's concrete church stands on the same hill and was declared a minor basilica in 2024.",
+        "tip": "The basilica is on J. Sumulong Street in Barangay San Isidro near the town center; the June 24 feast of St. John the Baptist is its busiest day.",
+        "photo_query": "Taytay Church Rizal St John the Baptist"
+      },
+      {
+        "name": "Christ the King Parish (Church in the Sky)",
+        "type": "church",
+        "desc": "A hilltop parish established in 1984 in Dela Cuesta Hills, Muzon, Barangay San Juan, known locally as the Church in the Sky. From its grounds you look across Taytay and Angono to Laguna de Bay.",
+        "tip": "Go late in the afternoon for the view over the lake, and take a tricycle up the hill rather than walking.",
+        "photo_query": "Church in the Sky Taytay Rizal"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Hamaka Festival",
+        "when": "February",
+        "desc": "Named for the town's three trades, hamba (woodworks), makina (sewing machines) and kasuotan (clothing), the festival shows off Taytay's garments and furniture with a parade, an expo and trade events."
+      },
+      {
+        "name": "Feast of St. John the Baptist",
+        "when": "June 24",
+        "desc": "The patron's feast at the basilica; the municipality lists a basaan, the water-dousing custom of San Juan feasts, among its celebrations."
+      }
+    ],
+    "history": {
+      "heading": "The footbridge town",
+      "body": "Taytay was part of the old kingdom of Namayan, and its name is an old Tagalog word for a small footbridge of bamboo or wooden poles. Franciscans organized the lakeshore settlement as the Visita de Santa Ana de Sapa in 1579, and Jesuits took charge in 1591, when Father Pedro Chirino moved the people to higher ground away from the floods. His notes on Tagalog language and life from these years went into his Relacion de las Islas Filipinas.\n\nThe church was burned during the Chinese revolt of 1639, and the town was badly damaged in the Philippine-American War in 1899. In the 20th century Taytay grew into a center of woodcarving and home garment making, and the garment trade is now its main source of income.",
+      "source": "https://en.wikipedia.org/wiki/Taytay,_Rizal"
+    },
+    "getting_there": {
+      "intro": "Taytay is about 20 km east of Manila, bordering Pasig and Cainta along Ortigas Avenue Extension and the Manila East Road.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By jeepney from Cubao",
+          "subtitle": "depends on traffic",
+          "detail": "Take a Taytay or Angono jeepney from the Araneta Center terminal in Cubao and get off at Club Manila East for the tiangge."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus or UV Express from Quiapo and Ortigas",
+          "subtitle": "depends on traffic",
+          "detail": "Buses, jeepneys and UV Express vans bound for Taytay run along Ortigas Avenue Extension; get off at Taytay Bagong Palengke."
+        },
+        {
+          "icon": "car",
+          "title": "By car",
+          "subtitle": "about 30 minutes to 1.5 hours from Ortigas",
+          "detail": "Drive east on Ortigas Avenue Extension from Pasig, or come in on the Taytay Diversion Road (R-5) or the Manila East Road."
+        }
+      ],
+      "footer": "Tricycles link the tiangge, the market and the two churches."
+    },
+    "local_tip": "Stalls restock on Monday and Thursday evenings, so those nights give the freshest choice. Note the stall numbers of sellers you like, since the tiangge buildings look alike and you will want to find them again.",
+    "faq": [
+      {
+        "question": "What days is the Taytay tiangge open?",
+        "answer": "The main trading runs from Monday night to Tuesday morning and from Thursday night to Friday morning. Some stalls keep other hours, so check before a special trip."
+      },
+      {
+        "question": "Is Taytay, Rizal the same as Taytay, Palawan?",
+        "answer": "No. This Taytay borders Pasig and Cainta in Rizal. Taytay in Palawan is a town in the north of that island province."
+      },
+      {
+        "question": "How do I commute to the Taytay tiangge?",
+        "answer": "From Cubao, ride a Taytay or Angono jeepney from Araneta Center and get off at Club Manila East. From Quiapo or Ortigas, take a bus, jeepney or UV Express to Taytay Bagong Palengke."
+      },
+      {
+        "question": "What is the Church in the Sky?",
+        "answer": "The local name for Christ the King Parish, a hilltop church in Barangay San Juan established in 1984, with views of Taytay, Angono and Laguna de Bay."
+      }
+    ],
+    "tags": ["Tiangge", "Garments", "Woodworks", "Churches", "Shopping"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Taytay,_Rizal",
+      "https://en.wikipedia.org/wiki/Taytay_Church",
+      "https://taytayrizal.gov.ph/economy",
+      "https://www.taytayrizal.gov.ph/posts/tags/taytay-tiangge",
+      "https://www.taytayrizal.gov.ph/feasts-and-festivals",
+      "https://rizalprovince.ph/pages/tourism.html",
+      "https://www.parishph.com/2022/07/christ-the-king-parish-taytay.html",
+      "https://philippinestravelguides.com/eventfestival/taytay-hamaka-festival/"
+    ]
+  },
+  {
+    "psgc": "045814000",
+    "town": "Teresa",
+    "province": "Rizal",
+    "thin": true,
+    "lede": "Teresa is a small valley town between Antipolo and Morong, ringed by marble-rich hills on the slopes of the Sierra Madre. Most travelers pass straight through on the road down from Antipolo; those who stop find a barn-style parish church, a town market and an August feast for St. Rose of Lima.",
+    "summary": [
+      "The main road through town, officially Corazon Aquino Avenue but called Teresa Road by locals, links Antipolo with Morong Junction.",
+      "The parish church of St. Rose of Lima, built in 2012 in a camalig (barn) style, is on Quezon Avenue in Barangay San Gabriel.",
+      "The Turumba sa Mahal na Patron Santa Rosa falls on August 23, after a novena from August 14 to 22.",
+      "Cement and marble plants and limestone quarries now share the valley with what remains of its farmland.",
+      "There is very little for sightseers, so treat Teresa as a short stop on the way to Morong, Baras and Tanay."
+    ],
+    "why": "Teresa gives a quiet look at an ordinary Rizal valley town, with a church built like a big barn and a patron's feast marked by a week of novena Masses. It is also the gateway for drivers and cyclists coming down from Antipolo to the eastern lakeshore.",
+    "when": "The dry months from November to May are easiest. Come in late August for the feast of Santa Rosa on August 23; the town fiesta is on the first Sunday of March.",
+    "where_to_base": "Stay in Antipolo, the next town up the road, or make Teresa a stop on a day trip to Morong and Tanay.",
+    "who": "Road cyclists, drivers on the eastern Rizal loop and churchgoers in town for the August feast.",
+    "spots": [
+      {
+        "name": "Teresa Church (St. Rose of Lima Parish Church)",
+        "type": "church",
+        "desc": "The town's main church is dedicated to St. Rose of Lima and was built in 2012 in a camalig, or barn-like, style, replacing a 1960s church in front of the municipal hall. It is the center of the August feast, when rosaries, novena Masses and an exhibit of paintings and dresses of Santa Rosa fill the days before August 23.",
+        "tip": "The church is on Quezon Avenue in Barangay San Gabriel; jeepneys and minibuses on the Teresa road can drop you nearby.",
+        "photo_query": "Teresa Church Rizal Saint Rose of Lima"
+      },
+      {
+        "name": "Teresa Public Market",
+        "type": "market",
+        "desc": "The town's public market on Magsaysay Avenue in Barangay San Gabriel, the place for a carinderia meal or merienda between rides.",
+        "tip": "Go in the morning, when the market is busiest, and buy fruit for the road east.",
+        "photo_query": "Teresa Public Market Rizal"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      {
+        "name": "Turumba sa Mahal na Patron Santa Rosa",
+        "when": "August 23",
+        "desc": "The feast of St. Rose of Lima, the town's patron, preceded by enthronement rites and a novena of nightly rosaries and Masses from August 14 to 22."
+      },
+      {
+        "name": "Teresa town fiesta",
+        "when": "First Sunday of March",
+        "desc": "Teresa holds its town fiesta in March, separate from the August feast of its patron."
+      }
+    ],
+    "history": {
+      "heading": "Oroquieta, Santa Rosa, Teresa",
+      "body": "Teresa began as Oroquieta, a barrio of Morong, and was later called Santa Rosa after its patron saint. In 1900 it took the name Teresa in honor of Dona Teresa Candelaria, mother of the Spanish lawyer Mariano Rodriguez Candelaria, who had helped the town win its independence.\n\nIn 1903 the American government merged Teresa into Antipolo, and it became a separate municipality again on January 1, 1919, by Executive Order No. 57. The farmland that once filled the valley has given way in part to a cement plant, a marble company and limestone quarries, along with piggeries and poultry farms.",
+      "source": "https://en.wikipedia.org/wiki/Teresa,_Rizal"
+    },
+    "getting_there": {
+      "intro": "Teresa is on the road from Antipolo to Morong Junction, in a valley below Antipolo's hills.",
+      "methods": [
+        {
+          "icon": "train",
+          "title": "By LRT-2 and minibus",
+          "subtitle": "via Antipolo",
+          "detail": "Ride LRT-2 to Antipolo Station, then a Pililla-bound minibus from SM Masinag, which passes through Teresa on its way to Morong, Baras and Tanay."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney from EDSA Shaw",
+          "subtitle": "depends on traffic",
+          "detail": "Tanay-bound jeepneys from EDSA Shaw in Mandaluyong run through Antipolo and Teresa."
+        },
+        {
+          "icon": "car",
+          "title": "By car via Antipolo",
+          "subtitle": "depends on traffic",
+          "detail": "Take Marcos Highway or Ortigas Avenue Extension to Antipolo, then follow E. Rodriguez Avenue and J. Sumulong Road down into Teresa. The stretch between Antipolo and Morong is known for accidents, so take the curves slowly."
+        }
+      ],
+      "footer": "Jeepneys and tricycles are easy to find in town."
+    },
+    "local_tip": "The Antipolo to Teresa road is a favorite with cyclists heading to Morong Junction, but it is also on the province's list of accident-prone roads, so ride or drive it early in the morning before traffic builds.",
+    "faq": [
+      {
+        "question": "Is Teresa, Rizal worth visiting?",
+        "answer": "Give it an hour, not a day. See the church, have a meal at the market and continue to Morong, Baras or Tanay."
+      },
+      {
+        "question": "When is the Teresa fiesta?",
+        "answer": "The feast of St. Rose of Lima, the Turumba sa Mahal na Patron Santa Rosa, is on August 23. The town fiesta is on the first Sunday of March."
+      },
+      {
+        "question": "How do I get to Teresa by public transport?",
+        "answer": "Take LRT-2 to Antipolo and a Pililla-bound minibus from SM Masinag, or a Tanay-bound jeepney from EDSA Shaw. Both pass through Teresa."
+      }
+    ],
+    "tags": ["Valley town", "Parish church", "August feast", "Road cycling", "Eastern Rizal"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Teresa,_Rizal",
+      "https://en.wikivoyage.org/wiki/Teresa",
+      "https://en.wikivoyage.org/wiki/Rizal",
+      "https://rizalprovince.ph/pages/tourism.html",
+      "https://mb.com.ph/2023/8/22/feast-of-santa-rosa-de-lima-on-aug-23"
+    ]
+  },
+  {
+    "type": "province",
+    "province": "Rizal",
+    "lede": "Rizal is the hill country on Metro Manila's eastern edge, rising from the north shore of Laguna de Bay into the southern Sierra Madre. In a day or two you can join the pilgrims at Antipolo's cathedral, walk through Angono's art town, climb a limestone peak at Wawa or a river trail at Daraitan, book a guided walk at Masungi and watch the Pililla turbines turn above the lake.",
+    "summary": [
+      "Rizal has 13 towns and one city, Antipolo, the provincial capital since 2020, and most of it is within two hours of Manila by road.",
+      "The west (Cainta, Taytay, Antipolo, Angono, Binangonan, San Mateo, Rodriguez) is suburban, with the cathedral, the Taytay tiangge and Angono's galleries; the east (Teresa, Morong, Baras, Tanay, Pililla, Jala-Jala, Cardona) is rural, with old churches, farms and the mountains.",
+      "Day hikes: Pamitinan, Binacayan and Hapunang Banoi at Wawa in Rodriguez; Daraitan with Tinipak River and Maynoba in Tanay; the Masungi trails on the Baras-Tanay side of Marcos Highway; and Sembrano in Pililla. Most need registration and a local guide, and Masungi is by reservation only.",
+      "On the lake, boats from Binangonan and Cardona cross to Talim Island, the Angono-Binangonan Petroglyphs date from before 2000 BC, and the 27 Pililla turbines stand on the ridges above the water.",
+      "Food to bring home: suman and roasted kasoy from Antipolo, bibingka from Cainta, kakanin from San Mateo and coffee grown in Tanay's hills."
+    ],
+    "why": "The province puts a pilgrimage church that fills every Holy Week, a town of painters and sculptors, Spanish-era churches along the lake and real mountain trails with cold rivers and waterfalls within an hour or two of the capital. Nearly all of it works as a day trip, and jeepneys and vans reach every town.",
+    "when": "November to May is the dry season and the best time for hikes, falls and the Sierra Madre viewpoints, where morning seas of clouds are most likely from about September into summer. From June to October, typhoons and heavy rain often close the trails and river sites of Tanay and Rodriguez. Antipolo's pilgrimage season runs from May to July, the Alay Lakad walk closes Ortigas Avenue Extension to Antipolo on the night of Maundy Thursday, and Angono's Higantes Festival is in November, around the feast of San Clemente.",
+    "where_to_base": "Antipolo is the handiest base, with hotels, hillside restaurants and quick access to both Marcos Highway and Ortigas Avenue Extension. For early hikes in the east, stay in the Tanay highlands around Sampaloc or at a resort along Marcos Highway; many travelers simply do day trips from Metro Manila.",
+    "who": "Day trippers from Manila, hikers, pilgrims, art lovers and families who want a short drive out of the city.",
+    "history": {
+      "heading": "From the Distrito de Morong to Rizal",
+      "body": "Franciscan friars set up missions along the lake from the 1570s, in towns such as Morong, Tanay, Pililla and Taytay, and the Jesuits later took over Taytay and San Mateo. In 1853 the colonial government grouped the hill and lake towns into a politico-military district, first called the Distrito de los Montes de San Mateo and soon the Distrito de Morong, with Morong as its seat. In April 1895 Andres Bonifacio and his companions met in Pamitinan Cave at Wawa, where the words Viva la Independencia are still on the wall.\n\nThe Philippine Commission created the province on June 11, 1901, naming it after Jose Rizal, with Pasig as its capital. In 1975 Pasig, Marikina and other towns were moved into the new Metro Manila, and Antipolo became the official capital in 2020. The province now has about 3.4 million people.",
+      "source": "https://en.wikipedia.org/wiki/Rizal_(province)"
+    },
+    "getting_there": {
+      "intro": "Rizal borders Metro Manila, so you arrive by road or rail; there are no ferries across Laguna de Bay apart from the short boat rides to Talim Island from Binangonan and Cardona.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By car on the three main roads",
+          "subtitle": "30 minutes to 2.5 hours",
+          "detail": "Marcos Highway (Marilaque) climbs from Marikina past Antipolo to Masungi, the Tanay highlands and the Daraitan turnoff; Ortigas Avenue Extension runs from Pasig through Cainta and Taytay to Antipolo, Teresa and Morong; and the Manila East Road follows the lakeshore through Taytay, Angono, Binangonan, Cardona, Morong, Baras, Tanay and Pililla into Laguna."
+        },
+        {
+          "icon": "train",
+          "title": "By LRT-2 to Antipolo",
+          "subtitle": "rail to Masinag, then road",
+          "detail": "LRT-2 runs from Recto in Manila to Antipolo Station at Masinag. From SM Masinag, minibuses go to Pililla through Teresa, Morong, Baras and Tanay."
+        },
+        {
+          "icon": "bus",
+          "title": "By jeepney, van and bus",
+          "subtitle": "1 to 2.5 hours",
+          "detail": "Jeepneys, vans and UV Express leave EDSA Shaw for Tanay and Cubao for Montalban, San Mateo, Taytay and Angono, while Raymond buses from Manila to Infanta run along the Manila East Road."
+        }
+      ],
+      "footer": "Patok jeepneys and tricycles cover the towns, with jeepney hubs in Antipolo, Tanay, Binangonan and Angono. A car makes the east and the highlands much easier; take Marcos Highway slowly, especially the sharp bends near Palo Alto."
+    },
+    "local_tip": "Split the province in two: one day for Antipolo, Angono and the Taytay tiangge in the west, and an early start on another day for the Tanay highlands, Masungi or Daraitan in the east, coming home along the lake through Pililla, Morong and Teresa. Book Masungi well ahead, check the Tanay and Montalban tourism pages for weather closures, and swim in the falls and rivers rather than in Laguna de Bay itself.",
+    "faq": [
+      {
+        "question": "How many days do I need for Rizal?",
+        "answer": "Two to three days: one for Antipolo, Angono and Taytay, one for Tanay's falls and highlands, and another if you want to climb Daraitan or the Wawa peaks."
+      },
+      {
+        "question": "What are the easiest day hikes in Rizal?",
+        "answer": "Mount Pamitinan at Wawa in Rodriguez, Mount Maynoba in Tanay and Mount Sembrano in Pililla are usually rated beginner climbs. Mount Daraitan is longer and steeper, especially if you traverse down to Tinipak River."
+      },
+      {
+        "question": "Do I need a reservation for Masungi Georeserve?",
+        "answer": "Yes. Masungi takes visitors by reservation only through its online request form, and slots fill quickly, especially on weekends."
+      },
+      {
+        "question": "What should I bring home from Rizal?",
+        "answer": "Suman and roasted cashews from the vendors around Antipolo Cathedral, bibingka from Cainta, kakanin from San Mateo and coffee grown in Tanay."
+      },
+      {
+        "question": "Can I tour Rizal by public transport?",
+        "answer": "Yes. Take LRT-2 to Antipolo, or jeepneys and vans from EDSA Shaw and Cubao to the main towns, then tricycles. Remote trailheads like Daraitan need a habal-habal for the last stretch."
+      }
+    ],
+    "tags": ["Day trips from Manila", "Day hikes", "Pilgrimage", "Art towns", "Laguna de Bay", "Sierra Madre"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rizal_(province)",
+      "https://en.wikivoyage.org/wiki/Rizal",
+      "https://en.wikipedia.org/wiki/Antipolo_Cathedral",
+      "https://en.wikipedia.org/wiki/Higantes_Festival",
+      "https://en.wikipedia.org/wiki/Angono_Petroglyphs",
+      "https://en.wikipedia.org/wiki/Talim_Island",
+      "https://en.wikipedia.org/wiki/Marikina%E2%80%93Infanta_Highway",
+      "https://en.wikipedia.org/wiki/Pamitinan_Protected_Landscape",
+      "https://www.masungigeoreserve.com/",
+      "https://rizalprovince.ph/pages/tourism-festival.html",
+      "https://www.gmanetwork.com/news/lifestyle/travel/809802/tourists-can-get-a-breathtaking-view-of-sea-of-clouds-along-marikina-infanta-highway/story",
+      "https://mb.com.ph/2026/04/01/antipolo-braces-for-3-million-pilgrims-on-holy-thursday-and-good-friday"
+    ]
+  }
+]
