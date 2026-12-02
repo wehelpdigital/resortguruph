@@ -72,7 +72,7 @@
                 @endforeach
             </div>
         @else
-            <p class="d-card p-6 text-slate-600">Destinations are still being prepared. Start a blank trip from <a class="text-brand-700 font-semibold underline" href="{{ route('dashboard.trips.index') }}">My trips</a> for now.</p>
+            <p class="d-card p-6 text-slate-600">Destinations are still being prepared. Please check back soon, or go back to <a class="text-brand-700 font-semibold underline" href="{{ route('dashboard.trips.index') }}">My trips</a>.</p>
         @endif
     </section>
 

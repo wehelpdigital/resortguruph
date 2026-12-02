@@ -3,10 +3,6 @@
 @section('heading', 'My trips')
 
 @section('content')
-@php
-    $paces = \App\Models\RgTrip::PACES;
-    $interests = \App\Models\RgTrip::INTERESTS;
-@endphp
 <div class="grid gap-8 xl:grid-cols-[minmax(0,1fr)_24rem] items-start">
     <div>
         <div class="flex flex-wrap items-end justify-between gap-3">
@@ -58,41 +54,6 @@
         <span class="tp-cta__text">Pick a province, your days and what you love. We suggest places that fit, with real travel times between them, and lay out your days.</span>
         <span class="tp-cta__go">Start planning <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
     </a>
-    <details class="d-card p-6">
-    <summary class="cursor-pointer list-none font-bold text-ink-900 text-sm flex items-center justify-between">Or start a blank trip<svg class="w-4 h-4 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></summary>
-    <form action="{{ route('dashboard.trips.store') }}" method="POST" class="mt-2">
-        @csrf
-        <label class="block mt-4 text-sm font-semibold text-slate-700" for="t-title">Trip name</label>
-        <input id="t-title" name="title" value="{{ old('title') }}" required maxlength="160" placeholder="e.g. Bohol and Siquijor in May" class="mt-1 w-full rounded-xl border-slate-300 focus:border-brand-500 focus:ring-brand-500">
-        <div class="grid grid-cols-2 gap-3 mt-4">
-            <div>
-                <label class="block text-sm font-semibold text-slate-700" for="t-start">Start date</label>
-                <input id="t-start" type="date" name="start_date" value="{{ old('start_date') }}" class="mt-1 w-full rounded-xl border-slate-300">
-            </div>
-            <div>
-                <label class="block text-sm font-semibold text-slate-700" for="t-days">Days</label>
-                <input id="t-days" type="number" name="days" value="{{ old('days', 4) }}" min="1" max="30" required class="mt-1 w-full rounded-xl border-slate-300">
-            </div>
-        </div>
-        <label class="block mt-4 text-sm font-semibold text-slate-700" for="t-trav">Who is going</label>
-        <input id="t-trav" name="travelers" value="{{ old('travelers') }}" maxlength="60" placeholder="e.g. 2 adults, 1 child" class="mt-1 w-full rounded-xl border-slate-300">
-        <label class="block mt-4 text-sm font-semibold text-slate-700" for="t-pace">Pace</label>
-        <select id="t-pace" name="pace" class="mt-1 w-full rounded-xl border-slate-300">
-            @foreach($paces as $k => $label)<option value="{{ $k }}" @selected(old('pace', 'balanced') === $k)>{{ $label }}</option>@endforeach
-        </select>
-        <fieldset class="mt-4">
-            <legend class="text-sm font-semibold text-slate-700">Interests</legend>
-            <div class="mt-2 flex flex-wrap gap-2">
-                @foreach($interests as $k => $label)
-                    <label class="inline-flex items-center gap-1.5 rounded-full border border-slate-200 px-3 py-1.5 text-xs font-semibold text-slate-700 cursor-pointer has-[:checked]:bg-ink-900 has-[:checked]:text-white has-[:checked]:border-ink-900">
-                        <input type="checkbox" name="interests[]" value="{{ $k }}" class="sr-only" @checked(in_array($k, old('interests', []), true))>{{ $label }}
-                    </label>
-                @endforeach
-            </div>
-        </fieldset>
-        <button class="d-btn d-btn--ink w-full mt-6">Create blank trip</button>
-    </form>
-    </details>
     </div>
 </div>
 @endsection
