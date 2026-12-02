@@ -1,0 +1,832 @@
+[
+  {
+    "psgc": "025701000",
+    "town": "Aglipay",
+    "province": "Quirino",
+    "thin": false,
+    "lede": "Aglipay is a farming town on the highway between Cabarroguis and Maddela, and the home of the Aglipay Caves, the limestone cave system that brings most first-time visitors to Quirino. Forest waterfalls in its outlying barangays and a Department of Agriculture farm round out a day here.",
+    "summary": [
+      "The Aglipay Caves and Campsite in Barangay Villa Ventura covers 101 hectares, with 37 mapped chambers and eight developed for guided tours.",
+      "Plan on one to three hours underground depending on the route, with crawling, duck-walking, steel ladders, mud and water.",
+      "Maddela-bound vans from Santiago City drop you at the cave road in about an hour, and registration is a short walk from the highway.",
+      "Pensal Falls in Barangay San Benigno is a forest waterfall reached partly by boat; arrange it through the Quirino tourism office.",
+      "The town fiesta, the Aquero Festival for Our Lady of Lourdes, runs February 11 to 13."
+    ],
+    "why": "The caves sit a short walk from the national road, with chambers a beginner can manage and tighter passages for those who want more. Aglipay is also a quiet stop between the capital and Maddela, so it pairs easily with the capitol complex or Governor's Rapids.",
+    "when": "Go in the dry months; March and April are the driest, while May to October brings most of the rain and wetter, muddier caves. Come in mid-February to catch the Aquero Festival.",
+    "where_to_base": "Most visitors sleep in Cabarroguis, a short ride away, where the province has most of its rooms and restaurants. The cave site is set up as a campsite with picnic huts, so ask the tourism office if you want to stay the night there.",
+    "who": "First-time cavers, school and barkada groups, and travelers who don't mind coming out muddy.",
+    "spots": [
+      {
+        "name": "Aglipay Caves and Campsite",
+        "type": "cave",
+        "desc": "A limestone cave system in Barangay Villa Ventura, discovered in 1983, with 37 chambers mapped and eight developed for guided tours inside a 101-hectare campsite. Routes pass through a tall, cathedral-like first chamber and low duck-walk passages, past stalactites, stalagmites and formations the guides call the turtle, the peacock, the owl, the snake, the rice terraces and the wedding. The site is named after Gregorio Aglipay, who is believed to have hidden here during the Philippine-American War.",
+        "tip": "Register at the entrance and go with a guide; bring your own headlamp, wear shoes with grip and pack a full change of clothes.",
+        "photo_query": "Aglipay Caves Quirino"
+      },
+      {
+        "name": "Pensal Falls",
+        "type": "waterfall",
+        "desc": "A sloping waterfall of dark rock surrounded by forest in Barangay San Benigno. Part of the way in is by boat through limestone formations, which makes the approach as memorable as the falls.",
+        "tip": "Arrange the boat and a guide through the Quirino tourism office before going, and ask about river levels if it has rained.",
+        "photo_query": "Pensal Falls Aglipay Quirino"
+      },
+      {
+        "name": "DA Quirino Experiment Station",
+        "type": "farm",
+        "desc": "The Department of Agriculture's research farm for the province, in Barangay San Ramon, where visitors can buy organic farm products. It has also run a guest house.",
+        "tip": "Stop on the way to or from the caves and ask at the office what produce is available that day.",
+        "photo_query": "Quirino Experiment Station Aglipay"
+      },
+      {
+        "name": "Our Lady of Lourdes Parish Church",
+        "type": "church",
+        "desc": "Aglipay's Catholic parish church, under the Diocese of Bayombong, is the center of the Aquero Festival each February. The fiesta honors Our Lady of Lourdes with prayers, processions, performances and the coronation of her image.",
+        "tip": "Visit during the February 11 to 13 fiesta to see the procession, and dress modestly if Mass is on.",
+        "photo_query": "Our Lady of Lourdes Church Aglipay Quirino"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Upland rice",
+        "desc": "Brown, red and black rice grown on dry hillside fields across Quirino, served in homestays and sold as pasalubong.",
+        "where": "Pasalubong shops in Cabarroguis and farm outlets in the province"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Aquero Festival",
+        "when": "February 11 to 13",
+        "desc": "The patronal fiesta of Our Lady of Lourdes, with prayers, processions and performances, highlighted by the coronation of her image."
+      },
+      {
+        "name": "Panagsalukag Festival",
+        "when": "Late July (listed as July 23 to 25); confirm with the municipal hall",
+        "desc": "Aglipay's town festival, which the town also performs in the provincial Panagdadapun street parade each September."
+      }
+    ],
+    "history": {
+      "heading": "A town named after a revolutionary priest",
+      "body": "Aglipay was created on November 11, 1950, when President Elpidio Quirino signed Executive Order No. 368 reorganizing the towns of Nueva Vizcaya. It began with six barangays, settled mostly by Ilocano farmers, with its first seat of government in Guinalbin, and it took its name from Gregorio Aglipay, the revolutionary priest who founded the Philippine Independent Church.\n\nIn 1966 Aglipay became one of the four Nueva Vizcaya towns placed in the new sub-province of Quirino, and in 1969 it gave up 13 barrios to form Cabarroguis, the provincial capital. The caves that carry its name were discovered in 1983.",
+      "source": "https://en.wikipedia.org/wiki/Aglipay,_Quirino"
+    },
+    "getting_there": {
+      "intro": "Aglipay is on the Cordon-Diffun-Maddela-Aurora Road, the main highway through Quirino, a short ride past Cabarroguis on the way to Maddela.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 8 to 10 hours overnight",
+          "detail": "Maddela-bound buses, such as Five Star from Cubao and GV Florida from Sampaloc, pass through Aglipay; ask to be dropped at the road to the caves."
+        },
+        {
+          "icon": "bus",
+          "title": "By van from Santiago City",
+          "subtitle": "about 1 hour to the caves",
+          "detail": "Take a Maddela-bound van from Santiago, Isabela, get off at the cave road, then walk about 250 meters to registration and another 100 meters to the entrance."
+        }
+      ],
+      "footer": "Tricycles cover the town and nearby barangays; for Pensal Falls, hire a vehicle and guide through the tourism office."
+    },
+    "local_tip": "Bring a stronger light than you think you need; the guide's lamp shows the path, but you will want your own to see the formations.",
+    "faq": [
+      {
+        "question": "Are the Aglipay Caves good for beginners?",
+        "answer": "Yes. The developed chambers are rated suitable for beginners, though some passages need crawling and duck-walking on slippery ground, and a guide sets the route to your pace."
+      },
+      {
+        "question": "How long does the Aglipay Caves tour take?",
+        "answer": "About one to three hours. A full tour of the developed chambers takes around two and a half to three hours, and there is a shorter route with an exit partway."
+      },
+      {
+        "question": "How do I get to the Aglipay Caves from Santiago City?",
+        "answer": "Ride a Maddela-bound van and get off at the cave road, about an hour away, then walk a few hundred meters to the registration area."
+      },
+      {
+        "question": "What should I bring to the Aglipay Caves?",
+        "answer": "A headlamp or flashlight, shoes or sandals with grip, water and a change of clothes. Expect to get wet and muddy."
+      },
+      {
+        "question": "Can you camp at the Aglipay Caves?",
+        "answer": "The site is run as a campsite with picnic huts. Ask the Quirino tourism office about overnight stays before you go."
+      }
+    ],
+    "tags": ["Caving", "Camping", "Waterfalls", "Farm visit", "Fiesta"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aglipay,_Quirino",
+      "https://www.lakadpilipinas.com/2015/02/aglipay-caves-quirino-province.html",
+      "https://www.pinoyadventurista.com/2012/07/spelunking-aglipay-caves.html",
+      "https://businessmirror.com.ph/quirinos-quaint-quintessence/",
+      "https://www.windowseat.ph/quirino-province-philippines-things-to-do/2/",
+      "https://www.gmanetwork.com/news/newstv/biyahenidrew/347740/affordable-adventures-a-biyahe-ni-drew-itinerary-to-quirino-province/story",
+      "https://www.lakadpilipinas.com/2015/03/quirino-province-travel-guide-itinerary.html",
+      "https://www.taraletsanywhere.com/travel-guide-quirino-province",
+      "https://www.philatlas.com/lists/physical/waterfalls-r02.html",
+      "https://gcatholic.org/churches/asia-east/58953",
+      "https://de.slideshare.net/davepogi16/cagayan-valley-50119533",
+      "https://sites.google.com/view/explorequirinoprovince/municipalities",
+      "https://www.philstar.com/lifestyle/travel-and-tourism/2015/12/12/1531898/celebrating-unity-diversity"
+    ]
+  },
+  {
+    "psgc": "025702000",
+    "town": "Cabarroguis",
+    "province": "Quirino",
+    "thin": false,
+    "lede": "Cabarroguis is Quirino's capital, a government town created in 1969 around what is now a large capitol complex in Barangay San Marcos. Travelers use it as the base for the province, and the capitol grounds double as a park with a museum, gardens and a spring-fed wakeboard park.",
+    "summary": [
+      "Governor's Rapids is not in Cabarroguis; it is in Maddela, farther east on the same highway, while the Aglipay Caves are a short ride away.",
+      "The Provincial Capitol Complex covers over 100 hectares and holds the Quirino Provincial Museum, the Quirino Watersports Complex, an orchidarium, a boating lake and resort-type lodgings.",
+      "Most of the province's rooms and restaurants are here, which makes it the usual base for day trips.",
+      "The provincial Panagdadapun Festival peaks on Foundation Day, September 10, with a street dancing competition at the capitol.",
+      "Dibiwen Falls in Barangay Dingasan is about an hour's walk from where the new paved road ends."
+    ],
+    "why": "Cabarroguis sits in the middle of Quirino's road network, close to the caves of Aglipay and the falls of Diffun. The capitol grounds make a pleasant morning walk, and the museum covers the province's upland peoples and settler towns in one stop.",
+    "when": "The dry months from about February to May are best for side trips to rivers and caves; rain builds late in the year and peaks around December here. Come in early September for Panagdadapun and Foundation Day, or in June for the town's own anniversary festival.",
+    "where_to_base": "Stay at or near the capitol complex in San Marcos, where the provincial lodgings, the Watersports Complex hostel and several homestays along Capitol Crest are, or in Gundaway closer to the highway.",
+    "who": "Travelers who want one base for the whole province, families, and wakeboarders.",
+    "spots": [
+      {
+        "name": "Quirino Provincial Capitol Complex",
+        "type": "park",
+        "desc": "The seat of the provincial government stands on a 111-hectare enclave in Barangay San Marcos, where former grassland has grown into forest. Besides the capitol, the grounds hold an orchidarium, a bamboo eco-park, the Tree for Legacy Park, plant nurseries, a tree-lined boating lake, a motocross track, souvenir shops and a wellness center.",
+        "tip": "Walk the grounds early in the morning, then visit the museum and the pasalubong shops before lunch.",
+        "photo_query": "Quirino Provincial Capitol Cabarroguis"
+      },
+      {
+        "name": "Quirino Provincial Museum",
+        "type": "museum",
+        "desc": "Inside the capitol enclave, the museum covers the cultures of the Bugkalot, Dumagat, Ifugao, Isinay and Gaddang peoples alongside the Ilocano and other lowland settlers who built Quirino's towns.",
+        "tip": "Ask at the capitol or the provincial tourism office about opening hours before walking over.",
+        "photo_query": "Quirino Provincial Museum Cabarroguis"
+      },
+      {
+        "name": "Quirino Watersports Complex",
+        "type": "park",
+        "desc": "A cable wakeboarding park fed by natural springs inside the capitol enclave, set below the twin hills called Susong Dalaga. It has an infinity pool, a dining pavilion and a hostel, and it hosts the Quirino Invitational Wakeboarding Competition.",
+        "tip": "Come in the morning and ask at the front desk about board use and the day's schedule.",
+        "photo_query": "Quirino Watersports Complex wakeboarding"
+      },
+      {
+        "name": "Dibiwen Falls",
+        "type": "waterfall",
+        "desc": "A waterfall in the hills of Barangay Dingasan, on an agri-tourism road that DPWH and the Department of Tourism began paving in 2022 toward Kasibu, Nueva Vizcaya. From where the concrete ends, it is about an hour on foot.",
+        "tip": "Go with a local guide, start early, and skip it right after heavy rain.",
+        "photo_query": "Dibiwen Falls Cabarroguis Quirino"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pancit batil patong",
+        "desc": "Quirino's version of Tuguegarao's noodle dish, topped with meat and egg and served with a bowl of broth, a regular on panciteria menus in the capital.",
+        "where": "Panciterias around San Marcos, such as Akel's Panciteria"
+      },
+      {
+        "name": "Adobong pato",
+        "desc": "Duck cooked adobo style, one of the dishes the province points visitors to in Cabarroguis.",
+        "where": "Palm Restaurant, Cabarroguis"
+      },
+      {
+        "name": "Ginger tea and mango wine",
+        "desc": "Q-Tea is a powdered ginger tea made from Quirino-grown ginger, and the province's Q-Life Center launched a local mango wine in 2024.",
+        "where": "Pasalubong shops at the capitol complex and along Capitol Crest Road"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Panagdadapun Festival",
+        "when": "Early September, peaking on Foundation Day, September 10",
+        "desc": "The provincial festival, first held in 1999, marks Quirino's creation in 1971 with a week of events and a street dancing competition at the capitol complex where each town performs its own festival. Its name is Ilocano for gathering."
+      },
+      {
+        "name": "Ginnamuluan Festival",
+        "when": "June, around the town's founding anniversary on June 21 (listed as June 19 to 21)",
+        "desc": "Cabarroguis's town festival, timed with the anniversary of its creation in 1969."
+      }
+    ],
+    "history": {
+      "heading": "A capital carved from the forest",
+      "body": "The area was forest when the Aeta lived here; the Ilongot later displaced them, and Ilocano, Tagalog and other settlers followed. Cabarroguis was created on June 21, 1969 by Republic Act No. 5554, authored by Senator Leonardo Perez, from barrios of Aglipay, Diffun and Saguday, and became the capital of the new province.\n\nThe town is named after Leon Cabarroguis, a former congressman of Nueva Vizcaya. Its first mayor, Anastacio dela Pena, took office after the 1971 elections, and the seat of government later moved to Barangay Zamora on a donated 12-hectare lot.",
+      "source": "https://en.wikipedia.org/wiki/Cabarroguis"
+    },
+    "getting_there": {
+      "intro": "Cabarroguis is on the Cordon-Diffun-Maddela-Aurora Road, which leaves the Maharlika Highway at Cordon, Isabela, near Santiago City.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 8 to 10 hours overnight",
+          "detail": "Five Star runs from Cubao to Cabarroguis, Diffun and Maddela, and Maddela-bound buses from Sampaloc pass through."
+        },
+        {
+          "icon": "plane",
+          "title": "By air via Cauayan",
+          "subtitle": "then 1 to 2 hours by van",
+          "detail": "Fly to Cauayan City, Isabela, the nearest airport, and take a van to Cabarroguis; Tuguegarao has more flights but is about 3 to 4 hours away."
+        },
+        {
+          "icon": "bus",
+          "title": "By van from Santiago City",
+          "subtitle": "a short ride",
+          "detail": "Vans bound for Cabarroguis and Maddela leave Santiago, Isabela, and pass through Diffun on the way."
+        }
+      ],
+      "footer": "Tricycles cover the town and the capitol grounds. Vans run along the highway to Aglipay and Maddela, and the provincial tourism office can arrange a vehicle for day tours."
+    },
+    "local_tip": "Book your Quirino tours through the provincial tourism office at the capitol; the caves and river trips need guides, and the office arranges them along with transport.",
+    "faq": [
+      {
+        "question": "Is Governor's Rapids in Cabarroguis?",
+        "answer": "No. Governor's Rapids is in Barangay Divisoria Sur in Maddela, farther east on the same highway, then a short tricycle ride from Maddela's town center."
+      },
+      {
+        "question": "Is Cabarroguis a good base for exploring Quirino?",
+        "answer": "Yes. It has most of the province's rooms and restaurants and sits between Diffun, Saguday and Aglipay, with Maddela and Nagtipunan within a day's trip."
+      },
+      {
+        "question": "What can I do in Cabarroguis itself?",
+        "answer": "Walk the capitol complex, visit the Quirino Provincial Museum, try the wakeboard park at the Watersports Complex, and hike to Dibiwen Falls with a guide."
+      },
+      {
+        "question": "When is the Panagdadapun Festival?",
+        "answer": "In early September, building up to Foundation Day on September 10, when the towns compete in street dancing at the capitol complex."
+      },
+      {
+        "question": "What pasalubong can I buy in Cabarroguis?",
+        "answer": "Tapuy rice wine, ginger tea, mango wine, upland rice and the province's fossilized flower crafts, sold in shops around the capitol."
+      }
+    ],
+    "tags": ["Provincial capital", "Museum", "Wakeboarding", "Festivals", "Waterfalls"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cabarroguis",
+      "https://businessmirror.com.ph/quirinos-quaint-quintessence/",
+      "https://businessmirror.com.ph/quirino-the-lily-of-cagayan-valley/",
+      "https://tribune.net.ph/2024/10/05/quirino-province-and-its-basket-of-happiness",
+      "https://mb.com.ph/2022/7/16/access-to-two-excellent-quirino-waterfalls-made-easier",
+      "https://mirror.pia.gov.ph/features/2024/01/11/grassland-now-a-thriving-forest-at-the-heart-of-the-quirino-provincial-capitol",
+      "https://www.lakadpilipinas.com/2015/03/quirino-province-travel-guide-itinerary.html",
+      "https://www.taraletsanywhere.com/travel-guide-quirino-province",
+      "https://www.gmanetwork.com/news/newstv/biyahenidrew/347740/affordable-adventures-a-biyahe-ni-drew-itinerary-to-quirino-province/story",
+      "https://sites.google.com/view/explorequirinoprovince/foods",
+      "https://sites.google.com/view/explorequirinoprovince/municipalities",
+      "https://www.philstar.com/lifestyle/travel-and-tourism/2015/12/12/1531898/celebrating-unity-diversity"
+    ]
+  },
+  {
+    "psgc": "025703000",
+    "town": "Diffun",
+    "province": "Quirino",
+    "thin": false,
+    "lede": "Diffun is Quirino's most populous town and the first one you reach from Cordon, Isabela, with shops lined up along the provincial road. Travelers come for the trek to Ganano Falls and the helmet-shaped limestone hill of Nagbukel near the town proper.",
+    "summary": [
+      "Ganano Falls, roughly 100 feet high, is a 1 to 1.5-hour trek with river crossings and a hanging bridge from the registration point in Baguio Village.",
+      "Three smaller falls sit on the same river, and Sinipit Falls has a pool for a swim on the way back.",
+      "Nagbukel is a 16-hectare municipal tree park around a limestone hill with caves beside the Ganano River, about five minutes from the town proper.",
+      "The Pammadayaw Festival in early July is the town's main celebration.",
+      "Try tubikoy, a Diffun snack sold in Barangay Aurora West."
+    ],
+    "why": "Ganano Falls makes a good half-day: a hanging bridge, a forest trail and river crossings, then a tall fall spraying over boulders, with smaller falls on the same river for a swim. Diffun is also the part of Quirino closest to Santiago City, so it works as a first or last stop.",
+    "when": "Trek in the dry months; April is the driest month and rain peaks around December. Even in good weather the last crossing before Ganano runs strong, so skip the trail after heavy rain. Early July brings the Pammadayaw Festival.",
+    "where_to_base": "Diffun has a few lodges and homestays in the poblacion, but most travelers sleep in Cabarroguis next door or in Santiago City.",
+    "who": "Day hikers, waterfall chasers and travelers passing through from Santiago.",
+    "spots": [
+      {
+        "name": "Ganano Falls",
+        "type": "waterfall",
+        "desc": "A waterfall of about 100 feet that pours over huge boulders with no deep pool at its base, so you stand in the spray rather than swim. The trail from Baguio Village crosses a hanging bridge, open fields and forest, with several river crossings, the last one with a strong current. DPWH has been concreting the access road under its tourism road program.",
+        "tip": "Take a tricycle from the town proper to Baguio Village to register and hire a guide; wear trekking sandals and allow 1 to 1.5 hours each way.",
+        "photo_query": "Ganano Falls Diffun Quirino"
+      },
+      {
+        "name": "Sinipit Falls",
+        "type": "waterfall",
+        "desc": "One of three smaller falls on the Ganano trail, with Sabangaran and Nantugaw, reached by a short bamboo-lined detour off the main path. Its pool is the place to swim on a Ganano trip.",
+        "tip": "Save it for the walk back from Ganano, and ask your guide to take the detour.",
+        "photo_query": "Sinipit Falls Diffun Quirino"
+      },
+      {
+        "name": "Nagbukel Mountain and Caves",
+        "type": "cave",
+        "desc": "A helmet-shaped limestone hill beside the Ganano River, a tributary of the Cagayan, kept as the 16-hectare Nagbukel Municipal Tree Park, with caves in the rock, trails and rock-wall terraces. It sits just off the national highway, about five minutes from the town proper.",
+        "tip": "Ask the municipal tourism office about access to the caves before going, since the park has been under rehabilitation.",
+        "photo_query": "Nagbukel Diffun Quirino"
+      },
+      {
+        "name": "Eagle's Beak (Batumbaket)",
+        "type": "viewpoint",
+        "desc": "A rock formation in the hills of Barangay Don Mariano Perez, known locally as Eagle's Beak. DPWH began a 6.95 km concrete access road to it in 2020 under its tourism road program.",
+        "tip": "Details are thin, so ask the Diffun tourism office about the road and a guide before heading out.",
+        "photo_query": "Batumbaket Eagle's Beak Diffun Quirino"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Tubikoy",
+        "desc": "A Diffun snack whose name blends tubig, bibingka and tikoy, sold as a local treat and pasalubong.",
+        "where": "RNB Tubikoy (RNB Bukohan), Barangay Aurora West"
+      },
+      {
+        "name": "Dragon fruit",
+        "desc": "Farms in Diffun grow dragon fruit, and residents have proposed opening them for fruit picking as the new tourism roads reach the uplands."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Pammadayaw Festival",
+        "when": "Early July (opened with a thanksgiving service on July 2 in 2023)",
+        "desc": "Diffun's town festival celebrates its culture with honors for residents, a fun run, a motorcade, a talent contest and other events."
+      }
+    ],
+    "history": {
+      "heading": "The gateway town",
+      "body": "Diffun was one of the four Nueva Vizcaya towns, with Saguday, Aglipay and Maddela, that Republic Act No. 4734 grouped into the new sub-province of Quirino on June 18, 1966. In 1969 some of its barrios went to form Cabarroguis, the provincial capital.\n\nIts closeness to Santiago City, the trading center of the region, turned the provincial road into a commercial strip, and with 58,254 people in the 2024 census it is the most populous town in Quirino. Most residents farm rice, corn, bananas and root crops.",
+      "source": "https://en.wikipedia.org/wiki/Diffun"
+    },
+    "getting_there": {
+      "intro": "Diffun is the first Quirino town on the Cordon-Diffun-Maddela-Aurora Road after it leaves the Maharlika Highway at Cordon, Isabela.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 8 to 10 hours overnight",
+          "detail": "Five Star buses from Cubao run to Diffun. You can also take any Cagayan Valley bus to Cordon and a tricycle from there."
+        },
+        {
+          "icon": "bus",
+          "title": "By van from Santiago City",
+          "subtitle": "a short ride",
+          "detail": "Vans from Santiago, Isabela, bound for Cabarroguis and Maddela pass through Diffun."
+        }
+      ],
+      "footer": "Tricycles take you around town and out to Baguio Village for the Ganano trail."
+    },
+    "local_tip": "Start the Ganano trek early and keep your phone in a dry bag; guides help people across the last river crossing, which has a strong current.",
+    "faq": [
+      {
+        "question": "How long is the hike to Ganano Falls?",
+        "answer": "About 1 to 1.5 hours each way from Baguio Village, mostly flat, with a hanging bridge and several river crossings."
+      },
+      {
+        "question": "Can you swim at Ganano Falls?",
+        "answer": "Not really, since the water falls onto boulders with no deep pool. Swim at Sinipit Falls on the way back instead."
+      },
+      {
+        "question": "Do I need a guide for Ganano Falls?",
+        "answer": "Yes. Register and hire a guide at Baguio Village before starting the trail."
+      },
+      {
+        "question": "What is Nagbukel in Diffun?",
+        "answer": "A helmet-shaped limestone hill with caves beside the Ganano River, kept as a 16-hectare municipal tree park about five minutes from the town proper."
+      }
+    ],
+    "tags": ["Waterfalls", "Trekking", "Limestone hill", "Tubikoy"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diffun",
+      "https://www.taraletsanywhere.com/ganano-falls-diffun-quirino",
+      "https://www.taraletsanywhere.com/travel-guide-quirino-province",
+      "https://mb.com.ph/2022/3/2/diffun-quirino-tourism-gets-a-boost-with-new-road-projects",
+      "https://sites.google.com/view/udq-hidden-treasures/quirino-attractions/nagbukel-mountain",
+      "https://www.lakadpilipinas.com/2015/03/quirino-province-travel-guide-itinerary.html",
+      "https://mirror.pia.gov.ph/news/2023/07/03/diffun-celebrates-pammadayaw-festival-2023",
+      "https://www.gmanetwork.com/news/newstv/biyahenidrew/347740/affordable-adventures-a-biyahe-ni-drew-itinerary-to-quirino-province/story",
+      "https://sites.google.com/view/explorequirinoprovince/foods",
+      "https://en.wikipedia.org/wiki/Quirino"
+    ]
+  },
+  {
+    "psgc": "025704000",
+    "town": "Maddela",
+    "province": "Quirino",
+    "thin": false,
+    "lede": "Maddela is Quirino's commercial hub on the Cagayan River and the end of the line for most direct buses from Manila. It is the town for Governor's Rapids, the limestone river gorge on most Quirino itineraries, and a seven-tiered waterfall a short ride out of the center.",
+    "summary": [
+      "Governor's Rapids is in Barangay Divisoria Sur, also called Bisangal, about 15 to 20 minutes by tricycle from downtown Maddela.",
+      "The river tour runs about two hours by wooden boat and tube, with jumping rocks, a natural pool and a cave with a waterfall inside.",
+      "Maddela Falls in Barangay Dumabato Sur has seven tiers and is about a 10-minute walk from the road.",
+      "Vans to and from Santiago City take about 2 hours, and jeepneys leave the Maddela terminal for Ponggo in Nagtipunan.",
+      "The river is clear green in the dry months and turns gray and fast in the rainy season."
+    ],
+    "why": "Governor's Rapids packs limestone walls, short white water, jumping rocks and a cave waterfall into one river trip, and Maddela Falls gives you an easy swim close to town. Maddela is also the jump-off for Nagtipunan and for the road over the Sierra Madre to Aurora.",
+    "when": "Come in the dry months, roughly February to May, when the river runs clear; June to September is the wettest stretch in Maddela, when the water turns murky and the current stronger. The Panagsasalog Festival is held in July.",
+    "where_to_base": "Stay in Maddela itself for Governor's Rapids and Nagtipunan, since there are no rooms at the rapids. Villa Caridad Resort and a few inns in town are the options, with Cabarroguis as the alternative.",
+    "who": "Swimmers, adventure groups and families with older kids.",
+    "spots": [
+      {
+        "name": "Governor's Rapids",
+        "type": "river",
+        "desc": "A stretch of a Cagayan River tributary in Barangay Divisoria Sur where limestone walls rise from green water. Guides take you by wooden balasyan boat or tube under a natural shower, through short rapids, past rock platforms for jumping and a chest-deep natural pool, and into a cave where you squeeze through to swim under a waterfall, then rappel out. Locals say the name comes from a Japanese governor who drowned here during World War II and was never found.",
+        "tip": "Take a tricycle from downtown Maddela, about 15 to 20 minutes; life vests are required, and leave your phone ashore unless it is waterproof.",
+        "photo_query": "Governor's Rapids Maddela Quirino"
+      },
+      {
+        "name": "Maddela Falls (Dumabato Falls)",
+        "type": "waterfall",
+        "desc": "A seven-tiered waterfall in Barangay Dumabato Sur with clear catch basins for swimming and picnic huts along the banks. The walk in from the road takes about 10 minutes, and the fifth tier looks out toward the Sierra Madre.",
+        "tip": "Hire a tricycle at the Maddela terminal, about 20 minutes each way, and arrange for it to wait while you swim.",
+        "photo_query": "Maddela Falls Dumabato Quirino"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Nilupak and nilubyan",
+        "desc": "Creamy Quirino kakanin wrapped in banana leaves, nilupak made from ground cassava and nilubyan from bananas.",
+        "where": "Markets and snack stalls around the province"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Panagsasalog Festival",
+        "when": "July (listed as July 10 to 12); confirm with the municipal hall",
+        "desc": "Maddela's town festival, named for the Ilocano term for farmers on their way to the fields, with the Search for Mutya ng Maddela and a final-day parade of pageant winners, officials and school drum and lyre corps."
+      }
+    ],
+    "history": {
+      "heading": "From Pinappagan to Maddela",
+      "body": "Ilongot people lived along this part of the Cagayan River before Ilocano settlers led by forester Vicente Velasco arrived in 1919 and spread into the Pinappagan valley. Around 1922 Lt. Quintin Alcantara set up a military government and opened a trail linking Nueva Vizcaya with southern Isabela, and in 1928 Pinappagan became a municipal district of Bagabag, Nueva Vizcaya, with Eusebio Martin as its first municipal president.\n\nIn 1950 it became a regular town and was renamed after Tomas Maddela, a former governor of Nueva Vizcaya. Nagtipunan was carved out of Maddela in 1983.",
+      "source": "https://en.wikipedia.org/wiki/Maddela"
+    },
+    "getting_there": {
+      "intro": "Maddela is east of Cabarroguis on the Cordon-Diffun-Maddela-Aurora Road, and it is where most direct buses into Quirino end.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 8 to 10 hours overnight",
+          "detail": "Five Star from Cubao and GV Florida from Sampaloc run direct night trips to Maddela, and Solid North has also served the route."
+        },
+        {
+          "icon": "bus",
+          "title": "By van from Santiago City",
+          "subtitle": "about 2 hours",
+          "detail": "Vans leave Santiago, Isabela, for the Maddela terminal, passing through Diffun, Cabarroguis and Aglipay."
+        },
+        {
+          "icon": "car",
+          "title": "From Baler, Aurora",
+          "subtitle": "about 3 to 5 hours",
+          "detail": "The Maddela-Dinadiawan road crosses the Sierra Madre from Dipaculao and Dinalungan; vans and pick-ups use it, so ask about conditions after heavy rain."
+        }
+      ],
+      "footer": "Tricycles from the terminal go to Governor's Rapids and Maddela Falls, and jeepneys run from the terminal to Ponggo in Nagtipunan."
+    },
+    "local_tip": "Vans back to Santiago thin out by early evening, so do the rapids in the morning if you are not staying the night.",
+    "faq": [
+      {
+        "question": "Where is Governor's Rapids?",
+        "answer": "In Barangay Divisoria Sur (Bisangal), Maddela, about 15 to 20 minutes by tricycle from downtown. It is not in Cabarroguis."
+      },
+      {
+        "question": "Is Governor's Rapids suitable for kids?",
+        "answer": "Life vests are required and guides brief every group, but the boat ride through the rapids can be rough, so it suits older kids better than small children."
+      },
+      {
+        "question": "When is the best time to visit Governor's Rapids?",
+        "answer": "The dry months, roughly February to May, when the water is clear green. In the rainy season the river turns gray and fast."
+      },
+      {
+        "question": "How do I get from Maddela to Nagtipunan?",
+        "answer": "Take a jeepney from the Maddela terminal to Ponggo, the center of Nagtipunan, then a habal-habal or chartered ride to the sights."
+      }
+    ],
+    "tags": ["River tours", "Rapids", "Waterfalls", "Cliff jumping"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maddela",
+      "https://www.ironwulf.net/2017/09/quirino-river-rush-at-governors-rapids.html",
+      "https://www.lakadpilipinas.com/2015/02/governors-rapids-quirino-province.html",
+      "https://www.pinoyadventurista.com/2012/07/chasing-maddela-waterfalls.html",
+      "https://businessmirror.com.ph/quirinos-quaint-quintessence/",
+      "https://businessmirror.com.ph/quirino-the-lily-of-cagayan-valley/",
+      "https://www.taraletsanywhere.com/travel-guide-quirino-province",
+      "https://hiketomountains.com/?p=4371",
+      "https://www.lakadpilipinas.com/2015/03/quirino-province-travel-guide-itinerary.html",
+      "https://www.gmanetwork.com/news/newstv/biyahenidrew/347740/affordable-adventures-a-biyahe-ni-drew-itinerary-to-quirino-province/story",
+      "https://sites.google.com/view/explorequirinoprovince/municipalities",
+      "https://en.wikipedia.org/wiki/Cordon%E2%80%93Diffun%E2%80%93Maddela%E2%80%93Aurora_Road"
+    ]
+  },
+  {
+    "psgc": "025705000",
+    "town": "Saguday",
+    "province": "Quirino",
+    "thin": true,
+    "lede": "Saguday is Quirino's smallest town by land area and population, a nine-barangay farming town on the highway between Cabarroguis and Aglipay. There is little to see beyond its parish church and festivals, but the capitol complex and the Aglipay Caves are a short ride away.",
+    "summary": [
+      "Saguday has nine barangays and just under 18,000 people, the fewest of Quirino's six towns.",
+      "The main stop is St. Augustine of Hippo Parish in Barangay Rizal, served by Augustinian friars.",
+      "The Pagay-Pagay Festival falls around June 21, the town's founding anniversary.",
+      "The parish holds its Panangidaton Festival on the third Sunday of January.",
+      "There are few rooms in town; stay in Cabarroguis and visit on the way to Aglipay."
+    ],
+    "why": "Saguday is a quiet farm town where you see everyday Quirino life between the bigger sights. Its June festival brings parades, street dancing and a farm fair to the poblacion.",
+    "when": "Come in late June for the Pagay-Pagay Festival or on the third Sunday of January for the parish festival; otherwise the dry months from about February to May suit trips around the province.",
+    "where_to_base": "Stay in Cabarroguis next door, where most visitors to Quirino sleep and eat.",
+    "who": "Travelers passing through on the way to Aglipay or Maddela, and anyone in town for the June festival.",
+    "spots": [
+      {
+        "name": "St. Augustine of Hippo Parish Church",
+        "type": "church",
+        "desc": "Saguday's parish began as the Our Lady of the Assumption Chapel in Barangay Rizal, built in 1981 and 1982, and passed to the Augustinians, who arrived in 2012 and saw it raised to a full parish in 2015. The church was expanded from 2019 and was dedicated and consecrated by Bishop Jose Elmer Mangalinao on June 12, 2024.",
+        "tip": "Come for Sunday Mass or the Panangidaton Festival in January, when the parish is at its busiest.",
+        "photo_query": "St. Augustine of Hippo Parish Saguday Quirino"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Banana chips",
+        "desc": "Quirino is the leading banana producer in Cagayan Valley, and banana chips are one of the province's main products."
+      },
+      {
+        "name": "Ube",
+        "desc": "Purple yam is a major Quirino crop grown on hillside plantations, and the province supplies the Good Shepherd ube jam makers in Baguio City."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Pagay-Pagay Festival",
+        "when": "Around June 21, the town's founding anniversary (June 20 to 21 in 2023)",
+        "desc": "The town festival opens with an agro-industrial and tourism fair and ends with a grand parade, street dancing, Laro ng Lahi, the Salip ti Mannalon and the Search for Miss Saguday."
+      },
+      {
+        "name": "Panangidaton Festival",
+        "when": "Third Sunday of January",
+        "desc": "A parish festival of offering, held at St. Augustine of Hippo Parish since 2019."
+      }
+    ],
+    "history": {
+      "heading": "A barrio of Santiago that became a town",
+      "body": "Saguday was a barrio of Santiago, Isabela, and became a barrio of Diffun after the boundary dispute between Isabela and Nueva Vizcaya was settled. It was founded as a municipality of Nueva Vizcaya on June 21, 1959 under Republic Act No. 2519, with its poblacion split into District I, now Barangay Magsaysay and the seat of government, and District II, now Barangay Rizal.\n\nThe name, given by Jose Cardenas of San Jose, Nueva Ecija, is an Ilocano word for a person of good character with a clean mind, heart and soul. In 1966 Saguday became one of the four founding towns of the Quirino sub-province, and in 1969 it gave barrios to the new capital, Cabarroguis.",
+      "source": "https://en.wikipedia.org/wiki/Saguday"
+    },
+    "getting_there": {
+      "intro": "Saguday is on the Cordon-Diffun-Maddela-Aurora Road between Cabarroguis and Aglipay, so buses and vans into Quirino pass through.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 8 to 10 hours overnight",
+          "detail": "Take a Maddela-bound bus from Cubao or Sampaloc and get off in Saguday."
+        },
+        {
+          "icon": "bus",
+          "title": "By van from Santiago City",
+          "subtitle": "a short ride",
+          "detail": "Vans from Santiago, Isabela, to Maddela pass through Diffun, Cabarroguis and Saguday."
+        }
+      ],
+      "footer": "Tricycles cover the town and the short hops to Cabarroguis and Aglipay."
+    },
+    "local_tip": "Pair Saguday with the Aglipay Caves in the morning and the capitol complex in Cabarroguis in the afternoon; all three are close together on the same highway.",
+    "faq": [
+      {
+        "question": "Is there anything to see in Saguday?",
+        "answer": "Not much on its own: the parish church and the June and January festivals. It is best visited on the way to the Aglipay Caves or the capitol complex."
+      },
+      {
+        "question": "Where should I stay near Saguday?",
+        "answer": "In Cabarroguis, next door, which has the province's main hotels, homestays and restaurants."
+      },
+      {
+        "question": "When is the Pagay-Pagay Festival?",
+        "answer": "Around June 21, the town's founding anniversary; in 2023 it ran June 20 to 21. Check the exact dates with the municipal hall."
+      }
+    ],
+    "tags": ["Parish church", "Festivals", "Farm town"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saguday",
+      "https://augustiniansphilippines.net/st-augustine-parish-saguday/",
+      "https://augustiniansphilippines.net/bishop-mangalinao-consecrates-saguday-parish/",
+      "https://gcatholic.org/churches/asia-east/58957",
+      "https://mirror.pia.gov.ph/news/2023/06/23/saguday-turns-64",
+      "https://dti.gov.ph/regions/region-2/region-2-news/agro-industrial-tourism-fair-commences-sagudays-64th-founding-anniv-pagay-pagay-festival",
+      "https://sites.google.com/view/explorequirinoprovince/municipalities",
+      "https://en.wikipedia.org/wiki/Quirino",
+      "https://tribune.net.ph/2024/10/05/quirino-province-and-its-basket-of-happiness",
+      "https://www.philstar.com/lifestyle/travel-and-tourism/2015/12/12/1531898/celebrating-unity-diversity"
+    ]
+  },
+  {
+    "psgc": "025706000",
+    "town": "Nagtipunan",
+    "province": "Quirino",
+    "thin": false,
+    "lede": "Nagtipunan is Quirino's largest and most remote town, a spread of rolling hills at the southern end of the province where several tributaries of the Cagayan River meet, which is what its name means. Visitors come for the Siitan River cruise past the Bimmapor rock and for sunrise at Landingan Viewpoint.",
+    "summary": [
+      "Ponggo is the town center, reached by jeepney from the Maddela terminal; the tourism office is in Sitio 1, Ponggo.",
+      "Siitan River tours use wooden balasyan canoes and inner tubes through a limestone gorge, starting from the Bimmapor rock formation.",
+      "Landingan Viewpoint, managed by the Bugkalot community, looks over the town, the river and corn-covered hills; come at sunrise for the morning fog.",
+      "Mactol Falls in San Pugo, about 50 meters high, is a full-day trip of roughly 2.5 hours each way by road from Ponggo.",
+      "Public transport is limited, so most visitors come by private or hired vehicle."
+    ],
+    "why": "The Siitan cruise mixes a quiet canoe ride under high limestone walls with tubing through rapids, and the hills around Landingan have been compared to Batanes, planted with corn instead of grass. A sparkling cave, a viewdeck over the plain and a 50-meter waterfall deep in the hills fill out the rest of a stay.",
+    "when": "For the river, come from about March to June, when the water is lower and clearest; it runs highest from October to February, and August is the wettest month. October to February is when flowers bloom around Landingan, so pick the season by what you came for.",
+    "where_to_base": "Spend a night in Ponggo or Dipantan to catch sunrise at Landingan; family homestays such as D'Fields Travelers Homestay in Dipantan serve home-cooked meals. Otherwise base in Maddela, the nearest town with more rooms.",
+    "who": "River lovers, photographers chasing sunrise fog, and travelers comfortable with long, winding roads.",
+    "spots": [
+      {
+        "name": "Siitan River (Siitan Nature Park)",
+        "type": "river",
+        "desc": "A clear stretch of the Cagayan River system near Ponggo that runs through a gorge of limestone walls more than 100 feet high. Bugador boatmen paddle wooden balasyan canoes without outriggers, made of kalantas wood and once used to move goods in the logging days, and you switch to inner tubes for the rapids, a small natural waterfall and a riverside cave for swimming. The trip ends at a shallow stretch where you can wade.",
+        "tip": "Book the cruise through the tourism office in Sitio 1, Ponggo; life vests and helmets are provided, and bring a waterproof camera since phones stay on shore.",
+        "photo_query": "Siitan River Nagtipunan Quirino"
+      },
+      {
+        "name": "Bimmapor Rock Formation",
+        "type": "landmark",
+        "desc": "A sandstone outcrop on the Siitan riverbank shaped like the stern of a sinking ship, its name taken from bapor, the local word for a steamship. The rock is cut with curving, water-filled grooves, and it is the jump-off point for the Siitan cruise.",
+        "tip": "It is a few minutes' walk from the sandy bank where vehicles drop you; climb around it before your boat leaves.",
+        "photo_query": "Bimmapor Rock Formation Nagtipunan"
+      },
+      {
+        "name": "Landingan Viewpoint",
+        "type": "viewpoint",
+        "desc": "A hilltop viewpoint in Barangay Landingan, about 456 meters up, looking over Nagtipunan town, the winding Cagayan River and rolling hills planted with corn, with the Toblerone Hills in the distance. Fog often fills the valley at dawn and lifts as the sun comes up. It is managed by the Bugkalot tribe, has cottages free to use, and starts the 13 km Landingan Circuit trail.",
+        "tip": "It opens at about 6 a.m.; come by private vehicle or habal-habal from Ponggo, since the road is steep and zigzag, and bring food and water because there are no stores.",
+        "photo_query": "Landingan Viewpoint Nagtipunan Quirino"
+      },
+      {
+        "name": "Tapao Viewdeck",
+        "type": "viewpoint",
+        "desc": "A viewdeck in Barangay Ponggo that looks over a wide plain ringed by hills and mountains, a short side trip on the road to Bimmapor.",
+        "tip": "Combine it with the Siitan cruise; a hired jeepney or habal-habal handles the winding road best.",
+        "photo_query": "Tapao Viewdeck Nagtipunan"
+      },
+      {
+        "name": "Diamond Cave",
+        "type": "cave",
+        "desc": "A small cave near Landingan named for its sparkling stalactites and stalagmites, with narrow chambers and knee-deep streams. The tour takes under an hour, much shorter than the Aglipay Caves.",
+        "tip": "Visit right after sunrise at Landingan with a guide from the tourism office, and wear footwear you can get wet.",
+        "photo_query": "Diamond Cave Nagtipunan Quirino"
+      },
+      {
+        "name": "Mactol Falls",
+        "type": "waterfall",
+        "desc": "A waterfall of about 50 meters in Barangay San Pugo, counted as a headwater of the Cagayan River, with a deep basin used for swimming and picnics. It is about 22 km from Ponggo, roughly 2.5 hours by vehicle.",
+        "tip": "Treat it as a full-day trip with a hired vehicle and guide, and confirm the road in Ponggo before leaving.",
+        "photo_query": "Mactol Falls Nagtipunan Quirino"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Pancit Cabagan",
+        "desc": "The Isabela noodle dish, stir-fried with vegetables, lechon kawali and hard-boiled eggs in a thick soy-based sauce, is the usual meal in Ponggo before a river trip.",
+        "where": "MJ Snack and Pancit Cabagan Restaurant, Barangay Ponggo"
+      },
+      {
+        "name": "Tapuy",
+        "desc": "Upland rice wine, offered to visitors at Landingan Viewpoint and sold around the province as pasalubong.",
+        "where": "Landingan Viewpoint; the Quirino Pasalubong Center in Cabarroguis"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Penenkakasisit Festival",
+        "when": "Late February, around the town's founding anniversary on February 25 (listed as February 23 to 25)",
+        "desc": "Nagtipunan's town festival, which the town also performs in the provincial Panagdadapun street parade each September."
+      }
+    ],
+    "history": {
+      "heading": "Where the rivers meet",
+      "body": "Nagtipunan takes its name from a native word for a convergence point, after the Cagayan River tributaries from Aurora, Nueva Vizcaya and Quirino that come together here. Ilocano, Bugkalot, Agta and Arta are all spoken in the town.\n\nIt was part of Maddela until Batas Pambansa Blg. 345 created it on February 25, 1983, a change approved in a plebiscite on September 24 that year. At about 1,607 square kilometers it is by far the largest town in Quirino by land area.",
+      "source": "https://en.wikipedia.org/wiki/Nagtipunan"
+    },
+    "getting_there": {
+      "intro": "Nagtipunan is at the southern end of Quirino and is reached through Maddela; Ponggo, the town center, is where tours start.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus to Maddela, then jeepney",
+          "subtitle": "about 8 hours from Manila to Maddela",
+          "detail": "Take an overnight bus from Cubao or Sampaloc to Maddela, then a jeepney from the Maddela terminal to Ponggo."
+        },
+        {
+          "icon": "bus",
+          "title": "By van from Santiago City",
+          "subtitle": "about 2 hours to Maddela",
+          "detail": "Ride a van to the Maddela terminal and change to a jeepney bound for Ponggo."
+        },
+        {
+          "icon": "car",
+          "title": "By private or hired vehicle",
+          "subtitle": "best for sunrise at Landingan",
+          "detail": "Most visitors drive or hire a vehicle, since jeepneys are few and the road up to Landingan is steep and zigzag."
+        }
+      ],
+      "footer": "In town, habal-habal, tricycles and chartered jeepneys reach Landingan, Tapao, Bimmapor and the river; arrange them in Ponggo."
+    },
+    "local_tip": "Sleep in Ponggo or Dipantan the night before; then Landingan at sunrise, Diamond Cave and the Siitan cruise all fit before lunch.",
+    "faq": [
+      {
+        "question": "When is the best time for the Siitan River cruise?",
+        "answer": "From about March to June, when the water is lower and clearest. The river runs highest from October to February and turns murky after heavy rain."
+      },
+      {
+        "question": "How do I get to Landingan Viewpoint?",
+        "answer": "From Ponggo, take a habal-habal or a private vehicle up the steep, zigzag road. It opens at about 6 a.m., and there are no stores, so bring food and water."
+      },
+      {
+        "question": "Can I visit Nagtipunan as a day trip?",
+        "answer": "It is possible from Maddela, but staying a night in Ponggo or Dipantan lets you see Landingan at sunrise and still do the river."
+      },
+      {
+        "question": "Is the Siitan River cruise good for families?",
+        "answer": "The canoe stretches are calm, and life vests and helmets are provided, but tubing through the rapids is harder to control, so younger kids may prefer to stay in the boat."
+      }
+    ],
+    "tags": ["River cruise", "Viewpoints", "Rock formations", "Waterfalls", "Bugkalot"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nagtipunan",
+      "https://www.traveling-up.com/siitan-river-cruise-landingan-viewpoint-in-quirino",
+      "https://www.lakadpilipinas.com/2015/02/siitan-river-cruise-tubing-canoeing.html",
+      "https://lakadpilipinas.com/2015/02/landingan-hapao-viewpoint-rolling-hills.html",
+      "https://hiketomountains.com/?p=4371",
+      "https://www.taraletsanywhere.com/landingan-viewpoint",
+      "https://www.taraletsanywhere.com/travel-guide-quirino-province",
+      "https://businessmirror.com.ph/quirinos-quaint-quintessence/",
+      "https://www.windowseat.ph/quirino-province-philippines-things-to-do/2/",
+      "https://pna.gov.ph/articles/1186509",
+      "https://www.lakadpilipinas.com/2015/03/quirino-province-travel-guide-itinerary.html",
+      "https://www.philstar.com/lifestyle/travel-and-tourism/2015/12/12/1531898/celebrating-unity-diversity"
+    ]
+  },
+  {
+    "type": "province",
+    "province": "Quirino",
+    "lede": "Quirino is a landlocked province in the southern Cagayan Valley, forested hills and limestone between the Sierra Madre on the east and the Mamparang range on the west. It has no beaches; travelers come for the Aglipay Caves, the river gorge of Governor's Rapids in Maddela, and the Siitan River and Landingan hills of Nagtipunan.",
+    "summary": [
+      "Two full days covers the main sights in a rush; three to four days lets you add the waterfall treks.",
+      "You enter from Isabela: the Cordon-Diffun-Maddela-Aurora Road leaves the Maharlika Highway at Cordon, near Santiago City, and runs through Diffun, Cabarroguis, Saguday, Aglipay and Maddela toward Aurora.",
+      "Base in Cabarroguis, the capital, for the northern towns, then in Maddela or Nagtipunan for the rapids, the Siitan River and Landingan.",
+      "Getting around is by van, a few jeepneys and tricycles; the provincial tourism office books guides, boats and vehicles, and the caves and rivers need guides.",
+      "Go in the dry months, about February to May; rain is heaviest from about September to November, when rivers turn murky."
+    ],
+    "why": "Quirino puts beginner-friendly caving, canoe trips through limestone gorges, river tubing and waterfall treks within a short drive of each other along one highway. The province calls itself the Forest Heartland of Cagayan Valley, and its river stretches at Governor's Rapids and Siitan are cited among the cleanest inland waters in the region.",
+    "when": "The dry months from about February to May are best: rivers are lower and clear, caves less muddy and roads easier. Rain is heaviest from about September to November, and river trips can be called off after storms. Early September brings the Panagdadapun Festival, which peaks on Foundation Day, September 10, at the capitol in Cabarroguis.",
+    "where_to_base": "Cabarroguis has most of the rooms and restaurants and is central for Diffun, Saguday and Aglipay. Move to Maddela for Governor's Rapids, and spend a night in Ponggo or Dipantan in Nagtipunan if you want sunrise at Landingan.",
+    "who": "Adventure travelers, first-time cavers, river and waterfall lovers, and road-trippers taking the long way between Cagayan Valley and Aurora.",
+    "history": {
+      "heading": "From forest frontier to province",
+      "body": "Before it was a province, Quirino was the forest region of Nueva Vizcaya, home to Negrito and Ilongot (Bugkalot) peoples and largely beyond Spanish control. Republic Act No. 4734 created the sub-province of Quirino on June 18, 1966 from Diffun, Saguday, Aglipay and Maddela, and Cabarroguis was created as its capital in 1969.\n\nQuirino became a regular province under Republic Act No. 6394 on September 10, 1971, named after President Elpidio Quirino, and Nagtipunan was split from Maddela in 1983. Ilocano is the main language, and after Nueva Vizcaya the province has the largest Igorot population outside the Cordillera.",
+      "source": "https://en.wikipedia.org/wiki/Quirino"
+    },
+    "getting_there": {
+      "intro": "Quirino has no airport, so you come in by road from Santiago City and Cordon in Isabela, the end of the long drive north from Manila through Nueva Vizcaya, or over the Sierra Madre from Aurora.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Manila",
+          "subtitle": "about 8 to 10 hours overnight",
+          "detail": "Five Star from Cubao runs to Diffun, Cabarroguis and Maddela, and GV Florida from Sampaloc goes to Maddela; or take any Cagayan Valley bus to Santiago City and continue by van."
+        },
+        {
+          "icon": "plane",
+          "title": "By air via Cauayan",
+          "subtitle": "then 1 to 2 hours by van",
+          "detail": "Cauayan City, Isabela, has the nearest airport. Tuguegarao has more flights but is about 3 to 4 hours away by van."
+        },
+        {
+          "icon": "car",
+          "title": "From Baler, Aurora",
+          "subtitle": "about 3 to 5 hours",
+          "detail": "The Maddela-Dinadiawan road crosses the Sierra Madre from Dipaculao and Dinalungan to Maddela; check conditions after heavy rain."
+        }
+      ],
+      "footer": "Vans run along the highway between Santiago, Diffun, Cabarroguis, Aglipay and Maddela, and jeepneys go from Maddela to Ponggo in Nagtipunan. For the waterfalls and Landingan, hire a vehicle through the provincial tourism office."
+    },
+    "local_tip": "Let the provincial tourism office at the capitol line up guides, boats and a vehicle before you arrive; the sights are spread out, several need a guide, and the office can fit two or three into a day.",
+    "faq": [
+      {
+        "question": "How many days do I need in Quirino?",
+        "answer": "Two full days covers the Aglipay Caves, Governor's Rapids, Landingan and the Siitan River at a fast pace. Three to four days lets you add Ganano Falls and Maddela Falls without rushing."
+      },
+      {
+        "question": "Does Quirino have beaches?",
+        "answer": "No. It is landlocked, and its water trips are on rivers and at waterfalls, such as Governor's Rapids, the Siitan River and Maddela Falls."
+      },
+      {
+        "question": "How do I get around Quirino?",
+        "answer": "Vans run along the main highway and tricycles cover short hops, but transport to the sights is limited, so most visitors drive or hire a vehicle through the tourism office."
+      },
+      {
+        "question": "Is Quirino good for families?",
+        "answer": "Yes for the capitol complex, Landingan Viewpoint, Maddela Falls and the beginner chambers of the Aglipay Caves. The rapids and the longer treks suit older kids."
+      },
+      {
+        "question": "What should I buy in Quirino?",
+        "answer": "Upland rice, tapuy rice wine, ginger tea, mango wine, banana chips and the fossilized flower crafts sold around the capitol in Cabarroguis."
+      }
+    ],
+    "tags": ["Caves", "River tours", "Waterfalls", "Viewpoints", "Festivals"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Quirino",
+      "https://en.wikipedia.org/wiki/Cordon%E2%80%93Diffun%E2%80%93Maddela%E2%80%93Aurora_Road",
+      "https://businessmirror.com.ph/quirino-the-lily-of-cagayan-valley/",
+      "https://businessmirror.com.ph/quirinos-quaint-quintessence/",
+      "https://tribune.net.ph/2024/10/05/quirino-province-and-its-basket-of-happiness",
+      "https://www.philstar.com/lifestyle/travel-and-tourism/2015/12/12/1531898/celebrating-unity-diversity",
+      "https://www.lakadpilipinas.com/2015/03/quirino-province-travel-guide-itinerary.html",
+      "https://www.taraletsanywhere.com/travel-guide-quirino-province",
+      "https://www.gmanetwork.com/news/newstv/biyahenidrew/347740/affordable-adventures-a-biyahe-ni-drew-itinerary-to-quirino-province/story",
+      "https://hiketomountains.com/?p=4371"
+    ]
+  }
+]
