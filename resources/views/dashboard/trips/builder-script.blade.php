@@ -445,7 +445,7 @@
         $('[data-r-later-list]').innerHTML = lshown.map(function (f, n) { return stopCard(f, n, true); }).join('')
             + (o.later.length > lshown.length ? '<p class="tw-notyet__more"><button type="button" class="tw-soft" data-r-later-more>Show all ' + o.later.length + '</button></p>' : '');
         $('[data-r-end]').textContent = editing ? 'Change where you sleep' : 'End this day';
-        if (editing || !o.fits.length || o.left < 40) showEndDay(); else $('[data-r-endday]').hidden = true;
+        if (!editing && (!o.fits.length || o.left < 40)) showEndDay(); else $('[data-r-endday]').hidden = true;
         renderSide();
         chrome();
     }
@@ -507,16 +507,37 @@
             h += '<p>' + (cur ? 'Where you sleep after Day ' + (R.d + 1) + ':' : (left < 40 ? 'Day ' + (R.d + 1) + ' is full.' : 'Done for Day ' + (R.d + 1) + '?') + ' Where do you sleep tonight?') + '</p>';
             if (lc.back > 15) h += '<button type="button" data-endday="back"' + mark('back') + '><strong>Head back to ' + esc(start.n) + '</strong><small>' + esc(label(lc.back)) + ' back at the end of the day' + (lc.drive + visits(day.stops) > D.budget ? ', a long day' : '') + '</small></button>';
             else h += '<button type="button" data-endday="back"' + mark('back') + '><strong>Stay in ' + esc(start.n) + ' tonight</strong><small>The day ends close to where it started</small></button>';
-            if (end.n !== start.n && leg(end, start)[0] >= 30) h += '<button type="button" data-endday="stay"' + mark('stay') + '><strong>Stay overnight in ' + esc(end.n) + '</strong><small>The day is ordered to end there' + (lastDay ? '' : '; Day ' + (R.d + 2) + ' starts from there') + '</small></button>';
+            // a night in any town the day visits: the day is ordered to end there
+            var towns = [], seenT = {};
+            day.stops.forEach(function (k) { var c = D.byKey[k]; if (c && c.town && c.town !== start.k && !seenT[c.town]) { seenT[c.town] = true; var p = ptOf(k); towns.push({ t: c.town, n: c.place, far: leg(p, start)[0] }); } });
+            towns.sort(function (a, b) { return b.far - a.far; });
+            var nights = towns.filter(function (o) { return o.far >= 20; });
+            nights.forEach(function (o) {
+                var on = day.moved && day.night === o.n;
+                h += '<button type="button" data-endday="stay:' + esc(o.t) + '"' + (on ? ' class="is-chosen"' : '') + '><strong>Stay overnight in ' + esc(o.n) + '</strong><small>' + esc(short(o.far)) + ' from ' + esc(start.n) + '; the day ends there' + (lastDay ? '' : ' and Day ' + (R.d + 2) + ' starts from there') + '</small></button>';
+            });
+            if (!nights.length) h += '<p class="tw-endday__note">Every stop on Day ' + (R.d + 1) + ' is close to ' + esc(start.n) + ', so the night is there. Add a stop farther away to sleep somewhere else.</p>';
         }
         box.innerHTML = h;
         box.hidden = false;
-        if (force) box.scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' });
+        if (force) {
+            box.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' });
+            box.classList.remove('is-flash'); void box.offsetWidth; box.classList.add('is-flash');
+        }
     }
     function endDay(how) {
         snapshot();
         var day = R.days[R.d];
-        if (how === 'stay' && day.stops.length) { day.moved = true; day.night = 'x'; }
+        if (how.indexOf('stay:') === 0 && day.stops.length) {
+            // the stops in that town go last, the rest stay in the shortest order before them
+            var town = how.slice(5), st = dayStart(R.d);
+            var there = day.stops.filter(function (k) { return (D.byKey[k] || {}).town === town; });
+            var rest = day.stops.filter(function (k) { return (D.byKey[k] || {}).town !== town; });
+            var plain = bestOrder(st, day.stops, false).join('|');
+            day.stops = bestOrder(st, rest, false).concat(there);
+            // only a day that now differs from its shortest order counts as arranged by hand
+            day.manual = day.stops.length > 1 && day.stops.join('|') !== plain; day.moved = true; day.night = 'x';
+        } else if (how === 'stay' && day.stops.length) { day.moved = true; day.night = 'x'; }
         else { day.moved = false; day.nightPt = null; day.night = dayStart(R.d).n; }
         replanFrom(R.d);
         var next = R.d + 1;
@@ -564,7 +585,11 @@
         sync();
         renderPick(true);
     });
-    $('[data-r-end]').addEventListener('click', function () { showEndDay(true); });
+    $('[data-r-end]').addEventListener('click', function () {
+        var box = $('[data-r-endday]'), editing = R && R.days[R.d] && !!R.days[R.d].night;
+        if (editing && !box.hidden) { box.hidden = true; return; }
+        showEndDay(true);
+    });
     $('[data-r-suggest]').addEventListener('click', function () {
         var btn = this; btn.disabled = true;
         var max = DAY_STOPS[S.pace] || 4;

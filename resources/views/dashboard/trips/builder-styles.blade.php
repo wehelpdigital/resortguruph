@@ -358,6 +358,10 @@
     .tw-soft:disabled { opacity: .45; cursor: not-allowed; }
     .tw-endday { margin-top: .8rem; display: grid; gap: .5rem; animation: twIn .4s var(--ease) both; }
     .tw-endday p { font-size: .8rem; color: #475569; }
+    .tw-endday .tw-endday__note { border-radius: .8rem; background: #f8fafc; padding: .55rem .7rem; font-size: .76rem; }
+    .tw-endday.is-flash { animation: twFlash 1.1s var(--ease); }
+    @keyframes twFlash { 0% { box-shadow: 0 0 0 0 rgba(239, 91, 58, .45); } 40% { box-shadow: 0 0 0 8px rgba(239, 91, 58, .12); } 100% { box-shadow: 0 0 0 0 rgba(239, 91, 58, 0); } }
+    .tw-endday { border-radius: 1rem; }
     .tw-endday button { text-align: left; border-radius: .9rem; border: 1.5px solid var(--line); padding: .65rem .8rem; background: #fff; transition: border-color .2s, background .2s; }
     .tw-endday button:hover { border-color: var(--coral); background: #fff6f3; }
     .tw-endday button strong { display: block; font-size: .86rem; color: var(--ink); }
