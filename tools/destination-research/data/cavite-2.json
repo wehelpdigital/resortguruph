@@ -1,0 +1,1001 @@
+[
+  {
+    "psgc": "042113000",
+    "town": "Maragondon",
+    "province": "Cavite",
+    "thin": false,
+    "lede": "Maragondon is a large upland and coastal town in southwestern Cavite where Andres Bonifacio and his brother Procopio were tried in 1897. It pairs a Jesuit-era stone church and the Bonifacio Trial House with rivers, the Palay-Palay mountains and the coves of Santa Mercedes.",
+    "summary": [
+      "The Our Lady of the Assumption Church, finished in 1714 after decades of rebuilding, is a National Cultural Treasure with three carved retablos and an ornate main door.",
+      "The Bonifacio Trial House, an 1889 bahay na bato a short walk from the church, is a free public museum with a diorama of the May 1897 court-martial.",
+      "The Bonifacio Shrine at the foot of Mount Nagpatong, about 30 minutes by car from the poblacion, marks the place believed to be where the brothers were executed.",
+      "Hikers come for Mount Marami and its Silyang Bato rock pillar, usually climbed from Barangay Ramirez in neighboring Magallanes, with a longer trail from Talipusngo.",
+      "The town is about 54 km from Manila, roughly 2 to 3 hours by bus via CAVITEX and Naic."
+    ],
+    "why": "Few towns hold as much of the 1897 story in one walkable poblacion: the church where the Bonifacio brothers were held, the house where they were tried and the homes of revolutionary officers around the plaza. Past the town proper, the Maragondon River, Mount Marami and the Santa Mercedes coast give you reason to stay the whole day.",
+    "when": "November to April is dry and the best time for Mount Marami and its river crossings, though the midday sun is harsh. From June to October the trails turn muddy and the Bangkaan River can rise to chest height after heavy rain; September 7 brings the Kawayan Festival.",
+    "where_to_base": "Maragondon has few places to stay, so most visitors come on a day trip from Manila or sleep at the beach resorts of Ternate next door. Hikers bound for Mount Marami usually leave Manila before dawn.",
+    "who": "History readers, heritage walkers, day hikers and travelers looking for a quieter side of Cavite.",
+    "spots": [
+      {
+        "name": "Maragondon Church (Our Lady of the Assumption Parish Church)",
+        "type": "church",
+        "desc": "The present stone church was begun in 1687 and finished in 1714. Its tall, narrow facade is unusual for a Jesuit church, the main door is carved with ships, castles and flowers, and inside are three polychromed retablos and roof beams with old inscriptions. The National Museum lists it as a National Cultural Treasure, and the Bonifacio brothers were detained here in 1897.",
+        "tip": "It faces the town plaza, so start your walk here between Masses; the feast of the Assumption on August 15 is the parish's big day.",
+        "photo_query": "Maragondon Church Cavite"
+      },
+      {
+        "name": "Bonifacio Trial House",
+        "type": "museum",
+        "desc": "Teodorico Reyes built this bahay na bato in 1889, and in May 1897 it hosted the council of war that sentenced Andres and Procopio Bonifacio to death. It is now a public museum under the national historical agency, with a diorama that replays the trial.",
+        "tip": "It is a few minutes' walk from the church and free to enter; pair it with a look at the ancestral houses on the surrounding streets.",
+        "photo_query": "Bonifacio Trial House Maragondon"
+      },
+      {
+        "name": "Bonifacio Shrine at Mount Nagpatong",
+        "type": "heritage",
+        "desc": "A memorial in Barangay Pinagsanhan B, at the foot of Mount Nagpatong and Mount Buntis, marks the place believed to be where the Bonifacio brothers were executed on May 10, 1897. The grounds have been landscaped as a memorial and eco-tourism park used for picnics and camping.",
+        "tip": "It is about a 30-minute drive from the poblacion; hire a tricycle for the round trip and ask the driver to wait.",
+        "photo_query": "Bonifacio Shrine Mount Nagpatong Maragondon"
+      },
+      {
+        "name": "Mount Marami and Silyang Bato",
+        "type": "mountain",
+        "desc": "Mount Marami, named for its many rock pillars, lies in the Mounts Palay-Palay and Mataas-na-Gulod Protected Landscape. Beside the summit stands Silyang Bato, the stone chair, which climbers scale for a 360-degree view of the range. The usual trail starts in Barangay Ramirez, Magallanes, and crosses the Bangkaan River several times; a longer route starts from Talipusngo in Maragondon.",
+        "tip": "Register at the barangay hall before the hike, start early to beat the heat, and turn back at the river if the current is strong after rain.",
+        "photo_query": "Silyang Bato Mount Marami Cavite"
+      },
+      {
+        "name": "Maragondon River",
+        "type": "river",
+        "desc": "The river runs past rock formations in Bucal 3 and Tulay-A, where families rent cottages for picnics by the water. Hanging bridges cross it in Pinagsanhan and Caingin, and its strong current is part of the town's identity.",
+        "tip": "Go on a dry-season weekday, when the water is calmer and cottages are easy to get, and stay out of the water after heavy rain.",
+        "photo_query": "Maragondon River Cavite"
+      },
+      {
+        "name": "Poblacion ancestral houses",
+        "type": "heritage",
+        "desc": "Spanish and American-era houses stand around the plaza, among them the Riego de Dios house with a marker honoring Emiliano Riego de Dios and the two-storey home of Vicente Somoza, a Malolos Congress delegate, across from the church. The town also keeps the house of General Mariano Noriel, the tribunal member in whose office the execution order was issued.",
+        "tip": "Most of these houses are privately occupied, so view them from the street and ask before photographing anyone inside.",
+        "photo_query": "Maragondon ancestral house Cavite"
+      },
+      {
+        "name": "Patungan Cove (Santa Mercedes)",
+        "type": "beach",
+        "desc": "Barangay Santa Mercedes, better known as Patungan, faces the open sea west of Manila Bay. Its cove is a public beach ringed by hills, with boat trips to Carabao Island and nearby rock formations and a waterfall behind the beach. In 2021 the provincial government declared Patungan Beach a restricted zone because it lacked toilets, lifeguards, parking and permits.",
+        "tip": "Ask the municipal tourism office or the barangay whether day visits are allowed before you go; it is reached by the Ternate-Nasugbu Road.",
+        "photo_query": "Patungan Cove Maragondon Cavite"
+      }
+    ],
+    "foods": [
+      { "name": "Sinangag na patis", "desc": "A local take on adobo cooked with patis (fish sauce) in place of soy sauce, one of the dishes the town is known for." },
+      { "name": "Kasintahan", "desc": "A sweet sticky-rice treat similar to biko with a cheesy center, eaten as merienda." }
+    ],
+    "festivals": [
+      { "name": "Kawayan Festival", "when": "September 7", "desc": "Held during Bamboo Month, it brings street dancers in costumes of native materials and an exhibit of the town's bamboo products at the plaza." },
+      { "name": "Feast of the Assumption", "when": "August 15", "desc": "The parish fiesta of Our Lady of the Assumption at the old stone church." }
+    ],
+    "history": {
+      "heading": "The town of the Bonifacio trial",
+      "body": "Franciscans from Silang set up a mission here in 1611, and the Jesuits later took charge of the parish of Our Lady of the Assumption. Maragondon became an independent town in 1727 and belonged to the Corregimiento of Mariveles rather than Cavite until 1754. Its name comes from the Tagalog maragundong, a rumbling sound, after the rushing river at its first settlement, which the town abandoned because of floods.\n\nIn April 1897, after the Tejeros Convention, Andres Bonifacio and his brother Procopio were arrested on Aguinaldo's orders and brought to Maragondon. A council of war at the house of Teodorico Reyes found them guilty, they were held in the church, and on May 10 they were executed in the mountains outside town. The trial house, the church and a shrine in Pinagsanhan now tell that story.",
+      "source": "https://en.wikipedia.org/wiki/Maragondon"
+    },
+    "getting_there": {
+      "intro": "Maragondon is about 54 km southwest of Manila, past Naic on Governor's Drive.",
+      "methods": [
+        { "icon": "bus", "title": "By bus from PITX", "subtitle": "about 2 to 3 hours", "detail": "Buses on the Naic, Maragondon and Ternate routes leave the Parañaque Integrated Terminal Exchange and run via CAVITEX; get off in the town proper or change to a jeepney in Naic." },
+        { "icon": "car", "title": "By car via CAVITEX", "subtitle": "about 1.5 to 2.5 hours", "detail": "Take CAVITEX and the Kalayaan Diversion Road, then the Antero Soriano Highway through Tanza to Naic and Governor's Drive to Maragondon." }
+      ],
+      "footer": "Tricycles cover the poblacion and run to the river and the shrine. For Mount Marami, jeepneys run from Naic to Magallanes, then tricycles go on to Barangay Ramirez."
+    },
+    "local_tip": "Do the heritage stops in the morning, church first, then the Trial House and the plaza houses, and save the river for the afternoon heat. If you plan to hike Mount Marami, ask locals about the river level before you set out, since the trail crosses the Bangkaan River several times.",
+    "faq": [
+      { "question": "Where was Andres Bonifacio tried?", "answer": "At the house of Teodorico Reyes in Maragondon, now the Bonifacio Trial House museum, in May 1897. He and his brother Procopio were held in the Maragondon Church before their execution on May 10." },
+      { "question": "Where does the Mount Marami hike start?", "answer": "Most groups start in Barangay Ramirez, Magallanes, and register at the barangay hall. A longer trail starts in Talipusngo, Maragondon. The summit and Silyang Bato are part of the Palay-Palay protected landscape." },
+      { "question": "Is Maragondon a day trip from Manila?", "answer": "Yes. The church, trial house and ancestral houses are close together and take half a day; add the shrine or the river for the afternoon. A Mount Marami hike needs a pre-dawn start." },
+      { "question": "Can I swim at Patungan?", "answer": "The provincial government restricted Patungan Beach in 2021 over missing facilities. Check with the municipality before going; the resorts of Ternate are the easier beach option." },
+      { "question": "When is the Kawayan Festival?", "answer": "Every September 7, with street dancing in native-material costumes and a bamboo products exhibit at the plaza." }
+    ],
+    "tags": ["Bonifacio history", "Heritage church", "Mount Marami", "River picnics", "Day trip from Manila"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maragondon",
+      "https://en.wikipedia.org/wiki/Maragondon_Church",
+      "https://www.gmanetwork.com/news/lifestyle/travel/942732/maragondon-cavite-historical-spots/story",
+      "https://ditosapilipinas.com/luzon/lifestyle-features/article/04/15/2025/discover-maragondon-historic-town/1494",
+      "https://dincechronicles.blogspot.com/2013/09/the-sceneries-tourist-spots-in.html",
+      "https://www.pinoymountaineer.com/?p=1319",
+      "https://en.wikipedia.org/wiki/Mount_Marami",
+      "https://www.explained.ph/2021/07/beach-haul-must-visit-beaches-in-cavite.html",
+      "https://opinyon.net/national/kaybiang-tunnel-patungan-beach-in-cavite-declared-restricted-zones",
+      "https://lutongcavite.blogspot.com/p/cavite-festivals.html",
+      "https://en.wikipedia.org/wiki/Cavite"
+    ]
+  },
+  {
+    "psgc": "042114000",
+    "town": "Mendez",
+    "province": "Cavite",
+    "thin": false,
+    "lede": "Mendez, officially Mendez-Nuñez, is a small upland town just west of Tagaytay with cool mornings and two family farm parks. Most visitors come for Paradizoo and Yoki's Farm as a half-day add-on to a Tagaytay trip.",
+    "summary": [
+      "The town sits between about 237 and 700 meters above sea level, so dry-season mornings feel cool, much like neighboring Tagaytay.",
+      "Paradizoo is a theme farm of about 10 hectares with llamas, camels, ostriches, a honeybee farm and flower gardens.",
+      "Yoki's Farm, a family farm set up in 1996 and open to the public since 2016, has hydroponic fields, an animal area, an orchidarium and a museum of the owners' jade and antiques.",
+      "The parish church is dedicated to Saint Augustine, and the town fiesta falls on August 28.",
+      "Mendez is about 66 km from Manila via Aguinaldo Highway and Tagaytay; Indang and Alfonso are next door."
+    ],
+    "why": "Mendez gives families a calmer alternative to the Tagaytay ridge, with two farm parks where children can feed animals and walk through gardens. Both are a short drive from the ridge, so they fit into a Tagaytay weekend without much extra driving.",
+    "when": "The coolest stretch is December to February, inside the November to April dry season. Weekends and school breaks crowd the farm parks, so go on a weekday if you can; expect rain and fog from June to October.",
+    "where_to_base": "Most visitors sleep in Tagaytay, a short drive up the Tagaytay-Mendez Road, where hotels are plentiful. Yoki's Farm has its own bed and breakfast for a farm stay.",
+    "who": "Families with young children, school groups and travelers who like farm visits.",
+    "spots": [
+      {
+        "name": "Paradizoo",
+        "type": "farm",
+        "desc": "Paradizoo is a theme farm of about 10 hectares off Maglabe Drive, run by the same company behind Zoori at Residence Inn in Tagaytay. Visitors meet and feed llamas, camels, miniature horses and ostriches, walk through flower gardens and an orchid pavilion, pick vegetables and learn how honey is made at its bee farm.",
+        "tip": "Turn off the Tagaytay-Mendez Road at Maglabe Drive and go in the morning; it has opened from 8 a.m. to 5 p.m.",
+        "photo_query": "Paradizoo Mendez Cavite"
+      },
+      {
+        "name": "Yoki's Farm",
+        "type": "farm",
+        "desc": "Yoki's Farm began in 1996 as a family farm and opened to the public in 2016. Its roughly 10 hectares hold a large hydroponics farm, an orchidarium, an animal area with zebras, ostriches and tortoises, a restaurant and a museum of the owners' collection of jade, ceramics and antiques, including a big laughing Buddha in a courtyard where peacocks roam.",
+        "tip": "Allow two to three hours for the museum and the animals, and confirm the opening hours before you go, since listings differ.",
+        "photo_query": "Yoki's Farm Mendez Cavite"
+      },
+      {
+        "name": "Saint Augustine Parish Church",
+        "type": "church",
+        "desc": "The town's parish church is dedicated to Saint Augustine of Hippo and belongs to the Diocese of Imus. It is the center of the August 28 fiesta.",
+        "tip": "It is in the poblacion, a quick stop on the way to or from the farms.",
+        "photo_query": "Mendez Church Cavite Saint Augustine"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      { "name": "Feast of Saint Augustine", "when": "August 28", "desc": "The town fiesta honors its patron, Saint Augustine of Hippo." }
+    ],
+    "history": {
+      "heading": "From Gahitan to Mendez-Nuñez",
+      "body": "Mendez began as Gahitan, a barrio of Indang. The name comes from gahit, to cut, because early settlers had to clear tall cogon grass before they could farm. It was later renamed after the Spanish naval officer Casto Méndez Núñez. Sources give its founding as a town in 1875 or 1881, and it was chartered as a municipality on January 1, 1915.\n\nIn 1938 part of its land went into the new city of Tagaytay. Today Mendez has 24 barangays and about 36,500 people (2024), bordered by Indang, Tagaytay and Alfonso.",
+      "source": "https://en.wikipedia.org/wiki/Mendez,_Cavite"
+    },
+    "getting_there": {
+      "intro": "Mendez is about 66 km south of Manila and is reached through Tagaytay.",
+      "methods": [
+        { "icon": "bus", "title": "By bus to Tagaytay", "subtitle": "about 2 to 3 hours", "detail": "Take a Tagaytay or Nasugbu-bound bus from PITX to Olivarez Plaza in Tagaytay, then a jeepney or tricycle down the Tagaytay-Mendez Road." },
+        { "icon": "car", "title": "By car via Tagaytay", "subtitle": "about 2 hours", "detail": "Drive up to Tagaytay by Santa Rosa-Tagaytay Road from SLEX or by Aguinaldo Highway, then follow the Tagaytay-Mendez Road." }
+      ],
+      "footer": "Tricycles serve the town; a car makes it far easier to combine both farms and Tagaytay in one day."
+    },
+    "local_tip": "Do both farms in one morning and head up to Tagaytay for a late lunch, then leave the ridge before mid-afternoon on weekends, when Aguinaldo Highway backs up.",
+    "faq": [
+      { "question": "Is Paradizoo in Tagaytay?", "answer": "No. It is in Mendez, the town just west of Tagaytay, though it is often listed as a Tagaytay attraction. The drive from the ridge is short." },
+      { "question": "Is Mendez good for kids?", "answer": "Yes. Paradizoo and Yoki's Farm both let children see and feed farm animals, and the grounds are easy to walk." },
+      { "question": "How long do I need in Mendez?", "answer": "Half a day covers both farm parks. Spend the rest of the day in Tagaytay." },
+      { "question": "Does it get cold in Mendez?", "answer": "It is upland, so dry-season mornings can feel cool. Bring a light jacket from December to February." }
+    ],
+    "tags": ["Farm parks", "Family trips", "Cool climate", "Near Tagaytay"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mendez,_Cavite",
+      "https://primer.com.ph/travel/paradizoo",
+      "https://awesome.blog/awesome/2019/01/yokis-farm-restaurant.html",
+      "https://sites.google.com/view/explore-mendez-nuez/tourism-policy-planning/tourism-circuit-map",
+      "https://en.wikipedia.org/wiki/Tagaytay"
+    ]
+  },
+  {
+    "psgc": "042115000",
+    "town": "Naic",
+    "province": "Cavite",
+    "thin": true,
+    "lede": "Naic is a populous coastal town on Manila Bay and the place where many travelers change rides for western Cavite. It holds two key sites of the 1897 revolution: the church convent Bonifacio used as headquarters and the Casa Hacienda where the Naic Military Agreement was proclaimed.",
+    "summary": [
+      "The Diocesan Shrine of the Immaculate Conception traces its parish to 1796; the stone church was begun in 1835 and restored from 2014.",
+      "Casa Hacienda de Naic, built by Dominicans around 1830, is part of Naic Elementary School and is described as the only friar estate house in the country still in use.",
+      "In April 1897 Bonifacio's allies proclaimed the Naic Military Agreement here, rejecting the result of the Tejeros Convention.",
+      "Jeepneys and buses from Naic continue to Magallanes, Maragondon and Ternate.",
+      "The town fiesta is December 8, the feast of the Immaculate Conception."
+    ],
+    "why": "Naic is a short, worthwhile stop on the revolution trail between Tejeros, Tanza and Maragondon. The church and the Casa Hacienda can be seen in an hour or two.",
+    "when": "Any dry-season morning from November to April works. December 8 brings the fiesta and the busiest streets; rain is heaviest from June to October.",
+    "where_to_base": "Few visitors stay overnight. Naic is a stop on the way to the beaches of Ternate or a day trip from Manila.",
+    "who": "History buffs and travelers passing through to western Cavite.",
+    "spots": [
+      {
+        "name": "Naic Church (Diocesan Shrine of the Immaculate Conception)",
+        "type": "church",
+        "desc": "The parish was founded in 1796, and construction of the present stone church began in 1835. After the Tejeros Convention in March 1897, its convent served as Andres Bonifacio's headquarters. A restoration began in 2014, and later work laid a classical mosaic floor of marble along the central nave.",
+        "tip": "Visit between Masses for a clear view of the nave floor and the main altar with the image of the Immaculate Conception.",
+        "photo_query": "Naic Church Cavite"
+      },
+      {
+        "name": "Casa Hacienda de Naic",
+        "type": "heritage",
+        "desc": "Dominican friars built this estate house around 1830 for the overseers of the Hacienda de San Isidro Labrador. Revolutionaries took it over: the Naic Assembly met here under Aguinaldo on April 17, 1897, and two days later Bonifacio's group used it to proclaim the Naic Military Agreement. It is now part of Naic Elementary School and carries a national historical marker installed in 1998.",
+        "tip": "Because it sits inside a working school, ask the guard before entering and avoid class hours.",
+        "photo_query": "Casa Hacienda de Naic"
+      }
+    ],
+    "foods": [
+      { "name": "Sinudsod", "desc": "A thin, crepe-like dish of rice-flour batter topped with coconut milk and sugar, listed among Naic's traditional foods." },
+      { "name": "Muche", "desc": "Deep-fried rice-flour cakes filled with sweetened mung bean paste, another old Naic merienda." }
+    ],
+    "festivals": [
+      { "name": "Feast of the Immaculate Conception", "when": "December 8", "desc": "The town fiesta honors Naic's patroness at the diocesan shrine." }
+    ],
+    "history": {
+      "heading": "Where the revolution split",
+      "body": "Naic was once a barrio of Maragondon and became a town in 1791. In 1798 its center moved to the east bank of the river, where the poblacion stands today, and the friar estates that worked its rice lands were run from the Casa Hacienda the Dominicans built around 1830.\n\nAfter the Tejeros Convention of March 1897, Bonifacio made the Naic church convent his headquarters, and in April his allies signed the Naic Military Agreement, refusing to recognize the new government. Within weeks he was arrested, held for a time at the Casa Hacienda and taken to Maragondon for trial. In May 1897 revolutionaries also won the Battle of Timalan in the town.",
+      "source": "https://en.wikipedia.org/wiki/Naic"
+    },
+    "getting_there": {
+      "intro": "Naic is about 44 km southwest of Manila on the coastal Antero Soriano Highway.",
+      "methods": [
+        { "icon": "bus", "title": "By bus from PITX", "subtitle": "about 1.5 to 2.5 hours", "detail": "Buses bound for Naic, Maragondon and Ternate leave the Parañaque Integrated Terminal Exchange and run via CAVITEX; Naic is the main stop." },
+        { "icon": "car", "title": "By car via CAVITEX", "subtitle": "about 1.5 hours without heavy traffic", "detail": "Take CAVITEX and the Kalayaan Diversion Road, then the Antero Soriano Highway through Tanza to Naic." }
+      ],
+      "footer": "Jeepneys and tricycles cover the town, and jeepneys continue to Magallanes and the southwestern towns."
+    },
+    "local_tip": "Combine Naic with Tanza and Maragondon for a one-day 1897 trail: the oath-taking hall in Tanza, Bonifacio's last headquarters in Naic, then the trial house and church in Maragondon.",
+    "faq": [
+      { "question": "What happened in Naic during the revolution?", "answer": "After Tejeros, Bonifacio set up his headquarters in the Naic church convent, and in April 1897 his allies proclaimed the Naic Military Agreement at the Casa Hacienda, rejecting Aguinaldo's government." },
+      { "question": "Can you visit the Casa Hacienda de Naic?", "answer": "It is part of Naic Elementary School, so access depends on the school. Ask the guard and avoid class hours." },
+      { "question": "Is Naic worth a stop?", "answer": "As a short heritage stop, yes, especially on the way to Maragondon or Ternate. It has few attractions beyond the church and the Casa Hacienda." }
+    ],
+    "tags": ["Revolution history", "Heritage church", "Transit hub", "Manila Bay"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Naic",
+      "https://en.wikipedia.org/wiki/Naic_Church",
+      "https://en.wikipedia.org/wiki/Casa_Hacienda_de_Naic",
+      "https://en.wikipedia.org/wiki/Naic_Military_Agreement",
+      "https://tuklascaviteartsandcultureawareness.blogspot.com/2021/03/tuklas-cavite-municipality-of-naic.html",
+      "https://www.pinoymountaineer.com/?p=1319"
+    ]
+  },
+  {
+    "psgc": "042116000",
+    "town": "Noveleta",
+    "province": "Cavite",
+    "thin": true,
+    "lede": "Noveleta is Cavite's smallest town by land area, a fishing community on Manila Bay between Kawit and Cavite City. Its revolutionaries took the town hall in the first days of the 1896 uprising, and today it calls itself the Daing Capital of Cavite.",
+    "summary": [
+      "The Noveleta Tribunal, the town's first municipal hall, is where revolutionaries killed the Guardia Civil commander on August 31, 1896.",
+      "Calero Bridge is remembered for the November 1896 fighting led by Santiago Alvarez, known as the Battle of Noveleta or Calero Bridge.",
+      "The town is known for daing (dried fish), and salt-making was revived in Barangay San Rafael in 2024.",
+      "The fiesta of the Holy Cross is on May 3, with a Grand Karakol the day before.",
+      "Noveleta is about 27 km from Manila, near the end of CAVITEX on the way to Cavite City."
+    ],
+    "why": "Noveleta is a quick stop for anyone tracing the August 1896 uprising in Cavite, with the old tribunal still standing near the church. It is also a good place to buy dried fish from the town that makes it.",
+    "when": "Come on a dry-season morning between November and April. May 2 and 3 are the liveliest days, and the low coast can flood during heavy rain from June to October.",
+    "where_to_base": "There is no need to stay overnight. Noveleta is a short ride from Kawit and Cavite City and fits into a day trip from Manila.",
+    "who": "History readers and food shoppers on a north Cavite heritage day.",
+    "spots": [
+      {
+        "name": "Noveleta Tribunal",
+        "type": "heritage",
+        "desc": "This two-storey building on Gen. Antonio Street was Noveleta's first municipal hall. On August 31, 1896, revolutionaries of the Magdiwang council killed Guardia Civil Captain Antonio Rebolledo inside and disarmed his men, one of the first actions of the revolution in Cavite. It keeps its wooden stairway, capiz windows with ventanillas and fretwork eaves, and carries a historical marker.",
+        "tip": "It is near the Holy Cross Church in the poblacion, where you can park; view it from outside, as it does not run as a museum.",
+        "photo_query": "Noveleta Tribunal Cavite"
+      },
+      {
+        "name": "Holy Cross Parish Church",
+        "type": "church",
+        "desc": "Noveleta's parish church is dedicated to the Holy Cross, and the May 3 town fiesta is held in its honor. It stands a short walk from the old tribunal.",
+        "tip": "Come on May 2 for the Grand Karakol street dancing or on May 3 for the fiesta Masses.",
+        "photo_query": "Noveleta Church Holy Cross Cavite"
+      },
+      {
+        "name": "Calero Bridge",
+        "type": "landmark",
+        "desc": "Calero Bridge once marked the boundary with Cavite City. In November 1896 revolutionaries under Santiago Alvarez fought Spanish troops near it, and a historical marker remembers the Battle of Calero.",
+        "tip": "It is on the road toward Cavite City; a short roadside stop is enough, so watch the traffic.",
+        "photo_query": "Calero Bridge Noveleta Cavite"
+      }
+    ],
+    "foods": [
+      { "name": "Daing", "desc": "Split, salted and sun-dried fish from the town's fishing and fishpond families; Noveleta calls itself the Daing Capital of Cavite." },
+      { "name": "Sea salt", "desc": "Salt-making, an old coastal trade, was revived in Barangay San Rafael in 2024." }
+    ],
+    "festivals": [
+      { "name": "Feast of the Holy Cross", "when": "May 3", "desc": "The town fiesta, preceded on May 2 by the Grand Karakol street dancing." }
+    ],
+    "history": {
+      "heading": "Seat of the Magdiwang",
+      "body": "Noveleta's name is said to come from the Spanish nueva isla, new island, and the town grew along the coast and fishponds beside the old port of Cavite. It became the seat of the Magdiwang council of the Katipunan, led by Mariano Alvarez, whose son Santiago was one of its generals.\n\nAt the end of August 1896, the Magdiwang captured the tribunal in a skirmish that killed two Spanish officers, part of what Cavite remembers as its first cry of revolt. In November, Santiago Alvarez led the fight at Calero Bridge. Today Noveleta has 16 barangays and about 46,000 people (2024).",
+      "source": "https://en.wikipedia.org/wiki/Noveleta"
+    },
+    "getting_there": {
+      "intro": "Noveleta is about 27 km southwest of Manila, between Kawit and Cavite City.",
+      "methods": [
+        { "icon": "car", "title": "By car via CAVITEX", "subtitle": "about 1 hour without heavy traffic", "detail": "Take CAVITEX to its Kawit end and continue toward Cavite City; Noveleta is the next town." },
+        { "icon": "bus", "title": "By baby bus or jeepney", "subtitle": "1 to 2 hours", "detail": "Cavite's baby buses and jeepneys bound for Cavite City or Rosario from Zapote and Baclaran pass through Noveleta." }
+      ],
+      "footer": "Tricycles cover the town."
+    },
+    "local_tip": "If you are taking daing home, ask the seller to double-bag it and keep it in the trunk; dried fish keeps for days without a cooler.",
+    "faq": [
+      { "question": "What is Noveleta known for?", "answer": "Its role at the start of the 1896 revolution in Cavite and its dried fish; it calls itself the Daing Capital of Cavite." },
+      { "question": "Is the Noveleta Tribunal open to visitors?", "answer": "It still stands near the Holy Cross Church with a historical marker, but it does not run as a museum. View it from outside." },
+      { "question": "Can I combine Noveleta with other towns?", "answer": "Yes. Kawit's Aguinaldo Shrine and Cavite City are minutes away, so Noveleta fits easily into a north Cavite heritage day." }
+    ],
+    "tags": ["Revolution history", "Daing", "Heritage", "Day trip"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Noveleta",
+      "https://en.wikipedia.org/wiki/Battle_of_Noveleta",
+      "https://benjielayug.com/2017/04/noveleta-tribunal-cavite.html",
+      "https://lutongcavite.blogspot.com/2023/08/the-battle-of-noveleta-in-calero-bridge.html",
+      "https://en.wikipedia.org/wiki/Cavite"
+    ]
+  },
+  {
+    "psgc": "042117000",
+    "town": "Rosario",
+    "province": "Cavite",
+    "thin": true,
+    "lede": "Rosario is a fishing town on Manila Bay, once called Salinas, and the home of tinapang Salinas, the smoked fish Cavite is known for. It also holds the site of the 1897 Tejeros Convention, where the first revolutionary government was elected.",
+    "summary": [
+      "The Tejeros Convention Site on Gen. Trias Drive keeps the adobe ruins of the friar estate house where the revolutionary assembly met on March 22, 1897.",
+      "The convention is also counted as the founding of the Philippine Army, and the site has a statue of Emilio Aguinaldo and markers from 1941 and 1973.",
+      "Rosario makes tinapa, daing, bagoong and patis, and has its own pansit luglog topped with tinapa flakes.",
+      "The Tinapang Salinas Festival is held in October, the month the town also marks its founding on October 22.",
+      "It is about 30 km from Manila via CAVITEX."
+    ],
+    "why": "Rosario makes an easy food-and-history stop: smoked fish from the town that gave it its name, and the ground where Aguinaldo was elected president. It is close enough to Manila for a half day.",
+    "when": "Dry-season mornings from November to April are best for the outdoor ruins. October brings the Tinapang Salinas Festival and the founding anniversary.",
+    "where_to_base": "There is little reason to stay overnight; Rosario is a day trip from Manila and pairs well with Kawit, Noveleta and Tanza.",
+    "who": "Food shoppers and revolution-history travelers.",
+    "spots": [
+      {
+        "name": "Tejeros Convention Site",
+        "type": "heritage",
+        "desc": "On March 22, 1897, Katipunan leaders met at the Casa Hacienda de Tejeros, a Recollect estate house, and elected Emilio Aguinaldo president of a new revolutionary government, a meeting that ended with Andres Bonifacio declaring the vote void. Today the site is a landscaped park with the adobe ruins and stairs of the estate house, a three-storey convention center, a standing statue of Aguinaldo and historical markers.",
+        "tip": "It is in Barangay Tejeros Convention on Gen. Trias Drive, just before the General Trias boundary; the ruins are at the far corner of the park near the Cañas River.",
+        "photo_query": "Tejeros Convention Site Rosario Cavite"
+      },
+      {
+        "name": "Our Lady of the Most Holy Rosary Parish Church",
+        "type": "church",
+        "desc": "The parish church in the poblacion is dedicated to Our Lady of the Most Holy Rosary, the patroness the town was renamed for. One local story says children found an image of the Madonna and Child floating on the sea.",
+        "tip": "The patronal fiesta falls in October, so visit then if you want to see the town in celebration.",
+        "photo_query": "Rosario Church Cavite"
+      },
+      {
+        "name": "Tinapa smokehouses of Rosario",
+        "type": "market",
+        "desc": "Family smokehouses across Rosario turn out tinapang Salinas, along with daing, bagoong and patis, and the Rosario Fish Port in Barangay Sapa II lands much of the catch. Producers such as Carm's Food in Ligtong sell smoked galunggong and other fish directly.",
+        "tip": "Ask for the day's batch and keep it cool on the way home, since tinapa is best eaten within a few days.",
+        "photo_query": "tinapa Rosario Cavite smoked fish"
+      }
+    ],
+    "foods": [
+      { "name": "Tinapang Salinas", "desc": "Cavite's best-known smoked fish, named after Salinas, Rosario's old name; galunggong and bangus are common.", "where": "Smokehouses and stalls in Rosario, such as in Ligtong" },
+      { "name": "Pansit luglog", "desc": "Rosario's saucy noodle dish, topped with tinapa flakes, egg and kesong puti and often eaten for breakfast." }
+    ],
+    "festivals": [
+      { "name": "Tinapang Salinas Festival", "when": "October", "desc": "Street dancing, cooking demonstrations and a free concert celebrate the town's smoked fish; the 18th edition was held in October 2024." }
+    ],
+    "history": {
+      "heading": "From Salinas to Rosario",
+      "body": "Rosario was once called Salinas, Spanish for salt works, and salt-making was a key industry during the revolution. A decree of Governor General Narciso Claveria made it a town on October 22, 1845, and it was renamed for its patroness, Our Lady of the Most Holy Rosary. It was merged with Noveleta in 1903 and regained its independence in 1911.\n\nOn March 22, 1897, the Tejeros Convention met at the friar estate house in Tejeros and elected Aguinaldo president of the revolutionary government. Bonifacio walked out, and the split that followed led to his trial in Maragondon. Rosario later became home to the Cavite Economic Zone, while its smokehouses kept the old fishing trade going.",
+      "source": "https://en.wikipedia.org/wiki/Rosario,_Cavite"
+    },
+    "getting_there": {
+      "intro": "Rosario is about 30 km southwest of Manila on the Manila Bay coast, past Kawit and Noveleta.",
+      "methods": [
+        { "icon": "car", "title": "By car via CAVITEX", "subtitle": "about 1 hour without heavy traffic", "detail": "Take CAVITEX to Kawit and continue through Noveleta to Rosario; Gen. Trias Drive leads south to the Tejeros site." },
+        { "icon": "bus", "title": "By bus, baby bus or jeepney", "subtitle": "1 to 2 hours", "detail": "Buses, jeepneys and Cavite's baby buses run to Rosario from Zapote, Baclaran and PITX." }
+      ],
+      "footer": "Tricycles cover the town and run to the Tejeros site."
+    },
+    "local_tip": "See the Tejeros ruins first while it is cool, then buy tinapa on your way out so it is as fresh as possible when you get home.",
+    "faq": [
+      { "question": "Where is the Tejeros Convention site?", "answer": "In Barangay Tejeros Convention, Rosario, on Gen. Trias Drive just before the General Trias boundary. A park holds the ruins of the estate house, markers and a statue of Aguinaldo." },
+      { "question": "What is tinapang Salinas?", "answer": "Smoked fish from Rosario, named after the town's old name, Salinas. Galunggong and bangus are the usual fish." },
+      { "question": "When is the tinapa festival?", "answer": "The Tinapang Salinas Festival is held in October; recent editions fell in the second half of the month. Check with the municipality for the dates." }
+    ],
+    "tags": ["Tinapa", "Revolution history", "Tejeros Convention", "Food shopping"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rosario,_Cavite",
+      "https://benjielayug.com/2011/10/tejeros-convention-site-rosario-cavite.html",
+      "https://en.wikipedia.org/wiki/Tejeros_Convention",
+      "https://mb.com.ph/2024/10/22/street-dancing-free-concert-in-rosario-cavite-s-18th-tinapang-salinas-festival",
+      "https://lifestyle.inquirer.net/?p=311857",
+      "https://lutongcavite.blogspot.com/p/cavite-festivals.html",
+      "https://en.wikivoyage.org/wiki/Cavite"
+    ]
+  },
+  {
+    "psgc": "042118000",
+    "town": "Silang",
+    "province": "Cavite",
+    "thin": false,
+    "lede": "Silang is Cavite's most populous town, spreading from the lowlands up to the edge of Tagaytay along Aguinaldo Highway. It pairs one of the province's oldest stone churches with farm stops, a natural bridge and a quieter base for the highlands.",
+    "summary": [
+      "Silang Church was built from 1637 to 1639, and its 17th-century retablos were declared a National Cultural Treasure in 2017.",
+      "Farm stops line Aguinaldo Highway: Gourmet Farms with its lettuce fields and coffee roastery, and the Ilog Maria Honeybee Farm.",
+      "The Lucsuhin Natural Bridge spans the Ylang-Ylang River and takes a short hike to reach.",
+      "The feast of Our Lady of Candelaria on February 2 is celebrated with festivities from February 1 to 3.",
+      "Silang is about 43 km south of Manila, with CALAX exits at Silang East and Silang West."
+    ],
+    "why": "Silang has the farms and cooler upland air people drive to Tagaytay for, plus a 17th-century church that most travelers pass without stopping. It works as a stopover on the way up or as a quieter base for the highlands.",
+    "when": "November to April is dry, and the upper barangays near Tagaytay feel cool early in the dry season. Weekdays spare you the weekend crawl on Aguinaldo Highway; plan around February 1 to 3 for the Candelaria fiesta.",
+    "where_to_base": "Farm resorts and bed and breakfasts are scattered across the upland barangays near Tagaytay, with simpler inns near the highway. Staying here puts you 10 to 15 minutes by bus from Tagaytay.",
+    "who": "Families, farm-tour fans, church visitors and anyone who wants Tagaytay within reach without the ridge crowds.",
+    "spots": [
+      {
+        "name": "Silang Church (Our Lady of Candelaria Parish Church)",
+        "type": "church",
+        "desc": "Built from 1637 to 1639 under the Jesuits and dedicated to Our Lady of Candelaria in 1640, it is described as the oldest existing stone church in Cavite. The facade is plain and the walls thick, but inside are three retablos carved between 1643 and 1663 with local plants and fruits, declared a National Cultural Treasure in 2017. The four-storey belfry lost its top level in an 1880 earthquake and was restored in 1989.",
+        "tip": "It is on J. P. Rizal Street in the poblacion near the municipal hall; a weekday morning is the quietest time to see the retablos.",
+        "photo_query": "Silang Church Cavite"
+      },
+      {
+        "name": "Lucsuhin Natural Bridge",
+        "type": "cave",
+        "desc": "Locally called Cabag or Lucsuhin Cave, this rock bridge crosses the Ylang-Ylang River between the barangays of Lucsuhin and Kalubkob. A geological survey found it in 1910 and reported it as the first large natural bridge recorded in the country. It is not a protected area and has no visitor facilities.",
+        "tip": "Follow the Silang-Banaybanay Road about 1.8 km west of Aguinaldo Highway, then hike down to the river; go with a local and skip it after heavy rain.",
+        "photo_query": "Lucsuhin Natural Bridge Silang"
+      },
+      {
+        "name": "Gourmet Farms",
+        "type": "farm",
+        "desc": "This 12-hectare estate on Aguinaldo Highway grew out of a coffee trading company that Ernest Escaler founded in the early 1980s. It is known for its lettuce fields; the farm tour passes greenhouses of herbs, the St. Joseph's Sanctuary retreat house and the coffee roastery, and the in-house restaurant serves farm-to-table pasta and pizza.",
+        "tip": "Tours run on weekdays and should be booked about a week ahead; Tagaytay-bound buses can drop you at its roadside sign.",
+        "photo_query": "Gourmet Farms Silang Cavite"
+      },
+      {
+        "name": "Ilog Maria Honeybee Farm",
+        "type": "farm",
+        "desc": "A bee farm off Aguinaldo Highway in Lalaan I that makes honey, propolis and beeswax products such as soaps, shampoos and balms. Tours explain how honeybees forage and make honey, and the grounds, named in honor of the Virgin Mary, double as a quiet sanctuary.",
+        "tip": "It is a fair way in from the highway, so take a tricycle from Lalaan I or drive; it has opened from about 8 a.m. to 5 p.m.",
+        "photo_query": "Ilog Maria Honeybee Farm Silang"
+      },
+      {
+        "name": "National Shrine of Our Lady of La Salette",
+        "type": "church",
+        "desc": "Run by the Missionaries of La Salette in Barangay Biga II, near the Dasmariñas boundary, the shrine draws pilgrims through the year and offers lodging for retreatants. Its feast falls on September 19, after a novena that starts on September 10.",
+        "tip": "Come on September 19 for the feast or on a weekday for a quiet visit; it is near Km 41 of Aguinaldo Highway.",
+        "photo_query": "La Salette Shrine Silang Cavite"
+      },
+      {
+        "name": "Cornerstone Pottery Farm",
+        "type": "other",
+        "desc": "A pottery studio on Balubad Road that makes handmade stoneware from local and imported clay, with a production area and a workshop space that hosts pottery classes when scheduled.",
+        "tip": "Workshops are scheduled irregularly, so message them before going; the shop has opened Monday to Saturday.",
+        "photo_query": "Cornerstone Pottery Farm Silang"
+      }
+    ],
+    "foods": [
+      { "name": "Silang mangoes", "desc": "Sweet mangoes are the town's best-known produce, grown alongside pineapple, coffee, lanzones and jackfruit in its upland barangays." },
+      { "name": "Boiled sweet corn", "desc": "Roadside stalls along the Silang bypass road sell boiled sweet corn to travelers heading up to Tagaytay." },
+      { "name": "Honey", "desc": "Honey and bee products from the Ilog Maria farm are a common pasalubong from Silang.", "where": "Ilog Maria Honeybee Farm, Lalaan I" }
+    ],
+    "festivals": [
+      { "name": "Feast of Our Lady of Candelaria", "when": "February 2 (festivities February 1 to 3)", "desc": "The town fiesta honors the patroness of Silang Church with a procession, cultural shows and street dancing." },
+      { "name": "Feast of Our Lady of La Salette", "when": "September 19", "desc": "Pilgrims gather at the national shrine in Biga II after a nine-day novena." }
+    ],
+    "history": {
+      "heading": "The old mountain pass",
+      "body": "Silang takes its name from silang, a Tagalog word for a mountain pass, and local tradition credits Bornean datus who came by way of Taal Lake as its first settlers. Franciscans evangelized the area from 1585, the parish was founded on February 3, 1595, and the Jesuits arrived in 1599 and built the present stone church in the 1630s.\n\nSilang once covered far more land. Amadeo split off as a separate town in 1872, and in 1938 its southern lands went into the new city of Tagaytay. Today it has 64 barangays and more than 313,000 people (2024), the most of any town in Cavite, while its upland farms still grow coffee, pineapple, mangoes and cut flowers.",
+      "source": "https://en.wikipedia.org/wiki/Silang,_Cavite"
+    },
+    "getting_there": {
+      "intro": "Silang is about 43 km south of Manila on Aguinaldo Highway, the main road up to Tagaytay.",
+      "methods": [
+        { "icon": "bus", "title": "By bus toward Tagaytay", "subtitle": "1 to 2 hours", "detail": "Tagaytay-bound buses run along Aguinaldo Highway and drop passengers in Silang on request; Erjohn and Almark has a station in Lalaan I." },
+        { "icon": "car", "title": "By car via CALAX", "subtitle": "about 1 to 1.5 hours", "detail": "Take SLEX to CALAX and exit at Silang West for Aguinaldo Highway or Silang East for the eastern barangays." }
+      ],
+      "footer": "Jeepneys run along Aguinaldo Highway between Tagaytay and Dasmariñas, and tricycles cover the town and the farm roads."
+    },
+    "local_tip": "Plan farm visits for weekdays: Gourmet Farms runs tours only Monday to Friday and asks for bookings ahead, and the highway is far lighter than on weekends.",
+    "faq": [
+      { "question": "Is Silang part of Tagaytay?", "answer": "No. Silang is a separate town just north of Tagaytay, and many farms and resorts described as being in Tagaytay are actually in Silang." },
+      { "question": "What is special about Silang Church?", "answer": "Built in the 1630s, it is described as the oldest existing stone church in Cavite, and its 17th-century retablos are a National Cultural Treasure." },
+      { "question": "Can you visit the Lucsuhin Natural Bridge?", "answer": "Yes, but it has no facilities and needs a short hike down to the Ylang-Ylang River. Go with a local and avoid it after heavy rain." },
+      { "question": "What can I buy in Silang?", "answer": "Honey products from Ilog Maria, coffee and produce from Gourmet Farms, and fruit such as mangoes from roadside stalls." }
+    ],
+    "tags": ["Heritage church", "Farm tours", "Coffee", "Near Tagaytay", "Pilgrimage"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Silang,_Cavite",
+      "https://en.wikipedia.org/wiki/Silang_Church",
+      "https://en.wikivoyage.org/wiki/Silang",
+      "https://en.wikipedia.org/wiki/Lucsuhin_Natural_Bridge",
+      "https://primer.com.ph/travel/?p=13273",
+      "https://primer.com.ph/travel/?p=5998",
+      "https://primer.com.ph/travel/2017/10/04/ilog-maria-honeybee-farm-in-tagaytay-grounded-in-and-inspired-by-nature/",
+      "https://www.ilogmaria.com/group-tour-package",
+      "https://www.dioceseofimus.org/parishes/97",
+      "https://en.wikivoyage.org/wiki/Cavite",
+      "https://en.wikipedia.org/wiki/Cavite"
+    ]
+  },
+  {
+    "psgc": "042119000",
+    "town": "Tagaytay City",
+    "province": "Cavite",
+    "thin": false,
+    "lede": "Tagaytay City sits on a ridge about 600 meters above sea level on the rim of the Taal caldera, and its cool air and lake views have made it a weekend habit for Manila. Most trips mix viewpoints, a bowl of bulalo, a church or convent and a few family attractions along the ridge road.",
+    "summary": [
+      "The ridge looks down on Taal Lake and Volcano Island; PHIVOLCS kept Taal at Alert Level 1 through October 2026 with occasional small phreatic eruptions, and entry to the island is prohibited.",
+      "Picnic Grove, People's Park in the Sky and Sky Ranch are the main public viewpoints along the ridge.",
+      "Bulalo is the signature meal, served at the Mahogany Market food court and roadside bulalohan, with crispy tawilis from Taal Lake and buko pie for pasalubong.",
+      "Churches and convents draw pilgrims, from the Capuchin-run Our Lady of Lourdes Church to the Pink Sisters' adoration chapel.",
+      "The city averages about 22 degrees Celsius and is coolest and foggiest from December to February."
+    ],
+    "why": "Tagaytay gives you cool air, wide views and hot soup within a couple of hours of Manila. It also works as a base for the farms and towns of upland Cavite and for the lake towns of Batangas below the ridge.",
+    "when": "The dry months from November to April have the clearest views; December to February are the coolest but often foggy. The Christmas season, Holy Week and weekends bring heavy traffic, and on days with volcanic smog it is worth checking PHIVOLCS advisories, especially if you have asthma.",
+    "where_to_base": "Hotels and bed and breakfasts line the Tagaytay-Nasugbu Highway and Aguinaldo Highway near the rotonda, many with lake-facing rooms. For quieter nights, look at the upland barangays toward Crosswinds or at farm stays in nearby Silang and Alfonso.",
+    "who": "Couples, families, retreat groups, food trippers and anyone who wants cool weather close to Manila.",
+    "spots": [
+      {
+        "name": "Taal Lake and Volcano view from the ridge",
+        "type": "viewpoint",
+        "desc": "The city sits on the northern rim of the Taal caldera, and from the ridge road the lake spreads out below with Volcano Island in the middle. Hotels, restaurants, cafes and public parks along the Tagaytay-Nasugbu Highway all face this view. Taal remained at Alert Level 1 in late 2026, and PHIVOLCS bars entry to Volcano Island and advises against boating on the lake.",
+        "tip": "Mornings tend to be clearer; check the latest PHIVOLCS Taal bulletin before your trip.",
+        "photo_query": "Taal Volcano view from Tagaytay ridge"
+      },
+      {
+        "name": "Picnic Grove",
+        "type": "park",
+        "desc": "This public park on the ridge has rentable picnic tables, gazebos and huts facing Taal Lake, plus an observation deck, a sky walk, an eco-trail, horseback riding, a kite-flying field and a short zipline. Some facilities are showing their age, but the open lawns and the view keep families coming back.",
+        "tip": "Pay the small entrance fee at the gate, bring your own food for the huts, and come on a weekday to get a table with a view.",
+        "photo_query": "Picnic Grove Tagaytay"
+      },
+      {
+        "name": "People's Park in the Sky",
+        "type": "park",
+        "desc": "On Mount Sungay, the highest point in Cavite, stands the concrete shell of the Palace in the Sky, a mansion begun in 1981 under the Marcos government for a planned visit by Ronald Reagan that never happened. After 1986 it became a public park with view decks over Taal Lake and the surrounding countryside, food stalls, the Shrine of Our Lady, Mother of Fair Love and a PAGASA weather radar station.",
+        "tip": "Jeepneys run from the gate to the top, or walk up in about 10 minutes; vans also run here from Picnic Grove.",
+        "photo_query": "People's Park in the Sky Tagaytay"
+      },
+      {
+        "name": "Sky Ranch",
+        "type": "other",
+        "desc": "An amusement park on the Tagaytay-Nasugbu Highway that opened in 2013 on an SM property. Its landmark is the Sky Eye, a 63-meter Ferris wheel with 32 gondolas facing Taal Lake, along with family rides, a zipline and food stalls.",
+        "tip": "Ride the Sky Eye late in the afternoon for the lake view, and expect long lines on weekends and holidays.",
+        "photo_query": "Sky Ranch Tagaytay Sky Eye"
+      },
+      {
+        "name": "Puzzle Mansion",
+        "type": "museum",
+        "desc": "This private museum grew from the collection of Georgina Gil-Lacuna, whom Guinness recognized in 2012 for the largest jigsaw puzzle collection. Well over a thousand finished puzzles hang on its walls, from flat and 3D puzzles to a 10,000-piece reproduction of Velázquez's Las Hilanderas.",
+        "tip": "It is a few kilometers off the main road on Cuadra Street and has opened only Monday and Friday to Sunday, so check its Facebook page first.",
+        "photo_query": "Puzzle Mansion Tagaytay"
+      },
+      {
+        "name": "Museo Orlina",
+        "type": "museum",
+        "desc": "A private art museum opened in 2014 for the glass sculptures of Ramon Orlina, with a replica of his work Arcanum XIX, Paradise Gained, an amphitheater and a roof deck.",
+        "tip": "It is in Hollywood Subdivision and is closed on Mondays.",
+        "photo_query": "Museo Orlina Tagaytay"
+      },
+      {
+        "name": "Our Lady of Lourdes Parish Church",
+        "type": "church",
+        "desc": "Tagaytay's patroness is Our Lady of Lourdes, and this Capuchin-run parish, with a history going back to 1940, is a favorite for weddings. A Lourdes grotto stands on the grounds, and the feast falls on February 11.",
+        "tip": "Weekends fill with weddings, so come on a weekday morning for a quiet visit.",
+        "photo_query": "Our Lady of Lourdes Church Tagaytay"
+      },
+      {
+        "name": "Pink Sisters Convent (Adoration Convent of Divine Mercy)",
+        "type": "church",
+        "desc": "The Sister-Servants of the Holy Spirit of Perpetual Adoration, called the Pink Sisters for their pink habits, keep up prayer before the Blessed Sacrament around the clock in this cloistered convent on Holy Spirit Drive. Visitors attend Mass, pray in the chapel, see the sisters through the grille and drop written petitions in a box, and a Stations of the Cross garden faces the church.",
+        "tip": "Dress modestly, since shorts, sleeveless tops and caps are not allowed; daily Mass is at 6:30 a.m. and vespers at 5 p.m.",
+        "photo_query": "Pink Sisters Convent Tagaytay"
+      },
+      {
+        "name": "Mahogany Market",
+        "type": "market",
+        "desc": "The city's meat and produce market on Mahogany Avenue is open around the clock. Its second floor is a food court of near-identical bulalo stalls serving the beef shank soup, while the ground floor and side buildings sell fresh beef, vegetables, dried seafood and plants.",
+        "tip": "Order one big bowl of bulalo for the group with rice; the food court is busiest at weekend lunchtime.",
+        "photo_query": "Mahogany Market Tagaytay bulalo"
+      },
+      {
+        "name": "Tierra de Maria (Our Lady of Manaoag Tagaytay)",
+        "type": "landmark",
+        "desc": "A small Marian site marked by a 50-foot statue of the Virgin Mary, with a chapel and walls where pilgrims leave prayer notes. Entry is free, and donations are welcome.",
+        "tip": "Parking is limited, so come early on weekends; it is in the Sungay area near Picnic Grove.",
+        "photo_query": "Tierra de Maria Our Lady of Manaoag Tagaytay"
+      }
+    ],
+    "foods": [
+      { "name": "Bulalo", "desc": "Beef shank and bone marrow soup with corn and vegetables, the dish most people drive up the ridge for; the cool weather suits a hot bowl.", "where": "Mahogany Market food court and bulalohan along the ridge road" },
+      { "name": "Crispy tawilis", "desc": "A small freshwater sardine from Taal Lake, fried crisp and eaten whole." },
+      { "name": "Buko pie", "desc": "Young coconut pie, the classic Tagaytay pasalubong, sold by long-running bakeshops such as Rowena's and Colette's.", "where": "Bakeshops along Aguinaldo Highway and the Tagaytay-Nasugbu Highway" }
+    ],
+    "festivals": [
+      { "name": "Feast of Our Lady of Lourdes", "when": "February 11", "desc": "The city's patronal feast." },
+      { "name": "Pista ng mga Puso", "when": "February 14", "desc": "A city festival on Valentine's Day with karakol dancers parading through Tagaytay." },
+      { "name": "Charter Day (Araw ng Lungsod ng Tagaytay)", "when": "June 21", "desc": "A local special non-working holiday marking the city's founding in 1938." }
+    ],
+    "history": {
+      "heading": "A ridge turned planned city",
+      "body": "Tagaytay's name comes from the Tagalog for a mountain ridge. In the Spanish era its forests supplied timber for galleons built at the Cavite shipyard, an 1818 census counted it under the district of Silang, and during the 1896 revolution its ridges sheltered revolutionaries. On June 21, 1938, President Manuel Quezon signed Commonwealth Act No. 338, authored by Representative Justiniano Montano, which carved the city out of Silang, Mendez, Indang and Amadeo.\n\nOn February 3, 1945, the US 11th Airborne Division parachuted onto the ridge after Cavite guerrillas had cleared the area, and a 1951 marker recalls the jump. After the war the cool climate made Tagaytay what is often called the second summer capital after Baguio, while Taal's activity, including the January 2020 eruption that briefly closed ridge attractions under ashfall, remains part of life here.",
+      "source": "https://en.wikipedia.org/wiki/Tagaytay"
+    },
+    "getting_there": {
+      "intro": "Tagaytay is about 59 km south of Manila, reached by Aguinaldo Highway through Cavite or by Santa Rosa-Tagaytay Road from SLEX.",
+      "methods": [
+        { "icon": "bus", "title": "By bus from PITX", "subtitle": "about 2 to 3 hours", "detail": "Buses bound for Tagaytay and Nasugbu leave the Parañaque Integrated Terminal Exchange; get off at Olivarez Plaza near the rotonda." },
+        { "icon": "car", "title": "By car via SLEX or CALAX", "subtitle": "about 1.5 to 3 hours", "detail": "Exit SLEX at Santa Rosa and follow Santa Rosa-Tagaytay Road up to the ridge, or take CALAX to Silang and continue up Aguinaldo Highway." }
+      ],
+      "footer": "Jeepneys run along the ridge road and down the highways, tricycles handle short hops, and vans link Picnic Grove with People's Park. A car makes the outer sights much easier."
+    },
+    "local_tip": "On weekends, leave Manila before 7 a.m. or come on a weekday instead; by late morning the ridge road around the rotonda and Sky Ranch backs up. Bring a light jacket even in summer, because evenings on the ridge cool down.",
+    "faq": [
+      { "question": "Is it safe to visit Tagaytay while Taal is at Alert Level 1?", "answer": "The city's viewpoints, churches and restaurants have stayed open. PHIVOLCS kept Taal at Alert Level 1 through late 2026 with occasional small eruptions, so check the latest bulletin and any vog advisory before you go." },
+      { "question": "Can I go to Taal Volcano from Tagaytay?", "answer": "No. Volcano Island is a Permanent Danger Zone, and PHIVOLCS prohibits entry and advises against boating on the lake. Enjoy the view from the ridge instead." },
+      { "question": "How many days do I need?", "answer": "A day trip covers the viewpoints, a bulalo lunch and a church or two. Stay a night to add Puzzle Mansion, Museo Orlina and the farms of Silang, Mendez or Alfonso." },
+      { "question": "Where do people eat bulalo in Tagaytay?", "answer": "At the Mahogany Market food court, open 24 hours, and at the bulalohan along the ridge road and highways." },
+      { "question": "What should I buy as pasalubong?", "answer": "Buko pie from the bakeshops on the highways, fresh fruit from the Tagaytay fruit market and plants from the roadside nurseries on Santa Rosa-Tagaytay Road." }
+    ],
+    "tags": ["Taal views", "Cool climate", "Bulalo", "Churches and retreats", "Family trips", "Weekend trip"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tagaytay",
+      "https://en.wikipedia.org/wiki/People%27s_Park_in_the_Sky",
+      "https://en.wikipedia.org/wiki/Sky_Ranch",
+      "https://en.wikipedia.org/wiki/Puzzle_Mansion",
+      "https://www.thepoortraveler.net/tagaytay-tourist-spots/",
+      "https://www.thepoortraveler.net/pink-sisters-tagaytay/",
+      "https://primer.com.ph/travel/peoples-park-in-the-sky",
+      "https://gcatholic.org/churches/asia-east/62578",
+      "https://tribune.net.ph/2026/10/20/taal-records-fresh-eruption-remains-at-alert-level-1",
+      "https://ldr.senate.gov.ph/legislative-issuance/republic-act-no-11727",
+      "https://cavite.gov.ph/home/pista-ng-mga-puso-festival"
+    ]
+  },
+  {
+    "psgc": "042120000",
+    "town": "Tanza",
+    "province": "Cavite",
+    "thin": true,
+    "lede": "Tanza is a fast-growing coastal town on Manila Bay, known during the revolution as Santa Cruz de Malabon. Aguinaldo took his oath as president of the revolutionary government in its parish convent in March 1897, and that hall is now a small museum.",
+    "summary": [
+      "The Santa Cruz Convent Museum, on the second floor of the 1860s parish convent, has a life-size diorama of the 1897 oath-taking, antique furniture and revolutionary memorabilia.",
+      "The Diocesan Shrine of Saint Augustine faces Plaza de San Agustin in the poblacion.",
+      "The town fiesta is August 28, with the Grand Karakol on August 27.",
+      "Tanza is one of the towns where pancit choca, the black squid-ink noodle dish, is commonly cooked.",
+      "It is about 33 km from Manila on the Antero Soriano Highway."
+    ],
+    "why": "The convent museum puts you in the room where the officials elected at Tejeros were sworn in, which makes Tanza a meaningful stop between Rosario and Naic. It takes about an hour.",
+    "when": "Any dry-season day from November to April, Tuesday to Sunday, when the museum is open. Late August brings the fiesta.",
+    "where_to_base": "Tanza is a day-trip stop from Manila or from the beach towns farther southwest; there is little reason to stay overnight.",
+    "who": "History travelers and families tracing the events of 1897.",
+    "spots": [
+      {
+        "name": "Santa Cruz Convent Museum (Panumpaang Bayan)",
+        "type": "museum",
+        "desc": "The two-storey parish convent dates from the 1860s. On the night of March 23, 1897, Emilio Aguinaldo and Mariano Trias took their oaths here as president and vice president of the government elected at Tejeros, and the first cabinet meeting followed. After a renovation that began in 2012, the second floor opened as a museum in 2014 with a life-size diorama of the oath, paintings of Tanza's history, antique furniture and the black flag of General Mariano Llanera.",
+        "tip": "It has opened Tuesday to Sunday, 8 a.m. to 5 p.m., with free entry; it is beside the church in Poblacion 1.",
+        "photo_query": "Tanza Convent Museum Panumpaang Bayan"
+      },
+      {
+        "name": "Diocesan Shrine of Saint Augustine (Tanza Church)",
+        "type": "church",
+        "desc": "Tanza's parish church honors the Holy Cross and Saint Augustine of Hippo, recalling the town's old name of Santa Cruz de Malabon. The 1897 oath-taking took place within this church complex, and the shrine is the center of the August fiesta.",
+        "tip": "See it together with the convent museum next door, then take a turn around Plaza de San Agustin in front.",
+        "photo_query": "Tanza Church Cavite"
+      }
+    ],
+    "foods": [
+      { "name": "Pancit choca (pancit pusit)", "desc": "Rice noodles cooked black in squid or cuttlefish ink and garnished with kamias, fried garlic and chicharon; the dish is common in Tanza, Cavite City and Trece Martires." }
+    ],
+    "festivals": [
+      { "name": "Feast of Saint Augustine", "when": "August 28", "desc": "The town fiesta, preceded by the Grand Karakol street dancing on August 27." }
+    ],
+    "history": {
+      "heading": "Santa Cruz de Malabon and the oath",
+      "body": "For most of the Spanish era the town was Santa Cruz de Malabon, after its patron, the Holy Cross. Philippine Legislative Act No. 2390 renamed it Tanza on February 28, 1914.\n\nAguinaldo was fighting at Pasong Santol when the Tejeros Convention elected him president on March 22, 1897. He traveled to Santa Cruz de Malabon, and on March 23 he and the other officials elected at Tejeros, all except Bonifacio, took their oaths at the parish, with Artemio Ricarte doing so reluctantly. Today Tanza has 41 barangays and about 339,000 people (2024).",
+      "source": "https://en.wikipedia.org/wiki/Tanza,_Cavite"
+    },
+    "getting_there": {
+      "intro": "Tanza is about 33 km southwest of Manila on the coastal Antero Soriano Highway.",
+      "methods": [
+        { "icon": "car", "title": "By car via CAVITEX", "subtitle": "about 1 to 1.5 hours without heavy traffic", "detail": "Take CAVITEX and the Kalayaan Diversion Road, then the Antero Soriano Highway into Tanza." },
+        { "icon": "bus", "title": "By bus or baby bus", "subtitle": "1 to 2 hours", "detail": "Buses from PITX bound for Naic, Maragondon or Ternate pass through Tanza, and baby buses and jeepneys run from Zapote." }
+      ],
+      "footer": "Tricycles get you around the poblacion."
+    },
+    "local_tip": "The museum is closed on Mondays. Do it the same morning as the Tejeros site in Rosario, so you see the election and the oath in the order they happened.",
+    "faq": [
+      { "question": "Where did Aguinaldo take his oath as president?", "answer": "At the parish of Santa Cruz de Malabon, now Tanza, on the night of March 23, 1897. The convent hall now houses the Santa Cruz Convent Museum." },
+      { "question": "When is the Tanza museum open?", "answer": "It has opened Tuesday to Sunday, 8 a.m. to 5 p.m., with free entry. Confirm with the parish before a holiday visit." },
+      { "question": "What else is there to do in Tanza?", "answer": "Not much beyond the church and the museum. Combine it with the Tejeros site in Rosario and the heritage sites of Naic." }
+    ],
+    "tags": ["Revolution history", "Museum", "Heritage church", "Pancit choca"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tanza,_Cavite",
+      "https://benjielayug.com/2011/10",
+      "https://en.wikipedia.org/wiki/Tejeros_Convention",
+      "https://en.wikipedia.org/wiki/Pancit_choca"
+    ]
+  },
+  {
+    "psgc": "042121000",
+    "town": "Ternate",
+    "province": "Cavite",
+    "thin": false,
+    "lede": "Ternate is a small coastal town at the mouth of the Maragondon River, founded by Merdicas resettled from the Moluccas in 1663, and one of the few places where Ternateño Chavacano is still spoken. It is also the gateway to Mount Pico de Loro, the Ternate-Nasugbu Road and the coves of western Cavite.",
+    "summary": [
+      "The Mount Pico de Loro trail starts at the DENR station in Barangay Sapang I; hikes need an online booking, run Wednesday to Saturday with a daily cap of 90, and the monolith is closed to climbing.",
+      "The Ternate-Nasugbu Road climbs through the Palay-Palay hills and the 300-meter Kaybiang Tunnel, which the province declared a no-tourism zone in 2021: drive through without stopping.",
+      "Beaches include Caylabne Bay Resort and Marina, Katungkulan Beach inside the Marine base and the small resorts of Barangay Bucana.",
+      "The Santo Niño de Ternate fiesta on January 5 and 6 ends in a karakol and a fluvial procession on the Maragondon River.",
+      "Ternate is about 57 km from Manila, roughly 2 to 3 hours by bus from PITX."
+    ],
+    "why": "Ternate has some of the cleanest water on the Cavite coast and the trailhead for Pico de Loro, all within a few hours of Manila. Its Chavacano-speaking community and centuries-old Santo Niño devotion give the town a character of its own.",
+    "when": "November to April is the dry season and the time for beaches and Pico de Loro. The trail closes in bad weather, as it did from August 21 to September 12, 2026 during typhoons, and summer weekends and Holy Week fill the resorts.",
+    "where_to_base": "Stay at Caylabne Bay Resort and Marina or one of the simpler beach resorts in Bucana. Hikers often drive down from Manila before dawn and return the same day, and Nasugbu's resorts are also close via the tunnel road.",
+    "who": "Day hikers, beachgoers who want quieter water near Manila and travelers curious about Chavacano culture.",
+    "spots": [
+      {
+        "name": "Mount Pico de Loro",
+        "type": "mountain",
+        "desc": "Spanish sailors named the peak for its parrot's-beak shape, and it is the high point of the Mounts Palay-Palay and Mataas-na-Gulod Protected Landscape on the Cavite-Batangas border. The trail from the DENR park station in Sitio Malauyas, Sapang I, runs about 3.5 km one way through forest to a summit deck facing the monolith and Limbones Cove. It reopened in January 2023 after six years of rehabilitation; camping and climbing the monolith are not allowed.",
+        "tip": "Book through the official online portal weeks ahead, since walk-ins are turned away; gates open at 5 a.m., hikers must be 17 or older with an ID, and everyone must be back by 3 p.m.",
+        "photo_query": "Mount Pico de Loro Ternate Cavite"
+      },
+      {
+        "name": "Ternate-Nasugbu Road and Kaybiang Tunnel",
+        "type": "landmark",
+        "desc": "This 30-km road, finished in 2013, climbs from Ternate through the protected landscape to Nasugbu, Batangas, with sea views over Patungan and the coves below. Its 300-meter Kaybiang Tunnel cuts through the north ridge of Pico de Loro on the Maragondon side of the boundary. In 2021 the provincial government declared the tunnel a no-tourism zone, banning parking, loitering, selfies and leisure cycling around it.",
+        "tip": "Treat it as a scenic drive: do not stop in or near the tunnel, and keep photos for safe roadside stops well away from it.",
+        "photo_query": "Kaybiang Tunnel Ternate Nasugbu Road"
+      },
+      {
+        "name": "Caylabne Bay Resort and Marina",
+        "type": "resort area",
+        "desc": "A Spanish Mediterranean-style resort and marina in a secluded cove on Ternate's rugged coast, known for its wide white-sand beach and semi-detached suites. It offers kayaking, paddleboarding, snorkeling, fishing and jet skis, and caters to boat owners and day visitors as well as overnight guests.",
+        "tip": "Book ahead and confirm day-visit rules with the resort; it is about 90 minutes from Manila by road via CAVITEX.",
+        "photo_query": "Caylabne Bay Ternate Cavite"
+      },
+      {
+        "name": "Katungkulan Beach",
+        "type": "beach",
+        "desc": "Once nicknamed Boracay de Cavite, this small cove of grayish, fine sand sits inside the Marine Base Gregorio Lim in Calumpang, Sapang I. The water is clean and calm enough for swimming and paddleboarding, and the sunsets are a highlight. Monkeys live in the area, so do not feed them.",
+        "tip": "It has opened from 7 a.m. to a little after 5 p.m.; avoid summer weekends and Holy Week, when it gets crowded.",
+        "photo_query": "Katungkulan Beach Ternate Cavite"
+      },
+      {
+        "name": "Bucana beach resorts",
+        "type": "beach",
+        "desc": "Barangay Bucana, at the far end of the Ternate shore, has a row of small resorts such as Bucana Beach Resort and Dalaroy Beach Resort, with light beige sand, pools, bonfires and boats for island hopping and fishing.",
+        "tip": "Most take day visitors, but call ahead on weekends; it is a simpler, quieter option than Caylabne.",
+        "photo_query": "Bucana Beach Ternate Cavite"
+      },
+      {
+        "name": "Santo Niño de Ternate Parish Church",
+        "type": "church",
+        "desc": "The parish keeps the image of the Santo Niño de Ternate, which tradition says Jesuit missionaries brought from the Moluccas with the Merdicas. Every December 31 the image is bathed in the Baña rite and robed in new vestments, and in January it is carried in procession to the Maragondon River.",
+        "tip": "Come on January 5 for the karakol and fluvial procession, or on December 31 for the Baña, when bottles of the perfumed bath water are given to devotees.",
+        "photo_query": "Santo Niño de Ternate church Cavite"
+      }
+    ],
+    "foods": [],
+    "festivals": [
+      { "name": "Feast of the Santo Niño de Ternate", "when": "January 5 to 6", "desc": "The karakol street dance on the eve ends at the Maragondon River in Barangay San Jose, where the image crosses in a fluvial procession; the Baña bathing rite comes first, on December 31." },
+      { "name": "Hermanidad", "when": "Third Sunday of January", "desc": "A boy chosen as Hermano Mayor leads the devotion and dresses like the image for the dusk procession." }
+    ],
+    "history": {
+      "heading": "The Merdicas of Bahra",
+      "body": "In 1663, as Spain pulled out of the Moluccas, a community of Catholic Merdicas from Ternate and Tidore was resettled near the mouth of the Maragondon River. The settlement, first called Bahra or Barra, later took the name of their home island, and their descendants still speak Ternateño Chavacano, a Spanish-based creole that locals call Bahra.\n\nTernate was a barrio of Maragondon until it became a separate town on March 31, 1857. It was merged with Naic in 1903 and separated again in 1916. Today it has 10 barangays and about 25,000 people (2024), with the protected Palay-Palay mountains rising behind its coast.",
+      "source": "https://en.wikipedia.org/wiki/Ternate,_Cavite"
+    },
+    "getting_there": {
+      "intro": "Ternate is about 57 km southwest of Manila at the end of the coastal road, where Governor's Drive meets the Ternate-Nasugbu Road.",
+      "methods": [
+        { "icon": "bus", "title": "By bus from PITX", "subtitle": "about 2 to 3 hours", "detail": "Buses bound for Ternate leave the Parañaque Integrated Terminal Exchange and run via CAVITEX, Tanza and Naic." },
+        { "icon": "car", "title": "By car via CAVITEX", "subtitle": "about 1.5 to 2.5 hours", "detail": "Take CAVITEX and the Antero Soriano Highway to Naic, then Governor's Drive through Maragondon to Ternate; the Ternate-Nasugbu Road continues to Nasugbu." }
+      ],
+      "footer": "Tricycles serve the town and the Pico de Loro jump-off; the resorts along the coast are easiest to reach by private car."
+    },
+    "local_tip": "Book your Pico de Loro slot first and plan the rest of the trip around it: the park opens only Wednesday to Saturday, and you will not get in without an online reservation.",
+    "faq": [
+      { "question": "How do I climb Pico de Loro?", "answer": "Book a slot on the official online portal, since walk-ins are not allowed. The trail opens Wednesday to Saturday from the DENR station in Sapang I, Ternate, takes about 2 to 2.5 hours up, and the monolith is closed to climbing." },
+      { "question": "Can I stop at the Kaybiang Tunnel for photos?", "answer": "No. Since 2021 the tunnel has been a no-tourism zone: parking, loitering and selfies around it are banned, and illegally parked vehicles can be clamped." },
+      { "question": "Is Puerto Azul still open?", "answer": "Much of the old Puerto Azul resort has fallen into disrepair, and the land is being redeveloped after Bloomberry agreed in 2023 to buy about 279 hectares. Check before going, and use Caylabne or the Bucana resorts for a beach day." },
+      { "question": "What language do they speak in Ternate?", "answer": "Tagalog, plus Ternateño Chavacano, a Spanish-based creole kept alive by the descendants of the Merdicas who settled here in 1663." },
+      { "question": "Is Ternate a day trip from Manila?", "answer": "Yes, for a Pico de Loro hike or a beach day. Stay a night if you want to do both or watch the sunset from the resorts." }
+    ],
+    "tags": ["Pico de Loro", "Beaches", "Kaybiang Tunnel", "Chavacano heritage", "Santo Niño"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ternate,_Cavite",
+      "https://en.wikipedia.org/wiki/Mount_Pico_de_Loro",
+      "https://lakbaypinas.com/mt-pico-de-loro-day-hike-guide-booking-new-trail/",
+      "https://en.wikipedia.org/wiki/Kaybiang_Tunnel",
+      "https://opinyon.net/national/kaybiang-tunnel-patungan-beach-in-cavite-declared-restricted-zones",
+      "https://www.caylabne.com.ph/",
+      "https://www.explained.ph/2021/07/beach-haul-must-visit-beaches-in-cavite.html",
+      "https://ditosapilipinas.com/luzon/lifestyle-features/article/03/26/2024/katungkulan-beach-cavite/542",
+      "https://dincechronicles.blogspot.com/2016/01/santo-nino-de-ternate-and-its.html",
+      "https://www.philstar.com/business/real-estate/2023/10/20/2305251/puerto-azul-gateway-rise-ternate",
+      "https://tribune.net.ph/2025/01/29/legal-dispute-looms-over-puerto-azul",
+      "https://en.wikivoyage.org/wiki/Cavite"
+    ]
+  },
+  {
+    "psgc": "042122000",
+    "town": "Trece Martires City",
+    "province": "Cavite",
+    "thin": true,
+    "lede": "Trece Martires City is the seat of Cavite's provincial government, a planned city founded in 1954 and named for the Thirteen Martyrs of Cavite executed by the Spanish in 1896. Its sights are civic: the new provincial capitol, the martyrs' monument and a modernist parish church.",
+    "summary": [
+      "Each of the city's 13 barangays is named after one of the Thirteen Martyrs, executed in Cavite Puerto on September 12, 1896.",
+      "The new Cavite Provincial Capitol on Governor's Drive, opened in 2025, has bronze statues of Emilio Aguinaldo and Andres Bonifacio at the front.",
+      "Saint Jude Thaddeus Parish Church, beside City Hall, holds its fiesta on October 27 and 28.",
+      "September 12 brings exhibits and reenactments for the martyrs' death anniversary.",
+      "Lodging is limited to a few small inns, so most visitors pass through."
+    ],
+    "why": "Trece Martires is worth a stop if you are interested in how Cavite remembers the revolution, especially on September 12. It sits on Governor's Drive, the cross-province road between the coast and the upland towns.",
+    "when": "Come on September 12 for the Thirteen Martyrs commemoration, October 27 and 28 for the fiesta or May 24 for the charter anniversary. Otherwise any dry-season day from November to April works.",
+    "where_to_base": "With only a few small inns, most visitors stay in General Trias, Dasmariñas, Tagaytay or Metro Manila and stop here on the way through.",
+    "who": "History travelers and anyone passing between Cavite's coast and highlands.",
+    "spots": [
+      {
+        "name": "Cavite Provincial Capitol",
+        "type": "landmark",
+        "desc": "The new capitol on Governor's Drive in Barangay Lapidario opened in 2025, replacing an older, cramped office. It is a large building with a central spire and bronze statues of Emilio Aguinaldo and Andres Bonifacio at the front.",
+        "tip": "View the statues and facade from the grounds; it is a working government office, so dress neatly if you go inside.",
+        "photo_query": "Cavite Provincial Capitol Trece Martires"
+      },
+      {
+        "name": "Thirteen Martyrs Monument",
+        "type": "landmark",
+        "desc": "The monument to the Thirteen Martyrs of Cavite stands on City Hill Road in Barangay San Agustin, near City Hall. It honors the thirteen men executed by the Spanish in Cavite Puerto on September 12, 1896, whose names were given to the city's barangays.",
+        "tip": "Visit on September 12, when the city holds exhibits and reenactments for the anniversary.",
+        "photo_query": "Thirteen Martyrs Monument Trece Martires"
+      },
+      {
+        "name": "Saint Jude Thaddeus Parish Church",
+        "type": "church",
+        "desc": "The city's parish church on Governor's Drive, beside City Hall, is a modernist building with curved ceilings, painted windows and a large sculpture of the crucified Christ above the altar.",
+        "tip": "The fiesta of Saint Jude falls on October 27 and 28; on other days, a short stop on the way along Governor's Drive is enough.",
+        "photo_query": "Saint Jude Thaddeus Church Trece Martires"
+      }
+    ],
+    "foods": [
+      { "name": "Pancit choca (pancit pusit)", "desc": "Squid-ink rice noodles, a Cavite dish commonly cooked in Trece Martires as well as in Tanza and Cavite City." }
+    ],
+    "festivals": [
+      { "name": "Thirteen Martyrs Day", "when": "September 12", "desc": "The death anniversary of the Thirteen Martyrs, marked with exhibits and reenactments of their execution." },
+      { "name": "Feast of Saint Jude Thaddeus", "when": "October 27 to 28", "desc": "The city fiesta at the Saint Jude Thaddeus Parish Church." },
+      { "name": "Araw ng Trece Martires", "when": "May 24", "desc": "The charter anniversary, celebrated since 2023 with the Festival of Hope." }
+    ],
+    "history": {
+      "heading": "A capital named for thirteen martyrs",
+      "body": "Before 1954 this was Quintana, a remote farming barrio of Tanza at the crossing of the roads to Indang and Naic. Republic Act No. 981 created the city on May 24, 1954 and moved the provincial seat here from Cavite City; Senator Justiniano Montano and Congressman Jose Cajulis laid it out and named each barangay after one of the Thirteen Martyrs.\n\nThe martyrs were thirteen Caviteños executed by the Spanish colonial government in Cavite Puerto on September 12, 1896, in the first weeks of the revolution. A 1977 decree made Imus the official provincial capital, but Trece Martires still hosts most provincial offices and remains the de facto capital.",
+      "source": "https://en.wikipedia.org/wiki/Trece_Martires"
+    },
+    "getting_there": {
+      "intro": "Trece Martires is in central Cavite where Governor's Drive meets the roads to Tanza and Indang.",
+      "methods": [
+        { "icon": "bus", "title": "By bus from PITX", "subtitle": "about 1.5 to 2.5 hours", "detail": "Buses run from the Parañaque Integrated Terminal Exchange to Trece Martires." },
+        { "icon": "car", "title": "By car via CALAX", "subtitle": "about 1.5 hours without heavy traffic", "detail": "Take CALAX to its General Trias exit on Governor's Drive, about 7 km from the city center, then continue west." }
+      ],
+      "footer": "Jeepneys link the city with Indang, Tanza, Naic and General Trias, and tricycles handle trips around town."
+    },
+    "local_tip": "Pair Trece with the upland towns: jeepneys run from here to Indang, and the coffee country of Amadeo and the Tagaytay ridge are a short drive beyond.",
+    "faq": [
+      { "question": "Why is it called Trece Martires?", "answer": "It is Spanish for thirteen martyrs and honors the thirteen Caviteños executed by the Spanish on September 12, 1896. Each of the city's 13 barangays carries one of their names." },
+      { "question": "Is Trece Martires the capital of Cavite?", "answer": "Imus is the official capital under a 1977 decree, but most provincial offices, including the new capitol opened in 2025, are in Trece Martires." },
+      { "question": "Is there much to see?", "answer": "Only a few civic sights: the capitol, the martyrs' monument and the Saint Jude church. It is a short stop rather than a destination." }
+    ],
+    "tags": ["Thirteen Martyrs", "Provincial capitol", "Civic landmarks", "Governor's Drive"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Trece_Martires",
+      "https://en.wikivoyage.org/wiki/Trece_Martires",
+      "https://en.wikipedia.org/wiki/Pancit_choca"
+    ]
+  },
+  {
+    "psgc": "042123000",
+    "town": "Gen. Mariano Alvarez",
+    "province": "Cavite",
+    "thin": true,
+    "lede": "Gen. Mariano Alvarez, usually shortened to GMA, is a young, mostly residential town in eastern Cavite that grew out of a 1968 resettlement project. It calls itself the Mushroom Capital of Cavite and celebrates its growers each March with the Kabuteño Festival.",
+    "summary": [
+      "GMA was carved out of Carmona, and its first officials took office on March 14, 1981.",
+      "Mushroom growing, mainly oyster mushrooms, is the town's signature livelihood.",
+      "The Kabuteño Festival, held since 2005 around the March founding anniversary, has street dancing, a trade fair and mushroom cooking contests.",
+      "There is little else for visitors beyond the town church and the municipal plaza.",
+      "GMA is about 42 km south of Manila, near the SLEX Carmona exit."
+    ],
+    "why": "GMA is a stop for travelers curious about Cavite's mushroom growers, best timed with the Kabuteño Festival in March. The rest of the year it is a residential town that most people pass through.",
+    "when": "Come in March for the Kabuteño Festival and the founding anniversary. Outside that, any dry-season day works.",
+    "where_to_base": "Visitors usually stay in Dasmariñas, Tagaytay or Metro Manila.",
+    "who": "Travelers interested in local festivals and farm livelihoods.",
+    "spots": [
+      {
+        "name": "Holy Family Parish Church",
+        "type": "church",
+        "desc": "The town's main Catholic parish, under the Diocese of Imus, serves the community that grew from the old resettlement site.",
+        "tip": "Combine a short visit with the Kabuteño Festival events in March.",
+        "photo_query": "Holy Family Parish Church General Mariano Alvarez Cavite"
+      }
+    ],
+    "foods": [
+      { "name": "Oyster mushrooms", "desc": "GMA's growers culture oyster mushrooms, the town's one-town-one-product, and the Kabuteño Festival cooking contest is built around them." }
+    ],
+    "festivals": [
+      { "name": "Kabuteño Festival", "when": "March, around the March 14 founding anniversary", "desc": "Started in 2005, it features street dancing such as the Sayaw sa Kabutehan, a trade fair and a culinary contest with mushrooms as the main ingredient; in 2024 the highlight fell on March 9." }
+    ],
+    "history": {
+      "heading": "From resettlement site to mushroom town",
+      "body": "In 1968 families cleared from shanties around Quezon Memorial Circle in Quezon City were moved to the Carmona Resettlement Project, on land that was then part of Carmona. As the settlement grew, Batas Pambansa Blg. 75 created a new municipality in 1980, and its first officials took office on March 14, 1981.\n\nThe town was named after General Mariano Alvarez, the Noveleta-born leader of the Magdiwang council of the Katipunan. Mushroom culture became its main product under the one town, one product program, and today GMA has 27 barangays and about 177,000 people (2024).",
+      "source": "https://en.wikipedia.org/wiki/General_Mariano_Alvarez"
+    },
+    "getting_there": {
+      "intro": "GMA is about 42 km south of Manila and 17 km east of Trece Martires.",
+      "methods": [
+        { "icon": "car", "title": "By car via SLEX", "subtitle": "about 1 to 1.5 hours", "detail": "Exit SLEX at Carmona and follow Governor's Drive west into GMA." }
+      ],
+      "footer": "Jeepneys and tricycles serve the town."
+    },
+    "local_tip": "If you come for the Kabuteño Festival, ask at the municipal hall where to buy fresh mushrooms or mushroom products straight from local growers.",
+    "faq": [
+      { "question": "Why is GMA called the Mushroom Capital of Cavite?", "answer": "Mushroom culture, mostly oyster mushrooms, is the town's main product, and the Kabuteño Festival celebrates it every March." },
+      { "question": "When is the Kabuteño Festival?", "answer": "In March, around the founding anniversary on March 14; in 2024 the highlight fell on March 9. Check with the municipality for the current date." },
+      { "question": "Is GMA worth visiting?", "answer": "Mainly for the festival. The rest of the year it is a residential town with few sights, so pair it with Silang or Tagaytay." }
+    ],
+    "tags": ["Mushrooms", "Kabuteño Festival", "Local festival"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/General_Mariano_Alvarez",
+      "https://manilatimes.net/2024/03/11/regions/kabuteno-festival-highlight-of-gmas-43rd-anniversary/1936297",
+      "https://lutongcavite.blogspot.com/p/cavite-festivals.html"
+    ]
+  },
+  {
+    "type": "province",
+    "province": "Cavite",
+    "lede": "Cavite curves along the southern shore of Manila Bay and climbs to the Tagaytay ridge above Taal Lake. It calls itself the Historical Capital of the Philippines: the revolution against Spain was fought across its towns, and independence was proclaimed from Aguinaldo's house in Kawit in 1898.",
+    "summary": [
+      "The revolution trail runs from the Aguinaldo Shrine in Kawit, where independence was declared on June 12, 1898, through Noveleta, the Tejeros site in Rosario, the oath hall in Tanza and the Casa Hacienda in Naic to the Bonifacio Trial House in Maragondon.",
+      "Tagaytay is the main tourist center, with cool air, Taal views, bulalo and convents; Taal stayed at Alert Level 1 through late 2026, and Volcano Island is off limits.",
+      "The upland towns of Silang, Amadeo, Indang, Alfonso and Mendez have farms, coffee and resorts; Amadeo calls itself the coffee capital of the Philippines and holds the Pahimis coffee festival.",
+      "The west coast of Ternate and Maragondon has the cleanest water in the province, Caylabne and other coves, and the Pico de Loro and Mount Marami hikes.",
+      "Plan three to four days: one for the north Cavite heritage towns, one or two in Tagaytay and the highlands, and one for Ternate or a hike."
+    ],
+    "why": "Few provinces let you stand in so many places where the Philippine Revolution happened, most within two hours of Manila. Between the history stops there are cool highland towns, coffee farms, convents and a west coast with real hikes and clear water.",
+    "when": "The dry season runs from November to April and suits beaches, hikes and clear Taal views; December to February are the coolest months in Tagaytay. June 12 brings the Independence Day rites at the Aguinaldo Shrine at the close of the Kalayaan Festival, while weekends, Holy Week and the Christmas season bring heavy traffic on the roads up to Tagaytay.",
+    "where_to_base": "Tagaytay has the most hotels and is the natural base for the highlands, with Silang, Alfonso, Amadeo, Indang and Mendez a short drive away. For the west coast and Pico de Loro, stay at a resort in Ternate; the northern heritage towns of Kawit, Noveleta, Rosario and Cavite City are easy day trips from Metro Manila.",
+    "who": "Heritage travelers, families on weekend trips, day hikers, coffee and food trippers and retreat groups.",
+    "history": {
+      "heading": "The hook, the galleons and the revolution",
+      "body": "Cavite takes its name from kawit, Tagalog for hook, after the curved peninsula of today's Cavite City. Spain founded a fortified port there in 1571 that built and outfitted galleons for the Manila-Acapulco trade, and the mix of sailors, soldiers and settlers gave rise to Caviteño Chavacano. In the 1660s Christian Merdicas from the Moluccas were resettled at Ternate, and friar haciendas spread across the province, feeding the land conflicts that turned many Caviteños against Spain.\n\nIn 1872 the Cavite mutiny led to the execution of the priests Gomburza. When the revolution broke out in August 1896, Caviteños under Emilio Aguinaldo took town after town; the Tejeros Convention in March 1897 elected Aguinaldo president, and Andres Bonifacio was tried and executed in Maragondon that May. On June 12, 1898, independence was proclaimed in Kawit. Today Cavite has 15 municipalities and 8 cities and more than 4.5 million people.",
+      "source": "https://en.wikipedia.org/wiki/Cavite"
+    },
+    "getting_there": {
+      "intro": "Cavite borders Metro Manila, so most visitors come by road: the coastal towns through CAVITEX and the highlands through SLEX, CALAX or Aguinaldo Highway.",
+      "methods": [
+        { "icon": "car", "title": "By car via CAVITEX", "subtitle": "1 to 2.5 hours", "detail": "CAVITEX runs along the Manila Bay coast to Kawit, and the Antero Soriano Highway and Governor's Drive continue to Noveleta, Rosario, Tanza, Naic, Maragondon and Ternate." },
+        { "icon": "car", "title": "By car via SLEX and CALAX", "subtitle": "1.5 to 3 hours to Tagaytay", "detail": "For the highlands, exit SLEX at Santa Rosa for Santa Rosa-Tagaytay Road, or take CALAX, open from Biñan to General Trias in 2026, to the Silang exits and Aguinaldo Highway." },
+        { "icon": "bus", "title": "By bus from PITX", "subtitle": "1 to 3 hours", "detail": "Buses from the Parañaque Integrated Terminal Exchange serve Tagaytay, Naic, Trece Martires, Cavite City and Ternate." }
+      ],
+      "footer": "Jeepneys, Cavite's distinctive baby buses and tricycles cover the towns, and ferries link Manila with Cavite City. A car makes the highland farms and the west coast far easier, but expect heavy traffic on Aguinaldo Highway on weekends."
+    },
+    "local_tip": "Split the province by direction to avoid backtracking through traffic: the coast road (Kawit, Noveleta, Rosario, Tanza, Naic, Maragondon, Ternate) on one trip and Aguinaldo Highway up to Silang, Tagaytay and the coffee towns on another. Eat bulalo and buy buko pie in Tagaytay, take home tinapa from Rosario and coffee from Amadeo, and look for pancit pusit and bibingkoy in Cavite City.",
+    "faq": [
+      { "question": "How many days do I need for Cavite?", "answer": "Three to four days: one for the heritage towns of Kawit, Noveleta, Rosario, Tanza and Naic, one or two in Tagaytay and the highland farms, and one for Ternate's beaches or a Pico de Loro hike." },
+      { "question": "Why is Cavite called the Historical Capital of the Philippines?", "answer": "Much of the 1896 revolution was fought in its towns, the first revolutionary government was elected at Tejeros, and independence was proclaimed from Aguinaldo's house in Kawit on June 12, 1898." },
+      { "question": "Can I visit Taal Volcano from Tagaytay?", "answer": "No. Taal stayed at Alert Level 1 through late 2026 with occasional small eruptions, and PHIVOLCS prohibits entry to Volcano Island and advises against boating on the lake. The ridge viewpoints are the safe way to see it." },
+      { "question": "What food should I try in Cavite?", "answer": "Bulalo, crispy tawilis and buko pie in Tagaytay, tinapa from Rosario, pancit pusit (pancit choca) and bibingkoy from Cavite City, and coffee from Amadeo and Indang." },
+      { "question": "Where can I hike in Cavite?", "answer": "Mount Pico de Loro, booked online and started from Ternate, and Mount Marami with its Silyang Bato in the Maragondon mountains. Both lie in the Mounts Palay-Palay and Mataas-na-Gulod Protected Landscape." }
+    ],
+    "tags": ["Revolution history", "Tagaytay", "Taal views", "Coffee farms", "Hiking", "Beaches"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cavite",
+      "https://en.wikipedia.org/wiki/Aguinaldo_Shrine",
+      "https://en.wikivoyage.org/wiki/Cavite",
+      "https://en.wikipedia.org/wiki/Tagaytay",
+      "https://en.wikipedia.org/wiki/Tejeros_Convention",
+      "https://en.wikipedia.org/wiki/Pancit_choca",
+      "https://lutongcavite.blogspot.com/2025/10/bibingkoy-cavite-citys-iconic-rice-cake.html",
+      "https://www.pna.gov.ph/articles/1062746",
+      "https://tribune.net.ph/2026/10/20/taal-records-fresh-eruption-remains-at-alert-level-1",
+      "https://lakbaypinas.com/mt-pico-de-loro-day-hike-guide-booking-new-trail/",
+      "https://en.wikipedia.org/wiki/Mount_Pico_de_Loro",
+      "https://lutongcavite.blogspot.com/p/cavite-festivals.html"
+    ]
+  }
+]
