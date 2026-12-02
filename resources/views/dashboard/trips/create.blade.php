@@ -210,6 +210,7 @@
                         <button type="button" class="tw-link" data-r-undo hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg>Undo</button>
                     </div>
                     <svg class="tw-mini" data-r-mini viewBox="0 0 400 260" role="img" aria-label="Map of your route so far"></svg>
+                    <p class="tw-side__hint">Use &minus; and + beside a stop to set how long you will stay there. The hours left in the day follow.</p>
                     <ol class="tw-legs" data-r-legs></ol>
                     <div class="tw-side__actions">
                         <button type="button" class="tw-soft" data-r-suggest><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg>Fill this day for me</button>

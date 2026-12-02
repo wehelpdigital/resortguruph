@@ -18,7 +18,7 @@
         moon: '<svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>',
         plus: '<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>'
     };
-    var S = { step: 1, prov: null, days: 3, date: '', flexible: true, who: '', pace: 'balanced', transport: 'car', interests: [], titleTouched: false, busy: false, veh: 'car', foods: [], foodsInit: false };
+    var S = { step: 1, prov: null, days: 3, date: '', flexible: true, who: '', pace: 'balanced', transport: 'car', interests: [], titleTouched: false, busy: false, veh: 'car', foods: [], foodsInit: false, visit: {} };
     var D = { key: '', items: [], byKey: {}, bases: [], others: [], budget: 540, maxReturn: 150, k: { road: 1.35, kmh: 40, extra: 10, near: 10, boat: 28, boatExtra: 60, fly: 350 } };
     var R = null; // the route being built
 
@@ -253,9 +253,18 @@
         renderPick(true);
     }
     function picked() { var o = {}; R.days.forEach(function (d) { d.stops.forEach(function (k) { o[k] = true; }); }); return o; }
-    function snapshot() { R.history.push(JSON.stringify({ days: R.days, d: R.d })); if (R.history.length > 80) R.history.shift(); }
+    function snapshot() { R.history.push(JSON.stringify({ days: R.days, d: R.d, visit: S.visit })); if (R.history.length > 80) R.history.shift(); }
     function ptOf(k) { var c = D.byKey[k]; return { ll: c.ll, i: c.i, n: c.place, k: c.town }; }
-    function visits(keys) { return keys.reduce(function (s, k) { return s + (D.byKey[k] ? D.byKey[k].visit : 0); }, 0); }
+    // how long the traveler stays at a stop: their own choice (the - / + by each stop), else the usual time
+    function vis(k) { var c = D.byKey[k]; return S.visit[k] != null ? S.visit[k] : (c ? c.visit : 0); }
+    function visits(keys) { return keys.reduce(function (s, k) { return s + vis(k); }, 0); }
+    var DUR_STEPS = [15, 30, 45, 60, 90, 120, 150, 180, 240, 300, 360, 480, 600];
+    function stepDur(m, dir) {
+        if (dir > 0) { for (var i = 0; i < DUR_STEPS.length; i++) if (DUR_STEPS[i] > m) return DUR_STEPS[i]; return m; }
+        for (var j = DUR_STEPS.length - 1; j >= 0; j--) if (DUR_STEPS[j] < m) return DUR_STEPS[j];
+        return m;
+    }
+    function dayUsed(d) { return d.legs.reduce(function (s, l) { return s + (l ? l[0] : 0); }, 0) + (d.moved ? 0 : (d.back || 0)) + visits(d.stops); }
 
     // ---- keeping each day in the order with the least travel
     function cost(start, keys, loop) {
@@ -355,10 +364,10 @@
                 var d = leg(a, cp)[0] + (b ? leg(cp, b)[0] : 0) - ab;
                 if (d < extra) extra = d;
             }
-            var o = { c: c, extra: Math.max(0, extra), from: leg(start, cp), need: Math.max(0, extra) + c.visit, night: false };
+            var o = { c: c, extra: Math.max(0, extra), from: leg(start, cp), need: Math.max(0, extra) + vis(c.key), night: false };
             // too far to come back from today: going one way and sleeping near it may still fit
             if (R.used + o.need > D.budget && leg(cp, start)[0] > D.maxReturn && !(day.night && !day.moved)) {
-                var oneWay = leg(R.cur, cp)[0], openNeed = oneWay + c.visit - (R.open ? 0 : (day.back || 0));
+                var oneWay = leg(R.cur, cp)[0], openNeed = oneWay + vis(c.key) - (R.open ? 0 : (day.back || 0));
                 if (R.used + openNeed <= D.budget) { o.need = openNeed; o.night = true; o.extra = oneWay; }
             }
             o.rank = (c.score || 0) * 30 - o.extra;
@@ -379,7 +388,7 @@
             + '<div class="tw-card__body"><h4>' + esc(c.title) + '</h4><p class="tw-card__place">' + esc(c.place) + ' · ' + (c.place === R.night.n ? 'in town' : (o.from[0] <= 15 ? 'near ' + esc(R.night.n) : short(o.from[0]) + ' from ' + esc(R.night.n))) + '</p>'
             + (c.kind === 'eat' && c.where ? '<p class="tw-card__where">' + typeIcon({ type: 'market' }) + '<span><b>Where:</b> ' + esc(c.where) + '</span></p>' : '')
             + (c.blurb ? '<p class="tw-card__blurb">' + esc(c.blurb) + '</p>' : '')
-            + '<div class="tw-card__meta"><span>' + ICON.clock + esc(c.visit_label) + '</span>'
+            + '<div class="tw-card__meta"><span>' + ICON.clock + esc(S.visit[c.key] != null ? short(S.visit[c.key]) + ' there' : c.visit_label) + '</span>'
             + (dim ? '<span class="tw-card__why">Needs ' + short(o.need) + ' with the travel; ' + short(Math.max(0, D.budget - R.used)) + ' left on Day ' + (R.d + 1) + '</span>'
                    : (o.night ? '<span class="tw-card__fit is-night">' + ICON.moon + 'Stay nearby tonight</span>' : '<span class="tw-card__fit">Fits Day ' + (R.d + 1) + '</span>'))
             + (c.when ? '<span class="tw-card__when">' + esc(c.when) + '</span>' : '')
@@ -411,7 +420,8 @@
         dayTabs();
         $('[data-r-here]').textContent = R.night.n;
         var o = options(), pct = Math.max(0, Math.round(o.left / D.budget * 100));
-        $('[data-r-left]').textContent = short(Math.max(0, o.left)) + ' left on Day ' + (R.d + 1);
+        $('[data-r-left]').textContent = o.left < 0 ? 'Day ' + (R.d + 1) + ' is ' + short(-o.left) + ' over' : short(o.left) + ' left on Day ' + (R.d + 1);
+        $('[data-r-left]').classList.toggle('is-over', o.left < 0);
         var bar = $('[data-r-bar]'); bar.style.width = pct + '%'; bar.classList.toggle('is-low', pct < 25);
         if (fresh) { var t = $('[data-r-today]'); t.style.animation = 'none'; void t.offsetWidth; t.style.animation = ''; }
         var counts = {};
@@ -449,6 +459,22 @@
         sync();
         R.more = false;
         if (cardEl && !reduce) { cardEl.classList.add('is-going'); setTimeout(function () { renderPick(); }, 380); } else renderPick();
+    }
+    // more or less time at a stop: its day is re-planned (and the days after it, which may start elsewhere)
+    function setDur(key, dir) {
+        var cur = vis(key), next = stepDur(cur, dir);
+        if (next === cur || !R) return;
+        snapshot();
+        S.visit[key] = next;
+        for (var i = 0; i < R.days.length; i++) if (R.days[i].stops.indexOf(key) !== -1) { replanFrom(i); break; }
+        sync();
+        renderPick();
+    }
+    // the times the traveler changed, for the stops still on the route
+    function routeVisits() {
+        var out = {};
+        R.days.forEach(function (d) { d.stops.forEach(function (k) { if (S.visit[k] != null) out[k] = S.visit[k]; }); });
+        return out;
     }
     function removeStop(key) {
         if (!R) return;
@@ -518,11 +544,12 @@
         var g = e.target.closest('[data-go]'); if (g) { addStop(g.dataset.go, g.closest('.tw-card')); return; }
         var b = e.target.closest('[data-endday]'); if (b) { endDay(b.dataset.endday); return; }
         var rm = e.target.closest('[data-r-remove]'); if (rm) { removeStop(rm.dataset.rRemove); return; }
+        var du = e.target.closest('[data-dur]'); if (du) { setDur(du.closest('[data-dur-k]').dataset.durK, +du.dataset.dur); return; }
     });
     $('[data-r-undo]').addEventListener('click', function () {
         if (!R || !R.history.length) return;
         var s = JSON.parse(R.history.pop());
-        R.days = s.days; R.d = s.d; R.reordered = false;
+        R.days = s.days; R.d = s.d; R.reordered = false; if (s.visit) S.visit = s.visit;
         sync();
         renderPick(true);
     });
@@ -548,12 +575,14 @@
         R.days.forEach(function (d, di) {
             var col = COLORS[di % COLORS.length], today = di === R.d;
             var start = dayStart(di).n;
-            h += '<li class="tw-legs__day" style="color:' + col + '"><button type="button" data-r-day-go="' + di + '">Day ' + (di + 1) + ' · from ' + esc(start) + (di !== R.d ? ' <span>Edit</span>' : '') + '</button></li>';
+            var over = d.stops.length ? dayUsed(d) - D.budget : 0;
+            h += '<li class="tw-legs__day" style="color:' + col + '"><button type="button" data-r-day-go="' + di + '">Day ' + (di + 1) + ' · from ' + esc(start) + (di !== R.d ? ' <span>Edit</span>' : '') + '</button>' + (over > 0 ? '<em class="tw-legs__over">' + esc(short(over)) + ' over</em>' : '') + '</li>';
             d.stops.forEach(function (k, si) {
                 var c = D.byKey[k]; if (!c) return;
                 var l = d.legs[si];
                 h += '<li class="tw-legs__drive">' + (l[1] === 'boat' ? 'Boat, ' : '') + esc(label(l[0])) + '</li>';
                 h += '<li class="tw-legs__stop"><span class="tw-legs__n" style="background:' + col + '">' + (si + 1) + '</span><span>' + typeIcon(c, 'tw-ticon tw-tone-ink--' + typeOf(c)[1]) + esc(c.title) + '</span>'
+                    + '<span class="tw-dur" data-dur-k="' + esc(k) + '"><button type="button" data-dur="-1" aria-label="Less time at ' + esc(c.title) + '">&minus;</button><b title="Time at this stop">' + esc(short(vis(k))) + '</b><button type="button" data-dur="1" aria-label="More time at ' + esc(c.title) + '">+</button></span>'
                     + (today ? '<button type="button" class="tw-legs__x" data-r-remove="' + esc(k) + '" aria-label="Remove ' + esc(c.title) + '">&times;</button>' : '') + '</li>';
             });
             if (d.night) h += '<li class="tw-legs__night">' + (d.moved ? 'Overnight in ' : 'Back to ') + esc(d.night) + '</li>';
@@ -777,8 +806,8 @@
                     var c = D.byKey[k], l = d.legs[si] || [0, 'drive'];
                     drive += l[0]; t += l[0];
                     if (l[0] > 10) rows += '<li class="is-drive">' + (l[1] === 'boat' ? 'Boat crossing, ' : (S.transport === 'car' ? 'Drive ' : 'Ride ')) + esc(label(l[0])) + '</li>';
-                    rows += '<li style="--c:' + col + '" data-seg-row="' + di + '-' + esc(k) + '"><time>' + clock(t) + '</time>' + typeIcon(c, 'tw-ticon tw-tone-ink--' + typeOf(c)[1]) + '<b>' + esc(c.title) + '</b> · ' + esc(c.visit_label) + (c.kind === 'eat' && c.where ? '<small class="tw-itin__where">' + esc(c.where) + '</small>' : '') + '</li>';
-                    t += c.visit;
+                    rows += '<li style="--c:' + col + '" data-seg-row="' + di + '-' + esc(k) + '"><time>' + clock(t) + '</time>' + typeIcon(c, 'tw-ticon tw-tone-ink--' + typeOf(c)[1]) + '<b>' + esc(c.title) + '</b> · ' + esc(short(vis(k)) + ' there') + (c.kind === 'eat' && c.where ? '<small class="tw-itin__where">' + esc(c.where) + '</small>' : '') + '</li>';
+                    t += vis(k);
                 });
                 if (d.moved) rows += '<li style="--c:#7c3aed"><time>' + clock(t) + '</time>Overnight in <b>' + esc(d.night) + '</b></li>';
                 else {
@@ -1178,7 +1207,7 @@
         var started = Date.now(), title = ($('[data-step="5"] [data-title]').value || '').trim() || defaultTitle();
         var body = { prov: S.prov, base: R.start.k, days: S.days, pace: S.pace, transport: S.transport, interests: S.interests, title: title,
                      route: R.days.map(function (d) { return { stops: d.stops, night: d.night, moved: !!d.moved }; }),
-                     foods: S.foods, start_date: (!S.flexible && S.date) ? S.date : null, travelers: S.who || null };
+                     visits: routeVisits(), foods: S.foods, start_date: (!S.flexible && S.date) ? S.date : null, travelers: S.who || null };
         if (month()) body.month = month();
         fetch(root.dataset.store, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json', 'X-CSRF-TOKEN': csrf }, body: JSON.stringify(body) })
             .then(function (r) { return r.json().then(function (d) { if (!r.ok) throw d; return d; }); })

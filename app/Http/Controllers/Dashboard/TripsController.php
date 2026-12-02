@@ -104,6 +104,7 @@ class TripsController extends Controller
         abort_unless($item->trip_id === $trip->id, 404);
         $data = $request->validate([
             'time_label' => 'nullable|string|max:40',
+            'visit_minutes' => 'nullable|integer|min:10|max:720',
             'note' => 'nullable|string|max:1000',
             'day' => 'nullable|integer|min:0|max:' . $trip->days,
         ]);
@@ -209,6 +210,8 @@ class TripsController extends Controller
             'route' => 'nullable|array|max:30', 'route.*.stops' => 'array|max:15', 'route.*.stops.*' => 'string|max:20',
             'route.*.night' => 'nullable|string|max:120', 'route.*.moved' => 'nullable|boolean',
             'foods' => 'nullable|array|max:30', 'foods.*' => 'string|max:20',
+            // minutes the traveler plans to spend at each stop, keyed by stop
+            'visits' => 'nullable|array|max:200', 'visits.*' => 'integer|min:10|max:720',
             'title' => 'nullable|string|max:160', 'start_date' => 'nullable|date', 'travelers' => 'nullable|string|max:60',
         ]);
         $base = !empty($d['base']) ? $geo->town($d['prov'], $d['base']) : null;
@@ -223,7 +226,7 @@ class TripsController extends Controller
                 'start_date' => $d['start_date'] ?? null, 'days' => $d['days'], 'travelers' => $d['travelers'] ?? null,
                 'pace' => $d['pace'] ?? 'balanced', 'transport' => $d['transport'] ?? 'car', 'interests' => $d['interests'] ?? [],
             ]);
-            $rec->applyRoute($trip, $d['prov'], $route, $d['foods'] ?? []);
+            $rec->applyRoute($trip, $d['prov'], $route, $d['foods'] ?? [], $d['visits'] ?? []);
             RgAuditLog::record('trip_created', ['target_type' => 'trip', 'target_id' => $trip->id]);
             session()->flash('flash', 'Your trip is ready, day by day as you planned it. Drag anything to fine-tune it.');
             return response()->json(['ok' => true, 'redirect' => route('dashboard.trips.show', $trip)]);
@@ -343,7 +346,7 @@ class TripsController extends Controller
 
     private function itemJson(RgTripItem $i): array
     {
-        return $i->only(['id', 'day', 'position', 'kind', 'title', 'place', 'province', 'url', 'image', 'time_label', 'note']);
+        return $i->only(['id', 'day', 'position', 'kind', 'title', 'place', 'province', 'url', 'image', 'time_label', 'visit_minutes', 'note']);
     }
 
     private function validated(Request $request, bool $creating): array

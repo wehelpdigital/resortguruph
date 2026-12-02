@@ -3,7 +3,7 @@
     $kindLabel = \App\Models\RgTripItem::KINDS[$it->kind] ?? 'Place';
     $tone = ['place' => 'bg-brand-50 text-brand-700', 'guide' => 'bg-indigo-50 text-indigo-700', 'food' => 'bg-amber-50 text-amber-800', 'eat' => 'bg-orange-50 text-orange-800', 'stay' => 'bg-emerald-50 text-emerald-700', 'festival' => 'bg-rose-50 text-rose-700', 'note' => 'bg-slate-100 text-slate-600'][$it->kind] ?? 'bg-slate-100 text-slate-600';
 @endphp
-<li class="rounded-xl border border-slate-200 bg-white p-2.5 flex gap-3 items-start hover:border-slate-300" data-item="{{ $it->id }}" data-map="{{ $it->kind === 'note' ? '' : $it->mapQuery() }}" data-kind="{{ $it->kind }}" data-ll="{{ $pt ? implode(',', $pt['ll']) : '' }}" data-isl="{{ $pt['i'] ?? '' }}" data-visit="{{ $pt['visit'] ?? 0 }}" data-town="{{ $pt['place'] ?? '' }}"
+<li class="rounded-xl border border-slate-200 bg-white p-2.5 flex gap-3 items-start hover:border-slate-300" data-item="{{ $it->id }}" data-map="{{ $it->kind === 'note' ? '' : $it->mapQuery() }}" data-kind="{{ $it->kind }}" data-ll="{{ $pt ? implode(',', $pt['ll']) : '' }}" data-isl="{{ $pt['i'] ?? '' }}" data-visit="{{ $pt['visit'] ?? 0 }}" data-usual="{{ $pt['usual'] ?? ($pt['visit'] ?? 0) }}" data-town="{{ $pt['place'] ?? '' }}"
     data-update="{{ route('dashboard.trips.items.update', [$trip, $it]) }}" data-delete="{{ route('dashboard.trips.items.destroy', [$trip, $it]) }}">
     <span class="cursor-grab active:cursor-grabbing text-slate-300 hover:text-slate-500 pt-5 select-none" data-handle title="Drag to move" aria-hidden="true">
         <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="6" r="1.6"/><circle cx="15" cy="6" r="1.6"/><circle cx="9" cy="12" r="1.6"/><circle cx="15" cy="12" r="1.6"/><circle cx="9" cy="18" r="1.6"/><circle cx="15" cy="18" r="1.6"/></svg>
@@ -18,6 +18,21 @@
         <div class="flex flex-wrap items-center gap-2">
             <input value="{{ $it->time_label }}" placeholder="Time" maxlength="40" data-field="time_label" class="w-24 rounded-md border-transparent hover:border-slate-200 focus:border-brand-400 px-1.5 py-0.5 text-xs font-semibold text-coral-600 placeholder:text-slate-300 placeholder:font-normal">
             <span class="rounded-full px-2 py-0.5 text-[.68rem] font-bold {{ $tone }}">{{ $kindLabel }}</span>
+            @if($pt && !in_array($it->kind, ['note', 'stay', 'food'], true))
+                @php
+                    $usual = (int) ($pt['usual'] ?? $pt['visit']);
+                    $fmt = fn ($m) => $m < 60 ? $m . ' min' : intdiv($m, 60) . ' h' . ($m % 60 ? ' ' . ($m % 60) . ' min' : '');
+                    $opts = [15, 30, 45, 60, 90, 120, 150, 180, 240, 300, 360, 480, 600];
+                    if ($it->visit_minutes && !in_array((int) $it->visit_minutes, $opts, true)) { $opts[] = (int) $it->visit_minutes; sort($opts); }
+                @endphp
+                <label class="tp-dur" title="How long you plan to stay; the day's hours use it">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                    <select data-field="visit_minutes" aria-label="Time at {{ $it->title }}">
+                        <option value="">{{ $fmt($usual) }} (usual)</option>
+                        @foreach($opts as $m)<option value="{{ $m }}" @selected((int) $it->visit_minutes === $m)>{{ $fmt($m) }} there</option>@endforeach
+                    </select>
+                </label>
+            @endif
         </div>
         <p class="mt-0.5 font-semibold text-ink-900 leading-snug">{{ $it->title }}</p>
         @if($it->place || $it->province)<p class="text-xs text-slate-500">{{ implode(', ', array_filter([$it->place, $it->province])) }}</p>@endif

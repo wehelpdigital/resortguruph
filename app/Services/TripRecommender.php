@@ -503,7 +503,8 @@ class TripRecommender
                 $t = $this->geo->findTown($town, $tprov ?: $prov);
                 if ($t) $p = ['ll' => $t['ll'], 'i' => $t['i'], 'town' => $t['k'], 'place' => $t['n']];
             }
-            if ($p) $out[$it->id] = $p + ['visit' => TravelGeo::visit($type), 'type' => $type];
+            // the traveler's own time at the stop, else the usual time for that kind of place
+            if ($p) $out[$it->id] = $p + ['visit' => (int) ($it->visit_minutes ?: TravelGeo::visit($type)), 'usual' => TravelGeo::visit($type), 'type' => $type];
         }
         return $out;
     }
@@ -636,19 +637,20 @@ class TripRecommender
      * (no re-arranging), dishes go to the day that passes through their town, and the days get
      * their travel summary. $route: [{stops: [key...], night: "Town"|null, moved: bool}, ...]
      */
-    public function applyRoute(RgTrip $trip, string $prov, array $route, array $foodKeys = []): void
+    public function applyRoute(RgTrip $trip, string $prov, array $route, array $foodKeys = [], array $visits = []): void
     {
         $payloads = $this->itemsFromKeys($prov, array_merge(...array_map(fn ($d) => $d['stops'] ?? [], $route ?: [[]])) ?: [], true);
         $foods = $this->itemsFromKeys($prov, $foodKeys, true);
         $cands = [];
         foreach ($this->candidates($prov) as $c) $cands[$c['key']] = $c;
 
-        DB::transaction(function () use ($trip, $route, $payloads, $foods, $cands) {
+        DB::transaction(function () use ($trip, $route, $payloads, $foods, $cands, $visits) {
             $dayTowns = [];
             foreach ($route as $d => $day) {
                 foreach (array_values($day['stops'] ?? []) as $p => $key) {
                     if (!isset($payloads[$key])) continue;
-                    RgTripItem::create($payloads[$key] + ['trip_id' => $trip->id, 'day' => $d + 1, 'position' => $p + 1]);
+                    $mins = isset($visits[$key]) ? max(10, min(720, (int) $visits[$key])) : null;
+                    RgTripItem::create($payloads[$key] + ['trip_id' => $trip->id, 'day' => $d + 1, 'position' => $p + 1, 'visit_minutes' => $mins]);
                     if (isset($cands[$key])) $dayTowns[$d + 1][] = $cands[$key];
                 }
             }

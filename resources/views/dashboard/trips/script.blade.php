@@ -49,6 +49,11 @@
     root.addEventListener('input', function (e) {
         var f = e.target.closest('[data-field]'); if (!f) return;
         var li = f.closest('[data-item]'), key = li.dataset.item + f.dataset.field;
+        // the time at a stop changes the day's hours right away
+        if (f.dataset.field === 'visit_minutes') {
+            li.dataset.visit = f.value ? f.value : (li.dataset.usual || li.dataset.visit);
+            times();
+        }
         clearTimeout(timers[key]);
         timers[key] = setTimeout(function () { var b = {}; b[f.dataset.field] = f.value; req('PATCH', li.dataset.update, b); }, 600);
     });

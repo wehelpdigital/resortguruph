@@ -180,6 +180,10 @@
 
 @push('head')
 <style>
+    .tp-dur { display: inline-flex; align-items: center; gap: .2rem; border-radius: 999px; background: #f1f5f9; padding: 0 .15rem 0 .45rem; font-size: .7rem; font-weight: 700; color: #334155; }
+    .tp-dur svg { width: .8rem; height: .8rem; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
+    .tp-dur select { border: 0; background: transparent; padding: .1rem 1.4rem .1rem .1rem; font-size: .7rem; font-weight: 700; color: inherit; cursor: pointer; background-position: right .1rem center; }
+    .tp-dur select:focus { box-shadow: none; outline: 2px solid #7dd3fc; border-radius: 999px; }
     .tp-leg { display: flex; align-items: center; gap: .35rem; margin-bottom: .15rem; font-size: .72rem; font-weight: 700; color: #64748b; }
     .tp-leg svg { width: .85rem; height: .85rem; }
     .tp-leg.is-boat { color: #0369a1; }

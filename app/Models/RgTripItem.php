@@ -8,7 +8,7 @@ class RgTripItem extends Model
 {
     protected $table = 'rg_trip_items';
 
-    protected $fillable = ['trip_id', 'day', 'position', 'kind', 'title', 'place', 'province', 'url', 'image', 'source_type', 'source_id', 'time_label', 'note'];
+    protected $fillable = ['trip_id', 'day', 'position', 'kind', 'title', 'place', 'province', 'url', 'image', 'source_type', 'source_id', 'time_label', 'visit_minutes', 'note'];
 
     public const KINDS = ['place' => 'Place', 'food' => 'Food to try', 'eat' => 'Food stop', 'stay' => 'Stay', 'guide' => 'Destination', 'festival' => 'Festival', 'note' => 'Note'];
 
