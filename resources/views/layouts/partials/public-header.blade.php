@@ -183,6 +183,8 @@
                     <a href="{{ route('login') }}" class="rg-nav rg-hdr__signin hidden lg:inline-flex">Sign in</a>
                 @endauth
                 <a href="{{ route('create-your-adventure') }}" class="rg-btn rg-btn--coral hidden sm:inline-flex">Plan your trip{!! $arrow !!}</a>
+            @else
+                <a href="{{ route('business.inquiry') }}" class="rg-btn rg-btn--coral hidden sm:inline-flex">List your business{!! $arrow !!}</a>
             @endaccounts
             <button type="button" class="rg-iconbtn rg-hdr__menu lg:hidden" data-rg-drawer-open="menu" aria-label="Open menu" aria-controls="rgDrawer" aria-expanded="false">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
@@ -263,6 +265,10 @@
                     <a href="{{ route('login') }}" class="rg-btn rg-btn--ocean w-full">Sign in</a>
                 @endauth
             </div>
+        </div>
+        @else
+        <div class="border-t border-slate-100 p-4 shrink-0" style="padding-bottom:max(1rem, env(safe-area-inset-bottom))">
+            <a href="{{ route('business.inquiry') }}" class="rg-btn rg-btn--coral rg-btn--lg w-full">List your business{!! $arrow !!}</a>
         </div>
         @endaccounts
     </div>
