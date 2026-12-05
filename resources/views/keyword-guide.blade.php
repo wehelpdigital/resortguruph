@@ -440,8 +440,8 @@
                 'shareTitle' => $h1Display,
                 'shareUrl' => url($page->slug),
                 'business' => $isFood
-                    ? ['title' => 'Run a restaurant in ' . $place . '?', 'text' => 'Get featured at the top of this guide, in front of people deciding where to eat.', 'url' => route('register'), 'label' => 'List your restaurant']
-                    : ['title' => 'Own a place in ' . $place . '?', 'text' => 'Get your resort or hotel featured at the top of this guide, in front of travelers planning a trip here.', 'url' => route('register'), 'label' => 'List your property'],
+                    ? ['title' => 'Run a restaurant in ' . $place . '?', 'text' => 'Get featured at the top of this guide, in front of people deciding where to eat.', 'url' => \App\Support\Phase::listUrl(), 'label' => 'List your restaurant']
+                    : ['title' => 'Own a place in ' . $place . '?', 'text' => 'Get your resort or hotel featured at the top of this guide, in front of travelers planning a trip here.', 'url' => \App\Support\Phase::listUrl(), 'label' => 'List your property'],
             ])
         </div>
     </div>
@@ -529,6 +529,8 @@
     <div class="pk-wrap">
         @if($reviewsHtml !== '')<div class="gx-blocks">{!! $reviewsHtml !!}</div>@endif
         @isset($reviews)
+            {{-- the review form needs an account: hidden in launch phase 1 unless someone is signed in --}}
+            @if(\App\Support\Phase::accountsOpen() || auth('owner')->check())
             <div class="mt-8">
                 @if(session('review_status'))
                     <div class="mb-4 p-3 rounded-xl bg-emerald-50 text-emerald-800 text-sm border border-emerald-200">{{ session('review_status') }}</div>
@@ -567,6 +569,7 @@
                     @endguest
                 </div>
             </div>
+            @endif
         @endisset
     </div>
 </section>
@@ -638,8 +641,8 @@
                     <p class="mt-2 text-white/75 max-w-2xl">Travelers read this guide while they decide. Put your place at the top with photos, reviews and direct contact links.</p>
                 </div>
                 <div class="flex flex-wrap gap-2">
-                    <a href="{{ route('register') }}" class="rg-btn rg-btn--coral rg-btn--lg">List your {{ $isFood ? 'restaurant' : 'property' }}</a>
-                    <a href="{{ route('become-a-partner') }}" class="rg-btn rg-btn--glass rg-btn--lg">How it works</a>
+                    <a href="{{ \App\Support\Phase::listUrl() }}" class="rg-btn rg-btn--coral rg-btn--lg">List your {{ $isFood ? 'restaurant' : 'property' }}</a>
+                    @accounts<a href="{{ route('become-a-partner') }}" class="rg-btn rg-btn--glass rg-btn--lg">How it works</a>@endaccounts
                 </div>
             </div>
         </div>

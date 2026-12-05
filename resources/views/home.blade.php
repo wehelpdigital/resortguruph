@@ -16,7 +16,7 @@
         </p>
         <div class="flex flex-wrap items-center justify-center gap-3">
             <a href="#destinations" class="px-6 py-3 rounded-md bg-brand-600 text-white font-semibold hover:bg-brand-700">Browse destinations</a>
-            <a href="{{ route('register') }}" class="px-6 py-3 rounded-md bg-white border border-slate-300 font-semibold hover:bg-slate-50">List your resort</a>
+            <a href="{{ \App\Support\Phase::listUrl() }}" class="px-6 py-3 rounded-md bg-white border border-slate-300 font-semibold hover:bg-slate-50">List your resort</a>
         </div>
         <div class="mt-10 flex flex-wrap justify-center gap-8 text-sm text-slate-600">
             <div><strong class="text-2xl text-slate-900 block">{{ number_format($stats['pages']) }}+</strong> destinations</div>
@@ -127,7 +127,7 @@
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
         <h2 class="text-3xl md:text-4xl font-bold mb-4">Run a resort, hotel, or beach house?</h2>
         <p class="text-brand-100 mb-6 text-lg">Get featured on the destination pages your future guests are already searching.</p>
-        <a href="{{ route('register') }}" class="inline-block px-7 py-3 rounded-md bg-white text-brand-700 font-bold hover:bg-brand-50">Start listing free</a>
+        <a href="{{ \App\Support\Phase::listUrl() }}" class="inline-block px-7 py-3 rounded-md bg-white text-brand-700 font-bold hover:bg-brand-50">Start listing free</a>
     </div>
 </section>
 @endsection

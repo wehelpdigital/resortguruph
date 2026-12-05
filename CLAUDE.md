@@ -60,6 +60,14 @@ php artisan rg:cloud-sync-media     # upload storage/app/public (rg-media, rg-bl
 - Places to stay in the planner are real businesses from OpenStreetMap: `database/data/trip_stays.json` (built by `tools/destination-research/osm_stays.php` from the HOT Philippines points-of-interest export, up to 12 per town, resorts first), read by `TravelGeo::stays()`. Night options name a few, the preview lists four per night with a "tap to add" button and an OpenStreetMap credit; a picked one is saved as a `stay` item (checked against the file). No ratings or prices.
 - Homepage hero video is self-hosted at `public/videos/hero-philippines.mp4` (built from our own photos with ffmpeg); the old YouTube URL is kept in the block's `background_video_youtube`.
 
+## Launch phase 1 (SEO only): account features hidden
+
+- `App\Support\Phase` (config `rg.accounts_open`, env `RG_ACCOUNTS_OPEN`, default **false**). While false: no Sign in, Plan your trip or For Business in the header and drawer, no trip-planner cards or "Save to trip" buttons, no review or comment sign-in prompts. Wrap such UI in `@accounts ... @endaccounts` (Blade directive from `AppServiceProvider`). Login, register and the dashboard still work by direct URL.
+- "List your business / property / restaurant" buttons use `Phase::listUrl()`, which is the inquiry form (`/list-your-business`, `BusinessInquiryController`) while closed. Content blocks that still link to `/register` or `/become-a-partner` are rewritten to the form by the `PhaseLinks` middleware. `/become-a-partner` redirects to the form (except the builder's `?_lt=` live edit) and `/create-your-adventure` redirects to the destinations.
+- Inquiries are stored in `rg_business_inquiries` and forwarded by `App\Services\InquiryForwarder` to the btc-check admin's intake endpoint (`RG_MOTHER_INQUIRY_URL` = `https://<admin>/api/resort-guru/inquiries`, shared key `RG_MOTHER_INQUIRY_KEY` = btc-check's `RG_INQUIRY_KEY`, sent as `X-RG-Inquiry-Key`). Unconfirmed ones are retried by `php artisan rg:forward-inquiries` (scheduled every 10 minutes). `rg:cloud-sync-db` never copies this table (it is live-only).
+- In btc-check: Resort Guru > Business Inquiries (`RgBusinessInquiriesController`, views `resortGuruAdmin/inquiries*.blade.php`, sidebar badge for new ones). Its intake matches by uuid, so on a shared DB it only marks the row received.
+- robots.txt is dynamic (`SitemapController::robots`, there is no `public/robots.txt`): it disallows sign in, sign up, member, admin, private trip and preview paths (`Phase::PRIVATE_PATHS`), plus the trip-planner and partner pages while closed. `NoIndexPrivatePages` adds `X-Robots-Tag: noindex` on the same paths.
+
 ## Design system (public site)
 
 - Tokens, header, drawer, footer live in `resources/views/layouts/partials/public-{theme,header,footer}.blade.php`.

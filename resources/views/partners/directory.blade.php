@@ -59,7 +59,7 @@
                 <p class="text-lg text-slate-700 leading-relaxed max-w-xl mb-6">
                     Hotels, resorts, tour guides, travel and tours, spas, surf and dive schools, and everything tourism, all in one place. Pick a type or type a place to find the right people for your trip.
                 </p>
-                <a href="{{ route('become-a-partner') }}" class="inline-flex items-center gap-1.5 text-sm font-bold text-brand-700 hover:text-brand-800">
+                <a href="{{ \App\Support\Phase::accountsOpen() ? route('become-a-partner') : route('business.inquiry') }}" class="inline-flex items-center gap-1.5 text-sm font-bold text-brand-700 hover:text-brand-800">
                     Run a tourism business? Get listed free
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
                 </a>

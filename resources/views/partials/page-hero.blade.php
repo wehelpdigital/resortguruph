@@ -10,6 +10,10 @@
        extra                    extra HTML under the actions --}}
 @php
     $slides = array_values(array_filter($slides ?? [], fn ($s) => !empty($s['src'])));
+    // launch phase 1: no "Save to trip" / "Plan my trip" buttons (the account features are hidden)
+    if (!\App\Support\Phase::accountsOpen()) {
+        $actions = array_values(array_filter($actions ?? [], fn ($a) => !preg_match('~#save-trip|create-your-adventure|/dashboard~', (string) ($a['url'] ?? ''))));
+    }
     $size = $size ?? 'lg';
     $plain = !$slides;
     $icons = [

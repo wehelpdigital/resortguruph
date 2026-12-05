@@ -143,6 +143,7 @@
                             </div>
                         </form>
                     @else
+                        @accounts
                         <div class="pk-card pk-card--sand sm:p-6 flex flex-col sm:flex-row sm:items-center gap-4">
                             <div class="flex-1">
                                 <p class="pk-card__title text-ink-900">{{ $comments->isEmpty() ? 'Start the conversation' : 'Join the conversation' }}</p>
@@ -153,6 +154,7 @@
                                 <a href="{{ route('register') }}" class="rg-btn rg-btn--outline">Join free</a>
                             </div>
                         </div>
+                        @endaccounts
                     @endauth
                 </div>
             </section>

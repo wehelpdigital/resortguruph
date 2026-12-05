@@ -152,7 +152,8 @@
 
             <a href="{{ route('blog.index') }}" class="rg-nav {{ $act['blog'] ? 'is-active' : '' }}">Blog</a>
 
-            {{-- For business --}}
+            {{-- For business (hidden in launch phase 1, see App\Support\Phase) --}}
+            @accounts
             <div class="rg-mm rg-mm--small" data-mm>
                 <button type="button" class="rg-nav {{ $act['biz'] ? 'is-active' : '' }}" data-mm-trigger aria-expanded="false" aria-haspopup="true">For Business {!! $svg($ico['chev'], 'rg-nav__chev') !!}</button>
                 <div class="rg-mm__panel" data-mm-panel>
@@ -168,18 +169,21 @@
                     @endforeach
                 </div>
             </div>
+            @endaccounts
         </nav>
 
         <div class="ml-auto flex items-center gap-1 sm:gap-2 shrink-0">
             <button type="button" class="rg-hdr__search" data-rg-search-open aria-label="Search">
                 {!! $svg($ico['search']) !!}<span class="hidden xl:inline">Search</span><kbd class="hidden xl:inline-flex">/</kbd>
             </button>
-            @auth
-                <a href="{{ route('dashboard.index') }}" class="rg-nav rg-hdr__signin hidden lg:inline-flex">Dashboard</a>
-            @else
-                <a href="{{ route('login') }}" class="rg-nav rg-hdr__signin hidden lg:inline-flex">Sign in</a>
-            @endauth
-            <a href="{{ route('create-your-adventure') }}" class="rg-btn rg-btn--coral hidden sm:inline-flex">Plan your trip{!! $arrow !!}</a>
+            @accounts
+                @auth
+                    <a href="{{ route('dashboard.index') }}" class="rg-nav rg-hdr__signin hidden lg:inline-flex">Dashboard</a>
+                @else
+                    <a href="{{ route('login') }}" class="rg-nav rg-hdr__signin hidden lg:inline-flex">Sign in</a>
+                @endauth
+                <a href="{{ route('create-your-adventure') }}" class="rg-btn rg-btn--coral hidden sm:inline-flex">Plan your trip{!! $arrow !!}</a>
+            @endaccounts
             <button type="button" class="rg-iconbtn rg-hdr__menu lg:hidden" data-rg-drawer-open="menu" aria-label="Open menu" aria-controls="rgDrawer" aria-expanded="false">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
             </button>
@@ -243,11 +247,12 @@
             <div class="mt-6 grid grid-cols-2 gap-2 text-sm font-semibold text-slate-700">
                 <a href="{{ route('blog.index') }}" class="px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100">Blog</a>
                 <a href="{{ route('travel.index') }}" class="px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100">Travel Essentials</a>
-                <a href="{{ route('partner-directory') }}" class="px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100">Partner Directory</a>
+                @accounts<a href="{{ route('partner-directory') }}" class="px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100">Partner Directory</a>@endaccounts
                 <a href="{{ route('about') }}" class="px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100">About</a>
                 <a href="{{ route('contact') }}" class="px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100">Contact</a>
             </div>
         </div>
+        @accounts
         <div class="border-t border-slate-100 p-4 space-y-2.5 shrink-0" style="padding-bottom:max(1rem, env(safe-area-inset-bottom))">
             <a href="{{ route('create-your-adventure') }}" class="rg-btn rg-btn--coral rg-btn--lg w-full">Plan your trip for free{!! $arrow !!}</a>
             <div class="grid grid-cols-2 gap-2.5">
@@ -259,6 +264,7 @@
                 @endauth
             </div>
         </div>
+        @endaccounts
     </div>
 </div>
 

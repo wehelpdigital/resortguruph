@@ -192,7 +192,14 @@ class SitemapController extends Controller
 
     public function robots()
     {
-        $txt = "User-agent: *\nAllow: /\n\nSitemap: " . route('sitemap') . "\n";
+        // sign in, sign up, member and admin areas are never crawled; while the account features are
+        // hidden (launch phase 1) neither are the trip planner and partner sign-up pages
+        $paths = \App\Support\Phase::accountsOpen() ? \App\Support\Phase::PRIVATE_PATHS : array_merge(\App\Support\Phase::PRIVATE_PATHS, \App\Support\Phase::ACCOUNT_PAGES);
+        $rules = collect($paths)->map(fn ($p) => '/' . rtrim(str_replace('*', '', $p), '/') . (str_ends_with($p, '/*') ? '/' : ''))->unique();
+        // "/dashboard" already covers "/dashboard/"
+        $disallow = $rules->reject(fn ($p) => str_ends_with($p, '/') && $rules->contains(rtrim($p, '/')))
+            ->map(fn ($p) => "Disallow: {$p}")->implode("\n");
+        $txt = "User-agent: *\n{$disallow}\nAllow: /\n\nSitemap: " . route('sitemap') . "\n";
         return response($txt, 200)->header('Content-Type', 'text/plain');
     }
 }

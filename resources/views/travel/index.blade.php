@@ -41,11 +41,13 @@
             <p class="pk-card__title mt-2">Fiestas and festivals</p>
             <p class="mt-2 text-sm text-slate-600">A festival happens somewhere every month. Time your trip around one.</p>
         </a>
+        @accounts
         <a href="{{ route('create-your-adventure') }}" class="pk-card pk-card--ink hover:shadow-lg transition">
             <p class="text-[.7rem] font-extrabold tracking-[.18em] uppercase text-sun-300">Free trip planner</p>
             <p class="pk-card__title mt-2">Plan the days</p>
             <p class="mt-2 text-sm text-white/75">Pick spots, food stops and stays and get a day-by-day plan you can share.</p>
         </a>
+        @endaccounts
     </div>
 </div>
 @endsection

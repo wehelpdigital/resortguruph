@@ -302,7 +302,7 @@
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h2 class="text-2xl font-bold text-slate-900 mb-3">Run a property in any of these regions?</h2>
         <p class="text-slate-600 mb-5">List your resort, hotel, or beach house on the destination pages your future guests are already searching.</p>
-        <a href="{{ route('register') }}" class="inline-block px-6 py-3 rounded-md bg-brand-600 text-white font-semibold hover:bg-brand-700">Start listing free</a>
+        <a href="{{ \App\Support\Phase::listUrl() }}" class="inline-block px-6 py-3 rounded-md bg-brand-600 text-white font-semibold hover:bg-brand-700">Start listing free</a>
     </div>
 </section>
 

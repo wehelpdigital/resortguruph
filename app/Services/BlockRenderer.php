@@ -7416,7 +7416,7 @@ class BlockRenderer
             . '<p class="hx-dlg__where" data-hx-where><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11.5A7 7 0 0 1 19 9.5C19 15.4 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><span></span></p>'
             . '<p class="hx-dlg__desc" data-hx-desc></p>'
             . '<p class="hx-dlg__note" data-hx-note></p>'
-            . '<div class="hx-dlg__actions"><a class="rg-btn rg-btn--coral" href="/create-your-adventure">Plan a trip around it</a><button type="button" class="rg-btn rg-btn--outline" data-hx-close>Close</button></div>'
+            . '<div class="hx-dlg__actions">' . (\App\Support\Phase::accountsOpen() ? '<a class="rg-btn rg-btn--coral" href="/create-your-adventure">Plan a trip around it</a>' : '') . '<button type="button" class="rg-btn rg-btn--outline" data-hx-close>Close</button></div>'
             . '</div></div>'
             . '<button type="button" class="hx-dlg__x" data-hx-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>'
             . '</dialog>'

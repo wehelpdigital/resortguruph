@@ -34,7 +34,7 @@ class CloudSyncDb extends Command
      * They are never mirrored by default, so a sync cannot wipe what people saved in production.
      * Name them in --tables to copy them anyway.
      */
-    private const LIVE_ONLY = ['rg_trips', 'rg_trip_items', 'rg_ai_runs', 'rg_admins'];
+    private const LIVE_ONLY = ['rg_trips', 'rg_trip_items', 'rg_ai_runs', 'rg_admins', 'rg_business_inquiries'];
 
     /** Max bytes of row data per INSERT, well under MySQL max_allowed_packet. */
     private const BATCH_BYTES = 4_000_000;

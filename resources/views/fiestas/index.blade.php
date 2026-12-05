@@ -149,7 +149,7 @@
         </div>
         <div class="flex flex-wrap gap-2">
             <a href="{{ route('contact') }}" class="rg-btn rg-btn--coral rg-btn--lg">Suggest a fiesta</a>
-            <a href="{{ url('/create-your-adventure') }}" class="rg-btn rg-btn--outline rg-btn--lg">Plan my trip</a>
+            @accounts<a href="{{ url('/create-your-adventure') }}" class="rg-btn rg-btn--outline rg-btn--lg">Plan my trip</a>@endaccounts
         </div>
     </div>
 </div>

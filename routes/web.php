@@ -34,8 +34,13 @@ Route::get('/food-trip', [FoodTripController::class, 'index'])->name('food-trip.
 // Two sales pages linked from the header CTAs: a traveler-facing
 // "plan your trip for free" page and a business-facing partner page
 // (the Partner Directory entry point). Must sit BEFORE the catch-all.
-Route::view('/create-your-adventure', 'landing.create-adventure')->name('create-your-adventure');
+// While the account features are hidden (launch phase 1, App\Support\Phase) the trip-planner page
+// sends visitors to the destinations and the partner page to the business inquiry form.
+Route::get('/create-your-adventure', fn () => \App\Support\Phase::accountsOpen() ? view('landing.create-adventure') : redirect()->route('destinations.index'))->name('create-your-adventure');
 Route::get('/become-a-partner', [\App\Http\Controllers\PartnerPageController::class, 'index'])->name('become-a-partner');
+// "List your business": business owners leave their details; stored here and forwarded to the btc-check admin
+Route::get('/list-your-business', [\App\Http\Controllers\BusinessInquiryController::class, 'create'])->name('business.inquiry');
+Route::post('/list-your-business', [\App\Http\Controllers\BusinessInquiryController::class, 'store'])->middleware('throttle:6,10')->name('business.inquiry.store');
 Route::get('/partner-directory', [\App\Http\Controllers\PartnerDirectoryController::class, 'index'])->name('partner-directory');
 
 Route::get('/blog', [BlogController::class, 'index'])->name('blog.index');

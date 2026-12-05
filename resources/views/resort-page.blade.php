@@ -214,7 +214,7 @@
         </div>
         <div class="flex flex-wrap gap-2">
             <a href="{{ route('destinations.index') }}" class="rg-btn rg-btn--coral rg-btn--lg">Browse destinations</a>
-            <a href="#save-trip" data-kind="stay" class="rg-btn rg-btn--outline rg-btn--lg">Save to trip</a>
+            @accounts<a href="#save-trip" data-kind="stay" class="rg-btn rg-btn--outline rg-btn--lg">Save to trip</a>@endaccounts
         </div>
     </div>
 </section>

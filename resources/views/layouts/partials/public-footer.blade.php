@@ -12,11 +12,20 @@
             <div class="relative z-10 max-w-2xl">
                 <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-sun-300">Plan it your way</p>
                 <h2 class="mt-2 text-2xl sm:text-3xl md:text-[2.1rem] font-extrabold text-white leading-tight">Your next island trip starts here</h2>
-                <p class="mt-3 text-white/80 leading-relaxed">Build a free trip plan from the places, food, and festivals on this guide, or put your business in front of travelers who are already planning a visit.</p>
+                @accounts
+                    <p class="mt-3 text-white/80 leading-relaxed">Build a free trip plan from the places, food, and festivals on this guide, or put your business in front of travelers who are already planning a visit.</p>
+                @else
+                    <p class="mt-3 text-white/80 leading-relaxed">Find the places, food, and festivals worth the trip in every town we cover, or tell us about your business so travelers can find it here.</p>
+                @endaccounts
             </div>
             <div class="relative z-10 flex flex-col sm:flex-row gap-3 shrink-0">
-                <a href="{{ route('create-your-adventure') }}" class="rg-btn rg-btn--coral rg-btn--lg">Create Your Adventure<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
-                <a href="{{ route('become-a-partner') }}" class="rg-btn rg-btn--glass rg-btn--lg">Become a Partner</a>
+                @accounts
+                    <a href="{{ route('create-your-adventure') }}" class="rg-btn rg-btn--coral rg-btn--lg">Create Your Adventure<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+                    <a href="{{ route('become-a-partner') }}" class="rg-btn rg-btn--glass rg-btn--lg">Become a Partner</a>
+                @else
+                    <a href="{{ route('destinations.index') }}" class="rg-btn rg-btn--coral rg-btn--lg">Explore destinations<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+                    <a href="{{ route('business.inquiry') }}" class="rg-btn rg-btn--glass rg-btn--lg">List your business</a>
+                @endaccounts
             </div>
         </div>
     </div>
@@ -77,16 +86,22 @@
                 <li><a href="{{ route('destinations.index') }}">All destinations</a></li>
                 <li><a href="{{ route('blog.index') }}">Blog</a></li>
                 <li><a href="{{ route('travel.index') }}">Travel Essentials</a></li>
-                <li><a href="{{ route('partner-directory') }}">Partner Directory</a></li>
-                <li><a href="{{ route('create-your-adventure') }}">Create Your Adventure</a></li>
+                @accounts
+                    <li><a href="{{ route('partner-directory') }}">Partner Directory</a></li>
+                    <li><a href="{{ route('create-your-adventure') }}">Create Your Adventure</a></li>
+                @endaccounts
             </ul>
         </div>
         <div>
             <h5 class="text-white font-semibold mb-3.5">For Business Owners</h5>
             <ul class="space-y-2 text-slate-400">
-                <li><a href="{{ route('become-a-partner') }}">Become a Partner</a></li>
-                <li><a href="{{ route('register') }}">Create an account</a></li>
-                <li><a href="{{ route('login') }}">Sign in</a></li>
+                @accounts
+                    <li><a href="{{ route('become-a-partner') }}">Become a Partner</a></li>
+                    <li><a href="{{ route('register') }}">Create an account</a></li>
+                    <li><a href="{{ route('login') }}">Sign in</a></li>
+                @else
+                    <li><a href="{{ route('business.inquiry') }}">List your business</a></li>
+                @endaccounts
             </ul>
             <h5 class="text-white font-semibold mt-7 mb-3.5">Legal</h5>
             <ul class="space-y-2 text-slate-400">

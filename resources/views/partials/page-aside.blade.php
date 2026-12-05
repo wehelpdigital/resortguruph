@@ -14,12 +14,14 @@
         <ol data-pk-toc></ol>
     </nav>
 
+    @accounts
     <div class="pk-card pk-card--ink">
         <p class="text-[.7rem] font-extrabold tracking-[.18em] uppercase text-sun-300">Free trip planner</p>
         <p class="pk-card__title mt-2">Turn this guide into a plan</p>
         <p class="mt-2 text-sm text-white/75 leading-relaxed">Pick the spots, food stops and stays you like and get a day-by-day plan you can share.</p>
         <a href="{{ route('dashboard.trips.create') }}" class="rg-btn rg-btn--coral w-full mt-4">Plan my trip <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
     </div>
+    @endaccounts
 
     <div class="pk-card">
         <p class="text-[.7rem] font-extrabold tracking-[.18em] uppercase text-slate-500">Share this guide</p>

@@ -32,7 +32,7 @@ return Application::configure(basePath: dirname(__DIR__))
         $middleware->trustProxies(at: '*');
         // Rewrite absolute dev-host links (http://resortguruph.test/...)
         // left in content to root-relative ones.
-        $middleware->web(append: [\App\Http\Middleware\RewriteLocalUrls::class]);
+        $middleware->web(append: [\App\Http\Middleware\RewriteLocalUrls::class, \App\Http\Middleware\NoIndexPrivatePages::class, \App\Http\Middleware\PhaseLinks::class]);
         // signed-out visitors of /admin go to the admin sign-in, everyone else to the member sign-in
         $middleware->redirectGuestsTo(fn (\Illuminate\Http\Request $request) => $request->is('admin', 'admin/*') ? route('admin.login') : route('login'));
         $middleware->alias(['rg.admin' => \App\Http\Middleware\EnsureActiveAdmin::class]);

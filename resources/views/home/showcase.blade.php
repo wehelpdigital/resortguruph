@@ -156,7 +156,7 @@
             <p class="sx-eyebrow text-coral-600">Plan in minutes</p>
             <h2 class="sx-h2">Your trip, sorted in three steps</h2>
             <ol class="mt-8 space-y-6">
-                @foreach([['Pick a place', 'Browse destinations by region, style or season and find the spots worth the trip.'], ['Read the local take', 'Real guides on getting there, what to eat, where to stay and what to skip.'], ['Save your plan', 'Build a free itinerary with Create Your Adventure and take it with you.']] as $n => [$h, $t])
+                @foreach([['Pick a place', 'Browse destinations by region, style or season and find the spots worth the trip.'], ['Read the local take', 'Real guides on getting there, what to eat, where to stay and what to skip.'], \App\Support\Phase::accountsOpen() ? ['Save your plan', 'Build a free itinerary with Create Your Adventure and take it with you.'] : ['Set your days', 'Use the travel times, maps and local tips in each guide to plan the days that suit you.']] as $n => [$h, $t])
                     <li class="flex gap-4">
                         <span class="sx-step">{{ $n + 1 }}</span>
                         <span><span class="block text-lg font-bold text-slate-900 font-display">{{ $h }}</span><span class="block mt-1 text-slate-600 leading-relaxed">{{ $t }}</span></span>
@@ -164,8 +164,12 @@
                 @endforeach
             </ol>
             <div class="mt-9 flex flex-wrap gap-3">
-                <a href="{{ route('create-your-adventure') }}" class="rg-btn rg-btn--coral rg-btn--lg">Create your free trip plan{!! $arrow !!}</a>
-                <a href="{{ route('destinations.index') }}" class="rg-btn rg-btn--outline rg-btn--lg">Browse destinations</a>
+                @accounts
+                    <a href="{{ route('create-your-adventure') }}" class="rg-btn rg-btn--coral rg-btn--lg">Create your free trip plan{!! $arrow !!}</a>
+                    <a href="{{ route('destinations.index') }}" class="rg-btn rg-btn--outline rg-btn--lg">Browse destinations</a>
+                @else
+                    <a href="{{ route('destinations.index') }}" class="rg-btn rg-btn--coral rg-btn--lg">Browse destinations{!! $arrow !!}</a>
+                @endaccounts
             </div>
         </div>
     </div>
@@ -290,8 +294,12 @@
                 <p class="mt-2 text-slate-600 leading-relaxed">Get in front of travelers who are already reading about your area. Listing is free, and verified partners earn our recommended badge.</p>
             </div>
             <div class="flex flex-wrap gap-3 shrink-0">
-                <a href="{{ route('become-a-partner') }}" class="rg-btn rg-btn--ocean rg-btn--lg">List your business free{!! $arrow !!}</a>
-                <a href="{{ route('partner-directory') }}" class="rg-btn rg-btn--outline rg-btn--lg">See partners</a>
+                @accounts
+                    <a href="{{ route('become-a-partner') }}" class="rg-btn rg-btn--ocean rg-btn--lg">List your business free{!! $arrow !!}</a>
+                    <a href="{{ route('partner-directory') }}" class="rg-btn rg-btn--outline rg-btn--lg">See partners</a>
+                @else
+                    <a href="{{ route('business.inquiry') }}" class="rg-btn rg-btn--ocean rg-btn--lg">List your business free{!! $arrow !!}</a>
+                @endaccounts
             </div>
         </div>
     </div>

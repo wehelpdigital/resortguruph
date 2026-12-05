@@ -63,7 +63,7 @@
         <p class="text-xs font-extrabold tracking-[.18em] uppercase text-amber-300">Free trip planner</p>
         <h2 class="mt-2 text-2xl font-extrabold">Plan your own Philippine trip</h2>
         <p class="mt-2 text-white/75 max-w-lg mx-auto">Save places from our town guides and let the planner sort them into days.</p>
-        <a href="{{ route('dashboard.trips.create') }}" class="rg-btn rg-btn--coral mt-5">Start planning</a>
+        @accounts<a href="{{ route('dashboard.trips.create') }}" class="rg-btn rg-btn--coral mt-5">Start planning</a>@endaccounts
         <button type="button" onclick="window.print()" class="rg-btn rg-btn--glass mt-5 ml-2">Print this plan</button>
     </div>
 </div>
