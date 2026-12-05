@@ -16,8 +16,10 @@ $batches = json_decode(file_get_contents(__DIR__ . '/batches.json'), true);
 $total = [];
 $provName = require __DIR__ . '/province_name.php';
 foreach ($batches as $b) $total[$provName($b['province'])] = ($total[$provName($b['province'])] ?? 0) + count($b['towns']);
+// the PSGC list still has one Maguindanao; the research files use the two provinces it was split into in 2022
+$listed = fn (string $p): string => preg_match('~^Maguindanao del (Norte|Sur)$~', $p) ? 'Maguindanao' : $p;
 $researched = [];
-foreach (glob(__DIR__ . '/data/*.json') as $f) foreach (json_decode(file_get_contents($f), true) ?: [] as $o) if (!empty($o['town'])) $researched[$provName($o['province'])][$o['town']] = true;
+foreach (glob(__DIR__ . '/data/*.json') as $f) foreach (json_decode(file_get_contents($f), true) ?: [] as $o) if (!empty($o['town'])) $researched[$listed($provName($o['province']))][$o['town']] = true;
 $pages = DB::table('rg_seo_pages as p')->join('rg_keywords as k', 'k.id', '=', 'p.keyword_id')->where('k.notes', 'town-research')->where('p.is_published', 1)->pluck('p.h1');
 $built = []; $prov = [];
 foreach ($pages as $h1) {
