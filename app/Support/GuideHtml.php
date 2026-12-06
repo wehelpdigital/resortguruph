@@ -463,6 +463,46 @@ class GuideHtml
      * Other places of the same area with a checked photo (tourist-spot library), as spot
      * cards: used where a list's own places have no photo. Each photo once per page.
      */
+    /** Kind words of a place name ("beach", "falls"...), plurals and synonyms folded. */
+    private const SPOT_TYPES = ['beach' => 'beach', 'beaches' => 'beach', 'island' => 'island', 'islands' => 'island', 'islet' => 'island',
+        'falls' => 'falls', 'waterfall' => 'falls', 'waterfalls' => 'falls', 'church' => 'church', 'cathedral' => 'church', 'parish' => 'church',
+        'basilica' => 'church', 'chapel' => 'church', 'lake' => 'lake', 'river' => 'river', 'cave' => 'cave', 'caves' => 'cave',
+        'mount' => 'mountain', 'mt' => 'mountain', 'mountain' => 'mountain', 'hill' => 'mountain', 'hills' => 'mountain', 'peak' => 'mountain',
+        'park' => 'park', 'plaza' => 'park', 'museum' => 'museum', 'museo' => 'museum', 'lighthouse' => 'lighthouse', 'spring' => 'spring',
+        'springs' => 'spring', 'bay' => 'bay', 'cove' => 'bay', 'reef' => 'reef', 'sandbar' => 'sandbar', 'lagoon' => 'lagoon',
+        'market' => 'market', 'ruins' => 'ruins', 'fort' => 'fort', 'garden' => 'garden', 'gardens' => 'garden', 'farm' => 'farm',
+        'farms' => 'farm', 'bridge' => 'bridge', 'dam' => 'dam', 'shrine' => 'shrine', 'resort' => 'resort'];
+    /** Words that do not tell two places apart. */
+    private const SPOT_FILLER = ['the', 'of', 'and', 'de', 'del', 'la', 'las', 'los', 'el', 'ng', 'sa', 'white', 'sand', 'black', 'fine',
+        'long', 'old', 'new', 'national', 'natural', 'sometimes', 'also', 'called', 'known', 'tourist', 'spot', 'area', 'site', 'view',
+        'viewpoint', 'deck', 'philippines'];
+
+    /** [distinctive words, kind words] of a normalised place name, the town's own words left out. */
+    private static function spotSig(string $key, string $townKey): array
+    {
+        $town = array_flip(explode(' ', $townKey));
+        $sig = []; $types = [];
+        foreach (explode(' ', $key) as $w) {
+            if ($w === '' || isset($town[$w])) continue;
+            if (isset(self::SPOT_TYPES[$w])) { $types[self::SPOT_TYPES[$w]] = true; continue; }
+            if (strlen($w) < 3 || in_array($w, self::SPOT_FILLER, true)) continue;
+            $sig[$w] = true;
+        }
+        return [array_keys($sig), array_keys($types)];
+    }
+
+    /**
+     * The same place under two names: one name's distinctive words inside the other's, and both names say
+     * the same kind of place ("Tambobong Beach" / "Tambobong White Sand Beach"). Names without a kind word
+     * never match ("Molo Church" stays apart from "Molo Mansion", "Salagdoong Beach" from "Salagdoong Forest").
+     */
+    private static function sameSpot(array $a, array $b): bool
+    {
+        [$sa, $ta] = $a; [$sb, $tb] = $b;
+        if (!$sa || !$sb || !$ta || !$tb || !array_intersect($ta, $tb)) return false;
+        return count(array_intersect($sa, $sb)) >= min(count($sa), count($sb));
+    }
+
     private static function areaSpots(string $place, array $haveKeys, int $limit): array
     {
         $pk = self::nameKey($place);
@@ -478,6 +518,7 @@ class GuideHtml
             }
         }
         $have = array_flip($haveKeys);
+        $sigs = array_map(fn ($k) => self::spotSig((string) $k, $pk), $haveKeys);
         $out = [];
         foreach ($all as $s) {
             $lk = self::nameKey((string) $s->location);
@@ -492,9 +533,13 @@ class GuideHtml
                 $hk = (string) $hk;
                 if (mb_strlen($hk) >= 8 && (str_contains(' ' . $k . ' ', ' ' . $hk . ' ') || str_contains(' ' . $hk . ' ', ' ' . $k . ' '))) continue 2;
             }
+            // "Tambobong White Sand Beach" when "Tambobong Beach" is already listed
+            $sig = self::spotSig($k, $pk);
+            foreach ($sigs as $o) if (self::sameSpot($sig, $o)) continue 2;
             $src = '/storage/' . ltrim((string) $s->path, '/');
             if (preg_match('~/rg-media/(destinations|food-locations)/~', $src) || !self::usable($src) || !self::claim($src)) continue;
             $have[$k] = true;
+            $sigs[] = $sig;
             $desc = trim(strip_tags((string) $s->description));
             $desc = $desc === '' ? '' : self::e(rtrim(ucfirst($desc), '.') . '.');
             $out[] = [
