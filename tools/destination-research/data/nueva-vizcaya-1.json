@@ -252,7 +252,8 @@
         "type": "heritage",
         "desc": "A colonial-era bridge in Barangay Rosario, still intact but overgrown. It has been out of use since a new bridge was built beside it.",
         "tip": "View it from the new bridge next to it rather than trying to walk across the old span.",
-        "photo_query": "Old Rosario Bridge Bagabag"
+        "photo_query": "Old Rosario Bridge Bagabag",
+        "commons_category": "Rosario Bridge - Bagabag, Nueva Vizcaya"
       }
     ],
     "foods": [
@@ -784,7 +785,8 @@
         "type": "church",
         "desc": "An 18th-century Baroque church in Barangay Dopaj, built around 1773 under Fr. Manuel Corripio, OP, who set up kilns beside it to fire bricks and make lime; the facade dates to 1776. The plastered facade has a triangular pediment with a cross relief and seven finials, and the unplastered four-level bell tower stands to its left. Inside, the pillars under the choir loft carry reliefs of cherubs, shells and flowers, and the original main altarpiece and pulpit remain.",
         "tip": "The courtyard has a centuries-old acacia tree, and the souvenir shop and museum sit beside the convent; visit outside mass times.",
-        "photo_query": "Dupax del Sur Church San Vicente Ferrer"
+        "photo_query": "Dupax del Sur Church San Vicente Ferrer",
+        "commons_category": "Saint Vincent Ferrer Parish Church (Dupax del Sur, Nueva Vizcaya)"
       },
       {
         "name": "Dampol Bridge",
@@ -858,7 +860,13 @@
         "answer": "The Panlingalingan Festival is held in April. Confirm the program with the municipal hall."
       }
     ],
-    "tags": ["Spanish-era churches", "National Cultural Treasure", "Heritage bridges", "Isinay heritage", "Museums"],
+    "tags": [
+      "Spanish-era churches",
+      "National Cultural Treasure",
+      "Heritage bridges",
+      "Isinay heritage",
+      "Museums"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Dupax_del_Sur",
       "https://en.wikipedia.org/wiki/San_Vicente_Ferrer_Church_(Dupax_del_Sur)",

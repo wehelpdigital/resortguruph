@@ -1,1030 +1,974 @@
 [
-    {
-        "psgc": "103513000",
-        "town": "Matungao",
-        "province": "Lanao del Norte",
-        "thin": true,
-        "lede": "Matungao is a small Maranao upland town in the hills behind Linamon and Iligan City, and its name is the Maranao word for cold. It has no developed sights; its interest lies in Maranao dance and in the town's long record of Muslims and Christians living side by side.",
-        "summary": [
-            "Matungao is inland from Iligan City and Linamon, on the national road that links Linamon with Balo-i.",
-            "It is the least populated town in Lanao del Norte, with about 16,400 people in 12 barangays.",
-            "The poblacion sits around 300 m above sea level, which fits a name that means cold.",
-            "Charter Day falls on June 20, and the yearly Kapagtota Festival is built around a Maranao courtship dance.",
-            "There are no resorts or visitor sites, so Iligan City is the practical base."
-        ],
-        "why": "Matungao is for travelers who want to see a Maranao hill town that promotes its own culture and interfaith ties. A high school troupe from the town placed second in the 2025 provincial Sagayan street dance competition in Tubod.",
-        "when": "Rain is heaviest from about May to October, so February to April is the easier window for the hill road. Charter Day on June 20 is when the town is busiest.",
-        "where_to_base": "Sleep in Iligan City, which has the widest choice of hotels in the province, and visit Matungao as a half-day trip.",
-        "who": "Culture-minded travelers staying in Iligan who are curious about the Maranao upland towns.",
-        "spots": [],
-        "foods": [
-            {
-                "name": "Palapa",
-                "desc": "The Maranao condiment of sakurab scallions, pounded ginger, chili and toasted coconut, kept in jars and served with meals across the Lanao towns."
-            }
-        ],
-        "festivals": [
-            {
-                "name": "Kapagtota Festival",
-                "when": "Yearly; dates are set by the municipality",
-                "desc": "Matungao's festival centered on a Maranao courtship dance, staged every year as part of the town's push to keep Maranao traditions alive."
-            },
-            {
-                "name": "Matungao Charter Day",
-                "when": "June 20",
-                "desc": "Marks the town's founding in 1949. The 2026 celebration, its 77th, included a fun run for harmony between Muslim and Christian residents, joined by town workers, youth, soldiers and police."
-            }
-        ],
-        "history": {
-            "heading": "Cut from Pantao Ragat in 1949",
-            "body": "Matungao became a separate municipal district on June 20, 1949, through Executive Order No. 230, which took its land from the municipal district of Pantao Ragat in the old undivided province of Lanao. Later, some of its barangays went into the new town of Poona Piagapo, created in 1976.\n\nThe town calls itself a place of peace between Muslims and Christians and a keeper of Maranao culture. Maranao, Cebuano and Binukid are all spoken here, and Charter Day events have been used to promote interreligious harmony.",
-            "source": "https://en.wikipedia.org/wiki/Matungao"
-        },
-        "getting_there": {
-            "intro": "Matungao is a short climb inland from Iligan City and Linamon. Laguindingan Airport is the nearest airport, about 1 to 1.5 hours from Iligan.",
-            "methods": [
-                {
-                    "icon": "plane",
-                    "title": "By plane to Laguindingan",
-                    "subtitle": "then about 1 to 1.5 hours to Iligan",
-                    "detail": "Buses and vans run from the airport area to Iligan City, where you arrange the ride up to Matungao."
-                },
-                {
-                    "icon": "car",
-                    "title": "By hired car or habal-habal from Iligan",
-                    "subtitle": "roughly 1 hour",
-                    "detail": "Head west to Linamon and take the Linamon-Matungao road inland to the poblacion."
-                }
-            ],
-            "footer": "Habal-habal is the usual way to reach the outlying barangays."
-        },
-        "local_tip": "Call the municipal hall before going if you hope to catch the Kapagtota Festival, since its dates change from year to year.",
-        "faq": [
-            {
-                "question": "What does Matungao mean?",
-                "answer": "It is the Maranao word for cold, a nod to the town's upland setting above Iligan and Linamon."
-            },
-            {
-                "question": "How do I get to Matungao from Iligan?",
-                "answer": "Hire a car or a habal-habal in Iligan and go by way of Linamon on the Linamon-Matungao road. Plan on roughly an hour each way."
-            },
-            {
-                "question": "Where should I stay?",
-                "answer": "Stay in Iligan City, which has many hotels and inns, and visit Matungao for half a day."
-            },
-            {
-                "question": "When is the Kapagtota Festival?",
-                "answer": "It is held every year, but the municipality sets the dates, so confirm with the municipal hall before planning around it."
-            }
-        ],
-        "tags": [
-            "Maranao culture",
-            "Upland town",
-            "Day trip from Iligan",
-            "Festivals"
-        ],
-        "sources": [
-            "https://en.wikipedia.org/wiki/Matungao",
-            "https://newsinfo.inquirer.net/?p=2249929",
-            "https://mindanews.com/top-stories/2025/07/lanao-norte-governor-wants-institutionalization-of-sagayan-festival/",
-            "https://ldr.senate.gov.ph/subject/linamon-matunggao-baloi-national-road-lanao-del-norte",
-            "https://en.wikipedia.org/wiki/Palapa_(condiment)"
-        ]
+  {
+    "psgc": "103513000",
+    "town": "Matungao",
+    "province": "Lanao del Norte",
+    "thin": true,
+    "lede": "Matungao is a small Maranao upland town in the hills behind Linamon and Iligan City, and its name is the Maranao word for cold. It has no developed sights; its interest lies in Maranao dance and in the town's long record of Muslims and Christians living side by side.",
+    "summary": [
+      "Matungao is inland from Iligan City and Linamon, on the national road that links Linamon with Balo-i.",
+      "It is the least populated town in Lanao del Norte, with about 16,400 people in 12 barangays.",
+      "The poblacion sits around 300 m above sea level, which fits a name that means cold.",
+      "Charter Day falls on June 20, and the yearly Kapagtota Festival is built around a Maranao courtship dance.",
+      "There are no resorts or visitor sites, so Iligan City is the practical base."
+    ],
+    "why": "Matungao is for travelers who want to see a Maranao hill town that promotes its own culture and interfaith ties. A high school troupe from the town placed second in the 2025 provincial Sagayan street dance competition in Tubod.",
+    "when": "Rain is heaviest from about May to October, so February to April is the easier window for the hill road. Charter Day on June 20 is when the town is busiest.",
+    "where_to_base": "Sleep in Iligan City, which has the widest choice of hotels in the province, and visit Matungao as a half-day trip.",
+    "who": "Culture-minded travelers staying in Iligan who are curious about the Maranao upland towns.",
+    "spots": [],
+    "foods": [
+      {
+        "name": "Palapa",
+        "desc": "The Maranao condiment of sakurab scallions, pounded ginger, chili and toasted coconut, kept in jars and served with meals across the Lanao towns."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Kapagtota Festival",
+        "when": "Yearly; dates are set by the municipality",
+        "desc": "Matungao's festival centered on a Maranao courtship dance, staged every year as part of the town's push to keep Maranao traditions alive."
+      },
+      {
+        "name": "Matungao Charter Day",
+        "when": "June 20",
+        "desc": "Marks the town's founding in 1949. The 2026 celebration, its 77th, included a fun run for harmony between Muslim and Christian residents, joined by town workers, youth, soldiers and police."
+      }
+    ],
+    "history": {
+      "heading": "Cut from Pantao Ragat in 1949",
+      "body": "Matungao became a separate municipal district on June 20, 1949, through Executive Order No. 230, which took its land from the municipal district of Pantao Ragat in the old undivided province of Lanao. Later, some of its barangays went into the new town of Poona Piagapo, created in 1976.\n\nThe town calls itself a place of peace between Muslims and Christians and a keeper of Maranao culture. Maranao, Cebuano and Binukid are all spoken here, and Charter Day events have been used to promote interreligious harmony.",
+      "source": "https://en.wikipedia.org/wiki/Matungao"
     },
-    {
-        "psgc": "103514000",
-        "town": "Munai",
-        "province": "Lanao del Norte",
-        "thin": true,
-        "lede": "Munai is a Maranao farming town high in the interior, reached by a road that climbs inland from Kauswagan on Iligan Bay. What it offers is simple: clear springs and a river that slips underground for a short stretch in Barangay Tambo.",
-        "summary": [
-            "The town proper is in Barangay Tambo, at around 800 m, in the uplands south of Kauswagan and Bacolod.",
-            "Most of the roughly 36,000 residents are Maranao farmers growing corn, rice and coconut.",
-            "Omnang Spring and the underground stretch of the Ledupa River are the natural sites on record, with no visitor facilities.",
-            "The army ran operations in the area in early 2024, so ask the municipal hall about current conditions before going.",
-            "Lodging is in Iligan City or the coastal towns."
-        ],
-        "why": "Go to see upland Maranao farm country and its spring-fed streams in the company of someone local. It is a side trip for the curious, not a sightseeing stop.",
-        "when": "Munai gets rain on most days of the year, so the drier stretch from about February to April gives the best footing on rural roads and trails.",
-        "where_to_base": "Stay in Iligan City and go up for the day by way of Kauswagan.",
-        "who": "Travelers comfortable with rural roads who want to see the Maranao interior with a local guide.",
-        "spots": [
-            {
-                "name": "Omnang Spring",
-                "type": "spring",
-                "desc": "A spring fed by five separate sources of clear water, counted among the town's untapped attractions. Expect a natural spring rather than a resort pool.",
-                "tip": "Ask at the municipal hall in Tambo for directions and for someone from the barangay to walk with you.",
-                "photo_query": "Omnang Spring Munai Lanao del Norte"
-            },
-            {
-                "name": "Ledupa River",
-                "type": "river",
-                "desc": "In the hills of Barangay Tambo, the Ledupa River flows underground for about 100 meters. It is a natural curiosity of the town, not a developed site.",
-                "tip": "Go with a local guide and only in dry weather, when the riverbanks are easier to walk.",
-                "photo_query": "Ledupa River Munai Lanao del Norte"
-            }
-        ],
-        "foods": [
-            {
-                "name": "Piaparan",
-                "desc": "Chicken or fish cooked in a coconut milk broth with turmeric and palapa, a staple of Maranao home cooking in the Lanao uplands."
-            }
-        ],
-        "festivals": [],
-        "history": {
-            "heading": "A town tied to the Lanao sultanates",
-            "body": "Before American rule, Munai was part of the State of Unayan, one of the groupings of the Lanao sultanates, and the town traces its name to the founding of the Four Federated Sultanates of Lanao, the Pat a Pangampong a Ranao.\n\nToday Munai has 26 barangays. Farming is the main livelihood, with corn, rice and coconut joined by abaca, bananas, livestock and falcata timber.",
-            "source": "https://en.wikipedia.org/wiki/Munai"
+    "getting_there": {
+      "intro": "Matungao is a short climb inland from Iligan City and Linamon. Laguindingan Airport is the nearest airport, about 1 to 1.5 hours from Iligan.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "By plane to Laguindingan",
+          "subtitle": "then about 1 to 1.5 hours to Iligan",
+          "detail": "Buses and vans run from the airport area to Iligan City, where you arrange the ride up to Matungao."
         },
-        "getting_there": {
-            "intro": "Munai is in the interior west of Iligan City, at the top of the Kauswagan-Munai road, which DPWH lists as a national road of about 12 km.",
-            "methods": [
-                {
-                    "icon": "bus",
-                    "title": "By bus from Iligan to Kauswagan",
-                    "subtitle": "about 30 to 45 minutes",
-                    "detail": "Westbound buses from Iligan run along the coastal highway through Linamon and Kauswagan."
-                },
-                {
-                    "icon": "car",
-                    "title": "By habal-habal or hired car up to Munai",
-                    "subtitle": "the Kauswagan-Munai road",
-                    "detail": "From Kauswagan the road climbs inland to the town proper in Tambo. Arrange the ride in Kauswagan or bring a hired vehicle from Iligan."
-                }
-            ],
-            "footer": "Check road and local conditions with the municipal hall before heading up."
-        },
-        "local_tip": "Dress modestly, since Munai is a mostly Muslim Maranao town, and ask before taking photos of people.",
-        "faq": [
-            {
-                "question": "Is Munai worth a visit?",
-                "answer": "Only if you are interested in rural Maranao life and simple natural sites such as Omnang Spring. The town has no developed attractions."
-            },
-            {
-                "question": "How do I get to Munai?",
-                "answer": "Take a westbound bus from Iligan to Kauswagan, then a habal-habal or hired car up the Kauswagan-Munai road."
-            },
-            {
-                "question": "Is it safe to visit Munai?",
-                "answer": "The army carried out operations in the area in early 2024. Check current conditions with the municipal hall or the provincial tourism office and go with a local contact."
-            }
-        ],
-        "tags": [
-            "Maranao culture",
-            "Springs",
-            "Upland farms",
-            "Off the beaten path"
-        ],
-        "sources": [
-            "https://en.wikipedia.org/wiki/Munai",
-            "https://dpwh.gov.ph/DPWH/sites/default/files/issuances/do_057_s2024.pdf",
-            "https://tribune.net.ph/2024/01/28/3-lanao-norte-towns-under-military-rein",
-            "https://tribune.net.ph/2025/01/31/palapa-on-the-table"
-        ]
+        {
+          "icon": "car",
+          "title": "By hired car or habal-habal from Iligan",
+          "subtitle": "roughly 1 hour",
+          "detail": "Head west to Linamon and take the Linamon-Matungao road inland to the poblacion."
+        }
+      ],
+      "footer": "Habal-habal is the usual way to reach the outlying barangays."
     },
-    {
-        "psgc": "103515000",
-        "town": "Nunungan",
-        "province": "Lanao del Norte",
-        "thin": false,
-        "lede": "Nunungan is the largest town in Lanao del Norte by land area, a cool Maranao valley in the south of the province that locals call the Little Baguio of Lanao del Norte. It holds Mount Inayawan, the province's highest peak, and Lake Nunungan, inside a natural park declared an ASEAN Heritage Park in 2023.",
-        "summary": [
-            "The poblacion sits in a valley at about 640 m, with temperatures of roughly 17 to 26 C.",
-            "Mount Inayawan Range Natural Park covers the forested range, three upland lakes and Dimayun Falls, with a visitor center, a campsite and an eco-trail.",
-            "A concreted national road runs from Sapad through Nunungan to Sultan Naga Dimaporo, finished in 2018.",
-            "Contact the municipal hall before going and ask for a local guide for the lake and the park.",
-            "The nearest inns are on the Panguil Bay coast, in Lala and Tubod."
-        ],
-        "why": "Nunungan has the largest remaining rainforest in Lanao del Norte, a high lake and the province's highest summit, all in a cool valley far from the coast. It suits travelers who want forest, birds and mountain air rather than beaches.",
-        "when": "Rain is heaviest from about May to July, so the drier months from about February to April are better for the roads and the mountain trail. Araw ng Nunungan, the founding anniversary, falls in mid-July.",
-        "where_to_base": "Base yourself in Tubod or Lala, which have inns, and drive in through Sapad. Ask the municipality about overnight stays in town or use of the park campsite.",
-        "who": "Hikers, birders and nature lovers who are fine with long drives and simple facilities.",
-        "spots": [
-            {
-                "name": "Lake Nunungan",
-                "type": "lake",
-                "desc": "The largest of the town's three lakes, at the foot of Mount Inayawan, with farmland and forest around it.",
-                "tip": "Leave the coast early so you have daylight for the drive back, and bring a light jacket for the upland chill.",
-                "photo_query": "Lake Nunungan Lanao del Norte"
-            },
-            {
-                "name": "Mount Inayawan Range Natural Park",
-                "type": "park",
-                "desc": "A natural park since 2007 and an ASEAN Heritage Park since 2023, protecting the largest remaining rainforest in the province and the watershed of the Kapatagan Valley. Its mossy, pine, dipterocarp and molave forests are home to the Philippine eagle, Philippine deer, Mindanao hornbill and Mindanao flying squirrel.",
-                "tip": "Register and get a guide through the municipality or the DENR park staff before walking any trail.",
-                "photo_query": "Mount Inayawan Range Natural Park"
-            },
-            {
-                "name": "Mount Inayawan",
-                "type": "mountain",
-                "desc": "The central peak of the range and the highest point in Lanao del Norte, at over 1,500 m. Organized climbs have drawn hikers from Luzon, the Visayas and Mindanao.",
-                "tip": "Climb only with a local guide and a permit arranged ahead through the municipality, and pack rain gear even in the dry months.",
-                "photo_query": "Mount Inayawan Nunungan"
-            },
-            {
-                "name": "Dimayun Falls",
-                "type": "waterfall",
-                "desc": "A waterfall inside the natural park, named with Lake Nunungan and the park's caves as its main ecotourism sites. Little has been published about the trail to it.",
-                "tip": "Ask your park guide whether the trail is passable before setting out, especially after rain.",
-                "photo_query": "Dimayun Falls Nunungan Lanao del Norte"
-            }
-        ],
-        "foods": [
-            {
-                "name": "Kuning",
-                "desc": "Turmeric rice, the yellow rice served with Maranao dishes such as piaparan in the Lanao towns."
-            }
-        ],
-        "festivals": [
-            {
-                "name": "Araw ng Nunungan",
-                "when": "Mid-July",
-                "desc": "The town's founding anniversary. The 2022 edition ran on July 16 and 17, and the 2023 celebration was marked by bringing electricity to 11 barangays."
-            }
-        ],
-        "history": {
-            "heading": "From a hard road to a heritage park",
-            "body": "Nunungan is one of the hinterland towns of Lanao del Norte, a Maranao valley bordering Lanao del Sur. Its first mayor, Ayaon Alando, was proclaimed when the municipality was created in the 1960s. As late as 2017, a news report described the road into the poblacion as so rough that cargo trucks were the only transport; the concreted circumferential road through Sapad has since changed that.\n\nMount Inayawan Range was proclaimed a natural park on July 30, 2007. After a nomination process that began in 2021, it was formally declared the 53rd ASEAN Heritage Park, and the 11th in the Philippines, on June 28, 2023, at Pantar Lake during the province's founding anniversary.",
-            "source": "https://mindanews.com/top-stories/2023/07/mt-inayawan-range-natural-park-declared-53rd-asean-heritage-park/"
-        },
-        "getting_there": {
-            "intro": "Nunungan is in the southern uplands, reached by road from the Panguil Bay coast through Kapatagan or Lala and then Sapad. The nearest airports are Laguindingan, by way of Iligan, and Ozamiz, by way of the Panguil Bay Bridge.",
-            "methods": [
-                {
-                    "icon": "car",
-                    "title": "By car through Sapad",
-                    "subtitle": "allow about 2 hours or more from Tubod",
-                    "detail": "The concreted national road runs from Sapad to Nunungan and on to Sultan Naga Dimaporo. A vehicle with good clearance helps on barangay roads near the lake."
-                },
-                {
-                    "icon": "bus",
-                    "title": "By bus to Kapatagan, then habal-habal",
-                    "subtitle": "about 1.5 to 2 hours from Iligan to Kapatagan",
-                    "detail": "Rural Transit buses run hourly from Iligan to Kapatagan. From there, arrange a habal-habal or hired vehicle up through Sapad."
-                }
-            ],
-            "footer": "Inside Nunungan, habal-habal is the practical way to reach the lake and the park entry points."
-        },
-        "local_tip": "Nights in the valley can drop to around 17 C, so pack long sleeves and a jacket along with rain gear.",
-        "faq": [
-            {
-                "question": "Why is Nunungan called the Little Baguio of Lanao del Norte?",
-                "answer": "Its valley sits at about 640 m and temperatures run from roughly 17 to 26 C, cool and humid like Baguio."
-            },
-            {
-                "question": "What is Mount Inayawan Range Natural Park?",
-                "answer": "A protected rainforest and watershed in Nunungan, proclaimed a natural park in 2007 and declared an ASEAN Heritage Park in 2023. It includes Lake Nunungan, Dimayun Falls and Mount Inayawan, the highest peak in the province."
-            },
-            {
-                "question": "How do I get to Nunungan?",
-                "answer": "Go from the Panguil Bay coast through Kapatagan or Lala and Sapad, on the concreted road toward Sultan Naga Dimaporo. Allow two hours or more from Tubod."
-            },
-            {
-                "question": "Can I climb Mount Inayawan?",
-                "answer": "Yes, with a local guide and a permit arranged through the municipality and park staff. Contact them well before your trip."
-            },
-            {
-                "question": "How many days do I need?",
-                "answer": "One full day covers the lake from Tubod or Lala. Add a night at the campsite or a second day if you want to hike in the park."
-            }
-        ],
-        "tags": [
-            "ASEAN Heritage Park",
-            "Mountain lake",
-            "Rainforest",
-            "Hiking",
-            "Cool climate"
-        ],
-        "sources": [
-            "https://en.wikipedia.org/wiki/Nunungan",
-            "https://en.wikipedia.org/wiki/Mount_Inayawan_Range_Natural_Park",
-            "https://mindanews.com/top-stories/2023/07/mt-inayawan-range-natural-park-declared-53rd-asean-heritage-park/",
-            "https://www.aseanbiodiversity.org/asean-heritage-parks/mt-inayawan-range-natural-park",
-            "https://www.sunstar.com.ph/more-articles/nunungan-lanao-town-in-the-process-of-change-",
-            "https://mirror.pia.gov.ph/news/2021/10/14/exec-invites-tourists-to-experience-tourism-in-nunungan-ldn",
-            "https://mirror.pia.gov.ph/features/2023/07/13/57th-araw-ng-nunungan-illuminating-progress-through-electrification",
-            "https://jerlyntravels.blogspot.com/2022/01/lake-nunungan.html"
-        ]
+    "local_tip": "Call the municipal hall before going if you hope to catch the Kapagtota Festival, since its dates change from year to year.",
+    "faq": [
+      {
+        "question": "What does Matungao mean?",
+        "answer": "It is the Maranao word for cold, a nod to the town's upland setting above Iligan and Linamon."
+      },
+      {
+        "question": "How do I get to Matungao from Iligan?",
+        "answer": "Hire a car or a habal-habal in Iligan and go by way of Linamon on the Linamon-Matungao road. Plan on roughly an hour each way."
+      },
+      {
+        "question": "Where should I stay?",
+        "answer": "Stay in Iligan City, which has many hotels and inns, and visit Matungao for half a day."
+      },
+      {
+        "question": "When is the Kapagtota Festival?",
+        "answer": "It is held every year, but the municipality sets the dates, so confirm with the municipal hall before planning around it."
+      }
+    ],
+    "tags": ["Maranao culture", "Upland town", "Day trip from Iligan", "Festivals"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matungao",
+      "https://newsinfo.inquirer.net/?p=2249929",
+      "https://mindanews.com/top-stories/2025/07/lanao-norte-governor-wants-institutionalization-of-sagayan-festival/",
+      "https://ldr.senate.gov.ph/subject/linamon-matunggao-baloi-national-road-lanao-del-norte",
+      "https://en.wikipedia.org/wiki/Palapa_(condiment)"
+    ]
+  },
+  {
+    "psgc": "103514000",
+    "town": "Munai",
+    "province": "Lanao del Norte",
+    "thin": true,
+    "lede": "Munai is a Maranao farming town high in the interior, reached by a road that climbs inland from Kauswagan on Iligan Bay. What it offers is simple: clear springs and a river that slips underground for a short stretch in Barangay Tambo.",
+    "summary": [
+      "The town proper is in Barangay Tambo, at around 800 m, in the uplands south of Kauswagan and Bacolod.",
+      "Most of the roughly 36,000 residents are Maranao farmers growing corn, rice and coconut.",
+      "Omnang Spring and the underground stretch of the Ledupa River are the natural sites on record, with no visitor facilities.",
+      "The army ran operations in the area in early 2024, so ask the municipal hall about current conditions before going.",
+      "Lodging is in Iligan City or the coastal towns."
+    ],
+    "why": "Go to see upland Maranao farm country and its spring-fed streams in the company of someone local. It is a side trip for the curious, not a sightseeing stop.",
+    "when": "Munai gets rain on most days of the year, so the drier stretch from about February to April gives the best footing on rural roads and trails.",
+    "where_to_base": "Stay in Iligan City and go up for the day by way of Kauswagan.",
+    "who": "Travelers comfortable with rural roads who want to see the Maranao interior with a local guide.",
+    "spots": [
+      {
+        "name": "Omnang Spring",
+        "type": "spring",
+        "desc": "A spring fed by five separate sources of clear water, counted among the town's untapped attractions. Expect a natural spring rather than a resort pool.",
+        "tip": "Ask at the municipal hall in Tambo for directions and for someone from the barangay to walk with you.",
+        "photo_query": "Omnang Spring Munai Lanao del Norte"
+      },
+      {
+        "name": "Ledupa River",
+        "type": "river",
+        "desc": "In the hills of Barangay Tambo, the Ledupa River flows underground for about 100 meters. It is a natural curiosity of the town, not a developed site.",
+        "tip": "Go with a local guide and only in dry weather, when the riverbanks are easier to walk.",
+        "photo_query": "Ledupa River Munai Lanao del Norte"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Piaparan",
+        "desc": "Chicken or fish cooked in a coconut milk broth with turmeric and palapa, a staple of Maranao home cooking in the Lanao uplands."
+      }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "A town tied to the Lanao sultanates",
+      "body": "Before American rule, Munai was part of the State of Unayan, one of the groupings of the Lanao sultanates, and the town traces its name to the founding of the Four Federated Sultanates of Lanao, the Pat a Pangampong a Ranao.\n\nToday Munai has 26 barangays. Farming is the main livelihood, with corn, rice and coconut joined by abaca, bananas, livestock and falcata timber.",
+      "source": "https://en.wikipedia.org/wiki/Munai"
     },
-    {
-        "psgc": "103516000",
-        "town": "Pantao Ragat",
-        "province": "Lanao del Norte",
-        "thin": true,
-        "lede": "Pantao Ragat is a Maranao upland town south of Iligan City on the Lanao del Sur border, and the mother town of both Matungao and Poona Piagapo. There are no developed sights; what draws attention here are its living sultanate traditions.",
-        "summary": [
-            "The town is inland, bordering Balo-i and Matungao to the north and the Lanao del Sur towns of Piagapo and Marantao to the south.",
-            "The poblacion sits at around 580 m, and the land rises to about 930 m.",
-            "Pantao Ragat has 20 barangays and about 32,500 people, most of them Muslim Maranao.",
-            "Its 50th founding anniversary in 2014 featured Maranao music and dance and the enthronement of a new sultan of Cabasagan.",
-            "The army ran operations in the area in early 2024; check current conditions with the municipal hall before going."
-        ],
-        "why": "Pantao Ragat is for travelers with a specific interest in Maranao society, its sultanates and its celebrations, ideally with a local contact. It is not a sightseeing destination.",
-        "when": "Rain is heaviest from about June to September, so the drier months early in the year are easier on the roads. Ask the municipal hall about anniversary dates if you want to see a celebration.",
-        "where_to_base": "Stay in Iligan City and treat Pantao Ragat as a day trip with a local guide or host.",
-        "who": "Researchers and culture-minded travelers with contacts in the Maranao towns.",
-        "spots": [],
-        "foods": [],
-        "festivals": [],
-        "history": {
-            "heading": "The mother town of the hills",
-            "body": "Pantao Ragat was already a municipal district of the old Lanao province when Matungao was carved out of it in 1949, and Poona Piagapo was later formed in 1976 from barangays of Pantao Ragat and Matungao. A 1918 census counted 2,294 people in the area; today it has about 32,500.\n\nThe town keeps close ties to the Maranao sultanates. Its 50th founding anniversary in 2014 showcased Maranao music and dance and was the occasion for enthroning a new sultan of Cabasagan, with sultanates from across Lanao in attendance.",
-            "source": "https://philstar.com/entertainment/2014/05/04/1319098/celebrating-old-and-new-pantao-ragat"
+    "getting_there": {
+      "intro": "Munai is in the interior west of Iligan City, at the top of the Kauswagan-Munai road, which DPWH lists as a national road of about 12 km.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Iligan to Kauswagan",
+          "subtitle": "about 30 to 45 minutes",
+          "detail": "Westbound buses from Iligan run along the coastal highway through Linamon and Kauswagan."
         },
-        "getting_there": {
-            "intro": "Pantao Ragat is in the interior south of Iligan City, behind Balo-i and Matungao. Laguindingan Airport is about 1 to 1.5 hours from Iligan.",
-            "methods": [
-                {
-                    "icon": "car",
-                    "title": "By hired car or habal-habal from Iligan",
-                    "subtitle": "about 1 hour or more",
-                    "detail": "Go with a driver who knows the upland roads by way of Balo-i or Matungao, and confirm the route before leaving Iligan."
-                }
-            ],
-            "footer": "Habal-habal is the usual way to reach the outlying barangays."
-        },
-        "local_tip": "A visit arranged through someone known in the community goes much more smoothly than arriving unannounced, so line up a local host first.",
-        "faq": [
-            {
-                "question": "Are there tourist spots in Pantao Ragat?",
-                "answer": "No developed tourist sites are listed. The town's interest for visitors is its Maranao culture and sultanate traditions."
-            },
-            {
-                "question": "How do I get to Pantao Ragat?",
-                "answer": "Hire a car or a habal-habal in Iligan City and go inland by way of Balo-i or Matungao, about an hour or more."
-            },
-            {
-                "question": "Is it safe to visit?",
-                "answer": "The army carried out operations in the area in early 2024. Check current conditions with the municipal hall and travel with a local contact."
-            }
-        ],
-        "tags": [
-            "Maranao culture",
-            "Sultanates",
-            "Upland town"
-        ],
-        "sources": [
-            "https://en.wikipedia.org/wiki/Pantao_Ragat",
-            "https://philstar.com/entertainment/2014/05/04/1319098/celebrating-old-and-new-pantao-ragat",
-            "https://tribune.net.ph/2024/01/28/3-lanao-norte-towns-under-military-rein"
-        ]
+        {
+          "icon": "car",
+          "title": "By habal-habal or hired car up to Munai",
+          "subtitle": "the Kauswagan-Munai road",
+          "detail": "From Kauswagan the road climbs inland to the town proper in Tambo. Arrange the ride in Kauswagan or bring a hired vehicle from Iligan."
+        }
+      ],
+      "footer": "Check road and local conditions with the municipal hall before heading up."
     },
-    {
-        "psgc": "103517000",
-        "town": "Poona Piagapo",
-        "province": "Lanao del Norte",
-        "thin": true,
-        "lede": "Poona Piagapo is a large, hilly Maranao town in the interior west of Iligan City, created in 1976 from barangays of Pantao Ragat and Matungao. It has no developed attractions and is best seen as part of the farming hill country behind the Iligan Bay coast.",
-        "summary": [
-            "The town covers about 260 sq km of hills between roughly 230 m and 980 m, behind Linamon, Kauswagan, Bacolod and Maigo.",
-            "It has 26 barangays and about 30,700 people, mostly Muslim Maranao.",
-            "Its Maranao name is Inged a Poona Piagapo.",
-            "The army ran operations in the uplands in early 2024; ask the municipal hall about current conditions.",
-            "Base in Iligan City."
-        ],
-        "why": "Only for travelers who want to see the Maranao farm country behind the Iligan Bay coast, ideally with a local host. Nothing here is set up for tourists.",
-        "when": "Expect rain in any month, about 3,000 mm a year, and plan for the drier early months when rural roads are in better shape.",
-        "where_to_base": "Stay in Iligan City and come for the day.",
-        "who": "Travelers with local contacts who are curious about upland Maranao life.",
-        "spots": [],
-        "foods": [],
-        "festivals": [],
-        "history": {
-            "heading": "Created by decree in 1976",
-            "body": "Poona Piagapo was created by Presidential Decree No. 916 on March 31, 1976, from barangays taken from Pantao Ragat and Matungao. The decree placed the seat of government at the barangay of Poona Piagapo, close to Barangay Lumbaka-Ingud.\n\nThe town is largely Maranao and Muslim, and Maranao, Cebuano and Binukid are all spoken. With about 30,700 people in 2024, it is one of the bigger interior towns by both area and population.",
-            "source": "https://en.wikipedia.org/wiki/Poona_Piagapo"
-        },
-        "getting_there": {
-            "intro": "Poona Piagapo lies in the hills south of the Iligan Bay coast, between Iligan City and Maigo.",
-            "methods": [
-                {
-                    "icon": "car",
-                    "title": "By hired car or habal-habal from Iligan",
-                    "subtitle": "about 1 to 1.5 hours",
-                    "detail": "Roads climb inland from the coastal towns west of Iligan; travel with a driver who knows the barangay routes."
-                }
-            ],
-            "footer": "Habal-habal is the way around the barangays."
-        },
-        "local_tip": "Arrange the trip through someone local and travel by daylight, since the barangay roads in the hills are far easier to follow with a guide.",
-        "faq": [
-            {
-                "question": "What is there to see in Poona Piagapo?",
-                "answer": "There are no developed tourist sites. The town is upland Maranao farm country, best visited with a local host."
-            },
-            {
-                "question": "How do I get there?",
-                "answer": "Hire a car or habal-habal in Iligan City; the trip inland takes about 1 to 1.5 hours."
-            },
-            {
-                "question": "Is it safe to visit?",
-                "answer": "The army ran operations in the area in early 2024. Check current conditions with the municipal hall before going and travel with a local contact."
-            }
-        ],
-        "tags": [
-            "Maranao culture",
-            "Upland town",
-            "Off the beaten path"
-        ],
-        "sources": [
-            "https://en.wikipedia.org/wiki/Poona_Piagapo",
-            "https://tribune.net.ph/2024/01/28/3-lanao-norte-towns-under-military-rein"
-        ]
+    "local_tip": "Dress modestly, since Munai is a mostly Muslim Maranao town, and ask before taking photos of people.",
+    "faq": [
+      {
+        "question": "Is Munai worth a visit?",
+        "answer": "Only if you are interested in rural Maranao life and simple natural sites such as Omnang Spring. The town has no developed attractions."
+      },
+      {
+        "question": "How do I get to Munai?",
+        "answer": "Take a westbound bus from Iligan to Kauswagan, then a habal-habal or hired car up the Kauswagan-Munai road."
+      },
+      {
+        "question": "Is it safe to visit Munai?",
+        "answer": "The army carried out operations in the area in early 2024. Check current conditions with the municipal hall or the provincial tourism office and go with a local contact."
+      }
+    ],
+    "tags": ["Maranao culture", "Springs", "Upland farms", "Off the beaten path"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Munai",
+      "https://dpwh.gov.ph/DPWH/sites/default/files/issuances/do_057_s2024.pdf",
+      "https://tribune.net.ph/2024/01/28/3-lanao-norte-towns-under-military-rein",
+      "https://tribune.net.ph/2025/01/31/palapa-on-the-table"
+    ]
+  },
+  {
+    "psgc": "103515000",
+    "town": "Nunungan",
+    "province": "Lanao del Norte",
+    "thin": false,
+    "lede": "Nunungan is the largest town in Lanao del Norte by land area, a cool Maranao valley in the south of the province that locals call the Little Baguio of Lanao del Norte. It holds Mount Inayawan, the province's highest peak, and Lake Nunungan, inside a natural park declared an ASEAN Heritage Park in 2023.",
+    "summary": [
+      "The poblacion sits in a valley at about 640 m, with temperatures of roughly 17 to 26 C.",
+      "Mount Inayawan Range Natural Park covers the forested range, three upland lakes and Dimayun Falls, with a visitor center, a campsite and an eco-trail.",
+      "A concreted national road runs from Sapad through Nunungan to Sultan Naga Dimaporo, finished in 2018.",
+      "Contact the municipal hall before going and ask for a local guide for the lake and the park.",
+      "The nearest inns are on the Panguil Bay coast, in Lala and Tubod."
+    ],
+    "why": "Nunungan has the largest remaining rainforest in Lanao del Norte, a high lake and the province's highest summit, all in a cool valley far from the coast. It suits travelers who want forest, birds and mountain air rather than beaches.",
+    "when": "Rain is heaviest from about May to July, so the drier months from about February to April are better for the roads and the mountain trail. Araw ng Nunungan, the founding anniversary, falls in mid-July.",
+    "where_to_base": "Base yourself in Tubod or Lala, which have inns, and drive in through Sapad. Ask the municipality about overnight stays in town or use of the park campsite.",
+    "who": "Hikers, birders and nature lovers who are fine with long drives and simple facilities.",
+    "spots": [
+      {
+        "name": "Lake Nunungan",
+        "type": "lake",
+        "desc": "The largest of the town's three lakes, at the foot of Mount Inayawan, with farmland and forest around it.",
+        "tip": "Leave the coast early so you have daylight for the drive back, and bring a light jacket for the upland chill.",
+        "photo_query": "Lake Nunungan Lanao del Norte"
+      },
+      {
+        "name": "Mount Inayawan Range Natural Park",
+        "type": "park",
+        "desc": "A natural park since 2007 and an ASEAN Heritage Park since 2023, protecting the largest remaining rainforest in the province and the watershed of the Kapatagan Valley. Its mossy, pine, dipterocarp and molave forests are home to the Philippine eagle, Philippine deer, Mindanao hornbill and Mindanao flying squirrel.",
+        "tip": "Register and get a guide through the municipality or the DENR park staff before walking any trail.",
+        "photo_query": "Mount Inayawan Range Natural Park"
+      },
+      {
+        "name": "Mount Inayawan",
+        "type": "mountain",
+        "desc": "The central peak of the range and the highest point in Lanao del Norte, at over 1,500 m. Organized climbs have drawn hikers from Luzon, the Visayas and Mindanao.",
+        "tip": "Climb only with a local guide and a permit arranged ahead through the municipality, and pack rain gear even in the dry months.",
+        "photo_query": "Mount Inayawan Nunungan"
+      },
+      {
+        "name": "Dimayun Falls",
+        "type": "waterfall",
+        "desc": "A waterfall inside the natural park, named with Lake Nunungan and the park's caves as its main ecotourism sites. Little has been published about the trail to it.",
+        "tip": "Ask your park guide whether the trail is passable before setting out, especially after rain.",
+        "photo_query": "Dimayun Falls Nunungan Lanao del Norte"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Kuning",
+        "desc": "Turmeric rice, the yellow rice served with Maranao dishes such as piaparan in the Lanao towns."
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Araw ng Nunungan",
+        "when": "Mid-July",
+        "desc": "The town's founding anniversary. The 2022 edition ran on July 16 and 17, and the 2023 celebration was marked by bringing electricity to 11 barangays."
+      }
+    ],
+    "history": {
+      "heading": "From a hard road to a heritage park",
+      "body": "Nunungan is one of the hinterland towns of Lanao del Norte, a Maranao valley bordering Lanao del Sur. Its first mayor, Ayaon Alando, was proclaimed when the municipality was created in the 1960s. As late as 2017, a news report described the road into the poblacion as so rough that cargo trucks were the only transport; the concreted circumferential road through Sapad has since changed that.\n\nMount Inayawan Range was proclaimed a natural park on July 30, 2007. After a nomination process that began in 2021, it was formally declared the 53rd ASEAN Heritage Park, and the 11th in the Philippines, on June 28, 2023, at Pantar Lake during the province's founding anniversary.",
+      "source": "https://mindanews.com/top-stories/2023/07/mt-inayawan-range-natural-park-declared-53rd-asean-heritage-park/"
     },
-    {
-        "psgc": "103518000",
-        "town": "Salvador",
-        "province": "Lanao del Norte",
-        "thin": true,
-        "lede": "Salvador is a quiet farming town on the low hills inland from Baroy and Lala, on the Panguil Bay side of the province. Created from Baroy in 1960, it has no tourist sites of its own but sits close to the bay towns and the Panguil Bay Bridge.",
-        "summary": [
-            "Salvador is landlocked, about 20 km from Tangub City in a straight line, bordering Baroy, Tubod, Lala, Sapad and Nunungan.",
-            "It has 25 barangays and about 34,000 people; Cebuano and Maranao are both spoken.",
-            "This side of the province is drier than the interior, with the least rain from about February to April.",
-            "Lala and Tubod, both close by, have inns and markets.",
-            "Neighboring Sapad is the road gateway to Nunungan's lake and natural park."
-        ],
-        "why": "Most travelers pass through Salvador rather than stop. Come if you want a look at the farm villages behind Panguil Bay on the way to the uplands of Sapad and Nunungan.",
-        "when": "February to April is the driest stretch; rain is heaviest from about June to October.",
-        "where_to_base": "Stay in Tubod or Lala, or in Ozamiz across the Panguil Bay Bridge, and pass through Salvador by day.",
-        "who": "Road trippers exploring the Panguil Bay side of Lanao del Norte.",
-        "spots": [],
-        "foods": [
-            {
-                "name": "Alimango (mud crab)",
-                "desc": "Mud crabs from the fishponds and mangroves of Panguil Bay are the pride of neighboring Lala, which piles cooked crabs into a free crab mountain for the public at its Alimango Festival every March.",
-                "where": "The markets of neighboring Lala"
-            }
-        ],
-        "festivals": [],
-        "history": {
-            "heading": "Carved out of Baroy",
-            "body": "Salvador was created from Baroy through Executive Order No. 370, signed by President Carlos P. Garcia on January 13, 1960. The resolution for the new town was sponsored by Salvador Lluch, then governor and the first governor of Lanao del Norte, whose first name the town shares.\n\nThe population has grown from about 8,900 in 1960 to about 34,000 in 2024, spread over 25 barangays with names such as Camp III, Curva-Miagao and Pansur. Its Maranao name is Inged a Salvador.",
-            "source": "https://en.wikipedia.org/wiki/Salvador,_Lanao_del_Norte"
+    "getting_there": {
+      "intro": "Nunungan is in the southern uplands, reached by road from the Panguil Bay coast through Kapatagan or Lala and then Sapad. The nearest airports are Laguindingan, by way of Iligan, and Ozamiz, by way of the Panguil Bay Bridge.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By car through Sapad",
+          "subtitle": "allow about 2 hours or more from Tubod",
+          "detail": "The concreted national road runs from Sapad to Nunungan and on to Sultan Naga Dimaporo. A vehicle with good clearance helps on barangay roads near the lake."
         },
-        "getting_there": {
-            "intro": "Salvador is inland from the coastal highway between Tubod and Kapatagan, a short ride from Baroy and Lala.",
-            "methods": [
-                {
-                    "icon": "bus",
-                    "title": "By bus from Iligan to Baroy or Lala",
-                    "subtitle": "about 1.5 to 2 hours",
-                    "detail": "Buses bound for Kapatagan and Pagadian follow the coastal highway through Tubod, Baroy and Lala. Get off at Baroy or Lala and take a tricycle or habal-habal inland."
-                },
-                {
-                    "icon": "car",
-                    "title": "By car from Ozamiz over the Panguil Bay Bridge",
-                    "subtitle": "about 45 minutes to 1 hour",
-                    "detail": "Drive to Tangub City, cross the bridge into Tubod, then follow the highway toward Baroy and turn inland."
-                }
-            ],
-            "footer": "Tricycles and habal-habal cover the barangays."
-        },
-        "local_tip": "Pair Salvador with the mangrove park in Barangay San Juan, Baroy, which has a sunset cafe and A-frame cottages on the bay.",
-        "faq": [
-            {
-                "question": "Are there tourist spots in Salvador?",
-                "answer": "No developed tourist sites are listed. The nearby bay towns of Baroy and Lala and the uplands of Sapad and Nunungan are where visitors go."
-            },
-            {
-                "question": "Where should I stay?",
-                "answer": "Tubod and Lala have inns, and Ozamiz across the Panguil Bay Bridge has more choice."
-            },
-            {
-                "question": "How do I get to Salvador?",
-                "answer": "Take a bus along the coastal highway to Baroy or Lala, then a tricycle or habal-habal inland. From Ozamiz, cross the Panguil Bay Bridge and drive through Tubod."
-            }
-        ],
-        "tags": [
-            "Panguil Bay side",
-            "Farm town",
-            "Road trip"
-        ],
-        "sources": [
-            "https://en.wikipedia.org/wiki/Salvador,_Lanao_del_Norte",
-            "https://www.philatlas.com/mindanao/r10/lanao-del-norte/salvador.html",
-            "https://www.sunstar.com.ph/more-articles/lanao-norte-showcases-alimango-festival",
-            "https://pia.gov.ph/news/2024/01/28/baroy-lgu-opens-baybay-sunset-cafe-a-houses-mangrove-park"
-        ]
+        {
+          "icon": "bus",
+          "title": "By bus to Kapatagan, then habal-habal",
+          "subtitle": "about 1.5 to 2 hours from Iligan to Kapatagan",
+          "detail": "Rural Transit buses run hourly from Iligan to Kapatagan. From there, arrange a habal-habal or hired vehicle up through Sapad."
+        }
+      ],
+      "footer": "Inside Nunungan, habal-habal is the practical way to reach the lake and the park entry points."
     },
-    {
-        "psgc": "103519000",
-        "town": "Sapad",
-        "province": "Lanao del Norte",
-        "thin": true,
-        "lede": "Sapad is a landlocked foothill town south of Kapatagan, where the road from the Panguil Bay coast starts climbing toward Nunungan and Mount Inayawan. Its own attraction is a hot and cold spring near Mount Karkum in Barangay Pili.",
-        "summary": [
-            "Sapad was part of Kapatagan until 1969 and now has 17 barangays and about 24,800 people.",
-            "It lies about 6 km south of Salvador and about 26 km from Tangub City in a straight line.",
-            "The concreted circumferential road runs from Sapad through Nunungan to Sultan Naga Dimaporo.",
-            "Sapad gets about 950 mm of rain a year, far less than the interior towns, with May and June the wettest months.",
-            "The nearest inns are in Lala and Tubod."
-        ],
-        "why": "Stop in Sapad for its spring, and use it as the jump-off for the upland road to Nunungan's lake and rainforest park.",
-        "when": "Go between about January and April; May and June bring the most rain.",
-        "where_to_base": "Sleep in Lala or Tubod and pass through Sapad on a day trip to Nunungan.",
-        "who": "Road trippers and hikers heading for Nunungan and Mount Inayawan.",
-        "spots": [
-            {
-                "name": "Pili Hot and Cold Spring",
-                "type": "spring",
-                "desc": "A spring near the foot of Mount Karkum in Barangay Pili, listed in provincial tourism directories for its mix of hot and cold water. The same listing notes the area's potential for geothermal energy.",
-                "tip": "Ask at the Pili barangay hall for directions and whether the spring is open to visitors, and expect basic facilities at most.",
-                "photo_query": "Pili spring Sapad Lanao del Norte"
-            }
-        ],
-        "foods": [],
-        "festivals": [],
-        "history": {
-            "heading": "Split from Kapatagan in 1969",
-            "body": "Sapad became a municipality on June 21, 1969, under Republic Act No. 5745, which separated it from Kapatagan and set the seat of government at the old barrio of Sapad. The law traced the new town's borders by natural landmarks, among them Balilisa, Karkum and Inayawan peaks and the Cabuyao, Pansilan and Maranding rivers.\n\nThe poblacion was formerly called Buriasan. Maranao, Cebuano and Binukid are among the languages heard in its 17 barangays.",
-            "source": "https://en.wikipedia.org/wiki/Sapad"
-        },
-        "getting_there": {
-            "intro": "Sapad is inland from the coastal highway at Kapatagan and Lala, on the Panguil Bay side of the province.",
-            "methods": [
-                {
-                    "icon": "bus",
-                    "title": "By bus from Iligan to Kapatagan",
-                    "subtitle": "about 1.5 to 2 hours",
-                    "detail": "Rural Transit runs hourly buses from Iligan to Kapatagan. Continue to Sapad by habal-habal or a hired vehicle."
-                },
-                {
-                    "icon": "car",
-                    "title": "By car from Ozamiz",
-                    "subtitle": "about 1 to 1.5 hours",
-                    "detail": "Cross the Panguil Bay Bridge to Tubod, follow the highway through Baroy and Lala, then head inland to Sapad."
-                }
-            ],
-            "footer": "Use habal-habal to reach Barangay Pili and the upland barangays."
-        },
-        "local_tip": "If you are continuing to Nunungan, leave Sapad early so you reach the lake with time to look around before heading back.",
-        "faq": [
-            {
-                "question": "What is there to see in Sapad?",
-                "answer": "The Pili Hot and Cold Spring near Mount Karkum is the one listed attraction. Most visitors pass through on the way to Nunungan."
-            },
-            {
-                "question": "How do I get to Sapad?",
-                "answer": "Take a Rural Transit bus from Iligan to Kapatagan, then a habal-habal inland. By car from Ozamiz, cross the Panguil Bay Bridge and go through Lala."
-            },
-            {
-                "question": "Is Sapad on the way to Nunungan?",
-                "answer": "Yes. The concreted circumferential road runs from Sapad up to Nunungan and on to Sultan Naga Dimaporo."
-            }
-        ],
-        "tags": [
-            "Hot spring",
-            "Gateway to Nunungan",
-            "Panguil Bay side"
-        ],
-        "sources": [
-            "https://en.wikipedia.org/wiki/Sapad",
-            "https://www.philatlas.com/mindanao/r10/lanao-del-norte/sapad.html",
-            "https://vigattintourism.com/tourism/destinations/113",
-            "https://en.wikipedia.org/wiki/Nunungan"
-        ]
+    "local_tip": "Nights in the valley can drop to around 17 C, so pack long sleeves and a jacket along with rain gear.",
+    "faq": [
+      {
+        "question": "Why is Nunungan called the Little Baguio of Lanao del Norte?",
+        "answer": "Its valley sits at about 640 m and temperatures run from roughly 17 to 26 C, cool and humid like Baguio."
+      },
+      {
+        "question": "What is Mount Inayawan Range Natural Park?",
+        "answer": "A protected rainforest and watershed in Nunungan, proclaimed a natural park in 2007 and declared an ASEAN Heritage Park in 2023. It includes Lake Nunungan, Dimayun Falls and Mount Inayawan, the highest peak in the province."
+      },
+      {
+        "question": "How do I get to Nunungan?",
+        "answer": "Go from the Panguil Bay coast through Kapatagan or Lala and Sapad, on the concreted road toward Sultan Naga Dimaporo. Allow two hours or more from Tubod."
+      },
+      {
+        "question": "Can I climb Mount Inayawan?",
+        "answer": "Yes, with a local guide and a permit arranged through the municipality and park staff. Contact them well before your trip."
+      },
+      {
+        "question": "How many days do I need?",
+        "answer": "One full day covers the lake from Tubod or Lala. Add a night at the campsite or a second day if you want to hike in the park."
+      }
+    ],
+    "tags": ["ASEAN Heritage Park", "Mountain lake", "Rainforest", "Hiking", "Cool climate"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nunungan",
+      "https://en.wikipedia.org/wiki/Mount_Inayawan_Range_Natural_Park",
+      "https://mindanews.com/top-stories/2023/07/mt-inayawan-range-natural-park-declared-53rd-asean-heritage-park/",
+      "https://www.aseanbiodiversity.org/asean-heritage-parks/mt-inayawan-range-natural-park",
+      "https://www.sunstar.com.ph/more-articles/nunungan-lanao-town-in-the-process-of-change-",
+      "https://mirror.pia.gov.ph/news/2021/10/14/exec-invites-tourists-to-experience-tourism-in-nunungan-ldn",
+      "https://mirror.pia.gov.ph/features/2023/07/13/57th-araw-ng-nunungan-illuminating-progress-through-electrification",
+      "https://jerlyntravels.blogspot.com/2022/01/lake-nunungan.html"
+    ]
+  },
+  {
+    "psgc": "103516000",
+    "town": "Pantao Ragat",
+    "province": "Lanao del Norte",
+    "thin": true,
+    "lede": "Pantao Ragat is a Maranao upland town south of Iligan City on the Lanao del Sur border, and the mother town of both Matungao and Poona Piagapo. There are no developed sights; what draws attention here are its living sultanate traditions.",
+    "summary": [
+      "The town is inland, bordering Balo-i and Matungao to the north and the Lanao del Sur towns of Piagapo and Marantao to the south.",
+      "The poblacion sits at around 580 m, and the land rises to about 930 m.",
+      "Pantao Ragat has 20 barangays and about 32,500 people, most of them Muslim Maranao.",
+      "Its 50th founding anniversary in 2014 featured Maranao music and dance and the enthronement of a new sultan of Cabasagan.",
+      "The army ran operations in the area in early 2024; check current conditions with the municipal hall before going."
+    ],
+    "why": "Pantao Ragat is for travelers with a specific interest in Maranao society, its sultanates and its celebrations, ideally with a local contact. It is not a sightseeing destination.",
+    "when": "Rain is heaviest from about June to September, so the drier months early in the year are easier on the roads. Ask the municipal hall about anniversary dates if you want to see a celebration.",
+    "where_to_base": "Stay in Iligan City and treat Pantao Ragat as a day trip with a local guide or host.",
+    "who": "Researchers and culture-minded travelers with contacts in the Maranao towns.",
+    "spots": [],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "The mother town of the hills",
+      "body": "Pantao Ragat was already a municipal district of the old Lanao province when Matungao was carved out of it in 1949, and Poona Piagapo was later formed in 1976 from barangays of Pantao Ragat and Matungao. A 1918 census counted 2,294 people in the area; today it has about 32,500.\n\nThe town keeps close ties to the Maranao sultanates. Its 50th founding anniversary in 2014 showcased Maranao music and dance and was the occasion for enthroning a new sultan of Cabasagan, with sultanates from across Lanao in attendance.",
+      "source": "https://philstar.com/entertainment/2014/05/04/1319098/celebrating-old-and-new-pantao-ragat"
     },
-    {
-        "psgc": "103520000",
-        "town": "Tagoloan",
-        "province": "Lanao del Norte",
-        "thin": true,
-        "lede": "Tagoloan is a small Maranao town in the hills just south of Iligan City, formed in 1969 from seven barrios of Balo-i. It has no developed tourist sites, and it is a different place from the better-known Tagoloan in Misamis Oriental.",
-        "summary": [
-            "Tagoloan borders Iligan City, Balo-i and Pantar, and Kapai in Lanao del Sur.",
-            "It has only seven barangays and about 16,200 people, mostly Muslim Maranao.",
-            "The land climbs from about 40 m to nearly 1,000 m.",
-            "It rains often, with June the wettest month and March the driest.",
-            "Do not confuse it with Tagoloan in Misamis Oriental or Tagoloan in Lanao del Sur."
-        ],
-        "why": "Tagoloan offers a short look at the Maranao hill country right behind Iligan, best with a local contact. There are no sights set up for tourists.",
-        "when": "March is usually the driest month and June the wettest, so the first months of the year are the easiest for the hill roads.",
-        "where_to_base": "Stay in Iligan City; Tagoloan is next door.",
-        "who": "Iligan-based travelers with local contacts who are curious about the nearby Maranao towns.",
-        "spots": [],
-        "foods": [
-            {
-                "name": "Dodol",
-                "desc": "A sticky, toffee-like sweet of coconut milk, panocha and rice flour, the signature pasalubong of Balo-i, the town Tagoloan was carved from.",
-                "where": "Balo-i, next door"
-            }
-        ],
-        "festivals": [],
-        "history": {
-            "heading": "Seven barrios of Balo-i",
-            "body": "Tagoloan became a municipality on June 21, 1969, under Republic Act No. 5822, which took seven barrios from Balo-i and made them a separate town. The law set the seat of government in the poblacion of Barrio Darimbang.\n\nThe town has stayed small, with seven barangays: Dalamas, Darimbang, Dimayon, Inagongan, Kiazar, Malimbato and Panalawan. Maranao is the main language, alongside Cebuano and Binukid.",
-            "source": "https://en.wikipedia.org/wiki/Tagoloan,_Lanao_del_Norte"
-        },
-        "getting_there": {
-            "intro": "Tagoloan is directly south of Iligan City, in the hills between the city and the Lanao del Sur border.",
-            "methods": [
-                {
-                    "icon": "car",
-                    "title": "By hired car or habal-habal from Iligan",
-                    "subtitle": "about 30 minutes to 1 hour",
-                    "detail": "Hire a driver in Iligan who knows the barangay roads into Tagoloan."
-                }
-            ],
-            "footer": "Habal-habal is the usual way between barangays."
-        },
-        "local_tip": "Type Tagoloan, Lanao del Norte in full when booking rides or checking maps, since Tagoloan in Misamis Oriental comes up first and lies on the far side of Cagayan de Oro.",
-        "faq": [
-            {
-                "question": "Is Tagoloan, Lanao del Norte the same as Tagoloan, Misamis Oriental?",
-                "answer": "No. This Tagoloan is a small Maranao town beside Iligan City; the Misamis Oriental town is east of Cagayan de Oro."
-            },
-            {
-                "question": "Are there tourist spots in Tagoloan?",
-                "answer": "No developed tourist sites are listed. Visitors usually stay in Iligan, where the falls and city sights are."
-            },
-            {
-                "question": "What can I bring home from this area?",
-                "answer": "Dodol from neighboring Balo-i, a coconut and rice flour sweet, is the classic pasalubong."
-            }
-        ],
-        "tags": [
-            "Maranao culture",
-            "Near Iligan",
-            "Upland town"
-        ],
-        "sources": [
-            "https://en.wikipedia.org/wiki/Tagoloan,_Lanao_del_Norte",
-            "https://www.ivanhenares.com/2010/08/lanao-del-norte-npc-nature-park-at.html"
-        ]
+    "getting_there": {
+      "intro": "Pantao Ragat is in the interior south of Iligan City, behind Balo-i and Matungao. Laguindingan Airport is about 1 to 1.5 hours from Iligan.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By hired car or habal-habal from Iligan",
+          "subtitle": "about 1 hour or more",
+          "detail": "Go with a driver who knows the upland roads by way of Balo-i or Matungao, and confirm the route before leaving Iligan."
+        }
+      ],
+      "footer": "Habal-habal is the usual way to reach the outlying barangays."
     },
-    {
-        "psgc": "103521000",
-        "town": "Tangcal",
-        "province": "Lanao del Norte",
-        "thin": true,
-        "lede": "Tangcal is a hilly Maranao farming town about 51 km southwest of Iligan City, inland from Kolambugan. It has rivers and upland barangays but no developed tourist sites, and a local story of resistance in Barangay Linao.",
-        "summary": [
-            "Tangcal was formed in 1956 from barrios of Kolambugan and later took in some barangays of Munai.",
-            "A road of about 12 km links Kolambugan on the coast with Tangcal.",
-            "The land rises from about 290 m to over 1,100 m, and its rivers include the Kendis, Linao, Banisilon and Lindongan.",
-            "Corn and coconut are the main crops, along with bananas, livestock and falcata timber.",
-            "Base in Tubod or Iligan City."
-        ],
-        "why": "Tangcal shows the farming interior of Lanao del Norte and a piece of Maranao resistance history in Barangay Linao. Go only with local help, since nothing is set up for tourists.",
-        "when": "Rain is heaviest from about May to July; the early months of the year are better for the upland road.",
-        "where_to_base": "Stay in Tubod, a short drive from Kolambugan, or in Iligan City.",
-        "who": "History-minded travelers and road trippers with a local contact.",
-        "spots": [],
-        "foods": [],
-        "festivals": [],
-        "history": {
-            "heading": "Datu Mayoma and the upland market",
-            "body": "Tangcal was created on June 16, 1956, when barrios then part of Kolambugan became the municipal district of Tangcal; some barangays of Munai were added later. Local elders tell of Datu Mayoma of Linao, who waited alone for American troops, performed a ritual before the fight and was shot as he struck at them.\n\nBefore martial law, a market in Tangcal brought upland Muslim traders together with lowland Christian traders, especially from Kolambugan, to exchange goods. The town also keeps its traditional titles, including the sultans of Tangcal Proper, Linao and Punud.",
-            "source": "https://en.wikipedia.org/wiki/Tangcal"
-        },
-        "getting_there": {
-            "intro": "Tangcal is inland from the Iligan Bay coast, reached by road from Kolambugan.",
-            "methods": [
-                {
-                    "icon": "bus",
-                    "title": "By bus from Iligan to Kolambugan",
-                    "subtitle": "about 1 to 1.5 hours",
-                    "detail": "Westbound buses toward Tubod run along the coastal highway through Kolambugan."
-                },
-                {
-                    "icon": "car",
-                    "title": "By habal-habal or car from Kolambugan",
-                    "subtitle": "about 12 km inland",
-                    "detail": "The Kolambugan-Tangcal road climbs to the poblacion. Arrange the ride in Kolambugan."
-                }
-            ],
-            "footer": "Habal-habal is the way to reach the river barangays."
-        },
-        "local_tip": "Ask in Kolambugan about the state of the road before heading up, especially in the wet months, and plan to be back on the coast before dark.",
-        "faq": [
-            {
-                "question": "How far is Tangcal from Iligan?",
-                "answer": "About 51 km southwest of Iligan City, reached by the coastal highway to Kolambugan and then a road of about 12 km inland."
-            },
-            {
-                "question": "Are there tourist spots in Tangcal?",
-                "answer": "No developed sites are listed. The town has rivers such as the Kendis and Linao and the history of Datu Mayoma in Barangay Linao."
-            },
-            {
-                "question": "Where should I stay?",
-                "answer": "Tubod, the provincial capital, is the nearest town with inns; Iligan City has the most choice."
-            }
-        ],
-        "tags": [
-            "Maranao history",
-            "Upland farms",
-            "Off the beaten path"
-        ],
-        "sources": [
-            "https://en.wikipedia.org/wiki/Tangcal",
-            "https://mirror.pia.gov.ph/press-releases/2022/07/28/pgldn-turns-over-provincial-roads",
-            "https://ldr.senate.gov.ph/subject/tubod-magsaysay-tangkal-kolambugan-national-road-lanao-del-norte"
-        ]
+    "local_tip": "A visit arranged through someone known in the community goes much more smoothly than arriving unannounced, so line up a local host first.",
+    "faq": [
+      {
+        "question": "Are there tourist spots in Pantao Ragat?",
+        "answer": "No developed tourist sites are listed. The town's interest for visitors is its Maranao culture and sultanate traditions."
+      },
+      {
+        "question": "How do I get to Pantao Ragat?",
+        "answer": "Hire a car or a habal-habal in Iligan City and go inland by way of Balo-i or Matungao, about an hour or more."
+      },
+      {
+        "question": "Is it safe to visit?",
+        "answer": "The army carried out operations in the area in early 2024. Check current conditions with the municipal hall and travel with a local contact."
+      }
+    ],
+    "tags": ["Maranao culture", "Sultanates", "Upland town"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pantao_Ragat",
+      "https://philstar.com/entertainment/2014/05/04/1319098/celebrating-old-and-new-pantao-ragat",
+      "https://tribune.net.ph/2024/01/28/3-lanao-norte-towns-under-military-rein"
+    ]
+  },
+  {
+    "psgc": "103517000",
+    "town": "Poona Piagapo",
+    "province": "Lanao del Norte",
+    "thin": true,
+    "lede": "Poona Piagapo is a large, hilly Maranao town in the interior west of Iligan City, created in 1976 from barangays of Pantao Ragat and Matungao. It has no developed attractions and is best seen as part of the farming hill country behind the Iligan Bay coast.",
+    "summary": [
+      "The town covers about 260 sq km of hills between roughly 230 m and 980 m, behind Linamon, Kauswagan, Bacolod and Maigo.",
+      "It has 26 barangays and about 30,700 people, mostly Muslim Maranao.",
+      "Its Maranao name is Inged a Poona Piagapo.",
+      "The army ran operations in the uplands in early 2024; ask the municipal hall about current conditions.",
+      "Base in Iligan City."
+    ],
+    "why": "Only for travelers who want to see the Maranao farm country behind the Iligan Bay coast, ideally with a local host. Nothing here is set up for tourists.",
+    "when": "Expect rain in any month, about 3,000 mm a year, and plan for the drier early months when rural roads are in better shape.",
+    "where_to_base": "Stay in Iligan City and come for the day.",
+    "who": "Travelers with local contacts who are curious about upland Maranao life.",
+    "spots": [],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "Created by decree in 1976",
+      "body": "Poona Piagapo was created by Presidential Decree No. 916 on March 31, 1976, from barangays taken from Pantao Ragat and Matungao. The decree placed the seat of government at the barangay of Poona Piagapo, close to Barangay Lumbaka-Ingud.\n\nThe town is largely Maranao and Muslim, and Maranao, Cebuano and Binukid are all spoken. With about 30,700 people in 2024, it is one of the bigger interior towns by both area and population.",
+      "source": "https://en.wikipedia.org/wiki/Poona_Piagapo"
     },
-    {
-        "psgc": "103522000",
-        "town": "Tubod",
-        "province": "Lanao del Norte",
-        "thin": false,
-        "lede": "Tubod is the capital of Lanao del Norte, a banana-growing town on the southeastern shore of Panguil Bay with the province's big sports complex and, since 2024, the Panguil Bay Bridge to Tangub City. It is the practical base for the Panguil Bay side of the province.",
-        "summary": [
-            "The Panguil Bay Bridge, opened in September 2024, cut the crossing to Tangub City in Misamis Occidental to about seven minutes.",
-            "The Mindanao Civic Center hosts motocross races, the Sagayan street dance in early July and national sports events.",
-            "The Sagingan Festival around October 17 celebrates the town's charter day and its dozens of banana varieties.",
-            "Tubod has a few hotels and inns in the poblacion; Iligan City is about 60 km to the northeast.",
-            "Rain falls in every month but totals are modest, and the town sits outside the typhoon belt."
-        ],
-        "why": "Tubod puts you on the Panguil Bay coast with the bridge to Misamis Occidental, the province's main sports complex and two of its biggest festivals. The mangrove park in Baroy, the crab fishponds of Lala and the road up to Nunungan are all within reach.",
-        "when": "February to April is the driest stretch. Plan around early July for the Sagayan Festival and the July 4 provincial anniversary, or October 17 for the Sagingan Festival.",
-        "where_to_base": "Stay at an inn in the poblacion or at the hotel inside the Mindanao Civic Center complex. Ozamiz City, across the bridge, has more choice.",
-        "who": "Road trippers, motocross and sports fans, and travelers crossing between Lanao del Norte and Misamis Occidental.",
-        "spots": [
-            {
-                "name": "Panguil Bay Bridge",
-                "type": "landmark",
-                "desc": "Mindanao's longest bridge, a sea crossing of a little over 3 km between Tubod and Tangub City, opened on September 27, 2024. It cut a trip that took up to 2.5 hours by ferry and queue to about seven minutes, and it gives long views over Panguil Bay.",
-                "tip": "Cross in the late afternoon for low light on the water, and keep photo stops to safe spots off the road at either end.",
-                "photo_query": "Panguil Bay Bridge Tubod"
-            },
-            {
-                "name": "Mindanao Civic Center",
-                "type": "landmark",
-                "desc": "The provincial sports complex, host of the 2003 Palarong Pambansa, with a FIFA-certified football field, an athletics oval, a gym, a swimming pool, a hotel and a hilltop motocross track. Its races earned Tubod the name Motocross Capital of the Philippines, and the Sagayan street dance competition is held in its stadium ahead of the July 4 anniversary.",
-                "tip": "Watch the provincial government's announcements for race weekends and festival schedules, when the complex is at its liveliest.",
-                "photo_query": "Mindanao Civic Center Tubod Lanao del Norte"
-            },
-            {
-                "name": "Lanao del Norte Provincial Capitol",
-                "type": "landmark",
-                "desc": "The seat of the provincial government, at the government center in Barangay Pigcarangan, where the capital moved from Iligan in the 1980s. Tourism listings also name a provincial picnic park on the capitol grounds.",
-                "tip": "Go on a weekday if you want to ask the provincial offices for current information on the upland towns.",
-                "photo_query": "Lanao del Norte Provincial Capitol Tubod"
-            },
-            {
-                "name": "Kalilangan Cold Spring",
-                "type": "spring",
-                "desc": "A cold spring in Barangay Kalilangan, about 12 km from the town center, listed among the province's natural attractions. Little has been published about its facilities.",
-                "tip": "Ask in the poblacion or at the Kalilangan barangay hall for directions and whether it is open to visitors.",
-                "photo_query": "Kalilangan Cold Spring Tubod Lanao del Norte"
-            },
-            {
-                "name": "Tubod spring at Sitio Baybay",
-                "type": "spring",
-                "desc": "The spring in Sitio Baybay, Barangay Poblacion, that gave the town its name; tubod is the Cebuano word for spring. Older residents say it has never gone dry, even in the longest dry season.",
-                "tip": "Ask in the poblacion to be pointed to it; it makes a short detour while you are in the town center.",
-                "photo_query": "Tubod spring Sitio Baybay Lanao del Norte"
-            }
-        ],
-        "foods": [
-            {
-                "name": "Bananas (saging)",
-                "desc": "Bananas are Tubod's main crop, and the town has counted 52 local varieties, the reason its October festival is named Sagingan.",
-                "where": "The town market and the Sagingan Festival trade fair"
-            }
-        ],
-        "festivals": [
-            {
-                "name": "Sagingan Festival",
-                "when": "Around October 17 (Charter Day)",
-                "desc": "Tubod's banana festival, first held in 1987 for the town's charter day, with street dancing, decorated caromata, an agro-industrial trade fair and a Ms. Sagingan pageant whose gowns are made mostly from banana materials."
-            },
-            {
-                "name": "Sagayan Festival",
-                "when": "Early July, ahead of the July 4 provincial founding anniversary",
-                "desc": "The provincial festival of the sagayan, the Maranao war dance drawn from the Darangen epic, with a street dancing competition among schools at the Mindanao Civic Center stadium."
-            }
-        ],
-        "history": {
-            "heading": "The spring town that became the capital",
-            "body": "Tubod became a municipality on October 17, 1946, when Republic Act No. 58 separated it from Kolambugan. It takes its name from the spring at Sitio Baybay in the poblacion, which residents say has never run dry.\n\nLanao del Norte was inaugurated in 1959 with Iligan as its capital. A 1977 decree named Tubod as the new seat, and in October 1984 the provincial government moved into its new center at Pigcarangan. In 2024 the Panguil Bay Bridge tied the town directly to Tangub City across the bay.",
-            "source": "https://en.wikipedia.org/wiki/Tubod,_Lanao_del_Norte"
-        },
-        "getting_there": {
-            "intro": "Tubod is on the coastal highway about 60 km southwest of Iligan City, straight across Panguil Bay from Tangub and Ozamiz.",
-            "methods": [
-                {
-                    "icon": "plane",
-                    "title": "By plane to Ozamiz or Laguindingan",
-                    "subtitle": "about 1 hour from Ozamiz; 2.5 to 3 hours from Laguindingan",
-                    "detail": "Ozamiz airport has flights from Manila and Cebu and is the closer one now that the bridge is open. From Laguindingan, ride to Iligan and continue southwest."
-                },
-                {
-                    "icon": "bus",
-                    "title": "By bus from Cagayan de Oro or Iligan",
-                    "subtitle": "about 1.5 hours from Iligan",
-                    "detail": "Super Five runs a Cagayan de Oro to Tubod route by way of Iligan, and buses for Kapatagan and Pagadian also pass through Tubod on the coastal highway."
-                },
-                {
-                    "icon": "car",
-                    "title": "By car over the Panguil Bay Bridge",
-                    "subtitle": "about 7 minutes across the bay",
-                    "detail": "From Ozamiz, drive to Tangub City and cross the bridge straight into Tubod."
-                }
-            ],
-            "footer": "Tricycles and habal-habal get you around town; buses and vans run along the highway to Baroy, Lala and Kapatagan."
-        },
-        "local_tip": "Book a room ahead for the July 4 anniversary, the Sagingan Festival or a race weekend, since Tubod has only a few inns.",
-        "faq": [
-            {
-                "question": "What is Tubod known for?",
-                "answer": "It is the capital of Lanao del Norte and home to the Mindanao Civic Center and its motocross track, the Sagingan banana festival and the Panguil Bay Bridge to Tangub City."
-            },
-            {
-                "question": "How long does it take to cross the Panguil Bay Bridge?",
-                "answer": "About seven minutes by car, compared with up to 2.5 hours for the old ferry route once waiting time was counted."
-            },
-            {
-                "question": "How far is Tubod from Iligan?",
-                "answer": "About 60 km, roughly 1.5 hours by bus on the coastal highway."
-            },
-            {
-                "question": "When is the Sagingan Festival?",
-                "answer": "Around October 17, Tubod's charter day, with events through the week."
-            },
-            {
-                "question": "Where can I stay in Tubod?",
-                "answer": "There are a few hotels and inns in the poblacion and a hotel at the Mindanao Civic Center. Ozamiz City across the bridge has more options."
-            }
-        ],
-        "tags": [
-            "Provincial capital",
-            "Panguil Bay Bridge",
-            "Motocross",
-            "Festivals",
-            "Bananas"
-        ],
-        "sources": [
-            "https://en.wikipedia.org/wiki/Tubod,_Lanao_del_Norte",
-            "https://en.wikipedia.org/wiki/Panguil_Bay_Bridge",
-            "https://mindanews.com/top-stories/2024/09/panguil-bay-bridge-mindanaos-longest-opens/",
-            "https://tpb.gov.ph/?p=4763",
-            "https://mindanews.com/top-stories/2025/07/lanao-norte-governor-wants-institutionalization-of-sagayan-festival/",
-            "https://philstar.com/sports/2009/10/31/518835/lanao-hosts-national-motocross-leg",
-            "https://tribune.net.ph/2026/08/02/fifa-certifies-sports-hub",
-            "https://en.wikipedia.org/wiki/Super_Five_Transport",
-            "https://vigattintourism.com/tourism/destinations/113"
-        ]
+    "getting_there": {
+      "intro": "Poona Piagapo lies in the hills south of the Iligan Bay coast, between Iligan City and Maigo.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By hired car or habal-habal from Iligan",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Roads climb inland from the coastal towns west of Iligan; travel with a driver who knows the barangay routes."
+        }
+      ],
+      "footer": "Habal-habal is the way around the barangays."
     },
-    {
-        "psgc": "103523000",
-        "town": "Pantar",
-        "province": "Lanao del Norte",
-        "thin": true,
-        "lede": "Pantar is a Maranao town on the Iligan-Marawi road, the last stop in Lanao del Norte before Saguiaran and Marawi City in Lanao del Sur. Formed from Balo-i in 1978, it is a place most travelers pass through on the climb to Lake Lanao.",
-        "summary": [
-            "Pantar lies on the Iligan-Marawi road (N77), between Balo-i and Saguiaran in Lanao del Sur.",
-            "The town climbs from about 360 m to over 1,000 m toward the Lake Lanao plateau.",
-            "It has 21 barangays and about 27,300 people, mostly Muslim Maranao, with a Catholic minority.",
-            "Pantar Bridge II opened on the national road in 2015, and a new two-lane road from Pantar to Marawi was largely complete by 2021.",
-            "There are no developed tourist sites; Iligan City is the base."
-        ],
-        "why": "Pantar is a waypoint on the road up to Marawi and Lake Lanao, and a glimpse of the Maranao highlands within an hour of Iligan.",
-        "when": "Rain is common all year, about 3,000 mm, so the drier first months of the year are best for travel in the highlands.",
-        "where_to_base": "Stay in Iligan City.",
-        "who": "Travelers on the Iligan-Marawi road who want to know the towns between the two cities.",
-        "spots": [],
-        "foods": [],
-        "festivals": [],
-        "history": {
-            "heading": "Carved from Balo-i on the road to Marawi",
-            "body": "Pantar was created on June 11, 1978, through Presidential Decree No. 1551, which separated it from Balo-i and set its seat of government in Barangay Pantar Poblacion.\n\nIts place on the national road between Iligan and Marawi has shaped the town. Pantar Bridge II, an 80-meter bridge on the Marawi-Iligan road, was inaugurated in September 2015 by the governors of both Lanao provinces, and a two-lane concrete road from Pantar to Marawi City, with the Lilod Guimba Bridge, was built around 2020 and 2021.",
-            "source": "https://en.wikipedia.org/wiki/Pantar,_Lanao_del_Norte"
-        },
-        "getting_there": {
-            "intro": "Pantar is on the Iligan-Marawi road south of Balo-i, within an hour of Iligan City.",
-            "methods": [
-                {
-                    "icon": "bus",
-                    "title": "By van from Iligan toward Marawi",
-                    "subtitle": "under an hour",
-                    "detail": "Marawi vans use Iligan's west terminal on Tomas Cabili and travel the national road through Balo-i and Pantar."
-                },
-                {
-                    "icon": "plane",
-                    "title": "By plane to Laguindingan",
-                    "subtitle": "then about 1 to 1.5 hours to Iligan",
-                    "detail": "Buses and vans run from the airport area to Iligan, where you switch to a Marawi-bound van."
-                }
-            ],
-            "footer": "Habal-habal is the way to reach barangays off the highway."
-        },
-        "local_tip": "Stop in Balo-i on the way up to buy dodol, the coconut and rice flour sweet the town is known for.",
-        "faq": [
-            {
-                "question": "Where is Pantar?",
-                "answer": "On the Iligan-Marawi road between Balo-i and Saguiaran, the last town in Lanao del Norte before Lanao del Sur."
-            },
-            {
-                "question": "Are there tourist spots in Pantar?",
-                "answer": "No developed tourist sites are listed. Most travelers pass through on the way to Marawi and Lake Lanao."
-            },
-            {
-                "question": "How do I get to Pantar from Iligan?",
-                "answer": "Take a Marawi-bound van from Iligan's west terminal on Tomas Cabili; Pantar is under an hour away."
-            }
-        ],
-        "tags": [
-            "Iligan-Marawi road",
-            "Maranao culture",
-            "Gateway to Lake Lanao"
-        ],
-        "sources": [
-            "https://en.wikipedia.org/wiki/Pantar,_Lanao_del_Norte",
-            "https://en.wikipedia.org/wiki/Iligan%E2%80%93Marawi_Road",
-            "https://lanaodelsurinfocus.blogspot.com/2015/09/pantar-bridge-ii-seen-to-ease-transport.html",
-            "https://www.dpwh.gov.ph/DPWH/news/20842",
-            "https://en.wikivoyage.org/wiki/Iligan"
-        ]
+    "local_tip": "Arrange the trip through someone local and travel by daylight, since the barangay roads in the hills are far easier to follow with a guide.",
+    "faq": [
+      {
+        "question": "What is there to see in Poona Piagapo?",
+        "answer": "There are no developed tourist sites. The town is upland Maranao farm country, best visited with a local host."
+      },
+      {
+        "question": "How do I get there?",
+        "answer": "Hire a car or habal-habal in Iligan City; the trip inland takes about 1 to 1.5 hours."
+      },
+      {
+        "question": "Is it safe to visit?",
+        "answer": "The army ran operations in the area in early 2024. Check current conditions with the municipal hall before going and travel with a local contact."
+      }
+    ],
+    "tags": ["Maranao culture", "Upland town", "Off the beaten path"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Poona_Piagapo",
+      "https://tribune.net.ph/2024/01/28/3-lanao-norte-towns-under-military-rein"
+    ]
+  },
+  {
+    "psgc": "103518000",
+    "town": "Salvador",
+    "province": "Lanao del Norte",
+    "thin": true,
+    "lede": "Salvador is a quiet farming town on the low hills inland from Baroy and Lala, on the Panguil Bay side of the province. Created from Baroy in 1960, it has no tourist sites of its own but sits close to the bay towns and the Panguil Bay Bridge.",
+    "summary": [
+      "Salvador is landlocked, about 20 km from Tangub City in a straight line, bordering Baroy, Tubod, Lala, Sapad and Nunungan.",
+      "It has 25 barangays and about 34,000 people; Cebuano and Maranao are both spoken.",
+      "This side of the province is drier than the interior, with the least rain from about February to April.",
+      "Lala and Tubod, both close by, have inns and markets.",
+      "Neighboring Sapad is the road gateway to Nunungan's lake and natural park."
+    ],
+    "why": "Most travelers pass through Salvador rather than stop. Come if you want a look at the farm villages behind Panguil Bay on the way to the uplands of Sapad and Nunungan.",
+    "when": "February to April is the driest stretch; rain is heaviest from about June to October.",
+    "where_to_base": "Stay in Tubod or Lala, or in Ozamiz across the Panguil Bay Bridge, and pass through Salvador by day.",
+    "who": "Road trippers exploring the Panguil Bay side of Lanao del Norte.",
+    "spots": [],
+    "foods": [
+      {
+        "name": "Alimango (mud crab)",
+        "desc": "Mud crabs from the fishponds and mangroves of Panguil Bay are the pride of neighboring Lala, which piles cooked crabs into a free crab mountain for the public at its Alimango Festival every March.",
+        "where": "The markets of neighboring Lala"
+      }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "Carved out of Baroy",
+      "body": "Salvador was created from Baroy through Executive Order No. 370, signed by President Carlos P. Garcia on January 13, 1960. The resolution for the new town was sponsored by Salvador Lluch, then governor and the first governor of Lanao del Norte, whose first name the town shares.\n\nThe population has grown from about 8,900 in 1960 to about 34,000 in 2024, spread over 25 barangays with names such as Camp III, Curva-Miagao and Pansur. Its Maranao name is Inged a Salvador.",
+      "source": "https://en.wikipedia.org/wiki/Salvador,_Lanao_del_Norte"
     },
-    {
-        "type": "province",
-        "province": "Lanao del Norte",
-        "lede": "Lanao del Norte runs from the waterfalls of Iligan City along the Iligan Bay and Panguil Bay coasts to the cool Maranao uplands of the interior, with Tubod as its capital. Most trips start in Iligan for Maria Cristina and Tinago falls, then follow the coastal highway west to Kolambugan, Tubod and the Panguil Bay Bridge.",
-        "summary": [
-            "Iligan City, governed on its own but the province's gateway, is about 1 to 1.5 hours from Laguindingan Airport and about 2 hours by bus from Cagayan de Oro.",
-            "Maria Cristina Falls and Tinago Falls are the classic sights; Tinago, in Linamon, is reached by a winding stair of about 500 steps.",
-            "The coastal highway runs west through Linamon, Kauswagan, Bacolod, Maigo and Kolambugan to Tubod, then along Panguil Bay through Baroy (mangrove park), Lala (crabs) and Kapatagan (Cathedral Falls).",
-            "The Panguil Bay Bridge, opened in 2024, links Tubod with Tangub City in about seven minutes and has taken most traffic off the old Mukas-Ozamiz ferry.",
-            "The interior towns, from Matungao and Munai to Tangcal and Nunungan, are Maranao farm country with few visitor facilities; Nunungan's lake and Mount Inayawan Range Natural Park are the main reason to go up."
-        ],
-        "why": "The province pairs big waterfalls near Iligan with the quiet Panguil Bay coast and a strong Maranao culture in the uplands. Buses run the coastal highway all day, so the lowland side is easy to do on your own.",
-        "when": "February to April is the driest and easiest time, especially for upland roads; the interior gets heavier rain from about May to October. Festivals to plan around are Lala's Alimango Festival on March 22, Araw ng Lanao del Norte and the Sagayan Festival on July 4, Iligan's Diyandi Festival in late September and Tubod's Sagingan Festival on October 17.",
-        "where_to_base": "Iligan City has the most hotels and both bus terminals, and covers the falls and the near-coast towns. For the Panguil Bay side and the road to Nunungan, sleep in Tubod or Lala, or in Ozamiz across the bridge.",
-        "who": "Waterfall chasers, road trippers, festival-goers and travelers interested in Maranao culture.",
-        "history": {
-            "heading": "From undivided Lanao to two provinces",
-            "body": "The Maranao lived around Lake Lanao and the surrounding uplands long before the Spanish arrived, and their language, customs and dress still mark the southern towns of the province. In 1959 the old province of Lanao was divided in two, and Lanao del Norte was inaugurated on July 4 that year with Iligan as its capital.\n\nA 1977 decree moved the capital to Tubod, and the provincial government settled into its new center at Pigcarangan in 1984. Iligan, now a highly urbanized city governed on its own, remains the largest city and the industrial center, powered by the Agus River hydroelectric plants. The province is roughly half Catholic and half Muslim, with Catholics concentrated on the coast and the mountainous south largely Muslim.",
-            "source": "https://en.wikipedia.org/wiki/Lanao_del_Norte"
+    "getting_there": {
+      "intro": "Salvador is inland from the coastal highway between Tubod and Kapatagan, a short ride from Baroy and Lala.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Iligan to Baroy or Lala",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Buses bound for Kapatagan and Pagadian follow the coastal highway through Tubod, Baroy and Lala. Get off at Baroy or Lala and take a tricycle or habal-habal inland."
         },
-        "getting_there": {
-            "intro": "Laguindingan Airport in Misamis Oriental is the main gateway, about 56 km from Iligan. Ozamiz airport across Panguil Bay is closer to Tubod and the southern towns now that the bridge is open.",
-            "methods": [
-                {
-                    "icon": "plane",
-                    "title": "By plane to Laguindingan",
-                    "subtitle": "about 1 to 1.5 hours to Iligan",
-                    "detail": "Flights come from Manila and Cebu. Super Five and Rural Transit buses run between the airport area and Iligan."
-                },
-                {
-                    "icon": "plane",
-                    "title": "By plane to Ozamiz",
-                    "subtitle": "about 1 hour to Tubod over the bridge",
-                    "detail": "Ozamiz has flights from Manila and Cebu. Ride to Tangub City and cross the Panguil Bay Bridge into Tubod."
-                },
-                {
-                    "icon": "bus",
-                    "title": "By bus from Cagayan de Oro",
-                    "subtitle": "about 2 hours to Iligan",
-                    "detail": "Super Five and Rural Transit buses run often from Cagayan de Oro to Iligan, and Super Five continues to Tubod. Rural Transit also runs hourly from Iligan to Kapatagan."
-                }
-            ],
-            "footer": "Buses and vans follow the coastal highway, jeepneys and taxis serve Iligan, and habal-habal is the way into the upland towns. Vans to Marawi leave Iligan's west terminal on Tomas Cabili."
+        {
+          "icon": "car",
+          "title": "By car from Ozamiz over the Panguil Bay Bridge",
+          "subtitle": "about 45 minutes to 1 hour",
+          "detail": "Drive to Tangub City, cross the bridge into Tubod, then follow the highway toward Baroy and turn inland."
+        }
+      ],
+      "footer": "Tricycles and habal-habal cover the barangays."
+    },
+    "local_tip": "Pair Salvador with the mangrove park in Barangay San Juan, Baroy, which has a sunset cafe and A-frame cottages on the bay.",
+    "faq": [
+      {
+        "question": "Are there tourist spots in Salvador?",
+        "answer": "No developed tourist sites are listed. The nearby bay towns of Baroy and Lala and the uplands of Sapad and Nunungan are where visitors go."
+      },
+      {
+        "question": "Where should I stay?",
+        "answer": "Tubod and Lala have inns, and Ozamiz across the Panguil Bay Bridge has more choice."
+      },
+      {
+        "question": "How do I get to Salvador?",
+        "answer": "Take a bus along the coastal highway to Baroy or Lala, then a tricycle or habal-habal inland. From Ozamiz, cross the Panguil Bay Bridge and drive through Tubod."
+      }
+    ],
+    "tags": ["Panguil Bay side", "Farm town", "Road trip"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Salvador,_Lanao_del_Norte",
+      "https://www.philatlas.com/mindanao/r10/lanao-del-norte/salvador.html",
+      "https://www.sunstar.com.ph/more-articles/lanao-norte-showcases-alimango-festival",
+      "https://pia.gov.ph/news/2024/01/28/baroy-lgu-opens-baybay-sunset-cafe-a-houses-mangrove-park"
+    ]
+  },
+  {
+    "psgc": "103519000",
+    "town": "Sapad",
+    "province": "Lanao del Norte",
+    "thin": true,
+    "lede": "Sapad is a landlocked foothill town south of Kapatagan, where the road from the Panguil Bay coast starts climbing toward Nunungan and Mount Inayawan. Its own attraction is a hot and cold spring near Mount Karkum in Barangay Pili.",
+    "summary": [
+      "Sapad was part of Kapatagan until 1969 and now has 17 barangays and about 24,800 people.",
+      "It lies about 6 km south of Salvador and about 26 km from Tangub City in a straight line.",
+      "The concreted circumferential road runs from Sapad through Nunungan to Sultan Naga Dimaporo.",
+      "Sapad gets about 950 mm of rain a year, far less than the interior towns, with May and June the wettest months.",
+      "The nearest inns are in Lala and Tubod."
+    ],
+    "why": "Stop in Sapad for its spring, and use it as the jump-off for the upland road to Nunungan's lake and rainforest park.",
+    "when": "Go between about January and April; May and June bring the most rain.",
+    "where_to_base": "Sleep in Lala or Tubod and pass through Sapad on a day trip to Nunungan.",
+    "who": "Road trippers and hikers heading for Nunungan and Mount Inayawan.",
+    "spots": [
+      {
+        "name": "Pili Hot and Cold Spring",
+        "type": "spring",
+        "desc": "A spring near the foot of Mount Karkum in Barangay Pili, listed in provincial tourism directories for its mix of hot and cold water. The same listing notes the area's potential for geothermal energy.",
+        "tip": "Ask at the Pili barangay hall for directions and whether the spring is open to visitors, and expect basic facilities at most.",
+        "photo_query": "Pili spring Sapad Lanao del Norte"
+      }
+    ],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "Split from Kapatagan in 1969",
+      "body": "Sapad became a municipality on June 21, 1969, under Republic Act No. 5745, which separated it from Kapatagan and set the seat of government at the old barrio of Sapad. The law traced the new town's borders by natural landmarks, among them Balilisa, Karkum and Inayawan peaks and the Cabuyao, Pansilan and Maranding rivers.\n\nThe poblacion was formerly called Buriasan. Maranao, Cebuano and Binukid are among the languages heard in its 17 barangays.",
+      "source": "https://en.wikipedia.org/wiki/Sapad"
+    },
+    "getting_there": {
+      "intro": "Sapad is inland from the coastal highway at Kapatagan and Lala, on the Panguil Bay side of the province.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Iligan to Kapatagan",
+          "subtitle": "about 1.5 to 2 hours",
+          "detail": "Rural Transit runs hourly buses from Iligan to Kapatagan. Continue to Sapad by habal-habal or a hired vehicle."
         },
-        "local_tip": "Check with the Iligan City tourism office that the Maria Cristina Falls viewing area is open before you go, since public viewing has been paused at times after landslides on the access road.",
-        "faq": [
-            {
-                "question": "How many days do I need for Lanao del Norte?",
-                "answer": "Two days cover Iligan's falls and city sights. Add one or two days for the coastal drive to Kolambugan, Tubod, Baroy and Lala and a crossing of the Panguil Bay Bridge, and another full day to go up to Nunungan."
-            },
-            {
-                "question": "Where should I base myself in Lanao del Norte?",
-                "answer": "Iligan City for the falls and the towns near it; Tubod or Lala for the Panguil Bay side and the road to Nunungan. Ozamiz across the bridge also works for the southern towns."
-            },
-            {
-                "question": "Is Iligan part of Lanao del Norte?",
-                "answer": "Iligan is a highly urbanized city governed on its own, but it lies within the province and is its main gateway and largest city. The provincial capital is Tubod."
-            },
-            {
-                "question": "When is the best time to visit Lanao del Norte?",
-                "answer": "February to April, the driest months, are the easiest for both the falls and the upland roads. July 4 and October 17 bring the Sagayan and Sagingan festivals."
-            },
-            {
-                "question": "Is it safe to visit the upland towns?",
-                "answer": "Iligan and the coastal towns see regular travelers. For interior towns such as Munai, Pantao Ragat and Poona Piagapo, which saw military operations in early 2024, check current conditions with the municipal hall or provincial tourism office and go with a local contact."
-            }
-        ],
-        "tags": [
-            "Waterfalls",
-            "Panguil Bay",
-            "Maranao culture",
-            "Road trip",
-            "Festivals",
-            "ASEAN Heritage Park"
-        ],
-        "sources": [
-            "https://en.wikipedia.org/wiki/Lanao_del_Norte",
-            "https://en.wikivoyage.org/wiki/Iligan",
-            "https://en.wikipedia.org/wiki/Tinago_Falls",
-            "https://mindanews.com/top-stories/2024/09/panguil-bay-bridge-mindanaos-longest-opens/",
-            "https://www.gmanetwork.com/regionaltv/news/105546/some-lost-income-after-panguil-bay-bridge-opening/story/",
-            "https://www.sunstar.com.ph/more-articles/lanao-norte-showcases-alimango-festival",
-            "https://mindanews.com/top-stories/2025/07/lanao-norte-governor-wants-institutionalization-of-sagayan-festival/",
-            "https://pia.gov.ph/news/2024/01/28/baroy-lgu-opens-baybay-sunset-cafe-a-houses-mangrove-park",
-            "https://newsinfo.inquirer.net/1819313/public-viewing-of-maria-cristina-falls-halted-amid-safety-issues",
-            "https://jerlyntravels.blogspot.com/2022/01/lake-nunungan.html",
-            "https://tribune.net.ph/2024/01/28/3-lanao-norte-towns-under-military-rein",
-            "https://en.wikipedia.org/wiki/Super_Five_Transport"
-        ]
-    }
+        {
+          "icon": "car",
+          "title": "By car from Ozamiz",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Cross the Panguil Bay Bridge to Tubod, follow the highway through Baroy and Lala, then head inland to Sapad."
+        }
+      ],
+      "footer": "Use habal-habal to reach Barangay Pili and the upland barangays."
+    },
+    "local_tip": "If you are continuing to Nunungan, leave Sapad early so you reach the lake with time to look around before heading back.",
+    "faq": [
+      {
+        "question": "What is there to see in Sapad?",
+        "answer": "The Pili Hot and Cold Spring near Mount Karkum is the one listed attraction. Most visitors pass through on the way to Nunungan."
+      },
+      {
+        "question": "How do I get to Sapad?",
+        "answer": "Take a Rural Transit bus from Iligan to Kapatagan, then a habal-habal inland. By car from Ozamiz, cross the Panguil Bay Bridge and go through Lala."
+      },
+      {
+        "question": "Is Sapad on the way to Nunungan?",
+        "answer": "Yes. The concreted circumferential road runs from Sapad up to Nunungan and on to Sultan Naga Dimaporo."
+      }
+    ],
+    "tags": ["Hot spring", "Gateway to Nunungan", "Panguil Bay side"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sapad",
+      "https://www.philatlas.com/mindanao/r10/lanao-del-norte/sapad.html",
+      "https://vigattintourism.com/tourism/destinations/113",
+      "https://en.wikipedia.org/wiki/Nunungan"
+    ]
+  },
+  {
+    "psgc": "103520000",
+    "town": "Tagoloan",
+    "province": "Lanao del Norte",
+    "thin": true,
+    "lede": "Tagoloan is a small Maranao town in the hills just south of Iligan City, formed in 1969 from seven barrios of Balo-i. It has no developed tourist sites, and it is a different place from the better-known Tagoloan in Misamis Oriental.",
+    "summary": [
+      "Tagoloan borders Iligan City, Balo-i and Pantar, and Kapai in Lanao del Sur.",
+      "It has only seven barangays and about 16,200 people, mostly Muslim Maranao.",
+      "The land climbs from about 40 m to nearly 1,000 m.",
+      "It rains often, with June the wettest month and March the driest.",
+      "Do not confuse it with Tagoloan in Misamis Oriental or Tagoloan in Lanao del Sur."
+    ],
+    "why": "Tagoloan offers a short look at the Maranao hill country right behind Iligan, best with a local contact. There are no sights set up for tourists.",
+    "when": "March is usually the driest month and June the wettest, so the first months of the year are the easiest for the hill roads.",
+    "where_to_base": "Stay in Iligan City; Tagoloan is next door.",
+    "who": "Iligan-based travelers with local contacts who are curious about the nearby Maranao towns.",
+    "spots": [],
+    "foods": [
+      {
+        "name": "Dodol",
+        "desc": "A sticky, toffee-like sweet of coconut milk, panocha and rice flour, the signature pasalubong of Balo-i, the town Tagoloan was carved from.",
+        "where": "Balo-i, next door"
+      }
+    ],
+    "festivals": [],
+    "history": {
+      "heading": "Seven barrios of Balo-i",
+      "body": "Tagoloan became a municipality on June 21, 1969, under Republic Act No. 5822, which took seven barrios from Balo-i and made them a separate town. The law set the seat of government in the poblacion of Barrio Darimbang.\n\nThe town has stayed small, with seven barangays: Dalamas, Darimbang, Dimayon, Inagongan, Kiazar, Malimbato and Panalawan. Maranao is the main language, alongside Cebuano and Binukid.",
+      "source": "https://en.wikipedia.org/wiki/Tagoloan,_Lanao_del_Norte"
+    },
+    "getting_there": {
+      "intro": "Tagoloan is directly south of Iligan City, in the hills between the city and the Lanao del Sur border.",
+      "methods": [
+        {
+          "icon": "car",
+          "title": "By hired car or habal-habal from Iligan",
+          "subtitle": "about 30 minutes to 1 hour",
+          "detail": "Hire a driver in Iligan who knows the barangay roads into Tagoloan."
+        }
+      ],
+      "footer": "Habal-habal is the usual way between barangays."
+    },
+    "local_tip": "Type Tagoloan, Lanao del Norte in full when booking rides or checking maps, since Tagoloan in Misamis Oriental comes up first and lies on the far side of Cagayan de Oro.",
+    "faq": [
+      {
+        "question": "Is Tagoloan, Lanao del Norte the same as Tagoloan, Misamis Oriental?",
+        "answer": "No. This Tagoloan is a small Maranao town beside Iligan City; the Misamis Oriental town is east of Cagayan de Oro."
+      },
+      {
+        "question": "Are there tourist spots in Tagoloan?",
+        "answer": "No developed tourist sites are listed. Visitors usually stay in Iligan, where the falls and city sights are."
+      },
+      {
+        "question": "What can I bring home from this area?",
+        "answer": "Dodol from neighboring Balo-i, a coconut and rice flour sweet, is the classic pasalubong."
+      }
+    ],
+    "tags": ["Maranao culture", "Near Iligan", "Upland town"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tagoloan,_Lanao_del_Norte",
+      "https://www.ivanhenares.com/2010/08/lanao-del-norte-npc-nature-park-at.html"
+    ]
+  },
+  {
+    "psgc": "103521000",
+    "town": "Tangcal",
+    "province": "Lanao del Norte",
+    "thin": true,
+    "lede": "Tangcal is a hilly Maranao farming town about 51 km southwest of Iligan City, inland from Kolambugan. It has rivers and upland barangays but no developed tourist sites, and a local story of resistance in Barangay Linao.",
+    "summary": [
+      "Tangcal was formed in 1956 from barrios of Kolambugan and later took in some barangays of Munai.",
+      "A road of about 12 km links Kolambugan on the coast with Tangcal.",
+      "The land rises from about 290 m to over 1,100 m, and its rivers include the Kendis, Linao, Banisilon and Lindongan.",
+      "Corn and coconut are the main crops, along with bananas, livestock and falcata timber.",
+      "Base in Tubod or Iligan City."
+    ],
+    "why": "Tangcal shows the farming interior of Lanao del Norte and a piece of Maranao resistance history in Barangay Linao. Go only with local help, since nothing is set up for tourists.",
+    "when": "Rain is heaviest from about May to July; the early months of the year are better for the upland road.",
+    "where_to_base": "Stay in Tubod, a short drive from Kolambugan, or in Iligan City.",
+    "who": "History-minded travelers and road trippers with a local contact.",
+    "spots": [],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "Datu Mayoma and the upland market",
+      "body": "Tangcal was created on June 16, 1956, when barrios then part of Kolambugan became the municipal district of Tangcal; some barangays of Munai were added later. Local elders tell of Datu Mayoma of Linao, who waited alone for American troops, performed a ritual before the fight and was shot as he struck at them.\n\nBefore martial law, a market in Tangcal brought upland Muslim traders together with lowland Christian traders, especially from Kolambugan, to exchange goods. The town also keeps its traditional titles, including the sultans of Tangcal Proper, Linao and Punud.",
+      "source": "https://en.wikipedia.org/wiki/Tangcal"
+    },
+    "getting_there": {
+      "intro": "Tangcal is inland from the Iligan Bay coast, reached by road from Kolambugan.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By bus from Iligan to Kolambugan",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Westbound buses toward Tubod run along the coastal highway through Kolambugan."
+        },
+        {
+          "icon": "car",
+          "title": "By habal-habal or car from Kolambugan",
+          "subtitle": "about 12 km inland",
+          "detail": "The Kolambugan-Tangcal road climbs to the poblacion. Arrange the ride in Kolambugan."
+        }
+      ],
+      "footer": "Habal-habal is the way to reach the river barangays."
+    },
+    "local_tip": "Ask in Kolambugan about the state of the road before heading up, especially in the wet months, and plan to be back on the coast before dark.",
+    "faq": [
+      {
+        "question": "How far is Tangcal from Iligan?",
+        "answer": "About 51 km southwest of Iligan City, reached by the coastal highway to Kolambugan and then a road of about 12 km inland."
+      },
+      {
+        "question": "Are there tourist spots in Tangcal?",
+        "answer": "No developed sites are listed. The town has rivers such as the Kendis and Linao and the history of Datu Mayoma in Barangay Linao."
+      },
+      {
+        "question": "Where should I stay?",
+        "answer": "Tubod, the provincial capital, is the nearest town with inns; Iligan City has the most choice."
+      }
+    ],
+    "tags": ["Maranao history", "Upland farms", "Off the beaten path"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tangcal",
+      "https://mirror.pia.gov.ph/press-releases/2022/07/28/pgldn-turns-over-provincial-roads",
+      "https://ldr.senate.gov.ph/subject/tubod-magsaysay-tangkal-kolambugan-national-road-lanao-del-norte"
+    ]
+  },
+  {
+    "psgc": "103522000",
+    "town": "Tubod",
+    "province": "Lanao del Norte",
+    "thin": false,
+    "lede": "Tubod is the capital of Lanao del Norte, a banana-growing town on the southeastern shore of Panguil Bay with the province's big sports complex and, since 2024, the Panguil Bay Bridge to Tangub City. It is the practical base for the Panguil Bay side of the province.",
+    "summary": [
+      "The Panguil Bay Bridge, opened in September 2024, cut the crossing to Tangub City in Misamis Occidental to about seven minutes.",
+      "The Mindanao Civic Center hosts motocross races, the Sagayan street dance in early July and national sports events.",
+      "The Sagingan Festival around October 17 celebrates the town's charter day and its dozens of banana varieties.",
+      "Tubod has a few hotels and inns in the poblacion; Iligan City is about 60 km to the northeast.",
+      "Rain falls in every month but totals are modest, and the town sits outside the typhoon belt."
+    ],
+    "why": "Tubod puts you on the Panguil Bay coast with the bridge to Misamis Occidental, the province's main sports complex and two of its biggest festivals. The mangrove park in Baroy, the crab fishponds of Lala and the road up to Nunungan are all within reach.",
+    "when": "February to April is the driest stretch. Plan around early July for the Sagayan Festival and the July 4 provincial anniversary, or October 17 for the Sagingan Festival.",
+    "where_to_base": "Stay at an inn in the poblacion or at the hotel inside the Mindanao Civic Center complex. Ozamiz City, across the bridge, has more choice.",
+    "who": "Road trippers, motocross and sports fans, and travelers crossing between Lanao del Norte and Misamis Occidental.",
+    "spots": [
+      {
+        "name": "Panguil Bay Bridge",
+        "type": "landmark",
+        "desc": "Mindanao's longest bridge, a sea crossing of a little over 3 km between Tubod and Tangub City, opened on September 27, 2024. It cut a trip that took up to 2.5 hours by ferry and queue to about seven minutes, and it gives long views over Panguil Bay.",
+        "tip": "Cross in the late afternoon for low light on the water, and keep photo stops to safe spots off the road at either end.",
+        "photo_query": "Panguil Bay Bridge Tubod"
+      },
+      {
+        "name": "Mindanao Civic Center",
+        "type": "landmark",
+        "desc": "The provincial sports complex, host of the 2003 Palarong Pambansa, with a FIFA-certified football field, an athletics oval, a gym, a swimming pool, a hotel and a hilltop motocross track. Its races earned Tubod the name Motocross Capital of the Philippines, and the Sagayan street dance competition is held in its stadium ahead of the July 4 anniversary.",
+        "tip": "Watch the provincial government's announcements for race weekends and festival schedules, when the complex is at its liveliest.",
+        "photo_query": "Mindanao Civic Center Tubod Lanao del Norte",
+        "commons_category": "Mindanao Civic Center Sports Complex"
+      },
+      {
+        "name": "Lanao del Norte Provincial Capitol",
+        "type": "landmark",
+        "desc": "The seat of the provincial government, at the government center in Barangay Pigcarangan, where the capital moved from Iligan in the 1980s. Tourism listings also name a provincial picnic park on the capitol grounds.",
+        "tip": "Go on a weekday if you want to ask the provincial offices for current information on the upland towns.",
+        "photo_query": "Lanao del Norte Provincial Capitol Tubod"
+      },
+      {
+        "name": "Kalilangan Cold Spring",
+        "type": "spring",
+        "desc": "A cold spring in Barangay Kalilangan, about 12 km from the town center, listed among the province's natural attractions. Little has been published about its facilities.",
+        "tip": "Ask in the poblacion or at the Kalilangan barangay hall for directions and whether it is open to visitors.",
+        "photo_query": "Kalilangan Cold Spring Tubod Lanao del Norte"
+      },
+      {
+        "name": "Tubod spring at Sitio Baybay",
+        "type": "spring",
+        "desc": "The spring in Sitio Baybay, Barangay Poblacion, that gave the town its name; tubod is the Cebuano word for spring. Older residents say it has never gone dry, even in the longest dry season.",
+        "tip": "Ask in the poblacion to be pointed to it; it makes a short detour while you are in the town center.",
+        "photo_query": "Tubod spring Sitio Baybay Lanao del Norte"
+      }
+    ],
+    "foods": [
+      {
+        "name": "Bananas (saging)",
+        "desc": "Bananas are Tubod's main crop, and the town has counted 52 local varieties, the reason its October festival is named Sagingan.",
+        "where": "The town market and the Sagingan Festival trade fair"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Sagingan Festival",
+        "when": "Around October 17 (Charter Day)",
+        "desc": "Tubod's banana festival, first held in 1987 for the town's charter day, with street dancing, decorated caromata, an agro-industrial trade fair and a Ms. Sagingan pageant whose gowns are made mostly from banana materials."
+      },
+      {
+        "name": "Sagayan Festival",
+        "when": "Early July, ahead of the July 4 provincial founding anniversary",
+        "desc": "The provincial festival of the sagayan, the Maranao war dance drawn from the Darangen epic, with a street dancing competition among schools at the Mindanao Civic Center stadium."
+      }
+    ],
+    "history": {
+      "heading": "The spring town that became the capital",
+      "body": "Tubod became a municipality on October 17, 1946, when Republic Act No. 58 separated it from Kolambugan. It takes its name from the spring at Sitio Baybay in the poblacion, which residents say has never run dry.\n\nLanao del Norte was inaugurated in 1959 with Iligan as its capital. A 1977 decree named Tubod as the new seat, and in October 1984 the provincial government moved into its new center at Pigcarangan. In 2024 the Panguil Bay Bridge tied the town directly to Tangub City across the bay.",
+      "source": "https://en.wikipedia.org/wiki/Tubod,_Lanao_del_Norte"
+    },
+    "getting_there": {
+      "intro": "Tubod is on the coastal highway about 60 km southwest of Iligan City, straight across Panguil Bay from Tangub and Ozamiz.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "By plane to Ozamiz or Laguindingan",
+          "subtitle": "about 1 hour from Ozamiz; 2.5 to 3 hours from Laguindingan",
+          "detail": "Ozamiz airport has flights from Manila and Cebu and is the closer one now that the bridge is open. From Laguindingan, ride to Iligan and continue southwest."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Cagayan de Oro or Iligan",
+          "subtitle": "about 1.5 hours from Iligan",
+          "detail": "Super Five runs a Cagayan de Oro to Tubod route by way of Iligan, and buses for Kapatagan and Pagadian also pass through Tubod on the coastal highway."
+        },
+        {
+          "icon": "car",
+          "title": "By car over the Panguil Bay Bridge",
+          "subtitle": "about 7 minutes across the bay",
+          "detail": "From Ozamiz, drive to Tangub City and cross the bridge straight into Tubod."
+        }
+      ],
+      "footer": "Tricycles and habal-habal get you around town; buses and vans run along the highway to Baroy, Lala and Kapatagan."
+    },
+    "local_tip": "Book a room ahead for the July 4 anniversary, the Sagingan Festival or a race weekend, since Tubod has only a few inns.",
+    "faq": [
+      {
+        "question": "What is Tubod known for?",
+        "answer": "It is the capital of Lanao del Norte and home to the Mindanao Civic Center and its motocross track, the Sagingan banana festival and the Panguil Bay Bridge to Tangub City."
+      },
+      {
+        "question": "How long does it take to cross the Panguil Bay Bridge?",
+        "answer": "About seven minutes by car, compared with up to 2.5 hours for the old ferry route once waiting time was counted."
+      },
+      {
+        "question": "How far is Tubod from Iligan?",
+        "answer": "About 60 km, roughly 1.5 hours by bus on the coastal highway."
+      },
+      {
+        "question": "When is the Sagingan Festival?",
+        "answer": "Around October 17, Tubod's charter day, with events through the week."
+      },
+      {
+        "question": "Where can I stay in Tubod?",
+        "answer": "There are a few hotels and inns in the poblacion and a hotel at the Mindanao Civic Center. Ozamiz City across the bridge has more options."
+      }
+    ],
+    "tags": ["Provincial capital", "Panguil Bay Bridge", "Motocross", "Festivals", "Bananas"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tubod,_Lanao_del_Norte",
+      "https://en.wikipedia.org/wiki/Panguil_Bay_Bridge",
+      "https://mindanews.com/top-stories/2024/09/panguil-bay-bridge-mindanaos-longest-opens/",
+      "https://tpb.gov.ph/?p=4763",
+      "https://mindanews.com/top-stories/2025/07/lanao-norte-governor-wants-institutionalization-of-sagayan-festival/",
+      "https://philstar.com/sports/2009/10/31/518835/lanao-hosts-national-motocross-leg",
+      "https://tribune.net.ph/2026/08/02/fifa-certifies-sports-hub",
+      "https://en.wikipedia.org/wiki/Super_Five_Transport",
+      "https://vigattintourism.com/tourism/destinations/113"
+    ]
+  },
+  {
+    "psgc": "103523000",
+    "town": "Pantar",
+    "province": "Lanao del Norte",
+    "thin": true,
+    "lede": "Pantar is a Maranao town on the Iligan-Marawi road, the last stop in Lanao del Norte before Saguiaran and Marawi City in Lanao del Sur. Formed from Balo-i in 1978, it is a place most travelers pass through on the climb to Lake Lanao.",
+    "summary": [
+      "Pantar lies on the Iligan-Marawi road (N77), between Balo-i and Saguiaran in Lanao del Sur.",
+      "The town climbs from about 360 m to over 1,000 m toward the Lake Lanao plateau.",
+      "It has 21 barangays and about 27,300 people, mostly Muslim Maranao, with a Catholic minority.",
+      "Pantar Bridge II opened on the national road in 2015, and a new two-lane road from Pantar to Marawi was largely complete by 2021.",
+      "There are no developed tourist sites; Iligan City is the base."
+    ],
+    "why": "Pantar is a waypoint on the road up to Marawi and Lake Lanao, and a glimpse of the Maranao highlands within an hour of Iligan.",
+    "when": "Rain is common all year, about 3,000 mm, so the drier first months of the year are best for travel in the highlands.",
+    "where_to_base": "Stay in Iligan City.",
+    "who": "Travelers on the Iligan-Marawi road who want to know the towns between the two cities.",
+    "spots": [],
+    "foods": [],
+    "festivals": [],
+    "history": {
+      "heading": "Carved from Balo-i on the road to Marawi",
+      "body": "Pantar was created on June 11, 1978, through Presidential Decree No. 1551, which separated it from Balo-i and set its seat of government in Barangay Pantar Poblacion.\n\nIts place on the national road between Iligan and Marawi has shaped the town. Pantar Bridge II, an 80-meter bridge on the Marawi-Iligan road, was inaugurated in September 2015 by the governors of both Lanao provinces, and a two-lane concrete road from Pantar to Marawi City, with the Lilod Guimba Bridge, was built around 2020 and 2021.",
+      "source": "https://en.wikipedia.org/wiki/Pantar,_Lanao_del_Norte"
+    },
+    "getting_there": {
+      "intro": "Pantar is on the Iligan-Marawi road south of Balo-i, within an hour of Iligan City.",
+      "methods": [
+        {
+          "icon": "bus",
+          "title": "By van from Iligan toward Marawi",
+          "subtitle": "under an hour",
+          "detail": "Marawi vans use Iligan's west terminal on Tomas Cabili and travel the national road through Balo-i and Pantar."
+        },
+        {
+          "icon": "plane",
+          "title": "By plane to Laguindingan",
+          "subtitle": "then about 1 to 1.5 hours to Iligan",
+          "detail": "Buses and vans run from the airport area to Iligan, where you switch to a Marawi-bound van."
+        }
+      ],
+      "footer": "Habal-habal is the way to reach barangays off the highway."
+    },
+    "local_tip": "Stop in Balo-i on the way up to buy dodol, the coconut and rice flour sweet the town is known for.",
+    "faq": [
+      {
+        "question": "Where is Pantar?",
+        "answer": "On the Iligan-Marawi road between Balo-i and Saguiaran, the last town in Lanao del Norte before Lanao del Sur."
+      },
+      {
+        "question": "Are there tourist spots in Pantar?",
+        "answer": "No developed tourist sites are listed. Most travelers pass through on the way to Marawi and Lake Lanao."
+      },
+      {
+        "question": "How do I get to Pantar from Iligan?",
+        "answer": "Take a Marawi-bound van from Iligan's west terminal on Tomas Cabili; Pantar is under an hour away."
+      }
+    ],
+    "tags": ["Iligan-Marawi road", "Maranao culture", "Gateway to Lake Lanao"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pantar,_Lanao_del_Norte",
+      "https://en.wikipedia.org/wiki/Iligan%E2%80%93Marawi_Road",
+      "https://lanaodelsurinfocus.blogspot.com/2015/09/pantar-bridge-ii-seen-to-ease-transport.html",
+      "https://www.dpwh.gov.ph/DPWH/news/20842",
+      "https://en.wikivoyage.org/wiki/Iligan"
+    ]
+  },
+  {
+    "type": "province",
+    "province": "Lanao del Norte",
+    "lede": "Lanao del Norte runs from the waterfalls of Iligan City along the Iligan Bay and Panguil Bay coasts to the cool Maranao uplands of the interior, with Tubod as its capital. Most trips start in Iligan for Maria Cristina and Tinago falls, then follow the coastal highway west to Kolambugan, Tubod and the Panguil Bay Bridge.",
+    "summary": [
+      "Iligan City, governed on its own but the province's gateway, is about 1 to 1.5 hours from Laguindingan Airport and about 2 hours by bus from Cagayan de Oro.",
+      "Maria Cristina Falls and Tinago Falls are the classic sights; Tinago, in Linamon, is reached by a winding stair of about 500 steps.",
+      "The coastal highway runs west through Linamon, Kauswagan, Bacolod, Maigo and Kolambugan to Tubod, then along Panguil Bay through Baroy (mangrove park), Lala (crabs) and Kapatagan (Cathedral Falls).",
+      "The Panguil Bay Bridge, opened in 2024, links Tubod with Tangub City in about seven minutes and has taken most traffic off the old Mukas-Ozamiz ferry.",
+      "The interior towns, from Matungao and Munai to Tangcal and Nunungan, are Maranao farm country with few visitor facilities; Nunungan's lake and Mount Inayawan Range Natural Park are the main reason to go up."
+    ],
+    "why": "The province pairs big waterfalls near Iligan with the quiet Panguil Bay coast and a strong Maranao culture in the uplands. Buses run the coastal highway all day, so the lowland side is easy to do on your own.",
+    "when": "February to April is the driest and easiest time, especially for upland roads; the interior gets heavier rain from about May to October. Festivals to plan around are Lala's Alimango Festival on March 22, Araw ng Lanao del Norte and the Sagayan Festival on July 4, Iligan's Diyandi Festival in late September and Tubod's Sagingan Festival on October 17.",
+    "where_to_base": "Iligan City has the most hotels and both bus terminals, and covers the falls and the near-coast towns. For the Panguil Bay side and the road to Nunungan, sleep in Tubod or Lala, or in Ozamiz across the bridge.",
+    "who": "Waterfall chasers, road trippers, festival-goers and travelers interested in Maranao culture.",
+    "history": {
+      "heading": "From undivided Lanao to two provinces",
+      "body": "The Maranao lived around Lake Lanao and the surrounding uplands long before the Spanish arrived, and their language, customs and dress still mark the southern towns of the province. In 1959 the old province of Lanao was divided in two, and Lanao del Norte was inaugurated on July 4 that year with Iligan as its capital.\n\nA 1977 decree moved the capital to Tubod, and the provincial government settled into its new center at Pigcarangan in 1984. Iligan, now a highly urbanized city governed on its own, remains the largest city and the industrial center, powered by the Agus River hydroelectric plants. The province is roughly half Catholic and half Muslim, with Catholics concentrated on the coast and the mountainous south largely Muslim.",
+      "source": "https://en.wikipedia.org/wiki/Lanao_del_Norte"
+    },
+    "getting_there": {
+      "intro": "Laguindingan Airport in Misamis Oriental is the main gateway, about 56 km from Iligan. Ozamiz airport across Panguil Bay is closer to Tubod and the southern towns now that the bridge is open.",
+      "methods": [
+        {
+          "icon": "plane",
+          "title": "By plane to Laguindingan",
+          "subtitle": "about 1 to 1.5 hours to Iligan",
+          "detail": "Flights come from Manila and Cebu. Super Five and Rural Transit buses run between the airport area and Iligan."
+        },
+        {
+          "icon": "plane",
+          "title": "By plane to Ozamiz",
+          "subtitle": "about 1 hour to Tubod over the bridge",
+          "detail": "Ozamiz has flights from Manila and Cebu. Ride to Tangub City and cross the Panguil Bay Bridge into Tubod."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from Cagayan de Oro",
+          "subtitle": "about 2 hours to Iligan",
+          "detail": "Super Five and Rural Transit buses run often from Cagayan de Oro to Iligan, and Super Five continues to Tubod. Rural Transit also runs hourly from Iligan to Kapatagan."
+        }
+      ],
+      "footer": "Buses and vans follow the coastal highway, jeepneys and taxis serve Iligan, and habal-habal is the way into the upland towns. Vans to Marawi leave Iligan's west terminal on Tomas Cabili."
+    },
+    "local_tip": "Check with the Iligan City tourism office that the Maria Cristina Falls viewing area is open before you go, since public viewing has been paused at times after landslides on the access road.",
+    "faq": [
+      {
+        "question": "How many days do I need for Lanao del Norte?",
+        "answer": "Two days cover Iligan's falls and city sights. Add one or two days for the coastal drive to Kolambugan, Tubod, Baroy and Lala and a crossing of the Panguil Bay Bridge, and another full day to go up to Nunungan."
+      },
+      {
+        "question": "Where should I base myself in Lanao del Norte?",
+        "answer": "Iligan City for the falls and the towns near it; Tubod or Lala for the Panguil Bay side and the road to Nunungan. Ozamiz across the bridge also works for the southern towns."
+      },
+      {
+        "question": "Is Iligan part of Lanao del Norte?",
+        "answer": "Iligan is a highly urbanized city governed on its own, but it lies within the province and is its main gateway and largest city. The provincial capital is Tubod."
+      },
+      {
+        "question": "When is the best time to visit Lanao del Norte?",
+        "answer": "February to April, the driest months, are the easiest for both the falls and the upland roads. July 4 and October 17 bring the Sagayan and Sagingan festivals."
+      },
+      {
+        "question": "Is it safe to visit the upland towns?",
+        "answer": "Iligan and the coastal towns see regular travelers. For interior towns such as Munai, Pantao Ragat and Poona Piagapo, which saw military operations in early 2024, check current conditions with the municipal hall or provincial tourism office and go with a local contact."
+      }
+    ],
+    "tags": ["Waterfalls", "Panguil Bay", "Maranao culture", "Road trip", "Festivals", "ASEAN Heritage Park"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lanao_del_Norte",
+      "https://en.wikivoyage.org/wiki/Iligan",
+      "https://en.wikipedia.org/wiki/Tinago_Falls",
+      "https://mindanews.com/top-stories/2024/09/panguil-bay-bridge-mindanaos-longest-opens/",
+      "https://www.gmanetwork.com/regionaltv/news/105546/some-lost-income-after-panguil-bay-bridge-opening/story/",
+      "https://www.sunstar.com.ph/more-articles/lanao-norte-showcases-alimango-festival",
+      "https://mindanews.com/top-stories/2025/07/lanao-norte-governor-wants-institutionalization-of-sagayan-festival/",
+      "https://pia.gov.ph/news/2024/01/28/baroy-lgu-opens-baybay-sunset-cafe-a-houses-mangrove-park",
+      "https://newsinfo.inquirer.net/1819313/public-viewing-of-maria-cristina-falls-halted-amid-safety-issues",
+      "https://jerlyntravels.blogspot.com/2022/01/lake-nunungan.html",
+      "https://tribune.net.ph/2024/01/28/3-lanao-norte-towns-under-military-rein",
+      "https://en.wikipedia.org/wiki/Super_Five_Transport"
+    ]
+  }
 ]

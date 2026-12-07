@@ -21,6 +21,7 @@ foreach (glob(__DIR__ . '/data/*.json') as $df) {
     foreach ($data as &$t) {
         if (empty($t['town']) || !isset($adds[$t['psgc'] ?? ''])) continue;
         $have = array_map(fn ($s) => $key($s['name']), $t['spots'] ?? []);
+        $addedHere = 0;
         foreach ($adds[$t['psgc']]['spots'] as $s) {
             if (($at = array_search($key($s['name']), $have, true)) !== false) {
                 if (!empty($s['commons_category']) && empty($t['spots'][$at]['commons_category'])) {
@@ -34,12 +35,13 @@ foreach (glob(__DIR__ . '/data/*.json') as $df) {
             if (trim((string) ($s['desc'] ?? '')) === '') { echo "  ! {$t['town']}: {$s['name']} has no description and names no spot of the town, skipped\n"; continue; }
             $t['spots'][] = $s;
             $have[] = $key($s['name']);
+            $addedHere++;
             echo "  + {$t['town']}: {$s['name']}\n";
             $added++;
             $changed = true;
         }
         $t['sources'] = array_values(array_unique(array_merge($t['sources'] ?? [], $adds[$t['psgc']]['sources'] ?? [])));
-        $t['thin'] = ($t['thin'] ?? false) && count($t['spots']) < 3;
+        if ($addedHere) $t['thin'] = ($t['thin'] ?? false) && count($t['spots']) < 3; // only new spots change it
     }
     unset($t);
     // 2-space indent and short lists of short strings (tags) on one line, like the files the researchers write

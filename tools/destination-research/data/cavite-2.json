@@ -68,12 +68,26 @@
       }
     ],
     "foods": [
-      { "name": "Sinangag na patis", "desc": "A local take on adobo cooked with patis (fish sauce) in place of soy sauce, one of the dishes the town is known for." },
-      { "name": "Kasintahan", "desc": "A sweet sticky-rice treat similar to biko with a cheesy center, eaten as merienda." }
+      {
+        "name": "Sinangag na patis",
+        "desc": "A local take on adobo cooked with patis (fish sauce) in place of soy sauce, one of the dishes the town is known for."
+      },
+      {
+        "name": "Kasintahan",
+        "desc": "A sweet sticky-rice treat similar to biko with a cheesy center, eaten as merienda."
+      }
     ],
     "festivals": [
-      { "name": "Kawayan Festival", "when": "September 7", "desc": "Held during Bamboo Month, it brings street dancers in costumes of native materials and an exhibit of the town's bamboo products at the plaza." },
-      { "name": "Feast of the Assumption", "when": "August 15", "desc": "The parish fiesta of Our Lady of the Assumption at the old stone church." }
+      {
+        "name": "Kawayan Festival",
+        "when": "September 7",
+        "desc": "Held during Bamboo Month, it brings street dancers in costumes of native materials and an exhibit of the town's bamboo products at the plaza."
+      },
+      {
+        "name": "Feast of the Assumption",
+        "when": "August 15",
+        "desc": "The parish fiesta of Our Lady of the Assumption at the old stone church."
+      }
     ],
     "history": {
       "heading": "The town of the Bonifacio trial",
@@ -83,18 +97,43 @@
     "getting_there": {
       "intro": "Maragondon is about 54 km southwest of Manila, past Naic on Governor's Drive.",
       "methods": [
-        { "icon": "bus", "title": "By bus from PITX", "subtitle": "about 2 to 3 hours", "detail": "Buses on the Naic, Maragondon and Ternate routes leave the Parañaque Integrated Terminal Exchange and run via CAVITEX; get off in the town proper or change to a jeepney in Naic." },
-        { "icon": "car", "title": "By car via CAVITEX", "subtitle": "about 1.5 to 2.5 hours", "detail": "Take CAVITEX and the Kalayaan Diversion Road, then the Antero Soriano Highway through Tanza to Naic and Governor's Drive to Maragondon." }
+        {
+          "icon": "bus",
+          "title": "By bus from PITX",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Buses on the Naic, Maragondon and Ternate routes leave the Parañaque Integrated Terminal Exchange and run via CAVITEX; get off in the town proper or change to a jeepney in Naic."
+        },
+        {
+          "icon": "car",
+          "title": "By car via CAVITEX",
+          "subtitle": "about 1.5 to 2.5 hours",
+          "detail": "Take CAVITEX and the Kalayaan Diversion Road, then the Antero Soriano Highway through Tanza to Naic and Governor's Drive to Maragondon."
+        }
       ],
       "footer": "Tricycles cover the poblacion and run to the river and the shrine. For Mount Marami, jeepneys run from Naic to Magallanes, then tricycles go on to Barangay Ramirez."
     },
     "local_tip": "Do the heritage stops in the morning, church first, then the Trial House and the plaza houses, and save the river for the afternoon heat. If you plan to hike Mount Marami, ask locals about the river level before you set out, since the trail crosses the Bangkaan River several times.",
     "faq": [
-      { "question": "Where was Andres Bonifacio tried?", "answer": "At the house of Teodorico Reyes in Maragondon, now the Bonifacio Trial House museum, in May 1897. He and his brother Procopio were held in the Maragondon Church before their execution on May 10." },
-      { "question": "Where does the Mount Marami hike start?", "answer": "Most groups start in Barangay Ramirez, Magallanes, and register at the barangay hall. A longer trail starts in Talipusngo, Maragondon. The summit and Silyang Bato are part of the Palay-Palay protected landscape." },
-      { "question": "Is Maragondon a day trip from Manila?", "answer": "Yes. The church, trial house and ancestral houses are close together and take half a day; add the shrine or the river for the afternoon. A Mount Marami hike needs a pre-dawn start." },
-      { "question": "Can I swim at Patungan?", "answer": "The provincial government restricted Patungan Beach in 2021 over missing facilities. Check with the municipality before going; the resorts of Ternate are the easier beach option." },
-      { "question": "When is the Kawayan Festival?", "answer": "Every September 7, with street dancing in native-material costumes and a bamboo products exhibit at the plaza." }
+      {
+        "question": "Where was Andres Bonifacio tried?",
+        "answer": "At the house of Teodorico Reyes in Maragondon, now the Bonifacio Trial House museum, in May 1897. He and his brother Procopio were held in the Maragondon Church before their execution on May 10."
+      },
+      {
+        "question": "Where does the Mount Marami hike start?",
+        "answer": "Most groups start in Barangay Ramirez, Magallanes, and register at the barangay hall. A longer trail starts in Talipusngo, Maragondon. The summit and Silyang Bato are part of the Palay-Palay protected landscape."
+      },
+      {
+        "question": "Is Maragondon a day trip from Manila?",
+        "answer": "Yes. The church, trial house and ancestral houses are close together and take half a day; add the shrine or the river for the afternoon. A Mount Marami hike needs a pre-dawn start."
+      },
+      {
+        "question": "Can I swim at Patungan?",
+        "answer": "The provincial government restricted Patungan Beach in 2021 over missing facilities. Check with the municipality before going; the resorts of Ternate are the easier beach option."
+      },
+      {
+        "question": "When is the Kawayan Festival?",
+        "answer": "Every September 7, with street dancing in native-material costumes and a bamboo products exhibit at the plaza."
+      }
     ],
     "tags": ["Bonifacio history", "Heritage church", "Mount Marami", "River picnics", "Day trip from Manila"],
     "sources": [
@@ -153,7 +192,11 @@
     ],
     "foods": [],
     "festivals": [
-      { "name": "Feast of Saint Augustine", "when": "August 28", "desc": "The town fiesta honors its patron, Saint Augustine of Hippo." }
+      {
+        "name": "Feast of Saint Augustine",
+        "when": "August 28",
+        "desc": "The town fiesta honors its patron, Saint Augustine of Hippo."
+      }
     ],
     "history": {
       "heading": "From Gahitan to Mendez-Nuñez",
@@ -163,17 +206,39 @@
     "getting_there": {
       "intro": "Mendez is about 66 km south of Manila and is reached through Tagaytay.",
       "methods": [
-        { "icon": "bus", "title": "By bus to Tagaytay", "subtitle": "about 2 to 3 hours", "detail": "Take a Tagaytay or Nasugbu-bound bus from PITX to Olivarez Plaza in Tagaytay, then a jeepney or tricycle down the Tagaytay-Mendez Road." },
-        { "icon": "car", "title": "By car via Tagaytay", "subtitle": "about 2 hours", "detail": "Drive up to Tagaytay by Santa Rosa-Tagaytay Road from SLEX or by Aguinaldo Highway, then follow the Tagaytay-Mendez Road." }
+        {
+          "icon": "bus",
+          "title": "By bus to Tagaytay",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Take a Tagaytay or Nasugbu-bound bus from PITX to Olivarez Plaza in Tagaytay, then a jeepney or tricycle down the Tagaytay-Mendez Road."
+        },
+        {
+          "icon": "car",
+          "title": "By car via Tagaytay",
+          "subtitle": "about 2 hours",
+          "detail": "Drive up to Tagaytay by Santa Rosa-Tagaytay Road from SLEX or by Aguinaldo Highway, then follow the Tagaytay-Mendez Road."
+        }
       ],
       "footer": "Tricycles serve the town; a car makes it far easier to combine both farms and Tagaytay in one day."
     },
     "local_tip": "Do both farms in one morning and head up to Tagaytay for a late lunch, then leave the ridge before mid-afternoon on weekends, when Aguinaldo Highway backs up.",
     "faq": [
-      { "question": "Is Paradizoo in Tagaytay?", "answer": "No. It is in Mendez, the town just west of Tagaytay, though it is often listed as a Tagaytay attraction. The drive from the ridge is short." },
-      { "question": "Is Mendez good for kids?", "answer": "Yes. Paradizoo and Yoki's Farm both let children see and feed farm animals, and the grounds are easy to walk." },
-      { "question": "How long do I need in Mendez?", "answer": "Half a day covers both farm parks. Spend the rest of the day in Tagaytay." },
-      { "question": "Does it get cold in Mendez?", "answer": "It is upland, so dry-season mornings can feel cool. Bring a light jacket from December to February." }
+      {
+        "question": "Is Paradizoo in Tagaytay?",
+        "answer": "No. It is in Mendez, the town just west of Tagaytay, though it is often listed as a Tagaytay attraction. The drive from the ridge is short."
+      },
+      {
+        "question": "Is Mendez good for kids?",
+        "answer": "Yes. Paradizoo and Yoki's Farm both let children see and feed farm animals, and the grounds are easy to walk."
+      },
+      {
+        "question": "How long do I need in Mendez?",
+        "answer": "Half a day covers both farm parks. Spend the rest of the day in Tagaytay."
+      },
+      {
+        "question": "Does it get cold in Mendez?",
+        "answer": "It is upland, so dry-season mornings can feel cool. Bring a light jacket from December to February."
+      }
     ],
     "tags": ["Farm parks", "Family trips", "Cool climate", "Near Tagaytay"],
     "sources": [
@@ -218,11 +283,21 @@
       }
     ],
     "foods": [
-      { "name": "Sinudsod", "desc": "A thin, crepe-like dish of rice-flour batter topped with coconut milk and sugar, listed among Naic's traditional foods." },
-      { "name": "Muche", "desc": "Deep-fried rice-flour cakes filled with sweetened mung bean paste, another old Naic merienda." }
+      {
+        "name": "Sinudsod",
+        "desc": "A thin, crepe-like dish of rice-flour batter topped with coconut milk and sugar, listed among Naic's traditional foods."
+      },
+      {
+        "name": "Muche",
+        "desc": "Deep-fried rice-flour cakes filled with sweetened mung bean paste, another old Naic merienda."
+      }
     ],
     "festivals": [
-      { "name": "Feast of the Immaculate Conception", "when": "December 8", "desc": "The town fiesta honors Naic's patroness at the diocesan shrine." }
+      {
+        "name": "Feast of the Immaculate Conception",
+        "when": "December 8",
+        "desc": "The town fiesta honors Naic's patroness at the diocesan shrine."
+      }
     ],
     "history": {
       "heading": "Where the revolution split",
@@ -232,16 +307,35 @@
     "getting_there": {
       "intro": "Naic is about 44 km southwest of Manila on the coastal Antero Soriano Highway.",
       "methods": [
-        { "icon": "bus", "title": "By bus from PITX", "subtitle": "about 1.5 to 2.5 hours", "detail": "Buses bound for Naic, Maragondon and Ternate leave the Parañaque Integrated Terminal Exchange and run via CAVITEX; Naic is the main stop." },
-        { "icon": "car", "title": "By car via CAVITEX", "subtitle": "about 1.5 hours without heavy traffic", "detail": "Take CAVITEX and the Kalayaan Diversion Road, then the Antero Soriano Highway through Tanza to Naic." }
+        {
+          "icon": "bus",
+          "title": "By bus from PITX",
+          "subtitle": "about 1.5 to 2.5 hours",
+          "detail": "Buses bound for Naic, Maragondon and Ternate leave the Parañaque Integrated Terminal Exchange and run via CAVITEX; Naic is the main stop."
+        },
+        {
+          "icon": "car",
+          "title": "By car via CAVITEX",
+          "subtitle": "about 1.5 hours without heavy traffic",
+          "detail": "Take CAVITEX and the Kalayaan Diversion Road, then the Antero Soriano Highway through Tanza to Naic."
+        }
       ],
       "footer": "Jeepneys and tricycles cover the town, and jeepneys continue to Magallanes and the southwestern towns."
     },
     "local_tip": "Combine Naic with Tanza and Maragondon for a one-day 1897 trail: the oath-taking hall in Tanza, Bonifacio's last headquarters in Naic, then the trial house and church in Maragondon.",
     "faq": [
-      { "question": "What happened in Naic during the revolution?", "answer": "After Tejeros, Bonifacio set up his headquarters in the Naic church convent, and in April 1897 his allies proclaimed the Naic Military Agreement at the Casa Hacienda, rejecting Aguinaldo's government." },
-      { "question": "Can you visit the Casa Hacienda de Naic?", "answer": "It is part of Naic Elementary School, so access depends on the school. Ask the guard and avoid class hours." },
-      { "question": "Is Naic worth a stop?", "answer": "As a short heritage stop, yes, especially on the way to Maragondon or Ternate. It has few attractions beyond the church and the Casa Hacienda." }
+      {
+        "question": "What happened in Naic during the revolution?",
+        "answer": "After Tejeros, Bonifacio set up his headquarters in the Naic church convent, and in April 1897 his allies proclaimed the Naic Military Agreement at the Casa Hacienda, rejecting Aguinaldo's government."
+      },
+      {
+        "question": "Can you visit the Casa Hacienda de Naic?",
+        "answer": "It is part of Naic Elementary School, so access depends on the school. Ask the guard and avoid class hours."
+      },
+      {
+        "question": "Is Naic worth a stop?",
+        "answer": "As a short heritage stop, yes, especially on the way to Maragondon or Ternate. It has few attractions beyond the church and the Casa Hacienda."
+      }
     ],
     "tags": ["Revolution history", "Heritage church", "Transit hub", "Manila Bay"],
     "sources": [
@@ -294,11 +388,21 @@
       }
     ],
     "foods": [
-      { "name": "Daing", "desc": "Split, salted and sun-dried fish from the town's fishing and fishpond families; Noveleta calls itself the Daing Capital of Cavite." },
-      { "name": "Sea salt", "desc": "Salt-making, an old coastal trade, was revived in Barangay San Rafael in 2024." }
+      {
+        "name": "Daing",
+        "desc": "Split, salted and sun-dried fish from the town's fishing and fishpond families; Noveleta calls itself the Daing Capital of Cavite."
+      },
+      {
+        "name": "Sea salt",
+        "desc": "Salt-making, an old coastal trade, was revived in Barangay San Rafael in 2024."
+      }
     ],
     "festivals": [
-      { "name": "Feast of the Holy Cross", "when": "May 3", "desc": "The town fiesta, preceded on May 2 by the Grand Karakol street dancing." }
+      {
+        "name": "Feast of the Holy Cross",
+        "when": "May 3",
+        "desc": "The town fiesta, preceded on May 2 by the Grand Karakol street dancing."
+      }
     ],
     "history": {
       "heading": "Seat of the Magdiwang",
@@ -308,16 +412,35 @@
     "getting_there": {
       "intro": "Noveleta is about 27 km southwest of Manila, between Kawit and Cavite City.",
       "methods": [
-        { "icon": "car", "title": "By car via CAVITEX", "subtitle": "about 1 hour without heavy traffic", "detail": "Take CAVITEX to its Kawit end and continue toward Cavite City; Noveleta is the next town." },
-        { "icon": "bus", "title": "By baby bus or jeepney", "subtitle": "1 to 2 hours", "detail": "Cavite's baby buses and jeepneys bound for Cavite City or Rosario from Zapote and Baclaran pass through Noveleta." }
+        {
+          "icon": "car",
+          "title": "By car via CAVITEX",
+          "subtitle": "about 1 hour without heavy traffic",
+          "detail": "Take CAVITEX to its Kawit end and continue toward Cavite City; Noveleta is the next town."
+        },
+        {
+          "icon": "bus",
+          "title": "By baby bus or jeepney",
+          "subtitle": "1 to 2 hours",
+          "detail": "Cavite's baby buses and jeepneys bound for Cavite City or Rosario from Zapote and Baclaran pass through Noveleta."
+        }
       ],
       "footer": "Tricycles cover the town."
     },
     "local_tip": "If you are taking daing home, ask the seller to double-bag it and keep it in the trunk; dried fish keeps for days without a cooler.",
     "faq": [
-      { "question": "What is Noveleta known for?", "answer": "Its role at the start of the 1896 revolution in Cavite and its dried fish; it calls itself the Daing Capital of Cavite." },
-      { "question": "Is the Noveleta Tribunal open to visitors?", "answer": "It still stands near the Holy Cross Church with a historical marker, but it does not run as a museum. View it from outside." },
-      { "question": "Can I combine Noveleta with other towns?", "answer": "Yes. Kawit's Aguinaldo Shrine and Cavite City are minutes away, so Noveleta fits easily into a north Cavite heritage day." }
+      {
+        "question": "What is Noveleta known for?",
+        "answer": "Its role at the start of the 1896 revolution in Cavite and its dried fish; it calls itself the Daing Capital of Cavite."
+      },
+      {
+        "question": "Is the Noveleta Tribunal open to visitors?",
+        "answer": "It still stands near the Holy Cross Church with a historical marker, but it does not run as a museum. View it from outside."
+      },
+      {
+        "question": "Can I combine Noveleta with other towns?",
+        "answer": "Yes. Kawit's Aguinaldo Shrine and Cavite City are minutes away, so Noveleta fits easily into a north Cavite heritage day."
+      }
     ],
     "tags": ["Revolution history", "Daing", "Heritage", "Day trip"],
     "sources": [
@@ -369,11 +492,22 @@
       }
     ],
     "foods": [
-      { "name": "Tinapang Salinas", "desc": "Cavite's best-known smoked fish, named after Salinas, Rosario's old name; galunggong and bangus are common.", "where": "Smokehouses and stalls in Rosario, such as in Ligtong" },
-      { "name": "Pansit luglog", "desc": "Rosario's saucy noodle dish, topped with tinapa flakes, egg and kesong puti and often eaten for breakfast." }
+      {
+        "name": "Tinapang Salinas",
+        "desc": "Cavite's best-known smoked fish, named after Salinas, Rosario's old name; galunggong and bangus are common.",
+        "where": "Smokehouses and stalls in Rosario, such as in Ligtong"
+      },
+      {
+        "name": "Pansit luglog",
+        "desc": "Rosario's saucy noodle dish, topped with tinapa flakes, egg and kesong puti and often eaten for breakfast."
+      }
     ],
     "festivals": [
-      { "name": "Tinapang Salinas Festival", "when": "October", "desc": "Street dancing, cooking demonstrations and a free concert celebrate the town's smoked fish; the 18th edition was held in October 2024." }
+      {
+        "name": "Tinapang Salinas Festival",
+        "when": "October",
+        "desc": "Street dancing, cooking demonstrations and a free concert celebrate the town's smoked fish; the 18th edition was held in October 2024."
+      }
     ],
     "history": {
       "heading": "From Salinas to Rosario",
@@ -383,16 +517,35 @@
     "getting_there": {
       "intro": "Rosario is about 30 km southwest of Manila on the Manila Bay coast, past Kawit and Noveleta.",
       "methods": [
-        { "icon": "car", "title": "By car via CAVITEX", "subtitle": "about 1 hour without heavy traffic", "detail": "Take CAVITEX to Kawit and continue through Noveleta to Rosario; Gen. Trias Drive leads south to the Tejeros site." },
-        { "icon": "bus", "title": "By bus, baby bus or jeepney", "subtitle": "1 to 2 hours", "detail": "Buses, jeepneys and Cavite's baby buses run to Rosario from Zapote, Baclaran and PITX." }
+        {
+          "icon": "car",
+          "title": "By car via CAVITEX",
+          "subtitle": "about 1 hour without heavy traffic",
+          "detail": "Take CAVITEX to Kawit and continue through Noveleta to Rosario; Gen. Trias Drive leads south to the Tejeros site."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus, baby bus or jeepney",
+          "subtitle": "1 to 2 hours",
+          "detail": "Buses, jeepneys and Cavite's baby buses run to Rosario from Zapote, Baclaran and PITX."
+        }
       ],
       "footer": "Tricycles cover the town and run to the Tejeros site."
     },
     "local_tip": "See the Tejeros ruins first while it is cool, then buy tinapa on your way out so it is as fresh as possible when you get home.",
     "faq": [
-      { "question": "Where is the Tejeros Convention site?", "answer": "In Barangay Tejeros Convention, Rosario, on Gen. Trias Drive just before the General Trias boundary. A park holds the ruins of the estate house, markers and a statue of Aguinaldo." },
-      { "question": "What is tinapang Salinas?", "answer": "Smoked fish from Rosario, named after the town's old name, Salinas. Galunggong and bangus are the usual fish." },
-      { "question": "When is the tinapa festival?", "answer": "The Tinapang Salinas Festival is held in October; recent editions fell in the second half of the month. Check with the municipality for the dates." }
+      {
+        "question": "Where is the Tejeros Convention site?",
+        "answer": "In Barangay Tejeros Convention, Rosario, on Gen. Trias Drive just before the General Trias boundary. A park holds the ruins of the estate house, markers and a statue of Aguinaldo."
+      },
+      {
+        "question": "What is tinapang Salinas?",
+        "answer": "Smoked fish from Rosario, named after the town's old name, Salinas. Galunggong and bangus are the usual fish."
+      },
+      {
+        "question": "When is the tinapa festival?",
+        "answer": "The Tinapang Salinas Festival is held in October; recent editions fell in the second half of the month. Check with the municipality for the dates."
+      }
     ],
     "tags": ["Tinapa", "Revolution history", "Tejeros Convention", "Food shopping"],
     "sources": [
@@ -467,13 +620,31 @@
       }
     ],
     "foods": [
-      { "name": "Silang mangoes", "desc": "Sweet mangoes are the town's best-known produce, grown alongside pineapple, coffee, lanzones and jackfruit in its upland barangays." },
-      { "name": "Boiled sweet corn", "desc": "Roadside stalls along the Silang bypass road sell boiled sweet corn to travelers heading up to Tagaytay." },
-      { "name": "Honey", "desc": "Honey and bee products from the Ilog Maria farm are a common pasalubong from Silang.", "where": "Ilog Maria Honeybee Farm, Lalaan I" }
+      {
+        "name": "Silang mangoes",
+        "desc": "Sweet mangoes are the town's best-known produce, grown alongside pineapple, coffee, lanzones and jackfruit in its upland barangays."
+      },
+      {
+        "name": "Boiled sweet corn",
+        "desc": "Roadside stalls along the Silang bypass road sell boiled sweet corn to travelers heading up to Tagaytay."
+      },
+      {
+        "name": "Honey",
+        "desc": "Honey and bee products from the Ilog Maria farm are a common pasalubong from Silang.",
+        "where": "Ilog Maria Honeybee Farm, Lalaan I"
+      }
     ],
     "festivals": [
-      { "name": "Feast of Our Lady of Candelaria", "when": "February 2 (festivities February 1 to 3)", "desc": "The town fiesta honors the patroness of Silang Church with a procession, cultural shows and street dancing." },
-      { "name": "Feast of Our Lady of La Salette", "when": "September 19", "desc": "Pilgrims gather at the national shrine in Biga II after a nine-day novena." }
+      {
+        "name": "Feast of Our Lady of Candelaria",
+        "when": "February 2 (festivities February 1 to 3)",
+        "desc": "The town fiesta honors the patroness of Silang Church with a procession, cultural shows and street dancing."
+      },
+      {
+        "name": "Feast of Our Lady of La Salette",
+        "when": "September 19",
+        "desc": "Pilgrims gather at the national shrine in Biga II after a nine-day novena."
+      }
     ],
     "history": {
       "heading": "The old mountain pass",
@@ -483,17 +654,39 @@
     "getting_there": {
       "intro": "Silang is about 43 km south of Manila on Aguinaldo Highway, the main road up to Tagaytay.",
       "methods": [
-        { "icon": "bus", "title": "By bus toward Tagaytay", "subtitle": "1 to 2 hours", "detail": "Tagaytay-bound buses run along Aguinaldo Highway and drop passengers in Silang on request; Erjohn and Almark has a station in Lalaan I." },
-        { "icon": "car", "title": "By car via CALAX", "subtitle": "about 1 to 1.5 hours", "detail": "Take SLEX to CALAX and exit at Silang West for Aguinaldo Highway or Silang East for the eastern barangays." }
+        {
+          "icon": "bus",
+          "title": "By bus toward Tagaytay",
+          "subtitle": "1 to 2 hours",
+          "detail": "Tagaytay-bound buses run along Aguinaldo Highway and drop passengers in Silang on request; Erjohn and Almark has a station in Lalaan I."
+        },
+        {
+          "icon": "car",
+          "title": "By car via CALAX",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Take SLEX to CALAX and exit at Silang West for Aguinaldo Highway or Silang East for the eastern barangays."
+        }
       ],
       "footer": "Jeepneys run along Aguinaldo Highway between Tagaytay and Dasmariñas, and tricycles cover the town and the farm roads."
     },
     "local_tip": "Plan farm visits for weekdays: Gourmet Farms runs tours only Monday to Friday and asks for bookings ahead, and the highway is far lighter than on weekends.",
     "faq": [
-      { "question": "Is Silang part of Tagaytay?", "answer": "No. Silang is a separate town just north of Tagaytay, and many farms and resorts described as being in Tagaytay are actually in Silang." },
-      { "question": "What is special about Silang Church?", "answer": "Built in the 1630s, it is described as the oldest existing stone church in Cavite, and its 17th-century retablos are a National Cultural Treasure." },
-      { "question": "Can you visit the Lucsuhin Natural Bridge?", "answer": "Yes, but it has no facilities and needs a short hike down to the Ylang-Ylang River. Go with a local and avoid it after heavy rain." },
-      { "question": "What can I buy in Silang?", "answer": "Honey products from Ilog Maria, coffee and produce from Gourmet Farms, and fruit such as mangoes from roadside stalls." }
+      {
+        "question": "Is Silang part of Tagaytay?",
+        "answer": "No. Silang is a separate town just north of Tagaytay, and many farms and resorts described as being in Tagaytay are actually in Silang."
+      },
+      {
+        "question": "What is special about Silang Church?",
+        "answer": "Built in the 1630s, it is described as the oldest existing stone church in Cavite, and its 17th-century retablos are a National Cultural Treasure."
+      },
+      {
+        "question": "Can you visit the Lucsuhin Natural Bridge?",
+        "answer": "Yes, but it has no facilities and needs a short hike down to the Ylang-Ylang River. Go with a local and avoid it after heavy rain."
+      },
+      {
+        "question": "What can I buy in Silang?",
+        "answer": "Honey products from Ilog Maria, coffee and produce from Gourmet Farms, and fruit such as mangoes from roadside stalls."
+      }
     ],
     "tags": ["Heritage church", "Farm tours", "Coffee", "Near Tagaytay", "Pilgrimage"],
     "sources": [
@@ -600,14 +793,37 @@
       }
     ],
     "foods": [
-      { "name": "Bulalo", "desc": "Beef shank and bone marrow soup with corn and vegetables, the dish most people drive up the ridge for; the cool weather suits a hot bowl.", "where": "Mahogany Market food court and bulalohan along the ridge road" },
-      { "name": "Crispy tawilis", "desc": "A small freshwater sardine from Taal Lake, fried crisp and eaten whole." },
-      { "name": "Buko pie", "desc": "Young coconut pie, the classic Tagaytay pasalubong, sold by long-running bakeshops such as Rowena's and Colette's.", "where": "Bakeshops along Aguinaldo Highway and the Tagaytay-Nasugbu Highway" }
+      {
+        "name": "Bulalo",
+        "desc": "Beef shank and bone marrow soup with corn and vegetables, the dish most people drive up the ridge for; the cool weather suits a hot bowl.",
+        "where": "Mahogany Market food court and bulalohan along the ridge road"
+      },
+      {
+        "name": "Crispy tawilis",
+        "desc": "A small freshwater sardine from Taal Lake, fried crisp and eaten whole."
+      },
+      {
+        "name": "Buko pie",
+        "desc": "Young coconut pie, the classic Tagaytay pasalubong, sold by long-running bakeshops such as Rowena's and Colette's.",
+        "where": "Bakeshops along Aguinaldo Highway and the Tagaytay-Nasugbu Highway"
+      }
     ],
     "festivals": [
-      { "name": "Feast of Our Lady of Lourdes", "when": "February 11", "desc": "The city's patronal feast." },
-      { "name": "Pista ng mga Puso", "when": "February 14", "desc": "A city festival on Valentine's Day with karakol dancers parading through Tagaytay." },
-      { "name": "Charter Day (Araw ng Lungsod ng Tagaytay)", "when": "June 21", "desc": "A local special non-working holiday marking the city's founding in 1938." }
+      {
+        "name": "Feast of Our Lady of Lourdes",
+        "when": "February 11",
+        "desc": "The city's patronal feast."
+      },
+      {
+        "name": "Pista ng mga Puso",
+        "when": "February 14",
+        "desc": "A city festival on Valentine's Day with karakol dancers parading through Tagaytay."
+      },
+      {
+        "name": "Charter Day (Araw ng Lungsod ng Tagaytay)",
+        "when": "June 21",
+        "desc": "A local special non-working holiday marking the city's founding in 1938."
+      }
     ],
     "history": {
       "heading": "A ridge turned planned city",
@@ -617,18 +833,43 @@
     "getting_there": {
       "intro": "Tagaytay is about 59 km south of Manila, reached by Aguinaldo Highway through Cavite or by Santa Rosa-Tagaytay Road from SLEX.",
       "methods": [
-        { "icon": "bus", "title": "By bus from PITX", "subtitle": "about 2 to 3 hours", "detail": "Buses bound for Tagaytay and Nasugbu leave the Parañaque Integrated Terminal Exchange; get off at Olivarez Plaza near the rotonda." },
-        { "icon": "car", "title": "By car via SLEX or CALAX", "subtitle": "about 1.5 to 3 hours", "detail": "Exit SLEX at Santa Rosa and follow Santa Rosa-Tagaytay Road up to the ridge, or take CALAX to Silang and continue up Aguinaldo Highway." }
+        {
+          "icon": "bus",
+          "title": "By bus from PITX",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Buses bound for Tagaytay and Nasugbu leave the Parañaque Integrated Terminal Exchange; get off at Olivarez Plaza near the rotonda."
+        },
+        {
+          "icon": "car",
+          "title": "By car via SLEX or CALAX",
+          "subtitle": "about 1.5 to 3 hours",
+          "detail": "Exit SLEX at Santa Rosa and follow Santa Rosa-Tagaytay Road up to the ridge, or take CALAX to Silang and continue up Aguinaldo Highway."
+        }
       ],
       "footer": "Jeepneys run along the ridge road and down the highways, tricycles handle short hops, and vans link Picnic Grove with People's Park. A car makes the outer sights much easier."
     },
     "local_tip": "On weekends, leave Manila before 7 a.m. or come on a weekday instead; by late morning the ridge road around the rotonda and Sky Ranch backs up. Bring a light jacket even in summer, because evenings on the ridge cool down.",
     "faq": [
-      { "question": "Is it safe to visit Tagaytay while Taal is at Alert Level 1?", "answer": "The city's viewpoints, churches and restaurants have stayed open. PHIVOLCS kept Taal at Alert Level 1 through late 2026 with occasional small eruptions, so check the latest bulletin and any vog advisory before you go." },
-      { "question": "Can I go to Taal Volcano from Tagaytay?", "answer": "No. Volcano Island is a Permanent Danger Zone, and PHIVOLCS prohibits entry and advises against boating on the lake. Enjoy the view from the ridge instead." },
-      { "question": "How many days do I need?", "answer": "A day trip covers the viewpoints, a bulalo lunch and a church or two. Stay a night to add Puzzle Mansion, Museo Orlina and the farms of Silang, Mendez or Alfonso." },
-      { "question": "Where do people eat bulalo in Tagaytay?", "answer": "At the Mahogany Market food court, open 24 hours, and at the bulalohan along the ridge road and highways." },
-      { "question": "What should I buy as pasalubong?", "answer": "Buko pie from the bakeshops on the highways, fresh fruit from the Tagaytay fruit market and plants from the roadside nurseries on Santa Rosa-Tagaytay Road." }
+      {
+        "question": "Is it safe to visit Tagaytay while Taal is at Alert Level 1?",
+        "answer": "The city's viewpoints, churches and restaurants have stayed open. PHIVOLCS kept Taal at Alert Level 1 through late 2026 with occasional small eruptions, so check the latest bulletin and any vog advisory before you go."
+      },
+      {
+        "question": "Can I go to Taal Volcano from Tagaytay?",
+        "answer": "No. Volcano Island is a Permanent Danger Zone, and PHIVOLCS prohibits entry and advises against boating on the lake. Enjoy the view from the ridge instead."
+      },
+      {
+        "question": "How many days do I need?",
+        "answer": "A day trip covers the viewpoints, a bulalo lunch and a church or two. Stay a night to add Puzzle Mansion, Museo Orlina and the farms of Silang, Mendez or Alfonso."
+      },
+      {
+        "question": "Where do people eat bulalo in Tagaytay?",
+        "answer": "At the Mahogany Market food court, open 24 hours, and at the bulalohan along the ridge road and highways."
+      },
+      {
+        "question": "What should I buy as pasalubong?",
+        "answer": "Buko pie from the bakeshops on the highways, fresh fruit from the Tagaytay fruit market and plants from the roadside nurseries on Santa Rosa-Tagaytay Road."
+      }
     ],
     "tags": ["Taal views", "Cool climate", "Bulalo", "Churches and retreats", "Family trips", "Weekend trip"],
     "sources": [
@@ -675,14 +916,22 @@
         "type": "church",
         "desc": "Tanza's parish church honors the Holy Cross and Saint Augustine of Hippo, recalling the town's old name of Santa Cruz de Malabon. The 1897 oath-taking took place within this church complex, and the shrine is the center of the August fiesta.",
         "tip": "See it together with the convent museum next door, then take a turn around Plaza de San Agustin in front.",
-        "photo_query": "Tanza Church Cavite"
+        "photo_query": "Tanza Church Cavite",
+        "commons_category": "Tanza Church"
       }
     ],
     "foods": [
-      { "name": "Pancit choca (pancit pusit)", "desc": "Rice noodles cooked black in squid or cuttlefish ink and garnished with kamias, fried garlic and chicharon; the dish is common in Tanza, Cavite City and Trece Martires." }
+      {
+        "name": "Pancit choca (pancit pusit)",
+        "desc": "Rice noodles cooked black in squid or cuttlefish ink and garnished with kamias, fried garlic and chicharon; the dish is common in Tanza, Cavite City and Trece Martires."
+      }
     ],
     "festivals": [
-      { "name": "Feast of Saint Augustine", "when": "August 28", "desc": "The town fiesta, preceded by the Grand Karakol street dancing on August 27." }
+      {
+        "name": "Feast of Saint Augustine",
+        "when": "August 28",
+        "desc": "The town fiesta, preceded by the Grand Karakol street dancing on August 27."
+      }
     ],
     "history": {
       "heading": "Santa Cruz de Malabon and the oath",
@@ -692,16 +941,35 @@
     "getting_there": {
       "intro": "Tanza is about 33 km southwest of Manila on the coastal Antero Soriano Highway.",
       "methods": [
-        { "icon": "car", "title": "By car via CAVITEX", "subtitle": "about 1 to 1.5 hours without heavy traffic", "detail": "Take CAVITEX and the Kalayaan Diversion Road, then the Antero Soriano Highway into Tanza." },
-        { "icon": "bus", "title": "By bus or baby bus", "subtitle": "1 to 2 hours", "detail": "Buses from PITX bound for Naic, Maragondon or Ternate pass through Tanza, and baby buses and jeepneys run from Zapote." }
+        {
+          "icon": "car",
+          "title": "By car via CAVITEX",
+          "subtitle": "about 1 to 1.5 hours without heavy traffic",
+          "detail": "Take CAVITEX and the Kalayaan Diversion Road, then the Antero Soriano Highway into Tanza."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus or baby bus",
+          "subtitle": "1 to 2 hours",
+          "detail": "Buses from PITX bound for Naic, Maragondon or Ternate pass through Tanza, and baby buses and jeepneys run from Zapote."
+        }
       ],
       "footer": "Tricycles get you around the poblacion."
     },
     "local_tip": "The museum is closed on Mondays. Do it the same morning as the Tejeros site in Rosario, so you see the election and the oath in the order they happened.",
     "faq": [
-      { "question": "Where did Aguinaldo take his oath as president?", "answer": "At the parish of Santa Cruz de Malabon, now Tanza, on the night of March 23, 1897. The convent hall now houses the Santa Cruz Convent Museum." },
-      { "question": "When is the Tanza museum open?", "answer": "It has opened Tuesday to Sunday, 8 a.m. to 5 p.m., with free entry. Confirm with the parish before a holiday visit." },
-      { "question": "What else is there to do in Tanza?", "answer": "Not much beyond the church and the museum. Combine it with the Tejeros site in Rosario and the heritage sites of Naic." }
+      {
+        "question": "Where did Aguinaldo take his oath as president?",
+        "answer": "At the parish of Santa Cruz de Malabon, now Tanza, on the night of March 23, 1897. The convent hall now houses the Santa Cruz Convent Museum."
+      },
+      {
+        "question": "When is the Tanza museum open?",
+        "answer": "It has opened Tuesday to Sunday, 8 a.m. to 5 p.m., with free entry. Confirm with the parish before a holiday visit."
+      },
+      {
+        "question": "What else is there to do in Tanza?",
+        "answer": "Not much beyond the church and the museum. Combine it with the Tejeros site in Rosario and the heritage sites of Naic."
+      }
     ],
     "tags": ["Revolution history", "Museum", "Heritage church", "Pancit choca"],
     "sources": [
@@ -774,8 +1042,16 @@
     ],
     "foods": [],
     "festivals": [
-      { "name": "Feast of the Santo Niño de Ternate", "when": "January 5 to 6", "desc": "The karakol street dance on the eve ends at the Maragondon River in Barangay San Jose, where the image crosses in a fluvial procession; the Baña bathing rite comes first, on December 31." },
-      { "name": "Hermanidad", "when": "Third Sunday of January", "desc": "A boy chosen as Hermano Mayor leads the devotion and dresses like the image for the dusk procession." }
+      {
+        "name": "Feast of the Santo Niño de Ternate",
+        "when": "January 5 to 6",
+        "desc": "The karakol street dance on the eve ends at the Maragondon River in Barangay San Jose, where the image crosses in a fluvial procession; the Baña bathing rite comes first, on December 31."
+      },
+      {
+        "name": "Hermanidad",
+        "when": "Third Sunday of January",
+        "desc": "A boy chosen as Hermano Mayor leads the devotion and dresses like the image for the dusk procession."
+      }
     ],
     "history": {
       "heading": "The Merdicas of Bahra",
@@ -785,18 +1061,43 @@
     "getting_there": {
       "intro": "Ternate is about 57 km southwest of Manila at the end of the coastal road, where Governor's Drive meets the Ternate-Nasugbu Road.",
       "methods": [
-        { "icon": "bus", "title": "By bus from PITX", "subtitle": "about 2 to 3 hours", "detail": "Buses bound for Ternate leave the Parañaque Integrated Terminal Exchange and run via CAVITEX, Tanza and Naic." },
-        { "icon": "car", "title": "By car via CAVITEX", "subtitle": "about 1.5 to 2.5 hours", "detail": "Take CAVITEX and the Antero Soriano Highway to Naic, then Governor's Drive through Maragondon to Ternate; the Ternate-Nasugbu Road continues to Nasugbu." }
+        {
+          "icon": "bus",
+          "title": "By bus from PITX",
+          "subtitle": "about 2 to 3 hours",
+          "detail": "Buses bound for Ternate leave the Parañaque Integrated Terminal Exchange and run via CAVITEX, Tanza and Naic."
+        },
+        {
+          "icon": "car",
+          "title": "By car via CAVITEX",
+          "subtitle": "about 1.5 to 2.5 hours",
+          "detail": "Take CAVITEX and the Antero Soriano Highway to Naic, then Governor's Drive through Maragondon to Ternate; the Ternate-Nasugbu Road continues to Nasugbu."
+        }
       ],
       "footer": "Tricycles serve the town and the Pico de Loro jump-off; the resorts along the coast are easiest to reach by private car."
     },
     "local_tip": "Book your Pico de Loro slot first and plan the rest of the trip around it: the park opens only Wednesday to Saturday, and you will not get in without an online reservation.",
     "faq": [
-      { "question": "How do I climb Pico de Loro?", "answer": "Book a slot on the official online portal, since walk-ins are not allowed. The trail opens Wednesday to Saturday from the DENR station in Sapang I, Ternate, takes about 2 to 2.5 hours up, and the monolith is closed to climbing." },
-      { "question": "Can I stop at the Kaybiang Tunnel for photos?", "answer": "No. Since 2021 the tunnel has been a no-tourism zone: parking, loitering and selfies around it are banned, and illegally parked vehicles can be clamped." },
-      { "question": "Is Puerto Azul still open?", "answer": "Much of the old Puerto Azul resort has fallen into disrepair, and the land is being redeveloped after Bloomberry agreed in 2023 to buy about 279 hectares. Check before going, and use Caylabne or the Bucana resorts for a beach day." },
-      { "question": "What language do they speak in Ternate?", "answer": "Tagalog, plus Ternateño Chavacano, a Spanish-based creole kept alive by the descendants of the Merdicas who settled here in 1663." },
-      { "question": "Is Ternate a day trip from Manila?", "answer": "Yes, for a Pico de Loro hike or a beach day. Stay a night if you want to do both or watch the sunset from the resorts." }
+      {
+        "question": "How do I climb Pico de Loro?",
+        "answer": "Book a slot on the official online portal, since walk-ins are not allowed. The trail opens Wednesday to Saturday from the DENR station in Sapang I, Ternate, takes about 2 to 2.5 hours up, and the monolith is closed to climbing."
+      },
+      {
+        "question": "Can I stop at the Kaybiang Tunnel for photos?",
+        "answer": "No. Since 2021 the tunnel has been a no-tourism zone: parking, loitering and selfies around it are banned, and illegally parked vehicles can be clamped."
+      },
+      {
+        "question": "Is Puerto Azul still open?",
+        "answer": "Much of the old Puerto Azul resort has fallen into disrepair, and the land is being redeveloped after Bloomberry agreed in 2023 to buy about 279 hectares. Check before going, and use Caylabne or the Bucana resorts for a beach day."
+      },
+      {
+        "question": "What language do they speak in Ternate?",
+        "answer": "Tagalog, plus Ternateño Chavacano, a Spanish-based creole kept alive by the descendants of the Merdicas who settled here in 1663."
+      },
+      {
+        "question": "Is Ternate a day trip from Manila?",
+        "answer": "Yes, for a Pico de Loro hike or a beach day. Stay a night if you want to do both or watch the sunset from the resorts."
+      }
     ],
     "tags": ["Pico de Loro", "Beaches", "Kaybiang Tunnel", "Chavacano heritage", "Santo Niño"],
     "sources": [
@@ -855,12 +1156,27 @@
       }
     ],
     "foods": [
-      { "name": "Pancit choca (pancit pusit)", "desc": "Squid-ink rice noodles, a Cavite dish commonly cooked in Trece Martires as well as in Tanza and Cavite City." }
+      {
+        "name": "Pancit choca (pancit pusit)",
+        "desc": "Squid-ink rice noodles, a Cavite dish commonly cooked in Trece Martires as well as in Tanza and Cavite City."
+      }
     ],
     "festivals": [
-      { "name": "Thirteen Martyrs Day", "when": "September 12", "desc": "The death anniversary of the Thirteen Martyrs, marked with exhibits and reenactments of their execution." },
-      { "name": "Feast of Saint Jude Thaddeus", "when": "October 27 to 28", "desc": "The city fiesta at the Saint Jude Thaddeus Parish Church." },
-      { "name": "Araw ng Trece Martires", "when": "May 24", "desc": "The charter anniversary, celebrated since 2023 with the Festival of Hope." }
+      {
+        "name": "Thirteen Martyrs Day",
+        "when": "September 12",
+        "desc": "The death anniversary of the Thirteen Martyrs, marked with exhibits and reenactments of their execution."
+      },
+      {
+        "name": "Feast of Saint Jude Thaddeus",
+        "when": "October 27 to 28",
+        "desc": "The city fiesta at the Saint Jude Thaddeus Parish Church."
+      },
+      {
+        "name": "Araw ng Trece Martires",
+        "when": "May 24",
+        "desc": "The charter anniversary, celebrated since 2023 with the Festival of Hope."
+      }
     ],
     "history": {
       "heading": "A capital named for thirteen martyrs",
@@ -870,16 +1186,35 @@
     "getting_there": {
       "intro": "Trece Martires is in central Cavite where Governor's Drive meets the roads to Tanza and Indang.",
       "methods": [
-        { "icon": "bus", "title": "By bus from PITX", "subtitle": "about 1.5 to 2.5 hours", "detail": "Buses run from the Parañaque Integrated Terminal Exchange to Trece Martires." },
-        { "icon": "car", "title": "By car via CALAX", "subtitle": "about 1.5 hours without heavy traffic", "detail": "Take CALAX to its General Trias exit on Governor's Drive, about 7 km from the city center, then continue west." }
+        {
+          "icon": "bus",
+          "title": "By bus from PITX",
+          "subtitle": "about 1.5 to 2.5 hours",
+          "detail": "Buses run from the Parañaque Integrated Terminal Exchange to Trece Martires."
+        },
+        {
+          "icon": "car",
+          "title": "By car via CALAX",
+          "subtitle": "about 1.5 hours without heavy traffic",
+          "detail": "Take CALAX to its General Trias exit on Governor's Drive, about 7 km from the city center, then continue west."
+        }
       ],
       "footer": "Jeepneys link the city with Indang, Tanza, Naic and General Trias, and tricycles handle trips around town."
     },
     "local_tip": "Pair Trece with the upland towns: jeepneys run from here to Indang, and the coffee country of Amadeo and the Tagaytay ridge are a short drive beyond.",
     "faq": [
-      { "question": "Why is it called Trece Martires?", "answer": "It is Spanish for thirteen martyrs and honors the thirteen Caviteños executed by the Spanish on September 12, 1896. Each of the city's 13 barangays carries one of their names." },
-      { "question": "Is Trece Martires the capital of Cavite?", "answer": "Imus is the official capital under a 1977 decree, but most provincial offices, including the new capitol opened in 2025, are in Trece Martires." },
-      { "question": "Is there much to see?", "answer": "Only a few civic sights: the capitol, the martyrs' monument and the Saint Jude church. It is a short stop rather than a destination." }
+      {
+        "question": "Why is it called Trece Martires?",
+        "answer": "It is Spanish for thirteen martyrs and honors the thirteen Caviteños executed by the Spanish on September 12, 1896. Each of the city's 13 barangays carries one of their names."
+      },
+      {
+        "question": "Is Trece Martires the capital of Cavite?",
+        "answer": "Imus is the official capital under a 1977 decree, but most provincial offices, including the new capitol opened in 2025, are in Trece Martires."
+      },
+      {
+        "question": "Is there much to see?",
+        "answer": "Only a few civic sights: the capitol, the martyrs' monument and the Saint Jude church. It is a short stop rather than a destination."
+      }
     ],
     "tags": ["Thirteen Martyrs", "Provincial capitol", "Civic landmarks", "Governor's Drive"],
     "sources": [
@@ -915,10 +1250,17 @@
       }
     ],
     "foods": [
-      { "name": "Oyster mushrooms", "desc": "GMA's growers culture oyster mushrooms, the town's one-town-one-product, and the Kabuteño Festival cooking contest is built around them." }
+      {
+        "name": "Oyster mushrooms",
+        "desc": "GMA's growers culture oyster mushrooms, the town's one-town-one-product, and the Kabuteño Festival cooking contest is built around them."
+      }
     ],
     "festivals": [
-      { "name": "Kabuteño Festival", "when": "March, around the March 14 founding anniversary", "desc": "Started in 2005, it features street dancing such as the Sayaw sa Kabutehan, a trade fair and a culinary contest with mushrooms as the main ingredient; in 2024 the highlight fell on March 9." }
+      {
+        "name": "Kabuteño Festival",
+        "when": "March, around the March 14 founding anniversary",
+        "desc": "Started in 2005, it features street dancing such as the Sayaw sa Kabutehan, a trade fair and a culinary contest with mushrooms as the main ingredient; in 2024 the highlight fell on March 9."
+      }
     ],
     "history": {
       "heading": "From resettlement site to mushroom town",
@@ -928,15 +1270,29 @@
     "getting_there": {
       "intro": "GMA is about 42 km south of Manila and 17 km east of Trece Martires.",
       "methods": [
-        { "icon": "car", "title": "By car via SLEX", "subtitle": "about 1 to 1.5 hours", "detail": "Exit SLEX at Carmona and follow Governor's Drive west into GMA." }
+        {
+          "icon": "car",
+          "title": "By car via SLEX",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Exit SLEX at Carmona and follow Governor's Drive west into GMA."
+        }
       ],
       "footer": "Jeepneys and tricycles serve the town."
     },
     "local_tip": "If you come for the Kabuteño Festival, ask at the municipal hall where to buy fresh mushrooms or mushroom products straight from local growers.",
     "faq": [
-      { "question": "Why is GMA called the Mushroom Capital of Cavite?", "answer": "Mushroom culture, mostly oyster mushrooms, is the town's main product, and the Kabuteño Festival celebrates it every March." },
-      { "question": "When is the Kabuteño Festival?", "answer": "In March, around the founding anniversary on March 14; in 2024 the highlight fell on March 9. Check with the municipality for the current date." },
-      { "question": "Is GMA worth visiting?", "answer": "Mainly for the festival. The rest of the year it is a residential town with few sights, so pair it with Silang or Tagaytay." }
+      {
+        "question": "Why is GMA called the Mushroom Capital of Cavite?",
+        "answer": "Mushroom culture, mostly oyster mushrooms, is the town's main product, and the Kabuteño Festival celebrates it every March."
+      },
+      {
+        "question": "When is the Kabuteño Festival?",
+        "answer": "In March, around the founding anniversary on March 14; in 2024 the highlight fell on March 9. Check with the municipality for the current date."
+      },
+      {
+        "question": "Is GMA worth visiting?",
+        "answer": "Mainly for the festival. The rest of the year it is a residential town with few sights, so pair it with Silang or Tagaytay."
+      }
     ],
     "tags": ["Mushrooms", "Kabuteño Festival", "Local festival"],
     "sources": [
@@ -968,19 +1324,49 @@
     "getting_there": {
       "intro": "Cavite borders Metro Manila, so most visitors come by road: the coastal towns through CAVITEX and the highlands through SLEX, CALAX or Aguinaldo Highway.",
       "methods": [
-        { "icon": "car", "title": "By car via CAVITEX", "subtitle": "1 to 2.5 hours", "detail": "CAVITEX runs along the Manila Bay coast to Kawit, and the Antero Soriano Highway and Governor's Drive continue to Noveleta, Rosario, Tanza, Naic, Maragondon and Ternate." },
-        { "icon": "car", "title": "By car via SLEX and CALAX", "subtitle": "1.5 to 3 hours to Tagaytay", "detail": "For the highlands, exit SLEX at Santa Rosa for Santa Rosa-Tagaytay Road, or take CALAX, open from Biñan to General Trias in 2026, to the Silang exits and Aguinaldo Highway." },
-        { "icon": "bus", "title": "By bus from PITX", "subtitle": "1 to 3 hours", "detail": "Buses from the Parañaque Integrated Terminal Exchange serve Tagaytay, Naic, Trece Martires, Cavite City and Ternate." }
+        {
+          "icon": "car",
+          "title": "By car via CAVITEX",
+          "subtitle": "1 to 2.5 hours",
+          "detail": "CAVITEX runs along the Manila Bay coast to Kawit, and the Antero Soriano Highway and Governor's Drive continue to Noveleta, Rosario, Tanza, Naic, Maragondon and Ternate."
+        },
+        {
+          "icon": "car",
+          "title": "By car via SLEX and CALAX",
+          "subtitle": "1.5 to 3 hours to Tagaytay",
+          "detail": "For the highlands, exit SLEX at Santa Rosa for Santa Rosa-Tagaytay Road, or take CALAX, open from Biñan to General Trias in 2026, to the Silang exits and Aguinaldo Highway."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus from PITX",
+          "subtitle": "1 to 3 hours",
+          "detail": "Buses from the Parañaque Integrated Terminal Exchange serve Tagaytay, Naic, Trece Martires, Cavite City and Ternate."
+        }
       ],
       "footer": "Jeepneys, Cavite's distinctive baby buses and tricycles cover the towns, and ferries link Manila with Cavite City. A car makes the highland farms and the west coast far easier, but expect heavy traffic on Aguinaldo Highway on weekends."
     },
     "local_tip": "Split the province by direction to avoid backtracking through traffic: the coast road (Kawit, Noveleta, Rosario, Tanza, Naic, Maragondon, Ternate) on one trip and Aguinaldo Highway up to Silang, Tagaytay and the coffee towns on another. Eat bulalo and buy buko pie in Tagaytay, take home tinapa from Rosario and coffee from Amadeo, and look for pancit pusit and bibingkoy in Cavite City.",
     "faq": [
-      { "question": "How many days do I need for Cavite?", "answer": "Three to four days: one for the heritage towns of Kawit, Noveleta, Rosario, Tanza and Naic, one or two in Tagaytay and the highland farms, and one for Ternate's beaches or a Pico de Loro hike." },
-      { "question": "Why is Cavite called the Historical Capital of the Philippines?", "answer": "Much of the 1896 revolution was fought in its towns, the first revolutionary government was elected at Tejeros, and independence was proclaimed from Aguinaldo's house in Kawit on June 12, 1898." },
-      { "question": "Can I visit Taal Volcano from Tagaytay?", "answer": "No. Taal stayed at Alert Level 1 through late 2026 with occasional small eruptions, and PHIVOLCS prohibits entry to Volcano Island and advises against boating on the lake. The ridge viewpoints are the safe way to see it." },
-      { "question": "What food should I try in Cavite?", "answer": "Bulalo, crispy tawilis and buko pie in Tagaytay, tinapa from Rosario, pancit pusit (pancit choca) and bibingkoy from Cavite City, and coffee from Amadeo and Indang." },
-      { "question": "Where can I hike in Cavite?", "answer": "Mount Pico de Loro, booked online and started from Ternate, and Mount Marami with its Silyang Bato in the Maragondon mountains. Both lie in the Mounts Palay-Palay and Mataas-na-Gulod Protected Landscape." }
+      {
+        "question": "How many days do I need for Cavite?",
+        "answer": "Three to four days: one for the heritage towns of Kawit, Noveleta, Rosario, Tanza and Naic, one or two in Tagaytay and the highland farms, and one for Ternate's beaches or a Pico de Loro hike."
+      },
+      {
+        "question": "Why is Cavite called the Historical Capital of the Philippines?",
+        "answer": "Much of the 1896 revolution was fought in its towns, the first revolutionary government was elected at Tejeros, and independence was proclaimed from Aguinaldo's house in Kawit on June 12, 1898."
+      },
+      {
+        "question": "Can I visit Taal Volcano from Tagaytay?",
+        "answer": "No. Taal stayed at Alert Level 1 through late 2026 with occasional small eruptions, and PHIVOLCS prohibits entry to Volcano Island and advises against boating on the lake. The ridge viewpoints are the safe way to see it."
+      },
+      {
+        "question": "What food should I try in Cavite?",
+        "answer": "Bulalo, crispy tawilis and buko pie in Tagaytay, tinapa from Rosario, pancit pusit (pancit choca) and bibingkoy from Cavite City, and coffee from Amadeo and Indang."
+      },
+      {
+        "question": "Where can I hike in Cavite?",
+        "answer": "Mount Pico de Loro, booked online and started from Ternate, and Mount Marami with its Silyang Bato in the Maragondon mountains. Both lie in the Mounts Palay-Palay and Mataas-na-Gulod Protected Landscape."
+      }
     ],
     "tags": ["Revolution history", "Tagaytay", "Taal views", "Coffee farms", "Hiking", "Beaches"],
     "sources": [

@@ -144,7 +144,14 @@
         "answer": "Yes for a park day. People's Park has a dancing fountain, a playground and a mini zoo, and the Family Park has an aviary and an interactive fountain."
       }
     ],
-    "tags": ["Heritage church", "Pío Valenzuela", "Fatima shrine", "City parks", "Fishing village", "Putong polo"],
+    "tags": [
+      "Heritage church",
+      "Pío Valenzuela",
+      "Fatima shrine",
+      "City parks",
+      "Fishing village",
+      "Putong polo"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Valenzuela,_Metro_Manila",
       "https://valenzuela.gov.ph/landmarks/",
@@ -179,7 +186,8 @@
         "type": "heritage",
         "desc": "Built by the Augustinian Recollect parish priest Fr. Diego Cera, who began in 1816 and finished in 1824, the organ has 1,031 pipes, 902 of them bamboo; only the trumpet stops are metal. It was restored by Johannes Klais Orgelbau in Germany in 1973 to 1974, came home in 1975, and was declared a National Cultural Treasure by the National Museum on November 24, 2003.",
         "tip": "The city lists daily visits from 8 am to noon and 2 to 6 pm, when the organ is played; enter through the Antillan House, where the Bamboo Organ Foundation runs a small museum and souvenir shop.",
-        "photo_query": "Las Pinas Bamboo Organ"
+        "photo_query": "Las Pinas Bamboo Organ",
+        "commons_category": "Las Piñas Bamboo Organ"
       },
       {
         "name": "St. Joseph Parish Church (Las Piñas Church)",
@@ -193,7 +201,8 @@
         "type": "heritage",
         "desc": "A restoration of the old district along Fr. Diego Cera Avenue that began in 1995 under Republic Act 8003, with Spanish-style lamp posts, bollards, adobe walls and clay planters based on preliminary designs by architect Bobby Mañosa. The law named the church and organ, the Old District Hospital, the Las Piñas Bridge, the Father Diego Cera Bridge and the old salt beds as tourist sites, and the Irasan Center, built in 2005, has a salt bed demonstration recalling the town's lost salt industry.",
         "tip": "Walk a stretch before or after the organ tour, and look for the boundary arch with Parañaque, made of steel and concrete to resemble intertwined bamboo.",
-        "photo_query": "Las Pinas Historical Corridor Diego Cera Avenue"
+        "photo_query": "Las Pinas Historical Corridor Diego Cera Avenue",
+        "commons_category": "Las Piñas City Historical Corridor"
       },
       {
         "name": "Nature Church (Mary Immaculate Parish)",
@@ -960,7 +969,8 @@
         "type": "landmark",
         "desc": "A memorial to the 1896 Revolution, also called the Dulumbayan Memorial Monument, one of the few historical landmarks in town along with the municipal hall and the plaza.",
         "tip": "It takes a few minutes; see it on a walk around the town center.",
-        "photo_query": "Dulumbayan Memorial Monument Pateros"
+        "photo_query": "Dulumbayan Memorial Monument Pateros",
+        "commons_category": "Heroes of 1896 Revolution Memorial in Pateros"
       }
     ],
     "foods": [

@@ -3008,6 +3008,10 @@ class BlockRenderer
             $items = $keep;
         }
         if (!$items) return '';
+        if (!array_filter($items, fn ($i) => empty($i['fallback']))) {
+            $heading = 'More travel reads';
+            $intro = 'Trip plans and guides from other parts of the Philippines.';
+        }
 
         $out = '<section class="not-prose my-12">';
         $out .= '<h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-2">' . $this->e($heading) . '</h2>';
@@ -3106,7 +3110,7 @@ class BlockRenderer
                 ->get(['title', 'slug', 'excerpt', 'cover_path', 'tags', 'published_at']);
             foreach ($recent as $r) {
                 $tag = explode(',', (string) $r->tags)[0] ?? '';
-                $scored[] = ['post' => $r, 'tag' => trim($tag)];
+                $scored[] = ['post' => $r, 'tag' => trim($tag), 'fallback' => true];
             }
         }
 
@@ -3124,6 +3128,8 @@ class BlockRenderer
                 // wired into the payload as an empty string keeps the
                 // shape stable for admins who might re-enable it.
                 'meta' => '',
+                // no tag matched: recent posts from anywhere, so the band must not call them reads on this area
+                'fallback' => !empty($row['fallback']),
             ];
         }
         return $items;

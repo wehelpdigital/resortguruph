@@ -1114,5 +1114,980 @@
         "published": "2021-09-13",
         "reason": "2021 trip into the Candaba Swamp, the wetland and bird sanctuary the town is known for",
         "checked": "2026-12-07"
+    },
+    {
+        "key": "dapitan-zamboanga-del-norte",
+        "location": "Dapitan, Zamboanga del Norte",
+        "pages": [
+            "tourist-spots-in-dapitan-zamboanga-del-norte"
+        ],
+        "video_id": "G9K8y731Mdg",
+        "title": "Dapitan City, Zamboanga Del Norte, Philippines DIY Travel Vlog | Itinerary, Budget & Expenses",
+        "channel": "mark ceniza",
+        "published": "2023-05-17",
+        "reason": "Same place: Dapitan City travel vlog with its tourist spots",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "mexico-pampanga",
+        "location": "Mexico, Pampanga",
+        "pages": [
+            "tourist-spots-in-mexico-pampanga"
+        ],
+        "video_id": "beeQ0hAPbvo",
+        "title": "MEXICO An Agricultural Town Ready for Cityhood | Pampanga Road Trip No. 13 | Philippines | 4K",
+        "channel": "The Stroll Guys",
+        "published": "2023-05-09",
+        "reason": "4K road trip through Mexico town, Pampanga: church, plaza and streets",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "paniqui-tarlac",
+        "location": "Paniqui, Tarlac",
+        "pages": [
+            "tourist-spots-in-paniqui-tarlac"
+        ],
+        "video_id": "PlfFIW_AJw8",
+        "title": "Tarlac Road Trip No. 10 PANIQUI | Central Luzon, Philippines | Driving Tour | 4K",
+        "channel": "The Stroll Guys",
+        "published": "2024-01-23",
+        "reason": "4K driving tour of Paniqui town, Tarlac (Stroll Guys road trip series)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "gerona-tarlac",
+        "location": "Gerona, Tarlac",
+        "pages": [
+            "tourist-spots-in-gerona-tarlac"
+        ],
+        "video_id": "Qy7vq0D0zo8",
+        "title": "Tarlac Road Trip No. 6 GERONA | Central Luzon, Philippines | Driving Tour | 4K",
+        "channel": "The Stroll Guys",
+        "published": "2024-01-14",
+        "reason": "4K driving tour of Gerona town, Tarlac (Stroll Guys road trip series)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "jaen-nueva-ecija",
+        "location": "Jaen, Nueva Ecija",
+        "pages": [
+            "tourist-spots-in-jaen-nueva-ecija"
+        ],
+        "video_id": "lY8xHQMsgx8",
+        "title": "Exploring the inner streets of Jaen, Nueva Ecija | Philippines | Road Trip | 4K",
+        "channel": "The Stroll Guys",
+        "published": "2023-07-14",
+        "reason": "4K road trip through the streets of Jaen, Nueva Ecija",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "aliaga-nueva-ecija",
+        "location": "Aliaga, Nueva Ecija",
+        "pages": [
+            "tourist-spots-in-aliaga-nueva-ecija"
+        ],
+        "video_id": "R7-KvR6fLDQ",
+        "title": "Exploring the town of Aliaga, Nueva Ecija to SCTEX via CLLEX | 2023 Update | 4K",
+        "channel": "The Stroll Guys",
+        "published": "2023-07-21",
+        "reason": "4K driving tour of Aliaga town, Nueva Ecija",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "cabiao-nueva-ecija",
+        "location": "Cabiao, Nueva Ecija",
+        "pages": [
+            "tourist-spots-in-cabiao-nueva-ecija"
+        ],
+        "video_id": "ego4UNKP1qs",
+        "title": "Let's visit the progressive town of Cabiao, Nueva Ecija | Philippines | Driving Tour | 4K",
+        "channel": "The Stroll Guys",
+        "published": "2023-07-01",
+        "reason": "4K driving tour of Cabiao town, Nueva Ecija",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "talavera-nueva-ecija",
+        "location": "Talavera, Nueva Ecija",
+        "pages": [
+            "tourist-spots-in-talavera-nueva-ecija"
+        ],
+        "video_id": "62YNlUI7r_U",
+        "title": "Driving tour: Talavera, Nueva Ecija | 2021",
+        "channel": "RCBtrips",
+        "published": "2021-10-30",
+        "reason": "Driving tour of Talavera town, Nueva Ecija (8 min)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "pulilan-bulacan",
+        "location": "Pulilan, Bulacan",
+        "pages": [
+            "tourist-spots-in-pulilan-bulacan"
+        ],
+        "video_id": "ZIpAVJN3QAU",
+        "title": "🚙 4K Pulilan Bulacan Driving Tour | Home of the Kneeling Carabao Festival!",
+        "channel": "The Stroll Guys",
+        "published": "2026-08-14",
+        "reason": "4K driving tour of Pulilan, Bulacan, home of the Kneeling Carabao Festival",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "bustos-bulacan",
+        "location": "Bustos, Bulacan",
+        "pages": [
+            "tourist-spots-in-bustos-bulacan"
+        ],
+        "video_id": "X6BCfdBIS6o",
+        "title": "BUSTOS Bulacan Road Trip No. 11 | Driving Tour 4K",
+        "channel": "The Stroll Guys",
+        "published": "2023-01-19",
+        "reason": "4K driving tour of Bustos town, Bulacan (Stroll Guys road trip series)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "bocaue-bulacan",
+        "location": "Bocaue, Bulacan",
+        "pages": [
+            "tourist-spots-in-bocaue-bulacan"
+        ],
+        "video_id": "nJ8It_bEdnE",
+        "title": "EXPLORING BOCAUE STREETS",
+        "channel": "Layas Trav",
+        "published": "2023-06-28",
+        "reason": "Street tour of Bocaue town, Bulacan (2023)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "do-a-remedios-trinidad-bulacan",
+        "location": "Doña Remedios Trinidad, Bulacan",
+        "pages": [
+            "tourist-spots-in-dona-remedios-trinidad-bulacan"
+        ],
+        "video_id": "85KXP195bm0",
+        "title": "Biyahe ni Drew: Biyahero Drew, binisita ang 13 falls ng Doña Remedios Trinidad, Bulacan!",
+        "channel": "GMA Public Affairs",
+        "published": "2022-02-01",
+        "reason": "Biyahe ni Drew (GMA) visits the 13 falls of Dona Remedios Trinidad, Bulacan",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "macabebe-pampanga",
+        "location": "Macabebe, Pampanga",
+        "pages": [
+            "tourist-spots-in-macabebe-pampanga"
+        ],
+        "video_id": "jlzwHYpxSWQ",
+        "title": "MACABEBE The Center of Kapampangan Culture in the older days | Pampanga Road Trip No. 10 | 4K",
+        "channel": "The Stroll Guys",
+        "published": "2023-05-04",
+        "reason": "4K road trip through Macabebe, one of Pampanga's oldest towns (Stroll Guys series)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "san-luis-pampanga",
+        "location": "San Luis, Pampanga",
+        "pages": [
+            "tourist-spots-in-san-luis-pampanga"
+        ],
+        "video_id": "i-mNyA6LIHQ",
+        "title": "Drive Tour San Luis Pampanga Philippines",
+        "channel": "Emily and Son Travel & Food",
+        "published": "2022-01-31",
+        "reason": "Driving tour of San Luis town, Pampanga (2022)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "dinalupihan-bataan",
+        "location": "Dinalupihan, Bataan",
+        "pages": [
+            "tourist-spots-in-dinalupihan-bataan"
+        ],
+        "video_id": "RFBKd5sV1mI",
+        "title": "Dinalupihan Bataan Walking Tour | The Home of World War II First Line of Defense Memorial",
+        "channel": "EG Travels TV",
+        "published": "2025-06-28",
+        "reason": "Walking tour of Dinalupihan, Bataan, including the WWII First Line of Defense memorial",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "mariveles-bataan",
+        "location": "Mariveles, Bataan",
+        "pages": [
+            "tourist-spots-in-mariveles-bataan"
+        ],
+        "video_id": "T0NpHGPNDHM",
+        "title": "‘Five fingers’ island sa Mariveles, Bataan, bisitahin! | Biyahe ni Drew",
+        "channel": "GMA Public Affairs",
+        "published": "2025-08-25",
+        "reason": "Biyahe ni Drew (GMA) visits the Five Fingers coves of Mariveles, Bataan",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "initao-misamis-oriental",
+        "location": "Initao, Misamis Oriental",
+        "pages": [
+            "tourist-spots-in-initao-misamis-oriental"
+        ],
+        "video_id": "izpPLE9BAbc",
+        "title": "Exploring Initao’s Nature Sanctuary by the Sea",
+        "channel": "21 𝐒𝐇𝐀𝐃𝐄𝐒 𝒐𝒇 𝐁𝐋𝐔𝐄",
+        "published": "2026-03-01",
+        "reason": "Tour of the Initao-Libertad nature sanctuary by the sea, Initao, Misamis Oriental",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "balingasag-misamis-oriental",
+        "location": "Balingasag, Misamis Oriental",
+        "pages": [
+            "tourist-spots-in-balingasag-misamis-oriental"
+        ],
+        "video_id": "UB1MReN875s",
+        "title": "POBLACION, BALINGASAG, MISAMIS ORENTAL- One of the progressive towns in  Misamis Oriental 2024",
+        "channel": "TRiP ni ToniO",
+        "published": "2024-03-06",
+        "reason": "Tour of the poblacion of Balingasag, Misamis Oriental (2024)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "manolo-fortich-bukidnon",
+        "location": "Manolo Fortich, Bukidnon",
+        "pages": [
+            "tourist-spots-in-manolo-fortich-bukidnon"
+        ],
+        "video_id": "A8urW-rzizA",
+        "title": "Dahilayan Adventure and Forest Park in Manolo Fortich Bukidnon",
+        "channel": "Leonard Calma",
+        "published": "2024-06-01",
+        "reason": "Visit to Dahilayan Adventure and Forest Park, Manolo Fortich's best-known attraction",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "impasug-ong-bukidnon",
+        "location": "Impasug-ong, Bukidnon",
+        "pages": [
+            "tourist-spots-in-impasug-ong-bukidnon"
+        ],
+        "video_id": "u-NVuCX6UV0",
+        "title": "CEDAR, Impasugong, Bukidnon | Travel Vlog, Tourist Spots and Places to Visit | Amazing Waterfalls",
+        "channel": "mark ceniza",
+        "published": "2022-09-06",
+        "reason": "Travel vlog at CEDAR nature reserve and its waterfalls, Impasugong, Bukidnon",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "valencia-bukidnon",
+        "location": "Valencia, Bukidnon",
+        "pages": [
+            "tourist-spots-in-valencia-bukidnon"
+        ],
+        "video_id": "EZmoywbzmgY",
+        "title": "Valencia City, Bukidnon Downtown Walking Tour | City of Golden Harvest",
+        "channel": "mark ceniza",
+        "published": "2022-08-18",
+        "reason": "Downtown walking tour of Valencia City, Bukidnon",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "sogod-southern-leyte",
+        "location": "Sogod, Southern Leyte",
+        "pages": [
+            "tourist-spots-in-sogod-southern-leyte"
+        ],
+        "video_id": "mCTRqIvB5Z0",
+        "title": "Sogod Southern Leyte town tour #southernleyte",
+        "channel": "Bee Amaze",
+        "published": "2024-03-02",
+        "reason": "Town tour of Sogod, Southern Leyte (2024)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "san-juan-southern-leyte",
+        "location": "San Juan, Southern Leyte",
+        "pages": [
+            "tourist-spots-in-san-juan-southern-leyte"
+        ],
+        "video_id": "lEorhb0CBU4",
+        "title": "QUICK TOUR TO SAN JUAN, (CABALIAN) SOUTHERN LEYTE ||  SUROY SA Pacific!|| Up Close and at  Present",
+        "channel": "Van Dhing TV",
+        "published": "2021-09-20",
+        "reason": "Quick tour of San Juan (Cabalian), Southern Leyte, 2021",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "matalom-leyte",
+        "location": "Matalom, Leyte",
+        "pages": [
+            "tourist-spots-in-matalom-leyte"
+        ],
+        "video_id": "W159FvegMnQ",
+        "title": "CANIGAO ISLANDS & MAHAYAHAY FALLS, MATALOM LEYTE",
+        "channel": "Your Travel Partner",
+        "published": "2024-06-03",
+        "reason": "Canigao Island and Mahayahay Falls, the main sights of Matalom, Leyte (2024)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "marabut-samar",
+        "location": "Marabut, Samar",
+        "pages": [
+            "tourist-spots-in-marabut-samar"
+        ],
+        "video_id": "kl2tXuLUym4",
+        "title": "Rock Formations at Caluwayan Palm Island Resort in Marabut, Samar (4K HD)",
+        "channel": "Javier Fam Adventures",
+        "published": "2021-03-23",
+        "reason": "4K footage of the Marabut rock formations off Caluwayan, Samar",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "catarman-northern-samar",
+        "location": "Catarman, Northern Samar",
+        "pages": [
+            "tourist-spots-in-catarman-northern-samar"
+        ],
+        "video_id": "9rLft3ePHks",
+        "title": "CATARMAN, NORTHERN SAMAR | PHILIPPINES | Exploring Catarman N. Samar",
+        "channel": "Dadeedan",
+        "published": "2025-06-25",
+        "reason": "Exploring Catarman, capital of Northern Samar (2025 town tour)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "sibutad-zamboanga-del-norte",
+        "location": "Sibutad, Zamboanga del Norte",
+        "pages": [
+            "tourist-spots-in-sibutad-zamboanga-del-norte"
+        ],
+        "video_id": "3g3Yt55C6c4",
+        "title": "PIÑAHON ISLAND OF SIBUTAD ZAMBOANGA DEL NORTE PHILIPPINES / BEAUTIFUL ISLAND",
+        "channel": "John Leo TV",
+        "published": "2022-01-04",
+        "reason": "Visit to Pinahon Island, the best-known sight of Sibutad, Zamboanga del Norte",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "ramon-isabela",
+        "location": "Ramon, Isabela",
+        "pages": [
+            "tourist-spots-in-ramon-isabela"
+        ],
+        "video_id": "ZSR2Ch7aoEo",
+        "title": "MAGAT DAM: SOUTHEAST ASIA'S FIRST LARGE MULTIPURPOSE DAM || CAGAYAN VALLEY TOURIST SPOTS || ISABELA.",
+        "channel": "Vitto Viajero",
+        "published": "2024-05-13",
+        "reason": "Magat Dam, the landmark of Ramon, Isabela: visit and tour (2024)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "ilagan-isabela",
+        "location": "Ilagan, Isabela",
+        "pages": [
+            "tourist-spots-in-ilagan-isabela"
+        ],
+        "video_id": "e5XiPfRdVm0",
+        "title": "Driving tour: Ilagan City, Isabela",
+        "channel": "RCBtrips",
+        "published": "2023-09-15",
+        "reason": "Driving tour of Ilagan City, Isabela (2023)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "dupax-del-sur-nueva-vizcaya",
+        "location": "Dupax del Sur, Nueva Vizcaya",
+        "pages": [
+            "tourist-spots-in-dupax-del-sur-nueva-vizcaya"
+        ],
+        "video_id": "XKqxSgds244",
+        "title": "DUPAX DEL SUR Nueva Vizcaya Road Trip No.9 | The Heritage Capital of Nueva Vizcaya",
+        "channel": "The Stroll Guys",
+        "published": "2025-10-10",
+        "reason": "Road trip through Dupax del Sur, heritage capital of Nueva Vizcaya (2025)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "bambang-nueva-vizcaya",
+        "location": "Bambang, Nueva Vizcaya",
+        "pages": [
+            "tourist-spots-in-bambang-nueva-vizcaya"
+        ],
+        "video_id": "NmEJlouFWu4",
+        "title": "Driving tour: Bambang, Nueva Vizcaya",
+        "channel": "RCBtrips",
+        "published": "2023-08-25",
+        "reason": "Driving tour of Bambang town, Nueva Vizcaya (2023)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "gattaran-cagayan",
+        "location": "Gattaran, Cagayan",
+        "pages": [
+            "tourist-spots-in-gattaran-cagayan"
+        ],
+        "video_id": "nbTlo2rPnPA",
+        "title": "The Most Relaxing Road in the North? 🌅 Afternoon Drive in Gattaran, Cagayan [4K]",
+        "channel": "The Stroll Guys",
+        "published": "2026-02-20",
+        "reason": "4K scenic drive through Gattaran, Cagayan (2026)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "calayan-cagayan",
+        "location": "Calayan, Cagayan",
+        "pages": [
+            "tourist-spots-in-calayan-cagayan"
+        ],
+        "video_id": "u4mIHy3qdu4",
+        "title": "CALAYAN ISLAND",
+        "channel": "Abrenian Adventurer",
+        "published": "2026-05-01",
+        "reason": "Travel video of Calayan Island, Babuyan group, Cagayan (2026)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "kiangan-ifugao",
+        "location": "Kiangan, Ifugao",
+        "pages": [
+            "tourist-spots-in-kiangan-ifugao"
+        ],
+        "video_id": "C02wiz8iAg0",
+        "title": "KIANGAN IFUGAO | Fly by Drone 4K UHD| Philippines",
+        "channel": "AL UYAMI",
+        "published": "2021-08-02",
+        "reason": "4K drone footage over Kiangan, Ifugao (2021)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "tayum-abra",
+        "location": "Tayum, Abra",
+        "pages": [
+            "tourist-spots-in-tayum-abra"
+        ],
+        "video_id": "5keYkH8Ctok",
+        "title": "Historic Scenes Of Tayum Abra",
+        "channel": "Tupakz vlog",
+        "published": "2020-11-16",
+        "reason": "Tour of the historic sights of Tayum, Abra, including its Baroque church",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "itogon-benguet",
+        "location": "Itogon, Benguet",
+        "pages": [
+            "tourist-spots-in-itogon-benguet"
+        ],
+        "video_id": "zvegOcEdJdU",
+        "title": "Mt. Ulap, Itogon, Benguet | Must Visit & Hike When In Benguet",
+        "channel": "Mija Belu",
+        "published": "2020-08-30",
+        "reason": "Mt. Ulap hike in Itogon, Benguet, the town's best-known attraction",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "samboan-cebu",
+        "location": "Samboan, Cebu",
+        "pages": [
+            "tourist-spots-in-samboan-cebu"
+        ],
+        "video_id": "_ZBysh6B2go",
+        "title": "Trip to Samboan, Cebu Known as People’s Paradise Day 1",
+        "channel": "CebuanoGuy Clarus",
+        "published": "2020-11-11",
+        "reason": "Trip to Samboan, Cebu: falls, viewpoints and town",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "dalaguete-cebu",
+        "location": "Dalaguete, Cebu",
+        "pages": [
+            "tourist-spots-in-dalaguete-cebu"
+        ],
+        "video_id": "3XecNkEOl_o",
+        "title": "DALAGUETE TOWN Walking Tour | The Vegetable Basket of CEBU",
+        "channel": "Kadang Pinas Tours",
+        "published": "2024-03-20",
+        "reason": "Walking tour of Dalaguete town, Cebu: church, plaza and market (2024)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "bogo-cebu",
+        "location": "Bogo City, Cebu",
+        "pages": [
+            "tourist-spots-in-bogo-city-cebu"
+        ],
+        "video_id": "lTNW0LFrJvQ",
+        "title": "BOGO CITY WALKING TOUR - NORTHERN CEBU TRIP | CEBU PHILIPPINES",
+        "channel": "The FilAm Life ",
+        "published": "2023-06-04",
+        "reason": "Walking tour of Bogo City, northern Cebu (2023)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "sibonga-cebu",
+        "location": "Sibonga, Cebu",
+        "pages": [
+            "tourist-spots-in-sibonga-cebu"
+        ],
+        "video_id": "C_hStXrHWic",
+        "title": "Sibonga Cebu Day Trip: Local Market and Hidden Gems | Cebu Philippines",
+        "channel": "Ate Mira Vlogs",
+        "published": "2025-04-18",
+        "reason": "Day trip around Sibonga, Cebu: market and local sights (2025)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "baclayon-bohol",
+        "location": "Baclayon, Bohol",
+        "pages": [
+            "tourist-spots-in-baclayon-bohol"
+        ],
+        "video_id": "Vc9m2_sKQKs",
+        "title": "Beauty in Bohol! Baclayon, 400 year old church! Friendly fisherman beautiful people, Positive vibes!",
+        "channel": "Millennial Legends",
+        "published": "2023-02-15",
+        "reason": "Baclayon, Bohol: the 400-year-old church and the seaside town (2023)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "valencia-bohol",
+        "location": "Valencia, Bohol",
+        "pages": [
+            "tourist-spots-in-valencia-bohol"
+        ],
+        "video_id": "sOOfOtGsB3s",
+        "title": "Welcome to Valencia Bohol",
+        "channel": "LGU Valencia Bohol",
+        "published": "2021-01-14",
+        "reason": "Official LGU Valencia, Bohol tourism video",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "danao-bohol",
+        "location": "Danao, Bohol",
+        "pages": [
+            "tourist-spots-in-danao-bohol"
+        ],
+        "video_id": "PIrNOyFPRCs",
+        "title": "Exploring Bat Colony in Danao, Bohol",
+        "channel": "Macjem Estose",
+        "published": "2020-02-17",
+        "reason": "Visit to the bat colony in Danao, Bohol",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "loboc-bohol",
+        "location": "Loboc, Bohol",
+        "pages": [
+            "tourist-spots-in-loboc-bohol"
+        ],
+        "video_id": "A-L0JhSDss8",
+        "title": "Loay-Loboc Bohol River Cruise",
+        "channel": "NoMSeTV",
+        "published": null,
+        "reason": "The Loay-Loboc river cruise is Loboc's main attraction",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "enrique-villanueva-siquijor",
+        "location": "Enrique Villanueva, Siquijor",
+        "pages": [
+            "tourist-spots-in-enrique-villanueva-siquijor"
+        ],
+        "video_id": "62D6C4dcyo0",
+        "title": "Exploring TALINGTING ( Enrique Villanueva ) Siquijor",
+        "channel": "OFFTOROAD VLOG",
+        "published": "2025-06-06",
+        "reason": "Exploring Talingting and the hill roads of Enrique Villanueva, Siquijor (2025)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "jordan-guimaras",
+        "location": "Jordan, Guimaras",
+        "pages": [
+            "tourist-spots-in-jordan-guimaras"
+        ],
+        "video_id": "daDj9ZuJGQg",
+        "title": "THE RELAXING NATAGO BEACH JORDAN GUIMARAS ISLAND PHILIPPINES",
+        "channel": "Gerry's Passion",
+        "published": "2022-07-18",
+        "reason": "Natago Beach in Jordan, Guimaras (2022)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "culasi-antique",
+        "location": "Culasi, Antique",
+        "pages": [
+            "tourist-spots-in-culasi-antique"
+        ],
+        "video_id": "OOPpWXyv_so",
+        "title": "MARARISON ISLAND CULASI ANTIQUE | MALALISON",
+        "channel": "Learning by Grace",
+        "published": "2025-06-26",
+        "reason": "Mararison (Malalison) Island, the best-known sight of Culasi, Antique (2025)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "janiuay-iloilo",
+        "location": "Janiuay, Iloilo",
+        "pages": [
+            "tourist-spots-in-janiuay-iloilo"
+        ],
+        "video_id": "geuhYPX3sCk",
+        "title": "Journey to Mt. Iday, Janiuay, Iloilo FULL VLOG! #Unliahon #bikehike #bikelife #travelPH #ILOILO",
+        "channel": "PEDALANGGA OFFICIAL",
+        "published": "2022-01-13",
+        "reason": "Ride and hike to Mt. Iday, a Janiuay, Iloilo nature spot (2022)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "ajuy-iloilo",
+        "location": "Ajuy, Iloilo",
+        "pages": [
+            "tourist-spots-in-ajuy-iloilo"
+        ],
+        "video_id": null,
+        "title": null,
+        "channel": null,
+        "published": null,
+        "reason": "Two searches: only Shorts, a port clip and a non-embeddable family vlog",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "gubat-sorsogon",
+        "location": "Gubat, Sorsogon",
+        "pages": [
+            "tourist-spots-in-gubat-sorsogon"
+        ],
+        "video_id": "u107NXDda20",
+        "title": "Gubat Sorsogon Walking Tour | Exploring the Heart of Gubat Town",
+        "channel": "EG Travels TV",
+        "published": "2025-09-13",
+        "reason": "Walking tour of Gubat town, Sorsogon (2025)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "daraga-albay",
+        "location": "Daraga, Albay",
+        "pages": [
+            "tourist-spots-in-daraga-albay"
+        ],
+        "video_id": "6OlRHPsHioM",
+        "title": "Walking the CAGSAWA RUINS in Daraga Albay Bicol Philippines [4K]",
+        "channel": "Krypto Trekker",
+        "published": "2022-01-01",
+        "reason": "4K walk around the Cagsawa Ruins in Daraga, Albay, with Mayon views",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "pandan-catanduanes",
+        "location": "Pandan, Catanduanes",
+        "pages": [
+            "tourist-spots-in-pandan-catanduanes"
+        ],
+        "video_id": "sbftyIBo33Q",
+        "title": "GUMALA KAMI SA PANDAN, CATANDUANES!",
+        "channel": "Emil Travel",
+        "published": "2022-01-13",
+        "reason": "Trip around Pandan town, Catanduanes (2022)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "balatan-camarines-sur",
+        "location": "Balatan, Camarines Sur",
+        "pages": [
+            "tourist-spots-in-balatan-camarines-sur"
+        ],
+        "video_id": "flhJiYavsGg",
+        "title": "Balatan Cam Sur Real Philippines Walk [4K]",
+        "channel": "Krypto Trekker",
+        "published": "2022-11-22",
+        "reason": "4K walk through Balatan town, Camarines Sur (2022)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "minalabac-camarines-sur",
+        "location": "Minalabac, Camarines Sur",
+        "pages": [
+            "tourist-spots-in-minalabac-camarines-sur"
+        ],
+        "video_id": "0Mfx1lHXfAk",
+        "title": "HOW TO GET THERE MINALABAC WHITE PEBBLES  BEACH | BAGOLATAO MINALABAC CAMARINES SUR",
+        "channel": "Manoy Jologs Vlogs ",
+        "published": "2022-02-14",
+        "reason": "Trip to White Pebbles Beach, Bagolatao, Minalabac, Camarines Sur",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "san-jose-camarines-sur",
+        "location": "San Jose, Camarines Sur",
+        "pages": [
+            "tourist-spots-in-san-jose-camarines-sur"
+        ],
+        "video_id": "g_Z_WdU0y_c",
+        "title": "Busdak Beach - San Jose, Camarines Sur",
+        "channel": "Blaremazing",
+        "published": "2023-04-05",
+        "reason": "Busdak Beach and its rock formations, San Jose, Camarines Sur (2023)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "currimao-ilocos-norte",
+        "location": "Currimao, Ilocos Norte",
+        "pages": [
+            "tourist-spots-in-currimao-ilocos-norte"
+        ],
+        "video_id": "j-wqKaBXsYM",
+        "title": "Tara at ating pasyalan ang bayan ng Currimao Ilocos Norte.",
+        "channel": "IAC ILOCANDIA",
+        "published": "2024-03-11",
+        "reason": "Short tour of the town of Currimao, Ilocos Norte (2024)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "santa-lucia-ilocos-sur",
+        "location": "Santa Lucia, Ilocos Sur",
+        "pages": [
+            "tourist-spots-in-santa-lucia-ilocos-sur"
+        ],
+        "video_id": "oizJafSbQTM",
+        "title": "Santa Lucia | Ilocos Sur",
+        "channel": "IAC ILOCANDIA",
+        "published": "2022-08-09",
+        "reason": "Short tour of Santa Lucia town, Ilocos Sur, and its church (2022)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "luna-la-union",
+        "location": "Luna, La Union",
+        "pages": [
+            "tourist-spots-in-luna-la-union"
+        ],
+        "video_id": "3KqhVy2f4so",
+        "title": "How to Travel Around Luna, La Union + List of Tourist Spots",
+        "channel": "GANITO FRIEND",
+        "published": "2022-07-24",
+        "reason": "Travel guide to Luna, La Union and its tourist spots (Bahay na Bato, pebble beach)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "sibulan-negros-oriental",
+        "location": "Sibulan, Negros Oriental",
+        "pages": [
+            "tourist-spots-in-sibulan-negros-oriental"
+        ],
+        "video_id": "X2vWqkQ-2Ug",
+        "title": "Balinsasayao Twin Lakes Natural Park - Sibulan, Negros Oriental",
+        "channel": "I'm On My Way To You",
+        "published": "2023-05-18",
+        "reason": "Visit to Balinsasayao Twin Lakes Natural Park, Sibulan, Negros Oriental (2023)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "murcia-negros-occidental",
+        "location": "Murcia, Negros Occidental",
+        "pages": [
+            "tourist-spots-in-murcia-negros-occidental"
+        ],
+        "video_id": "jPglgcy33sw",
+        "title": "Virtual Tour - Mambukal Resort & Wildlife Sanctuary at Murcia, Negros Occidental (4K)",
+        "channel": "Faith & Adventures with the Rantes",
+        "published": "2022-07-09",
+        "reason": "4K tour of Mambukal Resort and Wildlife Sanctuary, Murcia, Negros Occidental",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "alaminos-laguna",
+        "location": "Alaminos, Laguna",
+        "pages": [
+            "tourist-spots-in-alaminos-laguna"
+        ],
+        "video_id": "Fb1n2aMpHrU",
+        "title": "Driving tour: Alaminos, Laguna",
+        "channel": "RCBtrips",
+        "published": "2023-03-03",
+        "reason": "Driving tour of Alaminos town, Laguna (2023)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "liliw-laguna",
+        "location": "Liliw, Laguna",
+        "pages": [
+            "tourist-spots-in-liliw-laguna"
+        ],
+        "video_id": "Ate_mCA-UcA",
+        "title": "[4K] Ang Angking Ganda ng Bayan ng LILIW LAGUNA Philippines! Driving & Walking Tour!",
+        "channel": "Alpha Libz",
+        "published": "2023-04-12",
+        "reason": "4K driving and walking tour of Liliw town, Laguna (2023)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "san-pedro-laguna",
+        "location": "San Pedro City, Laguna",
+        "pages": [
+            "tourist-spots-in-san-pedro-city-laguna"
+        ],
+        "video_id": "2qwICFDNtNU",
+        "title": "CITY OF SAN PEDRO TOWN PROPER, Laguna Philippines Walking Tour",
+        "channel": "OSWoL Adventures",
+        "published": "2024-04-04",
+        "reason": "Walking tour of the town proper of San Pedro City, Laguna (2024)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "angono-rizal",
+        "location": "Angono, Rizal",
+        "pages": [
+            "tourist-spots-in-angono-rizal"
+        ],
+        "video_id": "BqFxDJI9JMQ",
+        "title": "[4K] ART CAPITAL of the Philippines | Angono Rizal Town Proper & Public Market Tour 2024",
+        "channel": "Virtual Walk PH",
+        "published": "2024-04-02",
+        "reason": "4K walking tour of Angono, the art capital of the Philippines: town proper and market (2024)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "atimonan-quezon",
+        "location": "Atimonan, Quezon",
+        "pages": [
+            "tourist-spots-in-atimonan-quezon"
+        ],
+        "video_id": "GZeueps-2FM",
+        "title": "Feat: ATIMONAN | AFTER FIESTA VISIT | Quezon Province | #atimonanquezon",
+        "channel": "Outdoor Scenes",
+        "published": "2024-08-07",
+        "reason": "Visit around Atimonan town, Quezon (2024)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "pakil-laguna",
+        "location": "Pakil, Laguna",
+        "pages": [
+            "tourist-spots-in-pakil-laguna"
+        ],
+        "video_id": null,
+        "title": null,
+        "channel": null,
+        "published": null,
+        "reason": "Two searches: only long multi-town vlogs (46 min, Pakil church plus Caliraya and Liliw) and a motorbike ride",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "trece-martires-cavite",
+        "location": "Trece Martires City, Cavite",
+        "pages": [
+            "tourist-spots-in-trece-martires-city-cavite"
+        ],
+        "video_id": "OkbgYqWPMUQ",
+        "title": "Exploring Trece Martires: A Sunday Stroll Through Cavite!",
+        "channel": "Wander Nonoy",
+        "published": "2024-08-05",
+        "reason": "Walking tour of Trece Martires City, Cavite (2024)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "maragondon-cavite",
+        "location": "Maragondon, Cavite",
+        "pages": [
+            "tourist-spots-in-maragondon-cavite"
+        ],
+        "video_id": "Ze6cuE4xHC8",
+        "title": "MARAGONDON Cavite Road Trip No. 23 | The Historic Town & Wildlife Sanctuary | 4K Driving Tour",
+        "channel": "The Stroll Guys",
+        "published": "2023-04-10",
+        "reason": "4K road trip through Maragondon, Cavite (Stroll Guys road trip series)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "batangas-batangas",
+        "location": "Batangas City, Batangas",
+        "pages": [
+            "tourist-spots-in-batangas-city-batangas"
+        ],
+        "video_id": "E6LR58sw-DE",
+        "title": "[4K] Batangas City Walk Tour | Streets, Public Market & Daily Life Philippines",
+        "channel": "Virtual Walk PH",
+        "published": "2026-03-22",
+        "reason": "4K walking tour of downtown Batangas City: streets and public market (2026)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "san-nicolas-batangas",
+        "location": "San Nicolas, Batangas",
+        "pages": [
+            "tourist-spots-in-san-nicolas-batangas"
+        ],
+        "video_id": "QjBPMC_3nWY",
+        "title": "Walking around San Nicolas Bay Walk, Batangas [4K30] Virtual Tour | Bike, Walk | GoPro Max Reframe",
+        "channel": "ididitfinallythankyou",
+        "published": "2023-05-25",
+        "reason": "4K walk along the San Nicolas Baywalk, Batangas, facing Taal Volcano",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "del-carmen-surigao-del-norte",
+        "location": "Del Carmen, Surigao del Norte",
+        "pages": [
+            "tourist-spots-in-del-carmen-surigao-del-norte"
+        ],
+        "video_id": "TU_EWEkhk78",
+        "title": "[4K] Del Carmen Mangrove Reserve to Sugba Lagoon Boat Ride Tour in Siargao Island Philippines 🇵🇭",
+        "channel": "Wind Walk Travel Videos ʬ",
+        "published": "2023-10-30",
+        "reason": "4K boat ride through the Del Carmen mangrove reserve to Sugba Lagoon, Siargao",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "jimenez-misamis-occidental",
+        "location": "Jimenez, Misamis Occidental",
+        "pages": [
+            "tourist-spots-in-jimenez-misamis-occidental"
+        ],
+        "video_id": "L4fuwqmKRm0",
+        "title": "Parish of Saint John the Baptist: The Century-old Church of Jimenez, Misamis Occidental",
+        "channel": "markguimbao",
+        "published": "2021-05-07",
+        "reason": "The century-old St. John the Baptist Church of Jimenez, Misamis Occidental (National Cultural Treasure)",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "banton-romblon",
+        "location": "Banton, Romblon",
+        "pages": [
+            "tourist-spots-in-banton-romblon"
+        ],
+        "video_id": "mq5lg0gDqds",
+        "title": "Discover BANTON ISLAND in Romblon Philippines | #EpicAdventures",
+        "channel": "#EpicAdventures",
+        "published": "2020-09-27",
+        "reason": "Travel video discovering Banton Island, Romblon",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "san-nicolas-pangasinan",
+        "location": "San Nicolas, Pangasinan",
+        "pages": [
+            "tourist-spots-in-san-nicolas-pangasinan"
+        ],
+        "video_id": "q65vOGQ26mc",
+        "title": "SAN NICOLAS Pangasinan Road Trip No. 7 | The Summer Capital of Pangasinan | Malico Villa Verde Trail",
+        "channel": "The Stroll Guys",
+        "published": "2024-11-08",
+        "reason": "4K road trip through San Nicolas, Pangasinan, up to Malico on the Villa Verde Trail",
+        "checked": "2026-12-07"
+    },
+    {
+        "key": "batuan-bohol",
+        "location": "Batuan, Bohol",
+        "pages": [
+            "tourist-spots-in-batuan-bohol"
+        ],
+        "video_id": "iqfy3oMIloU",
+        "title": "Life in Batuan, Bohol",
+        "channel": "Island Expats",
+        "published": "2025-08-10",
+        "reason": "Town life and fiesta preparations in Batuan, Bohol (2025)",
+        "checked": "2026-12-07"
     }
 ]
