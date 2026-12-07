@@ -33,6 +33,16 @@ class RgPartner extends Model
     }
 
     /**
+     * Real partners only: the sample partners from RgPartnersSeeder (made-up ratings and review
+     * counts) have no owner and stay off the public site. A real partner is linked to its owner
+     * account (owner_id). See App\Support\DemoBusinesses.
+     */
+    public function scopeReal($q)
+    {
+        return $q->whereNotNull($this->getTable() . '.owner_id');
+    }
+
+    /**
      * Display metadata (label, palette, icon) for each partner type,
      * shared by the controller and the directory view so the card
      * colours, filter chips, and type labels stay in sync.

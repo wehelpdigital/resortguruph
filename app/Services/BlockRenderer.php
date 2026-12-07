@@ -62,6 +62,10 @@ class BlockRenderer
     {
         $p = $block->payload ?? [];
         $html = $this->renderBlockHtml($block, $p, $context);
+        // every <img> of the block (templates and stored custom_html): width/height, WebP srcset, lazy
+        // loading and a library alt when missing (App\Support\Img); a hero block's first photo is the LCP image
+        $heroBlock = in_array($block->block_type, ['hero_slider', 'hub_hero', 'dest_hero_search', 'home_hero_centered', 'home_unified_search', 'destcluster_hero', 'partner_hero'], true);
+        $html = \App\Support\Img::html($html, $heroBlock ? ['sizes' => 'hero', 'priority' => true] : ['sizes' => in_array($block->block_type, ['image', 'image_text_pair', 'gallery', 'custom_html', 'rich_text', 'text_section'], true) ? 'content' : 'card']);
         // Live-edit mode (driven by the mother super-admin's Live
         // Editor): wrap each block's rendered HTML in a container
         // that carries the block id, type, and sort order. The
@@ -321,7 +325,7 @@ class BlockRenderer
         if (!empty($p['youtube_id'])) {
             $yid = preg_replace('/[^a-zA-Z0-9_-]/', '', $p['youtube_id']);
             $caption = !empty($p['caption']) ? '<figcaption class="text-sm text-slate-500 mt-2 text-center">' . $this->e($p['caption']) . '</figcaption>' : '';
-            return '<figure class="my-6"><div class="aspect-video"><iframe class="w-full h-full rounded-lg" src="https://www.youtube.com/embed/' . $yid . '" frameborder="0" allowfullscreen></iframe></div>' . $caption . '</figure>';
+            return '<figure class="my-6"><div class="aspect-video"><iframe class="w-full h-full rounded-lg" src="https://www.youtube.com/embed/' . $yid . '" frameborder="0" loading="lazy" title="Video" allowfullscreen></iframe></div>' . $caption . '</figure>';
         }
         if (!empty($p['src'])) {
             return '<figure class="my-6"><video controls class="w-full rounded-lg"><source src="' . $this->e($p['src']) . '"></video></figure>';
@@ -379,8 +383,10 @@ class BlockRenderer
         $sentinelStart = '<!--LISTING_SLOT_START-->';
         $sentinelEnd = '<!--LISTING_SLOT_END-->';
 
+        // No listings: nothing at all. The seeded fallback_html ("Listings coming soon, still being
+        // curated...") promised a list that does not exist; the page's own business card invites owners.
         $keywordId = $context['keyword_id'] ?? null;
-        if (!$keywordId) return $sentinelStart . ($p['fallback_html'] ?? '') . $sentinelEnd;
+        if (!$keywordId) return $sentinelStart . $sentinelEnd;
         $listings = RgListing::where('keyword_id', $keywordId)
             ->where('status', 'active')
             ->whereHas('resort', fn ($q) => $q->where('status', 'published')->real())
@@ -392,7 +398,7 @@ class BlockRenderer
             ->get();
 
         if ($listings->isEmpty()) {
-            return $sentinelStart . '<section class="my-8">' . ($p['fallback_html'] ?? '') . '</section>' . $sentinelEnd;
+            return $sentinelStart . $sentinelEnd;
         }
 
         $label = $this->e($p['slot_label'] ?? 'Featured Properties');
@@ -7382,7 +7388,12 @@ class BlockRenderer
         ];
         $pin = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11.5A7 7 0 0 1 19 9.5C19 15.4 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg>';
 
-        $c = '<a href="#' . $id . '" id="' . $id . '" class="hx-card' . ($lead ? ' hx-card--lead' : '') . '" data-hx-item="' . $this->e(json_encode($data, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE)) . '">';
+        // the card links to the item's own page (App\Services\HubItems); the in-page quick
+        // look is only used when the block has no item_url_prefix
+        $pageHub = $urlPrefix !== '' ? \App\Services\HubItems::hubForPath($urlPrefix) : null;
+        $c = $pageHub !== null
+            ? '<a href="' . $href . '" id="' . $id . '" class="hx-card' . ($lead ? ' hx-card--lead' : '') . '">'
+            : '<a href="#' . $id . '" id="' . $id . '" class="hx-card' . ($lead ? ' hx-card--lead' : '') . '" data-hx-item="' . $this->e(json_encode($data, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE)) . '">';
         // the card shows the item's first photo that is not already on the page (each photo once)
         $cardImg = null;
         foreach ($imgs as $u) {
@@ -7397,8 +7408,20 @@ class BlockRenderer
         if ($where !== '') $c .= '<span class="hx-card__where">' . $pin . '<span>' . $this->e($where) . '</span></span>';
         $c .= '</span><span class="hx-card__body"><span class="hx-card__name">' . $name . '</span>';
         if ($note !== '') $c .= '<span class="hx-card__note">' . $note . '</span>';
-        $c .= '<span class="hx-card__go">Quick look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>';
+        $go = $pageHub === null ? 'Quick look' : (\App\Services\HubItems::written($pageHub, $slug) ? 'Read the guide' : 'Take a look');
+        $c .= '<span class="hx-card__go">' . $go . ' <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>';
         return $c . '</span></a>';
+    }
+
+    /** Old quick-look links (/{hub}#item-{slug}) open the item's page instead (emitted once per page). */
+    private function hubItemHashRedirect(): string
+    {
+        static $done = false;
+        if ($done) return '';
+        $done = true;
+        return '<script>(function(){function go(){var h=location.hash;if(h.indexOf("#item-")!==0)return;var a=document.getElementById(h.slice(1));'
+            . 'if(a&&a.tagName==="A"&&(a.getAttribute("href")||"").charAt(0)==="/")location.replace(a.href)}'
+            . 'if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script>';
     }
 
     /** The shared quick-look dialog for hub item cards (emitted once per page). */
@@ -7529,7 +7552,7 @@ class BlockRenderer
             foreach (array_values($items) as $i => $item) {
                 $out .= $this->hubItemCard((array) $item, true, $urlPrefix, $icon, $label !== '' ? html_entity_decode($label, ENT_QUOTES, 'UTF-8') : '', $i === $leadAt);
             }
-            $out .= '</div></section>' . $this->hubItemDialog();
+            $out .= '</div></section>' . (\App\Services\HubItems::hubForPath($urlPrefix) !== null ? $this->hubItemHashRedirect() : $this->hubItemDialog());
         }
         return $out;
     }

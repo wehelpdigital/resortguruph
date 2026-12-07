@@ -60,7 +60,7 @@ $clip = function (string $s, int $max) {
 $enc = fn ($a) => json_encode($a, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
 $maps = fn (string $q) => 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode($q . ', Philippines');
 $photo = function (string $name, string $town, string $prov) {
-    foreach ([[$name, $town], [$name, $prov], [$name, '']] as [$n, $pl]) {
+    foreach ([[$name, $town], [$name, $prov]] as [$n, $pl]) { // not by name alone: many towns share a spot name
         $src = GuideHtml::subjectPhoto('place', $n, $pl);
         if ($src !== '' && GuideHtml::usable($src)) return $src;
     }
@@ -149,7 +149,10 @@ foreach ($files as $file) {
 
         // ---- page fields ----
         $h1 = 'Tourist Spots in ' . $place;
-        $metaTitle = mb_strlen($h1 . ': Things to Do') <= 60 ? $h1 . ': Things to Do' : (mb_strlen($h1) <= 60 ? $h1 : 'Tourist Spots in ' . $display);
+        // the first title of 50 to 60 characters, else the longest that fits 60 (same rule as tools/content-audit/fiesta_meta.php)
+        $tCands = [$h1 . ': Things to Do and Local Food', $h1 . ': Things to Do and Eat', $h1 . ': Things to Do', $h1, 'Tourist Spots in ' . $display];
+        $metaTitle = collect($tCands)->first(fn ($c) => mb_strlen($c) >= 50 && mb_strlen($c) <= 60)
+            ?? collect($tCands)->filter(fn ($c) => mb_strlen($c) <= 60)->sortByDesc(fn ($c) => mb_strlen($c))->first() ?? $h1;
         // spots with a photo first, then the rest: names are fine in text even without a photo
         $byPhoto = $spots;
         usort($byPhoto, fn ($a, $b) => ($a['photo'] === '') <=> ($b['photo'] === '')); // stable in PHP 8
@@ -159,13 +162,13 @@ foreach ($files as $file) {
         // three spot names when they fit, else two; thin towns add a fourth name or a dish to reach 120 characters
         $metaDesc = '';
         foreach ([[3, false], [2, false], [4, false], [3, true], [4, true], [2, true]] as [$k, $withFood]) {
-            $d = 'Things to do in ' . $display . ', ' . $prov . ': ' . implode(', ', array_slice($names, 0, $k)) . '. '
+            $d = 'Tourist spots in ' . $display . ', ' . $prov . ': ' . implode(', ', array_slice($names, 0, $k)) . '. '
                 . ($withFood ? $food : 'Local food, festivals and how to get there.');
             if (mb_strlen($d) > 156) continue;
             if (mb_strlen($d) >= 120) { $metaDesc = $d; break; }
             if (mb_strlen($d) > mb_strlen($metaDesc)) $metaDesc = $d;
         }
-        if ($metaDesc === '') $metaDesc = $clip('Things to do in ' . $display . ', ' . $prov . ': ' . implode(', ', array_slice($names, 0, 2)) . '. Local food, festivals and how to get there.', 156);
+        if ($metaDesc === '') $metaDesc = $clip('Tourist spots in ' . $display . ', ' . $prov . ': ' . implode(', ', array_slice($names, 0, 2)) . '. Local food, festivals and how to get there.', 156);
         if (mb_strlen($metaDesc) < 120) $metaDesc = $clip($metaDesc . ' ' . $t['lede'], 156);
 
         $built[] = "$place -> /$slug ($withPhoto/" . count($spots) . ' spot photos, ' . count($blocks) . ' blocks)';

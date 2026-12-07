@@ -3,6 +3,10 @@
 @section('title', 'Partner Directory · Tourism Businesses Across the Philippines')
 @section('meta_description', 'Browse the Tourist Guide PH partner directory. Hotels, resorts, tour guides, travel and tours, massage and spa, surf and dive schools, and more. Filter by type or type a place to find partners for your trip.')
 @section('canonical', url('/partner-directory'))
+{{-- an empty directory is not worth a search result --}}
+@if($partners->isEmpty())
+    @push('head')<meta name="robots" content="noindex, follow">@endpush
+@endif
 
 @section('content')
 @php
@@ -70,10 +74,10 @@
                     @php $pdShown = []; @endphp
                     @foreach($slides as $i => $s)
                         @php $pdShown[\App\Support\GuideHtml::photoId('/storage/' . ltrim($s, '/'))] = true; @endphp
-                        <img class="pd-slide" src="{{ asset('storage/' . $s) }}" alt="Philippine travel and tourism scene {{ $i + 1 }}" loading="{{ $i === 0 ? 'eager' : 'lazy' }}">
+                        <img class="pd-slide"{!! \App\Support\Img::attrs('/storage/' . ltrim($s, '/'), ['sizes' => 'hero', 'priority' => $i === 0]) !!} alt="{{ \App\Support\Img::altFor('/storage/' . ltrim($s, '/')) ?: 'Travel in the Philippines' }}">
                     @endforeach
                 </div>
-                <div class="hidden sm:flex absolute -bottom-5 -left-5 items-center gap-3 bg-white rounded-2xl shadow-xl ring-1 ring-black/5 px-4 py-3">
+                <div class="{{ $partners->isEmpty() ? 'hidden' : 'hidden sm:flex' }} absolute -bottom-5 -left-5 items-center gap-3 bg-white rounded-2xl shadow-xl ring-1 ring-black/5 px-4 py-3">
                     <div class="w-10 h-10 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
                         <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 12 2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>
                     </div>
@@ -87,6 +91,21 @@
     </div>
 </section>
 
+{{-- No partners yet (the seeded samples are hidden, App\Support\DemoBusinesses): one honest invite instead of an empty search --}}
+@if($partners->isEmpty())
+<section class="py-14 md:py-20 bg-slate-50 border-t border-slate-100">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-[1.5rem] bg-white border border-slate-200 p-7 sm:p-10 text-center">
+            <span class="w-14 h-14 rounded-2xl bg-coral-50 text-coral-500 inline-flex items-center justify-center">
+                <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg>
+            </span>
+            <h2 class="mt-5 font-display text-2xl sm:text-3xl font-extrabold text-ink-900 tracking-tight">No businesses are listed yet</h2>
+            <p class="mt-3 text-slate-600 leading-relaxed">We are opening the directory to local resorts, restaurants, guides and tour operators one by one. Run a tourism business? Be the first one featured here.</p>
+            <a href="{{ \App\Support\Phase::listUrl() }}" class="rg-btn rg-btn--coral rg-btn--lg mt-6">List your business</a>
+        </div>
+    </div>
+</section>
+@else
 {{-- DIRECTORY --}}
 <section class="py-10 md:py-14 bg-slate-50 border-t border-slate-100">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -141,7 +160,7 @@
                             }
                         @endphp
                         @if($pdImg)
-                            <img src="{{ asset('storage/' . $pdImg) }}" alt="{{ $p->name }}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <img{!! \App\Support\Img::attrs('/storage/' . ltrim($pdImg, '/'), ['sizes' => 'third']) !!} alt="{{ $p->name }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         @else
                             <div class="w-full h-full bg-gradient-to-br {{ $g }} flex items-center justify-center">
                                 <svg class="w-7 h-7 text-white/95" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="{{ $m['icon'] }}"/></svg>
@@ -178,6 +197,7 @@
         <nav id="pdPager" class="flex flex-wrap justify-center items-center gap-1.5 mt-10" style="display:none" aria-label="Directory pages"></nav>
     </div>
 </section>
+@endif
 
 <script>
 (function () {

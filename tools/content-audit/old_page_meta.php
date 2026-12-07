@@ -165,11 +165,17 @@ function plan(object $r, int $v, string $brand): array
         $who = $spots ? 'with honest notes from people who have been.' : 'with honest takes from people who have stayed.';
         $near = NEAR_FIX[$near] ?? $near;
         $nearShort = trim(preg_replace('~\s*\(.*?\)~', '', $near));
-        $md = fit([
+        $mdFor = fn (string $who) => fit([
             $near !== '' && $loc !== '' ? "$lead Local picks across $loc, near $near, $who" : '',
             $nearShort !== '' && $loc !== '' ? "$lead Local picks across $loc, near $nearShort, $who" : '',
             $loc !== '' ? "$lead Local picks across $loc, $who" : "$lead Local picks $who",
         ], 156);
+        $md = $mdFor($who);
+        // a short place name ("resort in Siquijor") leaves the description under 120 characters
+        if (mb_strlen($md) < 120) {
+            $longer = $mdFor(substr($who, 0, -1) . ($spots ? ' and tips before you go.' : ' and tips before you book.'));
+            if (mb_strlen($longer) <= 156) $md = $longer;
+        }
         $t = recase(str_replace(': Disambiguating From Naga Cebu', ': Stays in the Heart of Bicol', (string) $r->title));
         if ($t !== $r->title) $new['title'] = $t;
         $h = recase((string) $r->h1);

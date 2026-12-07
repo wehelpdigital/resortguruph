@@ -38,7 +38,13 @@
     @unless($plain)
         <div class="pk-hero__media" aria-hidden="true">
             @foreach(array_slice($slides, 0, 6) as $i => $s)
-                <img @if($i === 0) src="{{ $src($s['src']) }}" class="is-on" fetchpriority="high" @else data-src="{{ $src($s['src']) }}" @endif data-pk-slide alt="">
+                {{-- the first photo is the LCP image (eager, high priority, srcset); later slides load by JS from data-src (a 1280 copy) --}}
+                @php $heroAlt = trim((string) ($s['alt'] ?? '')); if ($heroAlt === '' || \App\Support\Img::badAlt($heroAlt)) $heroAlt = trim((string) ($s['title'] ?? '')) ?: \App\Support\Img::altFor($src($s['src'])); @endphp
+                @if($i === 0)
+                    <img{!! \App\Support\Img::attrs($src($s['src']), ['sizes' => 'hero', 'priority' => true]) !!} class="is-on" data-pk-slide alt="{{ $heroAlt }}">
+                @else
+                    <img data-src="{{ \App\Support\Img::best($src($s['src'])) }}"{!! \App\Support\Img::dims($src($s['src'])) !!} data-pk-slide alt="{{ $heroAlt }}">
+                @endif
             @endforeach
         </div>
         <div class="pk-hero__shade" aria-hidden="true"></div>
@@ -100,7 +106,7 @@
             @if(!empty($thumbs))
                 <div class="pk-hero__thumbs">
                     @foreach(array_slice($slides, 0, 6) as $i => $s)
-                        <button type="button" data-pk-dot class="{{ $i ? '' : 'is-on' }}" aria-label="Show photo {{ $i + 1 }}{{ !empty($s['title']) ? ': ' . $s['title'] : '' }}"><img src="{{ $src($s['src']) }}" alt="" loading="lazy"></button>
+                        <button type="button" data-pk-dot class="{{ $i ? '' : 'is-on' }}" aria-label="Show photo {{ $i + 1 }}{{ !empty($s['title']) ? ': ' . $s['title'] : '' }}"><img{!! \App\Support\Img::attrs($src($s['src']), ['sizes' => 'small']) !!} alt=""></button>
                     @endforeach
                 </div>
             @else

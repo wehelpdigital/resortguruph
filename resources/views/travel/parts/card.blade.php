@@ -1,5 +1,5 @@
 <a href="{{ route('travel.show', $slug) }}" class="te-card group">
-    <span class="te-card__img"><img src="{{ $o['hero'] }}" alt="" loading="lazy"></span>
+    <span class="te-card__img"><img{!! \App\Support\Img::attrs($o['hero'], ['sizes' => 'third']) !!} alt="{{ \App\Support\Img::altFor($o['hero']) }}"></span>
     <span class="te-card__body">
         <span class="te-card__kicker">{{ $o['kicker'] }}</span>
         <span class="te-card__title">{{ $o['title'] }}</span>

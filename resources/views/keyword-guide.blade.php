@@ -10,7 +10,9 @@
 @section('title') {{ $page->meta_title ?: $page->title }} @endsection
 @section('meta_description') {{ $page->meta_description }} @endsection
 @section('meta_keywords') {{ $page->meta_keywords }} @endsection
-@section('canonical') {{ $page->canonical_url ?: url($page->slug) }} @endsection
+{{-- canonical_url is root-relative ("/restaurant-in-manila", set by tools/content-audit/duplicate_canonicals.php for
+     near-identical twin pages): url() makes it absolute for the current host --}}
+@section('canonical') {{ url($page->canonical_url ?: $page->slug) }} @endsection
 @if($page->og_image_path)
     @php $ogUrl = preg_match('#^https?://#i', $page->og_image_path) ? $page->og_image_path : asset('storage/' . ltrim($page->og_image_path, '/')); @endphp
     @section('og_image'){{ $ogUrl }}@endsection
@@ -49,7 +51,10 @@
     $placed = ['hero_slider', 'subtitle_intro', 'tldr_card', 'wwww_card', 'editor_rating', 'facts_list', 'quick_facts', 'local_tip',
         'we_recommend_band', 'listing_slot', 'listing_block', 'attractions', 'adventures_band', 'foods_to_try', 'restaurant_recs_band', 'short_version',
         'how_to_get_to', 'map_embed', 'faq', 'reviews_band', 'nearby_destinations', 'related_blogs', 'external_guides', 'tag_pills', 'author'];
-    $streamHtml = \App\Support\PageKit::figures(\App\Support\PageKit::balance($parts->reject(fn ($p) => in_array($p['type'], $placed, true))->pluck('html')->implode('')));
+    // the seeded "Own one of the resorts in X? List your property" cta blocks leave the guide: the page already
+    // invites owners in its sidebar card and the closing "For business owners" band (one pitch, not three)
+    $ownerPitch = fn ($p) => $p['type'] === 'cta' && preg_match('~/register|become-a-partner|list-your-business~i', (string) ($p['payload']['button_url'] ?? ''));
+    $streamHtml = \App\Support\PageKit::figures(\App\Support\PageKit::balance($parts->reject(fn ($p) => in_array($p['type'], $placed, true) || $ownerPitch($p))->pluck('html')->implode('')));
 
     // the summary: the TL;DR card, or the older "short version" block on pages that only have that
     $tldr = $first('tldr_card')['payload'] ?? ($first('short_version')['payload'] ?? []);
@@ -86,6 +91,11 @@
         // keep the attractions heading ("What's in La Union?") on the page as the list's kicker
         $spotsHtml = preg_replace('~<p class="gh-eyebrow">Things to see</p>~', '<p class="gh-eyebrow">' . e(html_entity_decode(trim($attr['heading']), ENT_QUOTES | ENT_HTML5, 'UTF-8')) . '</p>', $spotsHtml, 1);
     }
+    // researched town guides: the list heading names the province too ("Tourist spots in Lazi, Siquijor", the
+    // page's keyword); done here, after GuideHtml matched the card photos by the town name
+    if (($keyword->notes ?? '') === 'town-research' && preg_match('~^Tourist Spots in (.+), (.+)$~', (string) $page->h1, $thm)) {
+        $spotsHtml = (string) preg_replace('~(<h2 class="gh-title">)Tourist spots in ' . preg_quote(e($thm[1]), '~') . '(</h2>)~', '${1}Tourist spots in ' . e($thm[1] . ', ' . $thm[2]) . '${2}', $spotsHtml, 1);
+    }
     // on "tourist spot / where to go / things to do" guides the spots come before the stays
     $spotsFirst = ($spotsHtml !== '' || $attrItems) && preg_match('~tourist spots?|where to go|things to do|attractions?|what to do|places to visit|itinerary~i', $keyword->phrase);
     $getting = $first('how_to_get_to')['payload'] ?? null;
@@ -96,7 +106,10 @@
     $faqItems = $of(['faq'])->flatMap(fn ($p) => $p['payload']['items'] ?? [])->filter(fn ($i) => !empty($i['question']))->values()->all();
     $author = $first('author')['payload'] ?? null;
 
-    $stayHtml = $htmlOf(['we_recommend_band']);
+    // the "we recommend" band shows only with real picks; with none, the page's own owner invite
+    // (sidebar card + the closing "For business owners" band) is the only pitch, no empty band
+    $hasPicks = $isFood ? ($restaurantListings ?? collect())->isNotEmpty() : $listings->count() > 0;
+    $stayHtml = $hasPicks ? $htmlOf(['we_recommend_band']) : '';
     $advHtml = $htmlOf(['adventures_band']);
     $foodHtml = $htmlOf(['foods_to_try', 'restaurant_recs_band']);
     $reviewsHtml = $htmlOf(['reviews_band']);
@@ -153,7 +166,11 @@
     $townGuide = ($keyword->notes ?? '') === 'town-research' && preg_match('~^Tourist Spots in (.+), (.+)$~', $h1Display, $tgm);
     if ($townGuide) {
         $provSlug = \Illuminate\Support\Str::slug('tourist spots in ' . $tgm[2]);
-        if ($provSlug !== $keyword->slug && \Illuminate\Support\Facades\DB::table('rg_seo_pages')->where('slug', $provSlug)->where('is_published', 1)->exists()) $crumbs[] = [$tgm[2], url($provSlug)];
+        if ($provSlug !== $keyword->slug && \Illuminate\Support\Facades\DB::table('rg_seo_pages')->where('slug', $provSlug)->where('is_published', 1)->exists()) {
+            // the region page and the province guide can share a name ("Batangas > Batangas"): keep the province guide
+            if (count($crumbs) > 2 && mb_strtolower(end($crumbs)[0]) === mb_strtolower($tgm[2])) array_pop($crumbs);
+            $crumbs[] = [$tgm[2], url($provSlug)];
+        }
     }
     $crumbs[] = [$townGuide ? $tgm[1] : $properTitle($keyword->phrase), null];
     $kicker = $townGuide ? 'Town guide · ' . $tgm[2] : (mb_strtolower(trim($eyebrowText)) === mb_strtolower(trim($h1Display))
@@ -162,11 +179,15 @@
     $ownReviews = isset($reviews) ? $reviews->where('keyword_id', $keyword->id)->count() : 0;
     $score = $rating ? max(0, min(5, (float) ($rating['overall'] ?? 0))) : null;
     $verdict = $score === null ? null : ($score >= 4.6 ? 'Outstanding' : ($score >= 4.2 ? 'Excellent' : ($score >= 3.8 ? 'Very good' : ($score >= 3.2 ? 'Good' : 'Fair'))));
-    $hasPicks = $isFood ? ($restaurantListings ?? collect())->isNotEmpty() : $listings->count() > 0;
+
+    // the reviews section only when it has something: published reviews, or the review form (accounts open / signed in)
+    $reviewForm = isset($reviews) && (\App\Support\Phase::accountsOpen() || auth('owner')->check());
+    $showReviews = $reviewsHtml !== '' || $reviewForm;
+    // "See it on video": a hand-picked video of the place (database/data/location_videos); none, no section
+    $locVideo = \App\Support\LocationVideos::forPage($page->slug);
 
     // ---------- section nav ----------
-    // With real picks, the recommendations sit right under the hero; the
-    // "be the first to list" box (no picks) stays below the overview.
+    // With real picks, the recommendations sit right under the hero.
     $stayFirst = $hasPicks && $stayHtml !== '';
     $stayLabel = $stayHtml !== '' ? ($isFood ? 'Where to eat' : 'Where to stay') : null;
     $todoLabel = ($showAttrGrid || $spotsHtml !== '' || $advHtml !== '') ? ($spotsFirst ? 'Tourist spots' : 'Things to do') : null;
@@ -176,11 +197,12 @@
     ] + ($spotsFirst ? ['todo' => $todoLabel] : []) + [
         'stay' => $stayFirst ? null : $stayLabel,
         'todo' => $todoLabel,
+        'video' => $locVideo ? 'Video' : null,
         'guide' => $streamHtml !== '' ? 'The guide' : null,
         'food' => (!$isFood && $foodHtml !== '') ? 'Food' : ($isFood && $foodHtml !== '' ? 'Dishes' : null),
         'getting-there' => ($getting || $map) ? 'Getting there' : null,
         'faq' => $faqItems ? 'FAQ' : null,
-        'reviews' => 'Reviews',
+        'reviews' => $showReviews ? 'Reviews' : null,
     ]);
 
     $star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg>';
@@ -216,7 +238,10 @@
     'lede' => $hero['lede'] ?? '',
     'chips' => [
         ['icon' => 'star', 'sun' => true, 'text' => $score !== null ? number_format($score, 1) . ' · ' . $verdict : ''],
-        ['icon' => 'pin', 'text' => $place],
+        // town guides name the province too ("Mahatao, Batanes"), as their search does
+        ['icon' => 'pin', 'text' => (($keyword->notes ?? '') === 'town-research' && preg_match('~^Tourist Spots in (.+, .+)$~', (string) $page->h1, $pinM)) ? $pinM[1] : $place],
+        // how many places the tourist spot list covers (the page's keyword, said where the intro starts)
+        ['icon' => 'book', 'text' => ($spotN = preg_match_all('~class="gh-spot__name"~', $spotsHtml)) > 1 ? $spotN . ' tourist spots' : ''],
         ['icon' => 'chat', 'text' => $ownReviews ? $ownReviews . ' traveler review' . ($ownReviews === 1 ? '' : 's') : ''],
         ['icon' => 'calendar', 'text' => $page->updated_at ? 'Updated ' . $page->updated_at->format('M Y') : ''],
     ],
@@ -248,20 +273,25 @@
     {{-- Balanced layout: the summary sits next to the score card; the at-a-glance tiles and the
          local tips flow together in a masonry row below (no stretched, half-empty cards). Pages
          without tiles keep their tips under the summary so both columns end level. --}}
-    @php $tipsInMasonry = (bool) $wwwwRows; $tipsBeside = !$wwwwRows && $rating; @endphp
-    <div class="pk-wrap grid {{ ($rating || !$tipsBeside && $tips) ? 'lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]' : '' }} gap-8 lg:gap-14 items-start">
+    @php
+        $tipsInMasonry = (bool) $wwwwRows; $tipsBeside = !$wwwwRows && $rating;
+        // a right-hand column only when something goes in it; else the summary takes the width
+        // (its points in two columns on wide screens) instead of leaving half the row empty
+        $overviewSide = $rating || (!$tipsInMasonry && !$tipsBeside && $tips);
+    @endphp
+    <div class="pk-wrap grid {{ $overviewSide ? 'lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]' : '' }} gap-8 lg:gap-14 items-start">
         <div>
             <p class="pk-eyebrow">{{ $tldr['eyebrow'] ?? 'The short version' }}</p>
             <h2 class="pk-h2">{{ $place }} at a glance</h2>
             @if($tldrBody !== '')
                 @if(count($tldrBullets) >= 2)
-                    <ul class="gx-short">
+                    <ul class="gx-short {{ $overviewSide ? '' : 'gx-short--wide' }}">
                         @foreach($tldrBullets as $b)
                             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg><span>{{ $b }}</span></li>
                         @endforeach
                     </ul>
                 @else
-                    <p class="gx-short__text">{{ $tldrBody }}</p>
+                    <p class="gx-short__text {{ $overviewSide ? '' : 'max-w-3xl' }}">{{ $tldrBody }}</p>
                 @endif
             @endif
 
@@ -277,7 +307,7 @@
             @endif
         </div>
 
-        @if($rating || (!$tipsInMasonry && !$tipsBeside && $tips))
+        @if($overviewSide)
         <div class="space-y-5">
             @if($rating)
                 <div class="gx-score">
@@ -362,6 +392,8 @@
             </div>
         </div>
     @endif
+    {{-- ad: after the overview --}}
+    @include('partials.ad-slot', ['format' => 'leaderboard', 'slot' => 'guide-overview', 'ad_band' => true, 'ad_class' => 'mt-12 md:mt-16'])
 </section>
 
 {{-- ============ WHERE TO STAY / EAT (no picks yet: owner invite) ============ --}}
@@ -407,7 +439,7 @@
                         $fill = $n === $cnt - 1 ? ($rem === 1 ? 'gx-spot--row' : ($rem === 2 ? 'gx-spot--wide' : '')) : '';
                     @endphp
                     <{{ $tag }} @if($tag === 'a') href="{{ $it['url'] }}" @endif class="gx-spot group {{ $n === 0 && $cnt >= 4 ? 'gx-spot--big' : '' }} {{ $fill }}">
-                        <span class="gx-spot__img"><img src="{{ $img }}" alt="{{ $it['name'] }}" loading="lazy"><span class="gx-spot__n">{{ $n + 1 }}</span></span>
+                        <span class="gx-spot__img"><img{!! \App\Support\Img::attrs($img, ['sizes' => $n === 0 && $cnt >= 4 ? 'half' : 'third']) !!} alt="{{ \App\Support\GuideHtml::placeAlt($it['name'], (string) $place) }}"><span class="gx-spot__n">{{ $n + 1 }}</span></span>
                         <span class="gx-spot__body">
                             <h3 class="gx-spot__name">{{ $it['name'] }}</h3>
                             @if(!empty($it['short']))<span class="block text-xs font-semibold text-coral-600 mt-1">{{ $it['short'] }}</span>@endif
@@ -422,19 +454,30 @@
 </section>
 @endif
 @php $todoSection = ob_get_clean(); @endphp
-{!! $spotsFirst ? $todoSection . $staySection : $staySection . $todoSection !!}
+@php
+    // ad: between things to do and where to stay (when the page has both and the first one is long:
+    // a short owner-invite box straight after the overview ad would put two units a screen apart)
+    $adFirstSec = $spotsFirst ? $todoSection : $staySection;
+    $adBetween = trim($todoSection) !== '' && trim($staySection) !== '' && \App\Support\Ads::textLength($adFirstSec) >= 1200
+        ? view('partials.ad-slot', ['format' => 'leaderboard', 'slot' => 'guide-between', 'ad_band' => true, 'ad_class' => $spotsFirst ? 'pb-14 md:pb-20' : 'pt-14 md:pt-20'])->render() : '';
+@endphp
+{!! $spotsFirst ? $todoSection . $adBetween . $staySection : $staySection . $adBetween . $todoSection !!}
+
+{{-- ============ SEE IT ON VIDEO (only when a video was picked for this page) ============ --}}
+@include('partials.location-video', ['video' => $locVideo, 'place' => $place, 'class' => 'gx-sec bg-sand-100'])
 
 {{-- ============ THE FULL GUIDE ============ --}}
 @if($streamHtml !== '')
 <section id="guide" class="gx-sec gx-guide py-14 md:py-20 border-t border-slate-100">
     <div class="pk-wrap">
-        <div class="max-w-2xl mb-10">
+        <div class="max-w-3xl mb-8">
             <p class="pk-eyebrow">The full guide</p>
             <h2 class="pk-h2">Everything to know before you go</h2>
         </div>
         <div class="pk-grid">
             <article class="pk-main pk-guide page-{{ $page->slug }}" data-pk-main>
-                {!! $streamHtml !!}
+                {{-- ads: in-article units between the guide's blocks --}}
+                {!! \App\Support\Ads::weave($streamHtml, 'guide-inarticle', ['tailShare' => 0.3]) !!}
             </article>
             @include('partials.page-aside', [
                 'shareTitle' => $h1Display,
@@ -503,6 +546,8 @@
 
 {{-- ============ FAQ ============ --}}
 @if($faqItems)
+{{-- ad: before the FAQ (white space under the section above; a top pad when that section is tinted) --}}
+@include('partials.ad-slot', ['format' => 'leaderboard', 'slot' => 'guide-faq', 'ad_band' => true, 'ad_class' => ($getting || $map) ? 'pb-14 md:pb-20' : 'py-14 md:py-20'])
 <section id="faq" class="gx-sec relative overflow-hidden bg-ink-900 text-white py-16 md:py-24 isolate">
     <div class="absolute -left-40 -top-40 w-[34rem] h-[34rem] rounded-full -z-10" style="background: radial-gradient(circle, rgba(239,91,58,.28), transparent 65%)"></div>
     <div class="pk-wrap grid lg:grid-cols-[minmax(0,.8fr)_minmax(0,1.2fr)] gap-10 lg:gap-16 items-start">
@@ -525,13 +570,15 @@
 @endif
 
 {{-- ============ REVIEWS ============ --}}
+{{-- only when there is something to show (no empty white band when a page has no reviews yet) --}}
+@if($showReviews)
 <section id="reviews" class="gx-sec py-14 md:py-20">
     <div class="pk-wrap">
         @if($reviewsHtml !== '')<div class="gx-blocks">{!! $reviewsHtml !!}</div>@endif
         @isset($reviews)
             {{-- the review form needs an account: hidden in launch phase 1 unless someone is signed in --}}
-            @if(\App\Support\Phase::accountsOpen() || auth('owner')->check())
-            <div class="mt-8">
+            @if($reviewForm)
+            <div class="{{ $reviewsHtml !== '' ? 'mt-8' : '' }}">
                 @if(session('review_status'))
                     <div class="mb-4 p-3 rounded-xl bg-emerald-50 text-emerald-800 text-sm border border-emerald-200">{{ session('review_status') }}</div>
                 @endif
@@ -573,6 +620,7 @@
         @endisset
     </div>
 </section>
+@endif
 
 {{-- ============ KEEP EXPLORING ============ --}}
 @if($exploreHtml !== '' || $extHtml !== '' || $author)
@@ -588,7 +636,7 @@
                 <div class="gx-author__who">
                     <p class="gx-author__eyebrow">{{ $author['eyebrow'] ?? 'Written by' }}</p>
                     <div class="flex items-center gap-4 mt-3">
-                        @if(!empty($author['avatar']))<img src="{{ $author['avatar'] }}" alt="{{ $author['name'] }}" class="w-16 h-16 rounded-2xl object-cover ring-4 ring-white/10" loading="lazy">@endif
+                        @if(!empty($author['avatar']))<img{!! \App\Support\Img::attrs($author['avatar'], ['sizes' => '64px']) !!} alt="{{ $author['name'] }}" class="w-16 h-16 rounded-2xl object-cover ring-4 ring-white/10">@endif
                         <div>
                             <p class="font-display font-extrabold text-lg text-white">{{ $author['name'] }}</p>
                             @if(!empty($author['role']))<p class="text-sm text-white/65">{{ $author['role'] }}</p>@endif
@@ -606,7 +654,7 @@
 @endif
 
 @if($related->isNotEmpty() && $cluster)
-    <section class="py-14 md:py-20">
+    <section class="gx-sec py-14 md:py-20">
         <div class="pk-wrap">
             <div class="flex items-end justify-between gap-4 mb-8 flex-wrap">
                 <div>
@@ -651,6 +699,34 @@
 
 <style>
     .gx-sec { scroll-margin-top: calc(var(--rg-header-h, 76px) + 3.25rem); }
+
+    /* ---- section titles: one size for every main section of the guide ("Everything to know before
+       you go", "Tourist spots in X", "How to get to X"...), clearly above the chapter titles inside
+       the full guide. Plus Jakarta is loaded up to 800, so the weight comes from size and tracking. ---- */
+    :root { --gx-h2: clamp(2rem, 1.2rem + 2.6vw, 3rem); --gx-h2-track: -0.035em; --gx-eyebrow: .8rem; }
+    .gx-sec .pk-h2 { font-size: var(--gx-h2); line-height: 1.08; letter-spacing: var(--gx-h2-track); text-wrap: balance; }
+    .gx-sec .pk-eyebrow, .gx-blocks .pk-eyebrow { font-size: var(--gx-eyebrow); letter-spacing: .2em; margin-bottom: .75rem; }
+    #faq .pk-h2 { font-size: clamp(2rem, 1.3rem + 2vw, 2.6rem); }
+    /* chapter titles inside the full guide sit a clear step below the section title */
+    #guide .pk-guide h2:not(.rg-keep):not(.gh-map__title) { font-size: clamp(1.4rem, 1rem + 1.25vw, 1.85rem) !important; line-height: 1.18 !important; }
+    #guide .pk-guide .gh-history__title { font-size: clamp(1.35rem, 1rem + 1.1vw, 1.7rem) !important; }
+
+    /* ---- the full guide starts right under its title: the first block's top margin (seeded
+       my-6 / mt-14 wrappers, .gh-* cards with 3.25rem, numbered chapters with 3.5rem) and the
+       per-page <style>-only wrapper no longer push the content down, and the aside lines up ---- */
+    #guide .pk-guide > div:has(> style):not(:has(> :not(style, script))) { margin: 0 !important; }
+    #guide .pk-guide > :first-child,
+    #guide .pk-guide > div.my-6:first-child > :first-child,
+    #guide .pk-guide > div:first-child:has(> style):not(:has(> :not(style, script))) + *,
+    #guide .pk-guide > div:first-child:has(> style):not(:has(> :not(style, script))) + div.my-6 > :first-child { margin-top: 0 !important; }
+    #guide .pk-guide > :last-child, #guide .pk-guide > div.my-6:last-child > :last-child { margin-bottom: 0 !important; }
+
+    /* ---- one rhythm between sections: two white sections in a row get a hairline instead of a
+       double blank (tinted, dark and photo sections already mark their own edge) ---- */
+    .gx-sec:not([class*="bg-"]):not(.gx-stay--top) + .gx-sec:not([class*="bg-"]) { border-top: 1px solid #eef2f6; }
+
+    /* the summary alone in the row (no score card beside it): its points in two columns */
+    @media (min-width: 1024px) { .gx-short--wide { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 3rem; } }
     .gx-nav .pk-jump__row { justify-content: flex-start; }
     @media (min-width: 1024px) { .gx-nav .pk-jump__row { justify-content: center; } }
 
@@ -698,15 +774,15 @@
     .gx-fact__label { font-size: .7rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--c); }
     .gx-fact__big { margin-top: .3rem; font-family: "Plus Jakarta Sans", Inter, sans-serif; font-weight: 800; font-size: 1.12rem; line-height: 1.35; color: #0b1b2b; letter-spacing: -0.01em; }
     .gx-fact__detail { margin-top: .4rem; font-size: .93rem; line-height: 1.6; color: #5b6b80; }
-    .gx-blocks h2 { font-family: "Plus Jakarta Sans", Inter, sans-serif; font-weight: 800; letter-spacing: -0.025em; color: #0b1b2b; font-size: clamp(1.55rem, 2.7vw, 2.15rem); line-height: 1.15; }
+    .gx-blocks h2 { font-family: "Plus Jakarta Sans", Inter, sans-serif; font-weight: 800; letter-spacing: var(--gx-h2-track); color: #0b1b2b; font-size: var(--gx-h2) !important; line-height: 1.08 !important; }
     .gx-blocks > section:first-child, .gx-blocks > div:first-child > section:first-child { margin-top: 0; }
     .gx-blocks section.border-t { border-top: 0; padding-top: 0; }
 
     /* the full tourist-spot list, moved up into Things to do (full width: 3 columns) */
     .gx-todo__spots .gh-spots { margin: 0; }
     .gx-todo__spots .gh-head { max-width: 46rem; margin-bottom: 2rem; }
-    .gx-todo__spots .gh-eyebrow { font-size: .72rem !important; letter-spacing: .2em; }
-    .gx-todo__spots .gh-title { font-family: "Plus Jakarta Sans", Inter, sans-serif; font-size: clamp(1.7rem, 3.2vw, 2.5rem); line-height: 1.12; font-weight: 800; color: #0b1b2b; letter-spacing: -0.025em; }
+    .gx-todo__spots .gh-eyebrow { font-size: var(--gx-eyebrow) !important; letter-spacing: .2em; margin-bottom: .75rem; }
+    .gx-todo__spots .gh-title { font-family: "Plus Jakarta Sans", Inter, sans-serif; font-size: var(--gx-h2) !important; line-height: 1.08 !important; font-weight: 800; color: #0b1b2b; letter-spacing: var(--gx-h2-track); }
     .gx-todo__spots .gh-intro { font-size: 1.05rem; max-width: 44rem; }
     .gx-todo__more { display: none; }
     @media (max-width: 767px) {
@@ -727,14 +803,13 @@
         .gx-todo__spots .gh-spots__grid > .gh-spot:last-child:nth-child(3n):not(.gh-spot--lead) { grid-column: span 2; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
         .gx-todo__spots .gh-spots__grid > .gh-spot:last-child:is(:nth-child(3n+2), :nth-child(3n)):not(.gh-spot--lead) .gh-spot__img { aspect-ratio: auto; min-height: 16rem; }
         .gx-todo__spots .gh-spots__grid > .gh-spot:last-child:is(:nth-child(3n+2), :nth-child(3n)):not(.gh-spot--lead) .gh-spot__body { justify-content: center; padding: 1.75rem 2rem; }
-        /* the same for the last photo card when a text-only card (the hero's place) closes the list */
+        /* a text-only card (the hero's place) closing the list takes a cell like the others, so the last-row rules
+           above size it; the 2-column page-kit rules (text card on its own row, the photo card before it widened)
+           are undone here, they left a lone text card beside two empty cells */
+        .gx-todo__spots .gh-spots__grid > .gh-spot--text { grid-column: auto; }
         .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(even):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) { grid-column: auto; display: flex; }
         .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(even):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) .gh-spot__img { aspect-ratio: 16 / 10; min-height: 0; }
         .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(even):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) .gh-spot__body { padding: 1.25rem 1.35rem 1.35rem; justify-content: flex-start; }
-        .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(3n+2):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
-        .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(3n):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) { grid-column: span 2; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-        .gx-todo__spots .gh-spots__grid > .gh-spot:is(:nth-child(3n+2), :nth-child(3n)):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) .gh-spot__img { aspect-ratio: auto; min-height: 16rem; }
-        .gx-todo__spots .gh-spots__grid > .gh-spot:is(:nth-child(3n+2), :nth-child(3n)):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) .gh-spot__body { justify-content: center; padding: 1.75rem 2rem; }
     }
 
     .gx-glance { columns: 1; column-gap: 1rem; }

@@ -6,13 +6,18 @@
     $shareUrl = $shareUrl ?? url()->current();
     $shareTitle = $shareTitle ?? '';
     $enc = rawurlencode($shareUrl); $encT = rawurlencode($shareTitle);
+    // ads (App\Support\Ads): with a half-page unit the aside sits in a rail that fills the column height
+    $adRail = \App\Support\Ads::shows('halfpage');
 @endphp
+@if($adRail)<div class="rg-ad-rail"><div class="rg-ad-rail__top">@endif
 <aside class="pk-aside" aria-label="Page tools">
     {!! $top ?? '' !!}
     <nav class="pk-toc" data-pk-toc-box aria-label="On this page">
         <p class="pk-toc__title">On this page</p>
         <ol data-pk-toc></ol>
     </nav>
+
+    @include('partials.ad-slot', ['format' => 'rectangle', 'slot' => 'sidebar-top'])
 
     @accounts
     <div class="pk-card pk-card--ink">
@@ -42,3 +47,4 @@
         </div>
     @endif
 </aside>
+@if($adRail)</div><div class="rg-ad-rail__end"><div class="rg-ad-rail__stick">@include('partials.ad-slot', ['format' => 'halfpage', 'slot' => 'sidebar-sticky'])</div></div></div>@endif

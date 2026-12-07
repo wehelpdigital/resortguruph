@@ -38,7 +38,8 @@ class UnifiedSearchIndex
     public function build(): array
     {
         $fingerprint = $this->fingerprint();
-        return Cache::remember("rg.unified_search.{$fingerprint}", self::CACHE_TTL, function () {
+        // v2: the seeded sample restaurants are left out (App\Support\DemoBusinesses)
+        return Cache::remember("rg.unified_search.v2.{$fingerprint}", self::CACHE_TTL, function () {
             return array_merge(
                 $this->regions(),
                 $this->destinations(),
@@ -88,6 +89,7 @@ class UnifiedSearchIndex
             $rows = DB::table('rg_restaurant_listings')
                 ->join('rg_restaurants', 'rg_restaurant_listings.restaurant_id', '=', 'rg_restaurants.id')
                 ->where('rg_restaurants.status', 'published')
+                ->where(fn ($q) => \App\Support\DemoBusinesses::whereRealEmail($q, 'rg_restaurants.email'))
                 ->whereNotNull('rg_restaurants.hero_path')
                 ->select('rg_restaurant_listings.keyword_id', 'rg_restaurants.hero_path')
                 ->get();
@@ -231,6 +233,7 @@ class UnifiedSearchIndex
             ->leftJoin('rg_restaurant_listings', 'rg_restaurants.id', '=', 'rg_restaurant_listings.restaurant_id')
             ->leftJoin('rg_keywords', 'rg_restaurant_listings.keyword_id', '=', 'rg_keywords.id')
             ->where('rg_restaurants.status', 'published')
+            ->where(fn ($q) => \App\Support\DemoBusinesses::whereRealEmail($q, 'rg_restaurants.email'))
             ->select(
                 'rg_restaurants.id',
                 'rg_restaurants.name',

@@ -19,6 +19,12 @@
 @endif
 @endsection
 
+{{-- the hero poster is a CSS background (the LCP image): preload the copy each screen size uses, at high priority --}}
+@push('head')
+<link rel="preload" as="image" href="{{ asset('images/hero-palawan-960.webp') }}" media="(max-width: 767px)" fetchpriority="high">
+<link rel="preload" as="image" href="{{ asset('images/hero-palawan-1600.webp') }}" media="(min-width: 768px)" fetchpriority="high">
+@endpush
+
 @section('content')
 {{-- ============ HERO ============ --}}
 <section class="sx-hero relative isolate overflow-hidden text-white">
@@ -84,7 +90,7 @@
         <div class="sx-rail no-scrollbar" data-sx-rail="trend">
             @foreach($data['trending'] as $t)
                 <a href="{{ $t['url'] }}" class="sx-dest group">
-                    <img src="{{ $t['image'] }}" alt="{{ $t['name'] }}, {{ $t['area'] }}" loading="lazy">
+                    <img{!! \App\Support\Img::attrs($t['image'], ['sizes' => '(min-width: 640px) 300px, 70vw']) !!} alt="{{ $t['name'] }}, {{ $t['area'] }}">
                     <span class="sx-dest__shade"></span>
                     <span class="sx-dest__pill">{{ $t['guides'] }} guide{{ $t['guides'] === 1 ? '' : 's' }}</span>
                     <span class="sx-dest__body">
@@ -109,7 +115,7 @@
         <div class="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-5">
             @foreach($data['styles'] as $i => $st)
                 <a href="{{ $st['url'] }}" class="sx-style group" style="--c:{{ $st['c'] }}">
-                    <img src="{{ $st['image'] }}" alt="{{ $st['title'] }} in the Philippines" loading="lazy">
+                    <img{!! \App\Support\Img::attrs($st['image'], ['sizes' => '(min-width: 1024px) 33vw, 50vw']) !!} alt="{{ $st['title'] }} in the Philippines">
                     <span class="sx-style__shade"></span>
                     <span class="sx-style__body">
                         <span class="sx-style__title">{{ $st['title'] }}</span>
@@ -119,6 +125,8 @@
             @endforeach
         </div>
     </div>
+    {{-- ad: after the travel styles --}}
+    @include('partials.ad-slot', ['format' => 'leaderboard', 'slot' => 'home-styles', 'ad_band' => true, 'ad_class' => 'mt-12 md:mt-16'])
 </section>
 
 {{-- ============ HOW IT WORKS ============ --}}
@@ -143,9 +151,9 @@
                 [$cB, $aB] = $collage([['rg-media/foods/adobo-2.jpg', 'Filipino adobo'], ['rg-media/foods/halo-halo-2.jpg', 'Halo-halo'], ['rg-media/foods/kare-kare-1.jpg', 'Kare-kare'], ['rg-media/foods/cebu-city-lechon.jpg', 'Cebu lechon']]);
                 [$cC, $aC] = $collage([['rg-media/fiestas/ati-atihan.jpg', 'Ati-Atihan festival'], ['rg-media/fiestas/dinagyang.jpg', 'Dinagyang festival'], ['rg-media/fiestas/giant-lantern-festival.jpg', 'Giant Lantern Festival'], ['rg-media/fiestas/higantes-festival.jpg', 'Higantes Festival'], ['rg-media/fiestas/hot-air-balloon-festival.jpg', 'Hot air balloon festival']]);
             @endphp
-            @if($cA)<img src="{{ $cA }}" alt="{{ $aA }}" loading="lazy" class="sx-collage sx-collage--a">@endif
-            @if($cB)<img src="{{ $cB }}" alt="{{ $aB }}" loading="lazy" class="sx-collage sx-collage--b">@endif
-            @if($cC)<img src="{{ $cC }}" alt="{{ $aC }}" loading="lazy" class="sx-collage sx-collage--c">@endif
+            @if($cA)<img{!! \App\Support\Img::attrs($cA, ['sizes' => '(min-width: 1024px) 400px, 68vw']) !!} alt="{{ $aA }}" class="sx-collage sx-collage--a">@endif
+            @if($cB)<img{!! \App\Support\Img::attrs($cB, ['sizes' => '(min-width: 1024px) 260px, 42vw']) !!} alt="{{ $aB }}" class="sx-collage sx-collage--b">@endif
+            @if($cC)<img{!! \App\Support\Img::attrs($cC, ['sizes' => '(min-width: 1024px) 280px, 46vw']) !!} alt="{{ $aC }}" class="sx-collage sx-collage--c">@endif
             <div class="sx-float">
                 <span class="sx-stars text-sun-400">{!! $stars() !!}</span>
                 <p class="mt-1 text-sm font-semibold text-slate-900">"Booked our return already."</p>
@@ -191,7 +199,7 @@
         <div class="rg-swipe grid sm:grid-cols-2 {{ count($data['fiestas']['items']) >= 4 ? 'lg:grid-cols-4' : 'lg:grid-cols-3' }} gap-5">
             @foreach($data['fiestas']['items'] as $f)
                 <a href="{{ $f['url'] }}" class="sx-fiesta group">
-                    <span class="sx-fiesta__img"><img src="{{ $f['image'] }}" alt="{{ $f['name'] }}" loading="lazy"></span>
+                    <span class="sx-fiesta__img"><img{!! \App\Support\Img::attrs($f['image'], ['sizes' => '(min-width: 1024px) 300px, (min-width: 640px) 50vw, 85vw']) !!} alt="{{ $f['place'] ? $f['name'] . ', ' . $f['place'] : $f['name'] }}"></span>
                     <span class="block p-4">
                         <span class="block text-xs font-bold uppercase tracking-wider text-sun-300 line-clamp-1">{{ $f['when'] }}</span>
                         <span class="block mt-1 text-lg font-bold font-display">{{ $f['name'] }}</span>
@@ -218,12 +226,14 @@
         <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
             @foreach($data['regions'] as $r)
                 <a href="{{ $r['url'] }}" class="sx-region group">
-                    <img src="{{ $r['image'] }}" alt="" loading="lazy">
+                    <img{!! \App\Support\Img::attrs($r['image'], ['sizes' => '52px']) !!} alt="">
                     <span class="min-w-0"><span class="block font-bold text-slate-900 truncate">{{ $r['name'] }}</span><span class="block text-xs text-slate-500">{{ number_format($r['count']) }} guides</span></span>
                 </a>
             @endforeach
         </div>
     </div>
+    {{-- ad: after the regions --}}
+    @include('partials.ad-slot', ['format' => 'leaderboard', 'slot' => 'home-regions', 'ad_band' => true, 'ad_class' => 'mt-12 md:mt-16'])
 </section>
 @endif
 
@@ -246,7 +256,7 @@
                     <span class="sx-stars text-sun-400">{!! $stars($r['rating']) !!}</span>
                     <blockquote class="mt-3 text-slate-700 leading-relaxed">"{{ $r['text'] }}"</blockquote>
                     <figcaption class="mt-5 flex items-center gap-3">
-                        <img src="{{ $r['avatar'] }}" alt="" class="w-10 h-10 rounded-full object-cover bg-slate-100" loading="lazy">
+                        <img{!! \App\Support\Img::attrs($r['avatar'], ['sizes' => '40px']) !!} alt="" class="w-10 h-10 rounded-full object-cover bg-slate-100">
                         <span class="min-w-0 text-sm"><span class="block font-semibold text-slate-900">{{ $r['name'] }}</span>
                         <span class="block text-slate-500 truncate">{{ $r['from'] }}@if($r['about']) · <a href="{{ $r['url'] }}" class="text-brand-600 hover:underline">{{ $r['about'] }}</a>@endif</span></span>
                     </figcaption>
@@ -271,7 +281,7 @@
         <div class="rg-swipe grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             @foreach($data['posts'] as $p)
                 <a href="{{ $p['url'] }}" class="sx-post group">
-                    <span class="sx-post__img"><img src="{{ $p['image'] }}" alt="{{ $p['title'] }}" loading="lazy"></span>
+                    <span class="sx-post__img"><img{!! \App\Support\Img::attrs($p['image'], ['sizes' => 'third']) !!} alt="{{ $p['title'] }}"></span>
                     <span class="block pt-4">
                         @if($p['date'])<span class="block text-xs font-semibold text-slate-400 uppercase tracking-wider">{{ $p['date'] }}</span>@endif
                         <span class="block mt-1 text-lg font-bold text-slate-900 font-display leading-snug group-hover:text-brand-600">{{ $p['title'] }}</span>

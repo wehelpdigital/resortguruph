@@ -3,7 +3,7 @@
 @section('title') {{ $page->meta_title ?: $page->title }} @endsection
 @section('meta_description') {{ $page->meta_description }} @endsection
 @section('meta_keywords') {{ $page->meta_keywords }} @endsection
-@section('canonical') {{ $page->canonical_url ?: url($page->slug) }} @endsection
+@section('canonical') {{ url($page->canonical_url ?: $page->slug) }} @endsection
 @if($page->robots) <meta name="robots" content="{{ $page->robots }}"> @endif
 
 {{-- Live Editor chrome (only when a valid HMAC-signed _lt token was

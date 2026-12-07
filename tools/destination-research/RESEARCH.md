@@ -79,6 +79,45 @@ Write the file path you were given: a JSON array, one object per town, in the or
 - `photo_query`: the words most likely to find a real photo of that exact spot on Wikimedia Commons or
   Flickr (spot name + town or province).
 
+## Leads from Commons photo categories (only when your instructions give you a leads file)
+
+Some towns already have a guide but too few spots with photos. For them you get leads: Wikimedia
+Commons categories in the town ("Bauang River", "Forest Lake Bauang") that hold free photos, with
+a few example file names. A lead only says that photos exist. It is not a source for facts.
+
+For each lead, decide from real sources (as above) whether it is a place a visitor can actually go
+to and is still there: a church, plaza, heritage house, museum, falls, beach, lake, viewpoint,
+market, monument or park. Skip private homes, offices, schools, roads, chapels of other
+congregations and things you cannot confirm. When the lead is the same place as a spot the town
+already has (listed for you, "Our Lady of Mt. Carmel Church (Malilipot)" for "Our Lady of Mount
+Carmel Parish Church"), add only `{"name": "<the existing name, exactly>", "commons_category": "<the
+lead>"}`: the spot keeps its text and gets the photos. Write the confirmed ones as an additions file:
+
+```json
+[
+  {
+    "psgc": "013307000",
+    "town": "Bauang",
+    "province": "La Union",
+    "spots": [
+      {
+        "name": "Bauang River",
+        "type": "river",
+        "desc": "2 to 3 factual sentences from your sources.",
+        "tip": "1 practical sentence.",
+        "photo_query": "Bauang River La Union",
+        "commons_category": "Bauang River"
+      }
+    ],
+    "sources": ["https://..."]
+  }
+]
+```
+
+`commons_category` is the lead's category name exactly as given (without "Category:"). Use the
+name visitors search for as `name`, which can differ from the category name. A town with no confirmed
+lead is left out of the file. The house style below applies.
+
 ## Province overview (only when your instructions ask for it)
 
 Add one more object at the END of the array for the province page ("Tourist Spots in {Province}"):

@@ -42,6 +42,7 @@
 @php $pullHero = \App\Support\PageKit::leadsWithDarkHero($renderedBlocks ?? ''); @endphp
 @if($pullHero) @section('header_overlay', '1') @endif
 <article class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 page-food-trip {{ $pullHero ? 'pk-pull' : '' }}">
-    {!! $renderedBlocks !!}
+    {{-- ads: between the region lists (after the 1st and the 5th) and before the FAQ --}}
+    {!! \App\Support\Ads::before(\App\Support\Ads::before($renderedBlocks, '~<section id="cluster-[^"]*" class="rg-region~', [2, 6], 'food-trip-regions', 'leaderboard', 'mb-14'), '~<section class="py-16 md:py-20 bg-slate-50"~', [1], 'food-trip-faq', 'leaderboard', 'pt-4 pb-14 md:pb-16') !!}
 </article>
 @endsection

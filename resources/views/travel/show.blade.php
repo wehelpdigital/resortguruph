@@ -41,6 +41,10 @@
                     {!! $sec['html'] ?? '' !!}
                     @includeWhen(!empty($sec['component']), 'travel.parts.' . ($sec['component'] ?? 'none'), ['g' => $g, 'd' => $d, 'sec' => $sec])
                 </section>
+                {{-- ads: in-article units after the 2nd and the 5th section, when enough of the guide follows --}}
+                @if(($loop->iteration === 2 && $loop->remaining >= 2) || ($loop->iteration === 5 && $loop->remaining >= 3))
+                    @include('partials.ad-slot', ['format' => 'inarticle', 'slot' => 'travel-inarticle-' . $loop->iteration])
+                @endif
             @endforeach
 
             @if(!empty($g['faq']))

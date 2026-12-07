@@ -85,6 +85,7 @@ class FiestaController extends Controller
         foreach ($botPatterns as $pattern) {
             if (stripos($userAgent, $pattern) !== false) return;
         }
-        RgFiesta::query()->where('id', $fiesta->id)->increment('pageviews_30d');
+        // query builder, not Eloquent: a visit must not bump updated_at (the sitemap's <lastmod>)
+        \Illuminate\Support\Facades\DB::table($fiesta->getTable())->where('id', $fiesta->id)->increment('pageviews_30d');
     }
 }

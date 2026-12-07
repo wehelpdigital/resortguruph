@@ -111,7 +111,7 @@
                     @foreach($featuredSpots as $spot)
                         <li class="splide__slide">
                             <a href="{{ url($spot['slug']) }}" class="rg-spot-card group">
-                                <img src="{{ asset('storage/' . $spot['image']) }}" alt="{{ $spot['name'] }} in {{ $spot['location'] }}" loading="lazy" class="rg-spot-img">
+                                <img{!! \App\Support\Img::attrs('/storage/' . ltrim($spot['image'], '/'), ['sizes' => 'third']) !!} alt="{{ $spot['name'] }} in {{ $spot['location'] }}" class="rg-spot-img">
                                 <div class="rg-spot-overlay"></div>
                                 <div class="rg-spot-content">
                                     <div class="rg-spot-region">{{ $spot['region'] }}</div>

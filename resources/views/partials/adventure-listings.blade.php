@@ -16,7 +16,7 @@
                class="group block rounded-xl overflow-hidden bg-white border border-slate-200 hover:shadow-lg rg-card-lift">
                 <div class="aspect-[16/10] overflow-hidden relative" style="background: linear-gradient(135deg, {{ $c1 }} 0%, {{ $c2 }} 100%)">
                     @if($a->hero_path)
-                        <img src="{{ asset('storage/' . $a->hero_path) }}" alt="{{ $a->name }}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition">
+                        <img{!! \App\Support\Img::attrs('/storage/' . ltrim($a->hero_path, '/'), ['sizes' => 'third']) !!} alt="{{ $a->name }}" class="w-full h-full object-cover group-hover:scale-105 transition">
                     @else
                         <div class="w-full h-full flex items-center justify-center text-6xl">{{ $icon }}</div>
                     @endif

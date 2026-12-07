@@ -88,6 +88,7 @@ class BuilderPreviewController extends Controller
                 ->where('keyword_id', $keyword->id)
                 ->where('status', 'active')
                 ->with('restaurant')
+                ->whereHas('restaurant', fn ($q) => $q->where('status', 'published')->real()) // as on the live page
                 ->orderByDesc('bid_gp')
                 ->limit(8)
                 ->get()
@@ -99,6 +100,7 @@ class BuilderPreviewController extends Controller
                 ->where('keyword_id', $keyword->id)
                 ->where('status', 'active')
                 ->with('resort')
+                ->whereHas('resort', fn ($q) => $q->where('status', 'published')->real()) // as on the live page
                 ->orderByDesc('bid_gp')
                 ->limit(8)
                 ->get()
@@ -132,7 +134,7 @@ class BuilderPreviewController extends Controller
             ->limit(12)
             ->get();
 
-        $featuredResorts = \App\Models\RgResort::where('status', 'published')
+        $featuredResorts = \App\Models\RgResort::where('status', 'published')->real()
             ->orderByDesc('updated_at')
             ->limit(6)
             ->get();
@@ -144,7 +146,7 @@ class BuilderPreviewController extends Controller
 
         $stats = [
             'pages' => RgSeoPage::where('is_published', true)->count(),
-            'resorts' => \App\Models\RgResort::where('status', 'published')->count(),
+            'resorts' => \App\Models\RgResort::where('status', 'published')->real()->count(),
         ];
 
         $clusterMeta = \App\Http\Controllers\DestinationsController::clusterMetadata();

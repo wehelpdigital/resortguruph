@@ -152,7 +152,7 @@
             <a href="{{ url($k->slug) }}" class="group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-slate-300 hover:shadow-xl">
                 <div class="aspect-[16/10] overflow-hidden bg-gradient-to-br from-slate-100 to-slate-200">
                     @if($kimg)
-                        <img src="{{ $kimg }}" alt="{{ $k->phrase }}" loading="lazy" class="h-full w-full object-cover transition duration-500 group-hover:scale-105">
+                        <img{!! \App\Support\Img::attrs($kimg, ['sizes' => 'third']) !!} alt="{{ \App\Support\PageKit::titleCase($k->phrase) }}" class="h-full w-full object-cover transition duration-500 group-hover:scale-105">
                     @else
                         <div class="flex h-full w-full items-center justify-center text-slate-300"><svg class="h-12 w-12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg></div>
                     @endif
@@ -218,7 +218,7 @@
                 <a href="{{ route('destinations.cluster', $o['slug']) }}" class="group flex items-start gap-4 rounded-2xl border border-slate-200 bg-white p-5 transition hover:border-brand-300 hover:shadow-md">
                     <span class="rg-fadetile relative h-14 w-14 flex-none overflow-hidden rounded-full bg-slate-200 ring-1 ring-slate-900/5">
                         @forelse($imgs as $i => $u)
-                            <div class="rg-fadecard absolute inset-0{{ $i === 0 ? ' is-on' : '' }}"><img src="{{ $u }}" alt="{{ $o['name'] }}" loading="lazy" class="absolute inset-0 h-full w-full object-cover"></div>
+                            <div class="rg-fadecard absolute inset-0{{ $i === 0 ? ' is-on' : '' }}"><img{!! \App\Support\Img::attrs($u, ['sizes' => 'third']) !!} alt="{{ $o['name'] }}" class="absolute inset-0 h-full w-full object-cover"></div>
                         @empty
                             <span class="absolute inset-0 flex items-center justify-center text-lg font-extrabold text-slate-500">{{ mb_substr($o['name'], 0, 1) }}</span>
                         @endforelse

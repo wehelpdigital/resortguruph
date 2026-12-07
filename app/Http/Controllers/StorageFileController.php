@@ -28,9 +28,13 @@ class StorageFileController extends Controller
 
         $local = storage_path('app/public/' . $path);
         if (is_file($local)) {
-            return response()->file($local, [
-                'Cache-Control' => 'public, max-age=2592000',
+            // 30 days in browsers and shared caches (Cloudflare), revalidated with Last-Modified / ETag
+            $response = response()->file($local, [
+                'Cache-Control' => 'public, max-age=2592000, stale-while-revalidate=86400',
             ]);
+            $response->setAutoEtag();
+            $response->isNotModified(request());
+            return $response;
         }
 
         $disk = (string) config('filesystems.media_disk', 'public');

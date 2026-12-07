@@ -29,7 +29,7 @@ class FoodsController extends Controller
         return view('foods.index', ['categories' => $cats]);
     }
 
-    private function categories(): array
+    public function categories(): array
     {
         $researchPath = database_path('data/foods_research.json');
         $research = is_file($researchPath)
@@ -44,11 +44,11 @@ class FoodsController extends Controller
                 'theme' => 'staples',
                 'intro' => 'The everyday Filipino kitchen. Adobo and sinigang are on the table at lunch, lechon shows up at every birthday, and pancit makes the rounds every fiesta. Start here if it is your first Filipino food trip.',
                 'items' => [
-                    ['slug' => 'adobo', 'name' => 'Adobo', 'note' => 'Vinegar-and-soy braise. The national dish, every household has its own ratio.'],
+                    ['slug' => 'adobo', 'name' => 'Adobo', 'note' => 'Meat simmered in vinegar, garlic and soy or salt. Often called the unofficial national dish.'],
                     ['slug' => 'sinigang', 'name' => 'Sinigang', 'note' => 'Sour tamarind soup. The taste of a Filipino kitchen at lunch.'],
-                    ['slug' => 'lechon', 'name' => 'Lechon', 'note' => 'Whole roasted pig. Cebu and Manila each claim theirs as the best.'],
+                    ['slug' => 'lechon', 'name' => 'Lechon', 'note' => 'Whole pig roasted over charcoal. Cebu lechon is the famous one, the skin is the prize.'],
                     ['slug' => 'kare-kare', 'name' => 'Kare-Kare', 'note' => 'Oxtail in peanut sauce, eaten with bagoong on the side.'],
-                    ['slug' => 'sisig', 'name' => 'Sisig', 'note' => "Pampanga's chopped pig face on a sizzling plate. Egg cracked on top."],
+                    ['slug' => 'sisig', 'name' => 'Sisig', 'note' => "Pampanga's chopped, grilled pig face and ears, served sizzling with calamansi and chili."],
                     ['slug' => 'crispy-pata', 'name' => 'Crispy Pata', 'note' => 'Deep-fried pork knuckle. Skin first, every time.'],
                     ['slug' => 'bulalo', 'name' => 'Bulalo', 'note' => 'Slow-simmered beef shank and bone marrow. Tagaytay air helps.'],
                     ['slug' => 'tinola', 'name' => 'Tinola', 'note' => 'Ginger-clear chicken soup with green papaya and chili leaves.'],
@@ -63,7 +63,7 @@ class FoodsController extends Controller
                     ['slug' => 'pancit-palabok', 'name' => 'Pancit Palabok', 'note' => 'Rice noodles in orange shrimp sauce, topped with chicharon and egg.'],
                     ['slug' => 'pancit-malabon', 'name' => 'Pancit Malabon', 'note' => 'Thicker version of palabok, the Malabon pride.'],
                     ['slug' => 'pancit-lomi', 'name' => 'Pancit Lomi', 'note' => 'Thick yellow egg noodles in a starchy broth. Batangas favorite.'],
-                    ['slug' => 'lumpia-shanghai', 'name' => 'Lumpia Shanghai', 'note' => 'Crispy thin pork rolls. Eat with sweet chili.'],
+                    ['slug' => 'lumpia-shanghai', 'name' => 'Lumpia Shanghai', 'note' => 'Crispy thin pork rolls, dipped in sweet and sour sauce.'],
                     ['slug' => 'lumpiang-sariwa', 'name' => 'Lumpiang Sariwa', 'note' => 'Fresh, unfried lumpia with peanut-garlic sauce.'],
                     ['slug' => 'chicken-inasal', 'name' => 'Chicken Inasal', 'note' => "Bacolod's lemongrass-and-annatto grilled chicken. Dip in chicken oil."],
                     ['slug' => 'tocino', 'name' => 'Tocino', 'note' => 'Sweet-cured pork strips. Breakfast standard with garlic rice.'],
@@ -110,19 +110,15 @@ class FoodsController extends Controller
                 'intro' => 'The dishes that pull travel vloggers off their itinerary. Insects, amphibians, reptiles, things from the deep. Not for every table, but they are real local food, eaten regularly in their home provinces.',
                 'items' => [
                     ['slug' => 'balut', 'name' => 'Balut', 'note' => 'Fertilized duck embryo. Eaten warm with salt or vinegar.'],
-                    ['slug' => 'penoy', 'name' => 'Penoy', 'note' => 'Unfertilized duck egg. Balut without the chick.'],
-                    ['slug' => 'tamilok', 'name' => 'Tamilok', 'note' => 'Mangrove woodworm kinilaw. Palawan and Bohol specialty.'],
+                    ['slug' => 'penoy', 'name' => 'Penoy', 'note' => 'Duck egg boiled before any chick develops. Balut without the chick.'],
+                    ['slug' => 'tamilok', 'name' => 'Tamilok', 'note' => 'Mangrove woodworm eaten as kinilaw. A Palawan specialty.'],
                     ['slug' => 'salagubang', 'name' => 'Abal-abal / Salagubang', 'note' => 'June beetles, sauteed in vinegar and soy.'],
                     ['slug' => 'abalin', 'name' => 'Abalin', 'note' => 'Beetle larvae. Crunchy outside, creamy inside.'],
                     ['slug' => 'uok', 'name' => 'Uok', 'note' => 'Coconut beetle larvae, eaten live or sauteed.'],
-                    ['slug' => 'kamaru', 'name' => 'Kamaru', 'note' => "Mole crickets, sauteed Pampangueno style. Crunchy bar food."],
-                    ['slug' => 'abuos', 'name' => 'Abuos', 'note' => 'Weaver ant eggs. Ilocos delicacy with sour notes.'],
+                    ['slug' => 'kamaru', 'name' => 'Kamaru', 'note' => 'Field crickets, sauteed Kapampangan style. Crunchy bar food.'],
+                    ['slug' => 'abuos', 'name' => 'Abuos', 'note' => 'Weaver ant larvae and pupae. An Ilocos delicacy with sour notes.'],
                     ['slug' => 'betute-tugak', 'name' => 'Betute Tugak', 'note' => 'Pampanga stuffed frogs. Minced pork inside.'],
                     ['slug' => 'crispy-frog-legs', 'name' => 'Crispy Frog Legs', 'note' => 'Deep-fried, salt-and-pepper. Tastes like chicken, says everyone.'],
-                    ['slug' => 'adobong-sawa', 'name' => 'Adobong Sawa', 'note' => 'Adobo-style python. Hunted in rural provinces.'],
-                    ['slug' => 'bayawak', 'name' => 'Bayawak', 'note' => 'Monitor lizard, usually grilled or in adobo.'],
-                    ['slug' => 'tapang-usa', 'name' => 'Tapang Usa', 'note' => 'Cured venison strips. Cordillera classic.'],
-                    ['slug' => 'tapang-baboy-damo', 'name' => 'Tapang Baboy Damo', 'note' => 'Wild boar tapa. Gamier than the farm pork.'],
                     ['slug' => 'bulca-chong', 'name' => 'Bulca Chong', 'note' => 'Carabao bulalo. Tougher meat, deeper broth.'],
                     ['slug' => 'palos', 'name' => 'Palos', 'note' => 'Freshwater eel. Adobo or kinilaw.'],
                     ['slug' => 'adobong-pugita', 'name' => 'Adobong Pugita', 'note' => 'Adobo octopus. Tender if cooked right.'],
@@ -132,8 +128,7 @@ class FoodsController extends Controller
                     ['slug' => 'pinikpikan', 'name' => 'Pinikpikan', 'note' => 'Cordillera chicken beaten with a stick before cooking. Etag goes in.'],
                     ['slug' => 'tuslob-buwa', 'name' => 'Tuslob-Buwa', 'note' => "Cebu pork brain and liver dip. Eat with puso rice."],
                     ['slug' => 'kinunot-na-pagi', 'name' => 'Kinunot na Pagi', 'note' => 'Bicol stingray in coconut milk and chili.'],
-                    ['slug' => 'kinunot-na-pating', 'name' => 'Kinunot na Pating', 'note' => 'Baby shark in coconut milk. Controversial, locally common.'],
-                    ['slug' => 'palileng', 'name' => 'Palileng', 'note' => 'Cordillera river fish, grilled simply.'],
+                    ['slug' => 'palileng', 'name' => 'Palileng', 'note' => 'River fish from Abra, cooked with vinegar and salt.'],
                     ['slug' => 'kankannool', 'name' => 'Kankannool', 'note' => 'Wild brown forest mushrooms from the Cordillera.'],
                 ],
             ],
@@ -145,8 +140,8 @@ class FoodsController extends Controller
                 'intro' => 'Ilocos, Cordillera, Pampanga, Bicol, Quezon. Each Luzon province has dishes you do not find anywhere else, often built around what the land or the colonial history left behind.',
                 'items' => [
                     ['slug' => 'etag-kiniing', 'name' => 'Etag / Kiniing', 'note' => 'Cured and smoked pork. Cordillera secret weapon for soup.'],
-                    ['slug' => 'bagnet', 'name' => 'Bagnet', 'note' => 'Ilocano deep-fried crispy pork belly. Dip in KBL or bagoong.'],
-                    ['slug' => 'vigan-empanada', 'name' => 'Vigan / Batac Empanada', 'note' => 'Orange-shelled rice-flour empanada with longganisa and egg.'],
+                    ['slug' => 'bagnet', 'name' => 'Bagnet', 'note' => 'Ilocano deep-fried crispy pork belly. Dip in sukang Iloko or bagoong.'],
+                    ['slug' => 'vigan-empanada', 'name' => 'Vigan / Batac Empanada', 'note' => 'Crisp rice-flour turnover with green papaya, egg and longganisa. Batac makes the orange one.'],
                     ['slug' => 'dinakdakan', 'name' => 'Dinakdakan', 'note' => 'Ilocano grilled pig face and ears, dressed with mayo and chili.'],
                     ['slug' => 'poqui-poqui', 'name' => 'Poqui-Poqui', 'note' => 'Ilocano eggplant scramble with tomato and egg.'],
                     ['slug' => 'dinengdeng', 'name' => 'Dinengdeng', 'note' => 'Ilocano vegetable broth with bagoong isda.'],
@@ -229,7 +224,7 @@ class FoodsController extends Controller
                     ['slug' => 'leche-flan', 'name' => 'Leche Flan', 'note' => 'Egg yolk and condensed milk caramel custard.'],
                     ['slug' => 'turon', 'name' => 'Turon', 'note' => 'Caramelized banana and jackfruit wrapped in lumpia wrapper, fried.'],
                     ['slug' => 'banana-cue', 'name' => 'Banana Cue', 'note' => 'Saba banana caramelized on a skewer.'],
-                    ['slug' => 'kamote-cue', 'name' => 'Kamote Cue', 'note' => 'Sweet potato cue. Cheaper, denser cousin.'],
+                    ['slug' => 'kamote-cue', 'name' => 'Kamote Cue', 'note' => 'Sweet potato cue, caramelized on a skewer. The denser cousin of banana cue.'],
                     ['slug' => 'carioca', 'name' => 'Carioca', 'note' => 'Sticky rice balls skewered, fried, and coated in syrup.'],
                     ['slug' => 'ginataang-bilo-bilo', 'name' => 'Ginataang Bilo-Bilo', 'note' => 'Glutinous rice balls in coconut milk with sweet fruits.'],
                     ['slug' => 'piaya', 'name' => 'Piaya', 'note' => "Bacolod's flat muscovado-filled flatbread."],
@@ -270,6 +265,8 @@ class FoodsController extends Controller
                         }
                     }
                 }
+                // no photo of its own yet: the dish's checked subject photo (database/data/subject_photos.json)
+                if (!array_filter($images, fn ($u) => \App\Support\GuideHtml::usable((string) preg_replace('~^https?://[^/]+~i', '', $u))) && ($own = \App\Services\HubItems::subjectPhoto('foods', $item['name'])) !== '') $images[] = $own;
                 $item['images'] = $images;
             }
             unset($item);

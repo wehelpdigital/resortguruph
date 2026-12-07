@@ -1,0 +1,16 @@
+{
+    "name": "rg-tailwind-build",
+    "private": true,
+    "description": "Precompiles the public site's Tailwind 3.4.17 CSS (same config as the play runtime). Run through `php artisan rg:build-css`.",
+    "scripts": {
+        "build": "node build.cjs"
+    },
+    "devDependencies": {
+        "@tailwindcss/forms": "0.5.9",
+        "@tailwindcss/typography": "0.5.15",
+        "autoprefixer": "10.4.20",
+        "cssnano": "7.0.6",
+        "postcss": "8.4.49",
+        "tailwindcss": "3.4.17"
+    }
+}

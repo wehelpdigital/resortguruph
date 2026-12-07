@@ -66,17 +66,39 @@
     "getting_there": {
       "intro": "Naga is about 21 km south of Cebu City on the south coastal highway, close enough for a day trip.",
       "methods": [
-        { "icon": "bus", "title": "By bus from Cebu City", "subtitle": "45 minutes to over an hour", "detail": "Take any southbound bus from the Cebu South Bus Terminal and tell the conductor you are getting off at the Naga poblacion." },
-        { "icon": "car", "title": "By car or Grab", "subtitle": "45 minutes to over an hour", "detail": "Traffic through Talisay and Minglanilla sets the travel time, and it is worst on weekday and December evenings." }
+        {
+          "icon": "bus",
+          "title": "By bus from Cebu City",
+          "subtitle": "45 minutes to over an hour",
+          "detail": "Take any southbound bus from the Cebu South Bus Terminal and tell the conductor you are getting off at the Naga poblacion."
+        },
+        {
+          "icon": "car",
+          "title": "By car or Grab",
+          "subtitle": "45 minutes to over an hour",
+          "detail": "Traffic through Talisay and Minglanilla sets the travel time, and it is worst on weekday and December evenings."
+        }
       ],
       "footer": "Jeepneys and tricycles cover the poblacion. Habal-habal take hikers up to the Mt. Naupa jump-off points."
     },
     "local_tip": "For a sunrise climb on Naupa, agree on a pickup time with your habal-habal driver before he drops you at the jump-off, since rides back down are few early in the morning.",
     "faq": [
-      { "question": "How long is the Mt. Naupa hike?", "answer": "Most beginners reach the summit in about an hour. The Cogon trail is short but steep, while the Lanas side climbs more gradually." },
-      { "question": "Can you camp on Mt. Naupa?", "answer": "Yes. The city promotes it to campers as well as day hikers, and it is open day and night. Ask at the jump-off about current rules before you pitch a tent." },
-      { "question": "When is the best time to visit the Naga Boardwalk?", "answer": "Around sunset. The lanterns and string lights along the pier and breakwater come on after dark." },
-      { "question": "How far is Naga from Cebu City?", "answer": "About 21 km south. Expect 45 minutes to over an hour by bus or car, depending on traffic through Talisay and Minglanilla." }
+      {
+        "question": "How long is the Mt. Naupa hike?",
+        "answer": "Most beginners reach the summit in about an hour. The Cogon trail is short but steep, while the Lanas side climbs more gradually."
+      },
+      {
+        "question": "Can you camp on Mt. Naupa?",
+        "answer": "Yes. The city promotes it to campers as well as day hikers, and it is open day and night. Ask at the jump-off about current rules before you pitch a tent."
+      },
+      {
+        "question": "When is the best time to visit the Naga Boardwalk?",
+        "answer": "Around sunset. The lanterns and string lights along the pier and breakwater come on after dark."
+      },
+      {
+        "question": "How far is Naga from Cebu City?",
+        "answer": "About 21 km south. Expect 45 minutes to over an hour by bus or car, depending on traffic through Talisay and Minglanilla."
+      }
     ],
     "tags": ["Hiking", "Mountain views", "Boardwalk", "Heritage church", "Day trip"],
     "sources": [
@@ -197,19 +219,49 @@
     "getting_there": {
       "intro": "Oslob is about 116 km south of Cebu City on the east coast highway, and close to Negros Oriental by ferry.",
       "methods": [
-        { "icon": "bus", "title": "By bus from Cebu City", "subtitle": "3 to 4 hours", "detail": "Ceres buses for Bato via Oslob leave the Cebu South Bus Terminal around the clock. Ask to be dropped at the whale shark area or the poblacion." },
-        { "icon": "ferry", "title": "By ferry from Sibulan, Negros Oriental", "subtitle": "about 1 hour with the bus", "detail": "Ferries cross from Sibulan, near Dumaguete, to Liloan port in Santander, where buses and vans continue north to Oslob." },
-        { "icon": "car", "title": "By car from Mactan airport", "subtitle": "4 to 5 hours", "detail": "Leave very early to beat city traffic and reach Tan-awan when the whale shark area opens." }
+        {
+          "icon": "bus",
+          "title": "By bus from Cebu City",
+          "subtitle": "3 to 4 hours",
+          "detail": "Ceres buses for Bato via Oslob leave the Cebu South Bus Terminal around the clock. Ask to be dropped at the whale shark area or the poblacion."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry from Sibulan, Negros Oriental",
+          "subtitle": "about 1 hour with the bus",
+          "detail": "Ferries cross from Sibulan, near Dumaguete, to Liloan port in Santander, where buses and vans continue north to Oslob."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Mactan airport",
+          "subtitle": "4 to 5 hours",
+          "detail": "Leave very early to beat city traffic and reach Tan-awan when the whale shark area opens."
+        }
       ],
       "footer": "Habal-habal wait along the highway for Tumalog Falls and the poblacion. Boats to Sumilon leave from the shore near Tan-awan and Bangcogon."
     },
     "local_tip": "Do the whale sharks or Sumilon early while the sea is calm, then save the church and Cuartel for late afternoon, when the light is soft and the church may be open for Mass.",
     "faq": [
-      { "question": "Is the Oslob whale shark watching ethical?", "answer": "It is debated. The sharks are fed to keep them near shore, and studies have linked the activity to changed behavior and boat-related scars. If that bothers you, skip it and spend the day on Sumilon and the heritage sites." },
-      { "question": "What time does whale shark watching open?", "answer": "Daily from 6 to 10 a.m., but sessions stop when no sharks appear, as happened for four days in May 2026. Arrive early." },
-      { "question": "Is Tumalog Falls open?", "answer": "It closes when the flow drops or after storms, and a travel guide reported it closed again from late October 2026. Check with the Oslob tourism office before making the trip." },
-      { "question": "Can I visit Sumilon without staying at the resort?", "answer": "Yes. Hire a boat to the public sandbar, which is managed by a local fishermen's association, or buy a day pass from the resort." },
-      { "question": "How many days do I need in Oslob?", "answer": "One full day covers the whale sharks, Sumilon and the heritage loop. Staying one night saves you a pre-dawn ride from Cebu City." }
+      {
+        "question": "Is the Oslob whale shark watching ethical?",
+        "answer": "It is debated. The sharks are fed to keep them near shore, and studies have linked the activity to changed behavior and boat-related scars. If that bothers you, skip it and spend the day on Sumilon and the heritage sites."
+      },
+      {
+        "question": "What time does whale shark watching open?",
+        "answer": "Daily from 6 to 10 a.m., but sessions stop when no sharks appear, as happened for four days in May 2026. Arrive early."
+      },
+      {
+        "question": "Is Tumalog Falls open?",
+        "answer": "It closes when the flow drops or after storms, and a travel guide reported it closed again from late October 2026. Check with the Oslob tourism office before making the trip."
+      },
+      {
+        "question": "Can I visit Sumilon without staying at the resort?",
+        "answer": "Yes. Hire a boat to the public sandbar, which is managed by a local fishermen's association, or buy a day pass from the resort."
+      },
+      {
+        "question": "How many days do I need in Oslob?",
+        "answer": "One full day covers the whale sharks, Sumilon and the heritage loop. Staying one night saves you a pre-dawn ride from Cebu City."
+      }
     ],
     "tags": ["Whale sharks", "Sandbar", "Spanish-era heritage", "Waterfalls", "Marine sanctuary"],
     "sources": [
@@ -287,17 +339,39 @@
     "getting_there": {
       "intro": "Ponson lies about 4 km northeast of Poro across the Kawit Strait and is the Camotes island closest to Leyte.",
       "methods": [
-        { "icon": "boat", "title": "By boat from Ormoc, Leyte", "subtitle": "about 1 hour", "detail": "Public boats link Ormoc with Pilar, the most direct way in." },
-        { "icon": "ferry", "title": "By ferry from Cebu, then boat", "subtitle": "half a day", "detail": "Take a ferry from Danao to Consuelo or a fast craft from Cebu City to Poro, then ask at the ports for the public boat across to Pilar." }
+        {
+          "icon": "boat",
+          "title": "By boat from Ormoc, Leyte",
+          "subtitle": "about 1 hour",
+          "detail": "Public boats link Ormoc with Pilar, the most direct way in."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry from Cebu, then boat",
+          "subtitle": "half a day",
+          "detail": "Take a ferry from Danao to Consuelo or a fast craft from Cebu City to Poro, then ask at the ports for the public boat across to Pilar."
+        }
       ],
       "footer": "Habal-habal are the main way around the island."
     },
     "local_tip": "Ask about the return boat as soon as you land; trips are few and stop when the sea turns rough.",
     "faq": [
-      { "question": "How do I get to Pilar from Cebu?", "answer": "Cross to Camotes first, by ferry from Danao to Consuelo or fast craft from Cebu City to Poro, then take a public boat to Ponson. From Leyte, boats from Ormoc take about an hour." },
-      { "question": "Is Pilar worth a day trip?", "answer": "Yes, if you like quiet villages, old churches and a lagoon. Do not expect resorts or organized tours." },
-      { "question": "Where should I stay?", "answer": "Most visitors stay in San Francisco or Poro and visit Pilar for the day, since lodging on Ponson is basic." },
-      { "question": "When is the town fiesta?", "answer": "In early December, around the feast of St. Francis Xavier on December 3, with the Pamugsay Festival." }
+      {
+        "question": "How do I get to Pilar from Cebu?",
+        "answer": "Cross to Camotes first, by ferry from Danao to Consuelo or fast craft from Cebu City to Poro, then take a public boat to Ponson. From Leyte, boats from Ormoc take about an hour."
+      },
+      {
+        "question": "Is Pilar worth a day trip?",
+        "answer": "Yes, if you like quiet villages, old churches and a lagoon. Do not expect resorts or organized tours."
+      },
+      {
+        "question": "Where should I stay?",
+        "answer": "Most visitors stay in San Francisco or Poro and visit Pilar for the day, since lodging on Ponson is basic."
+      },
+      {
+        "question": "When is the town fiesta?",
+        "answer": "In early December, around the feast of St. Francis Xavier on December 3, with the Pamugsay Festival."
+      }
     ],
     "tags": ["Island life", "Heritage church", "Lagoon", "Fishing village", "Camotes"],
     "sources": [
@@ -394,17 +468,39 @@
     "getting_there": {
       "intro": "Pinamungajan is on Cebu's west coast, south of Toledo City, roughly two hours by road from Cebu City.",
       "methods": [
-        { "icon": "bus", "title": "By bus from Cebu City", "subtitle": "1.5 to 2 hours", "detail": "Buses leave the Cebu South Bus Terminal; ask to be dropped at the town proper or at Tajao for the sandbar." },
-        { "icon": "bus", "title": "By bus to Lutopan for Hidden Valley", "subtitle": "about 2 hours plus a habal-habal", "detail": "For Lamac and Hidden Valley, ride to Lutopan in Toledo City, get off at Eskina Bunga and take a habal-habal." }
+        {
+          "icon": "bus",
+          "title": "By bus from Cebu City",
+          "subtitle": "1.5 to 2 hours",
+          "detail": "Buses leave the Cebu South Bus Terminal; ask to be dropped at the town proper or at Tajao for the sandbar."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus to Lutopan for Hidden Valley",
+          "subtitle": "about 2 hours plus a habal-habal",
+          "detail": "For Lamac and Hidden Valley, ride to Lutopan in Toledo City, get off at Eskina Bunga and take a habal-habal."
+        }
       ],
       "footer": "Habal-habal are the way up to Lamac. Boats to Campalabo are rented at the Tajao wharf."
     },
     "local_tip": "Go to Campalabo first thing in the morning while the sandbar is out, then head up to Lamac for the caves and falls after lunch.",
     "faq": [
-      { "question": "How do I get to Campalabo sandbar?", "answer": "Take a bus to Barangay Tajao, then rent a boat at the wharf for the 20-minute crossing. Go at low tide." },
-      { "question": "Is Kamangon Cave for beginners?", "answer": "It requires crawling through a tight entrance, so it suits people comfortable in small spaces. Guides and gear are arranged through the Lamac barangay hall." },
-      { "question": "Is Pinamungajan good for families?", "answer": "Yes. The sandbar has chest-deep water for snorkeling and Hidden Valley has pools, though the caves and falls are better for older kids." },
-      { "question": "When is the best time to go?", "answer": "December to May for dry trails and calm water. Check the tide table for the sandbar." }
+      {
+        "question": "How do I get to Campalabo sandbar?",
+        "answer": "Take a bus to Barangay Tajao, then rent a boat at the wharf for the 20-minute crossing. Go at low tide."
+      },
+      {
+        "question": "Is Kamangon Cave for beginners?",
+        "answer": "It requires crawling through a tight entrance, so it suits people comfortable in small spaces. Guides and gear are arranged through the Lamac barangay hall."
+      },
+      {
+        "question": "Is Pinamungajan good for families?",
+        "answer": "Yes. The sandbar has chest-deep water for snorkeling and Hidden Valley has pools, though the caves and falls are better for older kids."
+      },
+      {
+        "question": "When is the best time to go?",
+        "answer": "December to May for dry trails and calm water. Check the tide table for the sandbar."
+      }
     ],
     "tags": ["Sandbar", "Caves", "Waterfalls", "Marine sanctuary", "Day trip"],
     "sources": [
@@ -482,18 +578,45 @@
     "getting_there": {
       "intro": "Poro sits on the west side of Poro Island in the Camotes Sea, east of mainland Cebu.",
       "methods": [
-        { "icon": "ferry", "title": "By fast craft from Cebu City", "subtitle": "about 1.5 hours", "detail": "OceanJet runs between Cebu City Pier 1 and Poro; schedules change, so check before you go." },
-        { "icon": "ferry", "title": "By ferry from Liloan, Cebu", "subtitle": "check current schedule", "detail": "Ferries also sail between Liloan in northern Cebu and Poro port." },
-        { "icon": "ferry", "title": "By ferry from Danao to Consuelo", "subtitle": "about 2 hours plus a ride", "detail": "Ferries from Danao City land at Consuelo in San Francisco; from there a habal-habal crosses the causeway to Poro." }
+        {
+          "icon": "ferry",
+          "title": "By fast craft from Cebu City",
+          "subtitle": "about 1.5 hours",
+          "detail": "OceanJet runs between Cebu City Pier 1 and Poro; schedules change, so check before you go."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry from Liloan, Cebu",
+          "subtitle": "check current schedule",
+          "detail": "Ferries also sail between Liloan in northern Cebu and Poro port."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry from Danao to Consuelo",
+          "subtitle": "about 2 hours plus a ride",
+          "detail": "Ferries from Danao City land at Consuelo in San Francisco; from there a habal-habal crosses the causeway to Poro."
+        }
       ],
       "footer": "Habal-habal and tricycles are the main transport. Motorbikes can be rented near the ports and resorts."
     },
     "local_tip": "Bring enough cash for your whole stay, since ATMs on Camotes are few and many places do not take cards.",
     "faq": [
-      { "question": "How do I get to Poro from Cebu City?", "answer": "Take the OceanJet fast craft from Pier 1, about 1.5 hours. You can also ferry from Danao to Consuelo and ride across the causeway." },
-      { "question": "Is Buho Rock safe for non-swimmers?", "answer": "Only with a life vest. There is no shallow part, and you should not count on life jackets being provided." },
-      { "question": "What is Porohanon?", "answer": "A Visayan language spoken only on the Poro islands, known for its z sound in place of y. It is considered endangered." },
-      { "question": "When is the best time to visit?", "answer": "March to June for calm seas. Mid-January brings the Tagbo Festival." }
+      {
+        "question": "How do I get to Poro from Cebu City?",
+        "answer": "Take the OceanJet fast craft from Pier 1, about 1.5 hours. You can also ferry from Danao to Consuelo and ride across the causeway."
+      },
+      {
+        "question": "Is Buho Rock safe for non-swimmers?",
+        "answer": "Only with a life vest. There is no shallow part, and you should not count on life jackets being provided."
+      },
+      {
+        "question": "What is Porohanon?",
+        "answer": "A Visayan language spoken only on the Poro islands, known for its z sound in place of y. It is considered endangered."
+      },
+      {
+        "question": "When is the best time to visit?",
+        "answer": "March to June for calm seas. Mid-January brings the Tagbo Festival."
+      }
     ],
     "tags": ["Cliff jumping", "Heritage church", "Camotes", "Waterfalls", "Porohanon"],
     "sources": [
@@ -580,17 +703,39 @@
     "getting_there": {
       "intro": "Ronda is about 91 km southwest of Cebu City on the west coast road, between Dumanjug and Alcantara.",
       "methods": [
-        { "icon": "bus", "title": "By bus from Cebu City", "subtitle": "2 to 3 hours", "detail": "Take a bus bound for Moalboal or Bato via Barili from the Cebu South Bus Terminal and get off at Ronda Plaza." },
-        { "icon": "car", "title": "By car", "subtitle": "about 2.5 hours", "detail": "Drive south through Carcar and Barili. For Lusno Falls, watch for the Anajao barangay hall turn-off." }
+        {
+          "icon": "bus",
+          "title": "By bus from Cebu City",
+          "subtitle": "2 to 3 hours",
+          "detail": "Take a bus bound for Moalboal or Bato via Barili from the Cebu South Bus Terminal and get off at Ronda Plaza."
+        },
+        {
+          "icon": "car",
+          "title": "By car",
+          "subtitle": "about 2.5 hours",
+          "detail": "Drive south through Carcar and Barili. For Lusno Falls, watch for the Anajao barangay hall turn-off."
+        }
       ],
       "footer": "Tricycles and habal-habal cover the town. For Lusno Falls, hire a driver who will wait for you."
     },
     "local_tip": "Hire a habal-habal for Lusno Falls and ask the driver to wait, since rides back from the falls are hard to find.",
     "faq": [
-      { "question": "Where exactly is Lusno Falls?", "answer": "On the Ronda and Argao boundary. Recent guides place it in Barangay Anajao, Argao, and older reports in Barangay Langin, Ronda; either way, the access is the Anajao turn-off." },
-      { "question": "Is Ronda worth a stop?", "answer": "Yes, for a half day if you like quiet swims and mangroves, or for the mid-September fiesta. Most travelers stay in Moalboal." },
-      { "question": "What food is Ronda known for?", "answer": "Humba de Ronda, plus bodbod and bibingka, especially during the fiesta." },
-      { "question": "When is the Ronda fiesta?", "answer": "September 15, the feast of Our Lady of Sorrows, with festival events in the days before." }
+      {
+        "question": "Where exactly is Lusno Falls?",
+        "answer": "On the Ronda and Argao boundary. Recent guides place it in Barangay Anajao, Argao, and older reports in Barangay Langin, Ronda; either way, the access is the Anajao turn-off."
+      },
+      {
+        "question": "Is Ronda worth a stop?",
+        "answer": "Yes, for a half day if you like quiet swims and mangroves, or for the mid-September fiesta. Most travelers stay in Moalboal."
+      },
+      {
+        "question": "What food is Ronda known for?",
+        "answer": "Humba de Ronda, plus bodbod and bibingka, especially during the fiesta."
+      },
+      {
+        "question": "When is the Ronda fiesta?",
+        "answer": "September 15, the feast of Our Lady of Sorrows, with festival events in the days before."
+      }
     ],
     "tags": ["Waterfalls", "Mangroves", "Fiesta food", "Quiet town"],
     "sources": [
@@ -705,18 +850,45 @@
     "getting_there": {
       "intro": "Samboan is near the southern end of Cebu on the west coast, about 150 km from Cebu City.",
       "methods": [
-        { "icon": "bus", "title": "By bus via Barili", "subtitle": "3 to 4 hours", "detail": "Take a bus to Bato via Barili from the Cebu South Bus Terminal and ask to be dropped at the town proper or the Aguinid Falls junction." },
-        { "icon": "bus", "title": "By bus via Oslob", "subtitle": "about 4 hours", "detail": "Buses to Bato via Oslob also reach Samboan, useful if you are combining it with Oslob." },
-        { "icon": "car", "title": "By car from Moalboal", "subtitle": "1 to 1.5 hours", "detail": "Drive south through Badian, Alegria and Malabuyoc and turn at the Aguinid Falls junction before Samboan town proper." }
+        {
+          "icon": "bus",
+          "title": "By bus via Barili",
+          "subtitle": "3 to 4 hours",
+          "detail": "Take a bus to Bato via Barili from the Cebu South Bus Terminal and ask to be dropped at the town proper or the Aguinid Falls junction."
+        },
+        {
+          "icon": "bus",
+          "title": "By bus via Oslob",
+          "subtitle": "about 4 hours",
+          "detail": "Buses to Bato via Oslob also reach Samboan, useful if you are combining it with Oslob."
+        },
+        {
+          "icon": "car",
+          "title": "By car from Moalboal",
+          "subtitle": "1 to 1.5 hours",
+          "detail": "Drive south through Badian, Alegria and Malabuyoc and turn at the Aguinid Falls junction before Samboan town proper."
+        }
       ],
       "footer": "Habal-habal wait at the highway junctions for Aguinid and the other falls."
     },
     "local_tip": "Start at Aguinid as soon as it opens, when the trail is quiet, and leave the Escala de Jacob for the end of the day when it is cooler.",
     "faq": [
-      { "question": "Can I visit Aguinid, Dau and Binalayan in one day?", "answer": "Yes. Many visitors do all three in a day, starting with Aguinid and leaving time for the harder walk to Dau." },
-      { "question": "Do I need a guide at Aguinid Falls?", "answer": "Yes, guides are required, and visitors may climb only up to the fifth level." },
-      { "question": "Is Aguinid Falls safe for kids?", "answer": "The lower levels suit older kids who swim and climb with an adult and a guide. The rope sections are steep." },
-      { "question": "How do I get to Samboan from Cebu City?", "answer": "Ride a Bato-bound bus from the Cebu South Bus Terminal via Barili, about 3 to 4 hours, and get off at the Aguinid junction or the town proper." }
+      {
+        "question": "Can I visit Aguinid, Dau and Binalayan in one day?",
+        "answer": "Yes. Many visitors do all three in a day, starting with Aguinid and leaving time for the harder walk to Dau."
+      },
+      {
+        "question": "Do I need a guide at Aguinid Falls?",
+        "answer": "Yes, guides are required, and visitors may climb only up to the fifth level."
+      },
+      {
+        "question": "Is Aguinid Falls safe for kids?",
+        "answer": "The lower levels suit older kids who swim and climb with an adult and a guide. The rope sections are steep."
+      },
+      {
+        "question": "How do I get to Samboan from Cebu City?",
+        "answer": "Ride a Bato-bound bus from the Cebu South Bus Terminal via Barili, about 3 to 4 hours, and get off at the Aguinid junction or the town proper."
+      }
     ],
     "tags": ["Waterfalls", "Spanish watchtower", "Heritage church", "Snorkeling", "Road trip"],
     "sources": [
@@ -790,16 +962,35 @@
     "getting_there": {
       "intro": "San Fernando is about 29 km south of Cebu City on the south coastal highway.",
       "methods": [
-        { "icon": "bus", "title": "By bus or minibus from Cebu City", "subtitle": "about 1 hour", "detail": "Southbound buses from the Cebu South Bus Terminal pass the poblacion and Balud." },
-        { "icon": "car", "title": "By car", "subtitle": "about 1 hour", "detail": "Follow the south road through Talisay and Naga; traffic decides the time." }
+        {
+          "icon": "bus",
+          "title": "By bus or minibus from Cebu City",
+          "subtitle": "about 1 hour",
+          "detail": "Southbound buses from the Cebu South Bus Terminal pass the poblacion and Balud."
+        },
+        {
+          "icon": "car",
+          "title": "By car",
+          "subtitle": "about 1 hour",
+          "detail": "Follow the south road through Talisay and Naga; traffic decides the time."
+        }
       ],
       "footer": "Habal-habal wait at the highway for the upland falls."
     },
     "local_tip": "Go to the Balud falls with someone from the barangay, since the trail is unmarked and splits in places.",
     "faq": [
-      { "question": "How do I get to Basak and Tananas falls?", "answer": "Take a southbound bus to Balud Alley beside Balud Chapel, ride a habal-habal about 5 km up, then walk 15 minutes to Basak and another 20 to 30 minutes to Tananas." },
-      { "question": "Is San Fernando worth a stop?", "answer": "For a half day, yes, if you want an old church and quiet falls close to Cebu City. Facilities are basic." },
-      { "question": "When is the San Fernando fiesta?", "answer": "May 15, the feast of San Isidro Labrador, with the Sikoy-Sikoy Festival." }
+      {
+        "question": "How do I get to Basak and Tananas falls?",
+        "answer": "Take a southbound bus to Balud Alley beside Balud Chapel, ride a habal-habal about 5 km up, then walk 15 minutes to Basak and another 20 to 30 minutes to Tananas."
+      },
+      {
+        "question": "Is San Fernando worth a stop?",
+        "answer": "For a half day, yes, if you want an old church and quiet falls close to Cebu City. Facilities are basic."
+      },
+      {
+        "question": "When is the San Fernando fiesta?",
+        "answer": "May 15, the feast of San Isidro Labrador, with the Sikoy-Sikoy Festival."
+      }
     ],
     "tags": ["Heritage church", "Waterfalls", "Day trip", "Fiesta"],
     "sources": [
@@ -893,18 +1084,45 @@
     "getting_there": {
       "intro": "Consuelo port in San Francisco is the main gateway to Camotes from mainland Cebu.",
       "methods": [
-        { "icon": "ferry", "title": "By ferry from Danao City", "subtitle": "about 2 hours", "detail": "Jomalia ferries sail several times a day between Danao and Consuelo. Danao is about an hour by bus from Cebu City." },
-        { "icon": "ferry", "title": "By fast craft from Mactan", "subtitle": "about 1 to 1.5 hours", "detail": "Fast craft have run from Mactan to Consuelo a few times a day; book ahead on weekends." },
-        { "icon": "ferry", "title": "By fast craft from Cebu City to Poro", "subtitle": "about 1.5 hours plus a ride", "detail": "OceanJet lands at Poro, and a habal-habal crosses the causeway to San Francisco." }
+        {
+          "icon": "ferry",
+          "title": "By ferry from Danao City",
+          "subtitle": "about 2 hours",
+          "detail": "Jomalia ferries sail several times a day between Danao and Consuelo. Danao is about an hour by bus from Cebu City."
+        },
+        {
+          "icon": "ferry",
+          "title": "By fast craft from Mactan",
+          "subtitle": "about 1 to 1.5 hours",
+          "detail": "Fast craft have run from Mactan to Consuelo a few times a day; book ahead on weekends."
+        },
+        {
+          "icon": "ferry",
+          "title": "By fast craft from Cebu City to Poro",
+          "subtitle": "about 1.5 hours plus a ride",
+          "detail": "OceanJet lands at Poro, and a habal-habal crosses the causeway to San Francisco."
+        }
       ],
       "footer": "Habal-habal, tricycles and rented motorbikes. Boats to Tulang Diot leave from Tulang Daku."
     },
     "local_tip": "Rent a motorbike for a half-day loop: Lake Danao in the morning, Timubo Cave at midday, then Santiago Bay for the late afternoon.",
     "faq": [
-      { "question": "How many days do I need in Camotes?", "answer": "Two to three days covers San Francisco's lake, caves and beaches plus Buho Rock in Poro." },
-      { "question": "Where should I stay in San Francisco?", "answer": "Santiago Bay, for the beach and the widest choice of resorts. Consuelo is handy for early ferries." },
-      { "question": "Is San Francisco good for families?", "answer": "Yes. Lake Danao Park, the calm water at Santiago Bay and the developed cave pools suit kids." },
-      { "question": "How do I get around?", "answer": "Hire a habal-habal or rent a motorbike. Half-day tours that cover the main sights are offered near the port and resorts." }
+      {
+        "question": "How many days do I need in Camotes?",
+        "answer": "Two to three days covers San Francisco's lake, caves and beaches plus Buho Rock in Poro."
+      },
+      {
+        "question": "Where should I stay in San Francisco?",
+        "answer": "Santiago Bay, for the beach and the widest choice of resorts. Consuelo is handy for early ferries."
+      },
+      {
+        "question": "Is San Francisco good for families?",
+        "answer": "Yes. Lake Danao Park, the calm water at Santiago Bay and the developed cave pools suit kids."
+      },
+      {
+        "question": "How do I get around?",
+        "answer": "Hire a habal-habal or rent a motorbike. Half-day tours that cover the main sights are offered near the port and resorts."
+      }
     ],
     "tags": ["Lake", "White beach", "Caves", "Island hopping", "Camotes"],
     "sources": [
@@ -981,18 +1199,45 @@
     "getting_there": {
       "intro": "San Remigio is about 108 km north of Cebu City, at the end of the road to Hagnaya port.",
       "methods": [
-        { "icon": "bus", "title": "By bus from Cebu City", "subtitle": "about 3 hours", "detail": "Buses for Hagnaya and San Remigio leave the Cebu North Bus Terminal throughout the day." },
-        { "icon": "ferry", "title": "By ferry from Bantayan Island", "subtitle": "about 1 hour", "detail": "Ferries from Santa Fe port arrive at Hagnaya through the day." },
-        { "icon": "car", "title": "By car", "subtitle": "3 to 4 hours", "detail": "Drive north through Danao and Bogo City; San Remigio is about 30 minutes past Bogo." }
+        {
+          "icon": "bus",
+          "title": "By bus from Cebu City",
+          "subtitle": "about 3 hours",
+          "detail": "Buses for Hagnaya and San Remigio leave the Cebu North Bus Terminal throughout the day."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry from Bantayan Island",
+          "subtitle": "about 1 hour",
+          "detail": "Ferries from Santa Fe port arrive at Hagnaya through the day."
+        },
+        {
+          "icon": "car",
+          "title": "By car",
+          "subtitle": "3 to 4 hours",
+          "detail": "Drive north through Danao and Bogo City; San Remigio is about 30 minutes past Bogo."
+        }
       ],
       "footer": "Tricycles and habal-habal cover the poblacion, the beaches and Hagnaya port."
     },
     "local_tip": "If you have an early ferry to Bantayan, sleep near Hagnaya the night before instead of leaving Cebu City before dawn.",
     "faq": [
-      { "question": "Is San Remigio open to tourists after the 2025 earthquake?", "answer": "Yes, the town and Hagnaya port operate, but several resorts closed after the quake and heritage sites were damaged. Check with your resort and the tourism office before going." },
-      { "question": "Are San Remigio's public beaches free?", "answer": "Yes. Lapyahan sa San Remigio and Anapog are free public beaches; Lapyahan has cottages for rent." },
-      { "question": "Can I visit the Capelinha de Fatima replica?", "answer": "It was reported severely damaged in the September 2025 earthquake. Ask the parish whether pilgrims are allowed in before you go." },
-      { "question": "How do I get to Hagnaya port?", "answer": "Take a Hagnaya-bound bus from the Cebu North Bus Terminal, about 3 hours, then catch a ferry to Santa Fe on Bantayan Island." }
+      {
+        "question": "Is San Remigio open to tourists after the 2025 earthquake?",
+        "answer": "Yes, the town and Hagnaya port operate, but several resorts closed after the quake and heritage sites were damaged. Check with your resort and the tourism office before going."
+      },
+      {
+        "question": "Are San Remigio's public beaches free?",
+        "answer": "Yes. Lapyahan sa San Remigio and Anapog are free public beaches; Lapyahan has cottages for rent."
+      },
+      {
+        "question": "Can I visit the Capelinha de Fatima replica?",
+        "answer": "It was reported severely damaged in the September 2025 earthquake. Ask the parish whether pilgrims are allowed in before you go."
+      },
+      {
+        "question": "How do I get to Hagnaya port?",
+        "answer": "Take a Hagnaya-bound bus from the Cebu North Bus Terminal, about 3 hours, then catch a ferry to Santa Fe on Bantayan Island."
+      }
     ],
     "tags": ["Beaches", "Ferry gateway", "Pilgrimage", "Bantayan Island"],
     "sources": [
@@ -1079,6 +1324,14 @@
         "desc": "A limestone island in the Visayan Sea northeast of Bantayan that belongs to Santa Fe and has three barangays: Langub, Hagdan and Kinatarcan. Its best-known sight is Laaw Lagoon, a green cove ringed by limestone cliffs where swimming is no longer allowed, and it also has Pasil, Langub, Hagdan and Bitoon beaches and a viewpoint at Biaring Cliff.",
         "tip": "Daily boats run from Santa Fe to Bitoon Beach; there are no ATMs and the signal is weak, so bring cash and plan a full day.",
         "photo_query": "Laaw Lagoon Kinatarcan Island"
+      },
+      {
+        "name": "Santo Niño Parish Church",
+        "type": "church",
+        "desc": "Santa Fe's Catholic parish church, dedicated to the Holy Child, was once part of the parish of Bantayan before it became a parish of its own. Its facade has a portico on four piers that also carry a balcony, stained glass windows of holy figures across the pediment, and a niche for the Santo Niño in the gable framed by twin Corinthian columns. A bell tower capped with a dome and cupola stands to one side.",
+        "tip": "The church is on A. Batobalonos Street in the Poblacion, and the parish fiesta for the Santo Niño falls on January 15 and 16.",
+        "photo_query": "Santo Niño Parish Church Santa Fe Bantayan",
+        "commons_category": "Santo Niño Parish Church (Santa Fe, Cebu)"
       }
     ],
     "foods": [
@@ -1108,19 +1361,49 @@
     "getting_there": {
       "intro": "Bantayan Island lies off the northwest tip of Cebu, and Santa Fe port is its main entry point.",
       "methods": [
-        { "icon": "bus", "title": "By bus to Hagnaya port", "subtitle": "3 to 4 hours", "detail": "Buses for Hagnaya leave the Cebu North Bus Terminal around the clock." },
-        { "icon": "ferry", "title": "By ferry from Hagnaya to Santa Fe", "subtitle": "about 1 hour", "detail": "Ferries leave roughly hourly from early morning to late afternoon; cars can ride the roll-on ferries." },
-        { "icon": "plane", "title": "By small plane from Mactan", "subtitle": "about 30 minutes", "detail": "Bantayan Airport is in Santa Fe, but commercial flights have come and gone, so check whether any are running." }
+        {
+          "icon": "bus",
+          "title": "By bus to Hagnaya port",
+          "subtitle": "3 to 4 hours",
+          "detail": "Buses for Hagnaya leave the Cebu North Bus Terminal around the clock."
+        },
+        {
+          "icon": "ferry",
+          "title": "By ferry from Hagnaya to Santa Fe",
+          "subtitle": "about 1 hour",
+          "detail": "Ferries leave roughly hourly from early morning to late afternoon; cars can ride the roll-on ferries."
+        },
+        {
+          "icon": "plane",
+          "title": "By small plane from Mactan",
+          "subtitle": "about 30 minutes",
+          "detail": "Bantayan Airport is in Santa Fe, but commercial flights have come and gone, so check whether any are running."
+        }
       ],
       "footer": "Tricycles meet the ferries, and motorbikes and bicycles can be rented in town. Jeepneys run to Bantayan town, and habal-habal handle longer trips."
     },
     "local_tip": "Rent a motorbike for one day: Paradise Beach in the morning, Balidbid Lagoon after lunch, and Kota or Sugar Beach for sunset.",
     "faq": [
-      { "question": "Is Virgin Island part of Santa Fe?", "answer": "Yes. Virgin Island, also called Silion or Hilantagaan Diot, belongs to Santa Fe and is about 30 minutes by banca from town." },
-      { "question": "Is Ogtong Cave open?", "answer": "Its resort was reported closed after the September 30, 2025 earthquake, and no reopening had been announced in the news. Contact the resort before going." },
-      { "question": "How many days do I need in Santa Fe?", "answer": "Two to three days covers the beaches, a boat trip to Virgin Island and Hilantagaan, and a ride to Bantayan town. Add a day for Kinatarcan." },
-      { "question": "When is the best time to visit?", "answer": "January to June, avoiding Holy Week unless you book early. October to December is wetter, with rougher crossings." },
-      { "question": "Can I swim in Laaw Lagoon?", "answer": "No. Swimming is no longer allowed, so visitors walk the edge and take photos." }
+      {
+        "question": "Is Virgin Island part of Santa Fe?",
+        "answer": "Yes. Virgin Island, also called Silion or Hilantagaan Diot, belongs to Santa Fe and is about 30 minutes by banca from town."
+      },
+      {
+        "question": "Is Ogtong Cave open?",
+        "answer": "Its resort was reported closed after the September 30, 2025 earthquake, and no reopening had been announced in the news. Contact the resort before going."
+      },
+      {
+        "question": "How many days do I need in Santa Fe?",
+        "answer": "Two to three days covers the beaches, a boat trip to Virgin Island and Hilantagaan, and a ride to Bantayan town. Add a day for Kinatarcan."
+      },
+      {
+        "question": "When is the best time to visit?",
+        "answer": "January to June, avoiding Holy Week unless you book early. October to December is wetter, with rougher crossings."
+      },
+      {
+        "question": "Can I swim in Laaw Lagoon?",
+        "answer": "No. Swimming is no longer allowed, so visitors walk the edge and take photos."
+      }
     ],
     "tags": ["White beaches", "Island hopping", "Sandbar", "Lagoons", "Bantayan Island"],
     "sources": [
@@ -1136,7 +1419,9 @@
       "https://www.philatlas.com/physical/islands/hilantagaan.html",
       "https://tribune.net.ph/2025/10/03/earthquake-displaces-tourism-firms-workers",
       "https://www.philstar.com/opinion/2025/10/18/2480735/dwindling-tourism",
-      "https://en.wikivoyage.org/wiki/Bantayan_Island"
+      "https://en.wikivoyage.org/wiki/Bantayan_Island",
+      "https://theoldchurches.com/?p=631",
+      "https://www.parishph.com/2022/07/sto-nino-parish-santa-fe-cebu.html"
     ]
   }
 ]

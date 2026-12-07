@@ -2,6 +2,8 @@
 
 @section('title') {{ ($page->meta_title ?? null) ?: 'Travel Blog: Philippine Itineraries, Tips and Stories | Tourist Guide Ph' }} @endsection
 @section('meta_description') {{ ($page->meta_description ?? null) ?: 'Itineraries, travel tips and destination stories from across the Philippines, written by travelers who have actually made the trip.' }} @endsection
+@section('canonical') {{ $posts->currentPage() > 1 ? route('blog.index', ['page' => $posts->currentPage()]) : route('blog.index') }} @endsection
+@section('jsonld') {!! $jsonld ?? '' !!} @endsection
 
 @section('content')
 @php
@@ -41,7 +43,7 @@
     @if($first)
         <a href="{{ route('blog.show', $first->slug) }}" class="group grid lg:grid-cols-[1.25fr_1fr] gap-6 lg:gap-10 items-center mb-14 md:mb-20">
             <span class="relative block aspect-[16/10] rounded-[1.5rem] overflow-hidden bg-slate-200">
-                @if($cover($first))<img src="{{ $cover($first) }}" alt="{{ $first->title }}" class="w-full h-full object-cover transition duration-700 group-hover:scale-105">@endif
+                @if($cover($first))<img{!! \App\Support\Img::attrs($cover($first), ['sizes' => '(min-width: 1280px) 680px, (min-width: 1024px) 55vw, 100vw', 'lazy' => !empty($slides)]) !!} alt="{{ $first->title }}" class="w-full h-full object-cover transition duration-700 group-hover:scale-105">@endif
                 <span class="absolute top-4 left-4 rounded-full bg-coral-500 text-white text-xs font-bold px-3 py-1">Latest</span>
             </span>
             <span class="block">
@@ -70,12 +72,16 @@
             @foreach($rest as $p)
                 <a href="{{ route('blog.show', $p->slug) }}" class="group block">
                     <span class="block aspect-[16/10] rounded-[1.25rem] overflow-hidden bg-gradient-to-br from-slate-100 to-slate-200">
-                        @if($cover($p))<img src="{{ $cover($p) }}" alt="{{ $p->title }}" loading="lazy" class="w-full h-full object-cover transition duration-700 group-hover:scale-105">@else<span class="w-full h-full grid place-items-center text-slate-400"><svg class="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>@endif
+                        @if($cover($p))<img{!! \App\Support\Img::attrs($cover($p), ['sizes' => 'third']) !!} alt="{{ $p->title }}" class="w-full h-full object-cover transition duration-700 group-hover:scale-105">@else<span class="w-full h-full grid place-items-center text-slate-400"><svg class="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>@endif
                     </span>
                     @if($p->published_at)<span class="block mt-4 text-xs font-semibold text-slate-500">{{ \Carbon\Carbon::parse($p->published_at)->format('M j, Y') }}</span>@endif
                     <span class="block mt-1.5 font-display font-extrabold text-lg text-ink-900 leading-snug line-clamp-2 group-hover:text-brand-700 transition">{{ $p->title }}</span>
                     @if($p->excerpt)<span class="block mt-1.5 text-sm text-slate-600 leading-relaxed line-clamp-2">{{ $p->excerpt }}</span>@endif
                 </a>
+                {{-- ad: a full row after the 6th card (whole rows at 1, 2 and 3 columns) --}}
+                @if($loop->iteration === 6 && $loop->remaining >= 3)
+                    @include('partials.ad-slot', ['format' => 'leaderboard', 'slot' => 'blog-index-rows', 'ad_class' => 'sm:col-span-2 lg:col-span-3 self-center'])
+                @endif
             @endforeach
         </div>
         @if($posts->hasPages())

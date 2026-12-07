@@ -20,7 +20,7 @@ class SchemaGenerator
             '@type' => 'Organization',
             'name' => $name,
             'url' => $url,
-            'logo' => url('/images/logo.png'),
+            'logo' => url('/images/brand/icon-512.png'),
             'sameAs' => array_values(array_filter([
                 RgSetting::get('social_facebook'),
                 RgSetting::get('social_instagram'),
@@ -42,7 +42,8 @@ class SchemaGenerator
                 '@type' => 'SearchAction',
                 'target' => [
                     '@type' => 'EntryPoint',
-                    'urlTemplate' => rtrim($url, '/') . '/tourist-spots-destinations-philippines?q={search_term_string}',
+                    // any page opened with ?q= shows the site search with that query (public-header.blade.php)
+                    'urlTemplate' => rtrim($url, '/') . '/?q={search_term_string}',
                 ],
                 'query-input' => 'required name=search_term_string',
             ],
@@ -180,12 +181,11 @@ class SchemaGenerator
             'inLanguage' => 'en-PH',
         ];
         if ($author) {
-            $authorUrl = url('/author/' . $author->slug);
+            // there is no author page (/author/{slug} is a 404), so no url
             $schema['author'] = array_filter([
                 '@type' => 'Person',
                 'name' => $author->name,
-                'url' => $authorUrl,
-                'image' => $author->avatarUrl(),
+                'image' => \App\Support\Img::absolute((string) $author->avatarUrl()) ?: null,
                 'jobTitle' => $author->role ?: null,
                 'description' => $author->bio ?: null,
                 'sameAs' => array_values(array_filter([
@@ -197,9 +197,62 @@ class SchemaGenerator
             $schema['author'] = ['@type' => 'Organization', 'name' => $org['name']];
         }
         if ($imageUrl) {
-            $schema['image'] = $imageUrl;
+            $schema['image'] = $this->image($imageUrl);
         }
         return array_filter($schema, fn($v) => $v !== null && $v !== '' && $v !== []);
+    }
+
+    /**
+     * ImageObject for one of our photos (absolute URL, size, caption and, when the media
+     * library knows the credit, creator / license / acquireLicensePage); an outside image
+     * stays a plain URL.
+     */
+    public function image(?string $src, string $caption = ''): array|string|null
+    {
+        $src = trim((string) $src);
+        if ($src === '') return null;
+        if (\App\Support\Img::info($src) === null && preg_match('~^(https?:)?//~i', $src)) return $src;
+        return \App\Support\Img::object($src, $caption);
+    }
+
+    /**
+     * TouristDestination for a town or province guide (/tourist-spots-in-{town}-{province},
+     * /tourist-spots-in-{province}) with its position from database/data/trip_geo.json.
+     * Null for other pages or a place the file does not know.
+     */
+    public function touristDestination(\App\Models\RgSeoPage $page, string $url, ?string $imageUrl = null): ?array
+    {
+        if (!preg_match('~^tourist-spots?-in-([a-z0-9-]+)$~', (string) $page->slug, $m)) return null;
+        $rest = $m[1];
+        $geo = app(\App\Services\TravelGeo::class);
+        $provs = $geo->provinces();
+        usort($provs, fn ($a, $b) => strlen($b) <=> strlen($a)); // "davao-del-norte" before "norte"
+        $place = null;
+        $prov = null;
+        foreach ($provs as $p) {
+            $ps = \Illuminate\Support\Str::slug($p);
+            if ($rest === $ps) { $prov = $p; $place = $geo->province($p); break; }
+            if (str_ends_with($rest, '-' . $ps)) {
+                $town = $geo->town($p, str_replace('-', ' ', substr($rest, 0, -strlen($ps) - 1)));
+                if ($town) { $prov = $p; $place = $town; break; }
+            }
+        }
+        if (!$place || empty($place['ll'])) return null;
+        $isProvince = !isset($place['n']);
+        $name = $isProvince ? $prov : $place['n'] . ', ' . $prov;
+        $schema = [
+            '@context' => 'https://schema.org',
+            '@type' => 'TouristDestination',
+            'name' => $name,
+            'description' => $page->meta_description,
+            'url' => $url,
+            'geo' => ['@type' => 'GeoCoordinates', 'latitude' => (float) $place['ll'][0], 'longitude' => (float) $place['ll'][1]],
+            'containedInPlace' => $isProvince
+                ? ['@type' => 'Country', 'name' => 'Philippines']
+                : ['@type' => 'AdministrativeArea', 'name' => $prov, 'containedInPlace' => ['@type' => 'Country', 'name' => 'Philippines']],
+        ];
+        if ($imageUrl) $schema['image'] = $this->image($imageUrl);
+        return array_filter($schema, fn ($v) => $v !== null && $v !== '' && $v !== []);
     }
 
     /**
@@ -242,29 +295,39 @@ class SchemaGenerator
         ];
     }
 
-    public function blogPosting(RgBlogPost $post): array
+    public function blogPosting(RgBlogPost $post, ?\App\Models\RgAuthor $author = null): array
     {
         $org = $this->organization();
+        $url = route('blog.show', $post->slug);
+        $published = $post->published_at ? \Carbon\Carbon::parse($post->published_at) : $post->created_at;
         $schema = [
             '@context' => 'https://schema.org',
             '@type' => 'BlogPosting',
-            'headline' => $post->title,
+            'headline' => \Illuminate\Support\Str::limit((string) $post->title, 110, ''),
             'description' => $post->meta_description ?: $post->excerpt,
-            'datePublished' => optional($post->published_at)->toIso8601String(),
-            'dateModified' => optional($post->updated_at)->toIso8601String(),
-            'url' => route('blog.show', $post->slug),
-            'mainEntityOfPage' => route('blog.show', $post->slug),
+            'datePublished' => optional($published)->toIso8601String(),
+            'dateModified' => optional($post->updated_at ?? $published)->toIso8601String(),
+            'url' => $url,
+            'mainEntityOfPage' => ['@type' => 'WebPage', '@id' => $url],
+            'inLanguage' => 'en-PH',
             'publisher' => [
                 '@type' => 'Organization',
                 'name' => $org['name'],
+                'url' => $org['url'],
                 'logo' => ['@type' => 'ImageObject', 'url' => $org['logo']],
             ],
-            'author' => ['@type' => 'Organization', 'name' => $org['name']],
+            // the persona who signs the post (rg_author_id), else the site
+            'author' => $author
+                ? array_filter(['@type' => 'Person', 'name' => $author->name, 'image' => \App\Support\Img::absolute((string) $author->avatarUrl()) ?: null, 'jobTitle' => $author->role ?: null])
+                : ['@type' => 'Organization', 'name' => $org['name'], 'url' => $org['url']],
         ];
+        $tags = array_values(array_filter(array_map('trim', preg_split('/[,;]/', (string) $post->tags))));
+        if ($tags) $schema['keywords'] = implode(', ', array_slice($tags, 0, 10));
         if ($post->cover_path) {
-            $schema['image'] = asset('storage/' . $post->cover_path);
+            // the cover with its photo credit (creator, licence, Commons or Flickr page) when known
+            $schema['image'] = $this->image('/storage/' . ltrim($post->cover_path, '/'));
         }
-        return array_filter($schema, fn($v) => $v !== null && $v !== '');
+        return array_filter($schema, fn($v) => $v !== null && $v !== '' && $v !== []);
     }
 
     public function collectionPage(string $name, string $description, array $itemUrls): array

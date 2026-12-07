@@ -27,6 +27,12 @@ class BlogHtml
 
     public static function transform(?string $html, string $cover = '', array $reserved = []): string
     {
+        // every photo of the body gets width/height, srcset, lazy loading and a library alt (App\Support\Img)
+        return Img::html(self::layout($html, $cover, $reserved), ['sizes' => 'content']);
+    }
+
+    private static function layout(?string $html, string $cover, array $reserved): string
+    {
         $html = (string) $html;
         self::$shown = $cover !== '' ? [GuideHtml::photoId($cover) => true] : [];
         self::$reserved = [];
@@ -224,7 +230,7 @@ class BlogHtml
                 if ($cand !== '' && !isset($seen[$k]) && GuideHtml::usable($cand) && !preg_match('~/rg-media/food-locations/generic~', $cand)) { $photoSrc = $cand; $seen[$k] = true; break; }
             }
             if ($photoSrc === '') continue;
-            $photo = '<span class="bx-stay__img"><img src="' . self::e($photoSrc) . '" alt="' . self::e($title) . '" loading="lazy"></span>';
+            $photo = '<span class="bx-stay__img">' . Img::tag($photoSrc, $title, ['sizes' => '(min-width: 640px) 240px, 50vw']) . '</span>';
             $out .= '<a class="bx-stay" href="' . self::e($href) . '">' . $photo
                 . '<span class="bx-stay__body"><span class="bx-stay__kicker">' . self::e($kicker ?: 'Curated picks') . '</span>'
                 . '<span class="bx-stay__title">' . self::e($title) . '</span>'

@@ -12,28 +12,26 @@
         @if($l->restaurant)
             @php
                 $r = $l->restaurant;
-                $seed = abs(crc32('restaurant_' . $r->id));
-                $rating = round(4.4 + (($seed % 6) * 0.1), 1);
-                $reviewCount = 60 + ($seed % 220);
+                // no rating or review count is made up for a business (none are collected yet)
                 $maps = 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode(trim($r->name . ' ' . $r->city . ' Philippines'));
             @endphp
             <article class="lx-card">
                 <div class="lx-card__media" style="--tint: {{ $r->primary_color ?: '#7c2d12' }}">
-                    @if($r->hero_path)<img src="{{ asset('storage/' . $r->hero_path) }}" alt="{{ $r->name }}" loading="lazy">@else<span class="lx-top__noimg">{{ mb_substr($r->name, 0, 1) }}</span>@endif
+                    @if($r->hero_path)<img{!! \App\Support\Img::attrs('/storage/' . ltrim($r->hero_path, '/'), ['sizes' => '(min-width: 1024px) 280px, (min-width: 640px) 50vw, 100vw']) !!} alt="{{ $r->name }}">@else<span class="lx-top__noimg">{{ mb_substr($r->name, 0, 1) }}</span>@endif
                     <span class="lx-rank">#{{ $idx + 1 }}</span>
                 </div>
                 <div class="lx-card__body">
                     <div class="flex items-start justify-between gap-3">
                         <h3 class="lx-card__name">{{ $r->name }}</h3>
-                        <span class="lx-mini"><span class="w-3.5 h-3.5 inline-flex">{!! $star !!}</span>{{ $rating }}</span>
                     </div>
                     <a href="{{ $maps }}" target="_blank" rel="nofollow noopener" class="lx-place lx-place--sm"><span class="w-3.5 h-3.5 inline-flex">{!! $pin !!}</span>{{ $r->city }}{{ $r->province ? ', ' . $r->province : '' }}</a>
                     @if($r->tagline)<p class="lx-card__tagline">{{ $r->tagline }}</p>@endif
+                    @if($r->cuisine || $r->hours_summary)
                     <ul class="lx-chips lx-chips--sm">
                         @if($r->cuisine)<li>{{ $r->cuisine }}</li>@endif
                         @if($r->hours_summary)<li>Open {{ $r->hours_summary }}</li>@endif
-                        <li>{{ $reviewCount }} reviews</li>
                     </ul>
+                    @endif
                     <div class="lx-card__ctas">
                         <a href="{{ $maps }}" target="_blank" rel="nofollow noopener" class="rg-btn rg-btn--ocean">Get directions</a>
                         <span class="lx-sponsored">Sponsored</span>

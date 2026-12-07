@@ -22,7 +22,8 @@
         "type": "church",
         "desc": "A small early Baroque church of fired brick in the Poblacion, built by Dominican missionaries; sources date its foundations to 1597 or 1617. A plastered white facade with saints' niches stands beside a three-level bell tower with a conical roof, and the National Museum declared the church a National Cultural Treasure in 2001.",
         "tip": "Read the National Historical Commission marker on the facade for the short history, and visit outside mass times to look at the brickwork up close.",
-        "photo_query": "Malaueg Church Rizal Cagayan"
+        "photo_query": "Malaueg Church Rizal Cagayan",
+        "commons_category": "Malaueg Church"
       },
       {
         "name": "Alsung Cave",
@@ -100,7 +101,8 @@
       "https://en.wikipedia.org/wiki/Saint_Raymond_of_Pe%C3%B1afort_Parish_Church_(Malaueg)",
       "https://icagayano.blogspot.com/2012/07/alsung-complex-at-rizal-cagayan.html",
       "https://visitcagayan.ph/?p=232",
-      "https://sanjosenyonggala.blogspot.com/2014/09/malaueg-tuao-and-piat-itawes-towns.html"
+      "https://sanjosenyonggala.blogspot.com/2014/09/malaueg-tuao-and-piat-itawes-towns.html",
+      "https://en.wikipedia.org/wiki/Malaueg_Church"
     ]
   },
   {
@@ -1065,7 +1067,14 @@
         "answer": "About 24 km, in Peñablanca. The entrance is up 184 steps, and the first of its seven chambers holds a chapel."
       }
     ],
-    "tags": ["Palaui Island", "Callao Cave", "Basilica of Piat", "Cagayan River", "Babuyan Islands", "Pancit batil patong"],
+    "tags": [
+      "Palaui Island",
+      "Callao Cave",
+      "Basilica of Piat",
+      "Cagayan River",
+      "Babuyan Islands",
+      "Pancit batil patong"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Cagayan",
       "https://en.wikipedia.org/wiki/Callao_Cave",

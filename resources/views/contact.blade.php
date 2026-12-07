@@ -1,7 +1,8 @@
 @extends('layouts.public')
 
-@section('title') Contact | {{ \App\Models\RgSetting::get('site_name', 'Tourist Guide Ph') }} @endsection
-@section('meta_description') Get in touch with Tourist Guide PH. Email us at contact@touristguide.ph or follow along on social media. @endsection
+@section('title') Contact {{ \App\Models\RgSetting::get('site_name', 'Tourist Guide Ph') }}: Corrections and Listings @endsection
+@section('meta_description') Reach the team behind {{ \App\Models\RgSetting::get('site_name', 'Tourist Guide Ph') }} for corrections, listings, partnership inquiries and travel questions. Email contact@touristguide.ph. @endsection
+@section('canonical') {{ route('contact') }} @endsection
 
 @section('content')
 @php

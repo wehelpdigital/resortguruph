@@ -116,7 +116,7 @@
                        class="group flex flex-col rounded-[1.25rem] border border-slate-200 bg-white overflow-hidden hover:shadow-xl hover:-translate-y-1 hover:border-slate-300 transition duration-300">
                         <span class="relative block aspect-[16/10] overflow-hidden bg-gradient-to-br from-amber-50 via-rose-50 to-sky-50">
                             @if($fiesta->coverUrl() !== '')
-                                <img src="{{ $fiesta->coverUrl() }}" alt="{{ $fiesta->name }}" class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-105" loading="lazy">
+                                <img{!! \App\Support\Img::attrs($fiesta->coverUrl(), ['sizes' => 'third']) !!} alt="{{ $fiesta->name }}{{ ($fiesta->city_or_town ?: $fiesta->province) ? ', ' . ($fiesta->city_or_town ?: $fiesta->province) : '' }}" class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-105">
                             @endif
                             <span class="absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-white/95 px-2.5 py-1 text-[11px] font-bold text-ink-900 shadow-sm">
                                 <svg class="w-3.5 h-3.5 text-coral-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
@@ -137,6 +137,14 @@
                 @endforeach
             </div>
         </section>
+        {{-- ad: after every second region (hidden while a month filter is on, see the script below) --}}
+        @php
+            $fzAdN = ($fzAdN ?? 0) + 1;
+            $fzRegions ??= collect(\App\Models\RgFiesta::REGION_LABELS)->keys()->filter(fn ($k) => ($grouped[$k] ?? collect())->isNotEmpty())->count();
+        @endphp
+        @if($fzAdN % 2 === 0 && $fzAdN <= 6 && $fzAdN < $fzRegions)
+            <div data-fz-ad>@include('partials.ad-slot', ['format' => 'leaderboard', 'slot' => 'fiestas-regions-' . $fzAdN, 'ad_class' => 'mb-16'])</div>
+        @endif
     @endforeach
 
     <p class="hidden mt-4 rounded-2xl border border-dashed border-slate-300 p-8 text-center text-slate-500" data-fz-empty>No fiestas listed for that month yet.</p>
@@ -173,10 +181,33 @@
                 shown += n;
             });
             if (empty) empty.classList.toggle('hidden', shown > 0);
+            document.querySelectorAll('[data-fz-ad]').forEach(function (a) { a.style.display = m === '0' ? '' : 'none'; });
             var top = document.getElementById('calendar').getBoundingClientRect().top + window.scrollY - (parseInt(getComputedStyle(document.documentElement).getPropertyValue('--rg-header-h')) || 70);
             if (window.scrollY > top) window.scrollTo({ top: top, behavior: 'smooth' });
         });
     });
 })();
 </script>
+@php
+    // structured data: the calendar as a collection of festival pages, and the breadcrumb trail
+    $fzLd = [
+        "\x40context" => 'https://schema.org',
+        '@type' => 'CollectionPage',
+        'name' => 'Philippine Fiestas and Festivals Guide',
+        'url' => route('fiestas.index'),
+        'inLanguage' => 'en-PH',
+        'isPartOf' => ['@type' => 'WebSite', 'name' => \App\Models\RgSetting::get('site_name', 'Tourist Guide Ph'), 'url' => url('/')],
+        'mainEntity' => [
+            '@type' => 'ItemList',
+            'numberOfItems' => $all->count(),
+            'itemListElement' => $all->values()->map(fn ($f, $i) => ['@type' => 'ListItem', 'position' => $i + 1, 'url' => route('fiestas.show', $f->slug), 'name' => $f->name])->all(),
+        ],
+    ];
+    $fzCrumbs = ["\x40context" => 'https://schema.org', '@type' => 'BreadcrumbList', 'itemListElement' => [
+        ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')],
+        ['@type' => 'ListItem', 'position' => 2, 'name' => 'Festivals', 'item' => route('fiestas.index')],
+    ]];
+@endphp
+<script type="application/ld+json">{!! json_encode($fzLd, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}</script>
+<script type="application/ld+json">{!! json_encode($fzCrumbs, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}</script>
 @endsection

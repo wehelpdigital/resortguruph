@@ -38,4 +38,15 @@ class RgAdventure extends Model
     {
         return $this->hasMany(RgAdventureListing::class, 'adventure_id');
     }
+
+    /** Real operators only: the seeded samples (@example.test e-mails) stay off the public site (App\Support\DemoBusinesses). */
+    public function scopeReal($query)
+    {
+        return \App\Support\DemoBusinesses::whereRealEmail($query, $this->getTable() . '.email');
+    }
+
+    public function isDemo(): bool
+    {
+        return \App\Support\DemoBusinesses::isDemoEmail($this->email);
+    }
 }

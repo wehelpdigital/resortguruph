@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-PH">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,58 +13,80 @@
         // what goes into the head (the section text is already escaped, the defaults are escaped by yieldContent).
         $headTitle = trim($__env->yieldContent('title', config('app.name')));
         $headDesc = trim(preg_replace('~\s+~', ' ', $__env->yieldContent('meta_description', \App\Models\RgSetting::get('site_tagline', 'Find the best resorts and hotels in the Philippines'))));
-        $headCanonical = trim($__env->yieldContent('canonical'));
+        // Canonical: the page's own URL when the view sets none, always absolute and without a query
+        // string (tracking tags, ?_lt=, filters), except the page number of a paginated list (?page=2).
+        $headCanonical = html_entity_decode(trim($__env->yieldContent('canonical')), ENT_QUOTES);
+        if ($headCanonical === '') $headCanonical = url()->current();
+        if (str_starts_with($headCanonical, '/') && !str_starts_with($headCanonical, '//')) $headCanonical = url($headCanonical);
+        $headCanonical = preg_replace('~[?#].*$~s', '', $headCanonical);
+        $headPage = (int) request()->query('page');
+        if ($headPage > 1 && $headCanonical === url()->current()) $headCanonical .= '?page=' . $headPage;
         $headImage = trim($__env->yieldContent('og_image')) ?: asset('images/og-default.jpg');
         // Open Graph wants an absolute URL; pages often pass a root-relative /storage/... path
         if (str_starts_with($headImage, '/') && !str_starts_with($headImage, '//')) $headImage = url($headImage);
+        $headSiteName = \App\Models\RgSetting::get('site_name', 'Tourist Guide Ph');
+        // Robots: a view may set @section('robots'); sign in, member, admin and preview pages are never indexed.
+        $headRobots = trim($__env->yieldContent('robots'));
+        if ($headRobots === '') {
+            $headRobots = request()->is(...\App\Support\Phase::PRIVATE_PATHS) || (!\App\Support\Phase::accountsOpen() && request()->is(...\App\Support\Phase::ACCOUNT_PAGES))
+                ? 'noindex, nofollow'
+                : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
+        }
+        // og:type article for guides and posts (their JSON-LD is an Article / BlogPosting)
+        $headOgType = trim($__env->yieldContent('og_type'))
+            ?: (preg_match('~"@type"\s*:\s*"(?:Article|BlogPosting|NewsArticle)"~', $__env->yieldContent('jsonld')) ? 'article' : 'website');
     @endphp
     <title>{!! $headTitle !!}</title>
     <meta name="description" content="{!! $headDesc !!}">
+    <meta name="robots" content="{{ $headRobots }}">
     @hasSection('meta_keywords')<meta name="keywords" content="@yield('meta_keywords')">@endif
-    @if($headCanonical !== '')<link rel="canonical" href="{!! $headCanonical !!}">@endif
+    <link rel="canonical" href="{{ $headCanonical }}">
 
     <!-- Open Graph -->
-    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="{{ $headSiteName }}">
+    <meta property="og:locale" content="en_PH">
+    <meta property="og:type" content="{{ $headOgType }}">
     <meta property="og:title" content="{!! $headTitle !!}">
     <meta property="og:description" content="{!! $headDesc !!}">
-    <meta property="og:url" content="{{ $headCanonical !== '' && str_starts_with(html_entity_decode($headCanonical), 'http') ? html_entity_decode($headCanonical) : url()->current() }}">
+    <meta property="og:url" content="{{ $headCanonical }}">
     <meta property="og:image" content="{!! $headImage !!}">
+    <meta property="og:image:alt" content="{!! $headTitle !!}">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{!! $headTitle !!}">
+    <meta name="twitter:description" content="{!! $headDesc !!}">
+    <meta name="twitter:image" content="{!! $headImage !!}">
 
     <link rel="icon" type="image/svg+xml" href="{{ asset('images/brand/favicon.svg') }}">
     <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('images/brand/favicon-32.png') }}">
     <link rel="apple-touch-icon" href="{{ asset('images/brand/apple-touch-icon.png') }}">
     <meta name="theme-color" content="#13669c">
 
-    <script src="{{ asset('vendor/tailwind/tailwind-3.4.17-forms-typography.js') }}"></script>
-    <script>
-        // Design tokens. "brand"/"blue" is a deeper ocean blue that still
-        // sits on the logo's #2980b9 hue; "coral" is the primary call to
-        // action; "sun" is the warm highlight; "ink" the dark surfaces.
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        brand: { 50: '#eef6fb', 100: '#d6eaf5', 200: '#afd5ec', 300: '#7bb9de', 400: '#4499cc', 500: '#217db6', 600: '#13669c', 700: '#11527f', 800: '#13466a', 900: '#153b59', 950: '#0c2438' },
-                        blue:  { 50: '#eef6fb', 100: '#d6eaf5', 200: '#afd5ec', 300: '#7bb9de', 400: '#4499cc', 500: '#217db6', 600: '#13669c', 700: '#11527f', 800: '#13466a', 900: '#153b59', 950: '#0c2438' },
-                        rose:  { 50: '#f9ebea', 100: '#f2d7d5', 200: '#e6b0aa', 300: '#d98880', 400: '#cd6155', 500: '#e74c3c', 600: '#c0392b', 700: '#a93226', 800: '#922b21', 900: '#7b241c' },
-                        coral: { 50: '#fff3ef', 100: '#ffe3da', 200: '#ffc4b1', 300: '#ff9c7f', 400: '#f87a56', 500: '#ef5b3a', 600: '#d9432a', 700: '#b33421', 800: '#8f2c1f', 900: '#73281e' },
-                        sun:   { 50: '#fff9eb', 100: '#ffefc6', 200: '#ffdd88', 300: '#ffc74a', 400: '#f5a524', 500: '#e08a0b', 600: '#c26a06', 700: '#9a4b09', 800: '#7d3b0f', 900: '#673110' },
-                        sand:  { 50: '#fdfbf7', 100: '#faf5ec', 200: '#f3e9d6' },
-                        ink:   { 700: '#1c3249', 800: '#13263a', 900: '#0b1b2b', 950: '#07121d' },
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'ui-sans-serif', 'system-ui'],
-                        display: ['"Plus Jakarta Sans"', 'Inter', 'ui-sans-serif', 'system-ui'],
-                    }
-                }
-            }
-        }
-    </script>
-    <link href="/vendor/fonts/fonts.css" rel="stylesheet">
+    {{-- Tailwind: the precompiled public/css/rg-tailwind.css (`php artisan rg:build-css`), linked at the
+         END of <head> where the play runtime used to append its <style>, so the cascade is unchanged.
+         The play runtime itself (design tokens in public/vendor/tailwind/rg-tailwind-config.js) is kept
+         for the live editor (?_lt=) and ?_tw=play outside production; App\Http\Middleware\TailwindFallback
+         adds it deferred when a page uses a class the build has not seen. --}}
+    @php $twPlay = \App\Support\TailwindCss::usePlayRuntime(); @endphp
+    @if($twPlay)
+        {!! \App\Support\TailwindCss::runtimeTags(false) !!}
+    @else
+        <link rel="preload" href="{{ \App\Support\TailwindCss::stylesheetUrl() }}" as="style">
+    @endif
+    {{-- the hero photo (LCP): fetched with the first bytes of the page instead of after the inline CSS --}}
+    {!! \App\Support\PageAssets::lcpPreload($__env->yieldContent('content'), $__env->yieldPushContent('head')) !!}
+    {{-- Fonts: the two files the first screen paints with are preloaded; the @font-face rules
+         (public/vendor/fonts/fonts.css, font-display: swap) are inlined to save a blocking request. --}}
+    @foreach(\App\Support\PageAssets::PRELOAD_FONTS as $font)
+    <link rel="preload" href="{{ $font }}" as="font" type="font/woff2" crossorigin>
+    @endforeach
+    <style>{!! \App\Support\PageAssets::fontFaceCss() !!}</style>
 
-    {{-- Splide carousel (used by keyword pages' hero gallery) --}}
+    {{-- Splide carousel (hero galleries, sliders): only on pages that have one. The page body and
+         pushed scripts are rendered before this head, so their HTML can be checked here. --}}
+    @if($twPlay || str_contains($__env->yieldContent('content'), 'splide') || str_contains($__env->yieldPushContent('scripts'), 'splide'))
     <link rel="stylesheet" href="/vendor/splide/splide.min.css">
     <script defer src="/vendor/splide/splide.min.js"></script>
+    @endif
     <script>
         document.addEventListener('DOMContentLoaded', function () {
             document.querySelectorAll('.rg-hero-splide').forEach(function (el) {
@@ -614,6 +636,10 @@
 
     @stack('head')
     @yield('jsonld')
+    @unless($twPlay)
+    <link rel="stylesheet" href="{{ \App\Support\TailwindCss::stylesheetUrl() }}">
+    {!! \App\Support\TailwindCss::MARKER !!}
+    @endunless
 </head>
 <body class="bg-white text-slate-800 antialiased min-h-screen flex flex-col">
 
@@ -626,11 +652,11 @@
 </main>
 
 @php
-    $footerRegions = \Illuminate\Support\Facades\Cache::remember('footer_regions_v3_resort', 600, function () {
+    $footerRegions = \Illuminate\Support\Facades\Cache::remember('footer_regions_v4_resort', 600, function () {
         $meta = \App\Http\Controllers\DestinationsController::clusterMetadata();
         return \App\Models\RgKeyword::query()
             ->where('category', 'resort')
-            ->whereHas('seoPage', fn($q) => $q->where('is_published', true))
+            ->whereHas('seoPage', fn($q) => $q->where('is_published', true)->where(fn($c) => $c->whereNull('canonical_url')->orWhere('canonical_url', '')))
             ->get()
             ->groupBy(fn($k) => \App\Support\RegionResolver::resolve($k->cluster_tag, $k->phrase))
             ->map(function ($kws, $slug) use ($meta) {
@@ -647,10 +673,10 @@
             ->take(6)
             ->values();
     });
-    $footerTopKeywords = \Illuminate\Support\Facades\Cache::remember('footer_top_keywords_v2_resort', 600, function () {
+    $footerTopKeywords = \Illuminate\Support\Facades\Cache::remember('footer_top_keywords_v3_resort', 600, function () {
         return \App\Models\RgKeyword::query()
             ->where('category', 'resort')
-            ->whereHas('seoPage', fn($q) => $q->where('is_published', true))
+            ->whereHas('seoPage', fn($q) => $q->where('is_published', true)->where(fn($c) => $c->whereNull('canonical_url')->orWhere('canonical_url', '')))
             ->orderByDesc('search_volume_monthly')
             ->limit(20)
             ->get();
@@ -659,10 +685,10 @@
     // renders the complete internal-link surface for resort-side crawlability.
     // Food keywords have their own /food-trip index and are intentionally
     // kept out of the destination/resort footer cloud.
-    $footerAllKeywords = \Illuminate\Support\Facades\Cache::remember('footer_all_keywords_v4_resort', 600, function () {
+    $footerAllKeywords = \Illuminate\Support\Facades\Cache::remember('footer_all_keywords_v5_resort', 600, function () {
         return \App\Models\RgKeyword::query()
             ->where('category', 'resort')
-            ->whereHas('seoPage', fn($q) => $q->where('is_published', true))
+            ->whereHas('seoPage', fn($q) => $q->where('is_published', true)->where(fn($c) => $c->whereNull('canonical_url')->orWhere('canonical_url', '')))
             ->orderByDesc('search_volume_monthly')
             ->get(['slug', 'phrase', 'cluster_tag', 'search_volume_monthly'])
             ->groupBy(fn($k) => \App\Support\RegionResolver::resolve($k->cluster_tag, $k->phrase));
@@ -704,14 +730,16 @@
         revealEls.forEach(el => el.classList.add('is-visible'));
     }
 
-    // 2. Image lazy-load fade-in
+    // 2. Image lazy-load fade-in. Listening on the document (capture phase) also covers images that
+    // are added or cloned later, such as Splide's loop clones, which never get a listener of their own.
+    const markLoaded = (e) => {
+        const t = e.target;
+        if (t && t.tagName === 'IMG' && t.getAttribute('loading') === 'lazy') t.classList.add('loaded');
+    };
+    document.addEventListener('load', markLoaded, true);
+    document.addEventListener('error', markLoaded, true);
     document.querySelectorAll('img[loading="lazy"]').forEach(img => {
-        if (img.complete && img.naturalHeight !== 0) {
-            img.classList.add('loaded');
-        } else {
-            img.addEventListener('load', () => img.classList.add('loaded'), { once: true });
-            img.addEventListener('error', () => img.classList.add('loaded'), { once: true });
-        }
+        if (img.complete && img.naturalHeight !== 0) img.classList.add('loaded');
     });
 
     // 3. Top progress bar on internal navigation

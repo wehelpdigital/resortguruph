@@ -35,7 +35,24 @@ class BlogController extends Controller
             ->first();
         $renderedBlocks = $page ? $renderer->renderFor('static_page', $page->id) : '';
 
-        return view('blog.index', compact('posts', 'page', 'renderedBlocks', 'totalPosts', 'heroPosts'));
+        // structured data: the blog as a collection of its posts on this page, and the breadcrumb trail
+        $schema = app(SchemaGenerator::class);
+        $indexUrl = $pageNo > 1 ? route('blog.index', ['page' => $pageNo]) : route('blog.index');
+        $jsonld = $schema->emit(array_filter([
+            '@context' => 'https://schema.org',
+            '@type' => 'CollectionPage',
+            'name' => 'Blog' . ($pageNo > 1 ? ', page ' . $pageNo : ''),
+            'url' => $indexUrl,
+            'isPartOf' => ['@type' => 'WebSite', 'name' => \App\Models\RgSetting::get('site_name', 'Tourist Guide Ph'), 'url' => url('/')],
+            'mainEntity' => ['@type' => 'ItemList', 'itemListElement' => $items->values()->map(fn ($p, $i) => array_filter([
+                '@type' => 'ListItem', 'position' => $i + 1, 'url' => route('blog.show', $p->slug), 'name' => $p->title,
+            ]))->all()],
+        ])) . $schema->emit($schema->breadcrumb([
+            ['name' => 'Home', 'url' => url('/')],
+            ['name' => 'Blog', 'url' => route('blog.index')],
+        ]));
+
+        return view('blog.index', compact('posts', 'page', 'renderedBlocks', 'totalPosts', 'heroPosts', 'jsonld'));
     }
 
     public function show(RgBlogPost $post, BlockRenderer $renderer, SchemaGenerator $schema)
@@ -83,7 +100,7 @@ class BlogController extends Controller
         $avgRating = $ratedComments->count() > 0 ? round($ratedComments->avg('rating'), 2) : null;
         $ratingCount = $ratedComments->count();
 
-        $jsonld = $schema->emit($schema->blogPosting($post))
+        $jsonld = $schema->emit($schema->blogPosting($post, $author))
             . $schema->emit($schema->breadcrumb([
                 ['name' => 'Home', 'url' => url('/')],
                 ['name' => 'Blog', 'url' => route('blog.index')],

@@ -96,7 +96,7 @@
                 <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
                     @foreach($resort->media as $idx => $m)
                         <a href="{{ asset('storage/' . $m->path) }}" target="_blank" rel="noopener" class="block group relative aspect-square rounded-xl overflow-hidden bg-slate-200 {{ $idx === 0 ? 'md:col-span-2 md:row-span-2 md:aspect-square' : '' }}">
-                            <img src="{{ asset('storage/' . $m->path) }}" alt="{{ $m->caption }}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <img{!! \App\Support\Img::attrs('/storage/' . ltrim($m->path, '/'), ['sizes' => 'third']) !!} alt="{{ trim((string) $m->caption) !== '' ? $m->caption : $resort->name ?? '' }}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                             @if($m->caption)
                                 <div class="absolute inset-x-0 bottom-0 p-3 text-xs text-white bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">{{ $m->caption }}</div>
                             @endif

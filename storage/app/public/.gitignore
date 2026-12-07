@@ -6,3 +6,6 @@
 !rg-media/**
 !rg-blocks/
 !rg-blocks/**
+# resized WebP copies of the library (php artisan rg:image-variants)
+!rg-variants/
+!rg-variants/**

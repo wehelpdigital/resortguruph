@@ -38,13 +38,13 @@
             if ($isFood) {
                 $r = $listing->restaurant ?? null;
                 if (!$r) continue;
-                $seed = abs(crc32('restaurant_' . $r->id));
                 $photos = $r->hero_path ? ['/storage/' . ltrim($r->hero_path, '/')] : [];
                 $rows[] = [
                     'name' => $r->name, 'url' => null,
                     'place' => trim($r->city . ($r->province ? ', ' . $r->province : ''), ', '),
                     'maps' => 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode(trim($r->name . ' ' . $r->city . ' Philippines')),
-                    'photos' => $photos, 'rating' => round(4.4 + (($seed % 6) * 0.1), 1), 'count' => 60 + ($seed % 220),
+                    // no score is made up for a business: shown only when a real rating exists
+                    'photos' => $photos, 'rating' => null, 'count' => null,
                     'tag' => $r->cuisine, 'tagline' => $r->tagline, 'desc' => '',
                     'chips' => array_values(array_filter([$r->cuisine, $r->hours_summary ? 'Open ' . $r->hours_summary : null])),
                     'review' => null,
@@ -63,7 +63,7 @@
                     'name' => $r->name, 'url' => route('resort.show', $r->slug),
                     'place' => trim($r->city . ($r->province ? ', ' . $r->province : ''), ', '),
                     'maps' => 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode(trim($r->name . ' ' . $r->city . ' ' . $r->province . ' Philippines')),
-                    'photos' => $photos, 'rating' => (float) ($listingRatings[$listing->id] ?? 4.7), 'count' => null,
+                    'photos' => $photos, 'rating' => isset($listingRatings[$listing->id]) ? (float) $listingRatings[$listing->id] : null, 'count' => null,
                     'tag' => $r->price_range, 'tagline' => $r->tagline, 'desc' => \Illuminate\Support\Str::limit($desc, 260),
                     'chips' => array_slice($am, 0, 6),
                     'review' => $revs[0] ?? null,
@@ -123,7 +123,7 @@
         <article class="lx-top">
             <div class="lx-top__media" @if(count($top['photos']) > 1) data-lx-fade @endif style="--tint: {{ $top['tint'] }}">
                 @forelse(array_slice($top['photos'], 0, 4) as $i => $ph)
-                    <img src="{{ $ph }}" alt="{{ $top['name'] }}" class="{{ $i === 0 ? 'is-on' : '' }}" loading="{{ $i === 0 ? 'eager' : 'lazy' }}">
+                    <img{!! \App\Support\Img::attrs($ph, ['sizes' => '(min-width: 1024px) 560px, 100vw']) !!} alt="{{ $top['name'] }}{{ $i ? ', photo ' . ($i + 1) : '' }}" class="{{ $i === 0 ? 'is-on' : '' }}">
                 @empty
                     <span class="lx-top__noimg">{{ mb_substr($top['name'], 0, 1) }}</span>
                 @endforelse
@@ -139,10 +139,12 @@
                         <h3 class="lx-top__name">@if($top['url'])<a href="{{ $top['url'] }}">{{ $top['name'] }}</a>@else{{ $top['name'] }}@endif</h3>
                         <a href="{{ $top['maps'] }}" target="_blank" rel="nofollow noopener" class="lx-place"><span class="w-4 h-4 inline-flex">{!! $pin !!}</span>{{ $top['place'] }}</a>
                     </div>
+                    @if($top['rating'])
                     <div class="lx-score">
                         <span class="lx-score__num">{{ number_format($top['rating'], 1) }}</span>
                         <span class="lx-score__txt">{{ $verdict($top['rating']) }}@if($top['count'])<small>{{ $top['count'] }} reviews</small>@endif</span>
                     </div>
+                    @endif
                 </div>
                 @if($top['tagline'])<p class="lx-top__tagline">"{{ $top['tagline'] }}"</p>@endif
                 @if($top['desc'])<p class="lx-top__desc">{{ $top['desc'] }}</p>@endif
@@ -174,13 +176,13 @@
                 @foreach($rest as $n => $row)
                     <article class="lx-card">
                         <div class="lx-card__media" style="--tint: {{ $row['tint'] }}">
-                            @if(!empty($row['photos'][0]))<img src="{{ $row['photos'][0] }}" alt="{{ $row['name'] }}" loading="lazy">@else<span class="lx-top__noimg">{{ mb_substr($row['name'], 0, 1) }}</span>@endif
+                            @if(!empty($row['photos'][0]))<img{!! \App\Support\Img::attrs($row['photos'][0], ['sizes' => '(min-width: 1024px) 280px, (min-width: 640px) 50vw, 100vw']) !!} alt="{{ $row['name'] }}">@else<span class="lx-top__noimg">{{ mb_substr($row['name'], 0, 1) }}</span>@endif
                             <span class="lx-rank">#{{ $n + 2 }}</span>
                         </div>
                         <div class="lx-card__body">
                             <div class="flex items-start justify-between gap-3">
                                 <h3 class="lx-card__name">@if($row['url'])<a href="{{ $row['url'] }}">{{ $row['name'] }}</a>@else{{ $row['name'] }}@endif</h3>
-                                <span class="lx-mini"><span class="w-3.5 h-3.5 inline-flex">{!! $star !!}</span>{{ number_format($row['rating'], 1) }}</span>
+                                @if($row['rating'])<span class="lx-mini"><span class="w-3.5 h-3.5 inline-flex">{!! $star !!}</span>{{ number_format($row['rating'], 1) }}</span>@endif
                             </div>
                             <a href="{{ $row['maps'] }}" target="_blank" rel="nofollow noopener" class="lx-place lx-place--sm"><span class="w-3.5 h-3.5 inline-flex">{!! $pin !!}</span>{{ $row['place'] }}</a>
                             @if($row['tagline'])<p class="lx-card__tagline">{{ $row['tagline'] }}</p>@endif

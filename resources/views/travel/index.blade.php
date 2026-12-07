@@ -28,6 +28,9 @@
         @endforeach
     </div>
 
+    {{-- ad: between the guides and the related reads --}}
+    @include('partials.ad-slot', ['format' => 'leaderboard', 'slot' => 'travel-index', 'ad_class' => 'mt-16'])
+
     @include("travel.parts.reads")
 
     <div class="mt-16 grid gap-6 md:grid-cols-3">

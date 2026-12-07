@@ -67,7 +67,9 @@ class HomeShowcase
         foreach (self::TRENDING as $label => [$match, $img, $area]) {
             $base = DB::table('rg_keywords as k')->join('rg_seo_pages as p', 'p.keyword_id', '=', 'k.id')
                 ->where('p.is_published', 1)->where('k.phrase', 'like', "%{$match}%");
-            $page = (clone $base)->orderByRaw("k.category = 'resort' desc")->orderByDesc('k.search_volume_monthly')->first(['k.slug']);
+            // link the page itself, not a near-twin that points its canonical at another page
+            $page = (clone $base)->where(fn ($q) => $q->whereNull('p.canonical_url')->orWhere('p.canonical_url', '')->orWhereRaw("p.canonical_url = concat('/', p.slug)"))
+                ->orderByRaw("k.category = 'resort' desc")->orderByDesc('k.search_volume_monthly')->first(['k.slug']);
             if (!$page) continue;
             $out[] = [
                 'name' => $label,

@@ -95,7 +95,7 @@
                             <div class="grid grid-cols-2 gap-3 mt-3">
                                 @foreach(array_slice($menu['trending'], 0, 4) as $t)
                                     <a href="{{ $t['url'] }}" class="rg-mm__card">
-                                        <img src="{{ $t['image'] }}" alt="" loading="lazy">
+                                        <img{!! \App\Support\Img::attrs($t['image'], ['sizes' => '260px']) !!} alt="">
                                         <span><strong>{{ $t['name'] }}</strong><small>{{ $t['area'] }} · {{ $t['guides'] }} guide{{ $t['guides'] === 1 ? '' : 's' }}</small></span>
                                     </a>
                                 @endforeach
@@ -111,11 +111,11 @@
                 <div class="rg-mm__panel" data-mm-panel>
                     <div class="grid grid-cols-12 gap-6">
                         <a href="{{ url('/food-trip') }}" class="rg-mm__feature col-span-4">
-                            <img src="{{ $img('restaurants/zubuchon.jpg') }}" alt="" loading="lazy">
+                            <img{!! \App\Support\Img::attrs($img('restaurants/zubuchon.jpg'), ['sizes' => '400px']) !!} alt="">
                             <span><strong>Where to Eat</strong><small>Restaurant guides by mall, district and city</small></span>
                         </a>
                         <a href="{{ route('foods.index') }}" class="rg-mm__feature col-span-4">
-                            <img src="{{ $img('foods/adobo-1.jpg') }}" alt="" loading="lazy">
+                            <img{!! \App\Support\Img::attrs($img('foods/adobo-1.jpg'), ['sizes' => '400px']) !!} alt="">
                             <span><strong>What to Eat</strong><small>Filipino dishes worth planning a trip around</small></span>
                         </a>
                         <div class="col-span-4">
@@ -142,7 +142,7 @@
                             ['What to Buy', route('buys.index'), 'Pasalubong and where to find it', 'buys/guimaras-mangoes-2.jpg'],
                         ] as [$label, $href, $text, $photo])
                             <a href="{{ $href }}" class="rg-mm__feature rg-mm__feature--tall">
-                                <img src="{{ $img($photo) }}" alt="" loading="lazy">
+                                <img{!! \App\Support\Img::attrs($img($photo), ['sizes' => '300px']) !!} alt="">
                                 <span><strong>{{ $label }}</strong><small>{{ $text }}</small></span>
                             </a>
                         @endforeach
@@ -407,5 +407,16 @@
         });
     }); }
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initTypeaheads); else initTypeaheads();
+
+    // --- ?q=... opens the search with that query (the WebSite SearchAction in the home page JSON-LD)
+    var deepQ = new URLSearchParams(location.search).get('q');
+    function openDeepQ() {
+        if (!deepQ || deepQ.trim().length < 2 || !sov) return;
+        openSearch();
+        var i = sov.querySelector('[data-ta-input]');
+        if (i) { i.value = deepQ.trim().slice(0, 80); i.dispatchEvent(new Event('input')); }
+    }
+    // after initTypeaheads (DOMContentLoaded) so the input already listens
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', openDeepQ); else openDeepQ();
 })();
 </script>

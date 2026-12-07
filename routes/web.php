@@ -199,6 +199,17 @@ Route::get('/philippine-tribes-ethnic-groups-cultures-to-meet',
     [\App\Http\Controllers\CulturesController::class, 'index'])
     ->name('cultures.index');
 
+// ============ HUB ITEM PAGES ============
+// One page per hub item: /{hub path}/{item slug} (foods.item, buys.item,
+// activities.item, cultures.item). Items come from the hub controllers, the
+// written content from database/data/hub_items/{hub}.json (App\Services\HubItems).
+foreach (\App\Services\HubItems::HUBS as $hubKey => $hubCfg) {
+    Route::get('/' . $hubCfg['path'] . '/{item}', [\App\Http\Controllers\HubItemController::class, 'show'])
+        ->where('item', '[a-z0-9-]+')
+        ->defaults('hub', $hubKey)
+        ->name($hubKey . '.item');
+}
+
 // ============ FIESTAS (activities vertical) ============
 // List slug renamed from /fiestas to a keyword-rich slug for SEO.
 // Detail pages keep the short /fiestas/{slug} form so individual

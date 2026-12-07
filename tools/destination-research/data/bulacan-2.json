@@ -370,7 +370,7 @@
     "psgc": "031416000",
     "town": "Paombong",
     "province": "Bulacan",
-    "thin": true,
+    "thin": false,
     "lede": "Paombong is a low, river-crossed town west of Malolos that gave the country sukang Paombong, the nipa palm vinegar found on dining tables across Luzon. It is also where penitents are nailed to crosses in Barangay Kapitangan every Good Friday.",
     "summary": [
       "The town is nicknamed the Vinegar Capital of the Philippines, and its name is traced to bumbong, the bamboo tubes once used to collect nipa sap.",
@@ -397,6 +397,14 @@
         "desc": "Barangay Kapitangan is one of the places in Bulacan where penitents whip themselves and a few are nailed to crosses on Good Friday, alongside a reenactment of the Passion. It has become a pilgrimage site during Holy Week.",
         "tip": "Arrive early on Good Friday, keep behind the marshals, and remember that for the penitents it is a vow.",
         "photo_query": "Kapitangan Paombong Good Friday"
+      },
+      {
+        "name": "Paombong Public Market",
+        "type": "market",
+        "desc": "The town's public market, where residents shop for fish, meat and produce. Paombong raises milkfish, tilapia, shrimp and oysters in its fishponds and is the home of sukang Paombong, the nipa palm vinegar.",
+        "tip": "Come in the morning for the best of the catch, and ask vendors where to buy bottled sukang Paombong from local makers.",
+        "photo_query": "Paombong Public Market Bulacan",
+        "commons_category": "Paombong Public Market"
       }
     ],
     "foods": [
@@ -506,6 +514,14 @@
         "desc": "A monument in Barangay Agnaya at the site of the April 23, 1899 battle, where Filipino troops under Gregorio del Pilar, with Pablo Tecson, fought American forces and Col. John Stotsenberg was killed.",
         "tip": "Take a short tricycle ride from the poblacion and combine it with the church.",
         "photo_query": "Battle of Quingua monument Plaridel"
+      },
+      {
+        "name": "Don Jose J. Mariano Park",
+        "type": "park",
+        "desc": "A public park named after Jose J. Mariano, the town mayor who took the initiative to rename Quingua. The new name, Plaridel, after the pen name of Marcelo H. del Pilar, became official on December 29, 1936.",
+        "tip": "Make it a short stop on the same day as the Santiago Apostol Church and the Simborio Chapel, the town's older landmarks.",
+        "photo_query": "Don Jose J. Mariano Park Plaridel Bulacan",
+        "commons_category": "Don Jose J. Mariano Park (Plaridel, Bulacan)"
       }
     ],
     "foods": [
@@ -1558,7 +1574,14 @@
         "answer": "Mount Manalmon and Mount Gola with the Madlum River in DRT and San Miguel, Biak-na-Bato's caves, the DRT waterfalls, Mount Balagbag and Kaytitinga Falls in San Jose del Monte, and the Angat River at Bakas in Norzagaray."
       }
     ],
-    "tags": ["Revolution history", "Heritage churches", "Pastillas and sweets", "Festivals", "Sierra Madre", "Day trips from Manila"],
+    "tags": [
+      "Revolution history",
+      "Heritage churches",
+      "Pastillas and sweets",
+      "Festivals",
+      "Sierra Madre",
+      "Day trips from Manila"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Bulacan",
       "https://en.wikipedia.org/wiki/Barasoain_Church",

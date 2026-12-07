@@ -3,8 +3,8 @@
 {{-- Hand-designed destinations index. Data: App\Services\DestinationShowcase::index().
      rg_settings.destinations_layout = blocks switches back to the block-builder page. --}}
 
-@section('title', 'Where to Go in the Philippines: Regions, Islands and Tourist Spots | Tourist Guide Ph')
-@section('meta_description', 'Plan where to go in the Philippines. Compare ' . $data['stats']['regions'] . ' regions and ' . $data['stats']['guides'] . ' destination guides, from weekend trips near Manila to Palawan, the Visayas and Mindanao.')
+@section('title', 'Tourist Spots in the Philippines: Where to Go by Region')
+@section('meta_description', 'Tourist spots in the Philippines, region by region: ' . $data['stats']['regions'] . ' regions and ' . number_format($data['stats']['guides']) . ' guides, from weekend trips near Manila to Palawan, the Visayas and Mindanao.')
 @section('canonical', route('destinations.index'))
 @section('header_overlay', '1')
 
@@ -62,7 +62,12 @@
 <section class="pk-hero dx-hero" data-pk-slides>
     <div class="pk-hero__media" aria-hidden="true">
         @foreach($heroSlides as $i => $r)
-            <img @if($i === 0) src="{{ $r['image'] }}" class="is-on" fetchpriority="high" @else data-src="{{ $r['image'] }}" @endif data-pk-slide alt="">
+            @php $heroAlt = \App\Support\Img::altFor($r['image']) ?: ucwords(str_replace('-', ' ', preg_replace('~-\d+$~', '', pathinfo($r['image'], PATHINFO_FILENAME)))) . ', Philippines'; @endphp
+            @if($i === 0)
+                <img{!! \App\Support\Img::attrs($r['image'], ['sizes' => 'hero', 'priority' => true]) !!} class="is-on" data-pk-slide alt="{{ $heroAlt }}">
+            @else
+                <img data-src="{{ \App\Support\Img::best($r['image']) }}"{!! \App\Support\Img::dims($r['image']) !!} data-pk-slide alt="{{ $heroAlt }}">
+            @endif
         @endforeach
     </div>
     <div class="pk-hero__shade" aria-hidden="true"></div>
@@ -71,8 +76,8 @@
         <nav class="pk-crumbs mb-8" aria-label="Breadcrumb"><a href="{{ url('/') }}">Home</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span aria-current="page">Destinations</span></nav>
         <div class="max-w-3xl">
             <p class="pk-kicker">{{ $s['regions'] }} regions · {{ number_format($s['guides']) }} destination guides</p>
-            <h1 class="pk-h1">Where to go in the <span class="text-sun-300">Philippines</span></h1>
-            <p class="pk-lede">Island lagoons, surf towns, cool mountain cities and old Spanish streets. Pick a region, a kind of trip or a place you already have in mind.</p>
+            <h1 class="pk-h1">Tourist spots in the <span class="text-sun-300">Philippines</span></h1>
+            <p class="pk-lede">Where to go, region by region: island lagoons, surf towns, cool mountain cities and old Spanish streets. Pick a region, a kind of trip or a place you already have in mind.</p>
 
             <div class="relative mt-8 max-w-2xl rg-ta--dropdown" data-rg-typeahead>
                 <div class="dx-search">
@@ -114,7 +119,7 @@
         <div class="dx-bento">
             @foreach(array_slice($data['classics'], 0, count($data['classics']) >= 9 ? 9 : 5) as $i => $t)
                 <a href="{{ $t['url'] }}" class="dx-tile group {{ $i === 0 ? 'dx-tile--big' : '' }}">
-                    <img src="{{ $t['image'] }}" alt="{{ $t['name'] }}, {{ $t['area'] }}" loading="lazy">
+                    <img{!! \App\Support\Img::attrs($t['image'], ['sizes' => $i === 0 ? 'half' : 'quarter']) !!} alt="{{ $t['name'] }}, {{ $t['area'] }}">
                     <span class="dx-tile__shade"></span>
                     @if($i === 0)<span class="dx-tile__tag">Most searched</span>@endif
                     <span class="dx-tile__body">
@@ -126,6 +131,8 @@
             @endforeach
         </div>
     </div>
+    {{-- ad: after the classics --}}
+    @include('partials.ad-slot', ['format' => 'leaderboard', 'slot' => 'destinations-classics', 'ad_band' => true, 'ad_class' => 'mt-12 md:mt-16'])
 </section>
 @endif
 
@@ -147,7 +154,7 @@
         @foreach($data['styles'] as $i => $st)
             <div class="dx-panel" id="dx-panel-{{ $st['key'] }}" role="tabpanel" aria-labelledby="dx-tab-{{ $st['key'] }}" data-dx-panel="{{ $st['key'] }}" @if($i) hidden @endif>
                 <div class="dx-panel__photo">
-                    <img src="{{ $st['image'] }}" alt="{{ $st['title'] }} in the Philippines" loading="lazy">
+                    <img{!! \App\Support\Img::attrs($st['image'], ['sizes' => 'half']) !!} alt="{{ $st['title'] }} in the Philippines">
                     <span class="dx-panel__shade"></span>
                     <div class="dx-panel__cap">
                         <p class="font-display text-2xl sm:text-3xl font-extrabold">{{ $st['title'] }}</p>
@@ -191,7 +198,7 @@
             @foreach($data['regions'] as $r)
                 <article class="dx-region" data-group="{{ $r['facts']['group'] }}">
                     <a href="{{ $r['url'] }}" class="dx-region__photo">
-                        <img src="{{ $r['image'] }}" alt="{{ $r['name'] }}" loading="lazy">
+                        <img{!! \App\Support\Img::attrs($r['image'], ['sizes' => 'third']) !!} alt="{{ $r['name'] }}, Philippines">
                         <span class="dx-region__shade"></span>
                         <span class="dx-region__from"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>{{ $r['facts']['from'] }}</span>
                         <span class="dx-region__name">{{ $r['name'] }}</span>
@@ -216,6 +223,8 @@
             @endforeach
         </div>
     </div>
+    {{-- ad: after the regions --}}
+    @include('partials.ad-slot', ['format' => 'leaderboard', 'slot' => 'destinations-regions', 'ad_band' => true, 'ad_class' => 'mt-12 md:mt-16'])
 </section>
 
 {{-- ============ WHEN TO GO ============ --}}
@@ -266,7 +275,7 @@
         <div class="dx-spots">
             @foreach($data['spots'] as $i => $sp)
                 <a href="{{ $sp['url'] }}" class="dx-spot group {{ in_array($i, [0, 5], true) ? 'dx-spot--tall' : (in_array($i, [3, 6], true) ? 'dx-spot--wide' : '') }}">
-                    <img src="{{ $sp['image'] }}" alt="{{ $sp['name'] }}" loading="lazy">
+                    <img{!! \App\Support\Img::attrs($sp['image'], ['sizes' => 'quarter']) !!} alt="{{ \App\Support\GuideHtml::placeAlt($sp['name'], (string) ($sp['location'] ?? '')) }}">
                     <span class="dx-tile__shade"></span>
                     <span class="dx-spot__body">
                         @if($sp['rating'])<span class="dx-spot__rating"><span class="w-3.5 h-3.5 text-sun-300 inline-flex">{!! $star !!}</span>{{ number_format($sp['rating'], 1) }}</span>@endif
@@ -277,6 +286,8 @@
             @endforeach
         </div>
     </div>
+    {{-- ad: after the tourist spots --}}
+    @include('partials.ad-slot', ['format' => 'leaderboard', 'slot' => 'destinations-spots', 'ad_band' => true, 'ad_class' => 'mt-12 md:mt-16'])
 </section>
 @endif
 
@@ -294,7 +305,7 @@
                     <span class="flex gap-0.5 text-sun-400">@for($i = 0; $i < $rv['rating']; $i++)<span class="w-4 h-4 inline-flex">{!! $star !!}</span>@endfor</span>
                     <blockquote class="mt-3 text-ink-900 leading-relaxed flex-1">"{{ $rv['text'] }}"</blockquote>
                     <figcaption class="mt-5 flex items-center gap-3">
-                        <img src="{{ $rv['avatar'] }}" alt="" class="w-10 h-10 rounded-full object-cover bg-slate-100" loading="lazy">
+                        <img{!! \App\Support\Img::attrs($rv['avatar'], ['sizes' => '40px']) !!} alt="" class="w-10 h-10 rounded-full object-cover bg-slate-100">
                         <span class="min-w-0">
                             <span class="block font-semibold text-ink-900 text-sm">{{ $rv['name'] }}@if($rv['from'])<span class="font-normal text-slate-500">, {{ $rv['from'] }}</span>@endif</span>
                             @if($rv['about'])<a href="{{ $rv['url'] }}" class="block text-xs text-brand-700 hover:underline truncate">{{ $rv['about'] }}</a>@endif

@@ -85,7 +85,7 @@
                 <a href="{{ route('resort.show', $r->slug) }}" class="block group rounded-xl overflow-hidden bg-white border border-slate-200 hover:shadow-lg rg-card-lift">
                     <div class="aspect-[4/3] bg-slate-200 overflow-hidden">
                         @if($r->hero_path)
-                            <img src="{{ asset('storage/' . $r->hero_path) }}" alt="{{ $r->name }}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <img{!! \App\Support\Img::attrs('/storage/' . ltrim($r->hero_path, '/'), ['sizes' => 'third']) !!} alt="{{ $r->name }}, {{ $r->city }}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                         @else
                             <div class="w-full h-full flex items-center justify-center text-5xl">🏖️</div>
                         @endif
@@ -111,7 +111,7 @@
                 <a href="{{ route('blog.show', $p->slug) }}" class="block group">
                     <div class="aspect-[16/10] rounded-lg bg-slate-200 mb-3 overflow-hidden">
                         @if($p->cover_path)
-                            <img src="{{ asset('storage/' . $p->cover_path) }}" alt="{{ $p->title }}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <img{!! \App\Support\Img::attrs('/storage/' . ltrim($p->cover_path, '/'), ['sizes' => 'third']) !!} alt="{{ $p->title }}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                         @endif
                     </div>
                     <h3 class="font-semibold text-slate-900 group-hover:text-brand-600 mb-1">{{ $p->title }}</h3>

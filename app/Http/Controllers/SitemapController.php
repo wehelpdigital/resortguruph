@@ -13,7 +13,9 @@ class SitemapController extends Controller
 {
     public function index()
     {
-        $xml = Cache::remember('rg.sitemap.v7', 3600, function () {
+        $xml = Cache::remember('rg.sitemap.v8', 3600, function () {
+            $guideImages = $this->guideImages();
+            $photo = fn ($path) => ($path = trim((string) $path)) !== '' && \App\Support\GuideHtml::usable($p = preg_match('~^(https?:)?//|^/~', $path) ? $path : '/storage/' . ltrim($path, '/')) ? [\App\Support\Img::absolute($p)] : [];
             $urls = [
                 ['loc' => route('home'), 'lastmod' => now()->toAtomString(), 'priority' => '1.0'],
                 ['loc' => route('destinations.index'), 'lastmod' => now()->toAtomString(), 'priority' => '0.9'],
@@ -35,12 +37,22 @@ class SitemapController extends Controller
                 $urls[] = ['loc' => route('travel.show', $slug), 'lastmod' => now()->toAtomString(), 'priority' => '0.7'];
             }
 
+            // Hub item pages with a written guide (database/data/hub_items); the others are noindex
+            foreach (\App\Services\HubItems::writtenPages() as $hp) {
+                // only photos with a known licence go into the image sitemap
+                $found = \App\Services\HubItems::find($hp['hub'], $hp['slug']);
+                $licensed = $found ? array_values(array_filter(\App\Services\HubItems::photos($hp['hub'], $found['item']), fn ($ph) => $ph['licensed'])) : [];
+                $urls[] = ['loc' => url($hp['url']), 'lastmod' => $hp['modified'] ? date(DATE_ATOM, $hp['modified']) : now()->toAtomString(), 'priority' => '0.7',
+                    'images' => array_map(fn ($ph) => \App\Support\Img::absolute($ph['src']), array_slice($licensed, 0, 3))];
+            }
+
             // Individual fiesta pages
-            RgFiesta::where('is_published', true)->orderBy('id')->each(function ($f) use (&$urls) {
+            RgFiesta::where('is_published', true)->orderBy('id')->each(function ($f) use (&$urls, $photo) {
                 $urls[] = [
                     'loc' => route('fiestas.show', $f->slug),
                     'lastmod' => optional($f->updated_at)->toAtomString() ?? now()->toAtomString(),
                     'priority' => '0.65',
+                    'images' => $photo($f->cover_image_path),
                 ];
             });
 
@@ -63,13 +75,16 @@ class SitemapController extends Controller
 
             // Iterate ALL published SEO pages (a keyword can have many)
             RgSeoPage::where('is_published', true)
+                // twin pages that name another page as canonical (tools/content-audit/duplicate_canonicals.php) stay out
+                ->where(fn ($q) => $q->whereNull('canonical_url')->orWhere('canonical_url', '')->orWhereRaw("canonical_url = concat('/', slug)"))
                 ->orderByDesc('is_primary')
                 ->orderBy('id')
-                ->each(function ($page) use (&$urls) {
+                ->each(function ($page) use (&$urls, $guideImages) {
                     $urls[] = [
                         'loc' => url($page->slug),
                         'lastmod' => optional($page->updated_at)->toAtomString() ?? now()->toAtomString(),
                         'priority' => $page->is_primary ? '0.9' : '0.7',
+                        'images' => $guideImages[$page->id] ?? [],
                     ];
                 });
 
@@ -83,27 +98,96 @@ class SitemapController extends Controller
             });
 
             // Blog posts
-            RgBlogPost::where('status', 'published')->orderBy('id')->each(function ($p) use (&$urls) {
+            RgBlogPost::where('status', 'published')->orderBy('id')->each(function ($p) use (&$urls, $photo) {
                 $urls[] = [
                     'loc' => route('blog.show', $p->slug),
                     'lastmod' => optional($p->updated_at)->toAtomString() ?? now()->toAtomString(),
                     'priority' => '0.5',
+                    'images' => $photo($p->cover_path),
                 ];
             });
 
             $xml = '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
-            $xml .= '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
+            $xml .= '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">' . "\n";
             foreach ($urls as $u) {
                 $xml .= "  <url>\n";
                 $xml .= "    <loc>" . htmlspecialchars($u['loc']) . "</loc>\n";
                 $xml .= "    <lastmod>" . $u['lastmod'] . "</lastmod>\n";
                 $xml .= "    <priority>" . $u['priority'] . "</priority>\n";
+                foreach ($u['images'] ?? [] as $img) {
+                    $xml .= "    <image:image><image:loc>" . htmlspecialchars($img, ENT_XML1 | ENT_QUOTES, 'UTF-8') . "</image:loc></image:image>\n";
+                }
                 $xml .= "  </url>\n";
             }
             $xml .= '</urlset>';
             return $xml;
         });
         return response($xml, 200)->header('Content-Type', 'application/xml');
+    }
+
+    /**
+     * page id => absolute URLs of the photos a published guide shows (image sitemap): the hero
+     * slides first, then attraction and spot photos and figures, read from the page's blocks.
+     * Placeholders, blocked photos (subject_photos.json _blocked), files not on disk and the
+     * generic town photos the spot cards no longer use are left out; 30 per page at most.
+     */
+    private function guideImages(): array
+    {
+        $pages = RgSeoPage::where('is_published', true)->pluck('id')->flip();
+        $out = [];
+        $order = ['hero_slider' => 0, 'attractions' => 1, 'image' => 2, 'image_text_pair' => 2, 'gallery' => 2, 'custom_html' => 3];
+        $rows = \Illuminate\Support\Facades\DB::table('rg_content_blocks')->where('owner_type', 'seo_page')
+            ->whereIn('block_type', array_keys($order))->orderBy('owner_id')->orderBy('sort_order')
+            ->select(['owner_id', 'block_type', 'payload_json'])->cursor();
+        $found = [];
+        $heroDone = [];
+        foreach ($rows as $r) {
+            if (!isset($pages[$r->owner_id])) continue;
+            $json = str_replace('\\/', '/', (string) $r->payload_json);
+            // the hero: the first slider's slides (page-hero shows six); attraction cards: the photo the card shows
+            if ($r->block_type === 'hero_slider' || $r->block_type === 'attractions') {
+                $p = json_decode((string) $r->payload_json, true) ?: [];
+                if ($r->block_type === 'hero_slider') {
+                    if (isset($heroDone[$r->owner_id])) continue;
+                    $heroDone[$r->owner_id] = true;
+                    $srcs = array_slice(array_map(fn ($im) => (string) ($im['src'] ?? ''), (array) ($p['images'] ?? [])), 0, 6);
+                } else {
+                    $srcs = array_map(fn ($it) => \App\Support\GuideHtml::attractionPhoto((array) $it), (array) ($p['items'] ?? []));
+                }
+                $json = implode(' ', array_map(fn ($s) => preg_match('~^(https?:)?//|^/~', $s) ? $s : '/storage/' . ltrim($s, '/'), array_filter($srcs)));
+            }
+            // seeded spot lists: a spot with a checked photo shows that one (GuideHtml::spotPhoto), not the seeded file
+            if ($r->block_type === 'custom_html') $json = (string) ((json_decode((string) $r->payload_json, true) ?: [])['html'] ?? $json);
+            if ($r->block_type === 'custom_html' && str_contains($json, 'Tourist spots') && preg_match('~Tourist spots (?:in|near|around) ([^<"]+)</h2>~i', $json, $pm)) {
+                $json = preg_replace_callback('~<article\b.*?</article>~is', function ($a) use ($pm) {
+                    if (!preg_match('~<h3[^>]*>(.*?)</h3>~is', $a[0], $h)) return $a[0];
+                    $checked = \App\Support\GuideHtml::subjectPhoto('place', trim(strip_tags($h[1])), trim($pm[1]));
+                    return $checked !== '' ? preg_replace('~src="[^"]*"~', 'src="' . $checked . '"', $a[0], 1) : $a[0];
+                }, $json) ?? $json;
+            }
+            if (!preg_match_all('~(?:https?://[^/"\s]+)?/storage/((?:rg-media|rg-blocks)/[^"\'\s<>)?#\\\\]+\.(?:jpe?g|png|webp))~i', $json, $m)) continue;
+            foreach ($m[1] as $rel) {
+                if ($r->block_type === 'custom_html' && str_contains($rel, 'rg-media/destinations/')) continue;
+                $found[$r->owner_id][$order[$r->block_type]][] = '/storage/' . rawurldecode($rel);
+            }
+        }
+        foreach ($found as $id => $groups) {
+            ksort($groups);
+            $list = [];
+            $sizes = []; // the same picture under two file names shows once on the page (same byte size taken as same file)
+            foreach ($groups as $srcs) {
+                foreach ($srcs as $src) {
+                    if (isset($list[$src]) || !\App\Support\GuideHtml::usable($src)) continue;
+                    $bytes = (int) @filesize(storage_path('app/public/' . substr($src, 9)));
+                    if ($bytes && isset($sizes[$bytes])) continue;
+                    $sizes[$bytes] = true;
+                    $list[$src] = \App\Support\Img::absolute($src);
+                    if (count($list) >= 30) break 2;
+                }
+            }
+            $out[$id] = array_values($list);
+        }
+        return $out;
     }
 
     /**

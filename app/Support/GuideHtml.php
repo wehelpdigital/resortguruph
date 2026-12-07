@@ -17,6 +17,13 @@ use DOMXPath;
  */
 class GuideHtml
 {
+    /**
+     * The seeder gave spot cards a random star rating, a random "N traveler reviews" count and an
+     * invented reviewer quote (RewriteKeywordPagesSeeder::buildSpotRating / buildSpotReviews). They
+     * are not real reviews, so the cards leave them out. The stored HTML is unchanged.
+     */
+    private const SHOW_SEEDED_SPOT_RATINGS = false;
+
     private static DOMDocument $doc;
     private static DOMXPath $xp;
 
@@ -95,6 +102,19 @@ class GuideHtml
         }
     }
 
+    /** Alt text naming the place and its town: "Ma-Cho Temple, San Fernando" (the town left out when the name has it). */
+    public static function placeAlt(string $name, string $place = ''): string
+    {
+        $name = trim(preg_replace('~\s+~u', ' ', html_entity_decode($name, ENT_QUOTES | ENT_HTML5, 'UTF-8')));
+        $place = trim(preg_replace('~\s+~u', ' ', html_entity_decode($place, ENT_QUOTES | ENT_HTML5, 'UTF-8')));
+        if ($name === '' || $place === '') return $name;
+        $pk = self::nameKey($place);
+        $first = self::nameKey((string) preg_split('~,~', $place)[0]);
+        $nk = ' ' . self::nameKey($name) . ' ';
+        if ($pk === '' || str_contains($nk, ' ' . $pk . ' ') || ($first !== '' && str_contains($nk, ' ' . $first . ' '))) return $name;
+        return $name . ', ' . $place;
+    }
+
     /** "Ma-Cho Temple (San Fernando city)" -> "ma cho temple" */
     public static function nameKey(string $s): string
     {
@@ -141,7 +161,73 @@ class GuideHtml
             'capitol', 'shrine', 'old', 'heritage', 'house', 'mall', 'river', 'falls', 'lake', 'boulevard', 'baywalk', 'pier', 'port',
             'parish', 'san', 'santa', 'santo', 'st', 'the', 'and', 'of', 'de', 'la', 'ng', 'sa', 'main', 'central', 'downtown', 'strip'];
         $specific = array_diff(explode(' ', $k), $generic);
-        return count($specific) >= 1 && count(explode(' ', $k)) >= 2 ? ($reg[$k . '|'] ?? '') : '';
+        if (!(count($specific) >= 1 && count(explode(' ', $k)) >= 2) || ($reg[$k . '|'] ?? '') === '') return '';
+        // Many towns share a church dedication ("Santo Nino Parish Church") or a name ("Lake Danao",
+        // "White Beach"): a photo checked for one town is only used for another when it is the same
+        // place, i.e. the towns are the same or neighbours (see samePlace()). Never for churches.
+        if (preg_match('~\b(church|parish|cathedral|chapel|basilica|shrine|mosque|temple|convent|cemetery|campanario|belfry)\b~', $k)) return '';
+        static $byName = [];
+        if (!isset($byName[$kind])) {
+            $byName[$kind] = [];
+            foreach (array_keys($reg) as $key) {
+                [$n, $w] = array_pad(explode('|', (string) $key, 2), 2, '');
+                if ($w !== '') $byName[$kind][$n][] = $w;
+            }
+        }
+        $where = $byName[$kind][$k] ?? [];
+        $pk = self::nameKey($place);
+        if ($pk === '') return count(array_unique($where)) === 1 ? $reg[$k . '|'] : ''; // no context: only a name used in one place
+        foreach (array_unique($where) as $w) if (self::samePlace($w, $pk)) return $reg[$k . '|' . $w] ?? $reg[$k . '|'];
+        return '';
+    }
+
+    /**
+     * Whether two place keys (towns, cities or provinces) can hold the same named spot: the same name
+     * ("legazpi" and "legazpi city"), a town inside the province, or towns within 30 km of each other
+     * (a lake or river shared by neighbouring towns). Coordinates from database/data/trip_geo.json.
+     */
+    /** Town positions and provinces from trip_geo.json: ['ll' => [town => [[prov, ll]]], 'prov' => [town => [prov => true]], 'provinces' => [prov => true]] */
+    private static function geo(): array
+    {
+        static $geo = null;
+        if ($geo === null) {
+            $geo = ['ll' => [], 'prov' => [], 'provinces' => []];
+            $file = database_path('data/trip_geo.json');
+            $d = is_file($file) ? (json_decode((string) file_get_contents($file), true) ?: []) : [];
+            foreach ($d['towns'] ?? [] as $key => $v) {
+                $p = self::nameKey(explode('|', $key)[0]);
+                $geo['provinces'][$p] = true;
+                $t = self::nameKey((string) ($v['n'] ?? ''));
+                foreach (array_unique([$t, trim(preg_replace('~\s+~', ' ', preg_replace('~\b(city|of)\b~', '', $t)))]) as $tk) {
+                    if (!empty($v['ll'])) $geo['ll'][$tk][] = [$p, $v['ll']];
+                    $geo['prov'][$tk][$p] = true;
+                }
+            }
+        }
+        return $geo;
+    }
+
+    private static function samePlace(string $a, string $b): bool
+    {
+        $geo = self::geo();
+        // islands the photo library files under the island's name, not the town or city that governs it
+        $alias = ['samal island' => 'island garden city of samal', 'mactan' => 'lapu lapu city', 'mactan island' => 'lapu lapu city',
+            'boracay' => 'malay', 'boracay island' => 'malay'];
+        $a = $alias[$a] ?? $a;
+        $b = $alias[$b] ?? $b;
+        $strip = fn (string $s) => trim(preg_replace('~\s+~', ' ', preg_replace('~\b(city|of|town|municipality)\b~', '', $s)));
+        if ($strip($a) === $strip($b)) return true;
+        if (isset($geo['prov'][$a][$b]) || isset($geo['prov'][$b][$a])) return true; // a town and its province
+        // neighbouring towns of one province (many town names repeat across provinces)
+        foreach ($geo['ll'][$strip($a)] ?? $geo['ll'][$a] ?? [] as [$p1, [$la1, $lo1]]) {
+            foreach ($geo['ll'][$strip($b)] ?? $geo['ll'][$b] ?? [] as [$p2, [$la2, $lo2]]) {
+                if ($p1 !== $p2) continue;
+                $dx = ($lo2 - $lo1) * 111.32 * cos(deg2rad(($la1 + $la2) / 2));
+                $dy = ($la2 - $la1) * 110.57;
+                if (sqrt($dx * $dx + $dy * $dy) <= 30) return true;
+            }
+        }
+        return false;
     }
 
     /**
@@ -430,14 +516,16 @@ class GuideHtml
                 $out .= '<article class="gh-spot gh-spot--text"><p class="gh-spot__above">' . $num . '<span>Pictured at the top of this page</span></p>';
             } else {
                 $out .= '<article class="gh-spot' . ($n === 1 ? ' gh-spot--lead' : '') . '">';
-                $alt = trim($c['alt']) !== '' && !self::looksLikeFileName($c['alt']) ? $c['alt'] : $c['name'];
-                $imgHtml = '<img src="' . self::e($c['src']) . '" alt="' . self::e($alt) . '" loading="lazy">';
+                // alt names the place and its town ("Ma-Cho Temple, San Fernando"): the card's photo may have been
+                // swapped for a checked one, so the seeded alt (often a Commons file name) is not used
+                $alt = self::placeAlt($c['name'], $place);
+                $imgHtml = Img::tag($c['src'], $alt, ['sizes' => $n === 1 ? 'content' : '(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw']);
                 $out .= $c['imgLink'] !== ''
                     ? '<a class="gh-spot__img" href="' . self::e($c['imgLink']) . '" target="_blank" rel="noopener nofollow">' . $imgHtml . $num . '</a>'
                     : '<span class="gh-spot__img">' . $imgHtml . $num . '</span>';
             }
             $out .= '<div class="gh-spot__body"><h3 class="gh-spot__name">' . self::e($c['name']) . '</h3>';
-            if ($c['score'] !== '') {
+            if (self::SHOW_SEEDED_SPOT_RATINGS && $c['score'] !== '') {
                 $out .= '<p class="gh-rating">' . self::stars((float) $c['score']) . '<strong>' . self::e($c['score']) . '</strong>' . ($c['count'] !== '' ? '<span>' . self::e($c['count']) . '</span>' : '') . '</p>';
             }
             if ($c['paras']) {
@@ -448,7 +536,7 @@ class GuideHtml
                     $out .= '</details>';
                 }
             }
-            $out .= $c['quote'];
+            if (self::SHOW_SEEDED_SPOT_RATINGS) $out .= $c['quote'];
             if ($c['links']) {
                 $out .= '<p class="gh-links">';
                 foreach ($c['links'] as [$href, $label]) $out .= '<a href="' . self::e($href) . '" target="_blank" rel="noopener nofollow">' . self::e($label) . self::arrow() . '</a>';
@@ -519,6 +607,10 @@ class GuideHtml
         }
         $have = array_flip($haveKeys);
         $sigs = array_map(fn ($k) => self::spotSig((string) $k, $pk), $haveKeys);
+        // the provinces a town of this name is in: a library spot filed under another province is a namesake
+        // ("Samal Church", Samal, Bataan, is not on the Island Garden City of Samal guide)
+        $geo = self::geo();
+        $pkProvs = $geo['prov'][$pk] ?? $geo['prov'][trim((string) preg_replace('~\s+~', ' ', preg_replace('~\b(city|of)\b~', '', $pk)))] ?? null;
         $out = [];
         foreach ($all as $s) {
             $lk = self::nameKey((string) $s->location);
@@ -526,6 +618,7 @@ class GuideHtml
             $near = ($lk !== '' && ($lk === $pk || str_contains(' ' . $pk . ' ', ' ' . $lk . ' ') || str_contains(' ' . $lk . ' ', ' ' . $pk . ' ')))
                 || ($rk !== '' && $rk === $pk);
             if (!$near) continue;
+            if ($pkProvs && $rk !== '' && isset($geo['provinces'][$rk]) && !isset($pkProvs[$rk])) continue;
             $k = self::nameKey((string) $s->name);
             if ($k === '' || isset($have[$k])) continue;
             // "Crisologo Museum and Syquia Mansion" when "Crisologo Museum" is already listed
@@ -579,7 +672,7 @@ class GuideHtml
         $out = '<section class="gh-fests not-prose">' . self::head('Festivals', $h2, $intro) . '<div class="gh-fests__list">';
         foreach ($items as $it) {
             $date = $it['when'] !== '' ? '<span class="gh-date">' . self::cal() . self::e($it['when']) . '</span>' : '';
-            $out .= '<article class="gh-fest"><span class="gh-fest__img"><img src="' . self::e($it['src']) . '" alt="' . self::e($it['name']) . '" loading="lazy">' . $date . '</span>';
+            $out .= '<article class="gh-fest"><span class="gh-fest__img">' . Img::tag($it['src'], self::placeAlt($it['name'], $fplace), ['sizes' => '(min-width: 1024px) 320px, (min-width: 640px) 40vw, 100vw']) . $date . '</span>';
             $out .= '<div class="gh-fest__body"><h3 class="gh-fest__name">' . self::e($it['name']) . '</h3>';
             foreach ($it['paras'] as $i => $p) {
                 if ($i === 1 && count($it['paras']) > 2) { $out .= '<details class="gh-more"><summary><span>Read more</span></summary>'; }
@@ -638,7 +731,7 @@ class GuideHtml
         // longer matches after the photo fixes: keep the note, drop the file name
         $src = $img ? trim($img->getAttribute('src')) : '';
         $out = $src !== '' && self::claim($src)
-            ? '<aside class="gh-note not-prose"><a class="gh-note__img" href="' . self::e($href ?: '#') . '" target="_blank" rel="noopener nofollow"><img src="' . self::e($src) . '" alt="Field notes photo" loading="lazy"></a>'
+            ? '<aside class="gh-note not-prose"><a class="gh-note__img" href="' . self::e($href ?: '#') . '" target="_blank" rel="noopener nofollow">' . Img::tag($src, Img::altFor($src), ['sizes' => '(min-width: 1024px) 320px, 100vw']) . '</a>'
             : '<aside class="gh-note gh-note--solo not-prose">';
         $out .= '<div class="gh-note__body"><p class="gh-eyebrow">Field notes</p>';
         foreach ($paras as $p) $out .= '<p class="gh-p">' . $p . '</p>';
@@ -660,7 +753,7 @@ class GuideHtml
             if (self::linkShown($href) || $src === '' || !self::claim($src)) continue; // a story without its own cover is left out
             self::markLink($href);
             $excerpt = self::one('.//p', $a);
-            $html .= '<a class="gh-read" href="' . self::e($href) . '"><span class="gh-read__img"><img src="' . self::e($src) . '" alt="' . self::e($title) . '" loading="lazy"></span>';
+            $html .= '<a class="gh-read" href="' . self::e($href) . '"><span class="gh-read__img">' . Img::tag($src, $title, ['sizes' => 'card']) . '</span>';
             $html .= '<span class="gh-read__body"><span class="gh-read__kicker">Travel story</span><span class="gh-read__title">' . self::e($title) . '</span>';
             if ($excerpt) $html .= '<span class="gh-read__text">' . self::e(self::text($excerpt)) . '</span>';
             $html .= '<span class="gh-read__go">Read the story' . self::arrow() . '</span></span></a>';
@@ -699,7 +792,7 @@ class GuideHtml
             if ($src === '' && $img && !preg_match('~/rg-media/(destinations|food-locations)/~', (string) $img->getAttribute('src'))) $src = trim((string) $img->getAttribute('src'));
             if ($src === '' || !self::usable($src) || self::seen($src)) { $src = self::dishPhoto($name); $cap = ''; }
             if ($src === '' || !self::claim($src)) continue; // a dish without a photo is left out
-            $html .= '<article class="gh-food"><span class="gh-food__img"><img src="' . self::e($src) . '" alt="' . self::e($name) . '" loading="lazy"></span>';
+            $html .= '<article class="gh-food"><span class="gh-food__img">' . Img::tag($src, $name, ['sizes' => '(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw']) . '</span>';
             $html .= '<div class="gh-food__body"><h3 class="gh-food__name">' . self::e($name) . '</h3>';
             if ($p) $html .= '<p class="gh-food__text">' . self::inner($p) . '</p>';
             if ($a) $html .= '<a class="gh-food__link" href="' . self::e($a->getAttribute('href')) . '" target="_blank" rel="noopener nofollow">' . self::e($a->getAttribute('title') ?: 'Learn more') . self::arrow() . '</a>';
@@ -803,7 +896,9 @@ class GuideHtml
     {
         $src = $img ? trim($img->getAttribute('src')) : '';
         if ($src !== '' && self::claim($src)) {
-            $inner = '<img src="' . self::e($src) . '" alt="' . self::e($img->getAttribute('alt')) . '" loading="lazy"' . ($img->getAttribute('referrerpolicy') ? ' referrerpolicy="' . self::e($img->getAttribute('referrerpolicy')) . '"' : '') . '>';
+            $alt = trim((string) $img->getAttribute('alt'));
+            if ($alt === '' || Img::badAlt($alt) || self::looksLikeFileName($alt)) $alt = Img::altFor($src);
+            $inner = Img::tag($src, $alt, ['sizes' => 'card', 'attrs' => $img->getAttribute('referrerpolicy') ? 'referrerpolicy="' . self::e($img->getAttribute('referrerpolicy')) . '"' : '']);
         } else {
             // no photo of its own (or the same picture as an earlier card): a designed panel instead
             $cls .= ' gh-ph gh-ph--' . (self::$tone++ % 4);

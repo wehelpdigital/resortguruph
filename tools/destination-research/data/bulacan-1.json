@@ -37,6 +37,14 @@
         "desc": "A roadside view deck on the road from Norzagaray, just past the Welcome to Angat arch, overlooking the Angat River and the Sierra Madre. Cyclists and riders use it as a rest stop, and a cafe with an open-air deck sits right before it on Pugpog Road.",
         "tip": "Come early in the morning for cooler air and clearer mountain views, and carry water if you are cycling up from San Jose del Monte or Norzagaray.",
         "photo_query": "Angat River view deck Bulacan"
+      },
+      {
+        "name": "Angat River",
+        "type": "river",
+        "desc": "The Angat River flows down from the Sierra Madre and winds through Angat's hilly countryside on its way to Manila Bay. The town is known for swimming in its river, and families still go down to the running water at Sta. Lucia on holidays such as Good Friday.",
+        "tip": "Swim only in the dry months when the water is low, ask locals which stretch is safe, and stay out of the river after heavy rain.",
+        "photo_query": "Angat River Angat Bulacan",
+        "commons_category": "Angat River (Angat, Bulacan section)"
       }
     ],
     "foods": [
@@ -112,7 +120,10 @@
       "https://www.topgear.com.ph/features/lifestyle/coffee-run-pugpog-bikers-highlands-cafe-a4682-20240123",
       "https://www.tatlerasia.com/dining/journeys/jessie-sincioco-guide-to-bulacan",
       "https://business.inquirer.net/?p=346886",
-      "https://en.wikipedia.org/wiki/Angat_Dam"
+      "https://en.wikipedia.org/wiki/Angat_Dam",
+      "https://en.wikivoyage.org/wiki/Bulacan",
+      "https://en.wikipedia.org/wiki/Angat_River",
+      "https://tribune.net.ph/2026/04/03/sta-lucia-river-swimmers"
     ]
   },
   {
@@ -1406,7 +1417,7 @@
     "psgc": "031412000",
     "town": "Meycauayan",
     "province": "Bulacan",
-    "thin": true,
+    "thin": false,
     "lede": "On the border with Valenzuela, Meycauayan is an old Franciscan town turned city, known as the fine jewelry center of the Philippines and for its leather goods. Its main sight is the Saint Francis of Assisi Church, a parish founded in 1578, whose bell tower is joined to the church by an arched bridge.",
     "summary": [
       "The Saint Francis of Assisi Parish Church is the largest parish in Bulacan, and its parish museum keeps a tabernacle saved from the 1949 fire.",
@@ -1447,6 +1458,14 @@
         "desc": "Jewelry making is the city's signature industry, carried out mostly in small, hands-on workshops that turn out gold and silver pieces; the Meycauayan Jewelry Industry Association has its training center in Malhacan. Leather goods such as shoes and bags are another local specialty.",
         "tip": "Buy from established shops that issue receipts, and ask about the karat and weight of gold before paying.",
         "photo_query": "Meycauayan jewelry Bulacan"
+      },
+      {
+        "name": "Meycauayan Public Market",
+        "type": "market",
+        "desc": "The city's wet and dry public market, also called the People's Market, where residents buy fish, meat and produce alongside dry goods. The old market center made Meycauayan a busy trading town until a fire razed it and several businesses in 1949.",
+        "tip": "Go early in the morning when the wet section has the freshest fish, and keep your bag in front of you in the crowded aisles.",
+        "photo_query": "Meycauayan Public Market Bulacan",
+        "commons_category": "Meycauayan Market Wet and Dry"
       }
     ],
     "foods": [

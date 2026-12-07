@@ -58,7 +58,7 @@ class TravelEssentialsController extends Controller
     {
         $d = $this->data();
         $crumbs = [['Home', url('/')], ['Travel essentials', null]];
-        $jsonld = $this->jsonld($crumbs, $d['hub']['title'], $d['hub']['meta_description'], route('travel.index'), $d['updated'], []);
+        $jsonld = $this->jsonld($crumbs, $d['hub']['title'], $d['hub']['meta_description'], route('travel.index'), $d['updated'], [], $d['hub']['hero'] ?? null);
         $reads = $this->reads($d['hub']['reads'] ?? []);
         return view('travel.index', ['d' => $d, 'guides' => $d['guides'], 'crumbs' => $crumbs, 'jsonld' => $jsonld, 'reads' => $reads]);
     }
@@ -69,7 +69,7 @@ class TravelEssentialsController extends Controller
         abort_unless(isset($d['guides'][$guide]), 404);
         $g = $d['guides'][$guide] + ['slug' => $guide];
         $crumbs = [['Home', url('/')], ['Travel essentials', route('travel.index')], [$g['nav'], null]];
-        $jsonld = $this->jsonld($crumbs, $g['title'], $g['meta_description'], route('travel.show', $guide), $g['checked'] ?? $d['updated'], $g['faq'] ?? []);
+        $jsonld = $this->jsonld($crumbs, $g['title'], $g['meta_description'], route('travel.show', $guide), $g['checked'] ?? $d['updated'], $g['faq'] ?? [], $g['hero'] ?? null);
         $others = array_filter($d['guides'], fn ($k) => $k !== $guide, ARRAY_FILTER_USE_KEY);
         $reads = $this->reads($g['reads'] ?? []);
         return view('travel.show', ['d' => $d, 'g' => $g, 'others' => $others, 'crumbs' => $crumbs, 'jsonld' => $jsonld, 'reads' => $reads]);
@@ -83,14 +83,19 @@ class TravelEssentialsController extends Controller
         return collect($slugs)->map(fn ($s) => $posts[$s] ?? null)->filter()->values();
     }
 
-    private function jsonld(array $crumbs, string $title, string $desc, string $url, string $date, array $faq): string
+    private function jsonld(array $crumbs, string $title, string $desc, string $url, string $date, array $faq, ?string $image = null): string
     {
         $items = [];
         foreach ($crumbs as $i => [$label, $u]) $items[] = ['@type' => 'ListItem', 'position' => $i + 1, 'name' => $label, 'item' => $u ?: $url];
+        // the site name from settings (config('app.name') still holds the old brand)
+        $org = ['@type' => 'Organization', 'name' => \App\Models\RgSetting::get('site_name', 'Tourist Guide Ph'), 'url' => url('/'), 'logo' => ['@type' => 'ImageObject', 'url' => url('/images/brand/icon-512.png')]];
+        $article = ['@type' => 'Article', 'headline' => $title, 'description' => $desc, 'url' => $url, 'mainEntityOfPage' => ['@type' => 'WebPage', '@id' => $url],
+            'inLanguage' => 'en-PH', 'datePublished' => $date, 'dateModified' => $date, 'author' => $org, 'publisher' => $org];
+        // the guide's hero photo with its credit (creator, licence, Commons page) when the media library knows it
+        if ($image) $article['image'] = app(\App\Services\SchemaGenerator::class)->image($image);
         $graph = [
             ['@type' => 'BreadcrumbList', 'itemListElement' => $items],
-            ['@type' => 'Article', 'headline' => $title, 'description' => $desc, 'url' => $url, 'inLanguage' => 'en-PH',
-                'dateModified' => $date, 'publisher' => ['@type' => 'Organization', 'name' => config('app.name'), 'url' => url('/')]],
+            array_filter($article),
         ];
         if ($faq) {
             $graph[] = ['@type' => 'FAQPage', 'mainEntity' => array_map(fn ($f) => ['@type' => 'Question', 'name' => $f['q'],

@@ -2,6 +2,7 @@
 
 @section('title') {{ $post->meta_title ?: $post->title }} @endsection
 @section('meta_description') {{ $post->meta_description ?: $post->excerpt }} @endsection
+@section('canonical') {{ route('blog.show', $post->slug) }} @endsection
 @section('jsonld') {!! $jsonld ?? '' !!} @endsection
 @if($post->cover_path)
     @section('og_image'){{ asset('storage/' . ltrim($post->cover_path, '/')) }}@endsection
@@ -25,7 +26,7 @@
     'slides' => $post->cover_path ? [(function () use ($post) {
         $src = '/storage/' . ltrim($post->cover_path, '/');
         $meta = \App\Support\GuideHtml::mediaMeta($src);
-        return ['src' => $src, 'caption' => (string) ($meta['credit'] ?? ''), 'credit_url' => (string) ($meta['source_url'] ?? '')];
+        return ['src' => $src, 'alt' => \App\Support\Img::altFor($src) ?: $post->title, 'caption' => (string) ($meta['credit'] ?? ''), 'credit_url' => (string) ($meta['source_url'] ?? '')];
     })()] : [],
     'size' => 'md',
     'crumbs' => [['Home', url('/')], ['Blog', route('blog.index')], [\Illuminate\Support\Str::limit($post->title, 48), null]],
@@ -50,12 +51,24 @@
             @include('partials.summary-blocks', ['tldr' => $post->tldr, 'wwww' => $post->wwww_json])
 
             <div class="prose prose-lg prose-slate max-w-none rg-blog-prose">
+                {{-- ads: one after the intro, one in the middle of long posts (App\Support\Ads::weave) --}}
                 @if($hasBlocks)
-                    {!! \App\Support\PageKit::balance($renderedBlocks) !!}
+                    {!! \App\Support\Ads::weave(\App\Support\PageKit::balance($renderedBlocks), 'blog-body', ['first' => 200, 'minBlocks' => 1, 'gap' => 2400, 'max' => 2, 'tail' => 1500, 'tailShare' => 0.3]) !!}
                 @else
-                    {!! \App\Support\PageKit::balance(\App\Support\BlogHtml::transform($post->content_html, $post->cover_path ? '/storage/' . ltrim($post->cover_path, '/') : '', collect($related ?? [])->map(fn ($r) => $r->cover_path ? '/storage/' . ltrim($r->cover_path, '/') : '')->all())) !!}
+                    {!! \App\Support\Ads::weave(\App\Support\PageKit::balance(\App\Support\BlogHtml::transform($post->content_html, $post->cover_path ? '/storage/' . ltrim($post->cover_path, '/') : '', collect($related ?? [])->map(fn ($r) => $r->cover_path ? '/storage/' . ltrim($r->cover_path, '/') : '')->all())), 'blog-body', ['first' => 200, 'minBlocks' => 1, 'gap' => 2400, 'max' => 2, 'tail' => 1500, 'tailShare' => 0.3]) !!}
                 @endif
             </div>
+            {{-- ads: one at the end of posts with some length (wide screens show the sidebar's half-page there instead) --}}
+            @if($wordCount >= 350)
+                @include('partials.ad-slot', ['format' => 'responsive', 'slot' => 'blog-end', 'ad_class' => 'mt-12 rg-ad--norail'])
+            @endif
+
+            {{-- town and province guides of the places the post is about (App\Support\GuideLinks) --}}
+            @include('partials.guide-links', [
+                'guides' => \App\Support\GuideLinks::forText((string) $post->title, (string) $post->tags, (string) $post->excerpt),
+                'heading' => 'Guides to the places in this story',
+                'intro' => 'Tourist spots, local food and how to get there, town by town.',
+            ])
 
             @if($tags)
                 <div class="mt-10 flex flex-wrap gap-2" data-pk-notoc>
@@ -72,7 +85,7 @@
             {{-- Author byline (rg_author_id persona), hidden when not set. --}}
             @if(!empty($author))
                 <section class="mt-10 pk-card pk-card--sand sm:p-6 flex items-start gap-4" data-pk-notoc>
-                    <img src="{{ $author->avatarUrl() }}" alt="{{ $author->name }}" class="w-16 h-16 rounded-2xl ring-4 ring-white bg-white object-cover shrink-0">
+                    <img{!! \App\Support\Img::attrs($author->avatarUrl(), ['sizes' => '64px', 'w' => 64, 'h' => 64]) !!} alt="{{ $author->name }}" class="w-16 h-16 rounded-2xl ring-4 ring-white bg-white object-cover shrink-0">
                     <div class="flex-1 min-w-0 text-sm">
                         <p class="text-[.7rem] font-extrabold tracking-[.18em] uppercase text-coral-600">Written by</p>
                         <p class="pk-card__title text-ink-900 mt-1">{{ $author->name }}@if($author->role)<span class="font-normal text-slate-500 text-sm"> · {{ $author->role }}</span>@endif</p>
@@ -97,7 +110,7 @@
                     <div class="space-y-4">
                         @foreach($comments as $c)
                             <article class="flex gap-4 p-5 rounded-2xl bg-white border border-slate-200">
-                                <img src="{{ $c->avatarUrl() }}" alt="{{ $c->commenter_name }}" class="w-11 h-11 rounded-full bg-slate-100 ring-1 ring-slate-200 shrink-0" loading="lazy">
+                                <img{!! \App\Support\Img::attrs($c->avatarUrl(), ['sizes' => '44px', 'w' => 44, 'h' => 44]) !!} alt="{{ $c->commenter_name }}" class="w-11 h-11 rounded-full bg-slate-100 ring-1 ring-slate-200 shrink-0">
                                 <div class="flex-1 min-w-0">
                                     <div class="flex items-baseline gap-2 flex-wrap">
                                         <span class="font-semibold text-ink-900">{{ $c->commenter_name }}</span>
@@ -179,7 +192,7 @@
                 <a href="{{ route('blog.show', $r->slug) }}" class="group block">
                     <span class="block aspect-[16/10] rounded-[1.25rem] overflow-hidden bg-slate-200">
                         @if($r->cover_path)
-                            <img src="{{ asset('storage/' . $r->cover_path) }}" alt="{{ $r->title }}" loading="lazy" class="w-full h-full object-cover transition duration-700 group-hover:scale-105">
+                            <img{!! \App\Support\Img::attrs('/storage/' . ltrim($r->cover_path, '/'), ['sizes' => 'third']) !!} alt="{{ $r->title }}" class="w-full h-full object-cover transition duration-700 group-hover:scale-105">
                         @endif
                     </span>
                     @if($r->published_at)<span class="block mt-4 text-xs font-semibold text-slate-500">{{ \Carbon\Carbon::parse($r->published_at)->format('M j, Y') }}</span>@endif

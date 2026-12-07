@@ -36,4 +36,15 @@ class RgRestaurant extends Model
     {
         return $this->hasMany(RgRestaurantListing::class, 'restaurant_id');
     }
+
+    /** Real restaurants only: the seeded samples (@example.test e-mails) stay off the public site (App\Support\DemoBusinesses). */
+    public function scopeReal($query)
+    {
+        return \App\Support\DemoBusinesses::whereRealEmail($query, $this->getTable() . '.email');
+    }
+
+    public function isDemo(): bool
+    {
+        return \App\Support\DemoBusinesses::isDemoEmail($this->email);
+    }
 }

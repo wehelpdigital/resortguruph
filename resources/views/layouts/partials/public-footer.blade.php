@@ -160,10 +160,9 @@
                                     </h6>
                                     <svg class="w-3 h-3 text-slate-500 shrink-0 transition-transform group-open/cl:rotate-180" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5"/></svg>
                                 </summary>
-                                <ul class="list-none columns-2 sm:columns-3 lg:columns-4 gap-x-6 pt-1 pb-3 text-[11px] leading-relaxed">
-                                    @foreach($kws as $k)
-                                        <li class="break-inside-avoid"><a href="{{ url($k->slug) }}" class="block text-slate-400 capitalize">{{ $k->phrase }}</a></li>
-                                    @endforeach
+                                {{-- ~800 links on every page: no per-link classes and root-relative URLs keep the HTML small (styles in .rg-kw below) --}}
+                                <ul class="rg-kw list-none columns-2 sm:columns-3 lg:columns-4 gap-x-6 pt-1 pb-3 text-[11px] leading-relaxed">
+                                    @foreach($kws as $k)<li><a href="/{{ $k->slug }}">{{ $k->phrase }}</a></li>@endforeach
                                 </ul>
                             </details>
                         @endforeach
@@ -202,6 +201,8 @@
       footer details.rg-details > summary + * { overflow: hidden; will-change: height; transition: height .3s cubic-bezier(.4, 0, .2, 1); }
       @media (prefers-reduced-motion: reduce) { footer details.rg-details > summary + * { transition: none; } }
       footer details.rg-region[open] { grid-column: 1 / -1; }
+      .rg-kw > li { break-inside: avoid; }
+      .rg-kw a { display: block; color: #94a3b8; text-transform: capitalize; }
     </style>
     <script>
     (function () {

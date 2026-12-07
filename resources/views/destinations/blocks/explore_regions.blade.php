@@ -11,7 +11,7 @@
             <a href="{{ route('destinations.cluster', $o['slug']) }}" class="group flex items-start gap-4 rounded-2xl border border-slate-200 bg-white p-5 transition hover:border-brand-300 hover:shadow-md">
                 <span class="rg-fadetile relative h-14 w-14 flex-none overflow-hidden rounded-full bg-slate-200 ring-1 ring-slate-900/5">
                     @forelse($imgs as $i => $u)
-                        <div class="rg-fadecard absolute inset-0{{ $i === 0 ? ' is-on' : '' }}"><img src="{{ $u }}" alt="{{ $o['name'] }}" loading="lazy" class="absolute inset-0 h-full w-full object-cover"></div>
+                        <div class="rg-fadecard absolute inset-0{{ $i === 0 ? ' is-on' : '' }}"><img{!! \App\Support\Img::attrs($u, ['sizes' => 'third']) !!} alt="{{ $o['name'] }}" class="absolute inset-0 h-full w-full object-cover"></div>
                     @empty
                         <span class="absolute inset-0 flex items-center justify-center text-lg font-extrabold text-slate-500">{{ mb_substr($o['name'], 0, 1) }}</span>
                     @endforelse

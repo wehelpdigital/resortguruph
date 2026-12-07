@@ -76,7 +76,7 @@ class ActivitiesController extends Controller
      * no em-dashes, no banned AI vocab, no peso prices, RJ Dexplorer
      * DIY-traveler voice.
      */
-    private function categories(): array
+    public function categories(): array
     {
         // Optional override data from the research seeder. If
         // descriptions have been researched and applied to the JSON

@@ -4,8 +4,31 @@
      Data: DestinationsController@cluster + App\Services\DestinationShowcase::region().
      rg_settings.destinations_layout = blocks switches back to the block-builder template. --}}
 
-@section('title') {{ $meta['name'] }} Travel Guide: Where to Stay, Tourist Spots and When to Go | Tourist Guide Ph @endsection
-@section('meta_description') {{ $meta['meta_description'] }} @endsection
+@php
+    // title and description for the travel guide this page is (the cluster's own meta_description is
+    // about resorts, written for the old block page): the first title of 50 to 60 characters, and a
+    // description built from the region's curated facts (DestinationShowcase::FACTS 'known')
+    $rxTitles = collect([
+        $meta['name'] . ' Travel Guide: Tourist Spots and Where to Stay',
+        $meta['name'] . ' Travel Guide: Tourist Spots, Where to Stay, When to Go',
+        $meta['name'] . ' Travel Guide: Tourist Spots and Stays',
+        $meta['name'] . ': Tourist Spots and Where to Stay',
+    ]);
+    $rxTitle = $rxTitles->first(fn ($t) => mb_strlen($t) >= 50 && mb_strlen($t) <= 60)
+        ?? $rxTitles->filter(fn ($t) => mb_strlen($t) <= 60)->sortByDesc(fn ($t) => mb_strlen($t))->first() ?? $rxTitles->first();
+    $rxKnown = array_map(fn ($k) => preg_match('~^(Surf|Heritage|White|Island|Hot|Sea|Food|Private|Durian|Quiet|Cool|Beach|Old|Hidden|Shipwreck|Waterfalls|Museums|Bulalo|Coffee|Sisig|Giant|Pancit|Buko|Pastillas|Lechon|Sand|Seven|Whale|Beach)\b~', $k) ? lcfirst($k) : $k, $data['facts']['known'] ?? []);
+    $rxDesc = $meta['meta_description'];
+    for ($n = count($rxKnown); $n >= 2; $n--) {
+        $list = array_slice($rxKnown, 0, $n);
+        $last = array_pop($list);
+        foreach ([', with where to stay, the best months and how to get there.', ', plus where to stay and when to go.'] as $tail) {
+            $cand = $meta['name'] . ' travel guide: ' . implode(', ', $list) . ' and ' . $last . $tail;
+            if (mb_strlen($cand) >= 120 && mb_strlen($cand) <= 156) { $rxDesc = $cand; break 2; }
+        }
+    }
+@endphp
+@section('title') {{ $rxTitle }} @endsection
+@section('meta_description') {{ $rxDesc }} @endsection
 @section('canonical') {{ route('destinations.cluster', $cluster) }} @endsection
 @section('og_image'){{ url($data['hero'][0] ?? '/images/hero-palawan-1600.webp') }}@endsection
 
@@ -82,10 +105,10 @@
 
 @section('content')
 @include('partials.page-hero', [
-    'slides' => array_map(fn ($u) => ['src' => $u], $data['hero']),
+    'slides' => array_map(fn ($u) => ['src' => $u, 'alt' => \App\Support\Img::altFor($u) ?: $name . ', Philippines'], $data['hero']),
     'crumbs' => [['Home', url('/')], ['Destinations', route('destinations.index')], [$name, null]],
     'kicker' => 'Region guide',
-    'title' => $name,
+    'title' => $name . ' Travel Guide',
     'lede' => $meta['tagline'] ?? '',
     'chips' => [
         ['icon' => 'book', 'text' => count($guides) . ' place' . (count($guides) === 1 ? '' : 's') . ' to stay'],
@@ -132,7 +155,7 @@
         <div class="rx-stays">
             @foreach(array_slice($guides, 0, 9) as $i => $g)
                 <a href="{{ $g['url'] }}" class="rx-stay group {{ $i < 2 && count($guides) > 4 ? 'rx-stay--big' : '' }}">
-                    <span class="rx-stay__img {{ $g['image'] ? '' : 'gh-ph gh-ph--' . ($i % 4) }}">@if($g['image'])<img src="{{ $g['image'] }}" alt="{{ $g['label'] }}" loading="lazy">@endif</span>
+                    <span class="rx-stay__img {{ $g['image'] ? '' : 'gh-ph gh-ph--' . ($i % 4) }}">@if($g['image'])<img{!! \App\Support\Img::attrs($g['image'], ['sizes' => $i < 2 && count($guides) > 4 ? 'half' : 'third']) !!} alt="{{ $g['label'] }}">@endif</span>
                     <span class="rx-stay__body">
                         @if($g['popular'])<span class="rx-stay__tag">Popular</span>@endif
                         <span class="rx-stay__name">{{ $g['label'] }}</span>
@@ -152,6 +175,8 @@
             </details>
         @endif
     </div>
+    {{-- ad: after where to stay --}}
+    @include('partials.ad-slot', ['format' => 'leaderboard', 'slot' => 'region-stay', 'ad_band' => true, 'ad_class' => 'mt-12 md:mt-16'])
 </section>
 
 {{-- ============ ABOUT ============ --}}
@@ -170,9 +195,9 @@
         @php $collage = $data['collage'] ?? []; @endphp
         @if(count($collage) >= 2)
             <div class="relative h-[22rem] sm:h-[28rem]">
-                <img src="{{ $collage[0] }}" alt="" loading="lazy" class="rx-collage rx-collage--a">
-                <img src="{{ $collage[1] }}" alt="" loading="lazy" class="rx-collage rx-collage--b">
-                @isset($collage[2])<img src="{{ $collage[2] }}" alt="" loading="lazy" class="rx-collage rx-collage--c">@endisset
+                <img{!! \App\Support\Img::attrs($collage[0], ['sizes' => '(min-width: 1024px) 400px, 68vw']) !!} alt="{{ \App\Support\Img::altFor($collage[0]) }}" class="rx-collage rx-collage--a">
+                <img{!! \App\Support\Img::attrs($collage[1], ['sizes' => '(min-width: 1024px) 260px, 42vw']) !!} alt="{{ \App\Support\Img::altFor($collage[1]) }}" class="rx-collage rx-collage--b">
+                @isset($collage[2])<img{!! \App\Support\Img::attrs($collage[2], ['sizes' => '(min-width: 1024px) 280px, 46vw']) !!} alt="{{ \App\Support\Img::altFor($collage[2]) }}" class="rx-collage rx-collage--c">@endisset
                 @if($f)
                     <div class="rx-float">
                         <p class="text-[.68rem] font-extrabold uppercase tracking-[.16em] text-coral-600">Best time to go</p>
@@ -197,7 +222,7 @@
         <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5" data-rx-spots>
             @foreach($spots as $i => $sp)
                 <article class="rx-spot" @if($i >= 9) hidden data-rx-extra @endif>
-                    <span class="rx-spot__img"><img src="{{ $sp['image'] }}" alt="{{ $sp['name'] }}" loading="lazy"></span>
+                    <span class="rx-spot__img"><img{!! \App\Support\Img::attrs($sp['image'], ['sizes' => 'third']) !!} alt="{{ \App\Support\GuideHtml::placeAlt($sp['name'], (string) ($sp['location'] ?? '')) }}"></span>
                     <div class="rx-spot__body">
                         <h3 class="font-display font-extrabold text-lg text-ink-900 leading-snug">{{ $sp['name'] }}</h3>
                         @if($sp['location'])<p class="mt-1 flex items-center gap-1.5 text-sm text-slate-500"><span class="w-4 h-4 inline-flex text-coral-500">{!! $pin !!}</span>{{ $sp['location'] }}</p>@endif
@@ -211,8 +236,13 @@
             <div class="mt-8 text-center"><button type="button" class="rg-btn rg-btn--outline rg-btn--lg" data-rx-more>Show {{ count($spots) - 9 }} more spots</button></div>
         @endif
     </div>
+    {{-- ad: after the tourist spots --}}
+    @include('partials.ad-slot', ['format' => 'leaderboard', 'slot' => 'region-spots', 'ad_band' => true, 'ad_class' => 'mt-12 md:mt-16'])
 </section>
 @endif
+
+{{-- ============ SEE IT ON VIDEO (only when a video was picked for this region) ============ --}}
+@include('partials.location-video', ['video' => \App\Support\LocationVideos::forRegion($cluster), 'place' => $name, 'class' => $spots ? 'bg-sand-100' : '', 'wrap' => 'max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'])
 
 {{-- ============ FIESTAS ============ --}}
 @if($data['fiestas'])
@@ -230,7 +260,7 @@
         <div class="grid gap-3 sm:gap-5 {{ $fzCount === 1 ? 'max-w-3xl' : ($fzCount === 2 ? 'sm:grid-cols-2 max-w-4xl' : 'grid-cols-2 lg:grid-cols-4') }}">
             @foreach(array_slice($data['fiestas'], 0, 4) as $fz)
                 <a href="{{ $fz['url'] }}" class="group rounded-[1.25rem] overflow-hidden bg-white/5 border border-white/10 hover:bg-white/10 transition {{ $fzCount === 1 ? 'grid sm:grid-cols-2' : 'block' }}">
-                    <span class="block {{ $fzCount === 1 ? 'aspect-[4/3] sm:aspect-auto sm:h-full' : 'aspect-[4/3]' }} overflow-hidden"><img src="{{ $fz['image'] }}" alt="{{ $fz['name'] }}" loading="lazy" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></span>
+                    <span class="block {{ $fzCount === 1 ? 'aspect-[4/3] sm:aspect-auto sm:h-full' : 'aspect-[4/3]' }} overflow-hidden"><img{!! \App\Support\Img::attrs($fz['image'], ['sizes' => $fzCount === 1 ? 'half' : 'quarter']) !!} alt="{{ $fz['place'] ? $fz['name'] . ', ' . $fz['place'] : $fz['name'] }}" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></span>
                     <span class="block {{ $fzCount === 1 ? 'p-6 sm:p-8 self-center' : 'p-4' }}">
                         <span class="block text-[.7rem] font-bold uppercase tracking-wider text-sun-300">{{ \Illuminate\Support\Str::limit($fz['when'], 40) }}</span>
                         <span class="block mt-1 font-display font-extrabold leading-snug">{{ $fz['name'] }}</span>
@@ -257,7 +287,7 @@
                     <span class="flex gap-0.5 text-sun-400">@for($i = 0; $i < $rv['rating']; $i++)<span class="w-4 h-4 inline-flex">{!! $star !!}</span>@endfor</span>
                     <blockquote class="mt-3 text-ink-900 leading-relaxed flex-1">"{{ $rv['text'] }}"</blockquote>
                     <figcaption class="mt-5 flex items-center gap-3">
-                        <img src="{{ $rv['avatar'] }}" alt="" class="w-10 h-10 rounded-full object-cover bg-slate-100" loading="lazy">
+                        <img{!! \App\Support\Img::attrs($rv['avatar'], ['sizes' => '40px']) !!} alt="" class="w-10 h-10 rounded-full object-cover bg-slate-100">
                         <span class="min-w-0">
                             <span class="block font-semibold text-ink-900 text-sm">{{ $rv['name'] }}@if($rv['from'])<span class="font-normal text-slate-500">, {{ $rv['from'] }}</span>@endif</span>
                             <a href="{{ $rv['url'] }}" class="block text-xs text-brand-700 hover:underline truncate">{{ $rv['about'] }}</a>
@@ -284,7 +314,7 @@
         <div class="rx-rail no-scrollbar">
             @foreach($data['others'] as $o)
                 <a href="{{ $o['url'] }}" class="rx-other group">
-                    @if($o['image'])<img src="{{ $o['image'] }}" alt="{{ $o['name'] }}" loading="lazy">@else<span class="absolute inset-0 gh-ph gh-ph--{{ $loop->index % 4 }}"></span>@endif
+                    @if($o['image'])<img{!! \App\Support\Img::attrs($o['image'], ['sizes' => '(min-width: 640px) 300px, 70vw']) !!} alt="{{ $o['name'] }}, Philippines">@else<span class="absolute inset-0 gh-ph gh-ph--{{ $loop->index % 4 }}"></span>@endif
                     <span class="rx-other__shade"></span>
                     <span class="rx-other__body">
                         <span class="block font-display font-extrabold text-xl leading-tight">{{ $o['name'] }}</span>

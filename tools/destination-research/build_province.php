@@ -46,7 +46,7 @@ $e = fn ($s) => htmlspecialchars((string) $s, ENT_QUOTES, 'UTF-8');
 $enc = fn ($a) => json_encode($a, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
 $maps = fn (string $q) => 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode($q . ', Philippines');
 $photo = function (string $name, string $town, string $prov) {
-    foreach ([[$name, $town], [$name, $prov], [$name, '']] as [$n, $pl]) {
+    foreach ([[$name, $town], [$name, $prov]] as [$n, $pl]) { // not by name alone: many towns share a spot name
         $src = GuideHtml::subjectPhoto('place', $n, $pl);
         if ($src !== '' && GuideHtml::usable($src)) return $src;
     }
@@ -176,8 +176,11 @@ foreach (array_keys($wanted) as $prov) {
     $add('reviews_band', ['heading' => 'What travelers are saying']);
 
     $h1 = 'Tourist Spots in ' . $prov;
-    $metaTitle = mb_strlen($h1 . ': Where to Go and What to Eat') <= 60 ? $h1 . ': Where to Go and What to Eat' : $h1 . ': Things to Do';
-    $metaDesc = $clip('Where to go in ' . $prov . ': ' . implode(', ', array_slice(array_column($spots, 'name'), 0, 3)) . ', plus a guide to every town, local food and festivals.', 156);
+    // the first title of 50 to 60 characters, else the longest that fits 60 (same rule as tools/content-audit/fiesta_meta.php)
+    $tCands = [$h1 . ': Where to Go and What to Eat', $h1 . ': Things to Do and Local Food', $h1 . ': Things to Do and Eat', $h1 . ': Things to Do', $h1];
+    $metaTitle = collect($tCands)->first(fn ($c) => mb_strlen($c) >= 50 && mb_strlen($c) <= 60)
+        ?? collect($tCands)->filter(fn ($c) => mb_strlen($c) <= 60)->sortByDesc(fn ($c) => mb_strlen($c))->first() ?? $h1;
+    $metaDesc = $clip('Tourist spots in ' . $prov . ': ' . implode(', ', array_slice(array_column($spots, 'name'), 0, 3)) . ', plus a guide to every town, local food and festivals.', 156);
     $report[] = "$prov -> /$slug (" . count($spots) . ' spots, ' . count($townPages) . ' town guides, ' . count($blocks) . ' blocks)';
     if (!$apply) continue;
     DB::transaction(function () use ($existing, $slug, $prov, $cl, $h1, $metaTitle, $metaDesc, $ov, $faq, $blocks, $enc, $aname, $fitSubtitle) {

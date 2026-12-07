@@ -29,7 +29,7 @@ class CulturesController extends Controller
         return view('cultures.index', ['categories' => $cats]);
     }
 
-    private function categories(): array
+    public function categories(): array
     {
         $researchPath = database_path('data/cultures_research.json');
         $research = is_file($researchPath)
@@ -149,7 +149,7 @@ class CulturesController extends Controller
                     ['slug' => 'tagakaulo', 'name' => 'Tagakaulo', 'where' => 'Davao del Sur & Sarangani', 'note' => 'Mountain people of the Mt Apo southeast slopes. Closely related to the Blaan.'],
                     ['slug' => 'blaan', 'name' => "Blaan (B'laan)", 'where' => 'South Cotabato & Sarangani', 'note' => 'Tribal people of the Davao-Sarangani-Cotabato triangle. Famous for the Mabal Tabih ikat-dyed abaca weave.'],
                     ['slug' => 'tboli', 'name' => "T'boli", 'where' => 'South Cotabato', 'note' => 'Lake Sebu dreamweavers. Famous for the T\'nalak abaca cloth woven from dream-given patterns and brass kuglung instruments.'],
-                    ['slug' => 'tiruray', 'name' => 'Tiruray (Teduray)', 'where' => 'Maguindanao', 'note' => 'Also Teduray. Cotabato highlanders south of Cotabato City. Speakers of the Tiruray language.'],
+                    ['slug' => 'tiruray', 'name' => 'Teduray', 'where' => 'Maguindanao', 'note' => 'The Teduray, once called Tiruray, a name they find offensive. Highlanders south of Cotabato City who speak the Teduray language.'],
                     ['slug' => 'banwaon', 'name' => 'Banwaon', 'where' => 'Agusan del Sur', 'note' => 'Smaller Manobo subgroup along the Manobo-Higaonon language frontier. Mountain farmers around La Paz, Agusan.'],
                     ['slug' => 'mamanwa', 'name' => 'Mamanwa', 'where' => 'Surigao & Agusan', 'note' => 'Negrito group of northeastern Mindanao. Closely related to the Aeta and Ati linguistically and physically.'],
                     ['slug' => 'sangil', 'name' => 'Sangil', 'where' => 'Sarangani & Davao', 'note' => 'Coastal group of southeastern Mindanao, related to the Sangir Islanders of Indonesia.'],
@@ -172,7 +172,6 @@ class CulturesController extends Controller
                     ['slug' => 'iranun', 'name' => 'Iranun (Ilanun)', 'where' => 'Lanao & Maguindanao', 'note' => 'Also Ilanun. Smaller Moro group between the Maranao and Maguindanaon. Speakers of Iranun, closely related to both.'],
                     ['slug' => 'kalibugan', 'name' => 'Kalibugan (Kolibugan)', 'where' => 'Zamboanga Peninsula', 'note' => 'Also Kolibugan. Subgroup of the Subanen who converted to Islam. Distinct from the mainstream Subanen Lumad.'],
                     ['slug' => 'jama-mapun', 'name' => 'Jama Mapun', 'where' => 'Mapun, Tawi-Tawi', 'note' => 'Smallest Tawi-Tawi Moro group, on Mapun island (formerly Cagayan de Sulu). Speakers of Pullun Mapun.'],
-                    ['slug' => 'sangir', 'name' => 'Sangir', 'where' => 'Sarangani islands', 'note' => 'Coastal group with Indonesian Sangihe roots. Speakers of Sangirese. Concentrated in Balut and Sarangani islands.'],
                 ],
             ],
         ];

@@ -14,7 +14,8 @@ class PartnerDirectoryController extends Controller
      */
     public function index()
     {
-        $partners = RgPartner::published()->inRandomOrder()->get();
+        // real partners only: the seeded samples (no owner, made-up ratings) stay off the public site
+        $partners = RgPartner::published()->real()->inRandomOrder()->get();
 
         $typeMeta = RgPartner::typeMeta();
         $typeCounts = $partners->groupBy('type')->map->count();

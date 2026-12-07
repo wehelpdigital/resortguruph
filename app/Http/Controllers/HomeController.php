@@ -30,7 +30,7 @@ class HomeController extends Controller
             ->limit(12)
             ->get();
 
-        $featuredResorts = RgResort::where('status', 'published')
+        $featuredResorts = RgResort::where('status', 'published')->real()
             ->orderByDesc('updated_at')
             ->limit(6)
             ->get();
@@ -42,7 +42,7 @@ class HomeController extends Controller
 
         $stats = [
             'pages' => RgSeoPage::where('is_published', true)->count(),
-            'resorts' => RgResort::where('status', 'published')->count(),
+            'resorts' => RgResort::where('status', 'published')->real()->count(),
         ];
 
         $clusterMeta = DestinationsController::clusterMetadata();
@@ -51,7 +51,7 @@ class HomeController extends Controller
         // Pulled from the CURRENT published tourist-spot media in each cluster,
         // so the imagery reflects whatever photos the region's pages currently
         // use and refreshes as content changes (cached 10 min).
-        $regionImgs = \Illuminate\Support\Facades\Cache::remember('home_region_imgs_v1', 600, function () {
+        $regionImgs = \Illuminate\Support\Facades\Cache::remember('home_region_imgs_v2', 600, function () {
             $map = [];
             if (\Illuminate\Support\Facades\Schema::hasTable('rg_tourist_spots')) {
                 $spots = \App\Models\RgTouristSpot::query()
@@ -110,6 +110,7 @@ class HomeController extends Controller
                 $rows = \DB::table('rg_restaurant_listings')
                     ->join('rg_restaurants', 'rg_restaurant_listings.restaurant_id', '=', 'rg_restaurants.id')
                     ->where('rg_restaurants.status', 'published')
+                    ->where(fn ($q) => \App\Support\DemoBusinesses::whereRealEmail($q, 'rg_restaurants.email'))
                     ->whereNotNull('rg_restaurants.hero_path')
                     ->select('rg_restaurant_listings.keyword_id', 'rg_restaurants.hero_path')
                     ->get();

@@ -7,6 +7,9 @@
 
 @section('title', $page->meta_title ?: ($page->title ?? 'Tourist Guide Ph'))
 @section('meta_description', $page->meta_description ?? '')
+@section('jsonld')
+<script type="application/ld+json">{!! json_encode(["\x40context" => 'https://schema.org', '@type' => 'BreadcrumbList', 'itemListElement' => [['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')], ['@type' => 'ListItem', 'position' => 2, 'name' => trim(\Illuminate\Support\Str::before($page->title ?? '', ':')) ?: 'Guide', 'item' => request()->url()]]], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}</script>
+@endsection
 
 @if(!empty($liveEdit))
     @push('head')
@@ -27,6 +30,7 @@
 @php $pullHero = \App\Support\PageKit::leadsWithDarkHero($renderedBlocks ?? ''); @endphp
 @if($pullHero) @section('header_overlay', '1') @endif
 <article class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 hub-{{ $page->slug }} {{ $pullHero ? 'pk-pull' : '' }}">
-    {!! $renderedBlocks !!}
+    {{-- ads: a unit after every second category grid (before the divider that follows it) --}}
+    {!! \App\Support\Ads::before($renderedBlocks, '~<div class="(?:rg-hubdiv|rg-zz)"~', [2, 4, 6], 'hub-rows', 'leaderboard', 'my-4') !!}
 </article>
 @endsection

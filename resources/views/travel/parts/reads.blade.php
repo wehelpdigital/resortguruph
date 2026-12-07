@@ -5,7 +5,7 @@
     <div class="te-cards mt-8">
         @foreach($reads as $r)
             <a href="{{ route('blog.show', $r->slug) }}" class="te-card group">
-                <span class="te-card__img">@if($r->cover_path)<img src="{{ '/storage/' . ltrim($r->cover_path, '/') }}" alt="" loading="lazy">@endif</span>
+                <span class="te-card__img">@if($r->cover_path)<img{!! \App\Support\Img::attrs('/storage/' . ltrim($r->cover_path, '/'), ['sizes' => 'third']) !!} alt="{{ \App\Support\Img::altFor('/storage/' . ltrim($r->cover_path, '/')) ?: $r->title }}">@endif</span>
                 <span class="te-card__body">
                     <span class="te-card__kicker">Travel story</span>
                     <span class="te-card__title">{{ $r->title }}</span>

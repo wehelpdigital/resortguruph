@@ -12,7 +12,7 @@
                 <a href="{{ route('blog.show', $p->slug) }}" class="flex h-full flex-col no-underline">
                     <div class="aspect-[16/10] overflow-hidden bg-gradient-to-br from-slate-100 to-slate-200">
                         @if($p->cover_path)
-                            <img src="{{ '/storage/' . ltrim($p->cover_path, '/') }}" alt="{{ $p->title }}" loading="lazy" class="h-full w-full object-cover transition duration-500 group-hover:scale-105">
+                            <img{!! \App\Support\Img::attrs('/storage/' . ltrim($p->cover_path, '/'), ['sizes' => 'third']) !!} alt="{{ $p->title }}" class="h-full w-full object-cover transition duration-500 group-hover:scale-105">
                         @else
                             <div class="flex h-full w-full items-center justify-center text-slate-300">
                                 <svg class="h-12 w-12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg>

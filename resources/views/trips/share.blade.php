@@ -39,7 +39,7 @@
                 @foreach($items as $it)
                     @php $img = ($it->image && !isset($usedImg[$it->image])) ? $it->image : null; if ($img) $usedImg[$img] = true; @endphp
                     <li class="flex gap-4 rounded-2xl border border-slate-200 bg-white p-3">
-                        @if($img)<img src="{{ $img }}" alt="{{ $it->title }}" class="w-24 h-24 md:w-32 md:h-24 rounded-xl object-cover shrink-0" loading="lazy">@endif
+                        @if($img)<img{!! \App\Support\Img::attrs($img, ['sizes' => '128px']) !!} alt="{{ $it->title }}" class="w-24 h-24 md:w-32 md:h-24 rounded-xl object-cover shrink-0">@endif
                         <div class="min-w-0">
                             @if($it->time_label)<p class="text-xs font-bold uppercase tracking-wider text-coral-600">{{ $it->time_label }}</p>@endif
                             <h3 class="font-bold text-ink-900">{{ $it->title }}</h3>

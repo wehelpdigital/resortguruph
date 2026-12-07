@@ -7,6 +7,10 @@
  * (subject_sheets.php shows them, apply_subjects.php downloads the pick with its credit).
  *
  *   php tools/destination-research/fetch_candidates.php <subjects.json> <candDir> <tag>
+ *
+ * CATEGORY_ONLY=1 browses only Commons categories (places without a checked photo): the subject's own
+ * `commons_category` when it has one (commons_leads.php), else the town's category. PREV_DIR skips
+ * photos a subject was already shown, ONLY_PAGES=<file> keeps the run to those town pages.
  */
 [$_, $sfile, $out, $tag] = $argv;
 @mkdir("$out/thumbs", 0777, true);
@@ -112,7 +116,7 @@ function commons(string $q, $ctx, bool &$ok, string $bad): array
  * ("Category:Clarin, Bohol") and its subcategories ("Category:Clarin Church"). Files are matched
  * to the subject by name words; a church subject takes the town's church subcategory.
  */
-function commonsCategory(array $s, string $prov, $ctx, bool &$ok, string $bad): array
+function commonsCategory(array $s, string $prov, $ctx, bool &$ok, string $bad, array $skip = []): array
 {
     static $cache = [];
     if (!$ok || $s['kind'] !== 'place' || trim($s['place']) === '') return [];
@@ -120,17 +124,23 @@ function commonsCategory(array $s, string $prov, $ctx, bool &$ok, string $bad): 
         if (isset($cache[$cat])) return $cache[$cat];
         $d = commonsApi(['action' => 'query', 'format' => 'json', 'list' => 'categorymembers',
             'cmtitle' => 'Category:' . $cat, 'cmlimit' => 200, 'cmtype' => 'file|subcat'], $ctx, $ok);
-        sleep((int) (getenv('COMMONS_GAP') ?: 2));
+        sleep((int) (getenv('COMMONS_GAP') ?: 6));
         return $cache[$cat] = array_column($d['query']['categorymembers'] ?? [], 'title');
     };
     $words = fn (string $t) => array_values(array_filter(preg_split('~[^a-z0-9]+~', strtolower(strtr($t, ['ñ' => 'n', 'Ñ' => 'n']))), fn ($w) => strlen($w) > 2));
     $generic = array_flip(['the', 'and', 'of', 'parish', 'church', 'saint', 'san', 'santa', 'santo', 'our', 'lady', 'national', 'shrine', 'old', 'park', 'beach', 'falls', 'island', 'spring', 'cave', 'hill', 'hills', 'view', 'deck', 'town', 'municipal', 'plaza', 'museum', 'river', 'bohol', strtolower($s['place']), strtolower($prov)]);
     $isChurch = (bool) preg_match('~church|cathedral|parish|chapel|basilica~i', $s['name']);
-    // Commons writes "Surigao del Norte", "Davao de Oro": the site's names capitalise Del/De
-    $members = $list($s['place'] . ', ' . preg_replace_callback('~ (Del|De|Y) ~', fn ($m) => strtolower($m[0]), $prov));
-    if (!$members) $members = $list($s['place']);
     $files = [];
     $subj = array_diff($words($s['name']), array_keys($generic));
+    // a subject that names its category (commons_leads.php found it): that category's files, ranked below
+    if (!empty($s['commons_category'])) {
+        $members = [];
+        foreach ($list($s['commons_category']) as $m) if (str_starts_with($m, 'File:')) $files[] = $m;
+    } else {
+        // Commons writes "Surigao del Norte", "Davao de Oro": the site's names capitalise Del/De
+        $members = $list($s['place'] . ', ' . preg_replace_callback('~ (Del|De|Y) ~', fn ($m) => strtolower($m[0]), $prov));
+        if (!$members) $members = $list($s['place']);
+    }
     foreach ($members as $m) {
         if (str_starts_with($m, 'Category:')) {
             $sw = $words(substr($m, 9));
@@ -142,11 +152,26 @@ function commonsCategory(array $s, string $prov, $ctx, bool &$ok, string $bad): 
         }
         if (count($files) >= 12) break;
     }
-    $files = array_slice(array_values(array_unique(array_filter($files, fn ($f) => preg_match('~\.(jpe?g|png|webp)$~i', $f) && !preg_match($bad, $f)))), 0, 8);
+    $files = array_values(array_unique(array_filter($files, fn ($f) => preg_match('~\.(jpe?g|png|webp)$~i', $f) && !preg_match($bad, $f) && !isset($skip[substr($f, 5)]))));
+    // A big church category lists camera-numbered street shots ("Balayan,Calaca,Batangasjf0186 02.JPG")
+    // before "Calaca Church Facade.JPG": rank by title before cutting the list. The subject's own words
+    // and its kind count for a file, a front view more; interiors, plaques and numbered names count less.
+    $kindWords = $isChurch ? '~church|cathedral|parish|basilica|simbahan|iglesia~i' : '~beach|falls|island|lake|lagoon|spring|cave|hill|mount|lighthouse|plaza|park|museum|fort|ruins|river|bay|cove|shrine|bridge|market~i';
+    $rank = function (string $f) use ($words, $subj, $kindWords) {
+        $sc = 3 * count(array_intersect($subj, $words($f)));
+        if (preg_match($kindWords, $f)) $sc += 2;
+        if (preg_match('~fa[cç]ade|exterior|front|frontage|aerial|view of~i', $f)) $sc += 2;
+        if (preg_match('~interior|inside|ceiling|altar|retablo|relief|pulpit|nave|marker|plaque|bell|choir|stations? of|statue|tomb|crypt|door|window|detail|sign~i', $f)) $sc -= 2;
+        if (preg_match('~jf\d|fvf|\bimg[ _-]?\d|\bdsc[ _-]?\d|^File:\d{3,}~i', $f)) $sc -= 1;
+        return $sc;
+    };
+    $order = array_flip($files);
+    usort($files, fn ($a, $b) => [$rank($b), $order[$a]] <=> [$rank($a), $order[$b]]);
+    $files = array_slice($files, 0, 10);
     if (!$files) return [];
     $d = commonsApi(['action' => 'query', 'format' => 'json', 'titles' => implode('|', $files),
         'prop' => 'imageinfo', 'iiprop' => 'url|size|mime|extmetadata', 'iiextmetadatafilter' => 'LicenseShortName|Artist|LicenseUrl|ImageDescription'], $ctx, $ok);
-    sleep((int) (getenv('COMMONS_GAP') ?: 2));
+    sleep((int) (getenv('COMMONS_GAP') ?: 6));
     $out = [];
     foreach ($d['query']['pages'] ?? [] as $p) {
         $i = $p['imageinfo'][0] ?? null;
@@ -188,13 +213,44 @@ if (is_file($file)) foreach (file($file) as $line) {
 if ($retry) file_put_contents($file, $keep ? implode("
 ", $keep) . "
 " : '');
+// CATEGORY_ONLY=1: a second pass over places whose search results were all turned down, browsing only
+// the town's Commons category (with the files ranked by title). PREV_DIR=<old candidate dir> skips the
+// photos a subject was already shown; ONLY_PAGES=<file of page paths> keeps the run to those town pages.
+$catOnly = getenv('CATEGORY_ONLY') === '1';
+$prev = [];
+if ($catOnly && getenv('PREV_DIR')) foreach (glob(rtrim(getenv('PREV_DIR'), '/') . '/cand-*.jsonl') as $pf) foreach (file($pf) as $line) {
+    $r = json_decode($line, true);
+    foreach ($r['candidates'] ?? [] as $x) $prev[$r['id']][$x['title']] = true;
+}
+$onlyPages = getenv('ONLY_PAGES') ? array_flip(array_map('trim', file(getenv('ONLY_PAGES'), FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES))) : null;
+if ($catOnly) {
+    require_once __DIR__ . '/../../vendor/autoload.php';
+    $app = require __DIR__ . '/../../bootstrap/app.php';
+    $app->make(Illuminate\Contracts\Console\Kernel::class)->bootstrap();
+}
 $fh = fopen($file, 'a');
 foreach ($subjects as $s) {
     if (isset($done[$s['id']])) continue;
+    if ($onlyPages !== null && !array_intersect($s['pages'] ?? [], array_keys($onlyPages))) continue;
+    if ($catOnly) {
+        if ($s['kind'] !== 'place' || App\Support\GuideHtml::subjectPhoto('place', $s['name'], $s['place']) !== '') continue;
+        $list = array_slice(commonsCategory($s, (string) ($s['province'] ?? ''), $ctx, $commonsOk, $bad, $prev[$s['id']] ?? []), 0, 4);
+        if (!$list) { fwrite(STDERR, "#{$s['id']} {$s['name']} ({$s['place']}): 0\n"); continue; }
+        foreach ($list as &$x) {
+            $tf = "$out/thumbs/" . md5($x['thumb']) . '.jpg';
+            if (!is_file($tf)) { $st = 0; $d = http($x['thumb'], $ctx, $st); if ($d !== false) file_put_contents($tf, $d); usleep(200000); }
+            $x['thumb_file'] = is_file($tf) ? $tf : '';
+        }
+        unset($x);
+        fwrite($fh, json_encode(['id' => $s['id'], 'candidates' => $list], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) . "\n");
+        fflush($fh);
+        fwrite(STDERR, "#{$s['id']} {$s['name']} ({$s['place']}): " . count($list) . " (category)\n");
+        continue;
+    }
     $f = flickr($s['query'], $ctx, $FLICKR_LIC);
     sleep(2);
     $c = commons($s['query'], $ctx, $commonsOk, $bad);
-    if ($commonsOk) sleep((int) (getenv('COMMONS_GAP') ?: 2)); // Commons refuses bursts: COMMONS_GAP=6 on retry runs
+    if ($commonsOk) sleep((int) (getenv('COMMONS_GAP') ?: 6)); // Commons allows a client without a contact address about ten requests a minute
     // FORCE_CATEGORY=1: browse the town's Commons category for every place, not only when search finds little
     if (count($c) < 2 || isset($redo[$s['id']]) || (getenv('FORCE_CATEGORY') === '1' && $s['kind'] === 'place')) $c = array_merge(commonsCategory($s, (string) ($s['province'] ?? ''), $ctx, $commonsOk, $bad), $c);
     if (count($f) + count($c) < 2 && !empty($s['alt_query']) && $s['alt_query'] !== $s['query']) {
@@ -216,7 +272,7 @@ foreach ($subjects as $s) {
             if (strcasecmp($q2, $s['query']) === 0 || strcasecmp($q2, (string) ($s['alt_query'] ?? '')) === 0) continue;
             $f = array_merge($f, flickr($q2, $ctx, $FLICKR_LIC));
             sleep(2);
-            if ($commonsOk) { $c = array_merge($c, commons($q2, $ctx, $commonsOk, $bad)); sleep((int) (getenv('COMMONS_GAP') ?: 2)); }
+            if ($commonsOk) { $c = array_merge($c, commons($q2, $ctx, $commonsOk, $bad)); sleep((int) (getenv('COMMONS_GAP') ?: 6)); }
         }
     }
     // alternate the two sources so each shows in the first cells of the review sheet

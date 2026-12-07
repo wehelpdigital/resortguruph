@@ -117,7 +117,7 @@
                 <a href="#" class="group block rounded-xl overflow-hidden bg-white border border-slate-200 hover:shadow-lg">
                     <div class="aspect-[4/3] overflow-hidden" style="background: linear-gradient(135deg, {{ $c1 }} 0%, {{ $c2 }} 100%)">
                         @if($r->hero_path)
-                            <img src="{{ asset('storage/' . $r->hero_path) }}" alt="{{ $r->name }}" loading="lazy" class="w-full h-full object-cover">
+                            <img{!! \App\Support\Img::attrs('/storage/' . ltrim($r->hero_path, '/'), ['sizes' => 'third']) !!} alt="{{ $r->name }}" class="w-full h-full object-cover">
                         @else
                             <div class="w-full h-full flex items-center justify-center text-5xl text-white/80">🍴</div>
                         @endif

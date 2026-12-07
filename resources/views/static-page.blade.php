@@ -2,6 +2,7 @@
 
 @section('title') {{ $page->meta_title ?: $page->title }} @endsection
 @section('meta_description') {{ $page->meta_description }} @endsection
+@section('canonical') {{ url()->current() }} @endsection
 
 @section('content')
 @php

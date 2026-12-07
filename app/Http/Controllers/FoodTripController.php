@@ -35,6 +35,7 @@ class FoodTripController extends Controller
 
         $featuredRestaurants = RgRestaurant::query()
             ->where('status', 'published')
+            ->real() // the seeded sample restaurants stay off the public site (App\Support\DemoBusinesses)
             ->inRandomOrder()
             ->limit(8)
             ->get();
@@ -135,6 +136,7 @@ class FoodTripController extends Controller
             ->leftJoin('rg_restaurant_listings as rl', 'rl.id', '=', 'picks.pick_id')
             ->leftJoin('rg_keywords as k', 'k.id', '=', 'rl.keyword_id')
             ->where('r.status', 'published')
+            ->where(fn ($q) => \App\Support\DemoBusinesses::whereRealEmail($q, 'r.email'))
             ->select(
                 'r.id', 'r.name', 'r.slug', 'r.city', 'r.cuisine', 'r.hero_path',
                 'k.slug as keyword_slug', 'k.phrase as keyword_phrase'

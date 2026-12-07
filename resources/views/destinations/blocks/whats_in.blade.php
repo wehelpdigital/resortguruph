@@ -16,7 +16,7 @@
             <a href="{{ url($k->slug) }}" class="group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-slate-300 hover:shadow-xl">
                 <div class="aspect-[16/10] overflow-hidden bg-gradient-to-br from-slate-100 to-slate-200">
                     @if($kimg)
-                        <img src="{{ $kimg }}" alt="{{ $k->phrase }}" loading="lazy" class="h-full w-full object-cover transition duration-500 group-hover:scale-105">
+                        <img{!! \App\Support\Img::attrs($kimg, ['sizes' => 'third']) !!} alt="{{ \App\Support\PageKit::titleCase($k->phrase) }}" class="h-full w-full object-cover transition duration-500 group-hover:scale-105">
                     @else
                         <div class="flex h-full w-full items-center justify-center text-slate-300"><svg class="h-12 w-12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg></div>
                     @endif

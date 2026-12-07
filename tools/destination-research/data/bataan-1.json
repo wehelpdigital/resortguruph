@@ -502,6 +502,14 @@
         "desc": "A valley in the Hermosa hills that devotees call the Holy Mountain. The municipal tourism office lists its open-air Nature's Basilica and Stations of the Cross as the main sites, and Marian devotees come mostly in Holy Week.",
         "tip": "Ask the Hermosa municipal tourism office about the road and any schedule before going, especially outside Holy Week when the site is quiet.",
         "photo_query": "Sacrifice Valley Hermosa Bataan"
+      },
+      {
+        "name": "Hermosa Town Plaza",
+        "type": "park",
+        "desc": "The town plaza is Hermosa's open civic square in the poblacion, where the municipality holds its public ceremonies. On Rizal Day, December 30, town officials gather here for a wreath-laying in memory of Jose Rizal.",
+        "tip": "It is a short stop on a drive through Hermosa, best in the late afternoon when the heat eases.",
+        "photo_query": "Hermosa Bataan town plaza",
+        "commons_category": "Hermosa, Bataan Town Plaza"
       }
     ],
     "foods": [
@@ -571,14 +579,15 @@
       "https://playintourist.blogspot.com/2018/03/Holy-Land-Subic.html",
       "https://bataan.gov.ph/news/fiona-kheily-samaniego-is-bb-hermosa-2026/",
       "https://www.manilatimes.net/2023/03/26/news/regions/7-pilgrim-churches-of-bataan-prepare-for-holy-week-influx/1884361",
-      "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Central_Luzon"
+      "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Central_Luzon",
+      "https://iorbitnews.com/?p=29906"
     ]
   },
   {
     "psgc": "030806000",
     "town": "Limay",
     "province": "Bataan",
-    "thin": true,
+    "thin": false,
     "lede": "Limay is an industrial town on Bataan's Manila Bay coast, home of the Petron Bataan Refinery, power plants and a major customs port, with forested hills behind it. Visitors come for Tikip Falls, a bayside park and the places where the Battle of Bataan ended in April 1942.",
     "summary": [
       "Tikip Falls, a set of small falls with cold, deep pools on the Limay River, is about an hour's walk from a tricycle drop-off near Tundol in Barangay Reformista.",
@@ -618,7 +627,24 @@
         "type": "park",
         "desc": "Limay's municipal park, an esplanade along Manila Bay with a retaining wall and kiosks, used by residents for walks with a view across the bay.",
         "tip": "Come in the late afternoon when the heat eases.",
-        "photo_query": "Judy's Park Limay Bataan"
+        "photo_query": "Judy's Park Limay Bataan",
+        "commons_category": "Limay Park"
+      },
+      {
+        "name": "Limay Public Market",
+        "type": "market",
+        "desc": "The public market is Limay's palengke, and the town counts it, together with the municipal slaughterhouse, among its significant economic buildings. It is a working local market rather than a tourist stop, a good place to see what Limay households buy day to day.",
+        "tip": "Go in the early morning, when the stalls are freshly stocked and the market is at its busiest.",
+        "photo_query": "Limay Public Market Bataan",
+        "commons_category": "Limay Public Market, Bataan"
+      },
+      {
+        "name": "Diocesan Shrine of San Roque (Lamao Church)",
+        "type": "church",
+        "desc": "This church on the Old National Road in Barangay Lamao is the Diocesan Shrine for Healing and Parish of San Roque, under the Diocese of Balanga. It was declared a diocesan shrine in August 2014, and the diocese later named it one of its seven pilgrim churches for the 2025 Jubilee Year.",
+        "tip": "Mass times change through the year, so check the parish's Facebook page, San Roque Parish Lamao, before you go.",
+        "photo_query": "San Roque Parish Church Lamao Limay Bataan",
+        "commons_category": "Diocesan Shrine for Healing and Parish of San Roque (Limay, Bataan)"
       }
     ],
     "foods": [
@@ -683,7 +709,12 @@
       "https://bataan.gov.ph/limay/",
       "https://playintourist.blogspot.com/2017/08/tikip-falls-playing-tourist-hiking-in.html",
       "https://www.listph.com/2017/01/list-of-bataan-tourist-attractions-destinations-spots.html",
-      "https://bataan.gov.ph/news/limay-promotes-local-products/"
+      "https://bataan.gov.ph/news/limay-promotes-local-products/",
+      "https://en.wikipedia.org/wiki/Limay",
+      "https://tribune.net.ph/2025/03/16/permanent-cl-kadiwa-store-opens",
+      "https://gcatholic.org/churches/asia-east/44773",
+      "https://philmass.com/Asia/Philippines/Bataan/Limay/Roman-Catholic-Churches/Diocesan-Shrine-for-Healing-and-Parish-of-San-Roque/mass-schedule.html",
+      "https://interaksyon.philstar.com/trends-spotlights/2024/11/07/286566/list-jubilee-2025-pilgrim-churches-in-the-philippines/"
     ]
   },
   {
@@ -978,7 +1009,8 @@
         "type": "church",
         "desc": "Orani became an independent parish on April 21, 1714, and its Neoclassical church was rebuilt after the 1852 earthquake and again after the 1938 fire that burned most of the town. Pope Francis made it a minor basilica in 2019, the only one in Bataan, and it enshrines the Virgen Milagrosa del Rosario, canonically crowned in 1959. A small museum keeps the crowns and robes of the image.",
         "tip": "Come on a weekday morning outside Holy Week and October for a calmer visit, and ask at the parish office about the museum.",
-        "photo_query": "Orani Church Bataan basilica"
+        "photo_query": "Orani Church Bataan basilica",
+        "commons_category": "Ang Museo ni Maria (Orani Church)"
       },
       {
         "name": "Tala View Deck and Bataan National Park entrance",
@@ -993,6 +1025,22 @@
         "desc": "A dormant volcano of about 1,250 meters at the heart of Bataan National Park, with a forested caldera and views of Mount Mariveles, Mount Samat and Manila Bay from the top. The usual trail starts in Barangay Tala and takes about four to five hours to the summit; it is rated a major climb.",
         "tip": "Sign the logbook at the army camp in Tala, hire a local guide and start at dawn; strong hikers can link it with Pasukulan Falls.",
         "photo_query": "Mount Natib Bataan"
+      },
+      {
+        "name": "Orani People's Park (Town Plaza)",
+        "type": "park",
+        "desc": "Orani People's Park is the town plaza at the center of the poblacion, and the town lists it among its attractions. The square has a long civic past: in the early American period, Catholics and Protestants held organized debates in the town plaza. A recent makeover added slides and play equipment, so it now doubles as a playground for local children.",
+        "tip": "Come in the late afternoon when it cools down, and pair it with the Orani basilica, which also stands in the poblacion.",
+        "photo_query": "Orani Bataan town plaza",
+        "commons_category": "Orani, Bataan Park and Plaza"
+      },
+      {
+        "name": "Orani Public Market",
+        "type": "market",
+        "desc": "Orani's public market is where the town's seafood trade is easiest to see. Vendors sell Orani-raised alimango and sugpo and eel caught in the province, alongside bangus from Bulacan and galunggong from Malabon.",
+        "tip": "Come early in the morning for the widest choice of crabs and prawns, and bring a cooler if you plan to take seafood home.",
+        "photo_query": "Orani Public Market Bataan",
+        "commons_category": "Orani, Bataan Public Market"
       }
     ],
     "foods": [
@@ -1058,7 +1106,9 @@
       "https://ptvnews.ph/dot-launches-unique-tourism-package-bataan/",
       "https://www.taraletsanywhere.com/best-bataan-tourist-spots",
       "https://playintourist.blogspot.com/2017/03/pasukulan-falls-hidden-gem-of-mt-natib.html",
-      "https://www.pinoymountaineer.com/2008/05/mt-natib-1287.html"
+      "https://www.pinoymountaineer.com/2008/05/mt-natib-1287.html",
+      "https://bataan.gov.ph/orani-plaza-is-child-friendly/",
+      "https://ptvnews.ph/price-of-fish-sourced-outside-bataan-rises/"
     ]
   },
   {
@@ -1470,7 +1520,14 @@
         "answer": "Balanga for the east coast and transport, Bagac or Morong for beaches, and Mariveles for the coves and Mount Mariveles."
       }
     ],
-    "tags": ["World War II", "Death March", "Heritage churches", "Beaches and coves", "Mountain hikes", "Day trips from Manila"],
+    "tags": [
+      "World War II",
+      "Death March",
+      "Heritage churches",
+      "Beaches and coves",
+      "Mountain hikes",
+      "Day trips from Manila"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Bataan",
       "https://en.wikivoyage.org/wiki/Bataan",

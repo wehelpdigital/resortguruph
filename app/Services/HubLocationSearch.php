@@ -114,7 +114,8 @@ class HubLocationSearch
                 $key = mb_strtolower($tag);
                 if (isset($seen[$key])) continue;
                 $seen[$key] = true;
-                $out[] = ['tag' => $tag, 'url' => $anchor];
+                // each tag opens the item's own page (App\Services\HubItems)
+                $out[] = ['tag' => $tag, 'url' => !empty($it['slug']) ? \App\Services\HubItems::url($hub, (string) $it['slug']) : $anchor];
             }
         }
         return $out;
@@ -124,7 +125,7 @@ class HubLocationSearch
     {
         // Cache the assembled index briefly; item data is hardcoded and
         // keyword/restaurant rows change rarely.
-        return Cache::remember('rg.hubsearch.' . $hub . '.v1', 600, function () use ($hub, $categories) {
+        return Cache::remember('rg.hubsearch.' . $hub . '.v3', 600, function () use ($hub, $categories) {
             return $this->assemble($hub, $categories);
         });
     }
@@ -154,7 +155,7 @@ class HubLocationSearch
                     'type' => $type,
                     'label' => $name,
                     'sub' => $regionLabel !== '' ? ($catLabel . ' · ' . $regionLabel) : $catLabel,
-                    'url' => $anchor,
+                    'url' => !empty($it['slug']) ? \App\Services\HubItems::url($hub, (string) $it['slug']) : $anchor,
                     'image' => $img,
                     'volume' => 0,
                     'haystack' => mb_strtolower(trim($name . ' ' . $note . ' ' . $catLabel . ' ' . $regionLabel . ' ' . $tokens)),
@@ -220,6 +221,8 @@ class HubLocationSearch
                 ->leftJoin('rg_restaurant_listings as rl', 'rl.restaurant_id', '=', 'r.id')
                 ->leftJoin('rg_keywords as k', 'k.id', '=', 'rl.keyword_id')
                 ->where('r.status', 'published')
+                // the seeded sample restaurants stay off the public site (App\Support\DemoBusinesses)
+                ->where(fn ($q) => \App\Support\DemoBusinesses::whereRealEmail($q, 'r.email'))
                 ->groupBy('r.id', 'r.name', 'r.city', 'r.province', 'r.cuisine', 'r.hero_path')
                 ->get([
                     'r.id', 'r.name', 'r.city', 'r.province', 'r.cuisine', 'r.hero_path',

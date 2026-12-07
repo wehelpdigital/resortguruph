@@ -84,8 +84,10 @@ class KeywordPageController extends Controller
             ->get(['id', 'slug', 'title', 'is_primary']);
 
         if (!$this->isBot($request->userAgent())) {
-            $page->increment('pageviews_30d');
-            $page->increment('pageviews_total');
+            // one query, and without touching updated_at: that is the sitemap's <lastmod>, which must
+            // change when the content does, not on every visit
+            \Illuminate\Support\Facades\DB::table($page->getTable())->where('id', $page->id)
+                ->incrementEach(['pageviews_30d' => 1, 'pageviews_total' => 1]);
         }
 
         $cluster = DestinationsController::clusterMetadata()[$keyword->cluster_tag] ?? null;
@@ -94,13 +96,7 @@ class KeywordPageController extends Controller
             // Related keywords must share the same category — resort pages
             // cross-link to other resort pages, food pages to other food
             // pages. Mixing them would confuse search engines and visitors.
-            $related = RgKeyword::where('cluster_tag', $keyword->cluster_tag)
-                ->where('category', $keyword->category)
-                ->where('id', '<>', $keyword->id)
-                ->whereHas('seoPages', fn($q) => $q->where('is_published', true))
-                ->orderByDesc('search_volume_monthly')
-                ->limit(8)
-                ->get();
+            $related = $this->relatedKeywords($keyword, 8);
         }
 
         // Build JSON-LD: breadcrumb, FAQPage (if any), ItemList of listings.
@@ -143,10 +139,20 @@ class KeywordPageController extends Controller
             ->limit(12)
             ->get();
 
+        // no og image set: the guide's first usable hero photo stands in (Article and TouristDestination image)
+        if (!$heroImageUrl) {
+            foreach ($hero['slides'] ?? [] as $sl) {
+                $s = trim((string) ($sl['src'] ?? ''));
+                if ($s !== '' && \App\Support\GuideHtml::usable($s)) { $heroImageUrl = $s; break; }
+            }
+        }
         $jsonldParts = [
             $schema->emit($schema->breadcrumb($crumbs)),
-            $schema->emit($schema->article($page, $author, $heroImageUrl, url($page->slug))),
+            // a guide with no photo at all shares the site's default card image, as its og:image does
+            $schema->emit($schema->article($page, $author, $heroImageUrl ?: asset('images/og-default.jpg'), url($page->slug))),
         ];
+        // town and province guides: the place itself, with its map position (database/data/trip_geo.json)
+        if ($dest = $schema->touristDestination($page, url($page->slug), $heroImageUrl)) $jsonldParts[] = $schema->emit($dest);
         if (!empty($faqs)) $jsonldParts[] = $schema->emit($schema->faqPage($faqs));
         if ($listings->count() > 0) $jsonldParts[] = $schema->emit($schema->itemList(collect($listings->items()), $keyword));
         if ($reviews->isNotEmpty()) {
@@ -158,22 +164,15 @@ class KeywordPageController extends Controller
         }
         $jsonld = implode('', $jsonldParts);
 
-        // Build per-listing gallery (8 image URLs to feed 4 fade-strips with
-        // 2 images each), a fake "high" rating, and 3 rotating fake reviews.
-        // All deterministic per listing.id so the page is stable across loads.
+        // Per-listing photo gallery. Listings stay in bid order. No ratings or
+        // reviews are made up for a business: the cards show a score or a quote
+        // only when real ones are passed in (none are collected yet).
         $listingGalleries = [];
         $listingRatings = [];
         $listingReviews = [];
         foreach ($listings as $listing) {
             $listingGalleries[$listing->id] = $this->buildListingGallery($listing, $keyword->cluster_tag);
-            $listingRatings[$listing->id] = $this->buildListingRating($listing->id);
-            $listingReviews[$listing->id] = $this->buildListingReviews($listing->id);
         }
-
-        // Sort listings by fake rating descending (highest on top, per user
-        // request). We re-sort the collection items but keep paginator meta.
-        $sortedItems = collect($listings->items())->sortByDesc(fn($l) => $listingRatings[$l->id] ?? 0)->values();
-        $listings->setCollection($sortedItems);
 
         // Restaurant listings: appear on BOTH food + resort keyword pages.
         // (food page = primary; resort page = "Restaurant Recommendations" section)
@@ -185,6 +184,8 @@ class KeywordPageController extends Controller
                 $q->whereNull('expires_at')->orWhere('expires_at', '>', now());
             })
             ->with(['restaurant' => fn($q) => $q->where('status', 'published')])
+            // real restaurants only (App\Support\DemoBusinesses); ?preview_listings=1 shows the samples locally
+            ->whereHas('restaurant', fn ($q) => $previewListings ? $q->where('status', 'published') : $q->where('status', 'published')->real())
             ->orderByDesc('bid_gp')
             ->orderBy('last_bid_at')
             ->limit(8)
@@ -206,6 +207,7 @@ class KeywordPageController extends Controller
                     $q->whereNull('expires_at')->orWhere('expires_at', '>', now());
                 })
                 ->with(['adventure' => fn($q) => $q->where('status', 'published')])
+                ->whereHas('adventure', fn ($q) => $previewListings ? $q->where('status', 'published') : $q->where('status', 'published')->real())
                 ->orderByDesc('bid_gp')
                 ->orderBy('last_bid_at')
                 ->limit(6)
@@ -308,6 +310,45 @@ class KeywordPageController extends Controller
     private const GUIDE_DATA_ONLY = ['hero_slider', 'subtitle_intro', 'tldr_card', 'wwww_card', 'editor_rating', 'facts_list', 'quick_facts', 'attractions', 'how_to_get_to', 'map_embed', 'faq', 'author', 'local_tip'];
 
     /** Photos, intro line and rating for the page hero, read from the page's blocks. */
+    /**
+     * The "More of {region}" band: up to $max published pages of the same region and kind. Pages about
+     * the same place come first (half the band), then the pages that follow this one A to Z, so every
+     * page of a region gets links from its neighbours. The old pick (the eight highest search volumes)
+     * gave every page the same eight links and left most food guides with no link pointing to them.
+     */
+    private function relatedKeywords(RgKeyword $keyword, int $max = 8)
+    {
+        $pool = RgKeyword::where('cluster_tag', $keyword->cluster_tag)
+            ->where('category', $keyword->category)
+            ->where('id', '<>', $keyword->id)
+            // a twin page that names another page as canonical is not linked (duplicate_canonicals.php)
+            ->whereHas('seoPages', fn ($q) => $q->where('is_published', true)->where(fn ($w) => $w->whereNull('canonical_url')->orWhere('canonical_url', '')))
+            ->orderBy('phrase')
+            ->get();
+        if ($pool->count() <= $max) return $pool->sortByDesc('search_volume_monthly')->values();
+        $generic = ['restaurant', 'restaurants', 'resort', 'resorts', 'hotel', 'hotels', 'where', 'what', 'to', 'eat', 'in', 'at', 'near', 'the', 'of',
+            'a', 'and', 'best', 'top', 'cheap', 'affordable', 'good', 'famous', 'beach', 'food', 'tourist', 'spot', 'spots', 'city', 'mall', 'sm', 'place',
+            'places', 'stay', 'airbnb', 'with', 'pool', 'private', 'family', 'philippines', 'buffet', 'seafood', 'fine', 'dining', 'japanese', 'chinese'];
+        $words = fn (string $p) => array_values(array_diff(preg_split('~[^a-z0-9]+~', mb_strtolower($p), -1, PREG_SPLIT_NO_EMPTY), $generic));
+        $mine = $words($keyword->phrase);
+        $picked = collect();
+        if ($mine) {
+            $picked = $pool->map(fn ($k) => [$k, count(array_intersect($mine, $words($k->phrase)))])
+                ->filter(fn ($x) => $x[1] > 0)
+                ->sortByDesc(fn ($x) => $x[1] * 1000000 + (int) $x[0]->search_volume_monthly)
+                ->take(intdiv($max, 2))->map(fn ($x) => $x[0])->values();
+        }
+        $sorted = $pool->values();
+        $start = $sorted->search(fn ($k) => strcmp(mb_strtolower($k->phrase), mb_strtolower($keyword->phrase)) > 0);
+        $start = $start === false ? 0 : $start;
+        $ids = $picked->pluck('id')->flip();
+        for ($i = 0; $i < $sorted->count() && $picked->count() < $max; $i++) {
+            $k = $sorted[($start + $i) % $sorted->count()];
+            if (!isset($ids[$k->id])) { $picked->push($k); $ids[$k->id] = true; }
+        }
+        return $picked->values();
+    }
+
     private function heroData($blocks): array
     {
         $slides = [];
@@ -332,60 +373,6 @@ class KeywordPageController extends Controller
             }
         }
         return ['slides' => $slides, 'lede' => $lede, 'rating' => $rating];
-    }
-
-    /**
-     * Deterministic fake rating in the 4.5-4.9 band (high but believable).
-     * Seeded by listing id so the same listing always shows the same value.
-     */
-    private function buildListingRating(int $listingId): float
-    {
-        $seed = abs(crc32('listing_rating_' . $listingId));
-        // 4.5 → 4.9 range in 0.1 increments
-        $tenths = $seed % 5; // 0..4
-        return 4.5 + ($tenths * 0.1);
-    }
-
-    /**
-     * Returns 3 short fake reviews per listing (commenter + text). Cycled
-     * through a fader in the listing card so the section feels alive.
-     */
-    private function buildListingReviews(int $listingId): array
-    {
-        $names = [
-            'Mark Anthony Lim', 'Sheryl Magno', 'Patricia delos Santos', 'Renzo Aquino',
-            'Aileen Bautista', 'Carlo Mendoza', 'Jessa Ramirez', 'Daniel Pascual',
-            'Hannah Reyes', 'Joan Villaruel', 'Bryan Tan', 'Carmela Yulo',
-        ];
-        $bodies = [
-            "Smooth check-in, helpful staff, sulit ang bayad. Will book again.",
-            "We came as a barkada of 8 and the place handled the group well.",
-            "The pool area was clean and the breakfast spread was solid.",
-            "Quiet at night, good for couples who want to actually rest.",
-            "Front desk gave us spot-on directions to the nearby food spots.",
-            "Family-friendly, the kids loved it. Big enough for our group.",
-            "Booking was straightforward, room was as advertised, no surprises.",
-            "Honest value for the price, would recommend to friends planning the same trip.",
-            "Loved the small touches, the staff remembered our names by day two.",
-            "Clean, quiet, and the location made the rest of the trip easy.",
-        ];
-        $cities = ['Quezon City', 'Makati', 'Pasig', 'Cebu City', 'Davao City', 'Iloilo', 'Antipolo'];
-
-        $seed = abs(crc32('listing_reviews_' . $listingId));
-        $out = [];
-        for ($i = 0; $i < 3; $i++) {
-            $name = $names[($seed + $i * 7) % count($names)];
-            $body = $bodies[($seed + $i * 11) % count($bodies)];
-            $city = $cities[($seed + $i * 3) % count($cities)];
-            $daysAgo = 3 + (($seed + $i * 5) % 60);
-            $out[] = [
-                'name' => $name,
-                'city' => $city,
-                'body' => $body,
-                'days_ago' => $daysAgo,
-            ];
-        }
-        return $out;
     }
 
     /**

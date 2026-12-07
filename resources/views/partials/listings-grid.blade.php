@@ -4,7 +4,7 @@
             <a href="{{ route('resort.show', $l->resort->slug) }}" class="group block rounded-xl overflow-hidden bg-white border border-slate-200 hover:shadow-lg rg-card-lift">
                 <div class="aspect-[16/10] bg-slate-200 overflow-hidden">
                     @if($l->resort->hero_path)
-                        <img src="{{ asset('storage/' . $l->resort->hero_path) }}" alt="{{ $l->resort->name }}" class="w-full h-full object-cover group-hover:scale-105 transition">
+                        <img{!! \App\Support\Img::attrs('/storage/' . ltrim((string) $l->resort->hero_path, '/'), ['sizes' => 'third']) !!} alt="{{ $l->resort->name }}" class="w-full h-full object-cover group-hover:scale-105 transition">
                     @else
                         <div class="w-full h-full flex items-center justify-center text-5xl">🏖️</div>
                     @endif

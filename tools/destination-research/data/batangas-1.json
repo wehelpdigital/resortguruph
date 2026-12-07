@@ -57,7 +57,8 @@
         "type": "church",
         "desc": "The main parish church in the center of town, serving the most crowded part of Agoncillo. A second parish, Our Lady of the Miraculous Medal in Barangay Subic, dates from 1945.",
         "tip": "Pair a short visit with a stop at the public market nearby for lake fish.",
-        "photo_query": "Our Mother of Perpetual Help Parish Agoncillo Batangas"
+        "photo_query": "Our Mother of Perpetual Help Parish Agoncillo Batangas",
+        "commons_category": "Our Mother of Perpetual Help Parish Church of Agoncillo"
       }
     ],
     "foods": [
@@ -420,14 +421,16 @@
         "type": "park",
         "desc": "The plaza beside the municipal hall, shaded by talisay trees and set with picnic tables. Cyclists and morning walkers use it as a rest stop.",
         "tip": "A good place to regroup before or after the lakeshore ride.",
-        "photo_query": "Balete Batangas municipal park"
+        "photo_query": "Balete Batangas municipal park",
+        "commons_category": "Balete Municipal Park"
       },
       {
         "name": "Nuestra Senora de la Paz y Buen Viaje Parish Church",
         "type": "church",
         "desc": "The parish church of Balete, dedicated to Our Lady of Peace and Good Voyage, under the Archdiocese of Lipa. Pilgrims often pair it with Marian Orchard.",
         "tip": "Stop in on the way to or from Marian Orchard.",
-        "photo_query": "Balete Batangas parish church"
+        "photo_query": "Balete Batangas parish church",
+        "commons_category": "Nuestra Señora dela Paz y Buen Viaje Parish Church of Balete"
       }
     ],
     "foods": [
@@ -921,6 +924,14 @@
         "desc": "A small museum on the national highway, opened in 2013, with Zobel family memorabilia and artifacts from Calatagan's past, including exhibits on local history going back to the 13th century.",
         "tip": "Opening days are limited, usually Wednesday to Sunday in the daytime, so confirm before you go.",
         "photo_query": "EZ Museum Calatagan"
+      },
+      {
+        "name": "Santo Domingo de Silos Parish Church",
+        "type": "church",
+        "desc": "Calatagan's Catholic parish church is dedicated to Santo Domingo de Silos, the 11th-century Spanish Benedictine abbot who is venerated in the Philippines as a patron against rabies and of pregnant women. The parish holds commemorative rites on his feast day, December 20.",
+        "tip": "Stop by on the way to the beaches and the Cape Santiago Lighthouse, or plan your visit around December 20 to catch the feast-day rites.",
+        "photo_query": "Santo Domingo de Silos Parish Church Calatagan Batangas",
+        "commons_category": "Saint Dominic of Silos Parish Church of Calatagan"
       }
     ],
     "foods": [
@@ -994,7 +1005,9 @@
       "https://coverstory.ph/tag/ang-pulo-calatagan/",
       "https://trip101.com/article/things-to-do-in-calatagan-philippine",
       "https://lawphil.net/executive/proc/proc2025/proc_845_2025.html",
-      "https://businessmirror.com.ph/?p=666044"
+      "https://businessmirror.com.ph/?p=666044",
+      "https://mb.com.ph/2021/12/19/feast-of-santo-domingo-de-silos-on-dec-20",
+      "https://www.batangashistory.date/2018/09/parishes-batangas.html"
     ]
   },
   {

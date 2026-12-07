@@ -11,7 +11,7 @@
             <div class="rg-fadetile relative overflow-hidden rounded-xl md:rounded-2xl bg-slate-200 shadow-sm ring-1 ring-slate-900/5 {{ $aspect ?? 'aspect-[3/4]' }}">
                 @foreach($col as $i => $sp)
                     <a href="{{ $sp['link'] ?? '#' }}" target="_blank" rel="noopener" class="rg-fadecard group absolute inset-0 block{{ $i === 0 ? ' is-on' : '' }}">
-                        <img src="{{ $sp['url'] }}" alt="{{ $sp['name'] ?? '' }}" loading="lazy" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <img{!! \App\Support\Img::attrs($sp['url'], ['sizes' => 'third']) !!} alt="{{ $sp['name'] ?? '' }}" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
                         <span class="pointer-events-none absolute inset-x-0 bottom-0 h-3/5 bg-gradient-to-t from-black/95 via-black/60 to-transparent"></span>
                         <span class="pointer-events-none absolute inset-x-0 bottom-0 p-2.5 md:p-4" style="text-shadow:0 1px 4px rgba(0,0,0,.8)">
                             <span class="block text-xs font-bold leading-tight text-white line-clamp-2 md:text-base">{{ $sp['name'] ?? '' }}</span>

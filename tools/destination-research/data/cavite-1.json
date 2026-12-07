@@ -51,6 +51,14 @@
         "desc": "One of several small garden cafes that have opened on Alfonso's back roads to take advantage of the cool weather, this one along Amuyong Road. Nearby options include L'equestria Cafe and Restaurant in Kaytitinga III, about ten minutes from Tagaytay proper.",
         "tip": "Small cafes change hours often, so check their pages on the day you go.",
         "photo_query": "Kap'ean cafe Alfonso Cavite"
+      },
+      {
+        "name": "The Gingerbread House",
+        "type": "other",
+        "desc": "A Christmas-themed family attraction in Barangay Palumlum that is open all year, built around a large gingerbread-style house with a restaurant inside. Around it are mini gingerbread playhouses, a Candy Village, a small museum of gingerbread houses and Christmas items, and a station where you can decorate your own gingerbread cookie, and artificial snow falls on weekends.",
+        "tip": "By bus on the Tagaytay-Nasugbu Highway, get off at the gas station across Splendido Taal in Barangay Upli and take a tricycle from the terminal on Alilio Drive; weekdays are much quieter than weekends and the Christmas season.",
+        "photo_query": "The Gingerbread House Alfonso Cavite",
+        "commons_category": "The Gingerbread House - Alfonso, Cavite"
       }
     ],
     "foods": [
@@ -124,7 +132,10 @@
       "https://camella.com.ph/?p=113324",
       "https://www.pressreader.com/philippines/manila-bulletin/20160803/282179355460324",
       "https://www.windowseat.ph/?p=619296",
-      "https://esigaw.dti.gov.ph/category/e-sigaw-services/e-konek-negosyo/otop/otop-2018"
+      "https://esigaw.dti.gov.ph/category/e-sigaw-services/e-konek-negosyo/otop/otop-2018",
+      "https://www.thepoortraveler.net/?p=50501",
+      "https://primer.com.ph/travel/2017/07/28/the-gingerbread-house-in-alfonso-cavite/",
+      "https://www.gmanetwork.com/news/lifestyle/hobbiesandactivities/889011/fairytale-inspired-gingerbread-house-in-alfonso-cavite-is-a-istmas-wonderland-you-can-visi/story"
     ]
   },
   {
@@ -382,7 +393,7 @@
     "psgc": "042104000",
     "town": "Carmona",
     "province": "Cavite",
-    "thin": true,
+    "thin": false,
     "lede": "Carmona is Cavite's youngest city, on the eastern edge of the province beside SLEX and the Laguna border, better known for industrial parks and golf than for sightseeing. Its one distinctive event is the Sorteo, a raffle of communal farmland that goes back to Spanish times.",
     "summary": [
       "Carmona became a city in 2023 and is mostly residential and industrial, so treat it as a short stop.",
@@ -409,6 +420,14 @@
         "desc": "A private club in Barangay Cabilang Baybay with two 18-hole championship courses, the Masters and the Legends, including a Jack Nicklaus design. It hosted the Philippine Open several times in the 1990s and again in 2025, and it was the venue of the first Resorts World Manila Masters in 2013.",
         "tip": "It is a members' club, so check the guest-play rules with the club before you go.",
         "photo_query": "Manila Southwoods Golf Carmona Cavite"
+      },
+      {
+        "name": "Carmona Public Market",
+        "type": "market",
+        "desc": "The city's public market houses many traders and retailers, with a wet market section for fresh goods. In June 2023 it was where Carmona became the first local government in southern Luzon to roll out Paleng-QR Ph Plus, letting market vendors take digital payments.",
+        "tip": "Many vendors accept QR payments through e-wallets, but carry small bills for stalls that still take cash only.",
+        "photo_query": "Carmona Public Market Cavite",
+        "commons_category": "Carmona Public Market"
       }
     ],
     "foods": [
@@ -478,7 +497,8 @@
       "https://mb.com.ph/2025/2/17/carmona-celebrates-first-sorteo-festival-as-a-component-city",
       "https://en.wikipedia.org/wiki/Manila_Southwoods_Golf_%26_Country_Club",
       "https://businessmirror.com.ph/caviteno-cuisine-showcased-in-proba-cavite-comida/",
-      "https://dioceseofimus.org/parishes/80"
+      "https://dioceseofimus.org/parishes/80",
+      "https://mb.com.ph/2023/6/2/carmona-cavite-the-first-lgu-to-adopt-paleng-qr-ph-plus-in-south-luzon"
     ]
   },
   {

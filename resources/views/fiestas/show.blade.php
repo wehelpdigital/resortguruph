@@ -12,7 +12,7 @@
 
 @section('content')
 @include('partials.page-hero', [
-    'slides' => $fiesta->coverUrl() !== '' ? [['src' => $fiesta->coverUrl()]] : [],
+    'slides' => $fiesta->coverUrl() !== '' ? [['src' => $fiesta->coverUrl(), 'alt' => $fiesta->name . ($place ? ', ' . $place : '')]] : [],
     'crumbs' => [['Home', url('/')], ['Festivals', route('fiestas.index')], [$fiesta->name, null]],
     'kicker' => $fiesta->regionLabel() . ($place ? ' · ' . $place : ''),
     'title' => $fiesta->h1 ?: $fiesta->name,
@@ -34,8 +34,15 @@
         <article class="pk-main pk-guide page-fiesta-{{ $fiesta->slug }}" data-pk-main>
             <div class="prose prose-slate prose-lg max-w-none text-slate-700 leading-relaxed rg-fiesta-prose">
                 @php $fiestaHtml = ''; foreach ($blocks as $block) { $fiestaHtml .= $renderer->renderBlock($block, ['fiesta' => $fiesta]); } @endphp
-                {!! \App\Support\PageKit::balance($fiestaHtml) !!}
+                {{-- ads: in-article units between the blocks of longer fiesta pages --}}
+                {!! \App\Support\Ads::weave(\App\Support\PageKit::balance($fiestaHtml), 'fiesta-inarticle', ['first' => 900, 'gap' => 2200, 'tail' => 800, 'tailShare' => 0.3]) !!}
             </div>
+            {{-- the town and province guides of the festival's place (App\Support\GuideLinks) --}}
+            @include('partials.guide-links', [
+                'guides' => \App\Support\GuideLinks::forPlace($fiesta->city_or_town, $fiesta->province),
+                'heading' => 'Make a trip of it',
+                'intro' => 'Our guides to the town and province: tourist spots, local food and how to get there.',
+            ])
             <div class="xl:hidden">
                 @include('partials.social-share', ['url' => route('fiestas.show', $fiesta->slug), 'title' => $fiesta->name])
             </div>
@@ -58,7 +65,7 @@
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
             @foreach($more as $f)
                 <a href="{{ route('fiestas.show', $f->slug) }}" class="group block rounded-[1.25rem] overflow-hidden bg-white/5 border border-white/10 hover:bg-white/10 transition">
-                    <span class="block aspect-[4/3] overflow-hidden"><img src="{{ $f->coverUrl() }}" alt="{{ $f->name }}" loading="lazy" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></span>
+                    <span class="block aspect-[4/3] overflow-hidden"><img{!! \App\Support\Img::attrs($f->coverUrl(), ['sizes' => 'quarter']) !!} alt="{{ preg_replace('/\s*\(.*\)$/', '', $f->name) }}{{ ($f->city_or_town ?: $f->province) ? ', ' . ($f->city_or_town ?: $f->province) : '' }}" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></span>
                     <span class="block p-4">
                         <span class="block text-[.7rem] font-bold uppercase tracking-wider text-sun-300">{{ $f->monthLabel() }}</span>
                         <span class="block mt-1 font-display font-extrabold leading-snug">{{ preg_replace('/\s*\(.*\)$/', '', $f->name) }}</span>
@@ -89,9 +96,23 @@
             ],
         ],
     ];
-    if ($fiesta->coverUrl() !== '') $ld['image'] = url($fiesta->coverUrl());
+    // the fiesta month is known, not the exact days: the next run as a year-month date (ISO 8601, e.g. 2027-02)
+    if ($fiesta->month) {
+        $fy = (int) now()->format('Y') + ((int) $fiesta->month < (int) now()->format('n') ? 1 : 0);
+        $ld['startDate'] = sprintf('%04d-%02d', $fy, (int) $fiesta->month);
+        $ld['endDate'] = $ld['startDate'];
+        $ld['eventAttendanceMode'] = 'https://schema.org/OfflineEventAttendanceMode';
+    }
+    // the cover with its photo credit (creator, licence, Commons page) when the media library knows it
+    if ($fiesta->coverUrl() !== '') $ld['image'] = \App\Support\Img::object($fiesta->coverUrl(), $fiesta->name . ($place ? ', ' . $place : ''));
+    $crumbLd = ["\x40context" => 'https://schema.org', '@type' => 'BreadcrumbList', 'itemListElement' => [
+        ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')],
+        ['@type' => 'ListItem', 'position' => 2, 'name' => 'Festivals', 'item' => route('fiestas.index')],
+        ['@type' => 'ListItem', 'position' => 3, 'name' => $fiesta->name, 'item' => route('fiestas.show', $fiesta->slug)],
+    ]];
 @endphp
 <script type="application/ld+json">{!! json_encode($ld, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}</script>
+<script type="application/ld+json">{!! json_encode($crumbLd, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}</script>
 
 @push('head')
 <style>
