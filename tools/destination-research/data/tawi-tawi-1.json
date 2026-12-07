@@ -224,7 +224,14 @@
         "answer": "Isikalang biscuits, batang burung rice rolls and baolu from Midway Plaza or the market, and banig mats woven by Sama Dilaut women."
       }
     ],
-    "tags": ["Bud Bongao", "Hiking", "Seafood market", "Sama Dilaut culture", "Archaeology", "Island hopping base"],
+    "tags": [
+      "Bud Bongao",
+      "Hiking",
+      "Seafood market",
+      "Sama Dilaut culture",
+      "Archaeology",
+      "Island hopping base"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Bongao",
       "https://en.wikipedia.org/wiki/Bud_Bongao",
@@ -886,7 +893,8 @@
         "type": "island",
         "desc": "A small island inside Basibuli Shoal with fine white sand and a sandbar of about 3.1 km that is widely called the longest in the Philippines. The water is shallow and good for swimming, there is shade under trees near the island's center, and Sama Dilaut stilt houses nearby can be reached on foot at low tide.",
         "tip": "Charter a speedboat from Bongao through the provincial tourism office, check in with the marines on arrival, and bring all your food and drinking water.",
-        "photo_query": "Panampangan Island sandbar Tawi-Tawi"
+        "photo_query": "Panampangan Island sandbar Tawi-Tawi",
+        "commons_category": "Panampangan Island"
       }
     ],
     "foods": [],

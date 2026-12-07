@@ -232,14 +232,16 @@
         "type": "church",
         "desc": "Licab's Catholic parish church stands in Poblacion Sur and belongs to the Diocese of San Jose. It is the main landmark of the small town center.",
         "tip": "Combine it with Liwasang Dalmacio and the municipal hall on one short walk around the Poblacion.",
-        "photo_query": "Our Lady of the Holy Rosary Parish Licab Nueva Ecija"
+        "photo_query": "Our Lady of the Holy Rosary Parish Licab Nueva Ecija",
+        "commons_category": "Our Lady of the Holy Rosary Parish Church of Licab"
       },
       {
         "name": "Liwasang Dalmacio",
         "type": "park",
         "desc": "The town plaza is named after Don Dalmacio Esguerra, who led the 1882 petition to separate the sitio of Pulong Samat from Aliaga and is honored as Licab's founder.",
         "tip": "The town center is liveliest in late March, during the Kariton Festival and the founding anniversary.",
-        "photo_query": "Liwasang Dalmacio Licab Nueva Ecija"
+        "photo_query": "Liwasang Dalmacio Licab Nueva Ecija",
+        "commons_category": "Licab, Nueva Ecija Municipal Hall, Market, Museum and Manuel B. Tinio Monument, Liwasang Dalmacio"
       }
     ],
     "foods": [
@@ -330,7 +332,8 @@
         "type": "church",
         "desc": "Llanera's Catholic parish is dedicated to the Immaculate Conception and belongs to the Diocese of San Jose. It is the main landmark of the Poblacion.",
         "tip": "Make it a quick stop before continuing to Rizal and Pantabangan; December 8, the Feast of the Immaculate Conception, is its big day.",
-        "photo_query": "Immaculate Conception Parish Llanera Nueva Ecija"
+        "photo_query": "Immaculate Conception Parish Llanera Nueva Ecija",
+        "commons_category": "Immaculate Conception Parish Church of Llanera"
       }
     ],
     "foods": [

@@ -707,14 +707,16 @@
         "type": "church",
         "desc": "The parish church of the Poblacion on Real Street, dedicated to Saint Dominic de Guzman, the town's patron, and dated to 1896. It is part of the Diocese of San Jose.",
         "tip": "See it on the same loop as Baloc; the two are a few kilometers apart by tricycle.",
-        "photo_query": "St. Dominic Parish Church Santo Domingo Nueva Ecija"
+        "photo_query": "St. Dominic Parish Church Santo Domingo Nueva Ecija",
+        "commons_category": "Saint Dominic Church (Santo Domingo, Nueva Ecija)"
       },
       {
         "name": "Gen. Mariano Noriel Centennial Park",
         "type": "park",
         "desc": "A small landmark park and plaza along the highway in Barangay Baloc, named after the revolutionary general Mariano Noriel.",
         "tip": "A quick stop for a stretch and photos on the way to or from the shrine.",
-        "photo_query": "Mariano Noriel park Baloc Santo Domingo Nueva Ecija"
+        "photo_query": "Mariano Noriel park Baloc Santo Domingo Nueva Ecija",
+        "commons_category": "Heneral Mariano Noriel Park Centennial Park in Santo Domingo, Nueva Ecija"
       }
     ],
     "foods": [
@@ -1153,7 +1155,14 @@
         "answer": "Carabao milk products such as kesong puti and pastillas, Cabanatuan longganisa and local rice. The Philippine Carabao Center in Muñoz and Talavera's May festival fair are good places to buy dairy."
       }
     ],
-    "tags": ["Rice granary", "Pantabangan Dam", "Rivers and falls", "World War II", "Carabao milk", "Heritage churches"],
+    "tags": [
+      "Rice granary",
+      "Pantabangan Dam",
+      "Rivers and falls",
+      "World War II",
+      "Carabao milk",
+      "Heritage churches"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Nueva_Ecija",
       "https://en.wikivoyage.org/wiki/Nueva_Ecija",

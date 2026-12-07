@@ -772,7 +772,8 @@
         "type": "museum",
         "desc": "The provincial museum fills the 1916 provincial jail and courthouse behind the Capitol, which held prisoners until 2018. Curated by the National Historical Commission and opened in 2021, its ten galleries cover Sorsogon's history, people and industries such as pili, coconut and abaca, and some cells keep their bars and the artwork of former inmates.",
         "tip": "It is closed on Mondays; pair it with a walk around Capitol Park out front.",
-        "photo_query": "Museo Sorsogon old provincial jail"
+        "photo_query": "Museo Sorsogon old provincial jail",
+        "commons_category": "Museo Sorsogon"
       },
       {
         "name": "Sorsogon Rompeolas Baywalk",
@@ -992,7 +993,14 @@
         "answer": "Yes. Ferries from Matnog cross to Allen and San Isidro in Northern Samar in about 1 to 2 hours, running through the day and night in good weather."
       }
     ],
-    "tags": ["Whale sharks", "Pink sand beaches", "Bulusan Volcano", "Pili", "Galleon history", "Ferry to Samar"],
+    "tags": [
+      "Whale sharks",
+      "Pink sand beaches",
+      "Bulusan Volcano",
+      "Pili",
+      "Galleon history",
+      "Ferry to Samar"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Sorsogon",
       "https://en.wikipedia.org/wiki/Donsol",

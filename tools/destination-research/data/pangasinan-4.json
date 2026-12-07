@@ -22,7 +22,8 @@
         "type": "river",
         "desc": "A river park tucked in the Caraballo Mountain Range where it meets the start of the Nueva Ecija plains, and the main outdoor draw of San Quintin. People swim in the cool river water and use the riverside cottages for a day out, and the more adventurous walk upstream to the falls.",
         "tip": "A road opened in 2021 now reaches the park, so hire a tricycle from the town proper, go on a dry-season weekday and stay out of the water after heavy rain in the hills.",
-        "photo_query": "Dipalo River San Quintin Pangasinan"
+        "photo_query": "Dipalo River San Quintin Pangasinan",
+        "commons_category": "Dipalo River"
       },
       {
         "name": "Katukakan, Dipalo and Kalipkip Falls",
@@ -36,7 +37,8 @@
         "type": "church",
         "desc": "The parish was established in 1868 under the Franciscans, five years after San Quintin became a town. The church is known for its cream and brick-red exterior and the well-kept bell tower beside it, and inside are tiled floors, wooden pews and a large retablo behind the altar.",
         "tip": "It is in the town center and an easy stop on the way to the river park; the busiest days are around the May fiesta of St. Paschal Baylon.",
-        "photo_query": "St. Paschal Baylon Parish Church San Quintin Pangasinan"
+        "photo_query": "St. Paschal Baylon Parish Church San Quintin Pangasinan",
+        "commons_category": "Saint Paschal Baylon Parish Church of San Quintin"
       }
     ],
     "foods": [
@@ -260,14 +262,16 @@
         "type": "church",
         "desc": "Built in 1890 in honor of the Virgin Mary, this church is known for the stained-glass windows on its facade and its old brick foundations. Inside, a raised altar of polished marble holds a statue of the Virgin at its center.",
         "tip": "Visit in the morning before the heat, and pair it with the churches of Tayug and Asingan, both a short drive away.",
-        "photo_query": "Our Lady of the Pillar Parish Church Santa Maria Pangasinan"
+        "photo_query": "Our Lady of the Pillar Parish Church Santa Maria Pangasinan",
+        "commons_category": "Our Lady of the Pillar Parish Church (Santa Maria, Pangasinan)"
       },
       {
         "name": "Narciso Ramos Bridge",
         "type": "landmark",
         "desc": "A concrete bridge on the Asingan-Santa Maria Road that crosses the Agno River and, at about 1,448 meters, is listed as the longest bridge in Pangasinan. It was renamed in 2001 by Republic Act 9030 after Narciso Ramos, the legislator and diplomat from Asingan.",
         "tip": "Treat it as a scenic crossing; traffic moves fast, so take photos from the riverbanks at either end rather than stopping on the deck.",
-        "photo_query": "Narciso Ramos Bridge Agno River Pangasinan"
+        "photo_query": "Narciso Ramos Bridge Agno River Pangasinan",
+        "commons_category": "Narciso Ramos Bridge (Agno River, Asingan-Santa Maria, Pangasinan)"
       },
       {
         "name": "Agno River at Barangay San Vicente",
@@ -598,7 +602,8 @@
         "type": "church",
         "desc": "Sual's first church was finished by Fr. Pedro Villanova in 1870, and a second, begun in 1883 under Fr. Felix Casas, was consecrated in 1893 and destroyed in 1945. The present church is the third, with a post-Baroque facade, an irregular rhythm of columns and a bell tower on its left side.",
         "tip": "It is in the town proper; come in late April for the fiesta, or early in the day before heading to the beaches.",
-        "photo_query": "St. Peter the Martyr Parish Church Sual Pangasinan"
+        "photo_query": "St. Peter the Martyr Parish Church Sual Pangasinan",
+        "commons_category": "Saint Peter the Martyr Parish Church (Sual, Pangasinan)"
       },
       {
         "name": "Punta Portuguesa watchtower and lighthouse",
@@ -718,7 +723,8 @@
         "type": "church",
         "desc": "A cream church in the heart of Tayug with red trim on its arches, pillars and bell tower, and a single arched ceiling lined in chestnut tones inside. The 1931 uprising made its last stand at the church, and the church's original bell is displayed in the churchyard.",
         "tip": "Visit on March 17, the feast of St. Patrick and the height of the fiesta, or on a weekday morning for a quiet look at the old bell.",
-        "photo_query": "St. Patrick of Ireland Parish Church Tayug Pangasinan"
+        "photo_query": "St. Patrick of Ireland Parish Church Tayug Pangasinan",
+        "commons_category": "Saint Patrick Parish Church of Tayug"
       },
       {
         "name": "Pedro Calosa Monument",
@@ -826,7 +832,8 @@
         "type": "church",
         "desc": "Umingan's first church, of light materials, was built in 1844 and dedicated to St. Dionysius the Areopagite. In 1851 the first stone church went up and was dedicated to Our Lady of the Immaculate Conception, who remains the parish patroness.",
         "tip": "It is in the town proper and makes a good first stop before the drive out to the falls.",
-        "photo_query": "Immaculate Conception Parish Church Umingan Pangasinan"
+        "photo_query": "Immaculate Conception Parish Church Umingan Pangasinan",
+        "commons_category": "Immaculate Conception Parish Church of Umingan"
       }
     ],
     "foods": [
@@ -1149,7 +1156,8 @@
         "type": "church",
         "desc": "Established in 1763, this white church with red accents was partly destroyed in World War II and restored in 1954. It belongs to the Diocese of Urdaneta and is the heart of the January fiesta for St. Anthony the Abbot.",
         "tip": "Come on January 17, the feast day, to see the town at its busiest, or stop on any morning drive along the highway.",
-        "photo_query": "St. Anthony the Abbot Parish Church Villasis Pangasinan"
+        "photo_query": "St. Anthony the Abbot Parish Church Villasis Pangasinan",
+        "commons_category": "Saint Anthony the Abbot Parish Church (Villasis, Pangasinan)"
       },
       {
         "name": "Villasis Vegetable Trading Post (Bagsakan)",

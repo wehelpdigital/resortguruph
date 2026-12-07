@@ -320,7 +320,8 @@
         "type": "church",
         "desc": "The parish church of Paranas, a parish since 1629 after starting as a visita of Tinago. A stone church built in 1851 under Fr. Leon Tellez de Tembleque was burned during the American occupation; Spanish-era masonry still shows on the nave walls, with a square bell tower on one side and a plain front with arch and rose openings.",
         "tip": "It is in the town center, an easy stop on the way to or from Tenani.",
-        "photo_query": "Saints Peter and Paul Church Paranas Samar"
+        "photo_query": "Saints Peter and Paul Church Paranas Samar",
+        "commons_category": "Sts. Peter and Paul Parish Church (Paranas)"
       }
     ],
     "foods": [
@@ -850,7 +851,14 @@
         "answer": "Some caves need rope descents and swimming, so go only with experienced local guides and the gear they provide. Start with a shorter guided visit such as Sohoton in Basey before the long Calbiga trips."
       }
     ],
-    "tags": ["Caves", "Waterfalls", "River adventure", "Samar Island Natural Park", "Island hopping", "Waray culture"],
+    "tags": [
+      "Caves",
+      "Waterfalls",
+      "River adventure",
+      "Samar Island Natural Park",
+      "Island hopping",
+      "Waray culture"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Samar_(province)",
       "https://en.wikivoyage.org/wiki/Samar_Province",

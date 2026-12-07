@@ -234,7 +234,8 @@
         "type": "church",
         "desc": "A stone church built under Fray Francisco Crespo, the first parish priest from 1872, with a metal roof added in 1898. Much of its Spanish-era masonry survives, with an arched entrance, a large pediment holding an image of the patron saint and a bell tower at the rear beside the apse. The provincial government declared it a historical landmark in October 2008.",
         "tip": "It is on San Juan Street in the poblacion; visit around the June 24 fiesta or ask the parish for mass times.",
-        "photo_query": "St. John the Baptist Church Pambujan Northern Samar"
+        "photo_query": "St. John the Baptist Church Pambujan Northern Samar",
+        "commons_category": "Saint John the Baptist Church (Pambujan)"
       },
       {
         "name": "Paninirongan Beach",
@@ -1231,7 +1232,14 @@
         "answer": "The Biri rock formations, Capul's fortified church and lighthouse, the beaches of Dalupiri, the pink sand of Sila Island in San Vicente, Palapag's church ruins and the falls of Las Navas and San Isidro."
       }
     ],
-    "tags": ["Rock formations", "Island hopping", "San Bernardino Strait", "Waterfalls", "Jesuit heritage", "Waray culture"],
+    "tags": [
+      "Rock formations",
+      "Island hopping",
+      "San Bernardino Strait",
+      "Waterfalls",
+      "Jesuit heritage",
+      "Waray culture"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Northern_Samar",
       "https://en.wikivoyage.org/wiki/Northern_Samar",
