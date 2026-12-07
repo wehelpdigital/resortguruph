@@ -120,7 +120,11 @@ class KeywordPageController extends Controller
                 $crumbs[] = ['name' => $cluster['name'], 'url' => route('destinations.cluster', $keyword->cluster_tag)];
             }
         }
-        $crumbs[] = ['name' => ucwords($page->title), 'url' => url($page->slug)];
+        // the short form of the title ("Resort in Bulacan", not "...: Weekend Getaways Within an Hour of Manila"),
+        // with its own casing; only a bare lower-case keyword is title-cased
+        $crumbName = trim(preg_split('~:\s~', (string) $page->title, 2)[0]) ?: (string) $page->title;
+        if ($crumbName === mb_strtolower($crumbName)) $crumbName = ucwords($crumbName);
+        $crumbs[] = ['name' => $crumbName, 'url' => url($page->slug)];
 
         $author = $page->author_id ? RgAuthor::find($page->author_id) : null;
         $heroImageUrl = $page->og_image_path

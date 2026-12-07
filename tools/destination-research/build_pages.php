@@ -150,8 +150,22 @@ foreach ($files as $file) {
         // ---- page fields ----
         $h1 = 'Tourist Spots in ' . $place;
         $metaTitle = mb_strlen($h1 . ': Things to Do') <= 60 ? $h1 . ': Things to Do' : (mb_strlen($h1) <= 60 ? $h1 : 'Tourist Spots in ' . $display);
-        $first = array_slice(array_map(fn ($s) => $s['name'], array_filter($spots, fn ($s) => $s['photo'] !== '')), 0, 3);
-        $metaDesc = $clip('Things to do in ' . $display . ', ' . $prov . ': ' . implode(', ', $first) . '. Local food, festivals and how to get there.', 156);
+        // spots with a photo first, then the rest: names are fine in text even without a photo
+        $byPhoto = $spots;
+        usort($byPhoto, fn ($a, $b) => ($a['photo'] === '') <=> ($b['photo'] === '')); // stable in PHP 8
+        $names = array_map(fn ($s) => $s['name'], $byPhoto);
+        $dish = preg_replace_callback('~^(Dried|Fresh|Grilled|Fried|Smoked|Sweet|Native|Rice|Coconut|Local) ~', fn ($x) => mb_strtolower($x[0]), (string) ($t['foods'][0]['name'] ?? ''));
+        $food = $dish !== '' ? 'Local food like ' . $dish . ', festivals and how to get there.' : 'Local food, festivals and how to get there.';
+        // three spot names when they fit, else two; thin towns add a fourth name or a dish to reach 120 characters
+        $metaDesc = '';
+        foreach ([[3, false], [2, false], [4, false], [3, true], [4, true], [2, true]] as [$k, $withFood]) {
+            $d = 'Things to do in ' . $display . ', ' . $prov . ': ' . implode(', ', array_slice($names, 0, $k)) . '. '
+                . ($withFood ? $food : 'Local food, festivals and how to get there.');
+            if (mb_strlen($d) > 156) continue;
+            if (mb_strlen($d) >= 120) { $metaDesc = $d; break; }
+            if (mb_strlen($d) > mb_strlen($metaDesc)) $metaDesc = $d;
+        }
+        if ($metaDesc === '') $metaDesc = $clip('Things to do in ' . $display . ', ' . $prov . ': ' . implode(', ', array_slice($names, 0, 2)) . '. Local food, festivals and how to get there.', 156);
         if (mb_strlen($metaDesc) < 120) $metaDesc = $clip($metaDesc . ' ' . $t['lede'], 156);
 
         $built[] = "$place -> /$slug ($withPhoto/" . count($spots) . ' spot photos, ' . count($blocks) . ' blocks)';

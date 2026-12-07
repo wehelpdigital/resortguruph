@@ -8,17 +8,27 @@
     <meta name="color-scheme" content="light">
     <meta name="darkreader-lock">
 
-    <title>@yield('title', config('app.name'))</title>
-    <meta name="description" content="@yield('meta_description', \App\Models\RgSetting::get('site_tagline', 'Find the best resorts and hotels in the Philippines'))">
+    @php
+        // Views write @section('title') {{ ... }} @endsection, which pads the value with spaces: trim
+        // what goes into the head (the section text is already escaped, the defaults are escaped by yieldContent).
+        $headTitle = trim($__env->yieldContent('title', config('app.name')));
+        $headDesc = trim(preg_replace('~\s+~', ' ', $__env->yieldContent('meta_description', \App\Models\RgSetting::get('site_tagline', 'Find the best resorts and hotels in the Philippines'))));
+        $headCanonical = trim($__env->yieldContent('canonical'));
+        $headImage = trim($__env->yieldContent('og_image')) ?: asset('images/og-default.jpg');
+        // Open Graph wants an absolute URL; pages often pass a root-relative /storage/... path
+        if (str_starts_with($headImage, '/') && !str_starts_with($headImage, '//')) $headImage = url($headImage);
+    @endphp
+    <title>{!! $headTitle !!}</title>
+    <meta name="description" content="{!! $headDesc !!}">
     @hasSection('meta_keywords')<meta name="keywords" content="@yield('meta_keywords')">@endif
-    @hasSection('canonical')<link rel="canonical" href="@yield('canonical')">@endif
+    @if($headCanonical !== '')<link rel="canonical" href="{!! $headCanonical !!}">@endif
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="@yield('title', config('app.name'))">
-    <meta property="og:description" content="@yield('meta_description', \App\Models\RgSetting::get('site_tagline', ''))">
-    <meta property="og:url" content="{{ url()->current() }}">
-    @hasSection('og_image')<meta property="og:image" content="@yield('og_image')">@endif
+    <meta property="og:title" content="{!! $headTitle !!}">
+    <meta property="og:description" content="{!! $headDesc !!}">
+    <meta property="og:url" content="{{ $headCanonical !== '' && str_starts_with(html_entity_decode($headCanonical), 'http') ? html_entity_decode($headCanonical) : url()->current() }}">
+    <meta property="og:image" content="{!! $headImage !!}">
 
     <link rel="icon" type="image/svg+xml" href="{{ asset('images/brand/favicon.svg') }}">
     <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('images/brand/favicon-32.png') }}">
