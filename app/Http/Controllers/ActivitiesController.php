@@ -168,8 +168,8 @@ class ActivitiesController extends Controller
                     ['slug' => 'hot-air-ballooning', 'name' => 'Hot Air Ballooning'],
                     ['slug' => 'helicopter-tours', 'name' => 'Helicopter Aerial Tours'],
                     ['slug' => 'paramotoring', 'name' => 'Paramotoring'],
-                    ['slug' => 'gyrocopter-flying', 'name' => 'Gyrocopter Flying'],
-                    ['slug' => 'sky-walk', 'name' => 'Sky Walk / Edge Coaster'],
+                    // gyrocopter-flying removed 2026-12-07: its only tourist operator (Ronda, Cebu) has closed and no other could be found
+                    ['slug' => 'sky-walk', 'name' => 'Sky Walk'],
                 ],
             ],
             [
