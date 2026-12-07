@@ -69,7 +69,7 @@
                                 $hasImages = !empty($images);
                                 $description = $item['description'] ?? null;
                             @endphp
-                            <a href="#"
+                            <a href="{{ !empty($item['slug']) ? url(\App\Services\HubItems::url('cultures', $item['slug'])) : '#cat-' . $cat['key'] }}"
                                class="culture-card culture-theme-{{ $cat['theme'] }} group relative rounded-2xl overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-500 flex flex-col">
 
                                 <div class="relative w-full aspect-[16/10] overflow-hidden bg-slate-100">

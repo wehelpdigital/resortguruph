@@ -69,7 +69,7 @@
                                 $hasImages = !empty($images);
                                 $description = $item['description'] ?? null;
                             @endphp
-                            <a href="#"
+                            <a href="{{ !empty($item['slug']) ? url(\App\Services\HubItems::url('buys', $item['slug'])) : '#cat-' . $cat['key'] }}"
                                class="buy-card buy-theme-{{ $cat['theme'] }} group relative rounded-2xl overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-500 flex flex-col">
 
                                 {{-- Media strip with 3 always-rendered layers (recycled if fewer images exist). --}}

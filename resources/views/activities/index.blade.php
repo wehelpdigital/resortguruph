@@ -85,8 +85,10 @@
                 @foreach($cat['items'] as $item)
                     @php
                         $isFestival = !empty($item['is_festival_card']) && !empty($fiestaCovers);
-                        $href = $isFestival ? $fiestasUrl : ($item['href'] ?? '#');
-                        $external = $isFestival ? false : (!empty($item['href']) && str_starts_with($item['href'], 'http'));
+                        // each item links to its own page (App\Services\HubItems), like the block-built hub
+                        $itemPage = !$isFestival && !empty($item['slug']) ? url(\App\Services\HubItems::url('activities', $item['slug'])) : null;
+                        $href = $isFestival ? $fiestasUrl : ($itemPage ?? ($item['href'] ?? '#'));
+                        $external = $isFestival || $itemPage ? false : (!empty($item['href']) && str_starts_with($item['href'], 'http'));
                         // Pick the image stream: festival card uses real fiesta covers,
                         // researched activities use their downloaded images, everything
                         // else falls back to the themed gradient layers.
