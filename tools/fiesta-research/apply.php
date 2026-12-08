@@ -14,6 +14,7 @@
  *   verdict "ok"    create the fiesta (or republish an unpublished row with that slug, correcting
  *                   its place) and build the page blocks; the queue item becomes "written"
  *   verdict "skip"  not written; the queue item becomes "skipped" with the reason
+ *   verdict "defer" not researched yet (search limit, time): the queue item stays pending
  * Their `leads` (other named festivals on the town's website) are added to the queue as pending.
  *
  * Every text field is linted first (em dashes, double hyphens, exclamation points, prices,
@@ -95,12 +96,17 @@ $queue = is_file($queueFile) ? (json_decode((string) file_get_contents($queueFil
 $queueAt = [];
 foreach ($queue as $i => $q) $queueAt[$q['id']] = $i;
 $newCols = ['slug', 'name', 'city_or_town', 'province', 'date_label', 'summary'];
+$slugSeen = [];
 
 foreach ($entries as $e) {
     // a new festival from the town queue
     if (isset($e['id'])) {
         $id = (string) $e['id'];
         if (!isset($queueAt[$id])) { echo "?? $id: not in the town queue\n"; continue; }
+        // not researched yet (the researcher ran out of searches or time): stays pending
+        if (($e['verdict'] ?? '') === 'defer') { echo "DEFER $id\n"; continue; }
+        if (isset($slugSeen[$e['slug'] ?? '']) && ($e['verdict'] ?? '') === 'ok') { echo "HOLD  {$e['slug']}: the same slug twice in this run ({$slugSeen[$e['slug']]})\n"; continue; }
+        if (($e['verdict'] ?? '') === 'ok') $slugSeen[$e['slug'] ?? ''] = $id;
         if (($e['verdict'] ?? '') !== 'ok') {
             echo "SKIP  $id: " . ($e['reason'] ?? '') . "\n";
             $plan[] = ['skip', null, $e];
@@ -113,6 +119,10 @@ foreach ($entries as $e) {
         if (!preg_match('~^[a-z0-9]+(-[a-z0-9]+)*$~', $slug)) $issues[] = "bad slug '$slug'";
         $len = mb_strlen(trim((string) ($e['summary'] ?? '')));
         if ($len < 90 || $len > 160) $issues[] = "summary is $len characters";
+        // column sizes in rg_fiestas
+        foreach (['date_label' => 120, 'city_or_town' => 100, 'province' => 100, 'name' => 200, 'slug' => 200] as $c => $max) {
+            if (mb_strlen(trim((string) ($e[$c] ?? ''))) > $max) $issues[] = "$c is longer than $max characters";
+        }
         if (array_key_exists('month', $e) && $e['month'] !== null && !(is_int($e['month']) && $e['month'] >= 1 && $e['month'] <= 12)) $issues[] = 'bad month';
         $srcs = count(array_filter((array) ($e['sources'] ?? []), fn ($s) => !empty($s['url'])));
         if ($srcs < 2) $issues[] = "only $srcs source(s)";
@@ -165,6 +175,8 @@ foreach ($store as $i => $s) $bySlug[$s['slug'] ?? ''] = $i;
 
 $n = ['build' => 0, 'drop' => 0, 'create' => 0, 'republish' => 0, 'skip' => 0, 'leads' => 0];
 $queueKeys = ['id', 'verdict', 'reason', 'leads', 'notes', 'photo_query'];
+DB::beginTransaction();
+try {
 foreach ($plan as $p) {
     [$kind, $row, $e] = $p;
     if (in_array($kind, ['skip', 'create', 'republish'], true)) {
@@ -226,6 +238,13 @@ foreach ($plan as $p) {
     if (isset($bySlug[$keep['slug']])) $store[$bySlug[$keep['slug']]] = $keep; else { $store[] = $keep; $bySlug[$keep['slug']] = count($store) - 1; }
     $n['build']++;
 }
+} catch (Throwable $t) {
+    // all or nothing: the queue and the JSON store are only written after a clean run
+    DB::rollBack();
+    fwrite(STDERR, 'Failed, nothing written: ' . $t->getMessage() . "\n");
+    exit(1);
+}
+DB::commit();
 // the file's own format (pretty, unescaped unicode, no final newline), so the diff shows only the new entries
 file_put_contents($jsonFile, json_encode($store, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE));
 if ($n['create'] + $n['republish'] + $n['skip'] + $n['leads'] > 0) file_put_contents($queueFile, json_encode($queue, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . "\n");
