@@ -14,8 +14,9 @@ use Illuminate\Support\Facades\DB;
  * block stream in canonical order:
  *
  *   1.  section_header — name + date_label as subtitle
- *   2.  short_version — place_intro (TLDR card)
+ *   2.  short_version — first paragraph of place_intro (TLDR card)
  *   3.  facts_list — facts array (When/Where/Patron/Crowd)
+ *       text_section — "What to expect", the rest of place_intro
  *   4.  text_section — Why go
  *   5.  text_section — What makes it unique
  *   6.  place_history — researched origin
@@ -23,8 +24,11 @@ use Illuminate\Support\Facades\DB;
  *   8.  local_tip — insider tip
  *   9.  tag_pills — hashtag terms
  *  10.  map_embed — auto-built from city + province
- *  11.  external_guides — DOT / local-government search shortcuts
- *  12.  author — Resort Guru editorial team
+ *  11.  external_guides — the entry's sources, else DOT / search shortcuts
+ *  12.  author — Tourist Guide PH editorial team
+ *
+ * Re-running it rebuilds every fiesta in the file and drops later hand
+ * edits; tools/fiesta-research/apply.php applies single entries.
  *
  * Idempotent: re-runs wipe and rebuild from the JSON so any edits to
  * the source data flow through cleanly.
@@ -45,41 +49,50 @@ class ApplyResearchedFiestaContentSeeder extends Seeder
         foreach ($entries as $entry) {
             $slug = $entry['slug'] ?? null;
             if (!$slug) continue;
-
-            $fiesta = DB::table('rg_fiestas')->where('slug', $slug)->first();
-            if (!$fiesta) {
+            if (!$this->applyEntry($entry)) {
                 $this->command->warn("  {$slug}: no rg_fiestas row, skip");
                 continue;
             }
-
-            DB::transaction(function () use ($entry, $fiesta) {
-                // Wipe existing blocks for this fiesta — every re-run is
-                // a full rebuild, so the block stream stays canonical and
-                // we never accumulate orphans from earlier seeds.
-                DB::table('rg_content_blocks')
-                    ->where('owner_type', 'fiesta')
-                    ->where('owner_id', $fiesta->id)
-                    ->delete();
-
-                $blocks = $this->buildBlocks($entry, $fiesta);
-                $sortOrder = 1;
-                foreach ($blocks as $block) {
-                    DB::table('rg_content_blocks')->insert([
-                        'owner_type' => 'fiesta',
-                        'owner_id' => $fiesta->id,
-                        'sort_order' => $sortOrder++,
-                        'block_type' => $block['type'],
-                        'payload_json' => json_encode($block['payload']),
-                        'created_at' => now(),
-                        'updated_at' => now(),
-                    ]);
-                }
-            });
-
             $count++;
-            $this->command->info("  {$slug} · " . ($fiesta->name ?? $slug));
+            $this->command->info("  {$slug}");
         }
         $this->command->info("Fiestas updated: {$count}");
+    }
+
+    /**
+     * Rebuild one fiesta's blocks from a researched entry (also used by
+     * tools/fiesta-research/apply.php for single fiestas). False when the
+     * slug has no rg_fiestas row.
+     */
+    public function applyEntry(array $entry): bool
+    {
+        $fiesta = DB::table('rg_fiestas')->where('slug', (string) ($entry['slug'] ?? ''))->first();
+        if (!$fiesta) return false;
+
+        DB::transaction(function () use ($entry, $fiesta) {
+            // Wipe existing blocks for this fiesta — every re-run is
+            // a full rebuild, so the block stream stays canonical and
+            // we never accumulate orphans from earlier seeds.
+            DB::table('rg_content_blocks')
+                ->where('owner_type', 'fiesta')
+                ->where('owner_id', $fiesta->id)
+                ->delete();
+
+            $blocks = $this->buildBlocks($entry, $fiesta);
+            $sortOrder = 1;
+            foreach ($blocks as $block) {
+                DB::table('rg_content_blocks')->insert([
+                    'owner_type' => 'fiesta',
+                    'owner_id' => $fiesta->id,
+                    'sort_order' => $sortOrder++,
+                    'block_type' => $block['type'],
+                    'payload_json' => json_encode($block['payload'], JSON_UNESCAPED_UNICODE),
+                    'created_at' => now(),
+                    'updated_at' => now(),
+                ]);
+            }
+        });
+        return true;
     }
 
     /**
@@ -89,6 +102,16 @@ class ApplyResearchedFiestaContentSeeder extends Seeder
     private function buildBlocks(array $entry, object $fiesta): array
     {
         $blocks = [];
+        // older entries carry the two characters "\n" instead of real line breaks
+        array_walk_recursive($entry, function (&$v) {
+            if (is_string($v)) $v = str_replace(['\r\n', '\n'], "\n", $v);
+        });
+        // headings use the name without its bracketed part ("Hala Bira", not "Hala Bira (Boracay Ati-Atihan)")
+        $hName = trim(preg_replace('~\s*\([^)]*\)~', '', (string) $fiesta->name)) ?: $fiesta->name;
+        $fiesta = clone $fiesta;
+        $fiesta->name = $hName;
+        // one named town (not "Various towns", "Glan + Alabel" or empty)
+        $oneTown = trim((string) $fiesta->city_or_town) !== '' && !str_contains((string) $fiesta->city_or_town, '+') && !preg_match('~^various\b~i', (string) $fiesta->city_or_town);
 
         // 1. Section header — name + date_label
         $blocks[] = ['type' => 'section_header', 'payload' => [
@@ -99,14 +122,13 @@ class ApplyResearchedFiestaContentSeeder extends Seeder
             ]))),
         ]];
 
-        // 2. Short version (place_intro becomes the TLDR card)
-        $intro = (string) ($entry['place_intro'] ?? '');
-        if ($intro !== '') {
-            // Use the first paragraph for the short version card.
-            $firstPara = preg_split('~\n\s*\n~', $intro)[0] ?? $intro;
+        // 2. Short version (the first paragraph of place_intro is the TLDR card)
+        $intro = trim((string) ($entry['place_intro'] ?? ''));
+        $introParas = $intro !== '' ? array_values(array_filter(array_map('trim', preg_split('~\n\s*\n~', $intro)))) : [];
+        if ($introParas) {
             $blocks[] = ['type' => 'short_version', 'payload' => [
                 'eyebrow' => 'The short version',
-                'body' => $firstPara,
+                'body' => $introParas[0],
                 'accent_color' => 'amber',
             ]];
         }
@@ -126,11 +148,21 @@ class ApplyResearchedFiestaContentSeeder extends Seeder
             ]];
         }
 
-        // 4. Why go (the rest of place_intro + dedicated why_go)
+        // 3b. The rest of place_intro, under its own heading
+        if (count($introParas) > 1) {
+            $blocks[] = ['type' => 'text_section', 'payload' => [
+                'heading' => 'What to expect at ' . $fiesta->name,
+                'heading_level' => 'h2',
+                'anchor' => 'what-to-expect',
+                'body' => implode("\n\n", array_slice($introParas, 1)),
+            ]];
+        }
+
+        // 4. Why go
         $whyGo = trim((string) ($entry['why_go'] ?? ''));
         if ($whyGo !== '') {
             $blocks[] = ['type' => 'text_section', 'payload' => [
-                'heading' => 'Why ' . $fiesta->name . ' is worth the trip',
+                'heading' => $entry['headings']['why_go'] ?? ('Why ' . $fiesta->name . ' is worth the trip'),
                 'heading_level' => 'h2',
                 'anchor' => 'why-go',
                 'body' => $whyGo,
@@ -141,7 +173,7 @@ class ApplyResearchedFiestaContentSeeder extends Seeder
         $whatUnique = trim((string) ($entry['what_unique'] ?? ''));
         if ($whatUnique !== '') {
             $blocks[] = ['type' => 'text_section', 'payload' => [
-                'heading' => 'What makes ' . $fiesta->name . ' different',
+                'heading' => $entry['headings']['what_unique'] ?? ('What makes ' . $fiesta->name . ' different'),
                 'heading_level' => 'h2',
                 'anchor' => 'what-unique',
                 'body' => $whatUnique,
@@ -150,6 +182,11 @@ class ApplyResearchedFiestaContentSeeder extends Seeder
 
         // 6. Place history — origin / founding / cultural roots
         $history = $entry['history'] ?? [];
+        $sources = array_values(array_filter((array) ($entry['sources'] ?? []), fn ($s) => !empty($s['url']) && preg_match('~^https?://~', (string) $s['url'])));
+        if (!empty($history['body']) && empty($history['citation_url']) && $sources) {
+            $history['citation_label'] = $sources[0]['publisher'] ?? $sources[0]['title'] ?? '';
+            $history['citation_url'] = $sources[0]['url'];
+        }
         if (!empty($history['body'])) {
             $blocks[] = ['type' => 'place_history', 'payload' => [
                 'eyebrow' => 'Festival history',
@@ -165,7 +202,7 @@ class ApplyResearchedFiestaContentSeeder extends Seeder
         $events = $entry['key_events'] ?? [];
         if ($events) {
             $blocks[] = ['type' => 'attractions', 'payload' => [
-                'heading' => 'Highlights at ' . $fiesta->name,
+                'heading' => $entry['headings']['key_events'] ?? ('Highlights at ' . $fiesta->name),
                 'intro' => '',
                 'items' => array_map(fn ($e) => [
                     'name' => $e['name'] ?? '',
@@ -182,7 +219,7 @@ class ApplyResearchedFiestaContentSeeder extends Seeder
         $tip = trim((string) ($entry['tip'] ?? ''));
         if ($tip !== '') {
             $blocks[] = ['type' => 'local_tip', 'payload' => [
-                'eyebrow' => 'Local tip from ' . ($fiesta->city_or_town ?: 'a regular'),
+                'eyebrow' => 'Local tip from ' . ($oneTown ? $fiesta->city_or_town : ($fiesta->province ?: 'a regular')),
                 'body' => $tip,
                 'color' => 'amber',
             ]];
@@ -201,9 +238,9 @@ class ApplyResearchedFiestaContentSeeder extends Seeder
             ]];
         }
 
-        // 10. Map embed — derived from city + province
-        $place = trim(($fiesta->city_or_town ?? '') . ', ' . ($fiesta->province ?? ''));
-        if ($place !== ', ') {
+        // 10. Map embed — derived from city + province (the province alone for "Various" or "Glan + Alabel")
+        $place = trim(($oneTown ? $fiesta->city_or_town . ', ' : '') . ($fiesta->province ?? ''), ', ');
+        if ($place !== '') {
             $blocks[] = ['type' => 'map_embed', 'payload' => [
                 'heading' => 'Where ' . $fiesta->name . ' happens',
                 'embed_url' => 'https://www.google.com/maps?q=' . rawurlencode($place . ', Philippines') . '&output=embed',
@@ -211,28 +248,47 @@ class ApplyResearchedFiestaContentSeeder extends Seeder
             ]];
         }
 
-        // 11. External guides — search shortcuts for verification
-        $blocks[] = ['type' => 'external_guides', 'payload' => [
-            'heading' => 'Plan + cross-check ' . $fiesta->name,
-            'intro' => '',
-            'footnote' => 'External links open in a new tab. We do not get paid for clicks.',
-            'items' => [
-                ['name' => 'Google search', 'url' => 'https://www.google.com/search?q=' . rawurlencode($fiesta->name . ' ' . ($fiesta->city_or_town ?? '') . ' schedule'), 'color' => 'blue', 'blurb' => ''],
-                ['name' => 'Department of Tourism', 'url' => 'https://philippines.travel/?search=' . rawurlencode($fiesta->name), 'color' => 'emerald', 'blurb' => ''],
-                ['name' => 'Wikipedia', 'url' => 'https://en.wikipedia.org/wiki/Special:Search?search=' . rawurlencode($fiesta->name), 'color' => 'slate', 'blurb' => ''],
-                ['name' => 'Facebook page search', 'url' => 'https://www.facebook.com/search/pages/?q=' . rawurlencode($fiesta->name), 'color' => 'blue', 'blurb' => ''],
-            ],
-        ]];
+        // 11. External links: the sources the entry was written from, else search shortcuts for verification
+        if ($sources) {
+            $colors = ['blue', 'emerald', 'slate', 'amber'];
+            $items = [];
+            foreach (array_slice($sources, 0, 6) as $i => $s) {
+                $items[] = [
+                    'name' => trim((string) ($s['publisher'] ?? '')) ?: (string) parse_url($s['url'], PHP_URL_HOST),
+                    'url' => $s['url'],
+                    'color' => $colors[$i % count($colors)],
+                    'blurb' => trim((string) ($s['title'] ?? '')),
+                ];
+            }
+            $blocks[] = ['type' => 'external_guides', 'payload' => [
+                'heading' => 'Sources and further reading',
+                'intro' => 'Dates and programs change from year to year. Check the latest schedule with the organizers before you go.',
+                'footnote' => 'External links open in a new tab. We do not get paid for clicks.',
+                'items' => $items,
+            ]];
+        } else {
+            $blocks[] = ['type' => 'external_guides', 'payload' => [
+                'heading' => 'Plan + cross-check ' . $fiesta->name,
+                'intro' => '',
+                'footnote' => 'External links open in a new tab. We do not get paid for clicks.',
+                'items' => [
+                    ['name' => 'Google search', 'url' => 'https://www.google.com/search?q=' . rawurlencode($fiesta->name . ' ' . ($fiesta->city_or_town ?? '') . ' schedule'), 'color' => 'blue', 'blurb' => ''],
+                    ['name' => 'Department of Tourism', 'url' => 'https://philippines.travel/?search=' . rawurlencode($fiesta->name), 'color' => 'emerald', 'blurb' => ''],
+                    ['name' => 'Wikipedia', 'url' => 'https://en.wikipedia.org/wiki/Special:Search?search=' . rawurlencode($fiesta->name), 'color' => 'slate', 'blurb' => ''],
+                    ['name' => 'Facebook page search', 'url' => 'https://www.facebook.com/search/pages/?q=' . rawurlencode($fiesta->name), 'color' => 'blue', 'blurb' => ''],
+                ],
+            ]];
+        }
 
         // 12. Author byline
         $blocks[] = ['type' => 'author', 'payload' => [
             'eyebrow' => 'Written by',
-            'name' => 'Resort Guru Editorial',
+            'name' => 'Tourist Guide PH Editorial',
             'role' => 'DIY travel writers, Philippines',
             'bio' => 'Our small team writes about resorts, food finds, and the year-round fiesta calendar across the Philippines.',
             'avatar' => '',
             'links' => [],
-            'more_url' => '/fiestas',
+            'more_url' => '/philippine-fiestas-festivals-guide',
             'more_label' => 'See more Philippine fiestas',
         ]];
 
