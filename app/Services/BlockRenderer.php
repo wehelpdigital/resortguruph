@@ -5910,7 +5910,7 @@ class BlockRenderer
      */
     private function homeTrustStrip(array $p, array $context): string
     {
-        $stats = \Illuminate\Support\Facades\Cache::remember('home_trust_stats_v1', 600, function () {
+        $stats = \Illuminate\Support\Facades\Cache::remember('home_trust_stats_v2', 600, function () {
             $count = function (string $t, ?callable $w = null): int {
                 if (!\Illuminate\Support\Facades\Schema::hasTable($t)) return 0;
                 $q = \Illuminate\Support\Facades\DB::table($t);
@@ -5919,8 +5919,10 @@ class BlockRenderer
             };
             return [
                 'guides' => $count('rg_seo_pages', fn ($q) => $q->where('is_published', 1)),
-                'reviews' => $count('rg_destination_reviews'),
+                // published reviews only: the generated ones are drafts, never counted
+                'reviews' => $count('rg_destination_reviews', fn ($q) => $q->where('status', 'published')),
                 'spots' => $count('rg_tourist_spots'),
+                'fiestas' => $count('rg_fiestas', fn ($q) => $q->where('is_published', 1)),
             ];
         });
         $fmt = fn ($n) => $n >= 1000 ? number_format(floor($n / 100) * 100) . '+' : number_format($n);
@@ -5932,7 +5934,9 @@ class BlockRenderer
         ];
         $items = is_array($p['items'] ?? null) && $p['items'] ? $p['items'] : [
             ['value' => $fmt($stats['guides']), 'label' => 'destination and food guides', 'icon' => 'map'],
-            ['value' => $fmt($stats['reviews']), 'label' => 'traveler reviews', 'icon' => 'star'],
+            $stats['reviews'] > 0
+                ? ['value' => $fmt($stats['reviews']), 'label' => 'traveler reviews', 'icon' => 'star']
+                : ['value' => $fmt($stats['fiestas'] ?? 0), 'label' => 'fiestas and festivals', 'icon' => 'star'],
             ['value' => $fmt($stats['spots']), 'label' => 'tourist spots mapped', 'icon' => 'pin'],
             ['value' => 'Free', 'label' => 'to plan, no sign-up needed', 'icon' => 'gift'],
         ];

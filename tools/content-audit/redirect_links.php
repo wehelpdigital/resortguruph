@@ -1,7 +1,7 @@
 <?php
 /**
  * Stored links that point at an old URL which now 301-redirects (/fiestas, /destinations,
- * /destinations/{region}, /about) are rewritten to the final URL, so crawlers and visitors
+ * /destinations/{region}, /about, and the merged pages in database/data/redirects.php) are rewritten to the final URL, so crawlers and visitors
  * skip the extra hop. Root-relative and dev-host links only; nothing else in the row changes.
  *
  *   php tools/content-audit/redirect_links.php            dry run
@@ -16,15 +16,20 @@ use Illuminate\Support\Facades\Schema;
 
 $apply = in_array('--apply', $argv, true);
 
+// merged pages and posts (database/data/redirects.php, answered by the ContentRedirects middleware)
+$merged = \App\Support\Redirects::map();
+$mergedRe = implode('|', array_map(fn ($k) => preg_quote($k, '~'), array_keys($merged)));
+
 // old path => final path (keep in step with the Route::redirect / redirect()->route lines in routes/web.php)
-$map = function (string $path): string {
+$map = function (string $path) use ($merged): string {
+    if (isset($merged[$path])) return $merged[$path];
     if ($path === 'fiestas') return '/philippine-fiestas-festivals-guide';
     if ($path === 'about') return '/about-tourist-guide-ph';
     if ($path === 'destinations') return '/tourist-spots-destinations-philippines';
     return '/tourist-spots-destinations-philippines/' . substr($path, strlen('destinations/'));
 };
 // a link value or href: start of string, or after a quote, = or space; ends at a quote, #, ?, space, < or the end
-$re = '~(?<=["\'=\s]|^)(?:https?://(?:resortguruph\.test|localhost(?::\d+)?|127\.0\.0\.1(?::\d+)?))?/(fiestas|about|destinations(?:/[a-z0-9-]+)?)(?=["\'#?\s<]|$)~';
+$re = '~(?<=["\'=\s]|^)(?:https?://(?:resortguruph\.test|localhost(?::\d+)?|127\.0\.0\.1(?::\d+)?))?/(fiestas|about|destinations(?:/[a-z0-9-]+)?' . ($mergedRe !== '' ? '|' . $mergedRe : '') . ')/?(?=["\'#?\s<]|$)~';
 $seen = [];
 $fix = function (string $s) use ($re, $map, &$seen): string {
     return (string) preg_replace_callback($re, function ($m) use ($map, &$seen) {
@@ -37,8 +42,12 @@ $fix = function (string $s) use ($re, $map, &$seen): string {
 $backup = [];
 $updates = [];
 $n = 0;
-$like = fn ($q, $col) => $q->where($col, 'like', '%/fiestas%')->orWhere($col, 'like', '%/destinations%')->orWhere($col, 'like', '%/about%')
-    ->orWhere($col, 'like', '%\\\\/fiestas%')->orWhere($col, 'like', '%\\\\/destinations%')->orWhere($col, 'like', '%\\\\/about%');
+$like = function ($q, $col) use ($merged) {
+    $q->where($col, 'like', '%/fiestas%')->orWhere($col, 'like', '%/destinations%')->orWhere($col, 'like', '%/about%')
+        ->orWhere($col, 'like', '%\\\\/fiestas%')->orWhere($col, 'like', '%\\\\/destinations%')->orWhere($col, 'like', '%\\\\/about%');
+    // a merged path's last segment (JSON may escape the slashes before it)
+    foreach (array_keys($merged) as $k) $q->orWhere($col, 'like', '%' . basename($k) . '%');
+};
 
 // HTML and plain text columns
 foreach (['rg_blog_posts' => ['content_html'], 'rg_static_pages' => ['content_html'], 'rg_seo_pages' => ['hero_html', 'intro_html', 'body_html', 'fallback_listing_html']] as $table => $cols) {

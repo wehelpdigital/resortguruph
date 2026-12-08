@@ -491,33 +491,9 @@ class DestinationsController extends Controller
         }
         $heroImage = $spots->isNotEmpty() ? ($spots->first()['url'] ?? null) : null;
 
-        // Placeholder reviews that reference REAL spots/locations in this region.
-        $revSpots = $spots->unique('location')->values();
-        if ($revSpots->count() < 3) {
-            $revSpots = $spots->values();
-        }
-        $revNames = ['Marco Reyes', 'Bea Santos', 'Josh Lim', 'Andrea Cruz', 'Paolo Mendoza', 'Camille Tan'];
-        $revCities = ['Makati City', 'Pasig City', 'Quezon City', 'Taguig City', 'Antipolo', 'Mandaluyong'];
-        $revRatings = [5, 5, 4, 5, 5, 4];
-        $revTitles = ['Worth the drive', 'A great home base', 'So much to explore', 'Better than expected', 'We will be back', 'Exactly as planned'];
-        $revTpl = [
-            'We based ourselves near {loc} and {spot} was the highlight of the trip. {region} is bigger than it looks, so pick an area and take your time.',
-            'Brought the whole family to {loc}. {spot} alone made the trip, and there was still so much of {region} we did not get to.',
-            '{spot} in {loc} completely surprised us. {region} has so many different corners that one weekend is never enough.',
-            'Spent a few days around {loc} and loved every minute. {spot} was the kind of place you do not want to leave, and planning it here was easy.',
-            '{loc} was the perfect slow escape. We visited {spot}, ate well, and drove home relaxed. {region} keeps pulling us back.',
-            'Compared a few stays here and booked near {loc}. {spot} was a short trip away and worth it. This is how we plan {region} now.',
-        ];
+        // No traveler reviews are collected yet, and none are made up: the
+        // testimonials block renders nothing while this stays empty.
         $reviews = [];
-        foreach ($revSpots->take(6)->values() as $i => $sp) {
-            $reviews[] = [
-                'name' => $revNames[$i] ?? 'Guest Traveler',
-                'city' => $revCities[$i] ?? 'Philippines',
-                'rating' => $revRatings[$i] ?? 5,
-                'title' => $revTitles[$i] ?? 'A memorable trip',
-                'text' => str_replace(['{spot}', '{loc}', '{region}'], [$sp['name'] ?? 'the area', ($sp['location'] ?: $region), $region], $revTpl[$i] ?? ''),
-            ];
-        }
 
         // Dynamic hashtags from this region's keyword pages.
         $hstop = ['in', 'on', 'at', 'of', 'the', 'a', 'an', 'to', 'for', 'and', 'or', 'near', 'with', 'your', 'best', 'top', 'resorts', 'resort', 'hotels', 'hotel', 'airbnb', 'airbnbs', 'stays', 'stay', 'places', 'place', 'beach', 'beaches', 'tourist', 'spot', 'spots', 'private', 'pool'];

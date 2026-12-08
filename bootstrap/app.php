@@ -30,6 +30,8 @@ return Application::configure(basePath: dirname(__DIR__))
         // so trust the proxy headers or every url()/asset()/redirect is
         // generated as http:// (mixed-content images, insecure form posts).
         $middleware->trustProxies(at: '*');
+        // merged pages and posts 301 to their replacement before routing (database/data/redirects.php)
+        $middleware->append(\App\Http\Middleware\ContentRedirects::class);
         // Rewrite absolute dev-host links (http://resortguruph.test/...)
         // left in content to root-relative ones.
         $middleware->web(append: [\App\Http\Middleware\RewriteLocalUrls::class, \App\Http\Middleware\NoIndexPrivatePages::class, \App\Http\Middleware\PhaseLinks::class, \App\Http\Middleware\TailwindFallback::class]);

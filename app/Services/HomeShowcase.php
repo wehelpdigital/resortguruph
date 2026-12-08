@@ -30,7 +30,7 @@ class HomeShowcase
 
     public function data(): array
     {
-        return Cache::remember('home_showcase_v5', 600, function () {
+        return Cache::remember('home_showcase_v6', 600, function () {
             $d = [
                 'stats' => $this->stats(),
                 'trending' => $this->trending(),
@@ -53,8 +53,9 @@ class HomeShowcase
         $has = fn ($t) => Schema::hasTable($t);
         return [
             'guides' => $has('rg_seo_pages') ? DB::table('rg_seo_pages')->where('is_published', 1)->count() : 0,
-            'reviews' => $has('rg_destination_reviews') ? DB::table('rg_destination_reviews')->count() : 0,
-            'rating' => $has('rg_destination_reviews') ? round((float) DB::table('rg_destination_reviews')->avg('rating'), 1) : 0,
+            // published reviews only (the generated ones are drafts, never shown or counted)
+            'reviews' => $has('rg_destination_reviews') ? DB::table('rg_destination_reviews')->where('status', 'published')->count() : 0,
+            'rating' => $has('rg_destination_reviews') ? round((float) DB::table('rg_destination_reviews')->where('status', 'published')->avg('rating'), 1) : 0,
             'spots' => $has('rg_tourist_spots') ? DB::table('rg_tourist_spots')->count() : 0,
             'fiestas' => $has('rg_fiestas') ? DB::table('rg_fiestas')->where('is_published', 1)->count() : 0,
             'posts' => $has('rg_blog_posts') ? DB::table('rg_blog_posts')->where('status', 'published')->count() : 0,

@@ -1,0 +1,27 @@
+<?php
+/**
+ * Permanent (301) redirects for content that was merged into another page, read by
+ * App\Support\Redirects (the ContentRedirects middleware answers before routing, and the
+ * sitemap leaves these paths out). Keys are paths without the leading slash, lower case;
+ * values are root-relative targets. The old rows are unpublished in the database, so lists,
+ * related bands and the sitemap skip them; tools/content-audit/redirect_links.php points
+ * stored links at the targets.
+ */
+return [
+    // Old CSV-import "tourist spot in X" pages, merged into the researched province and city guides
+    'tourist-spot-in-ilocos-norte' => '/tourist-spots-in-ilocos-norte',
+    'tourist-spot-in-ilocos-norte-philippines' => '/tourist-spots-in-ilocos-norte',
+    'tourist-spot-of-ilocos-norte' => '/tourist-spots-in-ilocos-norte',
+    'tourist-spot-in-laoag-ilocos-norte' => '/tourist-spots-in-laoag-city-ilocos-norte',
+    'tourist-spot-in-ilocos-sur' => '/tourist-spots-in-ilocos-sur',
+    'tourist-spot-in-vigan-ilocos-sur' => '/tourist-spots-in-vigan-city-ilocos-sur',
+    'tourist-spot-in-la-union' => '/tourist-spots-in-la-union',
+    'tourist-spot-in-la-union-philippines' => '/tourist-spots-in-la-union',
+    'tourist-spot-in-pangasinan' => '/tourist-spots-in-pangasinan',
+
+    // Blog posts that covered the same trip twice: the fuller post stays
+    'blog/masungi-georeserve-discovery-trail-tanay-walk' => '/blog/masungi-georeserve-discovery-trail-half-day',
+    'blog/anda-bohol-calm-side-three-hour-drive' => '/blog/anda-bohol-quinale-beach-slow-eastern-side',
+    'blog/mt-batulao-nasugbu-day-hike-first-climbs' => '/blog/mt-batulao-day-hike-new-trail-first-timers',
+    'blog/silay-heritage-houses-slow-walk-negros' => '/blog/silay-heritage-houses-negros-sugar-walk',
+];

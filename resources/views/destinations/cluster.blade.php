@@ -69,33 +69,9 @@
     $hasGallery = $spots->count() >= 3;
     $heroImage = $spots->isNotEmpty() ? ($spots->first()['url'] ?? null) : null;
     $region = $meta['name'];
-    // Sample traveler reviews. Each references a REAL spot + location from this
-    // region so they read realistically for a large area (placeholder names,
-    // titles and ratings until genuine reviews are collected).
-    $revSpots = $spots->unique('location')->values();
-    if ($revSpots->count() < 3) { $revSpots = $spots->values(); }
-    $revNames = ['Marco Reyes', 'Bea Santos', 'Josh Lim', 'Andrea Cruz', 'Paolo Mendoza', 'Camille Tan'];
-    $revCities = ['Makati City', 'Pasig City', 'Quezon City', 'Taguig City', 'Antipolo', 'Mandaluyong'];
-    $revRatings = [5, 5, 4, 5, 5, 4];
-    $revTitles = ['Worth the drive', 'A great home base', 'So much to explore', 'Better than expected', 'We will be back', 'Exactly as planned'];
-    $revTpl = [
-        "We based ourselves near {loc} and {spot} was the highlight of the trip. {region} is bigger than it looks, so pick an area and take your time.",
-        "Brought the whole family to {loc}. {spot} alone made the trip, and there was still so much of {region} we did not get to.",
-        "{spot} in {loc} completely surprised us. {region} has so many different corners that one weekend is never enough.",
-        "Spent a few days around {loc} and loved every minute. {spot} was the kind of place you do not want to leave, and planning it here was easy.",
-        "{loc} was the perfect slow escape. We visited {spot}, ate well, and drove home relaxed. {region} keeps pulling us back.",
-        "Compared a few stays here and booked near {loc}. {spot} was a short trip away and worth it. This is how we plan {region} now.",
-    ];
+    // No traveler reviews are collected yet, and none are made up: the
+    // "What Travelers Say" section below stays hidden while this is empty.
     $reviews = [];
-    foreach ($revSpots->take(6)->values() as $i => $sp) {
-        $reviews[] = [
-            'name' => $revNames[$i] ?? 'Guest Traveler',
-            'city' => $revCities[$i] ?? 'Philippines',
-            'rating' => $revRatings[$i] ?? 5,
-            'title' => $revTitles[$i] ?? 'A memorable trip',
-            'text' => str_replace(['{spot}', '{loc}', '{region}'], [$sp['name'] ?? 'the area', ($sp['location'] ?: $region), $region], $revTpl[$i] ?? ''),
-        ];
-    }
     // Dynamic hashtags from this region's keyword pages (homepage #Tags style).
     $hstop = ['in', 'on', 'at', 'of', 'the', 'a', 'an', 'to', 'for', 'and', 'or', 'near', 'with', 'your', 'best', 'top', 'resorts', 'resort', 'hotels', 'hotel', 'airbnb', 'airbnbs', 'stays', 'stay', 'places', 'place', 'beach', 'beaches', 'tourist', 'spot', 'spots', 'private', 'pool'];
     $hashtags = [];
@@ -177,8 +153,9 @@
         </section>
     @endif
 
-    {{-- Sample traveler reviews about the region (styled like the homepage
-         testimonials). Content is placeholder until real reviews are collected. --}}
+    {{-- Traveler reviews about the region (styled like the homepage
+         testimonials), only once real ones exist. --}}
+    @if(!empty($reviews))
     <section class="mb-14">
         <div class="mb-8 text-center max-w-2xl mx-auto">
             <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-2">What <span class="font-brand font-normal" style="color:#c0392b;font-size:1.3em;line-height:1">Travelers Say</span> About {{ $meta['name'] }}</h2>
@@ -205,6 +182,7 @@
             @endforeach
         </div>
     </section>
+    @endif
 
     {{-- Explore other regions, in the homepage region-grid card style --}}
     <section class="mb-4">

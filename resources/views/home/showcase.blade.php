@@ -8,7 +8,8 @@
 @endphp
 
 @section('title'){{ $siteName }}: Philippines Travel Guide to Destinations, Food and Stays @endsection
-@section('meta_description')Plan your Philippines trip with {{ number_format($s['guides']) }} local guides to destinations, tourist spots, food and festivals, backed by {{ number_format($s['reviews']) }} traveler reviews. Free to use.@endsection
+{{-- counts only when there is something to count (a fresh database has none), reviews only when real ones are published --}}
+@section('meta_description')Plan your Philippines trip with {{ $s['guides'] > 0 ? $fmt($s['guides']) . ' ' : '' }}local guides to destinations, tourist spots, food and festivals{{ $s['reviews'] > 0 ? ', backed by ' . number_format($s['reviews']) . ' traveler reviews' : '' }}. Free to use, no sign-up needed.@endsection
 @section('canonical'){{ url('/') }}@endsection
 @section('header_overlay', '1')
 @section('og_image'){{ asset('images/hero-palawan-1600.webp') }}@endsection
@@ -36,10 +37,17 @@
 
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-10 sm:pt-20 md:pt-28 md:pb-16 lg:pt-32 lg:pb-24">
         <div class="max-w-2xl">
+            @if($s['reviews'] > 0)
             <p class="inline-flex items-center gap-2 rounded-full bg-white/10 ring-1 ring-white/25 backdrop-blur px-3.5 py-1.5 text-xs sm:text-sm font-semibold">
                 <span class="sx-stars text-sun-300">{!! $stars() !!}</span>
                 {{ $s['rating'] }} from {{ number_format($s['reviews']) }} traveler reviews
             </p>
+            @elseif($s['guides'] > 0)
+            <p class="inline-flex items-center gap-2 rounded-full bg-white/10 ring-1 ring-white/25 backdrop-blur px-3.5 py-1.5 text-xs sm:text-sm font-semibold">
+                <svg class="w-4 h-4 text-sun-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-7.5-7-13a7 7 0 0 1 14 0c0 5.5-7 13-7 13z"/><circle cx="12" cy="8" r="2.5"/></svg>
+                {{ $fmt($s['guides']) }} local guides across the islands
+            </p>
+            @endif
             <h1 class="mt-6 font-extrabold tracking-tight text-[2.6rem] sm:text-6xl lg:text-[4.4rem]">7,641 islands.<br><span class="text-sun-300">One guide that knows them.</span></h1>
             <p class="mt-5 text-lg sm:text-xl leading-relaxed text-white/85 max-w-xl">Honest guides to where to go, what to eat and where to stay, written by travelers who have actually been there. Free to use, no sign-up.</p>
 
@@ -61,9 +69,20 @@
         </div>
     </div>
 
+    {{-- the counts that are above zero; the strip stays out when none are (a fresh database) --}}
+    @php
+        $sxStats = array_values(array_filter([
+            $s['guides'] > 0 ? [$fmt($s['guides']), 'local travel guides'] : null,
+            $s['spots'] > 0 ? [$fmt($s['spots']), 'tourist spots mapped'] : null,
+            $s['fiestas'] > 0 ? [$s['fiestas'], 'fiestas and festivals'] : null,
+        ]));
+        if ($sxStats) $sxStats[] = ['Free', 'no sign-up needed'];
+        $sxCols = [2 => 'md:grid-cols-2', 3 => 'md:grid-cols-3', 4 => 'md:grid-cols-4'][count($sxStats)] ?? 'md:grid-cols-4';
+    @endphp
+    @if($sxStats)
     <div class="relative border-t border-white/15 bg-ink-950/40 backdrop-blur-sm">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 md:grid-cols-4">
-            @foreach([[$fmt($s['guides']), 'local travel guides'], [$fmt($s['spots']), 'tourist spots mapped'], [$s['fiestas'], 'fiestas and festivals'], ['Free', 'no sign-up needed']] as $i => [$v, $l])
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 {{ $sxCols }}">
+            @foreach($sxStats as $i => [$v, $l])
                 <div class="py-4 md:py-5 {{ $i % 2 ? 'pl-4 md:pl-6 border-l border-white/10' : ($i ? 'md:pl-6 md:border-l md:border-white/10' : '') }}">
                     <p class="font-display text-xl md:text-2xl font-extrabold">{{ $v }}</p>
                     <p class="text-xs md:text-sm text-white/70">{{ $l }}</p>
@@ -71,6 +90,7 @@
             @endforeach
         </div>
     </div>
+    @endif
 </section>
 
 {{-- ============ TRENDING ============ --}}

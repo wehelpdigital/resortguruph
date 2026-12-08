@@ -13,7 +13,7 @@ class SitemapController extends Controller
 {
     public function index()
     {
-        $xml = Cache::remember('rg.sitemap.v8', 3600, function () {
+        $xml = Cache::remember('rg.sitemap.v9', 3600, function () {
             $guideImages = $this->guideImages();
             $photo = fn ($path) => ($path = trim((string) $path)) !== '' && \App\Support\GuideHtml::usable($p = preg_match('~^(https?:)?//|^/~', $path) ? $path : '/storage/' . ltrim($path, '/')) ? [\App\Support\Img::absolute($p)] : [];
             $urls = [
@@ -110,6 +110,8 @@ class SitemapController extends Controller
             $xml = '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
             $xml .= '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">' . "\n";
             foreach ($urls as $u) {
+                // a merged page that was published again still redirects: keep it out
+                if (\App\Support\Redirects::isRedirected($u['loc'])) continue;
                 $xml .= "  <url>\n";
                 $xml .= "    <loc>" . htmlspecialchars($u['loc']) . "</loc>\n";
                 $xml .= "    <lastmod>" . $u['lastmod'] . "</lastmod>\n";

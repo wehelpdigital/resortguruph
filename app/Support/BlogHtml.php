@@ -211,8 +211,13 @@ class BlogHtml
         $out = '<div class="bx-stays not-prose">';
         $seen = self::$shown + self::$reserved;
         $n = 0;
+        $hrefs = [];
         foreach ($grid->getElementsByTagName('a') as $a) {
             $href = self::localUrls($a->getAttribute('href'));
+            // a merged page links its replacement; one card per guide (two old pages can share a target)
+            $href = \App\Support\Redirects::target((string) parse_url($href, PHP_URL_PATH)) ?? $href;
+            if (isset($hrefs[$href])) continue;
+            $hrefs[$href] = true;
             $img = $a->getElementsByTagName('img')->item(0);
             $src = $img ? self::localUrls($img->getAttribute('src')) : '';
             $title = '';
