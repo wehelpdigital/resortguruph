@@ -1170,8 +1170,8 @@
     },
     {
         "id": "albay-pio-duran-tinapa-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "No reliable source could be read: the Inquirer report on the 3rd edition and albay.gov.ph return 403, Brigada sits behind a login, and the town website does not resolve; only an aggregator is readable.",
         "guide": false,
         "psgc": "050513000",
         "province": "Albay",
@@ -1191,7 +1191,7 @@
     },
     {
         "id": "albay-polangui-pulang-angui-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "050514000",
@@ -1204,7 +1204,8 @@
             "https://en.wikipedia.org/wiki/Polangui",
             "https://elgu-polangui-albay-news.e.gov.ph/polangui-tourism",
             "https://www.philatlas.com/luzon/r05/albay/polangui.html"
-        ]
+        ],
+        "slug": "pulang-angui-festival"
     },
     {
         "id": "albay-rapu-rapu-layag-festival",
@@ -1583,7 +1584,7 @@
     },
     {
         "id": "antique-san-remigio-aningalan-arts-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "060614000",
@@ -1599,12 +1600,13 @@
             "https://verafiles.org/articles/serendipitous-finding-visayan-rice-terraces-leads-uncovering",
             "https://tribune.net.ph/2026/04/12/arts-fest-returns-to-antiques-summer-capital",
             "https://thepoortraveler.net/?p=38760"
-        ]
+        ],
+        "slug": "aningalan-arts-festival"
     },
     {
         "id": "antique-tibiao-maninihon-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only one readable source (Senator Legarda's February 2019 release); a 2023 PIA report names the festival but could not be opened, and there is too little for a page.",
         "guide": false,
         "psgc": "060617000",
         "province": "Antique",
@@ -1625,8 +1627,8 @@
     },
     {
         "id": "antique-valderrama-panubason-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Too little readable material: Wikipedia has one line (citing the LGU page, which returns 403) and a feature site's short 2026 note; no news or LGU description could be read.",
         "guide": false,
         "psgc": "060618000",
         "province": "Antique",
@@ -1645,7 +1647,7 @@
     },
     {
         "id": "apayao-calanasan-lapat-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "148101000",
@@ -1666,11 +1668,12 @@
             "https://gurupress-cordillera.com/post/apayao-towns-showcase-best-products-tourism-attractions-thru-festival-booths",
             "https://www.ditosapilipinas.com/luzon/lifestyle-features/article/01/26/2024/apayao-cordillera-last-frontier/380",
             "https://www.dpwh.gov.ph/DPWH/sites/default/files/issuances/DO_80_s2020.pdf"
-        ]
+        ],
+        "slug": "lapat-festival"
     },
     {
         "id": "apayao-conner-panagbunga-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "148102000",
@@ -1687,11 +1690,12 @@
             "https://asc.edu.ph/conner-celebrates-61st-founding-anniversary-inaugurates-new-municipal-hall/",
             "https://gurupress-cordillera.com/post/apayao-towns-showcase-best-products-tourism-attractions-thru-festival-booths",
             "https://support-asc.com/college-history.php"
-        ]
+        ],
+        "slug": "panagbunga-festival"
     },
     {
         "id": "apayao-flora-kabinnulig-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "148103000",
@@ -1708,11 +1712,12 @@
             "https://baguioheraldexpressonline.com/flora-prepares-for-61st-founding-anniversary-kabinnulig-festival",
             "https://www.gurupress-cordillera.com/post/exciting-events-lined-up-for-2024-kabinnulig-festival-in-flora-apayao",
             "https://gurupress-cordillera.com/post/apayao-towns-showcase-best-products-tourism-attractions-thru-festival-booths"
-        ]
+        ],
+        "slug": "kabinnulig-festival"
     },
     {
         "id": "apayao-luna-say-am-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "148105000",
@@ -1740,11 +1745,12 @@
             "https://apayao.gov.ph/tourism/cuisine",
             "https://gurupress-cordillera.com/post/apayao-towns-showcase-best-products-tourism-attractions-thru-festival-booths",
             "https://mirror.pia.gov.ph/news/2024/02/16/yapayaos-lauded-for-their-solidarity-unity"
-        ]
+        ],
+        "slug": "say-am-festival"
     },
     {
         "id": "apayao-pudtol-pinya-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "148106000",
@@ -1769,12 +1775,13 @@
             "https://philippinebeaches.org/?p=12389",
             "https://triptheislands.com/?p=9085",
             "https://gurupress-cordillera.com/post/apayao-towns-showcase-best-products-tourism-attractions-thru-festival-booths"
-        ]
+        ],
+        "slug": "pinya-festival-pudtol"
     },
     {
         "id": "apayao-santa-marcela-balangkoy-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only one outlet could be read: every report (2023, 2024, 2025) is from Gurupress Cordillera; no second independent source turned up in three more searches, and the provincial and municipal sites refuse fetches",
         "guide": false,
         "psgc": "148107000",
         "province": "Apayao",
@@ -1966,7 +1973,7 @@
     },
     {
         "id": "bataan-dinalupihan-tubig-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "030804000",
@@ -1983,7 +1990,8 @@
             "https://en.wikivoyage.org/wiki/Bataan",
             "https://bataan.gov.ph/news/dinalupihan-eyes-mt-malasimbu-as-tourist-spot/",
             "https://transitpinas.com/under-the-cabusilan-sun-mt-malasimbo-366-bataan/"
-        ]
+        ],
+        "slug": "tubig-festival-dinalupihan"
     },
     {
         "id": "bataan-limay-pagbubunyi-festival",
@@ -2102,7 +2110,7 @@
     },
     {
         "id": "batangas-calaca-calacatchara-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "041007000",
@@ -2116,11 +2124,12 @@
             "https://www.beautyofthephilippines.com/calaca-church/",
             "https://www.diskurso.ph/geoguide/region-iv-a/batangas/city-of-calaca",
             "https://www.wowbatangas.com/?p=23983"
-        ]
+        ],
+        "slug": "calacatchara-festival"
     },
     {
         "id": "batangas-ibaan-les-kuhliembo-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "041010000",
@@ -2135,11 +2144,12 @@
             "https://mb.com.ph/2019/2/12/ibaan-celebrates-les-kuhliembo-festival",
             "https://enzothetraveler.blogspot.com/2025/04/easter-sunday-ibaan.html",
             "https://vigattintourism.com/tourism/articles/St-James-Parish-Church-Ibaan"
-        ]
+        ],
+        "slug": "leskuhliembo-festival"
     },
     {
         "id": "batangas-laurel-tilapia-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "041011000",
@@ -2161,7 +2171,8 @@
             "https://www.batangashistory.date/2018/09/fiestas.html",
             "https://gcatholic.org/churches/asia-east/64983",
             "https://www.batangashistory.date/2018/09/parishes-batangas.html"
-        ]
+        ],
+        "slug": "tilapia-festival-laurel"
     },
     {
         "id": "batangas-lemery-sigpawan-festival",
@@ -2232,8 +2243,8 @@
     },
     {
         "id": "batangas-mataasnakahoy-lumang-kinang-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only source is a 2012 WOWBatangas listing; no recent edition, news report or LGU listing found",
         "guide": false,
         "psgc": "041018000",
         "province": "Batangas",
@@ -2252,7 +2263,7 @@
     },
     {
         "id": "batangas-padre-garcia-kabakahan-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "041020000",
@@ -2267,7 +2278,8 @@
             "https://www.wowbatangas.com/?p=215",
             "https://www.batangashistory.date/2025/12/fr-vicente-garcia-cleric-after-whom.html",
             "https://www.thepoortraveler.net/laiya-batangas-travel-guide/"
-        ]
+        ],
+        "slug": "kabakahan-festival"
     },
     {
         "id": "batangas-rosario-sinukmani-festival",
@@ -2501,7 +2513,7 @@
     },
     {
         "id": "batangas-taysan-tinindag-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "041032000",
@@ -2517,7 +2529,8 @@
             "https://tribune.net.ph/2025/12/13/batangas-celebrated-ala-eh-festival-for-444th-founding-anniversary",
             "https://www.batangashistory.date/2018/09/fiestas.html",
             "https://en.wikivoyage.org/wiki/Batangas"
-        ]
+        ],
+        "slug": "tinindag-festival"
     },
     {
         "id": "batangas-tuy-kambingan-festival",
@@ -2659,8 +2672,8 @@
     },
     {
         "id": "benguet-kabayan-kiling-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "The only 2022 or later edition (Rappler on the 4th, November 2025) was seen in search results only; the page refused access. Retry if it can be read.",
         "guide": false,
         "psgc": "141107000",
         "province": "Benguet",
@@ -3273,8 +3286,8 @@
     },
     {
         "id": "bohol-ubay-ubay-ubay-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "No edition in 2022 or later found: Wikipedia cites only a 2013 LGU fiesta page and a 2019 Bohol Chronicle article, the provincial tourism page for Ubay lists no festival, and no LGU site could be reached.",
         "guide": false,
         "psgc": "071246000",
         "province": "Bohol",
@@ -3292,8 +3305,8 @@
     },
     {
         "id": "bukidnon-dangcagan-dangcagan-durian-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only one source: an Inquirer report on the 18th Durian Festival (August 2026) that describes nothing but free durian at the plaza; no second source and the LGU site (dangcaganbuk.gov.ph) does not resolve.",
         "guide": false,
         "psgc": "101303000",
         "province": "Bukidnon",
@@ -3400,8 +3413,8 @@
     },
     {
         "id": "bukidnon-valencia-golden-harvest-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only Wikipedia (unreferenced, gives January 6) and an aggregator name the Golden Harvest Festival; the city's own site and recent news describe Charter Day (January 12) without a festival program.",
         "guide": false,
         "psgc": "101321000",
         "province": "Bukidnon",
@@ -3422,7 +3435,7 @@
     },
     {
         "id": "bulacan-angat-gulayangat-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "031401000",
@@ -3443,11 +3456,12 @@
             "https://en.wikivoyage.org/wiki/Bulacan",
             "https://en.wikipedia.org/wiki/Angat_River",
             "https://tribune.net.ph/2026/04/03/sta-lucia-river-swimmers"
-        ]
+        ],
+        "slug": "gulayangat-festival"
     },
     {
         "id": "bulacan-balagtas-balagtasan-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "031402000",
@@ -3464,7 +3478,8 @@
             "https://docs.congress.hrep.online/legisdocs/basic_19/HB04223.pdf",
             "https://www.filipinaslibrary.org.ph/biblio/2220",
             "https://bulacan.gov.ph/tatak-bulakenyo-products/"
-        ]
+        ],
+        "slug": "balagtasan-festival"
     },
     {
         "id": "bulacan-baliuag-buntal-hat-festival",
@@ -3558,7 +3573,7 @@
     },
     {
         "id": "bulacan-guiguinto-halamanan-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "031408000",
@@ -3576,7 +3591,8 @@
             "https://www.philstar.com/nation/381295/guiguinto-celebrates-halamanan-festival",
             "https://bulacan.gov.ph/tatak-bulakenyo-products/",
             "https://carillon-wolverine-mhbs.squarespace.com/blog/malolos-food-trip-citangs-eurobake-inipit-mercys-empanada-de-kaliskis"
-        ]
+        ],
+        "slug": "halamanan-festival"
     },
     {
         "id": "bulacan-hagonoy-palaisdaan-festival",
@@ -3647,8 +3663,8 @@
     },
     {
         "id": "bulacan-meycauayan-liputan-barrio-fiesta",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "A barangay patron fiesta for the Mahal na Senor (novena and fluvial procession), not a festival with a name of its own; only an unreferenced Wikipedia section describes it.",
         "guide": false,
         "psgc": "031412000",
         "province": "Bulacan",
@@ -3781,8 +3797,8 @@
     },
     {
         "id": "cagayan-abulug-tata-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only the provincial tourism listing names it (a yearly May festival giving thanks for the nipa palm); no program, no dated edition and no second source found, and the Visit Cagayan pages would not load.",
         "guide": false,
         "psgc": "021501000",
         "province": "Cagayan",
@@ -3801,8 +3817,8 @@
     },
     {
         "id": "cagayan-alcala-pasayak-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only one source, a PIA report on the 2023 activities (song and dance contest kick-off at the St. Philomene school grounds per the search snippet), and it could not be opened; no second source found.",
         "guide": false,
         "psgc": "021502000",
         "province": "Cagayan",
@@ -3823,8 +3839,8 @@
     },
     {
         "id": "cagayan-aparri-aramang-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "No edition found since 2012: the RDC2 report covers the 4th Aramang Festival (May 1 to 12, 2012, with the 332nd town fiesta); the Cagayan tourism page that lists it could not be opened.",
         "guide": false,
         "psgc": "021505000",
         "province": "Cagayan",
@@ -3845,8 +3861,8 @@
     },
     {
         "id": "cagayan-baggao-abbaggaoan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only the Cagayan tourism listing (seen in search results, page would not load) names it as Baggao's festival on February 15; no program, edition or second source found.",
         "guide": false,
         "psgc": "021506000",
         "province": "Cagayan",
@@ -3866,8 +3882,8 @@
     },
     {
         "id": "cagayan-ballesteros-patupat-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only the Cagayan tourism listing (May 3, street dance, float parade, patupat making and eating contests) describes it, and that page would not load; no edition from 2022 or later and no second source found.",
         "guide": false,
         "psgc": "021507000",
         "province": "Cagayan",
@@ -3885,7 +3901,7 @@
     },
     {
         "id": "cagayan-buguey-crab-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "021508000",
@@ -3904,11 +3920,12 @@
             "https://gcatholic.org/churches/asia-east/59699",
             "https://www.filipinaslibrary.org.ph/biblio/6731",
             "https://traveling-up.com/lakbay-norte-diaries-buguey-and-claveria"
-        ]
+        ],
+        "slug": "buguey-crab-festival"
     },
     {
         "id": "cagayan-buguey-malaga-and-guraman-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "021508000",
@@ -3927,7 +3944,8 @@
             "https://gcatholic.org/churches/asia-east/59699",
             "https://www.filipinaslibrary.org.ph/biblio/6731",
             "https://traveling-up.com/lakbay-norte-diaries-buguey-and-claveria"
-        ]
+        ],
+        "slug": "malaga-and-guraman-festival"
     },
     {
         "id": "cagayan-calayan-piding-festival",
@@ -3971,8 +3989,8 @@
     },
     {
         "id": "cagayan-claveria-labig-palma-brava-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Still held (the LGU site thanks volunteers for the 2023 Lakay-Lakay Labig Festival and notes the town seal was launched at the 2015 edition), but no source gives its dates, program or story: too little for a page.",
         "guide": false,
         "psgc": "021511000",
         "province": "Cagayan",
@@ -3992,8 +4010,8 @@
     },
     {
         "id": "cagayan-enrile-peanut-festival-mappalabbet",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Yearly with the August 5 fiesta since 2019 (2022 edition on the provincial site), but readable sources describe only a farmers congress and a peanut cooking contest: too little for a page.",
         "guide": false,
         "psgc": "021512000",
         "province": "Cagayan",
@@ -4012,8 +4030,8 @@
     },
     {
         "id": "cagayan-gattaran-djanggo-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only a one-line Tourism Promotions Board calendar entry and a Wikipedia photo caption; no LGU page, news report or recent edition found, far short of a page.",
         "guide": false,
         "psgc": "021513000",
         "province": "Cagayan",
@@ -4098,7 +4116,7 @@
     },
     {
         "id": "cagayan-piat-sambali-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "021520000",
@@ -4113,12 +4131,13 @@
             "https://tribune.net.ph/2025/08/17/piat-cagayan-pilgrimage-heart-of-the-north",
             "https://newsinfo.inquirer.net/226780/devotion-to-lady-of-piat",
             "https://www.livelifeandlove.com/2018/12/03"
-        ]
+        ],
+        "slug": "sambali-festival"
     },
     {
         "id": "cagayan-rizal-padekat-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only a two-line provincial tourism listing and a 2023 provincial post naming the 8th edition were found; not enough material for a page, and both provincial sites refused the fetch.",
         "guide": false,
         "psgc": "021521000",
         "province": "Cagayan",
@@ -4160,8 +4179,8 @@
     },
     {
         "id": "cagayan-santa-teresita-namunit-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only one readable source names the festival (PTV, 2018); the PIA 2024 feature and DILG Region 2 report that confirm the 2024 edition refuse automated fetches.",
         "guide": false,
         "psgc": "021525000",
         "province": "Cagayan",
@@ -4179,8 +4198,8 @@
     },
     {
         "id": "cagayan-santo-nino-sagat-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only a provincial calendar entry for a January 16 patronal fiesta that says details are still to come; no other source describes it.",
         "guide": false,
         "psgc": "021526000",
         "province": "Cagayan",
@@ -4198,8 +4217,8 @@
     },
     {
         "id": "cagayan-tuao-san-roque-fiesta-and-parabur-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "A patronal fiesta for San Roque with a Parabur street dance that no readable source describes; only provincial calendar lines and a 2023 provincial post on the fiesta opening.",
         "guide": false,
         "psgc": "021528000",
         "province": "Cagayan",
@@ -4359,8 +4378,8 @@
     },
     {
         "id": "camarines-norte-jose-panganiban-mambulawan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only a short Tourism Promotions Board listing (October 6 and 7, with the Rosary feast); no LGU page, news report or recent edition found, not enough for a page.",
         "guide": false,
         "psgc": "051605000",
         "province": "Camarines Norte",
@@ -4380,8 +4399,8 @@
     },
     {
         "id": "camarines-norte-labo-busig-on-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "No edition found since 2019; the readable sources are a Wikipedia list entry and a 2020 travel blog, and the TPB and Inquirer listings refused the fetch.",
         "guide": false,
         "psgc": "051606000",
         "province": "Camarines Norte",
@@ -4402,8 +4421,8 @@
     },
     {
         "id": "camarines-norte-mercedes-kadagatan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "No edition found since 2014 (Philstar, 17th Kadagatan Fish-tival); TPB lists it for August 1 to 8 but no recent report or LGU page was found.",
         "guide": false,
         "psgc": "051607000",
         "province": "Camarines Norte",
@@ -4467,8 +4486,8 @@
     },
     {
         "id": "camarines-norte-talisay-paruyan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only Wikipedia (a few lines) and travel listings describe it; no LGU page, news report or dated recent edition found, not enough for a page.",
         "guide": false,
         "psgc": "051611000",
         "province": "Camarines Norte",
@@ -4804,7 +4823,7 @@
     },
     {
         "id": "capiz-cuartero-agdahanay-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "061901000",
@@ -4821,12 +4840,13 @@
             "https://www.theoldchurches.com/?p=3362",
             "https://cmpg.upv.edu.ph/heritage-location/capiz/cuartero/",
             "https://newsinfo.inquirer.net/999107/this-weeks-festivals-june-10-16-2018"
-        ]
+        ],
+        "slug": "agdahanay-festival"
     },
     {
         "id": "capiz-dao-pasalamat-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Too little material: only the Capture Capiz page describes Dao's Pasalamat fiesta (September 14 to 22 for Sto. Tomas de Villanueva); Wikipedia only lists the name, and no LGU page, news report or recent edition was found.",
         "guide": false,
         "psgc": "061902000",
         "province": "Capiz",
@@ -4845,8 +4865,8 @@
     },
     {
         "id": "capiz-dumalag-dinagsa-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only one usable source: Capture Capiz (last Sunday of January, Child Jesus, sponsored by the Sison family since the 1940s); the old municipal Weebly page gives a conflicting fluvial-parade account, and no news, LGU page or 2022+ edition was found.",
         "guide": false,
         "psgc": "061903000",
         "province": "Capiz",
@@ -4870,7 +4890,7 @@
     },
     {
         "id": "capiz-dumarao-padagyaw-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "061904000",
@@ -4888,12 +4908,13 @@
             "https://capturecapiz.github.io/capturecapiz/f-dumarao.html",
             "https://capturecapiz.github.io/capturecapiz/sandok.html",
             "https://www.dailyguardian.com.ph/blog/dumarao-wins-capiztahan-2025-maragtas-cultural-and-historical-parade"
-        ]
+        ],
+        "slug": "padagyaw-festival"
     },
     {
         "id": "capiz-ivisan-buyloganay-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Too little material: Capture Capiz, the LGU's 2014 history blog and a ferry company blog give only the patron (St. Nicholas of Tolentino), the September 5 to 10 dates and the meaning of the permanent theme; no program or report of a 2022+ edition was found.",
         "guide": false,
         "psgc": "061905000",
         "province": "Capiz",
@@ -4918,7 +4939,7 @@
     },
     {
         "id": "capiz-jamindan-binuligay-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "061906000",
@@ -4940,11 +4961,12 @@
             "https://capturecapiz.github.io/capturecapiz/1-suhoton.html",
             "https://capturecapiz.github.io/capturecapiz/1-uway.html",
             "https://capturecapiz.github.io/capturecapiz/f-jamindan.html"
-        ]
+        ],
+        "slug": "binuligay-fiesta"
     },
     {
         "id": "capiz-ma-ayon-hil-o-hil-o-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "061907000",
@@ -4960,12 +4982,13 @@
             "https://capturecapiz.github.io/capturecapiz/f-maayon.html",
             "https://dailyguardian.com.ph/?p=330761",
             "https://mirror.pia.gov.ph/features/2021/07/13/capiz-kitchen-adventure"
-        ]
+        ],
+        "slug": "hil-o-hil-o-festival"
     },
     {
         "id": "capiz-mambusao-inilusan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Too little material: only short listings (Capture Capiz, Wikipedia, a church directory, a ferry company blog) and a 2015 campus blog on the Mr. and Ms. Inilusan pageant; no program or report of a 2022+ edition was found.",
         "guide": false,
         "psgc": "061908000",
         "province": "Capiz",
@@ -4986,8 +5009,8 @@
     },
     {
         "id": "capiz-panay-lingga-anay-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only Capture Capiz and a ferry company blog could be read; the PIA's April 2023 reports on the Lingga-anay (May 1 to 4) would not open (connection refused), so there is no second solid source or program detail.",
         "guide": false,
         "psgc": "061909000",
         "province": "Capiz",
@@ -5014,8 +5037,8 @@
     },
     {
         "id": "capiz-pilar-tagbu-an-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Too little material: only Capture Capiz, a ferry company blog and a church directory mention the Tagbu-an Festival (Trinity Sunday fiesta); no LGU page, news report or recent edition was found.",
         "guide": false,
         "psgc": "061911000",
         "province": "Capiz",
@@ -5044,7 +5067,7 @@
     },
     {
         "id": "capiz-pontevedra-guyum-guyuman-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "061912000",
@@ -5062,11 +5085,12 @@
             "https://capturecapiz.github.io/capturecapiz/f-pontevedra.html",
             "https://traveling-up.com/travel-guide-capiz",
             "https://www.philatlas.com/visayas/r06/capiz/pontevedra.html"
-        ]
+        ],
+        "slug": "guyum-guyuman-festival"
     },
     {
         "id": "capiz-president-roxas-sinaot-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "061913000",
@@ -5085,7 +5109,8 @@
             "https://cmpg.upv.edu.ph/heritage-location/capiz/president-roxas/",
             "https://mygotravel.blogspot.com/2014/02/tourism.html",
             "https://www.philatlas.com/visayas/r06/capiz/president-roxas.html"
-        ]
+        ],
+        "slug": "sinaot-festival"
     },
     {
         "id": "capiz-roxas-city-sinadya-festival-sinadya-sa-halaran",
@@ -5159,8 +5184,8 @@
     },
     {
         "id": "capiz-sigma-hil-o-hanay-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only the provincial tourism pages could be read; the GMA Regional TV page on the 2024 edition returns 404, The News Today feature fails on a certificate error and capiz.gov.ph refuses (403).",
         "guide": false,
         "psgc": "061916000",
         "province": "Capiz",
@@ -5183,7 +5208,7 @@
     },
     {
         "id": "capiz-tapaz-patabang-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "061917000",
@@ -5202,12 +5227,13 @@
             "https://www.lakwatsero.com/?p=17431",
             "https://www.sunstar.com.ph/more-articles/10-reasons-why-you-should-visit-capiz",
             "https://es.scribd.com/doc/254472583/Tapaz-Capiz-Paper"
-        ]
+        ],
+        "slug": "patabang-festival"
     },
     {
         "id": "capiz-tapaz-sirinadya-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only a one-line provincial calendar entry and an uncited Wikipedia line, which disagree on what it honors; no edition report and far too little for a page.",
         "guide": false,
         "psgc": "061917000",
         "province": "Capiz",
@@ -5229,8 +5255,8 @@
     },
     {
         "id": "capiz-tapaz-tinuom-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only an uncited Wikipedia line (Barangay San Nicolas, December, St. Nicholas of Myra); no LGU, provincial or news source and no edition found.",
         "guide": false,
         "psgc": "061917000",
         "province": "Capiz",
@@ -5252,8 +5278,8 @@
     },
     {
         "id": "catanduanes-bagamanoc-manok-manok-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "No edition found since a 2011 Philstar list mention; no LGU or provincial page describes it, and the only description is a travel blog.",
         "guide": false,
         "psgc": "052001000",
         "province": "Catanduanes",
@@ -5303,8 +5329,8 @@
     },
     {
         "id": "catanduanes-caramoran-sugbo-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only travel blogs and a 2012 Manila Times list name it; no LGU page, news report or edition since then found.",
         "guide": false,
         "psgc": "052004000",
         "province": "Catanduanes",
@@ -5326,8 +5352,8 @@
     },
     {
         "id": "catanduanes-gigmoto-umasilhag-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only a 2016 travel blog and a 2012 Manila Times list mention it; LGU site offline, no edition since found.",
         "guide": false,
         "psgc": "052005000",
         "province": "Catanduanes",
@@ -5373,8 +5399,8 @@
     },
     {
         "id": "catanduanes-panganiban-kinis-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only a travel blog and a 2012 Manila Times list mention it; LGU site unreachable, no date or edition found.",
         "guide": false,
         "psgc": "052007000",
         "province": "Catanduanes",
@@ -5559,7 +5585,7 @@
     },
     {
         "id": "cavite-carmona-sorteo-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "042104000",
@@ -5576,7 +5602,8 @@
             "https://businessmirror.com.ph/caviteno-cuisine-showcased-in-proba-cavite-comida/",
             "https://dioceseofimus.org/parishes/80",
             "https://mb.com.ph/2023/6/2/carmona-cavite-the-first-lgu-to-adopt-paleng-qr-ph-plus-in-south-luzon"
-        ]
+        ],
+        "slug": "sorteo-festival"
     },
     {
         "id": "cavite-cavite-city-regada-festival",
@@ -5605,7 +5632,7 @@
     },
     {
         "id": "cavite-dasmarinas-city-paru-paro-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "042106000",
@@ -5621,7 +5648,8 @@
             "https://www.philstar.com/travel-and-tourism/2015/10/17/1511803/old-world-charm-museo-de-la-salle",
             "https://mirror.pia.gov.ph/news/2022/12/04/paru-paro-festival-invigorates-city-of-dasmarinas",
             "https://ptvnews.ph/float-parade-pageant-to-highlight-7th-paru-paro-fest"
-        ]
+        ],
+        "slug": "paru-paro-festival"
     },
     {
         "id": "cavite-general-trias-city-valenciana-festival",
@@ -5671,8 +5699,8 @@
     },
     {
         "id": "cavite-magallanes-muscovado-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Newest edition found is 2019 (PNA, 103rd anniversary); LGU site offline, no 2022 or later edition or LGU listing found.",
         "guide": false,
         "psgc": "042112000",
         "province": "Cavite",
@@ -5736,7 +5764,7 @@
     },
     {
         "id": "cavite-gen-mariano-alvarez-kabuteno-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "042123000",
@@ -5749,12 +5777,13 @@
             "https://en.wikipedia.org/wiki/General_Mariano_Alvarez",
             "https://manilatimes.net/2024/03/11/regions/kabuteno-festival-highlight-of-gmas-43rd-anniversary/1936297",
             "https://lutongcavite.blogspot.com/p/cavite-festivals.html"
-        ]
+        ],
+        "slug": "kabutenyo-festival"
     },
     {
         "id": "cebu-alcantara-bahandi-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Beyond two short SunStar blurbs on the 2023 Pasigarbo, only festival-listing and church blogs describe it; too little sourced material.",
         "guide": false,
         "psgc": "072201000",
         "province": "Cebu",
@@ -5772,7 +5801,7 @@
     },
     {
         "id": "cebu-alcoy-siloy-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "072202000",
@@ -5786,11 +5815,12 @@
             "https://sugbo.ph/2022/mt-campetra-alcoy",
             "https://suroy.ph/a-sea-of-clouds-in-mt-campetra-in-alcoy-cebu",
             "https://www.sunstar.com.ph/cebu/salt-memory-and-the-pull-of-tinabal"
-        ]
+        ],
+        "slug": "siloy-festival"
     },
     {
         "id": "cebu-alegria-kawayan-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "072203000",
@@ -5806,11 +5836,12 @@
             "https://thecebuano.com/2017/03/03/5-must-visit-spots-in-alegria/",
             "https://www.lakwatsero.com/adventures/cebu-canyoneering/",
             "https://www.philstar.com/the-freeman/cebu-news/2016/03/02/1559032/canyoneering-kanlaob-river-regulations-take-effect-month"
-        ]
+        ],
+        "slug": "kawayan-festival-alegria"
     },
     {
         "id": "cebu-aloguinsan-kinsan-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "072204000",
@@ -5824,11 +5855,12 @@
             "https://suroy.ph/bojo-river-cruise-is-an-enchanting-experience/",
             "https://sugbo.ph/?p=36444",
             "https://mycebu.ph/article/aloguinsan-eco-tours/"
-        ]
+        ],
+        "slug": "kinsan-festival"
     },
     {
         "id": "cebu-argao-la-torta-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "072205000",
@@ -5843,7 +5875,8 @@
             "https://www.theoldchurches.com/?p=314",
             "https://weekend.sunstar.com.ph/blog/2016/04/10/awesome-argao/",
             "https://www.gmanetwork.com/news/newstv/biyahenidrew/535148/wow-argao-a-biyahe-ni-drew-itinerary/story"
-        ]
+        ],
+        "slug": "la-torta-festival"
     },
     {
         "id": "cebu-badian-banig-festival",
@@ -5890,7 +5923,7 @@
     },
     {
         "id": "cebu-bantayan-palawod-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "072209000",
@@ -5910,7 +5943,8 @@
             "https://pia.gov.ph/features/2024/04/30/taguangkan-a-must-try-in-bantayan-island-cebu",
             "https://newsinfo.inquirer.net/?p=378177",
             "https://en.wikivoyage.org/wiki/Bantayan_Island"
-        ]
+        ],
+        "slug": "palawod-festival"
     },
     {
         "id": "cebu-barili-panumod-festival",
@@ -5975,7 +6009,7 @@
     },
     {
         "id": "cebu-borbon-tuba-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "072213000",
@@ -5989,7 +6023,8 @@
             "https://www.festivalscape.com/?p=3940",
             "https://suroy.ph/masters-dragon-peak-live-the-pirate-life-in-borbon-cebu/",
             "https://philstar.com/cebu-news/2009/01/11/430530/borbon-town-names-festival-after-its-river"
-        ]
+        ],
+        "slug": "tuba-festival-borbon"
     },
     {
         "id": "cebu-carcar-city-kabkaban-festival",
@@ -6016,7 +6051,7 @@
     },
     {
         "id": "cebu-catmon-budbod-kabog-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "072216000",
@@ -6031,12 +6066,13 @@
             "https://www.journeyera.com/esoy-hot-spring-katinggo-falls/",
             "https://www.journeyera.com/?p=23147",
             "https://theoldchurches.com/?p=435"
-        ]
+        ],
+        "slug": "budbod-kabog-festival"
     },
     {
         "id": "cebu-compostela-queseo-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Replaced: the Cebu Provincial Board's Ordinance No. 11, s. 2024 made the Kumbira sa Compostela Festival the town's official festival in place of the Queseo Festival (launched July 21, 2024).",
         "guide": false,
         "psgc": "072218000",
         "province": "Cebu",
@@ -6074,7 +6110,7 @@
     },
     {
         "id": "cebu-cordova-dinagat-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "072220000",
@@ -6090,7 +6126,8 @@
             "https://philstar.com/cebu-news/2017/02/14/1671941/cordova-cebu-10000-roses-caf-opens-people-troop-selfies",
             "https://cebuinsights.com/food/cafe/cordova-10000-roses-cafe-reopens/",
             "https://philstar.com/lifestyle/travel-and-tourism/2002/11/10/183387/nalusuan-next-diving-haven"
-        ]
+        ],
+        "slug": "dinagat-festival-cordova"
     },
     {
         "id": "cebu-daanbantayan-haladaya-festival",
@@ -6139,7 +6176,7 @@
     },
     {
         "id": "cebu-danao-city-karansa-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "072223000",
@@ -6155,11 +6192,12 @@
             "https://danaocity.gov.ph/2024/09/15/danao-city-celebrates-karansa-festival-2024/",
             "https://mb.com.ph/2025/09/18/danao-city-all-set-for-45th-karansa-festival-on-sunday",
             "https://www.realjourneytravels.com/places/danasan-eco-adventure-park/"
-        ]
+        ],
+        "slug": "karansa-festival"
     },
     {
         "id": "cebu-dumanjug-bisnok-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "072224000",
@@ -6175,12 +6213,13 @@
             "https://www.philstar.com/opinion/2025/10/04/2477379/fiesta-dumanjug-home-great-governors-contractors",
             "https://www.sunstar.com.ph/superbalita-cebu/bisnok-festival-winners-2026",
             "https://pamasahe.com/routes/tangil-dumanjug-bulado-guihulngan-negros-island-shipping-corporation-schedule-fares"
-        ]
+        ],
+        "slug": "bisnok-festival"
     },
     {
         "id": "cebu-ginatilan-ginatilan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Not enough festival material for a page: sources give only the meaning of Hinatdan, a generic activity list and conflicting dates (week after Holy Week on the old LGU site, second week of March in listings), and no edition report.",
         "guide": false,
         "psgc": "072225000",
         "province": "Cebu",
@@ -6223,7 +6262,7 @@
     },
     {
         "id": "cebu-malabuyoc-binuyocan-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "072229000",
@@ -6240,7 +6279,8 @@
             "https://sugbo.ph/?p=119382",
             "https://www.festivalscape.com/?p=4236",
             "https://mycebu.ph/article/palagsing-samboan-cebu-delicacy/"
-        ]
+        ],
+        "slug": "buyoc-festival"
     },
     {
         "id": "cebu-mandaue-city-panagtagbo-festival",
@@ -6271,8 +6311,8 @@
     },
     {
         "id": "cebu-medellin-katubhan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Too little material: sources give only a one-line description (thanksgiving to the Santo Nino for the sugarcane harvest, parade and street dancing on April 27).",
         "guide": false,
         "psgc": "072231000",
         "province": "Cebu",
@@ -6293,7 +6333,7 @@
     },
     {
         "id": "cebu-minglanilla-sugat-kabanhawan-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "072232000",
@@ -6309,7 +6349,8 @@
             "https://en.wikipedia.org/wiki/Anjo_World",
             "https://newsinfo.inquirer.net/683682/cebu-towns-easter-ritual-goes-traditional",
             "https://en.wikipedia.org/wiki/Puso"
-        ]
+        ],
+        "slug": "sugat-kabanhawan-festival"
     },
     {
         "id": "cebu-moalboal-kagasangan-festival",
@@ -6408,8 +6449,8 @@
     },
     {
         "id": "cebu-pilar-pamugsay-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Too little material: only a festival-listing site and a short 2023 Pasigarbo sa Sugbo blurb describe it; no LGU page or news report on the town festival found.",
         "guide": false,
         "psgc": "072236000",
         "province": "Cebu",
@@ -6430,8 +6471,8 @@
     },
     {
         "id": "cebu-pinamungajan-pinamuohan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Too little material: one 2008 news preview of the first edition, a Wikipedia line and a 2023 Pasigarbo blurb; the rest is a listing site and a blog.",
         "guide": false,
         "psgc": "072237000",
         "province": "Cebu",
@@ -6447,7 +6488,7 @@
     },
     {
         "id": "cebu-poro-tagbo-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "072238000",
@@ -6466,12 +6507,13 @@
             "https://www.pinoytravelogue.com/2016/02/buho-rock-resort-camotes-island.html",
             "https://www.sunstar.com.ph/superbalita-cebu/ang-tago-nga-mga-busay-sa-camotes",
             "https://www.pressreader.com/philippines/the-freeman/20150125/282213714223148"
-        ]
+        ],
+        "slug": "panagbagat-festival"
     },
     {
         "id": "cebu-ronda-panginabuhi-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "No edition found since 2018: the Panginabuhi Festival was replaced by a Humba Festival, which only a 2023 Pasigarbo blurb and a festival-listing site describe.",
         "guide": false,
         "psgc": "072239000",
         "province": "Cebu",
@@ -6491,8 +6533,8 @@
     },
     {
         "id": "cebu-san-fernando-sikoy-sikoy-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Too little material for a page: still held (Pasigarbo 2023 and 2024), but sources give only the name's meaning, its 2008 start and 2017 revival as a schools dance contest.",
         "guide": false,
         "psgc": "072241000",
         "province": "Cebu",
@@ -6510,7 +6552,7 @@
     },
     {
         "id": "cebu-san-francisco-soli-soli-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "072242000",
@@ -6529,11 +6571,12 @@
             "https://showcaves.com/english/ph/showcaves/Timubo.html",
             "https://www.lakwatsero.com/?p=3527",
             "https://www.sunstar.com.ph/cebu/wenceslao-a-visit-to-camotes"
-        ]
+        ],
+        "slug": "soli-soli-festival"
     },
     {
         "id": "cebu-san-remigio-lapyahan-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "072243000",
@@ -6555,7 +6598,8 @@
             "https://philippinetravelnotes.blogspot.com/2009/09/north-cebu-tour-san-remigio-church.html",
             "https://www.parishph.com/2022/07/san-juan-nepomuceno-parish-san-remegio.html",
             "https://mb.com.ph/2025/11/17/69-quake-damaged-church-in-cebu-unrepairable"
-        ]
+        ],
+        "slug": "lapyahan-festival"
     },
     {
         "id": "cebu-santa-fe-panuhug-festival",
@@ -6899,8 +6943,8 @@
     },
     {
         "id": "cotabato-libungan-kaumahan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "No edition found; only Wikipedia, citing a 2014 copy of the LGU site, describes it, and the current LGU site no longer lists it.",
         "guide": false,
         "psgc": "124705000",
         "province": "Cotabato",
@@ -6917,8 +6961,8 @@
     },
     {
         "id": "cotabato-libungan-samayaan-aroman-manobo-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "No edition found; only Wikipedia, citing the old LGU festivals page (now 404), describes it in one sentence.",
         "guide": false,
         "psgc": "124705000",
         "province": "Cotabato",
@@ -6935,8 +6979,8 @@
     },
     {
         "id": "cotabato-makilala-sinabbadan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only passing mentions with the founding anniversary (Tribune, October 7, 2022); no source describes what the festival is, and the LGU tourism page does not name it.",
         "guide": false,
         "psgc": "124707000",
         "province": "Cotabato",
@@ -6956,8 +7000,8 @@
     },
     {
         "id": "cotabato-matalam-sallah-mat-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only the LGU homepage describes it (name meaning, December 29 street dance with the foundation anniversary); no second source or report of any edition.",
         "guide": false,
         "psgc": "124708000",
         "province": "Cotabato",
@@ -6975,7 +7019,7 @@
     },
     {
         "id": "cotabato-midsayap-halad-sa-santo-nino-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "124709000",
@@ -6992,12 +7036,13 @@
             "https://www.lakwatsero.com/?p=16855",
             "https://cotabatoprov.gov.ph/2018/11/26/260/",
             "https://www.mindanews.com/feature/2011/09/feature-north-cotabato-flavors-of-the-road/"
-        ]
+        ],
+        "slug": "halad-sa-santo-nino-festival-midsayap"
     },
     {
         "id": "cotabato-mlang-kawayan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "The town's festival is the Kawayanan Festival (holiday proclamations for December 2, 2022 and December 7, 2023), but the only description of its program is a 2011 Inquirer report; not enough current material.",
         "guide": false,
         "psgc": "124710000",
         "province": "Cotabato",
@@ -7019,8 +7064,8 @@
     },
     {
         "id": "cotabato-pigkawayan-pakaragyan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only an aggregator listing (festivalscape) names it among the founding anniversary activities; no LGU, news or other source describes it.",
         "guide": false,
         "psgc": "124711000",
         "province": "Cotabato",
@@ -7038,8 +7083,8 @@
     },
     {
         "id": "cotabato-pikit-kapagana-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "An activity of the provincial Kalivungan Festival (existing page kalivungan-festival) rather than a Pikit town festival; the only Pikit edition found is 2017, and recent Kalivungan reports name it without venue or detail.",
         "guide": false,
         "psgc": "124712000",
         "province": "Cotabato",
@@ -7093,7 +7138,7 @@
     },
     {
         "id": "davao-de-oro-compostela-buganihan-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "118201000",
@@ -7108,12 +7153,13 @@
             "https://davaodeoro.gov.ph/2026/08/06/mt-tambuyong-gi-andam-na-isip-tourism-destination/",
             "https://www.sunstar.com.ph/davao/feature/compostela-successfully-holds-74th-araw-16th-buganihan-fest",
             "https://davaodeoro.gov.ph/eatventures-highland-to-valley/"
-        ]
+        ],
+        "slug": "buganihan-festival"
     },
     {
         "id": "davao-de-oro-laak-laak-cave-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "No edition found since 2018 (SunStar on the July 27 to 29, 2018 festival); no 2022 or later coverage, and the provincial site is behind a Cloudflare check.",
         "guide": false,
         "psgc": "118202000",
         "province": "Davao de Oro",
@@ -7130,8 +7176,8 @@
     },
     {
         "id": "davao-de-oro-maco-kaimonan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "No readable source shows an edition since 2021 or gives enough material; the provincial festival page is behind a Cloudflare check.",
         "guide": false,
         "psgc": "118204000",
         "province": "Davao de Oro",
@@ -7152,8 +7198,8 @@
     },
     {
         "id": "davao-de-oro-maragusan-pyagsawitan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Real and current (30th edition in 2025) but not enough readable material: one short SunStar PR item and a Manila Bulletin listing; the provincial and TPB pages refused.",
         "guide": false,
         "psgc": "118205000",
         "province": "Davao de Oro",
@@ -7177,8 +7223,8 @@
     },
     {
         "id": "davao-de-oro-monkayo-kariyawan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "No readable source beyond one unreferenced Wikipedia line; no news coverage found and the provincial page is behind a Cloudflare check.",
         "guide": false,
         "psgc": "118207000",
         "province": "Davao de Oro",
@@ -7196,8 +7242,8 @@
     },
     {
         "id": "davao-de-oro-monkayo-monkayo-fiesta",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Patron saint feast day (St. Ignatius de Loyola, July 31), not a festival with a name of its own.",
         "guide": false,
         "psgc": "118207000",
         "province": "Davao de Oro",
@@ -7215,8 +7261,8 @@
     },
     {
         "id": "davao-de-oro-montevista-diwanag-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "No edition since 2019 found in a readable source; the provincial site, which appears in search results to list it in December 2024, is behind a Cloudflare check.",
         "guide": false,
         "psgc": "118208000",
         "province": "Davao de Oro",
@@ -7234,8 +7280,8 @@
     },
     {
         "id": "davao-de-oro-nabunturan-simballay-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "No reliable readable source with a 2022 or later edition or enough detail: only personal blogs; MindaNews refused (403) and the provincial page is behind a Cloudflare check.",
         "guide": false,
         "psgc": "118209000",
         "province": "Davao de Oro",
@@ -7257,7 +7303,7 @@
     },
     {
         "id": "davao-de-oro-nabunturan-bulawan-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "118209000",
@@ -7276,7 +7322,8 @@
             "https://www.sunstar.com.ph/davao/feature/19th-bulawan-festival-28th-founding-anniversary-highlight-true-wealth-of-davao-de-oro",
             "https://marianiedo.blogspot.com/2025/12/simballay-festival.html",
             "https://edgedavao.net/destinations/2010/09/compostela-valley-province-of-natural-wonders/"
-        ]
+        ],
+        "slug": "bulawan-festival"
     },
     {
         "id": "davao-de-oro-new-bataan-sallupongan-festival",
@@ -7299,8 +7346,8 @@
     },
     {
         "id": "davao-de-oro-pantukan-pasaka-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Still held (19th edition 2021, 23rd in 2025, per presidential proclamations) but too little readable material: the only description is the provincial events page, which refuses fetches, and no news report on the program turned up",
         "guide": false,
         "psgc": "118211000",
         "province": "Davao de Oro",
@@ -7322,8 +7369,8 @@
     },
     {
         "id": "davao-del-norte-carmen-kahayag-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "No edition found since 2019 (the 9th, NewsLine, December 2019); two searches found nothing later",
         "guide": false,
         "psgc": "112303000",
         "province": "Davao del Norte",
@@ -7380,7 +7427,7 @@
     },
     {
         "id": "davao-del-norte-panabo-binulig-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "112315000",
@@ -7397,7 +7444,8 @@
             "https://www.bria.com.ph/?p=64184",
             "https://www.festivalscape.com/category/philippines/davao-del-norte",
             "https://mb.com.ph/2025/07/31/panabo-city-the-heart-of-mindanaos-agri-innovation"
-        ]
+        ],
+        "slug": "binulig-festival"
     },
     {
         "id": "davao-del-norte-island-garden-city-of-samal-igacos-festival",
@@ -7480,8 +7528,8 @@
     },
     {
         "id": "davao-del-norte-braulio-e-dujali-kaaraydan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only one source, a BFAR Region XI note on a tilapia fingerling dispersal at the 8th edition (March 1, 2023), with nothing about the festival itself",
         "guide": false,
         "psgc": "112323000",
         "province": "Davao del Norte",
@@ -7603,8 +7651,8 @@
     },
     {
         "id": "davao-occidental-don-marcelino-pagsabadan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only a one-line provincial listing (Pagsabadan, December) found; no description, edition, news report or second source on the festival.",
         "guide": false,
         "psgc": "118601000",
         "province": "Davao Occidental",
@@ -7624,8 +7672,8 @@
     },
     {
         "id": "davao-occidental-jose-abad-santos-kapyaan-festival-kepiyaan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Real and current (15th edition February 18 to 19, 2025; 16th April 18 to 20, 2026) but the only sources are a one-line provincial listing, a name-drop in SunStar and two school news posts; not enough true material for a page.",
         "guide": false,
         "psgc": "118602000",
         "province": "Davao Occidental",
@@ -7648,7 +7696,7 @@
     },
     {
         "id": "davao-occidental-malita-gaginaway-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "118603000",
@@ -7668,12 +7716,13 @@
             "https://www.ivanhenares.com/2013/02/davao-occidental-road-adventure-to.html",
             "https://edgedavao.net/destinations/2010/05/davao-del-sur-the-pride-of-the-south",
             "https://ditosapilipinas.com/mindanao/lifestyle-features/article/08/01/2024/davao-occidental-ph-ecotourism/851"
-        ]
+        ],
+        "slug": "gaginaway-festival"
     },
     {
         "id": "davao-occidental-santa-maria-pangapog-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only a one-line provincial listing (Pangapog Festival, October) and a name-drop in a SunStar feature; no description, edition since 2022 or detail found.",
         "guide": false,
         "psgc": "118604000",
         "province": "Davao Occidental",
@@ -7694,8 +7743,8 @@
     },
     {
         "id": "davao-occidental-sarangani-masbol-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only a one-line provincial listing (Masbol Festival, June) and a name-drop in a SunStar feature as the Masbol Cultural Festival; no description or edition found.",
         "guide": false,
         "psgc": "118605000",
         "province": "Davao Occidental",
@@ -7721,7 +7770,7 @@
     },
     {
         "id": "davao-oriental-caraga-apo-iraya-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "112504000",
@@ -7739,11 +7788,12 @@
             "https://www.nomadicexperiences.com/2024/01/discovering-caraga-davao-oriental-culture.html",
             "https://www.sunstar.com.ph/davao/feature/the-real-highlands-to-islands-experience",
             "https://newsinfo.inquirer.net/829985/this-weeks-festivals-oct-23-to-29"
-        ]
+        ],
+        "slug": "kalindugan-festival"
     },
     {
         "id": "davao-oriental-cateel-kutoo-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "112505000",
@@ -7759,7 +7809,8 @@
             "https://www.sunstar.com.ph/more-articles/a-trip-to-contra-costa-bagangam-and-cateel",
             "https://www.sunstar.com.ph/davao/feature/kutoo-festival-a-tribute-to-cateels-rich-cultural-heritage",
             "https://tarlaquenotraveler.blogspot.com/2012/05/long-journey-from-davao-city-to-cateel.html"
-        ]
+        ],
+        "slug": "kutoo-festival"
     },
     {
         "id": "davao-oriental-governor-generoso-almasiga-festival",
@@ -7830,8 +7881,8 @@
     },
     {
         "id": "davao-oriental-san-isidro-bonsai-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only an undated provincial tourism listing (seen in search results; the site fails with a certificate error) names it; no edition, news report or second source found.",
         "guide": false,
         "psgc": "112510000",
         "province": "Davao Oriental",
@@ -7850,7 +7901,7 @@
     },
     {
         "id": "davao-oriental-tarragona-kaaniyogan-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "112511000",
@@ -7865,7 +7916,8 @@
             "https://www.sunstar.com.ph/davao/feature/tarragona-ends-1st-ever-kaaniyogan-festival-60th-founding-anniversary-with-a-bang",
             "https://en.wikipedia.org/wiki/2025_Davao_Oriental_earthquakes",
             "https://gcatholic.org/churches/local/mati0"
-        ]
+        ],
+        "slug": "kaaniyogan-festival"
     },
     {
         "id": "dinagat-islands-san-jose-bugkosan-sa-isla-festival",
@@ -20145,8 +20197,8 @@
     },
     {
         "id": "surigao-del-norte-del-carmen-bakhaw-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only blog sources describe the festival (visitdelcarmen.com, a self-described promotional blog, plus old travel blogs); no LGU, provincial, government or news page about it could be read.",
         "guide": true,
         "psgc": "166708000",
         "province": "Surigao del Norte",
@@ -20597,8 +20649,8 @@
     },
     {
         "id": "tarlac-pura-panagyaman-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "The festival is current (15th edition on March 16, 2026, Proclamation No. 1190, s. 2026), but the LGU pages block our fetcher and the sources we can read give far less than 450 words.",
         "guide": true,
         "psgc": "036911000",
         "province": "Tarlac",
@@ -24493,7 +24545,7 @@
     },
     {
         "id": "nueva-ecija-san-jose-city-liwanag-ng-pasko",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": true,
         "psgc": "034926000",
@@ -24511,12 +24563,12 @@
             "https://www.gamintraveler.com/2022/04/30/best-nueva-ecija-tourist-spots/"
         ],
         "lead_url": "https://tourism.sjc.gov.ph/events.php",
-        "slug": null
+        "slug": "liwanag-ng-pasko-san-jose-city"
     },
     {
         "id": "pangasinan-lingayen-binongey-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Anda's festival (spelled Binungey by the province) is listed as yearly every April and was danced at the Gayaga exhibition in 2025, but no source describes its program; far too little for a page.",
         "guide": true,
         "psgc": "015522000",
         "province": "Pangasinan",
@@ -24547,8 +24599,8 @@
     },
     {
         "id": "tarlac-tarlac-city-silawan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only the Tarlac provincial tourism page describes it (Gerona lantern makers' festival, November 20 to 25, launched 2007); no second source and no edition from 2022 or later found, and the Gerona LGU site refused access.",
         "guide": true,
         "psgc": "036916000",
         "province": "Tarlac",
@@ -24574,8 +24626,8 @@
     },
     {
         "id": "tarlac-tarlac-city-carabao-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only the Tarlac provincial tourism page names it (Concepcion, decorated carabao parade with kneeling before the church, street dancing, cart race); no date, no edition and no second source found.",
         "guide": true,
         "psgc": "036916000",
         "province": "Tarlac",
@@ -24601,8 +24653,8 @@
     },
     {
         "id": "tarlac-tarlac-city-tarlakauyan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Real provincial bamboo festival (1st on September 19, 2024 at Tarlac Agricultural University, Camiling; 2nd in September 2025 at the Tarlac Capitol Center), but the readable sources say almost nothing about its program: too little for a page.",
         "guide": true,
         "psgc": "036916000",
         "province": "Tarlac",
@@ -24628,7 +24680,7 @@
     },
     {
         "id": "rizal-baras-sapao-an-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": true,
         "psgc": "045803000",
@@ -24651,6 +24703,358 @@
             "https://mb.com.ph/2024/03/18/catholics-celebrate-feast-of-saint-joseph-on-march-19"
         ],
         "lead_url": "https://cardonarizal.gov.ph/index.php/events/",
+        "slug": "sapao-an-festival"
+    },
+    {
+        "id": "tarlac-tarlac-city-dap-dap-fiesta",
+        "status": "skipped",
+        "reason": "Barangay Dapdap's patronal feast of Our Lady of Guadalupe in Bamban, not a named festival; only the provincial tourism list mentions it, in one line, with no edition or second source.",
+        "guide": true,
+        "psgc": "036916000",
+        "province": "Tarlac",
+        "town": "Tarlac City",
+        "name": "Dap-Dap Fiesta",
+        "when": "Second Sunday of December (Bamban, Tarlac)",
+        "desc": "",
+        "town_sources": [
+            "https://en.wikipedia.org/wiki/Tarlac_City",
+            "https://en.wikipedia.org/wiki/Aquino_Center_and_Museum",
+            "https://philstarlife.com/news-and-views/697885-aquino-center-museum-reopening-feb-24",
+            "https://en.wikipedia.org/wiki/Tarlac_Cathedral",
+            "https://accreditation.tsu.edu.ph/news/2024-news/tsu-nhcp-unveils-historical-marker-of-aguinaldo-s-last-revolutionary-capital/",
+            "https://accreditation.tsu.edu.ph/news/2022-news/retired-tsu-professor-now-nhcp-commissioner-leads-tarlac-cathedral-historical-marker-unveiling/",
+            "https://museo-ng-kanlahi.netlify.app",
+            "https://tarlac-tourism.netlify.app",
+            "https://pampanganewsnow.com/?p=10738",
+            "https://www.sunstar.com.ph/pampanga/tarlac-execs-lead-launchingof-kanlahi-festival-2026",
+            "https://www.gamintraveler.com/2022/05/10/best-tarlac-tourist-spots/"
+        ],
+        "lead_url": "https://tarlac-tourism.netlify.app/festivals",
+        "slug": null
+    },
+    {
+        "id": "cagayan-buguey-baybay-festival",
+        "status": "skipped",
+        "reason": "Only the first edition (February 2025) is documented, through a BFAR report on an agreement signed there and a one-line DA listing; nothing on the program, not enough for a page.",
+        "guide": false,
+        "psgc": "021508000",
+        "province": "Cagayan",
+        "town": "Buguey",
+        "name": "Baybay Festival",
+        "when": "February; honors Buguey's coastal resources and bulong unas (beltfish)",
+        "desc": "",
+        "town_sources": [
+            "https://en.wikipedia.org/wiki/Buguey",
+            "https://manilatimes.net/2023/10/31/regions/cagayan-town-celebrates-crab-festival/1917199/amp",
+            "https://mb.com.ph/2022/7/29/longest-malaga-grill-featured-in-buguey-cagayan-festival",
+            "https://www.thestar.com.my/aseanplus/aseanplus-news/2025/10/24/over-1000-kilos-of-mangrove-crabs-roasted-pigs-gone-in-minutes-at-cagayan-festival",
+            "https://langyaw.com/2017/05/26/10-untamed-places-to-visit-cagayan/",
+            "https://datazone.birdlife.org/site/factsheet/buguey-wetlands-iba-philippines/text",
+            "https://gcatholic.org/churches/asia-east/59699",
+            "https://www.filipinaslibrary.org.ph/biblio/6731",
+            "https://traveling-up.com/lakbay-norte-diaries-buguey-and-claveria"
+        ],
+        "lead_url": "https://cagayanvalley.da.gov.ph/2026/04/27/da-rfo-02-graces-bugueys-agri-fest-2026-featuring-lechon-pinakbet-and-kakanin-festival/",
+        "slug": null
+    },
+    {
+        "id": "cagayan-buguey-lechon-pinakbet-and-kakanin-festival",
+        "status": "written",
+        "reason": "",
+        "guide": false,
+        "psgc": "021508000",
+        "province": "Cagayan",
+        "town": "Buguey",
+        "name": "Lechon, Pinakbet and Kakanin Festival",
+        "when": "April (4th edition reported in April 2026), Buguey",
+        "desc": "",
+        "town_sources": [
+            "https://en.wikipedia.org/wiki/Buguey",
+            "https://manilatimes.net/2023/10/31/regions/cagayan-town-celebrates-crab-festival/1917199/amp",
+            "https://mb.com.ph/2022/7/29/longest-malaga-grill-featured-in-buguey-cagayan-festival",
+            "https://www.thestar.com.my/aseanplus/aseanplus-news/2025/10/24/over-1000-kilos-of-mangrove-crabs-roasted-pigs-gone-in-minutes-at-cagayan-festival",
+            "https://langyaw.com/2017/05/26/10-untamed-places-to-visit-cagayan/",
+            "https://datazone.birdlife.org/site/factsheet/buguey-wetlands-iba-philippines/text",
+            "https://gcatholic.org/churches/asia-east/59699",
+            "https://www.filipinaslibrary.org.ph/biblio/6731",
+            "https://traveling-up.com/lakbay-norte-diaries-buguey-and-claveria"
+        ],
+        "lead_url": "https://cagayanvalley.da.gov.ph/2026/04/27/da-rfo-02-graces-bugueys-agri-fest-2026-featuring-lechon-pinakbet-and-kakanin-festival/",
+        "slug": "lechon-pinakbet-and-kakanin-festival-buguey"
+    },
+    {
+        "id": "apayao-luna-rambak-ni-mannalon",
+        "status": "written",
+        "reason": "",
+        "guide": false,
+        "psgc": "148105000",
+        "province": "Apayao",
+        "town": "Luna",
+        "name": "Rambak ni Mannalon",
+        "when": "Set each year (Luna's flagship farmers' festival; the LGU page gives no dates)",
+        "desc": "",
+        "town_sources": [
+            "https://lunaapayao.gov.ph/tourism/tourist-destinations/",
+            "https://lunaapayao.gov.ph/destinations/lussok-cave/",
+            "https://lunaapayao.gov.ph/destinations/dupag-rock-formation/",
+            "https://lunaapayao.gov.ph/destinations/manacotae-underground-river/",
+            "https://lunaapayao.gov.ph/bayugao-falls/",
+            "https://lunaapayao.gov.ph/tourism/festivals/",
+            "https://lunaapayao.gov.ph/tourism/food-and-dining/",
+            "https://lunaapayao.gov.ph/tourism/how-to-get-here/",
+            "https://en.wikipedia.org/wiki/Luna,_Apayao",
+            "https://www.lakwatsero.com/destinations/luna-apayao/",
+            "https://transitpinas.com/dupag-rock-apayao/",
+            "https://philippinebeaches.org/?p=12389",
+            "https://www.ditosapilipinas.com/luzon/lifestyle-features/article/01/26/2024/apayao-cordillera-last-frontier/380",
+            "https://abs-cbn.com/lifestyle/v2/04/01/16/3-hidden-gems-of-apayao",
+            "https://www.zigzagweekly.net/?p=36271",
+            "https://apayao.gov.ph/tourism/cuisine",
+            "https://gurupress-cordillera.com/post/apayao-towns-showcase-best-products-tourism-attractions-thru-festival-booths",
+            "https://mirror.pia.gov.ph/news/2024/02/16/yapayaos-lauded-for-their-solidarity-unity"
+        ],
+        "lead_url": "https://lunaapayao.gov.ph/tourism/festivals/",
+        "slug": "rambak-ni-mannalon"
+    },
+    {
+        "id": "batangas-calaca-feria-octubre-de-rafael",
+        "status": "skipped",
+        "reason": "Only the city's own page names it; it is Calaca's October feast of St. Raphael, and no second source covers it under this name",
+        "guide": false,
+        "psgc": "041007000",
+        "province": "Batangas",
+        "town": "Calaca",
+        "name": "Feria Octubre de Rafael",
+        "when": "October, a week ending October 24 (feast of St. Raphael), Calaca City; 2025 edition opened with the Caracol de San Rafael and had a higantes competition",
+        "desc": "",
+        "town_sources": [
+            "https://en.wikipedia.org/wiki/Calaca,_Batangas",
+            "https://www.beautyofthephilippines.com/calaca-church/",
+            "https://www.diskurso.ph/geoguide/region-iv-a/batangas/city-of-calaca",
+            "https://www.wowbatangas.com/?p=23983"
+        ],
+        "lead_url": "https://cityofcalaca.gov.ph/celebrating-faith-culture-and-community/",
+        "slug": null
+    },
+    {
+        "id": "batangas-calaca-corrida-de-cavalos",
+        "status": "skipped",
+        "reason": "A horse race on Holy Wednesday, named only on the city's festival list; the one report describing it (Balikas, 2024) refused the fetch, so too little readable material",
+        "guide": false,
+        "psgc": "041007000",
+        "province": "Batangas",
+        "town": "Calaca",
+        "name": "Corrida de Cavalos",
+        "when": "Calaca City; listed among the city's festivals, no date given",
+        "desc": "",
+        "town_sources": [
+            "https://en.wikipedia.org/wiki/Calaca,_Batangas",
+            "https://www.beautyofthephilippines.com/calaca-church/",
+            "https://www.diskurso.ph/geoguide/region-iv-a/batangas/city-of-calaca",
+            "https://www.wowbatangas.com/?p=23983"
+        ],
+        "lead_url": "http://www.cityofcalaca.gov.ph/programang-pang-turismo",
+        "slug": null
+    },
+    {
+        "id": "capiz-dumalag-taw-anay-gugma",
+        "status": "pending",
+        "reason": "",
+        "guide": false,
+        "psgc": "061903000",
+        "province": "Capiz",
+        "town": "Dumalag",
+        "name": "Taw-anay Gugma",
+        "when": "November 11, the religious fiesta of St. Martin of Tours, Dumalag",
+        "desc": "",
+        "town_sources": [
+            "https://en.wikipedia.org/wiki/Dumalag",
+            "https://theoldchurches.com/?p=3390",
+            "https://bocapiz.blogspot.com/2014/02/st-martin-of-tours-parish-church.html",
+            "https://dumalagnon-ako.blogspot.com/2011/12/beautiful-places-in-dumalag.html",
+            "https://www.lakadpilipinas.com/2014/01/lahab-and-suhot-caves-of-dumalag-capiz.html",
+            "https://langyaw.com/2014/12/31/caving-cold-spring-dumalag/",
+            "https://capizprone.blogspot.com/2009/02/captivating-capiz-caves.html",
+            "https://capturecapiz.github.io/capturecapiz/1-naulan.html",
+            "https://capturecapiz.github.io/capturecapiz/f-dumalag.html",
+            "https://cmpg.upv.edu.ph/heritage-location/capiz/dumalag/",
+            "https://www.gmanetwork.com/news/newstv/biyahenidrew/388160/captivating-capiz-a-biyahe-ni-drew-itinerary/story"
+        ],
+        "lead_url": "https://municipalityofdumalag.weebly.com/eventsnews.html",
+        "slug": null
+    },
+    {
+        "id": "capiz-panay-pagpasidungog-festival",
+        "status": "pending",
+        "reason": "",
+        "guide": false,
+        "psgc": "061909000",
+        "province": "Capiz",
+        "town": "Panay",
+        "name": "Pagpasidungog Festival",
+        "when": "Panitan, Capiz; date not given on the provincial page",
+        "desc": "",
+        "town_sources": [
+            "https://en.wikipedia.org/wiki/Panay,_Capiz",
+            "https://en.wikipedia.org/wiki/Panay_Church",
+            "https://philstar.com/lifestyle/modern-living/2016/05/06/1580511/plaza-de-panay-home-asias-largest-bell",
+            "https://www.lakadpilipinas.com/2013/12/panay-church-capiz.html",
+            "https://cmpg.upv.edu.ph/heritage-location/capiz/panay/",
+            "https://capturecapiz.github.io/capturecapiz/1-stamonica.html",
+            "https://capturecapiz.github.io/capturecapiz/1-pawa.html",
+            "https://capturecapiz.github.io/capturecapiz/1-napti.html",
+            "https://capturecapiz.github.io/capturecapiz/f-panay.html",
+            "https://capturecapiz.github.io/capturecapiz/history.html",
+            "https://philstarlife.com/living/244398-roxas-city-capiz-travel-guide",
+            "https://www.travelswithcharie.com/2017/02/fun-things-to-do-in-pan-ay-capiz.html",
+            "https://thepawapanaybeach.blogspot.com/2024/06/capturing-napti-island.html",
+            "https://mirror.pia.gov.ph/features/2023/07/19/finding-puso-in-kadiwa"
+        ],
+        "lead_url": "https://capturecapiz.github.io/capturecapiz/f-panitan.html",
+        "slug": null
+    },
+    {
+        "id": "capiz-panay-tilibyugan-festival",
+        "status": "pending",
+        "reason": "",
+        "guide": false,
+        "psgc": "061909000",
+        "province": "Capiz",
+        "town": "Panay",
+        "name": "Tilibyugan Festival",
+        "when": "Sapian, Capiz; held with the religious fiesta of patroness St. Anne",
+        "desc": "",
+        "town_sources": [
+            "https://en.wikipedia.org/wiki/Panay,_Capiz",
+            "https://en.wikipedia.org/wiki/Panay_Church",
+            "https://philstar.com/lifestyle/modern-living/2016/05/06/1580511/plaza-de-panay-home-asias-largest-bell",
+            "https://www.lakadpilipinas.com/2013/12/panay-church-capiz.html",
+            "https://cmpg.upv.edu.ph/heritage-location/capiz/panay/",
+            "https://capturecapiz.github.io/capturecapiz/1-stamonica.html",
+            "https://capturecapiz.github.io/capturecapiz/1-pawa.html",
+            "https://capturecapiz.github.io/capturecapiz/1-napti.html",
+            "https://capturecapiz.github.io/capturecapiz/f-panay.html",
+            "https://capturecapiz.github.io/capturecapiz/history.html",
+            "https://philstarlife.com/living/244398-roxas-city-capiz-travel-guide",
+            "https://www.travelswithcharie.com/2017/02/fun-things-to-do-in-pan-ay-capiz.html",
+            "https://thepawapanaybeach.blogspot.com/2024/06/capturing-napti-island.html",
+            "https://mirror.pia.gov.ph/features/2023/07/19/finding-puso-in-kadiwa"
+        ],
+        "lead_url": "https://capturecapiz.github.io/capturecapiz/f-sapian.html",
+        "slug": null
+    },
+    {
+        "id": "apayao-luna-rakit-festival",
+        "status": "pending",
+        "reason": "",
+        "guide": false,
+        "psgc": "148105000",
+        "province": "Apayao",
+        "town": "Luna",
+        "name": "Rakit Festival",
+        "when": "Not stated; listed among Luna, Apayao's celebrations on the municipal profile",
+        "desc": "",
+        "town_sources": [
+            "https://lunaapayao.gov.ph/tourism/tourist-destinations/",
+            "https://lunaapayao.gov.ph/destinations/lussok-cave/",
+            "https://lunaapayao.gov.ph/destinations/dupag-rock-formation/",
+            "https://lunaapayao.gov.ph/destinations/manacotae-underground-river/",
+            "https://lunaapayao.gov.ph/bayugao-falls/",
+            "https://lunaapayao.gov.ph/tourism/festivals/",
+            "https://lunaapayao.gov.ph/tourism/food-and-dining/",
+            "https://lunaapayao.gov.ph/tourism/how-to-get-here/",
+            "https://en.wikipedia.org/wiki/Luna,_Apayao",
+            "https://www.lakwatsero.com/destinations/luna-apayao/",
+            "https://transitpinas.com/dupag-rock-apayao/",
+            "https://philippinebeaches.org/?p=12389",
+            "https://www.ditosapilipinas.com/luzon/lifestyle-features/article/01/26/2024/apayao-cordillera-last-frontier/380",
+            "https://abs-cbn.com/lifestyle/v2/04/01/16/3-hidden-gems-of-apayao",
+            "https://www.zigzagweekly.net/?p=36271",
+            "https://apayao.gov.ph/tourism/cuisine",
+            "https://gurupress-cordillera.com/post/apayao-towns-showcase-best-products-tourism-attractions-thru-festival-booths",
+            "https://mirror.pia.gov.ph/news/2024/02/16/yapayaos-lauded-for-their-solidarity-unity"
+        ],
+        "lead_url": "https://lunaapayao.gov.ph/about-luna/municipal-profile/",
+        "slug": null
+    },
+    {
+        "id": "apayao-luna-suman-festival",
+        "status": "pending",
+        "reason": "",
+        "guide": false,
+        "psgc": "148105000",
+        "province": "Apayao",
+        "town": "Luna",
+        "name": "Suman Festival",
+        "when": "Not stated; listed among Luna, Apayao's celebrations on the municipal profile",
+        "desc": "",
+        "town_sources": [
+            "https://lunaapayao.gov.ph/tourism/tourist-destinations/",
+            "https://lunaapayao.gov.ph/destinations/lussok-cave/",
+            "https://lunaapayao.gov.ph/destinations/dupag-rock-formation/",
+            "https://lunaapayao.gov.ph/destinations/manacotae-underground-river/",
+            "https://lunaapayao.gov.ph/bayugao-falls/",
+            "https://lunaapayao.gov.ph/tourism/festivals/",
+            "https://lunaapayao.gov.ph/tourism/food-and-dining/",
+            "https://lunaapayao.gov.ph/tourism/how-to-get-here/",
+            "https://en.wikipedia.org/wiki/Luna,_Apayao",
+            "https://www.lakwatsero.com/destinations/luna-apayao/",
+            "https://transitpinas.com/dupag-rock-apayao/",
+            "https://philippinebeaches.org/?p=12389",
+            "https://www.ditosapilipinas.com/luzon/lifestyle-features/article/01/26/2024/apayao-cordillera-last-frontier/380",
+            "https://abs-cbn.com/lifestyle/v2/04/01/16/3-hidden-gems-of-apayao",
+            "https://www.zigzagweekly.net/?p=36271",
+            "https://apayao.gov.ph/tourism/cuisine",
+            "https://gurupress-cordillera.com/post/apayao-towns-showcase-best-products-tourism-attractions-thru-festival-booths",
+            "https://mirror.pia.gov.ph/news/2024/02/16/yapayaos-lauded-for-their-solidarity-unity"
+        ],
+        "lead_url": "https://lunaapayao.gov.ph/about-luna/municipal-profile/",
+        "slug": null
+    },
+    {
+        "id": "davao-de-oro-nabunturan-pagsandugan-festival",
+        "status": "pending",
+        "reason": "",
+        "guide": false,
+        "psgc": "118209000",
+        "province": "Davao de Oro",
+        "town": "Nabunturan",
+        "name": "Pagsandugan Festival",
+        "when": "Mawab, Davao de Oro (performed as Pasandugan Festival at the 2019 Bulawan LGU Night); provincial event page",
+        "desc": "",
+        "town_sources": [
+            "https://en.wikipedia.org/wiki/Nabunturan",
+            "https://en.wikipedia.org/wiki/Mainit_Hot_Springs_Protected_Landscape",
+            "https://davaodeoro.gov.ph/bibingka-city/",
+            "https://davaodeoro.gov.ph/tila-pehan-sa-tuyawan/",
+            "https://davaodeoro.gov.ph/2023/09/27/tourism-and-green-investments-ddos-efforts-towards-sustainable-tourism-in-the-province/",
+            "https://edgedavao.net/feature/2026/03/eveny-the-solidarity-ring-is-the-countrys-biggest-such-kind-of-ring/",
+            "https://www.sunstar.com.ph/davao/feature/19th-bulawan-festival-28th-founding-anniversary-highlight-true-wealth-of-davao-de-oro",
+            "https://marianiedo.blogspot.com/2025/12/simballay-festival.html",
+            "https://edgedavao.net/destinations/2010/09/compostela-valley-province-of-natural-wonders/"
+        ],
+        "lead_url": "https://davaodeoro.gov.ph/event/pagsandugan-festival",
+        "slug": null
+    },
+    {
+        "id": "cebu-compostela-kumbira-sa-compostela-festival",
+        "status": "pending",
+        "reason": "",
+        "guide": false,
+        "psgc": "072218000",
+        "province": "Cebu",
+        "town": "Compostela",
+        "name": "Kumbira sa Compostela Festival",
+        "when": "Compostela, Cebu; made the official town festival by Cebu Provincial Board Ordinance No. 11, s. 2024 (The Freeman, July 22, 2024)",
+        "desc": "",
+        "town_sources": [
+            "https://en.wikipedia.org/wiki/Compostela,_Cebu",
+            "https://www.philstar.com/cebu-lifestyle/2018/07/15/1833710/come-compostela",
+            "https://sugbo.ph/?p=38239",
+            "https://suroy.ph/q-park-compostela-is-the-perfect-place-to-pray-and-reflect",
+            "https://queencitycebu.com/?p=10455"
+        ],
+        "lead_url": "https://philstar.com/cebu-news/2024/07/22/2371988/compostela-introduces-kumbira-festival",
         "slug": null
     }
 ]
