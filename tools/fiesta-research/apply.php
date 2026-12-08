@@ -187,6 +187,11 @@ foreach ($plan as $p) {
             if ($lname === '') continue;
             $lid = Illuminate\Support\Str::slug($queue[$qi]['province'] . ' ' . $queue[$qi]['town'] . ' ' . $lname);
             if (isset($queueAt[$lid])) continue;
+            // the same festival already queued under its own town in this province
+            $lkey = Illuminate\Support\Str::slug(preg_replace('~\s*\(.*?\)~', '', $lname));
+            foreach ($queue as $other) {
+                if ($other['province'] === $queue[$qi]['province'] && Illuminate\Support\Str::slug(preg_replace('~\s*\(.*?\)~', '', $other['name'])) === $lkey) continue 2;
+            }
             $queue[] = array_merge($queue[$qi], ['id' => $lid, 'status' => 'pending', 'reason' => '', 'name' => $lname, 'when' => (string) ($lead['when'] ?? ''),
                 'desc' => '', 'lead_url' => (string) ($lead['url'] ?? ''), 'slug' => null]);
             $queueAt[$lid] = count($queue) - 1;
