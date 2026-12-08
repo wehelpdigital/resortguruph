@@ -8,6 +8,14 @@
  *                   date_label, summary), then build the blocks
  *   verdict "drop"  the festival could not be confirmed as listed: unpublish it
  *
+ * New festivals from the town queue (tools/fiesta-research/town_queue.json, brief TOWN_FESTIVALS.md)
+ * carry their queue `id` and the page fields (slug, name, city_or_town, province, month, date_label,
+ * summary):
+ *   verdict "ok"    create the fiesta (or republish an unpublished row with that slug, correcting
+ *                   its place) and build the page blocks; the queue item becomes "written"
+ *   verdict "skip"  not written; the queue item becomes "skipped" with the reason
+ * Their `leads` (other named festivals on the town's website) are added to the queue as pending.
+ *
  * Every text field is linted first (em dashes, double hyphens, exclamation points, prices,
  * banned words); an entry with problems is reported and skipped unless --force. Applied entries
  * are merged into database/data/researched_fiestas.json (by slug). Run
@@ -66,7 +74,58 @@ $seeder = new Database\Seeders\ApplyResearchedFiestaContentSeeder();
 $backup = ['fiestas' => [], 'blocks' => []];
 $plan = [];
 $fixCols = ['name', 'h1', 'city_or_town', 'province', 'month', 'date_label', 'summary'];
+
+// the fiesta list groups pages by these clusters (RgFiesta::REGION_LABELS); the rest is Mindanao
+$regionOf = function (string $province): string {
+    $map = [
+        'north-luzon' => ['Abra', 'Apayao', 'Batanes', 'Benguet', 'Cagayan', 'Ifugao', 'Ilocos Norte', 'Ilocos Sur', 'Isabela', 'Kalinga', 'La Union', 'Mountain Province', 'Nueva Vizcaya', 'Pangasinan', 'Quirino'],
+        'central-luzon' => ['Aurora', 'Bataan', 'Bulacan', 'Nueva Ecija', 'Pampanga', 'Tarlac', 'Zambales'],
+        'metro-manila' => ['Metro Manila'],
+        'south-luzon' => ['Batangas', 'Cavite', 'Laguna', 'Quezon', 'Rizal'],
+        'bicol' => ['Albay', 'Camarines Norte', 'Camarines Sur', 'Catanduanes', 'Masbate', 'Sorsogon'],
+        'palawan' => ['Palawan', 'Occidental Mindoro', 'Oriental Mindoro', 'Romblon'],
+        'marinduque' => ['Marinduque'],
+        'visayas' => ['Aklan', 'Antique', 'Biliran', 'Bohol', 'Capiz', 'Cebu', 'Eastern Samar', 'Guimaras', 'Iloilo', 'Leyte', 'Negros Occidental', 'Negros Oriental', 'Northern Samar', 'Samar', 'Siquijor', 'Southern Leyte'],
+    ];
+    foreach ($map as $cluster => $provinces) if (in_array(trim($province), $provinces, true)) return $cluster;
+    return 'mindanao';
+};
+$queueFile = __DIR__ . '/town_queue.json';
+$queue = is_file($queueFile) ? (json_decode((string) file_get_contents($queueFile), true) ?: []) : [];
+$queueAt = [];
+foreach ($queue as $i => $q) $queueAt[$q['id']] = $i;
+$newCols = ['slug', 'name', 'city_or_town', 'province', 'date_label', 'summary'];
+
 foreach ($entries as $e) {
+    // a new festival from the town queue
+    if (isset($e['id'])) {
+        $id = (string) $e['id'];
+        if (!isset($queueAt[$id])) { echo "?? $id: not in the town queue\n"; continue; }
+        if (($e['verdict'] ?? '') !== 'ok') {
+            echo "SKIP  $id: " . ($e['reason'] ?? '') . "\n";
+            $plan[] = ['skip', null, $e];
+            continue;
+        }
+        $missing = array_filter($newCols, fn ($c) => trim((string) ($e[$c] ?? '')) === '');
+        $slug = (string) ($e['slug'] ?? '');
+        $issues = $lint($e);
+        if ($missing) $issues[] = 'missing ' . implode(', ', $missing);
+        if (!preg_match('~^[a-z0-9]+(-[a-z0-9]+)*$~', $slug)) $issues[] = "bad slug '$slug'";
+        $len = mb_strlen(trim((string) ($e['summary'] ?? '')));
+        if ($len < 90 || $len > 160) $issues[] = "summary is $len characters";
+        if (array_key_exists('month', $e) && $e['month'] !== null && !(is_int($e['month']) && $e['month'] >= 1 && $e['month'] <= 12)) $issues[] = 'bad month';
+        $srcs = count(array_filter((array) ($e['sources'] ?? []), fn ($s) => !empty($s['url'])));
+        if ($srcs < 2) $issues[] = "only $srcs source(s)";
+        $w = $words($e);
+        if ($w < 380) $issues[] = "only $w words";
+        $row = $slug !== '' ? DB::table('rg_fiestas')->where('slug', $slug)->first() : null;
+        if ($row && $row->is_published) $issues[] = "slug $slug is a published page";
+        $kind = $row ? 'republish' : 'create';
+        echo ($issues && !$force ? 'HOLD ' : strtoupper($kind) . ' ') . "$slug ({$e['city_or_town']}, {$e['province']}): $w words, $srcs sources" . ($issues ? '  [' . implode('; ', $issues) . ']' : '') . "\n";
+        if ($issues && !$force) continue;
+        $plan[] = [$kind, $row, $e];
+        continue;
+    }
     $slug = (string) ($e['slug'] ?? '');
     $row = DB::table('rg_fiestas')->where('slug', $slug)->first();
     if (!$row) { echo "?? $slug: no rg_fiestas row\n"; continue; }
@@ -90,6 +149,7 @@ if (!$apply) { echo "\nDry run: " . count($plan) . " to apply. Add --apply.\n"; 
 
 // backups first: the fiesta rows and their current blocks
 foreach ($plan as $p) {
+    if (!$p[1]) continue; // new festival or skipped queue item: nothing to back up
     $backup['fiestas'][] = (array) $p[1];
     foreach (DB::table('rg_content_blocks')->where('owner_type', 'fiesta')->where('owner_id', $p[1]->id)->get() as $b) $backup['blocks'][] = (array) $b;
 }
@@ -103,9 +163,50 @@ $store = json_decode((string) file_get_contents($jsonFile), true) ?: [];
 $bySlug = [];
 foreach ($store as $i => $s) $bySlug[$s['slug'] ?? ''] = $i;
 
-$n = ['build' => 0, 'drop' => 0];
+$n = ['build' => 0, 'drop' => 0, 'create' => 0, 'republish' => 0, 'skip' => 0, 'leads' => 0];
+$queueKeys = ['id', 'verdict', 'reason', 'leads', 'notes', 'photo_query'];
 foreach ($plan as $p) {
     [$kind, $row, $e] = $p;
+    if (in_array($kind, ['skip', 'create', 'republish'], true)) {
+        $qi = $queueAt[$e['id']];
+        // other named festivals the town's website lists: queued for a later round
+        foreach ((array) ($e['leads'] ?? []) as $lead) {
+            $lname = trim((string) ($lead['name'] ?? ''));
+            if ($lname === '') continue;
+            $lid = Illuminate\Support\Str::slug($queue[$qi]['province'] . ' ' . $queue[$qi]['town'] . ' ' . $lname);
+            if (isset($queueAt[$lid])) continue;
+            $queue[] = array_merge($queue[$qi], ['id' => $lid, 'status' => 'pending', 'reason' => '', 'name' => $lname, 'when' => (string) ($lead['when'] ?? ''),
+                'desc' => '', 'lead_url' => (string) ($lead['url'] ?? ''), 'slug' => null]);
+            $queueAt[$lid] = count($queue) - 1;
+            $n['leads']++;
+        }
+        if ($kind === 'skip') {
+            $queue[$qi]['status'] = 'skipped';
+            $queue[$qi]['reason'] = (string) ($e['reason'] ?? '');
+            $n['skip']++;
+            continue;
+        }
+        $cols = [
+            'name' => trim($e['name']), 'h1' => trim($e['name']), 'region_cluster' => $regionOf($e['province']),
+            'province' => trim($e['province']), 'city_or_town' => trim($e['city_or_town']),
+            'month' => isset($e['month']) && $e['month'] !== null ? (int) $e['month'] : null,
+            'date_label' => trim($e['date_label']), 'summary' => trim($e['summary']), 'is_published' => 1, 'updated_at' => now(),
+        ];
+        if ($kind === 'create') {
+            DB::table('rg_fiestas')->insert($cols + ['slug' => $e['slug'], 'published_at' => now(), 'created_at' => now()]);
+        } else {
+            // an unpublished listing that was wrong about its place: same slug, corrected festival
+            DB::table('rg_fiestas')->where('id', $row->id)->update($cols + ['meta_title' => null, 'meta_description' => null, 'published_at' => now()]);
+        }
+        $seeder->applyEntry($e);
+        $queue[$qi]['status'] = 'written';
+        $queue[$qi]['slug'] = $e['slug'];
+        $queue[$qi]['reason'] = '';
+        $keep = array_diff_key($e, array_flip($queueKeys));
+        if (isset($bySlug[$keep['slug']])) $store[$bySlug[$keep['slug']]] = $keep; else { $store[] = $keep; $bySlug[$keep['slug']] = count($store) - 1; }
+        $n[$kind]++;
+        continue;
+    }
     if ($kind === 'drop') {
         DB::table('rg_fiestas')->where('id', $row->id)->update(['is_published' => 0, 'updated_at' => now()]);
         $n['drop']++;
@@ -127,6 +228,7 @@ foreach ($plan as $p) {
 }
 // the file's own format (pretty, unescaped unicode, no final newline), so the diff shows only the new entries
 file_put_contents($jsonFile, json_encode($store, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE));
+if ($n['create'] + $n['republish'] + $n['skip'] + $n['leads'] > 0) file_put_contents($queueFile, json_encode($queue, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . "\n");
 Cache::forget('fiesta-list-by-region');
 Cache::flush();
-echo "\nBuilt {$n['build']}, unpublished {$n['drop']}. Backup: $bf\n";
+echo "\nBuilt {$n['build']}, unpublished {$n['drop']}; new festivals: created {$n['create']}, republished {$n['republish']}, skipped {$n['skip']}, leads queued {$n['leads']}. Backup: $bf\n";
