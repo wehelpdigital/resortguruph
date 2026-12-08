@@ -1,0 +1,457 @@
+{
+    "order": 5,
+    "slug": "philippines-nature-world-records",
+    "h1": "Philippines Nature Records: Ocean Deeps, Tiny Primates and Volcanoes",
+    "meta_title": "Philippines Nature Records: Deepest, Smallest and Rarest",
+    "meta_description": "Philippine nature records, each sourced: the Emden Deep, Verde Island Passage, tarsier, Philippine eagle, Mayon, Taal, Tubbataha and the underground river.",
+    "card_title": "Philippine Nature Records",
+    "card_blurb": "The deepest, smallest, rarest and most active in Philippine nature, each stated only as strongly as its source does.",
+    "checked": "December 2026",
+    "intro": "The Philippines sits on some of the deepest water on Earth and in one of the richest seas for marine life. The Emden Deep in the Philippine Trench is described by the University of the Philippines as the third deepest spot on Earth, and the Verde Island Passage between Batangas and Mindoro has been called the center of the center of marine shore fish biodiversity since a 2005 study.\n\nOn land and in fresh water, the records are about size and rarity: the Philippine tarsier is one of the smallest primates, the Philippine eagle is counted among the largest eagles, sinarapan is listed by Guinness as the smallest food fish, and the tawilis of Taal Lake is the only sardine of its genus that lives in fresh water. Mayon is the country's most active volcano and Taal the second most frequently erupting.\n\nEach entry is worded as strongly as its source puts it, no more. The page goes from the sea to wildlife, volcanoes, the land and finally the biodiversity rankings.",
+    "highlights": [
+        {
+            "big": "3rd",
+            "label": "deepest spot on Earth: the Emden Deep"
+        },
+        {
+            "big": "8.2 km",
+            "label": "length of the Puerto Princesa underground river"
+        },
+        {
+            "big": "24",
+            "label": "active volcanoes listed by PHIVOLCS"
+        },
+        {
+            "big": "1 of 18",
+            "label": "megadiverse countries (CBD)"
+        }
+    ],
+    "sections": [
+        {
+            "heading": "The deep sea and the coral reefs",
+            "intro": "The country's best-known natural superlatives are underwater, from a trench more than ten kilometres deep to reefs that hold most of the coral species recorded in the Philippines.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Emden Deep, Philippine Trench",
+                    "where": "Philippine Trench, Philippine Sea, east of the Philippines",
+                    "kind": "nature",
+                    "rank": "3rd deepest spot on Earth",
+                    "year": "2021",
+                    "detail": "The Emden Deep is the deepest part of the Philippine Trench. The University of the Philippines gives its depth as 10,540 metres below the sea surface and calls it the third deepest spot on Earth. On 23 March 2021, Deo Florence Onda of the UP Marine Science Institute became the first Filipino to reach it, diving with explorer Victor Vescovo in the submersible DSV Limiting Factor.",
+                    "source": 1
+                },
+                {
+                    "name": "Verde Island Passage, the 'center of the center'",
+                    "where": "Between Batangas and Mindoro",
+                    "kind": "nature",
+                    "year": "2005",
+                    "detail": "In 2005, Kent Carpenter of Old Dominion University and Victor Springer of the Smithsonian Institution published a study of where the world's marine shore fishes live that put the highest concentration of species in the central Philippines. Since then the Verde Island Passage has been called the center of the center of marine shore fish biodiversity. People in Batangas, Oriental Mindoro, Occidental Mindoro, Marinduque and Romblon depend on it for their living.",
+                    "source": 4,
+                    "photo_name": "verde island passage diving|",
+                    "photo": "/storage/rg-media/places/verde-island-passage-diving.jpg"
+                },
+                {
+                    "name": "Part of the Coral Triangle",
+                    "where": "Philippines",
+                    "kind": "nature",
+                    "detail": "The Philippines is one of the six Coral Triangle countries in the Coral Triangle Initiative on Coral Reefs, Fisheries and Food Security, with Indonesia, Malaysia, Papua New Guinea, Solomon Islands and Timor-Leste. The initiative also warns that the region's reefs are among the most threatened in the world. PEMSEA, the regional seas partnership for East Asia, calls the Philippines a global center of marine diversity.",
+                    "source": 6
+                },
+                {
+                    "name": "Tubbataha Reefs Natural Park",
+                    "where": "Cagayancillo, Palawan (Sulu Sea)",
+                    "kind": "nature",
+                    "year": "1993",
+                    "detail": "UNESCO calls Tubbataha a unique example of an atoll reef with a very high density of marine species. It records about 360 coral species there, almost 90 percent of all coral species in the Philippines, and an estimated 700 species of fish, including the threatened Napoleon wrasse. The park covers 96,828 hectares across the North and South Atolls and the Jessie Beazley Reef.",
+                    "source": 8,
+                    "photo": "/storage/rg-media/places/tubbataha-reefs-natural-park-cagayancillo.jpg"
+                },
+                {
+                    "name": "Apo Reef",
+                    "where": "Sablayan, Occidental Mindoro",
+                    "kind": "nature",
+                    "year": "2024",
+                    "detail": "UNESCO describes Apo Reef Natural Park as the largest contiguous coral reef system in the Philippines, a national record rather than a world one. It became an ASEAN Heritage Park in 2024 and is the marine core of the Matibay na Bayan ng Sablayan Biosphere Reserve.",
+                    "source": 10,
+                    "photo_name": "apo reef natural park",
+                    "photo": "/storage/rg-media/places/apo-reef-natural-park-sablayan.jpg"
+                }
+            ]
+        },
+        {
+            "heading": "Record-setting Philippine wildlife",
+            "intro": "Several animals and plants found in the Philippines stand out for their size or rarity. Most of them live nowhere else.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Philippine tarsier",
+                    "where": "Bohol, Samar, Leyte and nearby islands",
+                    "kind": "nature",
+                    "rank": "One of the smallest primates",
+                    "detail": "The Philippine tarsier measures 85 to 160 mm in height, which makes it one of the smallest primates, and males weigh about 80 to 160 g. It lives mainly on Bohol, Samar and Leyte, with records from Maripipi, Siargao, Basilan and Dinagat, and the IUCN lists it as Near Threatened. Some news reports call it the world's smallest primate; the reference sources say one of the smallest.",
+                    "source": 21,
+                    "photo_name": "philippine tarsier sanctuary",
+                    "photo": "/storage/rg-media/places/philippine-tarsier-sanctuary-corella.jpg"
+                },
+                {
+                    "name": "Philippine eagle",
+                    "where": "Forests of Mindanao, Luzon, Samar and Leyte",
+                    "kind": "nature",
+                    "rank": "Among the largest eagles in the world",
+                    "year": "1995",
+                    "detail": "Ferguson-Lees and Christie's handbook Raptors of the World, as cited on Wikipedia, counts it as the largest living eagle by length and wing surface area, with only Steller's sea eagle and the harpy eagle heavier. Its wingspan is given as 184 to 220 cm. It has been the national bird since 4 July 1995, the Philippine Eagle Foundation calls it the largest forest raptor in the Philippines, and the IUCN lists it as Critically Endangered.",
+                    "source": 20,
+                    "photo_name": "philippine eagle center|",
+                    "photo": "/storage/rg-media/places/philippine-eagle-center-davao.jpg"
+                },
+                {
+                    "name": "Tamaraw",
+                    "where": "Mindoro",
+                    "kind": "nature",
+                    "detail": "UNESCO describes the tamaraw as a critically endangered dwarf buffalo found nowhere else on Earth. Most of the estimated 465 to 493 remaining animals live inside the Matibay na Bayan ng Sablayan Biosphere Reserve in Occidental Mindoro.",
+                    "source": 10
+                },
+                {
+                    "name": "Sinarapan",
+                    "where": "Lakes Buhi, Bato, Katugday and Manapao, Camarines Sur",
+                    "kind": "record",
+                    "rank": "Smallest food fish (Guinness listing)",
+                    "detail": "FishBase gives sinarapan (Mistichthys luzonensis) a maximum length of about 2.5 cm. FishBase notes that it is listed in the Guinness Book of World Records as the smallest food fish. It is found only in four lakes of Camarines Sur along the Bicol River system, is eaten as a local delicacy, and is listed as Vulnerable by the IUCN.",
+                    "source": 23
+                },
+                {
+                    "name": "Dwarf pygmy goby (Pandaka pygmaea)",
+                    "where": "First recorded in the Malabon River, now Metro Manila",
+                    "kind": "nature",
+                    "rank": "One of the smallest freshwater fishes",
+                    "detail": "FishBase calls this goby one of the smallest freshwater fishes: males reach about 1.1 cm and females about 1.5 cm. It was first recorded from the Malabon River, which has since been reclaimed and is heavily polluted, and FishBase says the species is considered extinct in the Philippines. It is also recorded in Indonesia.",
+                    "source": 24
+                },
+                {
+                    "name": "Tawilis",
+                    "where": "Taal Lake, Batangas",
+                    "kind": "nature",
+                    "rank": "Only freshwater Sardinella",
+                    "year": "2017",
+                    "detail": "FishBase says the tawilis (Sardinella tawilis) is the only species of Sardinella found only, or even mainly, in fresh water. It is endemic to Taal Lake, which is linked to the sea by the Pansipit River. The IUCN assessed it as Endangered in 2017, and overfishing is the main threat.",
+                    "source": 25
+                },
+                {
+                    "name": "Nepenthes hamiguitanensis and the Hamiguitan butterfly",
+                    "where": "Mount Hamiguitan, Davao Oriental",
+                    "kind": "nature",
+                    "year": "2014",
+                    "detail": "UNESCO's evaluation of Mount Hamiguitan says the range is the only known habitat of the pitcher plant Nepenthes hamiguitanensis and of the butterfly Delias magsadana. It puts endemism at 75 percent for the range's amphibians and 84 percent for its reptiles. The sanctuary became a World Heritage Site in 2014.",
+                    "source": 28,
+                    "photo_name": "mount hamiguitan range wildlife sanctuary|",
+                    "photo": "/storage/rg-media/places/mount-hamiguitan-range-wildlife-sanctuary-san-isidro.jpg"
+                }
+            ]
+        },
+        {
+            "heading": "Volcanoes",
+            "intro": "The Philippines lies on the Pacific Ring of Fire, and two of its volcanoes erupt more often than any others in the country.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "24 active volcanoes",
+                    "where": "Philippines",
+                    "kind": "record",
+                    "detail": "PHIVOLCS lists 24 active volcanoes in the Philippines. It counts a volcano as active if it erupted within historical times, the last 600 years, with the eruptions documented by people. Mayon and Taal are the two that erupt most often.",
+                    "source": 15
+                },
+                {
+                    "name": "Mayon Volcano",
+                    "where": "Albay",
+                    "kind": "nature",
+                    "rank": "Most active volcano in the Philippines",
+                    "year": "2016",
+                    "detail": "UNESCO's Albay Biosphere Reserve page calls Mayon the Philippines' most active volcano and gives its height as 2,462 m. The volcano and its surroundings form the Albay Biosphere Reserve (2016) and are on the World Heritage tentative list as the Mayon Volcano Cultural Landscape (2015). PHIVOLCS issues alert levels for Mayon, so check its latest bulletin before a visit.",
+                    "source": 16,
+                    "photo_name": "cagsawa ruins",
+                    "photo": "/storage/rg-media/places/cagsawa-ruins-daraga.jpg"
+                },
+                {
+                    "name": "Taal Volcano",
+                    "where": "Taal Lake, Batangas",
+                    "kind": "nature",
+                    "rank": "2nd most frequently erupting volcano in the Philippines",
+                    "detail": "A study published by PHIVOLCS calls Taal the second most frequently erupting of the 24 active volcanoes in the Philippines, describing 33 known eruptions from 1572 to 1977. Counting later events, the Inquirer gave 38 recorded historical eruptions in March 2026. The volcano rises from Taal Lake, the only home of the tawilis.",
+                    "source": 17,
+                    "photo_name": "taal lake and volcano view from the ridge|",
+                    "photo": "/storage/rg-media/places/taal-lake-and-volcano-view-from-the-ridge-tagaytay-city.jpg"
+                }
+            ]
+        },
+        {
+            "heading": "Caves, hills and coastline",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Puerto Princesa Underground River",
+                    "where": "Sabang, Puerto Princesa City, Palawan",
+                    "kind": "nature",
+                    "rank": "Reputed longest navigable underground river",
+                    "year": "1999",
+                    "detail": "The city's official site gives the underground river a total length of 8.2 km, navigable for 4.3 km, and says it is reputed to be the longest navigable underground river in the world, without naming a source for that claim. The river flows directly into the sea, and its lower half is brackish and moved by the tides. It became a UNESCO World Heritage Site in 1999 and is one of the New7Wonders of Nature.",
+                    "source": 12,
+                    "photo_name": "puerto princesa underground river|",
+                    "photo": "/storage/rg-media/places/puerto-princesa-underground-river-puerto-princesa.jpg"
+                },
+                {
+                    "name": "Chocolate Hills",
+                    "where": "Carmen, Batuan and Sagbayan, Bohol",
+                    "kind": "nature",
+                    "year": "2006",
+                    "detail": "UNESCO's tentative list entry describes about 1,776 mounds of the same general shape spread across Carmen, Batuan and Sagbayan; a separate UNESCO profile of Bohol counts 1,268, so the number depends on the survey. The hills have been on the World Heritage tentative list since 2006 and lie at the centre of the Bohol Island UNESCO Global Geopark, designated in 2023.",
+                    "source": 13,
+                    "photo_name": "chocolate hills complex",
+                    "photo": "/storage/rg-media/places/chocolate-hills-complex-carmen.jpg"
+                },
+                {
+                    "name": "One of the longest coastlines in the world",
+                    "where": "Philippines",
+                    "kind": "record",
+                    "detail": "PEMSEA gives the length of the Philippine coastline as 36,289 km and calls it one of the longest coastlines in the world. Some sites rank it fifth in the world using CIA World Factbook figures, but coastline rankings change with the way a coast is measured.",
+                    "source": 7
+                }
+            ],
+            "intro": "Three land and coast superlatives, each worded as its source words it: a river cave, a field of cone-shaped hills and a very long shoreline."
+        },
+        {
+            "heading": "Biodiversity rankings",
+            "intro": "These rankings come from the Philippines' country profile with the Convention on Biological Diversity and from UNESCO.",
+            "style": "ranked",
+            "items": [
+                {
+                    "name": "Megadiverse country and biodiversity hotspot",
+                    "where": "Philippines",
+                    "kind": "record",
+                    "rank": "1 of 18 megadiverse countries",
+                    "detail": "The Convention on Biological Diversity's country profile says the Philippines is one of 18 mega-biodiverse countries, a group that together holds about two-thirds of the earth's biodiversity and 70 to 80 percent of the world's plant and animal species. The same profile calls the country one of the world's biodiversity hotspots, with endemism covering at least 25 genera of plants and 49 percent of terrestrial wildlife.",
+                    "source": 26
+                },
+                {
+                    "name": "Plant species",
+                    "where": "Philippines",
+                    "kind": "record",
+                    "rank": "5th in the world",
+                    "detail": "The CBD profile ranks the Philippines fifth in the world in the number of plant species. It also counts at least 700 threatened species in the country.",
+                    "source": 26
+                },
+                {
+                    "name": "Bird endemism",
+                    "where": "Philippines",
+                    "kind": "record",
+                    "rank": "4th in the world",
+                    "detail": "The CBD profile ranks the Philippines fourth in the world in bird endemism, meaning the number of bird species found nowhere else. The Philippine eagle is the best known of them.",
+                    "source": 26
+                },
+                {
+                    "name": "Fish species",
+                    "where": "Philippines",
+                    "kind": "record",
+                    "detail": "The CBD profile counts at least 3,214 fish species in the Philippines, of which about 121 are endemic and 76 threatened.",
+                    "source": 26
+                },
+                {
+                    "name": "Five of the world's seven marine turtle species",
+                    "where": "Albay",
+                    "kind": "nature",
+                    "year": "2016",
+                    "detail": "UNESCO's page for the Albay Biosphere Reserve records five of the world's seven marine turtle species in the reserve, along with 182 terrestrial plant species, 46 of them endemic.",
+                    "source": 16
+                }
+            ]
+        }
+    ],
+    "did_you_know": [
+        "The 2021 dive to the Emden Deep also found human garbage half-buried on the trench floor.",
+        "The lower half of the Puerto Princesa underground river is brackish and rises and falls with the tide.",
+        "Tawilis lives only in Taal Lake, which is linked to the sea through the Pansipit River.",
+        "Sinarapan grows to about 2.5 cm and is eaten as a delicacy around the lakes of Camarines Sur.",
+        "The Philippine eagle was declared the national bird of the Philippines on 4 July 1995.",
+        "PHIVOLCS counts a volcano as active only if it erupted within the last 600 years and people recorded the eruption."
+    ],
+    "faq": [
+        {
+            "q": "What is the deepest point near the Philippines?",
+            "a": "The Emden Deep in the Philippine Trench, which the University of the Philippines puts at 10,540 metres below the sea surface and describes as the third deepest spot on Earth."
+        },
+        {
+            "q": "Is the Philippine tarsier the smallest primate in the world?",
+            "a": "It is one of the smallest primates, at 85 to 160 mm in height. Some news reports call it the smallest in the world, but reference sources say one of the smallest."
+        },
+        {
+            "q": "What is the most active volcano in the Philippines?",
+            "a": "Mayon in Albay, which UNESCO calls the Philippines' most active volcano. Taal in Batangas is the second most frequently erupting of the country's 24 active volcanoes, according to a study published by PHIVOLCS."
+        },
+        {
+            "q": "How long is the Puerto Princesa Underground River?",
+            "a": "The city's official site gives 8.2 km in total, with 4.3 km navigable. It says the river is reputed to be the longest navigable underground river in the world."
+        },
+        {
+            "q": "Why is the Verde Island Passage called the center of the center?",
+            "a": "A 2005 study by Kent Carpenter and Victor Springer found the highest concentration of marine shore fish species in the central Philippines, and the passage between Batangas and Mindoro became known as the center of the center of marine shore fish biodiversity."
+        },
+        {
+            "q": "Is the Philippines a megadiverse country?",
+            "a": "Yes. The Convention on Biological Diversity's country profile lists the Philippines as one of 18 mega-biodiverse countries and one of the world's biodiversity hotspots."
+        }
+    ],
+    "sources": [
+        {
+            "title": "1st Filipino to reach Emden Deep, 3rd deepest spot on Earth",
+            "publisher": "University of the Philippines Diliman",
+            "url": "https://upd.edu.ph/1st-filipino-to-reach-emden-deep-3rd-deepest-spot-on-earth/"
+        },
+        {
+            "title": "Filipino scientist raises Philippine flag as he reaches Emden Deep, 3rd deepest spot on Earth",
+            "publisher": "GMA News",
+            "url": "https://www.gmanetwork.com/news/scitech/science/780907/filipino-scientist-raises-philippine-flag-as-he-reaches-emden-deep-3rd-deepest-spot-on-earth/story"
+        },
+        {
+            "title": "Emden Deep yields dirty secret in Philippine Trench: Trash",
+            "publisher": "Philippine Daily Inquirer",
+            "url": "https://newsinfo.inquirer.net/1414777/emden-deep-yields-dirty-secret-trash"
+        },
+        {
+            "title": "Saving biodiversity at Verde Island Passage",
+            "publisher": "Philippine Daily Inquirer",
+            "url": "https://newsinfo.inquirer.net/1045184/saving-biodiversity-at-verde-island-passage"
+        },
+        {
+            "title": "The Center of the Center of Marine Shore Fish Biodiversity: the Philippine Islands (Carpenter and Springer, 2005)",
+            "publisher": "Smithsonian Research Online",
+            "url": "https://repository.si.edu/items/b8d1ff17-76c9-4550-964f-1def1b01c75d"
+        },
+        {
+            "title": "About the Coral Triangle Initiative",
+            "publisher": "Coral Triangle Initiative on Coral Reefs, Fisheries and Food Security",
+            "url": "https://www.coraltriangleinitiative.org/about"
+        },
+        {
+            "title": "Philippines (country partner)",
+            "publisher": "PEMSEA",
+            "url": "https://pemsea.org/who-we-are/our-partners/country-partners/philippines"
+        },
+        {
+            "title": "Tubbataha Reefs Natural Park",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/en/list/653/"
+        },
+        {
+            "title": "Philippines' Tubbataha Reefs Natural Park showcased in UNESCO exhibit",
+            "publisher": "Philstar.com",
+            "url": "https://www.philstar.com/headlines/2020/10/21/2051374/philippines-tubbataha-reefs-natural-park-showcased-unesco-exhibit"
+        },
+        {
+            "title": "Matibay na Bayan ng Sablayan Biosphere Reserve",
+            "publisher": "UNESCO",
+            "url": "https://www.unesco.org/en/mab/matibay-na-bayan-ng-sablayan"
+        },
+        {
+            "title": "3 Philippine natural parks among new ASEAN heritage parks",
+            "publisher": "GMA News",
+            "url": "https://www.gmanetwork.com/news/lifestyle/travel/930201/3-philippine-natural-parks-among-new-asean-heritage-parks/story"
+        },
+        {
+            "title": "Puerto Princesa Underground River (official site)",
+            "publisher": "City Government of Puerto Princesa",
+            "url": "https://undergroundriver.puertoprincesa.ph/"
+        },
+        {
+            "title": "Chocolate Hills Natural Monument (Tentative List)",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/en/tentativelists/5024/"
+        },
+        {
+            "title": "Bohol Island UNESCO Global Geopark",
+            "publisher": "UNESCO",
+            "url": "https://www.unesco.org/en/iggp/geoparks/bohol-island"
+        },
+        {
+            "title": "Volcanoes of the Philippines",
+            "publisher": "PHIVOLCS (DOST)",
+            "url": "https://www.phivolcs.dost.gov.ph/index.php/volcano-hazard/volcanoes-of-the-philippines"
+        },
+        {
+            "title": "Albay Biosphere Reserve",
+            "publisher": "UNESCO",
+            "url": "https://www.unesco.org/en/mab/albay"
+        },
+        {
+            "title": "A synthesis and review of historical eruptions at Taal Volcano, Southern Luzon, Philippines (Delos Reyes and others)",
+            "publisher": "PHIVOLCS (DOST)",
+            "url": "https://www.phivolcs.dost.gov.ph/taal-volcano-article-perla-j-delos-reyes-ma-antonia-v-bornas-dale-dominey-howes-abigail-c-pidlaoan-christina-r-magill-and-renato-u-solidum-jr-a-synthesis-and-review-of-historical-eruptions-at-taal-vol/"
+        },
+        {
+            "title": "Sulfur dioxide emission increases at Taal Volcano",
+            "publisher": "Philippine Daily Inquirer",
+            "url": "https://newsinfo.inquirer.net/2195595/sulfur-dioxide-emission-increases-at-taal-volcano"
+        },
+        {
+            "title": "The Philippine Eagle",
+            "publisher": "Philippine Eagle Foundation",
+            "url": "https://www.philippineeaglefoundation.org/philippine-eagle"
+        },
+        {
+            "title": "Philippine eagle",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Philippine_eagle"
+        },
+        {
+            "title": "Philippine tarsier",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Philippine_tarsier"
+        },
+        {
+            "title": "RP tarsier: A new star in biodiversity world",
+            "publisher": "Philstar.com",
+            "url": "https://philstar.com/agriculture/2005/04/24/275117/rp-tarsier-new-star-biodiversity-world"
+        },
+        {
+            "title": "Mistichthys luzonensis (Sinarapan)",
+            "publisher": "FishBase",
+            "url": "https://www.fishbase.se/summary/Mistichthys-luzonensis.html"
+        },
+        {
+            "title": "Pandaka pygmaea (Dwarf pygmy goby)",
+            "publisher": "FishBase",
+            "url": "https://www.fishbase.se/summary/Pandaka-pygmaea.html"
+        },
+        {
+            "title": "Sardinella tawilis (Tawilis)",
+            "publisher": "FishBase",
+            "url": "https://www.fishbase.se/summary/Sardinella-tawilis.html"
+        },
+        {
+            "title": "Philippines: Country Profile",
+            "publisher": "Convention on Biological Diversity",
+            "url": "https://www.cbd.int/countries/profile?country=ph"
+        },
+        {
+            "title": "Mount Hamiguitan Range Wildlife Sanctuary",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/en/list/1403/"
+        },
+        {
+            "title": "Mount Hamiguitan Range Wildlife Sanctuary, Philippines (IUCN evaluation)",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/document/152584"
+        },
+        {
+            "title": "Bohol Island (site profile)",
+            "publisher": "UNESCO",
+            "url": "https://biodiversity.unesco.org/profile/site/ASPH01"
+        }
+    ],
+    "photo_queries": [
+        "Chocolate Hills viewpoint, Carmen, Bohol",
+        "Mayon Volcano from Cagsawa Ruins, Daraga, Albay",
+        "Philippine tarsier, Corella, Bohol",
+        "Taal Volcano island in Taal Lake, Batangas",
+        "Philippine eagle, Philippine Eagle Center, Davao City"
+    ]
+}

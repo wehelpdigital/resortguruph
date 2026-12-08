@@ -1,0 +1,980 @@
+{
+    "order": 4,
+    "slug": "wonders-of-the-philippines",
+    "h1": "Wonders of the Philippines: UNESCO Sites, New7Wonders and More",
+    "meta_title": "UNESCO Heritage Sites in the Philippines and Other Wonders",
+    "meta_description": "All 6 UNESCO World Heritage Sites in the Philippines with towns and years, plus New7Wonders, geoparks, biosphere reserves, Creative Cities and Ramsar sites.",
+    "card_title": "Wonders of the Philippines",
+    "card_blurb": "Every UNESCO World Heritage Site in the Philippines, the two New7Wonders and the other world titles held by Philippine places and traditions.",
+    "checked": "December 2026",
+    "intro": "The Philippines has six UNESCO World Heritage Sites: the Baroque churches, the Ifugao rice terraces and the old town of Vigan on the cultural side, and Tubbataha, the Puerto Princesa underground river and Mount Hamiguitan on the natural side. Around them sits a long list of other world titles: two New7Wonders, seven UNESCO intangible heritage elements, five biosphere reserves, one UNESCO Global Geopark, five Creative Cities and four Memory of the World entries.\n\nSome places collect several titles at once. The Puerto Princesa Underground River is a World Heritage Site, one of the New7Wonders of Nature and a Ramsar wetland, and Vigan is both a World Heritage Site and a New7Wonders City. Outside UNESCO, 14 Philippine parks hold the ASEAN Heritage Park title and 10 wetlands are Ramsar sites.\n\nThe page starts with the World Heritage Sites, component by component, then the New7Wonders, the other UNESCO programmes, the ASEAN and Ramsar lists, and ends with the 25 places on the Philippines' World Heritage tentative list.",
+    "highlights": [
+        {
+            "big": "6",
+            "label": "UNESCO World Heritage Sites"
+        },
+        {
+            "big": "2",
+            "label": "New7Wonders titles (Nature and Cities)"
+        },
+        {
+            "big": "7",
+            "label": "UNESCO intangible heritage elements"
+        },
+        {
+            "big": "14",
+            "label": "ASEAN Heritage Parks"
+        }
+    ],
+    "sections": [
+        {
+            "heading": "UNESCO World Heritage Sites in the Philippines",
+            "intro": "Six Philippine properties are on the World Heritage List, three cultural and three natural. The year given is the year of inscription, and each component is listed with its town and province.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Baroque Churches of the Philippines",
+                    "where": "Manila; Santa Maria, Ilocos Sur; Paoay, Ilocos Norte; Miagao, Iloilo",
+                    "kind": "heritage",
+                    "year": "1993",
+                    "detail": "Four Spanish-era churches inscribed together: San Agustin Church in Intramuros, Manila; the Church of Nuestra Señora de la Asuncion in Santa Maria, Ilocos Sur; San Agustin Church in Paoay, Ilocos Norte; and the Church of Santo Tomas de Villanueva in Miagao, Iloilo. UNESCO recognises them for a style that reworks European Baroque through the hands of Chinese and Filipino builders. All four still hold Masses, so visits are easiest outside service times.",
+                    "source": 2,
+                    "photo_name": "paoay church|paoay",
+                    "photo": "/storage/rg-media/places/paoay-church-san-agustin-church-paoay.jpg"
+                },
+                {
+                    "name": "Tubbataha Reefs Natural Park",
+                    "where": "Cagayancillo, Palawan (Sulu Sea)",
+                    "kind": "nature",
+                    "year": "1993, extended 2009",
+                    "detail": "Two atolls and the Jessie Beazley Reef in the middle of the Sulu Sea, covering 96,828 hectares since the 2009 extension. UNESCO calls it a unique example of an atoll reef with a very high density of marine species, including about 360 coral species, almost 90 percent of all coral species recorded in the Philippines. It is also a Ramsar wetland (1999) and an ASEAN Heritage Park.",
+                    "source": 3,
+                    "photo": "/storage/rg-media/places/tubbataha-reefs-natural-park-cagayancillo.jpg"
+                },
+                {
+                    "name": "Rice Terraces of the Philippine Cordilleras",
+                    "where": "Banaue, Hungduan, Mayoyao and Kiangan, Ifugao",
+                    "kind": "heritage",
+                    "year": "1995",
+                    "detail": "Five terrace clusters in four Ifugao municipalities: Batad and Bangaan in Banaue, the Hungduan cluster, Mayoyao Central in Mayoyao, and Nagacadan in Kiangan. UNESCO describes rice fields that follow the contours of the mountains and an Ifugao farming tradition handed down through generations. The property was on the List of World Heritage in Danger from 2001 to 2012. The terraces seen from the roadside viewpoint near Banaue town are not one of the five inscribed clusters; Batad is the one most visitors hike into.",
+                    "source": 4,
+                    "photo_name": "bangaan rice terraces",
+                    "photo": "/storage/rg-media/places/bangaan-rice-terraces-banaue.jpg"
+                },
+                {
+                    "name": "Historic City of Vigan",
+                    "where": "Vigan City, Ilocos Sur",
+                    "kind": "heritage",
+                    "year": "1999",
+                    "detail": "A town founded in the 16th century that UNESCO calls the most intact example in Asia of a planned Spanish colonial town. Its houses and streets mix Philippine, Chinese and European building traditions, with the old quarter laid out around Plaza Salcedo and Plaza Burgos. In 2014 Vigan was also named one of the New7Wonders Cities.",
+                    "source": 5,
+                    "photo_name": "calle crisologo",
+                    "photo": "/storage/rg-media/places/calle-crisologo-vigan-city.jpg"
+                },
+                {
+                    "name": "Puerto-Princesa Subterranean River National Park",
+                    "where": "Puerto Princesa City, Palawan",
+                    "kind": "nature",
+                    "year": "1999",
+                    "detail": "A limestone karst landscape with an underground river that flows directly into the sea, its lower half brackish and moved by the tides. The park's official site gives the river a length of 8.2 km, navigable for 4.3 km, and dates the inscription to 4 December 1999. The same park is one of the New7Wonders of Nature and has been a Ramsar wetland since 2012.",
+                    "source": 6,
+                    "photo_name": "puerto princesa underground river",
+                    "photo": "/storage/rg-media/places/puerto-princesa-underground-river-puerto-princesa.jpg"
+                },
+                {
+                    "name": "Mount Hamiguitan Range Wildlife Sanctuary",
+                    "where": "Mati City, San Isidro and Governor Generoso, Davao Oriental",
+                    "kind": "nature",
+                    "year": "2014",
+                    "detail": "A mountain ridge on the Pujada Peninsula, inscribed under criterion (x) for its biodiversity and the most recent Philippine addition to the list. It covers 16,923 hectares and is the only known home of the pitcher plant Nepenthes hamiguitanensis. It is also an ASEAN Heritage Park, and a Pujada Bay extension has been on the tentative list since 2024.",
+                    "source": 7,
+                    "photo": "/storage/rg-media/places/mount-hamiguitan-range-wildlife-sanctuary-san-isidro.jpg"
+                }
+            ]
+        },
+        {
+            "heading": "New7Wonders in the Philippines",
+            "intro": "New7Wonders is a public-vote campaign run by the New7Wonders organisation, separate from UNESCO. Two Philippine places won: one in the Nature campaign and one in the Cities campaign. Its newer 7 Wonders of Future Cities campaign, started on 31 October 2025, was still in progress when this page was checked.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Puerto Princesa Underground River",
+                    "where": "Puerto Princesa City, Palawan",
+                    "kind": "award",
+                    "rank": "1 of the New7Wonders of Nature",
+                    "year": "2011",
+                    "detail": "Announced as one of the New7Wonders of Nature in Zurich on 11 November 2011, alongside the Amazon, Ha Long Bay, Iguazu Falls, Jeju Island, Komodo and Table Mountain. Official inauguration events for the seven wonders took place from 2011 to 2014. The river is reached by boat from Sabang, on the west coast of Palawan.",
+                    "source": 10
+                },
+                {
+                    "name": "Vigan",
+                    "where": "Vigan City, Ilocos Sur",
+                    "kind": "award",
+                    "rank": "1 of the New7Wonders Cities",
+                    "year": "2014",
+                    "detail": "Named one of the New7Wonders Cities at an announcement in Dubai on 7 December 2014, together with Beirut, Doha, Durban, Havana, Kuala Lumpur and La Paz. New7Wonders describes it as the capital city of the province of Ilocos Sur. Vigan had been a UNESCO World Heritage Site since 1999.",
+                    "source": 11,
+                    "photo_name": "plaza burgos|vigan",
+                    "photo": "/storage/rg-media/places/plaza-burgos-vigan.jpg"
+                }
+            ]
+        },
+        {
+            "heading": "UNESCO Intangible Cultural Heritage of the Philippines",
+            "intro": "UNESCO lists seven living traditions from the Philippines across its three lists: the Representative List, the Urgent Safeguarding List and the Register of Good Safeguarding Practices. A nomination for giant lantern-making for the Giant Lantern Festival of San Fernando, Pampanga, was still pending when this page was checked.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Asin tibuok, the artisanal sea salt of the Boholano",
+                    "where": "Bohol",
+                    "kind": "heritage",
+                    "year": "2025",
+                    "detail": "Listed in full as the practice of making Asin Tibuok, the artisanal sea salt of the Boholano of Bohol Island. It is on the Urgent Safeguarding List, which UNESCO keeps for traditions at risk of disappearing. It is the newest Philippine element.",
+                    "source": 13,
+                    "photo_name": "asin tibuok workshops sitio puntod",
+                    "photo": "/storage/rg-media/places/asin-tibuok-workshops-sitio-puntod-alburquerque.jpg"
+                },
+                {
+                    "name": "Aklan piña handloom weaving",
+                    "where": "Aklan",
+                    "kind": "heritage",
+                    "year": "2023",
+                    "detail": "The hand weaving of piña, a fine cloth made from pineapple leaf fibre, in the province of Aklan on Panay. It is on the Representative List.",
+                    "source": 13
+                },
+                {
+                    "name": "The School of Living Traditions (SLT)",
+                    "where": "Nationwide",
+                    "kind": "heritage",
+                    "year": "2021",
+                    "detail": "A programme in which tradition bearers teach their crafts and arts to younger members of their communities. It is on the Register of Good Safeguarding Practices, the list UNESCO uses for safeguarding programmes that other countries can learn from.",
+                    "source": 13
+                },
+                {
+                    "name": "Buklog, thanksgiving ritual system of the Subanen",
+                    "where": "Zamboanga Peninsula",
+                    "kind": "heritage",
+                    "year": "2019",
+                    "detail": "A thanksgiving ritual system of the Subanen people of the Zamboanga Peninsula. It is on the Urgent Safeguarding List.",
+                    "source": 13
+                },
+                {
+                    "name": "Tugging rituals and games",
+                    "where": "Philippines, with Cambodia, the Republic of Korea and Viet Nam",
+                    "kind": "heritage",
+                    "year": "2015",
+                    "detail": "A shared element of the rice-farming cultures of East and Southeast Asia, inscribed jointly by Cambodia, the Philippines, the Republic of Korea and Viet Nam. It is on the Representative List.",
+                    "source": 15
+                },
+                {
+                    "name": "Hudhud chants of the Ifugao",
+                    "where": "Ifugao",
+                    "kind": "heritage",
+                    "year": "2008 (first proclaimed 2001)",
+                    "detail": "Narrative chants traditionally performed by the Ifugao community, the same people who built the rice terraces. UNESCO first proclaimed them in 2001 and incorporated them into the Representative List in 2008.",
+                    "source": 14
+                },
+                {
+                    "name": "Darangen epic of the Maranao people of Lake Lanao",
+                    "where": "Lake Lanao, Lanao del Sur",
+                    "kind": "heritage",
+                    "year": "2008",
+                    "detail": "The Darangen epic of the Maranao, the people of Lake Lanao in Mindanao. It is on the Representative List.",
+                    "source": 13
+                }
+            ]
+        },
+        {
+            "heading": "UNESCO Biosphere Reserves",
+            "intro": "UNESCO lists five biosphere reserves in the Philippines. Biosphere reserves are areas where conservation is meant to go together with the people who live and work in them, so they include towns and farms as well as protected cores.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Matibay na Bayan ng Sablayan Biosphere Reserve",
+                    "where": "Sablayan, Occidental Mindoro",
+                    "kind": "nature",
+                    "year": "2026",
+                    "detail": "The newest Philippine biosphere reserve, covering 257,838 hectares from upland forest to the sea. Its marine core is Apo Reef Natural Park, which UNESCO calls the largest contiguous coral reef system in the Philippines. Most of the remaining tamaraw, a critically endangered dwarf buffalo found nowhere else, live inside it.",
+                    "source": 22,
+                    "photo_name": "apo reef natural park",
+                    "photo": "/storage/rg-media/places/apo-reef-natural-park-sablayan.jpg"
+                },
+                {
+                    "name": "yApayaos Biosphere Reserve",
+                    "where": "Apayao",
+                    "kind": "nature",
+                    "year": "2024",
+                    "detail": "A 395,975-hectare reserve covering the province of Apayao, written yApayaos by UNESCO. It holds one of the Philippines' last remaining lowland forests and is home to the critically endangered Philippine eagle. Ten Indigenous Cultural Communities live within it, and the Isneg Lapat system governs the use of natural resources.",
+                    "source": 21
+                },
+                {
+                    "name": "Albay Biosphere Reserve",
+                    "where": "Albay",
+                    "kind": "nature",
+                    "year": "2016",
+                    "detail": "A 247,920-hectare reserve around Mount Mayon, which UNESCO calls the Philippines' most active volcano, rising to 2,462 m. UNESCO records 182 terrestrial plant species there, 46 of them endemic, and five of the world's seven marine turtle species.",
+                    "source": 20,
+                    "photo_name": "cagsawa ruins",
+                    "photo": "/storage/rg-media/places/cagsawa-ruins-daraga.jpg"
+                },
+                {
+                    "name": "Palawan Biosphere Reserve",
+                    "where": "Palawan",
+                    "kind": "nature",
+                    "year": "1990",
+                    "detail": "The Palawan reserve on UNESCO's list. Two of the country's natural World Heritage Sites, Tubbataha and the Puerto Princesa underground river, are in the same province.",
+                    "source": 18
+                },
+                {
+                    "name": "Puerto Galera Biosphere Reserve",
+                    "where": "Puerto Galera, Oriental Mindoro",
+                    "kind": "nature",
+                    "year": "1977",
+                    "detail": "The oldest Philippine biosphere reserve, covering 14,661 hectares on Mindoro Island, about 120 km south of Manila according to UNESCO. It sits on the Verde Island Passage, known for its marine life.",
+                    "source": 19,
+                    "photo_name": "tamaraw falls",
+                    "photo": "/storage/rg-media/places/tamaraw-falls-puerto-galera.jpg"
+                }
+            ]
+        },
+        {
+            "heading": "UNESCO Global Geopark",
+            "intro": "UNESCO counts one Global Geopark in the Philippines.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Bohol Island UNESCO Global Geopark",
+                    "where": "Bohol",
+                    "kind": "nature",
+                    "year": "2023",
+                    "detail": "Covers 8,808 square kilometres of land and sea, the whole island province of Bohol. UNESCO says the island's geology was pieced together over 150 million years and that it is rich in karst geosites such as caves, sinkholes and cone karst, with the Chocolate Hills at its centre.",
+                    "source": 16,
+                    "photo_name": "chocolate hills complex",
+                    "photo": "/storage/rg-media/places/chocolate-hills-complex-carmen.jpg"
+                }
+            ]
+        },
+        {
+            "heading": "UNESCO Creative Cities in the Philippines",
+            "intro": "The UNESCO Creative Cities Network names cities for one creative field each. The Philippines has five, two of them added on World Cities Day, 31 October 2025.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Quezon City, Creative City of Film",
+                    "where": "Quezon City, Metro Manila",
+                    "kind": "place",
+                    "year": "2025",
+                    "detail": "Designated in 2025 as a Creative City of Film, one of the first in Southeast Asia in that field.",
+                    "source": 23,
+                    "photo_name": "quezon memorial circle",
+                    "photo": "/storage/rg-media/places/quezon-memorial-circle-quezon.jpg"
+                },
+                {
+                    "name": "Dumaguete City, Creative City of Literature",
+                    "where": "Dumaguete City, Negros Oriental",
+                    "kind": "place",
+                    "year": "2025",
+                    "detail": "Designated in 2025 as a Creative City of Literature, the first Philippine city in that field. The Department of Tourism announced the title on 5 November 2025.",
+                    "source": 23,
+                    "photo_name": "rizal boulevard",
+                    "photo": "/storage/rg-media/places/rizal-boulevard-dumaguete-city.jpg"
+                },
+                {
+                    "name": "Iloilo City, Creative City of Gastronomy",
+                    "where": "Iloilo City, Iloilo",
+                    "kind": "place",
+                    "year": "2023",
+                    "detail": "Designated in 2023 for gastronomy, the only Philippine city with that title so far.",
+                    "source": 23,
+                    "photo_name": "iloilo river esplanade",
+                    "photo": "/storage/rg-media/places/iloilo-river-esplanade-iloilo-city.jpg"
+                },
+                {
+                    "name": "Cebu City, Creative City of Design",
+                    "where": "Cebu City, Cebu",
+                    "kind": "place",
+                    "year": "2019",
+                    "detail": "Designated in 2019 for design, the second Philippine city to join the network.",
+                    "source": 23,
+                    "photo_name": "magellan s cross",
+                    "photo": "/storage/rg-media/places/magellans-cross-cebu-city.jpg"
+                },
+                {
+                    "name": "Baguio City, Creative City of Crafts and Folk Art",
+                    "where": "Baguio City, Benguet",
+                    "kind": "place",
+                    "year": "2017",
+                    "detail": "The first Philippine Creative City, designated in 2017 for crafts and folk art.",
+                    "source": 23,
+                    "photo_name": "burnham park",
+                    "photo": "/storage/rg-media/places/burnham-park-baguio-city.jpg"
+                }
+            ]
+        },
+        {
+            "heading": "Memory of the World entries from the Philippines",
+            "intro": "UNESCO's Memory of the World International Register lists documentary heritage. Four Philippine entries are on it.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Presidential Papers of Manuel L. Quezon",
+                    "where": "Philippines",
+                    "kind": "heritage",
+                    "year": "2011",
+                    "detail": "The papers of Manuel L. Quezon, president of the Philippine Commonwealth. Inscribed in 2011, the most recent Philippine entry.",
+                    "source": 24
+                },
+                {
+                    "name": "José Maceda Collection",
+                    "where": "Philippines",
+                    "kind": "heritage",
+                    "year": "2007",
+                    "detail": "The collection of José Maceda, the Filipino composer and ethnomusicologist known for his field recordings of traditional music. Inscribed in 2007.",
+                    "source": 24
+                },
+                {
+                    "name": "Radio Broadcast of the Philippine People Power Revolution",
+                    "where": "Philippines",
+                    "kind": "heritage",
+                    "year": "2003",
+                    "detail": "Recordings of the radio broadcasts made during the People Power Revolution of February 1986. Inscribed in 2003.",
+                    "source": 24
+                },
+                {
+                    "name": "Philippine Paleographs (Hanunoo, Buid, Tagbanua and Pala'wan)",
+                    "where": "Mindoro and Palawan",
+                    "kind": "heritage",
+                    "year": "1999",
+                    "detail": "The indigenous scripts of four peoples: the Hanunoo and Buid of Mindoro and the Tagbanua and Pala'wan of Palawan. The first Philippine entry on the register, inscribed in 1999.",
+                    "source": 24
+                }
+            ]
+        },
+        {
+            "heading": "ASEAN Heritage Parks in the Philippines",
+            "intro": "ASEAN Heritage Parks are protected areas recognised by ASEAN for their biodiversity, under a programme formally set up by the 1984 ASEAN Declaration on Heritage Parks and Reserves. The ASEAN Centre for Biodiversity counts 69 parks in the network. The Philippines has 14, the latest three added in December 2024. A 15th, Mount Balatukan Range Natural Park in Misamis Oriental, was endorsed in September 2026 and was awaiting approval by the ASEAN ministers for the environment when this page was checked.",
+            "style": "list",
+            "items": [
+                {
+                    "name": "Apo Reef Natural Park",
+                    "where": "Sablayan, Occidental Mindoro",
+                    "kind": "nature",
+                    "rank": "61st AHP",
+                    "year": "2024",
+                    "detail": "The largest contiguous coral reef system in the Philippines. Also on the World Heritage tentative list.",
+                    "source": 27
+                },
+                {
+                    "name": "Turtle Islands Wildlife Sanctuary",
+                    "where": "Tawi-Tawi",
+                    "kind": "nature",
+                    "rank": "60th AHP",
+                    "year": "2024",
+                    "detail": "Islands at the southwest edge of the country, long recognised as a major nesting ground of the green sea turtle. Also on the World Heritage tentative list.",
+                    "source": 27
+                },
+                {
+                    "name": "Balinsasayao Twin Lakes Natural Park",
+                    "where": "Negros Oriental",
+                    "kind": "nature",
+                    "rank": "59th AHP",
+                    "year": "2024",
+                    "detail": "Twin lakes in the forested uplands of Negros Oriental, a habitat of endangered and endemic species.",
+                    "source": 27
+                },
+                {
+                    "name": "Mount Inayawan Range Natural Park",
+                    "where": "Lanao del Norte",
+                    "kind": "nature",
+                    "rank": "53rd AHP",
+                    "year": "2022",
+                    "detail": "A forested mountain range in northern Mindanao. ACB lists it as the 53rd park in the network.",
+                    "source": 25
+                },
+                {
+                    "name": "Pasonanca Natural Park",
+                    "where": "Zamboanga City",
+                    "kind": "nature",
+                    "rank": "52nd AHP",
+                    "year": "2022",
+                    "detail": "A forested natural park in Zamboanga City. ACB lists it as the 52nd park in the network.",
+                    "source": 25
+                },
+                {
+                    "name": "Agusan Marsh Wildlife Sanctuary",
+                    "where": "Agusan del Sur",
+                    "kind": "nature",
+                    "rank": "AHP no. 42",
+                    "year": "2018",
+                    "detail": "A large freshwater marsh in eastern Mindanao, also a Ramsar site since 1999 and on the World Heritage tentative list since 2024.",
+                    "source": 26
+                },
+                {
+                    "name": "Mount Timpoong and Hibok-Hibok Natural Monument",
+                    "where": "Camiguin",
+                    "kind": "nature",
+                    "rank": "AHP no. 37",
+                    "year": "2015",
+                    "detail": "The volcanic peaks at the centre of the island of Camiguin.",
+                    "source": 26
+                },
+                {
+                    "name": "Tubbataha Reefs Natural Park",
+                    "where": "Cagayancillo, Palawan",
+                    "kind": "nature",
+                    "rank": "AHP no. 35",
+                    "year": "2014",
+                    "detail": "The Sulu Sea atolls that are also a World Heritage Site and a Ramsar wetland.",
+                    "source": 26
+                },
+                {
+                    "name": "Mount Hamiguitan Range Wildlife Sanctuary",
+                    "where": "Davao Oriental",
+                    "kind": "nature",
+                    "rank": "AHP no. 34",
+                    "year": "2014",
+                    "detail": "Made an ASEAN Heritage Park in the same year it became a World Heritage Site.",
+                    "source": 26
+                },
+                {
+                    "name": "Mount Makiling Forest Reserve",
+                    "where": "Laguna and Batangas",
+                    "kind": "nature",
+                    "rank": "AHP no. 33",
+                    "year": "2013",
+                    "detail": "Managed by the University of the Philippines Los Baños through its Makiling Center for Mountain Ecosystems.",
+                    "source": 28
+                },
+                {
+                    "name": "Mount Malindang Range Natural Park",
+                    "where": "Misamis Occidental",
+                    "kind": "nature",
+                    "rank": "AHP no. 29",
+                    "year": "2011",
+                    "detail": "A mountain range in northwestern Mindanao, also on the World Heritage tentative list since 2006.",
+                    "source": 26
+                },
+                {
+                    "name": "Mount Kitanglad Range Natural Park",
+                    "where": "Bukidnon",
+                    "kind": "nature",
+                    "rank": "AHP no. 28",
+                    "year": "2009",
+                    "detail": "A mountain range in Bukidnon, part of the Kitanglad and Kalatungan entry on the World Heritage tentative list.",
+                    "source": 26
+                },
+                {
+                    "name": "Mounts Iglit-Baco National Park",
+                    "where": "Mindoro",
+                    "kind": "nature",
+                    "rank": "AHP no. 9",
+                    "year": "1984",
+                    "detail": "One of the first ASEAN Heritage Parks, in the mountains of central Mindoro, home of the tamaraw.",
+                    "source": 26
+                },
+                {
+                    "name": "Mount Apo Natural Park",
+                    "where": "Davao del Sur, Davao City and Cotabato",
+                    "kind": "nature",
+                    "rank": "AHP no. 8",
+                    "year": "1984",
+                    "detail": "One of the first ASEAN Heritage Parks, protecting the forests and upper slopes of Mount Apo in Mindanao.",
+                    "source": 26
+                }
+            ]
+        },
+        {
+            "heading": "Ramsar Wetlands of International Importance in the Philippines",
+            "intro": "The Ramsar Convention lists wetlands of international importance. The Philippines joined the list in 1994 and has 10 Ramsar sites, the latest two added in 2024.",
+            "style": "list",
+            "items": [
+                {
+                    "name": "Sibugay Wetland Nature Reserve",
+                    "where": "Zamboanga Sibugay",
+                    "kind": "nature",
+                    "year": "2024",
+                    "detail": "Mangrove and coastal wetlands in Zamboanga Sibugay, the ninth Philippine Ramsar site.",
+                    "source": 29
+                },
+                {
+                    "name": "Del Carmen Mangrove Reserve",
+                    "where": "Del Carmen, Siargao Island, Surigao del Norte",
+                    "kind": "nature",
+                    "year": "2024",
+                    "detail": "A large mangrove forest in Siargao, the tenth Philippine Ramsar site.",
+                    "source": 29
+                },
+                {
+                    "name": "Sasmuan Pampanga Coastal Wetlands",
+                    "where": "Sasmuan, Pampanga",
+                    "kind": "nature",
+                    "year": "2021",
+                    "detail": "Mudflats and mangroves on Manila Bay used by migratory waterbirds.",
+                    "source": 29
+                },
+                {
+                    "name": "Negros Occidental Coastal Wetlands Conservation Area",
+                    "where": "Negros Occidental",
+                    "kind": "nature",
+                    "year": "2016",
+                    "detail": "Coastal wetlands along the shore of Negros Occidental.",
+                    "source": 29
+                },
+                {
+                    "name": "Las Piñas-Parañaque Critical Habitat and Ecotourism Area",
+                    "where": "Las Piñas and Parañaque, Metro Manila",
+                    "kind": "nature",
+                    "year": "2013",
+                    "detail": "Mangroves and mudflats on Manila Bay inside Metro Manila.",
+                    "source": 29
+                },
+                {
+                    "name": "Puerto Princesa Subterranean River National Park",
+                    "where": "Puerto Princesa City, Palawan",
+                    "kind": "nature",
+                    "year": "2012",
+                    "detail": "The underground river park, also a World Heritage Site and one of the New7Wonders of Nature.",
+                    "source": 29
+                },
+                {
+                    "name": "Tubbataha Reefs Natural Park",
+                    "where": "Cagayancillo, Palawan",
+                    "kind": "nature",
+                    "year": "1999",
+                    "detail": "The Sulu Sea atolls, also a World Heritage Site and an ASEAN Heritage Park.",
+                    "source": 29
+                },
+                {
+                    "name": "Agusan Marsh Wildlife Sanctuary",
+                    "where": "Agusan del Sur",
+                    "kind": "nature",
+                    "year": "1999",
+                    "detail": "A large freshwater marsh in eastern Mindanao, also an ASEAN Heritage Park.",
+                    "source": 29
+                },
+                {
+                    "name": "Naujan Lake National Park",
+                    "where": "Oriental Mindoro",
+                    "kind": "nature",
+                    "year": "1999",
+                    "detail": "A freshwater lake in Oriental Mindoro.",
+                    "source": 29
+                },
+                {
+                    "name": "Olango Island Wildlife Sanctuary",
+                    "where": "Olango Island, Cebu",
+                    "kind": "nature",
+                    "year": "1994",
+                    "detail": "The first Philippine Ramsar site, a stopover for migratory birds off Mactan Island.",
+                    "source": 29
+                }
+            ]
+        },
+        {
+            "heading": "Places on the UNESCO tentative list",
+            "intro": "A tentative list is a country's shortlist of places it may nominate for the World Heritage List later. Being on it is not the same as being inscribed. The Philippines has 25 entries, 10 of them added in 2024.",
+            "style": "list",
+            "items": [
+                {
+                    "name": "The Sugar Cultural Landscape of Negros and Panay Islands",
+                    "where": "Negros and Panay",
+                    "kind": "heritage",
+                    "year": "2024",
+                    "detail": "Sugar estates, mills and towns across Negros and Panay.",
+                    "source": 1
+                },
+                {
+                    "name": "The Historic Towns and Landscape of Taal Volcano and its Caldera Lake",
+                    "where": "Batangas",
+                    "kind": "heritage",
+                    "year": "2024",
+                    "detail": "Taal Volcano, its caldera lake and the historic towns around it.",
+                    "source": 1
+                },
+                {
+                    "name": "Colonial Urban Plan and Fortifications of the Walled City of Manila",
+                    "where": "Intramuros, Manila",
+                    "kind": "heritage",
+                    "year": "2024",
+                    "detail": "The walled city of Intramuros and its fortifications.",
+                    "source": 1
+                },
+                {
+                    "name": "Agusan Marsh Wildlife Sanctuary",
+                    "where": "Agusan del Sur",
+                    "kind": "nature",
+                    "year": "2024",
+                    "detail": "Freshwater marsh, already a Ramsar site and an ASEAN Heritage Park.",
+                    "source": 1
+                },
+                {
+                    "name": "Kitanglad and Kalatungan Mountain Ranges: Sacred Sites of Bukidnon",
+                    "where": "Bukidnon",
+                    "kind": "nature",
+                    "year": "2024",
+                    "detail": "Two mountain ranges held sacred by the peoples of Bukidnon.",
+                    "source": 1
+                },
+                {
+                    "name": "Corregidor Island and Historic Fortifications of Manila Bay",
+                    "where": "Corregidor, Cavite, and Manila Bay",
+                    "kind": "heritage",
+                    "year": "2024",
+                    "detail": "The island fortress and the other forts guarding the entrance to Manila Bay.",
+                    "source": 1
+                },
+                {
+                    "name": "Samar Island Natural Park",
+                    "where": "Samar Island",
+                    "kind": "nature",
+                    "year": "2024",
+                    "detail": "The forests of Samar Island in Eastern Visayas.",
+                    "source": 1
+                },
+                {
+                    "name": "Prehistoric Sites of the Cagayan Valley Basin",
+                    "where": "Cagayan and Kalinga",
+                    "kind": "heritage",
+                    "year": "2024",
+                    "detail": "Archaeological sites in the Cagayan Valley of northern Luzon.",
+                    "source": 1
+                },
+                {
+                    "name": "Rice Terraces of the Philippine Cordilleras (Extension)",
+                    "where": "Ifugao",
+                    "kind": "heritage",
+                    "year": "2024",
+                    "detail": "A proposed extension of the inscribed rice terraces.",
+                    "source": 1
+                },
+                {
+                    "name": "Mount Hamiguitan Range Wildlife Sanctuary (Extension), Pujada Bay",
+                    "where": "Mati City, Davao Oriental",
+                    "kind": "nature",
+                    "year": "2024",
+                    "detail": "Pujada Bay, a protected seascape of mangroves, seagrass and coral downstream of the inscribed sanctuary.",
+                    "source": 31
+                },
+                {
+                    "name": "Mayon Volcano Cultural Landscape",
+                    "where": "Albay",
+                    "kind": "nature",
+                    "year": "2015",
+                    "detail": "Mayon Volcano and the landscape around it.",
+                    "source": 1
+                },
+                {
+                    "name": "Mt. Mantalingahan Protected Landscape",
+                    "where": "Southern Palawan",
+                    "kind": "nature",
+                    "year": "2015",
+                    "detail": "The highest mountain range of Palawan.",
+                    "source": 1
+                },
+                {
+                    "name": "Turtle Islands Wildlife Sanctuary",
+                    "where": "Tawi-Tawi",
+                    "kind": "nature",
+                    "year": "2015",
+                    "detail": "Green sea turtle nesting islands, now also an ASEAN Heritage Park.",
+                    "source": 1
+                },
+                {
+                    "name": "The Tabon Cave Complex and all of Lipuun",
+                    "where": "Quezon, Palawan",
+                    "kind": "heritage",
+                    "year": "2006",
+                    "detail": "Caves on Lipuun Point with some of the oldest human remains found in the Philippines.",
+                    "source": 1
+                },
+                {
+                    "name": "Butuan Archeological Sites",
+                    "where": "Butuan City, Agusan del Norte",
+                    "kind": "heritage",
+                    "year": "2006",
+                    "detail": "Sites where ancient balangay boats were found.",
+                    "source": 1
+                },
+                {
+                    "name": "Baroque Churches of the Philippines (Extension)",
+                    "where": "Several provinces, including Bohol, Cebu, Isabela, Samar and Siquijor",
+                    "kind": "heritage",
+                    "year": "2006",
+                    "detail": "More Spanish-era churches proposed for addition to the 1993 group.",
+                    "source": 1
+                },
+                {
+                    "name": "Chocolate Hills Natural Monument",
+                    "where": "Carmen, Batuan and Sagbayan, Bohol",
+                    "kind": "nature",
+                    "year": "2006",
+                    "detail": "About 1,776 cone-shaped hills, now inside the Bohol Island UNESCO Global Geopark.",
+                    "source": 30
+                },
+                {
+                    "name": "Mt. Malindang Range Natural Park",
+                    "where": "Misamis Occidental",
+                    "kind": "nature",
+                    "year": "2006",
+                    "detail": "Mountain range in northwestern Mindanao, also an ASEAN Heritage Park.",
+                    "source": 1
+                },
+                {
+                    "name": "Mt. Pulag National Park",
+                    "where": "Benguet, Ifugao and Nueva Vizcaya",
+                    "kind": "nature",
+                    "year": "2006",
+                    "detail": "The highest peak of Luzon.",
+                    "source": 1
+                },
+                {
+                    "name": "Apo Reef Natural Park",
+                    "where": "Sablayan, Occidental Mindoro",
+                    "kind": "nature",
+                    "year": "2006",
+                    "detail": "The largest contiguous coral reef system in the Philippines.",
+                    "source": 1
+                },
+                {
+                    "name": "El Nido-Taytay Managed Resource Protected Area",
+                    "where": "El Nido and Taytay, Palawan",
+                    "kind": "nature",
+                    "year": "2006",
+                    "detail": "The limestone islands and bays of northern Palawan.",
+                    "source": 1
+                },
+                {
+                    "name": "Coron Island Natural Biotic Area",
+                    "where": "Coron, Palawan",
+                    "kind": "nature",
+                    "year": "2006",
+                    "detail": "Limestone island and lakes, ancestral domain of the Tagbanua.",
+                    "source": 1
+                },
+                {
+                    "name": "Mt. Iglit-Baco National Park",
+                    "where": "Mindoro",
+                    "kind": "nature",
+                    "year": "2006",
+                    "detail": "Tamaraw country in central Mindoro, also an ASEAN Heritage Park.",
+                    "source": 1
+                },
+                {
+                    "name": "Northern Sierra Madre Natural Park and outlying areas inclusive of the buffer zone",
+                    "where": "Isabela",
+                    "kind": "nature",
+                    "year": "2006",
+                    "detail": "A large protected forest along the Sierra Madre in northeastern Luzon.",
+                    "source": 1
+                },
+                {
+                    "name": "Batanes Protected landscapes and seascapes",
+                    "where": "Batanes",
+                    "kind": "heritage",
+                    "year": "1993",
+                    "detail": "The northernmost islands of the country with their stone houses and pastures; the oldest entry on the list.",
+                    "source": 1
+                }
+            ]
+        }
+    ],
+    "did_you_know": [
+        "Vigan is on the World Heritage List (1999) and among the New7Wonders Cities (2014).",
+        "Tubbataha Reefs Natural Park holds three titles: World Heritage Site, Ramsar wetland and ASEAN Heritage Park.",
+        "The Puerto Princesa Underground River is a World Heritage Site, one of the New7Wonders of Nature and a Ramsar site.",
+        "Ifugao heritage appears twice on UNESCO lists: the rice terraces (1995) and the Hudhud chants (first proclaimed 2001, inscribed 2008).",
+        "Apo Reef has been on the World Heritage tentative list since 2006, became an ASEAN Heritage Park in 2024 and is the marine core of the Sablayan Biosphere Reserve.",
+        "The newest Philippine element on UNESCO's intangible heritage lists is asin tibuok, the artisanal sea salt of Bohol, added in 2025."
+    ],
+    "faq": [
+        {
+            "q": "How many UNESCO World Heritage Sites are in the Philippines?",
+            "a": "Six: the Baroque Churches of the Philippines and Tubbataha Reefs (1993), the Rice Terraces of the Philippine Cordilleras (1995), the Historic City of Vigan and the Puerto-Princesa Subterranean River (1999), and Mount Hamiguitan Range Wildlife Sanctuary (2014)."
+        },
+        {
+            "q": "What is the newest UNESCO World Heritage Site in the Philippines?",
+            "a": "Mount Hamiguitan Range Wildlife Sanctuary in Davao Oriental, inscribed in 2014. Another 25 places are on the Philippines' tentative list, 10 of them added in 2024."
+        },
+        {
+            "q": "Is the Chocolate Hills a UNESCO World Heritage Site?",
+            "a": "No. The Chocolate Hills Natural Monument has been on the tentative list since 2006 but is not inscribed. The hills are part of the Bohol Island UNESCO Global Geopark, designated in 2023."
+        },
+        {
+            "q": "Which places in the Philippines are New7Wonders?",
+            "a": "The Puerto Princesa Underground River is one of the New7Wonders of Nature, announced in 2011, and Vigan is one of the New7Wonders Cities, announced in 2014."
+        },
+        {
+            "q": "Which Philippine cities are UNESCO Creative Cities?",
+            "a": "Five: Baguio (crafts and folk art, 2017), Cebu City (design, 2019), Iloilo City (gastronomy, 2023), Quezon City (film, 2025) and Dumaguete City (literature, 2025)."
+        },
+        {
+            "q": "What Philippine traditions are on UNESCO's intangible heritage lists?",
+            "a": "Seven: the Hudhud chants of the Ifugao, the Darangen epic of the Maranao, tugging rituals and games, the Buklog of the Subanen, the School of Living Traditions, Aklan piña handloom weaving and asin tibuok sea salt making from Bohol."
+        }
+    ],
+    "sources": [
+        {
+            "title": "Philippines: Properties inscribed on the World Heritage List and Tentative List",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/en/statesparties/ph"
+        },
+        {
+            "title": "Baroque Churches of the Philippines",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/en/list/677"
+        },
+        {
+            "title": "Tubbataha Reefs Natural Park",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/en/list/653/"
+        },
+        {
+            "title": "Rice Terraces of the Philippine Cordilleras",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/en/list/722/"
+        },
+        {
+            "title": "Historic City of Vigan",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/en/list/502"
+        },
+        {
+            "title": "Puerto-Princesa Subterranean River National Park",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/en/list/652"
+        },
+        {
+            "title": "Mount Hamiguitan Range Wildlife Sanctuary",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/en/list/1403/"
+        },
+        {
+            "title": "List of World Heritage Sites in the Philippines",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_Philippines"
+        },
+        {
+            "title": "Puerto Princesa Underground River (official site)",
+            "publisher": "City Government of Puerto Princesa",
+            "url": "https://undergroundriver.puertoprincesa.ph/"
+        },
+        {
+            "title": "New7Wonders of Nature",
+            "publisher": "New7Wonders",
+            "url": "https://nature.new7wonders.com/"
+        },
+        {
+            "title": "New7Wonders Cities",
+            "publisher": "New7Wonders",
+            "url": "https://cities.new7wonders.com/"
+        },
+        {
+            "title": "New7Wonders",
+            "publisher": "New7Wonders",
+            "url": "https://www.new7wonders.com/"
+        },
+        {
+            "title": "Philippines: elements on the Lists of Intangible Cultural Heritage",
+            "publisher": "UNESCO Intangible Cultural Heritage",
+            "url": "https://ich.unesco.org/en/state/philippines-PH"
+        },
+        {
+            "title": "Hudhud chants of the Ifugao",
+            "publisher": "UNESCO Intangible Cultural Heritage",
+            "url": "https://ich.unesco.org/en/RL/hudhud-chants-of-the-ifugao-00015"
+        },
+        {
+            "title": "Tugging rituals and games",
+            "publisher": "UNESCO Intangible Cultural Heritage",
+            "url": "https://ich.unesco.org/en/RL/tugging-rituals-and-games-01080"
+        },
+        {
+            "title": "Bohol Island UNESCO Global Geopark",
+            "publisher": "UNESCO",
+            "url": "https://www.unesco.org/en/iggp/geoparks/bohol-island"
+        },
+        {
+            "title": "Philippines (country page)",
+            "publisher": "UNESCO",
+            "url": "https://www.unesco.org/en/countries/ph"
+        },
+        {
+            "title": "World Network of Biosphere Reserves: Philippines",
+            "publisher": "UNESCO",
+            "url": "https://www.unesco.org/en/mab/list?fq%5Bsm_unsc_field_ref_countries_label%5D%5B0%5D=Philippines"
+        },
+        {
+            "title": "Puerto Galera Biosphere Reserve",
+            "publisher": "UNESCO",
+            "url": "https://www.unesco.org/en/mab/puerto-galera"
+        },
+        {
+            "title": "Albay Biosphere Reserve",
+            "publisher": "UNESCO",
+            "url": "https://www.unesco.org/en/mab/albay"
+        },
+        {
+            "title": "yApayaos Biosphere Reserve",
+            "publisher": "UNESCO",
+            "url": "https://www.unesco.org/en/mab/yapayaos"
+        },
+        {
+            "title": "Matibay na Bayan ng Sablayan Biosphere Reserve",
+            "publisher": "UNESCO",
+            "url": "https://www.unesco.org/en/mab/matibay-na-bayan-ng-sablayan"
+        },
+        {
+            "title": "DOT: Dumaguete, Quezon City join global roster of UNESCO Creative Cities",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2025/11/05/dot-dumaguete-quezon-city-join-global-roster-of-unesco-creative-cities"
+        },
+        {
+            "title": "Memory of the World International Register: Philippines",
+            "publisher": "UNESCO",
+            "url": "https://www.unesco.org/en/memory-world/list?fq%5Bsm_unsc_field_ref_countries_label%5D%5B0%5D=Philippines"
+        },
+        {
+            "title": "ASEAN Heritage Parks",
+            "publisher": "ASEAN Centre for Biodiversity",
+            "url": "https://www.aseanbiodiversity.org/asean-heritage-parks/"
+        },
+        {
+            "title": "ASEAN Heritage Parks",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/ASEAN_Heritage_Parks"
+        },
+        {
+            "title": "3 Philippine natural parks among new ASEAN heritage parks",
+            "publisher": "GMA News",
+            "url": "https://www.gmanetwork.com/news/lifestyle/travel/930201/3-philippine-natural-parks-among-new-asean-heritage-parks/story"
+        },
+        {
+            "title": "PH to match Vietnam with 15 Heritage Parks",
+            "publisher": "SunStar Cebu",
+            "url": "https://www.sunstar.com.ph/cebu/ph-to-match-vietnam-with-15-heritage-parks"
+        },
+        {
+            "title": "CCC: 2 New PH Ramsar Sites in Sibugay and Del Carmen Critical to Biodiversity, Human Protection",
+            "publisher": "Climate Change Commission",
+            "url": "https://climate.gov.ph/news/964"
+        },
+        {
+            "title": "Chocolate Hills Natural Monument (Tentative List)",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/en/tentativelists/5024/"
+        },
+        {
+            "title": "Mount Hamiguitan Range Wildlife Sanctuary (Extension) - Pujada Bay (Tentative List)",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/en/tentativelists/6722/"
+        }
+    ],
+    "photo_queries": [
+        "Miagao Church facade, Miagao, Iloilo",
+        "Batad rice terraces, Banaue, Ifugao",
+        "Plaza Salcedo and heritage houses, Vigan, Ilocos Sur",
+        "Puerto Princesa Underground River cave mouth, Sabang, Palawan",
+        "Paoay Church buttresses, Paoay, Ilocos Norte"
+    ],
+    "hero_photo": "/storage/rg-media/places/banaue-rice-terraces-viewpoint-banaue.jpg"
+}

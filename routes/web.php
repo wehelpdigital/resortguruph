@@ -244,6 +244,10 @@ Route::get('/trip/{token}', [\App\Http\Controllers\TripShareController::class, '
 Route::get('/travel-essentials', [\App\Http\Controllers\TravelEssentialsController::class, 'index'])->name('travel.index');
 Route::get('/travel-essentials/{guide}', [\App\Http\Controllers\TravelEssentialsController::class, 'show'])->name('travel.show')->where('guide', '[a-z0-9-]+');
 
+// Philippines trivia: Michelin Guide, world rankings, records, wonders (database/data/trivia/*.json)
+Route::get('/philippines-trivia', [\App\Http\Controllers\TriviaController::class, 'index'])->name('trivia.index');
+Route::get('/philippines-trivia/{slug}', [\App\Http\Controllers\TriviaController::class, 'show'])->name('trivia.show')->where('slug', '[a-z0-9-]+');
+
 Route::get('/philippine-fiestas-festivals-guide',
     [\App\Http\Controllers\FiestaController::class, 'index'])
     ->name('fiestas.index');

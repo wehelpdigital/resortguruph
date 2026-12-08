@@ -13,7 +13,7 @@ class SitemapController extends Controller
 {
     public function index()
     {
-        $xml = Cache::remember('rg.sitemap.v9', 3600, function () {
+        $xml = Cache::remember('rg.sitemap.v10', 3600, function () {
             $guideImages = $this->guideImages();
             $photo = fn ($path) => ($path = trim((string) $path)) !== '' && \App\Support\GuideHtml::usable($p = preg_match('~^(https?:)?//|^/~', $path) ? $path : '/storage/' . ltrim($path, '/')) ? [\App\Support\Img::absolute($p)] : [];
             $urls = [
@@ -35,6 +35,15 @@ class SitemapController extends Controller
             // Travel essentials guides
             foreach (array_keys((require database_path('data/travel_essentials.php'))['guides']) as $slug) {
                 $urls[] = ['loc' => route('travel.show', $slug), 'lastmod' => now()->toAtomString(), 'priority' => '0.7'];
+            }
+
+            // Philippines trivia: the hub and its lists (database/data/trivia)
+            if (\App\Services\Trivia::pages()) {
+                $tm = \App\Services\Trivia::modified();
+                $urls[] = ['loc' => route('trivia.index'), 'lastmod' => $tm ? date(DATE_ATOM, $tm) : now()->toAtomString(), 'priority' => '0.8'];
+                foreach (\App\Services\Trivia::pages() as $tp) {
+                    $urls[] = ['loc' => route('trivia.show', $tp['slug']), 'lastmod' => !empty($tp['modified']) ? date(DATE_ATOM, $tp['modified']) : now()->toAtomString(), 'priority' => '0.75'];
+                }
             }
 
             // Hub item pages with a written guide (database/data/hub_items); the others are noindex
@@ -199,7 +208,7 @@ class SitemapController extends Controller
      */
     public function page()
     {
-        $sections = Cache::remember('rg.sitemap.page.v1', 3600, function () {
+        $sections = Cache::remember('rg.sitemap.page.v2', 3600, function () {
             $sections = [];
 
             $sections[] = ['group' => 'Explore', 'title' => 'Main pages', 'links' => [
@@ -210,6 +219,7 @@ class SitemapController extends Controller
                 ['label' => 'What to Buy', 'url' => route('buys.index')],
                 ['label' => 'Culture', 'url' => route('cultures.index')],
                 ['label' => 'Fiestas & Festivals', 'url' => route('fiestas.index')],
+                ['label' => 'Philippines Trivia', 'url' => route('trivia.index')],
                 ['label' => 'Blog', 'url' => route('blog.index')],
             ]];
 

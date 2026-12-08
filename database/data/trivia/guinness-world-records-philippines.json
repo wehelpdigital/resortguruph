@@ -1,0 +1,374 @@
+{
+    "order": 6,
+    "slug": "guinness-world-records-philippines",
+    "h1": "Guinness World Records in the Philippines: Places, Food and Festivals",
+    "meta_title": "Guinness World Records in the Philippines: Places and Food",
+    "meta_description": "Guinness World Records set in the Philippines that travelers can see or taste, from the Philippine Arena to La Trinidad's strawberry shortcake.",
+    "card_title": "Guinness World Records in the Philippines",
+    "card_blurb": "The Philippine Arena, a festival cake from 2004, an 8 km barbecue and other world records you can visit or taste.",
+    "checked": "December 2026",
+    "intro": "Guinness World Records has certified a number of records in the Philippines that a traveler can still see, visit or taste: the largest mixed-use indoor theatre in the world, a strawberry shortcake from La Trinidad that has held its title since 2004, the longest barbecue ever measured and a string of record-setting town festivals.\n\nThis page lists records set in the Philippines or held by Philippine places, foods, events and wildlife, with the record title as Guinness words it, the year it was set and where. When the Guinness record page still names the Philippine holder (checked December 2026), the entry says so. When a record has since been broken, or only a news report could be checked, the entry says that too.\n\nThe list is grouped into places and structures, food, festivals and gatherings, and nature. Records about individual stunts and company promotions are left out.",
+    "highlights": [
+        {
+            "big": "51,929",
+            "label": "seats in the Philippine Arena, the world's largest mixed-use indoor theatre"
+        },
+        {
+            "big": "9,622 kg",
+            "label": "La Trinidad's record strawberry shortcake, 2004"
+        },
+        {
+            "big": "8 km",
+            "label": "Bayambang's record barbecue grill line, 2014"
+        },
+        {
+            "big": "220 cm",
+            "label": "wingspan of the Philippine eagle, the widest of any living eagle"
+        }
+    ],
+    "sections": [
+        {
+            "heading": "Places and structures",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Largest mixed-use indoor theatre: the Philippine Arena",
+                    "where": "Ciudad de Victoria, Bocaue, Bulacan",
+                    "kind": "record",
+                    "year": "2014",
+                    "detail": "The Philippine Arena has 51,929 seats and covers 36,715 square metres. Guinness describes it as a fully air-conditioned, one-sided, bowl-shaped arena with a theatre-style stage at one end, used as a church, sports and concert venue. Iglesia ni Cristo commissioned it, and it opened on 21 July 2014. The Guinness record page still lists it (checked December 2026).",
+                    "source": 1,
+                    "photo_name": "philippine arena|",
+                    "photo": "/storage/rg-media/places/philippine-arena-bocaue.jpg"
+                },
+                {
+                    "name": "Largest island in a lake on an island in a lake on an island: Vulcan Point",
+                    "where": "Taal Volcano, Batangas",
+                    "kind": "nature",
+                    "year": "2011",
+                    "detail": "Vulcan Point is a tiny island, about 40 metres long, inside the crater lake at the summit of Taal Volcano, which itself stands in Taal Lake on Luzon. Guinness featured it in a September 2011 round-up of records from the Philippines. Its current state after later eruptions could not be confirmed, so treat this as a record listed in 2011.",
+                    "source": 2,
+                    "photo_name": "taal volcano viewpoint at picnic grove|",
+                    "photo": "/storage/rg-media/places/taal-volcano-viewpoint-at-picnic-grove-tagaytay.jpg"
+                }
+            ],
+            "intro": "Two record holders a traveler can stand in front of: an arena in Bulacan and a speck of land in the crater lake of Taal Volcano."
+        },
+        {
+            "heading": "Food records",
+            "intro": "Most Philippine food records were set at town festivals, where the dish is shared with the crowd once the adjudicator has measured it.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Largest fruit shortcake (a strawberry shortcake)",
+                    "where": "La Trinidad, Benguet",
+                    "kind": "record",
+                    "year": "2004",
+                    "detail": "Bakers and the Municipality of La Trinidad made a strawberry shortcake weighing 9,622.23 kg at the La Trinidad Strawberry Festival on 20 March 2004. Guinness files it under largest fruit shortcake, and the record page still names La Trinidad as the holder (checked December 2026).",
+                    "source": 3,
+                    "photo_name": "la trinidad strawberry farm|",
+                    "photo": "/storage/rg-media/places/la-trinidad-strawberry-farm-la-trinidad.jpg"
+                },
+                {
+                    "name": "Longest barbecue",
+                    "where": "Bayambang, Pangasinan",
+                    "kind": "record",
+                    "year": "2014",
+                    "detail": "The people of Bayambang lined up 8,000 connected grills, each 1 metre long, for a barbecue 8,000 metres long on 4 April 2014, during the Malangsi Fish-tival that marked the town's 400th anniversary. About 50,000 kg of fish went on the grills and 8,000 people took part. The length was surveyed by GPS and checked again by car odometer. The Guinness record page still lists Bayambang (checked December 2026).",
+                    "source": 4
+                },
+                {
+                    "name": "Longest barbecue (set in 2003, since broken)",
+                    "where": "Dagupan City, Pangasinan",
+                    "kind": "record",
+                    "year": "2003",
+                    "detail": "During its Bangus Festival on 3 May 2003, Dagupan grilled bangus (milkfish) along a line 1,007.56 metres long and took the Guinness title for the longest barbecue. The title has since passed to longer grills, among them Bayambang's 8 km line in 2014, a few towns away in the same province.",
+                    "source": 5,
+                    "photo_name": "grilled bangus|",
+                    "photo": "/storage/rg-media/foods/grilled-bangus.jpg"
+                },
+                {
+                    "name": "Largest nut brittle/praline",
+                    "where": "Sorsogon",
+                    "kind": "record",
+                    "year": "2025",
+                    "detail": "Sorsogon made a pili nut brittle covering 144.16 square metres for the Kasanggayahan Festival, which marked the 131st anniversary of the province's founding. It took 1,572 kg of pili nuts from local farmers, all shelled by hand, and 260 cooks from the province's 14 towns and one city. The attempt had been planned for October 2024 and was moved a year later after a typhoon hit the region.",
+                    "source": 6,
+                    "photo_name": "pili nut products|",
+                    "photo": "/storage/rg-media/foods/pili-nut-products.jpg"
+                },
+                {
+                    "name": "Longest line of bowls of noodles",
+                    "where": "Malabon, Metro Manila",
+                    "kind": "record",
+                    "year": "2025",
+                    "detail": "Malabon set out 6,549 bowls of pancit Malabon, the city's own noodle dish, at the Malabon Sports Center on 21 March 2025. The line beat a 2019 record of 3,364 bowls set in Hunan, China. A Guinness adjudicator oversaw the count.",
+                    "source": 7,
+                    "photo_name": "pancit malabon|",
+                    "photo": "/storage/rg-media/foods/pancit-malabon.jpg"
+                },
+                {
+                    "name": "Largest rice cake mosaic",
+                    "where": "Calasiao, Pangasinan",
+                    "kind": "record",
+                    "year": "2018",
+                    "detail": "Calasiao, home of the Puto Festival, formed a mosaic of about 300,000 bite-size rice cakes covering 209.37 square metres on 8 December 2018, a year after a first attempt. The figures come from the Philippine News Agency; the Guinness record page itself could not be checked, so treat it as set in 2018.",
+                    "source": 8,
+                    "photo_name": "puto calasiao|",
+                    "photo": "/storage/rg-media/foods/puto-calasiao.jpg"
+                }
+            ]
+        },
+        {
+            "heading": "Festivals and gatherings",
+            "intro": "Town and city festivals in the Philippines often build a record attempt into the program. These are the ones Guinness confirmed, newest first.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Largest display of water lanterns",
+                    "where": "Mexico, Pampanga",
+                    "kind": "record",
+                    "year": "2026",
+                    "detail": "Guests at the Lumina Water Lantern and Music Festival floated 11,016 lanterns on the 12-hectare man-made lake at The Lakeshore in Mexico, Pampanga, in May 2026, past the 10,000 target. A Guinness adjudicator was on site. The record name here follows news reports, which do not quote the exact Guinness wording.",
+                    "source": 9
+                },
+                {
+                    "name": "Largest gathering of people dressed as angels",
+                    "where": "San Rafael, Bulacan",
+                    "kind": "record",
+                    "year": "2024",
+                    "detail": "2,000 people in white robes, halos and wings gathered at the Victory Coliseum in San Rafael on 14 December 2024, as part of the town's yearly Angel Festival in honour of St. Raphael the Archangel. The program included a street dance of school students dressed as angels.",
+                    "source": 10
+                },
+                {
+                    "name": "Largest samba dance",
+                    "where": "Kidapawan City, Cotabato",
+                    "kind": "record",
+                    "year": "2018",
+                    "detail": "15,230 people danced the samba in an attempt organised by Kidapawan City Tourism, dated 12 February 2018 on the Guinness record page. Guinness reported that the dancers formed four rows of pairs about 5 km long, and that the event marked the city's 20th Charter Day anniversary. The record page still lists Kidapawan (checked December 2026).",
+                    "source": [
+                        11,
+                        12
+                    ]
+                },
+                {
+                    "name": "Largest lantern parade",
+                    "where": "San Jose del Monte, Bulacan",
+                    "kind": "record",
+                    "year": "2017",
+                    "detail": "14,173 people walked in a lantern parade organised by the city government on 19 September 2017, carrying lanterns they had made by hand from recycled soda and beer cans. It was the city's second attempt, and the parade went on through the rain. The record page still lists San Jose del Monte (checked December 2026).",
+                    "source": 13
+                },
+                {
+                    "name": "Largest cha cha cha",
+                    "where": "Kidapawan City, Cotabato",
+                    "kind": "record",
+                    "year": "2016",
+                    "detail": "14,725 people danced the cha cha cha on 30 August 2016, in an event run by the city government with pupils and students from public elementary schools, high schools and colleges, plus government employees. In 2018 the same city set the samba record above. The record page still lists Kidapawan (checked December 2026).",
+                    "source": 14
+                },
+                {
+                    "name": "Largest sambalilo hat",
+                    "where": "Cavinti, Laguna",
+                    "kind": "record",
+                    "year": "2016",
+                    "detail": "Cavinti made a sambalilo hat 13.05 metres across and 2 metres high for its yearly Sambalilo festival, completed on 1 August 2016. It marked the festival's fourth year and was made to promote tourism in the town.",
+                    "source": 15
+                },
+                {
+                    "name": "Largest firework display (set in 2016, since broken)",
+                    "where": "Philippine Arena, Bocaue, Bulacan",
+                    "kind": "record",
+                    "year": "2016",
+                    "detail": "At midnight on New Year 2016, Iglesia ni Cristo launched 810,904 fireworks at the Philippine Arena in a display that ran for 1 hour, 1 minute and 32.35 seconds, beating a 2014 record from Norway. About 100,000 people attended in the rain. The record has since been broken: the Guinness record page now lists a display of 840,537 fireworks in Washington, D.C., on 4 July 2026.",
+                    "source": [
+                        16,
+                        17
+                    ]
+                }
+            ]
+        },
+        {
+            "heading": "Nature and wildlife",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Greatest wingspan for an eagle: the Philippine eagle",
+                    "where": "Philippines",
+                    "kind": "nature",
+                    "year": "2016",
+                    "detail": "Guinness lists the Philippine eagle as the living eagle with the greatest wingspan, with spans of up to 220 cm confirmed. The species is found only in the Philippines and has been the national bird since 1995. It is classed as Critically Endangered because of forest loss, and Guinness puts the wild population at about 600.",
+                    "source": 18,
+                    "photo_name": "philippine eagle center|",
+                    "photo": "/storage/rg-media/places/philippine-eagle-center-davao.jpg"
+                },
+                {
+                    "name": "Smallest commercial fish: the sinarapan",
+                    "where": "Lake Buhi, Camarines Sur",
+                    "kind": "nature",
+                    "detail": "The sinarapan (Mistichthys luzonensis), a tiny goby best known from Lake Buhi, is listed by Guinness as the smallest fish caught and sold for food. Males are 10 to 13 mm long, and a dried 454 g fish cake holds about 70,000 of them. Guinness notes that the species is now endangered. The record page gives no year.",
+                    "source": 19,
+                    "photo_name": "lake buhi|",
+                    "photo": "/storage/rg-media/places/lake-buhi-buhi.jpg"
+                },
+                {
+                    "name": "Largest crocodile in captivity ever: Lolong",
+                    "where": "Bunawan, Agusan del Sur",
+                    "kind": "nature",
+                    "year": "2011",
+                    "detail": "Lolong, a saltwater crocodile 6.17 metres long and about 1,075 kg, was captured near Bunawan in September 2011 and kept in a purpose-built enclosure at the Bunawan Eco-Park and Research Centre. Guinness lists him as the largest crocodile ever held in captivity. He died on 10 February 2013, so the title stands as a historical record.",
+                    "source": 20
+                }
+            ],
+            "intro": "Three animals from the Philippines are in the Guinness records: a bird, a fish and a crocodile."
+        }
+    ],
+    "did_you_know": [
+        "Bayambang's 2014 record grill was built from 8,000 grills, each 1 metre long, and cooked about 50,000 kg of fish.",
+        "Two more records were set at the Philippine Arena on New Year 2016: most sparklers lit at the same time (1,070) and the longest line of sparklers lit in a relay (891 people).",
+        "A dried 454 g cake of sinarapan from Lake Buhi holds about 70,000 of the tiny fish.",
+        "The Philippine eagle was once called the monkey-eating eagle. A 1978 presidential decree gave it its present name.",
+        "San Jose del Monte's record lantern parade used lanterns made by hand from recycled soda and beer cans.",
+        "Sorsogon's record pili nut brittle used 1,572 kg of nuts, every one shelled by hand."
+    ],
+    "faq": [
+        {
+            "q": "What world record does the Philippine Arena hold?",
+            "a": "Guinness lists the Philippine Arena in Bocaue, Bulacan, as the largest mixed-use indoor theatre, with 51,929 seats. It opened on 21 July 2014, and the record page still lists it (checked December 2026)."
+        },
+        {
+            "q": "Does La Trinidad still hold the record for the biggest strawberry shortcake?",
+            "a": "Yes, as of December 2026. The Guinness record for the largest fruit shortcake still names the Municipality of La Trinidad, for a 9,622.23 kg strawberry shortcake made at the Strawberry Festival on 20 March 2004."
+        },
+        {
+            "q": "Which town in the Philippines has the longest barbecue record?",
+            "a": "Bayambang, Pangasinan. Its 8,000-metre grill line of 4 April 2014 is the current Guinness record for the longest barbecue. Dagupan City held the title earlier, with a 1,007.56-metre grill during its 2003 Bangus Festival."
+        },
+        {
+            "q": "Is the Philippine mango in the Guinness World Records?",
+            "a": "It is often said to be. A 2004 Philstar report states that the 1995 edition of the Guinness book listed Zambales as the producer of the sweetest mango in the world, but no current Guinness record page for it could be found, so it is not on this list."
+        },
+        {
+            "q": "Does the Philippines still hold the record for the largest fireworks display?",
+            "a": "No. Iglesia ni Cristo set it at the Philippine Arena on New Year 2016 with 810,904 fireworks, but the Guinness record page now lists a display of 840,537 fireworks in Washington, D.C., on 4 July 2026."
+        },
+        {
+            "q": "What Guinness record does the Philippine eagle hold?",
+            "a": "Greatest wingspan for an eagle. Guinness lists confirmed wingspans of up to 220 cm for the Philippine eagle, the widest of any living eagle."
+        }
+    ],
+    "sources": [
+        {
+            "title": "Largest mixed-use indoor theatre",
+            "publisher": "Guinness World Records",
+            "url": "https://www.guinnessworldrecords.com/world-records/largest-mixed-use-indoor-theatre"
+        },
+        {
+            "title": "Top Five records from the Philippines",
+            "publisher": "Guinness World Records",
+            "url": "https://www.guinnessworldrecords.com/news/2011/9/top-five-records-from-the-philippines-324697"
+        },
+        {
+            "title": "Largest fruit shortcake",
+            "publisher": "Guinness World Records",
+            "url": "https://www.guinnessworldrecords.com/world-records/largest-fruit-shortcake"
+        },
+        {
+            "title": "Longest barbecue",
+            "publisher": "Guinness World Records",
+            "url": "https://www.guinnessworldrecords.com/world-records/longest-barbecue"
+        },
+        {
+            "title": "P'sinan town bags Guinness for longest BBQ",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/headlines/2014/04/06/1309339/psinan-town-bags-guinness-longest-bbq"
+        },
+        {
+            "title": "Largest nut brittle becomes symbol of Philippines' strength after typhoon delayed record",
+            "publisher": "Guinness World Records",
+            "url": "https://www.guinnessworldrecords.com/news/commercial/2025/10/largest-nut-praline-becomes-symbol-of-philippines-strength-after-typhoon-delayed-record"
+        },
+        {
+            "title": "Malabon sets Guinness record",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/nation/2025/03/22/2430123/malabon-sets-guinness-record"
+        },
+        {
+            "title": "Pangasinan town now Guinness World Record holder",
+            "publisher": "Philippine News Agency",
+            "url": "https://www.pna.gov.ph/articles/1056885"
+        },
+        {
+            "title": "PH sets Guinness record for largest water lantern display in Pampanga",
+            "publisher": "Philippine Daily Inquirer",
+            "url": "https://newsinfo.inquirer.net/2226882/ph-sets-guinness-record-for-largest-water-lantern-display-in-pampanga"
+        },
+        {
+            "title": "Largest gathering of people dressed as angels",
+            "publisher": "Guinness World Records",
+            "url": "https://www.guinnessworldrecords.com/world-records/largest-gathering-of-angels"
+        },
+        {
+            "title": "Largest samba dance",
+            "publisher": "Guinness World Records",
+            "url": "https://www.guinnessworldrecords.com/world-records/largest-samba-dance"
+        },
+        {
+            "title": "More than 15,000 people take part in world's largest samba dance",
+            "publisher": "Guinness World Records",
+            "url": "https://www.guinnessworldrecords.com/news/2018/7/more-than-15-000-people-take-part-in-worlds-largest-samba-dance-532261"
+        },
+        {
+            "title": "Largest lantern parade",
+            "publisher": "Guinness World Records",
+            "url": "https://www.guinnessworldrecords.com/world-records/largest-lantern-parade"
+        },
+        {
+            "title": "Largest cha cha cha",
+            "publisher": "Guinness World Records",
+            "url": "https://www.guinnessworldrecords.com/world-records/largest-cha-cha-cha"
+        },
+        {
+            "title": "Largest sambalilo hat",
+            "publisher": "Guinness World Records",
+            "url": "https://www.guinnessworldrecords.com/world-records/431863-largest-sambalilo-hat"
+        },
+        {
+            "title": "Iglesia Ni Cristo New Year's event in the Philippines confirmed as largest firework display ever",
+            "publisher": "Guinness World Records",
+            "url": "https://www.guinnessworldrecords.com/news/2016/1/iglesia-ni-cristo-hosts-largest-firework-display-ever-at-philippines-new-years-412567"
+        },
+        {
+            "title": "Largest firework display",
+            "publisher": "Guinness World Records",
+            "url": "https://www.guinnessworldrecords.com/world-records/largest-firework-display"
+        },
+        {
+            "title": "Greatest wingspan for an eagle",
+            "publisher": "Guinness World Records",
+            "url": "https://www.guinnessworldrecords.com/world-records/444951-greatest-wingspan-for-an-eagle"
+        },
+        {
+            "title": "Smallest commercial fish",
+            "publisher": "Guinness World Records",
+            "url": "https://www.guinnessworldrecords.com/world-records/70695-smallest-commercial-fish"
+        },
+        {
+            "title": "Largest crocodile in captivity ever",
+            "publisher": "Guinness World Records",
+            "url": "https://www.guinnessworldrecords.com/world-records/117291-largest-crocodile-in-captivity-ever"
+        },
+        {
+            "title": "Sweet Elena listed among world's sweetest mangoes",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/business/agriculture/2004/08/29/263037/sweet-elena-listed-among-world146s-sweetest-mangoes"
+        }
+    ],
+    "photo_queries": [
+        "Philippine Arena, Ciudad de Victoria, Bocaue, Bulacan",
+        "Strawberry farm, La Trinidad, Benguet",
+        "Taal Volcano and Taal Lake, Batangas",
+        "Philippine eagle, Philippines",
+        "Grilled bangus at the Bangus Festival, Dagupan City, Pangasinan"
+    ]
+}

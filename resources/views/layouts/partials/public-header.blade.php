@@ -17,6 +17,7 @@
         'fiestas' => $is('philippine-fiestas-festivals-guide', 'fiestas/*'),
         'buy' => $is('philippine-souvenirs-pasalubong-what-to-buy'),
         'cultures' => $is('philippine-tribes-ethnic-groups-cultures-to-meet'),
+        'trivia' => $is('philippines-trivia', 'philippines-trivia/*'),
         'blog' => $is('blog*'),
         'biz' => $is('partner-directory', 'become-a-partner'),
     ];
@@ -64,6 +65,7 @@
             ['Fiestas and Festivals', route('fiestas.index'), 'A festival somewhere every month', 'spark', '#be185d', '#fdeef5', $act['fiestas']],
             ['Cultures to Meet', route('cultures.index'), 'The peoples of the islands', 'user', '#0f766e', '#e5f5f3', $act['cultures']],
             ['What to Buy', route('buys.index'), 'Pasalubong and local finds', 'bag', '#7c3aed', '#f3eefe', $act['buy']],
+            ['Philippines Trivia', route('trivia.index'), 'Michelin stars, world rankings, records, wonders', 'star', '#b45309', '#fdf3e2', $act['trivia']],
         ],
     ];
 @endphp
@@ -132,7 +134,7 @@
 
             {{-- Things to do --}}
             <div class="rg-mm" data-mm>
-                <button type="button" class="rg-nav {{ $act['do'] || $act['fiestas'] || $act['buy'] || $act['cultures'] ? 'is-active' : '' }}" data-mm-trigger aria-expanded="false" aria-haspopup="true">Things to Do {!! $svg($ico['chev'], 'rg-nav__chev') !!}</button>
+                <button type="button" class="rg-nav {{ $act['do'] || $act['fiestas'] || $act['buy'] || $act['cultures'] || $act['trivia'] ? 'is-active' : '' }}" data-mm-trigger aria-expanded="false" aria-haspopup="true">Things to Do {!! $svg($ico['chev'], 'rg-nav__chev') !!}</button>
                 <div class="rg-mm__panel" data-mm-panel>
                     <div class="grid grid-cols-4 gap-4">
                         @foreach([
@@ -147,6 +149,10 @@
                             </a>
                         @endforeach
                     </div>
+                    <a href="{{ route('trivia.index') }}" class="rg-mm__row mt-3">
+                        <span class="rg-mm__rowico">{!! $svg($ico['star']) !!}</span>
+                        <span><strong>Philippines Trivia</strong><small>Michelin stars, Filipino food in world rankings, Guinness records and wonders of the world</small></span>
+                    </a>
                 </div>
             </div>
 

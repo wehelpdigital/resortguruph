@@ -75,6 +75,7 @@
                 <li><a href="{{ route('foods.index') }}">What to Eat</a></li>
                 <li><a href="{{ route('activities.index') }}">What to Do</a></li>
                 <li><a href="{{ route('fiestas.index') }}">Fiestas and Festivals</a></li>
+                <li><a href="{{ route('trivia.index') }}">Philippines Trivia</a></li>
                 <li><a href="{{ route('buys.index') }}">What to Buy</a></li>
                 <li><a href="{{ route('cultures.index') }}">Cultures to Meet</a></li>
             </ul>
