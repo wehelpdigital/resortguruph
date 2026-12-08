@@ -52,7 +52,8 @@ $lint = function (array $e) use ($banned): array {
     if (preg_match('~\s--\s|\w--\w~', $all)) $issues[] = 'double hyphen';
     if (str_contains($all, '!')) $issues[] = 'exclamation point';
     if (preg_match('~₱|\bPHP\s?\d|\d[\d,]*\s*(pesos?|php)\b|\bP\d{2,}~i', $all, $m)) $issues[] = 'price: ' . $m[0];
-    foreach ($banned as $b) if (preg_match('~\b' . preg_quote($b, '~') . '~i', $all)) $issues[] = "banned: $b";
+    // Prefix match catches inflections ("unveiled"); "Robusta" (the coffee) is not "robust".
+    foreach ($banned as $b) if (preg_match('~\b' . preg_quote($b, '~') . ($b === 'robust' ? '(?!a\b)' : '') . '~i', $all)) $issues[] = "banned: $b";
     return $issues;
 };
 $words = function (array $e): int {
