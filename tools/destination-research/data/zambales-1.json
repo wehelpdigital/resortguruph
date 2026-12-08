@@ -43,7 +43,8 @@
         "type": "other",
         "desc": "Wide plains of grey volcanic sand left by the mudflows that followed the 1991 eruption, which wind and water have cut into ridges and gullies. The Pinatubo 4x4 route crosses them, and the camp runs ATV rides across the lahar.",
         "tip": "Bring sunglasses and a buff or mask, since the open 4x4s and ATVs kick up fine ash and there is almost no shade.",
-        "photo_query": "Bucao River lahar Botolan"
+        "photo_query": "Bucao River lahar Botolan",
+        "commons_category": "Bucao River"
       },
       {
         "name": "Shrine of Ina Poon Bato",
@@ -58,7 +59,8 @@
         "type": "river",
         "desc": "The Bancal River runs about 2 km through mangroves to the sea. An adventure park on its banks rents kayaks, stand-up paddleboards and pedal boats and has a riverside restaurant, and about 1 km downriver the mangrove eco-park offers guided mangrove tours and seedling planting.",
         "tip": "Paddle in the late afternoon for the sunset, and ask about tree planting when you book.",
-        "photo_query": "Bancal River Botolan kayak mangrove"
+        "photo_query": "Bancal River Botolan kayak mangrove",
+        "commons_category": "Bancal River"
       },
       {
         "name": "Binoclutan Beach",
@@ -417,7 +419,7 @@
     "psgc": "037104000",
     "town": "Castillejos",
     "province": "Zambales",
-    "thin": true,
+    "thin": false,
     "lede": "Castillejos is a farming town on the national highway north of Subic, where President Ramon Magsaysay grew up. His family home, now a museum under the National Historical Commission, is the reason to stop.",
     "summary": [
       "A town of about 70,000 people in 14 barangays, about 21 km north of Olongapo and 147 km from Manila.",
@@ -444,6 +446,22 @@
         "desc": "The town's parish under the Diocese of Iba, established in 1865 after Castillejos received its own priest in 1863. Every Good Friday the town's senakulo, a stage play of the Passion, is held here along with penitents carrying crosses.",
         "tip": "Come for the September 10 fiesta or on Good Friday if you want to see the town's traditions; other days it is a quick stop near the museum.",
         "photo_query": "Castillejos church Zambales"
+      },
+      {
+        "name": "Castillejos Town Plaza",
+        "type": "park",
+        "desc": "The town plaza doubles as the municipal park of Castillejos. In 2024 the town opened a Tourism Information Office in front of it, beside the national highway, where visitors can ask about the town's sights.",
+        "tip": "Start here and pick up directions at the tourism office before heading to the Magsaysay museum.",
+        "photo_query": "Castillejos Town Plaza Zambales",
+        "commons_category": "Castillejos Town Plaza"
+      },
+      {
+        "name": "Castillejos Historical Marker",
+        "type": "heritage",
+        "desc": "A historical marker installed in 1955 at the municipal hall sums up the town's past. It notes that Castillejos began as the Pueblo de Uguic in 1743 and that a guerrilla unit here was under the command of Ramon Magsaysay during World War II.",
+        "tip": "A new municipal hall is being built in Barangay San Juan, so ask at the Tourism Information Office if you cannot find the marker.",
+        "photo_query": "Castillejos historical marker Zambales",
+        "commons_category": "Castillejos historical marker"
       }
     ],
     "foods": [
@@ -520,7 +538,10 @@
       "https://www.philstar.com/other-sections/starweek-magazine/2018/07/08/1831453/mambo-museo-ni-magsaysay",
       "https://www.parishph.com/2022/07/san-nicolas-de-tolentino-parish-castillejos.html",
       "https://newsinfo.inquirer.net/1923997/senakulo-staged-in-zambales-town-on-good-friday",
-      "https://iorbitnews.com/?p=88674"
+      "https://iorbitnews.com/?p=88674",
+      "https://en.wikipedia.org/wiki/Castillejos",
+      "https://tribune.net.ph/2024/11/01/castillejos-municipal-hall-breaks-ground",
+      "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Central_Luzon"
     ]
   },
   {

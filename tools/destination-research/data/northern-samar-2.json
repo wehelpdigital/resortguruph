@@ -136,6 +136,14 @@
         "desc": "A rocky promontory on the Pacific shore, in Barangay Nipa, that locals say looks like a giant sea turtle crawling to shore. The ground around it is full of holes, and passing waves send up spouts of water like small geysers. At high tide the sand is underwater and waves hit the back of the rock.",
         "tip": "Go at low tide with a habal-habal driver who knows the caretaker, wear shoes with grip for the sharp rock, and expect to wait for the spouts.",
         "photo_query": "Rakitdakit rock formation Palapag"
+      },
+      {
+        "name": "Our Lady of the Assumption Parish Church",
+        "type": "church",
+        "desc": "The church Palapag uses today was built in the 1970s right beside the ruins of the old Jesuit church of coral stone, and its facade is flanked by twin bell towers. The parish of Our Lady of the Assumption goes back to the Jesuit mission set up here in 1605, and it was one of the Diocese of Catarman's pilgrim churches for the 2025 Jubilee. Its feast day is August 15.",
+        "tip": "See it together with the Old Palapag Church Ruins next door.",
+        "photo_query": "Our Lady of the Assumption Church Palapag Northern Samar",
+        "commons_category": "Our Lady of the Assumption Parish Church (Palapag, Northern Samar)"
       }
     ],
     "foods": [],
@@ -208,7 +216,9 @@
       "https://philippinetravelnotes.blogspot.com/2025/05/galleon-port-of-palapag.html",
       "https://philippinetravelnotes.blogspot.com/2025/05/at-center-of-town-palapag.html",
       "https://philippinetravelnotes.blogspot.com/2025/05/rakitdakit-rock-formation.html",
-      "https://bandilyoev.blogspot.com/2008/12/palapag-northern-samar.html"
+      "https://bandilyoev.blogspot.com/2008/12/palapag-northern-samar.html",
+      "https://theoldchurches.com/?p=4154",
+      "https://interaksyon.philstar.com/trends-spotlights/2024/11/07/286566/list-jubilee-2025-pilgrim-churches-in-the-philippines/"
     ]
   },
   {
@@ -433,7 +443,8 @@
         "type": "beach",
         "desc": "White sand beaches line much of Dalupiri's coast, backed by coconut palms, with a few coral reefs offshore for snorkeling. The quieter stretches are reached by the ring road that circles the island.",
         "tip": "Rent a motorbike or hire a habal-habal for a slow loop of the island, and bring your own snorkel.",
-        "photo_query": "Dalupiri Island beach San Antonio Northern Samar"
+        "photo_query": "Dalupiri Island beach San Antonio Northern Samar",
+        "commons_category": "Dalupiri Island (Northern Samar)"
       },
       {
         "name": "Lagbangan Lake",

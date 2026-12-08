@@ -29,7 +29,8 @@
         "type": "beach",
         "desc": "The town's shore on the Lingayen Gulf, near the town center, with calm water most days and a baywalk of about 3 km from San Isidro Norte to Buenlag. Local fishermen rent out motorboats for short rides, and grills and restaurants along the baywalk serve the day's fish.",
         "tip": "Come in the late afternoon, watch the sun go down over the gulf, then stay for grilled bangus at one of the baywalk spots.",
-        "photo_query": "Binmaley Beach baywalk Pangasinan"
+        "photo_query": "Binmaley Beach baywalk Pangasinan",
+        "commons_category": "Binmaley Beach"
       },
       {
         "name": "Binmaley Museum",
@@ -45,6 +46,22 @@
         "desc": "Binmaley shares a woodworking tradition with Lingayen, and furniture makers display their pieces in shops along the Lingayen-Binmaley Road. It is a working craft strip rather than a tourist market.",
         "tip": "Browse on the drive to Lingayen and ask about delivery before you buy anything large.",
         "photo_query": "Binmaley furniture Lingayen-Binmaley Road"
+      },
+      {
+        "name": "Binmaley Public Market",
+        "type": "market",
+        "desc": "Binmaley's public market stands in the Poblacion along the National Highway. The building is a recent one: a 2019 town ordinance set the rules for running the newly constructed market.",
+        "tip": "Bring small bills and your own bag if you plan to shop for food to take home.",
+        "photo_query": "Binmaley Public Market Pangasinan",
+        "commons_category": "Binmaley public market"
+      },
+      {
+        "name": "Binmaley Town Plaza and Municipal Park",
+        "type": "park",
+        "desc": "Binmaley's large town plaza is split by roads into three parts: the churchyard in front of the old Baroque church, the municipal hall complex with a paved yard, play courts and a bandstand, and a park marked by a landmark water tower.",
+        "tip": "The curving roads around the plaza carry fast traffic, so cross with care when walking between the church and the park.",
+        "photo_query": "Binmaley Municipal Park plaza water tower Pangasinan",
+        "commons_category": "Binmaley Municipal Park"
       }
     ],
     "foods": [
@@ -118,7 +135,9 @@
       "https://philstar.com/nation/2014/01/27/1283261/binmaley-celebrates-thriving-fishing-industry",
       "https://www.gmanetwork.com/regionaltv/community/100348/culinary-delights-fill-baywalk-at-sigay-festival/story",
       "https://en.wikivoyage.org/wiki/Binmaley",
-      "https://en.wikipedia.org/wiki/List_of_Cultural_Properties_of_the_Philippines_in_Binmaley,_Pangasinan"
+      "https://en.wikipedia.org/wiki/List_of_Cultural_Properties_of_the_Philippines_in_Binmaley,_Pangasinan",
+      "https://www.philstar.com/lifestyle/modern-living/2016/04/08/1570794/bisected-binmaley-plaza/amp/",
+      "https://www.pangasinan.gov.ph/?p=104966"
     ]
   },
   {

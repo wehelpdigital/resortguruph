@@ -336,6 +336,22 @@
         "desc": "Barangay Maloma, the town's most populous barangay, has a quieter stretch of beach than Liwliwa. Olive ridley sea turtles nest along this shore, and in March 2026 about 70 hatchlings were released here with residents, officials and tourists watching.",
         "tip": "Go by tricycle from the town center, and if you see marked nests keep your distance, since harming turtles or taking their eggs is against the law.",
         "photo_query": "Maloma beach San Felipe Zambales"
+      },
+      {
+        "name": "Cathedral of San Roque (Philippine Independent Church)",
+        "type": "church",
+        "desc": "The cathedral beside the town plaza is the seat of the Zambales diocese of the Philippine Independent Church. It is dedicated to San Roque, the same patron as the town's Catholic parish.",
+        "tip": "It stands right by the plaza, so it is easy to find on foot once you are in the town center.",
+        "photo_query": "Cathedral of San Roque San Felipe Zambales",
+        "commons_category": "San Roque Cathedral (IFI, San Felipe, Zambales)"
+      },
+      {
+        "name": "San Roque Parish Church",
+        "type": "church",
+        "desc": "San Felipe's Roman Catholic parish church, dedicated to San Roque. The parish was run by the Columban Fathers until recent years.",
+        "tip": "Ask for the Catholic church of San Roque, since the Philippine Independent Church cathedral by the plaza shares the same patron saint.",
+        "photo_query": "San Roque Parish Church San Felipe Zambales",
+        "commons_category": "San Roque Parish Church (San Felipe, Zambales)"
       }
     ],
     "foods": [
@@ -801,6 +817,14 @@
         "desc": "The parish church of Subic, which traces its history to 1607, when Augustinian friars led by Fr. Rodrigo de San Miguel founded the town. It belongs to the Diocese of Iba and is listed among the Jubilee Churches for the 500 years of Christianity in the Philippines.",
         "tip": "Stop on the way to or from Olongapo by jeepney; the church is in the town proper.",
         "photo_query": "St. James Parish Church Subic Zambales"
+      },
+      {
+        "name": "Subic Public Market",
+        "type": "market",
+        "desc": "Subic's public market stands in Barangay Baraca-Camachile, one of the poblacion barangays of the town proper. In 2015 the town broke ground on a larger market building on a lot beside the old one, with a public park planned for the old market site.",
+        "tip": "Go in the morning, when the fish and produce stalls have the most to choose from.",
+        "photo_query": "Subic Public Market Zambales",
+        "commons_category": "Subic Public Market, Zambales"
       }
     ],
     "foods": [
@@ -867,7 +891,8 @@
       "https://transitpinas.com/the-infernal-peaks-of-zambales-cawag-hexalogy/",
       "https://www.thepoortraveler.net/2019/03/subic-itinerary-travel-guide-beach/",
       "https://www.thepoortraveler.net/2014/05/guide-pundaquit-san-antonio-zambales-beaches-philippines/",
-      "https://ptvnews.ph/subic-holds-araw-ng-mangingisda-magsasaka/"
+      "https://ptvnews.ph/subic-holds-araw-ng-mangingisda-magsasaka/",
+      "https://businessmirror.com.ph/2015/02/19/subic-set-to-finish-p56-million-public-market-in-six-months/"
     ]
   },
   {

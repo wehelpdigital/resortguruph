@@ -3103,12 +3103,23 @@ class BlockRenderer
         // Fallback: nothing matched — pull recent published posts so the
         // section still renders something useful.
         if (!$scored) {
+            // the header's "Trending now" cards are on every page: skip posts that use one of their photos as cover
+            $headerPhotos = [];
+            try {
+                foreach (array_slice(app(\App\Services\HomeShowcase::class)->data()['trending'] ?? [], 0, 4) as $t) {
+                    if (!empty($t['image'])) $headerPhotos[\App\Support\GuideHtml::photoId((string) $t['image'])] = true;
+                }
+            } catch (\Throwable $e) {
+                $headerPhotos = [];
+            }
             $recent = DB::table('rg_blog_posts')
                 ->where('status', 'published')
                 ->orderByDesc('published_at')
-                ->limit($max)
+                ->limit($max + 4)
                 ->get(['title', 'slug', 'excerpt', 'cover_path', 'tags', 'published_at']);
             foreach ($recent as $r) {
+                if (count($scored) >= $max) break;
+                if ($r->cover_path && isset($headerPhotos[\App\Support\GuideHtml::photoId('/storage/' . ltrim($r->cover_path, '/'))])) continue;
                 $tag = explode(',', (string) $r->tags)[0] ?? '';
                 $scored[] = ['post' => $r, 'tag' => trim($tag), 'fallback' => true];
             }

@@ -139,14 +139,7 @@
         "answer": "Friday or Saturday, so you can end at the night market. Santo Niño Cold Spring is listed as closed on Mondays."
       }
     ],
-    "tags": [
-      "Heritage",
-      "Sunken Cemetery",
-      "Cold springs",
-      "Waterfalls",
-      "Snorkeling",
-      "Pilgrimage"
-    ],
+    "tags": ["Heritage", "Sunken Cemetery", "Cold springs", "Waterfalls", "Snorkeling", "Pilgrimage"],
     "sources": [
       "https://en.wikipedia.org/wiki/Catarman,_Camiguin",
       "https://sites.google.com/view/catarman-camiguin-tourism/tourist-spots",
@@ -267,13 +260,7 @@
         "answer": "There are a few small resorts near Cantaan, but most visitors stay in Mambajao or near Benoni and come on a day trip."
       }
     ],
-    "tags": [
-      "Giant clams",
-      "Snorkeling",
-      "Beach",
-      "Heritage",
-      "Day trip"
-    ],
+    "tags": ["Giant clams", "Snorkeling", "Beach", "Heritage", "Day trip"],
     "sources": [
       "https://en.wikipedia.org/wiki/Guinsiliban",
       "https://en.wikipedia.org/wiki/Camiguin",
@@ -385,13 +372,7 @@
         "answer": "Yes. Mantigue's beach, the kayaks at Taguines Lagoon and the Katunggan boardwalk are easy outings for children who are comfortable in the water."
       }
     ],
-    "tags": [
-      "Island hopping",
-      "Snorkeling",
-      "Mangroves",
-      "Lagoon",
-      "Port town"
-    ],
+    "tags": ["Island hopping", "Snorkeling", "Mangroves", "Lagoon", "Port town"],
     "sources": [
       "https://en.wikipedia.org/wiki/Mahinog",
       "https://en.wikipedia.org/wiki/Mantigue",
@@ -539,14 +520,7 @@
         "answer": "Yes. The calm side of White Island, the Katibawasan pool and the resort beaches all suit children, as long as you keep them away from the strong currents on the ocean side of the sandbar."
       }
     ],
-    "tags": [
-      "White Island",
-      "Waterfalls",
-      "Hot springs",
-      "Volcano hike",
-      "Lanzones",
-      "Heritage houses"
-    ],
+    "tags": ["White Island", "Waterfalls", "Hot springs", "Volcano hike", "Lanzones", "Heritage houses"],
     "sources": [
       "https://en.wikipedia.org/wiki/Mambajao",
       "https://en.wikipedia.org/wiki/Camiguin",
@@ -651,12 +625,7 @@
         "answer": "Mambajao has the most options, and the area around Benoni port is closer. Sagay is usually visited as a day stop."
       }
     ],
-    "tags": [
-      "Heritage church",
-      "Waterfall trek",
-      "Island loop",
-      "Quiet town"
-    ],
+    "tags": ["Heritage church", "Waterfall trek", "Island loop", "Quiet town"],
     "sources": [
       "https://en.wikipedia.org/wiki/Sagay,_Camiguin",
       "https://en.wikipedia.org/wiki/Camiguin",
@@ -831,14 +800,7 @@
         "answer": "No. The shore is all boulders and the Pacific surf is strong; it is a place for photos and sunrise, not swimming."
       }
     ],
-    "tags": [
-      "Lighthouse",
-      "Rolling hills",
-      "Boulder beach",
-      "Heritage",
-      "Mount Iraya",
-      "Ivatan food"
-    ],
+    "tags": ["Lighthouse", "Rolling hills", "Boulder beach", "Heritage", "Mount Iraya", "Ivatan food"],
     "sources": [
       "https://en.wikipedia.org/wiki/Basco,_Batanes",
       "https://en.wikipedia.org/wiki/Basco_Cathedral",
@@ -923,6 +885,14 @@
         "desc": "A small island north of Itbayat with white sand beaches, a contrast to the cliff-bound main island. It is reached only by hired boat.",
         "tip": "Trips depend entirely on the sea, so arrange them through your guide or homestay and be ready for a cancellation.",
         "photo_query": "Siayan Island Batanes"
+      },
+      {
+        "name": "Mavulis Island (Y'Ami)",
+        "type": "island",
+        "desc": "The northernmost island of the Philippines lies about 38 km north of Itbayat, its nearest inhabited neighbor. No one lives there apart from a military garrison, which keeps a naval detachment, a helipad and the country's northernmost flagpole on the hilltop of Y'Ami Hill. The coasts are rocky, the interior is thick with mangroves, vuyavuy palms and native shrubs, and coconut crabs are common.",
+        "tip": "Boat trips to Itbayat's uninhabited northern islands can be arranged in Itbayat in good weather only, the ride to Mavulis takes about 4 to 6 hours, and since the island is military-guarded you should clear the visit with local authorities first.",
+        "photo_query": "Mavulis Island Batanes",
+        "commons_category": "Mavulis Island"
       }
     ],
     "foods": [
@@ -980,13 +950,7 @@
         "answer": "It suits older children who can handle long walks and a rough boat ride. Facilities are basic and the cliff edges have no railings."
       }
     ],
-    "tags": [
-      "Cliffs",
-      "Archaeology",
-      "Remote island",
-      "Hiking",
-      "Homestays"
-    ],
+    "tags": ["Cliffs", "Archaeology", "Remote island", "Hiking", "Homestays"],
     "sources": [
       "https://en.wikipedia.org/wiki/Itbayat,_Batanes",
       "https://en.wikipedia.org/wiki/Itbayat_Church",
@@ -994,7 +958,8 @@
       "https://www.nomadicexperiences.com/2025/06/Itbayat-Island-in-Batanes-is-Forgotten-No-more.html",
       "https://www.nomadicexperiences.com/2026/05/batanes-travel-guide-itinerary.html",
       "https://newsinfo.inquirer.net/1146889/look-historic-church-in-itbayat-batanes-houses-damaged-by-magnitude-5-4-quake",
-      "https://www.csueastbay.edu/museum/virtual-museum/the-philippines/peoples/itbayat.html"
+      "https://www.csueastbay.edu/museum/virtual-museum/the-philippines/peoples/itbayat.html",
+      "https://en.wikipedia.org/wiki/Mavulis_Island"
     ]
   },
   {
@@ -1101,13 +1066,7 @@
         "answer": "Visitors usually can, but the interior is bare and the house is privately owned by the Estrella family, so keep the visit short and respectful."
       }
     ],
-    "tags": [
-      "Heritage house",
-      "Honesty Coffee Shop",
-      "Church",
-      "Sabtang port",
-      "South Batan"
-    ],
+    "tags": ["Heritage house", "Honesty Coffee Shop", "Church", "Sabtang port", "South Batan"],
     "sources": [
       "https://en.wikipedia.org/wiki/Ivana,_Batanes",
       "https://benjielayug.com/2024/12/church-of-st-joseph-the-worker-ivana-batanes.html",
@@ -1257,13 +1216,7 @@
         "answer": "Half a day covers the church, Chawa, Racuh a Payaman and Diura; add an hour or two to swim at Maydangeb."
       }
     ],
-    "tags": [
-      "Heritage church",
-      "Rolling hills",
-      "Fishing village",
-      "Beach",
-      "South Batan"
-    ],
+    "tags": ["Heritage church", "Rolling hills", "Fishing village", "Beach", "South Batan"],
     "sources": [
       "https://en.wikipedia.org/wiki/Mahatao,_Batanes",
       "https://benjielayug.com/2024/12/church-of-st-charles-borromeo-mahatao-batanes-2.html",
@@ -1414,13 +1367,7 @@
         "answer": "Woven pieces from the Sabtang Weavers Association in Chavayan, and palek or tubho tea from the huts at Chamantad-Tiñan."
       }
     ],
-    "tags": [
-      "Stone houses",
-      "Ivatan culture",
-      "Island day trip",
-      "Beach",
-      "Weaving"
-    ],
+    "tags": ["Stone houses", "Ivatan culture", "Island day trip", "Beach", "Weaving"],
     "sources": [
       "https://en.wikipedia.org/wiki/Sabtang",
       "https://benjielayug.com/2024/12/church-of-st-vincent-ferrer-sabtang-batanes.html",
@@ -1563,13 +1510,7 @@
         "answer": "Two to three hours covers Alapad, the museum, Imnajbu, Mutchong and Songsong as part of a South Batan day."
       }
     ],
-    "tags": [
-      "Heritage ruins",
-      "Museum",
-      "Idjang",
-      "Coastal views",
-      "South Batan"
-    ],
+    "tags": ["Heritage ruins", "Museum", "Idjang", "Coastal views", "South Batan"],
     "sources": [
       "https://en.wikipedia.org/wiki/Uyugan,_Batanes",
       "https://benjielayug.com/2024/12/alapad-rock-formation-uyugan-batanes.html",

@@ -3,7 +3,7 @@
     "psgc": "015537000",
     "town": "San Quintin",
     "province": "Pangasinan",
-    "thin": true,
+    "thin": false,
     "lede": "San Quintin is a farming town at the foot of the Caraballo Mountains in far-eastern Pangasinan, and visitors come mainly for the Dipalo River Park, where a cool mountain river leads upstream to a string of small waterfalls. Its cream and brick-red parish church, founded by Franciscans in 1868, is the other stop.",
     "summary": [
       "San Quintin is in the sixth district, about 204 km from Manila and a short ride south of Tayug, the trading town of eastern Pangasinan.",
@@ -39,6 +39,14 @@
         "tip": "It is in the town center and an easy stop on the way to the river park; the busiest days are around the May fiesta of St. Paschal Baylon.",
         "photo_query": "St. Paschal Baylon Parish Church San Quintin Pangasinan",
         "commons_category": "Saint Paschal Baylon Parish Church of San Quintin"
+      },
+      {
+        "name": "San Quintin Public Market",
+        "type": "market",
+        "desc": "The town's public market has newly built stalls inside, which the town awarded to vendors under a 2021 ordinance. Smaller stalls also line Figueroa Street.",
+        "tip": "Check the mini stalls along Figueroa Street as well as the ones inside the market building.",
+        "photo_query": "San Quintin Public Market Pangasinan",
+        "commons_category": "San Quintin Public Market, Pangasinan"
       }
     ],
     "foods": [
@@ -105,14 +113,15 @@
       "https://seepangasinan.com/wheretogo/san-quintin",
       "https://punch.dagupan.com/?p=588655",
       "https://www.philatlas.com/lists/physical/waterfalls-r01.html",
-      "https://pamasahe.com/routes/cubao-manila-tayug-five-star-bus-schedule-fares"
+      "https://pamasahe.com/routes/cubao-manila-tayug-five-star-bus-schedule-fares",
+      "https://www.pangasinan.gov.ph/?p=108139"
     ]
   },
   {
     "psgc": "015538000",
     "town": "Santa Barbara",
     "province": "Pangasinan",
-    "thin": true,
+    "thin": false,
     "lede": "Santa Barbara is a rice and mango-nursery town on the central plain of Pangasinan, between Dagupan and Urdaneta City, and the home of the revolutionary leader Daniel Maramba. It makes a short heritage stop: a parish with records from 1742, two national historical markers and brickmakers who still work clay by hand.",
     "summary": [
       "Santa Barbara lies just west of Urdaneta City's business center, about 24 km from Lingayen, with the Maramba Bridge linking its poblacion to the Urdaneta-Dagupan road.",
@@ -159,7 +168,16 @@
         "type": "park",
         "desc": "The public plaza in the poblacion is the town's gathering place, and in the holiday season it becomes Pasilew ed Plaza, filled with lights and decorations. The municipal disaster office has also run an artificial snow show near the plaza every evening.",
         "tip": "Go after dark in December; in 2024 the snow show started at 6:30 pm, and the first week of the month brings the fiesta crowds.",
-        "photo_query": "Pasilew ed Plaza Santa Barbara Pangasinan"
+        "photo_query": "Pasilew ed Plaza Santa Barbara Pangasinan",
+        "commons_category": "Santa Barbara Public Plaza (Pangasinan)"
+      },
+      {
+        "name": "Santa Barbara Public Market",
+        "type": "market",
+        "desc": "The public market sits at the heart of Santa Barbara's business and trading center, where the surrounding shops sell wholesale and retail goods ranging from farm supplies to building materials. Residents come here both to buy their needs and to sell their own produce.",
+        "tip": "Because the shops around it sell wholesale as well as retail, it is a practical place to stock up before a road trip.",
+        "photo_query": "Santa Barbara Public Market Pangasinan",
+        "commons_category": "Santa Barbara Public Market (Pangasinan)"
       }
     ],
     "foods": [
@@ -278,7 +296,8 @@
         "type": "river",
         "desc": "The town site was moved to a clay promontory above the Agno to escape the river's yearly erosion, and the river still shapes Santa Maria's farmland. Near Barangay San Vicente it runs wide across the plain, with the Narciso Ramos Bridge in view.",
         "tip": "Go in the dry season when the river is low, and stay off the banks after heavy rain.",
-        "photo_query": "Agno River Santa Maria Pangasinan"
+        "photo_query": "Agno River Santa Maria Pangasinan",
+        "commons_category": "Agno River (Asingan-Santa Maria, Pangasinan section)"
       }
     ],
     "foods": [
@@ -469,6 +488,14 @@
         "desc": "The church was a visita of San Fabian until a Spanish royal decree of November 20, 1896 created the parish of Alava, and it became a diocesan shrine at its centennial in 1996. The white and cream church has stained-glass windows and an altar on a white marble platform, and its image of Our Lady of Mount Carmel was crowned on July 16, 2024 and declared Queen and Patroness of Sison.",
         "tip": "It is an easy stop off the highway; July 16, the feast day, is the busiest time.",
         "photo_query": "Our Lady of Mount Carmel Diocesan Shrine Sison Pangasinan"
+      },
+      {
+        "name": "Sison New Public Market",
+        "type": "market",
+        "desc": "Sison's public market, called the New Public Market, is also where the town holds its Begnas festival every October. Begnas is a Sagada word for thanksgiving, and the event draws participants from Baguio, Laoac and Pozorrubio, including Kankanaey, Ibaloi and Bago communities.",
+        "tip": "Plan a visit for October if you want to catch the Begnas festival.",
+        "photo_query": "Sison Public Market Pangasinan",
+        "commons_category": "Sison Public Market, Pangasinan"
       }
     ],
     "foods": [
@@ -927,14 +954,16 @@
         "type": "church",
         "desc": "This parish in Barangay Pasibi East began as a small chapel under the patronage of the Santo Cristo Divino Tesoro de Urbiztondo and became a canonical parish in 2011. The Augustinian Recollects have run it since 2017, and the church was blessed after renovation in December 2019.",
         "tip": "Visit after a weekday morning Mass and dress modestly; the barangay fiesta of the Santo Cristo brings a procession through the nearby streets.",
-        "photo_query": "Our Lady of the Visitation Parish Urbiztondo Pangasinan"
+        "photo_query": "Our Lady of the Visitation Parish Urbiztondo Pangasinan",
+        "commons_category": "Our Lady of Visitation Parish Church of Pasibi East, Urbiztondo"
       },
       {
         "name": "Urbiztondo People's Park",
         "type": "park",
         "desc": "The municipal plaza, named Urbiztondo People's Park by local ordinance and designated as the town's freedom park, an open space set aside for public assemblies.",
         "tip": "Late afternoon, when the heat eases, is the best time for a walk around the plaza.",
-        "photo_query": "Urbiztondo Pangasinan municipal plaza"
+        "photo_query": "Urbiztondo Pangasinan municipal plaza",
+        "commons_category": "Urbiztondo Town Plaza (Pangasinan)"
       }
     ],
     "foods": [
@@ -1137,7 +1166,7 @@
     "psgc": "015547000",
     "town": "Villasis",
     "province": "Pangasinan",
-    "thin": true,
+    "thin": false,
     "lede": "Villasis is a farm and trading town on the Agno River and the old Manila North Road, nicknamed the vegetable basket of the north for its eggplant fields. Its 1763 parish church of St. Anthony the Abbot and the January Talong Festival are the reasons to stop.",
     "summary": [
       "Villasis lies between Rosales and Urdaneta City on the Manila North Road, where buses pass around the clock.",
@@ -1165,6 +1194,14 @@
         "desc": "The town's vegetable trading post, opened to the public during the 2012 Talong Festival, where farm produce is dropped off and traded. Together with the public market and its Bagsakan stores, it shows why Villasis calls itself the vegetable basket of the north.",
         "tip": "Trading posts like this are busiest early in the day, so come in the morning if you want to see the produce arrive.",
         "photo_query": "Villasis Bagsakan vegetable trading post Pangasinan"
+      },
+      {
+        "name": "Villasis Public Market",
+        "type": "market",
+        "desc": "The town's public market, built by the municipal government in 2002. The Bagsakan vegetable trading post came a few years later and was paid for with money left over from the loan that built the market.",
+        "tip": "See it together with the Bagsakan trading post for a fuller look at the town's vegetable trade.",
+        "photo_query": "Villasis Public Market Pangasinan",
+        "commons_category": "Villasis Public Market"
       }
     ],
     "foods": [
@@ -1231,7 +1268,9 @@
       "https://seepangasinan.com/wheretogo/villasis",
       "https://seepangasinan.com/places/saint-anthony-the-abbot-parish-church/",
       "https://mb.com.ph/2026/01/13/eggplant-festival-highlights-pangasinan-town-fiesta",
-      "https://philstar.com/nation/2005/12/23/313394/pangasinan-town-girding-first-talong-festival"
+      "https://philstar.com/nation/2005/12/23/313394/pangasinan-town-girding-first-talong-festival",
+      "https://philstar.com/nation/2004/08/16/261446/p146sinan-town-out-regain-tag-145veggie-bowl146",
+      "https://philstar.com/business/agriculture/2005/08/07/290285/pinakbet-town-145vegetable-bowl-pangasinan146"
     ]
   },
   {

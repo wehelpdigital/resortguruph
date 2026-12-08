@@ -364,7 +364,7 @@
     "psgc": "030804000",
     "town": "Dinalupihan",
     "province": "Bataan",
-    "thin": true,
+    "thin": false,
     "lede": "Dinalupihan is the gateway to Bataan, the province's only landlocked town and the place where SCTEX and the highway from Pampanga enter the peninsula. Most travelers pass through Layac Junction, where a memorial recalls the first battles of 1942.",
     "summary": [
       "Layac Junction, where the roads from Pampanga, Olongapo and Balanga meet, has a World War II memorial to the defenders of Bataan and the US 38th Infantry Division.",
@@ -398,6 +398,14 @@
         "desc": "A 786-hectare protected area in a narrow valley at the foot of Mount Santa Rita and Mount Malasimbo, covering the Dinalupihan villages of Roosevelt and Payangan and Tipo in Hermosa. Set aside as Roosevelt National Park in 1933 and reclassified in 2000, it is mostly cogon grassland with remnant forest and teak and mahogany stands, crossed by the Cucubog and Olongi rivers; the province reports 75 bird species sighted here.",
         "tip": "The park is under the DENR, so ask its Bataan office about access and guides before you go.",
         "photo_query": "Roosevelt Protected Landscape Bataan"
+      },
+      {
+        "name": "Mount Malasimbo",
+        "type": "mountain",
+        "desc": "Mount Malasimbo, also written Malasimbu, is a hill of roughly 366 to 400 meters that you can see from around Dinalupihan. The usual trail starts in Barangay Bayan-bayanan and climbs through exposed banana plantations on steep, loose ground with no water along the way, and the rock formations near the top look out to the Mount Natib complex and the Cabusilan range. In March 2026 the municipal government said it wants to build a pathway and a view deck to open it as a tourist spot.",
+        "tip": "Coordinate with the Bayan-bayanan barangay office before you go, since the trail crosses ancestral land and a permit may be needed, and start early with your own water.",
+        "photo_query": "Mount Malasimbo Dinalupihan Bataan",
+        "commons_category": "Mount Malasimbo"
       }
     ],
     "foods": [
@@ -461,7 +469,9 @@
       "https://bataan.gov.ph/dinalupihan/",
       "https://en.wikipedia.org/wiki/Roosevelt_Protected_Landscape",
       "https://www.tatlerasia.com/lifestyle/travel/bataan-historical-monuments",
-      "https://en.wikivoyage.org/wiki/Bataan"
+      "https://en.wikivoyage.org/wiki/Bataan",
+      "https://bataan.gov.ph/news/dinalupihan-eyes-mt-malasimbu-as-tourist-spot/",
+      "https://transitpinas.com/under-the-cabusilan-sun-mt-malasimbo-366-bataan/"
     ]
   },
   {

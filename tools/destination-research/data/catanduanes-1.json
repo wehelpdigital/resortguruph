@@ -731,7 +731,7 @@
     "psgc": "052007000",
     "town": "Panganiban",
     "province": "Catanduanes",
-    "thin": true,
+    "thin": false,
     "lede": "Panganiban, also known by its old name Payo, is a small town on the northeast coast between Viga and Bagamanoc, known across the island for its mud crabs, called kinis. Visitors come for crab, a boat ride to Lolong Point Lighthouse and the town's abaca weavers.",
     "summary": [
       "Panganiban is about 55 km north of Virac and only about 5 km from both Viga and Bagamanoc, so it pairs well with either.",
@@ -765,6 +765,14 @@
         "desc": "Women in Panganiban, many from families who harvest abaca, weave cloth on handlooms, including abaca-cotton blends, and the HABI Philippine Textile Council has been building a weaving center for them in Barangay Mabini. It is a chance to see the island's signature fiber turned into textiles.",
         "tip": "The center was still under construction in late 2025, so contact the municipal tourism office before going to see the weavers or buy their cloth.",
         "photo_query": "Panganiban Catanduanes abaca weaving"
+      },
+      {
+        "name": "Saint James the Greater Parish Church",
+        "type": "church",
+        "desc": "The parish church of Panganiban is dedicated to St. James the Greater and belongs to the Diocese of Virac. The Catholic directory GCatholic dates the parish to 1683.",
+        "tip": "Pair it with Lolong Point Lighthouse, also in Panganiban, and keep your visit short if a Mass is under way.",
+        "photo_query": "Panganiban Church Catanduanes",
+        "commons_category": "Saint James the Greater Parish Church (Panganiban, Catanduanes)"
       }
     ],
     "foods": [
@@ -830,7 +838,8 @@
       "https://www.habiphilippinetextilecouncil.com/blogs/habi-highlights/threads-of-resilience-in-panganiban-catanduanes",
       "https://ptri.dost.gov.ph/9-transparency-seal/643-18-catandunganons-complete-five-day-handlooom-weaving-training",
       "https://www.traveling-up.com/travel-guide-catanduanes",
-      "https://beachanatic.blogspot.com/2023/04/churches-of-catanduanes-diocese-of-virac.html"
+      "https://beachanatic.blogspot.com/2023/04/churches-of-catanduanes-diocese-of-virac.html",
+      "https://gcatholic.org/churches/asia-east/64464"
     ]
   },
   {

@@ -140,7 +140,8 @@
         "type": "museum",
         "desc": "A private museum opened in 2005 by Rhonie dela Cruz and run with volunteers of the Bamban Historical Society. It shows relics recovered from the Battle of Bamban Hills, from helmets and uniforms to artillery, along with American and Japanese photographs, maps and papers and an exhibit on the Aetas during the war. The owner often shares the stories behind the pieces himself.",
         "tip": "Book through the museum's website, email or phone before going, since hours are not posted; it is on Rizal Avenue, the old MacArthur Highway, in Barangay Lourdes.",
-        "photo_query": "Bamban World War II Museum Tarlac"
+        "photo_query": "Bamban World War II Museum Tarlac",
+        "commons_category": "Bamban, Tarlac Museum"
       },
       {
         "name": "Bamban Hills war tunnels",
@@ -443,6 +444,14 @@
         "desc": "Naturally heated pools near Crow Valley on the Pinatubo side of town, suitable for adults and children. They are best on cooler days or after a trek.",
         "tip": "Ask your Pinatubo operator whether it can be added on the way back, since it lies off the same lahar-country roads.",
         "photo_query": "Bueno Hot Springs Capas Tarlac"
+      },
+      {
+        "name": "San Nicolas de Tolentino Shrine (Capas Church)",
+        "type": "church",
+        "desc": "The main church of Capas is dedicated to San Nicolas de Tolentino, the town's patron saint, and is listed as both a shrine and a parish of the Diocese of Tarlac, with a history going back to 1776. It stands in Barangay Santo Rosario next to the Dominican College of Tarlac and was among the jubilee churches for the Holy Year 2025.",
+        "tip": "The town fiesta runs September 9 to 10, with the saint's feast on September 10; on other days it pairs well with a stop at the Capas National Shrine.",
+        "photo_query": "San Nicolas de Tolentino Church Capas Tarlac",
+        "commons_category": "San Nicolas de Tolentino Parish Church of Capas"
       }
     ],
     "foods": [],
@@ -518,7 +527,8 @@
       "https://www.taraletsanywhere.com/best-tarlac-tourist-spots",
       "https://newclarkcity.ph/facilities",
       "https://www.camella.com.ph/?p=49140",
-      "https://opinyon.net/opinion/capas-the-thriving-tourism-capital-of-tarlac"
+      "https://opinyon.net/opinion/capas-the-thriving-tourism-capital-of-tarlac",
+      "https://gcatholic.org/churches/asia-east/44836"
     ]
   },
   {
@@ -744,7 +754,7 @@
     "psgc": "036907000",
     "town": "La Paz",
     "province": "Tarlac",
-    "thin": true,
+    "thin": false,
     "lede": "La Paz is a farming town in southeastern Tarlac at the northern end of SCTEX, known for its shrine to Our Lady of Peace and Good Voyage and as the hometown of revolutionary general Francisco Makabulos.",
     "summary": [
       "La Paz is about 17 km from Tarlac City and 33 km from Cabanatuan, and it is where SCTEX ends and meets TPLEX and the Central Luzon Link Expressway.",
@@ -772,6 +782,14 @@
         "tip": "Ask at the municipal hall for directions and for any marker on the site before making a special trip.",
         "photo_query": "Francisco Makabulos ancestral house La Paz Tarlac",
         "commons_category": "Makabulos House"
+      },
+      {
+        "name": "La Paz Public Market",
+        "type": "market",
+        "desc": "La Paz's public market is the town palengke, a working market where local vendors sell goods by weight to residents. Treat it as a short stop for a look at everyday trade in town.",
+        "tip": "Pair it with the statue of Francisco Makabulos at La Paz Plaza, which carries a 2021 historical marker on the Katipunero leader.",
+        "photo_query": "La Paz Public Market Tarlac",
+        "commons_category": "La Paz, Tarlac Public Market"
       }
     ],
     "foods": [],
@@ -824,7 +842,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/La_Paz,_Tarlac",
       "https://www.philstar.com/sunday-life/540978/pilgrims-seek-healing-la-paz-tarlac",
-      "https://en.wikipedia.org/wiki/Francisco_Makabulos"
+      "https://en.wikipedia.org/wiki/Francisco_Makabulos",
+      "https://manilatimes.net/2022/08/04/news/regions/dti-inspects-weighing-scales-in-tarlac-market/1853376",
+      "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Central_Luzon"
     ]
   },
   {
@@ -865,6 +885,14 @@
         "desc": "A river in Barangay Nambalan with calm stretches for swimming and the Zambales foothills behind it. Cottages line the bank, and the river is also the first crossing on the trek to Anzap Twin Falls.",
         "tip": "Take a tricycle from the town proper, about 15 to 20 minutes, and come on a weekday morning for a quieter swim.",
         "photo_query": "Nambalan River Mayantoc Tarlac"
+      },
+      {
+        "name": "St. Joseph the Worker Parish Church",
+        "type": "church",
+        "desc": "Mayantoc's Catholic parish church, dedicated to Saint Joseph the Worker and part of the Diocese of Tarlac. The parish dates its founding to 1842.",
+        "tip": "Visit outside Mass times if you want to look around the interior quietly.",
+        "photo_query": "Saint Joseph the Worker Parish Church Mayantoc Tarlac",
+        "commons_category": "Saint Joseph The Worker Parish Church of Mayantoc"
       }
     ],
     "foods": [],
@@ -918,7 +946,8 @@
       "https://phtraveldestinations.blogspot.com/2020/12/anzap-twin-falls-mayantoc-tarlac.html",
       "https://playintourist.blogspot.com/2017/10/mayantoc-tarlac-trekking-adventure-to.html",
       "https://www.taraletsanywhere.com/best-tarlac-tourist-spots",
-      "https://www.philatlas.com/lists/physical/waterfalls-r03.html"
+      "https://www.philatlas.com/lists/physical/waterfalls-r03.html",
+      "https://gcatholic.org/churches/asia-east/63280"
     ]
   },
   {

@@ -678,6 +678,14 @@
         "desc": "San Gabriel is La Union's main producer of highland vegetables of the kind sold as Baguio vegetables, such as cabbage, carrots and cucumber, grown on hills in Barangays Amontoc, Apayao and Bayabas. The farms show the cooler, Cordillera side of the province.",
         "tip": "There are no organized farm tours yet, so see them from the road on the way to Tangadan or Mugong and ask your guide where to buy fresh produce.",
         "photo_query": "San Gabriel La Union highland vegetable farm"
+      },
+      {
+        "name": "Saint Gabriel the Archangel Parish Church",
+        "type": "church",
+        "desc": "The parish church of San Gabriel honors St. Gabriel the Archangel, whose image Fr. Redondo introduced as the settlement's patron on April 20, 1896. The first church he had built in the 1880s was a small structure of cogon grass, and San Gabriel became a separate parish in 1935.",
+        "tip": "Make it a short stop on the same day as Tangadan Falls, which is also in San Gabriel.",
+        "photo_query": "San Gabriel Church La Union",
+        "commons_category": "Saint Gabriel the Archangel Roman Catholic Parish Church (San Gabriel, La Union)"
       }
     ],
     "foods": [
@@ -752,7 +760,8 @@
       "https://launion.gov.ph/public-advisory-from-the-local-government-unit-of-san-gabriel",
       "https://thephilippineherald.com/?p=284148",
       "https://www.pinoytravelogue.com/2020/03/tangadan-falls-la-union.html",
-      "https://launion.gov.ph/wp-content/uploads/2024/02/2023_TAs.pdf"
+      "https://launion.gov.ph/wp-content/uploads/2024/02/2023_TAs.pdf",
+      "https://gcatholic.org/churches/asia-east/59564"
     ]
   },
   {
@@ -1117,6 +1126,14 @@
         "desc": "Among the tallest crosses in the province, it stands about 750 meters from the municipal hall toward Sitio Lettac. It is the last station of the town's Holy Week observance.",
         "tip": "It is the closest sight to the town center, so it fits at the end of a waterfall day.",
         "photo_query": "Meditation Cross Santol La Union"
+      },
+      {
+        "name": "Our Lady of Victory Parish Church",
+        "type": "church",
+        "desc": "Santol's parish church is dedicated to Our Lady of Victory, the town's patroness. The parish was established in 1947.",
+        "tip": "Keep the visit quiet and short if a Mass or wedding is going on.",
+        "photo_query": "Santol Church La Union Our Lady of Victory",
+        "commons_category": "Our Lady of Victory Parish Church (Santol, La Union)"
       }
     ],
     "foods": [
@@ -1190,14 +1207,16 @@
       "https://launion.gov.ph/municipality-of-santol/",
       "https://launion.gov.ph/la-union-circuits/northern-circuit/north-circuit-santol-la-union",
       "https://sites.google.com/view/santoltourism/waterfalls/balay-anito-falls",
-      "https://launion.gov.ph/wp-content/uploads/2024/02/2023_TAs.pdf"
+      "https://launion.gov.ph/wp-content/uploads/2024/02/2023_TAs.pdf",
+      "https://gcatholic.org/churches/asia-east/59559",
+      "https://invest.launion.gov.ph/?p=4100"
     ]
   },
   {
     "psgc": "013319000",
     "town": "Sudipen",
     "province": "La Union",
-    "thin": true,
+    "thin": false,
     "lede": "Sudipen is La Union's northernmost town, a farming community on the Amburayan River at the border with Ilocos Sur. It is a quiet place known for bamboo baskets, with a river tied to the Ilocano epic Biag ni Lam-ang.",
     "summary": [
       "Sudipen is about 42 km from San Fernando, inland from Bangar, the town it once belonged to.",
@@ -1245,6 +1264,14 @@
         "desc": "A privately run hilltop park in Barangay Up-uplas with views of the Amburayan valley, the towns of Bangar, Luna and Tagudin and the sea beyond. In the cool months it can look down on a sea of clouds.",
         "tip": "Go at sunrise in the cool season for the best chance of clouds, and follow the owners' rules on noise and litter.",
         "photo_query": "Top Allan Adventure Park Sudipen"
+      },
+      {
+        "name": "Holy Family Parish Church",
+        "type": "church",
+        "desc": "Sudipen's Catholic parish church is dedicated to the Holy Family and has been a parish since 1975. It belongs to the Diocese of San Fernando de La Union and lies about 5 km from St. Christopher Church in neighboring Bangar.",
+        "tip": "Combine it with Bangar's three-belfry church, a short drive away.",
+        "photo_query": "Sudipen Church La Union Holy Family",
+        "commons_category": "Holy Family Parish Church (Sudipen, La Union)"
       }
     ],
     "foods": [
@@ -1318,7 +1345,9 @@
       "https://en.wikipedia.org/wiki/Sudipen",
       "https://launion.gov.ph/municipality-of-sudipen/",
       "https://launion.gov.ph/index.php/northern-circuit/north-circuit-sudipen-la-union/",
-      "https://launion.gov.ph/wp-content/uploads/2024/02/2023_TAs.pdf"
+      "https://launion.gov.ph/wp-content/uploads/2024/02/2023_TAs.pdf",
+      "https://gcatholic.org/churches/asia-east/59560",
+      "https://en.wikipedia.org/wiki/Bangar,_La_Union"
     ]
   },
   {

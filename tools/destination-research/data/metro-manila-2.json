@@ -929,7 +929,7 @@
     "psgc": "137606000",
     "town": "Pateros",
     "province": "Metro Manila",
-    "thin": true,
+    "thin": false,
     "lede": "Pateros is the only municipality left in Metro Manila and the smallest in the country by land area, a riverside town between Pasig and Taguig known as the balut capital of the Philippines. A visit is short and specific: the shrine of Santa Marta, a small town museum, and balut and alfombra slippers from the families who still make them.",
     "summary": [
       "Duck farms have mostly disappeared, but the balut makers (balutan) on the town's cross streets still process eggs brought in from farther south in Luzon.",
@@ -971,6 +971,14 @@
         "tip": "It takes a few minutes; see it on a walk around the town center.",
         "photo_query": "Dulumbayan Memorial Monument Pateros",
         "commons_category": "Heroes of 1896 Revolution Memorial in Pateros"
+      },
+      {
+        "name": "Pateros Town Plaza (Plaza de Borja)",
+        "type": "park",
+        "desc": "Plaza de Borja is the town plaza of Pateros, a public square in the Poblacion. It is one of the few landmarks of this small town, together with the San Roque church, the municipal hall and the Dulong Bayan monument.",
+        "tip": "Pateros is compact, so see the plaza on the same walk as the town church and the 1896 Revolution memorial.",
+        "photo_query": "Pateros Town Plaza Plaza de Borja",
+        "commons_category": "Pateros Town Plaza and De Borja Park"
       }
     ],
     "foods": [
@@ -1058,7 +1066,8 @@
       "https://www.philstar.com/opinion/2026/08/08/2547714/balut-pateros",
       "https://www.asianjournal.com/life-style/travel/pateros-balut-festival-celebrates-culinary-tourism-sustainable-community-livelihood/",
       "https://mb.com.ph/2026/07/23/pateros-municipal-council-declares-balut-sa-puti-festival-a-cultural-property",
-      "https://mb.com.ph/2024/1/26/pateros-mayor-announces-changes-in-feast-of-sta-marta-celebration"
+      "https://mb.com.ph/2024/1/26/pateros-mayor-announces-changes-in-feast-of-sta-marta-celebration",
+      "https://en.wikipedia.org/wiki/List_of_parks_in_Metro_Manila"
     ]
   },
   {

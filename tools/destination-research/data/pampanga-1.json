@@ -158,7 +158,7 @@
     "psgc": "035402000",
     "town": "Apalit",
     "province": "Pampanga",
-    "thin": true,
+    "thin": false,
     "lede": "Apalit is a river town at the southern gate of Pampanga, known for its blacksmiths and for the Libad, the June river procession of Apung Iru, its ivory image of Saint Peter. Outside fiesta week the main sights are the 19th-century church and the Pampanga River at Sulipan.",
     "summary": [
       "The Libad runs every June 28 to 30: Apung Iru travels by barge about seven kilometers along the Pampanga River from Sulipan to the parish church in Barangay San Juan, then returns by river.",
@@ -184,7 +184,8 @@
         "type": "river",
         "desc": "Sulipan was the town's river port and, from the 1850s to the 1910s, a center of business, politics and society. Its riverbank is where Apung Iru boards a decorated barge for the Libad, while Knights of Saint Peter in yellow swim alongside and pull it with ropes.",
         "tip": "On procession day, rent a boat or claim a spot on the bank early, and keep your phone in a waterproof bag because spectators splash anyone within reach.",
-        "photo_query": "Sulipan Apalit Pampanga River"
+        "photo_query": "Sulipan Apalit Pampanga River",
+        "commons_category": "Pampanga River (Apalit, Pampanga section)"
       },
       {
         "name": "Barangay Capalangan",
@@ -192,6 +193,14 @@
         "desc": "Capalangan has been the home of the Apung Iru image since 1928, and the fiesta procession begins and ends here. The barangay is also tied to Panday Pira, the cannon maker, and to the blacksmithing that gives Apalit its nickname.",
         "tip": "Ask locals where the image is kept if you want to see it outside fiesta week, and treat the place as a site of devotion.",
         "photo_query": "Capalangan Apalit Pampanga"
+      },
+      {
+        "name": "PalengKeni Apalit (Apalit Public Market)",
+        "type": "market",
+        "desc": "Apalit's public market moved in October 2021 to a new multi-level building in Barangay San Vicente, about fifty meters off MacArthur Highway in the town's commercial section. Vendors are grouped by section, there is a food court, and the market has hosted night markets, a food park and a Santacruzan.",
+        "tip": "Being just off MacArthur Highway, it is an easy stop for travelers riding through Apalit by jeepney or bus.",
+        "photo_query": "Apalit Public Market San Vicente Pampanga",
+        "commons_category": "Apalit Public Market (San Vicente, Apalit, Pampanga)"
       }
     ],
     "foods": [
@@ -257,7 +266,10 @@
       "https://businessmirror.com.ph/2015/07/04/pampanga-river-hosts-171st-fluvial-parade-honoring-st-peter/",
       "https://newsinfo.inquirer.net/1931797",
       "https://en.wikipedia.org/wiki/Kapampangan_cuisine",
-      "https://issuu.com/sonyalpha/docs/pupul_new_cover/s/10530752"
+      "https://issuu.com/sonyalpha/docs/pupul_new_cover/s/10530752",
+      "https://www.sunstar.com.ph/pampanga/local-news/apalit-town-breaks-ground-for-new-public-market",
+      "https://www.sunstar.com.ph/pampanga/local-news/new-apalit-public-market-now-open",
+      "https://www.sunstar.com.ph/pampanga/local-news/palengkeni-apalit-hosts-grand-santacruzan-2022"
     ]
   },
   {
@@ -418,6 +430,14 @@
         "desc": "The devotion began on May 16, 1906, when an image of Our Lady of Lourdes was brought to Barrio Cabetican by boat. The present Brutalist church, with a rock-faced altar about 9 meters high modeled on the grotto at Lourdes, was built in 1985 and later half-buried by lahar; you enter on bended knee through openings about a meter high.",
         "tip": "Wear clothes you can kneel and crouch in, and skip it after heavy rain, when floodwater can fill the shrine.",
         "photo_query": "Cabetican Shrine Bacolor sunken"
+      },
+      {
+        "name": "Simón de Anda Monument",
+        "type": "landmark",
+        "desc": "A monument at the Bacolor town hall honors Simón de Anda y Salazar, who led the Spanish colonial government in exile from Bacolor during the British occupation of Manila. From October 1762 to May 1764 the town served as the capital, and Anda raised an army of locals here for its defense.",
+        "tip": "Pair it with San Guillermo Parish Church to see two chapters of Bacolor's history in one afternoon.",
+        "photo_query": "Simon de Anda monument Bacolor Pampanga",
+        "commons_category": "Simón de Anda y Salazar monument (Bacolor, Pampanga)"
       }
     ],
     "foods": [
@@ -637,7 +657,7 @@
     "psgc": "035406000",
     "town": "Floridablanca",
     "province": "Pampanga",
-    "thin": true,
+    "thin": false,
     "lede": "Floridablanca is a rice and ampalaya town in western Pampanga that rises from the plains into Aeta uplands on the Zambales side. Visitors stop for its 1887 church or drive up to Nabuclod, an Aeta village with view decks over the lowlands.",
     "summary": [
       "San Jose Obrero Parish Church in the Poblacion was built in 1887 and run by the Augustinians until 1960.",
@@ -672,6 +692,14 @@
         "desc": "Also called the Palakol River, it runs through the northeastern part of town and is a summer swimming spot for locals.",
         "tip": "Go only in the dry months and stay out of the water after heavy rain upstream.",
         "photo_query": "Gumain River Floridablanca"
+      },
+      {
+        "name": "Bahay na Puti (Alvendia Mansion)",
+        "type": "heritage",
+        "desc": "The White House, or Bahay na Puti, is a two-story, white-painted mansion from the Spanish era at Rizal corner San Jose Streets in the poblacion. It is the ancestral home of Justice Carmelino Alvendia, Sr., and his family still owns and maintains it.",
+        "tip": "It is a private residence, so view and photograph it from the street; San Jose Obrero Parish Church is also in the poblacion.",
+        "photo_query": "Bahay na Puti Alvendia House Floridablanca Pampanga",
+        "commons_category": "Bahay na Puti (Carmelino Alvendia, Sr. House, Floridablanca, Pampanga)"
       }
     ],
     "foods": [
@@ -750,7 +778,8 @@
       "https://pampangatoday.blogspot.com/2012/12/summary-of-accomplishments-2010-2012_417.html",
       "https://philstar.com/lifestyle/travel-and-tourism/2023/08/18/2288852/long-weekend-getaways-north-pampangas-hidden-gems",
       "https://en.wikivoyage.org/wiki/Lubao",
-      "https://newsinfo.inquirer.net/1876199/heirloom-dishes-shine-in-pampanga-food-fest"
+      "https://newsinfo.inquirer.net/1876199/heirloom-dishes-shine-in-pampanga-food-fest",
+      "https://en.wikivoyage.org/wiki/Floridablanca"
     ]
   },
   {
@@ -805,6 +834,30 @@
         "desc": "Woodcarving is a major industry in Betis, passed down through families and organized in guilds and cooperatives in Barangay Santa Ursula. The carvers moved from furniture into religious images and installation art.",
         "tip": "Ask around Santa Ursula for workshops that take buyers, and arrange delivery ahead for large pieces.",
         "photo_query": "Betis woodcarving Guagua"
+      },
+      {
+        "name": "Monasterio de Santa Clara, Betis",
+        "type": "church",
+        "desc": "A cloistered monastery of the Poor Clares in Barangay San Agustin, Betis, put up in 1968 with the help of Cardinal Jaime Sin on a hectare of land donated by the Pecson family. Devotees come with prayer requests and offerings of eggs, and the monastery served as a spiritual refuge for Betis after the 1991 Pinatubo eruption and lahar.",
+        "tip": "The nuns live in cloister, so visit the chapel quietly, then continue to Betis Church and Museo ning Betis in the same district.",
+        "photo_query": "Monasterio de Santa Clara Betis Guagua Pampanga",
+        "commons_category": "Monasterio de Santa Clara de Sagrada Corazon de Jesus & Chapel (Betis, Guagua, Pampanga)"
+      },
+      {
+        "name": "Rizal Monument and Capt. Ruben P. Sonco Freedom Square",
+        "type": "landmark",
+        "desc": "Guagua's Rizal Monument stands in Barangay Plaza Burgos, and the Capt. Ruben P. Sonco Freedom Square is listed among the town's culture and heritage landmarks.",
+        "tip": "Add it to a walk around Plaza Burgos with the Immaculate Conception Parish Church and the heritage houses.",
+        "photo_query": "Rizal Monument Freedom Square Guagua Pampanga",
+        "commons_category": "Rizal Monument & Captain Ruben P. Sonco Freedom Square (Guagua, Pampanga)"
+      },
+      {
+        "name": "Guagua Public Market",
+        "type": "market",
+        "desc": "The town's main palengke is in Barangay Santo Niño. A renovation funded by the provincial government reopened its meat section in December 2023, with a grocery and dry goods section being built after it.",
+        "tip": "Bring small bills and your own bag for shopping among the stalls.",
+        "photo_query": "Guagua Public Market Pampanga",
+        "commons_category": "Guagua, Pampanga Public Market"
       }
     ],
     "foods": [
@@ -875,7 +928,9 @@
       "https://newsinfo.inquirer.net/835825/bits-of-betis-history-and-arts",
       "https://news.abs-cbn.com/life/09/24/20/unique-traditional-christmas-delicacy-in-pampanga-lives-on",
       "https://gmanetwork.com/news/lifestyle/food/486830/your-favorite-halo-halo-places-luz-the-original-razon-s-halo-halo/story",
-      "https://tribune.net.ph/2025/12/12/why-many-razons-restaurants-a-second-generation-owner-explains"
+      "https://tribune.net.ph/2025/12/12/why-many-razons-restaurants-a-second-generation-owner-explains",
+      "https://newsinfo.inquirer.net/1006354/little-monastery-serves-as-prayer-refuge-of-pinatubo-survivors",
+      "https://www.sunstar.com.ph/pampanga/guv-leads-opening-of-guagua-public-market"
     ]
   },
   {

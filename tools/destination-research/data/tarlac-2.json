@@ -143,7 +143,8 @@
         "type": "park",
         "desc": "The town park is where Pura builds its entry to Belenismo sa Tarlac, the province's yearly nativity scene competition. The 2026 entry, a castle built around the Nativity, was judged here on November 10, 2026 and took first place in the Grand Municipal Category for the second year running.",
         "tip": "Go after dark between November and early January, when the belen is lit, and add it to a drive past other town entries.",
-        "photo_query": "Pura Rizal Park Tarlac belen"
+        "photo_query": "Pura Rizal Park Tarlac belen",
+        "commons_category": "Pura, Tarlac Municipal Park and Plaza"
       }
     ],
     "foods": [
@@ -472,6 +473,14 @@
         "desc": "The Catholic shrine and parish of San Manuel, dedicated to Saint Francis of Assisi and part of the Immaculate Conception vicariate of the Diocese of Tarlac. It was named one of the diocese's jubilee churches for the 500 years of Christianity in the Philippines and for the 2025 Holy Year.",
         "tip": "Stop on the drive to or from Pangasinan; any tricycle in town can take you there.",
         "photo_query": "St. Francis of Assisi Shrine San Manuel Tarlac"
+      },
+      {
+        "name": "Our Lady of Remedies Parish Church",
+        "type": "church",
+        "desc": "A Roman Catholic parish of the Diocese of Tarlac, established in 1934. It is a separate parish from the town's Shrine of Saint Francis of Assisi.",
+        "tip": "Look up the parish Mass schedule before going if you want to see the interior without a service under way.",
+        "photo_query": "Our Lady of Remedies Parish Church San Manuel Tarlac",
+        "commons_category": "Our Lady of Remedies Parish of San Manuel"
       }
     ],
     "foods": [
@@ -535,7 +544,9 @@
       "https://sanmanueltarlac.gov.ph/history/",
       "https://gcatholic.org/churches/asia-east/63266.htm",
       "https://tarlac-tourism.netlify.app/festivals",
-      "https://en.wikipedia.org/wiki/Tarlac%E2%80%93Pangasinan%E2%80%93La_Union_Expressway"
+      "https://en.wikipedia.org/wiki/Tarlac%E2%80%93Pangasinan%E2%80%93La_Union_Expressway",
+      "https://gcatholic.org/churches/asia-east/44829",
+      "https://www.parishph.com/2022/07/our-lady-of-remedies-parish-san-manuel.html"
     ]
   },
   {

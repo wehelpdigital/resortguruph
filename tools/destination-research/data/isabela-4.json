@@ -223,7 +223,8 @@
         "type": "church",
         "desc": "The parish of St. Paul the Apostle goes back to the early 1600s and is called the oldest in Isabela; the present building is usually dated to 1709, the year a fire destroyed the earlier church. Built mostly of adobe with brick and river stone, it was damaged by Japanese bombing in the war, wrecked by the December 27, 1949 earthquake and lost its roof to a fire three years later, leaving the High Baroque facade, the walls and the six-level square bell tower with its domed top. A smaller church built inside the walls in the 1950s is still in use, and the National Museum has declared the ruins a National Cultural Treasure.",
         "tip": "Walk around to the right side of the ruins to see the carved foliage on the old walls, and keep your voice down if a mass is going on in the smaller church.",
-        "photo_query": "San Pablo Church Ruins Isabela"
+        "photo_query": "San Pablo Church Ruins Isabela",
+        "commons_category": "Saint Paul of Cabagan Church (San Pablo, Isabela)"
       },
       {
         "name": "Casa Real de San Pablo ruins",
@@ -732,7 +733,13 @@
         "answer": "About 24 km north on the Maharlika Highway."
       }
     ],
-    "tags": ["Heritage churches", "Spanish colonial architecture", "River swimming", "Camp Samal", "Day trips from Ilagan"],
+    "tags": [
+      "Heritage churches",
+      "Spanish colonial architecture",
+      "River swimming",
+      "Camp Samal",
+      "Day trips from Ilagan"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Tumauini",
       "https://en.wikipedia.org/wiki/Tumauini_Church",
@@ -810,7 +817,14 @@
         "answer": "No. There is no road; fly by light aircraft from Cauayan or go by boat along the coast. Keep spare days, since bad weather can ground flights."
       }
     ],
-    "tags": ["Cagayan Valley", "Heritage churches", "Bambanti Festival", "Magat Dam", "Sierra Madre", "Farm tourism"],
+    "tags": [
+      "Cagayan Valley",
+      "Heritage churches",
+      "Bambanti Festival",
+      "Magat Dam",
+      "Sierra Madre",
+      "Farm tourism"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Isabela_(province)",
       "https://tribune.net.ph/2026/02/02/bounding-for-bambanti",

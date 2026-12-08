@@ -683,7 +683,8 @@
         "type": "viewpoint",
         "desc": "The Talisay shore faces Volcano Island about 5 km away, with the steep slopes of the Tagaytay ridge behind the town. A small baywalk with benches and stalls gives a free, open view of the lake and the volcano.",
         "tip": "Go on a weekday morning for the clearest view, and turn down offers of a boat to the island; PHIVOLCS currently advises against boating on the lake.",
-        "photo_query": "Talisay Batangas Taal Lake shore volcano view"
+        "photo_query": "Talisay Batangas Taal Lake shore volcano view",
+        "commons_category": "Talisay Wharf and Promenade, Batangas"
       },
       {
         "name": "Taal Lake Yacht Club",
@@ -705,6 +706,22 @@
         "desc": "Talisay is home to many plant nurseries and gardens, and the town calls itself the Seedling Bowl of the Nation for the share of the country's seedlings and saplings grown here. The PunLad Festival in February celebrates the industry.",
         "tip": "Stop at the nurseries as you drive through town, and bring a box or bag if you plan to take plants home.",
         "photo_query": "Talisay Batangas plant nursery"
+      },
+      {
+        "name": "Saint William the Hermit Parish Church",
+        "type": "church",
+        "desc": "Talisay's parish church is dedicated to St. William the Hermit, the town's patron saint. The town takes its name from a talisay tree where the bells of an early parish church were hung, back when that church was a temporary building at the center of the barrio.",
+        "tip": "Visit between Masses if you want to look around the interior.",
+        "photo_query": "Talisay Church Batangas Saint William the Hermit",
+        "commons_category": "Saint William the Hermit Parish Church of Talisay"
+      },
+      {
+        "name": "Old Tanauan Church Ruins",
+        "type": "heritage",
+        "desc": "The walls of the first stone church of Tanauan still stand on the Taal Lake shore in Talisay, left behind when the town moved to its present site in 1754 after the Taal Volcano eruption and the floods and earthquakes around it. The walls are mostly masonry blocks of lime, sand and clam shells, with patches of old plaster inside and small adobe buttresses outside. Burials found during landscaping in 2010 led to a National Museum excavation in 2011, which showed the ruins were later used as a cemetery.",
+        "tip": "The ruins are inside the grounds of Club Balai Isabel, so arrange access with the resort before you go.",
+        "photo_query": "Old Tanauan Church Ruins Talisay Batangas",
+        "commons_category": "Old Tanauan Church Ruins"
       }
     ],
     "foods": [
@@ -790,7 +807,10 @@
       "https://en.wikipedia.org/wiki/2020_Taal_Volcano_eruption",
       "https://tribune.net.ph/2026/11/27/taal-volcano-logs-10-earthquakes-remains-on-alert-level-1",
       "https://tribune.net.ph/2026/10/20/taal-records-fresh-eruption-remains-at-alert-level-1",
-      "https://mb.com.ph/2026/02/28/two-month-closed-fishing-season-for-tawilis-in-taal-lake-starts-march-1"
+      "https://mb.com.ph/2026/02/28/two-month-closed-fishing-season-for-tawilis-in-taal-lake-starts-march-1",
+      "https://www.batangashistory.date/2018/09/parishes-batangas.html",
+      "https://en.wikipedia.org/wiki/Old_Tanauan_Church_Ruins",
+      "https://www.batangashistory.date/2025/09/excavations-at-old-tanauan-church-ruins.html"
     ]
   },
   {
@@ -1175,7 +1195,7 @@
     "psgc": "041034000",
     "town": "Tuy",
     "province": "Batangas",
-    "thin": true,
+    "thin": false,
     "lede": "Tuy is an upland farming town in western Batangas, between Balayan, Lian and Nasugbu, known for sugarcane, goat raising and its Kambingan Festival. It has few sights of its own, but it sits on the road between Balayan and Nasugbu, close to the beaches of the west coast.",
     "summary": [
       "Tuy lies in western Batangas, about 98 km from Manila and 39 km from Tagaytay, between Balayan, Lian and Nasugbu.",
@@ -1203,6 +1223,14 @@
         "desc": "The plaza in the Poblacion is the heart of town life and the stage for the Kambingan Festival, when a night food market sets up there.",
         "tip": "Come during the festival in August for the food stalls; on other days it is a quiet stop.",
         "photo_query": "Tuy Batangas town plaza"
+      },
+      {
+        "name": "Jose Rizal Monument and Historical Marker",
+        "type": "landmark",
+        "desc": "A monument to José Rizal stands in Tuy Plaza. An official national historical marker for Rizal, dated December 28, 2021, was placed at the monument and sums him up as the national hero and a doctor, surveyor, linguist, writer and poet.",
+        "tip": "It is in the town plaza in the Poblacion, so it takes only a few minutes to see on a walk around the town center.",
+        "photo_query": "Jose Rizal monument Tuy Batangas",
+        "commons_category": "Jose Rizal historical marker (Tuy)"
       }
     ],
     "foods": [
@@ -1282,7 +1310,8 @@
       "https://pueblodeoro.com/blog/10-cultural-festivities-of-batangas/",
       "https://www.parishph.com/2022/06/st-vincent-ferrer-parish-tuy-batangas.html",
       "https://www.batangashistory.date/2018/05/festivals.html",
-      "https://en.wikivoyage.org/wiki/Batangas"
+      "https://en.wikivoyage.org/wiki/Batangas",
+      "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Calabarzon"
     ]
   },
   {

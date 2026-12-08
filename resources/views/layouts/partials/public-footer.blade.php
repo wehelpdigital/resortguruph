@@ -11,7 +11,7 @@
         <div class="rg-footer-cta rounded-3xl px-6 py-9 sm:px-10 md:px-12 md:py-12 flex flex-col lg:flex-row lg:items-center justify-between gap-7">
             <div class="relative z-10 max-w-2xl">
                 <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-sun-300">Plan it your way</p>
-                <h2 class="mt-2 text-2xl sm:text-3xl md:text-[2.1rem] font-extrabold text-white leading-tight">Your next island trip starts here</h2>
+                <h2 class="mt-2 text-2xl sm:text-3xl md:text-[2.1rem] font-extrabold text-white leading-tight">Your next Philippine trip starts here</h2>
                 @accounts
                     <p class="mt-3 text-white/80 leading-relaxed">Build a free trip plan from the places, food, and festivals on this guide, or put your business in front of travelers who are already planning a visit.</p>
                 @else

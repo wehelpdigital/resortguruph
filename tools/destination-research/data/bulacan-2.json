@@ -267,7 +267,7 @@
     "psgc": "031415000",
     "town": "Pandi",
     "province": "Bulacan",
-    "thin": true,
+    "thin": false,
     "lede": "Pandi is a fast-growing town in central Bulacan that calls itself Bayan ng Kasaysayan, for the Katipunan fort of Kakarong de Sili that Spanish troops destroyed on New Year's Day 1897. Visitors come either for that shrine or for the wave-pool resorts in Bagong Barrio.",
     "summary": [
       "The Inang Filipina Shrine in Barangay Real de Kakarong stands where thousands of Katipuneros under Eusebio Roque, known as Maestrong Sebio, held a fort until January 1, 1897.",
@@ -302,6 +302,14 @@
         "desc": "A wave-pool resort of nearly 10 hectares in Bagong Barrio, with slides, pools, rooms and food outlets. Sitio Antonio, a newer resort nearby with giant slides, is used a lot for company team-building days.",
         "tip": "Check the park's official page for opening days before you go, and arrive at opening time on weekends.",
         "photo_query": "Amana Water Park Pandi Bulacan"
+      },
+      {
+        "name": "Immaculate Conception Parish Church",
+        "type": "church",
+        "desc": "The Immaculate Conception Parish Church stands in the Poblacion, Pandi's town proper. It grew from a chapel that the Augustinians dedicated to the Immaculate Conception after Pandi became a barrio of Bigaa in 1874. The town fiesta for its patroness is held in the first week of December.",
+        "tip": "Come in the first week of December for the fiesta, or on a weekday for a quieter look inside.",
+        "photo_query": "Pandi Church Bulacan Immaculate Conception",
+        "commons_category": "Immaculate Conception Parish Church in Pandi, Bulacan"
       }
     ],
     "foods": [],

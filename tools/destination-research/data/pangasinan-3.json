@@ -569,6 +569,14 @@
         "desc": "A farm and agricultural learning site accredited by the Agricultural Training Institute, with triangle-roofed cabins, swings for children, a nursery and herbarium, and meals of fresh produce in a bahay kubo.",
         "tip": "Reserve the cabins ahead; it suits families who want a quiet overnight.",
         "photo_query": "Maria's Luntiang Bukid Natividad"
+      },
+      {
+        "name": "Our Lady of the Nativity Parish Church",
+        "type": "church",
+        "desc": "The Catholic parish church of Natividad, part of the St. Joseph Vicariate of the Diocese of Urdaneta. It became a parish in 1942 and holds its fiesta every September 18.",
+        "tip": "Sunday has the most Masses, from early morning to late afternoon, so a weekday daytime visit is quieter; come on September 18 if you want to see the fiesta.",
+        "photo_query": "Our Lady of the Nativity Parish Church Natividad Pangasinan",
+        "commons_category": "Our Lady of the Nativity Parish Church of Natividad"
       }
     ],
     "foods": [
@@ -632,7 +640,9 @@
       "https://seepangasinan.com/places/marias-luntiang-bukid/",
       "https://seepangasinan.com/tongtongan-the-governors-see-pangasinan-listening-tours-launched-in-natividad/",
       "https://seepangasinan.com/ptcao-supports-and-assists-dot-farm-tourism-product-audit-in-pangasinan/",
-      "https://www.puertoparrot.com/articles/maranum-falls-nature-tripping-in-natividad-pangasinan"
+      "https://www.puertoparrot.com/articles/maranum-falls-nature-tripping-in-natividad-pangasinan",
+      "https://www.parishph.com/2022/07/our-ladys-nativity-parish-natividad.html",
+      "https://gcatholic.org/churches/asia-east/59603"
     ]
   },
   {
@@ -759,7 +769,7 @@
     "psgc": "015531000",
     "town": "Rosales",
     "province": "Pangasinan",
-    "thin": true,
+    "thin": false,
     "lede": "Rosales is the junction town of eastern Pangasinan, where roads from Tarlac and Nueva Ecija meet, and the hometown of National Artist F. Sionil José. It is a practical base for the eastern towns, with a centennial bust of the writer at the old Presidencia and tinapa smokehouses in Carmen West.",
     "summary": [
       "The Carmen area holds the TPLEX Rosales exit and the bus and jeepney terminal at SM City Rosales.",
@@ -793,6 +803,14 @@
         "desc": "Families in Barangay Carmen West have smoked fish for over 50 years, and the trade has spread to nearby barangays and towns. Tinapa is the town's main product and the subject of its June festival.",
         "tip": "Ask around Carmen which smokehouses sell to walk-in buyers, and buy on your way out of town.",
         "photo_query": "Rosales Pangasinan tinapa smoked fish"
+      },
+      {
+        "name": "Nuestra Señora del Carmen Parish Church, Carmen",
+        "type": "church",
+        "desc": "A Catholic parish church dedicated to Our Lady of Mount Carmel in Carmen, the old barangay so prominent that Rosales itself is sometimes called Carmen; it has since been split into two barangays. The parish belongs to the Sacred Heart Vicariate of the Diocese of Urdaneta.",
+        "tip": "It is in the same Carmen area as the tinapa smokehouses of Carmen West, so the two make an easy pairing.",
+        "photo_query": "Nuestra Senora del Carmen Parish Church Carmen Rosales Pangasinan",
+        "commons_category": "Nuestra Señora Del Carmen Parish Church of Carmen, Rosales"
       }
     ],
     "foods": [
@@ -859,7 +877,8 @@
       "https://seepangasinan.com/wheretogo/rosales/",
       "https://seepangasinan.com/places/st-anthony-of-padua-parish-church/",
       "https://mb.com.ph/2024/12/13/manong-frankie-forever-in-our-memory",
-      "https://www.puertoparrot.com/articles/maranum-falls-nature-tripping-in-natividad-pangasinan"
+      "https://www.puertoparrot.com/articles/maranum-falls-nature-tripping-in-natividad-pangasinan",
+      "https://gcatholic.org/churches/asia-east/59593"
     ]
   },
   {

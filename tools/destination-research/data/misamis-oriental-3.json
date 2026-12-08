@@ -29,7 +29,8 @@
         "type": "resort area",
         "desc": "A resort on Duka Beach owned by the Pelaez family, the town's best-known clan. It has garden and executive suites, beach houses for big groups, two restaurants and a water sports center that runs guided dives, snorkeling and kayaking.",
         "tip": "Book ahead for weekends and Holy Week, and ask whether day visits are allowed when you call.",
-        "photo_query": "Duka Bay Resort Medina Misamis Oriental"
+        "photo_query": "Duka Bay Resort Medina Misamis Oriental",
+        "commons_category": "Duka Beach"
       },
       {
         "name": "Alibuag Cold Spring",
@@ -51,6 +52,14 @@
         "desc": "Medina's Catholic parish church, dedicated to San Isidro Labrador, patron of farmers, under the Archdiocese of Cagayan de Oro. The parish helps run Hinuklog, and the Passion play is staged in the streets and plaza of the poblacion around it.",
         "tip": "During Holy Week, arrive early on Good Friday morning to find a spot along the route.",
         "photo_query": "San Isidro Labrador Parish Church Medina Misamis Oriental"
+      },
+      {
+        "name": "Pelaez Ancestral House",
+        "type": "heritage",
+        "desc": "Locals call this white-walled house on Pelaez Street in North Poblacion the White House of Medina. Built around 1920 to 1922 under a Japanese master carpenter, it has ironwood pillars, balayong staircases, sliding capiz windows and Japanese-inspired carvings above the doors, and it is the ancestral home of the Pelaez family, including Emmanuel Pelaez, the first vice president from Mindanao. Inside are antiques such as a carved baul, porcelain and family photographs.",
+        "tip": "Family members and caretakers still use the house, so ask permission before going in; anyone in the town center can point you to it.",
+        "photo_query": "Pelaez Ancestral House Medina Misamis Oriental",
+        "commons_category": "Pelaez Ancestral House"
       }
     ],
     "foods": [],
@@ -126,7 +135,8 @@
       "https://philstar.com/nation/2016/03/26/1566347/thousands-watch-misamis-lenten-play",
       "https://www.philstar.com/entertainment/2012/04/04/793840/misamis-oriental-holds-hinuklog",
       "https://tribune.net.ph/2026/11/13/new-dive-destination-launched",
-      "https://gcatholic.org/churches/local/caga0-n"
+      "https://gcatholic.org/churches/local/caga0-n",
+      "https://www.pinoywit.com/?p=2221"
     ]
   },
   {
@@ -959,7 +969,14 @@
         "answer": "No. Dahilayan is in Manolo Fortich, Bukidnon, but it is about 1 to 1.5 hours from Cagayan de Oro by car, so most people visit it as a day trip from the city."
       }
     ],
-    "tags": ["Whitewater rafting", "Gateway to Camiguin", "Diving", "Coastal road trip", "Waterfalls", "Heritage towns"],
+    "tags": [
+      "Whitewater rafting",
+      "Gateway to Camiguin",
+      "Diving",
+      "Coastal road trip",
+      "Waterfalls",
+      "Heritage towns"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Misamis_Oriental",
       "https://en.wikivoyage.org/wiki/Cagayan_de_Oro",

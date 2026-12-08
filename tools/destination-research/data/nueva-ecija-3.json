@@ -575,7 +575,7 @@
     "psgc": "034928000",
     "town": "Santa Rosa",
     "province": "Nueva Ecija",
-    "thin": true,
+    "thin": false,
     "lede": "Santa Rosa is a crossroads town just south of Cabanatuan, where the Maharlika Highway meets the road between Tarlac and Fort Magsaysay. Most visitors pass through rather than stay, but the parish church of Saint Rose of Lima and the round chapel of San Mariano are worth a short stop.",
     "summary": [
       "Santa Rosa borders Cabanatuan to the north and is about 107 km from Manila; the Pampanga River runs near the town center.",
@@ -609,6 +609,22 @@
         "desc": "An ancestral house dated 1890 in Barangay San Gregorio, renovated between 1974 and 1977, with marble floors and an interior mostly of narra wood. It is one of the old houses that survive in the town.",
         "tip": "It is a private home, so view it from outside unless the family invites you in.",
         "photo_query": "ancestral house San Gregorio Santa Rosa Nueva Ecija"
+      },
+      {
+        "name": "Santa Rosa Town Park",
+        "type": "park",
+        "desc": "Santa Rosa's town park, which the town counts among its main landmarks together with the town hall, the public market and the St. Rose of Lima Parish Church. Treat it as a short stop for a breather while you look around town rather than a destination on its own.",
+        "tip": "Pair it with a visit to the Saint Rose of Lima Parish Church on Maharlika Highway, and go early or late in the day when it is cooler.",
+        "photo_query": "Santa Rosa Nueva Ecija town park plaza",
+        "commons_category": "Santa Rosa, Nueva Ecija Park and Plaza"
+      },
+      {
+        "name": "Santa Rosa Public Market",
+        "type": "market",
+        "desc": "The town's public market, also called the Pamilihang Bayan ng Santa Rosa, is named first among Santa Rosa's main landmarks. Drop by for a look at the everyday palengke trade of this Nueva Ecija town.",
+        "tip": "Go in the morning when the fresh goods are out, and bring small bills.",
+        "photo_query": "Santa Rosa Nueva Ecija public market",
+        "commons_category": "Santa Rosa, Nueva Ecija Public Market"
       }
     ],
     "foods": [
@@ -700,7 +716,8 @@
         "type": "church",
         "desc": "A parish and diocesan shrine in Barangay Baloc dedicated to Saint Jerome, under the Diocese of San Jose. The Inquirer listed it among the Nueva Ecija churches pilgrims visit during Holy Week, and the shrine was established by Fr. Resty Valenzuela Ahyong.",
         "tip": "Baloc is on the Nueva Ecija-Pangasinan Road and easy to reach by tricycle or car; arrive early on Holy Week days.",
-        "photo_query": "San Geronimo shrine Baloc Santo Domingo Nueva Ecija"
+        "photo_query": "San Geronimo shrine Baloc Santo Domingo Nueva Ecija",
+        "commons_category": "Interior of Saint Jerome Parish Church (Santo Domingo, Nueva Ecija)"
       },
       {
         "name": "Saint Dominic Parish Church",

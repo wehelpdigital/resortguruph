@@ -24,6 +24,9 @@ class GuideHtml
      */
     private const SHOW_SEEDED_SPOT_RATINGS = false;
 
+    /** Words that do not change how a dish looks: "Native bibingka" may use the bibingka photo (dishPhoto). */
+    private const DISH_NEUTRAL_WORDS = ['native', 'beef', 'seafood', 'special', 'fresh', 'homemade'];
+
     private static DOMDocument $doc;
     private static DOMXPath $xp;
 
@@ -804,7 +807,8 @@ class GuideHtml
 
     /**
      * A photo of the dish: the checked photo, else the photo of the same dish on the
-     * Filipino food hub ("Pinakbet Ilocano" uses the Pinakbet photo). Not recorded as shown.
+     * Filipino food hub ("Bulalo and goto" and "Native bibingka" use the bulalo and bibingka photos,
+     * "Adobo sa dilaw" and "Alaminos longganisa" get none). Not recorded as shown.
      */
     public static function dishPhoto(string $name): string
     {
@@ -816,10 +820,18 @@ class GuideHtml
         $cands = [];
         if (isset($hub[$k])) $cands[] = $hub[$k];
         $toks = array_flip(explode(' ', $k));
+        // dishes this name lists ("Bulalo and goto", "Laing with crayfish", "Halo-halo at Ludy's")
+        $parts = array_map(fn ($s) => self::nameKey($s), preg_split('~\s*(?:,|&|\band\b|\bwith\b|\bat\b|\bin\b)\s*~i', $name));
         $best = []; // hub dishes whose whole name is part of this name, longest first
         foreach ($hub as $hk => $srcs) {
             $ht = array_unique(explode(' ', $hk));
-            if (count(array_intersect_key(array_flip($ht), $toks)) === count($ht)) $best[strlen($hk)] = $srcs;
+            if (count(array_intersect_key(array_flip($ht), $toks)) !== count($ht)) continue;
+            // only when the photo shows this dish: one of the dishes the name lists, or the same dish with a
+            // word that does not change it. A place ("Alaminos longganisa", a local product) or a variant
+            // ("Adobo sa dilaw", "Lechon manok", "Puto maya", "Pinakbet pizza") looks different: no photo.
+            $extra = array_diff(explode(' ', $k), $ht);
+            if (!in_array($hk, $parts, true) && array_diff($extra, self::DISH_NEUTRAL_WORDS)) continue;
+            $best[strlen($hk)] = $srcs;
         }
         krsort($best);
         foreach ($best as $srcs) $cands[] = $srcs;

@@ -3,7 +3,7 @@
     "psgc": "034912000",
     "town": "Jaen",
     "province": "Nueva Ecija",
-    "thin": true,
+    "thin": false,
     "lede": "Jaen is a rice and mango town in southern Nueva Ecija, between San Isidro and Santa Rosa, with an old parish church and a roadside marker for an 1896 ambush of Spanish troops. It suits a short stop on a drive through the province's farm towns rather than an overnight stay.",
     "summary": [
       "Jaen lies about 100 km north of Manila and has 27 barangays and about 84,000 people (2024 census).",
@@ -30,6 +30,14 @@
         "desc": "A historical marker at Lumanas, in Barangay Santo Tomas South, stands where Jaen residents ambushed Spanish soldiers in September 1896, a few weeks after the town rose in revolt on August 24. Locals call the spot Pinagtambangan, the place of the ambush.",
         "tip": "The marker sits along the Jaen to Santa Rosa road, so it is an easy stop by car or tricycle on the way out of town.",
         "photo_query": "Pinagtambangan marker Lumanas Jaen Nueva Ecija"
+      },
+      {
+        "name": "Jaen Public Market",
+        "type": "market",
+        "desc": "Jaen's public market sits in the poblacion, where most of the town's shops, banks and eateries have grown up. Jaen is a farming town, with rice fields in the northwest and mango plantations in the south.",
+        "tip": "Pick up snacks and water here before heading out to the Pinagtambangan Marker in Barangay Santo Tomas South.",
+        "photo_query": "Jaen Nueva Ecija Public Market",
+        "commons_category": "Jaen, Nueva Ecija Public Market"
       }
     ],
     "foods": [
@@ -998,7 +1006,7 @@
     "psgc": "034921000",
     "town": "Peñaranda",
     "province": "Nueva Ecija",
-    "thin": true,
+    "thin": false,
     "lede": "Peñaranda is an old farming town east of Gapan, known for its 19th-century Baroque church and the Araquio, a sung folk drama about the search for the Holy Cross staged every May. It sits next door to General Tinio and Minalungao National Park.",
     "summary": [
       "Peñaranda has 10 barangays and about 33,000 people (2024 census), and borders Gapan, San Leonardo and General Tinio.",
@@ -1025,6 +1033,14 @@
         "desc": "Each May the barangay stages the Araquio over two nights, with costumed Christians and Moros reenacting Queen Helena's search for the True Cross across a dozen backyards dressed up as mountains. The National Commission for Culture and the Arts lists it as national intangible cultural heritage.",
         "tip": "Ask at the municipal hall for the schedule, usually the first weekend of May, and stay for the second night's veneration of the cross and ritual dance.",
         "photo_query": "Araquio Peñaranda Nueva Ecija"
+      },
+      {
+        "name": "Peñaranda River Irrigation System Eco-Park",
+        "type": "park",
+        "desc": "An irrigation dam on the Peñaranda River in Barangay San Josef, on a stretch of river that has long drawn locals and people from nearby towns for recreation. The town set aside funds in 2018 to upgrade the eco-tourism water park around it, with a view deck among the facilities planned.",
+        "tip": "Ask at the municipal hall which facilities are open before you go, and consider pairing it with Minalungao National Park in nearby General Tinio.",
+        "photo_query": "Peñaranda River Irrigation System Dam Nueva Ecija",
+        "commons_category": "Peñaranda, Nueva Ecija River Irrigation System Park and Dam"
       }
     ],
     "foods": [
@@ -1098,7 +1114,8 @@
       "https://punto.com.ph/?p=5262",
       "https://manilatimes.net/2018/05/27/news/regions/revived-cultural-forms-put-necija-on-tourist-map/401545",
       "https://www.wheninmanila.com/?p=201272",
-      "https://traveling-up.com/travel-guide-nueva-ecija-2023"
+      "https://traveling-up.com/travel-guide-nueva-ecija-2023",
+      "https://ptvnews.ph/dilg-performance-challenge-fund-to-boost-ecija-towns-tourism/"
     ]
   },
   {

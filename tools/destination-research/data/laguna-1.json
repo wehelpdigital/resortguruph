@@ -674,7 +674,8 @@
         "type": "church",
         "desc": "The town's patrons are San Isidro Labrador, the farmers' saint, and San Roque. Town records place a stone church here in 1787, and the present church was completed in 1860; the plaza nearby has a large pineapple monument.",
         "tip": "Come during Pinya Festival week in May, when the town center fills with parades and events.",
-        "photo_query": "San Isidro Labrador Parish Church Calauan Laguna"
+        "photo_query": "San Isidro Labrador Parish Church Calauan Laguna",
+        "commons_category": "Calauan Town Plaza"
       },
       {
         "name": "Field of Faith",
@@ -689,6 +690,14 @@
         "desc": "A themed floating restaurant on the national highway toward Victoria, with dining huts set over the water and a fantasy-island look that makes it a popular family stop.",
         "tip": "It is right on the highway, so it works as a lunch stop on the way to Pagsanjan or Liliw; arrive early on weekends.",
         "photo_query": "Isdaan Floating Restaurant Calauan"
+      },
+      {
+        "name": "Hidden Valley Springs",
+        "type": "spring",
+        "desc": "A private resort in Barangay Perez where natural pools, fed by water flowing from Mount Makiling, sit inside a tropical rainforest. There are six pools, the best known being the soda pool with its sodium bicarbonate water, and the short walk to them passes old trees such as a large balete. It is about a two-hour drive from Manila.",
+        "tip": "It is privately run, so arrange your day visit or overnight stay with the resort before heading out.",
+        "photo_query": "Hidden Valley Springs Calauan Laguna",
+        "commons_category": "Hidden Valley Springs"
       }
     ],
     "foods": [
@@ -763,7 +772,9 @@
       "https://www.beautyofthephilippines.com/pinya-festival/",
       "https://getaway.ph/blog/arts-and-culture/pinatuyo-unique-pineapple-products-add-more-sweetness-to-pinya-festival-in-calauan",
       "https://www.philstar.com/lifestyle/modern-living/2019/05/18/1918671/visita-laguna-part-2",
-      "https://en.wikipedia.org/wiki/Lake_Bunot"
+      "https://en.wikipedia.org/wiki/Lake_Bunot",
+      "https://www.tripzilla.com/hidden-gems-in-manila/143509",
+      "https://www.philstar.com/lifestyle/travel-and-tourism/2002/12/15/187988/lounging-laguna"
     ]
   },
   {

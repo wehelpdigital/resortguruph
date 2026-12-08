@@ -1014,7 +1014,7 @@
     "psgc": "041009000",
     "town": "Cuenca",
     "province": "Batangas",
-    "thin": true,
+    "thin": false,
     "lede": "Cuenca is a small town at the foot of Mount Maculot on the road between Lipa and Lemery, known as the Home of Bakers for the many bakeries its people run around the country. With the mountain closed to climbers, it is mostly a stop for bread, lomi and a view garden.",
     "summary": [
       "Mount Maculot has been closed to climbers for rehabilitation since the pandemic, and reports up to 2026 still describe it as closed; ask the Cuenca Tourism Office before planning a climb.",
@@ -1049,6 +1049,14 @@
         "desc": "The central market on B. Laqui Street, a few steps from lomi houses that used to fill up with hikers. It is also a good place to pick up barako coffee.",
         "tip": "Come in the morning for fresh bread from the nearby bakeries.",
         "photo_query": "Cuenca Batangas public market"
+      },
+      {
+        "name": "Mount Maculot",
+        "type": "mountain",
+        "desc": "Mount Maculot, also spelled Macolod, is a dormant volcano beside Taal Lake and the main attraction of Cuenca. Its best-known feature is the Rockies, a volcanic rock wall about 700 meters high that is part of the old Taal Caldera rim, and the mountain is popular with climbers and campers. During Holy Week, pilgrims from nearby towns and provinces climb it as penance.",
+        "tip": "The easiest route begins at the Cuenca town center; expect to share the trail with pilgrims if you go during Holy Week.",
+        "photo_query": "Mount Maculot Cuenca Batangas",
+        "commons_category": "Mount Macolod"
       }
     ],
     "foods": [
@@ -1295,6 +1303,14 @@
         "desc": "A 177 ha mixed-use estate on the Tagaytay-Nasugbu Highway with a vineyard, a man-made lake, a hotel and observation decks over Taal Volcano. It is sold as part of the Tagaytay scene but sits inside Laurel.",
         "tip": "Come for a meal or coffee with the view; much of the estate is residential and private.",
         "photo_query": "Twin Lakes vineyard Laurel Batangas"
+      },
+      {
+        "name": "Immaculate Conception Parish Church",
+        "type": "church",
+        "desc": "Laurel's Catholic parish church is dedicated to the Immaculate Conception and belongs to the Archdiocese of Lipa.",
+        "tip": "Keep to the back or the side aisles if a Mass is going on.",
+        "photo_query": "Laurel Church Batangas Immaculate Conception",
+        "commons_category": "Immaculate Conception Parish Church of Laurel"
       }
     ],
     "foods": [
@@ -1376,7 +1392,9 @@
       "https://www.megaworldcorp.com/townships/twin-lakes",
       "https://news.abs-cbn.com/news/07/02/21/thousands-evacuated-in-laurel-town-as-taal-volcano-spews-ash",
       "https://newsinfo.inquirer.net/1574008/taal-eruption-forces-9000-to-evacuate",
-      "https://www.batangashistory.date/2018/09/fiestas.html"
+      "https://www.batangashistory.date/2018/09/fiestas.html",
+      "https://gcatholic.org/churches/asia-east/64983",
+      "https://www.batangashistory.date/2018/09/parishes-batangas.html"
     ]
   },
   {
