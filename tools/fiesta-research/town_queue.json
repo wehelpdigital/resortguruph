@@ -695,8 +695,8 @@
     },
     {
         "id": "agusan-del-sur-talacogon-pangadu-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only source is a House bill (HB 8624 of 2023, refiled as HB 5799 in 2025) with two sentences on the festival; no second source and not enough material for a page.",
         "guide": false,
         "psgc": "160311000",
         "province": "Agusan del Sur",
@@ -718,8 +718,8 @@
     },
     {
         "id": "agusan-del-sur-trento-santikan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "No edition found since the 21st in September 2016; the LGU subdomain trento.agusandelsur.gov.ph no longer resolves.",
         "guide": false,
         "psgc": "160312000",
         "province": "Agusan del Sur",
@@ -778,8 +778,8 @@
     },
     {
         "id": "aklan-buruanga-panagat-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "The LGU and provincial tourism pages refuse access (403) and the only reports found are 2011 blog posts on the first edition; no 2022 or later edition confirmed from a readable source.",
         "guide": false,
         "psgc": "060405000",
         "province": "Aklan",
@@ -877,8 +877,8 @@
     },
     {
         "id": "aklan-lezo-bayangan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "The LGU festival pages have been removed (404) and the site carries spam links; only search snippets and a 2014 blog post remain, which disagree on the date.",
         "guide": false,
         "psgc": "060408000",
         "province": "Aklan",
@@ -897,8 +897,8 @@
     },
     {
         "id": "aklan-libacao-kali-ugyon-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only the uncited Aklan Wikipedia article describes it; no LGU site (libacao.gov.ph does not resolve), no news report and no edition since 2022 found.",
         "guide": false,
         "psgc": "060409000",
         "province": "Aklan",
@@ -915,7 +915,7 @@
     },
     {
         "id": "aklan-nabas-nabas-bariw-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "060414000",
@@ -931,12 +931,13 @@
             "https://theabroadguide.com/aklan-nabas-adventure-in-basang-cave/",
             "https://explained.ph/aklans-windmill-how-this-wind-farm-is/",
             "https://philstar.com/business/2016/01/19/1544243/petrowind-energy-starts-36-mw-nabas-wind-farm"
-        ]
+        ],
+        "slug": "nabas-bariw-festival"
     },
     {
         "id": "aklan-new-washington-pacto-de-sangre-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only one news report (Boracay Island News, March 2025) describes the festival program; the rest is about the 1897 blood compact, not enough sourced material for a page.",
         "guide": false,
         "psgc": "060415000",
         "province": "Aklan",
@@ -1007,7 +1008,7 @@
     },
     {
         "id": "albay-guinobatan-longganisa-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "050504000",
@@ -1023,7 +1024,8 @@
             "https://villagepipol.com/?p=242127",
             "https://talapamana.ncca.gov.ph/images/2026/Hazard%20Map/REPORT%20Mayon%20Volcano%20Cultural%20Properties.pdf",
             "https://en.wikipedia.org/wiki/Jovellar"
-        ]
+        ],
+        "slug": "longganisa-festival-guinobatan"
     },
     {
         "id": "albay-legazpi-city-ibalong-festival",
@@ -1055,7 +1057,7 @@
     },
     {
         "id": "albay-libon-paroy-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "050507000",
@@ -1071,11 +1073,12 @@
             "https://mb.com.ph/2023/7/2/article-696",
             "https://newsinfo.inquirer.net/604175/fishkill-destroys-p52-5-million-worth-of-tilapia-stock-in-camarines-sur-town",
             "https://gcatholic.org/churches/asia-east/64406.htm"
-        ]
+        ],
+        "slug": "paroy-festival"
     },
     {
         "id": "albay-ligao-city-sunflower-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "050508000",
@@ -1094,11 +1097,12 @@
             "https://albay3d.blogspot.com/2014/03/ligao-city-launches-sunflower-festival.html",
             "https://www.taraletsanywhere.com/best-albay-tourist-spots/",
             "https://philstar.com/nation/2025/02/16/2421820/pnrs-naga-legazpi-route-resumes-february"
-        ]
+        ],
+        "slug": "sunflower-festival-ligao"
     },
     {
         "id": "albay-malilipot-lubid-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "050509000",
@@ -1119,12 +1123,13 @@
             "https://tribune.net.ph/2026/10/30/mayon-eruption-triggers-mandatory-evacuations-in-albay",
             "https://talapamana.ncca.gov.ph/images/2026/Hazard%20Map/REPORT%20Mayon%20Volcano%20Cultural%20Properties.pdf",
             "https://www.parishph.com/2022/01/our-lady-of-mount-carmel-parish.html"
-        ]
+        ],
+        "slug": "lubid-festival"
     },
     {
         "id": "albay-malinao-alinao-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only the Tourism Promotions Board listing (April 27 to May 8, street dancing competition) could be read; the Malinao LGU site refused the connection and no edition from 2022 or later or second reliable source was found.",
         "guide": false,
         "psgc": "050510000",
         "province": "Albay",
@@ -1144,8 +1149,8 @@
     },
     {
         "id": "albay-oas-puto-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only blogs (2015, 2023) describe it and the town website could not be read",
         "guide": false,
         "psgc": "050512000",
         "province": "Albay",
@@ -1203,8 +1208,8 @@
     },
     {
         "id": "albay-rapu-rapu-layag-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only listings and a student site, which disagree on the feast it goes with; no edition from 2022 or later",
         "guide": false,
         "psgc": "050515000",
         "province": "Albay",
@@ -1224,7 +1229,7 @@
     },
     {
         "id": "albay-santo-domingo-sarung-banggi-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "050516000",
@@ -1239,7 +1244,8 @@
             "https://benjielayug.com/2012/06/sto-domingo-birthplace-of-the-sarung-banggi-albay.html",
             "https://sites.google.com/bicol-u.edu.ph/orgolyo-kan-sto-domingo/articles/nature",
             "https://sites.google.com/bicol-u.edu.ph/orgolyo-kan-sto-domingo/articles/festival"
-        ]
+        ],
+        "slug": "sarung-banggi-festival"
     },
     {
         "id": "albay-tabaco-city-tabak-festival",
@@ -1291,8 +1297,8 @@
     },
     {
         "id": "antique-barbaza-batabat-festival-kabuganaan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Too little sourced material: the festival has changed names (Batabat, Kigihan, Kabuganaan), only blogs and an unsourced Wikipedia line describe its program, and the 2024 DA reports cover just a farmers' day.",
         "guide": false,
         "psgc": "060602000",
         "province": "Antique",
@@ -1311,8 +1317,8 @@
     },
     {
         "id": "antique-belison-guinobatan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only one source, a 2019 Cook Magazine article, names the Guinobatan Festival and only in passing (15th edition around March 2020); no edition since 2022 or LGU listing found.",
         "guide": false,
         "psgc": "060603000",
         "province": "Antique",
@@ -1329,8 +1335,8 @@
     },
     {
         "id": "antique-bugasong-bugas-sa-lusong-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Too little readable material: only an unsourced Wikipedia line and an undated student Google Site describe it; the one news report (Panay News, 2023 schedule) sits behind a bot check.",
         "guide": false,
         "psgc": "060604000",
         "province": "Antique",
@@ -1350,8 +1356,8 @@
     },
     {
         "id": "antique-caluya-tatusan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "No edition since 2022 found; the coverage is Panay News from 2014 to 2015 (behind a bot check), and the LGU and Wikipedia pages do not mention the festival.",
         "guide": false,
         "psgc": "060605000",
         "province": "Antique",
@@ -1445,8 +1451,8 @@
     },
     {
         "id": "antique-laua-an-pahinis-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "No edition since 2022 found and the LGU site does not list it; the sources are Wikipedia (uncited), a 2016 community blog and a study that would not load.",
         "guide": false,
         "psgc": "060609000",
         "province": "Antique",
@@ -1465,7 +1471,7 @@
     },
     {
         "id": "antique-libertad-banigan-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "060610000",
@@ -1482,12 +1488,13 @@
             "https://tribune.net.ph/2026/07/04/whale-shark-tours-launched",
             "https://sites.google.com/view/my-hometown-libertad-antique/home",
             "https://www.philatlas.com/lists/physical/waterfalls-r06.html"
-        ]
+        ],
+        "slug": "banigan-festival"
     },
     {
         "id": "antique-pandan-tugbong-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "No edition since 2022 found: the newest coverage is the festival's own site (2004 and 2005 editions) and a 2010 pandan.ph post; Wikipedia's list of events is uncited.",
         "guide": false,
         "psgc": "060611000",
         "province": "Antique",
@@ -1508,8 +1515,8 @@
     },
     {
         "id": "antique-patnongon-udyakan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only one readable source (Wikipedia, a few lines citing a 2021 LGU post); the LGU site returns 403 and no news coverage or 2022+ edition was found.",
         "guide": false,
         "psgc": "060612000",
         "province": "Antique",
@@ -2677,8 +2684,8 @@
     },
     {
         "id": "benguet-kapangan-grand-march-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Too little material: three short 2025 reports (DA-ATI, Zigzag Weekly, TESDA) confirm a Feb 27 to May 5, 2025 run with a civic parade and a farmers' congress, but no readable source says what the festival or the Grand March dance commemorates.",
         "guide": false,
         "psgc": "141108000",
         "province": "Benguet",
@@ -2798,8 +2805,8 @@
     },
     {
         "id": "biliran-almeria-gapnod-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Too little material: the provincial site lists it yearly (September 1, Almeria) and a 2017 PNA report adds the charter anniversary and the meaning of gapnod; no newer coverage or second detailed source found.",
         "guide": false,
         "psgc": "087801000",
         "province": "Biliran",
@@ -2822,8 +2829,8 @@
     },
     {
         "id": "biliran-cabucgayan-bucgay-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only the provincial listing describes it (Cabucgayan town fiesta, second week of October, bucgay shells); no second source and too little material.",
         "guide": false,
         "psgc": "087803000",
         "province": "Biliran",
@@ -2868,8 +2875,8 @@
     },
     {
         "id": "biliran-kawayan-subingsubing-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only the provincial listing describes it (October 24, St. Raphael the Archangel; the post does not even name the town); no second source and too little material.",
         "guide": false,
         "psgc": "087806000",
         "province": "Biliran",
@@ -2890,8 +2897,8 @@
     },
     {
         "id": "biliran-naval-bagasumbol-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "No edition found since 2018 (PTV News, The Freeman); the provincial site's Bagasumbol post returns 404 and a new search found nothing from 2022 or later.",
         "guide": false,
         "psgc": "087808000",
         "province": "Biliran",
@@ -2918,7 +2925,7 @@
     },
     {
         "id": "biliran-naval-biliran-street-food-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "087808000",
@@ -2942,12 +2949,13 @@
             "https://www.parishph.com/2022/07/cathedral-parish-of-our-lady-of-most-holy-rosary-naval.html",
             "https://en.wikivoyage.org/wiki/Biliran",
             "https://www.taraletsanywhere.com/waterfalls-in-biliran/"
-        ]
+        ],
+        "slug": "biliran-street-food-festival"
     },
     {
         "id": "biliran-naval-hudyaka-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Same festival as the existing page /fiestas/hudyaka-festival-biliran (province-wide, May 11 provincehood anniversary).",
         "guide": false,
         "psgc": "087808000",
         "province": "Biliran",
@@ -3018,7 +3026,7 @@
     },
     {
         "id": "bohol-catigbian-katigbawan-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "071213000",
@@ -3034,7 +3042,8 @@
             "https://tubagbohol.mikeligalig.com/philippine-history/captain-francisco-salazar-and-behind-the-clouds-force",
             "https://tourism.bohol.gov.ph/?p=20434",
             "https://neophytetravelerboholprovince.wordpress.com/tourism-and-products/"
-        ]
+        ],
+        "slug": "katigbawan-festival"
     },
     {
         "id": "bohol-dauis-panagat-sa-dauis-festival",
@@ -3059,7 +3068,7 @@
     },
     {
         "id": "bohol-garcia-hernandez-sinugboan-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": false,
         "psgc": "071222000",
@@ -3074,7 +3083,8 @@
             "https://en.wikipedia.org/wiki/List_of_Bohol_festivals",
             "https://neophytetravelerboholprovince.wordpress.com/tourism-and-products/",
             "https://tourism.bohol.gov.ph/visitbohol-garciahernandez/"
-        ]
+        ],
+        "slug": "sinugbuan-festival"
     },
     {
         "id": "bohol-jagna-calamay-festival",
@@ -3168,8 +3178,8 @@
     },
     {
         "id": "bohol-san-isidro-agbunan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "No edition found since the first one in 2009: only the provincial tourism office's 2020 list (June 28) and an uncited Wikipedia list describe it, and the 2009 write-up now returns 404.",
         "guide": false,
         "psgc": "071237000",
         "province": "Bohol",
@@ -24348,8 +24358,8 @@
     },
     {
         "id": "rizal-baras-binalayan-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "No edition found since before the pandemic: Manila Bulletin (2022) says Binangonan held it for its founding anniversary before COVID-19, and the 2024 anniversary program was billed as the Aba Festival.",
         "guide": true,
         "psgc": "045803000",
         "province": "Rizal",
@@ -24375,8 +24385,8 @@
     },
     {
         "id": "rizal-baras-kaluskos-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Real and listed yearly by the Cardona LGU (bamboo arches lit on December 1), but the readable sources give only the name's origin, the craft and the date; no program or edition report found, too little for a page.",
         "guide": true,
         "psgc": "045803000",
         "province": "Rizal",
@@ -24402,8 +24412,8 @@
     },
     {
         "id": "rizal-baras-ddlaylay-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Only the Rizal provincial tourism page names it (street dancing on the September 29 feast of St. Michael); the Jalajala LGU site has no festival content and no edition from 2022 or later was found.",
         "guide": true,
         "psgc": "045803000",
         "province": "Rizal",
@@ -24429,7 +24439,7 @@
     },
     {
         "id": "rizal-baras-pamitinan-festival",
-        "status": "pending",
+        "status": "written",
         "reason": "",
         "guide": true,
         "psgc": "045803000",
@@ -24452,12 +24462,12 @@
             "https://mb.com.ph/2024/03/18/catholics-celebrate-feast-of-saint-joseph-on-march-19"
         ],
         "lead_url": "https://rizalprovince.ph/pages/tourism-festival.html",
-        "slug": null
+        "slug": "montalban-festival"
     },
     {
         "id": "sorsogon-donsol-butanding-arribada-festival",
-        "status": "pending",
-        "reason": "",
+        "status": "skipped",
+        "reason": "Same festival as the existing page butanding-festival-donsol: Butanding Arribada is another name for Donsol's whale shark festival, and that page already notes the provincial map's March listing.",
         "guide": true,
         "psgc": "056207000",
         "province": "Sorsogon",
@@ -24614,6 +24624,33 @@
             "https://www.gamintraveler.com/2022/05/10/best-tarlac-tourist-spots/"
         ],
         "lead_url": "https://tarlac-tourism.netlify.app/festivals",
+        "slug": null
+    },
+    {
+        "id": "rizal-baras-sapao-an-festival",
+        "status": "pending",
+        "reason": "",
+        "guide": true,
+        "psgc": "045803000",
+        "province": "Rizal",
+        "town": "Baras",
+        "name": "Sapao-an Festival",
+        "when": "October 6, Cardona, Rizal; part of the feast of Our Lady of the Holy Rosary (La Virgen de Sapao)",
+        "desc": "",
+        "town_sources": [
+            "https://en.wikipedia.org/wiki/Baras,_Rizal",
+            "https://en.wikipedia.org/wiki/Baras_Church",
+            "https://en.wikipedia.org/wiki/Masungi_Georeserve",
+            "https://www.masungigeoreserve.com/georeserve-policies",
+            "https://barasrizal.gov.ph/festivities",
+            "https://barasrizal.gov.ph/where-to-go/eco-nature/",
+            "https://rizalprovince.ph/pages/tourism-nature.html",
+            "https://rizalprovince.ph/pages/tourism-festival.html",
+            "https://rizalprovince.ph/pages/tourism-churches.html",
+            "https://www.traveling-up.com/palo-alto-falls-leisure-park-in-baras-rizal",
+            "https://mb.com.ph/2024/03/18/catholics-celebrate-feast-of-saint-joseph-on-march-19"
+        ],
+        "lead_url": "https://cardonarizal.gov.ph/index.php/events/",
         "slug": null
     }
 ]
