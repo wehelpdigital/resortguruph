@@ -60,6 +60,15 @@
     $pin = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11.5A7 7 0 0 1 19 9.5C19 15.4 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg>';
     $arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>';
     $catIcon = trim((string) ($category['icon'] ?? ''));
+    // one hand-picked YouTube video, listed under the page path in database/data/location_videos
+    $video = \App\Support\LocationVideos::forPage(\App\Services\HubItems::url($hub, (string) $item['slug']));
+    $videoLede = [
+        'foods' => 'See the dish up close before you go looking for it.',
+        'buys' => 'See it up close before you shop for it.',
+        'activities' => 'See what it looks like before you plan it.',
+        'cultures' => 'Learn a little more before you visit.',
+    ][$hub] ?? 'Take a closer look.';
+    $videoArgs = ['video' => $video, 'place' => $name, 'compact' => true, 'heading' => $name . ' on video', 'lede' => $videoLede . ' The video plays right here, and nothing loads from YouTube until you press play.'];
 @endphp
 
 @section('title', $metaTitle)
@@ -113,6 +122,8 @@
                     @endif
                 @endforeach
 
+                @include('partials.location-video', $videoArgs)
+
                 @if(!empty($c['where']))
                     <section class="my-6" id="where">
                         <h2>{{ $cfg['where_heading'] }}</h2>
@@ -161,6 +172,7 @@
                     </div>
                     <p class="hi-more">More on {{ $name }}, and the rest of the {{ \Illuminate\Support\Str::lower($catLabel) }}, on the <a href="{{ $hubUrl }}">{{ $cfg['label'] }}</a> page.</p>
                 </section>
+                @include('partials.location-video', $videoArgs)
             @endif
 
             @if(!empty($towns))

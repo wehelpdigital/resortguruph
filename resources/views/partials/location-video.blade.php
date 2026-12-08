@@ -2,22 +2,32 @@
      Lite facade: a local thumbnail and a play button. Nothing is requested from YouTube until the visitor
      presses play; then the youtube-nocookie player replaces the thumbnail. Without JavaScript the link opens
      the video on YouTube. VideoObject JSON-LD only when the upload date is known.
-     Params: video (entry or null: renders nothing), place, class (section classes), wrap (container classes). --}}
+     Params: video (entry or null: renders nothing), place, class (section classes), wrap (container classes),
+     compact (true: a plain section for a content column, as on the hub item pages), heading, lede. --}}
 @if(!empty($video['video_id']))
 @php
     $lvId = $video['video_id'];
     $lvPlace = trim((string) ($place ?? '')) ?: ($video['location'] ?? '');
     $lvThumb = \App\Support\LocationVideos::thumbUrl($lvId);
     $lvWatch = \App\Support\LocationVideos::watchUrl($lvId);
+    $lvCompact = !empty($compact);
+    $lvHeading = trim((string) ($heading ?? '')) ?: ($lvPlace !== '' ? 'A first look at ' . $lvPlace : 'See it on video');
+    $lvLede = trim((string) ($lede ?? '')) ?: 'Get a feel for the place before you plan the trip. The video plays right here, and nothing loads from YouTube until you press play.';
 @endphp
+@if($lvCompact)
+<section id="video" class="lv-sec lv-sec--compact {{ $class ?? '' }}">
+    <h2>{{ $lvHeading }}</h2>
+    <p class="lv-lede">{{ $lvLede }}</p>
+@else
 <section id="video" class="lv-sec {{ $class ?? '' }} py-14 md:py-20">
     <div class="{{ $wrap ?? 'pk-wrap' }}">
         <div class="lv-grid">
             <div class="lv-intro">
                 <p class="pk-eyebrow">See it on video</p>
-                <h2 class="pk-h2">{{ $lvPlace !== '' ? 'A first look at ' . $lvPlace : 'See it on video' }}</h2>
-                <p class="lv-lede">Get a feel for the place before you plan the trip. The video plays right here, and nothing loads from YouTube until you press play.</p>
+                <h2 class="pk-h2">{{ $lvHeading }}</h2>
+                <p class="lv-lede">{{ $lvLede }}</p>
             </div>
+@endif
             <figure class="lv">
                 <div class="lv__frame">
                     <a href="{{ $lvWatch }}" class="lv__btn" data-lv-play data-src="{{ \App\Support\LocationVideos::embedUrl($lvId) }}" data-title="{{ $video['title'] }}" target="_blank" rel="noopener" aria-label="Play video: {{ $video['title'] }}">
@@ -27,8 +37,10 @@
                 </div>
                 <figcaption class="lv__cap">Video: <a href="{{ $lvWatch }}" target="_blank" rel="noopener">{{ $video['title'] }}</a>, by {{ $video['channel'] }} on YouTube</figcaption>
             </figure>
+@unless($lvCompact)
         </div>
     </div>
+@endunless
     @if(!empty($video['published']))
         <script type="application/ld+json">{!! json_encode([
             "\x40context" => 'https://schema.org',
@@ -48,6 +60,8 @@
     .lv-grid { display: grid; gap: 1.75rem; align-items: center; }
     @media (min-width: 1024px) { .lv-grid { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 3.5rem; } }
     .lv-lede { margin-top: 1rem; color: #475569; font-size: 1.125rem; line-height: 1.7; max-width: 34rem; }
+    .lv-sec--compact { margin: 2.5rem 0; }
+    .lv-sec--compact .lv-lede { margin: 0 0 1rem; font-size: 1rem; max-width: none; }
     .lv { margin: 0; }
     .lv__frame { position: relative; aspect-ratio: 16 / 9; border-radius: 1.25rem; overflow: hidden; background: #0b1220; box-shadow: 0 24px 48px -24px rgba(11, 18, 32, .45); }
     .lv__btn { position: absolute; inset: 0; display: block; cursor: pointer; }
