@@ -225,7 +225,6 @@ class HubItems
             'bungee-jumping' => ['bungee', 'canyon swing'],
             'rappelling' => ['rappelling', 'rappel', 'abseiling'],
             'indigenous-games' => ['wooden scooter', 'bamboo stilts'],
-            'sabong' => ['cockfight', 'cockpit', 'sabong'],
         ],
         'cultures' => [
             'aeta' => ['aeta', 'ayta'],

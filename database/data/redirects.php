@@ -30,4 +30,6 @@ return [
     'filipino-food-dishes-what-to-eat/kankannool' => '/filipino-food-dishes-what-to-eat',
     'filipino-food-dishes-what-to-eat/syagul' => '/filipino-food-dishes-what-to-eat',
     'philippine-tourist-activities-adventures-what-to-do/underwater-scooter' => '/philippine-tourist-activities-adventures-what-to-do/helmet-diving',
+    // Cockfighting is an animal fight and gambling, not something we list as an activity
+    'philippine-tourist-activities-adventures-what-to-do/sabong' => '/philippine-tourist-activities-adventures-what-to-do',
 ];

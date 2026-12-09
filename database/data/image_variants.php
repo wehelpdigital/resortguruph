@@ -163,8 +163,6 @@ return [
     'rg-media/activities/rock-climbing-1.jpg' => [5867, 3911, 4289603, [640, 1280]],
     'rg-media/activities/rock-climbing-2.jpg' => [1280, 960, 265886, [640]],
     'rg-media/activities/rock-climbing-bouldering.jpg' => [1280, 853, 397062, [640]],
-    'rg-media/activities/sabong-1.jpg' => [1280, 853, 372282, [640]],
-    'rg-media/activities/sabong-2.jpg' => [1280, 960, 306366, [640]],
     'rg-media/activities/sailing-paraw-sailing.jpg' => [1280, 720, 221952, [640]],
     'rg-media/activities/sandboarding-1.jpg' => [1280, 853, 338452, [640]],
     'rg-media/activities/sandboarding-2.jpg' => [1280, 896, 365503, [640]],

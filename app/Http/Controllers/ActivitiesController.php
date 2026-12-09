@@ -229,7 +229,6 @@ class ActivitiesController extends Controller
                     ['slug' => 'mambabatok-tattoos', 'name' => 'Traditional Tattoo Tourism (Mambabatok)'],
                     ['slug' => 'indigenous-games', 'name' => 'Indigenous Games (Wooden Scooters, Bamboo Stilts)'],
                     ['slug' => 'visita-iglesia', 'name' => 'Religious Pilgrimages / Visita Iglesia'],
-                    ['slug' => 'sabong', 'name' => 'Cockfight Watching (Sabong)'],
                     ['slug' => 'festival-tourism', 'name' => 'Festival Tourism', 'note' => 'Year-round fiestas, by region', 'is_festival_card' => true],
                 ],
             ],
