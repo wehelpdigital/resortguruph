@@ -82,6 +82,32 @@
     <link rel="preload" href="{{ $font }}" as="font" type="font/woff2" crossorigin>
     @endforeach
     <style>{!! \App\Support\PageAssets::fontFaceCss() !!}</style>
+    {{-- Masonry for card grids whose cards differ a lot in height ([data-rg-masonry], or rgMasonry(el) right
+         after the grid so it applies before the first paint): each card keeps its own height and stacks
+         under the shorter column, instead of being stretched to the tallest card of its row with empty space
+         at the bottom. Rows are 4px; a card spans ceil((height + gap) / 4) of them. Off on one column. --}}
+    <style>.rg-masonry-on{grid-auto-rows:4px;row-gap:0!important;align-items:start}.rg-masonry-on>*{margin-bottom:var(--rg-mgap,0px)}</style>
+    <script>
+        window.rgMasonry = function (g) {
+            if (!g || g.__rgm) return; g.__rgm = 1;
+            var gap = 0;
+            function lay() {
+                var cs = getComputedStyle(g), on = g.classList.contains('rg-masonry-on'), c;
+                if (cs.gridTemplateColumns.split(' ').filter(Boolean).length < 2) {
+                    if (on) { g.classList.remove('rg-masonry-on'); for (c of g.children) c.style.gridRowEnd = ''; }
+                    return;
+                }
+                if (!on) { gap = parseFloat(cs.rowGap) || 0; g.style.setProperty('--rg-mgap', gap + 'px'); g.classList.add('rg-masonry-on'); }
+                for (c of g.children) { var h = c.getBoundingClientRect().height; c.style.gridRowEnd = h ? 'span ' + Math.ceil((h + gap) / 4) : ''; }
+            }
+            lay();
+            if (window.ResizeObserver) {
+                var ro = new ResizeObserver(function () { cancelAnimationFrame(g.__rgf); g.__rgf = requestAnimationFrame(lay); });
+                ro.observe(g); for (var c of g.children) ro.observe(c);
+            }
+        };
+        document.addEventListener('DOMContentLoaded', function () { document.querySelectorAll('[data-rg-masonry]').forEach(rgMasonry); });
+    </script>
 
     {{-- Splide carousel (hero galleries, sliders): only on pages that have one. The page body and
          pushed scripts are rendered before this head, so their HTML can be checked here. --}}
@@ -644,6 +670,8 @@
     @endunless
     {{-- analytics and tracking (Settings > Analytics): production only, never on private or live-editor pages --}}
     {!! \App\Support\SiteTags::headScripts() !!}
+    {{-- Google AdSense Auto ads (Settings > Ads): the library on every page that may carry ads --}}
+    @if(\App\Support\Ads::autoAds()){!! \App\Support\Ads::libraryTag() !!}@endif
 </head>
 <body class="bg-white text-slate-800 antialiased min-h-screen flex flex-col">
 {!! \App\Support\SiteTags::bodyStart() !!}

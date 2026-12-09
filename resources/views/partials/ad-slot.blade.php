@@ -89,7 +89,8 @@
 @endif
 @if($adMode === 'adsense' && $adUnit)
 @pushOnce('head', 'rg-adsense-lib')
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ $adUnit['data-ad-client'] }}" crossorigin="anonymous"></script>
+{{-- with Auto ads the layout already loads the library --}}
+@unless(\App\Support\Ads::autoAds()){!! \App\Support\Ads::libraryTag() !!}@endunless
 <script>
     // fill units as they become visible (the half-page unit only shows on wide screens)
     window.rgAdsFill = function () {

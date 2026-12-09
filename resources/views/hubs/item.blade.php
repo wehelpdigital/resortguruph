@@ -127,7 +127,7 @@
                 @if(!empty($c['where']))
                     <section class="my-6" id="where">
                         <h2>{{ $cfg['where_heading'] }}</h2>
-                        <ul class="hi-where">
+                        <ul class="hi-where" data-rg-masonry>
                             @foreach($c['where'] as $w)
                                 <li class="hi-where__item">
                                     <span class="hi-where__pin">{!! $pin !!}</span>
@@ -135,6 +135,7 @@
                                 </li>
                             @endforeach
                         </ul>
+                        <script>rgMasonry(document.currentScript.previousElementSibling)</script>
                     </section>
                     @includeIf('partials.ad-slot', ['format' => 'inarticle'])
                 @endif

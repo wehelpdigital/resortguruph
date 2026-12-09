@@ -3172,7 +3172,8 @@ class BlockRenderer
         if (!empty($p['heading'])) {
             $out .= '<h2 class="text-2xl font-bold text-slate-900 mt-10 mb-4">' . $this->e($p['heading']) . '</h2>';
         }
-        $out .= '<div class="not-prose my-8 grid grid-cols-1 sm:grid-cols-2 gap-3">';
+        // data-rg-masonry: a short fact card does not stretch to its taller neighbour
+        $out .= '<div class="not-prose my-8 grid grid-cols-1 sm:grid-cols-2 gap-3" data-rg-masonry>';
         foreach ($cards as $card) {
             $c = $this->toneHex($card['color'] ?? 'blue');
             $label = $this->e($card['label'] ?? '');

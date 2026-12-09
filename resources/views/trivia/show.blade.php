@@ -104,7 +104,7 @@
                     <h2>{{ $s['heading'] }}</h2>
                     @if(!empty($s['intro']))<div class="tv-sec__intro">{!! $paras((string) $s['intro']) !!}</div>@endif
                     @php $clip = $s['style'] === 'list' && count($s['items']) > 20 ? 12 : 0; @endphp
-                    <ol class="tv-items tv-items--{{ $s['style'] }} not-prose" @if($clip) data-tv-clip @endif>
+                    <ol class="tv-items tv-items--{{ $s['style'] }} not-prose" @if($clip) data-tv-clip @endif @if($s['style'] !== 'ranked') data-rg-masonry @endif>
                         @foreach($s['items'] as $k => $it)
                             <li class="tv-item {{ $it['img'] ? 'tv-item--photo' : '' }} {{ $clip && $k >= $clip ? 'tv-item--more' : '' }}" id="{{ $it['anchor'] }}">
                                 @if($it['img'])
@@ -130,6 +130,8 @@
                             </li>
                         @endforeach
                     </ol>
+                    {{-- cards keep their own height (no empty space under a short card), before the first paint --}}
+                    @if($s['style'] !== 'ranked')<script>rgMasonry(document.currentScript.previousElementSibling)</script>@endif
                     @if($clip)
                         <button type="button" class="tv-showall" data-tv-showall>Show all {{ count($s['items']) }} {!! $arrow !!}</button>
                     @endif

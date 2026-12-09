@@ -79,6 +79,8 @@ final class SiteTags
                 $html[] = '<meta ' . $key . '="' . e($attr[$key]) . '" content="' . e($attr['content']) . '">';
             }
         }
+        // AdSense site check: the publisher id as soon as it is set, whatever the ads mode
+        if (($client = Ads::client()) !== '') $html[] = '<meta name="google-adsense-account" content="' . e($client) . '">';
         return implode("\n    ", array_unique($html));
     }
 

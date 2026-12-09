@@ -16,9 +16,12 @@ use App\Models\RgSetting;
  *   ads_mode     placeholder (default): a reserved box marked "Advertisement", no external request
  *                adsense: real units (ads_client + a slot id per format), the AdSense script loads once, async
  *                off: nothing
- *   ads_client   AdSense publisher id, "ca-pub-" + digits. adsense mode without it shows nothing.
+ *   ads_client   AdSense publisher id, "ca-pub-" + digits (or a pasted snippet holding it). adsense mode without
+ *                it shows nothing. Once set, the head carries <meta name="google-adsense-account"> (SiteTags) and
+ *                /ads.txt the Google line, in every mode, so AdSense can check the site before ads go live.
+ *   ads_auto     Auto ads: the AdSense script on every page that may carry ads (adsense mode), see autoAds().
  *   ads_slot_leaderboard, ads_slot_rectangle, ads_slot_halfpage, ads_slot_responsive: the data-ad-slot id
- *                of each display unit; a display format without its own id uses ads_slot_default.
+ *                of each display unit (or the pasted unit code); a format without its own id uses ads_slot_default.
  *   ads_slot_inarticle: an In-article unit id; without it in-article places get a responsive display unit
  *                (ads_slot_default). A format with no usable id is left out in adsense mode.
  * Never on private pages (sign in, dashboard, admin, previews), the inquiry form or in the live editor (?_lt=).
@@ -59,11 +62,28 @@ final class Ads
         return self::mode() !== 'off';
     }
 
+    /** The publisher id: "ca-pub-" + digits, also found inside a pasted AdSense snippet; "pub-..." gets its "ca-". */
     public static function client(): string
     {
         $c = trim((string) RgSetting::get('ads_client', ''));
-        if (preg_match('~^pub-\d{8,20}$~', $c)) $c = 'ca-' . $c;
-        return preg_match('~^ca-pub-\d{8,20}$~', $c) ? $c : '';
+        if (preg_match('~\bca-pub-\d{8,20}\b~', $c, $m)) return $m[0];
+        return preg_match('~^pub-\d{8,20}$~', $c) ? 'ca-' . $c : '';
+    }
+
+    /**
+     * Auto ads (ads_auto): in adsense mode the AdSense script goes on every page that may carry ads, so the
+     * Auto ads switched on in the AdSense account can place units by themselves. The layout prints it.
+     */
+    public static function autoAds(): bool
+    {
+        return self::mode() === 'adsense' && (bool) RgSetting::get('ads_auto', false);
+    }
+
+    /** The AdSense library tag (once per page: the layout with Auto ads, else the first unit). */
+    public static function libraryTag(): string
+    {
+        $c = self::client();
+        return $c === '' ? '' : '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' . e($c) . '" crossorigin="anonymous"></script>';
     }
 
     /** The AdSense attributes of a unit, or null when adsense mode has no slot id for it. */
@@ -210,6 +230,8 @@ final class Ads
     private static function slotSetting(string $key): string
     {
         $id = trim((string) RgSetting::get($key, ''));
+        // a pasted ad unit code: keep its data-ad-slot number
+        if (preg_match('~data-ad-slot\s*=\s*["\']?(\d{6,20})~i', $id, $m)) $id = $m[1];
         return preg_match('~^\d{6,20}$~', $id) ? $id : '';
     }
 
