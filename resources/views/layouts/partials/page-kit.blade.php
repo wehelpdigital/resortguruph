@@ -233,8 +233,16 @@
     .rg-foods__intro { color: #5b6b80 !important; max-width: 44rem; }
     .rg-food { display: flex; flex-direction: column; border-radius: 1.25rem; border: 1px solid #e3e9f0; background: #fff; overflow: hidden; transition: box-shadow .25s ease, transform .25s ease; }
     .rg-food:hover { box-shadow: 0 18px 36px -22px rgba(11, 27, 43, .35); transform: translateY(-2px); }
-    .rg-food__img { display: block; aspect-ratio: 16 / 10; overflow: hidden; background: #eef2f6; }
-    .rg-food__img img { width: 100%; height: 100%; object-fit: cover; }
+    /* a card with less text beside a longer one grows its photo, so no card in the row ends in an empty band */
+    .rg-food__img { position: relative; display: block; aspect-ratio: 16 / 10; flex: 1 0 auto; overflow: hidden; background: #eef2f6; }
+    .rg-food__img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .rg-rel-card > :first-child { flex: 1 0 auto; }
+    .rg-rel-card > :last-child { flex: 0 0 auto; }
+    /* the same for any photo card marked rg-card-fill (photo span first, text after) */
+    .rg-card-fill { display: flex !important; flex-direction: column; }
+    .rg-card-fill > :first-child { position: relative; flex: 1 0 auto; }
+    .rg-card-fill > :first-child > img { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .rg-card-fill > :last-child { flex: 0 0 auto; }
     .rg-food__body { padding: 1.1rem 1.2rem 1.25rem; }
     .rg-food--text { background: linear-gradient(160deg, #fff 0%, #fdf8f1 100%); }
     .rg-food__num { display: inline-block; font-family: "Plus Jakarta Sans", Inter, sans-serif; font-weight: 800; font-size: 1.6rem; line-height: 1; color: #ef5b3a; letter-spacing: -0.03em; margin-bottom: .55rem; }

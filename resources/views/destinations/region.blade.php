@@ -259,7 +259,7 @@
         @php $fzCount = min(4, count($data['fiestas'])); @endphp
         <div class="grid gap-3 sm:gap-5 {{ $fzCount === 1 ? 'max-w-3xl' : ($fzCount === 2 ? 'sm:grid-cols-2 max-w-4xl' : 'grid-cols-2 lg:grid-cols-4') }}">
             @foreach(array_slice($data['fiestas'], 0, 4) as $fz)
-                <a href="{{ $fz['url'] }}" class="group rounded-[1.25rem] overflow-hidden bg-white/5 border border-white/10 hover:bg-white/10 transition {{ $fzCount === 1 ? 'grid sm:grid-cols-2' : 'block' }}">
+                <a href="{{ $fz['url'] }}" class="group rounded-[1.25rem] overflow-hidden bg-white/5 border border-white/10 hover:bg-white/10 transition {{ $fzCount === 1 ? 'grid sm:grid-cols-2' : 'block rg-card-fill' }}">
                     <span class="block {{ $fzCount === 1 ? 'aspect-[4/3] sm:aspect-auto sm:h-full' : 'aspect-[4/3]' }} overflow-hidden"><img{!! \App\Support\Img::attrs($fz['image'], ['sizes' => $fzCount === 1 ? 'half' : 'quarter']) !!} alt="{{ $fz['place'] ? $fz['name'] . ', ' . $fz['place'] : $fz['name'] }}" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></span>
                     <span class="block {{ $fzCount === 1 ? 'p-6 sm:p-8 self-center' : 'p-4' }}">
                         <span class="block text-[.7rem] font-bold uppercase tracking-wider text-sun-300">{{ \Illuminate\Support\Str::limit($fz['when'], 40) }}</span>

@@ -218,7 +218,7 @@
         </div>
         <div class="rg-swipe grid sm:grid-cols-2 {{ count($data['fiestas']['items']) >= 4 ? 'lg:grid-cols-4' : 'lg:grid-cols-3' }} gap-5">
             @foreach($data['fiestas']['items'] as $f)
-                <a href="{{ $f['url'] }}" class="sx-fiesta group">
+                <a href="{{ $f['url'] }}" class="sx-fiesta rg-card-fill group">
                     <span class="sx-fiesta__img"><img{!! \App\Support\Img::attrs($f['image'], ['sizes' => '(min-width: 1024px) 300px, (min-width: 640px) 50vw, 85vw']) !!} alt="{{ $f['place'] ? $f['name'] . ', ' . $f['place'] : $f['name'] }}"></span>
                     <span class="block p-4">
                         <span class="block text-xs font-bold uppercase tracking-wider text-sun-300 line-clamp-1">{{ $f['when'] }}</span>

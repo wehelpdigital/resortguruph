@@ -64,7 +64,7 @@
         </div>
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
             @foreach($more as $f)
-                <a href="{{ route('fiestas.show', $f->slug) }}" class="group block rounded-[1.25rem] overflow-hidden bg-white/5 border border-white/10 hover:bg-white/10 transition">
+                <a href="{{ route('fiestas.show', $f->slug) }}" class="group block rg-card-fill rounded-[1.25rem] overflow-hidden bg-white/5 border border-white/10 hover:bg-white/10 transition">
                     <span class="block aspect-[4/3] overflow-hidden"><img{!! \App\Support\Img::attrs($f->coverUrl(), ['sizes' => 'quarter']) !!} alt="{{ preg_replace('/\s*\(.*\)$/', '', $f->name) }}{{ ($f->city_or_town ?: $f->province) ? ', ' . ($f->city_or_town ?: $f->province) : '' }}" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"></span>
                     <span class="block p-4">
                         <span class="block text-[.7rem] font-bold uppercase tracking-wider text-sun-300">{{ $f->monthLabel() }}</span>

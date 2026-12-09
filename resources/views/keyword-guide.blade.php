@@ -810,6 +810,15 @@
         .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(even):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) { grid-column: auto; display: flex; }
         .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(even):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) .gh-spot__img { aspect-ratio: 16 / 10; min-height: 0; }
         .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(even):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) .gh-spot__body { padding: 1.25rem 1.35rem 1.35rem; justify-content: flex-start; }
+        /* a last row of one photo card and the text card: the photo card takes the two wide cells (photo beside its
+           text) and the text card the narrow one, where its text runs long enough to match the height; the other way
+           round the wide text card was half empty */
+        .gx-todo__spots .gh-spots__grid > .gh-spot--text:last-child:nth-child(3n):not(.gh-spot--lead) { grid-column: auto; }
+        .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(3n+2):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) { grid-column: span 2; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+        .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(3n+2):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) .gh-spot__img { aspect-ratio: auto; min-height: 16rem; }
+        .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(3n+2):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) .gh-spot__body { justify-content: center; padding: 1.75rem 2rem; }
+        .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(3n+2):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) .gh-spot__body > .gh-p--clamp { -webkit-line-clamp: 8; }
+        .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(3n+2):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) .gh-spot__body .gh-links { margin-top: .35rem; }
     }
 
     .gx-glance { columns: 1; column-gap: 1rem; }
@@ -822,7 +831,7 @@
     @media (min-width: 1024px) { .gx-spots { grid-template-columns: repeat(3, minmax(0, 1fr)); } .gx-spot--big { grid-column: span 2; grid-row: span 2; } }
     .gx-spot { display: flex; flex-direction: column; border-radius: 1.4rem; overflow: hidden; background: #fff; border: 1px solid #e3e9f0; transition: box-shadow .3s ease, transform .3s ease; }
     a.gx-spot:hover { box-shadow: 0 24px 48px -28px rgba(11, 27, 43, .45); transform: translateY(-3px); }
-    .gx-spot__img { position: relative; display: block; aspect-ratio: 16 / 10; overflow: hidden; background: linear-gradient(135deg, #e0f0fa, #fdf3e3); }
+    .gx-spot__img { position: relative; display: block; aspect-ratio: 16 / 10; flex: 1 0 auto; overflow: hidden; background: linear-gradient(135deg, #e0f0fa, #fdf3e3); } /* a card with a shorter text grows its photo, not an empty band */
     .gx-spot--big .gx-spot__img { flex: 1; aspect-ratio: auto; min-height: 16rem; }
     .gx-spot__img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .9s cubic-bezier(.22, 1, .36, 1); }
     .gx-spot:hover .gx-spot__img img { transform: scale(1.05); }

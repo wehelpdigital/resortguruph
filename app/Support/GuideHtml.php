@@ -531,7 +531,11 @@ class GuideHtml
             if (self::SHOW_SEEDED_SPOT_RATINGS && $c['score'] !== '') {
                 $out .= '<p class="gh-rating">' . self::stars((float) $c['score']) . '<strong>' . self::e($c['score']) . '</strong>' . ($c['count'] !== '' ? '<span>' . self::e($c['count']) . '</span>' : '') . '</p>';
             }
-            if ($c['paras']) {
+            if ($c['paras'] && $c['src'] === '') {
+                // a text card has no photo to make room for: all of its text shows, so it fills the height
+                // of the photo card beside it instead of leaving an empty band under a "Read more"
+                foreach ($c['paras'] as $p) $out .= '<p class="gh-p">' . $p . '</p>';
+            } elseif ($c['paras']) {
                 $out .= '<p class="gh-p gh-p--clamp">' . $c['paras'][0] . '</p>';
                 if (count($c['paras']) > 1) {
                     $out .= '<details class="gh-more"><summary><span>Read more</span></summary>';

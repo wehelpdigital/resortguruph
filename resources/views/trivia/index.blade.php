@@ -67,11 +67,12 @@
 @if($facts)
 <div class="pk-wrap py-8">
     <h2 class="pk-h2">Quick facts</h2>
-    <ul class="tv-facts">
+    <ul class="tv-facts" data-rg-masonry>
         @foreach($facts as $f)
             <li class="tv-fact">{{ $f['text'] }}<br><a href="{{ $f['url'] }}">From {{ $f['label'] }} &rarr;</a></li>
         @endforeach
     </ul>
+    <script>rgMasonry(document.currentScript.previousElementSibling)</script>
 </div>
 @endif
 
