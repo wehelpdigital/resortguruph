@@ -55,6 +55,8 @@
     <meta name="twitter:title" content="{!! $headTitle !!}">
     <meta name="twitter:description" content="{!! $headDesc !!}">
     <meta name="twitter:image" content="{!! $headImage !!}">
+    {{-- search-engine verification (btc-check: Resort Guru > Settings > Search verification) --}}
+    {!! \App\Support\SiteTags::verificationTags() !!}
 
     <link rel="icon" type="image/svg+xml" href="{{ asset('images/brand/favicon.svg') }}">
     <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('images/brand/favicon-32.png') }}">
@@ -640,8 +642,11 @@
     <link rel="stylesheet" href="{{ \App\Support\TailwindCss::stylesheetUrl() }}">
     {!! \App\Support\TailwindCss::MARKER !!}
     @endunless
+    {{-- analytics and tracking (Settings > Analytics): production only, never on private or live-editor pages --}}
+    {!! \App\Support\SiteTags::headScripts() !!}
 </head>
 <body class="bg-white text-slate-800 antialiased min-h-screen flex flex-col">
+{!! \App\Support\SiteTags::bodyStart() !!}
 
 <div id="rgTopBar"></div>
 
@@ -776,5 +781,6 @@
     });
 })();
 </script>
+{!! \App\Support\SiteTags::bodyEnd() !!}
 </body>
 </html>

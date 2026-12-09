@@ -2,7 +2,7 @@
 
 @php $siteName = \App\Models\RgSetting::get('site_name', 'Tourist Guide Ph'); @endphp
 
-@section('title') Sitemap — {{ $siteName }} @endsection
+@section('title') Sitemap: Every Page on {{ $siteName }} @endsection
 @section('meta_description') Browse every page on {{ $siteName }} in one place: destinations by region, resorts, food finds, fiestas, blog articles, and more. @endsection
 @section('canonical') {{ url('/sitemap') }} @endsection
 

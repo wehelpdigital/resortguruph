@@ -1,6 +1,6 @@
 @extends('layouts.public')
 
-@section('title', 'Philippine Fiestas and Festivals Guide: Year-Round Calendar by Region | Tourist Guide Ph')
+@section('title', 'Philippine Fiestas and Festivals Guide: Calendar by Region')
 @section('meta_description')The complete guide to Philippine fiestas and festivals. Sinulog, MassKara, Panagbenga, Kadayawan, Ati-Atihan, Pahiyas, and {{ $totalCount }} more, organized by region and month.@endsection
 @section('canonical'){{ route('fiestas.index') }}@endsection
 

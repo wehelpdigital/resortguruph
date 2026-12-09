@@ -67,6 +67,12 @@ Route::get('/search-suggest', [\App\Http\Controllers\SearchController::class, 's
 Route::get('/sitemap.xml', [SitemapController::class, 'index'])->name('sitemap');
 Route::get('/sitemap', [SitemapController::class, 'page'])->name('sitemap.page');
 Route::get('/robots.txt', [SitemapController::class, 'robots'])->name('robots');
+// ads.txt and search-engine verification files (google123.html, BingSiteAuth.xml, an IndexNow key),
+// set in the btc-check admin (Resort Guru > Settings); 404 while not configured. Single-segment
+// file names only, so the keyword catch-all at the end never sees them.
+Route::get('/ads.txt', [\App\Http\Controllers\SiteFilesController::class, 'adsTxt'])->name('ads.txt');
+Route::get('/{file}', [\App\Http\Controllers\SiteFilesController::class, 'verificationFile'])
+    ->where('file', '[A-Za-z0-9][A-Za-z0-9_.-]{0,120}\.(?:html|txt|xml)')->name('site.file');
 
 // About the logo (static, custom layout)
 Route::get('/about-the-logo', fn () => view(

@@ -30,6 +30,8 @@ return Application::configure(basePath: dirname(__DIR__))
         // so trust the proxy headers or every url()/asset()/redirect is
         // generated as http:// (mixed-content images, insecure form posts).
         $middleware->trustProxies(at: '*');
+        // one URL per page: the canonical host (RG_CANONICAL_HOST), no trailing slash, no /index.php
+        $middleware->append(\App\Http\Middleware\CanonicalUrl::class);
         // merged pages and posts 301 to their replacement before routing (database/data/redirects.php)
         $middleware->append(\App\Http\Middleware\ContentRedirects::class);
         // Rewrite absolute dev-host links (http://resortguruph.test/...)

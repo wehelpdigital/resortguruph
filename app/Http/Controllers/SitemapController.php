@@ -13,49 +13,61 @@ class SitemapController extends Controller
 {
     public function index()
     {
-        $xml = Cache::remember('rg.sitemap.v11', 3600, function () {
+        $xml = Cache::remember('rg.sitemap.v12.' . request()->getHost(), 3600, function () {
             $guideImages = $this->guideImages();
             $photo = fn ($path) => ($path = trim((string) $path)) !== '' && \App\Support\GuideHtml::usable($p = preg_match('~^(https?:)?//|^/~', $path) ? $path : '/storage/' . ltrim($path, '/')) ? [\App\Support\Img::absolute($p)] : [];
+            // lastmod only where the date is real: the newest edit of what a listing page shows, a static
+            // page's own edit date; none for pages built from code (a date that changes on every
+            // rebuild makes search engines ignore lastmod for the whole site)
+            $newest = function ($query) {
+                $v = $query->max('updated_at');
+                return $v ? \Illuminate\Support\Carbon::parse($v)->toAtomString() : null;
+            };
+            $pagesAt = $newest(RgSeoPage::where('is_published', true));
+            $postsAt = $newest(RgBlogPost::where('status', 'published'));
+            $fiestasAt = $newest(RgFiesta::where('is_published', true));
+            $siteAt = collect([$pagesAt, $postsAt, $fiestasAt])->filter()->map(fn ($d) => \Illuminate\Support\Carbon::parse($d))->max()?->toAtomString();
+            $staticAt = fn (string $slug) => $newest(\App\Models\RgStaticPage::where('slug', $slug)->where('is_published', true));
             $urls = [
-                ['loc' => route('home'), 'lastmod' => now()->toAtomString(), 'priority' => '1.0'],
-                ['loc' => route('destinations.index'), 'lastmod' => now()->toAtomString(), 'priority' => '0.9'],
-                ['loc' => route('activities.index'), 'lastmod' => now()->toAtomString(), 'priority' => '0.9'],
-                ['loc' => route('foods.index'), 'lastmod' => now()->toAtomString(), 'priority' => '0.9'],
-                ['loc' => route('buys.index'), 'lastmod' => now()->toAtomString(), 'priority' => '0.9'],
-                ['loc' => route('cultures.index'), 'lastmod' => now()->toAtomString(), 'priority' => '0.9'],
-                ['loc' => route('fiestas.index'), 'lastmod' => now()->toAtomString(), 'priority' => '0.85'],
-                ['loc' => route('blog.index'), 'lastmod' => now()->toAtomString(), 'priority' => '0.6'],
-                ['loc' => route('travel.index'), 'lastmod' => now()->toAtomString(), 'priority' => '0.7'],
-                ['loc' => route('about'), 'lastmod' => now()->toAtomString(), 'priority' => '0.4'],
-                ['loc' => route('contact'), 'lastmod' => now()->toAtomString(), 'priority' => '0.4'],
-                ['loc' => route('terms'), 'lastmod' => now()->toAtomString(), 'priority' => '0.2'],
-                ['loc' => route('privacy'), 'lastmod' => now()->toAtomString(), 'priority' => '0.2'],
+                ['loc' => route('home'), 'lastmod' => $siteAt, 'priority' => '1.0'],
+                ['loc' => route('destinations.index'), 'lastmod' => $pagesAt, 'priority' => '0.9'],
+                ['loc' => route('activities.index'), 'lastmod' => null, 'priority' => '0.9'],
+                ['loc' => route('foods.index'), 'lastmod' => null, 'priority' => '0.9'],
+                ['loc' => route('buys.index'), 'lastmod' => null, 'priority' => '0.9'],
+                ['loc' => route('cultures.index'), 'lastmod' => null, 'priority' => '0.9'],
+                ['loc' => route('fiestas.index'), 'lastmod' => $fiestasAt, 'priority' => '0.85'],
+                ['loc' => route('blog.index'), 'lastmod' => $postsAt, 'priority' => '0.6'],
+                ['loc' => route('travel.index'), 'lastmod' => null, 'priority' => '0.7'],
+                ['loc' => route('about'), 'lastmod' => $staticAt('about'), 'priority' => '0.4'],
+                ['loc' => route('contact'), 'lastmod' => $staticAt('contact'), 'priority' => '0.4'],
+                ['loc' => route('terms'), 'lastmod' => $staticAt('terms'), 'priority' => '0.2'],
+                ['loc' => route('privacy'), 'lastmod' => $staticAt('privacy'), 'priority' => '0.2'],
             ];
 
             // Travel essentials guides
             foreach (array_keys((require database_path('data/travel_essentials.php'))['guides']) as $slug) {
-                $urls[] = ['loc' => route('travel.show', $slug), 'lastmod' => now()->toAtomString(), 'priority' => '0.7'];
+                $urls[] = ['loc' => route('travel.show', $slug), 'lastmod' => null, 'priority' => '0.7'];
             }
 
             // Philippines trivia: the hub and its lists (database/data/trivia)
             if (\App\Services\Trivia::pages()) {
                 $tm = \App\Services\Trivia::modified();
-                $urls[] = ['loc' => route('trivia.index'), 'lastmod' => $tm ? date(DATE_ATOM, $tm) : now()->toAtomString(), 'priority' => '0.8'];
+                $urls[] = ['loc' => route('trivia.index'), 'lastmod' => $tm ? date(DATE_ATOM, $tm) : null, 'priority' => '0.8'];
                 foreach (\App\Services\Trivia::pages() as $tp) {
-                    $urls[] = ['loc' => route('trivia.show', $tp['slug']), 'lastmod' => !empty($tp['modified']) ? date(DATE_ATOM, $tp['modified']) : now()->toAtomString(), 'priority' => '0.75'];
+                    $urls[] = ['loc' => route('trivia.show', $tp['slug']), 'lastmod' => !empty($tp['modified']) ? date(DATE_ATOM, $tp['modified']) : null, 'priority' => '0.75'];
                 }
             }
 
             // the interactive map (database/data/ph_map.json + database/data/map)
             $mf = \App\Services\MapExplorer::dir() . '/index.json';
-            $urls[] = ['loc' => route('map.index'), 'lastmod' => is_file($mf) ? date(DATE_ATOM, filemtime($mf)) : now()->toAtomString(), 'priority' => '0.8'];
+            $urls[] = ['loc' => route('map.index'), 'lastmod' => is_file($mf) ? date(DATE_ATOM, filemtime($mf)) : null, 'priority' => '0.8'];
 
             // Hub item pages with a written guide (database/data/hub_items); the others are noindex
             foreach (\App\Services\HubItems::writtenPages() as $hp) {
                 // only photos with a known licence go into the image sitemap
                 $found = \App\Services\HubItems::find($hp['hub'], $hp['slug']);
                 $licensed = $found ? array_values(array_filter(\App\Services\HubItems::photos($hp['hub'], $found['item']), fn ($ph) => $ph['licensed'])) : [];
-                $urls[] = ['loc' => url($hp['url']), 'lastmod' => $hp['modified'] ? date(DATE_ATOM, $hp['modified']) : now()->toAtomString(), 'priority' => '0.7',
+                $urls[] = ['loc' => url($hp['url']), 'lastmod' => $hp['modified'] ? date(DATE_ATOM, $hp['modified']) : null, 'priority' => '0.7',
                     'images' => array_map(fn ($ph) => \App\Support\Img::absolute($ph['src']), array_slice($licensed, 0, 3))];
             }
 
@@ -63,7 +75,7 @@ class SitemapController extends Controller
             RgFiesta::where('is_published', true)->orderBy('id')->each(function ($f) use (&$urls, $photo) {
                 $urls[] = [
                     'loc' => route('fiestas.show', $f->slug),
-                    'lastmod' => optional($f->updated_at)->toAtomString() ?? now()->toAtomString(),
+                    'lastmod' => optional($f->updated_at)->toAtomString(),
                     'priority' => '0.65',
                     'images' => $photo($f->cover_image_path),
                 ];
@@ -81,7 +93,7 @@ class SitemapController extends Controller
                 if (!isset($clusterMeta[$slug])) continue;
                 $urls[] = [
                     'loc' => route('destinations.cluster', $slug),
-                    'lastmod' => now()->toAtomString(),
+                    'lastmod' => $pagesAt,
                     'priority' => '0.85',
                 ];
             }
@@ -95,7 +107,7 @@ class SitemapController extends Controller
                 ->each(function ($page) use (&$urls, $guideImages) {
                     $urls[] = [
                         'loc' => url($page->slug),
-                        'lastmod' => optional($page->updated_at)->toAtomString() ?? now()->toAtomString(),
+                        'lastmod' => optional($page->updated_at)->toAtomString(),
                         'priority' => $page->is_primary ? '0.9' : '0.7',
                         'images' => $guideImages[$page->id] ?? [],
                     ];
@@ -105,7 +117,7 @@ class SitemapController extends Controller
             RgResort::where('status', 'published')->real()->orderBy('id')->each(function ($r) use (&$urls) {
                 $urls[] = [
                     'loc' => route('resort.show', $r->slug),
-                    'lastmod' => optional($r->updated_at)->toAtomString() ?? now()->toAtomString(),
+                    'lastmod' => optional($r->updated_at)->toAtomString(),
                     'priority' => '0.7',
                 ];
             });
@@ -114,7 +126,7 @@ class SitemapController extends Controller
             RgBlogPost::where('status', 'published')->orderBy('id')->each(function ($p) use (&$urls, $photo) {
                 $urls[] = [
                     'loc' => route('blog.show', $p->slug),
-                    'lastmod' => optional($p->updated_at)->toAtomString() ?? now()->toAtomString(),
+                    'lastmod' => optional($p->updated_at)->toAtomString(),
                     'priority' => '0.5',
                     'images' => $photo($p->cover_path),
                 ];
@@ -127,7 +139,7 @@ class SitemapController extends Controller
                 if (\App\Support\Redirects::isRedirected($u['loc'])) continue;
                 $xml .= "  <url>\n";
                 $xml .= "    <loc>" . htmlspecialchars($u['loc']) . "</loc>\n";
-                $xml .= "    <lastmod>" . $u['lastmod'] . "</lastmod>\n";
+                if (!empty($u['lastmod'])) $xml .= "    <lastmod>" . $u['lastmod'] . "</lastmod>\n";
                 $xml .= "    <priority>" . $u['priority'] . "</priority>\n";
                 foreach ($u['images'] ?? [] as $img) {
                     $xml .= "    <image:image><image:loc>" . htmlspecialchars($img, ENT_XML1 | ENT_QUOTES, 'UTF-8') . "</image:loc></image:image>\n";
@@ -296,6 +308,8 @@ class SitemapController extends Controller
         // sign in, sign up, member and admin areas are never crawled; while the account features are
         // hidden (launch phase 1) neither are the trip planner and partner sign-up pages
         $paths = \App\Support\Phase::accountsOpen() ? \App\Support\Phase::PRIVATE_PATHS : array_merge(\App\Support\Phase::PRIVATE_PATHS, \App\Support\Phase::ACCOUNT_PAGES);
+        // the header search's JSON endpoint is not a page
+        $paths[] = 'search-suggest';
         $rules = collect($paths)->map(fn ($p) => '/' . rtrim(str_replace('*', '', $p), '/') . (str_ends_with($p, '/*') ? '/' : ''))->unique();
         // "/dashboard" already covers "/dashboard/"
         $disallow = $rules->reject(fn ($p) => str_ends_with($p, '/') && $rules->contains(rtrim($p, '/')))
