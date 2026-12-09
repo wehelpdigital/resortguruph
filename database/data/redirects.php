@@ -24,4 +24,10 @@ return [
     'blog/anda-bohol-calm-side-three-hour-drive' => '/blog/anda-bohol-quinale-beach-slow-eastern-side',
     'blog/mt-batulao-nasugbu-day-hike-first-climbs' => '/blog/mt-batulao-day-hike-new-trail-first-timers',
     'blog/silay-heritage-houses-slow-walk-negros' => '/blog/silay-heritage-houses-negros-sugar-walk',
+
+    // Hub items removed after research: not confirmed as named, or the same as another item
+    'filipino-food-dishes-what-to-eat/paksiyo-baboy-bisaya' => '/filipino-food-dishes-what-to-eat/humba',
+    'filipino-food-dishes-what-to-eat/kankannool' => '/filipino-food-dishes-what-to-eat',
+    'filipino-food-dishes-what-to-eat/syagul' => '/filipino-food-dishes-what-to-eat',
+    'philippine-tourist-activities-adventures-what-to-do/underwater-scooter' => '/philippine-tourist-activities-adventures-what-to-do/helmet-diving',
 ];

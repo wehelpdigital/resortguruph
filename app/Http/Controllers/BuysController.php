@@ -73,7 +73,7 @@ class BuysController extends Controller
                     ['slug' => 'dagmay', 'name' => 'Dagmay', 'where' => 'Davao Oriental', 'note' => 'Mandaya abaca cloth, tan patterns on dark brown or black, sold as bolts and finished bags.'],
                     ['slug' => 'mabal-tabih', 'name' => 'Mabal Tabih', 'where' => 'South Cotabato and Sarangani', 'note' => 'Blaan ikat-dyed abaca weave, made for skirts and sold as panels and bolts to visitors.'],
                     ['slug' => 'pis-syabit', 'name' => 'Pis Syabit', 'where' => 'Sulu', 'note' => 'Tausug handwoven head cloth with intricate geometric patterns. Originally a turban, now framed as wall art.'],
-                    ['slug' => 'basey-tikog-mats', 'name' => 'Basey Tikog Mats', 'where' => 'Basey, Samar', 'note' => 'Banig mats woven from tikog reed and embroidered with bright florals. Bring home rolled, lasts a generation.'],
+                    ['slug' => 'basey-tikog-mats', 'name' => 'Basey Tikog Mats', 'where' => 'Basey, Samar', 'note' => 'Banig woven from tikog grass by women weavers of Basey, Samar, dyed and patterned by hand. Sold rolled.'],
                 ],
             ],
             [
@@ -106,7 +106,7 @@ class BuysController extends Controller
                     ['slug' => 'binagol-leyte', 'name' => 'Binagol', 'where' => 'Dagami, Leyte', 'note' => 'Sweet taro pudding cooked and served inside a halved coconut shell. Eaten with a spoon over coffee.'],
                     ['slug' => 'moron-leyte', 'name' => 'Moron', 'where' => 'Tacloban, Leyte', 'note' => 'Chocolate and milk-flavored sticky-rice cake, twisted and wrapped in banana leaf. Tacloban pasalubong.'],
                     ['slug' => 'camiguin-pastel', 'name' => 'Camiguin Pastel', 'where' => 'Mambajao, Camiguin', 'note' => 'Soft buns filled with sweet custard or yema. Vjandep at the Mambajao branch is the original.'],
-                    ['slug' => 'tuguegarao-chicharabao', 'name' => 'Tuguegarao Chicharabao', 'where' => 'Tuguegarao, Cagayan', 'note' => 'Crispy puffed carabao hide cracker. Drier than pork chicharon, lighter than rice crackers.'],
+                    ['slug' => 'tuguegarao-chicharabao', 'name' => 'Tuguegarao Chicharabao', 'where' => 'Tuguegarao, Cagayan', 'note' => 'Carabao hide chicharon from Tuguegarao, Cagayan, slow-boiled, fried and sold in sealed flavored packs.'],
                     ['slug' => 'carcar-chicharon', 'name' => 'Carcar Chicharon', 'where' => 'Carcar, Cebu', 'note' => 'Pork crackling, plain or the kubal kind with meat still on. Sold fresh around the Carcar rotunda and public market.'],
                     ['slug' => 'bacolod-barquillos', 'name' => 'Bacolod Barquillos', 'where' => 'Bacolod, Negros Occidental', 'note' => 'Thin, crunchy rolled wafer tubes for coffee or ice cream, a Visayan pasalubong with Spanish roots.'],
                     // added with the item pages (their content is in database/data/hub_items/buys.json)

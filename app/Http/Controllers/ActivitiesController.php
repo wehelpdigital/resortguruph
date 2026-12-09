@@ -122,7 +122,6 @@ class ActivitiesController extends Controller
                     ['slug' => 'deep-sea-fishing', 'name' => 'Deep Sea Fishing / Game Fishing'],
                     ['slug' => 'helmet-diving', 'name' => 'Helmet Diving / Sea Walking'],
                     ['slug' => 'e-foiling', 'name' => 'E-foiling / Hydrofoiling'],
-                    ['slug' => 'underwater-scooter', 'name' => 'Underwater Scooter'],
                     ['slug' => 'mermaid-swimming', 'name' => 'Mermaid Swimming Lessons'],
                 ],
             ],
