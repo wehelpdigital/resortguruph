@@ -726,7 +726,7 @@
     .gx-sec:not([class*="bg-"]):not(.gx-stay--top) + .gx-sec:not([class*="bg-"]) { border-top: 1px solid #eef2f6; }
 
     /* the summary alone in the row (no score card beside it): its points in two columns */
-    @media (min-width: 1024px) { .gx-short--wide { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 3rem; } }
+    @media (min-width: 1024px) { ul.gx-short--wide { display: block; columns: 2; column-gap: 3rem; } ul.gx-short--wide > li { break-inside: avoid; margin-bottom: .8rem; } } /* columns, not grid rows: a long point does not leave a gap beside a short one */
     .gx-nav .pk-jump__row { justify-content: flex-start; }
     @media (min-width: 1024px) { .gx-nav .pk-jump__row { justify-content: center; } }
 
@@ -803,21 +803,18 @@
         .gx-todo__spots .gh-spots__grid > .gh-spot:last-child:nth-child(3n):not(.gh-spot--lead) { grid-column: span 2; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
         .gx-todo__spots .gh-spots__grid > .gh-spot:last-child:is(:nth-child(3n+2), :nth-child(3n)):not(.gh-spot--lead) .gh-spot__img { aspect-ratio: auto; min-height: 16rem; }
         .gx-todo__spots .gh-spots__grid > .gh-spot:last-child:is(:nth-child(3n+2), :nth-child(3n)):not(.gh-spot--lead) .gh-spot__body { justify-content: center; padding: 1.75rem 2rem; }
-        /* a text-only card (the hero's place) closing the list takes a cell like the others, so the last-row rules
-           above size it; the 2-column page-kit rules (text card on its own row, the photo card before it widened)
-           are undone here, they left a lone text card beside two empty cells */
-        .gx-todo__spots .gh-spots__grid > .gh-spot--text { grid-column: auto; }
+        /* the text-only card (the hero's place) shows all of its text. When it completes a row of three it keeps its
+           cell (the photo cards beside it grow their photos if it runs taller); otherwise it closes the list on a full
+           row of its own at its natural height, and a single photo card left before it takes a full row too */
+        .gx-todo__spots .gh-spots__grid > .gh-spot.gh-spot--text:last-child:not(.gh-spot--lead) { grid-column: 1 / -1; }
+        .gx-todo__spots .gh-spots__grid > .gh-spot.gh-spot--text:last-child:nth-child(3n+1):not(.gh-spot--lead) { grid-column: auto; }
+        .gx-todo__spots .gh-spots__grid > .gh-spot--text .gh-p { max-width: 62rem; }
         .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(even):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) { grid-column: auto; display: flex; }
         .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(even):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) .gh-spot__img { aspect-ratio: 16 / 10; min-height: 0; }
         .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(even):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) .gh-spot__body { padding: 1.25rem 1.35rem 1.35rem; justify-content: flex-start; }
-        /* a last row of one photo card and the text card: the photo card takes the two wide cells (photo beside its
-           text) and the text card the narrow one, where its text runs long enough to match the height; the other way
-           round the wide text card was half empty */
-        .gx-todo__spots .gh-spots__grid > .gh-spot--text:last-child:nth-child(3n):not(.gh-spot--lead) { grid-column: auto; }
-        .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(3n+2):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) { grid-column: span 2; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+        .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(3n+2):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
         .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(3n+2):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) .gh-spot__img { aspect-ratio: auto; min-height: 16rem; }
         .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(3n+2):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) .gh-spot__body { justify-content: center; padding: 1.75rem 2rem; }
-        .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(3n+2):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) .gh-spot__body > .gh-p--clamp { -webkit-line-clamp: 8; }
         .gx-todo__spots .gh-spots__grid > .gh-spot:nth-child(3n+2):not(.gh-spot--lead):has(+ .gh-spot--text:last-child) .gh-spot__body .gh-links { margin-top: .35rem; }
     }
 
