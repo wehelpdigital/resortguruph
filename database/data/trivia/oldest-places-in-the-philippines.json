@@ -65,7 +65,8 @@
                     "source": [
                         3,
                         2
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/santo-nino-de-cebu.jpg"
                 },
                 {
                     "name": "Magellan's Cross",
@@ -87,7 +88,8 @@
                     "detail": "Fr. Pedro de Valderrama said Mass on Easter Sunday, 31 March 1521, and the National Historical Commission of the Philippines confirmed Limasawa as the site in Resolution No. 2, adopted on 15 July 2020. Butuan had long been named instead, with a monument raised in 1872 near the mouth of the Agusan River. A panel led by historian Resil Mojares found the pro-Butuan evidence not convincing enough to reverse the earlier rulings, which panels in 1995 and 2008 had also made in favour of Limasawa.",
                     "source": [
                         5
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/limasawa.jpg"
                 },
                 {
                     "name": "Sheik Karimul Makhdum Mosque, the oldest mosque",
@@ -129,7 +131,8 @@
                     "detail": "An obelisk placed in Barangay Pari-an in 1961 by the National Historical Institute calls Colon the oldest thoroughfare in the city and says the Spanish built it in 1565 as Calle de Parian. Historians Jose Eleazar Bersales and Resil Mojares dispute this: no record shows the Spanish built it in those early years, the oldest map of the city (1699) places the area outside the Spanish town, and the earliest map that shows the street dates from 1873. Bersales traces the title to postcards sold around 1910 that called it the oldest street in Cebu, a label later stretched to the oldest in the Philippines.",
                     "source": [
                         10
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/colon-street.jpg"
                 },
                 {
                     "name": "Calle Magallanes, the historians' candidate",
@@ -139,7 +142,8 @@
                     "detail": "Bersales argues that the oldest street in the city is Calle Magallanes. His case rests on the 1699 map, the oldest known map of Cebu City, which shows Legazpi's town laid out in a grid around the plaza, today's Plaza Sugbu. Cebu Daily News set out both sides of the debate in February 2025.",
                     "source": [
                         10
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/calle-magallanes.jpg"
                 },
                 {
                     "name": "Fort San Pedro",
@@ -161,7 +165,8 @@
                     "detail": "The Spanish established Binondo in 1594 as a settlement for Chinese immigrants, and the Philippine Star describes it as considered the oldest Chinatown in the world. The title is widely repeated rather than awarded by any organisation. Founded to keep the Chinese community under Spanish control, it grew into a district of shops, restaurants, apothecaries, food stalls and feng shui stores.",
                     "source": [
                         12
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/binondo.jpg"
                 }
             ]
         },
@@ -192,7 +197,8 @@
                     "detail": "USC traces its roots to the Jesuit Colegio de San Ildefonso, founded in Cebu on 1 August 1595, which would make it 16 years older than UST. Critics, among them Fr. Aloysius Cartagenas and Dr. Victor Torres, find no clear link between the two schools and date USC from an 1867 decree of the Bishop of Cebu or from 1948, when it became a university. A National Historical Commission marker installed in 2010 dates USC's foundation to the late 18th century.",
                     "source": [
                         14
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/university-of-san-carlos.jpg"
                 },
                 {
                     "name": "Universidad de San Ignacio (closed 1768)",
@@ -203,7 +209,9 @@
                     "source": [
                         13,
                         14
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/san-ignacio-church-intramuros.jpg",
+                    "photo_caption": "San Ignacio Church, Intramuros, built by the Jesuits"
                 }
             ]
         },
@@ -235,7 +243,8 @@
                     "source": [
                         17,
                         18
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/rizal-kalinga.jpg"
                 },
                 {
                     "name": "Tabon Caves",
@@ -259,7 +268,8 @@
                     "detail": "This burial jar was found in 1964 in Manunggul Cave, one of the Tabon Caves, by Robert Fox and Miguel Antonio, in a chamber dated to between 890 and 710 BC. Two figures in a boat on its lid are read as the soul's journey to the afterlife. It is a National Cultural Treasure and one of the most popular exhibits of the National Museum of Anthropology in Manila.",
                     "source": [
                         22
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/manunggul-jar.jpg"
                 },
                 {
                     "name": "Angono Petroglyphs",
@@ -282,7 +292,8 @@
                     "detail": "People searching for alluvial gold near the Masao River found the first of eleven plank boats in the 1970s, and Boat 1 was excavated from 1976. They are often said to date from 320 AD, but radiocarbon dating of the individual boats puts them between 689 and 988 AD. They are described as the first wooden watercraft excavated in Southeast Asia. Boat 1 is on display at the National Museum in Butuan, and the Balangay Site Museum stands at the find site.",
                     "source": [
                         25
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/balangay-boat.jpg"
                 }
             ]
         },
@@ -300,7 +311,8 @@
                     "source": [
                         26,
                         27
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/laguna-copperplate-inscription.jpg"
                 },
                 {
                     "name": "UST Baybayin Documents",
@@ -310,7 +322,9 @@
                     "detail": "Two documents held by the University of Santo Tomas are the oldest known manuscripts written entirely in baybayin, the pre-colonial script. They became the country's first archival National Cultural Treasure a little over a decade ago, and in November 2026 they joined the Laguna Copperplate Inscription on the UNESCO Memory of the World Regional Register for Asia and the Pacific.",
                     "source": [
                         26
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/baybayin-documents.jpg",
+                    "photo_caption": "Baybayin script, written by hand"
                 },
                 {
                     "name": "Doctrina Christiana",
@@ -321,7 +335,8 @@
                     "source": [
                         28,
                         29
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/doctrina-christiana.jpg"
                 }
             ]
         },
@@ -340,7 +355,8 @@
                         30,
                         31,
                         32
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/toho-panciteria.jpg"
                 },
                 {
                     "name": "Panaderia Dimas-Alang",
@@ -350,7 +366,9 @@
                     "detail": "Teresa Raymundo Santos gave the bakery its name in 1919, taking over a shop that began in the 1900s as Panaderia Dos Hermanos under baker Alejandro Gonzales. It marked 100 years of making pan de sal in 2019 and still occupies its white building in the heart of Pasig.",
                     "source": [
                         33
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/places/pasig.jpg",
+                    "photo_caption": "Pasig City Museum, Pasig"
                 }
             ]
         }
@@ -561,5 +579,6 @@
             "publisher": "The Philippine Star",
             "url": "https://philstar.com/food-and-leisure/2019/10/17/1960714/after-100-years-pan-de-sal-panaderia-dimas-alang-stands-strong"
         }
-    ]
+    ],
+    "hero_photo": "/storage/rg-media/places/intramuros-manila.jpg"
 }

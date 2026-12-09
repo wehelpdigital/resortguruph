@@ -69,7 +69,8 @@
                         5,
                         9,
                         11
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/luzon.jpg"
                 },
                 {
                     "name": "Mindanao",
@@ -82,7 +83,9 @@
                         5,
                         9,
                         11
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/places/tinuy-an-falls-bislig.jpg",
+                    "photo_caption": "Tinuy-an Falls, Bislig, Surigao del Sur"
                 },
                 {
                     "name": "Samar",
@@ -92,7 +95,9 @@
                     "detail": "Samar covers 13,429 km² in this table, the largest island of the Visayas and the largest island lying entirely within one region. Its area is close to that of Negros, and some sources rank the two the other way round.",
                     "source": [
                         4
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/samar-round-2.jpg",
+                    "photo_caption": "Sohoton Natural Bridge, Basey, Samar"
                 },
                 {
                     "name": "Negros",
@@ -104,7 +109,8 @@
                         4,
                         5,
                         26
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/negros.jpg"
                 },
                 {
                     "name": "Palawan",
@@ -115,7 +121,9 @@
                     "source": [
                         4,
                         5
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/attractions/nacpan-beach.jpg",
+                    "photo_caption": "Nacpan Beach, El Nido, Palawan"
                 },
                 {
                     "name": "Panay",
@@ -127,7 +135,9 @@
                         4,
                         5,
                         3
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/panay-round-2.jpg",
+                    "photo_caption": "Miagao Church, Iloilo, on Panay"
                 },
                 {
                     "name": "Mindoro",
@@ -139,7 +149,8 @@
                         4,
                         5,
                         11
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/mindoro.jpg"
                 },
                 {
                     "name": "Leyte",
@@ -150,7 +161,9 @@
                     "source": [
                         4,
                         26
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/leyte-round-2.jpg",
+                    "photo_caption": "San Juanico Bridge, between Leyte and Samar"
                 },
                 {
                     "name": "Cebu",
@@ -161,7 +174,8 @@
                     "source": [
                         4,
                         3
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/cebu.jpg"
                 },
                 {
                     "name": "Bohol",
@@ -172,7 +186,8 @@
                     "source": [
                         4,
                         3
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/places/chocolate-hills-bohol-mainland-day-trip-panglao-bohol.jpg"
                 }
             ]
         },
@@ -193,7 +208,7 @@
                         8
                     ],
                     "photo_name": "mount apo|magpet",
-                    "photo": "/storage/rg-media/places/mount-apo-magpet-side-magpet.jpg"
+                    "photo": "/storage/rg-media/places/mount-apo-via-the-kapatagan-trail-digos.jpg"
                 },
                 {
                     "name": "Mount Dulang-dulang",
@@ -204,7 +219,8 @@
                     "source": [
                         5,
                         7
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/mount-dulang-dulang.jpg"
                 },
                 {
                     "name": "Mount Pulag",
@@ -239,7 +255,9 @@
                     "source": [
                         5,
                         26
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/places/asik-asik-falls-90-min-away.jpg",
+                    "photo_caption": "Asik-Asik Falls, Alamada, Cotabato"
                 },
                 {
                     "name": "Mount Tagubud",
@@ -249,7 +267,9 @@
                     "detail": "Reaches 2,670 m in Davao de Oro. Its prominence of 2,580 m is the fourth greatest on the list, after Apo, Pulag and Halcon.",
                     "source": [
                         5
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/davao-de-oro-highlands.jpg",
+                    "photo_caption": "Highlands of Maragusan, Davao de Oro"
                 },
                 {
                     "name": "Mount Halcon",
@@ -270,7 +290,9 @@
                     "detail": "Rises to 2,510 m in Misamis Oriental, with a prominence of 1,803 m. It is the last peak above 2,500 m on the list.",
                     "source": [
                         5
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/misamis-oriental-highlands.jpg",
+                    "photo_caption": "Mount Sumagaya, Claveria, Misamis Oriental"
                 },
                 {
                     "name": "Kanlaon",
@@ -294,7 +316,8 @@
                     "source": [
                         5,
                         26
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/places/legazpi.jpg"
                 }
             ]
         },
@@ -313,7 +336,8 @@
                         9,
                         10,
                         27
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/cagayan-river.jpg"
                 },
                 {
                     "name": "Rio Grande de Mindanao",
@@ -323,7 +347,8 @@
                     "detail": "The second longest river, at 373 km, draining the second largest basin in the country. It runs through central Mindanao to Cotabato City.",
                     "source": [
                         9
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/rio-grande-de-mindanao.jpg"
                 },
                 {
                     "name": "Agusan River",
@@ -346,7 +371,8 @@
                     "source": [
                         9,
                         3
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/pulangi-river.jpg"
                 },
                 {
                     "name": "Pampanga River",
@@ -357,7 +383,9 @@
                     "source": [
                         9,
                         10
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/places/pampanga.jpg",
+                    "photo_caption": "Pampanga River and Mount Arayat"
                 },
                 {
                     "name": "Agno River",
@@ -368,7 +396,8 @@
                     "source": [
                         9,
                         10
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/places/agno-river-at-barangay-san-vicente-santa-maria.jpg"
                 }
             ]
         },
@@ -387,7 +416,8 @@
                         11,
                         3,
                         14
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/places/laguna-de-bay-shoreline.jpg"
                 },
                 {
                     "name": "Lake Lanao",
@@ -611,7 +641,9 @@
                         20,
                         22,
                         23
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/itbayat.jpg",
+                    "photo_caption": "Rapang Cliff, Itbayat, Batanes"
                 },
                 {
                     "name": "Pusan Point, the easternmost point",
@@ -623,7 +655,9 @@
                         20,
                         24,
                         25
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/caraga-davao-oriental.jpg",
+                    "photo_caption": "Mangroves on the coast of Baganga, Davao Oriental"
                 },
                 {
                     "name": "Frances Reef, the southernmost point",
@@ -634,7 +668,9 @@
                     "source": [
                         20,
                         21
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/sitangkai.jpg",
+                    "photo_caption": "Sitangkai, Tawi-Tawi"
                 },
                 {
                     "name": "Balabac Great Reef, the westernmost point",
@@ -645,7 +681,9 @@
                     "source": [
                         20,
                         21
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/balabac.jpg",
+                    "photo_caption": "Balabac, Palawan"
                 }
             ]
         }
@@ -832,5 +870,6 @@
         "Taal Lake and Volcano Island, Batangas",
         "Pusan Point lighthouse, Caraga, Davao Oriental",
         "Laguna de Bay shoreline, Laguna"
-    ]
+    ],
+    "hero_photo": "/storage/rg-media/trivia/the-philippines-from-space.jpg"
 }

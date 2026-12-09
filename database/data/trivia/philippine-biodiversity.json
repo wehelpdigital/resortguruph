@@ -215,7 +215,8 @@
                     "detail": "A nocturnal, plant-eating rodent of 1.9 to 2.6 kg, pale brown-grey or white with dark patches, found from sea level to 2,200 m on Luzon. The IUCN lists it as Least Concern (2016 assessment): it is still common and widespread, although it is hunted for food in the Sierra Madre and has disappeared from some areas. Being nocturnal and living in forest, it is seldom seen by visitors.",
                     "source": [
                         18
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/northern-luzon-giant-cloud-rat.jpg"
                 },
                 {
                     "name": "Philippine flying lemur (kagwang)",
@@ -435,7 +436,9 @@
                     "source": [
                         39,
                         4
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/philippine-nepenthes.jpg",
+                    "photo_caption": "Nepenthes bellii, a pitcher plant of Dinagat Island"
                 },
                 {
                     "name": "Waling-waling",
@@ -458,7 +461,8 @@
                     "source": [
                         41,
                         4
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/jade-vine.jpg"
                 },
                 {
                     "name": "Narra",
@@ -469,7 +473,8 @@
                     "source": [
                         42,
                         4
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/narra.jpg"
                 },
                 {
                     "name": "Manila palm and the Samar palm",
@@ -500,7 +505,8 @@
                         44,
                         45,
                         46
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/places/donsol-whale-shark-interaction-sorsogon.jpg"
                 },
                 {
                     "name": "Pelagic thresher shark",
@@ -589,7 +595,9 @@
                         15,
                         14,
                         29
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/places/negros-museum-bacolod.jpg",
+                    "photo_caption": "The Negros Museum, Bacolod"
                 },
                 {
                     "name": "Mount Hamiguitan Range Wildlife Sanctuary",
@@ -634,7 +642,9 @@
                     "detail": "The island and the sea around it have been protected since 2006, and it holds what is probably the densest population of Philippine cockatoos, close to 400 birds in early 2019, plus 113 recorded bird species, three marine turtle species and four marine mammals including the dugong. The island itself is open only from July to December and closed for breeding from January to June, but the cockatoos can be watched from a boat, from the mainland or from a birdwatch tower all year. Certified boats and guides must be used.",
                     "source": [
                         25
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/rasa-island.jpg",
+                    "photo_caption": "On the boat trip to Rasa Island, Palawan"
                 },
                 {
                     "name": "Calauit Safari Park",
@@ -1066,5 +1076,6 @@
         "Philippine cockatoo, Rasa Island, Narra, Palawan",
         "Rafflesia flower in forest, Philippines",
         "Whale shark, Donsol, Sorsogon"
-    ]
+    ],
+    "hero_photo": "/storage/rg-media/trivia/philippine-rainforest.jpg"
 }

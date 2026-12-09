@@ -33,7 +33,7 @@ foreach (glob("$sdir/picks/*.json") as $pf) foreach (json_decode(file_get_conten
     $picks[(int) $p['id']] = strtoupper(trim((string) $p['pick'])) === 'CUR' ? 'cur' : strtoupper(trim((string) $p['pick']));
 }
 $folder = ['place' => 'places', 'food' => 'foods', 'dish' => 'foods', 'hub-foods' => 'foods', 'festival' => 'fiestas', 'fiesta' => 'fiestas',
-    'hub-cultures' => 'cultures', 'hub-buys' => 'buys', 'hub-activities' => 'activities', 'species' => 'wildlife'];
+    'hub-cultures' => 'cultures', 'hub-buys' => 'buys', 'hub-activities' => 'activities', 'species' => 'wildlife', 'trivia' => 'trivia'];
 $hubDir = ['hub-foods' => 'foods', 'hub-cultures' => 'cultures', 'hub-buys' => 'buys', 'hub-activities' => 'activities'];
 
 function fetchUrl(string $url, $ctx)

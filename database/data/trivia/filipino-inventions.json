@@ -41,7 +41,9 @@
                     "source": [
                         1,
                         2
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/mango-tree-in-flower.jpg",
+                    "photo_caption": "A mango tree in flower"
                 },
                 {
                     "name": "Banana ketchup",
@@ -53,7 +55,8 @@
                         3,
                         4
                     ],
-                    "photo_name": "banana ketchup"
+                    "photo_name": "banana ketchup",
+                    "photo": "/storage/rg-media/trivia/banana-ketchup.jpg"
                 },
                 {
                     "name": "Soyalac and darak, wartime foods",
@@ -64,7 +67,9 @@
                     "source": [
                         3,
                         4
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/soybeans.jpg",
+                    "photo_caption": "Soybeans, the base of Soyalac"
                 },
                 {
                     "name": "The palayok oven",
@@ -74,7 +79,9 @@
                     "source": [
                         3,
                         4
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/palayok-round-2.jpg",
+                    "photo_caption": "Clay pots made in San Nicolas, Ilocos Norte"
                 },
                 {
                     "name": "Embryo culture for makapuno coconuts",
@@ -85,7 +92,9 @@
                     "source": [
                         5,
                         6
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/makapuno-round-2.jpg",
+                    "photo_caption": "Ube puto with a makapuno filling, Ligao, Albay"
                 },
                 {
                     "name": "Sumilon Island, the first marine sanctuary in the Philippines",
@@ -115,7 +124,9 @@
                     "kind": "person",
                     "year": "2005",
                     "detail": "Justino Arboleda, a former agriculture college dean, turned coconut husk fibre into a tough, biodegradable net that is laid on slopes and riverbanks to hold the soil while plants take root. It can be installed by hand, and farming families in Bicol spin and weave the fibre under contract to his company, founded in 1995. Coconet won the top prize at the 2005 BBC World Challenge, picked from about 456 entries from 90 countries, and has been used in projects in the Philippines, China and Sri Lanka.",
-                    "source": 8
+                    "source": 8,
+                    "photo": "/storage/rg-media/trivia/coir.jpg",
+                    "photo_caption": "Coir, the coconut husk fibre, made into a mat"
                 },
                 {
                     "name": "The jeepney",
@@ -123,7 +134,8 @@
                     "kind": "heritage",
                     "year": "after 1945",
                     "detail": "After World War II, Filipinos rebuilt surplus American military jeeps into passenger vehicles to replace the pre-war auto-calesas, and the Philippine Star calls the jeepney an ingenious innovation made from those jeeps. Leonardo Sarao, a former calesa driver turned mechanic, began making jeepneys with his brothers in 1953, and Anastacio Francisco's painting shop expanded into jeep building in 1951. The Star names Sarao among the earliest makers and does not credit any one inventor.",
-                    "source": 9
+                    "source": 9,
+                    "photo": "/storage/rg-media/trivia/jeepney.jpg"
                 },
                 {
                     "name": "A bamboo incubator for homes without electricity",
@@ -133,7 +145,9 @@
                     "source": [
                         10,
                         11
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/fe-del-mundo-medical-center.jpg",
+                    "photo_caption": "Fe del Mundo Medical Center, Quezon City"
                 },
                 {
                     "name": "Dado Banatao's chips for the personal computer",
@@ -144,7 +158,9 @@
                     "source": [
                         11,
                         12
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/places/st-james-the-apostle-parish-church-iguig-church-iguig.jpg",
+                    "photo_caption": "Iguig Church, in his hometown of Iguig, Cagayan"
                 },
                 {
                     "name": "Cone snail venom and the painkiller Prialt",
@@ -154,14 +170,18 @@
                     "source": [
                         13,
                         14
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/conus-geographus.jpg",
+                    "photo_caption": "Conus geographus, the cone snail"
                 },
                 {
                     "name": "Pedro Flores and the yo-yo craze",
                     "where": "United States",
                     "kind": "person",
                     "detail": "Pedro Flores, a Filipino immigrant working as a hotel porter, popularised the yo-yo in the United States by demonstrating tricks, and his looped string, used in place of a knot, let the yo-yo spin, or sleep, at the end of its string. Donald Duncan bought out Flores's company and hired him as one of the first demonstrators, turning the toy into a national craze. Flores did not invent the yo-yo itself (see the myths below).",
-                    "source": 15
+                    "source": 15,
+                    "photo": "/storage/rg-media/trivia/yo-yo-toy.jpg",
+                    "photo_caption": "The Flores display at the National Yo-Yo Museum, Chico, California"
                 },
                 {
                     "name": "Challenge 21 board game",
@@ -172,7 +192,9 @@
                     "source": [
                         11,
                         16
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/malate-round-2.jpg",
+                    "photo_caption": "Malate Church, Manila"
                 }
             ]
         },
@@ -485,5 +507,6 @@
             "publisher": "Wikipedia (references: Parker, Shepherd and Zazove, Parker Vacumatic, 2008)",
             "url": "https://en.wikipedia.org/wiki/Quink"
         }
-    ]
+    ],
+    "hero_photo": "/storage/rg-media/trivia/jeepneys.jpg"
 }

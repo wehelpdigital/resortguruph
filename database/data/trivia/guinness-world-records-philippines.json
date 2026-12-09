@@ -75,7 +75,9 @@
                     "kind": "record",
                     "year": "2014",
                     "detail": "The people of Bayambang lined up 8,000 connected grills, each 1 metre long, for a barbecue 8,000 metres long on 4 April 2014, during the Malangsi Fish-tival that marked the town's 400th anniversary. About 50,000 kg of fish went on the grills and 8,000 people took part. The length was surveyed by GPS and checked again by car odometer. The Guinness record page still lists Bayambang (checked December 2026).",
-                    "source": 4
+                    "source": 4,
+                    "photo": "/storage/rg-media/places/st-vincent-ferrer-prayer-park-bayambang.jpg",
+                    "photo_caption": "St. Vincent Ferrer Prayer Park, Bayambang"
                 },
                 {
                     "name": "Longest barbecue (set in 2003, since broken)",
@@ -130,7 +132,9 @@
                     "kind": "record",
                     "year": "2026",
                     "detail": "Guests at the Lumina Water Lantern and Music Festival floated 11,016 lanterns on the 12-hectare man-made lake at The Lakeshore in Mexico, Pampanga, in May 2026, past the 10,000 target. A Guinness adjudicator was on site. The record name here follows news reports, which do not quote the exact Guinness wording.",
-                    "source": 9
+                    "source": 9,
+                    "photo": "/storage/rg-media/trivia/mexico-pampanga-round-2.jpg",
+                    "photo_caption": "Santo Domingo Church, Mexico, Pampanga"
                 },
                 {
                     "name": "Largest gathering of people dressed as angels",
@@ -138,7 +142,9 @@
                     "kind": "record",
                     "year": "2024",
                     "detail": "2,000 people in white robes, halos and wings gathered at the Victory Coliseum in San Rafael on 14 December 2024, as part of the town's yearly Angel Festival in honour of St. Raphael the Archangel. The program included a street dance of school students dressed as angels.",
-                    "source": 10
+                    "source": 10,
+                    "photo": "/storage/rg-media/trivia/san-rafael-bulacan.jpg",
+                    "photo_caption": "San Rafael, Bulacan"
                 },
                 {
                     "name": "Largest samba dance",
@@ -149,7 +155,9 @@
                     "source": [
                         11,
                         12
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/spots/kidapawan-mt-apo-natural-park.jpg",
+                    "photo_caption": "Sunrise in Mount Apo Natural Park, Kidapawan"
                 },
                 {
                     "name": "Largest lantern parade",
@@ -157,7 +165,9 @@
                     "kind": "record",
                     "year": "2017",
                     "detail": "14,173 people walked in a lantern parade organised by the city government on 19 September 2017, carrying lanterns they had made by hand from recycled soda and beer cans. It was the city's second attempt, and the parade went on through the rain. The record page still lists San Jose del Monte (checked December 2026).",
-                    "source": 13
+                    "source": 13,
+                    "photo": "/storage/rg-media/trivia/san-jose-del-monte-round-2.jpg",
+                    "photo_caption": "Saint Joseph Church, San Jose del Monte, Bulacan"
                 },
                 {
                     "name": "Largest cha cha cha",
@@ -165,7 +175,9 @@
                     "kind": "record",
                     "year": "2016",
                     "detail": "14,725 people danced the cha cha cha on 30 August 2016, in an event run by the city government with pupils and students from public elementary schools, high schools and colleges, plus government employees. In 2018 the same city set the samba record above. The record page still lists Kidapawan (checked December 2026).",
-                    "source": 14
+                    "source": 14,
+                    "photo": "/storage/rg-media/trivia/kidapawan-city.jpg",
+                    "photo_caption": "Kidapawan City"
                 },
                 {
                     "name": "Largest sambalilo hat",
@@ -173,7 +185,9 @@
                     "kind": "record",
                     "year": "2016",
                     "detail": "Cavinti made a sambalilo hat 13.05 metres across and 2 metres high for its yearly Sambalilo festival, completed on 1 August 2016. It marked the festival's fourth year and was made to promote tourism in the town.",
-                    "source": 15
+                    "source": 15,
+                    "photo": "/storage/rg-media/places/cavinti-church-transfiguration-of-our-lord-parish-cavinti.jpg",
+                    "photo_caption": "Cavinti, Laguna"
                 },
                 {
                     "name": "Largest firework display (set in 2016, since broken)",
@@ -184,7 +198,9 @@
                     "source": [
                         16,
                         17
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/philippine-arena.jpg",
+                    "photo_caption": "Philippine Arena, Bocaue"
                 }
             ]
         },
@@ -217,7 +233,8 @@
                     "kind": "nature",
                     "year": "2011",
                     "detail": "Lolong, a saltwater crocodile 6.17 metres long and about 1,075 kg, was captured near Bunawan in September 2011 and kept in a purpose-built enclosure at the Bunawan Eco-Park and Research Centre. Guinness lists him as the largest crocodile ever held in captivity. He died on 10 February 2013, so the title stands as a historical record.",
-                    "source": 20
+                    "source": 20,
+                    "photo": "/storage/rg-media/trivia/lolong.jpg"
                 }
             ],
             "intro": "Three animals from the Philippines are in the Guinness records: a bird, a fish and a crocodile."
@@ -370,5 +387,6 @@
         "Taal Volcano and Taal Lake, Batangas",
         "Philippine eagle, Philippines",
         "Grilled bangus at the Bangus Festival, Dagupan City, Pangasinan"
-    ]
+    ],
+    "hero_photo": "/storage/rg-media/places/san-fernando-giant-lantern-festival-every-december.jpg"
 }

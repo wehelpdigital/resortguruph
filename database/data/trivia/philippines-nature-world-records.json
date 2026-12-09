@@ -39,7 +39,9 @@
                     "rank": "3rd deepest spot on Earth",
                     "year": "2021",
                     "detail": "The Emden Deep is the deepest part of the Philippine Trench. The University of the Philippines gives its depth as 10,540 metres below the sea surface and calls it the third deepest spot on Earth. On 23 March 2021, Deo Florence Onda of the UP Marine Science Institute became the first Filipino to reach it, diving with explorer Victor Vescovo in the submersible DSV Limiting Factor.",
-                    "source": 1
+                    "source": 1,
+                    "photo": "/storage/rg-media/trivia/philippine-trench-round-2.jpg",
+                    "photo_caption": "Map of the Philippine Sea, east of the islands"
                 },
                 {
                     "name": "Verde Island Passage, the 'center of the center'",
@@ -56,7 +58,9 @@
                     "where": "Philippines",
                     "kind": "nature",
                     "detail": "The Philippines is one of the six Coral Triangle countries in the Coral Triangle Initiative on Coral Reefs, Fisheries and Food Security, with Indonesia, Malaysia, Papua New Guinea, Solomon Islands and Timor-Leste. The initiative also warns that the region's reefs are among the most threatened in the world. PEMSEA, the regional seas partnership for East Asia, calls the Philippines a global center of marine diversity.",
-                    "source": 6
+                    "source": 6,
+                    "photo": "/storage/rg-media/trivia/coral-bacuit-bay.jpg",
+                    "photo_caption": "Coral in Bacuit Bay, El Nido"
                 },
                 {
                     "name": "Tubbataha Reefs Natural Park",
@@ -119,7 +123,9 @@
                     "kind": "record",
                     "rank": "Smallest food fish (Guinness listing)",
                     "detail": "FishBase gives sinarapan (Mistichthys luzonensis) a maximum length of about 2.5 cm. FishBase notes that it is listed in the Guinness Book of World Records as the smallest food fish. It is found only in four lakes of Camarines Sur along the Bicol River system, is eaten as a local delicacy, and is listed as Vulnerable by the IUCN.",
-                    "source": 23
+                    "source": 23,
+                    "photo": "/storage/rg-media/places/lake-buhi-buhi.jpg",
+                    "photo_caption": "Lake Buhi, Camarines Sur, home of the sinarapan"
                 },
                 {
                     "name": "Dwarf pygmy goby (Pandaka pygmaea)",
@@ -127,7 +133,9 @@
                     "kind": "nature",
                     "rank": "One of the smallest freshwater fishes",
                     "detail": "FishBase calls this goby one of the smallest freshwater fishes: males reach about 1.1 cm and females about 1.5 cm. It was first recorded from the Malabon River, which has since been reclaimed and is heavily polluted, and FishBase says the species is considered extinct in the Philippines. It is also recorded in Indonesia.",
-                    "source": 24
+                    "source": 24,
+                    "photo": "/storage/rg-media/trivia/dwarf-pygmy-goby.jpg",
+                    "photo_caption": "The dwarf pygmy goby on the 1989 10-sentimo coin"
                 },
                 {
                     "name": "Tawilis",
@@ -136,7 +144,8 @@
                     "rank": "Only freshwater Sardinella",
                     "year": "2017",
                     "detail": "FishBase says the tawilis (Sardinella tawilis) is the only species of Sardinella found only, or even mainly, in fresh water. It is endemic to Taal Lake, which is linked to the sea by the Pansipit River. The IUCN assessed it as Endangered in 2017, and overfishing is the main threat.",
-                    "source": 25
+                    "source": 25,
+                    "photo": "/storage/rg-media/trivia/tawilis.jpg"
                 },
                 {
                     "name": "Nepenthes hamiguitanensis and the Hamiguitan butterfly",
@@ -160,7 +169,9 @@
                     "where": "Philippines",
                     "kind": "record",
                     "detail": "PHIVOLCS lists 24 active volcanoes in the Philippines. It counts a volcano as active if it erupted within historical times, the last 600 years, with the eruptions documented by people. Mayon and Taal are the two that erupt most often.",
-                    "source": 15
+                    "source": 15,
+                    "photo": "/storage/rg-media/places/kanlaon-volcano-viewed-from-the-city-canlaon-city.jpg",
+                    "photo_caption": "Kanlaon, one of the 24 active volcanoes"
                 },
                 {
                     "name": "Mayon Volcano",
@@ -215,7 +226,9 @@
                     "where": "Philippines",
                     "kind": "record",
                     "detail": "PEMSEA gives the length of the Philippine coastline as 36,289 km and calls it one of the longest coastlines in the world. Some sites rank it fifth in the world using CIA World Factbook figures, but coastline rankings change with the way a coast is measured.",
-                    "source": 7
+                    "source": 7,
+                    "photo": "/storage/rg-media/trivia/coastline.jpg",
+                    "photo_caption": "Coastline of Batanes"
                 }
             ],
             "intro": "Three land and coast superlatives, each worded as its source words it: a river cave, a field of cone-shaped hills and a very long shoreline."
@@ -231,7 +244,9 @@
                     "kind": "record",
                     "rank": "1 of 18 megadiverse countries",
                     "detail": "The Convention on Biological Diversity's country profile says the Philippines is one of 18 mega-biodiverse countries, a group that together holds about two-thirds of the earth's biodiversity and 70 to 80 percent of the world's plant and animal species. The same profile calls the country one of the world's biodiversity hotspots, with endemism covering at least 25 genera of plants and 49 percent of terrestrial wildlife.",
-                    "source": 26
+                    "source": 26,
+                    "photo": "/storage/rg-media/places/mt-makiling-trails-calamba-side-calamba.jpg",
+                    "photo_caption": "Forest on Mount Makiling"
                 },
                 {
                     "name": "Plant species",
@@ -239,7 +254,9 @@
                     "kind": "record",
                     "rank": "5th in the world",
                     "detail": "The CBD profile ranks the Philippines fifth in the world in the number of plant species. It also counts at least 700 threatened species in the country.",
-                    "source": 26
+                    "source": 26,
+                    "photo": "/storage/rg-media/wildlife/rafflesia.jpg",
+                    "photo_caption": "Rafflesia, a Philippine flower"
                 },
                 {
                     "name": "Bird endemism",
@@ -247,14 +264,18 @@
                     "kind": "record",
                     "rank": "4th in the world",
                     "detail": "The CBD profile ranks the Philippines fourth in the world in bird endemism, meaning the number of bird species found nowhere else. The Philippine eagle is the best known of them.",
-                    "source": 26
+                    "source": 26,
+                    "photo": "/storage/rg-media/wildlife/palawan-peacock-pheasant.jpg",
+                    "photo_caption": "Palawan peacock-pheasant, endemic to Palawan"
                 },
                 {
                     "name": "Fish species",
                     "where": "Philippines",
                     "kind": "record",
                     "detail": "The CBD profile counts at least 3,214 fish species in the Philippines, of which about 121 are endemic and 76 threatened.",
-                    "source": 26
+                    "source": 26,
+                    "photo": "/storage/rg-media/places/moalboal-sardine-run-moalboal.jpg",
+                    "photo_caption": "Sardine run, Moalboal"
                 },
                 {
                     "name": "Five of the world's seven marine turtle species",
@@ -262,7 +283,9 @@
                     "kind": "nature",
                     "year": "2016",
                     "detail": "UNESCO's page for the Albay Biosphere Reserve records five of the world's seven marine turtle species in the reserve, along with 182 terrestrial plant species, 46 of them endemic.",
-                    "source": 16
+                    "source": 16,
+                    "photo": "/storage/rg-media/wildlife/sea-turtles.jpg",
+                    "photo_caption": "A sea turtle"
                 }
             ]
         }
@@ -454,5 +477,6 @@
         "Philippine tarsier, Corella, Bohol",
         "Taal Volcano island in Taal Lake, Batangas",
         "Philippine eagle, Philippine Eagle Center, Davao City"
-    ]
+    ],
+    "hero_photo": "/storage/rg-media/places/mt-apo-trail-magpet-entry-davao.jpg"
 }

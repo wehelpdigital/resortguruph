@@ -104,7 +104,8 @@
                     "rank": "1 of the New7Wonders of Nature",
                     "year": "2011",
                     "detail": "Announced as one of the New7Wonders of Nature in Zurich on 11 November 2011, alongside the Amazon, Ha Long Bay, Iguazu Falls, Jeju Island, Komodo and Table Mountain. Official inauguration events for the seven wonders took place from 2011 to 2014. The river is reached by boat from Sabang, on the west coast of Palawan.",
-                    "source": 10
+                    "source": 10,
+                    "photo": "/storage/rg-media/blog-covers/puerto-princesa-underground-river-a-diy-guide-for-first-timers.jpg"
                 },
                 {
                     "name": "Vigan",
@@ -140,7 +141,8 @@
                     "kind": "heritage",
                     "year": "2023",
                     "detail": "The hand weaving of piña, a fine cloth made from pineapple leaf fibre, in the province of Aklan on Panay. It is on the Representative List.",
-                    "source": 13
+                    "source": 13,
+                    "photo": "/storage/rg-media/trivia/pina-weaving.jpg"
                 },
                 {
                     "name": "The School of Living Traditions (SLT)",
@@ -148,7 +150,8 @@
                     "kind": "heritage",
                     "year": "2021",
                     "detail": "A programme in which tradition bearers teach their crafts and arts to younger members of their communities. It is on the Register of Good Safeguarding Practices, the list UNESCO uses for safeguarding programmes that other countries can learn from.",
-                    "source": 13
+                    "source": 13,
+                    "photo": "/storage/rg-media/trivia/school-of-living-traditions.jpg"
                 },
                 {
                     "name": "Buklog, thanksgiving ritual system of the Subanen",
@@ -156,7 +159,9 @@
                     "kind": "heritage",
                     "year": "2019",
                     "detail": "A thanksgiving ritual system of the Subanen people of the Zamboanga Peninsula. It is on the Urgent Safeguarding List.",
-                    "source": 13
+                    "source": 13,
+                    "photo": "/storage/rg-media/cultures/subanen-subanon.jpg",
+                    "photo_caption": "Subanen people, Mount Malindang"
                 },
                 {
                     "name": "Tugging rituals and games",
@@ -164,7 +169,9 @@
                     "kind": "heritage",
                     "year": "2015",
                     "detail": "A shared element of the rice-farming cultures of East and Southeast Asia, inscribed jointly by Cambodia, the Philippines, the Republic of Korea and Viet Nam. It is on the Representative List.",
-                    "source": 15
+                    "source": 15,
+                    "photo": "/storage/rg-media/places/hapao-rice-terraces-hungduan.jpg",
+                    "photo_caption": "Hapao rice terraces, Hungduan, Ifugao"
                 },
                 {
                     "name": "Hudhud chants of the Ifugao",
@@ -172,7 +179,9 @@
                     "kind": "heritage",
                     "year": "2008 (first proclaimed 2001)",
                     "detail": "Narrative chants traditionally performed by the Ifugao community, the same people who built the rice terraces. UNESCO first proclaimed them in 2001 and incorporated them into the Representative List in 2008.",
-                    "source": 14
+                    "source": 14,
+                    "photo": "/storage/rg-media/places/nagacadan-rice-terraces-kiangan.jpg",
+                    "photo_caption": "Nagacadan rice terraces, Kiangan, Ifugao"
                 },
                 {
                     "name": "Darangen epic of the Maranao people of Lake Lanao",
@@ -180,7 +189,9 @@
                     "kind": "heritage",
                     "year": "2008",
                     "detail": "The Darangen epic of the Maranao, the people of Lake Lanao in Mindanao. It is on the Representative List.",
-                    "source": 13
+                    "source": 13,
+                    "photo": "/storage/rg-media/places/lake-lanao-marawi.jpg",
+                    "photo_caption": "Lake Lanao, home of the Maranao"
                 }
             ]
         },
@@ -205,7 +216,8 @@
                     "kind": "nature",
                     "year": "2024",
                     "detail": "A 395,975-hectare reserve covering the province of Apayao, written yApayaos by UNESCO. It holds one of the Philippines' last remaining lowland forests and is home to the critically endangered Philippine eagle. Ten Indigenous Cultural Communities live within it, and the Isneg Lapat system governs the use of natural resources.",
-                    "source": 21
+                    "source": 21,
+                    "photo": "/storage/rg-media/trivia/apayao.jpg"
                 },
                 {
                     "name": "Albay Biosphere Reserve",
@@ -223,7 +235,9 @@
                     "kind": "nature",
                     "year": "1990",
                     "detail": "The Palawan reserve on UNESCO's list. Two of the country's natural World Heritage Sites, Tubbataha and the Puerto Princesa underground river, are in the same province.",
-                    "source": 18
+                    "source": 18,
+                    "photo": "/storage/rg-media/attractions/small-lagoon.jpg",
+                    "photo_caption": "Small Lagoon, El Nido, Palawan"
                 },
                 {
                     "name": "Puerto Galera Biosphere Reserve",
@@ -322,7 +336,9 @@
                     "kind": "heritage",
                     "year": "2011",
                     "detail": "The papers of Manuel L. Quezon, president of the Philippine Commonwealth. Inscribed in 2011, the most recent Philippine entry.",
-                    "source": 24
+                    "source": 24,
+                    "photo": "/storage/rg-media/trivia/manuel-l-quezon.jpg",
+                    "photo_caption": "Manuel L. Quezon"
                 },
                 {
                     "name": "José Maceda Collection",
@@ -330,7 +346,9 @@
                     "kind": "heritage",
                     "year": "2007",
                     "detail": "The collection of José Maceda, the Filipino composer and ethnomusicologist known for his field recordings of traditional music. Inscribed in 2007.",
-                    "source": 24
+                    "source": 24,
+                    "photo": "/storage/rg-media/trivia/kulintang.jpg",
+                    "photo_caption": "A Lumad kulintang ensemble from Bukidnon"
                 },
                 {
                     "name": "Radio Broadcast of the Philippine People Power Revolution",
@@ -338,7 +356,9 @@
                     "kind": "heritage",
                     "year": "2003",
                     "detail": "Recordings of the radio broadcasts made during the People Power Revolution of February 1986. Inscribed in 2003.",
-                    "source": 24
+                    "source": 24,
+                    "photo": "/storage/rg-media/attractions/edsa-shrine.jpg",
+                    "photo_caption": "EDSA Shrine, on EDSA at Ortigas Avenue"
                 },
                 {
                     "name": "Philippine Paleographs (Hanunoo, Buid, Tagbanua and Pala'wan)",
@@ -346,7 +366,8 @@
                     "kind": "heritage",
                     "year": "1999",
                     "detail": "The indigenous scripts of four peoples: the Hanunoo and Buid of Mindoro and the Tagbanua and Pala'wan of Palawan. The first Philippine entry on the register, inscribed in 1999.",
-                    "source": 24
+                    "source": 24,
+                    "photo": "/storage/rg-media/trivia/hanunuo-script.jpg"
                 }
             ]
         },

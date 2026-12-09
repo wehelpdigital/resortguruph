@@ -114,7 +114,8 @@
                         7,
                         8,
                         12
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/sampaguita.jpg"
                 },
                 {
                     "name": "Narra, the national tree",
@@ -125,7 +126,8 @@
                     "source": [
                         7,
                         8
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/narra.jpg"
                 },
                 {
                     "name": "Philippine eagle, the national bird",
@@ -133,7 +135,8 @@
                     "kind": "nature",
                     "year": "1995",
                     "detail": "Proclamation No. 615, signed by President Fidel V. Ramos on 4 July 1995, declared the Philippine eagle the national bird. Its preamble calls the eagle a natural treasure found only in the Philippines and the best biological indicator of the quality of forest ecosystems, and links its strength, uniqueness and love of freedom to the Filipino people. The proclamation does not name any earlier national bird.",
-                    "source": 5
+                    "source": 5,
+                    "photo": "/storage/rg-media/wildlife/philippine-eagle.jpg"
                 },
                 {
                     "name": "Philippine pearl, the national gem",
@@ -141,7 +144,9 @@
                     "kind": "nature",
                     "year": "1996",
                     "detail": "Proclamation No. 905, signed by President Ramos on 15 October 1996 on the recommendation of the Department of Tourism, declared the Philippine pearl, also known as the South Sea pearl, the national gem. Its preamble calls the pearl a distinctive part of the country's socio-economic and cultural tradition. It also credits the local pearl industry with the world's largest pearl, known as the Pearl of Allah or Pearl of Lao Tze.",
-                    "source": 6
+                    "source": 6,
+                    "photo": "/storage/rg-media/trivia/south-sea-pearls.jpg",
+                    "photo_caption": "South Sea pearls"
                 }
             ]
         },
@@ -476,5 +481,6 @@
         "Narra tree, Philippines",
         "Philippine flag at the Aguinaldo Shrine, Kawit, Cavite",
         "Rizal Monument, Rizal Park, Manila"
-    ]
+    ],
+    "hero_photo": "/storage/rg-media/trivia/rizal-monument.jpg"
 }

@@ -71,9 +71,13 @@ between paragraphs). Shape:
   `list` (long reference lists: compact rows, two across, no photos or guide links; past 20 items
   the first 12 show with a "Show all" button). One entry per thing per section: put a place's
   results for several years in one entry, not one entry per year.
-- Added by the coordinator, not the research: `order` (position on the main page), `hero_photo`,
-  item `photo` and `photo_name` (a checked subject photo to look up, optionally `name|town`), read
-  by `photos.php`. `_hub.json` holds the main page's text (h1, meta, lede, intro, checked, faq).
+- Added by the coordinator, not the research: `order` (position on the main page), `hero_photo`
+  (the page hero and its card on the main page), item `photo` and `photo_name` (a checked subject
+  photo to look up, optionally `name|town`, read by `photos.php`) and `photo_caption` (shown on the
+  photo when it is not the item itself: the town of a record, a dish named in a ranking). Every page
+  has a hero photo and every card outside a `list` section a photo, each once per page; photos
+  checked only for trivia are subject kind `trivia` (files in `rg-media/trivia/`). Check with
+  `check.php --photos`. `_hub.json` holds the main page's text (h1, meta, lede, intro, checked, faq).
 - `sections`: as many as the topic needs, in the order a reader wants them (the biggest or newest
   first). A complete list beats a sample: if the Michelin Guide lists 25 Bib Gourmand places, list
   all 25.

@@ -32,6 +32,7 @@
     .tv-items--ranked .tv-item__img, .tv-items--list .tv-item__img { aspect-ratio: auto; min-height: 160px; }
     .tv-item__img img { width: 100%; height: 100%; object-fit: cover; }
     .tv-item__img figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: .9rem .6rem .35rem; font-size: .64rem; line-height: 1.3; color: rgba(255, 255, 255, .9); background: linear-gradient(transparent, rgba(0, 0, 0, .6)); }
+    .tv-item__pcap { display: block; font-weight: 700; font-size: .7rem; color: #fff; }
     .tv-item__body { padding: 1rem 1.1rem 1.1rem; display: flex; flex-direction: column; gap: .35rem; flex: 1; min-width: 0; }
     .tv-item__head { display: flex; align-items: flex-start; gap: .65rem; }
     .tv-item__rank { flex: 0 0 auto; min-width: 2.1rem; height: 2.1rem; padding: 0 .5rem; border-radius: 999px; display: grid; place-items: center; font: 800 .8rem/1 "Plus Jakarta Sans", Inter, sans-serif; color: #fff; background: #ef5b3a; white-space: nowrap; }

@@ -38,7 +38,9 @@
                     "rank": "25th of 100",
                     "year": "2025",
                     "detail": "In the 100 best cuisines list TasteAtlas released in December 2025, Filipino cuisine placed 25th. In Southeast Asia, Indonesia (10th), Vietnam (16th) and Thailand (24th) ranked higher and Malaysia placed 29th. TasteAtlas pointed diners to sinigang, inasal na manok, bangus, lumpiang shanghai, adobo and bulalo.",
-                    "source": 1
+                    "source": 1,
+                    "photo": "/storage/rg-media/foods/inihaw-na-bangus.jpg",
+                    "photo_caption": "Inihaw na bangus, grilled milkfish"
                 },
                 {
                     "name": "December 2024 ranking",
@@ -46,7 +48,9 @@
                     "rank": "36th of 100",
                     "year": "2024",
                     "detail": "In the 2024 to 2025 edition of TasteAtlas' 100 Best Cuisines in the World, released in December 2024, Filipino cuisine placed 36th. Greek, Italian, Mexican, Spanish and Portuguese cuisines took the top five places. The cuisine list was based on 477,287 valid ratings for about 15,478 foods.",
-                    "source": 2
+                    "source": 2,
+                    "photo": "/storage/rg-media/foods/pinakbet.jpg",
+                    "photo_caption": "Pinakbet, a vegetable dish from the Ilocos"
                 },
                 {
                     "name": "December 2023 ranking",
@@ -54,7 +58,9 @@
                     "rank": "33rd of 100",
                     "year": "2023",
                     "detail": "In the 2023 to 2024 edition, released in December 2023, Filipino cuisine placed 33rd among the 100 best cuisines. Philstar reported that the ranking drew on 271,819 valid dish ratings and 80,863 valid food product ratings.",
-                    "source": 3
+                    "source": 3,
+                    "photo": "/storage/rg-media/foods/kinilaw.jpg",
+                    "photo_caption": "Kinilaw, raw fish cured in vinegar"
                 },
                 {
                     "name": "December 2022 ranking",
@@ -62,7 +68,9 @@
                     "rank": "23rd",
                     "year": "2022",
                     "detail": "In TasteAtlas' December 2022 ranking of the world's best cuisines, Filipino cuisine placed 23rd. GMA News named kare-kare, chicken inasal, lumpiang shanghai and tortang talong among the best-rated Filipino foods behind the result.",
-                    "source": 5
+                    "source": 5,
+                    "photo": "/storage/rg-media/foods/kare-kare.jpg",
+                    "photo_caption": "Kare-kare"
                 }
             ]
         },
@@ -89,7 +97,8 @@
                     "rank": "2nd",
                     "year": "2022",
                     "detail": "TasteAtlas' 50 Best Street Foods list of September 2022 put lumpiang shanghai second, behind Malaysia's roti canai and ahead of Japan's karaage, Vietnam's banh mi and India's paratha. It is the most popular kind of lumpia, the fried Filipino roll. It placed 45th in a February 2023 update.",
-                    "source": 8
+                    "source": 8,
+                    "photo": "/storage/rg-media/foods/lumpia-shanghai.jpg"
                 },
                 {
                     "name": "Tortang talong",
@@ -147,7 +156,8 @@
                     "rank": "Top 5 of 50",
                     "year": "2023",
                     "detail": "TasteAtlas' Top 50 Best Frozen Desserts in the World, reported in June 2023, placed sorbetes in its top five. TasteAtlas describes it as a Filipino ice cream flavored with ingredients such as mango, chocolate, cheese, coconut and ube. Iran's bastani sonnati topped the list.",
-                    "source": 14
+                    "source": 14,
+                    "photo": "/storage/rg-media/trivia/sorbetes.jpg"
                 },
                 {
                     "name": "Lugaw",
@@ -155,7 +165,8 @@
                     "rank": "10th of 100",
                     "year": "2025",
                     "detail": "Lugaw, the plain Filipino rice porridge, placed 10th in the August 2025 porridge ranking that put arroz caldo second. It is eaten as is or used as a base for toppings.",
-                    "source": 11
+                    "source": 11,
+                    "photo": "/storage/rg-media/trivia/lugaw.jpg"
                 }
             ]
         },
@@ -173,7 +184,8 @@
                     "source": [
                         2,
                         4
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/foods/dumaguete-sinigang.jpg"
                 },
                 {
                     "name": "Inasal na manok",
@@ -183,7 +195,8 @@
                     "year": "2024",
                     "detail": "Inasal na manok placed 72nd in the same 2024 to 2025 list of the 100 best dishes. PTV News described it as the signature dish of the Visayas.",
                     "source": 2,
-                    "photo_name": "Chicken inasal"
+                    "photo_name": "Chicken inasal",
+                    "photo": "/storage/rg-media/places/manokan-country.jpg"
                 },
                 {
                     "name": "Sisig",
@@ -216,7 +229,9 @@
                     "rank": "17th of 100",
                     "year": "2024",
                     "detail": "Sinigang placed 17th in the August 2024 update of TasteAtlas' Top 100 Soups in the World. TasteAtlas called it a true representative of Filipino cuisine.",
-                    "source": 16
+                    "source": 16,
+                    "photo": "/storage/rg-media/trivia/sinigang-na-hipon.jpg",
+                    "photo_caption": "Sinigang na isda at hipon, soured with guava"
                 },
                 {
                     "name": "Bulalo",
@@ -234,7 +249,8 @@
                     "rank": "38th of 100",
                     "year": "2024",
                     "detail": "The pork version of sinigang had its own entry in the August 2024 update and placed 38th, just behind bulalo.",
-                    "source": 16
+                    "source": 16,
+                    "photo": "/storage/rg-media/trivia/sinigang-na-baboy.jpg"
                 }
             ]
         },
@@ -277,7 +293,8 @@
                     "rank": "43rd of 100",
                     "year": "2024",
                     "detail": "Sisig, chopped pork face cooked with onions and chili and often served sizzling, placed 43rd in the May 2024 pork list.",
-                    "source": 17
+                    "source": 17,
+                    "photo": "/storage/rg-media/trivia/sisig.jpg"
                 },
                 {
                     "name": "Inihaw na liempo",
@@ -285,7 +302,8 @@
                     "rank": "55th of 100",
                     "year": "2024",
                     "detail": "Inihaw na liempo, marinated pork belly grilled over charcoal, placed 55th in the May 2024 pork list.",
-                    "source": 17
+                    "source": 17,
+                    "photo": "/storage/rg-media/trivia/inihaw-na-liempo.jpg"
                 },
                 {
                     "name": "Adobong baboy",
@@ -293,7 +311,8 @@
                     "rank": "56th of 100",
                     "year": "2024",
                     "detail": "Pork adobo, braised in vinegar, soy sauce and garlic, placed 56th in the May 2024 pork list.",
-                    "source": 17
+                    "source": 17,
+                    "photo": "/storage/rg-media/trivia/adobong-baboy.jpg"
                 },
                 {
                     "name": "Binagoongan",
@@ -301,7 +320,8 @@
                     "rank": "77th of 100",
                     "year": "2024",
                     "detail": "Binagoongan, pork cooked with bagoong (fermented shrimp paste), placed 77th in the May 2024 pork list.",
-                    "source": 17
+                    "source": 17,
+                    "photo": "/storage/rg-media/trivia/binagoongan-round-2.jpg"
                 },
                 {
                     "name": "Crispy pata",
@@ -328,7 +348,8 @@
                     "source": [
                         18,
                         19
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/lumpiang-shanghai-street-food.jpg"
                 },
                 {
                     "name": "Bibingka",
@@ -355,7 +376,8 @@
                     "rank": "60th of 100",
                     "year": "2024",
                     "detail": "Maruya, the Filipino banana fritter, placed 60th in the March 2024 Southeast Asian street food list.",
-                    "source": 18
+                    "source": 18,
+                    "photo": "/storage/rg-media/trivia/maruya.jpg"
                 },
                 {
                     "name": "Taho",
@@ -423,7 +445,8 @@
                     "rank": "95th of 100",
                     "year": "2024",
                     "detail": "In TasteAtlas' 100 best desserts in the world, updated in April 2024, leche flan placed 95th. Clotted cream ice cream from Cornwall, England topped the list.",
-                    "source": 20
+                    "source": 20,
+                    "photo": "/storage/rg-media/trivia/leche-flan-second-photo.jpg"
                 },
                 {
                     "name": "Sorbetes, world desserts",
@@ -431,7 +454,9 @@
                     "rank": "96th of 100",
                     "year": "2024",
                     "detail": "Sorbetes placed 96th in the same April 2024 desserts list. It is the Filipino ice cream sold on the street, traditionally made with carabao's milk and jokingly called dirty ice cream.",
-                    "source": 20
+                    "source": 20,
+                    "photo": "/storage/rg-media/trivia/filipino-ice-cream.jpg",
+                    "photo_caption": "Ube ice cream"
                 },
                 {
                     "name": "Champorado",
@@ -486,7 +511,9 @@
                     "rank": "18th of 100",
                     "year": "2025",
                     "detail": "Yardstick Coffee, with several branches in Metro Manila, placed 18th in The World's 100 Best Coffee Shops 2025, the highest of four Philippine cafes. This list ranks cafes, not coffee origins, and is separate from TasteAtlas.",
-                    "source": 24
+                    "source": 24,
+                    "photo": "/storage/rg-media/trivia/coffee-in-the-philippines.jpg",
+                    "photo_caption": "A coffee heritage mural in Amadeo, Cavite"
                 },
                 {
                     "name": "El Union Coffee",
@@ -495,7 +522,9 @@
                     "rank": "61st of 100",
                     "year": "2025",
                     "detail": "El Union Coffee placed 61st in The World's 100 Best Coffee Shops 2025, the only Philippine entry outside Metro Manila.",
-                    "source": 24
+                    "source": 24,
+                    "photo": "/storage/rg-media/trivia/san-juan-la-union.jpg",
+                    "photo_caption": "San Juan, La Union"
                 },
                 {
                     "name": "Single Origin",
@@ -504,7 +533,9 @@
                     "rank": "83rd of 100",
                     "year": "2025",
                     "detail": "Single Origin, with several branches in the Metro Manila area, placed 83rd in The World's 100 Best Coffee Shops 2025.",
-                    "source": 24
+                    "source": 24,
+                    "photo": "/storage/rg-media/trivia/coffee-beans.jpg",
+                    "photo_caption": "Philippine coffee beans"
                 },
                 {
                     "name": "Crema & Cream Coffee Roasters",
@@ -513,7 +544,9 @@
                     "rank": "86th of 100",
                     "year": "2025",
                     "detail": "Crema & Cream Coffee Roasters in Quezon City placed 86th in The World's 100 Best Coffee Shops 2025.",
-                    "source": 24
+                    "source": 24,
+                    "photo": "/storage/rg-media/places/quezon-memorial-circle-quezon.jpg",
+                    "photo_caption": "Quezon City"
                 }
             ]
         },
@@ -528,7 +561,9 @@
                     "kind": "record",
                     "year": "2025",
                     "detail": "The Province of Sorsogon made a pili nut brittle measuring 144.16 square metres on 16 October 2025, during the Kasanggayahan Festival marking the province's 131st founding anniversary. It used pili nuts from across the province and sangkaka, a local sugar candy.",
-                    "source": 25
+                    "source": 25,
+                    "photo": "/storage/rg-media/trivia/pili-nuts.jpg",
+                    "photo_caption": "Pili nuts from Bicol"
                 },
                 {
                     "name": "Longest line of bowls of noodles",
@@ -545,7 +580,9 @@
                     "kind": "record",
                     "year": "2024",
                     "detail": "The National Federation of Hog Farmers displayed 313 pork dishes at Gateway Mall, Quezon City on 1 March 2024. The event, run with chefs and students, supported a Filipino pork industry hit hard by African swine fever.",
-                    "source": 27
+                    "source": 27,
+                    "photo": "/storage/rg-media/foods/cebu-city-lechon.jpg",
+                    "photo_caption": "Lechon, the best-known Filipino pork dish"
                 },
                 {
                     "name": "Longest barbecue",
@@ -553,7 +590,9 @@
                     "kind": "record",
                     "year": "2014",
                     "detail": "The people of Bayambang grilled fish along a barbecue 8,000 m long on 4 April 2014, during the Malangsi Fish-tival marking the town's 400th anniversary. It was made of 8,000 connected grills, each 1 m long.",
-                    "source": 28
+                    "source": 28,
+                    "photo": "/storage/rg-media/places/bayambang-public-market-bayambang.jpg",
+                    "photo_caption": "Bayambang, Pangasinan"
                 },
                 {
                     "name": "Largest fruit shortcake",
@@ -561,14 +600,18 @@
                     "kind": "record",
                     "year": "2004",
                     "detail": "Bakers working with the Municipality of La Trinidad made a strawberry shortcake weighing 9,622.23 kg at the La Trinidad Strawberry Festival on 20 March 2004.",
-                    "source": 29
+                    "source": 29,
+                    "photo": "/storage/rg-media/foods/la-trinidad-strawberries.jpg",
+                    "photo_caption": "La Trinidad strawberries"
                 },
                 {
                     "name": "Heaviest mango (former record)",
                     "kind": "record",
                     "year": "2009",
                     "detail": "A mango found in the Philippines held the Guinness record for the heaviest mango, at 3.435 kg, in 2009. A heavier mango from Colombia replaced it, as Guinness World Records reported in April 2021.",
-                    "source": 30
+                    "source": 30,
+                    "photo": "/storage/rg-media/places/mango-orchards-and-the-manggahan-festival-may.jpg",
+                    "photo_caption": "A mango tree in Guimaras"
                 }
             ]
         },
@@ -591,14 +634,18 @@
                     "rank": "2nd",
                     "year": "2015",
                     "detail": "In a June 2015 CNN Facebook poll asking which destination has the world's best food, the Philippines came second with 1,528 votes, behind Taiwan. It was an open reader poll, not an editors' ranking. Coverage pointed to adobo and lechon.",
-                    "source": 32
+                    "source": 32,
+                    "photo": "/storage/rg-media/foods/talisay-lechon.jpg",
+                    "photo_caption": "Lechon from Talisay, Cebu"
                 },
                 {
                     "name": "Sisig, adobo and halo-halo in Lonely Planet's Ultimate Eatlist",
                     "kind": "award",
                     "year": "2019",
                     "detail": "Philstar reported in April 2019 that adobo, sisig and halo-halo were among the 500 food experiences in Lonely Planet's Ultimate Eatlist, a ranked guide to the world's most memorable eating experiences. Sisig ranked highest of the three.",
-                    "source": 33
+                    "source": 33,
+                    "photo": "/storage/rg-media/trivia/halo-halo.jpg",
+                    "photo_caption": "Halo-halo"
                 }
             ]
         }
@@ -808,5 +855,6 @@
         "Tortang talong (Filipino eggplant omelette)",
         "Pili nut brittle, Sorsogon",
         "Pancit Malabon, Malabon City"
-    ]
+    ],
+    "hero_photo": "/storage/rg-media/trivia/boodle-fight.jpg"
 }

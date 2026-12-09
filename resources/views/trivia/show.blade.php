@@ -32,9 +32,8 @@
         $compact = $s['style'] === 'list';
         foreach ($s['items'] ?? [] as $it) {
             $it['anchor'] = Trivia::anchor((string) $it['name'], $usedAnchors);
+            // every card keeps its own photo; the hero only uses the page's hero_photo
             $it['img'] = $compact ? null : Trivia::photo($it);
-            // no hero photo of its own: the first card photo moves up to the hero (shown once)
-            if (!$hero && $it['img']) { $hero = $it['img']; $it['img'] = null; }
             $it['own'] = $compact ? null : Trivia::link($it);
             // each guide is linked once per page (six Makati restaurants need one Makati link)
             if ($it['own'] && isset($seenLinks[$it['own']['url']])) $it['own'] = null;
@@ -110,8 +109,10 @@
                             <li class="tv-item {{ $it['img'] ? 'tv-item--photo' : '' }} {{ $clip && $k >= $clip ? 'tv-item--more' : '' }}" id="{{ $it['anchor'] }}">
                                 @if($it['img'])
                                     <figure class="tv-item__img">
-                                        {!! \App\Support\Img::tag($it['img']['src'], GuideHtml::placeAlt((string) $it['name'], (string) ($it['where'] ?? '')), ['sizes' => '(min-width: 1024px) 260px, (min-width: 640px) 40vw, 100vw']) !!}
-                                        @if($it['img']['credit'] !== '')<figcaption>{{ $it['img']['credit'] }}</figcaption>@endif
+                                        {{-- photo_caption: what the photo shows when it is not the item itself (the town of a record, a dish named in a ranking) --}}
+                                        @php $pcap = trim((string) ($it['photo_caption'] ?? '')); @endphp
+                                        {!! \App\Support\Img::tag($it['img']['src'], $pcap !== '' ? $pcap : GuideHtml::placeAlt((string) $it['name'], (string) ($it['where'] ?? '')), ['sizes' => '(min-width: 1024px) 260px, (min-width: 640px) 40vw, 100vw']) !!}
+                                        @if($pcap !== '' || $it['img']['credit'] !== '')<figcaption>@if($pcap !== '')<span class="tv-item__pcap">{{ $pcap }}</span>@endif{{ $it['img']['credit'] }}</figcaption>@endif
                                     </figure>
                                 @endif
                                 <div class="tv-item__body">

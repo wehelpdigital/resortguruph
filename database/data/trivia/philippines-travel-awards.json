@@ -60,7 +60,9 @@
                         4,
                         2,
                         1
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/spots/manila-manila-bay-sunset.jpg",
+                    "photo_caption": "Manila Bay"
                 },
                 {
                     "name": "World's Leading Luxury Island Destination: Boracay",
@@ -85,7 +87,9 @@
                     "detail": "The Philippines won the world beach title in 2022 and kept it at the Dubai ceremony on 1 December 2023, according to the Department of Tourism.",
                     "source": [
                         4
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/spots/ilocos-norte-pagudpud-beaches-saud-blue-lagoon-patapat.jpg",
+                    "photo_caption": "Pagudpud, Ilocos Norte"
                 },
                 {
                     "name": "World's Leading Dive Resort: Amanpulo",
@@ -97,7 +101,9 @@
                     "source": [
                         4,
                         3
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/places/capusan-beach-cuyo.jpg",
+                    "photo_caption": "Capusan Beach, Cuyo, Palawan"
                 },
                 {
                     "name": "World's Leading Tourist Board",
@@ -107,7 +113,9 @@
                     "detail": "The first time the Department of Tourism won this world title.",
                     "source": [
                         2
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/calle-crisologo.jpg",
+                    "photo_caption": "Calle Crisologo, Vigan"
                 },
                 {
                     "name": "Global Tourism Resilience Award",
@@ -117,7 +125,9 @@
                     "detail": "A special WTA award. The Department of Tourism said it recognised the country's leadership and innovation in recovering from critical challenges and adversity.",
                     "source": [
                         4
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/commons/kawasan-falls-cebu.jpg",
+                    "photo_caption": "Kawasan Falls, Badian"
                 },
                 {
                     "name": "World's Leading Tourist Attraction: Intramuros",
@@ -148,7 +158,9 @@
                     "source": [
                         9,
                         8
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/places/tubbataha-reefs-natural-park-cagayancillo.jpg",
+                    "photo_caption": "Tubbataha Reefs, Palawan"
                 },
                 {
                     "name": "Asia's Leading Beach Destination",
@@ -159,7 +171,9 @@
                     "detail": "Named at the WTA Asia and Oceania gala in Hong Kong in October 2025, the eighth time the country has won it.",
                     "source": [
                         9
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/spots/panglao-alona-beach.jpg",
+                    "photo_caption": "Alona Beach, Panglao"
                 },
                 {
                     "name": "Asia's Leading Island Destination",
@@ -170,7 +184,9 @@
                     "detail": "The second time the country has won this regional title, at the same Hong Kong gala.",
                     "source": [
                         9
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/spots/siquijor-cambugahay-falls.jpg",
+                    "photo_caption": "Siquijor"
                 },
                 {
                     "name": "Asia's Leading Luxury Island Destination: Boracay",
@@ -180,7 +196,9 @@
                     "detail": "Boracay was named in Hong Kong in October 2025, ahead of its world title in the same category later that year.",
                     "source": [
                         9
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/attractions/willys-rock.jpg",
+                    "photo_caption": "Willy's Rock, Boracay"
                 },
                 {
                     "name": "Asia's Leading Tourist Board",
@@ -190,7 +208,9 @@
                     "detail": "One of six WTA Asia titles the country took home in 2025.",
                     "source": [
                         9
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/hundred-islands.jpg",
+                    "photo_caption": "Hundred Islands, Alaminos"
                 },
                 {
                     "name": "Travel Week Asia Readers' Choice: best dive destination in Asia",
@@ -200,7 +220,9 @@
                     "detail": "Presented in Singapore on 7 October 2025. It was the third straight year the Philippines received this award from Travel Week.",
                     "source": [
                         9
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/places/moalboal-sardine-run-moalboal.jpg",
+                    "photo_caption": "Sardine run, Moalboal"
                 },
                 {
                     "name": "Asia's Leading Tourist Attraction: Intramuros",
@@ -211,7 +233,9 @@
                     "detail": "Intramuros has won the Asia title four times: in 2016, 2020, 2022 and 2024.",
                     "source": [
                         10
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/places/fort-santiago-manila.jpg",
+                    "photo_caption": "Fort Santiago, Intramuros"
                 }
             ]
         },
@@ -246,7 +270,8 @@
                         14,
                         13,
                         11
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/spots/boracay-sunset-paraw-sailing.jpg"
                 },
                 {
                     "name": "Siargao",
@@ -271,7 +296,9 @@
                     "detail": "Listed as a group of islands rather than a single island, one of four Philippine entries in the 2024 top 10. It did not appear in the 2025 top 10.",
                     "source": [
                         14
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/places/pescador-island-moalboal.jpg",
+                    "photo_caption": "Pescador Island, Moalboal, Cebu"
                 }
             ]
         },
@@ -308,7 +335,9 @@
                         20,
                         19,
                         17
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/attractions/mount-luho.jpg",
+                    "photo_caption": "Boracay from Mount Luho"
                 },
                 {
                     "name": "Cebu in the Asia list",
@@ -319,7 +348,9 @@
                     "detail": "One of three Philippine islands in the 2019 Top 10 Islands in Asia list, with a score of 87.09.",
                     "source": [
                         20
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/trivia/cebu-malapascua.jpg",
+                    "photo_caption": "Malapascua Island, Cebu"
                 }
             ]
         }
@@ -475,5 +506,6 @@
         "Cloud 9, General Luna, Siargao",
         "Fort Santiago, Intramuros, Manila",
         "Tubbataha Reefs Natural Park, Palawan"
-    ]
+    ],
+    "hero_photo": "/storage/rg-media/attractions/nacpan-beach.jpg"
 }
