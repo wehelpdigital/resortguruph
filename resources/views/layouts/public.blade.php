@@ -700,13 +700,18 @@
     });
     // Footer hashtag cloud — all active tags from rg_tags (populated by
     // RgTagsSeeder from the published keyword pages, editable later in admin).
-    $footerHashtags = \Illuminate\Support\Facades\Cache::remember('footer_hashtags_v2_resort', 600, function () {
+    $footerHashtags = \Illuminate\Support\Facades\Cache::remember('footer_hashtags_v3_resort', 600, function () {
         if (!\Illuminate\Support\Facades\Schema::hasTable('rg_tags')) return collect();
+        // a tag whose page was merged links straight to the page that replaced it (no 301 hop on
+        // every page of the site), and a page gets one tag
         return \App\Models\RgTag::query()
             ->where('is_active', true)
             ->orderBy('position')
             ->orderByDesc('search_volume_monthly')
-            ->get(['tag', 'slug']);
+            ->get(['tag', 'slug'])
+            ->map(fn ($t) => ['tag' => $t->tag, 'slug' => ltrim(\App\Support\Redirects::target(ltrim((string) $t->slug, '/')) ?? (string) $t->slug, '/')])
+            ->unique('slug')
+            ->values();
     });
 @endphp
 

@@ -21,7 +21,7 @@ class DestinationsController extends Controller
         // /food-trip index and must never appear on /destinations.
         $keywords = RgKeyword::query()
             ->where('category', 'resort')
-            ->whereHas('seoPage', fn($q) => $q->where('is_published', true))
+            ->whereHas('seoPage', fn($q) => $q->where('is_published', true)->where(fn ($c) => $c->whereNull('canonical_url')->orWhere('canonical_url', '')->orWhereRaw("canonical_url = concat('/', slug)")))
             ->orderByDesc('search_volume_monthly')
             ->get();
 
@@ -347,7 +347,7 @@ class DestinationsController extends Controller
 
         $keywords = RgKeyword::where('cluster_tag', $cluster)
             ->where('category', 'resort')
-            ->whereHas('seoPage', fn($q) => $q->where('is_published', true))
+            ->whereHas('seoPage', fn($q) => $q->where('is_published', true)->where(fn ($c) => $c->whereNull('canonical_url')->orWhere('canonical_url', '')->orWhereRaw("canonical_url = concat('/', slug)")))
             ->orderByDesc('search_volume_monthly')
             ->get();
 
@@ -367,7 +367,7 @@ class DestinationsController extends Controller
                 $m['slug'] = $slug;
                 $m['count'] = RgKeyword::where('cluster_tag', $slug)
                     ->where('category', 'resort')
-                    ->whereHas('seoPage', fn($q) => $q->where('is_published', true))
+                    ->whereHas('seoPage', fn($q) => $q->where('is_published', true)->where(fn ($c) => $c->whereNull('canonical_url')->orWhere('canonical_url', '')->orWhereRaw("canonical_url = concat('/', slug)")))
                     ->count();
                 return $m;
             })

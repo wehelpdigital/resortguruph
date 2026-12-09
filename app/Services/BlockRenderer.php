@@ -7557,12 +7557,18 @@ class BlockRenderer
             }
             $noun = ['buys' => 'finds', 'foods' => 'dishes', 'cultures' => 'groups', 'activities' => 'experiences'][(string) ($context['hub_slug'] ?? '')] ?? 'picks';
             // every card has a photo: items with no usable photo are left out of the grid
-            $items = array_values(array_filter(array_map(function ($it) {
+            $all = array_map(function ($it) {
                 $it = (array) $it;
                 $it['images'] = array_values(array_filter((array) ($it['images'] ?? []), fn ($u) => \App\Support\GuideHtml::usable((string) preg_replace('~^https?://[^/]+(?=/storage/)~i', '', (string) $u))));
                 return $it;
-            }, (array) $items), fn ($it) => $it['images'] !== []));
-            if (!$items) return '';
+            }, (array) $items);
+            $items = array_values(array_filter($all, fn ($it) => $it['images'] !== []));
+            // ...but an item with a written page of its own is still linked, by name, under the grid
+            // (otherwise that page has no link pointing at it)
+            $hubKey = \App\Services\HubItems::hubForPath($urlPrefix);
+            $textOnly = $hubKey === null ? [] : array_values(array_filter($all, fn ($it) => $it['images'] === []
+                && ($it['slug'] ?? '') !== '' && \App\Services\HubItems::written($hubKey, (string) $it['slug'])));
+            if (!$items && !$textOnly) return '';
             $n = count($items);
             $leadAt = -1;
             if ($n >= 5) {
@@ -7573,7 +7579,7 @@ class BlockRenderer
             $out .= '<section class="rg-hub-category hx-cat" id="cat-' . $this->e($key) . '">';
             $out .= '<header class="hx-cat__head">';
             if ($icon !== '') $out .= '<span class="hx-cat__icon" aria-hidden="true">' . $icon . '</span>';
-            $out .= '<div class="min-w-0"><p class="hx-cat__count">' . $n . ' ' . $noun . '</p>';
+            $out .= '<div class="min-w-0"><p class="hx-cat__count">' . ($n + count($textOnly)) . ' ' . $noun . '</p>';
             if ($label !== '') $out .= '<h2 class="hx-cat__title">' . $label . '</h2>';
             if ($intro !== '') $out .= '<p class="hx-cat__intro">' . $intro . '</p>';
             $out .= '</div></header>';
@@ -7581,7 +7587,12 @@ class BlockRenderer
             foreach (array_values($items) as $i => $item) {
                 $out .= $this->hubItemCard((array) $item, true, $urlPrefix, $icon, $label !== '' ? html_entity_decode($label, ENT_QUOTES, 'UTF-8') : '', $i === $leadAt);
             }
-            $out .= '</div></section>' . (\App\Services\HubItems::hubForPath($urlPrefix) !== null ? $this->hubItemHashRedirect() : $this->hubItemDialog());
+            $out .= '</div>';
+            if ($textOnly) {
+                $links = array_map(fn ($it) => '<a href="' . $this->e($urlPrefix . '/' . $it['slug']) . '" class="font-semibold text-brand-700 hover:underline">' . $this->e(html_entity_decode((string) ($it['name'] ?? $it['slug']), ENT_QUOTES, 'UTF-8')) . '</a>', $textOnly);
+                $out .= '<p class="mt-4 text-sm text-slate-600">' . ($items ? 'Also in this guide: ' : '') . implode(', ', $links) . '</p>';
+            }
+            $out .= '</section>' .(\App\Services\HubItems::hubForPath($urlPrefix) !== null ? $this->hubItemHashRedirect() : $this->hubItemDialog());
         }
         return $out;
     }

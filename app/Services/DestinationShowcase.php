@@ -68,10 +68,12 @@ class DestinationShowcase
 
     public function index(): array
     {
-        return Cache::remember('dest_showcase_v2', 600, function () {
+        return Cache::remember('dest_showcase_v3', 600, function () {
             $meta = DestinationsController::clusterMetadata();
             $kw = DB::table('rg_keywords as k')->join('rg_seo_pages as p', 'p.keyword_id', '=', 'k.id')
                 ->where('p.is_published', 1)->where('k.category', 'resort')
+                // near-twin pages that name another page as canonical are not listed (they are not in the sitemap)
+                ->where(fn ($c) => $c->whereNull('p.canonical_url')->orWhere('p.canonical_url', '')->orWhereRaw("p.canonical_url = concat('/', p.slug)"))
                 ->orderByDesc('k.search_volume_monthly')
                 ->get(['k.id', 'k.phrase', 'k.slug', 'k.cluster_tag', 'k.search_volume_monthly']);
             $byCluster = $kw->groupBy('cluster_tag');
@@ -120,7 +122,7 @@ class DestinationShowcase
     /** Everything the region page needs beyond the controller's keyword list. */
     public function region(string $slug, $keywords): array
     {
-        return Cache::remember('dest_region_v7_' . $slug, 600, function () use ($slug, $keywords) {
+        return Cache::remember('dest_region_v8_' . $slug, 600, function () use ($slug, $keywords) {
             $meta = DestinationsController::clusterMetadata()[$slug];
             $ids = $keywords->pluck('id')->all();
 
@@ -193,7 +195,9 @@ class DestinationShowcase
 
             $others = [];
             $counts = DB::table('rg_keywords as k')->join('rg_seo_pages as p', 'p.keyword_id', '=', 'k.id')
-                ->where('p.is_published', 1)->where('k.category', 'resort')->groupBy('k.cluster_tag')
+                ->where('p.is_published', 1)->where('k.category', 'resort')
+                ->where(fn ($c) => $c->whereNull('p.canonical_url')->orWhere('p.canonical_url', '')->orWhereRaw("p.canonical_url = concat('/', p.slug)"))
+                ->groupBy('k.cluster_tag')
                 ->select('k.cluster_tag', DB::raw('count(*) c'))->pluck('c', 'cluster_tag');
             foreach (self::FACTS as $s => $f) {
                 if ($s === $slug || empty($counts[$s]) || !isset(DestinationsController::clusterMetadata()[$s])) continue;

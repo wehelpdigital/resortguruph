@@ -13,7 +13,7 @@ class SitemapController extends Controller
 {
     public function index()
     {
-        $xml = Cache::remember('rg.sitemap.v12.' . request()->getHost(), 3600, function () {
+        $xml = Cache::remember('rg.sitemap.v13.' . request()->getHost(), 3600, function () {
             $guideImages = $this->guideImages();
             $photo = fn ($path) => ($path = trim((string) $path)) !== '' && \App\Support\GuideHtml::usable($p = preg_match('~^(https?:)?//|^/~', $path) ? $path : '/storage/' . ltrim($path, '/')) ? [\App\Support\Img::absolute($p)] : [];
             // lastmod only where the date is real: the newest edit of what a listing page shows, a static
@@ -42,6 +42,11 @@ class SitemapController extends Controller
                 ['loc' => route('contact'), 'lastmod' => $staticAt('contact'), 'priority' => '0.4'],
                 ['loc' => route('terms'), 'lastmod' => $staticAt('terms'), 'priority' => '0.2'],
                 ['loc' => route('privacy'), 'lastmod' => $staticAt('privacy'), 'priority' => '0.2'],
+                // linked from every page's header or footer
+                ['loc' => route('food-trip.index'), 'lastmod' => null, 'priority' => '0.7'],
+                ['loc' => route('business.inquiry'), 'lastmod' => null, 'priority' => '0.3'],
+                ['loc' => route('about.logo'), 'lastmod' => null, 'priority' => '0.2'],
+                ['loc' => route('sitemap.page'), 'lastmod' => null, 'priority' => '0.2'],
             ];
 
             // Travel essentials guides
