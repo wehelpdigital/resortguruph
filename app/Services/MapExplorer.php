@@ -161,7 +161,7 @@ class MapExplorer
                 $cover = $f->cover_image_path ? '/storage/' . ltrim((string) $f->cover_image_path, '/') : '';
                 $fiestas[] = [
                     'title' => (string) $f->name, 'town' => (string) $f->city_or_town, 'month' => (int) $f->month,
-                    'when' => (string) ($f->date_label ?: ''), 'url' => route('fiestas.show', $f->slug),
+                    'when' => (string) ($f->date_label ?: ''), 'url' => route('fiestas.show', $f->slug, false),
                     'blurb' => Str::limit((string) $f->summary, 140), 'photo' => $cover !== '' ? $this->photo($cover) : null,
                 ];
             }
