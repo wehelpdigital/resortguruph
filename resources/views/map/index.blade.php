@@ -171,10 +171,11 @@
     .mx-lrow__img img { width: 100%; height: 100%; object-fit: cover; }
     .mx-lrow__img svg { width: 1.4rem; height: 1.4rem; }
     .mx-lrow__b { min-width: 0; flex: 1; }
-    .mx-lrow__t { font-weight: 700; font-size: .9rem; color: #0b1b2b; }
-    .mx-lrow__s { font-size: .74rem; color: #64748b; }
-    .mx-lrow__p { font-size: .78rem; color: #475569; line-height: 1.45; margin-top: .15rem; }
+    .mx-lrow__t { display: block; font-weight: 700; font-size: .9rem; color: #0b1b2b; }
+    .mx-lrow__s { display: block; font-size: .74rem; color: #64748b; }
+    .mx-lrow__p { display: block; font-size: .78rem; color: #475569; line-height: 1.45; margin-top: .15rem; }
     .mx-lrow > svg { width: 1rem; height: 1rem; color: #94a3b8; flex: none; }
+    .mx-month svg { width: 1.4rem; height: 1.4rem; }
     .mx-month { width: 3.6rem; height: 3.6rem; border-radius: .8rem; flex: none; display: grid; place-items: center; background: #fdeef5; color: #be185d; font-weight: 800; font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; }
     .mx-known { display: flex; flex-wrap: wrap; gap: .45rem; }
     .mx-known a { display: inline-flex; align-items: center; gap: .4rem; padding: .45rem .75rem; border-radius: 999px; border: 1px solid #e2e8f0; font-size: .8rem; font-weight: 600; color: #0b1b2b; animation: mxUp .4s both; }
@@ -318,7 +319,8 @@
         pin: '<path d="M12 21s-7-7.5-7-13a7 7 0 0 1 14 0c0 5.5-7 13-7 13z"/><circle cx="12" cy="8" r="2.5"/>',
         bowl: '<path d="M4 11h16a8 8 0 0 1-16 0z"/><path d="M9 7V4M12 7V4M15 7V4"/>',
         arrow: '<path d="M5 12h14M13 5l7 7-7 7"/>',
-        town: '<path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/>'
+        town: '<path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/>',
+        fest: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/>'
     };
     function svg(k, cls) { return '<svg' + (cls ? ' class="' + cls + '"' : '') + ' viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICON[k] + '</svg>'; }
     function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -401,15 +403,16 @@
     svgEl.addEventListener('pointerdown', function (e) {
         pointers[e.pointerId] = [e.clientX, e.clientY]; moved = false;
         drag = { x: e.clientX, y: e.clientY, vb: vb.slice(), dist: null };
-        try { svgEl.setPointerCapture(e.pointerId); } catch (x) {}
+        // no pointer capture yet: a captured pointer sends the click to the svg, not the province
     });
+    function capture(id) { try { svgEl.setPointerCapture(+id); } catch (x) {} }
     svgEl.addEventListener('pointermove', function (e) {
         if (!pointers[e.pointerId] || !drag) return;
         pointers[e.pointerId] = [e.clientX, e.clientY];
         var ids = Object.keys(pointers), r = mapBox.getBoundingClientRect();
         if (ids.length === 2) {
             var a = pointers[ids[0]], b = pointers[ids[1]], d = Math.hypot(a[0] - b[0], a[1] - b[1]);
-            if (!drag.dist) { drag.dist = d; drag.vb = vb.slice(); return; }
+            if (!drag.dist) { drag.dist = d; drag.vb = vb.slice(); ids.forEach(capture); return; }
             var f = d / drag.dist, cx = (a[0] + b[0]) / 2, cy = (a[1] + b[1]) / 2;
             var px = drag.vb[0] + (cx - r.left) / r.width * drag.vb[2], py = drag.vb[1] + (cy - r.top) / r.height * drag.vb[3];
             var nw = Math.max(18, Math.min(home()[2] * 1.35, drag.vb[2] / f)), k = drag.vb[2] / nw;
@@ -417,6 +420,7 @@
         }
         var dx = e.clientX - drag.x, dy = e.clientY - drag.y;
         if (!moved && Math.hypot(dx, dy) < 6) return;
+        if (!moved) capture(e.pointerId);
         moved = true; mapBox.classList.add('is-drag'); hideTip();
         setVB([drag.vb[0] - dx / r.width * drag.vb[2], drag.vb[1] - dy / r.height * drag.vb[3], drag.vb[2], drag.vb[3]]);
     });
@@ -585,7 +589,7 @@
         }
         if (k === 'fest') {
             return '<h3 class="mx-h3">Festivals in ' + esc(d.name) + '</h3><div class="mx-rows">' + d.fiestas.map(function (f, i) {
-                return '<a class="mx-lrow" href="' + esc(f.url) + '"' + delay(i) + '>' + (f.photo ? '<span class="mx-lrow__img">' + img(f.photo, f.title) + '</span>' : '<span class="mx-month">' + (MONTHS[f.month] || '') + '</span>') + '<span class="mx-lrow__b"><span class="mx-lrow__t">' + esc(f.title) + '</span><span class="mx-lrow__s">' + esc([f.town, f.when || MONTHS[f.month]].filter(Boolean).join(' · ')) + '</span>' + (f.blurb ? '<span class="mx-lrow__p">' + esc(f.blurb) + '</span>' : '') + '</span>' + svg('arrow') + '</a>';
+                return '<a class="mx-lrow" href="' + esc(f.url) + '"' + delay(i) + '>' + (f.photo ? '<span class="mx-lrow__img">' + img(f.photo, f.title) + '</span>' : (MONTHS[f.month] ? '<span class="mx-month">' + MONTHS[f.month] + '</span>' : '<span class="mx-month mx-month--icon">' + svg('fest') + '</span>')) + '<span class="mx-lrow__b"><span class="mx-lrow__t">' + esc(f.title) + '</span><span class="mx-lrow__s">' + esc([f.town, f.when || MONTHS[f.month]].filter(Boolean).join(' · ')) + '</span>' + (f.blurb ? '<span class="mx-lrow__p">' + esc(f.blurb) + '</span>' : '') + '</span>' + svg('arrow') + '</a>';
             }).join('') + '</div>';
         }
         if (k === 'food') {
