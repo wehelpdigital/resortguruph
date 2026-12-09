@@ -1,0 +1,480 @@
+{
+    "order": 8,
+    "slug": "philippine-national-symbols",
+    "h1": "National Symbols of the Philippines: What the Law Recognises",
+    "meta_title": "National Symbols of the Philippines: What the Law Says",
+    "meta_description": "Which national symbols of the Philippines are set by law, from the flag and sampaguita to the Philippine eagle, and which ones, like the carabao, are not.",
+    "card_title": "Philippine National Symbols",
+    "card_blurb": "The flag, anthem, flower, tree, bird and gem set by law, the popular symbols no law declares, and why there is no official national hero.",
+    "checked": "December 2026",
+    "intro": "Philippine law sets only a handful of national symbols. The Flag and Heraldic Code of 1998 (Republic Act 8491) covers the flag, the anthem Lupang Hinirang, the national motto, the coat of arms and the Great Seal, and the 1987 Constitution names Filipino as the national language. Proclamations name the sampaguita as the national flower and the narra as the national tree (1934), the Philippine eagle as the national bird (1995) and the Philippine pearl as the national gem (1996). Two later laws added arnis as the national martial art and sport (2009) and Filipino Sign Language as the national sign language (2018).\n\nMany symbols taught in school have no such basis. GMA News reported in 2012 that the carabao, mango, anahaw and bangus have no legislative basis, and no law, executive order or proclamation has named any Filipino the national hero, Jose Rizal included. A 2014 House bill would have made the carabao, adobo, the jeepney and many others official, but it did not become law.\n\nThe page lists the symbols set by the Constitution and by Republic Acts first, then the four set by proclamation, then the popular symbols with no legal basis, the national hero question and the bills that tried to add new symbols.",
+    "highlights": [
+        {
+            "big": "1934",
+            "label": "sampaguita and narra declared by Proclamation No. 652"
+        },
+        {
+            "big": "1998",
+            "label": "Flag and Heraldic Code, Republic Act 8491"
+        },
+        {
+            "big": "9",
+            "label": "heroes recommended in 1995, never proclaimed"
+        },
+        {
+            "big": "26",
+            "label": "symbols proposed in House Bill 3926 of 2014"
+        }
+    ],
+    "sections": [
+        {
+            "heading": "Symbols set by the Constitution and by Republic Acts",
+            "intro": "These eight symbols rest on the 1987 Constitution or on an act of Congress. Five of them come from Republic Act 8491, the Flag and Heraldic Code of the Philippines, approved on 12 February 1998.",
+            "style": "list",
+            "items": [
+                {
+                    "name": "National flag",
+                    "kind": "heritage",
+                    "year": "1998",
+                    "detail": "Section 4 of Republic Act 8491 describes the flag as blue, white and red with an eight-rayed golden-yellow sun and three five-pointed stars. Flown from a pole, it shows the blue field on top in peace and the red field on top in time of war. The law names 28 May as National Flag Day and declares 28 May to 12 June each year as Flag Days. The 1898 proclamation of independence ties the three stars to the principal islands and the eight rays to eight provinces.",
+                    "source": [
+                        1,
+                        16
+                    ]
+                },
+                {
+                    "name": "National anthem: Lupang Hinirang",
+                    "kind": "heritage",
+                    "year": "1998",
+                    "detail": "Section 35 of RA 8491 names the anthem Lupang Hinirang, and Section 37 requires it to follow the musical arrangement and composition of Julian Felipe. The law sets out the Filipino lyrics and says the anthem shall always be sung in the national language, within or outside the country. Under the 1987 Constitution, a new anthem or national seal can be adopted only by a law that the people ratify in a national referendum.",
+                    "source": [
+                        1,
+                        2
+                    ]
+                },
+                {
+                    "name": "National motto: Maka-Diyos, Maka-tao, Makakalikasan at Makabansa",
+                    "kind": "heritage",
+                    "year": "1998",
+                    "detail": "Section 40 of RA 8491 sets the national motto as Maka-Diyos, Maka-tao, Makakalikasan at Makabansa: for God, for people, for nature and for country. The motto also appears on the Great Seal.",
+                    "source": 1
+                },
+                {
+                    "name": "National coat of arms",
+                    "kind": "heritage",
+                    "year": "1946, reaffirmed 1998",
+                    "detail": "Section 41 of RA 8491 describes the arms in heraldic terms: a shield divided into blue and red halves, a white chief with three stars and, at the centre, a white oval with an eight-rayed sun. A scroll below carries the words Republika ng Pilipinas. The arms were first adopted on 3 July 1946 under Commonwealth Act No. 731 and reaffirmed by the 1998 law.",
+                    "source": [
+                        1,
+                        7
+                    ]
+                },
+                {
+                    "name": "Great Seal of the Philippines",
+                    "kind": "heritage",
+                    "year": "1998",
+                    "detail": "Section 42 of RA 8491 makes the Great Seal circular, with the coat of arms, minus its scroll, inside a double circle bearing the words Republika ng Pilipinas. The seal also bears the national motto.",
+                    "source": 1
+                },
+                {
+                    "name": "National language: Filipino",
+                    "kind": "heritage",
+                    "year": "1987",
+                    "detail": "Article XIV, Section 6 of the 1987 Constitution says the national language of the Philippines is Filipino, to be developed on the basis of existing Philippine and other languages. Section 7 makes Filipino and, until otherwise provided by law, English the official languages, with the regional languages as auxiliary official languages in their regions. Spanish and Arabic are to be promoted on a voluntary and optional basis.",
+                    "source": 2
+                },
+                {
+                    "name": "National martial art and sport: arnis",
+                    "kind": "heritage",
+                    "year": "2009",
+                    "detail": "Republic Act 9850, signed by President Gloria Macapagal-Arroyo on 11 December 2009, declares arnis the Philippine National Martial Art and Sport. The law describes arnis, also known as eskrima or kali, as an indigenous martial art of swinging and twirling movements, practised with one or two sticks or with bare hands and feet. It makes the Philippine Sports Commission the lead agency and arnis the first competition on the first day of the Palarong Pambansa.",
+                    "source": 3
+                },
+                {
+                    "name": "National sign language: Filipino Sign Language",
+                    "kind": "heritage",
+                    "year": "2018",
+                    "detail": "Republic Act 11106, the Filipino Sign Language Act, signed on 30 October 2018, declares Filipino Sign Language (FSL) the national sign language of the Philippines. It makes FSL the language of instruction in deaf education, the official language of legal interpreting for deaf people and the language of interpreting in broadcast media, with FSL insets required in news and public affairs programmes.",
+                    "source": 4
+                }
+            ]
+        },
+        {
+            "heading": "Set by proclamation: the national flower, tree, bird and gem",
+            "intro": "Four nature symbols come from executive proclamations rather than acts of Congress: two from a single 1934 proclamation of the American governor-general and two signed by President Fidel V. Ramos in the 1990s.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Sampaguita, the national flower",
+                    "where": "Philippines",
+                    "kind": "nature",
+                    "year": "1934",
+                    "detail": "Proclamation No. 652, issued by Governor-General Frank Murphy on 1 February 1934, named the sampaguita (Jasminum sambac) the national flower. GMA News counts it among the handful of officially recognised national symbols. The 2026 Senate bill that would make the waling-waling the national orchid states that it leaves the sampaguita's status under Proclamation No. 652 unchanged.",
+                    "source": [
+                        7,
+                        8,
+                        12
+                    ]
+                },
+                {
+                    "name": "Narra, the national tree",
+                    "where": "Philippines",
+                    "kind": "nature",
+                    "year": "1934",
+                    "detail": "The same Proclamation No. 652 of 1 February 1934 named the narra (Pterocarpus indicus) the national tree. With the sampaguita, the Philippine eagle and the Philippine pearl, it is one of the few nature symbols that GMA News lists as officially recognised.",
+                    "source": [
+                        7,
+                        8
+                    ]
+                },
+                {
+                    "name": "Philippine eagle, the national bird",
+                    "where": "Philippines",
+                    "kind": "nature",
+                    "year": "1995",
+                    "detail": "Proclamation No. 615, signed by President Fidel V. Ramos on 4 July 1995, declared the Philippine eagle the national bird. Its preamble calls the eagle a natural treasure found only in the Philippines and the best biological indicator of the quality of forest ecosystems, and links its strength, uniqueness and love of freedom to the Filipino people. The proclamation does not name any earlier national bird.",
+                    "source": 5
+                },
+                {
+                    "name": "Philippine pearl, the national gem",
+                    "where": "Philippines",
+                    "kind": "nature",
+                    "year": "1996",
+                    "detail": "Proclamation No. 905, signed by President Ramos on 15 October 1996 on the recommendation of the Department of Tourism, declared the Philippine pearl, also known as the South Sea pearl, the national gem. Its preamble calls the pearl a distinctive part of the country's socio-economic and cultural tradition. It also credits the local pearl industry with the world's largest pearl, known as the Pearl of Allah or Pearl of Lao Tze.",
+                    "source": 6
+                }
+            ]
+        },
+        {
+            "heading": "Popular national symbols that no law declares",
+            "intro": "These are often given as national symbols in schoolbooks and online, but no law or proclamation declares them. GMA News reported in 2012 that the popular national animal, fruit, leaf and fish have no legislative basis and were passed on as tradition. Most of them were on House Bill 3926 of 2014, which sought to make them official and did not become law.",
+            "style": "list",
+            "items": [
+                {
+                    "name": "Carabao (national animal)",
+                    "kind": "nature",
+                    "detail": "The carabao, the water buffalo of Philippine farms, is widely called the national animal, but GMA News reported in 2012 that it has no legislative basis. The Inquirer noted in 2014 that it is not the official national animal and was among the icons House Bill 3926 sought to declare.",
+                    "source": [
+                        8,
+                        9
+                    ]
+                },
+                {
+                    "name": "Bangus or milkfish (national fish)",
+                    "kind": "nature",
+                    "detail": "Bangus is the usual answer for the national fish, yet GMA News found no law that declares it. It was on the list of symbols in House Bill 3926 of 2014.",
+                    "source": [
+                        8,
+                        9
+                    ]
+                },
+                {
+                    "name": "Mango (national fruit)",
+                    "kind": "nature",
+                    "detail": "The mango is often called the national fruit, but GMA News found no legislative basis for it. House Bill 3926 of 2014 listed it among the symbols it wanted to make official.",
+                    "source": [
+                        8,
+                        9
+                    ]
+                },
+                {
+                    "name": "Anahaw (national leaf)",
+                    "kind": "nature",
+                    "detail": "The anahaw, a fan palm, is commonly named the national leaf. GMA News counts it among the popular symbols with no legislative basis, and it was also on the 2014 House bill.",
+                    "source": [
+                        8,
+                        9
+                    ]
+                },
+                {
+                    "name": "Nipa hut or bahay kubo (national house)",
+                    "kind": "heritage",
+                    "detail": "The nipa hut appears on many lists as the national house. The Inquirer reported in 2014 that it was one of the icons House Bill 3926 sought to declare officially, and the bill did not become law.",
+                    "source": [
+                        9,
+                        7
+                    ]
+                },
+                {
+                    "name": "Barong tagalog and saya (national costume)",
+                    "kind": "heritage",
+                    "detail": "The barong tagalog for men and the saya for women are often given as the national costume. The Inquirer listed them in 2014 among the popular icons that House Bill 3926 sought to make official, and that bill did not become law.",
+                    "source": [
+                        9,
+                        7
+                    ]
+                },
+                {
+                    "name": "Cariñosa (national dance)",
+                    "kind": "heritage",
+                    "detail": "The cariñosa is often called the national dance, but the Inquirer noted in 2014 that it had yet to be recognised officially. Wikipedia's survey of the national symbols lists both the cariñosa and the tinikling as unofficial.",
+                    "source": [
+                        9,
+                        7
+                    ]
+                },
+                {
+                    "name": "Adobo (national dish)",
+                    "kind": "dish",
+                    "detail": "Adobo is the dish most often named as the national food. House Bill 3926, filed in 2014 by Bohol Representative Rene Relampagos, would have made it official, but the bill did not become law.",
+                    "source": [
+                        9,
+                        7
+                    ]
+                },
+                {
+                    "name": "Jeepney (national vehicle)",
+                    "kind": "heritage",
+                    "detail": "The same 2014 bill proposed the jeepney, or dyip, as the national vehicle. Wikipedia's survey lists it among the popular symbols without legal status.",
+                    "source": [
+                        9,
+                        7
+                    ]
+                },
+                {
+                    "name": "Bakya (national footwear)",
+                    "kind": "heritage",
+                    "detail": "The bakya, the wooden clog, was on the 2014 list of icons that House Bill 3926 sought to declare officially. The bill stayed in committee and did not become law.",
+                    "source": [
+                        9,
+                        7
+                    ]
+                },
+                {
+                    "name": "Sipa (the former national sport of older lists)",
+                    "kind": "heritage",
+                    "detail": "GMA News described sipa in 2012 as the former national sport, now replaced by arnis. Arnis is the sport named in law, through Republic Act 9850 of 2009, and Wikipedia's survey lists sipa among the unofficial symbols.",
+                    "source": [
+                        8,
+                        3,
+                        7
+                    ]
+                }
+            ]
+        },
+        {
+            "heading": "Is Jose Rizal the official national hero?",
+            "intro": "No. The National Commission for Culture and the Arts (NCCA) says no law, executive order or proclamation has officially proclaimed any Filipino historical figure a national hero, and the National Historical Commission of the Philippines (NHCP) says the title is granted through public acclamation.",
+            "style": "list",
+            "items": [
+                {
+                    "name": "Jose Rizal",
+                    "kind": "person",
+                    "detail": "Rizal is the national hero by acclamation, not by law: NHCP chief history researcher Alvin Alcid told VERA Files in 2019 that an official declaration would only formalise what Filipinos already accept. Republic Act 1425 of 1956, the Rizal Law, requires his life and works to be taught in schools and calls him the national hero only in its preamble. His death anniversary, 30 December, was made Rizal Day by Act No. 345 of the Philippine Commission in 1902.",
+                    "source": [
+                        11,
+                        7
+                    ]
+                },
+                {
+                    "name": "Andres Bonifacio",
+                    "kind": "person",
+                    "detail": "Like Rizal, Bonifacio has what the NCCA calls implied recognition as a national hero, through laws that honour him rather than one that names him. His birth anniversary, 30 November, is a holiday. House Bill 2762, filed in 2016 to proclaim Rizal and Bonifacio national heroes, stayed in committee until the 17th Congress ended in 2019.",
+                    "source": [
+                        11,
+                        10
+                    ]
+                },
+                {
+                    "name": "The National Heroes Committee and its nine names",
+                    "kind": "record",
+                    "year": "1995",
+                    "detail": "President Fidel V. Ramos created the National Heroes Committee in 1993 to study, evaluate and recommend national heroes. In 1995 it recommended nine: Jose Rizal, Andres Bonifacio, Emilio Aguinaldo, Apolinario Mabini, Marcelo H. del Pilar, Sultan Dipatuan Kudarat, Juan Luna, Melchora Aquino and Gabriela Silang. No action followed, which the NCCA put down to a probable flood of requests for other figures.",
+                    "source": [
+                        11,
+                        7
+                    ]
+                },
+                {
+                    "name": "What makes a national hero: the 1995 criteria",
+                    "kind": "record",
+                    "year": "1995",
+                    "detail": "A November 1995 document of the National Historical Institute, now the NHCP, describes heroes as people who conceive of a nation and struggle for its freedom and who contribute to the quality of life and destiny of the nation. It adds that a hero thinks of the future, especially of future generations. The NHCP says the national hero title comes from these guidelines and is granted through public acclamation.",
+                    "source": 10
+                }
+            ]
+        },
+        {
+            "heading": "Proposed symbols in bills that have not become law",
+            "intro": "For a national symbol to be official it needs an enabling law passed by both houses of Congress and signed by the President, as GMA News explained in 2012. These are the proposals news reports followed; none had become law when this page was checked.",
+            "style": "list",
+            "items": [
+                {
+                    "name": "House Bill 3926, the Philippine National Symbols Act of 2014",
+                    "kind": "record",
+                    "year": "2014",
+                    "detail": "Filed on 17 February 2014 by Bohol Representative Rene Relampagos, the bill listed 26 national symbols, among them Jose Rizal as sole national hero, the carabao, bangus, mango, anahaw, adobo, the jeepney, the nipa hut, the cariñosa, the barong tagalog and saya, and the bakya. It was pending before the House committee on revision of laws when the Inquirer reported on it and did not become law.",
+                    "source": [
+                        9,
+                        7
+                    ]
+                },
+                {
+                    "name": "Waling-waling as a second national flower (2012 to 2013)",
+                    "kind": "record",
+                    "year": "2013",
+                    "detail": "A measure to make the waling-waling orchid a national flower alongside the sampaguita, House Bill 5655 by Davao Representative Mylene Garcia-Albano, passed both houses in the 15th Congress. President Benigno Aquino III vetoed it on 26 March 2013.",
+                    "source": [
+                        8,
+                        12,
+                        7
+                    ]
+                },
+                {
+                    "name": "Waling-waling as the national orchid (Senate Bill 2092)",
+                    "kind": "record",
+                    "year": "2026",
+                    "detail": "The Senate approved Senate Bill 2092 of Senator Loren Legarda on third and final reading, 13 votes to none, on 17 June 2026, during a special session. The bill would declare the waling-waling (Vanda sanderiana) the national orchid while keeping the sampaguita as the national flower, with the DENR leading its conservation and the National Museum promoting it. It still needed House approval and the President's signature, and no enactment had been reported when this page was checked.",
+                    "source": [
+                        12,
+                        13,
+                        8
+                    ]
+                },
+                {
+                    "name": "Baybayin as the national writing system",
+                    "kind": "record",
+                    "year": "2018",
+                    "detail": "House Bill 1022, the National Writing System Act of Pangasinan Representative Leopoldo Bataoil, was approved by the House committee on basic education and culture in April 2018. It would declare baybayin, a pre-Spanish script, the national writing system and require it on locally produced food labels, street and public building signs and newspaper names. Wikipedia notes that it was still awaiting Senate action and a presidential signature in 2019.",
+                    "source": [
+                        14,
+                        7
+                    ]
+                },
+                {
+                    "name": "Balangay as the national boat",
+                    "kind": "record",
+                    "year": "2019",
+                    "detail": "House Bill 7070, declaring the balangay the national boat, was approved on third and final reading in the House in January 2019, while its Senate counterpart was still pending as the 17th Congress neared its end. GMA News describes the balangay as the first wooden watercraft excavated in Southeast Asia and the source of the word barangay. An earlier bill, House Bill 6366, had passed the House in 2016.",
+                    "source": [
+                        15,
+                        7
+                    ]
+                }
+            ]
+        }
+    ],
+    "did_you_know": [
+        "The 1898 proclamation of independence says the flag's three stars stand for the three principal islands, named as Luzon, Mindanao and Panay, and its eight rays for eight provinces; sources disagree on which eight.",
+        "RA 8491 says the national anthem shall always be sung in the national language, within or outside the country.",
+        "Flown from a pole, the Philippine flag shows its red field on top in time of war.",
+        "The 1987 Constitution allows a new national anthem or national seal only through a law that the people ratify in a national referendum.",
+        "Proclamation No. 905 credits the Philippine pearl industry with the world's largest pearl, the Pearl of Allah or Pearl of Lao Tze.",
+        "Republic Act 9850 makes arnis the first competition on the first day of the Palarong Pambansa."
+    ],
+    "faq": [
+        {
+            "q": "What are the official national symbols of the Philippines?",
+            "a": "The flag, the anthem Lupang Hinirang, the motto, the coat of arms and the Great Seal (RA 8491), the Filipino language (1987 Constitution), the sampaguita and narra (1934), the Philippine eagle (1995), the Philippine pearl (1996), arnis (2009) and Filipino Sign Language (2018)."
+        },
+        {
+            "q": "Is the carabao the national animal of the Philippines?",
+            "a": "Not officially. GMA News reported in 2012 that the carabao, like the mango, anahaw and bangus, has no legislative basis, and a 2014 House bill that would have declared it did not become law."
+        },
+        {
+            "q": "Is Jose Rizal officially the national hero?",
+            "a": "No law, executive order or proclamation names any Filipino the national hero. Rizal holds the title by public acclamation, and the Rizal Law of 1956 calls him the national hero only in its preamble."
+        },
+        {
+            "q": "What is the national flower of the Philippines?",
+            "a": "The sampaguita, named by Proclamation No. 652 of 1934. In June 2026 the Senate passed a bill to make the waling-waling the national orchid while keeping the sampaguita as the national flower; it had not become law when this page was checked."
+        },
+        {
+            "q": "What is the national sport of the Philippines?",
+            "a": "Arnis, declared the national martial art and sport by Republic Act 9850 in 2009. Sipa, called the national sport in older lists, has no legal status."
+        },
+        {
+            "q": "What do the sun and stars on the Philippine flag mean?",
+            "a": "The 1898 proclamation of independence says the three stars stand for the principal islands, named as Luzon, Mindanao and Panay, and the eight rays for eight provinces. The Panay star is now read as the whole Visayas."
+        }
+    ],
+    "sources": [
+        {
+            "title": "Republic Act No. 8491: Flag and Heraldic Code of the Philippines",
+            "publisher": "The LawPhil Project",
+            "url": "https://lawphil.net/statutes/repacts/ra1998/ra_8491_1998.html"
+        },
+        {
+            "title": "The 1987 Constitution of the Republic of the Philippines",
+            "publisher": "The LawPhil Project",
+            "url": "https://lawphil.net/consti/cons1987.html"
+        },
+        {
+            "title": "Republic Act No. 9850: An Act Declaring Arnis as the National Martial Art and Sport of the Philippines",
+            "publisher": "The LawPhil Project",
+            "url": "https://lawphil.net/statutes/repacts/ra2009/ra_9850_2009.html"
+        },
+        {
+            "title": "Republic Act No. 11106: The Filipino Sign Language Act",
+            "publisher": "The LawPhil Project",
+            "url": "https://lawphil.net/statutes/repacts/ra2018/ra_11106_2018.html"
+        },
+        {
+            "title": "Proclamation No. 615, s. 1995: Declaring the Philippine Eagle as the National Bird of the Philippines",
+            "publisher": "The LawPhil Project",
+            "url": "https://lawphil.net/executive/proc/proc1995/proc_615_1995.html"
+        },
+        {
+            "title": "Proclamation No. 905, s. 1996: Declaring the Philippine Pearl, otherwise known as the South Sea Pearl, as the National Gem",
+            "publisher": "The LawPhil Project",
+            "url": "https://lawphil.net/executive/proc/proc1996/proc_905_1996.html"
+        },
+        {
+            "title": "National symbols of the Philippines",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/National_symbols_of_the_Philippines"
+        },
+        {
+            "title": "'Rizal is not our official national hero' and other facts about PHL's national symbols",
+            "publisher": "GMA News",
+            "url": "https://www.gmanetwork.com/news/lifestyle/artandculture/256043/rizal-is-not-our-official-national-hero-and-other-facts-about-phl-s-national-symbols/story"
+        },
+        {
+            "title": "Bill seeks to make adobo, jeepney, carabao as PH national symbols",
+            "publisher": "Inquirer.net",
+            "url": "https://newsinfo.inquirer.net/581281/bill-seeks-to-make-adobo-jeepney-carabao-as-ph-national-symbols"
+        },
+        {
+            "title": "In the Know: We have no 'national hero'",
+            "publisher": "Philippine Daily Inquirer",
+            "url": "https://newsinfo.inquirer.net/537475/in-the-know-we-have-no-national-hero"
+        },
+        {
+            "title": "VERA FILES FACT CHECK: School textbooks enshrine Jose Rizal as national hero needs context",
+            "publisher": "VERA Files",
+            "url": "https://verafiles.org/articles/vera-files-fact-check-school-textbooks-enshrine-jose-rizal-n"
+        },
+        {
+            "title": "Senate passes Legarda's bill declaring Waling-waling as National Orchid",
+            "publisher": "Office of Senator Loren Legarda",
+            "url": "https://lorenlegarda.com.ph/senate-passes-legardas-bill-declaring-waling-waling-as-national-orchid/"
+        },
+        {
+            "title": "Senate OKs bill declaring Waling-waling as Philippines' national orchid",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2026/06/17/senate-oks-bill-declaring-waling-waling-as-philippines-national-orchid"
+        },
+        {
+            "title": "House panel approves use of Baybayin as country's national writing system",
+            "publisher": "Philstar.com",
+            "url": "https://www.philstar.com/headlines/2018/04/23/1808717/house-panel-approves-use-baybayin-countrys-official-writing-system"
+        },
+        {
+            "title": "Bill to declare 'balangay' as national boat awaits fate as Congress resumes session next week",
+            "publisher": "GMA News",
+            "url": "https://www.gmanetwork.com/news/topstories/nation/694808/bill-to-declare-balangay-as-national-boat-awaits-fate-as-congress-resumes-session-next-week/story"
+        },
+        {
+            "title": "Flag of the Philippines",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Flag_of_the_Philippines"
+        }
+    ],
+    "photo_queries": [
+        "Philippine eagle, Philippine Eagle Center, Davao City",
+        "Sampaguita garlands, Philippines",
+        "Narra tree, Philippines",
+        "Philippine flag at the Aguinaldo Shrine, Kawit, Cavite",
+        "Rizal Monument, Rizal Park, Manila"
+    ]
+}

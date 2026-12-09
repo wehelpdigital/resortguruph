@@ -257,6 +257,10 @@
     .activity-theme-water .activity-bg-layer-2 { background: linear-gradient(135deg, #06b6d4 0%, #134e4a 100%); }
     .activity-theme-water .activity-bg-layer-3 { background: linear-gradient(135deg, #38bdf8 0%, #1e3a8a 100%); }
 
+    .activity-theme-nature .activity-bg-layer-1 { background: linear-gradient(135deg, #059669 0%, #064e3b 100%); }
+    .activity-theme-nature .activity-bg-layer-2 { background: linear-gradient(135deg, #0d9488 0%, #134e4a 100%); }
+    .activity-theme-nature .activity-bg-layer-3 { background: linear-gradient(135deg, #4d7c0f 0%, #1a2e05 100%); }
+
     .activity-theme-land .activity-bg-layer-1 { background: linear-gradient(135deg, #65a30d 0%, #14532d 100%); }
     .activity-theme-land .activity-bg-layer-2 { background: linear-gradient(135deg, #a16207 0%, #422006 100%); }
     .activity-theme-land .activity-bg-layer-3 { background: linear-gradient(135deg, #16a34a 0%, #1e3a2c 100%); }

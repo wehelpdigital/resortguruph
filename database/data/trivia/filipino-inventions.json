@@ -1,0 +1,489 @@
+{
+    "order": 10,
+    "slug": "filipino-inventions",
+    "h1": "Filipino Inventions: The Real Ones, the Contested Ones and the Myths",
+    "meta_title": "Filipino Inventions: What Is True and What Is a Myth",
+    "meta_description": "Filipino inventions checked against the record: karaoke patents, erythromycin, mango flowering, the jeepney, and myths like the fluorescent lamp.",
+    "card_title": "Filipino Inventions: Fact and Myth",
+    "card_blurb": "Erythromycin, mango flowering and banana ketchup are real; the fluorescent lamp, the moon buggy and the Armalite are myths. The evidence for each.",
+    "checked": "December 2026",
+    "intro": "Lists of Filipino inventions are shared widely, and many of the items on them do not hold up. The fluorescent lamp, the moon buggy and the Armalite rifle were not invented by Filipinos. Other claims are real and documented: a soil sample sent from Iloilo in 1949 led to the antibiotic erythromycin, Ramon Barba's potassium nitrate spray changed how mangoes are grown, and Angel Alcala set up the first marine sanctuary in the Philippines at Sumilon Island in 1974.\n\nThis page sorts the claims into three groups. Inventions and innovations with good evidence come first, backed by patents, peer-reviewed papers, award records or the inventors' own accounts. Contested claims follow, where part of the story is documented and part is not. Myths come last, with who checked them and why they fail.\n\nKaraoke and the videophone sit in the middle group: Roberto del Rosario held patents on a karaoke machine, and Gregorio Zara demonstrated a two-way television telephone in 1954, but neither was the first of its kind.",
+    "highlights": [
+        {
+            "big": "1949",
+            "label": "year an Iloilo soil sample led to erythromycin"
+        },
+        {
+            "big": "1974",
+            "label": "Sumilon Island becomes the first marine sanctuary in the Philippines"
+        },
+        {
+            "big": "1983",
+            "label": "first of Roberto del Rosario's two karaoke machine patents"
+        },
+        {
+            "big": "1927",
+            "label": "fluorescent lamp patent by Germer, Meyer and Spanner, not Agapito Flores"
+        }
+    ],
+    "sections": [
+        {
+            "heading": "Filipino inventions and innovations with good evidence",
+            "intro": "These are backed by patents, peer-reviewed papers, award records or the inventors' own documented work. Several are better called innovations or adaptations than inventions from scratch, and the entries say so.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Potassium nitrate spray to make mango trees flower",
+                    "where": "Mango-growing provinces of the Philippines",
+                    "kind": "person",
+                    "year": "2014",
+                    "detail": "Horticulturist Ramon Barba found that spraying mango trees with a potassium nitrate solution makes them flower, so growers can time their crop instead of waiting on the trees. He told WIPO Magazine in 2008 that the treatment can double or triple the yield, and that the Patent Office gave him the patent after he contested another party's application for the same technique. He was named a National Scientist in 2014 for his work in horticulture.",
+                    "source": [
+                        1,
+                        2
+                    ]
+                },
+                {
+                    "name": "Banana ketchup",
+                    "where": "Philippines",
+                    "kind": "dish",
+                    "year": "1930s",
+                    "detail": "Food chemist Maria Ylagan Orosa created a ketchup made from bananas instead of tomatoes in the 1930s, according to the US National Park Service, which notes that she is best known for it; writer Alejandro Roces credited her with pioneering ketchup from banana, mango and ripe tomato. Large companies now make and bottle it. Orosa earned degrees in chemistry and pharmaceutical science at the University of Washington in Seattle.",
+                    "source": [
+                        3,
+                        4
+                    ],
+                    "photo_name": "banana ketchup"
+                },
+                {
+                    "name": "Soyalac and darak, wartime foods",
+                    "where": "Manila",
+                    "kind": "person",
+                    "year": "1940s",
+                    "detail": "Orosa's almost 700 innovations and recipes include Soyalac, a drink made from soya beans, and darak, a rice flour high in vitamin B1 made for nursing mothers with beriberi. During the Japanese occupation she and her students prepared rations that were smuggled to prisoners at the Santo Tomas Internment Camp. She was killed on 13 February 1945 when a bomb hit Remedios Hospital in Manila.",
+                    "source": [
+                        3,
+                        4
+                    ]
+                },
+                {
+                    "name": "The palayok oven",
+                    "where": "Philippines",
+                    "kind": "person",
+                    "detail": "Orosa adapted the clay palayok into an oven so that households could bake over a fire when electricity or imported ingredients were not available. The National Park Service and the Philippine Star both list it among her inventions; Roces also credits her with a canning process for guerrillas and with baking from cassava and green banana flour in place of wheat.",
+                    "source": [
+                        3,
+                        4
+                    ]
+                },
+                {
+                    "name": "Embryo culture for makapuno coconuts",
+                    "where": "Laguna and Albay",
+                    "kind": "person",
+                    "year": "1960s",
+                    "detail": "Makapuno is a coconut with soft, overgrown flesh and little or no water, first found in Laguna and in Java, and its nuts do not sprout in an ordinary nursery. Emerita V. de Guzman of the University of the Philippines developed the embryo culture method that makes mass planting possible, after about a decade of experiments in the 1960s. The Philippine Coconut Authority's Albay Research Center later improved it for commercial seedling production.",
+                    "source": [
+                        5,
+                        6
+                    ]
+                },
+                {
+                    "name": "Sumilon Island, the first marine sanctuary in the Philippines",
+                    "where": "Sumilon Island, Cebu",
+                    "kind": "place",
+                    "year": "1974",
+                    "detail": "In 1974, biologist Angel Alcala began a marine reserve experiment at Sumilon, which the Ramon Magsaysay Award Foundation credits as the country's first marine sanctuary. He also built the first artificial reef in the Philippines, now a model for dozens of others. When Sumilon's reef was later plundered, he concluded that local people had to be involved in running such reserves. He received the Ramon Magsaysay Award in 1992 and was named a National Scientist in 2014.",
+                    "source": [
+                        7,
+                        2
+                    ],
+                    "photo_name": "sumilon island and sandbar|oslob",
+                    "photo": "/storage/rg-media/places/sumilon-island-and-sandbar-oslob.jpg"
+                },
+                {
+                    "name": "Apo Island, a reef run by its own community",
+                    "where": "Apo Island, Negros Oriental",
+                    "kind": "place",
+                    "detail": "Alcala confirmed his Sumilon findings at Apo Island, where the people now manage the restored reef themselves. His work showed that a healthy coral reef can yield far more sea life than had been thought possible, and that if about a quarter of a reef is protected, the rest can be used as a fishing zone.",
+                    "source": 7,
+                    "photo_name": "apo island|dauin",
+                    "photo": "/storage/rg-media/places/apo-island-dauin.jpg"
+                },
+                {
+                    "name": "Coconet erosion-control netting",
+                    "where": "Bicol",
+                    "kind": "person",
+                    "year": "2005",
+                    "detail": "Justino Arboleda, a former agriculture college dean, turned coconut husk fibre into a tough, biodegradable net that is laid on slopes and riverbanks to hold the soil while plants take root. It can be installed by hand, and farming families in Bicol spin and weave the fibre under contract to his company, founded in 1995. Coconet won the top prize at the 2005 BBC World Challenge, picked from about 456 entries from 90 countries, and has been used in projects in the Philippines, China and Sri Lanka.",
+                    "source": 8
+                },
+                {
+                    "name": "The jeepney",
+                    "where": "Philippines",
+                    "kind": "heritage",
+                    "year": "after 1945",
+                    "detail": "After World War II, Filipinos rebuilt surplus American military jeeps into passenger vehicles to replace the pre-war auto-calesas, and the Philippine Star calls the jeepney an ingenious innovation made from those jeeps. Leonardo Sarao, a former calesa driver turned mechanic, began making jeepneys with his brothers in 1953, and Anastacio Francisco's painting shop expanded into jeep building in 1951. The Star names Sarao among the earliest makers and does not credit any one inventor.",
+                    "source": 9
+                },
+                {
+                    "name": "A bamboo incubator for homes without electricity",
+                    "where": "Rural Philippines",
+                    "kind": "person",
+                    "detail": "Pediatrician Fe del Mundo designed an incubator made from two native laundry baskets, with a bamboo radiant warmer and a cloth-suspended scale, for rural families who had no electricity. It cost less and was easier to put together than a hospital incubator. She founded the Children's Medical Center in 1957 and in 1980 became the first woman named a National Scientist.",
+                    "source": [
+                        10,
+                        11
+                    ]
+                },
+                {
+                    "name": "Dado Banatao's chips for the personal computer",
+                    "where": "Iguig, Cagayan (birthplace)",
+                    "kind": "person",
+                    "year": "1970s to 1980s",
+                    "detail": "The son of a farmer from Iguig, Cagayan, engineer Diosdado Banatao is credited with developing the first single-chip, 16-bit microprocessor-based calculator in the 1970s and the very first chip set for the PC. He co-founded the chip companies Mostron, Chips and Technologies and S3, where he worked on faster PC graphics, and later founded the Philippine Development Foundation (PhilDev).",
+                    "source": [
+                        11,
+                        12
+                    ]
+                },
+                {
+                    "name": "Cone snail venom and the painkiller Prialt",
+                    "where": "Philippines",
+                    "kind": "person",
+                    "detail": "Biochemist Baldomero \"Toto\" Olivera, a University of the Philippines graduate now at the University of Utah, turned to the venom of Conus geographus, a cone snail common in the Philippines, when he returned to a laboratory in the Philippines that had no equipment for his earlier DNA work. His team purified the venom's paralysing peptides, the conotoxins. One of them, omega-conotoxin MVIIA, became Prialt, an approved drug for severe pain that does not respond to other treatment.",
+                    "source": [
+                        13,
+                        14
+                    ]
+                },
+                {
+                    "name": "Pedro Flores and the yo-yo craze",
+                    "where": "United States",
+                    "kind": "person",
+                    "detail": "Pedro Flores, a Filipino immigrant working as a hotel porter, popularised the yo-yo in the United States by demonstrating tricks, and his looped string, used in place of a knot, let the yo-yo spin, or sleep, at the end of its string. Donald Duncan bought out Flores's company and hired him as one of the first demonstrators, turning the toy into a national craze. Flores did not invent the yo-yo itself (see the myths below).",
+                    "source": 15
+                },
+                {
+                    "name": "Challenge 21 board game",
+                    "where": "Malate, Manila",
+                    "kind": "person",
+                    "year": "2012",
+                    "detail": "Retired economics professor Leonardo Mejia Yu designed Challenge 21, a board game for up to four players meant to train abstract thinking, observation and quick strategy. It won a TUKLAS Award at the National Invention Contest and Exhibit in Pasay City, and SunStar listed it among the 2012 winners.",
+                    "source": [
+                        11,
+                        16
+                    ]
+                }
+            ]
+        },
+        {
+            "heading": "Contested claims: what is and is not documented",
+            "intro": "Each of these has a documented core, such as a patent, a photograph or a laboratory record, inside a larger claim that the evidence does not support.",
+            "style": "list",
+            "items": [
+                {
+                    "name": "Karaoke: Roberto del Rosario's Sing-Along System",
+                    "kind": "person",
+                    "year": "1975 to 1986",
+                    "detail": "Documented: Roberto del Rosario developed his Sing-Along System in 1975 and was granted patents in 1983 and 1986 for a device generally known as the karaoke machine. Not documented as Filipino: the first karaoke machine. Daisuke Inoue in Japan began supplying bars with machines that played recorded music for singers in 1971, never patented them, and told WIPO Magazine he had only put existing things together.",
+                    "source": [
+                        17,
+                        18
+                    ]
+                },
+                {
+                    "name": "The videophone: Gregorio Zara's two-way television telephone",
+                    "kind": "person",
+                    "year": "1954",
+                    "detail": "Documented: a 1954 photograph, shared by the National Academy of Science and Technology in 2016, shows engineer Gregorio Zara demonstrating a two-way television telephone, which he patented as a photo phone signal separator network. Not supported: the claim that he invented the first videophone. AT&T gave a public demonstration of two-way video telephony in New York in April 1930, and the German post office ran a video telephone network linking Berlin and other cities from 1936 to 1940. Zara's device never reached the market.",
+                    "source": [
+                        19,
+                        20
+                    ]
+                },
+                {
+                    "name": "Erythromycin: Abelardo Aguilar's soil sample",
+                    "where": "Iloilo City, Iloilo",
+                    "kind": "person",
+                    "year": "1949",
+                    "detail": "Documented: in 1949, Dr. Abelardo Aguilar, a physician working for Eli Lilly, sent a soil sample collected in Iloilo City to Lilly's laboratories, where the bacterium Saccharopolyspora erythraea and the antibiotic erythromycin were isolated. Lilly launched the drug in 1952 as Ilosone, a name that acknowledges its Iloilo origin. Disputed: whether he should be called its discoverer, since the isolation was done in Lilly's laboratories. He received no royalties, and his request for them in 1993 was turned down shortly before he died.",
+                    "source": [
+                        21,
+                        22
+                    ]
+                },
+                {
+                    "name": "Halo-halo as a Filipino invention",
+                    "where": "Quiapo, Manila",
+                    "kind": "dish",
+                    "detail": "Halo-halo is a Filipino dessert, but its origin is traced to Japanese migrants in the Philippines before World War II and to the Japanese shaved-ice desserts called kakigori. Historian Ambeth Ocampo points to monggo con hielo as one of its earliest versions, and some writers place its start among Japanese vendors at Quiapo's Quinta Market in the 1920s or 1930s.",
+                    "source": 23
+                }
+            ]
+        },
+        {
+            "heading": "Myths: things Filipinos did not invent",
+            "intro": "These stories still appear in school materials and social media posts. Each has been checked and rejected by science writers, historians or fact checkers, named in the entry.",
+            "style": "list",
+            "items": [
+                {
+                    "name": "Myth: Agapito Flores invented the fluorescent lamp",
+                    "kind": "person",
+                    "year": "1927",
+                    "detail": "Agapito Flores, an electrician born in 1897, did not invent the fluorescent lamp, and the lamp is not named after him. The word fluorescence was coined by George Gabriel Stokes in 1852, Peter Cooper Hewitt patented the mercury vapour lamp in 1901 when Flores was four, and the fluorescent lamp was patented in 1927 by Edmund Germer, Friedrich Meyer and Hans Spanner. Science writer Maria Isabel Garcia wrote in the Philippine Star that not an ounce of evidence supports the story, and FlipScience and GMA News reached the same conclusion.",
+                    "source": [
+                        24,
+                        18,
+                        25
+                    ]
+                },
+                {
+                    "name": "Myth: Eduardo San Juan invented the moon buggy",
+                    "kind": "person",
+                    "year": "1964",
+                    "detail": "The Lunar Roving Vehicle driven on Apollo 15, 16 and 17 was built by Boeing with General Motors and designed by Ferenc Pavlics from concepts by Mieczysław Bekker, and NASA credits Georg von Tiesenhausen with conceiving a lunar rover as early as 1959. Engineer Eduardo San Juan did submit a lunar vehicle design to NASA in 1964, but it was not taken up and is unrelated to the rover that flew. The Philippine Star, FlipScience and Interaksyon all call the Filipino-invention story a hoax or myth.",
+                    "source": [
+                        26,
+                        18,
+                        27
+                    ]
+                },
+                {
+                    "name": "Myth: a Filipino named Armando Malite invented the Armalite rifle",
+                    "kind": "person",
+                    "year": "1959",
+                    "detail": "ArmaLite is the name of an American arms company founded in 1954 by George Sullivan, not a person. Its AR-15 rifle was designed in 1959 by Eugene Stoner, L. James Sullivan and Bob Fremont, and the M16 is credited to Stoner and Sullivan. FlipScience and Interaksyon list the Armando Malite (or Armando Lite) story among the best-known invention myths.",
+                    "source": [
+                        18,
+                        27
+                    ]
+                },
+                {
+                    "name": "Myth: the yo-yo is a Filipino invention, or began as a weapon",
+                    "kind": "heritage",
+                    "detail": "Toys like the yo-yo appear on Greek vases from about 2,500 years ago, although the word yo-yo itself comes from the Philippines. GMA News called the Filipino-invention story more urban legend than history, quoting Nestor Castro that the yo-yo was only ever made as a toy. The tale that it began as a pre-colonial hunting weapon is also rejected by Interaksyon, citing the Museum of Yo-Yo History. Sources differ on when the toy reached the Philippines.",
+                    "source": [
+                        15,
+                        25,
+                        27
+                    ]
+                },
+                {
+                    "name": "Myth: Fe del Mundo invented the incubator",
+                    "kind": "person",
+                    "detail": "Fe del Mundo did not invent the medical incubator. FlipScience added an editor's note to one of its own articles to correct that claim, explaining that what she developed was a low-cost bamboo version for rural communities that needs no electricity (see the entry above).",
+                    "source": 11
+                },
+                {
+                    "name": "Myth: Daniel Dingel's water-powered car",
+                    "kind": "person",
+                    "year": "2008",
+                    "detail": "From 1969, Daniel Dingel claimed he could run a car on water with a hydrogen reactor, later fitted to a 1996 Toyota Corolla, but he never showed how it worked, and the Department of Science and Technology called it a hoax. In December 2008 a court in Parañaque convicted him of estafa (fraud) for taking money from a Taiwanese investor without delivering the reactor, and sentenced him to up to 20 years; his lawyer said he would appeal. Dingel died in 2010.",
+                    "source": [
+                        28,
+                        29
+                    ]
+                },
+                {
+                    "name": "Myth: Francisco Quisumbing invented Quink ink",
+                    "kind": "person",
+                    "year": "1931",
+                    "detail": "Quink was developed by the Parker Pen Company from research begun in 1928 and went on sale in 1931. The story that a Filipino chemist named Francisco Quisumbing invented it appears on many websites without a reliable source, and there is no sign that such a person ever worked for Parker. A different Francisco A. Quisumbing did found an ink company in the Philippines, Quisumbing Ink Products, in 1923, with no link to Parker.",
+                    "source": 30
+                }
+            ]
+        }
+    ],
+    "did_you_know": [
+        "Eli Lilly sold erythromycin as Ilosone and Ilotycin, names that acknowledge the Iloilo soil it came from.",
+        "Daisuke Inoue, credited with the first karaoke machines, never patented them and received an Ig Nobel Prize in 2004.",
+        "Donald Duncan, who bought Pedro Flores's yo-yo company, also marketed the first successful parking meter.",
+        "Maria Orosa's recorded work runs to almost 700 innovations and recipes.",
+        "Coconet won the 2005 BBC World Challenge, picked from about 456 entries from 90 countries."
+    ],
+    "faq": [
+        {
+            "q": "Did a Filipino invent karaoke?",
+            "a": "Roberto del Rosario held patents, granted in 1983 and 1986, on a karaoke machine he called the Sing-Along System. The first karaoke machines are credited to Daisuke Inoue in Japan, who began supplying them to bars in 1971 but never patented them."
+        },
+        {
+            "q": "Did Agapito Flores invent the fluorescent lamp?",
+            "a": "No. The fluorescent lamp was patented in 1927 by Edmund Germer, Friedrich Meyer and Hans Spanner, and no evidence links Flores to it. The name comes from fluorescence, a word coined in 1852, decades before Flores was born."
+        },
+        {
+            "q": "Did a Filipino invent the yo-yo?",
+            "a": "No. Yo-yo-like toys go back about 2,500 years to ancient Greece. Pedro Flores, a Filipino immigrant, popularised the yo-yo in the United States, and the word itself comes from the Philippines."
+        },
+        {
+            "q": "Did Eduardo San Juan invent the moon buggy?",
+            "a": "No. The Lunar Roving Vehicle used on Apollo 15, 16 and 17 was built by Boeing with General Motors and designed by Ferenc Pavlics. San Juan submitted a separate lunar vehicle design to NASA in 1964, but it was not the rover that flew."
+        },
+        {
+            "q": "Did Gregorio Zara invent the videophone?",
+            "a": "He demonstrated a two-way television telephone in 1954 and patented it, but he was not the first. AT&T demonstrated two-way video telephony in public in 1930, and Germany ran a video telephone network from 1936."
+        },
+        {
+            "q": "What are some real Filipino inventions?",
+            "a": "Well-documented examples include Ramon Barba's potassium nitrate spray for mango flowering, Maria Orosa's banana ketchup and wartime foods, Emerita de Guzman's embryo culture for makapuno, Angel Alcala's marine sanctuaries and Justino Arboleda's Coconet. A soil sample from Iloilo also led to the antibiotic erythromycin."
+        }
+    ],
+    "photo_queries": [
+        "Jeepney on a city street, Manila",
+        "Mango orchard in flower, Guimaras",
+        "Apo Island reef and village, Dauin, Negros Oriental",
+        "Sumilon Island sandbar, Oslob, Cebu",
+        "Halo-halo dessert in a glass"
+    ],
+    "sources": [
+        {
+            "title": "The Scientist, the Patent and the Mangoes: Tripling the Mango Yield in the Philippines",
+            "publisher": "WIPO Magazine",
+            "url": "https://www.wipo.int/en/web/wipo-magazine/articles/the-scientist-the-patent-and-the-mangoes-tripling-the-mango-yield-in-the-philippines-36230"
+        },
+        {
+            "title": "Palace names 2 national scientists",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/science-and-technology/2014/06/12/1333648/palace-names-2-national-scientists"
+        },
+        {
+            "title": "Maria Ylagan Orosa",
+            "publisher": "US National Park Service",
+            "url": "https://www.nps.gov/articles/000/maria-ylagan-orosa.htm"
+        },
+        {
+            "title": "Maria Ylagan Orosa (Alejandro R. Roces, Roses and Thorns)",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/opinion/30265/maria-ylagan-orosa"
+        },
+        {
+            "title": "Towards the Understanding of Important Coconut Endosperm Phenotypes: Is there an Epigenetic Control? (Angeles et al., 2018)",
+            "publisher": "Agronomy (MDPI)",
+            "url": "https://www.mdpi.com/2073-4395/8/10/225"
+        },
+        {
+            "title": "Macapuno",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Macapuno"
+        },
+        {
+            "title": "Alcala, Angel Chua",
+            "publisher": "Ramon Magsaysay Award Foundation",
+            "url": "https://www.rmaward.asia/awardees/alcala-angel-chua/"
+        },
+        {
+            "title": "Philippine Inventor Turns Coconut Waste Into Environment Saver",
+            "publisher": "Terra Daily (AFP)",
+            "url": "http://www.terradaily.com/reports/Philippine_Inventor_Turns_Coconut_Waste_Into_Environment_Saver.html"
+        },
+        {
+            "title": "Repurposed 'King of the Road': A history of Philippine Jeepney",
+            "publisher": "The Philippine Star",
+            "url": "https://philstar.com/arts-and-culture/2024/08/01/2374475/repurposed-king-road-history-philippine-jeepney"
+        },
+        {
+            "title": "5 phenomenal facts about Dr. Fe del Mundo",
+            "publisher": "FlipScience",
+            "url": "https://www.flipscience.ph/technology/5-phenomenal-facts-about-dr-fe-del-mundo/"
+        },
+        {
+            "title": "5 remarkable things invented by Filipinos",
+            "publisher": "FlipScience",
+            "url": "https://www.flipscience.ph/?p=1829"
+        },
+        {
+            "title": "Where in the world is Dado Banatao?",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/lifestyle/sunday-life/2012/06/03/812977/where-world-dado-banatao"
+        },
+        {
+            "title": "Conus Peptides (talk by Baldomero \"Toto\" Olivera)",
+            "publisher": "iBiology",
+            "url": "https://www.ibiology.org/neuroscience/conus-venom/"
+        },
+        {
+            "title": "Baldomero Olivera",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Baldomero_Olivera"
+        },
+        {
+            "title": "No. 2796: The Yo-Yo (John H. Lienhard)",
+            "publisher": "The Engines of Our Ingenuity, University of Houston",
+            "url": "https://engines.egr.uh.edu/episode/2796"
+        },
+        {
+            "title": "Baluyos: Filipino inventions",
+            "publisher": "SunStar",
+            "url": "https://www.sunstar.com.ph/more-articles/baluyos-filipino-inventions"
+        },
+        {
+            "title": "The Father of Karaoke",
+            "publisher": "WIPO Magazine",
+            "url": "https://www.wipo.int/en/web/wipo-magazine/articles/the-father-of-karaoke-36671"
+        },
+        {
+            "title": "4 fake #PinoyPride stories you grew up believing",
+            "publisher": "FlipScience",
+            "url": "https://www.flipscience.ph/technology/imbento-lang-filipinos-didnt-invent/"
+        },
+        {
+            "title": "Meet the Filipino Scientist Who Invented the Videophone in 1954",
+            "publisher": "Global Voices",
+            "url": "https://globalvoices.org/2016/04/02/meet-the-filipino-scientist-who-invented-the-videophone-in-1954/"
+        },
+        {
+            "title": "Videotelephony",
+            "publisher": "Wikipedia (references: Associated Press, 1934; The New York Times, 1938)",
+            "url": "https://en.wikipedia.org/wiki/Videotelephony"
+        },
+        {
+            "title": "Actinomycete-Derived Polyketides as a Source of Antibiotics and Lead Structures for the Development of New Antimicrobial Drugs (Robertsen and Musiol-Kroll, 2019)",
+            "publisher": "Antibiotics (Basel), via PubMed Central",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6963833/"
+        },
+        {
+            "title": "The Ilonggo doctor who discovered erythromycin, and got shafted for it",
+            "publisher": "FlipScience",
+            "url": "https://www.flipscience.ph/?p=10381"
+        },
+        {
+            "title": "Halo-halo",
+            "publisher": "Wikipedia (references: Ambeth Ocampo, Philippine Daily Inquirer, 2012; Crisol, Quiapo: Heart of Manila, 2006)",
+            "url": "https://en.wikipedia.org/wiki/Halo-halo"
+        },
+        {
+            "title": "Our man in the Myth Mausoleum (Maria Isabel Garcia)",
+            "publisher": "The Philippine Star",
+            "url": "https://philstar.com/business/science-and-environment/2006/03/09/325099/our-man-thenbspmyth-mausoleum"
+        },
+        {
+            "title": "Ang Pinaka: Ten popular Pinoy urban legends",
+            "publisher": "GMA News",
+            "url": "https://www.gmanetwork.com/news/publicaffairs/angpinaka/383974/ang-pinaka-ten-popular-pinoy-urban-legends/story/"
+        },
+        {
+            "title": "Moon buggy not invented by Filipino, at Seattle's Museum of Flight",
+            "publisher": "The Philippine Star",
+            "url": "https://philstar.com/gadgets/2024/10/15/2392693/watch-moon-buggy-not-invented-filipino-seattles-museum-flight"
+        },
+        {
+            "title": "Worth revisiting: Old report debunking myths about Filipinos inventions",
+            "publisher": "Interaksyon (Philstar)",
+            "url": "https://interaksyon.philstar.com/rumor-cop/2022/05/23/217859/filipino-inventions-myths/"
+        },
+        {
+            "title": "Wasserauto-Erfinder verurteilt",
+            "publisher": "Auto Bild",
+            "url": "https://www.autobild.de/artikel/wasserauto-erfinder-verurteilt-941087.html"
+        },
+        {
+            "title": "Daniel Dingel",
+            "publisher": "Wikipedia (references: Philippine Daily Inquirer, 1999 and 2008)",
+            "url": "https://en.wikipedia.org/wiki/Daniel_Dingel"
+        },
+        {
+            "title": "Quink",
+            "publisher": "Wikipedia (references: Parker, Shepherd and Zazove, Parker Vacumatic, 2008)",
+            "url": "https://en.wikipedia.org/wiki/Quink"
+        }
+    ]
+}

@@ -10,6 +10,13 @@ use Illuminate\Support\Facades\DB;
 
 class BlockRenderer
 {
+    /**
+     * The seeded home_testimonials blocks (homepage, destinations, food trip and the four hubs)
+     * carry made-up traveller quotes, names and star ratings. They render only when the payload
+     * is marked "verified": true, i.e. the quotes are real and the people agreed to be quoted.
+     */
+    public const SHOW_UNVERIFIED_TESTIMONIALS = false;
+
     /** Photos already shown on a hub page (hero and cards), so no card repeats one. */
     private array $hubShown = [];
 
@@ -425,7 +432,7 @@ class BlockRenderer
     {
         return '<blockquote class="my-6 border-l-4 border-brand-500 bg-brand-50 pl-5 py-4 italic text-slate-700">'
             . '<p class="mb-1">"' . $this->e($p['text'] ?? '') . '"</p>'
-            . ($p['author'] ? '<footer class="text-sm text-slate-500 not-italic">— ' . $this->e($p['author']) . '</footer>' : '')
+            . ($p['author'] ? '<footer class="text-sm text-slate-500 not-italic">' . $this->e($p['author']) . '</footer>' : '')
             . '</blockquote>';
     }
 
@@ -2368,7 +2375,7 @@ class BlockRenderer
                 'brandColor' => '#0066ff',
                 'color' => 'blue',
                 'wordmark' => 'Wikitravel',
-                'defaultBlurb' => 'Volunteer-edited destination guides with the basic logistics — transit options, neighbourhoods, scams to avoid — written by frequent travellers.',
+                'defaultBlurb' => 'Volunteer-edited destination guides with the basic logistics (transit options, neighbourhoods, scams to avoid), written by frequent travellers.',
             ],
             'wikipedia' => [
                 'host' => 'wikipedia.org',
@@ -6467,6 +6474,7 @@ class BlockRenderer
      */
     private function homeTestimonials(array $p, array $context): string
     {
+        if (!self::SHOW_UNVERIFIED_TESTIMONIALS && empty($p['verified'])) return '';
         if (isset($p['reviews']) && is_string($p['reviews'])) {
             $t = trim($p['reviews']);
             if ($t !== '' && ($t[0] === '[' || $t[0] === '{')) {
@@ -7147,29 +7155,29 @@ class BlockRenderer
         if (!empty($p['search']) && !empty($context['searchIndex'])) {
             $cfg = [
                 'foods' => [
-                    'search_placeholder' => 'Find food by place — try Cebu, BGC, or Iloilo',
+                    'search_placeholder' => 'Find food by place, try Cebu, BGC, or Iloilo',
                     'search_tabs' => [['value' => 'all', 'label' => 'All'], ['value' => 'restaurant', 'label' => 'Restaurants'], ['value' => 'guide', 'label' => 'Food guides'], ['value' => 'dish', 'label' => 'Dishes']],
                     'search_chips' => ['Cebu', 'BGC', 'Tagaytay', 'Iloilo', 'Davao', 'Baguio'],
                     'search_labels_json' => '{"dish":"Local dishes","restaurant":"Restaurants","guide":"Food guides"}',
-                    'search_empty_hint' => 'Try a city or island — Cebu, Iloilo, Davao, Baguio.',
+                    'search_empty_hint' => 'Try a city or island like Cebu, Iloilo, Davao, Baguio.',
                 ],
                 'activities' => [
-                    'search_placeholder' => 'Find things to do by place — try Palawan, Cebu, or Baguio',
+                    'search_placeholder' => 'Find things to do by place, try Palawan, Cebu, or Baguio',
                     'search_chips' => ['Palawan', 'Cebu', 'Boracay', 'Baguio', 'La Union', 'Davao'],
                     'search_labels_json' => '{"activity":"Things to do"}',
-                    'search_empty_hint' => 'Try a place — Palawan, Cebu, Baguio, La Union.',
+                    'search_empty_hint' => 'Try a place like Palawan, Cebu, Baguio, La Union.',
                 ],
                 'buys' => [
-                    'search_placeholder' => 'Find pasalubong by place — try Cebu, Iloilo, or Baguio',
+                    'search_placeholder' => 'Find pasalubong by place, try Cebu, Iloilo, or Baguio',
                     'search_chips' => ['Cebu', 'Iloilo', 'Baguio', 'Davao', 'Pampanga', 'Ilocos'],
                     'search_labels_json' => '{"buy":"What to buy"}',
-                    'search_empty_hint' => 'Try a place — Cebu, Iloilo, Baguio, Davao.',
+                    'search_empty_hint' => 'Try a place like Cebu, Iloilo, Baguio, Davao.',
                 ],
                 'cultures' => [
-                    'search_placeholder' => 'Find peoples by place — try Cordillera, Mindanao, or Palawan',
+                    'search_placeholder' => 'Find peoples by place, try Cordillera, Mindanao, or Palawan',
                     'search_chips' => ['Cordillera', 'Cebu', 'Mindanao', 'Palawan', 'Ilocos', 'Bicol'],
                     'search_labels_json' => '{"culture":"Peoples & cultures"}',
-                    'search_empty_hint' => 'Try a region or island — Cordillera, Visayas, Mindanao.',
+                    'search_empty_hint' => 'Try a region or island: Cordillera, Visayas, Mindanao.',
                 ],
             ][(string) ($context['hub_slug'] ?? '')] ?? null;
             if ($cfg) {

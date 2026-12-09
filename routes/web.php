@@ -248,6 +248,10 @@ Route::get('/travel-essentials/{guide}', [\App\Http\Controllers\TravelEssentials
 Route::get('/philippines-trivia', [\App\Http\Controllers\TriviaController::class, 'index'])->name('trivia.index');
 Route::get('/philippines-trivia/{slug}', [\App\Http\Controllers\TriviaController::class, 'show'])->name('trivia.show')->where('slug', '[a-z0-9-]+');
 
+// Interactive Philippines map: click a province for what to see and do there (App\Services\MapExplorer)
+Route::get('/philippines-map', [\App\Http\Controllers\MapController::class, 'index'])->name('map.index');
+Route::get('/philippines-map/data/{slug}.json', [\App\Http\Controllers\MapController::class, 'province'])->name('map.province')->where('slug', '[a-z0-9-]+');
+
 Route::get('/philippine-fiestas-festivals-guide',
     [\App\Http\Controllers\FiestaController::class, 'index'])
     ->name('fiestas.index');

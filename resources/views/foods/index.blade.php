@@ -228,6 +228,10 @@
     .food-theme-mindanao .food-bg-layer-2 { background: linear-gradient(135deg, #e11d48 0%, #881337 100%); }
     .food-theme-mindanao .food-bg-layer-3 { background: linear-gradient(135deg, #db2777 0%, #831843 100%); }
 
+    .food-theme-drinks .food-bg-layer-1 { background: linear-gradient(135deg, #92400e 0%, #451a03 100%); }
+    .food-theme-drinks .food-bg-layer-2 { background: linear-gradient(135deg, #b45309 0%, #78350f 100%); }
+    .food-theme-drinks .food-bg-layer-3 { background: linear-gradient(135deg, #0f766e 0%, #134e4a 100%); }
+
     .food-theme-sweets .food-bg-layer-1 { background: linear-gradient(135deg, #ec4899 0%, #831843 100%); }
     .food-theme-sweets .food-bg-layer-2 { background: linear-gradient(135deg, #f472b6 0%, #9d174d 100%); }
     .food-theme-sweets .food-bg-layer-3 { background: linear-gradient(135deg, #fb7185 0%, #be123c 100%); }

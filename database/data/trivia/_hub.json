@@ -1,11 +1,11 @@
 {
-    "h1": "Philippines Trivia: Where the Philippines Ranks in the World",
-    "meta_title": "Philippines Trivia: World Rankings, Records and Wonders",
-    "meta_description": "Where the Philippines ranks in the world: Michelin Stars, TasteAtlas food rankings, Asia's 50 Best, UNESCO sites, Guinness records and nature records.",
-    "lede": "Michelin Stars, world food rankings, UNESCO sites, Guinness records and nature records, each one checked against its source.",
+    "h1": "Philippines Trivia: Facts, World Rankings and Records",
+    "meta_title": "Philippines Trivia: Facts, World Rankings and Records",
+    "meta_description": "Philippines trivia checked against sources: endemic wildlife, 7,641 islands, national symbols, oldest places, Michelin Stars, food rankings and records.",
+    "lede": "Endemic wildlife, 7,641 islands, national symbols, the oldest places, Michelin Stars, world food rankings and records, each one checked against its source.",
     "checked": "December 2026",
     "hero_photo": "/storage/rg-media/places/chocolate-hills-of-sagbayan-sagbayan.jpg",
-    "intro": "Lists of the world's best food, restaurants, places and records often include the Philippines, and the claims get repeated until nobody remembers where they came from. These pages collect them in one place and go back to the source for each one: the MICHELIN Guide's own selection, TasteAtlas rankings with the month they came out, the 50 Best lists, UNESCO's registers, Guinness World Records and the scientific bodies behind the nature records.\n\nEvery entry says where the place, dish or record is, when the title was given and how the source words it. Where a popular claim goes further than the source, the page says so: the Philippine tarsier is one of the smallest primates, not the smallest, and kapeng barako placed second among Asian coffee beans, not in the world. Rankings change every year, so each page shows the month it was last checked.",
+    "intro": "Lists of the world's best food, restaurants, places and records often include the Philippines, and the claims get repeated until nobody remembers where they came from. These pages collect them in one place and go back to the source for each one: the MICHELIN Guide's own selection, TasteAtlas rankings with the month they came out, the 50 Best lists, UNESCO's registers, Guinness World Records, the scientific bodies behind the nature records, and the laws, surveys and species lists behind the facts about the country itself: its wildlife, its islands and mountains, its national symbols, its oldest places and the inventions credited to Filipinos.\n\nEvery entry says where the place, dish or record is, when the title was given and how the source words it. Where a popular claim goes further than the source, the page says so: the Philippine tarsier is one of the smallest primates, not the smallest, and kapeng barako placed second among Asian coffee beans, not in the world. Rankings change every year, so each page shows the month it was last checked.",
     "faq": [
         {
             "q": "How many Michelin star restaurants are in the Philippines?",
@@ -38,6 +38,26 @@
         {
             "q": "Is the Philippine tarsier the smallest primate in the world?",
             "a": "It is one of the smallest primates, at 85 to 160 mm in height. Some news reports call it the smallest in the world, but reference sources say one of the smallest."
+        },
+        {
+            "q": "How many islands are in the Philippines?",
+            "a": "7,641, by the newer count of NAMRIA, which used radar mapping to find hundreds of islands missing from older maps. The figure long used before that was 7,107."
+        },
+        {
+            "q": "Why is the Philippines called a megadiverse country?",
+            "a": "The Convention on Biological Diversity lists it among 18 mega-biodiverse countries that together hold about two-thirds of the earth's biodiversity. DENR figures from 2013 count 611 endemic species among 1,260 known land mammals, birds, reptiles and amphibians."
+        },
+        {
+            "q": "Is Jose Rizal officially the national hero?",
+            "a": "No law, executive order or proclamation names any Filipino the national hero. Rizal holds the title by public acclamation, and the Rizal Law of 1956 calls him the national hero only in its preamble."
+        },
+        {
+            "q": "What is the oldest church in the Philippines?",
+            "a": "San Agustin Church in Intramuros, Manila, completed in 1607, is the oldest stone church in the country. The Basilica del Santo Niño in Cebu was founded earlier, in 1565, but its present stone church dates from 1740."
+        },
+        {
+            "q": "Did a Filipino invent the fluorescent lamp?",
+            "a": "No. The fluorescent lamp was patented in 1927 by Edmund Germer, Friedrich Meyer and Hans Spanner, and no evidence links Agapito Flores to it."
         }
     ]
 }

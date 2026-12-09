@@ -180,7 +180,13 @@ foreach (array_keys($wanted) as $prov) {
     $tCands = [$h1 . ': Where to Go and What to Eat', $h1 . ': Things to Do and Local Food', $h1 . ': Things to Do and Eat', $h1 . ': Things to Do', $h1];
     $metaTitle = collect($tCands)->first(fn ($c) => mb_strlen($c) >= 50 && mb_strlen($c) <= 60)
         ?? collect($tCands)->filter(fn ($c) => mb_strlen($c) <= 60)->sortByDesc(fn ($c) => mb_strlen($c))->first() ?? $h1;
-    $metaDesc = $clip('Tourist spots in ' . $prov . ': ' . implode(', ', array_slice(array_column($spots, 'name'), 0, 3)) . ', plus a guide to every town, local food and festivals.', 156);
+    // name fewer spots rather than cut the sentence short
+    $metaDesc = null;
+    for ($n = 3; $n >= 1 && $metaDesc === null; $n--) {
+        $d = 'Tourist spots in ' . $prov . ': ' . implode(', ', array_slice(array_column($spots, 'name'), 0, $n)) . ', plus a guide to every town, local food and festivals.';
+        if (mb_strlen($d) <= 156) $metaDesc = $d;
+    }
+    $metaDesc ??= $clip('Tourist spots in ' . $prov . ', with a guide to every town, local food and festivals.', 156);
     $report[] = "$prov -> /$slug (" . count($spots) . ' spots, ' . count($townPages) . ' town guides, ' . count($blocks) . ' blocks)';
     if (!$apply) continue;
     DB::transaction(function () use ($existing, $slug, $prov, $cl, $h1, $metaTitle, $metaDesc, $ov, $faq, $blocks, $enc, $aname, $fitSubtitle) {

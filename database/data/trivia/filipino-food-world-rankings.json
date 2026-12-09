@@ -80,7 +80,8 @@
                     "source": [
                         6,
                         7
-                    ]
+                    ],
+                    "photo": "/storage/rg-media/foods/sinigang.jpg"
                 },
                 {
                     "name": "Lumpiang shanghai",
@@ -108,7 +109,8 @@
                     "rank": "2nd of 100",
                     "year": "2025",
                     "detail": "In TasteAtlas' Top 100 Porridges in the World, reported in August 2025, arroz caldo placed second behind Indonesia's bubur ayam. It is the Filipino rice porridge cooked with chicken and ginger. Lugaw placed 10th and champorado 19th in the same list.",
-                    "source": 11
+                    "source": 11,
+                    "photo": "/storage/rg-media/foods/arroz-caldo.jpg"
                 },
                 {
                     "name": "Inasal na manok",
@@ -127,7 +129,8 @@
                     "rank": "3rd",
                     "year": "2023",
                     "detail": "In August 2023 TasteAtlas ranked leche flan third among the best rated custards in the world, after frozen custard from Wisconsin and France's creme brulee. It is a caramel custard of milk, sugar and eggs, traditionally set in oval tin molds called llaneras.",
-                    "source": 13
+                    "source": 13,
+                    "photo": "/storage/rg-media/foods/leche-flan.jpg"
                 },
                 {
                     "name": "Atchara",
@@ -197,7 +200,8 @@
                     "rank": "81st of 100",
                     "year": "2021",
                     "detail": "Adobo placed 81st in the same 2021 list of the 100 best dishes in the world.",
-                    "source": 15
+                    "source": 15,
+                    "photo": "/storage/rg-media/foods/adobo.jpg"
                 }
             ]
         },
@@ -245,7 +249,8 @@
                     "rank": "20th of 100",
                     "year": "2024",
                     "detail": "Lechon kawali, pork belly boiled and then deep-fried until the skin crackles, was the highest Filipino entry in the May 2024 pork list.",
-                    "source": 17
+                    "source": 17,
+                    "photo": "/storage/rg-media/foods/lechon-kawali.jpg"
                 },
                 {
                     "name": "Lechon",
@@ -358,7 +363,8 @@
                     "rank": "74th of 100",
                     "year": "2024",
                     "detail": "Taho, soft tofu with brown sugar syrup and sago pearls sold by morning street vendors, placed 74th in the March 2024 Southeast Asian street food list.",
-                    "source": 18
+                    "source": 18,
+                    "photo": "/storage/rg-media/foods/taho.jpg"
                 },
                 {
                     "name": "Pancit bihon",

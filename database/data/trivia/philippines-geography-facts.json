@@ -1,0 +1,836 @@
+{
+    "order": 7,
+    "slug": "philippines-geography-facts",
+    "h1": "Philippine Geography by the Numbers: Islands, Peaks, Rivers and Lakes",
+    "meta_title": "Philippine Geography Facts: Islands, Mountains, Rivers",
+    "meta_description": "Philippine geography in numbers: 7,641 islands, the largest islands, highest mountains, longest rivers, biggest lakes, provinces by area and extreme points.",
+    "card_title": "Philippine Geography by the Numbers",
+    "card_blurb": "How many islands there are, the biggest islands, peaks, rivers and lakes, the largest and smallest provinces, and the four extreme points.",
+    "checked": "December 2026",
+    "intro": "The Philippines is an archipelago of 7,641 islands by the newer count of the National Mapping and Resource Information Authority (NAMRIA), up from the 7,107 long used in schoolbooks. Its land, about 300,000 km², is concentrated on a few big islands: Luzon and Mindanao alone cover more than two thirds of it, and eleven principal islands hold about 94 percent.\n\nMount Apo in Mindanao is the highest peak at about 2,954 m, the Cagayan River in northern Luzon is the longest river and drains the largest basin, Laguna de Bay is the largest lake and Lake Mainit in northeastern Mindanao the deepest. Heights, lengths and areas differ between surveys, so each entry names the source of its figure and notes where others disagree.\n\nThe page runs from the islands to the mountains, rivers and lakes, then the provinces and cities by land area and the four extreme points of the main archipelago. Volcanoes, the coastline and the ocean deeps have their own page of nature records.",
+    "highlights": [
+        {
+            "big": "7,641",
+            "label": "islands in NAMRIA's newer count"
+        },
+        {
+            "big": "2,954 m",
+            "label": "Mount Apo, the highest peak"
+        },
+        {
+            "big": "505 km",
+            "label": "Cagayan River, the longest river"
+        },
+        {
+            "big": "223 m",
+            "label": "depth of Lake Mainit, the deepest lake"
+        }
+    ],
+    "sections": [
+        {
+            "heading": "How many islands the Philippines has",
+            "style": "list",
+            "items": [
+                {
+                    "name": "7,641 islands, up from 7,107",
+                    "where": "Philippines",
+                    "kind": "record",
+                    "year": "2016 to 2019",
+                    "detail": "The figure long used for the archipelago was 7,107 islands. In February 2016 NAMRIA reported more than 400 previously unknown islands, most of them in Mindanao, found with Interferometric Synthetic Aperture Radar (IfSAR) during a nationwide survey made in 2013; they still had to be checked on the ground at the time. By 2019 the Department of Tourism was citing NAMRIA's total of 7,641 islands, more than 500 above the old count.",
+                    "source": [
+                        1,
+                        2
+                    ]
+                },
+                {
+                    "name": "Three island groups and eleven principal islands",
+                    "where": "Luzon, the Visayas and Mindanao",
+                    "kind": "record",
+                    "detail": "The UNESCO-IHP river catalogue for the Philippines puts the total land area at about 300,000 km², in three island groups: Luzon with about 141,000 km², Mindanao with 102,000 km² and the Visayas with 57,000 km². About 94 percent of the land lies on eleven principal islands: Luzon, Mindanao, Samar, Negros, Palawan, Panay, Mindoro, Leyte, Cebu, Bohol and Masbate.",
+                    "source": [
+                        3
+                    ]
+                }
+            ]
+        },
+        {
+            "heading": "Largest islands of the Philippines",
+            "intro": "Areas are from the island table on Wikipedia, which draws on the UNEP Island Directory. Other sources give somewhat different areas, which can swap the order of islands of similar size, notably Samar and Negros.",
+            "style": "ranked",
+            "items": [
+                {
+                    "name": "Luzon",
+                    "where": "Northern Philippines",
+                    "kind": "place",
+                    "rank": "1st",
+                    "detail": "Luzon covers 109,965 km², more than a third of the country's land. It holds Metro Manila, its highest peak is Mount Pulag (2,928 m), and it has both the longest river, the Cagayan, and the largest lake, Laguna de Bay.",
+                    "source": [
+                        4,
+                        5,
+                        9,
+                        11
+                    ]
+                },
+                {
+                    "name": "Mindanao",
+                    "where": "Southern Philippines",
+                    "kind": "place",
+                    "rank": "2nd",
+                    "detail": "Mindanao covers 97,530 km². It has the highest mountain, Mount Apo, and six of the eight peaks above 2,500 m on the ultra-prominence list, as well as Lake Lanao, Lake Mainit and the Rio Grande de Mindanao and Agusan rivers.",
+                    "source": [
+                        4,
+                        5,
+                        9,
+                        11
+                    ]
+                },
+                {
+                    "name": "Samar",
+                    "where": "Eastern Visayas",
+                    "kind": "place",
+                    "rank": "3rd",
+                    "detail": "Samar covers 13,429 km² in this table, the largest island of the Visayas and the largest island lying entirely within one region. Its area is close to that of Negros, and some sources rank the two the other way round.",
+                    "source": [
+                        4
+                    ]
+                },
+                {
+                    "name": "Negros",
+                    "where": "Negros Occidental and Negros Oriental",
+                    "kind": "place",
+                    "rank": "4th",
+                    "detail": "Negros covers 13,310 km² and is shared by Negros Occidental and Negros Oriental. Its highest point, Kanlaon (2,465 m), is one of the 24 volcanoes PHIVOLCS lists as active.",
+                    "source": [
+                        4,
+                        5,
+                        26
+                    ]
+                },
+                {
+                    "name": "Palawan",
+                    "where": "Palawan",
+                    "kind": "place",
+                    "rank": "5th",
+                    "detail": "Palawan covers 12,189 km² and is the largest island lying entirely within one province. Its highest point is Mount Mantalingajan, at 2,085 m.",
+                    "source": [
+                        4,
+                        5
+                    ]
+                },
+                {
+                    "name": "Panay",
+                    "where": "Western Visayas",
+                    "kind": "place",
+                    "rank": "6th",
+                    "detail": "Panay covers 12,011 km². Mount Madja-as in Antique, at 2,117 m, is its highest peak, and the Panay and Jalaur rivers drain two of the country's 18 major river basins.",
+                    "source": [
+                        4,
+                        5,
+                        3
+                    ]
+                },
+                {
+                    "name": "Mindoro",
+                    "where": "Occidental and Oriental Mindoro",
+                    "kind": "place",
+                    "rank": "7th",
+                    "detail": "Mindoro covers 10,572 km². Mount Halcon, at 2,616 m, is its highest peak, and Naujan Lake in Oriental Mindoro is the fifth largest lake in the country.",
+                    "source": [
+                        4,
+                        5,
+                        11
+                    ]
+                },
+                {
+                    "name": "Leyte",
+                    "where": "Eastern Visayas",
+                    "kind": "place",
+                    "rank": "8th",
+                    "detail": "Leyte covers 7,368 km², the eighth largest island. PHIVOLCS lists Cabalian, in Southern Leyte, among the country's 24 active volcanoes.",
+                    "source": [
+                        4,
+                        26
+                    ]
+                },
+                {
+                    "name": "Cebu",
+                    "where": "Central Visayas",
+                    "kind": "place",
+                    "rank": "9th",
+                    "detail": "Cebu covers 4,468 km² and is the main island of the island province of Cebu. It is one of the eleven principal islands that together hold about 94 percent of the land.",
+                    "source": [
+                        4,
+                        3
+                    ]
+                },
+                {
+                    "name": "Bohol",
+                    "where": "Central Visayas",
+                    "kind": "place",
+                    "rank": "10th",
+                    "detail": "Bohol covers 3,821 km² and is the main island of the island province of Bohol. Masbate, at 3,268 km², follows as the eleventh of the principal islands.",
+                    "source": [
+                        4,
+                        3
+                    ]
+                }
+            ]
+        },
+        {
+            "heading": "Highest mountains in the Philippines",
+            "intro": "Heights are from the survey of ultra-prominent peaks by Jonathan de Ferranti and Aaron Maizlish (peaklist.org), as listed on Wikipedia. It covers summits that rise at least 1,500 m above the lowest ground linking them to a higher peak, so lower-prominence summits are left out: Mount Kitanglad in Bukidnon, given as 2,899 m, would otherwise rank between Pulag and Kalatungan. Published heights differ by a few metres between surveys; Mount Apo, for example, is usually given as 2,954 m.",
+            "style": "ranked",
+            "items": [
+                {
+                    "name": "Mount Apo",
+                    "where": "Davao City, Davao del Sur and Cotabato",
+                    "kind": "nature",
+                    "rank": "1st",
+                    "detail": "The highest mountain in the Philippines, at 2,956 m in the peaklist survey and 2,954 m in most references, including the UNESCO-IHP catalogue. It is a dormant volcano with no known historical eruptions and stands where Davao City, Davao del Sur and Cotabato meet. Mount Apo Natural Park, a protected area under Republic Act 9237 of 2004, covers 54,974.87 hectares.",
+                    "source": [
+                        5,
+                        3,
+                        8
+                    ],
+                    "photo_name": "mount apo|magpet",
+                    "photo": "/storage/rg-media/places/mount-apo-magpet-side-magpet.jpg"
+                },
+                {
+                    "name": "Mount Dulang-dulang",
+                    "where": "Kitanglad Range, Bukidnon",
+                    "kind": "nature",
+                    "rank": "2nd",
+                    "detail": "The highest peak of the Kitanglad Range in north-central Bukidnon and the second highest in the country, at 2,938 m in the peaklist survey. Its Wikipedia article gives 2,941 m, which still puts it ahead of Mount Pulag.",
+                    "source": [
+                        5,
+                        7
+                    ]
+                },
+                {
+                    "name": "Mount Pulag",
+                    "where": "Benguet, Ifugao and Nueva Vizcaya",
+                    "kind": "nature",
+                    "rank": "3rd",
+                    "detail": "The highest peak of Luzon, at 2,928 m in the peaklist survey and in a PHIVOLCS list of inactive volcanoes cited by Wikipedia; another table on Wikipedia gives 2,926 m. The borders of Benguet, Ifugao and Nueva Vizcaya meet at its summit. Mount Pulag National Park, declared by Proclamation No. 75 on 20 February 1987, covers 11,550 hectares.",
+                    "source": [
+                        5,
+                        6
+                    ],
+                    "photo_name": "mount pulag via the ambangeg trail|bokod",
+                    "photo": "/storage/rg-media/places/mount-pulag-via-the-ambangeg-trail-bokod.jpg"
+                },
+                {
+                    "name": "Mount Kalatungan",
+                    "where": "Bukidnon",
+                    "kind": "nature",
+                    "rank": "4th",
+                    "detail": "Rises to 2,824 m in Bukidnon, with a prominence of 1,502 m. With Dulang-dulang, it gives Bukidnon two of the four highest summits on the list.",
+                    "source": [
+                        5
+                    ],
+                    "photo": "/storage/rg-media/places/mount-kalatungan-pangantucan.jpg"
+                },
+                {
+                    "name": "Mount Ragang",
+                    "where": "Lanao del Sur and Cotabato",
+                    "kind": "nature",
+                    "rank": "5th",
+                    "detail": "Also called Mount Piapayungan, it reaches 2,815 m on the border of Lanao del Sur and Cotabato. PHIVOLCS lists Ragang among the 24 active volcanoes, and by these figures it is the highest of them.",
+                    "source": [
+                        5,
+                        26
+                    ]
+                },
+                {
+                    "name": "Mount Tagubud",
+                    "where": "Davao de Oro",
+                    "kind": "nature",
+                    "rank": "6th",
+                    "detail": "Reaches 2,670 m in Davao de Oro. Its prominence of 2,580 m is the fourth greatest on the list, after Apo, Pulag and Halcon.",
+                    "source": [
+                        5
+                    ]
+                },
+                {
+                    "name": "Mount Halcon",
+                    "where": "Oriental Mindoro",
+                    "kind": "nature",
+                    "rank": "7th",
+                    "detail": "The highest peak of Mindoro, at 2,616 m. As the high point of its island, its prominence equals its height.",
+                    "source": [
+                        5
+                    ],
+                    "photo": "/storage/rg-media/places/mount-halcon-baco.jpg"
+                },
+                {
+                    "name": "Mount Mangabon",
+                    "where": "Misamis Oriental",
+                    "kind": "nature",
+                    "rank": "8th",
+                    "detail": "Rises to 2,510 m in Misamis Oriental, with a prominence of 1,803 m. It is the last peak above 2,500 m on the list.",
+                    "source": [
+                        5
+                    ]
+                },
+                {
+                    "name": "Kanlaon",
+                    "where": "Negros Occidental and Negros Oriental",
+                    "kind": "nature",
+                    "rank": "9th",
+                    "detail": "The highest point of Negros and of the Visayas on the list, at 2,465 m. It is one of the 24 volcanoes PHIVOLCS lists as active, so check its bulletins before planning a trip near it.",
+                    "source": [
+                        5,
+                        26
+                    ],
+                    "photo_name": "kanlaon volcano|canlaon city",
+                    "photo": "/storage/rg-media/places/kanlaon-volcano-viewed-from-the-city-canlaon-city.jpg"
+                },
+                {
+                    "name": "Mayon",
+                    "where": "Albay",
+                    "kind": "nature",
+                    "rank": "10th",
+                    "detail": "Rises to 2,462 m in Albay, the highest peak of southern Luzon on the list. It is one of the 24 active volcanoes listed by PHIVOLCS.",
+                    "source": [
+                        5,
+                        26
+                    ]
+                }
+            ]
+        },
+        {
+            "heading": "Longest rivers and largest river basins",
+            "intro": "The Philippines counts 18 major river basins of at least 1,400 km² each, covering 108,678 km², or 36.2 percent of the land, according to the UNESCO-IHP catalogue. Lengths are from the list on Wikipedia, which cites WorldAtlas. Agency figures can differ widely, so PAGASA's are given where they exist.",
+            "style": "ranked",
+            "items": [
+                {
+                    "name": "Cagayan River",
+                    "where": "Nueva Vizcaya, Quirino, Isabela and Cagayan",
+                    "kind": "nature",
+                    "rank": "1st",
+                    "detail": "The longest river, at 505 km, with the largest basin: PAGASA gives a drainage area of 27,280 km² at its mouth in Aparri, and the DENR River Basin Control Office has listed 27,752 km² for the whole basin. PAGASA estimates its annual discharge at 53,943 million cubic metres. The Magat, its largest tributary, and the Ilagan are the main rivers that feed it.",
+                    "source": [
+                        9,
+                        10,
+                        27
+                    ]
+                },
+                {
+                    "name": "Rio Grande de Mindanao",
+                    "where": "Bukidnon, Lanao del Sur, Cotabato, Sultan Kudarat and Cotabato City",
+                    "kind": "nature",
+                    "rank": "2nd",
+                    "detail": "The second longest river, at 373 km, draining the second largest basin in the country. It runs through central Mindanao to Cotabato City.",
+                    "source": [
+                        9
+                    ]
+                },
+                {
+                    "name": "Agusan River",
+                    "where": "Davao de Oro, Agusan del Sur and Agusan del Norte",
+                    "kind": "nature",
+                    "rank": "3rd",
+                    "detail": "The third longest river, at 349 km, with the third largest basin. It flows north through the Agusan provinces of eastern Mindanao.",
+                    "source": [
+                        9
+                    ],
+                    "photo_name": "agusan river mouth|magallanes",
+                    "photo": "/storage/rg-media/places/agusan-river-mouth-magallanes.jpg"
+                },
+                {
+                    "name": "Pulangi River",
+                    "where": "Bukidnon",
+                    "kind": "nature",
+                    "rank": "4th",
+                    "detail": "Listed at 320 km, the Pulangi runs through Bukidnon in north-central Mindanao. It does not appear among the 18 major basins under its own name.",
+                    "source": [
+                        9,
+                        3
+                    ]
+                },
+                {
+                    "name": "Pampanga River",
+                    "where": "Aurora, Nueva Ecija and Pampanga",
+                    "kind": "nature",
+                    "rank": "5th",
+                    "detail": "Listed at 261 km, and PAGASA puts the main river at about 260 km. Its basin, 10,540 km² in PAGASA's figures, is the fourth largest in the country.",
+                    "source": [
+                        9,
+                        10
+                    ]
+                },
+                {
+                    "name": "Agno River",
+                    "where": "Benguet and Pangasinan",
+                    "kind": "nature",
+                    "rank": "6th",
+                    "detail": "Listed at 206 km, while PAGASA describes the Agno river system as about 270 km from source to mouth, a good example of how river lengths vary. Its 5,952 km² basin is, by PAGASA's count, the fifth largest in the country and the third largest in Luzon.",
+                    "source": [
+                        9,
+                        10
+                    ]
+                }
+            ]
+        },
+        {
+            "heading": "Largest lakes, and the deepest",
+            "intro": "Areas are from the list of lakes on Wikipedia, with agency figures where they exist. Laguna de Bay is by far the largest lake and Lake Mainit the deepest.",
+            "style": "ranked",
+            "items": [
+                {
+                    "name": "Laguna de Bay",
+                    "where": "Laguna and Rizal",
+                    "kind": "nature",
+                    "rank": "1st",
+                    "detail": "The largest lake in the Philippines, listed at 930 km². The UNESCO-IHP catalogue gives 871.2 km² for the lake proper and the Laguna Lake Development Authority's 1995 master plan about 911 km², so the figure depends on the survey. It is shallow, averaging about 2.5 to 2.8 m, is fed by 21 tributaries and drains through the Pasig River.",
+                    "source": [
+                        11,
+                        3,
+                        14
+                    ]
+                },
+                {
+                    "name": "Lake Lanao",
+                    "where": "Lanao del Sur",
+                    "kind": "nature",
+                    "rank": "2nd",
+                    "detail": "The largest lake in Mindanao and the second largest in the country, at about 340 km² (334 km² in another figure). It lies about 700 m above sea level, reaches a maximum depth of about 112 m and drains through the Agus River, which drops over Maria Cristina Falls on its way to Iligan Bay.",
+                    "source": [
+                        11,
+                        15
+                    ],
+                    "photo": "/storage/rg-media/places/lake-lanao-marawi.jpg"
+                },
+                {
+                    "name": "Taal Lake",
+                    "where": "Batangas",
+                    "kind": "nature",
+                    "rank": "3rd",
+                    "detail": "The third largest lake, at 234.2 km², a caldera lake in Batangas with a maximum depth of 172 m by the International Lake Environment Committee's figure. Volcano Island in the middle holds its own crater lake, and the islet of Vulcan Point in that crater lake is one of the few third-order islands in the world.",
+                    "source": [
+                        11,
+                        16,
+                        28
+                    ],
+                    "photo_name": "taal lake and volcano view from the ridge|tagaytay city",
+                    "photo": "/storage/rg-media/places/taal-lake-and-volcano-view-from-the-ridge-tagaytay-city.jpg"
+                },
+                {
+                    "name": "Lake Mainit",
+                    "where": "Surigao del Norte and Agusan del Norte",
+                    "kind": "nature",
+                    "rank": "4th",
+                    "detail": "The fourth largest lake, at 173.4 km², and the deepest, with a maximum depth of 223 m according to the DA's National Fisheries Research and Development Institute. The Foundation for the Philippine Environment gives a lower recorded depth of about 168 m. The towns of Mainit and Alegria in Surigao del Norte and Kitcharao and Jabonga in Agusan del Norte border it.",
+                    "source": [
+                        12,
+                        13
+                    ],
+                    "photo_name": "lake mainit|jabonga",
+                    "photo": "/storage/rg-media/places/lake-mainit-jabonga.jpg"
+                },
+                {
+                    "name": "Naujan Lake",
+                    "where": "Oriental Mindoro",
+                    "kind": "nature",
+                    "rank": "5th",
+                    "detail": "The fifth largest lake, at 81.25 km², and the largest on the list that is not on Luzon or Mindanao. Next come Lake Buluan in Mindanao (61.34 km²) and Pantabangan, a reservoir in Nueva Ecija (59.23 km²).",
+                    "source": [
+                        11
+                    ],
+                    "photo_name": "naujan lake national park|naujan",
+                    "photo": "/storage/rg-media/places/naujan-lake-national-park-naujan.jpg"
+                }
+            ]
+        },
+        {
+            "heading": "Largest and smallest provinces by land area",
+            "intro": "The Philippines has 82 provinces. Areas are the PSGC figures of the National Statistical Coordination Board, now part of the Philippine Statistics Authority, as used in Wikipedia's table. Metro Manila, at 636 km², is a region, not a province.",
+            "style": "list",
+            "items": [
+                {
+                    "name": "Palawan, the largest province",
+                    "where": "Palawan",
+                    "kind": "place",
+                    "rank": "Largest",
+                    "detail": "The largest province, at 17,030.75 km² in this table. It holds the westernmost basepoint of the archipelagic baselines, on Balabac Great Reef, and its municipality of Kalayaan covers the Kalayaan Island Group.",
+                    "source": [
+                        17,
+                        20,
+                        21
+                    ]
+                },
+                {
+                    "name": "Isabela",
+                    "where": "Isabela",
+                    "kind": "place",
+                    "rank": "2nd largest",
+                    "detail": "Second largest at 12,414.93 km², and the largest province on Luzon. Its city of Ilagan, at 1,166.26 km², is one of the largest cities by area.",
+                    "source": [
+                        17,
+                        18
+                    ]
+                },
+                {
+                    "name": "Bukidnon",
+                    "where": "Bukidnon",
+                    "kind": "place",
+                    "rank": "3rd largest",
+                    "detail": "Third largest at 10,498.59 km², and the largest province on Mindanao. It holds two of the four highest peaks on the ultra-prominence list, Dulang-dulang and Kalatungan.",
+                    "source": [
+                        17,
+                        5
+                    ]
+                },
+                {
+                    "name": "Agusan del Sur",
+                    "where": "Agusan del Sur",
+                    "kind": "place",
+                    "rank": "4th largest",
+                    "detail": "Fourth largest at 9,989.52 km². The Agusan River, the third longest in the country, runs through it.",
+                    "source": [
+                        17,
+                        9
+                    ]
+                },
+                {
+                    "name": "Cagayan",
+                    "where": "Cagayan",
+                    "kind": "place",
+                    "rank": "5th largest",
+                    "detail": "Fifth largest at 9,295.75 km². The Cagayan River, the longest in the Philippines, reaches the sea at Aparri in this province.",
+                    "source": [
+                        17,
+                        10
+                    ]
+                },
+                {
+                    "name": "Batanes, the smallest province",
+                    "where": "Batanes",
+                    "kind": "place",
+                    "rank": "Smallest",
+                    "detail": "The smallest province, at 219.01 km². It is also the northernmost: Amianan Island, which carries the northernmost basepoints of the archipelagic baselines, belongs to its town of Itbayat.",
+                    "source": [
+                        17,
+                        20,
+                        22
+                    ]
+                },
+                {
+                    "name": "Camiguin",
+                    "where": "Camiguin",
+                    "kind": "place",
+                    "rank": "2nd smallest",
+                    "detail": "Second smallest at 237.95 km², an island province off northern Mindanao. Hibok-Hibok on Camiguin is one of the 24 active volcanoes listed by PHIVOLCS.",
+                    "source": [
+                        17,
+                        26
+                    ]
+                },
+                {
+                    "name": "Siquijor",
+                    "where": "Siquijor",
+                    "kind": "place",
+                    "rank": "3rd smallest",
+                    "detail": "Third smallest at 337.49 km². It is an island province in the Visayas.",
+                    "source": [
+                        17
+                    ]
+                },
+                {
+                    "name": "Biliran",
+                    "where": "Biliran",
+                    "kind": "place",
+                    "rank": "4th smallest",
+                    "detail": "Fourth smallest at 536.01 km². It is an island province in Eastern Visayas.",
+                    "source": [
+                        17
+                    ]
+                },
+                {
+                    "name": "Guimaras",
+                    "where": "Guimaras",
+                    "kind": "place",
+                    "rank": "5th smallest",
+                    "detail": "Fifth smallest at 604.57 km². Metro Manila, at 636 km², is only slightly larger, but it is counted as a region.",
+                    "source": [
+                        17
+                    ]
+                }
+            ]
+        },
+        {
+            "heading": "Largest and smallest cities by land area",
+            "intro": "Wikipedia's list of cities counted 149 after Carmona in Cavite became a city in July 2023. Areas are from the same list unless noted.",
+            "style": "list",
+            "items": [
+                {
+                    "name": "Davao City, the largest city by area",
+                    "where": "Davao City",
+                    "kind": "place",
+                    "rank": "Largest",
+                    "detail": "The largest city by land area, at 2,443.61 km², with territory reaching up to Mount Apo. Puerto Princesa in Palawan is a close second at 2,381.02 km².",
+                    "source": [
+                        18,
+                        8
+                    ]
+                },
+                {
+                    "name": "Zamboanga City",
+                    "where": "Zamboanga City",
+                    "kind": "place",
+                    "rank": "3rd largest",
+                    "detail": "The third largest city by land area. Its Wikipedia article gives 1,453.27 km², from a 2015 cadastral survey by the DENR regional office.",
+                    "source": [
+                        19
+                    ]
+                },
+                {
+                    "name": "San Juan, the smallest city",
+                    "where": "San Juan, Metro Manila",
+                    "kind": "place",
+                    "rank": "Smallest",
+                    "detail": "The smallest city, at 5.95 km². Navotas (8.94 km²), Cavite City (10.89 km²) and Mandaluyong (11.26 km²) come next, and the capital, Manila, covers only 42.34 km².",
+                    "source": [
+                        18
+                    ]
+                }
+            ]
+        },
+        {
+            "heading": "The four extreme points of the main archipelago",
+            "intro": "Republic Act 9522 of 2009 defines the archipelagic baselines of the Philippines with 101 basepoints and their coordinates. The northernmost, southernmost, easternmost and westernmost of them are below. The Kalayaan Island Group and Scarborough Shoal (Bajo de Masinloc) are treated separately in the same law, under a regime of islands.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Amianan Island (Mavulis or Y'Ami), the northernmost point",
+                    "where": "Itbayat, Batanes",
+                    "kind": "place",
+                    "rank": "Northernmost",
+                    "detail": "Four basepoints in RA 9522, including the northernmost at about 21°7' N, are on Amianan Island, also known as Mavulis or Y'Ami. No one lives there apart from government and military personnel; the armed forces inaugurated a naval detachment on the island in October 2023, and it is one of 13 northern islands with sovereign markers.",
+                    "source": [
+                        20,
+                        22,
+                        23
+                    ]
+                },
+                {
+                    "name": "Pusan Point, the easternmost point",
+                    "where": "Caraga, Davao Oriental",
+                    "kind": "place",
+                    "rank": "Easternmost",
+                    "detail": "The easternmost basepoint in RA 9522, at about 126°36' E. The Inquirer describes it as a rock promontory facing the Pacific where the first rays of the sun strike the Philippines, and it drew visitors on 1 January 2000 as the country's welcome mat for the new millennium. Two lighthouses stand there, one built in the early 1900s.",
+                    "source": [
+                        20,
+                        24,
+                        25
+                    ]
+                },
+                {
+                    "name": "Frances Reef, the southernmost point",
+                    "where": "Sitangkai, Tawi-Tawi",
+                    "kind": "place",
+                    "rank": "Southernmost",
+                    "detail": "The southernmost basepoint in RA 9522, at about 4°25' N, is on Frances Reef, which Wikipedia places in Sitangkai, Tawi-Tawi. Between it and Amianan Island the baselines span about 16.7 degrees of latitude, roughly 1,850 km from north to south.",
+                    "source": [
+                        20,
+                        21
+                    ]
+                },
+                {
+                    "name": "Balabac Great Reef, the westernmost point",
+                    "where": "Balabac, Palawan",
+                    "kind": "place",
+                    "rank": "Westernmost",
+                    "detail": "The westernmost basepoint of the main archipelago, at about 116°53' E, is on Balabac Great Reef off the southern end of Palawan. Counting the Kalayaan Island Group, which RA 9522 places under a regime of islands, Wikipedia gives Pag-asa Island in Kalayaan, Palawan, as the westernmost point.",
+                    "source": [
+                        20,
+                        21
+                    ]
+                }
+            ]
+        }
+    ],
+    "did_you_know": [
+        "Laguna de Bay, the largest lake in the country, averages only about 2.5 to 2.8 m deep.",
+        "The 18 major river basins of the Philippines cover 36.2 percent of its land area.",
+        "Ragang, on the border of Lanao del Sur and Cotabato, is the highest of the 24 volcanoes PHIVOLCS lists as active, at 2,815 m in the peaklist survey.",
+        "The borders of Benguet, Ifugao and Nueva Vizcaya meet at the summit of Mount Pulag.",
+        "Vulcan Point in Taal Lake is an islet in the crater lake of an island in a lake, one of the few third-order islands in the world.",
+        "San Juan, the smallest city at 5.95 km², would fit into Davao City more than 400 times."
+    ],
+    "faq": [
+        {
+            "q": "How many islands are in the Philippines?",
+            "a": "7,641, by the newer count of NAMRIA, which used radar mapping to find hundreds of islands missing from older maps. The figure long used before that was 7,107."
+        },
+        {
+            "q": "What is the highest mountain in the Philippines?",
+            "a": "Mount Apo in Mindanao, usually given as 2,954 m (2,956 m in the peaklist survey). Mount Dulang-dulang in Bukidnon is second and Mount Pulag, the highest in Luzon, third."
+        },
+        {
+            "q": "What is the longest river in the Philippines?",
+            "a": "The Cagayan River in northern Luzon, listed at 505 km. It also drains the largest river basin, 27,280 km² at its mouth in Aparri by PAGASA's figure."
+        },
+        {
+            "q": "What is the largest lake in the Philippines?",
+            "a": "Laguna de Bay, with an area given as about 870 to 950 km² depending on the survey. Lake Lanao is second and Taal Lake third; the deepest is Lake Mainit, at 223 m."
+        },
+        {
+            "q": "What is the smallest province in the Philippines?",
+            "a": "Batanes, at 219.01 km², followed by Camiguin (237.95 km²) and Siquijor (337.49 km²). The largest is Palawan."
+        },
+        {
+            "q": "What is the northernmost point of the Philippines?",
+            "a": "Amianan Island, also called Mavulis or Y'Ami, in Itbayat, Batanes. It carries the northernmost basepoints of the archipelagic baselines set by Republic Act 9522."
+        }
+    ],
+    "sources": [
+        {
+            "title": "Namria 'discovers' 400 previously 'unknown' PHL islands using IfSAR",
+            "publisher": "BusinessMirror",
+            "url": "http://www.businessmirror.com.ph/namria-discovers-400-previously-unknown-phl-islands-using-ifsar/"
+        },
+        {
+            "title": "More islands to discover",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/opinion/2019/04/15/1910082/opinion"
+        },
+        {
+            "title": "Catalogue of Rivers for Southeast Asia and the Pacific, Volume V: Philippines (Pasig-Marikina-Laguna de Bay Basins)",
+            "publisher": "UNESCO-IHP Regional Steering Committee for Southeast Asia and the Pacific, Kyoto University",
+            "url": "https://hywr.kuciv.kyoto-u.ac.jp/ihp/riverCatalogue/Vol_05/9_Philippines.pdf"
+        },
+        {
+            "title": "List of islands of the Philippines",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/List_of_islands_of_the_Philippines"
+        },
+        {
+            "title": "List of Ultras of the Philippines",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/List_of_Ultras_of_the_Philippines"
+        },
+        {
+            "title": "Mount Pulag",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mount_Pulag"
+        },
+        {
+            "title": "Mount Dulang-dulang",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mount_Dulang-dulang"
+        },
+        {
+            "title": "Mount Apo",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mount_Apo"
+        },
+        {
+            "title": "List of rivers of the Philippines",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/List_of_rivers_of_the_Philippines"
+        },
+        {
+            "title": "Flood Forecasting and Warning System for River Basins",
+            "publisher": "PAGASA (DOST)",
+            "url": "https://pagasa.dost.gov.ph/information/flood-forecasting-and-warning-system-river-basins"
+        },
+        {
+            "title": "List of lakes of the Philippines",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/List_of_lakes_of_the_Philippines"
+        },
+        {
+            "title": "FEATURE: Advancing sustainable fisheries and ecosystem management of Lake Mainit",
+            "publisher": "National Fisheries Research and Development Institute (DA)",
+            "url": "https://nfrdi.da.gov.ph/2025/09/04/advancing-sustainable-fisheries-and-ecosystem-management-of-lake-mainit/"
+        },
+        {
+            "title": "Lake Mainit, Agusan Del Norte and Surigao Del Sur",
+            "publisher": "Foundation for the Philippine Environment",
+            "url": "https://www.fpe.ph/conservation_site/location_details/lake-mainit-agusan-del-norte-and-surigao-del-sur"
+        },
+        {
+            "title": "Laguna de Bay",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Laguna_de_Bay"
+        },
+        {
+            "title": "Lake Lanao",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Lake_Lanao"
+        },
+        {
+            "title": "Taal Lake",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Taal_Lake"
+        },
+        {
+            "title": "Provinces of the Philippines",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Provinces_of_the_Philippines"
+        },
+        {
+            "title": "List of cities in the Philippines",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/List_of_cities_in_the_Philippines"
+        },
+        {
+            "title": "Zamboanga City",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Zamboanga_City"
+        },
+        {
+            "title": "Republic Act No. 9522: Philippine Archipelagic Baselines Law",
+            "publisher": "The LawPhil Project",
+            "url": "https://lawphil.net/statutes/repacts/ra2009/ra_9522_2009.html"
+        },
+        {
+            "title": "Extreme points of the Philippines",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Extreme_points_of_the_Philippines"
+        },
+        {
+            "title": "Mavulis Island",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mavulis_Island"
+        },
+        {
+            "title": "AFP inaugurates naval detachment on Batanes' Mavulis Island",
+            "publisher": "GMA News",
+            "url": "https://www.gmanetwork.com/news/topstories/regions/885604/afp-inaugurates-naval-detachment-on-batanes-mavulis-island/story/"
+        },
+        {
+            "title": "Pusan: Where PH first sees the sun",
+            "publisher": "Inquirer Mindanao",
+            "url": "https://newsinfo.inquirer.net/790228/pusan-where-ph-first-sees-the-sun"
+        },
+        {
+            "title": "Pusan Point",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Pusan_Point"
+        },
+        {
+            "title": "Volcanoes of the Philippines",
+            "publisher": "PHIVOLCS (DOST)",
+            "url": "https://www.phivolcs.dost.gov.ph/index.php/volcano-hazard/volcanoes-of-the-philippines"
+        },
+        {
+            "title": "Fast Facts: Cagayan River Basin",
+            "publisher": "Philippine Daily Inquirer",
+            "url": "https://newsinfo.inquirer.net/459959/fast-facts-3"
+        },
+        {
+            "title": "Philippines: Properties inscribed on the World Heritage List and Tentative List",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/en/statesparties/ph"
+        }
+    ],
+    "photo_queries": [
+        "Mount Apo summit, Davao del Sur",
+        "Mount Pulag summit grassland, Kabayan, Benguet",
+        "Taal Lake and Volcano Island, Batangas",
+        "Pusan Point lighthouse, Caraga, Davao Oriental",
+        "Laguna de Bay shoreline, Laguna"
+    ]
+}

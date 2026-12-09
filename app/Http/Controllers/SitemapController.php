@@ -13,7 +13,7 @@ class SitemapController extends Controller
 {
     public function index()
     {
-        $xml = Cache::remember('rg.sitemap.v10', 3600, function () {
+        $xml = Cache::remember('rg.sitemap.v11', 3600, function () {
             $guideImages = $this->guideImages();
             $photo = fn ($path) => ($path = trim((string) $path)) !== '' && \App\Support\GuideHtml::usable($p = preg_match('~^(https?:)?//|^/~', $path) ? $path : '/storage/' . ltrim($path, '/')) ? [\App\Support\Img::absolute($p)] : [];
             $urls = [
@@ -45,6 +45,10 @@ class SitemapController extends Controller
                     $urls[] = ['loc' => route('trivia.show', $tp['slug']), 'lastmod' => !empty($tp['modified']) ? date(DATE_ATOM, $tp['modified']) : now()->toAtomString(), 'priority' => '0.75'];
                 }
             }
+
+            // the interactive map (database/data/ph_map.json + database/data/map)
+            $mf = \App\Services\MapExplorer::dir() . '/index.json';
+            $urls[] = ['loc' => route('map.index'), 'lastmod' => is_file($mf) ? date(DATE_ATOM, filemtime($mf)) : now()->toAtomString(), 'priority' => '0.8'];
 
             // Hub item pages with a written guide (database/data/hub_items); the others are noindex
             foreach (\App\Services\HubItems::writtenPages() as $hp) {
@@ -208,7 +212,7 @@ class SitemapController extends Controller
      */
     public function page()
     {
-        $sections = Cache::remember('rg.sitemap.page.v2', 3600, function () {
+        $sections = Cache::remember('rg.sitemap.page.v3', 3600, function () {
             $sections = [];
 
             $sections[] = ['group' => 'Explore', 'title' => 'Main pages', 'links' => [
@@ -220,6 +224,7 @@ class SitemapController extends Controller
                 ['label' => 'Culture', 'url' => route('cultures.index')],
                 ['label' => 'Fiestas & Festivals', 'url' => route('fiestas.index')],
                 ['label' => 'Philippines Trivia', 'url' => route('trivia.index')],
+                ['label' => 'Philippines Map', 'url' => route('map.index')],
                 ['label' => 'Blog', 'url' => route('blog.index')],
             ]];
 

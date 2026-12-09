@@ -155,6 +155,9 @@
     .rg-mm__card small, .rg-mm__feature small { display: block; margin-top: .15rem; font-size: .78rem; color: rgba(255, 255, 255, .85); line-height: 1.35; }
     .rg-mm__feature { position: relative; display: block; min-height: 13rem; border-radius: 1.1rem; overflow: hidden; background: #0c2438; isolation: isolate; }
     .rg-mm__feature--tall { min-height: 15rem; }
+    .rg-mm__feature--map { background: radial-gradient(circle at 70% 25%, #2a93cf 0%, #13669c 45%, #0a3150 100%); }
+    .rg-mm__feature--map img { top: .9rem; height: calc(100% - 4.6rem); object-fit: contain; opacity: .95; }
+    .rg-mm__feature--map:hover img { transform: scale(1.04); }
     .rg-mm__row { display: flex; gap: .8rem; align-items: flex-start; padding: .7rem .75rem; border-radius: .8rem; }
     .rg-mm__row:hover { background: #f8fafc; }
     .rg-mm__row strong { display: block; font-size: .92rem; color: #0f172a; }

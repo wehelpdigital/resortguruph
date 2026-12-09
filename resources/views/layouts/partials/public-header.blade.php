@@ -18,6 +18,7 @@
         'buy' => $is('philippine-souvenirs-pasalubong-what-to-buy'),
         'cultures' => $is('philippine-tribes-ethnic-groups-cultures-to-meet'),
         'trivia' => $is('philippines-trivia', 'philippines-trivia/*'),
+        'map' => $is('philippines-map'),
         'blog' => $is('blog*'),
         'biz' => $is('partner-directory', 'become-a-partner'),
     ];
@@ -47,9 +48,13 @@
         'search' => '<circle cx="11" cy="11" r="7.5"/><path d="m20.5 20.5-4-4"/>',
         'chev' => '<path d="m6 9 6 6 6-6"/>',
         'arrow' => '<path d="M5 12h14M13 5l7 7-7 7"/>',
+        'map' => '<path d="M9 3 3 5.5v15L9 18l6 2.5 6-2.5v-15L15 5.5 9 3z"/><path d="M9 3v15M15 5.5v15"/>',
     ];
     $arrow = $svg($ico['arrow']);
     $fiestaNames = collect($menu['fiestas']['items'] ?? [])->pluck('name')->take(3)->implode(', ');
+    // "Why PH?": the trivia lists and the interactive map
+    $triviaPages = collect(\App\Services\Trivia::pages())->map(fn ($p) => ['label' => $p['card_title'] ?? $p['h1'], 'url' => url(\App\Services\Trivia::url($p['slug']))])->values()->all();
+    $triviaHero = \App\Services\Trivia::hub()['hero_photo'] ?? null;
 
     // Drawer groups (phones / tablets).
     $groups = [
@@ -65,7 +70,10 @@
             ['Fiestas and Festivals', route('fiestas.index'), 'A festival somewhere every month', 'spark', '#be185d', '#fdeef5', $act['fiestas']],
             ['Cultures to Meet', route('cultures.index'), 'The peoples of the islands', 'user', '#0f766e', '#e5f5f3', $act['cultures']],
             ['What to Buy', route('buys.index'), 'Pasalubong and local finds', 'bag', '#7c3aed', '#f3eefe', $act['buy']],
-            ['Philippines Trivia', route('trivia.index'), 'Michelin stars, world rankings, records, wonders', 'star', '#b45309', '#fdf3e2', $act['trivia']],
+        ],
+        'Why PH?' => [
+            ['Philippines Trivia', route('trivia.index'), 'Wildlife, records, wonders, Michelin stars', 'star', '#b45309', '#fdf3e2', $act['trivia']],
+            ['Philippines Map', route('map.index'), 'Tap a province to see what is there', 'map', '#13669c', '#e8f3fa', $act['map']],
         ],
     ];
 @endphp
@@ -90,7 +98,10 @@
                                     <li><a href="{{ $r['url'] }}" class="rg-mm__link"><span>{{ $r['name'] }}</span><span class="rg-mm__count">{{ number_format($r['count']) }}</span></a></li>
                                 @endforeach
                             </ul>
-                            <a href="{{ route('destinations.index') }}" class="rg-mm__more">All destinations and tourist spots {!! $arrow !!}</a>
+                            <div class="flex flex-wrap gap-x-6">
+                                <a href="{{ route('destinations.index') }}" class="rg-mm__more">All destinations and tourist spots {!! $arrow !!}</a>
+                                <a href="{{ route('map.index') }}" class="rg-mm__more">Explore the map {!! $arrow !!}</a>
+                            </div>
                         </div>
                         <div class="col-span-7">
                             <p class="rg-mm__label">Trending now</p>
@@ -134,7 +145,7 @@
 
             {{-- Things to do --}}
             <div class="rg-mm" data-mm>
-                <button type="button" class="rg-nav {{ $act['do'] || $act['fiestas'] || $act['buy'] || $act['cultures'] || $act['trivia'] ? 'is-active' : '' }}" data-mm-trigger aria-expanded="false" aria-haspopup="true">Things to Do {!! $svg($ico['chev'], 'rg-nav__chev') !!}</button>
+                <button type="button" class="rg-nav {{ $act['do'] || $act['fiestas'] || $act['buy'] || $act['cultures'] ? 'is-active' : '' }}" data-mm-trigger aria-expanded="false" aria-haspopup="true">Things to Do {!! $svg($ico['chev'], 'rg-nav__chev') !!}</button>
                 <div class="rg-mm__panel" data-mm-panel>
                     <div class="grid grid-cols-4 gap-4">
                         @foreach([
@@ -149,10 +160,32 @@
                             </a>
                         @endforeach
                     </div>
-                    <a href="{{ route('trivia.index') }}" class="rg-mm__row mt-3">
-                        <span class="rg-mm__rowico">{!! $svg($ico['star']) !!}</span>
-                        <span><strong>Philippines Trivia</strong><small>Michelin stars, Filipino food in world rankings, Guinness records and wonders of the world</small></span>
-                    </a>
+                </div>
+            </div>
+
+            {{-- Why PH? --}}
+            <div class="rg-mm" data-mm>
+                <button type="button" class="rg-nav {{ $act['trivia'] || $act['map'] ? 'is-active' : '' }}" data-mm-trigger aria-expanded="false" aria-haspopup="true">Why PH? {!! $svg($ico['chev'], 'rg-nav__chev') !!}</button>
+                <div class="rg-mm__panel" data-mm-panel>
+                    <div class="grid grid-cols-12 gap-6">
+                        <a href="{{ route('map.index') }}" class="rg-mm__feature rg-mm__feature--map rg-mm__feature--tall col-span-3">
+                            <img src="{{ asset('images/ph-map-outline.svg') }}" width="1000" height="1753" alt="" loading="lazy" decoding="async">
+                            <span><strong>Philippines Map</strong><small>Tap a province to see its spots, towns, festivals and food</small></span>
+                        </a>
+                        <a href="{{ route('trivia.index') }}" class="rg-mm__feature rg-mm__feature--tall col-span-3">
+                            @if($triviaHero)<img{!! \App\Support\Img::attrs($triviaHero, ['sizes' => '300px']) !!} alt="">@endif
+                            <span><strong>Philippines Trivia</strong><small>The facts and rankings that make the islands worth the trip</small></span>
+                        </a>
+                        <div class="col-span-6">
+                            <p class="rg-mm__label">Philippines trivia</p>
+                            <ul class="grid grid-cols-2 gap-x-6 gap-y-0.5 mt-3">
+                                @foreach($triviaPages as $t)
+                                    <li><a href="{{ $t['url'] }}" class="rg-mm__link"><span>{{ $t['label'] }}</span></a></li>
+                                @endforeach
+                            </ul>
+                            <a href="{{ route('trivia.index') }}" class="rg-mm__more">All Philippines trivia {!! $arrow !!}</a>
+                        </div>
+                    </div>
                 </div>
             </div>
 

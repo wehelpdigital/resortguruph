@@ -75,9 +75,13 @@
                 <li><a href="{{ route('foods.index') }}">What to Eat</a></li>
                 <li><a href="{{ route('activities.index') }}">What to Do</a></li>
                 <li><a href="{{ route('fiestas.index') }}">Fiestas and Festivals</a></li>
-                <li><a href="{{ route('trivia.index') }}">Philippines Trivia</a></li>
                 <li><a href="{{ route('buys.index') }}">What to Buy</a></li>
                 <li><a href="{{ route('cultures.index') }}">Cultures to Meet</a></li>
+            </ul>
+            <h5 class="text-white font-semibold mt-6 mb-3.5">Why PH?</h5>
+            <ul class="space-y-2 text-slate-400">
+                <li><a href="{{ route('trivia.index') }}">Philippines Trivia</a></li>
+                <li><a href="{{ route('map.index') }}">Philippines Map</a></li>
             </ul>
         </div>
         <div>

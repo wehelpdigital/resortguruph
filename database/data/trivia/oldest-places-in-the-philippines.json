@@ -1,0 +1,565 @@
+{
+    "order": 9,
+    "slug": "oldest-places-in-the-philippines",
+    "h1": "Oldest Places in the Philippines: Churches, Streets, Schools and Ancient Sites",
+    "meta_title": "Oldest Places in the Philippines: Churches, Streets, Sites",
+    "meta_description": "The oldest places in the Philippines, sourced: San Agustin Church, Colon Street, UST, Binondo, Callao Cave and the claims that compete for each title.",
+    "card_title": "Oldest Places in the Philippines",
+    "card_blurb": "The oldest stone church, a disputed oldest street, Asia's oldest university and a document from the year 900, each worded as its source words it.",
+    "checked": "December 2026",
+    "intro": "Many places in the Philippines carry an \"oldest\" title: the oldest stone church, the oldest street, the oldest university in Asia, the oldest Chinatown in the world. Some rest on firm dates, such as the 1607 completion of San Agustin Church in Intramuros or the year 900 written on the Laguna Copperplate Inscription. Others are disputed by historians, and at least one began as a postcard slogan.\n\nThis page lists the oldest places a traveler can visit, along with the oldest documents and human remains found in the country, and gives each claim in the words its source uses. Where claims compete, as with Colon Street and Calle Magallanes in Cebu, or the University of Santo Tomas and the University of San Carlos, both sides are set out.\n\nThe sections run from churches and religious sites to streets and forts, universities, prehistoric sites, early documents, and the oldest restaurants and bakeries still open.",
+    "highlights": [
+        {
+            "big": "900",
+            "label": "the year written on the Laguna Copperplate Inscription"
+        },
+        {
+            "big": "67,000",
+            "label": "years, the minimum age of the Callao Cave foot bone"
+        },
+        {
+            "big": "1611",
+            "label": "founding of the University of Santo Tomas"
+        },
+        {
+            "big": "1594",
+            "label": "founding of Binondo, Manila's Chinatown"
+        }
+    ],
+    "sections": [
+        {
+            "heading": "Oldest churches, mosques and religious sites",
+            "intro": "The oldest Christian sites date from 1521 and 1565, when the Magellan and Legazpi expeditions reached the Visayas. The oldest mosque is older still by tradition, though its founding date rests on local accounts.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "San Agustin Church, the oldest stone church",
+                    "where": "Intramuros, Manila",
+                    "kind": "heritage",
+                    "year": "1607",
+                    "detail": "Construction began in 1586 and the church was declared complete on 19 January 1607, which makes it the oldest stone church in the country. It withstood the earthquakes of 1645, 1699 and 1754, was the only public building left undamaged in 1863, and was the only one of the seven churches of Intramuros to survive the destruction of 1945. The monastery beside it is now a museum, and the church is one of the four Baroque Churches of the Philippines on the UNESCO World Heritage List.",
+                    "source": [
+                        1
+                    ],
+                    "photo_name": "san agustin church|",
+                    "photo": "/storage/rg-media/places/san-agustin-church-manila.jpg"
+                },
+                {
+                    "name": "Basilica Minore del Santo Niño",
+                    "where": "Cebu City, Cebu",
+                    "kind": "heritage",
+                    "year": "1565",
+                    "detail": "Fr. Andrés de Urdaneta founded the church and convent on 28 April 1565, on the land where the image of the Santo Niño was found, and the basilica says the Augustinians built the first chapel in the Philippines there. The present stone church was begun in 1735 and blessed on 16 January 1740. In 2021, the 500th anniversary of the first baptisms in Cebu, the country's cultural agencies declared the basilica a National Cultural Treasure.",
+                    "source": [
+                        2,
+                        3
+                    ],
+                    "photo": "/storage/rg-media/places/basilica-minore-del-santo-nino-cebu-city.jpg"
+                },
+                {
+                    "name": "The Santo Niño de Cebú, the oldest religious relic",
+                    "where": "Basilica Minore del Santo Niño, Cebu City",
+                    "kind": "heritage",
+                    "year": "1521",
+                    "detail": "The Manila Bulletin calls this image of the Child Jesus the oldest religious relic in the country. By tradition, Magellan gave it to Hara Humamay at her baptism in 1521. More than 40 years later, a member of Legazpi's expedition found it in a nipa house; the basilica names him as Juan Camus, a sailor of the fleet. The image is kept in the basilica.",
+                    "source": [
+                        3,
+                        2
+                    ]
+                },
+                {
+                    "name": "Magellan's Cross",
+                    "where": "Beside the Basilica del Santo Niño, Cebu City",
+                    "kind": "heritage",
+                    "year": "1521",
+                    "detail": "Antonio Pigafetta, the chronicler of the Magellan expedition, wrote that a large cross was set up in the middle of the square in Cebu in 1521. The basilica itself says the original must have been destroyed long ago, and that the cross shown today stands on the traditional spot. The octagonal pavilion around it was built in 1834 on the orders of Bishop Santos Gómez Marañón, and its painted ceiling was added in a 1960s renovation.",
+                    "source": [
+                        4
+                    ],
+                    "photo_name": "magellan's cross|cebu city",
+                    "photo": "/storage/rg-media/places/magellans-cross-cebu-city.jpg"
+                },
+                {
+                    "name": "Limasawa, site of the first Easter Sunday Mass",
+                    "where": "Limasawa, Southern Leyte",
+                    "kind": "heritage",
+                    "year": "1521",
+                    "detail": "Fr. Pedro de Valderrama said Mass on Easter Sunday, 31 March 1521, and the National Historical Commission of the Philippines confirmed Limasawa as the site in Resolution No. 2, adopted on 15 July 2020. Butuan had long been named instead, with a monument raised in 1872 near the mouth of the Agusan River. A panel led by historian Resil Mojares found the pro-Butuan evidence not convincing enough to reverse the earlier rulings, which panels in 1995 and 2008 had also made in favour of Limasawa.",
+                    "source": [
+                        5
+                    ]
+                },
+                {
+                    "name": "Sheik Karimul Makhdum Mosque, the oldest mosque",
+                    "where": "Tubig Indangan, Simunul, Tawi-Tawi",
+                    "kind": "heritage",
+                    "year": "1380",
+                    "detail": "By local tradition, the Arab missionary Sheik Karimul Makhdum built a mosque here in 1380, and the Philippine Star calls it the country's oldest Islamic place of worship. The earlier building burned in 1941 and the present one dates from the 1960s, but its old pillars are believed to come from the original mosque. People once broke off pieces as amulets, so the pillars now sit behind a clear cover. Republic Act 10573 declared the mosque a national historical landmark in 2013.",
+                    "source": [
+                        6,
+                        7
+                    ],
+                    "photo_name": "sheikh karimul makhdum mosque|simunul",
+                    "photo": "/storage/rg-media/places/sheikh-karimul-makhdum-mosque-simunul.jpg"
+                },
+                {
+                    "name": "Las Piñas Bamboo Organ",
+                    "where": "Las Piñas, Metro Manila",
+                    "kind": "heritage",
+                    "year": "1824",
+                    "detail": "Fr. Diego Cera, a Spanish Augustinian Recollect missionary, directed the building of this church organ from 1816 until it was completed in 1824. Of its 1,031 pipes, 902 are made of native bamboo. Google's 2019 tribute called it the oldest, largest and only known bamboo pipe organ in existence, and the National Museum declared it a National Cultural Treasure in 2003. It was restored in Germany from 1972 to 1975, and its return led to the International Bamboo Organ Festival, held every February.",
+                    "source": [
+                        8,
+                        9
+                    ],
+                    "photo": "/storage/rg-media/places/las-pinas-bamboo-organ-las-pinas.jpg"
+                }
+            ]
+        },
+        {
+            "heading": "Oldest streets, forts and neighbourhoods",
+            "intro": "Cebu City, where Legazpi landed in 1565, holds most of these claims. The best known of them, Colon Street as the oldest street in the Philippines, is now questioned by Cebu's own historians.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Colon Street, the disputed oldest street",
+                    "where": "Cebu City, Cebu",
+                    "kind": "heritage",
+                    "year": "1961",
+                    "detail": "An obelisk placed in Barangay Pari-an in 1961 by the National Historical Institute calls Colon the oldest thoroughfare in the city and says the Spanish built it in 1565 as Calle de Parian. Historians Jose Eleazar Bersales and Resil Mojares dispute this: no record shows the Spanish built it in those early years, the oldest map of the city (1699) places the area outside the Spanish town, and the earliest map that shows the street dates from 1873. Bersales traces the title to postcards sold around 1910 that called it the oldest street in Cebu, a label later stretched to the oldest in the Philippines.",
+                    "source": [
+                        10
+                    ]
+                },
+                {
+                    "name": "Calle Magallanes, the historians' candidate",
+                    "where": "Cebu City, Cebu",
+                    "kind": "heritage",
+                    "year": "1699",
+                    "detail": "Bersales argues that the oldest street in the city is Calle Magallanes. His case rests on the 1699 map, the oldest known map of Cebu City, which shows Legazpi's town laid out in a grid around the plaza, today's Plaza Sugbu. Cebu Daily News set out both sides of the debate in February 2025.",
+                    "source": [
+                        10
+                    ]
+                },
+                {
+                    "name": "Fort San Pedro",
+                    "where": "Plaza Independencia, Cebu City",
+                    "kind": "heritage",
+                    "year": "1565",
+                    "detail": "A three-bastion fort of wooden palisades went up here on 8 May 1565, 11 days after Miguel López de Legazpi arrived in Cebu, and a report from 1739 describes it as built of stone and mortar. SunStar calls it the oldest and smallest fort in the Philippines. It has since been a Spanish stronghold, the place where the flag of the revolution was raised in 1898, part of an American barracks, a park, the city zoo from 1957 and government offices from 1978 to 1993.",
+                    "source": [
+                        11
+                    ],
+                    "photo_name": "fort san pedro|cebu city",
+                    "photo": "/storage/rg-media/places/fort-san-pedro-cebu-city.jpg"
+                },
+                {
+                    "name": "Binondo, Manila's Chinatown",
+                    "where": "Binondo, Manila",
+                    "kind": "place",
+                    "year": "1594",
+                    "detail": "The Spanish established Binondo in 1594 as a settlement for Chinese immigrants, and the Philippine Star describes it as considered the oldest Chinatown in the world. The title is widely repeated rather than awarded by any organisation. Founded to keep the Chinese community under Spanish control, it grew into a district of shops, restaurants, apothecaries, food stalls and feng shui stores.",
+                    "source": [
+                        12
+                    ]
+                }
+            ]
+        },
+        {
+            "heading": "Oldest universities: Santo Tomas, San Carlos and San Ignacio",
+            "intro": "The University of Santo Tomas is generally called the oldest existing university in Asia. The University of San Carlos in Cebu points to an older founding date, and a Jesuit university older than both closed in the 18th century.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "University of Santo Tomas",
+                    "where": "Manila",
+                    "kind": "heritage",
+                    "year": "1611",
+                    "detail": "Dominican missionaries founded UST in 1611, and it has been a university since 1645. Educator and columnist Isagani Cruz called it the oldest surviving university in the Philippines and in Asia, and the National Historical Commission published an article in 2012 recognising it as Asia's oldest university. It began in Intramuros, where a marker stands at the original site, and Pope Benedict XVI called it the oldest institution of Catholic higher education in the Far East in 2011.",
+                    "source": [
+                        13,
+                        14,
+                        15
+                    ],
+                    "photo_name": "university of santo tomas campus|",
+                    "photo": "/storage/rg-media/places/university-of-santo-tomas-campus-manila.jpg"
+                },
+                {
+                    "name": "University of San Carlos and the 1595 claim",
+                    "where": "Cebu City, Cebu",
+                    "kind": "heritage",
+                    "year": "1595",
+                    "detail": "USC traces its roots to the Jesuit Colegio de San Ildefonso, founded in Cebu on 1 August 1595, which would make it 16 years older than UST. Critics, among them Fr. Aloysius Cartagenas and Dr. Victor Torres, find no clear link between the two schools and date USC from an 1867 decree of the Bishop of Cebu or from 1948, when it became a university. A National Historical Commission marker installed in 2010 dates USC's foundation to the late 18th century.",
+                    "source": [
+                        14
+                    ]
+                },
+                {
+                    "name": "Universidad de San Ignacio (closed 1768)",
+                    "where": "Manila",
+                    "kind": "heritage",
+                    "year": "1590",
+                    "detail": "The Jesuits' Universidad de San Ignacio, dated to 1590, was older than UST, which is why Isagani Cruz wrote that UST is the oldest surviving university rather than simply the oldest. It closed in 1768, so its claim ended there.",
+                    "source": [
+                        13,
+                        14
+                    ]
+                }
+            ]
+        },
+        {
+            "heading": "Oldest human remains and prehistoric sites",
+            "intro": "The oldest evidence of people in the Philippines comes from northern Luzon and Palawan. Dates are revised as new finds and methods come in, so each entry gives the date its source reports.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Callao Cave, home of Callao Man and Homo luzonensis",
+                    "where": "Peñablanca, Cagayan",
+                    "kind": "heritage",
+                    "year": "2007 to 2019",
+                    "detail": "In 2007 a team led by Armand Mijares of the University of the Philippines found a human foot bone in Callao Cave that was dated to at least 67,000 years old, older than the Tabon remains of Palawan. In 2019 the journal Nature described a new human species from the cave, Homo luzonensis, from teeth and bones of at least three individuals, a child and two adults, at least 50,000 years old. A 2023 study proposed an age of about 134,000 years for the remains.",
+                    "source": [
+                        16,
+                        17,
+                        18
+                    ],
+                    "photo_name": "callao cave|peñablanca",
+                    "photo": "/storage/rg-media/places/callao-cave-penablanca.jpg"
+                },
+                {
+                    "name": "Rizal, Kalinga: the oldest signs of human activity",
+                    "where": "Rizal, Kalinga",
+                    "kind": "heritage",
+                    "year": "2018",
+                    "detail": "Stone tools and a butchered rhinoceros from an archaeological site in Rizal, Kalinga, in the Cagayan Valley, were dated to about 709,000 years ago in a paper published in Nature in 2018. They are the earliest evidence of hominin activity in the Philippines, though no remains of the toolmakers were found. The site is about 30 km from Callao Cave.",
+                    "source": [
+                        17,
+                        18
+                    ]
+                },
+                {
+                    "name": "Tabon Caves",
+                    "where": "Lipuun Point, Quezon, Palawan",
+                    "kind": "heritage",
+                    "year": "2024",
+                    "detail": "For decades the Tabon remains were the oldest human fossils known in the Philippines; GMA News put them at about 50,000 years old in 2010. The Philippine Star's report on the National Museum's 2012 declaration gave the fossil human bones a tentative date of 22,000 to 24,000 years. The cave complex covers 138 hectares on Lipuun Point and is a National Cultural Treasure. A National Museum site museum with four galleries opened there on 1 February 2024 and is open Tuesday to Sunday.",
+                    "source": [
+                        19,
+                        20,
+                        21
+                    ],
+                    "photo_name": "tabon caves|quezon",
+                    "photo": "/storage/rg-media/places/tabon-caves-quezon.jpg"
+                },
+                {
+                    "name": "Manunggul Jar",
+                    "where": "National Museum of Anthropology, Manila (found in the Tabon Caves, Palawan)",
+                    "kind": "heritage",
+                    "year": "890 to 710 BC",
+                    "detail": "This burial jar was found in 1964 in Manunggul Cave, one of the Tabon Caves, by Robert Fox and Miguel Antonio, in a chamber dated to between 890 and 710 BC. Two figures in a boat on its lid are read as the soul's journey to the afterlife. It is a National Cultural Treasure and one of the most popular exhibits of the National Museum of Anthropology in Manila.",
+                    "source": [
+                        22
+                    ]
+                },
+                {
+                    "name": "Angono Petroglyphs",
+                    "where": "Binangonan, Rizal",
+                    "kind": "heritage",
+                    "year": "about 3000 BC",
+                    "detail": "The 127 figures of people, animals and shapes cut into this rock wall are described as the Philippines' oldest known artworks. National Museum scientists date them to around 3000 BC from carving tools and pottery, though firm dating has not been possible. Artist Carlos Francisco documented them in 1965 while leading a Boy Scout hike. The site museum is run by the National Museum, and the petroglyphs are on UNESCO's tentative list.",
+                    "source": [
+                        23,
+                        24
+                    ],
+                    "photo_name": "angono binangonan petroglyphs|angono",
+                    "photo": "/storage/rg-media/places/angono-binangonan-petroglyphs-angono.jpg"
+                },
+                {
+                    "name": "Butuan boats (balangay)",
+                    "where": "Ambangan, Libertad, Butuan City, Agusan del Norte",
+                    "kind": "heritage",
+                    "year": "689 to 988 AD",
+                    "detail": "People searching for alluvial gold near the Masao River found the first of eleven plank boats in the 1970s, and Boat 1 was excavated from 1976. They are often said to date from 320 AD, but radiocarbon dating of the individual boats puts them between 689 and 988 AD. They are described as the first wooden watercraft excavated in Southeast Asia. Boat 1 is on display at the National Museum in Butuan, and the Balangay Site Museum stands at the find site.",
+                    "source": [
+                        25
+                    ]
+                }
+            ]
+        },
+        {
+            "heading": "Oldest documents and printed books",
+            "intro": "Two of these were added to UNESCO's Memory of the World register for Asia and the Pacific in November 2026.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Laguna Copperplate Inscription",
+                    "where": "National Museum of Anthropology, Manila",
+                    "kind": "heritage",
+                    "year": "900",
+                    "detail": "This thin copper plate is dated to the Saka year 822, which corresponds to 21 April 900, and the Manila Times calls it the earliest known historical document from the Philippines. It records the release of the children of one Namwaran from a debt in gold. A labourer dredging sand found it in 1987 near Lumban, Laguna, and the scholar Antoon Postma translated it. In November 2026 it was inscribed on UNESCO's Memory of the World Regional Register for Asia and the Pacific.",
+                    "source": [
+                        26,
+                        27
+                    ]
+                },
+                {
+                    "name": "UST Baybayin Documents",
+                    "where": "University of Santo Tomas, Manila",
+                    "kind": "heritage",
+                    "year": "2026",
+                    "detail": "Two documents held by the University of Santo Tomas are the oldest known manuscripts written entirely in baybayin, the pre-colonial script. They became the country's first archival National Cultural Treasure a little over a decade ago, and in November 2026 they joined the Laguna Copperplate Inscription on the UNESCO Memory of the World Regional Register for Asia and the Pacific.",
+                    "source": [
+                        26
+                    ]
+                },
+                {
+                    "name": "Doctrina Christiana",
+                    "where": "Library of Congress, Washington, DC (the only known copy)",
+                    "kind": "heritage",
+                    "year": "1593",
+                    "detail": "This catechism in Spanish and Tagalog, with the Tagalog in both Latin letters and baybayin, was printed in 1593 from hand-carved woodblocks. The UNESCO National Commission of the Philippines calls it one of the earliest printed books in the Philippines, and it is on the Memory of the World register for Asia and the Pacific. The only known copy is held by the Library of Congress in Washington, DC.",
+                    "source": [
+                        28,
+                        29
+                    ]
+                }
+            ]
+        },
+        {
+            "heading": "Oldest restaurants and bakeries still open",
+            "intro": "Founding dates for family businesses usually come from the businesses themselves and are hard to check, so the \"oldest\" titles here are claims rather than records.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Toho Panciteria Antigua (New Toho Food Center)",
+                    "where": "Tomas Pinpin Street, Binondo, Manila",
+                    "kind": "restaurant",
+                    "year": "1866 or 1888",
+                    "detail": "The Philippine Star gives 1888 as the founding year and calls it arguably the oldest restaurant in the Philippines; Coconuts Manila gave 1866 and called it Manila's oldest restaurant, still owned by the founding family. Five Chinese immigrants started it as a panciteria. After a fire in 1984 it reopened as the New Toho Food Center, and it was renovated again in the 2020s. Stories that José Rizal ate here are unverified.",
+                    "source": [
+                        30,
+                        31,
+                        32
+                    ]
+                },
+                {
+                    "name": "Panaderia Dimas-Alang",
+                    "where": "Pasig City, Metro Manila",
+                    "kind": "restaurant",
+                    "year": "1919",
+                    "detail": "Teresa Raymundo Santos gave the bakery its name in 1919, taking over a shop that began in the 1900s as Panaderia Dos Hermanos under baker Alejandro Gonzales. It marked 100 years of making pan de sal in 2019 and still occupies its white building in the heart of Pasig.",
+                    "source": [
+                        33
+                    ]
+                }
+            ]
+        }
+    ],
+    "did_you_know": [
+        "San Agustin Church was the only public building in Manila left undamaged by the earthquake of 1863.",
+        "Of the 1,031 pipes in the Las Piñas Bamboo Organ, 902 are made of bamboo.",
+        "The \"oldest street\" label on Colon Street can be traced to postcards sold to American soldiers around 1910.",
+        "The old pillars of the Simunul mosque sit behind a clear cover because people used to break off pieces as amulets.",
+        "The Laguna Copperplate Inscription was found by a labourer dredging sand near the mouth of the Lumbang River."
+    ],
+    "faq": [
+        {
+            "q": "What is the oldest church in the Philippines?",
+            "a": "San Agustin Church in Intramuros, Manila, completed in 1607, is the oldest stone church in the country. The Basilica del Santo Niño in Cebu was founded earlier, in 1565, but its present stone church dates from 1740."
+        },
+        {
+            "q": "What is the oldest street in the Philippines?",
+            "a": "Colon Street in Cebu City is traditionally called the oldest, and a 1961 marker says it was built in 1565. Cebu historians dispute this: the earliest map that shows Colon dates from 1873, and historian Jose Eleazar Bersales argues for Calle Magallanes instead."
+        },
+        {
+            "q": "What is the oldest university in Asia?",
+            "a": "The University of Santo Tomas in Manila, founded in 1611, is generally described as the oldest existing university in Asia. The University of San Carlos in Cebu traces itself to a Jesuit school of 1595, a link historians dispute."
+        },
+        {
+            "q": "Is Binondo the oldest Chinatown in the world?",
+            "a": "Binondo was established in 1594 and is widely described as the oldest Chinatown in the world. The title is a description repeated by writers, not a ranking by any official body."
+        },
+        {
+            "q": "What is the oldest written document found in the Philippines?",
+            "a": "The Laguna Copperplate Inscription, dated 21 April 900. It records the cancellation of a debt in gold and is kept by the National Museum in Manila."
+        },
+        {
+            "q": "What are the oldest human remains found in the Philippines?",
+            "a": "A foot bone from Callao Cave in Peñablanca, Cagayan, dated to at least 67,000 years. Stone tools from Rizal, Kalinga, dated to about 709,000 years ago, are older evidence of human activity, but no remains of the toolmakers were found."
+        }
+    ],
+    "photo_queries": [
+        "San Agustin Church facade, Intramuros, Manila",
+        "Magellan's Cross pavilion, Cebu City",
+        "Fort San Pedro, Cebu City",
+        "Binondo Church and Ongpin Street, Binondo, Manila",
+        "Tabon Caves, Quezon, Palawan"
+    ],
+    "sources": [
+        {
+            "title": "San Agustin Church (Manila)",
+            "publisher": "Wikipedia (references checked: Galende and Javellana, Great Churches of the Philippines, 1993)",
+            "url": "https://en.wikipedia.org/wiki/San_Agustin_Church_(Manila)"
+        },
+        {
+            "title": "Basilica History",
+            "publisher": "Basilica Minore del Sto. Niño de Cebu",
+            "url": "https://santoninodecebubasilica.org/basilica-history/"
+        },
+        {
+            "title": "Pilgrim image, Basilica of Sto. Niño in Cebu declared National Cultural Treasures",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2021/04/15/pilgrim-image-basilica-of-sto-nino-in-cebu-declared-national-cultural-treasures"
+        },
+        {
+            "title": "Magellan's Cross",
+            "publisher": "Basilica Minore del Sto. Niño de Cebu",
+            "url": "https://santoninodecebubasilica.org/?p=2789"
+        },
+        {
+            "title": "'First Easter Sunday mass was held in Limasawa': National Historical Commission",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2020/08/20/first-easter-sunday-mass-was-held-in-limasawa-natl-historical-commission"
+        },
+        {
+            "title": "Tawi-Tawi mosque, the country's oldest, now a national landmark",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/nation/2013/06/01/948613/tawi-tawi-mosque-countrys-oldest-now-national-landmark"
+        },
+        {
+            "title": "Oldest Philippine mosque stands witness to centuries of Islamic heritage",
+            "publisher": "Arab News",
+            "url": "https://www.arabnews.com/node/2353616"
+        },
+        {
+            "title": "195th Anniversary of Las Piñas Bamboo Organ",
+            "publisher": "Google Doodles",
+            "url": "https://doodles.google/doodle/195th-anniversary-of-las-pinas-bamboo-organ/"
+        },
+        {
+            "title": "Las Piñas Bamboo Organ",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Las_Pi%C3%B1as_Bamboo_Organ"
+        },
+        {
+            "title": "Explainer: Why Colon might not be the oldest street in PH",
+            "publisher": "Cebu Daily News",
+            "url": "https://cebudailynews.inquirer.net/624252/explainer-why-colon-might-not-be-the-oldest-street-in-ph"
+        },
+        {
+            "title": "A facelift for the smallest fort in the Philippines",
+            "publisher": "SunStar Cebu",
+            "url": "https://www.sunstar.com.ph/more-articles/a-facelift-for-the-smallest-fort-in-the-philippines"
+        },
+        {
+            "title": "Revisiting the world's oldest Chinatown",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/news-commentary/2013/01/29/902456/revisiting-worlds-oldest-chinatown"
+        },
+        {
+            "title": "The first university (Isagani Cruz, Mini Critique)",
+            "publisher": "The Philippine Star",
+            "url": "https://philstar.com/education-and-home/532930/first-university"
+        },
+        {
+            "title": "Dispute over the oldest school in the Philippines",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Dispute_over_the_oldest_school_in_the_Philippines"
+        },
+        {
+            "title": "UST is oldest, period",
+            "publisher": "The Varsitarian (UST student newspaper)",
+            "url": "https://varsitarian.net/news/20110126/ust_is_oldest_period"
+        },
+        {
+            "title": "67,000-year-old human fossil found in Cagayan",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/headlines/2010/08/03/598964/67000-year-old-human-fossil-found-cagayan"
+        },
+        {
+            "title": "New species of early human found in a cave on the Philippines",
+            "publisher": "ABC News (Australia)",
+            "url": "https://www.abc.net.au/news/science/2019-04-11/new-species-of-early-human-found-in-a-cave-on-the-philippines/10985676"
+        },
+        {
+            "title": "Homo luzonensis",
+            "publisher": "Wikipedia (references checked: Détroit et al., Nature, 2019; Ingicco et al., Nature, 2018; Grün and Stringer, Quaternary Science Reviews, 2023)",
+            "url": "https://en.wikipedia.org/wiki/Homo_luzonensis"
+        },
+        {
+            "title": "Researchers discover fossil of human older than Tabon Man",
+            "publisher": "GMA News",
+            "url": "https://www.gmanetwork.com/news/news/nation/197541/researchers-discover-fossil-of-human-older-than-tabon-man/story/"
+        },
+        {
+            "title": "Tabon Cave declared national cultural treasure",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/other-sections/the-good-news/2012/08/05/834946/tabon-cave-declared-national-cultural-treasure"
+        },
+        {
+            "title": "Tabon Cave museum opens, aims to boost Palawan's tourism",
+            "publisher": "Daily Tribune",
+            "url": "https://tribune.net.ph/2024/02/02/tabon-cave-museum-opens-aims-to-boost-palawans-tourism"
+        },
+        {
+            "title": "Manunggul Jar",
+            "publisher": "Wikipedia (references: National Museum of the Philippines collection pages)",
+            "url": "https://en.wikipedia.org/wiki/Manunggul_Jar"
+        },
+        {
+            "title": "Angono petroglyphs, PHL's oldest artworks, in danger of disappearing",
+            "publisher": "GMA News (AFP)",
+            "url": "https://www.gmanetwork.com/news/story/357612/lifestyle/artandculture/angono-petroglyphs-phl-s-oldest-artworks-in-danger-of-disappearing"
+        },
+        {
+            "title": "Angono Petroglyphs",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Angono_Petroglyphs"
+        },
+        {
+            "title": "Balangay",
+            "publisher": "Wikipedia (references: Clark et al., 1993; Lacsina, 2014 and 2016)",
+            "url": "https://en.wikipedia.org/wiki/Balangay"
+        },
+        {
+            "title": "Laguna Copperplate Inscription, UST Baybayin Documents, Obusan cultural archive added to Unesco register",
+            "publisher": "The Manila Times",
+            "url": "https://www.manilatimes.net/2026/11/05/news/national/laguna-copperplate-inscription-ust-baybayin-documents-obusan-cultural-archive-added-to-unesco-register/2463229"
+        },
+        {
+            "title": "Laguna Copperplate Inscription",
+            "publisher": "Wikipedia (references: Postma, Philippine Studies, 1992; Ocampo, Philippine Daily Inquirer, 2016)",
+            "url": "https://en.wikipedia.org/wiki/Laguna_Copperplate_Inscription"
+        },
+        {
+            "title": "Saving the Nation's memory: UNACOM leads the call to safeguard Philippine documentary heritage",
+            "publisher": "UNESCO National Commission of the Philippines",
+            "url": "https://www.unesco.gov.ph/2025/04/philippine-documentary-heritage/"
+        },
+        {
+            "title": "Doctrina Christiana",
+            "publisher": "Wikipedia (references: Library of Congress catalogue)",
+            "url": "https://en.wikipedia.org/wiki/Doctrina_Christiana"
+        },
+        {
+            "title": "Toho Panciteria Antigua: A taste of the 1800s in new Binondo",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/food-and-leisure/2022/03/29/2170737/toho-panciteria-antigua-taste-1800s-new-binondo"
+        },
+        {
+            "title": "14 oldest Chinese restaurants in Metro Manila from 1866 onwards",
+            "publisher": "Coconuts Manila",
+            "url": "https://coconuts.co/manila/food-drink/14-oldest-chinese-restaurants-metro-manila"
+        },
+        {
+            "title": "This Binondo restaurant is over 130 years old. Here's why customers keep coming back",
+            "publisher": "GMA News",
+            "url": "https://www.gmanetwork.com/news/lifestyle/food/774929/this-binondo-restaurant-is-over-130-years-old-here-s-why-customers-keep-coming-back/story"
+        },
+        {
+            "title": "After 100 years of pan de sal, Panaderia Dimas-Alang stands strong",
+            "publisher": "The Philippine Star",
+            "url": "https://philstar.com/food-and-leisure/2019/10/17/1960714/after-100-years-pan-de-sal-panaderia-dimas-alang-stands-strong"
+        }
+    ]
+}

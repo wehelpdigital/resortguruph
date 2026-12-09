@@ -18,7 +18,7 @@ use App\Support\GuideHtml;
 $apply = in_array('--apply', $argv, true);
 $kinds = [
     'dish' => ['food', 'dish', 'hub-foods'], 'drink' => ['food', 'hub-foods', 'hub-buys'],
-    'place' => ['place'], 'heritage' => ['place'], 'nature' => ['place'], 'restaurant' => [],
+    'place' => ['place'], 'heritage' => ['place'], 'nature' => ['species', 'place'], 'species' => ['species'], 'restaurant' => [],
     'record' => ['place', 'food', 'dish', 'festival'], 'award' => ['place'],
 ];
 $licensed = function (string $src): bool {
@@ -45,7 +45,8 @@ foreach (glob(database_path('data/trivia/*.json')) as $file) {
             foreach ($names as $n) {
                 [$n, $nt] = array_pad(explode('|', $n, 2), 2, null);
                 foreach ($ks as $k) {
-                    $src = GuideHtml::subjectPhoto($k, $n, $nt ?? $town);
+                    // species photos are checked for the animal or plant itself, not for a place
+                    $src = GuideHtml::subjectPhoto($k, $n, $k === 'species' ? '' : ($nt ?? $town));
                     if ($src !== '' && GuideHtml::usable($src) && $licensed($src) && !isset($used[GuideHtml::photoId($src)])) { $hit = $src; break 2; }
                 }
             }
