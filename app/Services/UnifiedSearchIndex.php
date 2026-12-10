@@ -38,8 +38,8 @@ class UnifiedSearchIndex
     public function build(): array
     {
         $fingerprint = $this->fingerprint();
-        // v2: the seeded sample restaurants are left out (App\Support\DemoBusinesses)
-        return Cache::remember("rg.unified_search.v2.{$fingerprint}", self::CACHE_TTL, function () {
+        // v3: every published guide, labels without search volume; v2: the seeded sample restaurants are left out (App\Support\DemoBusinesses)
+        return Cache::remember("rg.unified_search.v3.{$fingerprint}", self::CACHE_TTL, function () {
             return array_merge(
                 $this->regions(),
                 $this->destinations(),
@@ -169,12 +169,17 @@ class UnifiedSearchIndex
     private function destinations(): array
     {
         $clusters = DestinationsController::clusterMetadata();
+        // every published guide (the researched town guides have no search volume, so a top-800 cut left them all
+        // out), except near-twin pages whose canonical points at another guide
         $keywords = RgKeyword::query()
             ->whereIn('category', ['resort', 'food'])
-            ->whereHas('seoPages', fn($q) => $q->where('is_published', true))
+            ->whereHas('seoPages', fn($q) => $q->where('is_published', true)
+                ->where(fn ($c) => $c->whereNull('canonical_url')->orWhere('canonical_url', '')->orWhereRaw("canonical_url = CONCAT('/', rg_seo_pages.slug)")))
+            ->with(['seoPages' => fn ($q) => $q->where('is_published', true)->select('id', 'keyword_id', 'h1')])
             ->orderByDesc('search_volume_monthly')
-            ->limit(800)
-            ->get(['id', 'phrase', 'slug', 'category', 'cluster_tag', 'search_volume_monthly']);
+            ->get(['id', 'phrase', 'slug', 'category', 'cluster_tag', 'search_volume_monthly', 'notes']);
+        $small = ['in', 'of', 'the', 'and', 'near', 'at', 'to', 'for', 'a', 'on', 'del', 'de'];
+        $title = fn (string $s) => implode(' ', array_map(fn ($w, $i) => $i > 0 && in_array($w, $small, true) ? $w : mb_strtoupper(mb_substr($w, 0, 1)) . mb_substr($w, 1), $ws = explode(' ', mb_strtolower(trim($s))), array_keys($ws)));
 
         $kwImg = $this->keywordImages();
         // Cluster-level fallback: first available keyword image per cluster,
@@ -189,12 +194,18 @@ class UnifiedSearchIndex
         $items = [];
         foreach ($keywords as $kw) {
             $clusterName = $clusters[$kw->cluster_tag]['name'] ?? ucfirst($kw->cluster_tag);
+            $town = ($kw->notes ?? '') === 'town-research';
+            $h1 = (string) optional($kw->seoPages->first())->h1;
+            // the researched town guides read best by their H1 ("Tourist Spots in General Luna, Surigao del Norte");
+            // the keyword guides by their phrase in title case. Search volume stays a ranking tiebreak, never shown.
+            $label = $town && $h1 !== '' ? $h1 : $title((string) $kw->phrase);
+            $kind = $town ? 'Town guide' : ($kw->category === 'food' ? 'Food guide' : 'Travel guide');
             $items[] = [
                 'type' => 'destination',
-                'label' => $kw->phrase,
-                'sub' => $clusterName . ' · ' . number_format((int) $kw->search_volume_monthly) . ' searches monthly',
+                'label' => $label,
+                'sub' => $clusterName . ' · ' . $kind,
                 'url' => url('/' . $kw->slug),
-                'haystack' => mb_strtolower($kw->phrase . ' ' . $clusterName),
+                'haystack' => mb_strtolower($kw->phrase . ' ' . $label . ' ' . $clusterName),
                 'volume' => (int) $kw->search_volume_monthly,
                 'image' => $kwImg[$kw->id] ?? ($clusterImg[$kw->cluster_tag] ?? null),
             ];

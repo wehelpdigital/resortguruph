@@ -60,7 +60,12 @@
                 <a href="{{ route('fiestas.show', $f->slug) }}" class="group flex items-center gap-4 rounded-2xl bg-white/5 border border-white/10 px-4 py-3.5 hover:bg-white/10 transition">
                     <span class="shrink-0 w-14 h-14 rounded-xl bg-white/10 flex flex-col items-center justify-center leading-none">
                         <span class="text-[.62rem] font-extrabold uppercase tracking-wider text-sun-300">{{ substr(\App\Models\RgFiesta::MONTH_LABELS[(int) $f->month] ?? $monthName, 0, 3) }}</span>
-                        <span class="mt-1 font-display font-extrabold text-lg">{{ preg_match('~\b(\d{1,2})\b~', (string) $f->date_label, $dm) ? $dm[1] : 'All' }}</span>
+                        {{-- the day when the date has one; otherwise ("Saturday before Christmas Eve") a calendar mark, not a made-up "All" --}}
+                        @if(preg_match('~\b(\d{1,2})\b~', (string) $f->date_label, $dm))
+                            <span class="mt-1 font-display font-extrabold text-lg">{{ $dm[1] }}</span>
+                        @else
+                            <span class="mt-1.5 w-5 h-5 inline-flex text-white/80"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg></span>
+                        @endif
                     </span>
                     <span class="min-w-0 flex-1">
                         <span class="block font-display font-extrabold leading-snug group-hover:text-sun-200">{{ $cleanName($f->name) }}</span>

@@ -379,6 +379,8 @@
 
     .sx-eyebrow { font-size: .72rem; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; margin-bottom: .6rem; }
     .sx-h2 { font-size: clamp(1.85rem, 3.4vw, 2.75rem); line-height: 1.1; font-weight: 800; color: #0b1b2b; letter-spacing: -0.025em; }
+    /* on dark bands ("Catch a fiesta"): this rule loads after Tailwind, so .text-white alone lost to the ink color */
+    .sx-h2.text-white { color: #fff; }
 
     .sx-arrow { display: inline-flex; align-items: center; justify-content: center; width: 2.9rem; height: 2.9rem; border-radius: 999px; border: 1.5px solid #e2e8f0; color: #0f172a; background: #fff; }
     .sx-arrow:hover { border-color: #0f172a; }
