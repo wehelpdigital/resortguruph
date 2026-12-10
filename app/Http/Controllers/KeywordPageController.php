@@ -261,8 +261,10 @@ class KeywordPageController extends Controller
             }
             // the hero's town photos belong to the hero: content blocks with the same picture are dropped
             $generic = fn ($src) => (bool) preg_match('~/rg-media/(destinations|food-locations|landmarks)/~', (string) $src);
-            $render = function (?string $heroSrc) use ($attrPhotos, $hero, $generic, $renderer, $allBlocks, $blockCtx) {
-                \App\Support\GuideHtml::startPage(); // each photo shows once per guide
+            // "Tourist Spots in Alaminos, Laguna": the province keeps a namesake town's places off the page
+            $province = preg_match('~,\s*([^,:]+?)\s*(?::|$)~', (string) $page->h1, $pm) ? $pm[1] : '';
+            $render = function (?string $heroSrc) use ($attrPhotos, $hero, $generic, $renderer, $allBlocks, $blockCtx, $province) {
+                \App\Support\GuideHtml::startPage($province); // each photo shows once per guide
                 \App\Support\GuideHtml::preferPhotos($attrPhotos);
                 foreach ($hero['slides'] as $sl) if ($generic($sl['src'])) \App\Support\GuideHtml::claim((string) $sl['src']);
                 if ($heroSrc !== null) \App\Support\GuideHtml::heroPhoto($heroSrc);

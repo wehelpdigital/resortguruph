@@ -98,9 +98,22 @@
     $spots = array_values(array_filter($data['spots'], fn ($sp) => $claim($sp['image'] ?? null) !== null));
     $data['fiestas'] = array_values(array_filter($data['fiestas'] ?? [], fn ($fz) => $claim($fz['image'] ?? null) !== null));
     $data['others'] = array_map(fn ($o) => ['image' => $claim($o['image'] ?? null)] + $o, $data['others'] ?? []);
-    $guides = array_map(fn ($g) => ['image' => $claim($g['image'] ?? null)] + $g, $data['guides']);
+    // a base guide whose photo is already on the page takes the first of its backups that is not
+    $claimFirst = function (array $urls) use ($claim) {
+        foreach ($urls as $u) if ($got = $claim($u)) return $got;
+        return null;
+    };
+    // only the first 9 are photo cards (the rest are text links); one still without a photo after its own
+    // backups takes any unused photo of the region's guides
+    $guides = array_map(fn ($g) => ['image' => $claimFirst(array_merge([$g['image'] ?? null], $g['alts'] ?? []))] + $g, array_slice($data['guides'], 0, 9));
+    $spare = $data['spare'] ?? [];
+    foreach ($guides as &$g) if (!$g['image']) $g['image'] = $claimFirst($spare);
+    unset($g);
+    $guides = array_merge($guides, array_map(fn ($g) => ['image' => null] + $g, array_slice($data['guides'], 9)));
     $data['collage'] = array_values(array_filter(array_map($claim, $data['collage'] ?? [])));
     $data['hero'] = array_values(array_filter(array_map($claim, $data['hero'] ?? [])));
+    // every hero candidate already shown further down: use a checked guide photo nobody uses rather than a plain hero
+    if (!$data['hero']) foreach ($spare as $u) if (\App\Support\GuideHtml::usable($u) && ($got = $claim($u))) { $data['hero'] = [$got]; break; }
 @endphp
 
 @section('content')

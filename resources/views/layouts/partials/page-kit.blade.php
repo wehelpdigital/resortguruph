@@ -395,7 +395,9 @@
     .gh-spot__pin svg { width: 1.05rem; height: 1.05rem; }
 
     /* cards without a photo of their own: a designed panel (GuideHtml::photo) */
-    .gh-ph { display: flex !important; flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: .65rem; padding: 1.25rem 1.35rem; color: #fff; isolation: isolate; text-decoration: none !important; }
+    /* contain: paint keeps the dot pattern and the glow (absolute pseudo-elements) inside the panel even when its
+       box is not positioned; without it they covered the top of the page and flickered on hover (rx-stay lift) */
+    .gh-ph { display: flex !important; flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: .65rem; padding: 1.25rem 1.35rem; color: #fff; isolation: isolate; contain: paint; text-decoration: none !important; }
     .gh-ph::before { content: ""; position: absolute; inset: 0; z-index: -1; background-image: radial-gradient(rgba(255, 255, 255, .16) 1px, transparent 1.5px); background-size: 18px 18px; -webkit-mask-image: linear-gradient(160deg, #000 15%, transparent 80%); mask-image: linear-gradient(160deg, #000 15%, transparent 80%); }
     .gh-ph::after { content: ""; position: absolute; right: -18%; top: -30%; width: 70%; aspect-ratio: 1; border-radius: 999px; z-index: -1; background: radial-gradient(circle, rgba(255, 255, 255, .22), transparent 65%); }
     .gh-ph--0 { background: linear-gradient(140deg, #0b3f66 0%, #0f5788 45%, #0e9aa7 100%) !important; }

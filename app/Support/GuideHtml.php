@@ -42,14 +42,18 @@ class GuideHtml
     private static array $links = [];
     /** Photos the page hero shows: a card with the same photo shows its text only ("pictured above"). */
     private static array $heroKeys = [];
+    /** The province the page is about ("Tourist Spots in Alaminos, Laguna"), so a namesake town's places stay out. */
+    private static ?string $province = null;
 
     /**
      * Start tracking photos for one page: from now on claim() only lets the
      * first use of each photo through, so a guide never shows the same
      * picture twice (several spots shared one fallback photo).
      */
-    public static function startPage(): void
+    public static function startPage(string $province = ''): void
     {
+        $pk = self::nameKey($province);
+        self::$province = $pk !== '' && isset(self::geo()['provinces'][$pk]) ? $pk : null;
         self::$track = true;
         self::$seen = [];
         self::$tone = 0;
@@ -143,8 +147,7 @@ class GuideHtml
         if ($key !== '' && isset(self::$prefer[$key])) return self::$prefer[$key];
         $generic = $src === '' || self::isPlaceholder($src) || preg_match('~/rg-media/destinations/~', $src);
         if (!$generic) return $src;
-        $lib = self::spotLibrary();
-        return $key !== '' && isset($lib[$key]) ? $lib[$key] : '';
+        return $key !== '' ? self::pickLibrary(self::spotLibrary()[$key] ?? [], $key, $place) : '';
     }
 
     /**
@@ -280,11 +283,76 @@ class GuideHtml
     }
 
     /** The tourist-spot library photo of a place with this name ('' when none). */
-    public static function libraryPhoto(string $name): string
+    public static function libraryPhoto(string $name, string $place = ''): string
     {
-        $lib = self::spotLibrary();
         $k = self::nameKey($name);
-        return $k !== '' && isset($lib[$k]) && self::usable($lib[$k]) ? $lib[$k] : '';
+        $src = $k !== '' ? self::pickLibrary(self::spotLibrary()[$k] ?? [], $k, $place) : '';
+        return $src !== '' && self::usable($src) ? $src : '';
+    }
+
+    /**
+     * The library photo for a name, from the spots with that name: the one in or near the page's town first. A spot
+     * filed under another province than the page's is a namesake ("Hundred Islands", Alaminos, Pangasinan, on
+     * the Alaminos, Laguna guide), and a church only takes the photo of the same town's church (many share
+     * a dedication: "Our Lady of the Pillar Parish Church" is in Alaminos, Sibonga and Santa Maria).
+     */
+    private static function pickLibrary(array $entries, string $key, string $place): string
+    {
+        if (!$entries) return '';
+        $town = self::townKey((string) explode(',', $place)[0]);
+        $raw = self::nameKey((string) explode(',', $place)[0]);
+        $ok = fn (array $e) => !self::otherProvince($e['prov'] ?? '', $e['region'] ?? '');
+        // the page's town, its province (Navalas Church, Buenavista, on the Guimaras guide) or a neighbouring
+        // town of the same province (Pink Sisters Convent, Tagaytay, on the Dasmarinas guide)
+        foreach ($entries as $e) {
+            $lk = $e['town'] ?? '';
+            if ($town === '' || $lk === '' || !$ok($e)) continue;
+            if (str_contains(' ' . $town . ' ', ' ' . $lk . ' ') || str_contains(' ' . $lk . ' ', ' ' . $town . ' ')
+                || in_array($e['region'] ?? '', [$town, $raw], true) || in_array($e['prov'] ?? '', [$town, $raw], true) || self::samePlace($raw, $e['raw'] ?? $lk)) return $e['src'];
+        }
+        if (preg_match('~\b(church|parish|cathedral|chapel|basilica|shrine|mosque|temple|convent|cemetery|campanario|belfry)\b~', $key)) return '';
+        foreach ($entries as $e) if ($ok($e)) return $e['src'];
+        return '';
+    }
+
+    /**
+     * The photo of a library spot is another town's: one file attached to spots in several towns belongs to
+     * the town its file name carries ("...-sibonga.jpg" on the Alaminos church as well as the Sibonga one).
+     */
+    private static function borrowedPhoto(string $path, string $location): bool
+    {
+        static $towns = null;
+        if ($towns === null) {
+            $towns = [];
+            try {
+                foreach (\Illuminate\Support\Facades\DB::table('rg_tourist_spots as s')->join('rg_media as m', 'm.id', '=', 's.media_id')
+                    ->where('s.status', 'published')->get(['s.location', 'm.path']) as $r) {
+                    $t = self::nameKey((string) explode(',', (string) $r->location)[0]);
+                    if ($t !== '') $towns[ltrim((string) $r->path, '/')][$t] = true;
+                }
+            } catch (\Throwable $e) {
+            }
+        }
+        $path = ltrim($path, '/');
+        if (count($towns[$path] ?? []) < 2) return false;
+        $town = self::townKey((string) explode(',', $location)[0]);
+        $file = ' ' . self::townKey(str_replace(['-', '_'], ' ', pathinfo($path, PATHINFO_FILENAME))) . ' ';
+        return $town === '' || !str_contains($file, ' ' . $town . ' ');
+    }
+
+    /** A town name for comparing: "Sto. Tomas City" and the "santo-tomas" of a file name are the same. */
+    private static function townKey(string $s): string
+    {
+        return trim((string) preg_replace(['~\bsto\b~', '~\bsta\b~', '~\b(city|of|town)\b~', '~\s+~'], ['santo', 'santa', ' ', ' '], self::nameKey($s)));
+    }
+
+    /** A library spot whose location or region names another province than the page's. */
+    private static function otherProvince(string $prov, string $region): bool
+    {
+        if (self::$province === null) return false;
+        $known = self::geo()['provinces'];
+        foreach ([$prov, $region] as $p) if ($p !== '' && isset($known[$p]) && $p !== self::$province) return true;
+        return false;
     }
 
     /** Published tourist spots with their own photo, by normalised name (cached). */
@@ -293,15 +361,24 @@ class GuideHtml
         static $lib = null;
         if ($lib !== null) return $lib;
         try {
-            $lib = \Illuminate\Support\Facades\Cache::remember('gh_spot_library_v1', 600, function () {
+            $lib = \Illuminate\Support\Facades\Cache::remember('gh_spot_library_v8', 600, function () {
                 $out = [];
                 if (!\Illuminate\Support\Facades\Schema::hasTable('rg_tourist_spots')) return $out;
                 foreach (\Illuminate\Support\Facades\DB::table('rg_tourist_spots as s')->join('rg_media as m', 'm.id', '=', 's.media_id')
-                    ->where('s.status', 'published')->get(['s.name', 'm.path']) as $r) {
+                    ->where('s.status', 'published')->orderBy('s.id')->get(['s.name', 's.location', 's.region_label', 'm.path']) as $r) {
                     $path = ltrim((string) $r->path, '/');
-                    if ($path === '' || str_contains($path, 'rg-media/destinations/')) continue;
+                    if ($path === '' || str_contains($path, 'rg-media/destinations/') || self::borrowedPhoto($path, (string) $r->location)) continue;
                     $key = self::nameKey((string) $r->name);
-                    if ($key !== '' && !isset($out[$key])) $out[$key] = '/storage/' . $path;
+                    if ($key === '') continue;
+                    // "Alaminos, Pangasinan" => town alaminos, province pangasinan
+                    $parts = array_map('trim', explode(',', (string) $r->location));
+                    $out[$key][] = [
+                        'src' => '/storage/' . $path,
+                        'town' => self::townKey($parts[0]),
+                        'raw' => self::nameKey($parts[0]),
+                        'prov' => count($parts) > 1 ? self::nameKey((string) end($parts)) : '',
+                        'region' => self::nameKey((string) $r->region_label),
+                    ];
                 }
                 return $out;
             });
@@ -618,6 +695,8 @@ class GuideHtml
         // ("Samal Church", Samal, Bataan, is not on the Island Garden City of Samal guide)
         $geo = self::geo();
         $pkProvs = $geo['prov'][$pk] ?? $geo['prov'][trim((string) preg_replace('~\s+~', ' ', preg_replace('~\b(city|of)\b~', '', $pk)))] ?? null;
+        // the page names its province: a town of the same name elsewhere is a namesake (Alaminos, Laguna and Pangasinan)
+        if (self::$province !== null) $pkProvs = [self::$province => true];
         $out = [];
         foreach ($all as $s) {
             $lk = self::nameKey((string) $s->location);
@@ -626,6 +705,9 @@ class GuideHtml
                 || ($rk !== '' && $rk === $pk);
             if (!$near) continue;
             if ($pkProvs && $rk !== '' && isset($geo['provinces'][$rk]) && !isset($pkProvs[$rk])) continue;
+            // "Alaminos, Pangasinan" as the location
+            $lp = str_contains((string) $s->location, ',') ? self::nameKey((string) substr((string) $s->location, strrpos((string) $s->location, ',') + 1)) : '';
+            if ($pkProvs && $lp !== '' && isset($geo['provinces'][$lp]) && !isset($pkProvs[$lp])) continue;
             $k = self::nameKey((string) $s->name);
             if ($k === '' || isset($have[$k])) continue;
             // "Crisologo Museum and Syquia Mansion" when "Crisologo Museum" is already listed
@@ -637,7 +719,7 @@ class GuideHtml
             $sig = self::spotSig($k, $pk);
             foreach ($sigs as $o) if (self::sameSpot($sig, $o)) continue 2;
             $src = '/storage/' . ltrim((string) $s->path, '/');
-            if (preg_match('~/rg-media/(destinations|food-locations)/~', $src) || !self::usable($src) || !self::claim($src)) continue;
+            if (preg_match('~/rg-media/(destinations|food-locations)/~', $src) || self::borrowedPhoto((string) $s->path, (string) $s->location) || !self::usable($src) || !self::claim($src)) continue;
             $have[$k] = true;
             $sigs[] = $sig;
             $desc = trim(strip_tags((string) $s->description));

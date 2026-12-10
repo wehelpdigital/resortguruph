@@ -137,7 +137,7 @@
             $cands = [
                 \App\Support\GuideHtml::subjectPhoto('place', (string) $it['name'], $place ?? ''),
                 \App\Support\GuideHtml::attractionPhoto($it, $place ?? ''),
-                \App\Support\GuideHtml::libraryPhoto((string) $it['name']),
+                \App\Support\GuideHtml::libraryPhoto((string) $it['name'], $place ?? ''),
             ];
             foreach ($cands as $img) {
                 $img = $img !== '' ? (preg_replace('~^https?://[^/]+(/storage/.*)$~i', '$1', $img) ?: $img) : '';

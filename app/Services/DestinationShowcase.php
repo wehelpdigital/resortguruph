@@ -122,7 +122,7 @@ class DestinationShowcase
     /** Everything the region page needs beyond the controller's keyword list. */
     public function region(string $slug, $keywords): array
     {
-        return Cache::remember('dest_region_v8_' . $slug, 600, function () use ($slug, $keywords) {
+        return Cache::remember('dest_region_v12_' . $slug, 600, function () use ($slug, $keywords) {
             $meta = DestinationsController::clusterMetadata()[$slug];
             $ids = $keywords->pluck('id')->all();
 
@@ -136,7 +136,10 @@ class DestinationShowcase
                     ->limit(60)->get(['s.id', 's.name', 's.location', 's.description', 's.keyword_id', 's.media_id', 'm.path'])
                     // photos shared by several spots are placeholders (a town map, a generic view): leave those spots out
                     ->filter(fn ($s) => ($shared[$s->media_id] ?? 1) < 2 && !str_contains($s->path, 'generic') && is_file(storage_path('app/public/' . ltrim($s->path, '/'))))
-                    ->unique('name')->values()
+                    ->unique('name')
+                    // spots of a guide filed here but about a town of another region (Quezon City sights under Quezon)
+                    ->reject(fn ($s) => $this->foreignPhoto('/storage/' . ltrim($s->path, '/'), $slug))
+                    ->values()
                     ->map(fn ($s) => [
                         'name' => $s->name,
                         'location' => (string) $s->location,
@@ -155,19 +158,34 @@ class DestinationShowcase
             $pool = array_values(array_unique(array_column($spots, 'image')));
             $used = [];
             $guides = [];
-            $townPhotos = $this->townPhotos();
+            $townPhotos = $this->townPhotos($slug);
+            // photos any card may borrow: the region's guide photos (not those of a guide filed under this region
+            // that is about a town of another one, "Resort in Quezon City" under Quezon), the spot photos and the
+            // region's town photos
+            $spare = [];
+            foreach ($byKw as $imgs) foreach ($imgs as $cand) if (\App\Support\GuideHtml::usable($cand) && !$this->foreignPhoto($cand, $slug)) $spare[] = $cand;
+            foreach ($pool as $cand) $spare[] = $cand;
+            foreach ($townPhotos as $imgs) foreach ($imgs as $cand) $spare[] = $cand;
+            $spare = array_values(array_unique($spare));
             foreach ($keywords->values() as $i => $k) {
                 $img = null;
                 foreach ($byKw[$k->id] ?? [] as $cand) if (!isset($used[$cand]) && !isset($spotImgs[$cand])) { $img = $cand; break; }
                 // then a town photo of the guide's own place, which the spot cards do not show
                 if (!$img) foreach ($this->placeTokens($k->phrase) as $tok) { foreach ($townPhotos[$tok] ?? [] as $cand) if (!isset($used[$cand]) && !isset($spotImgs[$cand])) { $img = $cand; break 2; } }
                 // then another guide's photo of the region that no card shows
-                if (!$img) foreach ($byKw as $imgs) { foreach ($imgs as $cand) if (!isset($used[$cand]) && !isset($spotImgs[$cand]) && \App\Support\GuideHtml::usable($cand)) { $img = $cand; break 2; } }
+                if (!$img) foreach ($byKw as $imgs) { foreach ($imgs as $cand) if (!isset($used[$cand]) && !isset($spotImgs[$cand]) && \App\Support\GuideHtml::usable($cand) && !$this->foreignPhoto($cand, $slug)) { $img = $cand; break 2; } }
                 if (!$img) foreach ($byKw[$k->id] ?? [] as $cand) if (!isset($used[$cand])) { $img = $cand; break; }
                 if (!$img) foreach ($pool as $cand) if (!isset($used[$cand])) { $img = $cand; break; }
                 $img = $img ?? ($pool ? $pool[$i % count($pool)] : $this->landmark($slug));
                 $used[$img] = true;
-                $guides[] = ['label' => self::title($k->phrase), 'url' => url($k->slug), 'image' => $img, 'popular' => $i < 3];
+                // backups for the view, which shows each photo once per page by its content (the same picture
+                // under another file name, a festival cover or a spot photo, would leave the card without one)
+                $alts = [];
+                foreach ($byKw[$k->id] ?? [] as $cand) $alts[] = $cand;
+                foreach ($this->placeTokens($k->phrase) as $tok) foreach ($townPhotos[$tok] ?? [] as $cand) $alts[] = $cand;
+                foreach ($spare as $cand) $alts[] = $cand;
+                $alts = array_slice(array_values(array_diff(array_unique($alts), [$img])), 0, 12);
+                $guides[] = ['label' => self::title($k->phrase), 'url' => url($k->slug), 'image' => $img, 'alts' => $alts, 'popular' => $i < 3];
             }
 
             $reviews = [];
@@ -208,7 +226,7 @@ class DestinationShowcase
             $collage = [];
             foreach ($byKw as $imgs) foreach ($imgs as $cand) {
                 if (count($collage) >= 3) break 2;
-                if (isset($used[$cand]) || isset($spotImgs[$cand]) || in_array($cand, $collage, true) || !\App\Support\GuideHtml::usable($cand)) continue;
+                if (isset($used[$cand]) || isset($spotImgs[$cand]) || in_array($cand, $collage, true) || !\App\Support\GuideHtml::usable($cand) || $this->foreignPhoto($cand, $slug)) continue;
                 $id = \App\Support\GuideHtml::photoId($cand);
                 foreach ($collage as $c) if (\App\Support\GuideHtml::photoId($c) === $id) continue 2;
                 $collage[] = $cand;
@@ -219,6 +237,7 @@ class DestinationShowcase
                 'facts' => self::FACTS[$slug] ?? null,
                 'hero' => array_values(array_filter(array_merge([$this->landmark($slug)], array_column(array_slice($spots, 0, 4), 'image')))),
                 'guides' => $guides,
+                'spare' => $spare,
                 'spots' => $spots,
                 'fiestas' => $this->regionFiestas($slug),
                 'reviews' => $reviews,
@@ -250,18 +269,43 @@ class DestinationShowcase
         return $out;
     }
 
-    /** word => town photos (rg-media/destinations/{town}-N.jpg) whose file name has that word. */
-    private function townPhotos(): array
+    /** destination key => its row in database/data/destinations.php (name, cluster...). */
+    private static function destinations(): array
     {
-        static $map = null;
-        if ($map !== null) return $map;
+        static $dest = null;
+        return $dest ??= is_file(database_path('data/destinations.php')) ? (array) require database_path('data/destinations.php') : [];
+    }
+
+    /** A town, spot or food photo of a destination in another region (those files start with the destination key). */
+    private function foreignPhoto(string $src, string $region): bool
+    {
+        static $memo = [];
+        if (isset($memo[$region][$src])) return $memo[$region][$src];
+        $foreign = false;
+        if (preg_match('~/rg-media/(?:destinations|spots|foods)/([^/?]+)$~', $src, $m)) {
+            $best = '';
+            foreach (self::destinations() as $k => $row) if (strlen($k) > strlen($best) && str_starts_with($m[1], $k . '-')) $best = $k;
+            $foreign = $best !== '' && (self::destinations()[$best]['cluster'] ?? $region) !== $region;
+        }
+        return $memo[$region][$src] = $foreign;
+    }
+
+    /** word => town photos (rg-media/destinations/{town}-N.jpg) whose file name has that word. */
+    private function townPhotos(string $region): array
+    {
+        static $maps = [];
+        if (isset($maps[$region])) return $maps[$region];
+        // the files are named after their destination key; a key of another region is a namesake town
+        // (Alaminos in Laguna must not get the Hundred Islands of Alaminos, Pangasinan)
+        $dest = self::destinations();
         $map = [];
         foreach (glob(storage_path('app/public/rg-media/destinations/*.jpg')) ?: [] as $f) {
             $src = '/storage/rg-media/destinations/' . basename($f);
-            if (!\App\Support\GuideHtml::usable($src)) continue;
-            foreach (explode('-', preg_replace('~-\d+\.jpg$~', '', basename($f))) as $t) if (strlen($t) > 3 && !in_array($t, ['city', 'province', 'general', 'beach', 'island', 'islands'], true)) $map[$t][] = $src;
+            $key = preg_replace('~-\d+\.jpg$~', '', basename($f));
+            if (($dest[$key]['cluster'] ?? null) !== $region || !\App\Support\GuideHtml::usable($src)) continue;
+            foreach (explode('-', $key) as $t) if (strlen($t) > 3 && !in_array($t, ['city', 'province', 'general', 'beach', 'island', 'islands'], true)) $map[$t][] = $src;
         }
-        return $map;
+        return $maps[$region] = $map;
     }
 
     /** Distinct place words of a keyword ("resort in lobo batangas" => lobo, batangas). */
