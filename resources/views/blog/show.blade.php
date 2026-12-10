@@ -99,7 +99,9 @@
                 </section>
             @endif
 
-            {{-- Comments: rg_blog_comments (status=approved). Member-only form. --}}
+            {{-- Comments: rg_blog_comments (status=approved, not seeded). Member-only form. Left out while there is
+                 nothing to show: no comments and no form (accounts closed, signed out). --}}
+            @if($comments->isNotEmpty() || \App\Support\Phase::accountsOpen() || auth('owner')->check())
             <section class="mt-14" id="comments">
                 <div class="flex items-end justify-between flex-wrap gap-2 mb-6">
                     <h2 class="pk-h2 !text-2xl sm:!text-3xl" data-toc="Comments">Comments</h2>
@@ -171,6 +173,7 @@
                     @endauth
                 </div>
             </section>
+            @endif
         </article>
 
         @include('partials.page-aside', ['shareTitle' => $post->title, 'shareUrl' => url()->current()])

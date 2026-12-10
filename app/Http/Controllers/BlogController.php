@@ -12,6 +12,12 @@ use Illuminate\Support\Facades\Auth;
 
 class BlogController extends Controller
 {
+    /**
+     * The 2,000 seeded comments (five per post: made-up names, quotes and star ratings) stay in the table but are
+     * never shown, counted or averaged. Only comments written by members (is_seeded = 0) appear.
+     */
+    public const SHOW_SEEDED_COMMENTS = false;
+
     public function index(BlockRenderer $renderer)
     {
         // page 1 holds the featured "latest" post plus twelve cards, later pages twelve cards:
@@ -89,6 +95,7 @@ class BlogController extends Controller
 
         $comments = RgBlogComment::where('blog_post_id', $post->id)
             ->where('status', 'approved')
+            ->when(!self::SHOW_SEEDED_COMMENTS, fn ($q) => $q->where('is_seeded', false))
             ->orderByDesc('created_at')
             ->get();
 
