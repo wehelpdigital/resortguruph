@@ -136,7 +136,7 @@ php artisan rg:cloud-sync-media     # upload storage/app/public (rg-media, rg-bl
 - Controllers: `C:\xampp\htdocs\btc-check\app\Http\Controllers\resortGuruAdmin\` — 10 controllers (Dashboard, Keywords, SeoPages, Owners, Resorts, GoldPoints, GcashApprovals, Blog, StaticPages, Settings).
 - Views: `C:\xampp\htdocs\btc-check\resources\views\resortGuruAdmin\` — uses Skote layout via `@extends('layouts.master')`, the `@component('components.breadcrumb')` pattern, Yajra DataTables AJAX, SweetAlert2 confirmations, Toastr notifications, TinyMCE editor.
 - Routes: appended to bottom of `C:\xampp\htdocs\btc-check\routes\web.php` (BEFORE the catch-all `{any}` route).
-- Mother app does NOT run migrations for `rg_*` tables; controllers use `DB::table()` with `Schema::hasTable()` guards.
+- Mother app does NOT run migrations for `rg_*` tables. Its Resort Guru code reads and writes them through `App\Support\RgDb` (the `resortguru` connection, `RgDb::schema()->hasTable()` guards). btc-check's own production database holds only an old copy of the rg_* tables, so its environment needs `RG_DB_HOST`, `RG_DB_PORT`, `RG_DB_DATABASE`, `RG_DB_USERNAME`, `RG_DB_PASSWORD` set to this app's shared DB (the `DB_*` values here); without them the admin shows and edits that old copy.
 
 ## What shipped in Phase 0 + Phase 1
 
