@@ -60,7 +60,7 @@
             <a href="{{ route('home') }}" class="inline-flex items-center mb-4" aria-label="{{ $siteName }} home">
                 @include('layouts.partials.brand-logo', ['variant' => 'dark'])
             </a>
-            <p class="text-slate-400 leading-relaxed">Your one-stop guide to exploring the Philippines. Find where to stay, what to eat, and where to go next across more than 7,000 islands, with picks from travelers who have actually been there.</p>
+            <p class="text-slate-400 leading-relaxed">Your one-stop guide to exploring the Philippines. Find where to stay, what to eat, and where to go next across more than 7,000 islands, region by region and town by town.</p>
             <div class="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-slate-300">
                 <a href="{{ route('about') }}">About</a>
                 <a href="{{ route('about.logo') }}">About the Logo</a>

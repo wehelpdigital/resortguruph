@@ -59,7 +59,9 @@
     // the summary: the TL;DR card, or the older "short version" block on pages that only have that
     $tldr = $first('tldr_card')['payload'] ?? ($first('short_version')['payload'] ?? []);
     $wwww = $first('wwww_card')['payload'] ?? [];
-    $rating = $first('editor_rating')['payload'] ?? null;
+    // the seeded editor scores are not shown (BlockRenderer::SHOW_EDITOR_SCORES); the block's title still names the place
+    $ratingTitle = (string) ($first('editor_rating')['payload']['title'] ?? '');
+    $rating = \App\Services\BlockRenderer::SHOW_EDITOR_SCORES ? ($first('editor_rating')['payload'] ?? null) : null;
     $facts = $of(['facts_list', 'quick_facts'])->flatMap(fn ($p) => $p['payload']['cards'] ?? [])->values()->all();
     // seeded text writes some acronyms as words ("Bgc packs ...") and carries the odd em dash in labels
     $fixText = fn ($v) => is_string($v) ? str_replace([' — ', '—'], [', ', ', '], preg_replace_callback('~\b(Bgc|Moa|Cdo|Qc|Nlex|Slex|Tplex|Sctex|Naia|Uptc)\b~', fn ($m) => strtoupper($m[1]), $v)) : $v;
@@ -120,7 +122,7 @@
 
     // the place this guide is about: "How to get to El Nido" / "What's in El Nido?" / "Our take on El Nido"
     $place = null;
-    foreach ([[$getting['heading'] ?? '', '/^How to get to (.+)$/i'], [$attr['heading'] ?? '', "/^What['’]?s in (.+?)\\??$/i"], [$rating['title'] ?? '', '/^Our take on (.+)$/i']] as [$h, $re]) {
+    foreach ([[$getting['heading'] ?? '', '/^How to get to (.+)$/i'], [$attr['heading'] ?? '', "/^What['’]?s in (.+?)\\??$/i"], [$ratingTitle, '/^Our take on (.+)$/i']] as [$h, $re]) {
         if ($h && preg_match($re, trim($h), $m)) { $place = trim($m[1]); break; }
     }
     // else the place named in the keyword ("restaurant in moalboal"), then the region

@@ -239,7 +239,7 @@
                     <div class="rx-spot__body">
                         <h3 class="font-display font-extrabold text-lg text-ink-900 leading-snug">{{ $sp['name'] }}</h3>
                         @if($sp['location'])<p class="mt-1 flex items-center gap-1.5 text-sm text-slate-500"><span class="w-4 h-4 inline-flex text-coral-500">{!! $pin !!}</span>{{ $sp['location'] }}</p>@endif
-                        @if($sp['desc'])<p class="mt-2 text-sm text-slate-600 leading-relaxed">{{ $sp['desc'] }}</p>@endif
+                        @if($sp['desc'])<p class="mt-2 text-sm text-slate-600 leading-relaxed">{{ \Illuminate\Support\Str::ucfirst($sp['desc']) }}</p>@endif
                         <a href="{{ $sp['map'] }}" target="_blank" rel="noopener" class="mt-auto pt-4 inline-flex items-center gap-1.5 text-sm font-bold text-brand-700 hover:text-brand-800">Open in Google Maps <span class="w-4 h-4 inline-flex">{!! $arrow !!}</span></a>
                     </div>
                 </article>

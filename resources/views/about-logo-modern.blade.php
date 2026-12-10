@@ -33,7 +33,7 @@
          'body' => 'Two lines of sea for the waters that link 7,641 islands. Ferries, bangkas, and island hops are part of almost every trip here, so the sea sits at the base of everything.'],
         ['title' => 'Made here', 'color' => '#b33421', 'bg' => '#fff3ef',
          'icon' => '<path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/>',
-         'body' => 'The name is set in a clean, friendly type with the .ph in fiesta coral, a reminder that this guide is written here, by people who have actually made the trip.'],
+         'body' => 'The name is set in a clean, friendly type with the .ph in fiesta coral, a reminder that this guide is made here, in the Philippines.'],
     ];
     $palette = [
         ['hex' => '#13669c', 'name' => 'Island Blue', 'meaning' => 'Open sea and sky, and the trust a good guide earns.'],

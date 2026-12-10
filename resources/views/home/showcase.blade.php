@@ -49,7 +49,7 @@
             </p>
             @endif
             <h1 class="mt-6 font-extrabold tracking-tight text-[2.6rem] sm:text-6xl lg:text-[4.4rem]">7,641 islands.<br><span class="text-sun-300">One guide that knows them.</span></h1>
-            <p class="mt-5 text-lg sm:text-xl leading-relaxed text-white/85 max-w-xl">Honest guides to where to go, what to eat and where to stay, written by travelers who have actually been there. Free to use, no sign-up.</p>
+            <p class="mt-5 text-lg sm:text-xl leading-relaxed text-white/85 max-w-xl">Honest guides to where to go, what to eat and where to stay, from the famous beaches to the small towns in between. Free to use, no sign-up.</p>
 
             <div class="relative mt-8 rg-ta--dropdown" data-rg-typeahead>
                 <div class="sx-search">

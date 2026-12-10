@@ -370,7 +370,7 @@ class KeywordPageController extends Controller
                 }
             } elseif ($b->block_type === 'subtitle_intro' && $lede === '') {
                 $lede = trim((string) ($p['text'] ?? ''));
-            } elseif ($b->block_type === 'editor_rating' && $rating === null && isset($p['overall'])) {
+            } elseif ($b->block_type === 'editor_rating' && $rating === null && isset($p['overall']) && \App\Services\BlockRenderer::SHOW_EDITOR_SCORES) {
                 $rating = round((float) $p['overall'], 1);
             }
         }

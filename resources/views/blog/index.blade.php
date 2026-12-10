@@ -1,7 +1,7 @@
 @extends('layouts.public')
 
 @section('title') {{ ($page->meta_title ?? null) ?: 'Travel Blog: Philippine Itineraries, Tips and Stories | Tourist Guide Ph' }} @endsection
-@section('meta_description') {{ ($page->meta_description ?? null) ?: 'Itineraries, travel tips and destination stories from across the Philippines, written by travelers who have actually made the trip.' }} @endsection
+@section('meta_description') {{ ($page->meta_description ?? null) ?: 'Itineraries, travel tips and destination stories from across the Philippines, with the town guides, festivals and food for each place.' }} @endsection
 @section('canonical') {{ $posts->currentPage() > 1 ? route('blog.index', ['page' => $posts->currentPage()]) : route('blog.index') }} @endsection
 @section('jsonld') {!! $jsonld ?? '' !!} @endsection
 
@@ -31,11 +31,11 @@
     'size' => 'md',
     'crumbs' => [['Home', url('/')], ['Blog', null]],
     'kicker' => $intro['eyebrow'] ?: 'The Blog',
-    'title' => $intro['heading'] ?: 'Travel stories from people who went',
-    'lede' => $intro['lede'] ?: 'Real routes, honest tips and the local detail you only get from someone who has been there.',
+    'title' => $intro['heading'] ?: 'Trip plans and travel notes',
+    'lede' => $intro['lede'] ?: 'Day-by-day itineraries, routes and timing tips for trips around the Philippines.',
     'chips' => [
         ['icon' => 'book', 'text' => number_format($totalPosts) . ' articles'],
-        ['icon' => 'user', 'text' => 'Written by travelers'],
+        ['icon' => 'calendar', 'text' => 'Day-by-day itineraries'],
     ],
 ])
 

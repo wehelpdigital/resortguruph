@@ -17,6 +17,13 @@ class BlockRenderer
      */
     public const SHOW_UNVERIFIED_TESTIMONIALS = false;
 
+    /**
+     * The 750 seeded editor_rating blocks ("Editor's Score 4.6, Outstanding", with criteria such as
+     * "Value for money 4.5") were generated, not scored by anyone. They stay in the table but are not
+     * shown: not as a block, not as the guide's score card, not as the "4.2 · Excellent" hero chip.
+     */
+    public const SHOW_EDITOR_SCORES = false;
+
     /** Photos already shown on a hub page (hero and cards), so no card repeats one. */
     private array $hubShown = [];
 
@@ -909,6 +916,7 @@ class BlockRenderer
      */
     private function editorRating(array $p): string
     {
+        if (!self::SHOW_EDITOR_SCORES) return '';
         $overall = max(0, min(5, (float) ($p['overall'] ?? 4.0)));
         $criteria = $p['criteria'] ?? [];
         $title = trim(str_replace(['Resort Guru ', 'Resort Guru'], '', (string) ($p['title'] ?? ''))) ?: 'Editor rating';
