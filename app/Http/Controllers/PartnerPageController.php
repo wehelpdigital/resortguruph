@@ -19,9 +19,9 @@ class PartnerPageController extends Controller
 {
     public function index()
     {
-        // launch phase 1: no self-serve sign-up, business owners use the inquiry form
+        // no self-serve listings yet: business owners use the inquiry form
         // (the mother app's live editor, ?_lt=..., still opens the page)
-        if (!\App\Support\Phase::accountsOpen() && !request()->query('_lt')) {
+        if (!\App\Support\Phase::listingsOpen() && !request()->query('_lt')) {
             return redirect()->route('business.inquiry');
         }
         $page = DB::table('rg_static_pages')

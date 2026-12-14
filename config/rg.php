@@ -1,9 +1,11 @@
 <?php
 
 return [
-    // Phase 1 (SEO launch): sign in, sign up, the trip planner and business sign-up are hidden, and
-    // "List your business" goes to the inquiry form. RG_ACCOUNTS_OPEN=true brings them all back.
-    'accounts_open' => (bool) env('RG_ACCOUNTS_OPEN', false),
+    // Accounts (sign in, sign up, the trip planner, Save to trip, comments): on unless RG_ACCOUNTS_OPEN=false.
+    // Self-serve business listings (Become a Partner, business sign-up, bids): off unless RG_LISTINGS_OPEN=true;
+    // while off, "List your business" goes to the inquiry form. See App\Support\Phase.
+    'accounts_open' => (bool) env('RG_ACCOUNTS_OPEN', true),
+    'listings_open' => (bool) env('RG_LISTINGS_OPEN', false),
 
     // Business inquiries are stored here and forwarded to the btc-check admin (the "mother" site):
     // its intake URL (https://<admin host>/api/resort-guru/inquiries) and the key both sides share.

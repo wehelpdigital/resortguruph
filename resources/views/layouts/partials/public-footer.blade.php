@@ -21,7 +21,7 @@
             <div class="relative z-10 flex flex-col sm:flex-row gap-3 shrink-0">
                 @accounts
                     <a href="{{ route('create-your-adventure') }}" class="rg-btn rg-btn--coral rg-btn--lg">Create Your Adventure<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
-                    <a href="{{ route('become-a-partner') }}" class="rg-btn rg-btn--glass rg-btn--lg">Become a Partner</a>
+                    <a href="{{ \App\Support\Phase::listingsOpen() ? route('become-a-partner') : route('business.inquiry') }}" class="rg-btn rg-btn--glass rg-btn--lg">{{ \App\Support\Phase::listingsOpen() ? 'Become a Partner' : 'List your business' }}</a>
                 @else
                     <a href="{{ route('destinations.index') }}" class="rg-btn rg-btn--coral rg-btn--lg">Explore destinations<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
                     <a href="{{ route('business.inquiry') }}" class="rg-btn rg-btn--glass rg-btn--lg">List your business</a>
@@ -91,22 +91,20 @@
                 <li><a href="{{ route('destinations.index') }}">All destinations</a></li>
                 <li><a href="{{ route('blog.index') }}">Blog</a></li>
                 <li><a href="{{ route('travel.index') }}">Travel Essentials</a></li>
-                @accounts
-                    <li><a href="{{ route('partner-directory') }}">Partner Directory</a></li>
-                    <li><a href="{{ route('create-your-adventure') }}">Create Your Adventure</a></li>
-                @endaccounts
+                @listings<li><a href="{{ route('partner-directory') }}">Partner Directory</a></li>@endlistings
+                @accounts<li><a href="{{ route('create-your-adventure') }}">Create Your Adventure</a></li>@endaccounts
             </ul>
         </div>
         <div>
             <h5 class="text-white font-semibold mb-3.5">For Business Owners</h5>
             <ul class="space-y-2 text-slate-400">
-                @accounts
+                @listings
                     <li><a href="{{ route('become-a-partner') }}">Become a Partner</a></li>
                     <li><a href="{{ route('register') }}">Create an account</a></li>
                     <li><a href="{{ route('login') }}">Sign in</a></li>
                 @else
                     <li><a href="{{ route('business.inquiry') }}">List your business</a></li>
-                @endaccounts
+                @endlistings
             </ul>
             <h5 class="text-white font-semibold mt-7 mb-3.5">Legal</h5>
             <ul class="space-y-2 text-slate-400">

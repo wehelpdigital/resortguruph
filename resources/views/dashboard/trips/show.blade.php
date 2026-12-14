@@ -86,6 +86,7 @@
     <div class="space-y-5" data-trip data-reorder="{{ route('dashboard.trips.reorder', $trip) }}" data-items="{{ route('dashboard.trips.items.store', $trip) }}">
         @foreach($byDay as $d => $items)
             @php $dp = $plan['days'][$d] ?? null; $date = $d ? $trip->dayDate($d) : null; @endphp
+            @if($d === 1 && !empty($plan['arrive']['steps']))@include('dashboard.trips.trip-leg', ['which' => 'arrive', 'leg' => $plan['arrive']])@endif
             <section class="d-card {{ $d === 0 ? 'border-dashed bg-slate-50/60' : '' }}" data-day-card="{{ $d }}">
                 <header class="px-5 pt-4 pb-3 flex flex-wrap items-baseline justify-between gap-2 border-b border-slate-100">
                     <div class="min-w-0">
@@ -112,6 +113,7 @@
                     </ul>
                 @endif
             </section>
+            @if($d === max(1, (int) $trip->days) && !empty($plan['home']['steps']))@include('dashboard.trips.trip-leg', ['which' => 'home', 'leg' => $plan['home']])@endif
         @endforeach
     </div>
 
@@ -194,6 +196,32 @@
     .tp-meter.is-long .tp-meter__bar i { background: linear-gradient(90deg, #fbbf24, #fb923c); }
     .tp-meter.is-over { color: #b91c1c; }
     .tp-meter.is-over .tp-meter__bar i { background: linear-gradient(90deg, #f87171, #ef4444); }
+    .tp-meter.is-kept .tp-meter__bar i { background: linear-gradient(90deg, #fbbf24, #f59e0b); }
+    .tp-meter.is-kept { color: #92400e; }
+    .tp-go { border-radius: 1rem; border: 1px solid #dbeafe; background: linear-gradient(180deg, #f5faff, #fff); padding: .9rem 1rem .8rem; }
+    .tp-go.is-off { border-style: dashed; }
+    .tp-go svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .tp-go__h { display: flex; align-items: center; gap: .7rem; }
+    .tp-go__h > svg { flex: none; width: 2.3rem; height: 2.3rem; padding: .5rem; border-radius: .75rem; background: #e0f2fe; color: #0369a1; }
+    .tp-go__h > div { flex: 1; }
+    .tp-go__h small { display: block; font-size: .64rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #0369a1; }
+    .tp-go__h b { display: block; font-weight: 800; color: #0b1b2b; font-size: .92rem; }
+    .tp-go__h em { flex: none; font-style: normal; font-size: .76rem; font-weight: 800; color: #0b1b2b; border: 1px solid #dbeafe; background: #fff; border-radius: 99px; padding: .15rem .6rem; }
+    .tp-go__steps, .tp-cm__steps { list-style: none; margin: .6rem 0 0; padding: 0; display: grid; gap: .3rem; counter-reset: cm; }
+    .tp-go__steps li, .tp-cm__steps li { position: relative; display: flex; align-items: center; gap: .5rem; padding-left: 1.45rem; font-size: .8rem; color: #334155; counter-increment: cm; }
+    .tp-go__steps li::before, .tp-cm__steps li::before { content: counter(cm); position: absolute; left: 0; width: 1.05rem; height: 1.05rem; border-radius: 99px; display: grid; place-items: center; background: #e2e8f0; color: #475569; font-size: .6rem; font-weight: 800; }
+    .tp-go__steps svg, .tp-cm__steps svg { flex: none; width: 1.05rem; height: 1.05rem; color: #0369a1; }
+    .tp-go__steps span, .tp-cm__steps span { flex: 1; min-width: 0; }
+    .tp-go__steps em, .tp-cm__steps em { flex: none; font-style: normal; font-weight: 800; font-size: .72rem; color: #0b1b2b; }
+    .tp-go__note { margin-top: .55rem; font-size: .7rem; color: #64748b; }
+    .tp-leg.is-cm { display: block; }
+    .tp-cm summary { display: flex; align-items: center; gap: .35rem; cursor: pointer; list-style: none; color: #0369a1; }
+    .tp-cm summary::-webkit-details-marker { display: none; }
+    .tp-cm summary svg { width: .85rem; height: .85rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .tp-cm summary i { font-style: normal; color: #cbd5e1; }
+    .tp-cm summary b { margin-left: .2rem; border-radius: 99px; background: #e0f2fe; padding: 0 .45rem; font-size: .64rem; }
+    .tp-cm__steps { margin: .35rem 0 .3rem; font-weight: 600; }
+    .tp-cm__steps li { font-size: .74rem; }
     .tp-night { display: inline-flex; align-items: center; gap: .3rem; margin-top: .45rem; border-radius: 99px; background: #ede9fe; color: #5b21b6; font-size: .72rem; font-weight: 800; padding: .2rem .6rem; }
     .tp-night svg { width: .85rem; height: .85rem; }
     .tp-recs__tabs { display: flex; gap: .3rem; margin: .8rem 0 .6rem; overflow-x: auto; scrollbar-width: none; }

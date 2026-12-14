@@ -212,7 +212,7 @@
                         @guest('owner')
                             <div class="flex flex-wrap gap-2 shrink-0">
                                 <a href="{{ route('login') }}" class="rg-btn rg-btn--ocean">Sign in to review</a>
-                                <a href="{{ route('register') }}" class="rg-btn rg-btn--outline">Join free</a>
+                                <a href="{{ \App\Support\Phase::signUpUrl() }}" class="rg-btn rg-btn--outline">Join free</a>
                             </div>
                         @endguest
                     </div>
@@ -270,7 +270,7 @@
                 </div>
                 <div class="flex flex-wrap gap-2">
                     <a href="{{ \App\Support\Phase::listUrl() }}" class="rg-btn rg-btn--coral rg-btn--lg">List your {{ $isFood ? 'restaurant' : 'property' }}</a>
-                    @accounts<a href="{{ route('become-a-partner') }}" class="rg-btn rg-btn--glass rg-btn--lg">How it works</a>@endaccounts
+                    @listings<a href="{{ route('become-a-partner') }}" class="rg-btn rg-btn--glass rg-btn--lg">How it works</a>@endlistings
                 </div>
             </div>
         </div>

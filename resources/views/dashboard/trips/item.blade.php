@@ -14,7 +14,7 @@
         @endif
     </span>
     <div class="min-w-0 flex-1">
-        <p class="tp-leg" data-leg hidden></p>
+        <div class="tp-leg" data-leg hidden></div>
         <div class="flex flex-wrap items-center gap-2">
             <input value="{{ $it->time_label }}" placeholder="Time" maxlength="40" data-field="time_label" class="w-24 rounded-md border-transparent hover:border-slate-200 focus:border-brand-400 px-1.5 py-0.5 text-xs font-semibold text-coral-600 placeholder:text-slate-300 placeholder:font-normal">
             <span class="rounded-full px-2 py-0.5 text-[.68rem] font-bold {{ $tone }}">{{ $kindLabel }}</span>

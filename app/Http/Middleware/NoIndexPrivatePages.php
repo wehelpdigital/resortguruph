@@ -16,7 +16,7 @@ class NoIndexPrivatePages
     public function handle(Request $request, Closure $next): Response
     {
         $response = $next($request);
-        $paths = Phase::accountsOpen() ? Phase::PRIVATE_PATHS : array_merge(Phase::PRIVATE_PATHS, Phase::ACCOUNT_PAGES);
+        $paths = Phase::hiddenPaths();
         if ($request->is(...$paths)) {
             $response->headers->set('X-Robots-Tag', 'noindex, nofollow');
         }

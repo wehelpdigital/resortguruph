@@ -10,6 +10,8 @@
     var MODE_LABEL = { car: 'By car or hired van', commute: 'By commute', moto: 'By motorbike' };
     var MODE_VEH = { car: 'car', commute: 'bus', moto: 'moto' };
     var DAY_STOPS = { relaxed: 3, balanced: 4, packed: 5 };
+    // the hours a day holds by pace, until the traveler sets their own
+    var PACE_HOURS = { relaxed: 7, balanced: 9, packed: 11 };
     var ICON = {
         car: '<svg viewBox="0 0 24 24"><path d="M5 16l1.5-5h11L19 16"/><rect x="3" y="16" width="18" height="4" rx="1"/></svg>',
         boat: '<svg viewBox="0 0 24 24"><path d="M3 17l2 3h14l2-3z"/><path d="M12 3v11M12 4l6 9h-6"/></svg>',
@@ -18,8 +20,15 @@
         moon: '<svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>',
         plus: '<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>'
     };
-    var S = { step: 1, prov: null, days: 3, date: '', flexible: true, who: '', pace: 'balanced', transport: 'car', interests: [], titleTouched: false, busy: false, veh: 'car', foods: [], foodsInit: false, visit: {} };
-    var D = { key: '', items: [], byKey: {}, bases: [], others: [], budget: 540, maxReturn: 150, k: { road: 1.35, kmh: 40, extra: 10, near: 10, boat: 28, boatExtra: 60, fly: 350 } };
+    var S = { step: 0, prov: null, days: 3, date: '', flexible: true, who: '', pace: 'balanced', transport: 'car', interests: [], titleTouched: false, busy: false, veh: 'car', foods: [], foodsInit: false, visit: {},
+              // where the traveler sets off from; whether the trip there and home count in the first and last day
+              origin: null, arrive: { count: true }, home: { count: true },
+              // the most hours a day should hold (a warning past it, never a block)
+              hours: 9, hoursTouched: false,
+              // commute steps picked per leg ("from>to" ids), the leg whose steps are open, dishes the traveler said no to
+              cm: {}, cmOpen: null, noFood: {}, noTip: {} };
+    var D = { key: '', items: [], byKey: {}, bases: [], others: [], budget: 540, maxReturn: 150, k: { road: 1.35, kmh: 40, extra: 10, near: 10, boat: 28, boatExtra: 60, fly: 350 },
+              hubs: null, oHubs: null, towns: null, airports: [] };
     var R = null; // the route being built
 
     function $(s, el) { return (el || root).querySelector(s); }
@@ -36,7 +45,22 @@
         return 2 * 6371 * Math.asin(Math.min(1, Math.sqrt(h)));
     }
     function r5(m) { return Math.max(5, Math.round(m / 5) * 5); }
+    // a leg between two known points ("from>to" ids): the steps the traveler picked count instead of the
+    // estimate (commute legs, and the trip there and home for every way of getting around)
+    var legMemo = {};
     function leg(a, b) {
+        if (a && b && a.id && b.id && a.ll && b.ll && a.id !== b.id) {
+            var pair = a.id + '>' + b.id, own = S.cm[pair], ends = a.id === 'O' || b.id === 'O';
+            // by car or motorbike only the trip there and home are worked out ride by ride
+            if (!ends && S.transport !== 'commute') return legRaw(a, b);
+            if (own && own.steps && own.steps.length) return [Math.max(5, stepsMin(own.steps)), stepsKind(own.steps)];
+            if (!legMemo[pair]) { var o = legOptions(a, b, a.n, b.n, cmKind(pair))[0]; legMemo[pair] = o ? [o.total, stepsKind(o.steps)] : legRaw(a, b); }
+            return legMemo[pair];
+        }
+        return legRaw(a, b);
+    }
+    function cmKind(pair) { return /^O>/.test(pair) ? 'arrive' : (/>O$/.test(pair) ? 'home' : 'leg'); }
+    function legRaw(a, b) {
         if (!a || !b || !a.ll || !b.ll) return [30, 'drive'];
         var d = km(a.ll, b.ll), K = D.k;
         if ((a.i || 'luzon') !== (b.i || 'luzon')) return d >= K.fly ? [r5(120 + d / 500 * 60 + 60), 'flight'] : [r5(d / K.boat * 60 + K.boatExtra), 'boat'];
@@ -52,8 +76,145 @@
     function short(m) { return label(m).replace('about ', ''); }
     function clock(min) { var h = Math.floor(min / 60) % 24, m = Math.round(min % 60); var ap = h >= 12 ? 'PM' : 'AM'; var hh = h % 12 || 12; return hh + ':' + (m < 10 ? '0' : '') + m + ' ' + ap; }
 
+    // ------------------------------------------------------------ commute steps
+    // How each ride is timed: road speed, the usual wait (a van leaves when it is full, a ferry wants you at the
+    // port an hour early, a flight about two hours with the airport). Estimates, shown as "about".
+    var CM = {
+        walk: { l: 'Walk', kmh: 4.5, wait: 0, road: 1.2 }, tricycle: { l: 'Tricycle', kmh: 20, wait: 5 }, habal: { l: 'Habal-habal (motorbike taxi)', kmh: 25, wait: 5 },
+        jeepney: { l: 'Jeepney', kmh: 24, wait: 10 }, van: { l: 'Van (UV Express)', kmh: 45, wait: 25 }, bus: { l: 'Bus', kmh: 38, wait: 20 },
+        taxi: { l: 'Taxi or Grab', kmh: 25, wait: 10 }, train: { l: 'Train (LRT, MRT or PNR)', kmh: 30, wait: 10 }, ferry: { l: 'Ferry or fast craft', kmh: 28, wait: 60, road: 1 },
+        bangka: { l: 'Bangka (outrigger boat)', kmh: 18, wait: 20, road: 1 }, flight: { l: 'Flight', kmh: 450, wait: 120, road: 1 }, car: { l: 'Drive', kmh: 40, wait: 10 },
+        moto: { l: 'Motorbike', kmh: 35, wait: 5 }, other: { l: 'Other', kmh: 25, wait: 5 }
+    };
+    var CM_ORDER = ['walk', 'tricycle', 'habal', 'jeepney', 'van', 'bus', 'taxi', 'train', 'ferry', 'bangka', 'flight', 'car', 'moto', 'other'];
+    var CM_ICON = {
+        walk: '<circle cx="13" cy="4" r="2"/><path d="M10 21l2-6 3 3v3M8 12l3-4 4 3 3 1M11 8l-2 7"/>',
+        tricycle: '<circle cx="5.5" cy="17" r="2.5"/><circle cx="18.5" cy="17" r="2.5"/><path d="M8 17h8M3 13h9V7H7l-4 6zM12 13l3-5h4l2 9"/>',
+        habal: '<circle cx="5.5" cy="17" r="3"/><circle cx="18.5" cy="17" r="3"/><path d="M5.5 17l4-7h5l4 7M12 10l-1.5-4H8"/>',
+        jeepney: '<path d="M3 15V9l2-3h12l4 4v5z"/><path d="M3 11h18M8 6v5M13 6v5"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/>',
+        van: '<path d="M2 16V8a2 2 0 0 1 2-2h11l5 5v5z"/><path d="M2 11h18"/><circle cx="6.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/>',
+        bus: '<rect x="4" y="3" width="16" height="14" rx="2"/><path d="M4 10h16M8 20v-3M16 20v-3"/>',
+        taxi: '<path d="M5 16l1.5-5h11L19 16"/><rect x="3" y="16" width="18" height="4" rx="1"/><path d="M10 8h4l.5 3h-5z"/>',
+        train: '<rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M9 21l1.5-4M15 21l-1.5-4"/>',
+        ferry: '<path d="M3 17l2 3h14l2-3z"/><path d="M6 17V11h12v6M9 11V7h6v4"/>', bangka: '<path d="M2 15c4 3 16 3 20 0M5 15V9h14v6M12 9V4"/>',
+        flight: '<path d="M10 14l-7-2 1-2 8 .5L16 5a1.5 1.5 0 0 1 3 3l-5.5 4 .5 8-2 1-2-7z"/>',
+        car: '<path d="M5 16l1.5-5h11L19 16"/><rect x="3" y="16" width="18" height="4" rx="1"/>', moto: '<circle cx="5.5" cy="17" r="3"/><circle cx="18.5" cy="17" r="3"/><path d="M5.5 17l4-7h5l4 7"/>',
+        other: '<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>'
+    };
+    function cmIcon(m) { return '<svg class="tw-cm__ic" viewBox="0 0 24 24" aria-hidden="true">' + (CM_ICON[m] || CM_ICON.other) + '</svg>'; }
+    // long rides run mostly on highways
+    var CM_FAST = { car: 60, bus: 50, van: 55, moto: 45, taxi: 50 };
+    function stepMin(m, dist) {
+        var c = CM[m] || CM.other, kmh = c.kmh, road = c.road || 1.35;
+        if (dist > 80 && CM_FAST[m]) { kmh = CM_FAST[m]; road = 1.25; }
+        return r5(c.wait + dist * road / kmh * 60);
+    }
+    function stepsMin(list) { return list.reduce(function (t, x) { return t + (+x.min || 0); }, 0); }
+    function stepsKind(list) {
+        if (list.some(function (x) { return x.m === 'flight'; })) return 'flight';
+        if (list.some(function (x) { return x.m === 'ferry' || x.m === 'bangka'; })) return 'boat';
+        return list.length && list.every(function (x) { return x.m === 'walk'; }) ? 'near' : 'drive';
+    }
+    function st(m, dist, t) { dist = Math.max(.5, dist); return { m: m, km: Math.round(dist * 10) / 10, min: stepMin(m, dist), t: t }; }
+    // hubs from the server: terminals by town key, ports and airports with their island
+    function hubsFrom(h) {
+        return {
+            terms: h.terms || {},
+            ports: (h.ports || []).map(function (p) { return { n: hubName(p[0], p[4]), ll: [p[1], p[2]], i: p[3], town: p[4] }; })
+        };
+    }
+    function airportsFrom(list) { return (list || []).map(function (a) { return { n: a[0], s: a[1], ll: [a[2], a[3]], i: a[4] }; }); }
+    function nearest(list, ll, isl, max) {
+        var best = null, bd = max;
+        (list || []).forEach(function (h) { if (isl && h.i !== isl) return; var d = km(ll, h.ll); if (d < bd) { bd = d; best = h; } });
+        return best ? { h: best, km: bd } : null;
+    }
+    function allPorts() { return (D.hubs ? D.hubs.ports : []).concat(D.oHubs ? D.oHubs.ports : []); }
+    // a terminal in the point's town (a bus or van one for that kind of ride)
+    function termOf(pt, kind) {
+        var H = pt.p === S.prov ? D.hubs : (S.origin && pt.p === S.origin.p ? D.oHubs : null);
+        var tk = pt.k ? String(pt.k).slice(String(pt.k).indexOf('|') + 1) : '';
+        var list = (H && tk && H.terms[tk]) || [];
+        var hit = list.filter(function (t) { return t[3] === kind; })[0] || (kind === 'bus' ? list.filter(function (t) { return t[3] !== 'jeep'; })[0] : null);
+        return hit ? { n: hubName(hit[0], pt.n), ll: [hit[1], hit[2]] } : null;
+    }
+    // "Bus station" or "Port" alone says little: name the town
+    function hubName(n, town) {
+        n = String(n || '').trim();
+        if (!n || /^(the )?(bus|van|jeep(ney)?|uv express|integrated)?\s*(station|terminal|stop|port|pier|wharf|seaport|ferry terminal|passenger terminal)$/i.test(n)) return 'the ' + (n ? n.toLowerCase().replace(/^the /, '') : 'terminal') + (town ? ' in ' + town : '');
+        return n;
+    }
+    /**
+     * The usual ways to make one leg, best first: each a list of steps (ride, distance, minutes, what to do).
+     * kind: 'leg' between two stops, 'arrive' for the trip there, 'home' for the trip back.
+     */
+    function legOptions(a, b, an, bn, kind) {
+        var d = km(a.ll, b.ll), same = (a.i || 'luzon') === (b.i || 'luzon'), T = S.transport, opts = [];
+        var drive = T === 'car' || T === 'moto', dm = T === 'moto' ? 'moto' : 'car', far = kind !== 'leg';
+        var aTown = a.n || an, bTown = b.n || bn;
+        if (b.t) bn = b.t; // a stop: "Tricycle to Blood Compact Shrine", not to its town
+        var air = function () {
+            if (d < 250) return null;
+            var A = nearest(D.airports, a.ll, a.i, 170), B = nearest(D.airports, b.ll, b.i, 170);
+            if (!A || !B || A.h === B.h || km(A.h.ll, B.h.ll) < 200) return null;
+            var first = A.km < 12 ? st('taxi', A.km, 'Tricycle or taxi to ' + A.h.n) : st(drive ? 'car' : 'bus', A.km, (drive ? 'Drive to ' : 'Bus or van to ') + A.h.n);
+            var fly = st('flight', km(A.h.ll, B.h.ll), 'Flight from ' + A.h.s + ' to ' + B.h.s);
+            var last = B.km < 8 ? st('tricycle', B.km, 'Tricycle from the airport to ' + bn) : st(drive ? 'car' : 'van', B.km, (drive ? 'Rent a car or hire a van at the airport to ' : 'Van or bus from the airport to ') + bn);
+            return { id: 'fly', label: 'Fly', steps: [first, fly, last], note: 'Not every pair of airports has a direct flight; some go through Manila or Cebu.' };
+        };
+        if (!same) {
+            var fl = d >= 250 ? air() : null;
+            var PA = nearest(allPorts(), a.ll, a.i, 120), PB = nearest(allPorts(), b.ll, b.i, 120);
+            var sea = PA && PB ? km(PA.h.ll, PB.h.ll) : d;
+            if (d < 700) {
+                var s1;
+                if (drive) s1 = [st(dm, PA ? PA.km : 5, 'Drive to ' + (PA ? PA.h.n : 'the port')), st('ferry', sea, 'RoRo ferry with your ' + (T === 'moto' ? 'motorbike' : 'car') + (PB ? ' to ' + PB.h.n : '')), st(dm, PB ? PB.km : 5, 'Drive to ' + bn)];
+                else s1 = [
+                    PA && PA.km < 6 ? st('tricycle', PA.km, 'Tricycle to ' + PA.h.n) : st('jeepney', PA ? PA.km : 4, 'Jeepney or van to ' + (PA ? PA.h.n : 'the port')),
+                    st(sea < 25 ? 'bangka' : 'ferry', sea, (sea < 25 ? 'Bangka or ferry' : 'Ferry or fast craft') + (PA && PB ? ' from ' + PA.h.n + ' to ' + PB.h.n : ' across to ' + bTown)),
+                    PB && PB.km < 6 ? st('tricycle', PB.km, 'Tricycle to ' + bn) : st('jeepney', PB ? PB.km : 4, 'Jeepney or van to ' + bn)
+                ];
+                opts.push({ id: 'sea', label: drive ? 'Drive and ferry' : 'By boat', steps: s1 });
+            }
+            if (fl) opts.push(fl);
+            // across the water the quicker way comes first
+            opts.forEach(function (o) { o.total = stepsMin(o.steps); });
+            opts.sort(function (x, y) { return x.total - y.total; });
+        } else if (drive) {
+            opts.push({ id: 'drive', label: T === 'moto' ? 'Ride' : 'Drive', steps: [st(dm, d, (T === 'moto' ? 'Ride to ' : 'Drive to ') + bn)] });
+            var f2 = far ? air() : null;
+            if (f2) { if (d >= 450) opts.unshift(f2); else opts.push(f2); }
+        } else if (d < 1.5) {
+            opts.push({ id: 'trike', label: 'Tricycle', steps: [st('tricycle', Math.max(d, 2), 'Tricycle to ' + bn)] });
+            opts.push({ id: 'walk', label: 'Walk', steps: [st('walk', Math.max(d, .8), 'Walk to ' + bn)] });
+        } else if (d < 8) {
+            opts.push({ id: 'trike', label: 'Tricycle', steps: [st('tricycle', d, 'Tricycle to ' + bn)] });
+            opts.push({ id: 'jeep', label: 'Jeepney', steps: [st('jeepney', d, 'Jeepney toward ' + bTown), st('walk', .4, 'Walk to ' + bn)] });
+            opts.push({ id: 'habal', label: 'Habal-habal', steps: [st('habal', d, 'Habal-habal (motorbike taxi) to ' + bn)] });
+        } else if (d < 45) {
+            var tj = termOf(a, 'jeep'), tv = termOf(a, 'van');
+            opts.push({ id: 'jeep', label: 'Jeepney', steps: [st('tricycle', tj ? km(a.ll, tj.ll) : 1.5, 'Tricycle to ' + (tj ? tj.n : 'the jeepney stop in ' + aTown)), st('jeepney', d, 'Jeepney to ' + bTown), st('tricycle', 2, 'Tricycle to ' + bn)] });
+            opts.push({ id: 'van', label: 'Van', steps: [st('tricycle', tv ? km(a.ll, tv.ll) : 1.5, 'Tricycle to ' + (tv ? tv.n : 'the van terminal in ' + aTown)), st('van', d, 'Van (UV Express) to ' + bTown), st('tricycle', 2, 'Tricycle to ' + bn)] });
+            if (d < 20) opts.push({ id: 'trike', label: 'Tricycle all the way', steps: [st('tricycle', d, 'Tricycle to ' + bn)] });
+            else opts.push({ id: 'habal', label: 'Habal-habal', steps: [st('habal', d, 'Habal-habal (motorbike taxi) to ' + bn)] });
+        } else {
+            var ta = termOf(a, 'bus'), tb = termOf(b, 'bus'), va = termOf(a, 'van');
+            opts.push({ id: 'bus', label: 'Bus', steps: [
+                st('tricycle', ta ? km(a.ll, ta.ll) : 2, 'Tricycle to ' + (ta ? ta.n : 'the bus terminal in ' + aTown)),
+                st('bus', tb && ta ? km(ta.ll, tb.ll) : d, 'Bus to ' + (tb ? tb.n : bTown)),
+                st('tricycle', tb ? km(tb.ll, b.ll) : 2, 'Tricycle to ' + bn)] });
+            opts.push({ id: 'van', label: 'Van', steps: [
+                st('tricycle', va ? km(a.ll, va.ll) : 2, 'Tricycle to ' + (va ? va.n : 'the van terminal in ' + aTown)),
+                st('van', d, 'Van (UV Express) to ' + bTown), st('tricycle', 2, 'Tricycle to ' + bn)] });
+            var f3 = far ? air() : null;
+            if (f3) { if (d >= 500) opts.unshift(f3); else opts.push(f3); }
+        }
+        opts.forEach(function (o, i) { o.total = stepsMin(o.steps); o.rec = i === 0; });
+        return opts;
+    }
+
     // ------------------------------------------------------------ steps
-    var PROGRESS = [0, 10, 30, 50, 75, 100];
+    var PROGRESS = [6, 18, 34, 52, 74, 100];
     function go(n) {
         if (n === S.step) return;
         var cur = $('[data-step="' + S.step + '"]'), next = $('[data-step="' + n + '"]');
@@ -74,11 +235,12 @@
     function chrome() {
         $$('[data-step-dot]').forEach(function (li) { var k = +li.dataset.stepDot; li.classList.toggle('is-on', k === S.step); li.classList.toggle('is-done', k < S.step); });
         $('[data-progress]').style.width = PROGRESS[S.step] + '%';
-        $('[data-back]').hidden = S.step === 1;
+        $('[data-back]').hidden = S.step === 0;
         var next = $('[data-next]'), lbl = $('[data-next-label]');
         next.classList.remove('is-ready');
+        if (S.step === 0) { next.disabled = false; lbl.textContent = S.origin ? 'Next' : 'Skip'; hint(S.origin ? 'Setting off from <b>' + esc(S.origin.n) + '</b>. Next: where you are headed.' : 'Choose where you set off from, or skip it.'); }
         if (S.step === 1) { next.disabled = !S.prov; lbl.textContent = 'Next'; hint(S.prov ? esc(S.prov) + ' it is. Next: how long you are staying.' : 'Choose a destination to start.'); }
-        if (S.step === 2) { next.disabled = false; lbl.textContent = 'Next'; hint(plural(S.days, 'day', 'days') + ' at a ' + S.pace + ' pace, ' + MODE_LABEL[S.transport].toLowerCase() + (S.who ? ', ' + esc(S.who.toLowerCase()) : '') + '.'); }
+        if (S.step === 2) { next.disabled = false; lbl.textContent = 'Next'; hint(plural(S.days, 'day', 'days') + ' at a ' + S.pace + ' pace, up to ' + plural(S.hours, 'hour', 'hours') + ' a day, ' + MODE_LABEL[S.transport].toLowerCase() + (S.who ? ', ' + esc(S.who.toLowerCase()) : '') + '.'); }
         if (S.step === 3) { next.disabled = false; lbl.textContent = 'Plan my route'; hint(S.interests.length ? S.interests.map(function (i) { return LABELS[i]; }).join(', ') : 'No preference: we will show the best of everything.'); }
         if (S.step === 4) {
             var stops = R ? R.days.reduce(function (n, d) { return n + d.stops.length; }, 0) : 0;
@@ -89,14 +251,107 @@
         }
         if (S.step === 5) { next.disabled = S.busy; lbl.textContent = 'Create my trip'; next.classList.add('is-ready'); hint('Looks good? Create it. You can still change anything afterwards.'); }
         $$('[data-dest-name]').forEach(function (e) { e.textContent = S.prov || ''; });
+        $$('[data-origin-name]').forEach(function (e) { e.textContent = S.origin ? ' · from ' + S.origin.n : ''; });
     }
     $('[data-next]').addEventListener('click', function () {
         if (S.step < 4) go(S.step + 1);
         else if (S.step === 4) finishRoute();
         else create();
     });
-    $('[data-back]').addEventListener('click', function () { if (S.step > 1) go(S.step - 1); });
+    $('[data-back]').addEventListener('click', function () { if (S.step > 0) go(S.step - 1); });
     $$('[data-step-dot]').forEach(function (li) { li.addEventListener('click', function () { var k = +li.dataset.stepDot; if (k < S.step) go(k); }); });
+
+    // ------------------------------------------------------------ 0. where the traveler sets off from
+    // every town we know (key, name, province, lat, lng, island, city), loaded once
+    function loadTowns() {
+        if (D.townsP) return D.townsP;
+        D.townsP = fetch(root.dataset.places, { headers: { Accept: 'application/json' } })
+            .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+            .then(function (d) {
+                D.towns = (d.towns || []).map(function (t) { return { k: t[0], n: t[1], p: t[2], ll: [t[3], t[4]], i: t[5], c: !!t[6], q: fold(t[1] + ' ' + t[2]) }; });
+                D.townBy = {}; D.towns.forEach(function (t) { D.townBy[t.k] = t; });
+                D.airports = airportsFrom(d.airports);
+                $$('[data-o-pick]').forEach(function (b) { var t = D.townBy[b.dataset.oPick]; if (t) { b.textContent = t.n; b.disabled = false; } else b.hidden = true; });
+                return D.towns;
+            })
+            .catch(function () { D.townsP = null; oStatus('We could not load the towns just now. You can skip this step.'); return []; });
+        return D.townsP;
+    }
+    function fold(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim(); }
+    function oStatus(t) { var e = $('[data-o-status]'); e.hidden = !t; e.textContent = t || ''; }
+    function oSearch() {
+        var q = fold($('[data-o-q]').value), box = $('[data-o-list]');
+        if (q.length < 2 || !D.towns) { box.innerHTML = ''; $('[data-o-popular-box]').hidden = false; return; }
+        var words = q.split(' '), hits = [];
+        D.towns.forEach(function (t) {
+            if (!words.every(function (w) { return t.q.indexOf(w) !== -1; })) return;
+            var n = fold(t.n), score = (n === q ? 0 : (n.indexOf(q) === 0 ? 1 : 2)) - (t.c ? .5 : 0);
+            hits.push({ t: t, s: score });
+        });
+        hits.sort(function (a, b) { return a.s - b.s || a.t.n.localeCompare(b.t.n); });
+        $('[data-o-popular-box]').hidden = hits.length > 0;
+        box.innerHTML = hits.slice(0, 8).map(function (h, n) {
+            return '<button type="button" class="tw-otown" role="option" data-o-pick="' + esc(h.t.k) + '" style="--i:' + n + '">' + ICON.pin + '<span><b>' + esc(h.t.n) + '</b><small>' + esc(h.t.p) + '</small></span></button>';
+        }).join('') || '<p class="tw-empty">No town by that name yet. Try the nearest city.</p>';
+    }
+    function setOrigin(t) {
+        S.origin = t ? { k: t.k, n: t.n, p: t.p, ll: t.ll, i: t.i, id: 'O' } : null;
+        D.oHubs = null; S.cm = {}; legMemo = {};
+        var box = $('[data-o-picked]');
+        box.hidden = !t;
+        if (t) {
+            box.innerHTML = '<span class="tw-origin__pin">' + ICON.pin + '</span><span><small>Setting off from</small><b>' + esc(t.n) + '</b><em>' + esc(t.p) + '</em></span><button type="button" class="tw-link" data-o-change>Change</button>';
+            $('[data-o-list]').innerHTML = ''; $('[data-o-q]').value = '';
+            // terminals and ports around home, for the first steps of the trip there
+            fetch(root.dataset.hubs + '?prov=' + encodeURIComponent(t.p), { headers: { Accept: 'application/json' } })
+                .then(function (r) { return r.ok ? r.json() : null; }).then(function (h) { if (h && S.origin && S.origin.k === t.k) { D.oHubs = hubsFrom(h); legMemo = {}; destFrom(); } }).catch(function () {});
+        }
+        destFrom();
+        if (R && R.start) { replanFrom(0); sync(); }
+        chrome();
+    }
+    $('[data-o-q]').addEventListener('input', function () { loadTowns().then(oSearch); });
+    $('[data-o-q]').addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') { var first = $('[data-o-list] [data-o-pick]'); if (first) { e.preventDefault(); first.click(); } }
+    });
+    $('[data-o-locate]').addEventListener('click', function () {
+        if (!navigator.geolocation) { oStatus('Your browser cannot share a location. Type your town instead.'); return; }
+        oStatus('Finding the nearest town…');
+        navigator.geolocation.getCurrentPosition(function (pos) {
+            loadTowns().then(function (towns) {
+                var here = [pos.coords.latitude, pos.coords.longitude], best = null, bd = 60;
+                towns.forEach(function (t) { var d = km(here, t.ll); if (d < bd) { bd = d; best = t; } });
+                if (!best) { oStatus('You seem to be outside the towns we cover. Type the town you set off from.'); return; }
+                oStatus(''); setOrigin(best);
+            });
+        }, function () { oStatus('We could not get your location. Type your town instead.'); }, { maximumAge: 600000, timeout: 12000 });
+    });
+    $('[data-o-skip]').addEventListener('click', function () { setOrigin(null); go(1); });
+    root.addEventListener('click', function (e) {
+        var o = e.target.closest('[data-o-pick]');
+        if (o && S.step === 0) {
+            loadTowns().then(function () {
+                var t = D.townBy && D.townBy[o.dataset.oPick]; if (!t) return;
+                setOrigin(t);
+                setTimeout(function () { if (S.step === 0) go(1); }, reduce ? 0 : 520);
+            });
+            return;
+        }
+        if (e.target.closest('[data-o-change]')) { setOrigin(null); var q = $('[data-o-q]'); if (q) q.focus(); }
+    });
+    loadTowns();
+    // on the destination cards: about how long it takes to get there from home
+    function destFrom() {
+        $$('[data-dest]').forEach(function (card) {
+            var out = card.querySelector('[data-dest-from]'); if (!out) return;
+            var ll = (card.dataset.ll || '').split(',').map(Number);
+            if (!S.origin || ll.length !== 2 || isNaN(ll[0])) { out.hidden = true; return; }
+            var opt = legOptions(S.origin, { ll: ll, i: card.dataset.isl || 'luzon', n: card.dataset.dest, p: card.dataset.dest }, S.origin.n, card.dataset.dest, 'arrive')[0];
+            if (!opt) { out.hidden = true; return; }
+            out.hidden = false;
+            out.textContent = (km(S.origin.ll, ll) < 25 ? 'Close to home' : short(opt.total) + ' from ' + S.origin.n) + (opt.id === 'fly' ? ' with a flight' : (opt.id === 'sea' ? ' with a boat' : ''));
+        });
+    }
 
     // ------------------------------------------------------------ 1. destination
     $$('[data-region]').forEach(function (chip) {
@@ -144,15 +399,28 @@
     $$('[data-transport]').forEach(function (b) {
         b.addEventListener('click', function () {
             $$('[data-transport]').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+            if (S.transport !== b.dataset.transport) { S.cm = {}; legMemo = {}; }
             S.transport = b.dataset.transport; chrome();
         });
     });
     $$('[data-pace]').forEach(function (b) {
         b.addEventListener('click', function () {
             $$('[data-pace]').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
-            S.pace = b.dataset.pace; chrome();
+            S.pace = b.dataset.pace;
+            if (!S.hoursTouched) setHours(PACE_HOURS[S.pace] || 9);
+            chrome();
         });
     });
+    var hoursOut = $('[data-hours]');
+    function setHours(n, touched) {
+        S.hours = Math.max(4, Math.min(16, n));
+        if (touched) S.hoursTouched = true;
+        hoursOut.textContent = S.hours; hoursOut.setAttribute('data-unit', S.hours === 1 ? 'hour' : 'hours');
+        hoursOut.classList.remove('tw-bump'); void hoursOut.offsetWidth; hoursOut.classList.add('tw-bump');
+        chrome();
+    }
+    setHours(PACE_HOURS[S.pace] || 9);
+    $$('[data-hours-step]').forEach(function (b) { b.addEventListener('click', function () { setHours(S.hours + +b.dataset.hoursStep, true); }); });
 
     // ------------------------------------------------------------ 3. interests
     function toggleInterest(k, force) {
@@ -166,7 +434,7 @@
 
     // ------------------------------------------------------------ 4. route, stop by stop
     function query() {
-        var p = new URLSearchParams({ prov: S.prov, days: S.days, pace: S.pace, transport: S.transport });
+        var p = new URLSearchParams({ prov: S.prov, days: S.days, pace: S.pace, transport: S.transport, hours: S.hours });
         S.interests.forEach(function (i) { p.append('interests[]', i); });
         if (month()) p.set('month', month());
         return p;
@@ -186,7 +454,8 @@
             .then(function (d) {
                 D.items = d.items || []; D.byKey = {}; D.items.forEach(function (i) { D.byKey[i.key] = i; });
                 D.stays = d.stays || {};
-                D.bases = d.bases || []; D.budget = d.budget || 540; D.maxReturn = d.max_return || 150; if (d.k) D.k = d.k;
+                D.bases = d.bases || []; D.budget = d.budget || S.hours * 60; D.maxReturn = d.max_return || 150; if (d.k) D.k = d.k;
+                D.hubs = hubsFrom(d.hubs || {}); if (d.hubs && d.hubs.airports) D.airports = airportsFrom(d.hubs.airports); legMemo = {};
                 showStart();
             })
             .catch(function () { $('[data-r-starts]').innerHTML = '<p class="tw-empty">We could not load places just now. <button type="button" class="font-bold text-brand-700 underline" data-retry>Try again</button></p>'; });
@@ -240,10 +509,12 @@
         var html = D.bases.slice(0, 6).map(function (b, n) {
             var img = (D.items.filter(function (i) { return i.town === b.k && i.image && i.kind === 'place'; })[0] || {}).image || '';
             var near = ps.filter(function (i) { return leg(b, i)[0] <= 60; }).length;
+            var fromHome = S.origin ? (legOptions(S.origin, { ll: b.ll, i: b.i, n: b.n, k: b.k, p: S.prov }, S.origin.n, b.n, 'arrive')[0] || null) : null;
             return '<button type="button" class="tw-start" data-start="' + esc(b.k) + '" style="--i:' + n + '">'
                 + (n === 0 ? '<span class="tw-start__tag">Most to see nearby</span>' : '')
                 + '<span class="tw-start__img">' + (img ? '<img src="' + esc(img) + '" alt="" loading="lazy">' : '') + '</span>'
-                + '<span class="tw-start__body"><strong>' + ICON.pin + esc(b.n) + '</strong><small>' + plural(near, 'place', 'places') + ' within an hour</small></span></button>';
+                + '<span class="tw-start__body"><strong>' + ICON.pin + esc(b.n) + '</strong><small>' + plural(near, 'place', 'places') + ' within an hour</small>'
+                + (fromHome ? '<small class="tw-start__from">' + esc(short(fromHome.total)) + ' from ' + esc(S.origin.n) + (fromHome.id === 'fly' ? ' with a flight' : (fromHome.id === 'sea' ? ' with a boat' : '')) + '</small>' : '') + '</span></button>';
         }).join('');
         $('[data-r-starts]').innerHTML = html || '<p class="tw-empty">No starting towns found here yet.</p>';
         var seen = {}, others = [];
@@ -257,13 +528,17 @@
     }
     function newDay() { return { stops: [], legs: [], night: null, moved: false, back: 0, nightPt: null }; }
     function startAt(pt) {
-        var p = { ll: pt.ll, i: pt.i, n: pt.n, k: pt.k };
+        var p = { ll: pt.ll, i: pt.i, n: pt.n, k: pt.k, p: S.prov, id: 'S' };
+        // a new place to start: the trip there is worked out again (unless the traveler set its steps for this town)
+        if (S.cm['O>S'] && S.cm['O>S'].to !== pt.k) delete S.cm['O>S'];
+        legMemo = {};
         R = { start: p, days: [newDay()], d: 0, cur: p, night: p, used: 0, open: false, history: [], tab: 'all', more: false, reordered: false };
+        sync();
         renderPick(true);
     }
     function picked() { var o = {}; R.days.forEach(function (d) { d.stops.forEach(function (k) { o[k] = true; }); }); return o; }
-    function snapshot() { R.history.push(JSON.stringify({ days: R.days, d: R.d, visit: S.visit })); if (R.history.length > 80) R.history.shift(); }
-    function ptOf(k) { var c = D.byKey[k]; return { ll: c.ll, i: c.i, n: c.place, k: c.town }; }
+    function snapshot() { R.history.push(JSON.stringify({ days: R.days, d: R.d, visit: S.visit, cm: S.cm })); if (R.history.length > 80) R.history.shift(); }
+    function ptOf(k) { var c = D.byKey[k]; return { ll: c.ll, i: c.i, n: c.place, t: c.title, k: c.town, p: S.prov, id: k }; }
     // how long the traveler stays at a stop: their own choice (the - / + by each stop), else the usual time
     function vis(k) { var c = D.byKey[k]; return S.visit[k] != null ? S.visit[k] : (c ? c.visit : 0); }
     function visits(keys) { return keys.reduce(function (s, k) { return s + vis(k); }, 0); }
@@ -273,7 +548,16 @@
         for (var j = DUR_STEPS.length - 1; j >= 0; j--) if (DUR_STEPS[j] < m) return DUR_STEPS[j];
         return m;
     }
-    function dayUsed(d) { return d.legs.reduce(function (s, l) { return s + (l ? l[0] : 0); }, 0) + (d.moved ? 0 : (d.back || 0)) + visits(d.stops); }
+    function dayUsed(d, di) {
+        return d.legs.reduce(function (s, l) { return s + (l ? l[0] : 0); }, 0) + (d.moved ? 0 : (d.back || 0)) + visits(d.stops)
+            + (di === 0 ? arriveMin() : 0) + (homeDay(di) ? homeMin(di, d.stops) : 0);
+    }
+    // the trip there counts in the first day, the trip home in the last one (unless the traveler said not to)
+    function arriveLeg() { return (S.origin && R && R.start) ? leg(S.origin, R.start)[0] : 0; }
+    function arriveMin() { return S.arrive.count ? arriveLeg() : 0; }
+    function homeDay(i) { return !!(S.origin && S.home.count && R && i === S.days - 1); }
+    function homeFrom(i, order) { return order && order.length ? ptOf(order[order.length - 1]) : dayStart(i); }
+    function homeMin(i, order) { return homeDay(i) ? leg(homeFrom(i, order), S.origin)[0] : 0; }
 
     // ---- keeping each day in the order with the least travel
     function cost(start, keys, loop) {
@@ -323,14 +607,19 @@
     // mode: 'loop' (back to where you slept), 'open' (sleep near the last stop), 'auto' (loop unless the
     // way back is too long)
     function planFor(i, keys, mode) {
-        var start = dayStart(i), fixed = !!(R.days[i] && R.days[i].manual);
+        var start = dayStart(i), fixed = !!(R.days[i] && R.days[i].manual), pre = i === 0 ? arriveMin() : 0;
         var order = function (loop) { return fixed ? keys.slice() : bestOrder(start, keys, loop); };
+        // the last day ends at home: no way back to the base, the trip home instead
+        if (homeDay(i)) {
+            var ho = order(false), hc = cost(start, ho, false), hm = homeMin(i, ho);
+            return { order: ho, legs: hc.legs, back: 0, used: pre + hc.drive + visits(ho) + hm, open: false, home: hm };
+        }
         if (mode !== 'open') {
             var lo = order(true), lc = cost(start, lo, true);
-            if (mode === 'loop' || !keys.length || lc.back <= D.maxReturn) return { order: lo, legs: lc.legs, back: lc.back, used: lc.drive + visits(lo), open: false };
+            if (mode === 'loop' || !keys.length || lc.back <= D.maxReturn) return { order: lo, legs: lc.legs, back: lc.back, used: pre + lc.drive + visits(lo), open: false };
         }
         var oo = order(false), oc = cost(start, oo, false);
-        return { order: oo, legs: oc.legs, back: 0, used: oc.drive + visits(oo), open: true };
+        return { order: oo, legs: oc.legs, back: 0, used: pre + oc.drive + visits(oo), open: true };
     }
     function modeOf(d) { return d.night ? (d.moved ? 'open' : 'loop') : 'auto'; }
     // re-plan one day with its own choice of where to sleep (a later day may now start somewhere else)
@@ -339,11 +628,12 @@
         if (!d.stops.length) {
             d.legs = []; d.back = 0;
             if (d.moved) { d.moved = false; d.nightPt = null; }
-            if (d.night) d.night = dayStart(i).n;
+            if (d.night) d.night = homeDay(i) ? 'home' : dayStart(i).n;
             return;
         }
         var p = planFor(i, d.stops, modeOf(d));
         d.stops = p.order; d.legs = p.legs; d.back = p.back;
+        if (homeDay(i)) { d.moved = false; d.nightPt = null; if (d.night) d.night = 'home'; return; }
         if (d.moved) { var e = ptOf(p.order[p.order.length - 1]); d.night = e.n; d.nightPt = e; }
         else if (d.night) d.night = dayStart(i).n;
     }
@@ -351,12 +641,12 @@
     // the day being edited: where it starts, the time it uses, where it ends
     function sync() {
         var d = R.days[R.d], p = planFor(R.d, d.stops, modeOf(d));
-        R.night = dayStart(R.d); R.used = p.used; R.open = p.open;
+        R.night = dayStart(R.d); R.used = p.used; R.open = p.open; R.endPt = homeDay(R.d) ? S.origin : null;
         R.cur = d.stops.length ? ptOf(d.stops[d.stops.length - 1]) : R.night;
     }
     function switchDay(i) {
         if (!R || i === R.d || i < 0 || i >= R.days.length) return;
-        R.d = i; R.tab = 'all'; R.more = false; R.gopen = {}; R.laterAll = false; R.reordered = false;
+        R.d = i; R.tab = 'all'; R.more = false; R.gopen = {}; R.laterAll = false; R.reordered = false; R.tipFor = null;
         sync();
         renderPick(true);
     }
@@ -364,19 +654,19 @@
     // what still fits today: each place is slotted where it adds the least travel
     function options() {
         var day = R.days[R.d], left = D.budget - R.used, taken = picked(), fits = [], later = [];
-        var start = R.night, pts = [start].concat(day.stops.map(ptOf));
+        var start = R.night, pts = [start].concat(day.stops.map(ptOf)), endPt = R.endPt || null, homeD = homeDay(R.d);
         places().forEach(function (c) {
             if (taken[c.key]) return;
-            var cp = { ll: c.ll, i: c.i }, extra = Infinity;
+            var cp = ptOf(c.key), extra = Infinity;
             for (var i = 0; i < pts.length; i++) {
-                var a = pts[i], b = i + 1 < pts.length ? pts[i + 1] : (R.open ? null : start);
+                var a = pts[i], b = i + 1 < pts.length ? pts[i + 1] : (endPt || (R.open ? null : start));
                 var ab = b ? (a === b ? 0 : leg(a, b)[0]) : 0;
                 var d = leg(a, cp)[0] + (b ? leg(cp, b)[0] : 0) - ab;
                 if (d < extra) extra = d;
             }
             var o = { c: c, extra: Math.max(0, extra), from: leg(start, cp), need: Math.max(0, extra) + vis(c.key), night: false };
             // too far to come back from today: going one way and sleeping near it may still fit
-            if (R.used + o.need > D.budget && leg(cp, start)[0] > D.maxReturn && !(day.night && !day.moved)) {
+            if (!homeD && R.used + o.need > D.budget && leg(cp, start)[0] > D.maxReturn && !(day.night && !day.moved)) {
                 var oneWay = leg(R.cur, cp)[0], openNeed = oneWay + vis(c.key) - (R.open ? 0 : (day.back || 0));
                 if (R.used + openNeed <= D.budget) { o.need = openNeed; o.night = true; o.extra = oneWay; }
             }
@@ -404,7 +694,7 @@
             + (c.when ? '<span class="tw-card__when">' + esc(c.when) + '</span>' : '')
             + (c.match || []).slice(0, 2).map(function (m) { return '<span class="tw-card__match">' + esc(LABELS[m] || m) + '</span>'; }).join('')
             + (c.url ? '<a class="tw-card__link" href="' + esc(c.url) + '" target="_blank" rel="noopener">Guide</a>' : '')
-            + '</div></div></article>';
+            + '</div>' + (dim ? '<button type="button" class="tw-card__force" data-force="' + esc(c.key) + '">' + ICON.plus + 'Add anyway</button>' : '') + '</div></article>';
     }
     function dayTabs() {
         var h = '';
@@ -429,7 +719,17 @@
                 : 'Today is kept in the shortest order from ' + R.night.n + '. Each card shows the extra travel it adds; what no longer fits waits below for another day.');
         dayTabs();
         $('[data-r-here]').textContent = R.night.n;
+        var tr = $('[data-r-trip]'), tl = '';
+        if (S.origin && R.d === 0) tl = 'The trip from ' + S.origin.n + ' (' + short(arriveLeg()) + ') ' + (S.arrive.count ? 'counts in Day 1.' : 'is not counted in Day 1.');
+        if (homeDay(R.d)) tl += (tl ? ' ' : '') + 'Day ' + (R.d + 1) + ' ends with the trip home to ' + S.origin.n + ' (' + short(homeMin(R.d, R.days[R.d].stops)) + ').';
+        if (tr) { tr.hidden = !tl; tr.textContent = tl; }
+        var tipF = renderTip();
         var o = options(), pct = Math.max(0, Math.round(o.left / D.budget * 100));
+        // the dish in the "Did you know?" box is not also a card below it (one card per thing)
+        if (tipF) {
+            var tipT = fold(tipF.title), notTip = function (f) { return f.c.key !== tipF.key && fold(f.c.title) !== tipT; };
+            o.fits = o.fits.filter(notTip); o.later = o.later.filter(notTip);
+        }
         $('[data-r-left]').textContent = o.left < 0 ? 'Day ' + (R.d + 1) + ' is ' + short(-o.left) + ' over' : short(o.left) + ' left on Day ' + (R.d + 1);
         $('[data-r-left]').classList.toggle('is-over', o.left < 0);
         var bar = $('[data-r-bar]'); bar.style.width = pct + '%'; bar.classList.toggle('is-low', pct < 25);
@@ -486,7 +786,16 @@
         replanFrom(R.d + 1);
         sync();
         R.more = false;
-        if (cardEl && !reduce) { cardEl.classList.add('is-going'); setTimeout(function () { renderPick(); }, 380); } else renderPick();
+        R.tipFor = (c.kind === 'eat' || c.kind === 'food') ? null : key;
+        if (cardEl && !reduce) { cardEl.classList.add('is-going'); setTimeout(function () { renderPick(); tipInView(); }, 380); } else { renderPick(); tipInView(); }
+    }
+    // a new "Did you know?" box sits above the cards: bring it into view under the sticky day bar
+    function tipInView() {
+        var box = $('[data-r-tip]'), bar = $('[data-r-today]');
+        if (!box || box.hidden) return;
+        var top = box.getBoundingClientRect().top, cover = (bar ? bar.getBoundingClientRect().bottom : 0) + 12;
+        if (top >= cover && top < window.innerHeight - 120) return;
+        window.scrollTo({ top: Math.max(0, window.scrollY + top - cover), behavior: reduce ? 'auto' : 'smooth' });
     }
     // more or less time at a stop: its day is re-planned (and the days after it, which may start elsewhere)
     function setDur(key, dir) {
@@ -522,7 +831,13 @@
         var box = $('[data-r-endday]'), day = R.days[R.d], left = D.budget - R.used, lastDay = R.d + 1 >= S.days, h = '';
         var start = R.night, cur = day.night ? (day.moved ? 'stay' : 'back') : '';
         var mark = function (k) { return k === cur ? ' class="is-chosen"' : ''; };
-        if (!day.stops.length) {
+        if (homeDay(R.d)) {
+            // the last day ends at home
+            var hf = homeFrom(R.d, day.stops);
+            h += '<p>' + (day.stops.length ? (left < 40 ? 'Day ' + (R.d + 1) + ' is full.' : 'Done for Day ' + (R.d + 1) + '?') : 'Nothing on Day ' + (R.d + 1) + ' yet.') + ' It is the last day of the trip.</p>'
+                + '<button type="button" data-endday="home"' + (day.night === 'home' ? ' class="is-chosen"' : '') + '><strong>Head home to ' + esc(S.origin.n) + '</strong><small>' + esc(label(homeMin(R.d, day.stops))) + ' from ' + esc(hf.n) + ', counted in Day ' + (R.d + 1) + '</small></button>'
+                + '<button type="button" data-endday="nohome"><strong>Leave the trip home out of Day ' + (R.d + 1) + '</strong><small>For a late flight or one more night; it still shows in your plan</small></button>';
+        } else if (!day.stops.length) {
             h += '<p>Nothing on Day ' + (R.d + 1) + ' yet.</p><button type="button" data-endday="free"' + mark('back') + '><strong>Keep Day ' + (R.d + 1) + ' free</strong><small>Rest, beach time, or room to wander</small></button>';
         } else {
             var lc = cost(start, bestOrder(start, day.stops, true), true);
@@ -551,7 +866,13 @@
     function endDay(how) {
         snapshot();
         var day = R.days[R.d];
-        if (how.indexOf('stay:') === 0 && day.stops.length) {
+        if (how === 'nohome') {
+            S.home.count = false;
+            replanFrom(R.d); sync(); renderPick(); showEndDay(true);
+            return;
+        }
+        if (how === 'home') { day.moved = false; day.nightPt = null; day.night = 'home'; }
+        else if (how.indexOf('stay:') === 0 && day.stops.length) {
             // the stops in that town go last, the rest stay in the shortest order before them
             var town = how.slice(5), st = dayStart(R.d);
             var there = day.stops.filter(function (k) { return (D.byKey[k] || {}).town === town; });
@@ -566,7 +887,7 @@
         var next = R.d + 1;
         if (next >= S.days) { go(5); return; }
         if (next >= R.days.length) R.days.push(newDay());
-        R.d = next; R.tab = 'all'; R.more = false; R.gopen = {}; R.reordered = false;
+        R.d = next; R.tab = 'all'; R.more = false; R.gopen = {}; R.reordered = false; R.tipFor = null;
         sync();
         renderPick(true);
         window.scrollTo({ top: root.getBoundingClientRect().top + window.scrollY - 90, behavior: reduce ? 'auto' : 'smooth' });
@@ -579,7 +900,12 @@
             d.moved = p.open; d.night = 'x'; if (!p.open) d.nightPt = null;
             replanFrom(i);
         });
-        // empty days at the end are simply free days
+        // empty days at the end are simply free days; with the trip home counted, the last of them ends at home
+        if (S.origin && S.home.count) {
+            while (R.days.length < S.days) R.days.push(newDay());
+            var ld = R.days[S.days - 1]; if (!ld.night) ld.night = 'home';
+            replanFrom(0); sync();
+        }
         go(5);
     }
     root.addEventListener('click', function (e) {
@@ -596,6 +922,13 @@
         var gm = e.target.closest('[data-r-gmore]'); if (gm) { R.gopen = R.gopen || {}; R.gopen[gm.dataset.rGmore] = true; renderPick(); return; }
         if (e.target.closest('[data-r-later-more]')) { R.laterAll = true; renderPick(); var lt = $('[data-r-later]'); if (lt) lt.open = true; return; }
         var g = e.target.closest('[data-go]'); if (g) { addStop(g.dataset.go, g.closest('.tw-card')); return; }
+        var fo = e.target.closest('[data-force]'); if (fo) {
+            var fk = fo.dataset.force, fc = D.byKey[fk], fl = options().later.filter(function (x) { return x.c.key === fk; })[0];
+            var past = fl ? Math.max(5, R.used + fl.need - D.budget) : 0, fd = R.d;
+            ask('A long Day ' + (fd + 1), 'With <b>' + esc(fc.title) + '</b>, Day ' + (fd + 1) + ' runs about <b>' + esc(short(past)) + '</b> past the ' + plural(S.hours, 'hour', 'hours') + ' you set. Some places are good at night too, so it is your call.',
+                function () { addStop(fk, fo.closest('.tw-card')); if (R.days[fd]) R.days[fd].long = true; }, 'Add it anyway');
+            return;
+        }
         var b = e.target.closest('[data-endday]'); if (b) { endDay(b.dataset.endday); return; }
         var rm = e.target.closest('[data-r-remove]'); if (rm) { removeStop(rm.dataset.rRemove); return; }
         var ar = e.target.closest('[data-r-auto]'); if (ar) { autoArrangeDay(+ar.dataset.rAuto); return; }
@@ -605,7 +938,7 @@
     $('[data-r-undo]').addEventListener('click', function () {
         if (!R || !R.history.length) return;
         var s = JSON.parse(R.history.pop());
-        R.days = s.days; R.d = s.d; R.reordered = false; if (s.visit) S.visit = s.visit;
+        R.days = s.days; R.d = s.d; R.reordered = false; if (s.visit) S.visit = s.visit; if (s.cm) S.cm = s.cm;
         sync();
         renderPick(true);
     });
@@ -635,10 +968,11 @@
     function renderSide() {
         var h = '', verb = S.transport === 'car' ? 'drive' : 'ride';
         if (R.reordered) h += '<li class="tw-legs__note"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v16M7 20l-3-3M7 20l3-3M17 20V4M17 4l-3 3M17 4l3 3"/></svg>Reordered for the shortest ' + (S.transport === 'car' ? 'drive' : 'trip') + '</li>';
+        if (S.origin) h += '<li class="tw-legs__trip">' + PI.home + '<span>From ' + esc(S.origin.n) + ' to ' + esc(R.start.n) + ', ' + esc(label(arriveLeg())) + (S.arrive.count ? '' : ' (not counted)') + '</span></li>';
         R.days.forEach(function (d, di) {
             var col = COLORS[di % COLORS.length], today = di === R.d;
             var start = dayStart(di).n;
-            var over = d.stops.length ? dayUsed(d) - D.budget : 0;
+            var over = (d.stops.length || homeDay(di)) ? dayUsed(d, di) - D.budget : 0;
             h += '<li class="tw-legs__day" style="color:' + col + '"><button type="button" data-r-day-go="' + di + '">Day ' + (di + 1) + ' · from ' + esc(start) + (di !== R.d ? ' <span>Edit</span>' : '') + '</button>'
                 + (over > 0 ? '<em class="tw-legs__over">' + esc(short(over)) + ' over</em>' : '')
                 + (d.manual && d.stops.length > 1 ? '<button type="button" class="tw-legs__auto" data-r-auto="' + di + '" title="Put this day back in the order with the least travel">Auto-arrange</button>' : '')
@@ -656,7 +990,8 @@
                     + (today ? '<button type="button" class="tw-legs__x" data-r-remove="' + esc(k) + '" aria-label="Remove ' + esc(c.title) + '">&times;</button>' : '') + '</li>';
             });
             h += '</ol></li>';
-            if (d.night) h += '<li class="tw-legs__night">' + (d.moved ? 'Overnight in ' : 'Back to ') + esc(d.night) + '</li>';
+            if (homeDay(di) && (d.night || today)) h += '<li class="tw-legs__trip">' + PI.home + '<span>Then home to ' + esc(S.origin.n) + ', ' + esc(label(homeMin(di, d.stops))) + '</span></li>';
+            else if (d.night && d.night !== 'home') h += '<li class="tw-legs__night">' + (d.moved ? 'Overnight in ' : 'Back to ') + esc(d.night) + '</li>';
             else if (today && d.stops.length && !d.night) h += '<li class="tw-legs__drive">' + (R.open ? 'Then sleep near ' + esc(R.cur.n) : 'Then ' + esc(label(d.back || 0)) + ' ' + verb + ' back to ' + esc(R.night.n)) + '</li>';
         });
         SORTS.forEach(function (s) { try { s.destroy(); } catch (e) {} });
@@ -744,7 +1079,7 @@
                 cur = k;
             });
             if (d.moved && d.stops.length) home = cur;
-            else if (d.night && d.stops.length && cur !== home) {
+            else if (d.night && d.night !== 'home' && d.stops.length && cur !== home) {
                 var l2 = leg(pointOf(cur), pointOf(home));
                 out.push({ fromId: cur, toId: home, from: pointOf(cur), to: pointOf(home), day: di, key: null, mode: l2[1], min: l2[0], home: true });
                 cur = home;
@@ -944,6 +1279,7 @@
     }
     // real places to stay in that town (OpenStreetMap), to pick one for the night
     function stayRow(di) {
+        if (R.days[di] && R.days[di].night === 'home' && homeDay(di)) return '';
         var nt = nightOf(di); if (!nt || !nt.k) return '';
         var list = (D.stays || {})[nt.k] || [];
         var more = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('hotels and resorts in ' + nt.n + ', ' + S.prov);
@@ -958,7 +1294,7 @@
     function chosenStays() {
         var out = {};
         R.days.forEach(function (d, di) {
-            var i = (S.stay || {})[di], nt = nightOf(di); if (i == null || !nt) return;
+            var i = (S.stay || {})[di], nt = nightOf(di); if (i == null || !nt || homeDay(di)) return;
             var s = ((D.stays || {})[nt.k] || [])[i]; if (s) out[di] = { name: s[0], kind: s[1], town: nt.n, lat: s[2], lng: s[3] };
         });
         return out;
@@ -982,61 +1318,231 @@
         var what = m === 'boat' ? 'Boat crossing, ' + short(l[0]) : (m === 'flight' ? 'Flight, ' + short(l[0]) : (m === 'near' ? 'A short hop, ' + short(l[0]) : verb + ' ' + short(l[0])));
         return '<div class="tw-pleg tw-pleg--' + m + '">' + icon + '<span>' + esc(what) + (from ? ' from ' + esc(from) : '') + (back ? ' back' : '') + '</span></div>';
     }
+    function tlabel(c) { return (c.kind === 'eat' || c.kind === 'food') ? 'Food stop' : (c.type_label || 'Place'); }
     function itinerary() {
         // every day of the trip gets a list, so a stop can be dragged into a free day too
         while (R.days.length < S.days) R.days.push(newDay());
-        var h = '<div class="tw-plan__bar"><div class="tw-plan__intro"><h3>Your days</h3><p>Drag a card to change the order or move it to another day. Use <b>&minus;</b> and <b>+</b> for the time there.</p></div>'
+        var commute = S.transport === 'commute', tipped = {};
+        var h = '<div class="tw-plan__bar"><div class="tw-plan__intro"><h3>Your days</h3><p>Drag a card to change the order or move it to another day. Use <b>&minus;</b> and <b>+</b> for the time there.' + (commute ? ' Tap the rides between two stops to pick how you get there, step by step.' : '') + '</p></div>'
             + '<div class="tw-plan__tools"><button type="button" class="tw-plan__undo" data-p-undo' + (R.history.length ? '' : ' hidden') + '>' + PI.undo + 'Undo</button>'
             + '<button type="button" class="tw-plan__auto" data-p-arrange title="Group nearby places on the same day, each day in the order with the least travel">' + PI.spark + '<span>Auto-arrange</span></button></div></div>'
             + '<div class="tw-plan__days">';
         R.days.forEach(function (d, di) {
             var col = COLORS[di % COLORS.length], t0 = (START_HOUR[S.pace] || 8) * 60, t = t0, drive = 0;
-            var from = dayStart(di).n, towns = [], cards = '';
+            var first = di === 0 && !!S.origin, last = di === S.days - 1 && !!S.origin, home = homeDay(di);
+            if (first && S.arrive.count) t += arriveLeg();
+            var startPt = dayStart(di), from = startPt.n, towns = [], cards = '', prev = startPt;
             d.stops.forEach(function (k) { var c = D.byKey[k]; if (c && towns.indexOf(c.place) === -1) towns.push(c.place); });
             d.stops.forEach(function (k, si) {
                 var c = D.byKey[k]; if (!c) return;
-                var l = d.legs[si] || [0, 'drive'], ty = typeOf(c);
+                var l = d.legs[si] || [0, 'drive'], ty = typeOf(c), pt = ptOf(k);
                 drive += l[0]; t += l[0];
                 var a = t; t += vis(k);
                 cards += '<li class="tw-pstop' + (PFLASH === k ? ' is-flash' : '') + '" data-stop-k="' + esc(k) + '" data-seg-row="' + di + '-' + esc(k) + '" style="--i:' + si + '">'
-                    + legChip(l, si === 0 ? from : null)
+                    + (commute ? cmChip(prev.id + '>' + k, prev, pt, l, si === 0 ? from : null) : legChip(l, si === 0 ? from : null))
                     + '<div class="tw-pstop__card">'
                     + '<span class="tw-pstop__grip" title="Drag to move">' + PI.grip + '</span>'
                     + '<span class="tw-pstop__img tw-tone--' + ty[1] + '">' + (c.image ? '<img src="' + esc(c.image) + '" alt="" loading="lazy" draggable="false">' : typeIcon(c, 'tw-pstop__ph')) + '<b>' + (si + 1) + '</b></span>'
                     + '<span class="tw-pstop__body"><span class="tw-pstop__time">' + clock(a) + ' to ' + clock(t) + '</span>'
                     + '<strong>' + esc(c.title) + '</strong>'
-                    + '<span class="tw-pstop__meta tw-tone-ink--' + ty[1] + '">' + typeIcon(c, 'tw-ticon') + esc(c.type_label || 'Place') + '<em>' + esc(c.place) + '</em></span>'
-                    + (c.kind === 'eat' && c.where ? '<span class="tw-itin__where">' + esc(c.where) + '</span>' : '') + '</span>'
+                    + '<span class="tw-pstop__meta tw-tone-ink--' + ty[1] + '">' + typeIcon(c, 'tw-ticon') + esc(tlabel(c)) + '<em>' + esc(c.place) + '</em></span>'
+                    + ((c.kind === 'eat' || c.kind === 'food') && c.where ? '<span class="tw-itin__where">' + esc(c.where) + '</span>' : '') + '</span>'
                     + '<span class="tw-pstop__side"><span class="tw-dur" data-dur-k="' + esc(k) + '"><button type="button" data-pdur="-1" aria-label="Less time at ' + esc(c.title) + '">&minus;</button><b title="Time at this stop">' + esc(short(vis(k))) + '</b><button type="button" data-pdur="1" aria-label="More time at ' + esc(c.title) + '">+</button></span>'
                     + '<button type="button" class="tw-pstop__x" data-p-remove="' + esc(k) + '" title="Take it out of the trip" aria-label="Remove ' + esc(c.title) + '">&times;</button></span>'
-                    + '</div></li>';
+                    + '</div>' + foodTip(k, tipped) + '</li>';
+                prev = pt;
             });
             var end = '';
-            if (d.stops.length) {
+            if (home) {
+                end = tripBox('home', di) + '<div class="tw-pday__end is-home"><time>' + clock(t + homeMin(di, d.stops)) + '</time>' + PI.home + '<span>Home in <b>' + esc(S.origin.n) + '</b></span></div>';
+            } else if (d.stops.length) {
                 if (d.moved) end = '<div class="tw-pday__end is-night"><time>' + clock(t) + '</time>' + PI.moon + '<span>Overnight in <b>' + esc(d.night) + '</b></span></div>';
                 else {
                     var bk = d.back || 0; drive += bk;
-                    end = (bk > 10 ? legChip([bk, 'drive'], null, true) : '') + '<div class="tw-pday__end"><time>' + clock(t + bk) + '</time>' + PI.home + '<span>Back in <b>' + esc(d.night || from) + '</b></span></div>';
+                    end = (bk > 10 ? legChip([bk, 'drive'], null, true) : '') + '<div class="tw-pday__end"><time>' + clock(t + bk) + '</time>' + PI.home + '<span>Back in <b>' + esc(d.night && d.night !== 'home' ? d.night : from) + '</b></span></div>';
                 }
             }
-            var used = d.stops.length ? dayUsed(d) : 0, over = used - D.budget, pct = Math.min(100, Math.round(used / D.budget * 100));
-            h += '<section class="tw-pday' + (d.stops.length ? '' : ' is-free') + (over > 0 ? ' is-over' : '') + '" style="--c:' + col + '" data-pday-card="' + di + '">'
+            if (last && !home) end += tripBox('home', di);
+            var used = dayUsed(d, di), over = used - D.budget, busy = used > 0, pct = Math.min(100, Math.round(used / D.budget * 100));
+            var hrs = plural(S.hours, 'hour', 'hours');
+            // the safety net: a day past the hours set is flagged, never blocked
+            var warn = over > 0 && !d.long
+                ? '<div class="tw-pday__warn" role="note"><p><b>Day ' + (di + 1) + ' runs ' + esc(short(over)) + ' past your ' + hrs + '.</b> That is your call: some places are worth seeing at night. Keep it as it is, or spread the stops over your days.</p>'
+                  + '<div class="tw-pday__warnbtns"><button type="button" class="tw-soft" data-long-keep="' + di + '">Keep the long day</button><button type="button" class="tw-soft" data-p-arrange>Auto-arrange</button></div></div>'
+                : '';
+            var meter = busy ? '<div class="tw-pday__meter' + (over > 0 ? (d.long ? ' is-long' : ' is-over') : '') + '"><span><i style="width:' + pct + '%"></i></span><em>'
+                + (over > 0 ? (d.long ? 'Long day you kept: ' + esc(short(over)) + ' past ' + hrs : esc(short(over)) + ' over a ' + hrs + ' day') : esc(short(used)) + ' of ' + esc(short(D.budget))) + '</em></div>' : '';
+            var leave = '<div class="tw-pday__start"><time>' + clock(t0) + '</time>' + PI.home + '<span>Leave <b>' + esc(from) + '</b></span></div>';
+            var startHtml = d.stops.length ? leave : '';
+            if (first) {
+                startHtml = S.arrive.count
+                    ? '<div class="tw-pday__start"><time>' + clock(t0) + '</time>' + PI.home + '<span>Leave <b>' + esc(S.origin.n) + '</b></span></div>' + tripBox('arrive', di)
+                      + '<div class="tw-pday__start is-arrive"><time>' + clock(t0 + arriveLeg()) + '</time>' + ICON.pin + '<span>Arrive in <b>' + esc(R.start.n) + '</b></span></div>'
+                    : tripBox('arrive', di) + (d.stops.length ? leave : '');
+            }
+            var freeTxt = home ? 'A free morning around ' + esc(from) + ', then the trip home. Or drag a stop here.' : 'Rest, swim or wander around ' + esc(from) + '. Or drag a stop here.';
+            h += '<section class="tw-pday' + (d.stops.length ? '' : ' is-free') + (over > 0 ? (d.long ? ' is-long' : ' is-over') : '') + '" style="--c:' + col + '" data-pday-card="' + di + '">'
                 + '<header class="tw-pday__h"><span class="tw-pday__n">Day<b>' + (di + 1) + '</b></span>'
-                + '<span class="tw-pday__t"><b>' + (towns.length ? esc(towns.slice(0, 2).join(' and ')) + (towns.length > 2 ? ' +' + (towns.length - 2) : '') : 'Free day') + '</b>'
-                + '<small>' + (d.stops.length ? plural(d.stops.length, 'stop', 'stops') + ' · ' + esc(short(drive)) + ' on the road' : 'Rest, swim or wander around ' + esc(from) + '. Or drag a stop here.') + '</small></span>'
+                + '<span class="tw-pday__t"><b>' + (towns.length ? esc(towns.slice(0, 2).join(' and ')) + (towns.length > 2 ? ' +' + (towns.length - 2) : '') : (home ? 'Heading home' : 'Free day')) + '</b>'
+                + '<small>' + (d.stops.length ? plural(d.stops.length, 'stop', 'stops') + ' · ' + esc(short(drive)) + ' on the road' : freeTxt) + '</small></span>'
+                + (d.long && over > 0 ? '<span class="tw-pday__chip">Long day</span>' : '')
                 + (d.manual && d.stops.length > 1 ? '<button type="button" class="tw-pday__auto" data-p-auto="' + di + '" title="Put this day back in the order with the least travel">' + PI.spark + 'Shortest order</button>' : '')
                 + '</header>'
-                + (d.stops.length ? '<div class="tw-pday__meter' + (over > 0 ? ' is-over' : '') + '"><span><i style="width:' + pct + '%"></i></span><em>' + (over > 0 ? esc(short(over)) + ' over a ' + esc(short(D.budget)) + ' day' : esc(short(used)) + ' of ' + esc(short(D.budget))) + '</em></div>'
-                    + '<div class="tw-pday__start"><time>' + clock(t0) + '</time>' + PI.home + '<span>Leave <b>' + esc(from) + '</b></span></div>' : '')
+                + meter + warn + startHtml
                 + '<ol class="tw-pday__list" data-p-list="' + di + '">' + cards + '</ol>'
                 + end + (d.stops.length ? stayRow(di) : '')
                 + '</section>';
         });
         h += '</div>';
+        R.tipped = tipped;
         $('[data-p-itin]').innerHTML = h;
         PFLASH = null;
         bindPlanSort();
     }
+
+    // ---- getting around, ride by ride (the trip there and home, and every leg when commuting)
+    function cmPoint(id) { if (id === 'O') return S.origin; if (id === 'S') return R.start; return D.byKey[id] ? ptOf(id) : null; }
+    function cmPts(pair) { var ab = pair.split('>'), a = cmPoint(ab[0]), b = cmPoint(ab[1]); return a && b ? [a, b] : null; }
+    function cmSteps(pair, a, b, kind) {
+        var own = S.cm[pair]; if (own && own.steps && own.steps.length) return own.steps;
+        var o = legOptions(a, b, a.n, b.n, kind)[0]; return o ? o.steps : [];
+    }
+    function cmClean(s) { return { m: CM[s.m] ? s.m : 'other', t: String(s.t || '').slice(0, 160), min: Math.max(0, Math.min(2880, Math.round(+s.min || 0))) }; }
+    function cmBox(pair, a, b, kind, edit) {
+        var opts = legOptions(a, b, a.n, b.n, kind), own = S.cm[pair], cur = own ? own.opt : (opts[0] ? opts[0].id : ''), steps = cmSteps(pair, a, b, kind);
+        var curOpt = opts.filter(function (o) { return o.id === cur; })[0];
+        var h = '<div class="tw-cm' + (edit ? ' is-edit' : '') + '" data-cm="' + esc(pair) + '">';
+        if (opts.length > 1 || (own && own.opt === 'own')) {
+            h += '<div class="tw-cm__opts" role="group" aria-label="Ways to get there">' + opts.map(function (o) {
+                return '<button type="button" class="tw-cm__opt" data-cm-opt="' + esc(o.id) + '" aria-pressed="' + (cur === o.id) + '">' + esc(o.label) + '<small>' + esc(short(o.total)) + (o.rec ? ' · suggested' : '') + '</small></button>';
+            }).join('') + (own && own.opt === 'own' ? '<span class="tw-cm__opt is-own" aria-pressed="true">Your steps<small>' + esc(short(stepsMin(steps))) + '</small></span>' : '') + '</div>';
+        }
+        h += '<ol class="tw-cm__steps">' + steps.map(function (s, i) {
+            var mode = CM[s.m] || CM.other;
+            if (!edit) return '<li class="tw-cm__step">' + cmIcon(s.m) + '<span>' + esc(s.t || mode.l) + '</span><em>' + esc(short(s.min || 0)) + '</em></li>';
+            return '<li class="tw-cm__step is-edit">' + cmIcon(s.m)
+                + '<select data-cm-mode="' + i + '" aria-label="Ride ' + (i + 1) + '">' + CM_ORDER.map(function (m) { return '<option value="' + m + '"' + (m === s.m ? ' selected' : '') + '>' + esc(CM[m].l) + '</option>'; }).join('') + '</select>'
+                + '<input type="text" maxlength="160" data-cm-text="' + i + '" value="' + esc(s.t || '') + '" placeholder="Where to, or a note" aria-label="Step ' + (i + 1) + ': where to">'
+                + '<span class="tw-dur"><button type="button" data-cm-min="' + i + '|-5" aria-label="5 minutes less">&minus;</button><b>' + esc(short(s.min || 0)) + '</b><button type="button" data-cm-min="' + i + '|5" aria-label="5 minutes more">+</button></span>'
+                + '<button type="button" class="tw-cm__del" data-cm-del="' + i + '" aria-label="Remove step ' + (i + 1) + '"' + (steps.length < 2 ? ' disabled' : '') + '>&times;</button></li>';
+        }).join('') + '</ol>'
+            + '<div class="tw-cm__foot">' + (edit
+                ? (steps.length < 10 ? '<button type="button" class="tw-soft" data-cm-add>' + ICON.plus + 'Add a step</button>' : '') + '<button type="button" class="tw-cm__done" data-cm-done>Done</button>'
+                : '<button type="button" class="tw-cm__edit" data-cm-edit>Change the steps</button>')
+            + '<span class="tw-cm__total">' + esc(label(stepsMin(steps))) + ' in all</span></div>'
+            + (curOpt && curOpt.note && !(own && own.opt === 'own') ? '<p class="tw-cm__note">' + esc(curOpt.note) + '</p>' : '')
+            + (edit ? '<p class="tw-cm__note">Times are estimates. Routes and schedules change, so ask at the terminal or check with locals before you go.</p>' : '')
+            + '</div>';
+        return h;
+    }
+    // between two stops when commuting: the rides in a row, tap to see and change them
+    function cmChip(pair, a, b, l, from) {
+        var steps = cmSteps(pair, a, b, 'leg'), open = S.cmOpen === pair;
+        return '<button type="button" class="tw-pleg tw-pleg--cm' + (open ? ' is-open' : '') + '" data-cm-toggle="' + esc(pair) + '" aria-expanded="' + open + '">'
+            + '<span class="tw-pleg__rides">' + steps.map(function (s) { return cmIcon(s.m); }).join('<i aria-hidden="true">›</i>') + '</span>'
+            + '<span>' + esc(plural(steps.length, 'step', 'steps') + ', ' + short(l[0])) + (from ? ' from ' + esc(from) : '') + '</span><em>' + (open ? 'Close' : 'Steps') + '</em></button>'
+            + (open ? cmBox(pair, a, b, 'leg', true) : '');
+    }
+    // the trip there (top of Day 1) and home (end of the last day)
+    function tripBox(w, di) {
+        var arrive = w === 'arrive', a = arrive ? S.origin : homeFrom(di, R.days[di].stops), b = arrive ? R.start : S.origin;
+        var pair = a.id + '>' + b.id, on = arrive ? S.arrive.count : S.home.count;
+        return '<div class="tw-pgo tw-pgo--' + w + (on ? '' : ' is-off') + '"><div class="tw-pgo__h">' + (arrive ? PI.plane : PI.home)
+            + '<span><small>' + (arrive ? 'Getting there' : 'Heading home') + '</small><b>' + esc(a.n) + ' to ' + esc(b.n) + '</b></span><em>' + esc(label(leg(a, b)[0])) + '</em></div>'
+            + cmBox(pair, a, b, w, S.cmOpen === pair)
+            + '<label class="tw-pgo__count"><input type="checkbox" data-cm-count="' + w + '"' + (on ? ' checked' : '') + '> Count it in Day ' + (di + 1) + (on ? '' : ' (not counted now)') + '</label></div>';
+    }
+    function cmOwn(pair) {
+        var own = S.cm[pair];
+        if (own && own.opt === 'own') return own;
+        var pp = cmPts(pair); if (!pp) return null;
+        var steps = (own && own.steps) || ((legOptions(pp[0], pp[1], pp[0].n, pp[1].n, cmKind(pair))[0] || {}).steps || []);
+        S.cm[pair] = { opt: 'own', steps: steps.map(cmClean), to: pair === 'O>S' ? R.start.k : undefined };
+        return S.cm[pair];
+    }
+    function cmDayOf(pair) { var k = cmKind(pair); if (k === 'arrive') return 0; if (k === 'home') return S.days - 1; return dayOf(pair.split('>')[1]); }
+    // a leg's rides changed: its day keeps its order (the rides belong to these two stops) and every time moves
+    function cmChanged(pair) {
+        var di = cmDayOf(pair);
+        if (cmKind(pair) === 'leg' && di >= 0 && R.days[di].stops.length > 1) R.days[di].manual = true;
+        settle(Math.max(0, di), null, true);
+    }
+    function cmPick(pair, id) {
+        var pp = cmPts(pair); if (!pp) return;
+        var o = legOptions(pp[0], pp[1], pp[0].n, pp[1].n, cmKind(pair)).filter(function (x) { return x.id === id; })[0]; if (!o) return;
+        snapshot();
+        S.cm[pair] = { opt: id, steps: o.steps.map(cmClean), to: pair === 'O>S' ? R.start.k : undefined };
+        cmChanged(pair);
+    }
+    function cmEdit(pair, fn) { snapshot(); var own = cmOwn(pair); if (!own) return; fn(own.steps); cmChanged(pair); }
+
+    // ---- a local dish near a stop, offered as a side trip
+    function foodNear(k) {
+        var c = D.byKey[k]; if (!c || c.kind === 'eat' || c.kind === 'food' || S.noTip[k]) return null;
+        var taken = picked(), eaten = {}, best = null, bv = Infinity, p = ptOf(k);
+        Object.keys(taken).forEach(function (x) { var y = D.byKey[x]; if (y && (y.kind === 'eat' || y.kind === 'food')) eaten[fold(y.title)] = true; });
+        D.items.forEach(function (i) {
+            if ((i.kind !== 'eat' && i.kind !== 'food') || taken[i.key] || !i.ll || S.noFood[fold(i.title)] || eaten[fold(i.title)]) return;
+            var dk = i.town === c.town ? 0 : km(p.ll, i.ll);
+            if (dk > 15 || (i.i || 'luzon') !== (c.i || 'luzon')) return;
+            var v = dk + (i.kind === 'eat' ? 0 : 2);
+            if (v < bv) { bv = v; best = i; }
+        });
+        return best;
+    }
+    // the time a food stop right after a stop adds to the day
+    function foodExtra(fk, k) {
+        var di = dayOf(k), d = R.days[di], at = d ? d.stops.indexOf(k) : -1, a = ptOf(k), f = ptOf(fk);
+        var nx = d && at + 1 < d.stops.length ? ptOf(d.stops[at + 1]) : null;
+        var add = leg(a, f)[0] + (nx ? leg(f, nx)[0] - leg(a, nx)[0] : 0);
+        return Math.max(0, add) + vis(fk);
+    }
+    function foodTipInner(f, k) {
+        var c = D.byKey[k], di = dayOf(k);
+        return (f.image ? '<img class="tw-ftip__img" src="' + esc(f.image) + '" alt="" loading="lazy">' : '')
+            + '<div class="tw-ftip__body"><p><b>Did you know?</b> You can eat <b>' + esc(f.title) + '</b> ' + (f.place === c.place ? 'in ' : 'nearby in ') + esc(f.place) + '. Add it to Day ' + (di + 1) + ' after ' + esc(c.title) + '?</p>'
+            + (f.where ? '<small>Where: ' + esc(f.where) + '</small>' : '')
+            + '<span class="tw-ftip__btns"><button type="button" class="tw-ftip__add" data-tip-add="' + esc(f.key) + '|' + esc(k) + '">' + ICON.plus + 'Add it, ' + esc(short(foodExtra(f.key, k))) + '</button>'
+            + '<button type="button" class="tw-ftip__no" data-tip-no="' + esc(f.key) + '" data-tip-for="' + esc(k) + '">No thanks</button></span></div>';
+    }
+    function foodTip(k, tipped) {
+        var f = foodNear(k); if (!f || tipped[fold(f.title)]) return '';
+        tipped[fold(f.title)] = true;
+        return '<div class="tw-ftip">' + foodTipInner(f, k) + '</div>';
+    }
+    // step 4: right after a stop is added
+    function renderTip() {
+        var box = $('[data-r-tip]'); if (!box) return;
+        var k = R && R.tipFor, f = k && dayOf(k) !== -1 ? foodNear(k) : null;
+        box.hidden = !f;
+        box.innerHTML = f ? '<div class="tw-ftip is-r">' + foodTipInner(f, k) + '</div>' : '';
+        return f;
+    }
+    function addFood(fk, k) {
+        var di = dayOf(k); if (di < 0 || !D.byKey[fk]) return;
+        snapshot();
+        var d = R.days[di], at = d.stops.indexOf(k) + 1;
+        d.stops = d.stops.slice(0, at).concat([fk], d.stops.slice(at));
+        d.manual = true;
+        R.tipFor = null;
+        var msg = 'Added ' + esc(D.byKey[fk].title) + ' after ' + esc((D.byKey[k] || {}).title || 'that stop') + '. Tap Undo to take it out.';
+        if (S.step === 5) { settle(di, fk); hint(msg); return; }
+        replanFrom(di); sync(); renderPick(); hint(msg);
+    }
+
+    // ---- a warning the traveler can override
+    var ASK = null;
+    function ask(title, msg, ok, okLabel, noLabel) {
+        $('[data-ask-title]').textContent = title; $('[data-ask-msg]').innerHTML = msg;
+        $('[data-ask-ok]').textContent = okLabel || 'Keep it'; $('[data-ask-no]').textContent = noLabel || 'Cancel';
+        ASK = ok; $('[data-ask]').hidden = false;
+        setTimeout(function () { $('[data-ask-ok]').focus(); }, 30);
+    }
+    function closeAsk() { $('[data-ask]').hidden = true; ASK = null; }
+    $('[data-ask-ok]').addEventListener('click', function () { var f = ASK; closeAsk(); if (f) f(); });
+    $('[data-ask-no]').addEventListener('click', closeAsk);
+    $('[data-ask]').addEventListener('click', function (e) { if (e.target === this) closeAsk(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !$('[data-ask]').hidden) closeAsk(); });
     function bindPlanSort() {
         PSORTS.forEach(function (s) { try { s.destroy(); } catch (e) {} });
         PSORTS = [];
@@ -1067,7 +1573,7 @@
     function dayOf(k) { for (var i = 0; i < R.days.length; i++) if (R.days[i].stops.indexOf(k) !== -1) return i; return -1; }
     // after a change on the preview: re-plan from the first changed day, give every day with stops a place to
     // sleep (as "See my route" does), keep step 4 in step, then redraw the plan and replay the map
-    function settle(fromDay, flashKey) {
+    function settle(fromDay, flashKey, quiet) {
         replanFrom(Math.max(0, fromDay));
         R.days.forEach(function (d, i) {
             if (!d.stops.length || d.night) return;
@@ -1080,6 +1586,7 @@
         R.reordered = false;
         renderPick();
         PFLASH = flashKey || null;
+        if (quiet) { itinerary(); foods(); chrome(); return; }
         refreshPreview();
     }
     function dayChips() {
@@ -1119,9 +1626,9 @@
     }
     function foods() {
         var towns = {}, stops = [], eaten = {};
-        R.days.forEach(function (d) { d.stops.forEach(function (k) { var c = D.byKey[k]; if (c) { towns[c.town] = true; stops.push(c); if (c.kind === 'eat') eaten[c.title + '|' + c.town] = true; } }); });
+        R.days.forEach(function (d) { d.stops.forEach(function (k) { var c = D.byKey[k]; if (c) { towns[c.town] = true; stops.push(c); if (c.kind === 'eat' || c.kind === 'food') eaten[fold(c.title)] = true; } }); });
         var list = D.items.filter(function (i) {
-            if (i.kind !== 'food' || !i.image || eaten[i.title + '|' + i.town]) return false;
+            if (i.kind !== 'food' || !i.image || eaten[fold(i.title)] || (R.tipped || {})[fold(i.title)]) return false;
             return towns[i.town] || stops.some(function (s) { return leg(s, i)[0] <= 30; });
         }).slice(0, 12);
         if (!S.foodsInit) { S.foods = list.slice(0, Math.min(3, list.length)).map(function (i) { return i.key; }); S.foodsInit = true; }
@@ -1133,11 +1640,54 @@
         }).join('');
     }
     root.addEventListener('click', function (e) {
+        if (!R) return;
+        var ta = e.target.closest('[data-tip-add]'); if (ta) { var tp = ta.dataset.tipAdd.split('|'); addFood(tp[0], tp[1]); return; }
+        var tn = e.target.closest('[data-tip-no]'); if (tn) {
+            var fi = D.byKey[tn.dataset.tipNo]; if (fi) S.noFood[fold(fi.title)] = true;
+            if (tn.dataset.tipFor) S.noTip[tn.dataset.tipFor] = true;
+            R.tipFor = null;
+            if (S.step === 5) { itinerary(); foods(); } else renderTip();
+            return;
+        }
+        if (S.step !== 5) return;
+        var lk = e.target.closest('[data-long-keep]'); if (lk) { var ld = R.days[+lk.dataset.longKeep]; if (ld) ld.long = true; itinerary(); hint('Kept. A long day is fine when the place is worth it; leave a little room for the trip back.'); return; }
+        var tg = e.target.closest('[data-cm-toggle]'); if (tg) { S.cmOpen = S.cmOpen === tg.dataset.cmToggle ? null : tg.dataset.cmToggle; itinerary(); return; }
+        var cmb = e.target.closest('[data-cm]'); if (cmb) {
+            var pair = cmb.dataset.cm;
+            if (e.target.closest('[data-cm-edit]')) { S.cmOpen = pair; itinerary(); return; }
+            if (e.target.closest('[data-cm-done]')) { S.cmOpen = null; itinerary(); return; }
+            var op = e.target.closest('[data-cm-opt]'); if (op) { cmPick(pair, op.dataset.cmOpt); return; }
+            var mn = e.target.closest('[data-cm-min]'); if (mn) { var q = mn.dataset.cmMin.split('|'); cmEdit(pair, function (st) { var x = st[+q[0]]; if (x) x.min = Math.max(0, Math.min(1440, (+x.min || 0) + +q[1])); }); return; }
+            var dl = e.target.closest('[data-cm-del]'); if (dl) { cmEdit(pair, function (st) { if (st.length > 1) st.splice(+dl.dataset.cmDel, 1); }); return; }
+            if (e.target.closest('[data-cm-add]')) { cmEdit(pair, function (st) { if (st.length < 10) st.push({ m: 'tricycle', t: '', min: 15 }); }); return; }
+        }
+    });
+    root.addEventListener('change', function (e) {
+        if (!R || S.step !== 5) return;
+        var cc = e.target.closest('[data-cm-count]'); if (cc) {
+            if (cc.dataset.cmCount === 'arrive') S.arrive.count = cc.checked;
+            else {
+                S.home.count = cc.checked;
+                var ld = R.days[S.days - 1]; if (ld && cc.checked) { ld.moved = false; ld.nightPt = null; ld.night = 'home'; }
+            }
+            settle(0, null, true);
+            return;
+        }
+        var cmb = e.target.closest('[data-cm]'); if (!cmb) return;
+        var pair = cmb.dataset.cm;
+        if (e.target.matches('[data-cm-mode]')) {
+            var i = +e.target.dataset.cmMode, m = e.target.value;
+            cmEdit(pair, function (st) { if (st[i] && CM[m]) st[i].m = m; });
+            return;
+        }
+        if (e.target.matches('[data-cm-text]')) { var own = cmOwn(pair), j = +e.target.dataset.cmText; if (own && own.steps[j]) own.steps[j].t = e.target.value.trim().slice(0, 160); }
+    });
+    root.addEventListener('click', function (e) {
         if (S.step === 5 && R) {
             if (e.target.closest('[data-p-undo]')) {
                 if (!R.history.length) return;
                 var st = JSON.parse(R.history.pop());
-                R.days = st.days; R.d = Math.min(st.d, R.days.length - 1); R.reordered = false; if (st.visit) S.visit = st.visit;
+                R.days = st.days; R.d = Math.min(st.d, R.days.length - 1); R.reordered = false; if (st.visit) S.visit = st.visit; if (st.cm) S.cm = st.cm;
                 sync(); renderPick(); refreshPreview(); return;
             }
             var pa = e.target.closest('[data-p-arrange]'); if (pa) { autoArrangeAll(pa); return; }
@@ -1566,8 +2116,39 @@
 
     // ------------------------------------------------------------ create
     $$('[data-title]').forEach(function (t) { t.addEventListener('input', function () { S.titleTouched = true; $$('[data-title]').forEach(function (o) { if (o !== t) o.value = t.value; }); }); });
-    function create() {
+    function tripOut(w) {
+        var li = Math.min(S.days, R.days.length) - 1;
+        var a = w === 'arrive' ? S.origin : homeFrom(li, R.days[li].stops), b = w === 'arrive' ? R.start : S.origin;
+        var pair = a.id + '>' + b.id, own = S.cm[pair], opts = legOptions(a, b, a.n, b.n, w);
+        var chosen = own ? opts.filter(function (o) { return o.id === own.opt; })[0] : opts[0];
+        return { count: w === 'arrive' ? !!S.arrive.count : !!S.home.count, label: own && own.opt === 'own' ? 'Your own steps' : (chosen ? chosen.label : ''),
+                 steps: cmSteps(pair, a, b, w).slice(0, 10).map(cmClean) };
+    }
+    function commuteOut() {
+        var out = {};
+        if (S.transport !== 'commute') return out;
+        R.days.forEach(function (d, di) {
+            var prev = dayStart(di);
+            d.stops.forEach(function (k) {
+                if (!D.byKey[k]) return;
+                var b = ptOf(k), steps = cmSteps(prev.id + '>' + k, prev, b, 'leg');
+                if (steps.length) out[k] = { from: prev.id === 'S' ? 'start' : String(prev.id).slice(0, 20), steps: steps.slice(0, 10).map(function (s) { var c = cmClean(s); c.min = Math.min(1440, c.min); return c; }) };
+                prev = b;
+            });
+        });
+        return out;
+    }
+    function create(sure) {
         if (!R || S.busy) return;
+        // the safety net: days past the hours set are named once; the traveler can keep them
+        var longs = [];
+        R.days.forEach(function (d, i) { if (!d.long && dayUsed(d, i) > D.budget) longs.push(i); });
+        if (!sure && longs.length) {
+            var names = longs.map(function (i) { return 'Day ' + (i + 1); }), list = names.length > 1 ? names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1] : names[0];
+            ask('Long days in your trip', '<b>' + esc(list) + '</b> ' + (longs.length > 1 ? 'run' : 'runs') + ' past the ' + plural(S.hours, 'hour', 'hours') + ' a day you set. Keep ' + (longs.length > 1 ? 'them' : 'it') + ' if you want (some places are good at night), or go back and move a stop or two.',
+                function () { longs.forEach(function (i) { R.days[i].long = true; }); create(true); }, 'Create it anyway', 'Go back');
+            return;
+        }
         S.busy = true; chrome();
         var overlay = $('[data-build]'), stepEl = $('[data-build-step]');
         var lines = ['Saving your stops in order', 'Adding the travel times', 'Marking where you sleep', 'Putting your days together'], li = 0;
@@ -1576,7 +2157,10 @@
         var started = Date.now(), title = ($('[data-step="5"] [data-title]').value || '').trim() || defaultTitle();
         var body = { prov: S.prov, base: R.start.k, days: S.days, pace: S.pace, transport: S.transport, interests: S.interests, title: title,
                      route: R.days.map(function (d) { return { stops: d.stops, night: d.night, moved: !!d.moved }; }),
-                     visits: routeVisits(), stays: chosenStays(), foods: S.foods, start_date: (!S.flexible && S.date) ? S.date : null, travelers: S.who || null };
+                     visits: routeVisits(), stays: chosenStays(), foods: S.foods, start_date: (!S.flexible && S.date) ? S.date : null, travelers: S.who || null,
+                     hours: S.hours, long: R.days.map(function (d, i) { return d.long && dayUsed(d, i) > D.budget ? i : -1; }).filter(function (i) { return i >= 0; }) };
+        if (S.origin) { body.origin = S.origin.k; body.arrive = tripOut('arrive'); body.home = tripOut('home'); }
+        var cmo = commuteOut(); if (Object.keys(cmo).length) body.commute = cmo;
         if (month()) body.month = month();
         fetch(root.dataset.store, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json', 'X-CSRF-TOKEN': csrf }, body: JSON.stringify(body) })
             .then(function (r) { return r.json().then(function (d) { if (!r.ok) throw d; return d; }); })

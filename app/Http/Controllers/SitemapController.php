@@ -310,9 +310,9 @@ class SitemapController extends Controller
 
     public function robots()
     {
-        // sign in, sign up, member and admin areas are never crawled; while the account features are
-        // hidden (launch phase 1) neither are the trip planner and partner sign-up pages
-        $paths = \App\Support\Phase::accountsOpen() ? \App\Support\Phase::PRIVATE_PATHS : array_merge(\App\Support\Phase::PRIVATE_PATHS, \App\Support\Phase::ACCOUNT_PAGES);
+        // sign in, sign up, member and admin areas are never crawled, nor the trip planner and partner
+        // sign-up pages while those features are switched off
+        $paths = \App\Support\Phase::hiddenPaths();
         // the header search's JSON endpoint is not a page
         $paths[] = 'search-suggest';
         $rules = collect($paths)->map(fn ($p) => '/' . rtrim(str_replace('*', '', $p), '/') . (str_ends_with($p, '/*') ? '/' : ''))->unique();

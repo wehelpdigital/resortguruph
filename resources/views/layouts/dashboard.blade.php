@@ -85,7 +85,7 @@
             {!! $link(route('dashboard.profile.edit'), 'Profile', 'user', request()->routeIs('dashboard.profile.*')) !!}
             {!! $link(route('home'), 'Back to the site', 'globe', false) !!}
         </nav>
-        @if($traveler)
+        @if($traveler && \App\Support\Phase::listingsOpen())
             <div class="m-3 rounded-2xl bg-white/5 p-4 text-xs text-slate-300 leading-relaxed">
                 Run a resort, restaurant or tour?
                 <form action="{{ route('dashboard.profile.business') }}" method="POST" class="mt-2">@csrf<button class="font-semibold text-coral-400 hover:text-white">Switch on business tools &rarr;</button></form>

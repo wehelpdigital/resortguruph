@@ -36,6 +36,8 @@ class ProfileController extends Controller
     /** A traveler account switches on the business tools (resorts, listings, Gold Points). */
     public function enableBusiness()
     {
+        // self-serve listings are not open yet: business owners use the inquiry form
+        if (!\App\Support\Phase::listingsOpen()) return redirect()->route('business.inquiry');
         $owner = Auth::user();
         $owner->forceFill(['account_type' => 'business'])->save();
         RgAuditLog::record('owner_business_enabled');

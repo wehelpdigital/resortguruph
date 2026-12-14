@@ -3,12 +3,12 @@
 @section('title') Sign in | {{ \App\Models\RgSetting::get('site_name', 'Tourist Guide Ph') }} @endsection
 
 @section('content')
-@php $forTrips = request('for') === 'trips' || str_contains((string) session('url.intended', ''), '/dashboard/trips'); @endphp
+@php $forTrips = !\App\Support\Phase::listingsOpen() || request('for') === 'trips' || str_contains((string) session('url.intended', ''), '/dashboard/trips'); @endphp
 @component('partials.auth-shell', $forTrips ? [
     'image' => asset('storage/rg-media/destinations/el-nido-1.jpg'),
     'kicker' => 'Free trip planner',
     'heading' => 'Sign in to save places and plan your days.',
-    'points' => ['Save spots, food stops and stays from any town guide', 'Arrange them into days, or let the AI planner do it', 'Share your plan with a private link'],
+    'points' => ['Plan from your home town, with the trip there in your first day', 'Pick places that fit your hours, with local food stops along the way', 'Share your plan with a private link'],
 ] : [
     'image' => asset('storage/rg-media/destinations/el-nido-1.jpg'),
     'kicker' => 'Member sign in',

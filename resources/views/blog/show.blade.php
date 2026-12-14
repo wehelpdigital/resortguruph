@@ -166,7 +166,7 @@
                             </div>
                             <div class="flex gap-2 shrink-0">
                                 <a href="{{ route('login') }}" class="rg-btn rg-btn--ocean">Sign in</a>
-                                <a href="{{ route('register') }}" class="rg-btn rg-btn--outline">Join free</a>
+                                <a href="{{ \App\Support\Phase::signUpUrl() }}" class="rg-btn rg-btn--outline">Join free</a>
                             </div>
                         </div>
                         @endaccounts

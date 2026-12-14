@@ -110,11 +110,11 @@
                 <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
                     @if($monthlySearchesLabel)<strong class="text-ink-900">{{ $monthlySearchesLabel }}</strong> people search for <strong>{{ $keyword->phrase ?? '' }}</strong> every month. @endif
                     {{ $emptyOffer }}
-                    @accounts <strong class="text-emerald-700">Start with a low minimum bid.</strong> @else <strong class="text-emerald-700">Leave your details and we will get in touch.</strong> @endaccounts
+                    @listings <strong class="text-emerald-700">Start with a low minimum bid.</strong> @else <strong class="text-emerald-700">Leave your details and we will get in touch.</strong> @endlistings
                 </p>
                 <div class="flex flex-wrap gap-2 mt-4">
                     <a href="{{ \App\Support\Phase::listUrl() }}" class="rg-btn rg-btn--coral">{{ $isFood ? 'List your restaurant' : 'List your property' }}</a>
-                    @accounts<a href="{{ route('become-a-partner') }}" class="rg-btn rg-btn--outline">How it works</a>@endaccounts
+                    @listings<a href="{{ route('become-a-partner') }}" class="rg-btn rg-btn--outline">How it works</a>@endlistings
                 </div>
             </div>
         </div>

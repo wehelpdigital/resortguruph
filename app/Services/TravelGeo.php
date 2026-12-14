@@ -28,6 +28,31 @@ class TravelGeo
         'moto' => ['label' => 'Motorbike or scooter', 'kmh' => 35, 'extra' => 5, 'near' => 8],
     ];
 
+    /** Ways to make one step of a trip, for the commute steps the traveler picks (label for the trip page). */
+    public const STEP_MODES = [
+        'walk' => 'Walk', 'tricycle' => 'Tricycle', 'habal' => 'Habal-habal', 'jeepney' => 'Jeepney', 'van' => 'Van',
+        'bus' => 'Bus', 'taxi' => 'Taxi or Grab', 'train' => 'Train', 'ferry' => 'Ferry', 'bangka' => 'Bangka',
+        'flight' => 'Flight', 'car' => 'Drive', 'moto' => 'Motorbike', 'other' => 'Other',
+    ];
+
+    /** Icons for those steps (SVG paths on a 24 by 24 grid, drawn with a stroke), the same as the builder's. */
+    public const STEP_ICONS = [
+        'walk' => '<circle cx="13" cy="4" r="2"/><path d="M10 21l2-6 3 3v3M8 12l3-4 4 3 3 1M11 8l-2 7"/>',
+        'tricycle' => '<circle cx="5.5" cy="17" r="2.5"/><circle cx="18.5" cy="17" r="2.5"/><path d="M8 17h8M3 13h9V7H7l-4 6zM12 13l3-5h4l2 9"/>',
+        'habal' => '<circle cx="5.5" cy="17" r="3"/><circle cx="18.5" cy="17" r="3"/><path d="M5.5 17l4-7h5l4 7M12 10l-1.5-4H8"/>',
+        'jeepney' => '<path d="M3 15V9l2-3h12l4 4v5z"/><path d="M3 11h18M8 6v5M13 6v5"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/>',
+        'van' => '<path d="M2 16V8a2 2 0 0 1 2-2h11l5 5v5z"/><path d="M2 11h18"/><circle cx="6.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/>',
+        'bus' => '<rect x="4" y="3" width="16" height="14" rx="2"/><path d="M4 10h16M8 20v-3M16 20v-3"/>',
+        'taxi' => '<path d="M5 16l1.5-5h11L19 16"/><rect x="3" y="16" width="18" height="4" rx="1"/><path d="M10 8h4l.5 3h-5z"/>',
+        'train' => '<rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M9 21l1.5-4M15 21l-1.5-4"/>',
+        'ferry' => '<path d="M3 17l2 3h14l2-3z"/><path d="M6 17V11h12v6M9 11V7h6v4"/>',
+        'bangka' => '<path d="M2 15c4 3 16 3 20 0M5 15V9h14v6M12 9V4"/>',
+        'flight' => '<path d="M10 14l-7-2 1-2 8 .5L16 5a1.5 1.5 0 0 1 3 3l-5.5 4 .5 8-2 1-2-7z"/>',
+        'car' => '<path d="M5 16l1.5-5h11L19 16"/><rect x="3" y="16" width="18" height="4" rx="1"/>',
+        'moto' => '<circle cx="5.5" cy="17" r="3"/><circle cx="18.5" cy="17" r="3"/><path d="M5.5 17l4-7h5l4 7"/>',
+        'other' => '<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>',
+    ];
+
     /** The mode travel times are worked out for (set per trip or per request). */
     private static string $mode = 'car';
 
@@ -162,6 +187,80 @@ class TravelGeo
         $pre = mb_strtolower($prov) . '|';
         foreach ($all as $k => $list) if (str_starts_with(mb_strtolower($k), $pre)) $out[substr($k, strlen($pre))] = $list;
         return $out;
+    }
+
+    // ------------------------------------------------------------------ getting there
+
+    /** Towns that are not where their key says (data slips): never offered as a starting point. */
+    private const NOT_ORIGINS = ['Metro Manila|isabela', 'Metro Manila|cotabato'];
+
+    /**
+     * Every town a traveler can set off from, for the trip builder's first step:
+     * [["Province|town key", "Town name", "Province", lat, lng, island], ...], cities first within a province.
+     */
+    public function origins(): array
+    {
+        $out = [];
+        foreach ($this->data()['towns'] ?? [] as $key => $t) {
+            if (in_array($key, self::NOT_ORIGINS, true) || empty($t['ll'])) continue;
+            $prov = substr($key, 0, strpos($key, '|'));
+            $out[] = [$key, self::named($t)['n'], $prov, $t['ll'][0], $t['ll'][1], $t['i'] ?? 'luzon', !empty($t['c']) ? 1 : 0];
+        }
+        usort($out, fn ($a, $b) => [$a[2], -$a[6], $a[1]] <=> [$b[2], -$b[6], $b[1]]);
+        return $out;
+    }
+
+    /** A starting point by its "Province|town key", with the planner's point fields. */
+    public function origin(?string $key): ?array
+    {
+        if (!$key || in_array($key, self::NOT_ORIGINS, true) || !str_contains($key, '|')) return null;
+        $t = $this->data()['towns'][$key] ?? null;
+        if (!$t || empty($t['ll'])) return null;
+        $prov = substr($key, 0, strpos($key, '|'));
+        return ['k' => $key, 'n' => self::named($t)['n'], 'p' => $prov, 'll' => $t['ll'], 'i' => $t['i'] ?? 'luzon'];
+    }
+
+    private static ?array $hubs = null;
+
+    /** Airports, ports and terminals (database/data/trip_hubs.json, built by tools/destination-research/osm_hubs.php). */
+    public function hubData(): array
+    {
+        if (self::$hubs === null) {
+            $f = base_path('database/data/trip_hubs.json');
+            self::$hubs = is_file($f) ? (json_decode((string) file_get_contents($f), true) ?: []) : [];
+        }
+        return self::$hubs;
+    }
+
+    /**
+     * Where to catch a ride in and around a province, for the builder's commute steps:
+     * terminals by town key, ports within reach (with their island), every airport with scheduled flights.
+     */
+    public function hubsFor(string $prov): array
+    {
+        $h = $this->hubData();
+        $towns = $this->data()['towns'] ?? [];
+        $centre = $this->province($prov)['ll'] ?? null;
+        $terms = [];
+        foreach ($h['terminals'] ?? [] as $tk => $list) {
+            if (str_starts_with($tk, $prov . '|')) $terms[substr($tk, strlen($prov) + 1)] = $list;
+        }
+        $ports = [];
+        foreach ($h['ports'] ?? [] as $tk => $list) {
+            $t = $towns[$tk] ?? null;
+            if (!$t) continue;
+            $mine = str_starts_with($tk, $prov . '|');
+            foreach ($list as $p) {
+                if (!$mine && (!$centre || self::km($centre, [$p[1], $p[2]]) > 250)) continue;
+                $ports[] = [$p[0], $p[1], $p[2], $t['i'] ?? 'luzon', self::named($t)['n']];
+            }
+        }
+        $airports = [];
+        foreach ($h['airports'] ?? [] as $a) {
+            $t = $towns[$a[4]] ?? null;
+            $airports[] = [$a[0], $a[1], $a[2], $a[3], $t['i'] ?? 'luzon'];
+        }
+        return ['terms' => $terms, 'ports' => $ports, 'airports' => $airports];
     }
 
     /** @return array<int, array{n: string, town: string, d: string, w: string}> */

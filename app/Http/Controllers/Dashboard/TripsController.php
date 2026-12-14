@@ -192,14 +192,29 @@ class TripsController extends Controller
                 }
             }
         }
-        return response()->json($rec->recommend($d['prov'], $d['base'] ?? null, $d['days'], $d['pace'] ?? 'balanced', $d['interests'] ?? [], $d['month'] ?? null, $exclude));
+        return response()->json($rec->recommend($d['prov'], $d['base'] ?? null, $d['days'], $d['pace'] ?? 'balanced', $d['interests'] ?? [], $d['month'] ?? null, $exclude, $d['budget']));
+    }
+
+    /** Every town a traveler can set off from, and the airports, for the builder's first step. */
+    public function places(TravelGeo $geo)
+    {
+        return response()->json(['towns' => $geo->origins(), 'airports' => $geo->hubsFor('')['airports']])
+            ->header('Cache-Control', 'private, max-age=86400');
+    }
+
+    /** Terminals and ports in and around a province (the traveler's home province, for the trip there). */
+    public function hubs(Request $request, TravelGeo $geo)
+    {
+        $prov = (string) $request->validate(['prov' => 'required|string|max:80'])['prov'];
+        abort_unless(in_array($prov, $geo->provinces(), true), 404);
+        return response()->json($geo->hubsFor($prov))->header('Cache-Control', 'private, max-age=86400');
     }
 
     public function fit(Request $request, TripRecommender $rec, TravelGeo $geo)
     {
         $d = $this->planInput($request, $geo) + $request->validate(['keys' => 'array|max:120', 'keys.*' => 'string|max:20',
             'visits' => 'nullable|array|max:200', 'visits.*' => 'integer|min:10|max:720']);
-        return response()->json($rec->fit($d['prov'], $d['base'] ?? null, $d['days'], $d['pace'] ?? 'balanced', $d['keys'] ?? [], $d['visits'] ?? []));
+        return response()->json($rec->fit($d['prov'], $d['base'] ?? null, $d['days'], $d['pace'] ?? 'balanced', $d['keys'] ?? [], $d['visits'] ?? [], $d['budget']));
     }
 
     /** Road shapes for the preview's animated map (runs of [lat, lng] points, one line per leg). */
@@ -224,6 +239,20 @@ class TripsController extends Controller
             'stays' => 'nullable|array|max:30', 'stays.*.name' => 'required_with:stays|string|max:160', 'stays.*.town' => 'required_with:stays|string|max:120',
             'stays.*.kind' => 'nullable|string|max:20',
             'title' => 'nullable|string|max:160', 'start_date' => 'nullable|date', 'travelers' => 'nullable|string|max:60',
+            // where the traveler sets off from, the trip there and home (and whether each counts in the first or
+            // last day), the commute steps picked per leg (keyed by the stop the leg arrives at) and the long days
+            // the traveler chose to keep
+            'origin' => 'nullable|string|max:160',
+            'arrive' => 'nullable|array', 'home' => 'nullable|array', 'arrive.count' => 'boolean', 'home.count' => 'boolean',
+            'arrive.label' => 'nullable|string|max:120', 'home.label' => 'nullable|string|max:120',
+            'arrive.steps' => 'array|max:10', 'home.steps' => 'array|max:10',
+            'arrive.steps.*.m' => 'required|in:' . implode(',', array_keys(TravelGeo::STEP_MODES)), 'home.steps.*.m' => 'required|in:' . implode(',', array_keys(TravelGeo::STEP_MODES)),
+            'arrive.steps.*.t' => 'nullable|string|max:160', 'home.steps.*.t' => 'nullable|string|max:160',
+            'arrive.steps.*.min' => 'required|integer|min:0|max:2880', 'home.steps.*.min' => 'required|integer|min:0|max:2880',
+            'commute' => 'nullable|array|max:150', 'commute.*.from' => 'required|string|max:20', 'commute.*.steps' => 'required|array|max:10',
+            'commute.*.steps.*.m' => 'required|in:' . implode(',', array_keys(TravelGeo::STEP_MODES)),
+            'commute.*.steps.*.t' => 'nullable|string|max:160', 'commute.*.steps.*.min' => 'required|integer|min:0|max:1440',
+            'long' => 'nullable|array|max:30', 'long.*' => 'integer|min:0|max:29',
         ]);
         $base = !empty($d['base']) ? $geo->town($d['prov'], $d['base']) : null;
 
@@ -241,7 +270,8 @@ class TripsController extends Controller
                 'start_date' => $d['start_date'] ?? null, 'days' => $d['days'], 'travelers' => $d['travelers'] ?? null,
                 'pace' => $d['pace'] ?? 'balanced', 'transport' => $d['transport'] ?? 'car', 'interests' => $d['interests'] ?? [],
             ]);
-            $rec->applyRoute($trip, $d['prov'], $route, $d['foods'] ?? [], $d['visits'] ?? [], $d['stays'] ?? []);
+            $ids = $rec->applyRoute($trip, $d['prov'], $route, $d['foods'] ?? [], $d['visits'] ?? [], $d['stays'] ?? []);
+            $trip->refresh()->update(['plan_json' => array_merge((array) ($trip->plan_json ?? []), $this->tripExtras($d, $route, $ids, $geo, $base))]);
             RgAuditLog::record('trip_created', ['target_type' => 'trip', 'target_id' => $trip->id]);
             session()->flash('flash', 'Your trip is ready, day by day as you planned it. Drag anything to fine-tune it.');
             return response()->json(['ok' => true, 'redirect' => route('dashboard.trips.show', $trip)]);
@@ -267,6 +297,41 @@ class TripsController extends Controller
         return response()->json(['ok' => true, 'redirect' => route('dashboard.trips.show', $trip)]);
     }
 
+    /**
+     * What the builder adds to plan_json: the starting point, the trip there and home, the day's hours, the
+     * commute steps per leg (keyed by the item the leg arrives at, "from" the item before it or "start") and
+     * the long days kept on purpose.
+     */
+    private function tripExtras(array $d, array $route, array $ids, TravelGeo $geo, ?array $base): array
+    {
+        $steps = fn (array $list) => array_values(array_map(fn ($s) => [
+            'm' => (string) $s['m'], 't' => \Illuminate\Support\Str::limit(trim((string) ($s['t'] ?? '')) ?: TravelGeo::STEP_MODES[$s['m']], 160, ''), 'min' => (int) $s['min'],
+        ], array_slice($list, 0, 10)));
+        $origin = $geo->origin($d['origin'] ?? null);
+        $out = ['hours' => !empty($d['hours']) ? (int) $d['hours'] : null, 'origin' => null, 'arrive' => null, 'home' => null, 'commute' => [], 'long' => []];
+        if ($origin) {
+            $out['origin'] = ['n' => $origin['n'], 'p' => $origin['p'], 'k' => $origin['k']];
+            foreach (['arrive', 'home'] as $w) {
+                if (empty($d[$w]['steps'])) continue;
+                $list = $steps($d[$w]['steps']);
+                $out[$w] = ['count' => (bool) ($d[$w]['count'] ?? true), 'label' => \Illuminate\Support\Str::limit((string) ($d[$w]['label'] ?? ''), 120, ''),
+                    'min' => array_sum(array_column($list, 'min')), 'steps' => $list, 'from' => $w === 'arrive' ? $origin['n'] : null, 'to' => $w === 'arrive' ? ($base['n'] ?? null) : $origin['n']];
+            }
+        }
+        foreach ($route as $day) {
+            $stops = array_values($day['stops'] ?? []);
+            foreach ($stops as $p => $key) {
+                $c = $d['commute'][$key] ?? null;
+                if (!$c || !isset($ids[$key])) continue;
+                if ($p > 0 && ($c['from'] !== $stops[$p - 1] || !isset($ids[$stops[$p - 1]]))) continue;
+                $list = $steps($c['steps']);
+                $out['commute'][$ids[$key]] = ['from' => $p === 0 ? 'start' : $ids[$stops[$p - 1]], 'min' => array_sum(array_column($list, 'min')), 'steps' => $list];
+            }
+        }
+        foreach ($d['long'] ?? [] as $i) if ((int) $i < count($route)) $out['long'][] = (int) $i + 1;
+        return $out;
+    }
+
     private function planInput(Request $request, TravelGeo $geo): array
     {
         $d = $request->validate([
@@ -275,8 +340,11 @@ class TripsController extends Controller
             'interests' => 'nullable|array', 'interests.*' => 'in:' . implode(',', array_keys(RgTrip::INTERESTS)),
             'month' => 'nullable|integer|min:1|max:12',
             'transport' => 'nullable|in:' . implode(',', array_keys(TravelGeo::MODES)),
+            // the most hours a day should hold (the builder warns past it)
+            'hours' => 'nullable|integer|min:4|max:16',
         ]);
         abort_unless(in_array($d['prov'], $geo->provinces(), true), 404);
+        $d['budget'] = !empty($d['hours']) ? (int) $d['hours'] * 60 : null;
         // travel times follow how the traveler gets around
         TravelGeo::setMode($d['transport'] ?? 'car');
         $d['days'] = (int) $d['days'];

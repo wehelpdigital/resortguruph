@@ -28,7 +28,7 @@
         // Robots: a view may set @section('robots'); sign in, member, admin and preview pages are never indexed.
         $headRobots = trim($__env->yieldContent('robots'));
         if ($headRobots === '') {
-            $headRobots = request()->is(...\App\Support\Phase::PRIVATE_PATHS) || (!\App\Support\Phase::accountsOpen() && request()->is(...\App\Support\Phase::ACCOUNT_PAGES))
+            $headRobots = request()->is(...\App\Support\Phase::hiddenPaths())
                 ? 'noindex, nofollow'
                 : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
         }

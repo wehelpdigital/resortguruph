@@ -191,8 +191,8 @@
 
             <a href="{{ route('blog.index') }}" class="rg-nav {{ $act['blog'] ? 'is-active' : '' }}">Blog</a>
 
-            {{-- For business (hidden in launch phase 1, see App\Support\Phase) --}}
-            @accounts
+            {{-- For business (only while self-serve listings are open, see App\Support\Phase) --}}
+            @listings
             <div class="rg-mm rg-mm--small" data-mm>
                 <button type="button" class="rg-nav {{ $act['biz'] ? 'is-active' : '' }}" data-mm-trigger aria-expanded="false" aria-haspopup="true">For Business {!! $svg($ico['chev'], 'rg-nav__chev') !!}</button>
                 <div class="rg-mm__panel" data-mm-panel>
@@ -208,7 +208,7 @@
                     @endforeach
                 </div>
             </div>
-            @endaccounts
+            @endlistings
         </nav>
 
         <div class="ml-auto flex items-center gap-1 sm:gap-2 shrink-0">
@@ -288,7 +288,7 @@
             <div class="mt-6 grid grid-cols-2 gap-2 text-sm font-semibold text-slate-700">
                 <a href="{{ route('blog.index') }}" class="px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100">Blog</a>
                 <a href="{{ route('travel.index') }}" class="px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100">Travel Essentials</a>
-                @accounts<a href="{{ route('partner-directory') }}" class="px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100">Partner Directory</a>@endaccounts
+                @listings<a href="{{ route('partner-directory') }}" class="px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100">Partner Directory</a>@endlistings
                 <a href="{{ route('about') }}" class="px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100">About</a>
                 <a href="{{ route('contact') }}" class="px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100">Contact</a>
             </div>
@@ -297,7 +297,11 @@
         <div class="border-t border-slate-100 p-4 space-y-2.5 shrink-0" style="padding-bottom:max(1rem, env(safe-area-inset-bottom))">
             <a href="{{ route('create-your-adventure') }}" class="rg-btn rg-btn--coral rg-btn--lg w-full">Plan your trip for free{!! $arrow !!}</a>
             <div class="grid grid-cols-2 gap-2.5">
-                <a href="{{ route('become-a-partner') }}" class="rg-btn rg-btn--outline w-full">{!! $svg($ico['star']) !!}Partner</a>
+                @listings
+                    <a href="{{ route('become-a-partner') }}" class="rg-btn rg-btn--outline w-full">{!! $svg($ico['star']) !!}Partner</a>
+                @else
+                    <a href="{{ route('business.inquiry') }}" class="rg-btn rg-btn--outline w-full">{!! $svg($ico['star']) !!}List a business</a>
+                @endlistings
                 @auth
                     <a href="{{ route('dashboard.index') }}" class="rg-btn rg-btn--ocean w-full">Dashboard</a>
                 @else

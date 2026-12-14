@@ -1,7 +1,7 @@
 @extends('layouts.public')
 
 @section('title', 'Create Your Adventure for Free · Plan Your Philippine Trip')
-@section('meta_description', 'Plan your whole Philippine trip in one place, for free. Where to go, where to eat, what to do, what to buy, and the cultures to meet, with real picks from travelers who have been there.')
+@section('meta_description', 'Plan your Philippine trip for free: start from home, see the rides there step by step, and fill each day with checked places and local food stops.')
 @section('canonical', url('/create-your-adventure'))
 
 @section('content')
@@ -29,8 +29,8 @@
         'teal'    => ['chip' => 'bg-teal-50 text-teal-700 group-hover:bg-teal-600 group-hover:text-white', 'ring' => 'hover:border-teal-300', 'arrow' => 'text-teal-600'],
     ];
     $steps = [
-        ['n' => '1', 'c' => 'bg-emerald-600', 't' => 'Tell us the basics', 'd' => 'Pick a province, how many days, your pace and what you love. Or tap Save on any town guide as you browse.'],
-        ['n' => '2', 'c' => 'bg-amber-500', 't' => 'Get days that work', 'd' => 'We suggest places that fit, count the travel time between them, and tell you when a night near a far stop saves the long drive back. Drag anything to change it.'],
+        ['n' => '1', 'c' => 'bg-emerald-600', 't' => 'Tell us the basics', 'd' => 'Where you set off from, the province, how many days, how many hours a day and what you love. Or tap Save on any town guide as you browse.'],
+        ['n' => '2', 'c' => 'bg-amber-500', 't' => 'Get days that work', 'd' => 'We suggest places that fit, count the travel between them (by commute, the rides step by step), offer local food nearby, and warn you when a day runs long. Drag anything to change it.'],
         ['n' => '3', 'c' => 'bg-rose-600', 't' => 'Share and go', 'd' => 'Share a read-only link with your group, print it, and open each stop in Google Maps on the day.'],
     ];
 @endphp
@@ -49,7 +49,7 @@
                     <span class="font-brand" style="color:#c0392b;font-weight:400;font-size:1.5em;line-height:1;display:inline-block;margin-top:.12em">for Free</span>
                 </h1>
                 <p class="text-lg text-slate-600 leading-relaxed max-w-xl mb-7">
-                    Plan your whole Philippine trip in one place. Where to go, where to eat, what to do, what to buy, and the cultures to meet, all with real picks from travelers who have been there.
+                    Plan your whole Philippine trip in one place. Start from where you set off, see the rides there step by step, and fill each day with checked places, festivals and local food, within the hours you want to be out.
                 </p>
                 <div class="flex flex-wrap gap-3">
                     <a href="{{ route('dashboard.trips.create') }}" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-red-500 text-white font-bold text-base hover:bg-red-600 shadow-lg shadow-red-500/20 transition">
@@ -63,7 +63,7 @@
                 <div class="flex flex-wrap items-center gap-x-5 gap-y-2 mt-6 text-sm text-slate-500 font-medium">
                     <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Always free</span>
                     <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Free account, no paywall</span>
-                    <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Picked by real travelers</span>
+                    <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Checked photos and places</span>
                 </div>
             </div>
             <div class="relative">
@@ -143,12 +143,12 @@
                      class="relative w-full rounded-3xl shadow-xl ring-1 ring-black/5 object-cover">
             </div>
             <div>
-                <div class="text-[11px] uppercase tracking-[0.2em] font-bold text-rose-700 mb-3">You Are in Good Company</div>
+                <div class="text-[11px] uppercase tracking-[0.2em] font-bold text-rose-700 mb-3">How We Choose</div>
                 <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 leading-tight mb-4">
-                    Real trips, <span class="font-brand" style="color:#c0392b;font-weight:400;font-size:1.3em">real picks</span>
+                    Checked places, <span class="font-brand" style="color:#c0392b;font-weight:400;font-size:1.3em">honest times</span>
                 </h2>
                 <p class="text-lg text-slate-600 leading-relaxed mb-6">
-                    Every spot, dish, and stay here is chosen by people who actually went. No photo-only places, no filler. Just what is worth your time, from the north coast to the southern islands.
+                    Every place in the planner has a checked photo and a spot on the map, so the travel between stops comes from where things really are. Ride times are estimates, we say so, and you can change every step.
                 </p>
                 <div class="grid grid-cols-3 gap-4">
                     @foreach([['n' => '17', 'l' => 'Regions'], ['n' => '1,000+', 'l' => 'Guides'], ['n' => 'Free', 'l' => 'Always']] as $stat)
@@ -170,15 +170,15 @@
             Your next trip starts here
         </h2>
         <p class="text-lg text-white/90 max-w-2xl mx-auto mb-8">
-            Pick a region, build your days, and go. It is all free, and it is all in one place.
+            Pick where you start, build your days, and go. It is all free, and it is all in one place.
         </p>
         <div class="flex flex-wrap justify-center gap-3">
-            <a href="{{ route('destinations.index') }}" class="inline-flex items-center gap-2 px-7 py-4 rounded-full bg-white text-rose-700 font-bold text-base hover:bg-rose-50 shadow-xl transition">
+            <a href="{{ route('dashboard.trips.create') }}" class="inline-flex items-center gap-2 px-7 py-4 rounded-full bg-white text-rose-700 font-bold text-base hover:bg-rose-50 shadow-xl transition">
                 Start Your Adventure
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
             </a>
-            <a href="{{ route('become-a-partner') }}" class="inline-flex items-center gap-2 px-7 py-4 rounded-full bg-white/10 text-white font-bold text-base ring-1 ring-white/40 hover:bg-white/20 transition">
-                Own a tourism business? Partner with us
+            <a href="{{ \App\Support\Phase::listUrl() }}" class="inline-flex items-center gap-2 px-7 py-4 rounded-full bg-white/10 text-white font-bold text-base ring-1 ring-white/40 hover:bg-white/20 transition">
+                Own a tourism business? Tell us about it
             </a>
         </div>
     </div>

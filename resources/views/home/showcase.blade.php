@@ -324,12 +324,12 @@
                 <p class="mt-2 text-slate-600 leading-relaxed">Get in front of travelers who are already reading about your area. Listing is free, and verified partners earn our recommended badge.</p>
             </div>
             <div class="flex flex-wrap gap-3 shrink-0">
-                @accounts
+                @listings
                     <a href="{{ route('become-a-partner') }}" class="rg-btn rg-btn--ocean rg-btn--lg">List your business free{!! $arrow !!}</a>
                     <a href="{{ route('partner-directory') }}" class="rg-btn rg-btn--outline rg-btn--lg">See partners</a>
                 @else
                     <a href="{{ route('business.inquiry') }}" class="rg-btn rg-btn--ocean rg-btn--lg">List your business free{!! $arrow !!}</a>
-                @endaccounts
+                @endlistings
             </div>
         </div>
     </div>

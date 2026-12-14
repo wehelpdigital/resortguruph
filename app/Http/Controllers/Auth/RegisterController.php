@@ -25,7 +25,8 @@ class RegisterController extends Controller
             'account_type' => 'nullable|in:business,traveler',
         ]);
         $data['status'] = 'active';
-        $data['account_type'] = $data['account_type'] ?? 'business';
+        // business accounts only while self-serve listings are open
+        $data['account_type'] = \App\Support\Phase::listingsOpen() ? ($data['account_type'] ?? 'business') : 'traveler';
         $owner = RgOwner::create($data);
         Auth::login($owner);
         RgAuditLog::record('owner_registered', ['target_type' => 'owner', 'target_id' => $owner->id]);

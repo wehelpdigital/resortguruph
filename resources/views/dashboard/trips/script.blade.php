@@ -127,13 +127,27 @@
     var CAR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16l1.5-5h11L19 16"/><rect x="3" y="16" width="18" height="4" rx="1"/></svg>';
     var BOAT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l2 3h14l2-3z"/><path d="M12 3v11M12 4l6 9h-6"/></svg>';
     function point(li) { var ll = (li.dataset.ll || '').split(',').map(Number); return ll.length === 2 && !isNaN(ll[0]) ? { ll: ll, i: li.dataset.isl || 'luzon', n: li.dataset.town || '' } : null; }
+    // the rides picked in the builder for a leg (when commuting): shown while the stop still follows the same place
+    var ICONS = G.icons || {};
+    var RIDE = { walk: 'Walk', tricycle: 'Tricycle', habal: 'Habal-habal', jeepney: 'Jeepney', van: 'Van', bus: 'Bus', taxi: 'Taxi or Grab', train: 'Train', ferry: 'Ferry', bangka: 'Bangka', flight: 'Flight', car: 'Drive', moto: 'Motorbike', other: 'Other' };
+    function svgOf(m) { return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + (ICONS[m] || ICONS.other || '') + '</svg>'; }
+    function cmSlot(slot, c, from, open) {
+        slot.className = 'tp-leg is-cm';
+        slot.innerHTML = '<details class="tp-cm"' + (open ? ' open' : '') + '><summary>' + c.steps.map(function (s) { return svgOf(s.m); }).join('<i aria-hidden="true">›</i>')
+            + '<span>' + c.steps.length + (c.steps.length === 1 ? ' step, ' : ' steps, ') + label(+c.min || 0) + (from ? ' from ' + escH(from) : '') + '</span><b>Steps</b></summary>'
+            + '<ol class="tp-cm__steps">' + c.steps.map(function (s) { return '<li>' + svgOf(s.m) + '<span>' + escH(s.t || RIDE[s.m] || 'Ride') + '</span><em>' + label(+s.min || 0).replace('about ', '') + '</em></li>'; }).join('') + '</ol></details>';
+    }
     function times() {
         if (!G || !G.budget) return;
+        var cm = G.commute || {}, hours = G.hours || Math.round(G.budget / 60), kept = G.long || [];
         document.querySelectorAll('[data-day-card]').forEach(function (card) {
-            var d = +card.dataset.dayCard, start = (G.starts && G.starts[d]) || G.base, cur = start, used = 0, stops = 0;
+            var d = +card.dataset.dayCard, start = (G.starts && G.starts[d]) || G.base, cur = start, used = 0, stops = 0, prevId = null;
+            // the trip there counts in Day 1, the trip home in the last day (when the traveler said so)
+            var arriveOn = d === 1 && G.arrive && G.arrive.count, homeOn = d === (G.days || 0) && G.home && G.home.count;
+            if (arriveOn) used += +G.arrive.min || 0;
             card.querySelectorAll('[data-item]').forEach(function (li) {
                 var slot = li.querySelector('[data-leg]'); if (!slot) return;
-                var pt = point(li), kind = li.dataset.kind;
+                var pt = point(li), kind = li.dataset.kind, wasOpen = !!slot.querySelector('details[open]');
                 slot.hidden = true; slot.className = 'tp-leg';
                 if (!pt || kind === 'note' || kind === 'stay') return;
                 if (d === 0) {
@@ -145,22 +159,29 @@
                     slot.innerHTML = here ? 'Try it while you are in ' + pt.n : 'A ' + pt.n + ' specialty: look for it at markets and pasalubong shops';
                     slot.hidden = false; return;
                 }
-                var l = leg(cur, pt);
-                slot.innerHTML = (l[1] === 'boat' || l[1] === 'flight' ? BOAT : CAR) + (l[0] <= 10 ? 'Short walk or ride' : label(l[0]) + (l[1] === 'boat' ? ' by boat' : '')) + (cur === start && start ? ' from ' + start.n : '');
-                if (l[1] === 'boat' || l[1] === 'flight') slot.classList.add('is-boat'); else if (l[0] > 120) slot.classList.add('is-far');
+                var l = leg(cur, pt), c = cm[li.dataset.item];
+                if (c && c.steps && c.steps.length && (c.from === 'start' ? stops === 0 : String(c.from) === String(prevId))) {
+                    cmSlot(slot, c, cur === start && start ? start.n : null, wasOpen);
+                    l = [+c.min || 0, 'cm'];
+                } else {
+                    slot.innerHTML = (l[1] === 'boat' || l[1] === 'flight' ? BOAT : CAR) + (l[0] <= 10 ? 'Short walk or ride' : label(l[0]) + (l[1] === 'boat' ? ' by boat' : '')) + (cur === start && start ? ' from ' + start.n : '');
+                    if (l[1] === 'boat' || l[1] === 'flight') slot.classList.add('is-boat'); else if (l[0] > 120) slot.classList.add('is-far');
+                }
                 slot.hidden = false;
-                used += l[0] + (+li.dataset.visit || 0); cur = pt; stops++;
+                used += l[0] + (+li.dataset.visit || 0); cur = pt; stops++; prevId = li.dataset.item;
             });
             var meter = card.querySelector('[data-meter]'); if (!meter) return;
-            if (!stops || d === 0) { meter.hidden = true; return; }
-            var back = leg(cur, start)[0], total = used + (back > 150 ? 0 : back), pct = Math.min(100, Math.round(total / G.budget * 100));
+            if (d === 0 || (!stops && !arriveOn && !homeOn)) { meter.hidden = true; return; }
+            var back = homeOn || !stops ? 0 : leg(cur, start)[0], extra = homeOn ? (+G.home.min || 0) : (back > 150 ? 0 : back), total = used + extra;
+            var over = total > G.budget * 1.08, keep = kept.indexOf(d) !== -1, pct = Math.min(100, Math.round(total / G.budget * 100));
             meter.hidden = false;
-            meter.classList.toggle('is-long', total > G.budget * .9 && total <= G.budget * 1.08);
-            meter.classList.toggle('is-over', total > G.budget * 1.08);
+            meter.classList.toggle('is-long', !over && total > G.budget * .9);
+            meter.classList.toggle('is-over', over && !keep);
+            meter.classList.toggle('is-kept', over && keep);
             meter.querySelector('[data-meter-fill]').style.width = pct + '%';
-            meter.querySelector('[data-meter-text]').textContent = total > G.budget * 1.08
-                ? 'Long day: ' + label(total).replace('about ', 'about ') + ' with travel. Move a stop to another day.'
-                : label(total).replace('about ', 'About ') + ' with travel' + (back > 150 ? ', then stay nearby' : '');
+            meter.querySelector('[data-meter-text]').textContent = over
+                ? (keep ? 'A long day you chose to keep: ' + label(total) + ' with travel.' : 'A long day: ' + label(total) + ' with travel, past your ' + hours + ' hours. Fine if the place is worth it, or move a stop to another day.')
+                : label(total).replace('about ', 'About ') + ' with travel' + (homeOn ? ', the trip home included' : (arriveOn ? ', the trip there included' : (back > 150 ? ', then stay nearby' : '')));
         });
     }
     times();

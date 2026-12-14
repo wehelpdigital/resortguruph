@@ -44,7 +44,7 @@ class TripRecommender
     /** Provinces with enough photographed places to plan a trip around, biggest first. */
     public function destinations(): array
     {
-        return Cache::remember('trip_destinations_v1', 600, function () {
+        return Cache::remember('trip_destinations_v2', 600, function () {
             $count = []; $towns = []; $photo = [];
             $rows = DB::table('rg_tourist_spots as s')->join('rg_media as m', 'm.id', '=', 's.media_id')->where('s.status', 'published')
                 ->orderByRaw('s.featured_order is null')->orderBy('s.featured_order')->orderBy('s.id')->get(['s.slug', 'm.path']);
@@ -67,6 +67,8 @@ class TripRecommender
                     'cover' => $cover !== '' && GuideHtml::usable($cover) ? $cover : $photo[$p],
                     'region' => self::REGIONS[$this->geo->province($p)['cl'] ?? 'mindanao'] ?? 'Mindanao',
                     'guide' => $page ? '/' . $page->slug : null,
+                    // the province's position, for the rough time from where the traveler sets off
+                    'll' => $this->geo->province($p)['ll'] ?? null, 'i' => $this->geo->province($p)['i'] ?? 'luzon',
                 ];
             }
             usort($out, fn ($a, $b) => $b['n'] <=> $a['n']);
@@ -313,10 +315,11 @@ class TripRecommender
      * @param  string[]  $interests
      * @param  string[]  $exclude  candidate keys already on the trip
      */
-    public function recommend(string $prov, ?string $baseKey, int $days, string $pace, array $interests, ?int $month, array $exclude = []): array
+    public function recommend(string $prov, ?string $baseKey, int $days, string $pace, array $interests, ?int $month, array $exclude = [], ?int $budget = null): array
     {
         $days = max(1, min(30, $days));
         $pace = isset(self::DAY_BUDGET[$pace]) ? $pace : 'balanced';
+        $budget = self::budget($pace, $budget);
         $cands = array_values(array_filter($this->candidates($prov), fn ($c) => !in_array($c['key'], $exclude, true)));
         $bases = $this->bases($prov, $cands);
         $base = null;
@@ -363,7 +366,7 @@ class TripRecommender
                     // across the water only when it is what you came for and the trip is long enough for the crossing
                     if (in_array($c['mode'] ?? '', ['boat', 'flight'], true) && (!$c['match'] || $days < 4)) continue;
                     $try = array_merge($picked, [$c]);
-                    if ($this->planDays($try, $base, $days, $pace)['overflow']) continue;
+                    if ($this->planDays($try, $base, $days, $pace, $budget)['overflow']) continue;
                     $picked = $try;
                     $types[$c['type']] = ($types[$c['type']] ?? 0) + 1;
                     $progress = true;
@@ -379,35 +382,48 @@ class TripRecommender
         $foods = array_values(array_filter($cands, fn ($c) => $c['kind'] === 'food' && !isset($eaten[$c['title'] . '|' . $c['town']]) && (isset($onPlan[$c['town']]) || ($c['from'] ?? 999) <= 60)));
         foreach (array_slice($foods, 0, in_array('food', $interests, true) ? min(5, $days + 2) : min(2, $days)) as $f) $pickKeys[] = $f['key'];
 
-        $fit = $this->planDays($this->timed($cands, $pickKeys), $base, $days, $pace);
+        $fit = $this->planDays($this->timed($cands, $pickKeys), $base, $days, $pace, $budget);
         return [
             'province' => $prov, 'base' => $base ? ['k' => $base['k'], 'n' => $base['n']] : null,
             'bases' => array_map(fn ($b) => ['k' => $b['k'], 'n' => $b['n'], 'count' => $b['count'], 'll' => $b['ll'], 'i' => $b['i']], $bases),
-            'budget' => self::DAY_BUDGET[$pace], 'max_return' => self::MAX_RETURN,
+            'budget' => $budget, 'max_return' => self::MAX_RETURN,
             'k' => TravelGeo::profile(),
+            // where to catch a bus, van, boat or flight, for the commute steps
+            'hubs' => $this->geo->hubsFor($prov),
             // real places to stay per town, from OpenStreetMap (name, kind, lat, lng, barangay)
             'stays' => array_map(fn ($l) => array_slice($l, 0, 6), $this->geo->stays($prov)),
             'items' => array_map(fn ($c) => $this->card($c), $cands),
             'picks' => $pickKeys,
-            'fit' => $this->fitSummary($fit, $days, $pace),
+            'fit' => $this->fitSummary($fit, $days, $pace, $budget),
         ];
     }
 
+    /** Minutes of sightseeing plus travel a day holds: the traveler's own hours, else the pace's usual day. */
+    public static function budget(string $pace, ?int $budget = null): int
+    {
+        return $budget ? max(180, min(960, $budget)) : (self::DAY_BUDGET[$pace] ?? 540);
+    }
+
     /** Plan check for a chosen set of candidate keys (the builder calls this as the traveler picks). */
-    public function fit(string $prov, ?string $baseKey, int $days, string $pace, array $keys, array $visits = []): array
+    public function fit(string $prov, ?string $baseKey, int $days, string $pace, array $keys, array $visits = [], ?int $budget = null): array
     {
         $pace = isset(self::DAY_BUDGET[$pace]) ? $pace : 'balanced';
+        $budget = self::budget($pace, $budget);
         $cands = $this->candidates($prov);
         $base = $this->baseFor($prov, $baseKey, $cands);
         // the traveler's own time at a stop counts instead of the usual time
-        $stops = array_map(fn ($c) => isset($visits[$c['key']]) ? ['visit' => max(10, min(720, (int) $visits[$c['key']]))] + $c : $c, $this->timed($cands, $keys));
-        return $this->fitSummary($this->planDays($stops, $base, max(1, min(30, $days)), $pace), $days, $pace);
+        $stops = array_map(fn ($c) => isset($visits[$c['key']]) ? ['visit' => max(10, min(720, (int) $visits[$c['key']]))] + $c : $c, $this->timed($cands, $keys, true));
+        return $this->fitSummary($this->planDays($stops, $base, max(1, min(30, $days)), $pace, $budget), $days, $pace, $budget);
     }
 
-    /** The chosen candidates that take time on the road and on site (not food, not stays). */
-    private function timed(array $cands, array $keys): array
+    /**
+     * The chosen candidates that take time on the road and on site (not stays). A dish is eaten along the
+     * way, unless the traveler put it on the route as a side trip ($sideTrips): then it is a timed stop.
+     */
+    private function timed(array $cands, array $keys, bool $sideTrips = false): array
     {
-        return array_values(array_filter($cands, fn ($c) => in_array($c['key'], $keys, true) && !in_array($c['kind'], ['stay', 'food'], true)));
+        $skip = $sideTrips ? ['stay'] : ['stay', 'food'];
+        return array_values(array_filter($cands, fn ($c) => in_array($c['key'], $keys, true) && !in_array($c['kind'], $skip, true)));
     }
 
     public function baseFor(string $prov, ?string $baseKey, array $cands): ?array
@@ -434,10 +450,10 @@ class TripRecommender
         ];
     }
 
-    private function fitSummary(array $fit, int $days, string $pace): array
+    private function fitSummary(array $fit, int $days, string $pace, ?int $budget = null): array
     {
         return [
-            'need' => $fit['need'], 'days' => $days, 'budget' => self::DAY_BUDGET[$pace] ?? 510, 'overflow' => $fit['overflow'],
+            'need' => $fit['need'], 'days' => $days, 'budget' => self::budget($pace, $budget), 'overflow' => $fit['overflow'],
             'drive' => $fit['drive'], 'drive_label' => TravelGeo::label(max(5, $fit['drive'])),
             'plan' => array_map(fn ($d) => [
                 'towns' => $d['towns'], 'stops' => $d['stops'], 'used' => $d['used'], 'drive' => $d['drive'],
@@ -632,10 +648,10 @@ class TripRecommender
         if (!$stops) return null;
         $base = $this->baseOf($trip, $points);
         $days = max(1, (int) $trip->days);
-        $fit = $this->planDays($stops, $base, $days, (string) $trip->pace);
+        $full = self::tripBudget($trip);
+        $fit = $this->planDays($stops, $base, $days, (string) $trip->pace, $full);
         // spare days: spread the stops out (lighter days) rather than leave days empty
         if ($fit['need'] < $days && !$fit['overflow']) {
-            $full = self::DAY_BUDGET[(string) $trip->pace] ?? 540;
             foreach ([0.85, 0.72, 0.6, 0.5] as $f) {
                 $try = $this->planDays($stops, $base, $days, (string) $trip->pace, (int) round($full * $f));
                 if ($try['overflow'] || $try['need'] > $days) break;
@@ -716,19 +732,36 @@ class TripRecommender
                 $night = ['ll' => $t['ll'], 'i' => $t['i'], 'n' => $t['n']];
             }
         }
+        $plan = (array) ($trip->plan_json ?? []);
         return [
             'base' => $base ? ['n' => $base['n'], 'll' => $base['ll'], 'i' => $base['i']] : null,
-            'starts' => $starts, 'budget' => self::DAY_BUDGET[$trip->pace] ?? 510,
+            'starts' => $starts, 'budget' => self::tripBudget($trip), 'hours' => (int) ($plan['hours'] ?? 0),
             'k' => TravelGeo::profile(),
+            // the trip there and home (counted in the first and last day when the traveler said so), and the
+            // commute steps picked for a leg, keyed by the item the leg arrives at
+            'arrive' => $plan['arrive'] ?? null, 'home' => $plan['home'] ?? null, 'commute' => (object) ($plan['commute'] ?? []),
+            // the days the traveler kept although they run past the hours set
+            'long' => array_values(array_map('intval', (array) ($plan['long'] ?? []))), 'days' => (int) $trip->days,
+            'icons' => !empty($plan['commute']) ? TravelGeo::STEP_ICONS : (object) [],
         ];
+    }
+
+    /** A saved trip's day: the hours the traveler set in the builder, else the pace's usual day. */
+    public static function tripBudget(RgTrip $trip): int
+    {
+        $h = (int) (($trip->plan_json ?? [])['hours'] ?? 0);
+        return self::budget((string) $trip->pace, $h ? $h * 60 : null);
     }
 
     /**
      * Save a route the traveler built stop by stop: items go on the days and in the order chosen
      * (no re-arranging), dishes go to the day that passes through their town, and the days get
      * their travel summary. $route: [{stops: [key...], night: "Town"|null, moved: bool}, ...]
+     * A dish on the route itself is a side trip: a timed food stop.
+     *
+     * @return array<string, int>  item id by stop key
      */
-    public function applyRoute(RgTrip $trip, string $prov, array $route, array $foodKeys = [], array $visits = [], array $stays = []): void
+    public function applyRoute(RgTrip $trip, string $prov, array $route, array $foodKeys = [], array $visits = [], array $stays = []): array
     {
         $payloads = $this->itemsFromKeys($prov, array_merge(...array_map(fn ($d) => $d['stops'] ?? [], $route ?: [[]])) ?: [], true);
         $foods = $this->itemsFromKeys($prov, $foodKeys, true);
@@ -750,18 +783,22 @@ class TripRecommender
                 break;
             }
         }
-        DB::transaction(function () use ($trip, $route, $payloads, $foods, $cands, $visits, $stayItems) {
+        $ids = [];
+        DB::transaction(function () use ($trip, $route, $payloads, $foods, $cands, $visits, $stayItems, &$ids) {
             foreach ($stayItems as $day => $item) RgTripItem::create($item + ['trip_id' => $trip->id, 'day' => $day, 'position' => 99]);
             $dayTowns = [];
             foreach ($route as $d => $day) {
                 foreach (array_values($day['stops'] ?? []) as $p => $key) {
-                    if (!isset($payloads[$key])) continue;
+                    if (!isset($payloads[$key]) || isset($ids[$key])) continue;
                     $mins = isset($visits[$key]) ? max(10, min(720, (int) $visits[$key])) : null;
-                    RgTripItem::create($payloads[$key] + ['trip_id' => $trip->id, 'day' => $d + 1, 'position' => $p + 1, 'visit_minutes' => $mins]);
+                    $payload = $payloads[$key];
+                    if ($payload['kind'] === 'food') $payload['kind'] = 'eat';
+                    $ids[$key] = RgTripItem::create($payload + ['trip_id' => $trip->id, 'day' => $d + 1, 'position' => $p + 1, 'visit_minutes' => $mins])->id;
                     if (isset($cands[$key])) $dayTowns[$d + 1][] = $cands[$key];
                 }
             }
             foreach ($foods as $key => $f) {
+                if (isset($ids[$key])) continue; // already on the route as a food stop
                 $c = $cands[$key] ?? null; $best = 1; $bd = INF;
                 foreach ($dayTowns as $d => $stops) foreach ($stops as $s) {
                     $dist = ($c && $c['town'] && $c['town'] === $s['town']) ? 0 : ($c ? TravelGeo::km($c['ll'], $s['ll']) : INF);
@@ -773,6 +810,7 @@ class TripRecommender
         $moved = [];
         foreach ($route as $d => $day) if (!empty($day['moved']) && !empty($day['night'])) $moved[$d + 1] = (string) $day['night'];
         $this->describeDays($trip->fresh(), $moved, 'built');
+        return $ids;
     }
 
     /**
