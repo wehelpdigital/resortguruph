@@ -10,7 +10,7 @@ use Illuminate\Support\Facades\Schema;
  *
  * Off unless DEMO_LOGINS=true. While off, the sign-in forms refuse every @dummy.test account,
  * so these known passwords cannot be used on a site that has the flag off (production),
- * even after rg:cloud-sync-db copies the sample owners there.
+ * including the sample owners copied there before sign up opened (rg:cloud-sync-db no longer copies rg_owners).
  * Accounts are created or refreshed with `php artisan rg:demo-accounts`.
  */
 final class DemoLogins

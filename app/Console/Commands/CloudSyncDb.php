@@ -18,6 +18,8 @@ use Illuminate\Support\Facades\Schema;
  *
  * Target tables are emptied and refilled, so the Cloud copy ends up as an
  * exact mirror of the source. Re-run it any time to publish admin edits.
+ * Member accounts, trips and the sign-in log stay as they are on the target,
+ * and reviews or comments posted on the live site are put back (see below).
  */
 class CloudSyncDb extends Command
 {
@@ -30,11 +32,23 @@ class CloudSyncDb extends Command
     protected $description = 'Mirror the rg_* tables from the shared DB into the Laravel Cloud DB';
 
     /**
-     * Tables written by visitors on the live site (trip planner, AI usage, in-site admin accounts).
-     * They are never mirrored by default, so a sync cannot wipe what people saved in production.
-     * Name them in --tables to copy them anyway.
+     * Tables written by visitors on the live site (trip planner, AI usage, in-site admin accounts,
+     * the sign-in log). They are never mirrored by default, so a sync cannot wipe what people saved
+     * in production. Name them in --tables to copy them anyway.
      */
-    private const LIVE_ONLY = ['rg_trips', 'rg_trip_items', 'rg_ai_runs', 'rg_admins', 'rg_business_inquiries'];
+    private const LIVE_ONLY = ['rg_trips', 'rg_trip_items', 'rg_ai_runs', 'rg_admins', 'rg_business_inquiries', 'rg_audit_logs'];
+
+    /**
+     * Member accounts and their reset links belong to production since sign up opened:
+     * never copied, not even when named in --tables (it would delete every live account).
+     */
+    private const NEVER = ['rg_owners', 'rg_password_reset_tokens'];
+
+    /**
+     * Content tables that members also write to on the live site (reviews, blog comments, both
+     * waiting for moderation). They are mirrored, but rows that exist only on the target are put back.
+     */
+    private const KEEP_TARGET_ROWS = ['rg_destination_reviews', 'rg_blog_comments'];
 
     /** Max bytes of row data per INSERT, well under MySQL max_allowed_packet. */
     private const BATCH_BYTES = 4_000_000;
@@ -75,7 +89,7 @@ class CloudSyncDb extends Command
             return self::FAILURE;
         }
 
-        if (! $this->option('force') && ! $this->confirm('Every rg_* table on the TARGET will be emptied and refilled from the source. Continue?')) {
+        if (! $this->option('force') && ! $this->confirm('Every rg_* table on the TARGET (except member accounts, trips and the sign-in log) will be emptied and refilled from the source. Continue?')) {
             return self::FAILURE;
         }
 
@@ -90,6 +104,10 @@ class CloudSyncDb extends Command
         $tables = $this->option('tables')
             ? array_filter(array_map('trim', explode(',', $this->option('tables'))))
             : array_values(array_diff(array_map(fn ($r) => array_values((array) $r)[0], $src->select("SHOW TABLES LIKE 'rg\\_%'")), self::LIVE_ONLY));
+        foreach (array_intersect($tables, self::NEVER) as $t) {
+            $this->warn("  skip {$t}: member accounts live in production and are never copied");
+        }
+        $tables = array_values(array_diff($tables, self::NEVER));
 
         $dst->statement('SET FOREIGN_KEY_CHECKS=0');
         $summary = [];
@@ -107,13 +125,25 @@ class CloudSyncDb extends Command
                 $cols = array_values(array_intersect($srcCols, $dstCols));
                 $dropped = array_diff($srcCols, $dstCols);
 
+                // Reviews and comments members posted on the live site are kept: rows whose id is not
+                // in the source, or whose id the source has since used for another row (a different
+                // created_at); those get a new id. A row deleted in the admin therefore stays on the
+                // live site: unpublish it instead of deleting it.
+                $kept = [];
+                if (in_array($table, self::KEEP_TARGET_ROWS, true) && in_array('id', $dstCols, true) && in_array('created_at', $dstCols, true)) {
+                    $srcRows = $src->table($table)->pluck('created_at', 'id')->all();
+                    foreach ($dst->table($table)->orderBy('id')->cursor() as $row) {
+                        if (! array_key_exists($row->id, $srcRows)) {
+                            $kept[] = (array) $row;
+                        } elseif ((string) $srcRows[$row->id] !== (string) $row->created_at) {
+                            $kept[] = array_diff_key((array) $row, ['id' => 1]);
+                        }
+                    }
+                }
+
                 $dst->table($table)->truncate();
 
                 $query = $src->table($table)->select($cols);
-                if ($table === 'rg_owners') {
-                    // sample travelers and the empty sample business account stay local
-                    $query->whereNotIn('email', \App\Support\DemoLogins::addedOwnerEmails());
-                }
                 if (in_array('id', $cols, true)) {
                     $query->orderBy('id');
                 }
@@ -136,10 +166,19 @@ class CloudSyncDb extends Command
                     $dst->table($table)->insert($batch);
                     $copied += count($batch);
                 }
+                foreach (array_chunk(array_values(array_filter($kept, fn ($r) => isset($r['id']))), 500) as $chunk) {
+                    $dst->table($table)->insert($chunk);
+                }
+                foreach (array_filter($kept, fn ($r) => ! isset($r['id'])) as $row) {
+                    $dst->table($table)->insert($row);
+                }
 
                 $srcCount = $src->table($table)->count();
                 $dstCount = $dst->table($table)->count();
-                $note = $srcCount === $dstCount ? 'ok' : 'COUNT MISMATCH';
+                $note = $srcCount + count($kept) === $dstCount ? 'ok' : 'COUNT MISMATCH';
+                if ($kept) {
+                    $note .= ' (' . count($kept) . ' live-site rows kept)';
+                }
                 if ($dropped) {
                     $note .= ' (source-only columns skipped: ' . implode(', ', $dropped) . ')';
                 }
