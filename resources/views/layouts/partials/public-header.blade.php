@@ -221,7 +221,7 @@
                 @else
                     <a href="{{ route('login') }}" class="rg-nav rg-hdr__signin hidden lg:inline-flex">Sign in</a>
                 @endauth
-                <a href="{{ route('create-your-adventure') }}" class="rg-btn rg-btn--coral hidden sm:inline-flex">Plan your trip{!! $arrow !!}</a>
+                <a href="{{ route('create-your-adventure') }}" class="rg-btn rg-btn--coral hidden sm:inline-flex">Plan your trip for free{!! $arrow !!}</a>
             @else
                 <a href="{{ route('business.inquiry') }}" class="rg-btn rg-btn--coral hidden sm:inline-flex">List your business{!! $arrow !!}</a>
             @endaccounts

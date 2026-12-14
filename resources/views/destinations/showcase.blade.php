@@ -256,7 +256,7 @@
                 </div>
                 <div class="mt-6 flex flex-wrap gap-3">
                     <a href="{{ route('fiestas.index') }}" class="rg-btn rg-btn--coral">See the festival calendar{!! $arrow !!}</a>
-                    @accounts<a href="{{ url('/create-your-adventure') }}" class="rg-btn rg-btn--glass">Plan my trip</a>@endaccounts
+                    @accounts<a href="{{ url('/create-your-adventure') }}" class="rg-btn rg-btn--glass">Plan your trip for free</a>@endaccounts
                 </div>
             </div>
         </div>

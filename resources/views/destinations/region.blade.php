@@ -201,7 +201,7 @@
             <h2 class="pk-h2">What {{ $name }} is like</h2>
             <div class="pk-prose mt-5">{!! \App\Support\PageKit::balance($data['intro']) !!}</div>
             <div class="mt-7 flex flex-wrap gap-3">
-                @accounts<a href="{{ url('/create-your-adventure') }}" class="rg-btn rg-btn--coral rg-btn--lg">Plan my trip{!! $arrow !!}</a>@endaccounts
+                @accounts<a href="{{ url('/create-your-adventure') }}" class="rg-btn rg-btn--coral rg-btn--lg">Plan your trip for free{!! $arrow !!}</a>@endaccounts
                 <a href="{{ route('fiestas.index') }}" class="rg-btn rg-btn--outline rg-btn--lg">Festival calendar</a>
             </div>
         </div>

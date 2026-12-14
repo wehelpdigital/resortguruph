@@ -167,6 +167,8 @@
 
     .rg-hdr__search { display: inline-flex; align-items: center; gap: .5rem; height: 2.6rem; padding: 0 .75rem; border-radius: 999px; color: #1e293b; font-size: .9rem; font-weight: 600; transition: background-color .18s ease; }
     @media (min-width: 1280px) { .rg-hdr__search { background: #f1f5f9; padding: 0 .6rem 0 .9rem; min-width: 10.5rem; } }
+    /* room for "Plan your trip for free": the search pill keeps only its icon below 1536px */
+    @media (min-width: 1280px) and (max-width: 1535px) { .rg-hdr__search { min-width: 0; padding: 0 .7rem; } .rg-hdr__search > span, .rg-hdr__search > kbd { display: none !important; } }
     .rg-hdr__search:hover { background: #e8eef4; }
     .rg-hdr__search svg { width: 1.2rem; height: 1.2rem; }
     .rg-hdr__search kbd { margin-left: auto; align-items: center; justify-content: center; min-width: 1.4rem; height: 1.4rem; border-radius: .35rem; background: #fff; border: 1px solid #e2e8f0; font: 600 .72rem Inter, sans-serif; color: #64748b; }

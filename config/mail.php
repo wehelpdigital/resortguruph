@@ -14,7 +14,16 @@ return [
     |
     */
 
-    'default' => env('MAIL_MAILER', 'log'),
+    // A Resend key (RESEND_API_KEY, RESEND_KEY or RESEND_API) switches mail to Resend unless
+    // MAIL_MAILER names another real mailer; without either, mail only goes to the log.
+    'default' => (function () {
+        $mailer = env('MAIL_MAILER');
+        $resend = env('RESEND_API_KEY') ?: env('RESEND_KEY') ?: env('RESEND_API');
+        if ($resend && (! $mailer || $mailer === 'log')) {
+            return 'resend';
+        }
+        return $mailer ?: 'log';
+    })(),
 
     /*
     |--------------------------------------------------------------------------
@@ -111,8 +120,9 @@ return [
     */
 
     'from' => [
-        'address' => env('MAIL_FROM_ADDRESS', 'hello@example.com'),
-        'name' => env('MAIL_FROM_NAME', env('APP_NAME', 'Laravel')),
+        // the sending domain has to be verified in Resend (Domains)
+        'address' => env('MAIL_FROM_ADDRESS', 'hello@touristguide.ph'),
+        'name' => env('MAIL_FROM_NAME', 'Tourist Guide Ph'),
     ],
 
 ];

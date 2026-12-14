@@ -110,7 +110,7 @@
         $hasPicks
             ? ['label' => $isFood ? 'See where to eat' : 'See where to stay', 'url' => '#top-picks', 'style' => 'coral']
             : ['label' => 'Read the guide', 'url' => '#guide', 'style' => 'coral'],
-        ['label' => 'Plan my trip', 'url' => url('/create-your-adventure'), 'style' => 'glass'],
+        ['label' => 'Plan your trip for free', 'url' => url('/create-your-adventure'), 'style' => 'glass'],
     ];
     $meta = fn ($k, $l) => !empty($liveEdit) ? 'data-rg-page-meta="' . $k . '" data-rg-meta-label="' . $l . '"' : '';
 

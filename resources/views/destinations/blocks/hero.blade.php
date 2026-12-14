@@ -26,6 +26,6 @@
     ],
     'actions' => [
         ['label' => 'Find a place to stay', 'url' => '#whats-in', 'style' => 'coral'],
-        ['label' => 'Plan my trip', 'url' => url('/create-your-adventure'), 'style' => 'glass'],
+        ['label' => 'Plan your trip for free', 'url' => url('/create-your-adventure'), 'style' => 'glass'],
     ],
 ])

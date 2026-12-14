@@ -19,7 +19,8 @@ return [
     ],
 
     'resend' => [
-        'key' => env('RESEND_API_KEY'),
+        // RESEND_API is the name used in Laravel Cloud
+        'key' => env('RESEND_API_KEY') ?: env('RESEND_KEY') ?: env('RESEND_API'),
     ],
 
     'ses' => [
