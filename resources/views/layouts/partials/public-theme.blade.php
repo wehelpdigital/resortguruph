@@ -48,17 +48,18 @@
     .no-scrollbar::-webkit-scrollbar { display: none; }
 
     /* ---------- Logo ---------- */
-    .rg-logo { display: inline-flex; align-items: center; gap: .6rem; white-space: nowrap; }
-    .rg-logo__mark { width: 2.5rem; height: 2.5rem; flex-shrink: 0; filter: drop-shadow(0 4px 10px rgba(19, 102, 156, .28)); }
+    .rg-logo { display: inline-flex; align-items: center; gap: .45rem; white-space: nowrap; }
+    /* the pin is taller than wide: the square box keeps a little air at its sides */
+    .rg-logo__mark { width: 2.75rem; height: 2.75rem; margin: -.15rem -.2rem -.15rem -.3rem; flex-shrink: 0; filter: drop-shadow(0 3px 5px rgba(15, 76, 120, .22)); }
     .rg-logo__wm { font-family: "Plus Jakarta Sans", Inter, sans-serif; font-weight: 800; letter-spacing: -.035em; font-size: 1.4rem; line-height: 1; }
     .rg-logo__t { color: #0b1b2b; }
     .rg-logo__g { color: var(--rg-ocean); }
     .rg-logo__p { color: var(--rg-coral); }
     .rg-logo--dark .rg-logo__t { color: #fff; }
     .rg-logo--dark .rg-logo__g { color: #7bb9de; }
-    .rg-logo--dark .rg-logo__mark { filter: none; }
-    @media (min-width: 640px) { .rg-logo--md .rg-logo__mark { width: 2.75rem; height: 2.75rem; } .rg-logo--md .rg-logo__wm { font-size: 1.6rem; } }
-    .rg-logo--sm .rg-logo__mark { width: 2.2rem; height: 2.2rem; }
+    .rg-logo--dark .rg-logo__mark { filter: drop-shadow(0 3px 6px rgba(0, 0, 0, .35)); }
+    @media (min-width: 640px) { .rg-logo--md .rg-logo__mark { width: 3.1rem; height: 3.1rem; } .rg-logo--md .rg-logo__wm { font-size: 1.6rem; } }
+    .rg-logo--sm .rg-logo__mark { width: 2.4rem; height: 2.4rem; }
     .rg-logo--sm .rg-logo__wm { font-size: 1.25rem; }
 
     /* ---------- Header ---------- */
