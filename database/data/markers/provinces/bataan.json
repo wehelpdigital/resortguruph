@@ -437,7 +437,15 @@
             }
         ],
         "slug": "bataan-and-democracy",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55724524.jpg",
+            "file": "Bataan and Democracy historical marker.jpg",
+            "author": "Photo: Judgefloro; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Bataan_and_Democracy_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q64815279": {
         "qid": "Q64815279",
@@ -484,7 +492,15 @@
             }
         ],
         "slug": "church-of-hermosa",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q64815279.jpg",
+            "file": "Door of Faith, Hermosa, Bataan, Apr 2025.jpg",
+            "author": "Ralff Nestor Nacor",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Door_of_Faith,_Hermosa,_Bataan,_Apr_2025.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q50085885": {
         "qid": "Q50085885",

@@ -42,7 +42,15 @@
             }
         ],
         "slug": "ruins-of-kuta-church",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q56089708.jpg",
+            "file": "Mga Guho ng Simbahang Kuta historical marker.jpg",
+            "author": "Photo: Roel Balingit; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Mga_Guho_ng_Simbahang_Kuta_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q67175777": {
         "qid": "Q67175777",
@@ -89,6 +97,14 @@
             }
         ],
         "slug": "church-of-calapan",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q67175777.jpg",
+            "file": "Church of Calapan PHC historical marker.jpg",
+            "author": "Photo: Roel Balingit; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Church_of_Calapan_PHC_historical_marker.jpg",
+            "kind": "marker"
+        }
     }
 }

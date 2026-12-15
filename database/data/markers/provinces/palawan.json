@@ -271,7 +271,15 @@
             }
         ],
         "slug": "culion-leper-colony",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q54455521.jpg",
+            "file": "Culion Leper Colony historical marker (cropped).jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Culion_Leper_Colony_historical_marker_(cropped).jpg",
+            "kind": "marker"
+        }
     },
     "Q54460999": {
         "qid": "Q54460999",
@@ -316,7 +324,15 @@
             }
         ],
         "slug": "fort-culion",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q54460999.jpg",
+            "file": "Fort Culion historical marker.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Fort_Culion_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q54990751": {
         "qid": "Q54990751",
@@ -361,7 +377,15 @@
             }
         ],
         "slug": "fort-cuyo",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q54990751.jpg",
+            "file": "Fort Cuyo historical marker 01.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Fort_Cuyo_historical_marker_01.jpg",
+            "kind": "marker"
+        }
     },
     "Q55507213": {
         "qid": "Q55507213",
@@ -405,7 +429,15 @@
             }
         ],
         "slug": "higinio-a-mendoza",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55507213.jpg",
+            "file": "Historical Marker of Higinio Mendoza.JPG",
+            "author": "Jonathan Blaza",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Historical_Marker_of_Higinio_Mendoza.JPG",
+            "kind": "marker"
+        }
     },
     "Q55001963": {
         "qid": "Q55001963",
@@ -505,7 +537,15 @@
             }
         ],
         "slug": "plaza-cuartel",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q44558486.jpg",
+            "file": "Historical Marker at the Plaza Cuartel.JPG",
+            "author": "Jonathan Blaza",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Historical_Marker_at_the_Plaza_Cuartel.JPG",
+            "kind": "marker"
+        }
     },
     "Q44643834": {
         "qid": "Q44643834",
@@ -550,7 +590,15 @@
             }
         ],
         "slug": "saint-ezequiel-moreno",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q44643834.jpg",
+            "file": "San Ezekiel Moreno Moreno Marker.jpg",
+            "author": "Herbertkikoy",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:San_Ezekiel_Moreno_Moreno_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q55001092": {
         "qid": "Q55001092",
@@ -595,6 +643,14 @@
             }
         ],
         "slug": "fort-santa-isabel",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55001092.jpg",
+            "file": "Fort Sta. Isabel Marker.JPG",
+            "author": "Jimaggro",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Fort_Sta._Isabel_Marker.JPG",
+            "kind": "marker"
+        }
     }
 }

@@ -1101,61 +1101,6 @@
             "kind": "vicinity"
         }
     },
-    "Q54669863": {
-        "qid": "Q54669863",
-        "name": "Marcela Marcelo-Lugo",
-        "titles": [
-            {
-                "text": "Marcela Marcelo-Lugo",
-                "lang": "tl",
-                "subtitle": null
-            }
-        ],
-        "province": "metro-manila",
-        "province_name": "Metro Manila",
-        "region": "Metro Manila",
-        "town": "Malibay",
-        "district": null,
-        "place": "Malibay Plaza",
-        "street": "Apelo Cruz Street cor. Clemente Jose Street",
-        "country": "Philippines",
-        "address": null,
-        "lat": 14.53416,
-        "lng": 121.00918,
-        "x": 421.45,
-        "y": 713.31,
-        "date": "2006",
-        "inscriptions": [
-            {
-                "lang": "tl",
-                "language": "Filipino",
-                "text": "Tinaguriang “Henerala,” isinilang sa Malibay, 1869. Tumungo sa Cavite pagkaraang sumiklab ang Himagsikang Filipino, Agosto 1896 at sumapi sa himagsikan sa Cavite. Nakilahok at namuno sa isang pangkat ng mga rebolusyonaryo sa Labanan sa Pasong Santol kung saan siya nasawi, 21 Marso 1897."
-            }
-        ],
-        "images": [
-            "Marcela Marcelo–Lugo historical marker.jpg"
-        ],
-        "vicinity": [
-            "Marcela Marcelo–Lugo monument.jpg"
-        ],
-        "commemorates": [
-            {
-                "qid": "Q54670063",
-                "label": "Marcela Marcelo",
-                "wiki": "https://en.wikipedia.org/wiki/Marcela_Marcelo"
-            }
-        ],
-        "slug": "marcela-marcelo-lugo",
-        "photo": {
-            "src": "/storage/rg-media/markers/q54669863.jpg",
-            "file": "Marcela Marcelo–Lugo historical marker.jpg",
-            "author": "Roel Balingit",
-            "license": "CC BY-SA 4.0",
-            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-            "source": "https://commons.wikimedia.org/wiki/File:Marcela_Marcelo%E2%80%93Lugo_historical_marker.jpg",
-            "kind": "marker"
-        }
-    },
     "Q141554418": {
         "qid": "Q141554418",
         "name": "Augustinian Convent of Mandaluyong",
@@ -18541,6 +18486,61 @@
             "kind": "vicinity"
         }
     },
+    "Q54669863": {
+        "qid": "Q54669863",
+        "name": "Marcela Marcelo-Lugo",
+        "titles": [
+            {
+                "text": "Marcela Marcelo-Lugo",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "metro-manila",
+        "province_name": "Metro Manila",
+        "region": "Metro Manila",
+        "town": "Pasay",
+        "district": "Malibay",
+        "place": "Malibay Plaza",
+        "street": "Apelo Cruz Street cor. Clemente Jose Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.53416,
+        "lng": 121.00918,
+        "x": 421.45,
+        "y": 713.31,
+        "date": "2006",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Tinaguriang “Henerala,” isinilang sa Malibay, 1869. Tumungo sa Cavite pagkaraang sumiklab ang Himagsikang Filipino, Agosto 1896 at sumapi sa himagsikan sa Cavite. Nakilahok at namuno sa isang pangkat ng mga rebolusyonaryo sa Labanan sa Pasong Santol kung saan siya nasawi, 21 Marso 1897."
+            }
+        ],
+        "images": [
+            "Marcela Marcelo–Lugo historical marker.jpg"
+        ],
+        "vicinity": [
+            "Marcela Marcelo–Lugo monument.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q54670063",
+                "label": "Marcela Marcelo",
+                "wiki": "https://en.wikipedia.org/wiki/Marcela_Marcelo"
+            }
+        ],
+        "slug": "marcela-marcelo-lugo",
+        "photo": {
+            "src": "/storage/rg-media/markers/q54669863.jpg",
+            "file": "Marcela Marcelo–Lugo historical marker.jpg",
+            "author": "Roel Balingit",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Marcela_Marcelo%E2%80%93Lugo_historical_marker.jpg",
+            "kind": "marker"
+        }
+    },
     "Q54667416": {
         "qid": "Q54667416",
         "name": "School for the Deaf and the Blind",
@@ -21154,7 +21154,15 @@
             }
         ],
         "slug": "upsilon-sigma-phi",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q115294973.jpg",
+            "file": "Upsilon Sigma Phi NHCP Historical Marker.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Upsilon_Sigma_Phi_NHCP_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q65952909": {
         "qid": "Q65952909",
@@ -21201,7 +21209,15 @@
             }
         ],
         "slug": "veterans-memorial-medical-center",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q65952909.jpg",
+            "file": "Veterans Memorial Medical Center NHI historical marker.jpg",
+            "author": "Photo: Judgefloro; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Veterans_Memorial_Medical_Center_NHI_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q130466175": {
         "qid": "Q130466175",
@@ -21240,7 +21256,15 @@
         "vicinity": [],
         "commemorates": [],
         "slug": "zablan-airfield-paac",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q130466175.jpg",
+            "file": "1968-NHC-Paliparang Zablan, P.A.C.C.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:1968-NHC-Paliparang_Zablan,_P.A.C.C.png",
+            "kind": "marker"
+        }
     },
     "Q61993980": {
         "qid": "Q61993980",
@@ -21291,7 +21315,15 @@
             }
         ],
         "slug": "almacen-de-polvora",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q61993980.jpg",
+            "file": "02292jfAlmacen de Polvora San Juan City Elementary School Plaza Mayorfvf 19.jpg",
+            "author": "Judgefloro",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:02292jfAlmacen_de_Polvora_San_Juan_City_Elementary_School_Plaza_Mayorfvf_19.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q30138745": {
         "qid": "Q30138745",
@@ -21338,7 +21370,15 @@
             }
         ],
         "slug": "battle-of-pinaglabanan",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q30138745.jpg",
+            "file": "Diwa ng 1896 Monument, San Juan.jpg",
+            "author": "Ralff Nestor Nacor",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Diwa_ng_1896_Monument,_San_Juan.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q22262589": {
         "qid": "Q22262589",
@@ -21390,7 +21430,15 @@
             }
         ],
         "slug": "bridge-of-san-juan",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q22262589.jpg",
+            "file": "2009-NHI-Tulay ng San Juan-Surroundings.jpg",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2009-NHI-Tulay_ng_San_Juan-Surroundings.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q38167195": {
         "qid": "Q38167195",
@@ -21435,7 +21483,15 @@
             }
         ],
         "slug": "church-of-san-juan-del-monte",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q38167195.jpg",
+            "file": "Church of San Juan del Monte historical marker.jpg",
+            "author": "Photo: Ramon FVelasquez; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Church_of_San_Juan_del_Monte_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q61927699": {
         "qid": "Q61927699",
@@ -21474,7 +21530,15 @@
             }
         ],
         "slug": "club-filipino",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q61927699.jpg",
+            "file": "Clubfil10jf.JPG",
+            "author": "Ramon FVelasquez",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Clubfil10jf.JPG",
+            "kind": "vicinity"
+        }
     },
     "Q61925896": {
         "qid": "Q61925896",
@@ -21531,7 +21595,15 @@
             }
         ],
         "slug": "club-filipino-kalayaan-hall",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q61925896.jpg",
+            "file": "Club Filipino Bulwagang Kalayaan NHI historical marker.jpg",
+            "author": "Photo: Roel Balingit; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Club_Filipino_Bulwagang_Kalayaan_NHI_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q30087446": {
         "qid": "Q30087446",
@@ -21578,7 +21650,15 @@
             }
         ],
         "slug": "el-deposito",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q30087446.jpg",
+            "file": "The Pinaglabanan Shrine 03.jpg",
+            "author": "SwarmCheng",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:The_Pinaglabanan_Shrine_03.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q56526767": {
         "qid": "Q56526767",
@@ -21630,7 +21710,15 @@
             }
         ],
         "slug": "felipe-agoncillo-and-marcela-marino-agoncillo",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q56526767.jpg",
+            "file": "Felipe Agoncillo at Marcela Mariño Agoncillo NHI historical marker.jpg",
+            "author": "Photo: Ramon FVelasquez; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Felipe_Agoncillo_at_Marcela_Mari%C3%B1o_Agoncillo_NHI_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q142119493": {
         "qid": "Q142119493",
@@ -21669,7 +21757,15 @@
         "vicinity": [],
         "commemorates": [],
         "slug": "former-head-office-of-iglesia-ni-cristo",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q142119493.jpg",
+            "file": "Dating Punong Tanggapan ng Iglesia Ni Cristo historical marker - NHCP.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Dating_Punong_Tanggapan_ng_Iglesia_Ni_Cristo_historical_marker_-_NHCP.jpg",
+            "kind": "marker"
+        }
     },
     "Q30087463": {
         "qid": "Q30087463",
@@ -21716,7 +21812,15 @@
             }
         ],
         "slug": "pinaglabanan-memorial-shrine",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q30087463.jpg",
+            "file": "The Pinaglabanan Shrine 06.jpg",
+            "author": "SwarmCheng",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:The_Pinaglabanan_Shrine_06.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q61927822": {
         "qid": "Q61927822",
@@ -21763,7 +21867,15 @@
             }
         ],
         "slug": "the-church-of-san-juan-del-monte",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q61927822.jpg",
+            "file": "Pinaglabanan Church main door and historical marker.jpg",
+            "author": "IJVelas",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Pinaglabanan_Church_main_door_and_historical_marker.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q61927470": {
         "qid": "Q61927470",
@@ -21820,7 +21932,15 @@
             }
         ],
         "slug": "the-club-filipino-and-the-nacionalista-party",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q61927470.jpg",
+            "file": "Ang Club Filipino at ang Partido Nacionalista NHI historical marker.jpg",
+            "author": "Photo: Roel Balingit; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Ang_Club_Filipino_at_ang_Partido_Nacionalista_NHI_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q72393027": {
         "qid": "Q72393027",
@@ -21864,7 +21984,15 @@
             }
         ],
         "slug": "victoria-lopez-araneta-san-juan",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q72393027.jpg",
+            "file": "Victoria Lopez-Araneta NHI historical marker (San Juan).webp",
+            "author": "Photo: Andre Ryan Maceda; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Victoria_Lopez-Araneta_NHI_historical_marker_(San_Juan).webp",
+            "kind": "marker"
+        }
     },
     "Q34125673": {
         "qid": "Q34125673",
@@ -21911,7 +22039,15 @@
             }
         ],
         "slug": "birthplace-of-felix-y-manalo",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q34125673.jpg",
+            "file": "Felix Y. Manalo birthplace marker.jpg",
+            "author": "Judgefloro",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Felix_Y._Manalo_birthplace_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q37659579": {
         "qid": "Q37659579",
@@ -21958,7 +22094,15 @@
             }
         ],
         "slug": "church-of-taguig",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q37659579.jpg",
+            "file": "SIMBAHAN NG TAGUIG MARKER.jpg",
+            "author": "Bap Flores",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:SIMBAHAN_NG_TAGUIG_MARKER.jpg",
+            "kind": "marker"
+        }
     },
     "Q110311380": {
         "qid": "Q110311380",
@@ -22005,7 +22149,15 @@
             }
         ],
         "slug": "jose-rizal",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q110311380.jpg",
+            "file": "Base of the Rizal, The Filipino Scientist monument.jpg",
+            "author": "Carlo Joseph Moskito",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Base_of_the_Rizal,_The_Filipino_Scientist_monument.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q124547576": {
         "qid": "Q124547576",
@@ -22052,7 +22204,15 @@
             }
         ],
         "slug": "manuel-l-quezon-taguig",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q124547576.jpg",
+            "file": "Plaza Quezon, Taguig City, Mar 2024.jpg",
+            "author": "Ralff Nestor Nacor",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Plaza_Quezon,_Taguig_City,_Mar_2024.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q54593296": {
         "qid": "Q54593296",
@@ -22099,7 +22259,15 @@
             }
         ],
         "slug": "philippine-expeditionary-force-to-korea",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q54593296.jpg",
+            "file": "2015-NHC-PEFTOK.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2015-NHC-PEFTOK.png",
+            "kind": "marker"
+        }
     },
     "Q136921535": {
         "qid": "Q136921535",
@@ -22146,7 +22314,15 @@
             }
         ],
         "slug": "simborio-of-taguig",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q136921535.jpg",
+            "file": "Simboryo ng Taguig NHCP Historical Marker.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Simboryo_ng_Taguig_NHCP_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q39696558": {
         "qid": "Q39696558",
@@ -22197,7 +22373,15 @@
             }
         ],
         "slug": "battle-of-malinta",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q39696558.jpg",
+            "file": "Labanan sa Malinta 26 Marso 1899 NHCP Historical Marker copy.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Labanan_sa_Malinta_26_Marso_1899_NHCP_Historical_Marker_copy.jpg",
+            "kind": "marker"
+        }
     },
     "Q131159697": {
         "qid": "Q131159697",
@@ -22242,7 +22426,15 @@
             }
         ],
         "slug": "church-of-polo",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q131159697.jpg",
+            "file": "Simbahan ng Polo NHCP Historical Marker 2.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Simbahan_ng_Polo_NHCP_Historical_Marker_2.jpg",
+            "kind": "marker"
+        }
     },
     "Q39024392": {
         "qid": "Q39024392",
@@ -22287,7 +22479,15 @@
             }
         ],
         "slug": "dr-pio-valenzuela",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q39024392.jpg",
+            "file": "Dr. Pio Valenzuela historical marker.jpg",
+            "author": "Photo: Judgefloro; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Dr._Pio_Valenzuela_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q54586401": {
         "qid": "Q54586401",
@@ -22344,7 +22544,15 @@
             }
         ],
         "slug": "headquarters-of-the-military-operations-in-manila",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q54586401.jpg",
+            "file": "Partially covered historical marker for Punong Himpilan ng Operasyong Militar sa Maynila - 2.jpg",
+            "author": "Judgefloro",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Partially_covered_historical_marker_for_Punong_Himpilan_ng_Operasyong_Militar_sa_Maynila_-_2.jpg",
+            "kind": "marker"
+        }
     },
     "Q117833411": {
         "qid": "Q117833411",
@@ -22391,6 +22599,14 @@
             }
         ],
         "slug": "pio-valenzuela",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q117833411.jpg",
+            "file": "Pio Valenzuela NHCP historical marker.jpg",
+            "author": "Photo: Ralff Nestor Nacor; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Pio_Valenzuela_NHCP_historical_marker.jpg",
+            "kind": "marker"
+        }
     }
 }

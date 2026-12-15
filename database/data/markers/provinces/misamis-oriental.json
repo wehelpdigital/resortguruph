@@ -44,7 +44,15 @@
             }
         ],
         "slug": "battle-of-agusan-hill",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28933344.jpg",
+            "file": "Labanan sa Burol Agusan NHI Marker.jpg",
+            "author": "Bap Flores",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Labanan_sa_Burol_Agusan_NHI_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q28933167": {
         "qid": "Q28933167",
@@ -91,7 +99,15 @@
             }
         ],
         "slug": "battle-of-cagayan-de-misamis",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28933167.jpg",
+            "file": "Labanan sa Cagayan de Misamis NHI Marker - 2000.jpg",
+            "author": "Bap Flores",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Labanan_sa_Cagayan_de_Misamis_NHI_Marker_-_2000.jpg",
+            "kind": "marker"
+        }
     },
     "Q28933375": {
         "qid": "Q28933375",
@@ -138,7 +154,15 @@
             }
         ],
         "slug": "battle-of-makahambus-hill",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28933375.jpg",
+            "file": "LABANAN SA BUROL NG MAKAHAMBUS.jpg",
+            "author": "Bap Flores",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:LABANAN_SA_BUROL_NG_MAKAHAMBUS.jpg",
+            "kind": "marker"
+        }
     },
     "Q28919950": {
         "qid": "Q28919950",
@@ -184,7 +208,15 @@
             }
         ],
         "slug": "casa-del-chino-ygua",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28919950.jpg",
+            "file": "Southwest corner of Casa del Chino Igua.jpg",
+            "author": "Arvinsim",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Southwest_corner_of_Casa_del_Chino_Igua.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q28933123": {
         "qid": "Q28933123",
@@ -236,7 +268,15 @@
             }
         ],
         "slug": "macabalan-wharf",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28933123.jpg",
+            "file": "Macabalan Wharf Historical Marker.jpg",
+            "author": "Jonathan Blaza",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Macabalan_Wharf_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q29017572": {
         "qid": "Q29017572",
@@ -283,7 +323,15 @@
             }
         ],
         "slug": "raising-of-the-flag-of-the-philippines-in-cagayan-de-misamis",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q29017572.jpg",
+            "file": "Pagtataas ng Watawat ng Pilipinas sa Cagayan de Misamis Marker.jpg",
+            "author": "Bap Flores",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Pagtataas_ng_Watawat_ng_Pilipinas_sa_Cagayan_de_Misamis_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q134403248": {
         "qid": "Q134403248",
@@ -328,6 +376,14 @@
             }
         ],
         "slug": "church-of-jasaan",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q134403248.jpg",
+            "file": "Historical marker for Jasaan Church.jpg",
+            "author": "Thisrnldxlm",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Historical_marker_for_Jasaan_Church.jpg",
+            "kind": "marker"
+        }
     }
 }

@@ -49,7 +49,15 @@
             }
         ],
         "slug": "hommage",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q123669986.jpg",
+            "file": "Paris 13e - Cité fleurie - plaque 2.JPG",
+            "author": "Ordifana75",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Paris_13e_-_Cit%C3%A9_fleurie_-_plaque_2.JPG",
+            "kind": "marker"
+        }
     },
     "Q30131050": {
         "qid": "Q30131050",
@@ -94,7 +102,15 @@
             }
         ],
         "slug": "jose-rizal-6th-arrondissement-of-paris",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q30131050.jpg",
+            "file": "Plaque José Rizal, 124 rue de Rennes, Paris 6e.jpg",
+            "author": "Celette",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Plaque_Jos%C3%A9_Rizal,_124_rue_de_Rennes,_Paris_6e.jpg",
+            "kind": "marker"
+        }
     },
     "Q117742526": {
         "qid": "Q117742526",
@@ -139,7 +155,15 @@
             }
         ],
         "slug": "jose-rizal-9th-arrondissement-of-paris",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q117742526.jpg",
+            "file": "Philippine historical marker for Jose Rizal located at 45 Rue de Maubeuge, 9th arrondissement, Paris, France.jpg",
+            "author": "Joelaldor",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Philippine_historical_marker_for_Jose_Rizal_located_at_45_Rue_de_Maubeuge,_9th_arrondissement,_Paris,_France.jpg",
+            "kind": "marker"
+        }
     },
     "Q112652750": {
         "qid": "Q112652750",
@@ -186,7 +210,15 @@
             }
         ],
         "slug": "jose-rizal-airdrie",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q112652750.jpg",
+            "file": "Jose Rizal NHCP historical marker (Airdrie).jpg",
+            "author": "Photo: Namayan; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Jose_Rizal_NHCP_historical_marker_(Airdrie).jpg",
+            "kind": "marker"
+        }
     },
     "Q52984027": {
         "qid": "Q52984027",
@@ -233,7 +265,15 @@
             }
         ],
         "slug": "apolinario-mabini",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q52984027.jpg",
+            "file": "Apolinario Mabini historical marker in Guam.jpg",
+            "author": "National Historical Commission of the Philippines (NHCP)",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Apolinario_Mabini_historical_marker_in_Guam.jpg",
+            "kind": "marker"
+        }
     },
     "Q23854678": {
         "qid": "Q23854678",
@@ -285,7 +325,15 @@
             }
         ],
         "slug": "dr-jose-rizal-bezirk-mitte",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q23854678.jpg",
+            "file": "José Rizal historical marker in Berlin.jpg",
+            "author": "Eugene Alvin Villar (seav)",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Rizal_historical_marker_in_Berlin.jpg",
+            "kind": "marker"
+        }
     },
     "Q135013134": {
         "qid": "Q135013134",
@@ -373,7 +421,15 @@
             }
         ],
         "slug": "jose-rizal-carson",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q30129474.jpg",
+            "file": "Jose Rizal NHCP historical marker (Carson, CA).jpg",
+            "author": "Photo: Josh Lim (Sky Harbor); perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Jose_Rizal_NHCP_historical_marker_(Carson,_CA).jpg",
+            "kind": "marker"
+        }
     },
     "Q123699283": {
         "qid": "Q123699283",
@@ -418,7 +474,15 @@
             }
         ],
         "slug": "jose-rizal-cherry-hill",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q123699283.jpg",
+            "file": "Jose Rizal NHCP historical marker (Cherry Hill, NJ).jpg",
+            "author": "Photo: Josh Lim; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Jose_Rizal_NHCP_historical_marker_(Cherry_Hill,_NJ).jpg",
+            "kind": "marker"
+        }
     },
     "Q30133244": {
         "qid": "Q30133244",
@@ -465,7 +529,15 @@
             }
         ],
         "slug": "dr-jose-rizal-chicago",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q30133244.jpg",
+            "file": "Dr. Jose Rizal NHI marker (Chicago).jpg",
+            "author": "David Wilson from Oak Park, Illinois, USA",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Dr._Jose_Rizal_NHI_marker_(Chicago).jpg",
+            "kind": "marker"
+        }
     },
     "Q30130018": {
         "qid": "Q30130018",
@@ -512,7 +584,15 @@
             }
         ],
         "slug": "jose-rizal-city-of-campbelltown",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q30130018.jpg",
+            "file": "Jose Rizal historical marker in Campbelltown.jpg",
+            "author": "Josh Lim (Sky Harbor)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Jose_Rizal_historical_marker_in_Campbelltown.jpg",
+            "kind": "marker"
+        }
     },
     "Q52878121": {
         "qid": "Q52878121",
@@ -602,7 +682,15 @@
             }
         ],
         "slug": "embassy-of-the-philippines",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q30130266.jpg",
+            "file": "Embahada ng Pilipinas historical marker.jpg",
+            "author": "Eugene Alvin Villar (seav)",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Embahada_ng_Pilipinas_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q79945262": {
         "qid": "Q79945262",
@@ -647,7 +735,15 @@
             }
         ],
         "slug": "embassy-of-the-philippines-fujimi",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q79945262.jpg",
+            "file": "Embassy of the Philippines Tokyo PHC historical marker.jpg",
+            "author": "Photo: Josh Lim; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Embassy_of_the_Philippines_Tokyo_PHC_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q30127147": {
         "qid": "Q30127147",
@@ -699,7 +795,15 @@
             }
         ],
         "slug": "jose-rizal-ghent",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q30127147.jpg",
+            "file": "Vicinity of José Rizal historical marker in Ghent, Apr 2026 - 1.jpg",
+            "author": "Timothy James Cipriano",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Vicinity_of_Jos%C3%A9_Rizal_historical_marker_in_Ghent,_Apr_2026_-_1.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q142339753": {
         "qid": "Q142339753",
@@ -799,7 +903,15 @@
             }
         ],
         "slug": "jose-protacio-rizal",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q60232924.jpg",
+            "file": "José Rizal Monument in Jersey City.jpg",
+            "author": "Josh Lim (Sky Harbor)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Rizal_Monument_in_Jersey_City.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q28874593": {
         "qid": "Q28874593",
@@ -849,7 +961,15 @@
             }
         ],
         "slug": "jose-rizal-midi-lemonnier-quarter",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28874593.jpg",
+            "file": "Jose Rizal historical marker in Brussels, Belgium.jpg",
+            "author": "Michel wal",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Jose_Rizal_historical_marker_in_Brussels,_Belgium.jpg",
+            "kind": "marker"
+        }
     },
     "Q135025263": {
         "qid": "Q135025263",
@@ -980,7 +1100,15 @@
             }
         ],
         "slug": "dr-jose-p-rizal",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q56810749.jpg",
+            "file": "Dr. Jose P. Rizal NHI historical marker (Vienna).webp",
+            "author": "Photo: GuentherZ; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Dr._Jose_P._Rizal_NHI_historical_marker_(Vienna).webp",
+            "kind": "marker"
+        }
     },
     "Q60458584": {
         "qid": "Q60458584",
@@ -1027,7 +1155,15 @@
             }
         ],
         "slug": "the-arrival-of-filipino-plantation-workers-in-hawaii",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q60458584.jpg",
+            "file": "Arrival of Filipino Plantation Workers in Hawaii NHCP historical marker.jpg",
+            "author": "Dean Munsayac",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Arrival_of_Filipino_Plantation_Workers_in_Hawaii_NHCP_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q63349729": {
         "qid": "Q63349729",
@@ -1082,7 +1218,15 @@
             }
         ],
         "slug": "old-chancery-of-the-embassy-of-the-republic-of-the-philippines-in-the-united-sta",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q63349729.jpg",
+            "file": "Old Chancery of the Embassy of the Philippines in Washington, D.C. historical marker (Filipino).jpg",
+            "author": "Josh Lim (Sky Harbor)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Old_Chancery_of_the_Embassy_of_the_Philippines_in_Washington,_D.C._historical_marker_(Filipino).jpg",
+            "kind": "marker"
+        }
     },
     "Q107350336": {
         "qid": "Q107350336",
@@ -1127,7 +1271,15 @@
             }
         ],
         "slug": "philippine-ambassadors-residence-in-the-united-states",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q107350336.jpg",
+            "file": "Philippine Ambassador's Residence in the United States NHCP historical marker.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Philippine_Ambassador%27s_Residence_in_the_United_States_NHCP_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q26709080": {
         "qid": "Q26709080",
@@ -1179,7 +1331,15 @@
             }
         ],
         "slug": "jose-rizal-wilhelmsfeld",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q26709080.jpg",
+            "file": "José Rizal historical marker in Wilhelmsfeld.jpg",
+            "author": "Eugene Alvin Villar (seav)",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Rizal_historical_marker_in_Wilhelmsfeld.jpg",
+            "kind": "marker"
+        }
     },
     "Q135013277": {
         "qid": "Q135013277",

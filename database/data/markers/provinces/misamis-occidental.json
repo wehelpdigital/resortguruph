@@ -42,7 +42,15 @@
             }
         ],
         "slug": "jose-f-ozamiz",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28933113.jpg",
+            "file": "Sen. Jose Ozamiz Historical Maker.jpg",
+            "author": "BhlJRama",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Sen._Jose_Ozamiz_Historical_Maker.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q28919864": {
         "qid": "Q28919864",
@@ -89,6 +97,14 @@
             }
         ],
         "slug": "fort-of-the-conception-and-triumph",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28919864.jpg",
+            "file": "Fuerte De La Concepcion Y Del Triunfo historical marker.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Fuerte_De_La_Concepcion_Y_Del_Triunfo_historical_marker.jpg",
+            "kind": "marker"
+        }
     }
 }

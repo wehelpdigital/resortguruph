@@ -99,6 +99,7 @@ foreach (json_decode((string) file_get_contents(database_path('data/trip_geo.jso
 const TOWN_TYPES = ['Q24764', 'Q29946056', 'Q106078286', 'Q106079704'];
 const PROVINCE_TYPE = 'Q24746';
 const MANILA_DISTRICT = 'Q15634883';
+const TOWN_OF = ['Malibay' => 'Pasay'];
 const LANGS = ['en' => 'English', 'tl' => 'Filipino', 'ceb' => 'Cebuano', 'ilo' => 'Ilocano', 'pam' => 'Kapampangan', 'es' => 'Spanish', 'de' => 'German', 'fr' => 'French', 'nl' => 'Dutch'];
 
 function cleanText(string $t): string
@@ -159,6 +160,8 @@ foreach ($by['coord'] ?? [] as $qid => $rows) {
         elseif ($type === 'Q24698' && !$region) $region = $lab;
     }
     if ($district && !$town) $town = 'Manila';
+    // districts Wikidata gives as the town
+    if (isset(TOWN_OF[$town])) { $district = $district ?: $town; $town = TOWN_OF[$town]; }
     $place = $v($L, 'locationLabel');
     if ($place && preg_match('~^Q\d+$~', $place)) $place = null;
     $street = $v($L, 'streetAddress');

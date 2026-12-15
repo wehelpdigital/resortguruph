@@ -43,7 +43,15 @@
             }
         ],
         "slug": "old-church-of-sablayan",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55861802.jpg",
+            "file": "Lumang Simbahan ng Sablayan NHCP marker.jpg",
+            "author": "Photo: National Historical Commission of the Philippines; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Lumang_Simbahan_ng_Sablayan_NHCP_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q42919921": {
         "qid": "Q42919921",

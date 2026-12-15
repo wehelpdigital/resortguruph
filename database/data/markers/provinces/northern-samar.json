@@ -42,7 +42,15 @@
             }
         ],
         "slug": "capul-lighthouse",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q57744070.jpg",
+            "file": "Parola ng Capul historical marker 01 (cropped).jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Parola_ng_Capul_historical_marker_01_(cropped).jpg",
+            "kind": "marker"
+        }
     },
     "Q29018404": {
         "qid": "Q29018404",
@@ -89,7 +97,15 @@
             }
         ],
         "slug": "church-of-capul",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q29018404.jpg",
+            "file": "Simbahan ng Capul historical marker - NHCP.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Simbahan_ng_Capul_historical_marker_-_NHCP.jpg",
+            "kind": "marker"
+        }
     },
     "Q29018419": {
         "qid": "Q29018419",
@@ -136,7 +152,15 @@
             }
         ],
         "slug": "university-of-eastern-philippines",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q29018419.jpg",
+            "file": "University of Eastern Philippines NHCP Marker.jpg",
+            "author": "Leocvlauzon",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:University_of_Eastern_Philippines_NHCP_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q29018378": {
         "qid": "Q29018378",
@@ -183,7 +207,15 @@
             }
         ],
         "slug": "battle-of-catubig",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q29018378.jpg",
+            "file": "Labanan Sa Catubig NHI Marker.jpg",
+            "author": "Leocvlauzon",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Labanan_Sa_Catubig_NHI_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q29018351": {
         "qid": "Q29018351",
@@ -230,7 +262,15 @@
             }
         ],
         "slug": "agustin-sumuroy",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q29018351.jpg",
+            "file": "Agustin Sumuroy historical marker.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Agustin_Sumuroy_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q127947680": {
         "qid": "Q127947680",
@@ -362,6 +402,14 @@
             }
         ],
         "slug": "old-church-of-palapag",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q29018396.jpg",
+            "file": "Palapag Church Ruins historical marker.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Palapag_Church_Ruins_historical_marker.jpg",
+            "kind": "marker"
+        }
     }
 }

@@ -126,7 +126,15 @@
             }
         ],
         "slug": "ambayuan-bayyo-philippine-nationhood-trail",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q134385577.jpg",
+            "file": "Ambayuan ( Bayyo) Historical Marker.jpg",
+            "author": "Julia Sumangil",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Ambayuan_(_Bayyo)_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q134432362": {
         "qid": "Q134432362",
@@ -358,7 +366,15 @@
             }
         ],
         "slug": "william-henry-scott",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q110005669.jpg",
+            "file": "William Henry Scott historical marker unveiling.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:William_Henry_Scott_historical_marker_unveiling.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q134315396": {
         "qid": "Q134315396",
