@@ -17,7 +17,7 @@
         ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')],
         ['@type' => 'ListItem', 'position' => 2, 'name' => 'Destinations', 'item' => route('destinations.index')],
     ],
-], JSON_UNESCAPED_SLASHES) !!}
+], JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) !!}
 </script>
 <script type="application/ld+json">
 {!! json_encode([
@@ -29,7 +29,7 @@
         '@type' => 'ItemList',
         'itemListElement' => collect($data['regions'])->values()->map(fn ($r, $i) => ['@type' => 'ListItem', 'position' => $i + 1, 'name' => $r['name'], 'url' => $r['url']])->all(),
     ],
-], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}
+], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) !!}
 </script>
 @endsection
 

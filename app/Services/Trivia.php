@@ -29,7 +29,9 @@ class Trivia
             if (str_starts_with(basename($file), '_')) continue;
             $p = json_decode((string) file_get_contents($file), true);
             if (!is_array($p) || empty($p['slug']) || empty($p['sections'])) continue;
-            $p['modified'] = filemtime($file) ?: null;
+            // dates from database/data/content_dates.json (App\Support\ContentDates), not the file time
+            $p['modified'] = \App\Support\ContentDates::modified($file);
+            $p['published'] = \App\Support\ContentDates::published($file);
             $out[$p['slug']] = $p;
         }
         uasort($out, fn ($a, $b) => [(int) ($a['order'] ?? 99), $a['slug']] <=> [(int) ($b['order'] ?? 99), $b['slug']]);
@@ -45,7 +47,8 @@ class Trivia
     {
         $file = database_path('data/trivia/_hub.json');
         $hub = is_file($file) ? (json_decode((string) file_get_contents($file), true) ?: []) : [];
-        $hub['modified'] = is_file($file) ? filemtime($file) : null;
+        $hub['modified'] = \App\Support\ContentDates::modified($file);
+        $hub['published'] = \App\Support\ContentDates::published($file);
         return $hub;
     }
 

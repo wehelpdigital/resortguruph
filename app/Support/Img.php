@@ -385,10 +385,13 @@ class Img
     public static function licensePage(string $url): string
     {
         $url = trim($url);
-        if (preg_match('~^https?://commons\.wikimedia\.org/wiki/Special:FilePath/([^?#]+)~i', $url, $m)) {
-            return 'https://commons.wikimedia.org/wiki/File:' . str_replace('%20', '_', $m[1]);
-        }
-        if (preg_match('~^https?://commons\.wikimedia\.org/wiki/File:~i', $url) || preg_match('~^https?://(www\.)?flickr\.com/photos/~i', $url)) return $url;
+        // one encoding for every Commons file page: spaces as underscores, the rest percent-encoded
+        // ("File:Ayala Ave Car Free 8.jpg" is not a valid URL)
+        $commons = fn (string $name) => 'https://commons.wikimedia.org/wiki/File:'
+            . str_replace(['%2F', '%28', '%29', '%2C'], ['/', '(', ')', ','], rawurlencode(str_replace(' ', '_', rawurldecode($name))));
+        if (preg_match('~^https?://commons\.wikimedia\.org/wiki/Special:FilePath/([^?#]+)~i', $url, $m)) return $commons($m[1]);
+        if (preg_match('~^https?://commons\.wikimedia\.org/wiki/File:([^?#]+)~i', $url, $m)) return $commons($m[1]);
+        if (preg_match('~^https?://(www\.)?flickr\.com/photos/~i', $url)) return str_replace(' ', '%20', $url);
         return '';
     }
 

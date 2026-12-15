@@ -212,19 +212,23 @@
 
 @php
     $home = url('/');
-    $org = ['@type' => 'Organization', 'name' => 'Tourist Guide Ph', 'url' => $home, 'logo' => ['@type' => 'ImageObject', 'url' => asset('images/brand/apple-touch-icon.png')]];
+    $sg = app(\App\Services\SchemaGenerator::class);
+    $org = $sg->publisher();
     $article = [
         '@type' => 'Article',
         'headline' => \Illuminate\Support\Str::limit($h1, 110, ''),
         'description' => $metaDesc,
         'url' => $url,
         'mainEntityOfPage' => ['@type' => 'WebPage', '@id' => $url],
-        'inLanguage' => 'en',
+        'inLanguage' => 'en-PH',
         'author' => $org,
         'publisher' => $org,
+        'isPartOf' => $sg->websiteRef(),
         'articleSection' => 'Philippines trivia',
         'wordCount' => $words,
     ];
+    // dates from database/data/content_dates.json (App\Support\ContentDates)
+    if (!empty($p['published'])) $article['datePublished'] = date(DATE_ATOM, $p['published']);
     if (!empty($p['modified'])) $article['dateModified'] = date(DATE_ATOM, $p['modified']);
     if ($hero) $article['image'] = \App\Support\Img::object($hero['src']) ?: url($hero['src']);
     $graph = [$article, [

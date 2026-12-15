@@ -99,28 +99,11 @@ class KeywordPageController extends Controller
             $related = $this->relatedKeywords($keyword, 8);
         }
 
-        // Build JSON-LD: breadcrumb, FAQPage (if any), ItemList of listings.
-        // Food keywords route under /food-trip not /destinations.
-        if ($keyword->category === 'food') {
-            $crumbs = [
-                ['name' => 'Home', 'url' => url('/')],
-                ['name' => 'Food Trip', 'url' => url('/food-trip')],
-                ['name' => 'Food Destinations', 'url' => url('/food-trip')],
-            ];
-        } else {
-            $crumbs = [
-                ['name' => 'Home', 'url' => url('/')],
-                ['name' => 'Destinations', 'url' => route('destinations.index')],
-            ];
-            if ($cluster) {
-                $crumbs[] = ['name' => $cluster['name'], 'url' => route('destinations.cluster', $keyword->cluster_tag)];
-            }
-        }
-        // the short form of the title ("Resort in Bulacan", not "...: Weekend Getaways Within an Hour of Manila"),
-        // with its own casing; only a bare lower-case keyword is title-cased
-        $crumbName = trim(preg_split('~:\s~', (string) $page->title, 2)[0]) ?: (string) $page->title;
-        if ($crumbName === mb_strtolower($crumbName)) $crumbName = ucwords($crumbName);
-        $crumbs[] = ['name' => $crumbName, 'url' => url($page->slug)];
+        // the trail, shared by the page hero and the BreadcrumbList (App\Support\GuideCrumbs)
+        $guideCrumbs = \App\Support\GuideCrumbs::forPage($page, $keyword, $cluster);
+        // the URL the page answers for: a near-twin page canonicalised to another one
+        // (tools/content-audit/duplicate_canonicals.php) names that one, as its <link rel="canonical"> does
+        $canonical = url($page->canonical_url ?: $page->slug);
 
         $author = $page->author_id ? RgAuthor::find($page->author_id) : null;
         $heroImageUrl = $page->og_image_path
@@ -147,17 +130,18 @@ class KeywordPageController extends Controller
             }
         }
         $jsonldParts = [
-            $schema->emit($schema->breadcrumb($crumbs)),
-            // a guide with no photo at all shares the site's default card image, as its og:image does
-            $schema->emit($schema->article($page, $author, $heroImageUrl ?: asset('images/og-default.jpg'), url($page->slug))),
+            $schema->emit($schema->breadcrumb(\App\Support\GuideCrumbs::schema($guideCrumbs))),
+            // a guide with no photo of its own has no Article image (the site's default card image only
+            // stands in as its og:image: an image must show what the page is about)
+            $schema->emit($schema->article($page, $author, $heroImageUrl, $canonical)),
         ];
         // town and province guides: the place itself, with its map position (database/data/trip_geo.json)
-        if ($dest = $schema->touristDestination($page, url($page->slug), $heroImageUrl)) $jsonldParts[] = $schema->emit($dest);
+        if ($dest = $schema->touristDestination($page, $canonical, $heroImageUrl)) $jsonldParts[] = $schema->emit($dest);
         if (!empty($faqs)) $jsonldParts[] = $schema->emit($schema->faqPage($faqs));
         if ($listings->count() > 0) $jsonldParts[] = $schema->emit($schema->itemList(collect($listings->items()), $keyword));
-        if ($reviews->isNotEmpty()) {
-            $jsonldParts[] = $schema->emit($schema->aggregateRating($keyword, $reviews, url($page->slug)));
-        }
+        // No AggregateRating: the reviews on a guide are about a destination (and the site-wide ones
+        // about no page in particular), which Google does not take for review snippets, and the
+        // same stars on hundreds of pages would be a rating of the site, not of the page.
         if ($page->schema_json) {
             $decoded = json_decode($page->schema_json, true);
             if (is_array($decoded)) $jsonldParts[] = $schema->emit($decoded);
@@ -291,7 +275,7 @@ class KeywordPageController extends Controller
             $hero['slides'] = $keep;
             return view('keyword-guide', compact(
                 'keyword', 'page', 'listings', 'faqs', 'cluster', 'related', 'parts',
-                'jsonld', 'reviews', 'restaurantListings', 'hero'
+                'jsonld', 'reviews', 'restaurantListings', 'hero', 'guideCrumbs'
             ));
         }
 
@@ -301,7 +285,7 @@ class KeywordPageController extends Controller
             'keyword', 'page', 'listings', 'listingGalleries', 'listingRatings', 'listingReviews',
             'faqs', 'cluster', 'related',
             'renderedBlocks', 'hasListingSlot', 'siblingPages', 'jsonld', 'author', 'reviews',
-            'restaurantListings', 'adventureListings', 'liveEdit', 'hero'
+            'restaurantListings', 'adventureListings', 'liveEdit', 'hero', 'guideCrumbs'
         ));
     }
 

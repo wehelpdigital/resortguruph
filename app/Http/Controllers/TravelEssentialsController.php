@@ -87,8 +87,8 @@ class TravelEssentialsController extends Controller
     {
         $items = [];
         foreach ($crumbs as $i => [$label, $u]) $items[] = ['@type' => 'ListItem', 'position' => $i + 1, 'name' => $label, 'item' => $u ?: $url];
-        // the site name from settings (config('app.name') still holds the old brand)
-        $org = ['@type' => 'Organization', 'name' => \App\Models\RgSetting::get('site_name', 'Tourist Guide Ph'), 'url' => url('/'), 'logo' => ['@type' => 'ImageObject', 'url' => url('/images/brand/icon-512.png')]];
+        // the site's publisher node (SchemaGenerator::publisher(): one @id, name, URL and logo everywhere)
+        $org = app(\App\Services\SchemaGenerator::class)->publisher();
         $article = ['@type' => 'Article', 'headline' => $title, 'description' => $desc, 'url' => $url, 'mainEntityOfPage' => ['@type' => 'WebPage', '@id' => $url],
             'inLanguage' => 'en-PH', 'datePublished' => $date, 'dateModified' => $date, 'author' => $org, 'publisher' => $org];
         // the guide's hero photo with its credit (creator, licence, Commons page) when the media library knows it
@@ -101,6 +101,6 @@ class TravelEssentialsController extends Controller
             $graph[] = ['@type' => 'FAQPage', 'mainEntity' => array_map(fn ($f) => ['@type' => 'Question', 'name' => $f['q'],
                 'acceptedAnswer' => ['@type' => 'Answer', 'text' => strip_tags($f['a'])]], $faq)];
         }
-        return '<script type="application/ld+json">' . json_encode(['@context' => 'https://schema.org', '@graph' => $graph], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) . '</script>';
+        return '<script type="application/ld+json">' . json_encode(['@context' => 'https://schema.org', '@graph' => $graph], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) . '</script>';
     }
 }

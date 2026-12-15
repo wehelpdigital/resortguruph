@@ -6616,7 +6616,7 @@ class BlockRenderer
                 '@context' => 'https://schema.org',
                 '@type' => 'FAQPage',
                 'mainEntity' => $jsonLdItems,
-            ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . '</script>';
+            ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) . '</script>';
         }
         $out .= '</section>';
         return $out;

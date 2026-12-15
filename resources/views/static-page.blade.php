@@ -4,6 +4,30 @@
 @section('meta_description') {{ $page->meta_description }} @endsection
 @section('canonical') {{ url()->current() }} @endsection
 
+@section('jsonld')
+@php
+    $spSg = app(\App\Services\SchemaGenerator::class);
+    $spLd = array_filter([
+        "\x40context" => 'https://schema.org',
+        '@type' => $page->slug === 'about' ? 'AboutPage' : 'WebPage',
+        'name' => $page->title,
+        'description' => trim((string) $page->meta_description) ?: null,
+        'url' => url()->current(),
+        'inLanguage' => 'en-PH',
+        'isPartOf' => $spSg->websiteRef(),
+        'about' => $page->slug === 'about' ? ['@id' => $spSg->home() . '#organization'] : null,
+        'publisher' => $spSg->publisher(),
+        'dateModified' => $page->updated_at ? \Carbon\Carbon::parse($page->updated_at)->toAtomString() : null,
+    ]);
+    // the visible breadcrumb (page-hero) is only on the reading-column layout, not on full-bleed block pages
+    $spCrumbs = !(strlen(trim($renderedBlocks ?? '')) > 0 && !empty($homeStyle));
+@endphp
+<script type="application/ld+json">{!! json_encode($spLd, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) !!}</script>
+@if($spCrumbs)
+{!! $spSg->emit($spSg->breadcrumb([['name' => 'Home', 'url' => url('/')], ['name' => $page->title, 'url' => url()->current()]])) !!}
+@endif
+@endsection
+
 @section('content')
 @php
     $hasBlocks = strlen(trim($renderedBlocks ?? '')) > 0;

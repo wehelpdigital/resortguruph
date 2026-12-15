@@ -42,21 +42,24 @@
         ['@type' => 'ListItem', 'position' => 2, 'name' => 'Destinations', 'item' => route('destinations.index')],
         ['@type' => 'ListItem', 'position' => 3, 'name' => $meta['name'], 'item' => route('destinations.cluster', $cluster)],
     ],
-], JSON_UNESCAPED_SLASHES) !!}
+], JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) !!}
 </script>
 <script type="application/ld+json">
 {!! json_encode([
     "\x40context" => 'https://schema.org',
     '@type' => 'CollectionPage',
     'name' => $meta['name'] . ' travel guide',
-    'description' => $meta['meta_description'],
+    'description' => $rxDesc,
     'url' => route('destinations.cluster', $cluster),
+    'inLanguage' => 'en-PH',
+    'isPartOf' => app(\App\Services\SchemaGenerator::class)->websiteRef(),
     'mainEntity' => [
         '@type' => 'ItemList',
-        'numberOfItems' => count($data['guides']),
+        // the guides listed here (the page shows more, the markup the first 20)
+        'numberOfItems' => min(20, count($data['guides'])),
         'itemListElement' => collect($data['guides'])->take(20)->values()->map(fn ($g, $i) => ['@type' => 'ListItem', 'position' => $i + 1, 'name' => $g['label'], 'url' => $g['url']])->all(),
     ],
-], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}
+], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) !!}
 </script>
 @if($data['spots'])
 <script type="application/ld+json">
@@ -70,10 +73,14 @@
             '@type' => 'TouristAttraction', 'name' => $sp['name'],
             'description' => $sp['desc'] !== '' ? $sp['desc'] : null,
             'image' => url($sp['image']),
-            'address' => $sp['location'] !== '' ? ['@type' => 'PostalAddress', 'addressLocality' => $sp['location'], 'addressRegion' => $meta['name'], 'addressCountry' => 'PH'] : null,
+            // "Vigan, Ilocos Sur": the town and its province (the region name is not an address)
+            'address' => $sp['location'] !== '' ? array_filter(['@type' => 'PostalAddress',
+                'addressLocality' => str_contains($sp['location'], ', ') ? trim(explode(', ', $sp['location'])[0]) : $sp['location'],
+                'addressRegion' => str_contains($sp['location'], ', ') ? trim(\Illuminate\Support\Arr::last(explode(', ', $sp['location']))) : null,
+                'addressCountry' => 'PH']) : null,
         ]),
     ])->all(),
-], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}
+], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) !!}
 </script>
 @endif
 @endsection

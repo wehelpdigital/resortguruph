@@ -8,7 +8,27 @@
 @section('title', $page->meta_title ?: ($page->title ?? 'Tourist Guide Ph'))
 @section('meta_description', $page->meta_description ?? '')
 @section('jsonld')
-<script type="application/ld+json">{!! json_encode(["\x40context" => 'https://schema.org', '@type' => 'BreadcrumbList', 'itemListElement' => [['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')], ['@type' => 'ListItem', 'position' => 2, 'name' => trim(\Illuminate\Support\Str::before($page->title ?? '', ':')) ?: 'Guide', 'item' => request()->url()]]], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}</script>
+<script type="application/ld+json">{!! json_encode(["\x40context" => 'https://schema.org', '@type' => 'BreadcrumbList', 'itemListElement' => [['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')], ['@type' => 'ListItem', 'position' => 2, 'name' => trim(\Illuminate\Support\Str::before($page->title ?? '', ':')) ?: 'Guide', 'item' => request()->url()]]], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) !!}</script>
+@if(!empty($hubItemList))
+@php
+    $hubLd = [
+        "\x40context" => 'https://schema.org',
+        '@type' => 'CollectionPage',
+        'name' => trim(\Illuminate\Support\Str::before($page->title ?? '', ':')) ?: ($page->meta_title ?? ''),
+        'url' => request()->url(),
+        'inLanguage' => 'en-PH',
+        'isPartOf' => app(\App\Services\SchemaGenerator::class)->websiteRef(),
+        'publisher' => app(\App\Services\SchemaGenerator::class)->publisher(),
+        'mainEntity' => [
+            '@type' => 'ItemList',
+            'numberOfItems' => count($hubItemList),
+            'itemListElement' => array_map(fn ($it, $i) => ['@type' => 'ListItem', 'position' => $i + 1, 'name' => $it['name'], 'url' => $it['url']], $hubItemList, array_keys($hubItemList)),
+        ],
+    ];
+    if (trim((string) ($page->meta_description ?? '')) !== '') $hubLd['description'] = trim($page->meta_description);
+@endphp
+<script type="application/ld+json">{!! json_encode($hubLd, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) !!}</script>
+@endif
 @endsection
 
 @if(!empty($liveEdit))

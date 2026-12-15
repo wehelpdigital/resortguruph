@@ -15,7 +15,7 @@
     'description' => 'The story, symbolism, and colours behind the ' . $siteName . ' logo, a Visayan warty pig with a backpack.',
     'url' => url('/about-the-logo'),
     'primaryImageOfPage' => asset(\App\Models\RgSetting::get('logo_style', 'modern') === 'classic' ? 'images/logo.webp' : 'images/brand/icon-512.png'),
-], JSON_UNESCAPED_SLASHES) !!}
+], JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) !!}
 </script>
 <script type="application/ld+json">
 {!! json_encode([
@@ -25,7 +25,7 @@
         ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')],
         ['@type' => 'ListItem', 'position' => 2, 'name' => 'About the Logo', 'item' => url('/about-the-logo')],
     ],
-], JSON_UNESCAPED_SLASHES) !!}
+], JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) !!}
 </script>
 @endsection
 

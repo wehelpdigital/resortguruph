@@ -21,7 +21,7 @@
         ['@type' => 'ListItem', 'position' => 2, 'name' => 'Destinations', 'item' => route('destinations.index')],
         ['@type' => 'ListItem', 'position' => 3, 'name' => $meta['name'], 'item' => route('destinations.cluster', $cluster)],
     ],
-], JSON_UNESCAPED_SLASHES) !!}
+], JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) !!}
 </script>
 <script type="application/ld+json">
 {!! json_encode([
@@ -40,7 +40,7 @@
             'url' => url($k->slug),
         ])->all(),
     ],
-], JSON_UNESCAPED_SLASHES) !!}
+], JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) !!}
 </script>
 @if(!empty($spotImages) && count($spotImages))
 <script type="application/ld+json">
@@ -61,7 +61,7 @@
                 : null,
         ]),
     ])->all(),
-], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}
+], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) !!}
 </script>
 @endif
 @endsection

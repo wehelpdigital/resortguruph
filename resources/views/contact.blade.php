@@ -4,6 +4,24 @@
 @section('meta_description') Reach the team behind {{ \App\Models\RgSetting::get('site_name', 'Tourist Guide Ph') }} for corrections, listings, partnership inquiries and travel questions. Email contact@touristguide.ph. @endsection
 @section('canonical') {{ route('contact') }} @endsection
 
+@section('jsonld')
+@php
+    $ctSg = app(\App\Services\SchemaGenerator::class);
+    $ctOrg = $ctSg->organization();
+    unset($ctOrg['@context']);
+@endphp
+<script type="application/ld+json">{!! json_encode([
+    "\x40context" => 'https://schema.org',
+    '@type' => 'ContactPage',
+    'name' => 'Contact ' . $ctSg->siteName(),
+    'url' => route('contact'),
+    'inLanguage' => 'en-PH',
+    'isPartOf' => $ctSg->websiteRef(),
+    'mainEntity' => $ctOrg,
+], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) !!}</script>
+{!! $ctSg->emit($ctSg->breadcrumb([['name' => 'Home', 'url' => url('/')], ['name' => 'Contact', 'url' => route('contact')]])) !!}
+@endsection
+
 @section('content')
 @php
     $hasBlocks = strlen(trim($renderedBlocks ?? '')) > 0;

@@ -382,11 +382,23 @@ class HubItems
         return (bool) (self::content($hub, $slug)['written'] ?? false);
     }
 
-    /** Last change of the hub's content file (for dateModified / lastmod). */
+    /** Last change of the hub's content file. */
     public static function contentModified(string $hub): ?int
     {
         $file = database_path('data/hub_items/' . $hub . '.json');
-        return is_file($file) ? (int) filemtime($file) : null;
+        return is_file($file) ? \App\Support\ContentDates::modified($file) : null;
+    }
+
+    /** Last change of one item's page (dateModified / lastmod), from App\Support\ContentDates. */
+    public static function itemModified(string $hub, string $slug): ?int
+    {
+        return \App\Support\ContentDates::modified(database_path('data/hub_items/' . $hub . '.json'), $slug);
+    }
+
+    /** When one item's page was first published (datePublished), or null. */
+    public static function itemPublished(string $hub, string $slug): ?int
+    {
+        return \App\Support\ContentDates::published(database_path('data/hub_items/' . $hub . '.json'), $slug);
     }
 
     /** Every written item page: [['hub', 'slug', 'url', 'modified']] (for the sitemap). */
@@ -398,7 +410,7 @@ class HubItems
             foreach (self::categories($hub) as $cat) foreach ($cat['items'] ?? [] as $it) $known[(string) ($it['slug'] ?? '')] = true;
             foreach (array_keys(self::contentFile($hub)) as $slug) {
                 if (!isset($known[$slug]) || !self::written($hub, (string) $slug)) continue;
-                $out[] = ['hub' => $hub, 'slug' => (string) $slug, 'url' => self::url($hub, (string) $slug), 'modified' => self::contentModified($hub)];
+                $out[] = ['hub' => $hub, 'slug' => (string) $slug, 'url' => self::url($hub, (string) $slug), 'modified' => self::itemModified($hub, (string) $slug)];
             }
         }
         return $out;

@@ -38,7 +38,8 @@ class HubItemController extends Controller
             'towns' => HubItems::towns($hub, $it, $content, 12),
             'url' => url(HubItems::url($hub, $item)),
             'hubUrl' => url(HubItems::hubUrl($hub)),
-            'modified' => HubItems::contentModified($hub),
+            'modified' => HubItems::itemModified($hub, $item),
+            'published' => HubItems::itemPublished($hub, $item),
         ]);
     }
 }

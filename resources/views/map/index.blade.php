@@ -200,8 +200,8 @@
     $home = url('/');
     $ld = ["\x40context" => 'https://schema.org', '@graph' => [
         [
-            '@type' => 'WebPage', 'name' => $title, 'description' => $metaDesc, 'url' => $url, 'inLanguage' => 'en',
-            'isPartOf' => ['@type' => 'WebSite', 'name' => 'Tourist Guide Ph', 'url' => $home],
+            '@type' => 'WebPage', 'name' => $title, 'description' => $metaDesc, 'url' => $url, 'inLanguage' => 'en-PH',
+            'isPartOf' => app(\App\Services\SchemaGenerator::class)->websiteRef(),
             'about' => ['@type' => 'Country', 'name' => 'Philippines'],
         ],
         [

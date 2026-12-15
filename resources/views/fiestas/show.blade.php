@@ -12,7 +12,8 @@
 
 @section('content')
 @include('partials.page-hero', [
-    'slides' => $fiesta->coverUrl() !== '' ? [['src' => $fiesta->coverUrl(), 'alt' => $fiesta->name . ($place ? ', ' . $place : '')]] : [],
+    // a stand-in photo of the town (no cover of its own) is described as the place, not as the festival
+    'slides' => $fiesta->coverUrl() !== '' ? [['src' => $fiesta->coverUrl(), 'alt' => $fiesta->hasOwnCover() ? $fiesta->name . ($place ? ', ' . $place : '') : (\App\Support\Img::altFor($fiesta->coverUrl()) ?: $place)]] : [],
     'crumbs' => [['Home', url('/')], ['Festivals', route('fiestas.index')], [$fiesta->name, null]],
     'kicker' => $fiesta->regionLabel() . ($place ? ' · ' . $place : ''),
     'title' => $fiesta->h1 ?: $fiesta->name,
@@ -79,40 +80,48 @@
 @endif
 
 @php
-    $ld = [
+    // Structured data: an Article about the festival and its town. Not an Event: a fiesta page knows the
+    // month (or that the date moves), not the days of the next edition, and an Event needs a full start
+    // date (a year-month or a missing date would read as a one-day event on the 1st, or as invalid).
+    $sg = app(\App\Services\SchemaGenerator::class);
+    $fUrl = route('fiestas.show', $fiesta->slug);
+    $fAuthor = $fiesta->author_id ? \App\Models\RgAuthor::find($fiesta->author_id) : null;
+    $ld = array_filter([
         "\x40context" => 'https://schema.org',
-        '@type' => 'Event',
-        'name' => $fiesta->name,
-        'description' => $fiesta->summary,
-        'url' => route('fiestas.show', $fiesta->slug),
-        'location' => [
+        '@type' => 'Article',
+        'headline' => $fiesta->h1 ?: $fiesta->name,
+        'description' => $fiesta->meta_description ?: $fiesta->summary,
+        'url' => $fUrl,
+        'mainEntityOfPage' => ['@type' => 'WebPage', '@id' => $fUrl],
+        'datePublished' => optional($fiesta->published_at ?? $fiesta->created_at)->toIso8601String(),
+        'dateModified' => optional($fiesta->updated_at)->toIso8601String(),
+        'inLanguage' => 'en-PH',
+        'author' => $fAuthor ? $sg->person($fAuthor) : $sg->publisher(),
+        'publisher' => $sg->publisher(),
+        'isPartOf' => $sg->websiteRef(),
+        'about' => array_filter([
             '@type' => 'Place',
-            'name' => trim(($fiesta->city_or_town ?? '') . ($fiesta->province ? (', ' . $fiesta->province) : '')) . ', Philippines',
-            'address' => [
+            'name' => trim(($fiesta->city_or_town ?? '') . ($fiesta->province ? (($fiesta->city_or_town ? ', ' : '') . $fiesta->province) : '')) . ', Philippines',
+            'address' => array_filter([
                 '@type' => 'PostalAddress',
-                'addressLocality' => $fiesta->city_or_town,
-                'addressRegion' => $fiesta->province,
+                'addressLocality' => $fiesta->city_or_town ?: null,
+                'addressRegion' => $fiesta->province ?: null,
                 'addressCountry' => 'PH',
-            ],
-        ],
-    ];
-    // the fiesta month is known, not the exact days: the next run as a year-month date (ISO 8601, e.g. 2027-02)
-    if ($fiesta->month) {
-        $fy = (int) now()->format('Y') + ((int) $fiesta->month < (int) now()->format('n') ? 1 : 0);
-        $ld['startDate'] = sprintf('%04d-%02d', $fy, (int) $fiesta->month);
-        $ld['endDate'] = $ld['startDate'];
-        $ld['eventAttendanceMode'] = 'https://schema.org/OfflineEventAttendanceMode';
-    }
-    // the cover with its photo credit (creator, licence, Commons page) when the media library knows it
-    if ($fiesta->coverUrl() !== '') $ld['image'] = \App\Support\Img::object($fiesta->coverUrl(), $fiesta->name . ($place ? ', ' . $place : ''));
+            ]),
+        ]),
+    ], fn ($v) => $v !== null && $v !== '' && $v !== []);
+    // the festival's own cover with its photo credit; a stand-in photo of the town (RgFiesta::coverUrl()
+    // when the fiesta has none) is not the festival, so it keeps the library's own caption of the place
+    $fCover = $fiesta->coverUrl();
+    if ($fCover !== '') $ld['image'] = \App\Support\Img::object($fCover, $fiesta->hasOwnCover() ? $fiesta->name . ($place ? ', ' . $place : '') : '');
     $crumbLd = ["\x40context" => 'https://schema.org', '@type' => 'BreadcrumbList', 'itemListElement' => [
         ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')],
         ['@type' => 'ListItem', 'position' => 2, 'name' => 'Festivals', 'item' => route('fiestas.index')],
-        ['@type' => 'ListItem', 'position' => 3, 'name' => $fiesta->name, 'item' => route('fiestas.show', $fiesta->slug)],
+        ['@type' => 'ListItem', 'position' => 3, 'name' => $fiesta->name, 'item' => $fUrl],
     ]];
 @endphp
-<script type="application/ld+json">{!! json_encode($ld, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}</script>
-<script type="application/ld+json">{!! json_encode($crumbLd, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}</script>
+<script type="application/ld+json">{!! json_encode($ld, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) !!}</script>
+<script type="application/ld+json">{!! json_encode($crumbLd, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) !!}</script>
 
 @push('head')
 <style>

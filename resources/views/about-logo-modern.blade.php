@@ -15,7 +15,7 @@
     'description' => 'The meaning behind the ' . $siteName . ' logo: a guide pin, a sunset, an island with a coconut palm, and the sea.',
     'url' => url('/about-the-logo'),
     'primaryImageOfPage' => asset('images/brand/icon-512.png'),
-], JSON_UNESCAPED_SLASHES) !!}
+], JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) !!}
 </script>
 @endsection
 

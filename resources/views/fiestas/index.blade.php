@@ -203,7 +203,7 @@
         'name' => 'Philippine Fiestas and Festivals Guide',
         'url' => route('fiestas.index'),
         'inLanguage' => 'en-PH',
-        'isPartOf' => ['@type' => 'WebSite', 'name' => \App\Models\RgSetting::get('site_name', 'Tourist Guide Ph'), 'url' => url('/')],
+        'isPartOf' => app(\App\Services\SchemaGenerator::class)->websiteRef(),
         'mainEntity' => [
             '@type' => 'ItemList',
             'numberOfItems' => $all->count(),
@@ -212,9 +212,10 @@
     ];
     $fzCrumbs = ["\x40context" => 'https://schema.org', '@type' => 'BreadcrumbList', 'itemListElement' => [
         ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')],
-        ['@type' => 'ListItem', 'position' => 2, 'name' => 'Festivals', 'item' => route('fiestas.index')],
+        ['@type' => 'ListItem', 'position' => 2, 'name' => 'Things to Do', 'item' => route('activities.index')],
+        ['@type' => 'ListItem', 'position' => 3, 'name' => 'Fiestas and Festivals', 'item' => route('fiestas.index')],
     ]];
 @endphp
-<script type="application/ld+json">{!! json_encode($fzLd, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}</script>
-<script type="application/ld+json">{!! json_encode($fzCrumbs, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}</script>
+<script type="application/ld+json">{!! json_encode($fzLd, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) !!}</script>
+<script type="application/ld+json">{!! json_encode($fzCrumbs, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) !!}</script>
 @endsection

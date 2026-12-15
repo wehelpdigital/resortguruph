@@ -37,7 +37,9 @@ class HistoryTrails
             $p = json_decode((string) file_get_contents($file), true);
             if (!is_array($p) || empty($p['slug']) || empty($p['stops'])) continue;
             $p['kind'] = ($p['kind'] ?? '') === 'journey' ? 'journey' : 'places';
-            $p['modified'] = filemtime($file) ?: null;
+            // dates from database/data/content_dates.json (App\Support\ContentDates), not the file time
+            $p['modified'] = \App\Support\ContentDates::modified($file);
+            $p['published'] = \App\Support\ContentDates::published($file);
             $p['order'] = $order[$p['slug']] ?? 99;
             $out[$p['slug']] = $p;
         }
@@ -62,7 +64,8 @@ class HistoryTrails
         if ($hub !== null) return $hub;
         $file = database_path('data/history/_hub.json');
         $hub = is_file($file) ? (json_decode((string) file_get_contents($file), true) ?: []) : [];
-        $hub['modified'] = is_file($file) ? filemtime($file) : null;
+        $hub['modified'] = \App\Support\ContentDates::modified($file);
+        $hub['published'] = \App\Support\ContentDates::published($file);
         return $hub;
     }
 

@@ -85,14 +85,8 @@
     $placeName = $cluster['name'] ?? $properTitle($keyword->phrase);
 
     // ---- hero ----
-    $crumbs = [['Home', url('/')]];
-    if ($isFood) {
-        $crumbs[] = ['Food Trip', url('/food-trip')];
-    } else {
-        $crumbs[] = ['Destinations', route('destinations.index')];
-        if ($cluster) $crumbs[] = [$cluster['name'], route('destinations.cluster', $keyword->cluster_tag)];
-    }
-    $crumbs[] = [$properTitle($keyword->phrase), null];
+    // the trail is App\Support\GuideCrumbs (the BreadcrumbList JSON-LD uses the same one)
+    $crumbs = \App\Support\GuideCrumbs::visible($guideCrumbs ?? []);
 
     // When the eyebrow just repeats the H1, show where the place is instead.
     $kicker = mb_strtolower(trim($eyebrowText)) === mb_strtolower(trim($h1Display))

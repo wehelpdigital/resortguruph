@@ -42,6 +42,15 @@ class RgFiesta extends Model
         9 => 'September', 10 => 'October', 11 => 'November', 12 => 'December',
     ];
 
+    /** True when the fiesta has a usable cover of its own (coverUrl() is then that photo, not a town stand-in). */
+    public function hasOwnCover(): bool
+    {
+        $path = (string) $this->cover_image_path;
+        if ($path === '') return false;
+        $url = str_starts_with($path, 'http') || str_starts_with($path, '/storage/') ? $path : '/storage/' . ltrim($path, '/');
+        return \App\Support\GuideHtml::usable($url);
+    }
+
     public function coverUrl(): string
     {
         $path = (string) $this->cover_image_path;

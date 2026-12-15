@@ -68,6 +68,26 @@ trait RendersBlockableHub
             'page' => $page,
             'renderedBlocks' => $rendered,
             'liveEdit' => $liveEdit,
+            'hubItemList' => $liveEdit ? [] : $this->hubItemList($slug, $rendered),
         ]);
+    }
+
+    /**
+     * The item pages the rendered hub links to, in page order ([['name', 'url']]), for the
+     * CollectionPage ItemList: only written pages, and only those whose card is on the page.
+     */
+    protected function hubItemList(string $hub, string $html): array
+    {
+        $base = \App\Services\HubItems::hubUrl($hub);
+        if ($base === '' || !preg_match_all('~href="' . preg_quote($base, '~') . '/([a-z0-9-]+)"~', $html, $m)) return [];
+        $out = [];
+        foreach (array_unique($m[1]) as $slug) {
+            $found = \App\Services\HubItems::find($hub, $slug);
+            if (!$found || !\App\Services\HubItems::written($hub, $slug)) continue;
+            $name = trim((string) ($found['item']['name'] ?? ''));
+            if ($name === '') continue;
+            $out[] = ['name' => $name, 'url' => url(\App\Services\HubItems::url($hub, $slug))];
+        }
+        return $out;
     }
 }

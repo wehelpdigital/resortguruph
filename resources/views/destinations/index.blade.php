@@ -634,7 +634,7 @@
 @endpush
 
 @push('scripts')
-<script id="rg-dest-search-data" type="application/json">{!! json_encode($searchIndex, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) !!}</script>
+<script id="rg-dest-search-data" type="application/json">{!! json_encode($searchIndex, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) !!}</script>
 <script>
 (function () {
     const root = document.querySelector('[data-rg-search]');

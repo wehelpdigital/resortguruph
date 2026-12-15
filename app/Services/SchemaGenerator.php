@@ -11,39 +11,66 @@ use Illuminate\Support\Collection;
 
 class SchemaGenerator
 {
+    /** The site's home URL with a trailing slash, for the @id of the site-wide nodes. */
+    public static function home(): string
+    {
+        return rtrim(url('/'), '/') . '/';
+    }
+
+    public static function siteName(): string
+    {
+        return (string) RgSetting::get('site_name', 'Tourist Guide Ph');
+    }
+
+    /**
+     * The publisher of every page: one Organization with a stable @id (home URL + #organization),
+     * the same name, URL and logo everywhere. Pages other than the homepage print it in full as
+     * their publisher, so it can be read on its own.
+     */
+    public function publisher(): array
+    {
+        return [
+            '@type' => 'Organization',
+            '@id' => self::home() . '#organization',
+            'name' => self::siteName(),
+            'url' => self::home(),
+            'logo' => ['@type' => 'ImageObject', 'url' => url('/images/brand/icon-512.png'), 'width' => 512, 'height' => 512],
+        ];
+    }
+
+    /** The WebSite a page belongs to (its isPartOf), by @id. */
+    public function websiteRef(): array
+    {
+        return ['@type' => 'WebSite', '@id' => self::home() . '#website', 'name' => self::siteName(), 'url' => self::home()];
+    }
+
     public function organization(): array
     {
-        $name = RgSetting::get('site_name', 'Tourist Guide Ph');
-        $url = config('app.url', url('/'));
-        return [
-            '@context' => 'https://schema.org',
-            '@type' => 'Organization',
-            'name' => $name,
-            'url' => $url,
-            'logo' => url('/images/brand/icon-512.png'),
-            'sameAs' => array_values(array_filter([
-                RgSetting::get('social_facebook'),
-                RgSetting::get('social_instagram'),
-                RgSetting::get('social_twitter'),
-            ])),
-        ];
+        $sameAs = array_values(array_filter(array_map(fn ($k) => trim((string) RgSetting::get($k)), ['social_facebook', 'social_instagram', 'social_twitter'])));
+        return array_filter(['@context' => 'https://schema.org'] + $this->publisher() + [
+            'email' => 'contact@touristguide.ph',
+            'sameAs' => $sameAs,
+        ], fn ($v) => $v !== [] && $v !== '' && $v !== null);
     }
 
     public function website(): array
     {
-        $url = config('app.url', url('/'));
-        $name = RgSetting::get('site_name', 'Tourist Guide Ph');
+        $url = self::home();
         return [
             '@context' => 'https://schema.org',
             '@type' => 'WebSite',
-            'name' => $name,
+            '@id' => $url . '#website',
+            'name' => self::siteName(),
+            'alternateName' => 'TouristGuide.ph',
             'url' => $url,
+            'inLanguage' => 'en-PH',
+            'publisher' => ['@id' => $url . '#organization'],
             'potentialAction' => [
                 '@type' => 'SearchAction',
                 'target' => [
                     '@type' => 'EntryPoint',
                     // any page opened with ?q= shows the site search with that query (public-header.blade.php)
-                    'urlTemplate' => rtrim($url, '/') . '/?q={search_term_string}',
+                    'urlTemplate' => $url . '?q={search_term_string}',
                 ],
                 'query-input' => 'required name=search_term_string',
             ],
@@ -139,7 +166,7 @@ class SchemaGenerator
                 return [
                     '@type' => 'ListItem',
                     'position' => $idx + 1,
-                    'item' => [
+                    'item' => array_filter([
                         '@type' => 'LodgingBusiness',
                         'name' => $r->name,
                         'url' => url('/listing/' . $r->slug),
@@ -150,7 +177,7 @@ class SchemaGenerator
                             'addressRegion' => $r->province,
                             'addressCountry' => 'PH',
                         ]),
-                    ],
+                    ], fn ($v) => $v !== null && $v !== ''),
                 ];
             })->filter()->values()->all(),
         ];
@@ -163,7 +190,6 @@ class SchemaGenerator
      */
     public function article(\App\Models\RgSeoPage $page, ?\App\Models\RgAuthor $author, ?string $imageUrl, string $url): array
     {
-        $org = $this->organization();
         $schema = [
             '@context' => 'https://schema.org',
             '@type' => 'Article',
@@ -173,33 +199,37 @@ class SchemaGenerator
             'mainEntityOfPage' => ['@type' => 'WebPage', '@id' => $url],
             'datePublished' => optional($page->published_at ?? $page->created_at)->toIso8601String(),
             'dateModified' => optional($page->updated_at)->toIso8601String(),
-            'publisher' => [
-                '@type' => 'Organization',
-                'name' => $org['name'],
-                'logo' => ['@type' => 'ImageObject', 'url' => $org['logo']],
-            ],
+            'publisher' => $this->publisher(),
+            'isPartOf' => $this->websiteRef(),
             'inLanguage' => 'en-PH',
         ];
         if ($author) {
-            // there is no author page (/author/{slug} is a 404), so no url
-            $schema['author'] = array_filter([
-                '@type' => 'Person',
-                'name' => $author->name,
-                'image' => \App\Support\Img::absolute((string) $author->avatarUrl()) ?: null,
-                'jobTitle' => $author->role ?: null,
-                'description' => $author->bio ?: null,
-                'sameAs' => array_values(array_filter([
-                    $author->instagram ? 'https://instagram.com/' . ltrim($author->instagram, '@') : null,
-                    $author->facebook ? (str_contains($author->facebook, 'http') ? $author->facebook : 'https://facebook.com/' . $author->facebook) : null,
-                ])),
-            ]);
+            $schema['author'] = $this->person($author);
         } else {
-            $schema['author'] = ['@type' => 'Organization', 'name' => $org['name']];
+            $schema['author'] = $this->publisher();
         }
         if ($imageUrl) {
             $schema['image'] = $this->image($imageUrl);
         }
         return array_filter($schema, fn($v) => $v !== null && $v !== '' && $v !== []);
+    }
+
+    /**
+     * The writer who signs a guide or post, the same node (and @id) on every page they sign.
+     * There is no author page (/author/{slug} is a 404), so no url.
+     */
+    public function person(\App\Models\RgAuthor $author): array
+    {
+        return array_filter([
+            '@type' => 'Person',
+            '@id' => self::home() . '#author-' . \Illuminate\Support\Str::slug((string) $author->name),
+            'name' => $author->name,
+            'image' => \App\Support\Img::absolute((string) $author->avatarUrl()) ?: null,
+            'jobTitle' => $author->role ?: null,
+            'description' => $author->bio ?: null,
+            // no sameAs: the profile handles are not confirmed to belong to the byline, and a sameAs
+            // to someone else's account would say the writer is that person
+        ], fn ($v) => $v !== null && $v !== '' && $v !== []);
     }
 
     /**
@@ -297,7 +327,6 @@ class SchemaGenerator
 
     public function blogPosting(RgBlogPost $post, ?\App\Models\RgAuthor $author = null): array
     {
-        $org = $this->organization();
         $url = route('blog.show', $post->slug);
         $published = $post->published_at ? \Carbon\Carbon::parse($post->published_at) : $post->created_at;
         $schema = [
@@ -310,16 +339,10 @@ class SchemaGenerator
             'url' => $url,
             'mainEntityOfPage' => ['@type' => 'WebPage', '@id' => $url],
             'inLanguage' => 'en-PH',
-            'publisher' => [
-                '@type' => 'Organization',
-                'name' => $org['name'],
-                'url' => $org['url'],
-                'logo' => ['@type' => 'ImageObject', 'url' => $org['logo']],
-            ],
+            'publisher' => $this->publisher(),
+            'isPartOf' => $this->websiteRef(),
             // the persona who signs the post (rg_author_id), else the site
-            'author' => $author
-                ? array_filter(['@type' => 'Person', 'name' => $author->name, 'image' => \App\Support\Img::absolute((string) $author->avatarUrl()) ?: null, 'jobTitle' => $author->role ?: null])
-                : ['@type' => 'Organization', 'name' => $org['name'], 'url' => $org['url']],
+            'author' => $author ? $this->person($author) : $this->publisher(),
         ];
         $tags = array_values(array_filter(array_map('trim', preg_split('/[,;]/', (string) $post->tags))));
         if ($tags) $schema['keywords'] = implode(', ', array_slice($tags, 0, 10));
@@ -351,6 +374,7 @@ class SchemaGenerator
 
     public function emit(array $schema): string
     {
-        return '<script type="application/ld+json">' . json_encode($schema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) . '</script>';
+        // JSON_HEX_TAG: a "</script>" typed into an FAQ answer or the admin's custom schema cannot end the tag
+        return '<script type="application/ld+json">' . json_encode($schema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) . '</script>';
     }
 }

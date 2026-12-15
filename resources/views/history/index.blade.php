@@ -149,8 +149,8 @@
             'name' => $h1,
             'description' => $metaDesc,
             'url' => $url,
-            'inLanguage' => 'en',
-            'isPartOf' => ['@type' => 'WebSite', 'name' => 'Tourist Guide Ph', 'url' => $home],
+            'inLanguage' => 'en-PH',
+            'isPartOf' => app(\App\Services\SchemaGenerator::class)->websiteRef(),
         ],
         [
             '@type' => 'ItemList',

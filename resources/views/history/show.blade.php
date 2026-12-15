@@ -307,20 +307,35 @@
 
 @php
     $home = url('/');
-    $org = ['@type' => 'Organization', 'name' => 'Tourist Guide Ph', 'url' => $home, 'logo' => ['@type' => 'ImageObject', 'url' => asset('images/brand/apple-touch-icon.png')]];
+    $sg = app(\App\Services\SchemaGenerator::class);
+    $org = $sg->publisher();
     $article = [
         '@type' => 'Article',
         'headline' => \Illuminate\Support\Str::limit($h1, 110, ''),
         'description' => $metaDesc,
         'url' => $url,
         'mainEntityOfPage' => ['@type' => 'WebPage', '@id' => $url],
-        'inLanguage' => 'en',
+        'inLanguage' => 'en-PH',
         'author' => $org,
         'publisher' => $org,
+        'isPartOf' => $sg->websiteRef(),
         'articleSection' => 'Philippine history',
         'wordCount' => $words,
-        'about' => array_values(array_filter([(string) ($p['era'] ?? ''), (string) ($p['period'] ?? '')])),
     ];
+    if (!empty($p['era'])) $article['about'] = ['@type' => 'Thing', 'name' => (string) $p['era']];
+    // the years the trail covers, as an ISO 8601 interval ("1898 to 1946" -> 1898/1946, "April 1942" -> 1942-04,
+    // "1899 to the present" -> 1899/..); periods without a year ("Prehistory to 1521") are left out
+    $period = trim((string) ($p['period'] ?? ''));
+    $isoYear = function (string $t): ?string {
+        $t = trim($t);
+        if (preg_match('~^(\d{4})$~', $t, $m)) return $m[1];
+        if (preg_match('~^(January|February|March|April|May|June|July|August|September|October|November|December) (\d{4})$~', $t, $m)) return $m[2] . '-' . sprintf('%02d', (int) date('n', strtotime($m[1] . ' 1 2000')));
+        if (preg_match('~^the present$~i', $t)) return '..';
+        return null;
+    };
+    $ends = array_map($isoYear, explode(' to ', $period, 2));
+    if ($period !== '' && !in_array(null, $ends, true) && $ends[0] !== '..') $article['temporalCoverage'] = implode('/', $ends);
+    if (!empty($p['published'])) $article['datePublished'] = date(DATE_ATOM, $p['published']);
     if (!empty($p['modified'])) $article['dateModified'] = date(DATE_ATOM, $p['modified']);
     if ($hero) $article['image'] = Img::object($hero['src']) ?: url($hero['src']);
     $ldStops = [];

@@ -269,20 +269,10 @@
 
 @php
     $home = url('/');
-    $org = ['@type' => 'Organization', 'name' => 'Tourist Guide Ph', 'url' => $home, 'logo' => ['@type' => 'ImageObject', 'url' => asset('images/brand/apple-touch-icon.png')]];
-    $licenseUrl = function (string $credit): ?string {
-        if (preg_match('~\bCC0\b|public domain~i', $credit)) return 'https://creativecommons.org/publicdomain/zero/1.0/';
-        if (preg_match('~CC[ -]?(BY(?:-NC)?(?:-SA|-ND)?)[ -]?(\d\.\d)~i', $credit, $m)) return 'https://creativecommons.org/licenses/' . strtolower($m[1]) . '/' . $m[2] . '/';
-        return null;
-    };
-    $images = [];
-    foreach ($credited as $p) {
-        $img = ['@type' => 'ImageObject', 'contentUrl' => url($p['src']), 'url' => url($p['src']), 'caption' => $p['caption'] !== '' ? $p['caption'] : $name, 'creditText' => preg_replace('~^Photo:\s*~i', '', $p['credit'])];
-        if (preg_match('~^Photo:\s*([^,]+),~i', $p['credit'], $m) && !preg_match('~^(unknown|wikimedia)~i', trim($m[1]))) $img['creator'] = ['@type' => 'Person', 'name' => trim($m[1])];
-        if ($lic = $licenseUrl($p['credit'])) $img['license'] = $lic;
-        if ($p['source_url'] !== '') $img['acquireLicensePage'] = $p['source_url'];
-        $images[] = $img;
-    }
+    $sg = app(\App\Services\SchemaGenerator::class);
+    $org = $sg->publisher();
+    // each credited photo as an ImageObject with its size, creator, licence and Commons / Flickr page
+    $images = array_values(array_filter(array_map(fn ($p) => \App\Support\Img::object($p['src'], $p['caption'] !== '' ? $p['caption'] : $name), $credited)));
     $graph = [];
     $article = [
         '@type' => 'Article',
@@ -291,12 +281,14 @@
         'description' => $metaDesc,
         'url' => $url,
         'mainEntityOfPage' => ['@type' => 'WebPage', '@id' => $url],
-        'inLanguage' => 'en',
+        'inLanguage' => 'en-PH',
         'author' => $org,
         'publisher' => $org,
+        'isPartOf' => $sg->websiteRef(),
         'about' => ['@type' => 'Thing', 'name' => $name],
         'articleSection' => $cfg['label'],
     ];
+    if (!empty($published)) $article['datePublished'] = date(DATE_ATOM, $published);
     if ($modified) $article['dateModified'] = date(DATE_ATOM, $modified);
     if ($images) $article['image'] = $images;
     if ($written) $article['wordCount'] = $words;
