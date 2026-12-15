@@ -1,0 +1,14 @@
+[
+    {"slug": "jose-rizal", "name": "José Rizal", "qid": "Q1500", "pattern": "\\b(jose|dr\\.?|gat)\\s+(p\\.\\s+|protasio\\s+)?rizal\\b|\\brizal('s)?\\s+(shrine|monument|house|museum|family)|\\b(si|ni|kay)\\s+rizal\\b|\\brizal\\s+(stayed|visited|lived|wrote|studied|was|landed|arrived)|noli me tangere|el filibusterismo|la liga filipina", "not": "\\brizal\\s+(avenue|street|st\\.|boulevard|province)|lalawigan ng rizal|province of rizal|paciano"},
+    {"slug": "andres-bonifacio", "name": "Andrés Bonifacio", "qid": "Q313604", "pattern": "\\bandres bonifacio\\b|\\bbonifacio\\b|\\bsupremo\\b", "not": "fort bonifacio|bonifacio (global|high street|drive|street|avenue)|procopio bonifacio|ciriaco bonifacio"},
+    {"slug": "emilio-jacinto", "name": "Emilio Jacinto", "qid": "Q1337493", "pattern": "\\bemilio jacinto\\b|\\bjacinto\\b|dimasilaw|kartilya|ang kalayaan", "not": "jacinto zamora"},
+    {"slug": "emilio-aguinaldo", "name": "Emilio Aguinaldo", "qid": "Q188939", "pattern": "\\baguinaldo\\b", "not": "baldomero aguinaldo|crispulo aguinaldo|aguinaldo (highway|street|avenue|boulevard|blvd)"},
+    {"slug": "apolinario-mabini", "name": "Apolinario Mabini", "qid": "Q318481", "pattern": "\\bmabini\\b", "not": "(town|municipality|bayan) of mabini|bayan ng mabini|mabini,? (batangas|bohol|davao|pangasinan|compostela)|mabini (street|st\\.|avenue)"},
+    {"slug": "gregorio-del-pilar", "name": "Gregorio del Pilar", "qid": "Q738506", "pattern": "gregorio del pilar|\\bgoyo\\b|tirad pass|pasong tirad", "not": ""},
+    {"slug": "marcelo-h-del-pilar", "name": "Marcelo H. del Pilar", "qid": "Q312542", "pattern": "marcelo h\\.? del pilar|marcelo hilario del pilar|plaridel|diariong tagalog|la solidaridad", "not": ""},
+    {"slug": "graciano-lopez-jaena", "name": "Graciano López Jaena", "qid": "Q3550192", "pattern": "lopez jaena|la solidaridad", "not": ""},
+    {"slug": "antonio-luna", "name": "Antonio Luna", "qid": "Q602912", "pattern": "antonio luna|\\bheneral luna\\b|\\bgeneral luna\\b|la independencia", "not": ""},
+    {"slug": "melchora-aquino", "name": "Melchora Aquino", "qid": "Q464120", "pattern": "melchora aquino|tandang sora", "not": ""},
+    {"slug": "gabriela-silang", "name": "Gabriela Silang", "qid": "Q464337", "pattern": "gabriela silang|\\bgabriela\\b|diego silang", "not": ""},
+    {"slug": "lapulapu", "name": "Lapulapu", "qid": "Q216275", "pattern": "lapu.?lapu|\\bcilapulapu\\b|battle of mactan|labanan sa mactan", "not": "lapu-lapu city|lungsod ng lapu-lapu"}
+]

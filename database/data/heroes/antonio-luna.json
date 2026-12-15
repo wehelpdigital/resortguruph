@@ -1,0 +1,734 @@
+{
+  "slug": "antonio-luna",
+  "name": "Antonio Luna",
+  "short_name": "Antonio Luna",
+  "full_name": "Antonio Narciso Luna de San Pedro y Novicio Ancheta",
+  "wikidata": "Q602912",
+  "wikipedia": "https://en.wikipedia.org/wiki/Antonio_Luna",
+  "role": "Pharmacist, journalist and general",
+  "born": {
+    "date": "29 October 1866",
+    "place": "San Nicolas, Manila"
+  },
+  "died": {
+    "date": "5 June 1899",
+    "place": "Cabanatuan, Nueva Ecija",
+    "how": "killed by soldiers of the presidential guard"
+  },
+  "h1": "Antonio Luna: His Life, the Places and the Markers",
+  "meta_title": "Antonio Luna: Life Path, Places to Visit and Markers",
+  "meta_description": "Antonio Luna's path from Manila to Cabanatuan, the museum, churches and battle sites tied to him, and the historical markers that remember him.",
+  "card_blurb": "The pharmacist and writer from Manila who founded La Independencia and led the army in Central Luzon until he was killed at Cabanatuan in 1899.",
+  "hero_photo": "/storage/rg-media/places/juan-luna-shrine-juan-and-antonio-luna-museum-badoc.jpg",
+  "era": "Philippine-American War",
+  "checked": "December 2026",
+  "intro": "Antonio Luna (1866 to 1899) was a pharmacist, writer and soldier from Manila, and a general of the Philippine army in the war against the United States. Trained as a chemist in Barcelona, Madrid and Paris, he wrote for La Solidaridad, came home to work in the Municipal Laboratory of Manila, and was jailed and sent to Spain after the revolution broke out in 1896. Back home in 1898, he founded the newspaper La Independencia, sat in the Malolos Congress and set up a military academy. In 1899 he led the defense of Central Luzon against the American advance.\n\nOn 5 June 1899 he and his aide, Colonel Francisco Román, were killed by soldiers of the presidential guard on the plaza of Cabanatuan, Nueva Ecija. Who was behind the killing is still argued over, and where his remains lie today is not known.\n\nThis page follows his life from Manila to Cabanatuan, then lists the places a traveler can visit, from the Juan and Antonio Luna Museum in Badoc, Ilocos Norte, to the churches and markers of Nueva Ecija, Pampanga, Bulacan and Metro Manila.",
+  "highlights": [
+    {
+      "big": "1866",
+      "label": "Born in Manila on 29 October"
+    },
+    {
+      "big": "1898",
+      "label": "First issue of La Independencia on 3 September"
+    },
+    {
+      "big": "1899",
+      "label": "Killed at Cabanatuan on 5 June"
+    },
+    {
+      "big": "2016",
+      "label": "Juan and Antonio Luna Museum in Badoc reopened on 27 April"
+    }
+  ],
+  "life": [
+    {
+      "name": "Birthplace of General Antonio Luna, Urbiztondo Street",
+      "town": "Manila",
+      "province": "Metro Manila",
+      "country": "Philippines",
+      "lat": 14.59829,
+      "lng": 120.9723,
+      "coord_note": "position of the listed 1967 marker (Q38250202)",
+      "date": "29 October 1866",
+      "year": 1866,
+      "title": "Born in San Nicolas, Manila",
+      "story": "Antonio Luna was born on Calle Urbiztondo in San Nicolas, Manila, on 29 October 1866, the youngest of seven children. His father came from Badoc, Ilocos Norte, and his mother from Namacpacan, La Union; his older brother Juan became a painter. He earned a Bachelor of Arts at the Ateneo Municipal de Manila in 1881. His later pen name, Taga-ilog, refers to his birthplace by the Pasig River.",
+      "today": "A 1967 marker stands at the site; the NHCP registry gives the address as 457 Urbiztondo Street, while the marker itself says 843.",
+      "marker": "Q38250202",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        1,
+        11,
+        27
+      ]
+    },
+    {
+      "name": "Barcelona, Madrid and Paris",
+      "town": "Madrid",
+      "province": "Community of Madrid",
+      "country": "Spain",
+      "lat": null,
+      "lng": null,
+      "coord_note": "abroad, not drawn on the Philippine map",
+      "date": "1889 to 1894",
+      "year": 1889,
+      "title": "Chemist and writer in Europe",
+      "story": "In Europe he took a licentiate in pharmacy at the University of Barcelona and a doctorate at the Universidad Central de Madrid, then studied at the Institut Pasteur in Paris. He wrote for La Solidaridad as Taga-ilog, and his book Impresiones came out in Madrid in 1891. In Barcelona he challenged Celso Mir Deas to a duel, an affair La Solidaridad covered in a supplement of 15 December 1889. He returned to Manila in 1894 and won the post of chief chemist of the Municipal Laboratory.",
+      "today": "Not in the Philippines.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        2,
+        11,
+        13,
+        27
+      ]
+    },
+    {
+      "name": "Fort Santiago",
+      "town": "Manila",
+      "province": "Metro Manila",
+      "country": "Philippines",
+      "lat": 14.595,
+      "lng": 120.96944,
+      "coord_note": "Wikipedia infobox for Fort Santiago",
+      "date": "16 September 1896",
+      "year": 1896,
+      "title": "Jailed in Fort Santiago",
+      "story": "When the revolution against Spain broke out in 1896, Antonio and his brother Juan were arrested and jailed in Fort Santiago. The NHCP marker in Badoc dates his jailing to 16 September 1896. The NHCP marker for the Katipunan leader Pío Valenzuela also records that the two men were held in the fort together.",
+      "today": "Fort Santiago is a walled citadel in Intramuros, run by the Intramuros Administration, with the Rizal Shrine inside.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        2,
+        9,
+        27,
+        30
+      ]
+    },
+    {
+      "name": "Cárcel Modelo, Madrid",
+      "town": "Madrid",
+      "province": "Community of Madrid",
+      "country": "Spain",
+      "lat": null,
+      "lng": null,
+      "coord_note": "abroad, not drawn on the Philippine map",
+      "date": "February 1897",
+      "year": 1897,
+      "title": "Deported and jailed in Madrid",
+      "story": "He was deported to Spain and, according to the Badoc marker, jailed in the Cárcel Modelo de Madrid in February 1897. His case was dismissed and he was released. He sailed home and reached the Philippines in July 1898.",
+      "today": "Not in the Philippines.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        2,
+        27
+      ]
+    },
+    {
+      "name": "Barasoain Church, Malolos",
+      "town": "Malolos",
+      "province": "Bulacan",
+      "country": "Philippines",
+      "lat": 14.846649,
+      "lng": 120.812679,
+      "coord_note": "Wikipedia infobox for Barasoain Church",
+      "date": "15 September 1898",
+      "year": 1898,
+      "title": "La Independencia and the Malolos Congress",
+      "story": "On 3 September 1898 he brought out the first issue of La Independencia, a revolutionary newspaper, which ran until 30 September 1899. On 15 September 1898 he sat as a delegate when the Malolos Congress opened at Barasoain Church, and he narrowly lost the vote for its president to Pedro Paterno. He was named Assistant Secretary of War on 26 September 1898, and in October he founded the Academia Militar in Malolos to train officers.",
+      "today": "Barasoain Church is a working church and a national shrine, with an NHCP museum in its old convent.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        2,
+        12,
+        27,
+        29
+      ]
+    },
+    {
+      "name": "Headquarters of the Military Operations in Manila, Dalandanan",
+      "town": "Valenzuela",
+      "province": "Metro Manila",
+      "country": "Philippines",
+      "lat": 14.70862,
+      "lng": 120.96025,
+      "coord_note": "position of the listed 2015 marker (Q54586401)",
+      "date": "5 February 1899",
+      "year": 1899,
+      "title": "Headquarters at Polo",
+      "story": "Soon after fighting with the Americans began in February 1899, Luna set up the headquarters of the military operations around Manila in Polo, now Valenzuela, on 5 February. From here his troops held the line of the Manila to Dagupan railway. He left after the Battle of Polo on 25 March 1899; the NHCP marker credits the fighting here with delaying the American advance on Malolos, giving Aguinaldo time to move his government to San Isidro.",
+      "today": "A 2015 NHCP marker stands at the corner of MacArthur Highway and G. Lazaro Street in Dalandanan.",
+      "marker": "Q54586401",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        4,
+        27
+      ]
+    },
+    {
+      "name": "Cathedral of Caloocan",
+      "town": "Caloocan",
+      "province": "Metro Manila",
+      "country": "Philippines",
+      "lat": 14.65169,
+      "lng": 120.97262,
+      "coord_note": "position of the listed 2022 marker (Q112534327)",
+      "date": "10 February 1899",
+      "year": 1899,
+      "title": "A stand at the church of Caloocan",
+      "story": "When the 20th Kansas Volunteers attacked Caloocan on 10 February 1899, Luna made a temporary stand at the church. After the town fell, the American commanders MacArthur and Funston used the church as their headquarters and as a hospital. The 2022 NHCP marker on the cathedral records both events.",
+      "today": "The church is now the cathedral of the Diocese of Kalookan, with a 2022 NHCP marker.",
+      "marker": "Q112534327",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        5
+      ]
+    },
+    {
+      "name": "Pamintuan Mansion",
+      "town": "Angeles",
+      "province": "Pampanga",
+      "country": "Philippines",
+      "lat": 15.13571,
+      "lng": 120.59151,
+      "coord_note": "Wikipedia infobox for Pamintuan Mansion",
+      "date": "April 1899",
+      "year": 1899,
+      "title": "Planning the defense of Pampanga",
+      "story": "In April 1899 Luna stayed at the Pamintuan house in Angeles, where he planned the defense of Pampanga. Aguinaldo stayed in the same house in May 1899, and there, on 12 June 1899, a week after Luna's death, he marked the first anniversary of independence. The 2002 marker on the house records both stays.",
+      "today": "Restored by the Bangko Sentral ng Pilipinas, the house is now the NHCP's Museum of Philippine Social History.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        6,
+        28
+      ]
+    },
+    {
+      "name": "Calumpit",
+      "town": "Calumpit",
+      "province": "Bulacan",
+      "country": "Philippines",
+      "lat": 14.91517,
+      "lng": 120.76621,
+      "coord_note": "no site given in the sources read Position from an OpenStreetMap search: Calumpit, Bulacan, Central Luzon, 3003, Philippines.",
+      "date": "27 April 1899",
+      "year": 1899,
+      "title": "Headquarters at Calumpit and the Bagbag River",
+      "story": "Calumpit was Luna's headquarters in 1899, and the Americans crossed the Bagbag River there in the battle of 27 April 1899. General Tomás Mascardo had ignored Luna's orders to send troops to reinforce the line; Luna had him detained, and Aguinaldo held Mascardo for 24 hours. A month earlier, on 31 March, on the road from San Fernando to Calumpit, Luna had written a will in which he said, in Ambeth Ocampo's translation, \"I would die willingly for my country, for our independence.\"",
+      "today": "A 1975 NHI marker on the history of the town names it Luna's headquarters; nothing marks the battle in the sources read.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        7,
+        15,
+        27
+      ],
+      "approx": true
+    },
+    {
+      "name": "Cathedral of San Fernando",
+      "town": "San Fernando",
+      "province": "Pampanga",
+      "country": "Philippines",
+      "lat": 15.02822,
+      "lng": 120.69334,
+      "coord_note": "position of the listed 2023 marker (Q123906948)",
+      "date": "May 1899",
+      "year": 1899,
+      "title": "The burning of San Fernando church",
+      "story": "The stone church of San Fernando, a station of the revolutionary forces in 1898, was burned on Luna's orders in May 1899 so that the Americans could not use it. The same month he was shot in the stomach at Santo Tomas, Pampanga, and a silk belt of gold coins from his parents took most of the force of the bullet. The NHCP marker placed on the cathedral in 2023 records the burning.",
+      "today": "Rebuilt after the Second World War to a design by Fernando Ocampo, the church is now the Metropolitan Cathedral of San Fernando, with a 2023 NHCP marker that records the burning.",
+      "marker": "Q123906948",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "name": "Bayambang",
+      "town": "Bayambang",
+      "province": "Pangasinan",
+      "country": "Philippines",
+      "lat": 15.80932,
+      "lng": 120.45704,
+      "coord_note": "no site given in the sources read Position from an OpenStreetMap search: Bayambang, Pangasinan, Ilocos Region, 2423, Philippines.",
+      "date": "June 1899",
+      "year": 1899,
+      "title": "The telegram at Bayambang",
+      "story": "By June 1899 Luna's base was at Bayambang, Pangasinan, on the railway line. There he received a telegram, which some accounts attribute to Aguinaldo and a 2008 Philstar account calls purportedly signed by him, ordering him to go to the new capital at Cabanatuan to form a new cabinet. He set off with 25 of his men by train, on horseback and by carriage, a journey of more than 100 kilometres.",
+      "today": "Nothing marks the spot in the sources read.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        14,
+        21,
+        27
+      ],
+      "approx": true
+    },
+    {
+      "name": "Plaza Lucero, Cabanatuan",
+      "town": "Cabanatuan",
+      "province": "Nueva Ecija",
+      "country": "Philippines",
+      "lat": 15.48919,
+      "lng": 120.96395,
+      "coord_note": "position of the listed 1966 marker (Q30097970), on the building facing the plaza",
+      "date": "5 June 1899",
+      "year": 1899,
+      "title": "Killed at Cabanatuan",
+      "story": "Cabanatuan had been the seat of the government since May 1899, with the president's office in the church convent. When Luna arrived, Aguinaldo was not in town. In the afternoon of 5 June 1899 Luna and his aide, Colonel Francisco Román, were killed on the plaza in front of the convent by soldiers of the presidential guard, the Kawit Battalion. He was buried in Cabanatuan the next day.",
+      "today": "Plaza Lucero has a statue of Luna; the 1966 marker on the building where the presidential headquarters stood records the killing.",
+      "marker": "Q30097970",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        3,
+        14,
+        16,
+        17,
+        24,
+        31
+      ]
+    }
+  ],
+  "places": [
+    {
+      "name": "Juan Luna Shrine (Juan and Antonio Luna Museum)",
+      "kind": "museum",
+      "town": "Badoc",
+      "province": "Ilocos Norte",
+      "lat": 17.927306,
+      "lng": 120.476702,
+      "coord_note": "position of the listed 2016 marker (Q57740165) at the shrine",
+      "what": "A brick replica of the Luna family house on its original site in Badoc, the hometown of the brothers' father, reopened by the NHCP on 27 April 2016 as the Juan and Antonio Luna Museum; its second floor is given to Antonio.",
+      "today": "An NHCP museum with a timeline of Antonio's life, uniforms and interactive displays, and a 2016 marker about him at the shrine.",
+      "marker": "Q57740165",
+      "photo_name": "",
+      "photo": "/storage/rg-media/places/juan-luna-shrine-juan-and-antonio-luna-museum-badoc.jpg",
+      "source": [
+        2,
+        10
+      ]
+    },
+    {
+      "name": "Cabanatuan Cathedral",
+      "kind": "church",
+      "town": "Cabanatuan",
+      "province": "Nueva Ecija",
+      "lat": 15.48929,
+      "lng": 120.96428,
+      "coord_note": "position of the listed 2024 marker (Q126629752) on the cathedral",
+      "what": "The church whose convent served as the president's office when Cabanatuan was the capital of the First Philippine Republic in 1899; Luna was killed on the plaza in front of it.",
+      "today": "A working cathedral; the 2024 NHCP marker beside the main door records the killing of Luna and Román.",
+      "marker": "Q126629752",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        24,
+        31
+      ]
+    },
+    {
+      "name": "Plaza Lucero and the General Luna monument",
+      "kind": "monument",
+      "town": "Cabanatuan",
+      "province": "Nueva Ecija",
+      "lat": 15.48919,
+      "lng": 120.96395,
+      "coord_note": "position of the listed 1966 marker (Q30097970), on the building facing the plaza",
+      "what": "The plaza where Luna and Colonel Francisco Román were killed on 5 June 1899, now with a monument to Luna.",
+      "today": "An equestrian statue of Luna stands in front of the cathedral, and the 1966 marker is on the building of the College of the Immaculate Conception facing the plaza.",
+      "marker": "Q30097970",
+      "photo_name": "",
+      "photo": "/storage/rg-media/places/cabanatuan-cathedral-and-plaza-lucero-cabanatuan.jpg",
+      "source": [
+        3,
+        22,
+        23,
+        27
+      ]
+    },
+    {
+      "name": "Pamintuan Mansion",
+      "kind": "museum",
+      "town": "Angeles",
+      "province": "Pampanga",
+      "lat": 15.13571,
+      "lng": 120.59151,
+      "coord_note": "Wikipedia infobox for Pamintuan Mansion",
+      "what": "The house in Angeles where Luna planned the defense of Pampanga in April 1899.",
+      "today": "The NHCP's Museum of Philippine Social History, with a 2002 marker that names Luna's stay.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        6,
+        28
+      ]
+    },
+    {
+      "name": "Metropolitan Cathedral of San Fernando",
+      "kind": "church",
+      "town": "San Fernando",
+      "province": "Pampanga",
+      "lat": 15.02822,
+      "lng": 120.69334,
+      "coord_note": "position of the listed 2023 marker (Q123906948)",
+      "what": "The church that was burned on Luna's orders in May 1899 so that the American army could not use it.",
+      "today": "A working cathedral, rebuilt after the Second World War, with a 2023 NHCP marker.",
+      "marker": "Q123906948",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        25,
+        26
+      ]
+    },
+    {
+      "name": "Barasoain Church",
+      "kind": "church",
+      "town": "Malolos",
+      "province": "Bulacan",
+      "lat": 14.846649,
+      "lng": 120.812679,
+      "coord_note": "Wikipedia infobox for Barasoain Church",
+      "what": "The church where the Malolos Congress opened on 15 September 1898, with Luna among its delegates.",
+      "today": "A working church and national shrine, with an NHCP museum in its old convent.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        2,
+        29
+      ]
+    },
+    {
+      "name": "Casa Real Shrine",
+      "kind": "shrine",
+      "town": "Malolos",
+      "province": "Bulacan",
+      "lat": 14.84423,
+      "lng": 120.81149,
+      "coord_note": "position of the listed 1990 marker (Q55231219)",
+      "what": "An old government building in Malolos where, according to its NHCP marker, Luna's newspaper La Independencia was among the papers printed during the revolution.",
+      "today": "A national shrine and NHCP museum, with the 1990 marker.",
+      "marker": "Q55231219",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        8,
+        12
+      ]
+    },
+    {
+      "name": "Headquarters of the Military Operations in Manila marker",
+      "kind": "marker",
+      "town": "Valenzuela",
+      "province": "Metro Manila",
+      "lat": 14.70862,
+      "lng": 120.96025,
+      "coord_note": "position of the listed 2015 marker (Q54586401)",
+      "what": "The site of Luna's headquarters at Polo from 5 February to late March 1899.",
+      "today": "A 2015 NHCP marker at the corner of MacArthur Highway and G. Lazaro Street in Dalandanan.",
+      "marker": "Q54586401",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        4
+      ]
+    },
+    {
+      "name": "Cathedral of Caloocan",
+      "kind": "church",
+      "town": "Caloocan",
+      "province": "Metro Manila",
+      "lat": 14.65169,
+      "lng": 120.97262,
+      "coord_note": "position of the listed 2022 marker (Q112534327)",
+      "what": "The church where Luna made a temporary stand against the 20th Kansas Volunteers on 10 February 1899.",
+      "today": "A working cathedral at A. Mabini Street corner 10th Avenue, with a 2022 NHCP marker.",
+      "marker": "Q112534327",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        5
+      ]
+    },
+    {
+      "name": "Birthplace of General Antonio Luna marker",
+      "kind": "marker",
+      "town": "Manila",
+      "province": "Metro Manila",
+      "lat": 14.59829,
+      "lng": 120.9723,
+      "coord_note": "position of the listed 1967 marker (Q38250202)",
+      "what": "The marker on Urbiztondo Street in San Nicolas that records where Luna was born on 29 October 1866.",
+      "today": "A 1967 marker on the street.",
+      "marker": "Q38250202",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        1,
+        11
+      ]
+    },
+    {
+      "name": "Fort Santiago",
+      "kind": "other",
+      "town": "Manila",
+      "province": "Metro Manila",
+      "lat": 14.595,
+      "lng": 120.96944,
+      "coord_note": "Wikipedia infobox for Fort Santiago",
+      "what": "The Spanish citadel in Intramuros where Luna and his brother Juan were jailed in 1896.",
+      "today": "A walled citadel and park run by the Intramuros Administration, with the Rizal Shrine inside.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        9,
+        27,
+        30
+      ]
+    }
+  ],
+  "markers": [
+    "Q38250202",
+    "Q57740165",
+    "Q30097970",
+    "Q126629752",
+    "Q54586401",
+    "Q112534327",
+    "Q123906948",
+    "Q55231219"
+  ],
+  "trail": "",
+  "sections": [
+    {
+      "heading": "Scientist and writer",
+      "body": "Before he was a general, Luna was a scientist. He trained in pharmacy in Barcelona and Madrid and studied at the Institut Pasteur in Paris, and after his return in 1894 he worked as chief chemist of the Municipal Laboratory of Manila. Ambeth Ocampo lists among his studies work on malaria and influenza, on carabao milk, on the water of the Pasig and on the springs of Sibul. He was also a guitarist and a swordsman.\n\nAs Taga-ilog he wrote for La Solidaridad, and his Impresiones, sketches of life in Madrid, came out in 1891. In 1898 he founded La Independencia. Its masthead gave the Asilo de Huérfanos, an orphanage in Tambobong, now Malabon, as its address, but the first issues were printed in Manila and later ones wherever the staff were, reportedly once on a train; the last came out in Camiling, Tarlac. Rafael Palma and Epifanio de los Santos were among its writers."
+    },
+    {
+      "heading": "The killing at Cabanatuan and the debate",
+      "body": "Luna went to Cabanatuan in June 1899 on a telegram ordering him to form a new cabinet, but Aguinaldo was not in the town when he arrived. On the afternoon of 5 June he and Colonel Francisco Román were killed on the plaza. The NHCP's markers name the killers but not who gave the order: the 1966 marker says members of Aguinaldo's presidential guard, and the 2024 marker on the cathedral says the Kawit Battalion. Ocampo writes that the killers were soldiers Luna had earlier disarmed and discharged, and an account in Philstar says that one of them, Janolino, struck first; Janolino later claimed he acted in self-defense.\n\nWho was behind it is still argued. Apolinario Mabini, in the memoirs he wrote in exile on Guam, blamed Aguinaldo for the deaths of Bonifacio and Luna. The historians Nilo Ocampo and Xiao Chua told GMA News in 2015 that there is no clear evidence Aguinaldo planned it, though Nilo Ocampo said he could have prevented it and did not investigate the soldiers. Ambeth Ocampo points to others who wished Luna dead, among them the cabinet member Felipe Buencamino, notes a 1932 account that named Aguinaldo's mother among the plotters, and concludes that textbook history has been oversimplified to blame Aguinaldo when the story is more complicated."
+    },
+    {
+      "heading": "Where are his remains?",
+      "body": "Luna was buried in Cabanatuan the day after his death, hurriedly in the churchyard by one account, with military honours by an account Ocampo cites. Ocampo traced reports that the remains were dug up in 1902 or 1903 and passed to Dr. José Luna, and found that reports in 1926 disagreed on where they had gone: one placed them in San Fernando, La Union, another in a niche at Quiapo Church. Where they are today is not known. His mother kept the uniform he died in."
+    },
+    {
+      "heading": "How he is remembered",
+      "body": "A monument to Luna stands on Plaza Lucero in Cabanatuan, and the city has a General Luna Street and a Paco Roman Street, for his aide. In Badoc, Ilocos Norte, the NHCP reopened the family house site in 2016 as the Juan and Antonio Luna Museum. General Luna Street in Intramuros is also named for him. The 2015 film Heneral Luna, with John Arcilla in the title role, revived public debate over his death."
+    }
+  ],
+  "visit_tips": [
+    "The places fall into four groups: Manila, Caloocan and Valenzuela; Malolos in Bulacan; Angeles and San Fernando in Pampanga; and Cabanatuan in Nueva Ecija. The museum in Badoc, Ilocos Norte, is far to the north and makes a separate trip.",
+    "In Cabanatuan the cathedral, Plaza Lucero with the Luna statue and the 1966 marker face one another and can be seen together.",
+    "In Malolos, Barasoain Church and the Casa Real Shrine are a short walk apart, and both hold NHCP museums.",
+    "Fort Santiago is inside Intramuros, where a street is also named for Luna; the birthplace marker is across the Pasig in San Nicolas.",
+    "The cathedrals of Cabanatuan, San Fernando and Caloocan are working churches; visit outside Mass times."
+  ],
+  "faq": [
+    {
+      "q": "Where was Antonio Luna born?",
+      "a": "On Calle Urbiztondo in San Nicolas, Manila, on 29 October 1866. A 1967 historical marker records the site."
+    },
+    {
+      "q": "How did Antonio Luna die?",
+      "a": "He was killed with his aide, Colonel Francisco Román, on the plaza of Cabanatuan, Nueva Ecija, on 5 June 1899, by soldiers of the presidential guard, the Kawit Battalion."
+    },
+    {
+      "q": "Did Aguinaldo order the killing of Antonio Luna?",
+      "a": "It is still debated. The NHCP markers name the soldiers but not who gave the order; Mabini blamed Aguinaldo, while historians interviewed in 2015 said there is no clear evidence that he planned it."
+    },
+    {
+      "q": "Where is Antonio Luna buried?",
+      "a": "He was buried in Cabanatuan the day after his death. The remains were later dug up, and where they are today is not known."
+    },
+    {
+      "q": "What was La Independencia?",
+      "a": "The newspaper Luna founded during the revolution. Its first issue came out on 3 September 1898 and its last on 30 September 1899."
+    },
+    {
+      "q": "Is there a museum about Antonio Luna?",
+      "a": "Yes. The Juan and Antonio Luna Museum in Badoc, Ilocos Norte, reopened by the NHCP in 2016, gives its second floor to Antonio."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sinilangang Pook ni Heneral Antonio Luna (1866-1899) (historical marker registry)",
+      "publisher": "National Historical Commission of the Philippines",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/sinilangang-pook-ni-heneral-antonio-luna-1866-1899/"
+    },
+    {
+      "title": "Antonio Luna (1866-1899) (historical marker registry)",
+      "publisher": "National Historical Commission of the Philippines",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/antonio-luna-1866-1899/"
+    },
+    {
+      "title": "Death Place of General Antonio Luna (historical marker registry)",
+      "publisher": "National Historical Commission of the Philippines",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/death-place-of-general-antonio-luna/"
+    },
+    {
+      "title": "Punong Himpilan ng Operasyong Militar sa Maynila (historical marker registry)",
+      "publisher": "National Historical Commission of the Philippines",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/punong-himpilan-ng-operasyong-militar-sa-maynila/"
+    },
+    {
+      "title": "Katedral ng Kalookan (historical marker registry)",
+      "publisher": "National Historical Commission of the Philippines",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/katedral-ng-kalookan/"
+    },
+    {
+      "title": "The Pamintuan Mansion (historical marker registry)",
+      "publisher": "National Historical Commission of the Philippines",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/the-pamintuan-mansion/"
+    },
+    {
+      "title": "Ang Bayan ng Kalumpit (1575-1975) (historical marker registry)",
+      "publisher": "National Historical Commission of the Philippines",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/ang-bayan-ng-kalumpit-1575-1975/"
+    },
+    {
+      "title": "Casa Real Shrine (historical marker registry)",
+      "publisher": "National Historical Commission of the Philippines",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/casa-real-shrine/"
+    },
+    {
+      "title": "Dr. Pio Valenzuela (1869-1956), Dakilang Katipunero at Lingkod ng Bayan (historical marker registry)",
+      "publisher": "National Historical Commission of the Philippines",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/dr-pio-valenzuela-1869-1956-dakilang-katipunero-at-lingkod-ng-bayan/"
+    },
+    {
+      "title": "Badoc's expanded Luna museum (Maribel Ongpin, 28 April 2016)",
+      "publisher": "The Manila Times",
+      "url": "https://www.manilatimes.net/2016/04/28/featured-columns/columnists/badocs-expanded-luna-museum/259045"
+    },
+    {
+      "title": "Double trouble: A Luna walking tour (Ambeth R. Ocampo)",
+      "publisher": "Philippine Daily Inquirer",
+      "url": "https://opinion.inquirer.net/195973/double-trouble-a-luna-walking-tour"
+    },
+    {
+      "title": "La Solidaridad and La Independencia (Ambeth R. Ocampo, 24 August 2018)",
+      "publisher": "Philippine Daily Inquirer",
+      "url": "https://opinion.inquirer.net/115594/la-solidaridad-la-independencia"
+    },
+    {
+      "title": "Heroes & villains: From Plaridel to Mierdas (Ambeth R. Ocampo)",
+      "publisher": "Philippine Daily Inquirer",
+      "url": "https://opinion.inquirer.net/194161/heroes-villains-from-plaridel-to-mierdas"
+    },
+    {
+      "title": "Who really ordered Luna's murder? (Ambeth R. Ocampo, 5 June 2015)",
+      "publisher": "Philippine Daily Inquirer",
+      "url": "https://opinion.inquirer.net/85501/who-really-ordered-lunas-murder"
+    },
+    {
+      "title": "The way Antonio Luna died (Ambeth R. Ocampo, 11 September 2015)",
+      "publisher": "Philippine Daily Inquirer",
+      "url": "https://opinion.inquirer.net/88427/the-way-antonio-luna-died"
+    },
+    {
+      "title": "Murder in Cabanatuan (Ambeth R. Ocampo)",
+      "publisher": "Philippine Daily Inquirer",
+      "url": "https://opinion.inquirer.net/23641/murder-in-cabanatuan"
+    },
+    {
+      "title": "Flashback: Luna assassination (Ambeth R. Ocampo, 14 August 2024)",
+      "publisher": "Philippine Daily Inquirer",
+      "url": "https://opinion.inquirer.net/175994/flashback-luna-assassination"
+    },
+    {
+      "title": "Where are Antonio Luna's bones? (Ambeth R. Ocampo, 16 September 2015)",
+      "publisher": "Philippine Daily Inquirer",
+      "url": "https://opinion.inquirer.net/88580/where-are-antonio-lunas-bones"
+    },
+    {
+      "title": "Mabini, Luna and Aguinaldo (Ambeth R. Ocampo)",
+      "publisher": "Philippine Daily Inquirer",
+      "url": "https://opinion.inquirer.net/123739/mabini-luna-and-aguinaldo"
+    },
+    {
+      "title": "Could Aguinaldo have prevented Antonio Luna's death? (Andrei Medina, 2015)",
+      "publisher": "GMA News Online",
+      "url": "https://www.gmanetwork.com/news/lifestyle/content/538396/could-aguinaldo-have-prevented-antonio-luna-s-death/story"
+    },
+    {
+      "title": "The plot to kill a general (27 October 2008)",
+      "publisher": "Philstar.com",
+      "url": "https://www.philstar.com/arts-and-culture/2008/10/27/410218/plot-kill-general"
+    },
+    {
+      "title": "How significant is Antonio Luna's death to Nueva Ecija? (27 October 2021)",
+      "publisher": "Philstar.com",
+      "url": "https://philstar.com/lifestyle/arts-and-culture/2021/10/27/2136888/how-significant-antonio-lunas-death-nueva-ecija"
+    },
+    {
+      "title": "Do you remember General Antonio Luna? (4 June 2016)",
+      "publisher": "The Manila Times",
+      "url": "https://manilatimes.net/2016/06/04/news/regions/do-you-remember-general-antonio-luna/265929"
+    },
+    {
+      "title": "Cabanatuan Cathedral receives national historical marker (15 June 2024)",
+      "publisher": "Manila Bulletin",
+      "url": "https://mb.com.ph/2024/6/15/cabanatuan-cathedral-receives-national-historical-marker"
+    },
+    {
+      "title": "Metropolitan Cathedral gets city heritage marker (2018)",
+      "publisher": "SunStar Pampanga",
+      "url": "https://www.sunstar.com.ph/pampanga/local-news/metropolitan-cathedral-gets-city-heritage-marker"
+    },
+    {
+      "title": "NHCP installs historical marker for San Fernando Cathedral (16 August 2023)",
+      "publisher": "Interaksyon",
+      "url": "https://interaksyon.philstar.com/trends-spotlights/2023/08/16/258446/nhcp-installs-historical-marker-for-san-fernando-cathedral/"
+    },
+    {
+      "title": "Antonio Luna",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonio_Luna"
+    },
+    {
+      "title": "Pamintuan Mansion",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pamintuan_Mansion"
+    },
+    {
+      "title": "Barasoain Church",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Barasoain_Church"
+    },
+    {
+      "title": "Fort Santiago",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fort_Santiago"
+    },
+    {
+      "title": "Cathedral of Cabanatuan historical marker (Q126629752)",
+      "publisher": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q126629752"
+    }
+  ],
+  "notes": "Leads: the leads file cand-antonio-luna.json was empty (0 bytes); the leads were rebuilt read-only with the logic of the leads script (markers, place photos, trail stops), without writing any file. Photo: the place photo key 'general luna memorial|nueva ecija' (general-luna-memorial-cabanatuan-nueva-ecija-2.jpg) shows a bust of Apolinario Mabini, not Luna, so it is not used; the subject photo should be relabelled or blocked. The two trail photos used were checked by eye: the Badoc photo shows the brick Luna house, the Cabanatuan photo shows the equestrian Luna statue in front of the cathedral. The killing: stated as the NHCP markers state it (1966: members of Aguinaldo's presidential guard; 2024 cathedral marker: 'Pinaslang ng Batalyong Kawit'); neither names who gave the order. Views given: Mabini (blamed Aguinaldo), Nilo Ocampo and Xiao Chua (no clear evidence Aguinaldo planned it), Ambeth Ocampo (more complicated, Buencamino and others, a 1932 account naming Aguinaldo's mother). Ocampo's 'Murder in Cabanatuan' quotes Luna's last words, which contain exclamation points, so they are left out. Wound counts (more than 30, or 31 or 41) are left out. Burial: 'hurriedly buried in the churchyard' (Wikipedia) against a proper military burial (Ocampo, 'Who really ordered'). Conflicting dates: the Badoc marker gives his doctorate as 1890 and his La Solidaridad writing as 1888, Wikipedia says he left for Spain in 1890 and took the doctorate after 1893, while Ocampo places him in Barcelona in December 1889 (the Mir Deas affair), so the Europe stop is dated 1889 to 1894. Arrest: 16 September 1896 (Badoc marker) against August 1896 (Wikipedia). Command: the Badoc marker says commander of the army in February 1899, Wikipedia gives commanding general from 28 March 1899; the page avoids a date. Birthplace address: 457 (NHCP registry) against 843 Urbiztondo (marker text). San Fernando: SunStar gives 5 May 1899 for the burning, the marker gives only 1899; dated May 1899. The NHCP Pío Valenzuela registry page shows its decree date as 1890 (the marker data says 30 August 1896). La Independencia: the first issues were printed in Manila (Ocampo), but the Casa Real marker lists it among papers printed there; Casa Real (Q55231219) is kept as a marker and place for that reason, though its marker does not name Luna, so a reviewer may drop it. Kept markers: Q38250202, Q57740165, Q30097970, Q126629752, Q54586401, Q112534327, Q123906948, Q55231219. Left out (other people's markers that name him, his paper or a street): Q40176326 (Kawit proclamation site), Q61718411 (Ambrosio Rianzares Bautista), Q22236932 (Manuel S. Guerrero), Q79970775 and Q131442676 (Rafael Palma, who succeeded him at La Independencia), Q39024392 (Pío Valenzuela, jailed with him in Fort Santiago), Q57615962 (Epifanio de los Santos), Q56451037 (Nicolasa Dayrit-Panlilio, who led the women who stepped into the Luna and Mascardo quarrel), Q48370942 (site where the anthem lyrics 'Filipinas' were written, published in La Independencia). Markers about him or his places that were not in the leads (not added): Q44820670 House of Luna (Badoc), Q52984975 Pamintuan Mansion (Angeles), Q64826653 Church of Calumpit, Q126628039 Cabanatuan and Q135737579 Angeles Philippine Nationhood Trail markers. Checked photos that exist in subject_photos.json but were not in the leads: pamintuan mansion|angeles, fort santiago|manila, casa real shrine|malolos, barasoain church|malolos, metropolitan cathedral of san fernando|san fernando. Calumpit: Wikipedia's Calumpit Church article does not tie the church to Luna, so only the town is given, with null coordinates; Bayambang has no site in the sources read. Santo Tomas, Pampanga (where he was wounded) has no site either. Trail stops that mention him: first-republic-aguinaldo-trail-1898-1901 (Cabanatuan), heroes-houses-and-shrines (Badoc), philippine-american-war (Calumpit); there is no trail about him. nhcp.gov.ph itself returned 403; the registry pages on philhistoricsites.nhcp.gov.ph were used. The web search budget ran out at the end of the research, so nothing further was searched."
+}

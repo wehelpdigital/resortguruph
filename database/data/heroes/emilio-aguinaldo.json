@@ -1,0 +1,991 @@
+{
+  "slug": "emilio-aguinaldo",
+  "name": "Emilio Aguinaldo",
+  "short_name": "Aguinaldo",
+  "full_name": "Emilio Aguinaldo y Famy",
+  "wikidata": "Q188939",
+  "wikipedia": "https://en.wikipedia.org/wiki/Emilio_Aguinaldo",
+  "role": "First president of the Philippines, revolutionary general",
+  "born": {
+    "date": "22 March 1869",
+    "place": "Kawit, Cavite"
+  },
+  "died": {
+    "date": "6 February 1964",
+    "place": "Quezon City, Metro Manila",
+    "how": "died of coronary thrombosis at the Veterans Memorial Medical Center"
+  },
+  "h1": "Emilio Aguinaldo: His Life, the Places and the Markers",
+  "meta_title": "Emilio Aguinaldo: His Life, Shrine and Places to Visit",
+  "meta_description": "Emilio Aguinaldo's life on the map, from Kawit and Biak-na-Bato to Malolos and Palanan, with his shrine, places to visit and the markers that remember him.",
+  "card_blurb": "The Kawit general who proclaimed independence in 1898, served as president of the first Republic and was captured at Palanan in 1901.",
+  "hero_photo": "/storage/rg-media/places/aguinaldo-shrine-kawit.jpg",
+  "era": "Philippine Revolution",
+  "checked": "December 2026",
+  "intro": "Emilio Aguinaldo y Famy was born in Kawit, Cavite, on 22 March 1869 and died in Quezon City on 6 February 1964, aged 94. As capitan municipal of his town and a member of the Katipunan under the name Magdalo, he led the revolt in Cavite in 1896, was elected president of the revolutionary government at Tejeros in 1897 and, after a truce and exile in Hong Kong, saw Philippine independence proclaimed from the window of his family house on 12 June 1898. He took his oath as president of the Republic at Barasoain Church in Malolos in January 1899 and led the war against the United States until his capture at Palanan, Isabela, on 23 March 1901.\n\nHis record is also argued over. The deaths of Andres Bonifacio in 1897 and Antonio Luna in 1899, and his collaboration with the Japanese occupation in the Second World War, are part of his story.\n\nThis page follows his life across the map, from Kawit to Biak-na-Bato, Malolos, the capitals of the retreat and the mountains of northern Luzon, then lists the places a traveler can visit today and the historical markers that remember him.",
+  "highlights": [
+    {
+      "big": "1869",
+      "label": "Born in Kawit, Cavite, on 22 March"
+    },
+    {
+      "big": "1898",
+      "label": "Independence proclaimed from his house on 12 June"
+    },
+    {
+      "big": "1901",
+      "label": "Captured at Palanan, Isabela, on 23 March"
+    },
+    {
+      "big": "94",
+      "label": "His age when he died in Quezon City in February 1964"
+    }
+  ],
+  "life": [
+    {
+      "name": "Aguinaldo family house (Aguinaldo Shrine)",
+      "town": "Kawit",
+      "province": "Cavite",
+      "country": "Philippines",
+      "lat": 14.44516,
+      "lng": 120.90692,
+      "coord_note": "position of the 1971 marker (Q40176443)",
+      "date": "22 March 1869",
+      "year": 1869,
+      "title": "Born in Cavite el Viejo",
+      "story": "Emilio Aguinaldo was born on 22 March 1869 in Cavite el Viejo, now Kawit, the seventh of eight children of Carlos Aguinaldo y Jamir and Trinidad Famy y Villanueva. The NHCP marker on the family house, built in 1849, says he was born in it, and he was baptized at the town church the same year. He finished elementary school in his town in 1880 and went on to the Colegio de San Juan de Letran in Manila, but left in 1882 when a cholera outbreak interrupted his studies.",
+      "today": "The house, which Aguinaldo enlarged between 1919 and 1921, is now the Aguinaldo Shrine, a museum kept by the National Historical Commission of the Philippines (NHCP).",
+      "marker": "Q40176443",
+      "photo_name": "aguinaldo shrine|kawit",
+      "photo": "",
+      "source": [
+        1,
+        2,
+        4,
+        27
+      ]
+    },
+    {
+      "name": "Old Kawit town hall site",
+      "town": "Kawit",
+      "province": "Cavite",
+      "country": "Philippines",
+      "lat": 14.44438,
+      "lng": 120.90344,
+      "coord_note": "position of the 1973 marker (Q60498501)",
+      "date": "31 August 1896",
+      "year": 1896,
+      "title": "Capitan municipal and the Cavite revolt",
+      "story": "In 1895 Aguinaldo became capitan municipal of Kawit and joined the Katipunan under the name Magdalo. On the afternoon of 31 August 1896 the Katipuneros of Cavite, led by Aguinaldo and Candido Tirona, took the old town hall of Kawit, which the NHCP marker counts as the start of the revolution in the province. On 9 to 11 November 1896 his forces held Binakayan, in Kawit, against Spanish troops under Governor General Ramon Blanco, a Filipino victory in which General Candido Tria Tirona and Captain Simeon Alcantara were killed. NHCP markers at Imus and at Zapote Bridge record later fights of his forces, in September 1896 and on 17 February 1897.",
+      "today": "The old town hall no longer stands; a 1973 marker on Tirona Highway marks its site, and another marker stands at the Binakayan battlefield on Samala Street.",
+      "marker": "Q60498501",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "name": "Casa Hacienda de Tejeros site",
+      "town": "Rosario",
+      "province": "Cavite",
+      "country": "Philippines",
+      "lat": 14.401194,
+      "lng": 120.860717,
+      "coord_note": "position of the 1941 marker (Q37707492)",
+      "date": "22 to 23 March 1897",
+      "year": 1897,
+      "title": "Elected president at Tejeros",
+      "story": "On 22 March 1897 a revolutionary assembly at the casa hacienda of Tejeros decided to set up a central revolutionary government and elected Aguinaldo president, Mariano Trias vice president, Artemio Ricarte captain general, Emiliano Riego de Dios director of war and Andres Bonifacio, who presided toward the end of the session, director of the interior. Aguinaldo was elected in his absence, as the 1998 NHCP marker at his house puts it. The Tejeros marker says only that certain events at the convention caused Bonifacio to reject its action. At about eight in the evening of 23 March, in the hall of the convent of Tanza, Aguinaldo and Trias took their oaths of office, and the marker there says the new government replaced the Katipunan.",
+      "today": "The casa hacienda no longer stands; NHCP markers of 1941 and 2011 mark the site on General Trias Drive in Rosario.",
+      "marker": "Q37707492",
+      "photo_name": "",
+      "photo": "/storage/rg-media/places/tejeros-convention-site-rosario-nearby-imus.jpg",
+      "source": [
+        7,
+        8,
+        2
+      ]
+    },
+    {
+      "name": "Limbon (Bonifacio Shrine)",
+      "town": "Indang",
+      "province": "Cavite",
+      "country": "Philippines",
+      "lat": 14.20002,
+      "lng": 120.90312,
+      "coord_note": "position of the 1963 marker (Q37309666)",
+      "date": "28 April to 10 May 1897",
+      "year": 1897,
+      "title": "The arrest of Bonifacio",
+      "story": "At Limbon, Indang, Bonifacio's men and government troops clashed on 28 April 1897. The NHCP marker states that President Aguinaldo had ordered Bonifacio's arrest on the report of Pio del Pilar that the Supremo was setting up another revolutionary government; in the fight Ciriaco Bonifacio was killed and Andres was wounded. After a trial, Andres and his brother Procopio were executed by firing squad on 10 May 1897. Aguinaldo had changed their death sentence to exile and then withdrew that order after Pio del Pilar and Mariano Noriel pressed him, and his share of the blame is still debated.",
+      "today": "The site, now the Bonifacio Shrine on Pangil Road, keeps the 1963 marker.",
+      "marker": "Q37309666",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        9,
+        2,
+        29
+      ]
+    },
+    {
+      "name": "Biak-na-Bato",
+      "town": "San Miguel",
+      "province": "Bulacan",
+      "country": "Philippines",
+      "lat": 15.1097,
+      "lng": 121.07,
+      "coord_note": "position of the 1973 marker (Q57614305)",
+      "date": "May to December 1897",
+      "year": 1897,
+      "title": "The Republic of Biak-na-Bato and the truce",
+      "story": "In 1897 Aguinaldo set up his headquarters at Biak-na-Bato, in the hills of San Miguel, Bulacan. The 1973 NHCP marker there says the revolutionaries under him set up the Republic of Biak-na-Bato on 31 May 1897 and adopted its constitution on 1 November 1897, and later NHCP markers date his presidency of that republic from 2 November 1897. On 14 to 15 December 1897 he signed the Pact of Biak-na-Bato, agreeing to end the fighting and dissolve his government in exchange for an amnesty and an indemnity.",
+      "today": "Biak-na-Bato National Park, in a gorge of the Balaong River, has more than a hundred caves, among them Aguinaldo Cave, described as his headquarters.",
+      "marker": "Q57614305",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        10,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "Hong Kong",
+      "town": "Hong Kong",
+      "province": "",
+      "country": "Hong Kong (China)",
+      "lat": null,
+      "lng": null,
+      "coord_note": "abroad: listed, not drawn on the Philippine map",
+      "date": "December 1897 to May 1898",
+      "year": 1897,
+      "title": "Exile in Hong Kong",
+      "story": "Under the pact, Aguinaldo and other leaders went into exile in Hong Kong at the end of December 1897; the NHCP markers give 27 December. There they organised the Hong Kong Junta, and the Philippine flag was made in the city, sewn by Marcela de Agoncillo with Lorenza Agoncillo and Delfina Herbosa. In May 1898, with Spain and the United States at war, he sailed home on the American ship McCulloch.",
+      "today": "No site in Hong Kong is included on this page.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        3,
+        2,
+        29
+      ]
+    },
+    {
+      "name": "Cavite Puerto (Samonte Park)",
+      "town": "Cavite City",
+      "province": "Cavite",
+      "country": "Philippines",
+      "lat": 14.48201,
+      "lng": 120.90881,
+      "coord_note": "position of the 2023 marker (Q124450254)",
+      "date": "19 to 28 May 1898",
+      "year": 1898,
+      "title": "Home again, the dictatorial government and the flag",
+      "story": "Aguinaldo reached Manila Bay aboard the USS McCulloch on 19 May 1898. The 2023 NHCP marker in Cavite City says he set foot in Cavite Puerto on 21 May and made the house of Maximo Inocencio, one of the Thirteen Martyrs of Cavite, his headquarters, where the dictatorial government was set up on 24 May. On 28 May 1898 his forces defeated Spanish marines at Alapan, Imus, and the prisoners were presented to him at the Teatro Caviteño, where, in Cavite City's account, he first waved the new Philippine flag. The 1970 marker at Alapan says instead that the flag was first waved at the battle site, and 28 May is now National Flag Day.",
+      "today": "Samonte Park has a replica of the Teatro Caviteño and the 2023 marker.",
+      "marker": "Q124450254",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        2,
+        13,
+        12,
+        3
+      ]
+    },
+    {
+      "name": "Aguinaldo house, Kawit",
+      "town": "Kawit",
+      "province": "Cavite",
+      "country": "Philippines",
+      "lat": 14.44511,
+      "lng": 120.90661,
+      "coord_note": "position of the 1998 marker (Q40176326)",
+      "date": "12 June 1898",
+      "year": 1898,
+      "title": "Independence proclaimed from a window",
+      "story": "On 12 June 1898 Philippine independence was proclaimed from the centre window of the Aguinaldo family house with the reading of the Acta de la proclamación de la independencia del pueblo filipino by Ambrosio Rianzares Bautista. The flag made in Hong Kong was officially unfurled, and the band of San Francisco de Malabon played the Marcha Nacional Filipina by Julian Felipe, which became the national anthem. The balcony that many visitors take for the spot was added in 1919. The historian Ambeth Ocampo has stressed that \"declaring independence is one thing and winning it is another.\"",
+      "today": "The house, now the Aguinaldo Shrine, keeps both the window and the later balcony.",
+      "marker": "Q40176326",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        11,
+        27,
+        29
+      ]
+    },
+    {
+      "name": "Cuenca Ancestral House",
+      "town": "Bacoor",
+      "province": "Cavite",
+      "country": "Philippines",
+      "lat": 14.45964,
+      "lng": 120.94282,
+      "coord_note": "position of the 1956 marker (Q41141358)",
+      "date": "15 July to 10 September 1898",
+      "year": 1898,
+      "title": "Seat of government in Bacoor",
+      "story": "On 15 July 1898 Aguinaldo moved the revolutionary government into the house of Juan Cuenca and Candida Chaves in Bacoor, to be nearer to the enemy in Manila, and it stayed there until the move to Malolos on 10 September 1898. On 1 August 1898 about 200 municipal presidents elected in several provinces met here to take their oaths and affirm Philippine independence. On that occasion Aguinaldo and the municipal presidents signed a document written by Apolinario Mabini that prepared the sending of Felipe Agoncillo and other Filipino diplomats abroad to seek recognition.",
+      "today": "The house on General Evangelista Street carries NHCP markers of 1956 and 2018 and a Nationhood Trail marker of 2023.",
+      "marker": "Q41141358",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        14,
+        22
+      ]
+    },
+    {
+      "name": "Barasoain Church",
+      "town": "Malolos",
+      "province": "Bulacan",
+      "country": "Philippines",
+      "lat": 14.84624,
+      "lng": 120.81248,
+      "coord_note": "position of the 1969 marker (Q80433707)",
+      "date": "10 September 1898 to 29 March 1899",
+      "year": 1898,
+      "title": "Malolos and the first Republic",
+      "story": "From 10 September 1898 to 29 March 1899 Aguinaldo lived and held office in the convent of the Malolos church, now Malolos Cathedral. The Revolutionary Congress met at Barasoain Church from 15 September 1898 under Pedro Paterno and passed a constitution drafted chiefly by Felipe Calderón. Aguinaldo proclaimed the Malolos Constitution in force on 21 January 1899, and on 23 January 1899 he took his oath at Barasoain as president of the Philippine Republic. War with the United States broke out in February 1899, and American troops took Malolos at the end of March.",
+      "today": "Barasoain Church stands on Paseo del Congreso with NHCP markers of 1940, 1969 and 2012.",
+      "marker": "Q80433707",
+      "photo_name": "",
+      "photo": "/storage/rg-media/places/barasoain-church-malolos.jpg",
+      "source": [
+        15,
+        16,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "Sideco House",
+      "town": "San Isidro",
+      "province": "Nueva Ecija",
+      "country": "Philippines",
+      "lat": 15.31138,
+      "lng": 120.90419,
+      "coord_note": "position of the 2024 marker (Q125389301)",
+      "date": "29 March to 17 May 1899",
+      "year": 1899,
+      "title": "A capital in Nueva Ecija",
+      "story": "As Malolos fell, the capital moved to San Isidro, Nueva Ecija, which Aguinaldo named the capital on 29 March 1899. The house of Captain Crispulo Sideco served as his residence and office until American forces took the town on 17 May 1899. Two years later, after Aguinaldo's trusted courier Cecilio Segismundo surrendered, Frederick Funston planned the capture of Aguinaldo in this same house, as its 2024 NHCP marker records.",
+      "today": "The house stands at P. Carmen and Vallarta Streets and was declared a National Historical Landmark in January 2024; in 2022 the town announced plans to turn it into a museum.",
+      "marker": "Q125389301",
+      "photo_name": "",
+      "photo": "/storage/rg-media/places/sideco-house-bahay-crispulo-sideco-san-isidro.jpg",
+      "source": [
+        17,
+        18,
+        22
+      ]
+    },
+    {
+      "name": "Casa Real de Tarlac (Tarlac State University)",
+      "town": "Tarlac City",
+      "province": "Tarlac",
+      "country": "Philippines",
+      "lat": 15.485458,
+      "lng": 120.586747,
+      "coord_note": "position of the 2014 marker (Q55371728)",
+      "date": "21 June to 12 November 1899",
+      "year": 1899,
+      "title": "The last revolutionary capital",
+      "story": "The government moved on through Cabanatuan, Bamban and Angeles, where Aguinaldo marked the first anniversary of independence on 12 June 1899. In Cabanatuan, General Antonio Luna and his aide, Colonel Francisco Román, had been killed on 5 June 1899 by members of Aguinaldo's presidential guard, as the 1966 NHCP marker there states; who ordered the killing is still argued over. From 21 June to 12 November 1899 Aguinaldo held office in the Casa Real de Tarlac, the Republic's last capital. Decrees signed there included the recognition of the last Spanish soldiers who surrendered at Baler, on 30 June 1899, and the organisation of the Supreme Court.",
+      "today": "Tarlac State University says the Casa Real is now the Aguinaldo Hall of its College of Engineering, home of the Museo-Archivo Tarlaqueño, and NHCP markers of 2014 and 2024 stand on the campus.",
+      "marker": "Q55371728",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        21,
+        22,
+        19,
+        20,
+        30
+      ]
+    },
+    {
+      "name": "Bayambang",
+      "town": "Bayambang",
+      "province": "Pangasinan",
+      "country": "Philippines",
+      "lat": 15.81017,
+      "lng": 120.45621,
+      "coord_note": "position of the 2024 marker (Q141495115)",
+      "date": "7 to 13 November 1899",
+      "year": 1899,
+      "title": "The turn to guerrilla war",
+      "story": "Aguinaldo, his family, officials and troops stayed in Bayambang from 7 to 13 November 1899, and on 10 November he buried his daughter Flora Victoria in the churchyard. On 12 November 1899 the government, moved here from Tarlac, decided to fight the Americans as a guerrilla war. He left for Calasiao on 13 November and went north through Pangasinan, La Union and Ilocos Sur, a route the NHCP has marked with its Nationhood Trail markers.",
+      "today": "A Nationhood Trail marker of 2024 stands at the Bayambang Municipal Hall.",
+      "marker": "Q141495115",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        22,
+        23
+      ]
+    },
+    {
+      "name": "Tirad Pass",
+      "town": "Gregorio del Pilar",
+      "province": "Ilocos Sur",
+      "country": "Philippines",
+      "lat": 17.14227,
+      "lng": 120.6294,
+      "coord_note": "position of the 1952 marker (Q65952616)",
+      "date": "2 December 1899",
+      "year": 1899,
+      "title": "Covered by del Pilar at Tirad Pass",
+      "story": "With American troops close behind, Aguinaldo's party turned inland from the Ilocos coast into the mountains. On 2 December 1899 General Gregorio del Pilar and about sixty men held Tirad Pass to cover his retreat to the wilds of Lepanto, in the words of the NHCP marker. Over 300 pursuing American troops came upon them, and del Pilar was killed. Aguinaldo went on into the Cordillera.",
+      "today": "The battlefield is now Tirad Pass National Park, with the 1952 marker.",
+      "marker": "Q65952616",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        24
+      ]
+    },
+    {
+      "name": "Lubuagan",
+      "town": "Lubuagan",
+      "province": "Kalinga",
+      "country": "Philippines",
+      "lat": 17.351245,
+      "lng": 121.174896,
+      "coord_note": "position of the 2000 marker (Q63966443)",
+      "date": "6 March to 17 May 1900",
+      "year": 1900,
+      "title": "Headquarters in Lubuagan",
+      "story": "After months on the move in the Cordillera, Aguinaldo kept his headquarters in Lubuagan from 6 March to 17 May 1900, according to the NHCP marker there. He marked his 31st birthday in the town. From Lubuagan he issued orders to watch the American army and kept in touch with his commanders. The town's own history gives 18 May and a stay of 73 days.",
+      "today": "The 2000 marker stands at the Lubuagan Town Hall.",
+      "marker": "Q63966443",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        25
+      ]
+    },
+    {
+      "name": "Palanan",
+      "town": "Palanan",
+      "province": "Isabela",
+      "country": "Philippines",
+      "lat": 17.06283,
+      "lng": 122.42899,
+      "coord_note": "position of the 2001 marker (Q53629298)",
+      "date": "23 March 1901",
+      "year": 1901,
+      "title": "Captured at Palanan",
+      "story": "Aguinaldo later took refuge at Palanan, Isabela. In the afternoon of 23 March 1901 a band of Macabebe Scouts, with Hilario Tal Placido and Lazaro Segovia, former officers of his own army, and four Americans led by Frederick Funston, captured him at a house that stood on the marked site. In April 1901 he took an oath of allegiance to the United States, which ended the first Philippine Republic.",
+      "today": "The NHCP registry lists a 1962 marker for the site, and a 2001 marker stands in the Poblacion.",
+      "marker": "Q53629298",
+      "photo_name": "",
+      "photo": "/storage/rg-media/places/northern-sierra-madre-natural-park-palanan.jpg",
+      "source": [
+        26,
+        2
+      ]
+    },
+    {
+      "name": "Veterans Memorial Medical Center",
+      "town": "Quezon City",
+      "province": "Metro Manila",
+      "country": "Philippines",
+      "lat": 14.65619,
+      "lng": 121.04012,
+      "coord_note": "position of the 2005 marker (Q65952909)",
+      "date": "6 February 1964",
+      "year": 1964,
+      "title": "Death in Quezon City and burial in Kawit",
+      "story": "Aguinaldo entered the Veterans Memorial Medical Center on 5 October 1962 and died there on 6 February 1964 of coronary thrombosis, aged 94. His body lay in state at his house in Kawit and at Malacañang Palace, and a requiem mass was said at Manila Cathedral on 14 February. He was buried on the grounds of his Kawit house on 16 February 1964, and the government declared the house a national shrine on 18 June 1964.",
+      "today": "The hospital's 2005 NHCP marker names Aguinaldo among the presidents who were patients there; his marble tomb is in the garden behind the house in Kawit.",
+      "marker": "Q65952909",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        2,
+        1,
+        27
+      ]
+    }
+  ],
+  "places": [
+    {
+      "name": "Aguinaldo headquarters marker, Lubuagan",
+      "kind": "marker",
+      "town": "Lubuagan",
+      "province": "Kalinga",
+      "lat": 17.351245,
+      "lng": 121.174896,
+      "coord_note": "position of the 2000 marker (Q63966443)",
+      "what": "Marks the town where Aguinaldo kept his headquarters from 6 March to 17 May 1900, during the retreat through the Cordillera.",
+      "today": "An NHCP marker of 2000 at the Lubuagan Town Hall.",
+      "marker": "Q63966443",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        25
+      ]
+    },
+    {
+      "name": "Tirad Pass National Park",
+      "kind": "battle site",
+      "town": "Gregorio del Pilar",
+      "province": "Ilocos Sur",
+      "lat": 17.14227,
+      "lng": 120.6294,
+      "coord_note": "position of the 1952 marker (Q65952616)",
+      "what": "The mountain pass where General Gregorio del Pilar and about sixty men covered Aguinaldo's retreat on 2 December 1899.",
+      "today": "A national park on the pass with the 1952 marker.",
+      "marker": "Q65952616",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        24
+      ]
+    },
+    {
+      "name": "Capture site of Aguinaldo, Palanan",
+      "kind": "marker",
+      "town": "Palanan",
+      "province": "Isabela",
+      "lat": 17.06283,
+      "lng": 122.42899,
+      "coord_note": "position of the 2001 marker (Q53629298)",
+      "what": "The site of the house where Aguinaldo was captured on 23 March 1901.",
+      "today": "An NHCP marker of 2001 in the Poblacion.",
+      "marker": "Q53629298",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        26
+      ]
+    },
+    {
+      "name": "Bayambang Municipal Hall",
+      "kind": "marker",
+      "town": "Bayambang",
+      "province": "Pangasinan",
+      "lat": 15.81017,
+      "lng": 120.45621,
+      "coord_note": "position of the 2024 marker (Q141495115)",
+      "what": "Aguinaldo's stop of 7 to 13 November 1899, where the government decided to turn to guerrilla war.",
+      "today": "A Nationhood Trail marker of 2024 at the municipal hall.",
+      "marker": "Q141495115",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        22,
+        23
+      ]
+    },
+    {
+      "name": "Casa Real de Tarlac, Tarlac State University",
+      "kind": "school",
+      "town": "Tarlac City",
+      "province": "Tarlac",
+      "lat": 15.485458,
+      "lng": 120.586747,
+      "coord_note": "position of the 2014 marker (Q55371728)",
+      "what": "Aguinaldo's office and the seat of the Republic from 21 June to 12 November 1899.",
+      "today": "On the university campus, with NHCP markers of 2014 and 2024; the university's Museo-Archivo Tarlaqueño is in its Aguinaldo Hall.",
+      "marker": "Q55371728",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        21
+      ]
+    },
+    {
+      "name": "Sideco House",
+      "kind": "house",
+      "town": "San Isidro",
+      "province": "Nueva Ecija",
+      "lat": 15.31138,
+      "lng": 120.90419,
+      "coord_note": "position of the 2024 marker (Q125389301)",
+      "what": "Aguinaldo's residence and office when San Isidro was the capital in 1899, and the house where Funston later planned his capture.",
+      "today": "A National Historical Landmark since 2024, with an NHCP marker.",
+      "marker": "Q125389301",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        17,
+        18
+      ]
+    },
+    {
+      "name": "Pamintuan Mansion",
+      "kind": "museum",
+      "town": "Angeles",
+      "province": "Pampanga",
+      "lat": 15.135606,
+      "lng": 120.591272,
+      "coord_note": "position of the 2017 marker (Q52984975)",
+      "what": "Aguinaldo's temporary office in June 1899, while Tarlac was being readied as the capital; the first anniversary of independence was marked in Angeles on 12 June 1899.",
+      "today": "Its 2017 NHCP marker records that the house opened as the Museo ng Kasaysayang Panlipunan ng Pilipinas in 2015, and a Nationhood Trail marker was added in 2025.",
+      "marker": "Q52984975",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        22
+      ]
+    },
+    {
+      "name": "Biak-na-Bato National Park",
+      "kind": "park",
+      "town": "San Miguel",
+      "province": "Bulacan",
+      "lat": 15.1097,
+      "lng": 121.07,
+      "coord_note": "position of the 1973 marker (Q57614305)",
+      "what": "The hill country where Aguinaldo had his headquarters in 1897 and where the Republic of Biak-na-Bato was set up.",
+      "today": "A national park with caves, among them Aguinaldo Cave, and the 1973 marker.",
+      "marker": "Q57614305",
+      "photo_name": "aguinaldo cave|san miguel",
+      "photo": "",
+      "source": [
+        10
+      ]
+    },
+    {
+      "name": "Barasoain Church",
+      "kind": "church",
+      "town": "Malolos",
+      "province": "Bulacan",
+      "lat": 14.846265,
+      "lng": 120.813057,
+      "coord_note": "position of the 2012 marker (Q56669001)",
+      "what": "The church where the Revolutionary Congress met from September 1898 and where Aguinaldo took his oath as president on 23 January 1899.",
+      "today": "A church on Paseo del Congreso with markers of 1940, 1969 and 2012.",
+      "marker": "Q56669001",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        15
+      ]
+    },
+    {
+      "name": "Malolos Cathedral",
+      "kind": "church",
+      "town": "Malolos",
+      "province": "Bulacan",
+      "lat": 14.84283,
+      "lng": 120.81155,
+      "coord_note": "position of the 1956 marker (Q55233733)",
+      "what": "Its convent was Aguinaldo's home and the presidencia of the Republic from 10 September 1898 to 29 March 1899.",
+      "today": "The cathedral, a minor basilica since 1999, carries NHCP markers of 1956 and 2022.",
+      "marker": "Q55233733",
+      "photo_name": "",
+      "photo": "/storage/rg-media/places/malolos-cathedral-basilica-minore-de-la-inmaculada-concepcion-malolos.jpg",
+      "source": [
+        16
+      ]
+    },
+    {
+      "name": "Veterans Memorial Medical Center",
+      "kind": "other",
+      "town": "Quezon City",
+      "province": "Metro Manila",
+      "lat": 14.65619,
+      "lng": 121.04012,
+      "coord_note": "position of the 2005 marker (Q65952909)",
+      "what": "The hospital where Aguinaldo died on 6 February 1964.",
+      "today": "A 2005 NHCP marker on the hospital grounds names him among the presidents treated there.",
+      "marker": "Q65952909",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        2
+      ]
+    },
+    {
+      "name": "Samonte Park",
+      "kind": "park",
+      "town": "Cavite City",
+      "province": "Cavite",
+      "lat": 14.48201,
+      "lng": 120.90881,
+      "coord_note": "position of the 2023 marker (Q124450254)",
+      "what": "The park in the old Cavite Puerto, where Aguinaldo landed in May 1898 and where, in Cavite City's account, he first waved the flag at the Teatro Caviteño.",
+      "today": "A replica of the Teatro Caviteño and the 2023 NHCP marker.",
+      "marker": "Q124450254",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        13
+      ]
+    },
+    {
+      "name": "Cuenca Ancestral House",
+      "kind": "house",
+      "town": "Bacoor",
+      "province": "Cavite",
+      "lat": 14.45964,
+      "lng": 120.94278,
+      "coord_note": "position of the 2018 marker (Q55938921)",
+      "what": "The house where Aguinaldo's government sat from 15 July to 10 September 1898 and where the Bacoor Assembly met on 1 August 1898.",
+      "today": "The house carries NHCP markers of 1956 and 2018 and a Nationhood Trail marker of 2023.",
+      "marker": "Q55938921",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        14,
+        22
+      ]
+    },
+    {
+      "name": "Aguinaldo Shrine",
+      "kind": "shrine",
+      "town": "Kawit",
+      "province": "Cavite",
+      "lat": 14.44532,
+      "lng": 120.90689,
+      "coord_note": "position of the 1998 marker (Q40176820)",
+      "what": "Aguinaldo's birthplace and home, where independence was proclaimed on 12 June 1898 and where he is buried.",
+      "today": "A national shrine and NHCP museum, modernised in 2015, with a hologram of Aguinaldo, the 1919 balcony, a dining room with a relief map of the Philippines on its ceiling and his marble tomb in the garden.",
+      "marker": "Q40176820",
+      "photo_name": "aguinaldo shrine in kawit|bacoor",
+      "photo": "",
+      "source": [
+        1,
+        27,
+        28
+      ]
+    },
+    {
+      "name": "Kawit Church",
+      "kind": "church",
+      "town": "Kawit",
+      "province": "Cavite",
+      "lat": 14.44499,
+      "lng": 120.90346,
+      "coord_note": "position of the 1990 marker (Q60497570)",
+      "what": "The church of Santa Maria Magdalena, where Aguinaldo was baptized in 1869.",
+      "today": "The church, whose present building was begun in 1737, carries a 1990 NHCP marker.",
+      "marker": "Q60497570",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        4
+      ]
+    },
+    {
+      "name": "Shrine of the National Flag, Alapan",
+      "kind": "battle site",
+      "town": "Imus",
+      "province": "Cavite",
+      "lat": 14.403728,
+      "lng": 120.915161,
+      "coord_note": "position of the 1970 marker (Q37705570)",
+      "what": "The site of the Battle of Alapan on 28 May 1898, the first victory after Aguinaldo's return; its 1970 marker says the flag was first waved here.",
+      "today": "The site has the 1970 marker; a 1998 marker stands at Alapan I Elementary School.",
+      "marker": "Q37705570",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        12
+      ]
+    },
+    {
+      "name": "Casa Hacienda de Tejeros site",
+      "kind": "marker",
+      "town": "Rosario",
+      "province": "Cavite",
+      "lat": 14.401089,
+      "lng": 120.860775,
+      "coord_note": "position of the 2011 marker (Q37782699)",
+      "what": "The site of the convention that elected Aguinaldo president of the revolutionary government on 22 March 1897.",
+      "today": "The casa hacienda is gone; NHCP markers of 1941 and 2011 stand on the site.",
+      "marker": "Q37782699",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        7
+      ]
+    },
+    {
+      "name": "Tanza Church",
+      "kind": "church",
+      "town": "Tanza",
+      "province": "Cavite",
+      "lat": 14.40095,
+      "lng": 120.85691,
+      "coord_note": "position of the 1973 marker (Q66812124)",
+      "what": "In the convent hall here Aguinaldo took his oath as president of the revolutionary government on the evening of 23 March 1897.",
+      "today": "The church keeps the crucifix before which the oath was taken, according to its 1973 marker, and a 1940 marker records the oath in the convent.",
+      "marker": "Q66812124",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        8
+      ]
+    },
+    {
+      "name": "General Emilio Aguinaldo town plaza",
+      "kind": "marker",
+      "town": "General Emilio Aguinaldo",
+      "province": "Cavite",
+      "lat": 14.184314,
+      "lng": 120.796367,
+      "coord_note": "position of the 2021 marker (Q138750579)",
+      "what": "The Cavite town of Bailen was renamed General Emilio Aguinaldo in his honour in 1965.",
+      "today": "A 2021 NHCP biographical marker in the town plaza.",
+      "marker": "Q138750579",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        3,
+        2
+      ]
+    }
+  ],
+  "markers": [
+    "Q40176443",
+    "Q40176820",
+    "Q40176326",
+    "Q60497570",
+    "Q60498501",
+    "Q66983874",
+    "Q37703111",
+    "Q31997939",
+    "Q37707492",
+    "Q37782699",
+    "Q63348421",
+    "Q66812124",
+    "Q37309666",
+    "Q57614305",
+    "Q124450254",
+    "Q25069494",
+    "Q37705570",
+    "Q41141358",
+    "Q55938921",
+    "Q56669001",
+    "Q80433707",
+    "Q57610642",
+    "Q55233733",
+    "Q111288741",
+    "Q125389301",
+    "Q52984975",
+    "Q135737579",
+    "Q55371728",
+    "Q141495115",
+    "Q65952616",
+    "Q63966443",
+    "Q53629298",
+    "Q65952909",
+    "Q138750579"
+  ],
+  "trail": "first-republic-aguinaldo-trail-1898-1901",
+  "sections": [
+    {
+      "heading": "The deaths of Bonifacio and Luna",
+      "body": "Two deaths in the revolution's own ranks shape how Aguinaldo is judged. In April 1897 he ordered the arrest of Andres Bonifacio, which the NHCP marker at Limbon, Indang, says followed a report from Pio del Pilar that Bonifacio was forming another government. Bonifacio and his brother Procopio were tried and executed on 10 May 1897. Aguinaldo had changed their sentence to exile, then withdrew the change after Pio del Pilar and Mariano Noriel pressed him; he later said Noriel had acted in haste. The historian Teodoro Agoncillo, as cited in a 2024 VERA Files report on a lecture by Ambeth Ocampo, wrote that Aguinaldo was persuaded that a living Bonifacio was \"detrimental to the revolution.\"\n\nGeneral Antonio Luna and his aide Francisco Román were killed at Cabanatuan on 5 June 1899. The 1966 NHCP marker there says they were killed by members of Aguinaldo's presidential guard and does not say who gave the order. Aguinaldo denied any part in it. General Pantaleón García claimed in 1921 that Aguinaldo had given him the order by word of mouth, and Apolinario Mabini, in the memoirs he wrote in Guam, held Aguinaldo responsible. Ocampo has written: \"Textbook history has been oversimplified to blame Aguinaldo when the story is more complicated.\""
+    },
+    {
+      "heading": "After the war: 1901 to 1964",
+      "body": "After his oath of allegiance in April 1901, Aguinaldo largely left public life. He organised the Association of Veterans of the Revolution to win pensions and land for its members. In 1935 he ran for president as the National Socialist Party candidate and lost to Manuel L. Quezon, with about 17.5 percent of the vote, winning only Cavite. The two men reconciled in 1941, when Quezon moved Flag Day to 12 June.\n\nDuring the Japanese occupation he worked with the occupiers. On 1 February 1942 he broadcast a call for the forces on Bataan to surrender, and he sat on the Council of State from 1943 to 1945. Guerrillas arrested him on 8 February 1945 and he faced treason charges, but President Manuel Roxas's amnesty for accused collaborators of 28 January 1948 ended the case before any trial. In 1950 President Elpidio Quirino appointed him to the Council of State. On 12 May 1962 President Diosdado Macapagal moved Independence Day to 12 June, the day of the Kawit proclamation, and Aguinaldo attended that year's observances. On 12 June 1963 he gave his house in Kawit to the government."
+    },
+    {
+      "heading": "How he is remembered",
+      "body": "His house in Kawit, where he was born, saw independence proclaimed and is buried, was declared a national shrine on 18 June 1964 under Republic Act 4039 and is run by the NHCP as a museum, reopened in modernised form in March 2015. Independence Day is kept on 12 June, the date of the Kawit proclamation. In 1965 Camp Murphy in Quezon City was renamed Camp General Emilio Aguinaldo, and the Cavite town of Bailen became General Emilio Aguinaldo. His portrait appeared on a banknote issued in 1985 and on a coin from 1995.\n\nHe left his own account of the revolution, the Reseña Verídica de la Revolución Filipina, which covers the uprisings, the revolutionary governments, the Pact of Biak-na-Bato and his dealings with American commanders; Project Gutenberg has the Spanish text. Since 2023 the NHCP has marked the route of his government and his retreat, from Kawit to the Cordillera, with the Landas ng Pagkabansang Pilipino (Philippine Nationhood Trail) markers."
+    }
+  ],
+  "visit_tips": [
+    "The Cavite sites lie close together: the Aguinaldo Shrine, Kawit Church and the Binakayan marker in Kawit, the Cuenca house in Bacoor, the Alapan flag shrine in Imus, the Tejeros site in Rosario and Tanza Church fit in one day, with Samonte Park in Cavite City nearby.",
+    "In Bulacan, Barasoain Church and Malolos Cathedral are both in the old town of Malolos; Biak-na-Bato National Park in San Miguel is a separate trip into the hills.",
+    "The capitals of 1899 are spread across Central Luzon and Pangasinan: the Pamintuan Mansion in Angeles, the Sideco House in San Isidro, the Tarlac State University campus in Tarlac City and Bayambang each have an NHCP Nationhood Trail marker.",
+    "Tirad Pass in Ilocos Sur, Lubuagan in Kalinga and Palanan in Isabela are far from the other sites and from each other; plan each as its own trip and ask the town's tourism office about the way there and the weather.",
+    "The Aguinaldo Shrine is an NHCP museum; check the NHCP's official pages for current opening days before you go."
+  ],
+  "faq": [
+    {
+      "q": "Where was Emilio Aguinaldo born?",
+      "a": "In Cavite el Viejo, now Kawit, Cavite, on 22 March 1869, in the family house that is now the Aguinaldo Shrine."
+    },
+    {
+      "q": "Where is Emilio Aguinaldo buried?",
+      "a": "On the grounds of his house in Kawit, Cavite, where he was buried on 16 February 1964. His marble tomb is in the garden behind the house, now the Aguinaldo Shrine."
+    },
+    {
+      "q": "Was Philippine independence proclaimed from the balcony of Aguinaldo's house?",
+      "a": "No. On 12 June 1898 it was proclaimed from the centre window of the original house. The balcony visitors see today was added in 1919."
+    },
+    {
+      "q": "Where was Aguinaldo captured?",
+      "a": "At Palanan, Isabela, on the afternoon of 23 March 1901, by Macabebe Scouts and four Americans led by Frederick Funston. A marker stands on the site of the house."
+    },
+    {
+      "q": "Did Aguinaldo order the deaths of Bonifacio and Luna?",
+      "a": "He ordered Bonifacio's arrest, and the execution of Andres and Procopio Bonifacio went ahead after he withdrew a commutation of their sentence. For Luna, the NHCP marker says members of his presidential guard killed him but not who gave the order; Aguinaldo denied any role and historians still disagree."
+    },
+    {
+      "q": "When did Emilio Aguinaldo die?",
+      "a": "On 6 February 1964 at the Veterans Memorial Medical Center in Quezon City, of coronary thrombosis, at the age of 94."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Emilio Aguinaldo Shrine (historical marker)",
+      "publisher": "National Historical Commission of the Philippines, Philippine Historic Sites registry",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/emilio-aguinaldo-shrine/"
+    },
+    {
+      "title": "Emilio Aguinaldo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Emilio_Aguinaldo"
+    },
+    {
+      "title": "Emilio Aguinaldo y Famy (historical marker, General Emilio Aguinaldo, Cavite)",
+      "publisher": "National Historical Commission of the Philippines, Philippine Historic Sites registry",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/emilio-aguinaldo-y-famy/"
+    },
+    {
+      "title": "Simbahan ng Kawit (historical marker)",
+      "publisher": "National Historical Commission of the Philippines, Philippine Historic Sites registry",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/simbahan-ng-kawit/"
+    },
+    {
+      "title": "Pamahalaang Bayan ng Kawit (historical marker)",
+      "publisher": "National Historical Commission of the Philippines, Philippine Historic Sites registry",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/pamahalaang-bayan-ng-kawit/"
+    },
+    {
+      "title": "Labanan sa Binakayan (historical marker)",
+      "publisher": "National Historical Commission of the Philippines, Philippine Historic Sites registry",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/labanan-sa-binakayan/"
+    },
+    {
+      "title": "The Tejeros Convention (historical marker)",
+      "publisher": "National Historical Commission of the Philippines, Philippine Historic Sites registry",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/the-tejeros-convention/"
+    },
+    {
+      "title": "Organization of Revolutionary Government (historical marker)",
+      "publisher": "National Historical Commission of the Philippines, Philippine Historic Sites registry",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/organization-of-revolutionary-government/"
+    },
+    {
+      "title": "Ang Pagdakip kay Bonifacio (historical marker)",
+      "publisher": "National Historical Commission of the Philippines, Philippine Historic Sites registry",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/ang-pagdakip-kay-bonifacio/"
+    },
+    {
+      "title": "Biak-na-Bato National Park",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Biak-na-Bato_National_Park"
+    },
+    {
+      "title": "Site of the Proclamation of Philippine Independence (historical marker)",
+      "publisher": "National Historical Commission of the Philippines, Philippine Historic Sites registry",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/site-of-the-proclamation-of-philippine-independence/"
+    },
+    {
+      "title": "Battle of Alapan (historical marker)",
+      "publisher": "National Historical Commission of the Philippines, Philippine Historic Sites registry",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/battle-of-alapan/"
+    },
+    {
+      "title": "Cavite City relives historic 1898 Philippine flag-waving",
+      "publisher": "Daily Tribune",
+      "url": "https://tribune.net.ph/2023/06/10/cavite-city-relives-historic-1898-philippine-flag-waving"
+    },
+    {
+      "title": "Pagpupulong sa Bacoor (historical marker)",
+      "publisher": "National Historical Commission of the Philippines, Philippine Historic Sites registry",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/pagpupulong-sa-bacoor/"
+    },
+    {
+      "title": "Church of Barasoain (historical marker)",
+      "publisher": "National Historical Commission of the Philippines, Philippine Historic Sites registry",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/church-of-barasoain/"
+    },
+    {
+      "title": "Philippine Republic 1898-1901 (historical marker)",
+      "publisher": "National Historical Commission of the Philippines, Philippine Historic Sites registry",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/philippine-republic-1898-1901/"
+    },
+    {
+      "title": "Sideco House",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sideco_House"
+    },
+    {
+      "title": "Historic house eyed as museum for heroes",
+      "publisher": "The Manila Times",
+      "url": "https://manilatimes.net/2022/09/05/news/regions/historic-house-eyed-as-museum-for-heroes/1857223"
+    },
+    {
+      "title": "Death Place of General Antonio Luna (historical marker)",
+      "publisher": "National Historical Commission of the Philippines, Philippine Historic Sites registry",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/death-place-of-general-antonio-luna/"
+    },
+    {
+      "title": "Who really ordered Luna's murder?",
+      "publisher": "Philippine Daily Inquirer (Ambeth R. Ocampo, Looking Back)",
+      "url": "https://opinion.inquirer.net/85501/who-really-ordered-lunas-murder"
+    },
+    {
+      "title": "TSU-NHCP unveils historical marker of Aguinaldo's last revolutionary capital",
+      "publisher": "Tarlac State University",
+      "url": "https://accreditation.tsu.edu.ph/news/2024-news/tsu-nhcp-unveils-historical-marker-of-aguinaldo-s-last-revolutionary-capital/"
+    },
+    {
+      "title": "List of Philippine Nationhood Trail historical markers",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Philippine_Nationhood_Trail_historical_markers"
+    },
+    {
+      "title": "Nov. 1899: Aguinaldo changes tactics during PH-American War",
+      "publisher": "Inquirer USA (Dennis Edward Flake)",
+      "url": "https://usa.inquirer.net/159533/november-1899-gen-emilio-aguinaldo-changes-tactics-during-philippine-american-war"
+    },
+    {
+      "title": "Battle of Tirad Pass (historical marker)",
+      "publisher": "National Historical Commission of the Philippines, Philippine Historic Sites registry",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/battle-of-tirad-pass/"
+    },
+    {
+      "title": "Lubuagan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lubuagan"
+    },
+    {
+      "title": "Capture of General Aguinaldo (historical marker)",
+      "publisher": "National Historical Commission of the Philippines, Philippine Historic Sites registry",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/capture-of-general-aguinaldo/"
+    },
+    {
+      "title": "Aguinaldo Shrine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aguinaldo_Shrine"
+    },
+    {
+      "title": "PNoy inaugurates modernized Aguinaldo museum in Cavite",
+      "publisher": "GMA News",
+      "url": "https://www.gmanetwork.com/news/topstories/regions/455841/pnoy-inaugurates-modernized-aguinaldo-museum-in-cavite/story"
+    },
+    {
+      "title": "Reconsidering Emilio Aguinaldo through artifacts",
+      "publisher": "VERA Files",
+      "url": "https://verafiles.org/articles/reconsidering-emilio-aguinaldo-through-artifacts"
+    },
+    {
+      "title": "Mabini, Luna and Aguinaldo",
+      "publisher": "Philippine Daily Inquirer (Ambeth R. Ocampo, Looking Back)",
+      "url": "https://opinion.inquirer.net/123739/mabini-luna-and-aguinaldo"
+    },
+    {
+      "title": "Reseña Verídica de la Revolución Filipina by Emilio Aguinaldo",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/14307"
+    }
+  ],
+  "notes": "Markers: the leads listed 127 markers and 34 are kept. Kept are markers that commemorate Aguinaldo (biographical markers at Kawit, Rosario, Malolos and General Emilio Aguinaldo), stand where he was born, was baptized, lived or held office (Kawit house, Kawit Church, Cuenca House, Malolos Cathedral, Sideco House, Casa Real de Tarlac, Pamintuan Mansion and the Angeles Nationhood Trail marker on it, Lubuagan, Bayambang), record events he led or that centred on him (Kawit, Imus, Binakayan and Zapote fights of 1896 and 1897, Tejeros and the Tanza oath, the arrest of Bonifacio, Biak-na-Bato, the Cavite Puerto landing and Alapan, the proclamation, the Bacoor Assembly, the Barasoain oath and the Malolos Constitution, the guerrilla decision at Bayambang, the Tirad Pass rear guard, his capture) or mark where he died. Left out: Nationhood Trail markers for towns he only passed through or stayed in for a day or two (Arayat, San Fernando in Pampanga and in La Union, Calasiao, Santa Barbara Q130740608, Manaoag, San Manuel, Pozorrubio, Rosario, Tubao, Aringay, Caba, Bauang, Bacnotan, Balaoan, Bangar, Santa Cruz and Sevilla, Candon, Salcedo, Concepcion, Kayan, Tadian, Sagada, Bontoc, Ambayuan, Mount Polis, Talubin); markers about other people that mention him (Bonifacio's house, Agoncillo, Rianzares Bautista, Tirona, Noriel, Evangelista, Paua, Cailles, Baldomero Aguinaldo and others); institutions set up by his decrees (post office) and places named after him (Zablan Airfield in Camp Aguinaldo, AFP Medical Service); the Luna death marker Q30097970 (about Luna; used as a source for the debate); Memorare Q56487851 (del Pilar's men); and stops or events where his role is secondary: San Isidro town Q57616026, Church of Angeles Q52923028, House of Angel Pantaleon de Miranda Q37153825, Church of Pateros Q53087133, Casa Hacienda de Naic Q25080039, Church of Maragondon Q43248095 and Battle of Santol Pass Q62771105. Unsure: Maragondon Q43248095 could be added if the page should cover Bonifacio's trial, and Santa Barbara Q130740608 if the retreat should be shown town by town. Conflicting dates: Hong Kong departure (Wikipedia 23 December 1897, NHCP markers of 2011 and 2021 give 27 December 1897); the return (Wikipedia: sailed 16 May; the 2023 Cavite City marker: reached Manila Bay 19 May and landed in Cavite Puerto 21 May 1898; our First Republic trail says the ship left on 17 May); Biak-na-Bato (1973 marker: republic set up 31 May 1897; Wikipedia: arrived 24 June 1897 and the republic set up in late October; NHCP 2011 and 2021 markers: president from 2 November 1897); the oath of allegiance (Wikipedia 19 April 1901 and notes the 1 April date; our trail says nine days after the capture), so the page says only April 1901; Lubuagan (marker 17 May 1900, Wikipedia 18 May and 73 days); Julian Felipe (2021 marker: commissioned 4 June 1898; Ocampo in VERA Files: they met on 5 June 1898). The NHCP registry text for Binakayan reads November 1898, a slip for 1896 (the battle was 9 to 11 November 1896). The Angeles Nationhood Trail marker text reads 5 June 1898, which looks like a slip for 1899. The 2021 General Emilio Aguinaldo marker is dated 22 June 2021 in the NHCP registry and 7 July 2021 in the leads. Where the flag was first waved after Alapan is told three ways: at the Teatro Caviteño (Cavite City, Daily Tribune 2023), at Alapan (1970 marker) or at Cavite Nuevo (1998 marker); the page gives the first two. The 2014 Tarlac marker says the Casa Real formerly stood on its site, while Tarlac State University calls the building its Aguinaldo Hall today; not resolved. The 1969 Barasoain marker speaks of his office in that convent, while the 1956 and 2022 markers put the presidencia in the Malolos Cathedral convent; the page follows the latter. The Pamintuan Mansion museum detail and the Sideco House landmark date come from their marker texts. The 1962 Palanan marker is in the NHCP registry but not in the leads. Photos: the Cabanatuan Cathedral and Bontoc Museum trail photos were not used, since Cabanatuan and Bontoc are not life stops here. The museum pages on nhcp.gov.ph, newsinfo.inquirer.net, officialgazette.gov.ph and rappler.com refused automated access; the NHCP registry pages (philhistoricsites.nhcp.gov.ph) loaded. The web search budget ran out before a page on the Pamintuan Mansion museum itself could be found."
+}

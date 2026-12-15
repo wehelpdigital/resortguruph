@@ -1,0 +1,43 @@
+{
+    "h1": "Philippine Heroes: Their Lives and Places on the Map",
+    "meta_title": "Philippine Heroes: Their Lives, Shrines and Markers",
+    "meta_description": "Follow the lives of Philippine heroes on a map: where Rizal, Bonifacio, Aguinaldo, Mabini and others were born, lived and died, and the places to visit today.",
+    "lede": "Where the heroes of the Philippines were born, studied, fought, wrote and died, the shrines and museums that keep their stories, and the historical markers that remember them.",
+    "checked": "December 2026",
+    "hero_photo": "/storage/rg-media/places/barasoain-church-malolos.jpg",
+    "intro": "Every town in the Philippines has a street, a plaza or a statue named after a hero. Fewer people know where those heroes actually lived. Rizal was born in Calamba, studied in Biñan and Manila, spent four years in exile in Dapitan and was shot at Bagumbayan. Bonifacio helped found the Katipunan in Tondo, and was tried in Maragondon and executed in its hills. Aguinaldo proclaimed independence from his house in Kawit and was captured in Palanan, on the far side of the Sierra Madre.\n\nEach page here follows one person's life on a map, stop by stop, from birthplace to grave, with the years abroad listed beside it. Then it gathers the places a traveler can visit today: the shrines and museums of the National Historical Commission of the Philippines, ancestral houses, battle sites, churches and monuments, with a map and a link to our guide for each town. Every page also lists the historical markers about the person, each with its own page and inscription, and the history trails where the person appears.\n\nThe stories come from the National Historical Commission, the National Museum, government and museum pages, published letters and established news reports. Where sources disagree, and for some lives they disagree a great deal, the pages say so.",
+    "groups": [
+        {"label": "First resistance and the revolts against Spain", "heroes": ["lapulapu", "gabriela-silang"]},
+        {"label": "The Reform Movement", "heroes": ["jose-rizal", "marcelo-h-del-pilar", "graciano-lopez-jaena"]},
+        {"label": "The Katipunan and the Revolution", "heroes": ["andres-bonifacio", "emilio-jacinto", "melchora-aquino"]},
+        {"label": "The First Republic and the war with the United States", "heroes": ["emilio-aguinaldo", "apolinario-mabini", "antonio-luna", "gregorio-del-pilar"]}
+    ],
+    "order": [
+        "lapulapu",
+        "gabriela-silang",
+        "jose-rizal",
+        "marcelo-h-del-pilar",
+        "graciano-lopez-jaena",
+        "andres-bonifacio",
+        "emilio-jacinto",
+        "melchora-aquino",
+        "emilio-aguinaldo",
+        "apolinario-mabini",
+        "antonio-luna",
+        "gregorio-del-pilar"
+    ],
+    "colors": {
+        "lapulapu": "#0e7490",
+        "gabriela-silang": "#be185d",
+        "jose-rizal": "#0f6fa8",
+        "marcelo-h-del-pilar": "#475569",
+        "graciano-lopez-jaena": "#7c3aed",
+        "andres-bonifacio": "#c0392b",
+        "emilio-jacinto": "#9a3412",
+        "melchora-aquino": "#15803d",
+        "emilio-aguinaldo": "#b45309",
+        "apolinario-mabini": "#8b5e34",
+        "antonio-luna": "#0f5788",
+        "gregorio-del-pilar": "#be123c"
+    }
+}

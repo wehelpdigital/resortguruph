@@ -226,6 +226,14 @@
                     @endif
                     <div><dt>Marker record</dt><dd><a href="{{ $wikidata }}" {!! $ext !!}>Wikidata {{ $m['qid'] }}</a></dd></div>
                 </dl>
+                @php $hero = \App\Services\Heroes::forMarker($m['qid']); @endphp
+                @if($hero)
+                    <a class="mk-hero" href="{{ url(\App\Services\Heroes::url($hero['slug'])) }}">
+                        <small>Philippine Heroes</small>
+                        <strong>{{ $hero['name'] }}</strong>
+                        <span>Follow {{ $hero['short_name'] ?? $hero['name'] }}'s life on a map, place by place, with every marker on our list</span>
+                    </a>
+                @endif
                 @if($map)
                     <div class="mk-near ht">
                         @include('history.map', ['land' => $map['land'], 'view' => $map['view'], 'label' => 'Map of the ' . $title . ' marker and the markers nearby', 'bar' => false, 'fitLabel' => 'Show the markers nearby', 'fitTitle' => 'Markers nearby'])

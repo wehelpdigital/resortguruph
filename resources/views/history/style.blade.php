@@ -84,7 +84,7 @@
     .ht-stop.is-active .ht-stop__card { border-color: #f4b8a8; box-shadow: 0 20px 44px -30px rgba(11, 27, 43, .55); }
     .ht-stop__img { position: relative; margin: 0; aspect-ratio: 16 / 9; overflow: hidden; background: #eef3f8; }
     .ht-stop__img img { width: 100%; height: 100%; object-fit: cover; }
-    .ht-stop__img figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 1.4rem .8rem .5rem; font-size: .66rem; line-height: 1.35; color: rgba(255, 255, 255, .88); background: linear-gradient(transparent, rgba(0, 0, 0, .62)); }
+    .ht-stop__img figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 1.4rem .8rem .5rem; font-size: .66rem; line-height: 1.35; color: rgba(255, 255, 255, .88); background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, .6) 38%, rgba(0, 0, 0, .86)); text-shadow: 0 1px 2px rgba(0, 0, 0, .5); }
     .ht-stop__img figcaption b { display: block; font-size: .74rem; color: #fff; }
     .ht-stop__img figcaption a { color: inherit; text-decoration: underline; text-decoration-color: rgba(255, 255, 255, .4); }
     .ht-stop__body { padding: 1.05rem 1.2rem 1.15rem; }
@@ -100,6 +100,8 @@
     .ht-stop__today b { display: block; margin-bottom: .15rem; font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; color: #b45309; }
     .ht-people { display: flex; flex-wrap: wrap; gap: .35rem; margin: .85rem 0 0; padding: 0; list-style: none; }
     .ht-people li { padding: .25rem .6rem; border-radius: 999px; background: #f1f5f9; font-size: .75rem; font-weight: 700; color: #334155; }
+    .ht-people a { color: #b45309; text-decoration: underline; text-decoration-color: rgba(180, 83, 9, .35); text-underline-offset: 2px; }
+    .ht-people a:hover { text-decoration-color: currentColor; }
     .ht-stop__foot { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem 1rem; margin-top: .9rem; padding-top: .75rem; border-top: 1px dashed #e3e9f0; font-size: .8rem; }
     .ht-cites { color: #64748b; }
     .ht-cite { font-weight: 700; color: #0f5788; text-decoration: none; }

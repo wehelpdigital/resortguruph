@@ -1,0 +1,539 @@
+{
+  "slug": "melchora-aquino",
+  "name": "Melchora Aquino",
+  "short_name": "Tandang Sora",
+  "full_name": "Melchora Aquino vda. de Ramos",
+  "also_known_as": [
+    "Tandang Sora"
+  ],
+  "wikidata": "Q464120",
+  "wikipedia": "https://en.wikipedia.org/wiki/Melchora_Aquino",
+  "role": "Katipunan supporter, remembered as Tandang Sora",
+  "born": {
+    "date": "6 January 1812",
+    "place": "Banlat, Caloocan (now Quezon City)"
+  },
+  "died": {
+    "date": "19 February 1919",
+    "place": "Banlat, Caloocan (now Quezon City)",
+    "how": "at the house of her daughter Saturnina"
+  },
+  "h1": "Melchora Aquino (Tandang Sora): Her Life, the Places and the Markers",
+  "meta_title": "Melchora Aquino (Tandang Sora): Life, Places and Markers",
+  "meta_description": "Tandang Sora's life from Banlat to exile in Guam and back, the shrine, museum and graves to visit in Quezon City and Manila, and the markers about her.",
+  "card_blurb": "The storekeeper of Banlat who fed and sheltered the Katipunan in August 1896 and was exiled to Guam for it.",
+  "hero_photo": "Q71699850",
+  "era": "Philippine Revolution",
+  "checked": "December 2026",
+  "intro": "Melchora Aquino, remembered as Tandang Sora, was a farmer and storekeeper of Banlat, then a barrio of Caloocan and now part of Quezon City. When the Katipunan rose against Spain in August 1896, she fed the revolutionaries, nursed the sick and wounded and let them meet at her home. The Spanish authorities arrested her within days, questioned her in Bilibid Prison and sent her into exile on Guam. She came home in 1903 and died in Banlat in 1919.\n\nBy the official birth date of 6 January 1812 she was 84 when the revolution began, which is how most Filipinos learn her story. A historian's reading of an 1876 tax list suggests she was younger, about 60, and this page notes where the sources differ.\n\nThe page follows her life across the north of Metro Manila: Banlat, the Pugad Lawin land of her son, her arrest in Novaliches, Bilibid and Guam, then her three resting places. It lists the places a visitor can see today, chiefly the Tandang Sora National Shrine and the women's museum beside it, and the four historical markers that tell her story.",
+  "highlights": [
+    {
+      "big": "1812",
+      "label": "Official year of her birth in Banlat, on 6 January"
+    },
+    {
+      "big": "84",
+      "label": "Her age in 1896 by the official birth date"
+    },
+    {
+      "big": "1903",
+      "label": "Year she came home from exile on Guam"
+    },
+    {
+      "big": "2012",
+      "label": "Her remains brought to the Banlat shrine on her 200th birthday"
+    }
+  ],
+  "life": [
+    {
+      "name": "Banlat, now the Tandang Sora National Shrine",
+      "town": "Quezon City",
+      "province": "Metro Manila",
+      "country": "Philippines",
+      "lat": 14.683156,
+      "lng": 121.045425,
+      "coord_note": "Position of the 2007 NHI marker at the shrine, which Quezon City describes as her birthplace",
+      "date": "6 January 1812",
+      "year": 1812,
+      "title": "Born in Banlat",
+      "story": "Melchora Aquino was born in Barrio Banlat, then part of Caloocan, to Juan Aquino and Valentina de Aquino. Ambeth Ocampo writes that her parents picked her name from the calendar: she was born on the feast of the Three Kings, and Melchor is one of them. Little is recorded of her early years, though she learned to read and write young and was known in the barrio for her singing at religious events. She married Fulgencio Ramos, who became cabeza de barangay, and they had six children; after his death she ran the family farm and business on her own.",
+      "today": "The Tandang Sora National Shrine on Banlat Road stands at her birthplace and is now her resting place. Its 2007 marker gives the official account of her life.",
+      "marker": "Q54497342",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "name": "Pugad Lawin, the land of her son Juan Ramos",
+      "town": "Quezon City",
+      "province": "Metro Manila",
+      "country": "Philippines",
+      "lat": 14.66464,
+      "lng": 121.01745,
+      "coord_note": "Pugad Lawin Shrine, Seminary Road, Barangay Bahay Toro; no coordinates on the pages read Position from an OpenStreetMap search: Pugad Lawin Shrine, Seminary Road, Encenaration, Bahay Toro, Project 8, 1st District, Quezon City, Eastern Manila Distri.",
+      "date": "23 August 1896",
+      "year": 1896,
+      "title": "The Katipunan gathers at her son's land",
+      "story": "Her son Juan Ramos was a member of the Katipunan, and its members gave her the name Tandang Sora, tandang meaning old. In the official account, adopted by the government in 1963, Andres Bonifacio and his men gathered at Juan Ramos's house and yard at Pugad Lawin and tore up their cedulas, the Spanish tax certificates, on 23 August 1896. Eyewitness memoirs disagree on the date and the place: Santiago Alvarez put the crowd at the house and storehouse of Cabesang Melchora herself, and other accounts name Balintawak and 26 August. All of them agree that she fed the men who came.",
+      "today": "The Pugad Lawin Shrine, developed in 1998 with statues by National Artist Napoleon Abueva, stands on the site of Juan Ramos's house.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        2,
+        6,
+        10
+      ],
+      "approx": true
+    },
+    {
+      "name": "Her farm at Gulod, near Pasong Tamo",
+      "town": "Quezon City",
+      "province": "Metro Manila",
+      "country": "Philippines",
+      "lat": 14.68272,
+      "lng": 121.06171,
+      "coord_note": "Not located on a map in the sources; Ocampo places the farm near Pasong Tamo Position from an OpenStreetMap search: Pasong Tamo, 6th District, Quezon City, Eastern Manila District, Metro Manila, 1107, Philippines.",
+      "date": "August 1896",
+      "year": 1896,
+      "title": "Feeding the revolution",
+      "story": "In the days of the Cry, hundreds of Katipuneros came to her farm. Citing Gregorio Zaide, Ambeth Ocampo writes that she fed about 500 men on the first day and more than 1,000 on the next, from her own rice and carabaos. Her home served as a secret meeting place, and her store took in sick and wounded revolutionaries, whom she nursed. On the third day Bonifacio learned that the Guardia Civil was coming and told her to hide.",
+      "today": "The sources used here do not identify the farm on the ground today.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        1,
+        8,
+        15
+      ],
+      "approx": true
+    },
+    {
+      "name": "Pasong Putik, Novaliches",
+      "town": "Quezon City",
+      "province": "Metro Manila",
+      "country": "Philippines",
+      "lat": 14.72875,
+      "lng": 121.05505,
+      "coord_note": "Pasong Putik, Novaliches; the house is not identified Position from an OpenStreetMap search: Pasong Putik Proper, Novaliches, 5th District, Quezon City, Eastern Manila District, Metro Manila, 1118, Philippines.",
+      "date": "29 August 1896",
+      "year": 1896,
+      "title": "Arrested by the Guardia Civil",
+      "story": "She fled with her family toward Novaliches, and on 29 August 1896 the Guardia Civil arrested her at Pasong Putik. She was held in the house of the local cabeza de barangay and questioned about where the Katipuneros were hiding. She was a widow and, by the official birth date, 84 years old.",
+      "today": "The accounts do not say which house she was held in.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "Bilibid Prison",
+      "town": "Manila",
+      "province": "Metro Manila",
+      "country": "Philippines",
+      "lat": 14.6048556,
+      "lng": 120.9836472,
+      "coord_note": "Wikipedia infobox for Old Bilibid Prison",
+      "date": "August 1896",
+      "year": 1896,
+      "title": "Questioned in Bilibid Prison",
+      "story": "From Pasong Putik she was moved to Bilibid Prison in Manila. She was questioned there but gave no information about Bonifacio or the other Katipuneros. On 2 September 1896 Governor-General Ramon Blanco ordered her deported to the Mariana Islands.",
+      "today": "The old prison grounds on Oroquieta Street in Santa Cruz became the Manila City Jail after the national prison moved out in 1940.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        2,
+        8,
+        12
+      ]
+    },
+    {
+      "name": "Exile in Guam, Mariana Islands",
+      "town": "",
+      "province": "",
+      "country": "Guam",
+      "lat": null,
+      "lng": null,
+      "coord_note": "Abroad: listed, not drawn on the Philippine map",
+      "date": "September 1896 to February 1903",
+      "year": 1896,
+      "title": "Exiled to Guam",
+      "story": "She was deported to Guam, in the Mariana Islands, by order of Governor-General Ramon Blanco on 2 September 1896. Her years there are thinly recorded. She stayed on the island past the end of Spanish rule and was freed under the Americans, who let her and other Filipino exiles return.",
+      "today": "Guam lies outside the Philippines, and the sources used here name no site there tied to her.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        2,
+        3,
+        8,
+        15
+      ]
+    },
+    {
+      "name": "Return to Banlat",
+      "town": "Quezon City",
+      "province": "Metro Manila",
+      "country": "Philippines",
+      "lat": 14.68385,
+      "lng": 121.04511,
+      "coord_note": "Banlat; same area as the shrine Position from an OpenStreetMap search: Banlat, Tandang Sora, 6th District, Quezon City, Eastern Manila District, Metro Manila, 1116, Philippines.",
+      "date": "26 February 1903",
+      "year": 1903,
+      "title": "Home from exile",
+      "story": "On 26 February 1903 she arrived in Manila aboard the American ship SS Uranus with 76 other exiles, as both Ocampo and the Philstar bicentennial profile report. She went back to Banlat, where her children and grandchildren welcomed her. The Philstar profile adds that she declined the reward the American government offered her for her service in the revolution.",
+      "today": "Banlat is now Barangay Tandang Sora, named after her.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        1,
+        2,
+        8
+      ],
+      "approx": true
+    },
+    {
+      "name": "The house of her daughter Saturnina, Banlat",
+      "town": "Quezon City",
+      "province": "Metro Manila",
+      "country": "Philippines",
+      "lat": 14.68385,
+      "lng": 121.04511,
+      "coord_note": "Banlat; the house is not identified Position from an OpenStreetMap search: Banlat, Tandang Sora, 6th District, Quezon City, Eastern Manila District, Metro Manila, 1116, Philippines.",
+      "date": "19 February 1919",
+      "year": 1919,
+      "title": "Death in Banlat",
+      "story": "She died at the house of her daughter Saturnina in Banlat in February 1919. Her shrine's 2007 and 2012 markers give 19 February; the older markers at Himlayang Pilipino and on Old Shrine Street, Ocampo and the Philstar profile give 20 February. Her death certificate gave her age as 107, a figure the historian Jim Richardson considers wrong. She received full state honors after her death.",
+      "today": "The sources used here do not identify the house today.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        13
+      ],
+      "approx": true
+    },
+    {
+      "name": "Mausoleo de los Veteranos de la Revolución, Manila North Cemetery",
+      "town": "Manila",
+      "province": "Metro Manila",
+      "country": "Philippines",
+      "lat": 14.63142,
+      "lng": 120.9892,
+      "coord_note": "Inside the Manila North Cemetery; no coordinates on the pages read Position from an OpenStreetMap search: Manila North Cemetery, Santa Cruz, Third District, Manila, Capital District, Metro Manila, Philippines.",
+      "date": "1919",
+      "year": 1919,
+      "title": "Laid to rest with the veterans",
+      "story": "Her remains were placed in the Mausoleo de los Veteranos de la Revolución in the Manila North Cemetery, a common tomb built by the association of the revolution's veterans with the city of Manila. Apolinario Mabini, Marcelo H. del Pilar and Emilio Jacinto also lay there for a time before they were moved. Her remains stayed in the cemetery for about half a century.",
+      "today": "The mausoleum, a National Historical Landmark since 1993, still stands in the cemetery; her remains are no longer there.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        3,
+        4,
+        11
+      ],
+      "approx": true
+    },
+    {
+      "name": "Himlayang Pilipino Memorial Park",
+      "town": "Quezon City",
+      "province": "Metro Manila",
+      "country": "Philippines",
+      "lat": 14.68416,
+      "lng": 121.0534,
+      "coord_note": "Position of the historical marker about her in the memorial park",
+      "date": "6 January 1970",
+      "year": 1970,
+      "title": "Moved to Himlayang Pilipino",
+      "story": "On 6 January 1970, her birthday, her remains were moved to Himlayang Pilipino, a memorial park in Quezon City. The National Historical Commission placed a marker there with her life story, dated 1972 in the NHCP registry. Michael Tan, writing in 2012, called the 1970 transfer mysterious, as no reason for it was ever given.",
+      "today": "A historical marker about her is still in the park, though her remains were moved to Banlat in 2012.",
+      "marker": "Q71699850",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        4,
+        15
+      ]
+    },
+    {
+      "name": "Tandang Sora National Shrine",
+      "town": "Quezon City",
+      "province": "Metro Manila",
+      "country": "Philippines",
+      "lat": 14.682968,
+      "lng": 121.045385,
+      "coord_note": "Position of the 2012 NHCP marker at the shrine",
+      "date": "6 January 2012",
+      "year": 2012,
+      "title": "Home to Banlat on her 200th birthday",
+      "story": "Quezon City declared 2012 the Tandang Sora Year, and on 6 January 2012, the 200th anniversary of her official birth date, her remains were brought from Himlayang Pilipino to a shrine at her birthplace in Banlat. The city had restored the site in 2005 and built the shrine in 2008. The NHCP declared it a national shrine in 2012; the shrine's marker cites NHCP Board Resolution No. 4 of 24 January 2012, while other accounts give 2 March 2012.",
+      "today": "Her remains rest in a niche at the base of a tall bronze sculpture by Toym Imao, at the centre of the shrine.",
+      "marker": "Q54500698",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        5,
+        8,
+        9
+      ]
+    }
+  ],
+  "places": [
+    {
+      "name": "Himlayang Pilipino Memorial Park",
+      "kind": "marker",
+      "town": "Quezon City",
+      "province": "Metro Manila",
+      "lat": 14.68416,
+      "lng": 121.0534,
+      "coord_note": "Position of the marker",
+      "what": "The memorial park where her remains lay from 1970 to 2012. A marker of the National Historical Commission tells her life.",
+      "today": "A historical marker on Himlayan Avenue; her remains are now at the Banlat shrine.",
+      "marker": "Q71699850",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        4
+      ]
+    },
+    {
+      "name": "Tandang Sora marker, Old Shrine Street",
+      "kind": "marker",
+      "town": "Quezon City",
+      "province": "Metro Manila",
+      "lat": 14.683685,
+      "lng": 121.044666,
+      "coord_note": "Position of the marker",
+      "what": "A 2005 marker with her life story, from the year Quezon City restored her birthplace in Banlat, before the present shrine was built.",
+      "today": "A historical marker a short walk from the national shrine.",
+      "marker": "Q138666895",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        9
+      ]
+    },
+    {
+      "name": "Tandang Sora National Shrine",
+      "kind": "shrine",
+      "town": "Quezon City",
+      "province": "Metro Manila",
+      "lat": 14.682968,
+      "lng": 121.045385,
+      "coord_note": "Position of the 2012 NHCP marker at the shrine",
+      "what": "Her birthplace in Banlat and, since 2012, her resting place, declared a national shrine by the NHCP and run by Quezon City.",
+      "today": "A tall bronze sculpture by Toym Imao rises over her remains, with an art gallery, a pavilion and a small museum on her life.",
+      "marker": "Q54500698",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        5,
+        9
+      ]
+    },
+    {
+      "name": "Tandang Sora Women's Museum",
+      "kind": "museum",
+      "town": "Quezon City",
+      "province": "Metro Manila",
+      "lat": 14.68318,
+      "lng": 121.04561,
+      "coord_note": "Beside the national shrine on Banlat Road; no coordinates on the pages read Position from an OpenStreetMap search: Tandang Sora Women's Museum, Banlat Road, Banlat, Tandang Sora, 6th District, Quezon City, Eastern Manila District, Metr.",
+      "what": "A museum of Filipino women's history named after her, opened by Quezon City beside her shrine in February 2025.",
+      "today": "Two floors with a timeline of women in Philippine history, the revolution included, an audio-visual room and changing displays.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Pugad Lawin Shrine",
+      "kind": "monument",
+      "town": "Quezon City",
+      "province": "Metro Manila",
+      "lat": 14.66464,
+      "lng": 121.01745,
+      "coord_note": "Seminary Road, Barangay Bahay Toro; no coordinates on the pages read Position from an OpenStreetMap search: Pugad Lawin Shrine, Seminary Road, Encenaration, Bahay Toro, Project 8, 1st District, Quezon City, Eastern Manila Distri.",
+      "what": "The official site of the Cry of Pugad Lawin of 23 August 1896, built on the site of the house of her son Juan Ramos.",
+      "today": "A shrine developed in 1998, with statues by National Artist Napoleon Abueva.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        6,
+        10
+      ]
+    },
+    {
+      "name": "Mausoleo de los Veteranos de la Revolución, Manila North Cemetery",
+      "kind": "grave",
+      "town": "Manila",
+      "province": "Metro Manila",
+      "lat": 14.63142,
+      "lng": 120.9892,
+      "coord_note": "Inside the Manila North Cemetery; no coordinates on the pages read Position from an OpenStreetMap search: Manila North Cemetery, Santa Cruz, Third District, Manila, Capital District, Metro Manila, Philippines.",
+      "what": "Her first resting place, a common tomb of veterans of the revolution, where her remains lay until 1970.",
+      "today": "The mausoleum still stands in the cemetery and is a National Historical Landmark.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        4,
+        11
+      ],
+      "approx": true
+    }
+  ],
+  "markers": [
+    "Q54497342",
+    "Q138666895",
+    "Q71699850",
+    "Q54500698"
+  ],
+  "trail": "",
+  "sections": [
+    {
+      "heading": "What she did in 1896",
+      "body": "Accounts differ on details but agree on the core. As Ambeth Ocampo puts it, \"the story of Tandang Sora is consistent, that she offered refuge and hospitality to the Katipunan.\" She fed the men who gathered in the north of Caloocan in late August 1896, nursed the sick and wounded, and let them meet at her home. The historian Teodoro Agoncillo, quoted in the Philstar bicentennial profile, wrote that \"while they were her guests, she attended to them and gave them provisions.\" Quezon City calls her Ina ng Katipunan, Mother of the Katipunan, and the markers call her Ina ng Himagsikan, Mother of the Revolution.\n\nWhere the Cry took place is argued over. The government fixed 23 August 1896 at Pugad Lawin, the land of her son Juan Ramos, in 1963, following Pio Valenzuela's later account. Santiago Alvarez's memoirs put the gathering at her own house and storehouse, and Ocampo places her farm at Gulod, near Pasong Tamo, where the Katipuneros arrived a day after tearing their cedulas at Kangkong. Other details told about her, such as her playing Reyna Elena in the Santacruzan as a young woman, are undocumented, Ocampo notes."
+    },
+    {
+      "heading": "How old was Tandang Sora?",
+      "body": "The markers, textbooks and the 2012 bicentennial all use 6 January 1812, which makes her 84 in 1896 and 107 at her death. In a 2025 Philstar column, Lisa Guerrero Nakpil reports the research of the historian Jim Richardson, who found her in an 1876 tax list of the pueblo of Caloocan. There she and her husband, Fulgencio Ramos, are both listed as 40, with six children from Juan, 21, to Juana, 3.\n\nRichardson argues that this places her birth about 1836, making her about 60 when the revolution began and about 83 at her death. He notes that an 1812 birth would mean a first child at 43 and a last at 61, and he calls the age of 107 on her death certificate clearly inaccurate. The official date has not been changed."
+    },
+    {
+      "heading": "How she is remembered",
+      "body": "A barangay of Quezon City and one of its main roads, Tandang Sora Avenue, carry her name. She was the first Filipina whose image appeared on Philippine money, on a banknote of the English series in use from 1951 to 1966, and her portrait later appeared on a coin.\n\nQuezon City built the Tandang Sora National Shrine at her birthplace in 2008 and brought her remains there on 6 January 2012. In February 2025 the city opened the Tandang Sora Women's Museum beside the shrine, a museum of the history of Filipino women named after her."
+    }
+  ],
+  "visit_tips": [
+    "The Tandang Sora National Shrine, the women's museum beside it and the 2005 marker on Old Shrine Street are a short walk apart in Barangay Tandang Sora, Quezon City; Himlayang Pilipino is less than a kilometre east, on Himlayan Avenue.",
+    "Quezon City lists the national shrine and the Pugad Lawin Shrine on Seminary Road, Bahay Toro, as open Tuesday to Sunday, 9 a.m. to 4 p.m., with groups of more than ten by appointment. Check the city's pages before you go.",
+    "The Mausoleo de los Veteranos de la Revolución is inside the Manila North Cemetery, a working cemetery in Manila, so plan it as a separate trip from the Quezon City sites.",
+    "Read the markers in order: the 2007 marker at the shrine tells her life, and the 2012 marker beside it tells how her remains came home."
+  ],
+  "faq": [
+    {
+      "q": "Where was Tandang Sora born?",
+      "a": "In Barrio Banlat, then part of Caloocan and now Barangay Tandang Sora in Quezon City. The official date is 6 January 1812, and the Tandang Sora National Shrine on Banlat Road stands at her birthplace."
+    },
+    {
+      "q": "Where is Tandang Sora buried?",
+      "a": "At the Tandang Sora National Shrine in Banlat, Quezon City, since 6 January 2012. Before that her remains lay in the Mausoleo de los Veteranos de la Revolución in the Manila North Cemetery and, from 1970, in Himlayang Pilipino."
+    },
+    {
+      "q": "Why is Melchora Aquino called Tandang Sora?",
+      "a": "Tandang means old. According to a 2012 Philstar profile, the name was given to her by members of the Katipunan, which her son Juan Ramos had joined."
+    },
+    {
+      "q": "How old was Tandang Sora during the revolution?",
+      "a": "She was 84 in 1896 by the official birth date of 6 January 1812. The historian Jim Richardson argues from an 1876 Caloocan tax list that she was born about 1836, which would make her about 60."
+    },
+    {
+      "q": "Why was Tandang Sora exiled to Guam?",
+      "a": "She fed and sheltered the Katipuneros and would not tell the Spanish authorities where they were. After her arrest on 29 August 1896 and questioning in Bilibid Prison, Governor-General Ramon Blanco ordered her deported to the Mariana Islands on 2 September 1896."
+    },
+    {
+      "q": "When did Tandang Sora die?",
+      "a": "In February 1919, at her daughter Saturnina's house in Banlat. The NHCP markers at her shrine give 19 February, while older markers and several writers give 20 February."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tandang Sora home on her 200th birthday (Ambeth R. Ocampo, 5 January 2012)",
+      "publisher": "Philippine Daily Inquirer",
+      "url": "https://opinion.inquirer.net/20595/tandang-sora-home-on-her-200th-birthday"
+    },
+    {
+      "title": "Tandang Sora: Bicentennial woman (Lola Elyang, 19 January 2012)",
+      "publisher": "The Freeman, Philstar.com",
+      "url": "https://www.philstar.com/cebu-lifestyle/2012/01/19/768868/tandang-sora-bicentennial-woman"
+    },
+    {
+      "title": "Melchora Aquino (Tandang Sora), marker in Banlat, 2007",
+      "publisher": "National Historical Commission of the Philippines, registry of historic sites",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/melchora-aquino-tandang-sora-2/"
+    },
+    {
+      "title": "Melchora Aquino (Tandang Sora), marker at Himlayang Pilipino",
+      "publisher": "National Historical Commission of the Philippines, registry of historic sites",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/melchora-aquino-tandang-sora/"
+    },
+    {
+      "title": "Melchora \"Tandang Sora\" Aquino National Shrine",
+      "publisher": "Quezon City Government",
+      "url": "https://quezoncity.gov.ph/place/melchora-tandang-sora-aquino-national-shrine/"
+    },
+    {
+      "title": "Ang Sigaw ng Pugad Lawin",
+      "publisher": "Quezon City Government",
+      "url": "https://quezoncity.gov.ph/place/ang-sigaw-ng-pugad-lawin/"
+    },
+    {
+      "title": "Quezon City unveils Tandang Sora Women's Museum (21 February 2025)",
+      "publisher": "Quezon City Government",
+      "url": "https://quezoncity.gov.ph/quezon-city-unveils-tandang-sora-womens-museum/"
+    },
+    {
+      "title": "Melchora Aquino",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Melchora_Aquino"
+    },
+    {
+      "title": "Tandang Sora National Shrine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tandang_Sora_National_Shrine"
+    },
+    {
+      "title": "Cry of Pugad Lawin",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cry_of_Pugad_Lawin"
+    },
+    {
+      "title": "Mausoleum of the Veterans of the Revolution",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mausoleum_of_the_Veterans_of_the_Revolution"
+    },
+    {
+      "title": "Old Bilibid Prison",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Old_Bilibid_Prison"
+    },
+    {
+      "title": "How old really was Tandang Sora? (Lisa Guerrero Nakpil, 6 January 2025)",
+      "publisher": "The Philippine Star",
+      "url": "https://philstar.com/sports/2025/01/06/2412138/how-old-really-was-tandang-sora"
+    },
+    {
+      "title": "Tandang Sora, ang unang Pinay na inilagay ang larawan sa pera ng Pilipinas (11 January 2025)",
+      "publisher": "GMA News",
+      "url": "https://www.gmanetwork.com/news/balitambayan/talakayan/932536/tandang-sora-ang-unang-pinay-na-inilagay-ang-larawan-sa-pera-ng-pilipinas/story/"
+    },
+    {
+      "title": "Tandang Sora (Michael L. Tan, 5 January 2012)",
+      "publisher": "Philippine Daily Inquirer",
+      "url": "https://opinion.inquirer.net/20513/tandang-sora"
+    }
+  ],
+  "notes": "Birth year: all markers and the 2012 bicentennial use 6 January 1812; Jim Richardson (reported by Lisa Guerrero Nakpil, Philstar 2025, and by GMA 2025) argues for about 1836 from an 1876 Caloocan tax list. The page keeps 1812 as the official date and gives the debate. Death date: the 2007 and 2012 markers at the shrine give 19 February 1919; the 2005 Old Shrine Street marker, the Himlayang Pilipino marker (NHCP registry), Ocampo and the 2012 Philstar profile give 20 February. died.date uses 19 February. Himlayang Pilipino marker: the NHCP registry dates the marker there to 9 January 1972, while the lead data (Wikidata) dates Q71699850 to 2005; they may be two markers or one with a wrong date. The 2012 Philstar profile dates the move to Himlayang to 1969; the markers say 6 January 1970. National shrine declaration: the 2012 marker cites NHCP Board Resolution No. 4 of 24 January 2012, Wikipedia gives 2 March 2012. Wikipedia dates the inauguration of the Mausoleo de los Veteranos to May 1920, after her 1919 death; where her remains lay in between is not explained in the sources read, so the page says only that they were placed in the mausoleum. The Cry: the official site and date (Pugad Lawin, 23 August 1896, Juan Ramos's land) follow the 1963 proclamation and Quezon City; Alvarez, Ocampo (Gulod, near Pasong Tamo) and others differ, as the page says. Arrest and Bilibid: Philstar says she was moved to Bilibid the day after her arrest, Ocampo says after a few days; the stop says August 1896. Guam: a UP Review of Women's Studies article seen only as a search snippet (171 deportees; house arrest with Justo Dungca of Pampanga) could not be opened and was not used. The NHCP article 'Our Founding Mothers' and the PNA pages returned errors. Pugad Lawin Shrine, the women's museum and the mausoleum have no coordinates from a page I opened. Trails: none of her trail stops belongs to a trail about her alone (heroes-houses-and-shrines, katipunan-trail-1892-1897, women-in-philippine-history), so trail is empty. No place photos were in the leads. The banknote and the coin are not named by their face value, to keep money amounts out of the text (sources: GMA 2025 and Wikipedia)."
+}

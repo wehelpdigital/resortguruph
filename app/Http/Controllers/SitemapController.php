@@ -13,7 +13,7 @@ class SitemapController extends Controller
 {
     public function index()
     {
-        $xml = Cache::remember('rg.sitemap.v18.' . request()->getHost(), 3600, function () {
+        $xml = Cache::remember('rg.sitemap.v19.' . request()->getHost(), 3600, function () {
             $guideImages = $this->guideImages();
             $photo = fn ($path) => ($path = trim((string) $path)) !== '' && \App\Support\GuideHtml::usable($p = preg_match('~^(https?:)?//|^/~', $path) ? $path : '/storage/' . ltrim($path, '/')) ? [\App\Support\Img::absolute($p)] : [];
             // lastmod only where the date is real: the newest edit of what a listing page shows, a static
@@ -69,6 +69,15 @@ class SitemapController extends Controller
                 $urls[] = ['loc' => route('history.index'), 'lastmod' => $hm ? date(DATE_ATOM, $hm) : null, 'priority' => '0.8'];
                 foreach (\App\Services\HistoryTrails::pages() as $hp) {
                     $urls[] = ['loc' => route('history.show', $hp['slug']), 'lastmod' => !empty($hp['modified']) ? date(DATE_ATOM, $hp['modified']) : null, 'priority' => '0.75'];
+                }
+            }
+
+            // Philippine heroes: the hub and one page per person (database/data/heroes)
+            if (\App\Services\Heroes::pages()) {
+                $rm = \App\Services\Heroes::modified();
+                $urls[] = ['loc' => route('heroes.index'), 'lastmod' => $rm ? date(DATE_ATOM, $rm) : null, 'priority' => '0.8'];
+                foreach (\App\Services\Heroes::pages() as $rp) {
+                    $urls[] = ['loc' => route('heroes.show', $rp['slug']), 'lastmod' => !empty($rp['modified']) ? date(DATE_ATOM, $rp['modified']) : null, 'priority' => '0.75'];
                 }
             }
 
@@ -258,7 +267,7 @@ class SitemapController extends Controller
      */
     public function page()
     {
-        $sections = Cache::remember('rg.sitemap.page.v5', 3600, function () {
+        $sections = Cache::remember('rg.sitemap.page.v6', 3600, function () {
             $sections = [];
 
             $sections[] = ['group' => 'Explore', 'title' => 'Main pages', 'links' => [
@@ -273,6 +282,7 @@ class SitemapController extends Controller
                 ['label' => 'Philippines Map', 'url' => route('map.index')],
                 ['label' => 'Trace Philippine History', 'url' => route('history.index')],
                 ['label' => 'Historical Markers', 'url' => route('markers.index')],
+                ['label' => 'Philippine Heroes', 'url' => route('heroes.index')],
                 ['label' => 'Blog', 'url' => route('blog.index')],
             ]];
 

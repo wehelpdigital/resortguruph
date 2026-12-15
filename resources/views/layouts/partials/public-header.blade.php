@@ -19,6 +19,7 @@
         'cultures' => $is('philippine-tribes-ethnic-groups-cultures-to-meet'),
         'history' => $is('trace-philippine-history', 'trace-philippine-history/*'),
         'markers' => $is('philippine-historical-markers', 'philippine-historical-markers/*'),
+        'heroes' => $is('philippine-heroes', 'philippine-heroes/*'),
         'trivia' => $is('philippines-trivia', 'philippines-trivia/*'),
         'map' => $is('philippines-map'),
         'blog' => $is('blog*'),
@@ -77,6 +78,7 @@
             ['What to Buy', route('buys.index'), 'Pasalubong and local finds', 'bag', '#7c3aed', '#f3eefe', $act['buy']],
             ['Trace History', route('history.index'), 'Magellan, the Katipunan, heroes\' houses on a map', 'route', '#9a3412', '#fbefe8', $act['history']],
             ['Historical Markers', route('markers.index'), 'Every marker on one map, with its story', 'plaque', '#0f5788', '#e8f3fa', $act['markers']],
+            ['Philippine Heroes', route('heroes.index'), 'Rizal, Bonifacio and more: their lives on a map', 'star', '#b45309', '#fdf3e2', $act['heroes']],
         ],
         'Why PH?' => [
             ['Philippines Trivia', route('trivia.index'), 'Wildlife, records, wonders, Michelin stars', 'star', '#b45309', '#fdf3e2', $act['trivia']],
@@ -152,16 +154,17 @@
 
             {{-- Things to do --}}
             <div class="rg-mm" data-mm>
-                <button type="button" class="rg-nav {{ $act['do'] || $act['fiestas'] || $act['buy'] || $act['cultures'] || $act['history'] || $act['markers'] ? 'is-active' : '' }}" data-mm-trigger aria-expanded="false" aria-haspopup="true">Things to Do {!! $svg($ico['chev'], 'rg-nav__chev') !!}</button>
+                <button type="button" class="rg-nav {{ $act['do'] || $act['fiestas'] || $act['buy'] || $act['cultures'] || $act['history'] || $act['markers'] || $act['heroes'] ? 'is-active' : '' }}" data-mm-trigger aria-expanded="false" aria-haspopup="true">Things to Do {!! $svg($ico['chev'], 'rg-nav__chev') !!}</button>
                 <div class="rg-mm__panel" data-mm-panel>
-                    <div class="grid grid-cols-6 gap-4">
+                    <div class="grid gap-4" style="grid-template-columns: repeat(7, minmax(0, 1fr))">
                         @foreach([
                             ['Activities and Adventures', route('activities.index'), 'Treks, dives, falls, surf and island hopping', 'adventures/mt-pinatubo-crater-trek.jpg'],
                             ['Fiestas and Festivals', route('fiestas.index'), $fiestaNames ? 'This month: ' . $fiestaNames : 'A festival somewhere every month', 'fiestas/masskara.jpg'],
                             ['Cultures to Meet', route('cultures.index'), 'The peoples and traditions of the islands', 'cultures/ifugao-1.jpg'],
                             ['What to Buy', route('buys.index'), 'Pasalubong and where to find it', 'buys/guimaras-mangoes-2.jpg'],
-                            ['Trace History', route('history.index'), 'Magellan, the Katipunan and heroes\' houses on a map', 'places/blood-compact-shrine-tagbilaran-panglao-bohol.jpg'],
+                            ['Trace History', route('history.index'), 'Trails from Magellan to EDSA, on a map', 'places/blood-compact-shrine-tagbilaran-panglao-bohol.jpg'],
                             ['Historical Markers', route('markers.index'), 'Every marker of the islands on one map, with its story', \App\Services\HistoricalMarkers::menuPhoto()],
+                            ['Philippine Heroes', route('heroes.index'), 'Rizal, Bonifacio and more, place by place', \App\Services\Heroes::menuPhoto()],
                         ] as [$label, $href, $text, $photo])
                             <a href="{{ $href }}" class="rg-mm__feature rg-mm__feature--tall rg-mm__feature--plate">
                                 <img{!! \App\Support\Img::attrs($img($photo), ['sizes' => '300px']) !!} alt="">

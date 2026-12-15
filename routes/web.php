@@ -263,6 +263,11 @@ Route::get('/travel-essentials/{guide}', [\App\Http\Controllers\TravelEssentials
 Route::get('/trace-philippine-history', [\App\Http\Controllers\HistoryTrailsController::class, 'index'])->name('history.index');
 Route::get('/trace-philippine-history/{slug}', [\App\Http\Controllers\HistoryTrailsController::class, 'show'])->name('history.show')->where('slug', '[a-z0-9-]+');
 
+// Philippine heroes: a page per person with the path of their life, the places to visit and their markers
+// (App\Services\Heroes, data in database/data/heroes/, research brief in tools/heroes-research/)
+Route::get('/philippine-heroes', [\App\Http\Controllers\HeroesController::class, 'index'])->name('heroes.index');
+Route::get('/philippine-heroes/{slug}', [\App\Http\Controllers\HeroesController::class, 'show'])->name('heroes.show')->where('slug', '[a-z0-9-]+');
+
 // Historical markers of the Philippines: every NHCP marker on a map, a page per province and per marker
 // (App\Services\HistoricalMarkers, data in database/data/markers/, tools in tools/markers/)
 Route::get('/philippine-historical-markers', [\App\Http\Controllers\HistoricalMarkersController::class, 'index'])->name('markers.index');

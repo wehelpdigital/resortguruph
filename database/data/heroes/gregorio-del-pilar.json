@@ -1,0 +1,517 @@
+{
+  "slug": "gregorio-del-pilar",
+  "name": "Gregorio del Pilar",
+  "short_name": "Gregorio del Pilar",
+  "full_name": "Gregorio Hilario del Pilar y Sempio",
+  "wikidata": "Q738506",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gregorio_del_Pilar",
+  "role": "Revolutionary general, killed holding Tirad Pass",
+  "born": {
+    "date": "14 November 1875",
+    "place": "Bulakan, Bulacan"
+  },
+  "died": {
+    "date": "2 December 1899",
+    "place": "Tirad Pass, Gregorio del Pilar, Ilocos Sur",
+    "how": "killed in battle"
+  },
+  "h1": "Gregorio del Pilar: His Life, the Places and the Markers",
+  "meta_title": "Gregorio del Pilar: Life, Tirad Pass and Places to Visit",
+  "meta_description": "Gregorio del Pilar's life on the map, from his Bulakan birthplace to Tirad Pass, with places to visit and the historical markers that remember him.",
+  "card_blurb": "A general from Bulakan who was killed at 24 holding Tirad Pass to cover Aguinaldo's retreat on 2 December 1899.",
+  "hero_photo": "Q56487851",
+  "era": "Philippine-American War",
+  "checked": "December 2026",
+  "intro": "Gregorio del Pilar (1875 to 1899) was a general of the Philippine Revolution from Bulakan, Bulacan. He is remembered above all for the rear guard stand at Tirad Pass in Ilocos Sur on 2 December 1899, where he was killed at 24 while covering the retreat of President Emilio Aguinaldo into the mountains.\n\nA graduate of the Ateneo Municipal, he fought the Spanish in Bulacan from the first days of 1897, went into exile in Hong Kong after the Pact of Biak-na-Bato, came home in 1898 to lead the revolution in his province, and fought the Americans at Quingua and on the Bagbag River in April 1899.\n\nThis page follows his short life on the map, from the river towns of Bulacan to a mountain trail in Ilocos Sur. It then lists the places a traveler can visit today, north to south, and the historical markers that remember him. The sections below cover how he died, the questions over his age and the title of youngest general, and how he is remembered.",
+  "highlights": [
+    {
+      "big": "1875",
+      "label": "Born in Bulakan, Bulacan, on 14 November"
+    },
+    {
+      "big": "60",
+      "label": "About this many men held Tirad Pass with him (NHCP marker)"
+    },
+    {
+      "big": "24",
+      "label": "His age when he was killed on 2 December 1899"
+    },
+    {
+      "big": "1955",
+      "label": "Year Concepcion, Ilocos Sur, was renamed Gregorio del Pilar"
+    }
+  ],
+  "life": [
+    {
+      "name": "Birthplace of General Gregorio del Pilar",
+      "town": "Bulakan",
+      "province": "Bulacan",
+      "country": "Philippines",
+      "lat": 14.79633,
+      "lng": 120.8755,
+      "coord_note": "position of the 1948 birthplace marker (Q41995081)",
+      "date": "14 November 1875",
+      "year": 1875,
+      "title": "Born in Bulakan",
+      "story": "Gregorio Hilario del Pilar was born in Bulakan, Bulacan, on 14 November 1875, the fifth of the six children of Fernando H. del Pilar and Felipa Sempio. The reformist Marcelo H. del Pilar was one of his uncles, and his brother Julian also fought in the revolution. He studied under local teachers, entered the Ateneo Municipal de Manila at about fifteen and finished his bachelor of arts in March 1896. He had planned to go on to the School of Arts and Trades, but the revolution broke out that August.",
+      "today": "A 1948 historical marker and a monument stand at the birthplace, where Bulakan and the province mark his birthday each 14 November.",
+      "marker": "Q41995081",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "name": "Real de Kakarong, Pandi",
+      "town": "Pandi",
+      "province": "Bulacan",
+      "country": "Philippines",
+      "lat": 14.86541,
+      "lng": 120.95725,
+      "coord_note": "not given by the sources read; the battle site is in barangay Real de Kakarong Pin at the centre of Pandi, not the exact site.",
+      "date": "1 January 1897",
+      "year": 1897,
+      "title": "First battle at Kakarong de Sili",
+      "story": "Del Pilar joined the revolution under Colonel Vicente Enríquez. On 1 January 1897 Spanish troops attacked the fort the Katipuneros had built at Kakarong de Sili, in what is now Pandi, and took it. Del Pilar, then a lieutenant, was wounded and fell back with his men to nearby Manatal. The defense of Kakarong is named on his birthplace marker in Bulakan.",
+      "today": "The Inang Filipina Shrine, put up in 1924 by a lodge of the Legionarios del Trabajo, honors the dead of the battle in Real de Kakarong.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        3,
+        8,
+        21
+      ],
+      "approx": true
+    },
+    {
+      "name": "Biak-na-Bato",
+      "town": "San Miguel",
+      "province": "Bulacan",
+      "country": "Philippines",
+      "lat": 15.118879,
+      "lng": 121.085081,
+      "coord_note": "Wikipedia infobox for Biak-na-Bato National Park",
+      "date": "November to December 1897",
+      "year": 1897,
+      "title": "Paombong and the republic of Biak-na-Bato",
+      "story": "After Kakarong he served as a captain under Adriano Gatmaitán. He led a raid on the Spanish at Paombong on 3 September 1897 and was promoted to lieutenant colonel, and in the same year he first flew his battalion flag at the Battle of Pasong Balite in Polo. In November 1897 he signed the provisional constitution of the Republic of Biak-na-Bato, set up by the revolutionaries under Emilio Aguinaldo in the hills of San Miguel. When the Pact of Biak-na-Bato ended the fighting in December, he left with Aguinaldo for exile.",
+      "today": "Biak-na-Bato National Park keeps the caves and trails of the revolutionary camp, among them Aguinaldo Cave.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        3,
+        20
+      ]
+    },
+    {
+      "name": "Hong Kong",
+      "town": "Hong Kong",
+      "province": "",
+      "country": "Hong Kong",
+      "lat": null,
+      "lng": null,
+      "coord_note": "abroad: listed, not drawn on the Philippine map",
+      "date": "December 1897 to May 1898",
+      "year": 1898,
+      "title": "Exile, and the return to Bulacan",
+      "story": "Del Pilar spent the months of the truce in Hong Kong with the exiled leaders. Friends and relatives later recalled that he had an extra tooth pulled and a tooth filled with gold there in 1897, details that helped identify his remains in 1930. He came home in May 1898, after the American victory in Manila Bay, and Aguinaldo put him in charge of the revolution in Bulacan and Nueva Ecija. The Spanish forces in Bulacan surrendered in June 1898, and he was made a brigadier general later that year.",
+      "today": "No site abroad is tied to him in the sources used for this page.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        3,
+        14
+      ]
+    },
+    {
+      "name": "Quingua battlefield",
+      "town": "Plaridel",
+      "province": "Bulacan",
+      "country": "Philippines",
+      "lat": 14.884814,
+      "lng": 120.85285,
+      "coord_note": "position of the 1999 NHCP marker (Q57614883)",
+      "date": "23 April 1899",
+      "year": 1899,
+      "title": "The Battle of Quingua",
+      "story": "When the Americans opened their drive north from Manila, del Pilar commanded the Bulacan revolutionaries at Quingua, now Plaridel. On 23 April 1899 his men, among them the unit of Colonel Pablo Tecson, stopped a cavalry reconnaissance under Major J. Franklin Bell and threw back a charge in which Colonel John M. Stotsenburg was killed. The Filipinos later gave up the position when American reinforcements came up.",
+      "today": "A 1999 historical marker and monuments to the battle stand in Plaridel, which also has a memorial to Colonel Stotsenburg.",
+      "marker": "Q57614883",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        3,
+        9
+      ]
+    },
+    {
+      "name": "Bagbag River, Calumpit",
+      "town": "Calumpit",
+      "province": "Bulacan",
+      "country": "Philippines",
+      "lat": 14.91163,
+      "lng": 120.77299,
+      "coord_note": "not given by the sources read Position from an OpenStreetMap search: Bagbag River, Caniogan, Sapang Bayan, Calumpit, Bulacan, Central Luzon, 3003, Philippines.",
+      "date": "25 April 1899",
+      "year": 1899,
+      "title": "Holding the river line at Calumpit",
+      "story": "Two days after Quingua the fighting moved to the rivers at Calumpit. Del Pilar held the line of the Bagbag River while General Antonio Luna was away, and the Americans broke through after Luna had returned. The provincial government of Bulacan describes the Bagbag Bridge as the site of the longest battle between the Americans and the Filipinos led by del Pilar, fought on 25 April 1899.",
+      "today": "The province lists the Bagbag Bridge among Bulacan's historical sites and notes that the bridge still stands.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        3,
+        10
+      ]
+    },
+    {
+      "name": "Santa Barbara",
+      "town": "Santa Barbara",
+      "province": "Pangasinan",
+      "country": "Philippines",
+      "lat": 16.00049,
+      "lng": 120.40358,
+      "coord_note": "not given by the sources read Position from an OpenStreetMap search: Santa Barbara, Pangasinan, Ilocos Region, 2419, Philippines.",
+      "date": "14 November 1899",
+      "year": 1899,
+      "title": "Joining the president's retreat",
+      "story": "From June to November 1899 del Pilar commanded troops in Pangasinan. On 12 November the government at Bayambang gave up regular war for guerrilla war, and Aguinaldo left by train the next day. At Santa Barbara on 14 November 1899 Aguinaldo joined his troops with del Pilar's, according to the NHCP's Nationhood Trail, and the combined column went north through La Union and Ilocos Sur.",
+      "today": "An NHCP Nationhood Trail marker of 2024 in Santa Barbara records the day.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        3,
+        11,
+        19
+      ],
+      "approx": true
+    },
+    {
+      "name": "Tirad Pass",
+      "town": "Gregorio del Pilar",
+      "province": "Ilocos Sur",
+      "country": "Philippines",
+      "lat": 17.14227,
+      "lng": 120.6294,
+      "coord_note": "position of the 1952 marker (Q65952616)",
+      "date": "2 December 1899",
+      "year": 1899,
+      "title": "Killed at Tirad Pass",
+      "story": "From Candon the president's party turned inland over the mountains, and del Pilar was given the rear guard. On 2 December 1899 he and about sixty men held a stone barricade across the trail at Tirad Pass against more than 300 American soldiers of the 33rd Volunteer Infantry under Major Peyton C. March. Sharpshooters and a party led up a hidden trail behind the defenders broke the position after a long fight. Del Pilar was shot in the neck and killed with more than fifty of his men, and the delay let Aguinaldo's party get away.",
+      "today": "Tirad Pass National Park keeps the battle site, with a bronze statue of del Pilar, markers of 1952 and 2000 and his first grave site; the last stretch is reached on foot.",
+      "marker": "Q65952616",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        1,
+        11,
+        12,
+        13,
+        15
+      ]
+    }
+  ],
+  "places": [
+    {
+      "name": "Gregorio del Pilar marker, Candon",
+      "kind": "marker",
+      "town": "Candon",
+      "province": "Ilocos Sur",
+      "lat": 17.18593,
+      "lng": 120.45621,
+      "coord_note": "position of the marker (Q138835699)",
+      "what": "A recent NHCP biographical marker that tells his life from Bulakan to Tirad Pass. Candon is the coastal town from which Aguinaldo's party turned east over the mountains toward the pass.",
+      "today": "A roadside marker on the Candon Bypass Road.",
+      "marker": "Q138835699",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        3,
+        15
+      ]
+    },
+    {
+      "name": "Tirad Pass National Park and Shrine",
+      "kind": "battle site",
+      "town": "Gregorio del Pilar",
+      "province": "Ilocos Sur",
+      "lat": 17.14227,
+      "lng": 120.6294,
+      "coord_note": "position of the 1952 marker (Q65952616)",
+      "what": "The mountain pass in Barangay Dapdappig where del Pilar was killed on 2 December 1899. A 1930 law authorized a monument where he fell, and a 1938 proclamation set the area aside as Tirad Pass National Park.",
+      "today": "A bronze statue, the 1952 marker, the 2000 Memorare marker and his first grave site, reached by road part of the way, then on horseback or by motorcycle, and on foot for the last stretch.",
+      "marker": "Q65952616",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        1,
+        2,
+        13,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "name": "Fort Gregorio del Pilar, Philippine Military Academy",
+      "kind": "monument",
+      "town": "Baguio",
+      "province": "Benguet",
+      "lat": 16.37285,
+      "lng": 120.62887,
+      "coord_note": "position of the PMA historical marker (Q63975432, not about del Pilar)",
+      "what": "The Philippine Military Academy at Loakan is named Fort Gregorio del Pilar, and its monument to him is one of the places where his birth anniversary is marked.",
+      "today": "A working military academy with a monument to del Pilar on its grounds.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        6,
+        12
+      ]
+    },
+    {
+      "name": "Bagbag Bridge",
+      "kind": "battle site",
+      "town": "Calumpit",
+      "province": "Bulacan",
+      "lat": 14.90478,
+      "lng": 120.77563,
+      "coord_note": "not given by the sources read Position from an OpenStreetMap search: Bagbag Bridge, Calumpit - Pulilan Road, Pungo, Dampol 2nd B, Calumpit, Bulacan, Central Luzon, 3003, Philippines.",
+      "what": "The river crossing where del Pilar's men fought the Americans on 25 April 1899, described by the province as the longest battle he led against them.",
+      "today": "The old bridge still stands and is listed among Bulacan's historical sites.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        10
+      ]
+    },
+    {
+      "name": "Battle of Quingua marker and monuments",
+      "kind": "battle site",
+      "town": "Plaridel",
+      "province": "Bulacan",
+      "lat": 14.884814,
+      "lng": 120.85285,
+      "coord_note": "position of the 1999 NHCP marker (Q57614883)",
+      "what": "The battlefield where the Bulacan revolutionaries under del Pilar held off the first American attack on 23 April 1899.",
+      "today": "A historical marker on Gov. Padilla Road, with monuments to the battle in Barangay Agnaya and a memorial to Colonel Stotsenburg in town.",
+      "marker": "Q57614883",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        9
+      ]
+    },
+    {
+      "name": "Inang Filipina Shrine, Kakarong de Sili",
+      "kind": "shrine",
+      "town": "Pandi",
+      "province": "Bulacan",
+      "lat": 14.86541,
+      "lng": 120.95725,
+      "coord_note": "not given by the sources read Pin at the centre of Pandi, not the exact site.",
+      "what": "The shrine of 1924 at the site of the Kakarong fort, where del Pilar fought his first battle on 1 January 1897 and was wounded.",
+      "today": "A shrine to the dead of the battle in barangay Real de Kakarong.",
+      "marker": "",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        8
+      ],
+      "approx": true
+    },
+    {
+      "name": "Birthplace marker and monument, Bulakan",
+      "kind": "monument",
+      "town": "Bulakan",
+      "province": "Bulacan",
+      "lat": 14.79633,
+      "lng": 120.8755,
+      "coord_note": "position of the 1948 marker (Q41995081)",
+      "what": "The site of his birth on 14 November 1875, marked in 1948, where the town and province hold a wreath laying on his birthday.",
+      "today": "A historical marker and a monument to the general.",
+      "marker": "Q41995081",
+      "photo_name": "",
+      "photo": "",
+      "source": [
+        3,
+        5,
+        6
+      ]
+    }
+  ],
+  "markers": [
+    "Q41995081",
+    "Q57614883",
+    "Q65952616",
+    "Q56487851",
+    "Q138835699"
+  ],
+  "trail": "",
+  "sections": [
+    {
+      "heading": "How he died at Tirad Pass",
+      "body": "The NHCP marker at the pass tells the battle in a few lines: on a rocky barricade across the trail, del Pilar and about sixty men covered President Aguinaldo's retreat into the mountains of Lepanto, and more than 300 American troops came upon them on 2 December 1899, killing him and more than fifty others. A 1900 American chronology quoted by the historian Ambeth Ocampo says the position was taken by a flanking attack, with sharpshooters on a hill and troops climbing from the rear. The town's own account says a local man showed the Americans a hidden route, a point Ocampo lists among the questions still open. An eyewitness account translated by Nick Joaquin says del Pilar was shot while standing, not on horseback as he is often pictured.\n\nAmerican soldiers stripped his body for souvenirs, among them his revolver, letters and handkerchiefs. An American officer, Lieutenant Dennis P. Quinlan, later buried him, and the grave was marked with the words \"An Officer and a Gentleman\". In March 1930 a grave near the pass was opened and 73 bones and 33 teeth were studied by Dr. Sixto de los Angeles of the University of the Philippines, who found them to be those of a Filipino man of 20 to 25; his teeth, as friends and relatives described them, settled the identification. The sources read for this page do not say where the remains rest today."
+    },
+    {
+      "heading": "The boy general, the youngest general and his age",
+      "body": "Del Pilar is often called the boy general, a phrase found in an American account reprinted in 1926 and made popular by Teodoro M. Kalaw's 1974 biography. His 1948 birthplace marker and the 1952 Tirad Pass marker also call him the youngest Filipino general. A 2026 column in The Freeman points out that Manuel Tinio, born in 1877 and made a general in November 1897 at 20, was younger by birth and by rank, and that a 1901 American newspaper account already called del Pilar the next to the youngest, after Tinio.\n\nThe Tirad Pass marker gives his age as 22, but his birth date of 14 November 1875 makes him 24 when he died, as most biographies and the Inquirer's Ambeth Ocampo state. The column's point is that correcting the record takes nothing away from what he did at the pass."
+    },
+    {
+      "heading": "How he is remembered",
+      "body": "In 1930 the legislature authorized a monument where he fell at Tirad Pass, and in 1938 President Manuel L. Quezon set aside about 6,320 hectares there as Tirad Pass National Park. The town of Concepcion, Ilocos Sur, where the pass lies, was renamed Gregorio del Pilar on 10 June 1955 by Republic Act No. 1246. The Philippine Military Academy in Baguio is Fort Gregorio del Pilar, and the Philippine Navy has named a warship after him.\n\nBulakan marks his birthday every 14 November with a wreath laying at his monument, and on his 150th birth anniversary in 2025 the NHCP joined the town and the province there. Each 2 December a group travels from Manila to Gregorio del Pilar to remember the battle at the pass."
+    }
+  ],
+  "visit_tips": [
+    "Tirad Pass lies inland from Candon in the town of Gregorio del Pilar, Ilocos Sur. A vehicle goes only part of the way up; the rest is on horseback or by motorcycle, and the last stretch is a hike, so start early and bring water.",
+    "The Candon marker stands on the Candon Bypass Road; Candon is where Aguinaldo's party left the coast for the pass, so the two fit one trip.",
+    "The Bulacan sites, his birthplace in Bulakan, Kakarong in Pandi, Quingua in Plaridel and the Bagbag Bridge in Calumpit, are close together north of Manila and can be combined in one day.",
+    "The Philippine Military Academy in Baguio, Fort Gregorio del Pilar, is a working school; check its visitor rules before going.",
+    "The dates to plan around are 14 November in Bulakan and 2 December at Tirad Pass."
+  ],
+  "faq": [
+    {
+      "q": "Where was Gregorio del Pilar born?",
+      "a": "In Bulakan, Bulacan, on 14 November 1875. A historical marker of 1948 and a monument stand at the birthplace."
+    },
+    {
+      "q": "How old was Gregorio del Pilar when he died?",
+      "a": "He was 24. He was born on 14 November 1875 and killed on 2 December 1899; the 1952 marker at Tirad Pass gives 22, which does not match his birth date."
+    },
+    {
+      "q": "Where is Gregorio del Pilar buried?",
+      "a": "He was first buried at Tirad Pass, where he fell, by an American officer who marked the grave \"An Officer and a Gentleman\". The grave was opened in March 1930 and the remains were identified by his teeth; the sources used for this page do not say where they rest today."
+    },
+    {
+      "q": "Where is Tirad Pass?",
+      "a": "In the town of Gregorio del Pilar, formerly Concepcion, in Ilocos Sur. The battle site is in Tirad Pass National Park in Barangay Dapdappig."
+    },
+    {
+      "q": "Was Gregorio del Pilar the youngest Filipino general?",
+      "a": "His markers say so, but the claim is disputed. Manuel Tinio was born in 1877 and became a general at 20, younger than del Pilar on both counts."
+    },
+    {
+      "q": "Why is a town in Ilocos Sur named Gregorio del Pilar?",
+      "a": "Republic Act No. 1246 renamed the town of Concepcion after him on 10 June 1955, because the Battle of Tirad Pass was fought there."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Battle of Tirad Pass (historical marker)",
+      "publisher": "National Historical Commission of the Philippines, Philippine Historic Sites registry",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/battle-of-tirad-pass/"
+    },
+    {
+      "title": "Memorare (Tirad Pass) (historical marker)",
+      "publisher": "National Historical Commission of the Philippines, Philippine Historic Sites registry",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/memorare-tirad-pass/"
+    },
+    {
+      "title": "Gregorio del Pilar",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gregorio_del_Pilar"
+    },
+    {
+      "title": "Gen. Gregorio del Pilar",
+      "publisher": "Provincial Government of Bulacan",
+      "url": "https://bulacan.gov.ph/?p=1024"
+    },
+    {
+      "title": "Bulacan marks 143rd birth anniversary of Gregorio del Pilar",
+      "publisher": "PTV News (Philippine News Agency)",
+      "url": "https://ptvnews.ph/bulacan-marks-143rd-birth-anniversary-of-gregorio-del-pilar/"
+    },
+    {
+      "title": "Bulacan marks 150th birth anniversary of Gregorio del Pilar",
+      "publisher": "Daily Tribune",
+      "url": "https://tribune.net.ph/2025/11/15/bulacan-marks-150th-birth-anniversary-of-gregorio-del-pilar"
+    },
+    {
+      "title": "The boy general and the youngest general",
+      "publisher": "The Freeman (Philstar), Todd Sales Lucero",
+      "url": "https://www.philstar.com/opinion/2026/11/11/2569388/boy-general-and-youngest-general"
+    },
+    {
+      "title": "Battle of Kakarong de Sili",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kakarong_de_Sili"
+    },
+    {
+      "title": "Battle of Quingua",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Quingua"
+    },
+    {
+      "title": "Historical Sites",
+      "publisher": "Provincial Government of Bulacan",
+      "url": "https://bulacan.gov.ph/?p=243"
+    },
+    {
+      "title": "Nov. 1899: Aguinaldo changes tactics during PH-American War",
+      "publisher": "Inquirer USA (Dennis Edward Flake)",
+      "url": "https://usa.inquirer.net/159533/november-1899-gen-emilio-aguinaldo-changes-tactics-during-philippine-american-war"
+    },
+    {
+      "title": "Battle of Tirad Pass",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Tirad_Pass"
+    },
+    {
+      "title": "Revisiting Tirad Pass",
+      "publisher": "Philippine Daily Inquirer (Ambeth R. Ocampo)",
+      "url": "https://opinion.inquirer.net/196817/revisiting-tirad-pass"
+    },
+    {
+      "title": "73 bones, 33 teeth",
+      "publisher": "Philippine Daily Inquirer (Ambeth R. Ocampo)",
+      "url": "https://opinion.inquirer.net/89899/73-bones-33-teeth"
+    },
+    {
+      "title": "Tirad Pass National Shrine",
+      "publisher": "Municipality of Gregorio del Pilar, Ilocos Sur",
+      "url": "https://elgu-gregorio-del-pilar-ilocos-sur-news.e.gov.ph/tiradpassnationalshrine"
+    },
+    {
+      "title": "Act No. 3751 (1930), monument to General Gregorio H. del Pilar",
+      "publisher": "Lawphil (Arellano Law Foundation)",
+      "url": "https://lawphil.net/statutes/acts/act1930/act_3751_1930.html"
+    },
+    {
+      "title": "Proclamation No. 294, s. 1938 (Tirad Pass National Park)",
+      "publisher": "Lawphil (Arellano Law Foundation)",
+      "url": "https://lawphil.net/executive/proc/proc1938/proc_294_1938.html"
+    },
+    {
+      "title": "Gregorio del Pilar, Ilocos Sur",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gregorio_del_Pilar,_Ilocos_Sur"
+    },
+    {
+      "title": "List of Philippine Nationhood Trail historical markers",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Philippine_Nationhood_Trail_historical_markers"
+    },
+    {
+      "title": "Biak-na-Bato National Park",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Biak-na-Bato_National_Park"
+    },
+    {
+      "title": "List of historical markers of the Philippines in Central Luzon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Central_Luzon"
+    }
+  ],
+  "notes": "Markers kept: the 1948 birthplace marker (Q41995081), the 1999 Quingua marker (Q57614883), the two Tirad Pass markers (Q65952616, Q56487851) and the NHCP biographical marker in Candon (Q138835699). Left out: Q57744365 (Camp del Pilar at Clark, a camp named after him), Q63975432 (PMA marker, names Fort del Pilar only), Q137459344 (Concepcion Nationhood Trail marker, about Aguinaldo's stay of 22 to 23 November 1899), Q34995138 (Jagna Martyrs, about Capitan Goyo Casenas, another man) and Q57616026 (San Isidro town marker, which mentions a battle led by del Pilar without naming it; not confirmed). The Santa Barbara Nationhood Trail marker (Q130740608, in Aguinaldo's leads) records the 14 November 1899 meeting of Aguinaldo's and del Pilar's troops and could be linked to that stop. The place photo in the leads (Jagna Goyo plaza) is about Goyo Casenas and was not used. Birthplace: the Bulacan provincial page and Wikipedia say San Jose, Bulakan; the Wikipedia list of markers gives Cupang for the 1948 marker. Age: the 1952 marker says 22; his birth date gives 24 (Ocampo's 2015 column says 24, his 2026 Tirad Pass column repeats 22). Candon marker: dated 25 March 2026 in our leads, captioned as installed in 2025 on Wikipedia, so the page says only 'recent'. Remains: Ocampo describes the March 1930 exhumation but not the reburial; Wikipedia shows a photo captioned as his tomb in Bulacan and other pages place a tomb at the Bulacan Provincial Capitol in Malolos, but no source read confirms it, so it is not on the page. Calumpit coordinates, Pandi shrine coordinates and the exact Santa Barbara marker spot were not found in an opened source. Early life details (Ateneo, Paombong date, Pasong Balite flag, Hong Kong) rest on Wikipedia, which cites Kalaw (1974) and an NHCP biography that could not be opened (nhcp.gov.ph refused automated access). Wikipedia also says del Pilar received orders in June 1899 to arrest Luna's supporters and was involved in the capture and killing of the Bernal brothers, and that Remedios or Dolores Nable José of Bayambang was said to be one of his last loves; these were left off the page for lack of a second source. Tirad Pass American casualty figures differ between sources (2 or 3 killed) and were left out."
+}

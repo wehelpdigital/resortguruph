@@ -96,6 +96,11 @@
     .mk-facts dt { font-size: .66rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #64748b; }
     .mk-facts dd { margin: 0; font-size: .9rem; line-height: 1.45; color: #0b1b2b; }
     .mk-facts dd a { color: #0f5788; text-decoration: underline; }
+    .mk-hero { display: grid; gap: .15rem; margin-top: 1rem; padding: .95rem 1.1rem; border-radius: 1.1rem; background: linear-gradient(135deg, #fdf3e2, #fbe7c6); border: 1px solid #f1d39c; color: #4a2a06; text-decoration: none; transition: transform .2s, box-shadow .2s; }
+    .mk-hero small { font-size: .66rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #b45309; }
+    .mk-hero strong { font-family: "Plus Jakarta Sans", Inter, sans-serif; font-size: 1.05rem; color: #0b1b2b; }
+    .mk-hero span { font-size: .85rem; line-height: 1.4; }
+    .mk-hero:hover { transform: translateY(-2px); box-shadow: 0 10px 24px -14px rgba(120, 60, 0, .5); }
     .mk-plaque { position: relative; margin: 0 0 1.4rem; padding: 1.6rem 1.5rem 1.5rem; border-radius: 1rem; background: linear-gradient(160deg, #1f2a2e 0%, #141c1f 100%); color: #e9e2cf; box-shadow: inset 0 0 0 2px #3b4a4f, inset 0 0 0 7px #1a2326, inset 0 0 0 8px #56656b, 0 18px 40px -26px rgba(0, 0, 0, .6); }
     .mk-plaque__title { margin: 0 0 .3rem; text-align: center; font: 800 1.15rem/1.3 "Plus Jakarta Sans", Inter, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #f4ecd6; }
     .mk-plaque__sub { margin: 0 0 1rem; text-align: center; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: #c9bf9f; }
