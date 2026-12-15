@@ -1,0 +1,93 @@
+{
+    "Q44452718": {
+        "qid": "Q44452718",
+        "name": "Church of Lazi",
+        "titles": [
+            {
+                "text": "Simbahan ng Lazi",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "siquijor",
+        "province_name": "Siquijor",
+        "region": "Negros Island Region",
+        "town": "Lazi",
+        "district": null,
+        "place": "Lazi Church",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 9.127648,
+        "lng": 123.633502,
+        "x": 690.62,
+        "y": 1280.09,
+        "date": "1984-05-19",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Ang parokyang ito ay itinatag ng mga paring Agustino Rekoleto sa ilalim ng patronato ni San Isidro Labrador noong 1857. Ang simbahan at kumbento ay ipinatayo sa pangangasiwa ng P. Toribio Sanchez, O.A.R. Yari sa mga batong-dagat at matitigas na kahoy, ang simbahan ay tinapos ng mga Pilipinong artesano nong 1884 at ang kampanaryo pagkalipas ng isang taon. Ang maluwang na kumbento ay sinimulan noong 1887 at binasbasan noong 1891. May sukat na 42 sa 38 metro, ang kumbentong ito ay isa sa pinakamalaki sa Pilipinas.\n\nSa bisa ng Kautusan ng Pangulo Bilang 260, 1 Agosto 1973, na sinusugan ng mga Kautusan Bilang 375, 14 Enero 1974, at Bilang 1505, 11 Hunyo 1978, ang simbahan at kumbento ay ipinahayag na mga Pambansang Palatandaang Makasaysayan."
+            }
+        ],
+        "images": [
+            "Lazi Church Historical Marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q18750324",
+                "label": "Lazi Church",
+                "wiki": "https://en.wikipedia.org/wiki/Lazi_Church"
+            }
+        ],
+        "slug": "church-of-lazi",
+        "photo": null
+    },
+    "Q50413542": {
+        "qid": "Q50413542",
+        "name": "Church of Siquijor",
+        "titles": [
+            {
+                "text": "Simbahan ng Siquijor",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "siquijor",
+        "province_name": "Siquijor",
+        "region": "Negros Island Region",
+        "town": "Siquijor",
+        "district": null,
+        "place": "Siquijor Church",
+        "street": "Santa Fe Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 9.21539,
+        "lng": 123.51397,
+        "x": 678.36,
+        "y": 1270.97,
+        "date": "1984-05-19",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinatag ang parokya ng mga paring sekular sa patronato ni San Francisco de Asis noong Pebrero 1, 1783. Inilipat sa mga paring Rekoleto noong 1793. Sinimulan ni P. Setten, isang sekular, ang pagpapatayo ng simbahang bato na pinangasiwaan ni P. Alonso de los Dolores noong 1795 - 1831. Ipinagawa ang kumbento na katulad ng isang kuta upang malabanan ang madalas na pagsalakay ng mga tulisang-dagat."
+            }
+        ],
+        "images": [
+            "Simbahan ng Siquijor NHI historical marker.jpg"
+        ],
+        "vicinity": [
+            "Siquijor Church entrance and historical marker.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q50413518",
+                "label": "Siquijor Church"
+            }
+        ],
+        "slug": "church-of-siquijor",
+        "photo": null
+    }
+}

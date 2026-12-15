@@ -7,8 +7,9 @@ use Illuminate\Console\Command;
 
 /**
  * Write database/data/content_dates.json: when each JSON-written page (trivia list, history trail,
- * hub item page) was first published and last changed. Run it before committing content changes
- * and commit the file with them (App\Support\ContentDates explains why file times are not used).
+ * hub item page, historical marker write-up) was first published and last changed. Run it before
+ * committing content changes and commit the file with them (App\Support\ContentDates explains why
+ * file times are not used).
  *
  *   php artisan rg:content-dates
  *
@@ -21,14 +22,14 @@ class ContentDates extends Command
 {
     protected $signature = 'rg:content-dates';
 
-    protected $description = 'Record publish and change dates of the trivia, history and hub item pages';
+    protected $description = 'Record publish and change dates of the trivia, history, hub item and historical marker pages';
 
     public function handle(): int
     {
         $out = database_path(Dates::FILE);
         $old = is_file($out) ? (json_decode((string) file_get_contents($out), true) ?: []) : [];
         $new = [];
-        $files = array_merge(glob(database_path('data/trivia/*.json')) ?: [], glob(database_path('data/history/*.json')) ?: []);
+        $files = array_merge(glob(database_path('data/trivia/*.json')) ?: [], glob(database_path('data/history/*.json')) ?: [], glob(database_path('data/markers/written/*.json')) ?: []);
         foreach ($files as $file) {
             $this->record($new, $old, $file, null, $this->page((string) file_get_contents($file)), fn ($c) => $this->page($c));
         }

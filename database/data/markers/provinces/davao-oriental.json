@@ -1,0 +1,47 @@
+{
+    "Q28877481": {
+        "qid": "Q28877481",
+        "name": "Church of Caraga",
+        "titles": [
+            {
+                "text": "Simbahan ng Caraga",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "davao-oriental",
+        "province_name": "Davao Oriental",
+        "region": "Davao Region",
+        "town": "Caraga",
+        "district": null,
+        "place": "Caraga Church",
+        "street": "San Salvador Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 7.32754,
+        "lng": 126.56588,
+        "x": 991.37,
+        "y": 1466.64,
+        "date": "2012",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Ipinatayo ni Padre Pablo Pastells, S.J. kaagapay si Padre Juan Terricabras, S.J. Yari sa kahoy, korales at bato, 1877. Natapos ang simbahan at naging parokya sa patronato ni San Juan Savador Del Mundo,1884. Nagsilbing sentro ng misyon ng mga Heswita sa pagtatag ng mga pueblo at pagpalaganap ng ebanghelyo sa silangang bahagi ng Mindanao noong panahon ng mga Espanyol. Ipinamahala sa mga pari ng Foreign Mission of Quebec, 1939; Maryknoll Missioners, 1961; Diyosesis ng Tagum,1978; at Diyosesis ng Mati, 1984."
+            }
+        ],
+        "images": [
+            "Caraga Church historical marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q17017246",
+                "label": "Caraga Church",
+                "wiki": "https://en.wikipedia.org/wiki/San_Salvador_del_Mundo_Church_(Caraga)"
+            }
+        ],
+        "slug": "church-of-caraga",
+        "photo": null
+    }
+}

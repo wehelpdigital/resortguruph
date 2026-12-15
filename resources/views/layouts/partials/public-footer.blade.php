@@ -78,6 +78,7 @@
                 <li><a href="{{ route('buys.index') }}">What to Buy</a></li>
                 <li><a href="{{ route('cultures.index') }}">Cultures to Meet</a></li>
                 <li><a href="{{ route('history.index') }}">Trace Philippine History</a></li>
+                <li><a href="{{ route('markers.index') }}">Historical Markers</a></li>
             </ul>
             <h5 class="text-white font-semibold mt-6 mb-3.5">Why PH?</h5>
             <ul class="space-y-2 text-slate-400">

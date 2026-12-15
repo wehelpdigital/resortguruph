@@ -1,0 +1,44 @@
+{
+    "Q46575606": {
+        "qid": "Q46575606",
+        "name": "Roca Encantada",
+        "titles": [
+            {
+                "text": "Roca Encantada",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "guimaras",
+        "province_name": "Guimaras",
+        "region": "Western Visayas",
+        "town": "Buenavista",
+        "district": null,
+        "place": "Roca Encantada",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 10.74259,
+        "lng": 122.67928,
+        "x": 592.75,
+        "y": 1111.93,
+        "date": "2003",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Declared a Heritage House by the National Historical Institute 14 August 2002"
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q46576260",
+                "label": "Roca Encantada"
+            }
+        ],
+        "slug": "roca-encantada",
+        "photo": null
+    }
+}

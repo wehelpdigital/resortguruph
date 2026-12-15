@@ -1,0 +1,60 @@
+{
+    "Q110511087": {
+        "qid": "Q110511087",
+        "name": "Tagima (Basilan) quincentennial",
+        "titles": [
+            {
+                "text": "Tagima (Basilan)",
+                "lang": "tl",
+                "subtitle": "Ruta ng Ekspedisyong Magallanes-Elcano sa Pilipinas"
+            }
+        ],
+        "province": "basilan",
+        "province_name": "Basilan",
+        "region": "Zamboanga Peninsula",
+        "town": "Isabela",
+        "district": null,
+        "place": null,
+        "street": "Fuego Fuego Beach Front, Brgy. Tabiawan",
+        "country": "Philippines",
+        "address": null,
+        "lat": 6.7231,
+        "lng": 121.98301,
+        "x": 521.33,
+        "y": 1529.11,
+        "date": "2021-11-11",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Mula sa Sulu, tinahak ng ekspedisyon ang pulo ng Tagima, ngayo’y Basilan. Sa pag-asang matunton nila ang direksyon patungong Maluku, noo’y kilalang pinagmumulan ng mga pampalasa (bahagi ngayon ng Indonesya), Oktubre 1521.\n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-500 anibersaryo ng unang pag-ikot sa daigdig."
+            }
+        ],
+        "images": [
+            "Tagima Historical Marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q1225170",
+                "label": "Magellan-Elcano expedition",
+                "wiki": "https://en.wikipedia.org/wiki/Magellan_expedition"
+            },
+            {
+                "qid": "Q810053",
+                "label": "Basilan",
+                "wiki": "https://en.wikipedia.org/wiki/Basilan_Island"
+            }
+        ],
+        "slug": "tagima-basilan-quincentennial",
+        "photo": {
+            "src": "/storage/rg-media/markers/q110511087.jpg",
+            "file": "Tagima Historical Marker.jpg",
+            "author": "Bap Flores",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Tagima_Historical_Marker.jpg",
+            "kind": "marker"
+        }
+    }
+}

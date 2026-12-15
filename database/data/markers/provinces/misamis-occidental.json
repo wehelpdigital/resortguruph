@@ -1,0 +1,94 @@
+{
+    "Q28933113": {
+        "qid": "Q28933113",
+        "name": "Jose F. Ozamiz",
+        "titles": [
+            {
+                "text": "Jose F. Ozamiz",
+                "lang": "tl",
+                "subtitle": "(1898-1944)"
+            }
+        ],
+        "province": "misamis-occidental",
+        "province_name": "Misamis Occidental",
+        "region": "Northern Mindanao",
+        "town": "Aloran",
+        "district": null,
+        "place": null,
+        "street": "Town Plaza",
+        "country": "Philippines",
+        "address": null,
+        "lat": 8.416145,
+        "lng": 123.821171,
+        "x": 709.86,
+        "y": 1353.93,
+        "date": "2014",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Isinilang sa Banisilon, Aloran, Misamis Occidental, 5 Mayo 1898. Nagtapos ng abogasya sa Unibersidad ng Pilipinas, 1921. Gobernador ng Misamis Occidental, 1929 - 1931; kinatawan sa Lehislatura ng Pilipinas, 1931 - 1935; Kombensyon Konstitusyonal, 1934 - 1935; Pambansang Asambleya, 1935 - 1938. Naihalal muli sa asambleya ngunit tumanggi sa posisyon upang umanib sa kilusang gerilya at hukbong Amerikano sa Australia noong Ikalawang Digmaang Pandaigdig. Dinakip ng mga Hapon at ipiniit sa Fort Santiago at Bilibid. Dinala sa Manila Chinese Cemetery kung saan siya at ang iba pang kasama ay pinugutan ng ulo at itinapon ang kanilang mga bangkay sa isang hukay lamang sa loob ng sementeryo, 30 Agosto 1944. Natagpuan ang mga labi, 1946. Inilipat ang mga labi at binigyan ng marangal na libing sa Cementerio del Norte sa Maynila, 9 Marso 1947."
+            }
+        ],
+        "images": [],
+        "vicinity": [
+            "Sen. Jose Ozamiz Historical Maker.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q3547359",
+                "label": "José Ozámiz",
+                "wiki": "https://en.wikipedia.org/wiki/Jos%C3%A9_Oz%C3%A1miz"
+            }
+        ],
+        "slug": "jose-f-ozamiz",
+        "photo": null
+    },
+    "Q28919864": {
+        "qid": "Q28919864",
+        "name": "Fort of the Conception and Triumph",
+        "titles": [
+            {
+                "text": "Fuerte de la Concepcion y del Triunfo",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "misamis-occidental",
+        "province_name": "Misamis Occidental",
+        "region": "Northern Mindanao",
+        "town": "Ozamiz",
+        "district": null,
+        "place": "Fort of the Conception and of the Triumph",
+        "street": "Ozamiz-Cotta Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 8.14045,
+        "lng": 123.84671,
+        "x": 712.48,
+        "y": 1382.5,
+        "date": "2002",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Ipinatayong yari sa korales sa hugis-parihaba na may apat na balwarte: San Fernando, San Jose, Santigo at San Ignacio, 1756. Punong Himpilan ng Konstabularya ng Pilipinas noong Panahon ng mga Amerikano at mga Hapon. Giniba ng lindol, 1955. Dito idinambana ang Inmaculada Concepcion na kilala rin sa tawag na Santa Mariang Birhen, Virgen sa Cota, na pinagpipitaganan at dinadayo ng mga deboto tuwing Hulyo 16. Isinaayos, 2002. Ipinahayag na Pambansang Panandang Pangkasaysayan, 13 Marso 2002."
+            }
+        ],
+        "images": [
+            "Fuerte De La Concepcion Y Del Triunfo historical marker.jpg"
+        ],
+        "vicinity": [
+            "Cotta Fort main gate and historical marker.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q28919838",
+                "label": "Fort of the Conception and of the Triumph",
+                "wiki": "https://en.wikipedia.org/wiki/Fuerte_de_la_Concepcion_y_del_Triunfo"
+            }
+        ],
+        "slug": "fort-of-the-conception-and-triumph",
+        "photo": null
+    }
+}

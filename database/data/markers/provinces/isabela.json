@@ -1,0 +1,186 @@
+{
+    "Q53618835": {
+        "qid": "Q53618835",
+        "name": "Fort Cabagan",
+        "titles": [
+            {
+                "text": "Fort Cabagan",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "isabela",
+        "province_name": "Isabela",
+        "region": "Cagayan Valley",
+        "town": "Cabagan",
+        "district": null,
+        "place": null,
+        "street": "Balay na Maguili, Rizal Avenue",
+        "country": "Philippines",
+        "address": null,
+        "lat": 17.426193,
+        "lng": 121.764909,
+        "x": 498.97,
+        "y": 404.73,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Former site of Fort Cabagan, described in an official report of 1736 to 1739 as built of stone and mortar and triangular in design. The fort was damaged by earthquake and transferred to Cavicunga."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [],
+        "slug": "fort-cabagan",
+        "photo": null
+    },
+    "Q53620838": {
+        "qid": "Q53620838",
+        "name": "Fernando M. Maramag",
+        "titles": [
+            {
+                "text": "Fernando M. Maramag",
+                "lang": "tl",
+                "subtitle": "(1893-1936)"
+            }
+        ],
+        "province": "isabela",
+        "province_name": "Isabela",
+        "region": "Cagayan Valley",
+        "town": "Ilagan",
+        "district": null,
+        "place": "Rizal Park",
+        "street": "Rizal Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 17.14859,
+        "lng": 121.88883,
+        "x": 511.67,
+        "y": 434.55,
+        "date": "1983-01-21",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Kinilalang isa sa mga pangunahing mananalaysay ng kanyang panahon at dalubhasang editoryalista. Ipinanganak noong Enero 21, 1893 sa Ilagan, Isabela, ang bayang itinatag ng kanyang ninuno na kapangalan niya. Isa sa mga unang Pilipinong naging dalubhasa sa wikang Ingles. Ang kanyang mga sanaysay at tula ay nabantog dahil sa dingal, kawastuan at kagandahan ng mga pangungusap. Ang kanyang mga editoryal sa The Tribune na kanyang pinamatnugutan hanggang sa kanyang kamatayan noong Oktubre 23, 1936, ay naglalaman ng matatalim na puna tungkol sa mga pambansang suliranin at pangyayari."
+            }
+        ],
+        "images": [
+            "Fernando Maramag NHI Marker (Close Up).png"
+        ],
+        "vicinity": [
+            "Fernando Maramag Marker with the Rizal Monument in the Background.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q12963930",
+                "label": "Fernando Maramág"
+            }
+        ],
+        "slug": "fernando-m-maramag",
+        "photo": null
+    },
+    "Q53629298": {
+        "qid": "Q53629298",
+        "name": "The Capture of General Emilio Aguinaldo",
+        "titles": [
+            {
+                "text": "Ang Pagdakip kay Heneral Emilio Aguinaldo",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "isabela",
+        "province_name": "Isabela",
+        "region": "Cagayan Valley",
+        "town": "Palanan",
+        "district": null,
+        "place": null,
+        "street": "Poblacion",
+        "country": "Philippines",
+        "address": null,
+        "lat": 17.06283,
+        "lng": 122.42899,
+        "x": 567.08,
+        "y": 443.75,
+        "date": "2001",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa bahay na nakatayo sa pook na ito nadakip si Heneral Emilio Aguinaldo ng isang pangkat ng Iskawt Macabebe kasama ang dating opisyal ng Hukbo ni Aguinaldo na sina Hilario Tal Placido at Lazaro Segovia at apat na Amerikano sa pamumuno ni Brigadyer Heneral Frederick Funston noong hapon ng Marso 23, 1901.\n\nInilagay ang panandang pangkasaysayan noong ipagdiwang ang ika-100 taon ng makasaysayang pangyayaring ito."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q188939",
+                "label": "Emilio Aguinaldo",
+                "wiki": "https://en.wikipedia.org/wiki/Emilio_Aguinaldo"
+            }
+        ],
+        "slug": "the-capture-of-general-emilio-aguinaldo",
+        "photo": null
+    },
+    "Q53354770": {
+        "qid": "Q53354770",
+        "name": "Church of Tumauini",
+        "titles": [
+            {
+                "text": "Church of Tumauini",
+                "lang": "en",
+                "subtitle": null
+            },
+            {
+                "text": "Ang Simbahan ng Tumauini",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "isabela",
+        "province_name": "Isabela",
+        "region": "Cagayan Valley",
+        "town": "Tumauini",
+        "district": null,
+        "place": "Tumauini Church",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 17.275008,
+        "lng": 121.807122,
+        "x": 503.29,
+        "y": 420.98,
+        "date": "1989-02-24",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "First built of light materials by Fray Francisco Nuñez, O.P. and dedicated to the patron saint San Matias, 1707. Separated from Cabagan and became a regular parish, 1751. The church of stone with a unique cylindrical bell tower, the only of its kind in the Philippines was constructed by Father Domingo Forto, 1783 and completed, 1805. Became the capital of Isabela for sometime in 1880’s. Partly damaged during World War II and repaired into its original form by the faithful of Tumauini.\n\nBy virtue of Presidential Decree No. 260, 1 August 1973, as amended by Executive Order Nos. 375, 14 January 1974, and No. 1505, 11 June 1978. This church was declared a National Historical Landmark, 24 February 1989."
+            },
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Unang ipinatayong yari sa kahoy ni Padre Francisco Nuñez, O.P., at inialay sa patronato ni San Matias, 1702. Nahiwalay sa Cabagan at naging isang ganap na bayan, 1751. Ang simbahang bato na may pabilog na kampanaryo, ang kaisa-isang uri nito sa Pilipinas ay ipinatayo ni Padre Domingo Forto, 1783 at ganap na natapos 1805. Naging kabisera ng Isabela sa loob na maikling panahon, 1880’s. Bahagyang nasira noong Ikalawang Digmaang Pandaigdig at ipinaayos ng mga tapat na mananampalataya ng Tumauini.\n\nSa bisa ng Kautusan ng Pangulo Bilang 260, Agosto 1, 1973, na sinusugan ng mga Kautusan Bilang 375, 14 Enero 1974, at Bilang 1505, Hunyo 11, 1978. Ang simbahang ito ay ipinahayag na Pambansang Palatandaang Makasaysayan, 24 Pebrero 1989."
+            }
+        ],
+        "images": [
+            "Ang Simbahan ng Tumauini historical marker.jpg",
+            "Tumauini Church Marker (cropped).jpg"
+        ],
+        "vicinity": [
+            "Main door and commemorative plaques of Tumauini Church.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q18217337",
+                "label": "Tumauini Church",
+                "wiki": "https://en.wikipedia.org/wiki/Tumauini_Church"
+            }
+        ],
+        "slug": "church-of-tumauini",
+        "photo": null
+    }
+}

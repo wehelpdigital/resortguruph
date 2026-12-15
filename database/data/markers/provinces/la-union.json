@@ -1,0 +1,901 @@
+{
+    "Q24068225": {
+        "qid": "Q24068225",
+        "name": "Basilica of Our Lady of Charity",
+        "titles": [
+            {
+                "text": "Basilica of Our Lady of Charity",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "la-union",
+        "province_name": "La Union",
+        "region": "Ilocos Region",
+        "town": "Agoo",
+        "district": null,
+        "place": "Agoo Basilica",
+        "street": "Manila North Road cor. Cases Boulevard",
+        "country": "Philippines",
+        "address": null,
+        "lat": 16.32294,
+        "lng": 120.36743,
+        "x": 355.63,
+        "y": 522.98,
+        "date": "1982",
+        "inscriptions": [],
+        "images": [
+            "Basilica of Our Lady of Charity historical marker.jpg"
+        ],
+        "vicinity": [
+            "Agoo Basilica entrance.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q8243744",
+                "label": "Agoo Basilica",
+                "wiki": "https://en.wikipedia.org/wiki/Basilica_Minore_of_Our_Lady_of_Charity"
+            }
+        ],
+        "slug": "basilica-of-our-lady-of-charity",
+        "photo": null
+    },
+    "Q131469750": {
+        "qid": "Q131469750",
+        "name": "Aringay Philippine Nationhood Trail",
+        "titles": [
+            {
+                "text": "Aringay",
+                "lang": "tl",
+                "subtitle": "Landas ng Pagkabansang Pilipino, 1899"
+            }
+        ],
+        "province": "la-union",
+        "province_name": "La Union",
+        "region": "Ilocos Region",
+        "town": "Aringay",
+        "district": null,
+        "place": null,
+        "street": "Marcos Avenue",
+        "country": "Philippines",
+        "address": null,
+        "lat": 16.395543,
+        "lng": 120.354372,
+        "x": 354.29,
+        "y": 515.22,
+        "date": "2024-11-25",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa bayang ito ng Aringay, La Union dumaan si Emilio Aguinaldo, Pangulo ng Unang Republika ng Pilipinas, at ang kaniyang hukbo habang ipinagtatanggol ang kalayaan at pagkabansa ng mga Pilipino, 17 Nobyembre 1899. Mainit silang sinalubong ng mga opisyal at mamamayan ng Aringay. Hinimok ni Aguinaldo sa kanyang talumpati ang mga Ilokano na panatiliing nag-aalab ang damdaming makabayan. Nilisan din ang bayang ito para sa Caba, La Union sa araw ding iyon.\n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-125 anibersaryo ng kalayaan at pagkabansang Pilipino, 12 Hunyo 2023 - 23 Marso 2026."
+            }
+        ],
+        "images": [
+            "2024-NHC-Aringay.png"
+        ],
+        "vicinity": [
+            "2024-NHC-Aringay-Surroundings.jpg"
+        ],
+        "commemorates": [],
+        "slug": "aringay-philippine-nationhood-trail",
+        "photo": null
+    },
+    "Q136564644": {
+        "qid": "Q136564644",
+        "name": "Bacnotan Philippine Nationhood Trail",
+        "titles": [
+            {
+                "text": "Bacnotan",
+                "lang": "tl",
+                "subtitle": "Landas ng Pagkabansang Pilipino, 1899"
+            }
+        ],
+        "province": "la-union",
+        "province_name": "La Union",
+        "region": "Ilocos Region",
+        "town": "Bacnotan",
+        "district": null,
+        "place": null,
+        "street": "Bacnotan Town Plaza, Guerrero Avenue",
+        "country": "Philippines",
+        "address": null,
+        "lat": 16.7202,
+        "lng": 120.35276,
+        "x": 354.13,
+        "y": 480.48,
+        "date": "2025-10-15",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa bayang ito ng Bacnotan, La Union dumaan si Emilio Aguinaldo, pangulo ng Unang Republika ng Pilipinas, at ang kaniyang hukbo habang ipinagtatanggol ang kalayaan at pagkabansa ng mga Pilipino, 19 Nobyembre 1899.\n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-125 anibersaryo ng kalayaan at pagkabansang Pilipino, 12 Hunyo 2023 - 23 Marso 2026."
+            }
+        ],
+        "images": [
+            "Bacnotan Landas ng Pagkabansang Pilipino historical marker - NHCP.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q40259",
+                "label": "Bacnotan",
+                "wiki": "https://en.wikipedia.org/wiki/Bacnotan"
+            },
+            {
+                "qid": "Q1361989",
+                "label": "First Philippine Republic",
+                "wiki": "https://en.wikipedia.org/wiki/First_Philippine_Republic"
+            }
+        ],
+        "slug": "bacnotan-philippine-nationhood-trail",
+        "photo": null
+    },
+    "Q132326775": {
+        "qid": "Q132326775",
+        "name": "Balaoan Philippine Nationhood Trail",
+        "titles": [
+            {
+                "text": "Balaoan",
+                "lang": "tl",
+                "subtitle": "Landas ng Pagkabansang Pilipino, 1899"
+            }
+        ],
+        "province": "la-union",
+        "province_name": "La Union",
+        "region": "Ilocos Region",
+        "town": "Balaoan",
+        "district": null,
+        "place": "Balaoan Town Plaza",
+        "street": "MacArthur Highway",
+        "country": "Philippines",
+        "address": null,
+        "lat": 16.821889,
+        "lng": 120.402778,
+        "x": 359.26,
+        "y": 469.59,
+        "date": "2025-01-31",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa bayang ito ng Balaoan, La Union, lumagi si Emilio Aguinaldo, Pangulo ng Unang Republika ng Pilipinas, at ang kaniyang hukbo habang ipinagtatanggol ang kalayaan at Pagkabansang Pilipino, 19 - 21 Nobyembre 1899.\n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-125 anibersayo ng kalayaan at pagkabansang Pilipino, 12 Hunyo 2023 - 23 Marso 2026."
+            }
+        ],
+        "images": [
+            "2024-NHC-Balaoan.png"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q1361989",
+                "label": "First Philippine Republic",
+                "wiki": "https://en.wikipedia.org/wiki/First_Philippine_Republic"
+            },
+            {
+                "qid": "Q40282",
+                "label": "Balaoan",
+                "wiki": "https://en.wikipedia.org/wiki/Balaoan"
+            }
+        ],
+        "slug": "balaoan-philippine-nationhood-trail",
+        "photo": null
+    },
+    "Q136568296": {
+        "qid": "Q136568296",
+        "name": "Bangar Philippine Nationhood Trail",
+        "titles": [
+            {
+                "text": "Bangar",
+                "lang": "tl",
+                "subtitle": "Landas ng Pagkabansang Pilipino, 1899"
+            }
+        ],
+        "province": "la-union",
+        "province_name": "La Union",
+        "region": "Ilocos Region",
+        "town": "Bangar",
+        "district": null,
+        "place": null,
+        "street": "Bangar Public Plaza, Bangar-Luna Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 16.89383,
+        "lng": 120.42307,
+        "x": 361.34,
+        "y": 461.88,
+        "date": "2025-10-15",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa bayang ito ng Bangar, La Union dumaan si Emilio Aguinaldo, pangulo ng Unang Republika ng Pilipinas, at ang kaniyang hukbo habang ipinagtatanggol ang kalayaan at pagkabansa ng mga Pilipino, 21 Nobyembre 1899.\n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-125 anibersaryo ng kalayaan at pagkabansang Pilipino, 12 Hunyo 2023 - 23 Marso 2026."
+            }
+        ],
+        "images": [
+            "2024-NHC-Bangar.png"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q40298",
+                "label": "Bangar",
+                "wiki": "https://en.wikipedia.org/wiki/Bangar,_La_Union"
+            },
+            {
+                "qid": "Q1361989",
+                "label": "First Philippine Republic",
+                "wiki": "https://en.wikipedia.org/wiki/First_Philippine_Republic"
+            }
+        ],
+        "slug": "bangar-philippine-nationhood-trail",
+        "photo": null
+    },
+    "Q133459845": {
+        "qid": "Q133459845",
+        "name": "Bauang Philippine Nationhood Trail",
+        "titles": [
+            {
+                "text": "Bauang",
+                "lang": "tl",
+                "subtitle": "Landas ng Pagkabansang Pilipino, 1899"
+            }
+        ],
+        "province": "la-union",
+        "province_name": "La Union",
+        "region": "Ilocos Region",
+        "town": "Bauang",
+        "district": null,
+        "place": "Bauang Town Plaza",
+        "street": "Manila North Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 16.526092,
+        "lng": 120.32995,
+        "x": 351.79,
+        "y": 501.26,
+        "date": "2025-03-19",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa bayang ito ng Bauang, La Union dumaan si Emilio Aguinaldo, Pangulo ng Unang Republika ng Pilipinas, at ang kaniyang hukbo habang ipinagtatanggol ang kalayaan at pagkabansang Pilipino, 17 Nobyembre 1899.\n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-125 anibersaryo ng kalayaan at pagkabansang Pilipino, 12 Hunyo 2023 - 23 Marso 2026."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q40313",
+                "label": "Bauang",
+                "wiki": "https://en.wikipedia.org/wiki/Bauang"
+            },
+            {
+                "qid": "Q1361989",
+                "label": "First Philippine Republic",
+                "wiki": "https://en.wikipedia.org/wiki/First_Philippine_Republic"
+            }
+        ],
+        "slug": "bauang-philippine-nationhood-trail",
+        "photo": null
+    },
+    "Q58082895": {
+        "qid": "Q58082895",
+        "name": "Manuel E. Arguilla",
+        "titles": [
+            {
+                "text": "Manuel E. Arguilla",
+                "lang": "tl",
+                "subtitle": "(1911-1944)"
+            }
+        ],
+        "province": "la-union",
+        "province_name": "La Union",
+        "region": "Ilocos Region",
+        "town": "Bauang",
+        "district": null,
+        "place": null,
+        "street": "MacArthur Highway",
+        "country": "Philippines",
+        "address": null,
+        "lat": 16.509361,
+        "lng": 120.330274,
+        "x": 351.82,
+        "y": 503.05,
+        "date": "1983-08-25",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Manunulat, makata. Isinilang noong Hunyo 17, 1911 sa Nagrebcan, Bauang, La Union. Natapos ng B.S.E. sa University of the Philippines, 1932. Guro, University of Manila, 1937. Ang kanyang Midsummer, How My Brother Leon Brought Home A Wife, at iba pang kuwento ay natala sa taunang aklat ng maiikling kuwento ng Amerika at talaan ng karangalan para sa taong 1936. Nagwagi sa mga paligsahang pampanitikan ng Komonwelt, 1940. Nalathala ang kanyang koleksiyon sa mga kuwento sa isang serye ng mga manuskrito na may pamagat na Philippine Tales and Fables. Namatay noong Agosto 25, 1944."
+            }
+        ],
+        "images": [
+            "1983-NHI-Manuel E. Arguilla.png"
+        ],
+        "vicinity": [
+            "1983-NHI-Manuel E. Arguilla-Surroundings.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q951527",
+                "label": "Manuel Arguilla",
+                "wiki": "https://en.wikipedia.org/wiki/Manuel_Arguilla"
+            }
+        ],
+        "slug": "manuel-e-arguilla",
+        "photo": null
+    },
+    "Q58081779": {
+        "qid": "Q58081779",
+        "name": "Caba",
+        "titles": [
+            {
+                "text": "Caba",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "la-union",
+        "province_name": "La Union",
+        "region": "Ilocos Region",
+        "town": "Caba",
+        "district": null,
+        "place": "Caba Town Plaza",
+        "street": "MacArthur Highway cor. Diego Silang Avenue",
+        "country": "Philippines",
+        "address": null,
+        "lat": 16.43083,
+        "lng": 120.34497,
+        "x": 353.33,
+        "y": 511.44,
+        "date": "1979-06-24",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinatag noong Hunyo 24, 1598 ng mga paring Agustino pinamahalaan ng mga Dominiko noong 1772 at dating sakop ng Pangasinan. Ito’y isa sa mga bayang bumuo ng La Union nang matatag ang lalawigang ito noong 1860. Ang magiting na si Diego Silang puno ng Himagsikang Ilokano laban sa mga Kastila (1762 - 1763) ay ipinanganak sa bayang ito."
+            }
+        ],
+        "images": [
+            "1979-NHI-Caba.png"
+        ],
+        "vicinity": [
+            "1979-NHI-Caba-Surroundings.png"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q40393",
+                "label": "Caba",
+                "wiki": "https://en.wikipedia.org/wiki/Caba,_La_Union"
+            }
+        ],
+        "slug": "caba",
+        "photo": null
+    },
+    "Q131469662": {
+        "qid": "Q131469662",
+        "name": "Caba Philippine Nationhood Trail",
+        "titles": [
+            {
+                "text": "Caba",
+                "lang": "tl",
+                "subtitle": "Landas ng Pagkabansang Pilipino, 1899"
+            }
+        ],
+        "province": "la-union",
+        "province_name": "La Union",
+        "region": "Ilocos Region",
+        "town": "Caba",
+        "district": null,
+        "place": "Caba Town Plaza",
+        "street": "MacArthur Highway cor. Diego Silang Avenue",
+        "country": "Philippines",
+        "address": null,
+        "lat": 16.43083,
+        "lng": 120.34517,
+        "x": 353.35,
+        "y": 511.44,
+        "date": "2024-11-25",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa bayang ito ng Caba, La Union dumaan si Emilio Aguinaldo, Pangulo ng Unang Republika ng Pilipinas, at ang kaniyang hukbo habang ipinagtatanggol ang kalayaan at pagkabansa ng mga Pilipino, 17 Nobyembre 1899.\n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-125 anibersaryo ng kalayaan at pagkabansang Pilipino, 12 Hunyo 2023 - 23 Marso 2026."
+            }
+        ],
+        "images": [
+            "2024-NHC-Caba.png"
+        ],
+        "vicinity": [
+            "2024-NHC-Caba-Surroundings.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q1361989",
+                "label": "First Philippine Republic",
+                "wiki": "https://en.wikipedia.org/wiki/First_Philippine_Republic"
+            },
+            {
+                "qid": "Q40393",
+                "label": "Caba",
+                "wiki": "https://en.wikipedia.org/wiki/Caba,_La_Union"
+            }
+        ],
+        "slug": "caba-philippine-nationhood-trail",
+        "photo": null
+    },
+    "Q52347797": {
+        "qid": "Q52347797",
+        "name": "Diego Silang",
+        "titles": [
+            {
+                "text": "Diego Silang",
+                "lang": "en",
+                "subtitle": "(1730-1763)"
+            }
+        ],
+        "province": "la-union",
+        "province_name": "La Union",
+        "region": "Ilocos Region",
+        "town": "Caba",
+        "district": null,
+        "place": "Caba Town Plaza",
+        "street": "MacArthur Highway cor. Diego Silang Avenue",
+        "country": "Philippines",
+        "address": null,
+        "lat": 16.43094,
+        "lng": 120.34476,
+        "x": 353.31,
+        "y": 511.43,
+        "date": "1963",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "In this town, Caba, La Union, Diego Silang was born on December 16, 1730. At the time Caba was a barrio of Aringay then a part of Pangasinan province. Famed leader of the Ilocos Revolt (1762 - 1763), Silang was assassinated in Vigan on May 28, 1763. After his death the revolt was continued by his wife, Maria Josefa Gabriela whose execution on September 20, 1763, ended the uprising."
+            }
+        ],
+        "images": [
+            "1963-PHC-Diego Silang.png"
+        ],
+        "vicinity": [
+            "Diego Silang statue and historical marker in Caba, La Union.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q337605",
+                "label": "Diego Silang",
+                "wiki": "https://en.wikipedia.org/wiki/Diego_Silang"
+            }
+        ],
+        "slug": "diego-silang",
+        "photo": null
+    },
+    "Q52664972": {
+        "qid": "Q52664972",
+        "name": "Elpidio Quirino",
+        "titles": [
+            {
+                "text": "Elpidio Quirino",
+                "lang": "tl",
+                "subtitle": "(1890-1956)"
+            }
+        ],
+        "province": "la-union",
+        "province_name": "La Union",
+        "region": "Ilocos Region",
+        "town": "Caba",
+        "district": null,
+        "place": null,
+        "street": "Kilometer 247, MacArthur Highway",
+        "country": "Philippines",
+        "address": null,
+        "lat": 16.4279,
+        "lng": 120.35,
+        "x": 353.85,
+        "y": 511.76,
+        "date": "1983-11-16",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Ipinanganak sa Vigan, Ilocos Sur, noong Nobyembre 16, 1890. Unang nagtrabaho sa gulang na 16 na taon bilang guro sa Baryo Caparia-an. Naging Pangulo ng Pilipinas nang mamatay ang Pangulong Manuel Roxas noong Abril 15, 1948. Inihalal bilang Pangulo ng Pilipinas noong Nobyembre 1949. Namatay noong Pebrero 29, 1956."
+            }
+        ],
+        "images": [
+            "1983-NHI-Elpidio Quirino.png"
+        ],
+        "vicinity": [
+            "Elpidio Quirino statue in Caba, La Union (Feb 2020) - 2.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q319943",
+                "label": "Elpidio Quirino",
+                "wiki": "https://en.wikipedia.org/wiki/Elpidio_Quirino"
+            }
+        ],
+        "slug": "elpidio-quirino",
+        "photo": null
+    },
+    "Q54858369": {
+        "qid": "Q54858369",
+        "name": "Camp Spencer",
+        "titles": [
+            {
+                "text": "Camp Spencer",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "la-union",
+        "province_name": "La Union",
+        "region": "Ilocos Region",
+        "town": "Luna",
+        "district": null,
+        "place": "Camp Spencer",
+        "street": "Bacnotan-Luna-Balaoan Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 16.82102,
+        "lng": 120.33592,
+        "x": 352.4,
+        "y": 469.68,
+        "date": "1959",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Named in honor of Private Grafton Spencer, AUS, killed in action early 1943. This camp in Darigayos, site of the GHQ, was center and base of operations of the USAFIP, NL, during the liberation campaign of Luzon, from January to September 1945 when 52,033 enemy troops were killed and 32,001 captured. This camp was deactivated on orders of the Philippine Army, December 1946.\n\nDarigayos cove was the landing scene of American submarine landings for vital war materiel and supplies from the south-west Pacific Area, command of Gen. Douglas MacArthur, late 1944."
+            }
+        ],
+        "images": [
+            "Camp Spencer NHCP Historical Marker.jpg"
+        ],
+        "vicinity": [
+            "Camp Spencer NHCP historical marker and entrance.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q18163060",
+                "label": "United States Army Forces in the Philippines - Northern Luzon",
+                "wiki": "https://en.wikipedia.org/wiki/United_States_Army_Forces_in_the_Philippines_%E2%80%93_Northern_Luzon"
+            },
+            {
+                "qid": "Q138718202",
+                "label": "Camp Spencer"
+            }
+        ],
+        "slug": "camp-spencer",
+        "photo": null
+    },
+    "Q132394123": {
+        "qid": "Q132394123",
+        "name": "Rosario Philippine Nationhood Trail",
+        "titles": [
+            {
+                "text": "Rosario",
+                "lang": "tl",
+                "subtitle": "Landas ng Pagkabansang Pilipino, 1899"
+            }
+        ],
+        "province": "la-union",
+        "province_name": "La Union",
+        "region": "Ilocos Region",
+        "town": "Rosario",
+        "district": null,
+        "place": null,
+        "street": "TPLEX Rotunda, Brgy. Subsub",
+        "country": "Philippines",
+        "address": null,
+        "lat": 16.225639,
+        "lng": 120.497639,
+        "x": 368.99,
+        "y": 533.37,
+        "date": "2025-01-31",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa kasukalan ng Rosario, La Union dumaan si Emilio Aguinaldo, Pangulo ng Unang Republika ng Pilipinas, at ang kaniyang hukbo habang ipinagtatanggol ang kalayaan at pagkabansang Pilipino, 16 Nobyembre 1899. Dito nakipagkita si Heneral Manuel Tinio upang iulat na papalapit na ang hukbong Amerikano.\n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-125 anibersaryo ng Kalayaan at Pagkabansang Pilipino, 12 Hunyo 2023 - 23 Marso 2026."
+            }
+        ],
+        "images": [
+            "Rosario Philippine Nationhood Trail marker 20260816.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q1361989",
+                "label": "First Philippine Republic",
+                "wiki": "https://en.wikipedia.org/wiki/First_Philippine_Republic"
+            },
+            {
+                "qid": "Q40486",
+                "label": "Rosario",
+                "wiki": "https://en.wikipedia.org/wiki/Rosario,_La_Union"
+            }
+        ],
+        "slug": "rosario-philippine-nationhood-trail",
+        "photo": null
+    },
+    "Q52263930": {
+        "qid": "Q52263930",
+        "name": "Bacsil Ridge",
+        "titles": [
+            {
+                "text": "Bacsil Ridge",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "la-union",
+        "province_name": "La Union",
+        "region": "Ilocos Region",
+        "town": "San Fernando",
+        "district": null,
+        "place": null,
+        "street": "F. Ortega Highway",
+        "country": "Philippines",
+        "address": null,
+        "lat": 16.61825,
+        "lng": 120.36325,
+        "x": 355.21,
+        "y": 491.39,
+        "date": "1959",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Converted into a mountain bastion, Bacsil Ridge constituted the east flank of the Japanese line established in mid-January 1945 at the northern suburb of San Fernando. Subjected to several concerted attacks by elements of the 121st Infantry USAFIP NL, Bacsil Ridge was finally seized on 19 March 1945 and three days later the liberation of the entire town-port of San Fernando was effected."
+            }
+        ],
+        "images": [
+            "1959-PHC-Bacsil Ridge.png"
+        ],
+        "vicinity": [
+            "1959-PHC-Bacsil Ridge-Surroundings.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q17989428",
+                "label": "Battle of Bacsil Ridge",
+                "wiki": "https://en.wikipedia.org/wiki/Battle_of_Bacsil_Ridge"
+            }
+        ],
+        "slug": "bacsil-ridge",
+        "photo": null
+    },
+    "Q24068386": {
+        "qid": "Q24068386",
+        "name": "Church of San Fernando, La Union",
+        "titles": [
+            {
+                "text": "Church of San Fernando, La Union",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "la-union",
+        "province_name": "La Union",
+        "region": "Ilocos Region",
+        "town": "San Fernando",
+        "district": null,
+        "place": "San Fernando Cathedral",
+        "street": "Gomez Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 16.61572,
+        "lng": 120.31753,
+        "x": 350.52,
+        "y": 491.66,
+        "date": "1949",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Chapel made of stone and thatch erected, 1764 by Fr. Francisco Romero and Santiago Holarte at Barrio San Vicente formerly known as Pindangan after which San Fernando was first called. Moved to Tanque, then to Kabaroan, and afterwards to its present site where it was built of stone and brick by Fr. Juan Sorolla, Simon Guillermo and Pedro Fernando, 1773 - 1786. Damaged by earthquake, 1892. Occupied by the revolutionists under Col. Blas Villamor, 1898, when they overwhelmed the Spanish forces that sought shelter therein. Destroyed during the liberation, 26 February 1945. Reconstructed by the residents through the efforts of Bishop Santiago C. Sancho, 1947 - 1949. Rededicated, 10 February 1949."
+            }
+        ],
+        "images": [
+            "Church of San Fernando, La Union PHC historical marker.webp"
+        ],
+        "vicinity": [
+            "Church of San Fernando, La Union historical marker location.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q11680614",
+                "label": "San Fernando Cathedral",
+                "wiki": "https://en.wikipedia.org/wiki/San_Fernando_Cathedral_(La_Union)"
+            }
+        ],
+        "slug": "church-of-san-fernando-la-union",
+        "photo": null
+    },
+    "Q131466004": {
+        "qid": "Q131466004",
+        "name": "San Fernando Philippine Nationhood Trail",
+        "titles": [
+            {
+                "text": "San Fernando",
+                "lang": "tl",
+                "subtitle": "Landas ng Pagkabansang Pilipino, 1899"
+            }
+        ],
+        "province": "la-union",
+        "province_name": "La Union",
+        "region": "Ilocos Region",
+        "town": "San Fernando",
+        "district": null,
+        "place": null,
+        "street": "F. Ortega Highway",
+        "country": "Philippines",
+        "address": null,
+        "lat": 16.616231,
+        "lng": 120.316892,
+        "x": 350.45,
+        "y": 491.61,
+        "date": "2024-12-02",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa lungsod na ito ng San Fernando, Lalawigan ng La Union dumaan si Emilio Aguinaldo, Pangulo ng Unang Republika ng Pilipinas, at ang kaniyang hukbo habang ipinagtatanggol ang kalayaan at pagkabansa ng mga Pilipino, 19 Nobyembre 1899.\n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-125 anibersaryo ng kalayaan at pagkabansang Pilipino, 12 Hunyo 2023 - 23 Marso 2026."
+            }
+        ],
+        "images": [
+            "2024-NHC-San Fernando.png"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q40584",
+                "label": "San Fernando",
+                "wiki": "https://en.wikipedia.org/wiki/San_Fernando,_La_Union"
+            }
+        ],
+        "slug": "san-fernando-philippine-nationhood-trail",
+        "photo": null
+    },
+    "Q52266526": {
+        "qid": "Q52266526",
+        "name": "The Battle of San Fernando",
+        "titles": [
+            {
+                "text": "The Battle of San Fernando",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "la-union",
+        "province_name": "La Union",
+        "region": "Ilocos Region",
+        "town": "San Fernando",
+        "district": null,
+        "place": "San Fernando Town Plaza",
+        "street": "MacArthur Highway cor. F. Ortega Highway",
+        "country": "Philippines",
+        "address": null,
+        "lat": 16.61617,
+        "lng": 120.31685,
+        "x": 350.45,
+        "y": 491.62,
+        "date": "1959",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "The Battle of San Fernando began with assault on the Japanese position along the south bank of the Baroro River, Bacnotan, La Union, by the 121st Infantry USAFIP, NL, on 4 January 1945, followed by the seizure of enemy strongholds south of Baroro and the concerted attack on enemy strong points situated along Oaig Creek where it crossed the San Fernando - Camansi Road, on Reservoir Hill and Insurrecto Hill and on the Bacsil - Apaleng Range on the second week of February. By 24 March 1945 the entire San Fernando area was secured and enabled the establishment at Poro Peninsula the headquarters of U.S. Army Base M, Build-up area for the projected invasion of Japan."
+            }
+        ],
+        "images": [
+            "The Battle of San Fernando NHCP Historical Marker.jpg"
+        ],
+        "vicinity": [
+            "The Battle of San Fernando NHCP Historical Marker vicinity.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q17989428",
+                "label": "Battle of Bacsil Ridge",
+                "wiki": "https://en.wikipedia.org/wiki/Battle_of_Bacsil_Ridge"
+            }
+        ],
+        "slug": "the-battle-of-san-fernando",
+        "photo": null
+    },
+    "Q58083502": {
+        "qid": "Q58083502",
+        "name": "The Lighthouse of Poro Point",
+        "titles": [
+            {
+                "text": "Ang Parola ng Poro Point",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "la-union",
+        "province_name": "La Union",
+        "region": "Ilocos Region",
+        "town": "San Fernando",
+        "district": null,
+        "place": "Poro Point Lighthouse",
+        "street": "Lighthouse Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 16.61492,
+        "lng": 120.280607,
+        "x": 346.73,
+        "y": 491.75,
+        "date": "2008-01-28",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Ipinatayo ang parolang gawa sa bakal na may lamparang gaas ayon sa disenyo ng Sautter, isang kumpanyang Pranses, 1885. Ipinatayo ang pabelyon sa disenyo ni Jose Fernandez para sa tagapag-alaga ng parola, 1886. Ipinahayag ni Gov. Gen. William Howard Taft ang pook na kinatatayuan ng parola bilang U.S. Reservation at ginawang kongkreto ang lumang pabelyon, 1903. Itinayo ang bagong parolang kongkreto, 1979."
+            }
+        ],
+        "images": [
+            "Ang Parola ng Poro Point historical marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q18343681",
+                "label": "Poro Point Lighthouse"
+            }
+        ],
+        "slug": "the-lighthouse-of-poro-point",
+        "photo": null
+    },
+    "Q133318651": {
+        "qid": "Q133318651",
+        "name": "Tubao Philippine Nationhood Trail",
+        "titles": [
+            {
+                "text": "Tubao",
+                "lang": "tl",
+                "subtitle": "Landas ng Pagkabansang Pilipino, 1899"
+            }
+        ],
+        "province": "la-union",
+        "province_name": "La Union",
+        "region": "Ilocos Region",
+        "town": "Tubao",
+        "district": null,
+        "place": "Tubao Town Plaza",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 16.346986,
+        "lng": 120.412967,
+        "x": 360.3,
+        "y": 520.41,
+        "date": "2025-03-18",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa bayang ito ng Tubao, La Union lumagi si Emilio Aguinaldo, Pangulo ng Unang Republika ng Pilipinas, at ang kaniyang hukbo habang ipinagtatanggol ang kalayaan at pagkabansang Pilipino, 16 - 17 Nobyembre 1899.\n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-125 anibersaryo ng kalayaan at pagkabansang Pilipino, 12 Hunyo 2023 - 23 Marso 2026."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q40562",
+                "label": "Tubao",
+                "wiki": "https://en.wikipedia.org/wiki/Tubao"
+            },
+            {
+                "qid": "Q1361989",
+                "label": "First Philippine Republic",
+                "wiki": "https://en.wikipedia.org/wiki/First_Philippine_Republic"
+            }
+        ],
+        "slug": "tubao-philippine-nationhood-trail",
+        "photo": null
+    }
+}

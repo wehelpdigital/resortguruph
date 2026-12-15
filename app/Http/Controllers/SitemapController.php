@@ -13,7 +13,7 @@ class SitemapController extends Controller
 {
     public function index()
     {
-        $xml = Cache::remember('rg.sitemap.v17.' . request()->getHost(), 3600, function () {
+        $xml = Cache::remember('rg.sitemap.v18.' . request()->getHost(), 3600, function () {
             $guideImages = $this->guideImages();
             $photo = fn ($path) => ($path = trim((string) $path)) !== '' && \App\Support\GuideHtml::usable($p = preg_match('~^(https?:)?//|^/~', $path) ? $path : '/storage/' . ltrim($path, '/')) ? [\App\Support\Img::absolute($p)] : [];
             // lastmod only where the date is real: the newest edit of what a listing page shows, a static
@@ -69,6 +69,26 @@ class SitemapController extends Controller
                 $urls[] = ['loc' => route('history.index'), 'lastmod' => $hm ? date(DATE_ATOM, $hm) : null, 'priority' => '0.8'];
                 foreach (\App\Services\HistoryTrails::pages() as $hp) {
                     $urls[] = ['loc' => route('history.show', $hp['slug']), 'lastmod' => !empty($hp['modified']) ? date(DATE_ATOM, $hp['modified']) : null, 'priority' => '0.75'];
+                }
+            }
+
+            // Historical markers: the hub, the province pages that are indexed and the markers with a
+            // write-up (database/data/markers); the other marker pages are noindex
+            if (\App\Services\HistoricalMarkers::count()) {
+                $HM = \App\Services\HistoricalMarkers::class;
+                $mm = $HM::modified();
+                $urls[] = ['loc' => route('markers.index'), 'lastmod' => $mm ? date(DATE_ATOM, $mm) : null, 'priority' => '0.8'];
+                $provLast = [];
+                foreach ($HM::all() as $mk) {
+                    if (!$HM::isWritten($mk['qid']) || !($w = $HM::written($mk['qid']))) continue;
+                    $full = $HM::find($mk['province'], $mk['slug']);
+                    $ph = $full ? $HM::photo($full) : null;
+                    $urls[] = ['loc' => route('markers.show', [$mk['province'], $mk['slug']]), 'lastmod' => !empty($w['modified']) ? date(DATE_ATOM, $w['modified']) : null, 'priority' => '0.6',
+                        'images' => $ph ? [\App\Support\Img::absolute($ph['src'])] : []];
+                    if (!empty($w['modified'])) $provLast[$mk['province']] = max($provLast[$mk['province']] ?? 0, $w['modified']);
+                }
+                foreach (array_keys($HM::provinces()) as $ps) {
+                    if ($HM::provinceIndexable($ps)) $urls[] = ['loc' => route('markers.province', $ps), 'lastmod' => !empty($provLast[$ps]) ? date(DATE_ATOM, $provLast[$ps]) : null, 'priority' => '0.65'];
                 }
             }
 
@@ -238,7 +258,7 @@ class SitemapController extends Controller
      */
     public function page()
     {
-        $sections = Cache::remember('rg.sitemap.page.v4', 3600, function () {
+        $sections = Cache::remember('rg.sitemap.page.v5', 3600, function () {
             $sections = [];
 
             $sections[] = ['group' => 'Explore', 'title' => 'Main pages', 'links' => [
@@ -252,6 +272,7 @@ class SitemapController extends Controller
                 ['label' => 'Philippines Trivia', 'url' => route('trivia.index')],
                 ['label' => 'Philippines Map', 'url' => route('map.index')],
                 ['label' => 'Trace Philippine History', 'url' => route('history.index')],
+                ['label' => 'Historical Markers', 'url' => route('markers.index')],
                 ['label' => 'Blog', 'url' => route('blog.index')],
             ]];
 

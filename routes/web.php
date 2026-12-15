@@ -263,6 +263,13 @@ Route::get('/travel-essentials/{guide}', [\App\Http\Controllers\TravelEssentials
 Route::get('/trace-philippine-history', [\App\Http\Controllers\HistoryTrailsController::class, 'index'])->name('history.index');
 Route::get('/trace-philippine-history/{slug}', [\App\Http\Controllers\HistoryTrailsController::class, 'show'])->name('history.show')->where('slug', '[a-z0-9-]+');
 
+// Historical markers of the Philippines: every NHCP marker on a map, a page per province and per marker
+// (App\Services\HistoricalMarkers, data in database/data/markers/, tools in tools/markers/)
+Route::get('/philippine-historical-markers', [\App\Http\Controllers\HistoricalMarkersController::class, 'index'])->name('markers.index');
+Route::get('/philippine-historical-markers/pins.json', [\App\Http\Controllers\HistoricalMarkersController::class, 'pins'])->name('markers.pins');
+Route::get('/philippine-historical-markers/{province}', [\App\Http\Controllers\HistoricalMarkersController::class, 'province'])->name('markers.province')->where('province', '[a-z0-9-]+');
+Route::get('/philippine-historical-markers/{province}/{slug}', [\App\Http\Controllers\HistoricalMarkersController::class, 'show'])->name('markers.show')->where(['province' => '[a-z0-9-]+', 'slug' => '[a-z0-9-]+']);
+
 // Philippines trivia: Michelin Guide, world rankings, records, wonders (database/data/trivia/*.json)
 Route::get('/philippines-trivia', [\App\Http\Controllers\TriviaController::class, 'index'])->name('trivia.index');
 Route::get('/philippines-trivia/{slug}', [\App\Http\Controllers\TriviaController::class, 'show'])->name('trivia.show')->where('slug', '[a-z0-9-]+');

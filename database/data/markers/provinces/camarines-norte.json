@@ -1,0 +1,361 @@
+{
+    "Q54877699": {
+        "qid": "Q54877699",
+        "name": "Monument for Peace",
+        "titles": [
+            {
+                "text": "Bantayog para sa Kapayapaan",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-norte",
+        "province_name": "Camarines Norte",
+        "region": "Bicol Region",
+        "town": "Basud",
+        "district": null,
+        "place": "Pinaglabanan Shrine",
+        "street": "Km. 348 Pan-Philippine Highway, Brgy. Laniton",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.06256,
+        "lng": 122.95421,
+        "x": 620.94,
+        "y": 763.23,
+        "date": "1980",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa tulay na ito, ganap na ika-4:30 n.u., ika-18 ng Disyembre 1941, nasaksihan ang unang pagpapaputok ng USAFFE Camarines Norte Station ni W.Q. Vinzons laban sa pambungad na hanay ng lumulusob na hukbong imperyal ng Hapon na binubuo ng 120 sundalo. Ang pangkat na ito ni Vinzons na kinikilala ng APWESPAC bilang Vinzons Division-Tlirk Command ang kauna-unahang yunit ng gerilya sa Pilipinas noong Ikalawang Digmaang Pandaigdig. Ang unang pakikipaglabang ito ng mga gerilya ay kinasangkutan din nang lumaon ng USAFFE Reconnaissance, 51st Div. PA., na binubuo ng 16 na sundalo at pinamumunuan ng isang Amerikano at dalawang Pilipinong opisyal at tinulungan ng mga boluntaryong sibilyan. Ang bantayog na ito ay itinayo para sa diyos at sa tao, sa kapayapaan at kalayaan."
+            }
+        ],
+        "images": [
+            "Monument for Peace historical marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q3177790",
+                "label": "Wenceslao Vinzons",
+                "wiki": "https://en.wikipedia.org/wiki/Wenceslao_Vinzons"
+            },
+            {
+                "qid": "Q696462",
+                "label": "Philippines Campaign",
+                "wiki": "https://en.wikipedia.org/wiki/Philippines_campaign_(1941%E2%80%931942)"
+            }
+        ],
+        "slug": "monument-for-peace",
+        "photo": null
+    },
+    "Q46993491": {
+        "qid": "Q46993491",
+        "name": "First Rizal Monument",
+        "titles": [],
+        "province": "camarines-norte",
+        "province_name": "Camarines Norte",
+        "region": "Bicol Region",
+        "town": "Daet",
+        "district": null,
+        "place": "Rizal Park",
+        "street": "Magallanes Iraya Street cor. Justo Lukban Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.11319,
+        "lng": 122.95455,
+        "x": 620.98,
+        "y": 757.87,
+        "date": "1961",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "First Rizal Monument in the Philippines. Erected by voluntary contributions of the People of Camarines Norte, led by Lt. Col. Ildefonso Alegre and Lt. Col. Antonio Sanz of the Revolutionary Army. Unveiled on 30 December 1898."
+            }
+        ],
+        "images": [
+            "First Rizal Monument PHC marker.jpg"
+        ],
+        "vicinity": [
+            "Jose Rizal Monument-Daet-.JPG"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q17198569",
+                "label": "Jose Rizal Monument",
+                "wiki": "https://en.wikipedia.org/wiki/First_Jos%C3%A9_Rizal_Monument"
+            }
+        ],
+        "slug": "first-rizal-monument",
+        "photo": null
+    },
+    "Q46993504": {
+        "qid": "Q46993504",
+        "name": "Martyr of Camarines Norte",
+        "titles": [
+            {
+                "text": "Martir ng Camarines Norte",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-norte",
+        "province_name": "Camarines Norte",
+        "region": "Bicol Region",
+        "town": "Daet",
+        "district": null,
+        "place": "Rizal Park",
+        "street": "Magallanes Iraya Street cor. Justo Lukban Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.11352,
+        "lng": 122.95433,
+        "x": 620.96,
+        "y": 757.84,
+        "date": "1992-06-23",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Alaala sa mga Katipuneros at mga dakilang anak ng Daet at mga karatig bayan na nag-alay ng buhay para sa Inang Bayan noong 1898: Ildefonso Moreno, Tomas Zaldua, Telesforo Zaldua, Marianito Zaldua, Jose Abaño, Jacinto Rada, Vicente Salveria, Isidro Avila, Gavino Saavedra, Domingo Lozada, Angel Zaleta, Gregorio del Valle at Florante Bacerdo at marami pang iba."
+            }
+        ],
+        "images": [
+            "Martir ng Camarines Norte NHI historical marker.jpg"
+        ],
+        "vicinity": [
+            "Martir ng Camarines Norte Monument, May 2024.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q46993509",
+                "label": "Martyrs of Camarines Norte"
+            }
+        ],
+        "slug": "martyr-of-camarines-norte",
+        "photo": null
+    },
+    "Q51452915": {
+        "qid": "Q51452915",
+        "name": "Jose Ma. Panganiban y Enverga",
+        "titles": [
+            {
+                "text": "Jose Ma. Panganiban y Enverga",
+                "lang": "tl",
+                "subtitle": "(1863-1890)"
+            }
+        ],
+        "province": "camarines-norte",
+        "province_name": "Camarines Norte",
+        "region": "Bicol Region",
+        "town": "Jose Panganiban",
+        "district": null,
+        "place": null,
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.29029,
+        "lng": 122.69172,
+        "x": 594.02,
+        "y": 739.14,
+        "date": "1985-02-01",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Manunulat, siyentipiko, orador at propagandista. Isinilang noong Pebrero 1, 1863, sa Mambulao (ngayo’y Jose Panganiban) Camarines Norte. Nag-aral, mababang paaralan sa seminaryo ng Nueva Caceres (ngayo’y Naga), mataas na paaralan sa San Juan de Letran, Maynila. Kung saan nakamit ang A.B., at Medisina sa Pamantasan ng Santo Tomas at Pamantasan ng Barcelona, Espanya. Mananalaysay at tagasalingwika ng La Solidaridad. Namatay sa Barcelona noong Agosto 19, 1890.\n\nBilang alaala, sinulat ni Jose Rizal: “Namatay siyang hindi naisakatuparan ang isang dakilang adhikain na inilaan sa kanya ng kanyang talinong hindi-mapantayan. Hindi luha ang kanyang pinakamimithing kasaysayan kundi ang nakikitang gawa: Hindi para sa kanyang sarili, kundi para sa kanyang bayan.”"
+            }
+        ],
+        "images": [
+            "Jose Maria Panganiban historical marker in Jose Panganiban, Camarines Norte.jpg"
+        ],
+        "vicinity": [
+            "Jose Ma. Panganiban y Enverga Monument 02.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q6279472",
+                "label": "José María Panganiban",
+                "wiki": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Panganiban"
+            }
+        ],
+        "slug": "jose-ma-panganiban-y-enverga",
+        "photo": null
+    },
+    "Q61961845": {
+        "qid": "Q61961845",
+        "name": "Paracale",
+        "titles": [
+            {
+                "text": "Paracale",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-norte",
+        "province_name": "Camarines Norte",
+        "region": "Bicol Region",
+        "town": "Paracale",
+        "district": null,
+        "place": "Paracale Municipal Hall",
+        "street": "Real Street cor. Candelaria Street, Brgy. Poblacion Norte",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.279694,
+        "lng": 122.787389,
+        "x": 603.83,
+        "y": 740.26,
+        "date": "1981-12-20",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinatag na misyon ng mga Pransiskano noong 1581. Ang simbahan ay ipinatayo noong 1611 sa ilalim ng Patronang Nuestra Señora de Candelaria. Nilisan ng mga misyonero noong 1662; nagbalik noong 1687 hanggang sa ilipat ang misyon noong 1696. Noong 1863, ito ay pormal na itinatag bilang bayan. Ang mga Pransiskano ay nagbalik noong 1880 at muling ipinagawa ang simbahan noong 1886 hanggang 1898.\n\nIsang korporasyong Ingles ang pinagkalooban ng mga Kastila ng konsesyon ng mina subalit natigil noong Himagsikan ng 1896. Ang kalakasan ng pagmimina ng ginto ay noong 1936."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q356759",
+                "label": "Paracale",
+                "wiki": "https://en.wikipedia.org/wiki/Paracale"
+            }
+        ],
+        "slug": "paracale",
+        "photo": null
+    },
+    "Q61960136": {
+        "qid": "Q61960136",
+        "name": "Birthplace of Wenceslao Q. Vinzons",
+        "titles": [
+            {
+                "text": "Birthplace of Wenceslao Q. Vinzons",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-norte",
+        "province_name": "Camarines Norte",
+        "region": "Bicol Region",
+        "town": "Vinzons",
+        "district": null,
+        "place": null,
+        "street": "Sta. Cruz Street, Brgy. I",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.176697,
+        "lng": 122.906639,
+        "x": 616.07,
+        "y": 751.15,
+        "date": "1950",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Here on 28 September 1910, was born Wenceslao Q. Vinzons, lawyer, 1933; delegate to the Constitutional Convention, 1934; provincial governor of Camarines Norte, 1940; congressman, 1941; first lieutenant, reserved, Philippine Army. At the outbreak of World War II in the Philippines, he organized a citizen army and fought valiantly at Laniton and Tigbinan, 17 December 1941. Captured treacherously, 6 July 1942, and executed by the enemy."
+            }
+        ],
+        "images": [
+            "Birthplace of Wenceslao Q. Vinzons historical marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q3177790",
+                "label": "Wenceslao Vinzons",
+                "wiki": "https://en.wikipedia.org/wiki/Wenceslao_Vinzons"
+            }
+        ],
+        "slug": "birthplace-of-wenceslao-q-vinzons",
+        "photo": null
+    },
+    "Q130413058": {
+        "qid": "Q130413058",
+        "name": "House of Wenceslao Vinzons",
+        "titles": [
+            {
+                "text": "Bahay ni Wenceslao Vinzons",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-norte",
+        "province_name": "Camarines Norte",
+        "region": "Bicol Region",
+        "town": "Vinzons",
+        "district": null,
+        "place": "Wenceslao Vinzons House",
+        "street": "Vinzons Avenue",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.17583,
+        "lng": 122.90634,
+        "x": 616.03,
+        "y": 751.25,
+        "date": "2024-09-28",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Ipinahayag bilang Pambansang Palatandaang Pangkasaysayan sa bisa ng Resolusyon Bilang 4 ng Lupon ng Pambansang Komisyong Pangkasaysayan, 25 Oktubre 1974."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q130413216",
+                "label": "Wenceslao Vinzons House"
+            }
+        ],
+        "slug": "house-of-wenceslao-vinzons",
+        "photo": null
+    },
+    "Q61960024": {
+        "qid": "Q61960024",
+        "name": "Saint Peter the Apostle Church",
+        "titles": [
+            {
+                "text": "Simbahang San Pedro Apostol",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-norte",
+        "province_name": "Camarines Norte",
+        "region": "Bicol Region",
+        "town": "Vinzons",
+        "district": null,
+        "place": "Saint Peter the Apostle Parish Church",
+        "street": "San Pedro Street cor. Francisco O. Balce Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.172864,
+        "lng": 122.906886,
+        "x": 616.09,
+        "y": 751.56,
+        "date": "1980",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Pinakamatandang simbahan sa Camarines Norte. Ang bayang ito ay itinatag ng mga paring Pransiskano noong 1581 at pinangalanang Tacboan. Noong 1611 isang simbahang nasa pagtangkilik ni San Pedro Apostol ang ipinatayo ng Reb. P. Juan de Losar, ang unang kura paroko. Noong 1624 ang bayan ay inilipat sa ibang pook at tinawag na Indan. Isang bagong simbahan ang ipinatayo sa pagtangkilik pa rin ng unang patron.\n\nNoong 1636 ang Bisita ng Labo ay itinatag ng mga misyonero at isinanib sa Indan. Taong 1661 nang ang pangasiwaan nito ay ipinagkaloob sa klerikong sekular.\n\nPagkatapos ng Ikalawang Digmaang Pandaigdig ang Indan ay binigyan ng bagong pangalang Vinzons na isinunod kay Wenceslao Q. Vinzons, ang bayani ng Kabikulan ng nakaraang Digmaan.\n\nAng kaliwa at kanang bahagi ng kasalukuyang simbahan ay ipinagawa sa pamamagitan ng tulong ng mga nasasakupan ng parokya."
+            }
+        ],
+        "images": [
+            "Saint Peter the Apostle Church.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q7591469",
+                "label": "Saint Peter the Apostle Parish Church",
+                "wiki": "https://en.wikipedia.org/wiki/Saint_Peter_the_Apostle_Church_(Vinzons)"
+            }
+        ],
+        "slug": "saint-peter-the-apostle-church",
+        "photo": null
+    }
+}

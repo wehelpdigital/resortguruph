@@ -1,0 +1,139 @@
+{
+    "Q112990396": {
+        "qid": "Q112990396",
+        "name": "Candighar (Balut) quincentennial",
+        "titles": [
+            {
+                "text": "Candighar (Balut)",
+                "lang": "tl",
+                "subtitle": "Ruta ng Ekspedisyong Magallanes-Elcano sa Pilipinas"
+            }
+        ],
+        "province": "davao-occidental",
+        "province_name": "Davao Occidental",
+        "region": "Davao Region",
+        "town": "Sarangani",
+        "district": null,
+        "place": null,
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 5.41226,
+        "lng": 125.42179,
+        "x": 874.03,
+        "y": 1664.31,
+        "date": "2021-10-27",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Mula sa sa Biraham Batolach (Batulaki, Glan, Lalawigan ng Sarangani), tinunton ng ekspedisyon ang dako ng pulo ng Candighar (tinataya ngayong Balut, Bayan ng Sarangani, Davao Occidental). Tinahak ng ekspedisyon ang silangang bahagi nito at natagpuan ang karatig-pulo ng Sarangani (bahagi ngayon ng Davao Occidental), kung saan nila napiling mamalagi, 27 Oktubre 1521.\n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-500 anibersaryo ng unang pag-ikot sa daigdig."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q1225170",
+                "label": "Magellan-Elcano expedition",
+                "wiki": "https://en.wikipedia.org/wiki/Magellan_expedition"
+            },
+            {
+                "qid": "Q805837",
+                "label": "Balut Island",
+                "wiki": "https://en.wikipedia.org/wiki/Balut_Island"
+            }
+        ],
+        "slug": "candighar-balut-quincentennial",
+        "photo": null
+    },
+    "Q112945258": {
+        "qid": "Q112945258",
+        "name": "Ruins of Fort Marorong",
+        "titles": [
+            {
+                "text": "Mga Guho ng Tanggulan ng Marorong",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "davao-occidental",
+        "province_name": "Davao Occidental",
+        "region": "Davao Region",
+        "town": "Sarangani",
+        "district": null,
+        "place": null,
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 5.41546,
+        "lng": 125.42923,
+        "x": 874.79,
+        "y": 1663.98,
+        "date": "2022-06-22",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Ang mga guhong ito ay bahagi ng himpilan ng Destacamento de Balut, isang pangkat ng hukbong Espanyol, sa munting pulo ng Marorong, ngayo’y sakop ng Sarangani, Davao Occidental. Itinayo ang istruktura nang itatag ang Comandancia Politico-Militar de Sarangani upang bantayan ang Dagat Sulawesi mula sa pananalakay ng mga mandirigmang Muslim, 1884. Dito inilipat ang ilan sa mga sundalong Espanyol na nakahimpil sa Kapuluang Marianas. Nilisan ng hukbong Espanyol, Enero 1899."
+            }
+        ],
+        "images": [
+            "Mga Guho ng Tanggulan ng Marorong NHCP historical marker.jpg"
+        ],
+        "vicinity": [
+            "Mga Guho ng Tanggulan ng Marorong historical marker vicinity.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q31584572",
+                "label": "Marorong Island"
+            }
+        ],
+        "slug": "ruins-of-fort-marorong",
+        "photo": null
+    },
+    "Q110672805": {
+        "qid": "Q110672805",
+        "name": "Sarangani quincentennial",
+        "titles": [
+            {
+                "text": "Sarangani",
+                "lang": "tl",
+                "subtitle": "Ruta ng Ekspedisyong Magallanes-Elcano sa Pilipinas"
+            }
+        ],
+        "province": "davao-occidental",
+        "province_name": "Davao Occidental",
+        "region": "Davao Region",
+        "town": "Sarangani",
+        "district": null,
+        "place": null,
+        "street": "Sitio Upper Pali, Brgy. Camalig",
+        "country": "Philippines",
+        "address": null,
+        "lat": 5.41114,
+        "lng": 125.46641,
+        "x": 878.61,
+        "y": 1664.43,
+        "date": "2021-10-28",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Huling bahagi ng kapuluan na dinaungan ng ekspedisyon. Nasa katimugang dako nito ang Maluku, noo’y kilalang pinagmumulan ng mga pampalasa (bahagi ngayon ng Indonesya). Matapos ang unos sa Biraham Batolach (Batulaki, Glan, Lalawigan ng Sarangani) noong 26 Oktubre 1521, tinungo ng ekspedisyon ang dako ng Pulo ng Candighar (tinataya ngayong Balot, Bayan ng Sarangani, Davao Occidental), at dumaong sa Pulo ng Sarangani, 27 Oktubre 1521. Dalawang mamamayan ng Sarangani ang sapilitang ginawang piloto ng ekspedisyon sa pagtunton sa Maluku. Nilisan ang Sarangani patungong Maluku, 28 Oktubre 1521.\n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-500 anibersaryo ng unang pag-ikot sa daigdig."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q1225170",
+                "label": "Magellan-Elcano expedition",
+                "wiki": "https://en.wikipedia.org/wiki/Magellan_expedition"
+            }
+        ],
+        "slug": "sarangani-quincentennial",
+        "photo": null
+    }
+}

@@ -1,0 +1,95 @@
+{
+    "Q124985322": {
+        "qid": "Q124985322",
+        "name": "Camp Kasisang",
+        "titles": [
+            {
+                "text": "Kampo Kasisang",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "bukidnon",
+        "province_name": "Bukidnon",
+        "region": "Northern Mindanao",
+        "town": "Malaybalay",
+        "district": null,
+        "place": null,
+        "street": "Sayre Highway",
+        "country": "Philippines",
+        "address": null,
+        "lat": 8.13338,
+        "lng": 125.12626,
+        "x": 843.72,
+        "y": 1383.23,
+        "date": "2024-03-07",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Nagsilbing piitan nina Pangulong Manuel A. Roxas, Heneral William F. Sharp, pinuno ng puwersang Amerikano sa Mindanao, at ng tinatayang 6,000 sundalong Pilipino at Amerikano noong Ikalawang Digmaang Pandaigdig. Bilang brigadyer heneral nang panahong iyon, si Roxas ay binigyan ng awtoridad na isaayos ang pamamalakad ng kampo. Kabilang dito ang mga gawaing pang-agrikultura at pangkalusugan, pagtatayo ng palengke, pagsusulong ng mga libangan para sa kalusugan ng mga bihag, at pagpapalinis ng pagamutan at kusina. Ipinasara matapos ilipat ang mga bihag sa Davao kasama ni Roxas, Nobyembre 1942."
+            }
+        ],
+        "images": [
+            "Kampo Kasisang NHCP Marker.jpg"
+        ],
+        "vicinity": [
+            "Kasisang Central School.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q124714166",
+                "label": "Camp Kasisang",
+                "wiki": "https://en.wikipedia.org/wiki/Camp_Kasisang"
+            }
+        ],
+        "slug": "camp-kasisang",
+        "photo": null
+    },
+    "Q133444522": {
+        "qid": "Q133444522",
+        "name": "Capitol of Bukidnon",
+        "titles": [
+            {
+                "text": "Kapitolyo ng Bukidnon",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "bukidnon",
+        "province_name": "Bukidnon",
+        "region": "Northern Mindanao",
+        "town": "Malaybalay",
+        "district": null,
+        "place": "Bukidnon Capitol",
+        "street": "San Victores Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 8.155994,
+        "lng": 125.133442,
+        "x": 844.46,
+        "y": 1380.89,
+        "date": "2025-03-20",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sinimulang ipatayo ng Bureau of Public Works ang unang gusali na yari sa kahoy bilang tugon sa paghiwalay ng Bukidnon mula sa Agusan, na ngayo’y Agusan del Norte at del Sur, sa bisa ng Batas Bilang 2408, 1917. Itinayo ang kasalukuyang gusaling gawa sa kongkreto at kahoy alinsunod sa disenyo ni Arkitekto Juan M. Arellano. Pinasinayaan sa pangunguna ni Gobernador Antonio V. Rubin, 25 Pebrero 1933. Iniluklok sa tapat nito ang tagdan ng bandila, 1934. Isinaayos matapos ang Ikalawang Digmaang Pandaigdig, sa pamamagitan ng Philippine Rehabilitation Act of 1946. Isa sa mga natatanging kapitolyo sa Mindanao na napanatili ang mga elementong istilong neoklasikal mula sa kanyang pagkatatag."
+            }
+        ],
+        "images": [
+            "Bukidnon Capitol Marker.jpg"
+        ],
+        "vicinity": [
+            "Bukidnon Capitol Entrance.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q133444530",
+                "label": "Bukidnon Capitol"
+            }
+        ],
+        "slug": "capitol-of-bukidnon",
+        "photo": null
+    }
+}

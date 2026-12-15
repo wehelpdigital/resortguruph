@@ -1,0 +1,49 @@
+{
+    "Q28937488": {
+        "qid": "Q28937488",
+        "name": "Davao Penal Colony",
+        "titles": [
+            {
+                "text": "Davao Penal Colony",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "davao-del-norte",
+        "province_name": "Davao del Norte",
+        "region": "Davao Region",
+        "town": "Braulio E. Dujali",
+        "district": null,
+        "place": "Davao Prison and Penal Farm",
+        "street": "Sitio Dapecol, Brgy. Tanglaw",
+        "country": "Philippines",
+        "address": null,
+        "lat": 7.41463,
+        "lng": 125.62319,
+        "x": 894.69,
+        "y": 1457.64,
+        "date": "1956",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Established 21 January 1932 under Act 3732 of the Philippine Legislature on a site reserved by Proclamation No. 414 issued by Governor-General Dwight F. Davis on 7 October 1931; first penal colony founded under the administration of a Filipino Director of Prisons, Lt. Col. Paulino Santos. First superintendent, Pablo J. Noroña, later Assistant Director of Prisons. The officials and prisoners of the colony were transferred by the Japanese Forces to Iwahig Penal Colony, 8 November 1942; served as Evacuation Center for residents of Davao City during the early part of World War II; used as Concentration Camp for American Prisoners of War; colony was reopened 2 August 1946."
+            }
+        ],
+        "images": [
+            "Davao Penal Colony PHC historical marker.webp"
+        ],
+        "vicinity": [
+            "Davao Penal Colony Historical Marker Mounted.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q17068295",
+                "label": "Davao Prison and Penal Farm",
+                "wiki": "https://en.wikipedia.org/wiki/Davao_Prison_and_Penal_Farm"
+            }
+        ],
+        "slug": "davao-penal-colony",
+        "photo": null
+    }
+}

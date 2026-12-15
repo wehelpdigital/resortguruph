@@ -1,0 +1,48 @@
+{
+    "Q28933475": {
+        "qid": "Q28933475",
+        "name": "Macapagal-Macaraeg Ancestral House",
+        "titles": [
+            {
+                "text": "Macapagal-Macaraeg Ancestral House",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "lanao-del-norte",
+        "province_name": "Lanao del Norte",
+        "region": "Northern Mindanao",
+        "town": "Iligan",
+        "district": null,
+        "place": "Macaraeg-Macapagal House",
+        "street": "National Highway, Sitio Timoga, Brgy. Buru-un",
+        "country": "Philippines",
+        "address": null,
+        "lat": 8.1912,
+        "lng": 124.17898,
+        "x": 746.56,
+        "y": 1377.24,
+        "date": "2005",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Declared a Heritage House by the National Historical Institute, 14 August 2002."
+            }
+        ],
+        "images": [
+            "Macapagal-Macaraeg Heritage House Historical Marker Close.jpg"
+        ],
+        "vicinity": [
+            "Macapagal-Macaraeg Heritage House and Historical Marker.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q28933465",
+                "label": "Macaraeg-Macapagal House"
+            }
+        ],
+        "slug": "macapagal-macaraeg-ancestral-house",
+        "photo": null
+    }
+}

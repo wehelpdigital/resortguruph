@@ -1,0 +1,1729 @@
+{
+    "Q24702174": {
+        "qid": "Q24702174",
+        "name": "Church of Atimonan",
+        "titles": [
+            {
+                "text": "Church of Atimonan",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Atimonan",
+        "district": null,
+        "place": "Atimonan Church",
+        "street": "Quezon Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.00164,
+        "lng": 121.92139,
+        "x": 515.01,
+        "y": 769.67,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "The first Church here and the town were burned by the Dutch in 1640. The second Church, built of stone in 1643, was partially destroyed by fire in 1648. The third Church, rebuilt in 1650, likewise was destroyed by earthquakes. The present Church and the Convent were constructed between 1687 and 1700, but were seriously damaged by the earthquake of August 20, 1937."
+            }
+        ],
+        "images": [
+            "Our Lady of the Angels Parish Marker in Atimonan, Quezon.JPG"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q43301937",
+                "label": "Atimonan Church",
+                "wiki": "https://en.wikipedia.org/wiki/Atimonan_Church"
+            }
+        ],
+        "slug": "church-of-atimonan",
+        "photo": null
+    },
+    "Q43301970": {
+        "qid": "Q43301970",
+        "name": "Iskong Bantay",
+        "titles": [
+            {
+                "text": "Iskong Bantay",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Atimonan",
+        "district": null,
+        "place": "Iskong Bantay",
+        "street": "Iskong Bantay Street cor. Angeles Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.00278,
+        "lng": 121.92214,
+        "x": 515.09,
+        "y": 769.55,
+        "date": "1952",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "The only observation and defense tower existing of the seven built around 1752 in Atimonan, Quezon (Tayabas), to guard the sea coast against pirates. Repaired, 1948 - 1951 by the Municipality of Atimonan, naming it in memory of Francisco Tandas, popularly called Iskong Bantay, chief defender of the town in the raid of 1872."
+            }
+        ],
+        "images": [
+            "Iskong Bantay Atimonan Historical marker.jpg"
+        ],
+        "vicinity": [
+            "Iskong Bantay 2.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q43301975",
+                "label": "Iskong Bantay"
+            }
+        ],
+        "slug": "iskong-bantay",
+        "photo": null
+    },
+    "Q55331722": {
+        "qid": "Q55331722",
+        "name": "Macario Sakay",
+        "titles": [
+            {
+                "text": "Macario Sakay",
+                "lang": "tl",
+                "subtitle": "(1870-1907)"
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Dolores",
+        "district": null,
+        "place": null,
+        "street": "Holy Trinity Compound, Brgy. Santa Lucia",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.03357,
+        "lng": 121.43082,
+        "x": 464.7,
+        "y": 766.29,
+        "date": "1993",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Makabayan. Ipinanganak, 1870, Tondo, Maynila. Umanib sa Katipunan, 1894. Naging katulong sa palimbagan ng Katipunan; nakipaglaban kasama ni Andres Bonifacio sa ilang labanan; itinalagang pangulo ng Seksyong Dapitan (Maynila) dahil sa kanyang katapatan sa Layunin ng K.K.K., nanatiling nakikibaka hanggang sa dumating ang mga Amerikano. Nadakip sa kabundukan ng Morong, 1901. Pinagkalooban ng amnestiya nguni’t muling namundok upang buhayin ang layunin ng Katipunan ni Andres Bonifacio. Tagapagtatag at Pangulo ng Republika ng Katagalugan na may punong himpilan sa Bundok San Cristobal, 1902. Lumipat sa kabundukan ng Morong, Agosto 1903. Bumaba sa Maynila sa paanyaya ng gobernador heneral, Hulyo 4, 1906; pataksil na dinakip Hulyo 17, 1906. Namatay, Setyembre 13, 1907."
+            }
+        ],
+        "images": [
+            "Macario Sakay historical marker.png"
+        ],
+        "vicinity": [
+            "1993-NHI-Macario Sakay-Surroundings.png"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q903326",
+                "label": "Macario Sakay",
+                "wiki": "https://en.wikipedia.org/wiki/Macario_Sakay"
+            }
+        ],
+        "slug": "macario-sakay",
+        "photo": null
+    },
+    "Q55285497": {
+        "qid": "Q55285497",
+        "name": "Guillermo Peñamante Nakar",
+        "titles": [
+            {
+                "text": "Guillermo Peñamante Nakar",
+                "lang": "tl",
+                "subtitle": "(1906-1942)"
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "General Nakar",
+        "district": null,
+        "place": "General Nakar Municipal Hall",
+        "street": "Sitio Bungko, Brgy. Anoling",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.756861,
+        "lng": 121.621,
+        "x": 484.21,
+        "y": 689.7,
+        "date": "2012-06-10",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Pinuno ng 1st Batallion ng 71st Infantry Division ng USAFFE na lumaban sa puwersang Hapon sa Hilagang Luzon noong Ikalawang Digmaang Pandaigdig. Isinilang sa Barrio Anoling, Infanta, Tayabas (ngayo’y Quezon), 10 Hunyo 1906. Nagtapos sa Philippine Military Academy at naging kapitan sa Philippine Constabulary nang sumiklab ang digmaan, 1941. Nadakip sa Minuri, Jones, Isabela. Tumangging makipagtulungan sa mga Hapon. Dinala sa Maynila kung saan siya binitay, Setyembre 1942. Ginawaran ng ranggong brigadier general ni Pangulong Elpidio Quirino, 21 Hulyo 1949. Ipinangalan sa kanya ang bagong bayan na Gen. Nakar, Quezon, 1949 at ang Southern Luzon Command sa Lucena bilang Kampo Heneral Guillermo Nakar."
+            }
+        ],
+        "images": [
+            "Guillermo P. Nakar historical marker.jpg"
+        ],
+        "vicinity": [
+            "Municipal.Hall.of.General.Nakar.Quezon.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q12964391",
+                "label": "Guillermo Nakar",
+                "wiki": "https://en.wikipedia.org/wiki/Guillermo_Nakar"
+            }
+        ],
+        "slug": "guillermo-penamante-nakar",
+        "photo": null
+    },
+    "Q24702663": {
+        "qid": "Q24702663",
+        "name": "400th Anniversary of the Christianization of the Town of Gumaca",
+        "titles": [
+            {
+                "text": "Ika-400 Taong Pagdiriwang ng Pagiging Kristiyano ng Bayan ng Gumaca",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Gumaca",
+        "district": null,
+        "place": null,
+        "street": "Km. 193 Maharlika Highway, Brgy. Rosario",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.93525,
+        "lng": 122.08428,
+        "x": 531.72,
+        "y": 776.68,
+        "date": "1982",
+        "inscriptions": [],
+        "images": [
+            "Marker San Diego de Alcala Park Gumaca, Quezon.JPG"
+        ],
+        "vicinity": [
+            "San Diego de Alcala Park Gumaca, Quezon.JPG"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q103914",
+                "label": "Gumaca",
+                "wiki": "https://en.wikipedia.org/wiki/Gumaca"
+            }
+        ],
+        "slug": "400th-anniversary-of-the-christianization-of-the-town-of-gumaca",
+        "photo": null
+    },
+    "Q24702612": {
+        "qid": "Q24702612",
+        "name": "Fort San Diego",
+        "titles": [
+            {
+                "text": "Kutang San Diego",
+                "lang": "tl",
+                "subtitle": "Gumaca, Quezon"
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Gumaca",
+        "district": null,
+        "place": "Fort San Diego",
+        "street": "Lakan Bugtali Boulevard",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.922944,
+        "lng": 122.100278,
+        "x": 533.36,
+        "y": 777.98,
+        "date": "1981-03-17",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Yari sa tinabtab na bato at may bubong na tisa, ang kutang ito ang tanging nalalabi sa ipinatayo ng mga Kastila sa pangangasiwa ng mga paring Pransiskano noong huling bahagi ng ika-18 siglo upang ipagtanggol ang bayan laban sa pagsalakay ng mga tulisang-dagat. Sa pagitan ng dalawang moog, si P. Francisco Costa ay nagpatayo noong 1850 ng matibay na pader na yari sa apog at bato upang ipangsanggalang ang bayan buhay sa hanging mula sa hilagang-silangan."
+            }
+        ],
+        "images": [
+            "Kutang San Diego Marker Gumaca, Quezon.JPG"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q123424533",
+                "label": "Fort San Diego"
+            }
+        ],
+        "slug": "fort-san-diego",
+        "photo": null
+    },
+    "Q24702080": {
+        "qid": "Q24702080",
+        "name": "The Church of Gumaca",
+        "titles": [
+            {
+                "text": "Ang Simbahan ng Gumaca",
+                "lang": "tl",
+                "subtitle": "(1582)"
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Gumaca",
+        "district": null,
+        "place": "Gumaca Cathedral",
+        "street": "Padre Burgos Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.92182,
+        "lng": 122.09916,
+        "x": 533.25,
+        "y": 778.1,
+        "date": "1973-11-13",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Unang itinayo sa pook na ito noong 1582 at inilipat sa silanga, sakop ng pulo ng Alabat noong 1638. Sinunog ng mga Olandes noong 1655. Muling itinayo ang simbahan dito noong 1690 at natapos noong 1747. Ang gusali at kombento ay inayos at pinaganda noong 1846. Kinikilalang pinakamalaki at pinakamatandang simbahang Katoliko sa buong lalawigan ng Tayabas, ngayo’y Quezon."
+            }
+        ],
+        "images": [
+            "Gumaca Cathedral historical marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q34415677",
+                "label": "Gumaca Cathedral",
+                "wiki": "https://en.wikipedia.org/wiki/Gumaca_Cathedral"
+            }
+        ],
+        "slug": "the-church-of-gumaca",
+        "photo": null
+    },
+    "Q80438893": {
+        "qid": "Q80438893",
+        "name": "Vera’s Guerilla Tayabas",
+        "titles": [
+            {
+                "text": "Vera’s Guerilla Tayabas",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Lopez",
+        "district": null,
+        "place": null,
+        "street": "Brgy. Lalaguna",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.86661,
+        "lng": 122.34386,
+        "x": 558.34,
+        "y": 783.94,
+        "date": "2014-05-07",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Tinatag ni Kapitan Epifanio Vera sa Sitio Cabong, Peris, Guinayangan, Tayabas (Buenavista, Quezon ngayon), 7 Mayo 1942, at naghimpil sa Lalaguna, Lopez, Tayabas. Sunod na pinangunahan ni Sarhento Gaudencio Vera ang mga operasyong gerilya laban sa mga Hapon sa tangway ng Bondoc, Tayabas, 1942 - 1945. Nagbigay ng mahahalagang impormasyon tungkol sa mga kaganapan sa Tayabas, 1944 - 1945. Tagapagpalaya ng Lopez, 31 Marso 1945, at Calauag, tayabas, Abril 1945. Nanguna sa muling pagbubukas ng 17 pamahalaang bayan sa tangway ng Bondoc. Tumulong sa rehabilitasyon ng Tayabas, Camarines Norte at Camarines Sur matapos ang Ikalawang Digmaang Pandaigdig."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [],
+        "slug": "veras-guerilla-tayabas",
+        "photo": null
+    },
+    "Q52145038": {
+        "qid": "Q52145038",
+        "name": "Apolinario de la Cruz",
+        "titles": [
+            {
+                "text": "Apolinario de la Cruz",
+                "lang": "tl",
+                "subtitle": "(1815-1841)"
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Lucban",
+        "district": null,
+        "place": "Hermano Pule Shrine",
+        "street": "Lucban-Luisiana Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.14415,
+        "lng": 121.54566,
+        "x": 476.48,
+        "y": 754.6,
+        "date": "1977",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Lalong kilala sa pangalang “Hermano Puli”. Isinilang noong Hulyo 22, 1815 dito sa Sitio Pandak ng bayan ng Lucban, (Tayabas) Quezon, kung saan niya natamo ang pangunahing pag-aaral ng pananampalataya natanggap na hermano sa San Juan de Dios.\n\nKabilang sa labinsiyam na dating hermano na nagtatag ng Cofradia de San Jose, na naging tagapagtanggol ng kalayaan sa pananampalataya at ng karapatang panlipunan.\n\nNamatay noong Nobyembre 4, 1841 sa isang sagupaan ng mga Pilipino at mga Kastila."
+            }
+        ],
+        "images": [
+            "Apolinario de la Cruz NHI historical marker.webp"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q68775",
+                "label": "Hermano Pule",
+                "wiki": "https://en.wikipedia.org/wiki/Hermano_Pule"
+            }
+        ],
+        "slug": "apolinario-de-la-cruz",
+        "photo": null
+    },
+    "Q47004026": {
+        "qid": "Q47004026",
+        "name": "Battle of Barrio Piis",
+        "titles": [
+            {
+                "text": "Labanan sa Baryo Piis",
+                "lang": "tl",
+                "subtitle": "Lucban, Quezon"
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Lucban",
+        "district": null,
+        "place": null,
+        "street": "Kilometer 134, Lucban-Sampaloc Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.14867,
+        "lng": 121.59587,
+        "x": 481.63,
+        "y": 754.12,
+        "date": "2011-05-02",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa pook na ito naganap ang labanan sa pagitan ng USAFFE 1st Infantry ng 1st Regular Division kasama ang 2nd Platoon Company C, 194th Tank Batallion at pwersang Hapones na galing sa Mauban, 26 Disyembre 1941. Tumagal ang labanan mula umaga hanggang hapon at nakaabot sa sangang-daang Mauban at Lucban kung saan dumating ang tatlong daang Philippine Scouts upang tumulong sa USAFFE. Nanaig sa labanan ang pwersang Hapones, subali’t naantala nito ang pagsulong sa Maynila."
+            }
+        ],
+        "images": [
+            "Labanan sa Baryo Piis Lucban, Quezon Historical Marker2.jpg"
+        ],
+        "vicinity": [
+            "Labanan sa Baryo Piis Lucban, Quezon.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q47004034",
+                "label": "Battle of Piis"
+            }
+        ],
+        "slug": "battle-of-barrio-piis",
+        "photo": null
+    },
+    "Q24702505": {
+        "qid": "Q24702505",
+        "name": "Church of Lucban",
+        "titles": [
+            {
+                "text": "Church of Lucban",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Lucban",
+        "district": null,
+        "place": "Lucban Church",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.115028,
+        "lng": 121.553972,
+        "x": 477.33,
+        "y": 757.68,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "The first church, built in 1595, was ruined in 1629. The second church was constructed between 1630 and 1640, but was seriously damaged by fire in 1733. The present church was completed in 1738 and the convent in 1743."
+            }
+        ],
+        "images": [
+            "Church of Lucban PHC historical marker.jpg"
+        ],
+        "vicinity": [
+            "Church of Lucban historical marker vicinity.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q18673913",
+                "label": "Lucban Church",
+                "wiki": "https://en.wikipedia.org/wiki/Lucban_Church"
+            }
+        ],
+        "slug": "church-of-lucban",
+        "photo": null
+    },
+    "Q52144885": {
+        "qid": "Q52144885",
+        "name": "La Casa de Doña Ana",
+        "titles": [
+            {
+                "text": "La Casa de Doña Ana",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Lucban",
+        "district": null,
+        "place": "La Doña Ana",
+        "street": "Quezon Avenue cor. Don V. Cadeliña Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.11405,
+        "lng": 121.55541,
+        "x": 477.48,
+        "y": 757.78,
+        "date": "1995-04-08",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa pook na ito ipinatayo ng mag-asawang Pedro Nepomuceno y Villaseñor at Ana Maria Herrera y de la Concepcion ang isang malaking bahay na bato sa estilong neo-classical ilang taon makaraan ang kanilang kasal noong 1842. Nag-iisang yari sa ganitong estilo sa buong bayan ng Lucban ang bahay ay paboritong tuluyan ng mga kilalang panauhin mula sa Maynila at mga karatig bayan. Lalong kilala sa tawag na La Casa de Doña Ana bilang parangal sa butihing maybahay ng nagtatag ng Hospicio de Pobres de Lucban. Isang institusyong kanyang itinaguyod sa pamamagitan ng kanyang personal na pagkalinga sa mahihirap at mga maysakit. Binili ng mag-asawang Marcelo Dealo at Eduviges Veloso, 1946. Muling ipinagawa ng mga tagapagmanang sina Antonio at Milada Dealo-Valde, 1994 at pinanganlang La Doña Ana."
+            }
+        ],
+        "images": [
+            "La Casa de Doña Ana historical marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q52144886",
+                "label": "La Doña Ana"
+            }
+        ],
+        "slug": "la-casa-de-dona-ana",
+        "photo": null
+    },
+    "Q52144871": {
+        "qid": "Q52144871",
+        "name": "Lucban",
+        "titles": [
+            {
+                "text": "Lucban",
+                "lang": "tl",
+                "subtitle": "(1578-1978)"
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Lucban",
+        "district": null,
+        "place": "Lucban Municipal Hall",
+        "street": "Quezon Avenue cor. Lucban-Sampaloc Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.11433,
+        "lng": 121.55475,
+        "x": 477.41,
+        "y": 757.75,
+        "date": "1978-05-14",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinatag ng mga paring Pransiskano noong 1578 at naging regular na parokya at bayan noong 1595. Nang panahong ito ipinatayo ang unang simbahan sa patronato ni San Luis Obispo at unang gobernadorsilyo si Marcos Tigla.\n\nNoong 1629, ang bayan ay inilipat sa kasalukuyang kinalalagyan nito. Ipinatayo ang bahay pamahalaan na yari sa apog at bato noong 1703 na tinupok ng apoy noong Setyembre 9, 1859. Ang kasalukuyang bahay pamahalaan ay itinayo matapos ang malaking sunog noong Hunyo 13, 1968.\n\nNoong panahon ng Kastila, ng Amerikano at ng Hapon, maraming anak ng Lukban ang nakipaglaban sa kalayaan at karapatan ng mga Pilipino. Nanguna sa kilusang ito si Apolinario de la Cruz, kinikilalang dakilang anak ng bayan at ng bansa."
+            }
+        ],
+        "images": [
+            "Lucban NHI historical marker.jpg"
+        ],
+        "vicinity": [
+            "Lucban historical marker at the Lucban Municipal Hall - 2.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q103941",
+                "label": "Lucban",
+                "wiki": "https://en.wikipedia.org/wiki/Lucban"
+            }
+        ],
+        "slug": "lucban",
+        "photo": null
+    },
+    "Q24702097": {
+        "qid": "Q24702097",
+        "name": "Church of Lucena",
+        "titles": [
+            {
+                "text": "Simbahan ng Lucena",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Lucena",
+        "district": null,
+        "place": "Lucena Cathedral",
+        "street": "Manuel Quezon Avenue cor. San Fernando Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.935917,
+        "lng": 121.612583,
+        "x": 483.34,
+        "y": 776.61,
+        "date": "1953",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinatag ang parokya ng San Fernando noong 1 Marso 1881. Si Fr. Mariano Granja ang unang paroko. Ipinagawa ang simbahang ito noong Mayo 1882 at natapos noong Hulyo 1884. Nasunog noong 24 Mayo 1887. Muling ipinagawa noong Nobyembre 1887. Ang Diyosesis ng Lucena ay itinatag noong 8 Setyembre 1950."
+            }
+        ],
+        "images": [
+            "San Fernando Cathedral Lucena City Marker.JPG"
+        ],
+        "vicinity": [
+            "LucenaCityCathedralVillajf7406 13.JPG"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q80254825",
+                "label": "Lucena Cathedral",
+                "wiki": "https://en.wikipedia.org/wiki/Lucena_Cathedral"
+            }
+        ],
+        "slug": "church-of-lucena",
+        "photo": null
+    },
+    "Q24702224": {
+        "qid": "Q24702224",
+        "name": "Lucena",
+        "titles": [
+            {
+                "text": "Lucena",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Lucena",
+        "district": null,
+        "place": "Lucena Cathedral",
+        "street": "Manuel Quezon Avenue cor. San Fernando Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.935806,
+        "lng": 121.613111,
+        "x": 483.4,
+        "y": 776.62,
+        "date": "1952",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Dating nayon ng Tayabas na sunod-sunod na pinangalanang Buenavista, Oroquieta at Cotta bago tinawag na bayang Lucena, 1 Hunyo 1882, na siyang pangalan ng bayang sinilangan sa Espanya ni P. Mariano Granja, unang paroko. Faustino Enriquez, unang punong-bayan."
+            }
+        ],
+        "images": [
+            "Lucena historical marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q104125",
+                "label": "Lucena",
+                "wiki": "https://en.wikipedia.org/wiki/Lucena"
+            }
+        ],
+        "slug": "lucena",
+        "photo": null
+    },
+    "Q137258845": {
+        "qid": "Q137258845",
+        "name": "Manuel L. Quezon",
+        "titles": [
+            {
+                "text": "Manuel L. Quezon",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Lucena",
+        "district": null,
+        "place": null,
+        "street": "Perez Park, Capitol Compound, Quezon Avenue",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.92755,
+        "lng": 121.61288,
+        "x": 483.37,
+        "y": 777.5,
+        "date": "2025-11-26",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Pangulo ng Pamahalaang Komonwelt at Ama ng Wikang Pambansa. Isinilang sa Baler, Distrito ng El Principe (ngayoy lalawigan ng Aurora), 19 Agosto 1878. Nag-aral sa Colegio de San Juan de Letran sa Maynila bilang iskolar, 1889 - 1893. Lumaban sa Himagsikan sa Kastila, 1898; at Digmaang Pilipino - Amerikano, 1899. Nagtapos ng abogasya sa Unibersidad ng Santo Tomas, 1903. Nahalal na gobernador ng lalawigan ng Tayabas (ngayoy lalawigan ng Quezon), 1906 - 1907[;] Majority Floor Leader ng Unang Asambleya ng Pilipinas, 1907 - 1909; Resident Commissioner sa Washington D.C., 1909 - 1916. Ikinasal kay Aurora Aragon, 1918. Pangulo ng Senado, 1916 - 1935. Pangulo ng Komonwelt, 1935. Matapos sumiklab ang Ikalawang Digmaang Pandaigdig, ipinagpatuloy ang pamamahala sa Pilipinas habang nasa Washington D.C., 1942. Pumanaw sa sakit na tuberkulosis sa Saranac Lake, New York, 1 Agosto 1944. Inilipat ang mga labi sa Cementerio del Norte, Lungsod ng Maynila, 1 Agosto 1946 at sa Dambana ni Manuel Quezon, Lungsod Quezon, 1 Agosto 1979. Itinayo ang monumentong ito noong 30 Nobyembre 1954, matapos ipinangalan sa kanya ang lalawigan ng Tayabas, 1946. Pinasinayaan ni Pangulong Ramon Magsaysay ang bantayog na dinisenyo ni Arkitekto Felipe M. Mendoza, 19 Agosto 1955."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q1503",
+                "label": "Manuel L. Quezon",
+                "wiki": "https://en.wikipedia.org/wiki/Manuel_L._Quezon"
+            }
+        ],
+        "slug": "manuel-l-quezon",
+        "photo": null
+    },
+    "Q55327054": {
+        "qid": "Q55327054",
+        "name": "Manuel S. Enverga",
+        "titles": [
+            {
+                "text": "Manuel S. Enverga",
+                "lang": "tl",
+                "subtitle": "(1909-1981)"
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Lucena",
+        "district": null,
+        "place": "Manuel S. Enverga University Foundation",
+        "street": "Enverga Boulevard, University Site, Brgy. Ibabang Dupay",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.94949,
+        "lng": 121.62034,
+        "x": 484.14,
+        "y": 775.18,
+        "date": "2009",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Makabayan at lingkod-bayan. Isinilang sa Mauban, Quezon, 1 Enero 1909. Nagtapos ng Abogasya sa Philippine Law School, 1938. Master of Laws sa Universidad ng Sto. Tomas, 1948. Ginawaran ng Doctor of Laws ng Universidad Central de Madrid, 1950. Nagtatag ng Luzonian Colleges, ngayo’y Manuel S. Enverga University Foundation, 11 Pebrero 1947. Nahalal na kinatawan ng unang distrito ng Quezon, 1953 - 1969. Nagpanukala ng pagtatatag ng Philippine Coconut administration, 1954. Naging tagapangulo ng House Committee on Education, 1958 - 1961, House Committee on Foreign Affairs, 1961 - 1969. Napiling Outstanding Congressman ng mga pahayagan sa Pilipinas bilang pangunahing tagapagmungkahi ng panukalang-batas para sa pagbubukas ng kalakalan sa pagitan ng Pilipinas at ng mga bansang komunista, 1966. Yumao, 14 Hunyo 1981."
+            }
+        ],
+        "images": [
+            "Manuel S. Enverga NHI historical marker (Lucena).jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q55328992",
+                "label": "Manuel Enverga",
+                "wiki": "https://en.wikipedia.org/wiki/Manuel_S._Enverga"
+            }
+        ],
+        "slug": "manuel-s-enverga-lucena",
+        "photo": null
+    },
+    "Q24702362": {
+        "qid": "Q24702362",
+        "name": "Quezon Provincial Capitol",
+        "titles": [
+            {
+                "text": "Quezon Provincial Capitol",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Lucena",
+        "district": null,
+        "place": "Quezon Provincial Capitol",
+        "street": "Manuel Quezon Avenue",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.9285,
+        "lng": 121.613167,
+        "x": 483.4,
+        "y": 777.4,
+        "date": "1987-08-17",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Dating Tayabas capitol na ipinatayo sa loteng ipinagkaloob ni abogado Filemon E. Perez noong 1908. Ginawang kongkreto batay sa balangkas at detalye ng kasangguning arkitekto ayon sa itinakda ng Public Act 1637, April 30, 1907. Binago at pinalaki noong 1930 sa panunungkulan ni Governador Leon G. Guinto at tinapos noong 1935 sa panunungkulan ni Governador Maximo Rodriguez. Nasira noong ikalawang digmaang pandaigdig at ipinaayos sa pamamagitan ng U.S. Philippine Rehabilitation (Tydings) Act, April 30, 1946. Pinangalanang Quezon Provincial Capitol sa bisa ng Republic Act No. 14 September 7, 1946, na nagpalit sa pangalan ng lalawigang Tayabas ng Quezon."
+            }
+        ],
+        "images": [
+            "Quezon Provincial Capitol NHCP Historical Marker.jpg"
+        ],
+        "vicinity": [
+            "Quezon Provincial Capitol facade focused on the entrance.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q130248827",
+                "label": "Quezon Provincial Capitol"
+            }
+        ],
+        "slug": "quezon-provincial-capitol",
+        "photo": null
+    },
+    "Q24849479": {
+        "qid": "Q24849479",
+        "name": "Church of Mauban",
+        "titles": [
+            {
+                "text": "Church of Mauban",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Mauban",
+        "district": null,
+        "place": "Mauban Church",
+        "street": "Plaridel Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.1904,
+        "lng": 121.73088,
+        "x": 495.47,
+        "y": 749.71,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "The town, successfully located at the Pinagbayanan, Balaybalay, and Soledad, was transferred to this site in 1647. The first church and the first convent, constructed in 1647, were demolished in 1769. The second church and the second convent were completed in 1773. The convent were badly damaged in the earthquake of 1830 and rebuilt between 1836 and 1945. The old church collapsed during the earthquakes of July, 1880. The present church was built in 1891. The belfry, constructed in 1773, was seriously damaged during the earthquakes of 1880 and the portion of which remained was partially destroyed again by the earthquake of August 20, 1937."
+            }
+        ],
+        "images": [
+            "1939-PHC-Church of Mauban.png"
+        ],
+        "vicinity": [
+            "Main entrance of Mauban Church with historical marker.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q24849457",
+                "label": "Mauban Church",
+                "wiki": "https://en.wikipedia.org/wiki/Mauban_Church"
+            }
+        ],
+        "slug": "church-of-mauban",
+        "photo": null
+    },
+    "Q55299427": {
+        "qid": "Q55299427",
+        "name": "Horacio de la Costa, S.J.",
+        "titles": [
+            {
+                "text": "Horacio de la Costa, S.J.",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Mauban",
+        "district": null,
+        "place": null,
+        "street": "Plaridel Street cor. San Bonaventure Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.18986,
+        "lng": 121.73134,
+        "x": 495.52,
+        "y": 749.76,
+        "date": "1982",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Ipinanganak sa Mauban, Quezon, noong 9 Mayo 1916. Paring iskolar at mananalaysay. Natamo ang titulong Doktor sa Pilosopiya sa Harvard University, 1951. May akda: The Jesuits in the Philippines, 1581 - 1768. Readings in Philippine History, Background of Nationalism, Asia and the Philippines at ilang sanaysay. Unang Pilipinong puno ng mga Heswita sa bansa, 1964; katulong na pangkalahatan at tagapayo ng Padre Heneral ng mga Heswita sa Roma, 1971; kagawad ng Pambansang Suriang Pangkasaysayan. Namatay noong 20 Marso 1977."
+            }
+        ],
+        "images": [
+            "Horacio de la Costa, S.J. NHI historical marker.webp"
+        ],
+        "vicinity": [
+            "Horacio de la Costa, S.J. historical marker vicinity Mauban.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q5902463",
+                "label": "Horacio de la Costa",
+                "wiki": "https://en.wikipedia.org/wiki/Horacio_de_la_Costa"
+            }
+        ],
+        "slug": "horacio-de-la-costa-sj",
+        "photo": null
+    },
+    "Q24702677": {
+        "qid": "Q24702677",
+        "name": "Manuel S. Enverga",
+        "titles": [
+            {
+                "text": "Manuel S. Enverga",
+                "lang": "tl",
+                "subtitle": "(1909-1981)"
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Mauban",
+        "district": null,
+        "place": null,
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.188083,
+        "lng": 121.732639,
+        "x": 495.66,
+        "y": 749.95,
+        "date": "2009",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Makabayan at lingkod-bayan. Isinilang sa Mauban, Quezon, 1 Enero 1909. Nagtapos ng Abogasya sa Philippine Law School, 1938. Master of Laws sa Universidad ng Sto. Tomas, 1948. Ginawaran ng Doctor of Laws ng Universidad Central de Madrid, 1950. Nagtatag ng Luzonian Colleges, ngayo’y Manuel S. Enverga University Foundation, 11 Pebrero 1947. Nahalal na kinatawan ng unang distrito ng Quezon, 1953 - 1969. Nagpanukala ng pagtatatag ng Philippine Coconut administration, 1954. Naging tagapangulo ng House Committee on Education, 1958 - 1961, House Committee on Foreign Affairs, 1961 - 1969. Napiling Outstanding Congressman ng mga pahayagan sa Pilipinas bilang pangunahing tagapagmungkahi ng panukalang-batas para sa pagbubukas ng kalakalan sa pagitan ng Pilipinas at ng mga bansang komunista, 1966. Yumao, 14 Hunyo 1981."
+            }
+        ],
+        "images": [
+            "Manuel S. Enverga historical marker (cropped).jpg"
+        ],
+        "vicinity": [
+            "Enverga Statue.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q55328992",
+                "label": "Manuel Enverga",
+                "wiki": "https://en.wikipedia.org/wiki/Manuel_S._Enverga"
+            }
+        ],
+        "slug": "manuel-s-enverga",
+        "photo": null
+    },
+    "Q24702672": {
+        "qid": "Q24702672",
+        "name": "Rizal Hill Park",
+        "titles": [
+            {
+                "text": "Rizal Hill Park",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Mauban",
+        "district": null,
+        "place": "Rizal Hill",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.189167,
+        "lng": 121.730972,
+        "x": 495.48,
+        "y": 749.84,
+        "date": "2011",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Nakilala sa tawag na Calvario, dating bahagi ng bulubundukin ng Sierra Madre na nang malaon ay nahiwalay sa pagtatabas ng lupa upang gawing kalsada. Pinakamataas na bahagi ng kabayanan na ginamit bilang bantayan at sa mga gawaing panrelihiyon noong panahon ng Espanyol. Naging punong himpilan ng mga sundalong Amerikano at bantayan ng Philippine Constabulary noong panahon ng Amerikano, at ng civilian emergency administration noong panahon ng Hapon. Itinayo ang bantayog para kay Jose Rizal, Disyembre 1925."
+            }
+        ],
+        "images": [
+            "2011-NHC-Rizal Hill Park.png"
+        ],
+        "vicinity": [
+            "Rizal 1925 Monument of Mauban.JPG"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q129677034",
+                "label": "Rizal Hill"
+            }
+        ],
+        "slug": "rizal-hill-park",
+        "photo": null
+    },
+    "Q55298469": {
+        "qid": "Q55298469",
+        "name": "The Town of Mauban",
+        "titles": [
+            {
+                "text": "Ang Bayan ng Mauban",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Mauban",
+        "district": null,
+        "place": "Mauban Municipal Hall",
+        "street": "San Bonaventure Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.18997,
+        "lng": 121.73155,
+        "x": 495.54,
+        "y": 749.75,
+        "date": "1984",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinatag ng mga Pransiskano noong 1583 sa Pinagbayanan (ngayo’y Luya-Luya). Inilipat sa Balay-Balay upang makaiwas sa mga piratang Moro. Muling inilipat noong 1678 sa Sulida, ang kasalukuyang pook. Pinangalanang Mauban susog kay Gat Uban, ang tagapagtanggol ng bayan sa mga Moro. Itinatag ang sangay ng Katipunan sa nayon ng San Miguel, 1896; ang deposito ng tubig, 1810; ang pantalan, 1930; at ang seawall, 1935. Nilusob ng Hukbong Hapon, Disyembre 24, 1941, at napalaya ng Hukbong Amerikano, 1945."
+            }
+        ],
+        "images": [
+            "1984-NHI-Ang Bayan ng Mauban.png"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q103952",
+                "label": "Mauban",
+                "wiki": "https://en.wikipedia.org/wiki/Mauban"
+            }
+        ],
+        "slug": "the-town-of-mauban",
+        "photo": null
+    },
+    "Q52145135": {
+        "qid": "Q52145135",
+        "name": "Church of Pagbilao",
+        "titles": [
+            {
+                "text": "Simbahan ng Pagbilao",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Pagbilao",
+        "district": null,
+        "place": "Pagbilao Church",
+        "street": "Pan-Philippine Highway cor. General Lucban Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.97203,
+        "lng": 121.68667,
+        "x": 490.94,
+        "y": 772.8,
+        "date": "1986-07-04",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinatag ang parokya ng mga Pransiskano sa simbahan noong 1685. Itinayo ang kapilyang yari sa kawayan at kogon, 1688, at naging ministro si Padre Cristobal Mortanchez. Inilipat ang simbahan sa kasalukuyang tayo ng bayan sa pamamatnubay ng Patrona Sta. Catalina de Alexandria, 1730, at naging kura paroko si Padre Francisco Xavier de Toledo. Itinayo ang simbahang bato sa pamamahala ni Padre Victorino Peralija, 1846; at natapos, kasama ang kumbento at tore, 1877, sa pamamahala ni Padre Eugenio Gomez. Nawasak noong Liberasyon, 1945, at muling ipinaayos sa pangangasiwa ni Padre Vicente Urlanda noong 1954."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q52145137",
+                "label": "Pagbilao Church"
+            }
+        ],
+        "slug": "church-of-pagbilao",
+        "photo": null
+    },
+    "Q24702093": {
+        "qid": "Q24702093",
+        "name": "Church of Sariaya",
+        "titles": [
+            {
+                "text": "Church of Sariaya",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Sariaya",
+        "district": null,
+        "place": "Sariaya Church",
+        "street": "General Luna Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.963472,
+        "lng": 121.523972,
+        "x": 474.25,
+        "y": 773.7,
+        "date": "1938",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "The first church dates from 1599. The second church, built in 1605, was replaced by a third in 1641. In 1703 the town was transferred to Lumangbayan, but the earthquakes and floods of 1743 destroyed the church and the town and caused the people to transfer to the present site. The present church was built in 1748."
+            }
+        ],
+        "images": [
+            "Church of Sariaya HRMC historical marker.jpg"
+        ],
+        "vicinity": [
+            "Sariaya Church main door and historical marker.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q17020774",
+                "label": "Sariaya Church",
+                "wiki": "https://en.wikipedia.org/wiki/Saint_Francis_of_Assisi_Parish_Church_(Sariaya)"
+            }
+        ],
+        "slug": "church-of-sariaya",
+        "photo": null
+    },
+    "Q24705272": {
+        "qid": "Q24705272",
+        "name": "Gala-Rodriguez House",
+        "titles": [
+            {
+                "text": "Gala-Rodriguez House",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Sariaya",
+        "district": null,
+        "place": "Gala-Rodriguez House",
+        "street": "Rizal Street cor. Gomez Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.961944,
+        "lng": 121.525,
+        "x": 474.36,
+        "y": 773.86,
+        "date": "2008",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Declared a Heritage House by the National Historical Institute 14 May 2008"
+            }
+        ],
+        "images": [
+            "Historical Marker Gala-Rodriguez House.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q17068046",
+                "label": "Gala-Rodriguez House",
+                "wiki": "https://en.wikipedia.org/wiki/Gala%E2%80%93Rodriguez_Ancestral_House"
+            }
+        ],
+        "slug": "gala-rodriguez-house",
+        "photo": null
+    },
+    "Q136498899": {
+        "qid": "Q136498899",
+        "name": "Jose Rizal",
+        "titles": [
+            {
+                "text": "Jose Rizal",
+                "lang": "tl",
+                "subtitle": "(1861-1896)"
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Sariaya",
+        "district": null,
+        "place": null,
+        "street": "Sariaya Town Plaza, General Luna Street cor. Mabini Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.96284,
+        "lng": 121.52412,
+        "x": 474.27,
+        "y": 773.77,
+        "date": "2025-10-09",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Pambansang bayani ng Pilipinas. Doktor, agrimensor, dalubwika, manunulat, makata, eskultor at pintor. Isinilang sa Calamba, Laguna, 19 Hunyo 1861. May-akda ng Noli Me Tangere (1887) at El Filibusterismo (1891), mga nobelang higit pang nagpaalab sa mga Pilipino na maghimagsik laban sa Espanya. Dinakip at ipinatapon sa Dapitan, Hilagang Mindanao, 6 Hulyo 1892. Nagboluntaryo bilang manggagamot ng puwersang Espanyol sa Cuba, 1896, ngunit muling dinakip habang patungong Espanya sa bintang na rebelyon. Binaril sa Bagumbayan (ngayo’y Liwasang Rizal), Maynila, 30 Disyembre 1896. Patuloy na inspirasyon para sa kalayaan at pagkabansang Pilipino sa Pilipinas.\n\nPinasinayaan ang neoklasikong monumento na likha ni Eusebio Cortez sa liwasang dinisenyo ni Juan Arellano, 30 Disyembre 1924."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q1500",
+                "label": "José Rizal",
+                "wiki": "https://en.wikipedia.org/wiki/Jos%C3%A9_Rizal"
+            }
+        ],
+        "slug": "jose-rizal",
+        "photo": null
+    },
+    "Q24715649": {
+        "qid": "Q24715649",
+        "name": "Natalio Enriquez House",
+        "titles": [
+            {
+                "text": "Natalio Enriquez House",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Sariaya",
+        "district": null,
+        "place": "Natalio Enriquez House",
+        "street": "General Luna Street cor. Rizal Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.963314,
+        "lng": 121.524536,
+        "x": 474.31,
+        "y": 773.72,
+        "date": "2008",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Declared a heritage house by the National Historical Institute 14 May 2008"
+            }
+        ],
+        "images": [
+            "Natalio Enriquez House NHI historical marker.jpg"
+        ],
+        "vicinity": [
+            "Natalio Enriquez House porch and historical marker.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q124476392",
+                "label": "Natalio Enriquez House"
+            }
+        ],
+        "slug": "natalio-enriquez-house",
+        "photo": null
+    },
+    "Q55313864": {
+        "qid": "Q55313864",
+        "name": "Rodriguez House",
+        "titles": [
+            {
+                "text": "Rodriguez House",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Sariaya",
+        "district": null,
+        "place": "Don Catalino Rodriguez Ancestral House",
+        "street": "Daliz Street cor. Quezon Avenue",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.962869,
+        "lng": 121.525081,
+        "x": 474.37,
+        "y": 773.76,
+        "date": "2008-05-14",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Declared a heritage house by the National Historical Institute 14 May 2008"
+            }
+        ],
+        "images": [
+            "2008-NHI-Rodriguez House.png"
+        ],
+        "vicinity": [
+            "Entrance to Catalino Rodriguez House.JPG"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q17068031",
+                "label": "Don Catalino Rodriguez Ancestral House",
+                "wiki": "https://en.wikipedia.org/wiki/Don_Catalino_Rodriguez_Ancestral_House"
+            }
+        ],
+        "slug": "rodriguez-house",
+        "photo": null
+    },
+    "Q65088157": {
+        "qid": "Q65088157",
+        "name": "Apolinario dela Cruz",
+        "titles": [
+            {
+                "text": "Apolinario dela Cruz",
+                "lang": "tl",
+                "subtitle": "(1815-1841)"
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Tayabas",
+        "district": null,
+        "place": null,
+        "street": "Pan-Philippine Highway cor. Old Manila South Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.96316,
+        "lng": 121.56569,
+        "x": 478.53,
+        "y": 773.73,
+        "date": "2010",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Lalong kilala sa pangalang “Hermano Pule”. Isinilang, 22 Hulyo 1815, sa Sitio Pandak, Lucban, Quezon, kung saan natamo niya ang pangunahing pag-aaral ng pananampalataya. Natanggap na hermano sa San Juan de Dios. Kabilang sa nagtatag ng Cofradia de San Jose, na naging tagapagtanggol ng kalayaan sa pananampalataya at ng karapatang panlipunan. Yumao, 4 Nobyembre 1841."
+            }
+        ],
+        "images": [
+            "Apolinario dela Cruz historical marker (Tayabas).webp"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q68775",
+                "label": "Hermano Pule",
+                "wiki": "https://en.wikipedia.org/wiki/Hermano_Pule"
+            }
+        ],
+        "slug": "apolinario-dela-cruz",
+        "photo": null
+    },
+    "Q136538324": {
+        "qid": "Q136538324",
+        "name": "Basilica of Tayabas",
+        "titles": [
+            {
+                "text": "Basilika ng Tayabas",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Tayabas",
+        "district": null,
+        "place": "Tayabas Basilica",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.025828,
+        "lng": 121.591047,
+        "x": 481.13,
+        "y": 767.11,
+        "date": "2025-10-12",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinatag ng mga Misyong Pransiskano, 1585. Ipinasaayos ang Unang Istruktura sa ilalim ni San Pedro Bautista, 1590. Ipinatayo ang simbahang yari sa bato at tisa na inialay sa patronato ni San Miguel Arkanghel, 1600; at ang kumbento na may troneras bilang tugon sa mga pangangayaw, 1649. Pansamantalang pinaglagakan ng limbagan ng mga Pransiskano, 1703. Muling itinayo matapos mapinsala ng lindol, 1743; Pinalaki at dumaan sa maraming pagsasaayos mula ika-17 hanggang ika-18 dantaon. Isa sa limang gusaling naging kuta ng mga Kastila noong Himagsikang Pilipino. Itinaas dito ang bandila ng Pilipinas matapos sumuko sina Gobernador Joaquin Pacheco, 20 opisyal at 175 sundalo sa puwersa nina Heneral Miguel Malvar, Eleuterio Marasigan at Vicente Lukban na nanguna sa pagkubkob sa Tayabas na tumagal nang 50 Araw, 13 Agosto 1898. Nasira ang kumbentong naging himipilan ng mga Hapon habang nakaligtas naman ang simbahan sa pinsala noong Ikalawang Digmaang Pandaigdig. Unang pinagkalooban ng panandang pangkasaysayan ng Pambansang Suriang Pangkasaysayan, 1978 at isinaayos, 1984. Hinirang bilang basilica menor ni Papa Juan Pablo II, 1988. Idineklarang Pambansang Yamang Pangkalinangan mg Pambansang Museo Ng Pilipinas, 2001."
+            }
+        ],
+        "images": [
+            "2025-NHC-Basilika ng Tayabas.png"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q810081",
+                "label": "Tayabas Basilica",
+                "wiki": "https://en.wikipedia.org/wiki/Tayabas_Basilica"
+            }
+        ],
+        "slug": "basilica-of-tayabas",
+        "photo": null
+    },
+    "Q24702493": {
+        "qid": "Q24702493",
+        "name": "Casa de Comunidad de Tayabas",
+        "titles": [
+            {
+                "text": "Casa de Comunidad de Tayabas",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Tayabas",
+        "district": null,
+        "place": "Casa Comunidad of Tayabas",
+        "street": "Gen. Antonio Luna Street cor. J.P. Rizal Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.025778,
+        "lng": 121.591833,
+        "x": 481.21,
+        "y": 767.11,
+        "date": "1988-09-20",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Kilalang Casa Tribunal na ipinatayong yari sa mahihinang kagamitan ni Gobernadorsilyo Francisco Lopez, 1776; nagsilbing bulwagang pambayan at bahay tuluyan ng mga manlalakbay. Muling ipinatayong yari sa bato ni Gobernadorsilyo Diego Enriquez, 1831; pinasinayaan at pinanganlang Casa de Comunidad, 1835; natapos at pinalamutian ng mga magagandang dekorasyon at mamahaling kasangkapan ni Gobernador de La O, 1855 at nasunog, 1877. Binalak na muling ipatayo bilang ayuntamiento, 1890, ngunit hindi naisakatuparan sa kakulangan ng pundo. Ginawang paaralang sentral noong panahon ng mga Amerikano at muling nasunog noong panahon ng pagpapalaya, 1945, sa mga naiwang pader sinimulan ng Pambansang Suriang Pangkasaysayan ang huling pagpapaayos ng dati’y isa sa pinakamagandang tribunal sa buong kapuluan.\n\nSa bisa ng Kautusan Bilang 260, 1 Agosto 1973, na sinusugan ng mga Kautusan ng Pangulo Bilang 375, 14 Enero 1974, at 1505, 11 Hunyo 1978, ang gusaling ito ay ipinahahayag na Pambansang Palatandaang Pangkasaysayan."
+            }
+        ],
+        "images": [
+            "1988-NHI-Casa De Comunidad De Tayabas.png"
+        ],
+        "vicinity": [
+            "Entrance of Casa Comunidad de Tayabas with an Angel Exhibit decorative arch.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q41382576",
+                "label": "Casa Comunidad of Tayabas"
+            }
+        ],
+        "slug": "casa-de-comunidad-de-tayabas",
+        "photo": null
+    },
+    "Q24711215": {
+        "qid": "Q24711215",
+        "name": "Malagonlong Bridge",
+        "titles": [
+            {
+                "text": "Tulay Malagonlong",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Tayabas",
+        "district": null,
+        "place": "Malagonlong Bridge",
+        "street": "Tayabas-Pagbilao Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.013122,
+        "lng": 121.616814,
+        "x": 483.78,
+        "y": 768.45,
+        "date": "2004-11-26",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Ginawa noong 1840 sa ilalim ng pangagasiwa ng kura paroko ng Tayabas, si P. Antonio Mateos, at natapos noong 1850. Isa sa mga nalalabing tulay na bato sa bansa na ipinagawa sa panahon ng pananakop ng mga Espanyol."
+            }
+        ],
+        "images": [
+            "2004-NHI-Tulay Malagonlong.png"
+        ],
+        "vicinity": [
+            "Malagonlong Bridge marker (Tayabas-Pagbilao Road, Tayabas, Quezon; 10-08-2022).jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q18127722",
+                "label": "Malagonlong Bridge",
+                "wiki": "https://en.wikipedia.org/wiki/Malagonlong_Bridge"
+            }
+        ],
+        "slug": "malagonlong-bridge",
+        "photo": null
+    },
+    "Q24702458": {
+        "qid": "Q24702458",
+        "name": "Tayabas",
+        "titles": [
+            {
+                "text": "Tayabas",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Tayabas",
+        "district": null,
+        "place": null,
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.025167,
+        "lng": 121.592556,
+        "x": 481.29,
+        "y": 767.18,
+        "date": "1978-01-15",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinatag ng mga paring Pransiskano noong 1578, naging kabisera ng lalawigan noong 1605 na dati ay nasa Kalilayan (ngayo’y Unisan). Inilipat sa Lucena, ika-10 ng Marso, 1901. Noong ika-23 ng Oktubre, 1841, sa pamumuno ni Apolinario de la Cruz, isang labanan ang namagitan sa kanyang mga tauhan at sa pangkat ng mga Kastila sa baryo Isabang. Ang mga manghihimagsik ay nagwagi sa labanang iyon at napatay ang gobernador ng Kastila. Isa pang labanan ang naganap noong ika-1 ng Nobyembre sa Alitao kung saan nadakip si Hermano Puli at binitay sa karatig na bulwagang bayan ng Tayabas noong ika-4 ng Nobyembre. Siya ay ipinagbunyi bilang unang bayani ng lalawigan ng Tayabas at hari ng mga Tagalog."
+            }
+        ],
+        "images": [
+            "1978-NHI-Tayabas.png"
+        ],
+        "vicinity": [
+            "Tayabasjf0310 09.JPG"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q104113",
+                "label": "Tayabas",
+                "wiki": "https://en.wikipedia.org/wiki/Tayabas"
+            }
+        ],
+        "slug": "tayabas",
+        "photo": null
+    },
+    "Q76855927": {
+        "qid": "Q76855927",
+        "name": "The Battle of Alitao",
+        "titles": [
+            {
+                "text": "Ang Labanan sa Alitao",
+                "lang": "tl",
+                "subtitle": "Tayabas, Quezon"
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Tayabas",
+        "district": null,
+        "place": null,
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.04472,
+        "lng": 121.53882,
+        "x": 475.78,
+        "y": 765.11,
+        "date": "2001-10-26",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa pook na ito unang naganap noong Nobyembre 1, 1841 ang madugong labanan sa pagitan ng pangkat ng mga Kastila sa pamumuno ni Tenyente Koronel Joaquin Huet at pangkat ni Apolinario de la Cruz (Hermano Pule)[,] ang tagapagtatag ng Samahang Confradia de San Jose. Buong giting na nakipaglabanan si Hermano Pule at kanyang mga kapanalig nguni’t ang kanilang katapangan ay hindi naging sapat sa malakas na sandata ng mga Kastila. Maraming kasapi ng kapatiran ang namatay sa labanang ito. Kabilang na yaong mga kababaihan at mga walang malay na kabataan, samantalang ang iba ay sugatan at nabihag.\n\nNatigmak ng dugo ang banal na lupang ito mula sa mga kasapi at alagad ng Cofradia ni Hermano Pule. Ang panandang pangkasaysayang ito ay iniaalay sa kanilang kabayanihan ng sambayanang Pilipino na sa kanila ay patuloy na dumadakila."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q68775",
+                "label": "Hermano Pule",
+                "wiki": "https://en.wikipedia.org/wiki/Hermano_Pule"
+            }
+        ],
+        "slug": "the-battle-of-alitao",
+        "photo": null
+    },
+    "Q52144815": {
+        "qid": "Q52144815",
+        "name": "Claro Recto y Mayo",
+        "titles": [
+            {
+                "text": "Claro Recto y Mayo",
+                "lang": "tl",
+                "subtitle": "(1890-1960)"
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Tiaong",
+        "district": null,
+        "place": null,
+        "street": "Pan-Philippine Highway cor. Recto Mayo Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.95872,
+        "lng": 121.32449,
+        "x": 453.79,
+        "y": 774.2,
+        "date": "1984-02-08",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Makabayan, estadista, parlamentaryan, hukom, mambabatas, awtor at orador. Isinilang sa Tiaong, Quezon, noong Pebrero 8, 1890. Nagtapos ng A.B. sa Ateneo de Manila, 1909; LL.B. at LL.M., Pamantasan ng Santo Tomas, 1913 at 1914; LL.D. Honoris Causa, Pamantasan ng Maynila, 1936, at Pamantasan ng Arellano, 1940, Kinatawan ng Batangas, at Lider ng Minorya ng Mababang Kapulungan. Senador, at pansamantalang Pangulo at Lider Mayorya ng Senado ng Pilipinas. Pangulo, Konstitusyonal Kumbensyon at Ama ng Saligang Batas ng Pilipinas, 1934 - 1935.\n\nKasapi sa Bar ng Kataas-taasang Hukuman ng Estados Unidos at Katulong na Mahistrado ng Kataas-taasang Hukuman ng Pilipinas, may akda ng tulang Bajo los Cocoteros, dulang Solo Entre las Sombras, at maraming aklat pambatas at pangkasaysayan. Namatay sa Roma noong Oktubre 2, 1960."
+            }
+        ],
+        "images": [
+            "Claro Mayo y Recto (1890 - 1960) NHCP Historical Marker.jpg"
+        ],
+        "vicinity": [
+            "CMRectoTiaongjf0271 19.JPG"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q1095906",
+                "label": "Claro M. Recto",
+                "wiki": "https://en.wikipedia.org/wiki/Claro_M._Recto"
+            }
+        ],
+        "slug": "claro-recto-y-mayo",
+        "photo": null
+    },
+    "Q24882639": {
+        "qid": "Q24882639",
+        "name": "Don Placido Escudero Dam",
+        "titles": [
+            {
+                "text": "Don Placido Escudero Dam",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Tiaong",
+        "district": null,
+        "place": "Villa Escudero",
+        "street": "Kilometer 91, Pan-Philippine Highway",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.99422,
+        "lng": 121.34511,
+        "x": 455.91,
+        "y": 770.45,
+        "date": "1938",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Don Ciriaco Nadres, duly authorized by the Spanish government, constructed here in 1872 a dam of adobe stone and lime mortar for irrigating his land on this side of the brook. Don Hermenegildo, his son, sold the property in 1890 to Don Placido Escudero and his wife, Doña Claudia Marasigan, who in 1904 reconstructed this dam with hard stone and cement mortar. Their only son Don Arsenio and Doña Rosario Adap, his wife, rebuilt this dam in 1937 for irrigation, and for the hydro-electric plant, supplying power and light to the “Cooperative Coconut Products, Inc.”, and to “Villa Escudero”."
+            }
+        ],
+        "images": [
+            "1938-PHC-Don Placido Escudero Dam.png"
+        ],
+        "vicinity": [
+            "Arsenio Escudero Hydroelectric Power Plant - NHCP.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q24882637",
+                "label": "Don Placido Escudero Dam",
+                "wiki": "https://en.wikipedia.org/wiki/Don_Placido_Escudero_Dam"
+            }
+        ],
+        "slug": "don-placido-escudero-dam",
+        "photo": null
+    },
+    "Q44949419": {
+        "qid": "Q44949419",
+        "name": "Villa Escudero",
+        "titles": [
+            {
+                "text": "Villa Escudero",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "quezon",
+        "province_name": "Quezon",
+        "region": "CALABARZON",
+        "town": "Tiaong",
+        "district": null,
+        "place": "Villa Escudero",
+        "street": "Kilometer 91, Pan-Philippine Highway",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.995215,
+        "lng": 121.342215,
+        "x": 455.61,
+        "y": 770.35,
+        "date": "1984-06-03",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Occupying a vast tract of land that is part of San Pablo City in Laguna and the towns of Tiaong and Dolores in Quezon, Villa Escudero was purchased in 1880 by Placido Escudero, a Spaniard, and his wife Claudia Marasigan. It served as a sanctuary to the revolutionist against the Spaniards and the Americans, 1897 - 1901. Arsenio Escudero and his wife Rosario Adap provided refuge to Filipino and American soldiers who retreated from the south and proceeded to Bataan in 1941. For organizing a group of guerillas who fought against the Japanese in 1942, both Placido and Arsenio Escudero were arrested and tortured by the enemy. A historical villa of freedom during the Spanish, American and Japanese occupation."
+            },
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sumasakop sa malawak na lupaing bahagi ng lungsod ng San Pablo sa Laguna at mga bayan ng Tiaong at Dolores sa Quezon. Nabili noong 1880 ni Placido Escudero, isang Kastilang asawa ni Claudia Marasigan. Dito niya kinupkop ang mga manghihimagsik laban sa mga Kastila at Amerikano noong 1897 - 1901. Dito rin pinatuloy ni Arsenio, kanyang anak at asawa ni Rosario Adap, ang maraming kawal Pilipino at Amerikano nang umurong buhat timog noong 1941 at tumungo sa Bataan; gayundin ang marami sa kanila nang tumalilis sa Bataan. Dito pa rin binuo ni Arsenio ang isang pulutong ng mga gerilya laban sa Hapon noong 1942. Sa pagkupkop ng mag-ama sa mga sundalo sila’y dinakip at pinahirapan ng kani-kanilang kaaway. Isang makasaysayang villa ng kalayaan noong panahon ng Kastila, Amerikano at Hapon."
+            }
+        ],
+        "images": [
+            "1984-NHI-Villa Escudero-Tagalog.png",
+            "1984-NHI-Villa Escudero-English.png"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q4271406",
+                "label": "Villa Escudero",
+                "wiki": "https://en.wikipedia.org/wiki/Villa_Escudero"
+            }
+        ],
+        "slug": "villa-escudero",
+        "photo": null
+    }
+}

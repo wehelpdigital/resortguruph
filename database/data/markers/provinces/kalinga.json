@@ -1,0 +1,45 @@
+{
+    "Q63966443": {
+        "qid": "Q63966443",
+        "name": "General Emilio Aguinaldo",
+        "titles": [
+            {
+                "text": "Heneral Emilio Aguinaldo",
+                "lang": "tl",
+                "subtitle": "(Lubuagan, Kalinga)"
+            }
+        ],
+        "province": "kalinga",
+        "province_name": "Kalinga",
+        "region": "Cordillera Administrative Region",
+        "town": "Lubuagan",
+        "district": null,
+        "place": "Lubuagan Town Hall",
+        "street": "Mount Province-Tabuk-Enrile-Cagayan Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 17.351245,
+        "lng": 121.174896,
+        "x": 438.45,
+        "y": 412.79,
+        "date": "2000",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa bayang ito itinatag ni Heneral Emilio Aguinaldo ang kanyang punong himpilan mula Marso 6 hanggang Mayo 17, 1900 at sa gayon ay pinanatiling nag-aalab ang apoy at diwa ng Kalayaan ng Pilipinas na kanyang ipinahayag sa Kawit, Cavite noong Hunyo 12, 1898. Dito rin ipinagdiwang ni Heneral Aguinaldo ang kanyang ika-31 kaarawan. Ipinalabas ang mga utos na pagmamatyag sa hukbong Amerikano at nakipag-ugnayan sa kanyang mga komandante.\n\nAng panandang pangkasaysayang ito ay iniaalay ng sambayanang Pilipino na kumikilala ng utang na loob dahil sa kabayanihan at katapatan sa bayan ng mga mamamayan ng Lubuagan."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q188939",
+                "label": "Emilio Aguinaldo",
+                "wiki": "https://en.wikipedia.org/wiki/Emilio_Aguinaldo"
+            }
+        ],
+        "slug": "general-emilio-aguinaldo",
+        "photo": null
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "Q106197222": {
+        "qid": "Q106197222",
+        "name": "Gibusong quincentennial",
+        "titles": [
+            {
+                "text": "Gibusong",
+                "lang": "tl",
+                "subtitle": "Ruta ng Ekspedisyong Magallanes-Elcano sa Pilipinas"
+            }
+        ],
+        "province": "dinagat-islands",
+        "province_name": "Dinagat Islands",
+        "region": "Caraga",
+        "town": "Loreto",
+        "district": null,
+        "place": null,
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 10.44206,
+        "lng": 125.50009,
+        "x": 882.06,
+        "y": 1143.28,
+        "date": "2021-03-25",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Buhat sa katubigan ng Hinunangan (bahagi ngayon ng Southern Leyte), tinahak ng ekspedisyon ang patimog na ruta. Nadaanan nila ang katubigan ng Gibusong (bahagi ngayon ng Loreto, Dinagat Islands), bilang pagpapatuloy sa kanilang paghahanap sa Maluku, noo’y kilalang pinagmumulan ng mga pampalasa (bahagi ngayon ng Indonesya), 25 Marso 1521.\n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-500 anibersaryo ng unang pag-ikot sa daigdig."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q5750898",
+                "label": "Gibusong Island",
+                "wiki": "https://en.wikipedia.org/wiki/Gibusong"
+            },
+            {
+                "qid": "Q1225170",
+                "label": "Magellan-Elcano expedition",
+                "wiki": "https://en.wikipedia.org/wiki/Magellan_expedition"
+            }
+        ],
+        "slug": "gibusong-quincentennial",
+        "photo": null
+    }
+}

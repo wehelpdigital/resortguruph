@@ -1,0 +1,95 @@
+{
+    "Q28923203": {
+        "qid": "Q28923203",
+        "name": "Gen. Paulino Santos",
+        "titles": [
+            {
+                "text": "Hen. Paulino Santos",
+                "lang": "tl",
+                "subtitle": "(1890-1945)"
+            }
+        ],
+        "province": "south-cotabato",
+        "province_name": "South Cotabato",
+        "region": "SOCCSKSARGEN",
+        "town": "General Santos",
+        "district": null,
+        "place": null,
+        "street": "Plaza Heneral Santos, Pres. Sergio Osmeña Avenue",
+        "country": "Philippines",
+        "address": null,
+        "lat": 6.11178,
+        "lng": 125.17171,
+        "x": 848.38,
+        "y": 1592.2,
+        "date": "1981",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Isinilang sa Camiling, Tarlac, noong Hunyo 22, 1890 kina Remigio Santos at Rosa Torres. Nagtapos bilang balidiktoryan sa Akademya Militar ng Pilipinas noong 1914. Itinalaga bilang pangatlong tenyente ng Konstabularya ng Pilipinas.\n\nBilang komandanteng panlalawigan at gobernador, napaunlad niya ang edukasyon, agrikultura at komunikasyon sa Lanao.\n\nNaging Direktor ng mga Bilangguan; Nagtatag ng Davao Penal Colony at nagsagawa ng madaliang paglilipat ng New Bilibid Prison sa Muntinlupa.\n\nNaging unang puno ng Estado Mayor ng Hukbong Pilipino. Patnugot ng National Land Settlement Adminsitration. Sa kanyang masigasig at mabisang panunungkulan, anim na pamayanan ang itinatag sa South Cotabato.\n\nNamatay sa Kiangan, Mt. Province noong Agosto 29, 1945. Bilang parangal sa kanya, ang bayan ng Buayan (dati’y Dadiangas) at pinangalanang Heneral Santos na pagkaraan ay ginawang lungsod."
+            }
+        ],
+        "images": [
+            "1981-NHI-Hen. Paulino Santos.png"
+        ],
+        "vicinity": [
+            "Monument of Gen. Paulino Santos.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q7155126",
+                "label": "Paulino Santos",
+                "wiki": "https://en.wikipedia.org/wiki/Paulino_Santos"
+            }
+        ],
+        "slug": "gen-paulino-santos",
+        "photo": null
+    },
+    "Q28937921": {
+        "qid": "Q28937921",
+        "name": "Burial Site of the Seventeen Filipino Martyrs of Koronadal",
+        "titles": [
+            {
+                "text": "Pook na Pinaglibingan ng Labimpitong Pilipinong Martir sa Koronadal",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "south-cotabato",
+        "province_name": "South Cotabato",
+        "region": "SOCCSKSARGEN",
+        "town": "Koronadal",
+        "district": null,
+        "place": null,
+        "street": "Koronadal Central Elementary School I, Rizal Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 6.498001,
+        "lng": 124.8409,
+        "x": 814.45,
+        "y": 1552.35,
+        "date": "2013",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sinalakay ng mga sundalo ng USAFFE, 24 Nobyembre 1942, na pinamumunuan ni Lt. Alfredo Garingo, ang mga Hapong nakahimpil sa kamalig ng National Land Settlement Administration. Nasawi ang isa sa mga sundalong Hapon at bilang paghihiganti, pinaslang ng mga Hapon ang mga Pilipino. Dito sila inilibing, 1942."
+            }
+        ],
+        "images": [
+            "17 martyrs of Koronadal historical marker - PIA XII (cropped).jpg"
+        ],
+        "vicinity": [
+            "17 martyrs of Koronadal memorial - PIA XII.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q28937879",
+                "label": "Seventeen Martyrs of Koronadal"
+            }
+        ],
+        "slug": "burial-site-of-the-seventeen-filipino-martyrs-of-koronadal",
+        "photo": null
+    }
+}

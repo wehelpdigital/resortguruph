@@ -1,0 +1,93 @@
+{
+    "Q29018520": {
+        "qid": "Q29018520",
+        "name": "Church of Basey",
+        "titles": [
+            {
+                "text": "Simbahan ng Basey",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "samar",
+        "province_name": "Samar",
+        "region": "Eastern Visayas",
+        "town": "Basey",
+        "district": null,
+        "place": "Basey Church",
+        "street": "Serafin Marabut Street cor. San Roque Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 11.2811,
+        "lng": 125.07034,
+        "x": 837.98,
+        "y": 1055.66,
+        "date": "1987-09-29",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Dating parokya ng mga Heswita sa ilalim ng Obispado ng Cebu noong 1591 at ng tahanan ng Dagami noong 1656. Ipinatayong may matibay na pundasyon ng mga Heswita at inialay kay San Miguel de Archangel. Inilipat sa mga Agustino, 1768, at sa mga Pransiskano, 1795; ngunit pinamusesyonan noong 1804. Ipinaayos at ipinagawa ang tore at kumbentong bato at kubales kasama ang sementeryo at kapilya ni Padre Domingo de Madrid, 1845, sinira ng bagyo, 1880. Pinalitan ang bubungan ng yerong galbanisado ni Padre Vicente Gutierrez, 1894 - 1896. Naging punong himpilang pangmisyon, sentro ng pagtuturo ng “Doctrina Christiana”, at kuta - panahon ng Kastila; bulwagang pulungan at dulaan - nang pananakop ng Hapon; at pook likasan - noong liberasyon."
+            }
+        ],
+        "images": [
+            "St Michael the Archangel Church Basey Samar Marker.jpg"
+        ],
+        "vicinity": [
+            "Main door of Basey Church (2023-11-18).jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q29018466",
+                "label": "Basey Church"
+            }
+        ],
+        "slug": "church-of-basey",
+        "photo": null
+    },
+    "Q61718816": {
+        "qid": "Q61718816",
+        "name": "Cathedral of Calbayog",
+        "titles": [
+            {
+                "text": "Katedral ng Calbayog",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "samar",
+        "province_name": "Samar",
+        "region": "Eastern Visayas",
+        "town": "Calbayog",
+        "district": null,
+        "place": "Calbayog Cathedral",
+        "street": "Rueda Street cor. Jose D. Avelino Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 12.06674,
+        "lng": 124.59506,
+        "x": 789.24,
+        "y": 973.38,
+        "date": "2018-11-25",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinatag ng mga Heswita sa pook na pinangangalanang Jibatan at naging bisita ng parokya ng Capul, 1599. Isinalin sa pangangalaga ng mga Pransiskano, 1768. Naging parokya sa patronato de la Natividad de Nuestra Señora, 1785. Itinayo ang kasalukuyang simbahan na yari sa bato at ladrilyo sa panunungkulan ni Padre Jose Gomez de Huerce, 1840. Isinaayos sa pangunguna nina Padre Francisco Juan Moreno de Montalbanejo, 1855; at Padre Salustiano Bus, 1870. Idinagdag ang kampanaryo sa panahon ni Padre Juan Ferreras, 1871. Pinamahalaan ng mga sekular, 1900. Itinalagang katedral ng Diyosesis ng Calbayog sa patronato nina San Pedro at San Pablo, 1913."
+            }
+        ],
+        "images": [
+            "Calbayog Cathedral NHCP Marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q61718839",
+                "label": "Calbayog Cathedral",
+                "wiki": "https://en.wikipedia.org/wiki/Calbayog_Cathedral"
+            }
+        ],
+        "slug": "cathedral-of-calbayog",
+        "photo": null
+    }
+}

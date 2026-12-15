@@ -1,0 +1,600 @@
+{
+    "Q110218871": {
+        "qid": "Q110218871",
+        "name": "Palawan quincentennial",
+        "titles": [
+            {
+                "text": "Palawan",
+                "lang": "tl",
+                "subtitle": "Ruta ng Ekspedisyong Magallanes-Elcano sa Pilipinas"
+            }
+        ],
+        "province": "palawan",
+        "province_name": "Palawan",
+        "region": "MIMAROPA",
+        "town": "Aborlan",
+        "district": null,
+        "place": null,
+        "street": "Sitio Marikit, Brgy. San Juan",
+        "country": "Philippines",
+        "address": null,
+        "lat": 9.44344,
+        "lng": 118.58752,
+        "x": 173.08,
+        "y": 1247.27,
+        "date": "2021-09-22",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Mula sa Cagayan (ngayo’y Mapun, Tawi-Tawi), tumungo ang ekspedisyon sa Palawan (tinataya ngayong Aborlan, Palawan). Sa unang tangka nilang dumaong dito, itinaboy sila ng mga taga-rito. Tinanggap naman sila ng maayos sa daungan ng Dyguazam (Tegozzao sa mapa ni Antonio Pigafetta at Saocao sa tala ni Francisco Albo), tinatayang Sitio Tagusao, Barong-Barong, Brooke’s Point, Palawan. Inanyayahan sila ng mga katutubo na tumungo sa Vay Palay Cucara Caubam upang makipagkaibigan sa pinuno nito si Juan Carvalho, pinuno ng ekspedisyon. Dahil sa magagandang karanasan, inilarawan ni Pigafetta ang Palawan bilang Terra de Pmissione (Lupang Pangako).\n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-500 anibersaryo ng unang pag-ikot sa daigdig."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q1225170",
+                "label": "Magellan-Elcano expedition",
+                "wiki": "https://en.wikipedia.org/wiki/Magellan_expedition"
+            },
+            {
+                "qid": "Q1061269",
+                "label": "Palawan",
+                "wiki": "https://en.wikipedia.org/wiki/Palawan_(island)"
+            }
+        ],
+        "slug": "palawan-quincentennial",
+        "photo": null
+    },
+    "Q63225357": {
+        "qid": "Q63225357",
+        "name": "Church of St. John the Baptist",
+        "titles": [
+            {
+                "text": "Church of St. John the Baptist",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "palawan",
+        "province_name": "Palawan",
+        "region": "MIMAROPA",
+        "town": "Agutaya",
+        "district": null,
+        "place": "Agutaya Church",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 11.15056,
+        "lng": 120.93886,
+        "x": 414.24,
+        "y": 1069.31,
+        "date": "1999",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Completed in 1748, the church fortress of St. John the Baptist of Agutaya was built by the Augustinian Recollects as defense against Muslim invasions named as Baluarte de San Juan Bautista. It was constructed with the help of the Agutayanons and their encomendero Don Antonio de Rojas, who delineated and laid out the building. The fortress was equipped with cannons, arquebuses, slingers and mortar weapons. During the Second World War, the church fortress became an evacuation and refugee center for the people of Agutaya."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q63225354",
+                "label": "Agutaya Church"
+            }
+        ],
+        "slug": "church-of-st-john-the-baptist",
+        "photo": null
+    },
+    "Q110217330": {
+        "qid": "Q110217330",
+        "name": "Balabac quincentennial",
+        "titles": [
+            {
+                "text": "Balabac",
+                "lang": "tl",
+                "subtitle": "Ruta ng Ekspedisyong Magallanes-Elcano sa Pilipinas"
+            }
+        ],
+        "province": "palawan",
+        "province_name": "Palawan",
+        "region": "MIMAROPA",
+        "town": "Balabac",
+        "district": null,
+        "place": null,
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 7.992,
+        "lng": 117.07416,
+        "x": 17.86,
+        "y": 1397.88,
+        "date": "2021-10-11",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Mula sa daungan ng Dyguasam (Tegozzao sa mapa ni Antonio Pigafetta at Saocao sa tala ni Francisco Albo), tinatayang Sitio Tagusao, Barong-Barong, Brooke’s Point, Palawan, binaybay ng ekspedisyon ang katimugang Palawan at narating ang katubigan ng Balabac (bahagi ngayon ng Palawan). Nagsilbing gabay ng ekspedisyon ang pulong ito patungong Brunei, 21 Hunyo 1521.\n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-500 anibersaryo ng unang pag-ikot sa daigdig."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q1225170",
+                "label": "Magellan-Elcano expedition",
+                "wiki": "https://en.wikipedia.org/wiki/Magellan_expedition"
+            },
+            {
+                "qid": "Q431583",
+                "label": "Balabac Island",
+                "wiki": "https://en.wikipedia.org/wiki/Balabac_Island"
+            }
+        ],
+        "slug": "balabac-quincentennial",
+        "photo": null
+    },
+    "Q110070179": {
+        "qid": "Q110070179",
+        "name": "Palawan Cape quincentennial",
+        "titles": [
+            {
+                "text": "Dulo ng Palawan",
+                "lang": "tl",
+                "subtitle": "Ruta ng Ekspedisyong Magallanes-Elcano sa Pilipinas"
+            }
+        ],
+        "province": "palawan",
+        "province_name": "Palawan",
+        "region": "MIMAROPA",
+        "town": "Bataraza",
+        "district": null,
+        "place": null,
+        "street": "Buliluyan Elementary School",
+        "country": "Philippines",
+        "address": null,
+        "lat": 8.33294,
+        "lng": 117.20204,
+        "x": 30.98,
+        "y": 1362.55,
+        "date": "2021-11-09",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Matapos ang ilang buwang paglalagi sa Brunei. Hulyo hanggang Setyembre 1521. Bumalik pahilaga ang Ekspedisyon at narating and dulong timog ng Palawan (ngayo’y Buliluyan, Bataraza, Palawan). Si Tuan Mahamud, Pinuno ng Palawan, ay binihag ng Ekspedisyon upang ipatubos kapalit ng pagkain. 30 Setyembre 1521, pinakawalaan ang pinuno at ang mga kasama nito at nagkasundong magtuturingang magkaibigan. 1 Oktubre 1521, nag-abot ang pinuno ng sapat na pangangailangan sa Ekspedisyon. 7 Oktubre 1521, bilang pasasalamat, pinagkalooban ng Ekspedisyon ang pinuno ng iba’t-ibang kasangkapang galing Europa at ibinalik ang mga armas nito. Tinahak ng Ekspedisyon ang kahabaan ng Kapuluang Sulu upang makalikom ng impormasyon hinggil sa Maluku, noo’y kilalang pinagmumulan ng mga pampalasa (bahagi ngayon ng Indonesya), 7 Oktubre 1521.\n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-500 anibersaryo ng unang pag-ikot sa daigdig."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q1225170",
+                "label": "Magellan-Elcano expedition",
+                "wiki": "https://en.wikipedia.org/wiki/Magellan_expedition"
+            },
+            {
+                "qid": "Q1061269",
+                "label": "Palawan",
+                "wiki": "https://en.wikipedia.org/wiki/Palawan_(island)"
+            }
+        ],
+        "slug": "palawan-cape-quincentennial",
+        "photo": null
+    },
+    "Q124813855": {
+        "qid": "Q124813855",
+        "name": "Tagusao (Dyguazam/Tegozzao) quincentennial",
+        "titles": [
+            {
+                "text": "Tagusao (Dyguazam/Tegozzao)",
+                "lang": "tl",
+                "subtitle": "Ruta ng Ekspedisyong Magallanes-Elcano sa Pilipinas"
+            }
+        ],
+        "province": "palawan",
+        "province_name": "Palawan",
+        "region": "MIMAROPA",
+        "town": "Brooke's Point",
+        "district": null,
+        "place": null,
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 8.81988,
+        "lng": 117.87881,
+        "x": 100.39,
+        "y": 1312.05,
+        "date": "2021-10-19",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Narating ng ekspedisyon ang daungan ng Dyguazam (Tegozzao sa mapa ni Antonio Pigafetta at Saocao sa tala ni Francisco Albo), tinatayang Sitio Tagusao, Barong-Barong, Brooke’s Point, Palawan, matapos silang itaboy sa unang pinagdaungan nito sa Palawan (tinatayang Aborlan, Palawan). Dito nila nakilala si Bastiam, mangangalakal na maalam sa wikang Portuges mula sa Maluku, noo’y kilalang pinagmumulan ng mga pampalasa (bahagi ngayon ng Indonesya). Nilisan nila ito upang tumungo ng Brunei, 21 Hunyo 1521.\n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-500 anibersaryo ng unang pag-ikot sa daigdig."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q1225170",
+                "label": "Magellan-Elcano expedition",
+                "wiki": "https://en.wikipedia.org/wiki/Magellan_expedition"
+            }
+        ],
+        "slug": "tagusao-dyguazamtegozzao-quincentennial",
+        "photo": null
+    },
+    "Q54455521": {
+        "qid": "Q54455521",
+        "name": "Culion Leper Colony",
+        "titles": [
+            {
+                "text": "Culion Leper Colony",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "palawan",
+        "province_name": "Palawan",
+        "region": "MIMAROPA",
+        "town": "Culion",
+        "district": null,
+        "place": "Culion Sanitarium and General Hospital",
+        "street": "Brgy. Libis",
+        "country": "Philippines",
+        "address": null,
+        "lat": 11.891812,
+        "lng": 120.023587,
+        "x": 320.37,
+        "y": 991.72,
+        "date": "2014-07-26",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinatag sa bisa ng Kautusang Tagapagpaganap Blg. 35 ng pamahalaang Amerikano, 22 Agosto 1904. Nakarating dito ang unang grupo ng 365 na may sakit na Hansen mula sa Bisayas, 27 Mayo 1906. Ipinatupad ang Batas Blg. 1711 na tinipon ang mga may sakit sa Culion, 12 Setyembre 1907. Naging pinakamalaki at modelong leprosaryo sa buong mundo at sentro ng pananaliksik sa sakit, dekada 1920. Simula 1927, bumaba ang bilang ng mga ipinatapon sa Culion sa pagbukas ng mga pagamutan para sa sakit sa mga rehiyon. Noong Ikalawang Digmaang Pandaigdig, kinumpiska ng mga Hapon ang pagkaing naimbak sa isla, kaya’t higit sa 2,000 pasyente ang namatay sa gutom at iba’t ibang sakit. Ang dating ospital ng Culion ay naging Culion Sanitarium and General Hospital, 2009."
+            }
+        ],
+        "images": [
+            "Culion Leper Colony historical marker (cropped).jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q5192960",
+                "label": "Culion Leper Colony",
+                "wiki": "https://en.wikipedia.org/wiki/Culion_leper_colony"
+            }
+        ],
+        "slug": "culion-leper-colony",
+        "photo": null
+    },
+    "Q54460999": {
+        "qid": "Q54460999",
+        "name": "Fort Culion",
+        "titles": [
+            {
+                "text": "Fort Culion",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "palawan",
+        "province_name": "Palawan",
+        "region": "MIMAROPA",
+        "town": "Culion",
+        "district": null,
+        "place": "Fort Culion",
+        "street": "Brgy. Libis",
+        "country": "Philippines",
+        "address": null,
+        "lat": 11.89235,
+        "lng": 120.02446,
+        "x": 320.46,
+        "y": 991.66,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Fort Culion was constructed about 1740 by the Recollect Agustinians. It was built of stone, square in form, with four bastions."
+            }
+        ],
+        "images": [
+            "Fort Culion historical marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q54460590",
+                "label": "Fort Culion",
+                "wiki": "https://en.wikipedia.org/wiki/Fort_Culion"
+            }
+        ],
+        "slug": "fort-culion",
+        "photo": null
+    },
+    "Q54990751": {
+        "qid": "Q54990751",
+        "name": "Fort Cuyo",
+        "titles": [
+            {
+                "text": "Fort Cuyo",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "palawan",
+        "province_name": "Palawan",
+        "region": "MIMAROPA",
+        "town": "Cuyo",
+        "district": null,
+        "place": "Fort Cuyo",
+        "street": "Rizal Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 10.85552,
+        "lng": 121.00832,
+        "x": 421.37,
+        "y": 1100.13,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Fort of Cuyo was built about 1680 by the Recollect Agustinians, according to the plans and under the supervision of Rev. Juan de San Severo, A.R. The fort, made of stone and mortar, was square in form, with four bastions."
+            }
+        ],
+        "images": [
+            "Fort Cuyo historical marker 01.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q54997374",
+                "label": "Fort Cuyo",
+                "wiki": "https://en.wikipedia.org/wiki/Fort_Cuyo"
+            }
+        ],
+        "slug": "fort-cuyo",
+        "photo": null
+    },
+    "Q55507213": {
+        "qid": "Q55507213",
+        "name": "Higinio A. Mendoza",
+        "titles": [
+            {
+                "text": "Higinio A. Mendoza",
+                "lang": "tl",
+                "subtitle": "(1898-1944)"
+            }
+        ],
+        "province": "palawan",
+        "province_name": "Palawan",
+        "region": "MIMAROPA",
+        "town": "Puerto Princesa",
+        "district": null,
+        "place": "Mendoza Park",
+        "street": "Rizal Avenue cor. H. Mendoza Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 9.74005,
+        "lng": 118.73722,
+        "x": 188.43,
+        "y": 1216.42,
+        "date": "2011",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Lingkod bayan at manggagamot. Isinilang sa Puerto Princesa, Palawan, 27 Hulyo 1898. Naglingkod bilang gobernador ng Palawan, 1931 - 1937. Nagtatag ng Mendoza Guerilla Unit, 21 Enero 1942. Tumulong sa paglikas ng mga taong-bayan at nakipaglaban sa mga Hapon. Dinakip ng mga Hapon sa Tinitian, Puerto Princesa (ngayo’y bayan ng Roxas), 6 Enero 1944. Hinatulong mamatay sa Canigaran, Puerto Princesa, 24 Enero 1944."
+            }
+        ],
+        "images": [
+            "Historical Marker of Higinio Mendoza.JPG"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q56069280",
+                "label": "Higinio Mendoza"
+            }
+        ],
+        "slug": "higinio-a-mendoza",
+        "photo": null
+    },
+    "Q55001963": {
+        "qid": "Q55001963",
+        "name": "Iwahig Penal Colony",
+        "titles": [
+            {
+                "text": "Iwahig Penal Colony",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "palawan",
+        "province_name": "Palawan",
+        "region": "MIMAROPA",
+        "town": "Puerto Princesa",
+        "district": null,
+        "place": "Iwahig Prison and Penal Farm",
+        "street": "Km. 17 Puerto Princesa South Road, Brgy. Iwahig",
+        "country": "Philippines",
+        "address": null,
+        "lat": 9.744722,
+        "lng": 118.660983,
+        "x": 180.61,
+        "y": 1215.93,
+        "date": "1954",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Originally named Iuhuit Penal Settlement, this colony was established by the Philippine Commission, 16 November 1904. The site was selected by a committee composed of G.N. Wolfe, W.S. Lyon and Arlington Pond, created by an Executive Order of Gov. Gen. Luke E. Wright. The first Superintendent was an American, R.J. Shields. The early policy of sending the worst prisoners to the place was abandoned after the mutiny of thirty-three prisoners on 20 September 1905. Prisoners of good conduct were sent and given lands, tools and other supplies and in certain areas their families were allowed to live with them.\n\nRamon Victorio, first Filipino Superintendent, 1921."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q6100302",
+                "label": "Iwahig Prison and Penal Farm",
+                "wiki": "https://en.wikipedia.org/wiki/Iwahig_Prison_and_Penal_Farm"
+            }
+        ],
+        "slug": "iwahig-penal-colony",
+        "photo": null
+    },
+    "Q44558486": {
+        "qid": "Q44558486",
+        "name": "Plaza Cuartel",
+        "titles": [
+            {
+                "text": "Plaza Cuartel",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "palawan",
+        "province_name": "Palawan",
+        "region": "MIMAROPA",
+        "town": "Puerto Princesa",
+        "district": null,
+        "place": "Plaza Cuartel",
+        "street": "Taft Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 9.74014,
+        "lng": 118.729645,
+        "x": 187.66,
+        "y": 1216.41,
+        "date": "2005-03-05",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "On this site, once a military base during the Second World War, some 150 American prisoners of war were burned to death by Japanese soldiers, 14 December 1944. A few survivors swam to Iwahig. The remains of those who died were brought and interred in a common grave at the Jefferson Barracks National Cemetery, St. Louis County, Missouri, United States of America, 1952."
+            },
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa pook na ito na dating tanggulang militar noong Ikalawang Digmaang Pandaigdig naganap ang pagsunog ng mga sundalong Hapon sa humigit kumulang 150 Amerikanong bihag ng digma noong 14 Disyembre 1944. Ilang nakaligtas ay lumangoy sa dagat patungong Iwahig. Ang mga labi ng mga nasawi ay dinala at inilibing sa St. Louis County sa isang panlahatang libingan sa Jefferson Barracks National Cemetery, Missouri, Estados Unidos, 1952."
+            }
+        ],
+        "images": [
+            "Historical Marker at the Plaza Cuartel.JPG",
+            "Plaza Cuartel NHCP historical marker (English).jpg"
+        ],
+        "vicinity": [
+            "Plaza Cuartel (Taft Street, Puerto Princesa, Palawan; 08-03-2023).jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q7126934",
+                "label": "Palawan massacre",
+                "wiki": "https://en.wikipedia.org/wiki/Palawan_massacre"
+            },
+            {
+                "qid": "Q44560183",
+                "label": "Plaza Cuartel"
+            }
+        ],
+        "slug": "plaza-cuartel",
+        "photo": null
+    },
+    "Q44643834": {
+        "qid": "Q44643834",
+        "name": "Saint Ezequiel Moreno",
+        "titles": [
+            {
+                "text": "San Ezekiel Moreno",
+                "lang": "tl",
+                "subtitle": "1848-1906"
+            }
+        ],
+        "province": "palawan",
+        "province_name": "Palawan",
+        "region": "MIMAROPA",
+        "town": "Puerto Princesa",
+        "district": null,
+        "place": "Puerto Princesa Cathedral",
+        "street": "Rizal Avenue",
+        "country": "Philippines",
+        "address": null,
+        "lat": 9.74059,
+        "lng": 118.72988,
+        "x": 187.68,
+        "y": 1216.36,
+        "date": "2014-12-08",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Paring Agustino Rekoleto at santo. Isinilang sa La Rioja, Espanya, 9 Abril 1848. Dumating sa Maynila, 10 Pebrero 1870. Naordenahang pari sa Katedral ng Maynila, 2 Hunyo 1871. Kabilang sa mga nagtatag ng bayan ng Puerto Princesa bilang unang misyonero, kapelyan ng mga militar at ng colonya penal, 4 Marso 1872. Mula 1873 hanggang 1885, naging kura paroko ng Calapan (Mindoro), Las Piñas, Santo Tomas (Batangas), Sta. Cruz (Maynila) at tagapamahala ng Hacienda ng Imus. Yumao sa Espanya sa sakit na kanser, 19 Agosto 1906. Idineklarang santo ni Papa Juan Pablo II dahil sa ipinakitang kabanalan, kapuri-puring halimbawa, at taospusong pagsilbi sa mga kapuspalad at mga maysakit sa Pilipinas, Espanya at Colombia, 11 Oktubre 1992. Itinuturing na santo at patron ng mga may kanser."
+            }
+        ],
+        "images": [
+            "San Ezekiel Moreno Moreno Marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q596131",
+                "label": "Ezequiel Moreno",
+                "wiki": "https://en.wikipedia.org/wiki/Ezequi%C3%A9l_Moreno_y_D%C3%ADaz"
+            }
+        ],
+        "slug": "saint-ezequiel-moreno",
+        "photo": null
+    },
+    "Q55001092": {
+        "qid": "Q55001092",
+        "name": "Fort Santa Isabel",
+        "titles": [
+            {
+                "text": "Kutang Santa Isabel",
+                "lang": "tl",
+                "subtitle": "(Taytay)"
+            }
+        ],
+        "province": "palawan",
+        "province_name": "Palawan",
+        "region": "MIMAROPA",
+        "town": "Taytay",
+        "district": null,
+        "place": "Fort Santa Isabel",
+        "street": "Rizal Street, Poblacion",
+        "country": "Philippines",
+        "address": null,
+        "lat": 10.82802,
+        "lng": 119.51777,
+        "x": 268.49,
+        "y": 1103.01,
+        "date": "1993-04-16",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Unang ipinatayo na yari sa kahoy ng mga misyonerong Rekoleto, 1667. Himpilan ng kampanyang pangkapayapaan ng mga Kastila sa Paragua (Palawan). Sa pagsusumikap ni Gobernador Fernando Manuel de Bustillo, muling ipinatayo na yari sa bato at may apat na tanggulan na nagpaparangal kina Santo Toribio, San Miguel, San Juan at Santa Isabel. Noong unang sangkapat ng ika-18 dantaon, pinangsiwaan ni Don Fernando Velez de Arce at natapos noong kalagitnaan ng dantaong ding iyon. Ang kutang ito ay nagsilbing matibay na muog na nagmamatyag sa mga sasakyang pandagat na pangkalakal at sumasalakay na mga tulisang dagat."
+            }
+        ],
+        "images": [
+            "Fort Sta. Isabel Marker.JPG"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q18747702",
+                "label": "Fort Santa Isabel",
+                "wiki": "https://en.wikipedia.org/wiki/Fort_Santa_Isabel"
+            }
+        ],
+        "slug": "fort-santa-isabel",
+        "photo": null
+    }
+}

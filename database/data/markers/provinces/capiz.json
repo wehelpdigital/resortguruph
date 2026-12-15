@@ -1,0 +1,232 @@
+{
+    "Q54888799": {
+        "qid": "Q54888799",
+        "name": "Church of Pan-ay",
+        "titles": [
+            {
+                "text": "Church of Pan-ay",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "capiz",
+        "province_name": "Capiz",
+        "region": "Western Visayas",
+        "town": "Panay",
+        "district": null,
+        "place": "Santa Monica Parish Church",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 11.55559,
+        "lng": 122.79391,
+        "x": 604.5,
+        "y": 1026.94,
+        "date": "1997-12-06",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Pan-ay, originally called Bamban, was established in 1572. The first church, constructed in 1774 by Fr. Miguel Murguia, was heavily damaged by typhoon in 1875. The present church was constructed in 1884 under the direction of Fr. Jose Beloso who commissioned Don Juan Reina to cast a bell for the church from seventy sacks of coins donated by the townspeople. This bell, the biggest in the Philippines, measures seven feet in diameter, five feet in height, and weighs 10,400 kilograms.\n\nBy virtue of NHI Board Resolution No. 3, S. 1997, this church is declared a National Historical Landmark."
+            }
+        ],
+        "images": [
+            "Church of Pan-ay historical marker.jpg"
+        ],
+        "vicinity": [
+            "Panay Church main entrance.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q18129163",
+                "label": "Santa Monica Parish Church",
+                "wiki": "https://en.wikipedia.org/wiki/Panay_Church"
+            }
+        ],
+        "slug": "church-of-pan-ay",
+        "photo": null
+    },
+    "Q54888960": {
+        "qid": "Q54888960",
+        "name": "Birthplace of Manuel Acuña Roxas",
+        "titles": [
+            {
+                "text": "Birthplace of Manuel Acuña Roxas",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "capiz",
+        "province_name": "Capiz",
+        "region": "Western Visayas",
+        "town": "Roxas City",
+        "district": null,
+        "place": null,
+        "street": "Roxas Avenue cor. Zamora Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 11.58295,
+        "lng": 122.74982,
+        "x": 599.98,
+        "y": 1024.07,
+        "date": "1958",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "On this site of this town Capiz, was born President Manuel A. Roxas, 1 January 1892. Fiery orator, dignified statesman, realistic economist, and true patriot. Third son of Gerardo Roxas and Rosario Acuña. Became a lawyer in 1913; town concilor, 1917; provincial governor, 1919; Speaker, House of Representatives, 1922 - 1934; Secretary of Finance, 1938; President, Philippine Senate, 1945 - 1946; last President of the Commonwealth and first President of the Republic of the Philippines, 1946 - 1948. Died of heart attack after an impassioned speech in defense of democracy at Clark Field, Pampanga, as guest of Major General Eugene L. Eubank, C.G., U.S.A. 13th Airforce, 15 April 1948."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q223419",
+                "label": "Manuel Roxas",
+                "wiki": "https://en.wikipedia.org/wiki/Manuel_Roxas"
+            }
+        ],
+        "slug": "birthplace-of-manuel-acuna-roxas",
+        "photo": null
+    },
+    "Q111995052": {
+        "qid": "Q111995052",
+        "name": "Capitol of Capiz",
+        "titles": [
+            {
+                "text": "Kapitolyo ng Capiz",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "capiz",
+        "province_name": "Capiz",
+        "region": "Western Visayas",
+        "town": "Roxas City",
+        "district": null,
+        "place": "Capiz Provincial Capitol",
+        "street": "J.M. Basa Street cor. Magallanes Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 11.58289,
+        "lng": 122.7538,
+        "x": 600.39,
+        "y": 1024.08,
+        "date": "2022-04-22",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Ipinatayo na yari sa kahoy. Ipinaayos ni Simplicio Jugo Vidal, unang gobernador ng Capiz, 1901 - 1903. Dulot ng malakas na bagyo, muling ipinaayos na yari sa kongkreto sa panunungkulan ni Gob. Jose Cortez Altavas, at natapos 1911. Idinagdag ang ikatlong palapag, 1945 - 1949. Pinanatili ang disenyong agila na nakaukit sa harapan ng gusali bilang sagisag ng ugnayan ng Pilipinas at Estados Unidos sa ilalim ng rehimeng Amerikano."
+            }
+        ],
+        "images": [
+            "Kapitolyo ng Capiz NHCP historical marker.jpg"
+        ],
+        "vicinity": [
+            "Kapitolyo ng Capiz historical marker unveiling - 2.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q111995098",
+                "label": "Capiz Provincial Capitol"
+            }
+        ],
+        "slug": "capitol-of-capiz",
+        "photo": null
+    },
+    "Q63383028": {
+        "qid": "Q63383028",
+        "name": "Filamer Christian University",
+        "titles": [
+            {
+                "text": "Filamer Christian University",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "capiz",
+        "province_name": "Capiz",
+        "region": "Western Visayas",
+        "town": "Roxas City",
+        "district": null,
+        "place": "Filamer Christian University",
+        "street": "Roxas Avenue",
+        "country": "Philippines",
+        "address": null,
+        "lat": 11.575674,
+        "lng": 122.751754,
+        "x": 600.18,
+        "y": 1024.83,
+        "date": "2014-10-08",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinatag ng mga misyonero sa pangunguna nina Rev. Joseph Robbins at Cecilia Sainz ang Baptist Home School, isang paaralang primarya, sa tahanan ni Cecilia Sainz upang turuan at bigyan ng tahanan ang mga batang naulila sa bayan ng Capiz (ngayo’y Roxas City, Capiz), 1904. Inilipat sa kasalukuyang lokasyon, 1908. Nagsara ang paaralan at ginamit bilang garison ng mga Hapon noong Ikalawang Digmaang Pandaigdig. Pinangalanang Filamer Christian Institute bilang pagkilala sa pagkakaibigan ng mga Pilipino at Amerikano, 1948. Binuksan ang antas ng kolehiyo, 1968. Tinawag na Filamer Christian College, 1985; naging unibersidad, 2010."
+            }
+        ],
+        "images": [
+            "Filamer Christian University NHCP historical marker.jpg"
+        ],
+        "vicinity": [
+            "Filamer Christian University historical marker vicinity.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q5448276",
+                "label": "Filamer Christian University",
+                "wiki": "https://en.wikipedia.org/wiki/Filamer_Christian_University"
+            }
+        ],
+        "slug": "filamer-christian-university",
+        "photo": null
+    },
+    "Q55157479": {
+        "qid": "Q55157479",
+        "name": "Manuel Acuña Roxas",
+        "titles": [
+            {
+                "text": "Manuel Acuña Roxas",
+                "lang": "en",
+                "subtitle": "(1892-1948)"
+            }
+        ],
+        "province": "capiz",
+        "province_name": "Capiz",
+        "region": "Western Visayas",
+        "town": "Roxas City",
+        "district": null,
+        "place": null,
+        "street": "Arnaldo Boulevard cor. Rizal Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 11.58316,
+        "lng": 122.75207,
+        "x": 600.21,
+        "y": 1024.05,
+        "date": "2011",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Patriot, statesman and soldier. Fifth President of the Republic of the Philippines, 1946 - 1948. Born in Capiz, Capiz (now Roxas City), 1 January 1892. Obtained Bachelor of Laws, University of the Philippines; Bar topnotcher, 1913. Governor of Capiz, 1919 - 1922. Representative of Capiz and Speaker of the House, 1922 - 1934; headed the Philippine Independence Mission to the United States with Sergio Osmeña known as Os - Rox Mission, 1931 - 1933. Delegate to the Constitutional Convention, 1935; Secretary of Finance, 1938; Senator, 1941; President of the Senate, 1945 - 1946. Became major during World War II, 1941; and brigadier - general, 1945. Died, 15 April 1948."
+            }
+        ],
+        "images": [
+            "Manuel Acuña Roxas NHCP historical marker (Roxas City).jpg"
+        ],
+        "vicinity": [
+            "Manuel Roxas statue and historical marker (Roxas City) - 1.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q223419",
+                "label": "Manuel Roxas",
+                "wiki": "https://en.wikipedia.org/wiki/Manuel_Roxas"
+            }
+        ],
+        "slug": "manuel-acuna-roxas",
+        "photo": null
+    }
+}

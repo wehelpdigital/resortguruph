@@ -1,0 +1,454 @@
+{
+    "Q80912089": {
+        "qid": "Q80912089",
+        "name": "Battles at Lias",
+        "titles": [
+            {
+                "text": "Mga Labanan sa Lias",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "mountain-province",
+        "province_name": "Mountain Province",
+        "region": "Cordillera Administrative Region",
+        "town": "Barlig",
+        "district": null,
+        "place": null,
+        "street": "Silangan Lias",
+        "country": "Philippines",
+        "address": null,
+        "lat": 17.084,
+        "lng": 121.14402,
+        "x": 435.28,
+        "y": 441.48,
+        "date": "1985-09-03",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Nilipol ng mga madirigma ang lakas ng mga Kastila sa pamumuno ng komandante ng Bontoc at ginapi ang nagbalik na mas malaking pangkat ng mga Kastila at kapanalig sa tatlong araw na labanan sa Ilog Kussad noong 1880. Pinuksa ang kalahati ng lakas Hapones sa tatlong araw na labanan sa Burol Angwood noong 1942. Sa dalawang pakikipaghamok, sinunog ng mga kaaway ang kanilang mga bahay at kamalig. Napayapa sila noong 1943. Muling nakipaglaban ang mga gerilya at mamamayan sa umurong na mga Hapones hanggang sumuko ang kaaway sa Ika-11 Impanteriya, USAFIP NL, sa Banawe at Bontoc noong 1945."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [],
+        "slug": "battles-at-lias",
+        "photo": null
+    },
+    "Q141908696": {
+        "qid": "Q141908696",
+        "name": "St. Benedict Episcopal Church",
+        "titles": [
+            {
+                "text": "St. Benedict Episcopal Church",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "mountain-province",
+        "province_name": "Mountain Province",
+        "region": "Cordillera Administrative Region",
+        "town": "Besao",
+        "district": null,
+        "place": "St. Benedict Parish Church",
+        "street": "St. Benedict Drive, Brgy. Kin-iway",
+        "country": "Philippines",
+        "address": null,
+        "lat": 17.097006,
+        "lng": 120.857672,
+        "x": 405.92,
+        "y": 440.09,
+        "date": "2026-10-28",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinayo ang unang istrukturang yari sa kahoy sa Besao East bilang outstation ng Mission ng St. Mary the Virgin sa Sagada ng Episcopal Church in the Philippines, 1910. Inilipat ang lokasyon ng simbahan sa pook na ito bilang tugon sa lumalagong bilang ng pananampalataya, 1912. Itinayo ng manggagawang Igorot at Hapon ang kasalukuyang istruktura na yari sa bato at kahoy batay sa disensyo ng Italyanong arkitektong si John Van Wei Bergamini Sr. at inialay kay St. Benedict ng Nursia, 1940. Naging ganap na parokya, 1977 at nagsilbing pangunahing bahay-sambahan sa Besao. Nakaligtas sa pinsala ng Ikalawang Digmaang Pandaigdig; at lindol sa Hilagang Luzon, 1990. Bahagyang napinsala ng lindol, 2022. Isa sa mahalagang pamana sa kasaysayan ng Simbahang Episcopal sa Pilipinas."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q141908986",
+                "label": "St. Benedict Parish Church"
+            }
+        ],
+        "slug": "st-benedict-episcopal-church",
+        "photo": null
+    },
+    "Q134385577": {
+        "qid": "Q134385577",
+        "name": "Ambayuan (Bayyo) Philippine Nationhood Trail",
+        "titles": [
+            {
+                "text": "Ambayuan (Bayyo)",
+                "lang": "tl",
+                "subtitle": "Landas ng Pagkabansang Pilipino, 1899"
+            }
+        ],
+        "province": "mountain-province",
+        "province_name": "Mountain Province",
+        "region": "Cordillera Administrative Region",
+        "town": "Bontoc",
+        "district": null,
+        "place": null,
+        "street": "Bay-yo Rice Terraces View Point, Brgy. Bayyo",
+        "country": "Philippines",
+        "address": null,
+        "lat": 17.011917,
+        "lng": 121.016906,
+        "x": 422.25,
+        "y": 449.21,
+        "date": "2025-05-06",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa pamayanang ito, ngayo’y Barangay Bayyo ng Bontoc, Mountain Province, dumaan si Emilio Aguinaldo, Pangulo ng Unang Republika ng Pilipinas, at ang kaniyang hukbo habang ipinagtatanggol ang kalayaan at Pagkabansang Pilipino. Una silang dumaan dito paakyat ng Bundok Polis patungo sa Banaue, Ifugao, 6 Disyembre 1899. Bumalik dito at nabalitaan na ang mga Amerikano na tumutugis sa kanila ay nasa kabisera na ng Bontoc, 22 Disyembre 1899. Matapos iwan ang mga kapamilya sa Talubin upang bumalik sa Maynila muli silang dumaan dito at umakyat sa Bundok Polis upang tuluyan nang lisanin ang Bontoc patungo sa Banaue, 24 Disyembre 1899.\n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-125 anibersaryo ng Kalayaan at Pagkabansang Pilipino, 12 Hunyo 2023 - 23 Marso 2026."
+            }
+        ],
+        "images": [
+            "Ambayuan ( Bayyo) Historical Marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q36025",
+                "label": "Bontoc",
+                "wiki": "https://en.wikipedia.org/wiki/Bontoc,_Mountain_Province"
+            },
+            {
+                "qid": "Q1361989",
+                "label": "First Philippine Republic",
+                "wiki": "https://en.wikipedia.org/wiki/First_Philippine_Republic"
+            }
+        ],
+        "slug": "ambayuan-bayyo-philippine-nationhood-trail",
+        "photo": null
+    },
+    "Q134432362": {
+        "qid": "Q134432362",
+        "name": "Bontoc Philippine Nationhood Trail",
+        "titles": [
+            {
+                "text": "Bontoc",
+                "lang": "tl",
+                "subtitle": "Landas ng Pagkabansang Pilipino, 1899"
+            }
+        ],
+        "province": "mountain-province",
+        "province_name": "Mountain Province",
+        "region": "Cordillera Administrative Region",
+        "town": "Bontoc",
+        "district": null,
+        "place": "Bontoc Municipal Capitol",
+        "street": "Halsema Highway cor. Sub-ang Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 17.086194,
+        "lng": 120.976389,
+        "x": 418.09,
+        "y": 441.25,
+        "date": "2025-05-05",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa bayang ito ng Bontoc, Mountain Province, lumagi si Emilio Aguinaldo, Pangulo ng Unang Republika ng Pilipinas, at ang kaniyang hukbo habang ipinagtatanggol ang kalayaan at Pagkabansang Pilipino, 3 - 5 Disyembre 1899. \n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-125 anibersaryo ng Kalayaan at Pagkabansang Pilipino, 12 Hunyo 2023 - 23 Marso 2026."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q36025",
+                "label": "Bontoc",
+                "wiki": "https://en.wikipedia.org/wiki/Bontoc,_Mountain_Province"
+            },
+            {
+                "qid": "Q1361989",
+                "label": "First Philippine Republic",
+                "wiki": "https://en.wikipedia.org/wiki/First_Philippine_Republic"
+            }
+        ],
+        "slug": "bontoc-philippine-nationhood-trail",
+        "photo": null
+    },
+    "Q134406524": {
+        "qid": "Q134406524",
+        "name": "Mount Polis Philippine Nationhood Trail",
+        "titles": [
+            {
+                "text": "Bundok Polis",
+                "lang": "tl",
+                "subtitle": "Landas ng Pagkabansang Pilipino, 1899"
+            }
+        ],
+        "province": "mountain-province",
+        "province_name": "Mountain Province",
+        "region": "Cordillera Administrative Region",
+        "town": "Bontoc",
+        "district": null,
+        "place": "Mount Polis",
+        "street": "Brgy. Bayyo",
+        "country": "Philippines",
+        "address": null,
+        "lat": 16.966617,
+        "lng": 121.026483,
+        "x": 423.23,
+        "y": 454.07,
+        "date": "2025-05-07",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa bundok na ito na nasa bahagi ng Mt. Province, dumaan si Emilio Aguinaldo, Pangulo ng Unang Republika ng Pilipinas, at ang kaniyang hukbo habang ipinagtatanggol ang kalayaan at Pagkabansang Pilipino. Una silang dumaan at nagpalipas ng gabi dito mula sa Ambayuan (ngayo’y Barangay Bayyo ng Bontoc) patungo sa Banaue, Ifugao, 6 - 7 Disyembre 1899. Muli silang dumaan dito patungong Talubin upang iwan ang mga kapamilya pabalik sa Maynila, 21 - 22 Disyembre 1899. Sa huling pagkakataon tinawid nila ang bundok upang tuluyang lisanin ang Bontoc patungo ng Banaue, 24 - 25 Disyembre 1899.\n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-125 anibersaryo ng Kalayaan at Pagkabansang Pilipino, 12 Hunyo 2023 - 23 Marso 2026."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q8536915",
+                "label": "Mount Polis",
+                "wiki": "https://en.wikipedia.org/wiki/Mount_Polis"
+            },
+            {
+                "qid": "Q1361989",
+                "label": "First Philippine Republic",
+                "wiki": "https://en.wikipedia.org/wiki/First_Philippine_Republic"
+            }
+        ],
+        "slug": "mount-polis-philippine-nationhood-trail",
+        "photo": null
+    },
+    "Q134394656": {
+        "qid": "Q134394656",
+        "name": "Talubin Philippine Nationhood Trail",
+        "titles": [
+            {
+                "text": "Talubin",
+                "lang": "tl",
+                "subtitle": "Landas ng Pagkabansang Pilipino, 1899"
+            }
+        ],
+        "province": "mountain-province",
+        "province_name": "Mountain Province",
+        "region": "Cordillera Administrative Region",
+        "town": "Bontoc",
+        "district": null,
+        "place": "Talubin Elementary School",
+        "street": "Brgy. Talubin",
+        "country": "Philippines",
+        "address": null,
+        "lat": 17.036194,
+        "lng": 121.011083,
+        "x": 421.65,
+        "y": 446.61,
+        "date": "2025-05-06",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa pamayanang ito, ngayo’y bahagi ng Bontoc, Mountain Province, tumigil si Emilio Aguinaldo, Pangulo ng Unang Republika ng Pilipinas, at ang kaniyang hukbo habang ipinagtatanggol ang kalayaan at Pagkabansang Pilipino. 5 - 6 Disyembre 1899. Muli silang bumalik dito at nagpasyang pabalikin sa Maynila ang mga kapamilyang nilang isinama sa paglalakbay, 22 - 24 Disyembre 1899.\n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-125 anibersaryo ng Kalayaan at Pagkabansang Pilipino, 12 Hunyo 2023 - 23 Marso 2026."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q1361989",
+                "label": "First Philippine Republic",
+                "wiki": "https://en.wikipedia.org/wiki/First_Philippine_Republic"
+            }
+        ],
+        "slug": "talubin-philippine-nationhood-trail",
+        "photo": null
+    },
+    "Q134349042": {
+        "qid": "Q134349042",
+        "name": "Sagada Philippine Nationhood Trail",
+        "titles": [
+            {
+                "text": "Sagada",
+                "lang": "tl",
+                "subtitle": "Landas ng Pagkabansang Pilipino, 1899"
+            }
+        ],
+        "province": "mountain-province",
+        "province_name": "Mountain Province",
+        "region": "Cordillera Administrative Region",
+        "town": "Sagada",
+        "district": null,
+        "place": null,
+        "street": "Sagada-Besao Road cor. Tetepan Road, Brgy. Antadao",
+        "country": "Philippines",
+        "address": null,
+        "lat": 17.085456,
+        "lng": 120.93615,
+        "x": 413.96,
+        "y": 441.32,
+        "date": "2025-05-04",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa bayang ito ng Sagada, Mountain Province, dumaan si Emilio Aguinaldo, Pangulo ng Unang Republika ng Pilipinas, at ang kaniyang hukbo habang ipinagtatanggol ang kalayaan at pagkabansang Pilipino, 3 Disyembre 1899.\n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-125 anibersaryo ng kalayaan at pagkabansang Pilipino, 12 Hunyo 2023 - 23 Marso 2026."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q36090",
+                "label": "Sagada",
+                "wiki": "https://en.wikipedia.org/wiki/Sagada"
+            },
+            {
+                "qid": "Q1361989",
+                "label": "First Philippine Republic",
+                "wiki": "https://en.wikipedia.org/wiki/First_Philippine_Republic"
+            }
+        ],
+        "slug": "sagada-philippine-nationhood-trail",
+        "photo": null
+    },
+    "Q110005669": {
+        "qid": "Q110005669",
+        "name": "William Henry Scott",
+        "titles": [
+            {
+                "text": "William Henry Scott",
+                "lang": "tl",
+                "subtitle": "1921-1993"
+            }
+        ],
+        "province": "mountain-province",
+        "province_name": "Mountain Province",
+        "region": "Cordillera Administrative Region",
+        "town": "Sagada",
+        "district": null,
+        "place": null,
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 17.08142,
+        "lng": 120.90235,
+        "x": 410.5,
+        "y": 441.76,
+        "date": "2021-12-08",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Misyonero, historyador, manunulat, at guro. Isinilang sa Detroit, Michigan, 10 Hulyo 1921. Nanilbihan sa Hukbong Dagat ng Estados Unidos noong Ikalawang Digmaang Pandaigdig at Digmaan sa Korea. Naging misyonero ng Simbahang Episkopal at guro ng wikang Ingles sa Tsina. Dumating at tuluyang nanirahan bilang misyonero at guro sa Saint Mary’s School, Sagada, Mountain Province, 1954. Nagsagawa at naglathala ng masusing pag-aaral tungkol sa mga sinaunang kasaysayan at kulturang Pilipino lalo na sa mga katutubong pamayanan ng rehiyong Cordillera. Naging propesor at tagapanayam sa iba’t ibang mga pamantasan at dalubhasaan sa Pilipinas. Ibinilanggo sa paratang na subersiyon nang ideklara ang Batas Militar, 1972. Pinawalang sala ng korte, 1973. Yumao sa Lungsod Quezon, 4 Oktubre 1993. Inilibing sa sementeryo ng simbahan ng Saint Mary the Virgin, Sagada."
+            }
+        ],
+        "images": [],
+        "vicinity": [
+            "William Henry Scott historical marker unveiling.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q8012144",
+                "label": "William Henry Scott",
+                "wiki": "https://en.wikipedia.org/wiki/William_Henry_Scott_(historian)"
+            }
+        ],
+        "slug": "william-henry-scott",
+        "photo": null
+    },
+    "Q134315396": {
+        "qid": "Q134315396",
+        "name": "Kayan Philippine Nationhood Trail",
+        "titles": [
+            {
+                "text": "Kayan",
+                "lang": "tl",
+                "subtitle": "Landas ng Pagkabansang Pilipino, 1899"
+            }
+        ],
+        "province": "mountain-province",
+        "province_name": "Mountain Province",
+        "region": "Cordillera Administrative Region",
+        "town": "Tadian",
+        "district": null,
+        "place": "Kayan Elementary School",
+        "street": "Brgy. Kayan West",
+        "country": "Philippines",
+        "address": null,
+        "lat": 16.986361,
+        "lng": 120.800278,
+        "x": 400.03,
+        "y": 451.95,
+        "date": "2025-05-03",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa pamayanang ito, ngayo’y nahahati sa pagitan ng Kayan East at Kayan West, Tadian, Mountain Province, dumaan si Emilio Aguinaldo, Pangulo ng Unang Republika ng Pilipinas, at ang kaniyang hukbo habang ipinagtatanggol ang kalayaan at pagkabansang Pilipino, 2 Disyembre 1899.\n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-125 anibersaryo ng Kalayaan at Pagkabansang Pilipino, 12 Hunyo 2023 - 23 Marso 2026."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q1361989",
+                "label": "First Philippine Republic",
+                "wiki": "https://en.wikipedia.org/wiki/First_Philippine_Republic"
+            }
+        ],
+        "slug": "kayan-philippine-nationhood-trail",
+        "photo": null
+    },
+    "Q134315507": {
+        "qid": "Q134315507",
+        "name": "Tadian Philippine Nationhood Trail",
+        "titles": [
+            {
+                "text": "Tadian",
+                "lang": "tl",
+                "subtitle": "Landas ng Pagkabansang Pilipino, 1899"
+            }
+        ],
+        "province": "mountain-province",
+        "province_name": "Mountain Province",
+        "region": "Cordillera Administrative Region",
+        "town": "Tadian",
+        "district": null,
+        "place": "Saint Michael and All Angel's Episcopal Church",
+        "street": "Kakading",
+        "country": "Philippines",
+        "address": null,
+        "lat": 16.997042,
+        "lng": 120.820119,
+        "x": 402.06,
+        "y": 450.81,
+        "date": "2025-05-03",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa bayang ito ng Tadian, Mountain Province, dumaan si Emilio Aguinaldo, Pangulo ng Unang Republika ng Pilipinas, at ang kaniyang hukbo habang ipinagtatanggol ang kalayaan at pagkabansang Pilipino, 2 Disyembre 1899.\n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-125 anibersaryo ng kalayaan at pagkabansang Pilipino, 12 Hunyo 2023 - 23 Marso 2026."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q36099",
+                "label": "Tadian",
+                "wiki": "https://en.wikipedia.org/wiki/Tadian"
+            },
+            {
+                "qid": "Q1361989",
+                "label": "First Philippine Republic",
+                "wiki": "https://en.wikipedia.org/wiki/First_Philippine_Republic"
+            }
+        ],
+        "slug": "tadian-philippine-nationhood-trail",
+        "photo": null
+    }
+}

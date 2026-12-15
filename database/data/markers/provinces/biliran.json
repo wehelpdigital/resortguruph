@@ -1,0 +1,47 @@
+{
+    "Q28912690": {
+        "qid": "Q28912690",
+        "name": "Biliran Watchtower",
+        "titles": [
+            {
+                "text": "Bantayan ng Biliran",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "biliran",
+        "province_name": "Biliran",
+        "region": "Eastern Visayas",
+        "town": "Biliran",
+        "district": null,
+        "place": "Biliran Watchtower",
+        "street": "Leyte-Biliran Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 11.463943,
+        "lng": 124.47981,
+        "x": 777.42,
+        "y": 1036.53,
+        "date": "2008-09-10",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Ipinatayo sa burol na ito ni Padre Gaspar Ignacio de Guevara kasama ang simbahan at kuta ng nagsilbing santuaryo ng mga mananampalataya, 1765 - 1774. Tanging natira nang sunugin ng mga piratang moro ang pook, 1774. Ginamit sa pagpapalaganap ng relihiyong komyunal sa Biliran, Leyte at Samar. Halimbawa ng arkitektura na yari sa korales at bato noong panahon ng mga Espanyol. Ipinaayos, 2000."
+            }
+        ],
+        "images": [
+            "Biliran Watchtower historical marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q28919718",
+                "label": "Biliran Watchtower",
+                "wiki": "https://en.wikipedia.org/wiki/Biliran_Watchtower"
+            }
+        ],
+        "slug": "biliran-watchtower",
+        "photo": null
+    }
+}

@@ -1,0 +1,359 @@
+{
+    "Q109062219": {
+        "qid": "Q109062219",
+        "name": "Church of Bacon",
+        "titles": [
+            {
+                "text": "Simbahan ng Bacon",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "sorsogon",
+        "province_name": "Sorsogon",
+        "region": "Bicol Region",
+        "town": "Bacon District",
+        "district": null,
+        "place": "Bacon Church",
+        "street": "Poblacion",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.037683,
+        "lng": 124.0415,
+        "x": 732.46,
+        "y": 871.35,
+        "date": "2021-09-21",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Nagsimula bilang visita ng Casiguran at naging hiwalay na parokya sa ilalim ng pamamahala ng Pransiskanong si Padre Antonio de San Francisco, 1617. Itinayo ang unang simbahan yari sa nipa at kawayan sa Pigsabunan at isinailalim sa patronato ng Nuestra Señora de Anunciacion, 1696. Pinamahalaan ng mga Rekoleto, 1760. Ibinalik sa pamamahala ng mga Pransiskano, 1768. Lumaon ay pinamahalaan ng mga sekular at si Padre Pedro Licup ang naging unang Pilipinong kura paroko, 1794. Napinsala ng bagyo at nagpatayo ng pansamantalang simbahan sa patronato ni Santa Rita de Cascia, 1835. Inilipat ang simbahan sa kasalukuyan nitong kinatatayuan, 1852. Muling ibinalik sa patronato ng Nuestra Señora de Anunciacion, 1853; at sinimulang itayo ang bagong simbahan, 1854 at kampanaryo, 1885. Napinsala ng bagyo, 1914; lindol, 1954. Isinaayos, 1963 - 1979. Muling isinaayos ng Pambansang Komisyong Pangkasaysayan ng Pilipinas, 2021."
+            }
+        ],
+        "images": [
+            "Simbahan ng Bacon historical marker - NHCP.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q109062239",
+                "label": "Bacon Church"
+            }
+        ],
+        "slug": "church-of-bacon",
+        "photo": null
+    },
+    "Q99621199": {
+        "qid": "Q99621199",
+        "name": "Church of Barcelona",
+        "titles": [
+            {
+                "text": "Simbahan ng Barcelona",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "sorsogon",
+        "province_name": "Sorsogon",
+        "region": "Bicol Region",
+        "town": "Barcelona",
+        "district": null,
+        "place": "Barcelona Church",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 12.86729,
+        "lng": 124.14345,
+        "x": 742.92,
+        "y": 889.29,
+        "date": "2020-09-25",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinatag ang parokya sa patronato ni San Jose kasabay ng pagtatag ng bayan ng Barcelona na binuo mula sa Danlog at Tagdon, mga bisita ng Gubat; Layog at Macabari, mga bisita ng Bulusan, 1865. Ipinatayo ang simbahang yari sa korales at batong-buhay na may estilong neo-classical, 1874. Napasailalim sa Diyosesis ng Sorsogon mula sa Diyosesis ng Nueva Caceres, 1951. Isinaayos ng Pambansang Komisyong Pangkasaysayan ng Pilipinas, 2020."
+            }
+        ],
+        "images": [
+            "Simbahan ng Barcelona NHCP historical marker.webp"
+        ],
+        "vicinity": [
+            "Main door of Barcelona Church (Sorsogon).jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q99622109",
+                "label": "Barcelona Church"
+            }
+        ],
+        "slug": "church-of-barcelona",
+        "photo": null
+    },
+    "Q46542087": {
+        "qid": "Q46542087",
+        "name": "The Forts of Bulusan",
+        "titles": [
+            {
+                "text": "Mga Moog ng Bulusan",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "sorsogon",
+        "province_name": "Sorsogon",
+        "region": "Bicol Region",
+        "town": "Bulusan",
+        "district": null,
+        "place": null,
+        "street": "Tanggulang Punta Diamante, Gov. Juan Reyes Street, Poblacion",
+        "country": "Philippines",
+        "address": null,
+        "lat": 12.75175,
+        "lng": 124.13698,
+        "x": 742.25,
+        "y": 901.44,
+        "date": "2015-02-07",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinayo upang depensahan ang mga mamamayan ng Bulusan at ang Punta de Bulusan, na mahalagang daungan para sa mga manlalayag at sa mga barkong galyon sa Embocadero mula sa pagsalakay ng mga Moro, ika-18 hanggang ika-19 na siglo. Bahagi ng mga istrukturang ito ang mga moog sa Macabari, Busaingan at Gate na ngayo’y sakop na ng mga bayan ng Barcelona, Sta. Magdalena at Bulan, Sorsogon."
+            }
+        ],
+        "images": [
+            "Ang Moog ng Bulusan historical marker.jpg"
+        ],
+        "vicinity": [
+            "Ang Moog Ng Bulusan.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q683846",
+                "label": "Manila galleon",
+                "wiki": "https://en.wikipedia.org/wiki/Manila_galleon"
+            }
+        ],
+        "slug": "the-forts-of-bulusan",
+        "photo": null
+    },
+    "Q54866680": {
+        "qid": "Q54866680",
+        "name": "The Shipyard at Bagatao Island",
+        "titles": [
+            {
+                "text": "Ang Astilyero sa Isla ng Bagatao",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "sorsogon",
+        "province_name": "Sorsogon",
+        "region": "Bicol Region",
+        "town": "Magallanes",
+        "district": null,
+        "place": null,
+        "street": "Sitio Pansod, Brgy. Behia",
+        "country": "Philippines",
+        "address": null,
+        "lat": 12.81853,
+        "lng": 123.82102,
+        "x": 709.85,
+        "y": 894.41,
+        "date": "2006",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa pook na ito na dating kilala bilang Calaguimi, itinatag ang Real Astillero de Bagatao sa panahon ni Gobernador-Heneral Juan de Silva, 1610. Dito ginawa ang ilang mga barko para sa Kalakalang Galyon ng Manila - Acapulco kabilang ang pinakamalaki at tanyag na Santisima Trinidad na sa kasamaang palad ay nakuha ng mga Ingles noong 1762. Sinalakay ng mga pirata noong 1616, kung saan maraming Pilipino ang nasawi at mga paring Espanyol ang nadakip. Muling sinalakay noong 1627 at 1635. Ang Astilyero ng Bagatao ay tumagal ng 140 taon."
+            }
+        ],
+        "images": [],
+        "vicinity": [
+            "ASTILYERO SA ISLA NG BAGATAO.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q683846",
+                "label": "Manila galleon",
+                "wiki": "https://en.wikipedia.org/wiki/Manila_galleon"
+            }
+        ],
+        "slug": "the-shipyard-at-bagatao-island",
+        "photo": null
+    },
+    "Q46546191": {
+        "qid": "Q46546191",
+        "name": "The Escuela Pia of Prieto-Diaz",
+        "titles": [
+            {
+                "text": "Ang Escuela Pia ng Prieto-Diaz",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "sorsogon",
+        "province_name": "Sorsogon",
+        "region": "Bicol Region",
+        "town": "Prieto Diaz",
+        "district": null,
+        "place": "Prieto Diaz Central School",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.03975,
+        "lng": 124.19542,
+        "x": 748.25,
+        "y": 871.14,
+        "date": "2002",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinayo na gawa sa kurales sa ilalim ng mga Kastila ayon sa arkitektura ng Escuela Pia noong ikalabinsiyam na dantaon. Ipinagpatuloy bilang paaralang pambayan noong panahon ng mga Amerikano at ngayo’y kabilang sa mga gusali ng Prieto - Diaz Central School. Isinaayos nang masira ng Bagyong Reming, 2006 ng GMA Kapuso Foundation Inc., bilang bahagi ng programang “Unang Hakbang sa Kinabukasan,” 2007."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [],
+        "slug": "the-escuela-pia-of-prieto-diaz",
+        "photo": null
+    },
+    "Q57446439": {
+        "qid": "Q57446439",
+        "name": "Capitol of Sorsogon",
+        "titles": [
+            {
+                "text": "Kapitolyo ng Sorsogon",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "sorsogon",
+        "province_name": "Sorsogon",
+        "region": "Bicol Region",
+        "town": "Sorsogon City",
+        "district": null,
+        "place": "Sorsogon Provincial Capitol",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 12.97161,
+        "lng": 124.0017,
+        "x": 728.38,
+        "y": 878.31,
+        "date": "2018-10-17",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Ang tahanan ng angkang De Vera ay naging unang tanggapan ni Gobernador Bernardino Monreal simula 1902. Pansamantalang naging opisina ang kanlurang bahagi ng gusali ng mataas na paaralang panlalawigan habang ginagawa ang gusaling kapitolyo. Itinayo yari sa kongkreto ang kapitolyo ng Sorsogon sa istilong neo-classical kasabay ang gusaling hukuman at panlalawigang piitan sa pangangasiwa nina Arkitekto George Fenhagen at Ralph H. Doane sa panunungkulan ni Gobernador Victor Eco, 1915 - 1917. Itinayo ang monumento ni Jose Rizal sa harapan ng kapitolyo sa pangangasiwa ni Arkitekto Juan Arellano sa ilalim ng administrasyon ni Gobernador Bernabe Flores Palma, 1923."
+            }
+        ],
+        "images": [
+            "Kapitolyo ng Sorsogon NHCP historical marker.webp"
+        ],
+        "vicinity": [
+            "Kapitolyo ng Sorsogon historical marker (4).jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q57446477",
+                "label": "Sorsogon Provincial Capitol"
+            }
+        ],
+        "slug": "capitol-of-sorsogon",
+        "photo": null
+    },
+    "Q105944738": {
+        "qid": "Q105944738",
+        "name": "Restoration Marker",
+        "titles": [
+            {
+                "text": "Restoration Marker",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "sorsogon",
+        "province_name": "Sorsogon",
+        "region": "Bicol Region",
+        "town": "Sorsogon City",
+        "district": null,
+        "place": "Museo Sorsogon",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 12.97217,
+        "lng": 124.00185,
+        "x": 728.39,
+        "y": 878.25,
+        "date": "2021-03-12",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "The old provincial jail in Sorsogon City, considered an Important Cultural Property under Republic Act No. 10066, was restored by the Department of Public Works and Highways. The restoration works were done by Centerways Construction and Development, Incorporated. Its conversion into a local museum was undertaken by the National Historical Commission of the Philippines and its curatorial works were done by Centrex Corporation. On 12 March 2021, the National Historical Commission of the Philippines represented by Chairman Rene R. Escalante turned over the new Museo Sorsogon to the Province of Sorsogon represented by Governor Francis Joseph G. Escudero. This event was witnessed by Deputy Speaker Evelina G. Escudero and Sorsogon City Mayor Ma. Ester E. Hamor."
+            }
+        ],
+        "images": [
+            "Restoration Marker historical marker (Museo Sorsogon).webp"
+        ],
+        "vicinity": [
+            "Restoration Marker of the Old Sorsogon Provincial Jail (1).jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q105944710",
+                "label": "Museo Sorsogon"
+            }
+        ],
+        "slug": "restoration-marker",
+        "photo": null
+    },
+    "Q103912599": {
+        "qid": "Q103912599",
+        "name": "Salvador Escudero Sr.",
+        "titles": [
+            {
+                "text": "Salvador Escudero Sr.",
+                "lang": "tl",
+                "subtitle": "1887-1978"
+            }
+        ],
+        "province": "sorsogon",
+        "province_name": "Sorsogon",
+        "region": "Bicol Region",
+        "town": "Sorsogon City",
+        "district": null,
+        "place": null,
+        "street": "Philippine National Police Provincial Headquarters, Camp Salvador Escudero Sr., Eternidad Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 12.971106,
+        "lng": 124.007539,
+        "x": 728.98,
+        "y": 878.36,
+        "date": "2020-08-15",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Gerilya at lingkod-bayan. Isinilang sa Casiguran, Sorsogon, 7 Marso 1887. Nanungkulan bilang konsehal at alkalde ng Casiguran, 1912. Itinalagang gobernador ng Sorsogon, 1941. Pinamunuan ang Escudero unit sa ilalim ng Southern Bicol Area Command noong Ikalawang Digmaang Pandaigdig. Hinirang bilang koronel at pinuno ng rehimyento ng Sorsogon na inatasang itatag ang Filipino - American irregular troops sa lalawigan, 1943. Lihim na nagpadala ng impormasyon sa mga puwersang Amerikano noong kasagsagan ng Ikalawang Digmaang Pandaigdig. Nahalal na gobernador at pinagtuunan ang kapayapaan at kaayusan sa lalawigan ng Sorsogon, 1946 - 1955. Yumao, 27 Disyembre 1978."
+            }
+        ],
+        "images": [
+            "Salvador Escudero Sr. (1887-1978) historical marker 01.jpg"
+        ],
+        "vicinity": [
+            "Salvador Escudero Sr. (1887-1978) historical marker 02.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q103913299",
+                "label": "Salvador Escudero Sr."
+            }
+        ],
+        "slug": "salvador-escudero-sr",
+        "photo": null
+    }
+}

@@ -1,0 +1,94 @@
+{
+    "Q56089708": {
+        "qid": "Q56089708",
+        "name": "Ruins of Kuta Church",
+        "titles": [
+            {
+                "text": "Mga Guho ng Simbahang Kuta",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "oriental-mindoro",
+        "province_name": "Oriental Mindoro",
+        "region": "MIMAROPA",
+        "town": "Bongabong",
+        "district": null,
+        "place": "Kuta Church Ruins",
+        "street": "Sitio Kuta, Brgy. Anilao",
+        "country": "Philippines",
+        "address": null,
+        "lat": 12.723281,
+        "lng": 121.512289,
+        "x": 473.06,
+        "y": 904.43,
+        "date": "2013-05-08",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Unang napahayag sa Libro de Registros ng mga Rekoleto noong 1737 ang misyon ng Bongabong. Nagsilbing Plaza de Armas kung saan ang mga mamamayan ng misyon ay nagkubli tuwing panahon ng pananalakay. Nasira ang mga ito noong 1753 at 1754 noong sumalakay ang mga Muslim dahil sa kanilang patuloy na pagtutol sa pananakop ng mga dayuhang Espanyol. Halimbawa ang mga guho ng pagsasama-sama ng katangiang simbahan at kuta. Ipinahayag na Pambansang Palatandaang Pangkasaysayan, 25 Hunyo 2012."
+            }
+        ],
+        "images": [
+            "Mga Guho ng Simbahang Kuta historical marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q56090701",
+                "label": "Kuta Church Ruins",
+                "wiki": "https://en.wikipedia.org/wiki/Kuta_Church_Ruins"
+            }
+        ],
+        "slug": "ruins-of-kuta-church",
+        "photo": null
+    },
+    "Q67175777": {
+        "qid": "Q67175777",
+        "name": "Church of Calapan",
+        "titles": [
+            {
+                "text": "Church of Calapan",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "oriental-mindoro",
+        "province_name": "Oriental Mindoro",
+        "region": "MIMAROPA",
+        "town": "Calapan",
+        "district": null,
+        "place": "Calapan Cathedral",
+        "street": "A. Bonifacio Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.414472,
+        "lng": 121.180217,
+        "x": 439,
+        "y": 831.65,
+        "date": "1952",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Founded 1679 by Fr. Diego de la Madre de Dios, Agustinian Recollect. Fortified with stone wall; two watchtowers and twenty canons. Attacked by Moros, 23 October 1754, who captured Andres de Jesus y Maria and many people taking refuge therein. Burnt, August, 1881. Reconstructed 1887. Occupied by the Revolutionists, 1898; by the Americans, 1945; turned over to the Filipinos, 1945."
+            }
+        ],
+        "images": [
+            "Church of Calapan PHC historical marker.jpg"
+        ],
+        "vicinity": [
+            "Calapan Church historical marker location 2.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q67175825",
+                "label": "Calapan Cathedral",
+                "wiki": "https://en.wikipedia.org/wiki/Calapan_Cathedral"
+            }
+        ],
+        "slug": "church-of-calapan",
+        "photo": null
+    }
+}

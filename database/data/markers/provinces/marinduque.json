@@ -1,0 +1,561 @@
+{
+    "Q63107779": {
+        "qid": "Q63107779",
+        "name": "Battle of Paye",
+        "titles": [
+            {
+                "text": "Labanan sa Paye",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "marinduque",
+        "province_name": "Marinduque",
+        "region": "MIMAROPA",
+        "town": "Boac",
+        "district": null,
+        "place": null,
+        "street": "Brgy. Balimbing",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.42952,
+        "lng": 121.88406,
+        "x": 511.19,
+        "y": 830.07,
+        "date": "2000",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Naganap sa pook na ito ang pangalawang labanan sa Marinduque ng Digmaang Pilipino - Amerikano noong Hulyo 31, 1900. Nagwagi ang Second Guerilla Unit (bahagi ng dating Second Company, Infantry Battalion), Marinduque Revolutionary Force, na nakatalaga sa rehiyon Boac - Mogpog sa pamumuno ni Kapitan Teofilo Roque laban sa Company A, Twenty-Ninth Infantry, United States Volunteers, na may garison sa Boac sa pamununo ni Tenyente William S. Wells, Jr. Nabihag ng mga Pilipino ang 2 kabong Amerikano at 1 sibilyang Ingles."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q115917545",
+                "label": "Battle of Paye",
+                "wiki": "https://en.wikipedia.org/wiki/Battle_of_Paye"
+            }
+        ],
+        "slug": "battle-of-paye",
+        "photo": null
+    },
+    "Q139801053": {
+        "qid": "Q139801053",
+        "name": "Casa Narvas",
+        "titles": [
+            {
+                "text": "Casa Narvas",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "marinduque",
+        "province_name": "Marinduque",
+        "region": "MIMAROPA",
+        "town": "Boac",
+        "district": null,
+        "place": "Casa Narvas",
+        "street": "Governor D. Reyes Street cor. Del Mundo Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.44844,
+        "lng": 121.83949,
+        "x": 506.61,
+        "y": 828.07,
+        "date": "2025",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Declared a Heritage House by the National Historical Institute, 26 April 2007."
+            }
+        ],
+        "images": [
+            "Casa Narvas NHCP historical marker (2025).webp"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q43225767",
+                "label": "Casa Narvas"
+            }
+        ],
+        "slug": "casa-narvas",
+        "photo": null
+    },
+    "Q43282847": {
+        "qid": "Q43282847",
+        "name": "Church of Boac",
+        "titles": [
+            {
+                "text": "Simbahan ng Boac",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "marinduque",
+        "province_name": "Marinduque",
+        "region": "MIMAROPA",
+        "town": "Boac",
+        "district": null,
+        "place": "Boac Cathedral",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.44856,
+        "lng": 121.84185,
+        "x": 506.86,
+        "y": 828.06,
+        "date": "1972",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Dambana ng Banal na Ina ng Biglang Awa na itinayo noong 1792. Naniniwala ang mga tao na siya ang nagligtas sa pagsalakay ng mga Moro noong ika-18 dantaon. Dito binindisyunan ang bandila ng himagsikan na dala ni Canuto Vargas noong 1899. Ang pari ng parokya, Saturnino Trinidad, ay tumulong kay Kapitan H. H. Bandholtz, U.S.A. sa pagpapasuko kay Koronel Maximo Abad at sa 300 manghihimagsik."
+            }
+        ],
+        "images": [
+            "Simbahan ng Boac.jpg"
+        ],
+        "vicinity": [
+            "Cathedral of Boac, Facade.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q43283006",
+                "label": "Boac Cathedral",
+                "wiki": "https://en.wikipedia.org/wiki/Boac_Cathedral"
+            }
+        ],
+        "slug": "church-of-boac",
+        "photo": null
+    },
+    "Q43282748": {
+        "qid": "Q43282748",
+        "name": "Freedom Park",
+        "titles": [
+            {
+                "text": "Liwasan ng Kalayaan",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "marinduque",
+        "province_name": "Marinduque",
+        "region": "MIMAROPA",
+        "town": "Boac",
+        "district": null,
+        "place": null,
+        "street": "Mercader Street cor. 1 de Noviembre Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.44778,
+        "lng": 121.83987,
+        "x": 506.65,
+        "y": 828.14,
+        "date": "1975-12-06",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Dating kinatatayuan ng Casa Real noong panahon ng mga Kastila at pagkatapos ay naging Presidencia, sa pook na ito pinatay ang mga rebolusyonaryong kinabibilangan nina Kapitan Hermenegildo Flores at Remigio Medina noong 1897[.] Dito rin nilagdaan ni Koronel Maximo Abad at Kapitan H.H. Bandholtz noong ika-25 ng Abril 1901 ang kasunduang nagwakas sa Digmaang Pilipino - Amerikano sa Marinduque."
+            }
+        ],
+        "images": [
+            "Liwasan ng Kalayaan NHI historical marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [],
+        "slug": "freedom-park",
+        "photo": null
+    },
+    "Q55506318": {
+        "qid": "Q55506318",
+        "name": "Mark of the 100th Year of Founding",
+        "titles": [
+            {
+                "text": "Tanda ng Ika-Sandaang Taong Pagkakatatag",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "marinduque",
+        "province_name": "Marinduque",
+        "region": "MIMAROPA",
+        "town": "Boac",
+        "district": null,
+        "place": "Marinduque National High School",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.44608,
+        "lng": 121.83984,
+        "x": 506.65,
+        "y": 828.32,
+        "date": "2014-09-24",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Nagsimula bilang Boac High School, 1913. Nanguna sa pagtataguyod ng sekondaryang edukasyon sa Marinduque. Kalauna’y tinawag na Marinduque High School at Marinduque Provincial High School. Nagsilbing garison ng mga Hapon. Sinunog ng mga gerilya at mga sundalong Amerikano noong Ikalawang Digmaang Pandaigdig. Naging Marinduque National High School, 1982."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q55506367",
+                "label": "Marinduque National High School",
+                "wiki": "https://en.wikipedia.org/wiki/Marinduque_National_High_School"
+            }
+        ],
+        "slug": "mark-of-the-100th-year-of-founding",
+        "photo": null
+    },
+    "Q43302082": {
+        "qid": "Q43302082",
+        "name": "Museum and Library of Boac",
+        "titles": [
+            {
+                "text": "Museo at Aklatan ng Boac",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "marinduque",
+        "province_name": "Marinduque",
+        "region": "MIMAROPA",
+        "town": "Boac",
+        "district": null,
+        "place": null,
+        "street": "Mercader Street cor. 1 de Noviembre Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.44767,
+        "lng": 121.84006,
+        "x": 506.67,
+        "y": 828.15,
+        "date": "2002",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Dating Escuela de Niños, ang pinakamatandang paaralan ng Katoliko Romano sa Marinduque. Ginamit ang bahagi bilang carcel nang masunog ang Casa Real, 1856. Ginawa ang isa sa mga silid para sa cuadrillos, 1887. Ipinaayos bilang sangay ng Casa Real, 1891. Tribunal ng pamahalaang Kastila at Presidencia ng Himagsikang Pilipino. Muling ipinatayo bilang museo at aklatan, 1987."
+            }
+        ],
+        "images": [
+            "Museo at Aklatan ng Boac NHI historical marker.webp"
+        ],
+        "vicinity": [],
+        "commemorates": [],
+        "slug": "museum-and-library-of-boac",
+        "photo": null
+    },
+    "Q43282120": {
+        "qid": "Q43282120",
+        "name": "Noble Home of Captain Piroco",
+        "titles": [
+            {
+                "text": "Maharlikang Tahanan ni Kapitan Piroco",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "marinduque",
+        "province_name": "Marinduque",
+        "region": "MIMAROPA",
+        "town": "Boac",
+        "district": null,
+        "place": "house of Pedro Lardizabal",
+        "street": "Governor D. Reyes Street cor. Magsaysay Drive",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.44835,
+        "lng": 121.83924,
+        "x": 506.59,
+        "y": 828.08,
+        "date": "1973-02-23",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Ari ng Kapitan Munisipal Pedro Lardizabal, lalong kilala sa taguring Kapital Piroco. Dito nakipagpanayam si William H. Taft, tagapangulo ng Komisyon ng Pilipinas, sa mga tanyag na mamamayan noong ika-13 ng Marso, 1901. Sa pamamagitan ni Eduardo Nepomuceno, tagapagsalita, hiniling nilang ang Marinduque ay maging hiwalay na lalawigan. Ang pamahalaang sibil ng lalawigan ay itinatag dito ni Ricardo Paras, Sr., ang unang gobernador. Itinalaga siya sa tungkulin ni W. H. Taft."
+            }
+        ],
+        "images": [],
+        "vicinity": [
+            "Maharlikang Tahanan ni Kapitan Piroco 02.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q43282283",
+                "label": "house of Pedro Lardizabal"
+            }
+        ],
+        "slug": "noble-home-of-captain-piroco",
+        "photo": null
+    },
+    "Q43267842": {
+        "qid": "Q43267842",
+        "name": "Pilar Hidalgo Lim",
+        "titles": [
+            {
+                "text": "Pilar Hidalgo Lim",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "marinduque",
+        "province_name": "Marinduque",
+        "region": "MIMAROPA",
+        "town": "Boac",
+        "district": null,
+        "place": "Boac Municipal Hall",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.44684,
+        "lng": 121.84169,
+        "x": 506.84,
+        "y": 828.24,
+        "date": "1982-05-24",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Ipinanganak sa Boac, Marinduque, 24 Mayo 1893. Balediktoryan, Manila High School, 1910. Unang babaeng nagtapos nang may karangalan, UP, 1913. Mga titulong pandangal: K.S. sa Gawaing Panlipunan, CEU, 1949; Doktor sa Pagtuturo, DLSC, 1964, at PWU, 1967. Maybahay ng bayaning si Hen. Vicente Lim. Nanguna, pagboto ng mga babae at rehabilitasyon ng mga salanta. Pangulo: NFWC, 1931 - 41; GSP, 1957 - 63; PFRD, 1949 - 51, 1953 - 57; CEU, 1953 - 73. Tumanggap ng pinakatanging gawad: Alumna, UP 1955; Ina, NFWC, 1960; Dakilang Guro, 1968; Anak ng Boac, Marinduque, 1973. Namatay, 10 Disyembre 1973."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q7193777",
+                "label": "Pilar Hidalgo-Lim",
+                "wiki": "https://en.wikipedia.org/wiki/Pilar_Hidalgo-Lim"
+            }
+        ],
+        "slug": "pilar-hidalgo-lim",
+        "photo": null
+    },
+    "Q43264019": {
+        "qid": "Q43264019",
+        "name": "Port of Laylay, Boac",
+        "titles": [
+            {
+                "text": "Puwerto ng Laylay, Boac",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "marinduque",
+        "province_name": "Marinduque",
+        "region": "MIMAROPA",
+        "town": "Boac",
+        "district": null,
+        "place": null,
+        "street": "Circumferential Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.43554,
+        "lng": 121.81892,
+        "x": 504.5,
+        "y": 829.43,
+        "date": "2015-06-04",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Nagsilbing pangunahing daungan ng bayan ng Boac mula noong ika-19 na dantaon. Ginamit na pantalan ng mga bapor na naghahatid ng mga pasahero, kargada, at lokal na produkto ng Marinduque papuntang Maynila at mga karatig pook. Ginamit na daungan ng mga rebolusyonaryong Pilipino, 1896 at 1898. Itinayo ang kongkretong daungan noong ika-20 dantaon."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [],
+        "slug": "port-of-laylay-boac",
+        "photo": null
+    },
+    "Q63107829": {
+        "qid": "Q63107829",
+        "name": "Ricardo M. Paras, Jr.",
+        "titles": [
+            {
+                "text": "Ricardo M. Paras, Jr.",
+                "lang": "tl",
+                "subtitle": "(1891-1984)"
+            }
+        ],
+        "province": "marinduque",
+        "province_name": "Marinduque",
+        "region": "MIMAROPA",
+        "town": "Boac",
+        "district": null,
+        "place": null,
+        "street": "Regional Trial Court Building, Provincial Capitol Compound, Marinduque Circumferential Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.442375,
+        "lng": 121.828077,
+        "x": 505.44,
+        "y": 828.71,
+        "date": "2003",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Punong Mahistrado ng Kataas-taasang Hukuman ng Pilipinas. Dalubhasa sa Batas. Ipinanganak sa Boac, Marinduque, 17 Pebrero 1891. Naglingkod sa mga lalawigan ng Samar, Ilocos Sur, Abra at Pangasinan. Nagretiro, 17 Pebrero 1961. Kilala sa kanyang mga aklat at sulatin ukol sa Hurisprudensya ng Pilipinas. Yumao, 10 Oktubre 1984."
+            }
+        ],
+        "images": [
+            "Ricardo M. Paras, Jr. NHI historical marker.webp"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q7322765",
+                "label": "Ricardo Paras",
+                "wiki": "https://en.wikipedia.org/wiki/Ricardo_Paras"
+            }
+        ],
+        "slug": "ricardo-m-paras-jr",
+        "photo": null
+    },
+    "Q43276986": {
+        "qid": "Q43276986",
+        "name": "Salvador del Mundo",
+        "titles": [
+            {
+                "text": "Salvador del Mundo",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "marinduque",
+        "province_name": "Marinduque",
+        "region": "MIMAROPA",
+        "town": "Boac",
+        "district": null,
+        "place": "Boac Municipal Hall",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.44676,
+        "lng": 121.84153,
+        "x": 506.82,
+        "y": 828.25,
+        "date": "1982-05-24",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Ipinanganak sa Boac, Marinduque, 28 Oktubre 1902, Batsilyer sa Agham sa Kimika, summa cum laude, U.P., 1925; Dalubhasa sa Agham, Berlin, 1932; at Doktor sa Pilosopiya, U.S.T., 1934. Pensyonado ng pamahalaan sa Hapon at Alemanya; Punong Kimiko, Laboratoryo ng Seramika, Kawanihan ng Agham; Tagapamahalang Pamproduksyon, Ceramics Industries of the Philippines; at Propesor na Tagapanayam, U.P. at U.S.T. Inihalal na kasapi dahil sa kanyang mahahalagang pananaliksik pang-agham, Deutsche Keramische Gesellschaft, Berlin, at Philippine Scientific Society. Namatay, 13 Pebrero 1945."
+            }
+        ],
+        "images": [
+            "Salvador del Mundo Historical Marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q43277880",
+                "label": "Salvador del Mundo",
+                "wiki": "https://en.wikipedia.org/wiki/Salvador_del_Mundo_(chemist)"
+            }
+        ],
+        "slug": "salvador-del-mundo",
+        "photo": null
+    },
+    "Q43267173": {
+        "qid": "Q43267173",
+        "name": "Station Balanacan",
+        "titles": [
+            {
+                "text": "Station Balanacan",
+                "lang": "en",
+                "subtitle": "Datum Origin of the Luzon Datum of 1911"
+            }
+        ],
+        "province": "marinduque",
+        "province_name": "Marinduque",
+        "region": "MIMAROPA",
+        "town": "Mogpog",
+        "district": null,
+        "place": null,
+        "street": "Station Balanacan, Mt. Mataas, Brgy. Hinanggayon",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.56019,
+        "lng": 121.86897,
+        "x": 509.64,
+        "y": 816.29,
+        "date": "2011-08-09",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Dito itinatag (Latitud: 13° 33′ 41″.000 N; Longhitud: 121° 52′ 03″.000 E; Clarke Spheroid 1866) ni O.W. Ferguson, United States Coast and Geodetic Survey (USCGS) na pangunahing geodetic station para sa triangulation network ng Pilipinas, 1906. Itinalagang origin ng Luzon Datum na itinatag ni E.R. Frisby sa pamamagitan ng batong muhon sa mismong punto ng orihen, 1911. Naging batayan ng mga sumunod na kwenta ng eksaktong latitud at longhitud ng mga posisyon sa lahat ng panig ng Pilipinas. Inangkop ang dato nito ng United States Coast Guard and Geodetic Survey (USCGS), 1911; ng Bureau of Coast and Geodetic Survey (BCGS) ng Pilipinas, 1950; at ng National Mapping and Resource Information Authority (NAMRIA), 1987. Patuloy na nagsisilbing datum origin sa kabila ng pagtaas sa antas ng Philippine Reference System of 1992 (PRS92)."
+            }
+        ],
+        "images": [
+            "Station Balanacan historical marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q23020282",
+                "label": "Luzon Datum of 1911",
+                "wiki": "https://en.wikipedia.org/wiki/Luzon_Datum_of_1911"
+            }
+        ],
+        "slug": "station-balanacan",
+        "photo": null
+    },
+    "Q42931575": {
+        "qid": "Q42931575",
+        "name": "The Battle of Pulang Lupa",
+        "titles": [
+            {
+                "text": "Ang Labanan sa Pulang Lupa",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "marinduque",
+        "province_name": "Marinduque",
+        "region": "MIMAROPA",
+        "town": "Torrijos",
+        "district": null,
+        "place": null,
+        "street": "Pulang Lupa Historical and Ecotourism Park, Brgy. Bolo",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.35847,
+        "lng": 122.09186,
+        "x": 532.5,
+        "y": 837.56,
+        "date": "2000-09-13",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Dito naganap ang madugong labanan ng Hukbong Pilipino sa pamumuno ni Tenyente - Koronel Maximo Abad at Hukbong Amerikano sa pamumuno ni Kapitan Devereux Shields noong Setyembre 13, 1900. Nagtagumpay ang mga Pilipino sa labanang ito.\n\nSa bisa ng Kautusan ng Pangulo Bilang 260, Agosto 1, 1973 na sinusugan ng Kautusan ng Pangulo Bilang 1505, Hunyo 11, 1978, ang pook na ito ay ipinahayag na Pambansang Palatandaang Makasaysayan noong Setyembre 24, 1991."
+            }
+        ],
+        "images": [
+            "Ang Labanan sa Pulang Lupa NHI historical marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q4872125",
+                "label": "Battle of Pulang Lupa",
+                "wiki": "https://en.wikipedia.org/wiki/Battle_of_Pulang_Lupa"
+            }
+        ],
+        "slug": "the-battle-of-pulang-lupa",
+        "photo": null
+    }
+}

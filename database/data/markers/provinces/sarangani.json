@@ -1,0 +1,45 @@
+{
+    "Q112250949": {
+        "qid": "Q112250949",
+        "name": "Batulaki quincentennial",
+        "titles": [
+            {
+                "text": "Batulaki",
+                "lang": "tl",
+                "subtitle": "Ruta ng Ekspedisyong Magallanes-Elcano sa Pilipinas"
+            }
+        ],
+        "province": "sarangani",
+        "province_name": "Sarangani",
+        "region": "SOCCSKSARGEN",
+        "town": "Glan",
+        "district": null,
+        "place": null,
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 5.56949,
+        "lng": 125.32677,
+        "x": 864.28,
+        "y": 1648.11,
+        "date": "2021-10-26",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Mula sa Benaian (tinatayang tangos ng Kamanga, Maasim, Lalawigan ng Sarangani), binaybay ng ekspedisyon ang Biraham Batolach (Batulaki, Glan, Lalawigan ng Sarangani) 26 Oktubre 1521. Nakaligtas ang ekspedisyon mula sa malakas na bagyo. Isinulat ni Antonio Pigafetta, tagapagtala ng ekspedisyon, na iniligtas sila nina San Elmo, Santa Clara at San Nicolas de Tolentino sa sakunang ito. Nilisan ang Batulaki, 27 Oktubre 1521.\n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-500 anibersaryo ng unang pag-ikot sa daigdig."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q1225170",
+                "label": "Magellan-Elcano expedition",
+                "wiki": "https://en.wikipedia.org/wiki/Magellan_expedition"
+            }
+        ],
+        "slug": "batulaki-quincentennial",
+        "photo": null
+    }
+}

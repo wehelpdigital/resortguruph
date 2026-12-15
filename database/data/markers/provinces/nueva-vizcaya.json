@@ -1,0 +1,92 @@
+{
+    "Q53637639": {
+        "qid": "Q53637639",
+        "name": "Jose Rizal",
+        "titles": [
+            {
+                "text": "Jose Rizal",
+                "lang": "tl",
+                "subtitle": "(1861-1896)"
+            }
+        ],
+        "province": "nueva-vizcaya",
+        "province_name": "Nueva Vizcaya",
+        "region": "Cagayan Valley",
+        "town": "Bayombong",
+        "district": null,
+        "place": null,
+        "street": "Bangan Hill National Park, Brgy. Casat",
+        "country": "Philippines",
+        "address": null,
+        "lat": 16.518623,
+        "lng": 121.141713,
+        "x": 435.05,
+        "y": 502.05,
+        "date": "2011-06-18",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Pambansang Bayani ng Pilipinas. Doktor, agrimensor, dalubwika, manunulat, makata, eskultor at pintor. Isinilang sa Calamba, Laguna, 19 Hunyo 1861. May-akda ng Noli me Tangere (1887) at El Filibusterismo (1891), mga nobelang higit pang nagpaalab sa mga Filipino na maghimagsik laban sa Espanya. Dinakip at ipinatapon sa Dapitan, Hilagang Mindanao, 6 Hulyo 1892. Nagboluntaryo bilang manggagamot ng puwersang Espanyol sa Cuba, 1896, nguni’t muling dinakip habang patungong Espanya sa bintang rebelyon. Binaril sa Bagumbayan (ngayo’y Liwasang Rizal), Maynila, 30 Disyembre 1896. Patuloy na inspirasyon para sa kalayaan at pagkabansang Filipino."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q1500",
+                "label": "José Rizal",
+                "wiki": "https://en.wikipedia.org/wiki/Jos%C3%A9_Rizal"
+            }
+        ],
+        "slug": "jose-rizal",
+        "photo": null
+    },
+    "Q53625913": {
+        "qid": "Q53625913",
+        "name": "Battle of Balete Pass",
+        "titles": [
+            {
+                "text": "Labanan sa Pasong Balete",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "nueva-vizcaya",
+        "province_name": "Nueva Vizcaya",
+        "region": "Cagayan Valley",
+        "town": "Santa Fe",
+        "district": null,
+        "place": "Balete Pass National Shrine",
+        "street": "Brgy. Tactac",
+        "country": "Philippines",
+        "address": null,
+        "lat": 16.13325,
+        "lng": 120.929986,
+        "x": 413.33,
+        "y": 543.24,
+        "date": "2005-05-13",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Pinangyarihan ng labanan sa pagitan ng mga Amerikano at mga Hapon upang makontrol ang Cagayan Valley, 21 Pebrero hanggang Mayo 1945. Sinalakay ng magkakasamang puwersa ng ika-25 Dibisyon ng Estados Unidos, mga gerilyang Pilipino na kasapi ng Luzon Guerilla Forces (LGAF) sa ilalim ni Kolonel Robert Lapham, at mga Tsino, at naitaboy ang pangkay ng Shobu ng mga Hapon na pinamunuan ni Heneral Tomoyuki Yamashita. Umurong ang nalalabing Hukbong Hapon sa Pasong Balete at nagtungo sa Gitnang Cordillera. Dumating ang unang patrulya ng mga Amerikano sa Pasong Balete, 9 Mayo 1945. Idineklarang bukas sa Allied Forces, 13 Mayo 1945. Pinanganlang Pasong Dalton bilang parangal kay Brigadyer Heneral James L. Dalton II na napatay ng isang sniper noong 16 Mayo 1945 habang nagsasagawa ng ibayong pagsisiyasat sa Pasong Balete makaraan ang labanan."
+            }
+        ],
+        "images": [
+            "Labanan sa Pasong Balete NHI historical marker.jpg"
+        ],
+        "vicinity": [
+            "Battle of Balete Pass view deck entry way with the historical marker.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q134451555",
+                "label": "Battle of Balete Pass",
+                "wiki": "https://en.wikipedia.org/wiki/Battle_of_Balete_Pass"
+            }
+        ],
+        "slug": "battle-of-balete-pass",
+        "photo": null
+    }
+}

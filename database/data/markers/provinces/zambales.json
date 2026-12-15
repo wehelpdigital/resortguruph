@@ -1,0 +1,477 @@
+{
+    "Q55723617": {
+        "qid": "Q55723617",
+        "name": "Castillejos",
+        "titles": [
+            {
+                "text": "Castillejos",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "zambales",
+        "province_name": "Zambales",
+        "region": "Central Luzon",
+        "town": "Castillejos",
+        "district": null,
+        "place": "Castillejos Municipal Hall",
+        "street": "Olongapo-Bugallon Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.9321,
+        "lng": 120.2001,
+        "x": 338.47,
+        "y": 671.11,
+        "date": "1955",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Originally the Pueblo de Uguic created in 1743. Present name adopted in 1863 in honor of the Marqués de Castillejos who distinguished himself in the battle of the valley of Castillejos in Spanish Morocco, Africa. A contingent of Castillejos residents joined the Revolutionary forces in capturing the Spanish troops in Zambales in 1896. The guerrillas under the command of Ramon Magsaysay dislodged the Japanese soldiers garrisoned at the Castillejos Airstrip on 26 January 1945, in preparation for the liberation of the town four days later."
+            }
+        ],
+        "images": [
+            "Castillejos PHC historical marker.jpg"
+        ],
+        "vicinity": [
+            "8306Castillejos National Highway Barangays 44.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q56561",
+                "label": "Castillejos",
+                "wiki": "https://en.wikipedia.org/wiki/Castillejos"
+            }
+        ],
+        "slug": "castillejos",
+        "photo": null
+    },
+    "Q55721704": {
+        "qid": "Q55721704",
+        "name": "Home of the Magsaysays",
+        "titles": [
+            {
+                "text": "Tahanan ng mga Magsaysay",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "zambales",
+        "province_name": "Zambales",
+        "region": "Central Luzon",
+        "town": "Castillejos",
+        "district": null,
+        "place": "President Ramon Magsaysay House",
+        "street": "National Highway, Brgy. Sta. Maria",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.9375,
+        "lng": 120.19614,
+        "x": 338.07,
+        "y": 670.53,
+        "date": "2002-08-31",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa bahay na ito ginugol ni Ramon Magsaysay, ikapitong Pangulo ng Republika ng Pilipinas at kilala sa taguring “The Guy,” ang mabungang taon ng kanyang buhay. Ipinamana niya ang mga katangian ng masikap na paggawa, pananagutang sibiko para sa pangkaraniwang tao at makabayang gawain para sa bayan at mga mamamayan.\n\nMuling ipinagawa ng mga inapo ng Pangulong Magsaysay, 1990. Napinsala nang malaki nang pumutok ang Bundok Pinatubo, Hunyo 1991, muling isinaayos ng Pambansang Suriang Pangkasaysayan, 1999."
+            }
+        ],
+        "images": [
+            "Tahanan ng mga Magsaysay NHI historical marker.webp"
+        ],
+        "vicinity": [
+            "RamonMagsaysayjf7462 01.JPG"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q117096",
+                "label": "Ramon Magsaysay",
+                "wiki": "https://en.wikipedia.org/wiki/Ramon_Magsaysay"
+            },
+            {
+                "qid": "Q55722310",
+                "label": "President Ramon Magsaysay House"
+            }
+        ],
+        "slug": "home-of-the-magsaysays",
+        "photo": null
+    },
+    "Q55383636": {
+        "qid": "Q55383636",
+        "name": "Iba",
+        "titles": [
+            {
+                "text": "Iba",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "zambales",
+        "province_name": "Zambales",
+        "region": "Central Luzon",
+        "town": "Iba",
+        "district": null,
+        "place": "Zambales Provincial Capitol",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 15.325861,
+        "lng": 119.981,
+        "x": 316,
+        "y": 629.27,
+        "date": "1956",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Originally the village of Paynaven; founded 1611 by the Recollect Missionaries Fr. Rodrigo de San Miguel and Fr. Andres del Espiritu Santo; formerly situated near Fort Playa Honda; transferred in 1680 by the Dominicans to this site and renamed Iba; later became capital of Zambales. Hometown of Juan Manday, member of Malolos Congress; Silverio Apostol, Acting Secretary of Agriculture, 1922; Gregorio Anonas, representative, 1928 - 33, manager, Metropolitan Water District, 1934 - 38 and NDC, 1938 - 46.\n\nBirthplace of RAMON MAGSAYSAY, President of the Philippines, 1953 - ·"
+            }
+        ],
+        "images": [
+            "Iba PHC historical marker.jpg"
+        ],
+        "vicinity": [
+            "IbaZambalesjf9191 08.JPG"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q117096",
+                "label": "Ramon Magsaysay",
+                "wiki": "https://en.wikipedia.org/wiki/Ramon_Magsaysay"
+            },
+            {
+                "qid": "Q56566",
+                "label": "Iba",
+                "wiki": "https://en.wikipedia.org/wiki/Iba,_Zambales"
+            }
+        ],
+        "slug": "iba",
+        "photo": null
+    },
+    "Q55383578": {
+        "qid": "Q55383578",
+        "name": "Provincial Building of Zambales",
+        "titles": [
+            {
+                "text": "Provincial Building of Zambales",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "zambales",
+        "province_name": "Zambales",
+        "region": "Central Luzon",
+        "town": "Iba",
+        "district": null,
+        "place": "Zambales Provincial Capitol",
+        "street": "Zambales Highway",
+        "country": "Philippines",
+        "address": null,
+        "lat": 15.325806,
+        "lng": 119.981,
+        "x": 316,
+        "y": 629.28,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "This building was constructed by the Spanish Civil Government in the years 1875 - 1878. The molave and yacal posts were cut in the forest near Dirita. Used as a provincial prison during the Spanish regime, it became the general headquarters of the Revolutionary Government of Zambales in 1899. A portion of the building has, ever since, been utilized as the seat of the Provincial Government. The front part was reconstructed in 1939."
+            }
+        ],
+        "images": [
+            "Provincial Building of Zambales PHC historical marker.jpg"
+        ],
+        "vicinity": [
+            "Interior wall of the Zambales Provincial Capitol with its historical marker and portrait photos of Vicente Magsaysay and Amor Deloso.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q55383619",
+                "label": "Zambales Provincial Capitol",
+                "wiki": "https://en.wikipedia.org/wiki/Zambales_Provincial_Building"
+            }
+        ],
+        "slug": "provincial-building-of-zambales",
+        "photo": null
+    },
+    "Q55721532": {
+        "qid": "Q55721532",
+        "name": "Ramon Magsaysay",
+        "titles": [
+            {
+                "text": "Ramon Magsaysay",
+                "lang": "tl",
+                "subtitle": "(1907-1957)"
+            }
+        ],
+        "province": "zambales",
+        "province_name": "Zambales",
+        "region": "Central Luzon",
+        "town": "Iba",
+        "district": null,
+        "place": null,
+        "street": "Magsaysay Avenue",
+        "country": "Philippines",
+        "address": null,
+        "lat": 15.327467,
+        "lng": 119.976992,
+        "x": 315.59,
+        "y": 629.1,
+        "date": "1989",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "‘Idolo ng Masa.’ Kilala sa tawag na ‘The Guy.’ Isinilang noong Agosto 31, 1907 sa Iba, Zambales. Nagkamit ng BSC, Jose Rizal College, Mandaluyong, Rizal. Pangkalahatang puno, Zambales Military District, 1942; panghukbong punong-lalawigan ng Zambales at itinaas sa pagka-medyor ni Heneral Douglas MacArthur, 1945; kinatawan, 1946 - 1950; Pangulo ng Pilipinas, 1953 - 1957, isa sa mga nagsikap upang mapagtibay ang Rogers Bill para sa mga beteranong Filipino at nagdala nito sa Pilipinas mula sa E.U. Sumupil ng mga Hukbalahap. Nagtatag ng President’s Action Committee (PCAC), National Rehabilitation and Resettlement Administration (NARRA), National Marketing Corporation (NAMARCO), at Land Tenure Administration (LTA). Namatay noong Marso 17, 1957."
+            }
+        ],
+        "images": [
+            "Ramon Magsaysay historical marker at Iba, Zambales.jpg"
+        ],
+        "vicinity": [
+            "Birthplace of Ramon Magsaysay, Iba, Zambales.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q117096",
+                "label": "Ramon Magsaysay",
+                "wiki": "https://en.wikipedia.org/wiki/Ramon_Magsaysay"
+            }
+        ],
+        "slug": "ramon-magsaysay",
+        "photo": null
+    },
+    "Q55383208": {
+        "qid": "Q55383208",
+        "name": "City of Olongapo",
+        "titles": [
+            {
+                "text": "City of Olongapo",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "zambales",
+        "province_name": "Zambales",
+        "region": "Central Luzon",
+        "town": "Olongapo",
+        "district": null,
+        "place": "Olongapo City Hall",
+        "street": "Rizal Avenue",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.842347,
+        "lng": 120.287639,
+        "x": 347.45,
+        "y": 680.63,
+        "date": "1966",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Subic Bay, Zambales became a U.S. Naval Station, 1901. Designated as a military reservation was the adjacent land from where a portion of the area grew the community of Olongapo and administered by the U.S. navy officials. Administration of Olongapo was turned over to the Republic of the Philippines by the United States Government, December 7, 1959. By virtue of Executive Order No. 366, Olongapo became a municipality and its local officials appointed.\n\nThe desire and aspirations of the citizens of Olongapo led by Mayor James L. Gordon became a fulfillment when Congressman Ramon Magsasaysay, Jr. sponsored H.B. No. 983 converting the municipality of Olongapo into a City. Approved by President Ferdinand E. Marcos, June 1, 1966 as Republic Act No. 4645, and the incumbent elective officials as the first city officials\n\nJames L. Gordon\nMayor\n\nJaime Guevara\nVice-Mayor\n\nCouncilors\nRemigio Tierro\nAlfredo de Perio, Jr.\nMarciano Solis\nFloro Cruz\nCornelio O. Cardenas\nLeonoro Pardo\nAgustin Elane\nHector Ruiz (appointed)\nVice Macario Macaraeg (deceased)"
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q56759",
+                "label": "Olongapo",
+                "wiki": "https://en.wikipedia.org/wiki/Olongapo"
+            }
+        ],
+        "slug": "city-of-olongapo",
+        "photo": null
+    },
+    "Q55100819": {
+        "qid": "Q55100819",
+        "name": "Naval Base of Subic Bay",
+        "titles": [
+            {
+                "text": "Himpilang Pandagat ng Look ng Subic",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "zambales",
+        "province_name": "Zambales",
+        "region": "Central Luzon",
+        "town": "Olongapo",
+        "district": null,
+        "place": "Subic Spanish gate",
+        "street": "Sampson Road cor. Dewey Avenue",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.81749,
+        "lng": 120.28344,
+        "x": 347.02,
+        "y": 683.27,
+        "date": "2013-11-26",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Isang sentro ng kalakalan bago dumating ang mga Espanyol. Idineklarang daungang pandagat ng Hari ng Espanya, 1884. Sinimulan ang pagpapatayo ng arsenal at istasyong pandagat, 1885. Pansamantalang nakuha ng puwersang Pilipino, 1898. Ngunit napasailalim sa mga Amerikano, 1899. Nasakop ng mga Hapon, 1941 at nabawi ng Amerikano, 1945. Muling pinamahalaan ng mga Amerikano alinsunod sa Military Bases Agreement ng Pilipinas at Estados Unidos, 1947 - 1991. Nasalanta sa pagputok ng bulkang Pinatubo, 1991. Tuluyang nilisan ng mga Amerikano nang hindi pinagtibay ng Senado ang bagong Military Bases Agreement, 1992. Naging Special Economic and Freeport Zone sa pamamahala ng Subic Bay Metropolitan Authority, 13 Marso 1992."
+            }
+        ],
+        "images": [
+            "Naval Base of Subic Bay historical marker 03.jpg"
+        ],
+        "vicinity": [
+            "Naval Base of Subic Bay historical marker 02.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q1458014",
+                "label": "Naval Base Subic Bay",
+                "wiki": "https://en.wikipedia.org/wiki/U.S._Naval_Base_Subic_Bay"
+            }
+        ],
+        "slug": "naval-base-of-subic-bay",
+        "photo": null
+    },
+    "Q55365894": {
+        "qid": "Q55365894",
+        "name": "San Antonio",
+        "titles": [
+            {
+                "text": "San Antonio",
+                "lang": "en",
+                "subtitle": "(Pamisaraoan)"
+            }
+        ],
+        "province": "zambales",
+        "province_name": "Zambales",
+        "region": "Central Luzon",
+        "town": "San Antonio",
+        "district": null,
+        "place": "San Antonio Central School",
+        "street": "National Highway",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.949025,
+        "lng": 120.0883,
+        "x": 327.01,
+        "y": 669.31,
+        "date": "1950",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Explored and settled by Ilocano pioneers from Paoay, Ilocos Norte, 1830. Named Barrio Pamisaraoan, 1836. Became a municipality, 12 May 1849. Witnessed the surrender of the Zambales Spanish forces to the Philippine Revolutionary Army at Annaoangen mountain, June, 1898, and their rout march to the plaza in front of the first Casa Tribunal located on this spot. Occupied by the Japanese, 1942. Liberated by the XI Corps of the Allied Armed Forces that landed at Ua, 29 January 1945."
+            }
+        ],
+        "images": [
+            "San Antonio (Pamisaraoan) historical marker.jpg"
+        ],
+        "vicinity": [
+            "San Antonio Pamisaraoan marker vicinity.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q56581",
+                "label": "San Antonio",
+                "wiki": "https://en.wikipedia.org/wiki/San_Antonio,_Zambales"
+            }
+        ],
+        "slug": "san-antonio",
+        "photo": null
+    },
+    "Q55365118": {
+        "qid": "Q55365118",
+        "name": "Teodoro R. Yangco",
+        "titles": [
+            {
+                "text": "Teodoro R. Yangco",
+                "lang": "tl",
+                "subtitle": "(1861-1939)"
+            }
+        ],
+        "province": "zambales",
+        "province_name": "Zambales",
+        "region": "Central Luzon",
+        "town": "San Antonio",
+        "district": null,
+        "place": "San Antonio Municipal Hall",
+        "street": "National Highway",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.948294,
+        "lng": 120.08965,
+        "x": 327.14,
+        "y": 669.39,
+        "date": "2005",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Pilantropo at mangangalakal. Isinilang sa San Antonio, Zambales, 9 Nobyembre 1861. Nagtapos sa Ateneo ng Rachiller en Artes at abogasya sa Universidad de Santo Tomas. Nagtapos ng komersyo sa Ealing College, London, 1886. Nagtatag ng sariling kumpanya at pagawaan ng mga barkong pampasahero. May-ari ng Bazaar Siglo XX na bumibili at nagtitinda ng pangkalahatang kalakal. Nanungkulan bilang Filipino Resident Commissioner sa Washington, D.C. 1917 - 1920, kung saan nakatulong siya sa pagpasa ng batas sa taripang katig sa mga produktong galing sa Pilipinas. Aktibo sa pagsulong sa mga proyektong pangkawang gawa. Presidente ng ilang institusyong pangsibiko tulad ng Young Men’s Christian Association, Kapisanang Laban sa Tuberkolosis, at Gota de Leche. Tinaguriang Ama ng Y.M.C.A. Namatay, 20 Abril 1939."
+            }
+        ],
+        "images": [
+            "Teodoro Yangco Monument & Marker in front of the San Antonio Town Hall in Zambales (cropped).jpg"
+        ],
+        "vicinity": [
+            "San Antonio Municipal Hall with the Teodoro Yangco bust and historical marker.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q2308718",
+                "label": "Teodoro R. Yangco",
+                "wiki": "https://en.wikipedia.org/wiki/Teodoro_R._Yangco"
+            }
+        ],
+        "slug": "teodoro-r-yangco",
+        "photo": null
+    },
+    "Q78833435": {
+        "qid": "Q78833435",
+        "name": "Philippine Merchant Marine Academy",
+        "titles": [
+            {
+                "text": "Philippine Merchant Marine Academy",
+                "lang": "en",
+                "subtitle": "(1820)"
+            }
+        ],
+        "province": "zambales",
+        "province_name": "Zambales",
+        "region": "Central Luzon",
+        "town": "San Narciso",
+        "district": null,
+        "place": "Philippine Merchant Marine Academy",
+        "street": "Brgy. Natividad",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.999903,
+        "lng": 120.072811,
+        "x": 325.42,
+        "y": 663.91,
+        "date": "1974",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Pinasinayaan bilang Escuela Nautica de Manila noong Abril 5, 1820. Naging Nautical School noong panahon ng Amerikano. Ipininid nang ilang taon, muling binuksan noong 1913 at isinama sa Philippine School of Arts and Trades sa Daang Arroceros. Inihiwalay dito at ginawang Philippine Nautical School sa Daang Roberts, Pasay. Ginawang Philippine Merchant Marine Academy noong 1963. Inilipat sa Fort Bonifacio noong Enero, 1969."
+            }
+        ],
+        "images": [
+            "Philippine Merchant Marine Academy NHC historical marker.webp"
+        ],
+        "vicinity": [
+            "Philippine Merchant Marine Academy (1820) historical marker 2.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q7185162",
+                "label": "Philippine Merchant Marine Academy",
+                "wiki": "https://en.wikipedia.org/wiki/Philippine_Merchant_Marine_Academy"
+            }
+        ],
+        "slug": "philippine-merchant-marine-academy",
+        "photo": null
+    }
+}

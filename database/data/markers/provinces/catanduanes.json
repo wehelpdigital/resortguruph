@@ -1,0 +1,90 @@
+{
+    "Q46540162": {
+        "qid": "Q46540162",
+        "name": "Batalay Shrine",
+        "titles": [
+            {
+                "text": "Dambana sa Batalay",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "catanduanes",
+        "province_name": "Catanduanes",
+        "region": "Bicol Region",
+        "town": "Bato",
+        "district": null,
+        "place": "Batalay Shrine",
+        "street": "Brgy. Batalay",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.58815,
+        "lng": 124.31532,
+        "x": 760.55,
+        "y": 813.34,
+        "date": "1973-04-27",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Bilang pagpapahalaga sa mga kaugaliang katutubo na nagpasalin-salin sa mga henerasyon ng mga taga-Katandungan at upang gunitain ang Agustinong si Padre Diego de Herrera, ang unang misyonerong Kristiyano ng ekspedisyong Legazpi - Urdaneta na inilibing sa pook na ito noong 1576. Dinadalaw ng mga manlalakbay pangrelihiyon sa buong lalawigan ng Catanduanes.\n\nInihayag ng obispo ng Lungsod ng Legazpi na isang Diocesan Shrine ng Banal na Krus noong Abril 1, 1973."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q46540564",
+                "label": "Batalay Shrine"
+            }
+        ],
+        "slug": "batalay-shrine",
+        "photo": null
+    },
+    "Q112238454": {
+        "qid": "Q112238454",
+        "name": "Church of Bato",
+        "titles": [
+            {
+                "text": "Simbahan ng Bato",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "catanduanes",
+        "province_name": "Catanduanes",
+        "region": "Bicol Region",
+        "town": "Bato",
+        "district": null,
+        "place": "Bato Church",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.61002,
+        "lng": 124.29698,
+        "x": 758.66,
+        "y": 811.03,
+        "date": "2022-05-17",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinatag ng mga Pransiskano sa pangunguna ni Obispo Juan Antonio de Lilio, OFM, ng Diyosesis ng Nueva Caceres bilang parokya sa ilalim ng patronato ni San Juan Bautista at pinagawa ni Padre Francisco Raymundo ang unang simbahang yari sa kahoy, 1830. Itinayo ang kasalukuyang simbahang hugis krus na yari sa bato at korales, 22 Hulyo 1852. Natapos ang harapan, 1883. Nalipat sa pamamahala ng Diyosesis ng Virac, 1974. Isinaayos matapos mapinsala ng mga malalakas na bagyong Sening, 1970; Rosing, 1995; Loleng, 1998; at Rolly, 2020. Muling isinaayos ng Pambansang Komisyong Pangkasaysayan ng Pilipinas, 2020 at 2022."
+            }
+        ],
+        "images": [
+            "Simbahan ng Bato NHCP historical marker.jpg"
+        ],
+        "vicinity": [
+            "Bato Church main entrance and historical marker.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q112238999",
+                "label": "Bato Church"
+            }
+        ],
+        "slug": "church-of-bato",
+        "photo": null
+    }
+}

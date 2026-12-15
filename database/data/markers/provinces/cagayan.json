@@ -1,0 +1,452 @@
+{
+    "Q52387913": {
+        "qid": "Q52387913",
+        "name": "Church of Camalaniugan",
+        "titles": [
+            {
+                "text": "Church of Camalaniugan",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "cagayan",
+        "province_name": "Cagayan",
+        "region": "Cagayan Valley",
+        "town": "Camalaniugan",
+        "district": null,
+        "place": "Camalaniugan Church",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 18.27158,
+        "lng": 121.67581,
+        "x": 489.83,
+        "y": 313.64,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "The ecclesiastical administration of Camalaniugan was accepted by the Dominicans on June 15, 1596. The Church and the Convent were destroyed by fire in 1719. They were rebuilt but were destroyed again by the typhoon of October 7, 1845. The silk weaving industry received great impetus when the parish priest, Rev. Francisco Rojano, O.P., introduced European looms in 1737."
+            }
+        ],
+        "images": [
+            "Church of Camalaniugan Cagayan.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q52388104",
+                "label": "Camalaniugan Church"
+            }
+        ],
+        "slug": "church-of-camalaniugan",
+        "photo": null
+    },
+    "Q54803647": {
+        "qid": "Q54803647",
+        "name": "Church of Iguig",
+        "titles": [
+            {
+                "text": "Church of Iguig",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "cagayan",
+        "province_name": "Cagayan",
+        "region": "Cagayan Valley",
+        "town": "Iguig",
+        "district": null,
+        "place": "Iguig Church",
+        "street": "Ajat",
+        "country": "Philippines",
+        "address": null,
+        "lat": 17.7504,
+        "lng": 121.73477,
+        "x": 495.87,
+        "y": 369.85,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "The town of Iguig was founded by the Rev. Ambrosio de la Madre de Dios, O.P., on December 28, 1607. The Church and the Convent were built by the Rev. Pedro de San Pedro, O.P., parish priest from 1765 to 1787."
+            }
+        ],
+        "images": [
+            "Church of Iguig historical marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q49318",
+                "label": "Iguig",
+                "wiki": "https://en.wikipedia.org/wiki/Iguig"
+            },
+            {
+                "qid": "Q54803668",
+                "label": "Iguig Church",
+                "wiki": "https://en.wikipedia.org/wiki/Iguig_Church"
+            }
+        ],
+        "slug": "church-of-iguig",
+        "photo": null
+    },
+    "Q54803203": {
+        "qid": "Q54803203",
+        "name": "Lalloc-Nueva Segovia",
+        "titles": [
+            {
+                "text": "Lalloc-Nueva Segovia",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "cagayan",
+        "province_name": "Cagayan",
+        "region": "Cagayan Valley",
+        "town": "Lal-lo",
+        "district": null,
+        "place": "Lal-lo Church",
+        "street": "Real Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 18.1994,
+        "lng": 121.66124,
+        "x": 488.33,
+        "y": 321.43,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "The town of Lalloc, named Nueva Segovia by Juan Pablo Carrion in 1581, was visited by Juan Salcedo in 1572 and by Luis Perez Dasmariñas in 1592. Lalloc was the seat of the Diocese of Nueva Segovia, created by Pope Clement VIII on August 15, 1595, and continued to be so up to 1755, when it was transferred to Vigan. It was the capital of Cagayan up to 1839, when the provincial government was moved to Tuguegarao."
+            }
+        ],
+        "images": [
+            "Lallo Church Marker - Flickr (cropped).jpg"
+        ],
+        "vicinity": [
+            "Main door and historical markers of Lal-lo Church.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q49320",
+                "label": "Lal-lo",
+                "wiki": "https://en.wikipedia.org/wiki/Lal-lo"
+            }
+        ],
+        "slug": "lalloc-nueva-segovia",
+        "photo": null
+    },
+    "Q54803536": {
+        "qid": "Q54803536",
+        "name": "Lalloc-Tocolana",
+        "titles": [
+            {
+                "text": "Lalloc-Tocolana",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "cagayan",
+        "province_name": "Cagayan",
+        "region": "Cagayan Valley",
+        "town": "Lal-lo",
+        "district": null,
+        "place": "Lal-lo Church",
+        "street": "Real Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 18.199331,
+        "lng": 121.661264,
+        "x": 488.33,
+        "y": 321.44,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Site of the former Church of Tocolana. In former times Lalloc had three parishes: The parish of the Cathedral was served by the secular clergy up to 1788, the parish of Bagumbayan was entrusted to the Dominicans by Bishop Diego de Soria in 1613, and the parish of Tocolana was completely administered by the Dominicans. In the Dominican Hospital of Tocolana, the Rev. Francisco de Capillas, O.P. ministered to the spiritual and corporal needs of the natives of Cagayan."
+            }
+        ],
+        "images": [],
+        "vicinity": [
+            "Main door and historical markers of Lal-lo Church.jpg"
+        ],
+        "commemorates": [],
+        "slug": "lalloc-tocolana",
+        "photo": null
+    },
+    "Q54803613": {
+        "qid": "Q54803613",
+        "name": "Church of Malaueg",
+        "titles": [
+            {
+                "text": "Church of Malaueg",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "cagayan",
+        "province_name": "Cagayan",
+        "region": "Cagayan Valley",
+        "town": "Rizal",
+        "district": null,
+        "place": "Malaueg Church",
+        "street": "Poblacion",
+        "country": "Philippines",
+        "address": null,
+        "lat": 17.84529,
+        "lng": 121.34531,
+        "x": 455.93,
+        "y": 359.63,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "The ecclesiastical administration of this town was accepted by the Dominicans on April 26, 1608. The cornerstone of the early Church was laid on November 21, 1617. The Church and the Convent had been destroyed and rebuilt four times."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q18750478",
+                "label": "Malaueg Church",
+                "wiki": "https://en.wikipedia.org/wiki/Saint_Raymond_of_Pe%C3%B1afort_Parish_Church_(Malaueg)"
+            }
+        ],
+        "slug": "church-of-malaueg",
+        "photo": null
+    },
+    "Q37713611": {
+        "qid": "Q37713611",
+        "name": "Cape Engaño Lighthouse",
+        "titles": [
+            {
+                "text": "Parola ng Cape Engaño",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "cagayan",
+        "province_name": "Cagayan",
+        "region": "Cagayan Valley",
+        "town": "Santa Ana",
+        "district": null,
+        "place": "Cape Engaño Lighthouse",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 18.579767,
+        "lng": 122.137697,
+        "x": 537.2,
+        "y": 280.32,
+        "date": "2009",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Idinisenyo ni Inhenyero Magin Pers y Pers ayon sa plano ng mga parola sa Cape Bojeador, Faro de Punta Capones at Faro de la Isla de Cabra na may tore at mga pabelyon, 1 Hunyo 1887. Ipinatayo, 21 Setyembre 1888. Natapos, 31 Disyembre 1892. Isa sa mga natatanging halimbawa ng arkitektura at nalalabing parolang itinayo noong panahon ng mga Espanyol."
+            }
+        ],
+        "images": [
+            "Cape Engano Lighthouse Historical Marker (cropped).jpg"
+        ],
+        "vicinity": [
+            "Cape Engano Lighthouse Facade.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q5034767",
+                "label": "Cape Engaño Lighthouse",
+                "wiki": "https://en.wikipedia.org/wiki/Cape_Enga%C3%B1o_Lighthouse"
+            }
+        ],
+        "slug": "cape-engano-lighthouse",
+        "photo": null
+    },
+    "Q53360187": {
+        "qid": "Q53360187",
+        "name": "Chapel of San Jacinto",
+        "titles": [
+            {
+                "text": "Kapilya ng San Jacinto",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "cagayan",
+        "province_name": "Cagayan",
+        "region": "Cagayan Valley",
+        "town": "Tuguegarao",
+        "district": null,
+        "place": null,
+        "street": "Mabini Street cor. Legazpi Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 17.616663,
+        "lng": 121.725118,
+        "x": 494.88,
+        "y": 384.24,
+        "date": "1982",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinayo ng mga Dominikano noong 1604 sa karangalan ni San Jacinto. Muling itinayo ni Fray Bernabe de la Magdalena at pinasinayaan noong Agosto 16, 1724. Dito itinatag at ipinag-utos ni Don Joseph Arzadun de Rebolledo ng Audiencia Real de Manila ang pondong pampamayanan at alituntunin sa mamamayan ng Cagayan noong 1739. Pinalamutihan ng mga mamamayan sa pamamatnubay ni Gobernadorsilyo Domingo Balino at pinanganlang Hermita de Piedra de San Jacinto noong 1772. Ginamit na kuwartel ng mga manghihimagsik at kanlungan ng mga sundalong Amerikano noong Digmaang Pilipino - Amerikano. Kasalukuyang pinamamahalaan ng St. Paul Sisters."
+            }
+        ],
+        "images": [
+            "Kapilya ng San Jacinto NHI historical marker.jpg"
+        ],
+        "vicinity": [
+            "San Jacinto Chapel facade with historical marker.jpg"
+        ],
+        "commemorates": [],
+        "slug": "chapel-of-san-jacinto",
+        "photo": null
+    },
+    "Q119720562": {
+        "qid": "Q119720562",
+        "name": "Jose Rizal",
+        "titles": [
+            {
+                "text": "Jose Rizal",
+                "lang": "tl",
+                "subtitle": "1861-1896"
+            }
+        ],
+        "province": "cagayan",
+        "province_name": "Cagayan",
+        "region": "Cagayan Valley",
+        "town": "Tuguegarao",
+        "district": null,
+        "place": null,
+        "street": "Rizal Street cor. Aguinaldo Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 17.6118,
+        "lng": 121.73021,
+        "x": 495.41,
+        "y": 384.77,
+        "date": "2023-06-19",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Bayani ng Pilipinas. Isinilang, 19 Hunyo 1861. Doctor, siyentista, manunulat, edukador.\n\nMay-akda ng mga sulating tumatalakay sa mga sakit ng lipunang kolonyal ng Pilipinas nang panahong iyon. Nagsulong ng mga reporma ngunit kinasuhan ng rebelyon, sedisyon, at pagtatag ng ilegal na samahan.\n\nIsa sa mga sagisag ng Himagsikang Pilipino nang 1896. Binitay noong 30 Disyembre 1896.\n\nAng kanyang pagkamartir ay nakapag-ambag sa pagsilang ng bansang Pilipino."
+            }
+        ],
+        "images": [
+            "Jose Rizal Historical Marker, Tuguegarao City.jpg"
+        ],
+        "vicinity": [
+            "Jose Rizal monument and historical marker (Tuguegarao) - Cagayan PIO.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q1500",
+                "label": "José Rizal",
+                "wiki": "https://en.wikipedia.org/wiki/Jos%C3%A9_Rizal"
+            }
+        ],
+        "slug": "jose-rizal",
+        "photo": null
+    },
+    "Q55100634": {
+        "qid": "Q55100634",
+        "name": "St. Paul University Philippines",
+        "titles": [
+            {
+                "text": "St. Paul University Philippines",
+                "lang": "en",
+                "subtitle": "Tuguegarao City"
+            }
+        ],
+        "province": "cagayan",
+        "province_name": "Cagayan",
+        "region": "Cagayan Valley",
+        "town": "Tuguegarao",
+        "district": null,
+        "place": "St. Paul University Philippines",
+        "street": "Mabini Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 17.61687,
+        "lng": 121.72498,
+        "x": 494.87,
+        "y": 384.22,
+        "date": "2014-02-11",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinatag ng Sisters of St. Paul of Chartres bilang Colegio de San Pablo, Kalye Rizal, 1907. Naging Colegio del Sagrado Corazon de Jesus, 1909. Binuksan ang antas ng sekundarya, 1911. Pinangalanang Sacred Heart of Jesus Institution, 1925. Lumipat sa kasalukuyang kinatatayuan, 1934. Nanguna sa pagbukas ng mga kursong pagtuturo sa Cagayan Valley, 1939. Ginamit na hospital at garison ng mga Hapon noong Ikalawang Digmaang Pandaigdig, 1941 - 1945. Ipinagpatuloy ang pagtuturo, 1941 - 1944. Binomba ng Amerikano, 1945. Naging St. Paul College of Tuguegarao, 1949. Itinalaga bilang pamantasan, 1982."
+            }
+        ],
+        "images": [
+            "St. Paul University Philippines NHCP Marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q7402054",
+                "label": "St. Paul University Philippines",
+                "wiki": "https://en.wikipedia.org/wiki/St._Paul_University_Philippines"
+            }
+        ],
+        "slug": "st-paul-university-philippines",
+        "photo": null
+    },
+    "Q52399087": {
+        "qid": "Q52399087",
+        "name": "The Cathedral of Tuguegarao",
+        "titles": [
+            {
+                "text": "Ang Katedral ng Tuguegarao",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "cagayan",
+        "province_name": "Cagayan",
+        "region": "Cagayan Valley",
+        "town": "Tuguegarao",
+        "district": null,
+        "place": "Tuguegarao Cathedral",
+        "street": "Rizal Street cor. Gomez Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 17.61313,
+        "lng": 121.73051,
+        "x": 495.44,
+        "y": 384.62,
+        "date": "1982-07-15",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Ang mga Paring Dominiko ay dumating sa Cagayan Valley noong 1600 at sinimulan ang kanilang misyon sa Tuguegarao noong 9 Mayo 1604. Unang bikaryo si P. Tomas Villa, O.P. Ang simbahan na may kampanaryo ay ipinagawa ni Reb. Antonio Lobato, O.P. simula noong 1761 hanggang 1767 sa tulong ng mga mananampalataya. Ito ang pinakamalaking simbahan sa Cagayan.\n\nAng diyosesis ay itinatag ng Papa Pio X noong 10 Abril 1910 at itinalaga ni Mons. Mauricio P. Foley bilang unang obispo nito noong 6 Disyembre 1911.\n\nNagiba noong panahon ng pagpapalaya noong 1945. Ang katedral ay muling ipinatayo ni Mons. Constance Jurgens. Ang nasirang kampanaryo ay muling isinaayos ng mga mananampalataya at ng Knights of Colombus."
+            }
+        ],
+        "images": [
+            "Ang Katedral ng Tuguegarao NHI historical marker.jpg"
+        ],
+        "vicinity": [
+            "Tuguegarao Cathedral main door and historical marker.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q18571969",
+                "label": "Tuguegarao Cathedral",
+                "wiki": "https://en.wikipedia.org/wiki/Tuguegarao_Cathedral"
+            }
+        ],
+        "slug": "the-cathedral-of-tuguegarao",
+        "photo": null
+    }
+}

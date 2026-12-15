@@ -1,0 +1,389 @@
+{
+    "Q37726263": {
+        "qid": "Q37726263",
+        "name": "Aurora Aragon Quezon",
+        "titles": [
+            {
+                "text": "Aurora Aragon Quezon",
+                "lang": "tl",
+                "subtitle": "(1888-1949)"
+            }
+        ],
+        "province": "aurora",
+        "province_name": "Aurora",
+        "region": "Central Luzon",
+        "town": "Baler",
+        "district": null,
+        "place": null,
+        "street": "Rizal Street cor. San Luis Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 15.758683,
+        "lng": 121.562608,
+        "x": 478.22,
+        "y": 583.2,
+        "date": "1985-02-19",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Lider Sibika at pangunang unang ginang ng bansa sa ilalim ng malasariling pamahalaan ng Pilipinas. Ipinanganak noong ika-19 ng Pebrero 1888 sa Baler, Tayabas (ngayo’y sakop ng lalawigan ng Aurora). Nag-aral sa Paaralang Normal ng Pilipinas. Ikinasal sa Hongkong kay Manuel Luis Quezon, Pangulo ng Senado noong 1918. Mga anak: Maria Aurora, Maria Zeneida, Luisa Corazon Paz at Manuel L., Jr.\n\nNagtatag at nagsagawa ng iba’t-ibang batayan ng kaalaman para sa mamamayan, lalo na ng kabataan, sa Baler upang mapaunlad ang karunungang bumasa’t sumulat at maitaguyod ang mga tungkuling pambayan. Makaraang mamatay ang Pangulong Quezon (1944) nagtaguyod ng mga gawaing panlipunan at panrelihiyon para mapabuti ang pamantayan ng pamumuhay at pagbibigay ng karunungan at biyaya sa mga kapuspalad. Namuno para makilalang isang pambansang samahan ang Krus na Pula at naging unang babaeng pangulo nito. Tinangkilik ang pagtatayong-muli ng makasaysayang simbahan ng Baler.\n\nHabang pauwi ng Baler, tinambangan ng isang pangkat ng Hukbalahap sa Nueva Ecija at kasamang napatay si Maria Aurora, manugang na Felipe Buencamino III at ilang kaibigan noong ika-28 ng Abril 1949.\n\nBilang parangal sa kanya, itinatag ang sub-lalawigan ng Aurora noong 1951 sa pamamagitan ng Batas ng Republika Blg. 648 at ginawang lalawigan ito sa bisa ng Batas Pambansa Blg. 7 noong 1978."
+            }
+        ],
+        "images": [
+            "Aurora Aragon Quezon NHI historical marker.jpg"
+        ],
+        "vicinity": [
+            "Aurorahousejf.JPG"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q3544720",
+                "label": "Aurora Quezon",
+                "wiki": "https://en.wikipedia.org/wiki/Aurora_Quezon"
+            }
+        ],
+        "slug": "aurora-aragon-quezon",
+        "photo": {
+            "src": "/storage/rg-media/markers/q37726263.jpg",
+            "file": "Aurora Aragon Quezon NHI historical marker.jpg",
+            "author": "Photo: Ralff Nestor Nacor; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Aurora_Aragon_Quezon_NHI_historical_marker.jpg",
+            "kind": "marker"
+        }
+    },
+    "Q53707114": {
+        "qid": "Q53707114",
+        "name": "Birthplace of Manuel Luis Quezon",
+        "titles": [
+            {
+                "text": "Birthplace of Manuel Luis Quezon",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "aurora",
+        "province_name": "Aurora",
+        "region": "Central Luzon",
+        "town": "Baler",
+        "district": null,
+        "place": "Quezon Park",
+        "street": "Quezon Street cor. Aurora Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 15.75964,
+        "lng": 121.56194,
+        "x": 478.15,
+        "y": 583.09,
+        "date": "1948",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "On this site of this town, Baler, was born Manuel Luis Quezon, 19 August 1878. Indomitable crusader of Philippine independence and social justice, great and fiery statesman, dynamic and far-sighted leader, and true patriot. Son of Lucio Quezon and Maria Molina. Became a soldier in 1899, lawyer, 1903; member, First Philippine Assembly, 1907 - 1909; Resident Commissioner at Washington, D.C., 1909 - 1916; President, Philippine Senate, 1916 - 1935; President, Commonwealth of the Philippines, 1935 - 1944. Died at Saranac Lake, New York, 1 August 1944."
+            }
+        ],
+        "images": [
+            "Birthplace of Manuel Luis Quezon PHC marker.jpg"
+        ],
+        "vicinity": [
+            "Birthplace of Manuel L. Quezon 01.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q1503",
+                "label": "Manuel L. Quezon",
+                "wiki": "https://en.wikipedia.org/wiki/Manuel_L._Quezon"
+            }
+        ],
+        "slug": "birthplace-of-manuel-luis-quezon",
+        "photo": {
+            "src": "/storage/rg-media/markers/q53707114.jpg",
+            "file": "Birthplace of Manuel Luis Quezon PHC marker.jpg",
+            "author": "Photo: Ramon FVelasquez; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Birthplace_of_Manuel_Luis_Quezon_PHC_marker.jpg",
+            "kind": "marker"
+        }
+    },
+    "Q55276521": {
+        "qid": "Q55276521",
+        "name": "Church of Baler",
+        "titles": [
+            {
+                "text": "Simbahan ng Baler",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "aurora",
+        "province_name": "Aurora",
+        "region": "Central Luzon",
+        "town": "Baler",
+        "district": null,
+        "place": "Baler Church",
+        "street": "Rizal Street, Poblacion",
+        "country": "Philippines",
+        "address": null,
+        "lat": 15.758953,
+        "lng": 121.562264,
+        "x": 478.18,
+        "y": 583.17,
+        "date": "2000",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Unang ipinatayo sa nipa at kawayan ng mga paring Pransiskano sa Tibag (ngayo’y Sabang) sa pagtatangkilik ni San Luis Obispo de Tolosa, 1611. Inilipat sa pamamahala ng mga Rekoletos, 1658; muling ibinalik sa mga Pransiskano, 1703. Nawasak ng daluyong, Disyembre 27, 1735; inilipat sa kasalukuyag kinatatayuan at isang bagong simbahang yari sa bato ang naitayo. Dito, Si Manuel Luis Quezon, unang Pangulo ng Komonwelt ng Pilipinas ay bininyagan, 1878. Isang may 54 kataong garison ng mga Kastila ang kinubkub ng mga Pilipinong rebolusyonaryo, Hunyo 27, 1898 hanggang Hunyo 2, 1899. Napasailalim ng pamamahala ng mga sekular, 1899; muling ipinagawa ng Pangulo at Ginang Quezon, 1939; inilipat sa mga Karmelitas, 1947 at muling ibinalik sa mga sekular, 1983.\n\nIpinahayag na isang Pambansang Palatandaang Makasaysayan ng Pambansang Suriang Pangkasaysayan Pebrero 29, 2000 sa bisa ng Kautusan ng Pangulo Bilang 260, Agosto 1, 1973, na sinusugan ng mga Kautusan ng Pangulo Bilang 375, Enero 14, 1974 at Bilang 1505, Hunyo 11, 1978."
+            }
+        ],
+        "images": [
+            "Historical marker for Simbahan ng Baler.jpg"
+        ],
+        "vicinity": [
+            "Baler Church, Aurora, April 2023.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q55278802",
+                "label": "Baler Church"
+            },
+            {
+                "qid": "Q778699",
+                "label": "Siege of Baler",
+                "wiki": "https://en.wikipedia.org/wiki/Siege_of_Baler"
+            }
+        ],
+        "slug": "church-of-baler",
+        "photo": {
+            "src": "/storage/rg-media/markers/q55276521.jpg",
+            "file": "Historical marker for Simbahan ng Baler.jpg",
+            "author": "Ramon FVelasquez",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Historical_marker_for_Simbahan_ng_Baler.jpg",
+            "kind": "marker"
+        }
+    },
+    "Q55216957": {
+        "qid": "Q55216957",
+        "name": "Dikaloyungan",
+        "titles": [
+            {
+                "text": "Dikaloyungan",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "aurora",
+        "province_name": "Aurora",
+        "region": "Central Luzon",
+        "town": "Baler",
+        "district": null,
+        "place": null,
+        "street": "Baler-Cemento Road, Brgy. Zabali",
+        "country": "Philippines",
+        "address": null,
+        "lat": 15.73952,
+        "lng": 121.57108,
+        "x": 479.09,
+        "y": 585.24,
+        "date": "2005-06-30",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa pook na ito noong 3 Setyembre 1897 nagpunit ng sedula ang mga Katipunerong kinabibilangan nina Teodorico Luna Novicio, Antero Amatorio, Norberto Valenzuela, Isabelo Palispis at iba pa at lumagda sa isang manipestong nagpapahayag ng kanilang pagsalungat sa kapangyarihan ng España. Sa pangyayaring ito nagsimula ang Himagsikang Filipino sa Distrito ng Principe (Aurora ngayon). Nagsilbi rin itong himpilan ng Kilusang Rebolusyonaryo sa Baler."
+            }
+        ],
+        "images": [
+            "Dikaloyungan historical marker (cropped).jpg"
+        ],
+        "vicinity": [
+            "Dikaloyungan historical marker.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q422082",
+                "label": "Philippine Revolution",
+                "wiki": "https://en.wikipedia.org/wiki/Philippine_Revolution"
+            }
+        ],
+        "slug": "dikaloyungan",
+        "photo": {
+            "src": "/storage/rg-media/markers/q55216957.jpg",
+            "file": "Dikaloyungan historical marker (cropped).jpg",
+            "author": "Ramon FVelasquez",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Dikaloyungan_historical_marker_(cropped).jpg",
+            "kind": "marker"
+        }
+    },
+    "Q55279735": {
+        "qid": "Q55279735",
+        "name": "Lt. Gilmore Rescue Party",
+        "titles": [
+            {
+                "text": "Lt. Gilmore Rescue Party",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "aurora",
+        "province_name": "Aurora",
+        "region": "Central Luzon",
+        "town": "Baler",
+        "district": null,
+        "place": null,
+        "street": "Rizal Street cor. San Luis Street, Poblacion",
+        "country": "Philippines",
+        "address": null,
+        "lat": 15.758783,
+        "lng": 121.562714,
+        "x": 478.23,
+        "y": 583.18,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Lieutenant-Commander James C. Gilmore, U.S.N., commanding the U.S.S. Gunboat Yorktown was captured, together with all his command, save two, who were instantly killed and two mortally wounded, by insurgent forces, when he came to Baler in April 1899 to relieve the half-famished Spanish garrison that had been besieged in the town church for nearly a year. Lt. Gilmore and the survivors were taken to Nueva Ecija, and then to Northern Luzon. They were later rescued by American forces and taken to Manila."
+            }
+        ],
+        "images": [
+            "Lt.GilmoreRescueParty HistoricalMarker Baler.jpg"
+        ],
+        "vicinity": [
+            "Lt. Gilmore Rescue Party Site historical marker.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q778699",
+                "label": "Siege of Baler",
+                "wiki": "https://en.wikipedia.org/wiki/Siege_of_Baler"
+            }
+        ],
+        "slug": "lt-gilmore-rescue-party",
+        "photo": {
+            "src": "/storage/rg-media/markers/q55279735.jpg",
+            "file": "Lt.GilmoreRescueParty HistoricalMarker Baler.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Lt.GilmoreRescueParty_HistoricalMarker_Baler.jpg",
+            "kind": "marker"
+        }
+    },
+    "Q55279104": {
+        "qid": "Q55279104",
+        "name": "Siege of the Church of Baler",
+        "titles": [
+            {
+                "text": "Siege of the Church of Baler",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "aurora",
+        "province_name": "Aurora",
+        "region": "Central Luzon",
+        "town": "Baler",
+        "district": null,
+        "place": "Baler Church",
+        "street": "Rizal Street, Poblacion",
+        "country": "Philippines",
+        "address": null,
+        "lat": 15.758969,
+        "lng": 121.562336,
+        "x": 478.19,
+        "y": 583.16,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "A Spanish garrison of four officers and fifty men was besieged in this Church by Filipino insurgents from June 27, 1898, to June 2, 1899. Offers of peace and demands for surrender were refused on five occasions. From newspapers dropped into the court by an emissary of General Rios on May 29, the garrison learned for the first time that the Philippines had been lost to Spain and that for many months there had been no Spanish flag in Luzon, except the one waving over Baler Church. Broken by starvation and tropical diseases, the depleted command arranged a truce with the insurgents and marched out of this Church across the mountains to Manila on June 2, 1899. Of the original garrison, two officers, the priest and twelve men had died from disease; two men had been killed by insurgent bullets; two men had been executed; two officers and fourteen men had been wounded; six men had deserted. The fortitude of the garrison was praised by General Aguinaldo in a public document issued at Tarlac on June 20, 1899. Upon their return to Spain the survivors were rewarded by the Queen Regent in the name of Alfonso XIII and the Spanish nation."
+            }
+        ],
+        "images": [
+            "Baler Church Siege of 1898 historical marker.jpg"
+        ],
+        "vicinity": [
+            "Baler Church, Aurora, April 2023.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q778699",
+                "label": "Siege of Baler",
+                "wiki": "https://en.wikipedia.org/wiki/Siege_of_Baler"
+            }
+        ],
+        "slug": "siege-of-the-church-of-baler",
+        "photo": {
+            "src": "/storage/rg-media/markers/q55279104.jpg",
+            "file": "Baler Church Siege of 1898 historical marker.jpg",
+            "author": "Ramon FVelasquez",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Baler_Church_Siege_of_1898_historical_marker.jpg",
+            "kind": "marker"
+        }
+    },
+    "Q37727427": {
+        "qid": "Q37727427",
+        "name": "Town of Baler",
+        "titles": [
+            {
+                "text": "Bayan ng Baler",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "aurora",
+        "province_name": "Aurora",
+        "region": "Central Luzon",
+        "town": "Baler",
+        "district": null,
+        "place": "Baler Municipal Hall",
+        "street": "San Luis Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 15.759078,
+        "lng": 121.5629,
+        "x": 478.25,
+        "y": 583.15,
+        "date": "2009",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Lumang pamayanan sa barrio Sabang, bago dumating ang mga Espanyol. Itinatag bilang misyon ng mga paring Pransiskano, 1609. Nasira ng malalaking alon, 27 Disyembre 1735. Lumikas pansamantala ang mga mamamayan sa burol ng Ermita bago lumipat sa kasalukuyang pook. Naging kabisera ng distrito ng El Principe (ngayo’y Aurora), 1856. Pook na sinilangan ni Manuel Luis Quezon, 19 Agosto 1878. Sumiklab ang himagsikan, Oktubre 1897. Naganap sa simbahan ang pagkubkob ng mga rebolusyonaryo sa puwersang Espanyol, 27 Hunyo 1898 - 2 Hunyo 1899, na kinilala bilang mga kaibigan ng bisa ng dekreto ni Hen. Emilio Aguinaldo, 30 Hunyo 1899. Naging bahagi ng Tayabas (ngayo’y Quezon), 12 Hunyo 1902. Naging kabisera ng sub-province ng Aurora, 1951, at ng lalawigan ng Aurora, 1979."
+            }
+        ],
+        "images": [
+            "Baler Historical Marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q53081",
+                "label": "Baler",
+                "wiki": "https://en.wikipedia.org/wiki/Baler,_Aurora"
+            }
+        ],
+        "slug": "town-of-baler",
+        "photo": {
+            "src": "/storage/rg-media/markers/q37727427.jpg",
+            "file": "Baler Historical Marker.jpg",
+            "author": "Ervin Malicdem",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Baler_Historical_Marker.jpg",
+            "kind": "marker"
+        }
+    }
+}

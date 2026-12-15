@@ -1,0 +1,992 @@
+{
+    "Q55724208": {
+        "qid": "Q55724208",
+        "name": "Church of Abucay",
+        "titles": [
+            {
+                "text": "Church of Abucay",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "bataan",
+        "province_name": "Bataan",
+        "region": "Central Luzon",
+        "town": "Abucay",
+        "district": null,
+        "place": "Abucay Church",
+        "street": "Bataan National Road cor. Laon Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.721519,
+        "lng": 120.535172,
+        "x": 372.84,
+        "y": 693.45,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "The spiritual ministration of Abucay was entrusted to the Dominicans in 1588. A fierce battle between the Dutch invaders and the Pampango defenders was fought in this court on June 23, 1647. Nearly two hundred Pampangos were put to death and forty others, together with the Spanish Alcalde Mayor and two Dominican priests were taken prisoners to Batavia. The present Church was badly damaged by the earthquake of September 16, 1852. One of the earliest printing presses in the Philippines was operated in this town, where as early as 1610 Rev. Francisco Blancas de San Jose, O.P., and Don Tomas Pinpin printed several books in Spanish and Tagalog."
+            }
+        ],
+        "images": [
+            "Main doorway of Abucay Church.jpg",
+            "Church of Abucay PHC historical Marker.webp"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q19871442",
+                "label": "Abucay Church",
+                "wiki": "https://en.wikipedia.org/wiki/Abucay_Church"
+            }
+        ],
+        "slug": "church-of-abucay",
+        "photo": {
+            "src": "/storage/rg-media/markers/q55724208.jpg",
+            "file": "Main doorway of Abucay Church.jpg",
+            "author": "Ramon FVelasquez",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Main_doorway_of_Abucay_Church.jpg",
+            "kind": "marker"
+        }
+    },
+    "Q76439003": {
+        "qid": "Q76439003",
+        "name": "Tomas Pinpin",
+        "titles": [
+            {
+                "text": "Tomas Pinpin",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "bataan",
+        "province_name": "Bataan",
+        "region": "Central Luzon",
+        "town": "Abucay",
+        "district": null,
+        "place": "Limbagang Pinpin Museum and Resort",
+        "street": "L. dela Fuente Street, Brgy. Capitangan",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.714095,
+        "lng": 120.53654,
+        "x": 372.98,
+        "y": 694.24,
+        "date": "2019-11-23",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Writer, printer, engraver and poet. Born in Abucay, Bataan, during the late 16th century. Apprenticed at the printing press of Fr. Francisco Blancas de San Jose, O.P. in Abucay, 1608. Published his own authored book, Librong Pagaaralan nang manga Tagalog nang Uicang Castila, with the assistance of Diego Talaghay, 1610. Contributed to the printing of important books, 1610 - 1639. Among the first Filipinos recorded to be well-trained in engraving books and composing poems and song."
+            },
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Manunulat, manlilimbag, mang-uukit at makata. Isinilang sa Abucay, Bataan, noong huling bahagi ng ika-16 na dantaon. Natuto sa palimbagan ni Padre Francisco Blancas de San Jose, O.P. sa Abucay, 1608. Inilathala ang sariling sulat na aklat, Ang Librong Pagaaralan nang manga Tagalog nang Uicang Castila, sa tulong ni Diego Talaghay, 1610. Nakibahagi sa paglilimbag ng mahahalagang aklat, 1610 - 1639. Isa sa mga unang Pilipinong nakatalagang nagpakabihasa sa paglikha ng mga libro at pagsulat ng mga tula at awit."
+            }
+        ],
+        "images": [
+            "2019-NHC-English-Tomas Pinpin.png",
+            "2019-NHC-Filipino-Tomas Pinpin.png"
+        ],
+        "vicinity": [
+            "2019-NHC-Tomas Pinpin-Surroundings.png"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q3550180",
+                "label": "Tomas Pinpin",
+                "wiki": "https://en.wikipedia.org/wiki/Tom%C3%A1s_Pinpin"
+            }
+        ],
+        "slug": "tomas-pinpin",
+        "photo": {
+            "src": "/storage/rg-media/markers/q76439003.jpg",
+            "file": "2019-NHC-English-Tomas Pinpin.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2019-NHC-English-Tomas_Pinpin.png",
+            "kind": "marker"
+        }
+    },
+    "Q115347076": {
+        "qid": "Q115347076",
+        "name": "Tomas Pinpin",
+        "titles": [
+            {
+                "text": "Tomas Pinpin",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "bataan",
+        "province_name": "Bataan",
+        "region": "Central Luzon",
+        "town": "Abucay",
+        "district": null,
+        "place": "Mabatang Plaza",
+        "street": "P. Rodriguez Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.740589,
+        "lng": 120.537822,
+        "x": 373.11,
+        "y": 691.43,
+        "date": "2022-11-22",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Manunulat, manlilimbag, mang-uukit at makata. Isinilang sa Abucay, Bataan, noong huling bahagi ng ika-16 na dantaon. Natuto sa palimbagan ni Padre Francisco Blancas de San Jose, O.P. sa Abucay, 1608. Inilathala ang sariling sulat na aklat, Ang Librong Pagaaralan nang manga Tagalog nang Uicang Castila, sa tulong ni Diego Talaghay, 1610. Nakibahagi sa paglilimbag ng mahahalagang aklat, 1610 - 1639. Isa sa mga unang Pilipinong nakatalagang nagpakabihasa sa paglikha ng mga libro at pagsulat ng mga tula at awit."
+            }
+        ],
+        "images": [
+            "2021-NHC-Tomas Pinpin.png"
+        ],
+        "vicinity": [
+            "2021-NHC-Tomas Pinpin-Surroundings.png"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q3550180",
+                "label": "Tomas Pinpin",
+                "wiki": "https://en.wikipedia.org/wiki/Tom%C3%A1s_Pinpin"
+            }
+        ],
+        "slug": "tomas-pinpin-abucay",
+        "photo": {
+            "src": "/storage/rg-media/markers/q115347076.jpg",
+            "file": "2021-NHC-Tomas Pinpin.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2021-NHC-Tomas_Pinpin.png",
+            "kind": "marker"
+        }
+    },
+    "Q55730700": {
+        "qid": "Q55730700",
+        "name": "Starting Point of Death March",
+        "titles": [
+            {
+                "text": "Pinagsimulan ng Death March",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "bataan",
+        "province_name": "Bataan",
+        "region": "Central Luzon",
+        "town": "Bagac",
+        "district": null,
+        "place": null,
+        "street": "Camacho Street, Brgy. Bagumbayan",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.599056,
+        "lng": 120.394681,
+        "x": 358.43,
+        "y": 706.43,
+        "date": "2017-09-22",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Mahigit 70,000 sundalong Pilipino at Amerikanong mga bihag ng digmaan noong Ikalawang Digmaang Pandaigdig ang nagsimulang magmartsa sa utos ng mga sundalong Hapones mula Mariveles, Bataan, 10 Abril 1942, at Bagac, Bataan, 11 Abril 1942. Nakaranas ng pagmamalupit, matinding pagod, gutom at uhaw ang mga bihag. Marami ang namatay at ang iba ay nagkasakit. Pagdating sa San Fernando, Pampanga, isinakay sila sa tren patungong Capas, Tarlac. Ikinasawi ng marami ang kawalan ng hangin bunga ng pagsisiksikan sa mga bagon. Nakarating ang mga natirang buhay sa Capas, Tarlac at muling pinaglakad ng anim na kilometro hanggang sa bilangguan ng Camp O’Donnell, 15 Abril 1942. Kinikilala sa kasaysayan bilang Death March."
+            }
+        ],
+        "images": [
+            "2017-NHC-Pinagsimulan ng Death March.jpg"
+        ],
+        "vicinity": [
+            "2023-Marker-Pinagsimulan ng Death March-Surroundings.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q555797",
+                "label": "Bataan Death March",
+                "wiki": "https://en.wikipedia.org/wiki/Bataan_Death_March"
+            }
+        ],
+        "slug": "starting-point-of-death-march",
+        "photo": {
+            "src": "/storage/rg-media/markers/q55730700.jpg",
+            "file": "2017-NHC-Pinagsimulan ng Death March.jpg",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2017-NHC-Pinagsimulan_ng_Death_March.jpg",
+            "kind": "marker"
+        }
+    },
+    "Q43217957": {
+        "qid": "Q43217957",
+        "name": "Church of Balanga",
+        "titles": [
+            {
+                "text": "Church of Balanga",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "bataan",
+        "province_name": "Bataan",
+        "region": "Central Luzon",
+        "town": "Balanga",
+        "district": null,
+        "place": "Balanga Cathedral",
+        "street": "Aguirre Street cor. J.P. Rizal Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.67934,
+        "lng": 120.54062,
+        "x": 373.4,
+        "y": 697.92,
+        "date": "1940",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "The spiritual ministration of Balanga formerly belonged to Abucay. Balanga became an independent missionary center in 1739. Rev. Benito Rivas, O.P., strengthened this church by fortifying its wall. Rev. Juan Antonio Vicente, O.P., roofed it with galvanized iron and decorated the interior. Rev. Fernaldo Ma. Miñano, O.P., from 1838 - 45 constructed the arch of the choir loft and made the baptismal font out of granite from Mariveles. The parochial ministration under the Filipino clergy started with Rev. Mariano Sarili, June 2, 1898."
+            }
+        ],
+        "images": [
+            "Church of Balanga PHC historical marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q4850029",
+                "label": "Balanga Cathedral",
+                "wiki": "https://en.wikipedia.org/wiki/Balanga_Cathedral"
+            }
+        ],
+        "slug": "church-of-balanga",
+        "photo": {
+            "src": "/storage/rg-media/markers/q43217957.jpg",
+            "file": "Church of Balanga PHC historical marker.jpg",
+            "author": "Photo: Ralff Nestor Nacor; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Church_of_Balanga_PHC_historical_marker.jpg",
+            "kind": "marker"
+        }
+    },
+    "Q44807646": {
+        "qid": "Q44807646",
+        "name": "The Fall of Bataan",
+        "titles": [
+            {
+                "text": "The Fall of Bataan",
+                "lang": "en",
+                "subtitle": "9 April 1942"
+            }
+        ],
+        "province": "bataan",
+        "province_name": "Bataan",
+        "region": "Central Luzon",
+        "town": "Balanga",
+        "district": null,
+        "place": "Bataan Provincial Capitol",
+        "street": "Capitol Drive",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.67589,
+        "lng": 120.53027,
+        "x": 372.34,
+        "y": 698.29,
+        "date": "1952-04-09",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "[The fall of Bataan] sealed in blood the permanent ties of friendship and cooperation between the Philippines and the United States. This marker is dedicated, 9 April 1952, to the memory of the gallant Filipino and Americans soldiers as well as civilians, who fought and died side by side in the defense of Democracy."
+            }
+        ],
+        "images": [
+            "The Fall of Bataan 9 April 1942 PHC historical marker.jpg"
+        ],
+        "vicinity": [
+            "The Fall of Bataan historical marker vicinity.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q703482",
+                "label": "Battle of Bataan",
+                "wiki": "https://en.wikipedia.org/wiki/Battle_of_Bataan"
+            }
+        ],
+        "slug": "the-fall-of-bataan",
+        "photo": {
+            "src": "/storage/rg-media/markers/q44807646.jpg",
+            "file": "The Fall of Bataan 9 April 1942 PHC historical marker.jpg",
+            "author": "Photo: National Historical Commission of the Philippines; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:The_Fall_of_Bataan_9_April_1942_PHC_historical_marker.jpg",
+            "kind": "marker"
+        }
+    },
+    "Q44989612": {
+        "qid": "Q44989612",
+        "name": "Tomas Guillermo T. del Rosario",
+        "titles": [
+            {
+                "text": "Tomas Guillermo T. del Rosario",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "bataan",
+        "province_name": "Bataan",
+        "region": "Central Luzon",
+        "town": "Balanga",
+        "district": null,
+        "place": "Bataan Provincial Capitol",
+        "street": "Capitol Drive",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.67582,
+        "lng": 120.5299,
+        "x": 372.3,
+        "y": 698.3,
+        "date": "2007",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Masigasig na tagapagtaguyod ng karapatan sa malayang pagsamba at ng pagkakahiwalay ng simbahan at estado. Isinilang kina Cipriano del Rosario at Severina Tongco sa Binondo, Maynila, 10 Pebrero 1857. Nagtapos ng Bachiller en Artes sa Ateneo Municipal, 1875; at Licenciado en Derecho sa Unibersidad ng Santos Tomas, 1886. Naglingkod bilang juez de paz, promotor fiscal, at juez de primera instancia ng Maynila, 1888 - 1896. Ipinatapon sa Cueta, Aprika sa pagkakasangkot sa himagsikan 1896 - 1897. Nagbalik sa Pilipinas at nahirang sa delegado sa Kongreso ng Malolos bilang kinatawan ng Surigao, 1898. Nahalal na gobernador ng Bataan, 1904 - 1906; at kinatawan sa Philippine Assembly, 1909 - 1912. Yumao, 4 Hulyo 1913."
+            }
+        ],
+        "images": [
+            "Tomas Guillermo T. del Rosario historical marker.jpg"
+        ],
+        "vicinity": [
+            "Tomas del Rosario historical marker location - 2.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q7818340",
+                "label": "Tomás del Rosario",
+                "wiki": "https://en.wikipedia.org/wiki/Tom%C3%A1s_del_Rosario"
+            }
+        ],
+        "slug": "tomas-guillermo-t-del-rosario",
+        "photo": {
+            "src": "/storage/rg-media/markers/q44989612.jpg",
+            "file": "Tomas Guillermo T. del Rosario historical marker.jpg",
+            "author": "Photo: Ramon FVelasquez; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Tomas_Guillermo_T._del_Rosario_historical_marker.jpg",
+            "kind": "marker"
+        }
+    },
+    "Q50085885": {
+        "qid": "Q50085885",
+        "name": "Cabcaben",
+        "titles": [
+            {
+                "text": "Cabcaben",
+                "lang": "tl",
+                "subtitle": "Mariveles, Bataan"
+            }
+        ],
+        "province": "bataan",
+        "province_name": "Bataan",
+        "region": "Central Luzon",
+        "town": "Mariveles",
+        "district": null,
+        "place": null,
+        "street": "Bataan Provincial Highway cor. Cabcaben Road, Brgy. Townsite",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.46244,
+        "lng": 120.59592,
+        "x": 379.07,
+        "y": 720.91,
+        "date": "1977",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Ang limang buwang walang humpay na pagsalakay ng mga Hapon sa Hukbong Pilipino - Amerikano noong Ikalawang Digmaang Pandaigdig ay nagwakas sa isang bahay sa lupang ito sa ganap na ika-5 ng hapon, Mayo 6, 1942 nang bumagsak ang Korehidor at sumuko si Tenyente-Heneral Jonathan M. Wainright ng USAFFE kay Tenyente-General Masaharu Homma, puno ng ika-14 na pangkat ng Hukbong Hapon."
+            }
+        ],
+        "images": [
+            "Cabcaben NHI historical marker.webp"
+        ],
+        "vicinity": [
+            "1977-NHI-Cabcaben, Mariveles, Bataan-Surroundings.png"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q713006",
+                "label": "Battle of Corregidor",
+                "wiki": "https://en.wikipedia.org/wiki/Battle_of_Corregidor"
+            }
+        ],
+        "slug": "cabcaben",
+        "photo": {
+            "src": "/storage/rg-media/markers/q50085885.jpg",
+            "file": "Cabcaben NHI historical marker.webp",
+            "author": "Photo: Andre Ryan Maceda; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Cabcaben_NHI_historical_marker.webp",
+            "kind": "marker"
+        }
+    },
+    "Q55736332": {
+        "qid": "Q55736332",
+        "name": "Corregidor",
+        "titles": [
+            {
+                "text": "Corregidor",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "bataan",
+        "province_name": "Bataan",
+        "region": "Central Luzon",
+        "town": "Mariveles",
+        "district": null,
+        "place": null,
+        "street": "Bonifacio Street cor. P. Monroe Street, Brgy. Poblacion",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.431703,
+        "lng": 120.484864,
+        "x": 367.68,
+        "y": 724.16,
+        "date": "1949",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Derived its name from Corregimiento or municipal district. About 1225 the island became a stronghold for Chinese pirates until the latter were driven by the Moros. Became Spanish possession, 1570, when Spaniards arrived in Manila from Panay. Occupied by the Dutch, 1600. Recaptured by the Spaniards as a fortification besides being used as lighthouse, dockyard, naval convalescent hospital, penal colony, and checking point for ships to have their papers corrected. Surrendered without resistance to Admiral Dewey, May 6, 1898. First occupied by the Americans as a convalescent hospital, November 14, 1904, and first garrison, the 35th Company, C.A.C., commanded by Captain C.E. Kilbourne, arrived, May 8, 1908. Became the seat of the government of the Commonwealth of the Philippines during World War II and the scene of President Quezon’s taking oath of office on his second term. President Quezon and his family sought shelter at Malinta Tunnel, December 24, 1941. Occupied by the Japanese, May 6, 1942; retaken by the Americans, March 2, 1945. Turned over to the Republic of the Philippines, October 12, 1947."
+            }
+        ],
+        "images": [
+            "1949-PHC-Corregidor.png"
+        ],
+        "vicinity": [
+            "1949-PHC-Corregidor-Surroundings.png"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q928075",
+                "label": "Corregidor",
+                "wiki": "https://en.wikipedia.org/wiki/Corregidor"
+            }
+        ],
+        "slug": "corregidor",
+        "photo": {
+            "src": "/storage/rg-media/markers/q55736332.jpg",
+            "file": "1949-PHC-Corregidor.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:1949-PHC-Corregidor.png",
+            "kind": "marker"
+        }
+    },
+    "Q55752357": {
+        "qid": "Q55752357",
+        "name": "Mariveles",
+        "titles": [
+            {
+                "text": "Mariveles",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "bataan",
+        "province_name": "Bataan",
+        "region": "Central Luzon",
+        "town": "Mariveles",
+        "district": null,
+        "place": "Mariveles Municipal Hall",
+        "street": "National Road, Brgy. Poblacion",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.43556,
+        "lng": 120.4903,
+        "x": 368.24,
+        "y": 723.76,
+        "date": "1950",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Originally known as village of Kamaya belonging to the “Corregimiento” of Mariveles. Served as checking point for ships entering or leaving Manila Bay. Invaded by the Dutch in 1600 and 1609. Assumed its present name when the province of Bataan was created in 1754. Witnessed the surrender of Maj. Manuel L. Quezon, 1901; Gen. Artemio Ricarte, 1904; and Maj. Gen. Edward P. King, Jr., 1942. Starting point of the Death March, 9 April 1942."
+            }
+        ],
+        "images": [
+            "Mariveles historical marker (cropped).JPG"
+        ],
+        "vicinity": [
+            "1950-PHC-Mariveles-Surroundings.png"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q54460",
+                "label": "Mariveles",
+                "wiki": "https://en.wikipedia.org/wiki/Mariveles"
+            }
+        ],
+        "slug": "mariveles",
+        "photo": {
+            "src": "/storage/rg-media/markers/q55752357.jpg",
+            "file": "Mariveles historical marker (cropped).JPG",
+            "author": "Photo: Judgefloro; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Mariveles_historical_marker_(cropped).JPG",
+            "kind": "marker"
+        }
+    },
+    "Q129730749": {
+        "qid": "Q129730749",
+        "name": "Site of Lazareto de Mariveles",
+        "titles": [
+            {
+                "text": "Pook ng Lazareto de Mariveles",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "bataan",
+        "province_name": "Bataan",
+        "region": "Central Luzon",
+        "town": "Mariveles",
+        "district": null,
+        "place": "Mariveles Mental Wellness and General Hospital",
+        "street": "P. Monroe Street, Brgy. Poblacion",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.43142,
+        "lng": 120.48456,
+        "x": 367.65,
+        "y": 724.19,
+        "date": "2024-08-22",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinayo sa bungad ng Look ng Maynila upang pigilan ang paglaganap ng kolera sa Maynila, 1882. Isinaayos at gumawa nang higit na matitibay na gusaling yari sa kahoy at yero ayon sa disenyo ni Inhenyero Juan Fernandez Shaw, 1886. Nilisan ng mga Espanyol, 1898 at kalauna’y inokupa ng Hukbong Rebolusyonaryo hanggang sa pagdating ng mga Amerikano, 1900. Pinangasiwaan ng Marine Hospital Service ng Estados Unidos sa pamumuno ni Doktor J.C. Perry, 4 Enero 1900. Isinaayos sa pamamagitan ng makabagong teknolohina; nagpatayo ng mga panibagong pasilidad tulad ng ospital, mga kwarto, pantalan, mga bahay-paliguan, at mga silid-detensyon; at binuksan bilang Mariveles Quarantine Station, 26 Setyembre 1901. Itinayo ang dalawang palapag na konkretong gusali na may istilong neo-klasikal ayon sa disenyo ni Arkitekto Antonio Toledo, Nobyembre 1941. Nawasak noong Ikalawang Digmaang Pandaigdig, 1945. Kinumpuni sa bisa ng Philippine Rehabilitation Act of 1946. Dito itinatag ang National Mental Health Hospital Extension Service nang ipagkaloob ng Kagawaran ng Kuwarentenas ang pamamahala sa ilang ektaryang lupain sa administrasyon nito, 1955. Pinangalanang Mariveles Mental Wellness and General Hospital, 2019. Ipinahayag na Pambansang Palatandaang Pangkasaysayan, 2023."
+            }
+        ],
+        "images": [
+            "2024-NHC-Pook ng Lazareto de Mariveles.png"
+        ],
+        "vicinity": [
+            "2024-NHC-Pook ng Lazareto de Mariveles-Surroundings.png"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q118868543",
+                "label": "Mariveles Mental Wellness and General Hospital",
+                "wiki": "https://en.wikipedia.org/wiki/Mariveles_Mental_Wellness_and_General_Hospital"
+            },
+            {
+                "qid": "Q129730787",
+                "label": "Mariveles Quarantine Station"
+            }
+        ],
+        "slug": "site-of-lazareto-de-mariveles",
+        "photo": {
+            "src": "/storage/rg-media/markers/q129730749.jpg",
+            "file": "2024-NHC-Pook ng Lazareto de Mariveles.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2024-NHC-Pook_ng_Lazareto_de_Mariveles.png",
+            "kind": "marker"
+        }
+    },
+    "Q55731887": {
+        "qid": "Q55731887",
+        "name": "Starting Point of Death March",
+        "titles": [
+            {
+                "text": "Pinagsimulan ng Death March",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "bataan",
+        "province_name": "Bataan",
+        "region": "Central Luzon",
+        "town": "Mariveles",
+        "district": null,
+        "place": "World War II Death March Memorial Shrine",
+        "street": "National Road, Brgy. Poblacion",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.435833,
+        "lng": 120.490958,
+        "x": 368.3,
+        "y": 723.73,
+        "date": "2017-03-23",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Mahigit 70,000 sundalong Pilipino at Amerikanong mga bihag ng digmaan noong Ikalawang Digmaang Pandaigdig ang nagsimulang magmartsa sa utos ng mga sundalong Hapones mula Mariveles, Bataan, 10 Abril 1942, at Bagac, Bataan, 11 Abril 1942. Nakaranas ng pagmamalupit, matinding pagod, gutom at uhaw ang mga bihag. Marami ang namatay at ang iba ay nagkasakit. Pagdating sa San Fernando, Pampanga, isinakay sila sa tren patungong Capas, Tarlac. Ikinasawi ng marami ang kawalan ng hangin bunga ng pagsisiksikan sa mga bagon. Nakarating ang mga natirang buhay sa Capas, Tarlac at muling pinaglakad ng anim na kilometro hanggang sa bilangguan ng Camp O’Donnell, 15 Abril 1942. Kinikilala sa kasaysayan bilang Death March."
+            }
+        ],
+        "images": [
+            "2015-NHC-Pinagsimulan ng Death March.png"
+        ],
+        "vicinity": [
+            "2015-NHC-Pinagsimulan ng Death March-Surroundings.png"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q555797",
+                "label": "Bataan Death March",
+                "wiki": "https://en.wikipedia.org/wiki/Bataan_Death_March"
+            }
+        ],
+        "slug": "starting-point-of-death-march-mariveles",
+        "photo": {
+            "src": "/storage/rg-media/markers/q55731887.jpg",
+            "file": "2015-NHC-Pinagsimulan ng Death March.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2015-NHC-Pinagsimulan_ng_Death_March.png",
+            "kind": "marker"
+        }
+    },
+    "Q55739330": {
+        "qid": "Q55739330",
+        "name": "The Death March of Filipino and American Prisoners of War from Mariveles and Bagac to Camp O’Donnell, Capas, Tarlac historical markers",
+        "titles": [
+            {
+                "text": "The Death March of Filipino and American Prisoners of War from Mariveles and Bagac to Camp O’Donnell, Capas, Tarlac",
+                "lang": "en",
+                "subtitle": "April 1942"
+            }
+        ],
+        "province": "bataan",
+        "province_name": "Bataan",
+        "region": "Central Luzon",
+        "town": "Mariveles",
+        "district": null,
+        "place": "World War II Death March Memorial Shrine",
+        "street": "National Road, Brgy. Poblacion",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.435906,
+        "lng": 120.490983,
+        "x": 368.31,
+        "y": 723.72,
+        "date": "1967",
+        "inscriptions": [],
+        "images": [
+            "1967-NHC-Tagalog-Death March.png",
+            "1967-NHC-English-Death March.png"
+        ],
+        "vicinity": [
+            "0116jfMain Marches Shrine Poblacion Mariveles Bataanfvf 16.JPG"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q555797",
+                "label": "Bataan Death March",
+                "wiki": "https://en.wikipedia.org/wiki/Bataan_Death_March"
+            }
+        ],
+        "slug": "the-death-march-of-filipino-and-american-prisoners-of-war-from-mariveles-and-bag",
+        "photo": {
+            "src": "/storage/rg-media/markers/q55739330.jpg",
+            "file": "0116jfMain Marches Shrine Poblacion Mariveles Bataanfvf 16.JPG",
+            "author": "Judgefloro",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:0116jfMain_Marches_Shrine_Poblacion_Mariveles_Bataanfvf_16.JPG",
+            "kind": "vicinity"
+        }
+    },
+    "Q55752994": {
+        "qid": "Q55752994",
+        "name": "Church of Orani",
+        "titles": [
+            {
+                "text": "Church of Orani",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "bataan",
+        "province_name": "Bataan",
+        "region": "Central Luzon",
+        "town": "Orani",
+        "district": null,
+        "place": "Orani Church",
+        "street": "National Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.800994,
+        "lng": 120.535633,
+        "x": 372.89,
+        "y": 685.02,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Orani became an independent missionary center in 1714. The Church and the Convent of Orani, repaired in 1792 and 1838, were badly damaged by the earthquake of September 16, 1852. They were rebuilt and improved under the supervision of the Rev. Bartolome Alvarez del Manzano, O.P., in 1868, and of the Rev. Fermin Perez San Julian, O.P., in 1891, and were destroyed on March 16, 1938, by fire which razed about three fourths of Orani, including the town hall, the tercena -- former Bataan High School and later Orani Elementary School building. The Church was reconstructed in September, 1938."
+            }
+        ],
+        "images": [
+            "Church of Orani PHC historical marker.webp"
+        ],
+        "vicinity": [
+            "Orani Church Historic Bell, Bataan, Aug 2025.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q7271181",
+                "label": "Orani Church",
+                "wiki": "https://en.wikipedia.org/wiki/Orani_Church"
+            }
+        ],
+        "slug": "church-of-orani",
+        "photo": {
+            "src": "/storage/rg-media/markers/q55752994.jpg",
+            "file": "Orani Church Historic Bell, Bataan, Aug 2025.jpg",
+            "author": "Ralff Nestor Nacor",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Orani_Church_Historic_Bell,_Bataan,_Aug_2025.jpg",
+            "kind": "vicinity"
+        }
+    },
+    "Q56423683": {
+        "qid": "Q56423683",
+        "name": "Cayetano S. Arellano",
+        "titles": [
+            {
+                "text": "Cayetano S. Arellano",
+                "lang": "tl",
+                "subtitle": "(1847-1920)"
+            }
+        ],
+        "province": "bataan",
+        "province_name": "Bataan",
+        "region": "Central Luzon",
+        "town": "Orion",
+        "district": null,
+        "place": null,
+        "street": "Evangelista Street cor. Bataan National Road, Brgy. Arellano",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.62196,
+        "lng": 120.57704,
+        "x": 377.13,
+        "y": 704.01,
+        "date": "1970-04",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Dito ipinanganak si Cayetano Simplicio Arellano noong Marso 2, 1847, anak nina Servando Arellano at Crisfora Lonzon. Naging unang punong mahistrado ng Pilipinas at huriskonsultong nag-ukol ng kanyang panahon sa pagtataguyod ng katarungan at sa pagsasanggalang sa mga karapatan ng tao. Namatay noong Disyembre 23, 1920."
+            }
+        ],
+        "images": [
+            "1970-NHC-Cayetano S. Arellano.png"
+        ],
+        "vicinity": [
+            "1970-NHC-Cayetano S. Arellano-Surroundings.png"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q562584",
+                "label": "Cayetano Arellano",
+                "wiki": "https://en.wikipedia.org/wiki/Cayetano_Arellano"
+            }
+        ],
+        "slug": "cayetano-s-arellano",
+        "photo": {
+            "src": "/storage/rg-media/markers/q56423683.jpg",
+            "file": "1970-NHC-Cayetano S. Arellano.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:1970-NHC-Cayetano_S._Arellano.png",
+            "kind": "marker"
+        }
+    },
+    "Q55718188": {
+        "qid": "Q55718188",
+        "name": "Church of Orion",
+        "titles": [
+            {
+                "text": "Church of Orion",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "bataan",
+        "province_name": "Bataan",
+        "region": "Central Luzon",
+        "town": "Orion",
+        "district": null,
+        "place": "Orion Church",
+        "street": "Old National Road cor. Doctor Mariano Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.621519,
+        "lng": 120.576575,
+        "x": 377.08,
+        "y": 704.05,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "The spiritual ministration of Orion belonged formerly with Abucay. Orion became an independent missionary center in 1667. Its first minister was the Rev. Domingo Perez. The Church and the Convent were badly damaged by the earthquakes of September 16, 1852, and were repaired in 1854. The Rev. Ulpiano Herrero constructed the beautiful sacristy and the marble altars. In this town Cayetano Arellano, eminent Filipino jurist and statesman and first Filipino Chief Justice of the Supreme Court, was born on March 2, 1847. Francisco Baltazar Balagtas, author of Florante at Laura, lived in this town from July 22, 1842 to February 20, 1862."
+            }
+        ],
+        "images": [
+            "1939-PHC-Church of Orion.png"
+        ],
+        "vicinity": [
+            "1939-PHC-Church of Orion-Surroundings.png"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q19899041",
+                "label": "Orion Church",
+                "wiki": "https://en.wikipedia.org/wiki/Orion_Church"
+            }
+        ],
+        "slug": "church-of-orion",
+        "photo": {
+            "src": "/storage/rg-media/markers/q55718188.jpg",
+            "file": "1939-PHC-Church of Orion.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:1939-PHC-Church_of_Orion.png",
+            "kind": "marker"
+        }
+    },
+    "Q55717904": {
+        "qid": "Q55717904",
+        "name": "Francisco C. Baltazar (Balagtas)",
+        "titles": [
+            {
+                "text": "Francisco C. Baltazar (Balagtas)",
+                "lang": "tl",
+                "subtitle": "1788-1862"
+            }
+        ],
+        "province": "bataan",
+        "province_name": "Bataan",
+        "region": "Central Luzon",
+        "town": "Orion",
+        "district": null,
+        "place": "Balagtas Park",
+        "street": "Sitio Pag-asa, Brgy. Wawa",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.625,
+        "lng": 120.586267,
+        "x": 378.08,
+        "y": 703.68,
+        "date": "2015-03-27",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Makata at manunulat ng ika-19 na siglo. Isinilang sa Panginay, Bigaa (ngayo’y Balagtas), Bulacan, 2 Abril 1788. May-akda ng “Florante at Laura,” 1838 at “Orosman at Zafira,” 1867 - 1870. Nagbigay inspirasyon sa mga bayani katulad nina Jose Rizal at Apolinario Mabini. Naging kawani ng lokal na huwes sa Maynila, 1840, bago lumipat sa Bataan bilang katulong ng kawani ng korte. Naging unang tenyente at tagapamahala ng taniman at pag-aani sa bayan ng Orion. Yumao, 20 Pebrero 1862."
+            }
+        ],
+        "images": [
+            "Francisco C. Baltazar (Balagtas) historical marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q983125",
+                "label": "Francisco Balagtas",
+                "wiki": "https://en.wikipedia.org/wiki/Francisco_Balagtas"
+            }
+        ],
+        "slug": "francisco-c-baltazar-balagtas",
+        "photo": {
+            "src": "/storage/rg-media/markers/q55717904.jpg",
+            "file": "Francisco C. Baltazar (Balagtas) historical marker.jpg",
+            "author": "Photo: Judgefloro; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Francisco_C._Baltazar_(Balagtas)_historical_marker.jpg",
+            "kind": "marker"
+        }
+    },
+    "Q55753123": {
+        "qid": "Q55753123",
+        "name": "Church of Samal",
+        "titles": [
+            {
+                "text": "Church of Samal",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "bataan",
+        "province_name": "Bataan",
+        "region": "Central Luzon",
+        "town": "Samal",
+        "district": null,
+        "place": "Samal Church",
+        "street": "Guttieres Street, Brgy. San Roque",
+        "country": "Philippines",
+        "address": null,
+        "lat": 14.770028,
+        "lng": 120.54205,
+        "x": 373.54,
+        "y": 688.31,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "The spiritual ministration of Samal was entrusted to the Dominicans in 1596. The town was attacked by Dutch invaders in April, 1647, but the local garrison of Pampangos under the command of Alejo Aguas compelled the Dutch forces to retreat. The church and the convent built by the Rev. Jeronimo Belen, O.P., were ruined during the Dutch invasions. In 1898 the Church was burned by the Katipuneros to drive out their enemies in the Convent. The Rev. Justo Quesada rebuilt the Church and Convent in 1905."
+            }
+        ],
+        "images": [
+            "Church of Samal PHC historical marker.webp"
+        ],
+        "vicinity": [
+            "Main entrance of Samal Church with historical marker.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q55753162",
+                "label": "Samal Church",
+                "wiki": "https://en.wikipedia.org/wiki/Samal_Church"
+            }
+        ],
+        "slug": "church-of-samal",
+        "photo": {
+            "src": "/storage/rg-media/markers/q55753123.jpg",
+            "file": "Main entrance of Samal Church with historical marker.jpg",
+            "author": "Ralff Nestor Nacor",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Main_entrance_of_Samal_Church_with_historical_marker.jpg",
+            "kind": "vicinity"
+        }
+    }
+}

@@ -1,0 +1,1197 @@
+{
+    "Q56668977": {
+        "qid": "Q56668977",
+        "name": "Church of Baao",
+        "titles": [
+            {
+                "text": "Church of Baao",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Baao",
+        "district": null,
+        "place": "Baao Church",
+        "street": "Rizal Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.454193,
+        "lng": 123.366281,
+        "x": 663.21,
+        "y": 827.47,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "This church built in 1684 at the junction of Langday and Bahay rivers, was ruined by a typhoon in 1706. Constructed in 1720, the second church lasted until 1731, when the town, which was transferred to its present site, erected another church. This was damaged by the earthquake of 1811 but was repaired in 1850. Its belfry was rebuilt in 1848."
+            }
+        ],
+        "images": [
+            "Church of Baao PHC historical marker.webp"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q56668969",
+                "label": "Baao Church",
+                "wiki": "https://en.wikipedia.org/wiki/Baao_Church"
+            }
+        ],
+        "slug": "church-of-baao",
+        "photo": null
+    },
+    "Q56668864": {
+        "qid": "Q56668864",
+        "name": "Jorge Barlin é Imperial",
+        "titles": [
+            {
+                "text": "Jorge Barlin é Imperial",
+                "lang": "tl",
+                "subtitle": "(1850-1909)"
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Baao",
+        "district": null,
+        "place": "Jorge Barlin Monument",
+        "street": "Rizal Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.453935,
+        "lng": 123.365889,
+        "x": 663.17,
+        "y": 827.49,
+        "date": "1988-04-23",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Unang Pilipinong Obispo. Ipinanganak sa Baao, Camarines Sur, Abril 23, 1850. Inordenang pari, 1874, at pagkaraan ay hinirang na Capellan de Solio at mayordomo ng Katedral ng Nueva Caceres, kura paroko ng Siruma, Camarines Sur, 1880, at Libog, Albay, 1883; vicario foraneo ng lalawigan ng Sorsogon at kura paroko ng kabisera nito, 1887. Namahala ng lalawigan ng Sorsogon, 1896. Tagapagtanggol ng mga karapatan ng Simbahang Katoliko. Pinagkalooban ng mitra ng Caceres sa lihim na konsistoryo ng Baticano, Disyembre 14, 1905, at kinonsegrahang obispo sa Maynila, Hunyo 29, 1906. Nag-imbokasyon sa pagbubukas ng Asembleya ng Pilipinas, Oktubre 16, 1907. Namatay sa Roma, Setyembre 4, 1909.\n\nSa bisa ng Kautusan ng Pangulo bilang 260, 1 Agosto 1973, na sinusugan ng mga Kautusan bilang 375, 14 Enero 1974, at bilang 1505, 11 Hunyo 1978, ito ay ipinahayag na Pambansang Bantayog."
+            }
+        ],
+        "images": [
+            "Bishop Jorge Barlin NHI historical marker.png"
+        ],
+        "vicinity": [
+            "Bishop Jorge Barlin monument.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q10950296",
+                "label": "Jorge Barlín",
+                "wiki": "https://en.wikipedia.org/wiki/Jorge_Barl%C3%ADn"
+            },
+            {
+                "qid": "Q62036061",
+                "label": "Jorge Barlin Monument"
+            }
+        ],
+        "slug": "jorge-barlin-e-imperial",
+        "photo": null
+    },
+    "Q63037074": {
+        "qid": "Q63037074",
+        "name": "Church of Buhi",
+        "titles": [
+            {
+                "text": "Church of Buhi",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Buhi",
+        "district": null,
+        "place": "Buhi Church",
+        "street": "Iriga-Buhi Road cor. Magsaysay Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.43317,
+        "lng": 123.51737,
+        "x": 678.7,
+        "y": 829.68,
+        "date": "1938",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "An early church built close to Buhi Lake was destroyed by fire in 1730. Another church was finished in 1735, but was damaged at various times by earthquakes. The present church was built by Rev. Angel Malumbre, O.F.M., between 1870 and 1884. The roof was destroyed by fire the same year it was finished and repaired in 1889 - 1890."
+            }
+        ],
+        "images": [
+            "Church of Buhi HRMC historical marker (May 2026).webp"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q63037034",
+                "label": "Buhi Church",
+                "wiki": "https://en.wikipedia.org/wiki/Buhi_Church"
+            }
+        ],
+        "slug": "church-of-buhi",
+        "photo": null
+    },
+    "Q43223320": {
+        "qid": "Q43223320",
+        "name": "Church of Bula",
+        "titles": [
+            {
+                "text": "Church of Bula",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Bula",
+        "district": null,
+        "place": "Saint Mary Magdalene Parish Church",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.46861,
+        "lng": 123.27756,
+        "x": 654.11,
+        "y": 825.95,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "The town dates from 1578. The first church was destroyed by fire in 1676. The second church, built in 1688, was destroyed by a typhoon in 1700. The present Church was completed in 1706 and repaired in 1876 and 1885."
+            }
+        ],
+        "images": [
+            "Church of Bula signage WTR.JPG"
+        ],
+        "vicinity": [
+            "Bula Church main door and historical marker.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q123914569",
+                "label": "Saint Mary Magdalene Parish Church",
+                "wiki": "https://en.wikipedia.org/wiki/Bula_Church"
+            }
+        ],
+        "slug": "church-of-bula",
+        "photo": null
+    },
+    "Q56696624": {
+        "qid": "Q56696624",
+        "name": "Church of Calabanga",
+        "titles": [
+            {
+                "text": "Church of Calabanga",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Calabanga",
+        "district": null,
+        "place": "Our Lady of La Porteria Parish Church",
+        "street": "San Francisco Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.707968,
+        "lng": 123.215829,
+        "x": 647.78,
+        "y": 800.69,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "The ecclesiastical administration of Calabanga belonged with Quipayo up to 1749. The first church was destroyed by the earthquakes of 1811. The third church was built in 1849. The present church was constructed between 1874 and 1897."
+            }
+        ],
+        "images": [
+            "Church of Calabanga Historical Marker, Cam Sur.jpg"
+        ],
+        "vicinity": [
+            "Church of Calabanga historical marker on the church façade.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q56696587",
+                "label": "Our Lady of La Porteria Parish Church"
+            }
+        ],
+        "slug": "church-of-calabanga",
+        "photo": null
+    },
+    "Q36178435": {
+        "qid": "Q36178435",
+        "name": "Parish Church of Quipayo",
+        "titles": [
+            {
+                "text": "Simbahang Parokya ng Quipayo",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Calabanga",
+        "district": null,
+        "place": "Immaculate Conception Parish Church",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.699107,
+        "lng": 123.201255,
+        "x": 646.28,
+        "y": 801.62,
+        "date": "1979",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Isa sa pinakamatatandang simbahan sa Kabikolan. Ito ay itinatag noong 1578 ng mga misyonerong Pransiskano na sina Prayle Pablo de Jesus at Bartolome Ruiz. Pinakaulo ng mga naunang misyon, ang bayan ay sumakop sa mga bisita ng Ligmanan (Libmanan), Bangon (Siruma), Calabangan (Calabanga) at Bombon hanggang sa ang mga ito ay nagsarili noong mga taong 1586, 1687, at 1749, ayon sa pagkakabanggit. Mula noong 1902 hanggang sa kasalukuyan, ang Quipayo ay naging parokyang baryo ng bayan ng Calabanga.\n\nBuhat sa orihinal na nipa at kahoy ang kasalukuyang simbahang tisa ay ipinatayo sa pamamahala ni Prayle Francisco Gaviria noong 1616. Gayunman, ang harapan ng simbahan ay nagiba nong 1949 dahil sa malakas na pag-ulan. Patrona ng parokya ay ang Birhen ng Imakulada Konsepsiyon. Noong 1659, naging pangalawang patron nito si San Roque."
+            }
+        ],
+        "images": [
+            "Quipayo Church National Historical Institute marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q36178185",
+                "label": "Immaculate Conception Parish Church",
+                "wiki": "https://en.wikipedia.org/wiki/Quipayo_Church"
+            }
+        ],
+        "slug": "parish-church-of-quipayo",
+        "photo": null
+    },
+    "Q115137718": {
+        "qid": "Q115137718",
+        "name": "Church of Canaman",
+        "titles": [
+            {
+                "text": "Simbahan ng Canaman",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Canaman",
+        "district": null,
+        "place": "Canaman Church",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.647514,
+        "lng": 123.170203,
+        "x": 643.1,
+        "y": 807.07,
+        "date": "2022-11-09",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Nagsimula bilang doctrina ng Nueva Caceres, ngayo’y Lungsod ng Naga, 1583. Humiwalay bilang parokya sa ilalim ng mga Patrong San Pedro at San Pablo, 1599. Itinayo yari sa bato at ipinailalim sa Nuestra Señora de la Asuncion, 1669. Nagkaroon ng pagtatalo hinggil sa pamumuno ng parokyang ito sa pagitan ng mga paring sekular at Pransiskano, ika-17 hanggang ika-18 dantaon. Lubhang napinsala ng lindol, 1842. Isinaayos, 1845. Nasunog, 1856. Natapos ang malawakang pagsasaayos, 1877. Sinunog ng Hukbong Republikano ng Pilipinas upang di mapakinabangan ng mga Amerikanong nanakop sa Kabikulan, 22 Pebrero 1900. Naging arsenal ng Hukbong Imperyal ng Hapon, 1944. Nabawi ng Tangcong Vaca Guerilla, 1945. Napinsala ng Bagyong Sening, lalo na ang kumbento, 13 Oktubre 1970. Nagkaroon ng malaking pagsasaayos ang harapan at kumbento nito sa tulong ng ambagan ng mga mananampalatayang Katoliko sa Canaman, 1978."
+            }
+        ],
+        "images": [
+            "Simbahan ng Canaman NHCP historical marker.jpg"
+        ],
+        "vicinity": [
+            "Canaman Church main entrance and historical marker.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q115138021",
+                "label": "Canaman Church"
+            }
+        ],
+        "slug": "church-of-canaman",
+        "photo": null
+    },
+    "Q56697153": {
+        "qid": "Q56697153",
+        "name": "Tangcong Vaca Guerrilla Unit",
+        "titles": [
+            {
+                "text": "Tangcong Vaca Guerilla Unit",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Canaman",
+        "district": null,
+        "place": null,
+        "street": "San Nicolas Street, Brgy. San Nicolas",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.65139,
+        "lng": 123.102585,
+        "x": 636.16,
+        "y": 806.66,
+        "date": "2017-03-08",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinatag ni Elias V. Madrid sa baryo San Nicolas, bayan ng Canaman, lalawigan ng Camarines Sur upang labanan ang mga Hapon, 8 Marso 1942. Si Maj. Juan Q. Miranda, nagsilbing namumunong opisyal at Leon Aureus, opisyal na tagapagpatupad. Tumulong sa pagpapalaya sa bayan ng Naga kasama ang ibang gerilya, 3 Mayo 1942. Naging tanyag sa Labanan sa Taguilid Pass sa bayan ng Pamplona, Camarines Sur na ikinasawi ng maraming sundalong Hapon, 8 Nobyembre 1942. Lumaban kasama ang iba pang hukbong gerilya upang palayain sa pangalawang pagkakataon ang bayan ng Naga, 13 Abril 1945. Nakipaglaban sa mga Hapon hanggang mapalaya ang iba pang mga bayan ng Camarines Sur, 1945."
+            }
+        ],
+        "images": [],
+        "vicinity": [
+            "Unveiling of Tangkong Vaca Guerilla Unit historical marker 01.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q25662798",
+                "label": "Tangcong Vaca Guerrilla Unit"
+            }
+        ],
+        "slug": "tangcong-vaca-guerrilla-unit",
+        "photo": null
+    },
+    "Q63036910": {
+        "qid": "Q63036910",
+        "name": "Church of Iriga",
+        "titles": [
+            {
+                "text": "Church of Iriga",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Iriga",
+        "district": null,
+        "place": "Iriga Church",
+        "street": "Rizal Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.42032,
+        "lng": 123.41276,
+        "x": 667.98,
+        "y": 831.04,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "The first church was burned in 1585. The second church was damaged by a typhoon and destroyed by fire. The third church, constructed in 1727, was also burned in 1841. The present church, together with the two belfries, was constructed shortly afterwards."
+            }
+        ],
+        "images": [
+            "Church of Iriga PHC historical marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q63036848",
+                "label": "Iriga Church",
+                "wiki": "https://en.wikipedia.org/wiki/Iriga_Church"
+            }
+        ],
+        "slug": "church-of-iriga",
+        "photo": null
+    },
+    "Q43222507": {
+        "qid": "Q43222507",
+        "name": "Philtranco Service Enterprises, Inc.",
+        "titles": [
+            {
+                "text": "Philtranco Service Enterprises, Inc.",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Iriga",
+        "district": null,
+        "place": "Philtranco Transport Heritage Museum",
+        "street": "Iriga-Baao Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.42681,
+        "lng": 123.41653,
+        "x": 668.36,
+        "y": 830.35,
+        "date": "2000",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Unang pinanganlang Albert Louis Ammen Transportation Company (ALATCO). Ang unang kompaniya na pampasaherong bus ng mga Amerikano sa Pilipinas na itinatag noong 1914 ni A.L. Ammen, isang sundalong Amerikano, at ang punong himpilan ay sa Iriga, Camarines Sur. Ang pook na ito ay ginamit na garison ng Hukbong Imperyal na Hapon noong Ikalawang Digmaang Pandaigdig na nagbunga sa pansamantalang pagtigil ng paglilingkod na pambayan nito. Nagpasimulang muli noong 1945 sa Tabaco, Albay. Binili ng D. Tuason, Inc., noong 1949 at naging simula ng pagiging isa nitong korporasyong pag-aari ng mga Pilipino. Binili nito nang taong ding yaon ang Bicol Transportation Company (BITRANCO). Ang Consolidated Auto Lines (CAL) at Mindoro Transportation Company (MINTRANCO) noong 1954. Nakasanib ang Eastern Tayabas Bus Company (ETBCO), 1968. Binili ng Mantrade Group of Companies noong 1971 at pinanganlang Pantranco South Express Incorporated. Binigyan ng bagong pangalang Philtranco Services Enterprises, Inc., 1985."
+            }
+        ],
+        "images": [
+            "Philtranco Service Enterprises, Inc. NHI historical marker.webp"
+        ],
+        "vicinity": [
+            "Philtranco Transport Heritage Museum.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q17085289",
+                "label": "Philtranco",
+                "wiki": "https://en.wikipedia.org/wiki/Philtranco"
+            }
+        ],
+        "slug": "philtranco-service-enterprises-inc",
+        "photo": null
+    },
+    "Q56696692": {
+        "qid": "Q56696692",
+        "name": "Church of Magarao",
+        "titles": [
+            {
+                "text": "Church of Magarao",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Magarao",
+        "district": null,
+        "place": "Magarao Church",
+        "street": "Calabanga Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.661554,
+        "lng": 123.189822,
+        "x": 645.11,
+        "y": 805.59,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "The ecclesiastical administration of Magarao belonged with Canaman until 1750. The first church was destroyed by the earthquakes of 1811. The second provisional church built of bamboo and nipa thatch lasted until 1826. Started that year the present church was completed in 1849. The church and the convent, which were seriously damaged by the earthquakes of March 1887, were repaired by the Rev. Vicente Rojo and the Rev. Higinio del Alamo, O.F.M."
+            }
+        ],
+        "images": [
+            "Church of Magarao Historical Marker, Camarines Sur.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q56696683",
+                "label": "Magarao Church",
+                "wiki": "https://en.wikipedia.org/wiki/Magarao_Church"
+            }
+        ],
+        "slug": "church-of-magarao",
+        "photo": null
+    },
+    "Q61483889": {
+        "qid": "Q61483889",
+        "name": "Church of Milaor",
+        "titles": [
+            {
+                "text": "Church of Milaor",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Milaor",
+        "district": null,
+        "place": "Milaor Church",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.59615,
+        "lng": 123.17739,
+        "x": 643.83,
+        "y": 812.49,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "The first church, started in 1725 and completed in 1735, was destroyed by fire in 1740. The present Church was constructed in 1740, its belfry in 1840."
+            }
+        ],
+        "images": [
+            "Historical marker of Milaor Church.jpg"
+        ],
+        "vicinity": [
+            "Main entrance of Milaor Church.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q61484171",
+                "label": "Milaor Church",
+                "wiki": "https://en.wikipedia.org/wiki/Milaor_Church"
+            }
+        ],
+        "slug": "church-of-milaor",
+        "photo": null
+    },
+    "Q63036559": {
+        "qid": "Q63036559",
+        "name": "Church of Nabua",
+        "titles": [
+            {
+                "text": "Church of Nabua",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Nabua",
+        "district": null,
+        "place": "Nabua Church",
+        "street": "Nabua-Balatan Road cor. Pan-Philippine Highway",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.40736,
+        "lng": 123.37291,
+        "x": 663.89,
+        "y": 832.4,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "This town dates from 1578. Built in 1578. The first church was burned in 1610. The second church, constructed in 1611 was destroyed by a typhoon. The third church was erected between 1630 and 1656. The present church, completed in 1700, was unroofed by a typhoon in 1875, but repaired in 1878. The belfry was damaged by an earthquake in 1850 but repaired between 1890 and 1894."
+            }
+        ],
+        "images": [
+            "Church of Nabua historical marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q63036455",
+                "label": "Nabua Church",
+                "wiki": "https://en.wikipedia.org/wiki/Nabua_Church"
+            }
+        ],
+        "slug": "church-of-nabua",
+        "photo": null
+    },
+    "Q24189287": {
+        "qid": "Q24189287",
+        "name": "Cathedral of Naga",
+        "titles": [
+            {
+                "text": "Cathedral of Naga",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Naga",
+        "district": null,
+        "place": "Metropolitan Cathedral and Parish of Saint John the Evangelist",
+        "street": "Elias Angeles Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.62801,
+        "lng": 123.18718,
+        "x": 644.84,
+        "y": 809.13,
+        "date": "1950",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Erected of Padi-an when the Diocese of Nueva Caceres was created by a Papal bull of 14 August 1595. Destroyed by fire, 1768. Construction of present cathedral in Spanish-Romanesque style began by Bishop Bernardo de la Concepcion, 1808. Finished and blessed by Mons. Tomas Ladron de Guevara, 1843. Damaged by typhoon, October, 1856; restored by the Very Reverend Fray Francisco Gainza, 1862 - 1879. Damaged by earthquake, 1887; repaired by Obras Publicas under the direction of Bishop Arsenio Campo and engineer Ricardo Ayuso, 1890."
+            }
+        ],
+        "images": [
+            "PHC-1950-Cathedral of Naga.png"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q6958272",
+                "label": "Metropolitan Cathedral and Parish of Saint John the Evangelist",
+                "wiki": "https://en.wikipedia.org/wiki/Naga_Cathedral"
+            }
+        ],
+        "slug": "cathedral-of-naga",
+        "photo": null
+    },
+    "Q24188864": {
+        "qid": "Q24188864",
+        "name": "Church of Nuestra Señora de Peña de Francia",
+        "titles": [
+            {
+                "text": "Church of Nuestra Señora de Peña de Francia",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Naga",
+        "district": null,
+        "place": "Peñafrancia Church",
+        "street": "Peñafrancia Avenue",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.6342,
+        "lng": 123.19545,
+        "x": 645.69,
+        "y": 808.48,
+        "date": "1940",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "The early church dedicated to “Nuestra Señora de Peña de Francia” was built about 1711 trough the generosity of the Rev. Miguel de Covarrubias as a vow-offering for blessings he received in his youth. The present church was built about 1750 by Bishop Isidoro de Arevalo and repaired and improved in 1876 - 1877 by Bishop Francisco Gainza. The image was solemnly crowned by the Rt. Rev. Guillermo Piani on September 20, 1924."
+            }
+        ],
+        "images": [
+            "Church of Nuestra Señora de Peña de Francia historical marker.jpg"
+        ],
+        "vicinity": [
+            "Entrance of Peñafrancia Shrine in Naga, Camarines Sur.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q16962206",
+                "label": "Peñafrancia Church",
+                "wiki": "https://en.wikipedia.org/wiki/Our_Lady_of_Pe%C3%B1afrancia_Shrine"
+            }
+        ],
+        "slug": "church-of-nuestra-senora-de-pena-de-francia",
+        "photo": null
+    },
+    "Q41212768": {
+        "qid": "Q41212768",
+        "name": "Church of San Francisco",
+        "titles": [
+            {
+                "text": "Simbahan ng San Francisco",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Naga",
+        "district": null,
+        "place": "San Francisco Parish Church",
+        "street": "Peñafrancia Avenue",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.624422,
+        "lng": 123.186169,
+        "x": 644.74,
+        "y": 809.51,
+        "date": "1972-12-15",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Kauna-unahang simbahan sa Naga at isa sa pinakamatanda sa Kabikulan na itinayo noong 1578. Naging tirahan ng misyonaryong Pransiskano. Pinalaki noong 1883; nasira noong 1915 at nanatiling hindi ginagamit hanggang sa maitayo ang kasalukuyang simbahan noong 1957. Sa pook ding ito sumuko sa mga Pilipino ang huling gobernador ng Ambos Camarines noong 18 Setyembre 1898."
+            }
+        ],
+        "images": [
+            "Simbahan ng San Francisco NHC historical marker.webp"
+        ],
+        "vicinity": [
+            "Simbahan ng San Francisco historical marker vicinity.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q41212309",
+                "label": "San Francisco Parish Church"
+            }
+        ],
+        "slug": "church-of-san-francisco",
+        "photo": null
+    },
+    "Q135476523": {
+        "qid": "Q135476523",
+        "name": "Church of San Francisco",
+        "titles": [
+            {
+                "text": "Church of San Francisco",
+                "lang": "en",
+                "subtitle": "(Naga City)"
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Naga",
+        "district": null,
+        "place": "San Francisco Parish Church",
+        "street": "Peñafrancia Avenue",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.62443,
+        "lng": 123.18619,
+        "x": 644.74,
+        "y": 809.51,
+        "date": "1950",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Original building of light materials erected on this site, 1578, with Fray Geronimo de Aguilar as first priest. Enlarged by Fray Gregorio Salinas, 1883; embellished by Fray Mariano Camuñas, 1897. Here the last Spanish governor of Ambos Camarines surrendered to the Filipino forces led by corporals Elias Angeles and Felix Plazo, 18 September 1898. Damaged by bombs during World War II, 1945."
+            }
+        ],
+        "images": [
+            "Church of San Francisco (Naga City) NHCP Historical Marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q41212309",
+                "label": "San Francisco Parish Church"
+            }
+        ],
+        "slug": "church-of-san-francisco-naga",
+        "photo": null
+    },
+    "Q24188594": {
+        "qid": "Q24188594",
+        "name": "Colegio de Santa Isabel",
+        "titles": [
+            {
+                "text": "Colegio de Santa Isabel",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Naga",
+        "district": null,
+        "place": "Universidad de Sta. Isabel",
+        "street": "Elias Angeles Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.62833,
+        "lng": 123.18786,
+        "x": 644.91,
+        "y": 809.1,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "The Rt. Rev. Francisco C. Gainza, O.P., Bishop of Nueva Caceres (1862 - 1879), was the promoter and founder of this college named in honor of Saint Isabel, Queen of Hungary. It was solemnly blessed and opened September 18, 1870. By a royal decree of January 11, 1872, it became the first normal school for girls in the Philippines. During its existence from 1877 to 1898, three hundred students were graduated."
+            }
+        ],
+        "images": [
+            "Colegio de Santa Isabel PHC historical marker.jpg"
+        ],
+        "vicinity": [
+            "Universidad de Santa Isabel main entrance.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q3547559",
+                "label": "Universidad de Sta. Isabel",
+                "wiki": "https://en.wikipedia.org/wiki/Universidad_de_Sta._Isabel_de_Naga"
+            }
+        ],
+        "slug": "colegio-de-santa-isabel",
+        "photo": null
+    },
+    "Q24243017": {
+        "qid": "Q24243017",
+        "name": "Fifteen Martyrs of Bicol",
+        "titles": [
+            {
+                "text": "Labinlimang Martir ng Bikol",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Naga",
+        "district": null,
+        "place": "Plaza Quince Martires",
+        "street": "Peñafrancia Avenue",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.62445,
+        "lng": 123.18593,
+        "x": 644.71,
+        "y": 809.5,
+        "date": "1982",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Mga ilustrado ng Bikol na dinakip at nilitis ng Komisyong Militar noong 29 Disyembre 1896 sa bintang na balak na pagpatay sa lahat ng Kastila sa iba’t ibang dako ng Kabikulan. Walang kasalanan sa krimeng ibinibintang sa kanila. Sila ay binaril sa Luneta, Maynila, noong 4 Enero 1897.\n\nMga binaril: Domingo Abella, Manuel Abella, P. Severino Diaz, P. Inocencio Herrera, Camilo Jacob, Florencio Lerma, Mariano Melgarejo, Cornelio Mercado, P. Gabriel Prieto, Tomas Prieto at Macario Valentin. Namatay sa bilangguan: Leon Hernandez at Mariano Ordenanza. Namatay samantalang tapon: Ramon Abella at Mariano Araña.\n\nAng bangkay ng mga martir na ito ay inilagak sa iisang hukay na hindi natunton kailanman."
+            }
+        ],
+        "images": [
+            "Labinlimang Martir ng Bikol NHI historical marker.jpg"
+        ],
+        "vicinity": [
+            "Quince Martires Monument.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q16059769",
+                "label": "Fifteen Martyrs of Bicol",
+                "wiki": "https://en.wikipedia.org/wiki/Fifteen_Martyrs_of_Bicol"
+            }
+        ],
+        "slug": "fifteen-martyrs-of-bicol",
+        "photo": null
+    },
+    "Q24189973": {
+        "qid": "Q24189973",
+        "name": "Holy Rosary Seminary",
+        "titles": [
+            {
+                "text": "Holy Rosary Seminary",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Naga",
+        "district": null,
+        "place": "Holy Rosary Minor Seminary",
+        "street": "Elias Angeles Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.62812,
+        "lng": 123.18659,
+        "x": 644.78,
+        "y": 809.12,
+        "date": "1988",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Dating Casa de Clerigos na itinatag ni Obispo Andres Gonzales, O.P., sirka 1700. Ipinatayo ni Obispo Juan Antonio de Orbigo, O.F.M., ang bagong bahay seminaryo, 1785; Pinanganlang Seminario Conciliar de Nueva Caceres. Pinasinayaan ni Obispo Domingo Collantes, O.P., 1793; Natapos noong 1845. Nasira ng bagyo, 1856; at tinupok ng apoy, 1860. Muling ipinatayo at pinalaki ni Obispo Francisco Gainza, O.P., 1862; Inilipat ang pamamahala sa Vincentian Fathers, 1865. Pinanganlang Seminario del Santisimo Rosario ni Obispo Francisco Reyes, 1925. Bahagyang nasira nang bombahin ng mga sundalong Hapon, 1945, at ipinaayos ni Arsobispo Pedro Santos. Pinanganlang Holy Rosary Seminary sa ilalim ng klerikong Diyosesano, 1964. Malubhang napinsala ng bagyo, ipinaayos ni Arsobispo Teopisto Alberto, 1970. Bukod sa ilang pambansang bayani, mga martir at rebulusyonaryo, 19 sa mga obispo na kasalukuyang nakatalaga sa iba’t ibang bahagi ng kapuluan ang katangi-tanging kontribusyon ng seminaryong ito.\n\nSa bisa ng kautusan ng Pangulo bilang 260, 1 Agosto 1973, na sinusugna ng mga Kautusan bilang 375, 14 Enero 1974, at bilang 1505, 11 Hunyo 1978, ang seminaryong ito ay ipinahahayag na Pambansang Palatandaang Makasaysayan."
+            }
+        ],
+        "images": [
+            "Holy Rosary Seminary NHCP Historical Marker.jpg"
+        ],
+        "vicinity": [
+            "Holy Rosary Minor Seminary detailed facade.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q18349863",
+                "label": "Holy Rosary Minor Seminary",
+                "wiki": "https://en.wikipedia.org/wiki/Holy_Rosary_Minor_Seminary"
+            }
+        ],
+        "slug": "holy-rosary-seminary",
+        "photo": null
+    },
+    "Q52684188": {
+        "qid": "Q52684188",
+        "name": "Jesse M. Robredo",
+        "titles": [
+            {
+                "text": "Jesse M. Robredo",
+                "lang": "tl",
+                "subtitle": "1958-2012"
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Naga",
+        "district": null,
+        "place": "Jesse Robredo Museum",
+        "street": "Juan Miranda Avenue cor. Taal Avenue",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.62856,
+        "lng": 123.197211,
+        "x": 645.87,
+        "y": 809.07,
+        "date": "2017-08-18",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Punong Lungsod ng Naga, Kalihim ng Kagawaran ng Interyor at Lokal na Pamahalaan, at Pangulo ng League of Cities of the Philippines.\n\nIsinilang sa Lungsod ng Naga, Camarines Sur noong ika-27 ng Mayo 1958. Nagsimula siya sa serbisyo publiko bilang Program Director ng Bicol River Basin Development Program noong 1986. Nahalal siya bilang Punong Lungsod ng Naga noong 1988 at nagsilbi nang 19 taon, mula 1988 - 1998 at 2001 - 2010. Bilang isang lingkod-bayan, ginawaran siya ng Ramon Magsaysay Award para sa kaniyang pagsulong ng aktibong pakikilahok ng taumbayan sa pamamahala. Itinalaga siya bilang Kalihim ng Interyor at Pamahalaang Lokal noong 2010. Bilang kalihim, ipinatupad niya ang Full Disclosure Policy upang tiyaking tapat at wasto ang paggamit ng lokal na pamahalaan sa pera ng bayan. Pumanaw siya noong ika-18 ng Agosto 2012. Bilang pagkilala sa kanyang natatanging nagawa sa mabuting pamamahala, ipinagkaloob sa kaniya ang Lehiyong Pandangal ng Pilipinas na may ranggong Punong Komandante at ang Krus ng Serbisyo ni Quezon, ang pinakamataas na karangalang maigagawad ng Republika."
+            }
+        ],
+        "images": [
+            "Jesse M. Robredo NHCP historical marker.webp"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q716649",
+                "label": "Jesse Robredo",
+                "wiki": "https://en.wikipedia.org/wiki/Jesse_Robredo"
+            }
+        ],
+        "slug": "jesse-m-robredo",
+        "photo": null
+    },
+    "Q27043938": {
+        "qid": "Q27043938",
+        "name": "Jose Ma. Panganiban y Enverga",
+        "titles": [
+            {
+                "text": "Jose Ma. Panganiban y Enverga",
+                "lang": "tl",
+                "subtitle": "1863-1890"
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Naga",
+        "district": null,
+        "place": "Naga Central School I",
+        "street": "Naga Central Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.63154,
+        "lng": 123.18955,
+        "x": 645.08,
+        "y": 808.76,
+        "date": "2016-02-01",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Manunulat at pantas ng kilusang propaganda. Isinilang, 1 Pebrero 1863, Mambulao (ngayo’y Jose Panganiban), Camarines Norte. Nag-aral sa ilalim ng mga pari ng La Congregacion de La Mision de San Vicente de Paul sa Seminario Conciliar de Nueva Caceres (ngayo’y Holy Rosary Minor Seminary), Nueva Caceres (ngayo’y Lungsod ng Naga), Camarines Sur. Nag-aral ng medisina sa Barcelona, Espanya, 1888, at naging aktibo sa Kilusang Propaganda sa pamamagitan ng pagsulat ng mga artikulo sa La Solidaridad na uminog sa kalayaan sa pamamahayag at reporma sa sistema ng edukasyon sa Pilipinas. Yumao sa Barcelona, 19 Agosto 1890, na ipinagluksa ng komunidad ng mga Pilipino sa Europa."
+            }
+        ],
+        "images": [
+            "Jose Ma. Panganiban y Enverga NHCP historical marker.jpg"
+        ],
+        "vicinity": [
+            "Jose Maria Panganiban monument at Naga Central School 02.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q6279472",
+                "label": "José María Panganiban",
+                "wiki": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Panganiban"
+            }
+        ],
+        "slug": "jose-ma-panganiban-y-enverga",
+        "photo": null
+    },
+    "Q63230220": {
+        "qid": "Q63230220",
+        "name": "Seminary of Nueva Caceres",
+        "titles": [
+            {
+                "text": "Seminary of Nueva Caceres",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Naga",
+        "district": null,
+        "place": "Holy Rosary Minor Seminary",
+        "street": "Elias Angeles Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.62825,
+        "lng": 123.18625,
+        "x": 644.74,
+        "y": 809.1,
+        "date": "1939",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "The Seminary of Nueva Caceres was founded by the Rt. Rev. Domingo Collantes, O.P., Bishop of Nueva Caceres, March 7, 1797. The first building which stood near this site was badly damaged by a typhoon in October 1856 and destroyed by fire August 22, 1860. The seminary was reconstructed by the Rt. Rev. Francisco C. Gainza, O.P., Bishop of Nueva Caceres, and turned over to the Vincentian Fathers May 7, 1865 for the training of the diocesan clergy. From 1892 to 1925, the Vincentian Fathers also maintained a college for the education of the young men of the Bicol region. In the first seventy-five years of its existence, the seminary gave 370 priests to the church and four bishops to the Philippine hierarchy."
+            }
+        ],
+        "images": [
+            "Seminary of Nueva Caceres PHC historical marker.webp"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q18349863",
+                "label": "Holy Rosary Minor Seminary",
+                "wiki": "https://en.wikipedia.org/wiki/Holy_Rosary_Minor_Seminary"
+            }
+        ],
+        "slug": "seminary-of-nueva-caceres",
+        "photo": null
+    },
+    "Q126721652": {
+        "qid": "Q126721652",
+        "name": "The City of Naga",
+        "titles": [
+            {
+                "text": "Ang Lungsod ng Naga",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Naga",
+        "district": null,
+        "place": null,
+        "street": "Plaza Oragon",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.62106,
+        "lng": 123.18417,
+        "x": 644.53,
+        "y": 809.86,
+        "date": "1972-12-15",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Si Juan de Salcedo ang kaunaunahang Europeong nakarating sa Naga noong 1573. Sa Ciudad de Caceres na malapit sa Naga ay namayan ang isang pulutong ng mga Kastila noong 1575. Nang lumaon ay pinagpisan ang dalawang pook at tinawag na Nueva Caceres. Noong 1916, ang katutubong pangalang Naga ay inihalili sa pangalang Kastila, bagaman ang Diyosesis ng Caceres na itinatag noong 1595 ay patuloy na ginagamit."
+            }
+        ],
+        "images": [
+            "Ang Lungsod ng Naga NHC historical marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q2207",
+                "label": "Naga",
+                "wiki": "https://en.wikipedia.org/wiki/Naga,_Camarines_Sur"
+            }
+        ],
+        "slug": "the-city-of-naga",
+        "photo": null
+    },
+    "Q63225431": {
+        "qid": "Q63225431",
+        "name": "Universidad de Santa Isabel",
+        "titles": [
+            {
+                "text": "Universidad de Santa Isabel",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Naga",
+        "district": null,
+        "place": "Universidad de Sta. Isabel",
+        "street": "Elias Angeles Street cor. Santonja Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.62813,
+        "lng": 123.18777,
+        "x": 644.9,
+        "y": 809.12,
+        "date": "2019-01-30",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Ipinahayag bilang Pambansang Palatandaang Pangkasaysayan ng Pambansang Komisyong Pangkasaysayan ng Pilipinas, 26 Pebrero 2018."
+            }
+        ],
+        "images": [
+            "Universidad de Santa Isabel NHCP marker.jpg"
+        ],
+        "vicinity": [
+            "Universidad de Santa Isabel.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q3547559",
+                "label": "Universidad de Sta. Isabel",
+                "wiki": "https://en.wikipedia.org/wiki/Universidad_de_Sta._Isabel_de_Naga"
+            }
+        ],
+        "slug": "universidad-de-santa-isabel",
+        "photo": null
+    },
+    "Q24237251": {
+        "qid": "Q24237251",
+        "name": "University of Nueva Caceres",
+        "titles": [
+            {
+                "text": "University of Nueva Caceres",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "camarines-sur",
+        "province_name": "Camarines Sur",
+        "region": "Bicol Region",
+        "town": "Naga",
+        "district": null,
+        "place": "University of Nueva Caceres",
+        "street": "J. Hernandez Avenue",
+        "country": "Philippines",
+        "address": null,
+        "lat": 13.62465,
+        "lng": 123.1842,
+        "x": 644.53,
+        "y": 809.48,
+        "date": "2008",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinatag sa daang Burgos, lungsod ng Naga sa pamumuno ni Dr. Jaime Hernandez, unang pangulo, 1948. Pinagtibay ng Securities and Exchange Commission bilang Nueva Caceres Colleges, 18 Mayo 1948. Binuksan ang sekondarya at mga kursong pangkolehiyo, 1 Hulyo 1948; elementarya at ROTC, 1949. Inilipat sa daang J. Hernandez, 1952. Unang paaralan sa Kabikulan na ginawaran ng katayuang unibersidad, 15 Disyembre 1954."
+            }
+        ],
+        "images": [
+            "University of Nueva Caceres NHI historical marker.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q3550110",
+                "label": "University of Nueva Caceres",
+                "wiki": "https://en.wikipedia.org/wiki/University_of_Nueva_Caceres"
+            }
+        ],
+        "slug": "university-of-nueva-caceres",
+        "photo": null
+    }
+}

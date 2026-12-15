@@ -1,0 +1,47 @@
+{
+    "Q28923100": {
+        "qid": "Q28923100",
+        "name": "Fort Pikit",
+        "titles": [
+            {
+                "text": "Fort Pikit",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "cotabato",
+        "province_name": "Cotabato",
+        "region": "SOCCSKSARGEN",
+        "town": "Malidegao",
+        "district": null,
+        "place": "Fort Pikit",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 7.06143,
+        "lng": 124.6782,
+        "x": 797.76,
+        "y": 1494.15,
+        "date": "2012",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Kabilang sa mga kutang ipinatayo ng Pamahalaang Espanyol upang sakupin ang Mindanao at magapi ang mga Morong patuloy na nagtaguyod ng kanilang kalayaan mula sa pamahalaang kolonyal, 1893. Ginamit ng mga sundalong Amerikano at Philippine Constabulary na binubuo ng mga Pilipinong Kristiyano at Muslim. Inokupahan ng mga puwersang Hapon, 1942 - 1945. Binawi ng puwersang Amerikano para sa pagpapalaya ng silangang bahagi ng Mindanao, Abril 1945. Naging himpilan ng Philippine Marine Corps hanggang 2005. Ipinahayag na Pambansang Palatandaang Pangkasaysayan, 24 Abril 2012."
+            }
+        ],
+        "images": [
+            "Fort Pikit historical marker - NHCP.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q28923093",
+                "label": "Fort Pikit",
+                "wiki": "https://en.wikipedia.org/wiki/Fort_Pikit"
+            }
+        ],
+        "slug": "fort-pikit",
+        "photo": null
+    }
+}

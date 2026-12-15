@@ -1,0 +1,96 @@
+{
+    "Q28942530": {
+        "qid": "Q28942530",
+        "name": "Battle of Bud Dajo",
+        "titles": [
+            {
+                "text": "Labanan sa Bud Dajo",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "sulu",
+        "province_name": "Sulu",
+        "region": "Zamboanga Peninsula",
+        "town": "Jolo",
+        "district": null,
+        "place": null,
+        "street": "Capitol Site",
+        "country": "Philippines",
+        "address": null,
+        "lat": 6.051222,
+        "lng": 121.016639,
+        "x": 422.22,
+        "y": 1598.45,
+        "date": "2006",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Labanan sa pagitan ng mga Muslim at hukbong Amerikano mula 6 Marso hanggang 8 Marso 1906, bilang pagtutol ng mga Muslim sa pamamalakad at pagpataw ng buwis ng mga Amerikano. Nang matapos ang labanan, may isang libong mandirigmang Muslim ang napatay kabilang ang mga babae at bata samantalang 21 ang napatay sa panig ng mga Amerikano. Dito nagtapos ang serye ng mga labnana na nagsimula noong 1903 sa pamumuno ni Panglima Hassan, pagpapatunay ng pagmamahal ng mga Muslim sa kalayaan."
+            }
+        ],
+        "images": [
+            "2006-NHI-Labanan sa Bud Dajo.png"
+        ],
+        "vicinity": [
+            "2006-NHI-Labanan sa Bud Dajo-Surroundings.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q4118051",
+                "label": "First Battle of Bud Dajo",
+                "wiki": "https://en.wikipedia.org/wiki/First_Battle_of_Bud_Dajo"
+            }
+        ],
+        "slug": "battle-of-bud-dajo",
+        "photo": null
+    },
+    "Q28942537": {
+        "qid": "Q28942537",
+        "name": "Princess Tarhata Kiram",
+        "titles": [
+            {
+                "text": "Prinsesa Tarhata Kiram",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "sulu",
+        "province_name": "Sulu",
+        "region": "Zamboanga Peninsula",
+        "town": "Jolo",
+        "district": null,
+        "place": null,
+        "street": "Taglibi Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 6.06542,
+        "lng": 121.0096,
+        "x": 421.5,
+        "y": 1596.98,
+        "date": "1984-08",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Makabayan. Isinilang sa Maimbung, Sulu, 1904. Pamangkin at ampon ng Sultan ng Sulu, Jamalul Kiram II. Unang pensyonadong babaeng Muslim, 1920, na nagtapos sa State University of Illinois, Estados Unidos. Kasama ang kanyang asawa, Datu Tahil, isinagupa ang kris laban sa baril.\n\nSa mga makasaysayang labanan ng Tausug at Amerikano. Kasama si Senador Hadji Butu Rasul, tumutol sa Bacon Bill, 1927, na maghiwalay ang Mindanao at Sulu. Pinamunuan ang mga taga-pagmana sa pagtalikod sa mga karapatan sa Sabah upang humigit ang pakikipag-ugnayan sa Malaysia, tagapayo ni Rear Admiral Romulo Espaldon, Islamic Affairs Regional Commission, Rehiyon 9. Kompositor ng awit Tausug, napabantog sa “Jolo Farewell”. Pinarangalan ng Kawanihan ng Koreo ng kanyang larawan sa tatlong pisong selyo, 1984. Namatay, Mayo 23, 1979, sa gulang na 75."
+            }
+        ],
+        "images": [
+            "1984-NHI-Prinsesa Tarhata Kiram.png"
+        ],
+        "vicinity": [
+            "1984-NHI-Prinsesa Tarhata Kiram-Surroundings.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q28942533",
+                "label": "Princess Hadja Tarhata Kiram",
+                "wiki": "https://en.wikipedia.org/wiki/Tarhata_Kiram"
+            }
+        ],
+        "slug": "princess-tarhata-kiram",
+        "photo": null
+    }
+}

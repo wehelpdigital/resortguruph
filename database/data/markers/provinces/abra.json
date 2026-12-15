@@ -1,0 +1,100 @@
+{
+    "Q57628153": {
+        "qid": "Q57628153",
+        "name": "Quintin Paredes",
+        "titles": [
+            {
+                "text": "Quintin Paredes",
+                "lang": "tl",
+                "subtitle": "(1884-1973)"
+            }
+        ],
+        "province": "abra",
+        "province_name": "Abra",
+        "region": "Cordillera Administrative Region",
+        "town": "Bangued",
+        "district": null,
+        "place": "Quintin Paredes Ancestral House",
+        "street": "Santiago Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 17.597449,
+        "lng": 120.619141,
+        "x": 381.45,
+        "y": 386.31,
+        "date": "2013-02-23",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Isinilang sa Bangued, Abra, 9 Setyembre 1884. Nagtapos ng Abogasya, Escuela de Leyes, Manila 1906 at Pagkadalubhasa sa Abogasya, Escuela de Derecho, 1910. Solisitor Heneral sa Kawanihan ng Katarungan, 1917; Abogado Heneral, 1918. Kalihim ng Katarungan, 1920 - 1921. Kinatawan ng Abra sa Kongreso 1925 - 1927; 1928 - 1930, 1931 - 1934,at 1934 - 1935. Ispiker ng Kongreso, 1933 - 1935. Residenteng Komisyoner ng Pamahalaang Komonwelt sa Estados Unidos, 1936 - 1938. Nahalal bilang Senador, 1941, 1949 at 1955. Naging Pangulo ng Senado, Marso - Abril 1952. Yumao, 30 Enero 1973."
+            }
+        ],
+        "images": [
+            "Quintin Paredes historical marker.jpg"
+        ],
+        "vicinity": [
+            "Quintin Paredes Ancestral House in Bangued 02.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q161861",
+                "label": "Quintín Paredes",
+                "wiki": "https://en.wikipedia.org/wiki/Quint%C3%ADn_Paredes"
+            }
+        ],
+        "slug": "quintin-paredes",
+        "photo": {
+            "src": "/storage/rg-media/markers/q57628153.jpg",
+            "file": "Quintin Paredes historical marker.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Quintin_Paredes_historical_marker.jpg",
+            "kind": "marker"
+        }
+    },
+    "Q57628479": {
+        "qid": "Q57628479",
+        "name": "Society of the Divine Word",
+        "titles": [
+            {
+                "text": "Society of the Divine Word",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "abra",
+        "province_name": "Abra",
+        "region": "Cordillera Administrative Region",
+        "town": "San Isidro",
+        "district": null,
+        "place": "Nuestra Señora del Pilar Parish Church",
+        "street": "Pidigan-San Isidro-Villaviciosa-Pilar Provincial Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 17.464634,
+        "lng": 120.603412,
+        "x": 379.84,
+        "y": 400.6,
+        "date": "2009-08-23",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinatag ang Societas Verbi Divini o SVD ni Fr. Arnold Janssen sa Steyl, Holand, 1875. Fr. Ludwig Beckert at Fr.Johann Scheirmann, unang nagtatag ng misyon sa Pilipinas sa Baryo ng Cagutungan (ngayo’y bayan ng San Isidro), Pilar, Abra, 30 Agosto, 1909. Ipinatayo ang unang Regional House sa Tayum, 1911, pinamahalaan ang mga parokya sa buong Abra, 1920; Lubang Island, Mindoro, 1922; Zambales, 1926; Cagayan, 1933; Colegio Seminario de la Immaculada Concepcion sa Vigan, 1925; San Carlos College sa Cebu, 1935. Itinatag ang Christ the King Seminary sa New Manila, 1934; Divine Word Seminary sa Tagaytay, 1963. Fr. Raphael Rulloda, unang Pilipinong Paring SVD, 1936. Ang misyon ay naging rehiyon hanggang lumawak sa tatlong probinsya: Philippine Northern, Philippine Central at Philippine Southern, 1962. Ang SVD ay bahagi sa patuloy na pagpapalaganap sa salita ng Diyos."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q696656",
+                "label": "Divine Word Missionaries",
+                "wiki": "https://en.wikipedia.org/wiki/Society_of_the_Divine_Word"
+            }
+        ],
+        "slug": "society-of-the-divine-word",
+        "photo": null
+    }
+}

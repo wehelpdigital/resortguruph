@@ -1,0 +1,588 @@
+{
+    "Q63037931": {
+        "qid": "Q63037931",
+        "name": "Batanes High School",
+        "titles": [
+            {
+                "text": "Batanes High School",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "batanes",
+        "province_name": "Batanes",
+        "region": "Cagayan Valley",
+        "town": "Basco",
+        "district": null,
+        "place": "Batanes National Science High School",
+        "street": "BNHS Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 20.450192,
+        "lng": 121.967963,
+        "x": 519.79,
+        "y": 76.78,
+        "date": "2014",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinatag sa Basco, Batanes upang magkaroon ng sekondaryang paaralan sa lalawigan, 1917. Nagtapos ang mga unang mag-aaral, 1928. Pansamantalang isinara noong Ikalawang Digmaang Pandaigdig, 1942 - 1945; muling binuksan matapos ang digmaan, 1946. Naging Batanes High School, 18 Hunyo 1964. Ginawang Batanes National Science High School, 22 Agosto 2000."
+            }
+        ],
+        "images": [
+            "(NHCP Historical Marker) Batanes High School.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q4868572",
+                "label": "Batanes National Science High School",
+                "wiki": "https://en.wikipedia.org/wiki/Batanes_National_Science_High_School"
+            }
+        ],
+        "slug": "batanes-high-school",
+        "photo": {
+            "src": "/storage/rg-media/markers/q63037931.jpg",
+            "file": "(NHCP Historical Marker) Batanes High School.jpg",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:(NHCP_Historical_Marker)_Batanes_High_School.jpg",
+            "kind": "marker"
+        }
+    },
+    "Q63038114": {
+        "qid": "Q63038114",
+        "name": "Casa Real",
+        "titles": [
+            {
+                "text": "Casa Real",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "batanes",
+        "province_name": "Batanes",
+        "region": "Cagayan Valley",
+        "town": "Basco",
+        "district": null,
+        "place": "Batanes Provincial Capitol",
+        "street": "Batanes Provincial Capitol Building, National Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 20.44982,
+        "lng": 121.969788,
+        "x": 519.98,
+        "y": 76.82,
+        "date": "2014",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Ipinagawa sa kahoy ng mga Espanyol noong ika-18 siglo. Ipinagawa sa bato ni Gob. Jose Serra, 1872. Dito namatay si Julian Fortea, ang huling Gobernador Espanyol ng Batanes, noong salakayin ng mga Katipunero ang Casa Real, 18 Setyembre 1898. Nagsilbing kabisera ng mga pinuno ng Batanes noong panahon ng mga Espanyol hanggang kasalukuyan."
+            }
+        ],
+        "images": [
+            "(NHCP Historical Marker) Casa Real.jpg"
+        ],
+        "vicinity": [
+            "Batanes Provincial Capitol main entrance.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q126277778",
+                "label": "Batanes Provincial Capitol"
+            }
+        ],
+        "slug": "casa-real",
+        "photo": {
+            "src": "/storage/rg-media/markers/q63038114.jpg",
+            "file": "(NHCP Historical Marker) Casa Real.jpg",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:(NHCP_Historical_Marker)_Casa_Real.jpg",
+            "kind": "marker"
+        }
+    },
+    "Q53823438": {
+        "qid": "Q53823438",
+        "name": "Church of Basco",
+        "titles": [
+            {
+                "text": "Simbahan ng Basco",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "batanes",
+        "province_name": "Batanes",
+        "region": "Cagayan Valley",
+        "town": "Basco",
+        "district": null,
+        "place": "Basco Cathedral",
+        "street": "National Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 20.45075,
+        "lng": 121.96933,
+        "x": 519.93,
+        "y": 76.72,
+        "date": "2008-03-27",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Unang itinayo nina P. Baltazar Calderon, O.P. at P. Bartolome Artiguez, O.P. sa patronahe ni Santo Domingo de Guzman, 1783. Ginawa sa bato ni P. Francisco de Paula Esteban O.P., 1795. Pinaikli ang nabe at itinayo ang fachada ni P. Nicolas Castaño, 1812. Nasunog, 1860; muling itinayo ni P. Antonio Vicente, O.P., 1863; pinalitan ng yerong bubong ni P. Mariano Gomez, O.P., 1891; nailigtas noong Digmaang Filipino - Amerikano, 1899 - 1901, at Pangalawang Digmaang Pandaigdig, 1941 - 1945; isinaayos ni Obispo Peregrin de la Fuente, O.P., D.D., noong mga taong 1950. Nasira ng lindol ang kampanaryo, 2000. Muling isinaayos ni Obispo Jose Salazar, O.P., D.D. at P. Henry Romero, S.O.L.T., 2002. Kilala rin bilang Katedral ng Inmaculada Concepcion na Patrona ng lalawigan ng Batanes."
+            }
+        ],
+        "images": [
+            "Simbahan ng Basco historical marker.jpg"
+        ],
+        "vicinity": [
+            "Basco Cathedral 10.JPG"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q18210081",
+                "label": "Basco Cathedral",
+                "wiki": "https://en.wikipedia.org/wiki/Basco_Cathedral"
+            }
+        ],
+        "slug": "church-of-basco",
+        "photo": {
+            "src": "/storage/rg-media/markers/q53823438.jpg",
+            "file": "Simbahan ng Basco historical marker.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Simbahan_ng_Basco_historical_marker.jpg",
+            "kind": "marker"
+        }
+    },
+    "Q37977096": {
+        "qid": "Q37977096",
+        "name": "Jose Rizal",
+        "titles": [
+            {
+                "text": "Jose Rizal",
+                "lang": "tl",
+                "subtitle": "(1861-1896)"
+            }
+        ],
+        "province": "batanes",
+        "province_name": "Batanes",
+        "region": "Cagayan Valley",
+        "town": "Basco",
+        "district": null,
+        "place": null,
+        "street": "National Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 20.44932,
+        "lng": 121.96878,
+        "x": 519.87,
+        "y": 76.88,
+        "date": "2014",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Pambansang Bayani ng Pilipinas. Doktor, agrimensor, dalubwika, manunulat, makata, eskultor at pintor. Isinilang sa Calamba, Laguna, 19 Hunyo 1861. May-akda ng Noli me Tangere (1887) at El Filibusterismo (1891), mga nobelang higit pang nagpaalab sa mga Filipino na maghimagsik laban sa Espanya. Dinakip at ipinatapon sa Dapitan, Hilagang Mindanao, 6 Hulyo, 1892. Nagboluntaryo bilang manggagamot ng puwersang Espanyol sa Cuba, 1896, ngunit muling dinakip habang patungong Espanya sa bintang na rebelyon. Binaril sa Bagumbayan (ngayo’y Liwasang Rizal), Maynila, 30 Disyembre 1896. Patuloy na inspirasyon para sa kalayan at pagkabansang Filipino."
+            }
+        ],
+        "images": [
+            "(NHCP Historical Marker) Jose Rizal.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q1500",
+                "label": "José Rizal",
+                "wiki": "https://en.wikipedia.org/wiki/Jos%C3%A9_Rizal"
+            }
+        ],
+        "slug": "jose-rizal",
+        "photo": {
+            "src": "/storage/rg-media/markers/q37977096.jpg",
+            "file": "(NHCP Historical Marker) Jose Rizal.jpg",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:(NHCP_Historical_Marker)_Jose_Rizal.jpg",
+            "kind": "marker"
+        }
+    },
+    "Q63038250": {
+        "qid": "Q63038250",
+        "name": "Kenan Aman Dangat",
+        "titles": [
+            {
+                "text": "Kenan Aman Dangat",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "batanes",
+        "province_name": "Batanes",
+        "region": "Cagayan Valley",
+        "town": "Basco",
+        "district": null,
+        "place": null,
+        "street": "Batanes Provincial Capitol Building Compound, National Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 20.449814,
+        "lng": 121.96957,
+        "x": 519.96,
+        "y": 76.82,
+        "date": "2014",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Isinilang sa Malakdang, Sabtang. Kasalukuyang Mangpus (Datu) nang itinatag ang pamahalaang Espanyol sa Batanes, 26 Hunyo 1783. Ipinagtanggol ang katutubong karapatan; nagprotesta sa sapiliting pagkuha ng mga ahente ng Espanyol ng ani at torso sa bayan at dahil dito ipiniit ang kanyang mga tauhan. Pinamunuan ang mahigit na sandaang kalalakihan sa Sabtang na pumatay ng pitong ahente. Inaresto at binitay, Setyembre 1791."
+            }
+        ],
+        "images": [
+            "(NHCP Historical Marker) Kenan Aman Dangat.jpg"
+        ],
+        "vicinity": [
+            "Statue of Kenan Aman Dangat.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q69321719",
+                "label": "Aman Dangat",
+                "wiki": "https://en.wikipedia.org/wiki/Aman_Dangat"
+            }
+        ],
+        "slug": "kenan-aman-dangat",
+        "photo": {
+            "src": "/storage/rg-media/markers/q63038250.jpg",
+            "file": "(NHCP Historical Marker) Kenan Aman Dangat.jpg",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:(NHCP_Historical_Marker)_Kenan_Aman_Dangat.jpg",
+            "kind": "marker"
+        }
+    },
+    "Q63038443": {
+        "qid": "Q63038443",
+        "name": "Church of Itbayat",
+        "titles": [
+            {
+                "text": "Simbahan ng Itbayat",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "batanes",
+        "province_name": "Batanes",
+        "region": "Cagayan Valley",
+        "town": "Itbayat",
+        "district": null,
+        "place": "Itbayat Church",
+        "street": null,
+        "country": "Philippines",
+        "address": null,
+        "lat": 20.786879,
+        "lng": 121.841277,
+        "x": 506.8,
+        "y": 39.88,
+        "date": "2008",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinayo ang unang simbahan at kumbento na gawa sa kahoy ni P. Vicente Araujo, 1853 - 1858 sa patronahe ni Santa Maria de Mayan. Itinatag ang pundasyon ng bagong simbahan ni P. Manuel Blasco, O.P., 1872. Ipinagpatuloy ni P. Cresencio Polo, O.P.; natapos at binasbasan ni P. Manuel Blasco, O.P., 1888. Pinalamutian noong mga taong 1980 ni P. Domingo Deniz, O.P."
+            }
+        ],
+        "images": [
+            "Simbahan ng Itbayat historical marker (cropped).jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q63038405",
+                "label": "Itbayat Church",
+                "wiki": "https://en.wikipedia.org/wiki/Itbayat_Church"
+            }
+        ],
+        "slug": "church-of-itbayat",
+        "photo": {
+            "src": "/storage/rg-media/markers/q63038443.jpg",
+            "file": "Simbahan ng Itbayat historical marker (cropped).jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Simbahan_ng_Itbayat_historical_marker_(cropped).jpg",
+            "kind": "marker"
+        }
+    },
+    "Q37978616": {
+        "qid": "Q37978616",
+        "name": "Andres Bonifacio",
+        "titles": [
+            {
+                "text": "Andres Bonifacio",
+                "lang": "tl",
+                "subtitle": "(30 Nobyembre 1863 - 10 Mayo 1897)"
+            }
+        ],
+        "province": "batanes",
+        "province_name": "Batanes",
+        "region": "Cagayan Valley",
+        "town": "Ivana",
+        "district": null,
+        "place": null,
+        "street": "National Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 20.37428,
+        "lng": 121.91592,
+        "x": 514.45,
+        "y": 85.09,
+        "date": "2014",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Bayani at rebolusyonaryo. Isinilang sa Tondo, Maynila, 30 Nobyembre 1863. Sumapi sa Masoneriya at La Liga Filipina, 1892. Nagtatag ng Kataastaasan Kagalanggalang na Katipunan ng mga Anak ng Bayan o Katipunan, isang lihim na kilusan na ang pangunahing adhikain ay mapagkaisa ang lahat ng mga Pilipino at itaguyod ang isang bayang malaya sa pamamagitan ng paghihimagsik, 7 Hulyo 1892. Pinamunuan ang pagsisimula ng malawakang paghihimagsik laban sa mga Espanyol, Agosto 1896. Sumalakay sa San Juan del Monte upang kubkubin ang Polvorin, 30 Agosto 1896. Pinatay sa Maragondon, Cavite, 10 Mayo 1897. Kinikilala bilang Supremo ng Katipunan at Ama ng Himagsikan."
+            }
+        ],
+        "images": [
+            "(NHCP Historical Marker) Andres Bonifacio.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q313604",
+                "label": "Andrés Bonifacio",
+                "wiki": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Bonifacio"
+            }
+        ],
+        "slug": "andres-bonifacio",
+        "photo": {
+            "src": "/storage/rg-media/markers/q37978616.jpg",
+            "file": "(NHCP Historical Marker) Andres Bonifacio.jpg",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:(NHCP_Historical_Marker)_Andres_Bonifacio.jpg",
+            "kind": "marker"
+        }
+    },
+    "Q52167811": {
+        "qid": "Q52167811",
+        "name": "Church of Ivana",
+        "titles": [
+            {
+                "text": "Simbahan ng Ivana",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "batanes",
+        "province_name": "Batanes",
+        "region": "Cagayan Valley",
+        "town": "Ivana",
+        "district": null,
+        "place": "Ivana Church",
+        "street": "National Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 20.366312,
+        "lng": 121.915172,
+        "x": 514.38,
+        "y": 85.96,
+        "date": "2008",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinayo bilang kapilya, 1787. Ipinagawa ang simbahang bato ni P. Francisco de Paula Esteban, O.P., 1795; ang kampanaryo ni P. Jose Fausto de Cuevas, O.P., 1814 - 1817. Pinaliit ang simbahan matapos lumisan ang mga mamamayan ng Sabtang, 1844. Ipinaayos ang harapan ng simbahan ni P. Fabian Martin, O.P., 1866 - 1869. Itinaas ng mga Katipunero ang bandila ng Katipunan sa kampanaryo ng simbahan, 18 Setyembre 1898. Nasira ng lindol, 2000. Isinaayos ni P. Gumersindo Hernandez, O.P., 2001."
+            }
+        ],
+        "images": [
+            "Simbahan ng Ivana NHI historical marker.jpg"
+        ],
+        "vicinity": [
+            "Ivana Church main entrance and historical marker.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q20894718",
+                "label": "Ivana Church",
+                "wiki": "https://en.wikipedia.org/wiki/Ivana_Church"
+            }
+        ],
+        "slug": "church-of-ivana",
+        "photo": {
+            "src": "/storage/rg-media/markers/q52167811.jpg",
+            "file": "Simbahan ng Ivana NHI historical marker.jpg",
+            "author": "Photo: Andre Ryan Maceda; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Simbahan_ng_Ivana_NHI_historical_marker.jpg",
+            "kind": "marker"
+        }
+    },
+    "Q53754382": {
+        "qid": "Q53754382",
+        "name": "Church of Mahatao",
+        "titles": [
+            {
+                "text": "Simbahan ng Mahatao",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "batanes",
+        "province_name": "Batanes",
+        "region": "Cagayan Valley",
+        "town": "Mahatao",
+        "district": null,
+        "place": null,
+        "street": "National Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 20.415647,
+        "lng": 121.947157,
+        "x": 517.66,
+        "y": 80.56,
+        "date": "2008",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinayo sa ilalim ng patronahe ni San Carlos Borromeo, 1787. Nasira ng bagyo, 1872. Muling itinayo ni P. Cresencio Polo, O.P., 1873. Itinaas ng mga Katipunero ang bandila ng Katipunan sa kampanaryo, 19 Setyembre 1898. Pinalitan ng bubong na yero, ika-20 siglo. Tinanggal ang koro, noong mga taong 1990. Ipinahayag ng Pambansang Museo bilang Yamang Pangkalinangan, 31 Hulyo 2001."
+            }
+        ],
+        "images": [
+            "Simbahan ng Mahatao historical marker (cropped).jpg"
+        ],
+        "vicinity": [
+            "Mahatao Church 08.JPG"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q18354298",
+                "label": "Mahatao Church",
+                "wiki": "https://en.wikipedia.org/wiki/Mahatao_Church"
+            }
+        ],
+        "slug": "church-of-mahatao",
+        "photo": {
+            "src": "/storage/rg-media/markers/q53754382.jpg",
+            "file": "Simbahan ng Mahatao historical marker (cropped).jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Simbahan_ng_Mahatao_historical_marker_(cropped).jpg",
+            "kind": "marker"
+        }
+    },
+    "Q63037791": {
+        "qid": "Q63037791",
+        "name": "Batanes Bisumi Fighters",
+        "titles": [
+            {
+                "text": "Batanes Bisumi Fighters",
+                "lang": "tl",
+                "subtitle": "(1944)"
+            }
+        ],
+        "province": "batanes",
+        "province_name": "Batanes",
+        "region": "Cagayan Valley",
+        "town": "Sabtang",
+        "district": null,
+        "place": null,
+        "street": "National Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 20.334324,
+        "lng": 121.872829,
+        "x": 510.03,
+        "y": 89.46,
+        "date": "2014",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinatag bilang sangay ng Hunters-ROTC sa lalawigan ng Batanes upang labanan ang mga Hapon, Enero 1944. Pinangalanang Bisumi Fighters na kumakatawan sa anim na bayan sa Batanes: Basco, Ivana, Sabtang, Uyugan, Mahatao at Itbayat. Napasakamay ng mga gerilya ang garison ng mga Hapon sa labanan sa bayan ng Sabtang, 25 Abril 1945. Nilusob at nabawi ang Sabtang ng mas malaking puwersa ng Hapon, 17 Mayo 1945. Nahuli at pinaslang ang karamihan simula 12 Hunyo 1945."
+            }
+        ],
+        "images": [
+            "Batanes Bisumi Fighters historical marker 01.jpg"
+        ],
+        "vicinity": [],
+        "commemorates": [],
+        "slug": "batanes-bisumi-fighters",
+        "photo": {
+            "src": "/storage/rg-media/markers/q63037791.jpg",
+            "file": "Batanes Bisumi Fighters historical marker 01.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Batanes_Bisumi_Fighters_historical_marker_01.jpg",
+            "kind": "marker"
+        }
+    },
+    "Q52170111": {
+        "qid": "Q52170111",
+        "name": "Church of Sabtang",
+        "titles": [
+            {
+                "text": "Simbahan ng Sabtang",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "batanes",
+        "province_name": "Batanes",
+        "region": "Cagayan Valley",
+        "town": "Sabtang",
+        "district": null,
+        "place": "Sabtang Church",
+        "street": "National Road",
+        "country": "Philippines",
+        "address": null,
+        "lat": 20.334464,
+        "lng": 121.872407,
+        "x": 509.99,
+        "y": 89.44,
+        "date": "2008",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinayo bilang kapilya ng mga Dominikano, 1785. Napabayaan nang sapilitang pinalipat ang mga mamamayan sa Ivana matapos ang pag-aaklas ni Aman Dangat, 1791. Ginawa sa apog at bato sa ilalim ni P. Antonio Vicente, O.P., 1844. Ipinaayos ni P. Gumersindo Hernandez, O.P. ang kampanaryo matapos masira ng bagyo, 1956. Isinaayos ang loob ng simbahan ni P. Rafael Carpintero, O.P., 1983 - 1984."
+            }
+        ],
+        "images": [
+            "Sabtang Church 04.JPG"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q18354505",
+                "label": "Sabtang Church",
+                "wiki": "https://en.wikipedia.org/wiki/Sabtang_Church"
+            }
+        ],
+        "slug": "church-of-sabtang",
+        "photo": {
+            "src": "/storage/rg-media/markers/q52170111.jpg",
+            "file": "Sabtang Church 04.JPG",
+            "author": "KisekiLacroix",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Sabtang_Church_04.JPG",
+            "kind": "marker"
+        }
+    }
+}

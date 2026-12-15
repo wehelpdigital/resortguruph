@@ -1,0 +1,91 @@
+{
+    "Q55861802": {
+        "qid": "Q55861802",
+        "name": "Old Church of Sablayan",
+        "titles": [
+            {
+                "text": "Lumang Simbahan ng Sablayan",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "occidental-mindoro",
+        "province_name": "Occidental Mindoro",
+        "region": "MIMAROPA",
+        "town": "Sablayan",
+        "district": null,
+        "place": "Old Sablayan Church",
+        "street": "San Sebastian Street cor. Gomez Street, Brgy. Poblacion",
+        "country": "Philippines",
+        "address": null,
+        "lat": 12.830783,
+        "lng": 120.767581,
+        "x": 396.67,
+        "y": 893.13,
+        "date": "2018-07-12",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Itinatag bilang parokya ng mga Rekoleto, 1843. Itinayo ang simbahan at kumbento na yari sa bato sa panahon ni Padre Jacinto Perez de San Agustin, 1861 - 1866. Napinsala ng tsunami, 1877. Ipinanumbalik sa ilalim ng panunungkulan ni Padre Simeon Mendaza V. de Ibernalo, 1877 - 1879. Kinumpuni matapos mapinsala ng Ikalawang Digmaang Pandaigdig, 1954. Muling isinaayos ng Pambansang Komisyong Pangkasaysayan ng Pilipinas, 2017 - 2018."
+            }
+        ],
+        "images": [
+            "Lumang Simbahan ng Sablayan NHCP marker.jpg"
+        ],
+        "vicinity": [
+            "Lumang Simbahan ng Sablayan (1).jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q112664646",
+                "label": "Old Sablayan Church"
+            }
+        ],
+        "slug": "old-church-of-sablayan",
+        "photo": null
+    },
+    "Q42919921": {
+        "qid": "Q42919921",
+        "name": "Landing at Mindoro",
+        "titles": [
+            {
+                "text": "Pagdaong sa Mindoro",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "occidental-mindoro",
+        "province_name": "Occidental Mindoro",
+        "region": "MIMAROPA",
+        "town": "San Jose",
+        "district": null,
+        "place": null,
+        "street": "Bubog Road, Brgy. San Roque",
+        "country": "Philippines",
+        "address": null,
+        "lat": 12.35939,
+        "lng": 121.043,
+        "x": 424.92,
+        "y": 942.67,
+        "date": "2010",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sa dalampasigan ng San Jose dumaong ang dating Visayan Attack Force na nahati bilang Mindoro Attack Group sa ilalim ni Admiral Arthur D. Struble, Close Covering Group ni Rear Admiral Russell S. Berkey; at Motor Torpedo Boat Group ni Lt. Com. N. Burt Davis, 15 Disyembre 1944. Kasama dito ang 11,878 combat troops; 9,578 Army Air Force; at 5,901 service troops sa pamumuno ni General William C. Dunckel na nagsagawa ng mga paliparan ng pwersang panghimpapawid para sa gagawing pagdaong sa Lingayen, Pangasinan at pagpapalaya sa Luzon. Kaugnay nito ang pagkilala sa mga grupo ng Filipino gerilya nina Major Ramon Ruffy, Major Sofronio Untalan at Captain Lawrence Cooper upang maging kaagapay sa pakikipaglaban sa mga pwersang Hapones sa Mindoro."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q711223",
+                "label": "Battle of Mindoro",
+                "wiki": "https://en.wikipedia.org/wiki/Battle_of_Mindoro"
+            }
+        ],
+        "slug": "landing-at-mindoro",
+        "photo": null
+    }
+}

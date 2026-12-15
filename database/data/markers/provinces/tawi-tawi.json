@@ -1,0 +1,286 @@
+{
+    "Q142065560": {
+        "qid": "Q142065560",
+        "name": "Freedom Monument in Tawi-Tawi",
+        "titles": [
+            {
+                "text": "Bantayog ng Kalayaan sa Tawi-Tawi",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "tawi-tawi",
+        "province_name": "Tawi-Tawi",
+        "region": "BARMM",
+        "town": "Bongao",
+        "district": null,
+        "place": "Bantayog ng Kalayaan",
+        "street": "Datu Halun Street, Poblacion",
+        "country": "Philippines",
+        "address": null,
+        "lat": 5.030072,
+        "lng": 119.770994,
+        "x": 294.46,
+        "y": 1703.67,
+        "date": "2026-11-03",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Ipinatayo ng Pambansang Suriang Pangkasaysayan ng Pilipinas ayon sa likha ni Pambansang Alagad ng Sining Biswal, Abdulmari Asia Imao, kaugnay ng pagdiriwang ng Sentenaryo ng Kalayaan ng Pilipinas batay sa kanilang pinagsamang disenyo ni Samuel K. Tan, 1998. Kinikilala ang ambag ng mga Sama sa pagsulong ng kalayaan kapantay ng lahat ng Pilipinong Muslim sa ibaʼt ibang yugto sa kabuuan ng kasaysayan ng Pilipinas. Sinasalamin ng tatlong tauhan sa bantayog ang sumusunod; ang Mangingisdang Sama na tangan ang sangkil na gamit sa kabuhayang pandagat at bilang sandata; ang Gerilyang Sama sa panahon ng Ikalawang Digmaang Pandaigdig; at Mamamana na kumakatawan sa patuloy na paghahanda sa mga hamon at banta ng kasalukuyang panahon."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q142065661",
+                "label": "Bantayog ng Kalayaan"
+            }
+        ],
+        "slug": "freedom-monument-in-tawi-tawi",
+        "photo": null
+    },
+    "Q108434545": {
+        "qid": "Q108434545",
+        "name": "Cagayan (Mapun) quincentennial",
+        "titles": [
+            {
+                "text": "Cagayan (Mapun)",
+                "lang": "tl",
+                "subtitle": "Ruta ng Ekspedisyong Magallanes-Elcano sa Pilipinas"
+            }
+        ],
+        "province": "tawi-tawi",
+        "province_name": "Tawi-Tawi",
+        "region": "BARMM",
+        "town": "Mapun",
+        "district": null,
+        "place": null,
+        "street": "Isla Keana, Brgy. Erok-Erok",
+        "country": "Philippines",
+        "address": null,
+        "lat": 6.98938,
+        "lng": 118.43646,
+        "x": 157.59,
+        "y": 1501.6,
+        "date": "2021-09-07",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Pansamantalang nagpahinga ang ekspedisyon sa Cagayan (ngayo’y Mapun, Tawi-Tawi), habang tinatawid nila ang Dagat Sulu upang hanapin ang Maluku, noo’y kilalang pinagmumulan ng mga pampalasa (bahagi ngayon ng Indonesya), Mayo 1521. Inilarawan ang mga taga-rito bilang mga Muslim at bilang matatapang na mandirigma. Pinayuhan silang tumungo sa Palawan upang doon makipagkalakalan ng mga pangangailangan.\n\nAng panandang pangkasaysayang ito ay pinasinayaan bilang ambag sa paggunita sa ika-500 anibersaryo ng unang pag-ikot sa daigdig."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q1225170",
+                "label": "Magellan-Elcano expedition",
+                "wiki": "https://en.wikipedia.org/wiki/Magellan_expedition"
+            },
+            {
+                "qid": "Q1025713",
+                "label": "Mapun Island",
+                "wiki": "https://en.wikipedia.org/wiki/Mapun_Island"
+            }
+        ],
+        "slug": "cagayan-mapun-quincentennial",
+        "photo": null
+    },
+    "Q123356448": {
+        "qid": "Q123356448",
+        "name": "Burial Site of Sheik Karimol Makhdum in Sibutu, Tawi-Tawi",
+        "titles": [
+            {
+                "text": "Burial Site of Sheik Karimol Makhdum in Sibutu, Tawi-Tawi",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "tawi-tawi",
+        "province_name": "Tawi-Tawi",
+        "region": "BARMM",
+        "town": "Sibutu",
+        "district": null,
+        "place": null,
+        "street": "Sibutu-Ligayan Road, Brgy. Sheik Makdum",
+        "country": "Philippines",
+        "address": null,
+        "lat": 4.72889,
+        "lng": 119.49925,
+        "x": 266.59,
+        "y": 1734.68,
+        "date": "2023-11-06",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Declared as a National Historical Shrine by virtue of Board Resolution No. 6 on 23 September 1993 of the National Historical Institute, now the National Historical Commission of the Philippines."
+            }
+        ],
+        "images": [
+            "Burial Site of Sheik Karimol Makhdum historical marker - NHCP.jpg"
+        ],
+        "vicinity": [
+            "Unveiling of the Sheik Karimol Makhdum burial site historical marker.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q6739396",
+                "label": "Karimul Makhdum",
+                "wiki": "https://en.wikipedia.org/wiki/Sheikh_Karimul_Makhdum"
+            }
+        ],
+        "slug": "burial-site-of-sheik-karimol-makhdum-in-sibutu-tawi-tawi",
+        "photo": null
+    },
+    "Q125889445": {
+        "qid": "Q125889445",
+        "name": "Sheik Karimul Makhdum Mosque in Tubig-Indangan, Simunul, Tawi-Tawi",
+        "titles": [
+            {
+                "text": "Sheik Karimul Makhdum Mosque in Tubig-Indangan, Simunul, Tawi-Tawi",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "tawi-tawi",
+        "province_name": "Tawi-Tawi",
+        "region": "BARMM",
+        "town": "Simunul",
+        "district": null,
+        "place": "Sheik Karimol Makhdum Mosque",
+        "street": "Brgy. Tubig Indangan",
+        "country": "Philippines",
+        "address": null,
+        "lat": 4.89806,
+        "lng": 119.84923,
+        "x": 302.49,
+        "y": 1717.26,
+        "date": "2023-11-07",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "Declared as a National Historical Landmark by virtue of Board Resolution No. 4 on 13 August 1998 of the National Historical Institute, now the National Historical Commission of the Philippines and Republic Act 10573 of 24 May 2013."
+            }
+        ],
+        "images": [
+            "Sheik Karimul Makhdum Mosque in Tubig-Indangan, Simunul, Tawi-Tawi historical marker - NHCP.jpg"
+        ],
+        "vicinity": [
+            "Sheik Karimol Makhdum Mosque northern entrance with historical markers.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q7492873",
+                "label": "Sheik Karimol Makhdum Mosque",
+                "wiki": "https://en.wikipedia.org/wiki/Sheikh_Karimul_Makhdum_Mosque"
+            }
+        ],
+        "slug": "sheik-karimul-makhdum-mosque-in-tubig-indangan-simunul-tawi-tawi",
+        "photo": null
+    },
+    "Q28942552": {
+        "qid": "Q28942552",
+        "name": "Sheik Makhdum Mosque",
+        "titles": [
+            {
+                "text": "Sheik Makhdum Mosque",
+                "lang": "tl",
+                "subtitle": null
+            }
+        ],
+        "province": "tawi-tawi",
+        "province_name": "Tawi-Tawi",
+        "region": "BARMM",
+        "town": "Simunul",
+        "district": null,
+        "place": "Sheik Karimol Makhdum Mosque",
+        "street": "Brgy. Tubig Indangan",
+        "country": "Philippines",
+        "address": null,
+        "lat": 4.89805,
+        "lng": 119.84925,
+        "x": 302.49,
+        "y": 1717.27,
+        "date": "1980-11-07",
+        "inscriptions": [
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Sinasabi ng mga mananalaysay na ang Islam ay pinalakas sa Pilipinas ni Sheik Makhdum, isang misyonerong Arabe, unang lumunsad sa Tubig-Indangan, Simunul sa pulo ng Tawi-Tawi noong 1380. Dito niya ipinatayo ang kauna-unahang simbahang Muslim sa kapuluan ng Pilipinas na hangang sa kasalukuyan ay nakatayo bilang bahagi ng muling ipinagawang “Tahanan ni Allah.” Pinaniniwalaang ang orihinal na simbahan ay nagtagal ng humigit-kumulan sa 500 taon. Ang orihinal na haligi ay yari sa ipil at pinangangalagaan hanggang sa kasalukuyan."
+            }
+        ],
+        "images": [
+            "Sheik Makhdum Mosque historical marker.jpg"
+        ],
+        "vicinity": [
+            "Sheik Karimol Makhdum Mosque northern entrance with historical markers.jpg"
+        ],
+        "commemorates": [
+            {
+                "qid": "Q6739396",
+                "label": "Karimul Makhdum",
+                "wiki": "https://en.wikipedia.org/wiki/Sheikh_Karimul_Makhdum"
+            },
+            {
+                "qid": "Q7492873",
+                "label": "Sheik Karimol Makhdum Mosque",
+                "wiki": "https://en.wikipedia.org/wiki/Sheikh_Karimul_Makhdum_Mosque"
+            }
+        ],
+        "slug": "sheik-makhdum-mosque",
+        "photo": null
+    },
+    "Q44640888": {
+        "qid": "Q44640888",
+        "name": "Turtle Islands",
+        "titles": [
+            {
+                "text": "Turtle Islands",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "tawi-tawi",
+        "province_name": "Tawi-Tawi",
+        "region": "BARMM",
+        "town": "Turtle Islands",
+        "district": null,
+        "place": null,
+        "street": "Turtle Islands Municipal Hall",
+        "country": "Philippines",
+        "address": null,
+        "lat": 6.07321,
+        "lng": 118.31256,
+        "x": 144.88,
+        "y": 1596.18,
+        "date": "1969",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "These islets were leased by the Sultan of Sulu on 22 January 1878 to the British North Borneo Company. Became part of the Philippines by virtue of the Treaty of Paris, 10 December 1898, between Spain and the United States. Lessee continued administering them under the 1932 United States - Great Britain treaty to be relinquished to owner upon a year’s notice. Transferred to the Republic of the Philippines, 16 October 1947."
+            },
+            {
+                "lang": "tl",
+                "language": "Filipino",
+                "text": "Ang mga pulong ito ay pinaupahan ng Sultan ng Sulu sa British North Borneo Company noong 22 Enero 1878. Naging bahagi ng Pilipinas noong 10 Disyembre 1898 ayon sa Kasunduan ng Paris na nilagdaan ng Espanya at Estados Unidos. Patuloy na pinamahalaan ng British North Borneo Company ayon sa kasunduang nilagdaan noong 1932 ng Estados Unidos at Gran Bretanya. Pinagkayarian ding ibabalik sa may-ari pagkatapos mapagpatalastasan ang nangungupahan sa loob ng isang taon. Inilipat sa Republika ng Pilipinas noong 16 Oktubre 1947."
+            }
+        ],
+        "images": [],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q155396",
+                "label": "Turtle Islands",
+                "wiki": "https://en.wikipedia.org/wiki/Turtle_Islands,_Tawi-Tawi"
+            }
+        ],
+        "slug": "turtle-islands",
+        "photo": null
+    }
+}

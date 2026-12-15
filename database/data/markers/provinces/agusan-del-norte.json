@@ -1,0 +1,60 @@
+{
+    "Q28923408": {
+        "qid": "Q28923408",
+        "name": "The Raising of the Philippine Flag in Mindanao",
+        "titles": [
+            {
+                "text": "The Raising of the Philippine Flag in Mindanao",
+                "lang": "en",
+                "subtitle": null
+            }
+        ],
+        "province": "agusan-del-norte",
+        "province_name": "Agusan del Norte",
+        "region": "Caraga",
+        "town": "Butuan",
+        "district": null,
+        "place": "Guingona Park",
+        "street": "Jose S. Aquino Avenue cor. Ester Luna Street",
+        "country": "Philippines",
+        "address": null,
+        "lat": 8.94768,
+        "lng": 125.54342,
+        "x": 886.5,
+        "y": 1298.78,
+        "date": "1999-01-19",
+        "inscriptions": [
+            {
+                "lang": "en",
+                "language": "English",
+                "text": "In this place on January 17, 1899, Governor Wenceslao Gonzales of the Tercio Distrito of Surigao, Fr. Francisco Nebot, S.J. and the principal residents of Butuan formally lowered the Vatican flag and officially raised the Philippine flag accompanied by the playing of the Himno Nacional de Filipinas by the local bands of Butuan, Tubay and Cabadbaran. The event marked the formal establishment of the authority of the Philippine Revolutionary Government in Mindanao."
+            }
+        ],
+        "images": [
+            "1999-NHI-The Raising of the PH Flag in Mindanao.png"
+        ],
+        "vicinity": [],
+        "commemorates": [
+            {
+                "qid": "Q134627",
+                "label": "flag of the Philippines",
+                "wiki": "https://en.wikipedia.org/wiki/Flag_of_the_Philippines"
+            },
+            {
+                "qid": "Q53553879",
+                "label": "Revolutionary Government of the Philippines",
+                "wiki": "https://en.wikipedia.org/wiki/Revolutionary_Government_of_the_Philippines"
+            }
+        ],
+        "slug": "the-raising-of-the-philippine-flag-in-mindanao",
+        "photo": {
+            "src": "/storage/rg-media/markers/q28923408.jpg",
+            "file": "1999-NHI-The Raising of the PH Flag in Mindanao.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:1999-NHI-The_Raising_of_the_PH_Flag_in_Mindanao.png",
+            "kind": "marker"
+        }
+    }
+}
