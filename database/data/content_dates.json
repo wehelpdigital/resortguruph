@@ -6,63 +6,63 @@
     },
     "heroes/andres-bonifacio.json": {
         "published": 1797371776,
-        "modified": 1797371776,
-        "hash": "457d9974c506190e"
+        "modified": 1797376826,
+        "hash": "a7ce126c4999130b"
     },
     "heroes/antonio-luna.json": {
         "published": 1797371776,
-        "modified": 1797371776,
-        "hash": "243de50feac69bf0"
+        "modified": 1797376826,
+        "hash": "3f6d0b86f3fbbfda"
     },
     "heroes/apolinario-mabini.json": {
         "published": 1797371776,
-        "modified": 1797371776,
-        "hash": "960fe38b5fdbd77d"
+        "modified": 1797376826,
+        "hash": "5bd308cbd9c87653"
     },
     "heroes/emilio-aguinaldo.json": {
         "published": 1797371776,
-        "modified": 1797371776,
-        "hash": "3d525eeac490407a"
+        "modified": 1797376826,
+        "hash": "84c644ac22f01b06"
     },
     "heroes/emilio-jacinto.json": {
         "published": 1797371776,
-        "modified": 1797371776,
-        "hash": "1ef83dadea0d3aa0"
+        "modified": 1797376826,
+        "hash": "d02e1d137e69c3c8"
     },
     "heroes/gabriela-silang.json": {
         "published": 1797371776,
-        "modified": 1797371776,
-        "hash": "5c1de84328695d50"
+        "modified": 1797376826,
+        "hash": "f6776edf67b5a846"
     },
     "heroes/graciano-lopez-jaena.json": {
         "published": 1797371776,
-        "modified": 1797371776,
-        "hash": "486f5901c349351f"
+        "modified": 1797376826,
+        "hash": "83048431722f17b2"
     },
     "heroes/gregorio-del-pilar.json": {
         "published": 1797371776,
-        "modified": 1797371776,
-        "hash": "17380d61a883bd0b"
+        "modified": 1797376826,
+        "hash": "606e66fa42ee0aca"
     },
     "heroes/jose-rizal.json": {
         "published": 1797371776,
-        "modified": 1797371776,
-        "hash": "9e193d93e4560d82"
+        "modified": 1797376827,
+        "hash": "e68ecea9e08f6d8f"
     },
     "heroes/lapulapu.json": {
         "published": 1797371776,
-        "modified": 1797371776,
-        "hash": "edbd06931c115ffe"
+        "modified": 1797376827,
+        "hash": "8d4edb410b3268b9"
     },
     "heroes/marcelo-h-del-pilar.json": {
         "published": 1797371777,
-        "modified": 1797371777,
-        "hash": "35998b65b626d3de"
+        "modified": 1797376827,
+        "hash": "8dd9731457563725"
     },
     "heroes/melchora-aquino.json": {
         "published": 1797371777,
-        "modified": 1797371777,
-        "hash": "3fa67260e4c6e2b9"
+        "modified": 1797376827,
+        "hash": "b5ad833da513a0b2"
     },
     "history/_hub.json": {
         "published": 1797297836,
@@ -2399,6 +2399,11 @@
         "modified": 1797360864,
         "hash": "d0af740dda99b7c2"
     },
+    "markers/written/Q106947918.json": {
+        "published": 1797376827,
+        "modified": 1797376827,
+        "hash": "8af5f4c82f4bd07c"
+    },
     "markers/written/Q106981075.json": {
         "published": 1797360864,
         "modified": 1797360864,
@@ -2894,6 +2899,11 @@
         "modified": 1797369260,
         "hash": "79db2d6b48a65d08"
     },
+    "markers/written/Q124935900.json": {
+        "published": 1797376827,
+        "modified": 1797376827,
+        "hash": "65608196a01aafac"
+    },
     "markers/written/Q124967202.json": {
         "published": 1797371777,
         "modified": 1797371777,
@@ -2999,6 +3009,11 @@
         "modified": 1797349547,
         "hash": "f0db98ff09620d88"
     },
+    "markers/written/Q127079741.json": {
+        "published": 1797376827,
+        "modified": 1797376827,
+        "hash": "e51ef0f3bbb2138c"
+    },
     "markers/written/Q127387928.json": {
         "published": 1797360865,
         "modified": 1797360865,
@@ -3058,6 +3073,11 @@
         "published": 1797355304,
         "modified": 1797355304,
         "hash": "e8055fe9b93f623f"
+    },
+    "markers/written/Q130244203.json": {
+        "published": 1797376827,
+        "modified": 1797376827,
+        "hash": "d1cbfb9557ba026b"
     },
     "markers/written/Q130280612.json": {
         "published": 1797353604,
@@ -3133,6 +3153,16 @@
         "published": 1797366476,
         "modified": 1797366476,
         "hash": "a9ed9ae765886bec"
+    },
+    "markers/written/Q131469321.json": {
+        "published": 1797376827,
+        "modified": 1797376827,
+        "hash": "32cbcc6e33b13d85"
+    },
+    "markers/written/Q131469368.json": {
+        "published": 1797376827,
+        "modified": 1797376827,
+        "hash": "18b915c3cec29d2e"
     },
     "markers/written/Q131469662.json": {
         "published": 1797367922,
@@ -3349,6 +3379,11 @@
         "modified": 1797360865,
         "hash": "df0a8b17bfe4715a"
     },
+    "markers/written/Q137452625.json": {
+        "published": 1797376827,
+        "modified": 1797376827,
+        "hash": "5c4b0fc78ae9417f"
+    },
     "markers/written/Q137459344.json": {
         "published": 1797364807,
         "modified": 1797364807,
@@ -3468,6 +3503,11 @@
         "published": 1797371778,
         "modified": 1797371778,
         "hash": "e4103f2ced572c54"
+    },
+    "markers/written/Q142294494.json": {
+        "published": 1797376827,
+        "modified": 1797376827,
+        "hash": "6da5c78330c60167"
     },
     "markers/written/Q142328460.json": {
         "published": 1797358237,
@@ -4609,6 +4649,11 @@
         "modified": 1797364808,
         "hash": "6a9f4f47e416ac27"
     },
+    "markers/written/Q35090763.json": {
+        "published": 1797376828,
+        "modified": 1797376828,
+        "hash": "29acfaa3510d8649"
+    },
     "markers/written/Q35093587.json": {
         "published": 1797364808,
         "modified": 1797364808,
@@ -4638,6 +4683,11 @@
         "published": 1797359652,
         "modified": 1797359652,
         "hash": "1d7006560851aa39"
+    },
+    "markers/written/Q36151172.json": {
+        "published": 1797376828,
+        "modified": 1797376828,
+        "hash": "815e6a82e169795e"
     },
     "markers/written/Q36164177.json": {
         "published": 1797362140,
@@ -4938,6 +4988,11 @@
         "published": 1797358238,
         "modified": 1797358238,
         "hash": "fd54fb8d3dccbd48"
+    },
+    "markers/written/Q41105872.json": {
+        "published": 1797376828,
+        "modified": 1797376828,
+        "hash": "a632f53e8a6b380b"
     },
     "markers/written/Q41141358.json": {
         "published": 1797359653,
@@ -5594,6 +5649,11 @@
         "modified": 1797366477,
         "hash": "6aa55aa88056addf"
     },
+    "markers/written/Q48649068.json": {
+        "published": 1797376828,
+        "modified": 1797376828,
+        "hash": "2f4766aec1e489b3"
+    },
     "markers/written/Q48764447.json": {
         "published": 1797360866,
         "modified": 1797360866,
@@ -5758,6 +5818,11 @@
         "published": 1797375243,
         "modified": 1797375243,
         "hash": "1e1283a328896134"
+    },
+    "markers/written/Q52153517.json": {
+        "published": 1797376828,
+        "modified": 1797376828,
+        "hash": "b88fe0cfabfd1589"
     },
     "markers/written/Q52161722.json": {
         "published": 1797364809,
@@ -6419,6 +6484,16 @@
         "modified": 1797364809,
         "hash": "146b446aa7a0fab2"
     },
+    "markers/written/Q54806821.json": {
+        "published": 1797376828,
+        "modified": 1797376828,
+        "hash": "75cc18652442b724"
+    },
+    "markers/written/Q54810308.json": {
+        "published": 1797376828,
+        "modified": 1797376828,
+        "hash": "87196131e9c52203"
+    },
     "markers/written/Q54810346.json": {
         "published": 1797350711,
         "modified": 1797350711,
@@ -6449,6 +6524,16 @@
         "modified": 1797364810,
         "hash": "e63d93a6b44fb267"
     },
+    "markers/written/Q54810760.json": {
+        "published": 1797376828,
+        "modified": 1797376828,
+        "hash": "ca223c54c7454f88"
+    },
+    "markers/written/Q54810935.json": {
+        "published": 1797376828,
+        "modified": 1797376828,
+        "hash": "6998b2858a1575fa"
+    },
     "markers/written/Q54811181.json": {
         "published": 1797364810,
         "modified": 1797364810,
@@ -6468,6 +6553,11 @@
         "published": 1797364810,
         "modified": 1797364810,
         "hash": "bd26a1ae4a3a1d8b"
+    },
+    "markers/written/Q54818645.json": {
+        "published": 1797376828,
+        "modified": 1797376828,
+        "hash": "5142579536931d03"
     },
     "markers/written/Q54841701.json": {
         "published": 1797364810,
@@ -6529,6 +6619,11 @@
         "modified": 1797349549,
         "hash": "22ff733449c439a8"
     },
+    "markers/written/Q54942036.json": {
+        "published": 1797376828,
+        "modified": 1797376828,
+        "hash": "b59d07ae6cdbd18f"
+    },
     "markers/written/Q54943262.json": {
         "published": 1797362141,
         "modified": 1797362141,
@@ -6539,10 +6634,20 @@
         "modified": 1797375243,
         "hash": "e62565f64cecbd7a"
     },
+    "markers/written/Q54943626.json": {
+        "published": 1797376828,
+        "modified": 1797376828,
+        "hash": "3ead9389531c6842"
+    },
     "markers/written/Q54943720.json": {
         "published": 1797373292,
         "modified": 1797373292,
         "hash": "00b2fb3279048a03"
+    },
+    "markers/written/Q54943881.json": {
+        "published": 1797376828,
+        "modified": 1797376828,
+        "hash": "d171f5352eb0d55e"
     },
     "markers/written/Q54944140.json": {
         "published": 1797364810,
@@ -6603,6 +6708,11 @@
         "published": 1797349549,
         "modified": 1797349549,
         "hash": "7a4b70c857c876e9"
+    },
+    "markers/written/Q55097220.json": {
+        "published": 1797376828,
+        "modified": 1797376828,
+        "hash": "2a5f3a938b58bb1c"
     },
     "markers/written/Q55097315.json": {
         "published": 1797362141,
@@ -6683,6 +6793,11 @@
         "published": 1797364810,
         "modified": 1797364810,
         "hash": "60d4d04c084d00ec"
+    },
+    "markers/written/Q55230875.json": {
+        "published": 1797376829,
+        "modified": 1797376829,
+        "hash": "cc2a7a641924c818"
     },
     "markers/written/Q55231219.json": {
         "published": 1797373292,
@@ -7229,6 +7344,11 @@
         "modified": 1797362142,
         "hash": "ba1fe854d0f6b5a8"
     },
+    "markers/written/Q56488406.json": {
+        "published": 1797376829,
+        "modified": 1797376829,
+        "hash": "c3572dc9eaab1dea"
+    },
     "markers/written/Q56490835.json": {
         "published": 1797367924,
         "modified": 1797367924,
@@ -7304,6 +7424,11 @@
         "modified": 1797356822,
         "hash": "b9c95dd1d9f16364"
     },
+    "markers/written/Q56663504.json": {
+        "published": 1797376829,
+        "modified": 1797376829,
+        "hash": "74ea8ebf5bd17982"
+    },
     "markers/written/Q56664979.json": {
         "published": 1797353606,
         "modified": 1797353606,
@@ -7323,6 +7448,11 @@
         "published": 1797366478,
         "modified": 1797366478,
         "hash": "defd1c45dad0fc17"
+    },
+    "markers/written/Q56668942.json": {
+        "published": 1797376829,
+        "modified": 1797376829,
+        "hash": "84d17e716c6b7df5"
     },
     "markers/written/Q56668977.json": {
         "published": 1797350712,
@@ -7468,6 +7598,11 @@
         "published": 1797369262,
         "modified": 1797369262,
         "hash": "a4fdfe6264be335d"
+    },
+    "markers/written/Q56814501.json": {
+        "published": 1797376829,
+        "modified": 1797376829,
+        "hash": "59ea93ee8a458d4b"
     },
     "markers/written/Q56814722.json": {
         "published": 1797367924,
@@ -7819,6 +7954,11 @@
         "modified": 1797360867,
         "hash": "803db241da3eb6c9"
     },
+    "markers/written/Q57948996.json": {
+        "published": 1797376829,
+        "modified": 1797376829,
+        "hash": "08113009e9830315"
+    },
     "markers/written/Q57950192.json": {
         "published": 1797373293,
         "modified": 1797373293,
@@ -7894,6 +8034,11 @@
         "modified": 1797367924,
         "hash": "5fa49097aff4d0cf"
     },
+    "markers/written/Q58065253.json": {
+        "published": 1797376829,
+        "modified": 1797376829,
+        "hash": "d295c003f5baad16"
+    },
     "markers/written/Q58065399.json": {
         "published": 1797366478,
         "modified": 1797366478,
@@ -7919,10 +8064,20 @@
         "modified": 1797367924,
         "hash": "7cd45cd0c93ccc74"
     },
+    "markers/written/Q58068622.json": {
+        "published": 1797376829,
+        "modified": 1797376829,
+        "hash": "10f06c2c478caafc"
+    },
     "markers/written/Q58070702.json": {
         "published": 1797364810,
         "modified": 1797364810,
         "hash": "2643e662aeb89e6b"
+    },
+    "markers/written/Q58072250.json": {
+        "published": 1797376829,
+        "modified": 1797376829,
+        "hash": "e33f262d31801dda"
     },
     "markers/written/Q58081779.json": {
         "published": 1797367924,
@@ -7933,6 +8088,11 @@
         "published": 1797367924,
         "modified": 1797367924,
         "hash": "d1a937e11fc7d6bf"
+    },
+    "markers/written/Q58083502.json": {
+        "published": 1797376829,
+        "modified": 1797376829,
+        "hash": "eb95cfee26f6284c"
     },
     "markers/written/Q58085971.json": {
         "published": 1797366478,
@@ -8043,6 +8203,11 @@
         "published": 1797375244,
         "modified": 1797375244,
         "hash": "1938d3460a019875"
+    },
+    "markers/written/Q61724913.json": {
+        "published": 1797376829,
+        "modified": 1797376829,
+        "hash": "e4a95ea370c911ec"
     },
     "markers/written/Q61758807.json": {
         "published": 1797362142,
@@ -8384,6 +8549,11 @@
         "modified": 1797373293,
         "hash": "c793cac4fdf8d679"
     },
+    "markers/written/Q63084837.json": {
+        "published": 1797376829,
+        "modified": 1797376829,
+        "hash": "d17de93fc37b533b"
+    },
     "markers/written/Q63107779.json": {
         "published": 1797349550,
         "modified": 1797349550,
@@ -8428,6 +8598,11 @@
         "published": 1797356823,
         "modified": 1797356823,
         "hash": "ebbb0f537de4121c"
+    },
+    "markers/written/Q63226228.json": {
+        "published": 1797376829,
+        "modified": 1797376829,
+        "hash": "64057b9100cf1d99"
     },
     "markers/written/Q63226469.json": {
         "published": 1797373294,
@@ -8499,6 +8674,11 @@
         "modified": 1797367925,
         "hash": "6a7efba1a2f4403f"
     },
+    "markers/written/Q63365552.json": {
+        "published": 1797376829,
+        "modified": 1797376829,
+        "hash": "421daa270ad490ce"
+    },
     "markers/written/Q63366346.json": {
         "published": 1797364811,
         "modified": 1797364811,
@@ -8518,6 +8698,11 @@
         "published": 1797362142,
         "modified": 1797362142,
         "hash": "c0842f30506f41fd"
+    },
+    "markers/written/Q63407918.json": {
+        "published": 1797376829,
+        "modified": 1797376829,
+        "hash": "009f9b24c25f89bd"
     },
     "markers/written/Q63432721.json": {
         "published": 1797359655,

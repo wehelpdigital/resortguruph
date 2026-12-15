@@ -7757,17 +7757,15 @@
     },
     "Q55230875": {
         "rank": 1293,
-        "status": "out",
+        "status": "written",
         "name": "Site of the Military Government Place",
-        "province": "bulacan",
-        "batch": "batch-70.json"
+        "province": "bulacan"
     },
     "Q55097220": {
         "rank": 1294,
-        "status": "out",
+        "status": "written",
         "name": "Battle of Sta. Cruz, Laguna",
-        "province": "laguna",
-        "batch": "batch-70.json"
+        "province": "laguna"
     },
     "Q141247499": {
         "rank": 1295,
@@ -7777,24 +7775,22 @@
     },
     "Q36151172": {
         "rank": 1296,
-        "status": "out",
+        "status": "written",
         "name": "Church Among the Palms",
-        "province": "laguna",
-        "batch": "batch-70.json"
+        "province": "laguna"
     },
     "Q56488406": {
         "rank": 1297,
-        "status": "out",
+        "status": "written",
         "name": "Francisco Benitez",
-        "province": "laguna",
-        "batch": "batch-70.json"
+        "province": "laguna"
     },
     "Q41329465": {
         "rank": 1298,
-        "status": "out",
+        "status": "skipped",
         "name": "The Government Building of Laguna",
         "province": "laguna",
-        "batch": "batch-70.json"
+        "reason": "No official, university or news source on the building's history could be read: the NHCP registry entry (memory.nhcp.gov.ph/historical-sites/ang-gusaling-pamahalaan-ng-laguna/) only confirms the marker's place and date (July 28, 2015), the Inquirer story on the capitol's rehabilitation refuses to load (403), the Filipinas Heritage Library photo record is empty to this client, and the 1907 construction, the Parsons design and the 1949 repair are otherwise found only on Wikipedia."
     },
     "Q54943331": {
         "rank": 1299,
@@ -7932,10 +7928,9 @@
     },
     "Q106947918": {
         "rank": 1321,
-        "status": "out",
+        "status": "written",
         "name": "Generoso Reyes Gamboa Ancestral House",
-        "province": "negros-occidental",
-        "batch": "batch-72.json"
+        "province": "negros-occidental"
     },
     "Q56810247": {
         "rank": 1322,
@@ -8158,108 +8153,94 @@
     },
     "Q54810760": {
         "rank": 1358,
-        "status": "out",
+        "status": "written",
         "name": "Church of Narvacan",
-        "province": "ilocos-sur",
-        "batch": "batch-70.json"
+        "province": "ilocos-sur"
     },
     "Q54810308": {
         "rank": 1359,
-        "status": "out",
+        "status": "written",
         "name": "Cry of Candon",
-        "province": "ilocos-sur",
-        "batch": "batch-70.json"
+        "province": "ilocos-sur"
     },
     "Q54810935": {
         "rank": 1360,
-        "status": "out",
+        "status": "written",
         "name": "Diego–Gabriela Silang Pass",
-        "province": "ilocos-sur",
-        "batch": "batch-70.json"
+        "province": "ilocos-sur"
     },
     "Q54818645": {
         "rank": 1361,
-        "status": "out",
+        "status": "written",
         "name": "Gregoria M. Rivera Memorial Library",
-        "province": "ilocos-sur",
-        "batch": "batch-70.json"
+        "province": "ilocos-sur"
     },
     "Q54806821": {
         "rank": 1362,
-        "status": "out",
+        "status": "written",
         "name": "Isabelo Abaya",
-        "province": "ilocos-sur",
-        "batch": "batch-70.json"
+        "province": "ilocos-sur"
     },
     "Q131469368": {
         "rank": 1363,
-        "status": "out",
+        "status": "written",
         "name": "Santa Cruz Philippine Nationhood Trail",
-        "province": "ilocos-sur",
-        "batch": "batch-70.json"
+        "province": "ilocos-sur"
     },
     "Q131469321": {
         "rank": 1364,
-        "status": "out",
+        "status": "written",
         "name": "Sevilla Philippine Nationhood Trail",
-        "province": "ilocos-sur",
-        "batch": "batch-70.json"
+        "province": "ilocos-sur"
     },
     "Q35090763": {
         "rank": 1365,
-        "status": "out",
+        "status": "written",
         "name": "Abolition of Tobacco Monopoly",
-        "province": "ilocos-norte",
-        "batch": "batch-70.json"
+        "province": "ilocos-norte"
     },
     "Q58072250": {
         "rank": 1366,
-        "status": "out",
+        "status": "written",
         "name": "Capitol of the Province of Ilocos Norte",
-        "province": "ilocos-norte",
-        "batch": "batch-70.json"
+        "province": "ilocos-norte"
     },
     "Q41105872": {
         "rank": 1367,
-        "status": "out",
+        "status": "written",
         "name": "Claro Caluya",
-        "province": "ilocos-norte",
-        "batch": "batch-70.json"
+        "province": "ilocos-norte"
     },
     "Q125581581": {
         "rank": 1368,
-        "status": "out",
+        "status": "skipped",
         "name": "Departmental Government of Central Luzon",
         "province": "rizal",
-        "batch": "batch-70.json"
+        "reason": "The Departmental Government of Central Luzon could not be confirmed from two sources besides the marker: no Wikipedia article loads (404), the only pages naming it are copies of the 2024 marker text, a blog and a slide deck, and the books that may cover it (University of Michigan Philippine collection) refuse this client. Wikipedia's Battle of Mount Puray and the Manila Times confirm only Licerio Geronimo's camp at Puray in 1897."
     },
     "Q54943626": {
         "rank": 1369,
-        "status": "out",
+        "status": "written",
         "name": "Enriqueta de Peralta",
-        "province": "ilocos-norte",
-        "batch": "batch-70.json"
+        "province": "ilocos-norte"
     },
     "Q130244203": {
         "rank": 1370,
-        "status": "out",
+        "status": "written",
         "name": "Harris Memorial College",
-        "province": "rizal",
-        "batch": "batch-70.json"
+        "province": "rizal"
     },
     "Q54942036": {
         "rank": 1371,
-        "status": "out",
+        "status": "written",
         "name": "Home of the Puruganan Family",
-        "province": "ilocos-norte",
-        "batch": "batch-70.json"
+        "province": "ilocos-norte"
     },
     "Q54943881": {
         "rank": 1372,
-        "status": "out",
+        "status": "written",
         "name": "Municipal Hall of San Nicolas",
-        "province": "ilocos-norte",
-        "batch": "batch-70.json"
+        "province": "ilocos-norte"
     },
     "Q41231668": {
         "rank": 1373,
@@ -8378,136 +8359,118 @@
     },
     "Q58065253": {
         "rank": 1392,
-        "status": "out",
+        "status": "written",
         "name": "Baguio Country Club",
-        "province": "benguet",
-        "batch": "batch-72.json"
+        "province": "benguet"
     },
     "Q124935900": {
         "rank": 1393,
-        "status": "out",
+        "status": "written",
         "name": "Bell House and Bell Amphitheater",
-        "province": "benguet",
-        "batch": "batch-72.json"
+        "province": "benguet"
     },
     "Q48649068": {
         "rank": 1394,
-        "status": "out",
+        "status": "written",
         "name": "Easter College",
-        "province": "benguet",
-        "batch": "batch-72.json"
+        "province": "benguet"
     },
     "Q142294494": {
         "rank": 1395,
-        "status": "out",
+        "status": "written",
         "name": "Supreme Court of the Philippines Building in Baguio",
-        "province": "benguet",
-        "batch": "batch-72.json"
+        "province": "benguet"
     },
     "Q58083502": {
         "rank": 1396,
-        "status": "out",
+        "status": "written",
         "name": "The Lighthouse of Poro Point",
-        "province": "la-union",
-        "batch": "batch-72.json"
+        "province": "la-union"
     },
     "Q58068622": {
         "rank": 1397,
-        "status": "out",
+        "status": "written",
         "name": "United States Embassy Residence Baguio",
-        "province": "benguet",
-        "batch": "batch-72.json"
+        "province": "benguet"
     },
     "Q52153517": {
         "rank": 1398,
-        "status": "out",
+        "status": "written",
         "name": "Church of Hilongos",
-        "province": "leyte",
-        "batch": "batch-72.json"
+        "province": "leyte"
     },
     "Q57948996": {
         "rank": 1399,
-        "status": "out",
+        "status": "written",
         "name": "Don Vicente Orestes Romualdez y Lopez",
-        "province": "leyte",
-        "batch": "batch-72.json"
+        "province": "leyte"
     },
     "Q56668942": {
         "rank": 1400,
-        "status": "out",
+        "status": "written",
         "name": "Don Vicente Orestes Romualdez y Lopez",
-        "province": "leyte",
-        "batch": "batch-72.json"
+        "province": "leyte"
     },
     "Q56663504": {
         "rank": 1401,
-        "status": "out",
+        "status": "written",
         "name": "The Convent of Palo",
-        "province": "leyte",
-        "batch": "batch-72.json"
+        "province": "leyte"
     },
     "Q56814501": {
         "rank": 1402,
-        "status": "out",
+        "status": "written",
         "name": "Walter William Marquardt",
-        "province": "leyte",
-        "batch": "batch-72.json"
+        "province": "leyte"
     },
     "Q61724913": {
         "rank": 1403,
-        "status": "out",
+        "status": "written",
         "name": "Candido Iban",
-        "province": "aklan",
-        "batch": "batch-72.json"
+        "province": "aklan"
     },
     "Q127079741": {
         "rank": 1404,
-        "status": "out",
+        "status": "written",
         "name": "Capitol of Tarlac",
-        "province": "tarlac",
-        "batch": "batch-72.json"
+        "province": "tarlac"
     },
     "Q63213005": {
         "rank": 1405,
-        "status": "out",
+        "status": "skipped",
         "name": "Captain Gil M. Mijares",
         "province": "aklan",
-        "batch": "batch-72.json"
+        "reason": "Gil M. Mijares could not be confirmed from two sources outside blogs: the only accounts found are a 2006 report on the Blogger-hosted Aklan Forum journal and a Kalibo news blog about the marker installation, plus a Wikipedia list copied from the marker itself. No government, news, archive or book source on him could be read."
     },
     "Q63407918": {
         "rank": 1406,
-        "status": "out",
+        "status": "written",
         "name": "Church of Malinao",
-        "province": "aklan",
-        "batch": "batch-72.json"
+        "province": "aklan"
     },
     "Q63226228": {
         "rank": 1407,
-        "status": "out",
+        "status": "written",
         "name": "Colonel Pastor C. Martelino",
-        "province": "aklan",
-        "batch": "batch-72.json"
+        "province": "aklan"
     },
     "Q137452625": {
         "rank": 1408,
-        "status": "out",
+        "status": "written",
         "name": "Concepcion Presidencia Building",
-        "province": "tarlac",
-        "batch": "batch-72.json"
+        "province": "tarlac"
     },
     "Q63365552": {
         "rank": 1409,
-        "status": "out",
+        "status": "written",
         "name": "Francisco del Castillo",
-        "province": "aklan",
-        "batch": "batch-72.json"
+        "province": "aklan"
     },
     "Q63084837": {
         "rank": 1410,
-        "status": "out",
+        "status": "written",
         "name": "Sanduguan",
-        "province": "aklan",
-        "batch": "batch-72.json"
+        "province": "aklan"
     },
     "Q48316511": {
         "rank": 1411,
@@ -8791,200 +8754,233 @@
     },
     "Q53996688": {
         "rank": 1451,
-        "status": "pending",
+        "status": "out",
         "name": "Oppus Ancestral House",
-        "province": "southern-leyte"
+        "province": "southern-leyte",
+        "batch": "batch-75.json"
     },
     "Q142065560": {
         "rank": 1452,
-        "status": "pending",
+        "status": "out",
         "name": "Freedom Monument in Tawi-Tawi",
-        "province": "tawi-tawi"
+        "province": "tawi-tawi",
+        "batch": "batch-75.json"
     },
     "Q28937549": {
         "rank": 1453,
-        "status": "pending",
+        "status": "out",
         "name": "Notre Dame Archdiocesan Seminary",
-        "province": "maguindanao"
+        "province": "maguindanao",
+        "batch": "batch-75.json"
     },
     "Q129788486": {
         "rank": 1454,
-        "status": "pending",
+        "status": "out",
         "name": "Battle of Marawi 1891",
-        "province": "lanao-del-sur"
+        "province": "lanao-del-sur",
+        "batch": "batch-75.json"
     },
     "Q111995052": {
         "rank": 1455,
-        "status": "pending",
+        "status": "out",
         "name": "Capitol of Capiz",
-        "province": "capiz"
+        "province": "capiz",
+        "batch": "batch-75.json"
     },
     "Q129787829": {
         "rank": 1456,
-        "status": "pending",
+        "status": "out",
         "name": "Defense of Marawi",
-        "province": "lanao-del-sur"
+        "province": "lanao-del-sur",
+        "batch": "batch-75.json"
     },
     "Q130020414": {
         "rank": 1457,
-        "status": "pending",
+        "status": "out",
         "name": "Fort Marawi",
-        "province": "lanao-del-sur"
+        "province": "lanao-del-sur",
+        "batch": "batch-75.json"
     },
     "Q53620838": {
         "rank": 1458,
-        "status": "pending",
+        "status": "out",
         "name": "Fernando M. Maramag",
-        "province": "isabela"
+        "province": "isabela",
+        "batch": "batch-75.json"
     },
     "Q53618835": {
         "rank": 1459,
-        "status": "pending",
+        "status": "out",
         "name": "Fort Cabagan",
-        "province": "isabela"
+        "province": "isabela",
+        "batch": "batch-75.json"
     },
     "Q28919992": {
         "rank": 1460,
-        "status": "pending",
+        "status": "out",
         "name": "Ohta Kyozaburo",
-        "province": "davao-del-sur"
+        "province": "davao-del-sur",
+        "batch": "batch-75.json"
     },
     "Q28937532": {
         "rank": 1461,
-        "status": "pending",
+        "status": "out",
         "name": "Port Sta. Ana",
-        "province": "davao-del-sur"
+        "province": "davao-del-sur",
+        "batch": "batch-75.json"
     },
     "Q75939364": {
         "rank": 1462,
-        "status": "pending",
+        "status": "out",
         "name": "The Battle of Mayoyao",
-        "province": "ifugao"
+        "province": "ifugao",
+        "batch": "batch-75.json"
     },
     "Q124813366": {
         "rank": 1463,
-        "status": "pending",
+        "status": "out",
         "name": "Capitol of Surigao",
-        "province": "surigao-del-norte"
+        "province": "surigao-del-norte",
+        "batch": "batch-75.json"
     },
     "Q137858630": {
         "rank": 1464,
-        "status": "pending",
+        "status": "out",
         "name": "Church of Del Carmen",
-        "province": "surigao-del-norte"
+        "province": "surigao-del-norte",
+        "batch": "batch-75.json"
     },
     "Q55002863": {
         "rank": 1465,
-        "status": "pending",
+        "status": "out",
         "name": "Manuel T. Albero y Azores",
-        "province": "romblon"
+        "province": "romblon",
+        "batch": "batch-75.json"
     },
     "Q112945258": {
         "rank": 1466,
-        "status": "pending",
+        "status": "out",
         "name": "Ruins of Fort Marorong",
-        "province": "davao-occidental"
+        "province": "davao-occidental",
+        "batch": "batch-75.json"
     },
     "Q46540162": {
         "rank": 1467,
-        "status": "pending",
+        "status": "out",
         "name": "Batalay Shrine",
-        "province": "catanduanes"
+        "province": "catanduanes",
+        "batch": "batch-75.json"
     },
     "Q28937921": {
         "rank": 1468,
-        "status": "pending",
+        "status": "out",
         "name": "Burial Site of the Seventeen Filipino Martyrs of Koronadal",
-        "province": "south-cotabato"
+        "province": "south-cotabato",
+        "batch": "batch-75.json"
     },
     "Q133444522": {
         "rank": 1469,
-        "status": "pending",
+        "status": "out",
         "name": "Capitol of Bukidnon",
-        "province": "bukidnon"
+        "province": "bukidnon",
+        "batch": "batch-75.json"
     },
     "Q29018520": {
         "rank": 1470,
-        "status": "pending",
+        "status": "out",
         "name": "Church of Basey",
-        "province": "samar"
+        "province": "samar",
+        "batch": "batch-75.json"
     },
     "Q112238454": {
         "rank": 1471,
-        "status": "pending",
+        "status": "out",
         "name": "Church of Bato",
-        "province": "catanduanes"
+        "province": "catanduanes",
+        "batch": "batch-76.json"
     },
     "Q50413542": {
         "rank": 1472,
-        "status": "pending",
+        "status": "out",
         "name": "Church of Siquijor",
-        "province": "siquijor"
+        "province": "siquijor",
+        "batch": "batch-76.json"
     },
     "Q55861802": {
         "rank": 1473,
-        "status": "pending",
+        "status": "out",
         "name": "Old Church of Sablayan",
-        "province": "occidental-mindoro"
+        "province": "occidental-mindoro",
+        "batch": "batch-76.json"
     },
     "Q28933475": {
         "rank": 1474,
-        "status": "pending",
+        "status": "out",
         "name": "Macapagal–Macaraeg Ancestral House",
-        "province": "lanao-del-norte"
+        "province": "lanao-del-norte",
+        "batch": "batch-76.json"
     },
     "Q46575606": {
         "rank": 1475,
-        "status": "pending",
+        "status": "out",
         "name": "Roca Encantada",
-        "province": "guimaras"
+        "province": "guimaras",
+        "batch": "batch-76.json"
     },
     "Q61927699": {
         "rank": 1476,
-        "status": "pending",
+        "status": "out",
         "name": "Club Filipino",
-        "province": "metro-manila"
+        "province": "metro-manila",
+        "batch": "batch-76.json"
     },
     "Q62029360": {
         "rank": 1477,
-        "status": "pending",
+        "status": "out",
         "name": "The First Congress of the Republic of the Philippines",
-        "province": "metro-manila"
+        "province": "metro-manila",
+        "batch": "batch-76.json"
     },
     "Q46993548": {
         "rank": 1478,
-        "status": "pending",
+        "status": "out",
         "name": "Diosdado P. Macapagal",
-        "province": "pampanga"
+        "province": "pampanga",
+        "batch": "batch-76.json"
     },
     "Q139669540": {
         "rank": 1479,
-        "status": "pending",
+        "status": "out",
         "name": "Church of Angat",
-        "province": "bulacan"
+        "province": "bulacan",
+        "batch": "batch-76.json"
     },
     "Q24702663": {
         "rank": 1480,
-        "status": "pending",
+        "status": "out",
         "name": "400th Anniversary of the Christianization of the Town of Gumaca",
-        "province": "quezon"
+        "province": "quezon",
+        "batch": "batch-76.json"
     },
     "Q24068225": {
         "rank": 1481,
-        "status": "pending",
+        "status": "out",
         "name": "Basilica of Our Lady of Charity",
-        "province": "la-union"
+        "province": "la-union",
+        "batch": "batch-76.json"
     },
     "Q55739330": {
         "rank": 1482,
-        "status": "pending",
+        "status": "out",
         "name": "The Death March of Filipino and American Prisoners of War from Mariveles and Bagac to Camp O’Donnell, Capas, Tarlac historical markers",
-        "province": "bataan"
+        "province": "bataan",
+        "batch": "batch-76.json"
     },
     "Q58075469": {
         "rank": 1483,
-        "status": "pending",
+        "status": "out",
         "name": "Clemente Udarbe y Ulibas",
-        "province": "ilocos-sur"
+        "province": "ilocos-sur",
+        "batch": "batch-76.json"
     }
 }
