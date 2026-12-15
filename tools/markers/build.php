@@ -217,12 +217,14 @@ foreach ($by['coord'] ?? [] as $qid => $rows) {
         elseif ($s) $prov = $s['key'];
         elseif ($provLabel) $prov = $provLabel;
         // the address names a town of another province, and the marker stands in it
-        // (Wikidata files the Hermosa, Bataan markers under Pampanga)
+        // (Wikidata files the Hermosa, Bataan markers under Pampanga, and the Cape Bojeador
+        // lighthouse in Burgos, Ilocos Norte, under Ilocos Sur, which has a Burgos far away)
         $tk = Str::slug(preg_replace('~^(City of |Municipality of )|( City)$~i', '', (string) $town));
-        if ($prov && $prov !== 'Metro Manila' && isset($townGeo[$tk]) && !isset($townGeo[$tk][Str::slug($prov)])) {
+        $kmTo = fn ($ll) => hypot($ll[0] - $lat, ($ll[1] - $lon) * cos(deg2rad($lat))) * 111.2;
+        $own = $prov ? ($townGeo[$tk][Str::slug($prov)] ?? null) : null;
+        if ($prov && $prov !== 'Metro Manila' && isset($townGeo[$tk]) && (!$own || $kmTo($own) > 30)) {
             foreach ($townGeo[$tk] as $ps => $ll) {
-                $km = hypot($ll[0] - $lat, ($ll[1] - $lon) * cos(deg2rad($lat))) * 111.2;
-                if ($km < 10 && isset($keyBySlug[$ps])) { $prov = $keyBySlug[$ps]; break; }
+                if ($ps !== Str::slug($prov) && $kmTo($ll) < 10 && isset($keyBySlug[$ps])) { $prov = $keyBySlug[$ps]; break; }
             }
         }
         foreach ($shapes as $sh) if ($sh['key'] === $prov && $sh['region']) { $region = $sh['region']; break; }

@@ -161,12 +161,12 @@
         "ilocos-norte": {
             "name": "Ilocos Norte",
             "region": "Ilocos Region",
-            "count": 28
+            "count": 29
         },
         "ilocos-sur": {
             "name": "Ilocos Sur",
             "region": "Ilocos Region",
-            "count": 34
+            "count": 33
         },
         "iloilo": {
             "name": "Iloilo",
@@ -7216,6 +7216,21 @@
             "photo": "/storage/rg-media/markers/q44814882.jpg"
         },
         {
+            "qid": "Q37784067",
+            "slug": "the-lighthouse-of-cape-bojeador",
+            "province": "ilocos-norte",
+            "name": "The Lighthouse of Cape Bojeador",
+            "title": "Ang Parola ng Cape Bojeador",
+            "town": "Burgos",
+            "x": 379.24,
+            "y": 287.64,
+            "lat": 18.51211,
+            "lng": 120.59758,
+            "date": "2007-09-19",
+            "lang": "tl",
+            "photo": "/storage/rg-media/markers/q37784067.jpg"
+        },
+        {
             "qid": "Q54943626",
             "slug": "enriqueta-de-peralta",
             "province": "ilocos-norte",
@@ -7484,21 +7499,6 @@
             "date": "2010-01-29",
             "lang": "tl",
             "photo": null
-        },
-        {
-            "qid": "Q37784067",
-            "slug": "the-lighthouse-of-cape-bojeador",
-            "province": "ilocos-sur",
-            "name": "The Lighthouse of Cape Bojeador",
-            "title": "Ang Parola ng Cape Bojeador",
-            "town": "Burgos",
-            "x": 379.24,
-            "y": 287.64,
-            "lat": 18.51211,
-            "lng": 120.59758,
-            "date": "2007-09-19",
-            "lang": "tl",
-            "photo": "/storage/rg-media/markers/q37784067.jpg"
         },
         {
             "qid": "Q131469870",
@@ -22622,6 +22622,7 @@
         }
     ],
     "moved": {
+        "ilocos-sur/the-lighthouse-of-cape-bojeador": "ilocos-norte/the-lighthouse-of-cape-bojeador",
         "pampanga/bataan-and-democracy": "bataan/bataan-and-democracy",
         "pampanga/church-of-hermosa": "bataan/church-of-hermosa"
     }
