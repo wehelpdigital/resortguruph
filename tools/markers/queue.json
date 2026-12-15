@@ -8474,513 +8474,444 @@
     },
     "Q48316511": {
         "rank": 1411,
-        "status": "out",
+        "status": "written",
         "name": "Battle of Legazpi",
-        "province": "albay",
-        "batch": "batch-73.json"
+        "province": "albay"
     },
     "Q50086781": {
         "rank": 1412,
-        "status": "out",
+        "status": "written",
         "name": "Church of Camalig",
-        "province": "albay",
-        "batch": "batch-73.json"
+        "province": "albay"
     },
     "Q56479124": {
         "rank": 1413,
-        "status": "out",
+        "status": "written",
         "name": "Church of Legaspi",
-        "province": "albay",
-        "batch": "batch-73.json"
+        "province": "albay"
     },
     "Q117744570": {
         "rank": 1414,
-        "status": "out",
+        "status": "written",
         "name": "Tabaco Presidencia Building",
-        "province": "albay",
-        "batch": "batch-73.json"
+        "province": "albay"
     },
     "Q28927601": {
         "rank": 1415,
-        "status": "out",
+        "status": "written",
         "name": "Ruins of the Fort of Tukuran",
-        "province": "zamboanga-del-sur",
-        "batch": "batch-73.json"
+        "province": "zamboanga-del-sur"
     },
     "Q28927631": {
         "rank": 1416,
-        "status": "out",
+        "status": "written",
         "name": "San Ramon Prison and Penal Farm",
-        "province": "zamboanga-del-sur",
-        "batch": "batch-73.json"
+        "province": "zamboanga-del-sur"
     },
     "Q139801053": {
         "rank": 1417,
-        "status": "out",
+        "status": "skipped",
         "name": "Casa Narvas",
         "province": "marinduque",
-        "batch": "batch-73.json"
+        "reason": "Only the NHCP registry (and a list of markers) confirms the house and its 2007 heritage-house declaration. Its history (builder, year, famous guests) is found only on a personal blog; the PNA photo caption and Inquirer reports that might confirm it would not load. Not enough from two real sources to write the page."
     },
     "Q63225357": {
         "rank": 1418,
-        "status": "out",
+        "status": "written",
         "name": "Church of St. John the Baptist",
-        "province": "palawan",
-        "batch": "batch-73.json"
+        "province": "palawan"
     },
     "Q43282748": {
         "rank": 1419,
-        "status": "out",
+        "status": "written",
         "name": "Freedom Park",
-        "province": "marinduque",
-        "batch": "batch-73.json"
+        "province": "marinduque"
     },
     "Q55507213": {
         "rank": 1420,
-        "status": "out",
+        "status": "written",
         "name": "Higinio A. Mendoza",
-        "province": "palawan",
-        "batch": "batch-73.json"
+        "province": "palawan"
     },
     "Q43302082": {
         "rank": 1421,
-        "status": "out",
+        "status": "written",
         "name": "Museum and Library of Boac",
-        "province": "marinduque",
-        "batch": "batch-73.json"
+        "province": "marinduque"
     },
     "Q43282120": {
         "rank": 1422,
-        "status": "out",
+        "status": "written",
         "name": "Noble Home of Captain Piroco",
-        "province": "marinduque",
-        "batch": "batch-73.json"
+        "province": "marinduque"
     },
     "Q43264019": {
         "rank": 1423,
-        "status": "out",
+        "status": "written",
         "name": "Port of Laylay, Boac",
-        "province": "marinduque",
-        "batch": "batch-73.json"
+        "province": "marinduque"
     },
     "Q28944815": {
         "rank": 1424,
-        "status": "out",
+        "status": "written",
         "name": "Church of Balangiga",
-        "province": "eastern-samar",
-        "batch": "batch-73.json"
+        "province": "eastern-samar"
     },
     "Q67028996": {
         "rank": 1425,
-        "status": "out",
+        "status": "written",
         "name": "Church of Dauin",
-        "province": "negros-oriental",
-        "batch": "batch-73.json"
+        "province": "negros-oriental"
     },
     "Q66984778": {
         "rank": 1426,
-        "status": "out",
+        "status": "written",
         "name": "Church of Zamboanguita",
-        "province": "negros-oriental",
-        "batch": "batch-73.json"
+        "province": "negros-oriental"
     },
     "Q28912601": {
         "rank": 1427,
-        "status": "out",
+        "status": "written",
         "name": "Dapitan Park",
-        "province": "zamboanga-del-norte",
-        "batch": "batch-73.json"
+        "province": "zamboanga-del-norte"
     },
     "Q56070586": {
         "rank": 1428,
-        "status": "out",
+        "status": "written",
         "name": "Diego de la Viña",
-        "province": "negros-oriental",
-        "batch": "batch-73.json"
+        "province": "negros-oriental"
     },
     "Q63037791": {
         "rank": 1429,
-        "status": "out",
+        "status": "written",
         "name": "Batanes Bisumi Fighters",
-        "province": "batanes",
-        "batch": "batch-73.json"
+        "province": "batanes"
     },
     "Q63038114": {
         "rank": 1430,
-        "status": "out",
+        "status": "written",
         "name": "Casa Real",
-        "province": "batanes",
-        "batch": "batch-73.json"
+        "province": "batanes"
     },
     "Q105942717": {
         "rank": 1431,
-        "status": "out",
+        "status": "written",
         "name": "Bahay na Bato in Antique",
-        "province": "antique",
-        "batch": "batch-74.json"
+        "province": "antique"
     },
     "Q80912089": {
         "rank": 1432,
-        "status": "out",
+        "status": "written",
         "name": "Battles at Lias",
-        "province": "mountain-province",
-        "batch": "batch-74.json"
+        "province": "mountain-province"
     },
     "Q140357533": {
         "rank": 1433,
-        "status": "out",
+        "status": "written",
         "name": "Casa Tribunal de Patnongon",
-        "province": "antique",
-        "batch": "batch-74.json"
+        "province": "antique"
     },
     "Q53360187": {
         "rank": 1434,
-        "status": "out",
+        "status": "written",
         "name": "Chapel of San Jacinto",
-        "province": "cagayan",
-        "batch": "batch-74.json"
+        "province": "cagayan"
     },
     "Q63283484": {
         "rank": 1435,
-        "status": "out",
+        "status": "written",
         "name": "Church of Anini-y",
-        "province": "antique",
-        "batch": "batch-74.json"
+        "province": "antique"
     },
     "Q52387913": {
         "rank": 1436,
-        "status": "out",
+        "status": "written",
         "name": "Church of Camalaniugan",
-        "province": "cagayan",
-        "batch": "batch-74.json"
+        "province": "cagayan"
     },
     "Q63255756": {
         "rank": 1437,
-        "status": "out",
+        "status": "written",
         "name": "Hantique Igcabuhi",
-        "province": "antique",
-        "batch": "batch-74.json"
+        "province": "antique"
     },
     "Q54803536": {
         "rank": 1438,
-        "status": "out",
+        "status": "written",
         "name": "Lalloc–Tocolana",
-        "province": "cagayan",
-        "batch": "batch-74.json"
+        "province": "cagayan"
     },
     "Q141908696": {
         "rank": 1439,
-        "status": "out",
+        "status": "written",
         "name": "St. Benedict Episcopal Church",
-        "province": "mountain-province",
-        "batch": "batch-74.json"
+        "province": "mountain-province"
     },
     "Q46574680": {
         "rank": 1440,
-        "status": "out",
+        "status": "written",
         "name": "The Old Church and Convent of Patnongon",
-        "province": "antique",
-        "batch": "batch-74.json"
+        "province": "antique"
     },
     "Q57446439": {
         "rank": 1441,
-        "status": "out",
+        "status": "written",
         "name": "Capitol of Sorsogon",
-        "province": "sorsogon",
-        "batch": "batch-74.json"
+        "province": "sorsogon"
     },
     "Q109062219": {
         "rank": 1442,
-        "status": "out",
+        "status": "written",
         "name": "Church of Bacon",
-        "province": "sorsogon",
-        "batch": "batch-74.json"
+        "province": "sorsogon"
     },
     "Q99621199": {
         "rank": 1443,
-        "status": "out",
+        "status": "written",
         "name": "Church of Barcelona",
-        "province": "sorsogon",
-        "batch": "batch-74.json"
+        "province": "sorsogon"
     },
     "Q130413058": {
         "rank": 1444,
-        "status": "out",
+        "status": "written",
         "name": "House of Wenceslao Vinzons",
-        "province": "camarines-norte",
-        "batch": "batch-74.json"
+        "province": "camarines-norte"
     },
     "Q46993504": {
         "rank": 1445,
-        "status": "out",
+        "status": "written",
         "name": "Martyr of Camarines Norte",
-        "province": "camarines-norte",
-        "batch": "batch-74.json"
+        "province": "camarines-norte"
     },
     "Q29018396": {
         "rank": 1446,
-        "status": "out",
+        "status": "written",
         "name": "Old Church of Palapag",
-        "province": "northern-samar",
-        "batch": "batch-74.json"
+        "province": "northern-samar"
     },
     "Q105944738": {
         "rank": 1447,
-        "status": "out",
+        "status": "written",
         "name": "Restoration Marker",
-        "province": "sorsogon",
-        "batch": "batch-74.json"
+        "province": "sorsogon"
     },
     "Q103912599": {
         "rank": 1448,
-        "status": "out",
+        "status": "written",
         "name": "Salvador Escudero Sr.",
-        "province": "sorsogon",
-        "batch": "batch-74.json"
+        "province": "sorsogon"
     },
     "Q46546191": {
         "rank": 1449,
-        "status": "out",
+        "status": "written",
         "name": "The Escuela Pia of Prieto–Diaz",
-        "province": "sorsogon",
-        "batch": "batch-74.json"
+        "province": "sorsogon"
     },
     "Q28919950": {
         "rank": 1450,
-        "status": "out",
+        "status": "written",
         "name": "Casa del Chino Ygua",
-        "province": "misamis-oriental",
-        "batch": "batch-74.json"
+        "province": "misamis-oriental"
     },
     "Q53996688": {
         "rank": 1451,
-        "status": "out",
+        "status": "skipped",
         "name": "Oppus Ancestral House",
         "province": "southern-leyte",
-        "batch": "batch-75.json"
+        "reason": "Only the NHCP registry (philhistoricsites.nhcp.gov.ph, and its older blogspot copy) could be read: it gives the 2005 heritage house declaration (Resolution No. 7, s. 2005) and the 2018 marker but no history of the house. The provincial library page on southernleyte.gov.ph returned 403, and no news, PIA or other independent source on the house was found, so there is no second real source and nothing to confirm who built it or which street it stands on."
     },
     "Q142065560": {
         "rank": 1452,
-        "status": "out",
+        "status": "written",
         "name": "Freedom Monument in Tawi-Tawi",
-        "province": "tawi-tawi",
-        "batch": "batch-75.json"
+        "province": "tawi-tawi"
     },
     "Q28937549": {
         "rank": 1453,
-        "status": "out",
+        "status": "written",
         "name": "Notre Dame Archdiocesan Seminary",
-        "province": "maguindanao",
-        "batch": "batch-75.json"
+        "province": "maguindanao"
     },
     "Q129788486": {
         "rank": 1454,
-        "status": "out",
+        "status": "written",
         "name": "Battle of Marawi 1891",
-        "province": "lanao-del-sur",
-        "batch": "batch-75.json"
+        "province": "lanao-del-sur"
     },
     "Q111995052": {
         "rank": 1455,
-        "status": "out",
+        "status": "written",
         "name": "Capitol of Capiz",
-        "province": "capiz",
-        "batch": "batch-75.json"
+        "province": "capiz"
     },
     "Q129787829": {
         "rank": 1456,
-        "status": "out",
+        "status": "written",
         "name": "Defense of Marawi",
-        "province": "lanao-del-sur",
-        "batch": "batch-75.json"
+        "province": "lanao-del-sur"
     },
     "Q130020414": {
         "rank": 1457,
-        "status": "out",
+        "status": "written",
         "name": "Fort Marawi",
-        "province": "lanao-del-sur",
-        "batch": "batch-75.json"
+        "province": "lanao-del-sur"
     },
     "Q53620838": {
         "rank": 1458,
-        "status": "out",
+        "status": "written",
         "name": "Fernando M. Maramag",
-        "province": "isabela",
-        "batch": "batch-75.json"
+        "province": "isabela"
     },
     "Q53618835": {
         "rank": 1459,
-        "status": "out",
+        "status": "written",
         "name": "Fort Cabagan",
-        "province": "isabela",
-        "batch": "batch-75.json"
+        "province": "isabela"
     },
     "Q28919992": {
         "rank": 1460,
-        "status": "out",
+        "status": "written",
         "name": "Ohta Kyozaburo",
-        "province": "davao-del-sur",
-        "batch": "batch-75.json"
+        "province": "davao-del-sur"
     },
     "Q28937532": {
         "rank": 1461,
-        "status": "out",
+        "status": "written",
         "name": "Port Sta. Ana",
-        "province": "davao-del-sur",
-        "batch": "batch-75.json"
+        "province": "davao-del-sur"
     },
     "Q75939364": {
         "rank": 1462,
-        "status": "out",
+        "status": "written",
         "name": "The Battle of Mayoyao",
-        "province": "ifugao",
-        "batch": "batch-75.json"
+        "province": "ifugao"
     },
     "Q124813366": {
         "rank": 1463,
-        "status": "out",
+        "status": "written",
         "name": "Capitol of Surigao",
-        "province": "surigao-del-norte",
-        "batch": "batch-75.json"
+        "province": "surigao-del-norte"
     },
     "Q137858630": {
         "rank": 1464,
-        "status": "out",
+        "status": "written",
         "name": "Church of Del Carmen",
-        "province": "surigao-del-norte",
-        "batch": "batch-75.json"
+        "province": "surigao-del-norte"
     },
     "Q55002863": {
         "rank": 1465,
-        "status": "out",
+        "status": "written",
         "name": "Manuel T. Albero y Azores",
-        "province": "romblon",
-        "batch": "batch-75.json"
+        "province": "romblon"
     },
     "Q112945258": {
         "rank": 1466,
-        "status": "out",
+        "status": "skipped",
         "name": "Ruins of Fort Marorong",
         "province": "davao-occidental",
-        "batch": "batch-75.json"
+        "reason": "Could not confirm the Spanish post on Marorong Islet (the Destacamento de Balut, its founding with a Sarangani comandancia in 1884, soldiers moved from the Marianas, the withdrawal in January 1899) from two sources. Only the list of markers repeats the plaque; the NHCP announcement page refused to load, the other pages found were a blog copy of the registry and travel blogs, and the Wikipedia pages on Balut Island, Sarangani and Davao Occidental say nothing about it."
     },
     "Q46540162": {
         "rank": 1467,
-        "status": "out",
+        "status": "written",
         "name": "Batalay Shrine",
-        "province": "catanduanes",
-        "batch": "batch-75.json"
+        "province": "catanduanes"
     },
     "Q28937921": {
         "rank": 1468,
-        "status": "out",
+        "status": "written",
         "name": "Burial Site of the Seventeen Filipino Martyrs of Koronadal",
-        "province": "south-cotabato",
-        "batch": "batch-75.json"
+        "province": "south-cotabato"
     },
     "Q133444522": {
         "rank": 1469,
-        "status": "out",
+        "status": "written",
         "name": "Capitol of Bukidnon",
-        "province": "bukidnon",
-        "batch": "batch-75.json"
+        "province": "bukidnon"
     },
     "Q29018520": {
         "rank": 1470,
-        "status": "out",
+        "status": "written",
         "name": "Church of Basey",
-        "province": "samar",
-        "batch": "batch-75.json"
+        "province": "samar"
     },
     "Q112238454": {
         "rank": 1471,
-        "status": "out",
+        "status": "written",
         "name": "Church of Bato",
-        "province": "catanduanes",
-        "batch": "batch-76.json"
+        "province": "catanduanes"
     },
     "Q50413542": {
         "rank": 1472,
-        "status": "out",
+        "status": "written",
         "name": "Church of Siquijor",
-        "province": "siquijor",
-        "batch": "batch-76.json"
+        "province": "siquijor"
     },
     "Q55861802": {
         "rank": 1473,
-        "status": "out",
+        "status": "written",
         "name": "Old Church of Sablayan",
-        "province": "occidental-mindoro",
-        "batch": "batch-76.json"
+        "province": "occidental-mindoro"
     },
     "Q28933475": {
         "rank": 1474,
-        "status": "out",
+        "status": "written",
         "name": "Macapagal–Macaraeg Ancestral House",
-        "province": "lanao-del-norte",
-        "batch": "batch-76.json"
+        "province": "lanao-del-norte"
     },
     "Q46575606": {
         "rank": 1475,
-        "status": "out",
+        "status": "written",
         "name": "Roca Encantada",
-        "province": "guimaras",
-        "batch": "batch-76.json"
+        "province": "guimaras"
     },
     "Q61927699": {
         "rank": 1476,
-        "status": "out",
+        "status": "written",
         "name": "Club Filipino",
-        "province": "metro-manila",
-        "batch": "batch-76.json"
+        "province": "metro-manila"
     },
     "Q62029360": {
         "rank": 1477,
-        "status": "out",
+        "status": "written",
         "name": "The First Congress of the Republic of the Philippines",
-        "province": "metro-manila",
-        "batch": "batch-76.json"
+        "province": "metro-manila"
     },
     "Q46993548": {
         "rank": 1478,
-        "status": "out",
+        "status": "written",
         "name": "Diosdado P. Macapagal",
-        "province": "pampanga",
-        "batch": "batch-76.json"
+        "province": "pampanga"
     },
     "Q139669540": {
         "rank": 1479,
-        "status": "out",
+        "status": "written",
         "name": "Church of Angat",
-        "province": "bulacan",
-        "batch": "batch-76.json"
+        "province": "bulacan"
     },
     "Q24702663": {
         "rank": 1480,
-        "status": "out",
+        "status": "written",
         "name": "400th Anniversary of the Christianization of the Town of Gumaca",
-        "province": "quezon",
-        "batch": "batch-76.json"
+        "province": "quezon"
     },
     "Q24068225": {
         "rank": 1481,
-        "status": "out",
+        "status": "written",
         "name": "Basilica of Our Lady of Charity",
-        "province": "la-union",
-        "batch": "batch-76.json"
+        "province": "la-union"
     },
     "Q55739330": {
         "rank": 1482,
-        "status": "out",
+        "status": "written",
         "name": "The Death March of Filipino and American Prisoners of War from Mariveles and Bagac to Camp O’Donnell, Capas, Tarlac historical markers",
-        "province": "bataan",
-        "batch": "batch-76.json"
+        "province": "bataan"
     },
     "Q58075469": {
         "rank": 1483,
-        "status": "out",
+        "status": "skipped",
         "name": "Clemente Udarbe y Ulibas",
         "province": "ilocos-sur",
-        "batch": "batch-76.json"
+        "reason": "Could not confirm the subject from two sources. The NHCP registry lists the marker (Magsingal South Central School, 10 December 2004) without its text, and the only description found, a one-line summary in the Wikipedia list of markers in the Ilocos Region (patriot and Katipunan member), has no independent source; searches for Clemente Udarbe y Ulibas in Magsingal and Ilocos Sur histories returned nothing."
     }
 }
