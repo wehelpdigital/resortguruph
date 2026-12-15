@@ -242,6 +242,25 @@ class Heroes
         return HistoryTrails::photo($h);
     }
 
+    /**
+     * The person's portrait (`portrait` in the page file: a checked, freely licensed picture from
+     * Commons, saved by tools/heroes-research/portraits.php), or null. With $claim it is taken for
+     * the page (and null when the page already shows it); without, it is only looked up.
+     */
+    public static function portrait(array $p, bool $claim = false): ?array
+    {
+        $pt = $p['portrait'] ?? null;
+        if (!is_array($pt) || empty($pt['src']) || !GuideHtml::usable((string) $pt['src'])) return null;
+        if ($claim && !GuideHtml::claim((string) $pt['src'])) return null;
+        $lic = trim((string) ($pt['license'] ?? ''));
+        return [
+            'src' => (string) $pt['src'],
+            'caption' => (string) ($pt['caption'] ?? $p['name']),
+            'credit' => implode(', ', array_filter([trim((string) ($pt['author'] ?? '')), $lic])) . ', via Wikimedia Commons',
+            'source_url' => (string) ($pt['source'] ?? ''),
+        ];
+    }
+
     /** Whether a life stop or place without a photo of its own is the one the top photo shows. */
     public static function pictured(array $item, ?array $hero): bool
     {

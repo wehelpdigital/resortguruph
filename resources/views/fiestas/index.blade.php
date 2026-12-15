@@ -6,6 +6,8 @@
 
 @section('content')
 @php
+    // each photo once per page: festival cards that share a place photo show a panel after the first
+    \App\Support\GuideHtml::startPage();
     $all = collect($grouped)->flatten(1);
     $nowMonth = (int) now()->format('n');
     $thisMonth = $all->where('month', $nowMonth)->filter(fn ($f) => $f->cover_image_path)->sortByDesc('pageviews_30d')->take(4)->values();
@@ -121,9 +123,12 @@
                 @foreach($regionRows as $fiesta)
                     <a href="{{ route('fiestas.show', $fiesta->slug) }}" data-fz-card data-month="{{ (int) $fiesta->month }}"
                        class="group flex flex-col rounded-[1.25rem] border border-slate-200 bg-white overflow-hidden hover:shadow-xl hover:-translate-y-1 hover:border-slate-300 transition duration-300">
-                        <span class="relative block aspect-[16/10] overflow-hidden bg-gradient-to-br from-amber-50 via-rose-50 to-sky-50">
-                            @if($fiesta->coverUrl() !== '')
-                                <img{!! \App\Support\Img::attrs($fiesta->coverUrl(), ['sizes' => 'third']) !!} alt="{{ $fiesta->name }}{{ ($fiesta->city_or_town ?: $fiesta->province) ? ', ' . ($fiesta->city_or_town ?: $fiesta->province) : '' }}" class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-105">
+                        @php $cov = $fiesta->coverUrl(); $cov = $cov !== '' && \App\Support\GuideHtml::claim($cov) ? $cov : ''; $fzTone = ($fzTone ?? -1) + ($cov === '' ? 1 : 0); @endphp
+                        <span class="relative block aspect-[16/10] overflow-hidden {{ $cov !== '' ? 'bg-gradient-to-br from-amber-50 via-rose-50 to-sky-50' : 'gh-ph gh-ph--' . ($fzTone % 4) }}">
+                            @if($cov === '')
+                                <span class="gh-ph__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg></span>
+                            @else
+                                <img{!! \App\Support\Img::attrs($cov, ['sizes' => 'third']) !!} alt="{{ $fiesta->name }}{{ ($fiesta->city_or_town ?: $fiesta->province) ? ', ' . ($fiesta->city_or_town ?: $fiesta->province) : '' }}" class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-105">
                             @endif
                             <span class="absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-white/95 px-2.5 py-1 text-[11px] font-bold text-ink-900 shadow-sm">
                                 <svg class="w-3.5 h-3.5 text-coral-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>

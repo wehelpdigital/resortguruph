@@ -46,7 +46,7 @@ class DestinationShowcase
     private const STYLES = [
         'beach' => ['Beaches and islands', 'Powdery sand, clear lagoons and island-hopping boats.', 'spots/el-nido-small-lagoon-tour-a.jpg',
             ['El Nido' => 'el nido', 'Boracay' => 'boracay', 'Panglao, Bohol' => 'panglao', 'Puerto Galera' => 'puerto galera', 'Siquijor' => 'siquijor', 'Samal Island' => 'samal']],
-        'cool' => ['Cool mountain air', 'Pine trees, misty mornings and hot soup weather.', 'food-locations/baguio.jpg',
+        'cool' => ['Cool mountain air', 'Pine trees, misty mornings and hot soup weather.', 'places/mines-view-park-baguio-city.jpg',
             ['Tagaytay' => 'tagaytay', 'Baguio' => 'baguio', 'Antipolo' => 'antipolo', 'Tanay' => 'tanay', 'Alfonso' => 'alfonso', 'Lipa' => 'lipa']],
         'heritage' => ['Heritage towns', 'Cobblestone streets, ancestral houses and old churches.', 'spots/vigan-calle-crisologo.jpg',
             ['Vigan' => 'vigan', 'Manila' => 'manila', 'Iloilo' => 'iloilo', 'Cebu City' => 'cebu city', 'Taal, Batangas' => 'taal', 'Malolos, Bulacan' => 'bulacan']],
@@ -68,7 +68,7 @@ class DestinationShowcase
 
     public function index(): array
     {
-        return Cache::remember('dest_showcase_v3', 600, function () {
+        return Cache::remember('dest_showcase_v4', 600, function () {
             $meta = DestinationsController::clusterMetadata();
             $kw = DB::table('rg_keywords as k')->join('rg_seo_pages as p', 'p.keyword_id', '=', 'k.id')
                 ->where('p.is_published', 1)->where('k.category', 'resort')
@@ -97,6 +97,8 @@ class DestinationShowcase
 
             $home = app(HomeShowcase::class)->data();
 
+            $styles = $this->styles($kw);
+
             return [
                 'stats' => [
                     'guides' => $kw->count(),
@@ -106,9 +108,9 @@ class DestinationShowcase
                 ],
                 'regions' => $regions,
                 'classics' => $home['trending'] ?? [],
-                'styles' => $this->styles($kw),
-                // "Worth the detour" leaves out the places whose photo is already a classic above
-                'spots' => $this->featuredSpots(8, array_column($home['trending'] ?? [], 'image')),
+                'styles' => $styles,
+                // "Worth the detour" leaves out the places whose photo is already a classic or a trip-style panel above
+                'spots' => $this->featuredSpots(8, array_merge(array_column($home['trending'] ?? [], 'image'), array_column($styles, 'image'))),
                 'months' => $this->months(),
                 'reviews' => array_slice($home['reviews'] ?? [], 0, 3),
                 'az' => collect($regions)->map(fn ($r) => [

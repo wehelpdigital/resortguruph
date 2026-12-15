@@ -3,6 +3,20 @@
     .hr-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: .6rem; margin: 0 0 1.1rem; }
     .hr-facts > div { padding: .8rem .95rem; border-radius: 1rem; background: #fff; border: 1px solid #e3eaf1; }
     .hr-facts .hr-facts__wide { grid-column: 1 / -1; }
+    /* portrait beside the born / died facts */
+    .hr-profile { display: grid; grid-template-columns: 10.5rem minmax(0, 1fr); gap: .8rem; align-items: start; margin: 0 0 1.1rem; }
+    .hr-profile--plain { display: block; }
+    .hr-profile .hr-facts { margin: 0; grid-template-columns: minmax(0, 1fr); }
+    .hr-profile--plain .hr-facts { grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); }
+    .hr-portrait { margin: 0; padding: .45rem; border-radius: 1.1rem; background: #fff; border: 1px solid #e3eaf1; }
+    .hr-portrait img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 18%; border-radius: .75rem; background: #eef2f6; }
+    .hr-portrait figcaption { margin: .45rem .15rem .1rem; font-size: .74rem; font-weight: 600; line-height: 1.35; color: #334155; }
+    .hr-portrait figcaption span { display: block; margin-top: .2rem; font-size: .66rem; font-weight: 500; color: #7a8a9b; }
+    .hr-portrait figcaption a { color: inherit; text-decoration: underline; text-decoration-color: #cbd5e1; }
+    @media (max-width: 479px) { .hr-profile { grid-template-columns: 8rem minmax(0, 1fr); } }
+    /* the portrait on a hub card */
+    .hr-face { position: absolute; right: .8rem; bottom: .8rem; z-index: 2; width: 4.6rem; height: 4.6rem; border-radius: 999px; overflow: hidden; border: 3px solid #fff; box-shadow: 0 6px 16px -6px rgba(11, 27, 43, .45); background: #eef2f6; }
+    .ht-card__img .hr-face img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; transform: none; }
     .hr-facts dt { margin: 0 0 .2rem; font-size: .66rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--ht-c); }
     .hr-facts dd { margin: 0; font: 800 1rem/1.35 "Plus Jakarta Sans", Inter, sans-serif; color: #0b1b2b; }
     .hr-facts dd span { display: block; margin-top: .15rem; font: 500 .86rem/1.45 Inter, sans-serif; color: #526375; }

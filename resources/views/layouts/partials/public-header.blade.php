@@ -35,6 +35,26 @@
             ->get(['k.phrase', 'k.slug'])->map(fn ($r) => ['label' => ucwords($r->phrase), 'url' => url($r->slug)])->all();
     });
     $img = fn ($p) => asset('storage/rg-media/' . $p);
+    // the page renders before this header: a menu card whose photo the page already shows
+    // takes its next photo, so no picture shows twice on one page
+    preg_match_all('~/storage/(rg-media/[^"\'\s?)<>]+)~', $__env->yieldContent('content'), $pm);
+    $onPage = array_flip(array_map('rawurldecode', $pm[1]));
+    $pageKey = fn (string $src) => rawurldecode((string) preg_replace('~^(?:https?://[^/]+)?/storage/~i', '', explode('?', $src)[0]));
+    $shown = function (string $src) use ($pageKey, &$onPage) { return isset($onPage[$pageKey($src)]) || \App\Support\GuideHtml::seen($src); };
+    $pick = function (array $cands) use ($shown, $pageKey, &$onPage) {
+        foreach ($cands as $c) {
+            if ($c === '' || $shown($c)) continue;
+            $onPage[$pageKey($c)] = true;
+            return $c;
+        }
+        return '';
+    };
+    // the card's photo, or a coloured panel when the page already shows every candidate
+    $menuImg = function (array $cands, string $sizes) use ($pick) {
+        static $tone = 0;
+        $src = $pick($cands);
+        return $src !== '' ? '<img' . \App\Support\Img::attrs($src, ['sizes' => $sizes]) . ' alt="">' : '<span class="rg-mm__ph rg-mm__ph--' . ($tone++ % 4) . '" aria-hidden="true"></span>';
+    };
 
     $svg = fn ($paths, $cls = '') => '<svg class="' . $cls . '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . $paths . '</svg>';
     $ico = [
@@ -60,6 +80,8 @@
     // "Why PH?": the trivia lists and the interactive map
     $triviaGroups = \App\Services\Trivia::menuGroups();
     $triviaCount = array_sum(array_map('count', $triviaGroups));
+    // History: initials for a hero whose portrait the page already shows
+    $ini = function (string $n): string { $w = preg_split('~\s+~u', trim($n)); return mb_substr($w[0], 0, 1) . (count($w) > 1 ? mb_strtoupper(mb_substr((string) end($w), 0, 1)) : ''); };
     $whyIco = ['<path d="M3 11h18a9 9 0 0 1-18 0z"/><path d="M8 7.5c0-1.5 1-2 1-3.5M12 7.5c0-1.5 1-2 1-3.5M16 7.5c0-1.5 1-2 1-3.5"/>', '<path d="M2.5 20l6.5-11 4.5 7 3-4.5 5 8.5z"/><circle cx="17" cy="5.5" r="2"/>', '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5M8 7h8M8 10.5h5"/>'];
 
     // Drawer groups (phones / tablets).
@@ -76,6 +98,8 @@
             ['Fiestas and Festivals', route('fiestas.index'), 'A festival somewhere every month', 'spark', '#be185d', '#fdeef5', $act['fiestas']],
             ['Cultures to Meet', route('cultures.index'), 'The peoples of the islands', 'user', '#0f766e', '#e5f5f3', $act['cultures']],
             ['What to Buy', route('buys.index'), 'Pasalubong and local finds', 'bag', '#7c3aed', '#f3eefe', $act['buy']],
+        ],
+        'History' => [
             ['Trace History', route('history.index'), 'Magellan, the Katipunan, heroes\' houses on a map', 'route', '#9a3412', '#fbefe8', $act['history']],
             ['Historical Markers', route('markers.index'), 'Every marker on one map, with its story', 'plaque', '#0f5788', '#e8f3fa', $act['markers']],
             ['Philippine Heroes', route('heroes.index'), 'Rizal, Bonifacio and more: their lives on a map', 'star', '#b45309', '#fdf3e2', $act['heroes']],
@@ -117,7 +141,7 @@
                             <div class="grid grid-cols-2 gap-3 mt-3">
                                 @foreach(array_slice($menu['trending'], 0, 4) as $t)
                                     <a href="{{ $t['url'] }}" class="rg-mm__card">
-                                        <img{!! \App\Support\Img::attrs($t['image'], ['sizes' => '260px']) !!} alt="">
+                                        {!! $menuImg(array_merge([$t['image']], $t['alts'] ?? []), '260px') !!}
                                         <span><strong>{{ $t['name'] }}</strong><small>{{ $t['area'] }} · {{ $t['guides'] }} guide{{ $t['guides'] === 1 ? '' : 's' }}</small></span>
                                     </a>
                                 @endforeach
@@ -133,11 +157,11 @@
                 <div class="rg-mm__panel" data-mm-panel>
                     <div class="grid grid-cols-12 gap-6">
                         <a href="{{ url('/food-trip') }}" class="rg-mm__feature col-span-4">
-                            <img{!! \App\Support\Img::attrs($img('restaurants/zubuchon.jpg'), ['sizes' => '400px']) !!} alt="">
+                            {!! $menuImg(array_map($img, ['restaurants/zubuchon.jpg', 'restaurants/inengs-bbq.jpg', 'foods/cebu-city-lechon.jpg']), '400px') !!}
                             <span><strong>Where to Eat</strong><small>Restaurant guides by mall, district and city</small></span>
                         </a>
                         <a href="{{ route('foods.index') }}" class="rg-mm__feature col-span-4">
-                            <img{!! \App\Support\Img::attrs($img('foods/adobo-1.jpg'), ['sizes' => '400px']) !!} alt="">
+                            {!! $menuImg(array_map($img, ['foods/adobo-1.jpg', 'foods/cebu-city-lechon.jpg', 'foods/arayat-sisig.jpg']), '400px') !!}
                             <span><strong>What to Eat</strong><small>Filipino dishes worth planning a trip around</small></span>
                         </a>
                         <div class="col-span-4">
@@ -154,23 +178,48 @@
 
             {{-- Things to do --}}
             <div class="rg-mm" data-mm>
-                <button type="button" class="rg-nav {{ $act['do'] || $act['fiestas'] || $act['buy'] || $act['cultures'] || $act['history'] || $act['markers'] || $act['heroes'] ? 'is-active' : '' }}" data-mm-trigger aria-expanded="false" aria-haspopup="true">Things to Do {!! $svg($ico['chev'], 'rg-nav__chev') !!}</button>
+                <button type="button" class="rg-nav {{ $act['do'] || $act['fiestas'] || $act['buy'] || $act['cultures'] ? 'is-active' : '' }}" data-mm-trigger aria-expanded="false" aria-haspopup="true">Things to Do {!! $svg($ico['chev'], 'rg-nav__chev') !!}</button>
                 <div class="rg-mm__panel" data-mm-panel>
-                    <div class="grid gap-4" style="grid-template-columns: repeat(7, minmax(0, 1fr))">
+                    <div class="rg-mm__plates grid grid-cols-4 gap-4">
                         @foreach([
-                            ['Activities and Adventures', route('activities.index'), 'Treks, dives, falls, surf and island hopping', 'adventures/mt-pinatubo-crater-trek.jpg'],
-                            ['Fiestas and Festivals', route('fiestas.index'), $fiestaNames ? 'This month: ' . $fiestaNames : 'A festival somewhere every month', 'fiestas/masskara.jpg'],
-                            ['Cultures to Meet', route('cultures.index'), 'The peoples and traditions of the islands', 'cultures/ifugao-1.jpg'],
-                            ['What to Buy', route('buys.index'), 'Pasalubong and where to find it', 'buys/guimaras-mangoes-2.jpg'],
-                            ['Trace History', route('history.index'), 'Trails from Magellan to EDSA, on a map', 'places/blood-compact-shrine-tagbilaran-panglao-bohol.jpg'],
-                            ['Historical Markers', route('markers.index'), 'Every marker of the islands on one map, with its story', \App\Services\HistoricalMarkers::menuPhoto()],
-                            ['Philippine Heroes', route('heroes.index'), 'Rizal, Bonifacio and more, place by place', \App\Services\Heroes::menuPhoto()],
+                            ['Activities and Adventures', route('activities.index'), 'Treks, dives, falls, surf and island hopping', ['adventures/mt-pinatubo-crater-trek.jpg', 'adventures/coron-island-hopping.jpg', 'adventures/lake-pandin-bamboo-raft.jpg']],
+                            ['Fiestas and Festivals', route('fiestas.index'), $fiestaNames ? 'This month: ' . $fiestaNames : 'A festival somewhere every month', ['fiestas/masskara.jpg', 'fiestas/dinagyang-festival.jpg', 'fiestas/kadayawan-festival.jpg']],
+                            ['Cultures to Meet', route('cultures.index'), 'The peoples and traditions of the islands', ['cultures/ifugao-1.jpg', 'cultures/tboli.jpg', 'cultures/maranao.jpg']],
+                            ['What to Buy', route('buys.index'), 'Pasalubong and where to find it', ['buys/guimaras-mangoes-2.jpg', 'buys/bicol-pili-nuts.jpg', 'buys/burnay-jars.jpg']],
                         ] as [$label, $href, $text, $photo])
                             <a href="{{ $href }}" class="rg-mm__feature rg-mm__feature--tall rg-mm__feature--plate">
-                                <img{!! \App\Support\Img::attrs($img($photo), ['sizes' => '300px']) !!} alt="">
+                                {!! $menuImg(array_map($img, (array) $photo), '300px') !!}
                                 <span><strong>{{ $label }}</strong><small>{{ $text }}</small></span>
                             </a>
                         @endforeach
+                    </div>
+                </div>
+            </div>
+
+            {{-- History: the trails, the markers and the heroes --}}
+            <div class="rg-mm" data-mm>
+                <button type="button" class="rg-nav {{ $act['history'] || $act['markers'] || $act['heroes'] ? 'is-active' : '' }}" data-mm-trigger aria-expanded="false" aria-haspopup="true">History {!! $svg($ico['chev'], 'rg-nav__chev') !!}</button>
+                <div class="rg-mm__panel" data-mm-panel>
+                    <div class="rg-hist rg-mm__plates">
+                        @foreach([
+                            ['Trace History', route('history.index'), 'Trails from Magellan to EDSA, stop by stop on a map', ['places/blood-compact-shrine-tagbilaran-panglao-bohol.jpg', 'spots/cebu-city-magellans-cross-and-basilica-del-santo-nino.jpg']],
+                            ['Historical Markers', route('markers.index'), 'Every marker of the islands on one map, with its story', [\App\Services\HistoricalMarkers::menuPhoto()]],
+                            ['Philippine Heroes', route('heroes.index'), 'Their lives, the places to visit and their markers', [\App\Services\Heroes::menuPhoto()]],
+                        ] as [$label, $href, $text, $photo])
+                            <a href="{{ $href }}" class="rg-mm__feature rg-mm__feature--tall rg-mm__feature--plate">
+                                {!! $menuImg(array_map($img, (array) $photo), '300px') !!}
+                                <span><strong>{{ $label }}</strong><small>{{ $text }}</small></span>
+                            </a>
+                        @endforeach
+                        <div class="rg-hist__heroes">
+                            <p class="rg-mm__label">Follow a hero</p>
+                            <ul>
+                                @foreach(\App\Services\Heroes::pages() as $hp)
+                                    <li><a href="{{ url(\App\Services\Heroes::url($hp['slug'])) }}" class="rg-hist__hero">@if(($pt = \App\Services\Heroes::portrait($hp)) && !$shown($pt['src']))<img{!! \App\Support\Img::attrs($pt['src'], ['sizes' => '40px']) !!} alt="">@else<i aria-hidden="true">{{ $ini($hp['name']) }}</i>@endif<span>{{ $hp['name'] }}@if($hy = \App\Services\Heroes::years($hp))<small>{{ $hy }}</small>@endif</span></a></li>
+                                @endforeach
+                            </ul>
+                            <a href="{{ route('heroes.index') }}" class="rg-mm__more">All heroes {!! $arrow !!}</a>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -200,7 +249,7 @@
                                             @foreach($items as $t)
                                                 <li>
                                                     <a href="{{ $t['url'] }}" class="rg-why__item">
-                                                        @if($t['photo'] !== '' && !\App\Support\GuideHtml::seen($t['photo']))
+                                                        @if($t['photo'] !== '' && !$shown($t['photo']))
                                                             <img{!! \App\Support\Img::attrs($t['photo'], ['sizes' => '48px']) !!} alt="">
                                                         @else
                                                             <span class="rg-why__ico rg-why__ico--{{ $loop->parent->index % 3 }}" aria-hidden="true">{!! $svg($whyIco[$loop->parent->index % 3]) !!}</span>
@@ -217,8 +266,6 @@
                     </div>
                 </div>
             </div>
-
-            <a href="{{ route('blog.index') }}" class="rg-nav {{ $act['blog'] ? 'is-active' : '' }}">Blog</a>
 
             {{-- For business (only while self-serve listings are open, see App\Support\Phase) --}}
             @listings

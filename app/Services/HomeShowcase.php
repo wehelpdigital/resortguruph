@@ -17,10 +17,11 @@ class HomeShowcase
 {
     /** Destinations featured in the "Trending" row: label => [phrase match, photo]. */
     private const TRENDING = [
-        'El Nido' => ['el nido', 'destinations/el-nido-3.jpg', 'Palawan'],
-        'Boracay' => ['boracay', 'destinations/boracay-2.jpg', 'Aklan'],
-        'Bohol' => ['bohol', 'food-locations/bohol.jpg', 'Central Visayas'],
-        'Cebu' => ['cebu', 'spots/cebu-city-magellans-cross-and-basilica-del-santo-nino.jpg', 'Central Visayas'],
+        // the fourth entry: other photos of the place for the header menu on a page that shows the first
+        'El Nido' => ['el nido', 'destinations/el-nido-3.jpg', 'Palawan', ['spots/el-nido-big-lagoon-tour-a.jpg', 'destinations/el-nido-1.jpg']],
+        'Boracay' => ['boracay', 'destinations/boracay-2.jpg', 'Aklan', ['spots/boracay-white-beach-stations-1-2-3.jpg', 'destinations/boracay-1.jpg']],
+        'Bohol' => ['bohol', 'food-locations/bohol.jpg', 'Central Visayas', ['places/chocolate-hills-complex-carmen.jpg', 'spots/panglao-alona-beach.jpg']],
+        'Cebu' => ['cebu', 'spots/cebu-city-magellans-cross-and-basilica-del-santo-nino.jpg', 'Central Visayas', ['destinations/cebu-city-3.jpg', 'spots/cebu-city-tops-lookout.jpg']],
         'Coron' => ['coron', 'food-locations/coron-2.jpg', 'Palawan'],
         'Vigan' => ['vigan', 'destinations/vigan-2.jpg', 'Ilocos Sur'],
         'Baguio' => ['baguio', 'food-locations/baguio.jpg', 'Benguet'],
@@ -30,7 +31,7 @@ class HomeShowcase
 
     public function data(): array
     {
-        return Cache::remember('home_showcase_v6', 600, function () {
+        return Cache::remember('home_showcase_v7', 600, function () {
             $d = [
                 'stats' => $this->stats(),
                 'trending' => $this->trending(),
@@ -65,7 +66,8 @@ class HomeShowcase
     private function trending(): array
     {
         $out = [];
-        foreach (self::TRENDING as $label => [$match, $img, $area]) {
+        foreach (self::TRENDING as $label => $row) {
+            [$match, $img, $area, $alts] = $row + [3 => []];
             $base = DB::table('rg_keywords as k')->join('rg_seo_pages as p', 'p.keyword_id', '=', 'k.id')
                 ->where('p.is_published', 1)->where('k.phrase', 'like', "%{$match}%");
             // link the page itself, not a near-twin that points its canonical at another page
@@ -77,6 +79,7 @@ class HomeShowcase
                 'area' => $area,
                 'url' => url($page->slug),
                 'image' => '/storage/rg-media/' . $img,
+                'alts' => array_map(fn ($a) => '/storage/rg-media/' . $a, $alts),
                 'guides' => (clone $base)->count(),
             ];
         }

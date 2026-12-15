@@ -27,6 +27,7 @@
     // one use per photo on the page: the hero first, then the life stops, the places, the markers
     GuideHtml::startPage();
     $hero = Heroes::heroPhoto($p);
+    $portrait = Heroes::portrait($p, true);
 
     // the path of the life: stops in the Philippines on the map, stops abroad in the list only
     $stops = Heroes::lifeStops($p);
@@ -202,6 +203,13 @@
                 </div>
 
                 <div class="ht-list">
+                    <div class="hr-profile {{ $portrait ? '' : 'hr-profile--plain' }}">
+                    @if($portrait)
+                        <figure class="hr-portrait">
+                            {!! Img::tag($portrait['src'], $portrait['caption'], ['sizes' => '(min-width: 640px) 168px, 128px']) !!}
+                            <figcaption>{{ $portrait['caption'] }}<span>@if($portrait['source_url'])<a href="{{ $portrait['source_url'] }}" target="_blank" rel="nofollow noopener">{{ $portrait['credit'] }}</a>@else{{ $portrait['credit'] }}@endif</span></figcaption>
+                        </figure>
+                    @endif
                     <dl class="hr-facts">
                         @if(!empty($p['born']['date']))
                             <div><dt>Born</dt><dd>{{ $p['born']['date'] }}@if(!empty($p['born']['place']))<span>{{ $p['born']['place'] }}</span>@endif</dd></div>
@@ -213,6 +221,7 @@
                             <div class="hr-facts__wide"><dt>Full name</dt><dd>{{ $p['full_name'] }}</dd></div>
                         @endif
                     </dl>
+                    </div>
                     @if(!empty($p['highlights']))
                         <div class="ht-stats">
                             @foreach(array_slice($p['highlights'], 0, 4) as $hl)
@@ -497,6 +506,9 @@
             !empty($p['wikidata']) ? 'https://www.wikidata.org/wiki/' . $p['wikidata'] : null,
         ])) ?: null,
     ]);
+    if ($portrait) {
+        $person['image'] = array_filter(Img::object($portrait['src'], $portrait['caption']) + ['creditText' => $portrait['credit'], 'license' => (string) ($p['portrait']['license_url'] ?? '') ?: null]);
+    }
     $article = [
         '@type' => 'Article',
         'headline' => \Illuminate\Support\Str::limit($h1, 110, ''),

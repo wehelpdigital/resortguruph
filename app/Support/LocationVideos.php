@@ -89,7 +89,7 @@ final class LocationVideos
         $sig = md5(implode('|', array_map(fn ($f) => basename($f) . ':' . @filesize($f) . ':' . @filemtime($f), $files)));
 
         try {
-            return self::$index = Cache::remember('rg.location_videos.v2.' . $sig, 86400, fn () => self::build($files));
+            return self::$index = Cache::remember('rg.location_videos.v3.' . $sig, 86400, fn () => self::build($files));
         } catch (\Throwable $e) {
             // no cache store (fresh install, console before migrations): read the files directly
             return self::$index = self::build($files);
@@ -187,6 +187,8 @@ final class LocationVideos
         $v = html_entity_decode(trim((string) (is_scalar($v) ? $v : '')), ENT_QUOTES | ENT_HTML5, 'UTF-8');
         // "𝘿𝙖𝙧𝙖𝙜𝙝𝙪𝙮𝙖𝙣" style titles (maths letters, full-width text) read as plain letters to screen readers and search engines
         if (class_exists(\Normalizer::class)) $v = (string) (\Normalizer::normalize($v, \Normalizer::FORM_KC) ?: $v);
+        // house style has no long dashes: "Bacolod – Talisay" reads "Bacolod - Talisay"
+        $v = str_replace(["\u{2013}", "\u{2014}"], '-', $v);
         return trim((string) preg_replace('~\s+~u', ' ', $v));
     }
 

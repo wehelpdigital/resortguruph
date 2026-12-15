@@ -29,7 +29,7 @@
             $no = count($pins);
             $pins[] = ['x' => $first['x'], 'y' => $first['y'], 'n' => count($pins) + 1, 'title' => $p['name'], 'name' => $p['name'], 'place' => $first['place']];
         }
-        $cards[] = ['p' => $p, 'img' => Heroes::heroPhoto($p), 'no' => $no, 'markers' => count(Heroes::markers($p))];
+        $cards[] = ['p' => $p, 'img' => Heroes::heroPhoto($p), 'face' => Heroes::portrait($p, true), 'no' => $no, 'markers' => count(Heroes::markers($p))];
         $places += count($p['places']);
         foreach ($p['markers'] as $q) $markerIds[$q] = true;
     }
@@ -94,6 +94,7 @@
                                     <span class="ht-card__img">
                                         @if($c['img']){!! Img::tag($c['img']['src'], (string) ($c['img']['caption'] ?: $p['name']), ['sizes' => '(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw']) !!}@endif
                                         <span class="ht-card__period">{{ Heroes::years($p) }}</span>
+                                        @if($c['face'])<span class="hr-face">{!! Img::tag($c['face']['src'], $c['face']['caption'], ['sizes' => '80px']) !!}</span>@endif
                                     </span>
                                     <span class="ht-card__body">
                                         <span class="ht-card__era">{{ $c['no'] !== null ? ($c['no'] + 1) . ' · ' : '' }}{{ $p['role'] ?? '' }}</span>

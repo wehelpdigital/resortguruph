@@ -150,6 +150,12 @@
     .rg-mm__card { position: relative; display: block; aspect-ratio: 16 / 9; border-radius: 1rem; overflow: hidden; background: #0c2438; isolation: isolate; }
     .rg-mm__card img, .rg-mm__feature img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .7s cubic-bezier(.22, 1, .36, 1); }
     .rg-mm__card:hover img, .rg-mm__feature:hover img { transform: scale(1.06); }
+    /* a menu card whose photos the page already shows: a coloured panel with a dot pattern */
+    .rg-mm__ph { position: absolute; inset: 0; background: linear-gradient(140deg, #0b3f66 0%, #0f5788 45%, #0e9aa7 100%); }
+    .rg-mm__ph::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(255, 255, 255, .16) 1px, transparent 1.5px); background-size: 18px 18px; -webkit-mask-image: linear-gradient(160deg, #000 15%, transparent 80%); mask-image: linear-gradient(160deg, #000 15%, transparent 80%); }
+    .rg-mm__ph--1 { background: linear-gradient(140deg, #8a2c12 0%, #e2542f 55%, #f5a524 100%); }
+    .rg-mm__ph--2 { background: linear-gradient(140deg, #0f3f3b 0%, #0f766e 50%, #5fa82a 100%); }
+    .rg-mm__ph--3 { background: linear-gradient(140deg, #16163f 0%, #24479a 55%, #3fb5e8 100%); }
     .rg-mm__card::after, .rg-mm__feature::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7, 18, 29, 0) 35%, rgba(7, 18, 29, .8) 100%); z-index: 0; }
     .rg-mm__card > span, .rg-mm__feature > span { position: absolute; left: .9rem; right: .9rem; bottom: .75rem; z-index: 1; color: #fff; }
     .rg-mm__card strong, .rg-mm__feature strong { display: block; font-family: "Plus Jakarta Sans", Inter, sans-serif; font-weight: 800; font-size: 1.05rem; line-height: 1.15; }
@@ -164,6 +170,10 @@
     .rg-mm__feature--plate strong { font-size: .98rem; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
     .rg-mm__feature--plate small { font-size: .74rem; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
     @media (max-width: 1279px) { .rg-mm__feature--plate > span { height: 4.9rem; } .rg-mm__feature--plate strong { -webkit-line-clamp: 3; } .rg-mm__feature--plate small { display: none; } }
+    /* wider cards (four or three in a row): a lower plate, the text up to two lines */
+    .rg-mm__plates .rg-mm__feature--plate > span { height: 4.75rem; }
+    .rg-mm__plates .rg-mm__feature--plate small { -webkit-line-clamp: 2; }
+    @media (max-width: 1279px) { .rg-mm__plates .rg-mm__feature--plate > span { height: 3.55rem; } .rg-mm__plates .rg-mm__feature--plate strong { -webkit-line-clamp: 2; } }
     /* "Why PH?": the map card beside the trivia lists in three groups */
     .rg-why { display: grid; grid-template-columns: 16.5rem minmax(0, 1fr); gap: 1.9rem; }
     .rg-why__map { min-height: 100%; }
@@ -184,6 +194,18 @@
     .rg-why__ico--0 { background: linear-gradient(135deg, #c2410c, #f59e0b); }
     .rg-why__ico--1 { background: linear-gradient(135deg, #166534, #4d9a3a); }
     .rg-why__ico--2 { background: linear-gradient(135deg, #0f5788, #2a93cf); }
+    /* History: three photo cards beside a list of the heroes */
+    .rg-hist { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) 23.5rem; gap: 1rem; }
+    .rg-hist__heroes { padding-left: 1.1rem; border-left: 1px solid #e8eef4; }
+    .rg-hist__heroes ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .05rem .9rem; margin: .7rem 0 0; padding: 0; list-style: none; }
+    .rg-hist__hero { display: flex; align-items: center; gap: .55rem; padding: .3rem .45rem; margin: 0 -.45rem; border-radius: .7rem; color: #1e293b; transition: background .15s, color .15s; }
+    .rg-hist__hero:hover { background: #f1f6fb; color: var(--rg-ocean); }
+    .rg-hist__hero img, .rg-hist__hero i { flex: 0 0 auto; width: 2.1rem; height: 2.1rem; border-radius: 999px; object-fit: cover; object-position: 50% 20%; background: #e2e8f0; }
+    .rg-hist__hero i { display: grid; place-items: center; font-style: normal; font-size: .7rem; font-weight: 800; letter-spacing: .02em; color: #fff; background: linear-gradient(135deg, #9a3412, #d97706); }
+    .rg-hist__hero span { display: block; min-width: 0; font-size: .84rem; font-weight: 600; line-height: 1.2; }
+    .rg-hist__hero small { display: block; margin-top: .05rem; font-size: .7rem; font-weight: 500; color: #7a8a9b; }
+    .rg-hist__heroes .rg-mm__more { margin-top: .7rem; }
+    @media (max-width: 1279px) { .rg-hist { grid-template-columns: repeat(3, minmax(0, 1fr)) 17.5rem; } .rg-hist__hero img, .rg-hist__hero i { display: none; } }
     .rg-mm__feature--map { background: radial-gradient(circle at 70% 25%, #2a93cf 0%, #13669c 45%, #0a3150 100%); }
     .rg-mm__feature--map img { top: .9rem; height: calc(100% - 4.6rem); object-fit: contain; opacity: .95; }
     .rg-mm__feature--map:hover img { transform: scale(1.04); }
