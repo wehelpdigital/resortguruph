@@ -162,7 +162,7 @@
                             ['Trace History', route('history.index'), 'Magellan, the Katipunan and heroes\' houses on a map', 'places/blood-compact-shrine-tagbilaran-panglao-bohol.jpg'],
                             ['Historical Markers', route('markers.index'), 'Every marker of the islands on one map, with its story', \App\Services\HistoricalMarkers::menuPhoto()],
                         ] as [$label, $href, $text, $photo])
-                            <a href="{{ $href }}" class="rg-mm__feature rg-mm__feature--tall">
+                            <a href="{{ $href }}" class="rg-mm__feature rg-mm__feature--tall {{ $label === 'Historical Markers' ? 'rg-mm__feature--plate' : '' }}">
                                 <img{!! \App\Support\Img::attrs($img($photo), ['sizes' => '300px']) !!} alt="">
                                 <span><strong>{{ $label }}</strong><small>{{ $text }}</small></span>
                             </a>

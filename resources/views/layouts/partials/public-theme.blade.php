@@ -156,6 +156,9 @@
     .rg-mm__card small, .rg-mm__feature small { display: block; margin-top: .15rem; font-size: .78rem; color: rgba(255, 255, 255, .85); line-height: 1.35; }
     .rg-mm__feature { position: relative; display: block; min-height: 13rem; border-radius: 1.1rem; overflow: hidden; background: #0c2438; isolation: isolate; }
     .rg-mm__feature--tall { min-height: 15rem; }
+    /* a photo full of its own text (a historical marker plaque): the label sits on a dark plate */
+    .rg-mm__feature--plate::after { background: linear-gradient(180deg, rgba(7, 18, 29, .2) 0%, rgba(7, 18, 29, .5) 45%, rgba(7, 18, 29, .9) 100%); }
+    .rg-mm__feature--plate > span { left: .55rem; right: .55rem; bottom: .55rem; padding: .6rem .7rem .65rem; border-radius: .8rem; background: rgba(7, 18, 29, .86); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); box-shadow: 0 8px 20px -10px rgba(0, 0, 0, .6); }
     .rg-mm__feature--map { background: radial-gradient(circle at 70% 25%, #2a93cf 0%, #13669c 45%, #0a3150 100%); }
     .rg-mm__feature--map img { top: .9rem; height: calc(100% - 4.6rem); object-fit: contain; opacity: .95; }
     .rg-mm__feature--map:hover img { transform: scale(1.04); }
