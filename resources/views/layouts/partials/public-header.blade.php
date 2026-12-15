@@ -57,8 +57,9 @@
     $arrow = $svg($ico['arrow']);
     $fiestaNames = collect($menu['fiestas']['items'] ?? [])->pluck('name')->take(3)->implode(', ');
     // "Why PH?": the trivia lists and the interactive map
-    $triviaPages = collect(\App\Services\Trivia::pages())->map(fn ($p) => ['label' => $p['card_title'] ?? $p['h1'], 'url' => url(\App\Services\Trivia::url($p['slug']))])->values()->all();
-    $triviaHero = \App\Services\Trivia::hub()['hero_photo'] ?? null;
+    $triviaGroups = \App\Services\Trivia::menuGroups();
+    $triviaCount = array_sum(array_map('count', $triviaGroups));
+    $whyIco = ['<path d="M3 11h18a9 9 0 0 1-18 0z"/><path d="M8 7.5c0-1.5 1-2 1-3.5M12 7.5c0-1.5 1-2 1-3.5M16 7.5c0-1.5 1-2 1-3.5"/>', '<path d="M2.5 20l6.5-11 4.5 7 3-4.5 5 8.5z"/><circle cx="17" cy="5.5" r="2"/>', '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5M8 7h8M8 10.5h5"/>'];
 
     // Drawer groups (phones / tablets).
     $groups = [
@@ -162,7 +163,7 @@
                             ['Trace History', route('history.index'), 'Magellan, the Katipunan and heroes\' houses on a map', 'places/blood-compact-shrine-tagbilaran-panglao-bohol.jpg'],
                             ['Historical Markers', route('markers.index'), 'Every marker of the islands on one map, with its story', \App\Services\HistoricalMarkers::menuPhoto()],
                         ] as [$label, $href, $text, $photo])
-                            <a href="{{ $href }}" class="rg-mm__feature rg-mm__feature--tall {{ $label === 'Historical Markers' ? 'rg-mm__feature--plate' : '' }}">
+                            <a href="{{ $href }}" class="rg-mm__feature rg-mm__feature--tall rg-mm__feature--plate">
                                 <img{!! \App\Support\Img::attrs($img($photo), ['sizes' => '300px']) !!} alt="">
                                 <span><strong>{{ $label }}</strong><small>{{ $text }}</small></span>
                             </a>
@@ -175,23 +176,40 @@
             <div class="rg-mm" data-mm>
                 <button type="button" class="rg-nav {{ $act['trivia'] || $act['map'] ? 'is-active' : '' }}" data-mm-trigger aria-expanded="false" aria-haspopup="true">Why PH? {!! $svg($ico['chev'], 'rg-nav__chev') !!}</button>
                 <div class="rg-mm__panel" data-mm-panel>
-                    <div class="grid grid-cols-12 gap-6">
-                        <a href="{{ route('map.index') }}" class="rg-mm__feature rg-mm__feature--map rg-mm__feature--tall col-span-3">
+                    <div class="rg-why">
+                        <a href="{{ route('map.index') }}" class="rg-mm__feature rg-mm__feature--map rg-mm__feature--tall rg-why__map">
                             <img src="{{ asset('images/ph-map-outline.svg') }}" width="1000" height="1753" alt="" loading="lazy" decoding="async">
                             <span><strong>Philippines Map</strong><small>Tap a province to see its spots, towns, festivals and food</small></span>
                         </a>
-                        <a href="{{ route('trivia.index') }}" class="rg-mm__feature rg-mm__feature--tall col-span-3">
-                            @if($triviaHero)<img{!! \App\Support\Img::attrs($triviaHero, ['sizes' => '300px']) !!} alt="">@endif
-                            <span><strong>Philippines Trivia</strong><small>The facts and rankings that make the islands worth the trip</small></span>
-                        </a>
-                        <div class="col-span-6">
-                            <p class="rg-mm__label">Philippines trivia</p>
-                            <ul class="grid grid-cols-2 gap-x-6 gap-y-0.5 mt-3">
-                                @foreach($triviaPages as $t)
-                                    <li><a href="{{ $t['url'] }}" class="rg-mm__link"><span>{{ $t['label'] }}</span></a></li>
+                        <div class="rg-why__body">
+                            <div class="rg-why__head">
+                                <div>
+                                    <p class="rg-mm__label">Philippines trivia</p>
+                                    <p class="rg-why__lede">{{ $triviaCount }} lists of facts and rankings that make the islands worth the trip, each with its sources</p>
+                                </div>
+                                <a href="{{ route('trivia.index') }}" class="rg-why__all">All trivia {!! $arrow !!}</a>
+                            </div>
+                            <div class="rg-why__groups">
+                                @foreach($triviaGroups as $gName => $items)
+                                    <div>
+                                        <p class="rg-why__glabel">{{ $gName }}</p>
+                                        <ul>
+                                            @foreach($items as $t)
+                                                <li>
+                                                    <a href="{{ $t['url'] }}" class="rg-why__item">
+                                                        @if($t['photo'] !== '' && !\App\Support\GuideHtml::seen($t['photo']))
+                                                            <img{!! \App\Support\Img::attrs($t['photo'], ['sizes' => '48px']) !!} alt="">
+                                                        @else
+                                                            <span class="rg-why__ico rg-why__ico--{{ $loop->parent->index % 3 }}" aria-hidden="true">{!! $svg($whyIco[$loop->parent->index % 3]) !!}</span>
+                                                        @endif
+                                                        <span>{{ $t['label'] }}</span>
+                                                    </a>
+                                                </li>
+                                            @endforeach
+                                        </ul>
+                                    </div>
                                 @endforeach
-                            </ul>
-                            <a href="{{ route('trivia.index') }}" class="rg-mm__more">All Philippines trivia {!! $arrow !!}</a>
+                            </div>
                         </div>
                     </div>
                 </div>

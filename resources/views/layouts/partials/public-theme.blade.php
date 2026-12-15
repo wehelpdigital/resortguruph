@@ -159,6 +159,31 @@
     /* a photo full of its own text (a historical marker plaque): the label sits on a dark plate */
     .rg-mm__feature--plate::after { background: linear-gradient(180deg, rgba(7, 18, 29, .2) 0%, rgba(7, 18, 29, .5) 45%, rgba(7, 18, 29, .9) 100%); }
     .rg-mm__feature--plate > span { left: .55rem; right: .55rem; bottom: .55rem; padding: .6rem .7rem .65rem; border-radius: .8rem; background: rgba(7, 18, 29, .86); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); box-shadow: 0 8px 20px -10px rgba(0, 0, 0, .6); }
+    /* every plate in the row the same height: title up to 2 lines, text up to 3 */
+    .rg-mm__feature--plate > span { height: 7.1rem; overflow: hidden; }
+    .rg-mm__feature--plate strong { font-size: .98rem; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+    .rg-mm__feature--plate small { font-size: .74rem; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+    @media (max-width: 1279px) { .rg-mm__feature--plate > span { height: 4.9rem; } .rg-mm__feature--plate strong { -webkit-line-clamp: 3; } .rg-mm__feature--plate small { display: none; } }
+    /* "Why PH?": the map card beside the trivia lists in three groups */
+    .rg-why { display: grid; grid-template-columns: 16.5rem minmax(0, 1fr); gap: 1.9rem; }
+    .rg-why__map { min-height: 100%; }
+    .rg-why__head { display: flex; align-items: flex-end; justify-content: space-between; gap: 1.25rem; padding-bottom: .95rem; border-bottom: 1px solid #e8eef4; }
+    .rg-why__lede { margin: .35rem 0 0; font-size: .88rem; line-height: 1.45; color: #526375; max-width: 34rem; }
+    .rg-why__all { display: inline-flex; flex: 0 0 auto; align-items: center; gap: .4rem; padding: .55rem 1rem; border-radius: 999px; background: #eaf3fa; color: var(--rg-ocean); font-size: .85rem; font-weight: 700; transition: background .15s; }
+    .rg-why__all:hover { background: #d9eaf6; }
+    .rg-why__all svg { width: .95rem; height: .95rem; }
+    .rg-why__groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem 1.6rem; margin-top: 1.05rem; }
+    .rg-why__glabel { margin: 0 0 .45rem; font-size: .66rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #c2410c; }
+    .rg-why__groups ul { display: grid; gap: .1rem; margin: 0; padding: 0; list-style: none; }
+    .rg-why__item { display: flex; align-items: center; gap: .7rem; padding: .32rem .45rem; margin: 0 -.45rem; border-radius: .8rem; font-size: .88rem; font-weight: 600; line-height: 1.25; color: #1e293b; transition: background .15s, color .15s; }
+    .rg-why__item:hover { background: #f1f6fb; color: var(--rg-ocean); }
+    .rg-why__item img, .rg-why__ico { flex: 0 0 auto; width: 2.6rem; height: 2.6rem; border-radius: .7rem; object-fit: cover; background: #e2e8f0; }
+    .rg-why__item:hover img { box-shadow: 0 0 0 2px #fff, 0 0 0 4px rgba(15, 87, 136, .35); }
+    .rg-why__ico { display: grid; place-items: center; background: linear-gradient(135deg, #0f5788, #1d7fb8 60%, #f2b544); color: #fff; }
+    .rg-why__ico svg { width: 1.1rem; height: 1.1rem; }
+    .rg-why__ico--0 { background: linear-gradient(135deg, #c2410c, #f59e0b); }
+    .rg-why__ico--1 { background: linear-gradient(135deg, #166534, #4d9a3a); }
+    .rg-why__ico--2 { background: linear-gradient(135deg, #0f5788, #2a93cf); }
     .rg-mm__feature--map { background: radial-gradient(circle at 70% 25%, #2a93cf 0%, #13669c 45%, #0a3150 100%); }
     .rg-mm__feature--map img { top: .9rem; height: calc(100% - 4.6rem); object-fit: contain; opacity: .95; }
     .rg-mm__feature--map:hover img { transform: scale(1.04); }

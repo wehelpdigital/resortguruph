@@ -18,6 +18,26 @@ class Trivia
 {
     public const PATH = 'philippines-trivia';
 
+    /** The header's "Why PH?" menu groups the lists; a list not named here goes under the last group. */
+    public const MENU_GROUPS = [
+        'Food and drink' => ['michelin-guide-philippines', 'filipino-food-world-rankings', 'filipino-food-trivia', 'philippine-food-capitals', 'philippine-fruits', 'philippine-coffee-and-cacao'],
+        'Nature and places' => ['philippine-biodiversity', 'wonders-of-the-philippines', 'philippines-nature-world-records', 'philippines-geography-facts', 'oldest-places-in-the-philippines', 'philippines-travel-awards'],
+        'Culture and rankings' => ['philippine-national-symbols', 'filipino-words-and-languages', 'filipino-inventions', 'guinness-world-records-philippines', 'philippines-worlds-50-best'],
+    ];
+
+    /** The lists for the header menu, grouped: [group => [[label, url, photo]]]. */
+    public static function menuGroups(): array
+    {
+        $groups = array_fill_keys(array_keys(self::MENU_GROUPS), []);
+        $last = array_key_last($groups);
+        foreach (self::pages() as $slug => $p) {
+            $g = $last;
+            foreach (self::MENU_GROUPS as $name => $slugs) if (in_array($slug, $slugs, true)) { $g = $name; break; }
+            $groups[$g][] = ['label' => (string) ($p['card_title'] ?? $p['h1']), 'url' => url(self::url($slug)), 'photo' => (string) ($p['hero_photo'] ?? '')];
+        }
+        return array_filter($groups);
+    }
+
     private static ?array $pages = null;
 
     /** All pages, keyed by slug, in hub order. */
