@@ -47,7 +47,15 @@
             }
         ],
         "slug": "monument-for-peace",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q54877699.jpg",
+            "file": "Monument for Peace historical marker.jpg",
+            "author": "Historical Marker Hunter Pilipinas",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Monument_for_Peace_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q46993491": {
         "qid": "Q46993491",
@@ -88,7 +96,15 @@
             }
         ],
         "slug": "first-rizal-monument",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q46993491.jpg",
+            "file": "First Rizal Monument PHC marker.jpg",
+            "author": "Photo: Ralff Nestor Nacor; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:First_Rizal_Monument_PHC_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q46993504": {
         "qid": "Q46993504",
@@ -134,7 +150,15 @@
             }
         ],
         "slug": "martyr-of-camarines-norte",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q46993504.jpg",
+            "file": "Martir ng Camarines Norte NHI historical marker.jpg",
+            "author": "Photo: Ralff Nestor Nacor; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Martir_ng_Camarines_Norte_NHI_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q51452915": {
         "qid": "Q51452915",
@@ -181,7 +205,15 @@
             }
         ],
         "slug": "jose-ma-panganiban-y-enverga",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q51452915.jpg",
+            "file": "Jose Maria Panganiban historical marker in Jose Panganiban, Camarines Norte.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Jose_Maria_Panganiban_historical_marker_in_Jose_Panganiban,_Camarines_Norte.jpg",
+            "kind": "marker"
+        }
     },
     "Q61961845": {
         "qid": "Q61961845",
@@ -269,7 +301,15 @@
             }
         ],
         "slug": "birthplace-of-wenceslao-q-vinzons",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q61960136.jpg",
+            "file": "Birthplace of Wenceslao Q. Vinzons historical marker.jpg",
+            "author": "Historical Marker Hunter Pilipinas",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Birthplace_of_Wenceslao_Q._Vinzons_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q130413058": {
         "qid": "Q130413058",
@@ -356,6 +396,14 @@
             }
         ],
         "slug": "saint-peter-the-apostle-church",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q61960024.jpg",
+            "file": "Saint Peter the Apostle Church.jpg",
+            "author": "Historical Marker Hunter Pilipinas",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Saint_Peter_the_Apostle_Church.jpg",
+            "kind": "marker"
+        }
     }
 }

@@ -909,7 +909,15 @@
             }
         ],
         "slug": "supreme-court-of-the-philippines-building-in-baguio",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q142294494.jpg",
+            "file": "SC Baguio Building with NHCP historical marker - SC.jpg",
+            "author": "Supreme Court of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:SC_Baguio_Building_with_NHCP_historical_marker_-_SC.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q55111177": {
         "qid": "Q55111177",
@@ -956,7 +964,15 @@
             }
         ],
         "slug": "united-church-of-christ-in-the-philippines",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55111177.jpg",
+            "file": "UCCP - Baguio City.jpg",
+            "author": "Bap Flores",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:UCCP_-_Baguio_City.jpg",
+            "kind": "marker"
+        }
     },
     "Q58068622": {
         "qid": "Q58068622",
@@ -1000,7 +1016,15 @@
             }
         ],
         "slug": "united-states-embassy-residence-baguio",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q58068622.jpg",
+            "file": "United States Embassy Residence Baguio historical marker.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:United_States_Embassy_Residence_Baguio_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q58065681": {
         "qid": "Q58065681",
@@ -1045,6 +1069,14 @@
             }
         ],
         "slug": "benguet-state-university",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q58065681.jpg",
+            "file": "Benguet State University historical marker.jpg",
+            "author": "Photo: JMCapunitan; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Benguet_State_University_historical_marker.jpg",
+            "kind": "marker"
+        }
     }
 }

@@ -160,7 +160,7 @@
                             ['Cultures to Meet', route('cultures.index'), 'The peoples and traditions of the islands', 'cultures/ifugao-1.jpg'],
                             ['What to Buy', route('buys.index'), 'Pasalubong and where to find it', 'buys/guimaras-mangoes-2.jpg'],
                             ['Trace History', route('history.index'), 'Magellan, the Katipunan and heroes\' houses on a map', 'places/blood-compact-shrine-tagbilaran-panglao-bohol.jpg'],
-                            ['Historical Markers', route('markers.index'), 'Every marker of the islands on one map, with its story', \App\Services\HistoricalMarkers::MENU_PHOTO],
+                            ['Historical Markers', route('markers.index'), 'Every marker of the islands on one map, with its story', \App\Services\HistoricalMarkers::menuPhoto()],
                         ] as [$label, $href, $text, $photo])
                             <a href="{{ $href }}" class="rg-mm__feature rg-mm__feature--tall">
                                 <img{!! \App\Support\Img::attrs($img($photo), ['sizes' => '300px']) !!} alt="">

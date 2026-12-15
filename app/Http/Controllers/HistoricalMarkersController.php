@@ -42,6 +42,10 @@ class HistoricalMarkersController extends Controller
     public function show(string $province, string $slug)
     {
         $m = HistoricalMarkers::find($province, $slug);
+        if (!$m && ($to = HistoricalMarkers::movedTo($province, $slug))) {
+            [$p, $s] = explode('/', $to, 2);
+            return redirect(HistoricalMarkers::url($p, $s), 301);
+        }
         abort_unless($m, 404);
 
         return view('markers.show', [

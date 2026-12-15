@@ -44,7 +44,15 @@
             }
         ],
         "slug": "camp-kasisang",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q124985322.jpg",
+            "file": "Kampo Kasisang NHCP Marker.jpg",
+            "author": "Bap Flores",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Kampo_Kasisang_NHCP_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q133444522": {
         "qid": "Q133444522",
@@ -90,6 +98,14 @@
             }
         ],
         "slug": "capitol-of-bukidnon",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q133444522.jpg",
+            "file": "Bukidnon Capitol Marker.jpg",
+            "author": "Bap Flores",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Bukidnon_Capitol_Marker.jpg",
+            "kind": "marker"
+        }
     }
 }

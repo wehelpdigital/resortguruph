@@ -41,7 +41,15 @@
             }
         ],
         "slug": "church-of-camalaniugan",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q52387913.jpg",
+            "file": "Church of Camalaniugan Cagayan.jpg",
+            "author": "Historical Marker Hunter Pilipinas",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Church_of_Camalaniugan_Cagayan.jpg",
+            "kind": "marker"
+        }
     },
     "Q54803647": {
         "qid": "Q54803647",
@@ -91,7 +99,15 @@
             }
         ],
         "slug": "church-of-iguig",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q54803647.jpg",
+            "file": "Church of Iguig historical marker.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Church_of_Iguig_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q54803203": {
         "qid": "Q54803203",
@@ -138,7 +154,15 @@
             }
         ],
         "slug": "lalloc-nueva-segovia",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q54803203.jpg",
+            "file": "Lallo Church Marker - Flickr (cropped).jpg",
+            "author": "Yvette Tan",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Lallo_Church_Marker_-_Flickr_(cropped).jpg",
+            "kind": "marker"
+        }
     },
     "Q54803536": {
         "qid": "Q54803536",
@@ -177,7 +201,15 @@
         ],
         "commemorates": [],
         "slug": "lalloc-tocolana",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q54803536.jpg",
+            "file": "Main door and historical markers of Lal-lo Church.jpg",
+            "author": "Patrickroque01",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Main_door_and_historical_markers_of_Lal-lo_Church.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q54803613": {
         "qid": "Q54803613",
@@ -267,7 +299,15 @@
             }
         ],
         "slug": "cape-engano-lighthouse",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q37713611.jpg",
+            "file": "Cape Engano Lighthouse Historical Marker (cropped).jpg",
+            "author": "Ervin Malicdem",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Cape_Engano_Lighthouse_Historical_Marker_(cropped).jpg",
+            "kind": "marker"
+        }
     },
     "Q53360187": {
         "qid": "Q53360187",
@@ -308,7 +348,15 @@
         ],
         "commemorates": [],
         "slug": "chapel-of-san-jacinto",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q53360187.jpg",
+            "file": "Kapilya ng San Jacinto NHI historical marker.jpg",
+            "author": "Photo: Ralff Nestor Nacor; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Kapilya_ng_San_Jacinto_NHI_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q119720562": {
         "qid": "Q119720562",
@@ -355,7 +403,15 @@
             }
         ],
         "slug": "jose-rizal",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q119720562.jpg",
+            "file": "Jose Rizal Historical Marker, Tuguegarao City.jpg",
+            "author": "Ralff Nestor Nacor",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Jose_Rizal_Historical_Marker,_Tuguegarao_City.jpg",
+            "kind": "marker"
+        }
     },
     "Q55100634": {
         "qid": "Q55100634",
@@ -400,7 +456,15 @@
             }
         ],
         "slug": "st-paul-university-philippines",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55100634.jpg",
+            "file": "St. Paul University Philippines NHCP Marker.jpg",
+            "author": "Tabunon",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:St._Paul_University_Philippines_NHCP_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q52399087": {
         "qid": "Q52399087",
@@ -447,6 +511,14 @@
             }
         ],
         "slug": "the-cathedral-of-tuguegarao",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q52399087.jpg",
+            "file": "Ang Katedral ng Tuguegarao NHI historical marker.jpg",
+            "author": "Photo: Ralff Nestor Nacor; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Ang_Katedral_ng_Tuguegarao_NHI_historical_marker.jpg",
+            "kind": "marker"
+        }
     }
 }

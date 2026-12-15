@@ -24,6 +24,9 @@ class HistoricalMarkers
     public const ABROAD = 'outside-the-philippines';
     /** The photo of the header's Things to Do card (under storage/rg-media). */
     public const MENU_PHOTO = 'markers/q44807646.jpg';
+    /** Its province (the Fall of Bataan marker), whose pages show that photo or its thumbnail, and the card's photo there. */
+    public const MENU_PHOTO_PROVINCE = 'bataan';
+    public const MENU_PHOTO_ALT = 'markers/q24733593.jpg';
     /** The marker whose photo heads the hub (Ang Basilika ng Taal, 1986). */
     public const HUB_HERO = 'Q24733593';
 
@@ -73,10 +76,25 @@ class HistoricalMarkers
         return self::$prov[$prov];
     }
 
+    /** The Things to Do menu card photo, never one the page itself shows. */
+    public static function menuPhoto(): string
+    {
+        $path = '/' . trim(request()->path(), '/');
+        if (str_starts_with($path . '/', self::url(self::MENU_PHOTO_PROVINCE) . '/')) return self::MENU_PHOTO_ALT;
+        return \App\Support\GuideHtml::seen('/storage/' . self::MENU_PHOTO) ? self::MENU_PHOTO_ALT : self::MENU_PHOTO;
+    }
+
     public static function find(string $prov, string $slug): ?array
     {
         foreach (self::inProvince($prov) as $m) if (($m['slug'] ?? '') === $slug) return $m;
         return null;
+    }
+
+    /** Where a marker page moved to ("province/slug"), when a rebuild corrected its province. */
+    public static function movedTo(string $prov, string $slug): ?string
+    {
+        $to = self::index()['moved'][$prov . '/' . $slug] ?? null;
+        return is_string($to) ? $to : null;
     }
 
     /** Wikidata ids with a researched write-up (verdict ok). */

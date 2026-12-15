@@ -44,7 +44,15 @@
             }
         ],
         "slug": "church-of-pan-ay",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q54888799.jpg",
+            "file": "Church of Pan-ay historical marker.jpg",
+            "author": "Photo: Bukidisarog; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Church_of_Pan-ay_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q54888960": {
         "qid": "Q54888960",
@@ -133,7 +141,15 @@
             }
         ],
         "slug": "capitol-of-capiz",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q111995052.jpg",
+            "file": "Kapitolyo ng Capiz NHCP historical marker.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Kapitolyo_ng_Capiz_NHCP_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q63383028": {
         "qid": "Q63383028",
@@ -180,7 +196,15 @@
             }
         ],
         "slug": "filamer-christian-university",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q63383028.jpg",
+            "file": "Filamer Christian University NHCP historical marker.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Filamer_Christian_University_NHCP_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q55157479": {
         "qid": "Q55157479",
@@ -227,6 +251,14 @@
             }
         ],
         "slug": "manuel-acuna-roxas",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55157479.jpg",
+            "file": "Manuel Acuña Roxas NHCP historical marker (Roxas City).jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Manuel_Acu%C3%B1a_Roxas_NHCP_historical_marker_(Roxas_City).jpg",
+            "kind": "marker"
+        }
     }
 }

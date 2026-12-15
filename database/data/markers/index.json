@@ -41,7 +41,7 @@
         "bataan": {
             "name": "Bataan",
             "region": "Central Luzon",
-            "count": 18
+            "count": 20
         },
         "batanes": {
             "name": "Batanes",
@@ -286,7 +286,7 @@
         "pampanga": {
             "name": "Pampanga",
             "region": "Central Luzon",
-            "count": 65
+            "count": 63
         },
         "pangasinan": {
             "name": "Pangasinan",
@@ -1289,6 +1289,36 @@
             "date": "2007",
             "lang": "tl",
             "photo": "/storage/rg-media/markers/q44989612.jpg"
+        },
+        {
+            "qid": "Q55724524",
+            "slug": "bataan-and-democracy",
+            "province": "bataan",
+            "name": "Bataan and Democracy",
+            "title": "Bataan and Democracy",
+            "town": "Hermosa",
+            "x": 369.18,
+            "y": 677.66,
+            "lat": 14.870369,
+            "lng": 120.499533,
+            "date": "1948",
+            "lang": "en",
+            "photo": null
+        },
+        {
+            "qid": "Q64815279",
+            "slug": "church-of-hermosa",
+            "province": "bataan",
+            "name": "Church of Hermosa",
+            "title": "Church of Hermosa",
+            "town": "Hermosa",
+            "x": 370.07,
+            "y": 681.94,
+            "lat": 14.82999,
+            "lng": 120.50818,
+            "date": "1939",
+            "lang": "en",
+            "photo": null
         },
         {
             "qid": "Q50085885",
@@ -2413,7 +2443,7 @@
             "lng": 120.60079,
             "date": "2026-08-24",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q142294494.jpg"
         },
         {
             "qid": "Q55111177",
@@ -2428,7 +2458,7 @@
             "lng": 120.59279,
             "date": "2012-02-11",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q55111177.jpg"
         },
         {
             "qid": "Q58068622",
@@ -2443,7 +2473,7 @@
             "lng": 120.619479,
             "date": "2005-09-03",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q58068622.jpg"
         },
         {
             "qid": "Q58065681",
@@ -2458,7 +2488,7 @@
             "lng": 120.590483,
             "date": "2016-09-27",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q58065681.jpg"
         },
         {
             "qid": "Q28912690",
@@ -2473,7 +2503,7 @@
             "lng": 124.47981,
             "date": "2008-09-10",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q28912690.jpg"
         },
         {
             "qid": "Q34999670",
@@ -2488,7 +2518,7 @@
             "lng": 123.957513,
             "date": "2014",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q34999670.jpg"
         },
         {
             "qid": "Q35000752",
@@ -2503,7 +2533,7 @@
             "lng": 123.91215,
             "date": "1995",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q35000752.jpg"
         },
         {
             "qid": "Q31440525",
@@ -2518,7 +2548,7 @@
             "lng": 123.973681,
             "date": "1953",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q31440525.jpg"
         },
         {
             "qid": "Q61723810",
@@ -2533,7 +2563,7 @@
             "lng": 124.19911,
             "date": "2018-01-16",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q61723810.jpg"
         },
         {
             "qid": "Q31770524",
@@ -2548,7 +2578,7 @@
             "lng": 124.18406,
             "date": "1955",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q31770524.jpg"
         },
         {
             "qid": "Q31766805",
@@ -2563,7 +2593,7 @@
             "lng": 123.86509,
             "date": "2009",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q31766805.jpg"
         },
         {
             "qid": "Q31764159",
@@ -2578,7 +2608,7 @@
             "lng": 123.86522,
             "date": "2009",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q31764159.jpg"
         },
         {
             "qid": "Q35004190",
@@ -2608,7 +2638,7 @@
             "lng": 124.068302,
             "date": "2015-03-10",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q35006081.jpg"
         },
         {
             "qid": "Q35007957",
@@ -2623,7 +2653,7 @@
             "lng": 124.369821,
             "date": "2015-03-10",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q35007957.jpg"
         },
         {
             "qid": "Q34995138",
@@ -2638,7 +2668,7 @@
             "lng": 124.3699,
             "date": "1958",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q34995138.jpg"
         },
         {
             "qid": "Q35093587",
@@ -2653,7 +2683,7 @@
             "lng": 124.012055,
             "date": "2004",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q35093587.jpg"
         },
         {
             "qid": "Q62070435",
@@ -2683,7 +2713,7 @@
             "lng": 123.99882,
             "date": "2006",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q34998485.jpg"
         },
         {
             "qid": "Q31440656",
@@ -2698,7 +2728,7 @@
             "lng": 124.03158,
             "date": "1999",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q31440656.jpg"
         },
         {
             "qid": "Q108571560",
@@ -2713,7 +2743,7 @@
             "lng": 123.79294,
             "date": "2021-09-07",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q108571560.jpg"
         },
         {
             "qid": "Q106678636",
@@ -2743,7 +2773,7 @@
             "lng": 123.843514,
             "date": "2009",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q35009205.jpg"
         },
         {
             "qid": "Q31440586",
@@ -2758,7 +2788,7 @@
             "lng": 123.79026,
             "date": "2009",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q31440586.jpg"
         },
         {
             "qid": "Q31440620",
@@ -2773,7 +2803,7 @@
             "lng": 123.88035,
             "date": "1941",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q31440620.jpg"
         },
         {
             "qid": "Q28858149",
@@ -2788,7 +2818,7 @@
             "lng": 123.8581,
             "date": "2009",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q28858149.jpg"
         },
         {
             "qid": "Q126210114",
@@ -2803,7 +2833,7 @@
             "lng": 123.85595,
             "date": "2024-05-30",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q126210114.jpg"
         },
         {
             "qid": "Q31440688",
@@ -2818,7 +2848,7 @@
             "lng": 123.85588,
             "date": "1953",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q31440688.jpg"
         },
         {
             "qid": "Q56070804",
@@ -2878,7 +2908,7 @@
             "lng": 123.962821,
             "date": "2015-03-09",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q35096899.jpg"
         },
         {
             "qid": "Q124985322",
@@ -2893,7 +2923,7 @@
             "lng": 125.12626,
             "date": "2024-03-07",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q124985322.jpg"
         },
         {
             "qid": "Q133444522",
@@ -2908,7 +2938,7 @@
             "lng": 125.133442,
             "date": "2025-03-20",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q133444522.jpg"
         },
         {
             "qid": "Q139669540",
@@ -2938,7 +2968,7 @@
             "lng": 120.89557,
             "date": "1949",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q55717576.jpg"
         },
         {
             "qid": "Q123954195",
@@ -2953,7 +2983,7 @@
             "lng": 120.90077,
             "date": "2023-08-28",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q123954195.jpg"
         },
         {
             "qid": "Q106981075",
@@ -2968,7 +2998,7 @@
             "lng": 120.899239,
             "date": "2021-05-26",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q106981075.jpg"
         },
         {
             "qid": "Q55718778",
@@ -2983,7 +3013,7 @@
             "lng": 120.902581,
             "date": "1982",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q55718778.jpg"
         },
         {
             "qid": "Q55719191",
@@ -2998,7 +3028,7 @@
             "lng": 120.902964,
             "date": "1953",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q55719191.jpg"
         },
         {
             "qid": "Q63992635",
@@ -3013,7 +3043,7 @@
             "lng": 120.90311,
             "date": "2019-05-23",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q63992635.jpg"
         },
         {
             "qid": "Q41995081",
@@ -3028,7 +3058,7 @@
             "lng": 120.8755,
             "date": "1948",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q41995081.jpg"
         },
         {
             "qid": "Q41998118",
@@ -3043,7 +3073,7 @@
             "lng": 120.86896,
             "date": "2012-01-17",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q41998118.jpg"
         },
         {
             "qid": "Q57613584",
@@ -3058,7 +3088,7 @@
             "lng": 120.87684,
             "date": "2014-01-29",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q57613584.jpg"
         },
         {
             "qid": "Q123858758",
@@ -3073,7 +3103,7 @@
             "lng": 120.87944,
             "date": "2023-11-23",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q123858758.jpg"
         },
         {
             "qid": "Q44303134",
@@ -3088,7 +3118,7 @@
             "lng": 120.87942,
             "date": "2007",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q44303134.jpg"
         },
         {
             "qid": "Q113131494",
@@ -3103,7 +3133,7 @@
             "lng": 120.9184,
             "date": "2022-07-17",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q113131494.jpg"
         },
         {
             "qid": "Q41657997",
@@ -3118,7 +3148,7 @@
             "lng": 120.91839,
             "date": "2012-08-02",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q41657997.jpg"
         },
         {
             "qid": "Q55716666",
@@ -3133,7 +3163,7 @@
             "lng": 120.909756,
             "date": "1960",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q55716666.jpg"
         },
         {
             "qid": "Q64826653",
@@ -3148,7 +3178,7 @@
             "lng": 120.76876,
             "date": "2019-06-24",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q64826653.jpg"
         },
         {
             "qid": "Q55713585",
@@ -3163,7 +3193,7 @@
             "lng": 120.733889,
             "date": "1981-04-05",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q55713585.jpg"
         },
         {
             "qid": "Q129081286",
@@ -3178,7 +3208,7 @@
             "lng": 120.733824,
             "date": "2024-08-14",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q129081286.jpg"
         },
         {
             "qid": "Q129145394",
@@ -3193,7 +3223,7 @@
             "lng": 120.814137,
             "date": "2024-08-15",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q129145394.jpg"
         },
         {
             "qid": "Q138341915",
@@ -3208,7 +3238,7 @@
             "lng": 120.81438,
             "date": "2026-01-23",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q138341915.jpg"
         },
         {
             "qid": "Q55231219",
@@ -3223,7 +3253,7 @@
             "lng": 120.81149,
             "date": "1990-06-11",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q55231219.jpg"
         },
         {
             "qid": "Q111288741",
@@ -3238,7 +3268,7 @@
             "lng": 120.81137,
             "date": "2022-03-14",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q111288741.jpg"
         },
         {
             "qid": "Q41643044",
@@ -3253,7 +3283,7 @@
             "lng": 120.81257,
             "date": "1940",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q41643044.jpg"
         },
         {
             "qid": "Q41645242",
@@ -3268,7 +3298,7 @@
             "lng": 120.81255,
             "date": "1976",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q41645242.jpg"
         },
         {
             "qid": "Q56669001",
@@ -3283,7 +3313,7 @@
             "lng": 120.813057,
             "date": "2012",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q56669001.jpg"
         },
         {
             "qid": "Q57610642",
@@ -3298,7 +3328,7 @@
             "lng": 120.812745,
             "date": "1969",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q57610642.jpg"
         },
         {
             "qid": "Q130599739",
@@ -3313,7 +3343,7 @@
             "lng": 120.838226,
             "date": "2007-12-12",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q130599739.jpg"
         },
         {
             "qid": "Q54864143",
@@ -3328,7 +3358,7 @@
             "lng": 120.83616,
             "date": "1956-09-15",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q54864143.jpg"
         },
         {
             "qid": "Q57613785",
@@ -3343,7 +3373,7 @@
             "lng": 120.81081,
             "date": "2012-07-28",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q57613785.jpg"
         },
         {
             "qid": "Q55774782",
@@ -3358,7 +3388,7 @@
             "lng": 120.812653,
             "date": "2008",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q55774782.jpg"
         },
         {
             "qid": "Q124081660",
@@ -3373,7 +3403,7 @@
             "lng": 120.81156,
             "date": "2023-09-10",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q124081660.jpg"
         },
         {
             "qid": "Q138720626",
@@ -3388,7 +3418,7 @@
             "lng": 120.83887,
             "date": "2026-03-10",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q138720626.jpg"
         },
         {
             "qid": "Q80433707",
@@ -3403,7 +3433,7 @@
             "lng": 120.81248,
             "date": "1969-01-23",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q80433707.jpg"
         },
         {
             "qid": "Q55233733",
@@ -3418,7 +3448,7 @@
             "lng": 120.81155,
             "date": "1956-09-15",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q55233733.jpg"
         },
         {
             "qid": "Q55230875",
@@ -3433,7 +3463,7 @@
             "lng": 120.81044,
             "date": "2008",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q55230875.jpg"
         },
         {
             "qid": "Q57610349",
@@ -3448,7 +3478,7 @@
             "lng": 120.809754,
             "date": "1961-06-20",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q57610349.jpg"
         },
         {
             "qid": "Q57615594",
@@ -3463,7 +3493,7 @@
             "lng": 120.948532,
             "date": "1997",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q57615594.jpg"
         },
         {
             "qid": "Q41743750",
@@ -3478,7 +3508,7 @@
             "lng": 120.95705,
             "date": "1939",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q41743750.jpg"
         },
         {
             "qid": "Q57614508",
@@ -3493,7 +3523,7 @@
             "lng": 121.146673,
             "date": "2005-05-19",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q57614508.jpg"
         },
         {
             "qid": "Q54401768",
@@ -3508,7 +3538,7 @@
             "lng": 120.936764,
             "date": "1984",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q54401768.jpg"
         },
         {
             "qid": "Q41646542",
@@ -3523,7 +3553,7 @@
             "lng": 120.93556,
             "date": "1973-05-19",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q41646542.jpg"
         },
         {
             "qid": "Q57614275",
@@ -3538,7 +3568,7 @@
             "lng": 120.98119,
             "date": "1968",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q57614275.jpg"
         },
         {
             "qid": "Q57614883",
@@ -3553,7 +3583,7 @@
             "lng": 120.85285,
             "date": "1999-04-23",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q57614883.jpg"
         },
         {
             "qid": "Q42889907",
@@ -3568,7 +3598,7 @@
             "lng": 120.85978,
             "date": "1961",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q42889907.jpg"
         },
         {
             "qid": "Q106917317",
@@ -3583,7 +3613,7 @@
             "lng": 120.84882,
             "date": "2021-05-15",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q106917317.jpg"
         },
         {
             "qid": "Q133812358",
@@ -3598,7 +3628,7 @@
             "lng": 121.04785,
             "date": "2025-02-13",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q133812358.jpg"
         },
         {
             "qid": "Q57614305",
@@ -3613,7 +3643,7 @@
             "lng": 121.07,
             "date": "1973-12-14",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q57614305.jpg"
         },
         {
             "qid": "Q54860599",
@@ -3628,7 +3658,7 @@
             "lng": 120.9768,
             "date": "2018-05-03",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q54860599.jpg"
         },
         {
             "qid": "Q43590262",
@@ -3643,7 +3673,7 @@
             "lng": 120.967787,
             "date": "1962-10-17",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q43590262.jpg"
         },
         {
             "qid": "Q57612467",
@@ -3658,7 +3688,7 @@
             "lng": 120.979635,
             "date": "1974-02-24",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q57612467.jpg"
         },
         {
             "qid": "Q43442579",
@@ -3673,7 +3703,7 @@
             "lng": 120.97562,
             "date": "1963-06-20",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q43442579.jpg"
         },
         {
             "qid": "Q43633671",
@@ -3688,7 +3718,7 @@
             "lng": 120.97096,
             "date": "2009",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q43633671.jpg"
         },
         {
             "qid": "Q55757058",
@@ -3703,7 +3733,7 @@
             "lng": 120.973699,
             "date": "1979",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q55757058.jpg"
         },
         {
             "qid": "Q51168711",
@@ -3718,7 +3748,7 @@
             "lng": 120.9633,
             "date": "1997-11-30",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q51168711.jpg"
         },
         {
             "qid": "Q113549920",
@@ -3733,7 +3763,7 @@
             "lng": 120.9439,
             "date": "2022-08-17",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q113549920.jpg"
         },
         {
             "qid": "Q57615171",
@@ -3748,7 +3778,7 @@
             "lng": 120.968007,
             "date": "2008",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q57615171.jpg"
         },
         {
             "qid": "Q57612129",
@@ -3763,7 +3793,7 @@
             "lng": 120.963122,
             "date": "1939",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q57612129.jpg"
         },
         {
             "qid": "Q57612660",
@@ -3778,7 +3808,7 @@
             "lng": 120.962732,
             "date": "1964",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q57612660.jpg"
         },
         {
             "qid": "Q57612817",
@@ -3793,7 +3823,7 @@
             "lng": 120.962517,
             "date": "1964",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q57612817.jpg"
         },
         {
             "qid": "Q52387913",
@@ -3808,7 +3838,7 @@
             "lng": 121.67581,
             "date": "1939",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q52387913.jpg"
         },
         {
             "qid": "Q54803647",
@@ -3823,7 +3853,7 @@
             "lng": 121.73477,
             "date": "1939",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q54803647.jpg"
         },
         {
             "qid": "Q54803203",
@@ -3838,7 +3868,7 @@
             "lng": 121.66124,
             "date": "1939",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q54803203.jpg"
         },
         {
             "qid": "Q54803536",
@@ -3853,7 +3883,7 @@
             "lng": 121.661264,
             "date": "1939",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q54803536.jpg"
         },
         {
             "qid": "Q54803613",
@@ -3883,7 +3913,7 @@
             "lng": 122.137697,
             "date": "2009",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q37713611.jpg"
         },
         {
             "qid": "Q53360187",
@@ -3898,7 +3928,7 @@
             "lng": 121.725118,
             "date": "1982",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q53360187.jpg"
         },
         {
             "qid": "Q119720562",
@@ -3913,7 +3943,7 @@
             "lng": 121.73021,
             "date": "2023-06-19",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q119720562.jpg"
         },
         {
             "qid": "Q55100634",
@@ -3928,7 +3958,7 @@
             "lng": 121.72498,
             "date": "2014-02-11",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q55100634.jpg"
         },
         {
             "qid": "Q52399087",
@@ -3943,7 +3973,7 @@
             "lng": 121.73051,
             "date": "1982-07-15",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q52399087.jpg"
         },
         {
             "qid": "Q54877699",
@@ -3958,7 +3988,7 @@
             "lng": 122.95421,
             "date": "1980",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q54877699.jpg"
         },
         {
             "qid": "Q46993491",
@@ -3973,7 +4003,7 @@
             "lng": 122.95455,
             "date": "1961",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q46993491.jpg"
         },
         {
             "qid": "Q46993504",
@@ -3988,7 +4018,7 @@
             "lng": 122.95433,
             "date": "1992-06-23",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q46993504.jpg"
         },
         {
             "qid": "Q51452915",
@@ -4003,7 +4033,7 @@
             "lng": 122.69172,
             "date": "1985-02-01",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q51452915.jpg"
         },
         {
             "qid": "Q61961845",
@@ -4033,7 +4063,7 @@
             "lng": 122.906639,
             "date": "1950",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q61960136.jpg"
         },
         {
             "qid": "Q130413058",
@@ -4063,7 +4093,7 @@
             "lng": 122.906886,
             "date": "1980",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q61960024.jpg"
         },
         {
             "qid": "Q56668977",
@@ -4078,7 +4108,7 @@
             "lng": 123.366281,
             "date": "1939",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q56668977.jpg"
         },
         {
             "qid": "Q56668864",
@@ -4093,7 +4123,7 @@
             "lng": 123.365889,
             "date": "1988-04-23",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q56668864.jpg"
         },
         {
             "qid": "Q63037074",
@@ -4108,7 +4138,7 @@
             "lng": 123.51737,
             "date": "1938",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q63037074.jpg"
         },
         {
             "qid": "Q43223320",
@@ -4123,7 +4153,7 @@
             "lng": 123.27756,
             "date": "1939",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q43223320.jpg"
         },
         {
             "qid": "Q56696624",
@@ -4138,7 +4168,7 @@
             "lng": 123.215829,
             "date": "1939",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q56696624.jpg"
         },
         {
             "qid": "Q36178435",
@@ -4153,7 +4183,7 @@
             "lng": 123.201255,
             "date": "1979",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q36178435.jpg"
         },
         {
             "qid": "Q115137718",
@@ -4168,7 +4198,7 @@
             "lng": 123.170203,
             "date": "2022-11-09",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q115137718.jpg"
         },
         {
             "qid": "Q56697153",
@@ -4183,7 +4213,7 @@
             "lng": 123.102585,
             "date": "2017-03-08",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q56697153.jpg"
         },
         {
             "qid": "Q63036910",
@@ -4198,7 +4228,7 @@
             "lng": 123.41276,
             "date": "1939",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q63036910.jpg"
         },
         {
             "qid": "Q43222507",
@@ -4213,7 +4243,7 @@
             "lng": 123.41653,
             "date": "2000",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q43222507.jpg"
         },
         {
             "qid": "Q56696692",
@@ -4228,7 +4258,7 @@
             "lng": 123.189822,
             "date": "1939",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q56696692.jpg"
         },
         {
             "qid": "Q61483889",
@@ -4243,7 +4273,7 @@
             "lng": 123.17739,
             "date": "1939",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q61483889.jpg"
         },
         {
             "qid": "Q63036559",
@@ -4258,7 +4288,7 @@
             "lng": 123.37291,
             "date": "1939",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q63036559.jpg"
         },
         {
             "qid": "Q24189287",
@@ -4273,7 +4303,7 @@
             "lng": 123.18718,
             "date": "1950",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q24189287.jpg"
         },
         {
             "qid": "Q24188864",
@@ -4288,7 +4318,7 @@
             "lng": 123.19545,
             "date": "1940",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q24188864.jpg"
         },
         {
             "qid": "Q41212768",
@@ -4303,7 +4333,7 @@
             "lng": 123.186169,
             "date": "1972-12-15",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q41212768.jpg"
         },
         {
             "qid": "Q135476523",
@@ -4318,7 +4348,7 @@
             "lng": 123.18619,
             "date": "1950",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q135476523.jpg"
         },
         {
             "qid": "Q24188594",
@@ -4333,7 +4363,7 @@
             "lng": 123.18786,
             "date": "1939",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q24188594.jpg"
         },
         {
             "qid": "Q24243017",
@@ -4348,7 +4378,7 @@
             "lng": 123.18593,
             "date": "1982",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q24243017.jpg"
         },
         {
             "qid": "Q24189973",
@@ -4363,7 +4393,7 @@
             "lng": 123.18659,
             "date": "1988",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q24189973.jpg"
         },
         {
             "qid": "Q52684188",
@@ -4378,7 +4408,7 @@
             "lng": 123.197211,
             "date": "2017-08-18",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q52684188.jpg"
         },
         {
             "qid": "Q27043938",
@@ -4393,7 +4423,7 @@
             "lng": 123.18955,
             "date": "2016-02-01",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q27043938.jpg"
         },
         {
             "qid": "Q63230220",
@@ -4408,7 +4438,7 @@
             "lng": 123.18625,
             "date": "1939",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q63230220.jpg"
         },
         {
             "qid": "Q126721652",
@@ -4423,7 +4453,7 @@
             "lng": 123.18417,
             "date": "1972-12-15",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q126721652.jpg"
         },
         {
             "qid": "Q63225431",
@@ -4438,7 +4468,7 @@
             "lng": 123.18777,
             "date": "2019-01-30",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q63225431.jpg"
         },
         {
             "qid": "Q24237251",
@@ -4453,7 +4483,7 @@
             "lng": 123.1842,
             "date": "2008",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q24237251.jpg"
         },
         {
             "qid": "Q54888799",
@@ -4468,7 +4498,7 @@
             "lng": 122.79391,
             "date": "1997-12-06",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q54888799.jpg"
         },
         {
             "qid": "Q54888960",
@@ -4498,7 +4528,7 @@
             "lng": 122.7538,
             "date": "2022-04-22",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q111995052.jpg"
         },
         {
             "qid": "Q63383028",
@@ -4513,7 +4543,7 @@
             "lng": 122.751754,
             "date": "2014-10-08",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q63383028.jpg"
         },
         {
             "qid": "Q55157479",
@@ -4528,7 +4558,7 @@
             "lng": 122.75207,
             "date": "2011",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q55157479.jpg"
         },
         {
             "qid": "Q46540162",
@@ -4558,7 +4588,7 @@
             "lng": 124.29698,
             "date": "2022-05-17",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q112238454.jpg"
         },
         {
             "qid": "Q55346594",
@@ -4573,7 +4603,7 @@
             "lng": 120.92158,
             "date": "1984",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q55346594.jpg"
         },
         {
             "qid": "Q55347047",
@@ -4588,7 +4618,7 @@
             "lng": 120.922044,
             "date": "1992",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q55347047.jpg"
         },
         {
             "qid": "Q55938921",
@@ -4603,7 +4633,7 @@
             "lng": 120.94278,
             "date": "2018-08-01",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q55938921.jpg"
         },
         {
             "qid": "Q121078344",
@@ -4618,7 +4648,7 @@
             "lng": 120.9428,
             "date": "2023-08-01",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q121078344.jpg"
         },
         {
             "qid": "Q111235446",
@@ -4633,7 +4663,7 @@
             "lng": 120.94002,
             "date": "2022-03-02",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q111235446.jpg"
         },
         {
             "qid": "Q140317682",
@@ -4648,7 +4678,7 @@
             "lng": 120.966212,
             "date": "2026-06-23",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q140317682.jpg"
         },
         {
             "qid": "Q107795354",
@@ -4663,7 +4693,7 @@
             "lng": 120.93979,
             "date": "2021-08-02",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q107795354.jpg"
         },
         {
             "qid": "Q137942414",
@@ -4678,7 +4708,7 @@
             "lng": 120.94209,
             "date": "2026-01-27",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q137942414.jpg"
         },
         {
             "qid": "Q41141358",
@@ -4693,7 +4723,7 @@
             "lng": 120.94282,
             "date": "1956",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q41141358.jpg"
         },
         {
             "qid": "Q45206250",
@@ -4708,7 +4738,7 @@
             "lng": 120.97537,
             "date": "2017-12-01",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q45206250.jpg"
         },
         {
             "qid": "Q32093140",
@@ -4723,7 +4753,7 @@
             "lng": 120.96625,
             "date": "1952",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q32093140.jpg"
         },
         {
             "qid": "Q60496761",
@@ -4738,7 +4768,7 @@
             "lng": 120.89708,
             "date": "2002-06-19",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q60496761.jpg"
         },
         {
             "qid": "Q54943720",
@@ -4753,7 +4783,7 @@
             "lng": 120.90915,
             "date": "1991-11-17",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q54943720.jpg"
         },
         {
             "qid": "Q52773904",
@@ -4768,7 +4798,7 @@
             "lng": 120.58853,
             "date": "1949",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q52773904.jpg"
         },
         {
             "qid": "Q55088581",
@@ -4783,7 +4813,7 @@
             "lng": 120.8877,
             "date": "1955",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q55088581.jpg"
         },
         {
             "qid": "Q63432784",
@@ -4798,7 +4828,7 @@
             "lng": 120.896926,
             "date": "1990-08-30",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q63432784.jpg"
         },
         {
             "qid": "Q45312720",
@@ -4813,7 +4843,7 @@
             "lng": 120.89264,
             "date": "1954-06-27",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q45312720.jpg"
         },
         {
             "qid": "Q42699840",
@@ -4828,7 +4858,7 @@
             "lng": 120.89233,
             "date": "1964-11-30",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q42699840.jpg"
         },
         {
             "qid": "Q44508069",
@@ -4843,7 +4873,7 @@
             "lng": 120.90131,
             "date": "1991",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q44508069.jpg"
         },
         {
             "qid": "Q52774187",
@@ -4873,7 +4903,7 @@
             "lng": 120.90881,
             "date": "2023-08-31",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q124450254.jpg"
         },
         {
             "qid": "Q55358996",
@@ -4888,7 +4918,7 @@
             "lng": 120.9086,
             "date": "1972",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q55358996.jpg"
         },
         {
             "qid": "Q25080050",
@@ -4903,7 +4933,7 @@
             "lng": 120.935829,
             "date": "1986-10-02",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q25080050.jpg"
         },
         {
             "qid": "Q53638186",
@@ -4918,7 +4948,7 @@
             "lng": 120.96179,
             "date": "2007",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q53638186.jpg"
         },
         {
             "qid": "Q138750579",
@@ -4933,7 +4963,7 @@
             "lng": 120.796367,
             "date": "2021-07-07",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q138750579.jpg"
         },
         {
             "qid": "Q141385928",
@@ -4948,7 +4978,7 @@
             "lng": 121.00695,
             "date": "2026-09-02",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q141385928.jpg"
         },
         {
             "qid": "Q56524772",
@@ -4963,7 +4993,7 @@
             "lng": 120.88297,
             "date": "1974-07-13",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q56524772.jpg"
         },
         {
             "qid": "Q46996498",
@@ -4978,7 +5008,7 @@
             "lng": 120.88012,
             "date": "1992-12-12",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q46996498.jpg"
         },
         {
             "qid": "Q61588505",
@@ -4993,7 +5023,7 @@
             "lng": 120.8796,
             "date": "1990-03-17",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q61588505.jpg"
         },
         {
             "qid": "Q86593220",
@@ -5008,7 +5038,7 @@
             "lng": 120.879584,
             "date": "2020-02-24",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q86593220.jpg"
         },
         {
             "qid": "Q61705160",
@@ -5023,7 +5053,7 @@
             "lng": 120.88055,
             "date": "1953-05-28",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q61705160.jpg"
         },
         {
             "qid": "Q46155194",
@@ -5038,7 +5068,7 @@
             "lng": 120.87959,
             "date": "2009",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q46155194.jpg"
         },
         {
             "qid": "Q25068837",
@@ -5053,7 +5083,7 @@
             "lng": 120.940122,
             "date": "1999-04-19",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q25068837.jpg"
         },
         {
             "qid": "Q25069494",
@@ -5068,7 +5098,7 @@
             "lng": 120.91866,
             "date": "1998-05-28",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q25069494.jpg"
         },
         {
             "qid": "Q37705570",
@@ -5083,7 +5113,7 @@
             "lng": 120.915161,
             "date": "1970-05-28",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q37705570.jpg"
         },
         {
             "qid": "Q37703111",
@@ -5098,7 +5128,7 @@
             "lng": 120.940272,
             "date": "2006-09-03",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q37703111.jpg"
         },
         {
             "qid": "Q62771105",
@@ -5113,7 +5143,7 @@
             "lng": 120.93897,
             "date": "1971-03-24",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q62771105.jpg"
         },
         {
             "qid": "Q25069958",
@@ -5128,7 +5158,7 @@
             "lng": 120.940225,
             "date": "1939",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q25069958.jpg"
         },
         {
             "qid": "Q24705458",
@@ -5143,7 +5173,7 @@
             "lng": 120.936083,
             "date": "2006-11-13",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q24705458.jpg"
         },
         {
             "qid": "Q63226469",
@@ -5158,7 +5188,7 @@
             "lng": 120.9236,
             "date": "1984-07-14",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q63226469.jpg"
         },
         {
             "qid": "Q63062035",
@@ -5173,7 +5203,7 @@
             "lng": 120.93463,
             "date": "1974-12-22",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q63062035.jpg"
         },
         {
             "qid": "Q63432721",
@@ -5188,7 +5218,7 @@
             "lng": 120.938369,
             "date": "1982-06-04",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q63432721.jpg"
         },
         {
             "qid": "Q46995411",
@@ -5203,7 +5233,7 @@
             "lng": 120.93704,
             "date": "1991-11-16",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q46995411.jpg"
         },
         {
             "qid": "Q46487777",
@@ -5218,7 +5248,7 @@
             "lng": 120.9362,
             "date": "1954",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q46487777.jpg"
         },
         {
             "qid": "Q63225179",
@@ -5233,7 +5263,7 @@
             "lng": 120.935368,
             "date": "2008",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q63225179.jpg"
         },
         {
             "qid": "Q63063001",
@@ -5248,7 +5278,7 @@
             "lng": 120.9363,
             "date": "1994-06-18",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q63063001.jpg"
         },
         {
             "qid": "Q63890942",
@@ -5263,7 +5293,7 @@
             "lng": 120.93649,
             "date": "1975-11-20",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q63890942.jpg"
         },
         {
             "qid": "Q44354771",
@@ -5278,7 +5308,7 @@
             "lng": 120.94291,
             "date": "1973-12-17",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q44354771.jpg"
         },
         {
             "qid": "Q60495234",
@@ -5293,7 +5323,7 @@
             "lng": 120.87798,
             "date": "1958",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q60495234.jpg"
         },
         {
             "qid": "Q60495565",
@@ -5308,7 +5338,7 @@
             "lng": 120.87843,
             "date": "2000-11-30",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q60495565.jpg"
         },
         {
             "qid": "Q37309666",
@@ -5323,7 +5353,7 @@
             "lng": 120.90312,
             "date": "1963",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q37309666.jpg"
         },
         {
             "qid": "Q66983874",
@@ -5338,7 +5368,7 @@
             "lng": 120.92085,
             "date": "1996-11-11",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q66983874.jpg"
         },
         {
             "qid": "Q60497570",
@@ -5353,7 +5383,7 @@
             "lng": 120.90346,
             "date": "1990-07-21",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q60497570.jpg"
         },
         {
             "qid": "Q40176820",
@@ -5368,7 +5398,7 @@
             "lng": 120.90689,
             "date": "1998",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q40176820.jpg"
         },
         {
             "qid": "Q55216921",
@@ -5383,7 +5413,7 @@
             "lng": 120.92351,
             "date": "1983-06-12",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q55216921.jpg"
         },
         {
             "qid": "Q56887805",
@@ -5398,7 +5428,7 @@
             "lng": 120.903382,
             "date": "1956-08-29",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q56887805.jpg"
         },
         {
             "qid": "Q124079242",
@@ -5413,7 +5443,7 @@
             "lng": 120.90724,
             "date": "2023-08-31",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q124079242.jpg"
         },
         {
             "qid": "Q60498501",
@@ -5428,7 +5458,7 @@
             "lng": 120.90344,
             "date": "1973-08-31",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q60498501.jpg"
         },
         {
             "qid": "Q40176326",
@@ -5443,7 +5473,7 @@
             "lng": 120.90661,
             "date": "1998-06-12",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q40176326.jpg"
         },
         {
             "qid": "Q40176443",
@@ -5458,7 +5488,7 @@
             "lng": 120.90692,
             "date": "1971",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q40176443.jpg"
         },
         {
             "qid": "Q24927356",
@@ -5473,7 +5503,7 @@
             "lng": 120.92351,
             "date": "1983-06-12",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q24927356.jpg"
         },
         {
             "qid": "Q43247430",
@@ -5488,7 +5518,7 @@
             "lng": 120.73695,
             "date": "1975",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q43247430.jpg"
         },
         {
             "qid": "Q63348084",
@@ -5503,7 +5533,7 @@
             "lng": 120.73699,
             "date": "2000-11-30",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q63348084.jpg"
         },
         {
             "qid": "Q63350088",
@@ -5518,7 +5548,7 @@
             "lng": 120.73509,
             "date": "2017-10-26",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q63350088.jpg"
         },
         {
             "qid": "Q117852492",
@@ -5533,7 +5563,7 @@
             "lng": 120.73505,
             "date": "2023-04-24",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q117852492.jpg"
         },
         {
             "qid": "Q25070568",
@@ -5548,7 +5578,7 @@
             "lng": 120.7176,
             "date": "1953",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q25070568.jpg"
         },
         {
             "qid": "Q43248095",
@@ -5563,7 +5593,7 @@
             "lng": 120.73364,
             "date": "2007",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q43248095.jpg"
         },
         {
             "qid": "Q25079737",
@@ -5578,7 +5608,7 @@
             "lng": 120.73697,
             "date": "1948",
             "lang": "en",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q25079737.jpg"
         },
         {
             "qid": "Q25080039",
@@ -5593,7 +5623,7 @@
             "lng": 120.76354,
             "date": "1998",
             "lang": "tl",
-            "photo": null
+            "photo": "/storage/rg-media/markers/q25080039.jpg"
         },
         {
             "qid": "Q46484367",
@@ -19231,36 +19261,6 @@
             "photo": null
         },
         {
-            "qid": "Q55724524",
-            "slug": "bataan-and-democracy",
-            "province": "pampanga",
-            "name": "Bataan and Democracy",
-            "title": "Bataan and Democracy",
-            "town": "Hermosa",
-            "x": 369.18,
-            "y": 677.66,
-            "lat": 14.870369,
-            "lng": 120.499533,
-            "date": "1948",
-            "lang": "en",
-            "photo": null
-        },
-        {
-            "qid": "Q64815279",
-            "slug": "church-of-hermosa",
-            "province": "pampanga",
-            "name": "Church of Hermosa",
-            "title": "Church of Hermosa",
-            "town": "Hermosa",
-            "x": 370.07,
-            "y": 681.94,
-            "lat": 14.82999,
-            "lng": 120.50818,
-            "date": "1939",
-            "lang": "en",
-            "photo": null
-        },
-        {
             "qid": "Q37785797",
             "slug": "church-of-lubao",
             "province": "pampanga",
@@ -22620,5 +22620,9 @@
             "lang": "tl",
             "photo": null
         }
-    ]
+    ],
+    "moved": {
+        "pampanga/bataan-and-democracy": "bataan/bataan-and-democracy",
+        "pampanga/church-of-hermosa": "bataan/church-of-hermosa"
+    }
 }

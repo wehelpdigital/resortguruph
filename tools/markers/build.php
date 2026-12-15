@@ -90,6 +90,11 @@ function provinceNear(float $x, float $y, array $shapes, float $max = 6): ?array
 $keyBySlug = [];
 foreach ($shapes as $sh) $keyBySlug[Str::slug($sh['key'])] = $sh['key'];
 $keyBySlug['maguindanao-del-norte'] = $keyBySlug['maguindanao-del-sur'] = 'Maguindanao';
+// towns of the trip planner by name: [town slug][province slug] => [lat, lng]
+$townGeo = [];
+foreach (json_decode((string) file_get_contents(database_path('data/trip_geo.json')), true)['towns'] ?? [] as $k => $t) {
+    $townGeo[Str::slug($t['n'])][Str::slug(explode('|', $k, 2)[0])] = $t['ll'];
+}
 
 const TOWN_TYPES = ['Q24764', 'Q29946056', 'Q106078286', 'Q106079704'];
 const PROVINCE_TYPE = 'Q24746';
@@ -201,6 +206,15 @@ foreach ($by['coord'] ?? [] as $qid => $rows) {
         elseif ($region && preg_match('~Metro Manila|National Capital~i', $region)) $prov = 'Metro Manila';
         elseif ($s) $prov = $s['key'];
         elseif ($provLabel) $prov = $provLabel;
+        // the address names a town of another province, and the marker stands in it
+        // (Wikidata files the Hermosa, Bataan markers under Pampanga)
+        $tk = Str::slug(preg_replace('~^(City of |Municipality of )|( City)$~i', '', (string) $town));
+        if ($prov && $prov !== 'Metro Manila' && isset($townGeo[$tk]) && !isset($townGeo[$tk][Str::slug($prov)])) {
+            foreach ($townGeo[$tk] as $ps => $ll) {
+                $km = hypot($ll[0] - $lat, ($ll[1] - $lon) * cos(deg2rad($lat))) * 111.2;
+                if ($km < 10 && isset($keyBySlug[$ps])) { $prov = $keyBySlug[$ps]; break; }
+            }
+        }
         foreach ($shapes as $sh) if ($sh['key'] === $prov && $sh['region']) { $region = $sh['region']; break; }
     }
     $provName = $abroad ? 'Outside the Philippines' : ($prov ?? 'Philippines');
@@ -251,6 +265,24 @@ foreach ($markers as $qid => &$m) {
 }
 unset($m);
 
+// ---- pages that moved (a corrected province): the old address answers with a 301 --------------
+$moved = [];
+foreach (json_decode((string) @file_get_contents("$dir/index.json"), true)['moved'] ?? [] as $from => $to) $moved[$from] = $to;
+foreach ($markers as $qid => $m) {
+    if (!isset($oldSlug[$qid])) continue;
+    [$op, $os] = $oldSlug[$qid];
+    if ($op !== $m['province'] || $os !== $m['slug']) $moved["$op/$os"] = $m['province'] . '/' . $m['slug'];
+}
+foreach ($moved as $from => $to) {
+    // a later move of the same page, or a page now back at its old address
+    while (isset($moved[$to]) && $moved[$to] !== $from) $to = $moved[$to];
+    $moved[$from] = $to;
+}
+$live = [];
+foreach ($markers as $m) $live[$m['province'] . '/' . $m['slug']] = true;
+$moved = array_filter($moved, fn ($to, $from) => !isset($live[$from]) && isset($live[$to]), ARRAY_FILTER_USE_BOTH);
+ksort($moved);
+
 // ---- photo per marker (photos.json: free licences only) --------------------------------------
 foreach ($markers as $qid => &$m) {
     $m['photo'] = $photos[$qid] ?? null;
@@ -275,7 +307,7 @@ foreach ($markers as $m) {
 }
 ksort($provs);
 $json = fn ($d) => json_encode($d, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . "\n";
-file_put_contents("$dir/index.json", $json(['source' => 'Wikidata (CC0), historical markers of the Philippines as mapped by the Encyclopedia of Philippine Heritage', 'fetched' => substr((string) ($raw['_fetched'] ?? ''), 0, 10), 'count' => count($index), 'provinces' => $provs, 'markers' => $index]));
+file_put_contents("$dir/index.json", $json(['source' => 'Wikidata (CC0), historical markers of the Philippines as mapped by the Encyclopedia of Philippine Heritage', 'fetched' => substr((string) ($raw['_fetched'] ?? ''), 0, 10), 'count' => count($index), 'provinces' => $provs, 'markers' => $index, 'moved' => (object) $moved]));
 foreach (glob("$dir/provinces/*.json") as $f) if (!isset($files[basename($f, '.json')])) unlink($f);
 foreach ($files as $slug => $list) file_put_contents("$dir/provinces/$slug.json", $json($list));
 
