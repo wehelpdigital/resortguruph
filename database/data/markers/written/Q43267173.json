@@ -1,0 +1,28 @@
+{
+    "qid": "Q43267173",
+    "verdict": "ok",
+    "title_en": "Station Balanacan, Origin of the Luzon Datum of 1911",
+    "summary": "The survey station on Mt. Mataas in Mogpog, Marinduque, made in 1911 the origin point for the maps and land surveys of the whole Philippines.",
+    "translation": "Established here (Latitude: 13° 33′ 41″.000 N; Longitude: 121° 52′ 03″.000 E; Clarke Spheroid 1866) by O.W. Ferguson, United States Coast and Geodetic Survey (USCGS), as the principal geodetic station for the triangulation network of the Philippines, 1906. Designated the origin of the Luzon Datum established by E.R. Frisby by means of a stone monument at the very point of origin, 1911. Became the basis of later computations of the exact latitude and longitude of positions in all parts of the Philippines. Its data was adopted by the United States Coast Guard and Geodetic Survey (USCGS), 1911; by the Bureau of Coast and Geodetic Survey (BCGS) of the Philippines, 1950; and by the National Mapping and Resource Information Authority (NAMRIA), 1987. Continues to serve as datum origin despite the upgrade to the Philippine Reference System of 1992 (PRS92).",
+    "sections": [
+        {
+            "heading": "The first modern survey of the islands",
+            "body": "Soon after the United States took over the Philippines, the US Coast and Geodetic Survey began planning the first modern survey of the islands. An officer was sent to Manila in March 1900 to study the existing maps, a field station opened in the old Intendencia building in Intramuros, and fieldwork began in January 1901. Over the next decade the survey built several separate triangulation networks, each with its own starting point and datum.\n\nIn 1911 these were joined into one network for the whole country, with the triangulation station at Balanacan as its origin. The Luzon Datum of 1911 became the main geodetic reference for surveys in the Philippines, the fixed point from which positions across the islands were worked out."
+        },
+        {
+            "heading": "The stone on Mt. Mataas",
+            "body": "The station is on Mt. Mataas in Barangay Hinanggayon, Mogpog, where the US Coast and Geodetic Survey set a stone marker in 1911. Wikipedia's article on Mogpog describes the site as the geographical center of the Philippines; its formal role is as the starting point of the national survey network. The marker adds that the station still serves as the datum origin under the Philippine Reference System of 1992, the system that replaced the old datum."
+        },
+        {
+            "heading": "A national historical landmark",
+            "body": "The historical marker was installed on 9 August 2011, in the hundredth year of the datum. On 24 August 2011 President Benigno Aquino III signed Proclamation No. 243, which set aside about 28 hectares of public land in Barangays Hinanggayon and Argao as the Luzon Datum Origin National Historical Landmark and as eco-tourism sites. The proclamation places the site under the joint care of the Department of Environment and Natural Resources, NAMRIA and the provincial government of Marinduque."
+        }
+    ],
+    "visit": "The marker stands at Station Balanacan on Mt. Mataas in Barangay Hinanggayon, Mogpog. The town's main port is at Barangay Balanacan, where a large statue of Our Lady of Biglang Awa overlooks the sea.",
+    "sources": [
+        "https://en.wikipedia.org/wiki/Luzon_Datum_of_1911",
+        "https://en.wikipedia.org/wiki/Mogpog",
+        "https://lawphil.net/executive/proc/proc2011/proc_243_2011.html"
+    ],
+    "checked": "December 2026"
+}
