@@ -36,7 +36,8 @@ foreach (array_diff($args, ['--photos']) as $file) {
     if (preg_match('~\s--\s|\w--\w~', $all)) $issues[] = 'double hyphen';
     if (str_contains($all, '!')) $issues[] = 'exclamation point';
     if (preg_match('~₱|\bPHP\s?\d|\d[\d,]*\s*(pesos?|php)\b|\bP\d{2,}\b|US\$|\$\d~i', $all, $m)) $issues[] = 'price: ' . $m[0];
-    foreach ($banned as $b) if (preg_match('~\b' . preg_quote($b, '~') . '~i', $all)) $issues[] = "banned: $b";
+    $plain = preg_replace('~\brobusta\b~i', '', $all); // the coffee is not the banned "robust"
+    foreach ($banned as $b) if (preg_match('~\b' . preg_quote($b, '~') . '~i', $plain)) $issues[] = "banned: $b";
     $nSrc = count($p['sources'] ?? []);
     $items = 0;
     foreach ($p['sections'] ?? [] as $s) {

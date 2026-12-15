@@ -1,0 +1,894 @@
+{
+    "order": 5,
+    "slug": "philippine-fruits",
+    "h1": "Philippine Fruits: Records, Native Fruits, Festivals and Seasons",
+    "meta_title": "Philippine Fruits: Records, Native Fruits and Festivals",
+    "meta_description": "Philippine fruits and where they grow: Guimaras and Zambales mangoes, Davao durian, Bicol pili, native fruits, export rankings, festivals and seasons.",
+    "card_title": "Philippine Fruits",
+    "card_blurb": "Famous Philippine fruits and where they grow, the sweetest-mango claim and other records, native fruits, export rankings, fruit festivals and seasons.",
+    "checked": "December 2026",
+    "intro": "The Philippines is one of the world's leading fruit exporters: FAO figures put it second among exporters of both fresh bananas and fresh pineapples in 2025. Many of its best-known fruits are tied to one place, from the Carabao mangoes of Guimaras and Zambales to the durian of Davao, the pili of Bicol, the calamansi of Oriental Mindoro and the lanzones of Camiguin.\n\nSweetness claims are common, so each one here is worded as its source words it. The 1995 Guinness listing of the sweetest mango, for example, is credited to Zambales in some reports and to Guimaras in others. Rankings and production figures always carry their year.\n\nThe sections run from the famous fruits and their records to production and export rankings, the fruits that botanists count as endemic or indigenous, the festivals that celebrate the harvest and the months when each fruit is in season.",
+    "highlights": [
+        {
+            "big": "2nd",
+            "label": "largest exporter of fresh bananas and of fresh pineapples, 2025 (FAO figures)"
+        },
+        {
+            "big": "76%",
+            "label": "of Philippine durian grown in the Davao Region, 2024"
+        },
+        {
+            "big": "173",
+            "label": "endemic or indigenous fruit species in Coronel's 2011 list"
+        },
+        {
+            "big": "2023",
+            "label": "Guimaras mangoes become the first Philippine geographical indication"
+        }
+    ],
+    "sections": [
+        {
+            "heading": "Famous Philippine fruits and where they grow",
+            "intro": "These are the fruits most closely tied to one province or town. Where a place calls its fruit the sweetest, the claim is given in the words of the report that makes it.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Carabao mango",
+                    "where": "Guimaras, Zambales, Pangasinan and other provinces",
+                    "kind": "dish",
+                    "detail": "The Carabao is the variety most Filipinos mean by mango: elongated, kidney-shaped and about 240 grams, with yellow flesh. Mango is the country's third fruit export by volume and value after banana and pineapple, and the FAO credits the Philippines with about 10 percent of world fresh and dried mango exports on average, yet about 93 percent of the supply is eaten at home. It is widely called the national fruit, but no law has made it an official national symbol.",
+                    "source": [
+                        8,
+                        9
+                    ],
+                    "photo": "/storage/rg-media/foods/carabao-mangoes.jpg"
+                },
+                {
+                    "name": "Guimaras mangoes",
+                    "where": "Jordan, Buenavista, San Lorenzo, Sibunag and Nueva Valencia, Guimaras",
+                    "kind": "dish",
+                    "year": "2023",
+                    "detail": "In May 2023 the Intellectual Property Office of the Philippines approved Guimaras mangoes as the country's first geographical indication, covering Carabao mangoes grown in the island's five towns. IPOPHL ties the 'sweetest mango' tagline to a sweetness test by the Bureau of Plant Industry's Guimaras centre, with fruit at 16 degrees Brix or more, and credits the island's soil, rich in calcium and magnesium. A 1993 proclamation made Guimaras a special quarantine zone, free of the mango pulp and seed weevils, and bringing in mango fruit, seeds or seedlings from outside is banned. Trial shipments have since gone to Spain, Belgium, Germany, France and Switzerland.",
+                    "source": [
+                        4,
+                        5,
+                        6,
+                        7
+                    ],
+                    "photo": "/storage/rg-media/foods/guimaras-mango.jpg"
+                },
+                {
+                    "name": "Zambales mangoes and Sweet Elena",
+                    "where": "Santa Cruz and Iba, Zambales",
+                    "kind": "dish",
+                    "year": "2002",
+                    "detail": "Sweet Elena, a Carabao strain whose mother tree grows in Sabang, Santa Cruz, was released by the National Seed Industry Council in October 2002. A 2004 report gave its sugar content as almost 19 percent Brix and said the Bureau of Plant Industry had named it the sweetest and biggest mango in the country three years running. The province celebrates its mango, which it calls the Dinamulag, at a festival in Iba.",
+                    "source": [
+                        1,
+                        3
+                    ],
+                    "photo": "/storage/rg-media/trivia/mango-tree-in-flower.jpg",
+                    "photo_caption": "A mango tree in flower"
+                },
+                {
+                    "name": "Durian of Davao",
+                    "where": "Davao Region, Mindanao",
+                    "kind": "dish",
+                    "year": "2024",
+                    "detail": "Figures presented by the Durian Industry Association of Davao City in 2026 credit the Davao Region with about 76 percent of Philippine durian production in 2024, and Mindanao with BARMM with 99.5 percent. In 2023 the region's 1.3 million trees on 16,600 hectares produced 78,800 tonnes. Davao varieties include Puyat, Arancillo and D101; Puyat, a premium variety, is in demand in China.",
+                    "source": [
+                        15,
+                        16,
+                        17
+                    ],
+                    "photo": "/storage/rg-media/buys/davao-puyat-durian.jpg"
+                },
+                {
+                    "name": "Pili nut of Bicol",
+                    "where": "Sorsogon, Albay and Camarines Sur, Bicol",
+                    "kind": "dish",
+                    "detail": "Pili (Canarium ovatum) is on Coronel's list of fruits endemic or indigenous to the Philippines, and Bicol is its centre of genetic diversity. The Department of Agriculture says about 90 percent of the country's pili comes from Bicol, where 13,435 farmers grow it. In February 2023 the European Union authorised raw pili nut as a traditional food from a developing country.",
+                    "source": [
+                        31,
+                        18,
+                        19
+                    ],
+                    "photo": "/storage/rg-media/foods/pili-nuts.jpg"
+                },
+                {
+                    "name": "Calamansi of Oriental Mindoro",
+                    "where": "Victoria and other towns, Oriental Mindoro",
+                    "kind": "dish",
+                    "year": "2020",
+                    "detail": "Oriental Mindoro, nicknamed the Calamansi King, grows over 90 percent of the calamansi of Mimaropa, the region that produced 32.6 percent of the national crop in 2020. In Victoria, a pilot with Tokyo University of Agriculture, SEARCA and the Mindoro State College of Agriculture and Technology introduced off-season production in 2019, and pruning and growth regulators made year-round harvests possible there.",
+                    "source": [
+                        20
+                    ],
+                    "photo": "/storage/rg-media/foods/calamansi.jpg"
+                },
+                {
+                    "name": "Lanzones of Camiguin",
+                    "where": "Camiguin",
+                    "kind": "dish",
+                    "detail": "Camiguin is known as the Lanzones Capital of the Philippines, and agriculturists credit the sweetness of its fruit to volcanic soil, generous rain and sunshine, and lanzones trees grown among coconuts. Lanzones is the island's main farm product, and a 2020 GMA report described Camiguin's fruit as considered among the sweetest in Asia. The fruit also grows elsewhere in the Philippines and in neighbouring countries.",
+                    "source": [
+                        21,
+                        23
+                    ],
+                    "photo": "/storage/rg-media/buys/camiguin-lanzones.jpg"
+                },
+                {
+                    "name": "Formosa (queen) pineapple",
+                    "where": "San Vicente, Basud and San Lorenzo Ruiz, Camarines Norte",
+                    "kind": "dish",
+                    "detail": "Formosa, also called queen pineapple, is described as the smallest and sweetest pineapple variety. It grows in San Vicente, Basud and San Lorenzo Ruiz and is traded in Daet, which presents itself as Luzon's major pineapple supplier. Daet's pilipinya pie, Formosa pineapple with Bicol pili, is the town's One Town, One Product item.",
+                    "source": [
+                        24,
+                        25
+                    ],
+                    "photo": "/storage/rg-media/foods/formosa-pineapple.jpg"
+                },
+                {
+                    "name": "Bani watermelon",
+                    "where": "Bani, Pangasinan",
+                    "kind": "dish",
+                    "year": "2024",
+                    "detail": "Watermelon farming in Bani began in 1986, when five farmers in Banog Norte planted it after the rice harvest. Local officials describe the fruit as among the country's sweetest, reddest and juiciest and credit alluvial soil watered with saline water. In the 2024 season about 200 farmers harvested roughly 2,500 tonnes from 120 hectares.",
+                    "source": [
+                        43
+                    ],
+                    "photo": "/storage/rg-media/places/surip-beach-bani.jpg",
+                    "photo_caption": "Surip Beach, Bani"
+                },
+                {
+                    "name": "La Trinidad strawberries",
+                    "where": "La Trinidad, Benguet",
+                    "kind": "dish",
+                    "year": "2017",
+                    "detail": "The La Trinidad Strawberry Farm, the province's top tourist draw, is on land owned by Benguet State University and worked by local growers, 634 of them in 2017. Planting is in September and October and picking starts in November, and the town organises strawberry picking for visitors over the Christmas holidays. La Trinidad's harvest averaged 1,175 tonnes a year by a 2018 count.",
+                    "source": [
+                        45,
+                        46
+                    ],
+                    "photo": "/storage/rg-media/foods/la-trinidad-strawberries.jpg"
+                }
+            ]
+        },
+        {
+            "heading": "Philippine fruit records and claims",
+            "intro": "Guinness World Records titles and the claims most often repeated about Philippine fruit, with what the sources actually say.",
+            "style": "list",
+            "items": [
+                {
+                    "name": "The 'world's sweetest mango' claim",
+                    "where": "Zambales and Guimaras",
+                    "kind": "record",
+                    "year": "1995",
+                    "detail": "Philippine reports often repeat that the 1995 Guinness Book of World Records named a Philippine mango the sweetest in the world, but they credit different places: a 2004 Philstar report names Zambales, a 2013 Philstar story Guimaras, and a 2026 Daily Tribune report the Dinamulag (Carabao) mango of Zambales. No current Guinness listing was found to settle it. The 'sweetest mango' tagline now protected for Guimaras rests instead on a Bureau of Plant Industry sweetness test.",
+                    "source": [
+                        1,
+                        2,
+                        3,
+                        4
+                    ]
+                },
+                {
+                    "name": "Heaviest mango (2009 to 2021)",
+                    "where": "Iligan City",
+                    "kind": "record",
+                    "year": "2009",
+                    "detail": "A Philippine mango of 3.435 kg held the Guinness World Records title for the heaviest mango from 2009; GMA News reported it as grown by Sergio and Maria Socorro Bodiongan of Iligan City. UPLB researchers registered the variety as NSIC 2018 Mn 14 'Mangoming': its fruit average about 1.28 kg and the tree bears twice a year. A 4.25 kg mango from Colombia took the title in 2021.",
+                    "source": [
+                        12,
+                        11,
+                        10
+                    ]
+                },
+                {
+                    "name": "Largest nut brittle, made with pili",
+                    "where": "Sorsogon",
+                    "kind": "record",
+                    "year": "2025",
+                    "detail": "Sorsogon set the Guinness World Records title for the largest nut brittle, 144.16 square metres, in October 2025 during its Kasanggayahan Festival. 260 cooks from the province's towns and city used 1,572 kg of pili nuts supplied by local farmers. The attempt was first planned for October 2024 and was delayed a year by a typhoon.",
+                    "source": [
+                        13
+                    ]
+                },
+                {
+                    "name": "Biggest strawberry shortcake",
+                    "where": "La Trinidad, Benguet",
+                    "kind": "record",
+                    "year": "2004",
+                    "detail": "The Strawberry Festival set a Guinness record in 2004 for the biggest strawberry shortcake, which served 10,000 people. A giant cake is still a festival highlight: in 2026 a triplet cake was planned for 29 March, to be cut into 10,000 slices.",
+                    "source": [
+                        14
+                    ]
+                },
+                {
+                    "name": "Year-round mangoes: Ramon Barba's flower induction",
+                    "where": "San Jose del Monte, Bulacan",
+                    "kind": "record",
+                    "year": "1970",
+                    "detail": "In January 1970, at Quimara Farms in San Jose del Monte, Bulacan, horticulturist Ramon Barba found that spraying mango trees with a 1 percent potassium nitrate solution brings flower buds within a week and flowers within two. Made public in 1974, the method replaced about 20 days of smudging with smoke and ended the short summer-only mango season. Barba was named a National Scientist in 2014.",
+                    "source": [
+                        8
+                    ]
+                }
+            ]
+        },
+        {
+            "heading": "Production and export rankings",
+            "intro": "World rankings for Philippine fruit, each with its year. Production rankings come from the FAO's FAOSTAT database; export rankings from the FAO's market reviews as reported in the Philippine press.",
+            "style": "list",
+            "items": [
+                {
+                    "name": "Second-largest pineapple producer",
+                    "where": "Philippines",
+                    "kind": "record",
+                    "rank": "2nd",
+                    "year": "2022",
+                    "detail": "FAOSTAT figures for 2022 put the Philippines second among the world's pineapple producers with 2,914,425 tonnes, behind Indonesia with 3,203,775 and just ahead of Costa Rica with 2,909,750. Brazil (2,337,302 tonnes) and China (1,960,000) followed.",
+                    "source": [
+                        29
+                    ]
+                },
+                {
+                    "name": "Second-largest pineapple exporter",
+                    "where": "Philippines",
+                    "kind": "record",
+                    "rank": "2nd",
+                    "year": "2025",
+                    "detail": "The FAO's Major Tropical Fruits Market Review ranks the Philippines the second-largest exporter of fresh pineapples for a third year running in 2025, with about 810,000 tonnes, up 19 percent, and 22 percent of world exports. Costa Rica leads. China is the main destination, while Japan takes 36 percent of Philippine pineapple exports and South Korea 12 percent.",
+                    "source": [
+                        28,
+                        27
+                    ]
+                },
+                {
+                    "name": "Second-largest banana exporter",
+                    "where": "Philippines",
+                    "kind": "record",
+                    "rank": "2nd",
+                    "year": "2025",
+                    "detail": "FAO figures put Philippine fresh banana exports at about 3 million tonnes in 2025, up nearly 29 percent from 2.33 million in 2024, returning the country to second place behind Ecuador (6.5 million tonnes) after it ranked third in 2023 and 2024. The recovery followed efforts to control Fusarium wilt Tropical Race 4. Philippine bananas make up about 75 to 80 percent of Japan's banana imports.",
+                    "source": [
+                        26,
+                        27
+                    ]
+                },
+                {
+                    "name": "Second-largest coconut producer",
+                    "where": "Philippines",
+                    "kind": "record",
+                    "rank": "2nd",
+                    "year": "2022",
+                    "detail": "FAOSTAT figures for 2022 place the Philippines second among the world's coconut producers with 14,931,158 tonnes, after Indonesia with 17,190,328 and ahead of India with 13,317,000. Brazil was a distant fourth with 2,744,418 tonnes.",
+                    "source": [
+                        30
+                    ]
+                },
+                {
+                    "name": "Durian exports",
+                    "where": "Philippines",
+                    "kind": "record",
+                    "year": "2024",
+                    "detail": "The Philippines gained access to China's fresh durian market in 2023 and sent its first frozen durian there in 2025. Exports peaked at about 20,238 tonnes in 2024 and fell sharply in 2025. That year Thailand and Vietnam shipped about 98 percent of the world's durian exports, and China bought about 97 percent of imported durian by value.",
+                    "source": [
+                        15
+                    ]
+                }
+            ]
+        },
+        {
+            "heading": "Native and endemic Philippine fruits",
+            "intro": "Horticulturist Roberto Coronel's 2011 list, summarised in a 2023 scoping study, separates fruits that are endemic or indigenous to the Philippines from those brought from other parts of tropical Asia before 1521 and now considered native. Several of the country's most famous fruits belong to the second group. The study counts endemic and indigenous fruits together, so a fruit in that group is not necessarily found only in the Philippines; where a source calls a fruit endemic, the entry says so.",
+            "style": "list",
+            "items": [
+                {
+                    "name": "173 endemic or indigenous fruits",
+                    "where": "Philippines",
+                    "kind": "nature",
+                    "year": "2011",
+                    "detail": "Coronel's 2011 list of more than 440 fruits found in the Philippines counts about 173 species as endemic or indigenous and 73 as brought from other parts of tropical Asia before 1521, according to a 2023 scoping study by the Alliance of Bioversity International and CIAT with Philippine researchers. The National Plant Genetic Resources Laboratory at UP Los Baños holds 393 accessions of endemic, indigenous and native fruits, and only 27 indigenous and native fruits have production figures from the Philippine Statistics Authority.",
+                    "source": [
+                        31
+                    ]
+                },
+                {
+                    "name": "Katmon (Dillenia philippinensis)",
+                    "where": "Low and mid-elevation forests throughout the Philippines",
+                    "kind": "nature",
+                    "year": "2020",
+                    "detail": "Endemic to the Philippines and listed as Near Threatened by the IUCN (2020 assessment). The soft green pulp, wrapped in thick fleshy sepals, goes into sauces, jams and fish dishes, and a UPLB project reported in 2023 studied katmon as a sour, colour-rich fruit for natural colourants and flavourings. It is the plant on the reverse of the 25-sentimo coin.",
+                    "source": [
+                        34,
+                        32,
+                        35
+                    ]
+                },
+                {
+                    "name": "Batuan or batwan (Garcinia binucao)",
+                    "where": "Panay and Negros",
+                    "kind": "nature",
+                    "detail": "A wild forest tree of Panay and Negros, on Coronel's endemic or indigenous list. Its sour fruit is the souring agent of Ilonggo cooking, the key ingredient of KBL (kadyos, baboy, langka) and of local sinigang and paksiw, and the tree fruits most heavily in the wet season. Slow Food lists it on its Ark of Taste of endangered foods because younger cooks have turned to commercial souring agents.",
+                    "source": [
+                        31,
+                        36,
+                        37
+                    ]
+                },
+                {
+                    "name": "Mabolo (Diospyros blancoi)",
+                    "where": "Luzon and Palawan",
+                    "kind": "nature",
+                    "detail": "On Coronel's endemic or indigenous list, and found throughout Luzon and Palawan according to the 2023 scoping study. A 2023 column quoting Coronel's earlier book Promising Fruits of the Philippines names mabolo, marang and pili as the only indigenous fruits among the country's minor fruits.",
+                    "source": [
+                        31,
+                        33
+                    ]
+                },
+                {
+                    "name": "Wild fruits of the CALABARZON mountains",
+                    "where": "CALABARZON",
+                    "kind": "nature",
+                    "year": "2023",
+                    "detail": "A two-year UPLB project funded by DOST-PCAARRD surveyed nine mountains in CALABARZON and found 140 indigenous fruit trees. It studied binayuyo, bitongol, tibig, libas and kalumpit for food processing, and the sour, colour-rich katmon, lipote and baligang for natural colourants and flavourings, and turned baligang into an ice cream.",
+                    "source": [
+                        32
+                    ]
+                },
+                {
+                    "name": "Wild relatives of familiar fruits",
+                    "where": "Philippines",
+                    "kind": "nature",
+                    "detail": "Coronel's endemic or indigenous list includes wild Philippine relatives of fruits that came from elsewhere: alupag, a native subspecies of the lychee; Nephelium ramboutan-ake, a relative of the rambutan; Durio testudinarum, a relative of the durian; three wild mangoes, Mangifera altissima, M. laurina and M. monandra; and malasantol, a relative of the santol.",
+                    "source": [
+                        31
+                    ]
+                },
+                {
+                    "name": "Native citrus and wild bananas",
+                    "where": "Philippines",
+                    "kind": "nature",
+                    "detail": "The same list includes biasong (Citrus micrantha) and Citrus hystrix among native citrus, and wild bananas of the species Musa balbisiana, such as saging-ligaw and saging-matsing. The banana species Musa acuminata, the pomelo (suha), dayap and calamansi are on the list of fruits introduced before 1521.",
+                    "source": [
+                        31
+                    ]
+                },
+                {
+                    "name": "Mango, durian, lanzones and other fruits introduced before 1521",
+                    "where": "Philippines",
+                    "kind": "nature",
+                    "detail": "Many fruits thought of as Filipino are on Coronel's list of fruits introduced from other parts of tropical Asia before 1521 and now considered native: mango, durian, lanzones, rambutan, mangosteen, santol, marang, jackfruit, breadfruit, duhat, kamias, balimbing, bignay and kaong. Lanzones, for one, is described as originating in western Malaysia.",
+                    "source": [
+                        31,
+                        23
+                    ]
+                },
+                {
+                    "name": "Is calamansi native?",
+                    "where": "Philippines",
+                    "kind": "nature",
+                    "detail": "Sources differ. The 2023 scoping study's annex, based on Coronel (2011), puts calamansi among the fruits introduced before 1521, while a 2023 column quoting Coronel's Promising Fruits of the Philippines calls it the only one of 32 economically important fruits and nuts that is native to the country.",
+                    "source": [
+                        31,
+                        33
+                    ]
+                }
+            ]
+        },
+        {
+            "heading": "Fruit festivals in the Philippines",
+            "intro": "Harvest festivals named after a fruit, with the month they are usually held and the dates of a recent edition. Organisers set the dates each year, so check the town or province's announcements before travelling.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Manggahan Festival",
+                    "where": "Jordan and the other towns of Guimaras",
+                    "kind": "heritage",
+                    "year": "2026",
+                    "detail": "Held around Guimaras's founding as a province on 22 May 1992, the 34th festival ran from 15 to 24 May 2026. Its mango eat-all-you-can gives each batch 30 minutes, and the province set aside 18 tonnes of mangoes for it in 2026. A cultural competition between Jordan, Buenavista, Nueva Valencia, San Lorenzo and Sibunag closes the festival.",
+                    "source": [
+                        38
+                    ],
+                    "photo": "/storage/rg-media/fiestas/manggahan-festival.jpg"
+                },
+                {
+                    "name": "Dinamulag Festival",
+                    "where": "Iba, Zambales",
+                    "kind": "heritage",
+                    "year": "2026",
+                    "detail": "The Zambales provincial festival of the Dinamulag, the province's Carabao mango, is organised from Iba by the provincial tourism office, and the 2026 edition was set for April. The governor presents it as a boost for the mango and tourism industries, and mango stalls line the highway in Iba's capitol area.",
+                    "source": [
+                        3
+                    ],
+                    "photo": "/storage/rg-media/fiestas/dinamulag-festival.jpg"
+                },
+                {
+                    "name": "Mango-Bamboo Festival",
+                    "where": "San Carlos City, Pangasinan",
+                    "kind": "heritage",
+                    "year": "2023",
+                    "detail": "San Carlos City shows off its two top products, mango and bamboo, in late April, with street dancing, an agri-livestock expo and bamboo crafts (24 April 2023 opening). The city's mango orchards are still recovering from a 2009 typhoon that damaged at least 60 percent of fruit-bearing trees and from pests such as the cecid fly.",
+                    "source": [
+                        44
+                    ],
+                    "photo": "/storage/rg-media/places/minor-basilica-of-st-dominic-san-carlos-city.jpg",
+                    "photo_caption": "Minor Basilica of St. Dominic, San Carlos City"
+                },
+                {
+                    "name": "Kadayawan sa Dabaw",
+                    "where": "Davao City",
+                    "kind": "heritage",
+                    "detail": "Davao City's thanksgiving for the harvest grew from tribal rituals of the 1970s and the 1986 Apo Duwaling festival, which honoured Mt. Apo, the durian and the waling-waling orchid. It took the name Kadayawan sa Dabaw in 1988 and runs through August, when Davao's durian, mangosteen, rambutan and marang come into season.",
+                    "source": [
+                        39,
+                        47,
+                        17
+                    ],
+                    "photo": "/storage/rg-media/fiestas/kadayawan-festival.jpg"
+                },
+                {
+                    "name": "Durian Festival",
+                    "where": "Tagum City, Davao del Norte",
+                    "kind": "heritage",
+                    "year": "2023",
+                    "detail": "Tagum brought back its Durian Festival in September 2023 after a ten-year break. The programme had tastings of local cultivars, a durian eating showdown, food fairs and a culinary contest in which 15 schools from across Mindanao made durian kakanin, coffee blends, pasalubong and cakes.",
+                    "source": [
+                        40
+                    ],
+                    "photo": "/storage/rg-media/places/christ-the-king-cathedral-tagum.jpg",
+                    "photo_caption": "Christ the King Cathedral, Tagum City"
+                },
+                {
+                    "name": "Lanzones Festival",
+                    "where": "Camiguin",
+                    "kind": "heritage",
+                    "year": "2026",
+                    "detail": "Held in the third week of October; the 47th festival ran from 18 to 25 October 2026 with a grand parade, street dancing, the Mutya sa Buahanan pageant and the Ugmad agro-industrial trade fair. Visitors can sample lanzones at municipal and barangay halls.",
+                    "source": [
+                        21,
+                        22
+                    ],
+                    "photo": "/storage/rg-media/fiestas/lanzones-festival-2.jpg"
+                },
+                {
+                    "name": "Pinyasan Festival",
+                    "where": "Daet, Camarines Norte",
+                    "kind": "heritage",
+                    "year": "2002",
+                    "detail": "Daet's pineapple festival ran from 15 June to the feast of St. John the Baptist on 24 June in 2002, with a street-dancing parade in pineapple-inspired costumes. Tito Sarion conceived it in 1993 as a young councilor, and as mayor used it to promote Daet as Luzon's major supplier of Formosa pineapple.",
+                    "source": [
+                        25,
+                        24
+                    ],
+                    "photo": "/storage/rg-media/foods/pineapple.jpg",
+                    "photo_caption": "A pineapple plant"
+                },
+                {
+                    "name": "Pinya Festival",
+                    "where": "Calauan, Laguna",
+                    "kind": "heritage",
+                    "detail": "Founded in 1999, Calauan's festival celebrates its pineapple and other produce on 15 May, the feast of St. Isidore the Laborer, patron of farmers, with cultural shows, street dancing, a float parade and a decorating contest.",
+                    "source": [
+                        41
+                    ],
+                    "photo": "/storage/rg-media/places/san-isidro-labrador-parish-church-and-town-plaza-calauan.jpg",
+                    "photo_caption": "San Isidro Labrador Church, Calauan"
+                },
+                {
+                    "name": "Saging Festival",
+                    "where": "Lazi, Siquijor",
+                    "kind": "heritage",
+                    "year": "2023",
+                    "detail": "A week in May, 8 to 15 May in 2023, that honours the banana's place in local life and diet. Its dances tell how the banana came to be, alongside parades, pageants, sports and a variety show.",
+                    "source": [
+                        41
+                    ],
+                    "photo": "/storage/rg-media/foods/saba-and-other-bananas.jpg",
+                    "photo_caption": "Saba bananas"
+                },
+                {
+                    "name": "Pakwan Festival",
+                    "where": "Bani, Pangasinan",
+                    "kind": "heritage",
+                    "year": "2024",
+                    "detail": "Launched in 2013 to thank farmers for the watermelon harvest, the festival ran from 27 January to 4 February in 2024, its first edition since the pandemic. Events included a watermelon carving contest, cookfests, a street parade and a mass eating of 600 to 700 watermelons on the last day.",
+                    "source": [
+                        43
+                    ],
+                    "photo": "/storage/rg-media/places/bangrin-marine-protected-area-bani.jpg",
+                    "photo_caption": "Bangrin Marine Protected Area, Bani"
+                },
+                {
+                    "name": "Strawberry Festival",
+                    "where": "La Trinidad, Benguet",
+                    "kind": "heritage",
+                    "year": "2026",
+                    "detail": "Held since 1981 and set by ordinance in 2011, the festival runs through March; the 2026 edition opened on 4 March and closed on 1 April. Events include a search for the heaviest and sweetest strawberries, a street-dancing parade, horse racing, traditional rituals and dances, and the cutting of a giant cake.",
+                    "source": [
+                        14
+                    ],
+                    "photo": "/storage/rg-media/fiestas/strawberry-festival.jpg"
+                },
+                {
+                    "name": "Sablan Fruit Festival",
+                    "where": "Sablan, Benguet",
+                    "kind": "heritage",
+                    "year": "2024",
+                    "detail": "Sablan, called Benguet's fruit basket, held its 10th fruit festival from 5 August to 4 September 2024, with a fruit float parade from its eight barangays and an inter-barangay agri-trade fair. Once mainly a banana and pineapple town, it now also grows marang, durian, lanzones, rambutan and mangosteen.",
+                    "source": [
+                        42
+                    ],
+                    "photo": "/storage/rg-media/places/banangan-view-deck-sablan.jpg",
+                    "photo_caption": "Banangan View Deck, Sablan"
+                }
+            ]
+        },
+        {
+            "heading": "When Philippine fruits are in season",
+            "intro": "Seasons shift with the weather from year to year, and the Davao months below come from a 2018 report. Fruit in peak season is the most plentiful in the markets.",
+            "style": "list",
+            "items": [
+                {
+                    "name": "Mango",
+                    "where": "Nationwide",
+                    "kind": "dish",
+                    "detail": "Before 1974 mangoes were in season only briefly in the summer months. Flower induction now staggers flowering, and in Guimaras fruit is harvested 115 to 120 days after it, so mangoes reach the markets most of the year. The mango festivals keep to the old season: Zambales planned its 2026 festival for April, and Guimaras held its own in May.",
+                    "source": [
+                        8,
+                        7,
+                        3,
+                        38
+                    ]
+                },
+                {
+                    "name": "Durian",
+                    "where": "Davao",
+                    "kind": "dish",
+                    "detail": "In Davao, durian is already plentiful in August and peaks in September. The season moves with the weather and with export demand: in 2025 supply was low from February, and vendors expected the main harvest only at the end of August or in early September.",
+                    "source": [
+                        17,
+                        47
+                    ]
+                },
+                {
+                    "name": "Rambutan",
+                    "where": "Davao",
+                    "kind": "dish",
+                    "detail": "Peak season in Davao is August. The fruit is often compared to the lychee.",
+                    "source": [
+                        17
+                    ]
+                },
+                {
+                    "name": "Mangosteen",
+                    "where": "Davao",
+                    "kind": "dish",
+                    "detail": "Peak season in Davao runs from August through September. Its purple rind can be dried and made into tea.",
+                    "source": [
+                        17
+                    ]
+                },
+                {
+                    "name": "Marang",
+                    "where": "Davao",
+                    "kind": "dish",
+                    "detail": "Abundant in Davao from August to September. Marang is a relative of the jackfruit, and its seeds can be boiled or roasted.",
+                    "source": [
+                        17
+                    ]
+                },
+                {
+                    "name": "Pomelo",
+                    "where": "Davao",
+                    "kind": "dish",
+                    "detail": "The natural season of Davao pomelo is December to February, although it is sold in the markets nearly all year. The 2018 report describes the Davao pomelo as a cross between a native orange and the Chinese pomelo.",
+                    "source": [
+                        17
+                    ]
+                },
+                {
+                    "name": "Lanzones",
+                    "where": "Camiguin and other provinces",
+                    "kind": "dish",
+                    "detail": "In season from August to December. Camiguin's Lanzones Festival falls in the third week of October, in the middle of the harvest.",
+                    "source": [
+                        23,
+                        21
+                    ]
+                },
+                {
+                    "name": "Pili",
+                    "where": "Bicol",
+                    "kind": "dish",
+                    "detail": "Harvested from May to October, with the peak from June to August, according to Coronel's Promising Fruits of the Philippines as cited by Wikipedia. Grafted trees bear fruit within three years; trees grown from seed take 8 to 10.",
+                    "source": [
+                        19,
+                        18
+                    ]
+                }
+            ]
+        }
+    ],
+    "did_you_know": [
+        "Bringing mangoes, mango seeds or seedlings into Guimaras is prohibited, to keep the island free of the mango pulp weevil and the mango seed weevil.",
+        "The plant on the reverse of the 25-sentimo coin is the katmon, a fruit tree endemic to the Philippines.",
+        "Only about 7 percent of a pili fruit is kernel; the rest is shell (25 percent) and pulp (68 percent).",
+        "A Philippine mango of 3.435 kg held the Guinness title for the heaviest mango from 2009 until a Colombian mango of 4.25 kg took it in 2021.",
+        "Philippine bananas make up about 75 to 80 percent of Japan's banana imports.",
+        "Watermelon farming in Bani, Pangasinan, began in 1986 with five farmers who planted it after the rice harvest."
+    ],
+    "faq": [
+        {
+            "q": "What is the national fruit of the Philippines?",
+            "a": "The mango is widely called the national fruit, but it has no legislative basis: no law has made it an official national symbol. The Carabao mango is the variety most Filipinos mean."
+        },
+        {
+            "q": "Is the Guimaras mango the sweetest mango in the world?",
+            "a": "Reports often cite a 1995 Guinness Book of World Records listing of the sweetest mango, but some credit Zambales and others Guimaras, and no current Guinness listing was found. Since 2023 Guimaras mangoes have been protected as a geographical indication, with a sweetness of at least 16 degrees Brix."
+        },
+        {
+            "q": "When is durian season in Davao?",
+            "a": "Durian is usually plentiful in Davao in August and peaks in September, around the Kadayawan festival. Weather and exports can shift it: in 2025 vendors expected the main harvest only at the end of August or in early September."
+        },
+        {
+            "q": "What fruits are native to the Philippines?",
+            "a": "Coronel's 2011 list counts about 173 endemic or indigenous fruits, among them pili, katmon, batuan, mabolo and alupag; katmon is endemic, found only in the Philippines. Mango, durian, lanzones, rambutan and mangosteen were brought from other parts of tropical Asia before 1521."
+        },
+        {
+            "q": "What fruit festivals are held in the Philippines?",
+            "a": "Among them are the Pakwan Festival in Bani, Pangasinan (late January), the Strawberry Festival in La Trinidad (March), the Manggahan Festival in Guimaras (May), the Pinyasan Festival in Daet (June), Kadayawan in Davao City (August) and the Lanzones Festival in Camiguin (October)."
+        },
+        {
+            "q": "Can I bring mangoes into Guimaras?",
+            "a": "No. Guimaras has been a special quarantine zone since a 1993 proclamation, and a 2017 provincial ordinance bans bringing in mango fruit, seeds and seedlings. Mangoes caught at the ports are seized and destroyed or sent back."
+        }
+    ],
+    "sources": [
+        {
+            "title": "Sweet Elena listed among world's sweetest mangoes (29 August 2004)",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/business/agriculture/2004/08/29/263037/sweet-elena-listed-among-world146s-sweetest-mangoes"
+        },
+        {
+            "title": "Biggest mango-eating contest in Guimaras (25 March 2013)",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/entertainment/2013/03/25/923611/biggest-mango-eating-contest-guimaras"
+        },
+        {
+            "title": "Zambales gears up for Dinamulag Festival 2026 (5 February 2026)",
+            "publisher": "Daily Tribune",
+            "url": "https://tribune.net.ph/2026/02/05/zambales-gears-up-for-dinamulag-festival-2026"
+        },
+        {
+            "title": "'Sweetest' Guimaras mango becomes first geographical indication in Philippines (3 June 2023)",
+            "publisher": "The Philippine Star",
+            "url": "https://philstar.com/business/2023/06/03/2271012/sweetest-guimaras-mango-becomes-first-geographical-indication-philippines"
+        },
+        {
+            "title": "Guimaras mango stakeholders adhere to regulatory measures (29 June 2012)",
+            "publisher": "DOST-PCAARRD",
+            "url": "https://newport.pcaarrd.dost.gov.ph/index.php/quick-information-dispatch-qid-articles/guimaras-mango-stakeholders-adhere-to-regulatory-measures"
+        },
+        {
+            "title": "150 kilos of mangoes seized in Guimaras (6 March 2022)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2022/03/06/150-kilos-of-mangoes-seized-in-guimaras"
+        },
+        {
+            "title": "A name worth protecting: Guimaras mango's journey to global markets (29 July 2026)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2026/07/29/a-name-worth-protecting-guimaras-mangos-journey-to-global-markets"
+        },
+        {
+            "title": "Why mangoes bear fruits all year-round now (17 March 2023)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2023/3/17/tacio-mangoes-year-round"
+        },
+        {
+            "title": "'Rizal is not our official national hero' and other facts about PHL's national symbols (24 April 2012)",
+            "publisher": "GMA News",
+            "url": "https://www.gmanetwork.com/news/story/256043/lifestyle/artandculture/rizal-is-not-our-official-national-hero-and-other-facts-about-phl-s-national-symbols"
+        },
+        {
+            "title": "'Mangoming': a mango variety in the Philippines with the world's heaviest fruits (Alcasid, Hernandez and Valencia, Philippine Journal of Science 150(1), February 2021)",
+            "publisher": "University of the Philippines Los Baños Knowledge Repository",
+            "url": "https://www.ukdr.uplb.edu.ph/journal-articles/50"
+        },
+        {
+            "title": "RP mango certified as world's biggest (25 January 2010)",
+            "publisher": "GMA News",
+            "url": "https://www.gmanetwork.com/news/hashtag/content/182374/rp-mango-certified-as-world-s-biggest/story"
+        },
+        {
+            "title": "World's heaviest mango found in Colombia (29 April 2021)",
+            "publisher": "Guinness World Records",
+            "url": "https://www.guinnessworldrecords.com/news/2021/4/worlds-heaviest-mango-found-in-colombia-657522"
+        },
+        {
+            "title": "Largest nut brittle becomes symbol of Philippines' strength after typhoon delayed record (24 October 2025)",
+            "publisher": "Guinness World Records",
+            "url": "https://www.guinnessworldrecords.com/news/commercial/2025/10/largest-nut-praline-becomes-symbol-of-philippines-strength-after-typhoon-delayed-record"
+        },
+        {
+            "title": "2026 Strawberry Festival in La Trinidad, Benguet opens (Philippine News Agency, 4 March 2026)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2026/03/04/2026-strawberry-festival-in-la-trinidad-benguet-opens"
+        },
+        {
+            "title": "Davao durian's edge (25 September 2026)",
+            "publisher": "SunStar Davao",
+            "url": "https://www.sunstar.com.ph/davao/davao-anchors-ph-durian-output-amid-rising-global-competition"
+        },
+        {
+            "title": "Davao Region top producer of durian (25 October 2024)",
+            "publisher": "The Manila Times",
+            "url": "https://manilatimes.net/2024/10/25/regions/davao-region-top-producer-of-durian/1990996"
+        },
+        {
+            "title": "Fruits of the season (23 August 2018)",
+            "publisher": "Edge Davao",
+            "url": "https://edgedavao.net/indulge-lifestyle/2018/08/fruits-of-the-season"
+        },
+        {
+            "title": "Exploring the potential of Bicol's pili nut as an export product (15 March 2023)",
+            "publisher": "Department of Agriculture Regional Field Office 5 (Bicol)",
+            "url": "https://bicol.da.gov.ph/exploring-the-potential-of-bicols-pili-nut-as-an-export-product/"
+        },
+        {
+            "title": "Canarium ovatum",
+            "publisher": "Wikipedia (references to Kew Plants of the World Online and Coronel, Promising Fruits of the Philippines, 1983)",
+            "url": "https://en.wikipedia.org/wiki/Canarium_ovatum"
+        },
+        {
+            "title": "SEARCA provides assistance to calamansi growers (31 July 2022)",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/business/2022/07/31/2199084/searca-provides-assistance-calamansi-growers"
+        },
+        {
+            "title": "Celebrating the sweet life (8 October 2024)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2024/10/8/celebrating-the-sweet-life"
+        },
+        {
+            "title": "Camiguin set to stage 47th Lanzones Festival (14 September 2026)",
+            "publisher": "SunStar Davao",
+            "url": "https://www.sunstar.com.ph/davao/camiguin-set-to-stage-47th-lanzones-festival"
+        },
+        {
+            "title": "You still have time to enjoy Camiguin's Lanzones Festival (22 October 2020)",
+            "publisher": "GMA Network",
+            "url": "https://www.gmanetwork.com/entertainment/celebritylife/food/70220/you-still-have-time-to-enjoy-camiguins-lanzones-festival/story"
+        },
+        {
+            "title": "Daet showcases Formosa pineapple (3 August 2014)",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/business/agriculture/2014/08/03/1353153/daet-showcases-formosa-pineapple"
+        },
+        {
+            "title": "Daet salutes 'queen' pineapple (30 June 2002)",
+            "publisher": "The Philippine Star",
+            "url": "https://philstar.com/lifestyle/travel-and-tourism/2002/06/30/166535/daet-salutes-145queen146-pineapple"
+        },
+        {
+            "title": "Philippines reclaims rank as world's No. 2 banana exporter on supply surge (28 September 2026)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2026/09/28/philippines-reclaims-rank-as-worlds-no-2-banana-exporter-on-supply-surge"
+        },
+        {
+            "title": "Philippine banana exports reach 3.03 million tons in 2025 (from BusinessMirror, 21 October 2026)",
+            "publisher": "FreshPlaza",
+            "url": "https://www.freshplaza.com/article/9884894/philippine-banana-exports-reach-3-03-million-tons-in-2025/"
+        },
+        {
+            "title": "Philippine output boosts global pineapple trade (17 October 2026)",
+            "publisher": "Philippine Daily Inquirer",
+            "url": "https://business.inquirer.net/616245/philippine-output-boosts-global-pineapple-trade"
+        },
+        {
+            "title": "List of countries by pineapple production (FAOSTAT 2022 data)",
+            "publisher": "Wikipedia (FAOSTAT reference checked)",
+            "url": "https://en.wikipedia.org/wiki/List_of_countries_by_pineapple_production"
+        },
+        {
+            "title": "List of countries by coconut production (FAOSTAT 2022 data)",
+            "publisher": "Wikipedia (FAOSTAT reference checked)",
+            "url": "https://en.wikipedia.org/wiki/List_of_countries_by_coconut_production"
+        },
+        {
+            "title": "Initiatives on Indigenous Fruits in the Philippines: A Scoping Study (Oraye, de Chavez and others, Working Paper 02, July 2023; annexes from Coronel, 2011)",
+            "publisher": "Alliance of Bioversity International and CIAT",
+            "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/7860104e-4685-4c40-bcff-a004482fc156/content"
+        },
+        {
+            "title": "DOST-PCAARRD and UPLB-CAFS, CFNR reimagine indigenous CALABARZON fruits as food products (26 July 2023)",
+            "publisher": "DOST-PCAARRD",
+            "url": "https://newport.pcaarrd.dost.gov.ph/index.php/quick-information-dispatch-qid-articles/dost-pcaarrd-and-uplb-cafs-cfnr-reimagine-indigenous-calabarzon-fruits-as-food-products"
+        },
+        {
+            "title": "Strangers in our own land (30 May 2023)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2023/5/30/strangers-in-our-own-land"
+        },
+        {
+            "title": "Dillenia philippinensis",
+            "publisher": "Wikipedia (IUCN Red List reference checked)",
+            "url": "https://en.wikipedia.org/wiki/Dillenia_philippinensis"
+        },
+        {
+            "title": "Philippine twenty-five-centavo coin",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Philippine_twenty-five-centavo_coin"
+        },
+        {
+            "title": "Batwan (Ark of Taste)",
+            "publisher": "Slow Food Foundation for Biodiversity",
+            "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/batwan-2/"
+        },
+        {
+            "title": "Endangered Philippine indigenous ingredients featured in food convention (8 August 2022)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2022/08/08/endangered-philippine-indigenous-ingredients-featured-in-food-convention/"
+        },
+        {
+            "title": "34th Manggahan Festival kicks off; 18 tons of mangoes offered for consumption (16 May 2026)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2026/05/16/34th-manggahan-festival-kicks-off-18-tons-of-mangoes-offered-for-consumption"
+        },
+        {
+            "title": "35 years of celebrating Kadayawan (26 August 2020)",
+            "publisher": "City Government of Davao",
+            "url": "https://davaocity.gov.ph/tourism/35-years-of-celebrating-kadayawan/"
+        },
+        {
+            "title": "Tagum City's Durian Festival returns to celebrate the abundance of the season (18 September 2023)",
+            "publisher": "City Government of Tagum",
+            "url": "https://tagumcity.gov.ph/?p=3026"
+        },
+        {
+            "title": "May agricultural festivals (2 May 2023)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2023/5/2/may-agricultural-festivals"
+        },
+        {
+            "title": "Sablan Fruit Festival 2024: Celebrating a Decade of Benguet Fruity Flavors (2 September 2024)",
+            "publisher": "Agricultural Training Institute, Cordillera (Department of Agriculture)",
+            "url": "https://ati2.da.gov.ph/ati-car/content/node/366"
+        },
+        {
+            "title": "Pangasinan town to hold Pakwan Festival (24 January 2024)",
+            "publisher": "The Manila Times",
+            "url": "https://manilatimes.net/2024/01/24/regions/pangasinan-town-to-hold-pakwan-festival/1929410"
+        },
+        {
+            "title": "San Carlos City to showcase mango, bamboo products in four-day festival (25 April 2023)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2023/4/25/san-carlos-city-to-showcase-mango-bamboo-products-in-four-day-festival"
+        },
+        {
+            "title": "La Trinidad kicks off strawberry harvest (28 November 2017)",
+            "publisher": "SunStar",
+            "url": "https://www.sunstar.com.ph/more-articles/la-trinidad-kicks-off-strawberry-harvest"
+        },
+        {
+            "title": "Strawberry picking in La Trinidad goes on this Christmas (7 December 2018)",
+            "publisher": "PTV News",
+            "url": "https://ptvnews.ph/strawberry-picking-in-la-trinidad-goes-on-this-christmas/"
+        },
+        {
+            "title": "Kadayawan will have fewer durians, other fruits (1 August 2025)",
+            "publisher": "MindaNews",
+            "url": "https://mindanews.com/top-stories/2025/08/kadayawan-will-have-fewer-durians-other-fruits/"
+        }
+    ],
+    "photo_queries": [
+        "Carabao mangoes at the Manggahan Festival, Jordan, Guimaras",
+        "Durian at a fruit stall, Davao City",
+        "Lanzones harvest, Camiguin",
+        "Pili nuts, Sorsogon",
+        "La Trinidad Strawberry Farm, Benguet"
+    ],
+    "notes": "1) Sweetest mango: no Guinness page for a 'sweetest mango' record was found. Philippine reports disagree on the 1995 attribution: Philstar 2004 says the 1995 book lists Zambales; Philstar 2013 says Guimaras; Daily Tribune 2026 says the Dinamulag (Carabao) of Zambales, 'recognized as the world's sweetest in 1995' with 23 percent sugar and a DA recognition in 2013 (not used). Wikipedia's Carabao mango page carries no Guinness reference. 2) PSA pages (psa.gov.ph and the regional RSSO sites) all returned 403, so the page has no PSA national production totals; the Davao durian share (76.317 percent, 2024) is from the Durian Industry Association of Davao City president's 2026 presentation as reported by SunStar, and the 2023 regional volume from The Manila Times citing the same association and DA Region 11. 3) Durian exports conflict: the SunStar article gives both 4,456 t and 3,758 t for 2025 (so the page says only 'fell sharply'); MindaNews 2025 quotes the City Agriculture Office as saying Davao exported 20,237.77 t from January to February 2025, almost the same as the 2024 national peak, likely a misreport. 4) Banana export rank for 2024: Manila Bulletin (FAO 2025 review) says third in 2023 and 2024; a Philstar report of January 2025 (seen in search results, preliminary FAO data) said fourth in 2024, and Philstar in July 2025 said third. The page follows the later FAO review. 5) Pineapple exports 2025: Inquirer gives about 810,000 t (FAO Major Tropical Fruits Market Review); BusinessMirror via FreshPlaza gives 812,507 t; an earlier Manila Bulletin item cited an FAO preliminary 775,028 t. 6) Pineapple production rank uses Wikipedia's FAOSTAT 2022 table; a Statista summary seen in search results says Indonesia, the Philippines and Costa Rica were the top three in 2023, order not confirmed. 7) Native status: the 2023 scoping study annex (Coronel 2011) lists calamansi and marang as introduced before 1521, while a 2023 Manila Bulletin column quoting Coronel's earlier book calls calamansi native and marang indigenous; both views are given for calamansi. Lipote's scientific name differs (Syzygium curranii in the annex, S. polycephaloides in the PCAARRD article), so the page names no species for it. Pili's endemism: Wikipedia files it under endemic flora but the text only says native, so the page uses 'endemic or indigenous'. 8) Heaviest mango: GMA (2010) names the Bodiongans of Iligan City and gives 3.5 kg; GWR gives 3.435 kg for a Philippine mango from 2009; the UPLB paper says Mangoming has held the Guinness title since 2009 but names no grower, so the Iligan link rests on GMA. 9) Lanzones Festival start year not confirmed (45th in 2024 and 47th in 2026 suggest about 1980). Kadayawan's origin date is under study by the city. 10) Mango-Bamboo Festival: Manila Bulletin calls it four days but gives 24 to 29 April 2023. 11) Pili harvest months come from Wikipedia citing Coronel (1983); the book itself was not checked. Katmon on the 25-sentimo coin is from Wikipedia's coin page (seen in search results, consistent with catalogue listings). 12) Sagingan Festival (Tubod, Lanao del Norte) left out because the PIA page did not load. Strawberry season end month not confirmed (an AgEcon paper seen in search results gives December to June, but the PDF refused).",
+    "hero_photo": "/storage/rg-media/foods/tropical-fruits.jpg"
+}

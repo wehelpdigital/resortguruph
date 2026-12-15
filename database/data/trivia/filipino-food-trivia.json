@@ -1,0 +1,781 @@
+{
+    "order": 3,
+    "slug": "filipino-food-trivia",
+    "h1": "Filipino Food Trivia: The Stories and Facts Behind the Dishes",
+    "meta_title": "Filipino Food Trivia: Facts and Stories Behind the Dishes",
+    "meta_description": "Filipino food trivia: where adobo, pancit, halo-halo and sisig got their names, whether there is a national dish, eating customs and food myths.",
+    "card_title": "Filipino Food Trivia",
+    "card_blurb": "Where adobo, pancit, halo-halo and sisig got their names, why there is no official national dish, and the food myths still waiting for proof.",
+    "checked": "December 2026",
+    "intro": "Filipino food carries its history in its names. Pancit comes from a Hokkien word for food that is conveniently cooked, adobo is a Spanish name for an older way of cooking in vinegar, and halo-halo grew out of the sweet beans over shaved ice sold by Japanese residents before the Second World War. Food historian Doreen Fernandez wrote in 1998 that even Filipinos cannot give a simple answer when asked for their most typical dish.\n\nNo law names a national dish. Adobo is most often called the unofficial one, and a 2014 House bill that would have made it official did not become law. The government has instead declared April Filipino Food Month (2018), and in 2021 the Department of Trade and Industry began work on an adobo standard that it said was not mandatory and was meant for promotion abroad.\n\nThe page starts with the Spanish, Mexican and Chinese stories behind familiar dish names, then the dishes older than any of them, the Japanese and American additions and the dishes with a known birthplace. It ends with the national dish question, food words and customs, and the origin stories that are still contested. Rankings and records, from TasteAtlas to Guinness, are on the separate page about Filipino food in world rankings.",
+    "highlights": [
+        {
+            "big": "1521",
+            "label": "Pigafetta records pork and fish grilled with salt and ginger"
+        },
+        {
+            "big": "1732",
+            "label": "sisig recorded in a Kapampangan dictionary"
+        },
+        {
+            "big": "250",
+            "label": "years of galleons between Manila and Acapulco"
+        },
+        {
+            "big": "2018",
+            "label": "April declared Filipino Food Month"
+        }
+    ],
+    "sections": [
+        {
+            "heading": "Spanish and Mexican names on Filipino dishes",
+            "intro": "For 250 years, from 1565 to 1815, the Manila galleons linked the islands to Spain through Mexico, and many dishes picked up Spanish names in that time. A Spanish name does not always mean a Spanish dish: food historian Doreen Fernandez counted adobo as indigenous. The galleons also brought crops from the Americas, some of which travelled on from Manila to China.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Adobo",
+                    "where": "Philippines",
+                    "kind": "dish",
+                    "year": "1613",
+                    "detail": "Adobo is meat, seafood or vegetables cooked in vinegar, a method that keeps food without refrigeration, and its name comes from the Spanish adobar, to marinate. Doreen Fernandez wrote in 1998 that adobo is indigenous but bears a Spanish or Mexican name, perhaps because it resembled the Mexican adobado. The earliest record usually cited is the 1613 Vocabulario de la lengua tagala of the Franciscan Pedro de San Buenaventura, which speaks of 'adobo de los naturales', the adobo of the natives. A 2024 Inquirer essay argues that paksiw was the native name and that the soy sauce in most adobo today came later, through Chinese cooks.",
+                    "source": [
+                        1,
+                        3,
+                        4
+                    ],
+                    "photo": "/storage/rg-media/foods/adobo.jpg"
+                },
+                {
+                    "name": "Lechon",
+                    "where": "Philippines",
+                    "kind": "dish",
+                    "detail": "Lechon is a whole pig roasted on a spit over coals, the centrepiece of Philippine feasts. Fernandez pointed out that, unlike the Spanish cochinillo asado, a barrio fiesta lechon could be a full-grown pig stuffed with tamarind or lemongrass leaves. The Michelin Guide describes two styles: Luzon lechon, lightly stuffed and served with liver sauce, and Cebu lechon from the lechon houses of Talisay and Carcar, stuffed with lemongrass, spring onions, garlic and salt and eaten without sauce. It adds that Anthony Bourdain called Cebu lechon the best in the world.",
+                    "source": [
+                        1,
+                        19
+                    ],
+                    "photo": "/storage/rg-media/foods/lechon.jpg"
+                },
+                {
+                    "name": "Paella, morcon and mechado: the fiesta table",
+                    "where": "Philippines",
+                    "kind": "dish",
+                    "detail": "Fernandez wrote that Spanish dishes took on prestige as soon as they arrived: their main ingredients, such as olive oil, saffron, hams and sausages, were imported, and the officials, friars and other foreigners who ate them formed an elite. That is why fiesta food is often Spanish, she wrote: paella, stuffed turkeys and chickens, morcon, mechado and rich desserts of the Spanish tradition.",
+                    "source": 1,
+                    "photo": "/storage/rg-media/foods/mechado.jpg",
+                    "photo_caption": "Mechado"
+                },
+                {
+                    "name": "Champorado",
+                    "where": "Philippines",
+                    "kind": "dish",
+                    "detail": "Champorado is a chocolate rice porridge flavoured with tablea, tablets of ground cacao. The Michelin Guide, writing with the Department of Tourism, relates an account that ties it to the galleon trade of the mid-1600s, when cacao arrived with champurrado, a Mexican drink of chocolate and corn flour; without corn flour, Filipinos used glutinous rice (malagkit) and the drink became a porridge. The name may come from the Spanish champurrar, to mix, or from the Malay campur aduk, mixed. VERA Files notes that cacao was planted in Ilog, Negros Occidental, under Governor Diego de Salcedo (1663 to 1668).",
+                    "source": [
+                        20,
+                        18
+                    ],
+                    "photo": "/storage/rg-media/foods/champorado.jpg"
+                },
+                {
+                    "name": "Tamales and menudo",
+                    "where": "Philippines",
+                    "kind": "dish",
+                    "detail": "Jaime C. Laya, writing in the Manila Bulletin in 2025, counts tamales and menudo among Filipino dishes with Mexican roots, a legacy of the galleon years, when Filipinos also took in words from Nahuatl, the language of the Aztecs. The Filipino menudo is a different dish from the Mexican menudo of the same name, as a 2024 Inquirer essay points out.",
+                    "source": [
+                        24,
+                        4
+                    ],
+                    "photo": "/storage/rg-media/foods/tamales-pampanga-cavite.jpg",
+                    "photo_caption": "Tamales"
+                },
+                {
+                    "name": "Crops from the Americas: cacao, corn, camote and more",
+                    "where": "Philippines",
+                    "kind": "nature",
+                    "year": "1565 to 1815",
+                    "detail": "Plants from the Americas reached the islands gradually on the galleons. VERA Files lists cacao, corn, achuete, cassava, cashew, chayote, squash, chico, siniguelas, guava, soursop and papaya, and names tomatoes, peanuts and chili peppers among the foods Filipino cooking now depends on. Several kept names from Nahuatl, the Aztec language: camote from camotli, singkamas from xicamatl and tomato from tomatl.",
+                    "source": 18,
+                    "photo": "/storage/rg-media/foods/bibingkang-kamoteng-kahoy.jpg",
+                    "photo_caption": "Bibingkang kamoteng kahoy, made with cassava"
+                },
+                {
+                    "name": "Camote and chili: from Manila to China",
+                    "where": "Luzon to Fujian, China",
+                    "kind": "nature",
+                    "year": "1594",
+                    "detail": "The galleon route carried crops onward to Asia. VERA Files notes that camote, the sweet potato, was brought from Luzon to Fujian in China around 1594, during a crop failure and famine. Caroline Hau of Kyoto University writes that sweet potato, a major supplement to the Fujian diet, and the chili pepper, without which Sichuan mala sauce could not exist, first entered mainland China from the Americas through Manila.",
+                    "source": [
+                        18,
+                        2
+                    ],
+                    "photo": "/storage/rg-media/foods/kamote-cue.jpg",
+                    "photo_caption": "Kamote cue, sweet potato fried in caramelised sugar"
+                }
+            ]
+        },
+        {
+            "heading": "Chinese roots: pancit, lumpia, siopao and other Hokkien words",
+            "intro": "Fernandez wrote that Chinese traders, visiting since the 9th century or earlier, brought noodles, soybean products and pork. Hokkien, the speech of southern Fujian, is the common language of the Chinese community in the Philippines, so most Chinese food words in Filipino come from it.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Pancit",
+                    "where": "Philippines",
+                    "kind": "dish",
+                    "detail": "Pancit, the general word for noodle dishes, comes from Hokkien. Fernandez traced it to pien sit, 'something that is conveniently cooked: usually fried', and Claude Tayag, citing the anthropologist Michael L. Tan, gives the meaning as ready-made food. In Spanish times the panciteros were Chinese hawkers who sold it mainly to women working in the cigar factories, and only later did the word come to mean noodles alone. Rizal wrote that although pancit is supposed to be Chinese or Japanese, the kind Filipinos eat is found only in the Philippines.",
+                    "source": [
+                        2,
+                        5
+                    ],
+                    "photo": "/storage/rg-media/foods/pancit-bihon.jpg",
+                    "photo_caption": "Pancit bihon"
+                },
+                {
+                    "name": "Lumpia",
+                    "where": "Philippines",
+                    "kind": "dish",
+                    "detail": "Lumpia is one of the Hokkien loanwords on a GMA News list checked with Meah Ang See, director of Bahay Tsinoy, which describes it as sliced vegetables and tofu in a dough wrapper. Rizal's El Filibusterismo (1891) already puts a 'lumpia de chino' made with pork on the menu of a Manila panciteria. The Chinese Filipino cookbook My Angkong's Noodles calls its version po pia.",
+                    "source": [
+                        6,
+                        2
+                    ],
+                    "photo": "/storage/rg-media/foods/fresh-lumpia.jpg",
+                    "photo_caption": "Fresh lumpia"
+                },
+                {
+                    "name": "Siopao and siomai",
+                    "where": "Philippines",
+                    "kind": "dish",
+                    "detail": "Caroline Hau counts siopao and siomai among the Chinese dishes that have become part of the Filipino repertoire, along with fishballs, boiled peanuts, pata tim and humba. Siopao is on the GMA News list of Hokkien loanwords in Tagalog. In Manila it is eaten with mami, the noodle soup, as Claude Tayag notes.",
+                    "source": [
+                        2,
+                        6,
+                        5
+                    ],
+                    "photo": "/storage/rg-media/foods/toasted-siopao.jpg",
+                    "photo_caption": "Toasted siopao"
+                },
+                {
+                    "name": "Hopia, taho and toyo",
+                    "where": "Philippines",
+                    "kind": "dish",
+                    "detail": "Hopia (a mung bean pastry), taho (soy bean curd with syrup) and toyo (soy sauce) are all Hokkien loanwords, according to the GMA News list checked with Bahay Tsinoy. The Michelin Guide gives the Hokkien source of toyo as tāu-iû and notes that toyo mixed with calamansi juice becomes toyomansi, a common dipping sauce.",
+                    "source": [
+                        6,
+                        21
+                    ],
+                    "photo": "/storage/rg-media/foods/taho.jpg",
+                    "photo_caption": "Taho"
+                },
+                {
+                    "name": "Arroz caldo",
+                    "where": "Philippines",
+                    "kind": "dish",
+                    "detail": "Arroz caldo, a rice porridge, is a Chinese-style dish with a Spanish name. Fernandez listed it with camaron rebozado among the Chinese dishes that bear Spanish names, probably because panciterias were among the first places for public eating in the Spanish colonial period. A 2024 Inquirer essay calls arroz caldo a variation of lugaw and goto, the Tagalog rice porridges.",
+                    "source": [
+                        1,
+                        4
+                    ],
+                    "photo": "/storage/rg-media/foods/arroz-caldo.jpg"
+                },
+                {
+                    "name": "Mami, lomi and kikiam",
+                    "where": "Philippines",
+                    "kind": "dish",
+                    "detail": "Fernandez named lomi, mami and kikiam (she wrote kekiam) as Chinese dishes that kept their Chinese names. Kikiam is the ngo hiong of the Chinese Filipino kitchen, seasoned pork wrapped in crisp bean curd sheets, as Caroline Hau describes it.",
+                    "source": [
+                        1,
+                        2
+                    ],
+                    "photo": "/storage/rg-media/foods/lomi.jpg",
+                    "photo_caption": "Lomi"
+                },
+                {
+                    "name": "Humba and pata tim",
+                    "where": "Philippines",
+                    "kind": "dish",
+                    "detail": "Humba (hong ba, pork belly) and pata tim (hong ti ka, braised pork trotter) are among the dishes Caroline Hau lists as Chinese cooking that made a home in the Philippines. The exchange went both ways: Chinese Filipino tables took in pochero, which mestizo families served on Sundays, and the Philippine mango.",
+                    "source": 2,
+                    "photo": "/storage/rg-media/foods/humba.jpg",
+                    "photo_caption": "Humba"
+                }
+            ]
+        },
+        {
+            "heading": "Older than the names: dishes from before colonial rule",
+            "intro": "Vinegar, salt, smoke, coconut milk and the open fire were the tools of the oldest Philippine cooking, and many dishes made with them kept their native names. Fernandez called sinigang obviously indigenous, with relatives across Southeast Asia.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Sinigang",
+                    "where": "Philippines",
+                    "kind": "dish",
+                    "detail": "Sinigang is a sour stew of fish, meat or prawns. Fernandez wrote that it is obviously indigenous, with all its ingredients found in the countryside and with analogs in Southeast Asia. The Michelin Guide describes it as nilaga, plain boiling that predates Chinese and Spanish influence, soured with tamarind, guava, kamias or batwan. VERA Files lists guava, bayabas, among the plants linked to the galleon trade with Mexico.",
+                    "source": [
+                        1,
+                        19,
+                        18
+                    ],
+                    "photo": "/storage/rg-media/foods/sinigang.jpg"
+                },
+                {
+                    "name": "Kinilaw",
+                    "where": "Philippines",
+                    "kind": "dish",
+                    "year": "10th to 13th century",
+                    "detail": "Kinilaw is raw fish or seafood dressed with vinegar or citrus. The Michelin Guide calls remains from the Butuan balangay dig, where people of the 10th to 13th century squeezed tabon-tabon fruit over raw fish, the oldest known record of the dish. Fernandez called vinegar 'liquid fire' and described kinilaw on Bohol, fish from clean waters dressed with palm vinegar, as one of the islands' oldest dishes. Kilawin is different: the meat is cooked first, then dressed with vinegar.",
+                    "source": [
+                        19,
+                        1,
+                        25
+                    ],
+                    "photo": "/storage/rg-media/foods/kinilaw.jpg"
+                },
+                {
+                    "name": "Inihaw",
+                    "where": "Philippines",
+                    "kind": "dish",
+                    "year": "1521",
+                    "detail": "Grilling over an open fire is older than any colonial influence. The Michelin Guide notes that Antonio Pigafetta, writing in 1521, described pork and fish seasoned with salt and ginger and roasted over a flame, offered to Magellan's men. The method has many names: inihaw in Tagalog, sinugba in Cebuano, inasal in Hiligaynon and tinuno in Ilocano.",
+                    "source": 19,
+                    "photo": "/storage/rg-media/trivia/inihaw-na-liempo.jpg",
+                    "photo_caption": "Inihaw na liempo"
+                },
+                {
+                    "name": "Ginataan",
+                    "where": "Philippines",
+                    "kind": "dish",
+                    "detail": "Ginataan means cooking in coconut milk, savoury in stews and vegetable braises or sweet in many kakanin rice cakes. The Michelin Guide notes that coconuts have grown in Southeast Asia since 2000 BCE and calls cooking in coconut milk an Austronesian custom from before it had a name.",
+                    "source": 19,
+                    "photo": "/storage/rg-media/foods/ginataang-langka.jpg",
+                    "photo_caption": "Ginataang langka"
+                },
+                {
+                    "name": "Tinapa, daing and etag",
+                    "where": "Philippines",
+                    "kind": "dish",
+                    "detail": "Smoking, salting and drying were how early islanders kept fish and meat. Tinapa is fish brined, air-dried and smoked over hardwood, and daing is salted and dried in the sun. In the Cordillera, the Igorot and Kankanaey make etag, pork salted and hung over the dalikan clay stove so the smoke dries it, as the Michelin Guide describes.",
+                    "source": 19,
+                    "photo": "/storage/rg-media/foods/tinapa.jpg",
+                    "photo_caption": "Tinapa"
+                },
+                {
+                    "name": "Paksiw",
+                    "where": "Philippines",
+                    "kind": "dish",
+                    "detail": "Paksiw is fish or meat cooked in vinegar, garlic and salt, as the linguist Carl Rubino's Tagalog dictionary defines it. Food historian Pia Lim-Castillo names four traditional vinegar methods, kinilaw, paksiw, sangkutsa and adobo, made with vinegars from coconut, cane, nipa palm and kaong palm. A 2024 Inquirer essay argues that paksiw was the original native name for adobo.",
+                    "source": [
+                        4,
+                        3
+                    ],
+                    "photo": "/storage/rg-media/foods/sukang-paombong.jpg",
+                    "photo_caption": "Sukang Paombong, a nipa palm vinegar"
+                },
+                {
+                    "name": "Bagoong",
+                    "where": "Philippines",
+                    "kind": "dish",
+                    "detail": "Bagoong, fermented shrimp or fish paste, was a pre-colonial way of keeping seafood. The Michelin Guide notes that the Spanish, put off by its smell, thought it rotten, and Filipinos went on eating it; in the Visayas and Mindanao it is called ginamos. Fernandez counted bagoong with patis and calamansi among the sauces Filipinos use to fine-tune even foreign food to local taste.",
+                    "source": [
+                        21,
+                        1
+                    ],
+                    "photo": "/storage/rg-media/fiestas/bagoong-festival.jpg",
+                    "photo_caption": "Bagoong Festival, Lingayen, Pangasinan"
+                }
+            ]
+        },
+        {
+            "heading": "Japanese and American additions",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Halo-halo",
+                    "where": "Philippines",
+                    "kind": "dish",
+                    "detail": "Halo-halo, from halo, to mix, is shaved ice with sweet beans, fruit and milk. Historian Ambeth Ocampo traces it to prewar Japanese residents who preserved mongo, garbanzos and kidney beans in thick syrup, which Filipinos served over crushed ice as a local version of the Japanese kakigori. Kiyoshi Osawa's 1981 memoir A Japanese in the Philippines describes the mongo-ya shops that sold red beans under ground ice with sugar and milk, and says they vanished when the Japanese left after the Second World War. A 2022 GMA News feature said the Japanese introduced the dessert during the war itself; Osawa's memoir places the mongo-ya before it.",
+                    "source": [
+                        7,
+                        8
+                    ],
+                    "photo": "/storage/rg-media/trivia/halo-halo.jpg"
+                },
+                {
+                    "name": "Banana ketchup",
+                    "where": "Manila",
+                    "kind": "dish",
+                    "year": "1930s",
+                    "detail": "Maria Ylagan Orosa, a chemist trained at the University of Washington who joined the Food Preservation Division of the Bureau of Science in 1922, is widely known as the inventor of banana ketchup. The US National Park Service says she made it in the 1930s with bananas in place of tomatoes, which were imported and could not be grown in the local climate. She is credited with almost 700 innovations and recipes, among them Soyalac, a soy drink, and an oven adapted from the clay palayok, and she was killed at Remedios Hospital during the Battle of Manila on 13 February 1945.",
+                    "source": 26,
+                    "photo": "/storage/rg-media/trivia/banana-ketchup.jpg"
+                },
+                {
+                    "name": "Fried chicken, corned beef and the American table",
+                    "where": "Philippines",
+                    "kind": "dish",
+                    "detail": "Fernandez wrote that American dishes and ways of cooking, pressure-cooked, precooked, fast and instant foods, came with American colonization, education, standards of hygiene and technology. Fried chicken is American, she noted, but adapted to the local palate, and she suggested tasting the local version to learn how Filipino flavour differs. Canned corned beef and Spam later joined the rice breakfast as cornsilog and spamsilog, the Michelin Guide notes.",
+                    "source": [
+                        1,
+                        22
+                    ],
+                    "photo": "/storage/rg-media/foods/beef-tapa.jpg",
+                    "photo_caption": "A rice breakfast with beef tapa and egg"
+                }
+            ]
+        },
+        {
+            "heading": "Dishes with a documented birthplace",
+            "intro": "These dishes have a town, a cook or a stall on record. Some of the stories are family accounts, and one, La Paz batchoy, has several shops claiming to be first.",
+            "style": "cards",
+            "items": [
+                {
+                    "name": "Sisig",
+                    "where": "Angeles City, Pampanga",
+                    "kind": "dish",
+                    "year": "1732, 1970s",
+                    "detail": "The word sisig appears in 1732 in the Kapampangan dictionary of the Augustinian friar Diego Bergaño, for a salad of green papaya or guava with a dressing of salt, pepper, garlic and vinegar. The sizzling pork sisig of today is credited to Lucia Cunanan, Aling Lucing, who in the 1970s ran a cart at the Crossing in Angeles for workers and American servicemen from Clark; her family says she made it by accident after a boiling pig's head burned. The Michelin Guide adds that local vendors bought the pig heads that the Americans at Clark Air Base did not want. Angeles City Ordinance No. 405 of 2017 declared sizzling sisig babi a cultural heritage of the city.",
+                    "source": [
+                        14,
+                        23,
+                        15
+                    ],
+                    "photo": "/storage/rg-media/trivia/sisig.jpg"
+                },
+                {
+                    "name": "Bicol express",
+                    "where": "Malate, Manila",
+                    "kind": "dish",
+                    "year": "1970s",
+                    "detail": "Bicol express, pork in coconut milk and chili, was created in Manila, not in Bicol. Cely Kalaw, a restaurateur from Laguna, invented and named it at her restaurant in Malate; the name came from the Philippine National Railways train between Manila and Legazpi, which she heard pass while searching for one, and Philstar dates this to the 1970s. Bicol already had a similar dish, gulay na may lada, which chef Myke Sarthou also calls ginataang sili or sinilihan.",
+                    "source": 16,
+                    "photo": "/storage/rg-media/foods/bicol-express.jpg"
+                },
+                {
+                    "name": "La Paz batchoy",
+                    "where": "La Paz, Iloilo City",
+                    "kind": "dish",
+                    "year": "1922 to 1945 (disputed)",
+                    "detail": "La Paz batchoy, noodles with pork, liver and other offal in a bone marrow broth, is named after the La Paz district of Iloilo City, and who made it first is disputed. Inggo's Batchoy says it opened in 1922, SunStar Iloilo credited Federico Guillergan Sr. of Deco's with creating the dish in 1938, and Teodorico Lepura opened Ted's Oldtimer at the La Paz Public Market in 1945, according to the sources Wikipedia gathers. The Guillergan family of Netong's told GMA News that the recipe was adapted from the noodle soup of Chinese vendors near where they sold meat.",
+                    "source": [
+                        28,
+                        27,
+                        23
+                    ],
+                    "photo": "/storage/rg-media/foods/la-paz-batchoy.jpg"
+                },
+                {
+                    "name": "Patis",
+                    "where": "Malabon, Metro Manila",
+                    "kind": "dish",
+                    "year": "1900s",
+                    "detail": "The Michelin Guide tells how Rufina Salao of Malabon, in the 1900s, noticed a clear amber liquid pooling above the bagoong she was making, then bottled and sold it as patis, fish sauce. It calls her Rufina the oldest fish sauce brand in the Philippines.",
+                    "source": 21,
+                    "photo": "/storage/rg-media/places/concepcion-market-and-plaza-malabon.jpg",
+                    "photo_caption": "Concepcion Market, Malabon"
+                },
+                {
+                    "name": "Tapsilog",
+                    "where": "Quezon City",
+                    "kind": "dish",
+                    "year": "late 1980s",
+                    "detail": "Silog joins sinangag, fried rice, and itlog, egg, with a meat in front: tapa for tapsilog. The Michelin Guide credits Vivian Del Rosario with popularising it: in the late 1980s her Quezon City stall, Tapsi ni Vivian, served jeepney drivers and labourers, and her tapa and rice topped with sunny-side-up eggs took off until the name spread nationwide. Tapa and rice was already sold before her at corner eateries called tapsihan.",
+                    "source": 22,
+                    "photo": "/storage/rg-media/foods/tapsilog-at-rodics-in-up.jpg"
+                },
+                {
+                    "name": "Pancit from town to town",
+                    "where": "Across the Philippines",
+                    "kind": "dish",
+                    "detail": "Claude Tayag's 2012 survey shows how pancit changes by place: miki in Ilocos, batil patong in Tuguegarao, pancit Cabagan, pancit luglog in Pampanga, pancit Malabon, pancit puso and pancit pusit in Cavite, pancit Grade 1 in Santa Rosa, Laguna, lomi in Lipa City, pancit sabsab in Taal, pancit habhab in Lucban, Quezon, eaten with vinegar, kinalas in Naga City, batchoy and pancit Molo in Iloilo City and udong in Davao City. He calls pancit one of China's lasting contributions to the Philippine table, remade in every region.",
+                    "source": 5,
+                    "photo": "/storage/rg-media/foods/pancit-habhab.jpg",
+                    "photo_caption": "Pancit habhab, Lucban, Quezon"
+                }
+            ]
+        },
+        {
+            "heading": "Is there a national dish of the Philippines?",
+            "intro": "No law or proclamation names a national dish. Adobo is the dish most often given as the national one, but that status is popular, not legal. The symbols that are set by law are on the page about Philippine national symbols.",
+            "style": "list",
+            "items": [
+                {
+                    "name": "Adobo, the unofficial national dish",
+                    "kind": "dish",
+                    "detail": "GMA News called adobo the country's unofficial national dish in 2021, and no law has declared it. Wikipedia's survey of the national symbols also lists lechon and sinigang as unofficial national foods named in other sources. Fernandez wrote in 1998 that even Filipinos cannot frame a simple answer to the question of the most typical Philippine food, so varied is the cuisine.",
+                    "source": [
+                        12,
+                        13,
+                        1
+                    ]
+                },
+                {
+                    "name": "House Bill 3926: adobo as the national food",
+                    "kind": "record",
+                    "year": "2014",
+                    "detail": "Bohol Representative Rene Relampagos filed House Bill 3926, the Philippine National Symbols Act of 2014, on 17 February 2014. It proposed adobo as the national food among its symbols, to instill patriotism, and Relampagos noted that only about 10 of the 20 or so national symbols taught in schools had any legal basis. The bill was pending with the House committee on revision of laws when last reported and did not become law.",
+                    "source": [
+                        11,
+                        13
+                    ]
+                },
+                {
+                    "name": "A standard for Philippine adobo",
+                    "kind": "record",
+                    "year": "2021",
+                    "detail": "In July 2021 the Department of Trade and Industry said a technical committee of the Bureau of Philippine Standards, chaired by Glenda Barreto of Via Mare, would benchmark the basic cooking technique for Philippine adobo, with sinigang, sisig and lechon also on its list. After critics objected, the department said the standard would not be mandatory, since there are thousands of ways of cooking adobo, and that it only defines what the country will promote abroad.",
+                    "source": 12
+                },
+                {
+                    "name": "April is Filipino Food Month",
+                    "kind": "record",
+                    "year": "2018",
+                    "detail": "Proclamation No. 469, s. 2018, declares April of every year Buwan ng Kalutong Pilipino, or Filipino Food Month, led by the Department of Agriculture and the National Commission for Culture and the Arts. The proclamation notes that the rules of the National Cultural Heritage Act of 2009 recognise culinary tradition as part of the country's cultural heritage.",
+                    "source": 29
+                },
+                {
+                    "name": "Senate Bill 822, the Philippine Culinary Heritage Act",
+                    "kind": "record",
+                    "detail": "Senator Loren Legarda filed Senate Bill 822 to institutionalise the preservation and promotion of culinary traditions. It would create a Committee on Philippine Gastronomy and Culinary Heritage to carry out culinary mapping and support local food producers, and would ensure the yearly celebration of Filipino Food Month. A Manila Bulletin report of April 2026 describes it only as filed.",
+                    "source": 30
+                }
+            ]
+        },
+        {
+            "heading": "Food words and eating customs",
+            "style": "list",
+            "items": [
+                {
+                    "name": "Kamayan",
+                    "kind": "heritage",
+                    "detail": "Kamayan, from kamay, hand, means eating with the hands, a practice older than colonial rule. Wikipedia's sources note that spoons and forks were promoted under American rule along with American table manners. Today the word also means a feast laid on banana leaves and eaten by hand, and restaurants often blur it with the boodle fight and the salu-salo, the communal feast.",
+                    "source": [
+                        31,
+                        32
+                    ]
+                },
+                {
+                    "name": "Boodle fight",
+                    "kind": "heritage",
+                    "detail": "A boodle fight is the military version of a kamayan feast: rice heaped down the middle of a table lined with banana leaves, with meat or seafood alongside, shared by everyone at the table. SunStar reports that it was first practised at the Philippine Military Academy, and the name comes from West Point slang, where boodle meant contraband sweets. The US Army describes it as a symbol of brotherhood, camaraderie and equality, shared in 2024 by American, Philippine and Australian soldiers.",
+                    "source": [
+                        33,
+                        31,
+                        32
+                    ]
+                },
+                {
+                    "name": "Merienda",
+                    "kind": "heritage",
+                    "detail": "Merienda, a Spanish word, is the mid-afternoon snack; some writers credit the habit to the Spaniards, while others say the islanders already had it and the Spaniards only gave it a new name. Home meriendas use quick dishes from rice, root crops, fruit and coconut, such as turon, banana rolled in a wrapper and fried.",
+                    "source": 34
+                },
+                {
+                    "name": "Pulutan",
+                    "kind": "heritage",
+                    "detail": "Pulutan is the food eaten with drinks, what the Michelin Guide calls bar chow. Offal dishes are common pulutan, and sisig, eaten with cold beer, is the best-known example.",
+                    "source": 23
+                },
+                {
+                    "name": "Sawsawan",
+                    "kind": "heritage",
+                    "detail": "Sawsawan is the Filipino word for a dipping sauce, and sawsaw is the act of dipping. It is mixed at the table to each diner's taste: toyomansi, sinamak vinegar from Iloilo, sukang Iloko aged in burnay jars, sukang Paombong from nipa sap in Bulacan, or palapa, the Maranao condiment of scallions, ginger, toasted coconut and chili. Fernandez saw these sauces as the way Filipinos fine-tune even foreign food to the local palate.",
+                    "source": [
+                        21,
+                        1
+                    ]
+                },
+                {
+                    "name": "Panciteria",
+                    "kind": "heritage",
+                    "detail": "When a Chinese pancitero settled in one spot, the place became a panciteria, with the Spanish ending for a shop. Claude Tayag calls these roadside eateries the country's first covered restaurants, and Fernandez wrote that they were among the first places for public eating in the Spanish colonial period. In Rizal's El Filibusterismo (1891), students hold a dinner at the Panciteria Macanista de Buen Gusto.",
+                    "source": [
+                        5,
+                        1,
+                        2
+                    ]
+                },
+                {
+                    "name": "Lauriat",
+                    "kind": "heritage",
+                    "detail": "A lauriat is a Chinese Filipino banquet for a celebration. Caroline Hau traces the word to the Hokkien lau-diat, merry-making.",
+                    "source": 2
+                },
+                {
+                    "name": "Pancit for a long life",
+                    "kind": "heritage",
+                    "detail": "Pancit is served at birthdays and other family milestones as a symbol of long life, a custom Claude Tayag says Filipinos took from the Chinese.",
+                    "source": 5
+                },
+                {
+                    "name": "Jamon, ensaimada and queso de bola at Christmas",
+                    "kind": "heritage",
+                    "detail": "Christmas tables lean Spanish because Christianity came with the Spaniards, Fernandez wrote, naming jamon en dulce, ensaimadas, queso de bola, apples, oranges and chestnuts. She called rellenong manok, the capon stuffed for Christmas, Spanish in origin but adapted to local taste.",
+                    "source": 1
+                },
+                {
+                    "name": "Tinola in Noli Me Tangere",
+                    "kind": "heritage",
+                    "detail": "At the dinner near the start of Rizal's Noli Me Tangere, the tinola, chicken stewed with squash, potatoes or green papaya, shows who is favoured: Padre Damaso finds only a bare chicken neck and a tough wing in his bowl, while the young Crisostomo Ibarra is served the liver and gizzard. Claude Tayag points out that tinola is the only dish the chapter names.",
+                    "source": 35
+                }
+            ]
+        },
+        {
+            "heading": "Food myths and contested origin stories",
+            "intro": "These stories are often repeated as fact. Each entry says what is on record and what is still unproven.",
+            "style": "list",
+            "items": [
+                {
+                    "name": "Leche flan and yema came from yolks left over from church building",
+                    "kind": "dish",
+                    "detail": "The story goes that colonial builders mixed egg whites into the lime mortar of stone churches, and women who did not want to waste the yolks made yema, tocino del cielo and leche flan. Historian Ricardo Jose's research does show eggs in some mortar: by 1780 duck eggs were mixed with lime, powdered brick and syrup to seal the dome of Manila Cathedral, and in 1824 the parish priest of Bacoor, Mariano Gomez, listed duck eggs for mortar among his expenses. The dessert part is oral history: food historian Felice Prudente Sta. Maria told SBS she has found no written evidence for it, and PhilSTAR Life reported in 2023 that laboratory proof of eggs in historic masonry was still lacking.",
+                    "source": [
+                        10,
+                        9
+                    ]
+                },
+                {
+                    "name": "Rizal invented champorado by accident",
+                    "kind": "dish",
+                    "detail": "An old textbook story credits a young Jose Rizal with inventing champorado: he spilled hot chocolate on his dried fish and rice and claimed he had done it on purpose to avoid a scolding. The Michelin Guide, which retells it, says the story cannot be proven, and the dish is more often tied to the Mexican champurrado of the galleon years.",
+                    "source": 20
+                },
+                {
+                    "name": "Kare-kare: three origin stories",
+                    "kind": "dish",
+                    "detail": "Kare-kare, a stew in peanut sauce, has three origin stories, as SBS Filipino set them out in 2024. One credits the kari of Kapampangan cooks, sold in roadside huts called kariyan; another says Tagalog cooks in Pasig made a copy that was mocked as kari-kari; the third credits Indian Sepoy soldiers who came with the British in 1762, settled in Cainta and cooked with peanuts and achiote. SBS calls the Sepoy version the more believable one but cites no records for any of the three, so the origin remains open.",
+                    "source": 17
+                },
+                {
+                    "name": "Kinilaw was the model for Mexican ceviche",
+                    "kind": "dish",
+                    "detail": "Jaime C. Laya wrote in the Manila Bulletin in 2025 that Mexicans learned to make ceviche from Filipinos, and learned to distil their agave drinks into tequila from Filipino sailors skilled in tuba and lambanog; a 2024 Inquirer essay also says Mexicans adapted kinilaw as ceviche. Both claims appear in newspaper columns rather than in published research. SBS Food describes kinilaw as pre-colonial Filipino food and ceviche as tied to the colonial history of Latin America, so the two share a method, raw fish cured in acid, while a direct link is not settled.",
+                    "source": [
+                        24,
+                        4,
+                        25
+                    ]
+                }
+            ]
+        }
+    ],
+    "did_you_know": [
+        "Carmen Guerrero-Nakpil wrote in her essay 'Where's the Patis?' that the Filipino loves his country with his stomach.",
+        "Francisco Manuel Blanco's Flora de Filipinas (1837) illustrates some fruits with their Nahuatl names, a trace of the galleon trade.",
+        "In El Filibusterismo, the students' dinner at the panciteria runs to pancit langlang, lumpia de chino, crab cake and pansit guisado. Caroline Hau notes that Lannang, 'our people', is also what the Hokkien in the Philippines call themselves.",
+        "Ambeth Ocampo points out that halo-halo could not have existed before ice reached the islands in the mid-1800s, first shipped in from the United States; a regular supply came only after the Americans built the Insular Ice Plant.",
+        "In exile in Dapitan, Rizal asked his sister to send tokwa, mongo and small dried fish (tuyo)."
+    ],
+    "faq": [
+        {
+            "q": "What is the national dish of the Philippines?",
+            "a": "There is no official one. Adobo is most often called the unofficial national dish, and a 2014 House bill that would have declared it did not become law; lechon and sinigang are also named in popular lists."
+        },
+        {
+            "q": "What is the origin of adobo?",
+            "a": "Cooking meat and fish in vinegar is older than Spanish rule, and the name comes from the Spanish adobar, to marinate. Doreen Fernandez wrote that adobo is indigenous but bears a Spanish or Mexican name, and some writers argue its native name was paksiw."
+        },
+        {
+            "q": "Where did halo-halo come from?",
+            "a": "Historian Ambeth Ocampo traces it to prewar Japanese residents who sold sweet beans under shaved ice in shops called mongo-ya, a local version of the Japanese kakigori. The shops vanished after the Second World War, but the dessert stayed."
+        },
+        {
+            "q": "How did Spain and Mexico influence Filipino food?",
+            "a": "Spanish rule gave many dishes Spanish names and made Spanish dishes the food of fiestas and Christmas. The galleon trade with Mexico (1565 to 1815) brought cacao, corn, tomatoes, camote and other crops from the Americas, and dishes such as champorado and tamales."
+        },
+        {
+            "q": "Which Filipino foods come from China?",
+            "a": "Pancit (from the Hokkien pien sit), lumpia, siopao, siomai, hopia, taho, toyo, mami, lomi and kikiam have Chinese roots, and some Chinese-style dishes such as arroz caldo carry Spanish names."
+        },
+        {
+            "q": "What is the difference between kamayan and a boodle fight?",
+            "a": "Kamayan means eating with the hands, a practice older than colonial rule. A boodle fight is the military version, first practised at the Philippine Military Academy, with rice and dishes laid along banana leaves for everyone at the table to share."
+        }
+    ],
+    "sources": [
+        {
+            "title": "Philippine Food (Smithsonian Folklife Festival 1998 program book, Pahiyas: A Philippine Harvest)",
+            "publisher": "Smithsonian Center for Folklife and Cultural Heritage (essay by Doreen G. Fernandez)",
+            "url": "https://folklife-media.si.edu/docs/festival/program-book-articles/FESTBK1998_17.pdf"
+        },
+        {
+            "title": "A Lauriat of Chinese-Filipino Dishes (Caroline Hau), Asian Studies: Journal of Critical Perspectives on Asia 56(1), 2020",
+            "publisher": "Asian Center, University of the Philippines Diliman",
+            "url": "https://www.asj.upd.edu.ph/mediabox/archive/ASJ_56_1_2020/A_Lauriat_Chinese_Filipino_Dishes_Hau.pdf"
+        },
+        {
+            "title": "Philippine adobo",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Philippine_adobo"
+        },
+        {
+            "title": "Adobo is 'paksiw,' and other terms in Filipino food history (Sterling V. Herrera-Shaw, Philippine Daily Inquirer, 2024)",
+            "publisher": "Asia News Network",
+            "url": "https://asianews.network/adobo-is-paksiw-and-other-terms-in-filipino-food-history/"
+        },
+        {
+            "title": "Long live the pancit (Claude Tayag, 2012)",
+            "publisher": "Philstar.com",
+            "url": "https://philstar.com/lifestyle/food-and-leisure/2012/05/10/805030/long-live-pancit"
+        },
+        {
+            "title": "18 Hokkien loanwords in Tagalog for the Chinese New Year",
+            "publisher": "GMA News",
+            "url": "https://www.gmanetwork.com/news/lifestyle/content/346583/18-hokkien-loanwords-in-tagalog-for-the-chinese-new-year/story/"
+        },
+        {
+            "title": "Japanese origins of the Philippine 'halo-halo' (Ambeth R. Ocampo, 2012)",
+            "publisher": "Inquirer Opinion",
+            "url": "https://opinion.inquirer.net/35790/japanese-origins-of-the-philippine-halo-halo"
+        },
+        {
+            "title": "Did you know that halo-halo was inspired by Japan's kakigori?",
+            "publisher": "GMA News",
+            "url": "https://www.gmanetwork.com/news/lifestyle/food/826329/did-you-know-that-halo-halo-was-inspired-by-japan-s-kakigori/story"
+        },
+        {
+            "title": "The destiny of egg whites & egg yolks in cultural heritage preservation",
+            "publisher": "PhilSTAR Life",
+            "url": "https://philstarlife.com/geeky/603282-egg-whites-egg-yolks-cultural-heritage-preservation"
+        },
+        {
+            "title": "Separation of church and eggs: The surprising history of yolks and whites in the Philippines",
+            "publisher": "SBS Food",
+            "url": "https://www.sbs.com.au/food/article/separation-of-church-and-eggs-the-surprising-history-of-yolks-and-whites-in-the-philippines/ynw98p9mg"
+        },
+        {
+            "title": "Lawmaker wants adobo declared as national food",
+            "publisher": "The Philippine Star",
+            "url": "https://philstar.com/headlines/2014/03/01/1295745/lawmaker-wants-adobo-declared-national-food"
+        },
+        {
+            "title": "DTI: Standardization of adobo, for international marketing only",
+            "publisher": "GMA News",
+            "url": "https://www.gmanetwork.com/entertainment/celebritylife/food/78570/dti-standardization-of-adobo-for-international-marketing-only/story"
+        },
+        {
+            "title": "National symbols of the Philippines",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/National_symbols_of_the_Philippines"
+        },
+        {
+            "title": "Sisig: Where did this gastronomic sizzler come from?",
+            "publisher": "GMA News",
+            "url": "https://www.gmanetwork.com/news/lifestyle/food/381328/sisig-where-did-this-gastronomic-sizzler-come-from/story/"
+        },
+        {
+            "title": "Sisig",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Sisig"
+        },
+        {
+            "title": "The route that inspired the dish: Origin of Bicol Express",
+            "publisher": "Philstar.com",
+            "url": "https://www.philstar.com/food-and-leisure/2026/04/09/2518243/route-inspired-dish-origin-bicol-express"
+        },
+        {
+            "title": "The three origins of kare-kare and a lamb shank recipe",
+            "publisher": "SBS Filipino",
+            "url": "https://www.sbs.com.au/language/filipino/en/article/the-three-origins-of-kare-kare-and-one-aussiefied-lamb-shank-recipe/8i295vbkp"
+        },
+        {
+            "title": "Mil Gracias, Mexico in Our Food",
+            "publisher": "VERA Files",
+            "url": "https://verafiles.org/articles/mil-gracias-mexico-our-food"
+        },
+        {
+            "title": "Then and Now: 5 Traditional Cooking Techniques That Define Philippine Flavor",
+            "publisher": "MICHELIN Guide",
+            "url": "https://guide.michelin.com/ph/en/article/features/5-traditional-cooking-techniques-that-define-philippine-flavor"
+        },
+        {
+            "title": "What's the Secret to the Perfect Champorado?",
+            "publisher": "MICHELIN Guide (with the Department of Tourism)",
+            "url": "https://guide.michelin.com/ph/en/article/dining-in/whats-the-secret-best-champorado"
+        },
+        {
+            "title": "The Philippine Condiment Table: Lessons on Sauce Culture",
+            "publisher": "MICHELIN Guide",
+            "url": "https://guide.michelin.com/ph/en/article/features/the-philippine-condiment-table-lessons-on-sauce-culture"
+        },
+        {
+            "title": "Presenting Silog: The Ultimate Philippine Breakfast",
+            "publisher": "MICHELIN Guide",
+            "url": "https://guide.michelin.com/ph/en/article/features/the-philippine-breakfast-silog"
+        },
+        {
+            "title": "Archipelago of Guts: A Regional Guide to Philippine Offal",
+            "publisher": "MICHELIN Guide",
+            "url": "https://guide.michelin.com/ph/en/article/features/a-regional-guide-to-philippine-offal"
+        },
+        {
+            "title": "Mexico: An old friend across the Pacific (Part One) (Jaime C. Laya, 2025)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2025/08/02/mexico-an-old-friend-across-the-pacific-part-one"
+        },
+        {
+            "title": "Kinilaw, the age-old dish of the Philippines (and why it's not ceviche)",
+            "publisher": "SBS Food",
+            "url": "https://www.sbs.com.au/food/article/kinilaw-the-age-old-dish-of-the-philippines-and-why-its-not-ceviche/4alb6pswa"
+        },
+        {
+            "title": "Maria Ylagan Orosa",
+            "publisher": "US National Park Service",
+            "url": "https://home.nps.gov/articles/000/maria-ylagan-orosa.htm"
+        },
+        {
+            "title": "The origins of Batchoy and the birth of a new favorite, Buko Batchoy",
+            "publisher": "GMA News",
+            "url": "https://www.gmanetwork.com/news/lifestyle/food/642043/the-origins-of-batchoy-and-the-birth-of-a-new-favorite-buko-batchoy/story"
+        },
+        {
+            "title": "Batchoy",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Batchoy"
+        },
+        {
+            "title": "Proclamation No. 469, s. 2018: Declaring the month of April of every year as Buwan ng Kalutong Pilipino or Filipino Food Month",
+            "publisher": "The LawPhil Project",
+            "url": "https://lawphil.net/executive/proc/proc2018/proc_469_2018.html"
+        },
+        {
+            "title": "Filipino Food Month: Legarda says food security, culinary heritage must be at the forefront",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2026/04/08/filipino-food-month-legarda-says-food-security-culinary-heritage-must-be-at-the-forefront"
+        },
+        {
+            "title": "Kamayan",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kamayan"
+        },
+        {
+            "title": "A Feast of Camaraderie and Tradition: U.S., Philippine, and Australian Soldiers forge friendships through shared experiences",
+            "publisher": "U.S. Army",
+            "url": "https://www.army.mil/article/275955"
+        },
+        {
+            "title": "The Boodle Fight",
+            "publisher": "SunStar",
+            "url": "https://www.sunstar.com.ph/more-articles/the-boodle-fight"
+        },
+        {
+            "title": "Pinoy Merienda",
+            "publisher": "The Freeman (Philstar.com)",
+            "url": "https://www.philstar.com/the-freeman/cebu-lifestyle/2017/03/24/1681718/pinoy-merienda"
+        },
+        {
+            "title": "Pepe's table (Claude Tayag, 2011)",
+            "publisher": "Philstar.com",
+            "url": "https://www.philstar.com/lifestyle/food-and-leisure/2011/06/16/696301/pepes-table"
+        }
+    ],
+    "photo_queries": [
+        "Sisig at Aling Lucing, Angeles City, Pampanga",
+        "Halo-halo, Philippines",
+        "Cebu lechon, Talisay or Carcar, Cebu",
+        "La Paz batchoy, La Paz Public Market, Iloilo City",
+        "Boodle fight on banana leaves, Philippines"
+    ],
+    "notes": "Adobo 1613: the 1613 Vocabulario de la lengua tagala record ('adobo de los naturales') comes from Wikipedia, which cites Pepper.ph and Fernandez's Tikim; not checked against the dictionary itself. Sterling Herrera-Shaw (source 4) writes an opinion essay; his points (paksiw as adobo's native name, soy sauce added later, kinilaw adapted as ceviche) are attributed to him as arguments, not stated as fact. The original Inquirer URL (opinion.inquirer.net/176432) refused automated access; the Asia News Network republication was read. Inquirer (newsinfo, opinion, lifestyle) refused most automated requests; Ocampo's halo-halo column did open. Not used for that reason: an Inquirer piece (seen in search) quoting an archaeologist that Butuan fish bones alone cannot prove kinilaw, and a PIA 2024 feature (403) on Ruston Banal's research finding no documentary proof that kare-kare began in Pampanga. Kinilaw's Butuan record is therefore given in the Michelin Guide's wording. Halo-halo: GMA (2022, from a TV segment) says the Japanese introduced it during WWII; Ocampo and Osawa's memoir place the mongo-ya before the war. The page follows Ocampo and notes the GMA version. Quiapo and 1920s details seen in search were not used. Bicol express: Philstar (2026) dates the naming to the 1970s; other accounts seen in search (citing The Philippine Cookbook) put Cely Kalaw at The Grove restaurant in the 1960s. Not resolved. La Paz batchoy: the founding claims (Inggo's 1922, self-reported; Deco's 1938 per SunStar Iloilo 2009; Ted's 1945 per EntrepreNews 2009) are from Wikipedia's cited sources. GMA's Netong's account says 'since the 1940s'. Sisig: Wikipedia's text calls Ordinance No. 405 s. 2017 a 'tangible heritage' while the ordinance title it cites says 'intangible cultural heritage'; the page says 'cultural heritage'. Lucia Cunanan's full name is from Wikipedia (citing a 2008 GMA obituary); GMA 2014 gives only Aling or Apung Lucing. Proclamation No. 469: the LawPhil header says 13 April 2018 but the signing clause reads 3 April 2018; the page gives only the year. Senate Bill 822 status is as of the April 2026 Manila Bulletin report (filed); no later status was checked. Bourdain's praise of Cebu lechon is reported by the Michelin Guide without a date or original source. GMA's Hokkien loanword list was amended after feedback from Bahay Tsinoy; it describes siopao oddly ('steamed rice cakes'), so it is cited only for the words being Hokkien. Hau describes humba as 'Hong Ba, roasted pork belly'; the page says only 'pork belly'. Kare-kare: SBS (2024) gives three stories with no sources. Wikipedia's claim of a 1916 cookbook recipe was not checked and not used. Laya's tequila claim ('evidently from Southern Tagalog') is a columnist's view and is given as such. Maria Orosa: search results suggest commercial mass production of banana ketchup was started by others in the 1940s; not opened, not used. Her birth year differs between sources (1892 or 1893) and is not used. Baon and salu-salo: no reliable source found that explains them, so baon is left out and salu-salo appears only in the kamayan entry. Source 5's title on Philstar ends with an exclamation point, dropped here to meet the house style. Not repeated here: TasteAtlas ranks, Guinness records and awards (see filipino-food-world-rankings.json).",
+    "hero_photo": "/storage/rg-media/foods/seafood-boodle-fight.jpg"
+}

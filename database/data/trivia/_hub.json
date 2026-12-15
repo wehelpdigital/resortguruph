@@ -1,11 +1,11 @@
 {
     "h1": "Philippines Trivia: Facts, World Rankings and Records",
     "meta_title": "Philippines Trivia: Facts, World Rankings and Records",
-    "meta_description": "Philippines trivia checked against sources: endemic wildlife, 7,641 islands, national symbols, oldest places, Michelin Stars, food rankings and records.",
-    "lede": "Endemic wildlife, 7,641 islands, national symbols, the oldest places, Michelin Stars, world food rankings and records, each one checked against its source.",
+    "meta_description": "Philippines trivia checked against sources: food origins and capitals, fruits, coffee, Filipino words, wildlife, 7,641 islands, Michelin Stars and records.",
+    "lede": "Where Filipino dishes come from, the food capitals, fruits, coffee and cacao, Filipino words in English, endemic wildlife, 7,641 islands, Michelin Stars and world records, each one checked against its source.",
     "checked": "December 2026",
     "hero_photo": "/storage/rg-media/places/chocolate-hills-of-sagbayan-sagbayan.jpg",
-    "intro": "Lists of the world's best food, restaurants, places and records often include the Philippines, and the claims get repeated until nobody remembers where they came from. These pages collect them in one place and go back to the source for each one: the MICHELIN Guide's own selection, TasteAtlas rankings with the month they came out, the 50 Best lists, UNESCO's registers, Guinness World Records, the scientific bodies behind the nature records, and the laws, surveys and species lists behind the facts about the country itself: its wildlife, its islands and mountains, its national symbols, its oldest places and the inventions credited to Filipinos.\n\nEvery entry says where the place, dish or record is, when the title was given and how the source words it. Where a popular claim goes further than the source, the page says so: the Philippine tarsier is one of the smallest primates, not the smallest, and kapeng barako placed second among Asian coffee beans, not in the world. Rankings change every year, so each page shows the month it was last checked.",
+    "intro": "Lists of the world's best food, restaurants, places and records often include the Philippines, and the claims get repeated until nobody remembers where they came from. These pages collect them in one place and go back to the source for each one: the MICHELIN Guide's own selection, TasteAtlas rankings with the month they came out, the 50 Best lists, UNESCO's registers, Guinness World Records, the scientific bodies behind the nature records, and the laws, surveys and species lists behind the facts about the country itself: its wildlife, its islands and mountains, its national symbols, its oldest places and the inventions credited to Filipinos. Food has pages of its own: where Filipino dishes and their names come from, which places hold which food titles and which of those titles are law, Philippine fruits and their festivals, and coffee and cacao. Another page follows the Filipino words in the Oxford English Dictionary and the languages of the country.\n\nEvery entry says where the place, dish or record is, when the title was given and how the source words it. Where a popular claim goes further than the source, the page says so: the Philippine tarsier is one of the smallest primates, not the smallest, and kapeng barako placed second among Asian coffee beans, not in the world. Rankings change every year, so each page shows the month it was last checked.",
     "faq": [
         {
             "q": "How many Michelin star restaurants are in the Philippines?",
@@ -14,6 +14,22 @@
         {
             "q": "Where does Filipino food rank in the world?",
             "a": "Filipino cuisine placed 25th in TasteAtlas' 100 best cuisines list released in December 2025, up from 36th a year earlier. Single dishes rank higher: tortang talong was second among TasteAtlas' 50 best egg dishes in 2025."
+        },
+        {
+            "q": "What is the national dish of the Philippines?",
+            "a": "There is no official one. Adobo is most often called the unofficial national dish, but a 2014 House bill that would have declared it did not become law."
+        },
+        {
+            "q": "Is Pampanga officially the Culinary Capital of the Philippines?",
+            "a": "No. Congress passed a bill naming Pampanga the Culinary Capital in 2024, but President Marcos vetoed it in March 2025, so the title has no legal standing. The Davao Region is the Cacao Capital and Davao City the Chocolate Capital under a 2021 law, RA 11547."
+        },
+        {
+            "q": "What is the national fruit of the Philippines?",
+            "a": "The mango is widely called the national fruit, but no law has made it an official national symbol. The Carabao mango is the variety most Filipinos mean."
+        },
+        {
+            "q": "How many Filipino words are in the Oxford English Dictionary?",
+            "a": "PhilSTAR Life counted more than 200 Filipino terms in the OED in 2023. Later updates added gigil and lumpia in March 2025, and boodle fight, bunso, palengke, promdi and inasal in March 2026."
         },
         {
             "q": "How many UNESCO World Heritage Sites are in the Philippines?",
