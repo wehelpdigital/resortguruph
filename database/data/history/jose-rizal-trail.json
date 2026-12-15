@@ -1,0 +1,502 @@
+{
+    "slug": "jose-rizal-trail",
+    "kind": "journey",
+    "h1": "The José Rizal Trail: From Calamba to Bagumbayan",
+    "meta_title": "José Rizal Trail: Places of His Life in the Philippines",
+    "meta_description": "Trace José Rizal's life through 11 places in the Philippines: Calamba, Biñan, Intramuros, Tondo, his Dapitan exile, Fort Santiago and Bagumbayan.",
+    "card_title": "José Rizal's trail",
+    "card_blurb": "Eleven places in the Philippines that trace José Rizal's life, from his birth in Calamba in 1861 to his execution at Bagumbayan in 1896.",
+    "era": "Reform Movement and Revolution",
+    "period": "1861 to 1913",
+    "theme": "heroes",
+    "checked": "December 2026",
+    "intro": "José Rizal was born in Calamba, Laguna, on 19 June 1861 and was executed at Bagumbayan, outside the walls of Manila, on 30 December 1896. In between he studied in Biñan and Manila, spent most of ten years abroad, where he wrote the novels Noli Me Tangere and El Filibusterismo, came home twice, founded La Liga Filipina and lived four years in exile in Dapitan. His books have been credited with inspiring the Revolution of 1896, and he is honoured as the national hero of the Philippines.\n\nThis page follows him only through places in the Philippines that a visitor can still find, in the order he came to them. His years abroad, and his short return home in 1887, are told in a section instead of as stops.\n\nEach stop gives what happened there, with dates from Rizal's own memoir, the Intramuros Administration, the National Historical Commission of the Philippines (NHCP) and the historian Ambeth Ocampo, and what stands there today. Three stops are NHCP museums: his birthplace in Calamba, the barracks at Fort Santiago where he spent his last days, and his farm at Talisay in Dapitan.",
+    "highlights": [
+        {
+            "big": "1861",
+            "label": "Born in Calamba on 19 June"
+        },
+        {
+            "big": "1892 to 1896",
+            "label": "Exile in Dapitan"
+        },
+        {
+            "big": "56 days",
+            "label": "Held in Fort Santiago in 1896"
+        },
+        {
+            "big": "1912",
+            "label": "Remains laid in the Rizal Monument"
+        }
+    ],
+    "stops": [
+        {
+            "name": "Rizal Shrine (Museo ni Jose Rizal Calamba)",
+            "town": "Calamba",
+            "province": "Laguna",
+            "lat": 14.213677,
+            "lng": 121.166827,
+            "coord_note": "Wikipedia infobox for Rizal Shrine (Calamba)",
+            "date": "19 June 1861",
+            "year": 1861,
+            "title": "Born in Calamba",
+            "story": "José Protasio Rizal Mercado y Alonso Realonda was born here on 19 June 1861, the seventh child of Francisco Mercado and Teodora Alonso, and was christened three days later. His father spent about two years building the family house in the town centre, and Rizal spent his early childhood in it before he was sent to school in Biñan. He came back to Calamba in August 1887 to practise medicine. Spanish authorities confiscated the house in 1891, and his brother Paciano, who took it back during the Revolution, later lost it again.",
+            "leg": "",
+            "today": "The house standing today is a reconstruction: the original was destroyed in World War II, and the government rebuilt it under Executive Order No. 145 of 1948, with Juan F. Nakpil as supervising architect and much of the money given by schoolchildren, opening it on 19 June 1950. The NHCP runs it as the Museo ni Jose Rizal Calamba, with exhibits on his childhood on the ground floor and the family rooms upstairs, among them the bedroom with the bed where he was born.",
+            "people": [
+                "José Rizal",
+                "Francisco Mercado",
+                "Teodora Alonso",
+                "Paciano Rizal"
+            ],
+            "source": [
+                1,
+                2,
+                3,
+                4,
+                5
+            ],
+            "photo": "/storage/rg-media/places/rizal-shrine-calamba-city.jpg"
+        },
+        {
+            "name": "School of Dr. Jose P. Rizal Site and Museum",
+            "town": "Biñan",
+            "province": "Laguna",
+            "lat": 14.3366,
+            "lng": 121.0837,
+            "coord_note": "Wikipedia infobox for School of Dr. Jose P. Rizal Site and Museum",
+            "date": "1870",
+            "year": 1870,
+            "title": "First school away from home",
+            "story": "Rizal's father was born in Biñan, and he sent the boy there to go on with the Latin lessons he had begun at home. In his memoir Rizal recalls arriving with his brother Paciano one Sunday at nightfall, living at an aunt's house and studying under Maestro Justiniano Aquino Cruz, whose small house doubled as the school. He writes that he left Biñan by steamer on the afternoon of 17 December 1870, aged nine. The dates are argued over: some accounts put his arrival in June 1869, Ambeth Ocampo dates it to 1870, and the city of Biñan marked the 150th anniversary of the end of his schooling there in December 2021.",
+            "leg": "Taken from Calamba to Biñan by his brother Paciano, a trip Rizal put at about an hour and a half; he went home by lake steamer.",
+            "today": "A historical marker has stood on the site since 1948, placed by the Philippines Historical Committee, the forerunner of the NHCP. The museum on Rizal's early schooling first opened in 2016, and the city of Biñan restored it and inaugurated it as a site and museum in December 2021.",
+            "people": [
+                "José Rizal",
+                "Paciano Rizal",
+                "Justiniano Aquino Cruz"
+            ],
+            "source": [
+                5,
+                6,
+                7,
+                8
+            ]
+        },
+        {
+            "name": "Site of the Ateneo Municipal de Manila, Intramuros",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.59096,
+            "lng": 120.97465,
+            "coord_note": "No coordinates found for the old campus inside Intramuros; the map falls back to Manila Position from an OpenStreetMap search: Intramuros, Fifth District, Manila, Capital District, Metro Manila, 1002, Philippines.",
+            "date": "June 1872 to 1877",
+            "year": 1872,
+            "title": "A Jesuit schoolboy in the walled city",
+            "story": "Rizal arrived in Manila on 10 June 1872, took his entrance examinations at San Juan de Letran and enrolled at the Ateneo Municipal de Manila, the Jesuit school inside Intramuros. Ambeth Ocampo points out that the Ateneo of his day was a colegio, a secondary school, not a university. Rizal studied there from 1872 until 1877, when he received his Bachiller en Artes, and wrote his first poems as a student there.",
+            "leg": "After a year back at school in Calamba, Rizal was sent to Manila with his brother Paciano in June 1872.",
+            "today": "The Intramuros campus was destroyed by fire on 13 August 1932, and the Ateneo moved to Padre Faura Street in Ermita and, in 1952, to Loyola Heights in Quezon City. The historical marker placed on the old campus in 1935 is now kept in NHCP storage.",
+            "people": [
+                "José Rizal",
+                "Paciano Rizal"
+            ],
+            "source": [
+                5,
+                4,
+                10,
+                11,
+                9
+            ],
+            "approx": true,
+            "photo": "/storage/rg-media/places/intramuros-manila.jpg"
+        },
+        {
+            "name": "University of Santo Tomas (Arch of the Centuries)",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.6084,
+            "lng": 120.9908,
+            "coord_note": "Wikipedia infobox for UST Plaza Intramuros, the plaza on the Sampaloc campus where the Arch of the Centuries stands; the old campus inside Intramuros has no pin",
+            "date": "1877 to 3 May 1882",
+            "year": 1877,
+            "title": "Philosophy, then medicine, at Santo Tomas",
+            "story": "After the Ateneo, Rizal enrolled at the University of Santo Tomas, run by the Dominicans and then still inside Intramuros, and took Philosophy and Letters and then a course in medicine. The university also owned the Calamba estate, where his father was a tenant. On 3 May 1882 Rizal left Manila secretly for Spain on a passport in a cousin's name, with money from his brother Paciano, to finish his studies at the Universidad Central de Madrid.",
+            "leg": "A short move inside the walled city, from the Jesuit colegio to the Dominican university.",
+            "today": "The university later left Intramuros for its campus in Sampaloc. The central lower section of the main doorway of the old Intramuros campus was moved piece by piece and rebuilt there in 1954 as the Arch of the Centuries, which stands in the campus's Plaza Intramuros.",
+            "people": [
+                "José Rizal",
+                "Paciano Rizal"
+            ],
+            "source": [
+                9,
+                12,
+                5,
+                4
+            ],
+            "photo_name": "university of santo tomas campus|manila",
+            "photo": "/storage/rg-media/places/university-of-santo-tomas-campus-manila.jpg"
+        },
+        {
+            "name": "Plaza La Liga Filipina, Ilaya Street, Tondo",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.61891,
+            "lng": 120.96604,
+            "coord_note": "No coordinates found; the plaza is on Ilaya Street in Tondo. The map falls back to Manila Position from an OpenStreetMap search: Tondo, First District, Manila, Capital District, Metro Manila, Philippines.",
+            "date": "3 July 1892",
+            "year": 1892,
+            "title": "La Liga Filipina is founded",
+            "story": "Rizal came home from Hong Kong at noon on 26 June 1892 under a safe conduct from Governor-General Eulogio Despujol, took Room 22 at the Hotel de Oriente in Binondo, and spent the next days seeing Despujol about his family and travelling by train to Malolos, San Fernando and Tarlac. On 3 July 1892, at the house of Doroteo Ongjunco on Ilaya Street in Tondo, he founded La Liga Filipina, a society for mutual aid, education, farming and trade, and the study of reforms. On 6 July he was arrested and taken to Fort Santiago, and in the early hours of 15 July he was put aboard the steamer Cebu for exile in Dapitan. Without him the Liga became inactive, was revived for a time and was later dissolved, and its members split: its conservative members formed the Cuerpo de Compromisarios, and its radicals, led by Andrés Bonifacio, founded the Katipunan.",
+            "leg": "After four years abroad, Rizal landed in Manila from Hong Kong on 26 June 1892 and founded the Liga in Tondo a week later.",
+            "today": "Ongjunco's house is gone, and a small plaza now occupies the site on Ilaya Street. A national historical marker was installed there in 2015.",
+            "people": [
+                "José Rizal",
+                "Doroteo Ongjunco",
+                "Eulogio Despujol",
+                "Andrés Bonifacio"
+            ],
+            "source": [
+                5,
+                13,
+                14
+            ],
+            "approx": true
+        },
+        {
+            "name": "Dapitan plaza and the Relief Map of Mindanao",
+            "town": "Dapitan",
+            "province": "Zamboanga del Norte",
+            "lat": 8.65485,
+            "lng": 123.42475,
+            "coord_note": "Wikipedia infobox for Relief Map of Mindanao",
+            "date": "17 July 1892",
+            "year": 1892,
+            "title": "Landing in exile",
+            "story": "The Cebu reached Dapitan on Sunday, 17 July 1892, and Rizal was rowed ashore at seven in the evening in a heavy sea; in his own account the beach looked gloomy in the dark, lit only by a lantern. He began his exile in the town, and over the next four years, Austin Craig records, he used the fees from his medical practice to improve Dapitan, set up a water system and had the plaza lighted. Near the church of St. James the Greater he laid out a relief map of Mindanao in the ground, using rattan sticks to measure the scale. He was watched with suspicion as a Mason and as the author of his novels, and heard Mass from outside the church.",
+            "leg": "By steamer from Manila, down the east coast of Mindoro and the west coast of Panay, arriving two days after leaving.",
+            "today": "The relief map is still in the plaza, recognised by the NHCP in 2011, and the church of St. James the Greater, built in 1871, still stands beside it. A landmark called the Punto del Desembarco de Rizal marks where he came ashore.",
+            "people": [
+                "José Rizal"
+            ],
+            "source": [
+                5,
+                15,
+                16,
+                17
+            ],
+            "photo_name": "dapitan city plaza and rizal s relief map of mindanao|dapitan",
+            "photo": "/storage/rg-media/places/dapitan-city-plaza-and-rizals-relief-map-of-mindanao-dapitan.jpg"
+        },
+        {
+            "name": "Rizal Shrine, Talisay (Museo ni Jose Rizal Dapitan)",
+            "town": "Dapitan",
+            "province": "Zamboanga del Norte",
+            "lat": 8.66722,
+            "lng": 123.41667,
+            "coord_note": "Wikipedia infobox for José Rizal Memorial Protected Landscape (Rizal Shrine, Dapitan)",
+            "date": "1892 to 1896",
+            "year": 1892,
+            "title": "Four years at Talisay",
+            "story": "About two months after arriving, Rizal bought a 16-hectare estate at Talisay, about a kilometre northwest of the town, with his share of a lottery prize. There he built houses, started a farm, opened a school for boys and ran a clinic where, Craig notes, patients came even from ports on the China coast; he also built a dam and an aqueduct, and kept up his research in natural history and languages. His mother and sisters came to live with him, and so did Josephine Bracken, the adopted daughter of a blind American who had come to Dapitan for treatment. Most of the poems of his last years were written here, among them 'Mi retiro', written at a rock that still carries its name. He left in 1896 to serve as a volunteer doctor in the yellow fever hospitals of Cuba, with letters of recommendation from Governor-General Ramón Blanco; Craig dates his departure to 1 August 1896.",
+            "leg": "From the town to the Talisay estate, about a kilometre northwest along the bay.",
+            "today": "After the estate became a public park in 1913, the buildings were reconstructed on their original sites, among them his main house, the octagonal Casa Redonda that served as clinic and student quarters, and the huts for patients. The site is a national shrine and part of a protected landscape looked after by the NHCP with the Department of Environment and Natural Resources; its museum, the Museo ni Jose Rizal Dapitan, shows the blackboard and table he used for teaching, his clothes and his eye surgery tools.",
+            "people": [
+                "José Rizal",
+                "Josephine Bracken",
+                "Teodora Alonso"
+            ],
+            "source": [
+                18,
+                15,
+                4,
+                5,
+                2
+            ]
+        },
+        {
+            "name": "Fort Santiago (Museo ni Jose Rizal Fort Santiago)",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.59444,
+            "lng": 120.96972,
+            "coord_note": "Wikipedia infobox for Rizal Shrine (Intramuros)",
+            "date": "3 November to 29 December 1896",
+            "year": 1896,
+            "title": "The last 56 days",
+            "story": "Rizal never reached Cuba. He was made a prisoner on the voyage to Spain, sent back from Barcelona aboard the steamer Colón and held in Fort Santiago from 3 November to 29 December 1896, a stay of 56 days; he had been held in the fort once before, for about a week in July 1892. A military court that sat at the Cuartel de España in Intramuros condemned him to death on 26 December for forming an illegal association and inciting rebellion, and the sentence was read to him at 6:00 a.m. on 29 December. The poem now known as 'Mi último adiós', believed to have been written on the eve of his execution, was hidden in the alcohol burner he used in his cell and given to his sister Trinidad.",
+            "leg": "Arrested on his way to Spain, he was shipped back from Barcelona and brought to Fort Santiago on 3 November 1896.",
+            "today": "The barracks where he was held were left in ruins after the Battle of Manila in 1945; the right wing, which held his cell, was rebuilt in 1953 and, renovated in 1998 and modernised in 2014, is now the Museo ni Jose Rizal Fort Santiago, run by the NHCP. It shows a reconstructed cell and trial room, the alcohol stove linked to the poem, letters to his family and a vertebra said to come from where the bullet struck. The Cuartel de España site is now occupied by the Pamantasan ng Lungsod ng Maynila.",
+            "people": [
+                "José Rizal",
+                "Trinidad Rizal",
+                "Rafael Dominguez"
+            ],
+            "source": [
+                9,
+                19,
+                4,
+                5,
+                20
+            ],
+            "photo": "/storage/rg-media/places/fort-santiago-manila.jpg"
+        },
+        {
+            "name": "Execution site, Rizal Park (Bagumbayan)",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.5825,
+            "lng": 120.97833,
+            "coord_note": "approx: Wikipedia infobox for Rizal Park (park centre); the execution site statues stand about 100 m north-northwest of the Rizal Monument",
+            "date": "30 December 1896",
+            "year": 1896,
+            "title": "Execution at Bagumbayan",
+            "story": "At about 6:30 a.m. on 30 December 1896 Rizal was taken from Fort Santiago to Bagumbayan, the open field outside the city walls where the priests Mariano Gomez, José Burgos and Jacinto Zamora had been executed in 1872. He was shot by a firing squad, and the Intramuros Administration records that it was over by 7:03 a.m.; he was 35 years old. For decades the Rizal Monument was taken to mark the spot, but the Official Gazette notes that a reappraisal in the 1930s placed the execution site a short distance away.",
+            "leg": "Taken under guard from Fort Santiago, out of the walled city, to the field of Bagumbayan early on 30 December.",
+            "today": "Life-size statues of the execution stand on the site, north of the Rizal Monument, with 'Mi último adiós' engraved in black granite, and the NHCP placed a marker on the spot in 1991. Rizal Park is managed by the National Parks Development Committee.",
+            "people": [
+                "José Rizal"
+            ],
+            "source": [
+                21,
+                9,
+                20,
+                14,
+                5,
+                22
+            ]
+        },
+        {
+            "name": "Paco Park (old Paco cemetery)",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.58122,
+            "lng": 120.98889,
+            "coord_note": "Wikipedia infobox for Paco Park",
+            "date": "30 December 1896 to 17 August 1898",
+            "year": 1896,
+            "title": "A secret grave in Paco",
+            "story": "Rizal's body was buried in secret the same day in the municipal cemetery at Paco, where the three priests executed in 1872, Gomez, Burgos and Zamora, had also been laid. The Guardia Civil Veterana guarded the grave for fifteen days. His sister Narcisa found the place, and in August 1898, right after the Americans took Manila, Filipinos marked it with a cross inscribed only 'December 30, 1896'. The remains were exhumed on 17 August 1898.",
+            "leg": "Taken from Bagumbayan to the Paco cemetery and buried the same day.",
+            "today": "The cemetery stopped taking burials in 1912 and became a national park in 1966; it is now a garden managed by the National Parks Development Committee, with the St. Pancratius Chapel at the back and a bust and marker at Rizal's first grave. The National Museum recognised it as a National Cultural Treasure in 2015.",
+            "people": [
+                "José Rizal",
+                "Narcisa Rizal"
+            ],
+            "source": [
+                23,
+                24,
+                5,
+                22
+            ],
+            "photo": "/storage/rg-media/places/paco-park-manila.jpg"
+        },
+        {
+            "name": "Rizal Monument, Rizal Park",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.581669,
+            "lng": 120.976694,
+            "coord_note": "Wikipedia infobox for Rizal Monument",
+            "date": "30 December 1912",
+            "year": 1912,
+            "title": "Where his remains rest",
+            "story": "On 28 September 1901 the Philippine Commission set aside land on the Luneta for a monument that would hold Rizal's remains, and a design competition followed from 1905 to 1907. Carlo Nicoli of Carrara won first prize, but the contract went to the Swiss sculptor Richard Kissling for his entry 'Motto Stella'. On 29 December 1912 the remains were carried to the Marble Hall of the Ayuntamiento in Intramuros for a vigil, and the next day, 30 December 1912, they were interred at the monument site. The monument was inaugurated on 30 December 1913, the 17th anniversary of his death.",
+            "leg": "From a vigil at the Ayuntamiento in Intramuros to the Luneta, in December 1912.",
+            "today": "The bronze and granite monument is the centre of Rizal Park and was declared a National Historical Landmark in 2013. Sentries of the Philippine Marine Corps guard it at all hours, with a changing of the guard every day.",
+            "people": [
+                "José Rizal",
+                "Richard Kissling",
+                "Carlo Nicoli"
+            ],
+            "source": [
+                22,
+                9,
+                21
+            ],
+            "photo": "/storage/rg-media/places/rizal-park-luneta-manila.jpg"
+        }
+    ],
+    "sections": [
+        {
+            "heading": "Years abroad and the return of 1887",
+            "body": "Rizal left Manila in May 1882 and spent most of the next ten years in Europe and Asia. According to Ambeth Ocampo he took his licentiate in medicine at the Universidad Central de Madrid in 1884 and in philosophy in 1885, then went to Heidelberg and Paris to train in eye surgery, hoping to treat his mother's failing sight. He finished his first novel, Noli Me Tangere, in Berlin in February 1887.\n\nHe came home in August 1887 and settled in Calamba to practise medicine, but the novel had made him notorious, and Governor-General Emilio Terrero advised him to leave for his own safety. He sailed again in February 1888, by way of Japan and the United States, to London, where he annotated Antonio de Morga's 1609 history of the islands (published in Paris in 1890). He worked on El Filibusterismo in Belgium in 1890, wrote for the reform paper La Solidaridad, and by 1891 was practising medicine in Hong Kong, from where he returned to Manila in June 1892."
+        },
+        {
+            "heading": "The debates along the trail",
+            "body": "Several details on this trail are still argued over. Rizal's Biñan schooling is dated from June 1869 in some accounts, to 1870 in his own memoir and in Ocampo's reading, and to 1871 in the city of Biñan's commemorations. For decades the Rizal Monument was taken to mark the place where he was shot; a reappraisal in the 1930s placed the execution site a short distance away, where the statues and the NHCP marker now stand.\n\nEven his last poem has two dates. Ocampo writes that 'Mi último adiós' is believed to have been composed on the eve of the execution, 29 December 1896, while the chronology in Austin Craig's edition of Rizal's memoir puts it on 12 December. The unsigned, undated and untitled manuscript is kept at the National Library of the Philippines."
+        },
+        {
+            "heading": "Who looks after the trail today",
+            "body": "Three stops are museums of the National Historical Commission of the Philippines: the Museo ni Jose Rizal in Calamba, in Fort Santiago and in Dapitan, all on the list of 27 NHCP history museums that reopened in 2021. Rizal Park and Paco Park are managed by the National Parks Development Committee, Fort Santiago lies within the walled city run by the Intramuros Administration, and the Biñan school site was restored by the city of Biñan. The Talisay estate in Dapitan is also a protected landscape, shared by the NHCP and the Department of Environment and Natural Resources."
+        }
+    ],
+    "visit_tips": [
+        "The Manila stops group together: Fort Santiago and the old Ateneo site are inside Intramuros, the execution site and the Rizal Monument are in Rizal Park just south of the walls, and Paco Park is a short ride east. Tondo and the UST campus in Sampaloc are each a separate short trip.",
+        "Calamba and Biñan are both in Laguna, south of Manila, and fit into one day trip.",
+        "Dapitan is far from the rest: the Talisay shrine is about 9 km north of Dipolog Airport, so most visitors fly to Dipolog. The shrine, the plaza with the relief map and the landing marker are all in Dapitan City.",
+        "Opening days and hours of the NHCP museums change; check the museum's official page or social media before going.",
+        "At the Rizal Monument the Marine sentries change guard every day, and the execution site statues are a short walk north."
+    ],
+    "faq": [
+        {
+            "q": "Where was José Rizal born?",
+            "a": "In Calamba, Laguna, on 19 June 1861. The family house was destroyed in World War II; the reconstruction opened on 19 June 1950 and is now the NHCP's Museo ni Jose Rizal Calamba."
+        },
+        {
+            "q": "Where is José Rizal buried?",
+            "a": "His remains rest at the Rizal Monument in Rizal Park, Manila, where they were interred on 30 December 1912. He was first buried in secret in the Paco cemetery, now Paco Park, and his remains were exhumed on 17 August 1898."
+        },
+        {
+            "q": "Is the Rizal Monument the exact spot where Rizal was executed?",
+            "a": "No. A reappraisal in the 1930s placed the execution site a short distance away. It is marked by life-size statues and a 1991 NHCP marker about 100 metres north-northwest of the monument."
+        },
+        {
+            "q": "How long was Rizal in exile in Dapitan?",
+            "a": "About four years. He arrived on 17 July 1892 and left in 1896 to volunteer as a doctor in Cuba; Austin Craig dates his departure to 1 August 1896."
+        },
+        {
+            "q": "Where was Rizal imprisoned before his execution?",
+            "a": "In Fort Santiago, Intramuros, for 56 days, from 3 November to 29 December 1896. The rebuilt barracks wing that held his cell is now the Museo ni Jose Rizal Fort Santiago."
+        },
+        {
+            "q": "Where did Rizal go to school in the Philippines?",
+            "a": "First under Maestro Justiniano Aquino Cruz in Biñan, Laguna, then at the Ateneo Municipal de Manila in Intramuros from 1872 to 1877, and at the University of Santo Tomas until he left for Spain in May 1882."
+        }
+    ],
+    "sources": [
+        {
+            "title": "Rizal Shrine (Calamba)",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Rizal_Shrine_(Calamba)"
+        },
+        {
+            "title": "All 27 history museums around the country have reopened to the public (Kara Santos, 3 March 2021)",
+            "publisher": "PhilSTAR Life",
+            "url": "https://philstarlife.com/geeky/311737-all-27-nhcp-museums-have-reopened-to-the-public"
+        },
+        {
+            "title": "Executive Order No. 145, s. 1948",
+            "publisher": "Official Gazette of the Republic of the Philippines",
+            "url": "https://www.officialgazette.gov.ph/1948/06/19/executive-order-no-145-s-1948/"
+        },
+        {
+            "title": "José Rizal in Filipino Literature and History (Ambeth R. Ocampo), in Between Spain and the Philippines: José Rizal, the Writer",
+            "publisher": "Biblioteca Nacional de España",
+            "url": "https://www.bne.es/es/Micrositios/Exposiciones/Rizal/resources/documentos/rizal_estudio_02.pdf"
+        },
+        {
+            "title": "Rizal's own story of his life (José Rizal, edited by Austin Craig)",
+            "publisher": "Project Gutenberg",
+            "url": "https://www.gutenberg.org/cache/epub/48438/pg48438.txt"
+        },
+        {
+            "title": "School of Dr. Jose P. Rizal Site and Museum",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/School_of_Dr._Jose_P._Rizal_Site_and_Museum"
+        },
+        {
+            "title": "Biñan commemorates 150th anniversary of Rizal's education in the city (Carla Bauto Deña, 17 December 2021)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2021/12/17/binan-commemorates-150th-anniversary-of-rizals-education-in-the-city"
+        },
+        {
+            "title": "Biñan embraces Rizal as its own",
+            "publisher": "Philippine Daily Inquirer",
+            "url": "https://newsinfo.inquirer.net/955876/binan-embraces-rizal-as-its-own/amp"
+        },
+        {
+            "title": "Museo ni Rizal",
+            "publisher": "Intramuros Administration",
+            "url": "https://intramuros.gov.ph/mnr/"
+        },
+        {
+            "title": "History of the Ateneo de Manila",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/History_of_the_Ateneo_de_Manila"
+        },
+        {
+            "title": "Rizal's Ateneo (Ambeth R. Ocampo)",
+            "publisher": "Philippine Daily Inquirer",
+            "url": "https://opinion.inquirer.net/75712/rizals-ateneo"
+        },
+        {
+            "title": "UST Plaza Intramuros",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/UST_Plaza_Intramuros"
+        },
+        {
+            "title": "La Liga Filipina",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/La_Liga_Filipina"
+        },
+        {
+            "title": "Markers of the country's significant past relegated to insignificance (10 August 2023)",
+            "publisher": "VERA Files",
+            "url": "https://verafiles.org/articles/markers-of-the-countrys-significant-past-relegated-to-insignificance"
+        },
+        {
+            "title": "5 historical spots to visit in Dapitan, Jose Rizal's place of exile (15 April 2025)",
+            "publisher": "GMA News",
+            "url": "https://www.gmanetwork.com/news/lifestyle/travel/942885/5-historical-spots-to-visit-in-dapitan-jose-rizal-s-place-of-exile/story"
+        },
+        {
+            "title": "Relief Map of Mindanao",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Relief_Map_of_Mindanao"
+        },
+        {
+            "title": "Proclamation No. 930, s. 1992",
+            "publisher": "Official Gazette of the Republic of the Philippines",
+            "url": "https://www.officialgazette.gov.ph/1992/06/25/proclamation-no-930-s-1992/"
+        },
+        {
+            "title": "José Rizal Memorial Protected Landscape (Rizal Shrine, Dapitan)",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Rizal_Shrine_(Dapitan)"
+        },
+        {
+            "title": "Rizal Shrine (Intramuros)",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Rizal_Shrine,_Intramuros"
+        },
+        {
+            "title": "The Centenary of the Rizal Monument",
+            "publisher": "Official Gazette of the Republic of the Philippines",
+            "url": "https://www.officialgazette.gov.ph/rizal-monument/"
+        },
+        {
+            "title": "Rizal Park",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Rizal_Park"
+        },
+        {
+            "title": "Rizal Monument",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Rizal_Monument"
+        },
+        {
+            "title": "Paco Park",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Paco_Park"
+        },
+        {
+            "title": "Paco Park",
+            "publisher": "National Parks Development Committee",
+            "url": "https://npdc.gov.ph/paco-park/"
+        }
+    ],
+    "photo_queries": [
+        "Rizal Shrine, Calamba, Laguna",
+        "Museo ni Jose Rizal, Fort Santiago, Intramuros",
+        "Rizal Shrine, Talisay, Dapitan",
+        "Relief Map of Mindanao, Dapitan plaza",
+        "Rizal Monument, Rizal Park, Manila",
+        "Rizal execution site statues, Rizal Park, Manila",
+        "Paco Park, Manila",
+        "Arch of the Centuries, University of Santo Tomas, Manila",
+        "School of Dr. Jose P. Rizal Site and Museum, Biñan",
+        "La Liga Filipina marker, Ilaya Street, Tondo"
+    ],
+    "notes": "Biñan dates: Rizal's memoir (Craig edition) says he left Biñan on 17 December 1870 and Craig's chronology puts him there in 1870; an Inquirer report (search result) gives his arrival as June 1869 and quotes Ocampo dating it to 1870; the city of Biñan marked the 150th anniversary of the end of his schooling in December 2021, implying 1871. Bachiller en Artes: Ocampo (BNE essay) gives 1877, Craig's chronology gives 23 March 1876; Ocampo used. University of Santo Tomas: Craig's chronology has him entering in June 1876 and starting medicine in June 1877; Ocampo implies 1877 after the Ateneo; the page says 1877 to 1882. Madrid degrees: Ocampo gives medicine 1884 and philosophy 1885, Craig 1885 and 1886; Ocampo used. Departure from Dapitan: Craig dates it 1 August 1896; other accounts (search results only) give 31 July 1896. Execution time: Intramuros Administration says it was over by 7:03 a.m.; Craig says 7:30 a.m.; VERA Files says 7 a.m. 'Mi último adiós': Ocampo says believed composed on 29 December 1896, Craig's chronology says 12 December. Executive Order No. 145 is listed by the Official Gazette as s. 1948 (dated 19 June 1948) while Wikipedia says Quirino signed it in 1949. Where the remains were kept between August 1898 and December 1912 was not confirmed, so the page does not say. The 1887 return is told in a section, not as a second Calamba stop, to avoid two pins in the same place. The Hotel de Oriente in Binondo (Room 22, 1892) is mentioned in the Tondo stop only; no visitable site was confirmed. No coordinates found for the old Ateneo site in Intramuros or for Plaza La Liga Filipina (both null). The execution stop uses the Rizal Park infobox coordinates as an approximation. Relief map: Wikipedia gives NHCP recognition on 24 May 2011 (Resolution No. 3) and a marker dated 20 June 2005; another search result calls it a National Cultural Treasure of 2005; the page says only 'recognised by the NHCP in 2011'. The NHCP site, the Official Gazette, the Inquirer and the Dapitan city site refused the fetcher (403); facts credited to the Official Gazette Rizal Monument page (6:30 a.m. departure from Fort Santiago, the 1930s reappraisal of the execution site) and to Proclamation No. 930 come from search-result text, and the Inquirer pages were seen only in search results. Josephine Bracken's marriage to Rizal in Fort Santiago (in Craig's chronology) is disputed and left out. An evening light-and-sound show at the execution site is described on Wikipedia but its current schedule was not confirmed, so it is left out.",
+    "hero_photo": "/storage/rg-media/places/rizal-shrine-calamba-city.jpg"
+}

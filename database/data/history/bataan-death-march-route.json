@@ -1,0 +1,503 @@
+{
+    "slug": "bataan-death-march-route",
+    "kind": "journey",
+    "h1": "The Bataan Death March Route, April 1942",
+    "meta_title": "Bataan Death March Route: Mariveles to Capas, April 1942",
+    "meta_description": "Trace the Bataan Death March of April 1942 from Mariveles and Bagac to San Fernando, Capas and Camp O'Donnell, with the markers and shrines on the way.",
+    "card_title": "Bataan Death March, 1942",
+    "card_blurb": "The forced march of Filipino and American prisoners from Mariveles to Camp O'Donnell, town by town, with the shrines that remember them.",
+    "era": "World War II",
+    "period": "April 1942",
+    "theme": "war",
+    "checked": "December 2026",
+    "intro": "On 9 April 1942 the Filipino and American forces on Bataan surrendered to the Japanese army after about three months of fighting. In the days that followed, tens of thousands of prisoners were marched north out of the peninsula from Mariveles and Bagac to San Fernando in Pampanga, crowded into railway freight cars to Capas in Tarlac, and made to walk the last stretch to Camp O'Donnell. Thousands died on the road and many more in the camp. It is remembered as the Bataan Death March.\n\nThis page follows the route in order: the last battle line at Mount Samat, the surrender near Lamao, Kilometre 0 at Mariveles, the east road through Cabcaben, Limay and Orion, the second column from Bagac, then Pilar, Balanga, Abucay, Samal, Orani and Hermosa, the Pampanga towns of Lubao, Guagua, Bacolor and San Fernando, the train to Capas and the camp, now the Capas National Shrine.\n\nSources differ on how many marched, how far they walked and how many died. Where they differ, the page gives each figure with its source.",
+    "highlights": [
+        {
+            "big": "9 April 1942",
+            "label": "Bataan surrenders"
+        },
+        {
+            "big": "70,000+",
+            "label": "Filipino and American prisoners on the march (NHCP markers)"
+        },
+        {
+            "big": "65 miles",
+            "label": "Mariveles to San Fernando on foot (US Army history)"
+        },
+        {
+            "big": "6 km",
+            "label": "last walk from Capas station to Camp O'Donnell (NHCP markers)"
+        }
+    ],
+    "stops": [
+        {
+            "name": "Mount Samat (Dambana ng Kagitingan)",
+            "town": "Pilar",
+            "province": "Bataan",
+            "lat": 14.6065,
+            "lng": 120.5095,
+            "coord_note": "OpenStreetMap (Nominatim), Mount Samat National Shrine",
+            "date": "3 to 5 April 1942",
+            "year": 1942,
+            "title": "The last battle line",
+            "story": "Filipino and American troops had held Bataan since January 1942. On Good Friday, 3 April 1942, General Masaharu Homma opened the final Japanese offensive with what the US Army's official history calls the most devastating barrage of the campaign, with Mount Samat as its first objective. By the end of 4 April the defenders' main line in that sector had fallen, and on 5 April the 21st Division gave up Mount Samat. Within days the defence of the peninsula collapsed.",
+            "leg": "",
+            "today": "The Dambana ng Kagitingan (Shrine of Valor) honours the Filipino and American soldiers who fought on Bataan from January to April 1942. It was proclaimed a national shrine on 14 April 1966 and built from 1966 to 1970. Its Memorial Cross stands on the summit at 555 metres above sea level, with a viewing gallery reached by lift or stairs. It is one of the military shrines of the Philippine Veterans Affairs Office (PVAO), and the national Araw ng Kagitingan rites are held here.",
+            "people": [
+                "Masaharu Homma"
+            ],
+            "source": [
+                7,
+                11,
+                13,
+                14,
+                17,
+                16,
+                23
+            ],
+            "photo_name": "mount samat national shrine|pilar",
+            "photo": "/storage/rg-media/places/mount-samat-national-shrine-dambana-ng-kagitingan-pilar.jpg"
+        },
+        {
+            "name": "Lamao",
+            "town": "Limay",
+            "province": "Bataan",
+            "lat": 14.5133,
+            "lng": 120.6081,
+            "coord_note": "OpenStreetMap (Nominatim), Barangay Lamao, Limay; the house where the surrender was agreed is not marked on the map",
+            "date": "9 April 1942",
+            "year": 1942,
+            "title": "The surrender of Bataan",
+            "story": "On the night of 8 April Major General Edward P. King Jr., commander of the Luzon Force, decided to surrender, saying the decision was entirely his. On the morning of 9 April he crossed to the Japanese lines and met Colonel Motoo Nakayama of Homma's staff at a house near the Lamao River bridge, and at about 12:30 he agreed to surrender unconditionally. The US Army's official history gives King's force as 78,000, of whom about 2,000 escaped by boat that night; the rest became prisoners.",
+            "leg": "South-east from Mount Samat to the front line near Lamao, on the east coast of the peninsula.",
+            "today": "This page found no NHCP marker at Lamao. The surrender is remembered at Balanga, where a Surrender Monument at Balanga Elementary School shows King surrendering to Nakayama (see Balanga below).",
+            "people": [
+                "Edward P. King Jr.",
+                "Motoo Nakayama"
+            ],
+            "source": [
+                12,
+                17
+            ]
+        },
+        {
+            "name": "Kilometre 0, Mariveles",
+            "town": "Mariveles",
+            "province": "Bataan",
+            "lat": 14.4356,
+            "lng": 120.4903,
+            "coord_note": "OpenStreetMap (Nominatim), Mariveles town; the Km 0 shrine is on the National Road in Barangay Poblacion",
+            "date": "10 April 1942",
+            "year": 1942,
+            "title": "The march begins",
+            "story": "On 10 April 1942, on Japanese orders, prisoners at Mariveles at the southern tip of the peninsula began to march north. The NHCP markers count more than 70,000 Filipino and American soldiers on the march from Mariveles and Bagac, many of them already exhausted, ill and feverish after the siege. They were marched day and night, in hunger and thirst.",
+            "leg": "Prisoners from across southern Bataan were gathered at Mariveles.",
+            "today": "The World War II Death March Memorial Shrine on the National Road in Barangay Poblacion marks Kilometre 0, with a 1967 marker that tells the whole route and a 2017 NHCP marker, Pinagsimulan ng Death March. PNA reported that the Zero Kilometer marker was recognised as a historical shrine. PVAO's Freedom March has walked the route from here to the Capas National Shrine, about 160 km.",
+            "people": [],
+            "source": [
+                1,
+                2,
+                18,
+                9,
+                19
+            ]
+        },
+        {
+            "name": "The east road: Cabcaben, Limay and Orion",
+            "town": "Orion",
+            "province": "Bataan",
+            "lat": 14.6216,
+            "lng": 120.5772,
+            "coord_note": "OpenStreetMap (Nominatim), Orion town; Cabcaben (Mariveles) and Limay lie on the same road to the south",
+            "date": "April 1942",
+            "year": 1942,
+            "title": "Along the east road",
+            "story": "From Mariveles the prisoners were marched up the east coast road through Cabcaben, Limay and Orion. Groups of around a hundred men took about five days to cover the march, according to the US Army. The NHCP marker records that guards were brutal to those who fell behind and that thousands fell along the way.",
+            "leg": "North-east from Mariveles along the coast road, the route the kilometre markers follow.",
+            "today": "Death March markers stand along the national road, numbered by the kilometres from Mariveles. Some have been uprooted or damaged by road works, the Inquirer reported in 2019.",
+            "people": [],
+            "source": [
+                1,
+                15,
+                17,
+                21,
+                24,
+                20
+            ]
+        },
+        {
+            "name": "Bagac",
+            "town": "Bagac",
+            "province": "Bataan",
+            "lat": 14.5968,
+            "lng": 120.3923,
+            "coord_note": "OpenStreetMap (Nominatim), Bagac town",
+            "date": "11 April 1942",
+            "year": 1942,
+            "title": "The second column from Bagac",
+            "story": "Prisoners on the west side of the peninsula set out from Bagac on 11 April 1942, a day after the Mariveles column. They walked east across Bataan and joined the main route at Pilar.",
+            "leg": "A separate column, not a leg from Orion: these prisoners started on the west coast and crossed the peninsula to Pilar.",
+            "today": "Markers on this branch count the distance from Bagac; a Km 26 marker shows how far the column had come from Bagac (GMA News, 2012).",
+            "people": [],
+            "source": [
+                1,
+                2,
+                18,
+                17
+            ],
+            "route_from": []
+        },
+        {
+            "name": "Pilar",
+            "town": "Pilar",
+            "province": "Bataan",
+            "lat": 14.6669,
+            "lng": 120.5528,
+            "coord_note": "OpenStreetMap (Nominatim), Pilar town",
+            "date": "April 1942",
+            "year": 1942,
+            "title": "Where the two columns met",
+            "story": "At Pilar the column from Bagac met the prisoners coming up the east road from Mariveles, and the combined march went on north toward Balanga. Mount Samat, where the last battle had been fought, is in the same municipality.",
+            "leg": "North from Orion along the coast road; the Bagac column came in from the west.",
+            "today": "The Flaming Sword monument in Pilar marks the place where the soldiers from Mariveles and Bagac met (GMA News, 2012).",
+            "people": [],
+            "source": [
+                18,
+                17,
+                1,
+                11
+            ],
+            "route_from": [
+                4,
+                5
+            ]
+        },
+        {
+            "name": "Balanga",
+            "town": "Balanga",
+            "province": "Bataan",
+            "lat": 14.6812,
+            "lng": 120.5454,
+            "coord_note": "OpenStreetMap (Nominatim), Balanga Elementary School",
+            "date": "April 1942",
+            "year": 1942,
+            "title": "A short rest at Balanga",
+            "story": "At Balanga the prisoners were given a brief rest and some water, then sorted into groups and marched on, according to the 1967 marker. General Homma used Balanga Elementary School as his command post, and the surrender of the Luzon Force is remembered here.",
+            "leg": "North from Pilar along the coast road.",
+            "today": "A Surrender Monument at Balanga Elementary School shows King's surrender to Nakayama, and a 1952 marker on the Bataan Provincial Capitol grounds is dedicated to the Filipino and American soldiers and the civilians who fought and died in the defence of Bataan. The provincial government lists the Bataan World War II Museum among its landmarks.",
+            "people": [
+                "Masaharu Homma",
+                "Edward P. King Jr."
+            ],
+            "source": [
+                1,
+                17,
+                3,
+                11
+            ]
+        },
+        {
+            "name": "Abucay, Samal and Orani",
+            "town": "Orani",
+            "province": "Bataan",
+            "lat": 14.8012,
+            "lng": 120.5362,
+            "coord_note": "OpenStreetMap (Nominatim), Orani town; Abucay and Samal lie on the road to the south",
+            "date": "April 1942",
+            "year": 1942,
+            "title": "Abucay to Orani: prisoners separated",
+            "story": "From Balanga the groups were marched through Abucay and Samal to Orani. At Orani the Americans were separated from the Filipino prisoners, the 1967 marker says. People in the towns along the way risked their lives to give the marchers food and water. The church of Abucay became a Japanese headquarters after Bataan fell.",
+            "leg": "North along the coast road from Balanga through Abucay and Samal.",
+            "today": "A stone Death March marker stands at the approach of the big bridge in Orani, and a marker for the Filipino soldier stands in front of the Abucay church (GMA News, 2012).",
+            "people": [],
+            "source": [
+                1,
+                17
+            ]
+        },
+        {
+            "name": "Hermosa and the Layac junction",
+            "town": "Hermosa",
+            "province": "Bataan",
+            "lat": 14.8302,
+            "lng": 120.5086,
+            "coord_note": "OpenStreetMap (Nominatim), Hermosa town; the Layac junction is in neighbouring Dinalupihan",
+            "date": "April 1942",
+            "year": 1942,
+            "title": "Leaving the peninsula",
+            "story": "North of Orani the route passed through Hermosa and the Layac junction, where the Filipino and American forces had put up their first strong line of defence against the Japanese advance, before turning east into Pampanga.",
+            "leg": "North from Orani along the national road.",
+            "today": "The Bataan and Democracy marker stands at Balsik in Hermosa, and the Front Line of Defense monument at the Layac junction in Dinalupihan (GMA News, 2012).",
+            "people": [],
+            "source": [
+                1,
+                17
+            ]
+        },
+        {
+            "name": "Lubao, Guagua and Bacolor",
+            "town": "Guagua",
+            "province": "Pampanga",
+            "lat": 14.9654,
+            "lng": 120.6336,
+            "coord_note": "OpenStreetMap (Nominatim), Guagua town; the National Development Company compound is not on the map",
+            "date": "April 1942",
+            "year": 1942,
+            "title": "Through Pampanga",
+            "story": "In Pampanga the march went through Lubao to Guagua, where the prisoners rested with little food in the compound of the National Development Company, then on through Bacolor toward San Fernando. This is the route the 1967 NHCP marker gives.",
+            "leg": "East out of Bataan into Pampanga, by Lubao.",
+            "today": "This page found no NHCP marker for these three towns in the registry. The Death March kilometre markers continue along the road through Pampanga.",
+            "people": [],
+            "source": [
+                1,
+                22
+            ]
+        },
+        {
+            "name": "San Fernando railway station",
+            "town": "San Fernando",
+            "province": "Pampanga",
+            "lat": 15.0267,
+            "lng": 120.6868,
+            "coord_note": "OpenStreetMap (Nominatim), station point in Barangay Santo Niño, San Fernando; not checked against the 1892 building",
+            "date": "April 1942",
+            "year": 1942,
+            "title": "From the road to the boxcars",
+            "story": "The walk ended at San Fernando, about 65 miles from Mariveles by the count of the US Army's official history. Here the prisoners were loaded onto freight cars for Capas. The NHCP marker says they were packed so tightly into the cars that many died of suffocation on the way.",
+            "leg": "East from Bacolor into San Fernando, the end of the walking route.",
+            "today": "The station, built in 1892 on the Manila to Dagupan line of the Manila Railroad Company, carries a 2004 marker that records its part in the Death March and notes that José Rizal got off here on a visit to San Fernando. The 2026 Freedom March stopped at Km 102 in San Fernando.",
+            "people": [],
+            "source": [
+                4,
+                1,
+                12,
+                15,
+                22
+            ]
+        },
+        {
+            "name": "Capas railway station",
+            "town": "Capas",
+            "province": "Tarlac",
+            "lat": 15.336,
+            "lng": 120.5896,
+            "coord_note": "approx: Capas town (OpenStreetMap); the old station site was not found on the map",
+            "date": "April 1942",
+            "year": 1942,
+            "title": "Unloaded at Capas",
+            "story": "The train ran north to Capas in Tarlac. The prisoners who survived the trip were unloaded at the Capas station and, though on the point of collapse, forced to march to Camp O'Donnell. The NHCP markers give that last walk as 6 km; the US Army gives about seven miles.",
+            "leg": "By crowded freight train north from San Fernando to Capas.",
+            "today": "A 1967 marker, Death March April 1942, records the unloading at the Capas railroad station. The NHCP registry files it under San Fernando, Pampanga, although its text names Capas, and does not give its exact spot.",
+            "people": [],
+            "source": [
+                5,
+                2,
+                15
+            ]
+        },
+        {
+            "name": "Capas National Shrine (Camp O'Donnell)",
+            "town": "Capas",
+            "province": "Tarlac",
+            "lat": 15.3515,
+            "lng": 120.5451,
+            "coord_note": "OpenStreetMap (Nominatim), Capas National Shrine",
+            "date": "April to June 1942",
+            "year": 1942,
+            "title": "Camp O'Donnell",
+            "story": "Camp O'Donnell had been set up in 1940. The 2017 NHCP marker dates the arrival of the marchers to 15 April 1942. The 2002 NHCP marker says the camp held more than 40,000 Filipino and about 9,000 American prisoners who had survived the march, and that about 30,000 died there of disease and harsh conditions between April and June 1942; the dead were buried together. The US Army gives about 26,000 Filipino and 1,500 American deaths at the camp.",
+            "leg": "On foot from the Capas station, 6 km by the NHCP markers.",
+            "today": "After the war the site became part of the Clark Air Base reservation; it was returned to the Philippines on 9 April 1982. It is now the Capas National Shrine, proclaimed by President Corazon Aquino on 7 December 1991 according to PVAO (the NHCP marker gives 9 October 1991). PVAO says 31,000 trees on the grounds stand for the 25,000 Filipinos and 6,000 Americans who died in the camp; in 2022 PVAO received the land title for the shrine.",
+            "people": [],
+            "source": [
+                6,
+                2,
+                15,
+                8,
+                10
+            ],
+            "photo": "/storage/rg-media/places/capas-national-shrine-capas.jpg"
+        }
+    ],
+    "sections": [
+        {
+            "heading": "The fall of Bataan",
+            "body": "The Filipino and American forces on Bataan fought from January to April 1942. The final Japanese offensive opened on 3 April with a bombardment aimed at the line around Mount Samat, and by 8 April the commander of the Luzon Force, Major General Edward P. King Jr., judged that the Japanese would reach Mariveles the next day. He surrendered on 9 April 1942 near Lamao. A 2026 US Army article calls it the largest army under American command ever to surrender.\n\nThe prisoners were moved north to Camp O'Donnell in Tarlac. Most walked the whole length of the peninsula and on into Pampanga before the train ride to Capas."
+        },
+        {
+            "heading": "How many marched, how far, and how many died",
+            "body": "Prisoners: the NHCP markers say more than 70,000 Filipino and American soldiers; the US Army gives about 75,000; the National WWII Museum gives 60,000 to 80,000; and Louis Morton's official history gives King's force on Bataan as 78,000, of whom about 2,000 escaped by boat before the surrender.\n\nDistance: the US Army and the National WWII Museum give about 65 miles from Mariveles to San Fernando, and GMA News described a 111-kilometre march. The last walk from Capas station to the camp is 6 km on the NHCP markers and about seven miles in the US Army account. The Freedom March route from Kilometre 0 to the Capas National Shrine is about 160 km.\n\nDeaths: on the march itself the US Army estimates roughly 2,500 Filipinos and 500 Americans; a study in the Asia-Pacific Journal puts even the most conservative estimate at about 6,000 Filipinos and 650 Americans; the NHCP marker says thousands fell along the way. At Camp O'Donnell the NHCP marker gives about 30,000 deaths between April and June 1942, the US Army about 26,000 Filipinos and 1,500 Americans, and PVAO 25,000 Filipinos and 6,000 Americans. The National WWII Museum notes that Filipinos suffered disproportionately compared to the American troops."
+        },
+        {
+            "heading": "How the march is remembered",
+            "body": "9 April is Araw ng Kagitingan (Day of Valor), and PVAO holds the national rites at the Dambana ng Kagitingan on Mount Samat. A remembrance is also held at the Capas National Shrine, and PVAO's Freedom March has retraced the route on foot from Kilometre 0 in Mariveles to Capas.\n\nThe kilometre markers along the old road keep the route visible, but road widening has moved or damaged some of them, and groups of bikers have raised funds for the displaced and destroyed markers."
+        }
+    ],
+    "visit_tips": [
+        "The Bataan stops follow the national road up the east coast from Mariveles to Hermosa, and the Death March markers count the kilometres from Mariveles; Bagac is on the west coast, joined to Pilar by a cross-peninsula road.",
+        "Mount Samat is in Pilar; the Memorial Cross has a lift and stairs to its viewing gallery, according to the Bataan provincial government.",
+        "San Fernando station and the Capas National Shrine fit one day on the Pampanga and Tarlac side of the route.",
+        "Around 9 April the national Araw ng Kagitingan rites are held at Mount Samat, and PVAO announces its Freedom March walks; check PVAO notices before planning a visit on those dates.",
+        "Many markers stand on the shoulder of a busy highway; stop where it is safe, and treat the Capas shrine, where thousands died and were buried, as a place of mourning."
+    ],
+    "faq": [
+        {
+            "q": "How long was the Bataan Death March?",
+            "a": "The US Army and the National WWII Museum give about 65 miles on foot from Mariveles to San Fernando; other accounts give up to 111 km. After a train ride to Capas, the prisoners walked a further 6 km (NHCP) or about seven miles (US Army) to Camp O'Donnell."
+        },
+        {
+            "q": "How many people died in the Bataan Death March?",
+            "a": "Estimates differ. For the march itself, the US Army gives roughly 2,500 Filipinos and 500 Americans, while other estimates run to about 6,000 Filipinos and 650 Americans. Many more died at Camp O'Donnell: about 30,000 between April and June 1942 by the NHCP marker."
+        },
+        {
+            "q": "Where did the Bataan Death March start and end?",
+            "a": "It started at Mariveles on 10 April 1942 and at Bagac on 11 April, according to the NHCP markers. The walk ended at San Fernando, Pampanga, and after the train to Capas the prisoners walked to Camp O'Donnell in Capas, Tarlac, now the Capas National Shrine."
+        },
+        {
+            "q": "Where is Kilometre 0 of the Death March?",
+            "a": "At the World War II Death March Memorial Shrine on the National Road in Barangay Poblacion, Mariveles, Bataan, which carries NHCP markers from 1967 and 2017."
+        },
+        {
+            "q": "What is the Dambana ng Kagitingan on Mount Samat?",
+            "a": "The Shrine of Valor in Pilar, Bataan, built from 1966 to 1970 to honour the Filipino and American soldiers who fought on Bataan from January to April 1942. Its Memorial Cross stands on the summit, and the Araw ng Kagitingan rites are held there every 9 April."
+        },
+        {
+            "q": "Why is 9 April Araw ng Kagitingan?",
+            "a": "It is the anniversary of the surrender of Bataan on 9 April 1942, which led to the Death March. The day honours the soldiers who fought there."
+        }
+    ],
+    "sources": [
+        {
+            "title": "The Death March of Filipino and American Prisoners of War from Mariveles and Bagac to Camp O'Donnell, Capas, Tarlac April 1942 (historical marker, 1967)",
+            "publisher": "National Historical Commission of the Philippines, Philippine Historic Sites registry",
+            "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/the-death-march-of-filipino-and-american-prisoners-of-war-from-mariveles-and-bagac-to-camp-odonnell-capas-tarlac-april-1942/"
+        },
+        {
+            "title": "Pinagsimulan ng Death March (historical marker, 2017)",
+            "publisher": "National Historical Commission of the Philippines, Philippine Historic Sites registry",
+            "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/pinagsimulan-ng-death-march/"
+        },
+        {
+            "title": "The Fall of Bataan 9 April 1942 (historical marker, 1952)",
+            "publisher": "National Historical Commission of the Philippines, Philippine Historic Sites registry",
+            "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/the-fall-of-bataan-9-april-1942/"
+        },
+        {
+            "title": "Himpilang Daang Bakal ng San Fernando (historical marker, 2004)",
+            "publisher": "National Historical Commission of the Philippines, Philippine Historic Sites registry",
+            "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/himpilang-daang-bakal-ng-san-fernando/"
+        },
+        {
+            "title": "Death March April 1942 (historical marker, Capas station, 1967)",
+            "publisher": "National Historical Commission of the Philippines, Philippine Historic Sites registry",
+            "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/death-march-april-1942/"
+        },
+        {
+            "title": "Capas Concentration Camp National Shrine (historical marker, 2002)",
+            "publisher": "National Historical Commission of the Philippines, Philippine Historic Sites registry",
+            "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/capas-concentration-camp-national-shrine/"
+        },
+        {
+            "title": "Dambana ng Kagitingan",
+            "publisher": "Philippine Veterans Affairs Office",
+            "url": "https://pvao.gov.ph/military-shrines/dambana-ng-kagitingan/"
+        },
+        {
+            "title": "Capas National Shrine",
+            "publisher": "Philippine Veterans Affairs Office",
+            "url": "https://pvao.gov.ph/military-shrines/capas-national-shrine/"
+        },
+        {
+            "title": "Pre-Veterans Week Activity 2024: Freedom March concludes with triumph, DND-USCVRA leads closing ceremony",
+            "publisher": "Philippine Veterans Affairs Office",
+            "url": "https://pvao.gov.ph/pre-veterans-week-activity-2024-freedom-march-concludes-with-triumph-dnd-uscvra-leads-closing-ceremony/"
+        },
+        {
+            "title": "PVAO secures land title for Capas National Shrine",
+            "publisher": "Philippine Veterans Affairs Office",
+            "url": "https://pvao.gov.ph/pvao-secures-land-title-for-capas-national-shrine/"
+        },
+        {
+            "title": "Mt. Samat National Shrine",
+            "publisher": "Provincial Government of Bataan",
+            "url": "https://bataan.gov.ph/behold-bataan/mt-samat-national-shrine/"
+        },
+        {
+            "title": "The Fall of the Philippines, Chapter XXVI: Surrender (Louis Morton, US Army in World War II)",
+            "publisher": "US Army Center of Military History, via HyperWar",
+            "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-PI/USA-P-PI-26.html"
+        },
+        {
+            "title": "The Fall of the Philippines, Chapter 24 (Louis Morton, US Army in World War II)",
+            "publisher": "US Army Center of Military History, via HyperWar",
+            "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-PI/USA-P-PI-24.html"
+        },
+        {
+            "title": "Chronology, 1941-1945",
+            "publisher": "US Army Center of Military History",
+            "url": "https://history.army.mil/Portals/143/Images/Publications/Publication%20By%20Title%20Images/C%20Pdf/CMH_Pub_11-1.pdf?ver=3nFmMATd5Wcs6ZqmCn_PWA%3D%3D"
+        },
+        {
+            "title": "History of the Bataan Death March",
+            "publisher": "U.S. Army (army.mil), Miriam Rodriguez, 21 January 2026",
+            "url": "https://www.army.mil/article/290116/history_of_the_bataan_death_march"
+        },
+        {
+            "title": "Battle of Bataan",
+            "publisher": "The National WWII Museum",
+            "url": "https://www.nationalww2museum.org/war/topics/battle-bataan-death-march"
+        },
+        {
+            "title": "WW2 historical markers remind Pinoys of Bataan's role on Day of Valor",
+            "publisher": "GMA News Online (Ernie B. Esconde, 9 April 2012)",
+            "url": "https://www.gmanetwork.com/news/lifestyle/artandculture/254296/ww2-historical-markers-remind-pinoys-of-bataan-s-role-on-day-of-valor/story/"
+        },
+        {
+            "title": "'Death March' starting point marker unveiled in Bataan",
+            "publisher": "Philippine News Agency",
+            "url": "https://www.pna.gov.ph/articles/1010541"
+        },
+        {
+            "title": "Freedom Trail starts to trace 160-km Death March route",
+            "publisher": "Philippine News Agency",
+            "url": "https://www.pna.gov.ph/articles/1029956"
+        },
+        {
+            "title": "The Bataan Death March and the 66-Year Struggle for Justice (Kinue Tokudome)",
+            "publisher": "The Asia-Pacific Journal: Japan Focus",
+            "url": "https://apjjf.org/?p=24087"
+        },
+        {
+            "title": "Death March markers found uprooted, damaged by road construction projects",
+            "publisher": "Philippine Daily Inquirer, Lifestyle",
+            "url": "https://lifestyle.inquirer.net/503133/death-march-markers-abulan-20190125/"
+        },
+        {
+            "title": "Bataan-Tarlac 'Freedom March' set Feb. 28-Mar. 1",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/nation/2026/02/28/2511098/bataan-tarlac-freedom-march-set-feb-28-mar-1"
+        },
+        {
+            "title": "AFP joins 'Araw ng Kagitingan' commemoration",
+            "publisher": "Philippine News Agency",
+            "url": "https://www.pna.gov.ph/articles/1031276"
+        },
+        {
+            "title": "Bikers raise funds for displaced, destroyed Death March markers",
+            "publisher": "Philippine Daily Inquirer",
+            "url": "https://newsinfo.inquirer.net/1654592/bikers-raise-funds-for-displaced-destroyed-death-march-markers"
+        }
+    ],
+    "photo_queries": [
+        "Mount Samat Memorial Cross, Dambana ng Kagitingan, Pilar, Bataan",
+        "Capas National Shrine obelisk, Capas, Tarlac",
+        "Death March Kilometre 0 shrine, Mariveles, Bataan",
+        "San Fernando train station (1892), San Fernando, Pampanga",
+        "Death March kilometre marker, Bataan",
+        "Flaming Sword monument, Pilar, Bataan",
+        "Surrender Monument, Balanga Elementary School, Balanga, Bataan",
+        "Death March marker at the Orani bridge, Orani, Bataan"
+    ],
+    "notes": "Access: pvao.gov.ph, pna.gov.ph, inquirer.net (lifestyle and opinion) and abmc.gov refused automated fetches. Facts cited to sources 7, 8, 9, 10 (PVAO: shrine proclaimed 14 April 1966, built 1966 to 1970, fought January to April 1942; Capas proclaimed 7 December 1991 by Corazon Aquino; 31,000 trees for 25,000 Filipinos and 6,000 Americans; land title in 2022; Freedom March about 160 km from Kilometre 0), 13 and 14 (Morton chapter 24 and the CMH chronology: 3 April bombardment, 4 April line lost, Mount Samat given up 5 April), 18 and 19 (PNA: Mariveles 10 April, Bagac 11 April, the columns met at Pilar, Km 0 recognised as a shrine), 20 (Tokudome figure), 21, 22, 23 and 24 come from search result text only. The NHCP registry, Morton chapter 26, army.mil, the National WWII Museum, GMA and the Bataan provincial page were opened and read.\n\nStart date: the NHCP markers give 10 April (Mariveles) and 11 April (Bagac); the 2026 army.mil article and a 2026 Philstar report say the march began on 9 April. The 2017 marker gives 15 April 1942 for the arrival at Camp O'Donnell; groups walked for about five days each (army.mil), so arrivals likely continued after that date, but no source used gives a last date.\n\nNumbers: prisoners 70,000+ (NHCP), about 75,000 (army.mil, PVAO), 60,000 to 80,000 (National WWII Museum), King's force 78,000 with about 2,000 escaping (Morton). A figure often repeated online, 5,000 to 18,000 Filipino and 500 to 650 American deaths on the march, comes from Wikipedia and its references were not checked, so it is not used; history.com attributes about 650 American and 16,500 Filipino deaths during and after the march to the US Department of Veterans Affairs (not used, secondary). The PVAO tree count (6,000 Americans dead at the camp) is far above the US Army figure (1,500); both are reported as given.\n\nDistance: 65 miles (US Army, National WWII Museum, Morton), 111 km (GMA 2012); other news reports give 96.4 km, 96.6 to 112 km and 106 km (search text, not used). Last walk 6 km (NHCP) or about seven miles (army.mil).\n\nSurrender site: Morton says King had agreed to meet at the Experimental Farm Station near Lamao but the meeting took place at a house near the Lamao River bridge. A Surrender Monument stands at Balanga Elementary School (GMA). Pacific Wrecks (not used) names a site on M. Roque Street, Lamao Plaza, Limay. No NHCP marker at Lamao was found.\n\nCapas shrine: the NHCP marker gives 9 October 1991 as the declaration date with the legal basis Resolution No. 1, s. 1989; PVAO gives a proclamation by President Aquino on 7 December 1991.\n\nThe 1967 Capas station marker is filed by the NHCP registry under San Fernando, Pampanga; its exact location was not found. The San Fernando station point from OpenStreetMap was not checked against the 1892 building. Km 102 in San Fernando is from the 2026 Philstar report (search text: a stop at Km 102 at the San Fernando Capitol Building).\n\nCabcaben, Limay, Abucay and Samal are named in the stops but have no pin of their own; their coordinates from OpenStreetMap, if wanted: Cabcaben 14.4541, 120.5910; Lamao (Limay) 14.5133, 120.6081; Lubao 14.9378, 120.6005; Layac 14.8543, 120.4736.\n\nThe US Army 21st Division detail for Mount Samat comes from the CMH chronology (search text). The Abucay church as a Japanese headquarters and the Layac line are from GMA 2012.",
+    "hero_photo": "/storage/rg-media/places/mount-samat-national-shrine-dambana-ng-kagitingan-pilar.jpg"
+}

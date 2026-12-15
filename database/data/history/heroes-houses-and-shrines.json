@@ -1,0 +1,564 @@
+{
+    "slug": "heroes-houses-and-shrines",
+    "kind": "places",
+    "h1": "Heroes' Houses and Shrines in the Philippines",
+    "meta_title": "Heroes' Houses and Shrines in the Philippines to Visit",
+    "meta_description": "Fifteen houses and shrines of Filipino heroes you can visit, north to south: Luna, del Pilar, Tandang Sora, Mabini, Aguinaldo, Agoncillo, Rizal and more.",
+    "card_title": "Heroes' houses and shrines",
+    "card_blurb": "Fifteen houses and shrines of Filipino heroes, from the Luna house in Badoc to Rizal's farm in Dapitan, and what is inside them today.",
+    "era": "Reform Movement and Revolution",
+    "period": "1812 to 1944",
+    "theme": "heroes",
+    "checked": "December 2026",
+    "intro": "Many of the men and women who led the reform campaign and the Revolution of 1896 lived in houses that still stand, or that were rebuilt on the same ground. Most are now museums of the National Historical Commission of the Philippines (NHCP), which listed 27 history museums across the country in 2021; a few are kept by city governments or by the families' foundations.\n\nThis page lists fifteen of them from north to south, from the Luna house in Badoc, Ilocos Norte, to Rizal's farm in Dapitan, Zamboanga del Norte. Each stop says whose house it is, what happened there and what a visitor finds inside today.\n\nNot every stop is an original house. Some are reconstructions on the original site, and a few are shrines and museums built on a hero's birthplace or on land given by the family; each stop says which. José Rizal's own life, from Calamba to Bagumbayan, has its own trail page, so his two shrines appear here in one line each.",
+    "highlights": [
+        {
+            "big": "27",
+            "label": "NHCP history museums on its 2021 list"
+        },
+        {
+            "big": "1898",
+            "label": "Independence proclaimed from the Aguinaldo house"
+        },
+        {
+            "big": "1780s",
+            "label": "When the Agoncillo house in Taal was built"
+        },
+        {
+            "big": "2012",
+            "label": "Tandang Sora's birthplace declared a national shrine"
+        }
+    ],
+    "stops": [
+        {
+            "name": "Juan Luna Shrine (Museo nina Juan at Antonio Luna)",
+            "town": "Badoc",
+            "province": "Ilocos Norte",
+            "lat": 17.92698,
+            "lng": 120.47512,
+            "coord_note": "No coordinates found; the map falls back to Badoc Pin at the centre of Badoc, not the exact site.",
+            "date": "1857",
+            "year": 1857,
+            "title": "Birthplace of the Luna brothers",
+            "story": "The painter Juan Luna was born in Badoc in 1857, while his father was revenue collector at the nearby port of Currimao. In Madrid his painting Spoliarium won a gold medal at the Fine Arts Exhibition, an award José Rizal honoured with his famous toast to Luna and Félix Resurrección Hidalgo. The museum also tells the story of his brother, General Antonio Luna of the Philippine Revolution.",
+            "today": "Decades ago a brick replica of the Luna house was built on the site of the original and served as the Luna Museum. The NHCP renovated and expanded it and reopened it on 27 April 2016 as the Juan and Antonio Luna Museum: the ground floor covers Juan, with his painting materials and a replica of his Paris studio, and the upper floor covers Antonio, with uniforms of his time and a hologram reading one of his battlefield letters.",
+            "people": [
+                "Juan Luna",
+                "Antonio Luna"
+            ],
+            "source": [
+                2,
+                1,
+                3,
+                4
+            ],
+            "approx": true,
+            "photo": "/storage/rg-media/places/juan-luna-shrine-juan-and-antonio-luna-museum-badoc.jpg"
+        },
+        {
+            "name": "Marcelo H. del Pilar Shrine (Museo ni Marcelo H. del Pilar)",
+            "town": "Bulakan",
+            "province": "Bulacan",
+            "lat": 14.7971571,
+            "lng": 120.8689159,
+            "coord_note": "Wikipedia infobox for Marcelo H. del Pilar Shrine",
+            "date": "30 August 1850",
+            "year": 1850,
+            "title": "Del Pilar's birthplace in Cupang",
+            "story": "Marcelo H. del Pilar was born on 30 August 1850 on this ground in Sitio Cupang, San Nicolas, the site of his family's house. He was one of the Filipinos who, with Rizal and Graciano López Jaena, campaigned in Spain for reforms in the colony. He died of tuberculosis in Spain on 4 July 1896; his remains were brought home on 3 December 1920 and moved to the shrine in 1984.",
+            "today": "A marker was placed here in 1939 and the shrine was inaugurated in 1956. His remains lie beneath a statue of him by Apolinario Bulaong at the centre of the grounds, with a family mausoleum behind it and, at the back, a two-storey museum and library in the bahay na bato style, built in 1998. The NHCP runs it as the Museo ni Marcelo H. del Pilar.",
+            "people": [
+                "Marcelo H. del Pilar"
+            ],
+            "source": [
+                5,
+                1,
+                18
+            ],
+            "photo_name": "marcelo h del pilar national shrine|bulacan",
+            "photo": "/storage/rg-media/places/marcelo-h-del-pilar-national-shrine-bulacan.jpg"
+        },
+        {
+            "name": "Tandang Sora National Shrine",
+            "town": "Quezon City",
+            "province": "Metro Manila",
+            "lat": 14.68306,
+            "lng": 121.04528,
+            "coord_note": "Wikipedia infobox for Tandang Sora National Shrine",
+            "date": "6 January 1812",
+            "year": 1812,
+            "title": "Tandang Sora comes home",
+            "story": "Melchora Aquino, known as Tandang Sora, was born on this ground on Banlat Road and gave aid to the revolutionaries of the Katipunan. Her remains were first buried in the Mausoleum of the Veterans of the Revolution in the Manila North Cemetery and later moved to Himlayang Pilipino. On 6 January 2012, her 200th birthday, they were re-interred here, and the NHCP declared the site a national shrine on 2 March 2012.",
+            "today": "The Quezon City government runs the shrine, completed in 2008: a 10.67-metre bronze sculpture with her remains in a niche at its base, a mini-museum, an art gallery and an events pavilion. The Tandang Sora Women's Museum opened here on 19 February 2025.",
+            "people": [
+                "Melchora Aquino (Tandang Sora)"
+            ],
+            "source": [
+                6
+            ]
+        },
+        {
+            "name": "Bahay Nakpil-Bautista",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.59833,
+            "lng": 120.98472,
+            "coord_note": "Wikipedia infobox for Bahay Nakpil-Bautista (Quiapo)",
+            "date": "1914",
+            "year": 1914,
+            "title": "Gregoria de Jesús and the Nakpils in Quiapo",
+            "story": "Dr. Ariston Bautista, one of the first professors of the UP College of Medicine, and his wife, the painter Petrona Nakpil, had this house built in 1914 to a design by Arcadio Arellano. Gregoria de Jesús, widow of the Katipunan founder Andrés Bonifacio, later married Petrona's brother Julio Nakpil, and the house keeps their memory. During the bombings of World War II it sheltered the original image of the Black Nazarene.",
+            "today": "The house, on A. Bautista Street (formerly Barbosa Street) in Quiapo, is a museum and community centre on the history of Quiapo, the Nakpil and Bautista families and the Katipunan, with the museum on the upper floor honouring Julio Nakpil and Gregoria de Jesús. It is not one of the NHCP's museums; the NHCP declared it a cultural property in 2011.",
+            "people": [
+                "Gregoria de Jesús",
+                "Julio Nakpil",
+                "Ariston Bautista",
+                "Petrona Nakpil"
+            ],
+            "source": [
+                7,
+                1
+            ]
+        },
+        {
+            "name": "Museo ni Apolinario Mabini, PUP",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.59787,
+            "lng": 121.01121,
+            "coord_note": "Wikipedia infobox for Mabini Shrine (Manila)",
+            "date": "1888 to 13 May 1903",
+            "year": 1903,
+            "title": "The house where Mabini died",
+            "story": "This bamboo and nipa house stood at 21 Calle Nagtahan, on the north bank of the Pasig River, and belonged to Cecilio del Rosario and Máxima Castañeda, relatives of Apolinario Mabini by marriage. Mabini, legal and constitutional adviser to the revolutionary government and prime minister of the First Philippine Republic, first lived here in 1888 and died here of cholera on 13 May 1903. The house was moved next door in the 1930s to make way for Nagtahan Bridge, to Malacañang Park in 1960, where architect Juan Nakpil restored it, and to the Polytechnic University of the Philippines in Santa Mesa in 2010.",
+            "today": "It stands on the PUP A. Mabini Campus in Santa Mesa as the Museo ni Apolinario Mabini, under the NHCP, with objects that belonged to Mabini and other memorabilia. It was declared a national shrine in 1968 and restored with its grounds in 2013.",
+            "people": [
+                "Apolinario Mabini"
+            ],
+            "source": [
+                8,
+                9,
+                1
+            ]
+        },
+        {
+            "name": "Aguinaldo Shrine (Museo ni Emilio Aguinaldo)",
+            "town": "Kawit",
+            "province": "Cavite",
+            "lat": 14.445,
+            "lng": 120.90694,
+            "coord_note": "Wikipedia infobox for Aguinaldo Shrine",
+            "date": "12 June 1898",
+            "year": 1898,
+            "title": "Where independence was proclaimed",
+            "story": "Emilio Aguinaldo's family house was built of wood and thatch in 1845 and rebuilt in 1849. On 12 June 1898 Philippine independence from Spain was proclaimed from the front window of its grand hall, with Ambrosio Rianzares Bautista reading the declaration; the Malolos Congress ratified it on 21 September 1898. Aguinaldo enlarged the house from 1919 to 1921 and only then added the balcony now called the Independence balcony. He gave the house to the government on 12 June 1963, died on 6 February 1964 and is buried in the garden behind it.",
+            "today": "Republic Act 4039 declared the house a national shrine on 18 June 1964, and the NHCP runs it as the Museo ni Emilio Aguinaldo. The modernised museum, with artifacts, dioramas and a hologram of Aguinaldo, was inaugurated on 20 March 2015; upstairs are the grand hall with the historic window, hidden passages and a relief map of the islands on the dining room ceiling.",
+            "people": [
+                "Emilio Aguinaldo",
+                "Ambrosio Rianzares Bautista"
+            ],
+            "source": [
+                10,
+                11,
+                1
+            ],
+            "photo": "/storage/rg-media/places/aguinaldo-shrine-kawit.jpg"
+        },
+        {
+            "name": "Baldomero Aguinaldo Shrine (Museo ni Baldomero Aguinaldo)",
+            "town": "Kawit",
+            "province": "Cavite",
+            "lat": 14.447709,
+            "lng": 120.923573,
+            "coord_note": "Wikipedia infobox for Baldomero Aguinaldo Shrine (Binakayan)",
+            "date": "1906",
+            "year": 1906,
+            "title": "The Magdalo leader's house in Binakayan",
+            "story": "Baldomero Aguinaldo, cousin of Emilio, headed the Kawit chapter of the Katipunan and its Magdalo council, was secretary of the treasury of the Biak-na-Bato Republic in 1897 and secretary of war and public works of the First Philippine Republic. He built this two-storey house of stone and wood in Binakayan in 1906, under American rule, and lived there with his children. A historical marker at the house records that he was born in Binakayan in 1869.",
+            "today": "His grandchildren gave the house to the government in 1982, and the Intramuros Administration restored it as a museum. The NHCP now runs it as the Museo ni Baldomero Aguinaldo, with family memorabilia and early to mid 20th-century furnishings, among them an upright piano, 1930s iron beds and Thonet chairs.",
+            "people": [
+                "Baldomero Aguinaldo"
+            ],
+            "source": [
+                12,
+                1
+            ]
+        },
+        {
+            "name": "Rizal Shrine (Museo ni Jose Rizal Calamba)",
+            "town": "Calamba",
+            "province": "Laguna",
+            "lat": 14.213677,
+            "lng": 121.166827,
+            "coord_note": "Wikipedia infobox for Rizal Shrine (Calamba)",
+            "date": "19 June 1861",
+            "year": 1861,
+            "title": "Rizal's birthplace",
+            "story": "José Rizal was born in his family's house here on 19 June 1861; his life from Calamba to Bagumbayan is traced stop by stop on the José Rizal trail page.",
+            "today": "The house, rebuilt after World War II and opened on 19 June 1950, is the NHCP's Museo ni Jose Rizal Calamba.",
+            "people": [
+                "José Rizal"
+            ],
+            "source": [
+                13,
+                1
+            ],
+            "photo": "/storage/rg-media/places/rizal-shrine-calamba-city.jpg"
+        },
+        {
+            "name": "Museo ni Miguel Malvar",
+            "town": "Santo Tomas",
+            "province": "Batangas",
+            "lat": 14.10784,
+            "lng": 121.14533,
+            "coord_note": "No coordinates found; the map falls back to Santo Tomas Pin at the centre of Santo Tomas, not the exact site.",
+            "date": "27 September 1865 to 13 October 1911",
+            "year": 1865,
+            "title": "The general from Santo Tomas",
+            "story": "Miguel Malvar, born on 27 September 1865, was a farmer and businessman who joined the Katipunan before the Revolution of 1896, went with Aguinaldo into exile in Hong Kong and later led victorious battles against Spain. In the war with the United States he commanded the forces of Southern Luzon as a division general, and he is remembered as the last of the high-ranking generals to surrender, under pressure from the Asociación de la Paz in Manila. He died on 13 October 1911, aged 46.",
+            "today": "This is a memorial museum, not his house: it stands on land given by his descendants and holds the memorabilia collection of his brother, Dr. Potenciano Malvar, with archival photographs, documents and personal belongings. Above it rises a pylon with a bronze statue of Malvar by the National Artist Napoleon Abueva. The NHCP runs it as the Museo ni Miguel Malvar.",
+            "people": [
+                "Miguel Malvar",
+                "Potenciano Malvar"
+            ],
+            "source": [
+                14,
+                1
+            ],
+            "approx": true,
+            "photo_name": "malvar historical landmark and museum|sto tomas city",
+            "photo": "/storage/rg-media/places/malvar-historical-landmark-and-museum-sto-tomas-city.jpg"
+        },
+        {
+            "name": "Mabini Shrine (Museo ni Apolinario Mabini, Tanauan)",
+            "town": "Tanauan",
+            "province": "Batangas",
+            "lat": 14.1012,
+            "lng": 121.0993,
+            "coord_note": "Wikipedia infobox for Mabini Shrine (Batangas)",
+            "date": "23 July 1864",
+            "year": 1864,
+            "title": "Mabini's birthplace and grave in Talaga",
+            "story": "Apolinario Mabini was born on 23 July 1864 in Talaga, a village of Tanauan on the shore of Taal Lake. Known as the 'Sublime Paralytic' and the 'Brains of the Revolution', he served the revolutionary government as its legal and constitutional adviser and became prime minister of the First Philippine Republic. In 1956 his remains were moved here from the mausoleum of the veterans of the Revolution in the Manila North Cemetery.",
+            "today": "The grounds hold a replica of the hut where he was born, his grave and a museum built in 1956, which the NHCP renovated in 2014 with an audio-visual room, push-button exhibits and a hologram of Mabini. A historical marker has stood here since 1939. The city of Tanauan, the NHCP and the province held the rites for his 158th birth anniversary here in 2022.",
+            "people": [
+                "Apolinario Mabini"
+            ],
+            "source": [
+                15,
+                9,
+                1
+            ],
+            "photo_name": "apolinario mabini shrine|tanauan city",
+            "photo": "/storage/rg-media/places/apolinario-mabini-shrine-tanauan-city.jpg"
+        },
+        {
+            "name": "Agoncillo-Mariño House (Museo nina Marcela Mariño at Felipe Agoncillo)",
+            "town": "Taal",
+            "province": "Batangas",
+            "lat": 13.878483,
+            "lng": 120.918099,
+            "coord_note": "Wikipedia infobox for Agoncillo-Mariño House",
+            "date": "Built around the 1780s",
+            "year": 1780,
+            "title": "Home of the flag maker",
+            "story": "Don Andrés Mariño built this house around the 1780s, one of the earliest bahay na bato in Taal, and it passed to his granddaughter Marcela Mariño. She married Felipe Agoncillo in 1889 and he came to live here. Marcela, remembered as the 'Mother of the Philippine Flag', sewed the first official flag with her seven-year-old daughter Lorenza and Delfina Herbosa de Natividad, a niece of José Rizal. Felipe, the first Filipino diplomat, founded the Comité Revolucionario Filipino in Hong Kong to raise funds and arms for the revolutionaries and later represented the First Philippine Republic abroad.",
+            "today": "Marcela's daughters Gregoria and Marcela gave the house, its furniture and family memorabilia to the National Historical Institute on 6 July 1980. After modernisation the NHCP opened it on 20 April 2016 as the Museo nina Marcela Mariño at Felipe Agoncillo, with seven galleries on the couple and on the history of the flag, and paintings, furniture, stamps, medals and dresses of the family.",
+            "people": [
+                "Marcela Mariño de Agoncillo",
+                "Felipe Agoncillo",
+                "Lorenza Agoncillo",
+                "Delfina Herbosa de Natividad"
+            ],
+            "source": [
+                16,
+                17,
+                1
+            ],
+            "photo_name": "museo ni marcela agoncillo|taal",
+            "photo": "/storage/rg-media/places/museo-ni-marcela-agoncillo-taal.jpg"
+        },
+        {
+            "name": "Apacible house (Museo nina Leon at Galicano Apacible)",
+            "town": "Taal",
+            "province": "Batangas",
+            "lat": 13.88007,
+            "lng": 120.92388,
+            "coord_note": "No coordinates found; the map falls back to Taal Pin at the centre of Taal, not the exact site.",
+            "date": "1898",
+            "year": 1898,
+            "title": "The Apacible brothers of Taal",
+            "story": "León Apacible, a lawyer, was right-hand man to Gen. Miguel Malvar in the Revolution and led the revolutionaries who took the town of Batangas from Spain; he then represented Lepanto in the Malolos Congress and signed the first constitution of the Philippines. His brother Galicano, a physician who studied medicine in Barcelona, worked for reforms in Spain with Rizal, del Pilar and López Jaena, was a co-founder and first president of La Solidaridad, and later served the republic as a diplomat.",
+            "today": "The family house dates from the 18th century and was remodelled in the 1930s in the art deco style, the only art deco house in Taal. It became the town's first museum in the early 1970s and was given to the government in 1976; as the NHCP's Museo nina Leon at Galicano Apacible it shows the brothers' story, family photographs and paintings, and furniture and dinnerware from China, France and Italy.",
+            "people": [
+                "León Apacible",
+                "Galicano Apacible"
+            ],
+            "source": [
+                18,
+                1
+            ],
+            "approx": true,
+            "photo_name": "museo nina leon at galicano apacible|taal",
+            "photo": "/storage/rg-media/places/museo-nina-leon-at-galicano-apacible-taal.jpg"
+        },
+        {
+            "name": "Dr. Graciano Lopez Jaena Learning Resource Center and Museum",
+            "town": "Iloilo City",
+            "province": "Iloilo",
+            "lat": 10.7244,
+            "lng": 122.55733,
+            "coord_note": "No coordinates found; the site is on Fajardo Street in Jaro. The map falls back to Iloilo City Position from an OpenStreetMap search: Jaro, Iloilo City, Western Visayas, 5000, Philippines.",
+            "date": "18 December 1856",
+            "year": 1856,
+            "title": "The birthplace of La Solidaridad's first editor",
+            "story": "Graciano López Jaena was born in Jaro on 18 December 1856 and became one of the reform campaigners in Spain, where he was the first editor of La Solidaridad. A 1970 historical marker in Jaro honours him. For about 30 years a foundation in his name planned a shrine and library on the 419-square-metre lot where he was born; building began in 2016 and stopped when the money ran out, leaving only the façade, until a 2018 agreement with the city government let the work be finished.",
+            "today": "The Iloilo City government and the Dr. Graciano Lopez Jaena Foundation opened the library and museum on the birthplace lot, on Fajardo Street in Jaro, on 20 December 2022, two days after his 166th birth anniversary. It is not an NHCP museum.",
+            "people": [
+                "Graciano López Jaena"
+            ],
+            "source": [
+                19,
+                20,
+                21,
+                18
+            ],
+            "approx": true
+        },
+        {
+            "name": "Sergio Osmeña memorabilia museum and birthplace marker",
+            "town": "Cebu City",
+            "province": "Cebu",
+            "lat": 10.32856,
+            "lng": 123.90088,
+            "coord_note": "No coordinates found; the museum is on Osmeña Boulevard. The map falls back to Cebu City Pin at the centre of Cebu City, not the exact site.",
+            "date": "1944",
+            "year": 1944,
+            "title": "The house of the Cebuano president",
+            "story": "Sergio Osmeña, who as editor of the Cebu newspaper El Nuevo Día worked for independence by peaceful means, became the only Cebuano president of the Philippines and, at 65, the oldest to take office. His old house on what was Jones Avenue, now Osmeña Boulevard, was known as the 'White House of Cebu'. He landed at Leyte with Gen. Douglas MacArthur, and the house keeps the uniform he wore that day.",
+            "today": "In 2013 Philstar described the Sergio Osmeña Memorabilia at 60 Osmeña Boulevard: his personal belongings, documents, photographs and books, his Cadillac and the Leyte landing uniform on the second floor, and a MacArthur room. A 2017 SunStar listing names it the Don Sergio Osmeña Sr. Memorabilia and CAP Art Gallery, in Sambag II, and the city held its Osmeña Day rites on 9 September 2025 at his birthplace marker. No recent report on the museum's opening was found, so check before going.",
+            "people": [
+                "Sergio Osmeña",
+                "Douglas MacArthur"
+            ],
+            "source": [
+                22,
+                23,
+                24
+            ],
+            "approx": true
+        },
+        {
+            "name": "Rizal Shrine, Talisay (Museo ni Jose Rizal Dapitan)",
+            "town": "Dapitan",
+            "province": "Zamboanga del Norte",
+            "lat": 8.66722,
+            "lng": 123.41667,
+            "coord_note": "Wikipedia infobox for José Rizal Memorial Protected Landscape (Rizal Shrine, Dapitan)",
+            "date": "1892 to 1896",
+            "year": 1892,
+            "title": "Rizal's home in exile",
+            "story": "José Rizal lived on this 16-hectare estate at Talisay during his exile in Dapitan from 1892 to 1896, teaching boys, treating patients and farming; the José Rizal trail page follows him there.",
+            "today": "The NHCP runs the rebuilt houses and the Museo ni Jose Rizal Dapitan, inside a protected landscape it looks after with the Department of Environment and Natural Resources.",
+            "people": [
+                "José Rizal"
+            ],
+            "source": [
+                25,
+                1
+            ]
+        }
+    ],
+    "sections": [
+        {
+            "heading": "Who looks after the houses",
+            "body": "Most of the houses on this page are on the list of 27 history museums that the NHCP reopened to the public in March 2021, from the Luna museum in Badoc to the Rizal shrine in Dapitan. Several came to the state as gifts from the families: the Apacible house in 1976, the Agoncillo house in 1980, the Baldomero Aguinaldo house in 1982, and Emilio Aguinaldo's own house, which he handed over on 12 June 1963. Between 2014 and 2016 the NHCP rebuilt the exhibits in several of them, at Kawit, Tanauan, Badoc and Taal, with holograms, touch screens and e-learning rooms.\n\nA few are run by others. The Quezon City government runs the Tandang Sora shrine, the Iloilo City government and the López Jaena foundation opened the museum and library in Jaro, and Bahay Nakpil-Bautista in Quiapo is not on the NHCP's list."
+        },
+        {
+            "heading": "Taal, a town of patriots' houses",
+            "body": "Two of the houses stand in Taal, Batangas, which the National Historical Institute, the NHCP's predecessor, declared a Heritage Town on 30 September 1987 for its well-kept Spanish-era buildings. The Agoncillo house, built around the 1780s, is one of the earliest bahay na bato in the town, and the Apacible house shows how such a house could be remodelled in the art deco style of the 1930s. With Tanauan, Santo Tomas and Calamba to the north, Taal is the southern end of a run of heroes' houses through Batangas and Laguna."
+        },
+        {
+            "heading": "Other NHCP museums tied to heroes",
+            "body": "The NHCP's 2021 list has more museums tied to heroes and leaders that are not on this page as houses: the Museo ni Mariano Ponce in Baliuag, Bulacan; the Museo ng Paglilitis ni Andres Bonifacio in Maragondon, Cavite, where Bonifacio was tried; the Museo ni Ramon Magsaysay in Castillejos, Zambales; the Museo at Aklatan ni Pangulong Diosdado Macapagal in Lubao, Pampanga; the Museo ni Manuel Quezon in Quezon City; the Museo ng Katipunan at the Pinaglabanan Memorial Shrine in San Juan; the Museo ni Jesse Robredo in Naga City; and the Rizal museum in Fort Santiago, Manila."
+        }
+    ],
+    "visit_tips": [
+        "The two Aguinaldo houses in Kawit, Cavite, are a short ride apart and fit into one visit.",
+        "Calamba, Santo Tomas, Tanauan and Taal lie one after another on the way south through Laguna and Batangas, and the two Taal houses can be seen on the same walk around the heritage town.",
+        "In Metro Manila, the Tandang Sora shrine (Quezon City), Bahay Nakpil-Bautista (Quiapo) and the Mabini house on the PUP campus (Santa Mesa) can be combined in a day; the del Pilar shrine in Bulakan, Bulacan, is a short trip north.",
+        "Badoc is in Ilocos Norte in the far north, and the Visayas and Mindanao stops (Jaro in Iloilo City, Cebu City and Dapitan) are reached by air from Manila.",
+        "Opening days and hours change and are not listed here; check the NHCP museum's or the city's official page or social media before going."
+    ],
+    "faq": [
+        {
+            "q": "Where was Philippine independence declared?",
+            "a": "From the front window of Emilio Aguinaldo's house in Kawit, Cavite, on 12 June 1898. The balcony now on the front of the house was added when Aguinaldo enlarged it from 1919 to 1921."
+        },
+        {
+            "q": "Which heroes' houses are NHCP museums?",
+            "a": "Among them are the Luna house in Badoc, the del Pilar shrine in Bulakan, the two Mabini sites in Manila and Tanauan, the two Aguinaldo houses in Kawit, the Agoncillo and Apacible houses in Taal, the Malvar museum in Santo Tomas and the Rizal shrines in Calamba and Dapitan."
+        },
+        {
+            "q": "Where is Apolinario Mabini's house?",
+            "a": "There are two Mabini sites. The house where he died in 1903, first on Calle Nagtahan, now stands on the PUP campus in Santa Mesa, Manila; his birthplace in Talaga, Tanauan, Batangas, has a replica of his birth hut, his grave and a museum."
+        },
+        {
+            "q": "Where is Tandang Sora buried?",
+            "a": "At the Tandang Sora National Shrine on Banlat Road, Quezon City, on the ground where she was born. Her remains were re-interred there on 6 January 2012, her 200th birthday."
+        },
+        {
+            "q": "Is the Juan Luna house in Badoc the original?",
+            "a": "No. The brick house is a replica built on the site of the original Luna house. The NHCP expanded it and reopened it in 2016 as the Juan and Antonio Luna Museum."
+        },
+        {
+            "q": "Where did Marcela Agoncillo live?",
+            "a": "In the Agoncillo-Mariño house in Taal, Batangas, built by her grandfather around the 1780s. It is now the NHCP's Museo nina Marcela Mariño at Felipe Agoncillo."
+        }
+    ],
+    "sources": [
+        {
+            "title": "All 27 history museums around the country have reopened to the public (Kara Santos, 3 March 2021)",
+            "publisher": "PhilSTAR Life",
+            "url": "https://philstarlife.com/geeky/311737-all-27-nhcp-museums-have-reopened-to-the-public"
+        },
+        {
+            "title": "Badoc's expanded Luna Museum (Maribel Ongpin, 28 April 2016)",
+            "publisher": "The Manila Times",
+            "url": "https://www.manilatimes.net/2016/04/28/featured-columns/columnists/badocs-expanded-luna-museum/259045"
+        },
+        {
+            "title": "José Rizal in Filipino Literature and History (Ambeth R. Ocampo), in Between Spain and the Philippines: José Rizal, the Writer",
+            "publisher": "Biblioteca Nacional de España",
+            "url": "https://www.bne.es/es/Micrositios/Exposiciones/Rizal/resources/documentos/rizal_estudio_02.pdf"
+        },
+        {
+            "title": "List of historical markers of the Philippines in the Ilocos Region",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_the_Ilocos_Region"
+        },
+        {
+            "title": "Marcelo H. del Pilar Shrine",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Marcelo_H._del_Pilar_Shrine"
+        },
+        {
+            "title": "Tandang Sora National Shrine",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Tandang_Sora_National_Shrine"
+        },
+        {
+            "title": "Bahay Nakpil-Bautista",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bahay_Nakpil-Bautista"
+        },
+        {
+            "title": "Mabini Shrine (Manila)",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mabini_Shrine_(Manila)"
+        },
+        {
+            "title": "158th Apolinario Mabini Day observed (13 August 2022)",
+            "publisher": "BusinessMirror",
+            "url": "https://businessmirror.com.ph/2022/08/13/158th-apolinario-mabini-day-observed/"
+        },
+        {
+            "title": "Aguinaldo Shrine",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Aguinaldo_Shrine"
+        },
+        {
+            "title": "PNoy inaugurates modernized Aguinaldo museum in Cavite (Andreo Calonzo, 20 March 2015)",
+            "publisher": "GMA News",
+            "url": "https://www.gmanetwork.com/news/topstories/regions/455841/pnoy-inaugurates-modernized-aguinaldo-museum-in-cavite/story"
+        },
+        {
+            "title": "Baldomero Aguinaldo Shrine",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Baldomero_Aguinaldo_Shrine"
+        },
+        {
+            "title": "Rizal Shrine (Calamba)",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Rizal_Shrine_(Calamba)"
+        },
+        {
+            "title": "Museo ni Miguel Malvar, the Philippines (5 November 2016)",
+            "publisher": "ASEF Culture360",
+            "url": "https://culture360.asef.org/resources/museo-ni-miguel-malvar-the-philippines"
+        },
+        {
+            "title": "Mabini Shrine (Batangas)",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mabini_Shrine_(Batangas)"
+        },
+        {
+            "title": "Agoncillo-Mariño House",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Agoncillo%E2%80%93Mari%C3%B1o_House"
+        },
+        {
+            "title": "Museo nina Marcela Mariño at Felipe Agoncillo, the Philippines (16 November 2016)",
+            "publisher": "ASEF Culture360",
+            "url": "https://culture360.asef.org/resources/museo-nina-marcela-marino-at-felipe-agoncillo-the-philippines"
+        },
+        {
+            "title": "Leon and Galicano Apacible Museum, Philippines (10 May 2017)",
+            "publisher": "ASEF Culture360",
+            "url": "https://culture360.asef.org/resources/leon-and-galicano-apacible-museum-philippines"
+        },
+        {
+            "title": "Lopez Jaena Library opens in Iloilo City (Tara Yap, 21 December 2022)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2022/12/21/lopez-jaena-museum-opens-in-iloilo-city"
+        },
+        {
+            "title": "Graciano Lopez Jaena shrine, 24-hour e-library up soon",
+            "publisher": "Daily Guardian",
+            "url": "https://www.dailyguardian.com.ph/blog/graciano-lopez-jaena-shrine-24-hour-e-library-up-soon"
+        },
+        {
+            "title": "List of historical markers of the Philippines in Western Visayas",
+            "publisher": "Wikipedia",
+            "url": "https://wikipedia.com/wiki/List_of_historical_markers_of_the_Philippines_in_Western_Visayas"
+        },
+        {
+            "title": "Cebu's pocket-sized museums (Edu Jarque, 14 April 2013)",
+            "publisher": "The Philippine Star",
+            "url": "https://philstar.com/other-sections/starweek-magazine/2013/04/14/930254/cebus-pocket-sized-museums"
+        },
+        {
+            "title": "Cebu marks Osmeña Day with flower offering, tribute to Sergio Osmeña Sr.",
+            "publisher": "SunStar Cebu",
+            "url": "https://www.sunstar.com.ph/cebu/cebu-marks-osme%C3%B1a-day-with-flower-offering-tribute-to-sergio-osme%C3%B1a-sr"
+        },
+        {
+            "title": "A Bright Night of Heritage (11 June 2017)",
+            "publisher": "SunStar Weekend",
+            "url": "https://weekend.sunstar.com.ph/blog/2017/06/11/bright-night-heritage/"
+        },
+        {
+            "title": "José Rizal Memorial Protected Landscape (Rizal Shrine, Dapitan)",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Rizal_Shrine_(Dapitan)"
+        }
+    ],
+    "photo_queries": [
+        "Aguinaldo Shrine, Kawit, Cavite",
+        "Agoncillo-Mariño House, Taal, Batangas",
+        "Mabini Shrine, Talaga, Tanauan, Batangas",
+        "Museo ni Apolinario Mabini, PUP, Santa Mesa, Manila",
+        "Juan Luna Shrine, Badoc, Ilocos Norte",
+        "Marcelo H. del Pilar Shrine, Bulakan, Bulacan",
+        "Tandang Sora National Shrine, Quezon City",
+        "Bahay Nakpil-Bautista, Quiapo, Manila",
+        "Baldomero Aguinaldo Shrine, Binakayan, Kawit",
+        "Apacible house, Taal, Batangas",
+        "Museo ni Miguel Malvar, Santo Tomas, Batangas",
+        "Graciano Lopez Jaena museum, Jaro, Iloilo City",
+        "Rizal Shrine, Calamba, Laguna",
+        "Rizal Shrine, Talisay, Dapitan"
+    ],
+    "notes": "The NHCP site (nhcp.gov.ph, its museum list and registry) refused the fetcher (403), and its memory.nhcp.gov.ph archive showed a suspended-account page, so the backbone list of NHCP museums is the 27 named in PhilSTAR Life (March 2021). Juan Luna's birth date: the NHCP marker (per the Wikipedia list of markers) gives 24 October 1857 and a SunStar column gives 23 October; the page gives only 1857. No coordinates were found for the Luna museum in Badoc, the Malvar museum in Santo Tomas, the Apacible house in Taal, the López Jaena site in Jaro or the Osmeña museum in Cebu (all null). Search results place the Apacible house on Marcela M. Agoncillo Street (Poblacion 4), like the Agoncillo house, but only from travel listings, so the page does not say so. Tandang Sora: the stop rests on the Wikipedia article; its references (Inquirer 2012, ABS-CBN 2012 and 2025) could not be opened (403), so the women's museum date (19 February 2025) is unconfirmed beyond Wikipedia. Bahay Nakpil-Bautista: the operator is not named in the sources opened (the house's own site bahaynakpil.org is cited by Wikipedia but was not opened). Mabini's birth date: BusinessMirror gives 23 July 1864, another search result gives 22 July; 23 July used. The Mabini Shrine in Tanauan is given as designated in 1949 in the Wikipedia infobox, while the marker list ties its declaration to PD 105 (1973); the page gives neither. Baldomero Aguinaldo as Emilio's cousin comes from search-result text (Wikipedia); the page opened lists his posts. Malvar: the source opened gives no surrender date (commonly 1902), so none is given; the museum is a memorial, not his house. Galicano Apacible as 'co-founder and first president of La Solidaridad' is as ASEF Culture360 words it; La Solidaridad was both an association and a newspaper, and the source does not say which. León Apacible 'represented Lepanto' at the Malolos Congress per ASEF. López Jaena: the 1970 Jaro marker and 'first editor of La Solidaridad' come from the Wikipedia list of Western Visayas markers seen in search results; Fajardo Street from a Daily Guardian search result; his birth date is worked out from Manila Bulletin's '166th birth anniversary' two days before 20 December 2022. Sergio Osmeña: the only description of the memorabilia museum is Philstar (2013); a SunStar listing (2017) uses another name for it; no 2024 to 2026 report confirms it is open. His birthplace marker (a 1959 marker on Osmeña Boulevard at Lapu-Lapu Street, by one blog) was used for Osmeña Day in 2025 per SunStar. The year 1944 on his stop is the year of the Leyte landing, which the source names without a date. The Bonifacio trial house in Maragondon, the Mariano Ponce, Magsaysay, Macapagal, Quezon and Robredo museums were left out of the stops (not heroes' own houses, or not confirmed as houses) and are named in a section. Contents of several museums (Agoncillo, Apacible, Malvar) come from ASEF Culture360 entries of 2016 and 2017 and may have changed.",
+    "hero_photo": "/storage/rg-media/places/juan-luna-shrine-juan-and-antonio-luna-museum-badoc.jpg"
+}

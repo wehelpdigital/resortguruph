@@ -1,0 +1,95 @@
+"""
+Trace History: map positions for stops whose research gave no coordinates.
+
+For each such stop it asks OpenStreetMap's Nominatim (one request every 1.2 s, coordinates only,
+generic user agent) for the town ("Town, Province, Philippines") and for the site itself
+("Name, Town, Province, Philippines"). The site's position is used when it lies within 25 km of
+the town; otherwise the town centre, marked approx. Coordinates the research took from a page are
+never changed. Answers are cached in tools/history-research/geocode_cache.json.
+
+    python tools/history-research/geocode.py            dry run
+    python tools/history-research/geocode.py --apply    write database/data/history/*.json
+"""
+import glob, json, math, os, sys, time, urllib.parse, urllib.request
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+CACHE = os.path.join(ROOT, 'tools', 'history-research', 'geocode_cache.json')
+UA = 'route-preview/1.0 (generic client)'
+apply = '--apply' in sys.argv
+cache = json.load(open(CACHE, encoding='utf-8')) if os.path.exists(CACHE) else {}
+last = [0.0]
+
+def search(q):
+    if q in cache:
+        return cache[q]
+    wait = 1.2 - (time.time() - last[0])
+    if wait > 0:
+        time.sleep(wait)
+    url = 'https://nominatim.openstreetmap.org/search?' + urllib.parse.urlencode({'q': q, 'format': 'jsonv2', 'limit': 1, 'countrycodes': 'ph'})
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=20) as r:
+            res = json.load(r)
+    except Exception as e:
+        print('   error', q, e)
+        res = []
+    last[0] = time.time()
+    hit = {'lat': float(res[0]['lat']), 'lng': float(res[0]['lon']), 'name': res[0].get('display_name', '')[:120]} if res else None
+    cache[q] = hit
+    json.dump(cache, open(CACHE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    return hit
+
+def km(a, b):
+    p = math.pi / 180
+    x = (b['lng'] - a['lng']) * p * math.cos((a['lat'] + b['lat']) / 2 * p)
+    y = (b['lat'] - a['lat']) * p
+    return 6371 * math.hypot(x, y)
+
+# A better search phrase for stops whose name does not match an OpenStreetMap place (district, plaza or fort)
+QUERY = {
+    ('jose-rizal-trail', 3): 'Intramuros, Manila',
+    ('jose-rizal-trail', 5): 'Tondo, Manila',
+    ('katipunan-trail-1892-1897', 1): 'Elcano Street, Tondo, Manila',
+    ('katipunan-trail-1892-1897', 2): 'San Nicolas, Manila',
+    ('manila-galleon-trade-trail', 1): 'Fort San Pedro, Cebu City',
+    ('manila-galleon-trade-trail', 2): 'Intramuros, Manila',
+    ('women-in-philippine-history', 12): 'Ermita, Manila',
+    ('world-war-ii-philippines-sites', 1): 'Clark Freeport Zone, Pampanga',
+    ('world-war-ii-philippines-sites', 7): 'Pangatian, Cabanatuan',
+    ('world-war-ii-philippines-sites', 8): 'Intramuros, Manila',
+    ('heroes-houses-and-shrines', 13): 'Jaro, Iloilo City',
+}
+
+left = 0
+for f in sorted(glob.glob(os.path.join(ROOT, 'database', 'data', 'history', '*.json'))):
+    if os.path.basename(f).startswith('_'):
+        continue
+    d = json.load(open(f, encoding='utf-8'))
+    changed = False
+    for i, s in enumerate(d['stops']):
+        if isinstance(s.get('lat'), (int, float)) and isinstance(s.get('lng'), (int, float)):
+            continue
+        town, prov = (s.get('town') or '').strip(), (s.get('province') or '').strip()
+        t = search(f'{town}, {prov}, Philippines') or search(f'{town}, Philippines')
+        if not t:
+            left += 1
+            print(f"  NONE  {d['slug']} #{i+1} {s['name']} ({town}, {prov})")
+            continue
+        q = QUERY.get((d['slug'], i + 1))
+        site = search(q + ', Philippines') if q else search(f"{s['name'].split('(')[0].strip()}, {town}, {prov}, Philippines")
+        if site and km(site, t) <= 25:
+            s['lat'], s['lng'] = round(site['lat'], 5), round(site['lng'], 5)
+            s['coord_note'] = ((s.get('coord_note') or '') + f" Position from an OpenStreetMap search: {site['name']}.").strip()
+            if q:
+                s['approx'] = True  # a district or area, not the building
+            how = 'site'
+        else:
+            s['lat'], s['lng'] = round(t['lat'], 5), round(t['lng'], 5)
+            s['coord_note'] = ((s.get('coord_note') or '') + f' Pin at the centre of {town}, not the exact site.').strip()
+            s['approx'] = True
+            how = 'town'
+        changed = True
+        print(f"  {how:5} {d['slug'][:28]:28} #{i+1:<2} {s['name'][:46]:46} -> {s['lat']:.4f},{s['lng']:.4f}  {(site or t)['name'][:60] if how == 'site' else t['name'][:60]}")
+    if changed and apply:
+        json.dump(d, open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
+        open(f, 'a', encoding='utf-8').write('\n')
+print(('written' if apply else 'dry run') + f', {left} stops without a position')

@@ -13,7 +13,7 @@ class SitemapController extends Controller
 {
     public function index()
     {
-        $xml = Cache::remember('rg.sitemap.v13.' . request()->getHost(), 3600, function () {
+        $xml = Cache::remember('rg.sitemap.v14.' . request()->getHost(), 3600, function () {
             $guideImages = $this->guideImages();
             $photo = fn ($path) => ($path = trim((string) $path)) !== '' && \App\Support\GuideHtml::usable($p = preg_match('~^(https?:)?//|^/~', $path) ? $path : '/storage/' . ltrim($path, '/')) ? [\App\Support\Img::absolute($p)] : [];
             // lastmod only where the date is real: the newest edit of what a listing page shows, a static
@@ -60,6 +60,15 @@ class SitemapController extends Controller
                 $urls[] = ['loc' => route('trivia.index'), 'lastmod' => $tm ? date(DATE_ATOM, $tm) : null, 'priority' => '0.8'];
                 foreach (\App\Services\Trivia::pages() as $tp) {
                     $urls[] = ['loc' => route('trivia.show', $tp['slug']), 'lastmod' => !empty($tp['modified']) ? date(DATE_ATOM, $tp['modified']) : null, 'priority' => '0.75'];
+                }
+            }
+
+            // Trace Philippine History: the hub and its trails (database/data/history)
+            if (\App\Services\HistoryTrails::pages()) {
+                $hm = \App\Services\HistoryTrails::modified();
+                $urls[] = ['loc' => route('history.index'), 'lastmod' => $hm ? date(DATE_ATOM, $hm) : null, 'priority' => '0.8'];
+                foreach (\App\Services\HistoryTrails::pages() as $hp) {
+                    $urls[] = ['loc' => route('history.show', $hp['slug']), 'lastmod' => !empty($hp['modified']) ? date(DATE_ATOM, $hp['modified']) : null, 'priority' => '0.75'];
                 }
             }
 
@@ -229,7 +238,7 @@ class SitemapController extends Controller
      */
     public function page()
     {
-        $sections = Cache::remember('rg.sitemap.page.v3', 3600, function () {
+        $sections = Cache::remember('rg.sitemap.page.v4', 3600, function () {
             $sections = [];
 
             $sections[] = ['group' => 'Explore', 'title' => 'Main pages', 'links' => [
@@ -242,6 +251,7 @@ class SitemapController extends Controller
                 ['label' => 'Fiestas & Festivals', 'url' => route('fiestas.index')],
                 ['label' => 'Philippines Trivia', 'url' => route('trivia.index')],
                 ['label' => 'Philippines Map', 'url' => route('map.index')],
+                ['label' => 'Trace Philippine History', 'url' => route('history.index')],
                 ['label' => 'Blog', 'url' => route('blog.index')],
             ]];
 

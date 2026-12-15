@@ -1,0 +1,498 @@
+{
+    "slug": "world-war-ii-philippines-sites",
+    "kind": "places",
+    "h1": "World War II Sites in the Philippines, 1941 to 1945",
+    "meta_title": "World War II Sites in the Philippines: A Map, 1941 to 1945",
+    "meta_description": "Trace World War II in the Philippines through places you can visit, from Clark Field in 1941 to Kiangan in 1945, with dates, memorials and sources.",
+    "card_title": "World War II sites, 1941 to 1945",
+    "card_blurb": "Eleven places where the war in the Philippines began, turned and ended, from Clark Field to Kiangan, and the memorials that stand there now.",
+    "era": "World War II",
+    "period": "1941 to 1945",
+    "theme": "war",
+    "checked": "December 2026",
+    "intro": "World War II reached the Philippines on 8 December 1941, hours after the attack on Pearl Harbor, and ended in the mountains of northern Luzon in September 1945. In between came the fall of Bataan and Corregidor, almost three years of Japanese occupation, the return of American and Filipino forces at Leyte and Lingayen, and the destruction of Manila.\n\nThis page follows the war through places a visitor can reach today: an airfield, beaches, prison camp sites, a battlefield city and the memorials built after the war. Each stop gives the date, what happened there as the sources describe it, and what stands at the site now. Casualty figures appear only where a source gives them, and where sources disagree the page says so.\n\nThe stops run by date, from Clark Field in Pampanga to the surrender at Kiangan in Ifugao, and end at the Manila American Cemetery in Taguig. The march of the prisoners from Bataan has its own page, the Bataan Death March, so it appears here only as a pointer at Mount Samat.",
+    "highlights": [
+        {
+            "big": "8 Dec 1941",
+            "label": "Japanese planes strike Clark Field"
+        },
+        {
+            "big": "6 May 1942",
+            "label": "Corregidor surrenders"
+        },
+        {
+            "big": "20 Oct 1944",
+            "label": "MacArthur lands at Palo, Leyte"
+        },
+        {
+            "big": "2 Sep 1945",
+            "label": "Yamashita surrenders at Kiangan"
+        }
+    ],
+    "stops": [
+        {
+            "name": "Clark Field",
+            "town": "Mabalacat City",
+            "province": "Pampanga",
+            "lat": 15.18107,
+            "lng": 120.52743,
+            "coord_note": "No coordinates taken; the map uses Mabalacat City. The old airfield lies inside the Clark Freeport Zone. Position from an OpenStreetMap search: BIR RDO 21C - Clark Freeport Zone, East Jacinto Street, Clark Center Townhomes, Balibago, Mabalacat, Pampanga, Central L.",
+            "date": "8 December 1941",
+            "year": 1941,
+            "title": "The first blow: aircraft caught on the ground",
+            "story": "Japanese bombers and fighters struck Clark Field, the main American airfield in the Philippines, at about 12:20 on 8 December 1941, hours after the attack on Pearl Harbor. Many American planes were caught on the ground. The US Army's official history counts 55 killed and more than 100 wounded at Clark, and by the end of the day only 17 of the 35 B-17 bombers in the islands were left. The same history concludes that the Far East Air Force had been eliminated as an effective fighting force on the first day of the war.",
+            "leg": "",
+            "today": "The airfield is now part of the Clark Freeport Zone. The Clark Museum there has a World War II section that covers the December 1941 attack.",
+            "people": [],
+            "source": [
+                1,
+                3
+            ],
+            "approx": true,
+            "photo_name": "clark museum|mabalacat",
+            "photo": "/storage/rg-media/places/clark-museum-mabalacat.jpg"
+        },
+        {
+            "name": "Mount Samat (Dambana ng Kagitingan)",
+            "town": "Pilar",
+            "province": "Bataan",
+            "lat": 14.60412,
+            "lng": 120.50752,
+            "coord_note": "No coordinates taken; the map uses Pilar. The shrine stands near the summit of Mount Samat. Position from an OpenStreetMap search: Mount Samat, Pilar, Bataan, Central Luzon, 2101, Philippines.",
+            "date": "9 April 1942",
+            "year": 1942,
+            "title": "The fall of Bataan",
+            "story": "The Japanese launched an all-out offensive on Bataan on 3 April 1942, and it fell hard on the Filipino and American defenders around Mount Samat. On 9 April Maj. Gen. Edward King Jr. surrendered the forces on Bataan to Col. Motoo Nakayama of the 14th Japanese Army. The march of the prisoners that followed is traced on the Bataan Death March page.",
+            "leg": "",
+            "today": "The Dambana ng Kagitingan (Shrine of Valor) near the summit honours the Filipino and American soldiers who fought on Bataan, with a Memorial Cross at the highest point of the mountain. The national Araw ng Kagitingan rites are held there each 9 April.",
+            "people": [
+                "Edward King Jr.",
+                "Masaharu Homma",
+                "Motoo Nakayama"
+            ],
+            "source": [
+                4,
+                5
+            ],
+            "photo_name": "mount samat national shrine|pilar",
+            "photo": "/storage/rg-media/places/mount-samat-national-shrine-dambana-ng-kagitingan-pilar.jpg"
+        },
+        {
+            "name": "Corregidor Island and the Malinta Tunnel",
+            "town": "Cavite City",
+            "province": "Cavite",
+            "lat": 14.38556,
+            "lng": 120.57306,
+            "coord_note": "Wikipedia infobox for Corregidor (island centre).",
+            "date": "6 May 1942",
+            "year": 1942,
+            "title": "The last stand in Manila Bay",
+            "story": "Corregidor guards the mouth of Manila Bay, and after Bataan fell it held out under constant bombardment, with the command post and a hospital inside the Malinta Tunnel. Japanese troops landed on the island on the night of 5 May 1942. On the morning of 6 May Lt. Gen. Jonathan Wainwright decided to surrender, and the white flag went up at noon. Lt. Gen. Masaharu Homma refused to accept the surrender of Corregidor alone, and that night Wainwright surrendered to the Japanese commander on the island.",
+            "leg": "",
+            "today": "Corregidor is administered as part of Cavite City and is reached by boat; a 2019 report named Sun Cruises as the island's only ferry and tour operator. Visitors walk through the Malinta Tunnel, which has a light and sound show, tour the ruins by tram, and see the Pacific War Memorial, completed in 1968.",
+            "people": [
+                "Jonathan Wainwright",
+                "Masaharu Homma"
+            ],
+            "source": [
+                2,
+                6,
+                7
+            ],
+            "no_photo": "the checked Corregidor Island photo shows the island of that name off Siargao"
+        },
+        {
+            "name": "Red Beach and the MacArthur Landing Memorial National Park",
+            "town": "Palo",
+            "province": "Leyte",
+            "lat": 11.1722,
+            "lng": 125.0122,
+            "coord_note": "Wikipedia infobox for MacArthur Landing Memorial National Park.",
+            "date": "20 October 1944",
+            "year": 1944,
+            "title": "The return to Leyte",
+            "story": "On 20 October 1944 American forces landed on the east coast of Leyte to begin taking back the Philippines. Gen. Douglas MacArthur came ashore at Red Beach in Palo with President Sergio Osmeña and Gen. Carlos P. Romulo, keeping the promise he had made after leaving Corregidor in 1942: 'I shall return.' The landing drew the Japanese fleet into the Battle of Leyte Gulf three days later.",
+            "leg": "",
+            "today": "The memorial park in Barangay Candahug, about 5 km south of Tacloban, has seven bronze statues, twice life size, of MacArthur's party wading ashore, by the sculptor Anastacio Caedo, set up in 1981, and a Rock Garden of Peace opened for the 50th anniversary in 1994. Veterans and officials gather there every 20 October.",
+            "people": [
+                "Douglas MacArthur",
+                "Sergio Osmeña",
+                "Carlos P. Romulo"
+            ],
+            "source": [
+                10,
+                11
+            ],
+            "photo_name": "macarthur leyte landing memorial national park|palo",
+            "photo": "/storage/rg-media/places/macarthur-leyte-landing-memorial-national-park-palo.jpg"
+        },
+        {
+            "name": "Battle of Leyte Gulf: the Surigao Strait memorial",
+            "town": "Surigao City",
+            "province": "Surigao del Norte",
+            "lat": 9.79043,
+            "lng": 125.49385,
+            "coord_note": "The battle was fought at sea over a wide area. The pin uses Surigao City, where the Battle of Surigao Strait Memorial Site stands at Punta Bilar; no coordinates taken. Pin at the centre of Surigao City, not the exact site.",
+            "date": "23 to 25 October 1944",
+            "year": 1944,
+            "title": "The largest naval battle",
+            "story": "To stop the landing, the Japanese navy sent its fleets toward Leyte Gulf. From 23 to 25 October 1944 they fought the US Third and Seventh Fleets in the Sibuyan Sea, in Surigao Strait, off Samar and off Cape Engaño. In Surigao Strait, on the night of 24 October, the Seventh Fleet defeated Admiral Nishimura's force, and on 25 October American escort carriers met kamikaze pilots for the first time. Japan lost 26 ships, among them three battleships and four carriers, and the National WWII Museum calls the battle the largest naval engagement in history.",
+            "leg": "",
+            "today": "The Battle of Surigao Strait Memorial Site and museum at Punta Bilar in Surigao City was inaugurated in October 2019, at the 75th anniversary. The city and the province hold a commemoration there each October, attended by diplomats of the nations whose sailors fought in the strait.",
+            "people": [
+                "Shoji Nishimura",
+                "Takeo Kurita",
+                "Thomas Kinkaid",
+                "William Halsey"
+            ],
+            "source": [
+                12,
+                13,
+                26
+            ],
+            "approx": true
+        },
+        {
+            "name": "Lingayen Gulf landing beaches",
+            "town": "Lingayen",
+            "province": "Pangasinan",
+            "lat": 16.02064,
+            "lng": 120.23071,
+            "coord_note": "No coordinates taken; the map uses Lingayen, where the provincial capitol faces the gulf. Pin at the centre of Lingayen, not the exact site.",
+            "date": "9 January 1945",
+            "year": 1945,
+            "title": "The landing that opened the Luzon campaign",
+            "story": "On 9 January 1945, after a naval bombardment, the US Sixth Army landed on the beaches of Lingayen Gulf in northwest Luzon. The US Army puts the force carried to the beaches at about 175,000 troops. The landing opened the campaign for Luzon, which the Army describes as the largest of the Pacific war, and the drive south toward Manila.",
+            "leg": "",
+            "today": "Pangasinan marks the landing every 9 January as Pangasinan Veterans Day, with a Mass and a wreath-laying in Lingayen. World War II historical markers stand on the Lingayen beachfront, and since the redevelopment of the capitol complex the rites are held at the new Capitol Beach Park.",
+            "people": [
+                "Douglas MacArthur"
+            ],
+            "source": [
+                14,
+                15,
+                16
+            ],
+            "approx": true
+        },
+        {
+            "name": "Cabanatuan prison camp (Pangatian)",
+            "town": "Cabanatuan City",
+            "province": "Nueva Ecija",
+            "lat": 15.51161,
+            "lng": 121.04372,
+            "coord_note": "No coordinates taken; the map uses Cabanatuan City. The camp site and memorial are outside the city, near the village of Pangatian. Position from an OpenStreetMap search: Pangatian, Cabanatuan, Nueva Ecija, Central Luzon, 3132, Philippines.",
+            "date": "30 January 1945",
+            "year": 1945,
+            "title": "The raid at Cabanatuan",
+            "story": "The prisoner of war camp near Cabanatuan held about 20,000 American and Allied servicemen and civilians between 1942 and 1945, according to the American Battle Monuments Commission (ABMC), and about 500 prisoners were still there in January 1945. From 28 January the 6th Ranger Battalion under Lt. Col. Henry A. Mucci, with Alamo Scouts and Filipino guerrillas, moved through Japanese-held country, and on 30 January they raided the camp. ABMC counts 512 prisoners freed. One Ranger was killed and the battalion's medical officer, Capt. James C. Fisher, was mortally wounded; two prisoners died during the rescue.",
+            "leg": "",
+            "today": "The Cabanatuan American Memorial, about 85 miles north of Manila, stands on the camp site and is looked after by ABMC. Its wall carries the names of almost 3,000 American servicemen who died at the camp.",
+            "people": [
+                "Henry A. Mucci",
+                "James C. Fisher"
+            ],
+            "source": [
+                8,
+                9
+            ],
+            "approx": true
+        },
+        {
+            "name": "Intramuros and the Memorare Manila 1945 monument",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.59096,
+            "lng": 120.97465,
+            "coord_note": "No coordinates taken; the map uses Manila. The monument stands in Intramuros. Position from an OpenStreetMap search: Intramuros, Fifth District, Manila, Capital District, Metro Manila, 1002, Philippines.",
+            "date": "3 February to 3 March 1945",
+            "year": 1945,
+            "title": "The Battle of Manila",
+            "story": "American troops reached Manila in the first days of February 1945, and the Japanese garrison of about 16,000 men fought on for a month until it was destroyed. The assault on Intramuros, the old walled city, began on 23 February; artillery blasted through its walls, and of its historic churches only San Agustin survived. Civilians suffered most: many were massacred by Japanese troops and many more were killed by the shelling. The figure most often given is 100,000 civilians dead, one tenth of the city's people, though some historians question it.",
+            "leg": "",
+            "today": "The Memorare Manila 1945 monument in Intramuros, a bronze by Peter de Guzman, honours the civilians who died, and commemorations are held there every February. San Agustin Church, the one historic church in the walled city that came through the battle, still stands.",
+            "people": [],
+            "source": [
+                19,
+                20,
+                21,
+                14
+            ],
+            "approx": true,
+            "photo": "/storage/rg-media/places/intramuros-manila.jpg"
+        },
+        {
+            "name": "Los Baños internment camp (UP Los Baños)",
+            "town": "Los Baños",
+            "province": "Laguna",
+            "lat": 14.16161,
+            "lng": 121.24239,
+            "coord_note": "Wikipedia article on the Raid at Los Baños (camp site on the UP Los Baños campus).",
+            "date": "23 February 1945",
+            "year": 1945,
+            "title": "The raid at Los Baños",
+            "story": "In May 1943 the Japanese opened an internment camp for American and Allied civilians on the campus of the University of the Philippines College of Agriculture. By mid 1944 more than 2,000 people were held there, among them eleven US Navy nurses, and by January 1945 most were starving. At 7:00 on 23 February 1945, paratroopers of the US 11th Airborne Division, Filipino guerrillas including the Hunters ROTC, and a column of amphibious tractors that had crossed Laguna de Bay struck together and brought out 2,147 internees. In the days that followed, about 1,500 people of Los Baños were killed in Japanese reprisals.",
+            "leg": "",
+            "today": "A national historical marker at Baker Hall on the UP Los Baños campus, placed on the 60th anniversary in 2005, marks the camp site, and the university holds a remembrance each February.",
+            "people": [
+                "Joseph Swing",
+                "John Ringler"
+            ],
+            "source": [
+                17,
+                18,
+                27
+            ],
+            "photo_name": "uplb campus and baker hall|los baños",
+            "photo": "/storage/rg-media/places/uplb-campus-and-baker-hall-los-banos.jpg"
+        },
+        {
+            "name": "Kiangan National Shrine",
+            "town": "Kiangan",
+            "province": "Ifugao",
+            "lat": 16.7794,
+            "lng": 121.0814,
+            "coord_note": "Wikipedia article on Kiangan National Shrine (16°46'46\"N, 121°04'53\"E).",
+            "date": "2 September 1945",
+            "year": 1945,
+            "title": "Yamashita's surrender",
+            "story": "Fighting went on in the mountains of northern Luzon until Japan's surrender in August 1945. Gen. Tomoyuki Yamashita, the commander of the Japanese army in the Philippines, surrendered at Kiangan, then part of the old Mountain Province, on 2 September 1945, and was taken the next day to Baguio, where he signed the formal surrender documents at Camp John Hay. Accounts differ on the exact spot in Kiangan: a 2011 report names Nabulaguian Hill, while other accounts give the old Kiangan Central School.",
+            "leg": "",
+            "today": "The Kiangan National Shrine (Bantayog sa Kiangan), a concrete and steel memorial shaped after the Ifugao house, was built by the Philippine Tourism Authority in Barangay Linda in 1974 and has been a military shrine under the Philippine Veterans Affairs Office since 1975. The province and the town hold the anniversary there each September.",
+            "people": [
+                "Tomoyuki Yamashita"
+            ],
+            "source": [
+                22,
+                23,
+                14
+            ],
+            "photo": "/storage/rg-media/places/kiangan-national-shrine-kiangan.jpg"
+        },
+        {
+            "name": "Manila American Cemetery and Memorial",
+            "town": "Taguig City",
+            "province": "Metro Manila",
+            "lat": 14.541,
+            "lng": 121.05,
+            "coord_note": "Wikipedia infobox for Manila American Cemetery and Memorial.",
+            "date": "Established 1948",
+            "year": 1948,
+            "title": "Where the dead of the Pacific war rest",
+            "story": "The cemetery lies in Fort Bonifacio, on the grounds of the former Fort William McKinley. It holds the graves of about 17,000 service members who died in the war in the Pacific, most of them American and several hundred from the Philippines, and its Tablets of the Missing carry more than 36,000 names. It is the largest cemetery administered by the American Battle Monuments Commission.",
+            "leg": "",
+            "today": "ABMC maintains the cemetery and its memorial, whose rooms hold 25 large mosaic maps of the campaigns. Rosettes beside names on the Tablets of the Missing mark men who have since been recovered and identified.",
+            "people": [],
+            "source": [
+                24,
+                25
+            ],
+            "photo": "/storage/rg-media/places/manila-american-cemetery-and-memorial-taguig-bgc.jpg"
+        }
+    ],
+    "sections": [
+        {
+            "heading": "From invasion to occupation, 1941 to 1942",
+            "body": "The Japanese attack on the Philippines began on 8 December 1941, hours after the attack on Pearl Harbor, which fell on 7 December on the other side of the date line. With the Far East Air Force crippled on the first day, the Filipino and American defenders withdrew into the Bataan peninsula and onto Corregidor. Bataan fell on 9 April 1942 and Corregidor, with about 11,000 men on the island, on 6 May.\n\nOccupation followed for almost three years. Prisoners of war were held in camps such as Cabanatuan, and Allied civilians in internment camps at Santo Tomas in Manila and at Los Baños."
+        },
+        {
+            "heading": "The return, 1944 to 1945",
+            "body": "The campaign to retake the islands began at Leyte on 20 October 1944 and moved to Luzon with the Lingayen landing on 9 January 1945. The US Army describes Luzon as the largest campaign of the Pacific war: 10 US divisions and five independent regiments fought there, about 230,000 Japanese were killed on Luzon, and the Sixth and Eighth Armies lost 10,380 killed and 36,550 wounded in ground combat. Mexican and Australian forces and many Filipino fighters took part.\n\nManila was declared liberated on 4 March 1945, but fighting in the mountains of northern Luzon went on until Japan's surrender in August, and Yamashita came down to surrender at Kiangan on 2 September."
+        },
+        {
+            "heading": "Counting the dead",
+            "body": "Numbers from this war are often uncertain, and this page gives them only as its sources do. For the Battle of Manila the figure most often quoted is 100,000 civilians dead, about one tenth of the city's population. Some historians have questioned it: a survivors' effort in the mid 1990s gathered a little over 4,000 names, most of them victims of massacres, and the full toll may never be known.\n\nCivilians also died far from the front lines. After the Los Baños raid, about 1,500 people of the town were killed in reprisal. At Cabanatuan, ABMC lists almost 3,000 American prisoners who died at the camp."
+        },
+        {
+            "heading": "How the war is remembered",
+            "body": "Several dates are kept each year. Araw ng Kagitingan (Day of Valor) on 9 April, once called Bataan Day, marks the fall of Bataan, with the main rites at Mount Samat. Pangasinan holds its Veterans Day on 9 January, the anniversary of the Lingayen landing. Leyte marks the landing at Palo on 20 October, Surigao City the naval battle in late October, Manila the battle each February at the Memorare monument, and Kiangan the surrender each September.\n\nAmerican war dead are buried at the Manila American Cemetery in Taguig, and the Cabanatuan American Memorial stands on the camp site; both are looked after by the American Battle Monuments Commission. The Kiangan shrine is run by the Philippine Veterans Affairs Office."
+        }
+    ],
+    "visit_tips": [
+        "The Central Luzon stops can be grouped on road trips north of Manila: Clark in Pampanga, Mount Samat in Bataan, the Cabanatuan memorial in Nueva Ecija and Lingayen in Pangasinan.",
+        "Corregidor needs a boat and is usually visited on an organised tour; a 2019 report named one company as the only operator, so check current arrangements before going.",
+        "In Metro Manila, Intramuros and the Manila American Cemetery in Taguig fit in one day. The cemetery is a burial ground, so dress and behave as at any cemetery.",
+        "Palo is about 5 km south of Tacloban. Surigao City, for the naval battle memorial, is in northern Mindanao and makes a separate trip.",
+        "Anniversary days (9 January at Lingayen, 9 April at Mount Samat, 20 October at Palo, early September at Kiangan) bring ceremonies with officials and veterans; expect crowds and parts of the sites set aside for the rites."
+    ],
+    "faq": [
+        {
+            "q": "When did World War II start in the Philippines?",
+            "a": "On 8 December 1941, when Japanese aircraft struck Clark Field and other targets hours after the attack on Pearl Harbor. The US Army's official history says the Far East Air Force was eliminated as an effective force that first day."
+        },
+        {
+            "q": "When did Corregidor fall?",
+            "a": "On 6 May 1942. Lt. Gen. Jonathan Wainwright decided to surrender that morning and the white flag went up at noon, almost a month after Bataan fell on 9 April."
+        },
+        {
+            "q": "Where did MacArthur land in Leyte?",
+            "a": "At Red Beach in Palo, Leyte, on 20 October 1944, with President Sergio Osmeña and Carlos P. Romulo. The MacArthur Landing Memorial National Park marks the spot with seven bronze statues."
+        },
+        {
+            "q": "How many civilians died in the Battle of Manila?",
+            "a": "The figure most often given is 100,000, about one tenth of the city's population, killed between February and early March 1945. Some historians question the number, and no full list of the dead exists."
+        },
+        {
+            "q": "Where did General Yamashita surrender?",
+            "a": "At Kiangan, Ifugao, on 2 September 1945. He signed the formal surrender documents at Camp John Hay in Baguio the next day. The Kiangan National Shrine marks the event."
+        },
+        {
+            "q": "What was the raid at Cabanatuan?",
+            "a": "A rescue on 30 January 1945 in which US Army Rangers, Alamo Scouts and Filipino guerrillas freed the prisoners held at the Cabanatuan camp. The American Battle Monuments Commission counts 512 prisoners freed."
+        }
+    ],
+    "sources": [
+        {
+            "title": "The Fall of the Philippines, Chapter V: The First Days of War (Louis Morton, US Army Center of Military History)",
+            "publisher": "HyperWar (transcription of the US Army official history)",
+            "url": "https://ibiblio.org/hyperwar/USA/USA-P-PI/USA-P-PI-5.html"
+        },
+        {
+            "title": "The Fall of the Philippines, Chapter XXXII: The End of Resistance (Louis Morton, US Army Center of Military History)",
+            "publisher": "HyperWar (transcription of the US Army official history)",
+            "url": "https://ibiblio.org/hyperwar/USA/USA-P-PI/USA-P-PI-32.html"
+        },
+        {
+            "title": "Explore the storied history of a former American military base at Clark Museum",
+            "publisher": "Stars and Stripes",
+            "url": "https://www.stripes.com/migration/explore-the-storied-history-of-a-former-american-military-base-at-clark-museum-1.552596"
+        },
+        {
+            "title": "WW2 historical markers remind Pinoys of Bataan's role on Day of Valor",
+            "publisher": "GMA News Online (9 April 2012)",
+            "url": "https://www.gmanetwork.com/news/story/254296/lifestyle/artandculture/ww2-historical-markers-remind-pinoys-of-bataan-s-role-on-day-of-valor"
+        },
+        {
+            "title": "Mt. Samat National Shrine",
+            "publisher": "Provincial Government of Bataan",
+            "url": "https://bataan.gov.ph/behold-bataan/mt-samat-national-shrine/"
+        },
+        {
+            "title": "Corregidor",
+            "publisher": "Wikipedia (administration and coordinates; cites BusinessMirror and the Cavite City Library)",
+            "url": "https://en.wikipedia.org/wiki/Corregidor"
+        },
+        {
+            "title": "Have a glimpse of Philippine history on Corregidor Island",
+            "publisher": "The Philippine Star (8 May 2019)",
+            "url": "https://www.philstar.com/lifestyle/travel-and-tourism/2019/05/08/1913842/mothers-day-2019"
+        },
+        {
+            "title": "Cabanatuan American Memorial (2019 brochure)",
+            "publisher": "American Battle Monuments Commission",
+            "url": "https://abmc.gov/sites/default/files/2021-02/Cabanatuan%20Memorial%20%282019%20brochure%29.pdf"
+        },
+        {
+            "title": "The 75th Ranger Regiment Remembers the Great Raid",
+            "publisher": "US Army (army.mil)",
+            "url": "https://www.army.mil/article/282821/the_75th_ranger_regiment_remembers_the_great_raid"
+        },
+        {
+            "title": "World War II heroes honored in 76th anniversary of Leyte Gulf landing",
+            "publisher": "Manila Bulletin (21 October 2020)",
+            "url": "https://mb.com.ph/2020/10/21/world-war-ii-heroes-honored-in-76th-anniversary-of-leyte-gulf-landing"
+        },
+        {
+            "title": "MacArthur Landing Memorial National Park",
+            "publisher": "Wikipedia (cites the Biodiversity Management Bureau, PIA and Letter of Instructions No. 572)",
+            "url": "https://en.wikipedia.org/wiki/MacArthur_Landing_Memorial_National_Park"
+        },
+        {
+            "title": "The Battle of Leyte Gulf",
+            "publisher": "The National WWII Museum",
+            "url": "https://www.nationalww2museum.org/war/articles/battle-leyte-gulf"
+        },
+        {
+            "title": "PH Navy commemorates World War II's Battle of Surigao Strait",
+            "publisher": "GMA News Online (26 October 2019)",
+            "url": "https://www.gmanetwork.com/news/topstories/nation/713090/ph-navy-commemorates-world-war-ii-s-battle-of-surigao-strait/story"
+        },
+        {
+            "title": "US Forces began main battle for Philippines 75 years ago",
+            "publisher": "US Army (army.mil)",
+            "url": "https://www.army.mil/article/231513/us_forces_began_main_battle_for_philippines_75_years_ago"
+        },
+        {
+            "title": "Pangasinan celebrates 80th Lingayen Gulf Landings, 18th Pangasinan Veterans Day at the Capitol Beach Park",
+            "publisher": "Provincial Government of Pangasinan",
+            "url": "https://www.pangasinan.gov.ph/pangasinan-celebrates-80th-lingayen-gulf-landings-18th-pangasinan-veterans-day-at-the-capitol-beach-park/"
+        },
+        {
+            "title": "Pangasinan marks 78th anniversary of Lingayen Gulf landings on Jan 9",
+            "publisher": "Manila Bulletin (4 January 2023)",
+            "url": "https://mb.com.ph/2023/1/4/pangasinan-marks-78th-anniversary-of-lingayen-gulf-landings-on-jan-9"
+        },
+        {
+            "title": "Allied liberation of UPLB Japanese prison camp in WWII",
+            "publisher": "Inquirer.net USA",
+            "url": "https://usa.inquirer.net/106466/allied-liberation-of-uplb-japanese-prison-camp-in-wwii"
+        },
+        {
+            "title": "Raid at Los Baños",
+            "publisher": "Wikipedia (cites G. L. Rottman, The Los Banos Prison Camp Raid, Osprey, 2010)",
+            "url": "https://en.wikipedia.org/wiki/Raid_at_Los_Ba%C3%B1os"
+        },
+        {
+            "title": "The Battle for Manila (Gregory Kupsky)",
+            "publisher": "Origins: Current Events in Historical Perspective, Ohio State University",
+            "url": "https://origins.osu.edu/milestones/february-2015-battle-manila"
+        },
+        {
+            "title": "Commemorating the battle for the liberation of Manila (Jose Antonio Custodio)",
+            "publisher": "VERA Files (7 February 2026)",
+            "url": "https://verafiles.org/articles/commemorating-the-battle-for-the-liberation-of-manila"
+        },
+        {
+            "title": "Remembering the Battle of Manila",
+            "publisher": "Daily Tribune (3 February 2026)",
+            "url": "https://tribune.net.ph/2026/02/03/remembering-the-battle-of-manila"
+        },
+        {
+            "title": "Ifugao marks 66th year of Yamashita's fall",
+            "publisher": "The Philippine Star (4 September 2011)",
+            "url": "https://philstar.com/nation/2011/09/04/723120/ifugao-marks-66th-year-yamashitas-fall"
+        },
+        {
+            "title": "Kiangan National Shrine",
+            "publisher": "Wikipedia (cites Proclamation No. 1460 of 1975)",
+            "url": "https://en.wikipedia.org/wiki/Kiangan_National_Shrine"
+        },
+        {
+            "title": "Discover the history of Manila American Cemetery",
+            "publisher": "American Battle Monuments Commission",
+            "url": "https://www.abmc.gov/history/discover-the-history-of-manila-american-cemetery"
+        },
+        {
+            "title": "Manila American Cemetery and Memorial",
+            "publisher": "Wikipedia (statistics cited to ABMC)",
+            "url": "https://en.wikipedia.org/wiki/Manila_American_Cemetery_and_Memorial"
+        },
+        {
+            "title": "Assistant Defense Attaché CDR KAWAHATA participates in the 81st Commemoration of the Battle of Surigao Strait",
+            "publisher": "Embassy of Japan in the Philippines",
+            "url": "https://www.ph.emb-japan.go.jp/itpr_en/11_000001_02075.html"
+        },
+        {
+            "title": "UPLB remembers 'Liberation of Los Baños'",
+            "publisher": "University of the Philippines Los Baños",
+            "url": "https://uplb.edu.ph/all-news/uplb-remembers-liberation-of-los-banos/"
+        }
+    ],
+    "photo_queries": [
+        "Malinta Tunnel, Corregidor",
+        "Pacific War Memorial, Corregidor",
+        "MacArthur Landing Memorial statues, Palo, Leyte",
+        "Manila American Cemetery and Memorial, Taguig",
+        "Dambana ng Kagitingan Memorial Cross, Mount Samat, Pilar, Bataan",
+        "Memorare Manila 1945 monument, Intramuros",
+        "Kiangan National Shrine, Ifugao",
+        "Cabanatuan American Memorial, Cabanatuan City",
+        "San Agustin Church, Intramuros",
+        "Baker Hall marker, UP Los Baños",
+        "Battle of Surigao Strait Memorial, Punta Bilar, Surigao City",
+        "Lingayen beachfront World War II markers, Pangasinan",
+        "Clark Museum, Clark Freeport Zone, Pampanga"
+    ],
+    "notes": "Several official sites refused automated fetches (ABMC, Inquirer.net main site, PNA, UPLB, HMDB, UNESCO), so facts from ABMC and UPLB pages come from search-result text and are worded cautiously. Clark: loss figures for the B-17s destroyed at Clark itself vary by source (12 to 18); the page uses Morton's casualty count for Clark and his day totals for the whole Far East Air Force (17 of 35 B-17s left; 53 P-40s and 3 P-35s destroyed). Mount Samat: the Memorial Cross height differs (92 m in GMA 2012, 95 m from its base on the Bataan provincial page), so no height is given; Mount Samat is a pointer only, with the Death March and Camp O'Donnell (Capas) left to the Death March page. Corregidor: Morton refers to 11,000 men on the island but gives no surrender count; other accounts say about 13,000. Pacific War Memorial details (completed 1968, dedicated 22 June 1968, noon sunlight on 6 May) come from Wikipedia and search results. Cabanatuan: names on the memorial wall are 'almost 3,000' in the ABMC brochure, 2,756 in an ABMC names list and 2,656 in Wikipedia; prisoners freed are 512 per ABMC, 'more than 500' per army.mil, and 489 prisoners plus 33 civilians in other accounts. Filipino guerrilla leaders (Juan Pajota, Eduardo Joson) are named in Wikipedia but not in the sources opened, so they are not named on the page. Leyte Gulf: the National WWII Museum gives 23 to 25 October; many accounts give 23 to 26 October. Lingayen: troop numbers differ (about 68,000 landed on the first day per Wikipedia; 175,000 Sixth Army troops per army.mil). The Japanese main landing at Lingayen Gulf in December 1941 is not covered because no source was opened for it. Battle of Manila: start given as 3 February (VERA Files) or 4 February when 1st Cavalry elements entered (army.mil); end 3 March (Origins, VERA Files) or declared liberated 4 March (army.mil). The 100,000 figure is contested (VERA Files). The Memorare monument's plaza (Plazuela de Santa Isabel, corner of General Luna and Anda Streets) and dedication date (18 February 1995) appear only in a marker database and search results, so they are not stated on the page. Los Baños: 2,147 freed per Rottman via Wikipedia (one Navy source gives 2,100); the 2005 marker date is from a Wikipedia photo caption without a source; reprisal killings are attributed to Japanese troops and the Makapili militia in Wikipedia. Kiangan: Philstar (2011) gives Nabulaguian Hill and 2 September; other accounts give the old Kiangan Central School, and Atlas Obscura gives 3 September; the formal signing at Camp John Hay was the day after. Manila American Cemetery: burial counts vary (17,206 including 570 from the Philippines in Wikipedia citing ABMC; 16,859 on the ABMC site per search results); Wikipedia gives 'established 1948', and search results from ABMC pages give first burials in 1949 and dedication on 8 December 1960.",
+    "hero_photo": "/storage/rg-media/places/clark-museum-mabalacat.jpg"
+}

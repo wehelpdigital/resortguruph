@@ -17,6 +17,7 @@
         'fiestas' => $is('philippine-fiestas-festivals-guide', 'fiestas/*'),
         'buy' => $is('philippine-souvenirs-pasalubong-what-to-buy'),
         'cultures' => $is('philippine-tribes-ethnic-groups-cultures-to-meet'),
+        'history' => $is('trace-philippine-history', 'trace-philippine-history/*'),
         'trivia' => $is('philippines-trivia', 'philippines-trivia/*'),
         'map' => $is('philippines-map'),
         'blog' => $is('blog*'),
@@ -49,6 +50,7 @@
         'chev' => '<path d="m6 9 6 6 6-6"/>',
         'arrow' => '<path d="M5 12h14M13 5l7 7-7 7"/>',
         'map' => '<path d="M9 3 3 5.5v15L9 18l6 2.5 6-2.5v-15L15 5.5 9 3z"/><path d="M9 3v15M15 5.5v15"/>',
+        'route' => '<circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M8.5 19H16a3.5 3.5 0 0 0 0-7H8a3.5 3.5 0 0 1 0-7h7.5"/>',
     ];
     $arrow = $svg($ico['arrow']);
     $fiestaNames = collect($menu['fiestas']['items'] ?? [])->pluck('name')->take(3)->implode(', ');
@@ -70,6 +72,7 @@
             ['Fiestas and Festivals', route('fiestas.index'), 'A festival somewhere every month', 'spark', '#be185d', '#fdeef5', $act['fiestas']],
             ['Cultures to Meet', route('cultures.index'), 'The peoples of the islands', 'user', '#0f766e', '#e5f5f3', $act['cultures']],
             ['What to Buy', route('buys.index'), 'Pasalubong and local finds', 'bag', '#7c3aed', '#f3eefe', $act['buy']],
+            ['Trace History', route('history.index'), 'Magellan, the Katipunan, heroes\' houses on a map', 'route', '#9a3412', '#fbefe8', $act['history']],
         ],
         'Why PH?' => [
             ['Philippines Trivia', route('trivia.index'), 'Wildlife, records, wonders, Michelin stars', 'star', '#b45309', '#fdf3e2', $act['trivia']],
@@ -145,14 +148,15 @@
 
             {{-- Things to do --}}
             <div class="rg-mm" data-mm>
-                <button type="button" class="rg-nav {{ $act['do'] || $act['fiestas'] || $act['buy'] || $act['cultures'] ? 'is-active' : '' }}" data-mm-trigger aria-expanded="false" aria-haspopup="true">Things to Do {!! $svg($ico['chev'], 'rg-nav__chev') !!}</button>
+                <button type="button" class="rg-nav {{ $act['do'] || $act['fiestas'] || $act['buy'] || $act['cultures'] || $act['history'] ? 'is-active' : '' }}" data-mm-trigger aria-expanded="false" aria-haspopup="true">Things to Do {!! $svg($ico['chev'], 'rg-nav__chev') !!}</button>
                 <div class="rg-mm__panel" data-mm-panel>
-                    <div class="grid grid-cols-4 gap-4">
+                    <div class="grid grid-cols-5 gap-4">
                         @foreach([
                             ['Activities and Adventures', route('activities.index'), 'Treks, dives, falls, surf and island hopping', 'adventures/mt-pinatubo-crater-trek.jpg'],
                             ['Fiestas and Festivals', route('fiestas.index'), $fiestaNames ? 'This month: ' . $fiestaNames : 'A festival somewhere every month', 'fiestas/masskara.jpg'],
                             ['Cultures to Meet', route('cultures.index'), 'The peoples and traditions of the islands', 'cultures/ifugao-1.jpg'],
                             ['What to Buy', route('buys.index'), 'Pasalubong and where to find it', 'buys/guimaras-mangoes-2.jpg'],
+                            ['Trace History', route('history.index'), 'Magellan, the Katipunan and heroes\' houses on a map', 'places/blood-compact-shrine-tagbilaran-panglao-bohol.jpg'],
                         ] as [$label, $href, $text, $photo])
                             <a href="{{ $href }}" class="rg-mm__feature rg-mm__feature--tall">
                                 <img{!! \App\Support\Img::attrs($img($photo), ['sizes' => '300px']) !!} alt="">

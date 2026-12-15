@@ -1,0 +1,444 @@
+{
+    "slug": "early-philippines-before-1521",
+    "kind": "places",
+    "h1": "The Philippines Before 1521: Early Sites You Can Visit",
+    "meta_title": "Precolonial Philippines: Ancient Sites to Visit Today",
+    "meta_description": "Visit the places that hold the Philippines before 1521: Callao and Tabon caves, the Butuan boats, the Laguna Copperplate, the Ifugao terraces and old Sulu.",
+    "card_title": "The Philippines before 1521",
+    "card_blurb": "Caves with the oldest human fossils, the Butuan boats, the Laguna Copperplate, the Golden Tara and the first mosques of Sulu, oldest first.",
+    "era": "Before Spanish contact",
+    "period": "Prehistory to 1521",
+    "theme": "early",
+    "checked": "December 2026",
+    "intro": "Long before Magellan's ships arrived in 1521, the islands had a deep human past: people living in caves tens of thousands of years ago, Iron Age potters and traders, boat builders in Butuan, a scribe in Laguna who recorded a debt in 900 CE, a gold figure buried in Agusan and Muslim communities in Sulu with their own rulers. Much of this is known from a handful of sites and objects, many of them declared National Cultural Treasures by the National Museum of the Philippines.\n\nThis page lists those places in order of age, oldest first, using the National Museum, UNESCO, university journals and established news outlets. Most dates are estimates from laboratory dating or from the objects found with a burial, and they have changed as methods improved; each stop says which kind of date it is and who gives it. Where a date is debated, as with the Ifugao rice terraces, both views are given.\n\nSeveral of the most famous finds are no longer where they were found. Each stop's 'today' note says what a visitor finds at the site and where the objects are kept now.",
+    "highlights": [
+        {
+            "big": "50,000+ years",
+            "label": "minimum age given in 2019 for the Homo luzonensis fossils from Callao Cave"
+        },
+        {
+            "big": "47,000 years",
+            "label": "Tabon tibia, the oldest direct evidence of Homo sapiens in the Philippines"
+        },
+        {
+            "big": "900 CE",
+            "label": "date written on the Laguna Copperplate Inscription"
+        },
+        {
+            "big": "1310",
+            "label": "date on Tuhan Maqbalu's grave at Bud Dato, Sulu"
+        }
+    ],
+    "stops": [
+        {
+            "name": "Callao Cave",
+            "town": "Peñablanca",
+            "province": "Cagayan",
+            "lat": 17.7033,
+            "lng": 121.8238,
+            "coord_note": "Wikipedia infobox for Callao Cave",
+            "date": "Fossils at least 50,000 years old by the 2019 dating; a 2023 re-dating suggests at least 130,000 years",
+            "year": -50000,
+            "title": "Homo luzonensis, a human species from a show cave",
+            "story": "Callao Cave is a seven-chamber limestone cave in the Peñablanca Protected Landscape and Seascape, northeast of Tuguegarao City. In 2007 a team led by Armand Salvador Mijares of the University of the Philippines found a human foot bone there, and digs in 2011 and 2017 added teeth and hand and foot bones from three individuals. In April 2019 the team named them a new human species, Homo luzonensis, giving the remains as over 50,000 years old and the foot bone as about 67,000 years old. A 2023 uranium-series study by Chris Stringer and Rainer Grün suggests the fossils are older still, at least 130,000 years.",
+            "today": "Callao Cave reopened to visitors in October 2023 after a closure from 2020, on a resolution of the Protected Area Management Board of the Peñablanca Protected Landscape and Seascape; 184 concrete steps lead up to the entrance. The Department of Tourism notes a chamber that local people turned into a chapel, with a rock altar and a skylight. The National Museum declared the cave an important cultural property in 2020.",
+            "people": [
+                "Armand Salvador Mijares",
+                "Florent Détroit"
+            ],
+            "source": [
+                4,
+                5,
+                6,
+                7,
+                8
+            ],
+            "photo": "/storage/rg-media/places/callao-cave-penablanca.jpg"
+        },
+        {
+            "name": "Tabon Cave Complex, Lipuun Point",
+            "town": "Quezon",
+            "province": "Palawan",
+            "lat": 9.2799,
+            "lng": 117.981,
+            "coord_note": "Wikidata coordinates for the Tabon Caves, linked from the Wikipedia article",
+            "date": "Tabon tibia about 47,000 years before present (uranium-thorium dating); Manunggul Jar about 890 to 710 BC",
+            "year": -47000,
+            "title": "Tabon Man and the Manunggul Jar",
+            "story": "The American archaeologist Robert B. Fox found Tabon Cave at Lipuun Point in 1962, and excavations with the National Museum uncovered human fossils, animal bones, hearths and thousands of stone tools, the oldest tool assemblage estimated at around 45,000 to 50,000 years before present. The best known find is the Tabon skull cap; a fragment of a human tibia from the cave, dated by uranium-thorium to 47,000 years before present, is the oldest direct evidence of Homo sapiens in the Philippines, according to the National Museum. Manunggul Cave, in the same complex, held the Manunggul Jar, a burial jar whose lid shows two figures in a boat, read as souls on a journey to the afterlife, dated to about 890 to 710 BC. The National Museum declared the Tabon Cave Complex a National Cultural Treasure in 2012.",
+            "today": "Lipuun Point has been a reservation in the National Museum's care since Presidential Proclamation No. 996 of 11 April 1972. The Tabon Cave Complex and Lipuun Point Museum opened on 1 February 2024 with replicas of the Manunggul Jar and the Tabon skull cap, and cave tours are by booking. The original jar, a National Cultural Treasure, is in the National Museum's collection.",
+            "people": [
+                "Robert B. Fox"
+            ],
+            "source": [
+                1,
+                2,
+                3
+            ],
+            "photo_name": "tabon caves|quezon",
+            "photo": "/storage/rg-media/places/tabon-caves-quezon.jpg"
+        },
+        {
+            "name": "Kalanay Cave",
+            "town": "Aroroy",
+            "province": "Masbate",
+            "lat": 12.4674,
+            "lng": 123.2573,
+            "coord_note": "Coordinates in the Wikipedia article for Kalanay Cave (Wikidata gives a different point that does not fit the article's 'northwest coast', so it was not used)",
+            "date": "Pottery dated 400 BC to AD 1500 (Solheim 1969 and Miksic 2003, as cited by Wikipedia)",
+            "year": -400,
+            "title": "The cave that named the Kalanay pottery",
+            "story": "Kalanay is a small cave on the northwest coast of Masbate, in Aroroy, excavated from 1951 to 1953 after a 1935 earthquake had brought down part of its roof and scattered the pottery inside. It is the type site of the Kalanay pottery complex described by the archaeologist Wilhelm Solheim, with a blackish grey Kalanay ware and a finer red-brown ware called Bagupantao. The cave also held stone, shell, glass, iron and bronze objects and a few fragments of bone. Its finds resemble those of the Sa Huynh culture of southern Vietnam, and archaeologists place both in an Iron Age trading network that linked the Philippines, Vietnam, Taiwan, Borneo and southern Thailand.",
+            "today": "The sources checked describe no museum, marker or visitor facilities at the cave, so ask the municipal government of Aroroy before going.",
+            "people": [
+                "Wilhelm G. Solheim II"
+            ],
+            "source": [
+                9
+            ]
+        },
+        {
+            "name": "Rice Terraces of the Philippine Cordilleras (Batad)",
+            "town": "Banaue",
+            "province": "Ifugao",
+            "lat": 16.9339,
+            "lng": 121.1367,
+            "coord_note": "Wikipedia infobox coordinates for the World Heritage property; the five clusters are Batad and Bangaan in Banaue, Mayoyao, Hungduan and Nagacadan in Kiangan",
+            "date": "Long said to be 2,000 years old; dating at Kiangan points to wet-rice terraces there within the last 700 years (debated)",
+            "year": null,
+            "title": "Terraces whose age is debated",
+            "story": "The Ifugao terraces are pond fields carved into steep mountain slopes, walled with stone or mud and watered by channels from the forests above, and five clusters were inscribed on the UNESCO World Heritage List in 1995 as the first property in its cultural landscape category. UNESCO and Philippine history books have called them 2,000 years old, a figure that goes back to the early twentieth-century anthropologists Henry Otley Beyer and Roy Franklin Barton, who estimated how long building them would have taken. Excavations by the Ifugao Archaeological Project at Old Kiyyangan in Kiangan, a village settled about 1,000 years ago, found the earliest rice remains at about 675 years ago and a marked rise from about 470 to 530 years ago, and the project's archaeologist Stephen Acabado links the spread of wet-rice terraces there to the time of Spanish arrival. In September 2017 the National Museum's Archaeology Division disputed the younger date, noting that the digs cover only Kiangan, so the age of the terraces as a whole is still open.",
+            "today": "The five inscribed clusters are Batad and Bangaan in Banaue, Mayoyao Central in Mayoyao, Hungduan, and Nagacadan in Kiangan, all in Ifugao. UNESCO describes Batad's terraces as an amphitheatre around a village at its base and compares Hungduan's layout to a spider web.",
+            "people": [
+                "Henry Otley Beyer",
+                "Roy Franklin Barton",
+                "Stephen Acabado"
+            ],
+            "source": [
+                10,
+                11,
+                12
+            ],
+            "photo_name": "banaue rice terraces viewpoint|banaue",
+            "photo": "/storage/rg-media/places/banaue-rice-terraces-viewpoint-banaue.jpg"
+        },
+        {
+            "name": "Balangay Shrine Museum, Libertad",
+            "town": "Butuan City",
+            "province": "Agusan del Norte",
+            "lat": 8.948,
+            "lng": 125.543,
+            "coord_note": "Wikipedia infobox for Butuan (city centre); the boat site and its museum are in Barangay Libertad",
+            "date": "Built between the late 8th and early 10th centuries CE (National Museum); other datings differ",
+            "year": 800,
+            "title": "The Butuan boats",
+            "story": "In 1976 treasure hunters digging in Barangay Libertad, Butuan, came upon the remains of ancient plank-built boats, and National Museum experts counted nine vessels at the site, with a tenth found in 2012. The National Museum describes them as lashed-lug plank boats built between the late 8th and early 10th centuries, the oldest watercraft found in the Philippines. Other dating has given other figures: about 320 AD for a sample from the first boat, and the late 9th to 11th centuries for three excavated boats. The boats were declared National Cultural Treasures by Proclamation No. 86 in March 1987.",
+            "today": "A boat remnant is shown at a National Museum site in Libertad, close to where the boats were found, and a more complete boat is displayed in the Maritime Hall of the National Museum in Manila. Replica balangays sailed from Manila to Butuan in 2009 and around Southeast Asia in 2010, and two of them were later loaned to the National Museum.",
+            "people": [],
+            "source": [
+                13,
+                14,
+                15
+            ]
+        },
+        {
+            "name": "Lumbang River mouth (Laguna Copperplate Inscription)",
+            "town": "Lumban",
+            "province": "Laguna",
+            "lat": 14.297,
+            "lng": 121.459,
+            "coord_note": "Wikipedia infobox for Lumban (town centre); the plate is said to have come from the mouth of the Lumbang River in this town",
+            "date": "Saka 822, which corresponds to 900 CE (the date written on the plate)",
+            "year": 900,
+            "title": "The Laguna Copperplate Inscription",
+            "story": "According to the antique dealers who first handled it, the copper plate was fished out of the mouth of the Lumbang River in Lumban, Laguna, in 1989, and the National Museum acquired it in 1990. The anthropologist Antoon Postma transcribed and translated it, reading a date of Saka 822, or 900 CE, in a script close to Early Kawi. The text records the payment of a debt in gold, which makes it a receipt, and the National Museum reads it as evidence of contacts between the islands and their neighbours. It is considered the oldest known historical document in the Philippines and was added to the UNESCO Memory of the World Regional Register for Asia and the Pacific on 5 November 2026.",
+            "today": "The plate is kept by the National Museum of the Philippines in Manila. Nothing marks the find site in Lumban in the sources checked.",
+            "people": [
+                "Antoon Postma"
+            ],
+            "source": [
+                16,
+                13,
+                17
+            ]
+        },
+        {
+            "name": "Wawa River, Esperanza (Golden Tara find site)",
+            "town": "Esperanza",
+            "province": "Agusan del Sur",
+            "lat": 8.68,
+            "lng": 125.65,
+            "coord_note": "Wikipedia infobox for Esperanza, Agusan del Sur (town centre); the image was found on the bank of the Wawa River",
+            "date": "Late 13th to early 14th century (the range proposed in the CCP Encyclopedia of Philippine Art)",
+            "year": 1300,
+            "title": "The Golden Tara of Agusan",
+            "story": "In 1917 a woman found a gold figure lodged in the mud on the left bank of the Wawa River, a tributary of the Agusan River, after a storm and flood near Esperanza; in 1918 a local official, Blas Baklagon, brought it to the attention of the anthropologist Henry Otley Beyer. The figure is solid-cast gold of at least 18 karats, 12 centimetres tall and 1.8 kilograms in weight. The CCP Encyclopedia of Philippine Art proposes a date from the late 13th to the early 14th century, and scholars disagree on who she is: Beyer saw a Saivite goddess, others a Mahayana Buddhist tara, an Indo-Javanese queen, or the goddess Vajralasya.",
+            "today": "The image is in the Grainger Hall of Gems at the Field Museum of Natural History in Chicago, which acquired it in 1922, and there have been calls in the Philippines for its return. The find site is not marked in the sources checked.",
+            "people": [
+                "Henry Otley Beyer",
+                "Blas Baklagon"
+            ],
+            "source": [
+                18,
+                19
+            ]
+        },
+        {
+            "name": "Tuhan Maqbalu's grave, Bud Dato",
+            "town": "Jolo",
+            "province": "Sulu",
+            "lat": 5.9731,
+            "lng": 121.15,
+            "coord_note": "Wikipedia infobox for Jolo (town centre); Majul places the grave on Bud Dato, close to Jolo town",
+            "date": "710 A.H., or 1310 AD (the date on the gravestone)",
+            "year": 1310,
+            "title": "A Muslim grave dated 1310",
+            "story": "On Bud Dato, close to Jolo town, is the grave of a foreign Muslim whose stone names him Tuhan (Tuan) Maqbalu and bears the date 710 A.H., or 1310 AD. The historian Cesar Adib Majul, writing in 1979, took it as evidence that Muslims were already in Sulu in the early 14th century, before the preachers and rulers named in the Sulu genealogies, the tarsilas. He asked whether Maqbalu might be the Tuan Masha'ika of the tarsilas, an early Muslim whose grandchildren were chiefs in Maimbung, and left the question open.",
+            "today": "The sources checked do not describe the grave's present state or how to reach it; plan any visit to Sulu with the local government and current travel advisories.",
+            "people": [
+                "Tuhan Maqbalu",
+                "Cesar Adib Majul"
+            ],
+            "source": [
+                20
+            ]
+        },
+        {
+            "name": "Sheikh Karimul Makhdum Mosque",
+            "town": "Simunul",
+            "province": "Tawi-Tawi",
+            "lat": 4.898,
+            "lng": 119.8493,
+            "coord_note": "Wikidata coordinates for the mosque, linked from its Wikipedia article",
+            "date": "1380, by tradition",
+            "year": 1380,
+            "title": "The mosque of Karim ul-makhdum",
+            "story": "Tradition holds that an Arab preacher, Karim ul-makhdum, brought Islam to Tawi-Tawi and Sulu, and the mosque in Barangay Tubig Indangan, Simunul, is said to have been built by him in 1380. Majul notes that the tarsilas put his coming at least ten years before that of Raja Baguinda, and accepts the date of about 1380 proposed by Saleeby 'for want of better reasons'. The tarsilas themselves say Karim ul-makhdum settled among the nobles of Buansa on Jolo, who built a mosque there, and Majul adds that two or three places in the Sulu archipelago claim his grave.",
+            "today": "The mosque stands in Barangay Tubig Indangan, known as Bohe Indangan in Sama, and is now a historical landmark; the NHCP dedicated a historical marker there on 5 November 2023.",
+            "people": [
+                "Karim ul-makhdum"
+            ],
+            "source": [
+                21,
+                20
+            ],
+            "photo": "/storage/rg-media/places/sheikh-karimul-makhdum-mosque-simunul.jpg"
+        },
+        {
+            "name": "Balingasay site (Bolinao Skull)",
+            "town": "Bolinao",
+            "province": "Pangasinan",
+            "lat": 16.3881,
+            "lng": 119.8947,
+            "coord_note": "Wikipedia infobox for Bolinao (town centre); the Balingasay archaeological site is in the same town",
+            "date": "Burials found with Ming dynasty ceramics (the Ming ruled China from 1368 to 1644)",
+            "year": 1400,
+            "title": "Skulls with gold-decorated teeth",
+            "story": "The Balingasay archaeological site in Bolinao yielded 67 skulls found with Chinese ceramics of the Ming dynasty. The best known, the Bolinao Skull, has gold scales set on the outer faces of the upper and lower incisors and canines, while other teeth from the site carry gold disks, plugs, wire or pegs. The finds are among the clearest evidence of gold dental ornament in the islands before Spanish contact.",
+            "today": "The Bolinao Skull is on display at the National Museum in Manila, after years in storage, according to Ambeth Ocampo writing in 2011.",
+            "people": [],
+            "source": [
+                22
+            ]
+        },
+        {
+            "name": "Buansa, first seat of the Sulu sultanate",
+            "town": "Jolo",
+            "province": "Sulu",
+            "lat": 6.05312,
+            "lng": 121.00076,
+            "coord_note": "No coordinates opened. Majul places Buansa in the northern part of Jolo Island, west of Jolo town; the municipality it belongs to today was not confirmed, so the map falls back to Jolo. Pin at the centre of Jolo, not the exact site.",
+            "date": "First sultan about 1450 to 1480 in Majul's list; other estimates put the founding earlier in the 15th century",
+            "year": 1450,
+            "title": "The first sultan of Sulu",
+            "story": "The Sulu genealogies say the Tagimaha people from Basilan settled at Buansa, in the north of Jolo Island, and that the preacher Karim ul-makhdum settled among them, after which a mosque was built and the people began to adopt Islam. Raja Baguinda came from Minangkabau in Sumatra about 1397, and while he was at Buansa a Sayyid Abu Bakr arrived by way of Palembang and Brunei, married Baguinda's daughter Paramisuli and became the first sultan, living some thirty years in Buansa. Majul's list of sultans gives Sultan Sharif ul-Hashim (Sayyid Abu Bakr) about 1450 to 1480, while other calculations place the founding earlier in the 15th century. Spanish records already mention a Sulu ruler in 1521 who was father-in-law of the sultan of Brunei.",
+            "today": "Majul wrote in 1979 that the tomb of the first sultan still stands on a slope of Mount Tumangtangis facing Buansa; it carries his titles but no date. The sources checked give no current visitor information.",
+            "people": [
+                "Sharif ul-Hashim (Sayyid Abu Bakr)",
+                "Raja Baguinda",
+                "Paramisuli",
+                "Karim ul-makhdum"
+            ],
+            "source": [
+                20
+            ],
+            "approx": true
+        }
+    ],
+    "sections": [
+        {
+            "heading": "Reading the dates on this page",
+            "body": "Most dates here are estimates. Some come from laboratory methods such as radiocarbon or uranium-series dating, some from the objects found with a burial (Chinese ceramics with the Bolinao skulls), and some from tradition. They change as methods improve: the Callao fossils were given minimum ages of 50,000 and 67,000 years in 2019 and at least 130,000 years in a 2023 re-dating, and the Butuan boats have been dated to about 320 AD, to the late 8th to early 10th centuries and to the late 9th to 11th centuries.\n\nOnly a few dates were written down at the time: Saka 822 (900 CE) on the Laguna Copperplate Inscription and 710 A.H. (1310 AD) on Tuhan Maqbalu's grave in Sulu. Others, such as 1380 for the Simunul mosque, rest on tradition and on later historians' best estimates, and the stops say so."
+        },
+        {
+            "heading": "How old are the Ifugao rice terraces?",
+            "body": "The 2,000-year age repeated by UNESCO and in Philippine schoolbooks was never based on excavation. It goes back to Henry Otley Beyer and Roy Franklin Barton, who estimated how long the terraces would have taken to build. The Ifugao Archaeological Project has excavated at Old Kiyyangan in Kiangan, analysing pollen, phytoliths and starch in dated sediments; it found that early terraces there were small and probably grew taro, and that rice remains rise sharply only from about 470 to 530 years ago, which its researchers link to the time of Spanish arrival.\n\nThe National Museum's Archaeology Division disputed the younger date in a statement of September 2017 signed by eight researchers, mainly because the work covers only one area, Kiangan. The project's archaeologists agree that a region-wide program is needed. For now the terraces are best described as a landscape whose age is debated, and how old the great rice terraces of Batad or Hungduan are has not been settled by excavation."
+        },
+        {
+            "heading": "Islam and the Sulu sultanate before 1521",
+            "body": "Much of what is known about early Sulu comes from the tarsilas, written genealogies that traced families back to famous rulers and religious teachers, partly to support their claims to rank. The historian Cesar Adib Majul read them alongside gravestones, coins and European records. In the tarsilas, the first settlers of Jolo Island lived around Maimbung under rulers with the Sanskrit-derived title Raja Sipad; the Tagimaha from Basilan settled at Buansa, the Baklaya east of Jolo town, and the Bajau and Sama across the archipelago.\n\nThe grave at Bud Dato shows Muslims in Sulu by 1310. Majul accepts about 1380 for the preacher Karim ul-makhdum and about 1397 for Raja Baguinda from Sumatra, and lists Sayyid Abu Bakr, Sultan Sharif ul-Hashim, as the first sultan, about 1450 to 1480, who brought the different peoples of Sulu, including those of the interior, under one rule. By 1521 a ruler of Sulu was father-in-law of the sultan of Brunei, a link that Antonio Pigafetta also heard about when Magellan's surviving ships passed Sulu that year."
+        },
+        {
+            "heading": "Where the finds are now",
+            "body": "Many of the originals are in Manila, in the care of the National Museum of the Philippines: the Manunggul Jar and the Tabon finds, the Laguna Copperplate Inscription, a Butuan boat in the Maritime Hall and the Bolinao Skull. The sites themselves have smaller displays: replicas of the Manunggul Jar and the Tabon skull cap at the museum at Lipuun Point, and a boat remnant at the National Museum site in Libertad, Butuan.\n\nThe Golden Tara has been in the Field Museum in Chicago since 1922, and there have been calls in the Philippines for its return. Callao Cave, Tabon and the Ifugao terraces are best seen in their own setting, while the Sulu and Tawi-Tawi sites are best visited with local guidance."
+        }
+    ],
+    "visit_tips": [
+        "The sites spread from Cagayan to Tawi-Tawi. Group them by region: northern Luzon (Callao Cave, the Ifugao terraces, Bolinao), Manila and Laguna (the National Museum, Lumban), Palawan (Tabon), Masbate (Kalanay), and Mindanao and Sulu (Butuan, Esperanza, Jolo, Simunul).",
+        "Start at the National Museum in Manila, which holds the originals of many finds on this page; check which pieces are on display before planning a trip around one.",
+        "Tabon cave tours are by booking through the museum at Lipuun Point, Quezon, Palawan.",
+        "Callao Cave closed from 2020 to October 2023 for preservation work; check with the protected area office or the Peñablanca tourism office that it is open, and expect a climb of 184 steps to the entrance.",
+        "For Sulu and Tawi-Tawi, plan with the local government units and check current travel advisories before going."
+    ],
+    "faq": [
+        {
+            "q": "What is the oldest human fossil found in the Philippines?",
+            "a": "The Homo luzonensis fossils from Callao Cave, Cagayan, were dated in 2019 to at least 50,000 years and in a 2023 re-dating to at least 130,000 years, but they belong to a different human species. A tibia fragment from Tabon Cave, Palawan, dated to 47,000 years before present, is the oldest direct evidence of Homo sapiens in the Philippines, according to the National Museum."
+        },
+        {
+            "q": "What is the Laguna Copperplate Inscription?",
+            "a": "It is a copper plate bearing a date of Saka 822, or 900 CE, that records the payment of a debt in gold. It is said to have come from the mouth of the Lumbang River in Lumban, Laguna, in 1989, is kept by the National Museum, and is considered the oldest known historical document in the Philippines."
+        },
+        {
+            "q": "How old are the Banaue rice terraces?",
+            "a": "UNESCO and Philippine history books have called the Ifugao terraces 2,000 years old, but that figure was an early estimate, not a dating. Excavations at Kiangan suggest wet-rice terracing there spread within the last 500 years or so, a finding the National Museum's archaeologists have disputed, so the age is debated."
+        },
+        {
+            "q": "Where is the Golden Tara now?",
+            "a": "The gold image found in 1917 near Esperanza, Agusan del Sur, is in the Grainger Hall of Gems at the Field Museum of Natural History in Chicago, which acquired it in 1922."
+        },
+        {
+            "q": "Where can I see a Butuan balangay?",
+            "a": "A boat remnant is shown at the National Museum site in Barangay Libertad, Butuan City, near where the boats were found in 1976, and a more complete boat is in the Maritime Hall of the National Museum in Manila."
+        },
+        {
+            "q": "When did Islam reach the Philippines?",
+            "a": "A grave on Bud Dato near Jolo dated 710 A.H. (1310 AD) shows Muslims in Sulu by the early 14th century. Tradition dates the Simunul mosque of Karim ul-makhdum to 1380, and the historian Cesar Adib Majul lists the first sultan of Sulu as ruling about 1450 to 1480."
+        }
+    ],
+    "sources": [
+        {
+            "title": "Tabon Cave: A Brief Overview",
+            "publisher": "National Museum of the Philippines",
+            "url": "https://weblinks.nationalmuseum.gov.ph/wp-content/uploads/2023/07/03110829/Briefer-on-Tabon-Cave.pdf"
+        },
+        {
+            "title": "National Cultural Treasures (Archaeology collection)",
+            "publisher": "National Museum of the Philippines",
+            "url": "https://www.nationalmuseum.gov.ph/nationalmuseumbeta/Collections/Archaeo/NCT.html"
+        },
+        {
+            "title": "Tabon Cave Museum in Palawan finally opens",
+            "publisher": "Philippine Information Agency",
+            "url": "https://pia.gov.ph/news/tabon-cave-museum-in-palawan-finally-opens/"
+        },
+        {
+            "title": "Pinoy archaeologists discover new human species, Homo luzonensis",
+            "publisher": "GMA News Online",
+            "url": "https://www.gmanetwork.com/news/scitech/science/690914/pinoy-archaeologists-discover-new-human-species-homo-luzonensis/story"
+        },
+        {
+            "title": "Homo luzonensis: the small ancient human species from the Philippines",
+            "publisher": "Natural History Museum, London",
+            "url": "https://nhm.ac.uk/discover/homo-luzonensis-small-ancient-human-species-philippines.html"
+        },
+        {
+            "title": "Spelunking Paradise: Exploring Cagayan Valley Caves",
+            "publisher": "Department of Tourism",
+            "url": "https://www.tourism.gov.ph/article/spelunking-paradise-exploring-cagayan-valley-caves/"
+        },
+        {
+            "title": "Callao Cave reopens today after closure in 2020",
+            "publisher": "Philippine Information Agency",
+            "url": "https://pia.gov.ph/news/2023/10/17/callao-cave-reopens-today-after-closure-in-2020"
+        },
+        {
+            "title": "Callao Cave in Cagayan declared an 'important cultural property'",
+            "publisher": "Philippine Daily Inquirer",
+            "url": "https://newsinfo.inquirer.net/1224258/callao-cave-in-cagayan-declared-an-important-cultural-property"
+        },
+        {
+            "title": "Kalanay Cave (references checked: Solheim 1969, Asian Perspectives; Miksic 2003; Hung et al. 2013, Journal of Island and Coastal Archaeology)",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kalanay_Cave"
+        },
+        {
+            "title": "Rice Terraces of the Philippine Cordilleras",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/en/list/722/"
+        },
+        {
+            "title": "One Grain at a Time (Letter from the Philippines)",
+            "publisher": "Archaeology magazine, Archaeological Institute of America",
+            "url": "https://archaeology.org/issues/may-june-2018/letters-from/philippines-ifugao-rice-terraces/"
+        },
+        {
+            "title": "Rice Terraces of the Philippine Cordilleras",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Rice_Terraces_of_the_Philippine_Cordilleras"
+        },
+        {
+            "title": "The 9th to 10th century archaeological evidence of maritime relations between the Philippines and the islands of Southeast Asia",
+            "publisher": "National Museum of the Philippines",
+            "url": "https://www.nationalmuseum.gov.ph/2022/09/20/the-9th-to-10th-century-archaeological-evidence-of-maritime-relations-between-the-philippines-and-the-islands-of-southeast-asia/"
+        },
+        {
+            "title": "Keeping 'balangay' legacy alive",
+            "publisher": "Inquirer Mindanao, Cebu Daily News",
+            "url": "https://cebudailynews.inquirer.net/288366/keeping-balangay-legacy-alive"
+        },
+        {
+            "title": "Das Boat",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2024/7/31/das-boat"
+        },
+        {
+            "title": "A receipt in copper (Ambeth R. Ocampo, Looking Back)",
+            "publisher": "Philippine Daily Inquirer",
+            "url": "https://opinion.inquirer.net/98769/a-receipt-in-copper"
+        },
+        {
+            "title": "Legarda hails UNESCO recognition of 3 Philippine historical, cultural collections",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2026/11/07/legarda-hails-unesco-recognition-of-3-philippine-historical-cultural-collections"
+        },
+        {
+            "title": "Agusan gold image (Golden Tara)",
+            "publisher": "CCP Encyclopedia of Philippine Art, Cultural Center of the Philippines",
+            "url": "https://epa.culturalcenter.gov.ph/3/82/2191/"
+        },
+        {
+            "title": "Manobo woman's kin want Golden Tara returned",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/headlines/2018/08/13/1842105/headlines"
+        },
+        {
+            "title": "An Analysis of the 'Genealogy of Sulu' (Cesar Adib Majul, Asian Studies 17, 1979)",
+            "publisher": "Asian Center, University of the Philippines Diliman",
+            "url": "https://asj.upd.edu.ph/mediabox/archive/ASJ-17-1979/majul-genealogy-sulu.pdf"
+        },
+        {
+            "title": "Tawi-Tawi's Sheik Karimul Makhdum mosque marker unveiled",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/nation/2023/11/08/2309913/tawi-tawis-sheik-karimul-makhdum-mosque-marker-unveiled"
+        },
+        {
+            "title": "'The Bolinao Skull' (Ambeth R. Ocampo, Looking Back)",
+            "publisher": "Philippine Daily Inquirer",
+            "url": "https://opinion.inquirer.net/11117/%e2%80%98the-bolinao-skull%e2%80%99"
+        }
+    ],
+    "photo_queries": [
+        "Tabon Caves, Lipuun Point, Quezon, Palawan",
+        "Manunggul Jar, National Museum of the Philippines",
+        "Batad Rice Terraces, Banaue, Ifugao",
+        "Callao Cave chapel chamber, Peñablanca, Cagayan",
+        "Butuan balangay boat, National Museum",
+        "Laguna Copperplate Inscription, National Museum",
+        "Sheikh Karimul Makhdum Mosque, Simunul, Tawi-Tawi",
+        "Hungduan Rice Terraces, Ifugao",
+        "Bolinao Skull, National Museum"
+    ],
+    "notes": "1. Dates: the 'year' field for prehistoric stops is a sort value, the source's years-ago figure given as a negative number (Callao -50000, Tabon -47000), not a calendar conversion. Butuan (800), Golden Tara (1300), Bolinao (1400) and Buansa (1450) are approximate sort values inside the ranges the sources give. The rice terraces have year null because their age is debated.\n2. Callao Cave: 2019 minimum ages 50,000 and 67,000 years (GMA; the Nature paper could not be opened); the Natural History Museum says the 2023 re-dating puts the fossils at 'at least 130,000 years' (search results also show 134,000 plus or minus 14,000 from Wikipedia, not used). GMA gives digs in 2007, 2011 and 2017; a search summary said 2015. The DOT page and the PIA reopening and Inquirer ICP articles could not be opened or did not load their text, so their details (chapel, 184 steps, ICP status in February 2020) come from search result summaries.\n3. Tabon: the NM briefer says the complex was declared a National Cultural Treasure in 2012; Wikipedia says February 2011. The Manunggul Jar is dated 890 to 710 BC on one NM page and 895 to 775 BC on another (search results). Tabon Man has also been dated 22,000 to 24,000 and 16,500 years in older literature; the 47,000-year U-Th date on the tibia is the NM's current figure. The PIA article on the 1 February 2024 museum opening (replicas, booking) could not be opened (403); details from its search result summary. Where the original Manunggul Jar is displayed (the National Museum of Anthropology in Manila, per secondary sources) was not confirmed on an NM page.\n4. Kalanay Cave: only Wikipedia was available (its references checked by title; the Solheim PDFs on scholarspace.manoa.hawaii.edu are behind a Cloudflare check and were not opened). The 400 BC to AD 1500 range is for the pottery tradition as cited there. A UP journal article in search results questions whether a distinct Kalanay complex exists in the central Philippines. Wikidata's coordinates (12.0147, 123.8856) disagree with the article's (12.4674, 123.2573).\n5. Rice terraces: the UNESCO page returned 403; its 1995 inscription, the five clusters and its descriptions of Batad and Hungduan come from search result summaries and Wikipedia. The 2,000-year figure is attributed to UNESCO and schoolbooks by Archaeology magazine (2018). Acabado's later peer-reviewed work (Acabado and Martin 2024, Land) places terrace origins around the 16th-century Spanish arrival (search results; not opened).\n6. Butuan boats: dates differ by source (about 320 AD for a sample from Boat 1 per Inquirer 2020; late 8th to early 10th centuries per the NM 2022 article; late 9th to 11th centuries per Manila Bulletin 2024). Counts differ too (nine plus a tenth in 2012; a 2026 PIA report in search results says 11 reported, five recovered, Boat 1 at the National Museum Butuan, Boat 2 in Manila, Boat 5 at the regional museum in Libertad). The name 'Balangay Shrine Museum' is the common name; opened sources call it a National Museum site in Libertad.\n7. Laguna Copperplate: the find story (Lumbang River, 1989) is the antique dealers' account as reported by Ambeth Ocampo; other sources in search results give 1985 or 1986. It is not confirmed whether the plate is on public display now.\n8. Golden Tara: the CCP Encyclopedia says an unidentified woman found it; the Philstar 2018 headline calls her a Manobo woman. Proposed date late 13th to early 14th century.\n9. Sulu: all claims come from Majul (1979). The 1380 date for Karim ul-makhdum is Saleeby's, accepted by Majul 'for want of better reasons'; the Simunul mosque's 1380 date is tradition. Secondary sources say the present Simunul building dates from the 1960s with older pillars; not confirmed in an opened source. Buansa's present municipality was not confirmed. The present state of Tuhan Maqbalu's grave and Sultan Sharif's tomb was not found. Maguindanao history before 1521 was not covered for lack of sources within the search budget.\n10. Bolinao: Ocampo (2011) gives 67 skulls found with Ming ceramics; a UP student site in search results dates the burials to the 14th and 15th centuries and gives a 1964 excavation; neither detail is used. The current gallery was not confirmed.\n11. Source titles 9, 18 and 20 are descriptive where the exact page title was not shown; title 5 is inferred from the page URL.",
+    "hero_photo": "/storage/rg-media/places/callao-cave-penablanca.jpg"
+}

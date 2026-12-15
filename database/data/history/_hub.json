@@ -1,0 +1,55 @@
+{
+    "h1": "Trace Philippine History: Trails and Heroes' Houses on the Map",
+    "meta_title": "Trace Philippine History: Historical Trails on a Map",
+    "meta_description": "Follow Philippine history on a map: Magellan's 1521 route, the Katipunan, Rizal's life, heroes' houses, World War II sites and more, stop by stop.",
+    "lede": "Ten trails across the islands, each on its own map: where things happened, in what order, and what you can see at each place today.",
+    "checked": "December 2026",
+    "hero_photo": "/storage/rg-media/places/barasoain-church-malolos.jpg",
+    "intro": "History in the Philippines is easy to read about and harder to picture. Where did Magellan's ships anchor? How far is Pugad Lawin from the house in Tondo where the Katipunan began? Which heroes' houses still stand, and what is inside them now? These pages put the answers on a map.\n\nEach trail follows one story through the places where it happened. Journeys, such as Magellan's route in 1521, the Katipunan from 1892 to 1897, Aguinaldo's First Republic and the Bataan Death March, run in the order of events, with a line from stop to stop and a note on how people moved between them. Place collections, such as heroes' houses and shrines, women in Philippine history and the World War II sites, gather places that share a theme. Every stop says what happened there, who was involved, and what stands at the site today.\n\nThe stories come from the National Historical Commission of the Philippines and its historical markers, from museum and government pages, and from published accounts such as Antonio Pigafetta's. Where sources disagree, the pages say so. Map positions come from OpenStreetMap; a pin marked approximate shows the town rather than the exact site.",
+    "order": [
+        "early-philippines-before-1521",
+        "magellan-expedition-philippines-1521",
+        "manila-galleon-trade-trail",
+        "jose-rizal-trail",
+        "katipunan-trail-1892-1897",
+        "first-republic-aguinaldo-trail-1898-1901",
+        "heroes-houses-and-shrines",
+        "women-in-philippine-history",
+        "world-war-ii-philippines-sites",
+        "bataan-death-march-route"
+    ],
+    "colors": {
+        "early-philippines-before-1521": "#8b5e34",
+        "magellan-expedition-philippines-1521": "#0f6fa8",
+        "manila-galleon-trade-trail": "#0e7490",
+        "jose-rizal-trail": "#4338ca",
+        "katipunan-trail-1892-1897": "#c0392b",
+        "first-republic-aguinaldo-trail-1898-1901": "#15803d",
+        "heroes-houses-and-shrines": "#b45309",
+        "women-in-philippine-history": "#be185d",
+        "world-war-ii-philippines-sites": "#475569",
+        "bataan-death-march-route": "#9a3412"
+    },
+    "faq": [
+        {
+            "q": "What is Trace Philippine History?",
+            "a": "A set of map pages that follow Philippine history through the places where it happened. Each page is one trail: a journey in the order of events, or a group of places on one theme. Every stop has a short account of what happened there, what stands at the site today and the sources we used."
+        },
+        {
+            "q": "Which trail follows Magellan in the Philippines?",
+            "a": "Magellan's Route in the Philippines, 1521 follows the expedition only in Philippine waters: from the first sight of Suluan in March 1521, through Limasawa, Cebu and the Battle of Mactan, to Palawan, Sulu and the last anchorage off Sarangani at the end of October 1521."
+        },
+        {
+            "q": "Where are the places of the Katipunan?",
+            "a": "Most of them are in Metro Manila, Cavite and Bulacan. The Katipunan trail starts at the site of its founding in Tondo, goes to Pugad Lawin in Quezon City and Pinaglabanan in San Juan, follows the revolt through Cavite, and ends at Biak-na-Bato in San Miguel, Bulacan."
+        },
+        {
+            "q": "Can you visit the heroes' houses?",
+            "a": "Many of them are museums of the National Historical Commission of the Philippines, and each stop on the heroes' houses page says what is inside today. Opening days and hours change, so check with the museum before you go."
+        },
+        {
+            "q": "How exact are the pins on the maps?",
+            "a": "Positions come from OpenStreetMap searches for each site, checked against its town. Where the exact site could not be found, the pin marks the town and the stop says the position is approximate. The lines between stops show the order of events, not the exact path anyone took."
+        }
+    ]
+}

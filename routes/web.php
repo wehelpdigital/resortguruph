@@ -254,6 +254,10 @@ Route::get('/trip/{token}', [\App\Http\Controllers\TripShareController::class, '
 Route::get('/travel-essentials', [\App\Http\Controllers\TravelEssentialsController::class, 'index'])->name('travel.index');
 Route::get('/travel-essentials/{guide}', [\App\Http\Controllers\TravelEssentialsController::class, 'show'])->name('travel.show')->where('guide', '[a-z0-9-]+');
 
+// Trace Philippine History: historical trails on a map (database/data/history/*.json)
+Route::get('/trace-philippine-history', [\App\Http\Controllers\HistoryTrailsController::class, 'index'])->name('history.index');
+Route::get('/trace-philippine-history/{slug}', [\App\Http\Controllers\HistoryTrailsController::class, 'show'])->name('history.show')->where('slug', '[a-z0-9-]+');
+
 // Philippines trivia: Michelin Guide, world rankings, records, wonders (database/data/trivia/*.json)
 Route::get('/philippines-trivia', [\App\Http\Controllers\TriviaController::class, 'index'])->name('trivia.index');
 Route::get('/philippines-trivia/{slug}', [\App\Http\Controllers\TriviaController::class, 'show'])->name('trivia.show')->where('slug', '[a-z0-9-]+');

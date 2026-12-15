@@ -1,0 +1,574 @@
+{
+    "slug": "katipunan-trail-1892-1897",
+    "kind": "journey",
+    "h1": "The Katipunan Trail, 1892 to 1897",
+    "meta_title": "Katipunan Trail 1892 to 1897: Where the Revolution Began",
+    "meta_description": "Follow the Katipunan from its founding in Tondo in 1892 to the Pact of Biak-na-Bato in 1897: 12 sites, their NHCP markers and what stands there today.",
+    "card_title": "Katipunan trail, 1892 to 1897",
+    "card_blurb": "From a house in Tondo to the caves of Biak-na-Bato: the secret society that started the Philippine Revolution, stop by stop.",
+    "era": "Philippine Revolution",
+    "period": "1892 to 1897",
+    "theme": "revolution",
+    "checked": "December 2026",
+    "intro": "The Katipunan, in full the Kataastaasan, Kagalanggalang na Katipunan ng mga Anak ng Bayan, was the secret society that started the Philippine Revolution against Spain. It was founded in Tondo, Manila, in July 1892, grew in secret for four years and went to war in August 1896, days after the Spanish discovered it. By the end of 1897 its founder, Andrés Bonifacio, had been tried and executed by the revolutionary government that grew out of it, and the revolutionary leaders had signed a truce with Spain at Biak-na-Bato.\n\nThis trail follows that story in date order across Manila, Quezon City, San Juan, Cavite and Bulacan. Most stops carry a marker of the National Historical Commission of the Philippines (NHCP) or of the bodies that came before it. Some are shrines or museums; others are a marker on a busy street where the original building is long gone.\n\nWhere historians disagree, as they do on the date and place of the Cry and on the exact spot of Bonifacio's execution, each stop gives the official position and names the other views. The sections after the stops cover the discovery and the Cry, the split in Cavite, and how the trail is remembered today.",
+    "highlights": [
+        {
+            "big": "7 July 1892",
+            "label": "Katipunan founded in Tondo"
+        },
+        {
+            "big": "2,000",
+            "label": "copies of Ang Kalayaan, per its marker"
+        },
+        {
+            "big": "153",
+            "label": "Katipuneros killed at Pinaglabanan, per its marker"
+        },
+        {
+            "big": "14 Dec 1897",
+            "label": "Pact of Biak-na-Bato"
+        }
+    ],
+    "stops": [
+        {
+            "name": "Site where the Katipunan was founded",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.60393,
+            "lng": 120.96724,
+            "coord_note": "No coordinates in the sources opened. The NHCP markers are at No. 72 Azcarraga (now Claro M. Recto Avenue) and on Elcano Street, Tondo. Position from an OpenStreetMap search: Elcano Street, Divisoria, Barangay 245, Tondo, First District, Manila, Capital District, Metro Manila, 1012, Philippines.",
+            "date": "7 July 1892",
+            "year": 1892,
+            "title": "The founding of the Katipunan",
+            "story": "On the night of 7 July 1892, Andrés Bonifacio and five companions, Ladislao Diwa, Teodoro Plata, Deodato Arellano, Valentín Díaz and José Dizon, founded the Kataastaasan, Kagalanggalang na Katipunan ng mga Anak ng Bayan in a house at No. 72 Azcarraga in Tondo. The NHCP marker says its secret aim was to unite Filipinos and win an independent nation through armed revolution, and that it set up councils and courts across the islands, with Emilio Jacinto's Kartilya as the members' guide. The 1998 centennial marker ties the founding to the government's publication of the order exiling José Rizal to Dapitan. A 1992 proclamation of President Corazon Aquino named Bonifacio, Plata and Diwa as founders and ordered the original site in Tondo to be marked.",
+            "leg": "",
+            "today": "The house is gone. A 2008 marker of the National Historical Institute stands at No. 72 Azcarraga, now Claro M. Recto Avenue, and a 1998 centennial marker on Elcano Street, both in Tondo and both on busy city streets.",
+            "people": [
+                "Andrés Bonifacio",
+                "Ladislao Diwa",
+                "Teodoro Plata",
+                "Deodato Arellano",
+                "Valentín Díaz",
+                "José Dizon"
+            ],
+            "source": [
+                1,
+                2,
+                3,
+                14
+            ],
+            "approx": true
+        },
+        {
+            "name": "Where Ang Kalayaan was printed",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.59878,
+            "lng": 120.96732,
+            "coord_note": "No coordinates or street address on the NHCP registry page; the marker is in the San Nicolas district. Position from an OpenStreetMap search: San Nicolas, Third District, Manila, Capital District, Metro Manila, 1010, Philippines.",
+            "date": "January to March 1896",
+            "year": 1896,
+            "title": "The society's newspaper",
+            "story": "The Katipunan set up a small printing press in secret, first in Bonifacio's house on Zurbaran Street and then in the house of Dr. Pío Valenzuela on Lavezares Street in San Nicolas. There, the NHCP marker says, the printers Ulpiano Fernández and Faustino Duque produced 2,000 copies of Ang Kalayaan for Valenzuela and Emilio Jacinto. To mislead the Spanish censors the paper named Marcelo H. del Pilar as editor and Yokohama, Japan, as its place of publication. The first issue was dated 18 January 1896 but went out only in mid-March, and the second was seized when the revolution broke out. The society's papers were kept by Gregoria de Jesús, Bonifacio's wife, whom her NHCP marker calls the keeper of the Katipunan's documents.",
+            "leg": "San Nicolas is the Manila district next to Tondo.",
+            "today": "A 1941 marker of the Philippines Historical Committee marks the site in San Nicolas; the NHCP registry gives no street address.",
+            "people": [
+                "Pío Valenzuela",
+                "Emilio Jacinto",
+                "Andrés Bonifacio",
+                "Gregoria de Jesús",
+                "Ulpiano Fernández",
+                "Faustino Duque"
+            ],
+            "source": [
+                4,
+                5,
+                14,
+                30
+            ],
+            "approx": true
+        },
+        {
+            "name": "Pugad Lawin Shrine",
+            "town": "Quezon City",
+            "province": "Metro Manila",
+            "lat": 14.664645,
+            "lng": 121.0174525,
+            "coord_note": "Destination point of the map link on the Quezon City government page for the site (approximate).",
+            "date": "23 August 1896 (official date; accounts range from 23 to 26 August)",
+            "year": 1896,
+            "title": "The Cry: tearing the cédulas",
+            "story": "In August 1896 the Spanish discovered the society and arrests began in Manila, while Katipuneros gathered in the hills of greater Balintawak and Kalookan, north of the city. According to the NHCP marker at this site, on the morning of 23 August 1896 Bonifacio and about a thousand Katipuneros met nearby, resolved to rise against Spain and tore up their cédulas, the residence certificates that marked them as colonial subjects. This is the official date and place: in 1963 the government moved the commemoration from Balintawak and 26 August to Pugad Lawin and 23 August, largely on the account of Pío Valenzuela. Other witnesses and historians place the event at Balintawak, Kangkong, Bahay Toro or Tandang Sora's barn in Banlat, on dates from 23 to 26 August; the section below sets out who said what.",
+            "leg": "From Manila the members slipped out to the farms and hills north of the city.",
+            "today": "The Dambana ng Pugad Lawin, on Seminary Road in Barangay Bahay Toro (Project 8), has a sculpture of Katipuneros by National Artist Napoleon Abueva and an interpretation gallery that Quezon City opened on 23 August 2026, which shows the different accounts of the Cry side by side. The NHCP lists the site as a National Historical Landmark.",
+            "people": [
+                "Andrés Bonifacio",
+                "Pío Valenzuela"
+            ],
+            "source": [
+                6,
+                7,
+                8,
+                9,
+                10,
+                14
+            ]
+        },
+        {
+            "name": "Pinaglabanan Memorial Shrine",
+            "town": "San Juan",
+            "province": "Metro Manila",
+            "lat": 14.604743,
+            "lng": 121.031152,
+            "coord_note": "Wikipedia infobox for Pinaglabanan Shrine.",
+            "date": "30 August 1896",
+            "year": 1896,
+            "title": "The first battle",
+            "story": "On 30 August 1896 Katipuneros led by Bonifacio and Emilio Jacinto attacked the Spanish at San Juan del Monte, the place the NHCP marker names as where the Katipuneros first attacked. Their targets were El Polvorín, the gunpowder depot, and El Depósito, the reservoir that supplied Intramuros. They took the powder depot but withdrew when Spanish reinforcements arrived. The marker records that 153 Katipuneros died; more than 200 were taken prisoner, by other accounts. The same day the colonial government placed Manila and seven provinces under martial law.",
+            "leg": "From the hills north of Manila the Katipuneros moved south to San Juan del Monte, then a town east of the city.",
+            "today": "The Pinaglabanan Memorial Shrine on Pinaglabanan Road is a National Shrine with a bronze monument by Eduardo Castrillo, the Museo ng Katipunan run by the NHCP, and the restored El Depósito reservoir with its own museum. San Juan City and the NHCP look after it, and the 1969 battle marker stands at N. Domingo Street corner Pinaglabanan Road.",
+            "people": [
+                "Andrés Bonifacio",
+                "Emilio Jacinto"
+            ],
+            "source": [
+                11,
+                12,
+                13,
+                14
+            ]
+        },
+        {
+            "name": "Kawit Municipal Hall",
+            "town": "Kawit",
+            "province": "Cavite",
+            "lat": 14.4318,
+            "lng": 120.89508,
+            "coord_note": "No coordinates in the sources opened; the marker is at the municipal hall. Position from an OpenStreetMap search: Kawit Municipal Hall, Antero Soriano Highway, Batong Dalig, Kawit, Cavite, Calabarzon, 4104, Philippines.",
+            "date": "31 August 1896",
+            "year": 1896,
+            "title": "Cavite rises",
+            "story": "The day after San Juan del Monte, the revolution broke out in Cavite. In Kawit, forces under Emilio Aguinaldo and Candido Tirona took the town hall, as the marker there records. Cavite had two rival Katipunan councils: the Magdalo, based in Kawit and presided over by Baldomero Aguinaldo, and the Magdiwang, based in Noveleta and presided over by Mariano Álvarez. Their rivalry would shape the revolution in the months that followed.",
+            "leg": "The revolt spread south across Manila Bay to the province of Cavite.",
+            "today": "A 1973 marker at the Kawit Municipal Hall recalls the attack of 1896.",
+            "people": [
+                "Emilio Aguinaldo",
+                "Candido Tirona",
+                "Baldomero Aguinaldo",
+                "Mariano Álvarez"
+            ],
+            "source": [
+                15,
+                14
+            ]
+        },
+        {
+            "name": "Cuartel of Imus (Battle of Imus)",
+            "town": "Imus",
+            "province": "Cavite",
+            "lat": 14.42902,
+            "lng": 120.93658,
+            "coord_note": "No coordinates in the sources opened; the marker is at the Cuartel of Imus. Pin at the centre of Imus, not the exact site.",
+            "date": "1 to 3 September 1896",
+            "year": 1896,
+            "title": "The Battle of Imus",
+            "story": "On 1 September 1896 the forces of Emilio Aguinaldo and Colonel José Tagle attacked the friars and Guardia Civil who had taken shelter in the Casa Hacienda of Imus. While Aguinaldo was fighting in Bacoor, Tagle's men attacked the Casa Hacienda again on 2 September. On 3 September they defeated Spanish reinforcements under General Ernesto de Aguirre, who lost his sword to the revolutionaries. The NHCP marker says the victory inspired the revolutionaries in their fight for freedom.",
+            "leg": "Imus lies a short way inland from Kawit.",
+            "today": "The battle site is a National Historical Landmark, with a 2006 marker of the National Historical Institute at the Cuartel of Imus.",
+            "people": [
+                "Emilio Aguinaldo",
+                "José Tagle",
+                "Ernesto de Aguirre"
+            ],
+            "source": [
+                16
+            ],
+            "approx": true
+        },
+        {
+            "name": "Binakayan battlefield",
+            "town": "Kawit",
+            "province": "Cavite",
+            "lat": 14.44427,
+            "lng": 120.90354,
+            "coord_note": "No coordinates in the sources opened; the marker is on Samala Street in the Binakayan area of Kawit. Pin at the centre of Kawit, not the exact site.",
+            "date": "9 to 11 November 1896",
+            "year": 1896,
+            "title": "The Battle of Binakayan",
+            "story": "In November 1896 the Spanish under Governor-General Ramón Blanco struck back at Cavite. At Binakayan, Filipino forces under Aguinaldo held them off in what the NHCP marker calls one of the bloodiest battles in Cavite. The revolutionaries won, but General Candido Tria Tirona, Captain Simeon Alcantara and many of their companions were killed. Another marker, at the Zapote battlefield in Bacoor, credits the trenches of the engineer Edilberto Evangelista for the victories at Binakayan and nearby Dalahican.",
+            "leg": "Back on the coast, Binakayan is part of Kawit, on the shore of Manila Bay.",
+            "today": "A marker of the National Historical Institute, put up on the centenary of the battle on 11 November 1996, stands on Samala Street in Kawit.",
+            "people": [
+                "Emilio Aguinaldo",
+                "Candido Tria Tirona",
+                "Simeon Alcantara",
+                "Ramón Blanco",
+                "Edilberto Evangelista"
+            ],
+            "source": [
+                17,
+                15
+            ],
+            "approx": true
+        },
+        {
+            "name": "Tejeros Convention site",
+            "town": "Rosario",
+            "province": "Cavite",
+            "lat": 14.40105,
+            "lng": 120.8607,
+            "coord_note": "No coordinates in the sources opened. The NHCP registry files the site under General Trias; later markers are listed in Rosario. Position from an OpenStreetMap search: Casa Hacienda de Tejeros, General Trias Drive, Tejeros Convention, Rosario, Cavite, Calabarzon, 4106, Philippines.",
+            "date": "22 March 1897",
+            "year": 1897,
+            "title": "The Tejeros Convention",
+            "story": "On 22 March 1897 the Magdalo and Magdiwang leaders met at the casa hacienda of Tejeros, a friar estate house, with Bonifacio presiding toward the end of the session. The assembly decided to set up a central revolutionary government in place of the Katipunan's own leadership and, the NHCP marker says, elected Emilio Aguinaldo president, Mariano Trías vice president, Artemio Ricarte captain general, Emiliano Riego de Dios director of war and Bonifacio director of the interior. When Daniel Tirona questioned whether Bonifacio was qualified for the post, Bonifacio declared the proceedings void and left; the marker says only that events at the convention caused him to bolt. Aguinaldo, away fighting at Pasong Santol, took his oath the next day in Santa Cruz de Malabon, now Tanza.",
+            "leg": "The leaders of both Cavite councils gathered at Tejeros, then in the town of San Francisco de Malabon.",
+            "today": "The casa hacienda no longer stands. The 1941 marker places it in Barrio Tejeros, San Francisco de Malabon, the town now called General Trias, and the NHCP registry lists the site there as a National Historical Landmark. Later markers from 1958 and 1973 and a 1997 centennial memorial are listed in Rosario, where the convention site is placed today.",
+            "people": [
+                "Andrés Bonifacio",
+                "Emilio Aguinaldo",
+                "Mariano Trías",
+                "Artemio Ricarte",
+                "Emiliano Riego de Dios",
+                "Daniel Tirona"
+            ],
+            "source": [
+                18,
+                19,
+                15,
+                14
+            ],
+            "photo": "/storage/rg-media/places/tejeros-convention-site-rosario-nearby-imus.jpg"
+        },
+        {
+            "name": "Limbon, Indang",
+            "town": "Indang",
+            "province": "Cavite",
+            "lat": 14.2004,
+            "lng": 120.90178,
+            "coord_note": "No coordinates in the sources opened; the marker is at the Bonifacio Shrine on Pangil Road. Position from an OpenStreetMap search: Limbon, Indang, Cavite, Calabarzon, 4122, Philippines.",
+            "date": "28 April 1897",
+            "year": 1897,
+            "title": "Bonifacio's arrest",
+            "story": "Bonifacio did not accept the government formed at Tejeros. With his supporters he signed the Acta de Tejeros rejecting the election, and on 19 April 1897 the Naic Military Agreement, which repudiated the new government. On Aguinaldo's orders, government troops went after him in Indang. The NHCP marker says Aguinaldo ordered the arrest on word from Pío del Pilar that Bonifacio was raising another revolutionary government, and that the two sides clashed at Limbon on 28 April 1897: Bonifacio's brother Ciriaco was killed and Andrés was wounded.",
+            "leg": "From the Cavite lowlands the trail climbs into the uplands of Indang.",
+            "today": "A 1963 marker of the Philippines Historical Committee stands at the Bonifacio Shrine on Pangil Road in Indang.",
+            "people": [
+                "Andrés Bonifacio",
+                "Ciriaco Bonifacio",
+                "Emilio Aguinaldo",
+                "Pío del Pilar"
+            ],
+            "source": [
+                20,
+                19,
+                15
+            ]
+        },
+        {
+            "name": "Bonifacio Trial House",
+            "town": "Maragondon",
+            "province": "Cavite",
+            "lat": 14.27427,
+            "lng": 120.737,
+            "coord_note": "No coordinates in the sources opened; the house is on Col. C. Riel Street. Position from an OpenStreetMap search: Bonifacio Trial House, Colonel Riel Street, Poblacion II-A, Garita A, Gulod, Pinagsanhan B, Maragondon, Cavite, Calabarz.",
+            "date": "May 1897",
+            "year": 1897,
+            "title": "The trial at Maragondon",
+            "story": "Andrés Bonifacio and his brother Procopio were taken to Maragondon and tried in May 1897 by a court-martial headed by Brigadier General Mariano Noriel. The court sat in a house built in 1889 by Teodorico Reyes. The military court of the revolutionary government ruled against the brothers, and the sentence was carried out on 10 May 1897.",
+            "leg": "The prisoners were taken west to Maragondon, at the foot of the Cavite mountains.",
+            "today": "The house on Col. C. Riel Street is a National Historical Landmark, declared in 1997, and holds the NHCP's Museo ng Paglilitis ni Andres Bonifacio. Markers from 1948 and 2000 stand there.",
+            "people": [
+                "Andrés Bonifacio",
+                "Procopio Bonifacio",
+                "Mariano Noriel"
+            ],
+            "source": [
+                21,
+                22,
+                24
+            ],
+            "photo": "/storage/rg-media/places/bonifacio-trial-house-maragondon.jpg"
+        },
+        {
+            "name": "Bonifacio Shrine (Mount Nagpatong and Mount Buntis)",
+            "town": "Maragondon",
+            "province": "Cavite",
+            "lat": 14.2628,
+            "lng": 120.7181,
+            "coord_note": "Wikipedia infobox for Bonifacio Shrine and Eco-Tourism Park.",
+            "date": "10 May 1897",
+            "year": 1897,
+            "title": "The execution of the Bonifacio brothers",
+            "story": "On 10 May 1897 Andrés and Procopio Bonifacio were shot in the hills of Maragondon by a party led by Lazaro Makapagal, following the ruling of the revolutionary military court, and were buried in unmarked graves. The exact spot is debated. The NHCP's 1953 marker places it at Nagpatong, near Mount Buntis, while the markers at the trial house say Mount Buntis. Makapagal later said he read the order to the brothers on Mount Tala, and the historian Ambeth Ocampo presumes they were killed near there rather than on Nagpatong, Buntis or Hulog.",
+            "leg": "From the town the prisoners were led up into the hills of Maragondon.",
+            "today": "The site is the Bonifacio Shrine and Eco-Tourism Park at the foot of Mount Nagpatong and Mount Buntis, rehabilitated in 2023 by the Tourism Infrastructure and Enterprise Zone Authority, with the 1953 marker.",
+            "people": [
+                "Andrés Bonifacio",
+                "Procopio Bonifacio",
+                "Lazaro Makapagal"
+            ],
+            "source": [
+                23,
+                22,
+                24,
+                25,
+                14
+            ],
+            "photo_name": "bonifacio shrine at mount nagpatong|maragondon",
+            "photo": "/storage/rg-media/places/bonifacio-shrine-at-mount-nagpatong-maragondon.jpg"
+        },
+        {
+            "name": "Biak-na-Bato",
+            "town": "San Miguel",
+            "province": "Bulacan",
+            "lat": 15.1189,
+            "lng": 121.085,
+            "coord_note": "Wikipedia infobox for Biak-na-Bato National Park (park, not a single spot).",
+            "date": "May to December 1897",
+            "year": 1897,
+            "title": "Biak-na-Bato: republic and truce",
+            "story": "Aguinaldo made his headquarters in the caves of Biak-na-Bato, a gorge in the Bulacan mountains. The NHCP marker records that the revolutionaries set up the Republic of Biak-na-Bato here on 31 May 1897 and adopted its constitution here in November 1897. On 14 December 1897 the Pact of Biak-na-Bato, worked out with the help of Pedro Paterno, set a truce with Governor-General Fernando Primo de Rivera: Aguinaldo and about twenty-five other leaders went into voluntary exile in Hong Kong. The general amnesty in the agreement was never declared and skirmishes went on, and the revolution resumed in 1898.",
+            "leg": "The revolutionary leadership moved north out of Cavite to the mountains of Bulacan.",
+            "today": "Biak-na-Bato National Park, declared in 1937 and managed by the Department of Environment and Natural Resources, takes in the gorge of the Balaong River, more than a hundred caves including Aguinaldo Cave, and trails. The NHCP lists it as a National Historical Site, with a 1973 marker.",
+            "people": [
+                "Emilio Aguinaldo",
+                "Pedro Paterno",
+                "Fernando Primo de Rivera"
+            ],
+            "source": [
+                26,
+                27,
+                28,
+                31
+            ]
+        }
+    ],
+    "sections": [
+        {
+            "heading": "Discovery and the Cry: what the sources say",
+            "body": "The usual account of the discovery runs like this: a member, Teodoro Patiño, told his sister Honoria about the society; she told the Mother Superior of an orphanage run by the Sisters of Charity, who arranged a meeting with Fr. Mariano Gil, the parish priest of Tondo. Patiño said the Katipunan's printing materials were kept at the Diario de Manila press, and Gil and the Spanish authorities searched it and found evidence. Dozens were arrested and taken to Fort Santiago. Other versions exist: Santiago Álvarez wrote that Patiño exposed the society to the press's manager after a pay dispute, and José Turiano Santiago said Bonifacio himself ordered Patiño to reveal it.\n\nThe Cry that followed is one of the most argued events in Philippine history. From 1908 until 1963 it was remembered as the Cry of Balintawak on 26 August. In 1963 the government moved the commemoration to Pugad Lawin and 23 August, following Pío Valenzuela's account and Teodoro Agoncillo's 1956 book, and the NHCP marker at Bahay Toro gives that date and place. Other participants told it differently: Guillermo Masangkay described the key meeting at Apolonio Samson's house in Balintawak on 26 August, Santiago Álvarez placed it at Bahay Toro on 24 August, and the historians Milagros Guerrero, Emmanuel Encarnación and Ramón Villegas argued for Tandang Sora's barn in Gulod, Banlat, on 24 August. The historian Xiao Chua has said most primary sources place the tearing of cédulas at Kangkong, at Apolonio Samson's house.\n\nThe old Balintawak monument to the heroes of 1896 now stands at the University of the Philippines in Diliman, where a marker dates its new place to 29 November 1968. The 2026 gallery at the Pugad Lawin Shrine lays out the accounts side by side rather than choosing one."
+        },
+        {
+            "heading": "Magdalo, Magdiwang and the split at Tejeros",
+            "body": "In Cavite the revolution was run by two Katipunan councils that were also rivals: the Magdalo of Kawit, presided over by Baldomero Aguinaldo, and the Magdiwang of Noveleta, under Mariano Álvarez. The Tejeros Convention of March 1897 was meant to discuss the defense of Cavite. It became an election instead, won by Emilio Aguinaldo while he was away fighting at Pasong Santol.\n\nBonifacio's side rejected the result. Santiago Álvarez and Gregoria de Jesús later alleged that ballots had been filled out in advance, and Guillermo Masangkay said more ballots were prepared than there were voters. Bonifacio's supporters signed the Acta de Tejeros against the election and, on 19 April 1897, the Naic Military Agreement, which repudiated the Tejeros government. Bonifacio was arrested at Limbon on 28 April, tried at Maragondon in May, and shot with his brother Procopio on 10 May 1897. The markers along the route record these events in plain terms and do not argue the case either way."
+        },
+        {
+            "heading": "How the trail is remembered today",
+            "body": "The NHCP runs the Museo ng Katipunan at Pinaglabanan and the trial house museum in Maragondon, and lists Pugad Lawin, Imus and Tejeros as National Historical Landmarks and Biak-na-Bato as a National Historical Site. Quezon City looks after the Pugad Lawin Shrine, renovated for the 130th anniversary of the Cry in 2026, and the execution site in Maragondon was rehabilitated as a shrine and park in 2023.\n\nIn Quiapo, Manila, the Bahay Nakpil-Bautista, a house built in 1914, is a museum on Quiapo, the Nakpil-Bautista family and the Katipunan, with Katipunan items on display. It keeps the memory of Gregoria de Jesús, Bonifacio's widow, and her second husband, the Katipunero composer Julio Nakpil. The house was built after the events on this trail, so it is not a stop on the route, but it fits easily into a day on the Manila stops."
+        }
+    ],
+    "visit_tips": [
+        "The Manila stops (Tondo and San Nicolas) are markers on busy streets a short ride apart; add the Bahay Nakpil-Bautista in Quiapo for a museum on the Katipunan.",
+        "Pugad Lawin (Quezon City) and Pinaglabanan (San Juan) make a half-day pair on the north and east sides of Manila.",
+        "The Cavite stops group well by car: Kawit, Binakayan and Imus near the coast, Tejeros (Rosario and General Trias) in the middle, then Indang and Maragondon in the uplands. Allow a full day.",
+        "Biak-na-Bato is a national park in the hills of San Miguel, Bulacan. Flash floods in the Madlum River have killed people in the past, so check the weather and avoid the river trails after heavy rain."
+    ],
+    "faq": [
+        {
+            "q": "When and where was the Katipunan founded?",
+            "a": "On 7 July 1892, in a house at No. 72 Azcarraga (now Claro M. Recto Avenue) in Tondo, Manila, by Andrés Bonifacio and five companions. NHCP markers stand at the site and on nearby Elcano Street."
+        },
+        {
+            "q": "Where did the Cry of Pugad Lawin happen?",
+            "a": "The official place and date are Pugad Lawin, in Bahay Toro, Quezon City, on 23 August 1896, as the NHCP marker there states. Other accounts place it at Balintawak, Kangkong, Bahay Toro or Tandang Sora's barn in Banlat, on dates from 23 to 26 August 1896."
+        },
+        {
+            "q": "What was the first battle of the Katipunan?",
+            "a": "The Battle of Pinaglabanan at San Juan del Monte on 30 August 1896, where the Katipuneros attacked the Spanish powder depot. The NHCP marker records 153 Katipuneros killed."
+        },
+        {
+            "q": "What happened at the Tejeros Convention?",
+            "a": "On 22 March 1897 the Cavite revolutionaries set up a central revolutionary government and elected Emilio Aguinaldo president. Bonifacio, elected director of the interior, was challenged by Daniel Tirona, declared the proceedings void and left."
+        },
+        {
+            "q": "Where was Andrés Bonifacio executed?",
+            "a": "In the hills of Maragondon, Cavite, on 10 May 1897. NHCP markers name Nagpatong near Mount Buntis, or Mount Buntis, and the historian Ambeth Ocampo points to the area of Mount Tala. The Bonifacio Shrine stands at the foot of Mount Nagpatong and Mount Buntis."
+        },
+        {
+            "q": "What was the Pact of Biak-na-Bato?",
+            "a": "A truce signed on 14 December 1897 between Emilio Aguinaldo and Governor-General Fernando Primo de Rivera. Aguinaldo and about twenty-five leaders went into exile in Hong Kong, but the promised amnesty was never declared and the revolution resumed in 1898."
+        }
+    ],
+    "sources": [
+        {
+            "title": "Kataastaasan Kagalanggalang na Katipunan ng mga Anak ng Bayan (K.K.K.N.M.A.N.B.)",
+            "publisher": "NHCP Philippine Registry of Cultural Property (historic sites)",
+            "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/kataastaasan-kagalanggalang-na-katipunan-ng-mga-anak-ng-bayan-k-k-k-n-m-a-n-b/"
+        },
+        {
+            "title": "Pook Kung Saan Itinatag ang Katipunan",
+            "publisher": "NHCP historic sites registry",
+            "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/pook-kung-saan-itinatag-ang-katipunan/"
+        },
+        {
+            "title": "Proclamation No. 884, s. 1992: Declaring 1992 as the Centennial Year of the Founding of the Katipunan",
+            "publisher": "Lawphil Project (text of the proclamation)",
+            "url": "https://lawphil.net/executive/proc/proc1992/proc_884_1992.html"
+        },
+        {
+            "title": "Where \"Ang Kalayaan\" Was Printed",
+            "publisher": "NHCP historic sites registry",
+            "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/where-ang-kalayaan-was-printed/"
+        },
+        {
+            "title": "Newspapers of the revolution (Gemma Cruz Araneta, 26 August 2021)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2021/08/26/newspapers-of-the-revolution"
+        },
+        {
+            "title": "Ang Sigaw ng Pugadlawin (1896)",
+            "publisher": "NHCP historic sites registry",
+            "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/ang-sigaw-ng-pugadlawin-1896/"
+        },
+        {
+            "title": "Proclamation No. 149, s. 1963",
+            "publisher": "Official Gazette of the Republic of the Philippines (mirror)",
+            "url": "https://mirror.officialgazette.gov.ph/1963/08/22/proclamation-no-149-s-1963/"
+        },
+        {
+            "title": "Cry of Pugad Lawin",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Cry_of_Pugad_Lawin"
+        },
+        {
+            "title": "Pugad Lawin Shrine renovated for 130th anniversary (Trixee Rosel, 24 August 2026)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2026/08/24/pugad-lawin-shrine-renovated-for-130th-anniversary"
+        },
+        {
+            "title": "Ang Sigaw ng Pugad Lawin",
+            "publisher": "Quezon City Government",
+            "url": "https://quezoncity.gov.ph/place/ang-sigaw-ng-pugad-lawin/"
+        },
+        {
+            "title": "Battle of Pinaglabanan",
+            "publisher": "NHCP historic sites registry",
+            "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/battle-of-pinaglabanan/"
+        },
+        {
+            "title": "Pang-alaalang Dambana ng Pinaglabanan",
+            "publisher": "NHCP historic sites registry",
+            "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/pang-alaalang-dambana-ng-pinaglabanan/"
+        },
+        {
+            "title": "Pinaglabanan Shrine",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Pinaglabanan_Shrine"
+        },
+        {
+            "title": "Katipunan",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Katipunan"
+        },
+        {
+            "title": "List of historical markers of the Philippines in Calabarzon",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Calabarzon"
+        },
+        {
+            "title": "Labanan sa Imus",
+            "publisher": "NHCP historic sites registry",
+            "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/labanan-sa-imus/"
+        },
+        {
+            "title": "Labanan sa Binakayan",
+            "publisher": "NHCP historic sites registry",
+            "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/labanan-sa-binakayan/"
+        },
+        {
+            "title": "The Tejeros Convention",
+            "publisher": "NHCP historic sites registry",
+            "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/the-tejeros-convention/"
+        },
+        {
+            "title": "Tejeros Convention",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Tejeros_Convention"
+        },
+        {
+            "title": "Ang Pagdakip kay Bonifacio (1897)",
+            "publisher": "NHCP historic sites registry",
+            "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/ang-pagdakip-kay-bonifacio-1897/"
+        },
+        {
+            "title": "Bahay na Pinaglitisan kay Andres Bonifacio",
+            "publisher": "NHCP historic sites registry",
+            "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/bahay-na-pinaglitisan-kay-andres-bonifacio/"
+        },
+        {
+            "title": "Where Bonifacio was Court-Martialled",
+            "publisher": "NHCP historic sites registry",
+            "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/where-bonifacio-was-court-martialled/"
+        },
+        {
+            "title": "Bundok Nagpatong, Maragondon Cavite",
+            "publisher": "NHCP historic sites registry",
+            "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/bundok-nagpatong-maragondon-cavite/"
+        },
+        {
+            "title": "A Bonifacio pilgrimage (Ambeth R. Ocampo, Looking Back, 10 May 2023)",
+            "publisher": "Philippine Daily Inquirer",
+            "url": "https://opinion.inquirer.net/163032/a-bonifacio-pilgrimage"
+        },
+        {
+            "title": "Bonifacio Shrine and Eco-Tourism Park",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bonifacio_Shrine_and_Eco-Tourism_Park"
+        },
+        {
+            "title": "Biak-Na-Bato",
+            "publisher": "NHCP historic sites registry",
+            "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/biak-na-bato/"
+        },
+        {
+            "title": "Pact of Biak-na-Bato",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Pact_of_Biak-na-Bato"
+        },
+        {
+            "title": "Biak-na-Bato National Park",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Biak-na-Bato_National_Park"
+        },
+        {
+            "title": "Bahay Nakpil-Bautista",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bahay_Nakpil-Bautista"
+        },
+        {
+            "title": "Gregoria De Jesus (1875-1943)",
+            "publisher": "NHCP historic sites registry",
+            "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/gregoria-de-jesus-1875-1943/"
+        },
+        {
+            "title": "Marcela Agoncillo Historical Landmark",
+            "publisher": "NHCP historic sites registry",
+            "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/marcela-agoncillo-historical-landmark/"
+        },
+        {
+            "title": "List of historical markers of the Philippines in Metro Manila",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Metro_Manila"
+        },
+        {
+            "title": "Ang Bagong Kinalalagyan ng Bantayog ng Sigaw ng Pugad Lawin sa Diliman, Lungsod ng Quezon",
+            "publisher": "NHCP historic sites registry",
+            "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/ang-bagong-kinalalagyan-ng-bantayog-ng-sigaw-ng-pugad-lawin-sa-diliman-lungsod-ng-quezon/"
+        }
+    ],
+    "photo_queries": [
+        "Pinaglabanan Memorial Shrine, San Juan",
+        "Pugad Lawin Shrine, Bahay Toro, Quezon City",
+        "Bonifacio Trial House, Maragondon, Cavite",
+        "Bonifacio Shrine, Maragondon, Cavite",
+        "Biak-na-Bato National Park, Aguinaldo Cave, San Miguel, Bulacan",
+        "Tejeros Convention site marker, Rosario, Cavite",
+        "Katipunan founding marker, Claro M. Recto Avenue, Tondo",
+        "Labanan sa Imus marker, Cuartel of Imus",
+        "Kawit Municipal Hall, Cavite",
+        "Bahay Nakpil-Bautista, Quiapo"
+    ],
+    "notes": "Founding site: the NHCP markers say Tondo; Wikipedia's Katipunan article places Azcarraga Street in San Nicolas. The registry's transcription of the 1998 Elcano Street marker reads 'ika-7 ng Hunyo 1892' (June), while the 2008 marker and Proclamation No. 884, s. 1992 give 7 July 1892; the page uses 7 July. Wikipedia notes the society may have existed on paper as early as January 1892. Kalayaan: the press locations (Zurbaran Street, then Lavezares Street) come from the Manila Bulletin column; the NHCP marker gives no street. Discovery: the date commonly given, 19 August 1896, was not confirmed in a source opened, so the page says August 1896. The Cry: Wikipedia's table of claims (Díaz, Kalaw, Álvarez, Valenzuela, Zaide, Agoncillo, Guerrero et al.) and the Manila Bulletin 2026 article (Xiao Chua) were used; the Official Gazette (Proclamation No. 149, s. 1963, a special holiday in Quezon City on 23 August 1963 for the 67th anniversary of the Cry of Pugad Lawin) was seen only in search results, as officialgazette.gov.ph refused the fetch. The 'more than 200 prisoners' at Pinaglabanan is from Wikipedia, not the marker. The Kawit marker summary names 'Tirona'; identified here as Candido Tirona. Binakayan: the NHCP registry transcription of the marker reads 'Nobyembre 9 to 11, 1898'; the marker was put up on the centenary (11 November 1996), so 1896 is used. Tejeros: the 1941 marker and the NHCP registry say General Trias (formerly San Francisco de Malabon); Wikipedia and the later markers say Rosario. The page gives both. Execution: NHCP markers differ (Nagpatong near Mount Buntis in 1953; Mount Buntis in 1948 and 2000); Ocampo cites Makapagal's statement that he read the order on Mount Tala, and a 1925 Legionarios del Trabajo marker that gives 26 April 1897 as the burial date, which conflicts with the 10 May record. Biak-na-Bato: the NHCP marker gives 31 May 1897 for the founding of the republic, a date not checked against other sources; Wikipedia gives 14 December 1897 for the pact and says it was signed in San Miguel, in the house of Pablo Tecson, which was not confirmed in an NHCP source. Bahay Nakpil-Bautista was built in 1914, after these events, so it appears in a section and the visit tips instead of as a route stop. NHCP main site pages (nhcp.gov.ph) and the Presidential Museum page on Tejeros could not be opened; the NHCP registry (philhistoricsites.nhcp.gov.ph) was used instead. Coordinates are given only where a page opened gave them.",
+    "hero_photo": "/storage/rg-media/places/tejeros-convention-site-rosario-nearby-imus.jpg"
+}

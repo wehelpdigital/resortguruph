@@ -1,0 +1,355 @@
+{
+    "slug": "manila-galleon-trade-trail",
+    "kind": "places",
+    "h1": "The Manila Galleon Trade in the Philippines, 1565 to 1815",
+    "meta_title": "Manila Galleon Trade Sites in the Philippines, 1565 to 1815",
+    "meta_description": "Trace the Manila galleon trade through the Philippine places tied to it, from Cebu in 1565 to the Cavite and Bicol shipyards and the San Bernardino Strait.",
+    "card_title": "The Manila galleon trade, 1565 to 1815",
+    "card_blurb": "Seven places in the islands behind 250 years of Pacific trade, from Cebu, where the return route began, to the strait the galleons sailed through.",
+    "era": "Spanish colonial trade",
+    "period": "1565 to 1815",
+    "theme": "trade",
+    "checked": "December 2026",
+    "intro": "For about 250 years, from 1565 to 1815, Spanish galleons sailed between Manila and Acapulco in New Spain, now Mexico. They carried Chinese silk, porcelain and other Asian goods east across the Pacific and came back with silver, making Manila a meeting point of Asia, the Americas and Europe.\n\nThe trade needed more than two ports. Most of the ships were built in Philippine yards from Philippine hardwoods, their crews were largely Filipino, many of them pressed into service, and every voyage had to thread the islands to reach the open ocean through the San Bernardino Strait, whose approach the Spanish called the Embocadero.\n\nThis page sets out the places in the Philippines tied to the trade, roughly in the order a galleon met them: Cebu, where the return route was found; Manila and Cavite, the trading port and the shipyard; the Bicol shipyards; and the waters of Ticao and the strait at the edge of the Pacific. Places that could not be traced to a reliable source, such as the individual forests that gave the timber, are left out.",
+    "highlights": [
+        {
+            "big": "1565",
+            "label": "First return voyage, Cebu to Acapulco"
+        },
+        {
+            "big": "130 days",
+            "label": "Urdaneta's crossing to Acapulco"
+        },
+        {
+            "big": "2",
+            "label": "Galleons a year allowed from each port after 1593"
+        },
+        {
+            "big": "1815",
+            "label": "The last galleon voyage"
+        }
+    ],
+    "stops": [
+        {
+            "name": "Fort San Pedro and the first Spanish settlement",
+            "town": "Cebu City",
+            "province": "Cebu",
+            "lat": 10.29273,
+            "lng": 123.90589,
+            "coord_note": "No coordinates taken; the map uses Cebu City. The fort stands by Plaza Independencia near the port. Position from an OpenStreetMap search: Fort San Pedro, A. Pigafetta Street, San Roque, Carreta, Cebu City, Central Visayas, 6000, Philippines.",
+            "date": "27 April to 1 June 1565",
+            "year": 1565,
+            "title": "Where the return route began",
+            "story": "Miguel López de Legazpi's fleet from New Spain anchored off Cebu on 27 April 1565, and on 8 May he broke ground for the fort and town of San Miguel, the first lasting Spanish settlement in the islands. On 1 June the San Pedro, the fleet's fastest ship, sailed from Cebu with the Augustinian navigator Andrés de Urdaneta aboard. It ran north to about 39 to 40 degrees, where it found the winds to carry it east, and reached Acapulco on 8 October after nearly 20,000 km in 130 days; 16 of the 44 men aboard had died by the time the American coast was sighted. Urdaneta's route, the tornaviaje, stayed on Spanish charts for the Manila to Acapulco run into the eighteenth century.",
+            "leg": "",
+            "today": "Fort San Pedro began in 1565 as a bastion of logs and earth and was finished in stone much later; 1738 is the date marked at its gate. It is now a museum and park by Plaza Independencia, and Cebu marks its founding anniversary each 8 May.",
+            "people": [
+                "Miguel López de Legazpi",
+                "Andrés de Urdaneta"
+            ],
+            "source": [
+                1,
+                2,
+                3,
+                4
+            ],
+            "approx": true,
+            "photo": "/storage/rg-media/places/fort-san-pedro-cebu-city.jpg"
+        },
+        {
+            "name": "Intramuros and the port of Manila",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.59096,
+            "lng": 120.97465,
+            "coord_note": "No coordinates taken; the map uses Manila. Position from an OpenStreetMap search: Intramuros, Fifth District, Manila, Capital District, Metro Manila, 1002, Philippines.",
+            "date": "From 1571",
+            "year": 1571,
+            "title": "The galleons' home port",
+            "story": "Legazpi moved his base to Manila in May 1571 and set up a council for the new Spanish city in June. By the next year Chinese traders were settling there, and Manila became the hub of a trade that turned New Spanish silver into Chinese silk, porcelain and other goods, brought largely by merchants from the ports of Fujian. Shippers bought their cargo from the merchants of the Parián, the Chinese market district, and the bales bound for Acapulco were packed and inspected at the royal warehouses on the Intramuros walls, between the Santa Clara monastery and the Pasig River, then taken by boat to the galleons anchored at Cavite.",
+            "leg": "",
+            "today": "UNESCO added the colonial urban plan and fortifications of the Walled City of Manila to the Philippines' Tentative List in 2024, describing Intramuros as the hub of a trade that linked Asia, the Americas and Europe. The royal warehouses and the Parián are gone; most accounts place the first Parián outside the walls, where the Arroceros Forest Park is now.",
+            "people": [
+                "Miguel López de Legazpi"
+            ],
+            "source": [
+                1,
+                5,
+                6,
+                7
+            ],
+            "approx": true,
+            "photo": "/storage/rg-media/places/intramuros-manila.jpg"
+        },
+        {
+            "name": "Cavite: the galleon port, shipyard and Fort San Felipe",
+            "town": "Cavite City",
+            "province": "Cavite",
+            "lat": 14.481806,
+            "lng": 120.91667,
+            "coord_note": "Wikipedia infobox for Fort San Felipe (Cavite).",
+            "date": "Fort built 1609 to 1616; port in use through the trade",
+            "year": 1609,
+            "title": "Where the galleons were built and loaded",
+            "story": "Most Manila galleons were built in the Philippines, only eight in Mexico, and most of those in the islands were built and loaded at Cavite, using native hardwoods; between 1729 and 1739 the Cavite shipyard's main work was building and fitting out galleons for the Acapulco run. The galleons set sail from Cavite at the end of June or in the first week of July, and a royal decree of 1620 made the end of June the last day to leave. Fort San Felipe was built in the port between 1609 and 1616 under Governor General Juan de Silva, and the fortifications of Manila Bay, Corregidor among them, guarded the galleons coming in and going out.",
+            "leg": "",
+            "today": "Less than half of Fort San Felipe survives, inside Naval Base Cavite. The Philippine Navy controls it and it is not open to the public, though old cannons line its lawns. It is listed in the NHCP's national registry of historic sites and structures.",
+            "people": [
+                "Juan de Silva"
+            ],
+            "source": [
+                6,
+                7,
+                8,
+                9,
+                10
+            ],
+            "photo": "/storage/rg-media/places/fort-san-felipe-cavite-city.jpg"
+        },
+        {
+            "name": "Bagatao Island shipyard",
+            "town": "Magallanes",
+            "province": "Sorsogon",
+            "lat": 12.82854,
+            "lng": 123.83441,
+            "coord_note": "No coordinates taken; the map uses Magallanes, where the Sorsogon provincial government places the shipyard (Calaguimi). A Wikipedia list of markers files the island under Sorsogon City. Pin at the centre of Magallanes, not the exact site.",
+            "date": "From 1610",
+            "year": 1610,
+            "title": "A royal shipyard in Bicol",
+            "story": "The Real Astillero de Bagatao, the royal shipyard of Bagatao, was set up at Calaguimi in Magallanes under Governor General Juan de Silva; the NHCP marker on the island gives the year as 1610. Warships and other vessels were built there. The provincial government names the galleons San Felipe and Santiago, which fought the Dutch at Playa Honda off Zambales, as Bagatao ships.",
+            "leg": "",
+            "today": "A national historical marker, 'Ang Astilyero sa Isla ng Bagatao' (The Shipyard of Bagatao Island), was placed on the island in 2007. Bagatao is an island, so a visit needs a boat.",
+            "people": [
+                "Juan de Silva"
+            ],
+            "source": [
+                11,
+                12
+            ],
+            "approx": true
+        },
+        {
+            "name": "Pantao",
+            "town": "Libon",
+            "province": "Albay",
+            "lat": 13.18852,
+            "lng": 123.32194,
+            "coord_note": "No coordinates taken; the map uses Libon. Position from an OpenStreetMap search: Pantao National High School, Pantao - Pio Duran Coastal Road, Libon, Albay, Bicol Region, Philippines.",
+            "date": "Galleon era (no year in the sources found)",
+            "year": null,
+            "title": "A shipyard of the galleon era",
+            "story": "Pantao is a coastal barangay of Libon in Albay. In a Philippine News Agency report on plans for an economic zone there, the director general of the Philippine Economic Zone Authority described Pantao as an astillero, a shipyard, during the galleon trade. The sources checked for this page give no dates or ship names for the yard.",
+            "leg": "",
+            "today": "Pantao has a port today. The sources checked mention no marker for the old shipyard.",
+            "people": [],
+            "source": [
+                13
+            ]
+        },
+        {
+            "name": "San Jacinto, Ticao Island",
+            "town": "San Jacinto",
+            "province": "Masbate",
+            "lat": 12.5677,
+            "lng": 123.7337,
+            "coord_note": "No coordinates taken; the map uses San Jacinto. Pin at the centre of San Jacinto, not the exact site.",
+            "date": "Galleon era, 1565 to 1815",
+            "year": null,
+            "title": "An anchorage before the strait",
+            "story": "Ticao lies on the inner approach to the San Bernardino Strait. The provincial government of Masbate describes San Jacinto, a port town on the island, as an anchorage point for the Manila to Acapulco galleons, and local guides still tell visitors that the galleons used to stop there. Local accounts add that ships waited there for the weather and took on water and supplies before facing the strait.",
+            "leg": "",
+            "today": "San Jacinto is a small port town on Ticao, reached by boat. The sources checked describe no marker for the galleon anchorage.",
+            "people": [],
+            "source": [
+                14,
+                15
+            ],
+            "approx": true
+        },
+        {
+            "name": "San Bernardino Strait (the Embocadero)",
+            "town": "Matnog",
+            "province": "Sorsogon",
+            "lat": 12.5875,
+            "lng": 124.19639,
+            "coord_note": "Wikipedia infobox for San Bernardino Strait (mid-strait). Matnog is given as the nearest town on the Luzon shore.",
+            "date": "1565 to 1815",
+            "year": null,
+            "title": "The doorway to the Pacific",
+            "story": "The San Bernardino Strait, between the Bicol peninsula of Luzon and Samar, joins the inland seas to the Philippine Sea, and the Spanish called its approach the Embocadero. Galleons from Acapulco passed through it off Cape Espiritu Santo in Samar on their way to Manila, and the outbound galleons left the islands by it. The passage through the islands to the Embocadero stayed dangerous throughout the trade: a Spanish ship ran aground in the strait's currents in January 1544, and, as the historian William Henry Scott noted, dozens more would do the same over the next three centuries.",
+            "leg": "",
+            "today": "Two lighthouses on the strait date from after the galleon era: the Capul Island lighthouse on the Samar side, built from 1893 to 1896 to guide ships through the strait, and the San Bernardino lighthouse, first lit in 1896, which received an NHCP marker in 2023.",
+            "people": [
+                "William Henry Scott"
+            ],
+            "source": [
+                2,
+                7,
+                10,
+                12,
+                16
+            ]
+        }
+    ],
+    "sections": [
+        {
+            "heading": "How the galleon trade worked",
+            "body": "Galleons were meant to leave Manila between mid June and mid July, though actual sailings ranged from early May to late September. The eastbound crossing to Acapulco usually took five to six months; the westbound run from New Spain about three. Until 1593 two or more ships could sail each year from each port; a decree that year limited the trade to two ships a year from either port, with one more kept in reserve at each end.\n\nThe cargo was mostly Asian: Chinese silk and porcelain, spices, lacquerware, ivory and other goods, paid for with silver mined in New Spain and at Potosí. Space on the ships was rationed in bales, and the largest shares went to the governor general, the archbishop and the religious orders, with smaller ones to city officials, widows and orphans. Shippers borrowed against the silver that would come back on the next galleon from Acapulco."
+        },
+        {
+            "heading": "The islands behind the ships",
+            "body": "The galleons drew on the labour and resources of the islands. Most were built in Philippine yards from native hardwoods, and their crews were largely Filipino, many of them pressed into service. Bicol gave more than shipyards: a decree of 12 April 1626 sought abaca for the ropes and rigging of the Manila galleons, gathered through the royal purchase system called the bandala.\n\nNo forest appears on this page as a stop. The sources found speak of Philippine hardwoods and teak in general without naming the forests that were cut, and later popular accounts that name trees and provinces could not be traced to a reliable source."
+        },
+        {
+            "heading": "The end of the trade, 1815",
+            "body": "The galleon trade ended in the years of the Mexican War of Independence. In 1813 the Cortes of Cádiz decreed the end of the route, and Ferdinand VII confirmed it in 1814. The last voyage was made in 1815 by the San Fernando, also known as the Magallanes, which arrived empty because its cargo had been requisitioned in Mexico, according to Spain's naval museum foundation. Mexico became independent in 1821."
+        },
+        {
+            "heading": "The UNESCO nomination",
+            "body": "The galleon route has not been inscribed as a World Heritage Site. In 2015 the Philippines and Mexico agreed to work toward a joint, transnational nomination of the Manila-Acapulco galleon trade route; experts met at the University of Santo Tomas in April 2015 to prepare it, and a meeting on the Spanish colonial shipyards of Sorsogon was held the same year. Spain has suggested nominating the galleon archives to UNESCO's Memory of the World Register.\n\nTwo related Philippine sites are on the Tentative List: the Walled City of Manila, added in 2024, and Corregidor Island with the historic fortifications of Manila Bay, which guarded the galleons going in and out of the bay."
+        }
+    ],
+    "visit_tips": [
+        "Manila and Cavite fit in one day: Intramuros first, then Cavite City, where Fort San Felipe can be seen only from outside because it lies inside Naval Base Cavite.",
+        "In Cebu, Fort San Pedro by Plaza Independencia is a common starting point for the downtown heritage walk.",
+        "Bagatao Island and Ticao both need a boat crossing, and sea conditions decide the trips, as they did for the galleons.",
+        "Sorsogon makes a base for the southern stops: Magallanes for Bagatao, and Matnog on the shore of the San Bernardino Strait.",
+        "No marker for the Pantao shipyard is known from the sources checked; ask in Libon before making the trip for the history alone."
+    ],
+    "faq": [
+        {
+            "q": "What was the Manila galleon trade?",
+            "a": "A Spanish trade route that ran from 1565 to 1815 between Manila and Acapulco in New Spain, now Mexico. Galleons carried Chinese silk, porcelain and other Asian goods east and brought silver back."
+        },
+        {
+            "q": "When did the galleon trade start and end?",
+            "a": "It began in 1565, when the San Pedro found the return route from Cebu to Acapulco, and ended in 1815 with the last voyage, after the Cortes of Cádiz decreed the route's end in 1813."
+        },
+        {
+            "q": "Where were the Manila galleons built?",
+            "a": "Most were built in the Philippines, chiefly at Cavite, from native hardwoods; only eight were built in Mexico. Bicol had yards as well, among them the royal shipyard on Bagatao Island in Sorsogon."
+        },
+        {
+            "q": "What was the Embocadero?",
+            "a": "The Spanish name for the approach to the San Bernardino Strait, between the Bicol peninsula and Samar, through which the galleons passed between the inland seas and the Pacific."
+        },
+        {
+            "q": "How long did a galleon voyage take?",
+            "a": "The eastbound crossing from Manila to Acapulco usually took five to six months, and the westbound run about three. Urdaneta's first return voyage from Cebu in 1565 took 130 days."
+        },
+        {
+            "q": "Is the Manila galleon route a UNESCO World Heritage Site?",
+            "a": "Not yet. The Philippines and Mexico began work on a joint nomination in 2015, and two related sites, the Walled City of Manila and the fortifications of Manila Bay, are on the Philippines' Tentative List."
+        }
+    ],
+    "sources": [
+        {
+            "title": "Finding and founding a base: Legazpi and Urdaneta (chapter 4, Magellan's Successors: Loaysa to Urdaneta)",
+            "publisher": "ANU Press",
+            "url": "https://press-files.anu.edu.au/downloads/press/p66561/html/ch04s06.html"
+        },
+        {
+            "title": "The return achieved: Arellano and Urdaneta (chapter 4, Magellan's Successors: Loaysa to Urdaneta)",
+            "publisher": "ANU Press",
+            "url": "https://press-files.anu.edu.au/downloads/press/p66561/html/ch04s07.html"
+        },
+        {
+            "title": "Ft. San Pedro marks its 448th founding anniversary today",
+            "publisher": "The Freeman / The Philippine Star (8 May 2013)",
+            "url": "https://www.philstar.com/the-freeman/cebu-news/2013/05/08/939709/ft-san-pedro-marks-its-448th-founding-anniversary-today"
+        },
+        {
+            "title": "Immerse in Cebu City's history for half a day",
+            "publisher": "Inquirer.net",
+            "url": "https://business.inquirer.net/411860/immerse-in-cebu-citys-history-for-half-a-day"
+        },
+        {
+            "title": "Colonial Urban Plan and Fortifications of the Walled City of Manila (Tentative List)",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/en/tentativelists/6715/"
+        },
+        {
+            "title": "Galleon Trade and Intramuros confidential (Jaime C. Laya)",
+            "publisher": "Manila Bulletin (7 February 2022)",
+            "url": "https://mb.com.ph/2022/2/7/galleon-trade-and-intramuros-confidential"
+        },
+        {
+            "title": "Manila galleon",
+            "publisher": "Wikipedia (cites W. L. Schurz, The Manila Galleon, 1939; Fundación Museo Naval; S. Fish, 2011; T. Brook, 1998; C. Mann, 2011)",
+            "url": "https://en.wikipedia.org/wiki/Manila_galleon"
+        },
+        {
+            "title": "Fort San Felipe (Cavite)",
+            "publisher": "Wikipedia (cites the NHCP National Registry of Historic Sites and Structures)",
+            "url": "https://en.wikipedia.org/wiki/Fort_San_Felipe_(Cavite)"
+        },
+        {
+            "title": "Corregidor Island and Historic Fortifications of Manila Bay (Tentative List)",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/en/tentativelists/6718/"
+        },
+        {
+            "title": "Navigation and Cargo of the Manila Galleons",
+            "publisher": "Guampedia",
+            "url": "https://www.guampedia.com/navigation-and-cargo-of-the-manila-galleons/"
+        },
+        {
+            "title": "Establishment of Real Astillero de Bagatao",
+            "publisher": "Provincial Government of Sorsogon",
+            "url": "https://sorsogon.gov.ph/cool_timeline/establishment-of-real-astillero-de-bagatao/"
+        },
+        {
+            "title": "List of historical markers of the Philippines in the Bicol Region",
+            "publisher": "Wikipedia (NHCP marker listings)",
+            "url": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_the_Bicol_Region"
+        },
+        {
+            "title": "PEZA to revive Albay's coastal village as global value chain player",
+            "publisher": "Philippine News Agency",
+            "url": "https://alpha.pna.gov.ph/articles/1225999"
+        },
+        {
+            "title": "Origins and Foundation",
+            "publisher": "Provincial Government of Masbate",
+            "url": "https://masbate.gov.ph/origins-and-foundation/"
+        },
+        {
+            "title": "Ticao Island (Fast Times, Joseph T. Bautista)",
+            "publisher": "The Manila Times (20 August 2024)",
+            "url": "https://manilatimes.net/2024/08/20/fast-times/ticao-island/1965090/amp"
+        },
+        {
+            "title": "San Bernardino Strait",
+            "publisher": "Wikipedia (cites W. H. Scott, Cracks in the Parchment Curtain, New Day, 1985)",
+            "url": "https://en.wikipedia.org/wiki/San_Bernardino_Strait"
+        },
+        {
+            "title": "Philippines, Mexico push to nominate Manila-Acapulco Galleon Trade Route to World Heritage List",
+            "publisher": "Department of Foreign Affairs",
+            "url": "https://dfa.gov.ph/dfa-news/dfa-releasesupdate/6045-philippines-mexico-push-to-nominate-manila-acapulco-galleon-trade-route-to-world-heritage-list"
+        },
+        {
+            "title": "Historic Manila-Acapulco Galleon Trade set for nomination to Unesco World Heritage List (Edgar Allan M. Sembrano)",
+            "publisher": "Inquirer Lifestyle (26 April 2015)",
+            "url": "https://lifestyle.inquirer.net/191580/historic-manila-acapulco-galleon-trade-set-for-nomination-to-unesco-world-heritage-list/"
+        },
+        {
+            "title": "Harvested by Decree: The Real Compra Bandala in the Bikol Region (Cheek S. Fadriquela)",
+            "publisher": "Digital PUL, Princeton University Library",
+            "url": "https://dpul.princeton.edu/1762-archive/feature/harvested-by-decree"
+        }
+    ],
+    "photo_queries": [
+        "Fort San Pedro, Cebu City",
+        "Intramuros walls, Manila",
+        "Fort San Felipe, Cavite City",
+        "Bagatao Island shipyard marker, Magallanes, Sorsogon",
+        "San Bernardino Strait from Matnog, Sorsogon",
+        "Capul Island lighthouse, Northern Samar",
+        "San Jacinto port, Ticao Island, Masbate",
+        "Arroceros Forest Park, Manila",
+        "Pantao port, Libon, Albay"
+    ],
+    "notes": "Only seven stops could be sourced well enough; the page leaves out stops the brief suggested but that rest on weak sources. Many official sites refused automated fetches (UNESCO whc pages, Inquirer.net main site, PNA, masbate.gov.ph), so the UNESCO Tentative List entries, the PNA report on Pantao and the Masbate provincial history are cited from search-result text and worded cautiously. The two ANU Press chapters do not show the book's title on the pages opened (it appears to be O. H. K. Spate's The Spanish Lake); they give Urdaneta's arrival at Acapulco as 8 October 1565, while Guampedia gives 5 October and another account 3 October. Alonso de Arellano's San Lucas, which had deserted Legazpi's fleet, reached Navidad on 9 August 1565, two months before the San Pedro, so Urdaneta's is the voyage usually credited with the return route, not strictly the first crossing. The UNESCO snippet for the Manila Bay fortifications dates the galleon trade from 1571, the founding of Manila; most sources give 1565. Fort San Pedro: a stone fort is sometimes credited to the Jesuit Antonio Campioni in 1630; the date at the gate is 1738. Parián: the location of the first Parián at today's Arroceros Forest Park, later moves and its demolition in 1790 come from Wikipedia and search results only. Cavite: the Ribera (or Rivera) shipyard and the galleons Espiritu Santo and San Miguel built there between 1609 and 1616 appear in search results only; the 1729 to 1739 shipyard detail cites S. Fish (AuthorHouse, 2011) via Wikipedia; Fort San Felipe's 1609 to 1616 dates in Wikipedia rest on a blog (Muog) plus the NHCP registry listing. Bagatao: the provincial page gives no founding year; the 1610 date is from the 2007 NHCP marker as listed in Wikipedia. The provincial timeline (seen in search results, not opened) also records the launch of the Nuestra Señora del Buen Socorro at Calaguimi on 28 August 1669; secondary writers credit the Santísima Trinidad to Bagatao and say the yard later moved to Panlatuan Bay; an Inquirer report (not opened) describes an anchor monument by the National Historical Institute. None of these are on the page. Pantao: one source only (PNA quoting the PEZA director general); a Bicol galleon history by Raffi Banzuela lists Pantao with Dancalan, Dalupaon, Mobo and Bagatao as Bicol yards. Ticao: the anchorage claim is from the Masbate provincial site (search result) and a 2024 Manila Times column quoting a local guide; the waiting and resupply detail is local tradition. Local sources name the galleons Santo Cristo de Burgos (1726) and San Andres (1798) as lost near San Jacinto and a shipyard at Mobo, Masbate; not verified, so not on the page. Forests: popular accounts name teak, molave and lanang from Luzon and up to 2,000 trees per ship; no reliable source found, so no forest stop. Not researched within the budget: the Sumuroy revolt at Palapag, Northern Samar (1649), tied to labour drafts for the shipyards; the San Diego wreck of 1600 off Fortune Island, Nasugbu, and its National Museum gallery; the new Museo del Galeón at the Mall of Asia complex in Pasay (a CNN report of October 2026 mentions a full-scale representation of the Espiritu Santo).",
+    "hero_photo": "/storage/rg-media/places/fort-san-pedro-cebu-city.jpg"
+}
