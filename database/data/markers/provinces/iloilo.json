@@ -128,7 +128,15 @@
             }
         ],
         "slug": "adriano-dayot-hernandez",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q56973097.jpg",
+            "file": "Adriano Dayot Hernández Marker.jpg",
+            "author": "Jose Edmundo Dayot",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Adriano_Dayot_Hern%C3%A1ndez_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q46995384": {
         "qid": "Q46995384",
@@ -175,7 +183,15 @@
             }
         ],
         "slug": "nazaria-lagos",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q46995384.jpg",
+            "file": "Nazaria Lagos historical marker.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Nazaria_Lagos_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q63233901": {
         "qid": "Q63233901",
@@ -221,7 +237,15 @@
             }
         ],
         "slug": "colonel-quintin-salas",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q63233901.jpg",
+            "file": "Quintin Salas monument - NHCP.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Quintin_Salas_monument_-_NHCP.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q46880345": {
         "qid": "Q46880345",
@@ -310,7 +334,15 @@
             }
         ],
         "slug": "the-church-of-dumangas",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q61775246.jpg",
+            "file": "Ang Simbahan ng Dumangas Historical Marker, Dumangas, Iloilo.jpg",
+            "author": "Ralff Nestor Nacor",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Ang_Simbahan_ng_Dumangas_Historical_Marker,_Dumangas,_Iloilo.jpg",
+            "kind": "marker"
+        }
     },
     "Q139141572": {
         "qid": "Q139141572",
@@ -356,7 +388,15 @@
             }
         ],
         "slug": "watchtowers-of-guimbal",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q139141572.jpg",
+            "file": "Guimbal watchtower.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Guimbal_watchtower.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q54943331": {
         "qid": "Q54943331",
@@ -402,7 +442,15 @@
             }
         ],
         "slug": "battle-of-balantang",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q54943331.jpg",
+            "file": "Battle of Balantang memorial obelisk.jpg",
+            "author": "Alvin Casitas",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Balantang_memorial_obelisk.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q142098740": {
         "qid": "Q142098740",
@@ -454,7 +502,15 @@
             }
         ],
         "slug": "casa-de-espana-de-iloilo",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q142098740.jpg",
+            "file": "Casa de Español de Iloilo outside.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Casa_de_Espa%C3%B1ol_de_Iloilo_outside.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q134484979": {
         "qid": "Q134484979",
@@ -499,7 +555,15 @@
             }
         ],
         "slug": "celso-ledesma-mansion",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q134484979.jpg",
+            "file": "Celso Ledesma Mansion NHCP Historical Marker.png",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Celso_Ledesma_Mansion_NHCP_Historical_Marker.png",
+            "kind": "marker"
+        }
     },
     "Q55088727": {
         "qid": "Q55088727",
@@ -546,7 +610,15 @@
             }
         ],
         "slug": "central-philippine-university",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55088727.jpg",
+            "file": "Smack the Marker at Central Philippine University.jpg",
+            "author": "Johngaje92",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Smack_the_Marker_at_Central_Philippine_University.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q56599220": {
         "qid": "Q56599220",
@@ -591,7 +663,15 @@
             }
         ],
         "slug": "church-of-molo",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q56599220.jpg",
+            "file": "Simbahan ng Molo NHI historical marker.webp",
+            "author": "Photo: Herbertkikoy; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Simbahan_ng_Molo_NHI_historical_marker.webp",
+            "kind": "marker"
+        }
     },
     "Q56599051": {
         "qid": "Q56599051",
@@ -636,7 +716,15 @@
             }
         ],
         "slug": "colegio-de-san-jose",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q56599051.jpg",
+            "file": "Colegio de San Jose Iloilo historical marker.JPG",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Colegio_de_San_Jose_Iloilo_historical_marker.JPG",
+            "kind": "marker"
+        }
     },
     "Q61718085": {
         "qid": "Q61718085",
@@ -680,7 +768,15 @@
             }
         ],
         "slug": "commercial-building-of-ker-company-ltd",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q61718085.jpg",
+            "file": "Bahay Kalakal ng Ker & Company Ltd. NHCP marker.jpg",
+            "author": "Photo: Andre Ryan Maceda; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Bahay_Kalakal_ng_Ker_%26_Company_Ltd._NHCP_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q61774270": {
         "qid": "Q61774270",
@@ -731,7 +827,15 @@
             }
         ],
         "slug": "commercial-building-of-ynchausti-y-compania",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q61774270.jpg",
+            "file": "2019-NHC-Bahay Kalakal ng Ynchausti y Compañia.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2019-NHC-Bahay_Kalakal_ng_Ynchausti_y_Compa%C3%B1ia.png",
+            "kind": "marker"
+        }
     },
     "Q54943262": {
         "qid": "Q54943262",
@@ -778,7 +882,15 @@
             }
         ],
         "slug": "graciano-lopez-jaena",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q54943262.jpg",
+            "file": "1970-NHI-Graciano Lopez Jaena.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:1970-NHI-Graciano_Lopez_Jaena.png",
+            "kind": "marker"
+        }
     },
     "Q44755886": {
         "qid": "Q44755886",
@@ -825,7 +937,15 @@
             }
         ],
         "slug": "iloilo-city-business-district-as-heritage-zone",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q44755886.jpg",
+            "file": "Distritong Pangkomersyo ng Lungsod ng Iloilo Bilang Pook Pamana.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Distritong_Pangkomersyo_ng_Lungsod_ng_Iloilo_Bilang_Pook_Pamana.jpg",
+            "kind": "marker"
+        }
     },
     "Q56599190": {
         "qid": "Q56599190",
@@ -870,7 +990,15 @@
             }
         ],
         "slug": "iloilo-school-of-arts-and-trades",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q56599190.jpg",
+            "file": "Paaralang Pansining at Panghanapbuhay ng Iloilo NHI historical marker.webp",
+            "author": "Photo: Andre Ryan Maceda; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Paaralang_Pansining_at_Panghanapbuhay_ng_Iloilo_NHI_historical_marker.webp",
+            "kind": "marker"
+        }
     },
     "Q61723580": {
         "qid": "Q61723580",
@@ -914,7 +1042,15 @@
             }
         ],
         "slug": "iloilo-acacia-lodge-no-11-building",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q61723580.jpg",
+            "file": "Gusali ng Iloilo-Acacia Lodge No. 11 NHCP Historical Marker.png",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Gusali_ng_Iloilo-Acacia_Lodge_No._11_NHCP_Historical_Marker.png",
+            "kind": "marker"
+        }
     },
     "Q123600612": {
         "qid": "Q123600612",
@@ -959,7 +1095,15 @@
             }
         ],
         "slug": "jaro-belfry",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q123600612.jpg",
+            "file": "Kampanaryo ng Jaro NHCP historical marker.webp",
+            "author": "Photo: Andre Ryan Maceda; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Kampanaryo_ng_Jaro_NHCP_historical_marker.webp",
+            "kind": "marker"
+        }
     },
     "Q118233366": {
         "qid": "Q118233366",
@@ -1003,7 +1147,15 @@
             }
         ],
         "slug": "ledesma-ancestral-house",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q118233366.jpg",
+            "file": "2023-NHC-Ledesma Ancestral House.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2023-NHC-Ledesma_Ancestral_House.png",
+            "kind": "marker"
+        }
     },
     "Q61758807": {
         "qid": "Q61758807",
@@ -1048,7 +1200,15 @@
             }
         ],
         "slug": "lopez-ancestral-house",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q61758807.jpg",
+            "file": "2003-NHI-Lopez Ancestral House.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2003-NHI-Lopez_Ancestral_House.png",
+            "kind": "marker"
+        }
     },
     "Q124407216": {
         "qid": "Q124407216",
@@ -1095,7 +1255,15 @@
             }
         ],
         "slug": "macario-l-peralta-jr",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q124407216.jpg",
+            "file": "2023-NHC-Macario L. Peralta, Jr.jpg",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2023-NHC-Macario_L._Peralta,_Jr.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q56599128": {
         "qid": "Q56599128",
@@ -1140,7 +1308,15 @@
             }
         ],
         "slug": "magdalena-g-jalandoni",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q56599128.jpg",
+            "file": "1982-NHI-Magdalena G. Jalandoni.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:1982-NHI-Magdalena_G._Jalandoni.png",
+            "kind": "marker"
+        }
     },
     "Q54370455": {
         "qid": "Q54370455",
@@ -1187,7 +1363,15 @@
             }
         ],
         "slug": "nicholas-loney",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q54370455.jpg",
+            "file": "1981-NHI-Nicholas Loney-Surroundings.jpg",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:1981-NHI-Nicholas_Loney-Surroundings.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q25160366": {
         "qid": "Q25160366",
@@ -1234,7 +1418,15 @@
             }
         ],
         "slug": "old-capitol-building-of-iloilo",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q25160366.jpg",
+            "file": "2010-NHI-Old Capitol Building of Iloilo.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2010-NHI-Old_Capitol_Building_of_Iloilo.png",
+            "kind": "marker"
+        }
     },
     "Q56611657": {
         "qid": "Q56611657",
@@ -1281,7 +1473,15 @@
             }
         ],
         "slug": "old-iloilo-city-hall",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q56611657.jpg",
+            "file": "Old Iloilo City Hall main entrance.jpg",
+            "author": "Jonathan Blaza",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Old_Iloilo_City_Hall_main_entrance.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q54370374": {
         "qid": "Q54370374",
@@ -1327,7 +1527,15 @@
             }
         ],
         "slug": "pablo-araneta-y-soriano",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q54370374.jpg",
+            "file": "1988-NHI-Pablo Araneta Y Soriano-Surroundings.jpg",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:1988-NHI-Pablo_Araneta_Y_Soriano-Surroundings.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q53708180": {
         "qid": "Q53708180",
@@ -1374,7 +1582,15 @@
             }
         ],
         "slug": "patrocinio-gamboa",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q53708180.jpg",
+            "file": "Patrocinio Gamboa statue at Jaro Plaza.jpg",
+            "author": "Johngaje92",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Patrocinio_Gamboa_statue_at_Jaro_Plaza.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q53709293": {
         "qid": "Q53709293",
@@ -1419,7 +1635,15 @@
             }
         ],
         "slug": "patrocinio-gamboa-iloilo-city",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q53709293.jpg",
+            "file": "Patrocinio Gamboa NHCP Historical Marker.png",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Patrocinio_Gamboa_NHCP_Historical_Marker.png",
+            "kind": "marker"
+        }
     },
     "Q53826179": {
         "qid": "Q53826179",
@@ -1466,7 +1690,15 @@
             }
         ],
         "slug": "plaza-libertad",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q53826179.jpg",
+            "file": "Plaza Libertad NHI historical marker.jpg",
+            "author": "Photo: Ralff Nestor Nacor; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Plaza_Libertad_NHI_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q54337966": {
         "qid": "Q54337966",
@@ -1512,7 +1744,15 @@
             }
         ],
         "slug": "rosendo-mejica",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q54337966.jpg",
+            "file": "Rosenda Mejica House, Iloilo.jpg",
+            "author": "Robert Hammerslag",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Rosenda_Mejica_House,_Iloilo.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q56033739": {
         "qid": "Q56033739",
@@ -1557,7 +1797,15 @@
             }
         ],
         "slug": "seminary-of-saint-vincent-ferrer",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q56033739.jpg",
+            "file": "Seminaryo ng San Vicente Ferrer NHI marker.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Seminaryo_ng_San_Vicente_Ferrer_NHI_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q53861712": {
         "qid": "Q53861712",
@@ -1604,7 +1852,15 @@
             }
         ],
         "slug": "sofia-reyes-de-veyra",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q53861712.jpg",
+            "file": "1976-NHI-Sofia Reyes de Veyra.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:1976-NHI-Sofia_Reyes_de_Veyra.png",
+            "kind": "marker"
+        }
     },
     "Q44488084": {
         "qid": "Q44488084",
@@ -1649,7 +1905,15 @@
             }
         ],
         "slug": "the-cathedral-of-jaro-iloilo",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q44488084.jpg",
+            "file": "Ang Katedral ng Jaro, Iloilo historical marker.jpg",
+            "author": "Photo: Josh Lim (Sky Harbor); perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 3.0 ph",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/ph/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Ang_Katedral_ng_Jaro,_Iloilo_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q56599076": {
         "qid": "Q56599076",
@@ -1695,7 +1959,15 @@
             }
         ],
         "slug": "the-house-of-hechanova",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q56599076.jpg",
+            "file": "1983-NHI-Ang Bahay ni Hechanova-Surroundings.jpg",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:1983-NHI-Ang_Bahay_ni_Hechanova-Surroundings.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q116788628": {
         "qid": "Q116788628",
@@ -1742,7 +2014,15 @@
             }
         ],
         "slug": "the-liberation-of-the-island-of-panay",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q116788628.jpg",
+            "file": "World War II memorial in Iloilo City, Philippines.jpg",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:World_War_II_memorial_in_Iloilo_City,_Philippines.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q61761023": {
         "qid": "Q61761023",
@@ -1789,7 +2069,15 @@
             }
         ],
         "slug": "the-port-of-iloilo",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q61761023.jpg",
+            "file": "Museum of Philippine Maritime History entrance.jpg",
+            "author": "Ralff Nestor Nacor",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Philippine_Maritime_History_entrance.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q53997691": {
         "qid": "Q53997691",
@@ -1834,7 +2122,15 @@
             }
         ],
         "slug": "villa-de-arevalo",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q53997691.jpg",
+            "file": "Villa Arevalo historical marker.JPG",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Villa_Arevalo_historical_marker.JPG",
+            "kind": "marker"
+        }
     },
     "Q51920412": {
         "qid": "Q51920412",
@@ -1879,7 +2175,15 @@
             }
         ],
         "slug": "west-visayas-state-university",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q51920412.jpg",
+            "file": "WVSU historical marker.JPG",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:WVSU_historical_marker.JPG",
+            "kind": "marker"
+        }
     },
     "Q124062606": {
         "qid": "Q124062606",
@@ -1925,7 +2229,15 @@
             }
         ],
         "slug": "church-of-leon",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q124062606.jpg",
+            "file": "Leon Church 2026.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Leon_Church_2026.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q28871785": {
         "qid": "Q28871785",
@@ -1972,7 +2284,15 @@
             }
         ],
         "slug": "church-of-miag-ao",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28871785.jpg",
+            "file": "Simbahan ng Miag-ao historical marker.jpg",
+            "author": "Photo: Kej Andrés (Ryomaandres); perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Simbahan_ng_Miag-ao_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q52539178": {
         "qid": "Q52539178",
@@ -2019,7 +2339,15 @@
             }
         ],
         "slug": "miagao-church",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q52539178.jpg",
+            "file": "Miagao Church south bell tower.jpg",
+            "author": "Rabosajr",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Miagao_Church_south_bell_tower.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q54395488": {
         "qid": "Q54395488",
@@ -2064,7 +2392,15 @@
             }
         ],
         "slug": "town-of-oton",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q54395488.jpg",
+            "file": "Bayan ng Oton.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Bayan_ng_Oton.jpg",
+            "kind": "marker"
+        }
     },
     "Q56887651": {
         "qid": "Q56887651",
@@ -2109,7 +2445,15 @@
             }
         ],
         "slug": "church-of-san-joaquin",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q56887651.jpg",
+            "file": "Simbahan ng San Joaquin NHCP marker.jpg",
+            "author": "Photo: Ralff Nestor Nacor; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Simbahan_ng_San_Joaquin_NHCP_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q28871691": {
         "qid": "Q28871691",
@@ -2154,7 +2498,15 @@
             }
         ],
         "slug": "historic-church-of-san-joaquin",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28871691.jpg",
+            "file": "Makasaysayang Simbahan ng San Joaquin NHI historical marker.webp",
+            "author": "Photo: Ralff Nestor Nacor; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Makasaysayang_Simbahan_ng_San_Joaquin_NHI_historical_marker.webp",
+            "kind": "marker"
+        }
     },
     "Q55843907": {
         "qid": "Q55843907",
@@ -2201,7 +2553,15 @@
             }
         ],
         "slug": "church-and-convent-of-santa-barbara",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55843907.jpg",
+            "file": "2012-NHC-Simbahan at Kumbento ng Santa Barbara.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2012-NHC-Simbahan_at_Kumbento_ng_Santa_Barbara.png",
+            "kind": "marker"
+        }
     },
     "Q55842725": {
         "qid": "Q55842725",
@@ -2248,7 +2608,15 @@
             }
         ],
         "slug": "general-martin-teofilo-delgado",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55842725.jpg",
+            "file": "Heneral Martin Teofilo Delgado NHC historical marker.jpg",
+            "author": "Photo: Ralff Nestor Nacor; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Heneral_Martin_Teofilo_Delgado_NHC_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q56048366": {
         "qid": "Q56048366",
@@ -2300,7 +2668,15 @@
             }
         ],
         "slug": "revolutionary-government-of-the-visayas",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q56048366.jpg",
+            "file": "Pamahalaang Mapaghimagsik ng Kabisayaan historical marker 02.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Pamahalaang_Mapaghimagsik_ng_Kabisayaan_historical_marker_02.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q61760074": {
         "qid": "Q61760074",
@@ -2353,7 +2729,15 @@
             }
         ],
         "slug": "santa-barbara-golf-course",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q61760074.jpg",
+            "file": "Santa Barbara Golf Course (Eng) NHI HIstorical Marker.png",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Santa_Barbara_Golf_Course_(Eng)_NHI_HIstorical_Marker.png",
+            "kind": "marker"
+        }
     },
     "Q56887967": {
         "qid": "Q56887967",
@@ -2398,7 +2782,15 @@
             }
         ],
         "slug": "sara-iloilo",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q56887967.jpg",
+            "file": "Sara, Iloilo - NHI Historical Marker 1977.jpg",
+            "author": "Lightningscale",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Sara,_Iloilo_-_NHI_Historical_Marker_1977.jpg",
+            "kind": "marker"
+        }
     },
     "Q53824021": {
         "qid": "Q53824021",
@@ -2445,7 +2837,15 @@
             }
         ],
         "slug": "panay-landing",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q53824021.jpg",
+            "file": "1954-PHC-Panay Landing.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:1954-PHC-Panay_Landing.png",
+            "kind": "marker"
+        }
     },
     "Q53862524": {
         "qid": "Q53862524",
@@ -2492,6 +2892,14 @@
             }
         ],
         "slug": "tigbauan",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q53862524.jpg",
+            "file": "1975-NHI-Tigbauan.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:1975-NHI-Tigbauan.png",
+            "kind": "marker"
+        }
     }
 }

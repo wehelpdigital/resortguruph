@@ -84,7 +84,15 @@
             }
         ],
         "slug": "casa-narvas",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q139801053.jpg",
+            "file": "Casa Narvas NHCP historical marker (2025).webp",
+            "author": "Photo: Josh Lim (Sky Harbor); perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Casa_Narvas_NHCP_historical_marker_(2025).webp",
+            "kind": "marker"
+        }
     },
     "Q43282847": {
         "qid": "Q43282847",
@@ -131,7 +139,15 @@
             }
         ],
         "slug": "church-of-boac",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q43282847.jpg",
+            "file": "Simbahan ng Boac.jpg",
+            "author": "JMCapunitan",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Simbahan_ng_Boac.jpg",
+            "kind": "marker"
+        }
     },
     "Q43282748": {
         "qid": "Q43282748",
@@ -170,7 +186,15 @@
         "vicinity": [],
         "commemorates": [],
         "slug": "freedom-park",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q43282748.jpg",
+            "file": "Liwasan ng Kalayaan NHI historical marker.jpg",
+            "author": "Photo: Josh Lim (Sky Harbor); perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Liwasan_ng_Kalayaan_NHI_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q55506318": {
         "qid": "Q55506318",
@@ -252,7 +276,15 @@
         "vicinity": [],
         "commemorates": [],
         "slug": "museum-and-library-of-boac",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q43302082.jpg",
+            "file": "Museo at Aklatan ng Boac NHI historical marker.webp",
+            "author": "Photo: Josh Lim (Sky Harbor); perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Museo_at_Aklatan_ng_Boac_NHI_historical_marker.webp",
+            "kind": "marker"
+        }
     },
     "Q43282120": {
         "qid": "Q43282120",
@@ -296,7 +328,15 @@
             }
         ],
         "slug": "noble-home-of-captain-piroco",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q43282120.jpg",
+            "file": "Maharlikang Tahanan ni Kapitan Piroco 02.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Maharlikang_Tahanan_ni_Kapitan_Piroco_02.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q43267842": {
         "qid": "Q43267842",
@@ -421,7 +461,15 @@
             }
         ],
         "slug": "ricardo-m-paras-jr",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q63107829.jpg",
+            "file": "Ricardo M. Paras, Jr. NHI historical marker.webp",
+            "author": "Photo: Josh Lim (Sky Harbor); perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Ricardo_M._Paras,_Jr._NHI_historical_marker.webp",
+            "kind": "marker"
+        }
     },
     "Q43276986": {
         "qid": "Q43276986",
@@ -466,7 +514,15 @@
             }
         ],
         "slug": "salvador-del-mundo",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q43276986.jpg",
+            "file": "Salvador del Mundo Historical Marker.jpg",
+            "author": "JMCapunitan",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Salvador_del_Mundo_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q43267173": {
         "qid": "Q43267173",
@@ -511,7 +567,15 @@
             }
         ],
         "slug": "station-balanacan",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q43267173.jpg",
+            "file": "Station Balanacan historical marker.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Station_Balanacan_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q42931575": {
         "qid": "Q42931575",
@@ -556,6 +620,14 @@
             }
         ],
         "slug": "the-battle-of-pulang-lupa",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q42931575.jpg",
+            "file": "Ang Labanan sa Pulang Lupa NHI historical marker.jpg",
+            "author": "Photo: Josh Lim (Sky Harbor); perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Ang_Labanan_sa_Pulang_Lupa_NHI_historical_marker.jpg",
+            "kind": "marker"
+        }
     }
 }

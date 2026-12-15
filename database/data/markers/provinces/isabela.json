@@ -80,7 +80,15 @@
             }
         ],
         "slug": "fernando-m-maramag",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q53620838.jpg",
+            "file": "Fernando Maramag Marker with the Rizal Monument in the Background.jpg",
+            "author": "John Marion Capunitan",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Fernando_Maramag_Marker_with_the_Rizal_Monument_in_the_Background.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q53629298": {
         "qid": "Q53629298",
@@ -181,6 +189,14 @@
             }
         ],
         "slug": "church-of-tumauini",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q53354770.jpg",
+            "file": "Ang Simbahan ng Tumauini historical marker.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Ang_Simbahan_ng_Tumauini_historical_marker.jpg",
+            "kind": "marker"
+        }
     }
 }

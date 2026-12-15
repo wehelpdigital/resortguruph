@@ -44,7 +44,15 @@
             }
         ],
         "slug": "andres-bonifacio",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28878079.jpg",
+            "file": "Historical marker of Andres Bonifacio in Davao City.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Historical_marker_of_Andres_Bonifacio_in_Davao_City.jpg",
+            "kind": "marker"
+        }
     },
     "Q28937459": {
         "qid": "Q28937459",
@@ -94,7 +102,15 @@
             }
         ],
         "slug": "davao-city-hall",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28937459.jpg",
+            "file": "2012-NHC-Davao City Hall.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2012-NHC-Davao_City_Hall.png",
+            "kind": "marker"
+        }
     },
     "Q28919992": {
         "qid": "Q28919992",
@@ -140,7 +156,15 @@
             }
         ],
         "slug": "ohta-kyozaburo",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28919992.jpg",
+            "file": "Ohta Kyozaburo historical marker.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Ohta_Kyozaburo_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q28937532": {
         "qid": "Q28937532",
@@ -186,6 +210,14 @@
             }
         ],
         "slug": "port-sta-ana",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28937532.jpg",
+            "file": "Port Sta. Ana NHI historical marker.jpg",
+            "author": "Photo: JasmineGoforth; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Port_Sta._Ana_NHI_historical_marker.jpg",
+            "kind": "marker"
+        }
     }
 }

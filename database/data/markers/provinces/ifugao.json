@@ -46,7 +46,15 @@
             }
         ],
         "slug": "ifugao-rice-terraces",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q53678093.jpg",
+            "file": "Ifugao Rice Terraces historical marker.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Ifugao_Rice_Terraces_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q55836839": {
         "qid": "Q55836839",
@@ -139,7 +147,15 @@
             }
         ],
         "slug": "surrender-of-general-yamashita",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q53680751.jpg",
+            "file": "Yamashita Surrender Site (Kiangan, Ifugao) - Flickr.jpg",
+            "author": "Shubert Ciencia from Nueva Ecija, Philippines",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Yamashita_Surrender_Site_(Kiangan,_Ifugao)_-_Flickr.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q75939364": {
         "qid": "Q75939364",

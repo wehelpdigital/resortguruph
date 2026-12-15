@@ -44,7 +44,15 @@
             }
         ],
         "slug": "church-of-bay",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55299857.jpg",
+            "file": "Ba-y Church historical marker.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Ba-y_Church_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q61718411": {
         "qid": "Q61718411",
@@ -91,7 +99,15 @@
             }
         ],
         "slug": "ambrosio-rianzares-bautista",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q61718411.jpg",
+            "file": "Ambrosio Rianzares Bautista 1830 - 1903 NHCP Historical Marker.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Ambrosio_Rianzares_Bautista_1830_-_1903_NHCP_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q44816101": {
         "qid": "Q44816101",
@@ -136,7 +152,15 @@
             }
         ],
         "slug": "ambrosio-rianzares-bautista-binan",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q44816101.jpg",
+            "file": "1980-NHI-Ambrosio Rianzares Bautista.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:1980-NHI-Ambrosio_Rianzares_Bautista.png",
+            "kind": "marker"
+        }
     },
     "Q141247499": {
         "qid": "Q141247499",
@@ -182,7 +206,15 @@
             }
         ],
         "slug": "cayo-alzona",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q141247499.jpg",
+            "file": "Cayo Alzona historical marker vicinity - NHCP.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Cayo_Alzona_historical_marker_vicinity_-_NHCP.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q138749708": {
         "qid": "Q138749708",
@@ -229,7 +261,15 @@
             }
         ],
         "slug": "encarnacion-alzona",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q138749708.jpg",
+            "file": "2026-NHCP-Encarnacion Alzona-Surroundings.jpg",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2026-NHCP-Encarnacion_Alzona-Surroundings.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q56488032": {
         "qid": "Q56488032",
@@ -276,7 +316,15 @@
             }
         ],
         "slug": "francisco-mercado",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q56488032.jpg",
+            "file": "Francisco Mercado 1818-1898 NHCP Historical Marker.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Francisco_Mercado_1818-1898_NHCP_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q50377948": {
         "qid": "Q50377948",
@@ -323,7 +371,15 @@
             }
         ],
         "slug": "rizal-in-binan",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q50377948.jpg",
+            "file": "Rizal in Biñan 1948 PHC historical marker.jpg",
+            "author": "Photo: Andre Ryan B. Maceda; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Rizal_in_Bi%C3%B1an_1948_PHC_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q22341049": {
         "qid": "Q22341049",
@@ -368,7 +424,15 @@
             }
         ],
         "slug": "baptistry-of-the-catholic-church-of-calamba",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q22341049.jpg",
+            "file": "1977-NHI-Pabinyagan ng Simbahan Katoliko ng Kalamba.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:1977-NHI-Pabinyagan_ng_Simbahan_Katoliko_ng_Kalamba.png",
+            "kind": "marker"
+        }
     },
     "Q22340926": {
         "qid": "Q22340926",
@@ -420,7 +484,15 @@
             }
         ],
         "slug": "birthplace-of-jose-rizal",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q22340926.jpg",
+            "file": "Birthplace of Jose Rizal historical marker.jpg",
+            "author": "Photo: Ramon FVelasquez; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Birthplace_of_Jose_Rizal_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q28868890": {
         "qid": "Q28868890",
@@ -467,7 +539,15 @@
             }
         ],
         "slug": "general-vicente-lim",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28868890.jpg",
+            "file": "Heneral Vicente Lim 1888 - 1944 NHCP Historical Marker.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Heneral_Vicente_Lim_1888_-_1944_NHCP_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q22340995": {
         "qid": "Q22340995",
@@ -514,7 +594,15 @@
             }
         ],
         "slug": "jose-rizal",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q22340995.jpg",
+            "file": "1960-PHC-Jose Rizal (1861-1896).png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:1960-PHC-Jose_Rizal_(1861-1896).png",
+            "kind": "marker"
+        }
     },
     "Q23779734": {
         "qid": "Q23779734",
@@ -559,7 +647,15 @@
             }
         ],
         "slug": "jose-rizal-calamba",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q23779734.jpg",
+            "file": "Jose Rizal historical marker (Calamba monument).jpg",
+            "author": "Photo: Ramon FVelasquez; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Jose_Rizal_historical_marker_(Calamba_monument).jpg",
+            "kind": "marker"
+        }
     },
     "Q23805082": {
         "qid": "Q23805082",
@@ -606,7 +702,15 @@
             }
         ],
         "slug": "church-of-cavinti",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q23805082.jpg",
+            "file": "CavintiChurchjf7966 04.JPG",
+            "author": "Ramon FVelasquez",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:CavintiChurchjf7966_04.JPG",
+            "kind": "vicinity"
+        }
     },
     "Q23821323": {
         "qid": "Q23821323",
@@ -653,7 +757,15 @@
             }
         ],
         "slug": "church-of-lilio",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q23821323.jpg",
+            "file": "Church of Lilio historical marker.jpg",
+            "author": "Photo: Ramon FVelasquez; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Church_of_Lilio_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q105594668": {
         "qid": "Q105594668",
@@ -700,7 +812,15 @@
             }
         ],
         "slug": "the-town-of-liliw",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q105594668.jpg",
+            "file": "Ang Bayan ng Liliw marker location - NHCP.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Ang_Bayan_ng_Liliw_marker_location_-_NHCP.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q36151172": {
         "qid": "Q36151172",
@@ -744,7 +864,15 @@
             }
         ],
         "slug": "church-among-the-palms",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q36151172.jpg",
+            "file": "Church Among the Palms NHCP marker.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Church_Among_the_Palms_NHCP_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q23797154": {
         "qid": "Q23797154",
@@ -791,7 +919,15 @@
             }
         ],
         "slug": "college-of-agriculture",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q23797154.jpg",
+            "file": "College of Agriculture NHCP Marker.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:College_of_Agriculture_NHCP_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q36164177": {
         "qid": "Q36164177",
@@ -842,7 +978,15 @@
             }
         ],
         "slug": "international-rice-research-institute",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q36164177.jpg",
+            "file": "IRRI historical marker 2.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:IRRI_historical_marker_2.jpg",
+            "kind": "marker"
+        }
     },
     "Q41758337": {
         "qid": "Q41758337",
@@ -889,7 +1033,15 @@
             }
         ],
         "slug": "paciano-rizal-los-banos",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q41758337.jpg",
+            "file": "Paciano Rizal 1851-1930 historical marker.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Paciano_Rizal_1851-1930_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q28868870": {
         "qid": "Q28868870",
@@ -941,7 +1093,15 @@
             }
         ],
         "slug": "site-of-the-internment-camp-at-los-banos",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28868870.jpg",
+            "file": "Baker Hall historical marker.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Baker_Hall_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q56487924": {
         "qid": "Q56487924",
@@ -988,7 +1148,15 @@
             }
         ],
         "slug": "trinidad-rizal",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q56487924.jpg",
+            "file": "Trinidad Rizal (1868 - 1951) NHCP Historical Marker.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Trinidad_Rizal_(1868_-_1951)_NHCP_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q55339137": {
         "qid": "Q55339137",
@@ -1035,7 +1203,15 @@
             }
         ],
         "slug": "luisiana",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55339137.jpg",
+            "file": "Luisiana historical marker.jpg",
+            "author": "Photo: Ramon FVelasquez; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Luisiana_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q23848781": {
         "qid": "Q23848781",
@@ -1082,7 +1258,15 @@
             }
         ],
         "slug": "church-of-lumbang",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q23848781.jpg",
+            "file": "Lumban Church entrance and historical marker.jpg",
+            "author": "Ramon FVelasquez",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Lumban_Church_entrance_and_historical_marker.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q55335479": {
         "qid": "Q55335479",
@@ -1129,7 +1313,15 @@
             }
         ],
         "slug": "battle-of-mabitac",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55335479.jpg",
+            "file": "Labanan sa Mabitac Historical Marker.jpg",
+            "author": "Bap Flores",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Labanan_sa_Mabitac_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q120636792": {
         "qid": "Q120636792",
@@ -1174,7 +1366,15 @@
             }
         ],
         "slug": "battle-of-maimpis",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q120636792.jpg",
+            "file": "Labanan sa Maimpis NHCP historical marker.webp",
+            "author": "Photo: Andre Ryan Maceda; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Labanan_sa_Maimpis_NHCP_historical_marker.webp",
+            "kind": "marker"
+        }
     },
     "Q61718685": {
         "qid": "Q61718685",
@@ -1219,7 +1419,15 @@
             }
         ],
         "slug": "church-of-magdalena",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q61718685.jpg",
+            "file": "Simbahan ng Magdalena NHCP historical marker.webp",
+            "author": "Photo: Ralff Nestor Nacor; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Simbahan_ng_Magdalena_NHCP_historical_marker.webp",
+            "kind": "marker"
+        }
     },
     "Q46123869": {
         "qid": "Q46123869",
@@ -1266,7 +1474,15 @@
             }
         ],
         "slug": "emilio-jacinto",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q46123869.jpg",
+            "file": "Emilio Jacinto Marker.jpg",
+            "author": "Historical Marker Hunter Pilipinas",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Emilio_Jacinto_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q55339602": {
         "qid": "Q55339602",
@@ -1313,7 +1529,15 @@
             }
         ],
         "slug": "church-of-majayjay",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55339602.jpg",
+            "file": "Simbahan ng Majayjay NHI historical marker.jpg",
+            "author": "Photo: Ralff Nestor Nacor; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Simbahan_ng_Majayjay_NHI_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q55339960": {
         "qid": "Q55339960",
@@ -1358,7 +1582,15 @@
             }
         ],
         "slug": "majayjay",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55339960.jpg",
+            "file": "Mahayhay PHC historical marker.jpg",
+            "author": "Photo: Ralff Nestor Nacor; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Mahayhay_PHC_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q23886432": {
         "qid": "Q23886432",
@@ -1405,7 +1637,15 @@
             }
         ],
         "slug": "church-of-nagcarlang",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q23886432.jpg",
+            "file": "8817San Bartolome Apostol Parish Church of Nagcarlan 08.jpg",
+            "author": "Judgefloro",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:8817San_Bartolome_Apostol_Parish_Church_of_Nagcarlan_08.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q47087017": {
         "qid": "Q47087017",
@@ -1452,7 +1692,15 @@
             }
         ],
         "slug": "nagcarlan-underground-cemetery",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q47087017.jpg",
+            "file": "Nagcarlan Underground Cemetery main gate.jpg",
+            "author": "Elmer B. Domingo",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Nagcarlan_Underground_Cemetery_main_gate.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q23848774": {
         "qid": "Q23848774",
@@ -1499,7 +1747,15 @@
             }
         ],
         "slug": "church-of-paete",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q23848774.jpg",
+            "file": "Church of Paete historical marker.jpg",
+            "author": "xtintina",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Church_of_Paete_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q41323794": {
         "qid": "Q41323794",
@@ -1546,7 +1802,15 @@
             }
         ],
         "slug": "battle-of-sambat",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q41323794.jpg",
+            "file": "Labanan sa Sambat historical marker.jpg",
+            "author": "Photo: Ramon FVelasquez; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Labanan_sa_Sambat_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q23886446": {
         "qid": "Q23886446",
@@ -1593,7 +1857,15 @@
             }
         ],
         "slug": "church-of-pagsanjan",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q23886446.jpg",
+            "file": "Entrance porch of Pagsanjan Church in 2017.jpg",
+            "author": "Elmer B. Domingo",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Entrance_porch_of_Pagsanjan_Church_in_2017.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q41326209": {
         "qid": "Q41326209",
@@ -1640,7 +1912,15 @@
             }
         ],
         "slug": "conrado-benitez-y-francia",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q41326209.jpg",
+            "file": "Conrado Benitez y Francia historical marker surroundings - 3.jpg",
+            "author": "Ramon FVelasquez",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Conrado_Benitez_y_Francia_historical_marker_surroundings_-_3.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q56488406": {
         "qid": "Q56488406",
@@ -1686,7 +1966,15 @@
             }
         ],
         "slug": "francisco-benitez",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q56488406.jpg",
+            "file": "Francisco Benitez NHI Marker.jpg",
+            "author": "Bap Flores",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Francisco_Benitez_NHI_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q28865328": {
         "qid": "Q28865328",
@@ -1731,7 +2019,15 @@
             }
         ],
         "slug": "pagsanjan",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28865328.jpg",
+            "file": "Pagsanjan PHC historical marker.webp",
+            "author": "Photo: Ramon FVelasquez; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Pagsanjan_PHC_historical_marker.webp",
+            "kind": "marker"
+        }
     },
     "Q28864749": {
         "qid": "Q28864749",
@@ -1778,7 +2074,15 @@
             }
         ],
         "slug": "pagsanjan-municipal-building",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28864749.jpg",
+            "file": "Pagsanjan Municipal Building historical marker vicinity.jpg",
+            "author": "Ralff Nestor Nacor",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Pagsanjan_Municipal_Building_historical_marker_vicinity.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q61791139": {
         "qid": "Q61791139",
@@ -1825,7 +2129,15 @@
             }
         ],
         "slug": "puerta-real-of-pagsanjan",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q61791139.jpg",
+            "file": "Pagsanjan Arch historical marker 01.jpg",
+            "author": "Carlo Joseph Moskito",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Pagsanjan_Arch_historical_marker_01.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q99337714": {
         "qid": "Q99337714",
@@ -1872,7 +2184,15 @@
             }
         ],
         "slug": "marcelo-adonay-y-quintera",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q99337714.jpg",
+            "file": "1983-NHI-Marcelo Adonay-Surroundings.jpg",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:1983-NHI-Marcelo_Adonay-Surroundings.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q22340895": {
         "qid": "Q22340895",
@@ -1919,7 +2239,15 @@
             }
         ],
         "slug": "the-church-of-pakil",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q22340895.jpg",
+            "file": "Ang Simbahan ng Pakil historical marker.jpg",
+            "author": "Photo: Ramon FVelasquez; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Ang_Simbahan_ng_Pakil_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q22341197": {
         "qid": "Q22341197",
@@ -1966,7 +2294,15 @@
             }
         ],
         "slug": "the-town-of-pakil",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q22341197.jpg",
+            "file": "Entrance area of Pakil Town Hall (Nov 2026).jpg",
+            "author": "Ralff Nestor Nacor",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Entrance_area_of_Pakil_Town_Hall_(Nov_2026).jpg",
+            "kind": "vicinity"
+        }
     },
     "Q22342220": {
         "qid": "Q22342220",
@@ -2013,7 +2349,15 @@
             }
         ],
         "slug": "church-of-pila",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q22342220.jpg",
+            "file": "Church of Pila historical marker.jpg",
+            "author": "Photo: Ramon FVelasquez; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Church_of_Pila_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q55345233": {
         "qid": "Q55345233",
@@ -2060,7 +2404,15 @@
             }
         ],
         "slug": "pila",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55345233.jpg",
+            "file": "Pila Historical Marker in Town Plaza, Laguna, Jul 2026.jpg",
+            "author": "Ralff Nestor Nacor",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Pila_Historical_Marker_in_Town_Plaza,_Laguna,_Jul_2026.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q55346196": {
         "qid": "Q55346196",
@@ -2107,7 +2459,15 @@
             }
         ],
         "slug": "city-of-san-pablo",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55346196.jpg",
+            "file": "Lunsod ng San Pablo NHCP Historical Marker.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Lunsod_ng_San_Pablo_NHCP_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q36483228": {
         "qid": "Q36483228",
@@ -2152,7 +2512,15 @@
             }
         ],
         "slug": "fule-malvar-mansion",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q36483228.jpg",
+            "file": "Mansiyong Fule-Malvar NHCP Historical Marker.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Mansiyong_Fule-Malvar_NHCP_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q55097169": {
         "qid": "Q55097169",
@@ -2199,7 +2567,15 @@
             }
         ],
         "slug": "agueda-kahabagan",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55097169.jpg",
+            "file": "Agueda Kahabagan.jpg",
+            "author": "SciPunk",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Agueda_Kahabagan.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q55097220": {
         "qid": "Q55097220",
@@ -2240,7 +2616,15 @@
         ],
         "commemorates": [],
         "slug": "battle-of-sta-cruz-laguna",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55097220.jpg",
+            "file": "Labanan sa Sta. Cruz, Laguna historical marker.jpg",
+            "author": "Photo: Ramon FVelasquez; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Labanan_sa_Sta._Cruz,_Laguna_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q55110971": {
         "qid": "Q55110971",
@@ -2287,7 +2671,15 @@
             }
         ],
         "slug": "burial-site-of-emilio-jacinto",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55110971.jpg",
+            "file": "Emilio Jacinto First Burial Site.jpg",
+            "author": "Bap Flores",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Emilio_Jacinto_First_Burial_Site.jpg",
+            "kind": "marker"
+        }
     },
     "Q55097315": {
         "qid": "Q55097315",
@@ -2334,7 +2726,15 @@
             }
         ],
         "slug": "church-of-santa-cruz",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55097315.jpg",
+            "file": "Santa Cruz Church of Laguna historical marker.jpg",
+            "author": "Ramon FVelasquez",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Santa_Cruz_Church_of_Laguna_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q41328550": {
         "qid": "Q41328550",
@@ -2381,7 +2781,15 @@
             }
         ],
         "slug": "juan-cailles",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q41328550.jpg",
+            "file": "Juan Cailles historical marker, Laguna, Philippines.jpg",
+            "author": "Photo: Ramon FVelasquez; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Juan_Cailles_historical_marker,_Laguna,_Philippines.jpg",
+            "kind": "marker"
+        }
     },
     "Q107684140": {
         "qid": "Q107684140",
@@ -2426,7 +2834,15 @@
             }
         ],
         "slug": "paciano-rizal",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q107684140.jpg",
+            "file": "Paciano Rizal Santa Cruz, Laguna NHCP Historical Marker.png",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Paciano_Rizal_Santa_Cruz,_Laguna_NHCP_Historical_Marker.png",
+            "kind": "marker"
+        }
     },
     "Q41329465": {
         "qid": "Q41329465",
@@ -2470,7 +2886,15 @@
             }
         ],
         "slug": "the-government-building-of-laguna",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q41329465.jpg",
+            "file": "Ang Gusaling Pamahalaan ng Laguna NHCP Historical Marker.png",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Ang_Gusaling_Pamahalaan_ng_Laguna_NHCP_Historical_Marker.png",
+            "kind": "marker"
+        }
     },
     "Q55333575": {
         "qid": "Q55333575",
@@ -2517,7 +2941,15 @@
             }
         ],
         "slug": "church-of-santa-maria",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55333575.jpg",
+            "file": "Church of Santa Maria historical marker location.jpg",
+            "author": "Ramon FVelasquez",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Church_of_Santa_Maria_historical_marker_location.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q55334440": {
         "qid": "Q55334440",
@@ -2562,7 +2994,15 @@
             }
         ],
         "slug": "barracks-of-santo-domingo",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55334440.jpg",
+            "file": "Kuwartel ng Santo Domingo NHI historical marker.webp",
+            "author": "Photo: Andre Ryan Maceda; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Kuwartel_ng_Santo_Domingo_NHI_historical_marker.webp",
+            "kind": "marker"
+        }
     },
     "Q129372836": {
         "qid": "Q129372836",
@@ -2607,6 +3047,14 @@
             }
         ],
         "slug": "church-of-siniloan",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q129372836.jpg",
+            "file": "Church of Siniloan PHC historical marker.jpg",
+            "author": "Photo: Judgefloro; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Church_of_Siniloan_PHC_historical_marker.jpg",
+            "kind": "marker"
+        }
     }
 }

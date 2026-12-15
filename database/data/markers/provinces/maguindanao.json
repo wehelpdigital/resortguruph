@@ -44,7 +44,15 @@
             }
         ],
         "slug": "immaculate-conception-church-of-tamontaka",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28922986.jpg",
+            "file": "Church of the Immaculate Conception of Tamontaka Front Door and Stained Glass.JPG",
+            "author": "Erichmercado",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Church_of_the_Immaculate_Conception_of_Tamontaka_Front_Door_and_Stained_Glass.JPG",
+            "kind": "vicinity"
+        }
     },
     "Q110491650": {
         "qid": "Q110491650",
@@ -96,7 +104,15 @@
             }
         ],
         "slug": "maguindanao-quincentennial",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q110491650.jpg",
+            "file": "Maguindanao Magellan–Elcano Expedition NHC Marker.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Maguindanao_Magellan%E2%80%93Elcano_Expedition_NHC_Marker.png",
+            "kind": "marker"
+        }
     },
     "Q28942441": {
         "qid": "Q28942441",
@@ -143,7 +159,15 @@
             }
         ],
         "slug": "sultan-dipatuan-kudarat",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28942441.jpg",
+            "file": "Sultan Dipatuan Kudarat NHI historical marker.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Sultan_Dipatuan_Kudarat_NHI_historical_marker.png",
+            "kind": "marker"
+        }
     },
     "Q80927415": {
         "qid": "Q80927415",
@@ -275,6 +299,14 @@
             }
         ],
         "slug": "notre-dame-archdiocesan-seminary",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28937549.jpg",
+            "file": "Notre Dame Archdiocesan Seminary Archdiocese of Cotabato NHCP historical marker surroundings.jpg",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Notre_Dame_Archdiocesan_Seminary_Archdiocese_of_Cotabato_NHCP_historical_marker_surroundings.jpg",
+            "kind": "vicinity"
+        }
     }
 }

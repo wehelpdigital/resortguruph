@@ -38,7 +38,15 @@
             }
         ],
         "slug": "basilica-of-our-lady-of-charity",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q24068225.jpg",
+            "file": "Basilica of Our Lady of Charity historical marker.jpg",
+            "author": "Photo: Judgefloro; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Basilica_of_Our_Lady_of_Charity_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q131469750": {
         "qid": "Q131469750",
@@ -79,7 +87,15 @@
         ],
         "commemorates": [],
         "slug": "aringay-philippine-nationhood-trail",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q131469750.jpg",
+            "file": "2024-NHC-Aringay-Surroundings.jpg",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2024-NHC-Aringay-Surroundings.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q136564644": {
         "qid": "Q136564644",
@@ -129,7 +145,15 @@
             }
         ],
         "slug": "bacnotan-philippine-nationhood-trail",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q136564644.jpg",
+            "file": "Bacnotan Landas ng Pagkabansang Pilipino historical marker - NHCP.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Bacnotan_Landas_ng_Pagkabansang_Pilipino_historical_marker_-_NHCP.jpg",
+            "kind": "marker"
+        }
     },
     "Q132326775": {
         "qid": "Q132326775",
@@ -179,7 +203,15 @@
             }
         ],
         "slug": "balaoan-philippine-nationhood-trail",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q132326775.jpg",
+            "file": "2024-NHC-Balaoan.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2024-NHC-Balaoan.png",
+            "kind": "marker"
+        }
     },
     "Q136568296": {
         "qid": "Q136568296",
@@ -229,7 +261,15 @@
             }
         ],
         "slug": "bangar-philippine-nationhood-trail",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q136568296.jpg",
+            "file": "2024-NHC-Bangar.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2024-NHC-Bangar.png",
+            "kind": "marker"
+        }
     },
     "Q133459845": {
         "qid": "Q133459845",
@@ -324,7 +364,15 @@
             }
         ],
         "slug": "manuel-e-arguilla",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q58082895.jpg",
+            "file": "1983-NHI-Manuel E. Arguilla-Surroundings.jpg",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:1983-NHI-Manuel_E._Arguilla-Surroundings.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q58081779": {
         "qid": "Q58081779",
@@ -371,7 +419,15 @@
             }
         ],
         "slug": "caba",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q58081779.jpg",
+            "file": "1979-NHI-Caba.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:1979-NHI-Caba.png",
+            "kind": "marker"
+        }
     },
     "Q131469662": {
         "qid": "Q131469662",
@@ -423,7 +479,15 @@
             }
         ],
         "slug": "caba-philippine-nationhood-trail",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q131469662.jpg",
+            "file": "2024-NHC-Caba-Surroundings.jpg",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2024-NHC-Caba-Surroundings.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q52347797": {
         "qid": "Q52347797",
@@ -470,7 +534,15 @@
             }
         ],
         "slug": "diego-silang",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q52347797.jpg",
+            "file": "Diego Silang statue and historical marker in Caba, La Union.jpg",
+            "author": "Ramon FVelasquez",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Diego_Silang_statue_and_historical_marker_in_Caba,_La_Union.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q52664972": {
         "qid": "Q52664972",
@@ -517,7 +589,15 @@
             }
         ],
         "slug": "elpidio-quirino",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q52664972.jpg",
+            "file": "Elpidio Quirino statue in Caba, La Union (Feb 2020) - 2.jpg",
+            "author": "Judgefloro",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Elpidio_Quirino_statue_in_Caba,_La_Union_(Feb_2020)_-_2.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q54858369": {
         "qid": "Q54858369",
@@ -568,7 +648,15 @@
             }
         ],
         "slug": "camp-spencer",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q54858369.jpg",
+            "file": "Camp Spencer NHCP Historical Marker.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Camp_Spencer_NHCP_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q132394123": {
         "qid": "Q132394123",
@@ -665,7 +753,15 @@
             }
         ],
         "slug": "bacsil-ridge",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q52263930.jpg",
+            "file": "1959-PHC-Bacsil Ridge-Surroundings.jpg",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:1959-PHC-Bacsil_Ridge-Surroundings.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q24068386": {
         "qid": "Q24068386",
@@ -712,7 +808,15 @@
             }
         ],
         "slug": "church-of-san-fernando-la-union",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q24068386.jpg",
+            "file": "Church of San Fernando, La Union historical marker location.jpg",
+            "author": "Ramon FVelasquez",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Church_of_San_Fernando,_La_Union_historical_marker_location.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q131466004": {
         "qid": "Q131466004",
@@ -757,7 +861,15 @@
             }
         ],
         "slug": "san-fernando-philippine-nationhood-trail",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q131466004.jpg",
+            "file": "2024-NHC-San Fernando.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2024-NHC-San_Fernando.png",
+            "kind": "marker"
+        }
     },
     "Q52266526": {
         "qid": "Q52266526",
@@ -804,7 +916,15 @@
             }
         ],
         "slug": "the-battle-of-san-fernando",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q52266526.jpg",
+            "file": "The Battle of San Fernando NHCP Historical Marker.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:The_Battle_of_San_Fernando_NHCP_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q58083502": {
         "qid": "Q58083502",
@@ -848,7 +968,15 @@
             }
         ],
         "slug": "the-lighthouse-of-poro-point",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q58083502.jpg",
+            "file": "Ang Parola ng Poro Point historical marker.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Ang_Parola_ng_Poro_Point_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q133318651": {
         "qid": "Q133318651",

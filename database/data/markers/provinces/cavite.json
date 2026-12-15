@@ -3827,7 +3827,15 @@
             }
         ],
         "slug": "father-modesto-de-castro",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q46484367.jpg",
+            "file": "Padre Modesto de Castro marker vicinity.jpg",
+            "author": "Ralff Nestor Nacor",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Padre_Modesto_de_Castro_marker_vicinity.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q75270185": {
         "qid": "Q75270185",
@@ -3874,7 +3882,15 @@
             }
         ],
         "slug": "pascual-h-poblete",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q75270185.jpg",
+            "file": "1954-PHC-Pascual H. Poblete-Surroundings.jpg",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:1954-PHC-Pascual_H._Poblete-Surroundings.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q37621078": {
         "qid": "Q37621078",
@@ -3920,7 +3936,15 @@
             }
         ],
         "slug": "battle-of-calero",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q37621078.jpg",
+            "file": "Labanan sa Kalero PHC historical marker.jpg",
+            "author": "Photo: Ramon FVelasquez; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Labanan_sa_Kalero_PHC_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q55480494": {
         "qid": "Q55480494",
@@ -3967,7 +3991,15 @@
             }
         ],
         "slug": "tribunal-of-noveleta",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55480494.jpg",
+            "file": "Tribunal ng Nobeleta PHC historical marker.jpg",
+            "author": "Photo: Ramon FVelasquez; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Tribunal_ng_Nobeleta_PHC_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q37782699": {
         "qid": "Q37782699",
@@ -4014,7 +4046,15 @@
             }
         ],
         "slug": "emilio-aguinaldo-y-famy",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q37782699.jpg",
+            "file": "Emilio Aguinaldo marker at Site of Tejeros Convention.jpg",
+            "author": "Ervin Malicdem",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Emilio_Aguinaldo_marker_at_Site_of_Tejeros_Convention.jpg",
+            "kind": "marker"
+        }
     },
     "Q37707492": {
         "qid": "Q37707492",
@@ -4061,7 +4101,15 @@
             }
         ],
         "slug": "the-tejeros-convention",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q37707492.jpg",
+            "file": "The Tejeros Convention historical marker.jpg",
+            "author": "Photo: Judgefloro; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:The_Tejeros_Convention_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q53997835": {
         "qid": "Q53997835",
@@ -4108,7 +4156,15 @@
             }
         ],
         "slug": "church-of-silang",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q53997835.jpg",
+            "file": "Simbahan ng Silang NHCP Historical Marker.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Simbahan_ng_Silang_NHCP_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q53997707": {
         "qid": "Q53997707",
@@ -4155,7 +4211,15 @@
             }
         ],
         "slug": "general-jose-ignacio-paua",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q53997707.jpg",
+            "file": "Heneral Jose Ignacio Paua NHCP Historical Marker.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Heneral_Jose_Ignacio_Paua_NHCP_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q53997782": {
         "qid": "Q53997782",
@@ -4202,7 +4266,15 @@
             }
         ],
         "slug": "vito-belarmino",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q53997782.jpg",
+            "file": "Vito Belarmino NHCP historical marker - 1.jpg",
+            "author": "Eugene Alvin Villar (seav)",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Vito_Belarmino_NHCP_historical_marker_-_1.jpg",
+            "kind": "marker"
+        }
     },
     "Q55332205": {
         "qid": "Q55332205",
@@ -4249,7 +4321,15 @@
             }
         ],
         "slug": "41st-division-philippine-army-usaffe",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55332205.jpg",
+            "file": "41st Division Philippine Army USAFFE historical marker.jpg",
+            "author": "Roel Balingit",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:41st_Division_Philippine_Army_USAFFE_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q47005963": {
         "qid": "Q47005963",
@@ -4295,7 +4375,15 @@
             }
         ],
         "slug": "general-nicolas-gonzales-y-lantin",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q47005963.jpg",
+            "file": "Heneral Nicolas Gonzales at Lantin NHI historical marker.jpg",
+            "author": "Eugene Alvin Villar (seav)",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Heneral_Nicolas_Gonzales_at_Lantin_NHI_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q41214132": {
         "qid": "Q41214132",
@@ -4347,7 +4435,15 @@
             }
         ],
         "slug": "tagaytay-ridge-landing",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q41214132.jpg",
+            "file": "TagaytayRidge HistoricalMarker TagaytayCity.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:TagaytayRidge_HistoricalMarker_TagaytayCity.jpg",
+            "kind": "marker"
+        }
     },
     "Q46996468": {
         "qid": "Q46996468",
@@ -4394,7 +4490,15 @@
             }
         ],
         "slug": "felipe-g-calderon",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q46996468.jpg",
+            "file": "Felipe G. Calderon NHCP Historical Marker.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Felipe_G._Calderon_NHCP_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q72390749": {
         "qid": "Q72390749",
@@ -4439,7 +4543,15 @@
             }
         ],
         "slug": "juan-cailles",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q72390749.jpg",
+            "file": "Juan Cailles (1871-1951).jpg",
+            "author": "Historical Marker Hunter Pilipinas",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Juan_Cailles_(1871-1951).jpg",
+            "kind": "marker"
+        }
     },
     "Q66812124": {
         "qid": "Q66812124",
@@ -4486,7 +4598,15 @@
             }
         ],
         "slug": "oath-taking-of-general-emilio-aguinaldo",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q66812124.jpg",
+            "file": "Panunumpa ni Heneral Emilio Aguinaldo NHC historical marker.jpg",
+            "author": "Photo: Judgefloro; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Panunumpa_ni_Heneral_Emilio_Aguinaldo_NHC_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q63348421": {
         "qid": "Q63348421",
@@ -4531,7 +4651,15 @@
             }
         ],
         "slug": "organization-of-revolutionary-government",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q63348421.jpg",
+            "file": "Organization of Revolutionary Government PHC historical marker.jpg",
+            "author": "Photo: Ramon FVelasquez; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Organization_of_Revolutionary_Government_PHC_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q137163799": {
         "qid": "Q137163799",
@@ -4578,7 +4706,15 @@
             }
         ],
         "slug": "the-parish-of-santa-cruz",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q137163799.jpg",
+            "file": "Main entrance of Tanza Church - 1.jpg",
+            "author": "Ramon FVelasquez",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Main_entrance_of_Tanza_Church_-_1.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q43245232": {
         "qid": "Q43245232",
@@ -4623,6 +4759,14 @@
             }
         ],
         "slug": "thirteen-martyrs-of-cavite",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q43245232.jpg",
+            "file": "Labintatlong Martir ng Cavite NHI historical marker.jpg",
+            "author": "Photo: Judgefloro; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Labintatlong_Martir_ng_Cavite_NHI_historical_marker.jpg",
+            "kind": "marker"
+        }
     }
 }

@@ -92,7 +92,15 @@
             }
         ],
         "slug": "norberto-romualdez",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q56814722.jpg",
+            "file": "Norberto Romualdez NHC historical marker.jpg",
+            "author": "Leocvlauzon",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Norberto_Romualdez_NHC_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q56814501": {
         "qid": "Q56814501",
@@ -144,7 +152,15 @@
             }
         ],
         "slug": "walter-william-marquardt",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q56814501.jpg",
+            "file": "Walter William Marquardt English NHI historical marker.jpg",
+            "author": "Leocvlauzon",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Walter_William_Marquardt_English_NHI_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q28912870": {
         "qid": "Q28912870",
@@ -191,7 +207,15 @@
             }
         ],
         "slug": "landing-at-dulag-leyte",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28912870.jpg",
+            "file": "Pagdaong sa Dulag, Leyte historical marker.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Pagdaong_sa_Dulag,_Leyte_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q52153517": {
         "qid": "Q52153517",
@@ -237,7 +261,15 @@
             }
         ],
         "slug": "church-of-hilongos",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q52153517.jpg",
+            "file": "Simbahan Ng Hilongos NHCP Marker.jpg",
+            "author": "Leocvlauzon",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Simbahan_Ng_Hilongos_NHCP_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q106393141": {
         "qid": "Q106393141",
@@ -377,7 +409,15 @@
             }
         ],
         "slug": "battle-of-ormoc-bay",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q117800248.jpg",
+            "file": "Labanan sa Look ng Ormoc historical marker - NHCP.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Labanan_sa_Look_ng_Ormoc_historical_marker_-_NHCP.jpg",
+            "kind": "marker"
+        }
     },
     "Q28913899": {
         "qid": "Q28913899",
@@ -438,7 +478,15 @@
             }
         ],
         "slug": "leyte-landing",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28913899.jpg",
+            "file": "Leyte Landing NHI historical marker.jpg",
+            "author": "Leocvlauzon",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Leyte_Landing_NHI_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q24702389": {
         "qid": "Q24702389",
@@ -483,7 +531,15 @@
             }
         ],
         "slug": "the-cathedral-of-palo",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q24702389.jpg",
+            "file": "The Cathedral of Palo PHC historical marker.jpg",
+            "author": "Photo: LMP 2001; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:The_Cathedral_of_Palo_PHC_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q56663504": {
         "qid": "Q56663504",
@@ -524,7 +580,15 @@
         ],
         "commemorates": [],
         "slug": "the-convent-of-palo",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q56663504.jpg",
+            "file": "The Convent of Palo PHC historical marker.jpg",
+            "author": "Leocvlauzon",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:The_Convent_of_Palo_PHC_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q28912789": {
         "qid": "Q28912789",
@@ -574,7 +638,15 @@
             }
         ],
         "slug": "capitol-building-of-the-philippines",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28912789.jpg",
+            "file": "Capitol Building of the Philippines, 1944-1945 historical marker.jpg",
+            "author": "John Martin PERRY",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Capitol_Building_of_the_Philippines,_1944-1945_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q57948996": {
         "qid": "Q57948996",
@@ -624,7 +696,15 @@
             }
         ],
         "slug": "don-vicente-orestes-romualdez-y-lopez-tacloban",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q57948996.jpg",
+            "file": "Don Vicente Romualdez NHI Marker.jpg",
+            "author": "Bap Flores",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Don_Vicente_Romualdez_NHI_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q28942696": {
         "qid": "Q28942696",
@@ -671,7 +751,15 @@
             }
         ],
         "slug": "japanese-pillbox",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28942696.jpg",
+            "file": "Japanese Pillbox NHI historical marker.jpg",
+            "author": "Leocvlauzon",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Japanese_Pillbox_NHI_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q28913903": {
         "qid": "Q28913903",
@@ -725,7 +813,15 @@
             }
         ],
         "slug": "provisional-capitol",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28913903.jpg",
+            "file": "Provisional Capitol historical marker.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Provisional_Capitol_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q28912809": {
         "qid": "Q28912809",
@@ -770,7 +866,15 @@
             }
         ],
         "slug": "church-of-tanauan-leyte",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28912809.jpg",
+            "file": "Church of Tanauan Leyte PHC Marker.jpg",
+            "author": "Lightningscale",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Church_of_Tanauan_Leyte_PHC_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q56815669": {
         "qid": "Q56815669",
@@ -817,7 +921,15 @@
             }
         ],
         "slug": "jaime-c-de-veyra",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q56815669.jpg",
+            "file": "Jaime C. De Veyra NHI Marker.jpg",
+            "author": "Leocvlauzon",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Jaime_C._De_Veyra_NHI_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q56668942": {
         "qid": "Q56668942",

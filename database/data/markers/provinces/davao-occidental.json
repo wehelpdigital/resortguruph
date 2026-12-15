@@ -91,7 +91,15 @@
             }
         ],
         "slug": "ruins-of-fort-marorong",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q112945258.jpg",
+            "file": "Mga Guho ng Tanggulan ng Marorong NHCP historical marker.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Mga_Guho_ng_Tanggulan_ng_Marorong_NHCP_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q110672805": {
         "qid": "Q110672805",

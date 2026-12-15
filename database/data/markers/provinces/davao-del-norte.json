@@ -44,6 +44,14 @@
             }
         ],
         "slug": "davao-penal-colony",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28937488.jpg",
+            "file": "Davao Penal Colony Historical Marker Mounted.jpg",
+            "author": "JasmineGoforth",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Davao_Penal_Colony_Historical_Marker_Mounted.jpg",
+            "kind": "vicinity"
+        }
     }
 }

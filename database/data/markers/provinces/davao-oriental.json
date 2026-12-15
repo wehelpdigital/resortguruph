@@ -42,6 +42,14 @@
             }
         ],
         "slug": "church-of-caraga",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28877481.jpg",
+            "file": "Caraga Church historical marker.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Caraga_Church_historical_marker.jpg",
+            "kind": "marker"
+        }
     }
 }

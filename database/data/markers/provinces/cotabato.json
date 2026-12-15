@@ -42,6 +42,14 @@
             }
         ],
         "slug": "fort-pikit",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28923100.jpg",
+            "file": "Fort Pikit historical marker - NHCP.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Fort_Pikit_historical_marker_-_NHCP.jpg",
+            "kind": "marker"
+        }
     }
 }
