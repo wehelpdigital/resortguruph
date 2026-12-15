@@ -43,7 +43,15 @@
             }
         ],
         "slug": "church-of-basey",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q29018520.jpg",
+            "file": "St Michael the Archangel Church Basey Samar Marker.jpg",
+            "author": "Billie bb",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:St_Michael_the_Archangel_Church_Basey_Samar_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q61718816": {
         "qid": "Q61718816",
@@ -88,6 +96,14 @@
             }
         ],
         "slug": "cathedral-of-calbayog",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q61718816.jpg",
+            "file": "Calbayog Cathedral NHCP Marker.jpg",
+            "author": "Leocvlauzon",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Calbayog_Cathedral_NHCP_Marker.jpg",
+            "kind": "marker"
+        }
     }
 }

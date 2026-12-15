@@ -41,7 +41,15 @@
             }
         ],
         "slug": "church-of-bacon",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q109062219.jpg",
+            "file": "Simbahan ng Bacon historical marker - NHCP.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Simbahan_ng_Bacon_historical_marker_-_NHCP.jpg",
+            "kind": "marker"
+        }
     },
     "Q99621199": {
         "qid": "Q99621199",
@@ -87,7 +95,15 @@
             }
         ],
         "slug": "church-of-barcelona",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q99621199.jpg",
+            "file": "Main door of Barcelona Church (Sorsogon).jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Main_door_of_Barcelona_Church_(Sorsogon).jpg",
+            "kind": "vicinity"
+        }
     },
     "Q46542087": {
         "qid": "Q46542087",
@@ -134,7 +150,15 @@
             }
         ],
         "slug": "the-forts-of-bulusan",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q46542087.jpg",
+            "file": "Ang Moog ng Bulusan historical marker.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Ang_Moog_ng_Bulusan_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q54866680": {
         "qid": "Q54866680",
@@ -179,7 +203,15 @@
             }
         ],
         "slug": "the-shipyard-at-bagatao-island",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q54866680.jpg",
+            "file": "ASTILYERO SA ISLA NG BAGATAO.jpg",
+            "author": "Kennethbalbin 02",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:ASTILYERO_SA_ISLA_NG_BAGATAO.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q46546191": {
         "qid": "Q46546191",
@@ -262,7 +294,15 @@
             }
         ],
         "slug": "capitol-of-sorsogon",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q57446439.jpg",
+            "file": "Kapitolyo ng Sorsogon historical marker (4).jpg",
+            "author": "Carlo Joseph Moskito",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Kapitolyo_ng_Sorsogon_historical_marker_(4).jpg",
+            "kind": "vicinity"
+        }
     },
     "Q105944738": {
         "qid": "Q105944738",
@@ -308,7 +348,15 @@
             }
         ],
         "slug": "restoration-marker",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q105944738.jpg",
+            "file": "Restoration Marker of the Old Sorsogon Provincial Jail (1).jpg",
+            "author": "Carlo Joseph Moskito",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Restoration_Marker_of_the_Old_Sorsogon_Provincial_Jail_(1).jpg",
+            "kind": "vicinity"
+        }
     },
     "Q103912599": {
         "qid": "Q103912599",
@@ -354,6 +402,14 @@
             }
         ],
         "slug": "salvador-escudero-sr",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q103912599.jpg",
+            "file": "Salvador Escudero Sr. (1887-1978) historical marker 01.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Salvador_Escudero_Sr._(1887-1978)_historical_marker_01.jpg",
+            "kind": "marker"
+        }
     }
 }

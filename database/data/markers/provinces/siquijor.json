@@ -42,7 +42,15 @@
             }
         ],
         "slug": "church-of-lazi",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q44452718.jpg",
+            "file": "Lazi Church Historical Marker.jpg",
+            "author": "Bap Flores",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Lazi_Church_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q50413542": {
         "qid": "Q50413542",
@@ -88,6 +96,14 @@
             }
         ],
         "slug": "church-of-siquijor",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q50413542.jpg",
+            "file": "Simbahan ng Siquijor NHI historical marker.jpg",
+            "author": "Photo: FroyAgta; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Simbahan_ng_Siquijor_NHI_historical_marker.jpg",
+            "kind": "marker"
+        }
     }
 }

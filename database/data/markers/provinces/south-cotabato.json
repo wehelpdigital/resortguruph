@@ -44,7 +44,15 @@
             }
         ],
         "slug": "gen-paulino-santos",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28923203.jpg",
+            "file": "Monument of Gen. Paulino Santos.jpg",
+            "author": "Thecl2499",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Monument_of_Gen._Paulino_Santos.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q28937921": {
         "qid": "Q28937921",
@@ -90,6 +98,14 @@
             }
         ],
         "slug": "burial-site-of-the-seventeen-filipino-martyrs-of-koronadal",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28937921.jpg",
+            "file": "17 martyrs of Koronadal historical marker - PIA XII (cropped).jpg",
+            "author": "Philippine Information Agency",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:17_martyrs_of_Koronadal_historical_marker_-_PIA_XII_(cropped).jpg",
+            "kind": "marker"
+        }
     }
 }

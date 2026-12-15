@@ -979,7 +979,15 @@
             }
         ],
         "slug": "church-of-mauban",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q24849479.jpg",
+            "file": "Main entrance of Mauban Church with historical marker.jpg",
+            "author": "Lawrence Ruiz (Epi Fabonan III)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Main_entrance_of_Mauban_Church_with_historical_marker.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q55299427": {
         "qid": "Q55299427",
@@ -1026,7 +1034,15 @@
             }
         ],
         "slug": "horacio-de-la-costa-sj",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55299427.jpg",
+            "file": "Horacio de la Costa, S.J. historical marker vicinity Mauban.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Horacio_de_la_Costa,_S.J._historical_marker_vicinity_Mauban.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q24702677": {
         "qid": "Q24702677",
@@ -1073,7 +1089,15 @@
             }
         ],
         "slug": "manuel-s-enverga",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q24702677.jpg",
+            "file": "Manuel S. Enverga historical marker (cropped).jpg",
+            "author": "Photo: Lawrence Ruiz (Epi Fabonan III); perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Manuel_S._Enverga_historical_marker_(cropped).jpg",
+            "kind": "marker"
+        }
     },
     "Q24702672": {
         "qid": "Q24702672",
@@ -1119,7 +1143,15 @@
             }
         ],
         "slug": "rizal-hill-park",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q24702672.jpg",
+            "file": "Rizal 1925 Monument of Mauban.JPG",
+            "author": "Joelaldor",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Rizal_1925_Monument_of_Mauban.JPG",
+            "kind": "vicinity"
+        }
     },
     "Q55298469": {
         "qid": "Q55298469",
@@ -1164,7 +1196,15 @@
             }
         ],
         "slug": "the-town-of-mauban",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55298469.jpg",
+            "file": "1984-NHI-Ang Bayan ng Mauban.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:1984-NHI-Ang_Bayan_ng_Mauban.png",
+            "kind": "marker"
+        }
     },
     "Q52145135": {
         "qid": "Q52145135",
@@ -1253,7 +1293,15 @@
             }
         ],
         "slug": "church-of-sariaya",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q24702093.jpg",
+            "file": "Church of Sariaya HRMC historical marker.jpg",
+            "author": "Photo: Ralff Nestor Nacor; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Church_of_Sariaya_HRMC_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q24705272": {
         "qid": "Q24705272",
@@ -1298,7 +1346,15 @@
             }
         ],
         "slug": "gala-rodriguez-house",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q24705272.jpg",
+            "file": "Historical Marker Gala-Rodriguez House.jpg",
+            "author": "Zernan2014",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Historical_Marker_Gala-Rodriguez_House.jpg",
+            "kind": "marker"
+        }
     },
     "Q136498899": {
         "qid": "Q136498899",
@@ -1387,7 +1443,15 @@
             }
         ],
         "slug": "natalio-enriquez-house",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q24715649.jpg",
+            "file": "Natalio Enriquez House NHI historical marker.jpg",
+            "author": "Photo: Andre Ryan Maceda; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Natalio_Enriquez_House_NHI_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q55313864": {
         "qid": "Q55313864",
@@ -1434,7 +1498,15 @@
             }
         ],
         "slug": "rodriguez-house",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55313864.jpg",
+            "file": "Entrance to Catalino Rodriguez House.JPG",
+            "author": "Ramiltibayan",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_Catalino_Rodriguez_House.JPG",
+            "kind": "vicinity"
+        }
     },
     "Q65088157": {
         "qid": "Q65088157",
@@ -1479,7 +1551,15 @@
             }
         ],
         "slug": "apolinario-dela-cruz",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q65088157.jpg",
+            "file": "Apolinario dela Cruz historical marker (Tayabas).webp",
+            "author": "Photo: Nick Coros; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Apolinario_dela_Cruz_historical_marker_(Tayabas).webp",
+            "kind": "marker"
+        }
     },
     "Q136538324": {
         "qid": "Q136538324",
@@ -1524,7 +1604,15 @@
             }
         ],
         "slug": "basilica-of-tayabas",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q136538324.jpg",
+            "file": "2025-NHC-Basilika ng Tayabas.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2025-NHC-Basilika_ng_Tayabas.png",
+            "kind": "marker"
+        }
     },
     "Q24702493": {
         "qid": "Q24702493",
@@ -1570,7 +1658,15 @@
             }
         ],
         "slug": "casa-de-comunidad-de-tayabas",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q24702493.jpg",
+            "file": "Entrance of Casa Comunidad de Tayabas with an Angel Exhibit decorative arch.jpg",
+            "author": "Ramon FVelasquez",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Entrance_of_Casa_Comunidad_de_Tayabas_with_an_Angel_Exhibit_decorative_arch.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q24711215": {
         "qid": "Q24711215",
@@ -1617,7 +1713,15 @@
             }
         ],
         "slug": "malagonlong-bridge",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q24711215.jpg",
+            "file": "Malagonlong Bridge marker (Tayabas-Pagbilao Road, Tayabas, Quezon; 10-08-2022).jpg",
+            "author": "Patrickroque01",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Malagonlong_Bridge_marker_(Tayabas-Pagbilao_Road,_Tayabas,_Quezon;_10-08-2022).jpg",
+            "kind": "vicinity"
+        }
     },
     "Q24702458": {
         "qid": "Q24702458",
@@ -1664,7 +1768,15 @@
             }
         ],
         "slug": "tayabas",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q24702458.jpg",
+            "file": "Tayabasjf0310 09.JPG",
+            "author": "Ramon FVelasquez",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Tayabasjf0310_09.JPG",
+            "kind": "vicinity"
+        }
     },
     "Q76855927": {
         "qid": "Q76855927",
@@ -1754,7 +1866,15 @@
             }
         ],
         "slug": "claro-recto-y-mayo",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q52144815.jpg",
+            "file": "Claro Mayo y Recto (1890 - 1960) NHCP Historical Marker.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Claro_Mayo_y_Recto_(1890_-_1960)_NHCP_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q24882639": {
         "qid": "Q24882639",
@@ -1801,7 +1921,15 @@
             }
         ],
         "slug": "don-placido-escudero-dam",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q24882639.jpg",
+            "file": "Arsenio Escudero Hydroelectric Power Plant - NHCP.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Arsenio_Escudero_Hydroelectric_Power_Plant_-_NHCP.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q44949419": {
         "qid": "Q44949419",
@@ -1852,6 +1980,14 @@
             }
         ],
         "slug": "villa-escudero",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q44949419.jpg",
+            "file": "1984-NHI-Villa Escudero-Tagalog.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:1984-NHI-Villa_Escudero-Tagalog.png",
+            "kind": "marker"
+        }
     }
 }

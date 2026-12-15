@@ -44,7 +44,15 @@
             }
         ],
         "slug": "battle-of-bud-dajo",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28942530.jpg",
+            "file": "2006-NHI-Labanan sa Bud Dajo-Surroundings.jpg",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2006-NHI-Labanan_sa_Bud_Dajo-Surroundings.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q28942537": {
         "qid": "Q28942537",
@@ -91,6 +99,14 @@
             }
         ],
         "slug": "princess-tarhata-kiram",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28942537.jpg",
+            "file": "1984-NHI-Prinsesa Tarhata Kiram-Surroundings.jpg",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:1984-NHI-Prinsesa_Tarhata_Kiram-Surroundings.jpg",
+            "kind": "vicinity"
+        }
     }
 }

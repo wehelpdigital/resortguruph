@@ -44,7 +44,15 @@
             }
         ],
         "slug": "battle-of-the-sibuyan-sea",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q54961086.jpg",
+            "file": "Labanan sa Karagatan ng Sibuyan historical marker 2.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Labanan_sa_Karagatan_ng_Sibuyan_historical_marker_2.jpg",
+            "kind": "marker"
+        }
     },
     "Q56876845": {
         "qid": "Q56876845",
@@ -91,7 +99,15 @@
             }
         ],
         "slug": "gabriel-fabella",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q56876845.jpg",
+            "file": "Gabriel Fabella historical marker (cropped).jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Gabriel_Fabella_historical_marker_(cropped).jpg",
+            "kind": "marker"
+        }
     },
     "Q55002863": {
         "qid": "Q55002863",

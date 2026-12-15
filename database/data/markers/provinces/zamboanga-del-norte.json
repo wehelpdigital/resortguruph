@@ -54,7 +54,15 @@
             }
         ],
         "slug": "casa-real",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28878285.jpg",
+            "file": "Casa Real Marker.jpg",
+            "author": "Iamjepoi",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Casa_Real_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q28912601": {
         "qid": "Q28912601",
@@ -100,7 +108,15 @@
             }
         ],
         "slug": "dapitan-park",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28912601.jpg",
+            "file": "Liwasan ng Dapitan historical marker 08.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Liwasan_ng_Dapitan_historical_marker_08.jpg",
+            "kind": "marker"
+        }
     },
     "Q28927475": {
         "qid": "Q28927475",
@@ -147,7 +163,15 @@
             }
         ],
         "slug": "dr-jose-rizal",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28927475.jpg",
+            "file": "Where Rizal Left for Manila historical marker.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Where_Rizal_Left_for_Manila_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q45058955": {
         "qid": "Q45058955",
@@ -194,7 +218,15 @@
             }
         ],
         "slug": "dr-jose-rizal-memorial-hospital",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q45058955.jpg",
+            "file": "Dr. Jose Rizal Memorial Hospital Historical Marker.jpg",
+            "author": "Jonathan Blaza",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Dr._Jose_Rizal_Memorial_Hospital_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q130533926": {
         "qid": "Q130533926",
@@ -284,7 +316,15 @@
             }
         ],
         "slug": "jose-rizal",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28877396.jpg",
+            "file": "Jose Rizal Historical Marker.jpg",
+            "author": "Jonathan Blaza",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Jose_Rizal_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q28927264": {
         "qid": "Q28927264",
@@ -334,7 +374,15 @@
             }
         ],
         "slug": "jose-rizal-at-dapitan-church",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28927264.jpg",
+            "file": "St. James Church Historical Marker.jpg",
+            "author": "Jonathan Blaza",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:St._James_Church_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q28927536": {
         "qid": "Q28927536",
@@ -391,7 +439,15 @@
             }
         ],
         "slug": "site-where-rizal-landed",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28927536.jpg",
+            "file": "Dito Lumunsad si Rizal Historical Marker.jpg",
+            "author": "Jonathan Blaza",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Dito_Lumunsad_si_Rizal_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q28877414": {
         "qid": "Q28877414",
@@ -438,7 +494,15 @@
             }
         ],
         "slug": "the-old-town-of-dapitan",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28877414.jpg",
+            "file": "Ang Lumang Bayan ng Dapitan Historical Marker.jpg",
+            "author": "Jonathan Blaza",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Ang_Lumang_Bayan_ng_Dapitan_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q28927495": {
         "qid": "Q28927495",
@@ -493,7 +557,15 @@
             }
         ],
         "slug": "the-visit-of-valenzuela-in-dapitan",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28927495.jpg",
+            "file": "Ang Pagdalaw ni Valenzuela sa Dapitan Historical Marker.jpg",
+            "author": "Jonathan Blaza",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Ang_Pagdalaw_ni_Valenzuela_sa_Dapitan_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q28927514": {
         "qid": "Q28927514",
@@ -545,7 +617,15 @@
             }
         ],
         "slug": "farm-of-jose-rizal",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28927514.jpg",
+            "file": "Rizal Farm historical marker.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Rizal_Farm_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q106762966": {
         "qid": "Q106762966",
@@ -590,6 +670,14 @@
             }
         ],
         "slug": "kipit-quincentennial",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q106762966.jpg",
+            "file": "Kipit quincentennial historical marker - NQC.jpg",
+            "author": "National Quincentennial Committee",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Kipit_quincentennial_historical_marker_-_NQC.jpg",
+            "kind": "vicinity"
+        }
     }
 }

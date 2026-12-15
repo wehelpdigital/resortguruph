@@ -49,7 +49,15 @@
             }
         ],
         "slug": "bamban-philippine-nationhood-trail",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q127059174.jpg",
+            "file": "Bamban Municipal Library, Tarlac, Jul 2024.jpg",
+            "author": "Ralff Nestor Nacor",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Bamban_Municipal_Library,_Tarlac,_Jul_2024.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q56072024": {
         "qid": "Q56072024",
@@ -96,7 +104,15 @@
             }
         ],
         "slug": "carlos-p-romulo",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q56072024.jpg",
+            "file": "Carlos P. Romulo NHCP Marker - Camiling, Tarlac.jpg",
+            "author": "Bap Flores",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Carlos_P._Romulo_NHCP_Marker_-_Camiling,_Tarlac.jpg",
+            "kind": "marker"
+        }
     },
     "Q44453303": {
         "qid": "Q44453303",
@@ -146,7 +162,15 @@
             }
         ],
         "slug": "capas-concentration-camp",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q44453303.jpg",
+            "file": "Capas Concentratrion Camp historical marker.jpg",
+            "author": "Photo: Ramon FVelasquez; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Capas_Concentratrion_Camp_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q44454498": {
         "qid": "Q44454498",
@@ -198,7 +222,15 @@
             }
         ],
         "slug": "death-march",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q44454498.jpg",
+            "file": "Death March April 1942 historical marker.jpg",
+            "author": "Photo: Judgefloro; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Death_March_April_1942_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q137452625": {
         "qid": "Q137452625",
@@ -242,7 +274,15 @@
             }
         ],
         "slug": "concepcion-presidencia-building",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q137452625.jpg",
+            "file": "Concepcion Presidencia Building historical marker - NHCP.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Concepcion_Presidencia_Building_historical_marker_-_NHCP.jpg",
+            "kind": "marker"
+        }
     },
     "Q105275683": {
         "qid": "Q105275683",
@@ -289,7 +329,15 @@
             }
         ],
         "slug": "servillano-aquino",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q105275683.jpg",
+            "file": "2021-NHC-Servillano Aquino-Surroundings.jpg",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2021-NHC-Servillano_Aquino-Surroundings.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q55364934": {
         "qid": "Q55364934",
@@ -350,7 +398,15 @@
             }
         ],
         "slug": "the-home-of-the-aquino-family",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55364934.jpg",
+            "file": "Ang Tahanan ng Pamilyang Aquino NHCP Historical Marker.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Ang_Tahanan_ng_Pamilyang_Aquino_NHCP_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q108571318": {
         "qid": "Q108571318",
@@ -397,7 +453,15 @@
             }
         ],
         "slug": "francisco-makabulos",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q108571318.jpg",
+            "file": "Francisco Makabulos (1871 - 1922) NHCP Historical Marker and Statue, La Paz Tarlac.jpg",
+            "author": "Ryomaandres",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Francisco_Makabulos_(1871_-_1922)_NHCP_Historical_Marker_and_Statue,_La_Paz_Tarlac.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q57977850": {
         "qid": "Q57977850",
@@ -448,7 +512,15 @@
             }
         ],
         "slug": "house-of-makabulos",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q57977850.jpg",
+            "file": "Bahay ni Makabulos NHCP historical marker.jpg",
+            "author": "Photo: Ramon FVelasquez; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Bahay_ni_Makabulos_NHCP_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q55371728": {
         "qid": "Q55371728",
@@ -495,7 +567,15 @@
             }
         ],
         "slug": "capital-of-the-republic-of-the-philippines",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55371728.jpg",
+            "file": "2024-NHC-Kabisera ng Republika ng Pilipinas, Tarlac, Tarlac.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2024-NHC-Kabisera_ng_Republika_ng_Pilipinas,_Tarlac,_Tarlac.png",
+            "kind": "marker"
+        }
     },
     "Q127079741": {
         "qid": "Q127079741",
@@ -539,7 +619,15 @@
             }
         ],
         "slug": "capitol-of-tarlac",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q127079741.jpg",
+            "file": "Kapitolyo ng Tarlac NHCP Historical Marker.jpg",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Kapitolyo_ng_Tarlac_NHCP_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q113080825": {
         "qid": "Q113080825",
@@ -584,7 +672,15 @@
             }
         ],
         "slug": "cathedral-of-tarlac",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q113080825.jpg",
+            "file": "NHC-2O22-Katedral ng Tarlac.jpg",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:NHC-2O22-Katedral_ng_Tarlac.jpg",
+            "kind": "marker"
+        }
     },
     "Q55356146": {
         "qid": "Q55356146",
@@ -631,7 +727,15 @@
             }
         ],
         "slug": "corazon-c-aquino",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55356146.jpg",
+            "file": "Cory Aquino Monument, Tarlac City, Jul 2024.jpg",
+            "author": "Ralff Nestor Nacor",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Cory_Aquino_Monument,_Tarlac_City,_Jul_2024.jpg",
+            "kind": "vicinity"
+        }
     },
     "Q55374226": {
         "qid": "Q55374226",
@@ -678,7 +782,15 @@
             }
         ],
         "slug": "francisco-makabulos-tarlac-city",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55374226.jpg",
+            "file": "Francisco Makabulos historical marker (Tarlac City).jpg",
+            "author": "Photo: Judgefloro; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Francisco_Makabulos_historical_marker_(Tarlac_City).jpg",
+            "kind": "marker"
+        }
     },
     "Q56490835": {
         "qid": "Q56490835",
@@ -723,7 +835,15 @@
             }
         ],
         "slug": "jose-rizal",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q56490835.jpg",
+            "file": "Jose Rizal 1861-1896 Tarlak, Tarlak NHCP Historical Marker.png",
+            "author": "Kej Andrés (Ryomaandres)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Jose_Rizal_1861-1896_Tarlak,_Tarlak_NHCP_Historical_Marker.png",
+            "kind": "marker"
+        }
     },
     "Q69504489": {
         "qid": "Q69504489",
@@ -770,7 +890,15 @@
             }
         ],
         "slug": "tarlac",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q69504489.jpg",
+            "file": "1975-NHI-Tarlac.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:1975-NHI-Tarlac.png",
+            "kind": "marker"
+        }
     },
     "Q126960304": {
         "qid": "Q126960304",
@@ -822,6 +950,14 @@
             }
         ],
         "slug": "tarlac-philippine-nationhood-trail",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q126960304.jpg",
+            "file": "2024-NHC-Tarlac.png",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:2024-NHC-Tarlac.png",
+            "kind": "marker"
+        }
     }
 }

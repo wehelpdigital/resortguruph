@@ -188,6 +188,8 @@ class HistoricalMarkers
         $thumb = str_replace('/rg-media/markers/', '/rg-media/markers/thumbs/', $p['src']);
         // Commons artists often start with "Photo:" themselves
         $p['author'] = trim((string) preg_replace('~^\s*Photo:\s*~i', '', (string) ($p['author'] ?? ''))) ?: 'Unknown author';
+        // year ranges and asides in Commons author names read with a hyphen, not a long dash
+        $p['author'] = (string) preg_replace(['~(\d)\s*[\x{2013}\x{2014}]\s*(\d)~u', '~\s*[\x{2013}\x{2014}]\s*~u'], ['$1-$2', ', '], $p['author']);
         return $p + [
             'thumb' => GuideHtml::usable($thumb) ? $thumb : $p['src'],
             'alt' => ($p['kind'] ?? '') === 'vicinity' ? 'The site of the ' . $title . ' historical marker, ' . self::place($m) : 'The ' . $title . ' historical marker, ' . self::place($m),

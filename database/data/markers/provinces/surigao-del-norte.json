@@ -41,7 +41,15 @@
             }
         ],
         "slug": "church-of-del-carmen",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q137858630.jpg",
+            "file": "NHCP Historical Marker of Nuestra Sra. del Carmen Parish Church, Del Carmen, Siargao Island, Surigao del Norte, Philippines.jpg",
+            "author": "Joelaldor",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:NHCP_Historical_Marker_of_Nuestra_Sra._del_Carmen_Parish_Church,_Del_Carmen,_Siargao_Island,_Surigao_del_Norte,_Philippines.jpg",
+            "kind": "marker"
+        }
     },
     "Q124813366": {
         "qid": "Q124813366",
@@ -130,6 +138,14 @@
             }
         ],
         "slug": "site-of-the-first-raising-of-the-philippine-flag-in-mindanao",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q28923507.jpg",
+            "file": "First Raising of the Philippine Flag in Mindanao historical marker 2.jpg",
+            "author": "Roel Balingit",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:First_Raising_of_the_Philippine_Flag_in_Mindanao_historical_marker_2.jpg",
+            "kind": "vicinity"
+        }
     }
 }

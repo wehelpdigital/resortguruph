@@ -187,7 +187,15 @@
             }
         ],
         "slug": "cathedral-of-maasin",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q29018590.jpg",
+            "file": "Maasin Cathedral Historical Marker.jpg",
+            "author": "Juca Munda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Maasin_Cathedral_Historical_Marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q106363525": {
         "qid": "Q106363525",
@@ -281,7 +289,15 @@
             }
         ],
         "slug": "oppus-ancestral-house",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q53996688.jpg",
+            "file": "Oppus Ancestral House (Southern Leyte Provincial Library) (cropped).jpg",
+            "author": "Juca Munda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Oppus_Ancestral_House_(Southern_Leyte_Provincial_Library)_(cropped).jpg",
+            "kind": "marker"
+        }
     },
     "Q76396520": {
         "qid": "Q76396520",
@@ -326,6 +342,14 @@
             }
         ],
         "slug": "first-mass-in-the-philippines-padre-burgos",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q76396520.jpg",
+            "file": "First Mass in the Philippines.jpg",
+            "author": "Andre Ryan Maceda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:First_Mass_in_the_Philippines.jpg",
+            "kind": "marker"
+        }
     }
 }

@@ -44,7 +44,15 @@
             }
         ],
         "slug": "castillejos",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55723617.jpg",
+            "file": "Castillejos PHC historical marker.jpg",
+            "author": "Photo: Judgefloro; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Castillejos_PHC_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q55721704": {
         "qid": "Q55721704",
@@ -95,7 +103,15 @@
             }
         ],
         "slug": "home-of-the-magsaysays",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55721704.jpg",
+            "file": "RamonMagsaysayjf7462 01.JPG",
+            "author": "Ramon FVelasquez",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:RamonMagsaysayjf7462_01.JPG",
+            "kind": "vicinity"
+        }
     },
     "Q55383636": {
         "qid": "Q55383636",
@@ -147,7 +163,15 @@
             }
         ],
         "slug": "iba",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55383636.jpg",
+            "file": "Iba PHC historical marker.jpg",
+            "author": "Photo: Ramon FVelasquez; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Iba_PHC_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q55383578": {
         "qid": "Q55383578",
@@ -194,7 +218,15 @@
             }
         ],
         "slug": "provincial-building-of-zambales",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55383578.jpg",
+            "file": "Provincial Building of Zambales PHC historical marker.jpg",
+            "author": "Photo: Ramon FVelasquez; perspective correction: Eugene Alvin Villar (seav)",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Provincial_Building_of_Zambales_PHC_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q55721532": {
         "qid": "Q55721532",
@@ -241,7 +273,15 @@
             }
         ],
         "slug": "ramon-magsaysay",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55721532.jpg",
+            "file": "Ramon Magsaysay historical marker at Iba, Zambales.jpg",
+            "author": "Ramon FVelasquez",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Ramon_Magsaysay_historical_marker_at_Iba,_Zambales.jpg",
+            "kind": "marker"
+        }
     },
     "Q55383208": {
         "qid": "Q55383208",
@@ -331,7 +371,15 @@
             }
         ],
         "slug": "naval-base-of-subic-bay",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55100819.jpg",
+            "file": "Naval Base of Subic Bay historical marker 03.jpg",
+            "author": "National Historical Commission of the Philippines",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Naval_Base_of_Subic_Bay_historical_marker_03.jpg",
+            "kind": "marker"
+        }
     },
     "Q55365894": {
         "qid": "Q55365894",
@@ -378,7 +426,15 @@
             }
         ],
         "slug": "san-antonio",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55365894.jpg",
+            "file": "San Antonio (Pamisaraoan) historical marker.jpg",
+            "author": "Office of the Mayor, Municipality of San Antonio (2022–2025 term of Dr. Edzel L. Lonzanida)",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:San_Antonio_(Pamisaraoan)_historical_marker.jpg",
+            "kind": "marker"
+        }
     },
     "Q55365118": {
         "qid": "Q55365118",
@@ -425,7 +481,15 @@
             }
         ],
         "slug": "teodoro-r-yangco",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q55365118.jpg",
+            "file": "Teodoro Yangco Monument & Marker in front of the San Antonio Town Hall in Zambales (cropped).jpg",
+            "author": "Ramon FVelasquez",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Teodoro_Yangco_Monument_%26_Marker_in_front_of_the_San_Antonio_Town_Hall_in_Zambales_(cropped).jpg",
+            "kind": "marker"
+        }
     },
     "Q78833435": {
         "qid": "Q78833435",
@@ -472,6 +536,14 @@
             }
         ],
         "slug": "philippine-merchant-marine-academy",
-        "photo": null
+        "photo": {
+            "src": "/storage/rg-media/markers/q78833435.jpg",
+            "file": "Philippine Merchant Marine Academy (1820) historical marker 2.jpg",
+            "author": "Carlo Joseph Moskito",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Philippine_Merchant_Marine_Academy_(1820)_historical_marker_2.jpg",
+            "kind": "vicinity"
+        }
     }
 }
