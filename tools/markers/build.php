@@ -169,6 +169,11 @@ foreach ($by['coord'] ?? [] as $qid => $rows) {
         if (!isset($r['inscription'])) continue;
         $lang = $r['inscription']['xml:lang'] ?? '';
         $text = cleanText($v($r, 'inscription'));
+        // a few texts carry the wrong language tag on Wikidata (Filipino tagged English and back)
+        $fil = preg_match_all('~\b(ng|mga|sa|ang|na|at|noong|si|ni|kay|ay)\b~iu', $text);
+        $eng = preg_match_all('~\b(the|of|and|was|in|to|by|on|for|with)\b~iu', $text);
+        if ($lang === 'en' && $fil >= 8 && $fil > 2 * $eng) $lang = 'tl';
+        elseif ($lang === 'tl' && $eng >= 10 && $fil <= 1) $lang = 'en';
         if ($text !== '') $ins[md5($text)] = ['lang' => $lang, 'language' => LANGS[$lang] ?? $lang, 'text' => $text];
     }
     $ins = array_values($ins);

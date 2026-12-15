@@ -84,9 +84,9 @@
     $srcLabel = function (string $u): string {
         $host = preg_replace('~^www\.~', '', (string) parse_url($u, PHP_URL_HOST));
         $path = rawurldecode((string) parse_url($u, PHP_URL_PATH));
-        if (preg_match('~(^|\.)wikipedia\.org$~', $host) && preg_match('~/wiki/(.+)$~', $path, $mm)) return str_replace('_', ' ', $mm[1]) . ', Wikipedia';
+        if (preg_match('~(^|\.)wikipedia\.org$~', $host) && preg_match('~/wiki/(.+)$~', $path, $mm)) return preg_replace('~\s*[\x{2013}\x{2014}]\s*~u', ' and ', str_replace('_', ' ', $mm[1])) . ', Wikipedia';
         $path = trim($path, '/');
-        return $host . ($path !== '' ? '/' . \Illuminate\Support\Str::limit($path, 60, '...') : '');
+        return $host . ($path !== '' ? '/' . \Illuminate\Support\Str::limit(preg_replace('~[\x{2013}\x{2014}]~u', '-', $path), 60, '...') : '');
     };
     $titleFor = function (string $lang) use ($m) {
         foreach ($m['titles'] ?? [] as $t) if (($t['lang'] ?? '') === $lang) return $t;
