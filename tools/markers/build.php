@@ -122,7 +122,9 @@ function nameFromLabel(?string $label): string
 /** Names and titles without long dashes (house style): "Lalloc–Nueva Segovia" -> "Lalloc-Nueva Segovia". */
 function noDash(string $s): string
 {
-    return trim(preg_replace(['~\s+[\x{2013}\x{2014}]\s+~u', '~[\x{2013}\x{2014}]~u'], [' - ', '-'], $s));
+    $s = trim(preg_replace(['~\s+[\x{2013}\x{2014}]\s+~u', '~[\x{2013}\x{2014}]~u'], [' - ', '-'], $s));
+    // a life span whose dash was lost on Wikidata ("(18691964)")
+    return (string) preg_replace('~\((1[5-9]\d\d|20\d\d)(1[5-9]\d\d|20\d\d)\)~', '($1-$2)', $s);
 }
 function fileName(string $url): string
 {
