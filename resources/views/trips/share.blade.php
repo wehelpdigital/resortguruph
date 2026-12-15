@@ -28,6 +28,18 @@
     @if(!$trip->is_public)
         <p class="mb-6 rounded-xl bg-amber-50 border border-amber-200 p-3 text-sm text-amber-900">Only you can see this page. Turn on the share link in the planner to share it.</p>
     @endif
+    {{-- a signed-in traveler (not the owner) can copy the plan to their own trips (CommunityController::copy) --}}
+    @auth
+        @if($trip->owner_id !== auth()->id() && $trip->is_public && !$trip->community_blocked)
+            <div class="mb-8 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white p-4">
+                <p class="text-sm text-slate-600">Like this plan? Copy it to your trips, then set your dates and change what you like.</p>
+                <div class="flex flex-wrap gap-2">
+                    @if(request('from') === 'community')<a href="{{ route('dashboard.community') }}" class="rg-btn rg-btn--outline">Back to community trips</a>@endif
+                    <form action="{{ route('dashboard.community.copy', $trip) }}" method="POST">@csrf<button class="rg-btn rg-btn--coral">Copy to my trips</button></form>
+                </div>
+            </div>
+        @endif
+    @endauth
     @foreach($byDay as $d => $items)
         @continue($d === 0 || !$items && empty($plan['days'][$d]))
         @php $dp = $plan['days'][$d] ?? []; $date = $trip->dayDate($d); @endphp

@@ -1,7 +1,7 @@
 {{-- The map of a Trace History page: sea, a degree grid, the provinces in `land` as one path, and
      empty layers the map script (history/engine) fills with labels, route lines, pins and the tag.
      Params: land ['d', 'labels'], view [x0, y0, x1, y1] (first view), label (aria), bar (bool: the
-     stop-by-stop bar), cls (extra class). --}}
+     stop-by-stop bar), cls (extra class), fitLabel / fitTitle (the "show all" button). --}}
 @php
     use App\Services\HistoryTrails;
 
@@ -28,7 +28,7 @@
     <div class="ht-zoom" data-ht-ctl>
         <button type="button" data-ht-zoom="in" aria-label="Zoom in">{!! $i('<path d="M12 5v14M5 12h14"/>') !!}</button>
         <button type="button" data-ht-zoom="out" aria-label="Zoom out">{!! $i('<path d="M5 12h14"/>') !!}</button>
-        <button type="button" data-ht-zoom="fit" aria-label="{{ !empty($bar) ? 'Show the whole trail' : 'Show every trail' }}" title="{{ !empty($bar) ? 'Whole trail' : 'Every trail' }}">{!! $i('<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>') !!}</button>
+        <button type="button" data-ht-zoom="fit" aria-label="{{ $fitLabel ?? (!empty($bar) ? 'Show the whole trail' : 'Show every trail') }}" title="{{ $fitTitle ?? (!empty($bar) ? 'Whole trail' : 'Every trail') }}">{!! $i('<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>') !!}</button>
     </div>
     @if(!empty($bar))
         <div class="ht-bar" data-ht-ctl>

@@ -1,0 +1,475 @@
+{
+    "slug": "cordillera-highlands-history",
+    "kind": "places",
+    "h1": "History of the Cordillera Highlands",
+    "meta_title": "Cordillera History Trail: Rice Terraces, Mummies, Missions",
+    "meta_description": "Eleven places in the history of the Cordillera highlands: Kabayan's mummies, Sagada's coffins, the rice terraces, Spain's gold hunts, Bontoc and batok.",
+    "card_title": "Cordillera highlands history",
+    "card_blurb": "Mummy caves, hanging coffins and rice terraces, Spain's gold expeditions, American-era missions and the living art of batok, on one map.",
+    "era": "Pre-colonial times to the present",
+    "period": "Before 1620 to the present",
+    "theme": "early",
+    "checked": "December 2026",
+    "hero_photo": "/storage/rg-media/places/maligcong-rice-terraces-bontoc.jpg",
+    "intro": "The Gran Cordillera Central, the mountain spine of northern Luzon, is home to the peoples often grouped together as Igorot: the Ibaloi, Kankanaey, Bontoc, Ifugao, Kalinga and others. Their history is written into the land, in rice terraces built and kept up over generations, in burial caves and cliffs where the dead were laid, and in villages that kept their own ways while Spain held the lowlands below.\n\nThis page follows that history across the map. It starts with the burial places of Kabayan and Sagada and the terraces of Ifugao and Bontoc, goes on to Spain's gold expeditions of the 1620s and the military posts it set up two centuries later, then to the American period of new provinces, missions and schools, and ends in Buscalan, where the old art of hand-tapped tattooing is still practised.\n\nThese are living communities. The terraces are working farms, the caves and cliffs hold the ancestors of families who live nearby, and several towns set their own rules for visitors. Each stop says what a visitor finds today and, where the sources give them, the local rules; the age of the terraces, which is argued over, has its own section below.",
+    "highlights": [
+        {
+            "big": "1624",
+            "label": "Quirante's expedition, Spain's last attempt to seize the Benguet gold mines"
+        },
+        {
+            "big": "1973",
+            "label": "Mummy caves of Kabayan, Sagada and Alab declared National Cultural Treasures"
+        },
+        {
+            "big": "1995",
+            "label": "Ifugao terraces inscribed by UNESCO, its first cultural landscape"
+        },
+        {
+            "big": "1904",
+            "label": "Episcopal mission founded at Sagada"
+        }
+    ],
+    "stops": [
+        {
+            "name": "Kabayan Mummy Burial Caves and the National Museum, Kabayan",
+            "town": "Kabayan",
+            "province": "Benguet",
+            "lat": 16.55,
+            "lng": 120.75,
+            "coord_note": "Wikipedia infobox for the Kabayan Mummies (16°33′N 120°45′E), a rounded position for the burial caves; the coordinator may geocode the National Museum branch in the town instead",
+            "date": "Dating debated: from about 1200 to 1500 CE in some studies, the 18th and 19th centuries in others",
+            "year": null,
+            "title": "The fire mummies of the Ibaloi",
+            "story": "The Ibaloi of Benguet once preserved some of their dead by slow drying. The dying person was given a very salty drink; after death the body was washed and seated over a fire to dry, tobacco smoke was blown into the mouth to dry the organs, and herbs were rubbed into the skin before the body was laid in a pine coffin in a rock shelter, cave or niche. The process took from 60 days to two years, depending on the family's standing. When it was practised is debated: some scientists date the mummies to between 1200 and 1500 CE and others much earlier, while a 2019 SunStar report places the practice between the 18th and the late 19th century. Presidential Decree 260 of 1 August 1973 declared the mummy caves of Kabayan, Sagada and Alab National Cultural Treasures.",
+            "today": "The National Museum manages the caves and keeps a branch in Kabayan with female mummies, objects used in death rites and the plants used in mummification; in May 2024 it announced the rehabilitation of this site. Timbac cave has been sealed since 2016 for research and to slow the mummies' decay, photography and touching are not allowed inside the caves, and some caves are a four to five hour hike away.",
+            "people": [],
+            "source": [
+                1,
+                2
+            ]
+        },
+        {
+            "name": "Echo Valley hanging coffins",
+            "town": "Sagada",
+            "province": "Mountain Province",
+            "lat": 17.08072,
+            "lng": 120.90579,
+            "coord_note": "No coordinates found for Echo Valley; Sagada's town centre is at 17.0842, 120.9008 (Wikipedia infobox for Sagada). The coordinator should geocode Echo Valley, Sagada. Position from an OpenStreetMap search: Echo Valley, Dao-angan, Dagdag, Sagada, Mountain Province, Cordillera Administrative Region, 2619, Philippines.",
+            "date": "Before the 20th century to 2010",
+            "year": null,
+            "title": "Coffins on the cliffs",
+            "story": "Before the missionaries came in the early 20th century, the people of Sagada preferred to lay their dead in coffins hung on cliff faces or wedged into the mouths of caves rather than in the ground. Traditional belief links caves and high places with the spirit's passage to the world of the ancestors, and the height also kept the remains safe from animals and floods. The elderly often carved their own coffins from hollowed logs. Sagada's tourism office says the custom died out completely in 2010.",
+            "today": "Coffins can still be seen on the cliffs of Echo Valley. Since December 2018 the town has required visitors to register at its Tourist Information Office and to visit its tour sites only with a guide from an accredited local association, at one guide to ten visitors. These are the graves of families who still live in Sagada, so the coffins are left untouched.",
+            "people": [],
+            "source": [
+                3,
+                4,
+                5
+            ],
+            "photo_name": "echo valley and the hanging coffins|sagada",
+            "photo": "/storage/rg-media/places/echo-valley-and-the-hanging-coffins-sagada.jpg"
+        },
+        {
+            "name": "Nagacadan Rice Terraces",
+            "town": "Kiangan",
+            "province": "Ifugao",
+            "lat": 16.77525,
+            "lng": 121.06305,
+            "coord_note": "No coordinates found; the cluster is at Nagacadan, Kiangan. The coordinator should geocode it. Position from an OpenStreetMap search: Nagacadan, Kiangan, Ifugao, Cordillera Administrative Region, Philippines.",
+            "date": "Age debated; inscribed by UNESCO in 1995",
+            "year": null,
+            "title": "Two rows of terraces and the question of age",
+            "story": "Nagacadan is one of the five clusters of Ifugao terraces inscribed on the UNESCO World Heritage List in 1995, the first property in the list's cultural landscape category, and UNESCO describes it as two distinct ascending rows of terraces divided by a river. Its town, Kiangan, is also where archaeologists have tested the old claim that the terraces are 2,000 years old. The Ifugao Archaeological Project, digging at Old Kiyyangan, a village settled about 1,000 years ago, found the earliest rice remains in terrace soils about 675 years old and a marked rise between 470 and 530 years ago, and links the spread of wet-rice terraces there to the time of Spanish arrival. The National Museum's Archaeology Division disagreed in 2017; the debate is set out in a section below.",
+            "today": "The terraces are still farmed. UNESCO put the property on its List of World Heritage in Danger in 2001 and took it off in 2012, after the country improved their conservation. Kiangan's World War II shrine is on the World War II page.",
+            "people": [
+                "Stephen Acabado"
+            ],
+            "source": [
+                6,
+                7,
+                8
+            ],
+            "photo_name": "nagacadan rice terraces|kiangan",
+            "approx": true,
+            "photo": "/storage/rg-media/places/nagacadan-rice-terraces-kiangan.jpg"
+        },
+        {
+            "name": "Hapao Rice Terraces",
+            "town": "Hungduan",
+            "province": "Ifugao",
+            "lat": 16.87786,
+            "lng": 121.00846,
+            "coord_note": "No coordinates found; Hapao is a barangay of Hungduan on the Hapao River. The coordinator should geocode Hapao, Hungduan. Position from an OpenStreetMap search: Hapao, Hungduan, Ifugao, Cordillera Administrative Region, 3603, Philippines.",
+            "date": "Punnuk inscribed by UNESCO in 2015",
+            "year": 2015,
+            "title": "The tug of war that closes the harvest",
+            "story": "Hapao is a barangay of Hungduan, the town whose terraces UNESCO counts among the five inscribed clusters and compares to a spider web. Here the farming year ends with the huwah, the Tuwali Ifugao thanksgiving after the rice harvest, with rituals, rice wine, games and feasting. Its last stage is the punnuk, a tug of war played in the water at the fork of the Hapao River by teams from Hapao, Baang and Nungulunan, marking the end of one rice cycle and the start of the next. In 2015 UNESCO inscribed it on the Representative List of the Intangible Cultural Heritage of Humanity, together with tugging rituals of Cambodia, Korea and Vietnam.",
+            "today": "The date is set each year at the full moon by the dumupag, the landowning family that leads the rites, and a 2018 town ordinance places the punnuk in July or August. Guests are invited to watch and even join the games; in 2024 the organisers counted 871 visitors and guests.",
+            "people": [],
+            "source": [
+                9,
+                7,
+                6
+            ],
+            "photo_name": "hapao rice terraces|hungduan",
+            "approx": true,
+            "photo": "/storage/rg-media/places/hapao-rice-terraces-hungduan.jpg"
+        },
+        {
+            "name": "Mayoyao Rice Terraces",
+            "town": "Mayoyao",
+            "province": "Ifugao",
+            "lat": 16.97011,
+            "lng": 121.22768,
+            "coord_note": "No coordinates found; the inscribed cluster is Mayoyao Central. The coordinator should geocode Mayoyao poblacion. Position from an OpenStreetMap search: Mayoyao Rice Terraces, Ifugao-Isabela Road, Poblacion, Liwo, Mayoyao, Ifugao, Cordillera Administrative Region, 3602, Ph.",
+            "date": "Age debated; inscribed by UNESCO in 1995",
+            "year": null,
+            "title": "Stone walls, houses and granaries",
+            "story": "Mayoyao Central is another of the five inscribed clusters, and UNESCO describes its terraces as interspersed with the farmers' bale, or houses, and alang, or granaries. Its terrace walls are faced with stones, some of them very large, and the fields run from the village of Chaya down to the Penangah River. The town also keeps the A'Fo-Or, described in a 2003 Philippine Star report as a large mausoleum holding the bodies of its native warriors.",
+            "today": "The terraces are still farmed, but erosion and pests have taken a toll: the same 2003 report said 20 percent of Mayoyao's terraces had been destroyed by erosion and another 50 percent were deteriorating, and blamed giant earthworms for drying out the paddies. Mayoyao is about two hours by road from Banaue.",
+            "people": [],
+            "source": [
+                7,
+                10,
+                6
+            ],
+            "photo_name": "mayoyao rice terraces|mayoyao",
+            "photo": "/storage/rg-media/places/mayoyao-rice-terraces-mayoyao.jpg"
+        },
+        {
+            "name": "Maligcong Rice Terraces",
+            "town": "Bontoc",
+            "province": "Mountain Province",
+            "lat": 17.09578,
+            "lng": 120.97853,
+            "coord_note": "No coordinates found; the terraces are in Barangay Maligcong, Bontoc, near Mount Kupapey. The coordinator should geocode Maligcong. Position from an OpenStreetMap search: Poblacion - Maligcong Road, Caluttit, Pospos, Bontoc, Mountain Province, Cordillera Administrative Region, 2616, Philipp.",
+            "date": "Centuries-old; declared a National Cultural Treasure under NCCA Commission Declaration 2024-03",
+            "year": null,
+            "title": "The stone-walled terraces of the Bontoc",
+            "story": "In Barangay Maligcong, generations of Igorot farmers built rice terraces with walls of stone up steep slopes, reaching about 1,400 m above sea level near Mount Kupapey and watered by natural springs. The name is said to mean surrounded by rice paddies. They are not part of the UNESCO property, which covers only the five Ifugao clusters, but the National Commission for Culture and the Arts has declared them a National Cultural Treasure under its Commission Declaration 2024-03.",
+            "today": "Rice is still grown here, and the terraces are one of the main sights of the Bontoc area. The NCCA handed the heritage marker to the town's mayor and tourism officer on 19 October 2026. In 2024 the Department of Tourism in the Cordillera named them a pilot site for voluntourism, with farmers repairing the damage left by past typhoons.",
+            "people": [],
+            "source": [
+                11,
+                12
+            ],
+            "photo_name": "maligcong rice terraces|bontoc",
+            "approx": true,
+            "photo": "/storage/rg-media/places/maligcong-rice-terraces-bontoc.jpg"
+        },
+        {
+            "name": "La Trinidad valley (the old Valle de Benguet)",
+            "town": "La Trinidad",
+            "province": "Benguet",
+            "lat": 16.4667,
+            "lng": 120.5833,
+            "coord_note": "Wikipedia infobox for La Trinidad, Benguet (16°28′N 120°35′E), the town; the forts of the 1620s stood over the mines toward Itogon and their sites are not given in the sources",
+            "date": "1620 to 1624",
+            "year": 1624,
+            "title": "Spain comes looking for gold",
+            "story": "Benguet's gold drew Spain into the mountains. In 1620 Governor-General Alonso Fajardo de Tenza sent Captain Garcia de Aldana y Cabrera with about 1,700 men; at Duplas the Igorot leaders refused tribute, and Aldana reached the Antamok mines and turned back in May. A second force under Antonio Carreño de Valdez built two forts over the mines in 1623, but abandoned them after an ambush in the rainy season. In 1624 Captain Alonso Martín Quirante came with 1,903 people, found a large Ibaloi community in the valley then called Benguet, tested five mines and carried 400 baskets of ore back to Manila; the Real Audiencia then stopped the project for its cost and loss of life, and it was Spain's last attempt to take the mines directly.",
+            "today": "In 1846 La Trinidad became the headquarters of the new comandancia politico-militar of Benguet, the start of formal Spanish rule in the Gran Cordillera Central, and its name, Valle de La Trinidad, dates from 21 April 1874. Today it is the capital of Benguet, known for its strawberry farms and cut flowers.",
+            "people": [
+                "Alonso Fajardo de Tenza",
+                "Garcia de Aldana y Cabrera",
+                "Antonio Carreño de Valdez",
+                "Alonso Martín Quirante"
+            ],
+            "source": [
+                13,
+                14,
+                15
+            ],
+            "photo_name": "La Trinidad Strawberry Farm|La Trinidad",
+            "photo": "/storage/rg-media/places/la-trinidad-strawberry-farm-la-trinidad.jpg"
+        },
+        {
+            "name": "Kayan",
+            "town": "Tadian",
+            "province": "Mountain Province",
+            "lat": 16.98265,
+            "lng": 120.79853,
+            "coord_note": "No coordinates found for Kayan; Tadian's town centre is at 16.9961, 120.8208 (Wikipedia infobox for Tadian). The coordinator should geocode Kayan, Tadian, or mark it approx. Position from an OpenStreetMap search: Kayan West, Tadian, Mountain Province, Cordillera Administrative Region, 2620, Philippines.",
+            "date": "1667",
+            "year": 1667,
+            "title": "Spain's push to Kayan",
+            "story": "Four decades after the gold expeditions, Admiral Pedro Duran de Monforte led another attempt into the mountains in 1667 and, with the help of the chieftain Layuga, reached Kayan, in what is now Tadian. Short of supplies, struck by disease and attacked by the Igorot, the expedition had to abandon the place. An account drawing on the historian William Henry Scott calls it the last attempt to subdue the Cordillera for the next hundred years.",
+            "today": "Kayan long gave its name to the town: the seat of government moved to the barrio of Tadian in 1957, and two years later the town was renamed Tadian. No marked site of the 1667 expedition was found in the sources; the NHCP marker in Tadian recalls Aguinaldo's crossing in December 1899, on the First Republic page.",
+            "people": [
+                "Pedro Duran de Monforte",
+                "Layuga"
+            ],
+            "source": [
+                13,
+                16
+            ],
+            "approx": true
+        },
+        {
+            "name": "Bontoc and the Bontoc Museum",
+            "town": "Bontoc",
+            "province": "Mountain Province",
+            "lat": 17.08968,
+            "lng": 120.97566,
+            "coord_note": "No coordinates found; the museum is in the grounds of the Catholic sisters' convent and St. Vincent's Elementary School in Bontoc. The coordinator should geocode the Bontoc Museum. Position from an OpenStreetMap search: Bontoc Museum, Bontoc - Guina-ang - Mainit Road, Chakalan, Poblacion, Bogbogan, Bontoc, Mountain Province, Cordillera Ad.",
+            "date": "1859 to 1908",
+            "year": 1859,
+            "title": "From Spanish garrison to provincial capital",
+            "story": "A royal order of 24 June 1858 made Bontoc a separate military district, and in 1859 a comandancia with a Spanish garrison was set up there; Igorot warriors attacked the garrison more than once, and an uprising in 1891 killed nine Spanish soldiers. When the revolutionary forces reached the Cordillera in 1898, Spanish troops and missionaries took refuge in Bontoc, and the garrison passed to Filipino forces on 3 September 1898. American troops arrived on 23 December 1900, and on 16 September 1908 Bontoc was proclaimed capital of the old Mountain Province. Belgian Catholic missionaries said their first midnight Mass there on 24 December 1907, the Episcopal Church opened its Mission of the Holy Comforter, and both set up schools that still run, St. Vincent's and All Saints.",
+            "today": "The Bontoc Museum, in the grounds of the Catholic sisters' convent and St. Vincent's Elementary School, holds artifacts, ritual objects and heirlooms gathered from the districts of Bontoc, a library on Cordillera history and culture, and an outdoor reconstruction of a traditional Bontoc village. Aguinaldo's passage through Bontoc in December 1899 is on the First Republic page.",
+            "people": [
+                "Rev. Clapp"
+            ],
+            "source": [
+                17,
+                18,
+                19
+            ],
+            "photo_name": "bontoc museum|bontoc",
+            "photo": "/storage/rg-media/places/bontoc-museum-bontoc.jpg"
+        },
+        {
+            "name": "Church of St. Mary the Virgin, Sagada",
+            "town": "Sagada",
+            "province": "Mountain Province",
+            "lat": 17.08366,
+            "lng": 120.90216,
+            "coord_note": "Wikipedia infobox for the Church of Saint Mary the Virgin (Sagada) (17°05′01″N 120°54′08″E)",
+            "date": "1904",
+            "year": 1904,
+            "title": "The Episcopal mission in the mountains",
+            "story": "The American Episcopal priest John Staunton, sent to the Philippines in 1901, spent a year in Cebu before going into the mountains of Luzon, and in 1904 he and his fellow missionaries established the Mission of St. Mary the Virgin at Sagada. The mission built the church, St. Mary's School and, in time, St. Theodore's Hospital, and most of Sagada became Episcopalian; Staunton's own open letter of 1919 counts nearly 3,000 baptisms. Under him the church was known for its Anglo-Catholic worship, and he resigned at the end of 1924 after a dispute with his bishop.",
+            "today": "St. Mary the Virgin is still Sagada's main Episcopal church, and the historian William Henry Scott, author of The Discovery of the Igorots, was buried in its grounds on 10 October 1993. On All Saints' Day families light pinewood fires on the graves of the church cemetery, the panag-apoy, a practice now 122 years old; the Department of Tourism reminds visitors that it is a sacred tradition, not a festival, and the church and town have banned drones and picnic mats there.",
+            "people": [
+                "John Staunton",
+                "William Henry Scott"
+            ],
+            "source": [
+                20,
+                21,
+                22,
+                3,
+                4
+            ],
+            "photo_name": "church of st mary the virgin|sagada",
+            "photo": "/storage/rg-media/places/church-of-st-mary-the-virgin-sagada.jpg"
+        },
+        {
+            "name": "Buscalan",
+            "town": "Tinglayan",
+            "province": "Kalinga",
+            "lat": 17.23009,
+            "lng": 121.08582,
+            "coord_note": "No coordinates found; Buscalan is a barangay of Tinglayan. The coordinator should geocode Buscalan, Tinglayan. Position from an OpenStreetMap search: Buscalan, Tinglayan, Kalinga, Cordillera Administrative Region, 3804, Philippines.",
+            "date": "Living tradition; known widely since 2009",
+            "year": null,
+            "title": "Batok, the Kalinga art of tattooing",
+            "story": "In Kalinga, batok, tattoos tapped into the skin by hand, marked a person's passage into full membership of the community. A warrior's chest tattoo, the whiing, honoured his defence of the village and served as a charm and armour against evil spirits, while women were tattooed on the forearms, upper arms and shoulder blades with centipede, fern or necklace designs, signs of readiness for marriage, fertility and standing. The ink is soot from a cooking pot mixed with water, tapped in with a citrus thorn set in a stick, and the Butbut elders of Buscalan say the batok is the only thing truly theirs that goes with them to the grave. The practice had long faded among young Kalinga when Apo Whang-Od, the mambabatok of Buscalan, became known through the anthropologist Lars Krutak's 2009 documentary Tattoo Hunters; in 2023, aged 106 by that report, she became Vogue's oldest cover model.",
+            "today": "Buscalan draws visitors from the Philippines and abroad who come to be tattooed by Whang-Od and the grandnieces she has trained, often with designs adapted for visitors rather than the old marks themselves. Tinglayan's government reminds visitors that batok is a sacred living tradition, not a tourist gimmick. In September 2026 local officials asked travellers to postpone trips to Buscalan and six other barangays during a land dispute between the Butbut and Tulgao, so check with the town before going.",
+            "people": [
+                "Apo Whang-Od",
+                "Lars Krutak"
+            ],
+            "source": [
+                23,
+                24,
+                25
+            ],
+            "approx": true
+        }
+    ],
+    "sections": [
+        {
+            "heading": "How old are the rice terraces?",
+            "body": "For most of the 20th century the Ifugao terraces were said to be about 2,000 years old, and UNESCO still lists them as believed to be older than 2,000 years. The figure goes back to the anthropologists Henry Otley Beyer and Roy Franklin Barton, who in the early 20th century estimated how long it would have taken to build them; no excavation tested it.\n\nThe Ifugao Archaeological Project, led by Stephen Acabado, has since dug at Old Kiyyangan in Kiangan. It argues that the early terraces there were small and grew taro, and that wet-rice terraces spread only in the last 500 or so years, as a local response to the Spanish conquest. In September 2017 eight scientists and researchers of the National Museum's Archaeology Division disagreed, noting that the digs cover only the Kiangan area. Both sides agree that work across the whole region is needed, so the age of the terraces as a whole is still open. The same debate appears on the Early Philippines page."
+        },
+        {
+            "heading": "Spain's reach into the mountains, and its limits",
+            "body": "Spain held the lowlands of northern Luzon from the 1570s, but for most of the colonial period the Cordillera stayed outside its control. After the gold expeditions of 1620 to 1624 failed, Spain tried to tax the gold trade instead, and the 1667 push to Kayan was abandoned. In 1759 an expedition under Manuel Arza de Urrutia razed Tonglo, but the defenders withdrew further into the mountains. The government tobacco monopoly of 1781 created a black market that Igorot traders supplied, and between 1829 and 1839 Colonel Guillermo Galvey led 45 expeditions into the La Trinidad valley against the trade; by one account the houses of the valley fell from 500 to nine.\n\nFormal rule came only in the mid 19th century: the comandancia of Benguet in 1846, more comandancias reaching into the Cordillera from 1857, and the military district of Bontoc by a royal order of 1858. Even then Spain held posts and garrisons rather than the mountains themselves, and in 1898 the posts fell to the revolutionary forces: La Trinidad in July and Bontoc in September."
+        },
+        {
+            "heading": "The American period: new provinces, missions and schools",
+            "body": "The United States took over a Cordillera that Spain had only partly governed. On 28 May 1902 Act 410 of the Philippine Commission joined the old comandancias of Lepanto, Bontoc and Amburayan into the province of Lepanto-Bontoc, with its capital at Cervantes, and on 18 August 1908 Act 1876 folded them into a new Mountain Province, whose capital, Bontoc, was proclaimed on 16 September 1908. Benguet's government sat at La Trinidad, moved to Baguio in 1901 and returned to La Trinidad in 1909.\n\nMissionaries followed the new government. The Episcopal Church founded its mission at Sagada in 1904 and later the Mission of the Holy Comforter in Bontoc, and Belgian Catholic missionaries reached Bontoc in time for Christmas 1907. Their schools, among them St. Mary's in Sagada and St. Vincent's and All Saints in Bontoc, became part of life in the mountain towns. Baguio's American buildings are on the American era page, and the end of World War II at Kiangan is on the World War II page."
+        },
+        {
+            "heading": "Visiting with respect",
+            "body": "The places on this page belong to living communities. The terraces are family farms, the burial caves and cliffs hold the ancestors of people who live nearby, and rituals such as the punnuk of Hapao and the panag-apoy of Sagada are first of all religious events, which visitors watch on their hosts' terms. Several towns set their own rules: Sagada asks visitors to register at its Tourist Information Office and to go to tour sites with accredited local guides, the burial caves of Kabayan are sealed or restricted, with no photography or touching inside, and Tinglayan reminds visitors that batok is a sacred tradition, not a gimmick.\n\nAsk before photographing people, keep to the paths and dikes of the terraces, leave coffins and remains untouched and keep quiet at graves. Access and rules change, so check with each town's tourism office before a trip."
+        }
+    ],
+    "visit_tips": [
+        "The stops group by province: La Trinidad and Kabayan in Benguet; Bontoc, Maligcong, Sagada and Kayan in Mountain Province; Kiangan, Hungduan and Mayoyao in Ifugao; and Buscalan in Tinglayan, Kalinga.",
+        "In Sagada, register at the Tourist Information Office and take a guide from an accredited local association before visiting Echo Valley and the other sites; the rules of December 2018 set one guide for every ten visitors.",
+        "The punnuk in Hapao falls in July or August under a town ordinance, on a date the elders set by the full moon; ask the town of Hungduan for the year's date before planning a trip around it.",
+        "At Kabayan, start at the National Museum branch: Timbac cave was sealed in 2016, other burial caves are a long hike away, and no photography or touching is allowed inside them.",
+        "Before going to Buscalan, check with the municipality of Tinglayan: in September 2026 it asked visitors to postpone trips to seven barangays, Buscalan among them, until it lifts the restriction."
+    ],
+    "faq": [
+        {
+            "q": "How old are the Ifugao rice terraces?",
+            "a": "No one knows for certain. The figure of 2,000 years comes from early 20th-century estimates by Henry Otley Beyer and Roy Franklin Barton; excavations at Kiangan suggest that wet-rice terraces spread there within the last 500 or so years, and the National Museum's archaeologists disputed that in 2017."
+        },
+        {
+            "q": "Why are there hanging coffins in Sagada?",
+            "a": "Before the missionaries came, the people of Sagada preferred to place their dead in coffins hung on cliffs or wedged into cave mouths, which tradition links with the spirit's passage to the world of the ancestors and which kept the remains safe from animals and floods. Sagada's tourism office says the custom died out in 2010."
+        },
+        {
+            "q": "Where can you see the Kabayan mummies?",
+            "a": "At the National Museum's branch in Kabayan, Benguet, which shows female mummies, objects used in death rites and plants used in mummification. Timbac cave has been sealed since 2016, and photography and touching are not allowed inside the burial caves."
+        },
+        {
+            "q": "Did Spain ever conquer the Cordillera?",
+            "a": "Not fully. The gold expeditions of 1620 to 1624 failed, and formal rule began only with the comandancia of Benguet in 1846 and the garrison of Bontoc in 1859. Those posts fell to the revolutionary forces in 1898."
+        },
+        {
+            "q": "What is batok?",
+            "a": "Batok is the Kalinga tradition of hand-tapped tattooing, using soot ink and a thorn set in a stick. Tattoos marked a warrior's bravery and a woman's readiness for marriage, and Apo Whang-Od of Buscalan is its best-known practitioner."
+        },
+        {
+            "q": "Are the Maligcong Rice Terraces a heritage site?",
+            "a": "Yes. The National Commission for Culture and the Arts has declared them a National Cultural Treasure, and handed the heritage marker to the town of Bontoc on 19 October 2026. They are not part of the UNESCO World Heritage property, which covers five Ifugao clusters."
+        }
+    ],
+    "sources": [
+        {
+            "title": "Kabayan cave still closed (Lauren Alimondo, 18 November 2019)",
+            "publisher": "SunStar Baguio",
+            "url": "https://www.sunstar.com.ph/baguio/local-news/kabayan-cave-still-closed"
+        },
+        {
+            "title": "Kabayan Mummies",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kabayan_Mummies"
+        },
+        {
+            "title": "On All Saints' Day, Philippine mountain town honours dead with fire (AFP, November 2026)",
+            "publisher": "Gulf News",
+            "url": "https://gulfnews.com/world/asia/philippines/on-all-saints-day-philippine-mountain-town-honours-dead-with-fire-1.500732174"
+        },
+        {
+            "title": "Sagada",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Sagada"
+        },
+        {
+            "title": "Sagada bares new rules for visitors (Maria Elena Catajan, 16 December 2018)",
+            "publisher": "SunStar Baguio",
+            "url": "https://www.sunstar.com.ph/baguio/local-news/sagada-bares-new-rules-for-visitors"
+        },
+        {
+            "title": "Rice Terraces of the Philippine Cordilleras",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Rice_Terraces_of_the_Philippine_Cordilleras"
+        },
+        {
+            "title": "Rice Terraces of the Philippine Cordilleras",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/en/list/722/"
+        },
+        {
+            "title": "One Grain at a Time (Karen Coates, May/June 2018)",
+            "publisher": "Archaeology magazine, Archaeological Institute of America",
+            "url": "https://archaeology.org/issues/may-june-2018/letters-from/philippines-ifugao-rice-terraces/"
+        },
+        {
+            "title": "Tuwali Ifugao communities of Hungduan keep traditional post-harvest celebration alive (Roel Hoang Manipon, 3 November 2024)",
+            "publisher": "Daily Tribune",
+            "url": "https://tribune.net.ph/2024/11/03/tuwali-ifugao-communities-of-hungduan-keep-traditional-post-harvest-celebration-alive"
+        },
+        {
+            "title": "Majestic Mayoyao (Christine S. Dayrit, 4 May 2003)",
+            "publisher": "The Philippine Star",
+            "url": "https://philstar.com/lifestyle/travel-and-tourism/2003/05/04/204823/majestic-mayoyao"
+        },
+        {
+            "title": "Maligcong Rice Terraces Declared National Cultural Treasure (Artemio Dumlao, 1 November 2026)",
+            "publisher": "OneNews.ph",
+            "url": "https://www.onenews.ph/articles/maligcong-rice-terraces-declared-national-cultural-treasure"
+        },
+        {
+            "title": "Bontoc's rice terraces nominated pilot site for sustainable farming, environmental conservation (25 January 2024)",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/nation/2024/01/25/2328523/bontocs-rice-terraces-nominated-pilot-site-sustainable-farming-environmental-conservation"
+        },
+        {
+            "title": "Igorot resistance to Spanish colonization",
+            "publisher": "Wikipedia (citing William Henry Scott and Philippine Studies)",
+            "url": "https://en.wikipedia.org/wiki/Igorot_resistance_to_Spanish_colonization"
+        },
+        {
+            "title": "La Trinidad, Benguet",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/La_Trinidad,_Benguet"
+        },
+        {
+            "title": "Trails of gold (Jaime Laya, 23 May 2022)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2022/05/23/trails-of-gold"
+        },
+        {
+            "title": "Tadian",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Tadian"
+        },
+        {
+            "title": "Brief History (Municipal Profile)",
+            "publisher": "Municipality of Bontoc",
+            "url": "https://lgubontoc.gov.ph/about-us/municipal-profile/municipal-profile/"
+        },
+        {
+            "title": "The Cordillera Bontoc (Kristalle Marie Garcia-Kekert, 5 January 2011)",
+            "publisher": "The Freeman (Philstar)",
+            "url": "https://philstar.com/cebu-lifestyle/2011/01/05/645110/cordillera-bontoc"
+        },
+        {
+            "title": "Lepanto-Bontoc",
+            "publisher": "Wikipedia (citing the Acts of the Philippine Commission)",
+            "url": "https://en.wikipedia.org/wiki/Lepanto-Bontoc"
+        },
+        {
+            "title": "An Open Letter (Rev. John A. Staunton, Jr., Sagada: The Igorot Press, 1919)",
+            "publisher": "Project Canterbury (anglicanhistory.org)",
+            "url": "https://anglicanhistory.org/asia/sagada1.html"
+        },
+        {
+            "title": "Church of Saint Mary the Virgin (Sagada)",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Church_of_Saint_Mary_the_Virgin_(Sagada)"
+        },
+        {
+            "title": "Proving its mettle through a century and beyond (27 November 2023)",
+            "publisher": "Daily Tribune",
+            "url": "https://tribune.net.ph/2023/11/27/proving-its-mettle-througha-century-and-beyond"
+        },
+        {
+            "title": "Batok (traditional tattoos): A revival here and elsewhere (R.C. Ladrido, 26 April 2023)",
+            "publisher": "VERA Files",
+            "url": "https://verafiles.org/articles/batok-traditional-tattoos-a-revival-here-and-elsewhere"
+        },
+        {
+            "title": "Tinglayan raises concern over Whang-od intimate tattoo incident (Aldwin Quitasol, 11 September 2026)",
+            "publisher": "Daily Tribune",
+            "url": "https://tribune.net.ph/2026/09/11/tinglayan-raises-concern-over-whang-od-intimate-tattoo-incident"
+        },
+        {
+            "title": "Tourist spots in Tinglayan closed amid tribal conflict (Aldwin Quitasol, 16 September 2026)",
+            "publisher": "Daily Tribune",
+            "url": "https://tribune.net.ph/2026/09/16/tourist-spots-in-tinglayan-closed-amid-tribal-conflict"
+        }
+    ],
+    "photo_queries": [
+        "echo valley and the hanging coffins|sagada",
+        "hapao rice terraces|hungduan",
+        "nagacadan rice terraces|kiangan",
+        "mayoyao rice terraces|mayoyao",
+        "maligcong rice terraces|bontoc",
+        "church of st mary the virgin|sagada",
+        "bontoc museum|bontoc",
+        "lumiang burial cave|sagada (alternative for the burial story)",
+        "Kabayan mummy caves or the National Museum Kabayan branch, Kabayan, Benguet (no registry entry found)",
+        "Buscalan, Tinglayan, Kalinga (no registry entry found)",
+        "La Trinidad valley, Benguet (registry has only modern sights such as la trinidad strawberry farm|la trinidad)",
+        "Kayan, Tadian, Mountain Province (no registry entry found)"
+    ],
+    "notes": "Excluded by design: Batad (Early Philippines page), Kiangan's World War II shrine (World War II page), Baguio's American buildings (American era page) and Aguinaldo's crossing of Mountain Province in 1899 (First Republic page). Kabayan: the dating differs widely (Wikipedia: 1200 to 1500 CE by some scientists, as early as 2000 BCE by others; SunStar 2019: the 18th to the late 19th century), so the page gives all three without choosing. SunStar and Wikipedia name Presidential Decree 260 of 1 August 1973; another Wikipedia article (seen in search results) cites PD 374. The caves were on the World Monuments Watch in 1998 and are on UNESCO's tentative list (Wikipedia), not used in the text. The May 2024 rehabilitation comes from Wikipedia citing a PNA article that returned 404 to the fetcher. Sagada: Wikipedia's Sagada article says the hanging burial is still practised and is over 2,000 years old (unsourced there); AFP (November 2026) quotes the tourism officer that it died out in 2010, which the page follows. The December 2018 rules (SunStar) may have changed; Wikivoyage says the tourism office now hands out contacts of accredited operators. Fees are left out. The 122 years of the panag-apoy come from AFP. Terraces: UNESCO's site refused the fetcher (403), so its descriptions of Nagacadan ('two distinct ascending rows of terraces bisected by a river'), Hungduan ('spider web') and Mayoyao Central (bale and alang) come from UNESCO pages shown in search results. Whether Hapao's terraces lie inside the inscribed Hungduan cluster is not stated by the sources found; the page says only that Hapao is a barangay of Hungduan. Cluster coordinates were not taken: a search summary gave values that did not match the towns. The UNESCO inscription of the punnuk (as part of the multinational 'Tugging rituals and games') was in 2015; a UNESCO document in search results gives the committee meeting of 3 December 2015 in Windhoek. Mayoyao's figures on erosion and the A'Fo-Or come from a 2003 Philippine Star column and may be out of date; an online overview in search results says Mariano Oscariz led expeditions to Mayoyao and Kiangan in 1847 and that Mayoyao asked for a priest in 1849, not confirmed and not used. Maligcong: the declaration is numbered 2024-03 but the marker was handed over on 19 October 2026 (OneNews); a 2023 Philstar report in search results described the bid as pending. The Philstar voluntourism report of January 2024 was seen in search results, not opened. Gold expeditions: from Wikipedia (citing Scott's books and Olivia Habana, 'Gold Mining in Benguet to 1898', Philippine Studies 48, 2000) and Manila Bulletin; the Philippine Studies site and the NCCA's 'Ethnic History (Cordillera)' could not be opened. Manila Bulletin says Quirante found the Ibaloi community 'around a lake'; Wikipedia's La Trinidad article speaks only of a valley, so no lake is mentioned. The name La Trinidad is popularly credited to Galvey's wife; Wikipedia says recent research credits Commandant Manuel Scheidnagel, who renamed the valley on 21 April 1874. The LGU of Bontoc dates the first Spanish expedition to survey northern Luzon's gold to 1574 and mentions 'Act No. 1870 in 1920' for the Mountain Province, apparently a confusion; the page uses Act 1876 of 18 August 1908 (Wikipedia, Lepanto-Bontoc) and the LGU's proclamation date of 16 September 1908. Wikipedia's Cervantes article makes Cervantes the seat of the Amburayan sub-province, while its Lepanto-Bontoc article makes it the capital of Lepanto-Bontoc and of Lepanto; the page follows the latter for 1902. Kayan: the 1667 expedition rests on Wikipedia citing Scott; no Spanish post at Kayan or Cervantes was confirmed, so neither has a stop of its own. Bontoc Museum: travel blogs in search results name its founder as the Belgian ICM sister Basil Gekiere; not confirmed in an established source, so not used. Sagada mission: Staunton's 1919 letter gives 1904 for the establishment at Sagada but no building dates; St. Theodore's Hospital comes from a Daily Tribune piece (2023) seen in search results. The church's first building date is unclear (a travel blog gives 1907). Batok: the thorn is a lemon thorn in VERA Files and a pomelo thorn in the Daily Tribune, so the page says citrus thorn. VERA Files gives Whang-Od's age as 106 in April 2023 and no birth year. Sources disagree on who taught her (Atlas Obscura: Whagay of Ngibat; Wikipedia: her father), so this is left out. The September 2026 restriction in Tinglayan had no end date in the report; its status after that was not checked."
+}

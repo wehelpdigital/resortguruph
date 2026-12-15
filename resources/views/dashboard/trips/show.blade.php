@@ -173,6 +173,32 @@
                 </div>
             </form>
         </div>
+
+        {{-- community: opt-in per trip, only for a finished trip (a stop on every day) --}}
+        <div class="d-card p-5">
+            <div class="flex items-baseline justify-between gap-2">
+                <h3 class="font-extrabold text-ink-900">Community</h3>
+                <a href="{{ route('dashboard.community') }}" class="text-xs font-semibold text-brand-700 hover:underline">See shared trips &rarr;</a>
+            </div>
+            @if($trip->community_blocked)
+                <p class="mt-2 text-sm text-slate-600">Our team took this trip off the community page.</p>
+            @elseif($trip->isInCommunity())
+                <p class="mt-2 text-sm text-slate-600">Other travelers can see this trip on the community page and copy it to their trips. They see your first name, the stops and your notes, not where you set off from.</p>
+                @unless($trip->isComplete())<p class="mt-2 text-xs font-semibold text-amber-700">Hidden for now: it shows again once your days are planned (3 or more stops and a stop on every day, one free day is fine on longer trips).</p>@endunless
+                <form action="{{ route('dashboard.trips.community', $trip) }}" method="POST" class="mt-3">@csrf
+                    <input type="hidden" name="on" value="0">
+                    <button class="d-btn d-btn--ghost text-sm">Take it off</button>
+                </form>
+            @elseif(!$trip->isComplete())
+                <p class="mt-2 text-sm text-slate-600">Once your days are planned, you can show this trip on the community page for other travelers: 3 or more stops and a stop on every day (one free day is fine on a trip of 3 days or more).</p>
+            @else
+                <p class="mt-2 text-sm text-slate-600">Show this trip on the community page so other travelers can see it and copy it. They see your first name, the stops and your notes, not where you set off from. This also turns on the share link.</p>
+                <form action="{{ route('dashboard.trips.community', $trip) }}" method="POST" class="mt-3">@csrf
+                    <input type="hidden" name="on" value="1">
+                    <button class="d-btn d-btn--ink text-sm">Share with the community</button>
+                </form>
+            @endif
+        </div>
     </aside>
 </div>
 

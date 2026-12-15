@@ -9,6 +9,19 @@
     <h2 class="text-2xl font-extrabold text-ink-900">{{ $trip->title }}</h2>
     <p class="mt-1 text-sm text-slate-600">By @if($trip->owner)<a href="{{ route('admin.accounts.show', $trip->owner) }}" class="font-semibold hover:underline">{{ $trip->owner->name }}</a>@endif · {{ $trip->days }} days · {{ $trip->pace }} pace @if($trip->start_date)· from {{ $trip->start_date->format('M j, Y') }}@endif · {{ $trip->items->count() }} stops @if($trip->is_public)· <a href="{{ route('trips.share.show', $trip->share_token) }}" target="_blank" class="text-brand-700 hover:underline">shared page</a>@endif</p>
     @if(!empty($plan['overview']))<p class="mt-3 text-sm text-slate-700">{{ $plan['overview'] }}</p>@endif
+    {{-- community moderation: the owner opts in per trip; an admin can take it off for good --}}
+    <form action="{{ route('admin.trips.community', $trip) }}" method="POST" class="mt-4 flex flex-wrap items-center gap-3 text-sm">@csrf @method('PUT')
+        @if($trip->community_blocked)
+            <span class="a-pill bg-rose-50 text-rose-700">Taken off the community page</span>
+            <input type="hidden" name="block" value="0"><button class="font-semibold text-brand-700 hover:underline">Let the owner share it again</button>
+        @elseif($trip->isInCommunity())
+            <span class="a-pill bg-emerald-50 text-emerald-700">On the community page since {{ $trip->community_at->format('M j, Y') }}</span>
+            <input type="hidden" name="block" value="1"><button class="font-semibold text-rose-700 hover:underline" onclick="return confirm('Take this trip off the community page? Its owner will not be able to put it back.')">Take it off the community page</button>
+        @else
+            <span class="text-slate-500">Not on the community page.</span>
+            <input type="hidden" name="block" value="1"><button class="font-semibold text-slate-600 hover:underline">Keep it off the community page</button>
+        @endif
+    </form>
 </section>
 <div class="mt-5 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
     @foreach($byDay as $d => $items)

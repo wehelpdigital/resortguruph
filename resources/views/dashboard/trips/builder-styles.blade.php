@@ -181,6 +181,9 @@
     .tw-card__match { border-radius: 999px; background: #fff4ef; color: var(--coral-d); font-weight: 700; padding: .1rem .5rem; }
     .tw-card__when { border-radius: 999px; background: #fef3c7; color: #92400e; font-weight: 700; padding: .1rem .5rem; }
     .tw-card__link { position: relative; z-index: 2; font-weight: 700; color: var(--brand); }
+    .tw-card__trail { display: flex; gap: .4rem; align-items: flex-start; margin: .35rem 0 0; font-size: .78rem; line-height: 1.45; color: #7c2d12; }
+    .tw-card__trail .tw-ticon { flex: 0 0 auto; width: .95rem; height: .95rem; margin-top: .1rem; }
+    .tw-card__trail a { position: relative; z-index: 2; font-weight: 700; color: #9a3412; text-decoration: underline; text-underline-offset: 2px; }
     .tw-card__link:hover { text-decoration: underline; }
     .tw-card__add { position: absolute; z-index: 2; top: .65rem; right: .65rem; width: 2.2rem; height: 2.2rem; border-radius: 999px; display: grid; place-items: center; background: #fff; color: var(--ink);
                     box-shadow: 0 6px 16px -6px rgba(11, 27, 43, .45); transition: transform .35s cubic-bezier(.34, 1.56, .64, 1), background .2s; pointer-events: none; }

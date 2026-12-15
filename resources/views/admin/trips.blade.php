@@ -14,11 +14,11 @@
         <tbody>
             @forelse($trips as $t)
                 <tr>
-                    <td><a href="{{ route('admin.trips.show', $t) }}" class="font-semibold text-ink-900 hover:underline">{{ $t->title }}</a>@if($t->is_public) <span class="a-pill bg-emerald-50 text-emerald-700">Shared</span>@endif</td>
+                    <td><a href="{{ route('admin.trips.show', $t) }}" class="font-semibold text-ink-900 hover:underline">{{ $t->title }}</a>@if($t->is_public) <span class="a-pill bg-emerald-50 text-emerald-700">Shared</span>@endif @if($t->isInCommunity()) <span class="a-pill bg-sky-50 text-sky-700">Community</span>@endif</td>
                     <td>@if($t->owner)<a href="{{ route('admin.accounts.show', $t->owner) }}" class="hover:underline">{{ $t->owner->name }}</a>@endif</td>
                     <td>{{ $t->days }}</td>
                     <td>{{ $t->items_count }}</td>
-                    <td class="text-xs">{{ $t->plan_source === 'ai' ? 'AI' : ($t->plan_source === 'arranged' ? 'Arranged' : 'Manual') }}</td>
+                    <td class="text-xs">{{ $t->plan_source === 'ai' ? 'AI' : ($t->plan_source === 'arranged' ? 'Arranged' : ($t->plan_source === 'community' ? 'Copied' : 'Manual')) }}</td>
                     <td class="text-xs text-slate-500">{{ $t->updated_at->diffForHumans() }}</td>
                 </tr>
             @empty

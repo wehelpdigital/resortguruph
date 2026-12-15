@@ -20,6 +20,30 @@
     $minutes = max(1, (int) round($words / 220));
     $count = count($p['stops']);
 
+    // the planner card: trail stops are planner cards ("On our history trails"), so it opens the planner on the
+    // province with the most stops (2 or more, and one the planner covers) with the Heritage interest on
+    $plan = ['title' => 'Plan a trip along this trail', 'url' => route('dashboard.trips.create', ['interest' => 'heritage'])];
+    try {
+        $dests = array_column(app(\App\Services\TripRecommender::class)->destinations(), 'p');
+        $loc = app(\App\Services\PlaceLocator::class);
+        $tally = [];
+        foreach ($p['stops'] as $s) {
+            $pv = $loc->province((string) ($s['province'] ?? ''));
+            if ($pv && in_array($pv, $dests, true)) $tally[$pv] = ($tally[$pv] ?? 0) + 1;
+        }
+        arsort($tally);
+        $pv = array_key_first($tally);
+        if ($pv !== null && $tally[$pv] >= 2) {
+            $plan['url'] = route('dashboard.trips.create', ['prov' => $pv, 'interest' => 'heritage']);
+            $plan['text'] = 'Places on this trail show up in the free trip planner, marked with the trail. Start a ' . $pv . ' trip with Heritage already picked.';
+        } else {
+            $plan['text'] = 'Places on this trail show up in the free trip planner, marked with the trail. Pick a province and Heritage is already on.';
+        }
+    } catch (\Throwable $e) {
+        report($e);
+        $plan = null;
+    }
+
     // one use per photo on the page: the hero first, then the stops in order
     GuideHtml::startPage();
     $hero = HistoryTrails::photo($p['hero_photo'] ?? null);
@@ -245,7 +269,7 @@
                     @include('partials.social-share', ['url' => $url, 'title' => $h1])
                 </div>
             </article>
-            @include('partials.page-aside', ['shareTitle' => $h1, 'shareUrl' => $url])
+            @include('partials.page-aside', ['shareTitle' => $h1, 'shareUrl' => $url, 'plan' => $plan])
         </div>
     </div>
 </div>

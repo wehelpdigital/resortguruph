@@ -1,7 +1,8 @@
 {{-- Sticky sidebar for long pages (desktop >= 1280px): "On this page"
      (filled by page-kit JS from the main column's h2s), share buttons,
      a trip-planning card and an optional business card.
-     Params: shareTitle, shareUrl, business ['title','text','url','label'], top (HTML above the TOC) --}}
+     Params: shareTitle, shareUrl, business ['title','text','url','label'], top (HTML above the TOC),
+     plan ['title','text','url'] (the trip-planner card's wording and link) --}}
 @php
     $shareUrl = $shareUrl ?? url()->current();
     $shareTitle = $shareTitle ?? '';
@@ -22,9 +23,9 @@
     @accounts
     <div class="pk-card pk-card--ink">
         <p class="text-[.7rem] font-extrabold tracking-[.18em] uppercase text-sun-300">Free trip planner</p>
-        <p class="pk-card__title mt-2">Turn this guide into a plan</p>
-        <p class="mt-2 text-sm text-white/75 leading-relaxed">Pick the spots, food stops and stays you like and get a day-by-day plan you can share.</p>
-        <a href="{{ route('dashboard.trips.create') }}" class="rg-btn rg-btn--coral w-full mt-4">Plan your trip for free <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+        <p class="pk-card__title mt-2">{{ $plan['title'] ?? 'Turn this guide into a plan' }}</p>
+        <p class="mt-2 text-sm text-white/75 leading-relaxed">{{ $plan['text'] ?? 'Pick the spots, food stops and stays you like and get a day-by-day plan you can share.' }}</p>
+        <a href="{{ $plan['url'] ?? route('dashboard.trips.create') }}" class="rg-btn rg-btn--coral w-full mt-4">Plan your trip for free <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
     </div>
     @endaccounts
 

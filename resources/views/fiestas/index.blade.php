@@ -79,6 +79,8 @@
 </section>
 @endif
 
+@include('partials.things-map', ['map' => app(\App\Services\ThingsMap::class)->fiestas(), 'kind' => 'fiestas', 'wrap' => true, 'id' => 'fiesta-map'])
+
 <div id="calendar" style="scroll-margin-top:var(--rg-header-h,76px)"></div>
 <div class="pk-jump" data-fz-bar>
     <div class="pk-jump__row max-w-7xl mx-auto" role="toolbar" aria-label="Filter by month">

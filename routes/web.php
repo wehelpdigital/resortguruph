@@ -138,6 +138,10 @@ Route::middleware('auth')->prefix('dashboard')->name('dashboard.')->group(functi
     Route::put('/trips/{trip}', [\App\Http\Controllers\Dashboard\TripsController::class, 'update'])->name('trips.update');
     Route::delete('/trips/{trip}', [\App\Http\Controllers\Dashboard\TripsController::class, 'destroy'])->name('trips.destroy');
     Route::post('/trips/{trip}/share', [\App\Http\Controllers\Dashboard\TripsController::class, 'share'])->name('trips.share');
+    Route::post('/trips/{trip}/community', [\App\Http\Controllers\Dashboard\CommunityController::class, 'toggle'])->name('trips.community');
+    // Community trips: finished trips other travelers chose to show (opt-in per trip)
+    Route::get('/community', [\App\Http\Controllers\Dashboard\CommunityController::class, 'index'])->name('community');
+    Route::post('/community/{trip}/copy', [\App\Http\Controllers\Dashboard\CommunityController::class, 'copy'])->middleware('throttle:20,1')->name('community.copy');
     Route::post('/trips/{trip}/items', [\App\Http\Controllers\Dashboard\TripsController::class, 'addItem'])->name('trips.items.store');
     Route::patch('/trips/{trip}/items/{item}', [\App\Http\Controllers\Dashboard\TripsController::class, 'updateItem'])->name('trips.items.update');
     Route::delete('/trips/{trip}/items/{item}', [\App\Http\Controllers\Dashboard\TripsController::class, 'deleteItem'])->name('trips.items.destroy');
@@ -238,6 +242,7 @@ Route::prefix('admin')->name('admin.')->group(function () {
         Route::put('/accounts/{owner}', [\App\Http\Controllers\Admin\AdminController::class, 'updateAccount'])->name('accounts.update');
         Route::get('/trips', [\App\Http\Controllers\Admin\AdminController::class, 'trips'])->name('trips');
         Route::get('/trips/{trip}', [\App\Http\Controllers\Admin\AdminController::class, 'trip'])->name('trips.show');
+        Route::put('/trips/{trip}/community', [\App\Http\Controllers\Admin\AdminController::class, 'tripCommunity'])->name('trips.community');
         Route::get('/resorts', [\App\Http\Controllers\Admin\AdminController::class, 'resorts'])->name('resorts');
         Route::put('/resorts/{resort}/status', [\App\Http\Controllers\Admin\AdminController::class, 'resortStatus'])->name('resorts.status');
         Route::get('/ai', [\App\Http\Controllers\Admin\AdminController::class, 'ai'])->name('ai');
@@ -265,6 +270,10 @@ Route::get('/philippines-trivia/{slug}', [\App\Http\Controllers\TriviaController
 // Interactive Philippines map: click a province for what to see and do there (App\Services\MapExplorer)
 Route::get('/philippines-map', [\App\Http\Controllers\MapController::class, 'index'])->name('map.index');
 Route::get('/philippines-map/data/{slug}.json', [\App\Http\Controllers\MapController::class, 'province'])->name('map.province')->where('slug', '[a-z0-9-]+');
+
+// Things to Do maps (partials/things-map): province outlines and each page's places, fetched on scroll
+Route::get('/things-to-do-map/land.json', [\App\Http\Controllers\ThingsMapController::class, 'land'])->name('things-map.land');
+Route::get('/things-to-do-map/{kind}.json', [\App\Http\Controllers\ThingsMapController::class, 'data'])->name('things-map.data')->where('kind', '[a-z]+');
 
 Route::get('/philippine-fiestas-festivals-guide',
     [\App\Http\Controllers\FiestaController::class, 'index'])

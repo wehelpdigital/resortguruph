@@ -109,6 +109,14 @@ class HistoryTrails
         return array_values(array_map(fn ($s) => self::pages()[$s], array_keys($pick)));
     }
 
+    /** The stop a trail link points at ("/trace-philippine-history/{slug}#stop-3"), with its position, or null. */
+    public static function stopAt(string $url): ?array
+    {
+        if (!preg_match('~/' . preg_quote(self::PATH, '~') . '/([a-z0-9-]+)#stop-(\d+)$~', $url, $m)) return null;
+        $s = array_values(self::page($m[1])['stops'] ?? [])[(int) $m[2] - 1] ?? null;
+        return $s && isset($s['lat'], $s['lng']) ? $s : null;
+    }
+
     public static function url(?string $slug = null): string
     {
         return '/' . self::PATH . ($slug ? '/' . $slug : '');

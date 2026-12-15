@@ -494,9 +494,16 @@
         waterfall: 'water', lake: 'water', river: 'water', spring: 'water', mountain: 'hills', cave: 'hills', viewpoint: 'hills', park: 'parks',
         church: 'church', museum: 'heritage', heritage: 'heritage', landmark: 'heritage' };
     var GROUP_LABEL = { food: 'Food stops and markets', sea: 'Beaches and islands', water: 'Waterfalls, lakes and rivers', hills: 'Mountains, caves and viewpoints',
-        parks: 'Parks and plazas', church: 'Churches', heritage: 'Museums and heritage', fest: 'Festivals', other: 'More places' };
-    var GROUP_TONE = { food: 'food', sea: 'sea', water: 'nature', hills: 'nature', parks: 'nature', church: 'heritage', heritage: 'heritage', fest: 'fest', other: 'other' };
-    function groupOf(c) { return c.kind === 'eat' ? 'food' : (c.kind === 'festival' ? 'fest' : (GROUP_OF[c.type] || 'other')); }
+        parks: 'Parks and plazas', church: 'Churches', heritage: 'Museums and heritage', history: 'On our history trails', fest: 'Festivals', other: 'More places' };
+    var GROUP_TONE = { food: 'food', sea: 'sea', water: 'nature', hills: 'nature', parks: 'nature', church: 'heritage', heritage: 'heritage', history: 'heritage', fest: 'fest', other: 'other' };
+    // places on our Trace History trails have a group of their own and name their trail
+    function groupOf(c) { return c.kind === 'eat' ? 'food' : (c.kind === 'festival' ? 'fest' : (c.trails && c.trails.length ? 'history' : (GROUP_OF[c.type] || 'other'))); }
+    function trailLine(c) {
+        if (!c.trails || !c.trails.length) return '';
+        var t = c.trails[0];
+        return '<p class="tw-card__trail">' + typeIcon({ type: 'heritage' }) + '<span><b>History:</b> <a href="' + esc(t.u) + '" target="_blank" rel="noopener">' + esc(t.t) + '</a>'
+            + (c.trails.length > 1 ? ' and ' + (c.trails.length - 1) + ' more trail' + (c.trails.length > 2 ? 's' : '') : '') + '</span></p>';
+    }
     function foodTrip() { return S.interests.indexOf('food') !== -1; }
     // on a food trip the places to buy or eat the local food are stops too
     function places() { return D.items.filter(function (i) { return i.kind === 'place' || (i.kind === 'eat' && foodTrip()) || (i.kind === 'festival' && month() && i.month === month()); }); }
@@ -688,6 +695,7 @@
             + '<div class="tw-card__body"><h4>' + esc(c.title) + '</h4><p class="tw-card__place">' + esc(c.place) + ' · ' + (c.place === R.night.n ? 'in town' : (o.from[0] <= 15 ? 'near ' + esc(R.night.n) : short(o.from[0]) + ' from ' + esc(R.night.n))) + '</p>'
             + (c.kind === 'eat' && c.where ? '<p class="tw-card__where">' + typeIcon({ type: 'market' }) + '<span><b>Where:</b> ' + esc(c.where) + '</span></p>' : '')
             + (c.blurb ? '<p class="tw-card__blurb">' + esc(c.blurb) + '</p>' : '')
+            + trailLine(c)
             + '<div class="tw-card__meta"><span>' + ICON.clock + esc(S.visit[c.key] != null ? short(S.visit[c.key]) + ' there' : c.visit_label) + '</span>'
             + (dim ? '<span class="tw-card__why">Needs ' + short(o.need) + ' with the travel; ' + short(Math.max(0, D.budget - R.used)) + ' left on Day ' + (R.d + 1) + '</span>'
                    : (o.night ? '<span class="tw-card__fit is-night">' + ICON.moon + 'Stay nearby tonight</span>' : '<span class="tw-card__fit">Fits Day ' + (R.d + 1) + '</span>'))
@@ -2171,6 +2179,13 @@
             });
     }
 
+    // a link from a guide ("?prov=Cavite&interest=heritage", the plan card of a history trail): that
+    // destination is picked and that interest is on; the traveler still starts at step 1
+    (function () {
+        var q = new URLSearchParams(location.search), pv = q.get('prov'), it = q.get('interest');
+        if (pv) $$('[data-dest]').forEach(function (b) { if (b.dataset.dest === pv) { b.setAttribute('aria-pressed', 'true'); S.prov = pv; } });
+        if (it && LABELS[it]) toggleInterest(it, true);
+    })();
     chrome();
 })();
 </script>

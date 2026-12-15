@@ -125,12 +125,34 @@
                 @include('partials.location-video', $videoArgs)
 
                 @if(!empty($c['where']))
+                    @php
+                        // the places on a small map, numbered like the list (App\Services\ThingsMap)
+                        $wherePts = app(\App\Services\ThingsMap::class)->wherePoints($c['where']);
+                        $mapStops = [];
+                        $whereNo = [];
+                        foreach ($wherePts as $wi => $pt) {
+                            if (!$pt) continue;
+                            $whereNo[$wi] = count($mapStops) + 1;
+                            $mapStops[] = ['x' => $pt['x'], 'y' => $pt['y'], 'n' => count($mapStops) + 1, 'title' => $pt['name'], 'name' => $pt['name'], 'place' => '', 'row' => $wi];
+                        }
+                    @endphp
                     <section class="my-6" id="where">
                         <h2>{{ $cfg['where_heading'] }}</h2>
+                        @if($mapStops)
+                            <div class="hi-map" data-hi-map data-land="{{ route('things-map.land', [], false) }}">
+                                @include('history.map', ['land' => ['d' => '', 'labels' => []], 'view' => \App\Services\HistoryTrails::grow(\App\Services\HistoryTrails::bbox($mapStops), .3, 140), 'label' => 'Map of the places named below', 'bar' => false, 'fitLabel' => 'Show every place', 'fitTitle' => 'Every place'])
+                                <p class="ht-credit">The numbers match the list. A pin stands for the town or site named; a province alone is pinned at its centre. Positions from OpenStreetMap. {{ \App\Services\HistoryTrails::map()['credit'] ?? '' }}.</p>
+                                <script type="application/json" data-hi-stops>{!! json_encode($mapStops, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) !!}</script>
+                            </div>
+                        @endif
                         <ul class="hi-where" data-rg-masonry>
-                            @foreach($c['where'] as $w)
-                                <li class="hi-where__item">
-                                    <span class="hi-where__pin">{!! $pin !!}</span>
+                            @foreach($c['where'] as $wi => $w)
+                                <li class="hi-where__item" @isset($whereNo[$wi]) data-hi-row="{{ $whereNo[$wi] - 1 }}" @endisset>
+                                    @isset($whereNo[$wi])
+                                        <button type="button" class="hi-where__pin hi-where__no" data-hi-go="{{ $whereNo[$wi] - 1 }}" aria-label="Show {{ $w['place'] }} on the map">{{ $whereNo[$wi] }}</button>
+                                    @else
+                                        <span class="hi-where__pin">{!! $pin !!}</span>
+                                    @endisset
                                     <span><strong class="hi-where__place">{{ $w['place'] }}</strong>@if($w['note'] !== '')<span class="hi-where__note">{{ $w['note'] }}</span>@endif</span>
                                 </li>
                             @endforeach
@@ -298,6 +320,15 @@
 <script type="application/ld+json">{!! json_encode($ld, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) !!}</script>
 
 @push('head')
+@include('history.style')
+<style>
+    /* the "Where to do it" map */
+    .hi-map { margin: 0 0 1rem; }
+    .hi-map .ht-map { --ht-c: #0f5788; height: clamp(260px, 46vh, 420px); }
+    .hi-where__no { border: 0; cursor: pointer; font: 800 .85rem/1 "Plus Jakarta Sans", Inter, sans-serif; color: #fff !important; background: #0f5788 !important; }
+    .hi-where__item.is-on { border-color: #ef5b3a; box-shadow: 0 0 0 3px rgba(239, 91, 58, .15); }
+    .hi-where__item.is-on .hi-where__no { background: #ef5b3a !important; }
+</style>
 <style>
     /* hub item pages (resources/views/hubs/item.blade.php) */
     .hi-intro p { font-size: 1.14rem; line-height: 1.8; color: #2b3a4e; margin: 0 0 1rem; }
@@ -362,4 +393,59 @@
     .hi-card__go svg { width: .9rem; height: .9rem; }
 </style>
 @endpush
+
+@if(!empty($mapStops))
+@include('history.engine')
+<script>
+(function () {
+    var wrap = document.querySelector('[data-hi-map]');
+    var box = wrap && wrap.querySelector('[data-ht-map]');
+    if (!box || !window.HtMap || !window.fetch) return;
+    var stops = JSON.parse(wrap.querySelector('[data-hi-stops]').textContent);
+    var started = false;
+    function start() {
+        if (started) return;
+        started = true;
+        fetch(wrap.getAttribute('data-land')).then(function (r) { return r.json(); }).then(function (land) {
+            box.querySelector('.ht-land').setAttribute('d', land.d);
+            init(land.labels);
+        }).catch(function () { started = false; });
+    }
+    function init(labels) {
+        var xs = stops.map(function (s) { return s.x; }), ys = stops.map(function (s) { return s.y; });
+        var bb = [Math.min.apply(0, xs), Math.min.apply(0, ys), Math.max.apply(0, xs), Math.max.apply(0, ys)];
+        var rows = document.querySelectorAll('[data-hi-row]'), cur = -1;
+        var m = HtMap(box, { stops: stops, labels: labels }, {
+            pinR: 11, numbers: true, labelMin: 60,
+            insets: function () { return [20, 56, 20, 20]; },
+            onPin: function (i) { pick(i, false); },
+            onFit: function () { pick(-1); m.fitTo(bb, .18, 120); }
+        });
+        function pick(i, fly) {
+            cur = i;
+            m.pins.forEach(function (p, k) { p.g.classList.toggle('is-active', k === i); p.scale = k === i ? 1.25 : 1; });
+            rows.forEach(function (r) { r.classList.toggle('is-on', +r.getAttribute('data-hi-row') === i); });
+            if (i < 0) { m.tag(-1, ''); m.place(); return; }
+            m.pins[i].g.parentNode.appendChild(m.pins[i].g);
+            m.tag(i, stops[i].name);
+            if (fly) { var s = stops[i]; m.fitTo([s.x - 1, s.y - 1, s.x + 1, s.y + 1], .1, 70); }
+        }
+        document.querySelectorAll('[data-hi-go]').forEach(function (b) {
+            b.addEventListener('click', function () {
+                var i = +b.getAttribute('data-hi-go');
+                pick(cur === i ? -1 : i, cur !== i);
+                if (cur < 0) m.fitTo(bb, .18, 120);
+                var r = box.getBoundingClientRect();
+                if (r.top < 0 || r.bottom > window.innerHeight) box.scrollIntoView({ block: 'center', behavior: 'smooth' });
+            });
+        });
+        m.setVB(m.fit(bb, .18, 120));
+    }
+    if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); start(); } }, { rootMargin: '600px 0px' });
+        io.observe(wrap);
+    } else start();
+})();
+</script>
+@endif
 @endsection

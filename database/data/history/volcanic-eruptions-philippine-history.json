@@ -1,0 +1,490 @@
+{
+    "slug": "volcanic-eruptions-philippine-history",
+    "kind": "places",
+    "h1": "Volcanic Eruptions That Changed Philippine Towns",
+    "meta_title": "Volcanic Eruptions in Philippine History: Places to Visit",
+    "meta_description": "Eruptions that buried or moved Philippine towns, from Taal in 1754 and Mayon in 1814 to Pinatubo and Kanlaon, and what visitors find at each place today.",
+    "card_title": "Eruptions that moved towns",
+    "card_blurb": "From Taal in 1754 to Kanlaon in 2024: places where an eruption buried a church, sank a cemetery or moved a whole town, and what stands there now.",
+    "era": "Spanish period to the present",
+    "period": "1754 to 2024",
+    "theme": "places",
+    "checked": "December 2026",
+    "hero_photo": "/storage/rg-media/places/cagsawa-ruins-daraga.jpg",
+    "intro": "PHIVOLCS, the state agency that watches the country's volcanoes and earthquakes, listed 24 active volcanoes in the Philippines in 2020. Some of their eruptions did more than scar a mountainside. They buried churches, took a cemetery under the sea and forced whole towns to start again on new ground: the old town of Taal moved toward Balayan Bay after 1754, the people of Cagsawa moved to Daraga after 1814, and the church of Bacolor in Pampanga still stands half buried by the lahars that followed Pinatubo.\n\nThis page lists eleven such places in date order, from the long Taal eruption of 1754 to the Kanlaon eruption of December 2024. Each stop says what happened there, how many died where a source gives a count, and what a visitor finds today: a ruin, a cross in the sea, a half-buried church or a crater lake.\n\nDeath tolls are given only as the sources give them, and for several eruptions the counts differ; where they do, the stop or the notes say so. Every volcano on this page is active. The section on safety below explains the PHIVOLCS alert levels in general terms, and no current alert level is given here: check the latest PHIVOLCS bulletin and the local government's advice before any trip.",
+    "highlights": [
+        {
+            "big": "1754",
+            "label": "Taal erupts from May to December and the lakeshore towns move"
+        },
+        {
+            "big": "1,335",
+            "label": "Dead in the 1911 Taal eruption, in the PHIVOLCS record"
+        },
+        {
+            "big": "1952",
+            "label": "Commission on Volcanology created after the Hibok-Hibok disaster"
+        },
+        {
+            "big": "5,000+",
+            "label": "Lives saved by the 1991 Pinatubo forecasts, by the USGS estimate"
+        }
+    ],
+    "stops": [
+        {
+            "name": "Ruins of the old Taal church (Old Taal)",
+            "town": "San Nicolas",
+            "province": "Batangas",
+            "lat": 13.92898,
+            "lng": 120.95281,
+            "coord_note": "No coordinates found for the ruins; Wikipedia places them in the poblacion of San Nicolas. The coordinator should geocode them. Position from an OpenStreetMap search: Old Taal Church Ruins, Magsaysay Street, Poblacion, Abelo, San Nicolas, Batangas, Calabarzon, 4207, Philippines.",
+            "date": "15 May to early December 1754",
+            "year": 1754,
+            "title": "Taal leaves the lakeshore",
+            "story": "Before 1754 the town of Taal stood on the shore of Taal Lake, on the site of present San Nicolas; it was the seat of the town from 1572, and from 1732 the capital of the province. The eruption that began on 15 May 1754 went on in phases into December. The PHIVOLCS record describes more than a hundred explosions in the first weeks, houses collapsing under falling ash and stones, flows of hot gas and debris crossing the lake, and in November the complete devastation of Old Taal, Old Lipa, Sala and Old Tanauan, with the Pansipit River, the lake's outlet to the sea, dammed by debris. The parish priest, Father Bencuchillo, wrote that everything was buried beneath a layer of stones, mud and ashes. PHIVOLCS counts 12 known deaths; the town was abandoned and rebuilt near Balayan Bay, and the provincial capital moved to Batangas.",
+            "today": "Stone walls of the old church still stand in the poblacion of San Nicolas, the town that grew on the old site and became a municipality in 1955. A 2024 Daily Tribune report counts them among the surviving 17th-century church ruins of Batangas. The church that replaced them, the Taal Basilica, is on the page of Spanish-era churches.",
+            "people": [
+                "Father Bencuchillo"
+            ],
+            "source": [
+                1,
+                3,
+                4,
+                5,
+                6
+            ],
+            "photo_name": "ruins of the old taal church|san nicolas",
+            "photo": "/storage/rg-media/places/ruins-of-the-old-taal-church-san-nicolas.jpg"
+        },
+        {
+            "name": "Old Tanauan Church Ruins",
+            "town": "Talisay",
+            "province": "Batangas",
+            "lat": 14.09366,
+            "lng": 121.02059,
+            "coord_note": "No coordinates found; Wikipedia places the ruins on the lakeshore of Talisay, in the grounds of the Club Balai Isabel resort. The coordinator should geocode them. Pin at the centre of Talisay, not the exact site.",
+            "date": "1754",
+            "year": 1754,
+            "title": "Tanauan and Lipa move away from the water",
+            "story": "Tanauan was founded in 1584 on the northern shore of Taal Lake, near the foot of the Tagaytay Ridge, with a wooden church and convent; the church was rebuilt in stone around 1732. The eruption of 1754 devastated the lakeshore towns, and with the Pansipit River blocked, the lake rose and flooded the settlements on its shore. Tanauan moved inland to its present site, and Lipa and Sala moved too. The old church of Lipa is said to lie under the lake, where the only trace of the old town is the name of Barangay Lumang Lipa, now in Mataasnakahoy.",
+            "today": "The surviving walls, mainly of the old church, stand inside the grounds of Club Balai Isabel, a private resort in Talisay. Human remains found during landscaping in 2010 led the National Museum to inspect the site that year and to excavate it in 2011, and the digs suggest the ruins served as a cemetery after the town left.",
+            "people": [],
+            "source": [
+                7,
+                1,
+                6,
+                5
+            ],
+            "photo_name": "old tanauan church ruins|talisay",
+            "approx": true,
+            "photo": "/storage/rg-media/places/old-tanauan-church-ruins-talisay.jpg"
+        },
+        {
+            "name": "Cagsawa Ruins",
+            "town": "Daraga",
+            "province": "Albay",
+            "lat": 13.16611,
+            "lng": 123.70111,
+            "coord_note": "Wikipedia infobox for Cagsawa Ruins (13°9′58″N 123°42′4″E)",
+            "date": "1 February 1814",
+            "year": 1814,
+            "title": "Mayon's most destructive eruption",
+            "story": "Earthquakes were felt around Mayon from 31 January 1814 and grew more frequent until the volcano erupted on 1 February. PHIVOLCS classes it as a Plinian eruption, a violent and sustained ejection of ash and rock, with pyroclastic flows, volcanic lightning and lahar, and calls it the most destructive eruption of Mayon on record; its deposits reached 10 to 12 m on the slopes. Camalig, Cagsawa, Budiao, Guinobatan and parts of present Legazpi were badly damaged, and Cagsawa, Budiao and Bubulusan were buried under lahar. PHIVOLCS puts the dead at around 1,200, while other accounts give about 2,000. Cagsawa was never rebuilt: its survivors settled in Daraga, until then a barrio of Cagsawa.",
+            "today": "The ruins of Cagsawa's church remain, and the National Museum's Cagsawa branch nearby, inaugurated on 30 October 1992, shows photographs of Mayon's eruptions with geological and archaeological finds. The church's own history and its heritage status are on the page of Spanish-era churches.",
+            "people": [],
+            "source": [
+                8,
+                9,
+                10
+            ],
+            "photo_name": "cagsawa ruins|daraga",
+            "photo": "/storage/rg-media/places/cagsawa-ruins-daraga.jpg"
+        },
+        {
+            "name": "Bonbon (Guiob) church ruins, old Catarman",
+            "town": "Catarman",
+            "province": "Camiguin",
+            "lat": 9.19867,
+            "lng": 124.63629,
+            "coord_note": "No coordinates found; the ruins are in Barangay Bonbon, Catarman, the site of the old town. The coordinator should geocode them. Position from an OpenStreetMap search: Bonbon, Catarman, Camiguin, Northern Mindanao, 9104, Philippines.",
+            "date": "1871 (16 February or 1 May, by different accounts)",
+            "year": 1871,
+            "title": "A volcano rises beside Catarman",
+            "story": "Old Catarman, on the western side of Camiguin, had a stone church built in 1806. In 1871 a fissure opened on the north-west flank of the island's volcanic range, south-west of the town, and its vent built a new cone, Mount Vulcan, while lava went on reaching the sea for about four years. The eruption destroyed the church, its convent and its bell tower. A parish report quoted in a 2018 column in The Freeman says the town was transferred because a volcano appeared beside the place where the old town used to be. Sources date the outbreak to 16 February 1871 or to 1 May 1871.",
+            "today": "The walls of the church stand in Barangay Bonbon, and were declared a National Cultural Treasure in December 2018, together with the Sunken Cemetery. The province formally presented the two sites and a Moro watchtower in Guinsiliban on 7 January 2019, and the governor asked that the ruins be kept for visits only.",
+            "people": [],
+            "source": [
+                11,
+                14,
+                13,
+                12
+            ],
+            "photo_name": "gui ob church ruins|catarman",
+            "approx": true,
+            "photo": "/storage/rg-media/places/gui-ob-church-ruins-catarman.jpg"
+        },
+        {
+            "name": "Sunken Cemetery",
+            "town": "Catarman",
+            "province": "Camiguin",
+            "lat": 9.20675,
+            "lng": 124.632972,
+            "coord_note": "Wikipedia infobox for Sunken Cemetery (9°12′24.3″N 124°37′58.7″E)",
+            "date": "1871",
+            "year": 1871,
+            "title": "The graveyard that went under the sea",
+            "story": "The same eruption that destroyed the Bonbon church took the Spanish-era cemetery of old Catarman under the sea, as the shore where it stood subsided. Historians quoted by the Philippine Star say the cemetery belonged to a community guarded by a fortress, where an earlier church dedicated to San Roque and a convent had stood. For years a hardwood cross standing above the water marked the spot.",
+            "today": "A large white cross, built by the provincial government in 1982, now marks the site offshore. The tombs lie up to about 6 m underwater, covered in coral, and are visited by snorkellers and divers; some features can be seen at low tide. The cemetery was declared a National Cultural Treasure in December 2018.",
+            "people": [],
+            "source": [
+                11,
+                15,
+                14
+            ],
+            "photo_name": "sunken cemetery|catarman",
+            "photo": "/storage/rg-media/places/sunken-cemetery-catarman.jpg"
+        },
+        {
+            "name": "Taal Volcano Island",
+            "town": "Talisay",
+            "province": "Batangas",
+            "lat": 14.01,
+            "lng": 120.9975,
+            "coord_note": "Wikipedia infobox for Taal Volcano (14°0′36″N 120°59′51″E), the volcano as a whole; villages on the island belonged to Talisay and San Nicolas (Philstar, 2020)",
+            "date": "27 January to February 1911, and 28 to 30 September 1965",
+            "year": 1911,
+            "title": "The island emptied twice",
+            "story": "Taal's eruption of late January 1911 was steam-driven and very violent. At its height, in the early hours of 30 January, surges of hot gas and debris swept the whole island, Talisay and the lakeshore villages to the west, and ash fell 25 to 80 cm deep; PHIVOLCS records 1,335 dead, most of them scalded by steam and hot mud, and all seven villages on the island were wiped out. The island itself sank by 1 to 3 m. On 28 September 1965, from about 2:40 in the morning, a new vent at Mount Tabaro erupted; its surges crossed the lake, its ash and rock covered about 60 square kilometres, and PHIVOLCS counts 200 dead.",
+            "today": "PHIVOLCS rules out permanent settlement on the island even when the volcano is quiet. The eruption of 12 January 2020 forced thousands to evacuate and left the island's houses and schools buried in ash, and the province moved to resettle its residents elsewhere in Batangas and to bar them from returning. Visitors see the island from the lakeshore towns and the Tagaytay Ridge.",
+            "people": [],
+            "source": [
+                2,
+                16,
+                6,
+                17,
+                18
+            ],
+            "photo_name": "Taal Lake and volcano view from the ridge|Tagaytay City",
+            "photo": "/storage/rg-media/places/taal-lake-and-volcano-view-from-the-ridge-tagaytay-city.jpg"
+        },
+        {
+            "name": "Mount Hibok-Hibok",
+            "town": "Mambajao",
+            "province": "Camiguin",
+            "lat": 9.20056,
+            "lng": 124.66806,
+            "coord_note": "Wikipedia infobox for Mount Hibok-Hibok (9°12′02″N 124°40′05″E)",
+            "date": "4 December 1951",
+            "year": 1951,
+            "title": "The eruption that led to PHIVOLCS",
+            "story": "Hibok-Hibok, the volcano above Mambajao, rumbled and smoked from 1948, and landslides during an eruption in 1949 killed 79 people. On the morning of 4 December 1951 a lava dome collapsed and glowing avalanches of hot gas and rock swept down its slopes, destroying nearly 19 square kilometres of land, mostly around Mambajao. PHIVOLCS gives at least 3,000 dead and the provincial government over 3,000, though other published counts are lower. Camiguin's population fell from about 69,000 before the eruption to about 34,000 as people left the island. The country then had no agency to watch its volcanoes, and Republic Act 766 of 20 June 1952 created the Commission on Volcanology, which became PHIVOLCS.",
+            "today": "PHIVOLCS and the provincial government dedicated a marker for the eruption at the Mambajao Municipal Hall on 22 July 2026, opening the 75th anniversary year. The PHIVOLCS Hibok-Hibok Volcano Observatory watches the volcano, which with Mount Timpoong forms a natural monument named an ASEAN Heritage Park in 2015; climbing it needs a permit from the DENR office in Mambajao.",
+            "people": [],
+            "source": [
+                19,
+                20,
+                21,
+                14
+            ],
+            "photo_name": "mount hibok hibok|mambajao",
+            "photo": "/storage/rg-media/places/mount-hibok-hibok-mambajao.jpg"
+        },
+        {
+            "name": "Mount Pinatubo and Lake Pinatubo",
+            "town": "Botolan",
+            "province": "Zambales",
+            "lat": 15.14361,
+            "lng": 120.35028,
+            "coord_note": "Wikipedia infobox for Lake Pinatubo, the crater lake, which Wikipedia places in Botolan; the summit stands where Zambales, Tarlac and Pampanga meet, and treks start from Capas, Tarlac",
+            "date": "15 June 1991",
+            "year": 1991,
+            "title": "An eruption that was forecast",
+            "story": "Unrest at Pinatubo began on 2 April 1991 with small steam explosions. PHIVOLCS, under its director Raymundo Punongbayan, and a team from the United States Geological Survey led by Chris Newhall set up seismic stations and tiltmeters, and their warnings led to the evacuation of tens of thousands of people; on 10 June about 15,000 non-essential personnel and dependents left Clark Air Base, 14 km from the volcano. The climactic eruption came on 15 June 1991, while Typhoon Yunya brought rain and wind, and its ash column rose about 35 km. More than 840 people died, mostly when roofs collapsed under wet, heavy ash, and the USGS estimates that the forecast and evacuations saved more than 5,000 lives. The eruption also drove the Aeta from their homes on the mountain.",
+            "today": "The new crater filled with rain to form Lake Pinatubo, which was partly drained in September 2001 before its west wall gave way into the Maraunot River in Botolan on 10 July 2002. Treks to the lake usually start from Barangay Santa Juliana in Capas, Tarlac, and under the PHIVOLCS scheme for Pinatubo visitors take extreme caution in the caldera at Alert Level 1 and may not enter it at Level 2 or higher. In 2009 and 2010 Aeta communities in Pampanga and Zambales received titles to their ancestral domains.",
+            "people": [
+                "Raymundo Punongbayan",
+                "Chris Newhall"
+            ],
+            "source": [
+                22,
+                23,
+                24,
+                18
+            ]
+        },
+        {
+            "name": "Bonga and Mabinit, on Mayon's southern slopes",
+            "town": "Legazpi",
+            "province": "Albay",
+            "lat": 13.18451,
+            "lng": 123.71715,
+            "coord_note": "No coordinates found; the Bonga gully is on Mayon's southern side, above the villages of Bonga and Mabinit in Legazpi City. The coordinator should geocode Bonga, Legazpi City, and mark it approx. Position from an OpenStreetMap search: Mabinit, Legazpi, Albay, Bicol Region, 4500, Philippines.",
+            "date": "2 February 1993",
+            "year": 1993,
+            "title": "A flow down the Bonga gully",
+            "story": "On 2 February 1993 Mayon erupted and a pyroclastic flow ran down the Bonga gully on the volcano's southern side. PHIVOLCS counts 77 dead and five injured; the flows hit Mabinit and Bonga, and ash fell on Camalig, Santo Domingo and Legazpi. Explosions at the summit went on until 14 March, followed by lava and more pyroclastic flows until early April. Twenty years later, on 7 May 2013, a sudden steam-driven explosion killed climbers near the summit, and PHIVOLCS said that no one might have died had climbers not been near the peak.",
+            "today": "The upper gullies lie within the 6 km Permanent Danger Zone that PHIVOLCS asks people to stay out of even when Mayon is quiet, because steam-driven explosions and ash puffs can come without warning. Mayon is best seen from a distance, from Cagsawa or from Legazpi.",
+            "people": [],
+            "source": [
+                9,
+                8,
+                18
+            ],
+            "approx": true
+        },
+        {
+            "name": "San Guillermo Parish Church",
+            "town": "Bacolor",
+            "province": "Pampanga",
+            "lat": 14.99656,
+            "lng": 120.65139,
+            "coord_note": "No coordinates found; the church is in Bacolor, just off the main highway. The coordinator should geocode it. Pin at the centre of Bacolor, not the exact site.",
+            "date": "1991 to 1995",
+            "year": 1995,
+            "title": "The church half buried by lahar",
+            "story": "Pinatubo's eruption left huge loose deposits on its slopes, and for years the rains turned them into lahars, mudflows of volcanic debris and water, that poured down the river channels. Bacolor was the worst-hit place in Pampanga, and regular lahar attacks went on until 1995. On 1 October 1995 the rains of Typhoon Mameng sent a lahar over the dike of Gugu Creek and buried much of the town, among it the village of Cabalantian; the toll was disputed, and a later list counted fewer than 100 dead and missing. That year lahar also filled the San Guillermo church, founded by the Augustinians in 1576 and rebuilt after an earthquake in the 19th century, to half its 12 m height, under about 6 m of lahar. More than 50,000 residents moved to resettlement areas.",
+            "today": "The church still serves its parish, with the lower half under lahar: people enter through the upper windows, turned into doorways, as they do for the town fiesta on 10 February. The altar and retablo were dug out and set up again under the dome, and a small museum by the facade, the Recuerdos Sagrados de Bacolor, shows paintings of the 1991 eruption. The town's role as a Spanish seat of government in 1762 to 1764 is on the page of Philippine capitals.",
+            "people": [],
+            "source": [
+                25,
+                26,
+                27,
+                22
+            ],
+            "photo_name": "san guillermo parish church|bacolor",
+            "approx": true,
+            "photo": "/storage/rg-media/places/san-guillermo-parish-church-bacolor.jpg"
+        },
+        {
+            "name": "Kanlaon Volcano",
+            "town": "Canlaon City",
+            "province": "Negros Oriental",
+            "lat": 10.41139,
+            "lng": 123.13245,
+            "coord_note": "No coordinates found; the volcano is in Canlaon City, Negros Oriental, and its southern slopes reach La Castellana, Negros Occidental. The coordinator should geocode the summit. Position from an OpenStreetMap search: Mount Kanlaon, La Castellana, Negros Occidental, Negros Island Region, 6131, Philippines.",
+            "date": "9 December 2024",
+            "year": 2024,
+            "title": "Evacuations on Negros",
+            "story": "At 3:03 in the afternoon of 9 December 2024 an explosive eruption at Kanlaon's summit vent sent a plume about 4,000 m above the vent in just under four minutes. Pyroclastic flows ran 2 to 3.4 km down the south-south-eastern slopes toward Masulog in La Castellana, and ash fell over a wide area to the west, as far as towns of Iloilo, Antique and Guimaras. PHIVOLCS raised its alert for the volcano to Level 3 that day and advised the evacuation of communities within 6 km of the summit crater. The disaster office of La Castellana reported 628 families, 2,616 people, moved out of four upland barangays.",
+            "today": "The PHIVOLCS scheme for Kanlaon keeps a 4 km Permanent Danger Zone around the summit, closed to entry from Alert Level 1 and widened as the level rises, and PHIVOLCS warns that heavy rain can send lahars down the channels of the southern flanks toward La Castellana and Canlaon City. Check the current bulletin before going anywhere near the mountain.",
+            "people": [],
+            "source": [
+                28,
+                29,
+                18
+            ],
+            "photo_name": "kanlaon volcano|canlaon city",
+            "photo": "/storage/rg-media/places/kanlaon-volcano-viewed-from-the-city-canlaon-city.jpg"
+        }
+    ],
+    "sections": [
+        {
+            "heading": "Towns that moved after an eruption",
+            "body": "The clearest mark eruptions have left on the map is where towns stand. After 1754 the lakeshore towns of Taal, Tanauan, Lipa and Sala were rebuilt away from the water, and the provincial capital moved from Taal to Batangas; most official sources give 1754 for that move, though the province's own website also gives 1889. Cagsawa's survivors settled in Daraga after 1814, and old Catarman on Camiguin was moved after a new volcano rose beside it in 1871.\n\nIn the 20th century people moved rather than whole towns. Camiguin's population roughly halved after the eruption of 1951, and after Pinatubo more than 50,000 residents of Bacolor went to resettlement areas while lahar raised the ground of the town by several metres. On Taal Volcano Island permanent settlement has long been ruled out, and after the 2020 eruption the province set out to resettle the island's people elsewhere in Batangas."
+        },
+        {
+            "heading": "From Hibok-Hibok to PHIVOLCS: watching the volcanoes",
+            "body": "Before 1952 the country had no government agency dedicated to its active volcanoes. The disaster on Camiguin in December 1951 led Congress to pass Republic Act 766 on 20 June 1952, creating the Commission on Volcanology to study active volcanoes, prepare eruption response plans and recommend measures to protect lives and property. It became the Philippine Institute of Volcanology in 1982, took on earthquakes in 1984 under its present name, PHIVOLCS, and was placed under the Department of Science and Technology in 1987.\n\nIts best-known test came at Pinatubo in 1991, where PHIVOLCS and a United States Geological Survey team set up seven seismic stations and two tiltmeters, and the evacuations ordered before the climactic eruption of 15 June saved, by the USGS estimate, more than 5,000 lives. For older eruptions, such as Taal in 1754, the record rests on accounts written at the time, among them the letters of the Taal parish priest, which is one reason early counts of the dead are uncertain."
+        },
+        {
+            "heading": "Visiting volcano country safely",
+            "body": "PHIVOLCS publishes alert levels for active volcanoes on a scale of 0 to 5. At Level 0 a volcano is quiet, but sudden steam explosions, rockfalls and landslides can still happen near the vent, which is why each has a Permanent Danger Zone, generally 4 km around the vent and 6 km at Mayon. From Level 1, low unrest, entry into that zone is prohibited; from Level 2 upward the danger zone widens as unrest grows, up to evacuations well beyond it. Taal, Mayon, Kanlaon and Pinatubo have their own versions of the scheme: Taal's rules out permanent settlement on Volcano Island even at Level 0, and Pinatubo's closes the caldera from Level 2.\n\nAlert levels change, so this page gives none of the current ones. Before a trip, read the latest bulletin on the PHIVOLCS website and follow the local government's advisories. Rain is a danger too: lahars can come down the river channels below a volcano long after an eruption, as they did around Pinatubo for years, and PHIVOLCS warns of them on Kanlaon's southern flanks."
+        }
+    ],
+    "visit_tips": [
+        "The Taal stops group around Taal Lake in Batangas: the old Taal church ruins in San Nicolas and the old Tanauan ruins in Talisay are on the lakeshore, while Taal Volcano Island is seen from the shore or the Tagaytay Ridge, not visited. The Old Tanauan ruins stand in the grounds of a private resort.",
+        "On Camiguin, the Bonbon church ruins and the Sunken Cemetery are both in Barangay Bonbon, Catarman; the cemetery's cross stands offshore, and its tombs are for snorkellers and divers. Climbing Hibok-Hibok above Mambajao needs a DENR permit from the office in Mambajao.",
+        "Cagsawa in Daraga and the views of Mayon around Legazpi fit in a day in Albay; keep out of Mayon's 6 km Permanent Danger Zone whatever the alert level.",
+        "Bacolor's half-buried church is in the Pampanga lowlands, while the Lake Pinatubo trek starts from Barangay Santa Juliana in Capas, Tarlac; the caldera closes when the alert level rises, so ask in Capas before going.",
+        "Check the latest PHIVOLCS bulletin and local advisories before visiting any volcano on this page, and stay away from river channels below a volcano in heavy rain."
+    ],
+    "faq": [
+        {
+            "q": "Why did the town of Taal move?",
+            "a": "The eruption of 1754, which lasted from May into December, devastated Old Taal and the other lakeshore towns and dammed the Pansipit River, the lake's outlet. The town was rebuilt near Balayan Bay, and the ruins of its old church still stand in San Nicolas."
+        },
+        {
+            "q": "What happened at the Cagsawa ruins?",
+            "a": "Mayon erupted on 1 February 1814 and buried Cagsawa and nearby towns under ash and lahar. PHIVOLCS puts the dead at around 1,200, while other accounts give about 2,000. Cagsawa was never rebuilt, and its survivors settled in Daraga."
+        },
+        {
+            "q": "How did the Sunken Cemetery in Camiguin sink?",
+            "a": "In 1871 a new volcanic vent opened beside old Catarman and built Mount Vulcan. The eruption destroyed the town, and the shore where its cemetery stood subsided into the sea. A white cross built in 1982 marks the spot."
+        },
+        {
+            "q": "How many people died in the 1991 Mount Pinatubo eruption?",
+            "a": "The USGS says more than 840 people died, mostly when roofs collapsed under wet ash while Typhoon Yunya passed. By its estimate the forecast and evacuations saved more than 5,000 lives."
+        },
+        {
+            "q": "Why is the Bacolor church half buried?",
+            "a": "Lahars from Pinatubo's loose deposits buried much of Bacolor in the years after 1991, and in 1995 they filled the San Guillermo church to half its height, under about 6 m of lahar. People now enter through its upper windows."
+        },
+        {
+            "q": "Can you visit Taal Volcano Island?",
+            "a": "PHIVOLCS rules out permanent settlement on the island even at Alert Level 0, and after the 2020 eruption its residents were barred from returning. Check the latest PHIVOLCS bulletin and local advisories; most visitors see the island from the lakeshore or the Tagaytay Ridge."
+        }
+    ],
+    "sources": [
+        {
+            "title": "Eruption History: Taal Volcano, items 21 to 40 (1707 to 1904, including the 1754 eruption)",
+            "publisher": "PHIVOLCS, VMEPD eruption database (WOVOdat)",
+            "url": "https://wovodat.phivolcs.dost.gov.ph/volcan/erupt-history?volcan=580&sdate=&edate=&btn-search=&page=2"
+        },
+        {
+            "title": "Eruption History: Taal Volcano, items 1 to 20 (1911 to 2026)",
+            "publisher": "PHIVOLCS, VMEPD eruption database (WOVOdat)",
+            "url": "https://wovodat.phivolcs.dost.gov.ph/volcan/erupt-history?volcan=580&sdate=&edate=&btn-search="
+        },
+        {
+            "title": "The capital of Batangas was once Taal. Then 1754 happened (Ratziel San Juan, 15 January 2020)",
+            "publisher": "Philstar.com",
+            "url": "https://philstar.com/headlines/2020/01/15/1985073/capital-batangas-was-once-taal-then-1754-happened"
+        },
+        {
+            "title": "San Nicolas, Batangas",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/San_Nicolas,_Batangas"
+        },
+        {
+            "title": "Retracing the Hargrove expedition in Taal three decades after (Edgar Allan M. Sembrano, January 2024)",
+            "publisher": "Daily Tribune",
+            "url": "https://tribune.net.ph/2024/01/21/retracing-the-hargrove-expedition-in-taalthree-decades-after"
+        },
+        {
+            "title": "Taal Volcano",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Taal_Volcano"
+        },
+        {
+            "title": "Old Tanauan Church Ruins",
+            "publisher": "Wikipedia (citing National Museum reports of 2010 and 2011)",
+            "url": "https://en.wikipedia.org/wiki/Old_Tanauan_Church_Ruins"
+        },
+        {
+            "title": "PH marks 207th year since the most deadly eruption of Mayon Volcano (Ellalyn De Vera-Ruiz, 2 February 2021)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2021/02/02/ph-marks-207th-year-since-the-most-deadly-eruption-of-mayon-volcano/"
+        },
+        {
+            "title": "Deadly Mayon eruption just a mild event in last 400 years (7 May 2013)",
+            "publisher": "GMA News Online",
+            "url": "https://www.gmanetwork.com/news/topstories/nation/307167/deadly-mayon-eruption-just-a-mild-event-in-last-400-years/story"
+        },
+        {
+            "title": "Cagsawa Ruins",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Cagsawa_Ruins"
+        },
+        {
+            "title": "3 Camiguin tourist spots declared as heritage sites (Gerry Lee Gorit, 11 January 2019)",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/travel-and-tourism/2019/01/11/1883967/3-camiguin-tourist-spots-declared-heritage-sites"
+        },
+        {
+            "title": "Camiguin unveils 3 historical sites (7 January 2019, from the Philippine News Agency)",
+            "publisher": "PTV News",
+            "url": "https://ptvnews.ph/camiguin-unveils-3-historical-sites/"
+        },
+        {
+            "title": "Parishes of the Island of Camiguin (Clarence Paul Oaminal, 21 March 2018)",
+            "publisher": "The Freeman (Philstar)",
+            "url": "https://www.philstar.com/the-freeman/opinion/2018/03/21/1798933/parishes-island-camiguin"
+        },
+        {
+            "title": "Mount Hibok-Hibok",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Hibok-Hibok"
+        },
+        {
+            "title": "Sunken Cemetery",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Sunken_Cemetery"
+        },
+        {
+            "title": "Timeline of Taal Volcano eruptions (Nicole-Anne C. Lagrimas, 13 January 2020)",
+            "publisher": "GMA News Online",
+            "url": "https://www.gmanetwork.com/news/scitech/science/721983/timeline-of-taal-volcano-eruptions/story/"
+        },
+        {
+            "title": "Future uncertain for volcano island residents after Taal destroyed their homes, way of life (Gaea Katreena Cabico, 29 January 2020)",
+            "publisher": "Philstar.com",
+            "url": "https://philstar.com/headlines/2020/01/29/1988780/future-uncertain-volcano-island-residents-after-taal-destroyed-their-homes-way-life"
+        },
+        {
+            "title": "Volcano Alert Levels",
+            "publisher": "PHIVOLCS",
+            "url": "https://www.phivolcs.dost.gov.ph/index.php/volcano-hazard/volcano-alert-level"
+        },
+        {
+            "title": "Camiguin's Mt. Hibok-hibok eruption gave birth to today's Phivolcs (Carolyn O. Arguillas, 17 January 2020)",
+            "publisher": "MindaNews",
+            "url": "https://mindanews.com/top-stories/2020/01/camiguins-mt-hibok-hibok-eruption-gave-birth-to-todays-phivolcs/"
+        },
+        {
+            "title": "Press release: From Hibok-Hibok to PHIVOLCS: Commemorating the 1951 Eruption (July 2026)",
+            "publisher": "PHIVOLCS",
+            "url": "https://www.phivolcs.dost.gov.ph/press-release-from-hibok-hibok-to-phivolcs-commemorating-the-1951-eruption/"
+        },
+        {
+            "title": "EXPLAINER: How the 1951 Hibok-Hibok eruption led to the creation of PHIVOLCS (Mariel Celine Serquiña, 22 July 2026)",
+            "publisher": "GMA News Online",
+            "url": "https://www.gmanetwork.com/news/scitech/science/995798/explainer-how-the-1951-hibok-hibok-eruption-led-to-the-creation-of-phivolcs/story"
+        },
+        {
+            "title": "Remembering Mount Pinatubo 25 Years Ago: Mitigating a Crisis (13 June 2016)",
+            "publisher": "U.S. Geological Survey",
+            "url": "https://www.usgs.gov/news/remembering-mount-pinatubo-25-years-ago-mitigating-crisis"
+        },
+        {
+            "title": "Mount Pinatubo",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mount_Pinatubo"
+        },
+        {
+            "title": "Lake Pinatubo",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Lake_Pinatubo"
+        },
+        {
+            "title": "28 years after Pinatubo: Eruption, lahar, and resilience (Johnna Villaviray Giolagon, VERA Files, 5 February 2019)",
+            "publisher": "Philstar.com",
+            "url": "https://philstar.com/headlines/2019/02/05/1890763/28-years-after-pinatubo-eruption-lahar-and-resilience"
+        },
+        {
+            "title": "San Guillermo Parish Church (Bacolor)",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/San_Guillermo_Parish_Church_(Bacolor)"
+        },
+        {
+            "title": "Cabalantian rising",
+            "publisher": "Philippine Daily Inquirer",
+            "url": "https://newsinfo.inquirer.net/1951935/cabalantian-rising"
+        },
+        {
+            "title": "Kanlaon Volcano Eruption Update, 10 December 2024",
+            "publisher": "PHIVOLCS",
+            "url": "https://www.phivolcs.dost.gov.ph/kanlaon-volcano-eruption-update-10-december-2024-05-00-am/"
+        },
+        {
+            "title": "Kanlaon eruption displaces 630 families (Glazyl Masculino, 9 December 2024)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2024/12/9/kanlaon-eruption-displaces-630-families"
+        }
+    ],
+    "photo_queries": [
+        "ruins of the old taal church|san nicolas",
+        "old tanauan church ruins|talisay",
+        "cagsawa ruins|daraga",
+        "gui ob church ruins|catarman",
+        "sunken cemetery|catarman",
+        "taal lake and volcano view from the ridge|tagaytay city (for the Taal Volcano Island stop)",
+        "mount hibok hibok|mambajao",
+        "bucao river lahar fields|botolan (Pinatubo lahar country, for the Pinatubo stop if no crater photo)",
+        "san guillermo parish church|bacolor",
+        "kanlaon volcano|canlaon city",
+        "walkway to the old volcano|catarman (alternative: Mount Vulcan, 1871)",
+        "sunken shrine of our lady of lourdes cabetican|bacolor (alternative for the lahar story)",
+        "Bonga gully, Mayon Volcano, Legazpi City, Albay (no registry entry found)"
+    ],
+    "notes": "Death tolls: Taal 1754, PHIVOLCS lists 12 known deaths (an earlier PHIVOLCS study, quoted in news, called the number undetermined). Taal 1911, 1,335 in the PHIVOLCS database and GMA; Wikipedia's text says about 1,100. Taal 1965, 200 in the PHIVOLCS database and GMA; Wikipedia's table gives 235 and its text about a hundred. Taal 2020, the PHIVOLCS database lists no deaths; Wikipedia gives 39, mostly indirect, so no figure is given. Mayon 1814, about 1,200 per PHIVOLCS (Manila Bulletin, GMA); Wikipedia's Cagsawa article gives about 2,000. Mayon 1993, 77 dead and five injured per PHIVOLCS (GMA, Manila Bulletin); other sources give 68 to 79, and a 2006 Manila Times report seen in search results names Matanag, Buyuan, Mabinit and Bonga as the victims' villages; whether they were mostly farmers (as the Global Volcanism Program is quoted saying) was not confirmed in a page opened, so it is left out. Mayon 2013, the GMA source does not give the number of climbers killed, so none is given. Hibok-Hibok 1951, PHIVOLCS 'at least 3,000' and the provincial government 'over 3,000' (both as quoted by MindaNews 2020); GMA 2026 says thousands; search results showed lower figures (about 500 in a Wikiversity page; 286 bodies recovered and 800 missing in a 2015 Freeman column), so the stop says other counts are lower. The PHIVOLCS 2026 press release gives no number. Pinatubo 1991, USGS (2016) more than 840; slides by Newhall seen in search results give about 400 in the eruption, about 500 more in evacuation camps and 400 to 500 from lahars. Dates: Taal 1754 runs 15 May to 2 December in the PHIVOLCS phases; Wikipedia gives an end of 4 or 12 December, so the page says early December. The provincial capital's move from Taal to Batangas: most official sources give 1754, the province's website also says 1889 (Philstar 2020). Old Taal: the Wikipedia statement that it was the town seat from 1572 rests on a 1953 barrio history; San Nicolas became a municipality under Republic Act 1229 of 1955. The sunken church of Lipa: Hargrove and Medina, 'Sunken Ruins in Lake Taal: An Investigation of a Legend', Philippine Studies 36:3 (1988), could not be opened (403); a Philstar Starweek piece in search results says Hargrove thought the structure more likely a fort. Old Tanauan: public access to the ruins in the resort grounds was not confirmed. Camiguin 1871: Wikipedia's Hibok-Hibok article dates the fissure 16 February to 30 April 1871 with lava reaching the sea for four years; Philstar (2019) and Wikipedia's Sunken Cemetery article give 1 May 1871; the Freeman column gives 16 February for the eruptions and 1 May for the appearance of the volcano; a search result says the marker reads 13 May 1871 and a local page gives 10 October 1870, neither confirmed. The National Cultural Treasure declaration of the Bonbon ruins and the Sunken Cemetery is attributed to the National Museum (Wikipedia, citing the Inquirer of 16 December 2018) and to the National Historical Commission (PTV); the page names neither body. The new town site is called Guiob in some accounts; the ruins appear as Bonbon Church Ruins (Philstar) and Guiob church ruins (Wikipedia). The Walkway or Stations of the Cross up Mount Vulcan is in the photo registry but no source was opened for it. Taal Volcano Island: the stop's town is Talisay; Philstar 2020 places island households in Sitio San Isidro, Talisay, and Barangay Pulang Bato, San Nicolas. The 1965 vent at Mount Tabaro is from Wikipedia. Bacolor: Wikipedia dates the church's burial to 3 September 1995, the Inquirer's Cabalantian story (seen in search results, not opened, as the Inquirer refuses the fetcher) centres on 1 October 1995, so the stop says only that year; Wikipedia gives both 1886 and 1897 for the rebuilding, so the stop says the 19th century. The Cabalantian toll: at least 100 in Wikipedia's lahar article, fewer than 100 dead and missing in the later list reported by the Inquirer, which also says a figure of 1,000 was called exaggerated. Kanlaon: the Manila Bulletin headline says 630 families and its text 628; later DSWD reports (seen in search results) counted about 14,000 people in evacuation centres by 22 December 2024. No current alert level is given for any volcano by design. The PHIVOLCS count of 24 active volcanoes is from MindaNews (2020) and may have changed. Left out: Mayon 1897 (at least 350 dead per PHIVOLCS via GMA; Philstar says more than 400), the 2006 typhoon lahars on Mayon (about 1,000 dead per the Inquirer, a typhoon disaster rather than an eruption), Bulusan and Didicas, and the Bucao River lahar fields of Botolan."
+}

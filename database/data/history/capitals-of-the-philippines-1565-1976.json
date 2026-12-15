@@ -1,0 +1,530 @@
+{
+    "slug": "capitals-of-the-philippines-1565-1976",
+    "kind": "journey",
+    "h1": "Capitals of the Philippines, 1565 to 1976",
+    "meta_title": "Capitals of the Philippines, 1565 to 1976: Every Seat",
+    "meta_description": "Where the Philippine government sat from 1565 to 1976: Cebu, Panay, Manila, Bacolor, Malolos, Tarlac, Baguio, Corregidor, Tacloban and Quezon City.",
+    "card_title": "Capitals of the Philippines, 1565 to 1976",
+    "card_blurb": "From Legazpi's fort in Cebu to Quezon City and back to Manila: every place that held the seat of government, and the acts that moved it.",
+    "era": "Spanish rule to the Republic",
+    "period": "1565 to 1976",
+    "theme": "journeys",
+    "checked": "December 2026",
+    "hero_photo": "/storage/rg-media/places/malolos-cathedral-basilica-minore-de-la-inmaculada-concepcion-malolos.jpg",
+    "intro": "Manila has been the capital of the Philippines for most of the last four and a half centuries, but not for all of them. The first Spanish settlement was in Cebu, the camp moved to Panay, and only in 1571 did Miguel López de Legazpi settle in Manila. War moved the seat of government again and again: to Bacolor in Pampanga while the British held Manila from 1762 to 1764, to Kawit, Malolos and a string of Central Luzon towns during the Philippine Revolution, to the Malinta Tunnel on Corregidor at the start of the Second World War, into exile, and back by way of Tacloban in 1944. From 1948 to 1976 the capital by law was Quezon City.\n\nThis page follows those moves in order of date, one stop for each seat, with the date and, where there is one, the law or decree behind the move. The line on the map shows the order in which the government moved, not a road; where a seat was reached from Manila rather than from the stop before, the line starts in Manila. Legazpi's voyage and Aguinaldo's retreat have their own trails, so those stops are kept short and stay with the seat of government.\n\nThe sections after the stops explain the difference between a capital and a seat of government, how Quezon City was chosen after the war, the government in exile from 1942 to 1944, and the years when two governments claimed the islands at once.",
+    "highlights": [
+        {
+            "big": "1571",
+            "label": "Manila becomes the Spanish capital"
+        },
+        {
+            "big": "1762 to 1764",
+            "label": "Spanish government seated at Bacolor"
+        },
+        {
+            "big": "17 Jul 1948",
+            "label": "Quezon City made the capital (RA 333)"
+        },
+        {
+            "big": "24 Jun 1976",
+            "label": "Manila the capital again (PD 940)"
+        }
+    ],
+    "stops": [
+        {
+            "name": "Fort San Pedro and the Spanish town of San Miguel",
+            "town": "Cebu City",
+            "province": "Cebu",
+            "lat": 10.29222,
+            "lng": 123.90583,
+            "coord_note": "Wikipedia infobox for Fort San Pedro.",
+            "date": "8 May 1565 to early 1569",
+            "year": 1565,
+            "title": "The first Spanish settlement",
+            "story": "Legazpi's expedition reached Cebu in 1565, and on 8 May he broke ground for a fort and a Spanish town named San Miguel and took possession of the islands for the king of Spain. For almost four years this small settlement behind a wooden fort was the seat of the only Spanish government in the islands. From 2 October 1568 a Portuguese squadron under Gonçalo Pereira, with four galleons and smaller ships, lay off Cebu for four months of skirmishes and talks, and the Portuguese sailed away first, on 1 January 1569. Cebu's food was by then badly strained, and Legazpi soon moved his camp.",
+            "leg": "",
+            "today": "Legazpi's log fort was later rebuilt in stone, and the present fort has 1738 on its gate. The Cebu City government keeps it as a historical park beside Plaza Independencia, with a museum in part of it, and it was declared a National Cultural Treasure in 2020. The founding of San Miguel and the finding of the Santo Niño are told on the Legazpi expedition page.",
+            "people": [
+                "Miguel López de Legazpi",
+                "Gonçalo Pereira"
+            ],
+            "source": [
+                1,
+                2,
+                3
+            ],
+            "photo": "/storage/rg-media/places/fort-san-pedro-cebu-city.jpg"
+        },
+        {
+            "name": "Pan-ay, on the river of Panay",
+            "town": "Panay",
+            "province": "Capiz",
+            "lat": 11.5553,
+            "lng": 122.7931,
+            "coord_note": "Wikipedia infobox for Panay, Capiz (town centre); the exact site of Legazpi's camp is not known.",
+            "date": "1569 to April 1571",
+            "year": 1569,
+            "title": "The camp moves to Panay",
+            "story": "Soon after the Portuguese left, Legazpi moved his headquarters to Panay, which was better supplied with food and farther from the Portuguese, and the settlement on the river of Panay, by the present town of Pan-ay, became the second Spanish settlement in the islands. Juan de la Isla arrived with reinforcements and Legazpi's promotion to governor and captain-general, with leave to grant encomiendas, and a fortress was built there in late 1570. From Panay Legazpi sent his captains north to Mindoro and Luzon, and in 1571 he sailed with his force for Manila.",
+            "leg": "The Spanish camp moved by sea from Cebu to the river of Panay, on the north coast of the island of Panay, early in 1569.",
+            "today": "Pan-ay is a town of Capiz known for the coral-stone Santa Monica Church, whose great bell of about 10 tons was completed in 1878, and for a Paseo de Evangelización 1566 marker in the town plaza. The sources found name no marker for Legazpi's camp.",
+            "people": [
+                "Miguel López de Legazpi",
+                "Juan de la Isla"
+            ],
+            "source": [
+                1,
+                4
+            ]
+        },
+        {
+            "name": "Palacio del Gobernador, Intramuros",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.5916,
+            "lng": 120.9725,
+            "coord_note": "Wikipedia infobox for the Palacio del Gobernador, on Plaza de Roma (the old Plaza de Armas) in Intramuros.",
+            "date": "May 1571 to 3 June 1863",
+            "year": 1571,
+            "title": "Manila, capital of the Spanish Philippines",
+            "story": "Legazpi landed at Manila in May 1571 and in June set up a cabildo, the city council, for the new Spanish city; the Library of Congress dates Manila's becoming a city under Spanish sovereignty to 24 June 1571. The Spaniards made Manila the capital of the Philippines and of the Spanish East Indies, and it stayed the seat of the governors-general for almost three centuries. Their residence moved within the walls: the first Casa Real, built in Fort Santiago in 1599, was destroyed by the earthquake of 1645, and the later palace on the Plaza de Armas was rebuilt in 1733 and 1745 and remodelled in 1845. The earthquake of 3 June 1863 destroyed it, and Governor-General Rafael de Echagüe moved to Malacañang, up the Pasig River, the last stop on this page.",
+            "leg": "In April and May 1571 Legazpi's force sailed from Panay to Manila Bay; the voyage is on the Legazpi expedition page.",
+            "today": "The palace was never rebuilt. A modern building finished in 1976 stands on its footprint and houses the Commission on Elections and the Intramuros Administration, and a 1936 marker of the Historical Research and Markers Committee identifies the site of the former palace of the governors-general.",
+            "people": [
+                "Miguel López de Legazpi",
+                "Rafael de Echagüe"
+            ],
+            "source": [
+                1,
+                2,
+                5,
+                6
+            ],
+            "photo": "/storage/rg-media/places/intramuros-manila.jpg"
+        },
+        {
+            "name": "Bacolor, Anda's seat of government",
+            "town": "Bacolor",
+            "province": "Pampanga",
+            "lat": 14.998428,
+            "lng": 120.65265,
+            "coord_note": "Wikipedia infobox for Bacolor (town centre); the sources opened name no single building as the seat. Pin at the centre of Bacolor, not an exact site.",
+            "date": "6 October 1762 to 30 May 1764",
+            "year": 1762,
+            "title": "The Spanish capital during the British occupation",
+            "story": "In 1762, during the Seven Years' War, British forces took Manila and Cavite and held the city for about twenty months. Simón de Anda y Salazar carried on the Spanish government outside the city and made Bacolor, then the capital of Pampanga, its seat from 6 October 1762 to 30 May 1764, while the provincial offices moved for the time to Factoría, now San Isidro in Nueva Ecija. From Bacolor, Anda organised an army of local troops to defend the town and to take back Manila. After the British left, King Charles III made Bacolor a villa by a decree of 9 November 1765, one of only three in the Philippines, with a coat of arms of its own.",
+            "leg": "Anda left British-held Manila for the provinces north of the bay and set up his government in Pampanga.",
+            "today": "Bacolor stayed the capital of Pampanga until Act No. 1204 moved the provincial seat to San Fernando on 15 August 1904. Lahar from Mount Pinatubo buried most of the town from 1991 to 1995, and the San Guillermo Parish Church, half buried, is now entered through what were its upper windows; a monument to Simón de Anda stands at the town hall, and a 1976 marker for the town's 400th year recalls that Bacolor was Anda's headquarters.",
+            "people": [
+                "Simón de Anda y Salazar",
+                "Charles III"
+            ],
+            "source": [
+                7,
+                8,
+                5
+            ],
+            "approx": true,
+            "photo_name": "Simón de Anda monument|Bacolor",
+            "photo": "/storage/rg-media/places/simon-de-anda-monument-bacolor.jpg"
+        },
+        {
+            "name": "Aguinaldo Shrine, Kawit",
+            "town": "Kawit",
+            "province": "Cavite",
+            "lat": 14.445,
+            "lng": 120.9069,
+            "coord_note": "No coordinates in the sources opened; the map falls back to Kawit. The Aguinaldo house is on the first Republic and heroes' houses pages. Position from an OpenStreetMap search: Aguinaldo Shrine, Tirona Highway, Don Pedro Subdivision, Kaingen, Kawit, Cavite, Calabarzon, 4104, Philippines.",
+            "date": "12 June to September 1898",
+            "year": 1898,
+            "title": "The revolutionary government in Cavite",
+            "story": "On 12 June 1898 Philippine independence was declared at Emilio Aguinaldo's family house in Kawit, the first of the seven capitals of the revolutionary government and the first Republic in the count of the Nationhood Trail of the National Historical Commission of the Philippines. The second was the Cuenca house in Bacoor, where the government sat from 15 July 1898 and where an assembly of town presidents met on 1 August 1898. Manila, meanwhile, passed from Spanish to American hands, and the American governors took over Malacañang.",
+            "leg": "Not a move from Bacolor: a new government, formed in Cavite on the south shore of Manila Bay in 1898.",
+            "today": "The Aguinaldo house is the Emilio Aguinaldo Shrine, where a Nationhood Trail marker was placed on 31 August 2023; the Cuenca Ancestral House in Bacoor received its marker on 1 August 2023. Both are described on the first Republic page.",
+            "people": [
+                "Emilio Aguinaldo"
+            ],
+            "source": [
+                9,
+                10,
+                24
+            ],
+            "route_from": [],
+            "photo": "/storage/rg-media/places/aguinaldo-shrine-kawit.jpg"
+        },
+        {
+            "name": "Malolos Cathedral, the presidencia of 1898 to 1899",
+            "town": "Malolos",
+            "province": "Bulacan",
+            "lat": 14.84245,
+            "lng": 120.81158,
+            "coord_note": "No coordinates in the sources opened; the map falls back to Malolos. Barasoain Church, where the Congress met, is in the same city. Position from an OpenStreetMap search: Malolos Cathedral, F. Estrella Street, Camestisuhan District, Santo Niño, Calero, Malolos, Bulacan, Central Luzon, 3000,.",
+            "date": "10 September 1898 to 29 March 1899",
+            "year": 1898,
+            "title": "Malolos, capital of the first Republic",
+            "story": "Aguinaldo arrived in Malolos on 10 September 1898, and the convent of the town church, now the Malolos Cathedral, became his presidential residence and office, the seat of the revolutionary government after it left Bacoor. The Revolutionary Congress met in Barasoain Church across town in 1898, the Malolos Constitution was enacted in its convent, and there, in January 1899, Aguinaldo took his oath as the first president of the Philippine Republic. The government left Malolos at the end of March 1899, retreating by way of San Fernando and Arayat in Pampanga, where Nationhood Trail markers are dated 28 and 29 March 1899.",
+            "leg": "From Bacoor in Cavite the government moved north, around Manila, to Malolos in Bulacan.",
+            "today": "The Malolos Cathedral carries a 1969 marker on the convent's use as Aguinaldo's presidential residence and a Nationhood Trail marker placed on 10 September 2023; Barasoain Church, with markers of 1940, 1961 and 1969, is described on the first Republic page.",
+            "people": [
+                "Emilio Aguinaldo"
+            ],
+            "source": [
+                8,
+                9,
+                10
+            ],
+            "photo": "/storage/rg-media/places/malolos-cathedral-basilica-minore-de-la-inmaculada-concepcion-malolos.jpg"
+        },
+        {
+            "name": "Casa Real de Tarlac (Tarlac State University)",
+            "town": "Tarlac City",
+            "province": "Tarlac",
+            "lat": 15.48612,
+            "lng": 120.58935,
+            "coord_note": "No coordinates in the sources opened; the map falls back to Tarlac City. The marker stands before the Administration Building of the university's main campus. Pin at the centre of Tarlac City, not the exact site.",
+            "date": "29 March to 12 November 1899",
+            "year": 1899,
+            "title": "The capitals of the retreat",
+            "story": "After Malolos the government moved from town to town as American forces advanced. The Nationhood Trail counts San Isidro in Nueva Ecija, where the Sideco house served as the presidencia from 29 March 1899, the church at Cabanatuan in June 1899 and Bamban, a temporary capital from 6 June 1899, before Aguinaldo set up his office in the Casa Real de Tarlac on 21 June 1899. He stayed until 12 November 1899, signing there decrees that organised the Supreme Court and the lower courts, issued the General Orders of the Army and barred merchant ships under the American flag from territory held by the Republic. On 12 and 13 November, at Bayambang in Pangasinan, the government decided to fight on by guerrilla war, and Aguinaldo's long retreat north began.",
+            "leg": "From Malolos the government retreated north-east to San Isidro in Nueva Ecija, then by Cabanatuan and Bamban to Tarlac.",
+            "today": "The Casa Real is now Aguinaldo Hall of the Tarlac State University College of Engineering and houses the Museo-Archivo Tarlaqueño. The NHCP placed a Nationhood Trail marker in front of the university's Administration Building on 21 June 2024, and the university calls Tarlac Aguinaldo's last revolutionary capital; the retreat that followed is on the first Republic page.",
+            "people": [
+                "Emilio Aguinaldo"
+            ],
+            "source": [
+                10,
+                9
+            ],
+            "approx": true
+        },
+        {
+            "name": "The Mansion, Baguio",
+            "town": "Baguio",
+            "province": "Benguet",
+            "lat": 16.412222,
+            "lng": 120.621389,
+            "coord_note": "Wikipedia infobox for The Mansion (Baguio).",
+            "date": "1903 (proclaimed summer capital); chartered city from 1 September 1909",
+            "year": 1903,
+            "title": "The summer capital",
+            "story": "In 1903 the Philippine Commission, the American colonial government, proclaimed Baguio, in the pine forests of Benguet, the summer capital of the Philippines; its report that year looked for a place within twelve hours of Manila 'with a climate not unlike that of the Adirondacks'. Daniel Burnham planned the town from 1904, the Mansion was built in 1908 as the summer residence of the governor-general, and Baguio became a chartered city on 1 September 1909. The Second Philippine Legislature met at the Mansion for three weeks in 1910, by which time new government buildings stood in the town, and before the Second World War Baguio was the summer capital of the Commonwealth. In the last months of the Japanese occupation the government of the Second Republic withdrew there, and President José P. Laurel left Baguio on 22 March 1945.",
+            "leg": "Officials went up from Manila; the Commission built the Benguet Road, now Kennon Road, to link Baguio with the capital.",
+            "today": "The Mansion was badly damaged in the war, rebuilt in 1947 and is the official summer residence of the President. Since 8 September 2024 it has been open to visitors as a museum of presidential memorabilia, described on the presidents' houses page.",
+            "people": [
+                "Daniel Burnham",
+                "William E. Parsons",
+                "José P. Laurel"
+            ],
+            "source": [
+                11,
+                12,
+                13,
+                14
+            ],
+            "route_from": [
+                3
+            ],
+            "photo_name": "Wright Park and The Mansion|Baguio City",
+            "photo": "/storage/rg-media/places/wright-park-and-the-mansion-baguio-city.jpg"
+        },
+        {
+            "name": "Malinta Tunnel, Corregidor",
+            "town": "Cavite City",
+            "province": "Cavite",
+            "lat": 14.38755,
+            "lng": 120.58928,
+            "coord_note": "Wikipedia infobox for Malinta Tunnel.",
+            "date": "24 December 1941 to 20 February 1942",
+            "year": 1941,
+            "title": "A capital in a tunnel",
+            "story": "Japan attacked the Philippines on 8 December 1941, and on 24 December President Manuel L. Quezon, his family, Vice President Sergio Osmeña and others moved to the island fortress of Corregidor at the mouth of Manila Bay, where the Malinta Tunnel served as the seat of the Commonwealth government. On the afternoon of 30 December 1941, near the tunnel's west entrance, Quezon and Osmeña took their oaths for their second terms before Chief Justice José Abad Santos, in a simple ceremony attended by members of the garrison. On 20 February 1942 Quezon's party left Corregidor in the submarine USS Swordfish for Panay, the first stage of a journey by Negros and Mindanao to Australia and the United States.",
+            "leg": "The government left Manila for the island fortress at the mouth of Manila Bay.",
+            "today": "Visitors to Corregidor walk through the Malinta Tunnel, where an audio-visual show by National Artist Lamberto V. Avellana retells the war years, including the evacuation of Quezon. The siege and fall of the island in May 1942 are on the World War II page.",
+            "people": [
+                "Manuel L. Quezon",
+                "Sergio Osmeña",
+                "José Abad Santos"
+            ],
+            "source": [
+                15,
+                16,
+                17,
+                14
+            ],
+            "route_from": [
+                3
+            ]
+        },
+        {
+            "name": "Leyte Provincial Capitol",
+            "town": "Tacloban City",
+            "province": "Leyte",
+            "lat": 11.25046,
+            "lng": 125.00385,
+            "coord_note": "Wikipedia infobox for Leyte Provincial Capitol.",
+            "date": "23 October 1944 to 27 February 1945",
+            "year": 1944,
+            "title": "The government returns at Tacloban",
+            "story": "Quezon died at Saranac Lake, New York, on 1 August 1944, and Osmeña, sworn in as president in Washington, came back with General Douglas MacArthur's forces when they landed on Leyte on 20 October 1944. On 23 October 1944 MacArthur installed Osmeña as president on the steps of the Leyte Provincial Capitol in Tacloban, and the capitol served as the seat of the Commonwealth government, Osmeña's office and the national capitol. From there he appointed national and local officials. The Tacloban period ended on 27 February 1945, when the Commonwealth government was re-established in Manila and Osmeña issued Executive Order No. 27 restoring civil government.",
+            "leg": "Between Corregidor and Leyte lay more than two years of exile, in Australia from March 1942 and in Washington from May 1942; the government came back with the American landing force.",
+            "today": "The capitol, built from 1917 to 1924, was declared a National Historical Landmark in 1950 as the Capitol Building of the Philippines, 1944 to 1945. Damaged by Typhoon Haiyan in 2013 and by the earthquake of April 2019, it was left by the provincial government in May 2019, which planned a new capitol in Palo and a museum in the old building; the landing beach at Palo is on the World War II page.",
+            "people": [
+                "Sergio Osmeña",
+                "Douglas MacArthur"
+            ],
+            "source": [
+                18,
+                19,
+                15,
+                20
+            ],
+            "photo": "/storage/rg-media/places/leyte-provincial-capitol-tacloban.jpg"
+        },
+        {
+            "name": "Quezon Memorial Circle",
+            "town": "Quezon City",
+            "province": "Metro Manila",
+            "lat": 14.65145,
+            "lng": 121.04929,
+            "coord_note": "No coordinates in the sources opened; the map falls back to Quezon City. The cornerstone of the Capitol was laid at Constitution Hills, in the north of the city. Position from an OpenStreetMap search: Quezon Memorial Circle, Diliman, 4th District, Quezon City, Eastern Manila District, Metro Manila, 1100, Philippines.",
+            "date": "17 July 1948 to 24 June 1976",
+            "year": 1948,
+            "title": "Quezon City, the planned capital",
+            "story": "President Manuel L. Quezon dreamt of 'a capital city that, politically shall be the seat of the national government', and Commonwealth Act No. 502, signed on 12 October 1939, created Quezon City; the plan drawn in 1940 by Harry T. Frost centred on a 26-hectare ellipse, now the Quezon Memorial Circle. After the war a committee under Senator Melecio Arranz weighed sixteen sites for a capital and chose the Quezon City and Novaliches area, with Baguio second, and on 17 July 1948 President Elpidio Quirino signed Republic Act No. 333, which made Quezon City 'the capital of the Philippines and the permanent seat of the national government'. The city was formally inaugurated as the capital on 12 October 1949, when Quirino laid the cornerstone of a Capitol Building at Constitution Hills.",
+            "leg": "The government was back in Manila from February 1945; the capital passed to Quezon City, on the north-eastern edge of Manila, by law in 1948.",
+            "today": "Quezon City kept the title for 27 years. The ellipse of Frost's plan is now the Quezon Memorial Circle, a public park whose memorial to President Quezon is described on the presidents' houses page.",
+            "people": [
+                "Manuel L. Quezon",
+                "Harry T. Frost",
+                "Melecio Arranz",
+                "Elpidio Quirino"
+            ],
+            "source": [
+                22,
+                21,
+                5
+            ],
+            "route_from": [
+                3
+            ],
+            "photo": "/storage/rg-media/places/quezon-memorial-circle-quezon.jpg"
+        },
+        {
+            "name": "Malacañang Palace",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.5939,
+            "lng": 120.9945,
+            "coord_note": "Wikipedia infobox for Malacañang Palace.",
+            "date": "24 June 1976 (Manila the capital again); the palace has housed the head of government since 1863",
+            "year": 1976,
+            "title": "Manila, capital again",
+            "story": "Malacañang began about 1750 as a stone summer house of Luis Rocha, a Spanish physician in the galleon trade; the state bought it in 1825, and after the earthquake of 3 June 1863 it became the governor-general's official residence. American governors-general lived there from 1898, it became the residence of the President of the Commonwealth on 15 November 1935, it served José P. Laurel during the Japanese occupation, and presidents went on living and working there through the years when Quezon City was the capital by law. Presidential Decree No. 940 of President Ferdinand Marcos, whose signing clause is dated 29 May 1976, took effect on 24 June 1976, the 405th anniversary of the Spanish city: it named Manila the capital of the Philippines and made the Metro Manila area defined in Presidential Decree No. 824 the permanent seat of the national government. Its preamble recalls that Manila had long been the seat of the national government and the country's premier city.",
+            "leg": "The capital passed back from Quezon City to Manila by presidential decree.",
+            "today": "Malacañang remains the seat of the presidency and a byword for the national government, although since 2022 the president has lived at Bahay Pangulo across the river. Manila is still the capital and Metro Manila the seat of government; the palace's museums and tours are on the presidents' houses page.",
+            "people": [
+                "Rafael de Echagüe",
+                "Manuel L. Quezon",
+                "José P. Laurel",
+                "Ferdinand Marcos"
+            ],
+            "source": [
+                24,
+                23,
+                22,
+                6
+            ]
+        }
+    ],
+    "sections": [
+        {
+            "heading": "Capital or seat of government?",
+            "body": "For most of this history no law named the capital. Manila held the place by custom from 1571, as the city where the governors-general lived, and the revolutionary government of 1898 to 1899 counted its own capitals wherever Aguinaldo set up his office; the NHCP's Nationhood Trail lists seven of them: Kawit, Bacoor, Malolos, San Isidro, Cabanatuan, Bamban and Tarlac. Baguio, proclaimed in 1903, was a summer capital, where the government worked in the hot months without ceasing to be seated in Manila.\n\nThe first law to name a capital was Republic Act No. 333 of 1948, which made Quezon City both the capital and the permanent seat of the national government. Presidential Decree No. 940 separated the two in 1976: it made the city of Manila the capital and the whole Metro Manila area the permanent seat of government, so that national offices anywhere in the metropolis, in Quezon City as much as in Manila, stand within the seat of government."
+        },
+        {
+            "heading": "How Quezon City was chosen",
+            "body": "Quezon City began as President Quezon's project. Commonwealth Act No. 502, passed by the National Assembly on 28 September 1939 and signed on 12 October, carved about 7,000 hectares out of Caloocan, San Juan, Marikina, Pasig and Mandaluyong, and Quezon himself served as its first acting mayor until 4 November 1939. The war stopped the work, and on 1 January 1942 Executive Order No. 400 merged the city into a Greater Manila for the emergency.\n\nAfter the war President Manuel Roxas set up a committee on 25 July 1946, under Senator Melecio Arranz, to choose the most suitable site for the capital and its capitol buildings. Its chairman judged war-damaged and congested Manila undesirable as a capital; of sixteen nominated sites, the Ipo, Quezon City and Novaliches area ranked first and Baguio second. The committee cited Quezon City's nearness to Manila, the country's best port of entry, its land owned by the government in the central zone, its height of about 250 feet above sea level and its water supply. Roxas died before a choice was made, and Elpidio Quirino signed Republic Act No. 333 on 17 July 1948, which more than doubled the city to 15,660 hectares and created a Capital City Planning Commission; the master plan was signed on 8 April 1949."
+        },
+        {
+            "heading": "The government in exile, 1942 to 1944",
+            "body": "From Corregidor, Quezon's party crossed to Panay in the submarine USS Swordfish on 20 February 1942, sailed on the Princess of Negros to Dumaguete the next day, went by PT boat to Mindanao and crossed it to Del Monte, where B-17 bombers flew them to Australia in March. They sailed from Melbourne on 20 April 1942, reached San Francisco on 8 May and Washington on 13 May, where President Franklin Roosevelt met them, and the Commonwealth government carried on in exile in the United States.\n\nQuezon died at Saranac Lake, New York, on 1 August 1944, and Osmeña was sworn in there as president before returning with the liberation forces in October. Speaking in Manila on 27 February 1945, when the government was re-established in the capital, Osmeña said that the government in exile had been considered as possessing the attributes of an independent nation."
+        },
+        {
+            "heading": "Two governments at once",
+            "body": "Three times on this trail two governments claimed the islands at the same time. From 1762 to 1764 the British held Manila while Anda's Spanish government sat at Bacolor. In 1898 and 1899 the Americans held Manila and Malacañang while Aguinaldo's government sat at Malolos and then in the towns of Central Luzon. From 1942 to 1945 the Japanese-sponsored Second Republic under José P. Laurel used Malacañang, and in its last months Baguio, while the Commonwealth government carried on in exile and then, from October 1944, at Tacloban."
+        }
+    ],
+    "visit_tips": [
+        "Metro Manila holds three stops: the site of the Palacio del Gobernador on Plaza de Roma in Intramuros, Malacañang Palace on the Pasig, and the Quezon Memorial Circle in Quezon City. The palace's heritage museums are seen on guided tours booked in advance, as the presidents' houses page explains.",
+        "Malolos, Bacolor and Tarlac City lie north of Manila in Bulacan, Pampanga and Tarlac and fit a two-day drive with the first Republic trail; Kawit is south of Manila in Cavite.",
+        "Corregidor can only be reached by boat; the Malinta Tunnel and its show are part of the island tours.",
+        "The old Leyte Provincial Capitol in Tacloban has been left empty since 2019 and is seen from outside; the MacArthur landing memorial at Palo, on the World War II page, makes a pair with it.",
+        "Cebu City and Pan-ay in Capiz are far apart: Fort San Pedro fits a walk in old Cebu with the Basilica del Santo Niño, while Pan-ay is a trip from Roxas City."
+    ],
+    "faq": [
+        {
+            "q": "What was the first capital of the Philippines?",
+            "a": "The first Spanish settlement and seat of government was San Miguel in Cebu, founded by Legazpi on 8 May 1565. The camp moved to Panay in 1569, and Manila became the capital in 1571."
+        },
+        {
+            "q": "When was Quezon City the capital of the Philippines?",
+            "a": "From 17 July 1948, when Republic Act No. 333 made it the capital and permanent seat of the national government, to 24 June 1976, when Presidential Decree No. 940 made Manila the capital again."
+        },
+        {
+            "q": "Why was Bacolor once the capital of the Philippines?",
+            "a": "When British forces occupied Manila during the Seven Years' War, Simón de Anda y Salazar carried on the Spanish government from Bacolor, Pampanga, from 6 October 1762 to 30 May 1764."
+        },
+        {
+            "q": "Is Baguio the summer capital of the Philippines?",
+            "a": "Yes, by tradition. The Philippine Commission proclaimed it the summer capital in 1903, and it became a chartered city on 1 September 1909. The Mansion there is still the president's official summer residence."
+        },
+        {
+            "q": "Where was the Philippine government during World War II?",
+            "a": "On Corregidor from 24 December 1941 to 20 February 1942, then in exile in Australia and, from May 1942, in Washington. Osmeña re-established it at Tacloban, Leyte, on 23 October 1944, and in Manila on 27 February 1945."
+        },
+        {
+            "q": "What were the capitals of the first Philippine Republic?",
+            "a": "The NHCP's Nationhood Trail counts seven seats of the revolutionary government and Republic in 1898 and 1899: Kawit, Bacoor, Malolos, San Isidro, Cabanatuan, Bamban and Tarlac."
+        }
+    ],
+    "sources": [
+        {
+            "title": "Finding and founding a base: Legazpi and Urdaneta (chapter 4, Magellan's Successors: Loaysa to Urdaneta)",
+            "publisher": "ANU Press",
+            "url": "https://press-files.anu.edu.au/downloads/press/p66561/html/ch04s06.html"
+        },
+        {
+            "title": "Negotiating Empire, Part I: From Magellan to the Founding of Manila, 16th to 18th Centuries (1 October 2021)",
+            "publisher": "Library of Congress, 4 Corners of the World blog",
+            "url": "https://blogs.loc.gov/international-collections/2021/10/negotiating-empire-part-i-from-magellan-to-the-founding-of-manila-16th-18th-centuries/"
+        },
+        {
+            "title": "Fort San Pedro",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Fort_San_Pedro"
+        },
+        {
+            "title": "Panay, Capiz",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Panay,_Capiz"
+        },
+        {
+            "title": "Manila",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Manila"
+        },
+        {
+            "title": "Palacio del Gobernador",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Palacio_del_Gobernador"
+        },
+        {
+            "title": "Bacolor",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bacolor"
+        },
+        {
+            "title": "List of historical markers of the Philippines in Central Luzon",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Central_Luzon"
+        },
+        {
+            "title": "List of Philippine Nationhood Trail historical markers",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/List_of_Philippine_Nationhood_Trail_historical_markers"
+        },
+        {
+            "title": "TSU, NHCP unveil historical marker of Aguinaldo's last revolutionary capital (21 June 2024)",
+            "publisher": "Tarlac State University",
+            "url": "https://accreditation.tsu.edu.ph/news/2024-news/tsu-nhcp-unveils-historical-marker-of-aguinaldo-s-last-revolutionary-capital/"
+        },
+        {
+            "title": "We look before and after, and pine for what is not: A History of Pines Hotel and Baguio",
+            "publisher": "Filipinas Heritage Library, on Google Arts & Culture",
+            "url": "https://artsandculture.google.com/story/xAUxRVj0tgsA8A"
+        },
+        {
+            "title": "Baguio as summer capital, Report of the Philippine Commission (1903, published 1904)",
+            "publisher": "Filipinas Heritage Library, on Google Arts & Culture",
+            "url": "https://artsandculture.google.com/asset/baguio-as-summer-capital-report-of-the-philippine-commission-philippine-commission/RwFRIqm77bRAdQ"
+        },
+        {
+            "title": "The Mansion (Baguio)",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Mansion_(Baguio)"
+        },
+        {
+            "title": "Baguio",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Baguio"
+        },
+        {
+            "title": "Government in exile of the Commonwealth of the Philippines",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Government_in_exile_of_the_Commonwealth_of_the_Philippines"
+        },
+        {
+            "title": "Malinta Tunnel",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Malinta_Tunnel"
+        },
+        {
+            "title": "Second inauguration of Manuel L. Quezon",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Second_inauguration_of_Manuel_L._Quezon"
+        },
+        {
+            "title": "Leyte Provincial Capitol",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Leyte_Provincial_Capitol"
+        },
+        {
+            "title": "President Osmeña's 'National Capitol' in Leyte (Clarence Paul Oaminal, 22 January 2020)",
+            "publisher": "The Freeman (Philstar)",
+            "url": "https://www.philstar.com/opinion/2020/01/22/1986790/president-osmeas-national-capitol-leyte"
+        },
+        {
+            "title": "Address of President Osmeña on the occasion of the re-establishment of the Commonwealth Government of the Philippines in Manila, February 27, 1945",
+            "publisher": "Official Gazette of the Republic of the Philippines",
+            "url": "https://www.officialgazette.gov.ph/1945/02/27/address-of-president-osmena-on-the-occasion-of-the-re-establishment-of-the-commonwealth-government-of-the-philippines-in-manila-february-27-1945/"
+        },
+        {
+            "title": "Republic Act No. 333, 17 July 1948: An Act to establish the capital of the Philippines and the permanent seat of the national government",
+            "publisher": "Supreme Court E-Library",
+            "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/23920"
+        },
+        {
+            "title": "Chapter 1: The Envisioned City of Quezon (Quezon City Ecological Profile 2018)",
+            "publisher": "Quezon City Government",
+            "url": "https://quezoncity.gov.ph/wp-content/uploads/2021/01/Eco_Profile_2018_Chapter-1.pdf"
+        },
+        {
+            "title": "Presidential Decree No. 940, s. 1976: Establishing Manila as the capital of the Philippines and as the permanent seat of the national government",
+            "publisher": "LawPhil",
+            "url": "https://www.lawphil.net/statutes/presdecs/pd1976/pd_940_1976.html"
+        },
+        {
+            "title": "Malacañang Palace",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Malaca%C3%B1ang_Palace"
+        }
+    ],
+    "photo_queries": [
+        "malolos cathedral|malolos",
+        "fort san pedro|cebu city",
+        "wright park and the mansion|baguio city (The Mansion, Baguio)",
+        "leyte provincial capitol|tacloban",
+        "quezon memorial circle|quezon",
+        "san guillermo parish church|bacolor",
+        "simón de anda monument|bacolor",
+        "aguinaldo shrine|kawit",
+        "intramuros|manila (general view; no registry photo of the Palacio del Gobernador)",
+        "barasoain church|malolos (alternative for Malolos)",
+        "price mansion|tacloban (alternative for Tacloban)",
+        "Malinta Tunnel, Corregidor (no registry photo: the registry's 'corregidor island|dapa' is the island off Siargao)",
+        "Malacañang Palace, Manila (no registry entry found)",
+        "Casa Real de Tarlac, Tarlac State University (no registry entry found)",
+        "Santa Monica Church, Pan-ay, Capiz (no registry entry found)"
+    ],
+    "notes": "Several official pages refused automated fetches (Official Gazette, NHCP, Inquirer, PNA, Rappler); the Official Gazette address of 27 February 1945 is listed from search results, which quoted Osmeña saying the government in exile 'was considered as possessing the attributes of an independent nation'. Search results (not opened) also say that Quezon and his war cabinet left Corregidor for Australia two months after they arrived, and that the Commonwealth government was re-established temporarily in Tacloban on 23 October 1944. Cebu and Panay: the ANU chapter gives 8 May 1565 for the ground-breaking of San Miguel, 2 October 1568 to 1 January 1569 for Pereira's blockade, and June 1569 for Juan de la Isla's arrival with Legazpi's promotion; the Legazpi trail page (from Blair and Robertson) dates de la Isla's arrival to 1570, so the stop gives no year for it. Wikipedia's Panay article says the Spaniards came to Panay in 1566, the settlement moved there in 1569 for lack of food and a fortress was built by Juan de la Isla in late 1570; its history section has no inline citations. Manila as capital: Wikipedia says the Spaniards made Manila the capital of the Spanish East Indies and the Philippines; neither the ANU chapter nor the Library of Congress uses the word capital. No royal decree naming Manila the capital was found. Bacolor: dates 6 October 1762 to 30 May 1764 from Wikipedia's Bacolor article (citing Inquirer and Singsing); search results (not opened) gave Anda's term in his own Wikipedia entry as ending 30 January 1764, and described him as acting for the Real Audiencia and raising an army first in Bulacan. The 1982 provincial marker in Bacolor (HMDB, refused the fetch) reportedly says Bacolor was the national capital from 1762 to 1764. Revolutionary capitals: the TSU list gives Tarlac as July 1899, while its own text and the Nationhood Trail list give 21 June 1899; the page uses 21 June. Malolos: the Nationhood Trail list dates the Malolos Cathedral marker 10 September 2023, while the list of Central Luzon markers gives 20 September 2023; the page uses the first. The 23 January 1899 inauguration date is not in the sources opened for this page, which give only 1899 or January 1899; the first Republic page has it. Baguio: the Filipinas Heritage Library dates the proclamation as summer capital to 1903; search results (not opened) date the Commission's first session in Baguio to 22 April to 11 June 1904. The date the Second Republic's government moved to Baguio (often given as December 1944) was not confirmed; Wikipedia gives only Laurel's departure on 22 March 1945. Corregidor: Wikipedia gives 24 December 1941 and 20 February 1942 and says the Swordfish took the party to Iloilo; a University of the Philippines document seen in search results puts the party at San Jose on Panay at dawn on 22 February, after about 30 hours in the submarine, and a 1942 Collier's account gives 24 February for the landing. Tacloban: a 1950 marker at the Price Mansion, seen only in search results, calls it the provisional capitol from 20 to 23 October 1944. Quezon City: the 26-hectare ellipse, the Arranz committee, the selection criteria and the 12 October 1949 inauguration are from the city government's profile; the profile and the Supreme Court text agree on 17 July 1948 and 15,660 hectares. PD 940: the LawPhil copy is headed 24 June 1976 but its signing clause reads 29 May 1976, and the Supreme Court E-Library copy (seen in search results) is dated 29 May 1976; all sources agree it took effect on 24 June 1976. Malacañang: 'presidents went on living and working there' through 1948 to 1976 rests on Wikipedia's account of the palace as the official residence from 1935 and the Marcos residence from 1965 to 1986. Coordinates are given where an opened Wikipedia infobox gave them; Kawit, Malolos, Tarlac City and Quezon City are null for the geocoder. route_from: Kawit starts a new line ([]), and Baguio, Corregidor and Quezon City are drawn from Manila (stop 3), since each was reached from the capital rather than from the stop before."
+}

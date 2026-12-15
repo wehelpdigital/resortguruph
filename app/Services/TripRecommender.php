@@ -83,7 +83,7 @@ class TripRecommender
      */
     public function candidates(string $prov): array
     {
-        return Cache::remember('trip_cands_v7_' . md5($prov), 600, fn () => $this->buildCandidates($prov));
+        return Cache::remember('trip_cands_v8_' . md5($prov), 600, fn () => $this->buildCandidates($prov));
     }
 
     private function buildCandidates(string $prov): array
@@ -142,6 +142,8 @@ class TripRecommender
                 'source_type' => 'spot', 'source_id' => (int) $s->id,
             ];
         }
+
+        $this->addHistoryStops($prov, $out, $seenImg);
 
         $seenDish = [];
         foreach ($this->geo->foods($prov) as $f) {
@@ -213,6 +215,86 @@ class TripRecommender
         }
         unset($c);
         return $out;
+    }
+
+    /** The card key of a Trace History stop (also used to leave out stops a trip already has). */
+    public static function historyKey(string $prov, string $name, ?string $townKey): string
+    {
+        return 'h' . substr(md5($prov . '|' . self::canon($name) . '|' . (string) $townKey), 0, 10);
+    }
+
+    /**
+     * The places of the Trace History trails in this province (App\Services\HistoryTrails). A stop that
+     * is already a spot card (the same photo, or a name of the same place within 3 km) puts its trail on
+     * that card; the others become heritage cards of their own, with the stop's checked photo, linking
+     * to the stop on its trail page. A place on two trails is one card with both.
+     */
+    private function addHistoryStops(string $prov, array &$out, array &$seenImg): void
+    {
+        $loc = app(PlaceLocator::class);
+        $made = [];
+        foreach (HistoryTrails::pages() as $tp) {
+            foreach (array_values($tp['stops']) as $si => $st) {
+                if (!isset($st['lat'], $st['lng']) || ($loc->province((string) ($st['province'] ?? '')) ?? '') !== $prov) continue;
+                $name = trim((string) ($st['name'] ?? ''));
+                if ($name === '') continue;
+                $ll = [(float) $st['lat'], (float) $st['lng']];
+                $trail = ['t' => (string) ($tp['card_title'] ?? $tp['h1']), 'u' => HistoryTrails::url($tp['slug']) . '#stop-' . ($si + 1), 'd' => (string) ($st['date'] ?? '')];
+                $photo = (string) ($st['photo'] ?? '');
+                $hit = null;
+                foreach ($out as $i => $c) {
+                    if ($c['kind'] !== 'place') continue;
+                    // a one-word name ("Rizal") must be the same spot; a longer one may be a few streets off; the
+                    // same photo counts only with a matching name (a river cruise card can carry the church photo)
+                    $km = TravelGeo::km($c['ll'], $ll);
+                    $words = $km < 3 ? self::sameName($c['title'], $name) : 0;
+                    if ($words >= 2 || ($words === 1 && ($km < .8 || ($photo !== '' && $c['image'] === $photo)))) { $hit = $i; break; }
+                }
+                $t = $this->geo->findTown((string) ($st['town'] ?? ''), $prov);
+                $key = self::historyKey($prov, $name, $t['k'] ?? null);
+                $hit ??= $made[$key] ?? null;
+                if ($hit !== null) {
+                    $have = array_column($out[$hit]['trails'] ?? [], 't');
+                    if (!in_array($trail['t'], $have, true)) $out[$hit]['trails'][] = $trail;
+                    continue;
+                }
+                // every card in the planner has a picture: a stop without a checked photo is left out
+                if ($photo === '' || !GuideHtml::usable($photo) || isset($seenImg[$photo])) continue;
+                $type = self::historyType($name);
+                $text = trim((string) ($st['title'] ?? ''));
+                $text = ($text !== '' ? rtrim($text, '.') . '. ' : '') . trim(strip_tags((string) ($st['today'] ?? '')));
+                $made[$key] = count($out);
+                $seenImg[$photo] = true;
+                $out[] = [
+                    'key' => $key, 'kind' => 'place', 'title' => $name, 'place' => $t['n'] ?? (string) ($st['town'] ?? ''), 'province' => $prov,
+                    'type' => $type, 'visit' => TravelGeo::visit($type), 'tags' => TravelGeo::interestsOf($type), 'll' => $ll,
+                    'i' => $t['i'] ?? ($this->geo->province($prov)['i'] ?? 'luzon'), 'town' => $t['k'] ?? null, 'image' => $photo, 'url' => $trail['u'],
+                    'blurb' => Str::limit($text, 150), 'guide' => false, 'featured' => true, 'source_type' => 'history', 'source_id' => null,
+                    'trails' => [$trail],
+                ];
+            }
+        }
+    }
+
+    /** What kind of place a history stop is, from its name. */
+    public static function historyType(string $name): string
+    {
+        if (preg_match('~\b(church|cathedral|basilica|parish|chapel|convent|mosque)\b~i', $name)) return 'church';
+        if (preg_match('~\b(museum|museo)\b~i', $name)) return 'museum';
+        if (preg_match('~\b(lighthouse|faro)\b~i', $name)) return 'landmark';
+        return 'heritage';
+    }
+
+    /**
+     * Two names of one place: one's distinctive words inside the other's ("Fort Santiago" in "Fort
+     * Santiago, Intramuros"). Returns how many words the shorter name has (0 when they differ).
+     */
+    private static function sameName(string $a, string $b): int
+    {
+        $wa = array_values(array_unique(array_diff(explode(' ', self::canon($a)), self::SIG_SKIP, ['', 'ni', 'nina', 'ng', 'marker', 'site', 'ruins'])));
+        $wb = array_values(array_unique(array_diff(explode(' ', self::canon($b)), self::SIG_SKIP, ['', 'ni', 'nina', 'ng', 'marker', 'site', 'ruins'])));
+        if (!$wa || !$wb) return 0;
+        return (!array_diff($wa, $wb) || !array_diff($wb, $wa)) ? min(count($wa), count($wb)) : 0;
     }
 
     /** Names left out as the same place as one already kept (for checking the dedupe). */
@@ -445,7 +527,7 @@ class TripRecommender
             'visit_label' => $c['kind'] === 'food' ? 'Try it in ' . $c['place'] : ($c['visit'] ? TravelGeo::label($c['visit']) . ' there' : ''),
             'from' => $from, 'from_label' => $c['kind'] === 'food' ? '' : ($from <= 15 ? 'in town' : TravelGeo::label($from) . ($c['mode'] === 'boat' ? ' by boat' : ($c['mode'] === 'flight' ? ' with a flight' : ''))),
             'band' => $band, 'image' => $c['image'], 'url' => $c['url'], 'blurb' => $c['blurb'], 'match' => $c['match'] ?? [], 'tags' => $c['tags'],
-            'when' => $c['when'] ?? null, 'month' => $c['month'] ?? null, 'where' => $c['where'] ?? null,
+            'when' => $c['when'] ?? null, 'month' => $c['month'] ?? null, 'where' => $c['where'] ?? null, 'trails' => $c['trails'] ?? null,
             'll' => $c['ll'], 'i' => $c['i'], 'town' => $c['town'] ?? null, 'score' => round($c['score'] ?? 0, 2), 'credit' => $c['credit'] ?? null,
         ];
     }
@@ -599,6 +681,10 @@ class TripRecommender
             if ($it->source_type === 'spot' && isset($slugs[$it->source_id]) && ($g = $this->geo->spot($slugs[$it->source_id])) && !empty($g['ll'])) {
                 $p = ['ll' => $g['ll'], 'i' => $g['i'], 'town' => $g['k'] ?? null, 'place' => $g['town'] ?? (string) $it->place];
                 $type = $g['t'] ?? 'other';
+            } elseif ($it->source_type === 'history' && ($hs = HistoryTrails::stopAt((string) $it->url))) {
+                $t = $this->geo->findTown((string) ($hs['town'] ?? $it->place), $it->province ?: $prov);
+                $p = ['ll' => [(float) $hs['lat'], (float) $hs['lng']], 'i' => $t['i'] ?? 'luzon', 'town' => $t['k'] ?? null, 'place' => $t['n'] ?? (string) $it->place];
+                $type = self::historyType((string) $it->title);
             } elseif ($it->source_type === 'resort' && ($r = $resorts[$it->source_id] ?? null) && $r->lat && $r->lng) {
                 $t = $this->geo->findTown($r->city, $r->province);
                 $p = ['ll' => [(float) $r->lat, (float) $r->lng], 'i' => $t['i'] ?? 'luzon', 'town' => $t['k'] ?? null, 'place' => $t['n'] ?? (string) $r->city];

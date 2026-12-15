@@ -1,6 +1,7 @@
 {{-- Map engine of the Trace History pages (no library): window.HtMap(box, data, options).
      data: stops [{x, y, n, title, name, place, c?}], edges [[from, to, colour?]], labels [[name, x, y, width]]
      options: pinR (px), numbers (bool), onPin(i), onUser(), onView(), insets() -> [top, right, bottom, left] px.
+     A pin's `scale` and `hide` can be changed from outside; call place() after.
      Pins, labels and arrows keep their size on screen: each is scaled by the svg units per pixel (k),
      which also sits on the svg as --k for the stroke widths in history/style. --}}
 <script>
@@ -57,14 +58,15 @@ window.HtMap = function (box, D, o) {
     function place() {
         var k = px();
         svg.style.setProperty('--k', k.toFixed(5));
-        pins.forEach(function (p) { p.g.setAttribute('transform', 'translate(' + p.s.x + ' ' + p.s.y + ') scale(' + (k * p.scale).toFixed(5) + ')'); });
+        // a pin with .hide set (the Things to Do maps' filters) is left out, also of the label check below
+        pins.forEach(function (p) { p.g.style.display = p.hide ? 'none' : ''; if (!p.hide) p.g.setAttribute('transform', 'translate(' + p.s.x + ' ' + p.s.y + ') scale(' + (k * p.scale).toFixed(5) + ')'); });
         edges.forEach(function (e) {
             var show = e.len / k > 54 && inView(e.mx, e.my);
             e.arrow.style.display = show ? '' : 'none';
             if (show) e.arrow.setAttribute('transform', 'translate(' + e.mx.toFixed(2) + ' ' + e.my.toFixed(2) + ') rotate(' + e.ang.toFixed(1) + ') scale(' + k.toFixed(5) + ')');
         });
         // province names: the big ones first, none over a pin or another name
-        var taken = pins.map(function (p) { var r = R * p.scale + 3, x = (p.s.x - vb[0]) / k, y = (p.s.y - vb[1]) / k; return [x - r, y - r, x + r, y + r]; });
+        var taken = pins.filter(function (p) { return !p.hide; }).map(function (p) { var r = R * p.scale + 3, x = (p.s.x - vb[0]) / k, y = (p.s.y - vb[1]) / k; return [x - r, y - r, x + r, y + r]; });
         labels.forEach(function (l) {
             var on = l.w / k > (o.labelMin || 90) && inView(l.x, l.y);
             if (on) {

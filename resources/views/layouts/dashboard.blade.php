@@ -58,6 +58,7 @@
         'out' => '<path d="M15 4h4v16h-4"/><path d="M10 8l-4 4 4 4M6 12h10"/>',
         'globe' => '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
         'plus' => '<path d="M12 5v14M5 12h14"/>',
+        'users' => '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M17.5 14.2A6.5 6.5 0 0 1 21.5 20"/>',
     ];
     $svg = fn ($k) => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . $ico[$k] . '</svg>';
     $link = function ($route, $label, $icon, $active, $badge = null) use ($svg) {
@@ -74,6 +75,7 @@
             {!! $link(route('dashboard.index'), 'Overview', 'home', request()->routeIs('dashboard.index')) !!}
             <p class="dn-sec">Plan</p>
             {!! $link(route('dashboard.trips.index'), 'My trips', 'map', request()->routeIs('dashboard.trips.*'), $tripCount ?: null) !!}
+            {!! $link(route('dashboard.community'), 'Community trips', 'users', request()->routeIs('dashboard.community*')) !!}
             @unless($traveler)
                 <p class="dn-sec">Business</p>
                 {!! $link(route('dashboard.resorts.index'), 'My resorts', 'bed', request()->routeIs('dashboard.resorts.*')) !!}

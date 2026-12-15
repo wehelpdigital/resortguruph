@@ -117,6 +117,15 @@ class AdminController extends Controller
         return view('admin.trip', ['trip' => $trip, 'byDay' => $trip->itemsByDay(), 'runs' => RgAiRun::where('trip_id', $trip->id)->orderByDesc('id')->get()]);
     }
 
+    /** Community moderation: take a trip off the Community page (its owner cannot put it back) or allow it again. */
+    public function tripCommunity(Request $request, RgTrip $trip)
+    {
+        $block = $request->boolean('block');
+        $trip->update($block ? ['community_blocked' => true, 'community_at' => null] : ['community_blocked' => false]);
+        RgAuditLog::record($block ? 'trip_community_blocked' : 'trip_community_allowed', ['target_type' => 'trip', 'target_id' => $trip->id]);
+        return back()->with('flash', $block ? 'Taken off the community page. The owner cannot put it back.' : 'The owner can share this trip with the community again.');
+    }
+
     // ------------------------------------------------------------------ resorts
 
     public function resorts(Request $request)

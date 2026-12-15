@@ -1,0 +1,511 @@
+{
+    "slug": "oldest-schools-and-universities-philippines",
+    "kind": "places",
+    "h1": "The Oldest Schools and Universities in the Philippines",
+    "meta_title": "Oldest Schools and Universities in the Philippines, Mapped",
+    "meta_description": "Oldest schools and universities in the Philippines by founding year, from San Ildefonso, UST and Letran to the Philippine Normal School, Silliman and UP.",
+    "card_title": "Oldest schools and universities",
+    "card_blurb": "Twelve schools by founding year, from Cebu's Colegio de San Ildefonso and UST to the Philippine Normal School, Silliman and UP.",
+    "era": "Spanish and American colonial periods",
+    "period": "1595 to 1909",
+    "theme": "places",
+    "checked": "December 2026",
+    "hero_photo": "/storage/rg-media/places/university-of-santo-tomas-campus-manila.jpg",
+    "intro": "The Philippines has some of the oldest schools in Asia. Under Spain, religious orders and bishops founded colegios for boys and orphans, seminaries for the clergy and houses of prayer and teaching for girls, and several of them still run today. Under American rule, from 1901, the colonial government built a public school system and a state university, and American Protestant missions opened schools of their own.\n\nThis page lists twelve schools by founding year, from the Colegio de San Ildefonso in Cebu (1595) to the UP College of Agriculture in Los Baños (1909). Each stop gives the founding story, how the school moved or changed its name, and what stands at its campus today.\n\nFounding dates are argued over, and the question of which school is the oldest in the country has long been debated. Where a school's own date differs from its historical marker or from historians, the stop says so, and a section below sets out the debate between the University of San Carlos and the University of Santo Tomas.",
+    "highlights": [
+        {
+            "big": "1595",
+            "label": "Colegio de San Ildefonso opens in Cebu, the date USC claims"
+        },
+        {
+            "big": "1611",
+            "label": "University of Santo Tomas founded, 28 April"
+        },
+        {
+            "big": "1901",
+            "label": "Philippine Normal School and Silliman Institute open"
+        },
+        {
+            "big": "1908",
+            "label": "University of the Philippines created, 18 June"
+        }
+    ],
+    "stops": [
+        {
+            "name": "University of San Carlos (Colegio de San Ildefonso claim)",
+            "town": "Cebu City",
+            "province": "Cebu",
+            "lat": 10.30041,
+            "lng": 123.89858,
+            "coord_note": "No coordinates taken from a source. The university's address is P. del Rosario Street, Cebu City, and its Talamban campus is in the north of the city; the NHCP marker is at the university. The coordinator should geocode the P. del Rosario campus. Position from an OpenStreetMap search: University of San Carlos, P. del Rosario Street, Kamagayan, Calamba, Cebu City, Central Visayas, 6000, Philippines.",
+            "date": "August 1595 (claimed); San Carlos from 1779 or 1783",
+            "year": 1595,
+            "title": "Cebu's claim to the oldest school",
+            "story": "The Jesuits Antonio Sedeño, Pedro Chirino and Antonio Pereira opened the Colegio de San Ildefonso in Cebu in August 1595, and the University of San Carlos counts this as its own founding. The colegio closed in 1769, after the Jesuits were expelled from the Philippines, and the school reopened as the Colegio-Seminario de San Carlos, which the university dates to 1783. The Vincentian Fathers took charge in 1867 and began admitting lay students, the Society of the Divine Word has run the school since 1935, and it became a university in 1948. Whether San Carlos continues San Ildefonso is disputed: USC holds that it does, while historians such as Fidel Villarroel of UST and Aloysius Cartagenas of the Cebu seminary argue that the San Carlos seminary only took over the old Jesuit building, and the NHCP's 2010 marker dates the school from 1779.",
+            "today": "USC is a university of the Society of the Divine Word, with its older campus on P. del Rosario Street near the city centre and a larger campus at Talamban, opened in 1964. The NHCP marker placed at the university in 2010 reads that it was established in 1779 on the old site of the Jesuit Colegio de San Ildefonso.",
+            "people": [
+                "Antonio Sedeño",
+                "Pedro Chirino",
+                "Antonio Pereira"
+            ],
+            "source": [
+                1,
+                2,
+                3,
+                4
+            ]
+        },
+        {
+            "name": "University of Santo Tomas",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.60972,
+            "lng": 120.98972,
+            "coord_note": "Wikipedia infobox for University of Santo Tomas (the Sampaloc campus)",
+            "date": "28 April 1611",
+            "year": 1611,
+            "title": "A Dominican college, a university since 1645",
+            "story": "Dominican friars founded the college in Intramuros on 28 April 1611 with the legacy of Archbishop Miguel de Benavides, whose funds and personal library started it, as the Colegio de Nuestra Señora del Santísimo Rosario; it took the name of Santo Tomás in 1619. On 20 November 1645 Pope Innocent X raised it to a university with the bull In Supereminenti, and in 1902 Pope Leo XIII made it a pontifical university. Its claim to be the oldest university in Asia rests on the 1611 founding and the 1645 charter; in 1935 the Commonwealth's Historical Research and Markers Committee called it the oldest university under the American flag. In 1927 the university moved out of Intramuros to a larger campus in Sampaloc, where the Main Building, designed by the Dominican engineer Roque Ruaño, was built from 1924 to 1927.",
+            "today": "The 21.5-hectare Sampaloc campus on España Boulevard is still in use. Japanese forces turned it into an internment camp for Allied civilians, most of them American, from January 1942 until the liberation in February 1945. The Arch of the Centuries, the Main Building, which houses the Museum of Arts and Sciences, the Central Seminary and the open spaces are National Cultural Treasures, and the campus was declared a National Historical Landmark in 2011; markers on Solana and Postigo streets in Intramuros mark the first site.",
+            "people": [
+                "Miguel de Benavides",
+                "Roque Ruaño"
+            ],
+            "source": [
+                5,
+                6,
+                1
+            ],
+            "photo_name": "university of santo tomas campus|manila",
+            "photo": "/storage/rg-media/places/university-of-santo-tomas-campus-manila.jpg"
+        },
+        {
+            "name": "Colegio de San Juan de Letran",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.593333,
+            "lng": 120.976667,
+            "coord_note": "Wikipedia infobox for Colegio de San Juan de Letran (151 Muralla Street, Intramuros; 14°35′36″N 120°58′36″E)",
+            "date": "1620 (1630 on its 1941 marker)",
+            "year": 1620,
+            "title": "From two orphanages to a college",
+            "story": "Juan Alonso Jerónimo Guerrero, a retired Spanish officer and Knight of Malta, started a home and school for orphan boys in Intramuros in 1620, the Colegio de Niños Huérfanos de San Juan de Letrán. The Dominican Diego de Santa María ran a similar orphanage, and as Guerrero grew old the two were joined, taking the name Colegio de San Juan de Letrán in 1630. The school counts 1620 as its founding, while its 1941 historical marker dates it to 1630 under Santa María and says it moved from its site in the Parián in 1648. A royal decree of May 1865 made it a college of the first class, and its students over the centuries include the martyr St. Vicente Liem de la Paz and Presidents Manuel Quezon and Sergio Osmeña.",
+            "today": "Letran is still in Intramuros, at 151 Muralla Street, a Catholic and Dominican school. Its building was bombed in 1941 and used as a Japanese garrison in 1944, and classes came back to Intramuros in 1946.",
+            "people": [
+                "Juan Alonso Jerónimo Guerrero",
+                "Diego de Santa María",
+                "Vicente Liem de la Paz"
+            ],
+            "source": [
+                7,
+                8,
+                6
+            ]
+        },
+        {
+            "name": "Santa Isabel College Manila",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.585556,
+            "lng": 120.984167,
+            "coord_note": "Wikipedia infobox for Santa Isabel College Manila (210 Taft Avenue, Ermita; 14°35′08″N 120°59′03″E)",
+            "date": "24 October 1632 (roots in 1594)",
+            "year": 1632,
+            "title": "A school for orphan girls",
+            "story": "The school grew out of the Hermandad de la Santa Misericordia, a charitable brotherhood founded on 6 April 1594 that cared for the sick and for the orphaned daughters of Spanish soldiers. On 24 October 1632 it opened as the Colegio de Santa Isabel in Intramuros, named after Queen Isabel of Bourbon, mainly to educate orphaned girls. A royal decree of Philip V in 1733 made it the Real Colegio de Santa Isabel, and the Daughters of Charity of St. Vincent de Paul took over the school on 18 September 1864. Its 1947 historical marker gives 1594 as the founding year, while the school uses 1632 for the colegio; an older marker calls it the first normal school for girls in the Philippines.",
+            "today": "The Intramuros college was destroyed by fire on 7 February 1945, during the battle for Manila. After the war the school moved to its present site at 210 Taft Avenue, Ermita, beside the Philippine Normal University.",
+            "people": [],
+            "source": [
+                9,
+                10,
+                11,
+                6
+            ]
+        },
+        {
+            "name": "St. Mary's College and the Beaterio of Ignacia del Espíritu Santo",
+            "town": "Quezon City",
+            "province": "Metro Manila",
+            "lat": 14.63444,
+            "lng": 121.02517,
+            "coord_note": "No coordinates found. The NHCP marker stands at St. Mary's College, 37 Mother Ignacia Avenue, Quezon City. The coordinator should geocode it. Position from an OpenStreetMap search: St. Mary's College, 37, Mother Ignacia Avenue, Paligsahan, Diliman, 4th District, Quezon City, Eastern Manila District, .",
+            "date": "1684",
+            "year": 1684,
+            "title": "A house of prayer and teaching for women",
+            "story": "Ignacia del Espíritu Santo, baptised on 4 March 1663, the daughter of a Chinese father from Amoy and a native mother, left her home in 1684, at 21, to live a life of prayer, and other women came to join her. Their community, guided by the Jesuit Pablo Clain, became known as the Beatas de la Compañía de Jesús, and their beaterio took in young girls as boarders and taught them Christian doctrine and the skills of the day. The community is now the Religious of the Virgin Mary, a congregation of women religious, and St. Mary's College in Quezon City is one of its schools.",
+            "today": "An NHCP historical marker at St. Mary's College on Mother Ignacia Avenue records that the community was first established by Ignacia del Espíritu Santo in 1684 and later guided by Pablo Clain. Pope Benedict XVI declared Ignacia Venerable in 2007.",
+            "people": [
+                "Ignacia del Espíritu Santo",
+                "Pablo Clain"
+            ],
+            "source": [
+                12,
+                13,
+                14
+            ]
+        },
+        {
+            "name": "Holy Rosary Minor Seminary (Seminario Conciliar de Nueva Cáceres)",
+            "town": "Naga",
+            "province": "Camarines Sur",
+            "lat": 13.6279,
+            "lng": 123.1864,
+            "coord_note": "Wikipedia infobox for Holy Rosary Seminary (13°37′40″N 123°11′11″E)",
+            "date": "7 March 1793 (a 2019 study argues for 11 May 1785)",
+            "year": 1793,
+            "title": "The seminary of the Bicol region",
+            "story": "By the date the seminary keeps, it began on 7 March 1793 as a Casa de Clérigos, a house for clergy, in Padian near the Bicol River, and was later canonically erected as the Seminario Conciliar de Nueva Cáceres. A 2019 study by Jethro Calacday in Philippine Studies argues that Bishop Juan Antonio Gallego de Órbigo founded the seminary itself on 11 May 1785, as a body distinct from the Casa. It moved to its present site in 1840, was damaged by an earthquake in 1855 and burned in 1863, and Bishop Francisco Gainza rebuilt it in 1865, when the Vincentian Fathers took charge. Its students included Jorge Barlin, the first Filipino bishop, and several of the Bicol Martyrs of the Revolution.",
+            "today": "It is still a minor seminary, on Elias Angeles Street, in a two-storey brick building rebuilt after a typhoon in 1970. Its museum, inaugurated in 1988 as the Museo del Seminario Conciliar de Nueva Cáceres, keeps altars, images, books and vestments, and there is also an archaeological museum. The National Historical Institute declared the seminary a National Historical Landmark on 29 January 1988.",
+            "people": [
+                "Juan Antonio Gallego de Órbigo",
+                "Francisco Gainza",
+                "Jorge Barlin"
+            ],
+            "source": [
+                15,
+                16
+            ],
+            "photo_name": "holy rosary minor seminary and its museums|naga city",
+            "photo": "/storage/rg-media/places/holy-rosary-minor-seminary-and-its-museums-naga-city.jpg"
+        },
+        {
+            "name": "Ateneo de Manila University, Loyola Heights",
+            "town": "Quezon City",
+            "province": "Metro Manila",
+            "lat": 14.6399,
+            "lng": 121.0782,
+            "coord_note": "No coordinates taken from a source; the campus is on Katipunan Avenue, Loyola Heights. The coordinator should geocode it. The first site, on Arzobispo Street in Intramuros, is a stop on the Rizal trail. Position from an OpenStreetMap search: Ateneo de Manila University, Katipunan Avenue, Loyola Heights, 3rd District, Quezon City, Eastern Manila District, Metro.",
+            "date": "10 December 1859",
+            "year": 1859,
+            "title": "The Jesuit school, from Intramuros to Loyola Heights",
+            "story": "On 10 December 1859 the Jesuits took over the Escuela Municipal of Manila, a public primary school in Intramuros; its 1935 marker calls it the Escuela Pía. In 1865 the school was raised to secondary level and renamed the Ateneo Municipal de Manila, the school where José Rizal studied, whose years there are on the Rizal trail. It became a private school in 1902 and took the name Ateneo de Manila in 1909. A fire destroyed the Intramuros campus on 13 August 1932, and the school moved to Padre Faura Street in Ermita, a campus destroyed in turn in the battle for Manila in 1945.",
+            "today": "The Ateneo moved to its campus in Loyola Heights in 1952 and is a Jesuit university there today. Its 1935 historical marker from the first site on Arzobispo Street is in the NHCP's storage.",
+            "people": [
+                "José Rizal"
+            ],
+            "source": [
+                17,
+                6
+            ],
+            "photo_name": "ateneo de manila loyola heights campus|quezon city",
+            "photo": "/storage/rg-media/places/ateneo-de-manila-loyola-heights-campus-quezon-city.jpg"
+        },
+        {
+            "name": "Philippine Normal University (Philippine Normal School)",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.5877,
+            "lng": 120.9831,
+            "coord_note": "Wikipedia infobox for Philippine Normal University (Manila campus, 14°35′16″N 120°58′59″E)",
+            "date": "21 January 1901 (opened 1 September 1901)",
+            "year": 1901,
+            "title": "The first college of the American period",
+            "story": "Act No. 74 of the Philippine Commission, passed on 21 January 1901, set up a Department of Public Instruction and provided for a normal school in Manila to train teachers. The Philippine Normal School opened on 1 September 1901 in the Escuela Municipal in Intramuros, on the site of a former Spanish normal school, as the first institution of higher learning organised under the American occupation. In 1912 it moved to its present site at Taft Avenue and Ayala Boulevard, into a main building in the California Mission style designed by the government architect William E. Parsons. It became the Philippine Normal College in 1949 and a university on 26 December 1991.",
+            "today": "The Manila campus is still in use, and by law the university is the National Center for Teacher Education. The National Museum has given heritage status, as National Cultural Treasures or Important Cultural Properties, to three of its buildings: the main building of 1912, now Geronima T. Pecson Hall, Normal Hall of 1914, once the student dormitory, and the Faculty Center; the university announced the designations in April 2023.",
+            "people": [
+                "William E. Parsons"
+            ],
+            "source": [
+                18,
+                19,
+                6
+            ]
+        },
+        {
+            "name": "Silliman University and Silliman Hall",
+            "town": "Dumaguete",
+            "province": "Negros Oriental",
+            "lat": 9.31278,
+            "lng": 123.30667,
+            "coord_note": "Wikipedia infobox for Silliman University (9°18′46″N 123°18′24″E)",
+            "date": "28 August 1901",
+            "year": 1901,
+            "title": "A mission school in Dumaguete",
+            "story": "The Board of Foreign Missions of the Presbyterian Church in the United States opened the Silliman Institute in a rented house in Dumaguete on 28 August 1901, with David Sutherland Hibbard as its founding president and his wife Laura teaching beside him; Hibbard later recalled fifteen boys on the first morning. The school was named after Horace Brinsmade Silliman, a retired businessman from Cohoes, New York, whose gift founded it and who wanted an industrial school. Silliman Hall, begun in 1903 and completed in 1909, also served as the first Protestant church in the country. The school became a university in 1938, the first outside Manila, and when Japanese forces occupied the campus in May 1942 its remaining teachers carried on a 'Jungle University' in the hills of Valencia.",
+            "today": "Silliman Hall still stands on the campus; its 2012 marker calls it the oldest wooden American structure in the Eastern Stick style in the Philippines, and it was declared a National Historical Landmark on 19 June 2002. The Silliman University Anthropology Museum, long housed in Silliman Hall, moved to Hibbard Hall in 2015.",
+            "people": [
+                "David Sutherland Hibbard",
+                "Laura Hibbard",
+                "Horace Brinsmade Silliman"
+            ],
+            "source": [
+                20,
+                21
+            ],
+            "photo_name": "silliman university|dumaguete city",
+            "photo": "/storage/rg-media/places/silliman-university-dumaguete-city.jpg"
+        },
+        {
+            "name": "Central Philippine University",
+            "town": "Iloilo City",
+            "province": "Iloilo",
+            "lat": 10.73078,
+            "lng": 122.54933,
+            "coord_note": "No coordinates taken from a source; the campus is in Jaro, Iloilo City. The coordinator should geocode it. Position from an OpenStreetMap search: Central Philippine University, Lopez Jaena Street, Dungon A, Jaro, Iloilo City, Western Visayas, 5000, Philippines.",
+            "date": "1 October 1905",
+            "year": 1905,
+            "title": "'Labor is Honor': a Baptist school in Jaro",
+            "story": "American Baptist missionaries, who had reached Iloilo in 1900, bought a 24-hectare plot in Jaro in 1904, much of it planted with sugarcane, and on 1 October 1905 the Jaro Industrial School opened there under the Rev. William O. Valentine of the American Baptist Foreign Mission Society. Its first 20 boys worked for their board and tuition, under the motto 'Labor is Honor'. It became the Central Philippine School in 1923, Central Philippine College the next year and Central Philippine University on 1 April 1953. The campus was left in ruins in World War II, and on 20 December 1943 Japanese soldiers killed eleven American Baptist missionaries and a small boy at Hopevale in Tapaz, Capiz, among them Francis Howard Rose, the college's acting president before the war.",
+            "today": "The campus in Jaro still covers 24 hectares, and the Iloilo City council declared it a tourism site in 2001. Six concrete buildings survived the war, among them Valentine Hall, Franklin Hall, Roblee Hall and Weston Hall, and classes resumed in July 1946.",
+            "people": [
+                "William O. Valentine",
+                "Francis Howard Rose"
+            ],
+            "source": [
+                22,
+                23
+            ]
+        },
+        {
+            "name": "University of the Philippines Diliman and the Oblation",
+            "town": "Quezon City",
+            "province": "Metro Manila",
+            "lat": 14.65038,
+            "lng": 121.06764,
+            "coord_note": "No coordinates taken from a source; the Oblation stands in front of Quezon Hall at the entrance of the Diliman campus. The coordinator should geocode it. Position from an OpenStreetMap search: University of the Philippines Diliman, Tandang Sora Avenue, Pook Palaris, U.P. Campus, Diliman, 4th District, Quezon Cit.",
+            "date": "18 June 1908",
+            "year": 1908,
+            "title": "A state university for Filipinos",
+            "story": "The University of the Philippines was created on 18 June 1908 by Act No. 1870, on the recommendation of the Secretary of Public Instruction, William Morgan Shuster, to meet the growing demand for higher learning and offer professional studies in medicine, law, engineering and the applied sciences. It opened in 1909 on Calle Isaac Peral, now United Nations Avenue, and Padre Faura Street in Manila, with colleges of medicine, fine arts and liberal arts among its first units, and its first president, Murray Simpson Bartlett, spoke of a 'University for the Filipino'. Guillermo Tolentino's Oblation, inspired by the second stanza of Rizal's last poem, was set up at the Manila campus in 1935.",
+            "today": "In 1939 the university acquired 493 hectares in Diliman, and after the war most of it moved there; the Oblation was carried from the Manila campus, now UP Manila, to Diliman on 12 February 1949. It stands in front of Quezon Hall, where a 1985 marker calls UP the premier Philippine state university, founded on 18 June 1908.",
+            "people": [
+                "William Morgan Shuster",
+                "Murray Simpson Bartlett",
+                "Guillermo Tolentino"
+            ],
+            "source": [
+                24,
+                25,
+                13
+            ],
+            "photo_name": "up diliman academic oval and the oblation|quezon",
+            "photo": "/storage/rg-media/places/up-diliman-academic-oval-and-the-oblation-quezon.jpg"
+        },
+        {
+            "name": "University of the Philippines Los Baños (UP College of Agriculture)",
+            "town": "Los Baños",
+            "province": "Laguna",
+            "lat": 14.16505,
+            "lng": 121.2415417,
+            "coord_note": "Wikipedia infobox for University of the Philippines Los Baños",
+            "date": "6 March 1909 (classes from June 1909)",
+            "year": 1909,
+            "title": "A college of agriculture at the foot of Makiling",
+            "story": "The UP Board of Regents established the College of Agriculture on 6 March 1909 at Los Baños, at the foot of Mount Makiling, a site recommended by the American botanist Edwin Copeland, who became its first dean. Classes began in June 1909 with five professors and 12 students. A forest school followed in 1910 as a branch of the college. During World War II the college was closed and the campus became a Japanese army headquarters and an internment camp for Allied nationals, whose rescue in 1945 is on the World War II page.",
+            "today": "The college grew into UP Los Baños, which became the university's first autonomous campus under Presidential Decree No. 58 of 20 November 1972. Baker Memorial Hall is among the landmarks of the campus.",
+            "people": [
+                "Edwin Copeland"
+            ],
+            "source": [
+                26
+            ],
+            "photo_name": "uplb campus and baker hall|los baños",
+            "photo": "/storage/rg-media/places/uplb-campus-and-baker-hall-los-banos.jpg"
+        }
+    ],
+    "sections": [
+        {
+            "heading": "Schools under Spain",
+            "body": "The schools of the Spanish Philippines were founded by religious orders and bishops: colegios for orphans and boys, seminaries for the clergy, and charitable houses and beaterios that took in girls. In Manila the Jesuits ran the Colegio de Manila, founded in 1595 and later the Universidad de San Ignacio, whose site in Intramuros became the Cuartel de España where Rizal was tried in December 1896, and the Colegio de San José, founded in 1601, whose line continues in San Jose Seminary in Quezon City. The Dominicans ran UST and Letran.\n\nGirls' schools grew out of charity and religious life. The Colegio de Santa Potenciana, founded in 1591, was destroyed in 1762 during the British invasion. Santa Isabel opened in 1632 and Ignacia del Espíritu Santo's beaterio in 1684; Santa Catalina College in Sampaloc is remembered on its marker as the first school for girls managed by religious women; and the Colegio de Santa Rosa in Intramuros, whose marker dates it to 1750, began as a beaterio and house of teaching under Mother Paula de la Santísima Trinidad. Outside Manila, the diocesan seminaries of Cebu and Nueva Cáceres in Naga trained the local clergy."
+        },
+        {
+            "heading": "Which is the oldest school in the Philippines?",
+            "body": "The title is claimed by more than one school, and the answer depends on what is counted. The University of San Carlos in Cebu dates itself from the Jesuit Colegio de San Ildefonso of August 1595, sixteen years before the University of Santo Tomas, and it celebrated its 400th year in 1995. UST was founded in 1611 and has been a university since 1645, and historians on its side, among them Fidel Villarroel, argue that San Carlos only took over the old Jesuit building after the Jesuits left, with no clear link between the two schools. The NHCP marker placed at USC in 2010 dates the San Carlos school to 1779, and a 2011 study by Aloysius Cartagenas of the Seminario Mayor de San Carlos in Cebu argues that the line of today's university begins in 1867, when the seminary first took in lay students. Official markers have favoured UST: the Commonwealth's markers committee called it the oldest university under the American flag in 1935, and an Intramuros Administration marker calls it the oldest university in Asia.\n\nOther firsts also depend on definitions. Letran counts 1620 as its founding, while its 1941 marker gives 1630; Santa Isabel traces its roots to a brotherhood of 1594 but opened as a colegio in 1632; and the Holy Rosary Seminary in Naga keeps 1793, while a 2019 study argues for 1785. Several older schools, such as the Jesuit Colegio de Manila of 1595 and Santa Potenciana of 1591, no longer exist."
+        },
+        {
+            "heading": "The American school system, 1901 to 1909",
+            "body": "Under American rule, public schooling came first. Act No. 74 of 21 January 1901 created a Department of Public Instruction and the Philippine Normal School, and the Manila Trade School, now the Technological University of the Philippines, was established on the same day. On 21 August 1901 the US Army transport Thomas reached Manila with about 540 American teachers, sent to set up the public school system; the name Thomasites came from the ship, and they taught in Luzon, the Visayas and Mindanao. Accounts of the number on board differ. The marker of Manila High School calls it the first school the Americans established.\n\nAmerican Protestant missions opened their own schools, Silliman in Dumaguete in 1901 and the Baptists' Jaro Industrial School in Iloilo in 1905. The government's University of the Philippines followed in 1908, with its College of Agriculture at Los Baños in 1909. The government architect William E. Parsons, who designed the Philippine Normal School's main building, also drew the Gabaldon school buildings, whose designs drew on local building traditions."
+        }
+    ],
+    "visit_tips": [
+        "Four stops are in Manila: UST on España Boulevard in Sampaloc, Letran on Muralla Street in Intramuros, and Santa Isabel College and the Philippine Normal University side by side on Taft Avenue in Ermita. Markers for the first UST campus are on Solana and Postigo streets in Intramuros, a short walk from Letran.",
+        "Three are in Quezon City: St. Mary's College on Mother Ignacia Avenue, the Ateneo in Loyola Heights and the UP Diliman campus with the Oblation in front of Quezon Hall.",
+        "Outside Metro Manila the stops fit into city visits: USC in Cebu City, Silliman in Dumaguete, Central Philippine University in Jaro, Iloilo City, the Holy Rosary Seminary in Naga and UP Los Baños in Laguna.",
+        "These are working schools and a seminary: ask the school office or the guard at the gate before walking in, and check museum hours with the school, especially during school breaks.",
+        "Campus museums: UST's Museum of Arts and Sciences is in its Main Building, the Silliman University Anthropology Museum is in Hibbard Hall, and the Holy Rosary Seminary has its own church and archaeological museums."
+    ],
+    "faq": [
+        {
+            "q": "What is the oldest school in the Philippines?",
+            "a": "It is disputed. The University of San Carlos in Cebu traces itself to the Jesuit Colegio de San Ildefonso, founded in August 1595, while the University of Santo Tomas, founded on 28 April 1611, holds that San Carlos began only in the late 18th century; the NHCP's 2010 marker at USC gives 1779. Official markers call UST the oldest university under the American flag (1935) and the oldest in Asia."
+        },
+        {
+            "q": "Is UST the oldest university in Asia?",
+            "a": "UST makes that claim, and an Intramuros Administration marker calls it the oldest university in Asia, on the strength of its founding in 1611 and its papal charter as a university of 20 November 1645. The debate with the University of San Carlos is about which school began first: USC claims a start in 1595 but became a university only in 1948."
+        },
+        {
+            "q": "What is the oldest school for girls in the Philippines?",
+            "a": "Among schools still running, Santa Isabel College in Manila traces its roots to a charitable brotherhood founded on 6 April 1594 and opened as the Colegio de Santa Isabel on 24 October 1632. The older Colegio de Santa Potenciana, founded in 1591, was destroyed in 1762."
+        },
+        {
+            "q": "Is Letran older than UST?",
+            "a": "No. Letran counts 1620 as its founding, nine years after UST's 1611, and its 1941 marker gives 1630. It began as an orphanage for boys in Intramuros and is still on Muralla Street."
+        },
+        {
+            "q": "When was the University of the Philippines founded?",
+            "a": "On 18 June 1908, by Act No. 1870. It opened in 1909 on Padre Faura Street in Manila, and most of it moved to the Diliman campus in Quezon City after World War II, with the Oblation carried there on 12 February 1949."
+        },
+        {
+            "q": "What was the first school founded by the Americans in the Philippines?",
+            "a": "The Philippine Normal School, set up under Act No. 74 of 21 January 1901 and opened on 1 September 1901, is described as the first institution of higher learning organised under the American occupation. Among high schools, the marker of Manila High School calls it the first school the Americans established."
+        }
+    ],
+    "sources": [
+        {
+            "title": "Dispute over the oldest school in the Philippines",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Dispute_over_the_oldest_school_in_the_Philippines"
+        },
+        {
+            "title": "About USC: History",
+            "publisher": "University of San Carlos",
+            "url": "https://www.usc.edu.ph/about/history"
+        },
+        {
+            "title": "Which Is the Oldest University? Revisiting the Conflicting Claims of the University of Santo Tomas, Manila and University of San Carlos, Cebu in Light of the History of Seminario (Mayor) de San Carlos of Cebu (Aloysius Lopez Cartagenas, Philippiniana Sacra vol. 46 no. 136, 2011)",
+            "publisher": "Philippine E-Journals",
+            "url": "https://ejournals.ph/article.php?id=9156"
+        },
+        {
+            "title": "List of historical markers of the Philippines in Central Visayas",
+            "publisher": "Wikipedia (NHCP marker listings)",
+            "url": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Central_Visayas"
+        },
+        {
+            "title": "University of Santo Tomas",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/University_of_Santo_Tomas"
+        },
+        {
+            "title": "List of historical markers of the Philippines in Manila",
+            "publisher": "Wikipedia (NHCP marker listings)",
+            "url": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Manila"
+        },
+        {
+            "title": "Colegio de San Juan de Letran",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Colegio_de_San_Juan_de_Letran"
+        },
+        {
+            "title": "About Us",
+            "publisher": "Colegio de San Juan de Letran",
+            "url": "https://www.letran.edu.ph/AboutUs"
+        },
+        {
+            "title": "Mission and Identity",
+            "publisher": "Santa Isabel College Manila",
+            "url": "https://santaisabel.edu.ph/mission-and-identity.html"
+        },
+        {
+            "title": "Santa Isabel College Manila",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Santa_Isabel_College_Manila"
+        },
+        {
+            "title": "Intramuros Learning Sessions episode no. 72: Santa Isabel College of Manila, A Lasting Legacy",
+            "publisher": "Intramuros Administration",
+            "url": "https://intramuros.gov.ph/?p=6356"
+        },
+        {
+            "title": "The Legacy of Venerable Ignacia del Espiritu Santo",
+            "publisher": "St. Mary's College, Quezon City",
+            "url": "https://smciqc.edu.ph/about-us/venerable-ignacia-del-espiritu-santo"
+        },
+        {
+            "title": "List of historical markers of the Philippines in Metro Manila",
+            "publisher": "Wikipedia (NHCP marker listings)",
+            "url": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Metro_Manila"
+        },
+        {
+            "title": "Ignacia del Espíritu Santo",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ignacia_del_Esp%C3%ADritu_Santo"
+        },
+        {
+            "title": "Holy Rosary Seminary",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Holy_Rosary_Seminary"
+        },
+        {
+            "title": "Article by Jethro Calacday on the founding of the Seminario Conciliar de Nueva Cáceres (Philippine Studies: Historical and Ethnographic Viewpoints, vol. 67 no. 2, 2019)",
+            "publisher": "Ateneo de Manila University (Archīum Ateneo)",
+            "url": "https://archium.ateneo.edu/phstudies/vol67/iss2/4"
+        },
+        {
+            "title": "History of the Ateneo de Manila",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/History_of_the_Ateneo_de_Manila"
+        },
+        {
+            "title": "Philippine Normal University",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Philippine_Normal_University"
+        },
+        {
+            "title": "Buildings of 122-year-old PNU designated nat'l cultural treasures, important cultural properties (Jeline Malasig, 27 April 2023)",
+            "publisher": "Interaksyon (Philstar)",
+            "url": "https://interaksyon.philstar.com/trends-spotlights/2023/04/27/249571/pnu-heritage-buildings-national-cultural-treasures-important-cultural-properties/"
+        },
+        {
+            "title": "Silliman University",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Silliman_University"
+        },
+        {
+            "title": "SUHS '62 Donates Silliman Hall Marker on 50th Reunion (26 August 2012)",
+            "publisher": "Silliman University",
+            "url": "https://su.edu.ph/587-suhs-03962-donates-silliman-hall-marker-on-50th-reunion/"
+        },
+        {
+            "title": "History",
+            "publisher": "Central Philippine University",
+            "url": "https://cpu.edu.ph/about-us/history"
+        },
+        {
+            "title": "The history of the CPU campus (Francis Neil G. Jalando-on, 15 September 2023)",
+            "publisher": "Central Philippine University",
+            "url": "https://cpu.edu.ph/news/the-history-of-the-cpu-campus/"
+        },
+        {
+            "title": "Honor, Excellence and Service to the Nation: UP in the Past 117 Years",
+            "publisher": "University of the Philippines",
+            "url": "https://up.edu.ph/university-history/"
+        },
+        {
+            "title": "History",
+            "publisher": "University of the Philippines Diliman",
+            "url": "https://upd.edu.ph/history2/"
+        },
+        {
+            "title": "University of the Philippines Los Baños",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/University_of_the_Philippines_Los_Ba%C3%B1os"
+        },
+        {
+            "title": "The Thomasites Remembered (Rosalinda Orosa, 16 September 2001)",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/starweek-magazine/2001/09/16/133925/thomasites-remembered"
+        },
+        {
+            "title": "Daniel Burnham in the Philippines (Ashley Gardini, 8 July 2025)",
+            "publisher": "JSTOR Daily",
+            "url": "https://daily.jstor.org/daniel-burnham-in-the-philippines/"
+        }
+    ],
+    "photo_queries": [
+        "university of santo tomas campus|manila",
+        "silliman university|dumaguete city",
+        "holy rosary minor seminary and its museums|naga city",
+        "up diliman academic oval and the oblation|quezon",
+        "ateneo de manila loyola heights campus|quezon city",
+        "uplb campus and baker hall|los baños",
+        "silliman university anthropology museum|dumaguete city",
+        "Colegio de San Juan de Letran, Intramuros, Manila",
+        "Santa Isabel College, Taft Avenue, Manila",
+        "Philippine Normal University, Taft Avenue, Manila",
+        "University of San Carlos, P. del Rosario Street, Cebu City",
+        "Central Philippine University, Jaro, Iloilo City",
+        "St. Mary's College, Quezon City"
+    ],
+    "notes": "Theme set to 'places' as the coordinator asked. Schools only; Spanish-era and American-era public buildings are on the American era page. Several sites refused the fetcher (NHCP, HMDB, the Ateneo and UPLB sites, the Official Gazette, Philippine Studies on Archīum Ateneo, Rappler, Inquirer), so NHCP marker texts come from Wikipedia's marker lists. USC: the university gives August 1595 without a day; Wikipedia's dispute page gives 1 August 1595 and names the three Jesuit founders. USC dates the Colegio-Seminario de San Carlos to 1783, the 2010 NHCP marker to 1779; Cartagenas (2011) argues for 1867. The page states both sides; the NHCP article that Wikipedia cites for UST as 'Asia's Oldest University' (2012) could not be opened. UST: the internment camp dates are given as January 1942 to February 1945 (Wikipedia gives liberation on 11 February 1945 in one place; the camp is usually said to have been freed on 3 February, so no day is given). The National Cultural Treasure declaration date (25 January 2010) is given by Wikipedia only for the Arch of the Centuries. Letran: 1620 (school and Wikipedia) against 1630 on the 1941 marker; the founder's name is spelled Geronimo, Geromino or Jerónimo in different sources. Santa Isabel: the 1947 marker gives 1594, the school 1594 for the brotherhood and 24 October 1632 for the colegio; the year the Taft Avenue site was acquired was not found; 'beside the Philippine Normal University' comes from a Wikipedia mirror in search results. Beaterio: the marker of 25 November 2026 is known only from Wikipedia's Metro Manila marker list; a Jesuit source in search results says '1684 or a little after'; the original site of the beaterio is not given. The 'oldest congregation' wording and the 2007 Venerable declaration come from Wikipedia (seen in search results). Holy Rosary Seminary: Wikipedia gives 7 March 1793 and names 'Archbishop Antonio Gallego of Manila' as founder, its infobox gives 1797; Calacday's 2019 article (seen only in search results, so its exact title is not given) argues for 11 May 1785. Wikipedia gives the landmark declaration as 11 June 1978 in one place and 29 January 1988 (NHI Resolution No. 1, s. 1988) in another; the page uses 1988. It counts the seminary's Bicol Martyrs as nine of fifteen in one place and seven in another, so no number is given. Ateneo: 10 December 1859 is from Wikipedia; Ateneo's own page (seen in search results) says the Governor-General authorised the Jesuit takeover on 1 October 1859, and an Inquirer piece gives 10 December 1865 for the Ateneo Municipal. PNU: Act No. 74 is dated 21 January 1901 (some sources say 20 January). Interaksyon does not say which of the three buildings is a National Cultural Treasure and which an Important Cultural Property. Silliman: the 2012 marker says Silliman Hall was constructed in 1903 and completed in 1909; Wikipedia also mentions an inauguration on 30 November 1903 and a landmark marker in 2022 (unconfirmed). The Anthropology Museum's start is 1970 on the marker and 1973 on Wikipedia, so no year is given. The amount of Horace Silliman's gift is left out, as house style gives no money amounts. CPU: Wikipedia credits a grant from John D. Rockefeller and calls CPU the first Baptist university in Asia; CPU's own history pages say neither, so both are left out. UP: UP's page says Act No. 1870 'of the Philippine Assembly' and dates the Diliman move to 1948; UP Diliman says 'of the Philippine Legislature' and 1949, with the Oblation moved on 12 February 1949. UP's page lists the College of Agriculture under 1906. UPLB: 6 March 1909 (Board of Regents, Wikipedia); a College of Agriculture and Food Science page in search results says Copeland founded the college on 14 June 1909, probably the first day of classes. Thomasites: Philstar gives 540 teachers; other counts are about 500, 509, 557 and 600. Left out as stops: Colegio de San José and San Jose Seminary (1601), Colegio de Santa Rosa (1750), Santa Catalina, Concordia College (1868), National University (1900), the Manila Trade School and Cebu Normal School (1901 and 1902), the Central Luzon Agricultural School (1907, registry photo 'munoz science city and clsu campus|nueva ecija' exists) and De La Salle (1911)."
+}

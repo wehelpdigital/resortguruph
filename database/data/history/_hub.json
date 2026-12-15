@@ -5,7 +5,7 @@
     "lede": "History trails across the islands, from the first people to People Power, each on its own map: where things happened, in what order, and what you can see at each place today.",
     "checked": "December 2026",
     "hero_photo": "/storage/rg-media/places/barasoain-church-malolos.jpg",
-    "intro": "History in the Philippines is easy to read about and harder to picture. Where did Magellan's ships anchor? How far is Pugad Lawin from the house in Tondo where the Katipunan began? Which heroes' and presidents' houses still stand, and what is inside them now? These pages put the answers on a map.\n\nEach trail follows one story through the places where it happened. Journeys, such as Magellan's route in 1521, Legazpi's voyage from Bohol to Manila, the Katipunan from 1892 to 1897, Aguinaldo's First Republic, the Bataan Death March and the road to EDSA in 1986, run in the order of events, with a line from stop to stop and a note on how people moved between them. Place collections, such as the sultanates of Mindanao and Sulu, the Spanish-era churches, forts and lighthouses, the revolts against Spain, heroes' and presidents' houses, women in Philippine history and the World War II sites, gather places that share a theme. Every stop says what happened there, who was involved, and what stands at the site today.\n\nThe stories come from the National Historical Commission of the Philippines and its historical markers, from the National Museum, from museum and government pages, and from published accounts such as Antonio Pigafetta's. Where sources disagree, the pages say so. Map positions come from OpenStreetMap; a pin marked approximate shows the town rather than the exact site.",
+    "intro": "History in the Philippines is easy to read about and harder to picture. Where did Magellan's ships anchor? How far is Pugad Lawin from the house in Tondo where the Katipunan began? Which heroes' and presidents' houses still stand, and what is inside them now? These pages put the answers on a map.\n\nEach trail follows one story through the places where it happened. Journeys, such as Magellan's route in 1521, Legazpi's voyage from Bohol to Manila, the Katipunan from 1892 to 1897, Aguinaldo's First Republic, the Bataan Death March, the road to EDSA in 1986 and the moves of the capital from Cebu to Quezon City, run in the order of events, with a line from stop to stop and a note on how people moved between them. Place collections, such as the sultanates of Mindanao and Sulu, the Spanish-era churches, forts and lighthouses, the revolts against Spain, heroes' and presidents' houses, women in Philippine history, the World War II sites, the American-era landmarks, the oldest schools, the Marian shrines, Chinese Filipino heritage, the sugar ports and mansions of Panay and Negros, the Cordillera highlands and the eruptions that moved whole towns, gather places that share a theme. Every stop says what happened there, who was involved, and what stands at the site today.\n\nThe stories come from the National Historical Commission of the Philippines and its historical markers, from the National Museum, from museum and government pages, and from published accounts such as Antonio Pigafetta's. Where sources disagree, the pages say so. Map positions come from OpenStreetMap; a pin marked approximate shows the town rather than the exact site.",
     "order": [
         "early-philippines-before-1521",
         "sultanates-of-mindanao-and-sulu",
@@ -21,12 +21,20 @@
         "revolution-in-the-visayas-and-mindanao-1896-1899",
         "first-republic-aguinaldo-trail-1898-1901",
         "philippine-american-war-1899-1913",
+        "american-era-philippines-1898-1946",
+        "world-war-ii-philippines-sites",
+        "bataan-death-march-route",
+        "edsa-people-power-1983-1986",
         "heroes-houses-and-shrines",
         "women-in-philippine-history",
         "presidents-houses-and-hometowns",
-        "world-war-ii-philippines-sites",
-        "bataan-death-march-route",
-        "edsa-people-power-1983-1986"
+        "capitals-of-the-philippines-1565-1976",
+        "marian-shrines-and-pilgrim-churches",
+        "oldest-schools-and-universities-philippines",
+        "chinese-filipino-heritage-trail",
+        "sugar-ports-and-mansions-panay-negros",
+        "cordillera-highlands-history",
+        "volcanic-eruptions-philippine-history"
     ],
     "colors": {
         "early-philippines-before-1521": "#8b5e34",
@@ -48,7 +56,15 @@
         "presidents-houses-and-hometowns": "#1e3a8a",
         "world-war-ii-philippines-sites": "#475569",
         "bataan-death-march-route": "#9a3412",
-        "edsa-people-power-1983-1986": "#a16207"
+        "edsa-people-power-1983-1986": "#a16207",
+        "american-era-philippines-1898-1946": "#0284c7",
+        "capitals-of-the-philippines-1565-1976": "#854d0e",
+        "marian-shrines-and-pilgrim-churches": "#2563eb",
+        "oldest-schools-and-universities-philippines": "#7e22ce",
+        "cordillera-highlands-history": "#166534",
+        "volcanic-eruptions-philippine-history": "#991b1b",
+        "chinese-filipino-heritage-trail": "#dc2626",
+        "sugar-ports-and-mansions-panay-negros": "#65a30d"
     },
     "faq": [
         {
@@ -106,13 +122,22 @@
             ]
         },
         {
-            "label": "Revolution and the Republic, 1861 to 1913",
+            "label": "Revolution, the Republic and American rule, 1861 to 1946",
             "trails": [
                 "jose-rizal-trail",
                 "katipunan-trail-1892-1897",
                 "revolution-in-the-visayas-and-mindanao-1896-1899",
                 "first-republic-aguinaldo-trail-1898-1901",
-                "philippine-american-war-1899-1913"
+                "philippine-american-war-1899-1913",
+                "american-era-philippines-1898-1946"
+            ]
+        },
+        {
+            "label": "War and People Power, 1941 to 1986",
+            "trails": [
+                "world-war-ii-philippines-sites",
+                "bataan-death-march-route",
+                "edsa-people-power-1983-1986"
             ]
         },
         {
@@ -124,11 +149,15 @@
             ]
         },
         {
-            "label": "War and People Power, 1941 to 1986",
+            "label": "Threads across the centuries",
             "trails": [
-                "world-war-ii-philippines-sites",
-                "bataan-death-march-route",
-                "edsa-people-power-1983-1986"
+                "capitals-of-the-philippines-1565-1976",
+                "marian-shrines-and-pilgrim-churches",
+                "oldest-schools-and-universities-philippines",
+                "chinese-filipino-heritage-trail",
+                "sugar-ports-and-mansions-panay-negros",
+                "cordillera-highlands-history",
+                "volcanic-eruptions-philippine-history"
             ]
         }
     ]

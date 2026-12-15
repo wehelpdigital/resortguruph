@@ -39,11 +39,30 @@ trait RendersBlockableHub
         }
 
         $renderer = app(BlockRenderer::class);
-        $rendered = $renderer->renderBlocks($blocks, array_merge([
+        $parts = $renderer->renderEach($blocks, array_merge([
             'static_page_id' => $page->id,
             'hub_slug' => $slug,
             'live_edit' => $liveEdit,
         ], $hubData));
+
+        // the hub's map (App\Services\ThingsMap) goes before the first category grid; not in the live editor
+        $mapHtml = '';
+        if (!$liveEdit && isset(\App\Services\HubItems::HUBS[$slug])) {
+            try {
+                $mapHtml = view('partials.things-map', ['map' => app(\App\Services\ThingsMap::class)->hub($slug), 'kind' => $slug])->render();
+            } catch (\Throwable $e) {
+                report($e);
+            }
+        }
+        $rendered = '';
+        foreach ($parts as $part) {
+            if ($mapHtml !== '' && $part['type'] === 'hub_category_grid') {
+                $rendered .= $mapHtml;
+                $mapHtml = '';
+            }
+            $rendered .= $part['html'];
+        }
+        $rendered .= $mapHtml;
 
         return view('hubs.blocks', [
             'page' => $page,

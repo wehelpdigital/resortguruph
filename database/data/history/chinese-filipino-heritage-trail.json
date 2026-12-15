@@ -1,0 +1,560 @@
+{
+    "slug": "chinese-filipino-heritage-trail",
+    "kind": "places",
+    "h1": "Chinese Filipino Heritage Trail: From the Parián to Binondo",
+    "meta_title": "Chinese Filipino Heritage Trail: Binondo and the Parians",
+    "meta_description": "Chinese Filipino history on the map: early trade, the Parians of Manila, Cebu and Iloilo, Binondo, the 1603 massacre, Vigan, temples and Bahay Tsinoy.",
+    "card_title": "Chinese Filipino heritage",
+    "card_blurb": "Eleven places in Chinese Filipino history, from Chinese porcelain in pre-Spanish graves to the Parians, Binondo, the Chinese Cemetery and Bahay Tsinoy.",
+    "era": "Early trade to the present",
+    "period": "11th century to 1999",
+    "theme": "trade",
+    "checked": "December 2026",
+    "hero_photo": "/storage/rg-media/places/mestizo-district-vigan.jpg",
+    "intro": "Chinese traders reached the islands long before the Spanish. Chinese porcelain buried with the dead at Santa Ana, by the Pasig River, dates trade with China to centuries before Manila became a Spanish city, and the UNESCO file on Vigan records Chinese settling on the Ilocos coast before the Spanish era. Under Spain the Chinese, whom the Spanish called Sangleys, became the merchants and craftsmen of Manila, made to live in the Parián outside the walls or, if they were baptised, in Binondo, founded in 1594. Their children with Filipino women, the Chinese mestizos, became a class of their own, from Vigan to Molo.\n\nThe relationship was also violent. Uprisings in 1603 and 1639 ended in the killing of many thousands of Chinese, and after the British occupation of Manila from 1762 to 1764 Spain deported Chinese from the islands. This page tells those events plainly, alongside the churches, houses, temples and cemeteries that Chinese Filipinos built and the museum that now keeps their story.\n\nThe eleven stops run in order of date, from pre-Spanish burials in Manila to Bahay Tsinoy, opened in 1999. Each says what happened there and what a visitor finds today. Numbers are given only as the sources give them, and where the sources disagree the stop says so.",
+    "highlights": [
+        {
+            "big": "1594",
+            "label": "Binondo founded as a settlement for Chinese Catholics"
+        },
+        {
+            "big": "1603",
+            "label": "First great Sangley uprising; estimates of the Chinese dead run from 15,000 to 30,000"
+        },
+        {
+            "big": "2,460",
+            "label": "Chinese reported deported from 1767 to 1772"
+        },
+        {
+            "big": "1999",
+            "label": "Bahay Tsinoy museum opens in Intramuros"
+        }
+    ],
+    "stops": [
+        {
+            "name": "Santa Ana Church and the Santa Ana Site Museum",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.5819,
+            "lng": 121.0137,
+            "coord_note": "Wikipedia infobox for Santa Ana Church (Manila) (14°34′55″N 121°00′49″E)",
+            "date": "Burials of the late 11th to 14th centuries; excavated in 1966",
+            "year": 1100,
+            "title": "Chinese porcelain in graves older than Spanish Manila",
+            "story": "Centuries before the Spanish arrived, people living by the Pasig River at what is now Santa Ana buried their dead with Chinese ceramics. In 1966 the National Museum excavated the convent patio and churchyard of the Santa Ana church and found 71 burials, which the Chinese wares in them date to roughly the late 11th to the 14th century; Robert Fox and Avelino Legaspi published the excavation in 1977. A 2012 study by Kim Ingyu of the Busan University of Foreign Studies found that the Chinese ceramics from the site were mostly of the Yuan dynasty, with much of the celadon from the Longquan kilns, and read them as evidence of an active trade between China and the islands. The University of the Philippines Department of Anthropology dates one grave from the site, of a woman and a child, to the 13th to 14th century.",
+            "today": "The finds are shown in the Santa Ana Site Museum in the convent patio, which was declared a National Cultural Treasure in August 1973 under Presidential Decree No. 260, together with the church's Camarín de la Virgen. The present stone church, built from 1720 to about 1725, still serves the parish; ask at the parish office about visiting the site museum.",
+            "people": [
+                "Robert B. Fox",
+                "Avelino Legaspi"
+            ],
+            "source": [
+                7,
+                8,
+                9
+            ]
+        },
+        {
+            "name": "Site of the Parián of Manila (Liwasang Bonifacio)",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.59444,
+            "lng": 120.97889,
+            "coord_note": "Wikipedia infobox for Liwasang Bonifacio, one of the Parián's sites; the Parián moved several times",
+            "date": "1580s to 1790",
+            "year": 1581,
+            "title": "The Chinese quarter outside the walls",
+            "story": "In the years after 1581 the Spanish set aside a market for Chinese traders on the south bank of the Pasig, outside the walls of Intramuros and within range of its cannons. Called the Parián, it became the quarter where non-Christian Chinese had to live; Teresita Ang-See of Kaisa has likened it to a ghetto, since its people needed permits to leave it. It burned and moved several times, and one of its sites is now Liwasang Bonifacio; Ambeth Ocampo places it where the Metropolitan Theater, the old Manila Post Office and the plaza stand. The Parián was at the centre of the uprisings of 1603 and 1639 and the killings that followed them, and it was torn down in 1790 to make room for new fortifications, its people moving to Binondo, San Nicolas, Santa Cruz and Tondo. Rizal's Chinese forebear Domingo Lamco lived and traded in the Parián before moving to Laguna.",
+            "today": "Nothing of the Parián survives, and no marker for it was found in the sources checked. The area now holds Liwasang Bonifacio, renamed in 1963 when Guillermo Tolentino's statue of Andrés Bonifacio was put up there, the Manila Central Post Office and the Metropolitan Theater; Arroceros Forest Park, by most accounts the site of the first Parián, is close by along the river.",
+            "people": [
+                "Teresita Ang-See",
+                "Domingo Lamco"
+            ],
+            "source": [
+                5,
+                1,
+                3,
+                2,
+                4,
+                36,
+                37,
+                6,
+                12
+            ]
+        },
+        {
+            "name": "Yap-San Diego Ancestral House and the Parián of Cebu",
+            "town": "Cebu City",
+            "province": "Cebu",
+            "lat": 10.29927,
+            "lng": 123.90394,
+            "coord_note": "Wikipedia infobox for Yap-San Diego House",
+            "date": "Chinese settlement from about 1590; house built between 1675 and 1700",
+            "year": 1590,
+            "title": "The Parián of Cebu",
+            "story": "Chinese settlers came to the old market district beside the Spanish city of Cebu around 1590, and the district took the name Parián. Jesuits preached among the Chinese there from the mid 1590s to about 1600, and in 1614 a parish church of San Juan Bautista was built for the district and run by the secular clergy of the diocese. Some time between 1675 and 1700, Don Juan Yap, a Chinese merchant from Fujian, and his wife Doña Maria Florido built a house here with a ground floor of coral stone and an upper floor of tugas (molave) and balayong wood, under clay roof tiles said to come from China. The Parián church was demolished in 1875, and by the turn of the 20th century the district had become home to many of Cebu's wealthiest families.",
+            "today": "The house is kept by the family's descendant Val Sandiego and opened to the public in 2008; in May 2022 the Inquirer reported that the National Museum had declared it an Important Cultural Property. Around it in Barangay Pari-an stand Casa Gorordo, a museum since 1983 and a National Historical Landmark since 1991, the Jesuit House, which bears the date 1730, and Eduardo Castrillo's Heritage of Cebu monument.",
+            "people": [
+                "Juan Yap",
+                "Maria Florido",
+                "Val Sandiego"
+            ],
+            "source": [
+                13,
+                14,
+                15,
+                16,
+                17
+            ],
+            "photo_name": "Yap Sandiego Ancestral House|Cebu City",
+            "photo": "/storage/rg-media/places/yap-sandiego-ancestral-house-cebu-city.jpg"
+        },
+        {
+            "name": "Binondo Church (Minor Basilica and National Shrine of San Lorenzo Ruiz)",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.600278,
+            "lng": 120.974722,
+            "coord_note": "Wikipedia infobox for Binondo Church (14°36′01″N 120°58′29″E)",
+            "date": "1594 (Binondo founded); 1596 (church founded)",
+            "year": 1594,
+            "title": "A town for Chinese Catholics",
+            "story": "In 1594 Governor General Luis Pérez Dasmariñas bought land across the Pasig from Intramuros as a settlement for Chinese who had become Catholic, and placed it in the care of the Dominicans, who founded its church in 1596. Teresita Ang-See notes that many Chinese converted for practical reasons, since non-Christians could not move freely or deal with the government. Lorenzo Ruiz, born in Binondo on 28 November 1594 to a Chinese father and a Filipino mother, served at the church as an altar boy and worked for the Dominicans as an escribano; he was killed for his faith in Nagasaki on 29 September 1637 and canonised on 18 October 1987 as the first Filipino saint. The first church was destroyed in 1762 during the British occupation, the present granite church was completed in 1852, and American bombing on 22 September 1944 left only its walls and octagonal bell tower.",
+            "today": "Rebuilt after the war, the church became a minor basilica in 1992 and a national shrine on 22 September 2024, and it carries an NHCP marker of 1972. Binondo around it is still Manila's Chinatown: Ongpin Street, once Calle Sacristía, is named after Román Ongpin, a Chinese mestizo merchant who supported the Revolution, and the Ong clan association gave a monument to him.",
+            "people": [
+                "Luis Pérez Dasmariñas",
+                "Lorenzo Ruiz",
+                "Román Ongpin"
+            ],
+            "source": [
+                1,
+                3,
+                10,
+                11,
+                12
+            ]
+        },
+        {
+            "name": "Shrine of Our Lady of Caysasay",
+            "town": "Taal",
+            "province": "Batangas",
+            "lat": 13.880556,
+            "lng": 120.924833,
+            "coord_note": "Wikipedia infobox for the Archdiocesan Shrine of Our Lady of Caysasay",
+            "date": "1603 (image found); 1639 to 1640 (stone church)",
+            "year": 1603,
+            "title": "A Chinese thread in a Marian shrine",
+            "story": "By the shrine's tradition, a fisherman, Juan Maningcad, caught a small wooden image of the Virgin in his net in the Pansipit River in 1603, and the Augustinian prior, Fr. Juan Bautista de Montoya, took it to Taal. A first chapel near the river is said to have been built by Chinese around 1611, and the stone church was built in 1639 and 1640 under Fr. Alonso Rodríguez. In the repression of the Chinese uprising of 1639, a baptised Chinese stonemason named Juan Imbin was executed in the Taal area with 28 other Chinese on 7 December and reported found alive on 10 December; the historian Christina H. Lee has traced the case through an inquiry of early 1640 with nineteen witnesses, and the miracle drew more devotion to the shrine. A religious komedya, Haybing, still tells of a Chinese man saved by the Virgin.",
+            "today": "The church was restored with National Museum funding from 2021 and reopened on 20 June 2024, when a National Historical Landmark marker was put up; it was declared a National Cultural Treasure in 2020. A stairway of Chinese granite, named after San Lorenzo Ruiz, climbs from the shrine to the Taal basilica, and the Santa Lucia well with its old stone arch lies nearby. The feast on 8 December is popular with Chinese Filipinos, and the Ma-Cho image from San Fernando, La Union, comes here on pilgrimage each year.",
+            "people": [
+                "Juan Maningcad",
+                "Juan Bautista de Montoya",
+                "Alonso Rodríguez",
+                "Juan Imbin"
+            ],
+            "source": [
+                18,
+                19,
+                20,
+                31
+            ],
+            "photo_name": "Santa Lucia Well and the San Lorenzo Ruiz Steps|Taal",
+            "photo": "/storage/rg-media/places/santa-lucia-well-and-the-san-lorenzo-ruiz-steps-taal.jpg"
+        },
+        {
+            "name": "Mestizo District of Vigan",
+            "town": "Vigan",
+            "province": "Ilocos Sur",
+            "lat": 17.56779,
+            "lng": 120.38764,
+            "coord_note": "No coordinates on the pages opened; the district is the historic core of Vigan between the Govantes and Mestizo rivers, along Calle Crisologo. The coordinator should geocode it. Position from an OpenStreetMap search: Calle Crisologo, Barangay VI, Vigan, Ilocos Sur, Ilocos Region, 2700, Philippines.",
+            "date": "Houses mostly of the mid 18th to late 19th century",
+            "year": 1750,
+            "title": "Houses of Chinese-Ilocano families",
+            "story": "Vigan, founded by Juan de Salcedo in 1572 on an island in the Abra River delta, was the trading centre of the north and traded directly with China; its UNESCO nomination says that Chinese had settled there through trade from before the Spanish era and that their influence shaped daily life, business and building. Its historic core is called the Mestizo District, after the affluent families of mixed Chinese and Ilocano descent who lived there. Their houses, most probably built between the mid 18th and late 19th centuries, kept an office and a warehouse on the ground floor and the family above, a pattern the nomination compares with the shophouses of Penang, Singapore and old Bangkok, and that ICOMOS found closest to Hoi An.",
+            "today": "The district, with Calle Crisologo as its best-known street, is the core of the Historic Town of Vigan, on the World Heritage List since 1999; Presidential Decree No. 756 of 1975 had already brought the Mestizo Section under the law protecting cultural properties. The Syquia Mansion, one of the district's houses, is on this guide's trail of presidents' houses.",
+            "people": [
+                "Juan de Salcedo"
+            ],
+            "source": [
+                24
+            ],
+            "approx": true,
+            "photo_name": "Mestizo District|Vigan",
+            "photo": "/storage/rg-media/places/mestizo-district-vigan.jpg"
+        },
+        {
+            "name": "Molo Church and Plaza, the old Parián of Iloilo",
+            "town": "Iloilo City",
+            "province": "Iloilo",
+            "lat": 10.69722,
+            "lng": 122.54472,
+            "coord_note": "Wikipedia infobox for Molo Church",
+            "date": "Spanish period (the Parián); church built 1831 to 1888",
+            "year": 1831,
+            "title": "Iloilo's Chinese quarter",
+            "story": "Under Spanish rule a Chinese quarter, the Parián of Iloilo, was set up in what is now the district of Molo. Chinese traders had come to this coast long before: the historian Demy Sonza dated the trade to around the 10th to 12th centuries, and porcelain has turned up at Iloilo archaeological sites. Many Chinese married local women, and their Chinese mestizo descendants became Iloilo's first urban middle class, trading in local weaves and imported cloth and later driving the sugar industry. Molo's stone church was begun in 1831 and completed in 1888 under the supervision of José Manuel Locsin, and the Locsin family of Molo is credited with pancit Molo, the dumpling soup named after the district.",
+            "today": "The Gothic-style church of Santa Ana faces Molo Plaza. It lost a tower in March 1945, was repaired after the war and was declared a National Historical Landmark, with an NHCP marker of 21 June 1992; its nave has 16 statues of women saints. The Molo Mansion across the plaza, built in 1926, is on this guide's trail of the sugar ports and mansions of Panay and Negros.",
+            "people": [
+                "José Manuel Locsin",
+                "Demy Sonza"
+            ],
+            "source": [
+                21,
+                22,
+                23
+            ],
+            "photo": "/storage/rg-media/places/molo-church-saint-anne-parish-church-iloilo-city.jpg"
+        },
+        {
+            "name": "Manila Chinese Cemetery",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.63251,
+            "lng": 120.98466,
+            "coord_note": "Wikipedia infobox for Manila Chinese Cemetery",
+            "date": "1843 to 1878",
+            "year": 1843,
+            "title": "A cemetery of their own",
+            "story": "In 1843 the governor general allowed the Chinese of Manila to set up a cemetery in La Loma, north of the city. In 1863 Lim Ong, gobernadorcillo of the Chinese community of Binondo, bought land there, and in the 1870s he and Tan Quien Sien, known as Carlos Palanca, founded the charitable association that still owns the cemetery and runs the Chinese General Hospital beside it. In 1878 the cemetery was enlarged and the Chong Hock Tong temple was built, a Catholic chapel and a Chinese temple in one, where saints and crucifixes stood beside Taoist and Buddhist images. The community later honoured its war dead here, among them the Chinese consul general Clarence Kuangson Young, killed with members of his staff by the Japanese in 1942.",
+            "today": "The cemetery covers about 54 hectares in the La Loma area of Santa Cruz, with family mausoleums and a tomb of 1895, the oldest surviving burial. Its war memorials include the Dr. Clarence Kuangson Young Memorial of 1948, for the consul general and seven consular staff, the Liat See Tong Martyrs' Hall and the Philippine Chinese Anti-Japanese War Memorial complex, where the Chinese ambassador led a commemoration of the 80th anniversary of the victory over Japan in 2025. The old Chong Hock Tong temple was pulled down in February 2015 to be replaced by a new one.",
+            "people": [
+                "Lim Ong",
+                "Carlos Palanca (Tan Quien Sien)",
+                "Clarence Kuangson Young"
+            ],
+            "source": [
+                25,
+                26,
+                27
+            ]
+        },
+        {
+            "name": "General José Ignacio Paua monument",
+            "town": "Legazpi City",
+            "province": "Albay",
+            "lat": 13.14044,
+            "lng": 123.73008,
+            "coord_note": "No coordinates found; the statue stands in Gen. José Ignacio Paua Park, Legazpi City. The coordinator should geocode it or place it at the city. Position from an OpenStreetMap search: General Jose Ignacio Paua, Rizal Avenue, Bañadero, Estanza, Legazpi, Albay, Bicol Region, 4500, Philippines.",
+            "date": "1896 to 1898",
+            "year": 1896,
+            "title": "A Chinese general of the Revolution",
+            "story": "José Ignacio Paua was born on 29 April 1872 in Nan'an, Quanzhou, in Fujian, and came to Manila in 1890 with an uncle, working as a blacksmith's apprentice in Binondo. In the Revolution he repaired lantaka cannons and made arms, and he raised money among Chinese merchants; a 2024 feature by the Federation of Filipino Chinese Chambers of Commerce and Industry says he recruited about 3,000 Chinese fighters. On Emilio Aguinaldo's orders he led the party that arrested Andrés and Procopio Bonifacio in April 1897, and on 26 September 1898 he was made a general. He married a Filipina, settled in Albay and died in Manila on 24 May 1926.",
+            "today": "A statue of Paua stands in General José Ignacio Paua Park in Legazpi City. Its national historical marker, 'Heneral Jose Ignacio Paua: Heneral na Tsino sa Himagsikang Pilipino' (Chinese general of the Philippine Revolution), is dated 12 July 1989 in the list of NHCP markers, while another account gives 1996.",
+            "people": [
+                "José Ignacio Paua",
+                "Emilio Aguinaldo",
+                "Andrés Bonifacio"
+            ],
+            "source": [
+                28,
+                29,
+                30,
+                12
+            ]
+        },
+        {
+            "name": "Ma-Cho Temple",
+            "town": "San Fernando",
+            "province": "La Union",
+            "lat": 16.62112,
+            "lng": 120.31739,
+            "coord_note": "No coordinates on the pages opened; the temple is on Quezon Avenue, Barangay II, San Fernando, on a hill above San Fernando Bay. The coordinator should geocode it. Position from an OpenStreetMap search: Ma Cho Temple, Quezon Avenue, Barangay III, San Fernando, La Union, Ilocos Region, 2500, Philippines.",
+            "date": "11 September 1975 to 8 December 1978",
+            "year": 1975,
+            "title": "The sea goddess and the Virgin of Caysasay",
+            "story": "By the temple's own account, Taiwanese fishermen whose boat had been blown off course by a typhoon sheltered in San Fernando Bay and, in 1972, left an image of Ma-Cho, the sea goddess also known as Mazu, in thanks for the town's hospitality. Devotees led by Dy Keh Hio, with the backing of Tourism Minister Jose Aspiras, laid the cornerstone of a temple on a hill above the bay on 11 September 1975, and it was inaugurated on 8 December 1978, the feast day of Our Lady of Caysasay. Many devotees, Taoist and Catholic, hold that Ma-Cho and the Virgin of Caysasay are one and the same, and each year, on the fifth day of the eighth month of the lunar calendar, the Ma-Cho image travels to Caysasay in Taal for a pilgrimage and a Mass, then returns for five days of festivities in San Fernando.",
+            "today": "The temple stands above the city with a pagoda, bell and drum towers and a dome designed by the Taiwanese architect Shu Ing Tung. In 2006 the original Caysasay image was itself brought to San Fernando for the feast, for the first time since 1974, in a festival meant to renew old ties between Catholics and Taoists.",
+            "people": [
+                "Dy Keh Hio",
+                "Jose Aspiras"
+            ],
+            "source": [
+                31,
+                32,
+                33,
+                19
+            ],
+            "photo": "/storage/rg-media/spots/san-fernando-la-union-ma-cho-temple.jpg"
+        },
+        {
+            "name": "Bahay Tsinoy (Kaisa Heritage Center)",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.590833,
+            "lng": 120.975,
+            "coord_note": "Wikipedia infobox for Bahay Tsinoy (14°35′27″N 120°58′30″E)",
+            "date": "January 1999",
+            "year": 1999,
+            "title": "A museum of the Chinese in Philippine life",
+            "story": "Kaisa Para sa Kaunlaran, a Chinese Filipino civic group co-founded by Teresita Ang-See, opened Bahay Tsinoy in its heritage centre at Anda and Cabildo streets in Intramuros in January 1999, in a building first funded by the Angelo King Foundation and then by community donations. Its galleries follow the story from early trade, including the visit of Paduka Batara of Sulu to the Ming emperor Yongle in 1417, through the Parián and colonial Manila, with a diorama of Binondo, to the part Chinese Filipinos played in the struggles against Spain, the United States and Japan. Kaisa, which runs on donations and volunteers, keeps its offices and library in the same building.",
+            "today": "The museum closed during the pandemic and reopened on National Heroes' Day in August 2023. It stands inside Intramuros, a short way from the old sites of the Parián and from Binondo across the river.",
+            "people": [
+                "Teresita Ang-See"
+            ],
+            "source": [
+                34,
+                35
+            ]
+        }
+    ],
+    "sections": [
+        {
+            "heading": "Chinese traders before and after 1571",
+            "body": "Trade with China came long before the Spanish. Chinese ceramics in the graves at Santa Ana in Manila date the burials there to roughly the late 11th to 14th centuries, the historian Demy Sonza dated Chinese trade with the Iloilo coast to around the 10th to 12th centuries, and the UNESCO nomination of Vigan records Chinese settling on the Ilocos coast before the Spanish era. Bahay Tsinoy also recalls the voyage of Paduka Batara of Sulu to the Ming court in 1417.\n\nAfter the Spanish settled in Manila in 1571, Chinese merchants and craftsmen came in growing numbers, and the historian Richard Chu has noted that Binondo's prosperity rested on the galleon trade. The historian Ethan Hawkley counts about 4,000 Chinese in Manila by 1586 and as many as 20,000 in the Manila area by 1600, nearly twenty times the number of Spaniards. The Spanish depended on their trade and their crafts and feared their numbers; the king tried to cap their population at 6,000."
+        },
+        {
+            "heading": "Uprisings, massacres and expulsions, 1603 to 1772",
+            "body": "The first great outbreak came in 1603. That year Ming officials arrived in Manila to look into a story of a 'mountain of gold', and the Spanish, suspecting the visit was a prelude to invasion, grew afraid of the Chinese in and around the city. On the night of 3 October 1603 the Chinese rose, led by Juan Bautista de Vera, also called Eng Kang, a Christian who had served several times as governor of the Chinese community. They burned Quiapo and Tondo but could not take Intramuros, and Spanish soldiers with Japanese and Filipino allies defeated them; Ocampo gives estimates of the Chinese dead from 15,000 to 30,000. Trade resumed within a year, because the colony could not do without it.\n\nIn 1639 Chinese who had been settled at Calamba and made to pay heavy rents rose on 20 November. The revolt spread toward Manila, the Spanish authorities ordered the killing of any Chinese who could be found, and estimates of the dead run from 17,000 to 22,000; the last rebels surrendered by Laguna de Bay on 15 March 1640. More killings followed in 1662, when Zheng Chenggong (Koxinga) threatened the colony from Taiwan, and Ocampo counts another rising in 1686.\n\nDuring the British occupation of Manila, from 1762 to 1764, Spanish witnesses believed that 1,500 to 2,000 Chinese and Chinese mestizos joined a British attack in April 1763, while Antonio Tuazon raised 1,500 Chinese and mestizo militia who fought for Simón de Anda. In June 1764 Anda recommended that all Chinese be expelled. The royal order arrived in 1767, a reported 2,460 Chinese were forcibly removed between 1767 and 1772, and about 3,000 more had fled before the expulsion was decreed. The historian Kristie Flannery questions the blanket charge of Chinese collaboration that was used to justify it."
+        },
+        {
+            "heading": "The Chinese mestizos",
+            "body": "The children of Chinese men and Filipino women, the Chinese mestizos, became a class of their own under Spain. Lorenzo Ruiz of Binondo, the first Filipino saint, was one of them. In Vigan the families of mixed Chinese and Ilocano descent gave their name to the Mestizo District; in Iloilo the mestizo descendants of the Molo Parián became the first urban middle class and later drove the sugar trade; and in Cebu the old Parián became the home of the city's leading families. Rizal's own forebear, Domingo Lamco, was a Chinese trader of the Manila Parián whose descendants took the surname Mercado.\n\nChinese and mestizos also took part in the struggle for independence. Román Ongpin, a merchant of Binondo, supported the Revolution at personal risk and was imprisoned, and José Ignacio Paua, born in Fujian, became a general. During the Japanese occupation Chinese Filipinos fought in guerrilla units, and two NHCP markers at the Manila Chinese Cemetery recognise the Wha Chi guerrillas."
+        },
+        {
+            "heading": "Where the history is kept today",
+            "body": "Most of the places of the Spanish era are gone: no wall or marker shows where the Parián of Manila stood, and the Parián church of Cebu was pulled down in 1875. What remains is spread across living neighbourhoods: Binondo's church and streets, the houses of Pari-an in Cebu and of the Mestizo District in Vigan, and Molo's church and plaza. The Manila Chinese Cemetery keeps the community's own memorials, and Bahay Tsinoy in Intramuros tells the whole story in one museum. Religious life crosses lines too: Chinese Filipinos keep the feast of Our Lady of Caysasay in Taal, and the Ma-Cho Temple in La Union sends its image there every year.\n\nProtection has been uneven. In 2016 the architect Erik Akpedonu noted that none of the historic mausoleums of the Chinese Cemetery had been declared a protected site by a national agency, while the Yap-San Diego house in Cebu was declared an Important Cultural Property in 2022."
+        }
+    ],
+    "visit_tips": [
+        "In Manila, Bahay Tsinoy in Intramuros, the Parián site at Liwasang Bonifacio and Binondo Church across the Pasig lie close enough to walk in a day. The Chinese Cemetery is to the north in La Loma, with its main entrance on F. Huertas Street, and Santa Ana is upriver to the east.",
+        "The Chinese Cemetery is a working cemetery. It is busiest at Qingming, the tomb-sweeping days that fall on 4, 5 or 6 April, when families visit their dead.",
+        "In Cebu City, the Yap-San Diego house, Casa Gorordo, the Jesuit House and the Heritage of Cebu monument are close together in Barangay Pari-an, near Colon Street.",
+        "Caysasay is in the heritage town of Taal, Batangas, below the basilica and reached by the granite stairway. Vigan and the Ma-Cho Temple in San Fernando, La Union, both lie on the coastal route of north-western Luzon and fit one trip.",
+        "The churches, shrines and temples on this trail are places of worship: dress modestly and keep quiet during Masses and rites."
+    ],
+    "faq": [
+        {
+            "q": "Why is Binondo called the oldest Chinatown in the world?",
+            "a": "Binondo was founded in 1594 as a settlement for Chinese Catholics and has been a Chinese district ever since, which is why it is often called the oldest Chinatown in the world. Ambeth Ocampo notes that the Parián outside Intramuros may have been older, but it no longer exists."
+        },
+        {
+            "q": "What was the Parián of Manila?",
+            "a": "The Parián was the Chinese market and quarter set up outside the walls of Intramuros in the 1580s, where non-Christian Chinese had to live. It burned and moved several times and was torn down in 1790; one of its sites is now Liwasang Bonifacio."
+        },
+        {
+            "q": "What happened to the Chinese of Manila in 1603?",
+            "a": "On 3 October 1603 the Chinese of Manila rose against the Spanish, who had come to fear a Chinese invasion after a visit by Ming officials. The revolt failed, and Spanish troops with Japanese and Filipino allies killed many thousands of Chinese; estimates of the dead range from 15,000 to 30,000."
+        },
+        {
+            "q": "Who was the Chinese general of the Philippine Revolution?",
+            "a": "José Ignacio Paua, born in Fujian in 1872, who came to Manila as a blacksmith's apprentice in 1890, made and repaired arms for the revolutionaries and was made a general in 1898. His statue stands in Legazpi City."
+        },
+        {
+            "q": "What is Bahay Tsinoy?",
+            "a": "A museum of the Chinese in Philippine life, opened in January 1999 by Kaisa Para sa Kaunlaran in its heritage centre at Anda and Cabildo streets in Intramuros. It covers early trade, the Parián, Binondo and the part Chinese Filipinos played in the country's history."
+        },
+        {
+            "q": "Can you visit the Manila Chinese Cemetery?",
+            "a": "Yes. A 2016 study describes it as accessible and safe for visitors, with its main entrance on F. Huertas Street, and walking tours regularly take in the cemetery and Binondo. Its family mausoleums and war memorials are among the sights."
+        }
+    ],
+    "sources": [
+        {
+            "title": "Binondo: Oldest Chinatown in the world (Ambeth R. Ocampo, Looking Back, 13 October 2023)",
+            "publisher": "Philippine Daily Inquirer",
+            "url": "https://opinion.inquirer.net/167104/binondo-oldest-chinatown-in-the-world"
+        },
+        {
+            "title": "Chinese Revolt, 1603 (Ambeth R. Ocampo, Looking Back, 4 October 2023)",
+            "publisher": "Philippine Daily Inquirer",
+            "url": "https://opinion.inquirer.net/166822/chinese-revolt-1603"
+        },
+        {
+            "title": "Getting to know Chinatown one Tsinoy at a time (Lai S. Reyes, 25 September 2016)",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/lifestyle/sunday-life/2016/09/25/1627071/getting-know-chinatown-one-tsinoy-time"
+        },
+        {
+            "title": "Violence and Imagination: Conquering the Chinese and Creating the Philippines, 1574 to 1603 (Ethan Hawkley, World History Connected 14, no. 3)",
+            "publisher": "World History Connected",
+            "url": "https://journals.gmu.edu/whc/article/download/4019/2228?inline=1"
+        },
+        {
+            "title": "Parián (Manila)",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Pari%C3%A1n_(Manila)"
+        },
+        {
+            "title": "Liwasang Bonifacio",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Liwasang_Bonifacio"
+        },
+        {
+            "title": "Santa Ana Church (Manila)",
+            "publisher": "Wikipedia (citing Fox and Legaspi, Excavations at Santa Ana, National Museum, 1977)",
+            "url": "https://en.wikipedia.org/wiki/Santa_Ana_Church_(Manila)"
+        },
+        {
+            "title": "Yuan Dynasty Chinese Ceramics Excavated from the Santa Ana Relics of the Philippines (Kim Ingyu, Kanazawa University Archaeological Bulletin 33, 2012)",
+            "publisher": "Kanazawa University Repository",
+            "url": "https://kanazawa-u.repo.nii.ac.jp/record/6444/files/AN10407034-33%20-%201-22.pdf"
+        },
+        {
+            "title": "13th to 14th century CE grave of an adult female and child from Santa Ana, Manila (13 May 2022)",
+            "publisher": "Department of Anthropology, University of the Philippines Diliman",
+            "url": "https://anthro.upd.edu.ph/?p=5568"
+        },
+        {
+            "title": "Binondo Church",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Binondo_Church"
+        },
+        {
+            "title": "City of Manila cites virtues of San Lorenzo Ruiz (Christina Hermoso, 19 October 2022)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2022/10/19/city-of-manila-cites-virtues-of-san-lorenzo-ruiz"
+        },
+        {
+            "title": "Dr. Jose Rizal, his Chinese immigrant forebear Domingo Lamco and other Filipino heroes with Chinese heritage (30 December 2023)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2023/12/30/dr-jose-rizal-his-chinese-immigrant-forebear-domingo-lamco-and-other-filipino-heroes-with-chinese-heritage"
+        },
+        {
+            "title": "Parián",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Pari%C3%A1n"
+        },
+        {
+            "title": "Parian Parish was never Jesuit (Gavin Sanson Bagares, 22 June 2014)",
+            "publisher": "The Freeman (Philstar.com)",
+            "url": "https://philstar.com/opinion/2014/06/22/1337749/parian-parish-was-never-jesuit"
+        },
+        {
+            "title": "A tour of Cebu's Parian district (Benjamin Layug, 28 February 2019)",
+            "publisher": "BusinessMirror",
+            "url": "https://businessmirror.com.ph/2019/02/28/a-tour-of-cebus-parian-district/"
+        },
+        {
+            "title": "Yap-San Diego House",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Yap-San_Diego_House"
+        },
+        {
+            "title": "Ancestral house in Cebu now a cultural icon (24 May 2022)",
+            "publisher": "Philippine Daily Inquirer",
+            "url": "https://newsinfo.inquirer.net/?p=1601616"
+        },
+        {
+            "title": "Archdiocesan Shrine of Our Lady of Caysasay",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Archdiocesan_Shrine_of_Our_Lady_of_Caysasay"
+        },
+        {
+            "title": "Our Lady of the Immaculate Conception of Caysasay (Dino Carlo S. Santos, 2020)",
+            "publisher": "CCP Encyclopedia of Philippine Art, Cultural Center of the Philippines",
+            "url": "https://epa.culturalcenter.gov.ph/3/82/2246"
+        },
+        {
+            "title": "Race, Massacre, and Resurrection in Casaysay (Christina Lee)",
+            "publisher": "The 1762 Archive, Digital PUL (Princeton University Library)",
+            "url": "https://dpul.princeton.edu/1762-archive/feature/race-massacre-and-resurrection-in-casaysay"
+        },
+        {
+            "title": "Strong Chinese community 'backbone' of Iloilo's economy (Nestor P. Burgos Jr., 3 September 2023)",
+            "publisher": "Philippine Daily Inquirer",
+            "url": "https://business.inquirer.net/418321/strong-chinese-community-backbone-of-iloilos-economy"
+        },
+        {
+            "title": "Molo Church",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Molo_Church"
+        },
+        {
+            "title": "List of historical markers of the Philippines in Western Visayas",
+            "publisher": "Wikipedia (NHCP marker listings)",
+            "url": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Western_Visayas"
+        },
+        {
+            "title": "The Historic Town of Vigan: nomination file and ICOMOS evaluation (No. 502 rev)",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/uploads/nominations/502rev.pdf"
+        },
+        {
+            "title": "The Manila Chinese Cemetery: A Repository of Tsinoy Culture and Identity (Erik Akpedonu, Archipel 92, 2016)",
+            "publisher": "Archipel (OpenEdition Journals)",
+            "url": "https://journals.openedition.org/archipel/288"
+        },
+        {
+            "title": "Manila Chinese Cemetery",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Manila_Chinese_Cemetery"
+        },
+        {
+            "title": "Filipino-Chinese community commemorates 80th anniversary of victory over the Japanese during World War II (1 April 2025)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/1/4/2025/filipino-chinese-community-commemorates-80th-anniversary-of-victory-over-the-japanese-during-world-war-ii"
+        },
+        {
+            "title": "José Ignacio Paua",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Ignacio_Paua"
+        },
+        {
+            "title": "Gen. Jose Ignacio Paua: A Chinese immigrant turned general in the Philippine Revolution (supplement, 30 April 2024)",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/other-sections/supplements/2024/04/30/2351339/gen-jose-ignacio-paua-chinese-immigrant-turned-general-philippine-revolution"
+        },
+        {
+            "title": "List of historical markers of the Philippines in the Bicol Region",
+            "publisher": "Wikipedia (NHCP marker listings)",
+            "url": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_the_Bicol_Region"
+        },
+        {
+            "title": "History of the Ma-Cho Temple",
+            "publisher": "Ma-Cho Temple, San Fernando, La Union",
+            "url": "https://machotemple.org/?p=7"
+        },
+        {
+            "title": "400-year-old image of Our Lady of Caysasay brought to La Union (Jun Elias, 30 September 2006)",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/nation/2006/09/30/360523/400-year-old-image-our-lady-caysasay-brought-la-union"
+        },
+        {
+            "title": "Ma-Cho Temple",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ma-Cho_Temple"
+        },
+        {
+            "title": "Home again: Bahay Tsinoy reopens (Doreen G. Yu, 10 September 2023)",
+            "publisher": "The Philippine Star",
+            "url": "https://www.philstar.com/opinion/2023/09/10/2295093/home-again-bahay-tsinoy-reopens"
+        },
+        {
+            "title": "Bahay Tsinoy",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bahay_Tsinoy"
+        },
+        {
+            "title": "Sangley Rebellion (1603)",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Sangley_Rebellion_(1603)"
+        },
+        {
+            "title": "Sangley Rebellion (1639)",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Sangley_Rebellion_(1639)"
+        },
+        {
+            "title": "Battlefield Diplomacy and Empire-building in the Indo-Pacific World during the Seven Years' War (Kristie Patricia Flannery, Itinerario 40, no. 3, 2016)",
+            "publisher": "Cambridge University Press",
+            "url": "https://www.cambridge.org/core/product/455FADCE6A78311CF5C7223863CE10C4"
+        }
+    ],
+    "photo_queries": [
+        "yap sandiego ancestral house|cebu city",
+        "molo church|iloilo city",
+        "mestizo district|vigan",
+        "calle crisologo|vigan city",
+        "santa lucia well and the san lorenzo ruiz steps|taal",
+        "ma cho temple|san juan la union",
+        "heritage of cebu monument|cebu city",
+        "casa gorordo museum|cebu city",
+        "Binondo Church, Binondo, Manila (no registry entry found)",
+        "Manila Chinese Cemetery, Santa Cruz, Manila (no registry entry found)",
+        "Bahay Tsinoy, Intramuros, Manila (no registry entry found)",
+        "Santa Ana Church and site museum, Santa Ana, Manila (no registry entry found; the registry's 'santa ana parish church|santa ana' is another town)",
+        "Liwasang Bonifacio, Manila (no registry entry found)",
+        "General José Ignacio Paua statue, Legazpi City, Albay (no registry entry found)"
+    ],
+    "notes": "Order is by date; the year of the Santa Ana stop (1100) and of the Vigan stop (1750) stand for the start of the ranges the sources give (burials of the late 11th to 14th centuries; houses of the mid 18th to late 19th centuries). Parián of Manila: Wikipedia says the market was set aside in the years after 1581, first where Arroceros Forest Park is, then in 1583 on the site of Liwasang Bonifacio, and that it was torn down in 1790 (citing Guerrero and Chu); Ocampo places it at the Metropolitan Theater, Post Office and Liwasang Bonifacio. No NHCP marker for the Parián was found. 1603: Ocampo gives 15,000 to 30,000 dead; Hawkley says more than 20,000, with accounts from 20,000 to 30,000; Wikipedia gives both 'more than 20,000' and 15,000 to 25,000 (citing Wills 1998 and Boxer). 1639: the Wikipedia figures (17,000 to 22,000 in the text, 22,000 to 24,000 in the infobox) rest on one source, Wills 1998 (spelled Willis there); Hawkley says only 'tens of thousands'. The 1755 expulsion of non-Christian Chinese under Governor Arandía appears in a CiNii record of a study that could not be opened, so it is left out. Binondo: Philstar names only 'Governor General Dasmariñas' for 1594; the page gives Luis Pérez Dasmariñas, who governed after his father Gómez was killed in 1593. Lorenzo Ruiz's birth date is 28 November 1594 in the Manila Bulletin; Catholic Online says about 1600. Wikipedia's Binondo Church article contradicts itself on the 1863 earthquake, so it is left out. Cebu Parián: the 1590 date comes from Wikipedia's Parián article and an NCCA essay by Madrilena dela Cerna seen in search results (ncca.gov.ph did not resolve), which gives 22 October 1614 for the parish; the Jesuit role is disputed (Bagares). Yap-San Diego: built between 1675 and 1700 (some sites say 1675 or about 1680); the Important Cultural Property declaration is from the Inquirer report of 24 May 2022, which refused the fetcher (403), read through its search snippet and a site quoting it; Wikipedia says only that the NHCP protects the house. The claim that it is the first Chinese house outside China is not used. Caysasay: the chapel built by Chinese around 1611 rests on Wikipedia; a 2003 Philstar column says 20 Chinese stonemasons building the shrine were killed in 1603, which no other source supports, and a 2026 Batangas history blog argues the Chinese devotion is modern; Lee's 1639 case shows Chinese at the shrine in 1639 but says nothing about later devotion. The stairway has 125 steps in Wikipedia and 120 in the CCP entry, so no number is given. Molo: no date for the Parián was confirmed (one web source says 1637). Wikipedia's Molo Church article rests on travel sites and dates a Rizal visit to 1886, which is left out. Chinese Cemetery: Wikipedia says founded in the 1850s, the Manila Bulletin says established in 1878 and 52 hectares; Akpedonu gives 1843, 1863, 1878 and about 54 hectares. Akpedonu says Consul General Young was killed in April 1942 inside the neighbouring North Cemetery, while Wikipedia lists him among those executed at the Chinese Cemetery; the page does not say where he died. The two Wha Chi markers (1994 and 2005) come from the Wikipedia cemetery article, which is flagged for more citations. Paua: marker dated 12 July 1989 in the Bicol marker list, 1996 in Wikipedia's Paua article; a search snippet says Kaisa and the National Historical Institute unveiled a bust of Paua at the Aguinaldo Shrine on 12 June 1989, not confirmed. Wikipedia gives 25 April 1897 for the Bonifacio arrest, while the Katipunan trail dates the Limbon events to 28 April, so the page says April 1897. The 3,000 recruits figure comes from a sponsored FFCCCII supplement. Ma-Cho: the temple dates the image to 1972, a stone marker quoted by a travel blog to 1968; build dates of 1975, 1976 and 1977 appear in different sources, and the temple's own page gives cornerstone 11 September 1975 and inauguration 8 December 1978, which the page follows. Wikipedia gives the pilgrimage as 21 to 26 September. The registry key 'ma cho temple|san juan la union' points to the San Fernando temple photo. Bahay Tsinoy: Wikipedia's gallery list is marked citation needed; the reopening date comes from Yu's column ('the last National Heroes' Day', written 10 September 2023). Left out: Seng Guan Temple in Tondo (sources disagree on its founding and first abbot), the Kamestisuhan of Malolos (its Chinese history on Wikipedia is uncited, and the Inquirer and UP journal pages could not be opened) and Limahong's base in Pangasinan, 1574 to 1575 (no site or marker found)."
+}
