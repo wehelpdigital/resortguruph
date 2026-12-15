@@ -18,7 +18,7 @@
     .pk-hero__media img.is-on { opacity: 1; }
     @media (prefers-reduced-motion: no-preference) { .pk-hero__media img.is-on { animation: pkKen 16s ease-out both; } }
     @keyframes pkKen { from { transform: scale(1.09); } to { transform: scale(1); } }
-    .pk-hero__shade { position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(7, 18, 29, .88) 0%, rgba(7, 18, 29, .6) 48%, rgba(7, 18, 29, .18) 100%), linear-gradient(180deg, rgba(7, 18, 29, .45) 0%, rgba(7, 18, 29, 0) 32%, rgba(7, 18, 29, .55) 100%); }
+    .pk-hero__shade { position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(7, 18, 29, .88) 0%, rgba(7, 18, 29, .68) 50%, rgba(7, 18, 29, .2) 100%), linear-gradient(180deg, rgba(7, 18, 29, .45) 0%, rgba(7, 18, 29, 0) 32%, rgba(7, 18, 29, .55) 100%); }
     @media (max-width: 767px) { .pk-hero__shade { background: linear-gradient(180deg, rgba(7, 18, 29, .55) 0%, rgba(7, 18, 29, .62) 45%, rgba(7, 18, 29, .9) 100%); } }
     .pk-hero__inner { position: relative; max-width: 80rem; margin: 0 auto; padding: 1.25rem 1rem 2.25rem; display: flex; flex-direction: column; min-height: 30rem; }
     @media (min-width: 640px) { .pk-hero__inner { padding: 1.5rem 1.5rem 3rem; } }
@@ -32,6 +32,7 @@
     .pk-hero--center .pk-hero__body { margin-left: auto; margin-right: auto; text-align: center; }
     .pk-hero--center .pk-chips, .pk-hero--center .pk-actions { justify-content: center; }
     .pk-hero--center .pk-lede { margin-left: auto; margin-right: auto; }
+    .pk-hero--center .pk-hero__shade { background: radial-gradient(ellipse 70% 62% at 50% 55%, rgba(7, 18, 29, .55) 0%, rgba(7, 18, 29, .3) 60%, rgba(7, 18, 29, 0) 85%), linear-gradient(180deg, rgba(7, 18, 29, .62) 0%, rgba(7, 18, 29, .55) 45%, rgba(7, 18, 29, .85) 100%); }
 
     /* no photo: ocean gradient with a warm sun glow */
     .pk-hero--plain { background: radial-gradient(60rem 30rem at 85% -10%, rgba(255, 199, 74, .28), transparent 60%), radial-gradient(50rem 30rem at -10% 120%, rgba(239, 91, 58, .22), transparent 60%), linear-gradient(135deg, #0b1b2b 0%, #0f3a5c 55%, #13669c 100%); }
@@ -47,7 +48,7 @@
     .pk-kicker::before { content: ""; width: .45rem; height: .45rem; border-radius: 999px; background: #ffc74a; box-shadow: 0 0 0 3px rgba(255, 199, 74, .25); }
     .pk-h1 { margin-top: 1.1rem; font-family: "Plus Jakarta Sans", Inter, sans-serif; font-weight: 800; font-size: clamp(2.15rem, 5.2vw, 4.1rem); line-height: 1.06 !important; letter-spacing: -0.03em; color: #fff; text-shadow: 0 2px 30px rgba(7, 18, 29, .4); text-wrap: balance; }
     .pk-hero--sm .pk-h1 { font-size: clamp(2rem, 4.4vw, 3.4rem); }
-    .pk-lede { margin-top: 1.1rem; max-width: 42rem; font-size: clamp(1.02rem, 1.6vw, 1.2rem); line-height: 1.65; color: rgba(255, 255, 255, .86); }
+    .pk-lede { margin-top: 1.1rem; max-width: 42rem; font-size: clamp(1.02rem, 1.6vw, 1.2rem); line-height: 1.65; color: rgba(255, 255, 255, .92); text-shadow: 0 1px 2px rgba(7, 18, 29, .45), 0 2px 12px rgba(7, 18, 29, .5); }
     .pk-chips { margin-top: 1.4rem; display: flex; flex-wrap: wrap; gap: .5rem; }
     .pk-chip { display: inline-flex; align-items: center; gap: .4rem; border-radius: 999px; background: rgba(7, 18, 29, .35); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .2); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); padding: .38rem .8rem; font-size: .82rem; font-weight: 600; color: #fff; }
     .pk-chip svg { width: .95rem; height: .95rem; flex-shrink: 0; }

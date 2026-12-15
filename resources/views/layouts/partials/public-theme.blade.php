@@ -235,7 +235,10 @@
 
     /* ---------- Dark immersive photo heroes (hub + destination pages) ---------- */
     .rg-hero-dark { background-color: #0c2438; color: #fff; }
-    .rg-hero-dark h1 { color: #fff !important; text-shadow: 0 2px 24px rgba(7, 18, 29, .45); }
+    .rg-hero-dark h1 { color: #fff !important; text-shadow: 0 1px 3px rgba(7, 18, 29, .45), 0 2px 24px rgba(7, 18, 29, .55); }
+    /* lede, eyebrow and stats over the photo: near-white with a soft shadow so a bright patch behind a word cannot swallow it */
+    .rg-hero-dark .rg-hero-lede { text-shadow: 0 1px 2px rgba(7, 18, 29, .55), 0 2px 14px rgba(7, 18, 29, .6); }
+    .rg-hero-dark .rg-hero-lede.text-slate-600, .rg-hero-dark .rg-hero-lede .text-slate-600, .rg-hero-dark .rg-hero-lede.text-slate-700, .rg-hero-dark .rg-hero-lede p { color: rgba(255, 255, 255, .95) !important; }
     .rg-hero-dark h1 .font-brand, .rg-hero-dark h1 [style*="#c0392b"], .rg-hero-dark .font-brand[style*="#c0392b"] { color: #ffd166 !important; }
     .rg-hero-dark .text-slate-500, .rg-hero-dark .text-slate-600, .rg-hero-dark .text-slate-700, .rg-hero-dark .text-slate-800 { color: rgba(255, 255, 255, .88) !important; }
     .rg-hero-dark blockquote { color: rgba(255, 255, 255, .92) !important; }

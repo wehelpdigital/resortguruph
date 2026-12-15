@@ -10,6 +10,10 @@ use Illuminate\Support\Facades\DB;
 
 class BlockRenderer
 {
+    /** Shade over a photo behind centered white hero text: the whole photo dimmed, and darker again
+     * behind the title and lede so busy or bright photos (eggs, signs, sky) cannot wash the words out. */
+    private const HERO_SCRIM = 'radial-gradient(ellipse 70% 62% at 50% 46%,rgba(7,18,29,.56) 0%,rgba(7,18,29,.34) 55%,rgba(7,18,29,0) 82%),linear-gradient(180deg,rgba(7,18,29,.7) 0%,rgba(7,18,29,.56) 45%,rgba(7,18,29,.82) 100%)';
+
     /**
      * The seeded home_testimonials blocks (homepage, destinations, food trip and the four hubs)
      * carry made-up traveller quotes, names and star ratings. They render only when the payload
@@ -3428,7 +3432,8 @@ class BlockRenderer
                 $label = $this->e((string) ($pill['label'] ?? ''));
                 $valueSource = (string) ($pill['value_source'] ?? 'literal');
                 $value = $this->resolveStatValueSimple($pill, $valueSource, $context);
-                if ($value === null) continue;
+                // a counted stat of zero ("0 featured restaurants") says nothing: leave the pill out
+                if ($value === null || ($valueSource !== 'literal' && preg_replace('~[^0-9]~', '', (string) $value) !== '' && (int) preg_replace('~[^0-9]~', '', (string) $value) === 0)) continue;
                 $statsHtml .= '<div class="px-4 py-2 rounded-full bg-white border border-slate-200 text-sm">'
                     . '<span class="font-bold ' . $accentText . '">' . $this->e($value) . '</span> '
                     . '<span class="text-slate-600">' . $label . '</span></div>';
@@ -3455,7 +3460,7 @@ class BlockRenderer
         // hero_style = "light" keeps the old white-washed photo.
         $darkHero = $bgImageUrl !== '' && ($p['hero_style'] ?? 'immersive') !== 'light';
         if ($bgImageUrl !== '') {
-            $scrim = $darkHero ? 'linear-gradient(180deg,rgba(7,18,29,.62) 0%,rgba(12,36,56,.42) 45%,rgba(7,18,29,.74) 100%)' : 'linear-gradient(rgba(255,255,255,.84),rgba(255,255,255,.92))';
+            $scrim = $darkHero ? self::HERO_SCRIM : 'linear-gradient(rgba(255,255,255,.84),rgba(255,255,255,.92))';
             $secBg = ' style="background-image:' . $scrim . ',url(\'' . $this->e($bgImageUrl) . '\');background-size:cover;background-position:center"';
         }
         $out = '<section class="rg-dest-hero rg-dest-hero--bleed ' . ($bgImageUrl !== '' ? '' : $bgClass) . ($darkHero ? ' rg-hero-dark' : '') . ' -mt-8"' . $secBg . '>';
@@ -3463,13 +3468,13 @@ class BlockRenderer
         $out .= '<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16 text-center">';
         $out .= $breadcrumbHtml;
         if ($eyebrow !== '') {
-            $out .= '<div class="text-[11px] uppercase tracking-[0.2em] font-bold ' . $accentText . ' mb-3">' . $eyebrow . '</div>';
+            $out .= '<div class="rg-hero-lede text-[11px] uppercase tracking-[0.2em] font-bold ' . $accentText . ' mb-3">' . $eyebrow . '</div>';
         }
         if ($titleHtml !== '') {
             $out .= '<h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 leading-[1.1] mb-4 max-w-4xl mx-auto capitalize">' . $titleHtml . '</h1>';
         }
         if (!empty($paragraphs)) {
-            $out .= '<div class="text-lg text-slate-600 max-w-3xl mx-auto space-y-3 [&_p]:m-0">';
+            $out .= '<div class="rg-hero-lede text-lg text-slate-600 max-w-3xl mx-auto space-y-3 [&_p]:m-0">';
             foreach ($paragraphs as $para) {
                 $para = trim((string) $para);
                 if ($para === '') continue;
@@ -4248,13 +4253,13 @@ class BlockRenderer
         // the site; payload hero_style = "light" keeps the old faded look.
         $dark = $bgImageUrl !== '' && ($p['hero_style'] ?? 'immersive') !== 'light';
         if ($bgImageUrl !== '') {
-            $scrim = $dark ? 'linear-gradient(180deg,rgba(7,18,29,.6) 0%,rgba(12,36,56,.45) 45%,rgba(7,18,29,.78) 100%)' : 'linear-gradient(rgba(255,255,255,.82),rgba(255,255,255,.9))';
+            $scrim = $dark ? self::HERO_SCRIM : 'linear-gradient(rgba(255,255,255,.82),rgba(255,255,255,.9))';
             $secStyle .= ';background-image:' . $scrim . ',url(\'' . $this->e($bgImageUrl) . '\');background-size:cover;background-position:center';
         }
         $out = '<section class="rg-home-hero ' . ($bgImageUrl !== '' ? '' : $bgClass) . ($dark ? ' rg-hero-dark' : '') . '" style="' . $secStyle . '">';
         $out .= '<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 text-center">';
         if ($titleHtml !== '') $out .= '<h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-slate-900 mb-5 leading-[1.08]">' . $titleHtml . '</h1>';
-        if ($tagline !== '') $out .= '<p class="text-lg md:text-xl ' . ($dark ? 'text-white/85' : 'text-slate-600') . ' max-w-2xl mx-auto mb-8">' . $tagline . '</p>';
+        if ($tagline !== '') $out .= '<p class="rg-hero-lede text-lg md:text-xl ' . ($dark ? 'text-white/85' : 'text-slate-600') . ' max-w-2xl mx-auto mb-8">' . $tagline . '</p>';
         if (!empty($pCta['label']) || !empty($sCta['label'])) {
             $out .= '<div class="flex flex-wrap items-center justify-center gap-3">';
             if (!empty($pCta['label'])) {
@@ -4268,7 +4273,7 @@ class BlockRenderer
 
         $stats = $p['stats'] ?? [];
         if (is_array($stats) && !empty($stats)) {
-            $out .= '<div class="mt-10 flex flex-wrap justify-center gap-8 text-sm ' . ($dark ? 'text-white/75' : 'text-slate-600') . '">';
+            $out .= '<div class="rg-hero-lede mt-10 flex flex-wrap justify-center gap-8 text-sm ' . ($dark ? 'text-white/75' : 'text-slate-600') . '">';
             foreach ($stats as $s) {
                 $label = $this->e((string) ($s['label'] ?? ''));
                 $value = $this->resolveStatValueSimple($s, (string) ($s['value_source'] ?? 'literal'), $context);
@@ -7218,10 +7223,10 @@ class BlockRenderer
         }
 
         $h1cls = 'text-3xl sm:text-5xl font-extrabold text-slate-900 leading-[1.1] mb-6 max-w-4xl' . ($cap ? ' capitalize' : '') . ($centered ? ' mx-auto' : '');
-        $paraCls = 'space-y-5 text-base sm:text-lg leading-relaxed text-slate-700 max-w-3xl [&_p]:m-0' . ($centered ? ' mx-auto' : '');
+        $paraCls = 'rg-hero-lede space-y-5 text-base sm:text-lg leading-relaxed text-slate-700 max-w-3xl [&_p]:m-0' . ($centered ? ' mx-auto' : '');
 
         $inner = '';
-        if ($eyebrow !== '') $inner .= '<div class="text-[11px] uppercase tracking-[0.2em] font-bold ' . $accentText . ' mb-3">' . $eyebrow . '</div>';
+        if ($eyebrow !== '') $inner .= '<div class="rg-hero-lede text-[11px] uppercase tracking-[0.2em] font-bold ' . $accentText . ' mb-3">' . $eyebrow . '</div>';
         if ($titleHtml !== '') $inner .= '<h1 class="' . $h1cls . '">' . $titleHtml . '</h1>';
         if (!empty($paragraphs)) {
             $inner .= '<div class="' . $paraCls . '">';
@@ -7236,7 +7241,7 @@ class BlockRenderer
 
         if ($bgImageUrl !== '') {
             $darkHero = ($p['hero_style'] ?? 'immersive') !== 'light';
-            $scrim = $darkHero ? 'linear-gradient(180deg,rgba(7,18,29,.62) 0%,rgba(12,36,56,.42) 45%,rgba(7,18,29,.74) 100%)' : 'linear-gradient(rgba(255,255,255,.84),rgba(255,255,255,.92))';
+            $scrim = $darkHero ? self::HERO_SCRIM : 'linear-gradient(rgba(255,255,255,.84),rgba(255,255,255,.92))';
             $style = 'margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);width:100vw;max-width:100vw;background-image:' . $scrim . ',url(\'' . $this->e($bgImageUrl) . '\');background-size:cover;background-position:center';
             $out = '<header class="rg-hub-hero -mt-8' . ($darkHero ? ' rg-hero-dark' : '') . '" style="' . $style . '">'
                 . '<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20' . ($centered ? ' text-center' : '') . '">' . $inner . '</div></header>';

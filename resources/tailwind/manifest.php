@@ -2193,6 +2193,7 @@ return array (
     'rg-hdr__search' => 1,
     'rg-hdr__signin' => 1,
     'rg-hero-dark' => 1,
+    'rg-hero-lede' => 1,
     'rg-hero-splide' => 1,
     'rg-home-hero' => 1,
     'rg-home-values' => 1,
