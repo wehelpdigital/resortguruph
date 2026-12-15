@@ -140,7 +140,14 @@
     .ht-hub { display: grid; gap: 1.2rem; }
     @media (min-width: 1024px) { .ht-hub { grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); align-items: stretch; } }
     .ht-hub .ht-map { height: clamp(420px, 70vh, 760px); touch-action: pan-y; }
-    .ht-trails { display: flex; flex-direction: column; gap: .45rem; margin: 0; padding: 0; list-style: none; }
+    .ht-trails { min-width: 0; }
+    .ht-trails__ul { display: flex; flex-direction: column; gap: .45rem; margin: 0; padding: 0; list-style: none; }
+    .ht-trails__h { margin: 1rem 0 .45rem .35rem; font-size: .7rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #64748b; }
+    .ht-trails__h:first-child { margin-top: 0; }
+    @media (min-width: 640px) and (max-width: 1023px) { .ht-trails__ul { display: grid; grid-template-columns: 1fr 1fr; } }
+    @media (min-width: 1024px) { .ht-trails { max-height: clamp(420px, 70vh, 760px); overflow-y: auto; padding: 0 .4rem 1.5rem 0; scrollbar-width: thin; scrollbar-color: #c7d4e2 transparent; } }
+    .ht-group { margin: 2.2rem 0 1rem; font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif; font-size: 1.2rem; font-weight: 800; color: #0b1b2b; letter-spacing: -.01em; }
+    .ht-group:first-of-type { margin-top: .5rem; }
     .ht-trail { display: flex; align-items: center; gap: .35rem; padding: .3rem .7rem .3rem .3rem; border-radius: .95rem; border: 1px solid #e3e9f0; background: #fff; transition: border-color .15s, box-shadow .15s; }
     .ht-trail:hover { border-color: #b9d3e6; }
     .ht-trail.is-on { border-color: var(--ht-c); box-shadow: 0 0 0 3px color-mix(in srgb, var(--ht-c) 18%, transparent); }

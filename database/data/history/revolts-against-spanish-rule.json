@@ -1,0 +1,483 @@
+{
+    "slug": "revolts-against-spanish-rule",
+    "kind": "places",
+    "h1": "Revolts Against Spanish Rule: Ten Places That Remember Them",
+    "meta_title": "Revolts Against Spanish Rule in the Philippines: 10 Sites",
+    "meta_description": "Ten revolts against Spanish rule, from Bankaw in Leyte in 1622 to the Cavite Mutiny and Gomburza in 1872, and the Philippine places that recall them.",
+    "card_title": "Revolts against Spanish rule",
+    "card_blurb": "Ten risings from Leyte in 1622 to Cavite in 1872, each at the town, ruin or monument that remembers it.",
+    "era": "Spanish colonial period",
+    "period": "1622 to 1872",
+    "theme": "resistance",
+    "checked": "December 2026",
+    "intro": "Through more than three centuries of Spanish rule, communities across the islands rose against tribute, forced labour, the power of the friars and the government monopolies. Most revolts were local and short, and the Spanish put them down with soldiers drawn largely from other Filipino communities; a few, like Sumuroy's in Samar and Dagohoy's in Bohol, spread far or lasted for generations.\n\nThis page marks ten of them, from Bankaw's rising in Leyte in 1622 to the Cavite Mutiny and the execution of the priests Gómez, Burgos and Zamora in 1872, with one stop for each at the place most tied to it that a visitor can find today: a town, a church ruin, a marker or a monument. The stops are in order of date.\n\nMost of what is known comes from Spanish chronicles written by friars and officials, who called the rebels apostates and traitors. The page uses them for what happened, and gives the causes as the sources and the markers of the National Historical Commission of the Philippines (NHCP) give them. The sections after the stops cover why the revolts broke out, the revolts left off the map, and how they are remembered today.",
+    "highlights": [
+        {
+            "big": "1 Jun 1649",
+            "label": "Sumuroy revolt begins in Palapag"
+        },
+        {
+            "big": "85 years",
+            "label": "Dagohoy's revolt in Bohol, 1744 to 1829"
+        },
+        {
+            "big": "14",
+            "label": "Villanueva paintings of the Basi Revolt, 1821"
+        },
+        {
+            "big": "17 Feb 1872",
+            "label": "Gomburza executed at Bagumbayan"
+        }
+    ],
+    "stops": [
+        {
+            "name": "Carigara, base of the Bankaw revolt",
+            "town": "Carigara",
+            "province": "Leyte",
+            "lat": 11.30174,
+            "lng": 124.68725,
+            "coord_note": "No coordinates in the sources opened; the map falls back to the town. Pin at the centre of Carigara, not the exact site.",
+            "date": "1621 to 1622",
+            "year": 1622,
+            "title": "Bankaw and the shrine of the diwata",
+            "story": "While a revolt was spreading in Bohol, the people of Carigara on the north coast of Leyte rose under Bankaw, the aged ruling chief of Limasawa. The Jesuit historian Pedro Murillo Velarde, writing in 1749, says Bankaw had welcomed Legazpi in 1565, received a letter of thanks from Philip II and been baptized as a young man; in old age he returned to the old faith and, with his son and a babaylan named Pagali, built a shrine to the diwata and drew six villages into revolt, telling his followers that the Spaniards could be turned to stone or clay. The Jesuit Melchor de Vera went to Cebu for help, and Captain Juan de Alcarazo came with an armada of forty boats carrying Spaniards and many local allies, joined by the forces of the alcalde of Leyte. The rebels refused peace and were scattered, and the Spaniards burned the shrine after camping in it for ten days. Bankaw was killed with a lance and his head set on a stake as a warning, his second son was beheaded and a daughter taken captive, and three or four rebels were shot and one of their priests burned.",
+            "today": "Carigara is a town of northern Leyte. No marker for the revolt appears in the list of historical markers of Eastern Visayas.",
+            "people": [
+                "Bankaw",
+                "Pagali",
+                "Melchor de Vera",
+                "Juan de Alcarazo"
+            ],
+            "source": [
+                1,
+                3,
+                2,
+                6
+            ],
+            "approx": true
+        },
+        {
+            "name": "Palapag church ruins and Sumuroy marker",
+            "town": "Palapag",
+            "province": "Northern Samar",
+            "lat": 12.54559,
+            "lng": 125.11499,
+            "coord_note": "No coordinates in the sources opened (the NHCP registry entry lists none); the map falls back to the town. Pin at the centre of Palapag, not the exact site.",
+            "date": "1 June 1649 to 2 July 1650",
+            "year": 1649,
+            "title": "Sumuroy and the shipyard levy",
+            "story": "In 1649 Governor-General Diego Fajardo ordered men drafted from the provinces to work in the shipyards of Cavite, far from home, and the people of Ibabao, the northern coast of Samar, refused to go. On 1 June 1649 Agustín Sumuroy, a pilot of Palapag, killed the Jesuit parish priest, Miguel Ponce Barberán, with a lance at the top of the convent stairs, and the rebels sacked the church; by the account of the NHCP marker the revolt spread to Masbate, Cebu, Bohol, Albay, Sorsogon and parts of Mindanao. When a Spanish captain demanded Sumuroy's head, the rebels sent down the river the head of a pig instead. A force of Spaniards, Kapampangans and Lutao warriors from Zamboanga besieged the rebels on the hill fort called the table of Palapag, which fell on 2 July 1650; Sumuroy's mother was killed, and his own followers killed him and handed over his head. The NHCP calls it the first widespread revolt of the native peoples of the islands.",
+            "today": "The ruins of the old Jesuit church of Palapag, where the revolt began, carry an NHCP marker of 16 March 2010, and a 2008 marker of the National Historical Institute honours Sumuroy. The town keeps Sumuroy Day each 1 June with a wreath-laying, and a bust of Sumuroy stands in Rizal Park, Manila.",
+            "people": [
+                "Agustín Sumuroy",
+                "Pedro Caamug",
+                "Miguel Ponce Barberán",
+                "Diego Fajardo"
+            ],
+            "source": [
+                1,
+                4,
+                5,
+                6
+            ],
+            "approx": true,
+            "photo_name": "old palapag church ruins|palapag",
+            "photo": "/storage/rg-media/places/old-palapag-church-ruins-palapag.jpg"
+        },
+        {
+            "name": "Mexico, home town of Francisco Maniago",
+            "town": "Mexico",
+            "province": "Pampanga",
+            "lat": 15.06435,
+            "lng": 120.72054,
+            "coord_note": "No coordinates in the sources opened; the map falls back to the town. Pin at the centre of Mexico, not the exact site.",
+            "date": "October to December 1660",
+            "year": 1660,
+            "title": "Maniago and the timber levy",
+            "story": "For eight months a thousand Kapampangan men, drafted by quota, had been cutting timber for the government in the forests of Malasinglo and Bocoboco under an overseer they accused of ill treatment, while their pay and the goods taken from them to feed the soldiers in Manila went unpaid. In early October 1660 they burned their camp and chose as leader Francisco Maniago, a chief of Mexico who held the post of master-of-camp; the rebels gathered at Lubao and Bacolor, closed the river mouths with stakes to cut Manila's trade and wrote to the chiefs of Pangasinan and Ilocos to rise with them. Governor-General Sabiniano Manrique de Lara came up the rivers to Macabebe with about three hundred men, won over Juan Macapagal of Arayat, who held the road north, and let the friars of the province work on the rebels. The revolt ended when he agreed to pay part of the arrears and granted an amnesty, and he took Maniago back to Manila with him, in the name of an honour, to keep him away from his people. The Spanish chronicle printed by Blair and Robertson adds that Francisco and Cristóbal Maniago were later shot at Mexico; other accounts say only that he made peace and was not heard of again.",
+            "today": "The municipality's official history names Maniago as the warlord from Mexico who led the Kapampangans in 1660, but no marker for him was found in the town. A bust of Maniago stands in Rizal Park, Manila, and a 2011 NHCP marker at the church of Macabebe honours Felipe Sonsong, who joined the Maniago revolt and was exiled to the Marianas.",
+            "people": [
+                "Francisco Maniago",
+                "Sabiniano Manrique de Lara",
+                "Juan Macapagal",
+                "Felipe Sonsong"
+            ],
+            "source": [
+                1,
+                7,
+                8,
+                9
+            ],
+            "approx": true
+        },
+        {
+            "name": "Binalatongan (San Carlos City), home of Andrés Malong",
+            "town": "San Carlos City",
+            "province": "Pangasinan",
+            "lat": 15.92584,
+            "lng": 120.34774,
+            "coord_note": "No coordinates in the sources opened; old Binalatongan is present San Carlos City. The map falls back to the city. Position from an OpenStreetMap search: San Carlos, Pangasinan, Ilocos Region, 2420, Philippines.",
+            "date": "15 December 1660 to early 1661",
+            "year": 1660,
+            "title": "Malong, king of Pangasinan",
+            "story": "Andrés Malong, a chief of Binalatongan who served as the king's master-of-camp for the Pangasinan people, had been gathering support quietly for two months when the revolt broke out at Lingayen, the provincial capital, on 15 December 1660, with the killing of the alguacil mayor and his family. His followers took the province town by town, sacking Bagnotan, which refused to join; Malong had himself acclaimed king of Pangasinan, named Pedro Gumapos of Agoo a count and sent letters to the chiefs of Ilocos, Cagayan and Pampanga, among them Francisco Maniago, ordering them to rise and kill the Spaniards. In January 1661 Spanish troops under Francisco de Esteybar advanced on Binalatongan; Malong burned the town, its church and convent and fled to the mountains, and he was later found hiding in a forest between Bagnotan and Calasiao. At Binalatongan the Spaniards put up a square gallows where Melchor de Vera, Francisco Pacadua and others, fourteen in all, were hanged, and Malong was shot, seated on a stone. The chronicler adds that Bagnotan and Binalatongan never recovered their former wealth and people.",
+            "today": "Old Binalatongan is now San Carlos City, and no marker for Malong was found there. A 1939 marker at the façade of the old St John Cathedral in Dagupan records that the church was damaged in his revolt, and a 1954 marker in the plaza of Magalang, Pampanga, names the town as the site of a 1660 battle between his forces under Melchor de Vera and Spanish troops.",
+            "people": [
+                "Andrés Malong",
+                "Melchor de Vera",
+                "Pedro Gumapos",
+                "Francisco de Esteybar"
+            ],
+            "source": [
+                1,
+                2,
+                10,
+                9
+            ],
+            "approx": true
+        },
+        {
+            "name": "Dagohoy marker, Magtangtang, Danao",
+            "town": "Danao",
+            "province": "Bohol",
+            "lat": 9.94697,
+            "lng": 124.22062,
+            "coord_note": "No coordinates in the sources opened; the marker is at Magtangtang, Danao. The map falls back to the town. Pin at the centre of Danao, not the exact site.",
+            "date": "1744 to 1829",
+            "year": 1744,
+            "title": "Dagohoy's eighty-five years",
+            "story": "In 1744 Sagarino, a constable of Inabanga and brother of Francisco Dagohoy, was killed while trying to arrest a runaway, and the Jesuit parish priest, Gaspar Morales, refused him a Christian burial because he had died in a duel. Dagohoy called the people to arms; the killing of the Italian Jesuit Giuseppe Lamberti, parish priest of Jagna, on 24 January 1744 signalled the rising, and Morales too was later killed. The rebels set up their own government in the mountains of Bohol, with the caves of Danao as their headquarters, and held out against some twenty governors-general; historians list forced labour, tribute and the bandala, the forced sale of produce to the government, among the grievances behind it. In May 1827 a force of about 2,200 troops under the alcalde mayor Jose Lazaro Cairo landed in Bohol, and by 1829, long after Dagohoy's own death, the last of the rebels had been defeated or had surrendered, most of them pardoned. At about eighty-five years it is counted as the longest revolt in Philippine history.",
+            "today": "A 1954 marker, 'In Memory of Francisco Dagohoy', stands at Magtangtang in Danao, and the caves the rebels used are in the hills around the town. In February 2023 the NHCP approved a Dagohoy History Museum in Danao to show bone fragments from the Dagohoy Cave studied by University of the Philippines archaeologists; no report of its opening was found.",
+            "people": [
+                "Francisco Dagohoy",
+                "Sagarino",
+                "Gaspar Morales",
+                "Giuseppe Lamberti",
+                "Jose Lazaro Cairo"
+            ],
+            "source": [
+                11,
+                12,
+                13,
+                2
+            ],
+            "approx": true
+        },
+        {
+            "name": "Diego Silang Monument, Caba",
+            "town": "Caba",
+            "province": "La Union",
+            "lat": 16.43184,
+            "lng": 120.34562,
+            "coord_note": "No coordinates in the sources opened; the monument is in the town plaza. The map falls back to the town. Position from an OpenStreetMap search: Caba, La Union, Ilocos Region, 2502, Philippines.",
+            "date": "1762 to 1763",
+            "year": 1762,
+            "title": "Diego Silang and a free Ilocos",
+            "story": "When a British force captured Manila in October 1762, during the Seven Years' War, the Spanish government moved to Bacolor in Pampanga, and in the Ilocos, Diego Silang, a Spanish-speaking messenger who had carried letters between Vigan and Manila, offered to lead Ilocano forces for Spain if Ilocano officials replaced the Spanish ones. The authorities instead handed power to the bishop of Nueva Segovia, who turned him down, and Silang's armed followers demanded that the alcalde mayor give up his staff of office. On 14 December 1762 Silang declared the Ilocos free, with Vigan as its capital, against Spanish taxes and abuses, and accepted the support of the British in Manila. On 28 May 1763 he was killed by Miguel Vicos, a mestizo friend, with the help of Pedro Becbec, paid by church authorities. His wife, Gabriela Silang, took command and fought on until she was captured and hanged with her men on 20 September 1763; her story is on the women in Philippine history page.",
+            "today": "A monument to Diego Silang stands in the town plaza of Caba, with a 1963 marker saying he was born in the town on 16 December 1730, and a 1979 marker calls Caba the town where he was born. Other accounts give his birthplace as Aringay, which then took in present-day Caba and belonged to Pangasinan.",
+            "people": [
+                "Diego Silang",
+                "Gabriela Silang",
+                "Miguel Vicos",
+                "Pedro Becbec"
+            ],
+            "source": [
+                14,
+                2,
+                10
+            ],
+            "approx": true,
+            "photo": "/storage/rg-media/places/diego-silang-monument-caba.jpg"
+        },
+        {
+            "name": "Piddig, where the Basi Revolt began",
+            "town": "Piddig",
+            "province": "Ilocos Norte",
+            "lat": 18.16521,
+            "lng": 120.71639,
+            "coord_note": "No coordinates in the sources opened; the map falls back to the town. Pin at the centre of Piddig, not the exact site.",
+            "date": "16 to 28 September 1807",
+            "year": 1807,
+            "title": "The Basi Revolt",
+            "story": "Basi, the sugarcane wine that Ilocanos made at home and served at births, weddings and wakes, became a government monopoly in 1786: private making was banned and people had to buy it from government stores. On 16 September 1807 the people of Piddig rose, led by Pedro Mateo and Saralogo Ambaristo, and townspeople from Piddig, Badoc and other towns of the north marched south toward Vigan under their own flag of yellow and red bands. Government troops met them in a bloody battle at Bantaoay and ended the revolt by 28 September, after which the leaders were hanged and the condemned beheaded. In 1821 the Vigan painter Esteban Villanueva finished fourteen oil paintings of the revolt, commissioned as a warning to anyone who would rise against the government, and now among the earliest Philippine paintings on a secular subject. The unrest also led the colonial government to divide the old province into Ilocos Norte and Ilocos Sur.",
+            "today": "An NHCP marker, 'Pag-aalsang Basi', was put up in Piddig on 16 September 2026, and a Basi Revolt monument stands along the highway through the town. The Villanueva paintings belong to the National Museum, whose Ilocos Regional Museum Complex in Vigan has a gallery for them.",
+            "people": [
+                "Pedro Mateo",
+                "Saralogo Ambaristo",
+                "Esteban Villanueva"
+            ],
+            "source": [
+                15,
+                16,
+                2,
+                10
+            ],
+            "approx": true,
+            "photo_name": "basi revolt monument|piddig",
+            "photo": "/storage/rg-media/places/basi-revolt-monument-piddig.jpg"
+        },
+        {
+            "name": "Alitao and the Casa de Comunidad, Tayabas",
+            "town": "Tayabas",
+            "province": "Quezon",
+            "lat": 14.02635,
+            "lng": 121.59184,
+            "coord_note": "No coordinates in the sources opened; the Alitao battle marker and the Casa de Comunidad are in Tayabas. The map falls back to the city. Pin at the centre of Tayabas, not the exact site.",
+            "date": "19 October 1840 to 4 November 1841",
+            "year": 1841,
+            "title": "Hermano Pule and the Cofradía de San José",
+            "story": "Because the Catholic religious orders did not admit native Filipinos, Apolinario de la Cruz of Lucban, known as Hermano Pule, founded in 1832 the Cofradía de San José, a brotherhood for native Filipinos that grew to some 4,500 to 5,000 members in Tayabas, Laguna, Batangas and nearby provinces. The friars of Tayabas accused it of heresy, a raid on its monthly meeting in Lucban on 19 October 1840 led to 243 arrests, its petitions to the bishop of Nueva Cáceres and the Real Audiencia were refused, and in July 1841 Governor-General Marcelino de Oraá outlawed it. On 23 October 1841 the brotherhood beat off an attack on its camp at Isabang, on Mount Banahaw, in which the alcalde mayor Joaquín Ortega was killed, and moved to Alitao near Tayabas; there on 1 November Colonel Joaquín Huet's 800 to 1,000 soldiers attacked, and some three to five hundred men, women, elders and children were killed. Pule was caught at Gibanga in Sariaya, tried at the Casa de Comunidad in Tayabas and shot on 4 November 1841, aged 26; his body was quartered and displayed, and about two hundred others were executed. The killings caused an outcry in Manila, Spain's Supreme Court later reprimanded Oraá, and in January 1843 soldiers of the Tayabas Regiment mutinied in Manila in protest.",
+            "today": "The NHCP marker 'Ang Labanan sa Alitao' (26 October 2001) marks the battle site in Tayabas, a 2010 marker there honours Pule, and the Casa de Comunidad where he was tried carries a 1988 marker; a monument to Pule stands on the boundary of Tayabas and Lucena. In Lucban a 1977 marker at Sitio Pandak marks his birthplace, and 4 November is a holiday in Quezon.",
+            "people": [
+                "Apolinario de la Cruz (Hermano Pule)",
+                "Marcelino de Oraá",
+                "Joaquín Ortega",
+                "Joaquín Huet"
+            ],
+            "source": [
+                17,
+                18,
+                2
+            ],
+            "approx": true,
+            "photo_name": "tayabas casa comunidad and old church|quezon province",
+            "photo": "/storage/rg-media/places/tayabas-casa-comunidad-and-old-church-quezon-province.jpg"
+        },
+        {
+            "name": "Cavite Mutiny marker, Cavite City",
+            "town": "Cavite City",
+            "province": "Cavite",
+            "lat": 14.48209,
+            "lng": 120.90892,
+            "coord_note": "No coordinates in the sources opened; the 1972 marker is listed at Plaza Soledad. The map falls back to the city. Pin at the centre of Cavite City, not the exact site.",
+            "date": "20 January 1872",
+            "year": 1872,
+            "title": "The Cavite Mutiny",
+            "story": "Until 1872 the Filipino workers of the arsenal at Cavite had been exempt from tribute and forced labour; Governor-General Rafael de Izquierdo ended the exemption, and on payday, 20 January 1872, the men found the tax and the fee in place of labour taken from their pay. That night about two hundred soldiers and workers led by Sergeant Fernando La Madrid seized Fort San Felipe and killed eleven Spanish officers, expecting troops in Manila to rise at a signal of rockets; what they saw were fireworks for a fiesta in Sampaloc, and the next day government troops under General Felipe Ginovés retook the fort. On 27 January Izquierdo approved death sentences for forty-one mutineers, and others were exiled to the Marianas and elsewhere, among them Joaquín Pardo de Tavera, Antonio Regidor and José María Basa. Accounts differ on what it was: the Filipino scholar Trinidad Pardo de Tavera called it a simple mutiny over lost privileges, while Izquierdo and the Spanish historian José Montero y Vidal described a plot by native priests, mestizos and lawyers to end Spanish rule, the view used against the three priests in the next stop.",
+            "today": "An NHCP marker, 'Ang Pag-aaklas sa Kabite ng 1872', put up on 12 June 1972, recalls the revolt 'against unjust taxes and forced labour' in Cavite City. Fort San Felipe, whose 1978 marker dates the first fort to 1609 to 1616, stands inside the Cavite naval base; the galleon trade page covers it.",
+            "people": [
+                "Fernando La Madrid",
+                "Rafael de Izquierdo",
+                "Felipe Ginovés",
+                "Trinidad Pardo de Tavera"
+            ],
+            "source": [
+                19,
+                18,
+                2
+            ],
+            "approx": true,
+            "photo_name": "fort san felipe|cavite city",
+            "photo": "/storage/rg-media/places/fort-san-felipe-cavite-city.jpg"
+        },
+        {
+            "name": "Gomburza National Monument and execution site",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.58719,
+            "lng": 120.98031,
+            "coord_note": "Wikipedia infobox for the Gomburza National Monument (Padre Burgos Avenue); the execution site markers are nearby in Rizal Park.",
+            "date": "17 February 1872",
+            "year": 1872,
+            "title": "The execution of Gomburza",
+            "story": "Fathers Mariano Gómez, José Burgos and Jacinto Zamora were Filipino secular priests who had campaigned for the secularization of parishes and for equal rights for Filipino priests against the Spanish friars. After the mutiny they were charged with treason and sedition as its instigators, on testimony that rested mainly on Francisco Zaldua, a witness who had been promised a pardon; they were sentenced on 15 February 1872 and executed by garrote at Bagumbayan on 17 February, Gómez first, then Zamora, then Burgos. Archbishop Gregorio Melitón Martínez refused to defrock them, and their bodies were buried in an unmarked grave in the Paco cemetery, where remains believed to be theirs were found in 1978. José Rizal dedicated his novel El filibusterismo to their memory, giving their ages as 72, 35 and 37, and the Katipunan also honoured them.",
+            "today": "Markers of 1953 (renewed in 1998) and 1990 stand at the execution site in Rizal Park, where the NHCP and the city hold rites each 17 February. Solomon Saprid's bronze of the three priests, put up in 1972 at Plaza de Roma and moved in 1980 to Padre Burgos Avenue in front of the National Museum of Fine Arts, was declared a national monument by the NHCP in 2021, and a memorial marks their grave in Paco Park.",
+            "people": [
+                "Mariano Gómez",
+                "José Burgos",
+                "Jacinto Zamora",
+                "Francisco Zaldua"
+            ],
+            "source": [
+                20,
+                21,
+                22,
+                23,
+                19
+            ]
+        }
+    ],
+    "sections": [
+        {
+            "heading": "Why the revolts broke out",
+            "body": "The sources name the same burdens again and again. Tribute was owed to the crown; the polo y servicio made men give unpaid labour on government works, which in the 1600s meant cutting timber and building ships, the cause of the Sumuroy and Maniago revolts; the bandala forced farmers to sell produce to the government at low prices. Government monopolies, such as the one on basi wine in the Ilocos, took away a livelihood. Many revolts turned on the friars, who were parish priests, landlords and often the main Spanish authority in a town: Dagohoy's began with a refused burial, Hermano Pule's with a brotherhood the friars condemned, and the Agrarian Revolt of 1745 in Batangas, Laguna, Cavite and Bulacan with land that native landowners said the religious orders had taken.\n\nOther revolts drew on the old religion, as the Tamblot and Bankaw risings did, or on a moment when Spain was weak, as Diego Silang's did during the British occupation of Manila. The Spanish chronicles that tell most of these stories blame the rebels' laziness or the devil; they are still the main record of what happened, and this page uses them for events, not for judgments."
+        },
+        {
+            "heading": "Revolts not on the map",
+            "body": "Some revolts left no place a visitor can find today, or rest on thin records. In 1574, during the attack of the Chinese corsair Limahong on Manila, Lakandula and Sulayman withdrew to Butas, now Navotas, in protest at Governor Guido de Lavezaris, who had revoked the tax exemptions Legazpi had granted them. In 1587 to 1588 the chiefs of Manila and towns of Bulacan and Pampanga, led by Agustín de Legazpi, a nephew of Lakandula, and Martín Pangan, plotted a rising known as the Tondo Conspiracy; it failed when Antonio Surabao of the Calamianes denounced them. In Bohol in 1621 to 1622 the babaylan Tamblot led four villages back to the old faith while the Jesuits were away in Cebu; a force of fifty Spaniards and a thousand allies set out from Cebu on New Year's Day 1622 and took the rebels' stone fort, and a second expedition six months later broke up the last holdouts on a hilltop.\n\nAfter Malong's defeat, Pedro Almazán was acclaimed king of the Ilocos in 1661 and was hanged at Vigan with fifteen others. During the British occupation, Juan de la Cruz Palaris led a revolt in Pangasinan from 1762, centred again on Binalatongan, and was hanged on 26 February 1765. On 20 January 1843 soldiers of the Tayabas Regiment under Sergeant Irineo Samaniego seized Fort Santiago in Manila to avenge the killings at Alitao; they were overcome the next day, and 82 of them were executed at Bagumbayan. An NHCP marker of 2018 at the Rizal Shrine in Fort Santiago recalls the mutiny."
+        },
+        {
+            "heading": "How the revolts are remembered",
+            "body": "Most of these revolts are remembered by NHCP markers, some put up long ago, like the 1954 Dagohoy marker in Danao and the 1963 Diego Silang marker in Caba, and some very recently, like the Basi Revolt marker put up in Piddig in September 2026. Busts of Sumuroy and Maniago stand among the heroes' busts in Rizal Park, Manila.\n\nSeveral towns keep their own dates. Palapag holds Sumuroy Day each 1 June; 4 November, the day Hermano Pule was shot, is a holiday in Quezon; and each 17 February the NHCP and the City of Manila hold rites at the Gomburza execution site in Rizal Park, lay a wreath at the Gomburza National Monument and bless the priests' grave in Paco. In Bohol, the NHCP approved a Dagohoy History Museum for Danao in 2023, built around remains from the Dagohoy Cave that University of the Philippines archaeologists have been studying."
+        }
+    ],
+    "visit_tips": [
+        "The stops spread across the country: Carigara and Palapag in Eastern Visayas, Danao in Bohol, Mexico and San Carlos City in Central Luzon and Pangasinan, Caba and Piddig on the Ilocos coast, Tayabas in Quezon, and Cavite City and Manila on Manila Bay. Pick a region rather than trying to see them all.",
+        "In the Ilocos, combine Piddig with the Basi Revolt gallery of the National Museum's Ilocos Regional Museum Complex in Vigan, and stop at Caba on the way north from La Union.",
+        "Tayabas and Lucban sit next to each other at the foot of Mount Banahaw: the Alitao marker, the Casa de Comunidad and the Pule monument on the Tayabas and Lucena boundary in one, his birthplace marker at Sitio Pandak in the other. Expect rites and crowds around 4 November.",
+        "In Manila, the Gomburza National Monument on Padre Burgos Avenue, the execution site in Rizal Park, the busts of Sumuroy and Maniago, the Tayabas Regiment marker at Fort Santiago and the grave in Paco Park can be seen in one day.",
+        "Markers in Carigara, Palapag, Danao and Mexico are small or missing; ask the municipal tourism office before going out of your way."
+    ],
+    "faq": [
+        {
+            "q": "What was the longest revolt against Spanish rule in the Philippines?",
+            "a": "The Dagohoy revolt in Bohol, which began in 1744 and ended in 1829, about eighty-five years later. Francisco Dagohoy's followers kept their own government in the mountains long after his death."
+        },
+        {
+            "q": "Why did Filipinos revolt against Spain?",
+            "a": "The sources name tribute, the forced labour of the polo y servicio, the bandala, government monopolies such as the one on basi wine, and abuses by friars and officials. Some revolts also sought a return to the old religion or took a chance when Spain was weak."
+        },
+        {
+            "q": "What was the Basi Revolt?",
+            "a": "A revolt that began in Piddig, Ilocos Norte, on 16 September 1807 against the government monopoly on basi, the local sugarcane wine. It was put down within weeks, and fourteen paintings of it by Esteban Villanueva, made in 1821, are in the National Museum."
+        },
+        {
+            "q": "Who was Hermano Pule?",
+            "a": "Apolinario de la Cruz of Lucban, who founded the Cofradía de San José, a brotherhood for native Filipinos, in 1832. After government troops destroyed its camp at Alitao on 1 November 1841, he was tried in Tayabas and shot on 4 November 1841."
+        },
+        {
+            "q": "How is the Cavite Mutiny linked to Gomburza?",
+            "a": "After the mutiny of 20 January 1872 at Fort San Felipe, the Spanish authorities accused the priests Mariano Gómez, José Burgos and Jacinto Zamora of being behind it. They were executed by garrote at Bagumbayan on 17 February 1872."
+        },
+        {
+            "q": "Where was Diego Silang born?",
+            "a": "Markers in Caba, La Union, say he was born there on 16 December 1730; other accounts name Aringay, which then included present-day Caba and was part of Pangasinan."
+        }
+    ],
+    "sources": [
+        {
+            "title": "The Philippine Islands, 1493-1898, Volume 38 (ed. Blair and Robertson): Insurrections by Filipinos in the seventeenth century (from Murillo Velarde, Díaz and other chroniclers)",
+            "publisher": "Project Gutenberg",
+            "url": "https://www.gutenberg.org/cache/epub/50111/pg50111-images.html"
+        },
+        {
+            "title": "Philippine revolts against Spain",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Philippine_revolts_against_Spain"
+        },
+        {
+            "title": "Bankaw revolt",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bankaw_revolt"
+        },
+        {
+            "title": "Agustin Sumuroy",
+            "publisher": "NHCP historic sites registry",
+            "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/agustin-sumuroy/"
+        },
+        {
+            "title": "Agustín Sumuroy",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Agust%C3%ADn_Sumuroy"
+        },
+        {
+            "title": "List of historical markers of the Philippines in Eastern Visayas",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Eastern_Visayas"
+        },
+        {
+            "title": "Francisco Maniago",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Francisco_Maniago"
+        },
+        {
+            "title": "History",
+            "publisher": "Municipality of Mexico, Pampanga",
+            "url": "https://www.mexicopampanga.gov.ph/history/"
+        },
+        {
+            "title": "List of historical markers of the Philippines in Central Luzon",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Central_Luzon"
+        },
+        {
+            "title": "List of historical markers of the Philippines in the Ilocos Region",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_the_Ilocos_Region"
+        },
+        {
+            "title": "Dagohoy rebellion",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Dagohoy_rebellion"
+        },
+        {
+            "title": "List of historical markers of the Philippines in Central Visayas",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Central_Visayas"
+        },
+        {
+            "title": "Bones of Francisco Dagohoy to be exhibited at Dagohoy museum (12 November 2023)",
+            "publisher": "The Manila Times",
+            "url": "https://manilatimes.net/2023/11/12/news/bones-of-francisco-dagohoy-to-be-exhibited-at-dagohoy-museum/1919437"
+        },
+        {
+            "title": "Diego Silang",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Diego_Silang"
+        },
+        {
+            "title": "National Museum launches virtual edition of the Basi Revolt (17 September 2020)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2020/09/17/national-museum-launches-virtual-edition-of-the-basi-revolt"
+        },
+        {
+            "title": "Basi Revolt (Alice G. Guillermo and Santiago A. Pilar, 18 November 2020)",
+            "publisher": "CCP Encyclopedia of Philippine Art",
+            "url": "https://epa.culturalcenter.gov.ph/3/82/2142"
+        },
+        {
+            "title": "Apolinario de la Cruz",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Apolinario_de_la_Cruz"
+        },
+        {
+            "title": "List of historical markers of the Philippines in Calabarzon",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Calabarzon"
+        },
+        {
+            "title": "Cavite mutiny",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Cavite_mutiny"
+        },
+        {
+            "title": "Gomburza",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Gomburza"
+        },
+        {
+            "title": "Gomburza National Monument",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Gomburza_National_Monument"
+        },
+        {
+            "title": "NHCP commemorates the 153rd anniversary of the martyrdom of Frs. Gomes, Burgos, and Zamora (15 February 2025)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2025/2/15/nhcp-commemorates-the-153-rd-anniversary-of-the-martyrdom-of-frs-gomes-burgos-and-zamora"
+        },
+        {
+            "title": "List of historical markers of the Philippines in Manila",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Manila"
+        },
+        {
+            "title": "Tamblot uprising",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Tamblot_uprising"
+        }
+    ],
+    "photo_queries": [
+        "Gomburza National Monument, Padre Burgos Avenue, Manila",
+        "Diego Silang Monument, Caba, La Union",
+        "Palapag church ruins, Northern Samar",
+        "Casa de Comunidad, Tayabas, Quezon",
+        "Hermano Pule monument, Tayabas and Lucena boundary",
+        "Gomburza execution site, Rizal Park, Manila",
+        "Dagohoy marker, Magtangtang, Danao, Bohol",
+        "Basi Revolt monument, Piddig, Ilocos Norte",
+        "Fort San Felipe, Cavite City",
+        "Carigara Church, Leyte"
+    ],
+    "notes": "Dropped as stops: Lakandula and Sulayman (Tondo and Butas, 1574) because the only source opened is the Wikipedia survey, whose account of the revolt is thinly sourced, and no site or marker was found; Tamblot (Bohol, 1621 to 1622) because no site or marker tied to him was found (a Bohol Chronicle piece seen only in search results places the start around Jagna). Both are told in the section 'Revolts not on the map'. Blair and Robertson vol. 38 does not name Tamblot; the Tamblot details are from the Wikipedia survey and the Jesuit-era accounts in B&R vol. 38 (four villages, Loboc and Baclayon loyal, fifty Spaniards and a thousand allies, New Year's Day 1622). Bankaw: B&R give the Bohol and Leyte revolts under 1622 and say the Leyte rising came before the Bohol result was known; Wikipedia gives 1621 to 1622. Legazpi's own 1565 relation found Limasawa nearly deserted and does not name Bankaw, so his welcome of Legazpi rests on Murillo Velarde (1749); Wikipedia's Bankaw article places the welcome at Carigara. Díaz says the burned priest was first shot. Sumuroy: the B&R account (Jesuit) gives the shipyard levy and a personal grudge; the NHCP marker gives forced labour and abuses. Dates: the priest was killed on Tuesday 1 June 1649; the fort fell on 2 July 1650 per Wikipedia (death date in its infobox). The Palapag church ruins marker (16 March 2010) and the Sumuroy marker are from the Wikipedia list of Eastern Visayas markers and the NHCP registry (2008, NHI). Sumuroy Day on 1 June is from Wikipedia, citing a Palapag LGU news post of 1 June 2026 that was not opened. Maniago: B&R vol. 38 says that after Malong's revolt 'in Mexico, punishment was inflicted on Don Francisco and Don Cristóbal Mañago, who were shot'; this is read as Mexico, Pampanga, but could be misread; Wikipedia says he made peace and was never heard from again, with one account saying he and his brother were killed. Malong: B&R give Bagnotan as the town he sacked (its location is not confirmed in a source opened); Binalatongan as present San Carlos City is from the Wikipedia survey; no marker or monument for Malong in San Carlos City was found. The Palaris revolt is dated 1762 to 1765 (arrest 16 January 1765, hanging 26 February 1765) by the Wikipedia survey. Dagohoy: dates 1744 to 1829, Lamberti's death on 24 January 1744 and Cairo's landing on 7 May 1827 with 2,200 troops are from Wikipedia; the CV marker list describes the 1954 marker text as 'Filipino revolutionary against the Spaniards, 1744 to 1829'. The Wikipedia article's sections on collective farms and later atrocities rely on sources not checked and were not used. The Dagohoy History Museum was approved in February 2023 (Manila Times); no later report on its construction or opening was found. Diego Silang: Wikipedia gives Aringay (then Pangasinan, today Caba or Aringay) as his birthplace and Bantay as the place of death; the women in Philippine history page says he was killed in Vigan. The 14 December 1762 declaration and Vigan as capital are from the Wikipedia survey. Basi Revolt: the Wikipedia survey gives 16 to 28 September 1807, Manila Bulletin gives 16 September for the start, but the CCP Encyclopedia lists a painting titled 'Victory comes on 7 Sep 1807'; the page uses 16 to 28 September. The leaders are Pedro Mateo and Saralogo (or Salarogo) Ambaristo; some sources speak of a single Pedro Ambaristo. The 2026 Piddig marker date (16 September 2026) is from the Wikipedia list of Ilocos markers; the Basi Revolt monument on the Piddig highway is from the Wikipedia survey. Where the paintings hang: Manila Bulletin (2020) says the Ilocos Regional Museum Complex in Vigan has a dedicated gallery; older reports put them in the Burgos house in Vigan. Hermano Pule: dates and figures are from Wikipedia (a good article) and the Calabarzon marker list; his birth date of 22 July 1815 is the one the NHCP recognises. Deaths at Alitao are given as three to five hundred; the Tayabas Regiment executions as 82 (Pule article) or Samaniego and 81 followers (survey). Cavite Mutiny: Wikipedia is inconsistent on the sentences (41 death sentences approved on 27 January; elsewhere 28 of them pardoned the next day); the page gives only the 41. The 1972 marker is listed at Plaza Soledad in the Calabarzon list, while a Wikipedia photo caption places it at Samonte Park in Cavite City. Gomburza: the execution order and Zaldua's role are from Wikipedia; Manila Bulletin (2025) confirms the yearly rites and the monument's place on P. Burgos Street in front of the National Museum. The 1953 marker at the execution site is listed with a second date of 17 February 1998. Coordinates are given only for the Gomburza National Monument (Wikipedia infobox); the others are null for the coordinator to geocode.",
+    "hero_photo": "/storage/rg-media/places/old-palapag-church-ruins-palapag.jpg"
+}

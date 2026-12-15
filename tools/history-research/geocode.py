@@ -44,7 +44,8 @@ def km(a, b):
     y = (b['lat'] - a['lat']) * p
     return 6371 * math.hypot(x, y)
 
-# A better search phrase for stops whose name does not match an OpenStreetMap place (district, plaza or fort)
+# A better search phrase for stops whose name does not match an OpenStreetMap place. A district, plaza
+# or campus marks the stop approx; a phrase starting with '=' names the site itself (exact).
 QUERY = {
     ('jose-rizal-trail', 3): 'Intramuros, Manila',
     ('jose-rizal-trail', 5): 'Tondo, Manila',
@@ -57,6 +58,23 @@ QUERY = {
     ('world-war-ii-philippines-sites', 7): 'Pangatian, Cabanatuan',
     ('world-war-ii-philippines-sites', 8): 'Intramuros, Manila',
     ('heroes-houses-and-shrines', 13): 'Jaro, Iloilo City',
+    ('edsa-people-power-1983-1986', 7): 'Dakila, Malolos, Bulacan',
+    ('philippine-american-war-1899-1913', 1): 'Agnaya, Plaridel, Bulacan',
+    ('philippine-american-war-1899-1913', 4): 'Bagong Silangan, Quezon City',
+    ('philippine-american-war-1899-1913', 5): 'Bayanga, Cagayan de Oro',
+    ('presidents-houses-and-hometowns', 16): '=The Mansion, Baguio',
+    ('revolution-in-the-visayas-and-mindanao-1896-1899', 8): 'San Sebastian Cathedral, Bacolod',
+    ('spanish-era-lighthouses', 7): '=Malabrigo Lighthouse, Lobo, Batangas',
+    ('spanish-era-lighthouses', 8): '=San Bernardino Islands, Sorsogon',
+    ('spanish-forts-and-watchtowers', 9): '=Campanario de Dumaguete',
+    ('sultanates-of-mindanao-and-sulu', 2): 'Marawi City Hall, Marawi',
+    ('sultanates-of-mindanao-and-sulu', 3): 'Mindanao State University, Marawi',
+    ('sultanates-of-mindanao-and-sulu', 7): 'Taluksangay, Zamboanga City',
+    ('legazpi-expedition-founding-of-manila-1565-1571', 3): 'Hinawanan, Loay, Bohol',
+    ('legazpi-expedition-founding-of-manila-1565-1571', 9): '=Fort Santiago, Intramuros, Manila',
+    ('legazpi-expedition-founding-of-manila-1565-1571', 10): 'Moriones, Tondo, Manila',
+    ('revolts-against-spanish-rule', 4): 'San Carlos City, Pangasinan',
+    ('revolts-against-spanish-rule', 6): 'Caba, La Union',
 }
 
 left = 0
@@ -75,11 +93,13 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'database', 'data', 'history', '*.j
             print(f"  NONE  {d['slug']} #{i+1} {s['name']} ({town}, {prov})")
             continue
         q = QUERY.get((d['slug'], i + 1))
+        exact = bool(q) and q.startswith('=')
+        q = q.lstrip('=') if q else q
         site = search(q + ', Philippines') if q else search(f"{s['name'].split('(')[0].strip()}, {town}, {prov}, Philippines")
         if site and km(site, t) <= 25:
             s['lat'], s['lng'] = round(site['lat'], 5), round(site['lng'], 5)
             s['coord_note'] = ((s.get('coord_note') or '') + f" Position from an OpenStreetMap search: {site['name']}.").strip()
-            if q:
+            if q and not exact:
                 s['approx'] = True  # a district or area, not the building
             how = 'site'
         else:

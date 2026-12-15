@@ -13,7 +13,7 @@ class SitemapController extends Controller
 {
     public function index()
     {
-        $xml = Cache::remember('rg.sitemap.v14.' . request()->getHost(), 3600, function () {
+        $xml = Cache::remember('rg.sitemap.v15.' . request()->getHost(), 3600, function () {
             $guideImages = $this->guideImages();
             $photo = fn ($path) => ($path = trim((string) $path)) !== '' && \App\Support\GuideHtml::usable($p = preg_match('~^(https?:)?//|^/~', $path) ? $path : '/storage/' . ltrim($path, '/')) ? [\App\Support\Img::absolute($p)] : [];
             // lastmod only where the date is real: the newest edit of what a listing page shows, a static

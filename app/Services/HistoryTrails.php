@@ -66,6 +66,49 @@ class HistoryTrails
         return $hub;
     }
 
+    /**
+     * The trails under the hub's `groups` headings ([{label, trails: [slug]}]), in the hub's order;
+     * trails no group names go under a last unlabelled group.
+     */
+    public static function groups(): array
+    {
+        $pages = self::pages();
+        $out = [];
+        $seen = [];
+        foreach ((array) (self::hub()['groups'] ?? []) as $g) {
+            $items = [];
+            foreach ((array) ($g['trails'] ?? []) as $slug) {
+                if (isset($pages[$slug]) && !isset($seen[$slug])) {
+                    $items[$slug] = $pages[$slug];
+                    $seen[$slug] = true;
+                }
+            }
+            uasort($items, fn ($a, $b) => $a['order'] <=> $b['order']);
+            if ($items) $out[] = ['label' => (string) ($g['label'] ?? ''), 'pages' => $items];
+        }
+        $rest = array_diff_key($pages, $seen);
+        if ($rest) $out[] = ['label' => $out ? 'More trails' : '', 'pages' => $rest];
+        return $out;
+    }
+
+    /** Trails to suggest under a trail: its neighbours in the hub's order, nearest first. */
+    public static function related(string $slug, int $limit = 6): array
+    {
+        $slugs = array_keys(self::pages());
+        $at = array_search($slug, $slugs, true);
+        if ($at === false) return array_slice(self::pages(), 0, $limit);
+        $n = count($slugs);
+        $pick = [];
+        for ($d = 1; $d < $n && count($pick) < $limit; $d++) {
+            foreach ([$at + $d, $at - $d] as $i) {
+                $j = (($i % $n) + $n) % $n;
+                if ($j !== $at && !isset($pick[$slugs[$j]]) && count($pick) < $limit) $pick[$slugs[$j]] = $j;
+            }
+        }
+        asort($pick);
+        return array_values(array_map(fn ($s) => self::pages()[$s], array_keys($pick)));
+    }
+
     public static function url(?string $slug = null): string
     {
         return '/' . self::PATH . ($slug ? '/' . $slug : '');

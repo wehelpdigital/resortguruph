@@ -16,6 +16,8 @@
     \App\Support\GuideHtml::startPage();
     $heroImg = HistoryTrails::photo($hub['hero_photo'] ?? null);
     $list = array_values($pages);
+    $groups = HistoryTrails::groups();
+    $index = array_flip(array_column($list, 'slug'));
     $cards = [];
     $stops = [];
     $edges = [];
@@ -75,39 +77,49 @@
                 @include('history.map', ['land' => $land, 'view' => HistoryTrails::grow($all, .05, 100), 'label' => 'Map of the Philippines with the places of ' . count($pages) . ' history trails', 'bar' => false])
                 <p class="ht-credit">Positions from OpenStreetMap. {{ HistoryTrails::map()['credit'] ?? '' }}.</p>
             </div>
-            <ul class="ht-trails" aria-label="Trails">
-                @foreach($list as $pi => $p)
-                    <li class="ht-trail" style="--ht-c: {{ $p['color'] }}" data-ht-row="{{ $pi }}">
-                        <button type="button" class="ht-trail__pick" data-ht-trail="{{ $pi }}" aria-pressed="false">
-                            <span class="ht-trail__dot" aria-hidden="true"></span>
-                            <span class="ht-trail__txt"><b>{{ $p['card_title'] ?? $p['h1'] }}</b><small>{{ $p['period'] ?? '' }} · {{ count($p['stops']) }} {{ $p['kind'] === 'journey' ? 'stops' : 'places' }}</small></span>
-                        </button>
-                        <a class="ht-trail__go" href="{{ url(HistoryTrails::url($p['slug'])) }}" aria-label="Open {{ $p['card_title'] ?? $p['h1'] }}">Open {!! $arrow !!}</a>
-                    </li>
+            <div class="ht-trails" aria-label="Trails" role="group">
+                @foreach($groups as $g)
+                    @if($g['label'] !== '')<p class="ht-trails__h">{{ $g['label'] }}</p>@endif
+                    <ul class="ht-trails__ul">
+                        @foreach($g['pages'] as $p)
+                            @php $pi = $index[$p['slug']]; @endphp
+                            <li class="ht-trail" style="--ht-c: {{ $p['color'] }}" data-ht-row="{{ $pi }}">
+                                <button type="button" class="ht-trail__pick" data-ht-trail="{{ $pi }}" aria-pressed="false">
+                                    <span class="ht-trail__dot" aria-hidden="true"></span>
+                                    <span class="ht-trail__txt"><b>{{ $p['card_title'] ?? $p['h1'] }}</b><small>{{ $p['period'] ?? '' }} · {{ count($p['stops']) }} {{ $p['kind'] === 'journey' ? 'stops' : 'places' }}</small></span>
+                                </button>
+                                <a class="ht-trail__go" href="{{ url(HistoryTrails::url($p['slug'])) }}" aria-label="Open {{ $p['card_title'] ?? $p['h1'] }}">Open {!! $arrow !!}</a>
+                            </li>
+                        @endforeach
+                    </ul>
                 @endforeach
-            </ul>
+            </div>
         </div>
     </section>
 
     <section class="pk-wrap pt-8 pb-10" aria-labelledby="trails-h">
-        <h2 class="pk-h2 mb-6" id="trails-h">The trails, oldest first</h2>
-        <div class="ht-cards">
-            @foreach($cards as $c)
-                @php $p = $c['p']; @endphp
-                <a class="ht-card" href="{{ url(HistoryTrails::url($p['slug'])) }}" style="--ht-c: {{ $p['color'] }}">
-                    <span class="ht-card__img">
-                        @if($c['img']){!! Img::tag($c['img']['src'], (string) ($c['img']['caption'] ?: $p['card_title']), ['sizes' => '(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw']) !!}@endif
-                        <span class="ht-card__period">{{ $p['period'] ?? '' }}</span>
-                    </span>
-                    <span class="ht-card__body">
-                        <span class="ht-card__era">{{ $p['kind'] === 'journey' ? 'Journey · ' . count($p['stops']) . ' stops' : count($p['stops']) . ' places' }}</span>
-                        <span class="ht-card__name">{{ $p['card_title'] ?? $p['h1'] }}</span>
-                        <span class="ht-card__blurb">{{ $p['card_blurb'] ?? '' }}</span>
-                        <span class="ht-card__go">Open the map {!! $arrow !!}</span>
-                    </span>
-                </a>
-            @endforeach
-        </div>
+        <h2 class="pk-h2 mb-2" id="trails-h">The trails, oldest first</h2>
+        @if(!empty($hub['cards_lede']))<p class="mb-6 max-w-3xl text-slate-600 leading-relaxed">{{ $hub['cards_lede'] }}</p>@else<div class="mb-4"></div>@endif
+        @foreach($groups as $g)
+            @if($g['label'] !== '')<h3 class="ht-group">{{ $g['label'] }}</h3>@endif
+            <div class="ht-cards">
+                @foreach($g['pages'] as $p)
+                    @php $c = $cards[$index[$p['slug']]]; @endphp
+                    <a class="ht-card" href="{{ url(HistoryTrails::url($p['slug'])) }}" style="--ht-c: {{ $p['color'] }}">
+                        <span class="ht-card__img">
+                            @if($c['img']){!! Img::tag($c['img']['src'], (string) ($c['img']['caption'] ?: $p['card_title']), ['sizes' => '(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw']) !!}@endif
+                            <span class="ht-card__period">{{ $p['period'] ?? '' }}</span>
+                        </span>
+                        <span class="ht-card__body">
+                            <span class="ht-card__era">{{ $p['kind'] === 'journey' ? 'Journey · ' . count($p['stops']) . ' stops' : count($p['stops']) . ' places' }}</span>
+                            <span class="ht-card__name">{{ $p['card_title'] ?? $p['h1'] }}</span>
+                            <span class="ht-card__blurb">{{ $p['card_blurb'] ?? '' }}</span>
+                            <span class="ht-card__go">Open the map {!! $arrow !!}</span>
+                        </span>
+                    </a>
+                @endforeach
+            </div>
+        @endforeach
     </section>
 
     @include('partials.ad-slot', ['format' => 'leaderboard', 'slot' => 'history-hub'])
@@ -178,7 +190,7 @@
         onFit: function () { select(-1); },
         onView: function () { placePop(); }
     });
-    m.edges.forEach(function (e, k) { e.page = D.edgePage[k]; e.on.style.transitionDelay = (k * 0.025).toFixed(3) + 's'; });
+    m.edges.forEach(function (e, k) { e.page = D.edgePage[k]; e.on.style.transitionDelay = Math.min(k * 0.025, 2.4).toFixed(3) + 's'; });
 
     function placePop() {
         if (popI < 0) return;

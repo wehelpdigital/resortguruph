@@ -1,0 +1,624 @@
+{
+    "slug": "edsa-people-power-1983-1986",
+    "kind": "journey",
+    "h1": "The Road to EDSA: People Power, 1983 to 1986",
+    "meta_title": "EDSA People Power Trail, 1983 to 1986: Where It Happened",
+    "meta_description": "From the killing of Ninoy Aquino at the Manila airport in 1983 to four days on EDSA in February 1986: 15 places on a map and what stands there today.",
+    "card_title": "EDSA People Power, 1983 to 1986",
+    "card_blurb": "From the killing of Ninoy Aquino at the Manila airport to the four days on EDSA that ended the Marcos presidency, stop by stop.",
+    "era": "Martial law and People Power",
+    "period": "1983 to 1986",
+    "theme": "democracy",
+    "checked": "December 2026",
+    "intro": "On 21 August 1983 Benigno 'Ninoy' Aquino Jr., a former senator and opposition leader, was shot dead at the Manila International Airport as he came home. Two and a half years later, after a snap election that both sides claimed to have won, four days of mass protest on EDSA, the main highway of Metro Manila, ended the presidency of Ferdinand Marcos, who had held office since 1965 and governed under martial law from 1972 to 1981. On 25 February 1986 Corazon Aquino, Ninoy's widow, took her oath as president, and that night the Marcos family left Malacañang for Clark and exile.\n\nThis trail follows those events in date order through fifteen places: the airport, the church and cemetery of the 1983 funeral, the election count at the PICC, the Luneta, the camps and crossroads of EDSA, a radio transmitter in Malolos, Bulacan, the government television station, Club Filipino, Malacañang and the old air base at Clark, Pampanga. Two memorials close the trail. Each stop says what happened there and what stands there now.\n\nThe sections after the stops give the background of martial law from 1972 to 1981, the accounts that differ and how the events are remembered. Numbers, such as crowd sizes, are given only as a source states them.",
+    "highlights": [
+        {
+            "big": "21 Aug 1983",
+            "label": "Benigno Aquino Jr. killed at the Manila airport"
+        },
+        {
+            "big": "35",
+            "label": "COMELEC tabulators who walked out, per the Bantayog ng mga Bayani"
+        },
+        {
+            "big": "22 to 25 Feb 1986",
+            "label": "Four days of People Power on EDSA"
+        },
+        {
+            "big": "11,103",
+            "label": "claimants found eligible by the Human Rights Victims' Claims Board"
+        }
+    ],
+    "stops": [
+        {
+            "name": "Ninoy Aquino International Airport Terminal 1",
+            "town": "Parañaque",
+            "province": "Metro Manila",
+            "lat": 14.50537,
+            "lng": 121.00647,
+            "coord_note": "No coordinates in the sources opened. The airport lies on the border of Pasay and Parañaque; Terminal 1 is given here under Parañaque, which was not confirmed in a source opened. Position from an OpenStreetMap search: NAIA Terminal 1, NAIA Road, Airport View, Santo Niño, Parañaque District 1, Parañaque, Southern Manila District, Metro M.",
+            "date": "21 August 1983",
+            "year": 1983,
+            "title": "The killing at the airport",
+            "story": "Benigno Aquino Jr. flew into Manila on China Airlines Flight 811 from Taipei, which reached gate 8 of the Manila International Airport at 1:04 p.m. on 21 August 1983. Soldiers took him off the plane by the service stairs of the jet bridge towards a waiting van, and he was shot about fifty seconds after he rose from his seat. The government blamed a man later named as Rolando Galman, whom it called a communist hitman. A fact-finding board chaired by Corazon Agrava later indicted members of the armed forces, and in 1990, after a first trial that acquitted everyone charged, the Sandiganbayan convicted 16 defendants, a ruling the Supreme Court upheld in 1991.",
+            "leg": "",
+            "today": "The airport was renamed Ninoy Aquino International Airport in 1987, and the terminal of 1983 is now Terminal 1; the old gate 8 is now gate 11. A brass plaque on the apron, the working area where planes park, marks the spot where his body lay. His death is remembered each year on Ninoy Aquino Day, 21 August, under Republic Act 9256.",
+            "people": [
+                "Benigno Aquino Jr.",
+                "Rolando Galman",
+                "Corazon Agrava"
+            ],
+            "source": [
+                1,
+                2
+            ]
+        },
+        {
+            "name": "Santo Domingo Church",
+            "town": "Quezon City",
+            "province": "Metro Manila",
+            "lat": 14.626635,
+            "lng": 121.010202,
+            "coord_note": "Wikipedia infobox for Santo Domingo Church (Quezon City), 14°37′36″N 121°00′37″E",
+            "date": "21 to 31 August 1983",
+            "year": 1983,
+            "title": "The wake and the funeral Mass",
+            "story": "Aquino's body lay in state for eight days, at his family's home on Times Street in Quezon City and at Santo Domingo Church. It was also taken to Concepcion, Tarlac, and to the Hacienda Luisita chapel before it was brought back to the church. Cardinal Jaime Sin, Archbishop of Manila, said the funeral Mass at Santo Domingo at 9 a.m. on 31 August 1983.",
+            "leg": "From the airport his body was taken to the family home on Times Street, Quezon City, and then to the church.",
+            "today": "The church is the National Shrine of Our Lady of the Holy Rosary of La Naval de Manila and the motherhouse of the Dominicans in the Philippines; it moved here from Intramuros after the Second World War. It was declared a National Cultural Treasure in 2012.",
+            "people": [
+                "Benigno Aquino Jr.",
+                "Jaime Sin"
+            ],
+            "source": [
+                1,
+                3
+            ],
+            "photo": "/storage/rg-media/places/santo-domingo-church-quezon.jpg"
+        },
+        {
+            "name": "Manila Memorial Park",
+            "town": "Parañaque",
+            "province": "Metro Manila",
+            "lat": 14.45472,
+            "lng": 121.02431,
+            "coord_note": "Wikipedia infobox for Manila Memorial Park, Sucat (14°27′17″N 121°01′28″E)",
+            "date": "31 August 1983",
+            "year": 1983,
+            "title": "The funeral procession",
+            "story": "After the Mass the funeral procession took about twelve hours to reach Manila Memorial Park in Parañaque, where the casket arrived around 9 p.m. The account used here says more than two million people lined the streets. On the same day the JAJA mural was put up, one of the protests that followed the killing.",
+            "leg": "By road, in a funeral procession across Metro Manila from Quezon City to Parañaque.",
+            "today": "Ninoy Aquino is buried at the park on Dr. A. Santos Avenue (Sucat Road). Corazon Aquino was buried there after her death in 2009, and their son, President Benigno Aquino III, in June 2021.",
+            "people": [
+                "Benigno Aquino Jr.",
+                "Corazon Aquino",
+                "Benigno Aquino III"
+            ],
+            "source": [
+                1,
+                2,
+                4
+            ]
+        },
+        {
+            "name": "Philippine International Convention Center (PICC)",
+            "town": "Pasay",
+            "province": "Metro Manila",
+            "lat": 14.554257,
+            "lng": 120.982618,
+            "coord_note": "Wikipedia infobox for Philippine International Convention Center (14°33′15″N 120°58′57″E)",
+            "date": "9 February 1986",
+            "year": 1986,
+            "title": "The tabulators' walkout",
+            "story": "Marcos announced a snap presidential election on 3 November 1985, and it was held on 7 February 1986, with Corazon Aquino as the opposition candidate. The Commission on Elections (COMELEC) tallied the count in the Plenary Hall of the PICC. On 9 February, 35 tabulators and computer workers, 30 women and 5 men, walked out of the hall in protest at what they said was cheating in the count they were working on, and took refuge at Baclaran Church. The official COMELEC count gave Marcos 10,807,197 votes and Aquino 9,291,761, while the citizens' watchdog NAMFREL, with about 70 percent of precincts counted, had Aquino ahead with 7,835,070 to 7,053,068; on 15 February the Batasang Pambansa proclaimed Marcos the winner.",
+            "leg": "Two and a half years after the funeral, the story moves to the election count of February 1986, at the Cultural Center of the Philippines complex in Pasay.",
+            "today": "The PICC, designed by Leandro Locsin and opened on 5 September 1976, is still a government convention centre. It and four of its artworks were declared National Cultural Treasures on 27 September 2022, and it reopened after renovation on 30 September 2025. Photographs of the walkout are on display at the Bantayog Museum (stop 15).",
+            "people": [
+                "Corazon Aquino",
+                "Ferdinand E. Marcos"
+            ],
+            "source": [
+                5,
+                6,
+                7,
+                2
+            ]
+        },
+        {
+            "name": "Luneta (Rizal Park)",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.58445,
+            "lng": 120.98337,
+            "coord_note": "No coordinates in the sources opened; the map uses Rizal Park, Manila. Position from an OpenStreetMap search: Luneta, Taft Avenue, Ermita, Fifth District, Manila, Capital District, Metro Manila, 1000, Philippines.",
+            "date": "16 February 1986",
+            "year": 1986,
+            "title": "Tagumpay ng Bayan",
+            "story": "On 16 February, the day after the Batasang Pambansa proclaimed Marcos the winner, Corazon Aquino held the Tagumpay ng Bayan (People's Victory) rally at the Luneta. The crowd is given as about two million. She announced a campaign of nonviolent civil disobedience and a boycott of companies tied to Marcos, among them MERALCO, San Miguel Corporation and the Bulletin Today newspaper.",
+            "leg": "North along the bay from the PICC to the Luneta in Manila.",
+            "today": "The Luneta is Rizal Park, the public park on Manila Bay; no marker for the 1986 rally was found in the sources. The park's stops for José Rizal are on the Rizal trail page.",
+            "people": [
+                "Corazon Aquino"
+            ],
+            "source": [
+                2
+            ],
+            "photo_name": "rizal park|manila",
+            "photo": "/storage/rg-media/places/rizal-park-luneta-manila.jpg"
+        },
+        {
+            "name": "Camp Aguinaldo",
+            "town": "Quezon City",
+            "province": "Metro Manila",
+            "lat": 14.613611,
+            "lng": 121.065,
+            "coord_note": "Wikipedia page header for Camp Aguinaldo (14°36′49″N 121°03′54″E)",
+            "date": "22 February 1986",
+            "year": 1986,
+            "title": "Enrile and Ramos break with Marcos",
+            "story": "Officers of the Reform the Armed Forces Movement (RAM), led by Col. Gregorio Honasan, had planned a coup against Marcos, aimed at Camp Aguinaldo and Camp Crame, and the plot was uncovered. At about 6:30 p.m. on 22 February, Defense Minister Juan Ponce Enrile and Fidel V. Ramos, chief of the Philippine Constabulary, held a press conference at Camp Aguinaldo, the armed forces headquarters, announced that they were resigning from the Marcos government and withdrew their support from it.",
+            "leg": "Six days after the rally, the story moves to the military camps on EDSA in Quezon City.",
+            "today": "Camp Aguinaldo is still the general headquarters of the Armed Forces of the Philippines, a working military camp across EDSA from Camp Crame.",
+            "people": [
+                "Juan Ponce Enrile",
+                "Fidel V. Ramos",
+                "Gregorio Honasan"
+            ],
+            "source": [
+                8,
+                2
+            ]
+        },
+        {
+            "name": "Radio Veritas transmitter site, Dakila",
+            "town": "Malolos",
+            "province": "Bulacan",
+            "lat": 14.85088,
+            "lng": 120.83602,
+            "coord_note": "No coordinates in the sources opened; the relay station is in Barangay Dakila, Malolos. Position from an OpenStreetMap search: Dakila, Malolos, Bulacan, Central Luzon, 3000, Philippines.",
+            "date": "22 to 23 February 1986",
+            "year": 1986,
+            "title": "The radio call and the smashed transmitter",
+            "story": "On the evening of 22 February the Catholic station Radio Veritas carried the appeals that filled EDSA. Agapito 'Butz' Aquino first asked people to gather at the Isetann store on Aurora Boulevard, and minutes later Cardinal Jaime Sin asked them to go to EDSA, between Camp Crame and Camp Aguinaldo, to support Enrile and Ramos, saying he wished that violence and bloodshed be avoided. At about 5:30 a.m. on 23 February, masked men in military uniform entered the station's relay site in Barangay Dakila, Malolos, made the technicians lie face down and smashed the 50-kilowatt transmitter with axes. A 10-kilowatt standby transmitter in Fairview, Quezon City, kept Veritas on air for only a few hours; after midnight its staff went on air from the DZRJ transmitter as 'Radyo Bandido', with June Keithley and Angelo Castro Jr. at the microphone.",
+            "leg": "The call went out from Radio Veritas in Quezon City; its main transmitter stood in Malolos, Bulacan, north of Manila.",
+            "today": "In 2006 bullet holes from an armoured personnel carrier's fire on 24 February were still visible at the Malolos site, and in 2015 the city's mayor said he hoped the transmitter would be declared a heritage property. No marker was found in the sources. Radio Veritas now broadcasts from Veritas Tower on West Avenue corner EDSA, Quezon City, and since September 2025 from a transmitter in Meycauayan, Bulacan.",
+            "people": [
+                "Jaime Sin",
+                "Agapito Aquino",
+                "June Keithley",
+                "Angelo Castro Jr."
+            ],
+            "source": [
+                2,
+                9,
+                10,
+                11
+            ],
+            "route_from": [],
+            "approx": true
+        },
+        {
+            "name": "Camp Crame",
+            "town": "Quezon City",
+            "province": "Metro Manila",
+            "lat": 14.6091278,
+            "lng": 121.0532139,
+            "coord_note": "Wikipedia infobox for Camp Crame (14°36′32.86″N 121°3′11.57″E)",
+            "date": "23 to 24 February 1986",
+            "year": 1986,
+            "title": "The crowd between the camps",
+            "story": "After lunch on 23 February Enrile crossed EDSA from Camp Aguinaldo to join Ramos at Camp Crame, the Constabulary headquarters, to cheers from the crowd. Civilians, priests and nuns filled EDSA between the two camps, and the crowd grew to hundreds of thousands. Early on 24 February Col. Antonio Sotelo's 15th Strike Wing landed its helicopters at Camp Crame and joined the rebels instead of attacking them, and Col. Braulio Balbas of the Marines, ordered to fire on the camp, stalled and did not carry out the order.",
+            "leg": "Across EDSA from Camp Aguinaldo, protected by the crowd.",
+            "today": "Camp Crame is the national headquarters of the Philippine National Police. In April 2011 the National Historical Commission recognised it as a historical site for its part in the revolution and placed a marker there, with Fidel V. Ramos present.",
+            "people": [
+                "Juan Ponce Enrile",
+                "Fidel V. Ramos",
+                "Antonio Sotelo",
+                "Braulio Balbas"
+            ],
+            "source": [
+                12,
+                13,
+                2
+            ],
+            "route_from": [
+                6
+            ]
+        },
+        {
+            "name": "EDSA Shrine (corner of EDSA and Ortigas Avenue)",
+            "town": "Quezon City",
+            "province": "Metro Manila",
+            "lat": 14.592222,
+            "lng": 121.058611,
+            "coord_note": "Wikipedia infobox for EDSA Shrine (14°35′32″N 121°03′31″E)",
+            "date": "23 February 1986",
+            "year": 1986,
+            "title": "Stopping the Marines at Ortigas",
+            "story": "In mid-afternoon on 23 February tens of thousands of people stopped a Marine contingent under Brig. Gen. Artemio Tadiar on Ortigas Avenue, about two kilometres from the camps, and the troops pulled back without a shot fired. At the corner of EDSA and Ortigas Avenue protesters, among them religious sisters, offered flowers to soldiers. Bishop Gabriel Reyes later pointed out the corner to Cardinal Sin, who proposed a shrine there in thanksgiving to the Virgin Mary, to whom Catholics credit the peaceful outcome.",
+            "leg": "South along EDSA from the camps to the corner of Ortigas Avenue.",
+            "today": "The EDSA Shrine, formally the National Shrine of Mary, Queen of Peace, designed by Francisco Mañosa, was consecrated on 15 December 1989. Its bronze Our Lady of EDSA by Virginia Ty-Navarro is 10.7 metres tall, and reliefs on its podium show both the 1986 revolution and the Second EDSA Revolution of January 2001. The NCCA declared it an Important Cultural Property in 2019, and it was granted national shrine status in January 2025.",
+            "people": [
+                "Artemio Tadiar",
+                "Jaime Sin",
+                "Gabriel Reyes",
+                "Francisco Mañosa"
+            ],
+            "source": [
+                14,
+                2
+            ],
+            "route_from": [
+                8
+            ]
+        },
+        {
+            "name": "Broadcast centre on Bohol Avenue (MBS Channel 4, now ABS-CBN)",
+            "town": "Quezon City",
+            "province": "Metro Manila",
+            "lat": 14.640556,
+            "lng": 121.036667,
+            "coord_note": "Wikipedia infobox for ABS-CBN Broadcasting Center (14°38′26″N 121°2′12″E)",
+            "date": "24 February 1986",
+            "year": 1986,
+            "title": "Taking the government television station",
+            "story": "The broadcast centre on Bohol Avenue was built by ABS-CBN and opened in December 1968. ABS-CBN was shut down when martial law was declared in September 1972 and the building was seized; by 1986 it housed government television, Channel 4 of the Maharlika Broadcasting System. On the morning of 24 February Marcos appeared on Channel 4, and at about 9:50 a.m. rebel soldiers under Col. Mariano Santiago took the station off the air. It came back shortly after noon covering the revolution, with crowds outside given as over a million, and two million in some accounts.",
+            "leg": "From EDSA to Bohol Avenue in Diliman, Quezon City.",
+            "today": "The building went back to ABS-CBN, which shared it with government television from 1987 and had it to itself from January 1992. In 2025 ABS-CBN sold most of the property to Ayala Land for redevelopment, the main gates closed for good on 16 August 2026, and the old broadcast centre is expected to be demolished. Bohol Avenue is now Sgt. Esguerra Avenue.",
+            "people": [
+                "Mariano Santiago",
+                "Ferdinand E. Marcos"
+            ],
+            "source": [
+                15,
+                2
+            ]
+        },
+        {
+            "name": "Club Filipino",
+            "town": "San Juan",
+            "province": "Metro Manila",
+            "lat": 14.60404,
+            "lng": 121.04875,
+            "coord_note": "Wikipedia infobox for Club Filipino (14°36′15″N 121°02′56″E)",
+            "date": "25 February 1986",
+            "year": 1986,
+            "title": "Aquino takes the oath",
+            "story": "Early on 25 February snipers on the RPN-9 transmitter on Panay Avenue fired on rebel troops, and in Bamban, Pampanga, about 20,000 people blocked loyalist reinforcements from the north. Later that morning Corazon Aquino took her oath as president at Club Filipino in Greenhills, San Juan, before Senior Associate Justice Claudio Teehankee.",
+            "leg": "East from Quezon City to Greenhills, San Juan.",
+            "today": "Club Filipino, a private social club, still stands in Greenhills, between North Greenhills and the Greenhills Shopping Center.",
+            "people": [
+                "Corazon Aquino",
+                "Claudio Teehankee"
+            ],
+            "source": [
+                16,
+                2
+            ]
+        },
+        {
+            "name": "Malacañang Palace",
+            "town": "Manila",
+            "province": "Metro Manila",
+            "lat": 14.594639,
+            "lng": 120.994528,
+            "coord_note": "Wikipedia infobox for Kalayaan Hall (14°35′40.7″N 120°59′40.3″E), in the Malacañang Palace complex.",
+            "date": "25 February 1986",
+            "year": 1986,
+            "title": "The second oath and the departure",
+            "story": "About an hour after Aquino's oath, Chief Justice Ramon Aquino swore Marcos in for a new term at Malacañang Palace. Around midnight the Marcos family boarded a United States Air Force HH-3E helicopter and flew to Clark Air Base; Aquino had turned down Marcos's request to go to Ilocos Norte instead. Shortly after midnight on 26 February, Ramos's troops took control of the palace.",
+            "leg": "West across Metro Manila to the palace in Manila.",
+            "today": "Malacañang is the official residence and office of the president. Guided tours, booked in advance through the official museums.gov.ph site, visit the Bahay Ugnayan and Teus Mansion museums in the palace grounds; Bahay Ugnayan's displays include martial law era items, a newspaper clipping on Marcos's departure and a piece of barbed wire tied with a yellow ribbon for the People Power Revolution.",
+            "people": [
+                "Ferdinand E. Marcos",
+                "Ramon Aquino",
+                "Fidel V. Ramos"
+            ],
+            "source": [
+                2,
+                17,
+                18,
+                19
+            ]
+        },
+        {
+            "name": "Clark Air Base",
+            "town": "Angeles City",
+            "province": "Pampanga",
+            "lat": 15.18583,
+            "lng": 120.55972,
+            "coord_note": "Wikipedia infobox for Clark Air Base (15°11′09″N 120°33′35″E). The former base spreads over Angeles City and Mabalacat City; the World War II sites page lists Clark Field under Mabalacat City.",
+            "date": "26 February 1986",
+            "year": 1986,
+            "title": "Into exile",
+            "story": "From Clark, then a United States air base, the family was flown to Andersen Air Force Base in Guam and on to Hickam Air Force Base in Hawaii, where they arrived on 26 February. The United States Air Force handed Clark over to the Philippine government in November 1991, after the eruption of Mount Pinatubo and the Philippine Senate's rejection of a new bases treaty.",
+            "leg": "North by US Air Force helicopter, about 83 km from Manila.",
+            "today": "The old base is now the Clark Freeport and Special Economic Zone, with Clark International Airport and the Philippine Air Force's Clark Air Base. The World War II story of Clark Field is on the World War II sites page.",
+            "people": [
+                "Ferdinand E. Marcos",
+                "Imelda Marcos"
+            ],
+            "source": [
+                2,
+                20
+            ]
+        },
+        {
+            "name": "People Power Monument",
+            "town": "Quezon City",
+            "province": "Metro Manila",
+            "lat": 14.60002,
+            "lng": 121.06003,
+            "coord_note": "Geocoded (the Wikipedia infobox gave only a rounded position) Position from an OpenStreetMap search: People Power Monument, EDSA, Camp Aguinaldo, 3rd District, Quezon City, Eastern Manila District, Metro Manila, 1110, Phi.",
+            "date": "1993",
+            "year": 1993,
+            "title": "The monument on EDSA",
+            "story": "Eduardo Castrillo's 18-metre People Power Monument was put up in 1993 at the corner of EDSA and White Plains Avenue, beside Camp Aguinaldo. Its lowest tier shows men and women with linked arms, among them Ninoy Aquino pointing towards the EDSA Shrine and Ortigas; the middle tier shows protesters, a musician, a mother with an infant, a man making the 'Laban' sign, priests and nuns; at the top a woman raises her arms with broken shackles at her wrists.",
+            "leg": "On the 40th anniversary, a prayer march went north along EDSA from the EDSA Shrine to the monument.",
+            "today": "The monument is where the anniversary is marked each year. On 25 February 2026, the 40th anniversary, officials of Quezon City, the NHCP and the EDSA People Power Commission laid wreaths there and the Philippine National Police gave a 21-gun salute.",
+            "people": [
+                "Eduardo Castrillo",
+                "Benigno Aquino Jr."
+            ],
+            "source": [
+                21,
+                22
+            ],
+            "route_from": [
+                9
+            ]
+        },
+        {
+            "name": "Bantayog ng mga Bayani",
+            "town": "Quezon City",
+            "province": "Metro Manila",
+            "lat": 14.64417,
+            "lng": 121.03917,
+            "coord_note": "Wikipedia infobox for Bantayog ng mga Bayani (14°38′39″N 121°2′21″E)",
+            "date": "1992 (first names on the Wall of Remembrance)",
+            "year": 1992,
+            "title": "The wall of names",
+            "story": "The Bantayog ng mga Bayani Memorial Foundation, organised after the People Power Revolution on the suggestion of the Filipino-American doctor Ruben Mallari, honours those who lived and died resisting the regime that ruled from 1972 to 1986. The first 65 names were engraved on its black granite Wall of Remembrance in 1992, and more are added at a ceremony each November; there were 332 as of 30 November 2023. The memorial's Inang Bayan monument is by Eduardo Castrillo, who also made the People Power Monument.",
+            "leg": "On Quezon Avenue in Diliman, Quezon City.",
+            "today": "The memorial is on Quezon Avenue, Diliman. The Bantayog Museum, on the second floor of the Sen. Jovito R. Salonga Building behind the wall, keeps material from the martial law years, including photographs of the 1986 COMELEC walkout.",
+            "people": [
+                "Ruben Mallari",
+                "Eduardo Castrillo"
+            ],
+            "source": [
+                23,
+                24,
+                6
+            ],
+            "route_from": [],
+            "photo": "/storage/rg-media/places/bantayog-ng-mga-bayani-quezon.jpg"
+        }
+    ],
+    "sections": [
+        {
+            "heading": "Background: martial law, 1972 to 1981",
+            "body": "Ferdinand Marcos took office as president on 30 December 1965. Proclamation No. 1081, placing the country under martial law, was formally dated 21 September 1972 and announced on television at 7:15 p.m. on 23 September 1972. When martial law was declared, ABS-CBN was shut down and its broadcast centre on Bohol Avenue seized; it later housed government television (stop 10). Martial law was lifted by Proclamation No. 2045 on 17 January 1981, but Amendment No. 6 to the 1973 Constitution let Marcos go on issuing decrees, and the decrees of the martial law years stayed in force until he left office in February 1986.\n\nHuman rights abuses were recorded during those years: Amnesty International's first report, in December 1975, described systematic and severe torture by the Fifth Constabulary Security Unit. Under Republic Act No. 10368 of 2013 the state recognised the victims of human rights violations under the regime from 21 September 1972 to 25 February 1986. Its Human Rights Victims' Claims Board received about 75,730 claims and found 11,103 claimants eligible for reparation, plus 125 cases it took up on its own, before it closed on 12 May 2018. Their names go on a Roll of Victims of Human Rights Violations, and the Bantayog ng mga Bayani adds names to its own wall each year."
+        },
+        {
+            "heading": "Accounts that differ",
+            "body": "Numbers in this story vary from source to source. The crowd at the Luneta on 16 February is given as about two million; the crowds on EDSA as hundreds of thousands on 23 February and as over a million, or two million in some accounts, on 24 February. The Bantayog ng mga Bayani counts 35 COMELEC tabulators in the walkout, 30 women and 5 men, while other accounts say 30. The funeral procession of 31 August 1983 is often said to have lasted eleven hours; the account used here gives about twelve, from the 9 a.m. Mass to the arrival at the cemetery around 9 p.m.\n\nWho ordered the killing of Benigno Aquino Jr. is still argued. The government of the time blamed Rolando Galman, whom it called a communist hitman. The fact-finding board chaired by Corazon Agrava split: its majority report indicted members of the armed forces, including Gen. Fabian Ver, while Agrava's own minority report cleared Ver. In 1985 the Sandiganbayan acquitted all those charged; after the Supreme Court ordered a new trial, it convicted 16 defendants in 1990, and the Supreme Court upheld the convictions in 1991. Some historians hold that Aquino was likely killed on Marcos's orders."
+        },
+        {
+            "heading": "How People Power is remembered",
+            "body": "The People Power Monument and the EDSA Shrine on EDSA, and the Bantayog ng mga Bayani on Quezon Avenue, are where the anniversary is marked. On 25 February 2026, the 40th anniversary, a prayer march went from the EDSA Shrine to the People Power Monument for the official wreath-laying, and rallies against corruption and political dynasties were held the same day. For 2026 the government declared 25 February a special working day rather than the non-working holiday of earlier years. The killing of Ninoy Aquino is remembered on Ninoy Aquino Day, 21 August, under Republic Act 9256.\n\nThe Aquino Center and Museum in Tarlac City reopened on 25 February 2025 with sections on Ninoy Aquino, the People Power Revolution and the presidency of Corazon Aquino, and Bahay Ugnayan in Malacañang shows barbed wire tied with a yellow ribbon among its martial law era items. Republic Act 10368 also provides for a Freedom Memorial Museum for the victims of martial law, to stand on the University of the Philippines Diliman campus; in September 2024 reports said its construction had yet to begin and was set to start that December. Crowds returned to EDSA in January 2001, when the Second EDSA Revolution ended the presidency of Joseph Estrada."
+        }
+    ],
+    "visit_tips": [
+        "The EDSA stops lie close together in Quezon City: the gates of Camp Aguinaldo and Camp Crame face each other across EDSA, the People Power Monument is at the corner of White Plains Avenue beside Camp Aguinaldo, and the EDSA Shrine is at the corner of Ortigas Avenue to the south.",
+        "Camp Aguinaldo and Camp Crame are working military and police headquarters, so going inside needs permission; Club Filipino in Greenhills, San Juan, is a private club, so ask before going in.",
+        "Santo Domingo Church and the Bantayog ng mga Bayani are both in Quezon City and fit into the same day as the EDSA stops.",
+        "The Malacañang museums are seen only on guided tours booked in advance through the official museums.gov.ph site.",
+        "Malolos, Bulacan, and Clark, Pampanga, are day trips north of Manila; the Aquino Center and Museum in Tarlac City, further north, tells the Aquinos' side of the story."
+    ],
+    "faq": [
+        {
+            "q": "Where was Ninoy Aquino shot?",
+            "a": "At the Manila International Airport, now Ninoy Aquino International Airport Terminal 1, on 21 August 1983. He was taken off China Airlines Flight 811 at gate 8, now gate 11, by the service stairs of the jet bridge and shot; a brass plaque on the apron marks where his body lay."
+        },
+        {
+            "q": "What was the COMELEC walkout of 1986?",
+            "a": "On 9 February 1986, two days after the snap election, 35 tabulators and computer workers of the Commission on Elections, 30 women and 5 men, walked out of the tally centre in the PICC Plenary Hall in protest at what they said was cheating in the count."
+        },
+        {
+            "q": "When did the EDSA People Power Revolution happen?",
+            "a": "From 22 to 25 February 1986. It began when Enrile and Ramos broke with Marcos at Camp Aguinaldo on 22 February and ended on 25 February with Corazon Aquino's oath at Club Filipino and the Marcos family's departure from Malacañang around midnight; they reached Hawaii on 26 February."
+        },
+        {
+            "q": "Where did Corazon Aquino take her oath as president?",
+            "a": "At Club Filipino in Greenhills, San Juan, on the morning of 25 February 1986, before Senior Associate Justice Claudio Teehankee. About an hour later Marcos took his own oath at Malacañang."
+        },
+        {
+            "q": "When was martial law declared and lifted?",
+            "a": "Proclamation No. 1081 was dated 21 September 1972 and announced on television on 23 September 1972. Proclamation No. 2045 lifted it on 17 January 1981, though Marcos kept the power to issue decrees until February 1986."
+        },
+        {
+            "q": "What is the EDSA Shrine?",
+            "a": "The National Shrine of Mary, Queen of Peace, a church at the corner of EDSA and Ortigas Avenue in Quezon City, near where crowds stopped Marine troops in February 1986. It was consecrated on 15 December 1989."
+        }
+    ],
+    "sources": [
+        {
+            "title": "Assassination of Benigno Aquino Jr.",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Assassination_of_Benigno_Aquino_Jr."
+        },
+        {
+            "title": "People Power Revolution",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/People_Power_Revolution"
+        },
+        {
+            "title": "Santo Domingo Church (Quezon City)",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Santo_Domingo_Church_(Quezon_City)"
+        },
+        {
+            "title": "Manila Memorial Park, Sucat",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Manila_Memorial_Park_%E2%80%93_Sucat"
+        },
+        {
+            "title": "Philippine International Convention Center",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Philippine_International_Convention_Center"
+        },
+        {
+            "title": "Comelec Walkout of 1986",
+            "publisher": "Bantayog ng mga Bayani",
+            "url": "https://bantayogngmgabayani.org/?p=327"
+        },
+        {
+            "title": "1986 COMELEC walkout",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/1986_COMELEC_walkout"
+        },
+        {
+            "title": "Camp Aguinaldo",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Camp_Aguinaldo"
+        },
+        {
+            "title": "Radio Veritas transmitter still intact two decades after people power (Dino Balabo, 24 February 2006)",
+            "publisher": "Philstar.com",
+            "url": "https://www.philstar.com/headlines/2006/02/24/323039/netflix"
+        },
+        {
+            "title": "DZRV-AM (Radyo Veritas)",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/DZRV-AM"
+        },
+        {
+            "title": "Radyo Veritas role in Edsa I recalled (Carmela Reyes-Estrope, 25 February 2015)",
+            "publisher": "Philippine Daily Inquirer",
+            "url": "https://newsinfo.inquirer.net/675077/veritas-role-in-edsa-i-recalled"
+        },
+        {
+            "title": "Camp Crame",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Camp_Crame"
+        },
+        {
+            "title": "Crame now historical site due to EDSA I (Marlon Ramos, 26 April 2011)",
+            "publisher": "Philippine Daily Inquirer",
+            "url": "https://newsinfo.inquirer.net/4072/crame-now-historical-site-due-to-edsa-i"
+        },
+        {
+            "title": "EDSA Shrine",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/EDSA_Shrine"
+        },
+        {
+            "title": "ABS-CBN Broadcasting Center",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/ABS-CBN_Broadcasting_Center"
+        },
+        {
+            "title": "Club Filipino",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Club_Filipino"
+        },
+        {
+            "title": "Kalayaan Hall",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kalayaan_Hall"
+        },
+        {
+            "title": "What can visitors expect from the Presidential Museum (Poch Eulalia, 22 May 2026)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2026/05/22/what-can-visitors-expect-from-the-presidential-museum"
+        },
+        {
+            "title": "Tour Request Form",
+            "publisher": "Malacañang Heritage Museums (museums.gov.ph)",
+            "url": "https://museums.gov.ph/tour-request-form/"
+        },
+        {
+            "title": "Clark Air Base",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Clark_Air_Base"
+        },
+        {
+            "title": "People Power Monument",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/People_Power_Monument"
+        },
+        {
+            "title": "EDSA 40 commemoration kicks off with prayer march to People Power Monument (Allysa Nievera, 25 February 2026)",
+            "publisher": "Manila Bulletin",
+            "url": "https://mb.com.ph/2026/02/25/edsa-40-commemoration-kicks-off-with-prayer-march-to-people-power-monument"
+        },
+        {
+            "title": "Bantayog ng mga Bayani",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bantayog_ng_mga_Bayani"
+        },
+        {
+            "title": "Wall of Remembrance",
+            "publisher": "Bantayog ng mga Bayani",
+            "url": "https://bantayogngmgabayani.org/bayani/"
+        },
+        {
+            "title": "Martial law under Ferdinand Marcos (citing the Official Gazette, 'Declaration of Martial Law' and 'The Fall of the Dictatorship')",
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Martial_law_under_Ferdinand_Marcos"
+        },
+        {
+            "title": "Proclamation No. 2045, s. 1981",
+            "publisher": "Senate of the Philippines, Legislative Reference",
+            "url": "https://ldr.senate.gov.ph/executive-issuance/proclamation-no-2045-s-1981"
+        },
+        {
+            "title": "Republic Act No. 10368, Human Rights Victims Reparation and Recognition Act of 2013",
+            "publisher": "Senate of the Philippines",
+            "url": "https://legacy.senate.gov.ph/republic_acts/ra%2010368.pdf"
+        },
+        {
+            "title": "Final list of Marcos victims qualified for funds released",
+            "publisher": "Philippine Daily Inquirer",
+            "url": "https://newsinfo.inquirer.net/988689/final-list-of-marcos-victims-qualified-for-funds-released"
+        },
+        {
+            "title": "Statement of the CHR on the end of operations of the HRVCB (2018)",
+            "publisher": "Commission on Human Rights",
+            "url": "https://chr.gov.ph/2018/statements/statement-of-the-chr-on-the-end-of-operations-of-the-hrvcb/"
+        },
+        {
+            "title": "Construction of Martial Law Museum to start in December (8 September 2024)",
+            "publisher": "The Philippine Star",
+            "url": "https://philstar.com/nation/2024/09/08/2383667/construction-martial-law-museum-start-december"
+        },
+        {
+            "title": "EDSA protesters demand end to dynasties, corruption 40 years on (25 February 2026)",
+            "publisher": "BusinessWorld",
+            "url": "https://www.bworldonline.com/the-nation/2026/02/25/732882/edsa-protesters-demand-end-to-dynasties-corruption-40-years-on"
+        },
+        {
+            "title": "What's inside the newly reopened Aquino Center and Museum in Tarlac (Llanesca T. Panti, 25 February 2025)",
+            "publisher": "GMA News",
+            "url": "https://www.gmanetwork.com/news/topstories/regions/937324/what-s-inside-the-newly-reopened-aquino-center-and-museum-in-tarlac/story"
+        }
+    ],
+    "photo_queries": [
+        "People Power Monument, EDSA, Quezon City",
+        "EDSA Shrine, Ortigas, Quezon City",
+        "Bantayog ng mga Bayani, Quezon Avenue, Quezon City",
+        "Santo Domingo Church, Quezon City",
+        "Club Filipino, Greenhills, San Juan",
+        "Camp Crame, Quezon City",
+        "Camp Aguinaldo, Quezon City",
+        "Philippine International Convention Center, Pasay",
+        "Ninoy Aquino International Airport Terminal 1",
+        "Malacañang Palace, Manila",
+        "ABS-CBN Broadcasting Center, Quezon City",
+        "Rizal Park (Luneta), Manila",
+        "Manila Memorial Park, Parañaque",
+        "Clark Air Base, Pampanga"
+    ],
+    "notes": "The Official Gazette's history pages ('Declaration of Martial Law', 'The Fall of the Dictatorship'), the Presidential Museum and Library site, PNA, Rappler, the CHR statement and Inquirer articles refused the fetcher (403, 404 or connection refused), so the backbone of the timeline is the Wikipedia articles on the People Power Revolution and the Aquino assassination, checked against the Bantayog ng mga Bayani, Philstar, Manila Bulletin and GMA pages that did open. The Inquirer items on Camp Crame (2011), Radio Veritas (2015) and the HRVCB final list (2018), the CHR statement, the 1986 COMELEC walkout article, the Bantayog Wall of Remembrance page, RA 10368, Proclamation No. 2045, the Philstar museum item (2024) and the BusinessWorld report (2026) were seen only in search results. Terminal 1's city (Pasay or Parañaque) was not confirmed. The procession length: the candidates list and many accounts say 11 hours; the assassination article gives about 12 hours (9 a.m. Mass, arrival around 9 p.m.). Walkout: the Bantayog page gives 35 (30 women, 5 men) and the Plenary Hall but no time; Wikipedia gives about 10:30 p.m. and Baclaran Church as their refuge; the People Power article says 30. Crowd figures are those of the People Power article (about two million at the Luneta; hundreds of thousands on 23 February; over a million to two million on 24 February). The 6:30 p.m. press conference time and the 9:50 a.m. capture of Channel 4 are from the same article, which also reports a rumour of Marcos's departure at '6:30' that conflicts with its own timeline. The article does not give exact clock times for the two oaths or for Butz Aquino's and Cardinal Sin's appeals. Teehankee is called Senior Associate Justice by the People Power article and Chief Justice by one search result; he became Chief Justice later, so Senior Associate Justice is used. The 'about 83 km' to Clark and the Guam and Hawaii stops are from the People Power article; the Clark article mentions only Hawaii. The Radio Veritas studio of 1986 was in Fairview, Quezon City (search results); nothing was found on what stands there now, so the stop is placed at the Malolos transmitter, which a 2006 Philstar report and a 2015 Inquirer item describe as still standing; no marker was found and its present state after 2015 is unknown. Camp Aguinaldo: no source opened names the building of the press conference or a marker. The Wikipedia articles do not say whether a marker stands at the PICC, Club Filipino (a search result mentions a 1988 National Historical Institute plaque, not confirmed) or the airport besides the brass plaque. Human rights figures: the widely cited counts of killings, torture and detentions (3,257, 35,000 and 70,000, attributed by Wikipedia to historians using Amnesty International and Task Force Detainees records) could not be checked against their original sources (Alfred McCoy's 1999 lecture would not load), so only the HRVCB figures are used. The HRVCB claims total is 75,730 in one report and 75,749 in another. The People Power Monument coordinates in Wikipedia are rounded (14.60, 121.06). The holiday status of 25 February 2026 (special working day) is from BusinessWorld as seen in search results.",
+    "hero_photo": "/storage/rg-media/places/bantayog-ng-mga-bayani-quezon.jpg"
+}

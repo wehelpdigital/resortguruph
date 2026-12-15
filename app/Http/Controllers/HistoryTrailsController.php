@@ -29,7 +29,7 @@ class HistoryTrailsController extends Controller
 
         return view('history.show', [
             'page' => $page,
-            'others' => array_values(array_filter(HistoryTrails::pages(), fn ($p) => $p['slug'] !== $slug)),
+            'others' => HistoryTrails::related($slug, 6),
             'url' => url(HistoryTrails::url($slug)),
             'hubUrl' => url(HistoryTrails::url()),
         ]);
