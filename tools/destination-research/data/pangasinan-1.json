@@ -1248,6 +1248,10 @@
         "name": "Grilled freshwater fish",
         "desc": "Tilapia, pantat and dalag, the malangsi or fishy-smelling freshwater fish, are grilled on the streets during the April fiesta.",
         "where": "Street grills during the Malangsi Fishtival"
+      },
+      {
+        "name": "Pinapaitan",
+        "desc": "Goat meat and innards stewed with a little bile for its bitter edge, called pinapaitan a kanding here. Bayambang cooks both Pangasinan and Ilocano dishes, and this is one of its favorite goat dishes along with caldereta and igado."
       }
     ],
     "festivals": [
@@ -1314,7 +1318,8 @@
       "https://pangasinan.gov.ph/city-municipalities/bayambang",
       "https://triptheislands.com/?p=10817",
       "https://www.gmanetwork.com/news/lifestyle/travel/690504/pangasinan-s-malangsi-fesitval-more-than-100-people-come-together-to-grill-about-88-lbs-of-fish/story",
-      "https://bayambangmunicipalnews.blogspot.com/2024/05/bayambang-municipal-plaza.html"
+      "https://bayambangmunicipalnews.blogspot.com/2024/05/bayambang-municipal-plaza.html",
+      "https://bayambangmunicipalnews.blogspot.com/2019/09/dishes-that-define-traditional.html"
     ]
   },
   {
@@ -1367,13 +1372,13 @@
     ],
     "foods": [
       {
-        "name": "Binalongganisa",
-        "desc": "Binalonan's own version of longganisa, made from local recipes.",
-        "where": "Binalonan public market"
+        "name": "Binalonan longganisa (Binalongganisa)",
+        "desc": "Binalonan's own pork longganisa, seasoned with garlic and black pepper. Makers trim the fat before mixing in the spices, so it comes out meatier and garlicky; locals eat it with fried rice for breakfast and dip it in vinegar. The town started a Longganisa Festival in 2015.",
+        "where": "Binalonan Town Market and the Binalonan Food Terminal"
       },
       {
-        "name": "Sugarcane products",
-        "desc": "Sugarcane grown around Binalonan goes into basi (sugarcane wine), suka (vinegar) and muscovado sugar."
+        "name": "Binalonan suka (sugarcane vinegar)",
+        "desc": "Vinegar from the sugarcane grown around the town. The cane on Binalonan's seal stands for its top products: basi (sugarcane wine), suka and muscovado sugar."
       }
     ],
     "festivals": [
@@ -1444,7 +1449,9 @@
       "https://binalonan.gov.ph/2018/09/20/11th-carlos-bulosan-day-highlights-essence-of-becoming-filipino",
       "https://transitpinas.com/paldingan-binalonan-pangasinan/",
       "https://seepangasinan.com/?p=2948",
-      "https://sites.google.com/view/binalonan/landmarks"
+      "https://sites.google.com/view/binalonan/landmarks",
+      "https://binalonan.gov.ph/2018/03/14/binalongganisa-a-special-treat-you-should-taste-in-binalonan",
+      "https://binalonan.gov.ph/2018/03/14/binalonan-the-hidden-jewel-of-the-crossroads"
     ]
   }
 ]

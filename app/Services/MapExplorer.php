@@ -222,7 +222,7 @@ class MapExplorer
             'key' => $prov, 'slug' => self::slug($prov), 'name' => $prov, 'region' => $region, 'rcode' => (string) ($shape['rcode'] ?? ''),
             'summary' => $summary, 'guide' => $guide, 'cover' => $cover,
             'places' => array_slice($places, 0, 60), 'towns' => array_values($towns), 'fiestas' => $fiestas,
-            'foods' => array_slice($foods, 0, 30), 'known' => $known,
+            'foods' => array_slice($foods, 0, 40), 'known' => $known,
         ];
     }
 
