@@ -9,6 +9,7 @@
 @section('title', $page->meta_title ?: ($page->title ?? 'Food Trip'))
 @section('meta_description', $page->meta_description ?? '')
 @section('canonical', url('/food-trip'))
+@section('og_image', asset('storage/rg-media/foods/cebu-city-lechon.jpg'))
 
 @section('jsonld')
 <script type="application/ld+json">

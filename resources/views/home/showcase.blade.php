@@ -12,7 +12,8 @@
 @section('meta_description')Plan your Philippines trip with {{ $s['guides'] > 0 ? $fmt($s['guides']) . ' ' : '' }}local guides to destinations, tourist spots, food and festivals{{ $s['reviews'] > 0 ? ', backed by ' . number_format($s['reviews']) . ' traveler reviews' : '' }}. Free to use, no sign-up needed.@endsection
 @section('canonical'){{ url('/') }}@endsection
 @section('header_overlay', '1')
-@section('og_image'){{ asset('images/hero-palawan-1600.webp') }}@endsection
+{{-- shared links show the site card: the hero line and the logo over El Nido --}}
+@section('og_image'){{ asset(\App\Support\SocialImage::DEFAULT) }}@endsection
 @section('jsonld')
 {!! $jsonld !!}
 @if(!empty($data['faqs']))

@@ -23,6 +23,10 @@ return Application::configure(basePath: dirname(__DIR__))
             Route::get('/storage/{path}', \App\Http\Controllers\StorageFileController::class)
                 ->where('path', '.*')
                 ->name('storage.file');
+            // Share cards (App\Support\SocialImage): the 1200 x 630 og:image of a page photo, no session either.
+            Route::get('/og/{path}', \App\Http\Controllers\SocialImageController::class)
+                ->where('path', '.*')
+                ->name('social.image');
             // Visitor behavior (App\Support\Behavior): the page beacon and the btc-check admin's reports.
             // Outside the "web" group too: no session, no CSRF, no cookies.
             Route::post('/bh/c', \App\Http\Controllers\BehaviorCollectController::class)

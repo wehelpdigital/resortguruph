@@ -4,7 +4,7 @@
 @section('title')About the Logo | {{ $siteName }}@endsection
 @section('meta_description')Our logo is a guide pin holding an island sunset: the sun on the horizon, a small island with a coconut palm, and the sea. Here is what each part means.@endsection
 @section('canonical'){{ url('/about-the-logo') }}@endsection
-@section('og_image'){{ asset('images/brand/icon-512.png') }}@endsection
+@section('og_image'){{ asset(\App\Support\SocialImage::DEFAULT) }}@endsection
 
 @section('jsonld')
 <script type="application/ld+json">

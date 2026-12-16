@@ -46,9 +46,10 @@
     });
     // the page itself (hero action "Save to trip")
     document.querySelectorAll('a[href="#save-trip"]').forEach(function (a) {
-        var h1 = document.querySelector('h1'), og = document.querySelector('meta[property="og:image"]');
+        // the page photo itself (rg-photo), not its 1200 x 630 share card (og:image)
+        var h1 = document.querySelector('h1'), og = document.querySelector('meta[name="rg-photo"]') || document.querySelector('meta[property="og:image"]');
         a.dataset.payload = JSON.stringify({ kind: a.getAttribute('data-kind') || 'guide', title: (h1 ? h1.textContent : document.title).trim().slice(0, 200), place: PLACE || null, province: PROV || null,
-            url: location.pathname, image: og ? og.content.replace(/^https?:\/\/[^/]+(\/storage\/)/, '$1') : null, source_type: 'custom' });
+            url: location.pathname, image: og && og.content ? og.content.replace(/^https?:\/\/[^/]+(\/storage\/)/, '$1') : null, source_type: 'custom' });
     });
 
     var pop = null;

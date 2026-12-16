@@ -210,8 +210,14 @@ class Img
         return self::$memo[$src] = self::lookup($src);
     }
 
-    private static function lookup(string $src): ?array
+    /**
+     * Where a photo of this site lives on disk: ['abs' => file path, 'rel' => path under storage/app/public
+     * or null for other files under public/]. Null when $src is not one of our own local files.
+     */
+    public static function localFile(string $src): ?array
     {
+        $src = trim($src);
+        if ($src === '' || str_starts_with($src, 'data:')) return null;
         if (preg_match('~^(?:https?:)?//([^/]+)(/.*)?$~i', $src, $m)) {
             if (!self::ownHost($m[1])) return null;
             $src = $m[2] ?? '/';
@@ -228,7 +234,14 @@ class Img
         } else {
             return null;
         }
-        if (!is_file($abs)) return null;
+        return is_file($abs) ? ['abs' => $abs, 'rel' => $rel] : null;
+    }
+
+    private static function lookup(string $src): ?array
+    {
+        $f = self::localFile($src);
+        if (!$f) return null;
+        ['abs' => $abs, 'rel' => $rel] = $f;
         $m = $rel !== null ? (self::manifest()[$rel] ?? null) : null;
         if ($m && (int) $m[2] === (int) @filesize($abs)) {
             $variants = [];

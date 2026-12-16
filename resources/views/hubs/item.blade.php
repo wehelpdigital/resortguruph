@@ -76,6 +76,9 @@
 @section('canonical', $url)
 @if($ogImage !== '')
     @section('og_image', url($ogImage))
+@else
+    {{-- no credited photo of this item: the site card, not another item's photo from further down --}}
+    @section('og_image', asset(\App\Support\SocialImage::DEFAULT))
 @endif
 @if($written)
     @section('og_type', 'article')

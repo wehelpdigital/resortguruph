@@ -7,6 +7,18 @@
 
 @section('title', $page->meta_title ?: ($page->title ?? 'Tourist Guide Ph'))
 @section('meta_description', $page->meta_description ?? '')
+@php
+    // the share picture: one of the photos the header menu shows for this hub (landscape, so it fills the card)
+    $hubShare = [
+        'foods' => 'rg-media/foods/arayat-sisig.jpg',
+        'buys' => 'rg-media/buys/guimaras-mangoes-2.jpg',
+        'activities' => 'rg-media/adventures/mt-pinatubo-crater-trek.jpg',
+        'cultures' => 'rg-media/cultures/ifugao-1.jpg',
+    ][$hub ?? ''] ?? null;
+@endphp
+@if($hubShare)
+    @section('og_image', asset('storage/' . $hubShare))
+@endif
 @section('jsonld')
 <script type="application/ld+json">{!! json_encode(["\x40context" => 'https://schema.org', '@type' => 'BreadcrumbList', 'itemListElement' => [['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')], ['@type' => 'ListItem', 'position' => 2, 'name' => trim(\Illuminate\Support\Str::before($page->title ?? '', ':')) ?: 'Guide', 'item' => request()->url()]]], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) !!}</script>
 @if(!empty($hubItemList))

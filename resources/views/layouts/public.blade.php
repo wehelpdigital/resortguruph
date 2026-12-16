@@ -21,10 +21,19 @@
         $headCanonical = preg_replace('~[?#].*$~s', '', $headCanonical);
         $headPage = (int) request()->query('page');
         if ($headPage > 1 && $headCanonical === url()->current()) $headCanonical .= '?page=' . $headPage;
-        $headImage = trim($__env->yieldContent('og_image')) ?: asset('images/og-default.jpg');
+        // Share picture (App\Support\SocialImage): the view's og_image, else the page's hero or first big photo,
+        // else the default; served as a 1200 x 630 card so every app shows it whole, light and at once.
+        $ogSrc = html_entity_decode(trim($__env->yieldContent('og_image')), ENT_QUOTES);
+        if ($ogSrc === '') $ogSrc = \App\Support\SocialImage::pagePhoto($__env->yieldContent('content'));
+        if ($ogSrc === '') $ogSrc = asset(\App\Support\SocialImage::DEFAULT);
+        $ogCard = \App\Support\SocialImage::card($ogSrc);
+        $headImage = $ogCard['url'] ?? $ogSrc;
         // Open Graph wants an absolute URL; pages often pass a root-relative /storage/... path
         if (str_starts_with($headImage, '/') && !str_starts_with($headImage, '//')) $headImage = url($headImage);
         $headSiteName = \App\Models\RgSetting::get('site_name', 'Tourist Guide Ph');
+        // the apps print the site name beside the title themselves: no " | Tourist Guide Ph" in og:title
+        $ogTitle = preg_replace('~\s+[|\x{2013}\x{2014}-]\s+' . preg_quote(e($headSiteName), '~') . '\s*$~iu', '', $headTitle) ?: $headTitle;
+        $ogAlt = e(\App\Support\SocialImage::alt($ogSrc) ?: \App\Support\Img::altFor($ogSrc) ?:html_entity_decode(strip_tags($ogTitle), ENT_QUOTES));
         // Robots: a view may set @section('robots'); sign in, member, admin and preview pages are never indexed.
         $headRobots = trim($__env->yieldContent('robots'));
         if ($headRobots === '') {
@@ -46,15 +55,23 @@
     <meta property="og:site_name" content="{{ $headSiteName }}">
     <meta property="og:locale" content="en_PH">
     <meta property="og:type" content="{{ $headOgType }}">
-    <meta property="og:title" content="{!! $headTitle !!}">
+    <meta property="og:title" content="{!! $ogTitle !!}">
     <meta property="og:description" content="{!! $headDesc !!}">
     <meta property="og:url" content="{{ $headCanonical }}">
-    <meta property="og:image" content="{!! $headImage !!}">
-    <meta property="og:image:alt" content="{!! $headTitle !!}">
+    <meta property="og:image" content="{{ $headImage }}">
+    @if($ogCard)
+    <meta property="og:image:type" content="{{ $ogCard['type'] }}">
+    <meta property="og:image:width" content="{{ $ogCard['w'] }}">
+    <meta property="og:image:height" content="{{ $ogCard['h'] }}">
+    @endif
+    <meta property="og:image:alt" content="{!! $ogAlt !!}">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="{!! $headTitle !!}">
+    <meta name="twitter:title" content="{!! $ogTitle !!}">
     <meta name="twitter:description" content="{!! $headDesc !!}">
-    <meta name="twitter:image" content="{!! $headImage !!}">
+    <meta name="twitter:image" content="{{ $headImage }}">
+    <meta name="twitter:image:alt" content="{!! $ogAlt !!}">
+    {{-- the page photo itself (Save to trip reads it; og:image is the share card made from it); empty for the branded cards --}}
+    <meta name="rg-photo" content="{{ str_contains($ogSrc, '/images/og/') ? '' : preg_replace('~^https?://[^/]+(?=/storage/|/images/)~i', '', $ogSrc) }}">
     {{-- search-engine verification (btc-check: Resort Guru > Settings > Search verification) --}}
     {!! \App\Support\SiteTags::verificationTags() !!}
 

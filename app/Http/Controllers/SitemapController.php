@@ -358,9 +358,14 @@ class SitemapController extends Controller
         $paths[] = 'search-suggest';
         $rules = collect($paths)->map(fn ($p) => '/' . rtrim(str_replace('*', '', $p), '/') . (str_ends_with($p, '/*') ? '/' : ''))->unique();
         // "/dashboard" already covers "/dashboard/"
-        $disallow = $rules->reject(fn ($p) => str_ends_with($p, '/') && $rules->contains(rtrim($p, '/')))
-            ->map(fn ($p) => "Disallow: {$p}")->implode("\n");
-        $txt = "User-agent: *\n{$disallow}\nAllow: /\n\nSitemap: " . route('sitemap') . "\n";
+        $rules = $rules->reject(fn ($p) => str_ends_with($p, '/') && $rules->contains(rtrim($p, '/')));
+        $disallow = $rules->map(fn ($p) => "Disallow: {$p}")->implode("\n");
+        // the link-preview bots of the chat and social apps may read a shared trip plan, so a shared trip
+        // link shows its title and photo there (the page itself stays noindex)
+        $preview = $rules->reject(fn ($p) => $p === '/trip/')->map(fn ($p) => "Disallow: {$p}")->implode("\n");
+        $bots = collect(['facebookexternalhit', 'Facebot', 'Twitterbot', 'LinkedInBot', 'Slackbot', 'Discordbot', 'TelegramBot', 'WhatsApp'])
+            ->map(fn ($b) => "User-agent: {$b}")->implode("\n");
+        $txt = "User-agent: *\n{$disallow}\nAllow: /\n\n{$bots}\n{$preview}\nAllow: /\n\nSitemap: " . route('sitemap') . "\n";
         return response($txt, 200)->header('Content-Type', 'text/plain');
     }
 }

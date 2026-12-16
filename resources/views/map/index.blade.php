@@ -32,6 +32,7 @@
 @section('title', $metaTitle)
 @section('meta_description', $metaDesc)
 @section('canonical', $url)
+@section('og_image', asset(\App\Support\SocialImage::MAP))
 
 @push('head')
 <style>

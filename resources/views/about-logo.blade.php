@@ -2,7 +2,7 @@
 
 @php $siteName = \App\Models\RgSetting::get('site_name', 'Tourist Guide Ph'); @endphp
 
-@section('title') About the Logo — {{ $siteName }} @endsection
+@section('title') About the Logo | {{ $siteName }} @endsection
 @section('meta_description') Our logo is a Visayan warty pig with a backpack, an animal found nowhere on Earth but the Philippines. Here is the meaning behind the mascot, its symbolism, and its colors. @endsection
 @section('canonical') {{ url('/about-the-logo') }} @endsection
 

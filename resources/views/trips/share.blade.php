@@ -1,7 +1,26 @@
 @extends('layouts.public')
 
+@php
+    // what a shared link shows in chats: the places and the first stop photo (the page hero has none)
+    $sharePlaces = $trip->placeList();
+    $shareList = array_slice($sharePlaces, 0, 3);
+    $shareMore = count($sharePlaces) - count($shareList);
+    $sharePlacesText = $shareMore > 0
+        ? implode(', ', $shareList) . ' and ' . $shareMore . ' more'
+        : (count($shareList) > 1 ? implode(', ', array_slice($shareList, 0, -1)) . ' and ' . end($shareList) : ($shareList[0] ?? ''));
+    $sharePhoto = '';
+    foreach ($byDay as $d => $its) {
+        if ($d === 0) continue;
+        foreach ($its as $it) {
+            if ($it->image && \App\Support\SocialImage::photo($it->image)) { $sharePhoto = $it->image; break 2; }
+        }
+    }
+@endphp
 @section('title'){{ $trip->title }} · Trip plan @endsection
-@section('meta_description'){{ $trip->days }}-day Philippine trip plan made with the Tourist Guide PH trip planner. @endsection
+@section('meta_description'){{ $trip->days }}-day Philippine trip plan{{ $sharePlacesText !== '' ? ': ' . $sharePlacesText : '' }}. Made with the Tourist Guide PH trip planner. @endsection
+@if($sharePhoto !== '')
+    @section('og_image', url($sharePhoto))
+@endif
 @push('head')<meta name="robots" content="noindex, nofollow">@endpush
 
 @section('content')

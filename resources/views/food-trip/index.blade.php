@@ -1,8 +1,9 @@
 @extends('layouts.public')
 
-@section('title') Food Trip — Where to Eat Across the Philippines | Tourist Guide Ph @endsection
+@section('title') Food Trip: Where to Eat Across the Philippines | Tourist Guide Ph @endsection
 @section('meta_description') Honest restaurant guides for every mall, district, and city worth eating in across the Philippines. Skip the photo-only joints. @endsection
 @section('canonical') {{ url('/food-trip') }} @endsection
+@section('og_image', asset('storage/rg-media/foods/cebu-city-lechon.jpg'))
 
 @section('jsonld')
 <script type="application/ld+json">

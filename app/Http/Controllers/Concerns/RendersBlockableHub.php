@@ -66,6 +66,7 @@ trait RendersBlockableHub
 
         return view('hubs.blocks', [
             'page' => $page,
+            'hub' => $slug,
             'renderedBlocks' => $rendered,
             'liveEdit' => $liveEdit,
             'hubItemList' => $liveEdit ? [] : $this->hubItemList($slug, $rendered),
