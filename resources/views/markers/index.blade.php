@@ -40,7 +40,8 @@
         if ($full && ($p = HM::photo($full)) && ($p['kind'] ?? '') === 'marker' && GuideHtml::claim($p['src'])) { $hero = $p + ['m' => $full]; break; }
     }
 
-    // the researched markers, newest write-up first; a card needs its own photo
+    // the researched markers, newest write-up first; a card needs its own photo (claimed only for
+    // the cards shown, so the header menus can still use the photos of the others)
     $cards = [];
     foreach ($all as $m) {
         if (!isset($writtenIds[$m['qid']])) continue;
@@ -48,12 +49,16 @@
         $full = $w ? HM::find($m['province'], $m['slug']) : null;
         if (!$full) continue;
         $p = HM::photo($full, HM::title($full, $w));
-        if (!$p || !GuideHtml::claim($p['src'])) continue;
+        if (!$p || !GuideHtml::usable($p['src']) || GuideHtml::seen($p['src'])) continue;
         $cards[] = ['m' => $full, 'w' => $w, 'img' => $p, 'url' => url(HM::url($m['province'], $m['slug']))];
     }
     usort($cards, fn ($a, $b) => ($b['w']['modified'] ?? 0) <=> ($a['w']['modified'] ?? 0) ?: strcmp($a['m']['name'], $b['m']['name']));
     $writtenCount = count($writtenIds);
-    $shownCards = array_slice($cards, 0, 12);
+    $shownCards = [];
+    foreach ($cards as $c) {
+        if (count($shownCards) >= 12) break;
+        if (GuideHtml::claim($c['img']['src'])) $shownCards[] = $c;
+    }
     $groups = HM::byRegion();
 @endphp
 

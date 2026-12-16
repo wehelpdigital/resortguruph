@@ -37,7 +37,7 @@
     $img = fn ($p) => asset('storage/rg-media/' . $p);
     // the page renders before this header: a menu card whose photo the page already shows
     // takes its next photo, so no picture shows twice on one page
-    preg_match_all('~/storage/(rg-media/[^"\'\s?)<>]+)~', $__env->yieldContent('content'), $pm);
+    preg_match_all('~(?:\ssrc="|url\([\'"]?)(?:https?://[^/"\']+)?/storage/(rg-media/[^"\'\s?)<>]+)~', $__env->yieldContent('content'), $pm);
     $onPage = array_flip(array_map('rawurldecode', $pm[1]));
     $pageKey = fn (string $src) => rawurldecode((string) preg_replace('~^(?:https?://[^/]+)?/storage/~i', '', explode('?', $src)[0]));
     $shown = function (string $src) use ($pageKey, &$onPage) { return isset($onPage[$pageKey($src)]) || \App\Support\GuideHtml::seen($src); };
