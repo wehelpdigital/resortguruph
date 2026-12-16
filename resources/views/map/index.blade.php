@@ -290,7 +290,7 @@
 </div>
 
 <section class="mx-text">
-    <h2>How to use the Philippines map</h2>
+    <h2>How to use the map</h2>
     <p>The map shows all 82 provinces, colored by region. Click or tap a province, or pick it from the list, and a panel opens with what our guides cover there: the tourist spots we have photographed, a guide for each town, the festivals with their months and the dishes the province is known for. Every place links to the guide that describes it, so the map works as a starting point for planning a trip one province at a time.</p>
     <p>Photos on the map come from Wikimedia Commons and similar free sources and carry their photographers' credits. Places without a photo we could check are still listed in the town guides. The map is updated as new town guides and festival pages are published.</p>
 </section>

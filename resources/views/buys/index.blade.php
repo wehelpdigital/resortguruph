@@ -129,7 +129,7 @@
 
     {{-- Footer note + internal-link rail --}}
     <div class="mt-12 pt-10 border-t border-slate-200">
-        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 mb-3">Plan the trip around the pasalubong run</h2>
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 mb-3">Plan a pasalubong run</h2>
         <p class="text-slate-700 leading-relaxed max-w-3xl mb-5">
             Most of these are best bought from the source. Bohol calamay tastes different from Manila grocery shelves. Sagada arabica roasted yesterday beats any chain coffee. Burnay jars from the kiln in Vigan are half the price of the Manila reseller. Sort the trip around the destination first, then add a pasalubong stop on the way out.
         </p>

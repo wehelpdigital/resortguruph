@@ -122,7 +122,7 @@
 
     {{-- Footer note + internal-link rail --}}
     <div class="mt-12 pt-10 border-t border-slate-200">
-        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 mb-3">Planning the trip around the food?</h2>
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 mb-3">Plan a food trip</h2>
         <p class="text-slate-700 leading-relaxed max-w-3xl mb-5">
             Filipino food is the country's strongest argument for visiting more than one province. Pinakbet tastes different in Ilocos. Lechon in Cebu hits a different note. Adobo is a different dish in every household. Use this page as the menu, then check the destination guides for the area, the restaurant directory for where to eat it, and time your trip so a regional fiesta lands on your dates.
         </p>

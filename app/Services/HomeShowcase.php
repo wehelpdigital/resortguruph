@@ -31,7 +31,7 @@ class HomeShowcase
 
     public function data(): array
     {
-        return Cache::remember('home_showcase_v7', 600, function () {
+        return Cache::remember('home_showcase_v8', 600, function () {
             $d = [
                 'stats' => $this->stats(),
                 'trending' => $this->trending(),
@@ -91,10 +91,10 @@ class HomeShowcase
         $img = fn ($p) => '/storage/rg-media/' . $p;
         return [
             ['title' => 'Beaches and islands', 'text' => 'Lagoons, sandbars and island hopping', 'url' => route('destinations.index'), 'image' => $img('spots/el-nido-small-lagoon-tour-a.jpg'), 'c' => '#13669c'],
-            ['title' => 'Food trips', 'text' => 'Where locals line up to eat', 'url' => url('/food-trip'), 'image' => $img('restaurants/zubuchon.jpg'), 'c' => '#b45309'],
             ['title' => 'Filipino dishes', 'text' => 'Adobo, sisig, kakanin and more', 'url' => route('foods.index'), 'image' => $img('foods/adobo-1.jpg'), 'c' => '#c0392b'],
             ['title' => 'Adventures', 'text' => 'Treks, dives, falls and surf', 'url' => route('activities.index'), 'image' => $img('adventures/mt-pinatubo-crater-trek.jpg'), 'c' => '#4338ca'],
             ['title' => 'Festivals', 'text' => 'A fiesta somewhere every month', 'url' => route('fiestas.index'), 'image' => $img('fiestas/masskara.jpg'), 'c' => '#be185d'],
+            ['title' => 'History trails', 'text' => 'From Magellan to EDSA, stop by stop', 'url' => route('history.index'), 'image' => $img('places/aguinaldo-shrine-kawit.jpg'), 'c' => '#b45309'],
             ['title' => 'Pasalubong', 'text' => 'What to bring home and where', 'url' => route('buys.index'), 'image' => $img('buys/guimaras-mangoes-2.jpg'), 'c' => '#7c3aed'],
         ];
     }

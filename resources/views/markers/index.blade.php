@@ -76,7 +76,7 @@
     'crumbs' => [['Home', url('/')], ['Historical Markers', null]],
     'kicker' => 'History on the map',
     'title' => $h1,
-    'lede' => 'Every marker of the Philippines\' national historical commission that Wikidata maps, ' . $fmt($count) . ' in all, with the words cast on each plaque and the story behind it.',
+    'lede' => 'All ' . $fmt($count) . ' mapped historical markers, with the words on each plaque and the story behind it.',
     'chips' => [
         ['icon' => 'pin', 'sun' => true, 'text' => $fmt($count) . ' markers'],
         ['icon' => 'book', 'text' => $provCount . ' provinces and cities'],
@@ -132,7 +132,7 @@
 
     <section class="pk-wrap pt-8 pb-10" id="provinces" aria-labelledby="provinces-h" style="scroll-margin-top: var(--rg-header-h, 76px)">
         <p class="pk-eyebrow">By region, north to south</p>
-        <h2 class="pk-h2 mt-1 mb-6" id="provinces-h">Browse the markers by province</h2>
+        <h2 class="pk-h2 mt-1 mb-6" id="provinces-h">Markers by province</h2>
         <div class="mk-regions">
             @foreach($groups as $region => $list)
                 <div class="mk-region">

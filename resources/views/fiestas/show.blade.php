@@ -59,7 +59,7 @@
         <div class="flex items-end justify-between gap-4 mb-8 flex-wrap">
             <div>
                 <p class="pk-eyebrow !text-sun-300">Keep celebrating</p>
-                <h2 class="pk-h2 !text-white">More festivals to plan around</h2>
+                <h2 class="pk-h2 !text-white">More festivals</h2>
             </div>
             <a href="{{ route('fiestas.index') }}" class="rg-btn rg-btn--glass">Festival calendar</a>
         </div>

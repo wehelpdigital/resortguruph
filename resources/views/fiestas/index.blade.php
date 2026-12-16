@@ -38,7 +38,7 @@
     'crumbs' => [['Home', url('/')], ['Things to Do', route('activities.index')], ['Fiestas and Festivals', null]],
     'kicker' => 'Festival calendar',
     'title' => 'Philippine Fiestas and Festivals',
-    'lede' => 'Every town has at least one, every region has a dozen. Here are ' . $totalCount . ' fiestas across the islands, sorted by region and month so a trip lines up with the celebration that fits your dates.',
+    'lede' => $totalCount . ' fiestas across the islands, sorted by region and month. Pick one and plan the trip around it.',
     'chips' => [
         ['icon' => 'calendar', 'sun' => true, 'text' => $totalCount . ' festivals'],
         ['icon' => 'pin', 'text' => $regionCount . ' regions'],
@@ -164,7 +164,7 @@
     <div class="mt-16 rounded-[1.75rem] bg-sand-100 border border-sand-200 p-7 sm:p-10 flex flex-col md:flex-row md:items-center gap-6">
         <div class="flex-1">
             <p class="pk-eyebrow">Know one we missed?</p>
-            <h2 class="pk-h2 !text-2xl sm:!text-3xl">Every town has a fiesta worth the trip</h2>
+            <h2 class="pk-h2 !text-2xl sm:!text-3xl">A fiesta in every town</h2>
             <p class="mt-2 text-slate-600">The list grows as we add more. Big provincial festivals, small barangay feasts and movable Holy Week celebrations are all welcome.</p>
         </div>
         <div class="flex flex-wrap gap-2">

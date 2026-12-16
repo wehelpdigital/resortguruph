@@ -19,7 +19,7 @@
 <div class="pk-wrap pt-12 pb-20 lg:pt-16">
     <div class="max-w-2xl">
         <p class="pk-eyebrow">The guides</p>
-        <h2 class="pk-h2">Sort these out before your flight</h2>
+        <h2 class="pk-h2">Before you fly</h2>
         <p class="mt-4 text-slate-600 text-lg leading-relaxed">Each guide is written for this site from the Bureau of Immigration, the Department of Foreign Affairs, DOLE and other official pages, with the date we last checked them. Rules change, so confirm with the office that issues your visa or permit before you book.</p>
     </div>
     <div class="te-cards mt-10">

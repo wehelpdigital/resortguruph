@@ -126,7 +126,7 @@
 
     {{-- Footer note + internal-link rail --}}
     <div class="mt-12 pt-10 border-t border-slate-200">
-        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 mb-3">Plan a culture-first Philippines trip</h2>
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 mb-3">Plan a culture trip</h2>
         <p class="text-slate-700 leading-relaxed max-w-3xl mb-5">
             Most cultural visits work best when timed around a real event. Sinulog and Dinagyang put the Cebuano and Ilonggo on display in January. Panagbenga and Adivay highlight the Ibaloi and the Cordillera in February and November. Kadayawan brings the Davao Lumad to the city in August. T\'nalak Festival in Koronadal shows the Tboli loom in July. Match the trip to the calendar, then add a destination guide for transport.
         </p>

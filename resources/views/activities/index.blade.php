@@ -167,7 +167,7 @@
 
     {{-- Footer note + internal-link rail --}}
     <div class="mt-12 pt-10 border-t border-slate-200">
-        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 mb-3">Planning the trip around an activity?</h2>
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 mb-3">Plan an activity trip</h2>
         <p class="text-slate-700 leading-relaxed max-w-3xl mb-5">
             Most Philippine adventures cluster in specific provinces. Once you have picked the activity, sort the trip around where it lives best. Browse our destination and food guides for the area, lock in the listing for your stay, and time the visit so a regional fiesta lands on your dates.
         </p>

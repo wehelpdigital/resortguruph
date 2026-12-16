@@ -464,7 +464,7 @@
     <div class="pk-wrap">
         <div class="max-w-3xl mb-8">
             <p class="pk-eyebrow">The full guide</p>
-            <h2 class="pk-h2">Everything to know before you go</h2>
+            <h2 class="pk-h2">Before you go</h2>
         </div>
         <div class="pk-grid">
             <article class="pk-main pk-guide page-{{ $page->slug }}" data-pk-main>

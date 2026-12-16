@@ -42,14 +42,9 @@
                 <span class="sx-stars text-sun-300">{!! $stars() !!}</span>
                 {{ $s['rating'] }} from {{ number_format($s['reviews']) }} traveler reviews
             </p>
-            @elseif($s['guides'] > 0)
-            <p class="inline-flex items-center gap-2 rounded-full bg-white/10 ring-1 ring-white/25 backdrop-blur px-3.5 py-1.5 text-xs sm:text-sm font-semibold">
-                <svg class="w-4 h-4 text-sun-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-7.5-7-13a7 7 0 0 1 14 0c0 5.5-7 13-7 13z"/><circle cx="12" cy="8" r="2.5"/></svg>
-                {{ $fmt($s['guides']) }} local guides across the islands
-            </p>
             @endif
-            <h1 class="mt-6 font-extrabold tracking-tight text-[2.6rem] sm:text-6xl lg:text-[4.4rem]">7,641 islands.<br><span class="text-sun-300">One guide that knows them.</span></h1>
-            <p class="mt-5 text-lg sm:text-xl leading-relaxed text-white/85 max-w-xl">Honest guides to where to go, what to eat and where to stay, from the famous beaches to the small towns in between. Free to use, no sign-up.</p>
+            <h1 class="{{ $s['reviews'] > 0 ? 'mt-6' : '' }} font-extrabold tracking-tight text-[2.6rem] sm:text-6xl lg:text-[4.4rem]">7,641 islands.<br><span class="text-sun-300">One guide.</span></h1>
+            <p class="mt-5 text-lg sm:text-xl leading-relaxed text-white/85 max-w-xl">Where to go, what to eat and where to stay, from the famous beaches to the small towns. Free, no sign-up.</p>
 
             <div class="relative mt-8 rg-ta--dropdown" data-rg-typeahead>
                 <div class="sx-search">
@@ -128,9 +123,9 @@
 {{-- ============ TRAVEL STYLES ============ --}}
 <section class="pb-16 md:pb-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="max-w-2xl mb-8">
+        <div class="max-w-4xl mb-8">
             <p class="sx-eyebrow text-brand-600">Travel your way</p>
-            <h2 class="sx-h2">What kind of trip are you after?</h2>
+            <h2 class="sx-h2">Discover your next Philippine adventure</h2>
         </div>
         <div class="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-5">
             @foreach($data['styles'] as $i => $st)
@@ -174,15 +169,10 @@
             @if($cA)<img{!! \App\Support\Img::attrs($cA, ['sizes' => '(min-width: 1024px) 400px, 68vw']) !!} alt="{{ $aA }}" class="sx-collage sx-collage--a">@endif
             @if($cB)<img{!! \App\Support\Img::attrs($cB, ['sizes' => '(min-width: 1024px) 260px, 42vw']) !!} alt="{{ $aB }}" class="sx-collage sx-collage--b">@endif
             @if($cC)<img{!! \App\Support\Img::attrs($cC, ['sizes' => '(min-width: 1024px) 280px, 46vw']) !!} alt="{{ $aC }}" class="sx-collage sx-collage--c">@endif
-            <div class="sx-float">
-                <span class="sx-stars text-sun-400">{!! $stars() !!}</span>
-                <p class="mt-1 text-sm font-semibold text-slate-900">"Booked our return already."</p>
-                <p class="text-xs text-slate-500">Traveler review, Bulacan</p>
-            </div>
         </div>
         <div class="order-1 lg:order-2">
             <p class="sx-eyebrow text-coral-600">Plan in minutes</p>
-            <h2 class="sx-h2">Your trip, sorted in three steps</h2>
+            <h2 class="sx-h2">Your trip in three steps</h2>
             <ol class="mt-8 space-y-6">
                 @foreach([['Pick a place', 'Browse destinations by region, style or season and find the spots worth the trip.'], ['Read the local take', 'Real guides on getting there, what to eat, where to stay and what to skip.'], \App\Support\Phase::accountsOpen() ? ['Save your plan', 'Build a free itinerary with Create Your Adventure and take it with you.'] : ['Set your days', 'Use the travel times, maps and local tips in each guide to plan the days that suit you.']] as $n => [$h, $t])
                     <li class="flex gap-4">
@@ -211,7 +201,7 @@
         <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-8">
             <div class="max-w-2xl">
                 <p class="sx-eyebrow text-sun-300">Happening in {{ $data['fiestas']['month'] }}</p>
-                <h2 class="sx-h2 text-white">Catch a fiesta while you are there</h2>
+                <h2 class="sx-h2 text-white">Catch a fiesta</h2>
                 <p class="mt-3 text-white/70 text-lg">Street dancing, food stalls and the whole town out in color. Plan your dates around one of these.</p>
             </div>
             <a href="{{ route('fiestas.index') }}" class="rg-btn rg-btn--glass shrink-0 self-start md:self-auto">Full festival calendar{!! $arrow !!}</a>

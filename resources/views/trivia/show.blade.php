@@ -192,7 +192,7 @@
         <div class="tv-more__head">
             <div>
                 <p class="pk-eyebrow">Philippines trivia</p>
-                <h2 class="pk-h2">More lists the Philippines is on</h2>
+                <h2 class="pk-h2">More lists</h2>
             </div>
             <a href="{{ $hubUrl }}" class="rg-btn rg-btn--outline">All Philippines trivia</a>
         </div>
