@@ -1,7 +1,7 @@
 {{--
     Faded, slowly moving background for a homepage section (styles: .sx-bg in home/showcase).
     Decorative only: aria-hidden, no pointer events, paused off screen and still under reduced motion.
-    $kind: waves | contours | route | fiesta | map | blobs | compass
+    $kind: waves | contours | route | fiesta | map | blobs | compass | history
 --}}
 @php
     $kind = $kind ?? 'blobs';
@@ -126,6 +126,18 @@
         </svg>
         <span class="sx-blob sx-blob--sun" style="--x:12%;--y:30%"></span>
         <span class="sx-blob sx-blob--coral" style="--x:80%;--y:55%"></span>
+        @break
+
+    @case('history')
+        @php
+            // an old chart's graticule: meridians that lean away from the middle, parallels that sag a little
+            $grat = '';
+            for ($i = -2; $i <= 18; $i++) { $x = $i * 90; $lean = ($x - 720) * .09; $grat .= sprintf('M%d -40Q%.0f 450 %.0f 940', $x, $x + $lean * .5, $x + $lean); }
+            for ($j = 0; $j <= 9; $j++) { $y = $j * 100 - 20; $grat .= sprintf('M-60 %dQ720 %d 1500 %d', $y, $y + 46, $y); }
+        @endphp
+        <svg class="sx-grat" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" focusable="false"><path d="{{ $grat }}"/></svg>
+        <span class="sx-blob sx-blob--sun" style="--x:8%;--y:18%"></span>
+        <span class="sx-blob sx-blob--coral" style="--x:88%;--y:88%"></span>
         @break
 
     @default

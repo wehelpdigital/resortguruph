@@ -31,7 +31,7 @@ class HomeShowcase
 
     public function data(): array
     {
-        return Cache::remember('home_showcase_v8', 600, function () {
+        return Cache::remember('home_showcase_v9', 600, function () {
             $d = [
                 'stats' => $this->stats(),
                 'trending' => $this->trending(),
@@ -39,6 +39,7 @@ class HomeShowcase
                 'fiestas' => $this->fiestas(),
                 'regions' => $this->regions(),
                 'reviews' => $this->reviews(),
+                'history' => $this->history(),
             ];
             // the blog row skips posts whose cover is already a destination or style photo above
             $used = [];
@@ -125,6 +126,98 @@ class HomeShowcase
                 'image' => '/storage/' . ltrim($f->cover_image_path, '/'),
             ], $items),
         ];
+    }
+
+    /** Journeys drawn on the homepage history map, in drawing order (slugs of database/data/history). */
+    private const HISTORY_TRAILS = [
+        'magellan-expedition-philippines-1521',
+        'legazpi-expedition-founding-of-manila-1565-1571',
+        'capitals-of-the-philippines-1565-1976',
+        'jose-rizal-trail',
+        'first-republic-aguinaldo-trail-1898-1901',
+        'bataan-death-march-route',
+    ];
+    /** The historical marker on the markers card (Fort Santiago, Manila), then a spare. */
+    private const HISTORY_MARKERS = ['Q40314993', 'Q24733593'];
+    /** The people on the heroes card, in the hub's order. */
+    private const HISTORY_HEROES = ['lapulapu', 'gabriela-silang', 'jose-rizal', 'andres-bonifacio', 'melchora-aquino', 'apolinario-mabini'];
+
+    /**
+     * The history band: a few journeys as curved lines on the map of the islands (positions from
+     * HistoryTrails::mapStops, the viewBox of public/images/ph-map-outline.svg), the stops of the
+     * other trails as faint dots, a historical marker photo and some heroes with their portraits.
+     */
+    private function history(): array
+    {
+        $pages = \App\Services\HistoryTrails::pages();
+        if (!$pages) return [];
+        $curve = function (array $a, array $b): string {
+            // the same bend as the trail maps (history/engine)
+            $dx = $b['x'] - $a['x']; $dy = $b['y'] - $a['y'];
+            $len = hypot($dx, $dy) ?: 1; $bend = .14 * $len;
+            return sprintf('M%.1f %.1fQ%.1f %.1f %.1f %.1f', $a['x'], $a['y'], ($a['x'] + $b['x']) / 2 - $dy / $len * $bend, ($a['y'] + $b['y']) / 2 + $dx / $len * $bend, $b['x'], $b['y']);
+        };
+
+        $trails = [];
+        foreach (self::HISTORY_TRAILS as $slug) {
+            $p = $pages[$slug] ?? null;
+            if (!$p || $p['kind'] !== 'journey') continue;
+            $ms = \App\Services\HistoryTrails::mapStops($p);
+            $byI = array_column($ms, null, 'i');
+            // the line is drawn edge by edge at an even speed: a stop's pin shows when the line reaches it
+            $d = '';
+            $run = 0.0;
+            $reach = [];
+            foreach ($ms as $s) {
+                foreach ($s['from'] as $f) {
+                    if (!isset($byI[$f])) continue;
+                    $d .= $curve($byI[$f], $s);
+                    $run += hypot($s['x'] - $byI[$f]['x'], $s['y'] - $byI[$f]['y']) * 1.03;
+                    $reach[$s['i']] ??= $run;
+                }
+            }
+            if ($d === '' || $run <= 0) continue;
+            $pins = [];
+            foreach ($ms as $s) $pins[round($s['x']) . ',' . round($s['y'])] ??= [round($s['x'], 1), round($s['y'], 1), round(($reach[$s['i']] ?? 0) / $run, 3)];
+            $trails[] = [
+                'slug' => $slug,
+                'title' => (string) ($p['card_title'] ?? $p['h1']),
+                'period' => (string) ($p['period'] ?? ''),
+                'color' => $p['color'],
+                'url' => url(\App\Services\HistoryTrails::url($slug)),
+                'd' => $d,
+                'pins' => array_values($pins),
+            ];
+        }
+
+        // every other trail's stops, faint, one dot per spot
+        $dots = [];
+        foreach ($pages as $slug => $p) {
+            if (in_array($slug, self::HISTORY_TRAILS, true)) continue;
+            foreach (\App\Services\HistoryTrails::mapStops($p) as $s) $dots[round($s['x'] / 6) . ',' . round($s['y'] / 6)] = [round($s['x']), round($s['y'])];
+        }
+
+        $marker = null;
+        $byQid = array_column(\App\Services\HistoricalMarkers::all(), null, 'qid');
+        foreach (self::HISTORY_MARKERS as $q) {
+            $m = isset($byQid[$q]) ? (\App\Services\HistoricalMarkers::inProvince($byQid[$q]['province'])[$q] ?? null) : null;
+            $ph = $m ? \App\Services\HistoricalMarkers::photo($m) : null;
+            if ($ph) { $marker = ['src' => $ph['src'], 'alt' => $ph['alt']]; break; }
+        }
+
+        $heroes = [];
+        foreach (self::HISTORY_HEROES as $slug) {
+            $p = \App\Services\Heroes::page($slug);
+            if (!$p) continue;
+            $heroes[] = [
+                'name' => (string) $p['name'],
+                'url' => url(\App\Services\Heroes::url($slug)),
+                'portrait' => \App\Services\Heroes::portrait($p)['src'] ?? null,
+                'years' => \App\Services\Heroes::years($p),
+            ];
+        }
+
+        return ['trails' => $trails, 'dots' => array_values($dots), 'marker' => $marker, 'heroes' => $heroes];
     }
 
     private function regions(): array

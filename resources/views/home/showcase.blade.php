@@ -251,6 +251,79 @@
 </section>
 @endif
 
+{{-- ============ HISTORY: trails, markers, heroes ============ --}}
+@php $hist = $data['history'] ?? []; @endphp
+@if(!empty($hist['trails']))
+<section class="sx-hist relative isolate py-16 md:py-24 overflow-hidden" data-sx-bg>
+    @include('home.section-bg', ['kind' => 'history'])
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 sx-hist__grid">
+        <div class="sx-hist__head">
+            <p class="sx-eyebrow sx-hist__eyebrow">History</p>
+            <h2 class="sx-h2">Where history happened</h2>
+            <p class="mt-3 text-lg text-slate-600 leading-relaxed">Follow trails from the sultanates to EDSA, find the markers on the spot, and trace the lives of the heroes.</p>
+        </div>
+
+        <div class="sx-hist__cards">
+            <a href="{{ route('markers.index') }}" class="sx-hcard group">
+                @if(!empty($hist['marker']))
+                    <span class="sx-hcard__img"><img{!! \App\Support\Img::attrs($hist['marker']['src'], ['sizes' => '112px']) !!} alt="{{ $hist['marker']['alt'] }}"></span>
+                @endif
+                <span class="min-w-0">
+                    <span class="sx-hcard__title">Historical markers {!! $arrow !!}</span>
+                    <span class="sx-hcard__text">The plaques where it happened, on one map, with their inscriptions and what they mean.</span>
+                </span>
+            </a>
+
+            @if(!empty($hist['heroes']))
+            <div class="sx-hcard sx-hcard--heroes">
+                <a href="{{ route('heroes.index') }}" class="block group">
+                    <span class="sx-hcard__title">Philippine heroes {!! $arrow !!}</span>
+                    <span class="sx-hcard__text">Their lives on a map, and the places you can visit today.</span>
+                </a>
+                <ul class="sx-heroes">
+                    @foreach($hist['heroes'] as $h)
+                        <li><a href="{{ $h['url'] }}" class="sx-hero-tile">
+                            @if($h['portrait'])<img{!! \App\Support\Img::attrs($h['portrait'], ['sizes' => '64px']) !!} alt="">@else<i aria-hidden="true">{{ mb_substr($h['name'], 0, 1) }}</i>@endif
+                            <b>{{ $h['name'] }}</b>@if($h['years'])<small>{{ $h['years'] }}</small>@endif
+                        </a></li>
+                    @endforeach
+                </ul>
+            </div>
+            @endif
+        </div>
+
+        <div class="sx-atlas" data-sx-atlas>
+            <div class="sx-atlas__map">
+                <span class="sx-atlas__land" aria-hidden="true"></span>
+                <svg viewBox="0 0 1000 1753" aria-hidden="true" focusable="false">
+                    <g class="sx-atlas__dots">
+                        @foreach($hist['dots'] as [$x, $y])<circle cx="{{ $x }}" cy="{{ $y }}" r="5.5"/>@endforeach
+                    </g>
+                    @foreach($hist['trails'] as $i => $t)
+                        <g class="sx-atlas__trail" data-trail="{{ $t['slug'] }}" style="--c:{{ $t['color'] }};--d:{{ .4 + $i * .55 }}s">
+                            <path class="sx-atlas__line" d="{{ $t['d'] }}" pathLength="1"/>
+                            @foreach($t['pins'] as $k => [$x, $y, $at])
+                                <circle class="sx-atlas__pin" cx="{{ $x }}" cy="{{ $y }}" r="{{ $k === 0 ? 11 : 8 }}" style="--at:{{ $at }}"/>
+                            @endforeach
+                            <circle class="sx-atlas__ping" cx="{{ $t['pins'][0][0] }}" cy="{{ $t['pins'][0][1] }}" r="11"/>
+                        </g>
+                    @endforeach
+                </svg>
+            </div>
+            <div class="sx-atlas__side">
+                <p class="sx-atlas__label">History trails</p>
+                <ul class="sx-atlas__legend">
+                    @foreach($hist['trails'] as $t)
+                        <li><a href="{{ $t['url'] }}" data-trail="{{ $t['slug'] }}" style="--c:{{ $t['color'] }}"><i aria-hidden="true"></i><span>{{ preg_replace('~,\s*[\d\s]+(to\s+\d+)?$~', '', $t['title']) }}@if($t['period'])<small>{{ $t['period'] }}</small>@endif</span></a></li>
+                    @endforeach
+                </ul>
+                <a href="{{ route('history.index') }}" class="rg-btn rg-btn--coral sx-atlas__cta">All history trails{!! $arrow !!}</a>
+            </div>
+        </div>
+    </div>
+</section>
+@endif
+
 {{-- ============ REVIEWS ============ --}}
 @if(!empty($data['reviews']))
 <section class="relative isolate bg-slate-50 py-16 md:py-24 border-y border-slate-100 overflow-hidden" data-sx-bg>
@@ -439,10 +512,74 @@
     .sx-partner { position: relative; overflow: hidden; isolation: isolate; border: 1px solid #d6eaf5; background: linear-gradient(120deg, #eef6fb 0%, #fdfbf7 30%, #fff3ef 50%, #fdfbf7 70%, #eef6fb 100%) 0 0 / 300% 100%; animation: sx-pan 18s ease-in-out infinite alternate; }
     .sx-partner::before { content: ""; position: absolute; z-index: -1; right: -5rem; top: -8rem; width: 20rem; height: 20rem; border-radius: 999px; background: radial-gradient(circle, rgba(255, 199, 74, .38), rgba(255, 199, 74, 0) 65%); animation: sx-glow 15s ease-in-out infinite alternate; }
 
+    /* history band: the markers and heroes beside an atlas of trails */
+    .sx-hist { background: linear-gradient(180deg, #fcf9f3 0%, #f6efe2 100%); }
+    .sx-hist__eyebrow { color: #9a4b09; }
+    /* phones: heading, map, cards; desktop: heading and cards beside the map */
+    .sx-hist__grid { display: grid; gap: 2rem; grid-template-areas: "head" "atlas" "cards"; }
+    .sx-hist__head { grid-area: head; }
+    .sx-hist__cards { grid-area: cards; }
+    .sx-atlas { grid-area: atlas; }
+    @media (min-width: 1024px) {
+        .sx-hist__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); grid-template-areas: "head atlas" "cards atlas"; column-gap: 4rem; row-gap: 2rem; }
+        .sx-hist__head { align-self: end; }
+        .sx-hist__cards { align-self: start; }
+        .sx-atlas { align-self: center; }
+    }
+    .sx-hcard { display: flex; align-items: center; gap: 1rem; padding: 1rem; border-radius: 1.25rem; background: #fff; border: 1px solid #ece3d3; box-shadow: 0 16px 32px -26px rgba(76, 52, 22, .5); transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease; }
+    .sx-hcard + .sx-hcard { margin-top: 1.1rem; }
+    a.sx-hcard:hover { border-color: #e2c79c; transform: translateY(-2px); box-shadow: 0 22px 36px -24px rgba(76, 52, 22, .55); }
+    .sx-hcard--heroes { display: block; padding: 1.1rem 1.1rem 1rem; }
+    .sx-hcard__img { flex: 0 0 auto; width: 6.5rem; height: 6.5rem; border-radius: .95rem; overflow: hidden; background: #e8dfcf; }
+    .sx-hcard__img img { width: 100%; height: 100%; object-fit: cover; transition: transform .9s cubic-bezier(.22, 1, .36, 1); }
+    a.sx-hcard:hover .sx-hcard__img img { transform: scale(1.07); }
+    .sx-hcard__title { display: flex; align-items: center; gap: .45rem; font-family: "Plus Jakarta Sans", Inter, sans-serif; font-size: 1.15rem; font-weight: 800; color: #0b1b2b; letter-spacing: -0.01em; }
+    .sx-hcard__title svg { width: 1rem; height: 1rem; color: #d9432a; transition: transform .2s ease; }
+    .group:hover .sx-hcard__title svg { transform: translateX(3px); }
+    .sx-hcard__text { display: block; margin-top: .25rem; font-size: .93rem; line-height: 1.5; color: #475569; }
+    .sx-heroes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .9rem .5rem; margin-top: 1.1rem; }
+    @media (min-width: 640px) { .sx-heroes { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+    .sx-hero-tile { display: flex; flex-direction: column; align-items: center; text-align: center; }
+    .sx-hero-tile img, .sx-hero-tile i { width: 3.6rem; height: 3.6rem; border-radius: 999px; object-fit: cover; object-position: 50% 18%; background: #e8dfcf; box-shadow: 0 0 0 3px #fff, 0 0 0 4px #ecdcc0; transition: box-shadow .2s ease, transform .2s ease; }
+    .sx-hero-tile:hover img, .sx-hero-tile:hover i { transform: translateY(-2px); box-shadow: 0 0 0 3px #fff, 0 0 0 5px #d9432a; }
+    .sx-hero-tile i { display: inline-flex; align-items: center; justify-content: center; font-style: normal; font-weight: 800; color: #9a4b09; }
+    .sx-hero-tile b { display: block; margin-top: .55rem; font-size: .8rem; font-weight: 700; line-height: 1.2; color: #0f172a; }
+    .sx-hero-tile:hover b { color: #13669c; }
+    .sx-hero-tile small { display: block; margin-top: .15rem; font-size: .68rem; line-height: 1.25; color: #64748b; }
+
+    .sx-atlas { display: grid; gap: 1.25rem; padding: 1.25rem; border-radius: 1.75rem; background: rgba(255, 255, 255, .78); border: 1px solid #ece3d3; box-shadow: 0 34px 64px -40px rgba(76, 52, 22, .55); }
+    @media (min-width: 640px) { .sx-atlas { grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 1.75rem; padding: 1.5rem 1.75rem; } }
+    .sx-atlas__map { position: relative; height: 25rem; aspect-ratio: 1000 / 1753; margin: 0 auto; }
+    @media (min-width: 1024px) { .sx-atlas__map { height: 33rem; } }
+    .sx-atlas__land { position: absolute; inset: 0; background: linear-gradient(115deg, #e6d9c0 35%, #f1e7d4 48%, #e6d9c0 61%) 0 0 / 300% 100%; -webkit-mask: url('{{ asset('images/ph-map-outline.svg') }}') center / contain no-repeat; mask: url('{{ asset('images/ph-map-outline.svg') }}') center / contain no-repeat; animation: sx-pan 9s ease-in-out infinite alternate; }
+    .sx-atlas__map svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+    .sx-atlas__dots { fill: #9a4b09; fill-opacity: .26; animation: sx-hdot 1.2s ease-out both; }
+    @keyframes sx-hdot { from { opacity: 0; } }
+    .sx-atlas__trail { transition: opacity .25s ease; }
+    .sx-atlas__line { fill: none; stroke: var(--c); stroke-width: 6.5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; animation: sx-hdraw 2.6s linear var(--d) both; transition: stroke-width .25s ease; }
+    @keyframes sx-hdraw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+    .sx-atlas__pin { fill: #fff; stroke: var(--c); stroke-width: 4.5; transform-box: fill-box; transform-origin: center; animation: sx-hpin .4s cubic-bezier(.34, 1.56, .64, 1) both; animation-delay: calc(var(--d) + var(--at) * 2.6s); }
+    @keyframes sx-hpin { from { opacity: 0; transform: scale(.2); } }
+    .sx-atlas__ping { fill: none; stroke: var(--c); stroke-width: 4; opacity: 0; transform-box: fill-box; transform-origin: center; animation: sx-hping 3.4s ease-out calc(var(--d) + 2.8s) infinite; }
+    @keyframes sx-hping { 0% { transform: scale(1); opacity: .75; } 100% { transform: scale(3.6); opacity: 0; } }
+    .sx-atlas.is-hl .sx-atlas__trail { opacity: .16; }
+    .sx-atlas.is-hl .sx-atlas__trail.is-on { opacity: 1; }
+    .sx-atlas__trail.is-on .sx-atlas__line { stroke-width: 10; }
+    .sx-atlas__label { font-size: .72rem; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: #9a4b09; }
+    .sx-atlas__legend { display: grid; gap: .15rem; margin-top: .6rem; }
+    @media (max-width: 639px) { .sx-atlas__legend { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.2rem; } .sx-atlas__legend a { gap: .55rem; } .sx-atlas__legend i { width: 1.1rem; } .sx-atlas__legend span { font-size: .86rem; } }
+    .sx-atlas__legend a { display: flex; align-items: center; gap: .8rem; padding: .55rem .65rem; margin: 0 -.65rem; border-radius: .85rem; transition: background-color .2s ease; }
+    .sx-atlas__legend a:hover, .sx-atlas__legend a.is-on { background: #f6efe2; }
+    .sx-atlas__legend i { position: relative; flex: 0 0 auto; width: 1.7rem; height: .3rem; border-radius: 999px; background: var(--c); }
+    .sx-atlas__legend i::after { content: ""; position: absolute; right: -3px; top: 50%; width: .65rem; height: .65rem; margin-top: -.325rem; border-radius: 999px; background: #fff; border: 2px solid var(--c); }
+    .sx-atlas__legend span { font-size: .95rem; font-weight: 700; line-height: 1.25; color: #0f172a; }
+    .sx-atlas__legend small { display: block; font-size: .78rem; font-weight: 500; color: #64748b; }
+    .sx-atlas__cta { margin-top: 1.1rem; }
+
     /* ---- section backgrounds (home/section-bg): faint, slow, faded at the edges ---- */
     .sx-bg { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 16%, #000 84%, transparent 100%); mask-image: linear-gradient(180deg, transparent 0, #000 16%, #000 84%, transparent 100%); }
     .sx-bg svg { display: block; }
-    [data-sx-bg].is-idle .sx-bg *, [data-sx-bg].is-idle .sx-partner, [data-sx-bg].is-idle .sx-partner::before { animation-play-state: paused !important; }
+    [data-sx-bg].is-idle .sx-bg *, [data-sx-bg].is-idle .sx-partner, [data-sx-bg].is-idle .sx-partner::before, [data-sx-bg].is-idle .sx-atlas * { animation-play-state: paused !important; }
 
     .sx-blob { position: absolute; left: var(--x); top: var(--y); width: min(38rem, 95vw); aspect-ratio: 1; border-radius: 999px; transform: translate(-50%, -50%); animation: sx-drift 28s ease-in-out infinite; }
     .sx-blob--sea { background: radial-gradient(circle, rgba(33, 125, 182, .15), rgba(33, 125, 182, 0) 68%); }
@@ -508,12 +645,16 @@
     .sx-map__pin::after { content: ""; position: absolute; inset: 0; border-radius: inherit; border: 2px solid #ef5b3a; animation: sx-pinring 4.2s ease-out infinite; animation-delay: inherit; }
     @keyframes sx-pinring { from { transform: scale(1); opacity: .7; } to { transform: scale(4.5); opacity: 0; } }
 
+    /* history: an old chart's graticule, drifting */
+    .sx-grat { position: absolute; left: -3rem; top: -3rem; width: calc(100% + 6rem); height: calc(100% + 6rem); fill: none; stroke: #9a4b09; stroke-opacity: .1; stroke-width: 1.2; animation: sx-gdrift 50s ease-in-out infinite alternate; }
+    @keyframes sx-gdrift { to { transform: translate(-2.5rem, -1.5rem); } }
+
     /* questions: a slow compass */
     .sx-compass { position: absolute; left: 50%; top: -5rem; width: 40rem; height: 40rem; margin-left: -20rem; color: #13669c; opacity: .07; animation: sx-spin 170s linear infinite; }
     @media (max-width: 639px) { .sx-compass { width: 28rem; height: 28rem; margin-left: -14rem; } }
 
     @media (prefers-reduced-motion: reduce) {
-        .sx-bg *, .sx-bg *::after, .sx-partner, .sx-partner::before { animation: none !important; }
+        .sx-bg *, .sx-bg *::after, .sx-partner, .sx-partner::before, .sx-atlas * { animation: none !important; }
         .sx-confetti { display: none; }
     }
 
@@ -552,6 +693,18 @@
     } else if (still) {
         bgs.forEach(function (sec) { smil(sec, false); });
     }
+    // History map: a trail in the list lights up its line
+    document.querySelectorAll('[data-sx-atlas]').forEach(function (at) {
+        var set = function (slug) {
+            at.classList.toggle('is-hl', !!slug);
+            at.querySelectorAll('[data-trail]').forEach(function (el) { el.classList.toggle('is-on', el.getAttribute('data-trail') === slug); });
+        };
+        at.querySelectorAll('.sx-atlas__legend a').forEach(function (a) {
+            var on = function () { set(a.getAttribute('data-trail')); }, off = function () { set(null); };
+            a.addEventListener('mouseenter', on); a.addEventListener('focus', on);
+            a.addEventListener('mouseleave', off); a.addEventListener('blur', off);
+        });
+    });
     // Rail arrows
     document.querySelectorAll('[data-sx-rail-prev],[data-sx-rail-next]').forEach(function (b) {
         b.addEventListener('click', function () {
