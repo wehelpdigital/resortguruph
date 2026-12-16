@@ -219,7 +219,7 @@
                     <h2 class="rg-keep">Sources</h2>
                     <ol>
                         @foreach($c['sources'] as $src)
-                            <li><a href="{{ $src }}" target="_blank" rel="nofollow noopener">{{ preg_replace('~^www\.~', '', (string) parse_url($src, PHP_URL_HOST)) }}{{ \Illuminate\Support\Str::limit(rawurldecode((string) parse_url($src, PHP_URL_PATH)), 70) }}</a></li>
+                            <li><a href="{{ $src }}" target="_blank" rel="nofollow noopener">{{ preg_replace('~^www\.~', '', (string) parse_url($src, PHP_URL_HOST)) }}{{ \Illuminate\Support\Str::limit(strtr(rawurldecode((string) parse_url($src, PHP_URL_PATH)), ["\u{2013}" => '%E2%80%93', "\u{2014}" => '%E2%80%94']), 70) }}</a></li>
                         @endforeach
                     </ol>
                     @if(collect($photos)->contains(fn ($p) => $p['credit'] !== ''))

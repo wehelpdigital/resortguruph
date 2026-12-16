@@ -24,24 +24,24 @@
         ],
         "where": [
             {
-                "place": "El Nido, Palawan",
-                "note": "Bacuit Bay lagoons, beaches and turtle snorkeling on the lettered tours A to D."
+                "place": "Bacuit Bay, El Nido, Palawan",
+                "note": "Lettered island hopping tours A to D take in the Big Lagoon, the Secret Lagoon, Helicopter Island and Seven Commando Beach, where sea turtles are often seen."
             },
             {
-                "place": "Coron, Palawan",
-                "note": "Kayangan and Barracuda lakes on Tagbanwa land, plus Siete Pecados Marine Park."
+                "place": "Coron Island, Coron, Palawan",
+                "note": "Kayangan and Barracuda lakes on Tagbanwa ancestral land, where the community sets the rules, with Siete Pecados Marine Park a short boat ride from town."
             },
             {
-                "place": "Moalboal, Cebu",
-                "note": "Sardine school, sea turtles and the Pescador Island trip."
+                "place": "Panagsama Beach, Moalboal, Cebu",
+                "note": "Snorkel off the beach over the reef where a huge sardine school and sea turtles live, then take the boat to Pescador Island, about 3 km offshore."
             },
             {
-                "place": "Alaminos, Pangasinan",
-                "note": "Hundred Islands National Park, an easy road trip from Manila."
+                "place": "Hundred Islands National Park, Alaminos, Pangasinan",
+                "note": "Boats leave Lucap wharf for the developed Quezon, Governor's and Children's islands, with snorkeling, kayaking and a zipline, an easy road trip from Manila."
             },
             {
-                "place": "Puerto Princesa, Palawan",
-                "note": "Honda Bay day trip to small islands like Starfish Island."
+                "place": "Honda Bay, Puerto Princesa, Palawan",
+                "note": "Boats leave the Honda Bay wharf in Barangay Santa Lourdes for small islands such as Cowrie Island and Starfish Island, a short trip from the city for snorkeling."
             }
         ],
         "tips": [
@@ -83,7 +83,10 @@
             "https://en.wikipedia.org/wiki/Moalboal",
             "https://en.wikipedia.org/wiki/Hundred_Islands_National_Park",
             "https://en.wikipedia.org/wiki/Honda_Bay",
-            "https://tribune.net.ph/2026/07/09/pcg-suspends-small-vessel-trips-in-northern-cebu-amid-rough-seas"
+            "https://tribune.net.ph/2026/07/09/pcg-suspends-small-vessel-trips-in-northern-cebu-amid-rough-seas",
+            "https://mb.com.ph/2022/3/13/100-percent-capacity-allowed-at-hundred-islands-in-alaminos",
+            "https://puertoprincesa.ph/articles/rehabilitation-ng-waiting-shed-sa-honda-bay-wharf-mas-pinalawak-at-pinaganda/",
+            "https://palawan-news.com/honda-bay-attractions-hoping-for-rebound/"
         ]
     },
     "scuba-diving": {
@@ -119,8 +122,8 @@
                 "note": "Macro and reef diving, close to Manila."
             },
             {
-                "place": "Coron, Palawan",
-                "note": "Second World War Japanese wrecks."
+                "place": "Coron Bay, Coron, Palawan",
+                "note": "Japanese ships sunk in September 1944 lie here, such as the Okikawa Maru, upright in 26 m with its deck from 10 m, and the Akitsushima seaplane tender in 36 m."
             },
             {
                 "place": "Malapascua Island, Daanbantayan, Cebu",
@@ -131,8 +134,8 @@
                 "note": "Big reef, sharks and clear water."
             },
             {
-                "place": "Puerto Galera, Oriental Mindoro",
-                "note": "Base for Verde Island and nearby reefs."
+                "place": "Sabang Beach, Puerto Galera, Oriental Mindoro",
+                "note": "Dive resorts line the beach, close to the Sabang Wrecks for macro and the Canyons on the Verde Island Passage. Verde Island's reefs are about an hour away by boat."
             }
         ],
         "tips": [
@@ -173,7 +176,9 @@
             "https://en.wikipedia.org/wiki/Coron,_Palawan",
             "https://en.wikipedia.org/wiki/Malapascua_Island",
             "https://en.wikipedia.org/wiki/Apo_Reef",
-            "https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/"
+            "https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/",
+            "https://divernet.com/world-dives/attack-on-coron-bay",
+            "https://divernet.com/scuba-diving/unexpected-puerto-galera/"
         ]
     },
     "surfing": {
@@ -201,24 +206,24 @@
         ],
         "where": [
             {
-                "place": "San Juan, La Union",
-                "note": "Beach break for beginners and intermediates, close to Manila."
+                "place": "Urbiztondo Beach, San Juan, La Union",
+                "note": "A sandy beach break where local instructors and resorts teach beginners. Monalisa Point nearby hosted the La Union International Pro longboard contest in January 2026."
             },
             {
-                "place": "Baler, Aurora",
-                "note": "Sabang Beach for learners, reef breaks for experienced surfers."
+                "place": "Sabang Beach, Baler, Aurora",
+                "note": "A long, soft sandy beach break that suits learners, while reef breaks such as Cemento are for experienced surfers."
             },
             {
-                "place": "General Luna, Siargao, Surigao del Norte",
-                "note": "Cloud 9 and other reef breaks."
+                "place": "Cloud 9, General Luna, Surigao del Norte",
+                "note": "A hollow right-hand reef wave reached by a long boardwalk and home of the Siargao Cup. Tombstones and other breaks nearby spread the crowd."
             },
             {
-                "place": "San Felipe, Zambales",
-                "note": "Liwliwa, a weekend surf beach."
+                "place": "Liwliwa Beach, San Felipe, Zambales",
+                "note": "A weekend surf beach for Manila surfers, best from about September to February."
             },
             {
-                "place": "Baras, Catanduanes",
-                "note": "Puraran Beach and the Majestics barrel, for experts."
+                "place": "Puraran Beach, Baras, Catanduanes",
+                "note": "Home of Majestics, a long barrel for expert surfers, best from July to December."
             }
         ],
         "tips": [
@@ -256,7 +261,9 @@
             "https://en.wikipedia.org/wiki/Siargao",
             "https://en.wikipedia.org/wiki/San_Juan,_La_Union",
             "https://en.wikipedia.org/wiki/Baler,_Aurora",
-            "https://www.traveling-up.com/surf-spots-in-the-philippines"
+            "https://www.traveling-up.com/surf-spots-in-the-philippines",
+            "https://www.philstar.com/campus/sports/2026/01/06/2498975/philippines-hosts-world-surfest-la-union",
+            "https://www.philstar.com/lifestyle/travel-and-tourism/2009/05/29/472124/keeping-clean"
         ]
     },
     "canyoneering": {
@@ -271,7 +278,7 @@
             },
             {
                 "heading": "Where to go",
-                "body": "Badian is about 113 km from Cebu City, on the island's southwest coast facing Tañon Strait. The canyoneering tours run upstream of Kawasan Falls, where the river cuts through a secluded canyon, and finish at the falls. SunStar once named it the best adventure destination in its Cebu's Best list.\n\nKawasan has three stages of turquoise water fed by mountain springs, with the largest drop at about 40 m, and the lower pools are a popular swimming stop even for people who skip the canyon. The water runs on through the gorge to the Matutinao River and out to the sea.\n\nThe route is popular with foreign travelers and is often paired with a stay in Moalboal, further up the same coast, where snorkelers swim with a huge school of sardines."
+                "body": "Badian is about 113 km from Cebu City, on the island's southwest coast facing Tañon Strait. The canyoneering tours follow the Canlaob River upstream of Kawasan Falls, where the river cuts through a secluded canyon, and finish at the falls. SunStar once named it the best adventure destination in its Cebu's Best list.\n\nKawasan has three stages of turquoise water fed by mountain springs, with the largest drop at about 40 m, and the lower pools are a popular swimming stop even for people who skip the canyon. The water runs on through the gorge to the Matutinao River and out to the sea.\n\nThe route is popular with foreign travelers and is often paired with a stay in Moalboal, further up the same coast, where snorkelers swim with a huge school of sardines."
             },
             {
                 "heading": "Best season",
@@ -284,16 +291,16 @@
         ],
         "where": [
             {
-                "place": "Badian, Cebu",
-                "note": "The classic canyon run ending at Kawasan Falls."
+                "place": "Canlaob River, Alegria, Cebu",
+                "note": "The canyon run follows this river from Sulsugan in Badian through Compostela in Alegria down to Kawasan Falls, past seven jump stations. Go only with licensed guides."
             },
             {
                 "place": "Kawasan Falls, Badian, Cebu",
                 "note": "Three-tiered falls with swimming pools at the end of the route."
             },
             {
-                "place": "Moalboal, Cebu",
-                "note": "Nearby base for divers and snorkelers that pairs well with the canyon trip."
+                "place": "Panagsama Beach, Moalboal, Cebu",
+                "note": "Nearby base for divers and snorkelers, with the sardine school off the beach, that pairs well with the canyon trip."
             }
         ],
         "tips": [
@@ -330,7 +337,9 @@
             "https://en.wikipedia.org/wiki/Canyoning",
             "https://en.wikipedia.org/wiki/Kawasan_Falls",
             "https://en.wikipedia.org/wiki/Badian,_Cebu",
-            "https://en.wikipedia.org/wiki/Moalboal"
+            "https://en.wikipedia.org/wiki/Moalboal",
+            "https://www.sunstar.com.ph/more-articles/clarify-borders-for-canyoneering",
+            "https://www.sunstar.com.ph/cebu/badian-temporarily-halts-canyoneering-for-safety-checks"
         ]
     },
     "whale-shark-watching": {
@@ -358,16 +367,16 @@
         ],
         "where": [
             {
-                "place": "Donsol, Sorsogon",
-                "note": "Wild encounters from about November to June, peaking February to May."
+                "place": "Dancalan, Donsol, Sorsogon",
+                "note": "Boats for wild whale shark encounters leave from the government-run visitor center in this seaside barangay, where swimmers are briefed first. Season about November to June."
             },
             {
-                "place": "Pintuyan, Southern Leyte",
-                "note": "Community-regulated wild encounters in Sogod Bay."
+                "place": "Son-ok, Pintuyan, Southern Leyte",
+                "note": "Local fishermen of a community guide group based in Son-ok spot wild whale sharks in Sogod Bay and lead swimmers, with a strict no-feeding rule."
             },
             {
-                "place": "Puerto Princesa, Palawan",
-                "note": "Seasonal sightings in Honda Bay."
+                "place": "Honda Bay, Puerto Princesa, Palawan",
+                "note": "A seasonal whale shark aggregation that LAMAVE surveyed from April to October, with small-scale tours running since 2009."
             }
         ],
         "tips": [
@@ -404,7 +413,11 @@
             "https://en.wikipedia.org/wiki/Donsol",
             "https://en.wikipedia.org/wiki/Whale_shark",
             "https://en.wikipedia.org/wiki/Oslob,_Cebu",
-            "https://lamave.org/our-programs/whale-sharks"
+            "https://lamave.org/our-programs/whale-sharks",
+            "https://philstar.com/headlines/2006/06/01/339643/whale-sharks-make-donsol-tourism-hub",
+            "https://www.sunstar.com.ph/more-articles/swimming-with-whale-sharks-in-donsol",
+            "https://oceanographicmagazine.com/features/holding-the-line-how-long-can-pintuyan-s-whale-shark-tourism-remain-ethical/",
+            "https://tribune.net.ph/2026/06/03/pintuyan-ends-whale-shark-interaction-season"
         ]
     },
     "hiking-mountaineering": {
@@ -432,20 +445,20 @@
         ],
         "where": [
             {
-                "place": "Kabayan, Benguet",
-                "note": "Mount Pulag via the Ambangeg, Akiki and Tawangan trails."
+                "place": "Mount Pulag National Park, Kabayan, Benguet",
+                "note": "Four main trails lead up. Register and attend the required DENR orientation at the Protected Area Office in Ambangeg, Bokod, before any climb."
             },
             {
-                "place": "Kidapawan, Cotabato",
-                "note": "Kidapawan-Magpet trail up Mount Apo."
+                "place": "Mandarangan Trail, Kidapawan, Cotabato",
+                "note": "Kidapawan's route up Mount Apo. Climbers register in the city and book through accredited agencies, and Lake Agco's hot spring lies at the foot of the mountain."
             },
             {
-                "place": "Nasugbu, Batangas",
-                "note": "Mount Batulao, a beginner day hike near Manila."
+                "place": "Mount Batulao, Nasugbu, Batangas",
+                "note": "A beginner day hike about 85 km south of Manila, with grassy ridges, campsites and two trails to its twelve peaks."
             },
             {
-                "place": "Capas, Tarlac",
-                "note": "Mount Pinatubo crater trek from Santa Juliana."
+                "place": "Mount Pinatubo, Capas, Tarlac",
+                "note": "The crater trek starts at Barangay Santa Juliana and ends at Lake Pinatubo, inside an Aeta ancestral domain."
             }
         ],
         "tips": [
@@ -484,7 +497,10 @@
             "https://en.wikipedia.org/wiki/Mount_Pulag_National_Park",
             "https://en.wikipedia.org/wiki/Mount_Apo",
             "https://en.wikipedia.org/wiki/Mount_Batulao",
-            "https://en.wikipedia.org/wiki/Mount_Pinatubo"
+            "https://en.wikipedia.org/wiki/Mount_Pinatubo",
+            "https://tourism.benguet.gov.ph/tourist_spots/mt-pulag/",
+            "https://www.sunstar.com.ph/more-articles/treks-to-mt-pulag-mt-al-al-scheduled",
+            "https://www.gmanetwork.com/news/topstories/regions/709691/trail-to-mt-apo-via-kidapawan-to-be-opened-to-climbers-in-october/story/"
         ]
     },
     "firefly-cruising": {
@@ -499,7 +515,7 @@
             },
             {
                 "heading": "Where to go",
-                "body": "Donsol in Sorsogon is known for whale sharks by day and fireflies by night. Thousands of fireflies can be seen along its river all year round, and night firefly tours run in every season, so they are a good backup when the sea is too rough for the boats.\n\nThe Abatan River in western Bohol flows past Catigbian, Antequera, Balilihan and Maribojoc before reaching the sea at Cortes. Its estuary holds one of the most diverse mangrove and nipa forests in the country, with 32 mangrove species, and the river basin is home to eight firefly species, including Pteroptyx macdermotti, which is rare and found only in the Philippines. River trips start from the Abatan River visitor center in Cortes, and kayaking and paddleboarding are also offered.\n\nThe Loboc River in central Bohol is famous for its daytime lunch cruises toward Busay Falls, and cruises there also include firefly watching."
+                "body": "Donsol in Sorsogon is known for whale sharks by day and fireflies by night. Thousands of fireflies can be seen along the Ogod River all year round, and night firefly tours run in every season, so they are a good backup when the sea is too rough for the boats.\n\nThe Abatan River in western Bohol flows past Catigbian, Antequera, Balilihan and Maribojoc before reaching the sea at Cortes. Its estuary holds one of the most diverse mangrove and nipa forests in the country, with 32 mangrove species, and the river basin is home to eight firefly species, including Pteroptyx macdermotti, which is rare and found only in the Philippines. River trips start from the Abatan River visitor center in Cortes, and kayaking and paddleboarding are also offered.\n\nThe Loboc River in central Bohol is famous for its daytime lunch cruises toward Busay Falls, and cruises there also include firefly watching."
             },
             {
                 "heading": "Best time to go",
@@ -512,16 +528,16 @@
         ],
         "where": [
             {
-                "place": "Donsol, Sorsogon",
-                "note": "Year-round firefly tours on the river, near the whale shark site."
+                "place": "Ogod River, Donsol, Sorsogon",
+                "note": "Evening boat trips glide quietly past mangrove trees lit by firefly colonies, a calm follow-up to a whale shark morning in Donsol."
             },
             {
-                "place": "Cortes, Bohol",
-                "note": "Abatan River trips through mangroves with eight firefly species."
+                "place": "Abatan River, Cortes, Bohol",
+                "note": "Boat, kayak and paddleboard trips from the Abatan River visitor center through mangroves, in a river basin with eight firefly species."
             },
             {
-                "place": "Loboc, Bohol",
-                "note": "River cruises with firefly watching."
+                "place": "Loboc River, Loboc, Bohol",
+                "note": "Central Bohol's river is best known for daytime lunch cruises toward Busay Falls, and cruises here also include firefly watching along the banks."
             }
         ],
         "tips": [
@@ -558,7 +574,8 @@
             "https://en.wikipedia.org/wiki/Donsol",
             "https://en.wikipedia.org/wiki/Firefly",
             "https://en.wikipedia.org/wiki/Abatan_River",
-            "https://en.wikipedia.org/wiki/Loboc_River"
+            "https://en.wikipedia.org/wiki/Loboc_River",
+            "https://www.gmanetwork.com/news/lifestyle/travel/219743/stars-and-fireflies-along-the-ogod-river-in-donsol/story/"
         ]
     },
     "spelunking": {
@@ -586,12 +603,12 @@
         ],
         "where": [
             {
-                "place": "Sagada, Mountain Province",
-                "note": "Sumaguing and Lumiang caves with local Kankanaey guides."
+                "place": "Sumaguing Cave, Sagada, Mountain Province",
+                "note": "The classic Sagada cave, with fossil seashells in its walls. Lumiang, Latang and Matang are other caves. Go with a guide registered at the town tourism office."
             },
             {
-                "place": "Peñablanca, Cagayan",
-                "note": "Callao Cave, an easy show cave with a chapel inside."
+                "place": "Callao Cave, Peñablanca, Cagayan",
+                "note": "An easy show cave about 24 km from Tuguegarao: 184 steps up to seven chambers lit through the roof, the first one a chapel."
             },
             {
                 "place": "Sabang, Puerto Princesa, Palawan",
@@ -658,24 +675,24 @@
         ],
         "where": [
             {
-                "place": "Capas, Tarlac",
-                "note": "Mount Pinatubo crater lake trek from Santa Juliana."
+                "place": "Mount Pinatubo, Capas, Tarlac",
+                "note": "The crater lake trek starts at Barangay Santa Juliana and ends at Lake Pinatubo, inside an Aeta ancestral domain."
             },
             {
-                "place": "Mambajao, Camiguin",
-                "note": "Mount Hibok-Hibok, permit from the DENR office."
+                "place": "Mount Hibok-Hibok, Mambajao, Camiguin",
+                "note": "A three to five hour climb, usually from Ardent Hot Springs, with views of White Island and Bohol. Get a permit from the DENR office in Mambajao."
             },
             {
                 "place": "Guintubdan, Negros Occidental",
                 "note": "Mount Kanlaon trails, open only when the volcano is quiet."
             },
             {
-                "place": "Tagaytay, Cavite",
-                "note": "Ridge viewpoint over Taal Volcano."
+                "place": "Picnic Grove, Tagaytay, Cavite",
+                "note": "A ridge park with a view deck over Taal Lake and Taal Volcano, the safe way to see the volcano while Volcano Island stays a Permanent Danger Zone."
             },
             {
-                "place": "Daraga, Albay",
-                "note": "Cagsawa ruins with a view of Mayon."
+                "place": "Cagsawa Ruins, Daraga, Albay",
+                "note": "Ruins with a classic view of Mayon, the way to see the volcano from a safe distance instead of climbing it."
             }
         ],
         "tips": [
@@ -713,7 +730,8 @@
             "https://en.wikipedia.org/wiki/Mount_Hibok-Hibok",
             "https://en.wikipedia.org/wiki/Kanlaon",
             "https://en.wikipedia.org/wiki/Taal_Volcano",
-            "https://en.wikipedia.org/wiki/Mayon"
+            "https://en.wikipedia.org/wiki/Mayon",
+            "https://www.philstar.com/lifestyle/travel-and-tourism/2016/04/28/1577701/6-summer-destinations-visit-tagaytay"
         ]
     },
     "freediving": {
@@ -741,12 +759,12 @@
         ],
         "where": [
             {
-                "place": "Panglao, Bohol",
-                "note": "Shallow reefs dropping to deep water close to shore, many schools."
+                "place": "Napaling Reef, Panglao, Bohol",
+                "note": "A reef reached straight from shore, with a large sardine school, close to Panglao's freediving schools. Doljo and Arco Point are other known sites on the island."
             },
             {
-                "place": "Moalboal, Cebu",
-                "note": "Drop-off near the beach, sardines and turtles."
+                "place": "Panagsama Beach, Moalboal, Cebu",
+                "note": "A drop-off below 40 m close to shore, with the sardine school and sea turtles for fun dives between training sessions."
             },
             {
                 "place": "Camotes Islands, Cebu",
@@ -791,7 +809,8 @@
             "https://en.wikipedia.org/wiki/Freediving",
             "https://en.wikipedia.org/wiki/Panglao,_Bohol",
             "https://en.wikipedia.org/wiki/Moalboal",
-            "https://en.wikipedia.org/wiki/Kayangan_Lake"
+            "https://en.wikipedia.org/wiki/Kayangan_Lake",
+            "https://divernet.com/world-dives/asia/love-diving-the-philippines/"
         ]
     },
     "whitewater-rafting": {
@@ -819,12 +838,12 @@
         ],
         "where": [
             {
-                "place": "Cagayan de Oro, Misamis Oriental",
-                "note": "The country's best-known rafting river, with trips from Barangay Mambuaya."
+                "place": "Cagayan de Oro River, Cagayan de Oro, Misamis Oriental",
+                "note": "The country's best-known rafting river, with trips that usually start at Barangay Mambuaya and stretches for first-timers and for experienced paddlers."
             },
             {
-                "place": "Tabuk City, Kalinga",
-                "note": "Rafting on the Chico River in the Cordillera."
+                "place": "Chico River, Tabuk, Kalinga",
+                "note": "Rafting on a big river that flows down from the Cordillera, an add-on for travelers heading to Kalinga's villages and rice terraces."
             }
         ],
         "tips": [
@@ -893,12 +912,8 @@
                 "note": "Former whaling community now running dolphin and whale watching."
             },
             {
-                "place": "Bais City, Negros Oriental",
-                "note": "City-run dolphin watching in North Bais Bay and Tañon Strait."
-            },
-            {
-                "place": "Batanes",
-                "note": "Highest whale and dolphin diversity in the country."
+                "place": "North Bais Bay, Bais, Negros Oriental",
+                "note": "Bangka trips leave the Bais port for dolphin pods in Tañon Strait, often with a stop at the Manjuyod White Sandbar at low tide."
             },
             {
                 "place": "Davao Gulf",
@@ -939,7 +954,9 @@
             "https://en.wikipedia.org/wiki/Pamilacan_Island",
             "https://en.wikipedia.org/wiki/Bais,_Negros_Oriental",
             "https://en.wikipedia.org/wiki/Ta%C3%B1on_Strait",
-            "https://en.wikipedia.org/wiki/Whale_watching"
+            "https://en.wikipedia.org/wiki/Whale_watching",
+            "https://www.philstar.com/lifestyle/travel-and-tourism/2019/08/30/1947442/bidding-summer-adieu-bais-city",
+            "https://negrosnowdaily.com/?p=37688"
         ]
     },
     "sardine-run": {
@@ -975,8 +992,8 @@
                 "note": "Marine sanctuary with a coral wall and the Cathedral cave."
             },
             {
-                "place": "Badian, Cebu",
-                "note": "Nearby canyoneering at Kawasan Falls."
+                "place": "Kawasan Falls, Badian, Cebu",
+                "note": "Turquoise falls further down the coast where the Canlaob River canyoneering run ends, an easy pairing with a Moalboal stay."
             }
         ],
         "tips": [
@@ -1011,7 +1028,8 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Moalboal",
             "https://en.wikipedia.org/wiki/Pescador_Island",
-            "https://en.wikipedia.org/wiki/Sardine_run"
+            "https://en.wikipedia.org/wiki/Sardine_run",
+            "https://www.sunstar.com.ph/more-articles/clarify-borders-for-canyoneering"
         ]
     },
     "mambabatok-tattoos": {
@@ -1043,12 +1061,12 @@
                 "note": "Home of Apo Whang-od and her apprentices."
             },
             {
-                "place": "Bontoc, Mountain Province",
-                "note": "Common stopover on the way to Buscalan, with the Bontoc Museum."
+                "place": "Bontoc Museum, Bontoc, Mountain Province",
+                "note": "Run by Catholic nuns, it shows 20th-century ethnographic items collected around the region, in the usual stopover town on the way to Buscalan."
             },
             {
-                "place": "Kabayan, Benguet",
-                "note": "Fire mummies that preserve old tattoo designs."
+                "place": "National Museum Kabayan Branch, Kabayan, Benguet",
+                "note": "Keeps mummies and displays on local death rites, and old Kabayan mummies carry tattoo designs. The Timbac burial cave has been closed to visitors since 2016."
             }
         ],
         "tips": [
@@ -1084,7 +1102,9 @@
             "https://en.wikipedia.org/wiki/Tattooing_in_the_Philippines",
             "https://en.wikipedia.org/wiki/Whang-od",
             "https://en.wikipedia.org/wiki/Kalinga_people",
-            "https://gurupress-cordillera.com/post/tinglayan-eyes-more-organized-tourists-transactions-in-buscalan"
+            "https://gurupress-cordillera.com/post/tinglayan-eyes-more-organized-tourists-transactions-in-buscalan",
+            "https://mountainprovince.gov.ph/the-province/getting-here/",
+            "https://www.sunstar.com.ph/baguio/local-news/kabayan-cave-still-closed"
         ]
     },
     "heritage-walking-tours": {
@@ -1116,12 +1136,12 @@
                 "note": "Walled city with Fort Santiago and San Agustin Church."
             },
             {
-                "place": "Vigan, Ilocos Sur",
-                "note": "World Heritage town with Calle Crisologo and kalesa rides."
+                "place": "Calle Crisologo, Vigan, Ilocos Sur",
+                "note": "The stone-paved street of ancestral houses at the heart of the World Heritage town. Add Plaza Salcedo, the Syquia Mansion Museum and the Pagburnayan potters by kalesa."
             },
             {
-                "place": "Taal, Batangas",
-                "note": "Heritage town center, basilica and ancestral house museums."
+                "place": "Basilica of Saint Martin of Tours, Taal, Batangas",
+                "note": "Start at the basilica in the town center, a National Historical Landmark, then walk past Spanish-era houses to the Marcela Agoncillo house museum."
             }
         ],
         "tips": [
@@ -1186,28 +1206,28 @@
         ],
         "where": [
             {
-                "place": "Cebu City",
-                "note": "Sinulog, third Sunday of January."
+                "place": "Cebu City Sports Center, Cebu City, Cebu",
+                "note": "The traditional venue of the Sinulog grand parade on the third Sunday of January, back in use in 2026, near the Basilica Minore del Santo Niño."
             },
             {
-                "place": "Kalibo, Aklan",
-                "note": "Ati-Atihan, mid-January."
+                "place": "Pastrana Park, Kalibo, Aklan",
+                "note": "The town plaza at the center of the mid-January Ati-Atihan, where the opening events and the sadsad street dancing gather."
             },
             {
-                "place": "Iloilo City",
-                "note": "Dinagyang, fourth Sunday of January."
+                "place": "Iloilo Freedom Grandstand, Iloilo City, Iloilo",
+                "note": "On Muelle Loney Street, a venue of the Dinagyang tribes competition in January, with more performances at the Iloilo Sports Complex in La Paz."
             },
             {
-                "place": "Baguio City",
-                "note": "Panagbenga flower festival, February."
+                "place": "Session Road, Baguio, Benguet",
+                "note": "The Panagbenga flower float parade passes along the city's main street, with tens of thousands lining Upper Session Road. In 2026 it was held on March 1."
             },
             {
-                "place": "Davao City",
-                "note": "Kadayawan, August."
+                "place": "San Pedro Square, Davao City, Davao del Sur",
+                "note": "Kadayawan's street dancing in August follows its traditional route from Roxas Avenue to San Pedro Square. In 2026 the grand showdown moved to the Davao Coastal Road."
             },
             {
-                "place": "Bacolod City",
-                "note": "MassKara, third Sunday of October."
+                "place": "Bacolod Public Plaza, Bacolod, Negros Occidental",
+                "note": "The city plaza where MassKara dance winners were honored in October 2026. That year the street and arena contests were staged at the reclamation area beside SM City Bacolod."
             }
         ],
         "tips": [
@@ -1248,7 +1268,14 @@
             "https://en.wikipedia.org/wiki/Kaamulan",
             "https://www.philstar.com/nation/2024/04/01/2344527/mountain-province-celebrates-17th-lang-ay-festival",
             "https://www.sunstar.com.ph/more-articles/kalinga-celebrates-first-bodong-fest",
-            "https://en.wikipedia.org/wiki/Vigan"
+            "https://en.wikipedia.org/wiki/Vigan",
+            "https://mb.com.ph/2025/05/20/archival-sinulog-2026-will-be-held-at-ccsc",
+            "https://mb.com.ph/2022/10/10/opening-salvo-signals-return-of-ati-atihan-festival-in-kalibo/",
+            "https://www.manilatimes.net/2025/11/21/regions/dinagyang-tribes-competition-to-be-held-at-freedom-grandstand/2228695",
+            "https://www.philstar.com/nation/2026/03/02/2511342/panagbenga-draws-thousands-baguio",
+            "https://www.manilatimes.net/2026/03/01/regions/panagbenga-captivates-thousands-with-grand-parade/2290508",
+            "https://www.sunstar.com.ph/davao/indak-indak-showdown-moves-to-coastal-road",
+            "https://negrosnowdaily.com/bacolod-city-celebrates-successful-masskara-fest/"
         ]
     },
     "kiteboarding": {
@@ -1330,7 +1357,7 @@
             },
             {
                 "heading": "Where to go",
-                "body": "El Nido in northern Palawan is the classic. Inside the El Nido-Taytay Managed Resource Protected Area and Bacuit Bay, the Big Lagoon and the Small Lagoon are the best-known kayak spots in the country, both ringed by tall limestone cliffs. The Big Lagoon is a stop on Tour A. Tour lists for the Small Lagoon have changed over the years, so check which lagoons your tour includes before you book. Expect company, since popular stops get crowded at midday.\n\nThe Abatan River in western Bohol is a calmer choice. Its estuary is a mixed mangrove and nipa swamp with 32 mangrove species, and kayaking and stand-up paddleboarding are offered alongside river cruises from the Abatan River Visitor Center in Cortes. The river basin is also home to eight firefly species, so some visitors come back for an evening trip. The visitor center was badly damaged in the 2013 Bohol earthquake, so confirm that trips are running before you go.\n\nIn Siargao, Del Carmen has a mangrove forest of about 4,871 hectares, plus Sugba Lagoon in barangay Kawhagan. Sugba was closed for rehabilitation in 2020, so ask the local tourism office what is open and what activities are allowed. Paddle with a local guide and stay on set routes, since the western mangroves are home to Indo-Pacific crocodiles."
+                "body": "El Nido in northern Palawan is the classic. Inside the El Nido-Taytay Managed Resource Protected Area and Bacuit Bay, the Big Lagoon and the Small Lagoon are the best-known kayak spots in the country, both ringed by tall limestone cliffs. The Big Lagoon is a stop on Tour A. Tour lists for the Small Lagoon have changed over the years, so check which lagoons your tour includes before you book. Expect company, since popular stops get crowded at midday.\n\nThe Abatan River in western Bohol is a calmer choice. Its estuary is a mixed mangrove and nipa swamp with 32 mangrove species, and kayaking and stand-up paddleboarding are offered alongside river cruises from the Abatan River Visitor Center in Cortes. The river basin is also home to eight firefly species, so some visitors come back for an evening trip. The visitor center was badly damaged in the 2013 Bohol earthquake, so confirm that trips are running before you go.\n\nIn Siargao, Del Carmen has a mangrove forest of about 4,871 hectares, plus Sugba Lagoon on Kangbangyo Island, in barangay Caub. Sugba was closed for rehabilitation in 2020, so ask the local tourism office what is open and what activities are allowed. Paddle with a local guide and stay on set routes, since the western mangroves are home to Indo-Pacific crocodiles."
             },
             {
                 "heading": "Best season",
@@ -1343,16 +1370,16 @@
         ],
         "where": [
             {
-                "place": "El Nido, Palawan",
-                "note": "Big Lagoon and Small Lagoon in Bacuit Bay."
+                "place": "Big Lagoon, El Nido, Palawan",
+                "note": "The best-known kayak spot in the country, ringed by limestone cliffs and visited on Tour A. The Small Lagoon is on a tour list that changes, so check."
             },
             {
-                "place": "Cortes, Bohol",
-                "note": "Kayaking and paddleboarding on the mangrove-lined Abatan River."
+                "place": "Abatan River, Cortes, Bohol",
+                "note": "Kayaking and paddleboarding from the Abatan River Visitor Center through a mangrove and nipa estuary with 32 mangrove species."
             },
             {
-                "place": "Del Carmen, Siargao",
-                "note": "A large mangrove forest and Sugba Lagoon, best with a local guide."
+                "place": "Sugba Lagoon, Del Carmen, Surigao del Norte",
+                "note": "On Kangbangyo Island, a 20 to 30 minute boat ride through mangroves from Del Carmen port. Paddleboards are used here, and the lagoon closes for about a month every year."
             }
         ],
         "tips": [
@@ -1390,7 +1417,8 @@
             "https://www.journeyera.com/el-nido-tour-a-island-hopping/",
             "https://en.wikipedia.org/wiki/Kayangan_Lake",
             "https://en.wikipedia.org/wiki/Abatan_River",
-            "https://en.wikipedia.org/wiki/Siargao"
+            "https://en.wikipedia.org/wiki/Siargao",
+            "https://mindanews.com/top-stories/2025/01/siargaos-sugba-lagoon-closed-for-month-long-rehab/"
         ]
     },
     "hot-spring-bathing": {
@@ -1419,23 +1447,23 @@
         "where": [
             {
                 "place": "Los Baños, Laguna",
-                "note": "The historic spring town at the foot of Mount Makiling."
+                "note": "The historic spring town on Mount Makiling's northern slopes, where hot spring resorts are a regular weekend and summer getaway from Metro Manila."
             },
             {
-                "place": "Calamba, Laguna",
-                "note": "Hot spring resorts starting at Barangay Pansol."
+                "place": "Pansol, Calamba, Laguna",
+                "note": "The barangay where Calamba's hot spring resort strip begins, with hundreds of private resort pools at the foot of Mount Makiling."
             },
             {
-                "place": "Camiguin",
-                "note": "Ardent Hot Springs below Hibok-Hibok and the seaside Tangub Hot Spring."
+                "place": "Ardent Hot Springs, Mambajao, Camiguin",
+                "note": "Mineral pools at the foot of Hibok-Hibok. The seaside Tangub Hot Spring near the Sunken Cemetery is mostly underwater and partly seen at low tide."
             },
             {
-                "place": "Murcia, Negros Occidental",
-                "note": "Mambukal's sulfur pools and seven waterfalls beside Mount Kanlaon."
+                "place": "Mambukal Resort, Murcia, Negros Occidental",
+                "note": "Run by the provincial government beside Mount Kanlaon, with sulfur pools used since the 1927 bath house and a trail to seven waterfalls."
             },
             {
-                "place": "Tiwi, Albay",
-                "note": "Hot spring resorts in Barangay Naga."
+                "place": "Naga, Tiwi, Albay",
+                "note": "The part of this barangay called Baño, named after its pools of sulfuric spring water, holds the town's hot spring resorts, near the Naglagbong Geothermal People's Park."
             }
         ],
         "tips": [
@@ -1472,14 +1500,16 @@
             "https://en.wikipedia.org/wiki/Los_Baños,_Laguna",
             "https://en.wikipedia.org/wiki/Camiguin",
             "https://en.wikipedia.org/wiki/Mambukal_Resort",
-            "https://en.wikipedia.org/wiki/Tiwi,_Albay"
+            "https://en.wikipedia.org/wiki/Tiwi,_Albay",
+            "https://losbanos.gov.ph/municipal_hall",
+            "https://tiwi.albay.gov.ph/naga/"
         ]
     },
     "paraw-sailing": {
         "title": "Paraw Sailing in the Philippines",
         "meta_title": "Paraw Sailing in Boracay and Iloilo: A Visitor's Guide",
         "meta_description": "Sail a paraw, the Visayan double-outrigger sailboat, at sunset in Boracay or watch the Paraw Regatta in Iloilo. History, seasons, safety and booking tips.",
-        "intro": "The paraw is the traditional double-outrigger sailboat of the Visayas, and riding one is one of the simplest pleasures of a beach trip. There is no engine, only wind in a big triangular sail and water hissing past the hull. In Boracay it is the classic sunset ride, and in Iloilo the same boats race across a strait every February.",
+        "intro": "The paraw is the traditional double-outrigger sailboat of the Visayas, and riding one is one of the simplest pleasures of a beach trip. There is no engine, only wind in a big triangular sail and water hissing past the hull. In Boracay it is the classic sunset ride, and in Iloilo the same boats race across a strait every year, in February or early March.",
         "sections": [
             {
                 "heading": "What a paraw is",
@@ -1491,7 +1521,7 @@
             },
             {
                 "heading": "The Paraw Regatta in Iloilo",
-                "body": "The Paraw Regatta Festival is held every year at Villa Beach in Arevalo, Iloilo City, usually on the third weekend of February. It began in 1973, with support from the Department of Tourism, and is described as the oldest traditional craft sailing event in Asia and the largest sailboat race in the Philippines.\n\nThe race runs from Villa Beach across the Iloilo Strait to Guimaras and back, a course known for tricky winds and tides. Sails are painted for the Pinta de Layag contest, and side events include a cultural dance and music competition, a slalom race near the shore, miniature paraw races, rowing and paddling races and beach sports. Watch from Villa Beach, where the boats start and finish."
+                "body": "The Paraw Regatta Festival is held every year at Villa Beach in Arevalo, Iloilo City, usually in February, though the 2025 and 2026 races were held in early March. It began in 1973, with support from the Department of Tourism, and is described as the oldest traditional craft sailing event in Asia and the largest sailboat race in the Philippines.\n\nThe race runs from Villa Beach across the Iloilo Strait to Guimaras and back, a course known for tricky winds and tides. Sails are painted for the Pinta de Layag contest, and side events include a cultural dance and music competition, a slalom race near the shore, miniature paraw races, rowing and paddling races and beach sports. Watch from Villa Beach, where the boats start and finish."
             },
             {
                 "heading": "Safety and booking responsibly",
@@ -1504,18 +1534,18 @@
                 "note": "Sunset paraw rides from White Beach."
             },
             {
-                "place": "Iloilo City, Iloilo",
-                "note": "The Paraw Regatta at Villa Beach, Arevalo, every February."
+                "place": "Villa Beach, Iloilo City, Iloilo",
+                "note": "Start and finish of the Paraw Regatta in the Arevalo district, where spectators line the shore. The 2026 race was held on March 1."
             },
             {
                 "place": "Guimaras",
-                "note": "The far mark of the regatta course across the Iloilo Strait."
+                "note": "The regatta course runs up the Panay coast, down the coast of Guimaras and back to Villa Beach."
             }
         ],
         "tips": [
             "Go about an hour before sunset for the best light and calmer seas.",
             "Wear clothes that can get wet and bring a dry bag.",
-            "Plan an Iloilo trip around the third weekend of February to see the regatta."
+            "Check the regatta date before you plan an Iloilo trip around it, since it has moved between February and early March."
         ],
         "faq": [
             {
@@ -1528,7 +1558,7 @@
             },
             {
                 "q": "When is the Paraw Regatta?",
-                "a": "It is held every year at Villa Beach in Iloilo City, usually on the third weekend of February."
+                "a": "It is held every year at Villa Beach in Iloilo City, usually in February, though the 2025 and 2026 races were held in early March."
             },
             {
                 "q": "Do I need sailing experience?",
@@ -1544,7 +1574,8 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Paraw",
             "https://en.wikipedia.org/wiki/Paraw_Regatta",
-            "https://en.wikipedia.org/wiki/Boracay"
+            "https://en.wikipedia.org/wiki/Boracay",
+            "https://www.sunstar.com.ph/iloilo/paraw-regatta-draws-6350-spectators-717-personnel-deployed-under-blue-alert"
         ]
     },
     "bird-watching": {
@@ -1572,20 +1603,20 @@
         ],
         "where": [
             {
-                "place": "Olango Island, Cebu",
-                "note": "Ramsar wetland with large flocks of migratory shorebirds."
+                "place": "Olango Island Wildlife Sanctuary, Lapu-Lapu City, Cebu",
+                "note": "A raised concrete path leads to a bird-watching platform over the tidal flats where migratory shorebirds feed. Check the tide, since birds are harder to see at low tide."
             },
             {
-                "place": "San Francisco, Agusan del Sur",
-                "note": "Gateway to the Agusan Marsh Wildlife Sanctuary."
+                "place": "Lake Panlabuhan, Loreto, Agusan del Sur",
+                "note": "Birding by boat in the Agusan Marsh. Register at the protected area office in Barangay Mambalili, Bunawan, then ride about two hours to the lake and its Manobo floating village."
             },
             {
-                "place": "Davao City",
-                "note": "The Philippine Eagle Center, run by the Philippine Eagle Foundation."
+                "place": "Philippine Eagle Center, Davao City, Davao del Sur",
+                "note": "The Philippine Eagle Foundation's center in Malagos keeps several Philippine eagles, some bred in captivity, in a setting made to resemble rainforest."
             },
             {
-                "place": "Lantapan, Bukidnon",
-                "note": "Forest birding on the slopes of Mount Kitanglad."
+                "place": "Dalwangan, Malaybalay, Bukidnon",
+                "note": "A long-time jump-off for birders on Mount Kitanglad, with a trail to a forest lodge used as base camp. Birding here was suspended after a 2015 clash, so check with the park office."
             }
         ],
         "tips": [
@@ -1623,7 +1654,13 @@
             "https://en.wikipedia.org/wiki/Agusan_Marsh_Wildlife_Sanctuary",
             "https://en.wikipedia.org/wiki/Philippine_eagle",
             "https://en.wikipedia.org/wiki/Mount_Kitanglad",
-            "https://en.wikipedia.org/wiki/Bukidnon"
+            "https://en.wikipedia.org/wiki/Bukidnon",
+            "http://www.gmanetwork.com/news/story/361689/lifestyle/travel/a-visit-to-olango-island-vital-wetlands-and-bird-sanctuary",
+            "https://tourism.agusandelsur.gov.ph/agusan-marsh-wildlife-santuary-tour/",
+            "https://tourism.agusandelsur.gov.ph/lake-panlabuhan-floating-village/",
+            "https://edgedavao.net/latest-news/2025/08/vp-sara-urges-tourists-to-visit-ph-eagle-in-malagos-this-kadayawan/",
+            "https://mindanews.com/top-stories/2015/02/birdwatching-temporarily-suspended-in-mt-kitanglad/",
+            "https://mindanews.com/travel-lifestyle/2010/09/kitanglad-first-part/"
         ]
     },
     "visita-iglesia": {
@@ -1655,20 +1692,20 @@
                 "note": "San Agustin Church, a UNESCO World Heritage church."
             },
             {
-                "place": "Paoay, Ilocos Norte",
-                "note": "The earthquake baroque San Agustin Church."
+                "place": "San Agustin Church, Paoay, Ilocos Norte",
+                "note": "A World Heritage church described as the finest example of earthquake baroque in the country, with massive buttresses and a detached bell tower."
             },
             {
-                "place": "Santa Maria, Ilocos Sur",
-                "note": "Brick baroque church with a detached bell tower."
+                "place": "Nuestra Señora de la Asunción Church, Santa Maria, Ilocos Sur",
+                "note": "A World Heritage brick church with strong buttresses and a separate bell tower, its convento set on a hill behind a defensive wall."
             },
             {
-                "place": "Miagao, Iloilo",
-                "note": "A fortress-style baroque church."
+                "place": "Santo Tomas de Villanueva Church, Miagao, Iloilo",
+                "note": "A fortress-style World Heritage church rebuilt after pirate raids, with Saint Christopher in native clothes on its facade."
             },
             {
-                "place": "Loboc, Bohol",
-                "note": "One of the churches on the UNESCO tentative list."
+                "place": "San Pedro Apostol Church, Loboc, Bohol",
+                "note": "One of five churches proposed in 2006 as an extension of the Baroque Churches of the Philippines World Heritage Site."
             }
         ],
         "tips": [
@@ -1703,7 +1740,9 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Visita_Iglesia",
             "https://en.wikipedia.org/wiki/Baroque_Churches_of_the_Philippines",
-            "https://en.wikipedia.org/wiki/Ilocano_people"
+            "https://en.wikipedia.org/wiki/Ilocano_people",
+            "https://whc.unesco.org/en/list/677/",
+            "https://whc.unesco.org/en/tentativelists/3860/"
         ]
     },
     "food-tours": {
@@ -1735,16 +1774,16 @@
                 "note": "The Ongpin Street food crawl in the oldest Chinatown."
             },
             {
-                "place": "Angeles City, Pampanga",
-                "note": "The Sisig Capital of the Philippines."
+                "place": "Aling Lucing's Sisig, Angeles City, Pampanga",
+                "note": "The eatery of Lucia Cunanan, credited with the modern sizzling sisig in the 1970s, in the city that holds a Sisig Festival every December."
             },
             {
-                "place": "Iloilo City, Iloilo",
-                "note": "UNESCO Creative City of Gastronomy, home of batchoy and pancit molo."
+                "place": "La Paz Public Market, Iloilo City, Iloilo",
+                "note": "Home of La Paz batchoy, where Netong's has served the noodle soup since the 1940s, a good first stop in the UNESCO Creative City of Gastronomy."
             },
             {
-                "place": "Vigan, Ilocos Sur",
-                "note": "Empanada, longganisa and bagnet."
+                "place": "Plaza Burgos, Vigan, Ilocos Sur",
+                "note": "Stalls along the plaza fry the orange Vigan empanada of longganisa, egg and green papaya in front of you. Look for longganisa and bagnet too."
             }
         ],
         "tips": [
@@ -1782,7 +1821,11 @@
             "https://en.wikipedia.org/wiki/Sisig",
             "https://en.wikipedia.org/wiki/Iloilo_City",
             "https://en.wikipedia.org/wiki/Vigan",
-            "https://en.wikipedia.org/wiki/Ilocano_people"
+            "https://en.wikipedia.org/wiki/Ilocano_people",
+            "https://www.philstar.com/lifestyle/food-and-leisure/2025/04/16/2436525/watch-sisig-pampangas-aling-lucing",
+            "https://www.gmanetwork.com/news/lifestyle/travel/756462/here-s-a-virtual-food-tour-around-iloilo-s-la-paz-public-market/story/",
+            "https://www.dailyguardian.com.ph/blog/iloilo-city-unveils-better-safer-modern-public-markets-for-ilonggos",
+            "https://www.sunstar.com.ph/more-articles/vigan-empanada-and-the-gastronomic-treats-of-ilocos"
         ]
     },
     "weaving-pottery": {
@@ -1814,20 +1857,20 @@
         ],
         "where": [
             {
-                "place": "Kalibo, Aklan",
-                "note": "The main centre of piña weaving."
+                "place": "Dela Cruz House of Piña, Kalibo, Aklan",
+                "note": "A piña weaving house where visitors can watch the cloth being woven. La Herminia Arts and Crafts is another weaving stop in town."
             },
             {
-                "place": "Lake Sebu, South Cotabato",
-                "note": "T'boli t'nalak weavers."
+                "place": "Lang Dulay T'nalak Weaving Center, Lake Sebu, South Cotabato",
+                "note": "Founded in Lamdalag village by the late master weaver Lang Dulay, now a popular stop to see T'boli weavers at work. Call the town tourism office before visiting."
             },
             {
-                "place": "Zamboanga City",
-                "note": "Yakan weavers at the Yakan Village, Upper Calarian."
+                "place": "Yakan Village, Zamboanga City, Zamboanga del Sur",
+                "note": "Yakan weavers in Upper Calarian, with cloth, table runners, placemats and purses sold by the makers."
             },
             {
-                "place": "Vigan, Ilocos Sur",
-                "note": "Burnay jar-making and abel Iloko weaving."
+                "place": "Pagburnayan, Vigan, Ilocos Sur",
+                "note": "Watch potters shape unglazed burnay jars from local clay by hand. Abel Iloko weaving demonstrations are offered elsewhere in the city."
             }
         ],
         "tips": [
@@ -1867,7 +1910,9 @@
             "https://en.wikipedia.org/wiki/Vigan",
             "https://en.wikipedia.org/wiki/Ilocano_people",
             "https://en.wikipedia.org/wiki/Kalinga_people",
-            "https://www.sunstar.com.ph/more-articles/kalinga-celebrates-first-bodong-fest"
+            "https://www.sunstar.com.ph/more-articles/kalinga-celebrates-first-bodong-fest",
+            "https://www.gmanetwork.com/news/lifestyle/travel/388963/exploring-the-lush-natural-attractions-of-kalibo-aklan/story/",
+            "https://www.manilatimes.net/2022/01/18/news/regions/south-cotabato-renovates-tnalak-weaving-center/1829653"
         ]
     },
     "museum-art-tours": {
@@ -1899,20 +1944,20 @@
         ],
         "where": [
             {
-                "place": "Manila",
-                "note": "National Museum of Fine Arts, Anthropology and Natural History."
+                "place": "National Museum of Fine Arts, Manila, Metro Manila",
+                "note": "Home of Juan Luna's Spoliarium, beside the National Museum of Anthropology and the National Museum of Natural History. Entry has been free since 2016."
             },
             {
-                "place": "Makati, Metro Manila",
-                "note": "Ayala Museum's dioramas and pre-colonial gold."
+                "place": "Ayala Museum, Makati, Metro Manila",
+                "note": "Sixty dioramas of Philippine history, the Gold of Ancestors show of pre-colonial gold and a gallery of the pioneers of Philippine art."
             },
             {
-                "place": "Tuba, Benguet",
-                "note": "BenCab Museum and its farm and garden."
+                "place": "BenCab Museum, Tuba, Benguet",
+                "note": "National Artist BenCab's museum of his work, Cordilleran Indigenous art and contemporary art, with a farm, garden and eco-trail, a half-day trip from Baguio."
             },
             {
-                "place": "Vigan, Ilocos Sur",
-                "note": "One of the National Museum's regional branches."
+                "place": "Old Carcel Museum, Vigan, Ilocos Sur",
+                "note": "The former provincial jail, now part of the National Museum's Ilocos complex, shows 14 paintings of the 1807 Basi Revolt and Quirino memorabilia. The Padre Burgos House belongs to it too."
             }
         ],
         "tips": [
@@ -1947,7 +1992,8 @@
         "sources": [
             "https://en.wikipedia.org/wiki/National_Museum_of_the_Philippines",
             "https://en.wikipedia.org/wiki/Ayala_Museum",
-            "https://en.wikipedia.org/wiki/BenCab_Museum"
+            "https://en.wikipedia.org/wiki/BenCab_Museum",
+            "https://www.nationalmuseum.gov.ph/our-museums/regional-area-and-site-museums/ilocos/"
         ]
     },
     "waterfall-jumping": {
@@ -1975,16 +2021,16 @@
         ],
         "where": [
             {
-                "place": "Badian, Cebu",
-                "note": "Kawasan Falls, with turquoise pools, raft rides and rock jumps."
+                "place": "Kawasan Falls, Badian, Cebu",
+                "note": "Three tiers of turquoise pools fed by mountain springs, with raft rides and rock jumps where local guides allow."
             },
             {
-                "place": "Bislig, Surigao del Sur",
-                "note": "Tinuy-an Falls, the little Niagara of the Philippines."
+                "place": "Tinuy-an Falls, Bislig, Surigao del Sur",
+                "note": "About 95 m wide, in Barangay Burboanan, with raft rides close to the cascades. A rainbow often shows in the middle of the morning."
             },
             {
-                "place": "Cavinti, Laguna",
-                "note": "Pagsanjan Falls, reached by canoe through a gorge."
+                "place": "Pagsanjan Falls, Cavinti, Laguna",
+                "note": "Reached by canoe through a gorge with two licensed boatmen, with an optional raft through the falling water to the Devil's Cave behind it."
             }
         ],
         "tips": [
@@ -2047,20 +2093,16 @@
         ],
         "where": [
             {
-                "place": "Pasay and Manila",
-                "note": "The Cultural Center of the Philippines and its resident companies."
+                "place": "Cultural Center of the Philippines, Pasay, Metro Manila",
+                "note": "Home of Bayanihan, the Ramon Obusan Folkloric Group and other resident companies. The main building is under rehabilitation, with a public reopening targeted for early 2027."
             },
             {
-                "place": "Cebu City, Cebu",
-                "note": "The Sinulog Festival every January."
+                "place": "Cebu City Sports Center, Cebu City, Cebu",
+                "note": "The traditional Sinulog venue, back in use in 2026, where contingents perform the prayer dance for the Santo Niño on the third Sunday of January."
             },
             {
-                "place": "Davao City",
-                "note": "Kadayawan Festival performances in August."
-            },
-            {
-                "place": "Palo, Leyte",
-                "note": "Birthplace of the tinikling."
+                "place": "San Pedro Square, Davao City, Davao del Sur",
+                "note": "End of the traditional Kadayawan street dancing route from Roxas Avenue in August. In 2026 the grand showdown moved to the Davao Coastal Road."
             }
         ],
         "tips": [
@@ -2098,7 +2140,10 @@
             "https://en.wikipedia.org/wiki/Cultural_Center_of_the_Philippines",
             "https://en.wikipedia.org/wiki/Sinulog",
             "https://en.wikipedia.org/wiki/Kadayawan_Festival",
-            "https://en.wikipedia.org/wiki/Kaamulan"
+            "https://en.wikipedia.org/wiki/Kaamulan",
+            "https://www.tatlerasia.com/homes/architecture-design/cultural-center-of-the-philippines-rehabilitation-2026",
+            "https://mb.com.ph/2025/05/20/archival-sinulog-2026-will-be-held-at-ccsc",
+            "https://www.sunstar.com.ph/davao/indak-indak-showdown-moves-to-coastal-road"
         ]
     },
     "camping-glamping": {
@@ -2130,16 +2175,16 @@
         ],
         "where": [
             {
-                "place": "San Antonio, Zambales",
-                "note": "Anawangin, Nagsasa and Talisayin coves, by boat from Pundaquit."
+                "place": "Anawangin Cove, San Antonio, Zambales",
+                "note": "A crescent beach backed by agoho trees, reached by boat from Pundaquit. Nagsasa and Talisayin coves are further along the coast."
             },
             {
-                "place": "Benguet",
-                "note": "The Ambangeg, Akiki and Tawangan trails to Mount Pulag."
+                "place": "Mount Pulag National Park, Kabayan, Benguet",
+                "note": "Climbers camp at sites along the trails, such as Camp 2, after registering and attending the DENR orientation at the Protected Area Office in Ambangeg, Bokod."
             },
             {
                 "place": "Ambaguio, Nueva Vizcaya",
-                "note": "The Ambaguio trail to Mount Pulag."
+                "note": "The Ambaguio trail starts from the town's poblacion and climbs through mossy forest to Pulag's grasslands, with nights camped on the mountain."
             }
         ],
         "tips": [
@@ -2173,7 +2218,10 @@
         ],
         "sources": [
             "https://en.wikipedia.org/wiki/San_Antonio,_Zambales",
-            "https://en.wikipedia.org/wiki/Mount_Pulag"
+            "https://en.wikipedia.org/wiki/Mount_Pulag",
+            "https://www.sunstar.com.ph/more-articles/treks-to-mt-pulag-mt-al-al-scheduled",
+            "https://tourism.benguet.gov.ph/tourist_spots/mt-pulag/",
+            "https://philstar.com/nation/2006/04/03/329541/nueva-vizcaya-group-gears-lenten-trek-rp146s-2nd-highest-peak"
         ]
     },
     "sandboarding": {
@@ -2201,12 +2249,12 @@
         ],
         "where": [
             {
-                "place": "Laoag, Ilocos Norte",
-                "note": "The La Paz Sand Dunes, the main spot for sandboarding and 4x4 rides."
+                "place": "La Paz Sand Dunes, Laoag, Ilocos Norte",
+                "note": "The best-known sandboarding spot in the country, with 4x4 rides over a protected coastal desert of about 85 square kilometres."
             },
             {
-                "place": "Paoay, Ilocos Norte",
-                "note": "Sand dunes near the heritage church and Paoay Lake."
+                "place": "Paoay Sand Dunes, Paoay, Ilocos Norte",
+                "note": "Dune-bashing 4x4 rides and sandboarding on dunes cared for by a local cooperative, near Paoay's World Heritage church and Paoay Lake."
             }
         ],
         "tips": [
@@ -2242,7 +2290,8 @@
             "https://en.wikipedia.org/wiki/La_Paz_Sand_Dunes",
             "https://en.wikipedia.org/wiki/Paoay",
             "https://en.wikipedia.org/wiki/Ilocos_Norte",
-            "https://en.wikipedia.org/wiki/Baroque_Churches_of_the_Philippines"
+            "https://en.wikipedia.org/wiki/Baroque_Churches_of_the_Philippines",
+            "https://mb.com.ph/2023/01/24/moa-inked-to-promote-tourist-attractions-in-ilocos-norte-town/"
         ]
     },
     "hot-air-ballooning": {
@@ -2253,7 +2302,7 @@
         "sections": [
             {
                 "heading": "The Philippine International Hot Air Balloon Fiesta",
-                "body": "The fiesta is an annual multi-day air sports event, usually held in February. It began in 1994 at the Clark Parade Grounds in Pampanga, as an initiative of then Tourism Secretary Mina Gabor with British Airways' John Emery and South Korean balloonist Sung Kee Paik. Part of the aim was to help nearby communities recover from the 1991 eruption of Mount Pinatubo. The first edition brought together 21 pilots from eleven countries.\n\nThe fiesta was held at the Clark Freeport Zone for most of its history, moved to Carmona, Cavite, in 2020, then paused during the pandemic. It returned in 2024 at New Clark City in Tarlac, where organizers said it would stay for the following five years. The 2024 edition added the Skydiving Philippine Flag Jump, and past editions have featured aerobatics and night glow displays, when tethered balloons light up after dark like giant lanterns.\n\nPampanga also hosts smaller balloon festivals, including events in Clarkfield in February and in Lubao in April."
+                "body": "The fiesta is an annual multi-day air sports event, usually held in February. It began in 1994 at the Clark Parade Grounds in Pampanga, as an initiative of then Tourism Secretary Mina Gabor with British Airways' John Emery and South Korean balloonist Sung Kee Paik. Part of the aim was to help nearby communities recover from the 1991 eruption of Mount Pinatubo. The first edition brought together 21 pilots from eleven countries.\n\nThe fiesta was held at the Clark Freeport Zone for most of its history, moved to Carmona, Cavite, in 2020, then paused during the pandemic. It returned in 2024 at New Clark City in Tarlac, where organizers said it would stay for the following five years. The 2024 edition added the Skydiving Philippine Flag Jump, and past editions have featured aerobatics and night glow displays, when tethered balloons light up after dark like giant lanterns.\n\nPampanga also hosts smaller balloon festivals, including events in Clarkfield in February and at Pradera Verde in Lubao in March or April."
             },
             {
                 "heading": "What to expect",
@@ -2278,8 +2327,8 @@
                 "note": "Historic home of the fiesta from 1994."
             },
             {
-                "place": "Lubao, Pampanga",
-                "note": "A local balloon festival in April."
+                "place": "Pradera Verde, Lubao, Pampanga",
+                "note": "Venue of the Lubao International Balloon and Music Festival, with balloon flights and live music. It was held on March 7 and 8 in 2026."
             }
         ],
         "tips": [
@@ -2313,7 +2362,8 @@
         ],
         "sources": [
             "https://en.wikipedia.org/wiki/Philippine_International_Hot_Air_Balloon_Fiesta",
-            "https://en.wikipedia.org/wiki/Pampanga"
+            "https://en.wikipedia.org/wiki/Pampanga",
+            "https://www.sunstar.com.ph/pampanga/lubao-balloon-music-fest-set-on-march-7-8"
         ]
     },
     "wildlife-safari": {
@@ -2345,16 +2395,16 @@
         ],
         "where": [
             {
-                "place": "Busuanga, Palawan",
-                "note": "Calauit Safari Park, with giraffes, zebras and native species."
+                "place": "Calauit Safari Park, Busuanga, Palawan",
+                "note": "Giraffes, zebras and native animals such as the Calamian deer on Tagbanwa ancestral land. Book through accredited operators in Busuanga or Coron."
             },
             {
-                "place": "Corella, Bohol",
-                "note": "The Philippine Tarsier Foundation's sanctuary."
+                "place": "Philippine Tarsier Foundation Sanctuary, Corella, Bohol",
+                "note": "Run by the foundation at Canapnapan, where guides take visitors into forest habitat to see tarsiers clinging to low branches. Keep quiet and use no flash."
             },
             {
-                "place": "Davao City",
-                "note": "The Philippine Eagle Center."
+                "place": "Philippine Eagle Center, Davao City, Davao del Sur",
+                "note": "The Philippine Eagle Foundation's center in Malagos keeps several Philippine eagles, some bred in captivity, in a setting made to resemble rainforest."
             }
         ],
         "tips": [
@@ -2389,7 +2439,9 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Calauit_Safari_Park",
             "https://en.wikipedia.org/wiki/Philippine_tarsier",
-            "https://en.wikipedia.org/wiki/Philippine_eagle"
+            "https://en.wikipedia.org/wiki/Philippine_eagle",
+            "https://tourism.bohol.gov.ph/corella-2/",
+            "https://edgedavao.net/latest-news/2025/08/vp-sara-urges-tourists-to-visit-ph-eagle-in-malagos-this-kadayawan/"
         ]
     },
     "indigenous-games": {
@@ -2422,11 +2474,11 @@
         "where": [
             {
                 "place": "Banaue, Ifugao",
-                "note": "Wooden scooter race during the Imbayah Festival."
+                "note": "The Imbayah Festival brings a wooden scooter race, ethnic wrestling games and a cultural parade along the town's main road. Ask the municipal tourism office for dates, which change."
             },
             {
-                "place": "Cebu",
-                "note": "Where kadang-kadang stilt racing was first documented."
+                "place": "Tubod, Lanao del Norte",
+                "note": "The Ginanggang Festival on May 2, for the patron saint of Barangay Poblacion, San Isidro Labrador, features Laro ng Lahi traditional games to rekindle local interest in them."
             },
             {
                 "place": "Town fiestas nationwide",
@@ -2464,7 +2516,8 @@
         ],
         "sources": [
             "https://en.wikipedia.org/wiki/Traditional_games_in_the_Philippines",
-            "https://www.sunstar.com.ph/baguio/local-news/banaue-celebrates-imbayah-festival"
+            "https://www.sunstar.com.ph/baguio/local-news/banaue-celebrates-imbayah-festival",
+            "https://www.sunstar.com.ph/cagayan-de-oro/tubod-towns-ginanggang-festival"
         ]
     },
     "interactive-museums": {
@@ -2496,16 +2549,16 @@
         ],
         "where": [
             {
-                "place": "Taguig, Metro Manila",
-                "note": "The Mind Museum in Bonifacio Global City."
+                "place": "The Mind Museum, Taguig, Metro Manila",
+                "note": "A science museum in J. Y. Campos Park, Bonifacio Global City, with more than 250 exhibits across five galleries."
             },
             {
                 "place": "Ermita, Manila",
                 "note": "Museo Pambata on Roxas Boulevard near Rizal Park."
             },
             {
-                "place": "Manila",
-                "note": "National Museum of Natural History, part of the National Museum complex."
+                "place": "National Museum of Natural History, Manila, Metro Manila",
+                "note": "Galleries on Philippine plants, animals and landscapes, best known for Lolong the giant saltwater crocodile. Entry is free."
             }
         ],
         "tips": [
@@ -2632,8 +2685,8 @@
                 "body": "The Philippine Educational Theater Association, better known as PETA, was founded on April 7, 1967, by Cecile Guidote-Alvarez. She meant it to be a vehicle for Philippine theater to play a role in the development of the country's people and society. PETA stages local and children's productions, adaptations of classic foreign plays and shows built around modern pop music, such as One More Chance, The Musical in 2024. In 2017 it received the Ramon Magsaysay Award. Its home is the PETA Theater Center on Eymard Drive, New Manila, Quezon City."
             },
             {
-                "heading": "Repertory Philippines, Makati",
-                "body": "Repertory Philippines was founded in March 1967 by five actors: Zenaida Amador, Carmen Barredo, Leo Martinez, Tony Mercado and Monina Mercado. Its first show was a Tagalog-language Miss Julie, but the company soon focused on English-language productions, many drawn from classic plays and Broadway musicals. Performers trained at Rep, including Lea Salonga and Monique Wilson, were cast in the original West End production of Miss Saigon in 1988. Since 2024 the company has performed at the Carlos P. Romulo Auditorium at RCBC Plaza in Makati, after more than two decades at the OnStage Theater in Greenbelt."
+                "heading": "Repertory Philippines, Quezon City",
+                "body": "Repertory Philippines was founded in March 1967 by five actors: Zenaida Amador, Carmen Barredo, Leo Martinez, Tony Mercado and Monina Mercado. Its first show was a Tagalog-language Miss Julie, but the company soon focused on English-language productions, many drawn from classic plays and Broadway musicals. Performers trained at Rep, including Lea Salonga and Monique Wilson, were cast in the original West End production of Miss Saigon in 1988. Its home since October 2024 is the REP Eastwood Theater, a former cinema in Eastwood City, Quezon City. For more than two decades it played at the OnStage Theater in Greenbelt, Makati."
             },
             {
                 "heading": "When to go",
@@ -2646,16 +2699,16 @@
         ],
         "where": [
             {
-                "place": "Pasay and Manila",
-                "note": "The Cultural Center of the Philippines and its resident companies."
+                "place": "Cultural Center of the Philippines, Pasay, Metro Manila",
+                "note": "Home of Tanghalang Pilipino, Ballet Philippines and other resident companies. The main building is under rehabilitation, with a public reopening targeted for early 2027."
             },
             {
                 "place": "New Manila, Quezon City",
                 "note": "The PETA Theater Center."
             },
             {
-                "place": "Makati, Metro Manila",
-                "note": "Repertory Philippines at RCBC Plaza."
+                "place": "REP Eastwood Theater, Quezon City, Metro Manila",
+                "note": "Repertory Philippines' home since October 2024, a former cinema in Eastwood City, where the company stages English-language plays and musicals."
             }
         ],
         "tips": [
@@ -2666,7 +2719,7 @@
         "faq": [
             {
                 "q": "Where can I watch a musical in Manila?",
-                "a": "At the Cultural Center of the Philippines, the PETA Theater Center in Quezon City or Repertory Philippines in Makati, among other venues."
+                "a": "At the Cultural Center of the Philippines, the PETA Theater Center in Quezon City or the REP Eastwood Theater in Quezon City, among other venues."
             },
             {
                 "q": "Are Manila theater shows in English or Filipino?",
@@ -2689,7 +2742,10 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Cultural_Center_of_the_Philippines",
             "https://en.wikipedia.org/wiki/Philippine_Educational_Theater_Association",
-            "https://en.wikipedia.org/wiki/Repertory_Philippines"
+            "https://en.wikipedia.org/wiki/Repertory_Philippines",
+            "https://mb.com.ph/2024/10/11/return-of-the-rep",
+            "https://tribune.net.ph/2026/12/04/a-diamond-year-for-repertory-philippines",
+            "https://www.tatlerasia.com/homes/architecture-design/cultural-center-of-the-philippines-rehabilitation-2026"
         ]
     },
     "mega-mall-shopping": {
@@ -2721,20 +2777,20 @@
         ],
         "where": [
             {
-                "place": "Pasay, Metro Manila",
-                "note": "SM Mall of Asia on Manila Bay."
+                "place": "SM Mall of Asia, Pasay, Metro Manila",
+                "note": "On reclaimed land along Manila Bay, with the Mall of Asia Eye Ferris wheel, an arena, an ice rink and a bayside music hall for sunset."
             },
             {
-                "place": "Mandaluyong, Metro Manila",
-                "note": "SM Megamall in Ortigas Center, by MRT-3."
+                "place": "SM Megamall, Mandaluyong, Metro Manila",
+                "note": "One of the country's largest malls, in Ortigas Center beside the MRT-3 Ortigas station, with an ice rink and IMAX in its Mega Fashion Hall."
             },
             {
-                "place": "San Juan, Metro Manila",
-                "note": "Greenhills tiangge and Pearl Center."
+                "place": "Greenhills Shopping Center, San Juan, Metro Manila",
+                "note": "Tiangge stalls for bargains and a dedicated Pearl Center. Check goods carefully and ask for receipts for pearls."
             },
             {
-                "place": "Manila",
-                "note": "Divisoria bargain district."
+                "place": "Divisoria, Manila, Metro Manila",
+                "note": "The city's bargain district, with Tutuban Center and 168 Shopping Mall among its stops. Go early, carry little and watch for pickpockets."
             }
         ],
         "tips": [
@@ -2802,16 +2858,16 @@
         ],
         "where": [
             {
-                "place": "Loboc, Bohol",
-                "note": "River paddles upstream to Busay Falls."
+                "place": "Loboc River, Loboc, Bohol",
+                "note": "Paddleboard trips usually head upstream to Busay Falls, with birding along the river and paddleboard yoga from some operators."
             },
             {
-                "place": "Cortes, Bohol",
-                "note": "Kayaking and paddleboarding on the Abatan River."
+                "place": "Abatan River, Cortes, Bohol",
+                "note": "Kayaks and paddleboards from the Abatan River Visitor Center through mangrove and nipa, with evening paddles for the river's fireflies."
             },
             {
-                "place": "El Nido, Palawan",
-                "note": "Calm lagoons in Bacuit Bay."
+                "place": "Bacuit Bay, El Nido, Palawan",
+                "note": "Sheltered lagoons in the bay suit calm-water paddling in fair weather, though they are better known for kayaking."
             }
         ],
         "tips": [
@@ -2879,12 +2935,12 @@
         ],
         "where": [
             {
-                "place": "Manila",
-                "note": "Sunset views along the Baywalk on Manila Bay."
+                "place": "Manila Baywalk, Manila, Metro Manila",
+                "note": "A two-kilometre public promenade on Manila Bay where residents walk, fish and gather as the sun goes down."
             },
             {
-                "place": "Loboc, Bohol",
-                "note": "Floating restaurant cruises toward Busay Falls."
+                "place": "Loboc River, Loboc, Bohol",
+                "note": "Floating restaurant cruises drift upriver toward Busay Falls with a buffet and often a cultural show on board."
             },
             {
                 "place": "Boracay, Aklan",
@@ -2957,20 +3013,20 @@
         ],
         "where": [
             {
-                "place": "Santa Rosa, Laguna",
-                "note": "Enchanted Kingdom, a theme park open since 1995."
+                "place": "Enchanted Kingdom, Santa Rosa, Laguna",
+                "note": "A theme park open since 1995 with nine themed zones, the Space Shuttle roller coaster and the Wheel of Fate Ferris wheel, close to the expressways south of Manila."
             },
             {
-                "place": "Pasay, Metro Manila",
-                "note": "Star City in the CCP Complex, with the Star Flyer roller coaster."
+                "place": "Star City, Pasay, Metro Manila",
+                "note": "An amusement park in the CCP Complex, reopened in 2022 after the 2019 fire, with the Star Flyer inverted roller coaster."
             },
             {
-                "place": "Tagaytay, Cavite",
-                "note": "Sky Ranch and its Sky Eye Ferris wheel above Taal Lake."
+                "place": "Sky Ranch Tagaytay, Tagaytay, Cavite",
+                "note": "The first Sky Ranch, opened in 2013 on the ridge above Taal Lake, home of the 63-metre Sky Eye."
             },
             {
-                "place": "San Fernando, Pampanga",
-                "note": "Sky Ranch Pampanga with the Pampanga Eye."
+                "place": "Sky Ranch Pampanga, San Fernando, Pampanga",
+                "note": "Opened in 2014 with the 65-metre Pampanga Eye, a compact park for a ride or two on a road trip."
             }
         ],
         "tips": [
@@ -3041,12 +3097,12 @@
                 "note": "Manila Ocean Park, behind the Quirino Grandstand on Manila Bay."
             },
             {
-                "place": "Cebu City, Cebu",
-                "note": "Cebu Ocean Park on the South Road Properties, with a 360-degree tunnel."
+                "place": "Cebu Ocean Park, Cebu City, Cebu",
+                "note": "On the South Road Properties beside a seaside mall, built around the Deep Tank Lagoon and its 360-degree viewing tunnel."
             },
             {
-                "place": "Morong, Bataan",
-                "note": "Ocean Adventure, an open-water marine park in the Subic Bay Freeport Zone."
+                "place": "Ocean Adventure, Morong, Bataan",
+                "note": "An open-water marine park at Camayan Point in the Subic Bay Freeport Zone. Its operator has had a long lease dispute, so check that it is open."
             }
         ],
         "tips": [
@@ -3081,7 +3137,8 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Manila_Ocean_Park",
             "https://en.wikipedia.org/wiki/Cebu_Ocean_Park",
-            "https://en.wikipedia.org/wiki/Ocean_Adventure"
+            "https://en.wikipedia.org/wiki/Ocean_Adventure",
+            "https://tribune.net.ph/2026/03/19/subic-marine-firm-turns-p239m-claims-into-shares"
         ]
     },
     "water-parks": {
@@ -3113,16 +3170,16 @@
         ],
         "where": [
             {
-                "place": "Mabalacat, Pampanga",
-                "note": "Aqua Planet in the Clark Freeport Zone, with 38 slides and two wave pools."
+                "place": "Aqua Planet, Mabalacat, Pampanga",
+                "note": "In the Clark Freeport Zone, with 38 slides and two wave pools, one for children and one for adults."
             },
             {
                 "place": "Ermita, Manila",
                 "note": "Manila Ocean Park and its water park on Manila Bay."
             },
             {
-                "place": "Calamba, Laguna",
-                "note": "Hot spring resort pools in Pansol, Bucal and Bagong Kalsada."
+                "place": "Pansol, Calamba, Laguna",
+                "note": "The heart of Calamba's hot spring resort pools, with about 700 resorts counted in 2009 and more in Bucal and Bagong Kalsada."
             }
         ],
         "tips": [
@@ -3173,7 +3230,7 @@
             },
             {
                 "heading": "Where to ride",
-                "body": "The CamSur Watersports Complex in Pili, Camarines Sur, opened in 2006 inside the provincial capitol complex in barangay Cadlan, and became a popular destination for watersport fans. Pili is just outside Naga, so it pairs well with a trip to Caramoan's beaches or Mount Isarog.\n\nCloser to Manila, Calamba in Laguna has a water sports park in Canlubang where riders can try cable wakeboarding as a day trip from the city, and combine it with the hot spring resorts of Pansol and Bucal on the same weekend."
+                "body": "The CamSur Watersports Complex in Pili, Camarines Sur, opened in 2006 inside the provincial capitol complex in barangay Cadlan, and became a popular destination for watersport fans. Pili is just outside Naga, so it pairs well with a trip to Caramoan's beaches or Mount Isarog.\n\nIn northern Luzon, the Quirino Watersports Complex in Cabarroguis, Quirino, hosted the 2nd Quirino Invitational Wakeboarding Competition during the Panagdadapun Festival in 2024. Republic Wakepark in Nuvali, Calamba, which opened in 2012, closed for good in April 2021."
             },
             {
                 "heading": "The gear",
@@ -3190,12 +3247,12 @@
         ],
         "where": [
             {
-                "place": "Pili, Camarines Sur",
-                "note": "The CamSur Watersports Complex, open since 2006 in the provincial capitol complex."
+                "place": "CamSur Watersports Complex, Pili, Camarines Sur",
+                "note": "A cable wakeboarding park opened in 2006 in the provincial capitol complex in barangay Cadlan, just outside Naga. Check that it is running before you go."
             },
             {
-                "place": "Calamba, Laguna",
-                "note": "Cable wakeboarding in Canlubang, a day trip from Manila."
+                "place": "Quirino Watersports Complex, Cabarroguis, Quirino",
+                "note": "A cable park on government land that hosted the 2nd Quirino Invitational Wakeboarding Competition during the Panagdadapun Festival in 2024."
             }
         ],
         "tips": [
@@ -3206,7 +3263,7 @@
         "faq": [
             {
                 "q": "Where can I try wakeboarding in the Philippines?",
-                "a": "At cable parks such as the CamSur Watersports Complex in Pili, Camarines Sur, and in Calamba, Laguna."
+                "a": "At cable parks such as the CamSur Watersports Complex in Pili, Camarines Sur, and the Quirino Watersports Complex in Cabarroguis, Quirino."
             },
             {
                 "q": "Do I need my own gear?",
@@ -3231,7 +3288,9 @@
             "https://en.wikipedia.org/wiki/Wakeboarding",
             "https://en.wikipedia.org/wiki/Pili,_Camarines_Sur",
             "https://en.wikipedia.org/wiki/Calamba,_Laguna",
-            "https://en.wikipedia.org/wiki/Camarines_Sur"
+            "https://en.wikipedia.org/wiki/Camarines_Sur",
+            "https://www.gmanetwork.com/entertainment/showbiznews/republic-wakepark-in-nuvali-closes-permanently/76209/",
+            "https://tribune.net.ph/2024/09/28/quirino-celebrates-25th-panagdadapun-festival"
         ]
     },
     "spa-wellness": {
@@ -3263,8 +3322,8 @@
                 "note": "Town named for its hot spring baths, built by 1589, on the slopes of Mount Makiling."
             },
             {
-                "place": "Calamba, Laguna",
-                "note": "Hot spring resorts in Pansol, Bucal and Bagong Kalsada."
+                "place": "Pansol, Calamba, Laguna",
+                "note": "Barangay at the foot of Mount Makiling, by the Los Banos border, known for its hot spring pools. Most of Calamba's roughly 1,400 resorts are private, and more line Bucal and Bagong Kalsada."
             },
             {
                 "place": "Mount Banahaw, Quezon",
@@ -3303,7 +3362,9 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Hilot",
             "https://en.wikipedia.org/wiki/Los_Ba%C3%B1os,_Laguna",
-            "https://en.wikipedia.org/wiki/Calamba,_Laguna"
+            "https://en.wikipedia.org/wiki/Calamba,_Laguna",
+            "https://mb.com.ph/2021/5/31/calamba-private-hot-spring-resorts-still-not-allowed-to-reopen",
+            "https://en.wikipedia.org/wiki/Pansol"
         ]
     },
     "agritourism": {
@@ -3335,16 +3396,16 @@
         ],
         "where": [
             {
-                "place": "La Trinidad, Benguet",
-                "note": "Strawberry fields of the Philippines, with rose gardens in Bahong."
+                "place": "La Trinidad Strawberry Farm, La Trinidad, Benguet",
+                "note": "Strawberry fields on Benguet State University land where visitors pick their own berries, busiest from December to February and in summer. The town's rose gardens are in Bahong."
             },
             {
-                "place": "Guimaras",
-                "note": "Mango Capital of the Philippines, with the Manggahan Festival in May."
+                "place": "Guimaras National Crop Research, Development and Production Support Center, Jordan, Guimaras",
+                "note": "Bureau of Plant Industry mango centre in San Miguel, with old mother trees, briefings for walk-in visitors, visits to mango orchards and grafted seedlings for sale."
             },
             {
-                "place": "Manolo Fortich, Bukidnon",
-                "note": "Pineapple plantations on the Bukidnon plateau."
+                "place": "Camp Phillips, Manolo Fortich, Bukidnon",
+                "note": "Pineapple fields of Del Monte around Camp Phillips, the plantation that made Manolo Fortich known to visitors before its adventure parks."
             }
         ],
         "tips": [
@@ -3380,7 +3441,12 @@
             "https://en.wikipedia.org/wiki/Agritourism",
             "https://en.wikipedia.org/wiki/La_Trinidad,_Benguet",
             "https://en.wikipedia.org/wiki/Guimaras",
-            "https://en.wikipedia.org/wiki/Bukidnon"
+            "https://en.wikipedia.org/wiki/Bukidnon",
+            "https://hortidaily.com/article/9716102/philippines-agri-tourism-boosting-benguet-strawberry-industry",
+            "https://en.wikipedia.org/wiki/La_Trinidad_Strawberry_Farm",
+            "https://buplant.da.gov.ph/?p=87",
+            "https://www.da.gov.ph/?p=8910",
+            "https://tribune.net.ph/2024/08/25/blown-away-by-bukidnon"
         ]
     },
     "rock-climbing": {
@@ -3412,12 +3478,12 @@
         ],
         "where": [
             {
-                "place": "Rodriguez, Rizal",
-                "note": "Montalban Gorge in the Pamitinan Protected Landscape, about 34 kilometres from Manila."
+                "place": "Montalban Gorge, Rodriguez, Rizal",
+                "note": "Gorge in the Pamitinan Protected Landscape, about 34 kilometres from Manila."
             },
             {
-                "place": "Toledo, Cebu",
-                "note": "Sport climbing crags on the limestone cliffs of Cantabaco and Poog."
+                "place": "Cantabaco, Toledo, Cebu",
+                "note": "Sport climbing crags on the limestone cliffs of Cantabaco, with more at Poog."
             }
         ],
         "tips": [
@@ -3488,8 +3554,12 @@
                 "note": "Island where parasailing is among the listed beach activities."
             },
             {
-                "place": "Malay, Aklan",
-                "note": "Mainland town for flights and boats to Boracay."
+                "place": "Mactan Island, Lapu-Lapu, Cebu",
+                "note": "Lapu-Lapu City regulates parasailing, jet skis and banana boats off Mactan under its aqua sports rules, which keep rides away from swimmers and marine sanctuaries. Ask the city tourism office for certified operators."
+            },
+            {
+                "place": "Subic Bay Freeport Zone, Zambales",
+                "note": "The Subic Bay Metropolitan Authority promotes the bay as an ideal spot for water sports such as parasailing, kayaking and jet skiing, with yacht racing its best-known event."
             }
         ],
         "tips": [
@@ -3523,7 +3593,9 @@
         ],
         "sources": [
             "https://en.wikipedia.org/wiki/Parasailing",
-            "https://en.wikipedia.org/wiki/Boracay"
+            "https://en.wikipedia.org/wiki/Boracay",
+            "https://philstar.com/metro-cebu/2011/04/15/676237/lapu-lapu-regulate-operation-jetskis-etc",
+            "https://www.mysubicbay.com.ph/news/2013/09/04/the-ninoy-aquino-regatta-in-subic-bay"
         ]
     },
     "horseback-riding": {
@@ -3559,8 +3631,8 @@
         ],
         "where": [
             {
-                "place": "Baguio, Benguet",
-                "note": "Wright Park, known for pony rides led by Ibaloi handlers."
+                "place": "Wright Park, Baguio, Benguet",
+                "note": "Wooded park in barangay Lualhati, near The Mansion, known for horse rides led by pony boys, many of them Ibaloi handlers."
             },
             {
                 "place": "Boracay, Aklan",
@@ -3571,8 +3643,8 @@
                 "note": "Tanay Rodeo Festival, every third week of January."
             },
             {
-                "place": "Masbate",
-                "note": "Cattle province with a rodeo festival every summer."
+                "place": "Grand Rodeo Arena, Masbate City, Masbate",
+                "note": "Described as the country's only permanent rodeo arena, home of the Rodeo Masbateño festival each April, with lassoing, wrestling, bull riding and a traditional cattle drive."
             }
         ],
         "tips": [
@@ -3610,7 +3682,8 @@
             "https://en.wikipedia.org/wiki/Masbate",
             "https://en.wikipedia.org/wiki/Tanay,_Rizal",
             "https://en.wikipedia.org/wiki/Bukidnon",
-            "https://en.wikipedia.org/wiki/Agritourism"
+            "https://en.wikipedia.org/wiki/Agritourism",
+            "https://philstar.com/lifestyle/travel-and-tourism/2016/04/07/1570437/masbate-cowboy-country/amp"
         ]
     },
     "ziplining": {
@@ -3625,7 +3698,7 @@
             },
             {
                 "heading": "Manolo Fortich, Bukidnon",
-                "body": "Manolo Fortich calls itself the Adventure Capital of Bukidnon. In barangay Dahilayan, in a town whose southern edge reaches the Mount Kitanglad range, an adventure park is known for its single and dual ziplines, and its dual line has been described as the longest in Asia. The park also has drop zones, a sky tower jump and a canopy glider, and the barangay has a forest camp. Mount Kitanglad's forests and wildlife are part of the draw, and the town also holds the yearly Banog-Banog Festival. The climate here is wet, with a moderate dry season, so pack rain gear."
+                "body": "Manolo Fortich calls itself the Adventure Capital of Bukidnon. In barangay Dahilayan, in a town whose southern edge reaches the Mount Kitanglad range, Dahilayan Adventure Park, opened in 2009, is known for its single and dual ziplines, and its dual line has been described as the longest in Asia. The park also has drop zones, a sky tower jump and a canopy glider, and the barangay has a forest camp. Mount Kitanglad's forests and wildlife are part of the draw, and the town also holds the yearly Banog-Banog Festival. The climate here is wet, with a moderate dry season, so pack rain gear."
             },
             {
                 "heading": "Danao, Bohol",
@@ -3642,12 +3715,16 @@
         ],
         "where": [
             {
-                "place": "Manolo Fortich, Bukidnon",
-                "note": "Barangay Dahilayan, known for its single and dual ziplines."
+                "place": "Dahilayan Adventure Park, Manolo Fortich, Bukidnon",
+                "note": "Park in Barangay Dahilayan, opened in September 2009, whose dual zipline has been described as the longest in Asia, with drop zones and a sky tower jump as well."
             },
             {
-                "place": "Danao, Bohol",
-                "note": "EAT Danao, a town-run adventure park with a gorge ride."
+                "place": "EAT Danao, Danao, Bohol",
+                "note": "Town-run adventure park on a 144-hectare site in Barangay Magtangtang, with a zipline across a deep river gorge, rafting, caving and climbing."
+            },
+            {
+                "place": "Seven Falls Zipline, Lake Sebu, South Cotabato",
+                "note": "Two-span ride of 1,160 metres over the town's seven waterfalls, about 180 metres up at its highest point, in use for more than a decade."
             }
         ],
         "tips": [
@@ -3682,7 +3759,9 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Zip_line",
             "https://en.wikipedia.org/wiki/Manolo_Fortich",
-            "https://en.wikipedia.org/wiki/Danao,_Bohol"
+            "https://en.wikipedia.org/wiki/Danao,_Bohol",
+            "https://tribune.net.ph/2024/08/25/blown-away-by-bukidnon",
+            "https://mindanews.com/business/2025/10/from-zipline-to-cable-car-south-cotabatos-7-falls-to-take-adventure-to-new-level/"
         ]
     },
     "golfing": {
@@ -3693,7 +3772,7 @@
         "sections": [
             {
                 "heading": "A long history",
-                "body": "British employees of the Manila Railway Company brought golf to Manila in 1886, during Spanish rule. By 1901 a nine-hole course near the railway station had opened, and from it grew the Manila Golf Club.\n\nThe Philippine Open was first played in 1913 in Caloocan and is counted as Asia's oldest national golf championship. Until 1928 only non-Filipinos could compete. In 1929 Larry Montes, a former caddie, became the first Filipino to play it, and he went on to win it many times. Dominga Capati became the first Filipino woman to compete in 1938. For decades the Open was so closely tied to one course in Mandaluyong that people called it by that club's name. In the 1990s the National Golf Association of the Philippines, which organises the Open, began taking it to courses in Baguio, Davao and Cavite as well."
+                "body": "British employees of the Manila Railway Company brought golf to Manila in 1886, during Spanish rule. By 1901 a nine-hole course near the railway station had opened, and from it grew the Manila Golf Club.\n\nThe Philippine Open was first played in 1913 in Caloocan and is counted as Asia's oldest national golf championship. Until 1928 only non-Filipinos could compete. In 1929 Larry Montes, a former caddie, became the first Filipino to play it, and he went on to win it many times. Dominga Capati became the first Filipino woman to compete in 1938. For decades the Open was so closely tied to Wack Wack Golf and Country Club in Mandaluyong that people called it by that club's name. In the 1990s the National Golf Association of the Philippines, which organises the Open, began taking it to courses in Baguio, Davao and Cavite as well, among them Camp John Hay in Baguio and Manila Southwoods and Riviera in Cavite."
             },
             {
                 "heading": "Filipino golfers",
@@ -3701,7 +3780,7 @@
             },
             {
                 "heading": "Where to play",
-                "body": "Metro Manila and the provinces just south of it, such as Cavite, have many courses, and a good number are private clubs with their own guest rules. Baguio is the classic highland golf town, cooler than the lowlands, and the course inside Camp John Hay, the former American reservation set aside in 1903, has been run by the Bases Conversion and Development Authority since January 2025. Iloilo and Davao have also hosted the Philippine Open. Ask your hotel how to arrange guest play, since rules differ from club to club."
+                "body": "Metro Manila and the provinces just south of it, such as Cavite, have many courses, and a good number are private clubs with their own guest rules. Baguio is the classic highland golf town, cooler than the lowlands, and the course inside Camp John Hay, the former American reservation set aside in 1903, has been run by the Bases Conversion and Development Authority since January 2025. In Iloilo, the course at Santa Barbara, laid out in 1907, is described as the oldest in the country. Ask your hotel how to arrange guest play, since rules differ from club to club."
             },
             {
                 "heading": "When to play",
@@ -3714,20 +3793,24 @@
         ],
         "where": [
             {
-                "place": "Baguio, Benguet",
-                "note": "Highland golf, including the course in Camp John Hay."
+                "place": "Camp John Hay Golf Course, Baguio, Benguet",
+                "note": "Jack Nicklaus-designed course among the pines of the old American camp, run by the BCDA since January 2025 and now open to the public rather than only to members."
             },
             {
-                "place": "Mandaluyong, Metro Manila",
-                "note": "Long-time home of the Philippine Open."
+                "place": "Wack Wack Golf and Country Club, Mandaluyong, Metro Manila",
+                "note": "Club on Shaw Boulevard founded in 1930, with East and West courses, that hosted more than half of all Philippine Open editions up to 1990. A membership club, so ask how guest play is arranged."
             },
             {
-                "place": "Cavite",
-                "note": "Province south of Manila where the Philippine Open was played in the 1990s."
+                "place": "Manila Southwoods Golf and Country Club, Carmona, Cavite",
+                "note": "Its Jack Nicklaus-designed Masters course has hosted the Philippine Open several times since 1993, including the Open's 2025 return and the November 2026 edition. Ask the club about guest play."
             },
             {
-                "place": "Iloilo City, Iloilo",
-                "note": "City with a long golf history that hosted the Philippine Open."
+                "place": "Riviera Golf Club, Silang, Cavite",
+                "note": "Two courses by Bernhard Langer and Fred Couples in the foothills below Tagaytay, host of the Philippine Open in 1998 and 2000. A membership club, so arrange guest play ahead."
+            },
+            {
+                "place": "Iloilo Golf and Country Club, Santa Barbara, Iloilo",
+                "note": "Course in the Santa Barbara hills laid out by British engineers in 1907 and described as the oldest in the Philippines. It grew from nine holes to 18 in 1958."
             }
         ],
         "tips": [
@@ -3762,7 +3845,15 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Golf_in_the_Philippines",
             "https://en.wikipedia.org/wiki/Philippine_Open_(golf)",
-            "https://en.wikipedia.org/wiki/Camp_John_Hay"
+            "https://en.wikipedia.org/wiki/Camp_John_Hay",
+            "https://wackwack.com/about/club-history/",
+            "https://www.philstar.com/sports/2018/01/17/1778588/100th-open-teeing-history",
+            "https://www.philstar.com/sports/2026/04/02/2518561/philippine-open-rises-global-prominence-international-series-elevation",
+            "https://philstar.com/sports/2025/01/06/2412277/homegrown-stars-daunting-masters-course-set-stage-philippine-open",
+            "https://businessmirror.com.ph/revamping-riviera-putting-the-courses-back-on-track/",
+            "https://mb.com.ph/2025/2/13/bcda-private-partners-open-camp-john-hay-to-public",
+            "https://cmpg.upv.edu.ph/heritage/iloilo-golf-and-country-club/",
+            "https://philstar.com/sports/2006/08/04/350950/toasting-rp146s-oldest-golf-course"
         ]
     },
     "staycations": {
@@ -3802,16 +3893,16 @@
                 "note": "Manila Bay city breaks with the ocean park, museums and sunsets."
             },
             {
-                "place": "Calamba, Laguna",
-                "note": "Hot spring resort pools in Pansol, Bucal and Bagong Kalsada."
+                "place": "Pansol, Calamba, Laguna",
+                "note": "Barangay at the foot of Mount Makiling known for its hot spring pools. Most of Calamba's roughly 1,400 resorts are private, and more cluster in Bucal and Bagong Kalsada."
             },
             {
-                "place": "Tagaytay, Cavite",
-                "note": "Ridge town with cool air and views of Taal Lake."
+                "place": "Sky Ranch, Tagaytay, Cavite",
+                "note": "Ridge-top amusement park beside the Taal Vista Hotel, with the 63-metre Sky Eye Ferris wheel looking out over Taal Lake and the volcano. Check the volcano's alert level first."
             },
             {
-                "place": "Tanay, Rizal",
-                "note": "Sierra Madre foothills about 54 kilometres from Manila."
+                "place": "Daranak Falls, Tanay, Rizal",
+                "note": "Waterfall in the Sierra Madre foothills, about two hours from Metro Manila, with a pool to jump into, picnic sheds and grilling stations. Day visits only; reservations are encouraged."
             }
         ],
         "tips": [
@@ -3850,7 +3941,10 @@
             "https://en.wikipedia.org/wiki/Calamba,_Laguna",
             "https://en.wikipedia.org/wiki/Sky_Ranch",
             "https://en.wikipedia.org/wiki/Tanay,_Rizal",
-            "https://en.wikipedia.org/wiki/Pamitinan_Protected_Landscape"
+            "https://en.wikipedia.org/wiki/Pamitinan_Protected_Landscape",
+            "https://mb.com.ph/2021/5/31/calamba-private-hot-spring-resorts-still-not-allowed-to-reopen",
+            "https://philstar.com/lifestyle/modern-living/2013/05/18/943243/all-eyes-sm-sky-ranch",
+            "https://mb.com.ph/2021/1/30/wishing-for-a-waterfall-for-the-weekend-daranak-falls-is-just-2-hours-away-from-metro-manila"
         ]
     },
     "jet-skiing": {
@@ -4031,7 +4125,7 @@
                 "note": "The longer route follows the river through the Sierra Madre to Pagsangahan, where it joins another tributary to form the Agos River."
             },
             {
-                "place": "Madalag, Aklan",
+                "place": "Timbaban River, Madalag, Aklan",
                 "note": "Trek and bamboo raft rides up the Timbaban River to a field of huge white boulders, arranged through the municipal tourism office."
             }
         ],
@@ -4097,20 +4191,20 @@
         ],
         "where": [
             {
-                "place": "Tanauan, Leyte",
-                "note": "Home of the National Skimboarding Competition since 2005, revived in 2016 after Typhoon Yolanda."
+                "place": "Bantay Dagat Area, Tanauan, Leyte",
+                "note": "Shore in Barangay Santo Niño that hosted the town's National Skimboarding Open from 2005. Local champions trained children here after Typhoon Yolanda, and the town revived the contest in 2016."
             },
             {
                 "place": "La Paz, San Narciso, Zambales",
                 "note": "Skimmers use the southern part of the beach, with a local group running contests for kids and adults."
             },
             {
-                "place": "Opol, Misamis Oriental",
-                "note": "Barangay Taboc has hosted skimboarding tournaments for riders from across Northern Mindanao."
+                "place": "Taboc, Opol, Misamis Oriental",
+                "note": "Barangay whose beach has hosted skimboarding tournaments for riders from Cagayan de Oro, Iligan and nearby provinces."
             },
             {
-                "place": "Mati, Davao Oriental",
-                "note": "Named by the Mindanao Skim Alliance's leader as his favorite place to skim."
+                "place": "Dahican Beach, Mati, Davao Oriental",
+                "note": "Seven-kilometre Pacific beach where the Amihan sa Dahican team runs a strict skimboarding school for local kids and has produced international contest winners."
             }
         ],
         "tips": [
@@ -4147,7 +4241,10 @@
             "https://pnatacloban.blogspot.com/2016/05/tanauan-leyte-rekindles-skimboarding.html",
             "https://www.sunstar.com.ph/more-articles/misamis-oriental-town-hosts-skimboarding-tourney",
             "https://naquem.blogspot.com/2017/02",
-            "https://en.wikipedia.org/wiki/Climate_of_the_Philippines"
+            "https://en.wikipedia.org/wiki/Climate_of_the_Philippines",
+            "https://samarnews.com/news2007/dec/f1417.htm",
+            "https://samarnews.com/news2012/jan/b482.htm",
+            "https://www.sunstar.com.ph/more-articles/the-wind-beneath-amihan-boys-feet-at-dahican"
         ]
     },
     "bioluminescent-plankton": {
@@ -4247,7 +4344,7 @@
                 "note": "Women-run bamboo rafts on a clear crater lake, with lunch on the raft and a view toward Lake Yambo."
             },
             {
-                "place": "Madalag, Aklan",
+                "place": "Timbaban River, Madalag, Aklan",
                 "note": "Bamboo balsas carry visitors up the Timbaban River toward its field of white boulders."
             },
             {
@@ -4322,16 +4419,16 @@
         ],
         "where": [
             {
-                "place": "Tibiao, Antique",
+                "place": "Tibiao River, Tibiao, Antique",
                 "note": "Tubing and kayaking on the boulder-strewn Tibiao River, with kawa hot baths and falls hikes in the same town."
             },
             {
-                "place": "Santa Cruz, Davao del Sur",
-                "note": "Whitewater tubing on the Sibulan River, run with trained guide-rescuers since at least 2005."
+                "place": "Sibulan River, Santa Cruz, Davao del Sur",
+                "note": "Whitewater tubing over numbered levels of rapids, run with trained guide-rescuers since at least 2005."
             },
             {
-                "place": "Cabadbaran, Agusan del Norte",
-                "note": "Tubing on the fast Cabadbaran River near Mount Hilong-hilong."
+                "place": "Cabadbaran River, Cabadbaran, Agusan del Norte",
+                "note": "Tubing on the fast river near Mount Hilong-hilong, a course of more than an hour. Ask the city tourism office who runs trips now."
             }
         ],
         "tips": [
@@ -4675,20 +4772,20 @@
         ],
         "where": [
             {
-                "place": "Daraga, Albay",
-                "note": "ATV tours from the Cagsawa ruins in Barangay Busay across lahar to Mayon's lava walls, outside the danger zone."
+                "place": "Cagsawa Ruins, Daraga, Albay",
+                "note": "Common starting point in Barangay Busay for Mayon ATV tours, from a 45-minute loop around the ruins to rides across lahar to the lava walls, outside the danger zone."
             },
             {
-                "place": "Legazpi City, Albay",
-                "note": "The Black Lava trail in Barangay Mabinit is one of the most popular Mayon ATV routes, closed during volcano alerts."
+                "place": "Black Lava Trail, Legazpi City, Albay",
+                "note": "One of the most popular Mayon ATV routes, in Barangay Mabinit, crossing a wall-like layer of debris from earlier eruptions. Closed during volcano alerts."
             },
             {
-                "place": "Capas, Tarlac",
-                "note": "4x4 rides from Barangay Santa Juliana across Pinatubo's lahar fields to the crater trek."
+                "place": "Santa Juliana, Capas, Tarlac",
+                "note": "Barangay where 4x4 rides set out on the 24 km run across Pinatubo's lahar fields before the walk to the crater lake."
             },
             {
-                "place": "Botolan, Zambales",
-                "note": "A yearly January to May Pinatubo season with 4x4 rides from Camp Kainomayan and a short trek to the lake."
+                "place": "Camp Kainomayan, Botolan, Zambales",
+                "note": "Jump-off near the Bucao River for Botolan's January to May Pinatubo season, with a two-hour 4x4 ride and a trek of about three kilometres to the lake."
             }
         ],
         "tips": [
@@ -4753,16 +4850,16 @@
         ],
         "where": [
             {
-                "place": "San Mateo, Rizal",
-                "note": "Timberland Heights, often called the country's mountain biking capital, with a purpose-built bike park opened in 2024."
+                "place": "Timberland Mountain Bike Park, San Mateo, Rizal",
+                "note": "Bike park inside Timberland Highlands Resort, opened in February 2024 with 12 graded flow trails, in the Timberland Heights hills often called the country's mountain biking capital."
             },
             {
                 "place": "Nuvali, Laguna",
                 "note": "About 27 km of mostly intermediate trails across fields and forest in the Santa Rosa, Calamba and Cabuyao area."
             },
             {
-                "place": "Doña Remedios Trinidad, Bulacan",
-                "note": "Rugged downhill trails used for the province's Lakbike enduro races."
+                "place": "Camachin, Doña Remedios Trinidad, Bulacan",
+                "note": "Barangay where the downhill stages of the province's Lakbike Festival enduro begin, run down to Barangay Talbak by nearly 300 racers in December 2025."
             }
         ],
         "tips": [
@@ -4836,8 +4933,8 @@
                 "note": "The waterfall reached on JEST's Camp Craft day course and on the bootcamp's third day."
             },
             {
-                "place": "Cebu",
-                "note": "A local bushcraft guild has run camps in the Babag range above Cebu City and in Sibonga."
+                "place": "Babag Range, Cebu City, Cebu",
+                "note": "Hills above Cebu City where the Camp Red Bushcraft and Survival Guild has held Philippine Independence bushcraft camps. The guild has also camped in Sibonga."
             }
         ],
         "tips": [
@@ -4889,7 +4986,7 @@
             },
             {
                 "heading": "Where to ride",
-                "body": "Silang, Cavite, on the Santa Rosa to Tagaytay road, is home to the Cleanfuel Motocross Park, a one-hectare track with five jumps and a separate flat track, opened in 2021 and built to the standards of the National Motorcycle Sports and Safety Association. Rental dirt bikes and coaching led by motocross champion Kenneth San Andres are available, in one-on-one or small group sessions.\n\nAntipolo, Rizal, has the KRB MX Speedway in Barangay Inarawan, where motocross veteran Mel Aquino runs training modules backed by Yamaha Philippines and MotoWorld.\n\nFor trail riding, Guimba in Nueva Ecija is the base for guided enduro tours on fire roads, riverbeds and mountain singletrack."
+                "body": "Silang, Cavite, on the Santa Rosa to Tagaytay road, is home to the Cleanfuel Motocross Park, a one-hectare track with five jumps and a separate flat track, opened in 2021 and built to the standards of the National Motorcycle Sports and Safety Association. Rental dirt bikes and coaching led by motocross champion Kenneth San Andres are available, in one-on-one or small group sessions.\n\nAntipolo, Rizal, has the KRB MX Speedway in Barangay Inarawan, where motocross veteran Mel Aquino runs training modules backed by Yamaha Philippines and MotoWorld.\n\nFor trail riding, Guimba in Nueva Ecija, home of the motorcycle shop The Trip Shop, is the base for guided enduro tours on fire roads, riverbeds and mountain singletrack."
             },
             {
                 "heading": "Best season",
@@ -4902,16 +4999,16 @@
         ],
         "where": [
             {
-                "place": "Silang, Cavite",
-                "note": "Cleanfuel Motocross Park near Tagaytay, with jumps, a flat track, rental bikes and coaching."
+                "place": "Cleanfuel Motocross Park, Silang, Cavite",
+                "note": "One-hectare track on the Santa Rosa to Tagaytay road, opened in 2021, with five jumps, a flat track, rental bikes and coaching led by champion Kenneth San Andres."
             },
             {
-                "place": "Antipolo, Rizal",
-                "note": "KRB MX Speedway in Barangay Inarawan, home to day-long off-road training modules."
+                "place": "KRB MX Speedway, Antipolo, Rizal",
+                "note": "Track in Barangay Inarawan where motocross veteran Mel Aquino runs day-long off-road training modules, with riding gear included."
             },
             {
-                "place": "Guimba, Nueva Ecija",
-                "note": "Base for guided two-day enduro tours over gravel roads, riverbeds and jungle trails."
+                "place": "The Trip Shop, Guimba, Nueva Ecija",
+                "note": "Motorcycle shop that ran guided two-day enduro tours of about 102 km over fire roads, a dry riverbed and jungle trails in 2018, with bikes and guides. Check that tours still run."
             }
         ],
         "tips": [
@@ -4975,12 +5072,12 @@
         ],
         "where": [
             {
-                "place": "Initao, Misamis Oriental",
-                "note": "Lasang Secret Adventure Park, with a treetop boardwalk, five hanging bridges and a zipline in an old-growth limestone forest."
+                "place": "Lasang Secret Adventure Park, Initao, Misamis Oriental",
+                "note": "Treetop boardwalk, five hanging bridges and a zipline in an old-growth limestone forest."
             },
             {
-                "place": "Murcia, Negros Occidental",
-                "note": "Mambukal Mountain Resort, with a canopy walk of hanging bridges, a zipline, hot springs and a large bat colony."
+                "place": "Mambukal Mountain Resort, Murcia, Negros Occidental",
+                "note": "Canopy walk of hanging bridges, a zipline, hot springs and a large bat colony."
             }
         ],
         "tips": [
@@ -5046,12 +5143,12 @@
         ],
         "where": [
             {
-                "place": "Danao, Bohol",
-                "note": "The Plunge canyon swing over a deep river gorge at EAT Danao, a town-run adventure park."
+                "place": "EAT Danao, Danao, Bohol",
+                "note": "Town-run adventure park whose Plunge is a canyon swing over a deep river gorge."
             },
             {
-                "place": "Sogod, Southern Leyte",
-                "note": "Agas-Agas Bridge, promoted for bungee jumping when it opened in 2009, with a zipline nearby."
+                "place": "Agas-Agas Bridge, Sogod, Southern Leyte",
+                "note": "Bridge promoted for bungee jumping when it opened in 2009, with a zipline nearby."
             }
         ],
         "tips": [
@@ -5121,8 +5218,8 @@
                 "note": "Bolted sport climbing crag with a guided recreational rappel of about 33 meters from a ledge above Area 5."
             },
             {
-                "place": "Danao, Bohol",
-                "note": "EAT Danao, a town-run adventure park, lists a 60-meter rappel among its activities."
+                "place": "EAT Danao, Danao, Bohol",
+                "note": "Town-run adventure park that lists a 60-meter rappel among its activities."
             }
         ],
         "tips": [
@@ -5188,24 +5285,20 @@
         ],
         "where": [
             {
-                "place": "Carcar, Cebu",
-                "note": "The vegetable highway in Guadalupe hosted the Veggie High downhill race and later a world qualifying race."
+                "place": "Guadalupe, Carcar, Cebu",
+                "note": "The vegetable highway in Barangay Guadalupe hosted the Veggie High downhill race and later the Veggie Hill world qualifying race of the Visayan Longboarding Trilogy."
             },
             {
-                "place": "Alegria, Surigao del Norte",
-                "note": "Rydelle's Hill in Barangay Ombong, a lit downhill track that hosted the 2026 national championship."
+                "place": "Rydelle's Hill, Alegria, Surigao del Norte",
+                "note": "Lit downhill track in Barangay Ombong, named after SEA Games medalist Rydelle Abarico, which hosted the national downhill championship in June 2026."
             },
             {
-                "place": "Nasipit, Agusan del Norte",
-                "note": "An international downhill race in Barangay Camagong, held during the Dunggo Festival in 2025."
+                "place": "Camagong, Nasipit, Agusan del Norte",
+                "note": "Barangay where the town held its first international downhill race in September 2025, during the Dunggo Festival."
             },
             {
-                "place": "Siquijor",
-                "note": "Hosted a freeride and traditional race as part of the Visayan Longboarding Trilogy."
-            },
-            {
-                "place": "Valencia, Negros Oriental",
-                "note": "Home of the ligiron and its races at Camp Lookout in Barangay Bongbong."
+                "place": "Camp Lookout, Valencia, Negros Oriental",
+                "note": "Camp in Barangay Bongbong that hosted the first organised ligiron race in 2013, in the home town of the wooden four-wheeled cart."
             },
             {
                 "place": "Banaue, Ifugao",
@@ -5274,20 +5367,20 @@
         ],
         "where": [
             {
-                "place": "Clark and Porac, Pampanga",
-                "note": "CM50 and the Miyamit Falls Trail Marathon follow an old Aeta footpath to Miyamit Falls."
+                "place": "Miyamit Falls, Porac, Pampanga",
+                "note": "Turnaround of CM50, which starts at the Clark Parade Grounds and follows an old Aeta footpath past Sitio Ebus. The Miyamit Falls Trail Marathon also runs to the falls."
             },
             {
-                "place": "Itogon, Benguet",
-                "note": "The Cordillera Mountain Ultra circles Mount Ugo every December."
+                "place": "Mount Ugo, Itogon, Benguet",
+                "note": "The Cordillera Mountain Ultra circles the mountain every December and finishes along the Agno River in Dalupirip."
             },
             {
                 "place": "Mount Pulag, Benguet",
                 "note": "The Pulag Ultra Trail runs distances up to 132 km on the national park's trails."
             },
             {
-                "place": "Rodriguez, Rizal",
-                "note": "Trails around Wawa Dam and Mount Parawagan, the weekend training ground for Manila runners."
+                "place": "Wawa Dam, Rodriguez, Rizal",
+                "note": "Trails around the dam and Mount Parawagan climb into the Sierra Madre, the weekend training ground for Manila runners."
             }
         ],
         "tips": [
@@ -5353,24 +5446,24 @@
         ],
         "where": [
             {
-                "place": "Carmona, Cavite",
-                "note": "The Barangay Lantic site, the main place near Manila for tandem flights in the amihan months."
+                "place": "Lantic, Carmona, Cavite",
+                "note": "Low ridge site found by pilots in 2009, the main place near Manila for tandem flights from November to May, with a big landing field. Mornings before 10 a.m. are calmest."
             },
             {
-                "place": "Binangonan and San Mateo, Rizal",
-                "note": "Two sites east of Manila with opposite seasons, so one of them is usually flyable."
+                "place": "Binangonan, Rizal",
+                "note": "Flying site east of Manila with wide views of Laguna de Bay, flown from mid-October to the end of May, with tandem flights of about 15 minutes."
             },
             {
-                "place": "Maasim, Sarangani",
-                "note": "Hill launches over Sarangani Bay, with a history of international competitions."
+                "place": "San Mateo, Rizal",
+                "note": "The rainy-season flying site near Manila, used from June to October, the opposite season to Binangonan. Thunderstorms can still cancel flights."
+            },
+            {
+                "place": "SAFII Ranch, Maasim, Sarangani",
+                "note": "Ranch in Sitio Seguil, Barangay Tinoto, with hill launches over Sarangani Bay. It hosted the first International Paragliding Accuracy Competition in 2014."
             },
             {
                 "place": "Lake Sebu, South Cotabato",
                 "note": "Daily tandem flights over the lake country, weather permitting."
-            },
-            {
-                "place": "Legazpi City, Albay",
-                "note": "A flying site that has hosted accuracy landing events."
             }
         ],
         "tips": [
@@ -5407,7 +5500,9 @@
             "https://philstar.com/sports/2012/11/30/877045/paragliding-season-launched-cavite",
             "https://flyappi.org/flight_site/763",
             "https://www.gmanetwork.com/news/lifestyle/travel/545889/paragliding-in-sarangani/story",
-            "https://primer.com.ph/blog/2020/03/06/5-ph-destinations-where-you-can-experience-paragliding/"
+            "https://primer.com.ph/blog/2020/03/06/5-ph-destinations-where-you-can-experience-paragliding/",
+            "https://www.gmanetwork.com/news/lifestyle/hobbiesandactivities/905047/paragliding-binangonan-rizal/story",
+            "https://mindanews.com/top-stories/2014/08/paragliding-pilots-from-taiwan-indonesia-rule-sarangani-contest/"
         ]
     },
     "skydiving": {
@@ -5435,12 +5530,12 @@
         ],
         "where": [
             {
-                "place": "Santa Fe, Bantayan Island, Cebu",
-                "note": "Tandem jumps from about 10,000 feet over the island, with beachfront landings at partner resorts."
+                "place": "Bantayan Airport, Santa Fe, Cebu",
+                "note": "Skydive Cebu's drop zone since jumps restarted from the new airport in March 2023: tandem jumps from about 10,000 feet, landing back at the airport or on a partner resort's beachfront."
             },
             {
-                "place": "Siquijor",
-                "note": "Drop zones at the island's airport in Cang-alwang, with tandem jumps and solo training courses."
+                "place": "Siquijor Airport, Siquijor, Siquijor",
+                "note": "Drop zone at the island's airport in Cang-alwang, with tandem jumps from about 9,000 to 13,000 feet and solo training courses."
             },
             {
                 "place": "Hagnaya Port, Cebu",
@@ -5508,12 +5603,12 @@
         ],
         "where": [
             {
-                "place": "Magalang, Pampanga",
-                "note": "Woodland Airpark, home of the Angeles City Flying Club; operations were grounded by CAAP in October 2025, so check its status."
+                "place": "Woodland Airpark, Magalang, Pampanga",
+                "note": "Home of the Angeles City Flying Club in Barangay Santa Maria, with a 450-metre grass runway. CAAP grounded its operations in October 2025 pending a safety audit, so check its status."
             },
             {
-                "place": "Mati City, Davao Oriental",
-                "note": "The Mindanao Saga Flying Club flies over the farms and coast from the old Mati airport site."
+                "place": "Old Mati Airport, Mati City, Davao Oriental",
+                "note": "The Mindanao Saga Flying Club flew intro flights over farms and the coast from a secured strip on the old airport site, arranged through the club or the mayor's office."
             },
             {
                 "place": "Mount Arayat, Pampanga",
@@ -5551,7 +5646,8 @@
             "https://philstar.com/cebu-lifestyle/2007/11/17/28034/flight-onboard-microlight",
             "https://www.gmanetwork.com/news/lifestyle/hobbiesandactivities/900634/want-an-ultralight-flying-experience-here-s-what-to-expect/story",
             "https://www.sunstar.com.ph/more-articles/in-the-skies-with-mindanao-saga-flying-club",
-            "https://avgeek.ph/caap-grounds-woodland-airpark-after-fatal-ultralight-aircraft-crash-in-tarlac-amid-weather-alert/"
+            "https://avgeek.ph/caap-grounds-woodland-airpark-after-fatal-ultralight-aircraft-crash-in-tarlac-amid-weather-alert/",
+            "https://www.caap.gov.ph/acting-sec-lopez-grounds-operations-of-air-operator-following-ultralight-aircraft-crash-in-tarlac/"
         ]
     },
     "helicopter-tours": {
@@ -5948,24 +6044,24 @@
         ],
         "where": [
             {
-                "place": "Porac, Pampanga",
-                "note": "The CIK-FIA homologated Pampanga International Circuit, run by City Kart Racing at Alviera."
+                "place": "Pampanga International Circuit, Porac, Pampanga",
+                "note": "CIK-FIA homologated circuit run by City Kart Racing inside the Sandbox park at Alviera, with a 1.39 km outer track and short and long layouts."
             },
             {
-                "place": "Carmona, Cavite",
-                "note": "The Carmona Racing Circuit, a karting and motorbike track since 1990."
+                "place": "Carmona Racing Circuit, Carmona, Cavite",
+                "note": "Karting and motorbike track in Barangay Bancal since 1990, with a long course of 1.38 km and 15 turns after its 2019 renovation."
             },
             {
-                "place": "Quezon City",
-                "note": "EKartRaceway, an indoor electric kart track at SM City North EDSA."
+                "place": "EKartRaceway, Quezon City, Metro Manila",
+                "note": "Indoor track at SM City North EDSA, opened in 2022, which calls itself the country's first all-electric go-kart track."
             },
             {
-                "place": "Taytay, Rizal",
-                "note": "Drift Motor Speedway, an indoor track with driving courses."
+                "place": "Drift Motor Speedway, Taytay, Rizal",
+                "note": "Full indoor kart track with driving courses at the Valley Fair Town Center mall."
             },
             {
-                "place": "Dagupan, Pangasinan",
-                "note": "MadKart, an electric kart track with a 500 m, 15-corner layout."
+                "place": "MadKart, Dagupan, Pangasinan",
+                "note": "Electric kart track with a 500 m, 15-corner layout, one of the karting options for drivers north of Manila."
             }
         ],
         "tips": [
@@ -6034,8 +6130,8 @@
                 "note": "Outdoor paintball at Global Gutz, with gear rental and a family package."
             },
             {
-                "place": "Puerto Galera, Oriental Mindoro",
-                "note": "Extreme Sports Philippines pairs a paintball field with a go-kart track."
+                "place": "Extreme Sports Philippines, Puerto Galera, Oriental Mindoro",
+                "note": "Paintball field in the Santo Niño area that mixes natural and artificial cover, beside a go-kart track. Confirm it is still running before you go."
             },
             {
                 "place": "Subic Bay Freeport, Zambales",
@@ -6109,8 +6205,8 @@
                 "note": "Armscor's store and indoor range, with walk-in packages and certified range officers."
             },
             {
-                "place": "Quezon City",
-                "note": "The P.B. Dionisio indoor range, open since 1997, near the Amoranto Sports Complex."
+                "place": "P.B. Dionisio range, Quezon City, Metro Manila",
+                "note": "Indoor range open since 1997, near the Amoranto Sports Complex."
             }
         ],
         "tips": [
@@ -6499,20 +6595,24 @@
                 "note": "The Destileria Limtuaco Museum, with guided tours and an optional tasting."
             },
             {
-                "place": "Calamba, Laguna",
-                "note": "Full Circle Craft Distillers, makers of ARC gin, with weekend public tours."
+                "place": "Full Circle Craft Distillers, Calamba, Laguna",
+                "note": "Makers of ARC gin and vodka since 2018, with public tours on Saturday afternoons and private group tours on request."
             },
             {
-                "place": "Baguio City, Benguet",
-                "note": "Baguio Craft Brewery, brewing on site along Marcos Highway since 2014."
+                "place": "Baguio Craft Brewery, Baguio, Benguet",
+                "note": "Brewing on site along Marcos Highway since 2014, with a tasting room and a beer line named after the worlds of Ifugao mythology."
             },
             {
-                "place": "Tagaytay City, Cavite",
-                "note": "Papa Bolo, a brewpub with its own beers and countryside views."
+                "place": "Papa Bolo, Tagaytay, Cavite",
+                "note": "Three-storey brewpub opened in June 2022 across from Sky Ranch on the Tagaytay-Nasugbu Highway, pouring its own beers such as the Piña Niña pineapple ale."
             },
             {
-                "place": "San Juan and Makati, Metro Manila",
-                "note": "Small-batch brewpubs such as El Deposito and Nipa Brew."
+                "place": "El Deposito Brewery, San Juan, Metro Manila",
+                "note": "Small-batch neighbourhood brewery and taproom with no kitchen of its own; patrons order food in from nearby cafes and an oyster bar."
+            },
+            {
+                "place": "Nipa Brew, Makati, Metro Manila",
+                "note": "Taproom on Kamagong Street, opened in 2018, pouring its own craft beers such as Tropic Haze along with guest beers from other breweries."
             }
         ],
         "tips": [
@@ -6550,7 +6650,10 @@
             "https://www.traveling-up.com/the-tasting-room-at-baguio-craft-brewery",
             "https://www.tatlerasia.com/dining/drinks/best-brewpubs-ph",
             "https://en.wikipedia.org/wiki/San_Miguel_Brewery",
-            "https://en.wikipedia.org/wiki/Legal_drinking_age"
+            "https://en.wikipedia.org/wiki/Legal_drinking_age",
+            "https://mb.com.ph/2022/06/15/papa-bolo-tagaytays-newest-brewpub-is-a-must-visit-heres-why/",
+            "https://www.philstar.com/lifestyle/sunday-life/2022/08/14/2202479/whats-brewing-tagaytay",
+            "https://philstarlife.com/living/526618-nipa-brew-craft-beers-pinoys"
         ]
     },
     "tarsier-watching": {
@@ -6578,16 +6681,16 @@
         ],
         "where": [
             {
-                "place": "Corella, Bohol",
-                "note": "The Philippine Tarsier Foundation's sanctuary in Barangay Canapnapan, with a briefing and a guided forest trail."
+                "place": "Philippine Tarsier Sanctuary, Corella, Bohol",
+                "note": "The Philippine Tarsier Foundation's forest sanctuary at Km 14 in Barangay Canapnapan, about 14 km from Tagbilaran City, with a briefing and a guided forest trail."
             },
             {
                 "place": "Bilar, Bohol",
                 "note": "Named in 2026 reporting as the site of Bohol's second major tarsier sanctuary. Confirm visiting arrangements with the provincial tourism office."
             },
             {
-                "place": "Tupi, South Cotabato",
-                "note": "Tarsier sanctuary in Barangay Linan on Mount Matutum. Visits are scheduled ahead through the protected area staff."
+                "place": "Linan, Tupi, South Cotabato",
+                "note": "Tarsier sanctuary on the slopes of Mount Matutum, inside the Mt. Matutum Protected Landscape. Visits are scheduled ahead with the protected area staff, and visitors are asked to plant a tree."
             }
         ],
         "tips": [
@@ -6757,8 +6860,8 @@
         ],
         "where": [
             {
-                "place": "Morong, Bataan",
-                "note": "The Pawikan Conservation Center, developed in 2004, and its yearly Pawikan Festival release."
+                "place": "Pawikan Conservation Center, Morong, Bataan",
+                "note": "Centre developed in 2004 by the group Bantay Pawikan with the provincial government, where the town holds its yearly Pawikan Festival hatchling release."
             },
             {
                 "place": "Sitio Fuerte, Morong, Bataan",
@@ -6769,12 +6872,12 @@
                 "note": "Community hatchery where visitors can tour, join releases from September to March and adopt a nest."
             },
             {
-                "place": "San Vicente, Palawan",
-                "note": "LAMAVE runs night patrols and two hatcheries in Santo Niño, with volunteers joining the patrols."
+                "place": "Santo Niño, San Vicente, Palawan",
+                "note": "LAMAVE runs night patrols and two hatcheries in this barangay, and volunteers can join the patrols."
             },
             {
-                "place": "Baler, Aurora",
-                "note": "DENR and the town environment office monitor green turtle nests on Baler Bay. Ask them about releases."
+                "place": "Baler Bay, Baler, Aurora",
+                "note": "DENR staff and the town environment office monitor green turtle nests on the bay's shore and release hatchlings into the bay. Ask them about releases."
             }
         ],
         "tips": [
@@ -6855,12 +6958,12 @@
                 "note": "Bakhawan Eco-Park, about 220 hectares of replanted mangroves with a 1.3 km bamboo trail and a watchtower."
             },
             {
-                "place": "Del Carmen, Surigao del Norte",
-                "note": "Ramsar-listed mangrove reserve on Siargao with municipal boat tours and a view deck."
+                "place": "Del Carmen Mangrove Forest, Del Carmen, Surigao del Norte",
+                "note": "Ramsar-listed mangrove forest on Siargao, about 4,871 hectares, with municipal boat tours to a view deck, often combined with Sugba Lagoon."
             },
             {
-                "place": "Las Piñas and Parañaque, Metro Manila",
-                "note": "Wetland park on Manila Bay with mangroves and migratory birds. Guided group treks by permit only."
+                "place": "Las Piñas-Parañaque Wetland Park, Metro Manila",
+                "note": "Ramsar wetland on Manila Bay, made up of Long Island in Las Piñas and Freedom Island in Parañaque, with mangroves and migratory birds. Guided group treks by permit only."
             },
             {
                 "place": "Banacon Island, Bohol",
@@ -7266,24 +7369,24 @@
         ],
         "where": [
             {
-                "place": "Baras, Rizal",
-                "note": "Masungi Georeserve, with ranger-led Discovery, Legacy and Origin trails over limestone karst."
+                "place": "Masungi Georeserve, Baras, Rizal",
+                "note": "Ranger-led Discovery, Legacy and Origin trails over limestone karst. Visits are requested through the georeserve's own website before you go."
             },
             {
-                "place": "Carmen, Bohol",
-                "note": "Chocolate Hills viewpoint, the best-known geosite of the Bohol Island UNESCO Global Geopark."
+                "place": "Chocolate Hills Viewpoint, Carmen, Bohol",
+                "note": "The best-known geosite of the Bohol Island UNESCO Global Geopark, over cone-shaped hills formed from ancient coral reefs. Sagbayan has a second listed viewpoint."
             },
             {
-                "place": "Loon, Bohol",
-                "note": "Coastal Geomorphic Conservation Park, a geosite with a coral garden."
+                "place": "Loon Coastal Geomorphic Conservation Park, Loon, Bohol",
+                "note": "Listed geosite on the coast of Loon, with a coral garden."
             },
             {
-                "place": "Maribojoc, Bohol",
-                "note": "Uplifted marine terrace, a geosite on the island's west coast."
+                "place": "Maribojoc Uplifted Marine Terrace, Maribojoc, Bohol",
+                "note": "Listed geosite on the island's west coast, an old seabed terrace raised above the shore. Baclayon has another set of ancient uplifted terraces."
             },
             {
-                "place": "Anda, Bohol",
-                "note": "Cabagnow and Combento cave pools and Lamanok Point, all listed geopark sites."
+                "place": "Cabagnow Cave Pool, Anda, Bohol",
+                "note": "Cave pool listed as a geosite of the Bohol geopark. The Combento Cave Pool and Lamanok Point in the same town are listed too."
             },
             {
                 "place": "Danajon Bank, northern Bohol",
@@ -7361,28 +7464,24 @@
         ],
         "where": [
             {
-                "place": "Sibalom, Antique",
-                "note": "Sibalom Natural Park, where Rafflesia speciosa was found on Mount Porras. The flower is the park's symbol."
-            },
-            {
-                "place": "Miagao, Iloilo",
-                "note": "Mountain barangays on the southern foothills of Sibalom Natural Park, where Rafflesia speciosa blooms have been photographed."
+                "place": "Sibalom Natural Park, Sibalom, Antique",
+                "note": "Park where Rafflesia speciosa was first found on Mount Porras; the flower is its symbol. A 2021 bloom was reported in upland Barangay Bad-as, and more open in the rainy season."
             },
             {
                 "place": "Mount Banahaw, Quezon",
                 "note": "Guided hikes have found Rafflesia philippensis on its steep forest slopes."
             },
             {
-                "place": "Calanasan, Apayao",
-                "note": "Rafflesia cf. leonardi and Rafflesia lagascae recorded in the Biosphere Reserve of the yApayaos. Coordinate with the DENR first."
+                "place": "Biosphere Reserve of the yApayaos, Calanasan, Apayao",
+                "note": "Rafflesia cf. leonardi and Rafflesia lagascae were recorded here during survey work in 2025 and 2026. Coordinate with the DENR in Calanasan first."
             },
             {
                 "place": "Mount Hamiguitan, Davao Oriental",
                 "note": "World Heritage wildlife sanctuary with a pygmy forest and endemic pitcher plants."
             },
             {
-                "place": "Narra, Palawan",
-                "note": "Mount Victoria, home of Attenborough's pitcher plant. Not generally open without special permission."
+                "place": "Mount Victoria, Narra, Palawan",
+                "note": "Home of Attenborough's pitcher plant, around the summit. Not generally open without special permission."
             }
         ],
         "tips": [
@@ -7421,7 +7520,8 @@
             "https://mb.com.ph/2026/05/27/blooming-rafflesia-enriches-apayaos-biosphere-reserve",
             "https://en.wikipedia.org/wiki/Rafflesia_speciosa",
             "https://en.wikipedia.org/wiki/Mount_Hamiguitan",
-            "https://en.wikipedia.org/wiki/Mount_Victoria_(Palawan)"
+            "https://en.wikipedia.org/wiki/Mount_Victoria_(Palawan)",
+            "https://mb.com.ph/2021/09/24/rare-form-of-worlds-biggest-flower-found-in-antique-town"
         ],
         "match": [
             "rafflesia",
@@ -7455,12 +7555,16 @@
         ],
         "where": [
             {
-                "place": "Island Garden City of Samal, Davao del Norte",
-                "note": "Monfort Bat Sanctuary, a fenced cave colony of fruit bats viewed from outside its five entrances."
+                "place": "Monfort Bat Sanctuary, Island Garden City of Samal, Davao del Norte",
+                "note": "A fenced cave colony of Geoffroy's rousette fruit bats, viewed from outside its five entrances. Evening visits are by appointment in small groups."
             },
             {
                 "place": "Subic Bay Freeport Zone, Zambales",
                 "note": "Forest roost of large and golden-crowned flying foxes. Watch only from a distance."
+            },
+            {
+                "place": "Mambukal Resort and Wildlife Sanctuary, Murcia, Negros Occidental",
+                "note": "Provincial resort in Barangay Minoyan where endangered golden-crowned flying foxes roost; monitoring counted them rising from 84 to 360. Never tap trees to wake them, above all from February to August."
             }
         ],
         "tips": [
@@ -7498,7 +7602,10 @@
             "https://en.wikipedia.org/wiki/Giant_golden-crowned_flying_fox",
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC5658557",
             "https://news.mongabay.com/2020/04/in-the-philippines-boracay-flying-foxes-are-going-going-gone/",
-            "https://newsinfo.inquirer.net/2002358/in-negros-public-told-not-to-harm-endangered-bats"
+            "https://newsinfo.inquirer.net/2002358/in-negros-public-told-not-to-harm-endangered-bats",
+            "https://www.philstar.com/region/2014/05/24/1326786/worlds-largest-bat-species-found-only-mambukal-resort",
+            "https://mb.com.ph/2021/12/02/negocc-reopens-mambukal-resort-after-almost-2-years",
+            "https://www.negros-occ.gov.ph/news/flying-fox-conservation-forum-in-mambukal/"
         ],
         "match": [
             "bat sanctuary",
@@ -7533,20 +7640,20 @@
         ],
         "where": [
             {
-                "place": "Baras, Rizal",
-                "note": "Masungi Georeserve's Legacy Trail, where visitors join forest restoration with the georeserve's team."
+                "place": "Masungi Georeserve, Baras, Rizal",
+                "note": "On the Legacy Trail, guests take part in the georeserve's ongoing forest restoration with its team. Visits are requested through its own website."
             },
             {
                 "place": "New Buswang, Kalibo, Aklan",
                 "note": "Bakhawan Eco-Park, a replanted mangrove forest whose community managers run tree-growing activities."
             },
             {
-                "place": "Del Carmen, Surigao del Norte",
-                "note": "Community mangrove nursery and planting in a Ramsar-listed mangrove reserve. Ask the tourism office."
+                "place": "Del Carmen Mangrove Forest, Del Carmen, Surigao del Norte",
+                "note": "The people's organization KAMAMANA, formed in 2011, runs a nursery and plants mangroves in this Ramsar-listed forest. Ask the municipal tourism office about joining."
             },
             {
-                "place": "Tupi, South Cotabato",
-                "note": "Visitors to the Mount Matutum tarsier sanctuary are asked to plant a tree, with seedlings from the town."
+                "place": "Linan, Tupi, South Cotabato",
+                "note": "Visitors to the Mount Matutum tarsier sanctuary in this barangay are asked to plant a tree, with seedlings from the municipal environment office. Visits are scheduled ahead."
             }
         ],
         "tips": [

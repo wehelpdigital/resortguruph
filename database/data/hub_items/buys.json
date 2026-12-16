@@ -24,19 +24,15 @@
         ],
         "where": [
             {
-                "place": "Taboan Public Market, Cebu City",
+                "place": "Taboan Public Market, Cebu City, Cebu",
                 "note": "Cebu City's public market for local delicacies, best known for dried fish. Shopping guides recommend it for buying dried mangoes in bulk."
             },
             {
-                "place": "Pasalubong centers, Cebu City",
+                "place": "Pasalubong centers, Cebu City, Cebu",
                 "note": "Shamrock near Fuente Osmeña and the Islands Souvenirs branches sell dried mangoes in gift-ready packaging."
             },
             {
-                "place": "Mandaue City",
-                "note": "7D runs a factory outlet in the city, according to local shopping guides, handy for buying straight from the maker."
-            },
-            {
-                "place": "Mactan-Cebu International Airport",
+                "place": "Mactan-Cebu International Airport, Lapu-Lapu City, Cebu",
                 "note": "Souvenir shops in Terminals 1 and 2 stock brands such as 7D and Philippine Brand. Good for a last-minute box, though town shops have more choice."
             }
         ],
@@ -71,7 +67,8 @@
             "https://www.tesda.gov.ph/Downloadables/CS/CS-Mango%20Processing%20Level%20II%20v2.pdf",
             "https://7dfoods.com/the-7d-mango-story/",
             "https://www.philstar.com/business/2012/04/26/800492/mango-king",
-            "https://3d-universal.com/en/blogs/why-dried-mango-is-the-1-souvenir-from-cebu-2025-edition.html"
+            "https://3d-universal.com/en/blogs/why-dried-mango-is-the-1-souvenir-from-cebu-2025-edition.html",
+            "https://7dfoods.com/wheretobuy/"
         ]
     },
     "bicol-pili-nuts": {
@@ -99,20 +96,20 @@
         ],
         "where": [
             {
-                "place": "Sorsogon",
-                "note": "Bicol's main pili-growing province. Bulusan, Gubat, Irosin and Sorsogon City are the core growing and processing areas, so look for fresh and shelled pili here in season."
+                "place": "Leslie Pili Nut Products, Sorsogon City, Sorsogon",
+                "note": "A Sorsogon City maker of mazapan de pili, pili molido, chocolate-coated nuts and pili oil, named in a 2024 Dateline Ibalon report. Sorsogon grows most of Bicol's pili."
             },
             {
-                "place": "Albay",
-                "note": "The region's top pili processor, where the Albay Pili Nut Candy Factory opened in 1936. Much of Bicol's pili confectionery is made here."
+                "place": "Albay Pili Nut Candy, Legazpi City, Albay",
+                "note": "A Legazpi pili candy maker on Dateline Ibalon's 2024 list of Bicol pili makers. Albay is the region's top pili processor, where much of Sorsogon's harvest becomes candy."
             },
             {
-                "place": "Daraga, Albay",
-                "note": "Home of COP Pili Sweets and Pastries, one of the Bicol pili exporters named by the Department of Agriculture."
+                "place": "C.O.P. Pili Sweets and Pastries, Daraga, Albay",
+                "note": "Maker of Wrapsody pili-filled pastries and Y-Nut pili nuts, one of the Bicol pili exporters named by the Department of Agriculture and still listed among the region's makers in 2024."
             },
             {
-                "place": "Naga City, Camarines Sur",
-                "note": "J. Emmanuel Pastries, another exporter cited by the Department of Agriculture, makes pili sweets in the city."
+                "place": "J. Emmanuel Pastries, Naga City, Camarines Sur",
+                "note": "Known as The House of Pili, this exporter cited by the Department of Agriculture makes pili tarts and pastries. Dateline Ibalon listed it among Bicol's pili makers in 2024."
             }
         ],
         "tips": [
@@ -150,7 +147,8 @@
             "https://bicol.da.gov.ph/?p=13271",
             "https://bicol.da.gov.ph/?p=21053",
             "https://www.ukdr.uplb.edu.ph/etd-undergrad/11754",
-            "https://en.wikipedia.org/wiki/Mazap%C3%A1n"
+            "https://en.wikipedia.org/wiki/Mazap%C3%A1n",
+            "https://dateline-ibalon.com/2024/07/pili-nut-the-chosen-pasalubong-from-bikol/"
         ]
     },
     "cebu-otap": {
@@ -178,16 +176,16 @@
         ],
         "where": [
             {
-                "place": "Liloan, Cebu",
+                "place": "Titay's, Liloan, Cebu",
                 "note": "Titay's main factory is in the Poblacion of Liloan, north of Cebu City. The family bakery sells otap alongside its rosquillos, hojaldres and galletas."
             },
             {
-                "place": "Taboan Public Market, Cebu City",
+                "place": "Taboan Public Market, Cebu City, Cebu",
                 "note": "The market where most of the province's delicacies are sold. Look for otap among the pasalubong snacks sold near the dried fish stalls."
             },
             {
-                "place": "Didang's, Cebu",
-                "note": "A pasalubong favorite known for masareal, otap and rosquillos, useful for picking up several Cebu biscuits in one stop."
+                "place": "Didang's, Mandaue City, Cebu",
+                "note": "A Mandaue maker founded in 1914 by Juliana Suico, known as Didang. Best known for masareal, it was still a pasalubong favorite for otap and rosquillos in 2023."
             }
         ],
         "tips": [
@@ -225,7 +223,8 @@
             "https://www.titays.com/products",
             "http://www.onecebu.com/travel/destination-guide-reviews/information-3532.html",
             "https://www.philstar.com/cebu-business/2014/03/01/1295856/cebus-top-10-delicacies-delicacy-trading-boosts-cebu-tourism",
-            "https://businessmirror.com.ph/2023/05/25/cebu-delicacies/"
+            "https://businessmirror.com.ph/2023/05/25/cebu-delicacies/",
+            "https://philstar.com/cebu-lifestyle/2016/01/17/1543727/local-yummies-masareal"
         ]
     },
     "bacolod-barquillos": {
@@ -253,19 +252,19 @@
         ],
         "where": [
             {
-                "place": "Jaro, Iloilo City",
-                "note": "Home of the Deocampo bakery, which has made barquillos commercially since 1896. Iloilo is a short sea crossing from Bacolod, so it is easy to add to a Negros trip."
+                "place": "Deocampo Barquillos, Iloilo City, Iloilo",
+                "note": "The Deocampo family bakery on Sta. Isabel Street in Jaro has made barquillos commercially since 1896. Iloilo is a short sea crossing from Bacolod, so it is easy to add to a Negros trip."
             },
             {
-                "place": "Iloilo City pasalubong shops",
+                "place": "Pasalubong shops, Iloilo City, Iloilo",
                 "note": "Shops such as Iloilo's House sell barquiron, the polvoron-filled version that originated in Iloilo, along with other pasalubong treats."
             },
             {
-                "place": "Bacolod City",
-                "note": "Known for piaya, cansi, napoleones and chicken inasal. If you buy barquillos here, check the label for the maker and the date."
+                "place": "Merzci Bread and Pastries, Bacolod City, Negros Occidental",
+                "note": "A Bacolod bakery that counts crunchy barquillos among its best sellers, according to a 2022 Manila Bulletin report on its Manila branch. Check the label for the maker and the date."
             },
             {
-                "place": "El Ideal Bakery, Silay City",
+                "place": "El Ideal Bakery, Silay City, Negros Occidental",
                 "note": "A heritage bakery at Rizal and Fr. Eusebio Streets, founded around the 1920s and best known for guapple pie. It is in Silay, not on Lacson Street in Bacolod as some lists say."
             }
         ],
@@ -303,7 +302,9 @@
             "https://www.tripzilla.ph/iloilo-food-checklist/3579",
             "https://en.wikipedia.org/wiki/El_Ideal_Bakery",
             "https://en.wikipedia.org/wiki/Bacolod",
-            "https://en.wikipedia.org/wiki/Silay"
+            "https://en.wikipedia.org/wiki/Silay",
+            "https://www.iloilotoday.com/jaro-iloilo-best-pasalubong-and-panaderia-stops",
+            "https://mb.com.ph/2022/10/24/you-can-now-buy-bacolods-best-eats-in-manila"
         ]
     },
     "guimaras-mangoes": {
@@ -331,20 +332,16 @@
         ],
         "where": [
             {
-                "place": "Jordan, Guimaras",
-                "note": "The provincial capital and the main festival venue. The Capitol grounds host the mango eat-all-you-can in May, and Jordan Terminal Market is among the festival sites."
+                "place": "Guimaras Provincial Capitol, Jordan, Guimaras",
+                "note": "The provincial capital's Capitol grounds host the mango eat-all-you-can of the Manggahan Festival in May, and Jordan Terminal Market is among the festival sites."
             },
             {
                 "place": "Nueva Valencia, Guimaras",
                 "note": "Home of the mother tree of Guimaras Super (Galila), the strain the island's research center rates as its sweetest."
             },
             {
-                "place": "Trappist monastery, Guimaras",
+                "place": "Our Lady of the Philippines Trappist Abbey, Jordan, Guimaras",
                 "note": "The monks sell mango-based food products to support the monastery, a good stop for packed pasalubong."
-            },
-            {
-                "place": "Iloilo City",
-                "note": "The usual gateway, with regular boats across to Guimaras, so a mango day trip fits easily into an Iloilo stay."
             }
         ],
         "tips": [
@@ -382,7 +379,8 @@
             "https://www.philstar.com/business/agriculture/2016/01/02/1538636/guimaras-super-galila-sweetest-carabao-mango",
             "https://www.festivalscape.com/philippines/guimaras/manggahan-festival/",
             "https://en.wikipedia.org/wiki/Carabao_mango",
-            "https://cebudailynews.inquirer.net/662089/bohols-asin-tibuok-now-an-ipophl-registered-geographical-indication"
+            "https://cebudailynews.inquirer.net/662089/bohols-asin-tibuok-now-an-ipophl-registered-geographical-indication",
+            "https://en.wikipedia.org/wiki/Our_Lady_of_the_Philippines_Trappist_Monastery"
         ]
     },
     "kapeng-barako": {
@@ -410,12 +408,12 @@
         ],
         "where": [
             {
-                "place": "Lipa, Batangas",
-                "note": "Where coffee was first planted in the 18th century and the center of the 19th-century Batangas coffee boom."
+                "place": "Lipa City, Batangas",
+                "note": "Where coffee was first planted in the 18th century and the center of the 19th-century Batangas coffee boom. In 2025 the city held its third Barako Festival, with trade booths from across the province."
             },
             {
-                "place": "Amadeo, Cavite",
-                "note": "An upland town at about 400 meters where the first Liberica seedlings were planted in 1876, and home to the office of the Philippine Coffee Board."
+                "place": "Café Amadeo Development Cooperative, Amadeo, Cavite",
+                "note": "The coffee town's cooperative sells its Pahimis blend of Robusta, Excelsa, Liberica and Arabica, and built a coffee shop in Barangay Banay-banay in 2024."
             },
             {
                 "place": "Taal Lake towns, Batangas",
@@ -455,7 +453,9 @@
             "https://en.wikipedia.org/wiki/Barako_coffee",
             "https://en.wikipedia.org/wiki/Coffea_liberica",
             "https://philcoffeeboard.com/philippine-coffee/",
-            "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/barako-coffee/"
+            "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/barako-coffee/",
+            "https://prdp.da.gov.ph/cavite-coffee-processors-gain-earnings-partnerships-at-ph-coffee-expo-2024/",
+            "https://tribune.net.ph/2025/02/16/barako-festival-highlights-local-economy-boost"
         ]
     },
     "asin-tibuok": {
@@ -483,16 +483,16 @@
         ],
         "where": [
             {
+                "place": "Barangay Santa Filomena, Alburquerque, Bohol",
+                "note": "Salt maker Rosendo Datoy, his wife and workers clean the cooled pots of asin tibuok and ready them for sale here, a 2025 Daily Tribune photo report showed."
+            },
+            {
                 "place": "Alburquerque, Bohol",
-                "note": "The GI town, about 12 kilometers from Tagbilaran and the last stronghold of the craft. Makers' groups such as KASAMA and the Alburquerque Salt Potters worked on the UNESCO nomination."
+                "note": "The GI town and the last stronghold of the craft. Makers' groups such as KASAMA and the Alburquerque Salt Potters worked on the UNESCO nomination."
             },
             {
                 "place": "Tagbilaran City, Bohol",
-                "note": "The provincial capital and the usual starting point for a trip to the salt makers of Alburquerque."
-            },
-            {
-                "place": "Baclayon and Loay, Bohol",
-                "note": "Slow Food names these coastal towns as salt-making places too, though recent reports describe Alburquerque as the craft's last bastion."
+                "note": "The provincial capital, about 12 kilometers from Alburquerque, and the usual starting point for a trip to the salt makers."
             }
         ],
         "tips": [
@@ -529,7 +529,8 @@
             "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/asin-tibuok-unbroken-salt/",
             "https://www.bworldonline.com/economy/2025/10/06/703328/dinosaur-egg-artisanal-salt-wins-gi-mark/",
             "https://cebudailynews.inquirer.net/662089/bohols-asin-tibuok-now-an-ipophl-registered-geographical-indication",
-            "https://cebudailynews.inquirer.net/677516/bohols-asin-tibuok-in-unesco-list-of-intangible-cultural-heritage"
+            "https://cebudailynews.inquirer.net/677516/bohols-asin-tibuok-in-unesco-list-of-intangible-cultural-heritage",
+            "https://tribune.net.ph/2025/06/01/sustaining-a-salt-making-tradition-in-bohol"
         ]
     },
     "carcar-chicharon": {
@@ -628,21 +629,21 @@
             },
             {
                 "heading": "How to choose and buy t'nalak",
-                "body": "Weavers judge a cloth by precise shapes, true colors and symmetry, and a good piece feels tight, smooth and shiny. The Inquirer reported that rushed commercial cloth often has loose, rough abaca, smudged dyes and colors outside the traditional three, such as green or blue. Traditional cloth is sold by length, usually at least two meters so the design is not cut. Bags and accessories made with t'nalak are widely sold too, so ask who wove the cloth.\n\nIn Lake Sebu, buy from weaving centers, cooperatives or the weavers themselves. Lang Dulay's weaving center and school in Lamdalag were among Lake Sebu's top tourist attractions, MindaNews reported in 2015."
+                "body": "Weavers judge a cloth by precise shapes, true colors and symmetry, and a good piece feels tight, smooth and shiny. The Inquirer reported that rushed commercial cloth often has loose, rough abaca, smudged dyes and colors outside the traditional three, such as green or blue. Traditional cloth is sold by length, usually at least two meters so the design is not cut. Bags and accessories made with t'nalak are widely sold too, so ask who wove the cloth.\n\nIn Lake Sebu, buy from weaving centers such as the Lang Dulay center, cooperatives such as COWHED, or the weavers themselves. Lang Dulay's weaving center and school in Lamdalag were among Lake Sebu's top tourist attractions, MindaNews reported in 2015."
             }
         ],
         "where": [
             {
-                "place": "Lake Sebu, South Cotabato",
-                "note": "The center of t'nalak weaving. Buy from the weaving centers, cooperatives or the weavers themselves."
+                "place": "COWHED, Lake Sebu, South Cotabato",
+                "note": "The Cooperative of Women in Health and Development, where T'boli artisans sell woven fabrics, traditional clothing and beadwork. A 2025 visit found it the best stop for T'boli crafts."
             },
             {
-                "place": "Barangay Lamdalag, Lake Sebu",
-                "note": "Home of the weaving center Lang Dulay founded with her 1998 award to teach traditional designs."
+                "place": "Lang Dulay T'nalak Weaving Center, Lake Sebu, South Cotabato",
+                "note": "Founded by Lang Dulay with her 1998 award, in Sitio T'bong, Barangay Lamdalag. The ground floor is a shop, and weavers work upstairs under Sebulan Dulay."
             },
             {
-                "place": "Koronadal City, South Cotabato",
-                "note": "Hosts the T'nalak Festival each July, with Lake Sebu among the towns showcased."
+                "place": "Kesesonom Weaving Center, Lake Sebu, South Cotabato",
+                "note": "Master weaver Barbara Ofong, named a Manlilikha ng Bayan in 2023, manages this center in Sitio Tablo, Barangay Lamdalag, where visitors can see t'nalak woven up close."
             }
         ],
         "tips": [
@@ -680,7 +681,9 @@
             "https://philippineculturaleducation.com.ph/lang-dulay/",
             "https://www.philstar.com/other-sections/starweek-magazine/2013/09/01/1156281/weaving-past-future",
             "https://newsinfo.inquirer.net/28515/t%e2%80%99nalak-weavers-shun-commercialization",
-            "https://mindanews.com/top-stories/2015/05/ncca-wants-state-honors-for-tboli-dreamweaver/"
+            "https://mindanews.com/top-stories/2015/05/ncca-wants-state-honors-for-tboli-dreamweaver/",
+            "https://goodnewspilipinas.com/?p=68079",
+            "https://www.euronews.com/2026/12/11/beyond-the-beaches-discovering-the-philippines-through-its-people-culture-and-cuisine"
         ]
     },
     "pina-cloth": {
@@ -708,20 +711,16 @@
         ],
         "where": [
             {
-                "place": "Kalibo, Aklan",
-                "note": "The oldest and main center of piña weaving, especially the barangays of Old and New Buswang, where weavers mostly work at home."
+                "place": "HAMPCO Cooperative, Kalibo, Aklan",
+                "note": "The Handicraft of Aklan Multi-Purpose Cooperative, organized in 1989, where visitors can see piña fiber turned into barong, bags and other woven goods. Kalibo's weavers are mostly in Old and New Buswang."
             },
             {
-                "place": "Makato and nearby Aklan towns",
-                "note": "Makato, Tangalan, Balete, Banga and Lezo are also part of Aklan's piña weaving belt."
+                "place": "Embroidery shops along the highway, Lumban, Laguna",
+                "note": "One of the main towns where piña is embroidered for barong and other formal wear. A 2024 OpinYon report says the work is sold in shops along the town's highways."
             },
             {
-                "place": "Lumban, Laguna",
-                "note": "One of the main towns where piña is embroidered for barong and other formal wear."
-            },
-            {
-                "place": "Taal, Batangas",
-                "note": "Another center of piña embroidery, alongside Lumban and Manila."
+                "place": "Taal Public Market, Taal, Batangas",
+                "note": "Another center of piña embroidery. Burdang Taal is sold at the public market and in the workshops and stores of Barangay Niogan, where buyers pick barong fabric for their tailors."
             }
         ],
         "tips": [
@@ -759,7 +758,10 @@
             "https://mb.com.ph/2023/12/19/pina-makes-giant-leap-onto-the-world-stage",
             "https://verafiles.org/articles/pina-the-queen-of-philippine-handwoven-textiles",
             "https://philstar.com/lifestyle/modern-living/2005/05/07/276630/fruit-loom",
-            "https://philstar.com/arts-and-culture/2023/12/13/2318566/unesco-includes-aklan-pia-intangible-cultural-heritage-list"
+            "https://philstar.com/arts-and-culture/2023/12/13/2318566/unesco-includes-aklan-pia-intangible-cultural-heritage-list",
+            "https://mb.com.ph/2026/02/09/beyond-the-gateway-discovering-kalibo-through-uswags-community-of-change",
+            "https://opinyon.net/national/lumban-s-embroidery-industry",
+            "https://festalpagdiriwang.com/burdang-taal"
         ]
     },
     "inabel-iloko": {
@@ -787,20 +789,20 @@
         ],
         "where": [
             {
-                "place": "Pinili, Ilocos Norte",
+                "place": "Pinili Inabel Center, Pinili, Ilocos Norte",
                 "note": "Known as the province's cotton capital and home of Magdalena Gamayo. The Pinili Inabel Center in Barangay Lumbaan-Bicbica hosts weavers and exhibits of inabel products."
             },
             {
-                "place": "Paoay, Ilocos Norte",
-                "note": "One of the Ilocos Norte towns where abel weaving is widespread, along with Pinili and Laoag."
+                "place": "Nagbacalan Loomweavers Multi-Purpose Cooperative, Paoay, Ilocos Norte",
+                "note": "A Paoay weavers' cooperative visited on the 2025 Philippines Handloom Weaving Festival tour, in one of the Ilocos Norte towns where abel weaving is widespread."
             },
             {
-                "place": "Vigan City, Ilocos Sur",
-                "note": "Weaving survives in barangays Camangaan, Mindoro and San Pedro, in a city where most households once kept a loom."
+                "place": "Rowilda's Loomweaving, Vigan City, Ilocos Sur",
+                "note": "A Vigan weaving house that was a stop on the 2025 Philippines Handloom Weaving Festival tour. Weaving survives in the city's barangays Camangaan, Mindoro and San Pedro."
             },
             {
-                "place": "Bangar, La Union",
-                "note": "Known for its own patterns. The province held an Abel Academy here in 2024 to train young weavers on the traditional loom."
+                "place": "Bangar Weaving Village, Bangar, La Union",
+                "note": "Known for its own patterns and a stop on the 2025 handloom weaving festival tour. The province held an Abel Academy at Nogueras Weaving in Bangar in 2024 to train young weavers."
             }
         ],
         "tips": [
@@ -838,7 +840,8 @@
             "https://www.nationalmuseum.gov.ph/exhibitions/nm-ilocos-regional-museum-complex/abel-iloko-exhibition/",
             "https://www.philstar.com/nation/2023/08/14/2288596/ilocos-norte-inaugurates-new-weaving-center-tribute-national-living-treasures-99th-birthday",
             "https://yris.yira.org/column/abel-the-ilocano-weaving-industry-amidst-globalization/",
-            "https://launion.gov.ph/pglu-launches-abel-academy-to-preserve-handloom-weaving-heritage-in-bangar/"
+            "https://launion.gov.ph/pglu-launches-abel-academy-to-preserve-handloom-weaving-heritage-in-bangar/",
+            "https://www.philstar.com/business/2025/12/21/2495712/first-philippines-handloom-weaving-festival-success"
         ]
     },
     "yakan-tennun": {
@@ -866,16 +869,16 @@
         ],
         "where": [
             {
-                "place": "Lamitan, Basilan",
-                "note": "The Yakan heartland and home of master weaver Ambalang Ausalin. The city built a weaving center in Gamaba, where she wove."
+                "place": "Barangay Parangbasak, Lamitan City, Basilan",
+                "note": "The Lamitan barangay with the largest concentration of Yakan weavers, per a 2024 Daily Tribune report. The city broke ground in 2019 on a weaving center with a display area for its weavers."
             },
             {
-                "place": "Barangay Parangbasak, Lamitan",
-                "note": "Site of the Ambalang Ausalin Museum and Gallery, opened in June 2024 to honor her and keep Yakan culture alive."
+                "place": "Ambalang Ausalin Museum and Gallery, Lamitan City, Basilan",
+                "note": "Opened in June 2024 in Barangay Parangbasak to honor master weaver Ambalang Ausalin and keep Yakan culture alive."
             },
             {
-                "place": "Yakan Village, Upper Calarian, Zamboanga City",
-                "note": "A Yakan weaving community well known to visitors, where cloth is woven and sold."
+                "place": "Yakan Village, Zamboanga City, Zamboanga del Sur",
+                "note": "A Yakan weaving community in Upper Calarian, well known to visitors, where cloth is woven and sold."
             }
         ],
         "tips": [
@@ -913,14 +916,16 @@
             "https://en.wikipedia.org/wiki/National_Living_Treasures_Award_(Philippines)",
             "https://newsinfo.inquirer.net/1950987/in-basilan-museum-honors-master-of-yakan-woven-cloth",
             "http://www.everyculture.com/East-Southeast-Asia/Yakan-Economy.html",
-            "https://en.wikipedia.org/wiki/Lamitan"
+            "https://en.wikipedia.org/wiki/Lamitan",
+            "https://tribune.net.ph/2024/08/02/the-tennun-weavers-of-akbar-basilan",
+            "https://mb.com.ph/2019/12/11/construction-of-weaving-center-for-yakan-women-in-lamitan-breaks-ground/"
         ]
     },
     "burnay-jars": {
         "title": "Burnay Jars: Vigan's earthen jars for bagoong, basi and vinegar",
         "meta_title": "Burnay Jars of Vigan: History, Making and Buying Tips",
         "meta_description": "Burnay are the earthen jars made in Vigan's Pagburnayan district and used to ferment bagoong, basi and sukang Iloko. See how they are made and how to buy one.",
-        "intro": "Burnay is the Ilocano name for the heavy earthen jars used to ferment bagoong, sukang Iloko and basi, the local sugarcane wine. In Vigan they are still shaped on potter's wheels and fired in wood-fed kilns in Pagburnayan, the city's potters' district, where visitors can watch the work. A small burnay makes a sturdy pasalubong from the Ilocos, and a large one is a piece of the region's kitchen history to keep at home.",
+        "intro": "Burnay is the Ilocano name for the heavy earthen jars used to ferment bagoong, sukang Iloko and basi, the local sugarcane wine. In Vigan they come from Pagburnayan, the city's potters' district, where a few families keep the craft going and visitors can watch a jar being shaped on the wheel. A small burnay makes a sturdy pasalubong from the Ilocos, and a large one is a piece of the region's kitchen history to keep at home.",
         "sections": [
             {
                 "heading": "What burnay is",
@@ -942,7 +947,7 @@
         "where": [
             {
                 "place": "Pagburnayan, Vigan City, Ilocos Sur",
-                "note": "The potters' district (Barangay VII), where workshops let visitors watch jars being shaped and fired, and some let you try the wheel."
+                "note": "The potters' district (Barangay VII), where workshops show visitors how jars are shaped. BusinessMirror reported in 2024 that only two of five burnay families remained, one molding clay mainly for demonstrations."
             },
             {
                 "place": "Ilocos Norte",
@@ -988,7 +993,8 @@
             "http://www.marketmanila.com/archives/burnay-the-clay-pots-of-the-ilocos-region",
             "https://traveleronfoot.wordpress.com/tag/antique-filipino-jars/",
             "https://en.wikipedia.org/wiki/Basi",
-            "https://en.wikipedia.org/wiki/Bagoong"
+            "https://en.wikipedia.org/wiki/Bagoong",
+            "https://businessmirror.com.ph/2024/03/22/burnay-pottery-making-a-dying-craft/"
         ]
     },
     "capiz-shell-products": {
@@ -1020,15 +1026,11 @@
                 "note": "Among the country's major kapis sources, in the province that shares the shell's name."
             },
             {
-                "place": "Panay Island",
-                "note": "The oyster once supported a large shellcraft industry here, with shell beds in the Panay Gulf and off Oton and Tigbauan in Iloilo."
-            },
-            {
                 "place": "Samal, Bataan",
                 "note": "A Manila Bay town known for its capiz shell industry, where residents have been trained to keep the craft going and capiz street lights line the town center."
             },
             {
-                "place": "Casa Gorordo Museum, Cebu City",
+                "place": "Casa Gorordo Museum, Cebu City, Cebu",
                 "note": "A restored house where you can see original capiz windows behind louvered shutters."
             }
         ],
@@ -1095,20 +1097,20 @@
         ],
         "where": [
             {
-                "place": "Barangay Santa Lucia, City of San Fernando",
+                "place": "Barangay Santa Lucia, City of San Fernando, Pampanga",
                 "note": "Credited in family accounts as the birthplace of San Fernando lantern making, and still home to lantern makers."
             },
             {
-                "place": "Del Pilar, Dolores and San Jose, City of San Fernando",
+                "place": "Del Pilar, Dolores and San Jose, City of San Fernando, Pampanga",
                 "note": "Barangays with resident lantern makers who build festival entries and smaller lanterns."
             },
             {
-                "place": "Robinsons Starmills, City of San Fernando",
-                "note": "Venue of the Giant Lantern Festival since 2008, held each December."
+                "place": "Robinsons Starmills, City of San Fernando, Pampanga",
+                "note": "Venue of the Giant Lantern Festival since 2008, held each December. SunStar reported that the 2025 contest, won by Barangay Bulaon, was held here too."
             },
             {
-                "place": "Las Piñas, Metro Manila",
-                "note": "Another major parol-making area, closer to the capital."
+                "place": "Parol stalls, Las Piñas, Metro Manila",
+                "note": "Another major parol-making city, closer to the capital. The city's website says parol making thrives on its old town side and that its many parol stalls also fill bulk orders."
             }
         ],
         "tips": [
@@ -1145,7 +1147,9 @@
             "https://en.wikipedia.org/wiki/Giant_Lantern_Festival",
             "http://www.ivanhenares.com/2005/12/giant-lantern-festival-san-fernando.html",
             "https://www.sunstar.com.ph/article/409614/Lantern-industry-in-San-Fernando-innovating-not-dying",
-            "https://www.philstar.com/lifestyle/modern-living/2012/12/15/886022/giant-lantern-festival-pampanga-today"
+            "https://www.philstar.com/lifestyle/modern-living/2012/12/15/886022/giant-lantern-festival-pampanga-today",
+            "https://www.sunstar.com.ph/pampanga/local-news/barangay-bulaon-wins-2025-glf-competition",
+            "https://laspinascity.gov.ph/lifestyle/32/parol-making"
         ]
     },
     "malagos-chocolate": {
@@ -1173,16 +1177,16 @@
         ],
         "where": [
             {
-                "place": "Malagos Garden Resort, Baguio District, Davao City",
-                "note": "Home of the Malagos Chocolate Museum, opened in 2017, with an information area and a chocolate lab."
+                "place": "Malagos Garden Resort, Davao City, Davao del Sur",
+                "note": "Home of the Malagos Chocolate Museum, opened in 2017, with an information area and a chocolate lab, in Barangay Malagos in the Baguio District."
             },
             {
-                "place": "Malagos, Davao City",
+                "place": "Malagos, Davao City, Davao del Sur",
                 "note": "The family cacao farm at the foothills of Mount Talomo. The company offers visitors a guided Tree-to-Bar Experience."
             },
             {
-                "place": "Davao City",
-                "note": "Most Malagos stores are in Metro Davao, the easiest place to find the full range."
+                "place": "Malagos Chocolate Flagship Store, Davao City, Davao del Sur",
+                "note": "The company's flagship store and head office in the Puentespina Compound on Bolcan Street, Agdao. Its resellers include Cacao City and souvenir shops at the Davao airport."
             }
         ],
         "tips": [
@@ -1219,7 +1223,9 @@
             "https://www.malagoschocolate.com/",
             "https://www.philstar.com/lifestyle/food-and-leisure/2015/10/20/1513217/davao-has-one-worlds-best-dark-drinking-chocolates",
             "https://newsinfo.inquirer.net/1922882/putting-davao-on-the-worlds-chocolate-map",
-            "https://www.goodnewspilipinas.com/davaos-malagos-bags-5-awards-at-academy-of-chocolate-awards-in-uk/"
+            "https://www.goodnewspilipinas.com/davaos-malagos-bags-5-awards-at-academy-of-chocolate-awards-in-uk/",
+            "https://malagoschocolate.com/pages/offices",
+            "https://malagoschocolate.com/pages/resellers"
         ]
     },
     "sagada-arabica": {
@@ -1247,11 +1253,11 @@
         ],
         "where": [
             {
-                "place": "Sagada, Mountain Province",
-                "note": "The coffee town itself, where beans come from small farms around the municipality."
+                "place": "Ola Farm, Sagada, Mountain Province",
+                "note": "A coffee farm in Barangay Aguid that Manila Bulletin called one of the most visited in the country in 2022. It hosts farm immersions and supplies top coffee buyers."
             },
             {
-                "place": "Fidelisan, Sagada",
+                "place": "Fidelisan, Sagada, Mountain Province",
                 "note": "The northern barangay where coffee spread around 1900 and century-old trees still bear cherries."
             },
             {
@@ -1294,7 +1300,8 @@
             "https://kapitako.jimdofree.com/2016/10/10/history-of-coffee-in-the-cordillera/",
             "https://www.philstar.com/other-sections/starweek-magazine/2008/02/10/43908/brewing-revolution",
             "https://www.gmanetwork.com/news/lifestyle/food/597177/i-ve-bean-to-sagada-via-a-coffee-lab-in-qc/story/",
-            "https://en.wikipedia.org/wiki/Coffee_production_in_the_Philippines"
+            "https://en.wikipedia.org/wiki/Coffee_production_in_the_Philippines",
+            "https://mb.com.ph/2022/3/25/sagada-farmer-champions-sustainable-coffee"
         ]
     },
     "tultul-dokdok": {
@@ -1328,10 +1335,6 @@
             {
                 "place": "San Miguel and Jordan public markets, Guimaras",
                 "note": "A 2008 visitor found small cut pieces of tultul sold at these two markets."
-            },
-            {
-                "place": "Guimaras Tourism Office",
-                "note": "Funtecha suggested contacting the tourism office or the makers during the December to May season if you hope to watch tultul being made."
             },
             {
                 "place": "Capiz",
@@ -1400,19 +1403,15 @@
         "where": [
             {
                 "place": "Mambajao, Camiguin",
-                "note": "The provincial capital and home of the Lanzones Festival in the third week of October."
+                "note": "The provincial capital and home of the Lanzones Festival, held in the third week of October."
             },
             {
-                "place": "Municipal and barangay halls, Camiguin",
-                "note": "During the 2024 festival, visitors could sample lanzones at these halls around the island."
-            },
-            {
-                "place": "Ugmad trade fair, Mambajao",
+                "place": "Ugmad trade fair, Mambajao, Camiguin",
                 "note": "The festival trade fair where municipal booths show the island's farm products."
             },
             {
-                "place": "Gingoog City, Misamis Oriental",
-                "note": "Across the water on the Mindanao mainland, another place known for the Paete type of lanzones."
+                "place": "Lanzones vendors, Mahinog, Camiguin",
+                "note": "Vendors in Mahinog weigh bunches of lanzones for tourists who buy the fruit in bulk, as a 2024 Daily Tribune photo report showed."
             }
         ],
         "tips": [
@@ -1449,7 +1448,8 @@
             "https://en.wikipedia.org/wiki/Langsat",
             "https://mb.com.ph/2024/10/8/celebrating-the-sweet-life",
             "https://www.sunstar.com.ph/article/50300/lanzones-the-sweetest-gift-to-the-island-born-of-fire",
-            "https://philstar.com/cebu-lifestyle/2006/11/02/366677/lure-land-lanzones"
+            "https://philstar.com/cebu-lifestyle/2006/11/02/366677/lure-land-lanzones",
+            "https://tribune.net.ph/2024/09/22/lanzones-in-camiguin"
         ]
     },
     "sulu-civet-coffee": {
@@ -1477,20 +1477,16 @@
         ],
         "where": [
             {
-                "place": "Patikul, Sulu",
-                "note": "Barangay Anuling, once Lukut Lapas, is where Schuck planted the first robusta plantation in the 1860s."
+                "place": "Barangay Anuling, Patikul, Sulu",
+                "note": "Once called Lukut Lapas, this is where Schuck planted the first robusta plantation in the 1860s, the start of Sulu's coffee."
             },
             {
                 "place": "Panamao, Sulu",
                 "note": "Named by Slow Food as the source of its listed Sulu civet coffee, gathered from wild civets."
             },
             {
-                "place": "Kahawahan coffee shops",
-                "note": "The native coffee shops of Muslim communities, where Kahawa Sug is served with snacks."
-            },
-            {
-                "place": "Zamboanga City",
-                "note": "The Philippine Coffee Board names Dennis Coffee Garden here as known for its Kahawa Sug, served with latal dishes."
+                "place": "Dennis Coffee Garden, Zamboanga City, Zamboanga del Sur",
+                "note": "The Philippine Coffee Board names this Zamboanga City café as known for its Kahawa Sug, served with latal dishes."
             }
         ],
         "tips": [
@@ -1555,24 +1551,24 @@
         ],
         "where": [
             {
-                "place": "Kiangan, Ifugao",
-                "note": "Tinawon is planted once a year in the Nagacadan rice terraces of Barangay Nagacadan."
+                "place": "Rice Terraces Farmers Cooperative, Banaue, Ifugao",
+                "note": "The farmers' cooperative sells Tinawon White, Tinawon Diket, Mountain Violet and red rice at its main office and pasalubong center, and has a warehouse in Barangay Amganad, Banaue."
             },
             {
-                "place": "Pasil and Lubuagan, Kalinga",
-                "note": "The main growing valleys for chong-ak, the rust-red unoy of the Kalinga."
+                "place": "RTFC trading post, Kiangan, Ifugao",
+                "note": "The cooperative's trading post in Barangay Hucab. Tinawon is planted once a year in Kiangan's Nagacadan rice terraces."
             },
             {
-                "place": "Barlig, Mountain Province",
-                "note": "Home of ominio, the purple-black Mountain Violet rice, grown in villages such as Fiangtin."
+                "place": "Pasil, Kalinga",
+                "note": "The Pasil valley and neighboring Lubuagan are the main growing areas for chong-ak, the rust-red unoy of the Kalinga."
             },
             {
-                "place": "Hungduan, Ifugao",
-                "note": "Farmers in Bangbang grow oklan, red minaangan and the sticky diket."
+                "place": "Fiangtin, Barlig, Mountain Province",
+                "note": "Home of ominio, the purple-black Mountain Violet rice, grown in Barlig villages such as Fiangtin."
             },
             {
-                "place": "Banaue, Ifugao",
-                "note": "Its terraces are among those that supplied the heirloom rice exported through the Rice Terraces Farmers' Cooperative."
+                "place": "Bangbang, Hungduan, Ifugao",
+                "note": "Farmers in this Hungduan barangay grow oklan, red minaangan and the sticky diket."
             }
         ],
         "tips": [
@@ -1609,7 +1605,8 @@
             "https://www.fondazioneslowfood.com/en/?p=22636",
             "https://www.fondazioneslowfood.com/en/?p=33826",
             "https://www.philstar.com/business-as-usual/2007/10/08/19280/cordillera-heirloom-rice-wows-us-gourmets",
-            "https://newsinfo.inquirer.net/698096/30-more-highland-rice-types-found"
+            "https://newsinfo.inquirer.net/698096/30-more-highland-rice-types-found",
+            "https://www.zigzagweekly.net/?p=40903"
         ]
     },
     "sukang-paombong": {
@@ -1641,16 +1638,12 @@
                 "note": "The town known for the vinegar, where household makers sell from their homes."
             },
             {
-                "place": "Barangay Sapang Patay, Paombong",
+                "place": "Barangay Sapang Patay, Paombong, Bulacan",
                 "note": "A 2002 Philstar report found several vinegar-making households in the Sitio San Isidro Dos neighborhood."
             },
             {
-                "place": "Barangay San Isidro II, Paombong",
+                "place": "Barangay San Isidro II, Paombong, Bulacan",
                 "note": "Where Bulacan launched Project S.A.S.A. in 2026 to support sasa farmers and vinegar makers."
-            },
-            {
-                "place": "Central Luzon and Metro Manila markets",
-                "note": "Middlemen resell sukang Paombong in the region's markets, so check labels for the town and maker."
             }
         ],
         "tips": [
@@ -1715,16 +1708,16 @@
         ],
         "where": [
             {
-                "place": "Barangay Bacsil, Laoag City",
+                "place": "Barangay Bacsil, Laoag City, Ilocos Norte",
                 "note": "Home of family makers such as Estrella Valentine, who ferments sugarcane vinegar under samak leaves."
             },
             {
-                "place": "Barangay Araniw, Laoag City",
+                "place": "Barangay Araniw, Laoag City, Ilocos Norte",
                 "note": "The sugarcane-growing village where the Abadilla family's vinegar formula began before it became Cormel Foods."
             },
             {
-                "place": "Basi towns of Ilocos Norte and Ilocos Sur",
-                "note": "Batac, Bantay and San Ildefonso are known for basi, the sugarcane wine at the root of the vinegar tradition."
+                "place": "Batac City, Ilocos Norte",
+                "note": "A basi town, like Bantay and San Ildefonso in Ilocos Sur. Basi, the sugarcane wine, is at the root of the vinegar tradition."
             }
         ],
         "tips": [
@@ -1872,20 +1865,16 @@
                 "note": "The center of hablon weaving today, with cooperatives and family workshops. The Hablon Festival is held here."
             },
             {
-                "place": "Indag-an Primary Multi-Purpose Cooperative, Miag-ao",
+                "place": "Indag-an Primary Multi-Purpose Cooperative, Miag-ao, Iloilo",
                 "note": "An all-women weaving cooperative that started with five weavers making patadyong and grew to 20 regular weavers."
             },
             {
-                "place": "Pasalubong center across Miag-ao Church",
+                "place": "Pasalubong center across Miag-ao Church, Miag-ao, Iloilo",
                 "note": "Built by the town as a show window and store for products made by local women, including hablon."
             },
             {
-                "place": "Oton, Iloilo",
-                "note": "A historical weaving and trade town of the province."
-            },
-            {
-                "place": "Argao, Cebu",
-                "note": "A separate hablon tradition across the strait, where weavers have relearned techniques with help from Ilonggo weavers."
+                "place": "Hablonan ni Lauriana, Argao, Cebu",
+                "note": "A weaving community led by head weaver Nanay Auring, honored at the 2025 groundbreaking of a weavers' training center in Argao. The town's separate hablon tradition was relearned with help from Ilonggo weavers."
             }
         ],
         "tips": [
@@ -1921,7 +1910,8 @@
             "https://en.wikipedia.org/wiki/Hablon",
             "https://fameplus.com/touchpoint/the-resurgence-of-miagaos-hablon",
             "https://kanvasphilippines.com/hablon/",
-            "https://library.pcw.gov.ph/wp-content/uploads/2020/12/PCW-GREAT-Women-Project-Weaving-Progress-for-the-Miag-ao-Hablon-Industry-Gender-Responsive-Value-Chain-Analysis-of-Hablon-Weaves-in-Miag-ao-Iloilo-March-2013.pdf"
+            "https://library.pcw.gov.ph/wp-content/uploads/2020/12/PCW-GREAT-Women-Project-Weaving-Progress-for-the-Miag-ao-Hablon-Industry-Gender-Responsive-Value-Chain-Analysis-of-Hablon-Weaves-in-Miag-ao-Iloilo-March-2013.pdf",
+            "https://tribune.net.ph/2025/06/19/cebu-welcomes-first-maybank-women-eco-weavers-training-center"
         ]
     },
     "dagmay": {
@@ -2027,11 +2017,11 @@
                 "note": "Upland Blaan villages where Fu Yabing and her grandniece taught students the mabal tabih tradition."
             },
             {
-                "place": "Polomolok, South Cotabato",
-                "note": "Home of Fu Yabing Masalon Dulo, at the foot of Mount Matutum. The NCCA installed a marker honoring her here."
+                "place": "Fu Yabing weaving center, Polomolok, South Cotabato",
+                "note": "Her weaving center in Sitio Amgu-o, Barangay Landan, at the foot of Mount Matutum. In 2021 South Cotabato placed a marker honoring her in front of it."
             },
             {
-                "place": "National Museum of the Philippines, Manila",
+                "place": "National Museum of the Philippines, Manila, Metro Manila",
                 "note": "One of Fu Yabing's tabih masterpieces is on display here, a good place to see a master's work before buying."
             }
         ],
@@ -2069,7 +2059,8 @@
             "https://en.wikipedia.org/wiki/Yabing_Masalon_Dulo",
             "https://en.wikipedia.org/wiki/Blaan_people",
             "https://www.mindanews.com/top-stories/2021/01/another-national-living-treasure-from-south-cotabato-passes-away/",
-            "https://en.wikipedia.org/wiki/National_Living_Treasures_Award_(Philippines)"
+            "https://en.wikipedia.org/wiki/National_Living_Treasures_Award_(Philippines)",
+            "https://southcotabato.gov.ph/culture-and-arts-unveils-fu-yabing-marker/"
         ]
     },
     "pis-syabit": {
@@ -2175,12 +2166,12 @@
                 "note": "The Carving Capital of the Philippines, with art shops and craft houses selling santos, carvings and taka."
             },
             {
-                "place": "Saint James the Apostle Parish Church, Paete",
-                "note": "Carved retablos by Paete natives and paintings declared a National Cultural Treasure in 2015."
+                "place": "Ariel Edlagan religious woodcarving, Paete, Laguna",
+                "note": "A carver in Barangay Quinale who makes small to life-size religious images such as the Santo Niño and the Black Nazarene, listed by The Beat in 2023."
             },
             {
-                "place": "Laguna's fourth district",
-                "note": "Paete sits in a heritage cluster of towns known for art shops, craft houses and old churches."
+                "place": "Saint James the Apostle Parish Church, Paete, Laguna",
+                "note": "Carved retablos by Paete natives and paintings declared a National Cultural Treasure in 2015."
             }
         ],
         "tips": [
@@ -2216,7 +2207,8 @@
             "https://en.wikipedia.org/wiki/Paete",
             "https://en.wikipedia.org/wiki/Taka_(paper_mache)",
             "https://en.wikipedia.org/wiki/Saint_James_the_Apostle_Parish_Church_(Paete)",
-            "https://lawphil.net/executive/proc/proc2005/proc_809_2005.html"
+            "https://lawphil.net/executive/proc/proc2005/proc_809_2005.html",
+            "https://thebeat.asia/manila/urbanite/residential/these-shops-in-paete-laguna-are-keeping-the-art-of-woodcarving-alive"
         ]
     },
     "marikina-leather-shoes": {
@@ -2320,20 +2312,16 @@
         ],
         "where": [
             {
-                "place": "Palawan",
-                "note": "Home of most of the country's golden pearl farms, spread across remote islands in protected waters."
+                "place": "Flower Island Resort, Taytay, Palawan",
+                "note": "An island off Taytay, near El Nido, with a pearl farm and a resort where guests can tour the farm. Jewelmer lists the resort among its stores."
             },
             {
-                "place": "Flower Island, Taytay, Palawan",
-                "note": "An island off Taytay, near El Nido, with a pearl farm and a resort where guests can tour the farm."
+                "place": "Marina del Sol Resort and Yacht Club, Busuanga, Palawan",
+                "note": "A Jewelmer retailer in Concepcion, Busuanga, in northern Palawan, where pearl farms were damaged by Typhoon Yolanda."
             },
             {
-                "place": "Puerto Princesa, Palawan",
-                "note": "The nearest city to the main farms, about two hours away by boat."
-            },
-            {
-                "place": "Busuanga, Palawan",
-                "note": "Site of pearl farms in northern Palawan, damaged by Typhoon Yolanda."
+                "place": "Jewelmer, Greenbelt 5, Makati, Metro Manila",
+                "note": "The golden pearl jeweler lists a boutique on Level 2 of Greenbelt 5, one of its several stores in Metro Manila malls, for buyers who will not reach the farms."
             }
         ],
         "tips": [
@@ -2369,7 +2357,8 @@
             "https://en.wikipedia.org/wiki/South_Sea_pearl",
             "https://en.wikipedia.org/wiki/Jewelmer",
             "https://www.tatlerasia.com/style/jewellery/an-inside-look-at-the-farms-where-beautiful-pearls-of-unimaginable-lustre-are-born",
-            "https://gridmagazine.ph/story/treasure-island"
+            "https://gridmagazine.ph/story/treasure-island",
+            "https://jewelmer.com/pages/store-locator"
         ]
     },
     "lumban-embroidery": {
@@ -2397,16 +2386,16 @@
         ],
         "where": [
             {
-                "place": "Lumban, Laguna",
-                "note": "The embroidery capital of the Philippines, where embroiderers make barong, Filipiniana and smaller embroidered pieces."
+                "place": "Embroidery shops along the highway, Lumban, Laguna",
+                "note": "The embroidery capital of the Philippines. A 2024 OpinYon report says Lumban's embroidered pieces are sold in shops along the town's highways, and some shops also sell online."
             },
             {
-                "place": "Burdang Lumban Festival, Lumban",
+                "place": "Burdang Lumban Festival, Lumban, Laguna",
                 "note": "Held every third week of September, with parades, pageants and embroidery design competitions."
             },
             {
-                "place": "Laguna province",
-                "note": "Lumban is one of the oldest towns in the province, which bills it as the country's embroidery capital."
+                "place": "Lumban Church, Lumban, Laguna",
+                "note": "Embroidery was first taught here in 1606, at a school in the church convent, according to a 2023 Manila Bulletin feature on the town's craft."
             }
         ],
         "tips": [
@@ -2441,7 +2430,9 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Lumban",
             "https://narrastudio.com/blogs/journal/the-hand-embroidery-of-lumban",
-            "https://en.wikipedia.org/wiki/Barong_tagalog"
+            "https://en.wikipedia.org/wiki/Barong_tagalog",
+            "https://opinyon.net/national/lumban-s-embroidery-industry",
+            "https://mb.com.ph/2023/10/5/celebrating-over-400-years-of-embroidery-in-lumban"
         ]
     },
     "tabaco-scissors": {
@@ -2545,8 +2536,8 @@
                 "note": "Home of the Cantabon herbalists and of Balay Pahauli, a healing hut offering herbal medicines and treatments."
             },
             {
-                "place": "Bandilaan Mountain View Park",
-                "note": "The island's highest peak and the source of most healing plants. The Folk Healing Festival is held here in Holy Week."
+                "place": "Mount Bandilaan Nature Park, Siquijor, Siquijor",
+                "note": "The island's highest peak and the source of most healing plants, in Barangay Cang-agong. The Folk Healing Festival is held here in Holy Week."
             },
             {
                 "place": "San Antonio, Siquijor",
@@ -2623,11 +2614,11 @@
         ],
         "where": [
             {
-                "place": "Jagna, Bohol",
-                "note": "The town most associated with calamay, known for calamay sa Jagna and its distinct taste."
+                "place": "Jagna Calamay Producer Cooperative, Jagna, Bohol",
+                "note": "The calamay makers' cooperative in Barangay Can-upao, which packs calamay in polished coconut shells and in canisters and hosted visiting groups in 2025."
             },
             {
-                "place": "Barangay Can-upao, Jagna",
+                "place": "Barangay Can-upao, Jagna, Bohol",
                 "note": "Where, by local account, an Augustinian Recollect priest first taught the calamay recipe."
             },
             {
@@ -2667,7 +2658,8 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Kalamay",
             "http://www.marketmanila.com/archives/calamay-from-bohol",
-            "https://en.wikipedia.org/wiki/Jagna"
+            "https://en.wikipedia.org/wiki/Jagna",
+            "https://aldersgate.edu.ph/?p=4394"
         ]
     },
     "binagol-leyte": {
@@ -2699,11 +2691,11 @@
                 "note": "The town known for binagol made from talyan, the giant taro."
             },
             {
-                "place": "Tacloban City, Leyte",
-                "note": "The main market for Dagami's binagol and the region's pasalubong hub."
+                "place": "City market, Tacloban City, Leyte",
+                "note": "Most of Dagami's binagol is sold in Tacloban City's market, the region's pasalubong hub, along with the city's delicacy shops."
             },
             {
-                "place": "P. Zamora Street, Tacloban",
+                "place": "P. Zamora Street, Tacloban City, Leyte",
                 "note": "Home of Tita Aida's delicacies, recommended by the food blog Our Awesome Planet for Leyte pasalubong."
             }
         ],
@@ -2768,20 +2760,16 @@
         ],
         "where": [
             {
-                "place": "Tacloban City, Leyte",
+                "place": "Downtown delicacy shops, Tacloban City, Leyte",
                 "note": "Moron's best-known home. Look for it at delicacy shops downtown and stalls at bus terminals and piers."
             },
             {
-                "place": "Palo, Tanauan and Tolosa, Leyte",
-                "note": "Towns where moron is shared as a medium of goodwill exchange."
+                "place": "Leyte Pasalubong Center, Palo, Leyte",
+                "note": "Palo is one of the towns where moron is shared as a goodwill gift. The provincial pasalubong center for local delicacies opened in December 2023 on the Leyte Convention Center grounds."
             },
             {
                 "place": "Dagami, Leyte",
                 "note": "The binagol town also makes moron, sometimes with peanuts or chocolate."
-            },
-            {
-                "place": "Eastern Samar",
-                "note": "The other part of Eastern Visayas where moron is a traditional delicacy."
             }
         ],
         "tips": [
@@ -2817,7 +2805,8 @@
             "https://en.wikipedia.org/wiki/Moron_(food)",
             "https://www.philstar.com/the-freeman/cebu-lifestyle/2017/01/06/1659864/chocolate-moron",
             "https://awesome.blog/awesome/2008/07/leyte-pasalubon.html",
-            "https://en.wikipedia.org/wiki/Dagami"
+            "https://en.wikipedia.org/wiki/Dagami",
+            "https://www.sunstar.com.ph/tacloban/leyte-province-unveils-new-pasalubong-center"
         ]
     },
     "camiguin-pastel": {
@@ -3064,16 +3053,16 @@
         ],
         "where": [
             {
+                "place": "Eskina Katambisan, Catmon, Cebu",
+                "note": "Where the Catmon Delicacy Vendors Association sells its products, according to a 2020 Freeman column. The 25-member group was still making budbod kabog in 2024."
+            },
+            {
                 "place": "Catmon, Cebu",
                 "note": "The town most associated with budbud kabog, home of the Budbud Kabog Festival during its February 10 fiesta."
             },
             {
-                "place": "Naghalin Bridge, Catmon",
+                "place": "Naghalin Bridge, Catmon, Cebu",
                 "note": "Local tradition says budbud kabog was first sold at a tollbooth here."
-            },
-            {
-                "place": "Central and northern Cebu",
-                "note": "The part of the island where budbud kabog is mainly made, according to Slow Food."
             }
         ],
         "tips": [
@@ -3108,7 +3097,9 @@
         "sources": [
             "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/budbud-kabog/",
             "https://en.wikipedia.org/wiki/Suman_(food)",
-            "https://en.wikipedia.org/wiki/Catmon"
+            "https://en.wikipedia.org/wiki/Catmon",
+            "https://www.philstar.com/opinion/2020/02/22/1995126/catmons-kabog-millet",
+            "https://www.sunstar.com.ph/cebu/budbod-kabog-of-catmon-takes-spotlight-during-suroy-suroy"
         ]
     },
     "silay-piaya": {
@@ -3136,20 +3127,20 @@
         ],
         "where": [
             {
-                "place": "El Ideal, Silay City",
+                "place": "El Ideal, Silay City, Negros Occidental",
                 "note": "Silay's original bakery, open since the 1920s in the Cesar Lacson Locsin ancestral house, with piaya and other Negrense sweets."
             },
             {
-                "place": "Silay City Hall area",
+                "place": "Silay City Hall area, Silay City, Negros Occidental",
                 "note": "A regular spot for manuglibod, the street vendors who sell piaya and panara from native baskets."
             },
             {
-                "place": "Hawaiian-Philippine Company, Silay",
+                "place": "Hawaiian-Philippine Company, Silay City, Negros Occidental",
                 "note": "A sugar mill since 1918 and one of the few muscovado producers left in the world."
             },
             {
-                "place": "Bacolod City",
-                "note": "The provincial capital, where long-running piaya makers such as the Vargas family's shop sell crispy piayita."
+                "place": "Crispy Piayita, Bacolod City, Negros Occidental",
+                "note": "The Vargas family's long-running piaya shop at the corner of San Juan and San Sebastian Streets, known for thin, crisp piaya. It was open again in 2022 after a pandemic closure."
             }
         ],
         "tips": [
@@ -3224,10 +3215,6 @@
             {
                 "place": "Barangay Canmanila, Basey, Samar",
                 "note": "SunStar profiled a banig souvenir workshop at Sitio Bangon in 2018 that uses mats from weavers in Guirang and Loog. Ask in town whether it still sells to visitors."
-            },
-            {
-                "place": "Regional and national trade fairs",
-                "note": "Basey tikog products are shown at regional, national and international trade fairs, and the BANIG federation has won awards at Manila FAME."
             }
         ],
         "tips": [

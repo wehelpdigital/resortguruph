@@ -1,17 +1,23 @@
 {
     "v": 1,
     "source": "OpenStreetMap contributors, through Nominatim",
-    "built": "2026-12-15",
+    "built": "2026-12-16",
     "places": {
         "1st colonial grill legazpi city albay": [
             13.14558,
             123.75003
         ],
+        "1st colonial grill quezon city metro manila": null,
         "70s bistro anonas street quezon city": [
             14.63066,
             121.06134
         ],
         "aban aban calawit busuanga": null,
+        "abatan river cortes bohol": [
+            9.79088,
+            123.95864
+        ],
+        "agas agas bridge sogod southern leyte": null,
         "agusan marsh agusan del sur": [
             8.30352,
             125.93104
@@ -20,13 +26,31 @@
             11.15292,
             120.96204
         ],
+        "aida s chicken makati metro manila": null,
         "alabat island quezon": [
             14.11824,
             122.0254
         ],
+        "albay pili nut candy legazpi city albay": null,
+        "alfonso castañeda nueva vizcaya": [
+            15.79331,
+            121.30356
+        ],
+        "aling lucing s sisig angeles city pampanga": [
+            15.14758,
+            120.58979
+        ],
+        "anawangin cove san antonio zambales": [
+            14.87647,
+            120.06537
+        ],
         "anilao mabini batangas": [
             13.76077,
             120.92796
+        ],
+        "apag marangle guagua pampanga": [
+            14.98927,
+            120.62785
         ],
         "apo island dauin negros oriental": [
             9.07682,
@@ -36,15 +60,38 @@
             12.67069,
             120.47882
         ],
+        "aqua planet mabalacat pampanga": [
+            15.18777,
+            120.49999
+        ],
         "araneta avenue quezon city": [
             14.6187,
             121.01405
         ],
+        "ardent hot springs mambajao camiguin": [
+            9.22593,
+            124.68824
+        ],
+        "ariel edlagan religious woodcarving paete laguna": null,
         "aurora filipino cuisine barangay duhat santa cruz laguna": null,
+        "ayala museum makati metro manila": [
+            14.55358,
+            121.02324
+        ],
         "baay river licuan baay abra": null,
+        "babag range cebu city cebu": null,
         "baclaran pasay city": [
             14.53441,
             120.99846
+        ],
+        "bacolod public plaza bacolod negros occidental": null,
+        "bacuit bay el nido palawan": [
+            11.12826,
+            119.36674
+        ],
+        "baguio craft brewery baguio benguet": [
+            16.39531,
+            120.58058
         ],
         "baguio district davao city": null,
         "bagumbayan santa cruz laguna": [
@@ -52,36 +99,116 @@
             121.39858
         ],
         "baker s hill mitra road barangay santa monica puerto princesa": null,
+        "bakhawan eco park kalibo aklan": [
+            11.71916,
+            122.38916
+        ],
+        "baler bay baler aurora": [
+            15.75532,
+            121.58071
+        ],
         "balicasag island panglao bohol": [
             9.51729,
             123.68438
+        ],
+        "baliwag bulacan": [
+            14.95423,
+            120.90092
+        ],
+        "baliwag city bulacan": [
+            14.95423,
+            120.90092
         ],
         "balut island davao occidental": [
             5.40173,
             125.38529
         ],
+        "balé santa rita pampanga": null,
         "banacon island bohol": [
             10.20112,
             124.17847
         ],
         "bandilaan mountain view park": null,
+        "bangbang hungduan ifugao": [
+            16.83183,
+            121.02578
+        ],
+        "bangsamoro museum cotabato city": null,
+        "bantayan airport santa fe cebu": [
+            11.16402,
+            123.7841
+        ],
         "bantayan island cebu": [
             11.21856,
             123.72853
         ],
+        "barrio fiesta quezon city metro manila": null,
+        "basilica of saint martin of tours taal batangas": null,
+        "bay tal mal zamboanga city zamboanga del sur": [
+            6.90775,
+            122.07624
+        ],
+        "bencab museum tuba benguet": null,
         "betis guagua pampanga": [
             14.98187,
             120.64767
         ],
+        "big lagoon el nido palawan": [
+            11.15474,
+            119.32087
+        ],
+        "binondo manila": [
+            14.59992,
+            120.97403
+        ],
+        "biosphere reserve of the yapayaos calanasan apayao": null,
+        "black lava trail legazpi city albay": null,
         "boncod river cavite": null,
+        "bontoc museum bontoc mountain province": [
+            17.08968,
+            120.97566
+        ],
+        "boracay aklan": [
+            11.96937,
+            121.92273
+        ],
+        "boracay malay aklan": [
+            11.96937,
+            121.92273
+        ],
         "boton falls subic bay freeport": null,
         "bulabog beach boracay malay aklan": null,
         "bulabog boracay": null,
         "burdang lumban festival lumban": null,
+        "burdang lumban festival lumban laguna": null,
         "burgos river burgos ilocos sur": null,
         "buscalan tinglayan kalinga": [
             17.23009,
             121.08582
+        ],
+        "business inn bacolod negros occidental": [
+            10.66969,
+            122.95002
+        ],
+        "cabadbaran river cabadbaran agusan del norte": [
+            9.14056,
+            125.66103
+        ],
+        "cabagnow cave pool anda bohol": [
+            9.7333,
+            124.57034
+        ],
+        "café amadeo development cooperative amadeo cavite": [
+            14.17395,
+            120.92753
+        ],
+        "cagayan de oro river cagayan de oro misamis oriental": [
+            8.44608,
+            124.64052
+        ],
+        "cagsawa ruins daraga albay": [
+            13.16606,
+            123.70105
         ],
         "calaguas island camarines norte": [
             14.47522,
@@ -91,15 +218,61 @@
             12.29616,
             119.89641
         ],
+        "calauit safari park busuanga palawan": [
+            12.27953,
+            119.88487
+        ],
         "calawit barangay buluang busuanga palawan": null,
         "calinan davao city": null,
+        "callao cave peñablanca cagayan": [
+            17.70686,
+            121.81812
+        ],
+        "calle budin tayabas quezon": [
+            14.02536,
+            121.59374
+        ],
+        "calle crisologo vigan ilocos sur": [
+            17.56779,
+            120.38764
+        ],
+        "camachin doña remedios trinidad bulacan": [
+            15.06912,
+            121.12249
+        ],
+        "camagong nasipit agusan del norte": [
+            8.96959,
+            125.33756
+        ],
         "camotes islands cebu": [
             10.67213,
             124.45506
         ],
+        "camp john hay golf course baguio benguet": [
+            16.40517,
+            120.60966
+        ],
+        "camp kainomayan botolan zambales": [
+            15.2789,
+            120.0785
+        ],
+        "camp lookout valencia negros oriental": [
+            9.26676,
+            123.21769
+        ],
+        "camp phillips manolo fortich bukidnon": [
+            8.32991,
+            124.81335
+        ],
+        "camsur watersports complex pili camarines sur": null,
         "cangmatnog siquijor": [
             9.16088,
             123.56972
+        ],
+        "canlaob river alegria cebu": null,
+        "cantabaco toledo cebu": [
+            10.30734,
+            123.72938
         ],
         "cantabaco toledo city cebu": null,
         "cantabon siquijor": [
@@ -111,14 +284,38 @@
             121.0635
         ],
         "carcar rotunda carcar city": null,
+        "carmona racing circuit carmona cavite": [
+            14.28264,
+            121.01097
+        ],
         "casa gorordo museum cebu city": [
             10.29992,
             123.90482
         ],
+        "casa gorordo museum cebu city cebu": [
+            10.29992,
+            123.90482
+        ],
+        "cebu ocean park cebu city cebu": [
+            10.28115,
+            123.87822
+        ],
+        "cha kamot naga city camarines sur": null,
+        "chico river tabuk kalinga": [
+            17.40585,
+            121.28149
+        ],
+        "chocolate hills viewpoint carmen bohol": null,
         "clark freeport zone pampanga": [
             15.18107,
             120.52743
         ],
+        "cleanfuel motocross park silang cavite": null,
+        "cloud 9 general luna surigao del norte": [
+            9.81202,
+            126.16321
+        ],
+        "colette s buko pie san pablo city laguna": null,
         "colon cebu city": [
             10.29499,
             123.89542
@@ -126,6 +323,10 @@
         "compostela cebu": [
             10.45379,
             124.0127
+        ],
+        "coron bay coron palawan": [
+            11.99888,
+            120.20178
         ],
         "coron island coron palawan": [
             11.89731,
@@ -135,32 +336,99 @@
             14.38316,
             120.57395
         ],
+        "cowhed lake sebu south cotabato": [
+            6.21889,
+            124.70763
+        ],
+        "crispy piayita bacolod city negros occidental": null,
         "cubao expo quezon city": [
             14.62228,
             121.0567
+        ],
+        "cubao quezon city": [
+            14.61947,
+            121.05113
         ],
         "d original pares project 8 quezon city": [
             14.66469,
             121.02225
         ],
+        "dahican beach mati davao oriental": [
+            6.92435,
+            126.2809
+        ],
+        "dahilayan adventure park manolo fortich bukidnon": [
+            8.20253,
+            124.85863
+        ],
+        "dalwangan malaybalay bukidnon": [
+            8.20035,
+            125.04326
+        ],
+        "dalwangan malaybalay city bukidnon": [
+            8.20035,
+            125.04326
+        ],
         "danajon bank northern bohol": null,
+        "dancalan donsol sorsogon": [
+            12.92291,
+            123.57894
+        ],
         "daraitan river tanay rizal": null,
         "daraitan tanay rizal": [
             14.60397,
             121.42929
         ],
+        "daranak falls tanay rizal": null,
+        "datu danwata malita davao occidental": [
+            6.31331,
+            125.4744
+        ],
         "davao gulf": null,
         "dawis beach digos city davao del sur": null,
+        "dayangdang naga city camarines sur": [
+            13.62753,
+            123.19647
+        ],
+        "declaro s pansit bato factory bato camarines sur": null,
+        "del carmen mangrove forest del carmen surigao del norte": null,
+        "dela cruz house of piña kalibo aklan": [
+            11.71074,
+            122.37161
+        ],
         "dennis coffee garden san jose road zamboanga city": null,
+        "dennis coffee garden zamboanga city zamboanga del sur": [
+            6.9163,
+            122.05972
+        ],
+        "deocampo barquillos iloilo city iloilo": [
+            10.83136,
+            122.49742
+        ],
         "didang s cebu": null,
+        "didang s mandaue city cebu": null,
+        "diit agutaya palawan": [
+            11.23254,
+            120.93414
+        ],
         "dimipac island busuanga": [
             12.36481,
             119.90278
         ],
+        "divisoria manila metro manila": [
+            14.60542,
+            120.9712
+        ],
+        "dolor s kakanin malabon metro manila": [
+            14.67001,
+            120.94815
+        ],
+        "doming s ngohiong cebu city cebu": null,
         "don salvador benedicto negros occidental": [
             10.57708,
             123.22037
         ],
+        "drift motor speedway taytay rizal": null,
         "e square greenhills san juan": [
             14.60621,
             121.04154
@@ -169,50 +437,140 @@
             14.60961,
             121.07997
         ],
+        "eat danao danao bohol": null,
+        "ekartraceway quezon city metro manila": null,
+        "el deposito brewery san juan metro manila": [
+            14.59727,
+            121.03702
+        ],
         "el ideal silay city": [
             10.79832,
             122.97533
+        ],
+        "el ideal silay city negros occidental": [
+            10.79832,
+            122.97533
+        ],
+        "enchanted kingdom santa rosa laguna": [
+            14.28089,
+            121.09689
         ],
         "entertainment city parañaque": [
             14.53008,
             120.99377
         ],
+        "ermita manila": [
+            14.57859,
+            120.9795
+        ],
+        "eskina katambisan catmon cebu": null,
         "eva s pancit batil patong tuguegarao": null,
+        "everybody s cafe san fernando pampanga": [
+            15.03267,
+            120.6962
+        ],
+        "extreme sports philippines puerto galera oriental mindoro": null,
+        "fiangtin barlig mountain province": [
+            17.03831,
+            121.10345
+        ],
         "fidelisan sagada": [
             17.12448,
             120.89825
         ],
+        "fidelisan sagada mountain province": [
+            17.12448,
+            120.89825
+        ],
+        "flower island resort taytay palawan": null,
         "flower island taytay palawan": null,
         "fort santiago intramuros": [
             14.59388,
             120.97061
         ],
+        "full circle craft distillers calamba laguna": null,
+        "gaizel s vigan ilocos sur": null,
         "galvan street dagupan city pangasinan": null,
         "gato island daanbantayan cebu": null,
+        "general mariano alvarez cavite": [
+            14.29549,
+            121.00709
+        ],
         "general santos fish port complex barangay tambler": null,
         "good shepherd convent baguio": null,
         "good shepherd convent gibraltar road baguio": null,
+        "grand rodeo arena masbate city masbate": null,
+        "guadalupe carcar cebu": [
+            10.10913,
+            123.60762
+        ],
+        "guimaras provincial capitol jordan guimaras": [
+            10.59938,
+            122.58901
+        ],
         "guintubdan negros occidental": [
             10.42527,
             123.08681
         ],
+        "hablonan ni lauriana argao cebu": null,
         "hacienda de palmeras pasonanca road barangay sta maria zamboanga city": null,
         "hagnaya port cebu": [
             11.09236,
             123.94622
         ],
+        "hampco cooperative kalibo aklan": null,
         "hawaiian philippine company silay": [
             10.83059,
             123.00389
         ],
+        "hawaiian philippine company silay city negros occidental": [
+            10.83059,
+            123.00389
+        ],
         "herrero perez dagupan city pangasinan": null,
+        "honda bay puerto princesa palawan": [
+            9.89038,
+            118.8088
+        ],
+        "hundred islands national park alaminos pangasinan": [
+            16.19999,
+            120.03095
+        ],
         "ilocos regional museum complex vigan": null,
         "ilocos regional museum complex vigan ilocos sur": null,
         "ilocos sur including vigan": null,
+        "iloilo freedom grandstand iloilo city iloilo": [
+            10.69406,
+            122.57313
+        ],
+        "ilomavis kidapawan city cotabato": [
+            7.03692,
+            125.19207
+        ],
         "indag an primary multi purpose cooperative miag ao": null,
+        "indag an primary multi purpose cooperative miag ao iloilo": null,
+        "intramuros manila": [
+            14.59096,
+            120.97465
+        ],
+        "ipil surigao city surigao del norte": [
+            9.79181,
+            125.43952
+        ],
         "isabela city basilan": [
             6.70536,
             121.97106
+        ],
+        "j emmanuel pastries naga city camarines sur": [
+            13.63105,
+            123.19737
+        ],
+        "jagna calamay producer cooperative jagna bohol": null,
+        "jessie s traditional homemade torta argao cebu": null,
+        "jewelmer greenbelt 5 makati metro manila": null,
+        "kalabugao impasugong bukidnon": [
+            8.45269,
+            125.15823
         ],
         "kamayan sa palaisdaan barangay dapdap tayabas city quezon": [
             14.06035,
@@ -224,6 +582,10 @@
         ],
         "kapitan moy s house marikina": null,
         "kawasan falls badian cebu": null,
+        "krb mx speedway antipolo rizal": [
+            14.62642,
+            121.20686
+        ],
         "la mesa eco park quezon city": [
             14.71196,
             121.07559
@@ -232,26 +594,82 @@
             15.0148,
             120.06532
         ],
+        "la paz sand dunes laoag ilocos norte": [
+            18.22696,
+            120.55028
+        ],
+        "la trinidad strawberry farm la trinidad benguet": [
+            16.45312,
+            120.58192
+        ],
+        "lake marayag matanog maguindanao del norte": null,
         "lake pandin san pablo city laguna": [
             14.11451,
             121.36869
         ],
+        "lake panlabuhan loreto agusan del sur": null,
         "lamlifew malungon sarangani": [
             6.34607,
             125.2068
         ],
         "lanang davao city": null,
+        "landingan nagtipunan quirino": [
+            16.17928,
+            121.58383
+        ],
+        "lantic carmona cavite": [
+            14.29706,
+            121.04984
+        ],
         "larsian near fuente osmena cebu city": null,
+        "las piñas parañaque wetland park metro manila": [
+            14.49022,
+            120.9792
+        ],
+        "lasang secret adventure park initao misamis oriental": null,
         "leah s tinuom cabatuan iloilo": [
             10.87861,
             122.48167
         ],
+        "leslie pili nut products sorsogon city sorsogon": null,
         "lighthouse cooperative tuguegarao city cagayan": [
             17.62281,
             121.72218
         ],
         "limutan general nakar quezon": null,
+        "linan tupi south cotabato": [
+            6.37142,
+            124.98558
+        ],
+        "liwliwa beach san felipe zambales": [
+            15.149,
+            120.03904
+        ],
+        "loboc river loboc bohol": [
+            9.64581,
+            124.02555
+        ],
         "lokal airport road tuguegarao city cagayan": null,
+        "loon coastal geomorphic conservation park loon bohol": null,
+        "los banos laguna": null,
+        "lumban church lumban laguna": null,
+        "maayon capiz": [
+            11.34931,
+            122.91031
+        ],
+        "mactan cebu international airport lapu lapu city cebu": [
+            10.31034,
+            123.97931
+        ],
+        "mactan island cebu": [
+            10.28825,
+            123.97232
+        ],
+        "mactan island lapu lapu cebu": [
+            10.28825,
+            123.97232
+        ],
+        "madkart dagupan pangasinan": null,
         "magsaysay durian park davao city": null,
         "makati central square makati": [
             14.55274,
@@ -260,32 +678,86 @@
         "malabon food tours": null,
         "malagos baguio district davao city": null,
         "malagos davao city": null,
+        "malagos davao city davao del sur": null,
         "malagos garden resort baguio district davao city": null,
+        "malagos garden resort davao city davao del sur": null,
         "malanas river abra": [
             17.68353,
             120.73818
         ],
+        "malapascua island daanbantayan cebu": null,
+        "malate manila": [
+            14.57004,
+            120.99153
+        ],
         "malaueg church poblacion rizal": null,
+        "malaueg church rizal cagayan": null,
         "maligcong bontoc mountain province": [
             17.10729,
             120.9776
         ],
+        "mallari distillery tayabas quezon": [
+            14.02541,
+            121.59239
+        ],
         "maltanubong island busuanga": null,
         "mama belen s kitchenette malabon": null,
+        "mambukal mountain resort murcia negros occidental": null,
+        "mambukal resort murcia negros occidental": [
+            10.51127,
+            123.10451
+        ],
+        "mandarangan trail kidapawan cotabato": [
+            7.00286,
+            125.24394
+        ],
+        "mang larry s isawan quezon city metro manila": [
+            14.64682,
+            121.0592
+        ],
+        "manila baywalk manila metro manila": [
+            14.56953,
+            120.98244
+        ],
         "manjuyod sandbar bais bay negros oriental": null,
         "manokan country bacolod": null,
         "manta bowl san jacinto masbate": null,
         "maribago lapu lapu city": null,
+        "maribojoc uplifted marine terrace maribojoc bohol": null,
         "marikina shoe museum": [
             14.62946,
             121.09639
         ],
+        "masungi georeserve baras rizal": null,
+        "metro cebu": null,
+        "miag ao iloilo": null,
+        "mila s tokwa t baboy angeles city pampanga": [
+            15.1678,
+            120.58071
+        ],
         "mines view park baguio": null,
+        "miyamit falls porac pampanga": [
+            15.1184,
+            120.41987
+        ],
         "molo district iloilo city": [
             10.6962,
             122.54402
         ],
         "monad shoal daanbantayan cebu": null,
+        "monfort bat sanctuary island garden city of samal davao del norte": [
+            7.16554,
+            125.69274
+        ],
+        "montalban gorge rodriguez rizal": null,
+        "montalban rizal": [
+            14.73246,
+            121.14534
+        ],
+        "morning sun eatery quezon city metro manila": [
+            14.61762,
+            121.07029
+        ],
         "mount arayat pampanga": [
             15.20129,
             120.74311
@@ -294,33 +766,88 @@
             14.06753,
             121.49232
         ],
+        "mount bandilaan nature park siquijor siquijor": [
+            9.18834,
+            123.58227
+        ],
+        "mount batulao nasugbu batangas": [
+            14.03994,
+            120.80238
+        ],
         "mount hamiguitan davao oriental": [
             6.74002,
             126.18188
+        ],
+        "mount hibok hibok mambajao camiguin": [
+            9.19944,
+            124.67583
         ],
         "mount kitanglad bukidnon": [
             8.13966,
             124.91608
         ],
         "mount maoanan rizal": null,
+        "mount maoanan rizal cagayan": null,
         "mount pinatubo": [
             15.14456,
             120.34906
         ],
+        "mount pinatubo capas tarlac": null,
         "mount pulag benguet": [
             16.59773,
             120.89879
+        ],
+        "mount pulag national park kabayan benguet": null,
+        "mount ugo itogon benguet": [
+            16.31937,
+            120.80275
+        ],
+        "mount victoria narra palawan": [
+            9.37165,
+            118.30462
+        ],
+        "museo ilocos norte laoag city ilocos norte": [
+            18.19673,
+            120.59252
+        ],
+        "museo sugbo cebu city cebu": [
+            10.30385,
+            123.90673
         ],
         "n s amoranto sr street quezon city": [
             14.63009,
             120.99561
         ],
+        "naga tiwi albay": [
+            13.47145,
+            123.65017
+        ],
+        "nagbacalan loomweavers multi purpose cooperative paoay ilocos norte": null,
         "naghalin bridge catmon": [
             10.71598,
             124.01127
         ],
+        "naghalin bridge catmon cebu": [
+            10.71598,
+            124.01127
+        ],
+        "namarabar peñarrubia abra": [
+            17.55402,
+            120.64309
+        ],
+        "napaling reef panglao bohol": null,
         "narra avenue bacolod city": null,
+        "national museum kabayan branch kabayan benguet": null,
+        "national museum of fine arts manila metro manila": [
+            14.5869,
+            120.98126
+        ],
+        "national museum of natural history manila metro manila": [
+            14.5833,
+            120.98228
+        ],
         "national museum of the philippines manila": null,
+        "national museum of the philippines manila metro manila": null,
         "negros island": null,
         "new buswang kalibo aklan": [
             11.71159,
@@ -342,30 +869,69 @@
             14.51966,
             121.01757
         ],
+        "nipa brew makati metro manila": [
+            14.56577,
+            121.01308
+        ],
+        "north bais bay bais negros oriental": null,
         "northern sierra madre natural park isabela": [
             17.08604,
             122.25139
         ],
+        "nuestra señora de la asunción church santa maria ilocos sur": null,
         "nuvali laguna": [
             14.23666,
             121.05708
         ],
+        "ocean adventure morong bataan": [
+            14.76478,
+            120.2534
+        ],
+        "ogod river donsol sorsogon": [
+            12.91458,
+            123.64171
+        ],
+        "ola farm sagada mountain province": null,
         "olango island cebu": null,
+        "olango island wildlife sanctuary lapu lapu city cebu": [
+            10.24437,
+            124.02441
+        ],
+        "old carcel museum vigan ilocos sur": null,
+        "old mati airport mati city davao oriental": null,
         "ongpin street binondo manila": [
             14.60024,
             120.97513
         ],
+        "our lady of the philippines trappist abbey jordan guimaras": [
+            10.58102,
+            122.57628
+        ],
+        "p b dionisio range quezon city metro manila": null,
         "p zamora street tacloban": null,
+        "p zamora street tacloban city leyte": [
+            11.24202,
+            125.00558
+        ],
         "pagburnayan vigan city ilocos sur": [
             17.57199,
             120.38316
         ],
+        "pagburnayan vigan ilocos sur": null,
         "pagsanjan falls cavinti laguna": [
             14.26256,
             121.49999
         ],
         "pahiyas festival route lucban": null,
+        "palaui island santa ana cagayan": [
+            18.54125,
+            122.1371
+        ],
         "palm grill quezon city": [
+            14.62926,
+            121.0339
+        ],
+        "palm grill quezon city metro manila": [
             14.62926,
             121.0339
         ],
@@ -374,6 +940,11 @@
             121.0339
         ],
         "pamilacan island baclayon bohol": null,
+        "pampanga international circuit porac pampanga": null,
+        "panaderia dimas alang pasig metro manila": [
+            14.56334,
+            121.07612
+        ],
         "panagsama beach moalboal cebu": [
             9.94925,
             123.3658
@@ -382,18 +953,54 @@
             5.98188,
             121.21406
         ],
+        "panaytayan mansalay oriental mindoro": null,
         "pansi festival cabagan": null,
+        "pansol calamba laguna": [
+            14.17859,
+            121.18366
+        ],
+        "paoay sand dunes paoay ilocos norte": [
+            18.1405,
+            120.51721
+        ],
+        "papa bolo tagaytay cavite": [
+            14.09563,
+            120.93965
+        ],
         "paquibato davao city": null,
+        "parangbasak lamitan city basilan": [
+            6.56401,
+            122.17344
+        ],
         "pasalubong center across miag ao church": null,
         "pasayahan sa lucena festival lucena city": null,
         "paseo del mar zamboanga city": null,
+        "pastrana park kalibo aklan": [
+            11.70937,
+            122.36302
+        ],
         "pescador island moalboal cebu": null,
         "philippine arena bulacan": [
             14.79345,
             120.95357
         ],
+        "philippine tarsier foundation sanctuary corella bohol": null,
+        "philippine tarsier sanctuary corella bohol": [
+            9.69153,
+            123.95256
+        ],
+        "picnic grove tagaytay cavite": [
+            14.12477,
+            120.99866
+        ],
+        "pikit bus terminal pikit cotabato": null,
         "pioneer avenue general santos city": null,
+        "plaza anghel angeles city pampanga": null,
         "plaza burgos vigan": [
+            17.57423,
+            120.38867
+        ],
+        "plaza burgos vigan ilocos sur": [
             17.57423,
             120.38867
         ],
@@ -401,15 +1008,53 @@
             14.58966,
             120.97544
         ],
+        "pradera verde lubao pampanga": [
+            14.89255,
+            120.50654
+        ],
         "pujada bay davao oriental": [
             6.85371,
             126.24176
         ],
         "punta engano road lapu lapu city": null,
+        "puraran beach baras catanduanes": [
+            13.68969,
+            124.39501
+        ],
+        "putohan sa carbon cebu city cebu": null,
+        "quiapo manila": [
+            14.59826,
+            120.98361
+        ],
+        "quiapo manila metro manila": [
+            14.59826,
+            120.98361
+        ],
+        "quirino watersports complex cabarroguis quirino": null,
+        "rep eastwood theater quezon city metro manila": null,
+        "rice terraces farmers cooperative banaue ifugao": null,
         "rinconada district camarines sur": null,
+        "riviera golf club silang cavite": null,
+        "robinsons starmills city of san fernando pampanga": [
+            15.04863,
+            120.69843
+        ],
         "roli s roli s arcade la salle avenue bacolod city": null,
+        "rowilda s loomweaving vigan city ilocos sur": null,
+        "rtfc trading post kiangan ifugao": null,
+        "rydelle s hill alegria surigao del norte": null,
+        "sabang beach baler aurora": [
+            15.76373,
+            121.56723
+        ],
+        "sabang beach puerto galera oriental mindoro": [
+            13.52139,
+            120.97338
+        ],
         "sabang puerto princesa palawan": null,
+        "safii ranch maasim sarangani": null,
         "saint james the apostle parish church paete": null,
+        "saint james the apostle parish church paete laguna": null,
         "salugan camalig albay": null,
         "samal island davao del norte": [
             7.0453,
@@ -419,23 +1064,90 @@
             14.58891,
             120.97536
         ],
+        "san agustin church paoay ilocos norte": null,
         "san antonio siquijor": [
             9.18243,
             123.53858
+        ],
+        "san jose de buenavista antique": [
+            10.7441,
+            121.94103
         ],
         "san luis capul northern samar": [
             12.46375,
             124.1505
         ],
+        "san pedro apostol church loboc bohol": null,
+        "san pedro square davao city davao del sur": null,
         "santa catalina street carcar city": null,
         "santa inez tanay rizal": null,
+        "santa juliana capas tarlac": [
+            15.32908,
+            120.42848
+        ],
+        "santo niño san vicente palawan": [
+            10.64966,
+            119.3311
+        ],
+        "santo tomas batangas": [
+            14.10784,
+            121.14533
+        ],
+        "santo tomas de villanueva church miagao iloilo": null,
+        "santo tomas pampanga": [
+            14.9888,
+            120.70905
+        ],
+        "saramsam ylocano laoag ilocos norte": null,
         "sawang capul northern samar": [
             12.40514,
             124.15694
         ],
         "sesgundo noodle factory bato camarines sur": null,
+        "session road baguio benguet": [
+            16.4125,
+            120.59751
+        ],
+        "seven falls zipline lake sebu south cotabato": null,
+        "sharyn s cansi house bacolod negros occidental": [
+            10.67336,
+            122.95962
+        ],
+        "sibalom natural park sibalom antique": [
+            10.74955,
+            122.13458
+        ],
+        "sibulan river santa cruz davao del sur": [
+            6.95296,
+            125.42505
+        ],
+        "sicade kumalarang zamboanga del sur": null,
+        "siquijor airport siquijor siquijor": [
+            9.20918,
+            123.46763
+        ],
         "sitio fuerte morong bataan": null,
+        "sky ranch pampanga san fernando pampanga": [
+            15.05411,
+            120.6971
+        ],
+        "sky ranch tagaytay cavite": [
+            14.09578,
+            120.93722
+        ],
+        "sky ranch tagaytay tagaytay cavite": [
+            14.09505,
+            120.93815
+        ],
+        "sm city iloilo iloilo city iloilo": [
+            10.71446,
+            122.55114
+        ],
         "sm megamall mandaluyong": [
+            14.58473,
+            121.05688
+        ],
+        "sm megamall mandaluyong metro manila": [
             14.58473,
             121.05688
         ],
@@ -443,9 +1155,14 @@
             14.62072,
             121.05336
         ],
+        "son ok pintuyan southern leyte": null,
         "south road properties cebu city": [
             10.28655,
             123.887
+        ],
+        "star city pasay metro manila": [
+            14.55574,
+            120.98575
         ],
         "starmall edsa shaw mandaluyong": [
             14.58314,
@@ -459,243 +1176,612 @@
         "subic bay freeport zambales": null,
         "subic bay freeport zone zambales": null,
         "subic bay zambales": null,
+        "sugba lagoon del carmen surigao del norte": [
+            9.86827,
+            125.96797
+        ],
+        "sugbo sentro fuente osmeña cebu city cebu": null,
+        "sumaguing cave sagada mountain province": [
+            17.06565,
+            120.90278
+        ],
         "surigao provinces": null,
+        "susie s cuisine angeles city pampanga": null,
+        "taal bistro taal batangas": [
+            13.87894,
+            120.92306
+        ],
         "taal volcano batangas": [
             14.01067,
             120.99859
         ],
         "tabak festival tabaco city": null,
+        "taboc opol misamis oriental": [
+            8.51781,
+            124.57598
+        ],
         "tacloban pasalubong sellers": null,
         "talipanan puerto galera oriental mindoro": [
             13.49692,
             120.88789
         ],
+        "tanabag puerto princesa palawan": null,
+        "tatoy s iloilo city iloilo": [
+            10.67988,
+            122.51061
+        ],
+        "tayud liloan cebu": [
+            10.37821,
+            123.99404
+        ],
+        "the chocolate chamber cebu city cebu": null,
+        "the mind museum taguig metro manila": [
+            14.55207,
+            121.04554
+        ],
+        "tibiao river tibiao antique": [
+            11.34452,
+            122.08565
+        ],
+        "timbaban river madalag aklan": [
+            11.48347,
+            122.1851
+        ],
+        "timberland mountain bike park san mateo rizal": null,
         "tineg river tineg abra": [
             17.79445,
             120.8783
         ],
         "tinipak river daraitan tanay rizal": null,
+        "tinuy an falls bislig surigao del sur": [
+            8.17199,
+            126.22822
+        ],
+        "tisa cebu city cebu": [
+            10.30206,
+            123.86896
+        ],
+        "titay s liloan cebu": [
+            10.40406,
+            123.99884
+        ],
+        "top meal food haus poblacion makati metro manila": null,
         "trappist monastery guimaras": [
             10.58102,
             122.57628
+        ],
+        "trellis quezon city metro manila": [
+            14.64533,
+            121.05299
         ],
         "tubbataha reefs natural park palawan": [
             8.92406,
             119.90937
         ],
         "ugmad trade fair mambajao": null,
+        "ugmad trade fair mambajao camiguin": null,
+        "umayam river cabanglasan bukidnon": null,
         "up diliman quezon city": [
             14.65038,
             121.06764
         ],
         "upper calarian zamboanga city": null,
+        "upper lasang malapatan sarangani": null,
+        "urbiztondo beach san juan la union": [
+            16.65912,
+            120.3216
+        ],
         "v rama avenue cebu city": [
             10.31715,
             123.88512
         ],
+        "v rama avenue cebu city cebu": [
+            10.29952,
+            123.88709
+        ],
+        "via mare muntinlupa metro manila": null,
         "viet ville barangay santa lourdes puerto princesa": null,
+        "villa beach iloilo city iloilo": [
+            10.68343,
+            122.49115
+        ],
         "virgin island panglao bohol": [
             9.55595,
             123.71651
         ],
+        "vunong dinette basco batanes": null,
+        "wawa dam rodriguez rizal": [
+            14.72808,
+            121.19176
+        ],
         "white beach boracay": [
             11.96789,
             121.91996
+        ],
+        "woodland airpark magalang pampanga": [
+            15.25447,
+            120.67853
+        ],
+        "wright park baguio benguet": [
+            16.41514,
+            120.61859
         ]
     },
     "notes": {
         "1st colonial grill legazpi city albay": "First Colonial Grill, F. Imperial Street, Bitano, Legazpi, Albay, Bicol Region, 5000, Philippines",
+        "1st colonial grill quezon city metro manila": "outside Metro Manila",
         "70s bistro anonas street quezon city": "70s Bistro, 46, Anonas Street, Quirino 2-B, Project 2, 3rd District, Quezon City, Eastern Manila District, Metro Manila, 1102, Philippines",
         "aban aban calawit busuanga": "no result",
+        "abatan river cortes bohol": "Abatan River, Bohol, Central Visayas, Philippines",
+        "agas agas bridge sogod southern leyte": "not in Sogod",
         "agusan marsh agusan del sur": "Agusan Marsh Wildlife Sanctuary, Agusan del Sur, Caraga, 8510, Philippines",
         "agutaya island palawan": "Agutaya Island, Agutaya, Palawan, Mimaropa, 5320, Philippines",
+        "aida s chicken makati metro manila": "outside Metro Manila",
         "alabat island quezon": "Alabat Island, Quezon, Calabarzon, 4333, Philippines",
+        "albay pili nut candy legazpi city albay": "no result",
+        "alfonso castañeda nueva vizcaya": "Alfonso Castañeda, Nueva Vizcaya, Cagayan Valley, Philippines",
+        "aling lucing s sisig angeles city pampanga": "Aling Lucing's Sisig, Glaciano Valdez Street, Agapito del Rosario, Angeles, Central Luzon, 2009, Philippines",
+        "anawangin cove san antonio zambales": "Anawangin Cove, Zambales, Central Luzon, Philippines",
         "anilao mabini batangas": "Anilao Proper, Mabini, Batangas, Calabarzon, 4202, Philippines",
+        "apag marangle guagua pampanga": "Apag Marangle, Dalan Betis, San Juan Nepomuceno, Betis District, Guagua, Pampanga, Central Luzon, 2003, Philippines",
         "apo island dauin negros oriental": "Apo Island, Dauin, Negros Oriental, Negros Island Region, Philippines",
         "apo reef natural park sablayan occidental mindoro": "Apo Reef Natural Park, Sablayan, Occidental Mindoro, Mimaropa, Philippines",
+        "aqua planet mabalacat pampanga": "Aqua Planet, Jose Abad Santos Avenue, Balibago, Mabalacat, Pampanga, Central Luzon, 2023, Philippines",
         "araneta avenue quezon city": "Araneta Avenue, E. Rodriguez Sr. Avenue, Doña Imelda, Galas, 4th District, Quezon City, Eastern Manila District, Metro Manila, 1113, Philippines",
+        "ardent hot springs mambajao camiguin": "Ardent Hot Springs, Esperanza, Tagdo, Mambajao, Camiguin, Northern Mindanao, 9100, Philippines",
+        "ariel edlagan religious woodcarving paete laguna": "no result",
         "aurora filipino cuisine barangay duhat santa cruz laguna": "no result",
+        "ayala museum makati metro manila": "Ayala Museum, Makati Avenue, Ayala Center Makati, San Lorenzo, District I, Makati, Southern Manila District, Metro Manila, 1228, Philippines",
         "baay river licuan baay abra": "no result",
+        "babag range cebu city cebu": "no result",
         "baclaran pasay city": "Baclaran, Taft Avenue, Barangay 78, Zone 10, District 1, Pasay, Southern Manila District, Metro Manila, 1302, Philippines",
+        "bacolod public plaza bacolod negros occidental": "no result",
+        "bacuit bay el nido palawan": "Bacuit Bay, El Nido, Palawan, Mimaropa, Philippines",
+        "baguio craft brewery baguio benguet": "Baguio Craft Brewery, Ben Palispis Highway, PNB Ville Subdivision, Bakakeng Central, District 14, Tuba, Baguio, Cordillera Administrative Region, 2600, Philippi",
         "baguio district davao city": "outside Davao del Sur",
         "bagumbayan santa cruz laguna": "Bagumbayan, Santa Cruz, Laguna, Calabarzon, 4009, Philippines",
         "baker s hill mitra road barangay santa monica puerto princesa": "no result",
+        "bakhawan eco park kalibo aklan": "Bakhawan Eco-Park, Bakhaw Norte, Kalibo, Aklan, Western Visayas, 5600, Philippines",
+        "baler bay baler aurora": "Baler Bay Viewpoint, Baler-Cemento Road, Castillo, Cemento, Sabang, Baler, Aurora, Central Luzon, 3200, Philippines",
         "balicasag island panglao bohol": "Balicasag Island, Poblacion, Panglao, Bohol, Central Visayas, 6340, Philippines",
+        "baliwag bulacan": "Baliwag, Bulacan, Central Luzon, 3006, Philippines",
+        "baliwag city bulacan": "Baliwag, Bulacan, Central Luzon, 3006, Philippines",
         "balut island davao occidental": "Balut Island, Sarangani, Davao Occidental, Davao Region, 8015, Philippines",
+        "balé santa rita pampanga": "outside Pampanga",
         "banacon island bohol": "Banacon Island, Banacon, Bohol, Central Visayas, Philippines",
         "bandilaan mountain view park": "no result",
+        "bangbang hungduan ifugao": "Bangbang, Hungduan, Ifugao, Cordillera Administrative Region, 3603, Philippines",
+        "bangsamoro museum cotabato city": "no result",
+        "bantayan airport santa fe cebu": "Bantayan Island Airport, Bantayan-Santa Fe Road, M.Y. Village, Suba, Santa Fe, 4th District, Cebu, Central Visayas, 6047, Philippines",
         "bantayan island cebu": "Bantayan Island, Okoy, Cebu, Central Visayas, Philippines",
+        "barrio fiesta quezon city metro manila": "outside Metro Manila",
+        "basilica of saint martin of tours taal batangas": "no result",
+        "bay tal mal zamboanga city zamboanga del sur": "Bay Tal Mal Restaurant, La Purisima Street, Zone IV, Santa Catalina, Zamboanga City, Zamboanga Peninsula, 7000, Philippines",
+        "bencab museum tuba benguet": "other place: Café Sabel",
         "betis guagua pampanga": "San Miguel, Purok 2, Betis District, Guagua, Pampanga, Central Luzon, 2003, Philippines",
+        "big lagoon el nido palawan": "Big Lagoon, El Nido, Palawan, Mimaropa, Philippines",
+        "binondo manila": "Binondo, Third District, Manila, Capital District, Metro Manila, 1006, Philippines",
+        "biosphere reserve of the yapayaos calanasan apayao": "no result",
+        "black lava trail legazpi city albay": "no result",
         "boncod river cavite": "no result",
+        "bontoc museum bontoc mountain province": "Bontoc Museum, Bishop F. Claver Road, Chakalan, Poblacion, Bogbogan, Bontoc, Mountain Province, Cordillera Administrative Region, 2616, Philippines",
+        "boracay aklan": "Boracay, Caticlan, Malay, Aklan, Western Visayas, 5608, Philippines",
+        "boracay malay aklan": "Boracay, Caticlan, Malay, Aklan, Western Visayas, 5608, Philippines",
         "boton falls subic bay freeport": "no result",
         "bulabog beach boracay malay aklan": "no result",
         "bulabog boracay": "no result",
         "burdang lumban festival lumban": "no result",
+        "burdang lumban festival lumban laguna": "no result",
         "burgos river burgos ilocos sur": "no result",
         "buscalan tinglayan kalinga": "Buscalan, Tinglayan, Kalinga, Cordillera Administrative Region, 3804, Philippines",
+        "business inn bacolod negros occidental": "Business Inn, Galo Street, Barangay 9, Villamonte, Bacolod-1, Bacolod, Negros Island Region, 6100, Philippines",
+        "cabadbaran river cabadbaran agusan del norte": "Cabadbaran River, Agusan del Norte, Caraga, Philippines",
+        "cabagnow cave pool anda bohol": "Cabagnow Cave Pool, Julieta Lane, Dagohoy, Bacong, Anda, Bohol, Central Visayas, 6311, Philippines",
+        "café amadeo development cooperative amadeo cavite": "Café Amadeo Development Cooperative, Crisanto Mendoza de los Reyes Avenue, Dagatan, Amadeo, Cavite, Calabarzon, 4119, Philippines",
+        "cagayan de oro river cagayan de oro misamis oriental": "Cagayan de Oro River, Cagayan de Oro, Northern Mindanao, 9000, Philippines",
+        "cagsawa ruins daraga albay": "Cagsawa Ruins, Maharlika Highway, Cullat, Busay, Daraga, Albay, Bicol Region, 4501, Philippines",
         "calaguas island camarines norte": "Calaguas Island Resort, Mahabang Buhangin Beach Path, Mangcawayan, Camarines Norte, Bicol Region, 4603, Philippines",
         "calauit island busuanga palawan": "Calauit Island, Busuanga, Palawan, Mimaropa, Philippines",
+        "calauit safari park busuanga palawan": "Calauit Safari Park, Manlag, Busuanga, Palawan, Mimaropa, Philippines",
         "calawit barangay buluang busuanga palawan": "no result",
         "calinan davao city": "outside Davao del Sur",
+        "callao cave peñablanca cagayan": "Callao Cave, Aggugaddan, Peñablanca, Cagayan, Cagayan Valley, Philippines",
+        "calle budin tayabas quezon": "Calle Budin, Angeles Zone II, Baguio, Tayabas, Quezon, Calabarzon, 4327, Philippines",
+        "calle crisologo vigan ilocos sur": "Calle Crisologo, Barangay VI, Vigan, Ilocos Sur, Ilocos Region, 2700, Philippines",
+        "camachin doña remedios trinidad bulacan": "Camachin, Doña Remedios Trinidad, Bulacan, Central Luzon, 3009, Philippines",
+        "camagong nasipit agusan del norte": "Camagong, Nasipit, Agusan del Norte, Caraga, 8602, Philippines",
         "camotes islands cebu": "Camotes Islands, Cebu, Central Visayas, Philippines",
+        "camp john hay golf course baguio benguet": "Camp John Hay Golf Course, Camp John Hay Eco Trail, Camp John Hay, Country Club, District 11, Baguio, Cordillera Administrative Region, 2600, Philippines",
+        "camp kainomayan botolan zambales": "Camp Kainomayan, Botolan-Capas Road, Baquilan, Zambales, Central Luzon, 2202, Philippines",
+        "camp lookout valencia negros oriental": "Camp Lookout, Bongbong, Valencia, Negros Oriental, Negros Island Region, 6215, Philippines",
+        "camp phillips manolo fortich bukidnon": "Camp Phillips, Agusan Canyon, Manolo Fortich, Bukidnon, Northern Mindanao, 8705, Philippines",
+        "camsur watersports complex pili camarines sur": "no result",
         "cangmatnog siquijor": "Cangmatnog, Cang-atuyom, Siquijor, Negros Island Region, 6228, Philippines",
+        "canlaob river alegria cebu": "no result",
+        "cantabaco toledo cebu": "Cantabaco, Toledo, Cebu, Central Visayas, 6038, Philippines",
         "cantabaco toledo city cebu": "no result",
         "cantabon siquijor": "Cantabon, Siquijor, Negros Island Region, 6225, Philippines",
         "capitol commons pasig": "Capitol Commons, Oranbo, Pasig First District, Pasig, Eastern Manila District, Metro Manila, Philippines",
         "carcar rotunda carcar city": "no result",
+        "carmona racing circuit carmona cavite": "Carmona Racing Circuit, Chrysler Street, Monte Carlo Townhomes, Bancal, Carmona, Cavite, Calabarzon, 4116, Philippines",
         "casa gorordo museum cebu city": "Casa Gorordo Museum, 35, Eduardo Aboitiz Street, Tinago, Carreta, Cebu City, Central Visayas, 6000, Philippines",
+        "casa gorordo museum cebu city cebu": "Casa Gorordo Museum, 35, Eduardo Aboitiz Street, Tinago, Carreta, Cebu City, Central Visayas, 6000, Philippines",
+        "cebu ocean park cebu city cebu": "Cebu Ocean Park, Church Avenue, SM Seaside City Cebu, Basak San Nicolas, Pardo, Cebu City, Central Visayas, 6000, Philippines",
+        "cha kamot naga city camarines sur": "no result",
+        "chico river tabuk kalinga": "Chico River, Kalinga, Cordillera Administrative Region, Philippines",
+        "chocolate hills viewpoint carmen bohol": "outside Bohol",
         "clark freeport zone pampanga": "BIR RDO 21C - Clark Freeport Zone, East Jacinto Street, Clark Center Townhomes, Balibago, Mabalacat, Pampanga, Central Luzon, 2023, Philippines",
+        "cleanfuel motocross park silang cavite": "no result",
+        "cloud 9 general luna surigao del norte": "Cloud 9, Catangnan, General Luna, Surigao del Norte, Caraga, 8419, Philippines",
+        "colette s buko pie san pablo city laguna": "outside Laguna",
         "colon cebu city": "Colon Street, Saremaa, Pahina San Nicolas, Duljo Fatima, Cebu City, Central Visayas, 6000, Philippines",
         "compostela cebu": "Compostela, Cebu, Central Visayas, 6003, Philippines",
+        "coron bay coron palawan": "The Bay Area Coron, 183, Busuanga Loop, Bancuang Baba, Poblacion 3, Poblacion 1, Coron, Palawan, Mimaropa, 5316, Philippines",
         "coron island coron palawan": "Coron Island, Coron, Palawan, Mimaropa, Philippines",
         "corregidor island cavite": "Corregidor Island, Cavite City, Cavite, Calabarzon, 4125, Philippines",
+        "cowhed lake sebu south cotabato": "Cowhed Weaving Center, Tukofol, Poblacion, Lamlahak, Lake Sebu, South Cotabato, Soccsksargen, 9518, Philippines",
+        "crispy piayita bacolod city negros occidental": "no result",
         "cubao expo quezon city": "Cubao Expo, Socorro, Cubao, 3rd District, Quezon City, Eastern Manila District, Metro Manila, 1109, Philippines",
+        "cubao quezon city": "Araneta Center - Cubao, EDSA, San Martin de Porres, Cubao, 4th District, Quezon City, Eastern Manila District, Metro Manila, 1111, Philippines",
         "d original pares project 8 quezon city": "D' Original Pares, Short Horn Street, Villa Socorro, Bahay Toro, Project 8, 1st District, Quezon City, Eastern Manila District, Metro Manila, 1106, Philippines",
+        "dahican beach mati davao oriental": "Dahican Beach, San Francisco, Mati, Davao Oriental, Davao Region, 8200, Philippines",
+        "dahilayan adventure park manolo fortich bukidnon": "Dahilayan Adventure Park, Dahilayan-Licoan Road, Dahilayan, Manolo Fortich, Bukidnon, Northern Mindanao, 8703, Philippines",
+        "dalwangan malaybalay bukidnon": "Dalwangan, Malaybalay, Bukidnon, Northern Mindanao, 8700, Philippines",
+        "dalwangan malaybalay city bukidnon": "Dalwangan, Malaybalay, Bukidnon, Northern Mindanao, 8700, Philippines",
         "danajon bank northern bohol": "no result",
+        "dancalan donsol sorsogon": "Dancalan, Donsol, Sorsogon, Bicol Region, 4715, Philippines",
         "daraitan river tanay rizal": "no result",
         "daraitan tanay rizal": "Daraitan, Tanay, Rizal, Calabarzon, Philippines",
+        "daranak falls tanay rizal": "no result",
+        "datu danwata malita davao occidental": "Datu Danwata, Malita, Davao Occidental, Davao Region, 8012, Philippines",
         "davao gulf": "outside Davao del Sur",
         "dawis beach digos city davao del sur": "no result",
+        "dayangdang naga city camarines sur": "Dayangdang, Naga, Bicol Region, 4400, Philippines",
+        "declaro s pansit bato factory bato camarines sur": "no result",
+        "del carmen mangrove forest del carmen surigao del norte": "no result",
+        "dela cruz house of piña kalibo aklan": "Dela Cruz House of Piña, 81, New Buswang Road, Magdalena Village, Poblacion, Mobo, Kalibo, Aklan, Western Visayas, 5600, Philippines",
         "dennis coffee garden san jose road zamboanga city": "no result",
+        "dennis coffee garden zamboanga city zamboanga del sur": "Dennis Coffee Garden, San Jose Street, Baliwasan Chico, Baliwasan, Campo Islam, Zamboanga City, Zamboanga Peninsula, 7000, Philippines",
+        "deocampo barquillos iloilo city iloilo": "Deocampo Barquillos, Iloilo International Avenue, Santa Barbara Heights, San Sebastian, Iloilo, Western Visayas, 5002, Philippines",
         "didang s cebu": "no result",
+        "didang s mandaue city cebu": "outside Cebu",
+        "diit agutaya palawan": "Diit, Agutaya, Palawan, Mimaropa, 5320, Philippines",
         "dimipac island busuanga": "Dimipac Island, Dimipac, Busuanga, Palawan, Mimaropa, Philippines",
+        "divisoria manila metro manila": "Divisoria, Binondo, Third District, Manila, Capital District, Metro Manila, Philippines",
+        "dolor s kakanin malabon metro manila": "Dolor's Kakanin, Governor Wenceslao Pascual Avenue, Talabahan, Concepcion, Malabon, Northern Manila District, Metro Manila, 1470, Philippines",
+        "doming s ngohiong cebu city cebu": "no result",
         "don salvador benedicto negros occidental": "Don Salvador Benedicto, Negros Occidental, Negros Island Region, 6133, Philippines",
+        "drift motor speedway taytay rizal": "no result",
         "e square greenhills san juan": "E Square, 416, Greenhills, 2nd District, San Juan, Eastern Manila District, Metro Manila, Philippines",
         "eastwood quezon city": "Eastwood City, Bagumbayan, 3rd District, Quezon City, Eastern Manila District, Metro Manila, 1110, Philippines",
+        "eat danao danao bohol": "no result",
+        "ekartraceway quezon city metro manila": "no result",
+        "el deposito brewery san juan metro manila": "El Depósito Brewery, N. Averilla Street, Santa Lucia, 2nd District, San Juan, Eastern Manila District, Metro Manila, 1500, Philippines",
         "el ideal silay city": "El Ideal, 118, Rizal Street, Poblacion, Barangay III, Mambulac, Silay, Negros Occidental, Negros Island Region, 6116, Philippines",
+        "el ideal silay city negros occidental": "El Ideal, 118, Rizal Street, Poblacion, Barangay III, Mambulac, Silay, Negros Occidental, Negros Island Region, 6116, Philippines",
+        "enchanted kingdom santa rosa laguna": "Enchanted Kingdom, RSBS Boulevard, Santa Rosa, Laguna, Calabarzon, 4026, Philippines",
         "entertainment city parañaque": "Asian Entertainment Building, 714, Roxas Boulevard, Baclaran, Parañaque District 1, Parañaque, Southern Manila District, Metro Manila, 1702, Philippines",
+        "ermita manila": "Ermita, Fifth District, Manila, Capital District, Metro Manila, 1000, Philippines",
+        "eskina katambisan catmon cebu": "no result",
         "eva s pancit batil patong tuguegarao": "no result",
+        "everybody s cafe san fernando pampanga": "Everybody's Cafe, MacArthur Highway, Sapa 1, San Felipe, Del Pilar, San Fernando, Pampanga, Central Luzon, 2000, Philippines",
+        "extreme sports philippines puerto galera oriental mindoro": "no result",
+        "fiangtin barlig mountain province": "Fiangtin, Barlig, Mountain Province, Cordillera Administrative Region, 2623, Philippines",
         "fidelisan sagada": "Fidelisan, Sagada, Mountain Province, Cordillera Administrative Region, 2619, Philippines",
+        "fidelisan sagada mountain province": "Fidelisan, Sagada, Mountain Province, Cordillera Administrative Region, 2619, Philippines",
+        "flower island resort taytay palawan": "no result",
         "flower island taytay palawan": "no result",
         "fort santiago intramuros": "Fort Santiago, Mel Lopez Boulevard, Barangay 656, Intramuros, Fifth District, Manila, Capital District, Metro Manila, 1002, Philippines",
+        "full circle craft distillers calamba laguna": "no result",
+        "gaizel s vigan ilocos sur": "no result",
         "galvan street dagupan city pangasinan": "no result",
         "gato island daanbantayan cebu": "no result",
+        "general mariano alvarez cavite": "General Mariano Alvarez, Cavite, Calabarzon, 4117, Philippines",
         "general santos fish port complex barangay tambler": "no result",
         "good shepherd convent baguio": "outside Benguet",
         "good shepherd convent gibraltar road baguio": "no result",
+        "grand rodeo arena masbate city masbate": "no result",
+        "guadalupe carcar cebu": "Guadalupe, Carcar, Cebu, Central Visayas, 6019, Philippines",
+        "guimaras provincial capitol jordan guimaras": "Guimaras Provincial Capitol, Guimaras Circumferential Road, San Miguel, Jordan, Guimaras, Western Visayas, 5045, Philippines",
         "guintubdan negros occidental": "Guintubdan, La Carlota, Negros Occidental, Negros Island Region, Philippines",
+        "hablonan ni lauriana argao cebu": "no result",
         "hacienda de palmeras pasonanca road barangay sta maria zamboanga city": "no result",
         "hagnaya port cebu": "Hagnaya Port, Hagnaya, Cebu, Central Visayas, 6011, Philippines",
+        "hampco cooperative kalibo aklan": "no result",
         "hawaiian philippine company silay": "Hawaiian-Philippine Company, Hawaiian, Silay, Negros Occidental, Negros Island Region, 6116, Philippines",
+        "hawaiian philippine company silay city negros occidental": "Hawaiian-Philippine Company, Hawaiian, Silay, Negros Occidental, Negros Island Region, 6116, Philippines",
         "herrero perez dagupan city pangasinan": "no result",
+        "honda bay puerto princesa palawan": "Honda Bay, Puerto Princesa, Mimaropa, 5300, Philippines",
+        "hundred islands national park alaminos pangasinan": "Hundred Islands National Park, Alaminos, Pangasinan, Ilocos Region, Philippines",
         "ilocos regional museum complex vigan": "no result",
         "ilocos regional museum complex vigan ilocos sur": "no result",
         "ilocos sur including vigan": "no result",
+        "iloilo freedom grandstand iloilo city iloilo": "Iloilo Freedom Grandstand, Muelle Loney Street, Arsenal-Aduana, Zamora-Melliza, City Proper, Iloilo City, Western Visayas, 5000, Philippines",
+        "ilomavis kidapawan city cotabato": "Ilomavis, Kidapawan, Cotabato, Soccsksargen, 9400, Philippines",
         "indag an primary multi purpose cooperative miag ao": "no result",
+        "indag an primary multi purpose cooperative miag ao iloilo": "no result",
+        "intramuros manila": "Intramuros, Fifth District, Manila, Capital District, Metro Manila, 1002, Philippines",
+        "ipil surigao city surigao del norte": "Ipil, Surigao City, Surigao del Norte, Caraga, 8400, Philippines",
         "isabela city basilan": "Isabela, Basilan, Zamboanga Peninsula, 7300, Philippines",
+        "j emmanuel pastries naga city camarines sur": "J Emmanuel Pastries, Magsaysay Avenue, Naga City Subdivision, Concepcion Pequeña, Naga, Bicol Region, 4400, Philippines",
+        "jagna calamay producer cooperative jagna bohol": "no result",
+        "jessie s traditional homemade torta argao cebu": "no result",
+        "jewelmer greenbelt 5 makati metro manila": "not in Makati",
+        "kalabugao impasugong bukidnon": "Kalabugao, Impasugong, Bukidnon, Northern Mindanao, 8702, Philippines",
         "kamayan sa palaisdaan barangay dapdap tayabas city quezon": "Kamayan sa Palaisdaan, Tayabas - Lucban Road, Ibas, Lalo, Tayabas, Quezon, Calabarzon, 4327, Philippines",
         "kap ising s iloilo city": "Kap Ising's Pancit Molo, Donato Pison Avenue, Atria Park District, San Rafael, Mandurriao, Iloilo City, Western Visayas, 5000, Philippines",
         "kapitan moy s house marikina": "no result",
         "kawasan falls badian cebu": "no result",
+        "krb mx speedway antipolo rizal": "KRB MX Speedway Resort, Marcos Highway, Puting Bato, Antipolo, Rizal, Calabarzon, 1870, Philippines",
         "la mesa eco park quezon city": "La Mesa Eco Park, 5th District, Quezon City, Eastern Manila District, Metro Manila, Philippines",
         "la paz san narciso zambales": "La Paz Park, Granvia Street, San Rafael, San Narciso, Zambales, Central Luzon, 2205, Philippines",
+        "la paz sand dunes laoag ilocos norte": "La Paz Sand Dunes, Laoag, Brgy. 62-B Navotas South, Ilocos Norte, Ilocos Region, Philippines",
+        "la trinidad strawberry farm la trinidad benguet": "La Trinidad Strawberry Farm, Strawberry Farm Road, Puguis Proper, PalmaVille, La Trinidad, Benguet, Cordillera Administrative Region, 2601, Philippines",
+        "lake marayag matanog maguindanao del norte": "no result",
         "lake pandin san pablo city laguna": "Lake Pandin, Santo Angel, San Pablo, Laguna, Calabarzon, 4000, Philippines",
+        "lake panlabuhan loreto agusan del sur": "other place: Lake Bokogon",
         "lamlifew malungon sarangani": "Lamlifew, Atlae, Malungon, Sarangani, Soccsksargen, 9503, Philippines",
         "lanang davao city": "outside Davao del Sur",
+        "landingan nagtipunan quirino": "Landingan, Quirino, Cagayan Valley, Philippines",
+        "lantic carmona cavite": "Lantic, Carmona, Cavite, Calabarzon, 4116, Philippines",
         "larsian near fuente osmena cebu city": "no result",
+        "las piñas parañaque wetland park metro manila": "Las Piñas–Parañaque Critical Habitat and Ecotourism Area, Parañaque District 1, Parañaque, Southern Manila District, Metro Manila, Philippines",
+        "lasang secret adventure park initao misamis oriental": "no result",
         "leah s tinuom cabatuan iloilo": "Leah's Tinuom, Cabatuan-Janiuay Road, Zacarias Subdivision, Ayaman Tacas, Baluyan, Iloilo, Western Visayas, 5031, Philippines",
+        "leslie pili nut products sorsogon city sorsogon": "no result",
         "lighthouse cooperative tuguegarao city cagayan": "Lighthouse Cooperative, Bagay Road, Caritan Centro, Balzain West, Tuguegarao, Cagayan, Cagayan Valley, 3500, Philippines",
         "limutan general nakar quezon": "no result",
+        "linan tupi south cotabato": "Linan, Tupi, South Cotabato, Soccsksargen, 9505, Philippines",
+        "liwliwa beach san felipe zambales": "Liwliwa Beach, Laoag, Zambales, Central Luzon, Philippines",
+        "loboc river loboc bohol": "Loboc River, Camisan, Loboc, Bohol, Central Visayas, Philippines",
         "lokal airport road tuguegarao city cagayan": "no result",
+        "loon coastal geomorphic conservation park loon bohol": "no result",
+        "los banos laguna": "other place: Los Baños",
+        "lumban church lumban laguna": "other place (checked by hand)",
+        "maayon capiz": "Maayon, Barangay Aglimocon, Manayupit, Ma-ayon, Capiz, Western Visayas, Philippines",
+        "mactan cebu international airport lapu lapu city cebu": "Mactan–Cebu International Airport, Oppus Compound, Deca Homes 2, Bankal, Lapu-Lapu, Central Visayas, 6016, Philippines",
+        "mactan island cebu": "Mactan, Lapu-Lapu, Cebu, Central Visayas, Philippines",
+        "mactan island lapu lapu cebu": "Mactan, Lapu-Lapu, Cebu, Central Visayas, Philippines",
+        "madkart dagupan pangasinan": "no result",
         "magsaysay durian park davao city": "no result",
         "makati central square makati": "Makati Central Square, Chino Roces Avenue, Kayamanan A, Pio del Pilar, District I, Makati, Southern Manila District, Metro Manila, 1231, Philippines",
         "malabon food tours": "no result",
         "malagos baguio district davao city": "outside Davao del Sur",
         "malagos davao city": "outside Davao del Sur",
+        "malagos davao city davao del sur": "outside Davao del Sur",
         "malagos garden resort baguio district davao city": "outside Davao del Sur",
+        "malagos garden resort davao city davao del sur": "outside Davao del Sur",
         "malanas river abra": "Malanas River, Badas, Abra, Cordillera Administrative Region, Philippines",
+        "malapascua island daanbantayan cebu": "other place: Chiringuito",
+        "malate manila": "Malate, Fifth District, Manila, Capital District, Metro Manila, 1004, Philippines",
         "malaueg church poblacion rizal": "no result",
+        "malaueg church rizal cagayan": "no result",
         "maligcong bontoc mountain province": "Poblacion - Maligcong Road, Favuyan, Caluttit, Pospos, Bontoc, Mountain Province, Cordillera Administrative Region, 2616, Philippines",
+        "mallari distillery tayabas quezon": "Mallari Distillery, Pedro Paterno Street, San Diego Zone I, Baguio, Tayabas, Quezon, Calabarzon, 4327, Philippines",
         "maltanubong island busuanga": "no result",
         "mama belen s kitchenette malabon": "no result",
+        "mambukal mountain resort murcia negros occidental": "no result",
+        "mambukal resort murcia negros occidental": "Mambukal Spring Resort, Mambukal Falls trail, Mambukal, Minoyan, Murcia, Negros Occidental, Negros Island Region, 6129, Philippines",
+        "mandarangan trail kidapawan cotabato": "Kidapawan Trail, Toril District, Magpet, Cotabato, Soccsksargen, 9404, Philippines",
+        "mang larry s isawan quezon city metro manila": "Mang Larry’s Isawan, Magiting Street, U.P. Village, Diliman, 4th District, Quezon City, Eastern Manila District, Metro Manila, 1101, Philippines",
+        "manila baywalk manila metro manila": "Manila Baywalk, Barangay 699, Malate, Fifth District, Manila, Capital District, Metro Manila, 1004, Philippines",
         "manjuyod sandbar bais bay negros oriental": "no result",
         "manokan country bacolod": "outside Negros Occidental",
         "manta bowl san jacinto masbate": "no result",
         "maribago lapu lapu city": "manual: the match was the National Museum in Cebu City, not Maribago",
+        "maribojoc uplifted marine terrace maribojoc bohol": "no result",
         "marikina shoe museum": "Marikina Shoe Museum, 315, Jose P. Rizal Street, Midtown Subdivision, San Roque, District I, Marikina, Eastern Manila District, Metro Manila, 1800, Philippines",
+        "masungi georeserve baras rizal": "no result",
+        "metro cebu": "other place (checked by hand)",
+        "miag ao iloilo": "other place: Miagao",
+        "mila s tokwa t baboy angeles city pampanga": "Mila's Tokwa't Baboy, South Drive, Balibago, Angeles, Central Luzon, 2024, Philippines",
         "mines view park baguio": "outside Benguet",
+        "miyamit falls porac pampanga": "Miyamit Falls, Sapang Uwak, Porac, Pampanga, Central Luzon, Philippines",
         "molo district iloilo city": "Molo District Health Center, Lopez Jaena Street, Tap-oc, Katilingban, Molo, Iloilo City, Western Visayas, 5000, Philippines",
         "monad shoal daanbantayan cebu": "no result",
+        "monfort bat sanctuary island garden city of samal davao del norte": "Monfort Bat Sanctuary, Tambo, Babak District, Samal, Davao del Norte, Davao Region, 8118, Philippines",
+        "montalban gorge rodriguez rizal": "no result",
+        "montalban rizal": "Montalban, Rizal, Calabarzon, 1860, Philippines",
+        "morning sun eatery quezon city metro manila": "Morning Sun Eatery, J. P. Rizal Street, Bayanihan, Villa Maria Clara, Project 4, 3rd District, Quezon City, Eastern Manila District, Metro Manila, 1109, Philipp",
         "mount arayat pampanga": "Mount Arayat, Arayat, Pampanga, Central Luzon, 2012, Philippines",
         "mount banahaw quezon": "Mount Banahaw, Tayabas, Quezon, Calabarzon, 4327, Philippines",
+        "mount bandilaan nature park siquijor siquijor": "Mount Bandilaan Nature Park, Cang-agong, Siquijor, Negros Island Region, Philippines",
+        "mount batulao nasugbu batangas": "Mount Batulao, Calaca, Batangas, Calabarzon, 4212, Philippines",
         "mount hamiguitan davao oriental": "Mount Hamiguitan, San Isidro, Davao Oriental, Davao Region, 8209, Philippines",
+        "mount hibok hibok mambajao camiguin": "Mount Hibok-Hibok, Catarman, Camiguin, Northern Mindanao, 9104, Philippines",
         "mount kitanglad bukidnon": "Mount Kitanglad, Impasugong, Bukidnon, Northern Mindanao, 8702, Philippines",
         "mount maoanan rizal": "no result",
+        "mount maoanan rizal cagayan": "no result",
         "mount pinatubo": "Mount Pinatubo, Zambales, Central Luzon, Philippines",
+        "mount pinatubo capas tarlac": "outside Tarlac",
         "mount pulag benguet": "Mount Pulag, Benguet, Cordillera Administrative Region, Philippines",
+        "mount pulag national park kabayan benguet": "no result",
+        "mount ugo itogon benguet": "Mount Ugo, Nueva Vizcaya, Cagayan Valley, Philippines",
+        "mount victoria narra palawan": "Mount Victoria, Palawan, Mimaropa, Philippines",
+        "museo ilocos norte laoag city ilocos norte": "Museo Ilocos Norte, V. Llanes Street, Barangay 9, Laoag, Brgy. 11, Ilocos Norte, Ilocos Region, 2900, Philippines",
+        "museo sugbo cebu city cebu": "Museo Sugbo, M.J. Cuenco Avenue, Tejero, Carreta, Cebu City, Central Visayas, 6000, Philippines",
         "n s amoranto sr street quezon city": "N.S. Amoranto Park, N. S. Amoranto Sr. Avenue, N.S. Amoranto, La Loma, 1st District, Quezon City, Eastern Manila District, Metro Manila, 1114, Philippines",
+        "naga tiwi albay": "Naga, Albay, Bicol Region, 4513, Philippines",
+        "nagbacalan loomweavers multi purpose cooperative paoay ilocos norte": "no result",
         "naghalin bridge catmon": "Naghalin Bridge, Santo Niño, Corazon, Catmon, Cebu, Central Visayas, 6006, Philippines",
+        "naghalin bridge catmon cebu": "Naghalin Bridge, Santo Niño, Corazon, Catmon, Cebu, Central Visayas, 6006, Philippines",
+        "namarabar peñarrubia abra": "Namarabar, Peñarrubia, Abra, Cordillera Administrative Region, 2804, Philippines",
+        "napaling reef panglao bohol": "no result",
         "narra avenue bacolod city": "no result",
+        "national museum kabayan branch kabayan benguet": "no result",
+        "national museum of fine arts manila metro manila": "National Museum of Fine Arts, Padre Burgos Avenue, 659, Ermita, Fifth District, Manila, Capital District, Metro Manila, 1000, Philippines",
+        "national museum of natural history manila metro manila": "National Museum of Natural History, Kalaw Avenue, Ermita, Fifth District, Manila, Capital District, Metro Manila, 1000, Philippines",
         "national museum of the philippines manila": "no result",
+        "national museum of the philippines manila metro manila": "no result",
         "negros island": "manual: an island of two provinces, too wide for a pin",
         "new buswang kalibo aklan": "New Buswang Road, Magdalena Village, Poblacion, Mobo, Kalibo, Aklan, Western Visayas, 5600, Philippines",
         "new clark city tarlac": "New Clark City, Cristo Rey, Capas, Tarlac, Central Luzon, Philippines",
         "new manila quezon city": "New Manila, 4th District, Quezon City, Eastern Manila District, Metro Manila, Philippines",
         "newport city pasay": "Newport City Bus Station, Gate 7, Barangay 183, Zone 20, District 1, Pasay, Southern Manila District, Metro Manila, 1309, Philippines",
         "newport world resorts pasay": "Newport World Resorts, Newport Boulevard, Newport, Barangay 183, Zone 20, District 1, Pasay, Southern Manila District, Metro Manila, 1309, Philippines",
+        "nipa brew makati metro manila": "Nipa Brew Taproom & Brewhouse, 9639, Kamagong Street, San Antonio, District I, Makati, Southern Manila District, Metro Manila, 1203, Philippines",
+        "north bais bay bais negros oriental": "no result",
         "northern sierra madre natural park isabela": "Northern Sierra Madre Natural Park, Isabela, Cagayan Valley, Philippines",
+        "nuestra señora de la asunción church santa maria ilocos sur": "outside Ilocos Sur",
         "nuvali laguna": "Yankee Candle At True Value Nuvali, Nuvali Boulevard, Santo Domingo, Santa Rosa, Laguna, Calabarzon, 4026, Philippines",
+        "ocean adventure morong bataan": "Ocean Adventure, Ilanin Road, Morong, Bataan, Central Luzon, 2108, Philippines",
+        "ogod river donsol sorsogon": "Ogod River, Pilar, Sorsogon, Bicol Region, 4715, Philippines",
+        "ola farm sagada mountain province": "no result",
         "olango island cebu": "no result",
+        "olango island wildlife sanctuary lapu lapu city cebu": "Olango Island Wildlife Sanctuary, San Vicente Road, San Vicente, Lapu-Lapu, Central Visayas, 6015, Philippines",
+        "old carcel museum vigan ilocos sur": "no result",
+        "old mati airport mati city davao oriental": "no result",
         "ongpin street binondo manila": "Ongpin Street, Binondo, Third District, Manila, Capital District, Metro Manila, 1006, Philippines",
+        "our lady of the philippines trappist abbey jordan guimaras": "Our Lady of the Philippines Trappist Abbey, San Miguel, Jordan, Guimaras, Western Visayas, Philippines",
+        "p b dionisio range quezon city metro manila": "no result",
         "p zamora street tacloban": "outside Leyte",
+        "p zamora street tacloban city leyte": "P. Zamora Street, Barangay 27, Barangay 25, Downtown, Tacloban, Eastern Visayas, 6500, Philippines",
         "pagburnayan vigan city ilocos sur": "Barangay VII, Vigan, Ilocos Sur, Ilocos Region, 2700, Philippines",
+        "pagburnayan vigan ilocos sur": "other place: Barangay VII",
         "pagsanjan falls cavinti laguna": "Pagsanjan Falls, Cavinti, Laguna, Calabarzon, 4013, Philippines",
         "pahiyas festival route lucban": "no result",
+        "palaui island santa ana cagayan": "Palaui Island, Santa Ana, Cagayan, Cagayan Valley, 3514, Philippines",
         "palm grill quezon city": "Palm Grill, 179, Tomas Morato Avenue, Laging Handa, Diliman, 4th District, Quezon City, Eastern Manila District, Metro Manila, 1103, Philippines",
+        "palm grill quezon city metro manila": "Palm Grill, 179, Tomas Morato Avenue, Laging Handa, Diliman, 4th District, Quezon City, Eastern Manila District, Metro Manila, 1103, Philippines",
         "palm grill tomas morato quezon city": "Palm Grill, 179, Tomas Morato Avenue, Laging Handa, Diliman, 4th District, Quezon City, Eastern Manila District, Metro Manila, 1103, Philippines",
         "pamilacan island baclayon bohol": "no result",
+        "pampanga international circuit porac pampanga": "no result",
+        "panaderia dimas alang pasig metro manila": "Dimas-alang Bakery, A. Mabini Street, Kapasigan, Pasig First District, Pasig, Eastern Manila District, Metro Manila, 1606, Philippines",
         "panagsama beach moalboal cebu": "Freediving Philippines, Panagsama Beach, Moalboal, Cebu, Central Visayas, 6032, Philippines",
         "panamao sulu": "Old Panamao, Sulu, Zamboanga Peninsula, Philippines",
+        "panaytayan mansalay oriental mindoro": "outside Oriental Mindoro",
         "pansi festival cabagan": "no result",
+        "pansol calamba laguna": "Pansol, Ibuna Street, Pansol, Calamba, Laguna, Calabarzon, 4027, Philippines",
+        "paoay sand dunes paoay ilocos norte": "Paoay Sand Dunes, Calayab Road, Calayab, Ilocos Norte, Ilocos Region, 2900, Philippines",
+        "papa bolo tagaytay cavite": "Papa Bolo, Tagaytay-Nasugbu Road, Kaybagal South, Tagaytay, Cavite, Calabarzon, 4120, Philippines",
         "paquibato davao city": "outside Davao del Sur",
+        "parangbasak lamitan city basilan": "Parangbasak, Lamitan, Basilan, Bangsamoro, Philippines",
         "pasalubong center across miag ao church": "no result",
         "pasayahan sa lucena festival lucena city": "no result",
         "paseo del mar zamboanga city": "outside Zamboanga del Sur",
+        "pastrana park kalibo aklan": "Pastrana Park, Poblacion, Bulwang, Mobo, Kalibo, Aklan, Western Visayas, 5600, Philippines",
         "pescador island moalboal cebu": "no result",
         "philippine arena bulacan": "Philippine Arena, Arena Way, Mahabang Parang, Santa Maria, Bulacan, Central Luzon, 3018, Philippines",
+        "philippine tarsier foundation sanctuary corella bohol": "no result",
+        "philippine tarsier sanctuary corella bohol": "Philippine Tarsier Sanctuary, Tagbilaran City - Corella - Sikatuna - Loboc Road, Poblacion Ⅰ, Poblacion Ⅱ, Canapnapan, Bohol, Central Visayas, 6337, Philippines",
+        "picnic grove tagaytay cavite": "Picnic Grove, Iruhin South, Tagaytay, Cavite, Calabarzon, 4120, Philippines",
+        "pikit bus terminal pikit cotabato": "no result",
         "pioneer avenue general santos city": "outside South Cotabato",
+        "plaza anghel angeles city pampanga": "no result",
         "plaza burgos vigan": "Plaza Burgos, Barangay I, Vigan, Ilocos Sur, Ilocos Region, 2700, Philippines",
+        "plaza burgos vigan ilocos sur": "Plaza Burgos, Barangay I, Vigan, Ilocos Sur, Ilocos Region, 2700, Philippines",
         "plaza san luis complex intramuros": "Plaza San Luis Complex, Intramuros, Fifth District, Manila, Capital District, Metro Manila, 1002, Philippines",
+        "pradera verde lubao pampanga": "Pradera Verde, Prado Siongco, Lubao, Pampanga, Central Luzon, 2005, Philippines",
         "pujada bay davao oriental": "Pujada Bay, Mati, Davao Oriental, Davao Region, 8200, Philippines",
         "punta engano road lapu lapu city": "no result",
+        "puraran beach baras catanduanes": "Puraran Beach, Puraran, Baras, Catanduanes, Bicol Region, Philippines",
+        "putohan sa carbon cebu city cebu": "no result",
+        "quiapo manila": "Quiapo, Third District, Manila, Capital District, Metro Manila, 1001, Philippines",
+        "quiapo manila metro manila": "Quiapo, Third District, Manila, Capital District, Metro Manila, 1001, Philippines",
+        "quirino watersports complex cabarroguis quirino": "no result",
+        "rep eastwood theater quezon city metro manila": "no result",
+        "rice terraces farmers cooperative banaue ifugao": "no result",
         "rinconada district camarines sur": "no result",
+        "riviera golf club silang cavite": "no result",
+        "robinsons starmills city of san fernando pampanga": "Robinsons Starmills, Jose Abad Santos Avenue, San Jose, San Fernando, Pampanga, Central Luzon, 2000, Philippines",
         "roli s roli s arcade la salle avenue bacolod city": "no result",
+        "rowilda s loomweaving vigan city ilocos sur": "no result",
+        "rtfc trading post kiangan ifugao": "no result",
+        "rydelle s hill alegria surigao del norte": "no result",
+        "sabang beach baler aurora": "Sabang Beach, Buhangin, Purok 3, Sabang, Baler, Aurora, Central Luzon, Philippines",
+        "sabang beach puerto galera oriental mindoro": "Sabang Beach, Sabang, Palangan, Puerto Galera, Oriental Mindoro, Mimaropa, Philippines",
         "sabang puerto princesa palawan": "outside Palawan",
+        "safii ranch maasim sarangani": "no result",
         "saint james the apostle parish church paete": "no result",
+        "saint james the apostle parish church paete laguna": "outside Laguna",
         "salugan camalig albay": "no result",
         "samal island davao del norte": "Samal, Davao del Norte, Davao Region, Philippines",
         "san agustin church intramuros": "San Agustin Church, General Luna Street, Barangay 658, Intramuros, Fifth District, Manila, Capital District, Metro Manila, 1002, Philippines",
+        "san agustin church paoay ilocos norte": "outside Ilocos Norte",
         "san antonio siquijor": "San Antonio, Siquijor, Negros Island Region, 6225, Philippines",
+        "san jose de buenavista antique": "San Jose de Buenavista, Antique, Western Visayas, 5700, Philippines",
         "san luis capul northern samar": "San Luis, Capul, Northern Samar, Eastern Visayas, Philippines",
+        "san pedro apostol church loboc bohol": "outside Bohol",
+        "san pedro square davao city davao del sur": "no result",
         "santa catalina street carcar city": "no result",
         "santa inez tanay rizal": "no result",
+        "santa juliana capas tarlac": "Santa Juliana, Capas, Tarlac, Central Luzon, Philippines",
+        "santo niño san vicente palawan": "Santo Niño, Palawan, Mimaropa, Philippines",
+        "santo tomas batangas": "Santo Tomas, Batangas, Calabarzon, 4234, Philippines",
+        "santo tomas de villanueva church miagao iloilo": "outside Iloilo",
+        "santo tomas pampanga": "Santo Tomas, Pampanga, Central Luzon, 2020, Philippines",
+        "saramsam ylocano laoag ilocos norte": "no result",
         "sawang capul northern samar": "Sawang, Capul, Northern Samar, Eastern Visayas, Philippines",
         "sesgundo noodle factory bato camarines sur": "no result",
+        "session road baguio benguet": "Session Road, Kabayanihan, District 18, Central Business District, Baguio, Cordillera Administrative Region, 2600, Philippines",
+        "seven falls zipline lake sebu south cotabato": "no result",
+        "sharyn s cansi house bacolod negros occidental": "Sharyn's Cansi House, Nara Avenue, Chinatown, Villamonte, Bacolod-1, Bacolod, Negros Island Region, 6100, Philippines",
+        "sibalom natural park sibalom antique": "Sibalom Natural Park, Sibalom, Antique, Western Visayas, 5713, Philippines",
+        "sibulan river santa cruz davao del sur": "Sibulan River, Santa Cruz, Davao del Sur, Davao Region, 8001, Philippines",
+        "sicade kumalarang zamboanga del sur": "other kind: Sicade Barangay Health Station",
+        "siquijor airport siquijor siquijor": "Siquijor Airport, Siquijor Circumferential Road, Tugas, Cang-alwang, Caticugan, Siquijor, Negros Island Region, Philippines",
         "sitio fuerte morong bataan": "no result",
+        "sky ranch pampanga san fernando pampanga": "Sky Ranch Pampanga, Sky Cycle, Masamat, San Fernando, Pampanga, Central Luzon, 2000, Philippines",
+        "sky ranch tagaytay cavite": "Sky Ranch, Tagaytay-Nasugbu Road, Kaybagal South, Tagaytay, Cavite, Calabarzon, 4120, Philippines",
+        "sky ranch tagaytay tagaytay cavite": "Sky Ranch, Tagaytay-Nasugbu Road, Kaybagal South, Tagaytay, Cavite, Calabarzon, 4120, Philippines",
+        "sm city iloilo iloilo city iloilo": "SM City Iloilo, Benigno S. Aquino Jr. Avenue, Bolilao, Mandurriao, Iloilo City, Western Visayas, 5000, Philippines",
         "sm megamall mandaluyong": "SM Megamall, EDSA, Wack-Wack Greenhills, Mandaluyong, Eastern Manila District, Metro Manila, 1555, Philippines",
+        "sm megamall mandaluyong metro manila": "SM Megamall, EDSA, Wack-Wack Greenhills, Mandaluyong, Eastern Manila District, Metro Manila, 1555, Philippines",
         "smart araneta coliseum cubao": "Smart Araneta Coliseum, General Araneta Avenue, Araneta City, Socorro, Cubao, 3rd District, Quezon City, Eastern Manila District, Metro Manila, 1109, Philippine",
+        "son ok pintuyan southern leyte": "not in Pintuyan",
         "south road properties cebu city": "South Road Properties, CCLEX Pathway, Cebu South Road Properties, Suba, Duljo Fatima, Pardo, Cebu City, Central Visayas, 6000, Philippines",
+        "star city pasay metro manila": "Star City, Vicente Sotto Street, CCP Complex, Barangay 76, Zone 10, District 1, Pasay, Southern Manila District, Metro Manila, 1307, Philippines",
         "starmall edsa shaw mandaluyong": "All FM, EDSA, Highway Hills, Mandaluyong, Eastern Manila District, Metro Manila, 1555, Philippines",
         "streets around the señor divino tesoro shrine calasiao pangasinan": "no result",
         "suba cebu city": "Suba, Duljo Fatima, Cebu City, Central Visayas, 6000, Philippines",
         "subic bay freeport zambales": "outside Zambales",
         "subic bay freeport zone zambales": "outside Zambales",
         "subic bay zambales": "outside Zambales",
+        "sugba lagoon del carmen surigao del norte": "Sugba Lagoon Ticketing, San Jose Street, Del Carmen, Mabuhay, Del Carmen, Surigao del Norte, Caraga, 6418, Philippines",
+        "sugbo sentro fuente osmeña cebu city cebu": "no result",
+        "sumaguing cave sagada mountain province": "Sagada Sumaguing Cave, Sagada South Road, Makingking, Ambasing, Sagada, Mountain Province, Cordillera Administrative Region, 2619, Philippines",
         "surigao provinces": "no result",
+        "susie s cuisine angeles city pampanga": "not in Angeles City",
+        "taal bistro taal batangas": "Taal Bistro, Calle Ananias Diokno, Poblacion 13, Caysasay, Ipil, Taal, Batangas, Calabarzon, 4208, Philippines",
         "taal volcano batangas": "Taal Volcano, San Nicolas, Batangas, Calabarzon, 4207, Philippines",
         "tabak festival tabaco city": "no result",
+        "taboc opol misamis oriental": "Taboc, Molugan, Bonbon, Opol, Misamis Oriental, Northern Mindanao, 9016, Philippines",
         "tacloban pasalubong sellers": "no result",
         "talipanan puerto galera oriental mindoro": "Talipanan, Puerto Galera, Oriental Mindoro, Mimaropa, Philippines",
+        "tanabag puerto princesa palawan": "outside Palawan",
+        "tatoy s iloilo city iloilo": "Tatoy’s Resort, Iloilo South Coastal Road, Avanceña Subdivision, Santo Niño Sur, Villa de Arevalo, Iloilo City, Western Visayas, 5000, Philippines",
+        "tayud liloan cebu": "Tayud, Lilo-an, Cebu, Central Visayas, 6002, Philippines",
+        "the chocolate chamber cebu city cebu": "outside Cebu",
+        "the mind museum taguig metro manila": "The Mind Museum, 3rd Avenue, Bonifacio Global City, Fort Bonifacio, Taguig District 2, Taguig, Southern Manila District, Metro Manila, 1635, Philippines",
+        "tibiao river tibiao antique": "Tibiao River, Tibiao, Antique, Western Visayas, 5707, Philippines",
+        "timbaban river madalag aklan": "Timbaban River, Madalag, Aklan, Western Visayas, Philippines",
+        "timberland mountain bike park san mateo rizal": "no result",
         "tineg river tineg abra": "TIneg River, Tineg, Abra, Cordillera Administrative Region, 2822, Philippines",
         "tinipak river daraitan tanay rizal": "no result",
+        "tinuy an falls bislig surigao del sur": "Tinuy-an Falls, Bislig, Surigao del Sur, Caraga, Philippines",
+        "tisa cebu city cebu": "Tisa, Pardo, Cebu City, Central Visayas, 6000, Philippines",
+        "titay s liloan cebu": "Titay's Liloan Rosquillos and Delicacies, Cebu North Road, Poblacion, Lilo-an, Cebu, Central Visayas, 6002, Philippines",
+        "top meal food haus poblacion makati metro manila": "no result",
         "trappist monastery guimaras": "Our Lady of the Philippines Trappist Abbey, San Miguel, Jordan, Guimaras, Western Visayas, Philippines",
+        "trellis quezon city metro manila": "Trellis Restaurant, 40, Matalino Street, Central, Diliman, 4th District, Quezon City, Eastern Manila District, Metro Manila, 1100, Philippines",
         "tubbataha reefs natural park palawan": "Tubbataha Reefs Natural Park, Palawan, Mimaropa, Philippines",
         "ugmad trade fair mambajao": "no result",
+        "ugmad trade fair mambajao camiguin": "no result",
+        "umayam river cabanglasan bukidnon": "outside Bukidnon",
         "up diliman quezon city": "University of the Philippines Diliman, G. Apacible Street, Area 3, U.P. Campus, Diliman, 4th District, Quezon City, Eastern Manila District, Metro Manila, 1101,",
         "upper calarian zamboanga city": "outside Zamboanga del Sur",
+        "upper lasang malapatan sarangani": "no result",
+        "urbiztondo beach san juan la union": "Urbiztondo Beach, Dalumpinas Oeste, Purok 7, Bangcusay, San Juan, La Union, Ilocos Region, Philippines",
         "v rama avenue cebu city": "Vicente Rama Avenue, Englis, Banawa, Guadalupe, Cebu City, Central Visayas, 6000, Philippines",
+        "v rama avenue cebu city cebu": "Vicente Rama Avenue, Admeral, San Nicolas Proper, Calamba, Pardo, Cebu City, Central Visayas, 6000, Philippines",
+        "via mare muntinlupa metro manila": "not in Muntinlupa",
         "viet ville barangay santa lourdes puerto princesa": "no result",
+        "villa beach iloilo city iloilo": "Villa Beach, Molo, Alegre, Oton, Iloilo, Western Visayas, 5020, Philippines",
         "virgin island panglao bohol": "Virgin Island, Panglao, Bohol, Central Visayas, 6340, Philippines",
-        "white beach boracay": "WaterColors Boracay Dive Resort, Station 1, White Beach, Balabag, Boracay Main Road, Hagdan, Newcoast, Balabag, Malay, Aklan, Western Visayas, 5608, Philippines"
+        "vunong dinette basco batanes": "no result",
+        "wawa dam rodriguez rizal": "Wawa Dam, Sapa, Wawa, Montalban, Rizal, Calabarzon, 1860, Philippines",
+        "white beach boracay": "WaterColors Boracay Dive Resort, Station 1, White Beach, Balabag, Boracay Main Road, Hagdan, Newcoast, Balabag, Malay, Aklan, Western Visayas, 5608, Philippines",
+        "woodland airpark magalang pampanga": "Woodland Airpark, San Miguel-San Antonio-Santa Maria Road, Santa Maria, Magalang, Pampanga, Central Luzon, 2011, Philippines",
+        "wright park baguio benguet": "Wright Park, Gibraltar Road, Mines View Condominium, Lualhati, District 11, Baguio, Cordillera Administrative Region, 2600, Philippines"
     }
 }

@@ -24,24 +24,16 @@
         ],
         "where": [
             {
-                "place": "Batangas and Laguna",
-                "note": "Look for adobong dilaw, colored with turmeric. Batangas cooks also make a red version with achuete water instead of soy sauce."
-            },
-            {
-                "place": "Cavite",
-                "note": "The local version stirs mashed pork liver into the sauce."
-            },
-            {
-                "place": "Bicol",
-                "note": "Adobo sa gata, simmered with coconut milk, is common in Bicolano kitchens."
+                "place": "Taal Bistro, Taal, Batangas",
+                "note": "A Manila Bulletin writer ate adobong manok sa dilaw, chicken adobo colored with turmeric, at this restaurant near the Taal Basilica in 2023. Batangas cooks also make a red version with achuete water."
             },
             {
                 "place": "Zamboanga City",
                 "note": "Another home of adobo sa gata, the coconut milk version."
             },
             {
-                "place": "Pampanga",
-                "note": "Kapampangan cooks make adobong kamaru, mole crickets cooked in the adobo style."
+                "place": "Everybody's Cafe, San Fernando, Pampanga",
+                "note": "A long-running Kapampangan restaurant on MacArthur Highway that serves adobong kamaru, mole crickets cooked in the adobo style, along with betute and tapang damulag."
             }
         ],
         "tips": [
@@ -72,7 +64,10 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Philippine_adobo",
             "https://tastingtable.com/1207520/how-adobo-became-a-filipino-staple",
-            "https://www.gmanetwork.com/news/lifestyle/food/794925/adobo-standardized-dti-establishes-committee-to-set-standards-for-it-and-other-pinoy-dishes/story"
+            "https://www.gmanetwork.com/news/lifestyle/food/794925/adobo-standardized-dti-establishes-committee-to-set-standards-for-it-and-other-pinoy-dishes/story",
+            "https://mb.com.ph/2023/5/20/Come-to-Taal",
+            "https://businessmirror.com.ph/2024/06/22/food-fun-and-tradition-reasons-to-visit-pampanga-in-2024/",
+            "https://www.sunstar.com.ph/article/140684/dining-at-everybodys-cafe-"
         ]
     },
     "sinigang": {
@@ -104,20 +99,16 @@
                 "note": "Sinigang is Tagalog in origin, and the tamarind version with pork, shrimp or fish is the classic here."
             },
             {
-                "place": "Iloilo and Negros",
-                "note": "Look for batuan, the local souring fruit, in sinigang and in cansi, the beef soup Bacolod is known for."
+                "place": "Sharyn's Cansi House, Bacolod, Negros Occidental",
+                "note": "Open since 1985, this eatery serves cansi, beef shank soup soured with batuan, the Western Visayan fruit also used in sinigang. Manila Bulletin called cansi a cross between bulalo and sinigang."
             },
             {
-                "place": "Pampanga",
-                "note": "The Aeta dish bule uses lima beans and sour alibangbang leaves. Kapampangan bulanglang is a related sour stew."
+                "place": "Vigan, Ilocos Sur",
+                "note": "Vigan eateries serve sinanglaw, the Ilocano soup of beef innards flavored with bile, a regional relative of sinigang. Sour alibangbang leaves are another Ilocano souring ingredient."
             },
             {
-                "place": "Ilocos",
-                "note": "Sour alibangbang leaves are an Ilocano ingredient, and sinanglaw, a sour beef stew made with kamias or tamarind, is the regional relative."
-            },
-            {
-                "place": "Cebu",
-                "note": "Linarang, the Cebuano sour fish dish, is a close cousin of sinigang."
+                "place": "Cordova, Cebu",
+                "note": "Fishing barangays such as Buagsong cook linarang nga bakasi, reef eel stewed with soy sauce, black beans and sambag (tamarind), a local take on the Cebuano sour stew linarang."
             }
         ],
         "tips": [
@@ -151,7 +142,11 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Sinigang",
             "https://www.pepper.ph/posts/sinigang-souring-agents",
-            "https://mb.com.ph/2023/3/8/may-asim-pa-rin-unusual-souring-agents-used-in-sinigang"
+            "https://mb.com.ph/2023/3/8/may-asim-pa-rin-unusual-souring-agents-used-in-sinigang",
+            "https://mb.com.ph/2025/08/20/a-taste-of-home-bacolods-best-eats",
+            "https://philstar.com/lifestyle/food-and-leisure/2018/02/15/1787803/24-hours-vigan",
+            "https://www.mycebu.ph/article/cordova-bakasi/",
+            "https://www.sunstar.com.ph/cebu/local-news/entoy-founder-of-famous-eatery-in-cordova-passes-away"
         ]
     },
     "lechon": {
@@ -262,16 +257,16 @@
                 "note": "The home of sizzling sisig and of the Sisig Fiesta, revived in 2017 on Valdes Street at the old railroad crossing where Aling Lucing started."
             },
             {
-                "place": "Lower Pampanga",
-                "note": "The older, non-sizzling style of boiled ears soaked in vinegar and soy sauce comes from here. In Guagua, Conching restaurant serves a traditional version with liver cooked adobo style."
+                "place": "Guagua, Pampanga",
+                "note": "The older, non-sizzling sisig of lower Pampanga is made around Guagua: boiled pig ears with onions, labuyo and pepper, soaked in vinegar and soy sauce to keep their crunch."
             },
             {
                 "place": "Malolos, Bulacan",
                 "note": "Known for a mushroom sisig served with fried rice and egg."
             },
             {
-                "place": "Metro Manila",
-                "note": "Sisig is widely served, often topped with egg and mayonnaise, a Manila habit Kapampangan cooks dislike."
+                "place": "Trellis, Quezon City, Metro Manila",
+                "note": "Angeleno Dan Tayag began serving sizzling sisig at this restaurant on Matalino Street around 1980. In 2025 it sold out of sisig for the first time in 45 years after a Netflix feature."
             }
         ],
         "tips": [
@@ -305,7 +300,8 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Sisig",
             "https://www.gmanetwork.com/news/lifestyle/food/651699/sisig-with-egg-and-mayo-thanks-but-kapampangans-aren-t-having-any-of-that/story/",
-            "https://en.wikipedia.org/wiki/Filipino_cuisine"
+            "https://en.wikipedia.org/wiki/Filipino_cuisine",
+            "https://philstarlife.com/news-and-views/831209-trellis-sells-out-sisig-first-time-45-years-after-somebody-feed-phil-feature"
         ]
     },
     "kare-kare": {
@@ -333,8 +329,8 @@
         ],
         "where": [
             {
-                "place": "Pampanga",
-                "note": "The province most often credited with kare-kare, though the claim is not backed by documents. A good place to taste it alongside other Kapampangan dishes."
+                "place": "Everybody's Cafe, San Fernando, Pampanga",
+                "note": "Pampanga is most often credited with kare-kare, though no document backs the claim. Manila Bulletin's Sandy Daza named kare-kare among the dishes of this long-running Kapampangan restaurant in 2023."
             },
             {
                 "place": "Cainta, Rizal",
@@ -373,7 +369,10 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Kare-kare",
             "https://en.wikipedia.org/wiki/Cainta",
-            "https://panlasangpinoy.com/kare-kare-recipe/"
+            "https://panlasangpinoy.com/kare-kare-recipe/",
+            "https://mb.com.ph/2023/2/9/the-pampanga-day-tour-for-foodies",
+            "https://businessmirror.com.ph/2024/06/22/food-fun-and-tradition-reasons-to-visit-pampanga-in-2024/",
+            "https://www.sunstar.com.ph/article/140684/dining-at-everybodys-cafe-"
         ]
     },
     "crispy-pata": {
@@ -401,16 +400,16 @@
         ],
         "where": [
             {
-                "place": "Metro Manila",
-                "note": "Crispy pata is a standard on Filipino restaurant menus, and many places serve a boneless version as their specialty."
+                "place": "Barrio Fiesta, Quezon City, Metro Manila",
+                "note": "Philstar credits Rod Ongpauco of the Barrio Fiesta family with inventing crispy pata. The chain's branch at SM City North EDSA lists crispy pata and kare-kare among its best-known dishes."
             },
             {
                 "place": "Narvacan, Ilocos Sur",
                 "note": "Called the ground zero of bagnet, the Ilocano cousin of crispy pata. Vendors fry it for the public market, and the town holds a Bagnet Festival a week before Christmas."
             },
             {
-                "place": "Ilocos region",
-                "note": "Order bagnet with rice, dipped in sukang Iloko (the local vinegar) or bagoong, or as a topping for pinakbet."
+                "place": "Laoag, Ilocos Norte",
+                "note": "Manila Bulletin's Sol Vanzi bought bagnet from Laoag's best-known makers on a 2024 food trip. Order it with rice, dipped in sukang Iloko or bagoong, or on top of pinakbet."
             }
         ],
         "tips": [
@@ -443,7 +442,10 @@
             "https://www.pinoyrecipe.net/crispy-pata-recipe-learn-how-to-cook-crispy-pata/",
             "https://en.wikipedia.org/wiki/Filipino_cuisine",
             "https://en.wikipedia.org/wiki/Bagnet",
-            "https://businessmirror.com.ph/2017/02/05/narvacan-ilocos-surs-bagnet-festival/"
+            "https://businessmirror.com.ph/2017/02/05/narvacan-ilocos-surs-bagnet-festival/",
+            "https://philstar.com/entertainment/2017/07/19/1727533/rod-ongpauco-man-who-invented-crispy-pata",
+            "https://www.smsupermalls.com/whats-new/savoring-local-flavor-explore-filipino-dining-hotspots-right-here-at-sm-supermalls",
+            "https://mb.com.ph/2024/3/28/a-diy-ilocos-food-trip"
         ]
     },
     "bulalo": {
@@ -471,8 +473,8 @@
         ],
         "where": [
             {
-                "place": "Batangas",
-                "note": "The province best known for bulalo and for its cattle. The traditional version here skips the vegetables and may be seasoned with sibot herbs."
+                "place": "Rose and Grace Restaurant, Santo Tomas, Batangas",
+                "note": "Opened by Conchita Ascano in 1970, this turo-turo restaurant on the Maharlika Highway in the poblacion is known for bulalo. Traditional Batangas bulalo skips the vegetables and may be seasoned with sibot herbs."
             },
             {
                 "place": "Tagaytay, Cavite",
@@ -517,7 +519,9 @@
             "https://www.sbs.com.au/language/filipino/en/article/bulalo-a-hearty-soup-for-the-filipino-soul/3zj5kk5ts",
             "https://en.wikipedia.org/wiki/Tagaytay",
             "https://en.wikipedia.org/wiki/Batangas",
-            "https://mb.com.ph/2023/3/8/may-asim-pa-rin-unusual-souring-agents-used-in-sinigang"
+            "https://mb.com.ph/2023/3/8/may-asim-pa-rin-unusual-souring-agents-used-in-sinigang",
+            "https://www.philstar.com/lifestyle/food-and-leisure/2006/11/30/372511/good-bone",
+            "https://mb.com.ph/2024/1/13/salisi-gang-robs-ofw-in-batangas"
         ]
     },
     "tinola": {
@@ -545,16 +549,16 @@
         ],
         "where": [
             {
-                "place": "Iloilo and Aklan",
-                "note": "Look for binakol, chicken cooked in coconut water with grated coconut and lemongrass, traditionally prepared in bamboo tubes or coconut shells."
+                "place": "Tatoy's, Iloilo City, Iloilo",
+                "note": "This restaurant on Sto. Nino Sur in Arevalo serves binakol, chicken cooked in coconut water with grated coconut and lemongrass, along with its native chicken and other Ilonggo dishes."
             },
             {
-                "place": "Cebu",
-                "note": "The Cebuano relative is linarang, a sour fish soup in the same family as tinola."
+                "place": "La-ud Restaurant, Malay, Aklan",
+                "note": "At Hue Hotels and Resorts on Boracay's Station 2, this restaurant cooks Aklanon dishes, among them chicken binakol, native chicken in coconut water with lemongrass and ginger."
             },
             {
-                "place": "Ilocos",
-                "note": "Lauya, the Ilocano soup of pork or beef knuckles, is the regional cousin."
+                "place": "Cordova, Cebu",
+                "note": "The Cebuano relative of tinola is linarang. Fishing barangays here such as Buagsong cook linarang nga bakasi, reef eel stewed with soy sauce, black beans and sambag (tamarind)."
             }
         ],
         "tips": [
@@ -589,7 +593,11 @@
             "https://en.wikipedia.org/wiki/Tinola",
             "https://www.pinoyrecipe.net/tinolang-manok/",
             "https://www.gutenberg.org/files/6737/6737-h/6737-h.htm",
-            "https://en.wikipedia.org/wiki/Binakol"
+            "https://en.wikipedia.org/wiki/Binakol",
+            "https://philstarlife.com/living/817588-iloilo-must-visit-restaurants",
+            "https://mb.com.ph/2023/7/26/elevating-aklanon-cuisine-on-your-favorite-beach",
+            "https://www.mycebu.ph/article/cordova-bakasi/",
+            "https://www.sunstar.com.ph/cebu/local-news/entoy-founder-of-famous-eatery-in-cordova-passes-away"
         ]
     },
     "halo-halo": {
@@ -783,8 +791,8 @@
                 "note": "The main market has long had lumpia wrapper makers. The Market Manila blog documented a family stall cooking each sheet by hand on a cast iron plate over coals."
             },
             {
-                "place": "Metro Manila wet markets",
-                "note": "Markets such as Pasig's sell ready lumpia wrappers in small, medium and large sizes for home cooks."
+                "place": "Business Inn, Bacolod, Negros Occidental",
+                "note": "A Manila Bulletin writer recommended this Bacolod restaurant's lumpia Shanghai in 2025, served with its signature sticky sweet-and-sour sauce, an order she says few people know to ask for."
             }
         ],
         "tips": [
@@ -822,7 +830,8 @@
             "https://en.wikipedia.org/wiki/Popiah",
             "https://www.tastingtable.com/1511068/lumpiang-shanghai-filipino-egg-roll-history",
             "http://www.marketmanila.com/archives/marketmans-quest-for-the-thinnest-lumpia-wrappers",
-            "https://www.sunstar.com.ph/article/155732"
+            "https://www.sunstar.com.ph/article/155732",
+            "https://mb.com.ph/2025/08/20/a-taste-of-home-bacolods-best-eats"
         ]
     },
     "lumpiang-sariwa": {
@@ -1008,10 +1017,6 @@
             {
                 "place": "Aklan",
                 "note": "Look for linapay, the Aklanon taro leaf bundle of pounded freshwater shrimp and young coconut."
-            },
-            {
-                "place": "Iloilo",
-                "note": "Ilonggo cooks make pangat with a sour note from batuan or kamias, and dagmay with taro leaves and shoots."
             }
         ],
         "tips": [
@@ -1084,8 +1089,8 @@
                 "note": "Home of the sweeter style and of Mang Inasal, founded here in 2003. Barrio Inasal is another name food guides point to."
             },
             {
-                "place": "Metro Manila",
-                "note": "Bacolod-style inasal restaurants have operated here since the 1990s, and the Makati branch of Aida's was included in the first Michelin Guide Philippines in 2025."
+                "place": "Aida's Chicken, Makati, Metro Manila",
+                "note": "On the lower ground floor of Makati Cinema Square on Chino Roces Avenue, this Bacolod-style inasal eatery was named Michelin Selected in the first Michelin Guide Philippines, announced in October 2025."
             },
             {
                 "place": "Bulabog, Boracay",
@@ -1126,7 +1131,8 @@
             "https://en.wikipedia.org/wiki/Inihaw",
             "https://www.dailyguardian.com.ph/bacolod-inasal-declared-as-important-cultural-property/",
             "https://philstarlife.com/living/107638-chicken-inasal-best-rated-filipino-food-taste-atlas",
-            "https://www.bacolodchickeninasal.com/2008/history.html"
+            "https://www.bacolodchickeninasal.com/2008/history.html",
+            "https://mb.com.ph/2025/10/31/the-smoky-secret-of-makati-cinema-square-aidas-chicken-joins-the-michelin-selected-list"
         ]
     },
     "la-paz-batchoy": {
@@ -1162,8 +1168,8 @@
                 "note": "Popoy's here serves a milky, almost creamy broth that a Manila Bulletin writer recommended for first-timers."
             },
             {
-                "place": "SM City Iloilo, Mandurriao",
-                "note": "Venue of the Batchoy Festival during Dinagyang week in January, with an eating contest and an expo of batchoy from around the province."
+                "place": "SM City Iloilo, Iloilo City, Iloilo",
+                "note": "The mall in Mandurriao hosted the first Batchoy Festival in January 2020, during Dinagyang week, with an eating contest and an expo of batchoy from around the province."
             }
         ],
         "tips": [
@@ -1199,7 +1205,8 @@
             "https://en.wikipedia.org/wiki/Batchoy",
             "https://www.exploreiloilo.com/do/info/la-paz-batchoy/",
             "https://mb.com.ph/2023/01/26/batchoy-conversation-with-karen-davila/",
-            "https://www.imtnews.ph/iloilo-holds-first-batchoy-festival/"
+            "https://www.imtnews.ph/iloilo-holds-first-batchoy-festival/",
+            "https://www.iloilotoday.com/iloilo-batchoy-festival/"
         ]
     },
     "pancit-canton": {
@@ -1313,8 +1320,8 @@
                 "note": "The home of Pancit Malabon, the thick-noodle, seafood-heavy cousin of palabok. Mama Belen's Kitchenette, which began as Rosy's Pancit in 1946, is one of the long-running names."
             },
             {
-                "place": "Pampanga",
-                "note": "Look for pancit luglug, the Kapampangan version with thicker noodles cooked by dipping them in boiling water."
+                "place": "Everybody's Cafe, San Fernando, Pampanga",
+                "note": "This Kapampangan restaurant started after World War II serving pancit luglug, Pampanga's version of palabok, and mami. It is still on MacArthur Highway in San Fernando."
             },
             {
                 "place": "Binondo, Manila",
@@ -1356,7 +1363,9 @@
             "https://www.hungryhuy.com/pancit-palabok/",
             "https://www.sbs.com.au/language/filipino/en/article/how-did-a-town-called-malabon-become-known-for-pansit/v5opzdny9",
             "https://www.gmanetwork.com/news/lifestyle/food/993080/how-did-pancit-malabon-come-to-be/story/",
-            "https://www.philstar.com/lifestyle/food-and-leisure/2012/05/10/805030/long-live-pancit/amp/"
+            "https://www.philstar.com/lifestyle/food-and-leisure/2012/05/10/805030/long-live-pancit/amp/",
+            "https://www.sunstar.com.ph/article/140684/dining-at-everybodys-cafe-",
+            "https://businessmirror.com.ph/2024/06/22/food-fun-and-tradition-reasons-to-visit-pampanga-in-2024/"
         ]
     },
     "pancit-habhab": {
@@ -1471,12 +1480,12 @@
                 "note": "Look for binakhaw, cured fish mixed with dungon fruit extract and topped with green mango."
             },
             {
-                "place": "Cebu",
-                "note": "Kinilaw here is often made with tuba vinegar, and Cebu and Bohol also make kinilaw nga nangka with young jackfruit."
+                "place": "Lapu-Lapu City, Cebu",
+                "note": "Barangay Mactan, near the Liberty Shrine, has long had sutukil restaurants where seafood is grilled, stewed or eaten raw as kinilaw. Cebu and Bohol also make kinilaw nga nangka with young jackfruit."
             },
             {
-                "place": "Batanes",
-                "note": "The Ivatan make lataven, their own version of kinilaw."
+                "place": "Vunong Dinette, Basco, Batanes",
+                "note": "On Taytay Road in Barangay Kayhuvokan, this eatery cooks Ivatan food, including kilawen, the local kinilaw, served on sweet potato. Lataven is another Ivatan take on kinilaw."
             }
         ],
         "tips": [
@@ -1507,7 +1516,9 @@
             "https://en.wikipedia.org/wiki/Kinilaw",
             "https://www.pinoywit.com/kinilaw-history-origin-evolution/",
             "https://www.philstar.com/the-freeman/cebu-lifestyle/2018/05/18/1816398/versions-kinilaw",
-            "https://www.tatlerasia.com/dining/journeys/kinilaw-vs-kilawin"
+            "https://www.tatlerasia.com/dining/journeys/kinilaw-vs-kilawin",
+            "https://www.philstar.com/the-freeman/metro-cebu/2015/09/11/1498899/lapu-lapus-sutukil-fame-waning",
+            "https://primer.com.ph/food/restaurant-type/healthy-organic/vunong-dinette-at-jessicas-place-in-basco-batanes-a-haven-of-authentic-ivatan-cuisine"
         ]
     },
     "bagnet": {
@@ -1684,20 +1695,16 @@
         ],
         "where": [
             {
-                "place": "Ilocos Sur and Ilocos Norte",
-                "note": "Order dinardaraan, the drier Ilocano version made with sugarcane vinegar, often paired with bagnet. Ilocos Sur cooks also make sapsapuriket with chicken blood."
+                "place": "Vigan, Ilocos Sur",
+                "note": "Order dinardaraan, the drier Ilocano dinuguan made with sugarcane vinegar and often paired with bagnet. In 2025 the executive chef of Vigan's Hotel Luna cooked sapsapuriket, the chicken blood version, for visiting media."
             },
             {
-                "place": "Pampanga",
-                "note": "Look for tidtad, the Kapampangan blood stew, and in Masantol, tidtad itik made with duck."
+                "place": "Everybody's Cafe, San Fernando, Pampanga",
+                "note": "Look for tidtad, the Kapampangan blood stew, one of the dishes Manila Bulletin's Sandy Daza named for this restaurant in 2023. In Masantol, cooks make tidtad itik with duck."
             },
             {
-                "place": "Batangas",
-                "note": "Sinungaok is the local name for dinuguan made with choice cuts of pork rather than offal."
-            },
-            {
-                "place": "Nueva Ecija",
-                "note": "Try tinumis, a soupier blood stew soured with tamarind or young tamarind leaves."
+                "place": "La-ud Restaurant, Malay, Aklan",
+                "note": "This Boracay restaurant at Hue Hotels and Resorts on Station 2 serves bas-uy, Aklan's version of dinuguan, pork ribs stewed in a soup of liver and pork blood."
             }
         ],
         "tips": [
@@ -1734,7 +1741,11 @@
             "https://panlasangpinoy.com/pork-dinuguan-recipe/",
             "http://www.marketmanila.com/archives/dinuguan-phobia",
             "https://www.philstar.com/lifestyle/food-and-leisure/2025/05/25/2442882/recipe-sapsapuriket-ilocano-blood-stew",
-            "https://en.wikipedia.org/wiki/Kapampangan_cuisine"
+            "https://en.wikipedia.org/wiki/Kapampangan_cuisine",
+            "https://philstar.com/lifestyle/food-and-leisure/2018/02/15/1787803/24-hours-vigan",
+            "https://mb.com.ph/2023/2/9/the-pampanga-day-tour-for-foodies",
+            "https://businessmirror.com.ph/2024/06/22/food-fun-and-tradition-reasons-to-visit-pampanga-in-2024/",
+            "https://mb.com.ph/2023/7/26/elevating-aklanon-cuisine-on-your-favorite-beach"
         ]
     },
     "kaldereta": {
@@ -1928,8 +1939,8 @@
                 "note": "Ask for royal bibingka, a small cupcake-shaped bibingka topped with cheese."
             },
             {
-                "place": "Davao Region",
-                "note": "Durian bibingka is the regional version to look for."
+                "place": "Plaza Anghel, Angeles City, Pampanga",
+                "note": "Across the Holy Rosary basilica in Barangay Sto. Rosario, more than five stalls sell bibingka and puto bumbong during the Christmas season, SunStar reported in 2026."
             }
         ],
         "tips": [
@@ -1967,7 +1978,8 @@
             "https://mb.com.ph/2025/12/17/rizal-provinces-simbang-gabi-tradition-delights-foodies-craving-for-bibingka-puto-bumbong",
             "https://www.philstar.com/the-freeman/cebu-lifestyle/2016/01/16/1543478/local-yummies-bibingka-sa-mandawe",
             "https://www.gmanetwork.com/news/topstories/nation/970546/not-just-a-istmas-craving-how-filipinos-are-connected-by-bibingka-puto-bumbong/story",
-            "https://goodnewspilipinas.com/?p=5798"
+            "https://goodnewspilipinas.com/?p=5798",
+            "https://www.sunstar.com.ph/pampanga/puto-bumbung-bibingka-signal-christmas-season-in-angeles-city"
         ]
     },
     "puto-bumbong": {
@@ -1999,12 +2011,12 @@
                 "note": "The stalls near the Antipolo Cathedral serve puto bumbong during Simbang Gabi, either with butter and condensed milk or the traditional way with sugar and grated coconut. One stall sells it all year."
             },
             {
-                "place": "Metro Manila",
-                "note": "Manila Bulletin cited the Manila Hotel and Via Mare in 2020 for serving the classic recipe without modern add-ons, an option outside Simbang Gabi season."
+                "place": "Via Mare, Muntinlupa, Metro Manila",
+                "note": "Open since 1975, this Filipino restaurant lists puto bumbong and bibingka among its signatures, with a branch at the Landmark in Filinvest City, Alabang. Manila Bulletin noted that it keeps the original recipe."
             },
             {
-                "place": "Batangas and Pampanga",
-                "note": "Look for putong sulot, the white glutinous rice cousin of puto bumbong, sold beyond the Christmas season."
+                "place": "Plaza Anghel, Angeles City, Pampanga",
+                "note": "Across the Holy Rosary basilica in Barangay Sto. Rosario, more than five stalls steam puto bumbong and bake bibingka during the Christmas season, SunStar reported in 2026."
             }
         ],
         "tips": [
@@ -2041,7 +2053,9 @@
             "https://mb.com.ph/2020/11/11/the-many-ways-to-enjoy-puto-bumbong",
             "https://www.gmanetwork.com/entertainment/celebritylife/food/57560/what-gives-puto-bumbong-its-color-no-its-not-ube/story",
             "https://www.gmanetwork.com/news/topstories/nation/970546/not-just-a-istmas-craving-how-filipinos-are-connected-by-bibingka-puto-bumbong/story",
-            "https://mb.com.ph/2025/12/17/rizal-provinces-simbang-gabi-tradition-delights-foodies-craving-for-bibingka-puto-bumbong"
+            "https://mb.com.ph/2025/12/17/rizal-provinces-simbang-gabi-tradition-delights-foodies-craving-for-bibingka-puto-bumbong",
+            "https://www.tatlerasia.com/dining/via-mare",
+            "https://www.sunstar.com.ph/pampanga/puto-bumbung-bibingka-signal-christmas-season-in-angeles-city"
         ]
     },
     "leche-flan": {
@@ -2069,8 +2083,8 @@
         ],
         "where": [
             {
-                "place": "Pampanga",
-                "note": "Atching Lilian Borromeo's heirloom egg-yolk desserts have made her restaurant a stop for food travelers. Holy Rosary Church in the province is also tied to the egg-white mortar story."
+                "place": "Kusinang Matua, Mexico, Pampanga",
+                "note": "Atching Lilian Borromeo, honored in Mexico town as a guardian of Kapampangan heirloom recipes, reopened her restaurant here in 2021. Her heirloom egg-yolk desserts have made it a stop for food travelers."
             },
             {
                 "place": "Baclayon, Bohol",
@@ -2114,7 +2128,9 @@
             "https://www.executivegourmet.ph/leche-flan-history-recipe/",
             "https://philstarlife.com/geeky/603282-egg-whites-egg-yolks-cultural-heritage-preservation",
             "https://en.wikipedia.org/wiki/Tocino_de_cielo",
-            "https://en.wikipedia.org/wiki/Halo-halo"
+            "https://en.wikipedia.org/wiki/Halo-halo",
+            "https://www.mexicopampanga.gov.ph/cucinang-matua-ng-atching-lillian-is-back-and-ready-to-serve/",
+            "https://qa.philstar.com/lifestyle/food-and-leisure/2022/01/14/2153890/pan-de-san-nicolas-pampangas-famed-cookies-believed-have-healing-powers"
         ]
     },
     "ensaymada": {
@@ -2142,16 +2158,16 @@
         ],
         "where": [
             {
-                "place": "Pampanga",
-                "note": "Look for the province's very rich ensaymada, made with layers of butter and cheese in the dough."
+                "place": "Panaderia Dimas-Alang, Pasig, Metro Manila",
+                "note": "On A. Mabini Street, this bakery, renamed Dimas-Alang in 1919 and counted among the oldest still running in the country, still bakes ensaymada along with pandesal, monay and pan de coco."
             },
             {
                 "place": "Malolos, Bulacan",
                 "note": "Ensaymada Malolos is counted among the city's local food products, worth asking for at local bakeries."
             },
             {
-                "place": "Mallorca, Spain",
-                "note": "The original ensaïmada, made with saïm and protected by a European geographical indication. Visitors often carry boxed ones home as gifts."
+                "place": "Luis Bakery, Cuenca, Batangas",
+                "note": "A family bakery on the national highway in Cuenca, the town known as the Home of the Bakers. Manila Bulletin's Sol Vanzi wrote in 2025 about its red cherry and purple ube ensaymada."
             }
         ],
         "tips": [
@@ -2187,7 +2203,9 @@
             "https://es.wikipedia.org/wiki/Ensaimada",
             "https://www.bostonglobe.com/lifestyle/food-dining/2016/01/18/mallorca-history-coiled-dough-ensaimada-traditional-pastry/u0TPTEiAkQU4IAbzTuwKrN/story.html",
             "https://www.gmanetwork.com/news/balitambayan/talakayan/1002101/level-up-na-ensaymada-ginamitan-ng-katutubong-paraan-ng-paggawa-at-nilagyan-ng-munggo/story/",
-            "https://en.wikipedia.org/wiki/Malolos"
+            "https://en.wikipedia.org/wiki/Malolos",
+            "https://tribune.net.ph/2026/06/29/pride-in-heritage-a-short-tour-of-pasigs-historic-center",
+            "https://mb.com.ph/2025/1/2/purple-and-red-ensaymada-nutty-birthday-cake"
         ]
     },
     "turon": {
@@ -2287,16 +2305,16 @@
         ],
         "where": [
             {
-                "place": "UP Diliman, Quezon City",
-                "note": "Mang Larry's Isawan has grilled isaw on campus since 1984 and has moved several times. In 2017 it reopened on Balagtas Street near Ang Bahay ng Alumni, with isaw manok, liver, pig's ear and gizzard."
+                "place": "Mang Larry's Isawan, Quezon City, Metro Manila",
+                "note": "Grilling isaw on the UP Diliman campus since 1984, the stall was evicted in February 2026 after a court-ordered closure and reopened at 28 Road 20, Project 8, Quezon City."
             },
             {
                 "place": "Metro Manila",
                 "note": "The birthplace of Filipino street barbecue. Afternoon barbecue stalls and night markets sell isaw alongside other skewers."
             },
             {
-                "place": "Cebu",
-                "note": "Ask for ilogon, the Cebuano name for pork intestine skewers, at barbecue stalls."
+                "place": "Sugbo Sentro Fuente Osmeña, Cebu City, Cebu",
+                "note": "Cebu City's barbecue strip beside Chong Hua Hospital, long known as Larsian, reopened under this name in 2023. Ask the grill stalls for ilogon, the Cebuano name for pork intestine skewers."
             }
         ],
         "tips": [
@@ -2334,7 +2352,10 @@
             "https://en.wikipedia.org/wiki/Chitterlings",
             "https://wwwnc.cdc.gov/travel/page/food-water-safety",
             "https://www.who.int/news-room/fact-sheets/detail/food-safety",
-            "https://www.sbs.com.au/food/article/inihaw-barbecue-the-filipino-chargrill-way/lswbq6der"
+            "https://www.sbs.com.au/food/article/inihaw-barbecue-the-filipino-chargrill-way/lswbq6der",
+            "https://www.gmanetwork.com/news/lifestyle/food/979537/up-diliman-s-mang-larry-s-isawan-reopens-in-another-qc-location/story",
+            "https://www.philstar.com/cebu-news/2023/09/09/2295001/larsian-reopens",
+            "https://www.sunstar.com.ph/cebu/capitol-to-bring-back-larsian"
         ]
     },
     "piaya": {
@@ -2445,12 +2466,12 @@
                 "note": "Nilaga's home region. Both the beef and pork versions are traditional here, served with rice."
             },
             {
-                "place": "Batangas",
-                "note": "Bulalo, the bone-marrow cousin of nilagang baka, is native to Batangas and Cavite. Ordering it there is an easy way to compare the two styles."
+                "place": "Rose and Grace Restaurant, Santo Tomas, Batangas",
+                "note": "Bulalo, the bone-marrow cousin of nilagang baka, is native to Batangas and Cavite. This turo-turo restaurant on the Maharlika Highway, open since 1970, is known for it, an easy way to compare the two."
             },
             {
-                "place": "Western Visayas",
-                "note": "Try cansi, the sour batuan version of a boiled beef soup, to see how the same idea changes in the Visayas."
+                "place": "Sharyn's Cansi House, Bacolod, Negros Occidental",
+                "note": "Try cansi, the Western Visayan beef soup soured with batuan, at this Bacolod eatery open since 1985, to see how the boiled beef soup changes in the Visayas."
             }
         ],
         "tips": [
@@ -2486,7 +2507,10 @@
             "https://panlasangpinoy.com/nilagang-baka-recipe/",
             "https://cooking.umamidays.com/pork-ribs-and-vegetable-soup-nilagang-tadyang-ng-baboy/",
             "https://en.wikipedia.org/wiki/Bulalo",
-            "https://www.sbs.com.au/food/the-cook-up-with-adam-liaw/article/which-filipino-tomato-based-stews-are-which/tx77scbbp"
+            "https://www.sbs.com.au/food/the-cook-up-with-adam-liaw/article/which-filipino-tomato-based-stews-are-which/tx77scbbp",
+            "https://www.philstar.com/lifestyle/food-and-leisure/2006/11/30/372511/good-bone",
+            "https://mb.com.ph/2024/1/13/salisi-gang-robs-ofw-in-batangas",
+            "https://mb.com.ph/2025/08/20/a-taste-of-home-bacolods-best-eats"
         ]
     },
     "mechado": {
@@ -2668,10 +2692,6 @@
             {
                 "place": "Fiestas and family gatherings",
                 "note": "Menudo is a standard handa, the food prepared for celebrations, often next to kaldereta."
-            },
-            {
-                "place": "Cebu and the Visayas",
-                "note": "Ask for ginamay or ginagmay, the Cebuano names for the same small-cut stew."
             }
         ],
         "tips": [
@@ -2736,8 +2756,8 @@
         ],
         "where": [
             {
-                "place": "Ilocos Norte",
-                "note": "Look for pinakbet made with fish bagoong and topped with bagnet. Claude Tayag names Ilocos Norte restaurants that pioneered modern Ilocano cooking with it."
+                "place": "Saramsam Ylocano, Laoag, Ilocos Norte",
+                "note": "Claude Tayag named the Blas family's Saramsam among the Ilocos Norte restaurants that pioneered modern Ilocano cooking. Its menu on Giron Street lists pinakbet, bagnet and poque-poque."
             },
             {
                 "place": "Farming towns of the Ilocos Region",
@@ -2784,7 +2804,8 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Pinakbet",
             "https://www.philstar.com/lifestyle/food-and-leisure/2009/03/12/447269/pakbet-love-it-or-hate-it",
-            "https://panlasangpinoy.com/pakbet/"
+            "https://panlasangpinoy.com/pakbet/",
+            "https://primer.com.ph/food/?p=15722"
         ]
     },
     "pancit-bihon": {
@@ -2818,10 +2839,6 @@
             {
                 "place": "Panciterias nationwide",
                 "note": "Look for bihon guisado on any panciteria menu, often next to canton and sotanghon. Order a platter to share."
-            },
-            {
-                "place": "Cebu",
-                "note": "Try bam-i, the Cebuano mix of bihon and canton noodles with pork, chicken and shrimp."
             },
             {
                 "place": "Birthday and fiesta tables",
@@ -3043,8 +3060,8 @@
                 "note": "Hometown of Leticia Hizon, credited with the sweet tocino most Filipinos know. The meat processing company she co-founded began in the city."
             },
             {
-                "place": "Pampanga",
-                "note": "Look for pindang babi or pindang damulag, the older sour-sweet cured meats, alongside modern tocino."
+                "place": "Everybody's Cafe, San Fernando, Pampanga",
+                "note": "Order tapang damulag, the carabao meat cure SunStar says is also called pindang damulag, at this long-running Kapampangan restaurant. San Fernando served pindang damulag at the 2024 Manyaman Festival."
             },
             {
                 "place": "Silog eateries nationwide",
@@ -3088,7 +3105,10 @@
             "https://en.wikipedia.org/wiki/Tocino",
             "https://www.angsarap.net/2020/05/18/pindang-babi/",
             "https://seasia.yale.edu/node/1154",
-            "https://en.wikipedia.org/wiki/Silog"
+            "https://en.wikipedia.org/wiki/Silog",
+            "https://www.sunstar.com.ph/article/140684/dining-at-everybodys-cafe-",
+            "https://businessmirror.com.ph/2024/06/22/food-fun-and-tradition-reasons-to-visit-pampanga-in-2024/",
+            "https://mb.com.ph/2024/5/25/every-bite-tells-a-story-pampanga-celebrates-manyaman-festival"
         ]
     },
     "beef-tapa": {
@@ -3636,6 +3656,10 @@
             {
                 "place": "Filipino restaurants nationwide",
                 "note": "Look for it among the appetizers or pulutan, the dishes meant for sharing with drinks."
+            },
+            {
+                "place": "Mila's Tokwa't Baboy, Angeles City, Pampanga",
+                "note": "A restaurant on San Andres Street in Barangay Sto. Domingo, known for chicharon bulaklak along with sisig and tokwa't baboy, according to Manila Bulletin. The Michelin Guide added it to its selection in 2026."
             }
         ],
         "tips": [
@@ -3671,7 +3695,10 @@
             "https://en.wikipedia.org/wiki/Chicharr%C3%B3n",
             "http://reelandgrill.blogspot.com/2011/02/tsitsaron-or-chicharon-bulaklak-deep.html",
             "https://panlasangpinoy.com/chicharon-bulaklak/",
-            "https://businessmirror.com.ph/2023/08/08/exotic-foods-philippines/"
+            "https://businessmirror.com.ph/2023/08/08/exotic-foods-philippines/",
+            "https://mb.com.ph/2023/2/9/the-pampanga-day-tour-for-foodies",
+            "https://www.gmanetwork.com/news/lifestyle/food/1008119/following-michelin-guide-recognition-pampanga-s-mila-s-tokwa-t-baboy-recalls-sari-sari-store-beginnings/story/",
+            "https://www.gmanetwork.com/news/lifestyle/food/1007720/pampanga-restaurants-land-in-the-michelin-guide-philippines-for-first-time/story/"
         ]
     },
     "chicharon-bituka": {
@@ -3780,12 +3807,8 @@
                 "note": "It is also served as ulam with rice. Ask whether it is pork or beef if that matters to you."
             },
             {
-                "place": "Bicol Region",
-                "note": "Ask for kandingga, the Bicolano name for the same spicy chopped offal dish."
-            },
-            {
-                "place": "Ilocos",
-                "note": "Look for dinaldalem, which home cooks describe as an Ilocano relative of bopis."
+                "place": "Naga City, Camarines Sur",
+                "note": "Ask for kandingga, the Bicolano name for bopis. Philstar found sizzling kandingga, pork lungs and heart sauteed with carrots and chilies, on a Naga restaurant menu."
             }
         ],
         "tips": [
@@ -3821,7 +3844,8 @@
             "https://en.wikipedia.org/wiki/Bopis",
             "https://www.tagaloglang.com/bopis/",
             "http://www.busogsarap.com/2011/04/bopis.html",
-            "https://panlasangpinoy.com/bopis/"
+            "https://panlasangpinoy.com/bopis/",
+            "https://philstar.com/cebu-lifestyle/2012/04/17/797566/bicol-bites-part-2"
         ]
     },
     "papaitan": {
@@ -3849,8 +3873,8 @@
         ],
         "where": [
             {
-                "place": "Ilocos Region",
-                "note": "Papaitan's home and a staple of Ilocano cooking in Ilocos Norte and Ilocos Sur. Look for goat versions soured with sukang Iloko, and compare them with sinanglaw."
+                "place": "San Nicolas, Ilocos Norte",
+                "note": "Papaitan is part of everyday Ilocano cooking. Manila Bulletin's Sandy Daza was served it beside igado and grilled liempo at a long-running carinderia in this town in 2021."
             },
             {
                 "place": "Bayambang, Pangasinan",
@@ -3898,7 +3922,8 @@
             "https://en.wikipedia.org/wiki/Papaitan",
             "https://panlasangpinoy.com/papaitan/",
             "https://www.bitemybun.com/papaitan-kambing-recipe-goats-tripe/",
-            "https://bayambangmunicipalnews.blogspot.com/2019/09/dishes-that-define-traditional.html"
+            "https://bayambangmunicipalnews.blogspot.com/2019/09/dishes-that-define-traditional.html",
+            "https://mb.com.ph/2021/06/24/surprises-in-ilocos-norte"
         ]
     },
     "soup-no-5": {
@@ -4003,6 +4028,10 @@
                 "note": "The province credited with the dish. Look for kulao, the older vinegar-dressed pork ear version without tofu, and tokwa't baboy on pancit and arroz caldo."
             },
             {
+                "place": "Mila's Tokwa't Baboy, Angeles City, Pampanga",
+                "note": "A restaurant on San Andres Street in Barangay Sto. Domingo that grew from a neighborhood store opened in 1986. Named for its tokwa't baboy, it joined the Michelin Guide selection in 2026."
+            },
+            {
                 "place": "Goto and lugaw stalls",
                 "note": "Tokwa't baboy is a common side for rice porridge. Order a small plate with your goto or arroz caldo."
             },
@@ -4043,7 +4072,10 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Tokwa%27t_baboy",
             "http://angsarap.net/2012/11/14/tokwat-baboy-pork-and-tofu-2/",
-            "https://lutongcavite.blogspot.com/2013/01/kulao.html"
+            "https://lutongcavite.blogspot.com/2013/01/kulao.html",
+            "https://www.gmanetwork.com/news/lifestyle/food/1008119/following-michelin-guide-recognition-pampanga-s-mila-s-tokwa-t-baboy-recalls-sari-sari-store-beginnings/story/",
+            "https://www.gmanetwork.com/news/lifestyle/food/1007720/pampanga-restaurants-land-in-the-michelin-guide-philippines-for-first-time/story/",
+            "https://mb.com.ph/2023/2/9/the-pampanga-day-tour-for-foodies"
         ]
     },
     "kwek-kwek": {
@@ -4145,12 +4177,12 @@
         ],
         "where": [
             {
-                "place": "Cebu",
-                "note": "Look for ngohiong, the Cebuano relative of kikiam wrapped in lumpia wrapper, a separate dish from the cart version."
+                "place": "Doming's Ngohiong, Cebu City, Cebu",
+                "note": "A breakfast and lunch spot in Barangay Guadalupe that Cebuanos flock to for ngohiong, the Cebuano relative of kikiam wrapped in lumpia wrapper rather than bean curd skin."
             },
             {
-                "place": "Batangas",
-                "note": "Kikiam turns up as a topping in Batangas lomi, the thick egg noodle soup of Lipa and nearby towns."
+                "place": "Lipa City, Batangas",
+                "note": "One of the Batangas cities and towns with its own take on lomi, the thick noodle soup that comes loaded with kikiam, fish balls, chorizo and pork liver."
             },
             {
                 "place": "Street carts nationwide",
@@ -4192,7 +4224,9 @@
             "https://www.foxyfolksy.com/fishball-sauce-recipe/",
             "https://www.bitemybun.com/kikiam/",
             "https://matadornetwork.com/life/9-common-filipino-street-foods-dare-try",
-            "https://wwwnc.cdc.gov/travel/page/food-water-safety"
+            "https://wwwnc.cdc.gov/travel/page/food-water-safety",
+            "https://business.inquirer.net/411858/a-taste-of-cebu-city-in-48-hours",
+            "https://tribune.net.ph/2025/07/30/bold-bowl-lomi-a-batangueño-legacy"
         ]
     },
     "day-old-chick": {
@@ -4656,8 +4690,8 @@
                 "note": "Tamilok's best-known home. It is usually served as kinilaw, dressed in vinegar with chili and onion."
             },
             {
-                "place": "Aklan",
-                "note": "Shipworms are also eaten as tamilok here, prepared the same way as kinilaw."
+                "place": "Bakhawan Eco-Park, Kalibo, Aklan",
+                "note": "A mangrove forest on the coast of Barangay New Buswang. Gathering tamilok from the mangrove trees is a major activity for visitors, and locals say it tastes like oysters."
             },
             {
                 "place": "Mangrove coasts",
@@ -4697,7 +4731,9 @@
             "https://en.wikipedia.org/wiki/Shipworm",
             "https://businessmirror.com.ph/2023/08/08/exotic-foods-philippines/",
             "https://wwwnc.cdc.gov/travel/page/food-water-safety",
-            "https://www.who.int/news-room/fact-sheets/detail/food-safety"
+            "https://www.who.int/news-room/fact-sheets/detail/food-safety",
+            "https://businessmirror.com.ph/bakhawan-ecopark-aklans-prime-ecotourism-destination/",
+            "https://en.wikipedia.org/wiki/Bakhawan_Eco-Park"
         ]
     },
     "kamaru": {
@@ -4725,16 +4761,16 @@
         ],
         "where": [
             {
-                "place": "Pampanga",
-                "note": "Kamaru's home province. Kapampangan eateries serve adobong kamaru as pulutan or with rice when crickets are available."
+                "place": "Apag Marangle, Guagua, Pampanga",
+                "note": "A Kapampangan restaurant that began in Bacolor and served adobong camaru when GMA reviewed it in 2015. The Michelin Guide lists its branch in Betis, Guagua. Ask if kamaru is in season."
             },
             {
                 "place": "Kapampangan restaurants in Metro Manila",
                 "note": "Philstar reported that the Cabalen restaurants featured adobong kamaru as a house specialty, a convenient way to try it in the capital."
             },
             {
-                "place": "Lanao del Sur",
-                "note": "Not a kamaru town, but insect-eating festivals here have been studied for promoting the eating of insect pests."
+                "place": "Bacolor, Pampanga",
+                "note": "The town where Apag Marangle began. GMA's 2015 review described the restaurant's adobong camaru as stewed crickets from the rice fields of Bacolor."
             }
         ],
         "tips": [
@@ -4766,7 +4802,10 @@
             "https://businessmirror.com.ph/2023/08/08/exotic-foods-philippines/",
             "https://philstar.com/business/agriculture/2008/04/13/55775/yummy-insects",
             "https://www.ukdr.uplb.edu.ph/reports/1020",
-            "https://www.ukdr.uplb.edu.ph/journal-articles/4710"
+            "https://www.ukdr.uplb.edu.ph/journal-articles/4710",
+            "https://www.gmanetwork.com/news/lifestyle/food/453853/restaurant-review-stewed-crickets-from-the-ricefields-of-bacolor-to-makati-s-cbd/story",
+            "https://guide.michelin.com/en/central-luzon/guagua/restaurant/apag-marangle",
+            "https://www.gmanetwork.com/news/lifestyle/food/1007588/michelin-guide-2027-here-are-the-31-restaurants-who-received-the-michelin-bib-gourmand-award/story/"
         ]
     },
     "abuos": {
@@ -4881,8 +4920,8 @@
                 "note": "GMA's I-Juander featured tugak betute here as a local specialty, cooked by the family behind Mi-Abe Kapampangan Cuisine."
             },
             {
-                "place": "Apag Marangle",
-                "note": "Kapampangan restaurant with roots in Bacolor, Pampanga. GMA reviewed its betute tugak at a Makati branch in 2015, so check that the branch is still open."
+                "place": "Apag Marangle, Guagua, Pampanga",
+                "note": "A Kapampangan restaurant from Bacolor. GMA reviewed its betute tugak at a Makati branch in 2015, and the Michelin Guide lists its branch in Betis, Guagua. Ask if betute is available."
             },
             {
                 "place": "Kapampangan restaurants in Metro Manila",
@@ -4924,7 +4963,9 @@
             "https://philstar.com/nation/2005/10/09/300744/frogs-get-field-day-fiestang-tugak",
             "https://www.gmanetwork.com/news/lifestyle/food/453853/restaurant-review-stewed-crickets-from-the-ricefields-of-bacolor-to-makati-s-cbd/story",
             "https://www.gmanetwork.com/news/balitambayan/trending/916312/buboy-villar-walang-takot-na-nandakma-at-kumain-ng-mga-palakang-tugak-betute/story/",
-            "https://en.wikipedia.org/wiki/San_Fernando_Frog_Festival"
+            "https://en.wikipedia.org/wiki/San_Fernando_Frog_Festival",
+            "https://guide.michelin.com/en/central-luzon/guagua/restaurant/apag-marangle",
+            "https://www.gmanetwork.com/news/lifestyle/food/1007588/michelin-guide-2027-here-are-the-31-restaurants-who-received-the-michelin-bib-gourmand-award/story/"
         ]
     },
     "pinikpikan": {
@@ -4960,7 +5001,7 @@
                 "note": "The province where etag is commonly added to the pot."
             },
             {
-                "place": "Bontoc",
+                "place": "Bontoc, Mountain Province",
                 "note": "GoBaguio links pinikpikan to Bontoc traditions. In communities, it belongs to gatherings and rituals, so follow your hosts' lead."
             }
         ],
@@ -5183,8 +5224,8 @@
                 "note": "Kinunot is among Legazpi's street food and local eatery dishes, next to laing and Bicol express."
             },
             {
-                "place": "Bicol region",
-                "note": "Kinunot's home, where coconut, chili and seafood shape the cooking. Ask local eateries which fish they use."
+                "place": "Naga City, Camarines Sur",
+                "note": "Philstar found kinunot na pating, boiled and flaked shark, as the signature appetizer of a Naga restaurant. Ask which fish the cook uses before ordering."
             },
             {
                 "place": "Your own kitchen",
@@ -5226,7 +5267,8 @@
             "https://en.wikipedia.org/wiki/Bicol_express",
             "https://en.wikipedia.org/wiki/List_of_Philippine_dishes",
             "https://en.wikipedia.org/wiki/Legazpi,_Albay",
-            "https://en.wikipedia.org/wiki/Manta_ray"
+            "https://en.wikipedia.org/wiki/Manta_ray",
+            "https://philstar.com/cebu-lifestyle/2012/04/17/797566/bicol-bites-part-2"
         ]
     },
     "etag-kiniing": {
@@ -5404,12 +5446,12 @@
                 "note": "Dinakdakan is part of everyday Ilocano cooking here. Look for it at carinderias and drinking spots, where it is sold as pulutan."
             },
             {
-                "place": "Ilocos Sur, including Vigan",
-                "note": "Home cooks and eateries serve it as ulam with rice as well as with drinks. Ask if the kitchen uses brain or mayonnaise."
+                "place": "Gaizel's, Vigan, Ilocos Sur",
+                "note": "A carinderia in a two-story home a few meters from the Vigan public market. Manila Bulletin's Sol Vanzi watched its cook broil boiled pig's head and liver for dinakdakan in 2024."
             },
             {
-                "place": "La Union",
-                "note": "Another province of the Ilocos Region where the dish turns up on Ilocano menus, sometimes listed as warek-warek."
+                "place": "Morning Sun Eatery, Quezon City, Metro Manila",
+                "note": "An Ilocano roadside eatery on J.P. Rizal Street in Project 4 with a Michelin Bib Gourmand. Its owner told GMA in 2025 that pork dinakdakan and kilawin stay on the menu."
             }
         ],
         "tips": [
@@ -5444,7 +5486,10 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Dinakdakan",
             "https://www.philstar.com/lifestyle/food-and-leisure/2015/10/28/1515844/sisig-dinakdakan-other-indigenous-northern-foods/",
-            "https://kusinasecrets.com/authentic-ilocano-dinakdakan-warek-warek/"
+            "https://kusinasecrets.com/authentic-ilocano-dinakdakan-warek-warek/",
+            "https://mb.com.ph/2024/3/28/a-diy-ilocos-food-trip",
+            "https://www.gmanetwork.com/news/lifestyle/food/965146/planning-to-dine-at-morning-sun-eatery-here-are-tips-from-the-ilokano-owner/story",
+            "https://guide.michelin.com/en/metro-manila/quenzon-city_2323700/restaurant/morning-sun-eatery"
         ]
     },
     "poqui-poqui": {
@@ -5552,8 +5597,8 @@
                 "note": "Dinengdeng is a staple of home cooking in the province. Carinderias serving Ilocano food usually have a pot, often with grilled fish."
             },
             {
-                "place": "Ilocos Sur",
-                "note": "The farming towns here grow the vegetables that go into dinengdeng and pinakbet. Look for it on the menu of local eateries beside pinakbet."
+                "place": "Gaizel's, Vigan, Ilocos Sur",
+                "note": "A carinderia a few meters from the Vigan public market with a second-floor kitchen for dinengdeng and other vegetable dishes, served at its breakfast buffet of pot-cooked Ilocano food."
             }
         ],
         "tips": [
@@ -5584,7 +5629,8 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Dinengdeng",
             "https://www.positivelyfilipino.com/magazine/the-happy-home-cook-dinengdeng-with-fried-bangus",
-            "https://www.gmanetwork.com/news/newstv/pinassarap/625385/ilocano-vegetable-dishes-ihahain-sa-pinas-sarap/story/"
+            "https://www.gmanetwork.com/news/newstv/pinassarap/625385/ilocano-vegetable-dishes-ihahain-sa-pinas-sarap/story/",
+            "https://mb.com.ph/2024/3/28/a-diy-ilocos-food-trip"
         ]
     },
     "igado": {
@@ -5612,8 +5658,8 @@
         ],
         "where": [
             {
-                "place": "Ilocos Norte",
-                "note": "Igado is part of the Ilocano home and carinderia menu here, alongside pinakbet, papaitan and dinakdakan."
+                "place": "San Nicolas, Ilocos Norte",
+                "note": "Igado was the first dish served to Manila Bulletin's Sandy Daza at a long-running Ilocano carinderia in this town in 2021, along with papaitan and pinakbet."
             },
             {
                 "place": "Ilocos Sur",
@@ -5656,7 +5702,8 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Igado",
             "https://www.manilatimes.net/2019/10/31/lifestyle-entertainment/life-times/flavors/filipino-fare-that-sound-spooky-but-very-comforting-to-enjoy/652296/",
-            "https://www.foxyfolksy.com/igado/"
+            "https://www.foxyfolksy.com/igado/",
+            "https://mb.com.ph/2021/06/24/surprises-in-ilocos-norte"
         ]
     },
     "pancit-batil-patung": {
@@ -5981,12 +6028,12 @@
                 "note": "Kinalasan shops are spread across the city, from small huts with charcoal stoves to busier eateries, some open since the early 1990s."
             },
             {
-                "place": "Barangay Dayangdang, Naga City",
+                "place": "Dayangdang, Naga City, Camarines Sur",
                 "note": "The neighborhood most associated with kinalas, with long-running shops that cook pork or beef head broth daily."
             },
             {
-                "place": "Cha Kamot, Dayangdang",
-                "note": "Named by the Naga City government as one of the oldest and most famous places to eat kinalas, open since 1998."
+                "place": "Cha Kamot, Naga City, Camarines Sur",
+                "note": "A kinalasan in Barangay Dayangdang, established in 1998, that the Naga City government named in 2024 as one of the oldest and best-known places in the city to eat kinalas."
             }
         ],
         "tips": [
@@ -6061,8 +6108,8 @@
                 "note": "Batangas tamales are rice-based and wrapped in banana leaves like the Kapampangan kind."
             },
             {
-                "place": "Cebu",
-                "note": "Look for pintos, the sweet corn tamales wrapped in husks, a different take on the same galleon-era idea."
+                "place": "Bogo City, Cebu",
+                "note": "The northern Cebu city known for pintos, sweet corn tamales wrapped in husks. Home cooks steam them in big vats, and bundles are sold along the highway north as pasalubong."
             }
         ],
         "tips": [
@@ -6097,7 +6144,8 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Tamale",
             "https://mb.com.ph/2024/1/17/terrific-timeless-tamales",
-            "https://www.foxyfolksy.com/filipino-tamales/"
+            "https://www.foxyfolksy.com/filipino-tamales/",
+            "https://www.sunstar.com.ph/cebu/the-sweet-steamy-nostalgia-of-north-cebus-pintos"
         ]
     },
     "kansi": {
@@ -6135,10 +6183,6 @@
             {
                 "place": "Iloilo City",
                 "note": "Kansi is one of the specialty dishes listed for the city's UNESCO Creative City of Gastronomy designation. Look for it at local eateries."
-            },
-            {
-                "place": "Negros Occidental",
-                "note": "Roadside eateries and homes across the province cook kansi, especially on rainy days."
             }
         ],
         "tips": [
@@ -6484,8 +6528,8 @@
                 "note": "The town is known for Humba de Ronda. Visit around its fiesta on September 15, when families cook it with bodbod and bibingka."
             },
             {
-                "place": "Cebu",
-                "note": "Humba is part of Cebuano home cooking. Look for it beside adobo, recognizable by the black beans and darker, sweeter sauce."
+                "place": "Abaseria Deli & Cafe, Cebu City, Cebu",
+                "note": "A restaurant in Villa Aurora Subdivision, Kasambagan, that began as a jewelry export business in 1999 and holds a Michelin Bib Gourmand. Its humba stew is one of the home-cooked dishes made for sharing."
             },
             {
                 "place": "Visayas",
@@ -6520,7 +6564,9 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Humba",
             "https://salu-salo.com/humba-filipino-braised-pork-with-black-beans/",
-            "https://www.philstar.com/opinion/2023/09/14/2296146/fiesta-de-ronda-and-mater-dolorosa"
+            "https://www.philstar.com/opinion/2023/09/14/2296146/fiesta-de-ronda-and-mater-dolorosa",
+            "https://guide.michelin.com/en/central-visayas/cebu-city_2340421/restaurant/abaseria-deli-cafe",
+            "https://www.gmanetwork.com/news/lifestyle/food/1007588/michelin-guide-2027-here-are-the-31-restaurants-who-received-the-michelin-bib-gourmand-award/story/"
         ]
     },
     "sinuglaw": {
@@ -6556,8 +6602,8 @@
                 "note": "Sinuglaw is popular in the Visayas, and Cebu restaurants that grill seafood and serve kinilaw are a good place to ask for it."
             },
             {
-                "place": "Northern Mindanao",
-                "note": "The region where some of the oldest kinilaw variants are traced. Look for versions with tabon-tabon fruit."
+                "place": "Cagayan de Oro, Misamis Oriental",
+                "note": "Home of kinilaw de oro, said to be one of the oldest kinilaw versions, made with the sap of tabon-tabon, a wild fruit of Northern Mindanao. Look for sinuglaw made with it."
             }
         ],
         "tips": [
@@ -6685,16 +6731,16 @@
         ],
         "where": [
             {
-                "place": "Cebu City",
+                "place": "Cebu City, Cebu",
                 "note": "Chorizo de Cebu is a staple of breakfast plates across the city, served with rice or puso and egg."
             },
             {
-                "place": "Tabuan Market, Cebu City",
-                "note": "Readers of the Market Manila blog name this public market as a place to buy Cebu chorizo by the kilo."
+                "place": "Carbon Market, Cebu City, Cebu",
+                "note": "Strings of chorizo hang over the meat stalls of Cebu City's main public market, and a vendors' cooperative based at the market makes its own Cebuano chorizo."
             },
             {
-                "place": "Cebu province",
-                "note": "The sausage is eaten across the island, fried or grilled. Ask for it with puso at carinderias serving breakfast."
+                "place": "Taboan Public Market, Cebu City, Cebu",
+                "note": "Readers of the Market Manila blog name this public market as a place to buy Cebu chorizo by the kilo."
             }
         ],
         "tips": [
@@ -6726,7 +6772,9 @@
             "https://en.wikipedia.org/wiki/Chorizo_de_Cebu",
             "http://www.marketmanila.com/archives/cebu-style-chorizo-experiments",
             "https://marrylcrafts.wordpress.com/2012/08/07/how-to-cook-and-eat-cebu-chorizo-the-right-way/",
-            "https://www.pepper.ph/posts/longganisa-chorizo-types"
+            "https://www.pepper.ph/posts/longganisa-chorizo-types",
+            "https://cebudailynews.inquirer.net/260777/chorizo-and-carbon",
+            "https://cebudailynews.inquirer.net/251700/market-vendors-cooperative-makes-safe-delicious-cebuano-chorizo"
         ]
     },
     "ngohiong": {
@@ -6754,15 +6802,15 @@
         ],
         "where": [
             {
-                "place": "Cebu City",
+                "place": "Cebu City, Cebu",
                 "note": "Ngohiong is sold at restaurants, carinderias, turo-turo eateries and pungko-pungko street stalls across the city."
             },
             {
-                "place": "Downtown Cebu City",
-                "note": "Older Cebuanos remember dedicated ngohiong houses here going back to the early 1970s. Look for small shops frying it to order."
+                "place": "Doming's Ngohiong, Cebu City, Cebu",
+                "note": "An Inquirer guide in 2023 sent readers to this eatery's main branch in Barangay Guadalupe, where Cebuanos come for fried ngohiong with puso at breakfast and lunch."
             },
             {
-                "place": "Mandaue City",
+                "place": "Mandaue City, Cebu",
                 "note": "Readers of Market Manila name local grills in Mandaue among their favorite places for ngohiong."
             }
         ],
@@ -6794,7 +6842,8 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Ngohiong",
             "http://www.marketmanila.com/archives/ngo-yong-or-ngohiong-cebu-style-lumpia-with-five-spice-powder-a-la-marketman",
-            "https://www.angsarap.net/2017/09/13/ngohiong/"
+            "https://www.angsarap.net/2017/09/13/ngohiong/",
+            "https://business.inquirer.net/411858/a-taste-of-cebu-city-in-48-hours"
         ]
     },
     "puso-hanging-rice": {
@@ -6822,20 +6871,20 @@
         ],
         "where": [
             {
-                "place": "Larsian, near Fuente Osmena, Cebu City",
-                "note": "The city's well-known barbecue strip, where puso is the standard rice with grilled pork, chicken and seafood."
+                "place": "Sugbo Sentro Fuente Osmeña, Cebu City, Cebu",
+                "note": "The old Larsian barbecue strip beside Chong Hua Hospital, reopened by the province in 2023 as a food park of 70 stalls. Puso is the standard rice with the grilled meat and seafood."
             },
             {
-                "place": "V. Rama Avenue, Cebu City",
+                "place": "V. Rama Avenue, Cebu City, Cebu",
                 "note": "Families nearby weave puso as their main livelihood and supply the foodstalls along the avenue."
             },
             {
-                "place": "Street barbecue stands across Cebu",
-                "note": "Puso is sold at street-corner grills and carinderias, usually kept in a basket or sack beside the grill."
+                "place": "Tisa, Cebu City, Cebu",
+                "note": "Siomai sa Tisa, in the barangay an Inquirer guide called Cebu City's siomai capital in 2023, serves pork, chicken or beef siomai with all the puso you can eat."
             },
             {
-                "place": "Muslim communities in Mindanao",
-                "note": "Known as piyoso among the Maranao, Iranun and Maguindanaon, it is a festive food at Hari Raya."
+                "place": "Zamboanga City, Zamboanga del Sur",
+                "note": "Downtown satti shops serve grilled meat skewers in a spicy orange sauce with puso, a breakfast Philstar recommended to visitors in 2024."
             }
         ],
         "tips": [
@@ -6870,7 +6919,10 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Puso",
             "http://langyaw.com/2009/09/08/puso-cebus-heart-of-rice/",
-            "https://www.philstar.com/cebu-news/2012/07/18/828966/puso-more-hanging-rice"
+            "https://www.philstar.com/cebu-news/2012/07/18/828966/puso-more-hanging-rice",
+            "https://www.philstar.com/cebu-news/2023/09/09/2295001/larsian-reopens",
+            "https://business.inquirer.net/411858/a-taste-of-cebu-city-in-48-hours",
+            "https://philstar.com/lifestyle/food-and-leisure/2024/10/25/2395054/feast-plate-what-eat-festive-food-trip-zamboanga-city"
         ]
     },
     "bam-i": {
@@ -7108,16 +7160,16 @@
                 "note": "The home of tiyula itum, cooked in Tausug households and for weddings and Hari Raya."
             },
             {
-                "place": "Zamboanga City",
+                "place": "Zamboanga City, Zamboanga del Sur",
                 "note": "Tausug restaurants such as Dennis Coffee Garden on San Jose Road serve Jolo dishes including tiyula itum."
             },
             {
-                "place": "Palm Grill, Quezon City",
-                "note": "Run by Jolo-born restaurateur Miguel Moreno, it serves tiyula itum with torched bone marrow on top."
+                "place": "Bay Tal Mal, Zamboanga City, Zamboanga del Sur",
+                "note": "A restaurant at SM City Mindpro that serves latal, a sampler plate of tiyula itum, beef kulma and chicken pyanggang, listed in a 2024 Philstar food guide to the city."
             },
             {
-                "place": "Sabah, Malaysia",
-                "note": "Tausug, or Suluk, communities in Sabah also cook the black soup, a sign of how far Sulu food traditions reach."
+                "place": "Palm Grill, Quezon City, Metro Manila",
+                "note": "Run by Jolo-born restaurateur Miguel Moreno, it serves tiyula itum with torched bone marrow on top."
             }
         ],
         "tips": [
@@ -7149,7 +7201,8 @@
             "https://en.wikipedia.org/wiki/Tiyula_itum",
             "https://www.gmanetwork.com/news/lifestyle/food/800789/it-s-time-we-learn-about-tinolang-itim-a-tausug-signature-dish-often-served-during-special-ocassions/story",
             "https://benarnews.org/english/news/philippine/chef-beef-broth-roasted-chicken-pay-homage-to-southern-philippine-homeland-11182024101205.html",
-            "https://www.gmanetwork.com/news/lifestyle/food/705875/saving-tausug-cuisine-one-recipe-at-a-time/story"
+            "https://www.gmanetwork.com/news/lifestyle/food/705875/saving-tausug-cuisine-one-recipe-at-a-time/story",
+            "https://philstar.com/lifestyle/food-and-leisure/2024/10/25/2395054/feast-plate-what-eat-festive-food-trip-zamboanga-city"
         ]
     },
     "satti": {
@@ -7177,15 +7230,15 @@
         ],
         "where": [
             {
-                "place": "Zamboanga City",
+                "place": "Zamboanga City, Zamboanga del Sur",
                 "note": "Satti shops open very early and serve skewers with ta'mu and refillable sauce. Johnny's Morning Sun Satti on Pilar Street is one documented example."
             },
             {
-                "place": "Sulu, Basilan and Tawi-Tawi",
-                "note": "The island provinces where satti is a Tausug breakfast staple."
+                "place": "Jolo, Sulu",
+                "note": "Satti is a Tausug breakfast staple, and Jolo is the capital of Sulu. Across Zamboanga, Basilan, Sulu and Tawi-Tawi, the sauce is refilled as you eat."
             },
             {
-                "place": "Palm Grill, Quezon City",
+                "place": "Palm Grill, Quezon City, Metro Manila",
                 "note": "Chef Miguel Cabel Moreno serves Tausug satti in Metro Manila, though the sauce comes once rather than refillable."
             }
         ],
@@ -7246,20 +7299,24 @@
         ],
         "where": [
             {
-                "place": "Maguindanao",
-                "note": "The home of the Maguindanaon people and of pastil, where it is a common breakfast and street meal."
+                "place": "Sultan Kudarat, Maguindanao del Norte",
+                "note": "A MindaNews photo from 2023 showed a vendor in this town selling pastil, rice topped with shredded chicken adobo and wrapped in banana leaf, a quick meal popular in Maguindanao."
             },
             {
-                "place": "General Santos City",
+                "place": "General Santos City, South Cotabato",
                 "note": "Known for a binalot-style pastil and several restaurants that serve it, often with sauteed eggplant."
             },
             {
-                "place": "Cagayan de Oro",
+                "place": "Cagayan de Oro, Misamis Oriental",
                 "note": "Local versions use turmeric rice, which turns the pastil yellow."
             },
             {
-                "place": "Quiapo, Manila, and Maharlika Village, Taguig",
-                "note": "Muslim communities in Metro Manila where halal pastil is sold."
+                "place": "Quiapo, Manila, Metro Manila",
+                "note": "The Muslim community around the Manila Golden Mosque, one of the Metro Manila neighborhoods where halal pastil is sold."
+            },
+            {
+                "place": "Maharlika Village, Taguig, Metro Manila",
+                "note": "A Muslim community in Taguig, the other Metro Manila neighborhood where halal pastil is sold."
             }
         ],
         "tips": [
@@ -7294,7 +7351,8 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Pastil",
             "https://thelasallian.com/2022/09/06/eat-and-go-pastil-unwraps-the-moro-food-culture/",
-            "https://www.gmanetwork.com/news/lifestyle/food/921931/barmm-exec-calls-pork-pastil-culturally-insensitive/story/"
+            "https://www.gmanetwork.com/news/lifestyle/food/921931/barmm-exec-calls-pork-pastil-culturally-insensitive/story/",
+            "https://www.mindanews.com/photo-of-the-day/2023/02/pastil/"
         ]
     },
     "beef-rendang": {
@@ -7322,16 +7380,16 @@
         ],
         "where": [
             {
-                "place": "Marawi City and Lanao del Sur",
-                "note": "The Maranao heartland, where rendang is cooked for weddings, Ramadan and Hari Raya."
+                "place": "Marawi City, Lanao del Sur",
+                "note": "The Maranao heartland, where rendang is cooked for weddings, Ramadan and Hari Raya. A Marawi native told Arab News that rendang is a Ramadan staple."
             },
             {
-                "place": "Quiapo, Manila",
+                "place": "Quiapo, Manila, Metro Manila",
                 "note": "Maranao food sellers near the Manila Golden Mosque offer home-style Maranao dishes, especially during Ramadan."
             },
             {
-                "place": "Lanao del Norte",
-                "note": "Another Maranao province where palapa and festive dishes like rendang are part of family celebrations."
+                "place": "Matanos Halal Restaurant, Quezon City, Metro Manila",
+                "note": "A Maranao-run halal restaurant on Commonwealth Avenue whose long-standing bestsellers include beef rendang and piyaparan manok, according to a 2024 Daily Tribune feature."
             }
         ],
         "tips": [
@@ -7363,7 +7421,8 @@
             "https://en.wikipedia.org/wiki/Rendang",
             "https://www.arabnews.pk/world/ramadan-delights-bring-spotlight-to-culinary-traditions-of-filipino-muslims-2480541",
             "https://en.wikipedia.org/wiki/Palapa_(condiment)",
-            "https://pinoyfoodillustrated.blogspot.com/2012/12/palapa.html"
+            "https://pinoyfoodillustrated.blogspot.com/2012/12/palapa.html",
+            "https://tribune.net.ph/2024/10/25/bridging-cultures-with-authentic-maranao-cuisine-and-halal-traditions"
         ]
     },
     "palapa": {
@@ -7395,12 +7454,12 @@
                 "note": "The home of palapa and of sakurab, the scallion at its base, which a Marawi native says grows only there."
             },
             {
-                "place": "Quiapo, Manila",
+                "place": "Quiapo, Manila, Metro Manila",
                 "note": "Muslim stalls near the Golden Mosque sell bottled palapa."
             },
             {
-                "place": "Lanao del Norte and Zamboanga del Sur",
-                "note": "Other areas where the condiment is made and eaten by Maranao communities."
+                "place": "Lumba-Bayabao, Lanao del Sur",
+                "note": "In 2018 a project called Super Lumba began training out-of-school youth and mothers in Barangay Dialonga to grow ginger and make palapa as a livelihood."
             }
         ],
         "tips": [
@@ -7436,7 +7495,8 @@
             "https://en.wikipedia.org/wiki/Palapa_(condiment)",
             "https://pinoyfoodillustrated.blogspot.com/2012/12/palapa.html",
             "https://www.arabnews.pk/world/ramadan-delights-bring-spotlight-to-culinary-traditions-of-filipino-muslims-2480541",
-            "https://en.wikipedia.org/wiki/Rendang"
+            "https://en.wikipedia.org/wiki/Rendang",
+            "https://www.goodnewspilipinas.com/?p=13974"
         ]
     },
     "curacha": {
@@ -7464,12 +7524,12 @@
         ],
         "where": [
             {
-                "place": "Zamboanga City",
+                "place": "Zamboanga City, Zamboanga del Sur",
                 "note": "The home of curacha as a dish. Seafood restaurants steam it or cook it in coconut sauce."
             },
             {
-                "place": "Alavar restaurant, Zamboanga City",
-                "note": "Known for curacha cooked in its own Alavar sauce, which is also sold bottled as pasalubong."
+                "place": "Alavar Seafood Restaurant, Zamboanga City, Zamboanga del Sur",
+                "note": "On Don Alfaro Street in Tetuan, the restaurant known for curacha cooked in its own Alavar sauce, which is also sold bottled as pasalubong."
             },
             {
                 "place": "Southwestern Mindanao coast",
@@ -7504,7 +7564,9 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Curacha",
             "https://philstar.com/lifestyle/food-and-leisure/2024/10/25/2395054/feast-plate-what-eat-festive-food-trip-zamboanga-city",
-            "http://www.panlasangpinoymeatrecipes.com/halabos-curacha.htm"
+            "http://www.panlasangpinoymeatrecipes.com/halabos-curacha.htm",
+            "https://philstarlife.com/index.php/living/261774-flavors-of-zamboanga-city-cuisine",
+            "https://manilatimes.net/2023/09/07/public-square/zambo-citys-more-stable-power-reenergizes-iconic-resto/1908983"
         ]
     },
     "dodol": {
@@ -7536,12 +7598,8 @@
                 "note": "A town particularly known for dodol, sold in small, medium and large sizes."
             },
             {
-                "place": "Marawi City",
+                "place": "Marawi City, Lanao del Sur",
                 "note": "Dodol is a Maranao specialty here, often wrapped in leaves or cellophane."
-            },
-            {
-                "place": "Cotabato City to Marawi road",
-                "note": "Roadside stalls along the route sell dodol to travelers."
             },
             {
                 "place": "Paoay, Ilocos Norte",
@@ -7604,16 +7662,16 @@
         ],
         "where": [
             {
-                "place": "Pikit, North Cotabato",
-                "note": "The Maguindanaon town best known for tinagtag, sold in market stalls and by vendors at bus terminals."
+                "place": "Pikit Public Market, Pikit, Cotabato",
+                "note": "Maguindanaon women sell tinagtag here in a row of stalls, along with panyalam, kumukunsi and dudol. MindaNews calls tinagtag the town's most famous delicacy."
             },
             {
-                "place": "Maguindanao del Norte and Maguindanao del Sur",
-                "note": "Tinagtag, also called tagaktak, is made in Maguindanaon towns and sold in markets and carinderias."
+                "place": "Pikit bus terminal, Pikit, Cotabato",
+                "note": "Vendors at the terminal sell tinagtag by the pack to bus passengers, a pasalubong that keeps well if it is packed with care."
             },
             {
-                "place": "Sulu and Zamboanga",
-                "note": "The same lacy fritter is made under the names jaa and lokot-lokot."
+                "place": "Dennis Coffee Garden, Zamboanga City, Zamboanga del Sur",
+                "note": "A Tausug cafe on Limpapa National Road in San Jose and at KCC Mall that serves jaa and lokot-lokot, the Sulu and Zamboanga names for the same lacy rice fritter."
             }
         ],
         "tips": [
@@ -7648,7 +7706,9 @@
         "sources": [
             "https://www.mindanews.com/picture-stories/2010/06/tinagtag-a-maguindanaon-delicacy-best-eaten-with-coffee-and-coco-milk/",
             "https://en.wikipedia.org/wiki/Lokot-lokot",
-            "http://aboutfilipinofood.com/lokot-lokot/"
+            "http://aboutfilipinofood.com/lokot-lokot/",
+            "https://mindanews.com/feature/2011/09/feature-north-cotabato-flavors-of-the-road/",
+            "https://philstarlife.com/index.php/living/261774-flavors-of-zamboanga-city-cuisine"
         ]
     },
     "binignit": {
@@ -7676,16 +7736,16 @@
         ],
         "where": [
             {
-                "place": "Cebu",
-                "note": "Binignit is a Holy Week staple cooked at home by Cebuano families, especially for Good Friday."
+                "place": "Carbon Market, Cebu City, Cebu",
+                "note": "In Holy Week, vendors in the market and on the streets around it, such as Manalili, Plaridel and Calderon, sell everything for the pot: coconut, landang, saba, camote, jackfruit, sago and ube."
             },
             {
-                "place": "Iloilo and Negros",
-                "note": "In Hiligaynon-speaking areas the coconut dessert soup is known as wit-wit."
+                "place": "Tayud, Liloan, Cebu",
+                "note": "Edita's Landangan, a maker in this barangay with more than 15 workers, makes landang, the palm flour jelly that gives binignit its slightly sticky body, and delivers it to Carbon Market."
             },
             {
-                "place": "Visayas and Mindanao",
-                "note": "The dish is eaten across both regions, as a Lenten food and an afternoon merienda."
+                "place": "Cebu City, Cebu",
+                "note": "Binignit is a Holy Week staple cooked at home by Cebuano families, especially for Good Friday. Young Cebuanos told SunStar in 2019 they had never spent Holy Week without it."
             }
         ],
         "tips": [
@@ -7716,7 +7776,10 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Binignit",
             "https://www.pinoyrecipe.net/binignit-recipe/",
-            "https://www.sunstar.com.ph/article/1801365"
+            "https://www.sunstar.com.ph/article/1801365",
+            "https://www.sunstar.com.ph/cebu/fish-prices-drop-during-holy-week-binignit-ingredients-vary-in-cebu-city",
+            "https://www.sunstar.com.ph/cebu/binignits-journey-a-chronicle-of-community-in-carbon-market",
+            "https://www.sunstar.com.ph/cebu/not-just-food-landang-as-heritage-hope-and-home"
         ]
     },
     "daral": {
@@ -7816,11 +7879,11 @@
                 "note": "The Maranao heartland, where piaparan is part of everyday and festive cooking."
             },
             {
-                "place": "Lanao del Norte",
-                "note": "Piaparan is also made by Maranao communities in this province."
+                "place": "Matanos Halal Restaurant, Quezon City, Metro Manila",
+                "note": "A Maranao-run halal restaurant on Commonwealth Avenue whose long-standing bestsellers include piyaparan manok, chicken piaparan, according to a 2024 Daily Tribune feature."
             },
             {
-                "place": "Quiapo, Manila",
+                "place": "Quiapo, Manila, Metro Manila",
                 "note": "Maranao food sellers near the Manila Golden Mosque offer home-style dishes, especially during Ramadan."
             }
         ],
@@ -7853,7 +7916,8 @@
             "https://en.wikipedia.org/wiki/Piaparan",
             "https://razelpaclibar.wordpress.com/2013/09/18/maranao-cuisine/",
             "https://www.arabnews.pk/world/ramadan-delights-bring-spotlight-to-culinary-traditions-of-filipino-muslims-2480541",
-            "https://en.wikipedia.org/wiki/Palapa_(condiment)"
+            "https://en.wikipedia.org/wiki/Palapa_(condiment)",
+            "https://tribune.net.ph/2024/10/25/bridging-cultures-with-authentic-maranao-cuisine-and-halal-traditions"
         ]
     },
     "champorado": {
@@ -7885,12 +7949,12 @@
                 "note": "Champorado is a common breakfast and merienda dish, often served with fried tuyo on the side."
             },
             {
-                "place": "Davao City",
+                "place": "Davao City, Davao del Sur",
                 "note": "Davao cacao is made into tablea by local producers, and the city has held a chocolate festival. Pick up tablea here for champorado at home."
             },
             {
-                "place": "Visayas",
-                "note": "Look for tinughong, the sugar-based version, and sikwate, the tablea hot chocolate."
+                "place": "The Chocolate Chamber, Cebu City, Cebu",
+                "note": "Raquel Toquero-Choa's chocolate cafe and workshop makes tablea from Philippine cacao and serves sikwate, Cebu's tablea hot chocolate. Its flagship is at Robinsons Galleria Cebu."
             }
         ],
         "tips": [
@@ -7921,7 +7985,8 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Champorado",
             "https://en.wikipedia.org/wiki/Tablea",
-            "https://www.sunstar.com.ph/article/34941"
+            "https://www.sunstar.com.ph/article/34941",
+            "https://mb.com.ph/2024/11/5/trailblazing-success-in-the-cacao-industry"
         ]
     },
     "suman": {
@@ -8038,20 +8103,16 @@
                 "note": "The town gives its name to puto Manapla, flavored with anise and lined with banana leaves."
             },
             {
-                "place": "Bicol Region",
-                "note": "Home of puto bao, cooked in coconut shells, and puto bagas."
+                "place": "Biñan, Laguna",
+                "note": "Biñan is known for its own puto. The original brand, Nila, began in the kitchen of Petronila Samaniego, and motorists stop for it at stores around the city."
             },
             {
-                "place": "Iloilo",
-                "note": "Look for puto lanson, the foamy cassava version."
+                "place": "Ipil, Surigao City, Surigao del Norte",
+                "note": "Sayongsong, a sticky rice cake cooked with coconut milk, is said to have started in this village outside the city center, where shops on the road to Mabua Pebble Beach sell it."
             },
             {
-                "place": "Surigao del Norte",
-                "note": "Sayongsong, a local relative of puto, is a specialty of the province and the Caraga Region."
-            },
-            {
-                "place": "Cebu",
-                "note": "Puto maya with sikwate is a classic Cebuano breakfast or merienda."
+                "place": "Putohan sa Carbon, Cebu City, Cebu",
+                "note": "A stall inside Carbon Market on Magallanes Street that serves puto maya, sticky rice cooked in coconut milk with ginger, with sikwate and sweet mangoes."
             }
         ],
         "tips": [
@@ -8082,7 +8143,10 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Puto_(food)",
             "https://www.guampedia.com/potu-tuba-rice-cakes/",
-            "https://www.tagalog-dictionary.com/source.php?a=suman"
+            "https://www.tagalog-dictionary.com/source.php?a=suman",
+            "https://www.philstar.com/starweek-magazine/2015/12/05/1529383/bian-pospas-and-puto",
+            "https://gulfnews.com/amp/story/going-out%2Ffrom-philippines-to-uae-filipino-pasalubong-1.2224028",
+            "https://business.inquirer.net/411858/a-taste-of-cebu-city-in-48-hours"
         ]
     },
     "kutsinta": {
@@ -8118,12 +8182,12 @@
                 "note": "Kutsinta is found throughout the country and is frequently sold alongside puto at the same stall."
             },
             {
-                "place": "Morning street vendors",
-                "note": "One food blogger remembers a peddler who sold puto and kutsinta early in the morning, for breakfast."
+                "place": "Dolor's Kakanin, Malabon, Metro Manila",
+                "note": "A Malabon kakanin house in business since the 1930s. Its bilao arranges up to seven kinds of kakanin in a circle, kutsinta among them, with biko, kalamay and sapin-sapin."
             },
             {
-                "place": "Filipino home kitchens abroad",
-                "note": "Filipinos overseas make kutsinta at home, using desiccated coconut when fresh coconut is hard to find."
+                "place": "Morning street vendors",
+                "note": "One food blogger remembers a peddler who sold puto and kutsinta early in the morning, for breakfast."
             }
         ],
         "tips": [
@@ -8159,7 +8223,9 @@
             "https://en.wikipedia.org/wiki/Kutsinta",
             "https://tl.wikipedia.org/wiki/Kutsinta",
             "https://en.wiktionary.org/wiki/kutsinta",
-            "https://www.foxyfolksy.com/kutsinta/"
+            "https://www.foxyfolksy.com/kutsinta/",
+            "https://www.gmanetwork.com/news/balitambayan/trending/986853/makulay-na-kakanin-sa-bilao-na-sapin-sapin-ano-ang-mga-laman/story/",
+            "https://tribune.net.ph/2026/06/30/malabon-food-festival-celebrates-the-families-behind-the-citys-culinary-heritage"
         ]
     },
     "sapin-sapin": {
@@ -8191,16 +8257,16 @@
         ],
         "where": [
             {
-                "place": "Luzon",
-                "note": "The dessert originates in Luzon, home of the Tagalog word that gives it its name."
+                "place": "Dolor's Kakanin, Malabon, Metro Manila",
+                "note": "In business since the 1930s, it sells sapin-sapin and a bilao of up to seven kakanin arranged in a circle. It joined the heritage market of the Malabon Food Festival in 2026."
+            },
+            {
+                "place": "Susie's Cuisine, Angeles City, Pampanga",
+                "note": "A Kapampangan kakanin house at Nepo Mart, named by Manila Bulletin in 2023 for its tibok-tibok, sapin-sapin and chichiria."
             },
             {
                 "place": "Palengke kakanin stalls",
                 "note": "Commercial sapin-sapin is easy to find. Ask whether the layers use real ube and jackfruit, since many use artificial flavor."
-            },
-            {
-                "place": "Home kitchens",
-                "note": "Home cooks who make the traditional version use natural jackfruit and ube halaya, often with macapuno."
             }
         ],
         "tips": [
@@ -8236,7 +8302,11 @@
             "https://en.wikipedia.org/wiki/Sapin-sapin",
             "https://en.wikipedia.org/wiki/Kakanin",
             "https://www.foxyfolksy.com/sapin-sapin/",
-            "https://panlasangpinoy.com/sapin-sapin-recipe/"
+            "https://panlasangpinoy.com/sapin-sapin-recipe/",
+            "https://www.gmanetwork.com/news/balitambayan/trending/986853/makulay-na-kakanin-sa-bilao-na-sapin-sapin-ano-ang-mga-laman/story/",
+            "https://tribune.net.ph/2026/06/30/malabon-food-festival-celebrates-the-families-behind-the-citys-culinary-heritage",
+            "https://mb.com.ph/2023/2/9/the-pampanga-day-tour-for-foodies",
+            "https://philstar.com/lifestyle/food/features/2014/06/19/1336281/sisig-tocino-bbq-and-kakanin-angeles"
         ]
     },
     "buko-pie": {
@@ -8272,11 +8342,11 @@
                 "note": "The town is known for its famous buko pie, sold at several native delicacies stores. Orient Buko Pie Bakeshop traces its pies to the Pahud sisters."
             },
             {
-                "place": "Laguna province",
-                "note": "The province is well known for buko pie, and visitors often buy it as a gift for family and friends."
+                "place": "Colette's Buko Pie, San Pablo City, Laguna",
+                "note": "A Laguna buko pie maker whose main branch is in San Pablo, with stores in Los Baños, Calamba and Tagaytay, according to Manila Bulletin in 2022."
             },
             {
-                "place": "Tagaytay",
+                "place": "Tagaytay, Cavite",
                 "note": "Buko pie is a common pasalubong for trips to Tagaytay as well."
             }
         ],
@@ -8312,7 +8382,8 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Buko_pie",
             "https://www.foxyfolksy.com/buko-pie/",
-            "https://en.wikipedia.org/wiki/Los_Ba%C3%B1os,_Laguna"
+            "https://en.wikipedia.org/wiki/Los_Ba%C3%B1os,_Laguna",
+            "https://mb.com.ph/2022/1/19/icydk-colettes-buko-pie-now-sells-ube-cheese-tarts-yema-cake-and-more"
         ]
     },
     "banana-cue": {
@@ -8352,8 +8423,8 @@
                 "note": "It is mostly eaten as an afternoon snack, so look for it from merienda sellers later in the day."
             },
             {
-                "place": "Mindanao",
-                "note": "Look for ginanggang, the grilled saba cousin brushed with margarine and sugar."
+                "place": "Davao City, Davao del Sur",
+                "note": "Look for ginanggang na saging, which GMA called Davao's healthier version of banana cue: grilled, not fried, brushed with margarine and sprinkled with white or brown sugar."
             }
         ],
         "tips": [
@@ -8389,7 +8460,8 @@
             "https://en.wikipedia.org/wiki/Banana_cue",
             "https://thedailyroar.com/food/banana-cue-the-all-time-best-selling-street-food-in-the-philippines/",
             "https://en.wikipedia.org/wiki/Saba_banana",
-            "https://en.wikipedia.org/wiki/Ginanggang"
+            "https://en.wikipedia.org/wiki/Ginanggang",
+            "https://www.gmanetwork.com/news/lifestyle/food/244385/dining-on-davao-s-somewhat-healthier-street-food/story"
         ]
     },
     "kamote-cue": {
@@ -8577,8 +8649,8 @@
                 "note": "Ask for ginettaán, the Ilocano name."
             },
             {
-                "place": "Cebu and the Visayas",
-                "note": "Look for binignit, the Visayan coconut milk dessert soup, especially during Holy Week."
+                "place": "Carbon Market, Cebu City, Cebu",
+                "note": "In Holy Week, vendors here sell the makings of binignit, the Visayan cousin of this dish: coconut, landang, saba, camote, jackfruit, sago and ube."
             }
         ],
         "tips": [
@@ -8614,7 +8686,8 @@
             "https://en.wikipedia.org/wiki/Ginataan",
             "https://www.foxyfolksy.com/ginataang-bilo-bilo/",
             "https://en.wikipedia.org/wiki/Sweet_potato",
-            "https://en.wikipedia.org/wiki/Binignit"
+            "https://en.wikipedia.org/wiki/Binignit",
+            "https://www.sunstar.com.ph/cebu/fish-prices-drop-during-holy-week-binignit-ingredients-vary-in-cebu-city"
         ]
     },
     "binagol": {
@@ -8726,7 +8799,7 @@
                 "note": "Maja blanca has long been popular among Tagalog, Kapampangan, Pangasinense and Ilocano cooks, and is served at town fiestas and holidays."
             },
             {
-                "place": "Zamboanga City",
+                "place": "Zamboanga City, Zamboanga del Sur",
                 "note": "The dessert was also popular among the Chavacano-speaking Zamboangueños in the south."
             },
             {
@@ -8734,8 +8807,8 @@
                 "note": "Ask for dudul, the Ilocano name for this coconut pudding."
             },
             {
-                "place": "Pampanga",
-                "note": "Look for tibok-tibok, the carabao milk cousin of maja blanca."
+                "place": "Susie's Cuisine, Angeles City, Pampanga",
+                "note": "Look for tibok-tibok, the carabao milk cousin of maja blanca, at this kakanin house in Nepo Mart, which Manila Bulletin named for its tibok-tibok in 2023."
             }
         ],
         "tips": [
@@ -8770,7 +8843,9 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Maja_blanca",
             "https://www.foxyfolksy.com/maja-blanca/",
-            "https://en.wikipedia.org/wiki/Manjar_blanco"
+            "https://en.wikipedia.org/wiki/Manjar_blanco",
+            "https://mb.com.ph/2023/2/9/the-pampanga-day-tour-for-foodies",
+            "https://philstar.com/lifestyle/food/features/2014/06/19/1336281/sisig-tocino-bbq-and-kakanin-angeles"
         ]
     },
     "buko-pandan": {
@@ -8875,8 +8950,8 @@
         ],
         "where": [
             {
-                "place": "Quezon province",
-                "note": "Here cassava bibingka goes by the name budin."
+                "place": "Calle Budin, Tayabas, Quezon",
+                "note": "A street in the city proper named after budin, Quezon's cassava bibingka. Pasalubong stalls line it, among them Cora's, which has sold its budin since 1972."
             },
             {
                 "place": "Vigan, Ilocos Sur",
@@ -8919,7 +8994,8 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Cassava_cake",
             "https://www.foxyfolksy.com/easy-cassava-cake-recipe/",
-            "https://panlasangpinoy.com/royal-bibingka/"
+            "https://panlasangpinoy.com/royal-bibingka/",
+            "https://philstar.com/lifestyle/food-and-leisure/2023/07/28/2282776/eats-tayabas-quezon-budin-buko-de-halo-halo-kalabasa-pilipit"
         ]
     },
     "yema": {
@@ -8951,16 +9027,16 @@
         ],
         "where": [
             {
-                "place": "Bulacan",
-                "note": "Yema is said to have originated in Bulacan, a province known for Filipino sweets."
+                "place": "Santa Maria, Bulacan",
+                "note": "The provincial government lists yema by KDEES Sweets of Barangay Kaylawig among its Tatak Bulakenyo products. Bulacan is where yema is said to have started."
             },
             {
                 "place": "Home kitchens at Christmas",
                 "note": "Many cooks make yema in batches to give as homemade Christmas gifts."
             },
             {
-                "place": "Ávila, Spain",
-                "note": "Home of yemas de Santa Teresa, the egg yolk sweet that yema may be based on."
+                "place": "Malabon, Metro Manila",
+                "note": "Remilly's Yema Cake, a Malabon maker of the yema dessert that grew out of the candy, sold at the heritage market of the Malabon Food Festival in 2026."
             }
         ],
         "tips": [
@@ -8996,7 +9072,9 @@
             "https://en.wikipedia.org/wiki/Yema_(candy)",
             "https://www.angsarap.net/2012/01/10/yema/",
             "https://panlasangpinoy.com/2017/12/06/how-to-make-yema/",
-            "https://en.wikipedia.org/wiki/Yemas_de_Santa_Teresa"
+            "https://en.wikipedia.org/wiki/Yemas_de_Santa_Teresa",
+            "https://bulacan.gov.ph/tatak-bulakenyo-products/",
+            "https://tribune.net.ph/2026/06/30/malabon-food-festival-celebrates-the-families-behind-the-citys-culinary-heritage"
         ]
     },
     "polvoron": {
@@ -9036,8 +9114,12 @@
                 "note": "Polvoron is an everyday snack and is often made at home, pressed in molds and wrapped in colored paper."
             },
             {
-                "place": "Andalusia, Spain",
-                "note": "Most Spanish polvorones are made here, the original sweet the Filipino version comes from."
+                "place": "Santa Maria, Bulacan",
+                "note": "Josie's Sweets and Pastries on Osmeña Street in Barangay Pag-asa makes polvoron de pinipig, listed by the provincial government among its Tatak Bulakenyo products."
+            },
+            {
+                "place": "Plaridel, Bulacan",
+                "note": "Godavari Food Products makes chocolate-coated polvoron here, another product on the province's Tatak Bulakenyo list."
             }
         ],
         "tips": [
@@ -9072,7 +9154,8 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Polvor%C3%B3n",
             "https://www.tastingtable.com/1209585/how-filipino-polvoron-shortbread-is-different-from-its-western-namesake/",
-            "https://panlasangpinoy.com/dessert-candy-polvoron-recipe/"
+            "https://panlasangpinoy.com/dessert-candy-polvoron-recipe/",
+            "https://bulacan.gov.ph/tatak-bulakenyo-products/"
         ]
     },
     "kalamay": {
@@ -9188,8 +9271,8 @@
         ],
         "where": [
             {
-                "place": "Pampanga",
-                "note": "The home of tibok-tibok, where Kapampangan cooks still make it the traditional way with carabao milk."
+                "place": "Susie's Cuisine, Angeles City, Pampanga",
+                "note": "A kakanin house at Hilda Nepo Mart where shoppers buy bilaos of native kakanin. Manila Bulletin named it for its tibok-tibok in 2023."
             },
             {
                 "place": "Cagayan",
@@ -9233,7 +9316,9 @@
             "https://en.wikipedia.org/wiki/Tibok-tibok",
             "https://www.foxyfolksy.com/tibok-tibok-carabaos-milk-pudding/",
             "https://en.wikipedia.org/wiki/Manjar_blanco",
-            "https://en.wikipedia.org/wiki/Maja_blanca"
+            "https://en.wikipedia.org/wiki/Maja_blanca",
+            "https://mb.com.ph/2023/2/9/the-pampanga-day-tour-for-foodies",
+            "https://philstar.com/lifestyle/food/features/2014/06/19/1336281/sisig-tocino-bbq-and-kakanin-angeles"
         ]
     },
     "beef-pares": {
@@ -9267,10 +9352,6 @@
             {
                 "place": "Street pushcarts and sidecar stalls",
                 "note": "Mobile vendors sell pares kanto, beef and broth thickened together, often with tendon and marrow."
-            },
-            {
-                "place": "Cebu",
-                "note": "Pares has spread south. SunStar listed eight places serving it in Cebu in 2021."
             }
         ],
         "tips": [
@@ -9346,12 +9427,12 @@
                 "note": "Arroz caldo is sold alongside goto and plain lugaw, mostly as breakfast or merienda."
             },
             {
-                "place": "Cebu",
+                "place": "Cebu City, Cebu",
                 "note": "Ask for chicken pospas, the Visayan version, usually made without kasubha and served with a choice of toppings."
             },
             {
-                "place": "Filipino homes",
-                "note": "The usual pot for a sick family member or a cold, wet day."
+                "place": "Biñan, Laguna",
+                "note": "Known for its pospas, rice porridge cooked with chicken and innards and topped with toasted garlic, spring onions and pork crackling. Philstar wrote in 2015 about Tony's Pospas on the town square."
             }
         ],
         "tips": [
@@ -9388,7 +9469,8 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Arroz_caldo",
             "https://mb.com.ph/2021/12/2/lugaw-by-any-other-name",
-            "https://www.tatlerasia.com/dining/food/rice-porridge-variations-asia"
+            "https://www.tatlerasia.com/dining/food/rice-porridge-variations-asia",
+            "https://www.philstar.com/starweek-magazine/2015/12/05/1529383/bian-pospas-and-puto"
         ],
         "match": [
             "arroz caldo",
@@ -9578,12 +9660,12 @@
                 "note": "Claude Tayag notes barbecue stands at roadsides across the country, especially in the provinces."
             },
             {
-                "place": "Cebu and the Visayas",
-                "note": "Grilled meat is called sinugba here, and barbecue is often eaten with puso."
+                "place": "Sugbo Sentro Fuente Osmeña, Cebu City, Cebu",
+                "note": "The old Larsian barbecue strip beside Chong Hua Hospital, reopened by the province in 2023 as a food park of 70 stalls. Grilled meat here is sinugba, eaten with puso."
             },
             {
-                "place": "Visayan grill houses",
-                "note": "Look for sinuglaw, grilled pork tossed with kinilaw, the raw fish dressed in vinegar and citrus."
+                "place": "Davao City, Davao del Sur",
+                "note": "Order sinuglaw, grilled pork belly tossed with kinilaw. It was the dish chosen to represent Davao at the SMX Culinaire food show in 2026."
             }
         ],
         "tips": [
@@ -9619,7 +9701,9 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Inihaw",
             "https://www.philstar.com/lifestyle/sunday-life/2012/07/29/832611/26-top-filipino-iconic-dishes",
-            "https://www.pepper.ph/recipes/classic-inihaw-recipes"
+            "https://www.pepper.ph/recipes/classic-inihaw-recipes",
+            "https://www.philstar.com/cebu-news/2023/09/09/2295001/larsian-reopens",
+            "https://mb.com.ph/2026/10/14/smx-culinaire-2026-brings-regional-filipino-flavors-to-one-table"
         ],
         "match": [
             "pork barbecue",
@@ -10049,12 +10133,12 @@
                 "note": "Lorries Sweets in Bagong Barrio and Tita's Pastillas in Pala-pala are on the province's Tatak Bulakenyo list."
             },
             {
-                "place": "Cagayan and Masbate",
-                "note": "Pastillas making spread to both provinces from Bulacan."
+                "place": "Milagros, Masbate",
+                "note": "Masbate's carabao milk candy, caramelado or carmelado, is comparable to pastillas and a favorite pasalubong, GMA News reported. Its makers in Milagros were the subject of a UP Los Banos study."
             },
             {
-                "place": "Negros Island",
-                "note": "Dulce gatas, a related sweet of carabao milk and muscovado, is made here as a liquid spread rather than a candy."
+                "place": "Silay City, Negros Occidental",
+                "note": "Silay's bakeries have long sold dulce gatas, a related sweet of carabao milk and muscovado made as a soft spread rather than a candy."
             }
         ],
         "tips": [
@@ -10091,7 +10175,10 @@
             "https://en.wikipedia.org/wiki/Pastillas",
             "https://www.philstar.com/other-sections/starweek-magazine/2008/05/11/61483/matriarch-pabalat-nene-scissorhands",
             "https://mb.com.ph/2026/08/24/bulacans-giant-pastillas-wows-crowd-at-food-festival",
-            "https://bulacan.gov.ph/tatak-bulakenyo-products/"
+            "https://bulacan.gov.ph/tatak-bulakenyo-products/",
+            "https://www.gmanetwork.com/news/lifestyle/food/654770/popular-masbate-s-caramelado-candy-now-an-ice-cream-flavor/story",
+            "https://www.ukdr.uplb.edu.ph/etd-undergrad/5412",
+            "https://www.sunstar.com.ph/more-articles/pacete-elegant-silay"
         ],
         "match": [
             "pastillas",
@@ -10122,20 +10209,16 @@
         ],
         "where": [
             {
-                "place": "Isabela",
-                "note": "Ingkiwar is the province's native kakanin, made with muscovado and topped with latik."
-            },
-            {
-                "place": "Cebu",
-                "note": "Biko here is usually plain, with no topping. Puto maya with sikwate is the morning version."
+                "place": "Taboan Public Market, Cebu City, Cebu",
+                "note": "Breakfast stalls serve puto maya, the purple sticky rice cousin of biko, with sikwate, as Erwan Heussaff's FEATR Cebu episode showed in 2025. Cebuano biko itself is usually plain."
             },
             {
                 "place": "Dumaguete Public Market, Negros Oriental",
                 "note": "Painitan stalls in the heart of the market serve puto maya with sikwate and budbud kabog in the early morning."
             },
             {
-                "place": "Tausug, Maranao and Maguindanao communities, Mindanao",
-                "note": "Look for wadjit, wadit or wagit, the local names for the dish."
+                "place": "Rosario, Batangas",
+                "note": "The town celebrates sinukmani, the Southern Tagalog name for biko, with a Sinukmani Festival every June. GMA Regional TV covered the 2025 edition."
             }
         ],
         "tips": [
@@ -10173,7 +10256,10 @@
             "https://www.pepper.ph/posts/kakanin-history",
             "https://www.philstar.com/the-freeman/cebu-lifestyle/2017/11/23/1762096/biko-ko-to",
             "https://www.philstar.com/lifestyle/food-and-leisure/2024/01/12/2301218/chef-cocoy-venturas-ingkiwar-recipe-isabela",
-            "https://www.sunstar.com.ph/cebu/leaving-the-fast-lane-a-guide-to-unlocking-the-gentle-rhythm-of-dumaguete-city"
+            "https://www.sunstar.com.ph/cebu/leaving-the-fast-lane-a-guide-to-unlocking-the-gentle-rhythm-of-dumaguete-city",
+            "https://www.sunstar.com.ph/cebu/erwans-cebu-episode-serves-the-islands-story-beyond-lechon",
+            "https://www.gmanetwork.com/regionaltv/synergy/108387/back-to-back-to-back-kapuso-surprises-at-sinukmani-festival/story/",
+            "https://en.wikipedia.org/wiki/Sinukmani_Festival"
         ],
         "match": [
             "biko",
@@ -10288,12 +10374,12 @@
                 "note": "Home of old distilleries such as Mallari Distillery, which follows the traditional process and pauses production during the monsoon season."
             },
             {
-                "place": "Quezon province",
-                "note": "The leading lambanog producer, home to the largest distillers, including Mallari, Buncayo and Capistrano."
+                "place": "Mallari Distillery, Tayabas, Quezon",
+                "note": "One of Quezon's largest distillers, with Buncayo and Capistrano. Interaksyon suggested in 2023 buying a bottle or two at the distillery itself as pasalubong."
             },
             {
-                "place": "Laguna and Batangas",
-                "note": "The other main lambanog areas of Southern Tagalog."
+                "place": "San Juan, Batangas",
+                "note": "A Batangas lambanog town. During the 2018 poisoning scare, a family distillery here told GMA News that its lambanog had passed laboratory testing and held FDA certification."
             }
         ],
         "tips": [
@@ -10331,7 +10417,9 @@
             "https://www.philstar.com/lifestyle/supreme/2018/05/26/1818573/local-spirit",
             "https://www.philstar.com/lifestyle/food-and-leisure/2024/03/23/2342728/shot-puno-lambanog-second-top-global-spirits-list",
             "https://newsinfo.inquirer.net/1061967/fda-orders-seizure-of-unregistered-lambanog-products",
-            "https://newsinfo.inquirer.net/1206933/lambanog-death-toll-reaches-23"
+            "https://newsinfo.inquirer.net/1206933/lambanog-death-toll-reaches-23",
+            "https://interaksyon.philstar.com/hobbies-interests/2023/06/23/254270/exploring-tayabas-quezon-places-to-visit-delicacies-to-try/",
+            "https://www.gmanetwork.com/news/topstories/nation/677915/lambanog-maker-drinks-own-product-to-show-it-is-safe-to-consume/story/"
         ],
         "match": [
             "lambanog",
@@ -10368,10 +10456,6 @@
             {
                 "place": "Tacloban City, Leyte",
                 "note": "Home of Oktubafest, launched in 2008. The 2016 edition, the eighth, was held in October at the Leyte Park Hotel grounds."
-            },
-            {
-                "place": "Capiz",
-                "note": "Slow Food names Capiz in Western Visayas as a tuba-producing area."
             },
             {
                 "place": "Kabankalan, Negros Occidental",
@@ -10531,8 +10615,8 @@
                 "note": "Tapuy, called bayah here, belongs to Ifugao rice culture and its rituals."
             },
             {
-                "place": "Mountain Province",
-                "note": "The other traditional home of tapuy. PhilRice describes its bottled tapuy as coming from the Mountain Province."
+                "place": "Bontoc, Mountain Province",
+                "note": "The capital hosts the Lang-ay Festival every April. Elders open it by uncorking a jar of tapuey, and wines from the province's towns are served at its street feast."
             },
             {
                 "place": "Selected supermarkets",
@@ -10573,7 +10657,8 @@
             "https://en.wikipedia.org/wiki/Tapuy",
             "https://www.philstar.com/agriculture/2006/10/08/361969/rice-wine-anyone",
             "https://www.philrice.gov.ph/relaxing-rice-2/",
-            "https://www.sunstar.com.ph/article/265247/kinnud-a-nectar-of-love"
+            "https://www.sunstar.com.ph/article/265247/kinnud-a-nectar-of-love",
+            "https://www.philstar.com/nation/2024/04/01/2344527/mountain-province-celebrates-17th-lang-ay-festival"
         ],
         "match": [
             "tapuy",
@@ -10613,8 +10698,8 @@
                 "note": "Painitan stalls serve sikwate with puto maya and budbud kabog from early morning."
             },
             {
-                "place": "Supermarkets and sari-sari stores in Cebu",
-                "note": "Tableya is easy to find for making sikwate at home."
+                "place": "Taboan Public Market, Cebu City, Cebu",
+                "note": "Breakfast here can be puto maya with sikwate, the Cebuano hot chocolate made from tablea, as Erwan Heussaff's FEATR Cebu episode showed in 2025."
             }
         ],
         "tips": [
@@ -10652,7 +10737,8 @@
             "https://philstar.com/cebu-lifestyle/2011/03/27/669987/tablea-tales",
             "https://www.philstar.com/cebu-business/2019/07/10/1933455/tableya-maker-revive-argaos-cacao-industry",
             "https://www.philstar.com/the-freeman/cebu-lifestyle/2018/10/26/1863292/hot-drink",
-            "https://www.sunstar.com.ph/cebu/leaving-the-fast-lane-a-guide-to-unlocking-the-gentle-rhythm-of-dumaguete-city"
+            "https://www.sunstar.com.ph/cebu/leaving-the-fast-lane-a-guide-to-unlocking-the-gentle-rhythm-of-dumaguete-city",
+            "https://www.sunstar.com.ph/cebu/erwans-cebu-episode-serves-the-islands-story-beyond-lechon"
         ],
         "match": [
             "tsokolate",
@@ -11480,8 +11566,8 @@
         ],
         "where": [
             {
-                "place": "Town fiestas across Pampanga",
-                "note": "The traditional setting, where families cook bringhe for guests during fiestas and other celebrations."
+                "place": "Balé, Santa Rita, Pampanga",
+                "note": "A family estate that hosts meals by arrangement. At a 2026 Christmas gathering it served bringhe two ways, cooked over charcoal and grilled in banana leaves, PhilSTAR Life reported."
             },
             {
                 "place": "City of San Fernando, Pampanga",
@@ -11526,7 +11612,9 @@
             "https://www.philstar.com/lifestyle/food-and-leisure/2024/03/24/2341842/recipe-bringhe-yellow-rice-dish-pampanga",
             "https://en.wikipedia.org/wiki/Paelya",
             "http://siuala.com/biringyi/",
-            "https://philstar.com/lifestyle/2024/05/30/2358890/manyaman-festival-celebrates-pampangas-heirloom-dishes-and-its-people"
+            "https://philstar.com/lifestyle/2024/05/30/2358890/manyaman-festival-celebrates-pampangas-heirloom-dishes-and-its-people",
+            "https://philstarlife.com/living/737213-kapampangan-christmas",
+            "https://www.tatlerasia.com/dining/food/what-is-bale-pampanga"
         ],
         "match": [
             "bringhe",
@@ -11563,10 +11651,6 @@
             {
                 "place": "Tuguegarao City, Cagayan",
                 "note": "The provincial capital, where sinanta is cooked for family occasions and pancit batil patung is the everyday noodle."
-            },
-            {
-                "place": "Ibanag homes across Cagayan",
-                "note": "Sinanta is traditionally cooked at home for blessings, wakes and other special occasions."
             }
         ],
         "tips": [
@@ -11638,8 +11722,8 @@
                 "note": "The National Museum's regional complex hosted a tinubong-making lecture and demonstration in 2022."
             },
             {
-                "place": "Ilocos Sur province",
-                "note": "The National Museum describes tinubong as a traditional rice cake of Ilocos Sur, similar to the tupig of Ilocos Norte and Pangasinan."
+                "place": "Pugo, La Union",
+                "note": "The town's Tinungbo Festival, held at its January foundation day, celebrates tinungbo: rice and freshwater fish cooked in young bamboo tubes over charcoal, the method behind tinubong."
             }
         ],
         "tips": [
@@ -11673,7 +11757,8 @@
             "https://www.philstar.com/lifestyle/food-and-leisure/2018/02/15/1787803/24-hours-vigan",
             "https://en.wikivoyage.org/wiki/Vigan",
             "http://www.positivelyfilipino.com/magazine/tupig-from-tarlac",
-            "https://en.wikipedia.org/wiki/Tupig"
+            "https://en.wikipedia.org/wiki/Tupig",
+            "https://www.sunstar.com.ph/baguio/local-news/pugo-catholic-school-wins-3rd-tinugbo-festival"
         ],
         "match": [
             "tinubong"
@@ -11700,16 +11785,16 @@
         ],
         "where": [
             {
-                "place": "Mexico, Pampanga",
-                "note": "The town the De La Salle study ties to sanikulas, and where Lillian Borromeo bakes it in Barangay Parian."
+                "place": "Parian, Mexico, Pampanga",
+                "note": "The town the De La Salle study ties to sanikulas. Lillian Borromeo has baked the cookies for years in Barangay Parian, Philstar reported in 2022."
             },
             {
                 "place": "Betis, Guagua, Pampanga",
                 "note": "The woodworking barangay where a furniture maker carved Borromeo's new cookie mold in 2015."
             },
             {
-                "place": "Pampanga parishes on September 10",
-                "note": "The feast of San Nicolas de Tolentino, when the cookies were traditionally handed out, blessed and given to the sick."
+                "place": "Candaba, Pampanga",
+                "note": "On September 10, the feast of San Nicolas de Tolentino, the town has held a fiesta mass and a procession of the saint's image, followed by the traditional sharing of San Nicolas cookies."
             }
         ],
         "tips": [
@@ -11745,7 +11830,9 @@
         "sources": [
             "https://www.philstar.com/nation/2022/01/14/2153890/pan-de-san-nicolas-pampangas-famed-cookies-believed-have-healing-powers",
             "https://www.philstar.com/headlines/2015/01/01/1408397/now-baking-pope-biscuits/amp/",
-            "https://animorepository.dlsu.edu.ph/etd_bachelors/5326"
+            "https://animorepository.dlsu.edu.ph/etd_bachelors/5326",
+            "https://mb.com.ph/2019/09/09/feast-of-saint-nicholas-of-tolentino/",
+            "https://mb.com.ph/2023/9/8/feast-of-st-nicholas-of-tolentino-on-sept-10"
         ],
         "match": [
             "sanikulas",
@@ -11868,10 +11955,6 @@
             {
                 "place": "Lemery, Batangas",
                 "note": "Food writer Michaela Fenix saw farmers bring their own rice to the goto stalls near the market here."
-            },
-            {
-                "place": "Eastern Batangas",
-                "note": "The soup style is more common in the eastern part of the province, while the porridge goto is better known in the west."
             }
         ],
         "tips": [
@@ -12024,12 +12107,12 @@
                 "note": "Home to a cluster of small, family-run espasol makers studied by UP Los Banos in 2010 and 2019."
             },
             {
-                "place": "Pasalubong centers in Laguna",
-                "note": "Specialty stores and pasalubong centers in and near the province stock espasol beside buko pie and other local sweets."
+                "place": "Los Banos, Laguna",
+                "note": "One of the four towns where a 1990 UP Los Banos profile found Laguna's pasalubong food trade concentrated. Its products included espasol, buko pie and macapuno candies."
             },
             {
-                "place": "Roadside stores and bus stops in and near Laguna",
-                "note": "Espasol is sold along the major roads and at bus stops, handy for travelers passing through."
+                "place": "Calamba, Laguna",
+                "note": "Also among the towns of that 1990 UP Los Banos study, along with Nagcarlan, Rizal and Los Banos, where espasol is made and sold as pasalubong."
             }
         ],
         "tips": [
@@ -12270,8 +12353,8 @@
                 "note": "The city festival, where chami and tinapa have appeared in the street dancing and on parade floats."
             },
             {
-                "place": "Other towns in Quezon",
-                "note": "Panlasang Pinoy notes chami is also served outside Lucena, though Lucena is where it is best known."
+                "place": "Antigua Restaurant, Lucena City, Quezon",
+                "note": "A Manila Bulletin columnist ordered chami with siopao here in 2023 and found thick noodles with a generous amount of meat and vegetables."
             }
         ],
         "tips": [
@@ -12310,7 +12393,8 @@
             "https://panlasangpinoy.com/pancit-chami/",
             "https://www.tatlerasia.com/dining/food/what-is-southern-tagalog-cuisine",
             "https://mb.com.ph/2022/09/23/food-festival-under-way-in-lucena",
-            "https://www.ifexconnect.com/story/the-dry-noodles-of-the-philippines"
+            "https://www.ifexconnect.com/story/the-dry-noodles-of-the-philippines",
+            "https://mb.com.ph/2023/9/1/this-is-it-pancit-1"
         ],
         "match": [
             "chami",
@@ -12343,12 +12427,12 @@
                 "note": "The restaurant most often linked to the dish, praised by GMA News in 2014 and called the guardian of the recipe by Radar in 2026."
             },
             {
-                "place": "Albay province",
-                "note": "Locals regard tinutungang manok as a heritage dish, though it is far less common on menus than Bicol express."
+                "place": "1st Colonial Grill, Quezon City, Metro Manila",
+                "note": "In Manila, the Albay restaurant's Quezon City branch is the place to go for its tinutungang manok, Radar reported in 2026."
             },
             {
-                "place": "Bicolano restaurants in Metro Manila",
-                "note": "Radar reports a Quezon City branch of 1st Colonial Grill and Bicolano restaurants in Makati that serve the dish."
+                "place": "Top Meal Food Haus, Poblacion, Makati, Metro Manila",
+                "note": "A Bicolano restaurant in Poblacion that Radar named in 2026 for its authentic Bicol dishes, tinutungang manok among them."
             }
         ],
         "tips": [
@@ -12660,8 +12744,8 @@
                 "note": "Maker of the brand most bought by local households in a 2016 UPLB survey, and listed by PhilSTAR Life among the oldest pancit factories."
             },
             {
-                "place": "Rinconada district, Camarines Sur",
-                "note": "The Daily Tribune calls pansit Bato a culinary symbol of the whole Rinconada region."
+                "place": "Declaro's Pansit Bato Factory, Bato, Camarines Sur",
+                "note": "Maker of Declaro, the second most bought brand in the 2016 UPLB survey. FEATR credited the factory, in the poblacion, in its 2023 pancit bato feature."
             }
         ],
         "tips": [
@@ -12699,7 +12783,8 @@
             "https://tribune.net.ph/2025/05/24/untold-wonders-of-batocamarines-sur",
             "https://philstarlife.com/living/836457-pancit-101-oodles-of-noodles",
             "https://www.ifexconnect.com/story/the-dry-noodles-of-the-philippines",
-            "https://panlasangpinoy.com/pancit-bato-guisado/"
+            "https://panlasangpinoy.com/pancit-bato-guisado/",
+            "https://featrmedia.com/is-pancit-bato-bicols-best-kept-secret/"
         ],
         "match": [
             "pancit bato",
@@ -12802,8 +12887,8 @@
                 "note": "Home cooks make kulawo with tilapia as well as vegetables, as Sol Vanzi found during Pahiyas."
             },
             {
-                "place": "Laguna province",
-                "note": "With Quezon, the province kulawo is said to come from, though Tatler Asia notes it is rarely on restaurant menus."
+                "place": "San Pablo City, Laguna",
+                "note": "On a 2023 Kulinarya Tagala food tour, the Manila Bulletin was served kulawo of banana blossoms in smoked coconut milk vinaigrette at Cafe Gaudencio, below the city's Caluag house."
             }
         ],
         "tips": [
@@ -12840,7 +12925,8 @@
             "https://en.wikipedia.org/wiki/Kulawo",
             "https://newsinfo.inquirer.net/456219/open-secrets-of-lucbans-food-treasures",
             "https://mb.com.ph/2025/05/16/pahiyas-festival-fun-and-food",
-            "https://www.tatlerasia.com/dining/food/what-is-southern-tagalog-cuisine"
+            "https://www.tatlerasia.com/dining/food/what-is-southern-tagalog-cuisine",
+            "https://mb.com.ph/2023/5/12/The-great-Kulinarya-Tagala-expedition"
         ],
         "match": [
             "kulawo",
@@ -12883,8 +12969,8 @@
                 "note": "The fiesta of St. Michael the Archangel. Argao has celebrated the torta with a La Torta Festival since 2011."
             },
             {
-                "place": "Malls, supermarkets and pasalubong centers in Cebu City",
-                "note": "Torta is sold by the piece and in packs, a practical option without a trip south to Argao."
+                "place": "Jessie's Traditional Homemade Torta, Argao, Cebu",
+                "note": "A home bakery that still bakes torta with methods and equipment passed down through generations. Cebu Daily News reported in 2025 that a local torta tour stops there to watch it being made."
             }
         ],
         "tips": [
@@ -12923,7 +13009,8 @@
             "https://www.philstar.com/cebu-business/2008/01/31/41750/torta-de-argao-emerging-industry",
             "https://philstar.com/cebu-lifestyle/2012/06/05/813892/sangka-sa-kaha-battle-tortas",
             "https://www.philstar.com/cebu-business/2014/03/01/1295856/cebus-top-10-delicacies-delicacy-trading-boosts-cebu-tourism",
-            "https://www.philstar.com/the-freeman/opinion/2018/09/29/1855776/fiesta-argao-cebus-most-progressive-southern-town"
+            "https://www.philstar.com/the-freeman/opinion/2018/09/29/1855776/fiesta-argao-cebus-most-progressive-southern-town",
+            "https://cebudailynews.inquirer.net/617400/cebu-beach-club-your-gateway-to-argaos-finest"
         ],
         "match": [
             "torta",
@@ -12965,8 +13052,8 @@
                 "note": "The leading danggit producer, covering the towns of Bantayan, Santa Fe and Madridejos. Much of the danggit sold in Cebu City is dried here."
             },
             {
-                "place": "Mactan-Cebu International Airport and tourist pasalubong shops",
-                "note": "Convenient for a last-minute pack, but check the weight before paying."
+                "place": "Mactan-Cebu International Airport, Lapu-Lapu City, Cebu",
+                "note": "Pasalubong shops at the airport are convenient for a last-minute pack, but check the weight before paying."
             }
         ],
         "tips": [
@@ -13111,7 +13198,7 @@
             },
             {
                 "heading": "Tinuom around Panay",
-                "body": "The banana leaf method travels. In Aklan, an Aklanon restaurant on Boracay reviewed by the Manila Bulletin in 2023 served tinu-om of tambonggan fish wrapped in banana leaves with ginger, garlic, tomato and onion, then steamed. The reviewer compared it to eating steamed kinilaw."
+                "body": "The banana leaf method travels. In Aklan, La-ud Restaurant at Hue Hotels and Resorts on Boracay, reviewed by the Manila Bulletin in 2023, served tinu-om of tambonggan fish wrapped in banana leaves with ginger, garlic, tomato and onion, then steamed. The reviewer compared it to eating steamed kinilaw."
             }
         ],
         "where": [
@@ -13120,8 +13207,8 @@
                 "note": "The town's best-known tinuom, started in the 1950s by Quintin Lopera and still run by his family. It has been featured on Rated K and Unang Hirit."
             },
             {
-                "place": "Cabatuan during the Tinuom Festival",
-                "note": "The festival honors the dish during the town's 10-day fiesta; GMA News reported it is held every September 10."
+                "place": "Cabatuan, Iloilo",
+                "note": "The town honors the dish with the Tinuom Festival during its 10-day September fiesta, held every September 10 according to GMA News, and runs a yearly tinuom cooking contest."
             },
             {
                 "place": "Boracay, Aklan",
@@ -13418,7 +13505,7 @@
             },
             {
                 "heading": "On the Aklan table",
-                "body": "Malvar describes inubaran as the homey dish one can eat daily, set against binakol, the festive chicken soup. It is eaten with steamed rice. On Boracay, an Aklanon restaurant reviewed by the Manila Bulletin in 2023 served it with native chicken, pressure-cooked until very soft and stewed in coconut milk with banana pith."
+                "body": "Malvar describes inubaran as the homey dish one can eat daily, set against binakol, the festive chicken soup. It is eaten with steamed rice. On Boracay, La-ud Restaurant at Hue Hotels and Resorts, reviewed by the Manila Bulletin in 2023, served it with native chicken, pressure-cooked until very soft and stewed in coconut milk with banana pith."
             }
         ],
         "where": [
@@ -13660,10 +13747,6 @@
         ],
         "where": [
             {
-                "place": "Public markets of the Bangsamoro region (Maguindanao, Sulu, Basilan)",
-                "note": "Panyam is a regular market snack, and it is made for Hari Raya and weddings."
-            },
-            {
                 "place": "Zamboanga City",
                 "note": "Offered among the Muslim delicacies visitors may try when visiting the city's mosques."
             },
@@ -13821,8 +13904,8 @@
                 "note": "The center of Tausug cooking, where junay is a breakfast food."
             },
             {
-                "place": "Bongao and Sanga-Sanga, Tawi-Tawi",
-                "note": "GMA News's correspondent ate junay on a dive trip off Sanga-Sanga, with views of Bud Bongao."
+                "place": "Bongao, Tawi-Tawi",
+                "note": "GMA News's correspondent ate junay between dives at Sanga-Sanga reef, which fronts the airport, with views of Bud Bongao."
             },
             {
                 "place": "Zamboanga City",
@@ -13895,8 +13978,8 @@
         ],
         "where": [
             {
-                "place": "Bukidnon (Manolo Fortich and other towns)",
-                "note": "Home makers sell binaki near schools, hospitals and public markets, and some deliver within the province."
+                "place": "Manolo Fortich, Bukidnon",
+                "note": "A home maker interviewed by the Manila Bulletin in 2021 sold binaki near hospitals, schools and public markets and delivered within the town."
             },
             {
                 "place": "Cagayan de Oro, Misamis Oriental",
@@ -14438,20 +14521,12 @@
                 "note": "Philstar named the river as the main source of eel for both provinces, where Ilocanos cook it as adobo, inihaw or dalangdang. Catches had fallen sharply by 2005."
             },
             {
-                "place": "Laguna",
-                "note": "GMA News reported in 2024 that the largest palos are caught here."
-            },
-            {
                 "place": "Boncod River, Cavite",
                 "note": "A Cavite fisher catches eels of two to three feet here. Experts told GMA it is one of the cleanest rivers in the province."
             },
             {
-                "place": "Albay",
-                "note": "Fishers here keep only large eels and release those under one kilo, GMA News reported in 2024."
-            },
-            {
-                "place": "Cagayan Valley",
-                "note": "Most of the country's reported eel catch comes from here, according to TRAFFIC, and Cagayan State University in Aparri studies the local eel fishery."
+                "place": "Aparri, Cagayan",
+                "note": "Cagayan State University's Aparri campus studies the eel fishery of Northeastern Luzon's rivers, and TRAFFIC says Cagayan Valley supplies most of the country's reported eel catch."
             }
         ],
         "tips": [

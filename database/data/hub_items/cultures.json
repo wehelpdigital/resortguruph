@@ -356,12 +356,16 @@
                 "note": "Iraya Mangyan community village near the beaches."
             },
             {
-                "place": "Oriental Mindoro uplands",
-                "note": "Home of the Alangan, Tadyawan, Tawbuid, Buhid and Hanunó'o communities."
+                "place": "Mangyan Heritage Center, Calapan City, Oriental Mindoro",
+                "note": "Library, archive and research centre founded in 2000 on the collection of anthropologist Antoon Postma, documenting all eight Mangyan groups. Village visits need consent from the Mangyan peoples' own organizations."
             },
             {
-                "place": "Southern Occidental Mindoro",
-                "note": "Hanunó'o, Gubatnon and Ratagnon ancestral domain."
+                "place": "Panaytayan, Mansalay, Oriental Mindoro",
+                "note": "Upland Hanunó'o Mangyan community where surat Mangyan, the old script, is still written. The Hanunó'o live in Mansalay, Bulalacao and parts of Bongabong."
+            },
+            {
+                "place": "Magsaysay, Occidental Mindoro",
+                "note": "The Ratagnon live in the southernmost part of this town, with Hanunó'o communities in neighbouring San Jose. Their ancestral domain was titled in 2010."
             }
         ],
         "tips": [
@@ -395,7 +399,11 @@
         ],
         "sources": [
             "https://en.wikipedia.org/wiki/Mangyan",
-            "https://en.wikipedia.org/wiki/Hanunoo_script"
+            "https://en.wikipedia.org/wiki/Hanunoo_script",
+            "https://culture360.asef.org/resources/mangyan-heritage-center",
+            "https://mangyanheritage.odoo.com/about",
+            "https://mangyanheritage.odoo.com/mangyan-groups",
+            "https://www.ukdr.uplb.edu.ph/etd-undergrad/9898"
         ]
     },
     "tboli": {
@@ -742,8 +750,8 @@
                 "note": "Home of the Kaamulan Festival of Bukidnon's seven groups."
             },
             {
-                "place": "Davao and Cotabato uplands",
-                "note": "Homeland of several Manobo groups, including around Mount Apo."
+                "place": "Ilomavis, Kidapawan City, Cotabato",
+                "note": "Upland barangay on the foothills of Mount Apo, where much of the Obo Monuvu (Manobo) ancestral domain, titled to the descendants of Apao, lies."
             }
         ],
         "tips": [
@@ -779,7 +787,8 @@
             "https://en.wikipedia.org/wiki/Manobo_people",
             "https://en.wikipedia.org/wiki/Agusan_Marsh_Wildlife_Sanctuary",
             "https://en.wikipedia.org/wiki/Kaamulan",
-            "https://en.wikipedia.org/wiki/Mount_Apo"
+            "https://en.wikipedia.org/wiki/Mount_Apo",
+            "https://mindanews.com/mindaviews/2024/01/moppiyon-kahi-diid-patoy-the-obo-monuvu-city/"
         ]
     },
     "ati": {
@@ -823,12 +832,12 @@
                 "note": "Home of the Ati-Atihan Festival every January."
             },
             {
-                "place": "San Jose de Buenavista and San Joaquin, Panay",
-                "note": "Among the Panay towns with Ati communities."
+                "place": "San Jose de Buenavista, Antique",
+                "note": "Capital of Antique and one of the Panay towns with Ati communities. San Joaquin, in Iloilo, is another."
             },
             {
-                "place": "Negros",
-                "note": "Another island with Ati communities."
+                "place": "Isabela, Negros Occidental",
+                "note": "Town with eight indigenous barangays, where an Ati elder became the first Ati member of a town council in the Visayas in 2023, as indigenous peoples' representative."
             }
         ],
         "tips": [
@@ -862,7 +871,8 @@
         ],
         "sources": [
             "https://en.wikipedia.org/wiki/Ati_people",
-            "https://en.wikipedia.org/wiki/Ati-Atihan_festival"
+            "https://en.wikipedia.org/wiki/Ati-Atihan_festival",
+            "https://www.dailyguardian.com.ph/blog/first-ati-ip-in-visayas-takes-oath-as-town-councilor"
         ]
     },
     "kankanaey": {
@@ -1214,8 +1224,8 @@
                 "note": "Yakan home base, Datu Kalun Shrine and the Museum of Lamitan."
             },
             {
-                "place": "Basilan",
-                "note": "The Yakan homeland island south of Zamboanga."
+                "place": "Parangbasak, Lamitan City, Basilan",
+                "note": "Home of the late Ambalang Ausalin, a national living treasure for Yakan weaving, whose family and fellow weavers keep a weaving centre here."
             }
         ],
         "tips": [
@@ -1249,7 +1259,8 @@
         ],
         "sources": [
             "https://en.wikipedia.org/wiki/Yakan_people",
-            "https://en.wikipedia.org/wiki/Lamitan"
+            "https://en.wikipedia.org/wiki/Lamitan",
+            "https://mindanews.com/top-stories/2022/02/on-yakan-master-weavers-death-basilan-mayor-suggests-new-ways-of-treating-national-living-treasures/"
         ]
     },
     "maguindanaon": {
@@ -1277,16 +1288,16 @@
         ],
         "where": [
             {
-                "place": "Cotabato City",
-                "note": "Historic capital of the Sultanate of Maguindanao."
+                "place": "Bangsamoro Museum, Cotabato City",
+                "note": "Museum opened in 2019 in the Shariff Kabunsuan Cultural Complex, in the old capital of the Maguindanao sultanate. It keeps artifacts, textiles and records of the Bangsamoro peoples."
             },
             {
                 "place": "Maguindanao del Norte",
                 "note": "Maguindanaon heartland on the flood plains."
             },
             {
-                "place": "Maguindanao del Sur",
-                "note": "Maguindanaon towns and weaving communities."
+                "place": "Buluan, Maguindanao del Sur",
+                "note": "Town that has hosted the Inaul Festival of Maguindanao's woven malong. The provincial Women Center here has an inaul weaving section where weavers work."
             }
         ],
         "tips": [
@@ -1321,7 +1332,11 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Maguindanao_people",
             "https://en.wikipedia.org/wiki/Kulintang",
-            "https://en.wikipedia.org/wiki/Malong"
+            "https://en.wikipedia.org/wiki/Malong",
+            "https://ptvnews.ph/bangsamoro-museum-opens/",
+            "https://ptvnews.ph/?p=30570",
+            "https://www.sunstar.com.ph/more-articles/inaul-weaving-one-maguindanao",
+            "https://philstar.com/nation/2019/02/09/1892062/maguindanao-festival-marks-bangsamoro-organic-law-ratification"
         ]
     },
     "subanen": {
@@ -1353,16 +1368,16 @@
         ],
         "where": [
             {
-                "place": "Zamboanga del Norte",
-                "note": "Largest Subanen population, in upland towns."
+                "place": "Sindangan, Zamboanga del Norte",
+                "note": "Subanen town that, with Siayan, is one of the two Zamboanga del Norte towns where the NCCA's ten-year inventory of the buklog recorded the ritual."
             },
             {
-                "place": "Zamboanga del Sur",
-                "note": "Subanen villages in the mountains and river valleys."
+                "place": "Sicade, Kumalarang, Zamboanga del Sur",
+                "note": "Subanen barangay that hosted the Buklog Thindeg in 2018, its ritual platform designed by a craftsman from Bolisong in the same town. Lakewood is the other Zamboanga del Sur town where the rite was recorded."
             },
             {
-                "place": "Misamis Occidental",
-                "note": "Subanen communities, including around Mount Malindang."
+                "place": "Don Victoriano Chiongbian, Misamis Occidental",
+                "note": "Upland gateway to Mount Malindang Natural Park, where about three quarters of residents are Subanen, guardians of the sacred mountain who farm its slopes."
             }
         ],
         "tips": [
@@ -1395,7 +1410,10 @@
             "Zamboanga del Norte mountains"
         ],
         "sources": [
-            "https://en.wikipedia.org/wiki/Subanon_people"
+            "https://en.wikipedia.org/wiki/Subanon_people",
+            "https://tribune.net.ph/2019/09/03/ceremony-of-harmony",
+            "https://mb.com.ph/2022/11/18/getting-high-in-don-victoriano",
+            "https://ich.unesco.org/en/USL/01495"
         ]
     },
     "higaonon": {
@@ -1423,20 +1441,20 @@
         ],
         "where": [
             {
-                "place": "Misamis Oriental",
-                "note": "Higaonon communities in the uplands."
+                "place": "Claveria, Misamis Oriental",
+                "note": "Upland town of the MAMACILA Apo Ginopakan Higaonon Tribal Council, whose forest guards patrol the ancestral domain and replant it with native trees, guided by their elders."
             },
             {
-                "place": "Northern Bukidnon",
-                "note": "Higaonon villages near Bukidnon and Talaandig neighbors."
+                "place": "Kalabugao, Impasugong, Bukidnon",
+                "note": "Higaonon barangay in the AGMIHICU ancestral domain, titled in 2008, near the sacred ground of Lompatag. Women here weave hinabol abaca cloth as the Kalandang Weavers."
             },
             {
                 "place": "Malaybalay City, Bukidnon",
                 "note": "Kaamulan Festival of Bukidnon's seven indigenous groups."
             },
             {
-                "place": "Agusan del Norte and Agusan del Sur",
-                "note": "Higaonon areas of the Butuan River basin."
+                "place": "Esperanza, Agusan del Sur",
+                "note": "Agusan town with Higaonon clans, two of which ended a twenty-year dispute with a Tumbasa Daw Bigola settlement ceremony in Barangay Sinakungan in 2020."
             }
         ],
         "tips": [
@@ -1471,7 +1489,10 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Higaonon",
             "https://en.wikipedia.org/wiki/Higaonon_people",
-            "https://en.wikipedia.org/wiki/Kaamulan"
+            "https://en.wikipedia.org/wiki/Kaamulan",
+            "https://fpe.ph/news/the-higaonon-of-misamis-oriental-watchers-of-our-remaining-rainforests",
+            "https://www.iccaregistry.org/en/explore/Philippines/patagonan-daw-bahaw-bahaw",
+            "https://mb.com.ph/2020/08/31/two-higaonon-clans-end-20-years-of-tribal-conflict-in-agusan-del-sur"
         ]
     },
     "talaandig": {
@@ -1589,12 +1610,12 @@
                 "note": "Kadayawan Festival and the Kadayawan Village showcase of Davao's tribes."
             },
             {
-                "place": "Davao del Sur",
-                "note": "Bagobo-Tagabawa communities on the slopes of Mount Apo."
+                "place": "Sibulan, Toril, Davao City",
+                "note": "Bagobo Tagabawa barangay of Toril District, whose people have long lived there as guardians of Mount Apo. Its leaders helped found a Mount Apo indigenous peoples' coalition in 2022."
             },
             {
-                "place": "Cotabato",
-                "note": "Tagabawa-speaking communities on the western side of Apo."
+                "place": "Ilomavis, Kidapawan City, Cotabato",
+                "note": "Obo Monuvu barangay on the Mount Apo foothills, where much of the ancestral domain of the descendants of Apao lies. The Obo, or Ovu, are one of the three Bagobo groups."
             }
         ],
         "tips": [
@@ -1631,7 +1652,10 @@
             "https://en.wikipedia.org/wiki/Tagabawa_language",
             "https://en.wikipedia.org/wiki/Mount_Apo",
             "https://en.wikipedia.org/wiki/Kadayawan_Festival",
-            "https://en.wikipedia.org/wiki/Abacá"
+            "https://en.wikipedia.org/wiki/Abacá",
+            "https://businessmirror.com.ph/2022/12/19/davao-tribes-unite-to-protect-mt-apo/",
+            "https://www.sunstar.com.ph/more-articles/tagabawa-the-southern-folks",
+            "https://mindanews.com/mindaviews/2024/01/moppiyon-kahi-diid-patoy-the-obo-monuvu-city/"
         ]
     },
     "ilocano": {
@@ -1675,8 +1699,8 @@
                 "note": "The Baroque San Agustin Church."
             },
             {
-                "place": "Ilocos Norte and Ilocos Sur",
-                "note": "The Ilocano heartland on Luzon's northwest coast."
+                "place": "Museo Ilocos Norte, Laoag City, Ilocos Norte",
+                "note": "Regional museum in the old Tabacalera tobacco warehouse in the city centre, with Ilocano clothing, utensils, farm tools, woven baskets and a reconstructed two-storey house."
             }
         ],
         "tips": [
@@ -1710,7 +1734,8 @@
         ],
         "sources": [
             "https://en.wikipedia.org/wiki/Ilocano_people",
-            "https://en.wikipedia.org/wiki/Vigan"
+            "https://en.wikipedia.org/wiki/Vigan",
+            "https://www.philstar.com/starweek-magazine/2005/03/29/271971/ilocano-son-returns"
         ]
     },
     "ilongot": {
@@ -1742,16 +1767,16 @@
         ],
         "where": [
             {
-                "place": "Quirino",
-                "note": "Bugkalot communities, including areas north of the Cagayan River."
+                "place": "Landingan, Nagtipunan, Quirino",
+                "note": "Village that held the first Bugkalot-Ilongot Day on July 23, 2022, the anniversary of the 2016 ancestral domain title, with native dances. Nagtipunan holds the Quirino part of the domain."
             },
             {
-                "place": "Nueva Vizcaya",
-                "note": "Eastern Nueva Vizcaya, in the Caraballo and Sierra Madre ranges."
+                "place": "Alfonso Castañeda, Nueva Vizcaya",
+                "note": "Eastern Nueva Vizcaya town within the Bugkalot ancestral domain, which in this province also covers Dupax del Norte, Dupax del Sur and Kasibu."
             },
             {
-                "place": "Aurora",
-                "note": "Communities along the Quirino-Aurora border."
+                "place": "Maria Aurora, Aurora",
+                "note": "Aurora town within the Bugkalot ancestral domain titled in 2016, which in this province also covers Dipaculao."
             }
         ],
         "tips": [
@@ -1785,7 +1810,8 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Ilongot_people",
             "https://en.wikipedia.org/wiki/Bugkalot_language",
-            "https://en.wikipedia.org/wiki/Quirino"
+            "https://en.wikipedia.org/wiki/Quirino",
+            "https://manilatimes.net/2022/07/25/news/regions/bugkalots-ilongots-celebrate-in-quirino/1852092"
         ]
     },
     "tagalog": {
@@ -1825,8 +1851,8 @@
                 "note": "Pahiyas Festival every May 15."
             },
             {
-                "place": "Marinduque",
-                "note": "The Moriones Festival during Holy Week."
+                "place": "Boac, Marinduque",
+                "note": "Capital town where the Moriones Festival is observed in Holy Week, with morions in carved wooden masks searching for Longinus. Gasan and Mogpog also keep it."
             },
             {
                 "place": "Paete, Laguna",
@@ -1869,7 +1895,8 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Tagalog_people",
             "https://en.wikipedia.org/wiki/Pahiyas_Festival",
-            "https://en.wikipedia.org/wiki/Moriones_Festival"
+            "https://en.wikipedia.org/wiki/Moriones_Festival",
+            "https://www.gmanetwork.com/news/newstv/biyahenidrew/303169/culture-and-color-marinduque-and-the-moriones-festival/story"
         ]
     },
     "cebuano": {
@@ -1913,8 +1940,8 @@
                 "note": "Mactan, site of the 1521 battle."
             },
             {
-                "place": "Central Visayas and Mindanao",
-                "note": "Cebuano-speaking communities across the south."
+                "place": "Museo Sugbo, Cebu City, Cebu",
+                "note": "Provincial museum in the Carcel de Cebu, the old provincial jail designed in 1869, with collections on the history of Cebu and its people. It reopened in August 2025 after a two-year closure."
             }
         ],
         "tips": [
@@ -1949,7 +1976,8 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Cebuano_people",
             "https://en.wikipedia.org/wiki/Sinulog",
-            "https://en.wikipedia.org/wiki/Lechon"
+            "https://en.wikipedia.org/wiki/Lechon",
+            "https://www.philstar.com/the-freeman/cebu-news/2025/08/26/2468125/museo-sugbo-reopen-after-2-year-closure"
         ]
     },
     "hiligaynon": {
@@ -2074,8 +2102,8 @@
                 "note": "Banig mat weaving and the Sohoton Caves."
             },
             {
-                "place": "Biliran",
-                "note": "Island province in the Waray heartland."
+                "place": "Naval, Biliran",
+                "note": "Provincial capital whose Bagasumbol Festival, at the town fiesta in early October, fills the main streets with dancers from the province's towns depicting Biliran's legends and history."
             }
         ],
         "tips": [
@@ -2110,7 +2138,8 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Waray_people",
             "https://en.wikipedia.org/wiki/Tacloban",
-            "https://en.wikipedia.org/wiki/Basey"
+            "https://en.wikipedia.org/wiki/Basey",
+            "https://ptvnews.ph/bilirans-capital-festival-street-party-to-draw-visitors"
         ]
     },
     "bicolano": {
@@ -2391,16 +2420,16 @@
         ],
         "where": [
             {
-                "place": "Apayao",
-                "note": "Isnag homeland along the Apayao-Abulog and Matalag rivers."
+                "place": "Luna, Apayao",
+                "note": "Apayao town where Isnag elders led the indigenous prayers of blessing and thanksgiving at the Say-am Festival, held for the province's 25th foundation anniversary in February 2020."
             },
             {
-                "place": "Cagayan",
-                "note": "Smaller Isnag communities near the Apayao border."
+                "place": "Kabugao, Apayao",
+                "note": "Town in the Isnag homeland of the Apayao and Matalag river systems, where Isnag communities are concentrated, as they are in Calanasan, Conner and Pudtol."
             },
             {
-                "place": "Ilocos Norte and Abra",
-                "note": "Isnag communities along hillside rivers."
+                "place": "Carasi, Ilocos Norte",
+                "note": "Upland Ilocos Norte town whose Isnag community has an indigenous peoples' representative on the town council, in 2014 the only such seat among the province's tribal towns."
             }
         ],
         "tips": [
@@ -2432,7 +2461,10 @@
             "Apayao Cordillera landscape"
         ],
         "sources": [
-            "https://en.wikipedia.org/wiki/Isnag_people"
+            "https://en.wikipedia.org/wiki/Isnag_people",
+            "https://www.sunstar.com.ph/article/1844591/Baguio/Local-News/Say-am-isnag-ritual-in-Luna-Apayao",
+            "https://www.csueastbay.edu/museum/virtual-museum/the-philippines/peoples/apayao.html",
+            "https://theilocostimes.blogspot.com/2014/04/ips-want-representation-in-municipal.html"
         ]
     },
     "tingguian": {
@@ -2468,16 +2500,16 @@
         ],
         "where": [
             {
-                "place": "Abra",
-                "note": "The Itneg heartland, with valley and mountain communities."
+                "place": "Namarabar, Peñarrubia, Abra",
+                "note": "Village of the Agaid family and their School of Living Tradition, where Itneg natural dyeing with indigo, loom weaving and embroidery are kept alive and taught."
             },
             {
                 "place": "Nueva Era, Ilocos Norte",
                 "note": "Itneg communities in the Ilocos uplands."
             },
             {
-                "place": "Ilocos Sur",
-                "note": "Itneg communities near the Abra border."
+                "place": "Nagbukel, Ilocos Sur",
+                "note": "Ilocos Sur town with an Itneg (Tinguian) community, which the town government introduces to visitors along with Mambal Falls in their village."
             }
         ],
         "tips": [
@@ -2509,7 +2541,10 @@
             "Abra Cordillera"
         ],
         "sources": [
-            "https://en.wikipedia.org/wiki/Tingguian"
+            "https://en.wikipedia.org/wiki/Tingguian",
+            "https://narrastudio.com/blogs/journal/abra-the-natural-dye-capital-of-the-philippines",
+            "https://www.baguiomidlandcourier.com.ph/?p=24064",
+            "https://elgu-nagbukel-ilocos-sur-news.e.gov.ph/itneg"
         ]
     },
     "batak": {
@@ -2549,8 +2584,12 @@
                 "note": "Batak communities in the river valleys of the city's northeastern area."
             },
             {
-                "place": "Northeastern Palawan",
-                "note": "Traditional Batak forest lands."
+                "place": "Tanabag, Puerto Princesa, Palawan",
+                "note": "Batak community of about 40 households that manages its territory, Kabatakan it Tanabag, through foraging and farming, with decisions taken in meetings led by its elected chieftain."
+            },
+            {
+                "place": "Roxas, Palawan",
+                "note": "Town with Batak sitios that hosted the first Batak cultural festival and development forum in October 2013, with songs, music, dances, games and traditional food."
             }
         ],
         "tips": [
@@ -2582,7 +2621,9 @@
             "Manila copal almaciga resin"
         ],
         "sources": [
-            "https://en.wikipedia.org/wiki/Batak_people_(Philippines)"
+            "https://en.wikipedia.org/wiki/Batak_people_(Philippines)",
+            "https://www.iccaconsortium.org/2018/04/10/the-tanabag-batak-icca-on-palawan-island/",
+            "https://www.gmanetwork.com/news/topstories/regions/339178/in-first-cultural-revival-festival-bataks-of-palawan-send-appeal-to-pnoy/story"
         ]
     },
     "palawan": {
@@ -2695,8 +2736,8 @@
                 "note": "Home of the late chanter Federico Caballero."
             },
             {
-                "place": "Capiz highlands",
-                "note": "Suludnon communities in Panay's mountainous interior."
+                "place": "Tapaz, Capiz",
+                "note": "Panay Bukidnon town where the NCCA set up the Balay Turun-an, a School of Living Tradition, in selected barangays, as it did in Calinog."
             },
             {
                 "place": "Iloilo City",
@@ -2734,7 +2775,8 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Suludnon",
             "https://en.wikipedia.org/wiki/Hinilawod",
-            "https://en.wikipedia.org/wiki/Federico_Caballero"
+            "https://en.wikipedia.org/wiki/Federico_Caballero",
+            "https://mb.com.ph/2022/06/01/indigenous-music-workshop-caps-heritage-month-at-national-museum-in-iloilo"
         ]
     },
     "eskaya": {
@@ -2814,7 +2856,7 @@
         "sections": [
             {
                 "heading": "Who they are and where they live",
-                "body": "The Teduray live in the highlands between Maguindanao del Norte and Maguindanao del Sur, with communities in towns such as Upi. The 2020 census counted about 138,600 Teduray. Their name is often explained as coming from tew, people, and duray, a small bamboo fishing hook or line.\n\nTogether with the Lambangian and the Manobo, the Teduray have applied for recognition of a shared ancestral domain of about 289,268 hectares across parts of Maguindanao del Norte, Maguindanao del Sur and Sultan Kudarat, and Cotabato City. Their ancestral homeland is considered sacred."
+                "body": "The Teduray live in the highlands between Maguindanao del Norte and Maguindanao del Sur, with communities in towns such as Upi. The 2020 census counted about 138,600 Teduray. Their name is often explained as coming from tew, people, and duray, a small bamboo fishing hook or line.\n\nTogether with the Lambangian and the Manobo, the Teduray have applied for recognition of a shared ancestral domain across parts of Maguindanao del Norte, Maguindanao del Sur and Sultan Kudarat, and Cotabato City. Their ancestral homeland is considered sacred."
             },
             {
                 "heading": "Language",
@@ -2843,12 +2885,12 @@
                 "note": "Teduray communities and the Meguyaya Festival."
             },
             {
-                "place": "Maguindanao del Sur",
-                "note": "Teduray highland communities."
+                "place": "South Upi, Maguindanao del Sur",
+                "note": "Teduray and Lambangian town in the ancestral domain claimed in 2005 by the Teduray, Lambangian and Dulangan Manobo peoples, together with Upi."
             },
             {
-                "place": "Cotabato City",
-                "note": "Part of the joint ancestral domain claim area."
+                "place": "Datu Odin Sinsuat, Maguindanao del Norte",
+                "note": "Its southern part lies within the same Teduray, Lambangian and Dulangan Manobo ancestral domain claim."
             }
         ],
         "tips": [
@@ -2880,7 +2922,8 @@
             "Teduray"
         ],
         "sources": [
-            "https://en.wikipedia.org/wiki/Teduray_people"
+            "https://en.wikipedia.org/wiki/Teduray_people",
+            "https://mindanews.com/special-reports/2020/08/special-report-3-from-rag-to-armm-to-barmm-the-ips-struggle-for-ancestral-domains-continues/"
         ]
     },
     "mamanwa": {
@@ -2997,16 +3040,16 @@
         ],
         "where": [
             {
-                "place": "Sarangani",
-                "note": "The province with the largest Blaan population."
+                "place": "Upper Lasang, Malapatan, Sarangani",
+                "note": "Blaan sitio of Barangay Sapu Masla, home of master mat weaver Estelita Bantilan, a National Living Treasure, with a School of Living Tradition and a mat weaving centre built with NCCA help."
             },
             {
                 "place": "Polomolok, South Cotabato",
                 "note": "Wild civet coffee from Blaan communities near Mount Matutum."
             },
             {
-                "place": "Davao del Sur",
-                "note": "Large Blaan communities."
+                "place": "Lamlifew, Malungon, Sarangani",
+                "note": "Blaan hinterland village in Barangay Datal Tampal where women cloth weavers have joined together to keep their weaving alive. It is known as a village museum."
             }
         ],
         "tips": [
@@ -3039,7 +3082,9 @@
             "Estelita Bantilan igem mat"
         ],
         "sources": [
-            "https://en.wikipedia.org/wiki/Blaan_people"
+            "https://en.wikipedia.org/wiki/Blaan_people",
+            "https://businessmirror.com.ph/cultural-award-to-septuagenarian-puts-spotlight-on-saranganis-tribal-school-of-living-tradition/",
+            "https://mindanews.com/feature/2023/12/elderly-blaan-traditional-weavers-race-against-time-to-preserve-tradition/"
         ]
     },
     "ibanag": {
@@ -3163,8 +3208,8 @@
                 "note": "Location of Cuyo Airport."
             },
             {
-                "place": "Northern and central Palawan",
-                "note": "Large Cuyonon communities."
+                "place": "Puerto Princesa City, Palawan",
+                "note": "Provincial capital that hosts the Baragatan Festival in June, named from the Cuyonon word for a gathering, with floats from the towns of Palawan."
             }
         ],
         "tips": [
@@ -3198,7 +3243,8 @@
         ],
         "sources": [
             "https://en.wikipedia.org/wiki/Cuyonon_people",
-            "https://en.wikipedia.org/wiki/Cuyo,_Palawan"
+            "https://en.wikipedia.org/wiki/Cuyo,_Palawan",
+            "https://www.philstar.com/balita/2026/06/23/2537254/baragatan-festival-2026-names-float-pageant-winners"
         ]
     },
     "gaddang": {
@@ -3391,12 +3437,12 @@
         ],
         "where": [
             {
-                "place": "Maguindanao del Norte",
-                "note": "Iranun is the province's second most spoken language."
+                "place": "Parang, Maguindanao del Norte",
+                "note": "Coastal town whose mayor chairs the Iranun Development Council, the alliance of the Iranun corridor towns of Parang, Barira, Buldon, Matanog and Sultan Mastura, relaunched in 2025."
             },
             {
-                "place": "Lanao del Norte and Lanao del Sur",
-                "note": "Iranun communities near their Maranao neighbours."
+                "place": "Lake Marayag, Matanog, Maguindanao del Norte",
+                "note": "Upland lake in Barangay Bugasan Norte, near the Lanao del Sur border, in a community where most residents are Iranun."
             },
             {
                 "place": "Kota Belud, Sabah, Malaysia",
@@ -3433,7 +3479,9 @@
         ],
         "sources": [
             "https://en.wikipedia.org/wiki/Iranun_people",
-            "https://en.wikipedia.org/wiki/Iranun_language"
+            "https://en.wikipedia.org/wiki/Iranun_language",
+            "https://iag.org.ph/news/2019-iranun-corridor-in-barmm-poised-for-development-boost-with-revitalized-alliance",
+            "https://mindanews.com/top-stories/2025/03/grand-iftar-in-lake-marayag-radiates-harmony-deep-spirituality/"
         ]
     },
     "jama-mapun": {
@@ -4037,8 +4085,8 @@
                 "note": "Volcanic island with hot springs and the port of Mabila."
             },
             {
-                "place": "South Cotabato and Sultan Kudarat",
-                "note": "Provinces with Sangil settlements on the Mindanao mainland."
+                "place": "Jose Abad Santos, Davao Occidental",
+                "note": "Mainland town of Davao Occidental with Sangil communities, facing Balut and Sarangani islands across the Sarangani Strait."
             }
         ],
         "tips": [
@@ -4073,7 +4121,8 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Sangirese_people",
             "https://en.wikipedia.org/wiki/Sarangani,_Davao_Occidental",
-            "https://en.wikipedia.org/wiki/Balut_Island"
+            "https://en.wikipedia.org/wiki/Balut_Island",
+            "https://www.csueastbay.edu/museum/virtual-museum/the-philippines/peoples/sangil.html"
         ]
     },
     "sama": {
@@ -4416,8 +4465,8 @@
                 "note": "Provincial capital and home of the Kaamulan festival."
             },
             {
-                "place": "Bukidnon plateau",
-                "note": "Homeland the Bukidnon share with six other Indigenous peoples."
+                "place": "Dalwangan, Malaybalay City, Bukidnon",
+                "note": "Barangay at the foot of Mount Kitanglad where the Bukidnon-Daraghuyan tribe keeps a cultural heritage centre in Olanguhon. About 70 percent of its 4,203-hectare ancestral domain lies in the natural park."
             },
             {
                 "place": "Cagayan de Oro, Misamis Oriental",
@@ -4456,7 +4505,8 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Bukidnon_people",
             "https://en.wikipedia.org/wiki/Kaamulan",
-            "https://en.wikipedia.org/wiki/Binukid_language"
+            "https://en.wikipedia.org/wiki/Binukid_language",
+            "https://mindanews.com/mindaviews/2022/06/someone-elses-window-claiming-the-past-guarding-the-present-envisioning-the-future/"
         ]
     },
     "karao": {
@@ -4575,8 +4625,8 @@
                 "note": "Park towns whose Agta communities have sat on the park's management board."
             },
             {
-                "place": "Cagayan",
-                "note": "Home of the Central Cagayan and Dupaningan Agta in the northern Sierra Madre."
+                "place": "Palaui Island, Santa Ana, Cagayan",
+                "note": "Island off Santa Ana with an Agta community. It reopened to tourism in 2022 as part of the town's tourism circuit, so visits start with the Santa Ana tourism office."
             },
             {
                 "place": "Casiguran, Aurora",
@@ -4618,7 +4668,9 @@
         "sources": [
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC4194021",
             "https://scholarlypublications.universiteitleiden.nl/access/item%3A2964917/view",
-            "https://en.wikipedia.org/wiki/Aeta_people"
+            "https://en.wikipedia.org/wiki/Aeta_people",
+            "https://www.gmanetwork.com/regionaltv/community/109180/agta-community-in-palaui-gets-medical-aid-relief-from-police-force/story",
+            "https://mb.com.ph/2022/03/09/palaui-island-reopens-tourism"
         ]
     },
     "remontado": {
@@ -4735,11 +4787,11 @@
                 "note": "The old town of Malaueg and the centre of the Malaueg people and language."
             },
             {
-                "place": "Malaueg Church, Poblacion, Rizal",
-                "note": "Early 17th-century brick church, declared a National Cultural Treasure in 2001."
+                "place": "Malaueg Church, Rizal, Cagayan",
+                "note": "Early 17th-century brick church in the Poblacion, declared a National Cultural Treasure in 2001."
             },
             {
-                "place": "Mount Maoanan, Rizal",
+                "place": "Mount Maoanan, Rizal, Cagayan",
                 "note": "The mountain where, in legend, Biuag and Malana fought."
             }
         ],
@@ -4888,8 +4940,8 @@
                 "note": "The heart of Agutaynen country and site of the 18th-century fort church of St. John the Baptist."
             },
             {
-                "place": "Diit, Maracañao, Matarawis and Quiniluban, Palawan",
-                "note": "Smaller islands of Agutaya municipality where Agutaynen is also spoken."
+                "place": "Diit, Agutaya, Palawan",
+                "note": "Island barangay of Agutaya where Agutaynen is also spoken. The municipality also takes in the smaller islands of Maracañao, Matarawis and Quiniluban."
             },
             {
                 "place": "San Vicente and Roxas, Palawan",
@@ -4933,7 +4985,8 @@
             "https://en.wikipedia.org/wiki/Agutaynen_language",
             "https://en.wikipedia.org/wiki/Agutaya",
             "https://philhistoricsites.nhcp.gov.ph/registry_database/church-of-st-john-the-baptist/",
-            "https://journal.usep.edu.ph/index.php/Southeastern_Philippines_Journal/article/download/809/164/6443"
+            "https://journal.usep.edu.ph/index.php/Southeastern_Philippines_Journal/article/download/809/164/6443",
+            "https://www.philatlas.com/luzon/mimaropa/palawan/agutaya.html"
         ]
     },
     "mandaya": {
@@ -5139,8 +5192,8 @@
                 "note": "Old Tagakaulo settlement area on the southern Davao Gulf, named in Jesuit letters of the 1880s."
             },
             {
-                "place": "Western Davao Gulf coast, Davao del Sur and Davao Occidental",
-                "note": "The shore from Digos south to Bugis, where Tagakaulo is spoken inland."
+                "place": "Datu Danwata, Malita, Davao Occidental",
+                "note": "Upland barangay where the Datu Danwata Women's Association learns pané-an, the old Tagakaulo embroidery, from a master embroiderer of the community. The Tagakaulo also live in Santa Maria."
             },
             {
                 "place": "Columbio, Sultan Kudarat and Tampakan, South Cotabato",
@@ -5180,7 +5233,8 @@
             "https://edgedavao.net/vantage-points/2017/05/fast-backward-tagacaolos-davao-gulf",
             "https://pssc.org.ph/wp-content/pssc-archives/Aghamtao/2014/2-Nabayra.pdf",
             "https://chr-observatories.uwazi.io/api/files/1569144806084p0x47ymcdvq.pdf",
-            "https://businessmirror.com.ph/2019/03/31/sarangani-retraces-its-roots/"
+            "https://businessmirror.com.ph/2019/03/31/sarangani-retraces-its-roots/",
+            "https://mb.com.ph/2026/12/05/keeping-tagakolu-pane-an-alive"
         ]
     },
     "ata-davao": {
@@ -5222,10 +5276,6 @@
             {
                 "place": "Paquibato, Davao City",
                 "note": "District where, by tradition, the Ata Manobo originated."
-            },
-            {
-                "place": "Talomo River headwaters",
-                "note": "One of the river valleys, draining to the Davao Gulf, where Pantaron Manobo villages sit on the ridgetops."
             }
         ],
         "tips": [
@@ -5375,8 +5425,8 @@
                 "note": "Upland towns with ancestral domains shared by the same three groups."
             },
             {
-                "place": "Ilocos provinces",
-                "note": "Upland towns with Bago communities, according to a 2003 Philstar report."
+                "place": "Suyo, Ilocos Sur",
+                "note": "Upland town mostly populated by members of the Bago tribe, whose Namunganayan Festival in December features Bago cultural dances and aims to teach the young to value their culture."
             }
         ],
         "tips": [
@@ -5407,7 +5457,8 @@
         "sources": [
             "https://www.philstar.com/nation/2003/02/24/196597/bago-natives-want-province",
             "https://launion.gov.ph/?p=68437",
-            "https://ilocos.da.gov.ph/?p=20566"
+            "https://ilocos.da.gov.ph/?p=20566",
+            "https://mb.com.ph/2018/12/13/bago-tribe-of-ilocos-surs-namunganayan-festival"
         ],
         "match": [
             "bago tribe",
@@ -5701,8 +5752,8 @@
                 "note": "Provincial capital and home of the Kaamulan festival, where the seven tribes gather."
             },
             {
-                "place": "Umayam River, Bukidnon and Agusan boundary",
-                "note": "The river in the Pantaron range that gives the Umayamnon their name."
+                "place": "Umayam River, Cabanglasan, Bukidnon",
+                "note": "The river in the Pantaron range, along the Bukidnon and Agusan boundary, that gives the Umayamnon their name."
             }
         ],
         "tips": [
