@@ -71,7 +71,15 @@
         1,
         11,
         27
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/antonio-luna-birthplace-san-nicolas-manila-oct-2025-1.jpg",
+        "caption": "Urbiztondo Street, San Nicolas, where he was born",
+        "author": "Ralff Nestor Nacor",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Antonio_Luna_Birthplace,_San_Nicolas,_Manila,_Oct_2025_(1).jpg"
+      }
     },
     {
       "name": "Barcelona, Madrid and Paris",
@@ -117,7 +125,15 @@
         9,
         27,
         30
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/fort-santiago-side-facing-the-river-17267192546.jpg",
+        "caption": "Fort Santiago from the river side",
+        "author": "Jorge Láscar from Melbourne, Australia",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fort_Santiago_side_facing_the_river_(17267192546).jpg"
+      }
     },
     {
       "name": "Cárcel Modelo, Madrid",
@@ -161,7 +177,15 @@
         12,
         27,
         29
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/barasoain-church-main-entrance-2.jpg",
+        "caption": "The main entrance of Barasoain Church",
+        "author": "FroyR",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Barasoain_Church_Main_Entrance_(2).jpg"
+      }
     },
     {
       "name": "Headquarters of the Military Operations in Manila, Dalandanan",
@@ -246,7 +270,15 @@
         15,
         27
       ],
-      "approx": true
+      "approx": true,
+      "image": {
+        "src": "/storage/rg-media/heroes/places/calumpit-calumpit-church.jpg",
+        "caption": "Calumpit Church, Bulacan",
+        "author": "Unknown author",
+        "license": "Public domain",
+        "license_url": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Calumpit-Calumpit_Church.jpg"
+      }
     },
     {
       "name": "Cathedral of San Fernando",
@@ -268,7 +300,15 @@
         25,
         26,
         27
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/san-fernando-cathedral-interior-pampanga-nov-2025.jpg",
+        "caption": "Inside San Fernando Cathedral",
+        "author": "Ralff Nestor Nacor",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:San_Fernando_Cathedral_Interior,_Pampanga,_Nov_2025.jpg"
+      }
     },
     {
       "name": "Bayambang",
@@ -316,7 +356,15 @@
         17,
         24,
         31
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/plaza-lucero-2022.jpg",
+        "caption": "Plaza Lucero, Cabanatuan",
+        "author": "Captainmorlypogi1959",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Plaza_Lucero_2022.jpg"
+      }
     }
   ],
   "places": [
@@ -336,7 +384,15 @@
       "source": [
         2,
         10
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/luna-shrine.jpg",
+        "caption": "Juan Luna Shrine, Badoc, Ilocos Norte",
+        "author": "Jesstine Co",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Luna_Shrine.jpg"
+      }
     },
     {
       "name": "Cabanatuan Cathedral",
@@ -354,7 +410,15 @@
       "source": [
         24,
         31
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/cabanatuan-cathedral-2023.jpg",
+        "caption": "Cabanatuan Cathedral",
+        "author": "Zarate123",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cabanatuan_Cathedral_2023.jpeg"
+      }
     },
     {
       "name": "Plaza Lucero and the General Luna monument",
@@ -392,7 +456,15 @@
       "source": [
         6,
         28
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/pamintuan-mansion-santo-entiero-angeles-pampanga-05-27-2023.jpg",
+        "caption": "Pamintuan Mansion, Angeles, Pampanga",
+        "author": "Patrickroque01",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pamintuan_Mansion_(Santo_Entiero,_Angeles,_Pampanga;_05-27-2023).jpg"
+      }
     },
     {
       "name": "Metropolitan Cathedral of San Fernando",
@@ -410,7 +482,15 @@
       "source": [
         25,
         26
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/sfernadochurchjf.jpg",
+        "caption": "San Fernando Cathedral, Pampanga",
+        "author": "Ramon FVelasquez",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sfernadochurchjf.JPG"
+      }
     },
     {
       "name": "Barasoain Church",
@@ -428,7 +508,15 @@
       "source": [
         2,
         29
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/barasoain-church-facade.jpg",
+        "caption": "Barasoain Church, Malolos",
+        "author": "Barrera marquez",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Barasoain_Church_facade.JPG"
+      }
     },
     {
       "name": "Casa Real Shrine",
@@ -446,7 +534,15 @@
       "source": [
         8,
         12
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/0725jfmalolos-city-bulacan-roads-shrine-landmarksfvf-36.jpg",
+        "caption": "Casa Real Shrine, Malolos",
+        "author": "Judgefloro",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:0725jfMalolos_City,_Bulacan_Roads_Shrine_Landmarksfvf_36.jpg"
+      }
     },
     {
       "name": "Headquarters of the Military Operations in Manila marker",
@@ -480,7 +576,15 @@
       "photo": "",
       "source": [
         5
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/caloocancathedraljf0686-09.jpg",
+        "caption": "Caloocan Cathedral",
+        "author": "Ramon FVelasquez",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:CaloocanCathedraljf0686_09.JPG"
+      }
     },
     {
       "name": "Birthplace of General Antonio Luna marker",
@@ -498,7 +602,15 @@
       "source": [
         1,
         11
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/antonio-luna-birthplace-san-nicolas-manila-oct-2025-2.jpg",
+        "caption": "The site of his birthplace in San Nicolas, Manila",
+        "author": "Ralff Nestor Nacor",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Antonio_Luna_Birthplace,_San_Nicolas,_Manila,_Oct_2025_(2).jpg"
+      }
     },
     {
       "name": "Fort Santiago",
@@ -517,7 +629,15 @@
         9,
         27,
         30
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/entrance-of-fort-santiago-intramuros-manila-panoramio.jpg",
+        "caption": "The gate of Fort Santiago, Intramuros",
+        "author": "André Héroux",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Entrance_of_Fort_Santiago,_Intramuros,_Manila_-_panoramio.jpg"
+      }
     }
   ],
   "markers": [

@@ -124,7 +124,15 @@
         10,
         11,
         12
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/sunrise-in-mactan-shrine.jpg",
+        "caption": "Sunrise over the shore at the Mactan Shrine",
+        "author": "Yurikun723",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sunrise_in_Mactan_Shrine.jpg"
+      }
     },
     {
       "name": "Cebu (Sugbu)",
@@ -145,7 +153,15 @@
       "source": [
         1
       ],
-      "approx": true
+      "approx": true,
+      "image": {
+        "src": "/storage/rg-media/heroes/places/fort-san-pedro-cebu-city-49063919082.jpg",
+        "caption": "Fort San Pedro, Cebu City, begun by the Spanish in 1565",
+        "author": "xiquinhosilva",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fort_San_Pedro,_Cebu-City_(49063919082).jpg"
+      }
     }
   ],
   "places": [
@@ -165,7 +181,15 @@
       "source": [
         13,
         14
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/statue-of-the-sentinel-of-freedom-rizal-park-manila-may-2025.jpg",
+        "caption": "The Sentinel of Freedom statue, Rizal Park, Manila",
+        "author": "Ralff Nestor Nacor",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Statue_of_the_Sentinel_of_Freedom,_Rizal_Park,_Manila,_May_2025.jpg"
+      }
     },
     {
       "name": "Liberty Shrine (Mactan Shrine)",
@@ -185,7 +209,15 @@
         10,
         11,
         12
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/mactanshrineentrance1.jpg",
+        "caption": "The entrance of the Mactan Shrine, Lapu-Lapu City",
+        "author": "Carl Frances Morano Diaman",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:MactanShrineEntrance1.jpg"
+      }
     },
     {
       "name": "Lapulapu Monument",
@@ -202,7 +234,15 @@
       "photo": "",
       "source": [
         11
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/heritage-lapu-lapu-monument.jpg",
+        "caption": "The Lapulapu Monument at the Mactan Shrine",
+        "author": "Claudio monceda",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Heritage_LAPU_LAPU_MONUMENT.jpg"
+      }
     },
     {
       "name": "Magellan Monument and the 1941 marker",
@@ -220,7 +260,15 @@
       "source": [
         10,
         11
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/a-monument-fo-ferdinand-magellan.jpg",
+        "caption": "The Magellan Monument at the Mactan Shrine",
+        "author": "Alpapito",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_Monument_fo_Ferdinand_Magellan.jpg"
+      }
     }
   ],
   "markers": [

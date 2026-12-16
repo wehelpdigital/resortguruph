@@ -122,7 +122,15 @@
         8,
         11
       ],
-      "approx": true
+      "approx": true,
+      "image": {
+        "src": "/storage/rg-media/heroes/places/plaza-salcedo-lagoon-vigan-luzon-filippinerna-20180707c.jpg",
+        "caption": "The lagoon at Plaza Salcedo, Vigan",
+        "author": "Västgöten",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Plaza_Salcedo_Lagoon,_Vigan,_Luzon,_Filippinerna_20180707c.jpg"
+      }
     },
     {
       "name": "Vigan, the Silang house",
@@ -190,7 +198,15 @@
       "source": [
         1
       ],
-      "approx": true
+      "approx": true,
+      "image": {
+        "src": "/storage/rg-media/heroes/places/cabugao-church-flickr.jpg",
+        "caption": "Cabugao Church, Ilocos Sur",
+        "author": "Shubert Ciencia from Nueva Ecija, Philippines",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cabugao_church_-_Flickr.jpg"
+      }
     },
     {
       "name": "Pideg Pass (Diego-Gabriela Silang Pass)",
@@ -233,7 +249,15 @@
         6,
         8
       ],
-      "approx": true
+      "approx": true,
+      "image": {
+        "src": "/storage/rg-media/heroes/places/vigan-city-vigan2193.jpg",
+        "caption": "The old bell tower of Bantay Church",
+        "author": "lumoplank",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Vigan_City_-_Vigan2193.jpg"
+      }
     },
     {
       "name": "The hills of Abra",
@@ -318,7 +342,15 @@
       "photo": "",
       "source": [
         2
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/ilocos-sur-capitol.jpg",
+        "caption": "Ilocos Sur Provincial Capitol, Vigan",
+        "author": "Handtell",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ilocos_Sur_Capitol.jpg"
+      }
     },
     {
       "name": "Plaza Salcedo",
@@ -336,7 +368,15 @@
       "source": [
         6,
         9
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/plaza-salcedo-in-vigan-city.jpg",
+        "caption": "Plaza Salcedo, Vigan",
+        "author": "Irvin Parco Sto. Tomas",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Plaza_Salcedo_in_Vigan_City.JPG"
+      }
     },
     {
       "name": "Gabriela Silang Monument, Abra Welcome Park",

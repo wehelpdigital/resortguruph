@@ -72,7 +72,15 @@
         4,
         5,
         6
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/jc-bulakan-23.jpg",
+        "caption": "Bulakan Church, in the town where he was born",
+        "author": "JJ Carpio",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:JC_Bulakan_23.jpg"
+      }
     },
     {
       "name": "Real de Kakarong, Pandi",
@@ -116,7 +124,15 @@
       "source": [
         3,
         20
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/madlum.jpg",
+        "caption": "The Madlum river beside Biak-na-Bato, San Miguel",
+        "author": "Angeles624",
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Madlum.jpg"
+      }
     },
     {
       "name": "Hong Kong",
@@ -286,7 +302,15 @@
       "source": [
         6,
         12
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/fort-gen-gregorio-del-pilar-main-gate-with-philippine-military-academ.jpg",
+        "caption": "The main gate of Fort Gregorio del Pilar, Baguio",
+        "author": "Ralff Nestor Nacor",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fort_Gen._Gregorio_del_Pilar_main_gate_with_Philippine_Military_Academy_seal_and_historical_marker.jpg"
+      }
     },
     {
       "name": "Bagbag Bridge",
@@ -357,7 +381,15 @@
         3,
         5,
         6
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/09977jfgregorio-del-pilar-bonifacio-enriquez-house-in-san-jose-bulaca.jpg",
+        "caption": "His birthplace, the Enriquez house in Bulakan",
+        "author": "Judgefloro",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:09977jfGregorio_del_Pilar_Bonifacio_Enriquez_house_in_San_Jose,_Bulacan,_Bulacanfvf_47.jpg"
+      }
     }
   ],
   "markers": [

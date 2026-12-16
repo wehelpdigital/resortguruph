@@ -291,7 +291,15 @@
         1,
         3,
         6
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/jc-marcelo-shrine-18.jpg",
+        "caption": "Marcelo H. del Pilar Shrine, Bulakan",
+        "author": "JJ Carpio",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:JC_Marcelo_Shrine_18.jpg"
+      }
     },
     {
       "name": "Bulakan Church (Nuestra Señora de la Asunción)",
@@ -309,7 +317,15 @@
       "source": [
         5,
         12
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/jc-bulakan-23.jpg",
+        "caption": "Bulakan Church, Bulacan",
+        "author": "JJ Carpio",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:JC_Bulakan_23.jpg"
+      }
     },
     {
       "name": "University of Santo Tomas, España Boulevard",
@@ -327,7 +343,15 @@
       "source": [
         7,
         13
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/university-of-santo-tomas-ust-benavides-dominican.jpg",
+        "caption": "The University of Santo Tomas marker and a Dominican lion, España",
+        "author": "Pampi1010",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:University_of_Santo_Tomas_UST_Benavides_Dominican.jpg"
+      }
     },
     {
       "name": "Ayuntamiento de Manila, Intramuros",
@@ -344,7 +368,15 @@
       "photo": "",
       "source": [
         14
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/ayuntamiento-de-manila-december-2021.jpg",
+        "caption": "Ayuntamiento de Manila, Intramuros",
+        "author": "Ryomaandres",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ayuntamiento_de_Manila_December_2021.jpg"
+      }
     }
   ],
   "markers": [

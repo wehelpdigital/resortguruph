@@ -98,7 +98,15 @@
         6,
         10
       ],
-      "approx": true
+      "approx": true,
+      "image": {
+        "src": "/storage/rg-media/heroes/places/cry-of-pugad-lawin-shrine-flagpole-qc-july-2025.jpg",
+        "caption": "The flagpole at the Pugad Lawin Shrine",
+        "author": "Ralff Nestor Nacor",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cry_of_Pugad_Lawin_Shrine_Flagpole,_Q.C.,_July_2025.jpg"
+      }
     },
     {
       "name": "Her farm at Gulod, near Pasong Tamo",
@@ -321,7 +329,15 @@
       "photo": "",
       "source": [
         4
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/melchora-aquino-monument-himlayang-pilipino-qc-oct-2026.jpg",
+        "caption": "The Melchora Aquino monument, Himlayang Pilipino",
+        "author": "Ralff Nestor Nacor",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Melchora_Aquino_Monument,_Himlayang_Pilipino,_Q.C.,_Oct_2026.jpg"
+      }
     },
     {
       "name": "Tandang Sora marker, Old Shrine Street",
@@ -356,7 +372,15 @@
       "source": [
         5,
         9
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/tandang-sora-shrine-02.jpg",
+        "caption": "Tandang Sora National Shrine, Quezon City",
+        "author": "MIKELAAGAN",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tandang_Sora_Shrine_02.jpg"
+      }
     },
     {
       "name": "Tandang Sora Women's Museum",
@@ -392,7 +416,15 @@
       "source": [
         6,
         10
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/cry-of-pugad-lawin-shrine-house-qc-july-2025.jpg",
+        "caption": "The shrine house at Pugad Lawin, Quezon City",
+        "author": "Ralff Nestor Nacor",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cry_of_Pugad_Lawin_Shrine_House,_Q.C.,_July_2025.jpg"
+      }
     },
     {
       "name": "Mausoleo de los Veteranos de la Revolución, Manila North Cemetery",
@@ -411,7 +443,15 @@
         4,
         11
       ],
-      "approx": true
+      "approx": true,
+      "image": {
+        "src": "/storage/rg-media/heroes/places/mausoleum-of-the-veterans-of-the-revolution.jpg",
+        "caption": "Mausoleum of the Veterans of the Revolution, Manila North Cemetery",
+        "author": "Fmgverzon",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_the_Veterans_of_the_Revolution.jpg"
+      }
     }
   ],
   "markers": [

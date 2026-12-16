@@ -72,7 +72,15 @@
         5,
         6,
         1
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/view-of-the-rizal-ancestral-house-at-its-backyard-in-rizal-shrine.jpg",
+        "caption": "The Rizal house in Calamba, seen from its backyard",
+        "author": "Tokz26",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:View_of_the_Rizal_Ancestral_House_at_its_backyard_in_Rizal_Shrine.jpg"
+      }
     },
     {
       "name": "School of Dr. Jose P. Rizal Site and Museum",
@@ -94,7 +102,15 @@
         7,
         8,
         1
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/plaza-rizal-binan-city.jpg",
+        "caption": "Plaza Rizal, Biñan",
+        "author": "Burningbatsu",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Plaza_Rizal,_Bi%C3%B1an_City.jpg"
+      }
     },
     {
       "name": "Site of the Ateneo Municipal de Manila, Intramuros",
@@ -300,7 +316,15 @@
         21,
         26,
         27
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/jose-rizal-shrine-dapitan-zamboanga-del-norte.jpg",
+        "caption": "The Rizal Shrine at Talisay, Dapitan",
+        "author": "Ric Canizares",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jose_Rizal_Shrine,_Dapitan,_Zamboanga_del_Norte.JPG"
+      }
     },
     {
       "name": "Rizal Shrine, Fort Santiago",
@@ -324,7 +348,15 @@
         9,
         2,
         1
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/entrance-of-rizal-shrine-fort-santiago-intramuros-manila-panorami.jpg",
+        "caption": "The entrance of the Rizal Shrine, Fort Santiago",
+        "author": "André Héroux",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Entrance_of_Rizal_Shrine,_Fort_Santiago,_Intramuros,_Manila_-_panoramio.jpg"
+      }
     },
     {
       "name": "Execution site, Rizal Park (Bagumbayan)",
@@ -393,7 +425,15 @@
         35,
         1,
         32
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/rizals-monument-ree-dexter-flickr.jpg",
+        "caption": "The Rizal Monument, Rizal Park",
+        "author": "Ree Dexter from Aklan, Philippines",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rizal%27s_Monument_(Ree_Dexter)_-_Flickr.jpg"
+      }
     }
   ],
   "places": [
@@ -412,7 +452,15 @@
       "photo": "",
       "source": [
         17
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/sftrain2jf.jpg",
+        "caption": "San Fernando railway station, Pampanga",
+        "author": "Ramon FVelasquez",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sftrain2jf.JPG"
+      }
     },
     {
       "name": "Site of the Schoolhouse of the Women of Malolos",
@@ -446,7 +494,15 @@
       "photo": "/storage/rg-media/places/university-of-santo-tomas-campus-manila.jpg",
       "source": [
         10
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/arco-de-los-siglos-manila-filipinas-2023-08-27-dd-03.jpg",
+        "caption": "The Arch of the Centuries, University of Santo Tomas",
+        "author": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Arco_de_los_Siglos,_Manila,_Filipinas,_2023-08-27,_DD_03.jpg"
+      }
     },
     {
       "name": "Plaza Liga Filipina",
@@ -463,7 +519,15 @@
       "photo": "",
       "source": [
         16
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/2015-nhc-la-liga-filipina-surroundings.jpg",
+        "caption": "The La Liga Filipina monument, Tondo",
+        "author": "Andre Ryan Maceda",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2015-NHC-La_Liga_Filipina-Surroundings.png"
+      }
     },
     {
       "name": "Rizal Shrine, Fort Santiago",
@@ -481,7 +545,15 @@
       "source": [
         29,
         9
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/jose-rizal-shrine-at-fort-santiago.jpg",
+        "caption": "Rizal Shrine, Fort Santiago",
+        "author": "Lyuk98",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jose_Rizal_Shrine_at_Fort_Santiago.jpg"
+      }
     },
     {
       "name": "Original site of the University of Santo Tomas",
@@ -498,7 +570,15 @@
       "photo": "",
       "source": [
         11
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/intramurosjf0791-02.jpg",
+        "caption": "Plaza Santo Tomas, Intramuros",
+        "author": "Ramon FVelasquez",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Intramurosjf0791_02.JPG"
+      }
     },
     {
       "name": "Site of the Cuartel de España",
@@ -551,7 +631,15 @@
       "source": [
         35,
         32
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/jose-rizal-national-monument.jpg",
+        "caption": "The Rizal Monument, Rizal Park",
+        "author": "Adamdaley",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jose_Rizal_National_Monument.jpg"
+      }
     },
     {
       "name": "Paco Park",
@@ -569,7 +657,15 @@
       "source": [
         34,
         33
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/paco-park-cemetery-manila-jan-2026-3.jpg",
+        "caption": "Paco Park, Manila",
+        "author": "Ralff Nestor Nacor",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Paco_Park_%26_Cemetery,_Manila,_Jan_2026_(3).jpg"
+      }
     },
     {
       "name": "School of Dr. Jose P. Rizal Site and Museum",
@@ -587,7 +683,15 @@
       "source": [
         8,
         7
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/9562binan-laguna-landmarks-houses-roads-07.jpg",
+        "caption": "The School of Dr. Jose P. Rizal site and museum, Biñan",
+        "author": "Judgefloro",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:9562Bi%C3%B1an,_Laguna_Landmarks_Houses_Roads_07.jpg"
+      }
     },
     {
       "name": "Calamba Church (Saint John the Baptist Parish)",
@@ -604,7 +708,15 @@
       "photo": "",
       "source": [
         6
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/calamba-church-laguna.jpg",
+        "caption": "Calamba Church, Laguna",
+        "author": "Elmer B. Domingo",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Calamba_Church,_Laguna.jpg"
+      }
     },
     {
       "name": "Rizal Shrine, Calamba",
@@ -622,7 +734,15 @@
       "source": [
         5,
         4
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/rizal-shrine-calamba-2023.jpg",
+        "caption": "Rizal Shrine, Calamba",
+        "author": "Tagaaplaya",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rizal_Shrine_Calamba_2023.jpg"
+      }
     },
     {
       "name": "First Rizal Monument",
@@ -639,7 +759,15 @@
       "photo": "",
       "source": [
         36
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/oldest-jose-rizal-monument-in-daet-camarines-norte-by-gina-meneses.jpg",
+        "caption": "The first Rizal monument, Daet",
+        "author": "Firehorse",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Oldest_Jose_Rizal_Monument_in_Daet,_Camarines_Norte_by_Gina_Meneses.jpg"
+      }
     },
     {
       "name": "Quezon Park, Dumaguete",
@@ -656,7 +784,15 @@
       "photo": "",
       "source": [
         28
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/jose-rizal-monument-in-dumaguete.jpg",
+        "caption": "Rizal monument in Quezon Park, Dumaguete",
+        "author": "Carlo Joseph Moskito",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jose_Rizal_Monument_in_Dumaguete.jpg"
+      }
     },
     {
       "name": "Rizal Shrine, Talisay",
@@ -676,7 +812,15 @@
         24,
         22,
         26
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/jose-rizal-park-and-shrine.jpg",
+        "caption": "Rizal Park and Shrine, Talisay, Dapitan",
+        "author": "Francisco M. Pajares, Jr.",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jose_Rizal_Park_and_Shrine.jpg"
+      }
     },
     {
       "name": "Where Rizal landed, Santa Cruz beach",
@@ -711,7 +855,15 @@
       "photo": "/storage/rg-media/places/dapitan-city-plaza-and-rizals-relief-map-of-mindanao-dapitan.jpg",
       "source": [
         21
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/relief-map-of-mindanao-by-jose-rizal-in-dapitan-city.jpg",
+        "caption": "Rizal's relief map of Mindanao, Dapitan",
+        "author": "Fung360",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Relief_Map_of_Mindanao_by_Jose_Rizal_in_Dapitan_City.jpg"
+      }
     },
     {
       "name": "Saint James Church, Dapitan",
@@ -728,7 +880,15 @@
       "photo": "",
       "source": [
         20
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/saint-james-the-greater-parish-dapitan-f-sanchez-dapitan-zamboanga.jpg",
+        "caption": "Saint James Church, Dapitan",
+        "author": "Patrickroque01",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Saint_James_the_Greater_Parish_Dapitan_(F._Sanchez,_Dapitan,_Zamboanga_Del_Norte;_10-16-2023).jpg"
+      }
     },
     {
       "name": "José Rizal Farm",

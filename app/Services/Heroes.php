@@ -199,12 +199,22 @@ class Heroes
     }
 
     /**
-     * The photo of a life stop or place, with its credit, or null: the listed marker's photo, else
+     * The photo of a life stop or place, with its credit, or null: its own reviewed `image`, else the listed marker's photo, else
      * the checked photo of the `photo_name` subject, else the `photo` path. Free licences only and
      * once per page (GuideHtml::startPage() must run first).
      */
     public static function photo(array $item): ?array
     {
+        // a reviewed photo of the place itself (tools/heroes-research/place_photos.php) before the marker plaque
+        $im = $item['image'] ?? null;
+        if (is_array($im) && !empty($im['src']) && preg_match('~^(CC[ -]BY(-SA)?[ -]\d|CC0|Public domain|PD\b|PD-|No restrictions)~i', trim((string) ($im['license'] ?? ''))) && GuideHtml::usable((string) $im['src']) && GuideHtml::claim((string) $im['src'])) {
+            return [
+                'src' => (string) $im['src'],
+                'caption' => (string) ($im['caption'] ?? ''),
+                'credit' => implode(', ', array_filter([trim((string) ($im['author'] ?? '')), trim((string) $im['license'])])) . ', via Wikimedia Commons',
+                'source_url' => (string) ($im['source'] ?? ''),
+            ];
+        }
         $q = trim((string) ($item['marker'] ?? ''));
         if ($q !== '' && ($m = self::marker($q))) {
             $ph = HistoricalMarkers::photo($m);
@@ -267,7 +277,7 @@ class Heroes
         if (!$hero) return false;
         if (!empty($hero['marker'])) return trim((string) ($item['marker'] ?? '')) === $hero['marker'];
         $key = trim((string) ($item['photo_name'] ?? ''));
-        return in_array($hero['src'], array_filter([trim((string) ($item['photo'] ?? '')), $key !== '' ? self::subjectSrc($key) : null]), true);
+        return in_array($hero['src'], array_filter([trim((string) ($item['image']['src'] ?? '')), trim((string) ($item['photo'] ?? '')), $key !== '' ? self::subjectSrc($key) : null]), true);
     }
 
     // ---- map ---------------------------------------------------------------------------------

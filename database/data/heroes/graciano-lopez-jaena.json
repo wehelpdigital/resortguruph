@@ -92,7 +92,15 @@
       "source": [
         2,
         12
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/the-altar-of-the-jaro-cathedral.jpg",
+        "caption": "The altar of Jaro Cathedral",
+        "author": "Dandy1022",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_altar_of_the_Jaro_Cathedral.jpg"
+      }
     },
     {
       "name": "Seminario de San Vicente Ferrer",
@@ -245,7 +253,15 @@
         7,
         12,
         13
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/graciano-lopez-jaena-monument-3.jpg",
+        "caption": "Graciano Lopez Jaena monument, Jaro Plaza",
+        "author": "Herbertkikoy",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Graciano_Lopez_Jaena_Monument_3.jpg"
+      }
     },
     {
       "name": "Jaro Cathedral",
@@ -262,7 +278,15 @@
       "photo": "",
       "source": [
         2
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/jaro-cathedral-main-facade-2026-11-17.jpg",
+        "caption": "Jaro Cathedral, Iloilo City",
+        "author": "LMP 2001",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jaro_Cathedral_main_facade_2026-11-17.jpg"
+      }
     },
     {
       "name": "Seminario de San Vicente Ferrer",
@@ -279,7 +303,15 @@
       "photo": "",
       "source": [
         3
-      ]
+      ],
+      "image": {
+        "src": "/storage/rg-media/heroes/places/st-vincent-ferrer-seminary-iloilo-city.jpg",
+        "caption": "Seminario de San Vicente Ferrer, Jaro",
+        "author": "Humadapnon",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:St._Vincent_Ferrer_Seminary,_Iloilo_City.JPG"
+      }
     }
   ],
   "markers": [
