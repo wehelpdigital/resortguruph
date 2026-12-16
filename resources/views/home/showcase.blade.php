@@ -625,7 +625,6 @@
     .sx-bunting { position: absolute; left: 0; top: 0; width: 100%; height: 170px; }
     .sx-bunting__line { fill: none; stroke: rgba(255, 255, 255, .28); stroke-width: 1.5; }
     .sx-bunting__row--0 { opacity: .42; }
-    .sx-bunting__row--1 { opacity: .22; }
     .sx-flag { transform-box: fill-box; transform-origin: 50% 0; animation: sx-flutter 4s ease-in-out infinite alternate; }
     @keyframes sx-flutter { from { transform: rotate(-8deg); } to { transform: rotate(8deg); } }
     .sx-confetti { position: absolute; top: -1.5rem; left: var(--l); width: var(--s); height: calc(var(--s) * .6); border-radius: 2px; background: var(--c); opacity: .4; animation: sx-fall 22s linear infinite; }

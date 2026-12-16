@@ -490,7 +490,7 @@
         }
         function render(res,q){
             res=res||[];
-            if(!res.length){panel.innerHTML='<div class="px-4 py-4 text-sm text-slate-500">No matches for “'+esc(q)+'”</div>';open();return;}
+            if(!res.length){if(window.rgTrack)window.rgTrack('search_no_results',String(q).toLowerCase().slice(0,80));panel.innerHTML='<div class="px-4 py-4 text-sm text-slate-500">No matches for “'+esc(q)+'”</div>';open();return;}
             var groups={};res.forEach(function(it){var t=it.type||'other';(groups[t]=groups[t]||[]).push(it);});
             var order=GROUP_ORDER.slice();Object.keys(groups).forEach(function(t){if(order.indexOf(t)<0)order.push(t);});
             var h='';order.forEach(function(t){var arr=groups[t];if(!arr||!arr.length)return;h+='<div class="rg-ns-group">'+esc(GROUP_LABEL[t]||t)+'</div>';arr.forEach(function(it){h+=row(it);});});

@@ -85,7 +85,7 @@ class KeywordPageController extends Controller
             ->orderBy('id')
             ->get(['id', 'slug', 'title', 'is_primary']);
 
-        if (!$this->isBot($request->userAgent())) {
+        if (!$this->isBot($request->userAgent()) && !\App\Support\Behavior::heatmapMode($request)) {
             // one query, and without touching updated_at: that is the sitemap's <lastmod>, which must
             // change when the content does, not on every visit
             \Illuminate\Support\Facades\DB::table($page->getTable())->where('id', $page->id)

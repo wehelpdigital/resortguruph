@@ -23,6 +23,15 @@ return Application::configure(basePath: dirname(__DIR__))
             Route::get('/storage/{path}', \App\Http\Controllers\StorageFileController::class)
                 ->where('path', '.*')
                 ->name('storage.file');
+            // Visitor behavior (App\Support\Behavior): the page beacon and the btc-check admin's reports.
+            // Outside the "web" group too: no session, no CSRF, no cookies.
+            Route::post('/bh/c', \App\Http\Controllers\BehaviorCollectController::class)
+                ->middleware('throttle:240,1')
+                ->name('behavior.collect');
+            Route::get('/bh/api/{report}', \App\Http\Controllers\BehaviorApiController::class)
+                ->where('report', '[a-z]+')
+                ->middleware('throttle:120,1')
+                ->name('behavior.api');
         },
     )
     ->withMiddleware(function (Middleware $middleware): void {
@@ -36,7 +45,7 @@ return Application::configure(basePath: dirname(__DIR__))
         $middleware->append(\App\Http\Middleware\ContentRedirects::class);
         // Rewrite absolute dev-host links (http://resortguruph.test/...)
         // left in content to root-relative ones.
-        $middleware->web(append: [\App\Http\Middleware\RewriteLocalUrls::class, \App\Http\Middleware\NoIndexPrivatePages::class, \App\Http\Middleware\PhaseLinks::class, \App\Http\Middleware\TailwindFallback::class]);
+        $middleware->web(append: [\App\Http\Middleware\RewriteLocalUrls::class, \App\Http\Middleware\NoIndexPrivatePages::class, \App\Http\Middleware\PhaseLinks::class, \App\Http\Middleware\TailwindFallback::class, \App\Http\Middleware\HeatmapFrame::class]);
         // signed-out visitors of /admin go to the admin sign-in, everyone else to the member sign-in
         $middleware->redirectGuestsTo(fn (\Illuminate\Http\Request $request) => $request->is('admin', 'admin/*') ? route('admin.login') : route('login'));
         $middleware->alias(['rg.admin' => \App\Http\Middleware\EnsureActiveAdmin::class]);

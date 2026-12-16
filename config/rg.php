@@ -17,8 +17,15 @@ return [
     // engines see a single copy (App\Http\Middleware\CanonicalUrl). Leave empty until the domain is live.
     'canonical_host' => env('RG_CANONICAL_HOST'),
 
-    // Analytics and tracking code (App\Support\SiteTags) loads only in production unless this is true.
+    // Analytics and tracking code (App\Support\SiteTags) and the first-party visitor behavior recording
+    // (App\Support\Behavior) run only in production unless this is true.
     'analytics_everywhere' => (bool) env('RG_ANALYTICS_EVERYWHERE', false),
+
+    // Visitor behavior reports for the btc-check admin (/bh/api, App\Support\Behavior): the key it sends
+    // in X-RG-Insights-Key (empty = the inquiry key above), and the origins allowed to frame the
+    // heatmap view of a page (?_hm=1), comma separated (empty = the origin of the inquiry URL above).
+    'insights_key' => env('RG_INSIGHTS_KEY'),
+    'admin_origins' => env('RG_ADMIN_ORIGINS'),
 
     // Fallbacks for the btc-check settings of the same name (Resort Guru > Settings): used while the
     // setting is empty, so a code can also be set in the host's environment.

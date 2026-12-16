@@ -39,10 +39,11 @@ class CloudSyncDb extends Command
     private const LIVE_ONLY = ['rg_trips', 'rg_trip_items', 'rg_ai_runs', 'rg_admins', 'rg_business_inquiries', 'rg_audit_logs'];
 
     /**
-     * Member accounts and their reset links belong to production since sign up opened:
-     * never copied, not even when named in --tables (it would delete every live account).
+     * Member accounts and their reset links belong to production since sign up opened, and so do the
+     * visitor behavior tables (App\Support\Behavior): never copied, not even when named in --tables
+     * (it would delete every live account, or replace the live visits with local test ones).
      */
-    private const NEVER = ['rg_owners', 'rg_password_reset_tokens'];
+    private const NEVER = ['rg_owners', 'rg_password_reset_tokens', 'rg_bh_sessions', 'rg_bh_views', 'rg_bh_clicks', 'rg_bh_events'];
 
     /**
      * Content tables that members also write to on the live site (reviews, blog comments, both
@@ -105,7 +106,9 @@ class CloudSyncDb extends Command
             ? array_filter(array_map('trim', explode(',', $this->option('tables'))))
             : array_values(array_diff(array_map(fn ($r) => array_values((array) $r)[0], $src->select("SHOW TABLES LIKE 'rg\\_%'")), self::LIVE_ONLY));
         foreach (array_intersect($tables, self::NEVER) as $t) {
-            $this->warn("  skip {$t}: member accounts live in production and are never copied");
+            $this->warn(str_starts_with($t, 'rg_bh_')
+                ? "  skip {$t}: visitor behavior is recorded in production and never copied"
+                : "  skip {$t}: member accounts live in production and are never copied");
         }
         $tables = array_values(array_diff($tables, self::NEVER));
 

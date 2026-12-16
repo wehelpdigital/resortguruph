@@ -91,7 +91,7 @@ final class SiteTags
         $enabled = RgSetting::get('analytics_enabled', null);
         if ($enabled !== null && !$enabled) return false;
         $req = request();
-        if ($req->has('_lt') || $req->is(...Phase::PRIVATE_PATHS)) return false;
+        if ($req->has('_lt') || $req->has('_hm') || $req->is(...Phase::PRIVATE_PATHS)) return false;
         return true;
     }
 
@@ -129,7 +129,9 @@ final class SiteTags
         if (!self::trackingOn()) return '';
         $out = [];
         if ($ids = self::gtagIds()) {
-            $config = implode('', array_map(fn ($id) => "gtag('config'," . json_encode($id) . ');', $ids));
+            // content_group: the page type (guide, blog, fiesta, history...), so GA4 can report by kind of page
+            $group = json_encode(['content_group' => Behavior::pageType()], JSON_HEX_TAG);
+            $config = implode('', array_map(fn ($id) => "gtag('config'," . json_encode($id) . (str_starts_with($id, 'G-') ? ',' . $group : '') . ');', $ids));
             $out[] = '<script async src="https://www.googletagmanager.com/gtag/js?id=' . e($ids[0]) . '"></script>';
             $out[] = "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());{$config}</script>";
         }

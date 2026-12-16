@@ -106,6 +106,7 @@ class FiestaController extends Controller
         foreach ($botPatterns as $pattern) {
             if (stripos($userAgent, $pattern) !== false) return;
         }
+        if (\App\Support\Behavior::heatmapMode()) return;
         // query builder, not Eloquent: a visit must not bump updated_at (the sitemap's <lastmod>)
         \Illuminate\Support\Facades\DB::table($fiesta->getTable())->where('id', $fiesta->id)->increment('pageviews_30d');
     }

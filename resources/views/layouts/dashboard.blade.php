@@ -40,6 +40,8 @@
         #dashBackdrop { transition: opacity .25s ease; }
     </style>
     @stack('head')
+    {{-- visitor behavior (first-party, App\Support\Behavior): the trip planner funnel; member pages keep no clicked text --}}
+    {!! \App\Support\Behavior::tags() !!}
 </head>
 <body class="bg-slate-100 text-slate-800 antialiased">
 @php

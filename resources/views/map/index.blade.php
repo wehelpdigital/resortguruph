@@ -518,6 +518,7 @@
         setTimeout(function () { var b = bboxOf(slug); if (b) animateVB(fit(b, .18), 650); }, 30);
         setTimeout(function () { var c = $('.mx-x', panel); if (c) c.focus({ preventScroll: true }); }, 80);
         try { history.replaceState(null, '', location.pathname + '?province=' + slug); } catch (e) {}
+        if (window.rgTrack) window.rgTrack('map_province', r.name);
         (cache[slug] ? Promise.resolve(cache[slug]) : fetch(DATA_URL + slug + '.json', { headers: { Accept: 'application/json' } }).then(function (res) { if (!res.ok) throw new Error(res.status); return res.json(); }))
             .then(function (d) { cache[slug] = d; if (current !== slug) return; render(d, r); drawPins(d.places); })
             .catch(function () { if (current === slug) body.innerHTML = '<div class="mx-body"><p class="mx-sum">This province could not be loaded. Please try again.</p></div>'; });

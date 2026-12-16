@@ -6,6 +6,7 @@
 @section('title') Page not found | {{ $siteName }} @endsection
 @section('meta_description') This page could not be found. Search the guide or start from the destinations, food, festivals and things to do in the Philippines. @endsection
 @section('robots', 'noindex, follow')
+@section('rg_page_type', 'not_found')
 
 @section('content')
 @php

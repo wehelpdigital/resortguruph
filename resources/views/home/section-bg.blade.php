@@ -61,10 +61,10 @@
 
     @case('fiesta')
         @php
-            // banderitas: two strings of small flags, each sagging between posts
+            // banderitas: one string of small flags, sagging between posts
             $colors = ['#ef5b3a', '#ffc74a', '#4499cc', '#e84f8a', '#34c38f', '#f87a56'];
             $strings = [];
-            foreach ([[18, 70, 0], [54, 56, 1]] as [$y0, $sag, $row]) {
+            foreach ([[18, 70, 0]] as [$y0, $sag, $row]) {
                 $flags = [];
                 for ($seg = 0; $seg < 4; $seg++) {
                     $x0 = $seg * 360 - ($row ? 180 : 0); $x1 = $x0 + 360; $cx = $x0 + 180; $cy = $y0 + $sag;

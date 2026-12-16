@@ -64,6 +64,7 @@
             .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
             .then(function (res) {
                 if (btn.classList.contains('st-btn')) { btn.classList.add('is-saved'); btn.innerHTML = 'Saved'; }
+                if (window.rgTrack) window.rgTrack('save_to_trip', payload.title || '');
                 var t = document.createElement('span'); t.textContent = 'Saved to ' + res.trip.title;
                 toast(t.outerHTML + '<a href="' + res.trip.url + '">View trip</a>');
             })

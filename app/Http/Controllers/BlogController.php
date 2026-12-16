@@ -18,6 +18,12 @@ class BlogController extends Controller
      */
     public const SHOW_SEEDED_COMMENTS = false;
 
+    /**
+     * Writer bylines (rg_author_id) are hidden for now: no name chip in the hero, no "Written by" card, and the
+     * BlogPosting's author is the site itself. The rg_authors rows and the posts' rg_author_id stay as they are.
+     */
+    public const SHOW_AUTHOR = false;
+
     public function index(BlockRenderer $renderer)
     {
         // page 1 holds the featured "latest" post plus twelve cards, later pages twelve cards:
@@ -99,7 +105,7 @@ class BlogController extends Controller
             ->orderByDesc('created_at')
             ->get();
 
-        $author = $post->rg_author_id ? RgAuthor::find($post->rg_author_id) : null;
+        $author = self::SHOW_AUTHOR && $post->rg_author_id ? RgAuthor::find($post->rg_author_id) : null;
 
         // Comment-rating aggregate. Comments without a rating are excluded
         // from the average so a 0-star empty default doesn't drag it down.

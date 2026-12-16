@@ -228,6 +228,10 @@
         }, reduce ? 0 : 200);
         var from = S.step;
         S.step = n;
+        if (window.rgTrack && n > from) {
+            window.rgTrack('planner_step', ['Starting point', 'Destination', 'Days and pace', 'Interests', 'Your route', 'Preview'][n] || ('Step ' + (n + 1)), n);
+            if (n === 2 && S.prov) window.rgTrack('planner_destination', S.prov);
+        }
         if (n === 3 && S.who === 'Family with kids' && !S.interests.length) toggleInterest('family', true);
         if (n === 4 && from === 3) enterRoute();
         chrome();
@@ -2172,7 +2176,7 @@
         if (month()) body.month = month();
         fetch(root.dataset.store, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json', 'X-CSRF-TOKEN': csrf }, body: JSON.stringify(body) })
             .then(function (r) { return r.json().then(function (d) { if (!r.ok) throw d; return d; }); })
-            .then(function (d) { setTimeout(function () { location.href = d.redirect; }, Math.max(0, (reduce ? 300 : 1900) - (Date.now() - started))); })
+            .then(function (d) { if (window.rgTrack) window.rgTrack('trip_created', S.prov, S.days); setTimeout(function () { location.href = d.redirect; }, Math.max(0, (reduce ? 300 : 1900) - (Date.now() - started))); })
             .catch(function (err) {
                 clearInterval(spin); overlay.hidden = true; S.busy = false; chrome();
                 hint('<span style="color:#fca5a5;font-weight:700">' + esc((err && err.message) || 'Could not create the trip. Please try again.') + '</span>');
