@@ -119,7 +119,7 @@
                 <p class="text-sm text-slate-500"><span data-fz-count>{{ $regionRows->count() }}</span> fiesta{{ $regionRows->count() === 1 ? '' : 's' }}</p>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5{{ $regionRows->count() === 1 ? ' fz-one' : '' }}">
                 @foreach($regionRows as $fiesta)
                     <a href="{{ route('fiestas.show', $fiesta->slug) }}" data-fz-card data-month="{{ (int) $fiesta->month }}"
                        class="group flex flex-col rounded-[1.25rem] border border-slate-200 bg-white overflow-hidden hover:shadow-xl hover:-translate-y-1 hover:border-slate-300 transition duration-300">
@@ -224,3 +224,15 @@
 <script type="application/ld+json">{!! json_encode($fzLd, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) !!}</script>
 <script type="application/ld+json">{!! json_encode($fzCrumbs, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) !!}</script>
 @endsection
+
+@push('head')
+<style>
+    /* a region with one fiesta: one wide card, photo beside the text, instead of two empty columns */
+    @media (min-width: 640px) {
+        .fz-one { grid-template-columns: minmax(0, 1fr) !important; }
+        .fz-one > a { flex-direction: row; }
+        .fz-one > a > span:first-child { flex: 0 0 44%; aspect-ratio: auto; min-height: 16rem; }
+        .fz-one > a > span:last-child { justify-content: center; padding: 1.75rem 2rem; }
+    }
+</style>
+@endpush

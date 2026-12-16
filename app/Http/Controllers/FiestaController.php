@@ -58,13 +58,34 @@ class FiestaController extends Controller
 
         $blocks = RgContentBlock::forOwner('fiesta', $fiesta->id);
 
-        // "More festivals" band: same month first, then same region.
-        $more = RgFiesta::query()->where('is_published', 1)->where('id', '<>', $fiesta->id)
-            ->whereNotNull('cover_image_path')
-            ->where(fn ($q) => $q->where('month', $fiesta->month)->orWhere('region_cluster', $fiesta->region_cluster))
+        // "More festivals" band, always four cards (a short row left empty columns): same month
+        // first, then same region, then the nearest months. Each photo once, not the page's own.
+        $base = fn () => RgFiesta::query()->where('is_published', 1)->where('id', '<>', $fiesta->id)->whereNotNull('cover_image_path');
+        $more = collect();
+        $seen = [$fiesta->coverUrl() => true];
+        $take = function ($rows) use (&$more, &$seen) {
+            foreach ($rows as $f) {
+                if ($more->count() >= 4) return;
+                $u = $f->coverUrl();
+                if ($u === '' || isset($seen[$u])) continue;
+                $seen[$u] = true;
+                $more->push($f);
+            }
+        };
+        $take($base()->where(fn ($q) => $q->where('month', $fiesta->month)->orWhere('region_cluster', $fiesta->region_cluster))
             ->orderByRaw('month = ? desc', [(int) $fiesta->month])
             ->orderByDesc('pageviews_30d')
-            ->limit(4)->get();
+            ->limit(16)->get());
+        if ($more->count() < 4 && (int) $fiesta->month > 0) {
+            $m = (int) $fiesta->month;
+            $take($base()->whereNotIn('id', $more->pluck('id'))->whereBetween('month', [1, 12])
+                ->orderByRaw('LEAST(ABS(CAST(month AS SIGNED) - ?), 12 - ABS(CAST(month AS SIGNED) - ?))', [$m, $m])
+                ->orderByDesc('pageviews_30d')
+                ->limit(24)->get());
+        }
+        if ($more->count() < 4) {
+            $take($base()->whereNotIn('id', $more->pluck('id'))->orderByDesc('pageviews_30d')->limit(24)->get());
+        }
 
         return view('fiestas.show', [
             'fiesta' => $fiesta,

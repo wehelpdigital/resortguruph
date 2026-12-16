@@ -121,6 +121,20 @@
     $data['hero'] = array_values(array_filter(array_map($claim, $data['hero'] ?? [])));
     // every hero candidate already shown further down: use a checked guide photo nobody uses rather than a plain hero
     if (!$data['hero']) foreach ($spare as $u) if (\App\Support\GuideHtml::usable($u) && ($got = $claim($u))) { $data['hero'] = [$got]; break; }
+    // a short collage ("What X is like") takes unused guide photos, so its column is never left empty
+    foreach ($spare as $u) {
+        if (count($data['collage']) >= 3) break;
+        if (\App\Support\GuideHtml::usable($u) && ($got = $claim($u))) $data['collage'][] = $got;
+    }
+    // then the province's checked, licensed place photos from the map (database/data/map/{slug}.json)
+    $collageAlt = [];
+    if (count($data['collage']) < 3 && is_file($mapFile = database_path('data/map/' . $cluster . '.json'))) {
+        foreach ((array) (json_decode((string) file_get_contents($mapFile), true)['places'] ?? []) as $pl) {
+            if (count($data['collage']) >= 3) break;
+            $u = $pl['photo']['src'] ?? null;
+            if ($u && \App\Support\GuideHtml::usable($u) && ($got = $claim($u))) { $data['collage'][] = $got; $collageAlt[$got] = trim(($pl['title'] ?? '') . ', ' . ($pl['town'] ?? ''), ', '); }
+        }
+    }
 @endphp
 
 @section('content')
@@ -202,8 +216,10 @@
 {{-- ============ ABOUT ============ --}}
 @if(trim(strip_tags($data['intro'])) !== '')
 <section class="bg-sand-100 py-16 md:py-24 overflow-hidden">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-        <div>
+    @php $collage = $data['collage'] ?? []; @endphp
+    {{-- with no photos for the collage the text takes the full width rather than leaving an empty column --}}
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 {{ count($collage) >= 2 ? 'grid lg:grid-cols-2 gap-12 lg:gap-16 items-center' : '' }}">
+        <div class="{{ count($collage) >= 2 ? '' : 'max-w-3xl' }}">
             <p class="pk-eyebrow">Know before you go</p>
             <h2 class="pk-h2">What {{ $name }} is like</h2>
             <div class="pk-prose mt-5">{!! \App\Support\PageKit::balance($data['intro']) !!}</div>
@@ -212,12 +228,11 @@
                 <a href="{{ route('fiestas.index') }}" class="rg-btn rg-btn--outline rg-btn--lg">Festival calendar</a>
             </div>
         </div>
-        @php $collage = $data['collage'] ?? []; @endphp
         @if(count($collage) >= 2)
             <div class="relative h-[22rem] sm:h-[28rem]">
-                <img{!! \App\Support\Img::attrs($collage[0], ['sizes' => '(min-width: 1024px) 400px, 68vw']) !!} alt="{{ \App\Support\Img::altFor($collage[0]) }}" class="rx-collage rx-collage--a">
-                <img{!! \App\Support\Img::attrs($collage[1], ['sizes' => '(min-width: 1024px) 260px, 42vw']) !!} alt="{{ \App\Support\Img::altFor($collage[1]) }}" class="rx-collage rx-collage--b">
-                @isset($collage[2])<img{!! \App\Support\Img::attrs($collage[2], ['sizes' => '(min-width: 1024px) 280px, 46vw']) !!} alt="{{ \App\Support\Img::altFor($collage[2]) }}" class="rx-collage rx-collage--c">@endisset
+                <img{!! \App\Support\Img::attrs($collage[0], ['sizes' => '(min-width: 1024px) 400px, 68vw']) !!} alt="{{ $collageAlt[$collage[0]] ?? \App\Support\Img::altFor($collage[0]) }}" class="rx-collage rx-collage--a">
+                <img{!! \App\Support\Img::attrs($collage[1], ['sizes' => '(min-width: 1024px) 260px, 42vw']) !!} alt="{{ $collageAlt[$collage[1]] ?? \App\Support\Img::altFor($collage[1]) }}" class="rx-collage rx-collage--b">
+                @isset($collage[2])<img{!! \App\Support\Img::attrs($collage[2], ['sizes' => '(min-width: 1024px) 280px, 46vw']) !!} alt="{{ $collageAlt[$collage[2]] ?? \App\Support\Img::altFor($collage[2]) }}" class="rx-collage rx-collage--c">@endisset
                 @if($f)
                     <div class="rx-float">
                         <p class="text-[.68rem] font-extrabold uppercase tracking-[.16em] text-coral-600">Best time to go</p>

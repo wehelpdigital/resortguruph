@@ -3260,7 +3260,7 @@ class BlockRenderer
         $out .= '<p class="pk-eyebrow">Eat like a local</p>';
         $out .= '<h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-2">' . $heading . '</h2>';
         if ($intro !== '') $out .= '<p class="rg-foods__intro">' . $intro . '</p>';
-        $out .= '<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-6">';
+        $out .= '<div class="rg-foods__grid grid grid-cols-1 sm:grid-cols-2 gap-4 mt-6">';
         // every dish card has a photo: the item's own, the checked photo, or the same dish's
         // photo on the food hub (once per page); a dish with no photo at all is left out
         foreach ($items as $k => $item) {

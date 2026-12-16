@@ -377,6 +377,53 @@
     .gh-food__text { font-size: .9rem; line-height: 1.55 !important; color: #5b6b80 !important; }
     .gh-food__link { margin-top: auto; }
     .gh-food__cap { font-size: .7rem; color: #94a3b8 !important; }
+    /* no empty columns: when a grid has fewer cards than columns, or one card is left alone on the
+       last row, the last cards share that row (a 6-track grid) and a card that fills a whole row
+       lies on its side, photo beside the text */
+    @media (min-width: 640px) {
+        .rg-foods__grid > .rg-food:last-child:nth-child(odd) { grid-column: 1 / -1; }
+    }
+    @media (min-width: 640px) and (max-width: 1023px) {
+        .gh-reads__grid > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+    }
+    @media (min-width: 640px) and (max-width: 1279px) {
+        .gh-foods > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+    }
+    @media (min-width: 1024px) {
+        .gh-reads__grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+        .gh-reads__grid > * { grid-column: span 2; }
+        .gh-reads__grid > :nth-child(3n+1):nth-last-child(2), .gh-reads__grid > :nth-child(3n+2):last-child { grid-column: span 3; }
+        .gh-reads__grid > :nth-child(3n+1):last-child { grid-column: 1 / -1; }
+    }
+    @media (min-width: 1280px) {
+        .gh-foods { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+        .gh-foods > * { grid-column: span 2; }
+        .gh-foods > :nth-child(3n+1):nth-last-child(2), .gh-foods > :nth-child(3n+2):last-child { grid-column: span 3; }
+        .gh-foods > :nth-child(3n+1):last-child { grid-column: 1 / -1; }
+    }
+    @media (min-width: 640px) {
+        .rg-foods__grid > .rg-food:last-child:nth-child(odd) { flex-direction: row; }
+        .rg-foods__grid > .rg-food:last-child:nth-child(odd) .rg-food__img { flex: 0 0 44%; aspect-ratio: auto; min-height: 15rem; }
+        .rg-foods__grid > .rg-food:last-child:nth-child(odd) .rg-food__body { align-self: center; padding: 1.5rem 1.75rem; }
+    }
+    @media (min-width: 640px) and (max-width: 1023px) {
+        .gh-reads__grid > .gh-read:last-child:nth-child(odd) { flex-direction: row; }
+        .gh-reads__grid > .gh-read:last-child:nth-child(odd) .gh-read__img { flex: 0 0 44%; aspect-ratio: auto; min-height: 13rem; }
+    }
+    @media (min-width: 1024px) {
+        .gh-reads__grid > .gh-read:nth-child(3n+1):last-child { flex-direction: row; }
+        .gh-reads__grid > .gh-read:nth-child(3n+1):last-child .gh-read__img { flex: 0 0 44%; aspect-ratio: auto; min-height: 15rem; }
+        .gh-reads__grid > .gh-read:nth-child(3n+1):last-child .gh-read__body { justify-content: center; padding: 1.5rem 1.75rem; }
+    }
+    @media (min-width: 640px) and (max-width: 1279px) {
+        .gh-foods > .gh-food:last-child:nth-child(odd) { flex-direction: row; }
+        .gh-foods > .gh-food:last-child:nth-child(odd) .gh-food__img { flex: 0 0 44%; aspect-ratio: auto; min-height: 14rem; }
+    }
+    @media (min-width: 1280px) {
+        .gh-foods > .gh-food:nth-child(3n+1):last-child { flex-direction: row; }
+        .gh-foods > .gh-food:nth-child(3n+1):last-child .gh-food__img { flex: 0 0 44%; aspect-ratio: auto; min-height: 15rem; }
+        .gh-foods > .gh-food:nth-child(3n+1):last-child .gh-food__body { justify-content: center; padding: 1.5rem 1.75rem; }
+    }
 
     .gh-history { display: grid; grid-template-columns: 6px minmax(0, 1fr); gap: 1.4rem; border-radius: 1.5rem; padding: 1.75rem 1.6rem 1.75rem 1.4rem; background: linear-gradient(160deg, #fbf6ee 0%, #fffdf9 100%); border: 1px solid #f0e4cf; }
     @media (min-width: 640px) { .gh-history { padding: 2.25rem 2.25rem 2.25rem 1.8rem; gap: 1.75rem; } }

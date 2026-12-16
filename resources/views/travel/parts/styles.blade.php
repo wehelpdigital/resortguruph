@@ -103,7 +103,8 @@
     .te-sources ul { margin-top: .6rem; display: grid; gap: .35rem; }
 
     /* cards */
-    .te-cards { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); }
+    .te-cards { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+    .te-cards:has(> :only-child) { grid-template-columns: minmax(0, 34rem); }
     .te-card { display: flex; flex-direction: column; border-radius: 1.25rem; border: 1px solid #e3e9f0; background: #fff; overflow: hidden; transition: box-shadow .2s, transform .2s; }
     .te-card:hover { box-shadow: 0 18px 40px -22px rgba(11, 27, 43, .45); transform: translateY(-2px); }
     .te-card__img { aspect-ratio: 16 / 9; overflow: hidden; background: #e2e8f0; }

@@ -11,6 +11,13 @@
     .tv-items { list-style: none; margin: 1.2rem 0 0; padding: 0; display: grid; gap: .8rem; }
     .tv-items--cards { grid-template-columns: 1fr; }
     @media (min-width: 640px) { .tv-items--cards { grid-template-columns: 1fr 1fr; } }
+    /* a section with a single card: one wide card, photo beside the text, no empty second column */
+    @media (min-width: 640px) {
+        .tv-items--cards.tv-items--one { grid-template-columns: 1fr; }
+        .tv-items--one .tv-item { flex-direction: row; }
+        .tv-items--one .tv-item__img { flex: 0 0 42%; max-width: 360px; aspect-ratio: auto; min-height: 200px; }
+        .tv-items--one .tv-item__body { justify-content: center; padding: 1.25rem 1.5rem; }
+    }
     .tv-item { display: flex; flex-direction: column; border: 1px solid #e3e9f0; border-radius: 1.1rem; background: #fff; overflow: hidden; scroll-margin-top: calc(var(--rg-header-h, 72px) + 4rem); }
     .tv-item:target { border-color: #ef5b3a; box-shadow: 0 0 0 3px rgba(239, 91, 58, .18); }
     .tv-items--ranked .tv-item, .tv-items--list .tv-item { flex-direction: row; }

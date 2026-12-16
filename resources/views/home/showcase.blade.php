@@ -30,7 +30,7 @@
 {{-- ============ HERO ============ --}}
 <section class="sx-hero relative isolate overflow-hidden text-white">
     <div class="sx-hero__media" id="sxHeroMedia" aria-hidden="true">
-        <video muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" data-src="{{ asset('videos/hero-philippines.mp4') }}"></video>
+        <video muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" data-src="{{ asset('videos/hero-philippines.mp4') }}?v=2"></video>
         <div class="sx-hero__poster"></div>
     </div>
     <div class="sx-hero__shade" aria-hidden="true"></div>
