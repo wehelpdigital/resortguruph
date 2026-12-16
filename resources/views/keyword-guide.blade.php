@@ -112,6 +112,9 @@
     // (sidebar card + the closing "For business owners" band) is the only pitch, no empty band
     $hasPicks = $isFood ? ($restaurantListings ?? collect())->isNotEmpty() : $listings->count() > 0;
     $stayHtml = $hasPicks ? $htmlOf(['we_recommend_band']) : '';
+    // without picks: the real places to stay or eat there, from OpenStreetMap (App\Support\KeywordPlaces)
+    $kwPlaces = $hasPicks ? null : \App\Support\KeywordPlaces::forPage($page->slug);
+    $placesHtml = $kwPlaces ? view('partials.keyword-places', ['d' => $kwPlaces, 'page' => $page])->render() : '';
     $advHtml = $htmlOf(['adventures_band']);
     $foodHtml = $htmlOf(['foods_to_try', 'restaurant_recs_band']);
     $reviewsHtml = $htmlOf(['reviews_band']);
@@ -180,8 +183,8 @@
 
     // ---------- section nav ----------
     // With real picks, the recommendations sit right under the hero.
-    $stayFirst = $hasPicks && $stayHtml !== '';
-    $stayLabel = $stayHtml !== '' ? ($isFood ? 'Where to eat' : 'Where to stay') : null;
+    $stayFirst = ($hasPicks && $stayHtml !== '') || $placesHtml !== '';
+    $stayLabel = ($stayHtml !== '' || $placesHtml !== '') ? ($isFood ? 'Where to eat' : 'Where to stay') : null;
     $todoLabel = ($showAttrGrid || $spotsHtml !== '' || $advHtml !== '') ? ($spotsFirst ? 'Tourist spots' : 'Things to do') : null;
     $nav = array_filter([
         'stay-top' => $stayFirst ? $stayLabel : null,
@@ -238,7 +241,7 @@
         ['icon' => 'calendar', 'text' => $page->updated_at ? 'Updated ' . $page->updated_at->format('M Y') : ''],
     ],
     'actions' => [
-        $hasPicks ? ['label' => $isFood ? 'See where to eat' : 'See where to stay', 'url' => '#stay-top', 'style' => 'coral']
+        ($hasPicks || $placesHtml !== '') ? ['label' => $isFood ? 'See where to eat' : 'See where to stay', 'url' => '#stay-top', 'style' => 'coral']
                   : ['label' => 'Start with the overview', 'url' => '#overview', 'style' => 'coral'],
         ['label' => 'Save to trip', 'url' => '#save-trip', 'style' => 'glass'],
     ],
@@ -256,7 +259,7 @@
 {{-- ============ WHERE TO STAY / EAT (top, when there are picks) ============ --}}
 @if($stayFirst)
 <section id="stay-top" class="gx-sec gx-stay gx-stay--top py-10 md:py-14">
-    <div class="pk-wrap gx-blocks">{!! $stayHtml !!}</div>
+    <div class="pk-wrap gx-blocks">{!! $stayHtml !== '' ? $stayHtml : $placesHtml !!}</div>
 </section>
 @endif
 

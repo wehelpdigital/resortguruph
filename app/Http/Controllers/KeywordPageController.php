@@ -58,6 +58,9 @@ class KeywordPageController extends Controller
         // block's output gets wrapped in a `data-rg-block` element
         // the iframe-side JS can find.
         $liveEdit = LiveEditToken::valid($page->slug, $request->query('_lt'));
+        // the seeded "Local Picks" titles and "honest takes" descriptions say what the page has instead
+        // (App\Support\KeywordPlaces; text written in the admin is kept). Not saved: the page is only read here.
+        if (!$liveEdit) \App\Support\KeywordPlaces::meta($page, $keyword, \App\Support\KeywordPlaces::forPage($page->slug));
 
         $allBlocks = RgContentBlock::forOwner('seo_page', $page->id);
         // no writer byline on guides (SHOW_AUTHOR); the live editor still shows the block so it can be edited
