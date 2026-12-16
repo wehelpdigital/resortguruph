@@ -90,7 +90,8 @@
 
 {{-- ============ TRENDING ============ --}}
 @if(!empty($data['trending']))
-<section class="py-16 md:py-24 overflow-hidden">
+<section class="relative isolate py-16 md:py-24 overflow-hidden" data-sx-bg>
+    @include('home.section-bg', ['kind' => 'waves'])
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex items-end justify-between gap-4 mb-8">
             <div>
@@ -121,7 +122,8 @@
 @endif
 
 {{-- ============ TRAVEL STYLES ============ --}}
-<section class="pb-16 md:pb-24">
+<section class="relative isolate pb-16 md:pb-24 overflow-hidden" data-sx-bg>
+    @include('home.section-bg', ['kind' => 'contours'])
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-4xl mb-8">
             <p class="sx-eyebrow text-brand-600">Travel your way</p>
@@ -145,7 +147,8 @@
 </section>
 
 {{-- ============ HOW IT WORKS ============ --}}
-<section class="bg-sand-100 py-16 md:py-24 overflow-hidden">
+<section class="relative isolate bg-sand-100 py-16 md:py-24 overflow-hidden" data-sx-bg>
+    @include('home.section-bg', ['kind' => 'route'])
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
         <div class="relative order-2 lg:order-1 h-[22rem] sm:h-[28rem]">
             @php
@@ -195,8 +198,8 @@
 
 {{-- ============ FESTIVALS ============ --}}
 @if(!empty($data['fiestas']['items']))
-<section class="bg-ink-900 text-white py-16 md:py-24 relative overflow-hidden">
-    <div class="sx-glow" aria-hidden="true"></div>
+<section class="bg-ink-900 text-white py-16 md:py-24 relative isolate overflow-hidden" data-sx-bg>
+    @include('home.section-bg', ['kind' => 'fiesta'])
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-8">
             <div class="max-w-2xl">
@@ -224,7 +227,8 @@
 
 {{-- ============ REGIONS ============ --}}
 @if(!empty($data['regions']))
-<section class="py-16 md:py-24">
+<section class="relative isolate py-16 md:py-24 overflow-hidden" data-sx-bg>
+    @include('home.section-bg', ['kind' => 'map'])
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex items-end justify-between gap-4 mb-8">
             <div>
@@ -249,7 +253,8 @@
 
 {{-- ============ REVIEWS ============ --}}
 @if(!empty($data['reviews']))
-<section class="bg-slate-50 py-16 md:py-24 border-y border-slate-100">
+<section class="relative isolate bg-slate-50 py-16 md:py-24 border-y border-slate-100 overflow-hidden" data-sx-bg>
+    @include('home.section-bg', ['kind' => 'blobs'])
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-[20rem_1fr] gap-8 lg:gap-12 items-start">
         <div class="lg:sticky" style="top:calc(var(--rg-header-h) + 1.5rem)">
             <p class="sx-eyebrow text-coral-600">Traveler reviews</p>
@@ -279,7 +284,8 @@
 
 {{-- ============ BLOG ============ --}}
 @if(!empty($data['posts']))
-<section class="py-16 md:py-24">
+<section class="relative isolate py-16 md:py-24 overflow-hidden" data-sx-bg>
+    @include('home.section-bg', ['kind' => 'blobs'])
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex items-end justify-between gap-4 mb-8">
             <div>
@@ -305,7 +311,7 @@
 @endif
 
 {{-- ============ PARTNER ============ --}}
-<section class="pb-16 md:pb-24">
+<section class="relative isolate pb-16 md:pb-24" data-sx-bg>
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="sx-partner rounded-3xl px-6 py-8 sm:px-10 sm:py-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div class="max-w-2xl">
@@ -327,7 +333,8 @@
 
 {{-- ============ FAQ ============ --}}
 @if(!empty($data['faqs']))
-<section class="pb-20 md:pb-28">
+<section class="relative isolate pb-20 md:pb-28 overflow-hidden" data-sx-bg>
+    @include('home.section-bg', ['kind' => 'compass'])
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-8">
             <p class="sx-eyebrow text-brand-600">Good to know</p>
@@ -413,7 +420,6 @@
     .sx-float { position: absolute; right: 4%; bottom: 6%; background: #fff; border-radius: 1rem; padding: .85rem 1rem; box-shadow: 0 20px 40px -18px rgba(11, 27, 43, .45); max-width: 14rem; }
     .sx-step { flex-shrink: 0; width: 2.6rem; height: 2.6rem; border-radius: 999px; background: #0b1b2b; color: #ffc74a; display: inline-flex; align-items: center; justify-content: center; font-family: "Plus Jakarta Sans", Inter, sans-serif; font-weight: 800; }
 
-    .sx-glow { position: absolute; right: -10rem; top: -10rem; width: 34rem; height: 34rem; border-radius: 999px; background: radial-gradient(circle, rgba(239, 91, 58, .35), transparent 65%); }
     .sx-fiesta { display: block; border-radius: 1.25rem; overflow: hidden; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .1); transition: background-color .2s ease, transform .25s ease; }
     .sx-fiesta:hover { background: rgba(255, 255, 255, .1); transform: translateY(-3px); }
     .sx-fiesta__img { display: block; aspect-ratio: 4 / 3; overflow: hidden; }
@@ -430,7 +436,86 @@
     .sx-post__img img { width: 100%; height: 100%; object-fit: cover; transition: transform .9s cubic-bezier(.22, 1, .36, 1); }
     .sx-post:hover .sx-post__img img { transform: scale(1.05); }
 
-    .sx-partner { background: linear-gradient(120deg, #eef6fb 0%, #fdfbf7 60%, #fff3ef 100%); border: 1px solid #d6eaf5; }
+    .sx-partner { position: relative; overflow: hidden; isolation: isolate; border: 1px solid #d6eaf5; background: linear-gradient(120deg, #eef6fb 0%, #fdfbf7 30%, #fff3ef 50%, #fdfbf7 70%, #eef6fb 100%) 0 0 / 300% 100%; animation: sx-pan 18s ease-in-out infinite alternate; }
+    .sx-partner::before { content: ""; position: absolute; z-index: -1; right: -5rem; top: -8rem; width: 20rem; height: 20rem; border-radius: 999px; background: radial-gradient(circle, rgba(255, 199, 74, .38), rgba(255, 199, 74, 0) 65%); animation: sx-glow 15s ease-in-out infinite alternate; }
+
+    /* ---- section backgrounds (home/section-bg): faint, slow, faded at the edges ---- */
+    .sx-bg { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 16%, #000 84%, transparent 100%); mask-image: linear-gradient(180deg, transparent 0, #000 16%, #000 84%, transparent 100%); }
+    .sx-bg svg { display: block; }
+    [data-sx-bg].is-idle .sx-bg *, [data-sx-bg].is-idle .sx-partner, [data-sx-bg].is-idle .sx-partner::before { animation-play-state: paused !important; }
+
+    .sx-blob { position: absolute; left: var(--x); top: var(--y); width: min(38rem, 95vw); aspect-ratio: 1; border-radius: 999px; transform: translate(-50%, -50%); animation: sx-drift 28s ease-in-out infinite; }
+    .sx-blob--sea { background: radial-gradient(circle, rgba(33, 125, 182, .15), rgba(33, 125, 182, 0) 68%); }
+    .sx-blob--sun { background: radial-gradient(circle, rgba(255, 199, 74, .24), rgba(255, 199, 74, 0) 68%); animation-duration: 34s; animation-direction: reverse; }
+    .sx-blob--coral { background: radial-gradient(circle, rgba(239, 91, 58, .12), rgba(239, 91, 58, 0) 68%); animation-duration: 31s; animation-delay: -9s; }
+    .sx-bg--fiesta .sx-blob, .sx-bg--blobs .sx-blob--sea { animation-delay: -14s; }
+    @keyframes sx-drift {
+        0%, 100% { transform: translate(-50%, -50%) scale(1); }
+        33% { transform: translate(calc(-50% + 4rem), calc(-50% - 3rem)) scale(1.12); }
+        66% { transform: translate(calc(-50% - 3rem), calc(-50% + 2.5rem)) scale(.92); }
+    }
+
+    /* trending: rolling sea */
+    .sx-wave { position: absolute; left: 0; bottom: 0; width: 200%; fill: #217db6; animation: sx-roll 26s linear infinite; }
+    .sx-wave--a { height: 10rem; opacity: .05; animation-duration: 38s; }
+    .sx-wave--b { height: 7.5rem; opacity: .06; animation-duration: 27s; animation-direction: reverse; }
+    .sx-wave--c { height: 5rem; opacity: .07; animation-duration: 19s; }
+    @keyframes sx-roll { to { transform: translateX(-50%); } }
+
+    /* travel styles: turning contour lines */
+    .sx-topo { position: absolute; width: 48rem; height: 48rem; color: #217db6; opacity: .11; animation: sx-spin 150s linear infinite; }
+    .sx-topo--a { left: -16rem; top: -14rem; }
+    .sx-topo--b { right: -18rem; bottom: -20rem; color: #ef5b3a; opacity: .08; animation-duration: 190s; animation-direction: reverse; }
+    @keyframes sx-spin { to { transform: rotate(360deg); } }
+
+    /* three steps: a dotted trip line with a plane on it */
+    .sx-route { position: absolute; inset: 0; width: 100%; height: 100%; }
+    /* stacked layout: the line would run through the text */
+    @media (max-width: 1023px) { .sx-route { display: none; } }
+    .sx-route__line { fill: none; stroke: #ef5b3a; stroke-opacity: .34; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 1 14; animation: sx-dash 2.2s linear infinite; }
+    @keyframes sx-dash { to { stroke-dashoffset: -30; } }
+    .sx-route__pin { fill: #fff; stroke: #ef5b3a; stroke-width: 3; stroke-opacity: .45; }
+    .sx-route__ping { fill: #ef5b3a; opacity: 0; transform-box: fill-box; transform-origin: center; animation: sx-ping 3.6s ease-out infinite; }
+    @keyframes sx-ping { 0% { transform: scale(.3); opacity: .3; } 100% { transform: scale(2.3); opacity: 0; } }
+    .sx-route__plane { fill: #13669c; opacity: .3; }
+
+    /* fiesta: banderitas, confetti and warm light */
+    .sx-bg--fiesta { -webkit-mask-image: linear-gradient(180deg, #000 78%, transparent 100%); mask-image: linear-gradient(180deg, #000 78%, transparent 100%); }
+    .sx-glow { position: absolute; right: -10rem; top: -10rem; width: 34rem; height: 34rem; border-radius: 999px; background: radial-gradient(circle, rgba(239, 91, 58, .35), transparent 65%); animation: sx-glow 18s ease-in-out infinite alternate; }
+    .sx-glow--b { right: auto; top: auto; left: -12rem; bottom: -14rem; background: radial-gradient(circle, rgba(68, 153, 204, .26), transparent 65%); animation-name: sx-glow-b; animation-duration: 23s; }
+    @keyframes sx-glow { to { transform: translate(-6rem, 5rem) scale(1.15); } }
+    @keyframes sx-glow-b { to { transform: translate(7rem, -4rem) scale(1.12); } }
+    .sx-bunting { position: absolute; left: 0; top: 0; width: 100%; height: 170px; }
+    .sx-bunting__line { fill: none; stroke: rgba(255, 255, 255, .28); stroke-width: 1.5; }
+    .sx-bunting__row--0 { opacity: .42; }
+    .sx-bunting__row--1 { opacity: .22; }
+    .sx-flag { transform-box: fill-box; transform-origin: 50% 0; animation: sx-flutter 4s ease-in-out infinite alternate; }
+    @keyframes sx-flutter { from { transform: rotate(-8deg); } to { transform: rotate(8deg); } }
+    .sx-confetti { position: absolute; top: -1.5rem; left: var(--l); width: var(--s); height: calc(var(--s) * .6); border-radius: 2px; background: var(--c); opacity: .4; animation: sx-fall 22s linear infinite; }
+    @keyframes sx-fall {
+        0% { transform: translate3d(0, 0, 0) rotate(0); }
+        50% { transform: translate3d(2rem, 850px, 0) rotate(240deg); }
+        100% { transform: translate3d(-1rem, 1700px, 0) rotate(480deg); }
+    }
+
+    /* regions: the islands, a passing light and pinging places */
+    .sx-map { position: absolute; right: -3rem; top: 50%; height: 150%; aspect-ratio: 1000 / 1753; transform: translateY(-50%) rotate(-4deg); animation: sx-bob 16s ease-in-out infinite alternate; }
+    @media (max-width: 767px) { .sx-map { right: -35%; height: 125%; } }
+    @keyframes sx-bob { to { transform: translateY(-47%) rotate(-1.5deg); } }
+    .sx-map__land { position: absolute; inset: 0; background: linear-gradient(110deg, rgba(33, 125, 182, .09) 35%, rgba(33, 125, 182, .24) 48%, rgba(33, 125, 182, .09) 61%) 0 0 / 300% 100%; -webkit-mask: url('{{ asset('images/ph-map-outline.svg') }}') center / contain no-repeat; mask: url('{{ asset('images/ph-map-outline.svg') }}') center / contain no-repeat; animation: sx-pan 9s ease-in-out infinite alternate; }
+    @keyframes sx-pan { from { background-position: 100% 0; } to { background-position: 0 0; } }
+    .sx-map__pin { position: absolute; width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 999px; background: #ef5b3a; opacity: .5; }
+    .sx-map__pin::after { content: ""; position: absolute; inset: 0; border-radius: inherit; border: 2px solid #ef5b3a; animation: sx-pinring 4.2s ease-out infinite; animation-delay: inherit; }
+    @keyframes sx-pinring { from { transform: scale(1); opacity: .7; } to { transform: scale(4.5); opacity: 0; } }
+
+    /* questions: a slow compass */
+    .sx-compass { position: absolute; left: 50%; top: -5rem; width: 40rem; height: 40rem; margin-left: -20rem; color: #13669c; opacity: .07; animation: sx-spin 170s linear infinite; }
+    @media (max-width: 639px) { .sx-compass { width: 28rem; height: 28rem; margin-left: -14rem; } }
+
+    @media (prefers-reduced-motion: reduce) {
+        .sx-bg *, .sx-bg *::after, .sx-partner, .sx-partner::before { animation: none !important; }
+        .sx-confetti { display: none; }
+    }
 
     .sx-faq > summary { list-style: none; }
     .sx-faq > summary::-webkit-details-marker { display: none; }
@@ -454,6 +539,18 @@
             v.src = v.getAttribute('data-src');
             var pr = v.play(); if (pr && pr.catch) pr.catch(function () {});
         }
+    }
+    // Section backgrounds: run only while on screen; the route plane is SVG animation, paused the same way
+    var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var bgs = document.querySelectorAll('[data-sx-bg]');
+    var smil = function (sec, on) { sec.querySelectorAll('svg.sx-route').forEach(function (g) { if (!g.pauseAnimations) return; if (on && !still) g.unpauseAnimations(); else g.pauseAnimations(); }); };
+    if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) {
+            es.forEach(function (e) { e.target.classList.toggle('is-idle', !e.isIntersecting); smil(e.target, e.isIntersecting); });
+        }, { rootMargin: '120px 0px' });
+        bgs.forEach(function (sec) { sec.classList.add('is-idle'); io.observe(sec); });
+    } else if (still) {
+        bgs.forEach(function (sec) { smil(sec, false); });
     }
     // Rail arrows
     document.querySelectorAll('[data-sx-rail-prev],[data-sx-rail-next]').forEach(function (b) {

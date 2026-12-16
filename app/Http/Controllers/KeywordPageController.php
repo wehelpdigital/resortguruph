@@ -60,6 +60,8 @@ class KeywordPageController extends Controller
         $liveEdit = LiveEditToken::valid($page->slug, $request->query('_lt'));
 
         $allBlocks = RgContentBlock::forOwner('seo_page', $page->id);
+        // no writer byline on guides (SHOW_AUTHOR); the live editor still shows the block so it can be edited
+        if (!self::SHOW_AUTHOR && !$liveEdit) $allBlocks = $allBlocks->reject(fn ($b) => $b->block_type === 'author')->values();
         $hasListingSlot = $allBlocks->contains(fn($b) => $b->block_type === 'listing_slot');
         // The page hero (keyword-page.blade.php) shows the hero_slider photos,
         // the subtitle intro and share buttons, so those blocks leave the
@@ -105,7 +107,8 @@ class KeywordPageController extends Controller
         // (tools/content-audit/duplicate_canonicals.php) names that one, as its <link rel="canonical"> does
         $canonical = url($page->canonical_url ?: $page->slug);
 
-        $author = $page->author_id ? RgAuthor::find($page->author_id) : null;
+        // without a byline on the page the Article's author is the site itself (SchemaGenerator::publisher)
+        $author = self::SHOW_AUTHOR && $page->author_id ? RgAuthor::find($page->author_id) : null;
         $heroImageUrl = $page->og_image_path
             ? (preg_match('#^https?://#i', $page->og_image_path) ? $page->og_image_path : asset('storage/' . ltrim($page->og_image_path, '/')))
             : null;
@@ -293,6 +296,9 @@ class KeywordPageController extends Controller
     private const HERO_BLOCKS = ['hero_slider', 'subtitle_intro', 'social_share'];
 
     /** Blocks keyword-guide.blade.php draws from their payload (no block HTML needed). */
+    /** Guides carry no "Written by" band: the site has many writers and the guide speaks for the site. */
+    public const SHOW_AUTHOR = false;
+
     private const GUIDE_DATA_ONLY = ['hero_slider', 'subtitle_intro', 'tldr_card', 'wwww_card', 'editor_rating', 'facts_list', 'quick_facts', 'attractions', 'how_to_get_to', 'map_embed', 'faq', 'author', 'local_tip'];
 
     /** Photos, intro line and rating for the page hero, read from the page's blocks. */
