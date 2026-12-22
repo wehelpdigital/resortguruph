@@ -119,6 +119,7 @@ trait BusinessSchema
             '2026_12_23_000000_add_google_and_business_fields_to_rg_owners.php',
             '2026_12_23_000001_create_rg_business_tables.php',
             '2026_12_23_000002_create_rg_axis_events_table.php',
+            '2026_12_23_000004_create_rg_business_videos_table.php',
         ] as $file) {
             (require database_path('migrations/' . $file))->up();
         }

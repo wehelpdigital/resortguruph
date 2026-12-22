@@ -34,7 +34,8 @@
     if (\App\Support\Phase::accountsOpen()) $actions[] = ['label' => 'Add to my trip', 'url' => '#save-trip', 'style' => 'white', 'attrs' => 'data-kind="' . e($b->tripKind()) . '" data-source-type="business" data-source-id="' . $b->id . '"'];
     $price = fn ($v) => '₱' . (fmod((float) $v, 1.0) == 0.0 ? number_format((float) $v) : number_format((float) $v, 2));
     $hasPrices = $b->products->contains(fn ($p) => $p->price !== null);
-    $gallery = $b->photos->slice(1);
+    $gallery = $b->photos->slice(1)->values();
+    $galleryShown = 12;
 @endphp
 
 @section('title') {{ $title }} | Tourist Guide Ph @endsection
@@ -62,10 +63,50 @@
         .bp-price { margin-top: .35rem; font: 800 .9rem/1 Inter, sans-serif; color: #11527f; }
         .bp-price small { font-weight: 600; color: #64748b; }
         .bp-note { font-size: .78rem; color: #64748b; margin-top: .9rem; }
-        .bp-gallery { display: grid; gap: .6rem; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); }
+        .bp-gallery { display: grid; gap: .6rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .bp-gallery a:nth-child(2n+1):last-child { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
+        @media (min-width: 640px) {
+            .bp-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+            .bp-gallery a:nth-child(2n+1):last-child { grid-column: auto; aspect-ratio: 4 / 3; }
+            .bp-gallery a:nth-child(3n+1):last-child { grid-column: 1 / -1; aspect-ratio: 21 / 9; }
+            .bp-gallery a:nth-child(3n+2):last-child { grid-column: span 2; aspect-ratio: auto; }
+        }
         .bp-gallery a { display: block; border-radius: .9rem; overflow: hidden; aspect-ratio: 4 / 3; background: #e2e8f0; }
         .bp-gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
         .bp-gallery a:hover img { transform: scale(1.04); }
+        .bp-gallery a.is-more { display: none; }
+        .bp-gallery.is-all a.is-more { display: block; }
+        .bp-more { margin-top: 1rem; display: inline-flex; align-items: center; gap: .4rem; padding: .6rem 1rem; border-radius: 999px; border: 1px solid #d5dde6; background: #fff; font-weight: 700; font-size: .9rem; color: #0b1b2b; }
+        .bp-more:hover { background: #f4f7fa; }
+        .bp-videos { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); align-items: start; }
+        .bp-videos.is-one { grid-template-columns: 1fr; }
+        .bp-vid { margin: 0; }
+        .bp-vid__frame { position: relative; aspect-ratio: 16 / 9; border-radius: 1rem; overflow: hidden; background: #0b1220; }
+        .bp-vid.is-short .bp-vid__frame { aspect-ratio: 9 / 16; max-height: 34rem; margin: 0 auto; }
+        .bp-vid__btn { position: absolute; inset: 0; display: block; cursor: pointer; }
+        .bp-vid__btn img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+        .bp-vid__btn::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,18,32,0) 50%, rgba(11,18,32,.35)); }
+        .bp-vid__btn:hover img { transform: scale(1.03); }
+        .bp-vid__btn:focus-visible { outline: 3px solid #fbbf24; outline-offset: -3px; }
+        .bp-vid__play { position: absolute; z-index: 1; left: 50%; top: 50%; width: 4rem; height: 4rem; margin: -2rem 0 0 -2rem; border-radius: 999px; display: grid; place-items: center; background: #ef5b3a; color: #fff; border: 3px solid rgba(255,255,255,.92); box-shadow: 0 10px 30px -6px rgba(0,0,0,.55); transition: transform .25s; }
+        .bp-vid__play svg { width: 1.7rem; height: 1.7rem; fill: currentColor; margin-left: .15rem; }
+        .bp-vid__btn:hover .bp-vid__play { transform: scale(1.08); }
+        .bp-vid__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+        .bp-vid figcaption { margin-top: .6rem; font-size: .9rem; font-weight: 700; color: #0b1b2b; line-height: 1.4; }
+        .bp-vid figcaption span { display: block; font-weight: 500; font-size: .8rem; color: #64748b; }
+        .bp-lb { position: fixed; inset: 0; z-index: 80; display: none; align-items: center; justify-content: center; background: rgba(6,12,20,.96); padding: 3.5rem 1rem 4.5rem; }
+        .bp-lb.is-open { display: flex; }
+        .bp-lb figure { margin: 0; max-width: min(72rem, 100%); max-height: 100%; display: flex; flex-direction: column; align-items: center; }
+        .bp-lb img { max-width: 100%; max-height: calc(100vh - 9rem); border-radius: .75rem; object-fit: contain; }
+        .bp-lb figcaption { margin-top: .75rem; color: #e2e8f0; font-size: .92rem; text-align: center; }
+        .bp-lb button { position: absolute; width: 3rem; height: 3rem; border-radius: 999px; display: grid; place-items: center; background: rgba(255,255,255,.12); color: #fff; }
+        .bp-lb button:hover { background: rgba(255,255,255,.24); }
+        .bp-lb button svg { width: 1.4rem; height: 1.4rem; }
+        .bp-lb [data-lb-close] { top: .75rem; right: .75rem; }
+        .bp-lb [data-lb-prev] { left: .75rem; top: 50%; margin-top: -1.5rem; }
+        .bp-lb [data-lb-next] { right: .75rem; top: 50%; margin-top: -1.5rem; }
+        .bp-lb__n { position: absolute; bottom: 1.25rem; left: 0; right: 0; text-align: center; color: #94a3b8; font-size: .8rem; }
+        @media (max-width: 639px) { .bp-lb [data-lb-prev], .bp-lb [data-lb-next] { top: auto; bottom: .75rem; margin-top: 0; } }
         .bp-chips { display: flex; flex-wrap: wrap; gap: .5rem; }
         .bp-chip { display: inline-flex; align-items: center; gap: .45rem; padding: .5rem .8rem; border-radius: 999px; border: 1px solid #e3e9f0; background: #fff; font-size: .86rem; font-weight: 600; color: #1d3047; }
         .bp-chip svg { width: 1rem; height: 1rem; color: #13669c; }
@@ -162,14 +203,39 @@
         @endif
 
         @if($gallery->isNotEmpty())
-            <section class="bp-sec">
+            <section class="bp-sec" id="photos">
                 <p class="bp-kicker">Photos</p>
                 <h2 class="pk-h2">See the place</h2>
-                <div class="bp-gallery">
-                    @foreach($gallery as $ph)
-                        <a href="{{ $ph->url() }}" target="_blank" rel="noopener"><img src="{{ $ph->url() }}" alt="{{ $ph->caption ?: $b->name . ($b->town ? ' in ' . $b->town : '') }}" loading="lazy"></a>
+                <div class="bp-gallery" data-bp-gallery>
+                    @foreach($gallery as $gi => $ph)
+                        <a href="{{ $ph->url() }}" target="_blank" rel="noopener" data-lb="{{ $gi }}" data-caption="{{ $ph->caption }}" @class(['is-more' => $gi >= $galleryShown])><img src="{{ $ph->url() }}" alt="{{ $ph->caption ?: $b->name . ($b->town ? ' in ' . $b->town : '') }}" loading="lazy"></a>
                     @endforeach
                 </div>
+                @if($gallery->count() > $galleryShown)
+                    <button type="button" class="bp-more" data-bp-more>Show all {{ $gallery->count() }} photos</button>
+                @endif
+            </section>
+        @endif
+
+        @if($b->videos->isNotEmpty())
+            <section class="bp-sec" id="videos">
+                <p class="bp-kicker">Videos</p>
+                <h2 class="pk-h2">See it on video</h2>
+                <div class="bp-videos {{ $b->videos->count() === 1 ? 'is-one' : '' }}">
+                    @foreach($b->videos as $v)
+                        @php $vt = $v->label($b->name); @endphp
+                        <figure class="bp-vid {{ $v->vertical ? 'is-short' : '' }}">
+                            <div class="bp-vid__frame">
+                                <a href="{{ $v->watchUrl() }}" class="bp-vid__btn" data-lv-play data-src="{{ $v->embedUrl() }}" data-title="{{ $vt }}" target="_blank" rel="noopener nofollow" aria-label="Play video: {{ $vt }}">
+                                    @if($v->thumbUrl())<img src="{{ $v->thumbUrl() }}" alt="" loading="lazy" decoding="async">@endif
+                                    <span class="bp-vid__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.04-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14z"/></svg></span>
+                                </a>
+                            </div>
+                            <figcaption>{{ $vt }}@if($v->channel)<span>By {{ $v->channel }} on YouTube</span>@endif</figcaption>
+                        </figure>
+                    @endforeach
+                </div>
+                <p class="bp-note">The videos play here. Nothing loads from YouTube until you press play.</p>
             </section>
         @endif
 
@@ -246,4 +312,66 @@
 
 @push('scripts')
 <script src="{{ asset('js/rg-bz.js') }}" defer></script>
+@if($gallery->isNotEmpty() || $b->videos->isNotEmpty())
+<div class="bp-lb" data-bp-lb role="dialog" aria-modal="true" aria-label="Photos of {{ $b->name }}" hidden>
+    <button type="button" data-lb-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <button type="button" data-lb-prev aria-label="Previous photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <figure><img src="" alt=""><figcaption></figcaption></figure>
+    <button type="button" data-lb-next aria-label="Next photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    <p class="bp-lb__n"></p>
+</div>
+<script>
+(function () {
+    // the photo viewer: arrows, swipe, Esc; "Show all" opens the rest of the gallery
+    var g = document.querySelector('[data-bp-gallery]'), lb = document.querySelector('[data-bp-lb]');
+    var more = document.querySelector('[data-bp-more]');
+    if (more) more.addEventListener('click', function () { g.classList.add('is-all'); more.remove(); });
+    if (g && lb) {
+        var items = Array.prototype.slice.call(g.querySelectorAll('[data-lb]')), at = 0, img = lb.querySelector('img'), cap = lb.querySelector('figcaption'), n = lb.querySelector('.bp-lb__n'), back = null;
+        function show(i) {
+            at = (i + items.length) % items.length;
+            var a = items[at], im = a.querySelector('img');
+            img.src = a.getAttribute('href'); img.alt = im ? im.alt : '';
+            cap.textContent = a.getAttribute('data-caption') || '';
+            n.textContent = (at + 1) + ' of ' + items.length;
+        }
+        function close() { lb.classList.remove('is-open'); lb.hidden = true; document.documentElement.style.overflow = ''; if (back) back.focus(); }
+        g.addEventListener('click', function (e) {
+            var a = e.target.closest('[data-lb]');
+            if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+            e.preventDefault(); back = a;
+            show(items.indexOf(a)); lb.hidden = false; lb.classList.add('is-open'); document.documentElement.style.overflow = 'hidden';
+            lb.querySelector('[data-lb-close]').focus();
+        });
+        lb.addEventListener('click', function (e) {
+            if (e.target.closest('[data-lb-prev]')) show(at - 1);
+            else if (e.target.closest('[data-lb-next]')) show(at + 1);
+            else if (e.target.closest('[data-lb-close]') || e.target === lb) close();
+        });
+        document.addEventListener('keydown', function (e) {
+            if (lb.hidden) return;
+            if (e.key === 'Escape') close(); else if (e.key === 'ArrowLeft') show(at - 1); else if (e.key === 'ArrowRight') show(at + 1);
+        });
+        var x0 = null;
+        lb.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+        lb.addEventListener('touchend', function (e) { if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50) show(at + (dx < 0 ? 1 : -1)); x0 = null; });
+    }
+    // videos: the youtube-nocookie player replaces the thumbnail on play (same as partials/location-video)
+    if (window.__rgLv) return; window.__rgLv = 1;
+    document.addEventListener('click', function (e) {
+        var b = e.target.closest ? e.target.closest('[data-lv-play]') : null;
+        if (!b || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return;
+        e.preventDefault();
+        var f = document.createElement('iframe');
+        f.src = b.getAttribute('data-src');
+        f.title = b.getAttribute('data-title') || 'YouTube video';
+        f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        f.setAttribute('allowfullscreen', '');
+        f.referrerPolicy = 'strict-origin-when-cross-origin';
+        b.parentNode.replaceChild(f, b);
+        f.focus();
+    });
+})();
+</script>
+@endif
 @endpush

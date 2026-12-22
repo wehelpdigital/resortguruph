@@ -29,7 +29,8 @@ class BusinessPageController extends Controller
         $preview = !$b->isPublished() || !Phase::businessesOpen();
         if ($preview && !$isOwner && !$isAdmin) abort(404);
 
-        $b->load(['products' => fn ($q) => $q->orderBy('sort_order')->orderBy('id'), 'photos' => fn ($q) => $q->orderBy('sort_order')->orderBy('id')]);
+        $b->load(['products' => fn ($q) => $q->orderBy('sort_order')->orderBy('id'), 'photos' => fn ($q) => $q->orderBy('sort_order')->orderBy('id'),
+            'videos' => fn ($q) => $q->orderBy('sort_order')->orderBy('id')]);
 
         if (!$preview && !$isOwner && !Behavior::isBot($request->userAgent()) && !Behavior::heatmapMode($request)) {
             $this->countView($request, $b);

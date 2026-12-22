@@ -51,7 +51,7 @@ class BusinessesController extends Controller
 
     public function show(RgBusiness $business)
     {
-        $b = $business->load(['products', 'photos', 'owner']);
+        $b = $business->load(['products', 'photos', 'videos', 'owner']);
         $placements = RgBusinessPlacement::where('business_id', $b->id)->orderByRaw("CASE status WHEN 'active' THEN 0 ELSE 1 END")
             ->orderBy('target_type')->orderByDesc('score')->get();
         $report = BusinessStats::report([$b->id], 30);

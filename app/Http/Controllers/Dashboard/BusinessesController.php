@@ -8,12 +8,14 @@ use App\Models\RgBusiness;
 use App\Models\RgBusinessPhoto;
 use App\Models\RgBusinessPlacement;
 use App\Models\RgBusinessProduct;
+use App\Models\RgBusinessVideo;
 use App\Services\AxisEvents;
 use App\Services\BusinessCheck;
 use App\Services\BusinessPublisher;
 use App\Services\BusinessRecs;
 use App\Services\BusinessStats;
 use App\Services\TravelGeo;
+use App\Services\YouTubeVideos;
 use App\Support\BusinessMedia;
 use App\Support\Phase;
 use Illuminate\Http\Request;
@@ -22,14 +24,31 @@ use Illuminate\Support\Facades\DB;
 use Illuminate\Validation\Rule;
 
 /**
- * Dashboard > My businesses: free business profiles (App\Models\RgBusiness). An owner adds a business, its
- * products, photos and hours; on each save the rules check runs at once and, after the response, the full
- * check (with the AI), the publishing and the AI placement (App\Services\BusinessPublisher). Placements shows
- * where it is recommended and why; Insights the visitor numbers.
+ * Dashboard > My businesses: free business profiles (App\Models\RgBusiness). An owner starts a business with
+ * its name, type and town, then fills in the editor's steps (STEPS): the basics, photos and videos, location,
+ * contact, products, hours and more. On each save the rules check runs at once and, after the response, the
+ * full check (with the AI), the publishing and the AI placement (App\Services\BusinessPublisher). Photos, the
+ * logo and YouTube videos save on their own (JSON endpoints below) and answer with the business's state, so
+ * the editor's checklist follows along. Placements shows where it is recommended and why; Insights the numbers.
  */
 class BusinessesController extends Controller
 {
-    public const MAX_PHOTOS = 12;
+    public const MAX_PHOTOS = 40;
+
+    public const MAX_VIDEOS = 10;
+
+    /** The editor's steps, in order (the URL fragment opens one). */
+    public const STEPS = [
+        'basics' => 'The basics',
+        'media' => 'Photos and videos',
+        'location' => 'Location',
+        'contact' => 'Contact',
+        'products' => 'Products and services',
+        'more' => 'Hours and more',
+    ];
+
+    /** The step of each BusinessCheck::missing() key. */
+    public const MISSING_STEP = ['name' => 'basics', 'type' => 'basics', 'short_description' => 'basics', 'description' => 'basics', 'photos' => 'media', 'town' => 'location', 'contact' => 'contact'];
 
     private function open(): void
     {
@@ -42,10 +61,10 @@ class BusinessesController extends Controller
         return $b;
     }
 
-    public function index()
+    public function index(BusinessCheck $check)
     {
         $this->open();
-        $businesses = RgBusiness::where('owner_id', Auth::id())->withCount(['products', 'photos'])
+        $businesses = RgBusiness::where('owner_id', Auth::id())->withCount(['products', 'photos', 'videos'])
             ->withCount(['placements as page_placements' => fn ($q) => $q->where('target_type', 'page')->where('status', 'active')])
             ->withCount(['placements as trip_placements' => fn ($q) => $q->where('target_type', 'trip')->where('status', 'active')])
             ->orderByDesc('updated_at')->get();
@@ -54,13 +73,15 @@ class BusinessesController extends Controller
             ->where('day', '>=', now()->subDays(29)->toDateString())
             ->selectRaw('business_id, SUM(impressions) as impressions, SUM(clicks) as clicks, SUM(page_views) as page_views')
             ->groupBy('business_id')->get()->keyBy('business_id') : collect();
-        return view('dashboard.businesses.index', compact('businesses', 'report', 'per'));
+        $left = [];
+        foreach ($businesses as $b) $left[$b->id] = self::stepsLeft($check->missing($b));
+        return view('dashboard.businesses.index', compact('businesses', 'report', 'per', 'left'));
     }
 
     public function create(TravelGeo $geo)
     {
         $this->open();
-        return view('dashboard.businesses.form', ['business' => null] + $this->formData($geo));
+        return view('dashboard.businesses.start', $this->formData($geo));
     }
 
     public function store(Request $request, TravelGeo $geo, BusinessCheck $check)
@@ -80,14 +101,17 @@ class BusinessesController extends Controller
         RgAuditLog::record('business_created', ['target_type' => 'business', 'target_id' => $b->id]);
         AxisEvents::forBusiness('business.created', $b->fresh());
         $res = $this->afterSave($b, $check);
-        return redirect()->route('dashboard.businesses.edit', $b)->with('flash', $this->savedMessage($res, true));
+        $next = self::stepsLeft($res['missing'])[0] ?? 'media';
+        return redirect()->to(route('dashboard.businesses.edit', $b) . '#' . $next)->with('flash', $this->savedMessage($res, true));
     }
 
-    public function edit(RgBusiness $business, TravelGeo $geo)
+    public function edit(RgBusiness $business, TravelGeo $geo, BusinessCheck $check)
     {
         $this->open();
-        $b = $this->mine($business)->load(['products', 'photos']);
-        return view('dashboard.businesses.form', ['business' => $b, 'notes' => BusinessCheck::notes($b)] + $this->formData($geo));
+        $b = $this->mine($business)->load(['products', 'photos', 'videos']);
+        $missing = $check->missing($b);
+        return view('dashboard.businesses.form', ['business' => $b, 'notes' => BusinessCheck::notes($b), 'missing' => $missing,
+            'left' => self::stepsLeft($missing)] + $this->formData($geo));
     }
 
     public function update(Request $request, RgBusiness $business, TravelGeo $geo, BusinessCheck $check)
@@ -101,7 +125,10 @@ class BusinessesController extends Controller
         $b->touch();
         RgAuditLog::record('business_updated', ['target_type' => 'business', 'target_id' => $b->id]);
         $res = $this->afterSave($b, $check);
-        return redirect()->route('dashboard.businesses.edit', $b)->with('flash', $this->savedMessage($res, false));
+        // "Save and continue" names the next step; "Save changes" stays on the step it was pressed on
+        $step = (string) $request->input('_next', $request->input('_step', ''));
+        return redirect()->to(route('dashboard.businesses.edit', $b) . (isset(self::STEPS[$step]) ? '#' . $step : ''))
+            ->with('flash', $this->savedMessage($res, false));
     }
 
     /** "Check again": the full check (with the AI) and the placement now, not after the response. */
@@ -119,9 +146,11 @@ class BusinessesController extends Controller
         $b = $this->mine($business);
         foreach ($b->photos as $p) BusinessMedia::delete($p->path);
         foreach ($b->products as $p) BusinessMedia::delete($p->photo_path);
+        foreach ($b->videos as $v) BusinessMedia::delete($v->thumb_path);
         BusinessMedia::delete($b->logo_path);
         DB::transaction(function () use ($b) {
             RgBusinessPhoto::where('business_id', $b->id)->delete();
+            RgBusinessVideo::where('business_id', $b->id)->delete();
             RgBusinessProduct::where('business_id', $b->id)->delete();
             RgBusinessPlacement::where('business_id', $b->id)->delete();
             DB::table('rg_business_stats')->where('business_id', $b->id)->delete();
@@ -160,6 +189,153 @@ class BusinessesController extends Controller
         return view('dashboard.businesses.insights', compact('businesses', 'days', 'one', 'report', 'pageTitles'));
     }
 
+    // ---- photos, logo and videos: each change saves at once and answers with the business's state (JSON) ----
+
+    public function photoStore(Request $request, RgBusiness $business, BusinessCheck $check)
+    {
+        $this->open();
+        $b = $this->mine($business);
+        $request->validate(['photo' => 'required|file|image|mimes:jpg,jpeg,png,webp,gif|max:8192'], [
+            'photo.required' => 'Pick a photo to add.',
+            'photo.uploaded' => 'That photo did not upload. Try a smaller one.',
+            'photo.image' => 'That file is not a photo. Use a JPG, PNG or WebP picture.',
+            'photo.mimes' => 'Use a JPG, PNG or WebP picture.',
+            'photo.max' => 'That photo is over 8 MB. Pick a smaller one.',
+        ]);
+        $count = RgBusinessPhoto::where('business_id', $b->id)->count();
+        if ($count >= self::MAX_PHOTOS) {
+            return response()->json(['message' => 'You have ' . self::MAX_PHOTOS . ' photos, the most a page can have. Remove one to add another.'], 422);
+        }
+        $p = RgBusinessPhoto::create([
+            'business_id' => $b->id,
+            'path' => BusinessMedia::store($request->file('photo'), 'business-media/' . $b->id),
+            'sort_order' => (int) RgBusinessPhoto::where('business_id', $b->id)->max('sort_order') + 1,
+        ]);
+        if ($count === 0) RgAuditLog::record('business_photos_added', ['target_type' => 'business', 'target_id' => $b->id]);
+        return response()->json(['photo' => self::photoJson($p)] + $this->mediaChanged($b, $check));
+    }
+
+    public function photoUpdate(Request $request, RgBusiness $business, int $photo)
+    {
+        $this->open();
+        $b = $this->mine($business);
+        $p = RgBusinessPhoto::where('business_id', $b->id)->findOrFail($photo);
+        $v = $request->validate(['caption' => 'nullable|string|max:200']);
+        $p->update(['caption' => self::text($v['caption'] ?? null)]);
+        return response()->json(['photo' => self::photoJson($p)]);
+    }
+
+    public function photoDestroy(RgBusiness $business, int $photo, BusinessCheck $check)
+    {
+        $this->open();
+        $b = $this->mine($business);
+        $p = RgBusinessPhoto::where('business_id', $b->id)->findOrFail($photo);
+        BusinessMedia::delete($p->path);
+        $p->delete();
+        return response()->json($this->mediaChanged($b, $check));
+    }
+
+    public function photoOrder(Request $request, RgBusiness $business, BusinessCheck $check)
+    {
+        $this->open();
+        $b = $this->mine($business);
+        $ids = $this->orderIds($request);
+        $photos = RgBusinessPhoto::where('business_id', $b->id)->get()->keyBy('id');
+        $n = 0;
+        foreach ($ids as $id) if ($p = $photos[$id] ?? null) $p->update(['sort_order' => ++$n]);
+        // photos the list did not name keep their place after the named ones
+        foreach ($photos->sortBy('sort_order') as $p) if (!in_array($p->id, $ids, true)) $p->update(['sort_order' => ++$n]);
+        return response()->json($this->mediaChanged($b, $check));
+    }
+
+    public function logoStore(Request $request, RgBusiness $business, BusinessCheck $check)
+    {
+        $this->open();
+        $b = $this->mine($business);
+        $request->validate(['logo' => 'required|file|image|mimes:jpg,jpeg,png,webp,gif|max:4096'], [
+            'logo.uploaded' => 'The logo did not upload. Try a smaller file.',
+            'logo.image' => 'That file is not a picture. Use a JPG, PNG or WebP file.',
+            'logo.mimes' => 'Use a JPG, PNG or WebP file.',
+            'logo.max' => 'The logo is over 4 MB. Pick a smaller file.',
+        ]);
+        BusinessMedia::delete($b->logo_path);
+        $b->forceFill(['logo_path' => BusinessMedia::store($request->file('logo'), 'business-media/' . $b->id, 800)])->save();
+        return response()->json(['logo' => $b->logoUrl()] + $this->mediaChanged($b, $check));
+    }
+
+    public function logoDestroy(RgBusiness $business, BusinessCheck $check)
+    {
+        $this->open();
+        $b = $this->mine($business);
+        BusinessMedia::delete($b->logo_path);
+        $b->forceFill(['logo_path' => null])->save();
+        return response()->json(['logo' => null] + $this->mediaChanged($b, $check));
+    }
+
+    /** Add a YouTube video from its link: checked with YouTube (it must play on other sites), thumbnail copied. */
+    public function videoStore(Request $request, RgBusiness $business, YouTubeVideos $youtube, BusinessCheck $check)
+    {
+        $this->open();
+        $b = $this->mine($business);
+        $request->validate(['url' => 'required|string|max:500'], ['url.required' => 'Paste the link to a YouTube video.']);
+        $fail = fn (string $m) => response()->json(['message' => $m, 'errors' => ['url' => [$m]]], 422);
+        $parsed = RgBusinessVideo::parse($request->input('url'));
+        if (!$parsed) return $fail('That is not a YouTube video link. Copy it from the Share button on YouTube, like https://youtu.be/... or https://www.youtube.com/watch?v=...');
+        [$id, $short] = $parsed;
+        if (RgBusinessVideo::where('business_id', $b->id)->where('video_id', $id)->exists()) return $fail('That video is already on your page.');
+        if (RgBusinessVideo::where('business_id', $b->id)->count() >= self::MAX_VIDEOS) {
+            return $fail('You have ' . self::MAX_VIDEOS . ' videos, the most a page can have. Remove one to add another.');
+        }
+        $info = $youtube->lookup($id);
+        if (!$info['ok']) return $fail($info['error']);
+        $v = RgBusinessVideo::create([
+            'business_id' => $b->id,
+            'video_id' => $id,
+            'title' => $info['title'],
+            'channel' => $info['channel'],
+            'vertical' => $short || $info['vertical'] === true,
+            'thumb_path' => $youtube->thumbnail($id, 'business-media/' . $b->id . '/videos'),
+            'sort_order' => (int) RgBusinessVideo::where('business_id', $b->id)->max('sort_order') + 1,
+        ]);
+        RgAuditLog::record('business_video_added', ['target_type' => 'business', 'target_id' => $b->id, 'meta' => ['video' => $id]]);
+        return response()->json(['video' => self::videoJson($v)] + $this->mediaChanged($b, $check));
+    }
+
+    public function videoUpdate(Request $request, RgBusiness $business, int $video, BusinessCheck $check)
+    {
+        $this->open();
+        $b = $this->mine($business);
+        $v = RgBusinessVideo::where('business_id', $b->id)->findOrFail($video);
+        $data = $request->validate(['title' => 'nullable|string|max:200']);
+        $title = self::text($data['title'] ?? null);
+        if ($title === $v->title) return response()->json(['video' => self::videoJson($v)]);
+        $v->update(['title' => $title]);
+        // the title is part of what the check reads
+        return response()->json(['video' => self::videoJson($v)] + $this->mediaChanged($b, $check));
+    }
+
+    public function videoDestroy(RgBusiness $business, int $video, BusinessCheck $check)
+    {
+        $this->open();
+        $b = $this->mine($business);
+        $v = RgBusinessVideo::where('business_id', $b->id)->findOrFail($video);
+        BusinessMedia::delete($v->thumb_path);
+        $v->delete();
+        return response()->json($this->mediaChanged($b, $check));
+    }
+
+    public function videoOrder(Request $request, RgBusiness $business)
+    {
+        $this->open();
+        $b = $this->mine($business);
+        $ids = $this->orderIds($request);
+        $videos = RgBusinessVideo::where('business_id', $b->id)->get()->keyBy('id');
+        $n = 0;
+        foreach ($ids as $id) if ($v = $videos[$id] ?? null) $v->update(['sort_order' => ++$n]);
+        foreach ($videos->sortBy('sort_order') as $v) if (!in_array($v->id, $ids, true)) $v->update(['sort_order' => ++$n]);
+        return response()->json(['ok' => true]);
+    }
+
     // ---------------------------------------------------------------------------------
 
     /** The rules check now; the full check, publishing and placement after the response. */
@@ -176,12 +352,73 @@ class BusinessesController extends Controller
         return $res + ['status' => $b->status];
     }
 
+    /**
+     * After a photo, logo or video change: the cover (first photo), the rules check and the status now; the full
+     * check after the response only when it waits for one (a new video title). Returns the state for the editor.
+     */
+    private function mediaChanged(RgBusiness $b, BusinessCheck $check): array
+    {
+        $b->refresh();
+        $was = $b->status;
+        $first = RgBusinessPhoto::where('business_id', $b->id)->orderBy('sort_order')->orderBy('id')->value('path');
+        $coverChanged = $first !== $b->cover_path;
+        $b->forceFill(['cover_path' => $first])->save();
+        $res = $check->run($b, false);
+        app(BusinessPublisher::class)->applyStatus($b, $res);
+        if ($coverChanged && $b->status === 'published' && $was === 'published') BusinessRecs::flush();
+        if (!empty($res['pending']) || ($b->status === 'published' && $was !== 'published')) {
+            $id = $b->id;
+            \Illuminate\Support\defer(function () use ($id) {
+                if ($fresh = RgBusiness::find($id)) app(BusinessPublisher::class)->refresh($fresh);
+            });
+        }
+        return [
+            'status' => $b->status,
+            'went_live' => $was !== 'published' && $b->status === 'published',
+            'pending' => !empty($res['pending']),
+            'missing' => $res['missing'],
+            'left' => self::stepsLeft($res['missing']),
+            'cover' => $b->coverUrl(),
+            'photos' => RgBusinessPhoto::where('business_id', $b->id)->count(),
+            'videos' => RgBusinessVideo::where('business_id', $b->id)->count(),
+        ];
+    }
+
+    /** The editor steps still needed, in step order, from BusinessCheck::missing(). */
+    public static function stepsLeft(array $missing): array
+    {
+        $left = [];
+        foreach (array_keys($missing) as $k) if (isset(self::MISSING_STEP[$k])) $left[self::MISSING_STEP[$k]] = true;
+        return array_values(array_filter(array_keys(self::STEPS), fn ($s) => isset($left[$s])));
+    }
+
+    public static function photoJson(RgBusinessPhoto $p): array
+    {
+        return ['id' => $p->id, 'url' => $p->url(), 'caption' => (string) $p->caption];
+    }
+
+    public static function videoJson(RgBusinessVideo $v): array
+    {
+        return ['id' => $v->id, 'video_id' => $v->video_id, 'title' => (string) $v->title, 'channel' => (string) $v->channel,
+            'vertical' => (bool) $v->vertical, 'thumb' => $v->thumbUrl(), 'watch' => $v->watchUrl(), 'embed' => $v->embedUrl()];
+    }
+
+    /** @return int[] the ids of an "ids" list (array or comma string), in order, at most 100 */
+    private function orderIds(Request $request): array
+    {
+        $raw = $request->input('ids', []);
+        if (is_string($raw)) $raw = explode(',', $raw);
+        return array_slice(array_values(array_unique(array_filter(array_map('intval', (array) $raw)))), 0, 100);
+    }
+
     private function savedMessage(array $res, bool $new): string
     {
         $saved = $new ? 'Your business is saved.' : 'Saved.';
         if (($res['status'] ?? '') === 'hidden') return $saved . ' It is hidden by our team, so it does not show on the site. Contact us if you think this is a mistake.';
-        if ($res['missing'] || $res['problems']) return $saved . ' A few things are still needed before it can go live: see the checklist below.';
-        if (!empty($res['pending'])) return $saved . ' We are checking it now; it goes live in a minute or two when everything looks right.';
+        if ($new && $res['missing']) return $saved . ' Now fill in the steps below.';
+        if ($res['problems']) return $saved . ' Please fix what is listed below.';
+        if ($res['missing']) return $saved;
+        if (!empty($res['pending'])) return $saved; // the status line says it is being checked
         return $saved . ' It is live, and we are placing it on the guides near you.';
     }
 

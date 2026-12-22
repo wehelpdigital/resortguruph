@@ -39,7 +39,8 @@ class BusinessCheck
     {
         $text = implode("\n", array_filter([(string) $b->name, (string) $b->short_description, (string) $b->description]));
         $products = $b->products()->pluck('name')->implode("\n");
-        $all = $text . "\n" . $products;
+        $videos = self::videoTitles($b);
+        $all = $text . "\n" . $products . "\n" . implode("\n", $videos);
         $out = [];
         if (preg_match(self::SPAM, $all)) $out[] = 'Some words in your profile look like advertising for something other than a local business. Describe what travelers can buy, eat, book or see.';
         if (preg_match(self::JUNK, $text)) $out[] = 'Part of the text looks like placeholder or test text. Replace it with a real description.';
@@ -59,7 +60,20 @@ class BusinessCheck
     /** sha1 of everything the check reads. */
     public static function hash(RgBusiness $b): string
     {
-        return sha1(json_encode([$b->name, $b->type, $b->short_description, $b->description, $b->products()->pluck('name')->all()]));
+        $read = [$b->name, $b->type, $b->short_description, $b->description, $b->products()->pluck('name')->all()];
+        // video titles only when there are videos, so the profiles checked before videos keep their answer
+        if ($videos = self::videoTitles($b)) $read[] = $videos;
+        return sha1(json_encode($read));
+    }
+
+    /** The titles of the business's videos (the owner's or YouTube's). */
+    public static function videoTitles(RgBusiness $b): array
+    {
+        try {
+            return $b->videos()->whereNotNull('title')->pluck('title')->all();
+        } catch (\Throwable $e) {
+            return []; // rg_business_videos not migrated yet
+        }
     }
 
     /**
@@ -118,6 +132,6 @@ class BusinessCheck
             'place' => implode(', ', array_filter([$b->barangay, $b->town, $b->province])),
             'products' => $b->products()->limit(30)->get(['name', 'description'])->map(fn ($p) => trim($p->name . ($p->description ? ': ' . mb_substr($p->description, 0, 160) : '')))->all(),
             'amenities' => array_values(array_intersect_key(RgBusiness::AMENITIES, array_flip((array) $b->amenities))),
-        ];
+        ] + (($videos = self::videoTitles($b)) ? ['video_titles' => array_slice($videos, 0, 10)] : []);
     }
 }

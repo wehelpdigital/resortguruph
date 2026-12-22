@@ -48,7 +48,7 @@ class CloudSyncDb extends Command
      */
     private const NEVER = ['rg_owners', 'rg_password_reset_tokens', 'rg_bh_sessions', 'rg_bh_views', 'rg_bh_clicks', 'rg_bh_events',
         // business profiles written by owners and visitors in production (Dashboard > My businesses, /bz/b)
-        'rg_businesses', 'rg_business_products', 'rg_business_photos', 'rg_business_placements', 'rg_business_stats',
+        'rg_businesses', 'rg_business_products', 'rg_business_photos', 'rg_business_videos', 'rg_business_placements', 'rg_business_stats',
         // events for btc-check, sent and retried from production (rg:forward-events)
         'rg_axis_events'];
 

@@ -3,11 +3,15 @@
 namespace App\Http\Controllers\Dashboard;
 
 use App\Http\Controllers\Controller;
+use App\Models\RgBusiness;
 use App\Models\RgGpLedger;
 use App\Models\RgGpTopup;
 use App\Models\RgResort;
 use App\Models\RgTrip;
 use App\Models\RgTripItem;
+use App\Services\BusinessCheck;
+use App\Services\BusinessStats;
+use App\Support\Phase;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\DB;
 
@@ -28,8 +32,20 @@ class DashboardController extends Controller
             'shared' => RgTrip::where('owner_id', $owner->id)->where('is_public', true)->count(),
         ];
 
-        $data = compact('owner', 'traveler', 'trips', 'tripStats');
+        // the paid listing tools (resorts, bids, Gold Points) while those are open, or for accounts that already use them
+        $listingTools = !$traveler && (Phase::listingsOpen() || !Phase::businessesOpen() || $owner->resorts()->exists());
+        $data = compact('owner', 'traveler', 'trips', 'tripStats', 'listingTools');
         if ($traveler) return view('dashboard.index', $data);
+
+        // a business account while the free business profiles are open: its businesses first
+        if (!$listingTools) {
+            $businesses = RgBusiness::where('owner_id', $owner->id)->withCount(['photos', 'videos', 'products'])->orderByDesc('updated_at')->get();
+            $check = app(BusinessCheck::class);
+            $left = [];
+            foreach ($businesses as $b) $left[$b->id] = BusinessesController::stepsLeft($check->missing($b));
+            $report = $businesses->isNotEmpty() ? BusinessStats::report($businesses->pluck('id')->all(), 30) : null;
+            return view('dashboard.index', $data + ['businesses' => $businesses, 'left' => $left, 'bizTotals' => $report['totals'] ?? null]);
+        }
 
         // business
         $resorts = RgResort::where('owner_id', $owner->id)->orderByDesc('updated_at')->get();

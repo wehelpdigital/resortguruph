@@ -29,6 +29,30 @@ final class BusinessMedia
         return $path;
     }
 
+    /** Image bytes (a video thumbnail) stored as a JPEG of at most $max px on the long side; null when they are not an image. */
+    public static function putImage(string $bytes, string $dir, int $max = 1280): ?string
+    {
+        $info = @getimagesizefromstring($bytes);
+        if (!$info || $info[0] < 2 || $info[1] < 2) return null;
+        if (function_exists('imagecreatefromstring') && ($img = @imagecreatefromstring($bytes))) {
+            $w = imagesx($img);
+            $h = imagesy($img);
+            $scale = min(1, $max / max($w, $h));
+            $out = imagecreatetruecolor(max(1, (int) round($w * $scale)), max(1, (int) round($h * $scale)));
+            imagecopyresampled($out, $img, 0, 0, 0, 0, imagesx($out), imagesy($out), $w, $h);
+            ob_start();
+            imagejpeg($out, null, 82);
+            $bytes = (string) ob_get_clean();
+            imagedestroy($img);
+            imagedestroy($out);
+        } elseif (($info['mime'] ?? '') !== 'image/jpeg') {
+            return null;
+        }
+        $path = trim($dir, '/') . '/' . Str::random(40) . '.jpg';
+        Storage::disk((string) config('filesystems.media_disk', 'public'))->put($path, $bytes, 'public');
+        return $path;
+    }
+
     public static function delete(?string $path): void
     {
         if (!$path || preg_match('~^https?://~i', $path)) return;

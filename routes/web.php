@@ -167,6 +167,19 @@ Route::middleware('auth')->prefix('dashboard')->name('dashboard.')->group(functi
     Route::post('/businesses/{business}/check', [\App\Http\Controllers\Dashboard\BusinessesController::class, 'check'])->middleware('throttle:10,1')->name('businesses.check');
     Route::delete('/businesses/{business}', [\App\Http\Controllers\Dashboard\BusinessesController::class, 'destroy'])->name('businesses.destroy');
     Route::get('/businesses/{business}/placements', [\App\Http\Controllers\Dashboard\BusinessesController::class, 'placements'])->name('businesses.placements');
+    // photos, logo and YouTube videos save on their own from the editor (JSON)
+    Route::middleware('throttle:120,1')->controller(\App\Http\Controllers\Dashboard\BusinessesController::class)->group(function () {
+        Route::post('/businesses/{business}/photos', 'photoStore')->name('businesses.photos.store');
+        Route::post('/businesses/{business}/photos/order', 'photoOrder')->name('businesses.photos.order');
+        Route::patch('/businesses/{business}/photos/{photo}', 'photoUpdate')->whereNumber('photo')->name('businesses.photos.update');
+        Route::delete('/businesses/{business}/photos/{photo}', 'photoDestroy')->whereNumber('photo')->name('businesses.photos.destroy');
+        Route::post('/businesses/{business}/logo', 'logoStore')->name('businesses.logo.store');
+        Route::delete('/businesses/{business}/logo', 'logoDestroy')->name('businesses.logo.destroy');
+        Route::post('/businesses/{business}/videos', 'videoStore')->middleware('throttle:30,1')->name('businesses.videos.store');
+        Route::post('/businesses/{business}/videos/order', 'videoOrder')->name('businesses.videos.order');
+        Route::patch('/businesses/{business}/videos/{video}', 'videoUpdate')->whereNumber('video')->name('businesses.videos.update');
+        Route::delete('/businesses/{business}/videos/{video}', 'videoDestroy')->whereNumber('video')->name('businesses.videos.destroy');
+    });
     Route::get('/business-insights', [\App\Http\Controllers\Dashboard\BusinessesController::class, 'insights'])->name('businesses.insights');
     // the local businesses the trip builder offers for a province
     Route::get('/trips-plan/businesses', [\App\Http\Controllers\Dashboard\TripsController::class, 'businesses'])->middleware('throttle:120,1')->name('trips.plan.businesses');

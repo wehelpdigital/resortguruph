@@ -5,6 +5,8 @@
 @section('content')
 @php
     $first = \Illuminate\Support\Str::of($owner->name)->before(' ');
+    // a business account while the free business profiles are open (no paid listing tools): its businesses first
+    $biz = !$traveler && empty($listingTools);
     $card = 'd-card p-5';
     $stat = function ($label, $value, $sub, $tone, $icon) {
         $tones = ['coral' => 'bg-coral-50 text-coral-600', 'brand' => 'bg-brand-50 text-brand-700', 'amber' => 'bg-amber-50 text-amber-700', 'emerald' => 'bg-emerald-50 text-emerald-700'];
@@ -28,11 +30,12 @@
 <div class="flex flex-wrap items-end justify-between gap-4">
     <div>
         <h2 class="text-2xl md:text-3xl font-extrabold text-ink-900">Welcome back, {{ $first }}</h2>
-        <p class="mt-1 text-sm text-slate-600">{{ $traveler ? 'Your trips and saved places in one place.' : 'Your resorts, listings, Gold Points and trips at a glance.' }}</p>
+        <p class="mt-1 text-sm text-slate-600">{{ $traveler ? 'Your trips and saved places in one place.' : ($biz ? 'Your businesses and trips at a glance.' : 'Your resorts, listings, Gold Points and trips at a glance.') }}</p>
     </div>
     <div class="flex flex-wrap gap-2">
         <a href="{{ route('dashboard.trips.create') }}" class="d-btn d-btn--ghost">Plan a trip</a>
-        @unless($traveler)<a href="{{ route('dashboard.resorts.create') }}" class="d-btn d-btn--coral">Add a resort</a>@endunless
+        @if($biz)<a href="{{ route('dashboard.businesses.create') }}" class="d-btn d-btn--coral">Add a business</a>
+        @elseif(!$traveler)<a href="{{ route('dashboard.resorts.create') }}" class="d-btn d-btn--coral">Add a resort</a>@endif
     </div>
 </div>
 
@@ -43,6 +46,12 @@
         {!! $stat('Places saved', number_format($tripStats['saved']), '', 'brand', $i['pin']) !!}
         {!! $stat('Days planned', number_format($tripStats['days']), '', 'amber', $i['cal']) !!}
         {!! $stat('Shared trips', number_format($tripStats['shared']), '', 'emerald', $i['share']) !!}
+    @elseif($biz)
+        @php $bt = $bizTotals ?? ['impressions' => 0, 'clicks' => 0, 'page_views' => 0, 'contacts' => 0, 'ctr' => 0]; @endphp
+        {!! $stat('Times shown', number_format($bt['impressions']), 'Last 30 days, on guides and the trip planner', 'brand', $i['eye']) !!}
+        {!! $stat('Clicks', number_format($bt['clicks']), $bt['impressions'] ? $bt['ctr'] . '% of the times shown' : 'Last 30 days', 'coral', $i['pin']) !!}
+        {!! $stat('Page views', number_format($bt['page_views']), 'Your business pages', 'amber', $i['share']) !!}
+        {!! $stat('Contacts', number_format($bt['contacts']), 'Calls, messages, website, directions', 'emerald', $i['clock']) !!}
     @else
         {!! $stat('Published resorts', $status['published'], $status['draft'] ? $status['draft'] . ' draft' . ($status['draft'] === 1 ? '' : 's') : ($resorts->isEmpty() ? 'Add your first resort' : 'No drafts waiting'), 'emerald', $i['bed']) !!}
         {!! $stat('Waiting for review', $status['pending_review'], 'Our team checks new listings', 'amber', $i['clock']) !!}
@@ -53,6 +62,9 @@
 
 <div class="mt-6 grid gap-6 xl:grid-cols-[minmax(0,1fr)_22rem] items-start">
     <div class="space-y-6">
+        @if($biz)
+            @include('dashboard.home-businesses')
+        @endif
         {{-- ============ trips ============ --}}
         <section class="{{ $card }}">
             <div class="flex items-center justify-between gap-3">
@@ -77,7 +89,7 @@
             @endif
         </section>
 
-        @unless($traveler)
+        @if(!$traveler && !$biz)
             {{-- ============ listings ============ --}}
             <section class="{{ $card }}">
                 <div class="flex items-center justify-between gap-3">
@@ -129,7 +141,7 @@
                     </ul>
                 @endif
             </section>
-        @endunless
+        @endif
     </div>
 
     {{-- ============ side ============ --}}
@@ -150,6 +162,25 @@
                     <li><a href="{{ route('travel.show', 'philippines-visa-requirements') }}" class="font-semibold text-brand-700 hover:underline">Visa and entry rules</a></li>
                     <li><a href="{{ route('travel.show', 'filipino-phrases-and-etiquette') }}" class="font-semibold text-brand-700 hover:underline">Phrases and etiquette</a></li>
                     <li><a href="{{ route('fiestas.index') }}" class="font-semibold text-brand-700 hover:underline">Festivals by month</a></li>
+                </ul>
+            </section>
+        @elseif($biz)
+            <section class="d-card p-5 bg-[#0b1b2b] text-white border-0">
+                <p class="text-xs font-extrabold uppercase tracking-[.16em] text-amber-300">How it works</p>
+                <ol class="mt-3 space-y-3 text-sm text-white/85">
+                    <li><strong class="text-white">1. Fill in your page.</strong> A description, photos, videos and how to reach you.</li>
+                    <li><strong class="text-white">2. We check it.</strong> It goes live in a minute or two.</li>
+                    <li><strong class="text-white">3. Travelers find you.</strong> On the guides for your area and in the trip planner. It is free.</li>
+                </ol>
+                <a href="{{ route('dashboard.businesses.index') }}" class="d-btn d-btn--coral w-full mt-5">My businesses</a>
+            </section>
+            <section class="d-card p-5 text-sm">
+                <h3 class="font-extrabold text-ink-900">Tips for a page people trust</h3>
+                <ul class="mt-3 space-y-2 text-slate-700 list-disc pl-5">
+                    <li>Add 6 or more photos: the front, inside, your best sellers.</li>
+                    <li>Add a short YouTube video walking through the place.</li>
+                    <li>List what you sell, with a photo for each.</li>
+                    <li>Keep your hours and phone number up to date.</li>
                 </ul>
             </section>
         @else

@@ -91,6 +91,11 @@ class RgBusiness extends Model
         return $this->hasMany(RgBusinessPhoto::class, 'business_id')->orderBy('sort_order')->orderBy('id');
     }
 
+    public function videos()
+    {
+        return $this->hasMany(RgBusinessVideo::class, 'business_id')->orderBy('sort_order')->orderBy('id');
+    }
+
     public function placements()
     {
         return $this->hasMany(RgBusinessPlacement::class, 'business_id');

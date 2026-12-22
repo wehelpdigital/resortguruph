@@ -92,6 +92,17 @@
                     @foreach($b->photos as $ph)<a href="{{ $ph->url() }}" target="_blank" class="block aspect-square rounded-lg overflow-hidden bg-slate-100"><img src="{{ $ph->url() }}" alt="{{ $ph->caption ?: $b->name }}" class="w-full h-full object-cover"></a>@endforeach
                 </div>
             @endif
+            @if($b->videos->isNotEmpty())
+                <h3 class="font-bold text-ink-900 mt-4 mb-2 text-sm">Videos ({{ $b->videos->count() }})</h3>
+                <ul class="grid sm:grid-cols-2 gap-2">
+                    @foreach($b->videos as $v)
+                        <li class="flex items-center gap-3 rounded-lg border border-slate-200 p-2">
+                            <a href="{{ $v->watchUrl() }}" target="_blank" rel="noopener" class="w-24 aspect-video rounded overflow-hidden bg-slate-800 shrink-0">@if($v->thumbUrl())<img src="{{ $v->thumbUrl() }}" alt="" class="w-full h-full object-cover">@endif</a>
+                            <div class="min-w-0 text-sm"><a href="{{ $v->watchUrl() }}" target="_blank" rel="noopener" class="font-semibold text-ink-900 hover:underline line-clamp-2">{{ $v->label($b->name) }}</a><p class="text-xs text-slate-500">{{ $v->channel ?: 'YouTube' }}{{ $v->vertical ? ' · Short' : '' }}</p></div>
+                        </li>
+                    @endforeach
+                </ul>
+            @endif
         </div>
     </div>
 
