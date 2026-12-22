@@ -40,6 +40,17 @@ return Application::configure(basePath: dirname(__DIR__))
                 ->where('report', '[a-z]+')
                 ->middleware('throttle:120,1')
                 ->name('behavior.api');
+            // The member accounts for the btc-check admin (TouristGuidePh > Clients): list, details, the account
+            // type (regular client, store owner, admin), status and password. Same key as /bh/api.
+            Route::middleware('throttle:120,1')->prefix('axis/api/accounts')->name('axis.accounts.')
+                ->controller(\App\Http\Controllers\AxisAccountsApiController::class)->group(function () {
+                    Route::get('/', 'index')->name('index');
+                    Route::post('/', 'store')->name('store');
+                    Route::get('/{id}', 'show')->whereNumber('id')->name('show');
+                    Route::post('/{id}', 'update')->whereNumber('id')->name('update');
+                    Route::post('/{id}/role', 'role')->whereNumber('id')->name('role');
+                    Route::post('/{id}/password', 'password')->whereNumber('id')->name('password');
+                });
         },
     )
     ->withMiddleware(function (Middleware $middleware): void {
