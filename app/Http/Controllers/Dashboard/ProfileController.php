@@ -33,14 +33,20 @@ class ProfileController extends Controller
         return back()->with('flash', 'Profile updated.');
     }
 
-    /** A traveler account switches on the business tools (resorts, listings, Gold Points). */
+    /** A traveler account switches on the business tools (free business profiles; resorts and listings while those are open). */
     public function enableBusiness()
     {
-        // self-serve listings are not open yet: business owners use the inquiry form
-        if (!\App\Support\Phase::listingsOpen()) return redirect()->route('business.inquiry');
+        $businesses = \App\Support\Phase::businessesOpen();
+        // neither free profiles nor self-serve listings are open: business owners use the inquiry form
+        if (!$businesses && !\App\Support\Phase::listingsOpen()) return redirect()->route('business.inquiry');
         $owner = Auth::user();
-        $owner->forceFill(['account_type' => 'business'])->save();
+        $wasTraveler = $owner->isTraveler();
+        $owner->forceFill(['account_type' => 'business', 'business_enabled_at' => $owner->business_enabled_at ?? now()])->save();
         RgAuditLog::record('owner_business_enabled');
+        if ($wasTraveler) \App\Services\AxisEvents::forAccount('account.business_enabled', $owner);
+        if ($businesses) {
+            return redirect()->route('dashboard.businesses.create')->with('flash', 'Business tools are on. Add your business: it goes live once the details are complete.');
+        }
         return redirect()->route('dashboard.resorts.create')->with('flash', 'Business tools are on. Add your first resort to get listed.');
     }
 }

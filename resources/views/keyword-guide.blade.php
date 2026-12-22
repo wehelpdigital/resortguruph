@@ -189,6 +189,7 @@
     $nav = array_filter([
         'stay-top' => $stayFirst ? $stayLabel : null,
         'overview' => 'Overview',
+        'nearby' => !empty($bizRecs) ? 'Recommended' : null,
     ] + ($spotsFirst ? ['todo' => $todoLabel] : []) + [
         'stay' => $stayFirst ? null : $stayLabel,
         'todo' => $todoLabel,
@@ -390,6 +391,9 @@
     {{-- ad: after the overview --}}
     @include('partials.ad-slot', ['format' => 'leaderboard', 'slot' => 'guide-overview', 'ad_band' => true, 'ad_class' => 'mt-12 md:mt-16'])
 </section>
+
+{{-- ============ RECOMMENDED NEAR (free business profiles placed here by the AI) ============ --}}
+@include('partials.business-recs', ['recs' => $bizRecs ?? [], 'place' => $place, 'pageId' => $page->id, 'tone' => 'sand'])
 
 {{-- ============ WHERE TO STAY / EAT (no picks yet: owner invite) ============ --}}
 @php ob_start(); @endphp

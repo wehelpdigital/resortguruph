@@ -48,8 +48,11 @@
     document.querySelectorAll('a[href="#save-trip"]').forEach(function (a) {
         // the page photo itself (rg-photo), not its 1200 x 630 share card (og:image)
         var h1 = document.querySelector('h1'), og = document.querySelector('meta[name="rg-photo"]') || document.querySelector('meta[property="og:image"]');
+        // a page can name what it is (a local business page: data-source-type="business" data-source-id="12")
+        var sid = parseInt(a.getAttribute('data-source-id') || '', 10);
         a.dataset.payload = JSON.stringify({ kind: a.getAttribute('data-kind') || 'guide', title: (h1 ? h1.textContent : document.title).trim().slice(0, 200), place: PLACE || null, province: PROV || null,
-            url: location.pathname, image: og && og.content ? og.content.replace(/^https?:\/\/[^/]+(\/storage\/)/, '$1') : null, source_type: 'custom' });
+            url: location.pathname, image: og && og.content ? og.content.replace(/^https?:\/\/[^/]+(\/storage\/)/, '$1') : null,
+            source_type: a.getAttribute('data-source-type') || 'custom', source_id: sid > 0 ? sid : null });
     });
 
     var pop = null;

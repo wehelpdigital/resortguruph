@@ -13,7 +13,7 @@ class SitemapController extends Controller
 {
     public function index()
     {
-        $xml = Cache::remember('rg.sitemap.v19.' . request()->getHost(), 3600, function () {
+        $xml = Cache::remember('rg.sitemap.v20.' . request()->getHost(), 3600, function () {
             $guideImages = $this->guideImages();
             $photo = fn ($path) => ($path = trim((string) $path)) !== '' && \App\Support\GuideHtml::usable($p = preg_match('~^(https?:)?//|^/~', $path) ? $path : '/storage/' . ltrim($path, '/')) ? [\App\Support\Img::absolute($p)] : [];
             // lastmod only where the date is real: the newest edit of what a listing page shows, a static
@@ -164,6 +164,22 @@ class SitemapController extends Controller
                     'priority' => '0.7',
                 ];
             });
+
+            // Free business profiles (App\Models\RgBusiness): published ones only; drafts and hidden ones are noindex
+            if (\App\Support\Phase::businessesOpen()) {
+                try {
+                    \App\Models\RgBusiness::published()->orderBy('id')->each(function ($b) use (&$urls, $photo) {
+                        $urls[] = [
+                            'loc' => route('business.show', $b->slug),
+                            'lastmod' => optional($b->updated_at)->toAtomString(),
+                            'priority' => '0.6',
+                            'images' => $photo($b->cover_path ?: $b->logo_path),
+                        ];
+                    });
+                } catch (\Throwable $e) {
+                    // table not migrated yet
+                }
+            }
 
             // Blog posts
             RgBlogPost::where('status', 'published')->orderBy('id')->each(function ($p) use (&$urls, $photo) {

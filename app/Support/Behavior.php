@@ -45,14 +45,14 @@ final class Behavior
         'dashboard.trips.create' => 'planner',
         'dashboard.*' => 'member',
         'about' => 'info', 'about.logo' => 'info', 'contact' => 'info', 'terms' => 'info', 'privacy' => 'info',
-        'business.inquiry' => 'business', 'partner-directory' => 'business', 'become-a-partner' => 'business', 'resort.show' => 'business',
+        'business.inquiry' => 'business', 'partner-directory' => 'business', 'become-a-partner' => 'business', 'resort.show' => 'business', 'business.show' => 'business',
         'login' => 'account', 'register' => 'account',
         'create-your-adventure' => 'landing',
         'sitemap.page' => 'info',
     ];
 
     /** Never measured: sign-in links with tokens, the admin, block previews. */
-    private const SKIP_PATHS = ['admin', 'admin/*', '_preview/*', 'password/*', 'logout'];
+    private const SKIP_PATHS = ['admin', 'admin/*', '_preview/*', 'password/*', 'logout', 'auth/*'];
 
     /** Recording is on: the live site (or RG_ANALYTICS_EVERYWHERE) and the behavior_enabled setting. */
     public static function collecting(): bool

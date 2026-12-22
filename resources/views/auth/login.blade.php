@@ -25,7 +25,9 @@
 
     @include('auth.partials.demo-logins', ['form' => 'login-form'])
 
-    <form id="login-form" action="{{ route('login.submit') }}" method="POST" class="mt-7 space-y-4">
+    <div class="mt-7">@include('auth.partials.google-button', ['area' => 'owner', 'for' => request('for') === 'business' ? 'business' : ($forTrips ? 'trips' : null)])</div>
+
+    <form id="login-form" action="{{ route('login.submit') }}" method="POST" class="{{ \App\Services\GoogleOAuth::enabled() ? '' : 'mt-7 ' }}space-y-4">
         @csrf
         <div>
             <label class="pk-label" for="login-email">Email</label>
@@ -49,5 +51,8 @@
     <p class="mt-7 text-sm text-center text-slate-600">
         New here? <a href="{{ route('register', $forTrips ? ['for' => 'trips'] : []) }}" class="text-brand-700 font-bold hover:underline">Create a free account</a>
     </p>
+    @if(\App\Support\Phase::businessesOpen())
+        <p class="mt-3 text-xs text-center text-slate-500">Own a business? <a href="{{ \App\Support\Phase::businessSignUpUrl() }}" class="font-semibold text-brand-700 hover:underline">Add it to Tourist Guide PH for free</a>.</p>
+    @endif
 @endcomponent
 @endsection

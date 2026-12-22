@@ -319,6 +319,11 @@
     .tw-tone--food .tw-group__h .tw-ticon { background: #fff3e6; color: #c2410c; } .tw-tone--sea .tw-group__h .tw-ticon { background: #e6f6fd; color: #0369a1; }
     .tw-tone--nature .tw-group__h .tw-ticon { background: #e8f8ef; color: #15803d; } .tw-tone--heritage .tw-group__h .tw-ticon { background: #f1ecfd; color: #6d28d9; }
     .tw-tone--fest .tw-group__h .tw-ticon { background: #fde8ef; color: #be123c; } .tw-tone--other .tw-group__h .tw-ticon { background: #f1f5f9; color: #475569; }
+    /* local businesses (free business profiles) offered as stops */
+    .tw-tone--biz .tw-group__h .tw-ticon { background: #fdf1ee; color: #b4361f; }
+    .tw-card__type.tw-tone--biz { background: #fdf1ee; color: #b4361f; }
+    .tw-card__img.tw-tone--biz { background: linear-gradient(135deg, #fbded7, #fde68a); }
+    .tw-pstop__img.tw-tone--biz { background: linear-gradient(135deg, #fbded7, #fde68a); }
     .tw-group__more { margin-top: .8rem; text-align: center; }
     .tw-notyet__more { grid-column: 1 / -1; text-align: center; margin-top: .25rem; }
     .tw-cards--dim .tw-card:hover { opacity: 1; filter: none; }

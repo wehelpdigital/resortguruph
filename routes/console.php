@@ -12,3 +12,10 @@ Artisan::command('inspire', function () {
 
 // visitor behavior: clicks kept 120 days, visits and page views 400 days (App\Support\Behavior)
 \Illuminate\Support\Facades\Schedule::command('rg:behavior-prune')->dailyAt('19:30')->withoutOverlapping();
+
+// account and business events (sign-ups, business profiles published or hidden) btc-check has not confirmed yet
+\Illuminate\Support\Facades\Schedule::command('rg:forward-events')->everyTenMinutes()->withoutOverlapping();
+
+// free business profiles: the AI (or the fallback rules) places each published business again every night,
+// so new keyword pages and trip-builder towns pick them up (App\Services\BusinessPlacer)
+\Illuminate\Support\Facades\Schedule::command('rg:place-businesses')->dailyAt('18:40')->withoutOverlapping();

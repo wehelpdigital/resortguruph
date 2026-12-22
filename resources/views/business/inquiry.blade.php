@@ -20,6 +20,7 @@
     'title' => 'List your business',
     'lede' => 'Run a resort, hotel, restaurant or tour? Tell us about your place and our team will get in touch about putting it on the guides for your town.',
 ])
+@include('partials.business-signup-band')
 
 <section class="bi-wrap">
     <div class="bi-grid">

@@ -4,12 +4,16 @@ namespace App\Http\Controllers\Dashboard;
 
 use App\Http\Controllers\Controller;
 use App\Models\RgAuditLog;
+use App\Models\RgBusiness;
 use App\Models\RgTrip;
 use App\Models\RgTripItem;
+use App\Services\BusinessStats;
+use App\Services\BusinessTripStops;
 use App\Services\TripAi;
 use App\Services\TravelGeo;
 use App\Services\TripPlanner;
 use App\Services\TripRecommender;
+use App\Support\Phase;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\DB;
@@ -198,6 +202,14 @@ class TripsController extends Controller
         return response()->json($rec->recommend($d['prov'], $d['base'] ?? null, $d['days'], $d['pace'] ?? 'balanced', $d['interests'] ?? [], $d['month'] ?? null, $exclude, $d['budget']));
     }
 
+    /** The local businesses (free business profiles) the builder offers as stops in a province. */
+    public function businesses(Request $request, BusinessTripStops $stops, TravelGeo $geo)
+    {
+        $prov = (string) $request->validate(['prov' => 'required|string|max:80'])['prov'];
+        abort_unless(in_array($prov, $geo->provinces(), true), 404);
+        return response()->json(['items' => $stops->cards($prov)])->header('Cache-Control', 'private, max-age=300');
+    }
+
     /** Every town a traveler can set off from, and the airports, for the builder's first step. */
     public function places(TravelGeo $geo)
     {
@@ -228,7 +240,7 @@ class TripsController extends Controller
     }
 
     /** Create the trip from the builder: the chosen places, arranged into days. */
-    public function storePlan(Request $request, TripRecommender $rec, TravelGeo $geo)
+    public function storePlan(Request $request, TripRecommender $rec, TravelGeo $geo, BusinessTripStops $stops)
     {
         $d = $this->planInput($request, $geo) + $request->validate([
             'keys' => 'required_without:route|array|max:120', 'keys.*' => 'string|max:20',
@@ -274,6 +286,14 @@ class TripsController extends Controller
                 'pace' => $d['pace'] ?? 'balanced', 'transport' => $d['transport'] ?? 'car', 'interests' => $d['interests'] ?? [],
             ]);
             $ids = $rec->applyRoute($trip, $d['prov'], $route, $d['foods'] ?? [], $d['visits'] ?? [], $d['stays'] ?? []);
+            // local businesses on the route (stop keys b{id}, App\Services\BusinessTripStops) are not known to the
+            // recommender: they are added at their place in the day, then the days are described again
+            if ($bizIds = $stops->addToTrip($trip, $d['prov'], $route, $d['visits'] ?? [])) {
+                $ids += $bizIds;
+                $moved = [];
+                foreach ($route as $di => $day) if (!empty($day['moved']) && !empty($day['night'])) $moved[$di + 1] = (string) $day['night'];
+                $rec->describeDays($trip->fresh(), $moved, 'built');
+            }
             $trip->refresh()->update(['plan_json' => array_merge((array) ($trip->plan_json ?? []), $this->tripExtras($d, $route, $ids, $geo, $base))]);
             RgAuditLog::record('trip_created', ['target_type' => 'trip', 'target_id' => $trip->id]);
             session()->flash('flash', 'Your trip is ready, day by day as you planned it. Drag anything to fine-tune it.');
@@ -281,7 +301,8 @@ class TripsController extends Controller
         }
 
         $items = $rec->itemsFromKeys($d['prov'], $d['keys'] ?? []);
-        if (!$items) return response()->json(['message' => 'Pick at least one place.'], 422);
+        $bizKeys = array_values(array_filter($d['keys'] ?? [], fn ($k) => preg_match('~^b\d+$~', (string) $k)));
+        if (!$items && !$bizKeys) return response()->json(['message' => 'Pick at least one place.'], 422);
 
         $trip = DB::transaction(function () use ($d, $base, $items) {
             $trip = RgTrip::create([
@@ -294,6 +315,11 @@ class TripsController extends Controller
             foreach ($items as $i => $it) RgTripItem::create($it + ['trip_id' => $trip->id, 'day' => 0, 'position' => $i + 1]);
             return $trip;
         });
+        // picked local businesses go in with the rest, then everything is arranged into days together
+        if ($bizKeys) {
+            $stops->addToTrip($trip, $d['prov'], [['stops' => $bizKeys]], $d['visits'] ?? []);
+            RgTripItem::where('trip_id', $trip->id)->where('source_type', 'business')->where('day', 1)->update(['day' => 0, 'position' => DB::raw('position + ' . (count($items) + 1))]);
+        }
         $res = $rec->arrangeTrip($trip);
         RgAuditLog::record('trip_created', ['target_type' => 'trip', 'target_id' => $trip->id]);
         session()->flash('flash', 'Your trip is ready. ' . ($res ? $this->arrangedMessage($res, $trip->days) : ''));
@@ -411,11 +437,23 @@ class TripsController extends Controller
             'province' => 'nullable|string|max:120',
             'url' => ['nullable', 'string', 'max:500', 'regex:~^(/|https?://)~'],
             'image' => ['nullable', 'string', 'max:500', 'regex:~^(/storage/|https?://)~'],
-            'source_type' => 'nullable|in:keyword,spot,resort,fiesta,custom',
+            'source_type' => 'nullable|in:keyword,spot,resort,fiesta,custom,business',
             'source_id' => 'nullable|integer',
             'note' => 'nullable|string|max:1000',
             'day' => 'nullable|integer|min:0|max:' . $trip->days,
         ]);
+        // a local business (its page's "Add to trip"): the item is filled from the business itself
+        $biz = null;
+        if (($d['source_type'] ?? null) === 'business') {
+            $biz = !empty($d['source_id']) && Phase::businessesOpen() ? RgBusiness::published()->find((int) $d['source_id']) : null;
+            if ($biz) {
+                $d = array_merge($d, ['kind' => $biz->tripKind(), 'title' => mb_substr($biz->name, 0, 200), 'place' => $biz->town, 'province' => $biz->province,
+                    'url' => '/business/' . $biz->slug, 'image' => RgBusiness::mediaUrl($biz->cover_path ?: $biz->logo_path)]);
+            } else {
+                $d['source_type'] = 'custom';
+                $d['source_id'] = null;
+            }
+        }
         // the same place added twice stays one item
         if (!empty($d['source_type']) && !empty($d['source_id'])) {
             $dup = RgTripItem::where('trip_id', $trip->id)->where('source_type', $d['source_type'])->where('source_id', $d['source_id'])->first();
@@ -427,7 +465,9 @@ class TripsController extends Controller
             if ($dup) return $dup;
         }
         $day = (int) ($d['day'] ?? 0);
-        return RgTripItem::create($d + ['trip_id' => $trip->id, 'day' => $day, 'position' => TripPlanner::nextPosition($trip->id, $day)]);
+        $item = RgTripItem::create($d + ['trip_id' => $trip->id, 'day' => $day, 'position' => TripPlanner::nextPosition($trip->id, $day)]);
+        if ($biz) BusinessStats::bump($biz->id, 'business', '', 'trip_adds');
+        return $item;
     }
 
     private function itemJson(RgTripItem $i): array

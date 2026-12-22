@@ -12,6 +12,10 @@ namespace App\Support;
  * (Become a Partner, business sign-up, bids and Gold Points, the partner directory in the menus).
  * While they are off, "List your business / property / restaurant" goes to the inquiry form and
  * new accounts are traveler accounts. Listings need accounts, so they are off whenever accounts are.
+ *
+ * Businesses (RG_BUSINESSES_OPEN, config rg.businesses_open, on by default): the free business profile
+ * (sign up as a business, add the store, its products and photos; AI places it on keyword pages and in
+ * the trip builder; Insights). Needs accounts. Paid listings and bids stay behind the listings switch.
  */
 final class Phase
 {
@@ -23,6 +27,17 @@ final class Phase
     public static function listingsOpen(): bool
     {
         return self::accountsOpen() && (bool) config('rg.listings_open', false);
+    }
+
+    public static function businessesOpen(): bool
+    {
+        return self::accountsOpen() && (bool) config('rg.businesses_open', true);
+    }
+
+    /** Sign-up link for a free business account (the inquiry-form rewrite leaves it alone while businesses are open). */
+    public static function businessSignUpUrl(): string
+    {
+        return route('register', ['for' => 'business']);
     }
 
     /** Where "List your business / property / restaurant" buttons go. */
@@ -38,7 +53,7 @@ final class Phase
     }
 
     /** Paths that must not be crawled or indexed (sign in, sign up, member and admin areas, private trip links). */
-    public const PRIVATE_PATHS = ['login', 'register', 'password/*', 'logout', 'dashboard', 'dashboard/*', 'admin', 'admin/*', 'trip/*', '_preview/*'];
+    public const PRIVATE_PATHS = ['login', 'register', 'password/*', 'logout', 'dashboard', 'dashboard/*', 'admin', 'admin/*', 'trip/*', '_preview/*', 'auth/*'];
 
     /** Pages that only exist for the account features: kept out of search while those are hidden. */
     public const ACCOUNT_PAGES = ['create-your-adventure'];

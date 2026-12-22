@@ -17,11 +17,12 @@
         <p class="mt-4 text-[.7rem] font-extrabold uppercase tracking-[.18em] text-[#d9462a]">Site admin</p>
         <h1 class="mt-1 text-2xl font-extrabold text-[#0b1b2b]">Sign in</h1>
         @if($errors->any())<p class="mt-4 rounded-lg bg-rose-50 border border-rose-200 p-2.5 text-sm text-rose-800">{{ $errors->first() }}</p>@endif
+        <div class="mt-5">@include('auth.partials.google-button', ['area' => 'admin', 'label' => 'Sign in with Google'])</div>
         <label class="block mt-5 text-sm font-semibold text-slate-700">Email<input type="email" name="email" value="{{ old('email') }}" required autofocus autocomplete="username" class="mt-1 w-full rounded-xl border-slate-300"></label>
         <label class="block mt-3 text-sm font-semibold text-slate-700">Password<input type="password" name="password" required autocomplete="current-password" class="mt-1 w-full rounded-xl border-slate-300"></label>
         <label class="mt-3 inline-flex items-center gap-2 text-sm text-slate-600"><input type="checkbox" name="remember" class="rounded border-slate-300"> Keep me signed in</label>
         <button class="mt-5 w-full rounded-xl bg-[#ef5b3a] hover:bg-[#d9462a] text-white font-bold py-2.5">Sign in</button>
-        <p class="mt-4 text-xs text-slate-500">Accounts are created by a site owner with <code>php artisan rg:admin</code>.</p>
+        <p class="mt-4 text-xs text-slate-500">Accounts are created by a site owner with <code>php artisan rg:admin</code>. Google sign-in works for an existing admin email only.</p>
         @include('auth.partials.demo-logins', ['form' => 'admin-login-form', 'only' => ['admin']])
     </form>
 </body>

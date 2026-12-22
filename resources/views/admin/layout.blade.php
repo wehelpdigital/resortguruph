@@ -42,6 +42,7 @@
         ['admin.accounts', 'Accounts', '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20a6.5 6.5 0 0 0-4-6"/>', null, 'admin.accounts*'],
         ['admin.trips', 'Trips', '<path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/>', null, 'admin.trips*'],
         ['admin.resorts', 'Resort reviews', '<path d="M3 18V8M21 18v-5a3 3 0 0 0-3-3H10v8"/><path d="M3 14h18"/>', $pendingResorts ?: null, 'admin.resorts*'],
+        ['admin.businesses', 'Businesses', '<path d="M4 10h16v10H4zM3 10l1.5-5h15L21 10M9 20v-5h6v5"/>', null, 'admin.businesses*'],
         ['admin.ai', 'AI planner usage', '<path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/>', null, 'admin.ai'],
         ['admin.content', 'Content coverage', '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>', null, 'admin.content'],
     ];

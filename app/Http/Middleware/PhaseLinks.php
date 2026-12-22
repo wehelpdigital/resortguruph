@@ -11,8 +11,9 @@ use Symfony\Component\HttpFoundation\Response;
  * While self-serve listings are switched off (App\Support\Phase::listingsOpen()), the "List your business
  * / property / restaurant" buttons stored in page content (CTA blocks, hero and partner blocks edited in
  * the btc-check builder) still point at /register or /become-a-partner. On public HTML pages those links
- * go to the business inquiry form instead. Traveler sign-up links (/register?for=trips) and the sign-in,
- * sign-up and member pages are left alone.
+ * go to the business inquiry form instead. Traveler sign-up links (/register?for=trips), free business
+ * account links (/register?for=business, while Phase::businessesOpen()) and the sign-in, sign-up and member
+ * pages are left alone.
  */
 class PhaseLinks
 {
@@ -31,8 +32,9 @@ class PhaseLinks
             return $response;
         }
         $form = route('business.inquiry', [], false);
+        $keep = Phase::businessesOpen() ? 'trips|business' : 'trips';
         $rewritten = preg_replace(
-            '~(href=["\'])(?:https?://[^/"\']+)?/(?:register(?![?&][^"\']*for=trips)|become-a-partner)(?:\?[^"\']*)?(["\'])~i',
+            '~(href=["\'])(?:https?://[^/"\']+)?/(?:register(?![?&][^"\']*for=(?:' . $keep . ')\b)|become-a-partner)(?:\?[^"\']*)?(["\'])~i',
             '$1' . $form . '$2',
             $content
         );

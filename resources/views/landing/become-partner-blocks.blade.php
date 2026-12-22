@@ -27,5 +27,6 @@
 @endif
 
 @section('content')
+@include('partials.business-signup-band', ['note' => 'Featured spots and paid listings are explained below.'])
 {!! $renderedBlocks !!}
 @endsection

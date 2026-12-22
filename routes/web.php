@@ -49,6 +49,8 @@ Route::post('/blog/{post:slug}/comment', [BlogController::class, 'storeComment']
     ->middleware('auth:owner')
     ->name('blog.comments.store');
 Route::get('/listing/{resort:slug}', [ResortPageController::class, 'show'])->name('resort.show');
+// Free business profiles (Dashboard > My businesses): the public page of a published business
+Route::get('/business/{slug}', [\App\Http\Controllers\BusinessPageController::class, 'show'])->where('slug', '[a-z0-9-]+')->name('business.show');
 
 // Contact form
 Route::get('/contact', [StaticPageController::class, 'contact'])->name('contact');
@@ -92,6 +94,10 @@ Route::middleware('guest')->group(function () {
 });
 
 Route::post('/logout', [LoginController::class, 'logout'])->name('logout');
+
+// "Continue with Google" for members (/login, /register) and the admin (/admin/login): one callback for both
+Route::get('/auth/google', [\App\Http\Controllers\Auth\GoogleController::class, 'redirect'])->middleware('throttle:30,1')->name('auth.google');
+Route::get('/auth/google/callback', [\App\Http\Controllers\Auth\GoogleController::class, 'callback'])->middleware('throttle:30,1')->name('auth.google.callback');
 
 // ============ DASHBOARD (auth) ============
 Route::middleware('auth')->prefix('dashboard')->name('dashboard.')->group(function () {
@@ -151,6 +157,19 @@ Route::middleware('auth')->prefix('dashboard')->name('dashboard.')->group(functi
 
     // A traveler account can switch on the business tools
     Route::post('/profile/business', [ProfileController::class, 'enableBusiness'])->name('profile.business');
+
+    // Free business profiles (App\Support\Phase::businessesOpen): the store, products, photos, where the AI placed it, Insights
+    Route::get('/businesses', [\App\Http\Controllers\Dashboard\BusinessesController::class, 'index'])->name('businesses.index');
+    Route::get('/businesses/create', [\App\Http\Controllers\Dashboard\BusinessesController::class, 'create'])->name('businesses.create');
+    Route::post('/businesses', [\App\Http\Controllers\Dashboard\BusinessesController::class, 'store'])->middleware('throttle:20,1')->name('businesses.store');
+    Route::get('/businesses/{business}/edit', [\App\Http\Controllers\Dashboard\BusinessesController::class, 'edit'])->name('businesses.edit');
+    Route::put('/businesses/{business}', [\App\Http\Controllers\Dashboard\BusinessesController::class, 'update'])->middleware('throttle:60,1')->name('businesses.update');
+    Route::post('/businesses/{business}/check', [\App\Http\Controllers\Dashboard\BusinessesController::class, 'check'])->middleware('throttle:10,1')->name('businesses.check');
+    Route::delete('/businesses/{business}', [\App\Http\Controllers\Dashboard\BusinessesController::class, 'destroy'])->name('businesses.destroy');
+    Route::get('/businesses/{business}/placements', [\App\Http\Controllers\Dashboard\BusinessesController::class, 'placements'])->name('businesses.placements');
+    Route::get('/business-insights', [\App\Http\Controllers\Dashboard\BusinessesController::class, 'insights'])->name('businesses.insights');
+    // the local businesses the trip builder offers for a province
+    Route::get('/trips-plan/businesses', [\App\Http\Controllers\Dashboard\TripsController::class, 'businesses'])->middleware('throttle:120,1')->name('trips.plan.businesses');
 
     // Listings + bidding (Phase 2a)
     Route::get('/listings', [ListingsController::class, 'index'])->name('listings');
@@ -245,6 +264,12 @@ Route::prefix('admin')->name('admin.')->group(function () {
         Route::put('/trips/{trip}/community', [\App\Http\Controllers\Admin\AdminController::class, 'tripCommunity'])->name('trips.community');
         Route::get('/resorts', [\App\Http\Controllers\Admin\AdminController::class, 'resorts'])->name('resorts');
         Route::put('/resorts/{resort}/status', [\App\Http\Controllers\Admin\AdminController::class, 'resortStatus'])->name('resorts.status');
+        // free business profiles: list, view, hide or show, remove a placement, numbers
+        Route::get('/businesses', [\App\Http\Controllers\Admin\BusinessesController::class, 'index'])->name('businesses');
+        Route::get('/businesses/{business}', [\App\Http\Controllers\Admin\BusinessesController::class, 'show'])->name('businesses.show');
+        Route::put('/businesses/{business}/visibility', [\App\Http\Controllers\Admin\BusinessesController::class, 'visibility'])->name('businesses.visibility');
+        Route::post('/businesses/{business}/place', [\App\Http\Controllers\Admin\BusinessesController::class, 'place'])->name('businesses.place');
+        Route::delete('/businesses/{business}/placements/{placement}', [\App\Http\Controllers\Admin\BusinessesController::class, 'removePlacement'])->name('businesses.placements.remove');
         Route::get('/ai', [\App\Http\Controllers\Admin\AdminController::class, 'ai'])->name('ai');
         Route::get('/content', [\App\Http\Controllers\Admin\AdminController::class, 'content'])->name('content');
         Route::get('/settings', [\App\Http\Controllers\Admin\AdminController::class, 'settings'])->middleware('rg.admin:admin')->name('settings');

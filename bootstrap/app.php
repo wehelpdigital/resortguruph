@@ -32,6 +32,10 @@ return Application::configure(basePath: dirname(__DIR__))
             Route::post('/bh/c', \App\Http\Controllers\BehaviorCollectController::class)
                 ->middleware('throttle:240,1')
                 ->name('behavior.collect');
+            // Free business profiles: impressions and clicks of business cards (public/js/rg-bz.js), the same way
+            Route::post('/bz/b', \App\Http\Controllers\BusinessBeaconController::class)
+                ->middleware('throttle:120,1')
+                ->name('business.beacon');
             Route::get('/bh/api/{report}', \App\Http\Controllers\BehaviorApiController::class)
                 ->where('report', '[a-z]+')
                 ->middleware('throttle:120,1')

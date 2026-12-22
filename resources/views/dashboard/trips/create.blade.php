@@ -35,7 +35,8 @@
      data-gmaps-key="{{ config('services.google_maps.key') }}"
      data-roads="{{ route('dashboard.trips.plan.roads') }}"
      data-places="{{ route('dashboard.trips.plan.places') }}"
-     data-hubs="{{ route('dashboard.trips.plan.hubs') }}">
+     data-hubs="{{ route('dashboard.trips.plan.hubs') }}"
+     @if(\App\Support\Phase::businessesOpen()) data-businesses="{{ route('dashboard.trips.plan.businesses') }}" @endif>
 
     {{-- progress --}}
     <nav class="tw-progress" aria-label="Trip builder steps">
@@ -360,4 +361,5 @@
 @push('scripts')
 <script src="{{ asset('vendor/sortable/Sortable.min.js') }}"></script>
 @include('dashboard.trips.builder-script')
+@if(\App\Support\Phase::businessesOpen())<script src="{{ asset('js/rg-bz.js') }}" defer></script>@endif
 @endpush

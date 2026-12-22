@@ -453,10 +453,16 @@
         }
         D.key = key; R = null; S.foodsInit = false;
         showStart(true);
+        // local businesses on Tourist Guide PH (free business profiles) placed in this province: extra stops
+        var biz = root.dataset.businesses
+            ? fetch(root.dataset.businesses + '?prov=' + encodeURIComponent(S.prov), { headers: { Accept: 'application/json' } })
+                .then(function (r) { return r.ok ? r.json() : { items: [] }; }).catch(function () { return { items: [] }; })
+            : Promise.resolve({ items: [] });
         fetch(root.dataset.recommend + '?' + key, { headers: { Accept: 'application/json' } })
             .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+            .then(function (d) { return biz.then(function (b) { d.biz = (b.items || []).filter(function (c) { return c.ll && c.key; }); return d; }); })
             .then(function (d) {
-                D.items = d.items || []; D.byKey = {}; D.items.forEach(function (i) { D.byKey[i.key] = i; });
+                D.items = (d.items || []).concat(d.biz); D.byKey = {}; D.items.forEach(function (i) { D.byKey[i.key] = i; });
                 D.stays = d.stays || {};
                 D.bases = d.bases || []; D.budget = d.budget || S.hours * 60; D.maxReturn = d.max_return || 150; if (d.k) D.k = d.k;
                 D.hubs = hubsFrom(d.hubs || {}); if (d.hubs && d.hubs.airports) D.airports = airportsFrom(d.hubs.airports); legMemo = {};
@@ -488,8 +494,9 @@
         waterfall: ['water', 'nature'], river: ['water', 'nature'], lake: ['water', 'nature'], spring: ['water', 'nature'],
         mountain: ['mountain', 'nature'], cave: ['cave', 'nature'], park: ['leaf', 'nature'], viewpoint: ['eye', 'nature'],
         church: ['church', 'heritage'], heritage: ['heritage', 'heritage'], landmark: ['heritage', 'heritage'], museum: ['heritage', 'heritage'],
-        festival: ['festival', 'fest']
+        festival: ['festival', 'fest'], business: ['shop', 'biz']
     };
+    TYPE_ICON.shop = '<path d="M4 10h16v10H4zM3 10l1.5-5h15L21 10M9 20v-5h6v5"/>';
     function typeOf(c) { return c.kind === 'eat' ? TYPE_OF.food : (c.kind === 'festival' ? TYPE_OF.festival : (TYPE_OF[c.type] || ['pin', 'other'])); }
     function typeIcon(c, cls) { var t = typeOf(c); return '<svg class="' + (cls || 'tw-ticon') + '" viewBox="0 0 24 24" aria-hidden="true">' + TYPE_ICON[t[0]] + '</svg>'; }
     function typeBadge(c) { var t = typeOf(c); return '<span class="tw-card__type tw-tone--' + t[1] + '">' + typeIcon(c) + esc(c.type_label || 'Place') + '</span>'; }
@@ -498,10 +505,10 @@
         waterfall: 'water', lake: 'water', river: 'water', spring: 'water', mountain: 'hills', cave: 'hills', viewpoint: 'hills', park: 'parks',
         church: 'church', museum: 'heritage', heritage: 'heritage', landmark: 'heritage' };
     var GROUP_LABEL = { food: 'Food stops and markets', sea: 'Beaches and islands', water: 'Waterfalls, lakes and rivers', hills: 'Mountains, caves and viewpoints',
-        parks: 'Parks and plazas', church: 'Churches', heritage: 'Museums and heritage', history: 'On our history trails', fest: 'Festivals', other: 'More places' };
-    var GROUP_TONE = { food: 'food', sea: 'sea', water: 'nature', hills: 'nature', parks: 'nature', church: 'heritage', heritage: 'heritage', history: 'heritage', fest: 'fest', other: 'other' };
-    // places on our Trace History trails have a group of their own and name their trail
-    function groupOf(c) { return c.kind === 'eat' ? 'food' : (c.kind === 'festival' ? 'fest' : (c.trails && c.trails.length ? 'history' : (GROUP_OF[c.type] || 'other'))); }
+        parks: 'Parks and plazas', church: 'Churches', heritage: 'Museums and heritage', history: 'On our history trails', fest: 'Festivals', biz: 'Local businesses nearby', other: 'More places' };
+    var GROUP_TONE = { food: 'food', sea: 'sea', water: 'nature', hills: 'nature', parks: 'nature', church: 'heritage', heritage: 'heritage', history: 'heritage', fest: 'fest', biz: 'biz', other: 'other' };
+    // places on our Trace History trails have a group of their own and name their trail; local businesses too
+    function groupOf(c) { return c.biz ? 'biz' : (c.kind === 'eat' ? 'food' : (c.kind === 'festival' ? 'fest' : (c.trails && c.trails.length ? 'history' : (GROUP_OF[c.type] || 'other')))); }
     function trailLine(c) {
         if (!c.trails || !c.trails.length) return '';
         var t = c.trails[0];
@@ -691,7 +698,8 @@
     function stopCard(o, n, dim) {
         var c = o.c, sea = o.from[1] === 'boat' || o.from[1] === 'flight', how = sea ? ICON.boat : (o.extra <= 12 ? ICON.pin : ICON.car);
         var tag = o.night ? short(o.extra) + ' one way' : (o.extra <= 12 ? 'on the way' : '+' + short(o.extra) + (sea ? ' by boat' : ' travel'));
-        return '<article class="tw-card" data-key="' + esc(c.key) + '" style="--i:' + n + '">'
+        return '<article class="tw-card' + (c.biz ? ' tw-card--biz' : '') + '" data-key="' + esc(c.key) + '" style="--i:' + n + '"'
+            + (c.biz ? ' data-bz="' + c.biz + '" data-bz-s="trip" data-bz-p="prov:' + esc(S.prov) + '"' : '') + '>'
             + (dim ? '' : '<button type="button" class="tw-card__hit" data-go="' + esc(c.key) + '" aria-label="Add ' + esc(c.title) + ' to Day ' + (R.d + 1) + '"></button>')
             + '<div class="tw-card__img tw-tone--' + typeOf(c)[1] + '">' + (c.image ? '<img src="' + esc(c.image) + '" alt="" loading="lazy">' : typeIcon(c, 'tw-card__ph')) + typeBadge(c) + (c.credit ? '<span class="tw-card__credit" title="' + esc(c.credit) + '">' + esc(c.credit.replace(/^Photo:\s*/, '')) + '</span>' : '')
             + '<span class="tw-card__from">' + how + esc(tag) + '</span></div>'
@@ -705,7 +713,7 @@
                    : (o.night ? '<span class="tw-card__fit is-night">' + ICON.moon + 'Stay nearby tonight</span>' : '<span class="tw-card__fit">Fits Day ' + (R.d + 1) + '</span>'))
             + (c.when ? '<span class="tw-card__when">' + esc(c.when) + '</span>' : '')
             + (c.match || []).slice(0, 2).map(function (m) { return '<span class="tw-card__match">' + esc(LABELS[m] || m) + '</span>'; }).join('')
-            + (c.url ? '<a class="tw-card__link" href="' + esc(c.url) + '" target="_blank" rel="noopener">Guide</a>' : '')
+            + (c.url ? '<a class="tw-card__link" href="' + esc(c.url) + '" target="_blank" rel="noopener"' + (c.biz ? ' data-bz-c="open"' : '') + '>' + (c.biz ? 'See the business' : 'Guide') + '</a>' : '')
             + '</div>' + (dim ? '<button type="button" class="tw-card__force" data-force="' + esc(c.key) + '">' + ICON.plus + 'Add anyway</button>' : '') + '</div></article>';
     }
     function dayTabs() {
@@ -1055,6 +1063,18 @@
                 if (!plan.length) throw new Error('empty');
                 snapshot();
                 R.days = plan.map(function (p) { return { stops: p.stops.filter(function (k) { return D.byKey[k]; }), legs: [], night: null, moved: !!p.moved, back: 0, nightPt: null, manual: false }; });
+                // the server does not know the local businesses: each goes back in next to its nearest stop
+                keys.filter(function (k) { return D.byKey[k] && D.byKey[k].biz; }).forEach(function (k) {
+                    var c = D.byKey[k], best = null;
+                    R.days.forEach(function (d, di) {
+                        d.stops.forEach(function (s, si) {
+                            var o = D.byKey[s]; if (!o || !o.ll || o.biz) return;
+                            var dk = km(c.ll, o.ll); if (!best || dk < best[0]) best = [dk, di, si];
+                        });
+                    });
+                    if (best) R.days[best[1]].stops.splice(best[2] + 1, 0, k);
+                    else if (R.days.length) R.days[0].stops.push(k);
+                });
                 // every arranged day is planned: it ends where the plan says you sleep
                 R.days.forEach(function (d, i) {
                     if (d.moved) { var e = ptOf(d.stops[d.stops.length - 1]); d.night = e.n; d.nightPt = e; }

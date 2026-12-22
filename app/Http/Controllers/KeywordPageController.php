@@ -279,19 +279,22 @@ class KeywordPageController extends Controller
                 $keep = [$pick];
             }
             $hero['slides'] = $keep;
+            // "Recommended near ...": local businesses the AI placed on this guide (never mixed with the sponsored listings)
+            $bizRecs = app(\App\Services\BusinessRecs::class)->forPage((int) $page->id);
             return view('keyword-guide', compact(
                 'keyword', 'page', 'listings', 'faqs', 'cluster', 'related', 'parts',
-                'jsonld', 'reviews', 'restaurantListings', 'hero', 'guideCrumbs'
+                'jsonld', 'reviews', 'restaurantListings', 'hero', 'guideCrumbs', 'bizRecs'
             ));
         }
 
         $renderedBlocks = $renderer->renderBlocks($blocks, $blockCtx);
+        $bizRecs = app(\App\Services\BusinessRecs::class)->forPage((int) $page->id);
 
         return view('keyword-page', compact(
             'keyword', 'page', 'listings', 'listingGalleries', 'listingRatings', 'listingReviews',
             'faqs', 'cluster', 'related',
             'renderedBlocks', 'hasListingSlot', 'siblingPages', 'jsonld', 'author', 'reviews',
-            'restaurantListings', 'adventureListings', 'liveEdit', 'hero', 'guideCrumbs'
+            'restaurantListings', 'adventureListings', 'liveEdit', 'hero', 'guideCrumbs', 'bizRecs'
         ));
     }
 

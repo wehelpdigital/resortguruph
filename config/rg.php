@@ -7,10 +7,19 @@ return [
     'accounts_open' => (bool) env('RG_ACCOUNTS_OPEN', true),
     'listings_open' => (bool) env('RG_LISTINGS_OPEN', false),
 
+    // Free business profiles (Dashboard > My businesses): business sign-up, the store page, products, and
+    // the AI placement on keyword pages and in the trip builder. On unless RG_BUSINESSES_OPEN=false; needs
+    // accounts. Separate from the paid listings and bids above, which stay behind RG_LISTINGS_OPEN.
+    'businesses_open' => (bool) env('RG_BUSINESSES_OPEN', true),
+
     // Business inquiries are stored here and forwarded to the btc-check admin (the "mother" site):
     // its intake URL (https://<admin host>/api/resort-guru/inquiries) and the key both sides share.
     'mother_inquiry_url' => env('RG_MOTHER_INQUIRY_URL'),
     'mother_inquiry_key' => env('RG_MOTHER_INQUIRY_KEY'),
+
+    // Account and business events (App\Services\AxisEvents: account.created, business.published, ...) go to
+    // this URL with the same key. Empty = the inquiry URL with its trailing /inquiries replaced by /events.
+    'mother_events_url' => env('RG_MOTHER_EVENTS_URL'),
 
     // The one host the site answers on, e.g. www.example.ph. When set, GET/HEAD requests on any other
     // host (the *.laravel.cloud address, the bare domain) get a 301 to https://{host}{path}, so search

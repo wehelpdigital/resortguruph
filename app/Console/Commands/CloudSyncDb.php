@@ -42,8 +42,15 @@ class CloudSyncDb extends Command
      * Member accounts and their reset links belong to production since sign up opened, and so do the
      * visitor behavior tables (App\Support\Behavior): never copied, not even when named in --tables
      * (it would delete every live account, or replace the live visits with local test ones).
+     * The free business profiles too: the businesses owners add on the live site, their products,
+     * photos, AI placements and daily visitor counts (rg_business*), and the account and business
+     * events waiting to be sent to btc-check (rg_axis_events, App\Services\AxisEvents).
      */
-    private const NEVER = ['rg_owners', 'rg_password_reset_tokens', 'rg_bh_sessions', 'rg_bh_views', 'rg_bh_clicks', 'rg_bh_events'];
+    private const NEVER = ['rg_owners', 'rg_password_reset_tokens', 'rg_bh_sessions', 'rg_bh_views', 'rg_bh_clicks', 'rg_bh_events',
+        // business profiles written by owners and visitors in production (Dashboard > My businesses, /bz/b)
+        'rg_businesses', 'rg_business_products', 'rg_business_photos', 'rg_business_placements', 'rg_business_stats',
+        // events for btc-check, sent and retried from production (rg:forward-events)
+        'rg_axis_events'];
 
     /**
      * Content tables that members also write to on the live site (reviews, blog comments, both
@@ -106,9 +113,12 @@ class CloudSyncDb extends Command
             ? array_filter(array_map('trim', explode(',', $this->option('tables'))))
             : array_values(array_diff(array_map(fn ($r) => array_values((array) $r)[0], $src->select("SHOW TABLES LIKE 'rg\\_%'")), self::LIVE_ONLY));
         foreach (array_intersect($tables, self::NEVER) as $t) {
-            $this->warn(str_starts_with($t, 'rg_bh_')
-                ? "  skip {$t}: visitor behavior is recorded in production and never copied"
-                : "  skip {$t}: member accounts live in production and are never copied");
+            $this->warn(match (true) {
+                str_starts_with($t, 'rg_bh_') => "  skip {$t}: visitor behavior is recorded in production and never copied",
+                str_starts_with($t, 'rg_business') => "  skip {$t}: business profiles live in production and are never copied",
+                $t === 'rg_axis_events' => "  skip {$t}: events for btc-check are sent from production and never copied",
+                default => "  skip {$t}: member accounts live in production and are never copied",
+            });
         }
         $tables = array_values(array_diff($tables, self::NEVER));
 

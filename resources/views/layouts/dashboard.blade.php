@@ -47,7 +47,11 @@
 @php
     $owner = auth()->user();
     $traveler = $owner && $owner->isTraveler();
-    $bal = ($owner && !$traveler) ? $owner->gold_points_balance : 0;
+    $bizOpen = \App\Support\Phase::businessesOpen();
+    // the paid listing tools (resorts, bids, Gold Points) while those are open, or for accounts that already use them
+    $listingTools = $owner && !$traveler && (\App\Support\Phase::listingsOpen() || !$bizOpen || $owner->resorts()->exists());
+    $bal = $listingTools ? $owner->gold_points_balance : 0;
+    $bizCount = ($owner && !$traveler && $bizOpen) ? \App\Models\RgBusiness::where('owner_id', $owner->id)->count() : 0;
     $tripCount = $owner ? \App\Models\RgTrip::where('owner_id', $owner->id)->count() : 0;
     $ico = [
         'home' => '<path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/>',
@@ -60,6 +64,8 @@
         'out' => '<path d="M15 4h4v16h-4"/><path d="M10 8l-4 4 4 4M6 12h10"/>',
         'globe' => '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
         'plus' => '<path d="M12 5v14M5 12h14"/>',
+        'store' => '<path d="M4 10v10h16V10"/><path d="M2.5 10 5 4h14l2.5 6z"/><path d="M9.5 20v-5h5v5"/>',
+        'spark' => '<path d="M3 17l5-5 4 4 8-8"/><path d="M15 8h5v5"/>',
         'users' => '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M17.5 14.2A6.5 6.5 0 0 1 21.5 20"/>',
     ];
     $svg = fn ($k) => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . $ico[$k] . '</svg>';
@@ -80,18 +86,24 @@
             {!! $link(route('dashboard.community'), 'Community trips', 'users', request()->routeIs('dashboard.community*')) !!}
             @unless($traveler)
                 <p class="dn-sec">Business</p>
-                {!! $link(route('dashboard.resorts.index'), 'My resorts', 'bed', request()->routeIs('dashboard.resorts.*')) !!}
-                {!! $link(route('dashboard.listings'), 'Listings and bids', 'chart', request()->routeIs('dashboard.listings*')) !!}
-                {!! $link(route('dashboard.gp.index'), 'Gold Points', 'coin', request()->routeIs('dashboard.gp.*'), number_format($bal)) !!}
+                @if($bizOpen)
+                    {!! $link(route('dashboard.businesses.index'), 'My businesses', 'store', request()->routeIs('dashboard.businesses.index', 'dashboard.businesses.create', 'dashboard.businesses.edit', 'dashboard.businesses.placements'), $bizCount ?: null) !!}
+                    {!! $link(route('dashboard.businesses.insights'), 'Insights', 'spark', request()->routeIs('dashboard.businesses.insights')) !!}
+                @endif
+                @if($listingTools)
+                    {!! $link(route('dashboard.resorts.index'), 'My resorts', 'bed', request()->routeIs('dashboard.resorts.*')) !!}
+                    {!! $link(route('dashboard.listings'), 'Listings and bids', 'chart', request()->routeIs('dashboard.listings*')) !!}
+                    {!! $link(route('dashboard.gp.index'), 'Gold Points', 'coin', request()->routeIs('dashboard.gp.*'), number_format($bal)) !!}
+                @endif
                 {!! $link(route('dashboard.history'), 'Activity log', 'clock', request()->routeIs('dashboard.history')) !!}
             @endunless
             <p class="dn-sec">Account</p>
             {!! $link(route('dashboard.profile.edit'), 'Profile', 'user', request()->routeIs('dashboard.profile.*')) !!}
             {!! $link(route('home'), 'Back to the site', 'globe', false) !!}
         </nav>
-        @if($traveler && \App\Support\Phase::listingsOpen())
+        @if($traveler && ($bizOpen || \App\Support\Phase::listingsOpen()))
             <div class="m-3 rounded-2xl bg-white/5 p-4 text-xs text-slate-300 leading-relaxed">
-                Run a resort, restaurant or tour?
+                {{ $bizOpen ? 'Own a resort, restaurant, shop or tour? Add it for free.' : 'Run a resort, restaurant or tour?' }}
                 <form action="{{ route('dashboard.profile.business') }}" method="POST" class="mt-2">@csrf<button class="font-semibold text-coral-400 hover:text-white">Switch on business tools &rarr;</button></form>
             </div>
         @endif

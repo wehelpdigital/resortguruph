@@ -472,8 +472,8 @@
     var endpoint = @json(route('search.suggest'));
     var TYPE = {destination:{k:'pin',c:'#13669c',bg:'#d6eaf5'},resort:{k:'bed',c:'#047857',bg:'#d1fae5'},restaurant:{k:'cup',c:'#c0392b',bg:'#fbecea'},spot:{k:'cam',c:'#7c3aed',bg:'#ede9fe'},region:{k:'map',c:'#b45309',bg:'#fef3c7'},blog:{k:'doc',c:'#475569',bg:'#e2e8f0'}};
     var ICON = {pin:'<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>',bed:'<path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/>',cup:'<path d="M10 2v2"/><path d="M14 2v2"/><path d="M6 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/>',cam:'<path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/>',map:'<path d="M9 18l-6 3V6l6-3 6 3 6-3v15l-6 3-6-3z"/><path d="M9 3v15"/><path d="M15 6v15"/>',doc:'<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v6h6"/>'};
-    var GROUP_ORDER = ['region','destination','resort','restaurant','spot','blog'];
-    var GROUP_LABEL = {region:'Regions',destination:'Destinations',resort:'Stays',restaurant:'Food finds',spot:'Tourist spots',blog:'Blog'};
+    var GROUP_ORDER = ['region','destination','resort','restaurant','business','spot','blog'];
+    var GROUP_LABEL = {region:'Regions',destination:'Destinations',resort:'Stays',restaurant:'Food finds',business:'Local businesses',spot:'Tourist spots',blog:'Blog'};
     function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c];});}
     function svgIcon(k){return '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(ICON[k]||ICON.pin)+'</svg>';}
     function initTypeaheads() { document.querySelectorAll('[data-rg-typeahead]:not([data-ta-ready])').forEach(function (wrap) {

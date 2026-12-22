@@ -57,4 +57,13 @@ return [
         'key' => env('GOOGLE_MAPS_KEY'),
     ],
 
+    // Google sign-in (App\Services\GoogleOAuth) for members (/login, /register) and the admin (/admin/login).
+    // A Web OAuth client from Google Cloud > APIs & Services > Credentials. The buttons show only when the id
+    // and secret are set. Redirect URI: empty = https://<this host>/auth/google/callback.
+    'google' => [
+        'client_id' => env('GOOGLE_CLIENT_ID'),
+        'client_secret' => env('GOOGLE_CLIENT_SECRET'),
+        'redirect' => env('GOOGLE_REDIRECT_URI'),
+    ],
+
 ];

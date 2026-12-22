@@ -225,6 +225,9 @@
     </div>
 </div>
 
+{{-- "Recommended near ...": free business profiles placed on this guide by the AI --}}
+@include('partials.business-recs', ['recs' => $bizRecs ?? [], 'place' => $areaForHeader ?? $placeName, 'pageId' => $page->id])
+
 @if($related->isNotEmpty() && $cluster)
     <section class="bg-sand-100 py-14 md:py-20">
         <div class="pk-wrap">

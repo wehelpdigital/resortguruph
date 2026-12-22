@@ -23,6 +23,10 @@ class RgOwner extends Authenticatable
         'status',
         'last_login_at',
         'email_verified_at',
+        'google_id',
+        'signup_method',
+        'signup_kind',
+        'business_enabled_at',
     ];
 
     protected $hidden = [
@@ -36,12 +40,19 @@ class RgOwner extends Authenticatable
             'email_verified_at' => 'datetime',
             'password' => 'hashed',
             'last_login_at' => 'datetime',
+            'business_enabled_at' => 'datetime',
         ];
     }
 
     public function isTraveler(): bool
     {
         return ($this->account_type ?? 'business') === 'traveler';
+    }
+
+    /** Free business profiles (Dashboard > My businesses). */
+    public function businesses()
+    {
+        return $this->hasMany(RgBusiness::class, 'owner_id')->orderByDesc('updated_at');
     }
 
     public function trips()
