@@ -54,6 +54,8 @@
         .hr-place:nth-child(3n+1):last-child:not(.hr-place--text) > .hr-place__body { flex: 1 1 auto; justify-content: center; padding: 1.4rem 1.6rem; }
         .hr-place:nth-child(3n+1):last-child.hr-place--text > .hr-place__body > p { max-width: 75ch; }
     }
+    .hr-place { scroll-margin-top: calc(var(--rg-header-h, 76px) + 4.5rem); }
+    .hr-place:target { border-color: #ef5b3a; box-shadow: 0 0 0 3px rgba(239, 91, 58, .18); }
     .hr-place { display: flex; flex-direction: column; border-radius: 1.25rem; overflow: hidden; background: #fff; border: 1px solid #e3eaf1; box-shadow: 0 10px 28px -22px rgba(11, 27, 43, .45); transition: box-shadow .2s, border-color .2s; }
     .hr-place.is-on { border-color: var(--ht-c); box-shadow: 0 0 0 3px color-mix(in srgb, var(--ht-c) 22%, transparent), 0 14px 30px -20px rgba(11, 27, 43, .5); }
     .hr-place__img { position: relative; min-height: 11.5rem; background: linear-gradient(135deg, #0f5788, #1d7fb8 55%, #f2b544); overflow: hidden; }

@@ -82,18 +82,20 @@ class TravelGeo
         'cave' => 120, 'lake' => 120, 'river' => 120, 'spring' => 120, 'farm' => 90, 'park' => 60, 'viewpoint' => 45,
         'church' => 45, 'heritage' => 60, 'landmark' => 45, 'museum' => 90, 'market' => 60, 'other' => 75,
         'food' => 60, 'festival' => 180, 'guide' => 60, 'stay' => 0,
+        // a historical marker, and the places the Things to Do guides name
+        'marker' => 20, 'activity' => 150, 'shop' => 45, 'culture' => 75,
     ];
 
     /** Which trip interests a place type serves. */
     public const INTERESTS = [
         'beaches' => ['beach', 'island', 'resort area', 'dive site'],
         'nature' => ['waterfall', 'mountain', 'cave', 'lake', 'river', 'spring', 'viewpoint', 'farm', 'park'],
-        'heritage' => ['church', 'heritage', 'museum', 'landmark'],
+        'heritage' => ['church', 'heritage', 'museum', 'landmark', 'marker'],
         'food' => ['market', 'food', 'farm'],
-        'culture' => ['festival', 'museum', 'heritage', 'church', 'market'],
+        'culture' => ['festival', 'museum', 'heritage', 'church', 'market', 'culture'],
         'diving' => ['dive site', 'island', 'beach'],
         'family' => ['beach', 'park', 'farm', 'museum', 'spring', 'lake', 'viewpoint'],
-        'budget' => ['church', 'heritage', 'park', 'beach', 'market', 'viewpoint', 'waterfall', 'landmark'],
+        'budget' => ['church', 'heritage', 'park', 'beach', 'market', 'viewpoint', 'waterfall', 'landmark', 'marker'],
     ];
 
     /** Plain names for place types, for the cards. */
@@ -102,6 +104,7 @@ class TravelGeo
         'mountain' => 'Mountain', 'cave' => 'Cave', 'lake' => 'Lake', 'river' => 'River', 'spring' => 'Spring', 'farm' => 'Farm',
         'park' => 'Park', 'viewpoint' => 'Viewpoint', 'church' => 'Church', 'heritage' => 'Heritage', 'landmark' => 'Landmark',
         'museum' => 'Museum', 'market' => 'Market', 'other' => 'Place', 'food' => 'Food', 'festival' => 'Festival', 'guide' => 'Town', 'stay' => 'Stay',
+        'marker' => 'Historical marker', 'activity' => 'Activity', 'shop' => 'Pasalubong', 'culture' => 'Culture',
     ];
 
     private static ?array $data = null;

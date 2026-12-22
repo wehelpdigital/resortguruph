@@ -154,7 +154,9 @@
     .tw-legs__stop .tw-ticon { margin-right: .3rem; }
     .tw-card__where { display: flex; gap: .35rem; align-items: flex-start; font-size: .78rem; line-height: 1.4; color: #9a3412; background: #fff7ed; border-radius: .6rem; padding: .35rem .5rem; }
     .tw-card__where .tw-ticon { margin-top: .12rem; }
-    .tw-itin__where { display: block; font-size: .72rem; color: #9a3412; margin-top: .1rem; }
+    /* the long where notes of the Things to Do guides and markers: three lines on the card */
+    .tw-card__where > span { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+    .tw-itin__where { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: .72rem; color: #9a3412; margin-top: .1rem; }
     /* real places to stay for each night */
     .tw-itin__stay { margin-top: .7rem; padding: .6rem .7rem; border-radius: .9rem; background: #f8fafc; font-size: .74rem; color: #475569; }
     .tw-itin__stay a { font-weight: 700; color: var(--brand); }

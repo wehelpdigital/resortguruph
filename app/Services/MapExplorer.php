@@ -139,7 +139,8 @@ class MapExplorer
         $cands = $this->trips->candidates($prov);
         $places = [];
         foreach ($cands as $c) {
-            if ($c['kind'] !== 'place') continue;
+            // the planner's hero, marker and Things to Do cards have pages of their own: the map shows the places
+            if ($c['kind'] !== 'place' || !empty($c['origin'])) continue;
             $photo = $this->photo((string) ($c['image'] ?? ''));
             $type = (string) ($c['type'] ?? 'other');
             if (!empty($c['town']) && isset($towns[$c['town']])) $towns[$c['town']]['spots']++;

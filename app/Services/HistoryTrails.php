@@ -134,9 +134,9 @@ class HistoryTrails
 
     /**
      * A photo with its credit, or null: only a usable file whose credit names a free licence, and
-     * only once per page (GuideHtml::startPage() must run first).
+     * only once per page (GuideHtml::startPage() must run first; without $claim it is only looked up).
      */
-    public static function photo(?string $src): ?array
+    public static function photo(?string $src, bool $claim = true): ?array
     {
         $src = trim((string) $src);
         if ($src === '' || !GuideHtml::usable($src)) return null;
@@ -144,7 +144,7 @@ class HistoryTrails
         $credit = trim((string) ($meta['credit'] ?? ''));
         $sourceUrl = trim((string) ($meta['source_url'] ?? ''));
         if (!preg_match('~wikimedia|commons|cc[ -]?by|cc0|public domain|pexels|unsplash|pixabay~i', $credit . ' ' . $sourceUrl)) return null;
-        if (!GuideHtml::claim($src)) return null;
+        if ($claim && !GuideHtml::claim($src)) return null;
         return [
             'src' => $src,
             'caption' => trim((string) ($meta['caption'] ?? '')),

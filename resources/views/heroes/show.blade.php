@@ -293,7 +293,7 @@
                 <div class="hr-places">
                     @foreach($places as $c)
                         @php $s = $c['s']; @endphp
-                        <article class="hr-place rg-card-fill {{ $c['img'] ? '' : 'hr-place--text' }}" @if($c['no'] !== null) data-hi-row="{{ $c['no'] }}" @endif>
+                        <article class="hr-place rg-card-fill {{ $c['img'] ? '' : 'hr-place--text' }}" id="place-{{ $c['i'] + 1 }}" @if($c['no'] !== null) data-hi-row="{{ $c['no'] }}" @endif>
                             @if($c['img'])
                                 <div class="hr-place__img">
                                     {!! Img::tag($c['img']['src'], GuideHtml::placeAlt($c['img']['caption'] ?: (string) $s['name'], (string) ($s['town'] ?? '')), ['sizes' => '(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw']) !!}

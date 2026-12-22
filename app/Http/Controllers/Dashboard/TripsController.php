@@ -192,6 +192,7 @@ class TripsController extends Controller
                 if ($it->source_type === 'fiesta') $exclude[] = 'e' . $it->source_id;
                 if ($it->source_type === 'resort') $exclude[] = 'r' . $it->source_id;
                 if ($it->source_type === 'history') $exclude[] = TripRecommender::historyKey($d['prov'], (string) $it->title, $geo->findTown((string) $it->place, $d['prov'])['k'] ?? null);
+                if ($it->source_type === 'thing' && $it->url) $exclude[] = TripRecommender::thingKey($d['prov'], (string) $it->url);
                 // a dish on the trip, as a food stop or as food to try, is not suggested again in either form
                 if (in_array($it->kind, ['food', 'eat'], true)) {
                     $h = substr(md5($d['prov'] . '|' . $it->title), 0, 10);

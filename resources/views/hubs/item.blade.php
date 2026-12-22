@@ -150,7 +150,7 @@
                         @endif
                         <ul class="hi-where" data-rg-masonry>
                             @foreach($c['where'] as $wi => $w)
-                                <li class="hi-where__item" @isset($whereNo[$wi]) data-hi-row="{{ $whereNo[$wi] - 1 }}" @endisset>
+                                <li class="hi-where__item" id="where-{{ $wi + 1 }}" @isset($whereNo[$wi]) data-hi-row="{{ $whereNo[$wi] - 1 }}" @endisset>
                                     @isset($whereNo[$wi])
                                         <button type="button" class="hi-where__pin hi-where__no" data-hi-go="{{ $whereNo[$wi] - 1 }}" aria-label="Show {{ $w['place'] }} on the map">{{ $whereNo[$wi] }}</button>
                                     @else
@@ -235,7 +235,16 @@
                 @include('partials.social-share', ['url' => $url, 'title' => $name])
             </div>
         </article>
-        @include('partials.page-aside', ['shareTitle' => $name, 'shareUrl' => $url])
+        @php
+            // the planner card opens on the province where the guide names the most places, with the item's interest picked
+            try {
+                $plan = $written ? app(\App\Services\TripRecommender::class)->hubPlan($hub, (string) $item['slug'], (string) ($category['key'] ?? ''), $name) : null;
+            } catch (\Throwable $e) {
+                report($e);
+                $plan = null;
+            }
+        @endphp
+        @include('partials.page-aside', ['shareTitle' => $name, 'shareUrl' => $url, 'plan' => $plan])
     </div>
 </div>
 
@@ -334,6 +343,8 @@
     .hi-list li::marker { color: #ef5b3a; }
     .hi-where { list-style: none; margin: 0; padding: 0; display: grid; gap: .75rem; }
     @media (min-width: 640px) { .hi-where { grid-template-columns: 1fr 1fr; } }
+    .hi-where__item { scroll-margin-top: calc(var(--rg-header-h, 76px) + 4.5rem); }
+    .hi-where__item:target { border-color: #ef5b3a; box-shadow: 0 0 0 3px rgba(239, 91, 58, .15); }
     .hi-where__item { display: flex; gap: .8rem; align-items: flex-start; padding: 1rem 1.1rem; border: 1px solid #e3e9f0; border-radius: 1.1rem; background: #fff; }
     .hi-where__pin { flex: 0 0 auto; width: 2.1rem; height: 2.1rem; border-radius: 999px; display: grid; place-items: center; background: #fff1ec; color: #e2542f; }
     .hi-where__pin svg { width: 1.05rem; height: 1.05rem; }

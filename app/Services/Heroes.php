@@ -201,13 +201,13 @@ class Heroes
     /**
      * The photo of a life stop or place, with its credit, or null: its own reviewed `image`, else the listed marker's photo, else
      * the checked photo of the `photo_name` subject, else the `photo` path. Free licences only and
-     * once per page (GuideHtml::startPage() must run first).
+     * once per page (GuideHtml::startPage() must run first). Without $claim (the trip planner) it is only looked up.
      */
-    public static function photo(array $item): ?array
+    public static function photo(array $item, bool $claim = true): ?array
     {
         // a reviewed photo of the place itself (tools/heroes-research/place_photos.php) before the marker plaque
         $im = $item['image'] ?? null;
-        if (is_array($im) && !empty($im['src']) && preg_match('~^(CC[ -]BY(-SA)?[ -]\d|CC0|Public domain|PD\b|PD-|No restrictions)~i', trim((string) ($im['license'] ?? ''))) && GuideHtml::usable((string) $im['src']) && GuideHtml::claim((string) $im['src'])) {
+        if (is_array($im) && !empty($im['src']) && preg_match('~^(CC[ -]BY(-SA)?[ -]\d|CC0|Public domain|PD\b|PD-|No restrictions)~i', trim((string) ($im['license'] ?? ''))) && GuideHtml::usable((string) $im['src']) && (!$claim || GuideHtml::claim((string) $im['src']))) {
             return [
                 'src' => (string) $im['src'],
                 'caption' => (string) ($im['caption'] ?? ''),
@@ -218,13 +218,13 @@ class Heroes
         $q = trim((string) ($item['marker'] ?? ''));
         if ($q !== '' && ($m = self::marker($q))) {
             $ph = HistoricalMarkers::photo($m);
-            if ($ph && GuideHtml::claim($ph['src'])) {
+            if ($ph && (!$claim || GuideHtml::claim($ph['src']))) {
                 return ['src' => $ph['src'], 'caption' => $ph['alt'], 'credit' => preg_replace('~^Photo:\s*~', '', $ph['credit']), 'source_url' => (string) ($ph['source'] ?? '')];
             }
         }
         $key = trim((string) ($item['photo_name'] ?? ''));
-        if ($key !== '' && ($src = self::subjectSrc($key)) && ($ph = HistoryTrails::photo($src))) return $ph;
-        return HistoryTrails::photo($item['photo'] ?? null);
+        if ($key !== '' && ($src = self::subjectSrc($key)) && ($ph = HistoryTrails::photo($src, $claim))) return $ph;
+        return HistoryTrails::photo($item['photo'] ?? null, $claim);
     }
 
     /** The checked photo of a `photo_name` subject key ("name|town"), or null. */

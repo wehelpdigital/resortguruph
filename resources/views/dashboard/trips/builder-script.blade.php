@@ -494,26 +494,54 @@
         waterfall: ['water', 'nature'], river: ['water', 'nature'], lake: ['water', 'nature'], spring: ['water', 'nature'],
         mountain: ['mountain', 'nature'], cave: ['cave', 'nature'], park: ['leaf', 'nature'], viewpoint: ['eye', 'nature'],
         church: ['church', 'heritage'], heritage: ['heritage', 'heritage'], landmark: ['heritage', 'heritage'], museum: ['heritage', 'heritage'],
-        festival: ['festival', 'fest'], business: ['shop', 'biz']
+        festival: ['festival', 'fest'], business: ['shop', 'biz'],
+        // a historical marker, and the places our Things to Do guides name
+        marker: ['marker', 'heritage'], activity: ['activity', 'nature'], shop: ['shop', 'food'], culture: ['culture', 'fest']
     };
     TYPE_ICON.shop = '<path d="M4 10h16v10H4zM3 10l1.5-5h15L21 10M9 20v-5h6v5"/>';
+    TYPE_ICON.marker = '<path d="M5 4h14v11H5zM9 8h6M9 11h4M12 15v6M8 21h8"/>';
+    TYPE_ICON.activity = '<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>';
+    TYPE_ICON.culture = '<circle cx="8" cy="8" r="3"/><circle cx="16.5" cy="9" r="2.5"/><path d="M2.5 20c.5-3.5 2.7-5.5 5.5-5.5s5 2 5.5 5.5M14 14.6c.8-.4 1.6-.6 2.5-.6 2.5 0 4.3 1.8 4.8 5"/>';
+    TYPE_ICON.hero = '<circle cx="12" cy="7" r="3.5"/><path d="M5 21c.6-4.4 3.3-7 7-7s6.4 2.6 7 7"/>';
+    TYPE_ICON.bulb = '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/>';
     function typeOf(c) { return c.kind === 'eat' ? TYPE_OF.food : (c.kind === 'festival' ? TYPE_OF.festival : (TYPE_OF[c.type] || ['pin', 'other'])); }
     function typeIcon(c, cls) { var t = typeOf(c); return '<svg class="' + (cls || 'tw-ticon') + '" viewBox="0 0 24 24" aria-hidden="true">' + TYPE_ICON[t[0]] + '</svg>'; }
     function typeBadge(c) { var t = typeOf(c); return '<span class="tw-card__type tw-tone--' + t[1] + '">' + typeIcon(c) + esc(c.type_label || 'Place') + '</span>'; }
     // groups for the cards that fit today
     var GROUP_OF = { market: 'food', farm: 'food', food: 'food', beach: 'sea', island: 'sea', 'dive site': 'sea', 'resort area': 'sea',
         waterfall: 'water', lake: 'water', river: 'water', spring: 'water', mountain: 'hills', cave: 'hills', viewpoint: 'hills', park: 'parks',
-        church: 'church', museum: 'heritage', heritage: 'heritage', landmark: 'heritage' };
+        church: 'church', museum: 'heritage', heritage: 'heritage', landmark: 'heritage', marker: 'markers',
+        activity: 'things', shop: 'shop', culture: 'culture' };
     var GROUP_LABEL = { food: 'Food stops and markets', sea: 'Beaches and islands', water: 'Waterfalls, lakes and rivers', hills: 'Mountains, caves and viewpoints',
-        parks: 'Parks and plazas', church: 'Churches', heritage: 'Museums and heritage', history: 'On our history trails', fest: 'Festivals', biz: 'Local businesses nearby', other: 'More places' };
-    var GROUP_TONE = { food: 'food', sea: 'sea', water: 'nature', hills: 'nature', parks: 'nature', church: 'heritage', heritage: 'heritage', history: 'heritage', fest: 'fest', biz: 'biz', other: 'other' };
-    // places on our Trace History trails have a group of their own and name their trail; local businesses too
-    function groupOf(c) { return c.biz ? 'biz' : (c.kind === 'eat' ? 'food' : (c.kind === 'festival' ? 'fest' : (c.trails && c.trails.length ? 'history' : (GROUP_OF[c.type] || 'other')))); }
-    function trailLine(c) {
-        if (!c.trails || !c.trails.length) return '';
-        var t = c.trails[0];
-        return '<p class="tw-card__trail">' + typeIcon({ type: 'heritage' }) + '<span><b>History:</b> <a href="' + esc(t.u) + '" target="_blank" rel="noopener">' + esc(t.t) + '</a>'
-            + (c.trails.length > 1 ? ' and ' + (c.trails.length - 1) + ' more trail' + (c.trails.length > 2 ? 's' : '') : '') + '</span></p>';
+        parks: 'Parks and plazas', church: 'Churches', heritage: 'Museums and heritage', history: 'History and heroes', markers: 'Historical markers', things: 'Things to do',
+        shop: 'Pasalubong and crafts', culture: 'Cultures and peoples', fest: 'Festivals', biz: 'Local businesses nearby', other: 'More places' };
+    var GROUP_TONE = { food: 'food', sea: 'sea', water: 'nature', hills: 'nature', parks: 'nature', church: 'heritage', heritage: 'heritage', history: 'heritage',
+        markers: 'heritage', things: 'nature', shop: 'food', culture: 'fest', fest: 'fest', biz: 'biz', other: 'other' };
+    // places on our Trace History trails and hero pages have a group of their own and name their trail or hero; local businesses too
+    function groupOf(c) { return c.biz ? 'biz' : (c.kind === 'eat' ? 'food' : (c.kind === 'festival' ? 'fest' : ((c.trails && c.trails.length) || (c.heroes && c.heroes.length) ? 'history' : (GROUP_OF[c.type] || 'other')))); }
+    // what our other guides say about a card: its heroes, trails, markers, Things to Do guides and trivia (two lines at most)
+    var THING_LABEL = { activity: 'Things to do', shop: 'Pasalubong', culture: 'Culture' };
+    function storyLine(icon, label, list, one, many) {
+        var t = list[0], more = list.length - 1;
+        return '<p class="tw-card__trail">' + '<svg class="tw-ticon" viewBox="0 0 24 24" aria-hidden="true">' + TYPE_ICON[icon] + '</svg>'
+            + '<span><b>' + esc(label) + '</b> <a href="' + esc(t.u) + '" target="_blank" rel="noopener">' + esc(t.t) + '</a>'
+            + (more > 0 ? ' and ' + more + ' more' + (more === 1 ? (one ? ' ' + one : '') : (many ? ' ' + many : '')) : '') + '</span></p>';
+    }
+    function storyLines(c) {
+        var out = [];
+        if (c.heroes && c.heroes.length) out.push(c.heroes.length === 2
+            ? '<p class="tw-card__trail"><svg class="tw-ticon" viewBox="0 0 24 24" aria-hidden="true">' + TYPE_ICON.hero + '</svg><span><b>Heroes:</b> ' + c.heroes.map(function (h) { return '<a href="' + esc(h.u) + '" target="_blank" rel="noopener">' + esc(h.t) + '</a>'; }).join(' and ') + '</span></p>'
+            : storyLine('hero', c.heroes.length > 1 ? 'Heroes:' : 'Hero:', c.heroes, '', ''));
+        if (c.trails && c.trails.length) out.push(storyLine('heritage', 'History:', c.trails, 'trail', 'trails'));
+        if (c.markers && c.markers.length && c.type !== 'marker') out.push(storyLine('marker', c.markers.length > 1 ? 'Markers:' : 'Marker:', c.markers, '', ''));
+        if (c.things && c.things.length) out.push(storyLine(c.things[0].h || 'activity', (THING_LABEL[c.things[0].h] || 'Things to do') + ':', c.things, '', ''));
+        (c.trivia || []).forEach(function (t) { out.push(storyLine('bulb', t.f ? 'Did you know?' : 'On our list:', [t], '', '')); });
+        return out.slice(0, 2).join('');
+    }
+    // where to eat, buy or find it, from our guides ("Where:"), or where a marker stands
+    function whereLine(c) {
+        if (!c.where || !(c.kind === 'eat' || c.origin)) return '';
+        return '<p class="tw-card__where">' + typeIcon({ type: c.origin === 'marker' ? 'marker' : (c.origin === 'thing' ? c.type : 'market') }) + '<span>' + (c.origin === 'marker' ? '' : '<b>Where:</b> ') + esc(c.where) + '</span></p>';
     }
     function foodTrip() { return S.interests.indexOf('food') !== -1; }
     // on a food trip the places to buy or eat the local food are stops too
@@ -705,9 +733,9 @@
             + '<span class="tw-card__from">' + how + esc(tag) + '</span></div>'
             + '<span class="tw-card__add" aria-hidden="true">' + ICON.plus + '</span>'
             + '<div class="tw-card__body"><h4>' + esc(c.title) + '</h4><p class="tw-card__place">' + esc(c.place) + ' · ' + (c.place === R.night.n ? 'in town' : (o.from[0] <= 15 ? 'near ' + esc(R.night.n) : short(o.from[0]) + ' from ' + esc(R.night.n))) + '</p>'
-            + (c.kind === 'eat' && c.where ? '<p class="tw-card__where">' + typeIcon({ type: 'market' }) + '<span><b>Where:</b> ' + esc(c.where) + '</span></p>' : '')
+            + whereLine(c)
             + (c.blurb ? '<p class="tw-card__blurb">' + esc(c.blurb) + '</p>' : '')
-            + trailLine(c)
+            + storyLines(c)
             + '<div class="tw-card__meta"><span>' + ICON.clock + esc(S.visit[c.key] != null ? short(S.visit[c.key]) + ' there' : c.visit_label) + '</span>'
             + (dim ? '<span class="tw-card__why">Needs ' + short(o.need) + ' with the travel; ' + short(Math.max(0, D.budget - R.used)) + ' left on Day ' + (R.d + 1) + '</span>'
                    : (o.night ? '<span class="tw-card__fit is-night">' + ICON.moon + 'Stay nearby tonight</span>' : '<span class="tw-card__fit">Fits Day ' + (R.d + 1) + '</span>'))
@@ -756,7 +784,7 @@
         if (fresh) { var t = $('[data-r-today]'); t.style.animation = 'none'; void t.offsetWidth; t.style.animation = ''; }
         var counts = {};
         o.fits.forEach(function (f) { (f.c.tags || []).forEach(function (t) { counts[t] = (counts[t] || 0) + 1; }); if (f.c.kind === 'festival') counts.festival = (counts.festival || 0) + 1; });
-        var tabs = [['all', 'All']].concat(foodTrip() ? [['food', 'Food']] : []).concat([['beaches', 'Beaches'], ['nature', 'Nature'], ['heritage', 'Heritage'], ['diving', 'Diving'], ['family', 'Family'], ['festival', 'Festivals']])
+        var tabs = [['all', 'All']].concat(foodTrip() ? [['food', 'Food']] : []).concat([['beaches', 'Beaches'], ['nature', 'Nature'], ['heritage', 'Heritage'], ['culture', 'Culture'], ['diving', 'Diving'], ['family', 'Family'], ['festival', 'Festivals']])
             .filter(function (t) { return t[0] === 'all' || counts[t[0]]; });
         if (!tabs.some(function (t) { return t[0] === R.tab; })) R.tab = 'all';
         $('[data-r-tabs]').innerHTML = tabs.map(function (t) { return '<button type="button" class="tw-tab' + (R.tab === t[0] ? ' is-on' : '') + '" data-rtab="' + t[0] + '">' + t[1] + '<b>' + (t[0] === 'all' ? o.fits.length : counts[t[0]]) + '</b></button>'; }).join('');
@@ -1378,7 +1406,7 @@
                     + '<span class="tw-pstop__body"><span class="tw-pstop__time">' + clock(a) + ' to ' + clock(t) + '</span>'
                     + '<strong>' + esc(c.title) + '</strong>'
                     + '<span class="tw-pstop__meta tw-tone-ink--' + ty[1] + '">' + typeIcon(c, 'tw-ticon') + esc(tlabel(c)) + '<em>' + esc(c.place) + '</em></span>'
-                    + ((c.kind === 'eat' || c.kind === 'food') && c.where ? '<span class="tw-itin__where">' + esc(c.where) + '</span>' : '') + '</span>'
+                    + ((c.kind === 'eat' || c.kind === 'food' || c.origin === 'thing') && c.where ? '<span class="tw-itin__where">' + esc(c.where) + '</span>' : '') + '</span>'
                     + '<span class="tw-pstop__side"><span class="tw-dur" data-dur-k="' + esc(k) + '"><button type="button" data-pdur="-1" aria-label="Less time at ' + esc(c.title) + '">&minus;</button><b title="Time at this stop">' + esc(short(vis(k))) + '</b><button type="button" data-pdur="1" aria-label="More time at ' + esc(c.title) + '">+</button></span>'
                     + '<button type="button" class="tw-pstop__x" data-p-remove="' + esc(k) + '" title="Take it out of the trip" aria-label="Remove ' + esc(c.title) + '">&times;</button></span>'
                     + '</div>' + foodTip(k, tipped) + '</li>';

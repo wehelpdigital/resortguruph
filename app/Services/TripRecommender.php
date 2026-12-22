@@ -83,12 +83,13 @@ class TripRecommender
      */
     public function candidates(string $prov): array
     {
-        return Cache::remember('trip_cands_v8_' . md5($prov), 600, fn () => $this->buildCandidates($prov));
+        return Cache::remember('trip_cands_v9_' . md5($prov), 600, fn () => $this->buildCandidates($prov));
     }
 
     private function buildCandidates(string $prov): array
     {
         $out = []; $seen = []; $byTown = []; $seenImg = []; $seenLl = [];
+        $this->markerCard = [];
         $rows = DB::table('rg_tourist_spots as s')->join('rg_media as m', 'm.id', '=', 's.media_id')
             ->leftJoin('rg_seo_pages as p', 'p.keyword_id', '=', 's.keyword_id')->leftJoin('rg_keywords as k', 'k.id', '=', 's.keyword_id')
             ->where('s.status', 'published')
@@ -143,7 +144,13 @@ class TripRecommender
             ];
         }
 
-        $this->addHistoryStops($prov, $out, $seenImg);
+        // the history pages: trail stops, the places of the hero pages, then the historical markers
+        $made = [];
+        $this->addHistoryStops($prov, $out, $seenImg, $made);
+        $this->addHeroPlaces($prov, $out, $seenImg, $made);
+        $this->addMarkers($prov, $out, $seenImg, $made);
+        // the Things to Do guides: where to do an activity, buy a pasalubong or meet a people
+        $this->addThings($prov, $out, $seenImg);
 
         $seenDish = [];
         foreach ($this->geo->foods($prov) as $f) {
@@ -176,6 +183,8 @@ class TripRecommender
                 'source_type' => 'custom', 'source_id' => null,
             ];
         }
+        // the eateries our dish guides name in this province, for dishes the town research does not have
+        $this->addDishStops($prov, $out, $seenImg, $seenDish);
 
         if (Schema::hasTable('rg_fiestas')) {
             foreach (DB::table('rg_fiestas')->where('is_published', 1)->where('province', $prov)->get() as $f) {
@@ -211,9 +220,12 @@ class TripRecommender
         }
         foreach ($out as &$c) {
             $p = isset($c['image']) ? ltrim(preg_replace('~^/storage/~', '', (string) $c['image']), '/') : '';
-            $c['credit'] = $credits[$p] ?? null;
+            // hero and marker photos carry their credit in their own files
+            $c['credit'] = $credits[$p] ?? ($c['credit'] ?? null);
         }
         unset($c);
+        // "Did you know?": the trivia lists that name a place or dish on a card
+        $this->addTrivia($prov, $out);
         return $out;
     }
 
@@ -229,10 +241,9 @@ class TripRecommender
      * that card; the others become heritage cards of their own, with the stop's checked photo, linking
      * to the stop on its trail page. A place on two trails is one card with both.
      */
-    private function addHistoryStops(string $prov, array &$out, array &$seenImg): void
+    private function addHistoryStops(string $prov, array &$out, array &$seenImg, array &$made): void
     {
         $loc = app(PlaceLocator::class);
-        $made = [];
         foreach (HistoryTrails::pages() as $tp) {
             foreach (array_values($tp['stops']) as $si => $st) {
                 if (!isset($st['lat'], $st['lng']) || ($loc->province((string) ($st['province'] ?? '')) ?? '') !== $prov) continue;
@@ -241,15 +252,7 @@ class TripRecommender
                 $ll = [(float) $st['lat'], (float) $st['lng']];
                 $trail = ['t' => (string) ($tp['card_title'] ?? $tp['h1']), 'u' => HistoryTrails::url($tp['slug']) . '#stop-' . ($si + 1), 'd' => (string) ($st['date'] ?? '')];
                 $photo = (string) ($st['photo'] ?? '');
-                $hit = null;
-                foreach ($out as $i => $c) {
-                    if ($c['kind'] !== 'place') continue;
-                    // a one-word name ("Rizal") must be the same spot; a longer one may be a few streets off; the
-                    // same photo counts only with a matching name (a river cruise card can carry the church photo)
-                    $km = TravelGeo::km($c['ll'], $ll);
-                    $words = $km < 3 ? self::sameName($c['title'], $name) : 0;
-                    if ($words >= 2 || ($words === 1 && ($km < .8 || ($photo !== '' && $c['image'] === $photo)))) { $hit = $i; break; }
-                }
+                $hit = self::matchPlace($out, $name, $ll, $photo);
                 $t = $this->geo->findTown((string) ($st['town'] ?? ''), $prov);
                 $key = self::historyKey($prov, $name, $t['k'] ?? null);
                 $hit ??= $made[$key] ?? null;
@@ -276,6 +279,498 @@ class TripRecommender
         }
     }
 
+    /**
+     * The place card for a name near $ll, or null. A one-word name ("Rizal") must be the same spot, a
+     * longer one may be a few streets off (within $within km, or in town $town); the same photo counts
+     * only with a matching name (a river cruise card can carry the church photo). $narrow: the name must
+     * carry the card's words (a marker "Rizal Monument, Rizal Park" is the Rizal Monument card's, a marker
+     * at "Manila North Cemetery" is not the card of one tomb there).
+     */
+    private static function matchPlace(array $out, string $name, array $ll, string $photo = '', ?string $town = null, float $within = 3, bool $narrow = false): ?int
+    {
+        if (trim($name) === '') return null;
+        foreach ($out as $i => $c) {
+            if ($c['kind'] !== 'place') continue;
+            $km = TravelGeo::km($c['ll'], $ll);
+            $words = ($km < $within || ($town !== null && ($c['town'] ?? null) === $town)) ? self::sameName((string) $c['title'], $name, $narrow) : 0;
+            if ($words >= 2 || ($words === 1 && ($km < .8 || ($photo !== '' && ($c['image'] ?? '') === $photo)))) return $i;
+        }
+        return null;
+    }
+
+    /** Add a link to one of a card's lists (trails, heroes, markers, things, trivia), once per title. */
+    private static function tag(array &$card, string $list, array $tag): void
+    {
+        foreach ($card[$list] ?? [] as $t) if (($t['t'] ?? '') === $tag['t']) return;
+        $card[$list][] = $tag;
+    }
+
+    /** The town of the province nearest to a point (within $maxKm), or null. */
+    private function nearestTown(string $prov, array $ll, float $maxKm = 40): ?array
+    {
+        $this->townsCache[$prov] ??= array_filter($this->geo->townsOf($prov), fn ($t) => !empty($t['ll']));
+        $best = null; $bd = $maxKm;
+        foreach ($this->townsCache[$prov] as $t) {
+            $d = TravelGeo::km($t['ll'], $ll);
+            if ($d < $bd) { $bd = $d; $best = $t; }
+        }
+        return $best;
+    }
+
+    private array $townsCache = [];
+
+    /** PlaceLocator::locateAll() once per name (the same guides are read for every province). */
+    private static function locateAll(string $place): array
+    {
+        static $memo = [];
+        return $memo[$place] ??= app(PlaceLocator::class)->locateAll($place);
+    }
+
+    /**
+     * The town of a located place: the town PlaceLocator found, else the town its name lists ("Museo
+     * Sugbo, Cebu City, Cebu"), else the nearest one (a site in the sea of a town's waters).
+     */
+    private function townOf(array $l, string $place, string $prov): ?array
+    {
+        if (str_starts_with($l['key'], 'town:')) return $this->geo->town($prov, substr($l['key'], strpos($l['key'], '|') + 1));
+        $loc = app(PlaceLocator::class);
+        foreach (array_slice(array_map('trim', explode(',', (string) preg_replace('~\s*\(.*?\)~', '', $place))), 1) as $part) {
+            if ($part !== '' && ($t = $loc->town($prov, $part)) && ($t['p'] ?? $prov) === $prov && !empty($t['ll']) && TravelGeo::km($t['ll'], $l['ll']) < 40) return $t;
+        }
+        return $this->nearestTown($prov, $l['ll']);
+    }
+
+    /** "Taboan Public Market" from "Taboan Public Market, Cebu City, Cebu". */
+    private static function firstPart(string $place): string
+    {
+        return trim(explode(',', (string) preg_replace('~\s*\(.*?\)~', '', $place))[0]);
+    }
+
+    /**
+     * The places to visit on the Philippine Heroes pages (App\Services\Heroes) in this province. A place
+     * that is already a card (a spot, a trail stop) names the hero on it; the others with a checked photo
+     * become cards of their own, linking to the place on the hero's page.
+     */
+    private function addHeroPlaces(string $prov, array &$out, array &$seenImg, array &$made): void
+    {
+        $loc = app(PlaceLocator::class);
+        foreach (Heroes::pages() as $hp) {
+            foreach (array_values((array) ($hp['places'] ?? [])) as $pi => $pl) {
+                if (!isset($pl['lat'], $pl['lng']) || Heroes::abroad($pl) || ($loc->province((string) ($pl['province'] ?? '')) ?? '') !== $prov) continue;
+                $name = trim((string) ($pl['name'] ?? ''));
+                if ($name === '') continue;
+                $ll = [(float) $pl['lat'], (float) $pl['lng']];
+                $hero = ['t' => (string) $hp['name'], 'u' => Heroes::url($hp['slug']) . '#place-' . ($pi + 1)];
+                $photo = Heroes::photo($pl, false);
+                $src = (string) ($photo['src'] ?? '');
+                $t = $this->geo->findTown((string) ($pl['town'] ?? ''), $prov) ?? $this->nearestTown($prov, $ll);
+                $key = self::historyKey($prov, $name, $t['k'] ?? null);
+                $hit = self::matchPlace($out, $name, $ll, $src) ?? ($made[$key] ?? null);
+                $qid = trim((string) ($pl['marker'] ?? ''));
+                if ($hit !== null) {
+                    self::tag($out[$hit], 'heroes', $hero);
+                    if ($qid !== '') $this->markerCard[$qid] ??= $hit;
+                    continue;
+                }
+                // every card in the planner has a picture
+                if ($src === '' || isset($seenImg[$src])) continue;
+                $type = self::heroType((string) ($pl['kind'] ?? ''), $name);
+                $made[$key] = count($out);
+                if ($qid !== '') $this->markerCard[$qid] = count($out);
+                $seenImg[$src] = true;
+                $out[] = [
+                    'key' => $key, 'kind' => 'place', 'title' => $name, 'place' => $t['n'] ?? (string) ($pl['town'] ?? ''), 'province' => $prov,
+                    'type' => $type, 'visit' => TravelGeo::visit($type), 'tags' => TravelGeo::interestsOf($type), 'll' => $ll,
+                    'i' => $t['i'] ?? ($this->geo->province($prov)['i'] ?? 'luzon'), 'town' => $t['k'] ?? null, 'image' => $src, 'url' => $hero['u'],
+                    'blurb' => Str::limit(trim(strip_tags((string) ($pl['what'] ?? ''))), 150), 'guide' => false, 'featured' => false,
+                    'source_type' => 'history', 'source_id' => null, 'origin' => 'hero', 'heroes' => [$hero], 'credit' => $photo['credit'] ?? null,
+                    // a little below the well-known sights, so a ready-made plan mixes them in rather than filling up with them
+                    'boost' => 0.8,
+                ];
+            }
+        }
+    }
+
+    /** What kind of place a hero page's place is: its name first ("Malolos Church"), then its kind. */
+    private static function heroType(string $kind, string $name): string
+    {
+        $t = self::historyType($name);
+        if ($t !== 'heritage') return $t;
+        return match ($kind) {
+            'church' => 'church', 'museum', 'house' => 'museum', 'marker' => 'marker', 'monument' => 'landmark', 'park' => 'park',
+            default => 'heritage',
+        };
+    }
+
+    /** New marker cards a province gets at most, and a town (every marker still names the card of its site). */
+    private const MARKER_CARDS = 24;
+    private const MARKER_TOWN = 3;
+
+    /** The card a hero place already made for its marker, by Wikidata id (filled by addHeroPlaces). */
+    private array $markerCard = [];
+
+    /**
+     * The historical markers in this province (App\Services\HistoricalMarkers). A marker at a place that
+     * is already a card names itself on that card; a written one with a photo becomes a short stop of its
+     * own, a few a town (a city of markers does not fill the list), the ones about our heroes first.
+     */
+    private function addMarkers(string $prov, array &$out, array &$seenImg, array &$made): void
+    {
+        $slug = Str::slug($prov);
+        if (!isset(HistoricalMarkers::provinces()[$slug])) return;
+        $new = [];
+        foreach (HistoricalMarkers::inProvince($slug) as $qid => $m) {
+            if (!isset($m['lat'], $m['lng']) || empty($m['slug'])) continue;
+            $qid = (string) ($m['qid'] ?? $qid);
+            $w = HistoricalMarkers::written($qid);
+            $title = HistoricalMarkers::title($m, $w);
+            $ll = [(float) $m['lat'], (float) $m['lng']];
+            $tag = ['t' => $title, 'u' => HistoricalMarkers::url($slug, (string) $m['slug']), 'y' => HistoricalMarkers::year($m['date'] ?? null)];
+            $hero = Heroes::forMarker($qid);
+            $heroTag = $hero ? ['t' => (string) $hero['name'], 'u' => Heroes::url($hero['slug'])] : null;
+            // the site the marker stands at ("Angat Church"), what it commemorates, then its title
+            $hit = $this->markerCard[$qid] ?? null;
+            foreach (array_filter([(string) ($m['place'] ?? ''), ...array_map('strval', array_column((array) ($m['commemorates'] ?? []), 'label')), $title, (string) $m['name']]) as $n) {
+                $hit ??= self::matchPlace($out, $n, $ll, '', null, 1.5, true);
+            }
+            if ($hit !== null) {
+                self::tag($out[$hit], 'markers', $tag);
+                if ($heroTag) self::tag($out[$hit], 'heroes', $heroTag);
+                continue;
+            }
+            $photo = HistoricalMarkers::photo($m, $title);
+            if (!$w || !$photo || isset($seenImg[$photo['src']])) continue;
+            $new[] = ['m' => $m, 'w' => $w, 'title' => $title, 'll' => $ll, 'tag' => $tag, 'hero' => $heroTag, 'photo' => $photo];
+        }
+        // our heroes' markers first, then markers at a named site, then those whose photo shows the plaque itself
+        usort($new, fn ($a, $b) => [$a['hero'] ? 0 : 1, trim((string) ($a['m']['place'] ?? '')) !== '' ? 0 : 1, ($a['photo']['kind'] ?? '') === 'vicinity' ? 1 : 0]
+            <=> [$b['hero'] ? 0 : 1, trim((string) ($b['m']['place'] ?? '')) !== '' ? 0 : 1, ($b['photo']['kind'] ?? '') === 'vicinity' ? 1 : 0]);
+        $perTown = []; $n = 0; $mine = [];
+        foreach ($new as $x) {
+            if ($n >= self::MARKER_CARDS) break;
+            $src = $x['photo']['src'];
+            $t = $this->geo->findTown((string) ($x['m']['town'] ?? ''), $prov) ?? $this->nearestTown($prov, $x['ll']);
+            $tk = $t['k'] ?? '';
+            if (($perTown[$tk] ?? 0) >= self::MARKER_TOWN || isset($seenImg[$src])) continue;
+            $key = self::historyKey($prov, $x['title'], $t['k'] ?? null);
+            // two markers at one site (the Mabini Shrine and the house in it): one card with both
+            foreach ($mine as $j) if (TravelGeo::km($out[$j]['ll'], $x['ll']) < .15) { $key = $out[$j]['key']; break; }
+            if (isset($made[$key])) { self::tag($out[$made[$key]], 'markers', $x['tag']); if ($x['hero']) self::tag($out[$made[$key]], 'heroes', $x['hero']); continue; }
+            $mine[] = count($out);
+            $made[$key] = count($out);
+            $seenImg[$src] = true;
+            $perTown[$tk] = ($perTown[$tk] ?? 0) + 1;
+            $n++;
+            $out[] = [
+                'key' => $key, 'kind' => 'place', 'title' => $x['title'], 'place' => $t['n'] ?? (string) ($x['m']['town'] ?? ''), 'province' => $prov,
+                'type' => 'marker', 'visit' => TravelGeo::visit('marker'), 'tags' => TravelGeo::interestsOf('marker'), 'll' => $x['ll'],
+                'i' => $t['i'] ?? ($this->geo->province($prov)['i'] ?? 'luzon'), 'town' => $t['k'] ?? null, 'image' => $src, 'url' => $x['tag']['u'],
+                'blurb' => Str::limit($x['w']['summary'], 150), 'where' => $x['w']['visit'] !== '' ? Str::limit($x['w']['visit'], 200) : null,
+                'guide' => false, 'featured' => false, 'source_type' => 'history', 'source_id' => null, 'origin' => 'marker',
+                'markers' => [$x['tag']], 'heroes' => $x['hero'] ? [$x['hero']] : null,
+                'credit' => preg_replace('~^Photo:\s*~', '', (string) $x['photo']['credit']),
+            ];
+        }
+    }
+
+    /**
+     * The trip planner card of a Things to Do item page (partials/page-aside `plan`): the planner opens on
+     * the province where the guide names the most places, with the item's interest picked. Null when no
+     * place it names is in a province the planner covers.
+     */
+    public function hubPlan(string $hub, string $slug, string $catKey, string $name): ?array
+    {
+        $c = HubItems::content($hub, $slug);
+        if (!$c || !$c['where']) return null;
+        $dests = array_flip(array_column($this->destinations(), 'p'));
+        $tally = [];
+        foreach ($c['where'] as $w) {
+            foreach (self::locateAll($w['place']) as $l) {
+                $p = (string) ($l['prov'] ?? '');
+                if ($p !== '' && isset($dests[$p])) { $tally[$p] = ($tally[$p] ?? 0) + 1; break; }
+            }
+        }
+        if (!$tally) return null;
+        arsort($tally);
+        $prov = (string) array_key_first($tally);
+        $interest = $hub === 'foods' ? 'food' : self::thingTags($hub, $catKey, $name)[0];
+        $label = ucfirst($interest);
+        return [
+            'title' => ['foods' => 'Plan a food trip', 'buys' => 'Add it to a trip', 'activities' => 'Make it part of a trip', 'cultures' => 'Plan a culture trip'][$hub] ?? 'Plan a trip',
+            'text' => 'The free trip planner suggests the places this guide names, with stops nearby. Start a ' . $prov . ' trip with ' . $label . ' already picked.',
+            'url' => route('dashboard.trips.create', ['prov' => $prov, 'interest' => $interest]),
+        ];
+    }
+
+    /** The Things to Do guides that name places to go, and the type of card they make. */
+    public const THING_HUBS = ['activities' => 'activity', 'buys' => 'shop', 'cultures' => 'culture'];
+
+    /** The card key of a Things to Do item in a province (also used to leave out items a trip already has). */
+    public static function thingKey(string $prov, string $url): string
+    {
+        return 't' . substr(md5($prov . '|' . preg_replace('~#.*$~', '', $url)), 0, 10);
+    }
+
+    /**
+     * The Things to Do guides (App\Services\HubItems): where to do an activity, buy a pasalubong or see a
+     * people's culture. A named site that is already a card names the guide on it; otherwise the item is
+     * one card in the province, at the first place the guide names here, with the others listed with it.
+     * A people's home town is not a stop: only a museum, village or centre the guide names is.
+     */
+    private function addThings(string $prov, array &$out, array &$seenImg): void
+    {
+        $thingAt = [];
+        foreach (self::THING_HUBS as $hub => $type) {
+            foreach (HubItems::categories($hub) as $cat) {
+                foreach ($cat['items'] ?? [] as $it) {
+                    $slug = (string) ($it['slug'] ?? '');
+                    $c = $slug !== '' ? HubItems::content($hub, $slug) : null;
+                    if (!$c || !$c['written'] || !$c['where']) continue;
+                    $name = trim((string) preg_replace('~\s*\(.*?\)~', '', (string) ($it['name'] ?? '')));
+                    $base = HubItems::url($hub, $slug);
+                    $spots = []; $matched = false;
+                    foreach ($c['where'] as $wi => $w) {
+                        foreach (self::locateAll($w['place']) as $l) {
+                            if (($l['prov'] ?? '') !== $prov || $l['level'] === 'province') continue;
+                            if ($hub === 'cultures' && $l['level'] === 'town') continue;
+                            $site = $l['level'] === 'town' ? '' : self::firstPart($w['place']);
+                            // a pasalubong guide also names places to see it (a museum with capiz windows): only shops are stops
+                            if ($hub === 'buys' && preg_match('~\b(museum|museo|church|cathedral|school|university)\b~i', $site)) continue;
+                            $tk = str_starts_with($l['key'], 'town:') ? substr($l['key'], strpos($l['key'], '|') + 1) : null;
+                            $hit = $site !== '' ? self::matchPlace($out, $site, $l['ll'], '', $l['level'] === 'near' ? $tk : null, 2) : null;
+                            if ($hit !== null) {
+                                self::tag($out[$hit], 'things', ['t' => $name, 'u' => $base . '#where-' . ($wi + 1), 'h' => $type]);
+                                $matched = true;
+                            } else {
+                                $spots[] = ['w' => $w, 'wi' => $wi, 'll' => $l['ll'], 'site' => $site, 'tk' => $tk, 'l' => $l];
+                            }
+                            break;
+                        }
+                    }
+                    if ($matched || !$spots) continue;
+                    $photo = null;
+                    foreach (HubItems::photos($hub, $it) as $ph) if (!isset($seenImg[$ph['src']])) { $photo = $ph; break; }
+                    if (!$photo) continue; // every card in the planner has a picture
+                    $first = $spots[0];
+                    $t = $this->townOf($first['l'], $first['w']['place'], $prov);
+                    if (!$t) continue;
+                    // two guides at one site (ziplining and rappelling at the same park): one card names the other
+                    $siteKey = GuideHtml::nameKey($first['site'] !== '' ? $first['site'] : $t['n']) . '|' . $t['k'];
+                    if (isset($thingAt[$siteKey])) {
+                        self::tag($out[$thingAt[$siteKey]], 'things', ['t' => $name, 'u' => $base . '#where-' . ($first['wi'] + 1), 'h' => $type]);
+                        continue;
+                    }
+                    $thingAt[$siteKey] = count($out);
+                    $seenImg[$photo['src']] = true;
+                    $also = array_values(array_unique(array_filter(array_map(fn ($s) => $s['site'] !== '' ? $s['site'] : ($s['tk'] ? ($this->geo->town($prov, $s['tk'])['n'] ?? '') : ''), array_slice($spots, 1)))));
+                    $where = ($first['site'] !== '' && $first['site'] !== $t['n'] ? $first['site'] . ', ' : '') . $t['n']
+                        . ($first['w']['note'] !== '' ? ': ' . rtrim($first['w']['note'], '.') . '.' : '.')
+                        . ($also ? ' Also ' . (count($also) > 1 ? implode(', ', array_slice($also, 0, -1)) . ' and ' . end($also) : $also[0]) . '.' : '');
+                    $out[] = [
+                        'key' => self::thingKey($prov, $base), 'kind' => 'place', 'title' => $hub === 'cultures' ? $name . ' culture' : $name, 'place' => $t['n'], 'province' => $prov,
+                        'type' => $type, 'visit' => TravelGeo::visit($type), 'tags' => self::thingTags($hub, (string) ($cat['key'] ?? ''), $name), 'll' => $first['ll'],
+                        'i' => $t['i'] ?? ($this->geo->province($prov)['i'] ?? 'luzon'), 'town' => $t['k'], 'image' => $photo['src'], 'url' => $base . '#where-' . ($first['wi'] + 1),
+                        'blurb' => Str::limit(trim(strip_tags($c['intro'])), 150), 'where' => Str::limit($where, 220), 'guide' => false, 'featured' => false,
+                        'source_type' => 'thing', 'source_id' => null, 'origin' => 'thing', 'credit' => $photo['credit'] !== '' ? $photo['credit'] : null,
+                    ];
+                }
+            }
+        }
+    }
+
+    /** The trip interests a Things to Do item serves, from its guide and category. */
+    public static function thingTags(string $hub, string $cat, string $name): array
+    {
+        $tags = match ($hub . '/' . $cat) {
+            'activities/water' => ['beaches'], 'activities/land', 'activities/air' => ['nature'], 'activities/nature' => ['nature', 'family'],
+            'activities/entertainment', 'activities/leisure' => ['family'], 'activities/cultural' => ['culture', 'heritage'],
+            'buys/agriculture', 'buys/packaged' => ['food'], 'buys/textiles', 'buys/crafts' => ['culture'],
+            default => ['culture'],
+        };
+        if ($hub === 'activities' && preg_match('~\b(div|snorkel)~i', $name)) array_unshift($tags, 'diving');
+        return $tags;
+    }
+
+    /**
+     * The eateries and markets our dish guides (the foods hub) name in this province, for the dishes the
+     * town research does not list here: a food stop at the first one, and the dish to try on the way.
+     */
+    private function addDishStops(string $prov, array &$out, array &$seenImg, array &$seenDish): void
+    {
+        foreach (HubItems::categories('foods') as $cat) {
+            foreach ($cat['items'] ?? [] as $it) {
+                $slug = (string) ($it['slug'] ?? '');
+                $c = $slug !== '' ? HubItems::content('foods', $slug) : null;
+                if (!$c || !$c['written'] || !$c['where']) continue;
+                $name = trim((string) preg_replace('~\s*\(.*?\)~', '', (string) ($it['name'] ?? '')));
+                $dk = GuideHtml::nameKey($name);
+                if ($dk === '' || isset($seenDish[$dk])) continue;
+                foreach ($c['where'] as $wi => $w) {
+                    $l = null;
+                    foreach (self::locateAll($w['place']) as $x) if (($x['prov'] ?? '') === $prov && $x['level'] !== 'province') { $l = $x; break; }
+                    if (!$l) continue;
+                    $photo = null;
+                    foreach (HubItems::photos('foods', $it) as $ph) if (!isset($seenImg[$ph['src']])) { $photo = $ph; break; }
+                    $t = $this->townOf($l, $w['place'], $prov);
+                    if (!$photo || !$t) break;
+                    $seenDish[$dk] = true;
+                    $site = $l['level'] === 'town' ? '' : self::firstPart($w['place']);
+                    $where = Str::limit(($site !== '' && $site !== $t['n'] ? $site . ', ' : '') . $t['n'] . ($w['note'] !== '' ? ': ' . rtrim($w['note'], '.') . '.' : ''), 220);
+                    $h = substr(md5($prov . '|' . $name), 0, 10);
+                    $card = [
+                        // a dish from all over (adobo, isaw) comes after the province's own (the regional dishes, the town research)
+                        'boost' => in_array((string) ($cat['key'] ?? ''), ['luzon', 'visayas', 'mindanao'], true) ? 0 : -0.8,
+                        'title' => $name, 'place' => $t['n'], 'province' => $prov, 'type' => 'food', 'visit' => TravelGeo::visit('food'), 'tags' => ['food'],
+                        'll' => $l['ll'], 'i' => $t['i'] ?? ($this->geo->province($prov)['i'] ?? 'luzon'), 'town' => $t['k'], 'image' => $photo['src'],
+                        'url' => HubItems::url('foods', $slug) . '#where-' . ($wi + 1), 'blurb' => Str::limit(trim(strip_tags($c['intro'])), 150), 'where' => $where,
+                        'guide' => false, 'featured' => false, 'source_type' => 'thing', 'source_id' => null, 'origin' => 'dish',
+                        'credit' => $photo['credit'] !== '' ? $photo['credit'] : null,
+                    ];
+                    // a stop of its own on a food trip, and a dish to try when the day passes through
+                    $out[] = ['key' => 'g' . $h, 'kind' => 'eat'] + $card;
+                    $out[] = ['key' => 'f' . $h, 'kind' => 'food'] + $card;
+                    break;
+                }
+            }
+        }
+    }
+
+    /** Where the trivia items are, by their `where` part (the same lists are read for every province). */
+    private static array $triviaLoc = [];
+
+    /** Trivia kinds that can be about a place or a dish on a card. */
+    private const TRIVIA_KINDS = ['heritage', 'nature', 'place', 'record', 'award', 'dish', 'drink'];
+
+    /**
+     * "Did you know?": the trivia lists (App\Services\Trivia) that name a place or dish on a card. An item
+     * belongs to a card that shows its checked photo, or whose name it carries near where the item is; a
+     * dish to the dish of the same name (anywhere for a national dish). One line per list a card.
+     */
+    private function addTrivia(string $prov, array &$out): void
+    {
+        $loc = app(PlaceLocator::class);
+        // a card's own words, its town and province left out ("Museo Ilocos Norte" has none)
+        $sig = [];
+        foreach ($out as $i => $c) if ($c['kind'] === 'place') $sig[$i] = self::sig((string) $c['title'], (string) $c['place'], $prov);
+        $byImg = [];
+        foreach ($out as $i => $c) if (!empty($c['image']) && !empty($sig[$i])) $byImg[$c['image']][] = $i;
+        foreach (Trivia::pages() as $slug => $tp) {
+            $used = [];
+            $list = (string) ($tp['card_title'] ?? $tp['h1'] ?? '');
+            foreach ($tp['sections'] ?? [] as $s) {
+                foreach ($s['items'] ?? [] as $it) {
+                    $full = (string) ($it['name'] ?? '');
+                    // the anchors are made for every item, in page order, as the page makes them
+                    $anchor = Trivia::anchor($full, $used);
+                    $kind = (string) ($it['kind'] ?? '');
+                    if (!in_array($kind, self::TRIVIA_KINDS, true)) continue;
+                    $name = trim((string) preg_replace('~\s*\(.*?\)~', '', $full));
+                    $dish = in_array($kind, ['dish', 'drink'], true);
+                    // "Largest mixed-use indoor theatre: the Philippine Arena", "Guimaras mango, first Philippine geographical
+                    // indication"; a part that only names a province ("Ilocos Norte, the Garlic Capital") is no place, and one
+                    // that names a town only counts for a card of that very name ("Binondo")
+                    $names = array_values(array_unique(array_filter(array_map('trim', [
+                        $name, preg_replace('~^.*?:\s*(the\s+)?~i', '', $name), explode(':', $name)[0], explode(',', $name)[0],
+                    ]), fn ($n) => mb_strlen($n) >= 4 && ($dish || !$loc->province($n)))));
+                    $townish = $dish ? [] : array_flip(array_filter($names, fn ($n) => (bool) $loc->town($prov, $n)));
+                    // where it is: the places in this province the item names ("Paoay, Ilocos Norte; Manila")
+                    $here = []; $elsewhere = false; $inTown = [];
+                    foreach (array_filter(array_map('trim', explode(';', (string) ($it['where'] ?? '')))) as $part) {
+                        $l = self::$triviaLoc[$part] ??= ($loc->locate($part) ?: false);
+                        if (!$l) continue;
+                        if (($l['prov'] ?? '') === $prov) $here[] = $l; else $elsewhere = true;
+                        // "Paoay, Ilocos Norte": the item is in that town
+                        if (($l['prov'] ?? '') === $prov && $l['level'] === 'town') $inTown[TravelGeo::townKey(self::firstPart($part))] = true;
+                    }
+                    $hits = [];
+                    if ($dish) {
+                        if (!$here && $elsewhere) continue;
+                        $keys = array_flip(array_map(fn ($n) => GuideHtml::nameKey($n), $names));
+                        foreach ($out as $i => $c) {
+                            if (in_array($c['kind'], ['food', 'eat'], true) && isset($keys[GuideHtml::nameKey((string) $c['title'])])) $hits[$i] = true;
+                        }
+                    } else {
+                        // the card that shows the item's checked photo, when the item names it or lists the card's town
+                        // (a photo can only illustrate: Fort Santiago for "Cacao arrives on the galleons")
+                        $own = self::sig($name, '', '');
+                        foreach ($byImg[(string) ($it['photo'] ?? '')] ?? [] as $i) {
+                            if (array_intersect($sig[$i], $own) || isset($inTown[(string) ($out[$i]['town'] ?? '')])) $hits[$i] = true;
+                        }
+                        foreach ($here as $l) {
+                            foreach ($out as $i => $c) {
+                                if (empty($sig[$i]) || isset($hits[$i])) continue;
+                                if ($l['level'] !== 'province' && TravelGeo::km($c['ll'], $l['ll']) >= 15) continue;
+                                foreach ($names as $n) {
+                                    if (isset($townish[$n])) { if (self::canon((string) $c['title']) === self::canon($n)) { $hits[$i] = true; break; } continue; }
+                                    $words = self::sameName((string) $c['title'], $n);
+                                    if ($words >= 2 || ($words === 1 && $l['level'] !== 'province' && self::canon((string) $c['title']) === self::canon($n))) { $hits[$i] = true; break; }
+                                }
+                            }
+                        }
+                    }
+                    foreach (array_keys($hits) as $i) {
+                        $have = $out[$i]['trivia'] ?? [];
+                        if (count($have) >= ($dish ? 1 : 2) || in_array($list, array_column($have, 'l'), true)) continue;
+                        // the item's own words when they say something about the card's place ("San Agustin Church, the
+                        // oldest stone church", "World's Leading Tourist Attraction: Intramuros"), else the list it is on
+                        // ("Tabon Caves" is only a name, "Alburquerque, Asin Tibuok" only adds the town)
+                        $wc = self::nameWords((string) $out[$i]['title']); $wn = self::nameWords($name);
+                        $extra = array_diff($wn, $wc, explode(' ', GuideHtml::nameKey((string) $out[$i]['place'])), explode(' ', GuideHtml::nameKey($prov)));
+                        $fact = $dish ? str_contains($name, ':') : (preg_match('~[:,]~', $name) && array_intersect($wn, $wc) && $extra);
+                        $out[$i]['trivia'][] = ['t' => $fact ? Str::limit($full, 110) : $list, 'u' => Trivia::url($slug) . '#' . $anchor, 'f' => $fact, 'l' => $list];
+                    }
+                }
+            }
+        }
+    }
+
+    /**
+     * Where a saved history item is (a trail stop, a hero page's place or a historical marker), with its
+     * town, province and type, or null.
+     *
+     * @return array{lat: float, lng: float, town: ?string, province: ?string, type: string}|null
+     */
+    public static function historyPoint(string $url): ?array
+    {
+        if ($s = HistoryTrails::stopAt($url)) {
+            return ['lat' => (float) $s['lat'], 'lng' => (float) $s['lng'], 'town' => $s['town'] ?? null, 'province' => $s['province'] ?? null, 'type' => self::historyType((string) ($s['name'] ?? ''))];
+        }
+        if (preg_match('~/' . preg_quote(Heroes::PATH, '~') . '/([a-z0-9-]+)#place-(\d+)$~', $url, $m)) {
+            $pl = array_values((array) (Heroes::page($m[1])['places'] ?? []))[(int) $m[2] - 1] ?? null;
+            if (!$pl || !isset($pl['lat'], $pl['lng'])) return null;
+            return ['lat' => (float) $pl['lat'], 'lng' => (float) $pl['lng'], 'town' => $pl['town'] ?? null, 'province' => $pl['province'] ?? null, 'type' => self::heroType((string) ($pl['kind'] ?? ''), (string) ($pl['name'] ?? ''))];
+        }
+        if (preg_match('~/' . preg_quote(HistoricalMarkers::PATH, '~') . '/([a-z0-9-]+)/([a-z0-9-]+)$~', $url, $m)) {
+            $mk = HistoricalMarkers::find($m[1], $m[2]);
+            if (!$mk || !isset($mk['lat'], $mk['lng'])) return null;
+            return ['lat' => (float) $mk['lat'], 'lng' => (float) $mk['lng'], 'town' => $mk['town'] ?? null, 'province' => $mk['province_name'] ?? null, 'type' => 'marker'];
+        }
+        return null;
+    }
+
+    /**
+     * Where a saved Things to Do item is: the place its link points at ("/{hub path}/{item}#where-2"),
+     * as a trip point with its type, or null.
+     */
+    private function thingPoint(string $url, ?string $prov): ?array
+    {
+        if (!preg_match('~^/([a-z0-9-]+)/([a-z0-9-]+)#where-(\d+)$~', $url, $m)) return null;
+        $hub = HubItems::hubForPath('/' . $m[1]);
+        $w = $hub ? (HubItems::content($hub, $m[2])['where'][(int) $m[3] - 1] ?? null) : null;
+        if (!$w) return null;
+        $all = self::locateAll($w['place']);
+        $l = null;
+        foreach ($all as $x) if (!$prov || ($x['prov'] ?? '') === $prov) { $l = $x; break; }
+        $l ??= $all[0] ?? null;
+        if (!$l) return null;
+        $p = (string) ($l['prov'] ?? $prov);
+        $t = $this->townOf($l, $w['place'], $p);
+        return [
+            'p' => ['ll' => $l['ll'], 'i' => $t['i'] ?? ($this->geo->province($p)['i'] ?? 'luzon'), 'town' => $t['k'] ?? null, 'place' => $t['n'] ?? self::firstPart($w['place'])],
+            'type' => self::THING_HUBS[$hub] ?? 'food',
+        ];
+    }
+
     /** What kind of place a history stop is, from its name. */
     public static function historyType(string $name): string
     {
@@ -289,12 +784,20 @@ class TripRecommender
      * Two names of one place: one's distinctive words inside the other's ("Fort Santiago" in "Fort
      * Santiago, Intramuros"). Returns how many words the shorter name has (0 when they differ).
      */
-    private static function sameName(string $a, string $b): int
+    private static function sameName(string $a, string $b, bool $narrow = false): int
     {
-        $wa = array_values(array_unique(array_diff(explode(' ', self::canon($a)), self::SIG_SKIP, ['', 'ni', 'nina', 'ng', 'marker', 'site', 'ruins'])));
-        $wb = array_values(array_unique(array_diff(explode(' ', self::canon($b)), self::SIG_SKIP, ['', 'ni', 'nina', 'ng', 'marker', 'site', 'ruins'])));
+        $wa = self::nameWords($a);
+        $wb = self::nameWords($b);
         if (!$wa || !$wb) return 0;
+        // $narrow: only when $b holds all of $a's words
+        if ($narrow) return !array_diff($wa, $wb) ? count($wa) : 0;
         return (!array_diff($wa, $wb) || !array_diff($wb, $wa)) ? min(count($wa), count($wb)) : 0;
+    }
+
+    /** The words that tell a place's name apart ("Fort Santiago, Intramuros": fort, santiago, intramuros). */
+    private static function nameWords(string $name): array
+    {
+        return array_values(array_unique(array_diff(explode(' ', self::canon($name)), self::SIG_SKIP, ['', 'ni', 'nina', 'ng', 'marker', 'site', 'ruins', 'in', 'at'])));
     }
 
     /** Names left out as the same place as one already kept (for checking the dedupe). */
@@ -370,7 +873,8 @@ class TripRecommender
     /** Good towns to stay in: many places nearby, central, a city helps. Best first. */
     public function bases(string $prov, array $cands): array
     {
-        $places = array_values(array_filter($cands, fn ($c) => $c['kind'] === 'place'));
+        // short marker stops and Things to Do cards do not decide where to stay
+        $places = array_values(array_filter($cands, fn ($c) => $c['kind'] === 'place' && !in_array($c['origin'] ?? '', ['marker', 'thing'], true)));
         $towns = [];
         foreach ($places as $p) {
             if (empty($p['town'])) continue;
@@ -414,6 +918,8 @@ class TripRecommender
             $c['from'] = $m; $c['mode'] = $mode;
             $c['match'] = array_values(array_intersect($c['tags'], $interests));
             $c['score'] = 1 + 2 * min(2, count($c['match'])) + ($c['guide'] ? 0.6 : 0) + ($c['featured'] ? 1.5 : 0)
+                // a place with a story on our history pages or trivia lists
+                + (!empty($c['heroes']) || !empty($c['trails']) ? 0.5 : 0) + (!empty($c['trivia']) ? 0.5 : 0) + ($c['boost'] ?? 0)
                 - ($mode === 'boat' || $mode === 'flight' ? 1.5 : 0) - $m / 180;
             if ($c['kind'] === 'festival') $c['score'] += ($month && ($c['month'] ?? 0) === $month) ? 2 : -3;
         }
@@ -528,6 +1034,9 @@ class TripRecommender
             'from' => $from, 'from_label' => $c['kind'] === 'food' ? '' : ($from <= 15 ? 'in town' : TravelGeo::label($from) . ($c['mode'] === 'boat' ? ' by boat' : ($c['mode'] === 'flight' ? ' with a flight' : ''))),
             'band' => $band, 'image' => $c['image'], 'url' => $c['url'], 'blurb' => $c['blurb'], 'match' => $c['match'] ?? [], 'tags' => $c['tags'],
             'when' => $c['when'] ?? null, 'month' => $c['month'] ?? null, 'where' => $c['where'] ?? null, 'trails' => $c['trails'] ?? null,
+            // what our other guides say about it: the hero pages, historical markers, Things to Do guides and trivia lists
+            'heroes' => $c['heroes'] ?? null, 'markers' => $c['markers'] ?? null, 'things' => $c['things'] ?? null, 'trivia' => $c['trivia'] ?? null,
+            'origin' => $c['origin'] ?? null,
             'll' => $c['ll'], 'i' => $c['i'], 'town' => $c['town'] ?? null, 'score' => round($c['score'] ?? 0, 2), 'credit' => $c['credit'] ?? null,
         ];
     }
@@ -681,10 +1190,16 @@ class TripRecommender
             if ($it->source_type === 'spot' && isset($slugs[$it->source_id]) && ($g = $this->geo->spot($slugs[$it->source_id])) && !empty($g['ll'])) {
                 $p = ['ll' => $g['ll'], 'i' => $g['i'], 'town' => $g['k'] ?? null, 'place' => $g['town'] ?? (string) $it->place];
                 $type = $g['t'] ?? 'other';
-            } elseif ($it->source_type === 'history' && ($hs = HistoryTrails::stopAt((string) $it->url))) {
-                $t = $this->geo->findTown((string) ($hs['town'] ?? $it->place), $it->province ?: $prov);
-                $p = ['ll' => [(float) $hs['lat'], (float) $hs['lng']], 'i' => $t['i'] ?? 'luzon', 'town' => $t['k'] ?? null, 'place' => $t['n'] ?? (string) $it->place];
-                $type = self::historyType((string) $it->title);
+            } elseif ($it->source_type === 'history' && ($hs = self::historyPoint((string) $it->url))) {
+                // a trail stop, a place on a hero page or a historical marker
+                $hp = (string) ($it->province ?: ($prov ?? ($hs['province'] ?? '')));
+                $t = $this->geo->findTown((string) ($hs['town'] ?? $it->place), $hp) ?? $this->geo->findTown((string) $it->place, $hp) ?? $this->nearestTown($hp, [$hs['lat'], $hs['lng']]);
+                $p = ['ll' => [$hs['lat'], $hs['lng']], 'i' => $t['i'] ?? 'luzon', 'town' => $t['k'] ?? null, 'place' => $t['n'] ?? (string) $it->place];
+                $type = $hs['type'];
+            } elseif ($it->source_type === 'thing' && ($tp = $this->thingPoint((string) $it->url, $it->province ?: $prov))) {
+                // a place a Things to Do guide names (an activity, a pasalubong, a culture, an eatery for a dish)
+                $p = $tp['p'];
+                $type = in_array($it->kind, ['food', 'eat'], true) ? 'food' : $tp['type'];
             } elseif ($it->source_type === 'resort' && ($r = $resorts[$it->source_id] ?? null) && $r->lat && $r->lng) {
                 $t = $this->geo->findTown($r->city, $r->province);
                 $p = ['ll' => [(float) $r->lat, (float) $r->lng], 'i' => $t['i'] ?? 'luzon', 'town' => $t['k'] ?? null, 'place' => $t['n'] ?? (string) $r->city];
@@ -948,9 +1463,19 @@ class TripRecommender
             $out[$keyed ? $c['key'] : count($out)] = [
                 'kind' => $c['kind'], 'title' => Str::limit($c['title'], 195, ''), 'place' => $c['place'], 'province' => $prov,
                 'url' => $c['url'], 'image' => $c['image'], 'source_type' => $c['source_type'], 'source_id' => $c['source_id'],
-                'note' => in_array($c['kind'], ['food', 'eat'], true) && !empty($c['where']) ? Str::limit('Where: ' . $c['where'], 990) : ($c['kind'] === 'festival' && !empty($c['when']) ? Str::limit($c['when'], 990) : null),
+                'note' => self::noteFor($c),
             ];
         }
         return $out;
+    }
+
+    /** The note a saved item keeps: where to eat or find it, where a marker stands, a festival's dates. */
+    private static function noteFor(array $c): ?string
+    {
+        if ($c['kind'] === 'festival') return !empty($c['when']) ? Str::limit((string) $c['when'], 990) : null;
+        $w = trim((string) ($c['where'] ?? ''));
+        if ($w === '') return null;
+        if (($c['origin'] ?? '') === 'marker') return Str::limit($w, 990);
+        return in_array($c['kind'], ['food', 'eat'], true) || !empty($c['origin']) ? Str::limit('Where: ' . $w, 990) : null;
     }
 }

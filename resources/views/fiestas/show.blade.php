@@ -48,7 +48,19 @@
                 @include('partials.social-share', ['url' => route('fiestas.show', $fiesta->slug), 'title' => $fiesta->name])
             </div>
         </article>
-        @include('partials.page-aside', ['shareTitle' => $fiesta->name, 'shareUrl' => route('fiestas.show', $fiesta->slug)])
+        @php
+            // the planner card opens on the festival's province (when the planner covers it) with Culture picked
+            $fiestaPlan = null;
+            try {
+                if ($fiesta->province && in_array($fiesta->province, array_column(app(\App\Services\TripRecommender::class)->destinations(), 'p'), true)) {
+                    $fiestaPlan = ['title' => 'Plan a trip for the festival', 'url' => route('dashboard.trips.create', ['prov' => $fiesta->province, 'interest' => 'culture']),
+                        'text' => 'Start a ' . $fiesta->province . ' trip with the free planner: pick the dates and it suggests the festivals that month, with places and food nearby.'];
+                }
+            } catch (\Throwable $e) {
+                report($e);
+            }
+        @endphp
+        @include('partials.page-aside', ['shareTitle' => $fiesta->name, 'shareUrl' => route('fiestas.show', $fiesta->slug), 'plan' => $fiestaPlan])
     </div>
 </div>
 
