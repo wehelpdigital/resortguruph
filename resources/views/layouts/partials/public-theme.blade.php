@@ -278,7 +278,7 @@
     .rg-footer { background: radial-gradient(1200px 400px at 85% -10%, rgba(33, 125, 182, .28), transparent 60%), #0b1b2b; color: #cbd5e1; }
     .rg-footer a { transition: color .15s ease; }
     .rg-footer a:hover { color: #ffc74a; }
-    .rg-footer h4, .rg-footer h5, .rg-footer h6 { font-family: "Plus Jakarta Sans", Inter, sans-serif; }
+    .rg-footer h3, .rg-footer h4 { font-family: "Plus Jakarta Sans", Inter, sans-serif; letter-spacing: 0; }
     .rg-footer-cta { background: linear-gradient(120deg, #13669c 0%, #11527f 45%, #0c2438 100%); position: relative; overflow: hidden; }
     .rg-footer-cta::after { content: ""; position: absolute; right: -80px; top: -80px; width: 320px; height: 320px; border-radius: 999px; background: radial-gradient(circle, rgba(245, 165, 36, .45), transparent 65%); pointer-events: none; }
     .rg-footer .border-slate-800, .rg-footer .border-slate-800\/70 { border-color: rgba(148, 163, 184, .14) !important; }

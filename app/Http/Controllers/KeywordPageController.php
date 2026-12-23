@@ -65,6 +65,10 @@ class KeywordPageController extends Controller
             // hand-written search titles (database/data/page_meta.php) replace the template ones
             \App\Support\PageMeta::apply((string) $page->slug, $page);
         }
+        // sections written in database/data/guide_extras.php; the page's "Updated" date follows them (not saved)
+        $extras = $liveEdit ? null : \App\Support\GuideExtras::forPage((string) $page->slug);
+        $extrasAt = $extras ? \App\Support\GuideExtras::changed((string) $page->slug) : null;
+        if ($extrasAt && (!$page->updated_at || $extrasAt->gt($page->updated_at))) $page->updated_at = $extrasAt;
 
         $allBlocks = RgContentBlock::forOwner('seo_page', $page->id);
         // no writer byline on guides (SHOW_AUTHOR); the live editor still shows the block so it can be edited
@@ -83,6 +87,9 @@ class KeywordPageController extends Controller
             $decoded = json_decode($page->faq_json, true);
             if (is_array($decoded)) $faqs = $decoded;
         }
+        // the extra sections show on the designed layout only, so their questions join the FAQPage data only there
+        $designed = !$liveEdit && RgSetting::get('guide_layout', 'designed') !== 'classic';
+        if ($designed) $faqs = \App\Support\GuideExtras::faqs($faqs, $extras);
 
         // Sibling pages for the same keyword (for "Other pages" cross-links)
         $siblingPages = RgSeoPage::where('keyword_id', $keyword->id)
@@ -285,9 +292,15 @@ class KeywordPageController extends Controller
             $hero['slides'] = $keep;
             // "Recommended near ...": local businesses the AI placed on this guide (never mixed with the sponsored listings)
             $bizRecs = app(\App\Services\BusinessRecs::class)->forPage((int) $page->id);
+            // links to guides with extra sections take the first cards of the "More of ..." band (still 8 at most)
+            $extraLinks = \App\Support\GuideExtras::linksFrom((string) $page->slug);
+            if ($extraLinks) {
+                $linked = array_column($extraLinks, 'slug');
+                $related = $related->reject(fn ($k) => in_array($k->slug, $linked, true))->take(8 - count($extraLinks))->values();
+            }
             return view('keyword-guide', compact(
                 'keyword', 'page', 'listings', 'faqs', 'cluster', 'related', 'parts',
-                'jsonld', 'reviews', 'restaurantListings', 'hero', 'guideCrumbs', 'bizRecs'
+                'jsonld', 'reviews', 'restaurantListings', 'hero', 'guideCrumbs', 'bizRecs', 'extras', 'extraLinks'
             ));
         }
 
@@ -326,7 +339,10 @@ class KeywordPageController extends Controller
             // a twin page that names another page as canonical is not linked (duplicate_canonicals.php)
             ->whereHas('seoPages', fn ($q) => $q->where('is_published', true)->where(fn ($w) => $w->whereNull('canonical_url')->orWhere('canonical_url', '')))
             ->orderBy('phrase')
-            ->get();
+            ->get()
+            // a page merged into this one (database/data/redirects.php) would link back here
+            ->reject(fn ($k) => \App\Support\Redirects::target((string) $k->slug) === '/' . $keyword->slug)
+            ->values();
         if ($pool->count() <= $max) return $pool->sortByDesc('search_volume_monthly')->values();
         $generic = ['restaurant', 'restaurants', 'resort', 'resorts', 'hotel', 'hotels', 'where', 'what', 'to', 'eat', 'in', 'at', 'near', 'the', 'of',
             'a', 'and', 'best', 'top', 'cheap', 'affordable', 'good', 'famous', 'beach', 'food', 'tourist', 'spot', 'spots', 'city', 'mall', 'sm', 'place',

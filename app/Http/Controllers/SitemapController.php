@@ -13,7 +13,7 @@ class SitemapController extends Controller
 {
     public function index()
     {
-        $xml = Cache::remember('rg.sitemap.v21.' . request()->getHost(), 3600, function () {
+        $xml = Cache::remember('rg.sitemap.v22.' . request()->getHost(), 3600, function () {
             $guideImages = $this->guideImages();
             $photo = fn ($path) => ($path = trim((string) $path)) !== '' && \App\Support\GuideHtml::usable($p = preg_match('~^(https?:)?//|^/~', $path) ? $path : '/storage/' . ltrim($path, '/')) ? [\App\Support\Img::absolute($p)] : [];
             // lastmod only where the date is real: the newest edit of what a listing page shows, a static
@@ -143,11 +143,13 @@ class SitemapController extends Controller
 
             // Iterate ALL published SEO pages (a keyword can have many)
             RgSeoPage::where('is_published', true)
-                // twin pages that name another page as canonical (tools/content-audit/duplicate_canonicals.php) stay out
-                ->where(fn ($q) => $q->whereNull('canonical_url')->orWhere('canonical_url', '')->orWhereRaw("canonical_url = concat('/', slug)"))
                 ->orderByDesc('is_primary')
                 ->orderBy('id')
                 ->each(function ($page) use (&$urls, $guideImages) {
+                    // twin pages that name another page as canonical (tools/content-audit/duplicate_canonicals.php) stay
+                    // out; checked on the model, where the canonical of a merged page follows its redirect
+                    $canonical = trim((string) $page->canonical_url);
+                    if ($canonical !== '' && $canonical !== '/' . $page->slug) return;
                     $urls[] = [
                         'loc' => url($page->slug),
                         'lastmod' => \App\Support\PageMeta::lastmod((string) $page->slug, $page->updated_at),
@@ -283,7 +285,7 @@ class SitemapController extends Controller
      */
     public function page()
     {
-        $sections = Cache::remember('rg.sitemap.page.v6', 3600, function () {
+        $sections = Cache::remember('rg.sitemap.page.v7', 3600, function () {
             $sections = [];
 
             $sections[] = ['group' => 'Explore', 'title' => 'Main pages', 'links' => [
@@ -309,6 +311,7 @@ class SitemapController extends Controller
                 ->whereHas('seoPage', fn ($q) => $q->where('is_published', true))
                 ->orderByDesc('search_volume_monthly')
                 ->get(['phrase', 'slug', 'cluster_tag'])
+                ->reject(fn ($k) => \App\Support\Redirects::target((string) $k->slug) !== null) // merged pages
                 ->groupBy(fn ($k) => \App\Support\RegionResolver::resolve($k->cluster_tag, $k->phrase))
                 ->sortKeys()
                 ->each(function ($kws, $regionKey) use (&$sections, $meta) {
@@ -327,7 +330,9 @@ class SitemapController extends Controller
                 ->where('category', 'food')
                 ->whereHas('seoPage', fn ($q) => $q->where('is_published', true))
                 ->orderByDesc('search_volume_monthly')
-                ->get(['phrase', 'slug']);
+                ->get(['phrase', 'slug'])
+                ->reject(fn ($k) => \App\Support\Redirects::target((string) $k->slug) !== null) // merged pages
+                ->values();
             if ($foodKws->isNotEmpty()) {
                 $sections[] = ['group' => 'Food & experiences', 'title' => 'Food finds', 'links' => $foodKws->map(fn ($k) => ['label' => \App\Support\PageKit::titleCase($k->phrase), 'url' => url($k->slug)])->all()];
             }

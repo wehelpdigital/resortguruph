@@ -3,7 +3,8 @@
 // Key: the page path without the first slash. 'from': the titles this one replaces (exact), or 'from_like':
 // a pattern for them. Any other title in the database (one written in the admin) is kept, with its description.
 // 'changed': the day the entry was written, for the sitemap's lastmod. Set it by hand when you edit an entry.
-// Titles: 60 characters at most. Descriptions: 155 at most. Only say what the page has.
+// 'h1' + 'h1_from': the page's main heading and the stored headings it replaces (an entry may have only these).
+// Titles: 60 characters at most.Descriptions: 155 at most. Only say what the page has.
 $fiesta = '~^$|: Dates(,| and) Highlights|\| Tourist Guide Ph$~i';
 
 return [
@@ -47,6 +48,13 @@ return [
         'changed' => '2026-12-23',
     ],
 
+    // the heading only: its title already starts with the search
+    'where-to-eat-ayala-malls-manila-bay' => [
+        'h1_from' => ['Best Places to Eat in Ayala Malls Manila Bay'],
+        'h1' => 'Where to Eat in Ayala Malls Manila Bay',
+        'changed' => '2026-12-23',
+    ],
+
     // no place list for this mall (tools/keyword-places/places.php), so the title promises no list and no count
     'restaurant-in-outlets-lipa' => [
         'from_like' => '~^$|^Outlets Lipa Restaurants List 2026: Where to Eat Guide$|^Restaurant in Outlets Lipa(: (Local Picks|Local Food Picks|Where Locals Eat|Honest Picks))?( \| Tourist Guide Ph)?$~i',
@@ -82,8 +90,8 @@ return [
     ],
     'tourist-spots-in-bayombong-nueva-vizcaya' => [
         'from' => ['Tourist Spots in Bayombong, Nueva Vizcaya: Things to Do'],
-        'title' => 'Bayombong Tourist Spots: Bangan Hill, Cathedral and Falls',
-        'description' => 'Top places in Bayombong, Nueva Vizcaya: Bangan Hill view deck, St. Dominic Cathedral, Capitol Park and a flower farm, with festivals and bus directions.',
+        'title' => 'Bayombong, Nueva Vizcaya: Tourist Spots and How to Get There',
+        'description' => 'Places to see in Bayombong, Nueva Vizcaya: Bangan Hill view deck, St. Dominic Cathedral, Capitol Park and a flower farm, with festivals and bus directions.',
         'changed' => '2026-12-23',
     ],
     'tourist-spots-in-binangonan-rizal' => [

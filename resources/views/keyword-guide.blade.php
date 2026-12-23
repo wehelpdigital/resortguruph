@@ -106,6 +106,7 @@
     if (!empty($map['embed_url'])) $streamHtml = trim((string) preg_replace('~(<div class="my-6">\s*)?<section class="gh-map not-prose">.*?</section>(\s*</div>)?~s', '', $streamHtml));
     $faqBlock = $first('faq')['payload'] ?? null;
     $faqItems = $of(['faq'])->flatMap(fn ($p) => $p['payload']['items'] ?? [])->filter(fn ($i) => !empty($i['question']))->values()->all();
+    $faqItems = \App\Support\GuideExtras::faqs($faqItems, $extras ?? null);
     $author = $first('author')['payload'] ?? null;
 
     // the "we recommend" band shows only with real picks; with none, the page's own owner invite
@@ -133,6 +134,8 @@
     $place = $place ?: ($kwPlace ?: ($cluster['name'] ?? $properTitle(preg_replace('/^(beach\s+resort|resort|hotel|hotels|airbnb|restaurant|restaurants|where to eat|tourist spots?)\s+(in|at|near)\s+/i', '', $keyword->phrase))));
     // seeded getting-there text that still carries its template placeholder
     if (is_array($getting)) array_walk_recursive($getting, function (&$v) use ($place) { if (is_string($v)) $v = str_replace('$area', $place, $v); });
+    // the directions are in the extra section near the top (database/data/guide_extras.php): only the map stays below
+    if (!empty($extras['replaces_getting'])) $getting = null;
     $gridItems = [];
     if ($showAttrGrid) {
         // every card shows a photo: the checked photo, else its own; cards without one are left out
@@ -187,6 +190,7 @@
     $stayLabel = ($stayHtml !== '' || $placesHtml !== '') ? ($isFood ? 'Where to eat' : 'Where to stay') : null;
     $todoLabel = ($showAttrGrid || $spotsHtml !== '' || $advHtml !== '') ? ($spotsFirst ? 'Tourist spots' : 'Things to do') : null;
     $nav = array_filter([
+        'extras' => $extras['nav'] ?? null,
         'stay-top' => $stayFirst ? $stayLabel : null,
         'overview' => 'Overview',
         'nearby' => !empty($bizRecs) ? 'Recommended' : null,
@@ -196,7 +200,7 @@
         'video' => $locVideo ? 'Video' : null,
         'guide' => $streamHtml !== '' ? 'The guide' : null,
         'food' => (!$isFood && $foodHtml !== '') ? 'Food' : ($isFood && $foodHtml !== '' ? 'Dishes' : null),
-        'getting-there' => ($getting || $map) ? 'Getting there' : null,
+        'getting-there' => ($getting || $map) ? ($getting ? 'Getting there' : 'Map') : null,
         'faq' => $faqItems ? 'FAQ' : null,
         'reviews' => $showReviews ? 'Reviews' : null,
     ]);
@@ -256,6 +260,11 @@
         @endforeach
     </div>
 </nav>
+
+{{-- ============ EXTRA SECTIONS (database/data/guide_extras.php) ============ --}}
+@if(!empty($extras))
+@include('partials.guide-extras', ['x' => $extras])
+@endif
 
 {{-- ============ WHERE TO STAY / EAT (top, when there are picks) ============ --}}
 @if($stayFirst)
@@ -663,8 +672,17 @@
                 <a href="{{ route('destinations.cluster', $keyword->cluster_tag) }}" class="rg-btn rg-btn--outline">All {{ $cluster['name'] }} guides</a>
             </div>
             <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                @foreach($extraLinks ?? [] as $xl)
+                    <a href="{{ url($xl['slug']) }}" class="group flex items-center gap-3 rounded-2xl bg-white border border-slate-200 p-4 hover:border-brand-300 hover:shadow-lg hover:-translate-y-0.5 transition">
+                        <span class="w-10 h-10 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center shrink-0"><span class="w-5 h-5 inline-flex">{!! '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-7.5-7-13a7 7 0 0 1 14 0c0 5.5-7 13-7 13z"/><circle cx="12" cy="8" r="2.5"/></svg>' !!}</span></span>
+                        <span class="min-w-0">
+                            <span class="block font-semibold text-ink-900 text-sm leading-snug group-hover:text-brand-700">{{ $xl['label'] }}</span>
+                            <span class="block text-xs text-slate-500 mt-0.5">Travel guide</span>
+                        </span>
+                    </a>
+                @endforeach
                 @foreach($related as $r)
-                    <a href="{{ url($r->slug) }}" class="group flex items-center gap-3 rounded-2xl bg-white border border-slate-200 p-4 hover:border-brand-300 hover:shadow-lg hover:-translate-y-0.5 transition">
+                    <a href="{{ url(\App\Support\Redirects::target((string) $r->slug) ?? $r->slug) }}" class="group flex items-center gap-3 rounded-2xl bg-white border border-slate-200 p-4 hover:border-brand-300 hover:shadow-lg hover:-translate-y-0.5 transition">
                         <span class="w-10 h-10 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center shrink-0"><span class="w-5 h-5 inline-flex">{!! '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-7.5-7-13a7 7 0 0 1 14 0c0 5.5-7 13-7 13z"/><circle cx="12" cy="8" r="2.5"/></svg>' !!}</span></span>
                         <span class="min-w-0">
                             <span class="block font-semibold text-ink-900 text-sm leading-snug group-hover:text-brand-700">{{ $properTitle($r->phrase) }}</span>

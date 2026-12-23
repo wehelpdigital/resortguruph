@@ -27,6 +27,15 @@ final class PageMeta
     {
         $e = self::entry($path);
         if (!$e) return;
+        if (isset($e['h1'])) {
+            // the stored heading may carry a kicker in front ("Food guide ~~ Best Places to Eat in ...")
+            $parts = explode(' ~~ ', trim((string) ($page->h1 ?: $page->title)), 2);
+            if (in_array(trim((string) end($parts)), $e['h1_from'], true)) {
+                $parts[count($parts) - 1] = $e['h1'];
+                $page->h1 = implode(' ~~ ', $parts);
+            }
+        }
+        if (!isset($e['title'])) return;
         $now = trim((string) $page->meta_title);
         $replaces = isset($e['from_like']) ? (bool) preg_match($e['from_like'], $now) : in_array($now, $e['from'], true);
         if (!$replaces) return;
@@ -34,12 +43,17 @@ final class PageMeta
         $page->meta_description = $e['description'];
     }
 
-    /** The page's lastmod for the sitemap: its last edit, or the day its entry here was written when that is later. */
+    /**
+     * The page's lastmod for the sitemap: its last edit, or the day its entry here or its extra sections
+     * (App\Support\GuideExtras) were written when that is later.
+     */
     public static function lastmod(string $path, $updatedAt): ?string
     {
         $e = self::entry($path);
-        if (!$e) return $updatedAt ? $updatedAt->toAtomString() : null;
-        $changed = Carbon::parse($e['changed']);
-        return ($updatedAt && $updatedAt->gt($changed) ? $updatedAt : $changed)->toAtomString();
+        $last = $updatedAt ?: null;
+        foreach ([$e ? Carbon::parse($e['changed']) : null, GuideExtras::changed($path)] as $changed) {
+            if ($changed && (!$last || $changed->gt($last))) $last = $changed;
+        }
+        return $last ? $last->toAtomString() : null;
     }
 }

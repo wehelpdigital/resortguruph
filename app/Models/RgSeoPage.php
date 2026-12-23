@@ -22,6 +22,16 @@ class RgSeoPage extends Model
         'wwww_json' => 'array',
     ];
 
+    /**
+     * A canonical that names a merged page (database/data/redirects.php) follows its redirect, so the page
+     * that replaced it never points back at a URL that redirects to itself.
+     */
+    public function getCanonicalUrlAttribute($value)
+    {
+        $path = (string) parse_url((string) $value, PHP_URL_PATH);
+        return ($path !== '' ? \App\Support\Redirects::target($path) : null) ?? $value;
+    }
+
     public function keyword()
     {
         return $this->belongsTo(RgKeyword::class, 'keyword_id');
