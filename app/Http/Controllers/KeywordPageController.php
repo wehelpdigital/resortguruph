@@ -60,7 +60,11 @@ class KeywordPageController extends Controller
         $liveEdit = LiveEditToken::valid($page->slug, $request->query('_lt'));
         // the seeded "Local Picks" titles and "honest takes" descriptions say what the page has instead
         // (App\Support\KeywordPlaces; text written in the admin is kept). Not saved: the page is only read here.
-        if (!$liveEdit) \App\Support\KeywordPlaces::meta($page, $keyword, \App\Support\KeywordPlaces::forPage($page->slug));
+        if (!$liveEdit) {
+            \App\Support\KeywordPlaces::meta($page, $keyword, \App\Support\KeywordPlaces::forPage($page->slug));
+            // hand-written search titles (database/data/page_meta.php) replace the template ones
+            \App\Support\PageMeta::apply((string) $page->slug, $page);
+        }
 
         $allBlocks = RgContentBlock::forOwner('seo_page', $page->id);
         // no writer byline on guides (SHOW_AUTHOR); the live editor still shows the block so it can be edited

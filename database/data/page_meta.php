@@ -1,0 +1,137 @@
+<?php
+// Search titles and descriptions for pages whose text lives in the database, read by App\Support\PageMeta.
+// Key: the page path without the first slash. 'from': the titles this one replaces (exact), or 'from_like':
+// a pattern for them. Any other title in the database (one written in the admin) is kept, with its description.
+// 'changed': the day the entry was written, for the sitemap's lastmod. Set it by hand when you edit an entry.
+// Titles: 60 characters at most. Descriptions: 155 at most. Only say what the page has.
+$fiesta = '~^$|: Dates(,| and) Highlights|\| Tourist Guide Ph$~i';
+
+return [
+    // ---- festivals ----
+    'fiestas/giant-lantern-festival' => [
+        'from_like' => $fiesta,
+        'title' => 'Giant Lantern Festival in Pampanga: When and Where to Watch',
+        'description' => 'Ten giant parols, about 20 feet wide, compete in San Fernando, Pampanga on a Saturday before Christmas. When to go, the venue and tips for a good spot.',
+        'changed' => '2026-12-23',
+    ],
+    'fiestas/kadayawan' => [
+        'from_like' => $fiesta,
+        'title' => 'Kadayawan Festival in Davao City: August Dates and Events',
+        'description' => 'Kadayawan fills Davao City every August with street dancing, the Pamulak floral parade and tribal villages. When to go, where to watch and what to eat.',
+        'changed' => '2026-12-23',
+    ],
+    'fiestas/pantat-festival' => [
+        'from_like' => $fiesta,
+        'title' => 'Pantat Festival in Zarraga, Iloilo: December Catfish Fiesta',
+        'description' => "Zarraga's Pantat Festival honors the town's catfish farmers for about a week every December. The dates, the tribal dance contest and how to get there.",
+        'changed' => '2026-12-23',
+    ],
+
+    // ---- restaurants at a mall ('from' is the title App\Support\KeywordPlaces writes, so the count here is the list's) ----
+    'restaurant-in-eton-centris' => [
+        'from' => ['Restaurant in Eton Centris: 26 Places to Eat', 'Restaurant in Eton Centris: Local Picks | Tourist Guide Ph'],
+        'title' => 'Eton Centris Restaurants: 26 Places to Eat and Drink',
+        'description' => '26 restaurants and cafés in and around Eton Centris, Quezon City: Tong Yang, Romantic Baboy, Ramen Kuroda, Zubuchon and more, each with a map link.',
+        'changed' => '2026-12-23',
+    ],
+    'restaurant-in-robinsons-galleria-south' => [
+        'from' => ['Restaurant in Robinsons Galleria South: 8 Places to Eat', 'Restaurant in Robinsons Galleria South | Tourist Guide Ph'],
+        'title' => 'Robinsons Galleria South Restaurants: 8 Places to Eat',
+        'description' => "8 places to eat in and around Robinsons Galleria South in San Pedro, Laguna: Izakaya Yu Chan, The Cabin, Dexel's Ribs and Steaks and more, with map links.",
+        'changed' => '2026-12-23',
+    ],
+    'restaurant-in-robinsons-metro-east' => [
+        'from' => ['Restaurant in Robinsons Metro East: 28 Places to Eat', 'Restaurant in Robinsons Metro East | Tourist Guide Ph'],
+        'title' => 'Robinsons Metro East Restaurants: 28 Places to Eat',
+        'description' => "28 places to eat in and around Robinsons Metro East: Mann Hann, Kim's Ramyun, Ersao, Army Navy, coffee shops and fast food, each with a map link.",
+        'changed' => '2026-12-23',
+    ],
+
+    // no place list for this mall (tools/keyword-places/places.php), so the title promises no list and no count
+    'restaurant-in-outlets-lipa' => [
+        'from_like' => '~^$|^Outlets Lipa Restaurants List 2026: Where to Eat Guide$|^Restaurant in Outlets Lipa(: (Local Picks|Local Food Picks|Where Locals Eat|Honest Picks))?( \| Tourist Guide Ph)?$~i',
+        'title' => 'Outlets Lipa Restaurants: Where to Eat in Lipa, Batangas',
+        'description' => 'Where to eat at and around The Outlets at Lipa, Batangas: what to order, when to go and how to get there, with places to see nearby.',
+        'changed' => '2026-12-23',
+    ],
+
+    // ---- town guides ----
+    'tourist-spots-in-gapan-nueva-ecija' => [
+        'from' => ['Tourist Spots in Gapan, Nueva Ecija: Things to Do and Eat'],
+        'title' => 'Gapan, Nueva Ecija Tourist Spots: Lumang Gapan and Basilica',
+        'description' => 'See Gapan in half a day: the Divina Pastora basilica, the old houses of Lumang Gapan lit at night and the city plaza, plus the May 1 feast and bus tips.',
+        'changed' => '2026-12-23',
+    ],
+    'tourist-spots-in-tingloy-batangas' => [
+        'from' => ['Tourist Spots in Tingloy, Batangas: Things to Do and Eat'],
+        'title' => 'Tingloy, Batangas Tourist Spots: Masasa Beach and Islands',
+        'description' => 'Plan a Tingloy trip: Masasa Beach, Sombrero Island, Mag-asawang Bato and the Maricaban dive sites, plus boats from Anilao and the last trip back.',
+        'changed' => '2026-12-23',
+    ],
+    'tourist-spots-in-amadeo-cavite' => [
+        'from' => ['Tourist Spots in Amadeo, Cavite: Things to Do and Local Food'],
+        'title' => 'Amadeo, Cavite Tourist Spots: Coffee, Balite Falls and Farms',
+        'description' => 'What to see in Amadeo, the coffee town beside Tagaytay: Cafe Amadeo, the coffee mural, Balite Falls and a farm tour, plus when Pahimis Festival falls.',
+        'changed' => '2026-12-23',
+    ],
+    'tourist-spots-in-baliuag-bulacan' => [
+        'from' => ['Tourist Spots in Baliuag, Bulacan: Things to Do and Eat'],
+        'title' => 'Baliuag, Bulacan Tourist Spots: Church, Museums and Food',
+        'description' => 'What to see in Baliuag (Baliwag) City: the 1774 church, two museums, Plaza Naning and clay-pot bibingka, plus the Holy Week processions and bus routes.',
+        'changed' => '2026-12-23',
+    ],
+    'tourist-spots-in-bayombong-nueva-vizcaya' => [
+        'from' => ['Tourist Spots in Bayombong, Nueva Vizcaya: Things to Do'],
+        'title' => 'Bayombong Tourist Spots: Bangan Hill, Cathedral and Falls',
+        'description' => 'Top places in Bayombong, Nueva Vizcaya: Bangan Hill view deck, St. Dominic Cathedral, Capitol Park and a flower farm, with festivals and bus directions.',
+        'changed' => '2026-12-23',
+    ],
+    'tourist-spots-in-binangonan-rizal' => [
+        'from' => ['Tourist Spots in Binangonan, Rizal: Things to Do and Eat'],
+        'title' => 'Binangonan, Rizal Tourist Spots: Petroglyphs and Talim',
+        'description' => 'See the Angono-Binangonan Petroglyphs, hike Mount Tagapo on Talim Island and climb Kalbaryo, with boat times, opening days and how to get there.',
+        'changed' => '2026-12-23',
+    ],
+    'tourist-spots-in-bangar-la-union' => [
+        'from' => ['Tourist Spots in Bangar, La Union: Things to Do and Eat'],
+        'title' => 'Bangar, La Union Tourist Spots: Inabel Weaving and Church',
+        'description' => 'Watch inabel weavers at their looms, see the three-belfry church and visit the bolo makers. What to see in Bangar, La Union, and how to get there by bus.',
+        'changed' => '2026-12-23',
+    ],
+    'tourist-spots-in-bulusan-sorsogon' => [
+        'from' => ['Tourist Spots in Bulusan, Sorsogon: Things to Do and Eat'],
+        'title' => 'Bulusan, Sorsogon Tourist Spots: Lake, Falls and Watchtowers',
+        'description' => 'Kayak on Bulusan Lake, swim at Palogtoc Falls and see the church inside old stone watchtowers, with volcano alert notes and how to get to Bulusan.',
+        'changed' => '2026-12-23',
+    ],
+    'tourist-spots-in-lagonoy-camarines-sur' => [
+        'from' => ['Tourist Spots in Lagonoy, Camarines Sur: Things to Do'],
+        'title' => 'Lagonoy Tourist Spots: Waterfalls, Blue Lagoon, Old Church',
+        'description' => 'Where to go in Lagonoy, Camarines Sur: Lubas, Gabao and Bulan-ogan Falls, the Blue Lagoon and the 1874 church, with trail tips and the ride from Naga.',
+        'changed' => '2026-12-23',
+    ],
+    'tourist-spots-in-magdalena-laguna' => [
+        'from' => ['Tourist Spots in Magdalena, Laguna: Things to Do and Eat'],
+        'title' => 'Magdalena, Laguna Tourist Spots: Jacinto Shrine and Plaza',
+        'description' => 'The Little Hollywood of Laguna: the church where Emilio Jacinto took refuge, a plaza seen in films, the Walk of Fame, Bahay Laguna and how to get there.',
+        'changed' => '2026-12-23',
+    ],
+    'tourist-spots-in-manaoag-pangasinan' => [
+        'from' => ['Tourist Spots in Manaoag, Pangasinan: Things to Do and Eat'],
+        'title' => 'Manaoag Tourist Spots: Church Guide, Blessings and Food',
+        'description' => 'What to do at Manaoag Church in Pangasinan: touch the mantle, light candles, have rosaries or a car blessed, see the museum and buy tupig outside.',
+        'changed' => '2026-12-23',
+    ],
+    'tourist-spots-in-rosario-batangas' => [
+        'from' => ['Tourist Spots in Rosario, Batangas: Things to Do and Eat'],
+        'title' => 'Rosario, Batangas Tourist Spots: Tombol Hill and Sinukmani',
+        'description' => 'What to see in Rosario, Batangas: Tombol Hill and its grotto, the parish church and the racing circuit, plus the June 9 Sinukmani Festival and bus tips.',
+        'changed' => '2026-12-23',
+    ],
+    'tourist-spots-in-urbiztondo-pangasinan' => [
+        'from' => ['Tourist Spots in Urbiztondo, Pangasinan: Things to Do'],
+        'title' => 'Urbiztondo, Pangasinan Tourist Spots for a Short Stop',
+        'description' => "Urbiztondo is rice country south of San Carlos City. See the Recollect-run church in Pasibi East and People's Park, plus how to get there.",
+        'changed' => '2026-12-23',
+    ],
+];

@@ -141,6 +141,9 @@ final class KeywordPlaces
                 $kw . ': ' . ($n ? $n . ' ' : '') . $what . $by . $brand,
                 $kw . ': ' . ($n ? $n . ' ' : '') . $what . $by,
                 $kw . ': ' . ($n ? $n . ' ' : '') . $what,
+                // a long name ("Best Places to Eat in Ayala Malls Manila Bay") leaves room for the count only
+                $kw . ($n ? ': ' . $n . ' Places' : ''),
+                $kw,
             ];
             $page->meta_title = self::pick($cands);
         }

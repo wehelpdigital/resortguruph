@@ -56,6 +56,9 @@ class FiestaController extends Controller
         // keyword pages use so traffic figures stay roughly honest.
         $this->incrementPageviews($fiesta, (string) $request->userAgent());
 
+        // hand-written search titles (database/data/page_meta.php) replace the template ones; not saved
+        \App\Support\PageMeta::apply('fiestas/' . $fiesta->slug, $fiesta);
+
         $blocks = RgContentBlock::forOwner('fiesta', $fiesta->id);
 
         // "More festivals" band, always four cards (a short row left empty columns): same month

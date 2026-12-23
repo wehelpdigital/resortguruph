@@ -13,7 +13,7 @@ class SitemapController extends Controller
 {
     public function index()
     {
-        $xml = Cache::remember('rg.sitemap.v20.' . request()->getHost(), 3600, function () {
+        $xml = Cache::remember('rg.sitemap.v21.' . request()->getHost(), 3600, function () {
             $guideImages = $this->guideImages();
             $photo = fn ($path) => ($path = trim((string) $path)) !== '' && \App\Support\GuideHtml::usable($p = preg_match('~^(https?:)?//|^/~', $path) ? $path : '/storage/' . ltrim($path, '/')) ? [\App\Support\Img::absolute($p)] : [];
             // lastmod only where the date is real: the newest edit of what a listing page shows, a static
@@ -118,7 +118,7 @@ class SitemapController extends Controller
             RgFiesta::where('is_published', true)->orderBy('id')->each(function ($f) use (&$urls, $photo) {
                 $urls[] = [
                     'loc' => route('fiestas.show', $f->slug),
-                    'lastmod' => optional($f->updated_at)->toAtomString(),
+                    'lastmod' => \App\Support\PageMeta::lastmod('fiestas/' . $f->slug, $f->updated_at),
                     'priority' => '0.65',
                     'images' => $photo($f->cover_image_path),
                 ];
@@ -150,7 +150,7 @@ class SitemapController extends Controller
                 ->each(function ($page) use (&$urls, $guideImages) {
                     $urls[] = [
                         'loc' => url($page->slug),
-                        'lastmod' => optional($page->updated_at)->toAtomString(),
+                        'lastmod' => \App\Support\PageMeta::lastmod((string) $page->slug, $page->updated_at),
                         'priority' => $page->is_primary ? '0.9' : '0.7',
                         'images' => $guideImages[$page->id] ?? [],
                     ];

@@ -46,7 +46,7 @@ class BusinessPublisher
         }
         if ($was === $b->status) return;
         BusinessRecs::flush();
-        \Illuminate\Support\Facades\Cache::forget('rg.sitemap.v20.' . request()->getHost());
+        \Illuminate\Support\Facades\Cache::forget('rg.sitemap.v21.' . request()->getHost());
         if ($b->status === 'published') AxisEvents::forBusiness('business.published', $b);
     }
 
