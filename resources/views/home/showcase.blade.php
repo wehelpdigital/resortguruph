@@ -241,7 +241,7 @@
         <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
             @foreach($data['regions'] as $r)
                 <a href="{{ $r['url'] }}" class="sx-region group">
-                    <img{!! \App\Support\Img::attrs($r['image'], ['sizes' => '52px']) !!} alt="">
+                    <img{!! \App\Support\Img::attrs($r['image'], ['sizes' => '52px']) !!} alt="{{ \App\Support\Img::altFor($r['image']) ?: $r['name'] . ', Philippines' }}">
                     <span class="min-w-0"><span class="block font-bold text-slate-900 truncate">{{ $r['name'] }}</span><span class="block text-xs text-slate-500">{{ number_format($r['count']) }} guides</span></span>
                 </a>
             @endforeach
@@ -284,7 +284,7 @@
                 <ul class="sx-heroes">
                     @foreach($hist['heroes'] as $h)
                         <li><a href="{{ $h['url'] }}" class="sx-hero-tile">
-                            @if($h['portrait'])<img{!! \App\Support\Img::attrs($h['portrait'], ['sizes' => '64px']) !!} alt="">@else<i aria-hidden="true">{{ mb_substr($h['name'], 0, 1) }}</i>@endif
+                            @if($h['portrait'])<img{!! \App\Support\Img::attrs($h['portrait'], ['sizes' => '64px']) !!} alt="Portrait of {{ $h['name'] }}">@else<i aria-hidden="true">{{ mb_substr($h['name'], 0, 1) }}</i>@endif
                             <b>{{ $h['name'] }}</b>@if($h['years'])<small>{{ $h['years'] }}</small>@endif
                         </a></li>
                     @endforeach

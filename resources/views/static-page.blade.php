@@ -67,6 +67,37 @@
         <div class="{{ $isLegal ? 'pk-grid pk-grid--narrow' : 'max-w-3xl mx-auto' }}">
             <article class="pk-main pk-prose" data-pk-main>
                 {!! \App\Support\PageKit::balance($hasBlocks ? $renderedBlocks : $page->content_html) !!}
+                @if($page->slug === 'terms')
+                {{-- how the site works, in plain words; the terms themselves are edited in the admin --}}
+                <h2>How the site works, in plain words</h2>
+                <p>This part explains how {{ $spSg->siteName() }} works day to day. It does not replace or change the terms above.</p>
+
+                <h3>Do you need an account to read the guides?</h3>
+                <p>No. The guides, maps and festival pages are free to read without signing up. @accounts You need a free account only to save a trip, use the trip planner or send a review. @endaccounts</p>
+
+                <h3>Can you book or pay for a trip here?</h3>
+                <p>No. We publish travel guides. When you book a room, a table, a boat or a tour, you deal with that business directly, and its own rules on payment, changes and refunds apply.</p>
+
+                <h3>How current is the information?</h3>
+                <p>Opening hours, schedules, fees and festival dates can change after we publish a page. Many pages show the month they were checked or updated. Confirm the details with the place, the transport company or the local tourism office before you travel. For visa and entry rules, always check with the government office in charge.</p>
+
+                <h3>Where do the photos and place names come from?</h3>
+                <p>Many photos come from Wikimedia Commons and other sources with a free license. Where a credit is shown, it names the photographer and the license, and you need to follow that license if you reuse the photo. Many of the names in our lists of places to stay and eat come from OpenStreetMap, which is credited on those lists. A name on a list is not a recommendation or a rating.</p>
+
+                <h3>Are reviews checked?</h3>
+                <p>Yes. A review sent by a member is read before it appears on a page. Describe your own visit, keep it honest and leave out personal details about other people.</p>
+
+                @if(\App\Support\Phase::businessesOpen())
+                <h3>Who writes the business pages?</h3>
+                <p>The owner of the business does, and is responsible for keeping the details right. A business page goes live after its details are complete, and we can hide a page that is misleading. If you see one that is wrong, tell us.</p>
+                @endif
+
+                <h3>Who can see a trip you plan?</h3>
+                <p>Only you, until you turn on its share link or add it to the community trips. You can turn sharing off again.</p>
+
+                <h3>Where can you ask a question?</h3>
+                <p>Write to us through the <a href="{{ route('contact') }}">contact page</a>. The <a href="{{ route('privacy') }}">privacy policy</a> explains what we do with personal data.</p>
+                @endif
             </article>
             @if($isLegal)
                 <aside class="pk-aside" aria-label="Page tools">

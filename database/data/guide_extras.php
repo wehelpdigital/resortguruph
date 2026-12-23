@@ -458,7 +458,7 @@ return [
                     ['name' => 'Children\'s Island', 'where' => 'Young kids', 'text' => 'Calm, shallow water and picnic sheds, good for a lunch stop.'],
                 ],
                 'outro' => 'November to May is dry and best for calm seas. Boats can be called off in the monsoon months, June to October.',
-                'links' => ['tourist-spots-in-alaminos-city-pangasinan' => 'Alaminos City and Hundred Islands guide', 'tourist-spots-in-pangasinan' => 'Tourist spots in Pangasinan'],
+                'links' => ['hundred-islands-alaminos-pangasinan' => 'Hundred Islands: how to get there, fees and itinerary', 'tourist-spots-in-alaminos-city-pangasinan' => 'Alaminos City and Hundred Islands guide', 'tourist-spots-in-pangasinan' => 'Tourist spots in Pangasinan'],
             ],
         ],
         'faq' => [
@@ -1241,10 +1241,19 @@ return [
         ],
     ],
 
+    // the main page for "restaurant in vermosa" is /restaurant-in-vermosa: this one points to it
+    'restaurant-in-vermosa-cavite' => [
+        'changed' => '2026-12-23',
+        'instead' => ['text' => 'Want to know which building each restaurant is in, and how to get to the mall? See our main guide:', 'slug' => 'restaurant-in-vermosa', 'label' => 'Restaurant in Vermosa'],
+        'sections' => [],
+    ],
+
     'restaurant-in-vermosa' => [
         'changed' => '2026-12-23',
         'checked' => 'December 2026',
         'nav' => 'Inside the mall',
+        'link_label' => 'Restaurant in Vermosa: where to eat, by building',
+        'link_from' => ['restaurant-in-vermosa-cavite', 'restaurant-in-imus', 'restaurant-in-cavite', 'restaurant-in-dasmarinas-cavite', 'restaurant-in-evia'],
         'sections' => [
             [
                 'eyebrow' => 'Finding your way',

@@ -333,6 +333,9 @@ Route::get('/fiestas/{fiesta:slug}',
     [\App\Http\Controllers\FiestaController::class, 'show'])
     ->name('fiestas.show');
 
+// Hundred Islands guide: a hand-written page (resources/views/guides/hundred-islands.blade.php)
+Route::view('/hundred-islands-alaminos-pangasinan', 'guides.hundred-islands')->name('guide.hundred-islands');
+
 // ============ KEYWORD PAGE CATCH-ALL (must be LAST) ============
 Route::get('/{page:slug}', [KeywordPageController::class, 'show'])->name('keyword.show')
     ->where('keyword', '[a-z0-9-]+');

@@ -50,10 +50,10 @@
         return '';
     };
     // the card's photo, or a coloured panel when the page already shows every candidate
-    $menuImg = function (array $cands, string $sizes) use ($pick) {
+    $menuImg = function (array $cands, string $sizes, string $alt = '') use ($pick) {
         static $tone = 0;
         $src = $pick($cands);
-        return $src !== '' ? '<img' . \App\Support\Img::attrs($src, ['sizes' => $sizes]) . ' alt="">' : '<span class="rg-mm__ph rg-mm__ph--' . ($tone++ % 4) . '" aria-hidden="true"></span>';
+        return $src !== '' ? '<img' . \App\Support\Img::attrs($src, ['sizes' => $sizes]) . ' alt="' . e(\App\Support\Img::altFor($src) ?: $alt) . '">' : '<span class="rg-mm__ph rg-mm__ph--' . ($tone++ % 4) . '" aria-hidden="true"></span>';
     };
 
     $svg = fn ($paths, $cls = '') => '<svg class="' . $cls . '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . $paths . '</svg>';
@@ -141,7 +141,7 @@
                             <div class="grid grid-cols-2 gap-3 mt-3">
                                 @foreach(array_slice($menu['trending'], 0, 4) as $t)
                                     <a href="{{ $t['url'] }}" class="rg-mm__card">
-                                        {!! $menuImg(array_merge([$t['image']], $t['alts'] ?? []), '260px') !!}
+                                        {!! $menuImg(array_merge([$t['image']], $t['alts'] ?? []), '260px', $t['name'] . ', ' . $t['area']) !!}
                                         <span><strong>{{ $t['name'] }}</strong><small>{{ $t['area'] }} · {{ $t['guides'] }} guide{{ $t['guides'] === 1 ? '' : 's' }}</small></span>
                                     </a>
                                 @endforeach
@@ -157,11 +157,11 @@
                 <div class="rg-mm__panel" data-mm-panel>
                     <div class="grid grid-cols-12 gap-6">
                         <a href="{{ url('/food-trip') }}" class="rg-mm__feature col-span-4">
-                            {!! $menuImg(array_map($img, ['restaurants/zubuchon.jpg', 'restaurants/inengs-bbq.jpg', 'foods/cebu-city-lechon.jpg']), '400px') !!}
+                            {!! $menuImg(array_map($img, ['restaurants/zubuchon.jpg', 'restaurants/inengs-bbq.jpg', 'foods/cebu-city-lechon.jpg']), '400px', 'Food at a restaurant in the Philippines') !!}
                             <span><strong>Where to Eat</strong><small>Restaurant guides by mall, district and city</small></span>
                         </a>
                         <a href="{{ route('foods.index') }}" class="rg-mm__feature col-span-4">
-                            {!! $menuImg(array_map($img, ['foods/adobo-1.jpg', 'foods/cebu-city-lechon.jpg', 'foods/arayat-sisig.jpg']), '400px') !!}
+                            {!! $menuImg(array_map($img, ['foods/adobo-1.jpg', 'foods/cebu-city-lechon.jpg', 'foods/arayat-sisig.jpg']), '400px', 'A Filipino dish') !!}
                             <span><strong>What to Eat</strong><small>Filipino dishes worth planning a trip around</small></span>
                         </a>
                         <div class="col-span-4">
@@ -188,7 +188,7 @@
                             ['What to Buy', route('buys.index'), 'Pasalubong and where to find it', ['buys/guimaras-mangoes-2.jpg', 'buys/bicol-pili-nuts.jpg', 'buys/burnay-jars.jpg']],
                         ] as [$label, $href, $text, $photo])
                             <a href="{{ $href }}" class="rg-mm__feature rg-mm__feature--tall rg-mm__feature--plate">
-                                {!! $menuImg(array_map($img, (array) $photo), '300px') !!}
+                                {!! $menuImg(array_map($img, (array) $photo), '300px', $label . ' in the Philippines') !!}
                                 <span><strong>{{ $label }}</strong><small>{{ $text }}</small></span>
                             </a>
                         @endforeach
@@ -207,7 +207,7 @@
                             ['Philippine Heroes', route('heroes.index'), 'Their lives, the places to visit and their markers', [\App\Services\Heroes::menuPhoto()]],
                         ] as [$label, $href, $text, $photo])
                             <a href="{{ $href }}" class="rg-mm__feature rg-mm__feature--tall rg-mm__feature--plate">
-                                {!! $menuImg(array_map($img, (array) $photo), '300px') !!}
+                                {!! $menuImg(array_map($img, (array) $photo), '300px', $label . ' in the Philippines') !!}
                                 <span><strong>{{ $label }}</strong><small>{{ $text }}</small></span>
                             </a>
                         @endforeach
@@ -215,7 +215,7 @@
                             <p class="rg-mm__label">Follow a hero</p>
                             <ul>
                                 @foreach(\App\Services\Heroes::pages() as $hp)
-                                    <li><a href="{{ url(\App\Services\Heroes::url($hp['slug'])) }}" class="rg-hist__hero">@if($face = \App\Services\Heroes::face($hp))<img{!! \App\Support\Img::attrs($face, ['sizes' => '40px']) !!} alt="">@else<i aria-hidden="true">{{ $ini($hp['name']) }}</i>@endif<span>{{ $hp['name'] }}@if($hy = \App\Services\Heroes::years($hp))<small>{{ $hy }}</small>@endif</span></a></li>
+                                    <li><a href="{{ url(\App\Services\Heroes::url($hp['slug'])) }}" class="rg-hist__hero">@if($face = \App\Services\Heroes::face($hp))<img{!! \App\Support\Img::attrs($face, ['sizes' => '40px']) !!} alt="Portrait of {{ $hp['name'] }}">@else<i aria-hidden="true">{{ $ini($hp['name']) }}</i>@endif<span>{{ $hp['name'] }}@if($hy = \App\Services\Heroes::years($hp))<small>{{ $hy }}</small>@endif</span></a></li>
                                 @endforeach
                             </ul>
                             <a href="{{ route('heroes.index') }}" class="rg-mm__more">All heroes {!! $arrow !!}</a>
@@ -230,7 +230,7 @@
                 <div class="rg-mm__panel" data-mm-panel>
                     <div class="rg-why">
                         <a href="{{ route('map.index') }}" class="rg-mm__feature rg-mm__feature--map rg-mm__feature--tall rg-why__map">
-                            <img src="{{ asset('images/ph-map-outline.svg') }}" width="1000" height="1753" alt="" loading="lazy" decoding="async">
+                            <img src="{{ asset('images/ph-map-outline.svg') }}" width="1000" height="1753" alt="Outline map of the Philippines" loading="lazy" decoding="async">
                             <span><strong>Philippines Map</strong><small>Tap a province to see its spots, towns, festivals and food</small></span>
                         </a>
                         <div class="rg-why__body">
@@ -250,7 +250,7 @@
                                                 <li>
                                                     <a href="{{ $t['url'] }}" class="rg-why__item">
                                                         @if($t['photo'] !== '' && !$shown($t['photo']))
-                                                            <img{!! \App\Support\Img::attrs($t['photo'], ['sizes' => '48px']) !!} alt="">
+                                                            <img{!! \App\Support\Img::attrs($t['photo'], ['sizes' => '48px']) !!} alt="{{ \App\Support\Img::altFor($t['photo']) ?: $t['label'] }}">
                                                         @else
                                                             <span class="rg-why__ico rg-why__ico--{{ $loop->parent->index % 3 }}" aria-hidden="true">{!! $svg($whyIco[$loop->parent->index % 3]) !!}</span>
                                                         @endif

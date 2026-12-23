@@ -31,7 +31,7 @@
             <figure class="lv">
                 <div class="lv__frame">
                     <a href="{{ $lvWatch }}" class="lv__btn" data-lv-play data-src="{{ \App\Support\LocationVideos::embedUrl($lvId) }}" data-title="{{ $video['title'] }}" target="_blank" rel="noopener" aria-label="Play video: {{ $video['title'] }}">
-                        <img src="{{ $lvThumb }}" alt="" width="480" height="360" loading="lazy" decoding="async">
+                        <img src="{{ $lvThumb }}" alt="Video of {{ $lvPlace ?: $video['title'] }}" width="480" height="360" loading="lazy" decoding="async">
                         <span class="lv__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11.04-6.86a1 1 0 0 0 0-1.72L9.5 4.28A1 1 0 0 0 8 5.14z"/></svg></span>
                     </a>
                 </div>

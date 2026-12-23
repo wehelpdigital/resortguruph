@@ -8,6 +8,12 @@
 $fiesta = '~^$|: Dates(,| and) Highlights|\| Tourist Guide Ph$~i';
 
 return [
+    // ---- pages with their text in a view: only the day it changed, for the sitemap ----
+    'contact' => ['changed' => '2026-12-23'],
+    'terms' => ['changed' => '2026-12-23'],
+    'list-your-business' => ['changed' => '2026-12-23'],
+    'hundred-islands-alaminos-pangasinan' => ['changed' => '2026-12-23'],
+
     // ---- festivals ----
     'fiestas/giant-lantern-festival' => [
         'from_like' => $fiesta,

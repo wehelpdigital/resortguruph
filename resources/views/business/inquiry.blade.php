@@ -142,6 +142,43 @@
             <p class="bi-note">Questions? Write to <a href="{{ route('contact') }}">our team</a>.</p>
         </aside>
     </div>
+
+    <div class="pk-prose max-w-3xl mt-16">
+        <h2>Which businesses can be listed?</h2>
+        <p>Any business in the Philippines that travelers can stay at, eat at, book, ride with or buy from:</p>
+        <ul>
+            <li>resorts, hotels, inns, homestays and vacation rentals</li>
+            <li>restaurants and cafes</li>
+            <li>tour and activity operators</li>
+            <li>transport and travel services</li>
+            <li>pasalubong and souvenir shops</li>
+        </ul>
+        <p>If yours is something else, choose "Something else" in the form and tell us about it.</p>
+
+        <h2>How much does it cost to list a business?</h2>
+        <p>Nothing. Sending the form is free and getting listed is free. The form does not ask for a card or a payment.</p>
+
+        @if(\App\Support\Phase::businessesOpen())
+        <h2>Should you use the form or make an account?</h2>
+        <p>Make a <a href="{{ \App\Support\Phase::businessSignUpUrl() }}">free business account</a> if you want to write the page yourself. You can add products, opening hours, up to 40 photos and up to 10 YouTube videos, and change them at any time. Use the form if you prefer to talk to our team first.</p>
+
+        <h2>What do you need for a business page to go live?</h2>
+        <ul>
+            <li>the name and type of the business</li>
+            <li>a short description of a line or two, and a longer one about what you offer</li>
+            <li>the province and town</li>
+            <li>one way to reach you: phone, email, website or Facebook</li>
+            <li>a logo or at least one photo</li>
+        </ul>
+        <p>Use your own photos, taken in good light, that show what a guest will see. Write in plain sentences. The page goes live once these details are complete and pass our check.</p>
+        @endif
+
+        <h2>Where will travelers see your business?</h2>
+        <p>On the guides for your town and nearby places, next to the tourist spots, food and festivals people are already reading about. Look up your town in our <a href="{{ route('destinations.index') }}">destination guides</a> or your area in the <a href="{{ route('food-trip.index') }}">restaurant guides</a> to see what those pages look like.</p>
+
+        <h2>What happens to the details you send?</h2>
+        <p>We use them to contact you about your listing. The <a href="{{ route('privacy') }}">privacy policy</a> has the full explanation. If you made a mistake in the form, <a href="{{ route('contact') }}">write to us</a> with the name of the business and the correction.</p>
+    </div>
 </section>
 @endsection
 

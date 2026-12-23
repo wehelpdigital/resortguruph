@@ -11,6 +11,9 @@ use Illuminate\Support\Carbon;
  */
 final class GuideExtras
 {
+    /** Guides that are a view with a route of their own, not a page in the database: always live. */
+    private const VIEW_PAGES = ['hundred-islands-alaminos-pangasinan'];
+
     private static ?array $map = null;
     private static ?array $links = null;
 
@@ -66,6 +69,10 @@ final class GuideExtras
             ->get(['slug', 'canonical_url'])->keyBy('slug');
         $out = [];
         foreach ($links as $slug => $label) {
+            if (in_array($slug, self::VIEW_PAGES, true)) {
+                if ($slug !== $self) $out[$slug] = ['slug' => $slug, 'label' => $label];
+                continue;
+            }
             $p = $pages[$slug] ?? null;
             if (!$p) continue;
             $to = trim((string) parse_url((string) $p->canonical_url, PHP_URL_PATH), '/') ?: $slug;

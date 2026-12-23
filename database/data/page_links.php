@@ -10,9 +10,14 @@ $apayao = [
         'restaurant-in-tuguegarao' => 'Where to eat in Tuguegarao, a gateway to Apayao',
     ],
 ];
+$hundred = [
+    'changed' => '2026-12-23',
+    'links' => ['hundred-islands-alaminos-pangasinan' => 'Hundred Islands: how to get there, fees and itinerary'],
+];
 $alaminos = [
     'changed' => '2026-12-23',
     'links' => [
+        'hundred-islands-alaminos-pangasinan' => 'Hundred Islands: how to get there, fees and itinerary',
         'beach-resorts-in-pangasinan' => 'Beach resorts in Pangasinan, by town',
         'resort-in-alaminos-pangasinan' => 'Resorts in Alaminos, near the Hundred Islands',
     ],
@@ -31,6 +36,11 @@ return [
 
     'fiestas/hundred-islands-festival' => $alaminos,
     'tourist-spots-in-alaminos-city-pangasinan' => $alaminos,
+    'tourist-spots-in-pangasinan' => $hundred,
+    'resort-in-hundred-islands' => $hundred,
+    'resort-in-alaminos-pangasinan' => $hundred,
+    'beach-resort-in-alaminos-pangasinan' => $hundred,
+    'restaurant-in-alaminos-pangasinan' => $hundred,
 
     'tourist-spots-in-apayao' => $apayao,
     'fiestas/lapat-festival' => $apayao,

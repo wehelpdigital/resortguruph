@@ -13,7 +13,7 @@ class SitemapController extends Controller
 {
     public function index()
     {
-        $xml = Cache::remember('rg.sitemap.v22.' . request()->getHost(), 3600, function () {
+        $xml = Cache::remember('rg.sitemap.v23.' . request()->getHost(), 3600, function () {
             $guideImages = $this->guideImages();
             $photo = fn ($path) => ($path = trim((string) $path)) !== '' && \App\Support\GuideHtml::usable($p = preg_match('~^(https?:)?//|^/~', $path) ? $path : '/storage/' . ltrim($path, '/')) ? [\App\Support\Img::absolute($p)] : [];
             // lastmod only where the date is real: the newest edit of what a listing page shows, a static
@@ -27,7 +27,8 @@ class SitemapController extends Controller
             $postsAt = $newest(RgBlogPost::where('status', 'published'));
             $fiestasAt = $newest(RgFiesta::where('is_published', true));
             $siteAt = collect([$pagesAt, $postsAt, $fiestasAt])->filter()->map(fn ($d) => \Illuminate\Support\Carbon::parse($d))->max()?->toAtomString();
-            $staticAt = fn (string $slug) => $newest(\App\Models\RgStaticPage::where('slug', $slug)->where('is_published', true));
+            // the page's own edit, or the day its text in the view changed (database/data/page_meta.php) when later
+            $staticAt = fn (string $slug) => \App\Support\PageMeta::lastmod($slug, \App\Models\RgStaticPage::where('slug', $slug)->where('is_published', true)->first()?->updated_at);
             $urls = [
                 ['loc' => route('home'), 'lastmod' => $siteAt, 'priority' => '1.0'],
                 ['loc' => route('destinations.index'), 'lastmod' => $pagesAt, 'priority' => '0.9'],
@@ -44,7 +45,9 @@ class SitemapController extends Controller
                 ['loc' => route('privacy'), 'lastmod' => $staticAt('privacy'), 'priority' => '0.2'],
                 // linked from every page's header or footer
                 ['loc' => route('food-trip.index'), 'lastmod' => null, 'priority' => '0.7'],
-                ['loc' => route('business.inquiry'), 'lastmod' => null, 'priority' => '0.3'],
+                ['loc' => route('business.inquiry'), 'lastmod' => \App\Support\PageMeta::lastmod('list-your-business', null), 'priority' => '0.3'],
+                ['loc' => route('guide.hundred-islands'), 'lastmod' => \App\Support\PageMeta::lastmod('hundred-islands-alaminos-pangasinan', null), 'priority' => '0.8',
+                    'images' => $photo('rg-media/spots/alaminos-hundred-islands-hundred-islands-national-park.jpg')],
                 ['loc' => route('about.logo'), 'lastmod' => null, 'priority' => '0.2'],
                 ['loc' => route('sitemap.page'), 'lastmod' => null, 'priority' => '0.2'],
             ];
@@ -285,7 +288,7 @@ class SitemapController extends Controller
      */
     public function page()
     {
-        $sections = Cache::remember('rg.sitemap.page.v7', 3600, function () {
+        $sections = Cache::remember('rg.sitemap.page.v8', 3600, function () {
             $sections = [];
 
             $sections[] = ['group' => 'Explore', 'title' => 'Main pages', 'links' => [
@@ -301,6 +304,7 @@ class SitemapController extends Controller
                 ['label' => 'Trace Philippine History', 'url' => route('history.index')],
                 ['label' => 'Historical Markers', 'url' => route('markers.index')],
                 ['label' => 'Philippine Heroes', 'url' => route('heroes.index')],
+                ['label' => 'Hundred Islands Guide', 'url' => route('guide.hundred-islands')],
                 ['label' => 'Blog', 'url' => route('blog.index')],
             ]];
 

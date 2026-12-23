@@ -69,6 +69,40 @@
                 @endforeach
             </div>
         </div>
+
+        {{-- What to write to us about --}}
+        <div class="pk-prose mt-10">
+            <h2>What can you contact us about?</h2>
+            <p>Write to us about a mistake in a guide, a place we should add, a business listing, your account, or a question about a trip in the Philippines. One email address handles all of it. Put the topic in the subject line so we can see quickly what you need.</p>
+
+            <h2>How do you report a mistake in a guide?</h2>
+            <p>Places close, bus routes change and festivals move to new dates. If something on a page is wrong, send us:</p>
+            <ul>
+                <li>the link to the page</li>
+                <li>the sentence or detail that is wrong</li>
+                <li>what it should say</li>
+                <li>where we can check it, such as the town's official page or the place's own page</li>
+            </ul>
+            <p>A photo of a sign, a schedule or a notice helps too.</p>
+
+            <h2>How do you suggest a place, dish or festival?</h2>
+            <p>Tell us its name, its town and province, and why a traveler should know about it. Check first if we already have it in the <a href="{{ route('destinations.index') }}">destination guides</a>, the <a href="{{ route('foods.index') }}">list of Filipino dishes</a> or the <a href="{{ route('fiestas.index') }}">festival guide</a>. If it is there but the page is missing something, tell us what to add.</p>
+
+            <h2>How do you list your business?</h2>
+            <p>Use the <a href="{{ route('business.inquiry') }}">List your business</a> page, not email. It asks for the details we need: the name and type of your business, your town and how to reach you. Listing is free.</p>
+
+            <h2>Can we book a hotel, boat or tour for you?</h2>
+            <p>No. {{ \App\Models\RgSetting::get('site_name', 'Tourist Guide Ph') }} is a travel guide, not a booking site or a travel agency. To reserve, or to change or cancel a booking, contact the hotel, restaurant or tour operator directly. We cannot see bookings made with them.</p>
+
+            <h2>Can you ask us a travel question?</h2>
+            <p>Yes. Tell us where you are starting from, how many days you have, the month you plan to go and what you like to do. We can then point you to the right guides. For entry and visa rules, start with our <a href="{{ route('travel.index') }}">travel essentials</a>, which link to the official sources.</p>
+
+            <h2>What about photos and your personal data?</h2>
+            <p>If you took a photo on this site and the credit is wrong, or you want us to look at how it is used, send us the link to the page and to your original. For questions about your account or your personal data, write from the email address you signed up with. Never send us your password. Our <a href="{{ route('privacy') }}">privacy policy</a> explains what we keep.</p>
+
+            <h2>When will you get a reply?</h2>
+            <p>We usually reply within a day or two. If you do not hear from us, check your spam folder, then write again with the same subject line.</p>
+        </div>
     </section>
 </div>
 @endsection
