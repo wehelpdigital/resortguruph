@@ -53,9 +53,9 @@
             <div class="prose prose-lg prose-slate max-w-none rg-blog-prose">
                 {{-- ads: one after the intro, one in the middle of long posts (App\Support\Ads::weave) --}}
                 @if($hasBlocks)
-                    {!! \App\Support\Ads::weave(\App\Support\PageKit::balance($renderedBlocks), 'blog-body', ['first' => 200, 'minBlocks' => 1, 'gap' => 2400, 'max' => 2, 'tail' => 1500, 'tailShare' => 0.3]) !!}
+                    {!! \App\Support\Ads::weave(\App\Support\PageKit::balance(\App\Support\Img::html($renderedBlocks, ['sizes' => 'content', 'lazy' => false, 'fill' => true, 'alt' => (string) $post->title])), 'blog-body', ['first' => 200, 'minBlocks' => 1, 'gap' => 2400, 'max' => 2, 'tail' => 1500, 'tailShare' => 0.3]) !!}
                 @else
-                    {!! \App\Support\Ads::weave(\App\Support\PageKit::balance(\App\Support\BlogHtml::transform($post->content_html, $post->cover_path ? '/storage/' . ltrim($post->cover_path, '/') : '', collect($related ?? [])->map(fn ($r) => $r->cover_path ? '/storage/' . ltrim($r->cover_path, '/') : '')->all())), 'blog-body', ['first' => 200, 'minBlocks' => 1, 'gap' => 2400, 'max' => 2, 'tail' => 1500, 'tailShare' => 0.3]) !!}
+                    {!! \App\Support\Ads::weave(\App\Support\PageKit::balance(\App\Support\BlogHtml::transform($post->content_html, $post->cover_path ? '/storage/' . ltrim($post->cover_path, '/') : '', collect($related ?? [])->map(fn ($r) => $r->cover_path ? '/storage/' . ltrim($r->cover_path, '/') : '')->all(), (string) $post->title)), 'blog-body', ['first' => 200, 'minBlocks' => 1, 'gap' => 2400, 'max' => 2, 'tail' => 1500, 'tailShare' => 0.3]) !!}
                 @endif
             </div>
             {{-- ads: one at the end of posts with some length (wide screens show the sidebar's half-page there instead) --}}

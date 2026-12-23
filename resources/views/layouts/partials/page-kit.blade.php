@@ -613,6 +613,8 @@
         var dots = root.querySelectorAll('[data-pk-dot]');
         if (imgs.length < 2) return;
         var i = 0, timer = null;
+        // phones that need about 720 px or less take the small copy of the later photos
+        if (window.innerWidth * (window.devicePixelRatio || 1) <= 760) imgs.forEach(function (im) { if (im.dataset.src && im.dataset.srcSm) im.dataset.src = im.dataset.srcSm; });
         function show(n) {
             imgs[i].classList.remove('is-on'); if (caps[i]) caps[i].hidden = true; if (dots[i]) dots[i].classList.remove('is-on');
             i = (n + imgs.length) % imgs.length;

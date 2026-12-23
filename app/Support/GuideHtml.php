@@ -820,7 +820,7 @@ class GuideHtml
         // longer matches after the photo fixes: keep the note, drop the file name
         $src = $img ? trim($img->getAttribute('src')) : '';
         $out = $src !== '' && self::claim($src)
-            ? '<aside class="gh-note not-prose"><a class="gh-note__img" href="' . self::e($href ?: '#') . '" target="_blank" rel="noopener nofollow">' . Img::tag($src, Img::altFor($src), ['sizes' => '(min-width: 1024px) 320px, 100vw']) . '</a>'
+            ? '<aside class="gh-note not-prose"><a class="gh-note__img" href="' . self::e($href ?: '#') . '" target="_blank" rel="noopener nofollow">' . Img::tag($src, Img::altOrName($src), ['sizes' => '(min-width: 1024px) 320px, 100vw']) . '</a>'
             : '<aside class="gh-note gh-note--solo not-prose">';
         $out .= '<div class="gh-note__body"><p class="gh-eyebrow">Field notes</p>';
         foreach ($paras as $p) $out .= '<p class="gh-p">' . $p . '</p>';
@@ -995,7 +995,7 @@ class GuideHtml
         $src = $img ? trim($img->getAttribute('src')) : '';
         if ($src !== '' && self::claim($src)) {
             $alt = trim((string) $img->getAttribute('alt'));
-            if ($alt === '' || Img::badAlt($alt) || self::looksLikeFileName($alt)) $alt = Img::altFor($src);
+            if ($alt === '' || Img::badAlt($alt) || self::looksLikeFileName($alt)) $alt = Img::altOrName($src) ?: $label;
             $inner = Img::tag($src, $alt, ['sizes' => 'card', 'attrs' => $img->getAttribute('referrerpolicy') ? 'referrerpolicy="' . self::e($img->getAttribute('referrerpolicy')) . '"' : '']);
         } else {
             // no photo of its own (or the same picture as an earlier card): a designed panel instead

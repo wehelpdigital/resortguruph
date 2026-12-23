@@ -26,7 +26,8 @@ class Img
 
     /** sizes presets (CSS width of the image at each breakpoint) */
     public const SIZES = [
-        'hero' => '100vw',
+        // a little under the real width on phones, so a 412 px phone takes the 640 WebP, not the 1280 original
+        'hero' => '(max-width: 640px) 85vw, 100vw',
         'wide' => '(min-width: 1280px) 1216px, 100vw',
         'content' => '(min-width: 1024px) 760px, 100vw',
         'half' => '(min-width: 1024px) 50vw, 100vw',
@@ -120,7 +121,8 @@ class Img
      * srcset/sizes, loading="lazy" and decoding="async" when missing, alt from the
      * media library when missing or a file name. Script, style and template
      * contents are left alone. $o: sizes, lazy (default true), priority (the first
-     * photo is the LCP image), alt (fallback text).
+     * photo is the LCP image), alt (fallback text), fill (an empty alt on a photo is
+     * filled in too; small pictures such as icons keep it).
      */
     public static function html(?string $html, array $o = []): string
     {
@@ -148,8 +150,9 @@ class Img
         if ($src === '' || preg_match('~[\'"<>{}]|^data:~', $src)) return $tag;
         $add = '';
         $alt = $at['alt'] ?? null;
-        if ($alt === null || ($alt !== '' && self::badAlt(html_entity_decode($alt, ENT_QUOTES | ENT_HTML5, 'UTF-8')))) {
-            $new = self::altFor($src);
+        $fill = $alt !== null && trim($alt) === '' && !empty($o['fill']) && (int) (self::info($src)['w'] ?? 300) >= 300;
+        if ($alt === null || $fill || ($alt !== '' && self::badAlt(html_entity_decode($alt, ENT_QUOTES | ENT_HTML5, 'UTF-8')))) {
+            $new = self::altOrName($src);
             if ($new === '') $new = (string) ($o['alt'] ?? '');
             if ($alt === null) $add .= ' alt="' . self::e($new) . '"';
             else $tag = self::setAttr($tag, 'alt', $new);
@@ -350,6 +353,32 @@ class Img
             }
         }
         return self::$alts[$rel] ?? '';
+    }
+
+    /** Alt texts written after looking at the photo, for library photos without words of their own. */
+    private const SEEN_ALTS = [
+        'rg-media/food-locations/lipa.jpg' => 'View over the rooftops of Lipa City, Batangas, with mountains behind',
+        'rg-media/food-locations/lipa-2.jpg' => 'San Sebastian Cathedral in Lipa City, Batangas, with its cream facade and bell tower',
+        'rg-media/food-locations/lipa-3.jpg' => 'Lipa City Hall in Batangas, with a flagpole in front',
+        'rg-media/food-locations/lipa-4.jpg' => 'Small cream and green church beside a main road in Lipa City, Batangas',
+        'rg-media/food-locations/lipa-5.jpg' => 'Cream and green roadside church in Lipa City, Batangas',
+    ];
+
+    /**
+     * altFor(), else a text written for the photo, else the words of a descriptive file name
+     * ("santiago-apostol-church-plaridel.jpg"); '' when the name says nothing about the picture.
+     */
+    public static function altOrName(string $src): string
+    {
+        $alt = self::altFor($src);
+        if ($alt !== '') return $alt;
+        $rel = self::relPath($src);
+        if (isset(self::SEEN_ALTS[$rel])) return self::SEEN_ALTS[$rel];
+        if (!preg_match('~^rg-media/(?!food-locations/|video-thumbs/)~', $rel)) return '';
+        $name = (string) preg_replace('~-\d{1,2}$~', '', strtolower(pathinfo($rel, PATHINFO_FILENAME)));
+        if (!preg_match('~^[a-z]+(-[a-z]+){1,9}$~', $name) || !preg_match('~[a-z]{3,}-(.*-)?[a-z]{3,}~', $name)) return '';
+        if (preg_match('~(^|-)(img|image|photo|picture|cover|hero|thumb|blog|post|pexels|unsplash|pixabay|flickr|file|untitled|screenshot)(-|$)~', $name)) return '';
+        return (string) preg_replace_callback('~(?<= )(Of|And|In|At|The|On|With|Sa|Ng|Na|De|Del)(?= )~', fn ($m) => strtolower($m[0]), ucwords(str_replace('-', ' ', $name)));
     }
 
     /**

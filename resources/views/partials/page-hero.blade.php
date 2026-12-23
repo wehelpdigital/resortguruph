@@ -39,11 +39,11 @@
         <div class="pk-hero__media" aria-hidden="true">
             @foreach(array_slice($slides, 0, 6) as $i => $s)
                 {{-- the first photo is the LCP image (eager, high priority, srcset); later slides load by JS from data-src (a 1280 copy) --}}
-                @php $heroAlt = trim((string) ($s['alt'] ?? '')); if ($heroAlt === '' || \App\Support\Img::badAlt($heroAlt)) $heroAlt = trim((string) ($s['title'] ?? '')) ?: \App\Support\Img::altFor($src($s['src'])); @endphp
+                @php $heroAlt = trim((string) ($s['alt'] ?? '')); if ($heroAlt === '' || \App\Support\Img::badAlt($heroAlt)) $heroAlt = trim((string) ($s['title'] ?? '')) ?: \App\Support\Img::altOrName($src($s['src'])); @endphp
                 @if($i === 0)
                     <img{!! \App\Support\Img::attrs($src($s['src']), ['sizes' => 'hero', 'priority' => true]) !!} class="is-on" data-pk-slide alt="{{ $heroAlt }}">
                 @else
-                    <img data-src="{{ \App\Support\Img::best($src($s['src'])) }}"{!! \App\Support\Img::dims($src($s['src'])) !!} data-pk-slide alt="{{ $heroAlt }}">
+                    <img data-src="{{ \App\Support\Img::best($src($s['src'])) }}" data-src-sm="{{ \App\Support\Img::best($src($s['src']), 640) }}"{!! \App\Support\Img::dims($src($s['src'])) !!} data-pk-slide alt="{{ $heroAlt }}">
                 @endif
             @endforeach
         </div>

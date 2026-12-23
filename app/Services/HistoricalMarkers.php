@@ -124,12 +124,22 @@ class HistoricalMarkers
         foreach ((array) ($w['sections'] ?? []) as $s) {
             if (is_array($s) && $str($s['body'] ?? '') !== '') $sections[] = ['heading' => $str($s['heading'] ?? ''), 'body' => $str($s['body'])];
         }
+        // optional: 'lead' (heading, body), a short answer above the inscription, and 'faq' ([{q, a}])
+        $lead = is_array($w['lead'] ?? null) && $str($w['lead']['heading'] ?? '') !== '' && $str($w['lead']['body'] ?? '') !== ''
+            ? ['heading' => $str($w['lead']['heading']), 'body' => $str($w['lead']['body'])] : null;
+        $faq = [];
+        foreach ((array) ($w['faq'] ?? []) as $q) {
+            if (is_array($q) && $str($q['q'] ?? '') !== '' && $str($q['a'] ?? '') !== '') $faq[] = ['q' => $str($q['q']), 'a' => $str($q['a'])];
+        }
         return self::$writeCache[$qid] = [
             'title_en' => $str($w['title_en'] ?? ''),
             'summary' => $str($w['summary'] ?? ''),
+            'lead' => $lead,
             'translation' => $str($w['translation'] ?? ''),
             'sections' => $sections,
+            'visit_heading' => $str($w['visit_heading'] ?? ''),
             'visit' => $str($w['visit'] ?? ''),
+            'faq' => $faq,
             'sources' => array_values(array_filter((array) ($w['sources'] ?? []), fn ($u) => is_string($u) && preg_match('~^https?://~', $u))),
             'checked' => $str($w['checked'] ?? ''),
             'modified' => ContentDates::modified($f),

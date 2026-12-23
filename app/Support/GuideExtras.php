@@ -73,6 +73,11 @@ final class GuideExtras
                 if ($slug !== $self) $out[$slug] = ['slug' => $slug, 'label' => $label];
                 continue;
             }
+            // a historical marker page (its text is in database/data/markers)
+            if (preg_match('~^' . \App\Services\HistoricalMarkers::PATH . '/([a-z0-9-]+)/([a-z0-9-]+)$~', $slug, $m)) {
+                if ($slug !== $self && \App\Services\HistoricalMarkers::find($m[1], $m[2])) $out[$slug] = ['slug' => $slug, 'label' => $label];
+                continue;
+            }
             $p = $pages[$slug] ?? null;
             if (!$p) continue;
             $to = trim((string) parse_url((string) $p->canonical_url, PHP_URL_PATH), '/') ?: $slug;

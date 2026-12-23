@@ -1104,6 +1104,79 @@ return [
         ],
     ],
 
+    'tourist-spots-in-valencia-bohol' => [
+        'changed' => '2026-12-23',
+        'checked' => 'December 2026',
+        'nav' => 'About Valencia',
+        'instead' => [
+            'text' => 'Looking for Valencia near Dumaguete, with Casaroro Falls?',
+            'slug' => 'tourist-spots-in-valencia-negros-oriental',
+            'label' => 'See our Valencia, Negros Oriental guide',
+        ],
+        'link_label' => 'Valencia, Bohol: Badiang Spring, the church and the Sunday market',
+        'link_from' => ['tourist-spots-in-bohol', 'tourist-spots-in-jagna-bohol', 'tourist-spots-in-loay-bohol'],
+        'facts_heading' => 'Quick Facts About Valencia, Bohol',
+        'facts' => [
+            'Where' => 'South coast of Bohol',
+            'Distance' => 'About 42 to 46 km from Tagbilaran',
+            'Population' => '28,535 (2024 census)',
+            'Barangays' => '35',
+            'Fiesta' => 'Third weekend of January, Santo Niño',
+            'Market day' => 'Sunday',
+        ],
+        'sections' => [
+            [
+                'eyebrow' => 'About the town',
+                'heading' => 'Where is Valencia, Bohol and what is it known for?',
+                'intro' => 'Valencia, Bohol is a town on the south coast of the island, about 42 to 46 km east of Tagbilaran on the road to Jagna. It is known for the spring-fed pools of Badiang Spring, a Santo Niño church with an unpainted interior, and its Sunday market. The bus from Tagbilaran takes about 1 to 1.5 hours.',
+                'outro' => 'The town was first called Panangatan and was part of Dimiao until 1867.',
+                'links' => [
+                    'tourist-spots-in-jagna-bohol' => 'Tourist spots in Jagna, farther east on the same road',
+                    'tourist-spots-in-loay-bohol' => 'Tourist spots in Loay, on the way from Tagbilaran',
+                    'tourist-spots-in-bohol' => 'Tourist spots in Bohol',
+                ],
+            ],
+        ],
+        'faq' => [
+            'Where is Valencia, Bohol?' => 'Valencia is on the south coast of Bohol, about 42 to 46 km east of Tagbilaran on the road to Jagna.',
+        ],
+    ],
+
+    'tourist-spots-in-angono-rizal' => [
+        'changed' => '2026-12-23',
+        'checked' => 'December 2026',
+        'nav' => 'About Angono',
+        'link_label' => 'Angono, Rizal: art museums, murals and the Higantes',
+        'link_from' => ['tourist-spots-in-rizal', 'tourist-spots-in-binangonan-rizal', 'tourist-spots-in-taytay-rizal', 'tourist-spots-in-cainta-rizal',
+            'tourist-spots-in-antipolo-city-rizal', 'tourist-spots-in-morong-rizal'],
+        'facts_heading' => 'Quick Facts About Angono, Rizal',
+        'facts' => [
+            'Where' => 'Rizal, on Laguna de Bay',
+            'Known as' => 'Art capital of the Philippines',
+            'Population' => '134,975 (2024 census)',
+            'Barangays' => '10',
+            'Festival' => 'Higantes, November',
+            'Next to' => 'Taytay and Binangonan',
+        ],
+        'sections' => [
+            [
+                'eyebrow' => 'About the town',
+                'heading' => 'Where is Angono, Rizal and what is it known for?',
+                'intro' => 'Angono, Rizal is a lakeshore town about 29 km east of Manila, between Taytay and Binangonan. It calls itself the art capital of the Philippines: National Artists Botong Francisco and Lucio San Pedro came from here. People visit for the family art museums, the street murals and the Higantes Festival in November.',
+                'outro' => 'The Angono-Binangonan Petroglyphs, the oldest known rock art in the country, are just over the town line in Barangay Bilibiran, Binangonan.',
+                'links' => [
+                    'tourist-spots-in-binangonan-rizal' => 'Tourist spots in Binangonan, with the petroglyphs',
+                    'tourist-spots-in-antipolo-city-rizal' => 'Tourist spots in Antipolo',
+                    'tourist-spots-in-rizal' => 'Tourist spots in Rizal',
+                ],
+            ],
+        ],
+        'faq' => [
+            'Where is Angono, Rizal?' => 'Angono is on the shore of Laguna de Bay in Rizal, between Taytay and Binangonan, about 29 km east of Manila.',
+            'Why is Angono called the art capital of the Philippines?' => 'It is the hometown of National Artists Carlos "Botong" Francisco and Lucio San Pedro, and many artist families still work here. Several run their own galleries.',
+        ],
+    ],
+
     'tourist-spots-in-amadeo-cavite' => [
         'changed' => '2026-12-23',
         'checked' => 'December 2026',

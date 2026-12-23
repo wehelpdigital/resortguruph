@@ -3,6 +3,10 @@
     "verdict": "ok",
     "title_en": "Balangiga Massacre of 1901",
     "summary": "Marker in Balangiga, Eastern Samar, on the 28 September 1901 attack on US Company C, 9th Infantry, and the American reprisals on Samar.",
+    "lead": {
+        "heading": "What Happened in the Balangiga Massacre",
+        "body": "On 28 September 1901, townspeople of Balangiga armed with bolos attacked Company C of the US 9th Infantry, which was occupying the town. More than half of its 74 men died, and about 28 villagers were killed. American troops answered with months of killing and burning on Samar, and took the church bells, which came home in December 2018."
+    },
     "translation": "In this town, on the 28th of September 1901, Filipinos armed with bolos attacked Company \"C\", 9th Infantry of the U.S. They killed almost all of the American soldiers. In retaliation the Americans launched some six months of \"killing and burning,\" and the town became a \"howling wilderness.\" Because of their cruelty, Brig. Gen. Jacob H. Smith and Major Littleton W. T. Waller were tried by a military court and dismissed.",
     "sections": [
         {
@@ -18,8 +22,29 @@
             "body": "Soldiers of the US 11th Infantry later took two bells from the church tower as war trophies, and a third bell went with the 9th Infantry, which later kept it in South Korea. The two bells reached Fort D. A. Russell in Wyoming in 1904. In 1993 President Fidel V. Ramos asked for their return, and in November 2018 US Defense Secretary Jim Mattis announced it. The bells were flown back and unloaded in Manila on 11 December 2018."
         }
     ],
+    "visit_heading": "Where Is the Marker and How to Visit",
+    "visit": "The marker is at the foot of the statue of Valeriano Abanador in the town of Balangiga, Eastern Samar. The bells are close by, in San Lorenzo de Martir Parish Church, and a monument to the 1901 encounter stands in the public park across from the church.\n\nFrom Tacloban, take a van or bus bound for Guiuan and ask to get off at Balangiga town proper. Plan on about 1.5 to 2 hours, more with stops. September 28 is Balangiga Encounter Day, when the town holds its yearly rites.",
+    "faq": [
+        {
+            "q": "What are the Balangiga bells?",
+            "a": "They are three church bells that American soldiers took from Balangiga as war trophies after the attack of 28 September 1901. Two went to a US Army post in Wyoming, and the third stayed with the 9th Infantry, which later kept it in South Korea."
+        },
+        {
+            "q": "Where are the Balangiga bells now?",
+            "a": "They are back in Balangiga, at San Lorenzo de Martir Parish Church. They reached Manila on 11 December 2018 and were returned to the church on 15 December 2018."
+        },
+        {
+            "q": "Who led the attack in Balangiga?",
+            "a": "The town's police chief, Valeriano Abanador, planned it with Captain Eugenio Daza, an officer of the Filipino general Vicente Lukbán."
+        },
+        {
+            "q": "Why is it called the Balangiga Massacre?",
+            "a": "American accounts used the word for the attack on the soldiers. Some Filipino historians, among them Teodoro Agoncillo, use it for the reprisals on Samar that followed. Many people now call the attack the Balangiga Encounter."
+        }
+    ],
     "sources": [
         "https://en.wikipedia.org/wiki/Battle_of_Balangiga",
+        "https://en.wikipedia.org/wiki/Balangiga_bells",
         "https://wyohistory.org/encyclopedia/bells-balangiga",
         "https://en.wikipedia.org/wiki/Littleton_Waller"
     ],

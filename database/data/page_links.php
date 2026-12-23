@@ -1,7 +1,7 @@
 <?php
 // Extra links from pages that already get visitors to related stay and eat guides, read by
 // App\Support\GuideExtras::pageLinks(). Key: the page path without the first slash (a keyword guide or a fiesta).
-// 'links': guide slug => link text. A guide that is not published is left out; one that names another page as
+// 'links': guide slug (or the path of a historical marker page) => link text. A guide that is not published is left out; one that names another page as
 // canonical links to that page. 'changed': the day the entry was written, for the sitemap's lastmod.
 $apayao = [
     'changed' => '2026-12-23',
@@ -37,8 +37,28 @@ $pili = [
         'restaurant-in-naga' => 'Where to eat in Naga City, near Pili',
     ],
 ];
+// historical marker pages: philippine-historical-markers/{province}/{marker}
+$barasoain = [
+    'changed' => '2026-12-23',
+    'links' => ['philippine-historical-markers/bulacan/church-of-barasoain' => 'Barasoain Church in Malolos: its history and how to visit'],
+];
+$antipolo = [
+    'changed' => '2026-12-23',
+    'links' => ['philippine-historical-markers/rizal/church-of-antipolo' => 'Antipolo Cathedral: its history and how to get there'],
+];
 
 return [
+    'tourist-spots-in-malolos-bulacan' => $barasoain,
+    'tourist-spots-in-bulacan' => $barasoain,
+    'tourist-spots-in-plaridel-bulacan' => $barasoain,
+    'tourist-spots-in-calumpit-bulacan' => $barasoain,
+
+    'tourist-spots-in-antipolo-city-rizal' => $antipolo,
+    'tourist-spots-in-rizal' => $antipolo,
+    'tourist-spots-in-taytay-rizal' => $antipolo,
+    'tourist-spots-in-cainta-rizal' => $antipolo,
+    'tourist-spots-in-angono-rizal' => $antipolo,
+
     'fiestas/cimarrones-festival' => $pili,
     'tourist-spots-in-pili-camarines-sur' => $pili,
 

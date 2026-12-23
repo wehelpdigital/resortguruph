@@ -128,6 +128,13 @@
     <div class="pk-wrap py-10 lg:py-12">
         <div class="mk-page">
             <div class="min-w-0" data-pk-main>
+                @if($w && $w['lead'])
+                    <section class="mb-8" aria-labelledby="lead-h">
+                        <h2 class="pk-h2 mb-3" id="lead-h">{{ $w['lead']['heading'] }}</h2>
+                        <div class="ht-intro">{!! HM::paras($w['lead']['body']) !!}</div>
+                    </section>
+                @endif
+
                 <section aria-labelledby="inscription-h">
                     <h2 class="pk-h2 mb-4" id="inscription-h">{{ count($ins) > 1 ? 'What the plaque says' : 'The inscription' }}</h2>
                     @if(count($ins) > 1)
@@ -170,7 +177,7 @@
                 @include('partials.ad-slot', ['format' => 'inarticle', 'slot' => 'marker-page'])
 
                 <section class="mt-8" aria-labelledby="where-h">
-                    <h2 class="pk-h2 mb-3" id="where-h">{{ $w ? 'Finding the marker' : 'Where it stands' }}</h2>
+                    <h2 class="pk-h2 mb-3" id="where-h">{{ $w ? ($w['visit_heading'] ?: 'Finding the marker') : 'Where it stands' }}</h2>
                     <div class="ht-intro">
                         @if($w && $w['visit'] !== ''){!! HM::paras($w['visit']) !!}@endif
                         @if($address !== '')<p><strong>Address:</strong> {{ $address }}.@if($osm) <a href="{{ $osm }}" {!! $ext !!}>Open in OpenStreetMap</a>@endif</p>@endif
@@ -192,6 +199,18 @@
                                 </p>
                             @endif
                             <p>This page gives the marker's text as it was cast. We are writing up the story behind each marker, with an English translation, checked against at least two sources; this one is on the list.</p>
+                        </div>
+                    </section>
+                @endif
+
+                @if($w && $w['faq'])
+                    <section class="mt-8" aria-labelledby="faq-h">
+                        <h2 class="pk-h2 mb-3" id="faq-h">Questions people ask</h2>
+                        <div class="ht-intro">
+                            @foreach($w['faq'] as $q)
+                                <h3 class="font-bold text-ink-900 text-lg mt-5 mb-1">{{ $q['q'] }}</h3>
+                                {!! HM::paras($q['a']) !!}
+                            @endforeach
                         </div>
                     </section>
                 @endif
@@ -299,7 +318,7 @@
         ],
     ]];
     if ($w) {
-        $words = str_word_count(strip_tags($w['summary'] . ' ' . $w['translation'] . ' ' . implode(' ', array_column($w['sections'], 'body')) . ' ' . $w['visit']));
+        $words = str_word_count(strip_tags($w['summary'] . ' ' . ($w['lead']['body'] ?? '') . ' ' . implode(' ', array_column($w['faq'], 'a')) . ' ' . $w['translation'] . ' ' . implode(' ', array_column($w['sections'], 'body')) . ' ' . $w['visit']));
         $article = [
             '@type' => 'Article',
             'headline' => \Illuminate\Support\Str::limit($h1, 110, ''),
@@ -318,6 +337,11 @@
         if (!empty($w['modified'])) $article['dateModified'] = date(DATE_ATOM, $w['modified']);
         if ($photo) $article['image'] = HM::imageObject($photo);
         $graph[] = $article;
+        if ($w['faq']) $graph[] = [
+            '@type' => 'FAQPage',
+            '@id' => $url . '#faq',
+            'mainEntity' => array_map(fn ($q) => ['@type' => 'Question', 'name' => $q['q'], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $q['a']]], $w['faq']),
+        ];
     }
     $ld = ["\x40context" => 'https://schema.org', '@graph' => $graph];
 @endphp

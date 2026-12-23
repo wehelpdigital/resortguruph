@@ -6,6 +6,8 @@
 // 'h1' + 'h1_from': the page's main heading and the stored headings it replaces (an entry may have only these).
 // Titles: 60 characters at most.Descriptions: 155 at most. Only say what the page has.
 $fiesta = '~^$|: Dates(,| and) Highlights|\| Tourist Guide Ph$~i';
+// the seeded titles of a town guide ("Tourist Spots in Baras, Rizal: Things to Do and Eat")
+$town = fn (string $place) => '~^$|^Tourist Spots in ' . preg_quote($place, '~') . '(: Things to Do( and (Local Food|Eat))?)?( \| Tourist Guide Ph)?$~i';
 
 return [
     // ---- pages with their text in a view: only the day it changed, for the sitemap ----
@@ -53,6 +55,19 @@ return [
         'from' => ['Restaurant in Robinsons Metro East: 28 Places to Eat', 'Restaurant in Robinsons Metro East | Tourist Guide Ph'],
         'title' => 'Robinsons Metro East Restaurants: 28 Places to Eat',
         'description' => "28 places to eat in and around Robinsons Metro East: Mann Hann, Kim's Ramyun, Ersao, Army Navy, coffee shops and fast food, each with a map link.",
+        'changed' => '2026-12-23',
+    ],
+
+    'restaurant-in-cubao-expo' => [
+        'from_like' => '~^$|^Restaurants? in Cubao Expo(: (\d+ Places to Eat|Local Picks|Local Food Picks|Where Locals Eat|Honest Picks))?( \| Tourist Guide Ph)?$~i',
+        'title' => 'Cubao Expo Restaurants: Where to Eat In and Around It',
+        'description' => "Where to eat in and around Cubao Expo, Quezon City: Bellini's, Habanero Kitchen Bar, Miyagi Sushi, Chef's Garage, coffee shops and more, with map links.",
+        'changed' => '2026-12-23',
+    ],
+    'restaurant-in-gateway-2' => [
+        'from_like' => '~^$|^Restaurants? in Gateway (Mall )?2(: (\d+ Places to Eat|Local Picks|Local Food Picks|Where Locals Eat|Honest Picks))?( \| Tourist Guide Ph)?$~i',
+        'title' => 'Gateway 2 Restaurants: Where to Eat in Araneta City, Cubao',
+        'description' => 'Where to eat in and around Gateway Mall 2 in Cubao: Din Tai Fung, Tim Ho Wan, Manam, Mamou at Home, Cibo, cafés and fast food, each with a map link.',
         'changed' => '2026-12-23',
     ],
 
@@ -244,6 +259,54 @@ return [
         'from' => ['Tourist Spots in Urbiztondo, Pangasinan: Things to Do'],
         'title' => 'Urbiztondo, Pangasinan Tourist Spots for a Short Stop',
         'description' => "Urbiztondo is rice country south of San Carlos City. See the Recollect-run church in Pasibi East and People's Park, plus how to get there.",
+        'changed' => '2026-12-23',
+    ],
+    'tourist-spots-in-valencia-bohol' => [
+        'from_like' => $town('Valencia, Bohol'),
+        'title' => 'Valencia, Bohol Tourist Spots: Badiang Spring and Church',
+        'description' => 'What to see in Valencia, Bohol: the pools of Badiang Spring, the Santo Niño church with its two-tone floor and the Sunday market, plus how to get there.',
+        'changed' => '2026-12-23',
+    ],
+    'tourist-spots-in-agoo-la-union' => [
+        'from_like' => $town('Agoo, La Union'),
+        'title' => 'Agoo, La Union Tourist Spots: Basilica, Museum and Eco Park',
+        'description' => "See Agoo in half a day: the Basilica of Our Lady of Charity, Museo Iloko, Eco-Fun World's beach park and the Eagle of the North, plus how to get there.",
+        'changed' => '2026-12-23',
+    ],
+    'tourist-spots-in-angono-rizal' => [
+        'from_like' => $town('Angono, Rizal'),
+        'title' => 'Angono, Rizal Tourist Spots: Art Museums and Petroglyphs',
+        'description' => "What to see in Angono, the art capital: Blanco Family Museum, Botong Francisco's house, murals, the petroglyphs and Higantes, plus how to get there.",
+        'changed' => '2026-12-23',
+    ],
+    'tourist-spots-in-baras-rizal' => [
+        'from_like' => $town('Baras, Rizal'),
+        'title' => 'Baras, Rizal Tourist Spots: Masungi, 1686 Church and Falls',
+        'description' => 'Plan a Baras trip: how to book Masungi Georeserve, the 1686 church with bats in its roof, Palo Alto Falls and the lakeside park, plus routes from Manila.',
+        'changed' => '2026-12-23',
+    ],
+    'tourist-spots-in-anini-y-antique' => [
+        'from_like' => $town('Anini-y, Antique'),
+        'title' => 'Anini-y, Antique Tourist Spots: Nogas Island and Hot Spring',
+        'description' => 'Soak at Siraan Hot Spring, cross to Nogas Island in 10 to 15 minutes and see the coral-stone church in Anini-y, Antique, with vans from Iloilo and tips.',
+        'changed' => '2026-12-23',
+    ],
+    'tourist-spots-in-aringay-la-union' => [
+        'from_like' => $town('Aringay, La Union'),
+        'title' => 'Aringay, La Union Tourist Spots: Beach, Lagoons, Old Tunnel',
+        'description' => 'Where to go in Aringay, La Union: Samara Beach, Dulao and Berlin lagoons, the 1913 railway tunnel and Bubon Posi trail, with bangus, oysters and bus tips.',
+        'changed' => '2026-12-23',
+    ],
+    'tourist-spots-in-bacacay-albay' => [
+        'from_like' => $town('Bacacay, Albay'),
+        'title' => 'Bacacay, Albay Tourist Spots: Cagraray Island and Beaches',
+        'description' => 'See Bacacay, Albay: Misibis Bay, the Cagraray Eco-Energy Park, Pinamuntugan Island and the 1660 church, with boats, tides and the road from Legazpi.',
+        'changed' => '2026-12-23',
+    ],
+    'tourist-spots-in-bambang-nueva-vizcaya' => [
+        'from_like' => $town('Bambang, Nueva Vizcaya'),
+        'title' => 'Bambang, Nueva Vizcaya Tourist Spots: Church, Salt Springs',
+        'description' => 'What to see in Bambang, Nueva Vizcaya: the 1791 brick church, the Salinas salt mounds, the big produce market and side trips to Dupax, plus bus routes.',
         'changed' => '2026-12-23',
     ],
 ];

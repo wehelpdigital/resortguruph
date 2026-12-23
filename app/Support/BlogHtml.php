@@ -25,10 +25,10 @@ class BlogHtml
     /** photo ids used further down the page (the related story cards): stay cards pick others */
     private static array $reserved = [];
 
-    public static function transform(?string $html, string $cover = '', array $reserved = []): string
+    public static function transform(?string $html, string $cover = '', array $reserved = [], string $title = ''): string
     {
-        // every photo of the body gets width/height, srcset, lazy loading and a library alt (App\Support\Img)
-        return Img::html(self::layout($html, $cover, $reserved), ['sizes' => 'content']);
+        // every photo of the body gets width/height, srcset, lazy loading and a library alt, else the post's title (App\Support\Img)
+        return Img::html(self::layout($html, $cover, $reserved), ['sizes' => 'content', 'fill' => true, 'alt' => $title]);
     }
 
     private static function layout(?string $html, string $cover, array $reserved): string
