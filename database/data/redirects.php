@@ -19,14 +19,6 @@ return [
     'tourist-spot-in-la-union-philippines' => '/tourist-spots-in-la-union',
     'tourist-spot-in-pangasinan' => '/tourist-spots-in-pangasinan',
 
-    // Keyword guides about the same place and search: one page per topic
-    'where-to-eat-at-bgc' => '/restaurant-in-bgc',
-    'where-to-eat-in-bgc' => '/restaurant-in-bgc',
-    'where-to-eat-mall-of-asia' => '/mall-of-asia-where-to-eat',
-    'beach-resort-in-pangasinan' => '/beach-resorts-in-pangasinan',
-    'restaurant-in-gateway-mall' => '/restaurant-in-gateway',
-    'dasol-beach-resort-in-pangasinan' => '/beach-resort-in-dasol-pangasinan',
-
     // Blog posts that covered the same trip twice: the fuller post stays
     'blog/masungi-georeserve-discovery-trail-tanay-walk' => '/blog/masungi-georeserve-discovery-trail-half-day',
     'blog/anda-bohol-calm-side-three-hour-drive' => '/blog/anda-bohol-quinale-beach-slow-eastern-side',

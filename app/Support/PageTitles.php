@@ -49,9 +49,6 @@ final class PageTitles
         $slug = (string) $page->slug;
         $row = self::row('guides', $slug);
         if (!$row) return;
-        // 'h1' => [stored heading, heading to show]: a heading changed in the admin since then is kept
-        if (!empty($row['h1'])) $page->h1 = str_replace($row['h1'][0], $row['h1'][1], (string) ($page->h1 ?: $page->title));
-        if (empty($row['title'])) return;
         $page->meta_title = self::title('guides', $slug, $page->meta_title, $places['total'] ?? null);
         $desc = trim((string) $page->meta_description);
         if (!empty($row['description']) && ($desc === '' || preg_match(self::TEMPLATE_DESC, $desc))) $page->meta_description = $row['description'];

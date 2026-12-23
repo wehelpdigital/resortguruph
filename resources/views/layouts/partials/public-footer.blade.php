@@ -34,15 +34,15 @@
     @if($footerRegions->isNotEmpty())
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-10 border-b border-slate-800">
             <div class="flex items-end justify-between mb-6 flex-wrap gap-2">
-                <h2 class="text-white font-bold text-lg">Browse by region</h2>
+                <h4 class="text-white font-bold text-lg">Browse by region</h4>
                 <a href="{{ route('destinations.index') }}" class="text-sm font-semibold text-brand-300">View all destinations &rarr;</a>
             </div>
             <div class="grid grid-cols-2 lg:grid-cols-3 gap-x-6 sm:gap-x-8 gap-y-7 text-sm">
                 @foreach($footerRegions as $region)
                     <div class="min-w-0">
-                        <h3 class="text-white font-semibold mb-2.5">
+                        <h5 class="text-white font-semibold mb-2.5">
                             <a href="{{ route('destinations.cluster', $region['slug']) }}">{{ $region['name'] }}</a>
-                        </h3>
+                        </h5>
                         <ul class="space-y-1.5">
                             @foreach($region['top_keywords'] as $k)
                                 <li><a href="{{ url($k->slug) }}" class="block truncate capitalize text-slate-400">{{ $k->phrase }}</a></li>
@@ -68,7 +68,7 @@
             </div>
         </div>
         <div>
-            <h3 class="text-white font-semibold mb-3.5">Explore</h3>
+            <h5 class="text-white font-semibold mb-3.5">Explore</h5>
             <ul class="space-y-2 text-slate-400">
                 <li><a href="{{ route('destinations.index') }}">Where to Go</a></li>
                 <li><a href="{{ url('/food-trip') }}">Where to Eat</a></li>
@@ -78,20 +78,20 @@
                 <li><a href="{{ route('buys.index') }}">What to Buy</a></li>
                 <li><a href="{{ route('cultures.index') }}">Cultures to Meet</a></li>
             </ul>
-            <h3 class="text-white font-semibold mt-6 mb-3.5">History</h3>
+            <h5 class="text-white font-semibold mt-6 mb-3.5">History</h5>
             <ul class="space-y-2 text-slate-400">
                 <li><a href="{{ route('history.index') }}">Trace Philippine History</a></li>
                 <li><a href="{{ route('markers.index') }}">Historical Markers</a></li>
                 <li><a href="{{ route('heroes.index') }}">Philippine Heroes</a></li>
             </ul>
-            <h3 class="text-white font-semibold mt-6 mb-3.5">Why PH?</h3>
+            <h5 class="text-white font-semibold mt-6 mb-3.5">Why PH?</h5>
             <ul class="space-y-2 text-slate-400">
                 <li><a href="{{ route('trivia.index') }}">Philippines Trivia</a></li>
                 <li><a href="{{ route('map.index') }}">Philippines Map</a></li>
             </ul>
         </div>
         <div>
-            <h3 class="text-white font-semibold mb-3.5">Discover</h3>
+            <h5 class="text-white font-semibold mb-3.5">Discover</h5>
             <ul class="space-y-2 text-slate-400">
                 <li><a href="{{ route('home') }}">Home</a></li>
                 <li><a href="{{ route('destinations.index') }}">All destinations</a></li>
@@ -102,7 +102,7 @@
             </ul>
         </div>
         <div>
-            <h3 class="text-white font-semibold mb-3.5">For Business Owners</h3>
+            <h5 class="text-white font-semibold mb-3.5">For Business Owners</h5>
             <ul class="space-y-2 text-slate-400">
                 @listings
                     <li><a href="{{ route('become-a-partner') }}">Become a Partner</a></li>
@@ -112,7 +112,7 @@
                     <li><a href="{{ route('business.inquiry') }}">List your business</a></li>
                 @endlistings
             </ul>
-            <h3 class="text-white font-semibold mt-7 mb-3.5">Legal</h3>
+            <h5 class="text-white font-semibold mt-7 mb-3.5">Legal</h5>
             <ul class="space-y-2 text-slate-400">
                 <li><a href="{{ route('terms') }}">Terms of Service</a></li>
                 <li><a href="{{ route('privacy') }}">Privacy Policy</a></li>
@@ -163,10 +163,10 @@
                             @php $label = \App\Support\RegionResolver::label($cluster); @endphp
                             <details class="group/cl rg-details rg-region border-b border-slate-800/70">
                                 <summary class="flex items-center justify-between cursor-pointer select-none py-2">
-                                    <h4 class="text-white font-semibold text-sm flex items-center gap-2">
+                                    <h6 class="text-white font-semibold text-sm flex items-center gap-2">
                                         {{ $label }}
                                         <span class="text-[11px] font-normal text-slate-500">{{ $kws->count() }}</span>
-                                    </h4>
+                                    </h6>
                                     <svg class="w-3 h-3 text-slate-500 shrink-0 transition-transform group-open/cl:rotate-180" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5"/></svg>
                                 </summary>
                                 {{-- ~800 links on every page: no per-link classes and root-relative URLs keep the HTML small (styles in .rg-kw below) --}}

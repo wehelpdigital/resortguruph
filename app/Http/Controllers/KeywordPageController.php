@@ -65,7 +65,6 @@ class KeywordPageController extends Controller
             $places = \App\Support\KeywordPlaces::forPage($page->slug);
             \App\Support\PageTitles::guide($page, $places);
             \App\Support\KeywordPlaces::meta($page, $keyword, $places);
-            \App\Support\GuideExtras::touch($page);
         }
 
         $allBlocks = RgContentBlock::forOwner('seo_page', $page->id);
@@ -84,10 +83,6 @@ class KeywordPageController extends Controller
         if (empty($faqs) && $page->faq_json) {
             $decoded = json_decode($page->faq_json, true);
             if (is_array($decoded)) $faqs = $decoded;
-        }
-        // the questions of the guide's hand-written section (shown by keyword-guide.blade.php only)
-        if (!$liveEdit && RgSetting::get('guide_layout', 'designed') !== 'classic') {
-            $faqs = array_merge($faqs, \App\Support\GuideExtras::faqs((string) $page->slug, $faqs));
         }
 
         // Sibling pages for the same keyword (for "Other pages" cross-links)
