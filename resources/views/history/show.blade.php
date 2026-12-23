@@ -25,6 +25,8 @@
     $plan = ['title' => 'Plan a trip along this trail', 'url' => route('dashboard.trips.create', ['interest' => 'heritage'])];
     try {
         $dests = array_column(app(\App\Services\TripRecommender::class)->destinations(), 'p');
+        // the planner's "Follow a history trail" trip, in the province with the most of its stops
+        $themeProv = \App\Services\TripThemes::bestProvince('trail', $p['slug'], $dests);
         $loc = app(\App\Services\PlaceLocator::class);
         $tally = [];
         foreach ($p['stops'] as $s) {
@@ -33,7 +35,10 @@
         }
         arsort($tally);
         $pv = array_key_first($tally);
-        if ($pv !== null && $tally[$pv] >= 2) {
+        if ($themeProv !== null) {
+            $plan['url'] = route('dashboard.trips.create', ['trail' => $p['slug'], 'prov' => $themeProv]);
+            $plan['text'] = 'Start a trip that follows this trail in ' . $themeProv . '. The free trip planner fits its stops into your days.';
+        } elseif ($pv !== null && $tally[$pv] >= 2) {
             $plan['url'] = route('dashboard.trips.create', ['prov' => $pv, 'interest' => 'heritage']);
             $plan['text'] = 'Places on this trail show up in the free trip planner, marked with the trail. Start a ' . $pv . ' trip with Heritage already picked.';
         } else {

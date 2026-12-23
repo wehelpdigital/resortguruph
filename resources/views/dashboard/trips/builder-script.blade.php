@@ -26,10 +26,26 @@
               // the most hours a day should hold (a warning past it, never a block)
               hours: 9, hoursTouched: false,
               // commute steps picked per leg ("from>to" ids), the leg whose steps are open, dishes the traveler said no to
-              cm: {}, cmOpen: null, noFood: {}, noTip: {} };
+              cm: {}, cmOpen: null, noFood: {}, noTip: {},
+              // the kind of trip (step 1): kind, its trail or hero, its province, and the theme once complete
+              kind: '', kSlug: '', kProv: '', theme: null, autoInt: null, provByKind: false, daysTouched: false };
     var D = { key: '', items: [], byKey: {}, bases: [], others: [], budget: 540, maxReturn: 150, k: { road: 1.35, kmh: 40, extra: 10, near: 10, boat: 28, boatExtra: 60, fly: 350 },
               hubs: null, oHubs: null, towns: null, airports: [] };
     var R = null; // the route being built
+
+    // the steps by name (a trail, hero or markers trip skips the destination and interests steps)
+    var ST = { kind: 0, origin: 1, dest: 2, days: 3, ints: 4, route: 5, preview: 6 };
+    var STEP_LABELS = ['Trip type', 'Starting point', 'Destination', 'Days and pace', 'Interests', 'Your route', 'Preview'];
+    // the kinds of trip (App\Services\TripThemes): trails and heroes with the provinces of their stops, the
+    // provinces with markers, and the food, beach and nature stops per province
+    var TH = (function () { try { return JSON.parse((document.getElementById('twThemes') || {}).textContent || '{}'); } catch (e) { return {}; } })();
+    var KIND_INT = { trail: 'heritage', hero: 'heritage', markers: 'heritage', food: 'food', beaches: 'beaches', nature: 'nature' };
+    var KIND_NAME = { trail: 'History trail', hero: 'Hero trip', markers: 'Historical markers', food: 'Food trip', beaches: 'Beaches and islands', nature: 'Nature and adventure', custom: 'Custom trip' };
+    var FIXED = { trail: true, hero: true, markers: true };
+    var UNIT = { food: ['food stop', 'food stops'], beaches: ['beach or island', 'beaches and islands'], nature: ['nature spot', 'nature spots'], markers: ['marker', 'markers'] };
+    var trailBy = {}, heroBy = {};
+    (TH.trails || []).forEach(function (t) { trailBy[t.slug] = t; });
+    (TH.heroes || []).forEach(function (h) { heroBy[h.slug] = h; });
 
     function $(s, el) { return (el || root).querySelector(s); }
     function $$(s, el) { return [].slice.call((el || root).querySelectorAll(s)); }
@@ -37,7 +53,16 @@
     function plural(n, one, many) { return n + ' ' + (n === 1 ? one : many); }
     function hint(t) { var h = $('[data-hint]'); if (h) h.innerHTML = t; }
     function month() { return (!S.flexible && S.date) ? +S.date.slice(5, 7) : null; }
-    function defaultTitle() { return plural(S.days, 'day', 'days') + ' in ' + S.prov; }
+    function defaultTitle() {
+        var th = S.theme, p = S.prov;
+        if (th && th.kind === 'trail') return p + ': ' + th.t;
+        if (th && th.kind === 'hero') return 'In the footsteps of ' + th.short + ' in ' + p;
+        if (th && th.kind === 'markers') return 'Historical markers of ' + p;
+        if (th && th.kind === 'food') return 'Food trip in ' + p;
+        if (th && th.kind === 'beaches') return 'Beaches and islands of ' + p;
+        if (th && th.kind === 'nature') return 'Nature trip in ' + p;
+        return plural(S.days, 'day', 'days') + ' in ' + p;
+    }
 
     // ------------------------------------------------------------ travel time (same estimate as the server)
     function km(a, b) {
@@ -214,7 +239,10 @@
     }
 
     // ------------------------------------------------------------ steps
-    var PROGRESS = [6, 18, 34, 52, 74, 100];
+    function fixedProv() { return !!(S.theme && FIXED[S.theme.kind]); }
+    function flow() { return [0, 1, 2, 3, 4, 5, 6].filter(function (n) { return !(fixedProv() && (n === ST.dest || n === ST.ints)); }); }
+    function nextOf(n) { var f = flow(), i = f.indexOf(n); return i !== -1 && i + 1 < f.length ? f[i + 1] : n; }
+    function prevOf(n) { var f = flow(), i = f.indexOf(n); return i > 0 ? f[i - 1] : (i === -1 ? f.filter(function (x) { return x < n; }).pop() : n); }
     function go(n) {
         if (n === S.step) return;
         var cur = $('[data-step="' + S.step + '"]'), next = $('[data-step="' + n + '"]');
@@ -224,46 +252,190 @@
             next.hidden = false; next.classList.add('is-active');
             var top = root.getBoundingClientRect().top + window.scrollY - 90;
             if (window.scrollY > top) window.scrollTo({ top: top, behavior: reduce ? 'auto' : 'smooth' });
-            if (n === 5) preview();
+            if (n === ST.preview) preview();
         }, reduce ? 0 : 200);
         var from = S.step;
         S.step = n;
+        // the funnel counts the steps after the kind of trip as before: Destination 1 ... Preview 5
         if (window.rgTrack && n > from) {
-            window.rgTrack('planner_step', ['Starting point', 'Destination', 'Days and pace', 'Interests', 'Your route', 'Preview'][n] || ('Step ' + (n + 1)), n);
-            if (n === 2 && S.prov) window.rgTrack('planner_destination', S.prov);
+            if (from === ST.kind && S.kind) window.rgTrack('planner_kind', S.kind + (S.kSlug ? ' ' + S.kSlug : '') + (S.kProv ? ' (' + S.kProv + ')' : ''), 0);
+            if (n > ST.kind) window.rgTrack('planner_step', STEP_LABELS[n] || ('Step ' + (n + 1)), n - 1);
+            if (n === ST.days && S.prov) window.rgTrack('planner_destination', S.prov);
         }
-        if (n === 3 && S.who === 'Family with kids' && !S.interests.length) toggleInterest('family', true);
-        if (n === 4 && from === 3) enterRoute();
+        if (n === ST.ints && S.who === 'Family with kids' && !S.interests.length) toggleInterest('family', true);
+        if (n === ST.route && from < ST.route) enterRoute();
         chrome();
     }
     function chrome() {
-        $$('[data-step-dot]').forEach(function (li) { var k = +li.dataset.stepDot; li.classList.toggle('is-on', k === S.step); li.classList.toggle('is-done', k < S.step); });
-        $('[data-progress]').style.width = PROGRESS[S.step] + '%';
-        $('[data-back]').hidden = S.step === 0;
+        // the steps this trip uses, numbered in order (a trail trip has no destination or interests step)
+        var f = flow(), pos = f.indexOf(S.step);
+        $$('[data-step-dot]').forEach(function (li) {
+            var k = +li.dataset.stepDot, at = f.indexOf(k), n = li.querySelector('.tw-progress__n');
+            li.hidden = at === -1;
+            li.classList.toggle('is-on', k === S.step); li.classList.toggle('is-done', at !== -1 && at < pos);
+            if (n && at !== -1) n.textContent = at + 1;
+        });
+        $$('[data-step-of]').forEach(function (e) { var k = +e.closest('[data-step]').dataset.step, at = f.indexOf(k); e.textContent = 'Step ' + (at === -1 ? k + 1 : at + 1) + ' of ' + f.length; });
+        $('[data-progress]').style.width = Math.round(6 + 94 * Math.max(0, pos) / (f.length - 1)) + '%';
+        $('[data-back]').hidden = S.step === ST.kind;
         var next = $('[data-next]'), lbl = $('[data-next-label]');
         next.classList.remove('is-ready');
-        if (S.step === 0) { next.disabled = false; lbl.textContent = S.origin ? 'Next' : 'Skip'; hint(S.origin ? 'Setting off from <b>' + esc(S.origin.n) + '</b>. Next: where you are headed.' : 'Choose where you set off from, or skip it.'); }
-        if (S.step === 1) { next.disabled = !S.prov; lbl.textContent = 'Next'; hint(S.prov ? esc(S.prov) + ' it is. Next: how long you are staying.' : 'Choose a destination to start.'); }
-        if (S.step === 2) { next.disabled = false; lbl.textContent = 'Next'; hint(plural(S.days, 'day', 'days') + ' at a ' + S.pace + ' pace, up to ' + plural(S.hours, 'hour', 'hours') + ' a day, ' + MODE_LABEL[S.transport].toLowerCase() + (S.who ? ', ' + esc(S.who.toLowerCase()) : '') + '.'); }
-        if (S.step === 3) { next.disabled = false; lbl.textContent = 'Plan my route'; hint(S.interests.length ? S.interests.map(function (i) { return LABELS[i]; }).join(', ') : 'No preference: we will show the best of everything.'); }
-        if (S.step === 4) {
+        if (S.step === ST.kind) { next.disabled = !kindReady(); lbl.textContent = 'Next'; next.classList.toggle('is-ready', kindReady()); hint(kindHint()); }
+        if (S.step === ST.origin) { next.disabled = false; lbl.textContent = S.origin ? 'Next' : 'Skip'; hint(S.origin ? 'Setting off from <b>' + esc(S.origin.n) + '</b>. Next: ' + (fixedProv() ? 'how long you are staying.' : 'where you are headed.') : 'Choose where you set off from, or skip it.'); }
+        if (S.step === ST.dest) { next.disabled = !S.prov; lbl.textContent = 'Next'; hint(S.prov ? esc(S.prov) + ' it is. Next: how long you are staying.' : 'Choose a destination to start.'); }
+        if (S.step === ST.days) { next.disabled = false; lbl.textContent = 'Next'; hint(plural(S.days, 'day', 'days') + ' at a ' + S.pace + ' pace, up to ' + plural(S.hours, 'hour', 'hours') + ' a day, ' + MODE_LABEL[S.transport].toLowerCase() + (S.who ? ', ' + esc(S.who.toLowerCase()) : '') + '.'); }
+        if (S.step === ST.ints) { next.disabled = false; lbl.textContent = 'Plan my route'; hint(S.interests.length ? S.interests.map(function (i) { return LABELS[i]; }).join(', ') : 'No preference: we will show the best of everything.'); }
+        if (S.step === ST.days && fixedProv()) lbl.textContent = 'Plan my route';
+        if (S.step === ST.route) {
             var stops = R ? R.days.reduce(function (n, d) { return n + d.stops.length; }, 0) : 0;
             next.disabled = !stops; lbl.textContent = 'See my route';
             next.classList.toggle('is-ready', stops > 0);
             if (!R || !R.start) hint('Choose where you start.');
             else hint('<b>Day ' + (R.d + 1) + ' of ' + S.days + '</b> · ' + plural(R.days[R.d].stops.length, 'stop', 'stops') + ' · ' + short(Math.max(0, D.budget - R.used)) + ' left on Day ' + (R.d + 1));
         }
-        if (S.step === 5) { next.disabled = S.busy; lbl.textContent = 'Create my trip'; next.classList.add('is-ready'); hint('Looks good? Create it. You can still change anything afterwards.'); }
+        if (S.step === ST.preview) { next.disabled = S.busy; lbl.textContent = 'Create my trip'; next.classList.add('is-ready'); hint('Looks good? Create it. You can still change anything afterwards.'); }
         $$('[data-dest-name]').forEach(function (e) { e.textContent = S.prov || ''; });
         $$('[data-origin-name]').forEach(function (e) { e.textContent = S.origin ? ' · from ' + S.origin.n : ''; });
+        $$('[data-kind-name]').forEach(function (e) { e.textContent = S.theme ? ' · ' + themeName() : ''; });
     }
     $('[data-next]').addEventListener('click', function () {
-        if (S.step < 4) go(S.step + 1);
-        else if (S.step === 4) finishRoute();
+        if (S.step < ST.route) go(nextOf(S.step));
+        else if (S.step === ST.route) finishRoute();
         else create();
     });
-    $('[data-back]').addEventListener('click', function () { if (S.step > 0) go(S.step - 1); });
-    $$('[data-step-dot]').forEach(function (li) { li.addEventListener('click', function () { var k = +li.dataset.stepDot; if (k < S.step) go(k); }); });
+    $('[data-back]').addEventListener('click', function () { if (S.step > ST.kind) go(prevOf(S.step)); });
+    $$('[data-step-dot]').forEach(function (li) { li.addEventListener('click', function () { var k = +li.dataset.stepDot, f = flow(); if (f.indexOf(k) !== -1 && f.indexOf(k) < f.indexOf(S.step)) go(k); }); });
+
+    // ------------------------------------------------------------ 0. what kind of trip
+    function kindReady() { return !!S.kind && (!FIXED[S.kind] || (!!S.kProv && (S.kind === 'markers' || !!S.kSlug))); }
+    function themeName() {
+        var th = S.theme; if (!th) return '';
+        return th.kind === 'trail' ? th.t : (th.kind === 'hero' ? th.t : KIND_NAME[th.kind]);
+    }
+    // the provinces a trail, a hero or a markers trip can go to: [[province, stops], ...], most first
+    function whereList() {
+        if (S.kind === 'trail') return (trailBy[S.kSlug] || {}).provs || [];
+        if (S.kind === 'hero') return (heroBy[S.kSlug] || {}).provs || [];
+        if (S.kind === 'markers') return TH.markers || [];
+        return [];
+    }
+    function whereCount() { var n = 0; whereList().forEach(function (w) { if (w[0] === S.kProv) n = w[1]; }); return n; }
+    function kindUnit() { return S.kind === 'markers' ? UNIT.markers : (S.kind === 'hero' ? ['place', 'places'] : ['stop', 'stops']); }
+    function kindHint() {
+        if (!S.kind) return 'Choose the kind of trip you want.';
+        if (S.kind === 'custom') return '<b>Custom trip</b>: you choose the place and what you like. Next: where you set off from.';
+        if (!FIXED[S.kind]) return '<b>' + esc(KIND_NAME[S.kind]) + '</b>. Next: where you set off from' + (S.prov ? '.' : ', then where you are headed.');
+        if (S.kind !== 'markers' && !S.kSlug) return S.kind === 'trail' ? 'Pick a trail.' : 'Pick a hero.';
+        var name = S.kind === 'trail' ? trailBy[S.kSlug].t : (S.kind === 'hero' ? heroBy[S.kSlug].t : 'Historical markers');
+        if (!S.kProv) return '<b>' + esc(name) + '</b>. Now pick ' + (S.kind === 'markers' ? 'a province.' : 'where you want to go.');
+        var u = kindUnit();
+        return '<b>' + esc(name) + '</b> in ' + esc(S.kProv) + ': ' + plural(whereCount(), u[0], u[1]) + '. Next: where you set off from.';
+    }
+    function themeFor() {
+        if (!kindReady() || S.kind === 'custom') return null;
+        var th = { kind: S.kind, prov: FIXED[S.kind] ? S.kProv : null }, t;
+        if (S.kind === 'trail') { t = trailBy[S.kSlug]; th.slug = t.slug; th.t = t.t; th.u = t.u; }
+        if (S.kind === 'hero') { t = heroBy[S.kSlug]; th.slug = t.slug; th.t = t.t; th.short = t.short; th.u = t.u; }
+        if (S.kind === 'markers') (TH.markers || []).forEach(function (m) { if (m[0] === S.kProv) th.u = m[2] || ''; });
+        return th;
+    }
+    // a few days for a few stops: two by default, more for a long trail (until the traveler sets the days)
+    function suggestDays() {
+        var n = whereCount();
+        return S.kind === 'markers' ? Math.max(2, Math.min(3, Math.ceil(n / 8))) : Math.max(2, Math.min(5, Math.ceil(n / 3)));
+    }
+    function applyKind(advance) {
+        S.theme = themeFor();
+        // the kind's interest is on; one an earlier pick turned on goes off again
+        var want = KIND_INT[S.kind] || null;
+        if (S.autoInt && S.autoInt !== want) { toggleInterest(S.autoInt, false); S.autoInt = null; }
+        if (want && S.interests.indexOf(want) === -1) { toggleInterest(want, true); S.autoInt = want; }
+        if (fixedProv()) {
+            S.prov = S.kProv; S.provByKind = true;
+            $$('[data-dest]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.dest === S.prov ? 'true' : 'false'); });
+            if (!S.daysTouched) setDays(suggestDays());
+        } else if (S.provByKind) {
+            // the province came with a trail: a food, beach, nature or custom trip picks its own
+            S.prov = null; S.provByKind = false;
+            $$('[data-dest]').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+        }
+        if (!S.titleTouched && S.prov) $$('[data-title]').forEach(function (t) { t.value = defaultTitle(); });
+        destTheme();
+        chrome();
+        if (advance && kindReady()) setTimeout(function () { if (S.step === ST.kind && kindReady()) go(nextOf(ST.kind)); }, reduce ? 0 : 480);
+    }
+    function showPanels() {
+        $$('[data-k-panel]').forEach(function (p) {
+            var k = p.dataset.kPanel;
+            p.hidden = k === 'where' ? !(FIXED[S.kind] && (S.kind === 'markers' || S.kSlug)) : k !== S.kind;
+        });
+        $$('[data-trail]').forEach(function (b) { b.setAttribute('aria-pressed', S.kind === 'trail' && b.dataset.trail === S.kSlug ? 'true' : 'false'); });
+        $$('[data-hero]').forEach(function (b) { b.setAttribute('aria-pressed', S.kind === 'hero' && b.dataset.hero === S.kSlug ? 'true' : 'false'); });
+        var box = $('[data-k-where]');
+        if (!box) return;
+        var list = whereList(), u = kindUnit();
+        $('[data-k-where-h]').textContent = S.kind === 'markers' ? 'Which province?' : (S.kind === 'hero' ? 'Where do you want to go?' : 'Where do you want to follow it?');
+        $('[data-k-where-sub]').textContent = S.kind === 'markers' ? 'The provinces with the most markers come first.'
+            : (list.length > 1 ? 'Its ' + u[1] + ' are spread over ' + list.length + ' provinces. A trip covers one; the most ' + u[1] + ' come first.' : '');
+        box.innerHTML = list.map(function (w) {
+            var on = w[0] === S.kProv;
+            return '<button type="button" class="tw-chip' + (on ? ' is-on' : '') + '" data-k-prov="' + esc(w[0]) + '" aria-pressed="' + on + '">' + esc(w[0]) + '<b>' + plural(w[1], u[0], u[1]) + '</b></button>';
+        }).join('');
+    }
+    function scrollToPanel(el) {
+        if (!el || el.hidden) return;
+        var top = el.getBoundingClientRect().top + window.scrollY - 90;
+        if (top > window.scrollY + window.innerHeight * .55 || top < window.scrollY) window.scrollTo({ top: top, behavior: reduce ? 'auto' : 'smooth' });
+    }
+    function pickKind(k, user) {
+        if (!KIND_NAME[k]) return;
+        if (S.kind !== k) { S.kSlug = ''; S.kProv = ''; }
+        S.kind = k;
+        $$('[data-kind]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.kind === k ? 'true' : 'false'); });
+        showPanels();
+        applyKind(user && !FIXED[k]);
+        if (user && FIXED[k]) scrollToPanel($('[data-k-panel="' + (k === 'markers' ? 'where' : k) + '"]'));
+    }
+    function pickSlug(slug, prov, user) {
+        S.kSlug = slug;
+        var list = whereList();
+        S.kProv = prov && list.some(function (w) { return w[0] === prov; }) ? prov : (list.length === 1 ? list[0][0] : '');
+        showPanels();
+        applyKind(false);
+        if (user && !S.kProv) scrollToPanel($('[data-k-panel="where"]'));
+    }
+    function pickProv(prov, user) {
+        if (!whereList().some(function (w) { return w[0] === prov; })) return;
+        S.kProv = prov;
+        showPanels();
+        applyKind(user);
+    }
+    $$('[data-kind]').forEach(function (b) { b.addEventListener('click', function () { pickKind(b.dataset.kind, true); }); });
+    $$('[data-trail]').forEach(function (b) { b.addEventListener('click', function () { pickSlug(b.dataset.trail, null, true); }); });
+    $$('[data-hero]').forEach(function (b) { b.addEventListener('click', function () { pickSlug(b.dataset.hero, null, true); }); });
+    root.addEventListener('click', function (e) {
+        var w = e.target.closest('[data-k-prov]'); if (w) { pickProv(w.dataset.kProv, true); return; }
+        var er = e.target.closest('[data-k-era]');
+        if (er) {
+            $$('[data-k-era]').forEach(function (c) { c.classList.toggle('is-on', c === er); });
+            $$('[data-trail]').forEach(function (t) { t.classList.toggle('is-hidden', !!er.dataset.kEra && t.dataset.eraOf !== er.dataset.kEra); });
+        }
+    });
+    // a food, beach or nature trip: the destinations with the most of them first, with their number
+    var destLede = $('[data-step="' + ST.dest + '"] .tw-lede'), destLedeText = destLede ? destLede.textContent : '';
+    function destTheme() {
+        var k = S.theme && UNIT[S.theme.kind] && !FIXED[S.theme.kind] ? S.theme.kind : null, counts = TH.counts || {};
+        var box = $('.tw-dests'); if (!box) return;
+        var cards = $$('[data-dest]', box);
+        cards.forEach(function (c) {
+            var n = k ? ((counts[c.dataset.dest] || {})[k] || 0) : 0, line = $('[data-dest-theme]', c);
+            c.dataset.tn = n;
+            if (line) { line.hidden = !n; line.textContent = n ? plural(n, UNIT[k][0], UNIT[k][1]) : ''; }
+        });
+        cards.sort(function (a, b) { return (k ? +b.dataset.tn - +a.dataset.tn : 0) || (+a.dataset.n - +b.dataset.n); });
+        cards.forEach(function (c) { box.appendChild(c); });
+        if (destLede) destLede.textContent = k ? 'Pick a province. The ones with the most ' + UNIT[k][1] + ' come first.' : destLedeText;
+    }
 
     // ------------------------------------------------------------ 0. where the traveler sets off from
     // every town we know (key, name, province, lat, lng, island, city), loaded once
@@ -330,14 +502,14 @@
             });
         }, function () { oStatus('We could not get your location. Type your town instead.'); }, { maximumAge: 600000, timeout: 12000 });
     });
-    $('[data-o-skip]').addEventListener('click', function () { setOrigin(null); go(1); });
+    $('[data-o-skip]').addEventListener('click', function () { setOrigin(null); go(nextOf(ST.origin)); });
     root.addEventListener('click', function (e) {
         var o = e.target.closest('[data-o-pick]');
-        if (o && S.step === 0) {
+        if (o && S.step === ST.origin) {
             loadTowns().then(function () {
                 var t = D.townBy && D.townBy[o.dataset.oPick]; if (!t) return;
                 setOrigin(t);
-                setTimeout(function () { if (S.step === 0) go(1); }, reduce ? 0 : 520);
+                setTimeout(function () { if (S.step === ST.origin) go(nextOf(ST.origin)); }, reduce ? 0 : 520);
             });
             return;
         }
@@ -374,7 +546,7 @@
             $$('[data-dest]').forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
             if (S.prov !== btn.dataset.dest) { S.prov = btn.dataset.dest; R = null; D.key = ''; S.foodsInit = false; }
             chrome();
-            setTimeout(function () { if (S.step === 1) go(2); }, reduce ? 0 : 420);
+            setTimeout(function () { if (S.step === ST.dest) go(ST.days); }, reduce ? 0 : 420);
         });
     });
 
@@ -389,8 +561,8 @@
         chrome();
     }
     setDays(3);
-    $$('[data-days-step]').forEach(function (b) { b.addEventListener('click', function () { setDays(S.days + +b.dataset.daysStep); }); });
-    $$('[data-days-set]').forEach(function (b) { b.addEventListener('click', function () { setDays(+b.dataset.daysSet); }); });
+    $$('[data-days-step]').forEach(function (b) { b.addEventListener('click', function () { S.daysTouched = true; setDays(S.days + +b.dataset.daysStep); }); });
+    $$('[data-days-set]').forEach(function (b) { b.addEventListener('click', function () { S.daysTouched = true; setDays(+b.dataset.daysSet); }); });
     $('[data-date]').addEventListener('change', function (e) { S.date = e.target.value; S.flexible = !S.date; $('[data-flexible]').checked = S.flexible; });
     $('[data-flexible]').addEventListener('change', function (e) { S.flexible = e.target.checked; if (S.flexible) { $('[data-date]').value = ''; S.date = ''; } });
     $$('[data-who]').forEach(function (b) {
@@ -516,7 +688,7 @@
         parks: 'Parks and plazas', church: 'Churches', heritage: 'Museums and heritage', history: 'History and heroes', markers: 'Historical markers', things: 'Things to do',
         shop: 'Pasalubong and crafts', culture: 'Cultures and peoples', fest: 'Festivals', biz: 'Local businesses nearby', other: 'More places' };
     var GROUP_TONE = { food: 'food', sea: 'sea', water: 'nature', hills: 'nature', parks: 'nature', church: 'heritage', heritage: 'heritage', history: 'heritage',
-        markers: 'heritage', things: 'nature', shop: 'food', culture: 'fest', fest: 'fest', biz: 'biz', other: 'other' };
+        markers: 'heritage', things: 'nature', shop: 'food', culture: 'fest', fest: 'fest', biz: 'biz', other: 'other', theme: 'heritage' };
     // places on our Trace History trails and hero pages have a group of their own and name their trail or hero; local businesses too
     function groupOf(c) { return c.biz ? 'biz' : (c.kind === 'eat' ? 'food' : (c.kind === 'festival' ? 'fest' : ((c.trails && c.trails.length) || (c.heroes && c.heroes.length) ? 'history' : (GROUP_OF[c.type] || 'other')))); }
     // what our other guides say about a card: its heroes, trails, markers, Things to Do guides and trivia (two lines at most)
@@ -544,6 +716,54 @@
         return '<p class="tw-card__where">' + typeIcon({ type: c.origin === 'marker' ? 'marker' : (c.origin === 'thing' ? c.type : 'market') }) + '<span>' + (c.origin === 'marker' ? '' : '<b>Where:</b> ') + esc(c.where) + '</span></p>';
     }
     function foodTrip() { return S.interests.indexOf('food') !== -1; }
+    // the stops of the kind of trip: a trail's or a hero's (their page in the card's tags), markers, food, beaches, nature
+    function inTheme(c) {
+        var th = S.theme; if (!th || !c) return false;
+        var tagged = function (list) { return (list || []).some(function (t) { return th.u && (t.u === th.u || String(t.u).indexOf(th.u + '#') === 0); }); };
+        if (th.kind === 'trail') return tagged(c.trails);
+        if (th.kind === 'hero') return tagged(c.heroes);
+        if (th.kind === 'markers') return c.kind === 'place' && (c.type === 'marker' || !!(c.markers && c.markers.length));
+        if (th.kind === 'food') return c.kind === 'eat' || (c.kind === 'place' && (c.tags || []).indexOf('food') !== -1);
+        return c.kind === 'place' && (c.tags || []).indexOf(th.kind) !== -1;
+    }
+    // a stop's place on its trail or hero page (#stop-3), for the story order
+    function themeNo(c) {
+        var th = S.theme, list = th && th.kind === 'trail' ? c.trails : (th && th.kind === 'hero' ? c.heroes : null), n = 999;
+        (list || []).forEach(function (t) { var m = String(t.u).match(/#(?:stop|place)-(\d+)$/); if (m && String(t.u).indexOf(th.u + '#') === 0) n = Math.min(n, +m[1]); });
+        return n;
+    }
+    function themeCards() { return S.theme ? places().filter(inTheme) : []; }
+    function themeTab() { return !S.theme ? 'all' : (FIXED[S.theme.kind] ? 'theme' : S.theme.kind); }
+    function themeTabLabel() { var th = S.theme; return th.kind === 'trail' ? 'The trail' : (th.kind === 'hero' ? th.short : 'Markers'); }
+    function themeUnit() { var th = S.theme; return th.kind === 'trail' ? ['stop on the trail', 'stops on the trail'] : (th.kind === 'hero' ? ['place of ' + th.short, 'places of ' + th.short] : UNIT[th.kind]); }
+    // the box above the cards on a trail, hero or markers trip: how many of its stops are on the route, and a
+    // button that plans the rest into the days
+    function renderTheme() {
+        var box = $('[data-r-theme]'); if (!box) return;
+        var th = S.theme;
+        if (!th || !FIXED[th.kind] || !R) { box.hidden = true; return; }
+        var all = themeCards(), taken = picked(), on = all.filter(function (c) { return taken[c.key]; }).length, left = all.length - on;
+        if (!all.length) { box.hidden = true; return; }
+        var what = th.kind === 'trail' ? '<b>' + esc(th.t) + '</b> in ' + esc(S.prov) + ': ' + plural(all.length, 'stop', 'stops')
+            : (th.kind === 'hero' ? '<b>' + esc(th.t) + '</b> in ' + esc(S.prov) + ': ' + plural(all.length, 'place', 'places')
+            : '<b>' + plural(all.length, 'historical marker', 'historical markers') + '</b> in ' + esc(S.prov));
+        var state = !on ? '.' : (left ? ', ' + on + ' on your route.' : (all.length > 1 ? ', all on your route.' : ', on your route.'));
+        var go = left ? '<button type="button" class="tw-soft tw-soft--ink" data-r-theme-go>' + ICON.plus
+            + (th.kind === 'markers' ? 'Fill my days with markers' : (th.kind === 'trail' ? (on ? 'Add the rest of the trail' : 'Add the trail to my days') : (on ? 'Add the other places' : 'Add these places to my days'))) + '</button>' : '';
+        var link = th.u ? '<a class="tw-link" href="' + esc(th.u) + '" target="_blank" rel="noopener">' + (th.kind === 'trail' ? 'Read the trail' : (th.kind === 'hero' ? 'About ' + esc(th.short) : 'The markers of ' + esc(S.prov))) + '</a>' : '';
+        box.innerHTML = '<span class="tw-theme__icon" aria-hidden="true"><svg viewBox="0 0 24 24">' + TYPE_ICON[th.kind === 'markers' ? 'marker' : (th.kind === 'hero' ? 'hero' : 'heritage')] + '</svg></span>'
+            + '<p>' + what + state + (left && th.kind !== 'markers' ? ' We fit them into your days by location.' : '') + '</p><div class="tw-theme__go">' + go + link + '</div>';
+        box.hidden = false;
+    }
+    function planTheme(btn) {
+        if (!R || !S.theme) return;
+        var taken = picked(), cs = themeCards().filter(function (c) { return !taken[c.key]; });
+        if (S.theme.kind === 'trail' || S.theme.kind === 'hero') cs.sort(function (a, b) { return themeNo(a) - themeNo(b); });
+        var keys = cs.map(function (c) { return c.key; });
+        if (!keys.length) return;
+        if (Object.keys(taken).length + keys.length < 2) { addStop(keys[0], root.querySelector('.tw-card[data-key="' + keys[0] + '"]')); return; }
+        autoArrangeAll(btn, keys);
+    }
     // on a food trip the places to buy or eat the local food are stops too
     function places() { return D.items.filter(function (i) { return i.kind === 'place' || (i.kind === 'eat' && foodTrip()) || (i.kind === 'festival' && month() && i.month === month()); }); }
     function showStart(loading) {
@@ -551,15 +771,25 @@
         $('[data-r-title]').textContent = 'Where do you start?';
         $('[data-r-lede]').textContent = 'Pick the town you arrive in or stay in. Then add stops one at a time; we only show places that still fit the hours left in your day.';
         if (loading) { chrome(); return; }
-        var ps = places();
-        var html = D.bases.slice(0, 6).map(function (b, n) {
+        var ps = places(), tcs = themeCards(), bases = D.bases.slice();
+        if (tcs.length) {
+            // a themed trip starts near its stops: their towns join the usual ones, the most stops within an hour first
+            var seenB = {};
+            bases.forEach(function (b) { seenB[b.k] = true; });
+            tcs.forEach(function (c) { if (c.town && !seenB[c.town]) { seenB[c.town] = true; bases.push({ k: c.town, n: c.place, ll: c.ll, i: c.i }); } });
+            bases = bases.map(function (b, i) { return { b: b, o: i, tn: tcs.filter(function (c) { return leg(b, c)[0] <= 60; }).length }; })
+                .sort(function (x, y) { return (y.tn - x.tn) || (x.o - y.o); }).map(function (x) { x.b.tn = x.tn; return x.b; });
+            $('[data-r-lede]').textContent = 'Pick the town you arrive in or stay in. The towns with the most ' + themeUnit()[1] + ' within an hour come first.';
+        }
+        var html = bases.slice(0, 6).map(function (b, n) {
             var img = (D.items.filter(function (i) { return i.town === b.k && i.image && i.kind === 'place'; })[0] || {}).image || '';
             var near = ps.filter(function (i) { return leg(b, i)[0] <= 60; }).length;
+            var tu = tcs.length ? themeUnit() : null;
             var fromHome = S.origin ? (legOptions(S.origin, { ll: b.ll, i: b.i, n: b.n, k: b.k, p: S.prov }, S.origin.n, b.n, 'arrive')[0] || null) : null;
             return '<button type="button" class="tw-start" data-start="' + esc(b.k) + '" style="--i:' + n + '">'
-                + (n === 0 ? '<span class="tw-start__tag">Most to see nearby</span>' : '')
+                + (n === 0 ? '<span class="tw-start__tag">' + (tu && b.tn ? (FIXED[S.theme.kind] ? (S.theme.kind === 'markers' ? 'Most markers nearby' : 'Closest to the stops') : 'Most ' + tu[1] + ' nearby') : 'Most to see nearby') + '</span>' : '')
                 + '<span class="tw-start__img">' + (img ? '<img src="' + esc(img) + '" alt="" loading="lazy">' : '') + '</span>'
-                + '<span class="tw-start__body"><strong>' + ICON.pin + esc(b.n) + '</strong><small>' + plural(near, 'place', 'places') + ' within an hour</small>'
+                + '<span class="tw-start__body"><strong>' + ICON.pin + esc(b.n) + '</strong><small>' + (tu ? plural(b.tn, tu[0], tu[1]) + ', ' + plural(near, 'place', 'places') + ' in all' : plural(near, 'place', 'places')) + ' within an hour</small>'
                 + (fromHome ? '<small class="tw-start__from">' + esc(short(fromHome.total)) + ' from ' + esc(S.origin.n) + (fromHome.id === 'fly' ? ' with a flight' : (fromHome.id === 'sea' ? ' with a boat' : '')) + '</small>' : '') + '</span></button>';
         }).join('');
         $('[data-r-starts]').innerHTML = html || '<p class="tw-empty">No starting towns found here yet.</p>';
@@ -578,7 +808,7 @@
         // a new place to start: the trip there is worked out again (unless the traveler set its steps for this town)
         if (S.cm['O>S'] && S.cm['O>S'].to !== pt.k) delete S.cm['O>S'];
         legMemo = {};
-        R = { start: p, days: [newDay()], d: 0, cur: p, night: p, used: 0, open: false, history: [], tab: 'all', more: false, reordered: false };
+        R = { start: p, days: [newDay()], d: 0, cur: p, night: p, used: 0, open: false, history: [], tab: themeTab(), more: false, reordered: false };
         sync();
         renderPick(true);
     }
@@ -692,7 +922,7 @@
     }
     function switchDay(i) {
         if (!R || i === R.d || i < 0 || i >= R.days.length) return;
-        R.d = i; R.tab = 'all'; R.more = false; R.gopen = {}; R.laterAll = false; R.reordered = false; R.tipFor = null;
+        R.d = i; R.tab = themeTab(); R.more = false; R.gopen = {}; R.laterAll = false; R.reordered = false; R.tipFor = null;
         sync();
         renderPick(true);
     }
@@ -784,18 +1014,23 @@
         if (fresh) { var t = $('[data-r-today]'); t.style.animation = 'none'; void t.offsetWidth; t.style.animation = ''; }
         var counts = {};
         o.fits.forEach(function (f) { (f.c.tags || []).forEach(function (t) { counts[t] = (counts[t] || 0) + 1; }); if (f.c.kind === 'festival') counts.festival = (counts.festival || 0) + 1; });
-        var tabs = [['all', 'All']].concat(foodTrip() ? [['food', 'Food']] : []).concat([['beaches', 'Beaches'], ['nature', 'Nature'], ['heritage', 'Heritage'], ['culture', 'Culture'], ['diving', 'Diving'], ['family', 'Family'], ['festival', 'Festivals']])
+        if (S.theme && FIXED[S.theme.kind]) counts.theme = o.fits.filter(function (f) { return inTheme(f.c); }).length;
+        var tabs = (S.theme && FIXED[S.theme.kind] ? [['theme', themeTabLabel()]] : []).concat([['all', 'All']]).concat(foodTrip() ? [['food', 'Food']] : []).concat([['beaches', 'Beaches'], ['nature', 'Nature'], ['heritage', 'Heritage'], ['culture', 'Culture'], ['diving', 'Diving'], ['family', 'Family'], ['festival', 'Festivals']])
             .filter(function (t) { return t[0] === 'all' || counts[t[0]]; });
         if (!tabs.some(function (t) { return t[0] === R.tab; })) R.tab = 'all';
         $('[data-r-tabs]').innerHTML = tabs.map(function (t) { return '<button type="button" class="tw-tab' + (R.tab === t[0] ? ' is-on' : '') + '" data-rtab="' + t[0] + '">' + t[1] + '<b>' + (t[0] === 'all' ? o.fits.length : counts[t[0]]) + '</b></button>'; }).join('');
-        var list = o.fits.filter(function (f) { return R.tab === 'all' || (R.tab === 'festival' ? f.c.kind === 'festival' : (f.c.tags || []).indexOf(R.tab) !== -1); });
+        var list = o.fits.filter(function (f) { return R.tab === 'all' || (R.tab === 'theme' ? inTheme(f.c) : (R.tab === 'festival' ? f.c.kind === 'festival' : (f.c.tags || []).indexOf(R.tab) !== -1)); });
+        // a trail or a hero in the order of the story
+        if (R.tab === 'theme' && S.theme.kind !== 'markers') list.sort(function (a, b) { return themeNo(a.c) - themeNo(b.c); });
+        GROUP_LABEL.theme = R.tab === 'theme' ? (S.theme.kind === 'markers' ? 'Historical markers' : (S.theme.kind === 'hero' ? 'The places of ' + S.theme.t : S.theme.t)) : '';
         // the places that fit, grouped by what they are (food, beaches, parks...), the most relevant group first
         var groups = {}, order = [];
-        list.forEach(function (f) { var g = groupOf(f.c); if (!groups[g]) { groups[g] = []; order.push(g); } groups[g].push(f); });
+        list.forEach(function (f) { var g = R.tab === 'theme' ? 'theme' : groupOf(f.c); if (!groups[g]) { groups[g] = []; order.push(g); } groups[g].push(f); });
         R.gopen = R.gopen || {};
         var gh = '', n = 0;
         order.forEach(function (g) {
-            var items = groups[g], open = R.more || R.gopen[g], show = open ? items : items.slice(0, 6);
+            // every stop of a trail or a hero shows: they are the story
+            var items = groups[g], open = R.more || R.gopen[g] || (g === 'theme' && S.theme.kind !== 'markers'), show = open ? items : items.slice(0, 6);
             gh += '<section class="tw-group tw-tone--' + (GROUP_TONE[g] || 'other') + '"><h3 class="tw-group__h">' + typeIcon(items[0].c) + esc(GROUP_LABEL[g]) + '<b>' + items.length + '</b></h3>'
                 + '<div class="tw-cards">' + show.map(function (f) { return stopCard(f, n++, false); }).join('') + '</div>'
                 + (items.length > show.length ? '<p class="tw-group__more"><button type="button" class="tw-soft" data-r-gmore="' + g + '">Show ' + (items.length - show.length) + ' more ' + esc(GROUP_LABEL[g].toLowerCase()) + '</button></p>' : '')
@@ -812,6 +1047,7 @@
         $('[data-r-later-list]').innerHTML = lshown.map(function (f, n) { return stopCard(f, n, true); }).join('')
             + (o.later.length > lshown.length ? '<p class="tw-notyet__more"><button type="button" class="tw-soft" data-r-later-more>Show all ' + o.later.length + '</button></p>' : '');
         $('[data-r-end]').textContent = editing ? 'Change where you sleep' : 'End this day';
+        renderTheme();
         if (!editing && (!o.fits.length || o.left < 40)) showEndDay(); else $('[data-r-endday]').hidden = true;
         renderSide();
         chrome();
@@ -933,9 +1169,9 @@
         else { day.moved = false; day.nightPt = null; day.night = dayStart(R.d).n; }
         replanFrom(R.d);
         var next = R.d + 1;
-        if (next >= S.days) { go(5); return; }
+        if (next >= S.days) { go(ST.preview); return; }
         if (next >= R.days.length) R.days.push(newDay());
-        R.d = next; R.tab = 'all'; R.more = false; R.gopen = {}; R.reordered = false; R.tipFor = null;
+        R.d = next; R.tab = themeTab(); R.more = false; R.gopen = {}; R.reordered = false; R.tipFor = null;
         sync();
         renderPick(true);
         window.scrollTo({ top: root.getBoundingClientRect().top + window.scrollY - 90, behavior: reduce ? 'auto' : 'smooth' });
@@ -954,7 +1190,7 @@
             var ld = R.days[S.days - 1]; if (!ld.night) ld.night = 'home';
             replanFrom(0); sync();
         }
-        go(5);
+        go(ST.preview);
     }
     root.addEventListener('click', function (e) {
         if (e.target.closest('[data-retry]')) { D.key = ''; enterRoute(); return; }
@@ -981,6 +1217,7 @@
         var rm = e.target.closest('[data-r-remove]'); if (rm) { removeStop(rm.dataset.rRemove); return; }
         var ar = e.target.closest('[data-r-auto]'); if (ar) { autoArrangeDay(+ar.dataset.rAuto); return; }
         if (e.target.closest('[data-r-arrange]')) { autoArrangeAll(); return; }
+        var tg = e.target.closest('[data-r-theme-go]'); if (tg) { planTheme(tg); return; }
         var du = e.target.closest('[data-dur]'); if (du) { setDur(du.closest('[data-dur-k]').dataset.durK, +du.dataset.dur); return; }
     });
     $('[data-r-undo]').addEventListener('click', function () {
@@ -1002,6 +1239,7 @@
             var o = options(), day = R.days[R.d];
             var eats = day.stops.filter(function (k) { return (D.byKey[k] || {}).kind === 'eat'; }).length;
             var ok = o.fits.filter(function (f) { return !(f.c.kind === 'eat' && eats >= 2); });
+            if (S.theme) ok = ok.filter(function (f) { return inTheme(f.c); }).concat(ok.filter(function (f) { return !inTheme(f.c); }));
             var pick = ok.filter(function (f) { return f.extra <= 90 && !f.night; })[0] || (day.stops.length ? null : ok[0]);
             if (!pick || day.stops.length >= max) { btn.disabled = false; showEndDay(true); return; }
             addStop(pick.c.key, root.querySelector('.tw-card[data-key="' + pick.c.key + '"]'));
@@ -1079,8 +1317,9 @@
     }
     // the whole trip, grouped by location: nearby places share a day, each day in the shortest order, and a
     // far cluster gets a night nearby (the same planner the server uses)
-    function autoArrangeAll(btn) {
+    function autoArrangeAll(btn, extra) {
         var keys = []; R.days.forEach(function (d) { keys = keys.concat(d.stops); });
+        (extra || []).forEach(function (k) { if (keys.indexOf(k) === -1) keys.push(k); });
         if (keys.length < 2) return;
         btn = btn || $('[data-r-arrange]'); btn.disabled = true; btn.classList.add('is-busy');
         var body = { prov: S.prov, base: R.start.k, days: S.days, pace: S.pace, transport: S.transport, interests: S.interests, keys: keys, visits: routeVisits() };
@@ -1113,7 +1352,7 @@
                 sync();
                 R.reordered = false;
                 renderPick();
-                if (S.step === 5) refreshPreview();
+                if (S.step === ST.preview) refreshPreview();
                 var left = (f.overflow || []).length;
                 hint(left ? plural(left, 'place does', 'places do') + ' not fit in ' + plural(S.days, 'day', 'days') + ' and went back to the list.' : 'Arranged by location: nearby places share a day, each day in the shortest order. Drag any stop to change it.');
             })
@@ -1290,7 +1529,7 @@
     // ------------------------------------------------------------ 5. preview
     var MAP = null, playToken = 0, VIEW = 'anim', GDAY = 0, PLAYED = '';
     function preview() {
-        if (!R || !R.start) { go(4); return; }
+        if (!R || !R.start) { go(ST.route); return; }
         $('[data-p-mode]').textContent = MODE_LABEL[S.transport];
         var box = $('[data-p-itin]');
         box.classList.add('is-fresh'); box.scrollTop = 0;
@@ -1586,7 +1825,7 @@
         d.manual = true;
         R.tipFor = null;
         var msg = 'Added ' + esc(D.byKey[fk].title) + ' after ' + esc((D.byKey[k] || {}).title || 'that stop') + '. Tap Undo to take it out.';
-        if (S.step === 5) { settle(di, fk); hint(msg); return; }
+        if (S.step === ST.preview) { settle(di, fk); hint(msg); return; }
         replanFrom(di); sync(); renderPick(); hint(msg);
     }
 
@@ -1665,7 +1904,7 @@
             GDAY = 0; for (var i = 0; i < R.days.length; i++) if (R.days[i].stops.length) { GDAY = i; break; }
         }
         clearTimeout(PREPLAY);
-        PREPLAY = setTimeout(function () { if (S.step === 5) showView(VIEW); }, reduce ? 0 : 450);
+        PREPLAY = setTimeout(function () { if (S.step === ST.preview) showView(VIEW); }, reduce ? 0 : 450);
     }
     // hovering a card lights up its pin on the map
     function hotPin(k) {
@@ -1706,10 +1945,10 @@
             var fi = D.byKey[tn.dataset.tipNo]; if (fi) S.noFood[fold(fi.title)] = true;
             if (tn.dataset.tipFor) S.noTip[tn.dataset.tipFor] = true;
             R.tipFor = null;
-            if (S.step === 5) { itinerary(); foods(); } else renderTip();
+            if (S.step === ST.preview) { itinerary(); foods(); } else renderTip();
             return;
         }
-        if (S.step !== 5) return;
+        if (S.step !== ST.preview) return;
         var lk = e.target.closest('[data-long-keep]'); if (lk) { var ld = R.days[+lk.dataset.longKeep]; if (ld) ld.long = true; itinerary(); hint('Kept. A long day is fine when the place is worth it; leave a little room for the trip back.'); return; }
         var tg = e.target.closest('[data-cm-toggle]'); if (tg) { S.cmOpen = S.cmOpen === tg.dataset.cmToggle ? null : tg.dataset.cmToggle; itinerary(); return; }
         var cmb = e.target.closest('[data-cm]'); if (cmb) {
@@ -1723,7 +1962,7 @@
         }
     });
     root.addEventListener('change', function (e) {
-        if (!R || S.step !== 5) return;
+        if (!R || S.step !== ST.preview) return;
         var cc = e.target.closest('[data-cm-count]'); if (cc) {
             if (cc.dataset.cmCount === 'arrive') S.arrive.count = cc.checked;
             else {
@@ -1743,7 +1982,7 @@
         if (e.target.matches('[data-cm-text]')) { var own = cmOwn(pair), j = +e.target.dataset.cmText; if (own && own.steps[j]) own.steps[j].t = e.target.value.trim().slice(0, 160); }
     });
     root.addEventListener('click', function (e) {
-        if (S.step === 5 && R) {
+        if (S.step === ST.preview && R) {
             if (e.target.closest('[data-p-undo]')) {
                 if (!R.history.length) return;
                 var st = JSON.parse(R.history.pop());
@@ -1799,7 +2038,7 @@
         }
     });
     root.addEventListener('mouseover', function (e) {
-        if (S.step !== 5) return;
+        if (S.step !== ST.preview) return;
         var c = e.target.closest('.tw-pstop'), k = c ? c.dataset.stopK : null;
         if (k === root._hot) return;
         root._hot = k; hotPin(k);
@@ -1908,7 +2147,7 @@
     window.addEventListener('resize', function () {
         clearTimeout(rsz);
         rsz = setTimeout(function () {
-            if (S.step !== 5 || VIEW !== 'anim' || (GM.state !== 'off' && GM.state !== 'failed')) return;
+            if (S.step !== ST.preview || VIEW !== 'anim' || (GM.state !== 'off' && GM.state !== 'failed')) return;
             var box = $('[data-p-gm]');
             if (Math.round(box.clientWidth) + 'x' + Math.round(box.clientHeight) !== PLAYED) play();
         }, 300);
@@ -1997,7 +2236,7 @@
     function gmFail() {
         if (GM.state === 'failed') return;
         GM.state = 'failed'; playToken++;
-        if (S.step === 5 && VIEW === 'anim') showView('anim');
+        if (S.step === ST.preview && VIEW === 'anim') showView('anim');
     }
     function plainLL(p) { return typeof p.lat === 'function' ? { lat: p.lat(), lng: p.lng() } : { lat: +p.lat, lng: +p.lng }; }
     function llArr(id) { return pointOf(id).ll || R.start.ll || [12.5, 122.5]; }
@@ -2214,12 +2453,13 @@
         var lines = ['Saving your stops in order', 'Adding the travel times', 'Marking where you sleep', 'Putting your days together'], li = 0;
         overlay.hidden = false;
         var spin = setInterval(function () { li = (li + 1) % lines.length; stepEl.style.opacity = 0; setTimeout(function () { stepEl.textContent = lines[li]; stepEl.style.opacity = 1; }, 200); }, 900);
-        var started = Date.now(), title = ($('[data-step="5"] [data-title]').value || '').trim() || defaultTitle();
+        var started = Date.now(), title = ($('[data-step="' + ST.preview + '"] [data-title]').value || '').trim() || defaultTitle();
         var body = { prov: S.prov, base: R.start.k, days: S.days, pace: S.pace, transport: S.transport, interests: S.interests, title: title,
                      route: R.days.map(function (d) { return { stops: d.stops, night: d.night, moved: !!d.moved }; }),
                      visits: routeVisits(), stays: chosenStays(), foods: S.foods, start_date: (!S.flexible && S.date) ? S.date : null, travelers: S.who || null,
                      hours: S.hours, long: R.days.map(function (d, i) { return d.long && dayUsed(d, i) > D.budget ? i : -1; }).filter(function (i) { return i >= 0; }) };
         if (S.origin) { body.origin = S.origin.k; body.arrive = tripOut('arrive'); body.home = tripOut('home'); }
+        if (S.theme) body.theme = { kind: S.theme.kind, slug: S.theme.slug || null };
         var cmo = commuteOut(); if (Object.keys(cmo).length) body.commute = cmo;
         if (month()) body.month = month();
         fetch(root.dataset.store, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json', 'X-CSRF-TOKEN': csrf }, body: JSON.stringify(body) })
@@ -2231,12 +2471,18 @@
             });
     }
 
-    // a link from a guide ("?prov=Cavite&interest=heritage", the plan card of a history trail): that
-    // destination is picked and that interest is on; the traveler still starts at step 1
+    // a link from a guide: "?trail=slug&prov=Cavite" (a history trail's plan card), "?hero=slug&prov=",
+    // "?kind=markers&prov=", or "?prov=Cavite&interest=culture" (a fiesta, a Things to Do item): the kind of
+    // trip, its province and interest are picked; the traveler still starts at step 1 to see them
     (function () {
-        var q = new URLSearchParams(location.search), pv = q.get('prov'), it = q.get('interest');
+        var q = new URLSearchParams(location.search), pv = q.get('prov'), it = q.get('interest'), tr = q.get('trail'), hr = q.get('hero'), kd = q.get('kind');
+        if (tr && trailBy[tr] && $('[data-kind="trail"]')) { pickKind('trail', false); pickSlug(tr, pv, false); return; }
+        if (hr && heroBy[hr] && $('[data-kind="hero"]')) { pickKind('hero', false); pickSlug(hr, pv, false); return; }
+        if (kd === 'markers' && $('[data-kind="markers"]')) { pickKind('markers', false); if (pv) pickProv(pv, false); return; }
         if (pv) $$('[data-dest]').forEach(function (b) { if (b.dataset.dest === pv) { b.setAttribute('aria-pressed', 'true'); S.prov = pv; } });
         if (it && LABELS[it]) toggleInterest(it, true);
+        var k = kd && KIND_NAME[kd] && !FIXED[kd] ? kd : ({ food: 'food', beaches: 'beaches', nature: 'nature' })[it];
+        if (k || pv || it) pickKind(k || 'custom', false);
     })();
     chrome();
 })();

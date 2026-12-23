@@ -26,6 +26,30 @@
         'food' => 'Local dishes and markets', 'culture' => 'Festivals and living traditions', 'diving' => 'Reefs, snorkeling and dives',
         'family' => 'Easy, safe, fun for kids', 'budget' => 'Free or low-cost sights',
     ];
+    // the kinds of trip the first step offers (App\Services\TripThemes): a trail, a hero and markers also pick the province
+    $themes = $themes ?? ['trails' => [], 'heroes' => [], 'markers' => [], 'counts' => []];
+    $kinds = [
+        'trail' => ['Follow a history trail', 'The places of a story, stop by stop', count($themes['trails']) ? count($themes['trails']) . ' trails' : null,
+            '<path d="M4 19c3-1 4-4 7-4s4 3 9 2"/><circle cx="5" cy="6" r="2"/><circle cx="18" cy="7" r="2"/><path d="M5 8v4M18 9v5"/>'],
+        'hero' => ['In the footsteps of a hero', 'Where Rizal, Bonifacio and other heroes lived and fought', count($themes['heroes']) ? count($themes['heroes']) . ' heroes' : null,
+            '<circle cx="12" cy="7" r="3.5"/><path d="M5 21c.6-4.4 3.3-7 7-7s6.4 2.6 7 7"/>'],
+        'markers' => ['Historical markers', 'The plaques that mark where history happened', count($themes['markers']) ? count($themes['markers']) . ' provinces' : null,
+            '<path d="M5 4h14v11H5zM9 8h6M9 11h4M12 15v6M8 21h8"/>'],
+        'food' => ['Food trip', 'Local dishes, markets and food stops', null, $interestIcons['food']],
+        'beaches' => ['Beaches and islands', 'Sand, coves and island hops', null, $interestIcons['beaches']],
+        'nature' => ['Nature and adventure', 'Falls, hikes, caves and lakes', null, $interestIcons['nature']],
+        'custom' => ['Custom trip', 'Pick the place and what you like yourself', null,
+            '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>'],
+    ];
+    // a trail or a hero needs stops in at least one province, markers need a province with enough of them
+    if (!$themes['trails']) unset($kinds['trail']);
+    if (!$themes['heroes']) unset($kinds['hero']);
+    if (!$themes['markers']) unset($kinds['markers']);
+    $eras = array_values(array_unique(array_filter(array_column($themes['trails'], 'era'))));
+    $placesLine = function (array $provs): string {
+        $names = array_column($provs, 0);
+        return count($names) <= 2 ? implode(' and ', $names) : $names[0] . ', ' . $names[1] . ' and ' . (count($names) - 2) . ' more';
+    };
 @endphp
 
 <div class="tw" data-tw
@@ -41,17 +65,89 @@
     {{-- progress --}}
     <nav class="tw-progress" aria-label="Trip builder steps">
         <ol>
-            @foreach(['Starting point', 'Destination', 'Days and pace', 'Interests', 'Your route', 'Preview'] as $i => $label)
+            @foreach(['Trip type', 'Starting point', 'Destination', 'Days and pace', 'Interests', 'Your route', 'Preview'] as $i => $label)
                 <li data-step-dot="{{ $i }}" class="{{ $i === 0 ? 'is-on' : '' }}"><span class="tw-progress__n">{{ $i + 1 }}</span><span class="tw-progress__label">{{ $label }}</span></li>
             @endforeach
         </ol>
         <div class="tw-progress__bar"><span data-progress style="width: 6%"></span></div>
     </nav>
 
-    {{-- ============ 0. where the traveler sets off from ============ --}}
+    {{-- ============ 0. what kind of trip ============ --}}
     <section class="tw-step is-active" data-step="0">
         <header class="tw-head">
-            <p class="tw-eyebrow">Step 1 of 6</p>
+            <p class="tw-eyebrow"><span data-step-of>Step 1 of 7</span></p>
+            <h2 class="tw-title">What kind of trip?</h2>
+            <p class="tw-lede">Follow a history trail or a hero, find the historical markers, or plan around food, beaches or nature. Or choose everything yourself.</p>
+        </header>
+        <div class="tw-kinds" role="group" aria-label="Kind of trip">
+            @foreach($kinds as $k => [$label, $line, $count, $icon])
+                <button type="button" class="tw-kind" data-kind="{{ $k }}" aria-pressed="false" style="--i: {{ $loop->index }}">
+                    <span class="tw-kind__icon"><svg viewBox="0 0 24 24" aria-hidden="true">{!! $icon !!}</svg></span>
+                    <strong>{{ $label }}</strong>
+                    <small>{{ $line }}</small>
+                    @if($count)<span class="tw-kind__n">{{ $count }}</span>@endif
+                    <span class="tw-tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+                </button>
+            @endforeach
+        </div>
+
+        @if($themes['trails'])
+            <div class="tw-kpanel" data-k-panel="trail" hidden>
+                <h3 class="tw-kpanel__h">Which trail?</h3>
+                @if(count($eras) > 1)
+                    <div class="tw-chips" role="group" aria-label="Filter trails by era">
+                        <button type="button" class="tw-chip tw-chip--sm is-on" data-k-era="">All</button>
+                        @foreach($eras as $e)<button type="button" class="tw-chip tw-chip--sm" data-k-era="{{ $e }}">{{ $e }}</button>@endforeach
+                    </div>
+                @endif
+                <div class="tw-trails">
+                    @foreach($themes['trails'] as $t)
+                        <button type="button" class="tw-trail" data-trail="{{ $t['slug'] }}" data-era-of="{{ $t['era'] }}" aria-pressed="false">
+                            <span class="tw-trail__img">@if($t['img'])<img src="{{ $t['img'] }}" alt="" loading="lazy">@endif</span>
+                            <span class="tw-trail__body">
+                                @if($t['period'])<small>{{ $t['period'] }}</small>@endif
+                                <strong>{{ $t['t'] }}</strong>
+                                <span>{{ $t['n'] }} {{ $t['n'] === 1 ? 'stop' : 'stops' }} in {{ $placesLine($t['provs']) }}</span>
+                            </span>
+                            <span class="tw-tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+                        </button>
+                    @endforeach
+                </div>
+            </div>
+        @endif
+
+        @if($themes['heroes'])
+            <div class="tw-kpanel" data-k-panel="hero" hidden>
+                <h3 class="tw-kpanel__h">Whose footsteps?</h3>
+                <div class="tw-heroes">
+                    @foreach($themes['heroes'] as $h)
+                        <button type="button" class="tw-hero" data-hero="{{ $h['slug'] }}" aria-pressed="false">
+                            <span class="tw-hero__face">@if($h['img'])<img src="{{ $h['img'] }}" alt="" loading="lazy">@else{{ mb_substr($h['short'], 0, 1) }}@endif</span>
+                            <span class="tw-hero__body">
+                                <strong>{{ $h['t'] }}</strong>
+                                <small>{{ $h['years'] }}</small>
+                                <span>{{ $h['n'] }} {{ $h['n'] === 1 ? 'place' : 'places' }} in {{ $placesLine($h['provs']) }}</span>
+                            </span>
+                            <span class="tw-tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+                        </button>
+                    @endforeach
+                </div>
+            </div>
+        @endif
+
+        {{-- the province of a trail, a hero or a markers trip --}}
+        <div class="tw-kpanel tw-kpanel--where" data-k-panel="where" hidden>
+            <h3 class="tw-kpanel__h" data-k-where-h>Where?</h3>
+            <p class="tw-hint" data-k-where-sub></p>
+            <div class="tw-chips tw-where" data-k-where></div>
+        </div>
+        <script type="application/json" id="twThemes">@json($themes)</script>
+    </section>
+
+    {{-- ============ 1. where the traveler sets off from ============ --}}
+    <section class="tw-step" data-step="1" hidden>
+        <header class="tw-head">
+            <p class="tw-eyebrow"><span data-step-of>Step 2 of 7</span><span data-kind-name></span></p>
             <h2 class="tw-title">Where are you coming from?</h2>
             <p class="tw-lede">Your home town, or wherever you set off from. We suggest how to get there, step by step, and count the trip in your first day.</p>
         </header>
@@ -79,10 +175,10 @@
         </div>
     </section>
 
-    {{-- ============ 1. destination ============ --}}
-    <section class="tw-step" data-step="1" hidden>
+    {{-- ============ 2. destination ============ --}}
+    <section class="tw-step" data-step="2" hidden>
         <header class="tw-head">
-            <p class="tw-eyebrow">Step 2 of 6<span data-origin-name></span></p>
+            <p class="tw-eyebrow"><span data-step-of>Step 3 of 7</span><span data-origin-name></span></p>
             <h2 class="tw-title">Where are you headed?</h2>
             <p class="tw-lede">Pick a province. Every place we suggest has a checked photo, and we work out the travel time between stops so your days stay realistic.</p>
         </header>
@@ -93,7 +189,7 @@
             </div>
             <div class="tw-dests">
                 @foreach($destinations as $i => $d)
-                    <button type="button" class="tw-dest" data-dest="{{ $d['p'] }}" data-region-of="{{ $d['region'] }}" data-ll="{{ isset($d['ll']) ? implode(',', $d['ll']) : '' }}" data-isl="{{ $d['i'] ?? '' }}" style="--i: {{ $i }}" aria-pressed="false">
+                    <button type="button" class="tw-dest" data-dest="{{ $d['p'] }}" data-region-of="{{ $d['region'] }}" data-ll="{{ isset($d['ll']) ? implode(',', $d['ll']) : '' }}" data-isl="{{ $d['i'] ?? '' }}" data-n="{{ $i }}" style="--i: {{ $i }}" aria-pressed="false">
                         <img src="{{ $d['cover'] }}" alt="" loading="{{ $i < 8 ? 'eager' : 'lazy' }}">
                         <span class="tw-dest__shade"></span>
                         <span class="tw-dest__region">{{ $d['region'] }}</span>
@@ -101,6 +197,7 @@
                             <strong>{{ $d['p'] }}</strong>
                             <span>{{ $d['n'] }} places · {{ $d['towns'] }} {{ $d['towns'] === 1 ? 'town' : 'towns' }}</span>
                             <span class="tw-dest__from" data-dest-from hidden></span>
+                            <span class="tw-dest__theme" data-dest-theme hidden></span>
                         </span>
                         <span class="tw-tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
                     </button>
@@ -111,10 +208,10 @@
         @endif
     </section>
 
-    {{-- ============ 2. days and pace ============ --}}
-    <section class="tw-step" data-step="2" hidden>
+    {{-- ============ 3. days and pace ============ --}}
+    <section class="tw-step" data-step="3" hidden>
         <header class="tw-head">
-            <p class="tw-eyebrow">Step 3 of 6 · <span data-dest-name></span></p>
+            <p class="tw-eyebrow"><span data-step-of>Step 4 of 7</span> · <span data-dest-name></span></p>
             <h2 class="tw-title">How long, and how fast?</h2>
             <p class="tw-lede">The number of days and your pace decide how many places fit. Travel time between towns counts too.</p>
         </header>
@@ -188,10 +285,10 @@
         </div>
     </section>
 
-    {{-- ============ 3. interests ============ --}}
-    <section class="tw-step" data-step="3" hidden>
+    {{-- ============ 4. interests ============ --}}
+    <section class="tw-step" data-step="4" hidden>
         <header class="tw-head">
-            <p class="tw-eyebrow">Step 4 of 6 · <span data-dest-name></span></p>
+            <p class="tw-eyebrow"><span data-step-of>Step 5 of 7</span> · <span data-dest-name></span></p>
             <h2 class="tw-title">What do you love doing?</h2>
             <p class="tw-lede">Pick as many as you like. We take turns between them so one does not crowd out the rest.</p>
         </header>
@@ -207,10 +304,10 @@
         </div>
     </section>
 
-    {{-- ============ 4. route, stop by stop ============ --}}
-    <section class="tw-step" data-step="4" hidden>
+    {{-- ============ 5. route, stop by stop ============ --}}
+    <section class="tw-step" data-step="5" hidden>
         <header class="tw-head">
-            <p class="tw-eyebrow">Step 5 of 6 · <span data-dest-name></span></p>
+            <p class="tw-eyebrow"><span data-step-of>Step 6 of 7</span> · <span data-dest-name></span></p>
             <h2 class="tw-title" data-r-title>Where do you start?</h2>
             <p class="tw-lede" data-r-lede>Pick the town you arrive in or stay in. Then add stops one at a time; we only show places that still fit the hours left in your day.</p>
         </header>
@@ -240,6 +337,7 @@
                         <p class="tw-today__trip" data-r-trip hidden></p>
                     </div>
                     <div class="tw-tip" data-r-tip hidden aria-live="polite"></div>
+                    <div class="tw-theme" data-r-theme hidden aria-live="polite"></div>
                     <div class="tw-tabs" data-r-tabs role="tablist" aria-label="Show"></div>
                     <div data-r-list aria-live="polite"></div>
                     <details class="tw-notyet" data-r-later hidden>
@@ -270,11 +368,11 @@
         </div>
     </section>
 
-    {{-- ============ 5. preview ============ --}}
-    <section class="tw-step" data-step="5" hidden>
+    {{-- ============ 6. preview ============ --}}
+    <section class="tw-step" data-step="6" hidden>
         <header class="tw-head tw-head--row">
             <div>
-                <p class="tw-eyebrow">Step 6 of 6 · <span data-dest-name></span></p>
+                <p class="tw-eyebrow"><span data-step-of>Step 7 of 7</span> · <span data-dest-name></span></p>
                 <h2 class="tw-title">Your route, day by day</h2>
                 <p class="tw-lede">Watch the drive play out, check the times, then create your trip. You can still change anything afterwards.</p>
             </div>

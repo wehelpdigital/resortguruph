@@ -1,0 +1,808 @@
+{
+    "built": "2026-12-23",
+    "provinces": {
+        "Abra": {
+            "places": 11,
+            "markers": 1,
+            "food": 4,
+            "beaches": 0,
+            "nature": 1,
+            "trails": [],
+            "heroes": {
+                "gabriela-silang": 2
+            }
+        },
+        "Agusan del Norte": {
+            "places": 8,
+            "markers": 1,
+            "food": 2,
+            "beaches": 0,
+            "nature": 2,
+            "trails": [],
+            "heroes": []
+        },
+        "Aklan": {
+            "places": 39,
+            "markers": 9,
+            "food": 11,
+            "beaches": 10,
+            "nature": 10,
+            "trails": [],
+            "heroes": []
+        },
+        "Albay": {
+            "places": 28,
+            "markers": 11,
+            "food": 9,
+            "beaches": 2,
+            "nature": 4,
+            "trails": {
+                "spanish-era-churches-national-treasures": 2,
+                "volcanic-eruptions-philippine-history": 1
+            },
+            "heroes": []
+        },
+        "Antique": {
+            "places": 19,
+            "markers": 8,
+            "food": 2,
+            "beaches": 2,
+            "nature": 4,
+            "trails": [],
+            "heroes": []
+        },
+        "Aurora": {
+            "places": 20,
+            "markers": 3,
+            "food": 3,
+            "beaches": 7,
+            "nature": 6,
+            "trails": {
+                "presidents-houses-and-hometowns": 1
+            },
+            "heroes": []
+        },
+        "Bataan": {
+            "places": 38,
+            "markers": 15,
+            "food": 3,
+            "beaches": 2,
+            "nature": 8,
+            "trails": {
+                "bataan-death-march-route": 5,
+                "marian-shrines-and-pilgrim-churches": 1
+            },
+            "heroes": []
+        },
+        "Batanes": {
+            "places": 26,
+            "markers": 8,
+            "food": 3,
+            "beaches": 2,
+            "nature": 6,
+            "trails": [],
+            "heroes": {
+                "jose-rizal": 1,
+                "andres-bonifacio": 1
+            }
+        },
+        "Batangas": {
+            "places": 96,
+            "markers": 24,
+            "food": 16,
+            "beaches": 17,
+            "nature": 14,
+            "trails": {
+                "volcanic-eruptions-philippine-history": 3,
+                "legazpi-expedition-founding-of-manila-1565-1571": 1,
+                "spanish-era-churches-national-treasures": 1,
+                "women-in-philippine-history": 1,
+                "spanish-era-lighthouses": 1
+            },
+            "heroes": {
+                "jose-rizal": 1,
+                "apolinario-mabini": 1
+            }
+        },
+        "Benguet": {
+            "places": 36,
+            "markers": 4,
+            "food": 15,
+            "beaches": 0,
+            "nature": 15,
+            "trails": {
+                "american-era-philippines-1898-1946": 2
+            },
+            "heroes": {
+                "gregorio-del-pilar": 1
+            }
+        },
+        "Bohol": {
+            "places": 88,
+            "markers": 20,
+            "food": 13,
+            "beaches": 9,
+            "nature": 25,
+            "trails": {
+                "spanish-era-churches-national-treasures": 2
+            },
+            "heroes": []
+        },
+        "Bukidnon": {
+            "places": 25,
+            "markers": 2,
+            "food": 2,
+            "beaches": 0,
+            "nature": 18,
+            "trails": [],
+            "heroes": []
+        },
+        "Bulacan": {
+            "places": 75,
+            "markers": 34,
+            "food": 27,
+            "beaches": 0,
+            "nature": 13,
+            "trails": {
+                "philippine-american-war-1899-1913": 1,
+                "first-republic-aguinaldo-trail-1898-1901": 1,
+                "women-in-philippine-history": 1,
+                "capitals-of-the-philippines-1565-1976": 1,
+                "heroes-houses-and-shrines": 1
+            },
+            "heroes": {
+                "emilio-aguinaldo": 3,
+                "antonio-luna": 2,
+                "marcelo-h-del-pilar": 2,
+                "gregorio-del-pilar": 2,
+                "jose-rizal": 1
+            }
+        },
+        "Cagayan": {
+            "places": 25,
+            "markers": 8,
+            "food": 5,
+            "beaches": 2,
+            "nature": 6,
+            "trails": {
+                "spanish-era-lighthouses": 1,
+                "marian-shrines-and-pilgrim-churches": 1
+            },
+            "heroes": {
+                "jose-rizal": 1
+            }
+        },
+        "Camarines Norte": {
+            "places": 11,
+            "markers": 6,
+            "food": 1,
+            "beaches": 3,
+            "nature": 0,
+            "trails": [],
+            "heroes": {
+                "jose-rizal": 1
+            }
+        },
+        "Camarines Sur": {
+            "places": 75,
+            "markers": 15,
+            "food": 19,
+            "beaches": 16,
+            "nature": 16,
+            "trails": [],
+            "heroes": []
+        },
+        "Camiguin": {
+            "places": 10,
+            "markers": 0,
+            "food": 3,
+            "beaches": 2,
+            "nature": 4,
+            "trails": [],
+            "heroes": []
+        },
+        "Capiz": {
+            "places": 10,
+            "markers": 4,
+            "food": 8,
+            "beaches": 1,
+            "nature": 1,
+            "trails": [],
+            "heroes": []
+        },
+        "Catanduanes": {
+            "places": 15,
+            "markers": 1,
+            "food": 1,
+            "beaches": 5,
+            "nature": 3,
+            "trails": [],
+            "heroes": []
+        },
+        "Cavite": {
+            "places": 108,
+            "markers": 43,
+            "food": 18,
+            "beaches": 1,
+            "nature": 15,
+            "trails": {
+                "katipunan-trail-1892-1897": 4,
+                "manila-galleon-trade-trail": 1,
+                "first-republic-aguinaldo-trail-1898-1901": 1,
+                "heroes-houses-and-shrines": 1,
+                "presidents-houses-and-hometowns": 1,
+                "capitals-of-the-philippines-1565-1976": 1,
+                "spanish-era-churches-national-treasures": 1
+            },
+            "heroes": {
+                "emilio-aguinaldo": 11,
+                "andres-bonifacio": 7,
+                "apolinario-mabini": 1
+            }
+        },
+        "Cebu": {
+            "places": 101,
+            "markers": 23,
+            "food": 44,
+            "beaches": 14,
+            "nature": 19,
+            "trails": {
+                "spanish-forts-and-watchtowers": 2,
+                "spanish-era-churches-national-treasures": 1,
+                "legazpi-expedition-founding-of-manila-1565-1571": 1,
+                "magellan-expedition-philippines-1521": 1
+            },
+            "heroes": {
+                "lapulapu": 3,
+                "andres-bonifacio": 1
+            }
+        },
+        "Cotabato": {
+            "places": 9,
+            "markers": 1,
+            "food": 1,
+            "beaches": 0,
+            "nature": 7,
+            "trails": [],
+            "heroes": []
+        },
+        "Davao Oriental": {
+            "places": 9,
+            "markers": 1,
+            "food": 3,
+            "beaches": 1,
+            "nature": 4,
+            "trails": [],
+            "heroes": []
+        },
+        "Davao del Sur": {
+            "places": 17,
+            "markers": 3,
+            "food": 6,
+            "beaches": 2,
+            "nature": 8,
+            "trails": [],
+            "heroes": {
+                "andres-bonifacio": 1
+            }
+        },
+        "Eastern Samar": {
+            "places": 9,
+            "markers": 5,
+            "food": 1,
+            "beaches": 2,
+            "nature": 1,
+            "trails": {
+                "philippine-american-war-1899-1913": 1
+            },
+            "heroes": []
+        },
+        "Guimaras": {
+            "places": 11,
+            "markers": 0,
+            "food": 3,
+            "beaches": 3,
+            "nature": 1,
+            "trails": {
+                "spanish-era-lighthouses": 1
+            },
+            "heroes": []
+        },
+        "Ifugao": {
+            "places": 9,
+            "markers": 2,
+            "food": 2,
+            "beaches": 0,
+            "nature": 2,
+            "trails": {
+                "cordillera-highlands-history": 3,
+                "world-war-ii-philippines-sites": 1
+            },
+            "heroes": []
+        },
+        "Ilocos Norte": {
+            "places": 64,
+            "markers": 19,
+            "food": 21,
+            "beaches": 4,
+            "nature": 11,
+            "trails": {
+                "spanish-era-churches-national-treasures": 2,
+                "heroes-houses-and-shrines": 1,
+                "presidents-houses-and-hometowns": 1
+            },
+            "heroes": {
+                "antonio-luna": 1
+            }
+        },
+        "Ilocos Sur": {
+            "places": 43,
+            "markers": 21,
+            "food": 25,
+            "beaches": 3,
+            "nature": 5,
+            "trails": {
+                "spanish-era-churches-national-treasures": 1,
+                "presidents-houses-and-hometowns": 1,
+                "chinese-filipino-heritage-trail": 1
+            },
+            "heroes": {
+                "gabriela-silang": 4,
+                "gregorio-del-pilar": 2,
+                "emilio-aguinaldo": 1
+            }
+        },
+        "Iloilo": {
+            "places": 55,
+            "markers": 22,
+            "food": 16,
+            "beaches": 5,
+            "nature": 6,
+            "trails": {
+                "sugar-ports-and-mansions-panay-negros": 3,
+                "chinese-filipino-heritage-trail": 1,
+                "spanish-era-churches-national-treasures": 1,
+                "revolution-in-the-visayas-and-mindanao-1896-1899": 1
+            },
+            "heroes": {
+                "graciano-lopez-jaena": 3,
+                "jose-rizal": 1
+            }
+        },
+        "Isabela": {
+            "places": 19,
+            "markers": 3,
+            "food": 5,
+            "beaches": 0,
+            "nature": 6,
+            "trails": {
+                "spanish-era-churches-national-treasures": 1
+            },
+            "heroes": {
+                "emilio-aguinaldo": 1
+            }
+        },
+        "La Union": {
+            "places": 57,
+            "markers": 13,
+            "food": 11,
+            "beaches": 9,
+            "nature": 7,
+            "trails": {
+                "revolts-against-spanish-rule": 1,
+                "spanish-forts-and-watchtowers": 1,
+                "chinese-filipino-heritage-trail": 1,
+                "marian-shrines-and-pilgrim-churches": 1
+            },
+            "heroes": {
+                "gabriela-silang": 1
+            }
+        },
+        "Laguna": {
+            "places": 103,
+            "markers": 36,
+            "food": 14,
+            "beaches": 2,
+            "nature": 22,
+            "trails": {
+                "jose-rizal-trail": 1,
+                "heroes-houses-and-shrines": 1,
+                "philippine-american-war-1899-1913": 1
+            },
+            "heroes": {
+                "emilio-jacinto": 5,
+                "jose-rizal": 3
+            }
+        },
+        "Lanao del Norte": {
+            "places": 9,
+            "markers": 1,
+            "food": 3,
+            "beaches": 0,
+            "nature": 3,
+            "trails": [],
+            "heroes": []
+        },
+        "Leyte": {
+            "places": 36,
+            "markers": 11,
+            "food": 11,
+            "beaches": 3,
+            "nature": 4,
+            "trails": [],
+            "heroes": []
+        },
+        "Marinduque": {
+            "places": 14,
+            "markers": 5,
+            "food": 1,
+            "beaches": 1,
+            "nature": 2,
+            "trails": [],
+            "heroes": []
+        },
+        "Masbate": {
+            "places": 6,
+            "markers": 0,
+            "food": 8,
+            "beaches": 4,
+            "nature": 1,
+            "trails": [],
+            "heroes": []
+        },
+        "Metro Manila": {
+            "places": 126,
+            "markers": 66,
+            "food": 45,
+            "beaches": 0,
+            "nature": 17,
+            "trails": {
+                "jose-rizal-trail": 5,
+                "legazpi-expedition-founding-of-manila-1565-1571": 2,
+                "capitals-of-the-philippines-1565-1976": 2,
+                "oldest-schools-and-universities-philippines": 2,
+                "manila-galleon-trade-trail": 1,
+                "spanish-era-churches-national-treasures": 1,
+                "world-war-ii-philippines-sites": 1,
+                "presidents-houses-and-hometowns": 1,
+                "edsa-people-power-1983-1986": 1
+            },
+            "heroes": {
+                "jose-rizal": 10,
+                "andres-bonifacio": 10,
+                "emilio-jacinto": 6,
+                "antonio-luna": 4,
+                "melchora-aquino": 4,
+                "apolinario-mabini": 4,
+                "marcelo-h-del-pilar": 2,
+                "emilio-aguinaldo": 2,
+                "lapulapu": 1,
+                "gabriela-silang": 1
+            }
+        },
+        "Misamis Occidental": {
+            "places": 19,
+            "markers": 2,
+            "food": 4,
+            "beaches": 0,
+            "nature": 6,
+            "trails": [],
+            "heroes": []
+        },
+        "Misamis Oriental": {
+            "places": 19,
+            "markers": 4,
+            "food": 9,
+            "beaches": 1,
+            "nature": 5,
+            "trails": [],
+            "heroes": []
+        },
+        "Mountain Province": {
+            "places": 16,
+            "markers": 3,
+            "food": 6,
+            "beaches": 0,
+            "nature": 9,
+            "trails": {
+                "cordillera-highlands-history": 4,
+                "first-republic-aguinaldo-trail-1898-1901": 1
+            },
+            "heroes": []
+        },
+        "Negros Occidental": {
+            "places": 53,
+            "markers": 16,
+            "food": 19,
+            "beaches": 5,
+            "nature": 12,
+            "trails": {
+                "sugar-ports-and-mansions-panay-negros": 3
+            },
+            "heroes": []
+        },
+        "Negros Oriental": {
+            "places": 36,
+            "markers": 7,
+            "food": 8,
+            "beaches": 6,
+            "nature": 9,
+            "trails": {
+                "oldest-schools-and-universities-philippines": 1,
+                "spanish-forts-and-watchtowers": 1,
+                "volcanic-eruptions-philippine-history": 1
+            },
+            "heroes": {
+                "jose-rizal": 1
+            }
+        },
+        "Northern Samar": {
+            "places": 17,
+            "markers": 6,
+            "food": 0,
+            "beaches": 1,
+            "nature": 1,
+            "trails": {
+                "revolts-against-spanish-rule": 1
+            },
+            "heroes": []
+        },
+        "Nueva Ecija": {
+            "places": 55,
+            "markers": 15,
+            "food": 12,
+            "beaches": 0,
+            "nature": 11,
+            "trails": {
+                "first-republic-aguinaldo-trail-1898-1901": 1
+            },
+            "heroes": {
+                "antonio-luna": 2,
+                "emilio-aguinaldo": 1,
+                "apolinario-mabini": 1
+            }
+        },
+        "Nueva Vizcaya": {
+            "places": 13,
+            "markers": 1,
+            "food": 5,
+            "beaches": 0,
+            "nature": 3,
+            "trails": [],
+            "heroes": []
+        },
+        "Occidental Mindoro": {
+            "places": 12,
+            "markers": 1,
+            "food": 4,
+            "beaches": 4,
+            "nature": 3,
+            "trails": {
+                "spanish-era-lighthouses": 1
+            },
+            "heroes": []
+        },
+        "Oriental Mindoro": {
+            "places": 12,
+            "markers": 2,
+            "food": 6,
+            "beaches": 4,
+            "nature": 2,
+            "trails": [],
+            "heroes": []
+        },
+        "Palawan": {
+            "places": 52,
+            "markers": 5,
+            "food": 13,
+            "beaches": 21,
+            "nature": 16,
+            "trails": {
+                "spanish-forts-and-watchtowers": 2,
+                "early-philippines-before-1521": 1
+            },
+            "heroes": []
+        },
+        "Pampanga": {
+            "places": 84,
+            "markers": 26,
+            "food": 21,
+            "beaches": 0,
+            "nature": 12,
+            "trails": {
+                "bataan-death-march-route": 2,
+                "volcanic-eruptions-philippine-history": 1
+            },
+            "heroes": {
+                "antonio-luna": 2,
+                "jose-rizal": 1,
+                "emilio-aguinaldo": 1
+            }
+        },
+        "Pangasinan": {
+            "places": 108,
+            "markers": 16,
+            "food": 32,
+            "beaches": 22,
+            "nature": 22,
+            "trails": {
+                "marian-shrines-and-pilgrim-churches": 1,
+                "first-republic-aguinaldo-trail-1898-1901": 1,
+                "world-war-ii-philippines-sites": 1
+            },
+            "heroes": {
+                "emilio-aguinaldo": 1
+            }
+        },
+        "Quezon": {
+            "places": 59,
+            "markers": 24,
+            "food": 13,
+            "beaches": 1,
+            "nature": 8,
+            "trails": {
+                "revolts-against-spanish-rule": 1
+            },
+            "heroes": []
+        },
+        "Rizal": {
+            "places": 63,
+            "markers": 17,
+            "food": 16,
+            "beaches": 3,
+            "nature": 24,
+            "trails": {
+                "marian-shrines-and-pilgrim-churches": 1,
+                "spanish-era-churches-national-treasures": 1
+            },
+            "heroes": {
+                "jose-rizal": 2,
+                "andres-bonifacio": 2,
+                "emilio-jacinto": 1
+            }
+        },
+        "Romblon": {
+            "places": 10,
+            "markers": 2,
+            "food": 1,
+            "beaches": 1,
+            "nature": 2,
+            "trails": {
+                "spanish-forts-and-watchtowers": 1
+            },
+            "heroes": []
+        },
+        "Samar": {
+            "places": 10,
+            "markers": 2,
+            "food": 5,
+            "beaches": 2,
+            "nature": 2,
+            "trails": [],
+            "heroes": []
+        },
+        "Sarangani": {
+            "places": 6,
+            "markers": 0,
+            "food": 0,
+            "beaches": 2,
+            "nature": 2,
+            "trails": [],
+            "heroes": []
+        },
+        "Siquijor": {
+            "places": 19,
+            "markers": 2,
+            "food": 1,
+            "beaches": 4,
+            "nature": 5,
+            "trails": {
+                "spanish-era-churches-national-treasures": 1
+            },
+            "heroes": []
+        },
+        "Sorsogon": {
+            "places": 21,
+            "markers": 6,
+            "food": 4,
+            "beaches": 4,
+            "nature": 1,
+            "trails": [],
+            "heroes": []
+        },
+        "Southern Leyte": {
+            "places": 10,
+            "markers": 2,
+            "food": 0,
+            "beaches": 1,
+            "nature": 2,
+            "trails": [],
+            "heroes": []
+        },
+        "Surigao del Norte": {
+            "places": 14,
+            "markers": 2,
+            "food": 5,
+            "beaches": 3,
+            "nature": 6,
+            "trails": {
+                "world-war-ii-philippines-sites": 1
+            },
+            "heroes": []
+        },
+        "Surigao del Sur": {
+            "places": 5,
+            "markers": 0,
+            "food": 3,
+            "beaches": 3,
+            "nature": 1,
+            "trails": [],
+            "heroes": []
+        },
+        "Tarlac": {
+            "places": 33,
+            "markers": 12,
+            "food": 3,
+            "beaches": 0,
+            "nature": 7,
+            "trails": {
+                "bataan-death-march-route": 1
+            },
+            "heroes": {
+                "apolinario-mabini": 1,
+                "emilio-aguinaldo": 1,
+                "jose-rizal": 1
+            }
+        },
+        "Tawi-Tawi": {
+            "places": 8,
+            "markers": 3,
+            "food": 1,
+            "beaches": 1,
+            "nature": 2,
+            "trails": {
+                "early-philippines-before-1521": 1
+            },
+            "heroes": []
+        },
+        "Zambales": {
+            "places": 29,
+            "markers": 8,
+            "food": 3,
+            "beaches": 9,
+            "nature": 4,
+            "trails": {
+                "presidents-houses-and-hometowns": 1,
+                "spanish-era-lighthouses": 1
+            },
+            "heroes": []
+        },
+        "Zamboanga del Norte": {
+            "places": 23,
+            "markers": 9,
+            "food": 4,
+            "beaches": 3,
+            "nature": 3,
+            "trails": {
+                "jose-rizal-trail": 1,
+                "magellan-expedition-philippines-1521": 1
+            },
+            "heroes": {
+                "jose-rizal": 6
+            }
+        },
+        "Zamboanga del Sur": {
+            "places": 17,
+            "markers": 6,
+            "food": 8,
+            "beaches": 3,
+            "nature": 3,
+            "trails": {
+                "spanish-forts-and-watchtowers": 1,
+                "revolution-in-the-visayas-and-mindanao-1896-1899": 1,
+                "marian-shrines-and-pilgrim-churches": 1
+            },
+            "heroes": []
+        }
+    }
+}

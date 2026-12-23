@@ -8,6 +8,12 @@
     $kinds = \App\Models\RgTripItem::KINDS;
     $shareUrl = route('trips.share.show', $trip->share_token);
     $total = $trip->items->count();
+    // the kind of trip picked in the builder: a trail, a hero or markers link to their pages
+    $theme = is_array($plan['theme'] ?? null) ? $plan['theme'] : [];
+    $themeLink = null;
+    if (($theme['kind'] ?? '') === 'trail' && ($tp = \App\Services\HistoryTrails::page((string) ($theme['slug'] ?? '')))) $themeLink = ['Following the trail', $tp['card_title'] ?? $tp['h1'], \App\Services\HistoryTrails::url($tp['slug'])];
+    elseif (($theme['kind'] ?? '') === 'hero' && ($hp = \App\Services\Heroes::page((string) ($theme['slug'] ?? '')))) $themeLink = ['In the footsteps of', $hp['name'], \App\Services\Heroes::url($hp['slug'])];
+    elseif (($theme['kind'] ?? '') === 'markers' && isset(\App\Services\HistoricalMarkers::provinces()[$ms = \Illuminate\Support\Str::slug((string) $trip->destination)])) $themeLink = ['A trip of', 'historical markers', \App\Services\HistoricalMarkers::url($ms)];
 @endphp
 
 {{-- ============ header ============ --}}
@@ -23,6 +29,9 @@
                 @if($trip->travelers)<span>{{ $trip->travelers }}</span>@endif
                 <span data-te-count>{{ $total }} {{ \Illuminate\Support\Str::plural('stop', $total) }}</span>
             </p>
+            @if($themeLink)
+                <p class="mt-2.5"><a href="{{ $themeLink[2] }}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 rounded-full border border-amber-200 bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-900 hover:bg-amber-100"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 18h14M12 3l8 5H4zM6 8v10M10 8v10M14 8v10M18 8v10"/></svg>{{ $themeLink[0] }} <b class="font-extrabold">{{ $themeLink[1] }}</b></a></p>
+            @endif
         </div>
         <div class="flex flex-wrap gap-2">
             <button type="button" class="d-btn d-btn--ghost" onclick="document.getElementById('tripSettings').classList.toggle('hidden')">

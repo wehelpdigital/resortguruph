@@ -487,8 +487,10 @@ class BehaviorReports
         $funnel = [];
         $steps = $ev()->where('name', 'planner_step')->selectRaw('value, count(distinct session_id) n')->groupBy('value')->pluck('n', 'value');
         $plannerViews = $this->views()->where('page_type', 'planner')->distinct()->count('session_id');
-        $funnel[] = ['step' => 'Opened the planner (starting point)', 'n' => (int) $plannerViews];
-        foreach ([1 => 'Destination', 2 => 'Days and pace', 3 => 'Interests', 4 => 'Your route', 5 => 'Preview'] as $i => $label) {
+        $funnel[] = ['step' => 'Opened the planner', 'n' => (int) $plannerViews];
+        // the first step: a trail, a hero, markers, food, beaches, nature or a custom trip (trail, hero and marker trips skip Destination and Interests)
+        $funnel[] = ['step' => 'Picked a kind of trip', 'n' => (int) $ev()->where('name', 'planner_kind')->distinct()->count('session_id')];
+        foreach ([0 => 'Starting point', 1 => 'Destination', 2 => 'Days and pace', 3 => 'Interests', 4 => 'Your route', 5 => 'Preview'] as $i => $label) {
             $funnel[] = ['step' => $label, 'n' => (int) ($steps[$i] ?? 0)];
         }
         $funnel[] = ['step' => 'Trip created', 'n' => (int) $ev()->where('name', 'trip_created')->distinct()->count('session_id')];
@@ -509,6 +511,7 @@ class BehaviorReports
             'map' => $top('map_province', 15),
             'saved' => $top('save_to_trip', 15),
             'destinations' => $top('planner_destination', 15),
+            'kinds' => $top('planner_kind', 20),
             'funnel' => $funnel,
             'cta' => $ctaByPage,
             'rage' => $rage,

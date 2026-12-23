@@ -13,6 +13,7 @@ use App\Services\TripAi;
 use App\Services\TravelGeo;
 use App\Services\TripPlanner;
 use App\Services\TripRecommender;
+use App\Services\TripThemes;
 use App\Support\Phase;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
@@ -175,9 +176,12 @@ class TripsController extends Controller
     /** The animated builder: destination, days and pace, interests, then recommended places that fit. */
     public function create(TripRecommender $rec)
     {
+        $destinations = $rec->destinations();
         return view('dashboard.trips.create', [
-            'destinations' => $rec->destinations(),
+            'destinations' => $destinations,
             'interests' => RgTrip::INTERESTS,
+            // the first step: follow a trail or a hero, markers, food, beaches, nature or a custom trip
+            'themes' => TripThemes::forBuilder(array_column($destinations, 'p')),
         ]);
     }
 
@@ -269,6 +273,9 @@ class TripsController extends Controller
             'commute.*.steps.*.m' => 'required|in:' . implode(',', array_keys(TravelGeo::STEP_MODES)),
             'commute.*.steps.*.t' => 'nullable|string|max:160', 'commute.*.steps.*.min' => 'required|integer|min:0|max:1440',
             'long' => 'nullable|array|max:30', 'long.*' => 'integer|min:0|max:29',
+            // the kind of trip picked first (App\Services\TripThemes): a trail or hero by its slug
+            'theme' => 'nullable|array', 'theme.kind' => 'required_with:theme|in:' . implode(',', array_keys(TripThemes::INTEREST)),
+            'theme.slug' => 'nullable|string|max:120',
         ]);
         $base = !empty($d['base']) ? $geo->town($d['prov'], $d['base']) : null;
 
@@ -359,6 +366,15 @@ class TripsController extends Controller
             }
         }
         foreach ($d['long'] ?? [] as $i) if ((int) $i < count($route)) $out['long'][] = (int) $i + 1;
+        // the kind of trip: a trail or a hero only by a page that exists
+        $kind = (string) ($d['theme']['kind'] ?? '');
+        $slug = (string) ($d['theme']['slug'] ?? '');
+        $out['theme'] = match (true) {
+            $kind === 'trail' => \App\Services\HistoryTrails::page($slug) ? ['kind' => 'trail', 'slug' => $slug] : null,
+            $kind === 'hero' => \App\Services\Heroes::page($slug) ? ['kind' => 'hero', 'slug' => $slug] : null,
+            $kind !== '' => ['kind' => $kind],
+            default => null,
+        };
         return $out;
     }
 

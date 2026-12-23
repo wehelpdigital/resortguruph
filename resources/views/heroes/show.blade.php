@@ -108,6 +108,8 @@
     $plan = ['title' => 'Plan a heritage trip', 'url' => route('dashboard.trips.create', ['interest' => 'heritage'])];
     try {
         $dests = array_column(app(\App\Services\TripRecommender::class)->destinations(), 'p');
+        // the planner's "In the footsteps of a hero" trip, in the province with the most of the places
+        $themeProv = \App\Services\TripThemes::bestProvince('hero', $p['slug'], $dests);
         $loc = app(\App\Services\PlaceLocator::class);
         $tally = [];
         foreach (array_merge($p['places'], $p['life']) as $s) {
@@ -117,7 +119,11 @@
         }
         arsort($tally);
         $pv = array_key_first($tally);
-        if ($pv !== null) {
+        if ($themeProv !== null) {
+            $plan['title'] = 'Plan a trip in ' . $short . "'s footsteps";
+            $plan['url'] = route('dashboard.trips.create', ['hero' => $p['slug'], 'prov' => $themeProv]);
+            $plan['text'] = 'Start a trip to the places of ' . $short . ' in ' . $themeProv . '. The free trip planner fits them into your days.';
+        } elseif ($pv !== null) {
             $plan['url'] = route('dashboard.trips.create', ['prov' => $pv, 'interest' => 'heritage']);
             $plan['text'] = 'Visit the places of ' . $short . "'s life with the free trip planner. Start a " . $pv . ' trip with Heritage already picked.';
         } else {
