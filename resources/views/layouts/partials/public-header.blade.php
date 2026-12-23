@@ -80,7 +80,7 @@
     // "Why PH?": the trivia lists and the interactive map
     $triviaGroups = \App\Services\Trivia::menuGroups();
     $triviaCount = array_sum(array_map('count', $triviaGroups));
-    // History: initials for a hero whose portrait the page already shows
+    // History: a small face for each hero (the 40px menu is no repeat of a portrait on the page), initials without one
     $ini = function (string $n): string { $w = preg_split('~\s+~u', trim($n)); return mb_substr($w[0], 0, 1) . (count($w) > 1 ? mb_strtoupper(mb_substr((string) end($w), 0, 1)) : ''); };
     $whyIco = ['<path d="M3 11h18a9 9 0 0 1-18 0z"/><path d="M8 7.5c0-1.5 1-2 1-3.5M12 7.5c0-1.5 1-2 1-3.5M16 7.5c0-1.5 1-2 1-3.5"/>', '<path d="M2.5 20l6.5-11 4.5 7 3-4.5 5 8.5z"/><circle cx="17" cy="5.5" r="2"/>', '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5M8 7h8M8 10.5h5"/>'];
 
@@ -215,7 +215,7 @@
                             <p class="rg-mm__label">Follow a hero</p>
                             <ul>
                                 @foreach(\App\Services\Heroes::pages() as $hp)
-                                    <li><a href="{{ url(\App\Services\Heroes::url($hp['slug'])) }}" class="rg-hist__hero">@if(($pt = \App\Services\Heroes::portrait($hp)) && !$shown($pt['src']))<img{!! \App\Support\Img::attrs($pt['src'], ['sizes' => '40px']) !!} alt="">@else<i aria-hidden="true">{{ $ini($hp['name']) }}</i>@endif<span>{{ $hp['name'] }}@if($hy = \App\Services\Heroes::years($hp))<small>{{ $hy }}</small>@endif</span></a></li>
+                                    <li><a href="{{ url(\App\Services\Heroes::url($hp['slug'])) }}" class="rg-hist__hero">@if($face = \App\Services\Heroes::face($hp))<img{!! \App\Support\Img::attrs($face, ['sizes' => '40px']) !!} alt="">@else<i aria-hidden="true">{{ $ini($hp['name']) }}</i>@endif<span>{{ $hp['name'] }}@if($hy = \App\Services\Heroes::years($hp))<small>{{ $hy }}</small>@endif</span></a></li>
                                 @endforeach
                             </ul>
                             <a href="{{ route('heroes.index') }}" class="rg-mm__more">All heroes {!! $arrow !!}</a>

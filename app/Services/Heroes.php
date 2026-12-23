@@ -253,6 +253,17 @@ class Heroes
     }
 
     /**
+     * A small square face for the History menu's hero list: rg-media/heroes/faces/{slug}.jpg (a few KB,
+     * made by tools/heroes-research/faces.php from the portrait), else the portrait itself, else null.
+     */
+    public static function face(array $p): ?string
+    {
+        if (!self::portrait($p)) return null;
+        $face = '/storage/rg-media/heroes/faces/' . $p['slug'] . '.jpg';
+        return GuideHtml::usable($face) ? $face : (string) $p['portrait']['src'];
+    }
+
+    /**
      * The person's portrait (`portrait` in the page file: a checked, freely licensed picture from
      * Commons, saved by tools/heroes-research/portraits.php), or null. With $claim it is taken for
      * the page (and null when the page already shows it); without, it is only looked up.
