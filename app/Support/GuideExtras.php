@@ -28,6 +28,12 @@ final class GuideExtras
         return !empty($row['items']) ? $row : null;
     }
 
+    /** Hand-picked links from a guide ('guides') or a festival page ('fiestas') to related pages, as partials/guide-links takes them. */
+    public static function links(string $kind, string $slug): array
+    {
+        return array_map(fn ($l) => ['label' => $l[0], 'url' => $l[1]], self::data()['links'][$kind][$slug] ?? []);
+    }
+
     /** The section's questions that the page does not ask yet, in the shape of the faq block's items. */
     public static function faqs(string $slug, array $have = []): array
     {

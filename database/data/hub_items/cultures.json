@@ -249,13 +249,21 @@
     },
     "aeta": {
         "title": "The Aeta (Ayta) Peoples of Central Luzon",
-        "meta_title": "Aeta (Ayta) Tribes: Culture, Languages and Where They Live",
+        "meta_title": "Aeta People: Culture, Names, Languages and Where They Live",
         "meta_description": "Who the Aeta or Ayta are, where they live around Mount Pinatubo, their languages, forest knowledge, land rights and how to visit Aeta communities with care.",
         "intro": "The Aeta, also written Ayta, are among the earliest known inhabitants of the Philippines. Their communities live in the foothills and forests of Zambales, Pampanga, Tarlac and Bataan, around Mount Pinatubo, and many visitors meet them on the trek to the crater. They are several distinct peoples, not one, and each has its own name and language.",
         "sections": [
             {
-                "heading": "Who the Aeta are",
+                "heading": "Who Are the Aeta People?",
                 "body": "Aeta is a collective term. In Central Luzon the main groups include the Mag-antsi of Zambales, Tarlac and Pampanga, the Mag-indi of Zambales and Pampanga, the Ambala of Zambales and Bataan, the Abellen of Tarlac and the Magbukun of Bataan. Related peoples elsewhere in Luzon are known as Agta and Dumagat. The groups are named by place and language, and some old outsider labels for them are insulting, so use the name a community uses for itself.\n\nOver centuries, Aeta communities adopted the languages of their lowland neighbors, and these grew into distinct languages such as Mag-antsi, Mag-indi, Abellen and Ambala. Many people also speak Kapampangan, Ilocano or Tagalog."
+            },
+            {
+                "heading": "Where Aeta Communities Live",
+                "body": "Most Aeta communities in Central Luzon live around Mount Pinatubo, where Pampanga, Tarlac and Zambales meet, and in Bataan to the south.\n\n- Pampanga: Porac, Floridablanca (Nabuclod and Mawacat), Mabalacat (Camachiles) and Sapangbato in Angeles City\n- Tarlac: Capas and Bamban\n- Zambales: Botolan, San Marcelino, Castillejos, Cabangan and the Subic Bay area\n- Bataan: home of the Magbukun"
+            },
+            {
+                "heading": "Traditional Aeta names",
+                "body": "The names that are well recorded are those of the groups. Mag-antsi is also written Mag-anchi, and Magbukun is also written Magbukon or Magbikin. People may use these names before the general word Aeta.\n\nWe found no reliable list of traditional personal names from the Aeta of Central Luzon, so we do not give one here. Among the Ati, a related people of the Visayas, a community leader in Negros has said that children were once named after the plant their mother gave birth under, such as Kadapdapan, from the dapdap tree. That account is about the Ati, so do not assume that every Aeta group did the same."
             },
             {
                 "heading": "Life on the land",
@@ -320,7 +328,12 @@
         ],
         "sources": [
             "https://en.wikipedia.org/wiki/Aeta_people",
-            "https://en.wikipedia.org/wiki/Mount_Pinatubo"
+            "https://en.wikipedia.org/wiki/Mount_Pinatubo",
+            "https://en.wikipedia.org/wiki/Antsi_language",
+            "https://en.wikipedia.org/wiki/Indi_language",
+            "https://www.sunstar.com.ph/pampanga/food-for-work-benefits-aetas-in-pampanga",
+            "https://www.rappler.com/newsbreak/in-depth/neglect-bigotry-hound-folk-margins-rich-pampanga/",
+            "https://negrosnowdaily.com/?p=43852"
         ]
     },
     "mangyan": {

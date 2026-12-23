@@ -13,6 +13,7 @@ final class PageTitles
     /** The titles the seeders and tools write. */
     private const TEMPLATE_TITLE = '~^Tourist Spots in [^:|]+(: Things to Do( and Eat| and Local Food)?)?(\s*\|[^|]+)?$'
         . '|^Restaurants? in [^:|]+(: (Local Picks|Local Food Picks|Where Locals Eat|Honest Picks))?(\s*\|[^|]+)?$'
+        . '|^[^:|]+: (Local Picks|Local Food Picks|Where Locals Eat|Honest Picks)(\s*\|[^|]+)?$'
         . '|: Dates(,| and) Highlights'
         . '|^[^:|]*Festival[^:|]*\| Tourist Guide Ph$~i';
 
