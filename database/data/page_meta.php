@@ -48,6 +48,40 @@ return [
         'changed' => '2026-12-23',
     ],
 
+    // ---- main guides ('h1_like': a pattern for the seeded headings the new one replaces) ----
+    'restaurant-in-bgc' => [
+        'from_like' => '~^$|^Restaurants? in BGC\b~i',
+        'title' => 'Best Restaurants in BGC: Where to Eat by Area and Cuisine',
+        'description' => 'Where to eat in BGC, Taguig: ten places with addresses, High Street, Filipino, Japanese and Chinese food, buffets, private rooms and 24-hour spots.',
+        'h1_like' => '~^(Where to Find a Good )?Restaurants? in BGC\b~i',
+        'h1' => 'Best Restaurants in BGC',
+        'changed' => '2026-12-23',
+    ],
+    'japanese-restaurant-in-mall-of-asia' => [
+        'from_like' => '~^$|^Japanese Restaurants? in (SM )?Mall of Asia\b~i',
+        'title' => 'Japanese Restaurants in Mall of Asia: List by Floor',
+        'description' => 'Japanese restaurants in SM Mall of Asia with the wing or floor and what each is known for: ramen, sushi, tempura, katsu and grills, plus tips for groups.',
+        'h1_like' => '~^(Where to Find a Good )?Japanese Restaurants? in (SM )?Mall of Asia\b~i',
+        'h1' => 'Japanese Restaurants in Mall of Asia',
+        'changed' => '2026-12-23',
+    ],
+    'mall-of-asia-where-to-eat' => [
+        'from_like' => '~^$|^(SM )?Mall of Asia Where to Eat\b~i',
+        'title' => 'Best Restaurants in Mall of Asia: Where to Eat in MOA',
+        'description' => 'Where to eat in SM Mall of Asia: seaside restaurants, buffets, affordable meals, steak, Chinese and Korean food, with where each one is in the mall.',
+        'h1_like' => '~^(Where to Find a Good )?(SM )?Mall of Asia Where to Eat\b~i',
+        'h1' => 'Where to Eat in Mall of Asia',
+        'changed' => '2026-12-23',
+    ],
+    'beach-resorts-in-pangasinan' => [
+        'from_like' => '~^$|^Beach Resorts? in Pangasinan\b~i',
+        'title' => 'Beach Resorts in Pangasinan: White Sand, Pools and Towns',
+        'description' => 'Beach resorts in Pangasinan by town: Bolinao, Dasol, Lingayen and Alaminos, with the sand, travel time from Manila and a Hundred Islands day trip.',
+        'h1_like' => '~^Beach Resorts? in Pangasinan\b|^Here Are the Honest Picks|\bWe Would Book$|^Honestly Reviewed by|^Start With These Picks|^Vetted Against Real|^Without Falling Into|Worth a Weekend$|Locals Would Actually Recommend$~i',
+        'h1' => 'Beach Resorts in Pangasinan',
+        'changed' => '2026-12-23',
+    ],
+
     // the heading only: its title already starts with the search
     'where-to-eat-ayala-malls-manila-bay' => [
         'h1_from' => ['Best Places to Eat in Ayala Malls Manila Bay'],

@@ -12,6 +12,7 @@ use Illuminate\Support\Carbon;
 final class GuideExtras
 {
     private static ?array $map = null;
+    private static ?array $links = null;
 
     private static function map(): array
     {
@@ -27,21 +28,57 @@ final class GuideExtras
         return self::map()[$slug] ?? null;
     }
 
-    /** Links the page $slug gives to guides with extra sections: [['slug' => ..., 'label' => ...], ...]. */
+    /**
+     * Links the page $slug gives to other guides: its own in database/data/page_links.php, then the guides with
+     * extra sections that name it in 'link_from'. [['slug' => ..., 'label' => ...], ...], 8 at most.
+     */
     public static function linksFrom(string $slug): array
     {
         $out = [];
+        foreach (self::pageLinks($slug) as $l) $out[$l['slug']] = $l;
         foreach (self::map() as $target => $e) {
-            if ($target !== $slug && in_array($slug, $e['link_from'] ?? [], true)) $out[] = ['slug' => $target, 'label' => $e['link_label']];
+            if ($target !== $slug && in_array($slug, $e['link_from'] ?? [], true)) $out[$target] ??= ['slug' => $target, 'label' => $e['link_label']];
         }
-        return $out;
+        return array_slice(array_values($out), 0, 8);
     }
 
-    /** The day the page's extra sections were written, or null. */
+    private static function linkEntry(string $path): ?array
+    {
+        if (self::$links === null) {
+            $f = database_path('data/page_links.php');
+            self::$links = is_file($f) ? (array) (require $f) : [];
+        }
+        return self::$links[$path] ?? null;
+    }
+
+    /** The links written for a page (path without the first slash) in database/data/page_links.php. */
+    public static function pageLinks(string $path): array
+    {
+        $e = self::linkEntry($path);
+        return $e ? self::live($e['links'], $path) : [];
+    }
+
+    /** Links (slug => text) to published guides; a guide with another page as canonical links to that page. */
+    public static function live(array $links, string $self = ''): array
+    {
+        if (!$links) return [];
+        $pages = \App\Models\RgSeoPage::whereIn('slug', array_keys($links))->where('is_published', true)
+            ->get(['slug', 'canonical_url'])->keyBy('slug');
+        $out = [];
+        foreach ($links as $slug => $label) {
+            $p = $pages[$slug] ?? null;
+            if (!$p) continue;
+            $to = trim((string) parse_url((string) $p->canonical_url, PHP_URL_PATH), '/') ?: $slug;
+            if ($to !== $self && !isset($out[$to])) $out[$to] = ['slug' => $to, 'label' => $label];
+        }
+        return array_values($out);
+    }
+
+    /** The day the page's extra sections or its written links were last changed, or null. */
     public static function changed(string $slug): ?Carbon
     {
-        $e = self::forPage($slug);
-        return $e ? Carbon::parse($e['changed']) : null;
+        $days = array_filter([self::forPage($slug)['changed'] ?? null, self::linkEntry($slug)['changed'] ?? null]);
+        return $days ? Carbon::parse(max($days)) : null;
     }
 
     /** The page's FAQ items with the extra ones added; a question the page already has is kept as it is. */

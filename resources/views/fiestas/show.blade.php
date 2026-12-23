@@ -38,9 +38,11 @@
                 {{-- ads: in-article units between the blocks of longer fiesta pages --}}
                 {!! \App\Support\Ads::weave(\App\Support\PageKit::balance($fiestaHtml), 'fiesta-inarticle', ['first' => 900, 'gap' => 2200, 'tail' => 800, 'tailShare' => 0.3]) !!}
             </div>
-            {{-- the town and province guides of the festival's place (App\Support\GuideLinks) --}}
+            {{-- the town and province guides of the festival's place (App\Support\GuideLinks), then the stay and eat
+                 guides written for this festival (database/data/page_links.php) --}}
             @include('partials.guide-links', [
-                'guides' => \App\Support\GuideLinks::forPlace($fiesta->city_or_town, $fiesta->province),
+                'guides' => array_merge(\App\Support\GuideLinks::forPlace($fiesta->city_or_town, $fiesta->province),
+                    array_map(fn ($l) => ['url' => '/' . $l['slug'], 'label' => $l['label']], \App\Support\GuideExtras::pageLinks('fiestas/' . $fiesta->slug))),
                 'heading' => 'Make a trip of it',
                 'intro' => 'Our guides to the town and province: tourist spots, local food and how to get there.',
             ])

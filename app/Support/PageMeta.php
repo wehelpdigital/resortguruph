@@ -30,7 +30,8 @@ final class PageMeta
         if (isset($e['h1'])) {
             // the stored heading may carry a kicker in front ("Food guide ~~ Best Places to Eat in ...")
             $parts = explode(' ~~ ', trim((string) ($page->h1 ?: $page->title)), 2);
-            if (in_array(trim((string) end($parts)), $e['h1_from'], true)) {
+            $last = trim((string) end($parts));
+            if (isset($e['h1_like']) ? preg_match($e['h1_like'], $last) : in_array($last, $e['h1_from'], true)) {
                 $parts[count($parts) - 1] = $e['h1'];
                 $page->h1 = implode(' ~~ ', $parts);
             }
