@@ -262,7 +262,7 @@
             @foreach($related as $r)
                 <a class="hi-card" href="{{ $r['url'] }}">
                     @if($r['photo'] !== '')
-                        <span class="hi-card__img"><img src="{{ $r['photo'] }}" alt="{{ $r['name'] }}" loading="lazy"></span>
+                        <span class="hi-card__img"><img{!! \App\Support\Img::attrs($r['photo'], ['sizes' => 'quarter', 'w' => 640, 'h' => 480]) !!} alt="{{ $r['name'] }}"></span>
                     @else
                         <span class="hi-card__img gh-ph gh-ph--{{ crc32($r['slug']) % 4 }}"><span class="hi-card__emoji" aria-hidden="true">{{ $catIcon }}</span></span>
                     @endif

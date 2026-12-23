@@ -3,7 +3,7 @@
 @php
     $place = trim(($fiesta->city_or_town ?? '') . ($fiesta->province ? (($fiesta->city_or_town ? ', ' : '') . $fiesta->province) : ''));
 @endphp
-@section('title', $fiesta->meta_title ?: ($fiesta->name . ($fiesta->city_or_town ? ' in ' . $fiesta->city_or_town : '') . ' | Tourist Guide Ph'))
+@section('title', \App\Support\PageTitles::title('fiestas', (string) $fiesta->slug, $fiesta->meta_title) ?: ($fiesta->name . ($fiesta->city_or_town ? ' in ' . $fiesta->city_or_town : '') . ' | Tourist Guide Ph'))
 @section('meta_description'){{ $fiesta->meta_description ?: $fiesta->summary }}@endsection
 @section('canonical'){{ route('fiestas.show', $fiesta->slug) }}@endsection
 @if($fiesta->og_image_path ?: $fiesta->coverUrl())

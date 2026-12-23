@@ -142,6 +142,11 @@ final class KeywordPlaces
                 $kw . ': ' . ($n ? $n . ' ' : '') . $what . $by,
                 $kw . ': ' . ($n ? $n . ' ' : '') . $what,
             ];
+            // a long keyword leaves no room for that: "Best Places to Eat in Ayala Malls Manila Bay: 54 Spots"
+            if (mb_strlen(end($cands)) > 60) {
+                if ($n) $cands[] = $kw . ': ' . $n . ' Spots';
+                $cands[] = $kw;
+            }
             $page->meta_title = self::pick($cands);
         }
         if ($seededDesc) {

@@ -7,7 +7,7 @@ return [
 
     'hub' => [
         'title' => 'Philippines travel essentials',
-        'meta_title' => 'Philippines Travel Essentials: Visas, Entry Rules and Phrases',
+        'meta_title' => 'Philippines Travel Essentials: Visas, Entry Rules, Phrases',
         'meta_description' => 'What to sort out before a Philippine trip: who needs a visa, eTravel and entry rules, visa types, working legally, and the Filipino phrases worth knowing.',
         'kicker' => 'Before you go',
         'lede' => 'The practical side of a Philippine trip, checked against official sources: entry rules, visas, permits and the words that make the first day easier.',
