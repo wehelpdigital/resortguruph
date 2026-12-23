@@ -228,8 +228,7 @@ class DestinationsController extends Controller
                 }
                 return $row;
             })
-            ->filter(fn($row) => is_file(storage_path('app/public/' . $row['image']))
-                && filesize(storage_path('app/public/' . $row['image'])) > 5000)
+            ->filter(fn($row) => (\App\Support\MediaFiles::size($row['image']) ?? 0) > 5000)
             ->values()
             ->all();
     }
@@ -335,8 +334,7 @@ class DestinationsController extends Controller
         // Filter: only include entries whose image actually exists on disk so
         // the carousel never renders broken slides.
         return array_values(array_filter($candidates, function ($c) {
-            return is_file(storage_path('app/public/' . $c['image']))
-                && filesize(storage_path('app/public/' . $c['image'])) > 5000;
+            return (\App\Support\MediaFiles::size($c['image']) ?? 0) > 5000;
         }));
     }
 

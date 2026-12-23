@@ -64,20 +64,33 @@ return [
 
         // The Laravel Cloud bucket, reached from a local machine. Only used
         // by `php artisan rg:cloud-sync-media` to upload the media library.
-        // Fill CLOUD_BUCKET_* in your local .env (values come from the
-        // bucket's "Access keys" panel in the Cloud dashboard).
-        'cloud_bucket' => [
-            'driver' => 's3',
-            'key' => env('CLOUD_BUCKET_KEY'),
-            'secret' => env('CLOUD_BUCKET_SECRET'),
-            'region' => 'auto',
-            'bucket' => env('CLOUD_BUCKET_NAME'),
-            'url' => env('CLOUD_BUCKET_URL'),
-            'endpoint' => env('CLOUD_BUCKET_ENDPOINT'),
-            'use_path_style_endpoint' => false,
-            'throw' => true,
-            'report' => false,
-        ],
+        // Set CLOUD_BUCKET_* in your local .env (values come from the
+        // bucket's "Access keys" panel in the Cloud dashboard), or paste the
+        // environment's LARAVEL_CLOUD_DISK_CONFIG: its default (or first)
+        // disk fills whatever CLOUD_BUCKET_* leaves empty.
+        'cloud_bucket' => (static function () {
+            $raw = env('LARAVEL_CLOUD_DISK_CONFIG') ?: ($_SERVER['LARAVEL_CLOUD_DISK_CONFIG'] ?? $_ENV['LARAVEL_CLOUD_DISK_CONFIG'] ?? null);
+            $disks = is_string($raw) ? json_decode($raw, true) : null;
+            $cloud = [];
+            if (is_array($disks)) {
+                foreach ($disks as $d) {
+                    if (is_array($d) && ! empty($d['is_default'])) { $cloud = $d; break; }
+                }
+                $cloud = $cloud ?: (is_array($disks[0] ?? null) ? $disks[0] : []);
+            }
+            return [
+                'driver' => 's3',
+                'key' => env('CLOUD_BUCKET_KEY') ?: ($cloud['access_key_id'] ?? null),
+                'secret' => env('CLOUD_BUCKET_SECRET') ?: ($cloud['access_key_secret'] ?? null),
+                'region' => 'auto',
+                'bucket' => env('CLOUD_BUCKET_NAME') ?: ($cloud['bucket'] ?? null),
+                'url' => env('CLOUD_BUCKET_URL') ?: ($cloud['url'] ?? null),
+                'endpoint' => env('CLOUD_BUCKET_ENDPOINT') ?: ($cloud['endpoint'] ?? null),
+                'use_path_style_endpoint' => (bool) ($cloud['use_path_style_endpoint'] ?? false),
+                'throw' => true,
+                'report' => false,
+            ];
+        })(),
 
     ],
 

@@ -14,7 +14,10 @@ use Illuminate\Support\Facades\Storage;
  *
  *  - the symlink is missing: the file is streamed from storage/app/public;
  *  - the file isn't on local disk at all: it was uploaded on Cloud (owner
- *    dashboard), so it lives in the bucket and we redirect there.
+ *    dashboard) or by the btc-check admin into this site's bucket
+ *    (App\Support\MediaFiles), so we redirect there. On Cloud the bucket is
+ *    the media disk (Cloud names it "public"); elsewhere the cloud_bucket disk
+ *    (LARAVEL_CLOUD_DISK_CONFIG or CLOUD_BUCKET_* in .env).
  */
 class StorageFileController extends Controller
 {
@@ -37,10 +40,12 @@ class StorageFileController extends Controller
             return $response;
         }
 
-        $disk = (string) config('filesystems.media_disk', 'public');
-        if ($disk !== 'public' && config("filesystems.disks.{$disk}.driver") === 's3') {
-            return redirect()->away(Storage::disk($disk)->url($path), 302)
-                ->header('Cache-Control', 'public, max-age=86400');
+        foreach ([(string) config('filesystems.media_disk', 'public'), 'cloud_bucket'] as $disk) {
+            $cfg = config("filesystems.disks.{$disk}");
+            if (is_array($cfg) && ($cfg['driver'] ?? '') === 's3' && !empty($cfg['bucket']) && !empty($cfg['url'])) {
+                return redirect()->away(Storage::disk($disk)->url($path), 302)
+                    ->header('Cache-Control', 'public, max-age=86400');
+            }
         }
 
         abort(404);

@@ -137,7 +137,7 @@ class DestinationShowcase
                     ->orderByRaw('s.featured_order is null')->orderBy('s.featured_order')->orderBy('s.id')
                     ->limit(60)->get(['s.id', 's.name', 's.location', 's.description', 's.keyword_id', 's.media_id', 'm.path'])
                     // photos shared by several spots are placeholders (a town map, a generic view): leave those spots out
-                    ->filter(fn ($s) => ($shared[$s->media_id] ?? 1) < 2 && !str_contains($s->path, 'generic') && is_file(storage_path('app/public/' . ltrim($s->path, '/'))))
+                    ->filter(fn ($s) => ($shared[$s->media_id] ?? 1) < 2 && !str_contains($s->path, 'generic') && \App\Support\MediaFiles::exists($s->path))
                     ->unique('name')
                     // spots of a guide filed here but about a town of another region (Quezon City sights under Quezon)
                     ->reject(fn ($s) => $this->foreignPhoto('/storage/' . ltrim($s->path, '/'), $slug))
@@ -342,7 +342,7 @@ class DestinationShowcase
             ->get(['s.name', 's.location', 'm.path', 'k.slug', 'k.id as kid']);
         $ratings = DB::table('rg_destination_reviews')->whereIn('keyword_id', $rows->pluck('kid')->unique()->all() ?: [0])->where('status', 'published')
             ->groupBy('keyword_id')->selectRaw('keyword_id, round(avg(rating), 1) r, count(*) c')->get()->keyBy('keyword_id');
-        return $rows->filter(fn ($s) => is_file(storage_path('app/public/' . ltrim($s->path, '/'))) && !isset($skip[\App\Support\GuideHtml::photoId('/storage/' . ltrim($s->path, '/'))]))->take($limit)
+        return $rows->filter(fn ($s) => \App\Support\MediaFiles::exists($s->path) && !isset($skip[\App\Support\GuideHtml::photoId('/storage/' . ltrim($s->path, '/'))]))->take($limit)
             ->map(fn ($s) => ['name' => $s->name, 'location' => (string) $s->location, 'image' => '/storage/' . ltrim($s->path, '/'), 'url' => url($s->slug),
                 'rating' => isset($ratings[$s->kid]) ? (float) $ratings[$s->kid]->r : null])->values()->all();
     }
