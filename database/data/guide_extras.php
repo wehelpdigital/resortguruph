@@ -9,6 +9,7 @@
 // 'link_label' + 'link_from': the guides that link to this page in their "More of ..." band.
 // A section may also have 'table' (head, rows; the first cell names the row) and 'links' (guide slug => link text,
 // only published guides are shown). 'source': a line under the sections, with or instead of 'checked'.
+// 'instead' (text, slug, label): one line above the sections for readers who want a place of the same name.
 // No prices, no ratings, no ranking. Name only places a source lists.
 $mapped = 'Restaurant names are from OpenStreetMap, as mapped in and around the area. Check that a place is open before you go.';
 
@@ -467,6 +468,190 @@ return [
         ],
     ],
 
+    'japanese-restaurant-in-bgc' => [
+        'changed' => '2026-12-23',
+        'checked' => 'December 2026',
+        'source' => 'Locations are from restaurant pages, food guides and OpenStreetMap. Tenants and hours change, so call before you go.',
+        'nav' => 'List by area',
+        'link_label' => 'Japanese restaurants in BGC, by area and budget',
+        'link_from' => ['restaurant-in-bgc', 'restaurant-in-bgc-high-street', 'chinese-restaurant-in-bgc', 'italian-restaurant-in-bgc', 'restaurant-in-uptown-mall',
+            'restaurant-in-mitsukoshi-mall', 'restaurant-in-sm-aura', 'japanese-restaurant-in-megamall', 'japanese-restaurant-in-mall-of-asia'],
+        'sections' => [
+            [
+                'eyebrow' => 'The list',
+                'heading' => 'Which Japanese restaurant in BGC should you choose?',
+                'intro' => 'For a Japanese restaurant in BGC, choose by dish. Go to Ramen Nagi, Ippudo or Mendokoro Ramenba for ramen, Marugame for udon, Nanbantei for grilled skewers and Teppanya for teppanyaki. For a special dinner, book Iai for omakase or Inagiku at Shangri-La The Fort. The list is in no order.',
+                'table' => [
+                    'head' => ['Restaurant', 'Known for', 'Where in BGC, Taguig', 'Type'],
+                    'rows' => [
+                        ['Ramen Nagi', 'Ramen', 'One Bonifacio High Street Mall, 2nd floor', 'Casual'],
+                        ['Yayoi', 'Teishoku set meals', 'One Bonifacio High Street Mall, 2nd floor', 'Budget'],
+                        ['Nanbantei of Tokyo', 'Grilled skewers', 'One Bonifacio High Street', 'Sit-down'],
+                        ['Marugame Udon', 'Udon and tempura', 'Bonifacio High Street, Building B7', 'Budget'],
+                        ['Ooma', 'Modern Japanese', 'High Street Central, 7th Avenue', 'Sit-down'],
+                        ['Makanai', 'Modern Japanese dishes to share', 'West Gallery Place, 9th Avenue corner 28th Street', 'Sit-down'],
+                        ['Teppanya', 'Teppanyaki', 'Serendra', 'Sit-down'],
+                        ['Inagiku', 'Formal Japanese dining, wagyu teppanyaki', 'Shangri-La The Fort, 30th Street corner 5th Avenue', 'Fine dining'],
+                        ['Ippudo', 'Hakata-style ramen', 'Uptown Mall, upper ground floor, 9th Avenue', 'Casual'],
+                        ['Mendokoro Ramenba', 'Ramen', 'Mitsukoshi BGC, ground floor, 8th Avenue corner 36th Street', 'Casual'],
+                        ['Ootoya', 'Japanese home-style set meals', 'Grand Hyatt Manila Residences South Tower, ground floor, 35th Street', 'Casual'],
+                        ['Iai', 'Sushi and omakase', 'The Montane, ground floor, 8th Avenue corner 35th Street', 'Fine dining'],
+                        ['Kei', 'Hand rolls', 'Verve Residences', 'Sit-down'],
+                    ],
+                ],
+            ],
+            [
+                'eyebrow' => 'By budget',
+                'heading' => 'Where can you eat Japanese food in BGC on a budget?',
+                'intro' => 'For a cheaper meal, start with Marugame Udon or Yayoi, both on the High Street side. A bowl of ramen at Ramen Nagi, Ippudo or Mendokoro Ramenba is the next step up. Check the menu of the branch for the prices of the day.',
+                'links' => [
+                    'restaurant-in-bgc' => 'Best restaurants in all of BGC',
+                    'restaurant-in-bgc-high-street' => 'Restaurants in BGC High Street',
+                    'restaurant-in-uptown-mall' => 'Restaurants in Uptown Mall',
+                ],
+            ],
+            [
+                'eyebrow' => 'Special dinners',
+                'heading' => 'Which Japanese restaurants in BGC are for fine dining?',
+                'intro' => 'Iai and Inagiku are the two to look at for a formal Japanese dinner. Makanai is a good choice for sharing plates with friends. Book all three before you go, because seats are limited at dinner.',
+                'items' => [
+                    ['name' => 'Iai', 'where' => 'The Montane, 8th Avenue corner 35th Street', 'text' => 'A small sushi counter by chef Bruce Ricketts, open for dinner from Wednesday to Sunday. Bookings are online, with a deposit.', 'map' => 'Iai, The Montane, BGC, Taguig'],
+                    ['name' => 'Inagiku', 'where' => 'Shangri-La The Fort', 'text' => 'A formal hotel dining room. Ask for a private room when you book for a family or business dinner.', 'map' => 'Inagiku, Shangri-La The Fort, BGC, Taguig'],
+                    ['name' => 'Makanai', 'where' => 'West Gallery Place, 9th Avenue corner 28th Street', 'text' => 'Chef Jorge Mendez\'s own take on Japanese comfort food, made for sharing.', 'map' => 'Makanai, West Gallery Place, BGC, Taguig'],
+                ],
+            ],
+        ],
+        'faq' => [
+            'Where can I eat ramen in BGC?' => 'Ramen Nagi is on the 2nd floor of One Bonifacio High Street Mall, Ippudo is on the upper ground floor of Uptown Mall and Mendokoro Ramenba is on the ground floor of Mitsukoshi BGC.',
+            'Where can I have omakase in BGC?' => 'Iai, on the ground floor of The Montane at 8th Avenue corner 35th Street, serves omakase at a small counter. Book online before you go.',
+            'Is there an affordable Japanese restaurant in BGC?' => 'Yes. Marugame Udon in Building B7 on Bonifacio High Street and Yayoi at One Bonifacio High Street Mall are the simple choices for a cheaper meal.',
+        ],
+    ],
+
+    'restaurant-in-megamall' => [
+        'changed' => '2026-12-23',
+        'checked' => 'December 2026',
+        'source' => 'Floors are from the mall\'s own pages, news reports and store directories of different dates. Tenants move, so check the mall directory when you arrive.',
+        'nav' => 'Best picks',
+        'link_label' => 'Best restaurants in SM Megamall, by cuisine and floor',
+        'link_from' => ['japanese-restaurant-in-megamall', 'chinese-restaurant-in-sm-megamall', 'restaurant-in-podium', 'restaurant-in-greenhills', 'restaurant-in-estancia',
+            'restaurant-in-ortigas', 'restaurant-in-capitol-commons', 'restaurant-in-arcovia'],
+        'sections' => [
+            [
+                'eyebrow' => 'Start here',
+                'heading' => 'What is the best restaurant in Megamall?',
+                'intro' => 'The best restaurant in Megamall depends on what you want to eat. Choose Manam for Filipino food, Din Tai Fung for dumplings, Soban K-Town Grill for Korean barbecue, Ippudo for ramen and Vikings for a buffet. Most are in the Mega Fashion Hall. The list is in no order.',
+                'table' => [
+                    'head' => ['Restaurant', 'Food', 'Where in SM Megamall'],
+                    'rows' => [
+                        ['Manam', 'Filipino', 'Mega Fashion Hall, 3rd floor'],
+                        ['Din Tai Fung', 'Dumplings and Chinese dishes', 'Mega Fashion Hall, ground floor'],
+                        ['Tim Ho Wan', 'Dim sum', 'Mega Fashion Hall, ground floor'],
+                        ['Soban K-Town Grill', 'Korean barbecue', 'Building B, 3rd floor'],
+                        ['Kingkong Budaejigae', 'Korean stew', 'The Atrium, 3rd floor'],
+                        ['Ippudo', 'Ramen', 'Mega Fashion Hall, 3rd floor'],
+                        ['Yabu', 'Katsu', 'The Atrium, 2nd floor'],
+                        ['Mango Tree', 'Thai', 'The Atrium, 2nd floor'],
+                        ['Vikings', 'Buffet', 'Mega Fashion Hall, 4th floor'],
+                    ],
+                ],
+            ],
+            [
+                'eyebrow' => 'New openings',
+                'heading' => 'What is the new restaurant in Megamall?',
+                'intro' => 'The newest restaurant in Megamall is Gyukatsu Motomura, a beef katsu restaurant from Japan that opened in December 2026. Hikiniku to Come opened on September 18, 2026. This list was updated on December 23, 2026.',
+                'items' => [
+                    ['name' => 'Gyukatsu Motomura', 'where' => 'Ask at the directory', 'text' => 'Beef katsu from Japan, in its first Philippine branch. Expect a line in the first weeks.'],
+                    ['name' => 'Hikiniku to Come', 'where' => 'Mega Fashion Hall, 3rd floor', 'text' => 'Hamburg steak with rice. This is its second branch in the Philippines.'],
+                    ['name' => 'Mo-Mo-Paradise', 'where' => 'Mega Fashion Hall, 3rd floor', 'text' => 'All-you-can-eat shabu-shabu and sukiyaki, in its first Philippine branch.'],
+                    ['name' => 'Mak\'s Noodle', 'where' => 'Mega Fashion Hall, ground floor', 'text' => 'A noodle shop from Hong Kong.'],
+                ],
+                'outro' => 'Mensho Tokyo, a ramen shop, was announced for the mall in 2026. We found no report that it is open yet.',
+            ],
+            [
+                'eyebrow' => 'By cuisine',
+                'heading' => 'Where are the Japanese, Korean, Filipino and buffet restaurants?',
+                'intro' => 'Japanese restaurants are mostly on the 3rd floor. Korean food is on the 3rd floor of Building B and The Atrium, and Vikings is one floor up in the Mega Fashion Hall. Filipino restaurants are spread over the mall.',
+                'items' => [
+                    ['name' => 'Japanese', 'where' => 'Mostly the 3rd floor', 'text' => 'Ippudo and Ramen Nagi for ramen, Mo-Mo-Paradise for hotpot, Marugame for udon, and Yabu on the 2nd floor for katsu.'],
+                    ['name' => 'Korean', 'where' => 'Building B and The Atrium, 3rd floor', 'text' => 'Soban K-Town Grill for barbecue and Kingkong Budaejigae for stew. Bonchon and bb.q Chicken are mapped here for fried chicken.'],
+                    ['name' => 'Filipino', 'where' => 'In and around the mall', 'text' => 'Manam in the Mega Fashion Hall. Mesa, Gerry\'s Grill, Classic Savory and Bacolod Chicken Inasal are mapped here too.'],
+                    ['name' => 'Buffet', 'where' => 'Mega Fashion Hall, 4th floor', 'text' => 'Vikings, with many cuisines. Reserve for weekends and birthdays.'],
+                ],
+                'links' => [
+                    'japanese-restaurant-in-megamall' => 'Japanese restaurants in Megamall, by floor',
+                    'chinese-restaurant-in-sm-megamall' => 'Chinese restaurants in SM Megamall',
+                    'restaurant-in-podium' => 'Restaurants in The Podium',
+                ],
+            ],
+            [
+                'eyebrow' => 'Finding your way',
+                'heading' => 'Which floor of Megamall should you go to?',
+                'intro' => 'Go to the 3rd floor if you have not decided, because it has the most choice. SM Megamall is long, with Buildings A and B joined by The Atrium and the Mega Fashion Hall beside them, so check the building as well as the floor.',
+                'table' => [
+                    'head' => ['Floor', 'Restaurants to look for'],
+                    'rows' => [
+                        ['Ground floor', 'Din Tai Fung, Tim Ho Wan and Mak\'s Noodle in the Mega Fashion Hall'],
+                        ['2nd floor', 'Yabu and Mango Tree in The Atrium'],
+                        ['3rd floor', 'Manam, Ippudo, Mo-Mo-Paradise and Hikiniku to Come in the Mega Fashion Hall, Ramen Nagi and Marugame Udon in Building A, Soban K-Town Grill in Building B'],
+                        ['4th floor', 'Vikings in the Mega Fashion Hall'],
+                    ],
+                ],
+            ],
+        ],
+        'faq' => [
+            'Is there a buffet in SM Megamall?' => 'Yes. Vikings is listed on the 4th floor of the Mega Fashion Hall. Reserve ahead for weekends and holidays.',
+            'Where can I eat Korean food in SM Megamall?' => 'Soban K-Town Grill is on the 3rd floor of Building B and Kingkong Budaejigae is on the 3rd floor of The Atrium.',
+            'Where is Din Tai Fung in SM Megamall?' => 'It is on the ground floor of the Mega Fashion Hall.',
+        ],
+    ],
+
+    'restaurant-in-arcovia' => [
+        'changed' => '2026-12-23',
+        'checked' => 'December 2026',
+        'source' => 'Locations are from restaurant listings and OpenStreetMap. Tenants move, so call before you go.',
+        'nav' => 'The restaurants',
+        'link_label' => 'Arcovia restaurants: where to eat in Arcovia City',
+        'link_from' => ['restaurant-in-eastwood', 'restaurant-in-tiendesitas', 'restaurant-in-pasig', 'restaurant-in-kapitolyo-pasig', 'restaurant-in-capitol-commons',
+            'restaurant-in-estancia', 'restaurant-in-ortigas', 'restaurant-in-megamall', 'tourist-spots-in-pasig-metro-manila'],
+        'sections' => [
+            [
+                'eyebrow' => 'The list',
+                'heading' => 'Which Arcovia restaurants should you try?',
+                'intro' => 'Arcovia restaurants are in Arcovia City, a Megaworld township along C5 in Barangay Ugong, Pasig. Choose Texas Roadhouse for steak, Italianni\'s for pasta and pizza, Buglas Isla Cafe for Filipino dishes, Marugame for udon and Cafe Mary Grace for coffee and cake. The list is in no order.',
+                'table' => [
+                    'head' => ['Restaurant', 'Food', 'Where in Arcovia City'],
+                    'rows' => [
+                        ['Texas Roadhouse', 'Steak and ribs', 'One Paseo, ground floor'],
+                        ['Italianni\'s', 'Italian-American', 'Along E. Rodriguez Jr. Avenue (C5)'],
+                        ['Buglas Isla Cafe', 'Filipino and American', 'The View Deck, ground floor'],
+                        ['The Vibe', 'Brunch by day, bar at night', 'The View Deck'],
+                        ['Cafe Mary Grace', 'Coffee, cakes and light meals', 'Arco Parade'],
+                        ['Marugame Udon', 'Udon and tempura', 'Mapped near Italianni\'s'],
+                        ['Samgyupsalamat', 'Korean barbecue', 'Mapped in Arcovia City'],
+                        ['Dampa', 'Seafood', 'Mapped in Arcovia City'],
+                        ['Popeyes', 'Fried chicken', 'Mapped in Arcovia City'],
+                    ],
+                ],
+            ],
+            [
+                'eyebrow' => 'Before you go',
+                'heading' => 'How do you get to Arcovia City to eat?',
+                'intro' => 'Arcovia City is on the C5 side of Pasig, about 3 km from Eastwood City. Look for the Arco de Emperador, the large arch at the entrance. The township is small, so park once and walk between the restaurants.',
+                'outro' => 'C5 is slow on Friday nights, and parking fills up on weekends. Come early for dinner, or on a weekday afternoon.',
+                'links' => [
+                    'restaurant-in-eastwood' => 'Restaurants in Eastwood City',
+                    'restaurant-in-tiendesitas' => 'Restaurants in Tiendesitas',
+                    'restaurant-in-pasig' => 'Restaurants in Pasig',
+                ],
+            ],
+        ],
+        'faq' => [
+            'Where is Arcovia City?' => 'Arcovia City is along C5 (E. Rodriguez Jr. Avenue) in Barangay Ugong, Pasig, beside the Marikina River.',
+            'Is there a steakhouse in Arcovia?' => 'Yes. Texas Roadhouse is on the ground floor of One Paseo in Arcovia City.',
+        ],
+    ],
+
     // ---- restaurants at a mall, district or city, by cuisine (names from database/data/keyword_places) ----
     'restaurant-in-mall-of-asia' => [
         'changed' => '2026-12-23',
@@ -827,6 +1012,162 @@ return [
         'faq' => [
             'What is Lian, Batangas known for?' => 'Matabungkay Beach and its balsa, the floating bamboo rafts you can rent for a day of swimming and grilling. The Balsa Festival in May celebrates them.',
             'How far is Lian, Batangas from Manila?' => 'About 100 km, or 2 to 3 hours by bus or car depending on traffic.',
+        ],
+    ],
+
+    'tourist-spots-in-alaminos-laguna' => [
+        'changed' => '2026-12-23',
+        'checked' => 'December 2026',
+        'nav' => 'How to get there',
+        'replaces_getting' => true,
+        'instead' => [
+            'text' => 'Looking for Alaminos, Pangasinan and the Hundred Islands?',
+            'slug' => 'tourist-spots-in-alaminos-city-pangasinan',
+            'label' => 'See our Alaminos Pangasinan guide',
+        ],
+        'link_label' => 'Alaminos, Laguna: Hidden Valley Springs and how to get there',
+        'link_from' => ['tourist-spots-in-laguna', 'tourist-spots-in-san-pablo-city-laguna', 'tourist-spots-in-calauan-laguna', 'tourist-spots-in-tiaong-quezon'],
+        'sections' => [
+            [
+                'eyebrow' => 'Getting there',
+                'heading' => 'How to Get to Alaminos, Laguna',
+                'intro' => 'Alaminos, Laguna is a town on the Maharlika Highway, about 73 km southeast of Manila and right beside San Pablo City. From Manila, take a bus bound for Lucena, about 2 to 3 hours, or drive in 1.5 to 2 hours. From San Pablo, a jeepney takes less than 30 minutes.',
+                'items' => [
+                    ['name' => 'By bus from Manila', 'where' => 'About 2 to 3 hours', 'text' => 'Take a bus on the Manila to Lucena route. It passes through town on the highway, so tell the conductor to drop you at Alaminos, Laguna.'],
+                    ['name' => 'By car from Manila', 'where' => 'About 1.5 to 2 hours', 'text' => 'Take SLEX and the STAR Tollway, exit at Santo Tomas, Batangas, and follow the Maharlika Highway east into Alaminos.'],
+                    ['name' => 'By jeepney from San Pablo', 'where' => 'Under 30 minutes', 'text' => 'Ride a jeepney on the San Pablo to Santo Tomas route. It runs through downtown Alaminos, past the church and the municipal hall. The same route brings you in from Santo Tomas.'],
+                ],
+                'outro' => 'Tricycles cover the town center. For Hidden Valley Springs, about 5 km north, hire a tricycle or a car.',
+                'links' => [
+                    'tourist-spots-in-san-pablo-city-laguna' => 'Tourist spots in San Pablo City, next door',
+                    'tourist-spots-in-laguna' => 'Tourist spots in Laguna',
+                ],
+            ],
+        ],
+    ],
+
+    'tourist-spots-in-tingloy-batangas' => [
+        'changed' => '2026-12-23',
+        'source' => 'Boat times change with the season and the weather. Ask at the port before you travel.',
+        'nav' => 'How to get there',
+        'replaces_getting' => true,
+        'link_label' => 'Tingloy, Batangas: Masasa Beach and the boat from Anilao',
+        'link_from' => ['tourist-spots-in-batangas', 'tourist-spots-in-mabini-batangas', 'tourist-spots-in-bauan-batangas', 'tourist-spots-in-batangas-city-batangas'],
+        'sections' => [
+            [
+                'eyebrow' => 'Getting there',
+                'heading' => 'How to get to Tingloy from Anilao',
+                'intro' => 'To get to Tingloy, Batangas from Anilao, take a Montenegro Lines boat from Anilao Port in Mabini to Tingloy Port. The crossing takes about 45 minutes to 1 hour, and there are several trips a day. In the habagat months the boats leave from Talaga Port instead.',
+                'items' => [
+                    ['name' => 'From Manila to Anilao Port', 'where' => 'About 3 to 4 hours', 'text' => 'Take a bus to the Batangas City Grand Terminal, about 2 to 3 hours, then a jeepney to Anilao Port in Mabini, about 40 minutes to an hour.'],
+                    ['name' => 'By boat to Tingloy Port', 'where' => 'About 45 minutes to 1 hour', 'text' => 'Boats often leave only when full, so come early. The last trip back to the mainland left Tingloy at 4 PM as of April 2026.'],
+                    ['name' => 'From Tingloy Port to Masasa Beach', 'where' => 'Tricycle or habal-habal', 'text' => 'Sign the logbook at the tricycle terminal for a ride to your homestay or to the Masasa jump-off, then walk down to the beach. Habal-habal also run toward the beach.'],
+                ],
+                'outro' => 'From Manila, allow about 3.5 to 4.5 hours in total.',
+            ],
+        ],
+        'faq' => [
+            'How long is the boat ride from Anilao to Tingloy?' => 'About 45 minutes to 1 hour from Anilao Port to Tingloy Port.',
+        ],
+    ],
+
+    'tourist-spots-in-aringay-la-union' => [
+        'changed' => '2026-12-23',
+        'checked' => 'December 2026',
+        'nav' => 'Aringay Beach',
+        'link_label' => 'Aringay, La Union: the beach, lagoons and old tunnel',
+        'link_from' => ['tourist-spots-in-la-union', 'tourist-spots-in-agoo-la-union', 'tourist-spots-in-caba-la-union', 'tourist-spots-in-bauang-la-union', 'tourist-spots-in-santo-tomas-la-union'],
+        'sections' => [
+            [
+                'eyebrow' => 'About the town',
+                'heading' => 'Where is Aringay, La Union?',
+                'intro' => 'Aringay is a town in La Union, not in Pangasinan. It is on the MacArthur Highway between Agoo and Caba, about 26 km south of San Fernando City. It was organized under Pangasinan in 1741, which is why old records name that province, and became part of La Union in 1850.',
+            ],
+            [
+                'eyebrow' => 'The beach',
+                'heading' => 'Aringay Beach',
+                'intro' => 'The main beach in Aringay is Samara Beach, about 6 km of black to gray sand in Barangay Samara, facing Lingayen Gulf. People come to swim, camp, go boating and play beach games. It is a quiet village shore, not a surf town or a white sand beach.',
+                'items' => [
+                    ['name' => 'What to expect', 'where' => 'Barangay Samara', 'text' => 'Dark sand, an open view of the gulf and farm fields behind the shore, planted with tobacco in the dry season and rice in the rainy season. Bring your own food and water.', 'map' => 'Samara, Aringay, La Union'],
+                    ['name' => 'How to get there', 'where' => 'From the public market', 'text' => 'Get off the bus or jeepney at the Aringay public market on the highway, then hire a tricycle to Samara. Agree on the ride back before the driver leaves.'],
+                    ['name' => 'When to go', 'where' => 'November to May', 'text' => 'These are the dry months. From June to October, check the weather and the waves before you swim.'],
+                ],
+                'links' => [
+                    'tourist-spots-in-bauang-la-union' => 'Tourist spots in Bauang, for more beach resorts',
+                    'tourist-spots-in-la-union' => 'Tourist spots in La Union',
+                ],
+            ],
+        ],
+        'faq' => [
+            'Is Aringay in La Union or Pangasinan?' => 'Aringay is in La Union, between Agoo and Caba. It was once under Pangasinan and became part of La Union in 1850.',
+            'Does Aringay have a beach?' => 'Yes. Samara Beach is about 6 km of black to gray sand on Lingayen Gulf. A tricycle from the public market takes you there.',
+        ],
+    ],
+
+    'tourist-spots-in-amadeo-cavite' => [
+        'changed' => '2026-12-23',
+        'checked' => 'December 2026',
+        'nav' => 'About Amadeo',
+        'link_label' => 'Amadeo, Cavite: the coffee town beside Tagaytay',
+        'link_from' => ['restaurant-in-tagaytay', 'tourist-spots-in-naic-cavite', 'tourist-spots-in-maragondon-cavite', 'tourist-spots-in-tagaytay-city-cavite',
+            'tourist-spots-in-silang-cavite', 'tourist-spots-in-indang-cavite', 'tourist-spots-in-cavite'],
+        'facts_heading' => 'Quick Facts About Amadeo, Cavite',
+        'facts' => [
+            'Province' => 'Cavite, in the uplands',
+            'Known as' => 'Coffee capital of the Philippines',
+            'Population' => '44,190 (2024 census)',
+            'Barangays' => '26',
+            'Festival' => 'Pahimis Festival, usually February',
+            'Next to' => 'Tagaytay and Silang',
+        ],
+        'sections' => [
+            [
+                'eyebrow' => 'About the town',
+                'heading' => 'Amadeo, Cavite: the coffee town beside Tagaytay',
+                'intro' => 'Amadeo, Cavite is a small upland town between Tagaytay and Silang, about 1.5 to 2 hours from Manila by car. It is known for coffee, which farmers have grown here since the late 1800s. Most visitors come from Tagaytay, 20 to 30 minutes away, for half a day.',
+                'links' => [
+                    'restaurant-in-tagaytay' => 'Where to eat in Tagaytay',
+                    'tourist-spots-in-tagaytay-city-cavite' => 'Tourist spots in Tagaytay',
+                    'tourist-spots-in-silang-cavite' => 'Tourist spots in Silang',
+                    'tourist-spots-in-cavite' => 'Tourist spots in Cavite',
+                ],
+            ],
+        ],
+        'faq' => [
+            'Where is Amadeo, Cavite?' => 'Amadeo is in the uplands of Cavite, between Tagaytay and Silang. By car it is about 1.5 to 2 hours from Manila.',
+            'What is Amadeo known for?' => 'Coffee. The town calls itself the coffee capital of the Philippines and holds the Pahimis Festival to give thanks for the harvest. The Pahimis blend from Cafe Amadeo is the coffee to take home.',
+            'Is Amadeo near Tagaytay?' => 'Yes. Amadeo is right next to Tagaytay, about 20 to 30 minutes by road. Jeepneys connect the two.',
+        ],
+    ],
+
+    'tourist-spots-in-urbiztondo-pangasinan' => [
+        'changed' => '2026-12-23',
+        'checked' => 'December 2026',
+        'nav' => 'About Urbiztondo',
+        'replaces_getting' => true,
+        'instead' => [
+            'text' => 'Looking for Urbiztondo Beach, the surf beach in San Juan, La Union?',
+            'slug' => 'tourist-spots-in-san-juan-la-union',
+            'label' => 'See our San Juan, La Union guide',
+        ],
+        'link_label' => 'Urbiztondo, Pangasinan: where it is and what to see',
+        'link_from' => ['tourist-spots-in-pangasinan', 'tourist-spots-in-san-carlos-city-pangasinan', 'tourist-spots-in-bayambang-pangasinan', 'tourist-spots-in-mangatarem-pangasinan',
+            'tourist-spots-in-basista-pangasinan', 'tourist-spots-in-aguilar-pangasinan'],
+        'sections' => [
+            [
+                'eyebrow' => 'About the town',
+                'heading' => 'Where is Urbiztondo and how do you get there?',
+                'intro' => 'Urbiztondo is a rice-farming town in Pangasinan, just south of San Carlos City. It is about 193 km from Manila and 35 km from Lingayen. To get there, take a bus to San Carlos City, about 4 to 5 hours from Manila, then a jeepney or tricycle south to Urbiztondo.',
+                'items' => [
+                    ['name' => 'By bus from Manila', 'where' => 'About 4 to 5 hours to San Carlos City', 'text' => 'Get off in San Carlos City, then take a jeepney or tricycle south to Urbiztondo.'],
+                    ['name' => 'By car from San Carlos City', 'where' => 'About 20 to 30 minutes', 'text' => 'Drive south from San Carlos City. Roads also link the town with Bayambang and Mangatarem.'],
+                    ['name' => 'Around town', 'where' => 'Tricycle', 'text' => 'Tricycles are the main way around the town center and the barangays.'],
+                ],
+                'outro' => 'Urbiztondo borders San Carlos City, Aguilar, Bayambang, Basista and Mangatarem. It is named after Antonio de Urbiztondo, the Spanish governor general from 1850 to 1853.',
+            ],
+        ],
+        'faq' => [
+            'Where is Urbiztondo?' => 'Urbiztondo is a town in Pangasinan, just south of San Carlos City and about 193 km from Manila. Urbiztondo Beach, the surf beach, is a different place: it is in San Juan, La Union.',
         ],
     ],
 

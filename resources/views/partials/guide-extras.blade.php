@@ -2,6 +2,10 @@
      as cards, then quick facts. Args: $x (the page's entry). --}}
 <section id="extras" class="gx-sec py-10 md:py-14">
     <div class="pk-wrap">
+        @php $instead = !empty($x['instead']) ? \App\Support\GuideExtras::live([$x['instead']['slug'] => $x['instead']['label']], (string) ($page->slug ?? '')) : []; @endphp
+        @if($instead)
+            <p class="gxe-instead">{{ $x['instead']['text'] }} <a href="{{ url($instead[0]['slug']) }}">{{ $instead[0]['label'] }}</a></p>
+        @endif
         @foreach($x['sections'] as $s)
             <div class="gxe">
                 <p class="pk-eyebrow">{{ $s['eyebrow'] }}</p>
@@ -61,6 +65,8 @@
     </div>
 </section>
 <style>
+    .gxe-instead { margin-bottom: 1.75rem; padding: .8rem 1.1rem; border-radius: 1rem; background: #eef6fb; color: #1e293b; line-height: 1.6; }
+    .gxe-instead a { font-weight: 700; color: #13669c; text-decoration: underline; }
     .gxe-lede { margin-top: 1rem; max-width: 48rem; font-size: 1.1rem; line-height: 1.7; color: #1e293b; }
     /* a wrapping row: the cards of a short last row share it */
     .gxe-grid { margin-top: 1.6rem; display: flex; flex-wrap: wrap; gap: .9rem; }
