@@ -21,7 +21,8 @@ return [
         'nav' => 'Ten to try',
         'link_label' => 'Best restaurants in BGC, by area and cuisine',
         'link_from' => ['24-hours-restaurant-in-bgc', 'japanese-restaurant-in-bgc', 'chinese-restaurant-in-bgc', 'italian-restaurant-in-bgc',
-            'restaurant-in-bgc-high-street', 'restaurant-in-uptown-mall', 'restaurant-in-sm-aura', 'tourist-spots-in-taguig-metro-manila'],
+            'restaurant-in-bgc-high-street', 'restaurant-in-uptown-mall', 'restaurant-in-sm-aura', 'tourist-spots-in-taguig-metro-manila',
+            'filipino-restaurant-in-mall-of-asia'],
         'sections' => [
             [
                 'eyebrow' => 'Ten to start with',
@@ -44,6 +45,25 @@ return [
                 ],
             ],
             [
+                'eyebrow' => 'Filipino food',
+                'heading' => 'Which Filipino restaurant in BGC, Taguig should you try?',
+                'intro' => 'For a Filipino restaurant in BGC, Taguig, start with Manam for comfort food, Abé for Kapampangan dishes, Locavore for a modern take, or Lore by Chef Tatung for a longer dinner. The list is in no order, with where to find each one.',
+                'table' => [
+                    'head' => ['Filipino restaurant', 'Style', 'Where in BGC, Taguig'],
+                    'rows' => [
+                        ['Manam', 'Comfort food, classic and with a twist', 'Net Park, 4th Avenue'],
+                        ['Abé', 'Kapampangan and Filipino classics', 'Serendra'],
+                        ['Locavore', 'Modern Filipino', 'Forbes Town Center, Burgos Circle'],
+                        ['Lore by Chef Tatung', 'Contemporary Filipino', '3rd floor, One Bonifacio High Street Mall'],
+                        ['TARA! Filipino Diner', 'Filipino diner', 'Avida Towers Turf, 9th Avenue corner Lane S'],
+                        ['Siklab+', 'Sit-down Filipino', 'Ground floor, Park Triangle North'],
+                        ['Hooroo!', 'Filipino-Australian', '2nd floor, Park Triangle Mall'],
+                    ],
+                ],
+                'outro' => 'Going with a group? Order a few dishes to share with rice, and book ahead for Friday and weekend dinners.',
+                'links' => ['filipino-restaurant-in-mall-of-asia' => 'Filipino restaurants in Mall of Asia'],
+            ],
+            [
                 'eyebrow' => 'By area',
                 'heading' => 'Where can you eat in BGC High Street?',
                 'intro' => 'Bonifacio High Street is the easiest place to walk and choose. One Bonifacio High Street Mall, at the 5th Avenue end, has restaurants on its upper floors. Uptown is the other big group, at the north end of BGC.',
@@ -61,7 +81,7 @@ return [
             [
                 'eyebrow' => 'By cuisine',
                 'heading' => 'Which BGC restaurants serve Filipino, Japanese or Chinese food?',
-                'intro' => 'For a Filipino restaurant in BGC, Taguig, start with Manam, Locavore, Lore, TARA! or Abé. Japanese choices run from ramen to teppanyaki, and Chinese ones from dim sum to a hotel dining room.',
+                'intro' => 'Filipino restaurants are in every part of BGC. Japanese choices run from ramen to teppanyaki, and Chinese ones from dim sum to a hotel dining room.',
                 'items' => [
                     ['name' => 'Filipino', 'where' => 'Net Park, Burgos Circle, High Street, Serendra, Uptown', 'text' => 'Manam, Locavore, Lore by Chef Tatung, TARA! Filipino Diner, Abé and Fely J\'s Kitchen.'],
                     ['name' => 'Japanese', 'where' => 'High Street, Serendra, Uptown', 'text' => 'Ippudo, Ramen Nagi and Mendokoro Ramenba for ramen, Nanbantei of Tokyo for skewers, Teppanya for teppanyaki.'],
@@ -98,6 +118,138 @@ return [
         ],
     ],
 
+    'restaurant-in-bgc-high-street' => [
+        'changed' => '2026-12-23',
+        'checked' => 'December 2026',
+        'source' => 'Locations are from restaurant and food guides of different dates. Tenants move, so call before you go.',
+        'nav' => 'By building',
+        'link_label' => 'Restaurants in BGC High Street, by building',
+        'link_from' => ['restaurant-in-bgc', 'japanese-restaurant-in-bgc', 'chinese-restaurant-in-bgc', 'italian-restaurant-in-bgc',
+            'restaurant-in-uptown-mall', 'restaurant-in-mitsukoshi-mall', 'tourist-spots-in-taguig-metro-manila'],
+        'sections' => [
+            [
+                'eyebrow' => 'The list',
+                'heading' => 'Which restaurant in BGC High Street should you choose?',
+                'intro' => 'For a restaurant in BGC High Street, go to One Bonifacio High Street Mall for a sit-down dinner: Lore for Filipino food, Bistrot Le Coucou for French, Wolfgang\'s for steak. Go to High Street Central for Din Tai Fung, Ooma or a buffet. The list is in no order.',
+                'table' => [
+                    'head' => ['Restaurant', 'Food', 'Where on High Street'],
+                    'rows' => [
+                        ['Lore by Chef Tatung', 'Filipino', 'One Bonifacio High Street Mall, 3rd floor'],
+                        ['Bistrot Le Coucou', 'French', 'One Bonifacio High Street Mall, 2nd floor'],
+                        ['Nikkei Nama Bar', 'Japanese-Peruvian', 'One Bonifacio High Street Mall, 2nd floor'],
+                        ['Wolfgang\'s Steakhouse', 'Steak', 'One Bonifacio High Street Mall, lower ground floor'],
+                        ['Din Tai Fung', 'Dumplings and Chinese dishes', 'High Street Central, Building C1, lower ground floor'],
+                        ['Burnt Bean', 'Wood-fired bistro', 'High Street Central, Building C2, Unit 204'],
+                        ['The Alley by Vikings', 'Buffet', 'High Street Central, upper ground floor'],
+                        ['Ooma', 'Modern Japanese', 'High Street Central, 7th Avenue'],
+                    ],
+                ],
+            ],
+            [
+                'eyebrow' => 'Finding your way',
+                'heading' => 'Where on High Street should you start?',
+                'intro' => 'Bonifacio High Street is about 1 kilometer long and made for walking. Start at the end nearest to the restaurant you want, because the numbered avenues cross it.',
+                'items' => [
+                    ['name' => 'One Bonifacio High Street Mall', 'where' => '5th Avenue corner 28th Street', 'text' => 'The 5th Avenue end, with restaurants on the upper floors and Wolfgang\'s on the lower ground floor.', 'map' => 'One Bonifacio High Street Mall, BGC, Taguig'],
+                    ['name' => 'Bonifacio High Street Central', 'where' => 'Around 7th Avenue', 'text' => 'The middle of the strip, in Buildings C1 and C2. Restaurants are on several floors, so look up as well as along the walk.', 'map' => 'Bonifacio High Street Central, BGC, Taguig'],
+                    ['name' => 'Serendra', 'where' => 'Across from Market! Market!', 'text' => 'The east side, with Abé for Filipino food and cafés in a garden setting.', 'map' => 'Serendra, BGC, Taguig'],
+                ],
+                'links' => [
+                    'restaurant-in-bgc' => 'Best restaurants in all of BGC',
+                    'japanese-restaurant-in-bgc' => 'Japanese restaurants in BGC',
+                    'restaurant-in-uptown-mall' => 'Restaurants in Uptown Mall',
+                ],
+            ],
+        ],
+        'faq' => [
+            'Is there a Filipino restaurant in BGC High Street?' => 'Yes. Lore by Chef Tatung is on the 3rd floor of One Bonifacio High Street Mall. Abé, for Kapampangan dishes, is nearby at Serendra.',
+            'Is there a buffet in BGC High Street?' => 'The Alley by Vikings is listed on the upper ground floor of Bonifacio High Street Central. Call to check the day\'s hours and to reserve.',
+        ],
+    ],
+
+    'japanese-restaurant-in-megamall' => [
+        'changed' => '2026-12-23',
+        'checked' => 'December 2026',
+        'source' => 'Floors are from the mall\'s own directory, news reports and a store directory. Tenants move, so check the mall directory when you arrive.',
+        'nav' => 'List by floor',
+        'link_label' => 'Japanese restaurants in SM Megamall, by floor',
+        'link_from' => ['restaurant-in-megamall', 'chinese-restaurant-in-sm-megamall', 'restaurant-in-podium', 'restaurant-in-greenhills',
+            'japanese-restaurant-in-mall-of-asia', 'japanese-restaurant-in-bgc'],
+        'sections' => [
+            [
+                'eyebrow' => 'The list',
+                'heading' => 'Which Japanese restaurant in Megamall should you choose?',
+                'intro' => 'For a Japanese restaurant in Megamall, go to the 3rd floor first: eight of these ten are there. Choose Ippudo or Ramen Nagi for ramen, Mo-Mo-Paradise for hotpot, Hikiniku to Come for hamburg steak and Marugame for udon. Yabu, for katsu, is one floor down.',
+                'table' => [
+                    'head' => ['Restaurant', 'Where in SM Megamall', 'Known for'],
+                    'rows' => [
+                        ['Ippudo', 'Mega Fashion Hall, 3rd floor', 'Hakata-style ramen'],
+                        ['Mo-Mo-Paradise', 'Mega Fashion Hall, 3rd floor', 'All-you-can-eat shabu-shabu and sukiyaki'],
+                        ['Hikiniku to Come', 'Mega Fashion Hall, 3rd floor', 'Hamburg steak with rice'],
+                        ['Dohtonbori', 'Mega Fashion Hall, 3rd floor', 'Okonomiyaki'],
+                        ['Botejyu', 'The Atrium, 3rd floor', 'Okonomiyaki and okosoba'],
+                        ['Yabu', 'The Atrium, 2nd floor', 'Katsu'],
+                        ['Ramen Nagi', 'Building A, 3rd floor', 'Ramen'],
+                        ['Marugame Udon', 'Building A, 3rd floor', 'Udon and tempura'],
+                        ['Yayoi', 'Building B, 3rd floor', 'Teishoku set meals'],
+                        ['Tokyo Tokyo', 'Building A, lower ground floor', 'Quick Japanese meals'],
+                    ],
+                ],
+            ],
+            [
+                'eyebrow' => 'Groups',
+                'heading' => 'Which is best for a group or a quick meal?',
+                'intro' => 'For a group, choose Mo-Mo-Paradise, where everyone cooks from the same hotpot. For a quick meal on your own, Marugame Udon and Tokyo Tokyo are the simple choices.',
+                'links' => [
+                    'restaurant-in-megamall' => 'All restaurants in SM Megamall',
+                    'chinese-restaurant-in-sm-megamall' => 'Chinese restaurants in SM Megamall',
+                    'restaurant-in-podium' => 'Restaurants in The Podium',
+                    'japanese-restaurant-in-mall-of-asia' => 'Japanese restaurants in Mall of Asia',
+                ],
+            ],
+        ],
+        'faq' => [
+            'Where can I eat ramen in SM Megamall?' => 'Ippudo is on the 3rd floor of the Mega Fashion Hall and Ramen Nagi is on the 3rd floor of Building A.',
+            'Is there a Japanese eat-all-you-can in Megamall?' => 'Yes. Mo-Mo-Paradise, on the 3rd floor of the Mega Fashion Hall, serves all-you-can-eat shabu-shabu and sukiyaki.',
+            'Where is Yabu in SM Megamall?' => 'The mall lists it on the 2nd floor of The Atrium.',
+        ],
+    ],
+
+    'buffet-restaurant-in-mall-of-asia' => [
+        'changed' => '2026-12-23',
+        'checked' => 'December 2026',
+        'source' => 'Hours are from restaurant guides and can change, most of all on holidays. Call before you go.',
+        'nav' => 'The buffets',
+        'link_label' => 'Buffet restaurants in Mall of Asia, with hours',
+        'link_from' => ['mall-of-asia-where-to-eat', 'restaurant-in-mall-of-asia', 'japanese-restaurant-in-mall-of-asia', 'chinese-restaurant-in-mall-of-asia',
+            'filipino-restaurant-in-mall-of-asia', 'seafood-restaurant-in-moa'],
+        'sections' => [
+            [
+                'eyebrow' => 'Eat all you can',
+                'heading' => 'Which buffet restaurant in Mall of Asia should you choose?',
+                'intro' => 'Each buffet restaurant in Mall of Asia listed here is at SM By the Bay, on the seaside behind the mall. Choose Vikings or Buffet 101 for many cuisines, and Four Seasons for a buffet with hotpot. All three serve lunch and dinner, with a break in the afternoon.',
+                'table' => [
+                    'head' => ['Buffet', 'Style', 'Where', 'Usual hours'],
+                    'rows' => [
+                        ['Vikings', 'Many cuisines', 'Building B, SM By the Bay', 'Lunch 11 am to 2:30 pm, dinner 5:30 to 10 pm'],
+                        ['Four Seasons', 'Buffet with hotpot', 'Building E, SM By the Bay', 'Lunch 11 am to 2:30 pm, dinner 5:30 to 10 pm'],
+                        ['Buffet 101', 'Many cuisines', 'Building K, SM By the Bay', 'Lunch 11 am to 3 pm, dinner 5:30 to 10 pm'],
+                    ],
+                ],
+                'outro' => 'Vikings charges more on weekends and holidays than on weekdays. Ask each buffet for the rate of the day when you reserve.',
+                'links' => [
+                    'mall-of-asia-where-to-eat' => 'Where to eat in Mall of Asia: the main guide',
+                    'japanese-restaurant-in-mall-of-asia' => 'Japanese restaurants in Mall of Asia',
+                    'seafood-restaurant-in-moa' => 'Seafood restaurants in MOA',
+                ],
+            ],
+        ],
+        'faq' => [
+            'Where is Vikings in Mall of Asia?' => 'It is in Building B at SM By the Bay, on Seaside Boulevard, outside the main mall.',
+            'Do you need a reservation for a buffet in Mall of Asia?' => 'It is a good idea for dinner, weekends and holidays, when the buffets fill up. Call the restaurant before you leave.',
+        ],
+    ],
+
     'japanese-restaurant-in-mall-of-asia' => [
         'changed' => '2026-12-23',
         'checked' => 'December 2026',
@@ -109,7 +261,7 @@ return [
             [
                 'eyebrow' => 'The list',
                 'heading' => 'Which Japanese restaurants are in Mall of Asia?',
-                'intro' => 'A Japanese restaurant in Mall of Asia is easy to find: at least 14 are in the mall. Most are in the North Wing and the Entertainment Mall. Go to Ramen Nagi or Ippudo for ramen, Genki Sushi for sushi, Tenya for tempura and Yabu for katsu.',
+                'intro' => 'A Japanese restaurant in Mall of Asia is easy to find: at least 15 are in the mall. Most are in the North Wing and the Entertainment Mall. Go to Ramen Nagi or Ippudo for ramen, Genki Sushi for sushi, Tenya for tempura and Yabu for katsu.',
                 'table' => [
                     'head' => ['Restaurant', 'Where in the mall', 'Known for'],
                     'rows' => [
@@ -125,8 +277,9 @@ return [
                         ['Watami', 'Entertainment Mall, ground floor', 'Izakaya-style dishes'],
                         ['Yakiniku Like', 'Entertainment Mall, Level 2', 'Grilled meat'],
                         ['Tajimaya', 'Entertainment Mall, Level 2', 'Charcoal grill'],
-                        ['Ramen Nagi', 'Ask at the directory', 'Butao King and Black King ramen'],
-                        ['Hokkaido Ramen Santouka', 'Ask at the directory', 'Hokkaido-style ramen'],
+                        ['Ramen Nagi', 'Main Mall, Level 1 (one guide says South Wing)', 'Butao King and Black King ramen'],
+                        ['Hokkaido Ramen Santouka', 'Main Mall, Level 2', 'Hokkaido-style ramen'],
+                        ['Marugame Udon', 'Main Mall, Level 1', 'Udon and tempura'],
                     ],
                 ],
                 'outro' => 'Guides give the mall\'s usual hours as 10 am to 10 pm. A restaurant can close its kitchen earlier.',
@@ -143,7 +296,7 @@ return [
             ],
         ],
         'faq' => [
-            'Where can I eat ramen in Mall of Asia?' => 'Ramen Nagi, Ippudo, Hokkaido Ramen Santouka and Botejyu serve ramen in the mall. Ippudo and Botejyu are listed in the North Wing.',
+            'Where can I eat ramen in Mall of Asia?' => 'Ramen Nagi, Ippudo, Hokkaido Ramen Santouka and Botejyu serve ramen in the mall. Ippudo and Botejyu are listed in the North Wing, Ramen Nagi and Santouka in the Main Mall.',
             'Where is Genki Sushi in Mall of Asia?' => 'It is listed in the South Wing, on Level 1.',
             'Is there a Japanese buffet in Mall of Asia?' => 'The best-known buffet is Vikings at SM By the Bay. It serves many cuisines. Ask the restaurant which Japanese dishes are out that day.',
         ],
@@ -175,28 +328,34 @@ return [
             ],
             [
                 'eyebrow' => 'By the bay',
-                'heading' => 'Which restaurants are at the seaside in Mall of Asia?',
-                'intro' => 'The seaside restaurants are at SM By the Bay, the row of buildings along Seaside Boulevard behind the mall. Come before sunset, when the tables facing Manila Bay fill up.',
+                'heading' => 'Which restaurant in Mall of Asia seaside should you choose?',
+                'intro' => 'For a restaurant in Mall of Asia seaside, go to SM By the Bay, the row of buildings along Seaside Boulevard behind the mall. Choose Blackbeard\'s for seafood, Gilligan\'s for Filipino food and Vikings for a buffet. Come before sunset, when the tables facing Manila Bay fill up.',
                 'table' => [
                     'head' => ['Restaurant', 'Food', 'Where'],
                     'rows' => [
                         ['Vikings', 'Buffet', 'Building B, SM By the Bay'],
-                        ['Four Seasons', 'Buffet and hotpot', 'SM By the Bay'],
+                        ['Ocean Seafood Restaurant', 'Seafood', 'Building D, SM By the Bay'],
+                        ['Four Seasons', 'Buffet and hotpot', 'Building E, SM By the Bay'],
+                        ['Blackbeard\'s Seafood Island', 'Seafood, boodle feasts and Filipino grills', 'Building G, SM By the Bay'],
+                        ['Royal Indian Curry House', 'Indian', 'Building G, SM By the Bay'],
+                        ['Gilligan\'s', 'Filipino', 'Building H, SM By the Bay'],
+                        ['Buffet 101', 'Buffet', 'Building K, SM By the Bay'],
                         ['GEN Korean BBQ House', 'Korean barbecue', 'SM By the Bay'],
-                        ['Gilligan\'s', 'Filipino', 'SM By the Bay'],
                     ],
                 ],
+                'outro' => 'Note the building letter before you go: the restaurants are spread along the boulevard, not under one roof.',
                 'links' => ['restaurant-in-moa-seaside' => 'Restaurants at MOA Seaside', 'seafood-restaurant-in-moa' => 'Seafood restaurants in MOA'],
             ],
             [
                 'eyebrow' => 'Eat all you can',
                 'heading' => 'Where are the buffets in Mall of Asia?',
-                'intro' => 'The two buffets to look for are Vikings and Four Seasons, both at SM By the Bay. Vikings serves many cuisines. Four Seasons is a buffet with hotpot. Reserve for weekends and birthdays.',
+                'intro' => 'The three buffets to look for are Vikings, Four Seasons and Buffet 101, all at SM By the Bay. Vikings and Buffet 101 serve many cuisines. Four Seasons is a buffet with hotpot. Reserve for weekends and birthdays.',
                 'table' => [
                     'head' => ['Buffet', 'Style', 'Where'],
                     'rows' => [
                         ['Vikings', 'Many cuisines', 'Building B, SM By the Bay'],
-                        ['Four Seasons', 'Buffet with hotpot', 'SM By the Bay'],
+                        ['Four Seasons', 'Buffet with hotpot', 'Building E, SM By the Bay'],
+                        ['Buffet 101', 'Many cuisines', 'Building K, SM By the Bay'],
                     ],
                 ],
                 'links' => ['buffet-restaurant-in-mall-of-asia' => 'Buffet restaurants in Mall of Asia'],
@@ -625,6 +784,49 @@ return [
                     ['name' => 'By jeepney from Lipa or Batangas City', 'where' => 'Under an hour', 'text' => 'Jeepneys run regularly between Rosario and both cities. In town, tricycles are the usual way around and to Tombol Hill.'],
                 ],
             ],
+        ],
+    ],
+
+    'tourist-spots-in-lian-batangas' => [
+        'changed' => '2026-12-23',
+        'checked' => 'December 2026',
+        'nav' => 'About Lian',
+        'link_label' => 'Lian, Batangas: Matabungkay Beach and the town',
+        'link_from' => ['tourist-spots-in-batangas', 'tourist-spots-in-nasugbu-batangas', 'tourist-spots-in-tuy-batangas', 'tourist-spots-in-balayan-batangas',
+            'resort-in-nasugbu', 'resort-in-nasugbu-batangas', 'resort-in-calatagan', 'resort-in-calatagan-batangas'],
+        'facts_heading' => 'Quick Facts About Lian, Batangas',
+        'facts' => [
+            'Province' => 'Batangas, on the west coast',
+            'Known for' => 'Matabungkay Beach and its bamboo rafts',
+            'Population' => '56,788 (2024 census)',
+            'Barangays' => '19',
+            'Festival' => 'Balsa Festival, May',
+            'Town fiesta' => 'June 24, Saint John the Baptist',
+        ],
+        'sections' => [
+            [
+                'eyebrow' => 'About the town',
+                'heading' => 'Where is Lian, Batangas and what is it known for?',
+                'intro' => 'Lian, Batangas is a coastal town between Nasugbu and Calatagan, about 100 km from Manila or 2 to 3 hours by road. It is known for Matabungkay Beach, where you can rent a balsa, a floating bamboo raft with a shaded table and a grill.',
+                'table' => [
+                    'head' => ['Beach in Lian', 'Where', 'Good for'],
+                    'rows' => [
+                        ['Matabungkay Beach', 'Barangay Matabungkay', 'Families, raft rides and shallow water'],
+                        ['Matuod Beach', 'Sitio Matuod, Barangay Binubusan', 'A quieter stay or camping'],
+                        ['San Diego Beach', 'Barangay San Diego, near the town center', 'Long walks, close to the church and market'],
+                    ],
+                ],
+                'links' => [
+                    'tourist-spots-in-nasugbu-batangas' => 'Tourist spots in Nasugbu, the next town north',
+                    'resort-in-nasugbu' => 'Resorts in Nasugbu',
+                    'resort-in-calatagan' => 'Resorts in Calatagan',
+                    'tourist-spots-in-batangas' => 'Tourist spots in Batangas',
+                ],
+            ],
+        ],
+        'faq' => [
+            'What is Lian, Batangas known for?' => 'Matabungkay Beach and its balsa, the floating bamboo rafts you can rent for a day of swimming and grilling. The Balsa Festival in May celebrates them.',
+            'How far is Lian, Batangas from Manila?' => 'About 100 km, or 2 to 3 hours by bus or car depending on traffic.',
         ],
     ],
 

@@ -51,18 +51,43 @@ return [
     // ---- main guides ('h1_like': a pattern for the seeded headings the new one replaces) ----
     'restaurant-in-bgc' => [
         'from_like' => '~^$|^Restaurants? in BGC\b~i',
-        'title' => 'Best Restaurants in BGC: Where to Eat by Area and Cuisine',
-        'description' => 'Where to eat in BGC, Taguig: ten places with addresses, High Street, Filipino, Japanese and Chinese food, buffets, private rooms and 24-hour spots.',
+        'title' => 'Best Restaurants in BGC, Taguig: Filipino, Japanese, Buffets',
+        'description' => 'Where to eat in BGC, Taguig: ten places with addresses, Filipino restaurants, High Street, Japanese and Chinese food, buffets and 24-hour spots.',
         'h1_like' => '~^(Where to Find a Good )?Restaurants? in BGC\b~i',
-        'h1' => 'Best Restaurants in BGC',
+        // no comma in this heading: the guide reads "..., Name:" as the page's province
+        'h1' => 'Best Restaurants in BGC Taguig: Filipino Food and More',
+        'changed' => '2026-12-23',
+    ],
+    'restaurant-in-bgc-high-street' => [
+        'from_like' => '~^$|^Restaurants? in BGC High Street\b~i',
+        'title' => 'Restaurant in BGC High Street: Where to Eat by Building',
+        'description' => 'Restaurants in BGC High Street with the building and floor of each: Filipino, French, steak, dumplings, Japanese and a buffet, plus where to start.',
+        'h1_like' => '~^(Where to Find a Good )?Restaurants? in BGC High Street\b~i',
+        'h1' => 'Restaurant in BGC High Street: Where to Eat',
+        'changed' => '2026-12-23',
+    ],
+    'japanese-restaurant-in-megamall' => [
+        'from_like' => '~^$|^Japanese Restaurants? in (SM )?Megamall\b~i',
+        'title' => 'Japanese Restaurant in Megamall: 10 Places by Floor',
+        'description' => 'Ten Japanese restaurants in SM Megamall with the building and floor of each: ramen, katsu, udon, okonomiyaki, hotpot and set meals, plus group tips.',
+        'h1_like' => '~^(Where to Find a Good )?Japanese Restaurants? in (SM )?Megamall\b~i',
+        'h1' => 'Japanese Restaurant in Megamall: Where to Eat by Floor',
+        'changed' => '2026-12-23',
+    ],
+    'buffet-restaurant-in-mall-of-asia' => [
+        'from_like' => '~^$|^Buffet Restaurants? in (SM )?Mall of Asia\b~i',
+        'title' => 'Buffet Restaurant in Mall of Asia: Where to Eat All You Can',
+        'description' => 'Buffets in SM Mall of Asia: Vikings, Four Seasons and Buffet 101 at SM By the Bay, with the building, style and usual lunch and dinner hours of each.',
+        'h1_like' => '~^(Where to Find a Good )?Buffet Restaurants? in (SM )?Mall of Asia\b~i',
+        'h1' => 'Buffet Restaurant in Mall of Asia: Where to Go',
         'changed' => '2026-12-23',
     ],
     'japanese-restaurant-in-mall-of-asia' => [
         'from_like' => '~^$|^Japanese Restaurants? in (SM )?Mall of Asia\b~i',
-        'title' => 'Japanese Restaurants in Mall of Asia: List by Floor',
+        'title' => 'Japanese Restaurant in Mall of Asia: 15 Places by Floor',
         'description' => 'Japanese restaurants in SM Mall of Asia with the wing or floor and what each is known for: ramen, sushi, tempura, katsu and grills, plus tips for groups.',
         'h1_like' => '~^(Where to Find a Good )?Japanese Restaurants? in (SM )?Mall of Asia\b~i',
-        'h1' => 'Japanese Restaurants in Mall of Asia',
+        'h1' => 'Japanese Restaurant in Mall of Asia: Where to Eat by Floor',
         'changed' => '2026-12-23',
     ],
     'mall-of-asia-where-to-eat' => [
@@ -70,7 +95,7 @@ return [
         'title' => 'Best Restaurants in Mall of Asia: Where to Eat in MOA',
         'description' => 'Where to eat in SM Mall of Asia: seaside restaurants, buffets, affordable meals, steak, Chinese and Korean food, with where each one is in the mall.',
         'h1_like' => '~^(Where to Find a Good )?(SM )?Mall of Asia Where to Eat\b~i',
-        'h1' => 'Where to Eat in Mall of Asia',
+        'h1' => 'Best Restaurants in Mall of Asia: Where to Eat',
         'changed' => '2026-12-23',
     ],
     'beach-resorts-in-pangasinan' => [
@@ -102,6 +127,12 @@ return [
         'from' => ['Tourist Spots in Gapan, Nueva Ecija: Things to Do and Eat'],
         'title' => 'Gapan, Nueva Ecija Tourist Spots: Lumang Gapan and Basilica',
         'description' => 'See Gapan in half a day: the Divina Pastora basilica, the old houses of Lumang Gapan lit at night and the city plaza, plus the May 1 feast and bus tips.',
+        'changed' => '2026-12-23',
+    ],
+    'tourist-spots-in-lian-batangas' => [
+        'from_like' => '~^$|^Tourist Spots in Lian, Batangas(: Things to Do( and (Local Food|Eat))?)?$~i',
+        'title' => 'Lian, Batangas Tourist Spots: Matabungkay Beach and Rafts',
+        'description' => 'What to see in Lian, Batangas: Matabungkay Beach and its bamboo rafts, quieter Matuod and San Diego, the town church, quick facts and how to get there.',
         'changed' => '2026-12-23',
     ],
     'tourist-spots-in-tingloy-batangas' => [
