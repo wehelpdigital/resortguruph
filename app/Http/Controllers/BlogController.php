@@ -119,6 +119,9 @@ class BlogController extends Controller
                 ['name' => 'Blog', 'url' => route('blog.index')],
                 ['name' => $post->title, 'url' => route('blog.show', $post->slug)],
             ]));
+        // the post's "Frequently asked questions" section, only when the page shows content_html (no blocks)
+        $faqs = trim((string) $renderedBlocks) === '' ? \App\Support\BlogHtml::faqs($post->content_html) : [];
+        if ($faqs) $jsonld .= $schema->emit($schema->faqPage($faqs));
         return view('blog.show', compact('post', 'related', 'renderedBlocks', 'jsonld', 'comments', 'author', 'avgRating', 'ratingCount'));
     }
 

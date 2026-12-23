@@ -485,7 +485,7 @@
         function close(){panel.classList.add('hidden');input.setAttribute('aria-expanded','false');active=-1;}
         function row(it){
             var tp=TYPE[it.type]||{k:'pin',c:'#475569',bg:'#e2e8f0'};
-            var thumb=it.image?'<span class="rg-ns-ico" style="background:#f1f5f9"><img src="'+esc(it.image)+'" alt="" style="width:100%;height:100%;object-fit:cover;display:block"></span>':'<span class="rg-ns-ico" style="background:'+tp.bg+';color:'+tp.c+'">'+svgIcon(tp.k)+'</span>';
+            var thumb=it.image?'<span class="rg-ns-ico" style="background:#f1f5f9"><img src="'+esc(it.image)+'" alt="'+esc(it.label)+'" style="width:100%;height:100%;object-fit:cover;display:block"></span>':'<span class="rg-ns-ico" style="background:'+tp.bg+';color:'+tp.c+'">'+svgIcon(tp.k)+'</span>';
             return '<a href="'+esc(it.url)+'" class="rg-ns-item flex items-center gap-3 px-3 py-2 no-underline" role="option">'+thumb+'<span class="min-w-0 flex-1"><span class="block text-sm font-semibold text-slate-900 truncate">'+esc(it.label)+'</span>'+(it.sub?'<span class="block text-xs text-slate-500 truncate">'+esc(it.sub)+'</span>':'')+'</span></a>';
         }
         function render(res,q){

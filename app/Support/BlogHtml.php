@@ -95,6 +95,54 @@ class BlogHtml
         }
     }
 
+    /**
+     * The questions of a post's "Frequently asked questions" section (<h2 id="faq">, then each question as an h3
+     * with its answer below it) as [['question' => ..., 'answer' => plain text], ...]; [] without that section.
+     */
+    public static function faqs(?string $html): array
+    {
+        $html = (string) $html;
+        if (!preg_match('~<h2\b[^>]*\bid\s*=\s*["\']?faq\b~i', $html)) return [];
+
+        $doc = new DOMDocument();
+        $prev = libxml_use_internal_errors(true);
+        $ok = $doc->loadHTML('<?xml encoding="utf-8"?><div>' . $html . '</div>', LIBXML_HTML_NOIMPLIED | LIBXML_HTML_NODEFDTD);
+        libxml_clear_errors();
+        libxml_use_internal_errors($prev);
+        if (!$ok) return [];
+
+        $xp = new DOMXPath($doc);
+        $h2 = $xp->query('//h2[@id="faq"]')->item(0);
+        if (!$h2) return [];
+
+        // block ends become spaces, so list items and paragraphs do not run together
+        $text = function (string $s): string {
+            $s = preg_replace('~<br\b[^>]*>|</(?:p|li|ul|ol|div|tr|td|th|table|blockquote|h[4-6])>~i', '$0 ', $s) ?? $s;
+            return trim((string) preg_replace('~\s+~u', ' ', html_entity_decode(strip_tags($s), ENT_QUOTES | ENT_HTML5, 'UTF-8')));
+        };
+        $out = [];
+        foreach ($xp->query('following::h3', $h2) as $h3) {
+            // the section ends at the next h2
+            $section = $xp->query('preceding::h2[1]', $h3)->item(0);
+            if (!$section || !$section->isSameNode($h2)) break;
+            $answer = '';
+            for ($n = $h3->nextSibling; $n !== null; $n = $n->nextSibling) {
+                if ($n instanceof DOMElement) {
+                    $tag = strtolower($n->tagName);
+                    if (in_array($tag, ['h2', 'h3'], true) || $xp->query('.//h2|.//h3', $n)->length) break;
+                    if (in_array($tag, ['figure', 'style', 'script'], true)) continue;
+                } elseif (!$n instanceof DOMText) {
+                    continue;
+                }
+                $answer .= $doc->saveHTML($n);
+            }
+            $q = $text((string) $doc->saveHTML($h3));
+            $a = $text($answer);
+            if ($q !== '' && $a !== '') $out[] = ['question' => $q, 'answer' => $a];
+        }
+        return $out;
+    }
+
     // ------------------------------------------------------------------ flatten
 
     /** Flattens wrappers into a list of headings and content nodes (document order). */

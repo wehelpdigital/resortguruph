@@ -46,8 +46,17 @@ $antipolo = [
     'changed' => '2026-12-23',
     'links' => ['philippine-historical-markers/rizal/church-of-antipolo' => 'Antipolo Cathedral: its history and how to get there'],
 ];
+$leyteCapitol = [
+    'changed' => '2026-12-23',
+    'links' => ['philippine-historical-markers/leyte/capitol-building-of-the-philippines' => 'Leyte Provincial Capitol in Tacloban: its history and where it stands'],
+];
 
 return [
+    'tourist-spots-in-tacloban-leyte' => $leyteCapitol,
+    'tourist-spots-in-leyte' => $leyteCapitol,
+    'tourist-spots-in-palo-leyte' => $leyteCapitol,
+    'tourist-spots-in-dulag-leyte' => $leyteCapitol,
+
     'tourist-spots-in-malolos-bulacan' => $barasoain,
     'tourist-spots-in-bulacan' => $barasoain,
     'tourist-spots-in-plaridel-bulacan' => $barasoain,

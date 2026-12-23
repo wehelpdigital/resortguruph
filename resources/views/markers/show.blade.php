@@ -270,7 +270,7 @@
                 @foreach($near as $c)
                     <li>
                         <a class="mk-item" href="{{ $c['url'] }}">
-                            <span class="mk-item__img">@if($c['img']){!! Img::tag($c['img']['thumb'], '', ['sizes' => 'small']) !!}@else{!! $pinIcon !!}@endif</span>
+                            <span class="mk-item__img">@if($c['img']){!! Img::tag($c['img']['thumb'], $c['img']['alt'], ['sizes' => 'small']) !!}@else{!! $pinIcon !!}@endif</span>
                             <span class="mk-item__txt">
                                 <b>{{ HM::title($c['full'] ?? $c['o'], $c['w']) }}</b>
                                 <small>{{ implode(' · ', array_filter([$c['full'] ? HM::place($c['full']) : '', $c['o']['km'] < 1 ? round($c['o']['km'] * 1000 / 10) * 10 . ' m away' : number_format($c['o']['km'], $c['o']['km'] < 10 ? 1 : 0) . ' km away'])) }}</small>
