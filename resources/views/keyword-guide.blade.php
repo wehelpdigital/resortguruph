@@ -632,13 +632,6 @@
 </section>
 @endif
 
-{{-- hand-picked links to related guides (database/data/guide_extras.php, 'links') --}}
-@if($pageLinks = \App\Support\GuideExtras::links('guides', (string) $page->slug))
-<div class="pk-wrap pb-14 md:pb-20">
-    @include('partials.guide-links', ['guides' => $pageLinks, 'heading' => 'Guides that go with this one'])
-</div>
-@endif
-
 {{-- ============ KEEP EXPLORING ============ --}}
 @if($exploreHtml !== '' || $extHtml !== '' || $author)
 <section id="explore" class="gx-sec bg-sand-100 py-14 md:py-20">

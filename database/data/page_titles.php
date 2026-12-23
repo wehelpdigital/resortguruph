@@ -18,22 +18,6 @@ return [
             'title' => 'Restaurants in Eton Centris: {n} Places to Eat, Map Links',
             'description' => 'Where to eat in and around Eton Centris, Quezon City: North Park, Tong Yang, Ramen Kuroda, Romantic Baboy and Zubuchon, with a map link for each.',
         ],
-        'restaurant-in-bgc' => [
-            'title' => 'Best Restaurants in BGC: Where to Eat, by Area and Cuisine',
-            'description' => 'Ten restaurants in BGC to start with and where each one is, then High Street, Filipino, Japanese, Chinese, buffets and private rooms.',
-        ],
-        'japanese-restaurant-in-mall-of-asia' => [
-            'title' => 'Japanese Restaurants in Mall of Asia: Ramen, Sushi, Katsu',
-            'description' => 'Japanese restaurants in SM Mall of Asia: what each one serves, which part of the mall it is in, and where to go with a group or for a buffet.',
-        ],
-        'mall-of-asia-where-to-eat' => [
-            'title' => 'Where to Eat in Mall of Asia: Buffet, Seaside, Steak, Korean',
-            'description' => 'Where to eat in SM Mall of Asia: first picks, seaside tables, buffets, quick meals, steak, Chinese and Korean food, and where to find them.',
-        ],
-        'beach-resorts-in-pangasinan' => [
-            'title' => 'Beach Resorts in Pangasinan: Where to Stay, Town by Town',
-            'description' => 'Beach resorts in Lingayen, Bolinao, Dasol and Alaminos, Pangasinan: the sand, pools, travel time from Manila and Hundred Islands day trips.',
-        ],
         // heading only: the stored one and the one to show
         'where-to-eat-ayala-malls-manila-bay' => ['h1' => ['Best Places to Eat in Ayala Malls Manila Bay', 'Where to Eat in Ayala Malls Manila Bay']],
         'tourist-spots-in-tingloy-batangas' => ['title' => 'Tingloy Batangas: Masasa Beach and Other Tourist Spots'],

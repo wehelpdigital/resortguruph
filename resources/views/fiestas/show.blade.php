@@ -40,9 +40,9 @@
             </div>
             {{-- the town and province guides of the festival's place (App\Support\GuideLinks) --}}
             @include('partials.guide-links', [
-                'guides' => array_merge(\App\Support\GuideLinks::forPlace($fiesta->city_or_town, $fiesta->province), $stayLinks = \App\Support\GuideExtras::links('fiestas', (string) $fiesta->slug)),
+                'guides' => \App\Support\GuideLinks::forPlace($fiesta->city_or_town, $fiesta->province),
                 'heading' => 'Make a trip of it',
-                'intro' => $stayLinks ? 'Our guides to the area: what to see, local food, how to get there and where to stay.' : 'Our guides to the town and province: tourist spots, local food and how to get there.',
+                'intro' => 'Our guides to the town and province: tourist spots, local food and how to get there.',
             ])
             <div class="xl:hidden">
                 @include('partials.social-share', ['url' => route('fiestas.show', $fiesta->slug), 'title' => $fiesta->name])
