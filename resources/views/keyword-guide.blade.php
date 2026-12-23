@@ -106,6 +106,9 @@
     if (!empty($map['embed_url'])) $streamHtml = trim((string) preg_replace('~(<div class="my-6">\s*)?<section class="gh-map not-prose">.*?</section>(\s*</div>)?~s', '', $streamHtml));
     $faqBlock = $first('faq')['payload'] ?? null;
     $faqItems = $of(['faq'])->flatMap(fn ($p) => $p['payload']['items'] ?? [])->filter(fn ($i) => !empty($i['question']))->values()->all();
+    // a hand-written section and its questions, for the guides that have one (database/data/guide_extras.php)
+    $extra = \App\Support\GuideExtras::forPage((string) $page->slug);
+    $faqItems = array_merge($faqItems, \App\Support\GuideExtras::faqs((string) $page->slug, $faqItems));
     $author = $first('author')['payload'] ?? null;
 
     // the "we recommend" band shows only with real picks; with none, the page's own owner invite
@@ -188,6 +191,7 @@
     $todoLabel = ($showAttrGrid || $spotsHtml !== '' || $advHtml !== '') ? ($spotsFirst ? 'Tourist spots' : 'Things to do') : null;
     $nav = array_filter([
         'stay-top' => $stayFirst ? $stayLabel : null,
+        ($extra['id'] ?? 'extra') => $extra['nav'] ?? null,
         'overview' => 'Overview',
         'nearby' => !empty($bizRecs) ? 'Recommended' : null,
     ] + ($spotsFirst ? ['todo' => $todoLabel] : []) + [
@@ -261,7 +265,14 @@
 @if($stayFirst)
 <section id="stay-top" class="gx-sec gx-stay gx-stay--top py-10 md:py-14">
     <div class="pk-wrap gx-blocks">{!! $stayHtml !== '' ? $stayHtml : $placesHtml !!}</div>
+    @if(\App\Support\GuideExtras::linksAirbnb((string) $page->slug))
+        <div class="pk-wrap"><p style="margin-top:1.25rem;color:#475569">Staying the night? See the <a href="{{ url('/airbnb-in-manila') }}#areas" style="font-weight:700;color:#13669c;text-decoration:underline">best areas to book an Airbnb in Manila</a>.</p></div>
+    @endif
 </section>
+@endif
+
+@if($extra)
+@include('partials.guide-extra', ['x' => $extra])
 @endif
 
 {{-- ============ OVERVIEW ============ --}}

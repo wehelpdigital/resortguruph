@@ -22,6 +22,22 @@ class RgSeoPage extends Model
         'wwww_json' => 'array',
     ];
 
+    /** Pages merged into another one (database/data/redirects.php) answer with a 301: no list or sitemap links them. */
+    protected static function booted(): void
+    {
+        static::addGlobalScope('notMerged', function ($query) {
+            $query->whereNotIn($query->getModel()->qualifyColumn('slug'), array_map('strval', array_keys(\App\Support\Redirects::map())));
+        });
+    }
+
+    /** A canonical that names a merged page follows its redirect; one that comes back to this page is none. */
+    public function getCanonicalUrlAttribute($value)
+    {
+        $to = \App\Support\Redirects::target((string) parse_url((string) $value, PHP_URL_PATH));
+        if ($to === null) return $value;
+        return trim($to, '/') === $this->slug ? null : $to;
+    }
+
     public function keyword()
     {
         return $this->belongsTo(RgKeyword::class, 'keyword_id');
