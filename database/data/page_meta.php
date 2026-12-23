@@ -13,6 +13,8 @@ return [
     'terms' => ['changed' => '2026-12-23'],
     'list-your-business' => ['changed' => '2026-12-23'],
     'hundred-islands-alaminos-pangasinan' => ['changed' => '2026-12-23'],
+    'tourist-spots-in-baguio' => ['changed' => '2026-12-23'],
+    'tagaytay-picnic-grove' => ['changed' => '2026-12-23'],
 
     // ---- festivals ----
     'fiestas/giant-lantern-festival' => [
@@ -153,6 +155,13 @@ return [
     ],
 
     // ---- town guides ----
+    // the page for "tourist spots in baguio city" is /tourist-spots-in-baguio, so this title says what else the town guide has
+    'tourist-spots-in-baguio-city-benguet' => [
+        'from_like' => '~^$|^Tourist Spots in Baguio City, Benguet(: Things to Do( and (Local Food|Eat))?)?$~i',
+        'title' => 'Baguio City, Benguet Guide: History, Food and Festivals',
+        'description' => 'About Baguio City, Benguet: how the Summer Capital began, local food and pasalubong, Panagbenga and other festivals, and the places to see in the city.',
+        'changed' => '2026-12-23',
+    ],
     'tourist-spots-in-gapan-nueva-ecija' => [
         'from' => ['Tourist Spots in Gapan, Nueva Ecija: Things to Do and Eat'],
         'title' => 'Gapan, Nueva Ecija Tourist Spots: Lumang Gapan and Basilica',

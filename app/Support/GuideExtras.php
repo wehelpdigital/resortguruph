@@ -12,7 +12,7 @@ use Illuminate\Support\Carbon;
 final class GuideExtras
 {
     /** Guides that are a view with a route of their own, not a page in the database: always live. */
-    private const VIEW_PAGES = ['hundred-islands-alaminos-pangasinan'];
+    private const VIEW_PAGES = ['hundred-islands-alaminos-pangasinan', 'tourist-spots-in-baguio', 'tagaytay-picnic-grove'];
 
     private static ?array $map = null;
     private static ?array $links = null;

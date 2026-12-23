@@ -22,6 +22,14 @@ $alaminos = [
         'resort-in-alaminos-pangasinan' => 'Resorts in Alaminos, near the Hundred Islands',
     ],
 ];
+$baguio = [
+    'changed' => '2026-12-23',
+    'links' => ['tourist-spots-in-baguio' => 'Tourist spots in Baguio City: hours, fees and a 2-day itinerary'],
+];
+$picnic = [
+    'changed' => '2026-12-23',
+    'links' => ['tagaytay-picnic-grove' => 'Tagaytay Picnic Grove: fees, hours and how to get there'],
+];
 $pili = [
     'changed' => '2026-12-23',
     'links' => [
@@ -41,6 +49,18 @@ return [
     'resort-in-alaminos-pangasinan' => $hundred,
     'beach-resort-in-alaminos-pangasinan' => $hundred,
     'restaurant-in-alaminos-pangasinan' => $hundred,
+
+    'tourist-spots-in-baguio-city-benguet' => $baguio,
+    'tourist-spots-in-benguet' => $baguio,
+    'tourist-spots-in-la-trinidad-benguet' => $baguio,
+    'restaurant-in-baguio' => $baguio,
+    'filipino-restaurant-in-baguio' => $baguio,
+
+    'tourist-spots-in-tagaytay-city-cavite' => $picnic,
+    'tourist-spots-in-cavite' => $picnic,
+    'restaurant-in-tagaytay' => $picnic,
+    'restaurant-in-tagaytay-with-view' => $picnic,
+    'resort-in-tagaytay' => $picnic,
 
     'tourist-spots-in-apayao' => $apayao,
     'fiestas/lapat-festival' => $apayao,

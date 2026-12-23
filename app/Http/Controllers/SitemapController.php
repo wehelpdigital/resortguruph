@@ -13,7 +13,7 @@ class SitemapController extends Controller
 {
     public function index()
     {
-        $xml = Cache::remember('rg.sitemap.v23.' . request()->getHost(), 3600, function () {
+        $xml = Cache::remember('rg.sitemap.v24.' . request()->getHost(), 3600, function () {
             $guideImages = $this->guideImages();
             $photo = fn ($path) => ($path = trim((string) $path)) !== '' && \App\Support\GuideHtml::usable($p = preg_match('~^(https?:)?//|^/~', $path) ? $path : '/storage/' . ltrim($path, '/')) ? [\App\Support\Img::absolute($p)] : [];
             // lastmod only where the date is real: the newest edit of what a listing page shows, a static
@@ -48,6 +48,10 @@ class SitemapController extends Controller
                 ['loc' => route('business.inquiry'), 'lastmod' => \App\Support\PageMeta::lastmod('list-your-business', null), 'priority' => '0.3'],
                 ['loc' => route('guide.hundred-islands'), 'lastmod' => \App\Support\PageMeta::lastmod('hundred-islands-alaminos-pangasinan', null), 'priority' => '0.8',
                     'images' => $photo('rg-media/spots/alaminos-hundred-islands-hundred-islands-national-park.jpg')],
+                ['loc' => route('guide.baguio'), 'lastmod' => \App\Support\PageMeta::lastmod('tourist-spots-in-baguio', null), 'priority' => '0.8',
+                    'images' => $photo('rg-media/places/burnham-park-baguio-city.jpg')],
+                ['loc' => route('guide.picnic-grove'), 'lastmod' => \App\Support\PageMeta::lastmod('tagaytay-picnic-grove', null), 'priority' => '0.8',
+                    'images' => $photo('rg-media/places/picnic-grove-tagaytay-city.jpg')],
                 ['loc' => route('about.logo'), 'lastmod' => null, 'priority' => '0.2'],
                 ['loc' => route('sitemap.page'), 'lastmod' => null, 'priority' => '0.2'],
             ];
@@ -288,7 +292,7 @@ class SitemapController extends Controller
      */
     public function page()
     {
-        $sections = Cache::remember('rg.sitemap.page.v8', 3600, function () {
+        $sections = Cache::remember('rg.sitemap.page.v9', 3600, function () {
             $sections = [];
 
             $sections[] = ['group' => 'Explore', 'title' => 'Main pages', 'links' => [
@@ -305,6 +309,8 @@ class SitemapController extends Controller
                 ['label' => 'Historical Markers', 'url' => route('markers.index')],
                 ['label' => 'Philippine Heroes', 'url' => route('heroes.index')],
                 ['label' => 'Hundred Islands Guide', 'url' => route('guide.hundred-islands')],
+                ['label' => 'Tourist Spots in Baguio City', 'url' => route('guide.baguio')],
+                ['label' => 'Tagaytay Picnic Grove Guide', 'url' => route('guide.picnic-grove')],
                 ['label' => 'Blog', 'url' => route('blog.index')],
             ]];
 

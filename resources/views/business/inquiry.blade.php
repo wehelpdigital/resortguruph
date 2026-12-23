@@ -4,6 +4,30 @@
 @section('title') List Your Business | {{ $siteName }} @endsection
 @section('meta_description') Run a resort, hotel, restaurant or tour in the Philippines? Tell us about your business and our team will get in touch about listing it on our town guides. @endsection
 @section('canonical', route('business.inquiry'))
+@section('jsonld')
+@php
+    $biSg = app(\App\Services\SchemaGenerator::class);
+    $biPage = [
+        "\x40context" => 'https://schema.org',
+        '@type' => 'WebPage',
+        'name' => 'List your business',
+        'description' => 'Run a resort, hotel, restaurant or tour in the Philippines? Tell us about your business and our team will get in touch about listing it on our town guides.',
+        'url' => route('business.inquiry'),
+        'inLanguage' => 'en-PH',
+        'isPartOf' => $biSg->websiteRef(),
+        'publisher' => $biSg->publisher(),
+    ];
+    // the same questions and answers as the text under the form: change both together
+    $biFaq = [
+        ['question' => 'Which businesses can be listed?', 'answer' => 'Any business in the Philippines that travelers can stay at, eat at, book, ride with or buy from: resorts, hotels, inns, homestays and vacation rentals, restaurants and cafes, tour and activity operators, transport and travel services, and pasalubong and souvenir shops.'],
+        ['question' => 'How much does it cost to list a business?', 'answer' => 'Nothing. Sending the form is free and getting listed is free. The form does not ask for a card or a payment.'],
+        ['question' => 'Where will travelers see your business?', 'answer' => 'On the guides for your town and nearby places, next to the tourist spots, food and festivals people are already reading about.'],
+    ];
+@endphp
+{!! $biSg->emit($biPage) !!}
+{!! $biSg->emit($biSg->breadcrumb([['name' => 'Home', 'url' => url('/')], ['name' => 'List your business', 'url' => route('business.inquiry')]])) !!}
+{!! $biSg->emit($biSg->faqPage($biFaq)) !!}
+@endsection
 
 @section('content')
 @php

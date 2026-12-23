@@ -335,6 +335,9 @@ Route::get('/fiestas/{fiesta:slug}',
 
 // Hundred Islands guide: a hand-written page (resources/views/guides/hundred-islands.blade.php)
 Route::view('/hundred-islands-alaminos-pangasinan', 'guides.hundred-islands')->name('guide.hundred-islands');
+// Baguio and Tagaytay Picnic Grove: hand-written pages too (resources/views/guides)
+Route::view('/tourist-spots-in-baguio', 'guides.tourist-spots-in-baguio')->name('guide.baguio');
+Route::view('/tagaytay-picnic-grove', 'guides.tagaytay-picnic-grove')->name('guide.picnic-grove');
 
 // ============ KEYWORD PAGE CATCH-ALL (must be LAST) ============
 Route::get('/{page:slug}', [KeywordPageController::class, 'show'])->name('keyword.show')
