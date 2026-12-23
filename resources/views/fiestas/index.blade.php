@@ -120,24 +120,33 @@
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5{{ $regionRows->count() === 1 ? ' fz-one' : '' }}">
-{{-- over 500 cards: short class names (styles at the end of this file), icons from CSS and no indentation keep the page under 1 MB --}}
-@foreach($regionRows as $fiesta)
-@php $cov = $fiesta->coverUrl(); $cov = $cov !== '' && \App\Support\GuideHtml::claim($cov) ? $cov : ''; $fzTone = ($fzTone ?? -1) + ($cov === '' ? 1 : 0); @endphp
-<a href="{{ route('fiestas.show', $fiesta->slug) }}" class="group fz-card" data-month="{{ (int) $fiesta->month }}"><span class="fz-img{{ $cov !== '' ? '' : ' gh-ph gh-ph--' . ($fzTone % 4) }}">
-@if($cov === '')
-<span class="gh-ph__icon fz-star" aria-hidden="true"></span>
-@else
-<img{!! \App\Support\Img::attrs($cov, ['sizes' => 'third']) !!} alt="{{ $fiesta->name }}{{ ($fiesta->city_or_town ?: $fiesta->province) ? ', ' . ($fiesta->city_or_town ?: $fiesta->province) : '' }}">
-@endif
-<span class="fz-mon">{{ \App\Models\RgFiesta::MONTH_LABELS[(int) $fiesta->month] ?? 'Movable' }}</span></span><span class="fz-body"><span class="fz-place">{{ ($fiesta->city_or_town ?? 'Philippines') . ($fiesta->province ? ', ' . $fiesta->province : '') }}</span><span class="fz-name">{{ $fiesta->name }}</span>
-@if($fiesta->summary)
-<span class="fz-sum">{{ $fiesta->summary }}</span>
-@endif
-@if($fiesta->date_label)
-<span class="fz-date">{{ \Illuminate\Support\Str::limit($fiesta->date_label, 60) }}</span>
-@endif
-</span></a>
-@endforeach
+                @foreach($regionRows as $fiesta)
+                    <a href="{{ route('fiestas.show', $fiesta->slug) }}" data-fz-card data-month="{{ (int) $fiesta->month }}"
+                       class="group flex flex-col rounded-[1.25rem] border border-slate-200 bg-white overflow-hidden hover:shadow-xl hover:-translate-y-1 hover:border-slate-300 transition duration-300">
+                        @php $cov = $fiesta->coverUrl(); $cov = $cov !== '' && \App\Support\GuideHtml::claim($cov) ? $cov : ''; $fzTone = ($fzTone ?? -1) + ($cov === '' ? 1 : 0); @endphp
+                        <span class="relative block aspect-[16/10] overflow-hidden {{ $cov !== '' ? 'bg-gradient-to-br from-amber-50 via-rose-50 to-sky-50' : 'gh-ph gh-ph--' . ($fzTone % 4) }}">
+                            @if($cov === '')
+                                <span class="gh-ph__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg></span>
+                            @else
+                                <img{!! \App\Support\Img::attrs($cov, ['sizes' => 'third']) !!} alt="{{ $fiesta->name }}{{ ($fiesta->city_or_town ?: $fiesta->province) ? ', ' . ($fiesta->city_or_town ?: $fiesta->province) : '' }}" class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-105">
+                            @endif
+                            <span class="absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-white/95 px-2.5 py-1 text-[11px] font-bold text-ink-900 shadow-sm">
+                                <svg class="w-3.5 h-3.5 text-coral-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
+                                {{ \App\Models\RgFiesta::MONTH_LABELS[(int) $fiesta->month] ?? 'Movable' }}
+                            </span>
+                        </span>
+                        <span class="flex-1 flex flex-col p-5">
+                            <span class="text-xs font-semibold text-slate-500">{{ $fiesta->city_or_town ?? 'Philippines' }}@if($fiesta->province), {{ $fiesta->province }}@endif</span>
+                            <span class="mt-1 font-display font-extrabold text-lg text-ink-900 leading-snug group-hover:text-brand-700 transition">{{ $fiesta->name }}</span>
+                            @if($fiesta->summary)
+                                <span class="mt-2 text-sm text-slate-600 leading-relaxed line-clamp-3">{{ $fiesta->summary }}</span>
+                            @endif
+                            @if($fiesta->date_label)
+                                <span class="mt-auto pt-4 text-xs font-semibold text-coral-600">{{ \Illuminate\Support\Str::limit($fiesta->date_label, 60) }}</span>
+                            @endif
+                        </span>
+                    </a>
+                @endforeach
             </div>
         </section>
         {{-- ad: after every second region (hidden while a month filter is on, see the script below) --}}
@@ -178,7 +187,7 @@
             pills.forEach(function (q) { q.classList.toggle('is-on', q === p); });
             document.querySelectorAll('[data-fz-region]').forEach(function (sec) {
                 var n = 0;
-                sec.querySelectorAll('.fz-card').forEach(function (c) { var on = m === '0' || c.getAttribute('data-month') === m; c.style.display = on ? '' : 'none'; if (on) n++; });
+                sec.querySelectorAll('[data-fz-card]').forEach(function (c) { var on = m === '0' || c.getAttribute('data-month') === m; c.style.display = on ? '' : 'none'; if (on) n++; });
                 sec.style.display = n ? '' : 'none';
                 var cnt = sec.querySelector('[data-fz-count]'); if (cnt) cnt.textContent = n;
                 shown += n;
@@ -218,20 +227,6 @@
 
 @push('head')
 <style>
-    /* the festival cards */
-    .fz-card { display: flex; flex-direction: column; border: 1px solid #e2e8f0; border-radius: 1.25rem; background: #fff; overflow: hidden; transition: transform .3s, box-shadow .3s, border-color .3s; }
-    .fz-card:hover { transform: translateY(-.25rem); border-color: #cbd5e1; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1); }
-    .fz-img { position: relative; display: block; aspect-ratio: 16 / 10; overflow: hidden; background: linear-gradient(to bottom right, #fffbeb, #f9ebea, #f0f9ff); }
-    .fz-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-    .fz-star::before { content: ""; width: 1.3rem; height: 1.3rem; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z'/%3E%3C/svg%3E") center / contain no-repeat; }
-    .fz-mon { position: absolute; top: .75rem; left: .75rem; display: inline-flex; align-items: center; gap: .375rem; padding: .25rem .625rem; border-radius: 999px; background: rgba(255, 255, 255, .95); font-size: 11px; font-weight: 700; color: #0b1b2b; box-shadow: 0 1px 2px rgba(0, 0, 0, .05); }
-    .fz-mon::before { content: ""; width: .875rem; height: .875rem; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ef5b3a' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='16' rx='2'/%3E%3Cpath d='M16 3v4M8 3v4M3 10h18'/%3E%3C/svg%3E") center / contain no-repeat; }
-    .fz-body { flex: 1 1 0%; display: flex; flex-direction: column; padding: 1.25rem; }
-    .fz-place { font-size: .75rem; line-height: 1rem; font-weight: 600; color: #64748b; }
-    .fz-name { margin-top: .25rem; font-family: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui; font-size: 1.125rem; line-height: 1.375; font-weight: 800; color: #0b1b2b; transition: color .15s; }
-    .fz-card:hover .fz-name { color: #11527f; }
-    .fz-sum { margin-top: .5rem; font-size: .875rem; line-height: 1.625; color: #475569; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
-    .fz-date { margin-top: auto; padding-top: 1rem; font-size: .75rem; line-height: 1rem; font-weight: 600; color: #d9432a; }
     /* a region with one fiesta: one wide card, photo beside the text, instead of two empty columns */
     @media (min-width: 640px) {
         .fz-one { grid-template-columns: minmax(0, 1fr) !important; }
