@@ -37,6 +37,7 @@ Route::get('/food-trip', [FoodTripController::class, 'index'])->name('food-trip.
 // While the account features are hidden (launch phase 1, App\Support\Phase) the trip-planner page
 // sends visitors to the destinations and the partner page to the business inquiry form.
 Route::get('/create-your-adventure', fn () => \App\Support\Phase::accountsOpen() ? view('landing.create-adventure') : redirect()->route('destinations.index'))->name('create-your-adventure');
+Route::redirect('/planner', '/create-your-adventure', 301);
 Route::get('/become-a-partner', [\App\Http\Controllers\PartnerPageController::class, 'index'])->name('become-a-partner');
 // "List your business": business owners leave their details; stored here and forwarded to the btc-check admin
 Route::get('/list-your-business', [\App\Http\Controllers\BusinessInquiryController::class, 'create'])->name('business.inquiry');

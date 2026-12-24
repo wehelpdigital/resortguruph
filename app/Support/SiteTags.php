@@ -19,7 +19,7 @@ use App\Models\RgSetting;
  *
  * Tracking (everything but the verification tags) loads only in production (or with
  * RG_ANALYTICS_EVERYWHERE=true), when analytics_enabled is on, and never on private, preview or
- * live-editor (?_lt=) requests. IDs that do not have the provider's format are ignored.
+ * live-editor (?_lt=) requests; the sign-in and member pages get GA4 alone (memberGtag()). IDs that do not have the provider's format are ignored.
  */
 final class SiteTags
 {
@@ -33,6 +33,12 @@ final class SiteTags
     ];
 
     public const FILE_NAME = '~^[A-Za-z0-9][A-Za-z0-9_.-]{0,120}\.(html|txt|xml)$~';
+
+    /** Private paths that still send a GA4 page view (not the admin, nor links that carry a secret token). */
+    private const MEMBER_PATHS = ['login', 'register', 'password/reset', 'dashboard', 'dashboard/*'];
+
+    /** The site's GA4 id, for the member pages when the analytics_ga4_id setting holds none. */
+    private const GA4_DEFAULT = 'G-QJF3FHEB5Z';
 
     public static function setting(string $key): string
     {
@@ -84,15 +90,38 @@ final class SiteTags
         return implode("\n    ", array_unique($html));
     }
 
-    /** Whether tracking code may load on this request. */
-    public static function trackingOn(): bool
+    /** Tracking is switched on for the site and this is not a live-editor or heatmap view. */
+    private static function enabled(): bool
     {
         if (!app()->environment('production') && !config('rg.analytics_everywhere')) return false;
         $enabled = RgSetting::get('analytics_enabled', null);
         if ($enabled !== null && !$enabled) return false;
-        $req = request();
-        if ($req->has('_lt') || $req->has('_hm') || $req->is(...Phase::PRIVATE_PATHS)) return false;
-        return true;
+        return !request()->has('_lt') && !request()->has('_hm');
+    }
+
+    /** Whether tracking code may load on this request. */
+    public static function trackingOn(): bool
+    {
+        return self::enabled() && !request()->is(...Phase::PRIVATE_PATHS);
+    }
+
+    /**
+     * GA4 alone (no Tag Manager, Clarity, Pixel or extra code) on the sign-in and member pages, so their
+     * page views are counted. Text a member typed (the title of a trip or business) and the token and email
+     * of a password reset link in the referrer are not sent; on dashboard pages rg-bh.js forwards nothing (RGBH.p).
+     */
+    private static function memberGtag(): string
+    {
+        if (!self::enabled() || !request()->is(...self::MEMBER_PATHS)) return '';
+        $id = collect(self::gtagIds())->first(fn ($i) => str_starts_with($i, 'G-')) ?? self::GA4_DEFAULT;
+        $params = ['content_group' => Behavior::pageType()];
+        if (request()->routeIs('dashboard.trips.show')) $params['page_title'] = 'Trip';
+        elseif (request()->routeIs('dashboard.businesses.edit')) $params['page_title'] = 'Edit business';
+        elseif (request()->routeIs('dashboard.businesses.placements')) $params['page_title'] = 'Placements';
+        return '<script async src="https://www.googletagmanager.com/gtag/js?id=' . e($id) . '"></script>'
+            . "\n    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());"
+            . '(function(p){if(document.referrer.indexOf("/password/reset/")>-1)p.page_referrer=location.origin+"/password/reset";'
+            . "gtag('config'," . json_encode($id) . ',p);})(' . json_encode($params, JSON_HEX_TAG) . ');</script>';
     }
 
     /** gtag IDs: G- (GA4), AW- (Google Ads), DC- (Floodlight); also found inside a pasted gtag snippet. */
@@ -126,7 +155,7 @@ final class SiteTags
 
     public static function headScripts(): string
     {
-        if (!self::trackingOn()) return '';
+        if (!self::trackingOn()) return self::memberGtag();
         $out = [];
         if ($ids = self::gtagIds()) {
             // content_group: the page type (guide, blog, fiesta, history...), so GA4 can report by kind of page

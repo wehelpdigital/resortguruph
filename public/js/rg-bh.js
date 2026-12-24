@@ -7,7 +7,8 @@
  * 15 engaged seconds and when the page is hidden. No cookies: a random visitor id in local storage,
  * a visit ends after 30 idle minutes. ?rg_notrack=1 stops it for this browser (?rg_notrack=0: back on).
  *
- * The actions also go to GA4 (gtag), Tag Manager (dataLayer) and Clarity when those are on the page.
+ * The actions also go to GA4 (gtag), Tag Manager (dataLayer) and Clarity when those are on the page,
+ * except on member pages (RGBH.p).
  * window.rgTrack(name, label, value) records an action from any script.
  *
  * window.RGBH_LIB (sections, pathOf, resolve) is shared with rg-bh-heat.js, the heatmap view.
@@ -82,6 +83,8 @@
     var evQ = [], flushSoon = null, recording = false;
 
     function forward(name, label, value) {
+        // member pages: headings and labels can hold a name or a trip's text, so they stay first-party
+        if (C.p) return;
         try {
             var p = { label: label, page_type: C.k };
             if (value != null) p.value = value;

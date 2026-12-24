@@ -24,7 +24,7 @@ final class Behavior
     public const TABLES = ['rg_bh_sessions', 'rg_bh_views', 'rg_bh_clicks', 'rg_bh_events'];
 
     /** Collector and heatmap script versions (bump with the files). */
-    public const VERSION = 1;
+    public const VERSION = 2;
 
     /** route name pattern => page type, first match wins */
     private const TYPES = [
@@ -103,7 +103,7 @@ final class Behavior
             $cfg['hm'] = 1;
         } elseif (self::collecting()) {
             $cfg['u'] = '/bh/c';
-            // member pages: clicks are kept without the clicked text
+            // member pages: clicks are kept without the clicked text, and nothing is forwarded to GA4
             if ($req->is('dashboard', 'dashboard/*', 'trip/*')) $cfg['p'] = 1;
         }
         $v = self::VERSION . '.' . self::fileTime('js/rg-bh.js');

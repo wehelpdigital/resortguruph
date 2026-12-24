@@ -39,6 +39,8 @@
         }
         #dashBackdrop { transition: opacity .25s ease; }
     </style>
+    {{-- Google Analytics page view (App\Support\SiteTags): before anything that sends an event --}}
+    {!! \App\Support\SiteTags::headScripts() !!}
     @stack('head')
     {{-- visitor behavior (first-party, App\Support\Behavior): the trip planner funnel; member pages keep no clicked text --}}
     {!! \App\Support\Behavior::tags() !!}
