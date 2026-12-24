@@ -194,7 +194,7 @@ class SitemapController extends Controller
             RgBlogPost::where('status', 'published')->orderBy('id')->each(function ($p) use (&$urls, $photo) {
                 $urls[] = [
                     'loc' => route('blog.show', $p->slug),
-                    'lastmod' => optional($p->updated_at)->toAtomString(),
+                    'lastmod' => \App\Support\PageMeta::lastmod('blog/' . $p->slug, $p->updated_at),
                     'priority' => '0.5',
                     'images' => $photo($p->cover_path),
                 ];

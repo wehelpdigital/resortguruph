@@ -108,11 +108,11 @@ return [
     ],
     'japanese-restaurant-in-mall-of-asia' => [
         'from_like' => '~^$|^Japanese Restaurants? in (SM )?Mall of Asia\b~i',
-        'title' => 'Japanese Restaurant in Mall of Asia: 15 Places by Floor',
+        'title' => 'Japanese Restaurants in Mall of Asia: 15 Places by Floor',
         'description' => 'Japanese restaurants in SM Mall of Asia with the wing or floor and what each is known for: ramen, sushi, tempura, katsu and grills, plus tips for groups.',
         'h1_like' => '~^(Where to Find a Good )?Japanese Restaurants? in (SM )?Mall of Asia\b~i',
-        'h1' => 'Japanese Restaurant in Mall of Asia: Where to Eat by Floor',
-        'changed' => '2026-12-23',
+        'h1' => 'Japanese Restaurants in Mall of Asia: Where to Eat by Floor',
+        'changed' => '2026-12-24',
     ],
     'mall-of-asia-where-to-eat' => [
         'from_like' => '~^$|^(SM )?Mall of Asia Where to Eat\b~i',

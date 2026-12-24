@@ -17,7 +17,7 @@ $mapped = 'Restaurant names are from OpenStreetMap, as mapped in and around the 
 return [
     // ---- main food guides ----
     'restaurant-in-bgc' => [
-        'changed' => '2026-12-23',
+        'changed' => '2026-12-24',
         'checked' => 'December 2026',
         'source' => 'Tenants and hours change, so call before you go.',
         'nav' => 'Ten to try',
@@ -29,26 +29,26 @@ return [
             [
                 'eyebrow' => 'Ten to start with',
                 'heading' => 'What is the best restaurant in BGC?',
-                'intro' => 'The best restaurant in BGC depends on what you want to eat. For Filipino food, try Manam, Locavore or Lore. For Chinese, Canton Road. For steak, Smith & Wollensky. For a hotel buffet, High Street Cafe. These ten are a starting list in no order, each with its address.',
+                'intro' => 'The best restaurant in BGC depends on what you want to eat. For Filipino food, try Manam, Locavore or Lore. For Chinese, Canton Road. For steak, Smith & Wollensky. For a hotel buffet, High Street Cafe. These ten are a starting list in no order, each with its address, and the usual hours where we found them.',
                 'table' => [
-                    'head' => ['Restaurant', 'Food', 'Address in BGC, Taguig'],
+                    'head' => ['Restaurant', 'Food', 'Address in BGC, Taguig', 'Usual hours'],
                     'rows' => [
-                        ['Manam', 'Filipino', 'Net Park, 4th Avenue'],
-                        ['Locavore', 'Filipino', 'Forbes Town Center, Burgos Circle'],
-                        ['Lore by Chef Tatung', 'Filipino', '3rd floor, One Bonifacio High Street Mall'],
-                        ['TARA! Filipino Diner', 'Filipino', 'Avida Towers Turf, 9th Avenue corner Lane S'],
-                        ['Canton Road', 'Chinese', 'Shangri-La The Fort, 30th Street corner 5th Avenue'],
-                        ['High Street Cafe', 'Hotel buffet', 'Lobby level, Shangri-La The Fort, 30th Street corner 5th Avenue'],
-                        ['Smith & Wollensky', 'Steak', 'The Finance Centre, 26th Street'],
-                        ['Bistrot Le Coucou', 'French', '2nd floor, One Bonifacio High Street Mall'],
-                        ['El Born', 'Spanish (Catalan)', 'Mitsukoshi BGC'],
-                        ['Denny\'s', 'American diner, open 24 hours', 'Uptown Parade, 9th Avenue corner 38th Street'],
+                        ['Manam', 'Filipino', 'Net Park (now Seven/NEO), 4th Avenue', 'Ask the restaurant'],
+                        ['Locavore', 'Filipino', 'Forbes Town Center, Burgos Circle', 'From 10 am on weekdays. Guides differ on closing time.'],
+                        ['Lore by Chef Tatung', 'Filipino', '3rd floor, One Bonifacio High Street Mall', 'Daily, 11 am to 10 pm'],
+                        ['TARA! Filipino Diner', 'Filipino', 'Avida Towers Turf, 9th Avenue corner Lane S', 'Ask the restaurant'],
+                        ['Canton Road', 'Chinese', 'Shangri-La The Fort, 30th Street corner 5th Avenue', 'Daily, 11:30 am to 2:30 pm and 5 to 10:30 pm'],
+                        ['High Street Cafe', 'Hotel buffet', 'Lobby level, Shangri-La The Fort, 30th Street corner 5th Avenue', 'Lunch 11:30 am to 2:30 pm on weekdays, 12 to 3 pm on weekends'],
+                        ['Smith & Wollensky', 'Steak', '2nd floor, The Finance Centre, 26th Street corner 9th Avenue', 'Ask the restaurant'],
+                        ['Bistrot Le Coucou', 'French', '2nd floor, One Bonifacio High Street Mall', 'Monday to Thursday 12 to 10 pm, Friday and Saturday 11:30 am to 11 pm, Sunday 11:30 am to 10 pm'],
+                        ['El Born', 'Spanish (Catalan)', '2nd floor, Mitsukoshi BGC, 8th Avenue corner 36th Street', 'Daily, 11 am to 10 pm'],
+                        ['Denny\'s', 'American diner', 'Uptown Parade, 9th Avenue corner 38th Street', 'Open 24 hours'],
                     ],
                 ],
             ],
             [
                 'eyebrow' => 'Filipino food',
-                'heading' => 'Which Filipino restaurant in BGC, Taguig should you try?',
+                'heading' => 'Filipino Restaurants in BGC Taguig',
                 'intro' => 'For a Filipino restaurant in BGC, Taguig, start with Manam for comfort food, Abé for Kapampangan dishes, Locavore for a modern take, or Lore by Chef Tatung for a longer dinner. The list is in no order, with where to find each one.',
                 'table' => [
                     'head' => ['Filipino restaurant', 'Style', 'Where in BGC, Taguig'],
@@ -67,7 +67,7 @@ return [
             ],
             [
                 'eyebrow' => 'By area',
-                'heading' => 'Where can you eat in BGC High Street?',
+                'heading' => 'Restaurants in BGC High Street and Nearby',
                 'intro' => 'Bonifacio High Street is the easiest place to walk and choose. One Bonifacio High Street Mall, at the 5th Avenue end, has restaurants on its upper floors. Uptown is the other big group, at the north end of BGC.',
                 'items' => [
                     ['name' => 'One Bonifacio High Street', 'where' => '5th Avenue', 'text' => 'Lore by Chef Tatung on the 3rd floor and Bistrot Le Coucou on the 2nd. Nanbantei of Tokyo, Mango Tree and Ooma are mapped here too.', 'map' => 'One Bonifacio High Street Mall, BGC, Taguig'],
@@ -253,7 +253,7 @@ return [
     ],
 
     'japanese-restaurant-in-mall-of-asia' => [
-        'changed' => '2026-12-23',
+        'changed' => '2026-12-24',
         'checked' => 'December 2026',
         'source' => 'Locations are from mall and food guides of different dates. Tenants move, so check the mall directory when you arrive.',
         'nav' => 'List by floor',
@@ -288,7 +288,7 @@ return [
             ],
             [
                 'eyebrow' => 'Groups',
-                'heading' => 'Which is best for groups or a buffet?',
+                'heading' => 'Best for groups and buffets',
                 'intro' => 'For a group, choose Kiwami, where each person can order from a different kitchen, or Tajimaya, where you grill together. For a buffet, walk to Vikings at SM By the Bay, which serves many cuisines and not only Japanese food.',
                 'links' => [
                     'mall-of-asia-where-to-eat' => 'Where to eat in Mall of Asia: the main guide',
@@ -305,7 +305,7 @@ return [
     ],
 
     'mall-of-asia-where-to-eat' => [
-        'changed' => '2026-12-23',
+        'changed' => '2026-12-24',
         'checked' => 'December 2026',
         'source' => 'Locations are from mall and food guides of different dates. Tenants move, so check the mall directory when you arrive.',
         'nav' => 'Best picks',
@@ -315,7 +315,7 @@ return [
         'sections' => [
             [
                 'eyebrow' => 'Start here',
-                'heading' => 'What is the best restaurant in Mall of Asia?',
+                'heading' => 'Best Restaurants in Mall of Asia',
                 'intro' => 'The best restaurant in Mall of Asia depends on your group. Pick Din Tai Fung or Tim Ho Wan for dumplings and dim sum, Kiwami for Japanese food, Bulgogi Brothers for Korean barbecue, and Vikings at SM By the Bay for a buffet near the water. The list is in no order.',
                 'table' => [
                     'head' => ['Restaurant', 'Food', 'Where'],
@@ -330,7 +330,7 @@ return [
             ],
             [
                 'eyebrow' => 'By the bay',
-                'heading' => 'Which restaurant in Mall of Asia seaside should you choose?',
+                'heading' => 'Restaurants at the MOA Seaside',
                 'intro' => 'For a restaurant in Mall of Asia seaside, go to SM By the Bay, the row of buildings along Seaside Boulevard behind the mall. Choose Blackbeard\'s for seafood, Gilligan\'s for Filipino food and Vikings for a buffet. Come before sunset, when the tables facing Manila Bay fill up.',
                 'table' => [
                     'head' => ['Restaurant', 'Food', 'Where'],
@@ -350,7 +350,7 @@ return [
             ],
             [
                 'eyebrow' => 'Eat all you can',
-                'heading' => 'Where are the buffets in Mall of Asia?',
+                'heading' => 'Buffet Restaurants in Mall of Asia',
                 'intro' => 'The three buffets to look for are Vikings, Four Seasons and Buffet 101, all at SM By the Bay. Vikings and Buffet 101 serve many cuisines. Four Seasons is a buffet with hotpot. Reserve for weekends and birthdays.',
                 'table' => [
                     'head' => ['Buffet', 'Style', 'Where'],
@@ -408,8 +408,9 @@ return [
     ],
 
     'beach-resorts-in-pangasinan' => [
-        'changed' => '2026-12-23',
+        'changed' => '2026-12-24',
         'checked' => 'December 2026',
+        'source' => 'Pools are from booking sites and local guides. Ask the resort if the pool is open on your dates.',
         'nav' => 'Resorts by town',
         'link_label' => 'Beach resorts in Pangasinan, by town',
         'link_from' => ['best-resort-in-pangasinan', 'beach-resort-in-lingayen-pangasinan', 'beach-resort-in-dasol-pangasinan', 'beach-resort-in-pangasinan-white-sand',
@@ -450,6 +451,22 @@ return [
                 'outro' => 'Message the resort before you travel to confirm that it is open and has a room.',
             ],
             [
+                'eyebrow' => 'With a pool',
+                'heading' => 'Which beach resorts in Pangasinan have a pool?',
+                'intro' => 'These six beach resorts in Pangasinan are listed with a pool. Two are in Lingayen, one is in Dasol and three are in Bolinao. For a pool and white sand together, look at Dasol and Bolinao.',
+                'table' => [
+                    'head' => ['Resort', 'Town', 'Pool', 'Beach', 'From Manila by bus'],
+                    'rows' => [
+                        ['El Puerto Marina', 'Lingayen', 'Outdoor pool and children\'s pool', 'Gray sand', '5 to 6 hours'],
+                        ['Capitol Resort Hotel', 'Lingayen', 'Pools for adults and children', 'Gray sand', '5 to 6 hours'],
+                        ['Sirom Beach House', 'Dasol', 'Outdoor pool and children\'s pool', 'Cream to white sand at Tambobong', 'Night bus, or change in Alaminos'],
+                        ['Birdland Beach Club', 'Bolinao', 'Two outdoor pools', 'Its own stretch of beach', '6 to 7 hours'],
+                        ['Treasures of Bolinao', 'Bolinao', 'Pools facing the sea', 'White sand on the Patar side', '6 to 7 hours'],
+                        ['Puerto del Sol', 'Bolinao', 'Outdoor pool and children\'s pool', 'Private beach, nearer town', '6 to 7 hours'],
+                    ],
+                ],
+            ],
+            [
                 'eyebrow' => 'Day trip',
                 'heading' => 'Can you visit the Hundred Islands on a day trip?',
                 'intro' => 'Yes. Boats leave from Lucap Wharf in Alaminos City, 10 to 15 minutes by tricycle from the bus terminals. Register at the tourism center there, hire a boat and go early. One full day covers a standard island-hopping tour.',
@@ -465,7 +482,7 @@ return [
         'faq' => [
             'Which town in Pangasinan has white sand beach resorts?' => 'Bolinao, at Patar Beach, and Dasol, at Tambobong Beach. Tondol Beach in Anda is another white sand choice.',
             'How long is the trip from Manila to a beach in Pangasinan?' => 'By bus, about 5 to 6 hours to Lingayen or Alaminos and 6 to 7 hours to Bolinao.',
-            'Which Pangasinan beach resort has a pool?' => 'Birdland Beach Club in Bolinao has two outdoor pools. Ask other resorts before you book if a pool matters to you.',
+            'Which Pangasinan beach resort has a pool?' => 'Birdland Beach Club, Treasures of Bolinao and Puerto del Sol in Bolinao, Sirom Beach House in Dasol, and El Puerto Marina and Capitol Resort Hotel in Lingayen are listed with a pool. Ask before you book if the pool is open.',
         ],
     ],
 
@@ -530,7 +547,7 @@ return [
     ],
 
     'restaurant-in-megamall' => [
-        'changed' => '2026-12-23',
+        'changed' => '2026-12-24',
         'checked' => 'December 2026',
         'source' => 'Floors are from the mall\'s own pages, news reports and store directories of different dates. Tenants move, so check the mall directory when you arrive.',
         'nav' => 'Best picks',
@@ -558,8 +575,24 @@ return [
                 ],
             ],
             [
+                'eyebrow' => 'Japanese food',
+                'heading' => 'Japanese Restaurants in Megamall',
+                'intro' => 'Most Japanese restaurants in Megamall are on the 3rd floor. Go to Ippudo or Ramen Nagi for ramen, Mo-Mo-Paradise for hotpot and Marugame Udon for a quick bowl. Yabu, for katsu, is on the 2nd floor of The Atrium.',
+                'table' => [
+                    'head' => ['Restaurant', 'Known for', 'Where in SM Megamall'],
+                    'rows' => [
+                        ['Ippudo', 'Hakata-style ramen', 'Mega Fashion Hall, 3rd floor'],
+                        ['Ramen Nagi', 'Ramen', 'Building A, 3rd floor'],
+                        ['Mo-Mo-Paradise', 'All-you-can-eat shabu-shabu and sukiyaki', 'Mega Fashion Hall, 3rd floor'],
+                        ['Marugame Udon', 'Udon and tempura', 'Building A, 3rd floor'],
+                        ['Yabu', 'Katsu', 'The Atrium, 2nd floor'],
+                    ],
+                ],
+                'links' => ['japanese-restaurant-in-megamall' => 'All ten Japanese restaurants in Megamall, by floor'],
+            ],
+            [
                 'eyebrow' => 'New openings',
-                'heading' => 'What is the new restaurant in Megamall?',
+                'heading' => 'New Restaurants in Megamall',
                 'intro' => 'The newest restaurant in Megamall is Gyukatsu Motomura, a beef katsu restaurant from Japan that opened in December 2026. Hikiniku to Come opened on September 18, 2026. This list was updated on December 23, 2026.',
                 'items' => [
                     ['name' => 'Gyukatsu Motomura', 'where' => 'Ask at the directory', 'text' => 'Beef katsu from Japan, in its first Philippine branch. Expect a line in the first weeks.'],

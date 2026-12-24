@@ -1,6 +1,6 @@
 <?php
 // Extra links from pages that already get visitors to related stay and eat guides, read by
-// App\Support\GuideExtras::pageLinks(). Key: the page path without the first slash (a keyword guide or a fiesta).
+// App\Support\GuideExtras::pageLinks(). Key: the page path without the first slash (a keyword guide, a fiesta or a blog post).
 // 'links': guide slug (or the path of a historical marker page) => link text. A guide that is not published is left out; one that names another page as
 // canonical links to that page. 'changed': the day the entry was written, for the sitemap's lastmod.
 $apayao = [
@@ -84,6 +84,7 @@ return [
     'tourist-spots-in-la-trinidad-benguet' => $baguio,
     'restaurant-in-baguio' => $baguio,
     'filipino-restaurant-in-baguio' => $baguio,
+    'blog/baguio-to-sagada-bus-gl-trans-honest-guide' => ['changed' => '2026-12-24'] + $baguio,
 
     'tourist-spots-in-tagaytay-city-cavite' => $picnic,
     'tourist-spots-in-cavite' => $picnic,

@@ -63,9 +63,11 @@
                 @include('partials.ad-slot', ['format' => 'responsive', 'slot' => 'blog-end', 'ad_class' => 'mt-12 rg-ad--norail'])
             @endif
 
-            {{-- town and province guides of the places the post is about (App\Support\GuideLinks) --}}
+            {{-- guides written for this post (database/data/page_links.php), then the town and province guides of the
+                 places the post is about (App\Support\GuideLinks) --}}
             @include('partials.guide-links', [
-                'guides' => \App\Support\GuideLinks::forText((string) $post->title, (string) $post->tags, (string) $post->excerpt),
+                'guides' => array_merge(array_map(fn ($l) => ['url' => '/' . $l['slug'], 'label' => $l['label']], \App\Support\GuideExtras::pageLinks('blog/' . $post->slug)),
+                    \App\Support\GuideLinks::forText((string) $post->title, (string) $post->tags, (string) $post->excerpt)),
                 'heading' => 'Guides to the places in this story',
                 'intro' => 'Tourist spots, local food and how to get there, town by town.',
             ])
