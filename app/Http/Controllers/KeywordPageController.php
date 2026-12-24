@@ -99,12 +99,7 @@ class KeywordPageController extends Controller
             ->orderBy('id')
             ->get(['id', 'slug', 'title', 'is_primary']);
 
-        if (!$this->isBot($request->userAgent()) && !\App\Support\Behavior::heatmapMode($request)) {
-            // one query, and without touching updated_at: that is the sitemap's <lastmod>, which must
-            // change when the content does, not on every visit
-            \Illuminate\Support\Facades\DB::table($page->getTable())->where('id', $page->id)
-                ->incrementEach(['pageviews_30d' => 1, 'pageviews_total' => 1]);
-        }
+        self::countView($request, $page);
 
         $cluster = DestinationsController::clusterMetadata()[$keyword->cluster_tag] ?? null;
         $related = collect();
@@ -487,7 +482,17 @@ class KeywordPageController extends Controller
         return redirect($redirect)->with('review_status', 'Thanks. Your review was submitted and is waiting for moderation.');
     }
 
-    private function isBot(?string $ua): bool
+    /** One more view of the page (also called for a page served by App\Http\Middleware\GuidePageCache). */
+    public static function countView(Request $request, RgSeoPage $page): void
+    {
+        if (self::isBot($request->userAgent()) || \App\Support\Behavior::heatmapMode($request)) return;
+        // one query, and without touching updated_at: that is the sitemap's <lastmod>, which must
+        // change when the content does, not on every visit
+        \Illuminate\Support\Facades\DB::table($page->getTable())->where('id', $page->id)
+            ->incrementEach(['pageviews_30d' => 1, 'pageviews_total' => 1]);
+    }
+
+    private static function isBot(?string $ua): bool
     {
         if (!$ua) return true;
         $bots = ['bot', 'crawler', 'spider', 'slurp', 'mediapartners', 'baidu', 'ahrefs', 'semrush', 'yandex'];

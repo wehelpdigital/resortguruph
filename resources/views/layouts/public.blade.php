@@ -85,10 +85,14 @@
          The play runtime itself (design tokens in public/vendor/tailwind/rg-tailwind-config.js) is kept
          for the live editor (?_lt=) and ?_tw=play outside production; App\Http\Middleware\TailwindFallback
          adds it deferred when a page uses a class the build has not seen. --}}
-    @php $twPlay = \App\Support\TailwindCss::usePlayRuntime(); @endphp
+    @php
+        $twPlay = \App\Support\TailwindCss::usePlayRuntime();
+        // keyword guides carry the stylesheet in the page itself (same place in the head), so nothing waits for the file
+        $twInline = !$twPlay && request()->routeIs('keyword.show') ? \App\Support\PageAssets::tailwindCss() : '';
+    @endphp
     @if($twPlay)
         {!! \App\Support\TailwindCss::runtimeTags(false) !!}
-    @else
+    @elseif($twInline === '')
         <link rel="preload" href="{{ \App\Support\TailwindCss::stylesheetUrl() }}" as="style">
     @endif
     {{-- the hero photo (LCP): fetched with the first bytes of the page instead of after the inline CSS --}}
@@ -682,7 +686,11 @@
     @stack('head')
     @yield('jsonld')
     @unless($twPlay)
+    @if($twInline !== '')
+    <style>{!! $twInline !!}</style>
+    @else
     <link rel="stylesheet" href="{{ \App\Support\TailwindCss::stylesheetUrl() }}">
+    @endif
     {!! \App\Support\TailwindCss::MARKER !!}
     @endunless
     {{-- analytics and tracking (Settings > Analytics): production only, never on private or live-editor pages --}}

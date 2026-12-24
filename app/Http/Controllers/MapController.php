@@ -34,7 +34,11 @@ class MapController extends Controller
         $fit = function (?array $p, int $w) { if ($p && !empty($p['src'])) $p['img'] = \App\Support\Img::best($p['src'], $w); return $p; };
         $d['cover'] = $fit($d['cover'] ?? null, 1280);
         foreach (['places', 'fiestas', 'foods'] as $list) {
-            foreach ($d[$list] ?? [] as $i => $row) $d[$list][$i]['photo'] = $fit($row['photo'] ?? null, 640);
+            foreach ($d[$list] ?? [] as $i => $row) {
+                $d[$list][$i]['photo'] = $fit($row['photo'] ?? null, 640);
+                // a guide merged after the data was built: link to the page that replaced it
+                if (is_string($row['url'] ?? null) && str_starts_with($row['url'], '/') && ($to = \App\Support\Redirects::target($row['url']))) $d[$list][$i]['url'] = $to;
+            }
         }
 
         return response()->json($d)

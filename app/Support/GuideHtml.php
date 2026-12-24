@@ -599,7 +599,7 @@ class GuideHtml
                 // alt names the place and its town ("Ma-Cho Temple, San Fernando"): the card's photo may have been
                 // swapped for a checked one, so the seeded alt (often a Commons file name) is not used
                 $alt = self::placeAlt($c['name'], $place);
-                $imgHtml = Img::tag($c['src'], $alt, ['sizes' => $n === 1 ? 'content' : '(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw']);
+                $imgHtml = Img::tag($c['src'], $alt, ['sizes' => $n === 1 ? 'content' : '(min-width: 1024px) 380px, (min-width: 640px) 50vw, 85vw']);
                 $out .= $c['imgLink'] !== ''
                     ? '<a class="gh-spot__img" href="' . self::e($c['imgLink']) . '" target="_blank" rel="noopener nofollow">' . $imgHtml . $num . '</a>'
                     : '<span class="gh-spot__img">' . $imgHtml . $num . '</span>';
@@ -761,7 +761,7 @@ class GuideHtml
         $out = '<section class="gh-fests not-prose">' . self::head('Festivals', $h2, $intro) . '<div class="gh-fests__list">';
         foreach ($items as $it) {
             $date = $it['when'] !== '' ? '<span class="gh-date">' . self::cal() . self::e($it['when']) . '</span>' : '';
-            $out .= '<article class="gh-fest"><span class="gh-fest__img">' . Img::tag($it['src'], self::placeAlt($it['name'], $fplace), ['sizes' => '(min-width: 1024px) 320px, (min-width: 640px) 40vw, 100vw']) . $date . '</span>';
+            $out .= '<article class="gh-fest"><span class="gh-fest__img">' . Img::tag($it['src'], self::placeAlt($it['name'], $fplace), ['sizes' => '(min-width: 1024px) 320px, (min-width: 640px) 40vw, 85vw']) . $date . '</span>';
             $out .= '<div class="gh-fest__body"><h3 class="gh-fest__name">' . self::e($it['name']) . '</h3>';
             foreach ($it['paras'] as $i => $p) {
                 if ($i === 1 && count($it['paras']) > 2) { $out .= '<details class="gh-more"><summary><span>Read more</span></summary>'; }
@@ -881,7 +881,7 @@ class GuideHtml
             if ($src === '' && $img && !preg_match('~/rg-media/(destinations|food-locations)/~', (string) $img->getAttribute('src'))) $src = trim((string) $img->getAttribute('src'));
             if ($src === '' || !self::usable($src) || self::seen($src)) { $src = self::dishPhoto($name); $cap = ''; }
             if ($src === '' || !self::claim($src)) continue; // a dish without a photo is left out
-            $html .= '<article class="gh-food"><span class="gh-food__img">' . Img::tag($src, $name, ['sizes' => '(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw']) . '</span>';
+            $html .= '<article class="gh-food"><span class="gh-food__img">' . Img::tag($src, $name, ['sizes' => '(min-width: 1024px) 380px, (min-width: 640px) 50vw, 85vw']) . '</span>';
             $html .= '<div class="gh-food__body"><h3 class="gh-food__name">' . self::e($name) . '</h3>';
             if ($p) $html .= '<p class="gh-food__text">' . self::inner($p) . '</p>';
             if ($a) $html .= '<a class="gh-food__link" href="' . self::e($a->getAttribute('href')) . '" target="_blank" rel="noopener nofollow">' . self::e($a->getAttribute('title') ?: 'Learn more') . self::arrow() . '</a>';

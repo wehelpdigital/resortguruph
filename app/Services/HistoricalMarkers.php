@@ -133,6 +133,9 @@ class HistoricalMarkers
         }
         return self::$writeCache[$qid] = [
             'title_en' => $str($w['title_en'] ?? ''),
+            // optional: the search title and description, when the ones made from the title and summary will not do
+            'meta_title' => $str($w['meta_title'] ?? ''),
+            'meta_description' => $str($w['meta_description'] ?? ''),
             'summary' => $str($w['summary'] ?? ''),
             'lead' => $lead,
             'translation' => $str($w['translation'] ?? ''),

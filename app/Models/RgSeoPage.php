@@ -24,10 +24,12 @@ class RgSeoPage extends Model
 
     /**
      * A canonical that names a merged page (database/data/redirects.php) follows its redirect, so the page
-     * that replaced it never points back at a URL that redirects to itself.
+     * that replaced it never points back at a URL that redirects to itself. A page marked 'own_canonical' in
+     * database/data/page_meta.php has none: it answers for its own URL.
      */
     public function getCanonicalUrlAttribute($value)
     {
+        if (\App\Support\PageMeta::ownCanonical((string) ($this->attributes['slug'] ?? ''))) return null;
         $path = (string) parse_url((string) $value, PHP_URL_PATH);
         return ($path !== '' ? \App\Support\Redirects::target($path) : null) ?? $value;
     }

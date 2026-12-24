@@ -341,4 +341,5 @@ Route::view('/tagaytay-picnic-grove', 'guides.tagaytay-picnic-grove')->name('gui
 
 // ============ KEYWORD PAGE CATCH-ALL (must be LAST) ============
 Route::get('/{page:slug}', [KeywordPageController::class, 'show'])->name('keyword.show')
+    ->middleware(\App\Http\Middleware\GuidePageCache::class)
     ->where('keyword', '[a-z0-9-]+');

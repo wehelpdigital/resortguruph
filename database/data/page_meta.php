@@ -3,6 +3,7 @@
 // Key: the page path without the first slash. 'from': the titles this one replaces (exact), or 'from_like':
 // a pattern for them. Any other title in the database (one written in the admin) is kept, with its description.
 // 'changed': the day the entry was written, for the sitemap's lastmod. Set it by hand when you edit an entry.
+// 'own_canonical': the page is its own canonical, whatever the database names (App\Models\RgSeoPage).
 // 'h1' + 'h1_from': the page's main heading and the stored headings it replaces (an entry may have only these).
 // Titles: 60 characters at most.Descriptions: 155 at most. Only say what the page has.
 $fiesta = '~^$|: Dates(,| and) Highlights|\| Tourist Guide Ph$~i';
@@ -21,9 +22,9 @@ return [
     // ---- festivals ----
     'fiestas/giant-lantern-festival' => [
         'from_like' => $fiesta,
-        'title' => 'Giant Lantern Festival in Pampanga: When and Where to Watch',
+        'title' => 'Giant Lantern Festival, San Fernando Pampanga: When, Where',
         'description' => 'Ten giant parols, about 20 feet wide, compete in San Fernando, Pampanga on a Saturday before Christmas. When to go, the venue and tips for a good spot.',
-        'changed' => '2026-12-23',
+        'changed' => '2026-12-24',
     ],
     'fiestas/kadayawan' => [
         'from_like' => $fiesta,
@@ -47,9 +48,9 @@ return [
     ],
     'restaurant-in-robinsons-galleria-south' => [
         'from' => ['Restaurant in Robinsons Galleria South: 8 Places to Eat', 'Restaurant in Robinsons Galleria South | Tourist Guide Ph'],
-        'title' => 'Robinsons Galleria South Restaurants: 8 Places to Eat',
+        'title' => 'Restaurants in Robinsons Galleria South: 8 Places to Eat',
         'description' => "8 places to eat in and around Robinsons Galleria South in San Pedro, Laguna: Izakaya Yu Chan, The Cabin, Dexel's Ribs and Steaks and more, with map links.",
-        'changed' => '2026-12-23',
+        'changed' => '2026-12-24',
     ],
     'restaurant-in-robinsons-metro-east' => [
         'from' => ['Restaurant in Robinsons Metro East: 28 Places to Eat', 'Restaurant in Robinsons Metro East | Tourist Guide Ph'],
@@ -154,19 +155,36 @@ return [
         'changed' => '2026-12-23',
     ],
 
-    // the heading only: its title already starts with the search
     'where-to-eat-ayala-malls-manila-bay' => [
+        'from_like' => '~^$|\bAyala Malls Manila Bay\b~i',
+        'title' => 'Ayala Malls Manila Bay Restaurants: 54 Places to Eat',
+        'description' => '54 places to eat in and around Ayala Malls Manila Bay: Manam for Filipino food, Genki Sushi for sushi, The Alley by Vikings for a buffet, with map links.',
         'h1_from' => ['Best Places to Eat in Ayala Malls Manila Bay'],
         'h1' => 'Where to Eat in Ayala Malls Manila Bay',
-        'changed' => '2026-12-23',
+        'changed' => '2026-12-24',
+    ],
+    'where-to-eat-cubao' => [
+        'from_like' => '~^$|\bCubao\b~i',
+        'title' => 'Where to Eat in Cubao: Best Restaurants by Budget',
+        'description' => "Where to eat in Cubao by budget: Tropical Hut for a quick meal, Gerry's Grill to share with a group and Four Seasons for a buffet, with map links.",
+        'changed' => '2026-12-24',
+    ],
+    'restaurant-in-evia-mall' => [
+        'from_like' => '~^$|\bEvia\b~i',
+        'title' => 'Affordable Restaurants in Evia Mall: Where to Eat for Less',
+        'description' => 'Affordable restaurants in Evia Mall: Popeyes, Hap Chan and the Commune Hall food court for a simple meal, plus ramen, ribs and coffee, with map links.',
+        'changed' => '2026-12-24',
     ],
 
-    // no place list for this mall (tools/keyword-places/places.php), so the title promises no list and no count
+    // its own canonical: the database names /restaurant-in-mall-of-asia, but this page answers another search
+    'affordable-restaurant-in-moa' => ['own_canonical' => true, 'changed' => '2026-12-24'],
+
+    // the list is the table in database/data/guide_extras.php (no OpenStreetMap place list for this mall)
     'restaurant-in-outlets-lipa' => [
         'from_like' => '~^$|^Outlets Lipa Restaurants List 2026: Where to Eat Guide$|^Restaurant in Outlets Lipa(: (Local Picks|Local Food Picks|Where Locals Eat|Honest Picks))?( \| Tourist Guide Ph)?$~i',
-        'title' => 'Outlets Lipa Restaurants: Where to Eat in Lipa, Batangas',
-        'description' => 'Where to eat at and around The Outlets at Lipa, Batangas: what to order, when to go and how to get there, with places to see nearby.',
-        'changed' => '2026-12-23',
+        'title' => 'Outlets Lipa Restaurants List: Where to Eat at the Mall',
+        'description' => "Outlets Lipa restaurants list: Nono's for comfort food, Mama Lou's for Italian, Café Mary Grace for cakes and more, plus how to get to the mall.",
+        'changed' => '2026-12-24',
     ],
 
     // ---- town guides ----

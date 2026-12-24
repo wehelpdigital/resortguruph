@@ -48,6 +48,8 @@
     $metaDesc = $w && $w['summary'] !== ''
         ? $w['summary']
         : \Illuminate\Support\Str::limit('The ' . $title . ' historical marker in ' . $place . ($year ? ', from ' . $year : '') . ': its ' . ($langWord !== '' ? $langWord . ' ' : '') . 'inscription in full, a photo and the markers nearby.', 158, '.');
+    if ($w && $w['meta_title'] !== '') $metaTitle = $w['meta_title'];
+    if ($w && $w['meta_description'] !== '') $metaDesc = $w['meta_description'];
 
     // one use per photo on the page: the marker's photo, then the nearby list
     GuideHtml::startPage();

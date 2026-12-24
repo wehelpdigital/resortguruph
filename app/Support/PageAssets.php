@@ -45,6 +45,17 @@ class PageAssets
     }
 
     /**
+     * public/css/rg-tailwind.css for a <style> in the page, so the first paint does not wait for a second
+     * file. Used on the keyword guides, where most visits start; '' when it cannot be read (the layout
+     * then links the file as on the other pages).
+     */
+    public static function tailwindCss(): string
+    {
+        $css = @file_get_contents(public_path('css/rg-tailwind.css'));
+        return is_string($css) && stripos($css, '</style') === false ? trim($css) : '';
+    }
+
+    /**
      * public/vendor/fonts/fonts.css, inlined (one render-blocking request less): comments and
      * whitespace dropped, font URLs made root-relative.
      */

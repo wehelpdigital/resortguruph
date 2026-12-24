@@ -5,6 +5,7 @@
 // when you edit an entry. 'checked': the month the facts were checked, shown on the page.
 // 'sections': heading, intro, items (name, where, text, optional map search), outro. 'facts': label => value.
 // 'faq': question => answer, added to the page's own FAQ (and its FAQPage data).
+// 'facts_first': the facts box stands above the sections.
 // 'replaces_getting': the entry holds the directions, so the lower "How to get to" text is left out (the map stays).
 // 'link_label' + 'link_from': the guides that link to this page in their "More of ..." band.
 // A section may also have 'table' (head, rows; the first cell names the row) and 'links' (guide slug => link text,
@@ -654,7 +655,7 @@ return [
 
     // ---- restaurants at a mall, district or city, by cuisine (names from database/data/keyword_places) ----
     'restaurant-in-mall-of-asia' => [
-        'changed' => '2026-12-23',
+        'changed' => '2026-12-24',
         'checked' => 'December 2026',
         'source' => 'Tenants move, so check the mall directory when you arrive.',
         'nav' => 'By part of the mall',
@@ -670,10 +671,109 @@ return [
             ],
             'links' => [
                 'mall-of-asia-where-to-eat' => 'Where to eat in Mall of Asia: picks by budget and cuisine',
+                'affordable-restaurant-in-moa' => 'Affordable restaurants in MOA',
                 'japanese-restaurant-in-mall-of-asia' => 'Japanese restaurants in Mall of Asia',
                 'chinese-restaurant-in-mall-of-asia' => 'Chinese restaurants in Mall of Asia',
                 'restaurant-in-bgc' => 'Best restaurants in BGC',
             ],
+        ]],
+    ],
+
+    'affordable-restaurant-in-moa' => [
+        'changed' => '2026-12-24',
+        'source' => 'Locations are from mall and food guides and OpenStreetMap. Tenants move, so check the mall directory when you arrive.',
+        'nav' => 'For less',
+        'sections' => [[
+            'eyebrow' => 'On a budget',
+            'heading' => 'Which affordable restaurant in MOA should you choose?',
+            'intro' => 'For an affordable restaurant in MOA, stay inside the Main Mall and pick a counter or a rice-meal chain. Tokyo Tokyo, Marugame Udon and Bacolod Chicken Inasal are simple choices for a full meal, and Eggdrop is good for a quick sandwich. The seaside restaurants and buffets usually cost more.',
+            'table' => [
+                'head' => ['Restaurant', 'Food', 'Where in the mall'],
+                'rows' => [
+                    ['Tokyo Tokyo', 'Japanese rice meals', 'Main Mall, Level 1'],
+                    ['Marugame Udon', 'Udon and tempura', 'Main Mall, Level 1'],
+                    ['Eggdrop', 'Egg sandwiches', 'Main Mall, Level 1'],
+                    ['Bacolod Chicken Inasal', 'Grilled chicken and rice', 'Ask at the directory'],
+                ],
+            ],
+            'outro' => 'Check the menu board at the door for the prices of the day.',
+            'links' => [
+                'restaurant-in-mall-of-asia' => 'All restaurants in Mall of Asia',
+                'mall-of-asia-where-to-eat' => 'Where to eat in Mall of Asia: the main guide',
+            ],
+        ]],
+    ],
+
+    'restaurant-in-outlets-lipa' => [
+        'changed' => '2026-12-24',
+        'checked' => 'December 2026',
+        'source' => 'Names are from 2025 news reports and visitor guides. Tenants and hours change, so check the mall\'s own page before you go.',
+        'nav' => 'Restaurants list',
+        'link_label' => 'Outlets Lipa restaurants list',
+        'link_from' => ['restaurant-in-lipa', 'restaurant-in-lipa-city', 'resort-in-lipa', 'resort-in-lipa-batangas', 'tourist-spots-in-lipa-city-batangas', 'tourist-spots-in-malvar-batangas'],
+        'sections' => [[
+            'eyebrow' => 'The list',
+            'heading' => 'What restaurants are in The Outlets at Lipa?',
+            'intro' => 'Restaurants reported at The Outlets at Lipa include Nono\'s, Mama Lou\'s, Café Mary Grace, Café de Lipa and Giligan\'s. The outdoor mall is in LIMA Estate, on the Lipa and Malvar side of Batangas, and was renamed The Outlets @LIMA Estate in March 2025. The list is in no order.',
+            'table' => [
+                'head' => ['Restaurant', 'Food', 'Good for'],
+                'rows' => [
+                    ['Nono\'s', 'Comfort food', 'A sit-down family meal'],
+                    ['Mama Lou\'s', 'Italian, pasta and pizza', 'Sharing with a group'],
+                    ['Café Mary Grace', 'Cakes, ensaymada and light meals', 'Coffee and dessert'],
+                    ['Café de Lipa', 'Coffee from a Lipa brand', 'A cup of local barako'],
+                    ['Giligan\'s', 'Filipino grills and rice meals', 'A Filipino lunch or dinner'],
+                ],
+            ],
+            'links' => [
+                'restaurant-in-lipa' => 'Restaurants in Lipa City',
+                'tourist-spots-in-lipa-city-batangas' => 'Tourist spots in Lipa City',
+            ],
+        ]],
+        'faq' => [
+            'What is the new name of The Outlets at Lipa?' => 'The Outlets @LIMA Estate. The mall took the new name in March 2025, and many people still call it Outlets Lipa.',
+        ],
+    ],
+
+    'where-to-eat-cubao' => [
+        'changed' => '2026-12-24',
+        'source' => $mapped,
+        'nav' => 'By budget',
+        'sections' => [[
+            'eyebrow' => 'By budget',
+            'heading' => 'Where can you eat in Cubao on your budget?',
+            'intro' => 'For a low budget in Cubao, go to Tropical Hut, Chooks! or Tokyo Tokyo for a quick rice meal or burger. For a sit-down meal with a group, choose Gerry\'s Grill or Banapple. For eat-all-you-can, Four Seasons is mapped in Araneta City.',
+            'items' => [
+                ['name' => 'Quick and low cost', 'where' => 'Counters and chains', 'text' => 'Tropical Hut, Chooks!, Tokyo Tokyo, Rai Rai Ken and Buddy\'s Pancit Lucban.'],
+                ['name' => 'Sit-down meals', 'where' => 'In and around the malls', 'text' => 'Gerry\'s Grill and Seafood Island to share, Banapple and The Old Spaghetti House for pasta and dessert.'],
+                ['name' => 'A longer dinner', 'where' => 'Cubao Expo and Gateway side', 'text' => 'Bellini\'s for Italian food and Cafe Adriatico for Filipino and Spanish dishes.'],
+                ['name' => 'Buffet', 'where' => 'Araneta City', 'text' => 'Four Seasons Buffet and Hot Pot. Reserve for weekends and birthdays.'],
+            ],
+            'outro' => 'Check the menu at the door for the prices of the day.',
+            'links' => [
+                'restaurant-in-gateway' => 'Restaurants in Gateway Mall',
+                'restaurant-in-gateway-2' => 'Restaurants in Gateway 2',
+                'restaurant-in-cubao-expo' => 'Restaurants in Cubao Expo',
+            ],
+        ]],
+    ],
+
+    'restaurant-in-evia-mall' => [
+        'changed' => '2026-12-24',
+        'source' => $mapped,
+        'nav' => 'For less',
+        'sections' => [[
+            'eyebrow' => 'On a budget',
+            'heading' => 'Which affordable restaurants are in Evia Mall?',
+            'intro' => 'For affordable restaurants in Evia Mall, start with Popeyes for fried chicken, Hap Chan for Chinese rice meals and noodles, or Commune Hall, the food court, when everyone wants something different. TGI Friday\'s, Racks and Butcher and Sons are the sit-down choices and usually cost more.',
+            'items' => [
+                ['name' => 'Simple meals', 'where' => 'In and around Evia', 'text' => 'Popeyes, Hap Chan, Peri-Peri Charcoal Chicken and the Commune Hall food court.'],
+                ['name' => 'Asian food', 'where' => 'In and around Evia', 'text' => 'Yebisu Ramen for Japanese noodles and Golden Rice for Hyderabadi biryani.'],
+                ['name' => 'Grills and ribs', 'where' => 'In and around Evia', 'text' => 'Racks, TGI Friday\'s and Butcher and Sons.'],
+                ['name' => 'Coffee', 'where' => 'In and around Evia', 'text' => 'Coffee Project, Starbucks, The Coffee Bean & Tea Leaf and St. Marc Café.'],
+            ],
+            'outro' => 'Check the menu at the door for the prices of the day.',
+            'links' => ['restaurant-in-alabang' => 'Restaurants in Alabang', 'restaurant-in-vermosa' => 'Restaurants in Vermosa', 'restaurant-in-molito-alabang' => 'Restaurants in Molito'],
         ]],
     ],
 
@@ -1047,13 +1147,43 @@ return [
     ],
 
     'tourist-spots-in-tingloy-batangas' => [
-        'changed' => '2026-12-23',
+        'changed' => '2026-12-24',
         'source' => 'Boat times change with the season and the weather. Ask at the port before you travel.',
         'nav' => 'How to get there',
         'replaces_getting' => true,
         'link_label' => 'Tingloy, Batangas: Masasa Beach and the boat from Anilao',
-        'link_from' => ['tourist-spots-in-batangas', 'tourist-spots-in-mabini-batangas', 'tourist-spots-in-bauan-batangas', 'tourist-spots-in-batangas-city-batangas'],
+        'link_from' => ['tourist-spots-in-batangas', 'tourist-spots-in-mabini-batangas', 'tourist-spots-in-bauan-batangas', 'tourist-spots-in-batangas-city-batangas',
+            'tourist-spots-in-lobo-batangas', 'tourist-spots-in-lemery-batangas', 'tourist-spots-in-taal-batangas', 'tourist-spots-in-balayan-batangas',
+            'tourist-spots-in-nasugbu-batangas', 'tourist-spots-in-lian-batangas', 'tourist-spots-in-san-juan-batangas'],
+        'facts_first' => true,
+        'facts_heading' => 'Quick Facts About Tingloy, Batangas',
+        'facts' => [
+            'From Manila' => 'About 3.5 to 4.5 hours: bus to Batangas City, jeepney to Anilao Port, then a boat',
+            'Best time to go' => 'December to April, on a weekday',
+            'Top 3 spots' => 'Masasa Beach, Sombrero Island and Mag-asawang Bato',
+            'Last boat back' => '4 PM as of April 2026',
+        ],
         'sections' => [
+            [
+                'eyebrow' => 'What to do',
+                'heading' => 'Things to do in Tingloy, Batangas',
+                'intro' => 'The main things to do in Tingloy, Batangas are swimming at Masasa Beach, snorkeling at Sombrero Island, diving around Maricaban Island and hiking to the Mag-asawang Bato viewpoint. Tingloy is the only island town in the province. A day is enough for the beach, and one night leaves time for island hopping.',
+                'table' => [
+                    'head' => ['What to do', 'Where', 'Good to know'],
+                    'rows' => [
+                        ['Swim', 'Masasa Beach, Barangay San Juan', 'The shore is rocky, so wear aqua shoes'],
+                        ['Snorkel', 'Sombrero Island', 'Boatmen at Masasa run the trips'],
+                        ['Dive', 'Sepok Wall, Kirby\'s Rock and Caban Cove', 'Book with a dive shop in Anilao'],
+                        ['Hike', 'Mag-asawang Bato', 'Ask your homestay for a guide and start early'],
+                        ['Find a quiet beach', 'Caban Island', 'No regular boat, so hire one'],
+                    ],
+                ],
+                'outro' => 'Overnight camping is not allowed at Masasa Beach. Tents can stay until 6 PM, and visitors sleep in homestays.',
+                'links' => [
+                    'tourist-spots-in-mabini-batangas' => 'Tourist spots in Mabini, where the boats leave',
+                    'tourist-spots-in-batangas' => 'Tourist spots in Batangas',
+                ],
+            ],
             [
                 'eyebrow' => 'Getting there',
                 'heading' => 'How to get to Tingloy from Anilao',
@@ -1068,6 +1198,207 @@ return [
         ],
         'faq' => [
             'How long is the boat ride from Anilao to Tingloy?' => 'About 45 minutes to 1 hour from Anilao Port to Tingloy Port.',
+        ],
+    ],
+
+    'tourist-spots-in-cainta-rizal' => [
+        'changed' => '2026-12-24',
+        'source' => 'Travel times change with the traffic on Ortigas Avenue Extension.',
+        'nav' => 'Quick facts',
+        'link_label' => 'Cainta, Rizal: bibingka, the old church and SumBingTik',
+        'link_from' => ['tourist-spots-in-rizal', 'tourist-spots-in-taytay-rizal', 'tourist-spots-in-antipolo-city-rizal', 'tourist-spots-in-angono-rizal',
+            'tourist-spots-in-binangonan-rizal', 'tourist-spots-in-teresa-rizal', 'tourist-spots-in-morong-rizal', 'tourist-spots-in-baras-rizal',
+            'tourist-spots-in-tanay-rizal', 'tourist-spots-in-rodriguez-rizal', 'tourist-spots-in-pililla-rizal'],
+        'facts_first' => true,
+        'facts_heading' => 'Quick Facts About Cainta, Rizal',
+        'facts' => [
+            'From Manila' => 'About 17 km: LRT-2 to Marikina-Pasig station, then a jeepney or tricycle',
+            'Best time to go' => 'Late November to December 1, for the SumBingTik Festival',
+            'Top 3 spots' => 'Cainta Church, Aling Kika\'s bibingka and the Sepoy and Maglalatik monument',
+            'Time needed' => 'Half a day',
+        ],
+        'sections' => [
+            [
+                'eyebrow' => 'What to do',
+                'heading' => 'Things to do in Cainta, Rizal',
+                'intro' => 'The main things to do in Cainta, Rizal are seeing the Our Lady of Light church, buying bibingka from a brick oven and stopping at the monument at Cainta Junction. The town calls itself the bibingka capital of the Philippines, and half a day is enough for all three.',
+                'table' => [
+                    'head' => ['What to do', 'Where', 'Good to know'],
+                    'rows' => [
+                        ['See the old church', 'A. Bonifacio Avenue, Barangay San Andres', 'The original facade survived the fire of 1899'],
+                        ['Buy Cainta bibingka', 'Aling Kika\'s, Bonifacio Avenue, Barangay Santo Domingo', 'It is sticky like biko and topped with latik'],
+                        ['See the Sepoy and Maglalatik monument', 'Cainta Junction', 'View it from the sidewalk, the junction is busy'],
+                        ['Join the SumBingTik Festival', 'Around town', 'It ends on December 1, Cainta Day'],
+                    ],
+                ],
+                'links' => [
+                    'tourist-spots-in-antipolo-city-rizal' => 'Tourist spots in Antipolo',
+                    'tourist-spots-in-taytay-rizal' => 'Tourist spots in Taytay',
+                    'tourist-spots-in-rizal' => 'Tourist spots in Rizal',
+                ],
+            ],
+        ],
+    ],
+
+    'tourist-spots-in-tubao-la-union' => [
+        'changed' => '2026-12-24',
+        'source' => 'Travel times are estimates. Ask the tourism office in the GAD Building about the road to the falls.',
+        'nav' => 'Quick facts',
+        'link_label' => 'Tubao, La Union: waterfalls, the church and chichacorn',
+        'link_from' => ['tourist-spots-in-la-union', 'tourist-spots-in-agoo-la-union', 'tourist-spots-in-aringay-la-union', 'tourist-spots-in-pugo-la-union',
+            'tourist-spots-in-rosario-la-union', 'tourist-spots-in-santo-tomas-la-union', 'tourist-spots-in-caba-la-union', 'tourist-spots-in-bauang-la-union',
+            'tourist-spots-in-burgos-la-union'],
+        'facts_first' => true,
+        'facts_heading' => 'Quick Facts About Tubao, La Union',
+        'facts' => [
+            'From Manila' => 'Bus to Rosario, about 5 hours, then a tricycle or jeepney, about 30 minutes',
+            'Best time to go' => 'November to April, or May 14 and 15 for the Mais Festival',
+            'Top 3 spots' => 'Sangbay and Lang-ay Falls, St. Isidore Church and the town plaza',
+            'What to buy' => 'Chichacorn and banana chips',
+        ],
+        'sections' => [
+            [
+                'eyebrow' => 'What to do',
+                'heading' => 'Things to do in Tubao, La Union',
+                'intro' => 'The main things to do in Tubao, La Union are visiting Sangbay and Lang-ay Falls, seeing the church that looks like the Baguio Cathedral and buying chichacorn in the poblacion. Tubao is a small farm town inland from Agoo, so a few hours is enough, or half a day with the falls.',
+                'table' => [
+                    'head' => ['What to do', 'Where', 'Good to know'],
+                    'rows' => [
+                        ['See the waterfalls', 'Barangay Rizal, about 8 to 9 km from the town hall', 'Ask for a guide at the barangay hall'],
+                        ['Visit St. Isidore the Farmer Church', 'Poblacion', 'About 100 meters from the municipal hall'],
+                        ['Rest under the acacias', 'Town plaza', 'Best in the late afternoon'],
+                        ['Stop for the river view', 'Anduyan Bridge', 'It is on the way to the falls'],
+                        ['Buy chichacorn', 'Pasalubong center, GAD Building', 'Open about 8 am to 4 pm'],
+                    ],
+                ],
+                'links' => [
+                    'tourist-spots-in-agoo-la-union' => 'Tourist spots in Agoo',
+                    'tourist-spots-in-pugo-la-union' => 'Tourist spots in Pugo',
+                    'tourist-spots-in-la-union' => 'Tourist spots in La Union',
+                ],
+            ],
+        ],
+    ],
+
+    'tourist-spots-in-santa-cruz-laguna' => [
+        'changed' => '2026-12-24',
+        'source' => 'Travel times are estimates and change with traffic. Festival dates move from year to year.',
+        'nav' => 'Quick facts',
+        'link_label' => 'Santa Cruz, Laguna: the capitol, the church and kesong puti',
+        'link_from' => ['tourist-spots-in-laguna', 'tourist-spots-in-pagsanjan-laguna', 'tourist-spots-in-pila-laguna', 'tourist-spots-in-lumban-laguna',
+            'tourist-spots-in-magdalena-laguna', 'tourist-spots-in-victoria-laguna', 'tourist-spots-in-liliw-laguna', 'tourist-spots-in-nagcarlan-laguna',
+            'tourist-spots-in-paete-laguna', 'tourist-spots-in-pakil-laguna', 'tourist-spots-in-calauan-laguna', 'tourist-spots-in-los-banos-laguna'],
+        'facts_first' => true,
+        'facts_heading' => 'Quick Facts About Santa Cruz, Laguna',
+        'facts' => [
+            'From Manila' => 'About 87 km, 2.5 to 3.5 hours by bus from Cubao, Buendia or Alabang',
+            'Best time to go' => 'January to April, with the Anilag Festival in mid-March',
+            'Top 3 spots' => 'Santa Cruz Church, the Provincial Capitol and the Bagumbayan kesong puti stalls',
+            'Known for' => 'Kesong puti, white cheese of carabao\'s milk',
+        ],
+        'sections' => [
+            [
+                'eyebrow' => 'What to do',
+                'heading' => 'Things to do in Santa Cruz, Laguna',
+                'intro' => 'The main things to do in Santa Cruz, Laguna are seeing the Immaculate Conception church, walking to the Provincial Capitol and buying kesong puti in Barangay Bagumbayan. Santa Cruz is the capital of the province, and it works best as a base for Pila, Pagsanjan and Lumban.',
+                'table' => [
+                    'head' => ['What to do', 'Where', 'Good to know'],
+                    'rows' => [
+                        ['See Santa Cruz Church', 'Pedro Guevarra Street, near the plaza', 'On this site since 1608, rebuilt from 1948'],
+                        ['Visit the Provincial Capitol', 'P. Guevarra Street', 'The same street as the church'],
+                        ['Buy kesong puti', 'Bagumbayan Road, about 2 km from the center', 'Bring a cooler and make it the last stop'],
+                        ['Go to the Anilag Festival', 'Capitol grounds', 'About a week in mid-March'],
+                    ],
+                ],
+                'links' => [
+                    'tourist-spots-in-pagsanjan-laguna' => 'Tourist spots in Pagsanjan',
+                    'tourist-spots-in-pila-laguna' => 'Tourist spots in Pila',
+                    'tourist-spots-in-lumban-laguna' => 'Tourist spots in Lumban',
+                    'tourist-spots-in-laguna' => 'Tourist spots in Laguna',
+                ],
+            ],
+        ],
+    ],
+
+    'tourist-spots-in-plaridel-bulacan' => [
+        'changed' => '2026-12-24',
+        'source' => 'Travel times are estimates and change with traffic.',
+        'nav' => 'Quick facts',
+        'link_label' => 'Plaridel, Bulacan: the 1602 church and the horse festival',
+        'link_from' => ['tourist-spots-in-bulacan', 'tourist-spots-in-pulilan-bulacan', 'tourist-spots-in-malolos-bulacan', 'tourist-spots-in-baliuag-bulacan',
+            'tourist-spots-in-guiguinto-bulacan', 'tourist-spots-in-calumpit-bulacan', 'tourist-spots-in-bustos-bulacan', 'tourist-spots-in-balagtas-bulacan',
+            'tourist-spots-in-bocaue-bulacan', 'tourist-spots-in-san-rafael-bulacan', 'tourist-spots-in-hagonoy-bulacan'],
+        'facts_first' => true,
+        'facts_heading' => 'Quick Facts About Plaridel, Bulacan',
+        'facts' => [
+            'From Manila' => 'About 41 km: 1 to 1.5 hours by car, or 1.5 to 2 hours by bus and jeepney',
+            'Best time to go' => 'December 29, for the horse festival',
+            'Top 3 spots' => 'Santiago Apostol Church, Simborio Chapel and the Battle of Quingua Monument',
+            'Old name' => 'Quingua, until 1936',
+        ],
+        'sections' => [
+            [
+                'eyebrow' => 'What to do',
+                'heading' => 'Things to do in Plaridel, Bulacan',
+                'intro' => 'The main things to do in Plaridel, Bulacan are seeing the Santiago Apostol Church, begun in 1602, the small Simborio Chapel near it and the monument to the 1899 Battle of Quingua. Come on December 29 to see horses and calesas bring the image of Saint James to town.',
+                'table' => [
+                    'head' => ['What to do', 'Where', 'Good to know'],
+                    'rows' => [
+                        ['See Santiago Apostol Church', 'Poblacion', 'Look for the Moorish trefoil arch and the 1961 marker'],
+                        ['See Simborio Chapel', 'Near the church', 'A low octagonal chapel, believed to be from the 1800s'],
+                        ['Visit the Battle of Quingua Monument', 'Barangay Agnaya', 'A short tricycle ride from the center'],
+                        ['Watch the horse festival', 'From Barangay Sipat to the poblacion', 'December 29, with a race in the afternoon'],
+                    ],
+                ],
+                'links' => [
+                    'tourist-spots-in-pulilan-bulacan' => 'Tourist spots in Pulilan, 2 km away',
+                    'tourist-spots-in-malolos-bulacan' => 'Tourist spots in Malolos',
+                    'tourist-spots-in-bulacan' => 'Tourist spots in Bulacan',
+                ],
+            ],
+        ],
+    ],
+
+    'tourist-spots-in-magalang-pampanga' => [
+        'changed' => '2026-12-24',
+        'source' => 'Travel times are estimates and change with traffic. Register and hire a guide before you hike.',
+        'nav' => 'Quick facts',
+        'link_label' => 'Magalang, Pampanga: Mount Arayat\'s North Peak and tamarind sweets',
+        'link_from' => ['tourist-spots-in-pampanga', 'tourist-spots-in-arayat-pampanga', 'tourist-spots-in-angeles-pampanga', 'tourist-spots-in-mabalacat-pampanga',
+            'tourist-spots-in-mexico-pampanga', 'tourist-spots-in-san-fernando-pampanga', 'tourist-spots-in-porac-pampanga', 'tourist-spots-in-candaba-pampanga',
+            'tourist-spots-in-bacolor-pampanga', 'tourist-spots-in-guagua-pampanga'],
+        'facts_first' => true,
+        'facts_heading' => 'Quick Facts About Magalang, Pampanga',
+        'facts' => [
+            'From Manila' => 'About 107 km: 2 to 2.5 hours by car, or a bus to Angeles or Dau and a jeepney',
+            'Best time to go' => 'November to May for hiking, August for Pyestang Camaru',
+            'Top 3 spots' => 'Mount Arayat North Peak, Banal a Bunduk and San Bartolome Church',
+            'What to buy' => 'Tamarind candy and pastillas de leche',
+        ],
+        'sections' => [
+            [
+                'eyebrow' => 'What to do',
+                'heading' => 'Things to do in Magalang, Pampanga',
+                'intro' => 'The main things to do in Magalang, Pampanga are hiking to the North Peak, the highest point of Mount Arayat, walking the Stations of the Cross at Banal a Bunduk and seeing San Bartolome Church. The hike takes about eight to nine hours up and down, and the rest fits in half a day.',
+                'table' => [
+                    'head' => ['What to do', 'Where', 'Good to know'],
+                    'rows' => [
+                        ['Hike the North Peak', 'Barangay Ayala, through the state university', 'Bring all your water, there is none on the mountain'],
+                        ['Walk Banal a Bunduk', 'Sitio Orchard, Barangay Ayala', 'Busiest in Holy Week'],
+                        ['See San Bartolome Church', 'Facing the town plaza', 'Built in 1866, with its feast on August 24'],
+                        ['Find a heliograph tower', 'Barangay Santa Cruz', 'A Spanish-era tower for signals made with sunlight'],
+                        ['Buy tamarind sweets', 'Town center', 'The town calls itself the Sweet Tamarind Capital'],
+                    ],
+                ],
+                'links' => [
+                    'tourist-spots-in-arayat-pampanga' => 'Tourist spots in Arayat, on the other side of the mountain',
+                    'tourist-spots-in-angeles-pampanga' => 'Tourist spots in Angeles',
+                    'tourist-spots-in-pampanga' => 'Tourist spots in Pampanga',
+                ],
+            ],
+        ],
+        'faq' => [
+            'Where is Magalang, Pampanga?' => 'Magalang is on the northern slopes of Mount Arayat, about 107 km from Manila by road. You reach it through Angeles or Mabalacat.',
         ],
     ],
 

@@ -22,6 +22,12 @@ final class PageMeta
         return self::$map[$path] ?? null;
     }
 
+    /** True for a page that is its own canonical whatever the database says ('own_canonical' in its entry). */
+    public static function ownCanonical(string $path): bool
+    {
+        return !empty(self::entry($path)['own_canonical']);
+    }
+
     /** Give the page ($path without the first slash) its written title and description. */
     public static function apply(string $path, $page): void
     {

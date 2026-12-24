@@ -1,10 +1,13 @@
 {{-- Extra sections of a keyword guide (App\Support\GuideExtras, database/data/guide_extras.php): places or directions
-     as cards, then quick facts. Args: $x (the page's entry). --}}
+     as cards, then quick facts (first when the entry has 'facts_first'). Args: $x (the page's entry). --}}
 <section id="extras" class="gx-sec py-10 md:py-14">
     <div class="pk-wrap">
         @php $instead = !empty($x['instead']) ? \App\Support\GuideExtras::live([$x['instead']['slug'] => $x['instead']['label']], (string) ($page->slug ?? '')) : []; @endphp
         @if($instead)
             <p class="gxe-instead">{{ $x['instead']['text'] }} <a href="{{ url($instead[0]['slug']) }}">{{ $instead[0]['label'] }}</a></p>
+        @endif
+        @if(!empty($x['facts']) && !empty($x['facts_first']))
+            @include('partials.guide-extras-facts', ['x' => $x, 'first' => true])
         @endif
         @foreach($x['sections'] as $s)
             <div class="gxe">
@@ -46,20 +49,8 @@
                 @endif
             </div>
         @endforeach
-        @if(!empty($x['facts']))
-            <div class="gx-facts gxe-facts">
-                <div class="gx-facts__head"><h2 class="font-display font-extrabold text-ink-900 text-xl sm:text-2xl tracking-tight">{{ $x['facts_heading'] }}</h2></div>
-                <div class="gx-facts__grid {{ count($x['facts']) % 2 ? 'gx-facts__grid--odd' : '' }}">
-                    @foreach($x['facts'] as $label => $value)
-                        <div class="gx-fact" style="--c:#13669c">
-                            <div class="min-w-0">
-                                <p class="gx-fact__label">{{ $label }}</p>
-                                <p class="gx-fact__big">{{ $value }}</p>
-                            </div>
-                        </div>
-                    @endforeach
-                </div>
-            </div>
+        @if(!empty($x['facts']) && empty($x['facts_first']))
+            @include('partials.guide-extras-facts', ['x' => $x, 'first' => false])
         @endif
         <p class="gxe-checked">@if(!empty($x['checked']))Checked {{ $x['checked'] }}. @endif{{ $x['source'] ?? '' }}</p>
     </div>
@@ -88,5 +79,6 @@
     .gxe-links a { display: inline-block; padding: .5rem .9rem; border-radius: 999px; background: #eef6fb; color: #13669c; font-size: .88rem; font-weight: 700; }
     .gxe-links a:hover { background: #13669c; color: #fff; }
     .gxe-facts { margin-top: 2.25rem; }
+    .gxe-facts--first { margin: 0 0 2.75rem; }
     .gxe-checked { margin-top: 1rem; font-size: .8rem; color: #64748b; }
 </style>
