@@ -10,14 +10,23 @@ $apayao = [
         'restaurant-in-tuguegarao' => 'Where to eat in Tuguegarao, a gateway to Apayao',
     ],
 ];
+// 'post:...' is a blog post found by its title (App\Support\GuideExtras::live)
 $hundred = [
-    'changed' => '2026-12-23',
-    'links' => ['hundred-islands-alaminos-pangasinan' => 'Hundred Islands: how to get there, fees and itinerary'],
-];
-$alaminos = [
-    'changed' => '2026-12-23',
+    'changed' => '2026-12-24',
     'links' => [
         'hundred-islands-alaminos-pangasinan' => 'Hundred Islands: how to get there, fees and itinerary',
+        'post:Hundred Islands@2026-12-23' => '',
+    ],
+];
+$festivals = [
+    'changed' => '2026-12-24',
+    'links' => ['post:Top 20 Festivals' => 'Top 20 Festivals in the Philippines'],
+];
+$alaminos = [
+    'changed' => '2026-12-24',
+    'links' => [
+        'hundred-islands-alaminos-pangasinan' => 'Hundred Islands: how to get there, fees and itinerary',
+        'post:Hundred Islands@2026-12-23' => '',
         'beach-resorts-in-pangasinan' => 'Beach resorts in Pangasinan, by town',
         'resort-in-alaminos-pangasinan' => 'Resorts in Alaminos, near the Hundred Islands',
     ],
@@ -78,6 +87,36 @@ return [
     'resort-in-alaminos-pangasinan' => $hundred,
     'beach-resort-in-alaminos-pangasinan' => $hundred,
     'restaurant-in-alaminos-pangasinan' => $hundred,
+    'resort-in-pangasinan' => $hundred,
+    'best-resort-in-pangasinan' => $hundred,
+    'resort-and-hotel-in-pangasinan' => $hundred,
+    'resort-in-pangasinan-with-pool' => $hundred,
+    'beach-resort-in-pangasinan' => $hundred,
+    'beach-resorts-in-pangasinan' => $hundred,
+    'best-beach-resort-in-pangasinan' => $hundred,
+    'beach-resort-in-pangasinan-white-sand' => $hundred,
+    'beach-resort-in-pangasinan-bolinao' => $hundred,
+    'beach-resort-in-lingayen-pangasinan' => $hundred,
+    'beach-resort-in-dasol-pangasinan' => $hundred,
+    'beach-resort-in-dagupan-pangasinan' => $hundred,
+    'beach-resort-in-san-fabian-pangasinan' => $hundred,
+    'beach-resort-in-sual-pangasinan' => $hundred,
+    'beach-resort-in-tambobong-pangasinan' => $hundred,
+    'resort-hotel-in-pangasinan' => $hundred,
+    'resort-in-dagupan-city-pangasinan' => $hundred,
+    'resort-in-dagupan-pangasinan' => $hundred,
+    'resort-in-dasol-pangasinan' => $hundred,
+    'resort-in-lingayen-pangasinan' => $hundred,
+    'resort-in-pangasinan-bolinao' => $hundred,
+    'resort-in-pangasinan-philippines' => $hundred,
+    'resort-in-pangasinan-san-fabian' => $hundred,
+    'resort-in-san-carlos-pangasinan' => $hundred,
+    'resort-in-urdaneta-city-pangasinan' => $hundred,
+    'resort-urdaneta-pangasinan-philippines' => $hundred,
+    'cozy-resort-in-rosales-pangasinan' => $hundred,
+
+    'fiestas/giant-lantern-festival' => $festivals,
+    'fiestas/sumbingtik-festival' => $festivals,
 
     'tourist-spots-in-baguio-city-benguet' => $baguio,
     'tourist-spots-in-benguet' => $baguio,
@@ -96,7 +135,7 @@ return [
     'fiestas/lapat-festival' => $apayao,
     'fiestas/panagbunga-festival' => $apayao,
     'fiestas/kabinnulig-festival' => $apayao,
-    'fiestas/say-am-festival' => $apayao,
+    'fiestas/say-am-festival' => ['changed' => '2026-12-24', 'links' => $festivals['links'] + $apayao['links']],
     'fiestas/pinya-festival-pudtol' => $apayao,
     'fiestas/rambak-ni-mannalon' => $apayao,
 

@@ -470,10 +470,10 @@
 
     // --- Typeahead (search overlay, homepage hero, any [data-rg-typeahead]).
     var endpoint = @json(route('search.suggest'));
-    var TYPE = {destination:{k:'pin',c:'#13669c',bg:'#d6eaf5'},resort:{k:'bed',c:'#047857',bg:'#d1fae5'},restaurant:{k:'cup',c:'#c0392b',bg:'#fbecea'},spot:{k:'cam',c:'#7c3aed',bg:'#ede9fe'},region:{k:'map',c:'#b45309',bg:'#fef3c7'},blog:{k:'doc',c:'#475569',bg:'#e2e8f0'}};
+    var TYPE = {destination:{k:'pin',c:'#13669c',bg:'#d6eaf5'},resort:{k:'bed',c:'#047857',bg:'#d1fae5'},restaurant:{k:'cup',c:'#c0392b',bg:'#fbecea'},spot:{k:'cam',c:'#7c3aed',bg:'#ede9fe'},region:{k:'map',c:'#b45309',bg:'#fef3c7'},blog:{k:'doc',c:'#475569',bg:'#e2e8f0'},fiesta:{k:'pin',c:'#b83a20',bg:'#fff3ef'},town:{k:'map',c:'#13669c',bg:'#d6eaf5'}};
     var ICON = {pin:'<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>',bed:'<path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/>',cup:'<path d="M10 2v2"/><path d="M14 2v2"/><path d="M6 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/>',cam:'<path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/>',map:'<path d="M9 18l-6 3V6l6-3 6 3 6-3v15l-6 3-6-3z"/><path d="M9 3v15"/><path d="M15 6v15"/>',doc:'<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v6h6"/>'};
-    var GROUP_ORDER = ['region','destination','resort','restaurant','business','spot','blog'];
-    var GROUP_LABEL = {region:'Regions',destination:'Destinations',resort:'Stays',restaurant:'Food finds',business:'Local businesses',spot:'Tourist spots',blog:'Blog'};
+    var GROUP_ORDER = ['region','destination','resort','restaurant','business','spot','fiesta','town','blog'];
+    var GROUP_LABEL = {fiesta:'Festivals',town:'Towns in our province guides',region:'Regions',destination:'Destinations',resort:'Stays',restaurant:'Food finds',business:'Local businesses',spot:'Tourist spots',blog:'Blog'};
     function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c];});}
     function svgIcon(k){return '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(ICON[k]||ICON.pin)+'</svg>';}
     function initTypeaheads() { document.querySelectorAll('[data-rg-typeahead]:not([data-ta-ready])').forEach(function (wrap) {
@@ -488,9 +488,16 @@
             var thumb=it.image?'<span class="rg-ns-ico" style="background:#f1f5f9"><img src="'+esc(it.image)+'" alt="'+esc(it.label)+'" style="width:100%;height:100%;object-fit:cover;display:block"></span>':'<span class="rg-ns-ico" style="background:'+tp.bg+';color:'+tp.c+'">'+svgIcon(tp.k)+'</span>';
             return '<a href="'+esc(it.url)+'" class="rg-ns-item flex items-center gap-3 px-3 py-2 no-underline" role="option">'+thumb+'<span class="min-w-0 flex-1"><span class="block text-sm font-semibold text-slate-900 truncate">'+esc(it.label)+'</span>'+(it.sub?'<span class="block text-xs text-slate-500 truncate">'+esc(it.sub)+'</span>':'')+'</span></a>';
         }
-        function render(res,q){
+        // nothing found: a friendly line and a few guides (SearchController::noMatch)
+        function noMatch(help,q){
+            help=help||{};
+            var h='<div class="px-4 py-4 text-sm text-slate-500"><strong class="block text-slate-900">No match for “'+esc(q)+'”</strong>'+esc(help.text||'')+'</div>';
+            (help.links||[]).forEach(function(l){h+='<a href="'+esc(l.url)+'" class="block px-4 py-2 text-sm font-semibold text-brand-700 no-underline">'+esc(l.label)+'</a>';});
+            return h;
+        }
+        function render(res,q,help){
             res=res||[];
-            if(!res.length){if(window.rgTrack)window.rgTrack('search_no_results',String(q).toLowerCase().slice(0,80));panel.innerHTML='<div class="px-4 py-4 text-sm text-slate-500">No matches for “'+esc(q)+'”</div>';open();return;}
+            if(!res.length){if(window.rgTrack)window.rgTrack('search_no_results',String(q).toLowerCase().slice(0,80));panel.innerHTML=noMatch(help,q);open();return;}
             var groups={};res.forEach(function(it){var t=it.type||'other';(groups[t]=groups[t]||[]).push(it);});
             var order=GROUP_ORDER.slice();Object.keys(groups).forEach(function(t){if(order.indexOf(t)<0)order.push(t);});
             var h='';order.forEach(function(t){var arr=groups[t];if(!arr||!arr.length)return;h+='<div class="rg-ns-group">'+esc(GROUP_LABEL[t]||t)+'</div>';arr.forEach(function(it){h+=row(it);});});
@@ -499,7 +506,7 @@
         function fetchSuggest(q, go){
             fetch(endpoint+'?q='+encodeURIComponent(q),{headers:{'Accept':'application/json','X-Requested-With':'XMLHttpRequest'}})
                 .then(function(r){return r.json();})
-                .then(function(d){ if(input.value.trim()!==q) return; if (go && d.results && d.results[0]) { window.location.href = d.results[0].url; return; } render(d.results,q); })
+                .then(function(d){ if(input.value.trim()!==q) return; if (go && d.results && d.results[0]) { window.location.href = d.results[0].url; return; } render(d.results,q,d.help); })
                 .catch(function(){});
         }
         function hl(rows){rows.forEach(function(r,i){r.classList.toggle('is-active',i===active);if(i===active)r.scrollIntoView({block:'nearest'});});}

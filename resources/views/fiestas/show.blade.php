@@ -33,6 +33,10 @@
 <div class="pk-wrap pt-10 pb-16 lg:pt-14">
     <div class="pk-grid pk-grid--narrow">
         <article class="pk-main pk-guide page-fiesta-{{ $fiesta->slug }}" data-pk-main>
+            @if($fiesta->slug === 'hundred-islands-festival')
+                @php $hiPost = \App\Support\GuideExtras::live(['post:Hundred Islands@2026-12-23' => ''])[0] ?? null; @endphp
+                <p class="pk-card pk-card--sand sm:p-6 mb-8 text-slate-700 text-lg">Planning a visit? <a href="{{ url('/hundred-islands-alaminos-pangasinan') }}" class="font-bold text-brand-700 underline">See our Hundred Islands tour guide</a> for the way there, the fees and a one-day plan.@if($hiPost) Also read: <a href="{{ url($hiPost['slug']) }}" class="font-bold text-brand-700 underline">{{ $hiPost['label'] }}</a>@endif</p>
+            @endif
             <div class="prose prose-slate prose-lg max-w-none text-slate-700 leading-relaxed rg-fiesta-prose">
                 @php $fiestaHtml = ''; foreach ($blocks as $block) { $fiestaHtml .= $renderer->renderBlock($block, ['fiesta' => $fiesta]); } @endphp
                 {{-- ads: in-article units between the blocks of longer fiesta pages --}}

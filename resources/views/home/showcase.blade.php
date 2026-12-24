@@ -50,12 +50,15 @@
             <div class="relative mt-8 rg-ta--dropdown" data-rg-typeahead>
                 <div class="sx-search">
                     <svg class="w-5 h-5 text-slate-400 shrink-0 ml-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-7.5-7-13a7 7 0 0 1 14 0c0 5.5-7 13-7 13z"/><circle cx="12" cy="8" r="2.5"/></svg>
-                    <input data-ta-input type="search" autocomplete="off" spellcheck="false" placeholder="Where do you want to go?" aria-label="Search destinations, food and festivals" role="combobox" aria-expanded="false" aria-autocomplete="list" class="flex-1 min-w-0 bg-transparent border-0 focus:ring-0 text-slate-900 placeholder-slate-400 text-base sm:text-lg px-3 py-3">
+                    <input data-ta-input type="search" autocomplete="off" spellcheck="false" placeholder="Where are you going?" aria-label="Where are you going? Search destinations, food and festivals" role="combobox" aria-expanded="false" aria-autocomplete="list" class="flex-1 min-w-0 bg-transparent border-0 focus:ring-0 text-slate-900 placeholder-slate-400 text-base sm:text-lg px-3 py-3">
                     <button data-ta-clear type="button" class="hidden" aria-label="Clear"></button>
                     <button data-ta-submit type="button" class="rg-btn rg-btn--coral rg-btn--lg shrink-0">Explore{!! $arrow !!}</button>
                 </div>
                 <div data-ta-panel class="rg-ta-panel hidden" role="listbox" aria-label="Search suggestions"></div>
             </div>
+            @accounts
+            <p class="mt-5"><a href="{{ route('create-your-adventure') }}" class="rg-btn rg-btn--lg sx-plan">Plan your trip{!! $arrow !!}</a></p>
+            @endaccounts
             <div class="mt-4 flex flex-wrap items-center gap-2 text-sm">
                 <span class="text-white/70 font-medium mr-1">Popular:</span>
                 @foreach(array_slice($data['trending'], 0, 5) as $t)
@@ -447,6 +450,8 @@
     .sx-search input::-webkit-search-cancel-button { -webkit-appearance: none; display: none; }
     @media (max-width: 480px) { .sx-search .rg-btn { padding: .8rem 1rem; } .sx-search .rg-btn span { display: none; } }
     .sx-hero .rg-ta-panel { color: #0f172a; }
+    .sx-plan { background: #ffc74a; color: #0b1b2b; }
+    .sx-plan:hover { background: #ffd166; color: #0b1b2b; }
 
     .sx-eyebrow { font-size: .72rem; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; margin-bottom: .6rem; }
     .sx-h2 { font-size: clamp(1.85rem, 3.4vw, 2.75rem); line-height: 1.1; font-weight: 800; color: #0b1b2b; letter-spacing: -0.025em; }
@@ -705,13 +710,22 @@
             a.addEventListener('mouseleave', off); a.addEventListener('blur', off);
         });
     });
-    // Rail arrows
+    // Rail arrows: every click moves the row. Quick clicks add up (they count from where the row is going, not
+    // from where it is), and at either end the row goes round to the other end.
     document.querySelectorAll('[data-sx-rail-prev],[data-sx-rail-next]').forEach(function (b) {
+        var prev = b.hasAttribute('data-sx-rail-prev'), key = b.getAttribute(prev ? 'data-sx-rail-prev' : 'data-sx-rail-next');
+        var rail = document.querySelector('[data-sx-rail="' + key + '"]'); if (!rail) return;
+        // no arrows when all the cards fit
+        var fit = function () { b.style.display = rail.scrollWidth - rail.clientWidth > 4 ? '' : 'none'; };
+        fit(); window.addEventListener('resize', fit, { passive: true });
         b.addEventListener('click', function () {
-            var key = b.getAttribute('data-sx-rail-prev') || b.getAttribute('data-sx-rail-next');
-            var rail = document.querySelector('[data-sx-rail="' + key + '"]'); if (!rail) return;
-            var card = rail.firstElementChild; var step = card ? card.getBoundingClientRect().width + 16 : 280;
-            rail.scrollBy({ left: b.hasAttribute('data-sx-rail-prev') ? -step * 2 : step * 2, behavior: 'smooth' });
+            var card = rail.firstElementChild, step = (card ? card.getBoundingClientRect().width + 16 : 280) * 2;
+            var max = rail.scrollWidth - rail.clientWidth, now = Date.now();
+            var at = rail.sxAt && now - rail.sxAt < 700 ? rail.sxTo : rail.scrollLeft, to;
+            if (prev) to = at <= 4 ? max : Math.max(0, at - step);
+            else to = at >= max - 4 ? 0 : Math.min(max, at + step);
+            rail.sxTo = to; rail.sxAt = now;
+            rail.scrollTo({ left: to, behavior: still ? 'auto' : 'smooth' });
         });
     });
 })();

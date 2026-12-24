@@ -255,7 +255,7 @@
             if (n === ST.preview) preview();
         }, reduce ? 0 : 200);
         var from = S.step;
-        S.step = n;
+        S.step = n; S.movedAt = Date.now();
         // the funnel counts the steps after the kind of trip as before: Destination 1 ... Preview 5
         if (window.rgTrack && n > from) {
             if (from === ST.kind && S.kind) window.rgTrack('planner_kind', S.kind + (S.kSlug ? ' ' + S.kSlug : '') + (S.kProv ? ' (' + S.kProv + ')' : ''), 0);
@@ -265,6 +265,16 @@
         if (n === ST.ints && S.who === 'Family with kids' && !S.interests.length) toggleInterest('family', true);
         if (n === ST.route && from < ST.route) enterRoute();
         chrome();
+    }
+    // Next always answers a tap: while a choice is missing it only looks inactive, and a tap shows what to pick
+    function setNext(on) { var b = $('[data-next]'); b.disabled = false; b.setAttribute('aria-disabled', on ? 'false' : 'true'); }
+    function nudge() {
+        var el = null, h = $('[data-hint]');
+        if (S.step === ST.kind) el = !S.kind ? $('.tw-kinds') : $('[data-k-panel="' + (S.kind === 'markers' || S.kSlug ? 'where' : S.kind) + '"]');
+        if (S.step === ST.dest) el = $('.tw-dests');
+        if (S.step === ST.route) { el = R && R.start ? $('[data-r-list]') : $('[data-r-starts]'); if (R && R.start) hint('Add at least one stop first.'); }
+        scrollToPanel(el);
+        [el, h].forEach(function (x) { if (!x) return; x.classList.remove('tw-nudge'); void x.offsetWidth; x.classList.add('tw-nudge'); });
     }
     function chrome() {
         // the steps this trip uses, numbered in order (a trail trip has no destination or interests step)
@@ -280,25 +290,29 @@
         $('[data-back]').hidden = S.step === ST.kind;
         var next = $('[data-next]'), lbl = $('[data-next-label]');
         next.classList.remove('is-ready');
-        if (S.step === ST.kind) { next.disabled = !kindReady(); lbl.textContent = 'Next'; next.classList.toggle('is-ready', kindReady()); hint(kindHint()); }
-        if (S.step === ST.origin) { next.disabled = false; lbl.textContent = S.origin ? 'Next' : 'Skip'; hint(S.origin ? 'Setting off from <b>' + esc(S.origin.n) + '</b>. Next: ' + (fixedProv() ? 'how long you are staying.' : 'where you are headed.') : 'Choose where you set off from, or skip it.'); }
-        if (S.step === ST.dest) { next.disabled = !S.prov; lbl.textContent = 'Next'; hint(S.prov ? esc(S.prov) + ' it is. Next: how long you are staying.' : 'Choose a destination to start.'); }
-        if (S.step === ST.days) { next.disabled = false; lbl.textContent = 'Next'; hint(plural(S.days, 'day', 'days') + ' at a ' + S.pace + ' pace, up to ' + plural(S.hours, 'hour', 'hours') + ' a day, ' + MODE_LABEL[S.transport].toLowerCase() + (S.who ? ', ' + esc(S.who.toLowerCase()) : '') + '.'); }
-        if (S.step === ST.ints) { next.disabled = false; lbl.textContent = 'Plan my route'; hint(S.interests.length ? S.interests.map(function (i) { return LABELS[i]; }).join(', ') : 'No preference: we will show the best of everything.'); }
+        if (S.step === ST.kind) { setNext(kindReady()); lbl.textContent = 'Next'; next.classList.toggle('is-ready', kindReady()); hint(kindHint()); }
+        if (S.step === ST.origin) { setNext(true); lbl.textContent = S.origin ? 'Next' : 'Skip'; hint(S.origin ? 'Setting off from <b>' + esc(S.origin.n) + '</b>. Next: ' + (fixedProv() ? 'how long you are staying.' : 'where you are headed.') : 'Choose where you set off from, or skip it.'); }
+        if (S.step === ST.dest) { setNext(!!S.prov); lbl.textContent = 'Next'; hint(S.prov ? esc(S.prov) + ' it is. Next: how long you are staying.' : 'Choose a destination to start.'); }
+        if (S.step === ST.days) { setNext(true); lbl.textContent = 'Next'; hint(plural(S.days, 'day', 'days') + ' at a ' + S.pace + ' pace, up to ' + plural(S.hours, 'hour', 'hours') + ' a day, ' + MODE_LABEL[S.transport].toLowerCase() + (S.who ? ', ' + esc(S.who.toLowerCase()) : '') + '.'); }
+        if (S.step === ST.ints) { setNext(true); lbl.textContent = 'Plan my route'; hint(S.interests.length ? S.interests.map(function (i) { return LABELS[i]; }).join(', ') : 'No preference: we will show the best of everything.'); }
         if (S.step === ST.days && fixedProv()) lbl.textContent = 'Plan my route';
         if (S.step === ST.route) {
             var stops = R ? R.days.reduce(function (n, d) { return n + d.stops.length; }, 0) : 0;
-            next.disabled = !stops; lbl.textContent = 'See my route';
+            setNext(stops > 0); lbl.textContent = 'See my route';
             next.classList.toggle('is-ready', stops > 0);
             if (!R || !R.start) hint('Choose where you start.');
             else hint('<b>Day ' + (R.d + 1) + ' of ' + S.days + '</b> · ' + plural(R.days[R.d].stops.length, 'stop', 'stops') + ' · ' + short(Math.max(0, D.budget - R.used)) + ' left on Day ' + (R.d + 1));
         }
-        if (S.step === ST.preview) { next.disabled = S.busy; lbl.textContent = 'Create my trip'; next.classList.add('is-ready'); hint('Looks good? Create it. You can still change anything afterwards.'); }
+        if (S.step === ST.preview) { setNext(true); next.disabled = S.busy; lbl.textContent = 'Create my trip'; next.classList.add('is-ready'); hint('Looks good? Create it. You can still change anything afterwards.'); }
         $$('[data-dest-name]').forEach(function (e) { e.textContent = S.prov || ''; });
         $$('[data-origin-name]').forEach(function (e) { e.textContent = S.origin ? ' · from ' + S.origin.n : ''; });
         $$('[data-kind-name]').forEach(function (e) { e.textContent = S.theme ? ' · ' + themeName() : ''; });
     }
     $('[data-next]').addEventListener('click', function () {
+        // the second tap of a double tap must not jump over the step that just opened
+        if (S.movedAt && Date.now() - S.movedAt < 400) return;
+        if (this.getAttribute('aria-disabled') === 'true') { nudge(); return; }
+        if (S.step === ST.origin) S.originTouched = true;
         if (S.step < ST.route) go(nextOf(S.step));
         else if (S.step === ST.route) finishRoute();
         else create();
@@ -447,7 +461,9 @@
                 D.towns = (d.towns || []).map(function (t) { return { k: t[0], n: t[1], p: t[2], ll: [t[3], t[4]], i: t[5], c: !!t[6], q: fold(t[1] + ' ' + t[2]) }; });
                 D.townBy = {}; D.towns.forEach(function (t) { D.townBy[t.k] = t; });
                 D.airports = airportsFrom(d.airports);
-                $$('[data-o-pick]').forEach(function (b) { var t = D.townBy[b.dataset.oPick]; if (t) { b.textContent = t.n; b.disabled = false; } else b.hidden = true; });
+                $$('[data-o-pick]').forEach(function (b) { var t = D.townBy[b.dataset.oPick]; if (t) b.textContent = t.n; else b.hidden = true; });
+                // Manila is filled in as the starting point until the traveler picks another town or skips it
+                if (!S.origin && !S.originTouched && S.step <= ST.origin && D.townBy['Metro Manila|manila']) setOrigin(D.townBy['Metro Manila|manila']);
                 return D.towns;
             })
             .catch(function () { D.townsP = null; oStatus('We could not load the towns just now. You can skip this step.'); return []; });
@@ -475,6 +491,7 @@
         D.oHubs = null; S.cm = {}; legMemo = {};
         var box = $('[data-o-picked]');
         box.hidden = !t;
+        $$('.tw-chip[data-o-pick]').forEach(function (b) { b.classList.toggle('is-on', !!t && b.dataset.oPick === t.k); });
         if (t) {
             box.innerHTML = '<span class="tw-origin__pin">' + ICON.pin + '</span><span><small>Setting off from</small><b>' + esc(t.n) + '</b><em>' + esc(t.p) + '</em></span><button type="button" class="tw-link" data-o-change>Change</button>';
             $('[data-o-list]').innerHTML = ''; $('[data-o-q]').value = '';
@@ -502,10 +519,12 @@
             });
         }, function () { oStatus('We could not get your location. Type your town instead.'); }, { maximumAge: 600000, timeout: 12000 });
     });
-    $('[data-o-skip]').addEventListener('click', function () { setOrigin(null); go(nextOf(ST.origin)); });
+    $('[data-o-skip]').addEventListener('click', function () { S.originTouched = true; setOrigin(null); go(nextOf(ST.origin)); });
     root.addEventListener('click', function (e) {
         var o = e.target.closest('[data-o-pick]');
         if (o && S.step === ST.origin) {
+            S.originTouched = true;
+            $$('.tw-chip[data-o-pick]').forEach(function (b) { b.classList.toggle('is-on', b === o); }); // answers the tap while the towns load
             loadTowns().then(function () {
                 var t = D.townBy && D.townBy[o.dataset.oPick]; if (!t) return;
                 setOrigin(t);
@@ -513,7 +532,7 @@
             });
             return;
         }
-        if (e.target.closest('[data-o-change]')) { setOrigin(null); var q = $('[data-o-q]'); if (q) q.focus(); }
+        if (e.target.closest('[data-o-change]')) { S.originTouched = true; setOrigin(null); var q = $('[data-o-q]'); if (q) q.focus(); }
     });
     loadTowns();
     // on the destination cards: about how long it takes to get there from home
@@ -1898,7 +1917,7 @@
         itinerary();
         foods();
         var stops = R.days.reduce(function (n, d) { return n + d.stops.length; }, 0);
-        if (!stops) { $('[data-next]').disabled = true; hint('No stops left. Go back to add some, or tap Undo.'); }
+        if (!stops) { setNext(false); hint('No stops left. Go back to add some, or tap Undo.'); }
         else chrome();
         if (!GM.state || GM.state === 'off' || GM.state === 'failed' || !R.days[GDAY] || !R.days[GDAY].stops.length) {
             GDAY = 0; for (var i = 0; i < R.days.length; i++) if (R.days[i].stops.length) { GDAY = i; break; }

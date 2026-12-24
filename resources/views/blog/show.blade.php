@@ -46,6 +46,17 @@
 <div class="pk-wrap pt-10 pb-16 lg:pt-14">
     <div class="pk-grid pk-grid--narrow">
         <article class="pk-main pk-guide page-blog-post" data-pk-main>
+            {{-- a short answer first, for posts that have one (database/data/blog_answers.php) --}}
+            @php $answer = (require database_path('data/blog_answers.php'))[$post->slug] ?? null; @endphp
+            @if($answer)
+                <section class="pk-card pk-card--sand sm:p-6 mb-8">
+                    <h2 class="pk-h2 !text-2xl sm:!text-3xl !mt-0 !mb-0">{{ $answer['heading'] }}</h2>
+                    <p class="text-slate-700 text-lg leading-relaxed mt-3">{{ $answer['text'] }}</p>
+                    <ul class="mt-3 space-y-3 text-slate-700">
+                        @foreach($answer['points'] as $k => $v)<li><strong>{{ $k }}:</strong> {{ $v }}</li>@endforeach
+                    </ul>
+                </section>
+            @endif
             {{-- TL;DR + WWWW summary cards: editable in the mother system, render only
                  when populated so unedited posts degrade gracefully. --}}
             @include('partials.summary-blocks', ['tldr' => $post->tldr, 'wwww' => $post->wwww_json])

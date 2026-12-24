@@ -149,7 +149,7 @@
         <header class="tw-head">
             <p class="tw-eyebrow"><span data-step-of>Step 2 of 7</span><span data-kind-name></span></p>
             <h2 class="tw-title">Where are you coming from?</h2>
-            <p class="tw-lede">Your home town, or wherever you set off from. We suggest how to get there, step by step, and count the trip in your first day.</p>
+            <p class="tw-lede">We start with Manila: keep it, or change it to your home town or wherever you set off from. We suggest how to get there, step by step, and count the trip in your first day.</p>
         </header>
         <div class="tw-origin">
             <div class="tw-origin__bar">
@@ -165,7 +165,7 @@
                 <h3 class="tw-h3">Popular starting points</h3>
                 <div class="tw-chips" data-o-popular>
                     @foreach(['Metro Manila|manila', 'Metro Manila|quezon', 'Metro Manila|makati', 'Cebu|cebu', 'Davao del Sur|davao', 'Pampanga|angeles', 'Iloilo|iloilo', 'Benguet|baguio', 'Misamis Oriental|cagayan de oro', 'Negros Occidental|bacolod'] as $k)
-                        <button type="button" class="tw-chip" data-o-pick="{{ $k }}" disabled>{{ \Illuminate\Support\Str::title(explode('|', $k)[1]) }}</button>
+                        <button type="button" class="tw-chip" data-o-pick="{{ $k }}">{{ \Illuminate\Support\Str::title(explode('|', $k)[1]) }}</button>
                     @endforeach
                 </div>
             </div>
@@ -420,9 +420,9 @@
     <div class="tw-dock" data-dock>
         <div class="tw-dock__in">
             <button type="button" class="tw-back" data-back hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg><span>Back</span></button>
-            <p class="tw-dock__hint" data-hint>Choose a destination to start.</p>
+            <p class="tw-dock__hint" data-hint>Choose the kind of trip you want.</p>
             <div class="tw-dock__go">
-                <button type="button" class="tw-next" data-next disabled><span data-next-label>Next</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+                <button type="button" class="tw-next" data-next aria-disabled="true"><span data-next-label>Next</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
             </div>
         </div>
     </div>

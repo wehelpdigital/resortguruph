@@ -56,8 +56,8 @@
                         Start planning
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
                     </a>
-                    <a href="#plan" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-white text-slate-800 font-bold text-base border border-slate-200 hover:border-slate-300 hover:bg-slate-50 transition">
-                        See How It Works
+                    <a href="#sample" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-white text-slate-800 font-bold text-base border border-slate-200 hover:border-slate-300 hover:bg-slate-50 transition">
+                        See a sample trip
                     </a>
                 </div>
                 <div class="flex flex-wrap items-center gap-x-5 gap-y-2 mt-6 text-sm text-slate-500 font-medium">
@@ -82,6 +82,37 @@
                 </div>
             </div>
         </div>
+    </div>
+</section>
+
+{{-- A SAMPLE TRIP, before anyone has to sign in: the day in our Hundred Islands guide (resources/views/guides/hundred-islands.blade.php) --}}
+<section id="sample" class="py-16 bg-white scroll-mt-24">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <div class="text-[11px] uppercase tracking-[0.2em] font-bold text-rose-700 mb-3">Sample trip</div>
+            <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 leading-tight mb-3">One day in the Hundred Islands, Pangasinan</h2>
+            <p class="text-lg text-slate-600">This is what a planned day looks like: each stop in order, with a time. No account needed to look.</p>
+        </div>
+        <ol class="space-y-6">
+            @foreach([
+                ['6:30 am', 'Lucap Wharf, Alaminos City', 'Register, pay, and agree on the islands and pickup times with the boatman.'],
+                ['7:30 am', "Governor's Island", 'Climb to the View Deck first, while it is still early.'],
+                ['9:30 am', 'Marcos or Cuenco Island', 'See a cave: Marcos for the jump, Cuenco with children.'],
+                ['11:00 am', "Children's Island", 'Swim in the shallows and eat the lunch you brought.'],
+                ['1:00 pm', 'Quezon Island', 'Snorkel or kayak.'],
+                ['3:30 pm', 'Back to Lucap Wharf', 'Rinse off, then buy Alaminos longganisa before the trip home.'],
+            ] as [$time, $stop, $do])
+                <li class="flex gap-4">
+                    <span class="font-bold text-rose-700 shrink-0" style="width:5rem">{{ $time }}</span>
+                    <span><span class="block font-bold text-slate-900 text-lg leading-tight">{{ $stop }}</span><span class="block text-slate-600 leading-relaxed">{{ $do }}</span></span>
+                </li>
+            @endforeach
+        </ol>
+        <p class="mt-8 text-slate-600">Times are a guide. The boatman may change the order for the tide or the weather. <a href="{{ url('/hundred-islands-alaminos-pangasinan') }}" class="font-bold text-rose-700">Read the Hundred Islands guide</a></p>
+        <div class="flex flex-wrap gap-3 mt-6">
+            <a href="{{ route('dashboard.trips.create') }}" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-red-500 text-white font-bold text-base hover:bg-red-600 shadow-lg shadow-red-500/20 transition">Plan my own trip</a>
+        </div>
+        <p class="mt-4 text-sm text-slate-500">You sign in or make a free account first, so your trip is saved.</p>
     </div>
 </section>
 

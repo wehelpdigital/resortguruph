@@ -1711,6 +1711,45 @@ return [
         ],
     ],
 
+    'tourist-spots-in-quirino' => [
+        'changed' => '2026-12-24',
+        'nav' => 'Quick answer',
+        'source' => 'Travel times are estimates. The caves and river trips need a guide.',
+        'sections' => [
+            [
+                'eyebrow' => 'Quick answer',
+                'heading' => 'What are the best tourist spots in Quirino?',
+                'intro' => 'The main tourist spots in Quirino are the Aglipay Caves, Governor\'s Rapids in Maddela, and the Siitan River and Landingan Viewpoint in Nagtipunan. The bus from Manila takes about 8 to 10 hours. Plan two full days, and go from February to May, when the rivers are clear.',
+            ],
+        ],
+    ],
+
+    'tourist-spots-in-teresa-rizal' => [
+        'changed' => '2026-12-24',
+        'nav' => 'Quick answer',
+        'source' => 'Check the road and the traffic before you go.',
+        'sections' => [
+            [
+                'eyebrow' => 'Quick answer',
+                'heading' => 'What can you see in Teresa, Rizal?',
+                'intro' => 'Teresa is a small valley town between Antipolo and Morong, best seen as a stop of about an hour. Visit the barn-style St. Rose of Lima Church and eat at the public market, then go on to Morong, Baras or Tanay. From Manila, take the LRT-2 to Antipolo Station, then a Pililla-bound minibus from SM Masinag.',
+            ],
+        ],
+    ],
+
+    'resort-in-davao' => [
+        'changed' => '2026-12-24',
+        'nav' => 'Quick answer',
+        'source' => 'Boat times are estimates. Message the resort before you travel.',
+        'sections' => [
+            [
+                'eyebrow' => 'Quick answer',
+                'heading' => 'Where should you stay for a resort in Davao?',
+                'intro' => 'For a beach resort, stay on Samal Island, about 15 minutes by boat from the Sasa area of Davao City. For food, museums and the night market, stay downtown near San Pedro Street. For flights and the boats to Samal, stay in Lanang. For cool air and gardens, go up to Eden Nature Park in Toril.',
+            ],
+        ],
+    ],
+
     '24-hours-restaurant-in-bgc' => [
         'changed' => '2026-12-23',
         'checked' => 'December 2026',

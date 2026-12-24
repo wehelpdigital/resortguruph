@@ -38,8 +38,8 @@ class UnifiedSearchIndex
     public function build(): array
     {
         $fingerprint = $this->fingerprint();
-        // v3: every published guide, labels without search volume; v2: the seeded sample restaurants are left out (App\Support\DemoBusinesses)
-        return Cache::remember("rg.unified_search.v3.{$fingerprint}", self::CACHE_TTL, function () {
+        // v4: festivals, towns covered in a province guide, places of search_places.php; v3: every published guide, labels without search volume; v2: the seeded sample restaurants are left out (App\Support\DemoBusinesses)
+        return Cache::remember("rg.unified_search.v4.{$fingerprint}", self::CACHE_TTL, function () {
             return array_merge(
                 $this->regions(),
                 $this->destinations(),
@@ -47,6 +47,9 @@ class UnifiedSearchIndex
                 $this->restaurants(),
                 $this->spots(),
                 $this->blog(),
+                $this->fiestas(),
+                $this->places(),
+                $this->towns(),
             );
         });
     }
@@ -296,6 +299,62 @@ class UnifiedSearchIndex
                 'haystack' => mb_strtolower(($s->name ?? '') . ' ' . $loc . ' ' . ($s->region_label ?? '')),
                 'volume' => 0,
                 'image' => $s->media ? $this->mediaUrl($s->media->path) : null,
+            ];
+        }
+        return $items;
+    }
+
+    private function fiestas(): array
+    {
+        if (!Schema::hasTable('rg_fiestas')) return [];
+        $items = [];
+        foreach (DB::table('rg_fiestas')->where('is_published', true)->orderBy('name')->get(['name', 'slug', 'city_or_town', 'province']) as $f) {
+            $loc = implode(', ', array_filter([trim((string) $f->city_or_town), trim((string) $f->province)]));
+            $items[] = [
+                'type' => 'fiesta',
+                'label' => (string) $f->name,
+                'sub' => $loc !== '' ? $loc : 'Festival',
+                'url' => route('fiestas.show', $f->slug),
+                'haystack' => mb_strtolower($f->name . ' ' . $loc),
+                'volume' => 0,
+                'image' => null,
+            ];
+        }
+        return $items;
+    }
+
+    /** Places people search for that we cover inside another guide (database/data/search_places.php). */
+    private function places(): array
+    {
+        $items = [];
+        foreach ((require database_path('data/search_places.php'))['places'] as $p) {
+            foreach (\App\Support\GuideExtras::live($p['links']) as $l) {
+                $items[] = ['type' => 'destination', 'label' => $l['label'], 'sub' => $p['sub'], 'url' => url('/' . $l['slug']),
+                    'haystack' => $p['names'], 'volume' => 0, 'image' => null];
+            }
+        }
+        return $items;
+    }
+
+    /** Every town without a guide of its own, leading to the guide of its province ("Panabo City, Davao del Norte"). */
+    private function towns(): array
+    {
+        $guides = \App\Support\GuideLinks::index();
+        $have = [];
+        foreach ($guides['towns'] as $t) $have[\App\Support\GuideLinks::norm($t['prov']) . '|' . TravelGeo::townKey($t['town'])] = true;
+        $items = [];
+        foreach (app(TravelGeo::class)->origins() as [$key, $name, $prov]) {
+            $np = \App\Support\GuideLinks::norm($prov);
+            $guide = $guides['provinces'][$np] ?? null;
+            if (!$guide || isset($have[$np . '|' . substr($key, strpos($key, '|') + 1)])) continue;
+            $items[] = [
+                'type' => 'town',
+                'label' => $name . ', ' . $guide['prov'],
+                'sub' => 'See our ' . $guide['prov'] . ' guide',
+                'url' => url($guide['url']),
+                'haystack' => mb_strtolower($name . ' ' . $guide['prov']),
+                'volume' => 0,
+                'image' => null,
             ];
         }
         return $items;

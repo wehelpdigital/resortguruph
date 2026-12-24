@@ -69,6 +69,13 @@ final class GuideExtras
             ->get(['slug', 'canonical_url'])->keyBy('slug');
         $out = [];
         foreach ($links as $slug => $label) {
+            // a blog post named by its title, as posts are written in the admin: 'post:Words of the title', with
+            // '@2026-12-23' for one published since that day. No text: the post's own title. Not found: no link.
+            if (str_starts_with($slug, 'post:')) {
+                $post = self::post(substr($slug, 5));
+                if ($post && 'blog/' . $post['slug'] !== $self) $out['blog/' . $post['slug']] ??= ['slug' => 'blog/' . $post['slug'], 'label' => $label !== '' ? $label : $post['title']];
+                continue;
+            }
             if (in_array($slug, self::VIEW_PAGES, true)) {
                 if ($slug !== $self) $out[$slug] = ['slug' => $slug, 'label' => $label];
                 continue;
@@ -84,6 +91,19 @@ final class GuideExtras
             if ($to !== $self && !isset($out[$to])) $out[$to] = ['slug' => $to, 'label' => $label];
         }
         return array_values($out);
+    }
+
+    private static array $posts = [];
+
+    /** The newest published blog post with these words in its title ("Words@2026-12-23": since that day), or null. */
+    private static function post(string $find): ?array
+    {
+        if (array_key_exists($find, self::$posts)) return self::$posts[$find];
+        [$words, $since] = explode('@', $find, 2) + [1 => null];
+        $p = \App\Models\RgBlogPost::where('status', 'published')->where('title', 'like', '%' . $words . '%')
+            ->when($since, fn ($q) => $q->where('published_at', '>=', $since))
+            ->orderByDesc('published_at')->orderByDesc('id')->first(['id', 'slug', 'title']);
+        return self::$posts[$find] = $p ? ['slug' => (string) $p->slug, 'title' => (string) $p->title] : null;
     }
 
     /** The day the page's extra sections or its written links were last changed, or null. */

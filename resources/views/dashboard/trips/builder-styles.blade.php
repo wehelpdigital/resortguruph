@@ -215,7 +215,12 @@
     .tw-ghost { border: 1px solid rgba(255, 255, 255, .22); }
     .tw-next { display: inline-flex; align-items: center; gap: .4rem; border-radius: .85rem; padding: .7rem 1.2rem; font-weight: 800; font-size: .92rem; background: var(--coral); color: #fff; transition: all .25s var(--ease); }
     .tw-next:hover:not(:disabled) { background: var(--coral-d); transform: translateY(-1px); }
-    .tw-next:disabled { background: #334155; color: #94a3b8; cursor: not-allowed; }
+    .tw-next:disabled, .tw-next[aria-disabled="true"], .tw-next[aria-disabled="true"]:hover { background: #334155; color: #cbd5e1; transform: none; }
+    .tw-next:disabled { cursor: not-allowed; }
+    /* a tap on Next while a choice is missing points at the choice */
+    .tw-nudge { animation: twNudge .7s ease 2; border-radius: 1.2rem; }
+    .tw-dock__hint.tw-nudge { color: var(--sun); border-radius: .5rem; }
+    @keyframes twNudge { 0%, 100% { box-shadow: 0 0 0 0 rgba(239, 91, 58, 0); } 50% { box-shadow: 0 0 0 5px rgba(239, 91, 58, .5); } }
     .tw-next svg { width: 1.05rem; height: 1.05rem; stroke-width: 2.6; }
     .tw-next.is-ready { animation: twGlow 2.2s ease-in-out infinite; }
     @keyframes twGlow { 0%, 100% { box-shadow: 0 0 0 0 rgba(239, 91, 58, .55); } 50% { box-shadow: 0 0 0 8px rgba(239, 91, 58, 0); } }

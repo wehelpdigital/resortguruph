@@ -262,11 +262,11 @@
             <div class="grid lg:grid-cols-[1fr_auto] gap-6 items-center">
                 <div>
                     <p class="pk-eyebrow !text-sun-300">For business owners</p>
-                    <h2 class="font-display text-2xl sm:text-3xl font-extrabold tracking-tight">{{ $isFood ? 'Run a restaurant' . ($areaForCta ? ' in ' . $areaForCta : '') . '?' : 'Run a resort or hotel in ' . $areaForHeader . '?' }}</h2>
-                    <p class="mt-2 text-white/75 max-w-2xl">Travelers read this guide while they decide. Put your place at the top with photos, reviews and direct contact links.</p>
+                    <h2 class="font-display text-2xl sm:text-3xl font-extrabold tracking-tight">Own a restaurant or resort here? List your business for free</h2>
+                    <p class="mt-2 text-white/75 max-w-2xl">Travelers read this guide while they decide where to eat and stay. Tell us about your place.</p>
                 </div>
                 <div class="flex flex-wrap gap-2">
-                    <a href="{{ \App\Support\Phase::listUrl() }}" class="rg-btn rg-btn--coral rg-btn--lg">List your {{ $isFood ? 'restaurant' : 'property' }}</a>
+                    <a href="{{ \App\Support\Phase::listUrl() }}" class="rg-btn rg-btn--coral rg-btn--lg">List your business</a>
                     @listings<a href="{{ route('become-a-partner') }}" class="rg-btn rg-btn--glass rg-btn--lg">How it works</a>@endlistings
                 </div>
             </div>
