@@ -9,6 +9,9 @@
 $fiesta = '~^$|: Dates(,| and) Highlights|\| Tourist Guide Ph$~i';
 // the seeded titles of a town guide ("Tourist Spots in Baras, Rizal: Things to Do and Eat")
 $town = fn (string $place) => '~^$|^Tourist Spots in ' . preg_quote($place, '~') . '(: Things to Do( and (Local Food|Eat))?)?( \| Tourist Guide Ph)?$~i';
+// the same, and the plain titles with the town first ("Silang, Cavite Tourist Spots: Places to Visit & Local Food")
+$townFirst = fn (string $place) => '~^$|^(Tourist Spots in ' . preg_quote($place, '~') . '|' . preg_quote($place, '~') . ' Tourist Spots)'
+    . '(: (Things to Do|Places to Visit)( (and|&|&amp;) (Local Food|Eat))?)?( \| Tourist Guide Ph)?$~i';
 
 return [
     // ---- pages with their text in a view: only the day it changed, for the sitemap ----
@@ -31,6 +34,12 @@ return [
         'title' => 'Kadayawan Festival in Davao City: August Dates and Events',
         'description' => 'Kadayawan fills Davao City every August with street dancing, the Pamulak floral parade and tribal villages. When to go, where to watch and what to eat.',
         'changed' => '2026-12-23',
+    ],
+    'fiestas/pakwan-festival-bani' => [
+        'from_like' => $fiesta,
+        'title' => 'Pakwan Festival in Bani, Pangasinan: When It Is, What to See',
+        'description' => "Bani's watermelon festival runs from late January to early February: pakwan carving, cookfests, a street parade and mass eating on the closing day.",
+        'changed' => '2026-12-25',
     ],
     'fiestas/pantat-festival' => [
         'from_like' => $fiesta,
@@ -70,6 +79,13 @@ return [
         'title' => 'Gateway 2 Restaurants: Where to Eat in Araneta City, Cubao',
         'description' => 'Where to eat in and around Gateway Mall 2 in Cubao: Din Tai Fung, Tim Ho Wan, Manam, Mamou at Home, Cibo, cafés and fast food, each with a map link.',
         'changed' => '2026-12-23',
+    ],
+
+    'restaurant-in-marquee-mall' => [
+        'from_like' => '~^$|^Restaurants? in Marquee Mall\b~i',
+        'title' => 'Restaurant in Marquee Mall: Where to Eat in Angeles City',
+        'description' => "Where to eat in and around Marquee Mall, Angeles City: Ikabud, Giligan's Island, TGI Fridays, Makimura Ramen Bar and more, each with a map link.",
+        'changed' => '2026-12-25',
     ],
 
     // ---- main guides ('h1_like': a pattern for the seeded headings the new one replaces) ----
@@ -302,6 +318,36 @@ return [
         'title' => 'Baras, Rizal Tourist Spots: Masungi, 1686 Church and Falls',
         'description' => 'Plan a Baras trip: how to book Masungi Georeserve, the 1686 church with bats in its roof, Palo Alto Falls and the lakeside park, plus routes from Manila.',
         'changed' => '2026-12-23',
+    ],
+    'tourist-spots-in-cainta-rizal' => [
+        'from_like' => $town('Cainta, Rizal'),
+        'title' => 'Cainta, Rizal Tourist Spots: Old Church, Bibingka, Monument',
+        'description' => "See Cainta in half a day: the church whose facade survived the 1899 fire, Aling Kika's brick-oven bibingka and the Sepoy monument, plus how to get there.",
+        'changed' => '2026-12-25',
+    ],
+    'tourist-spots-in-calumpit-bulacan' => [
+        'from_like' => $townFirst('Calumpit, Bulacan'),
+        'title' => 'Calumpit, Bulacan Tourist Spots: Things to Do & Eat',
+        'description' => 'What to see in Calumpit, Bulacan: the old San Juan Bautista Church, Meyto Shrine, the June 23 Libad river procession and garlicky longganisa.',
+        'changed' => '2026-12-25',
+    ],
+    'tourist-spots-in-silang-cavite' => [
+        'from_like' => $townFirst('Silang, Cavite'),
+        'title' => 'Silang, Cavite Tourist Spots: Places to Visit & Local Food',
+        'description' => 'What to see in Silang, Cavite: the 1630s stone church, Gourmet Farms, Ilog Maria Honeybee Farm and a natural bridge, plus how to get there.',
+        'changed' => '2026-12-25',
+    ],
+    'tourist-spots-in-sison-pangasinan' => [
+        'from_like' => $townFirst('Sison, Pangasinan'),
+        'title' => 'Sison, Pangasinan Tourist Spots: Things to Do & Eat',
+        'description' => 'Swim in the turquoise pools of nine-tier Antong Falls and see the Mount Carmel shrine in Sison, Pangasinan, with trail tips and how to get there.',
+        'changed' => '2026-12-25',
+    ],
+    'tourist-spots-in-arayat-pampanga' => [
+        'from_like' => $townFirst('Arayat, Pampanga'),
+        'title' => 'Arayat, Pampanga Tourist Spots: Places to Visit & Eat',
+        'description' => "Hike Mount Arayat's South Peak or Pinnacle trail, cool off in the national park pools and see the 1753 church. When to go and how to get to Arayat.",
+        'changed' => '2026-12-25',
     ],
     'tourist-spots-in-anini-y-antique' => [
         'from_like' => $town('Anini-y, Antique'),
