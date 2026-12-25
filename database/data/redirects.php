@@ -19,6 +19,9 @@ return [
     'tourist-spot-in-la-union-philippines' => '/tourist-spots-in-la-union',
     'tourist-spot-in-pangasinan' => '/tourist-spots-in-pangasinan',
 
+    // Fiesta pages moved to an address that names the festival (December 2026)
+    'fiestas/hala-bira' => '/fiestas/boracay-ati-atihan',
+
     // Keyword guides about the same place, merged into one page per topic (December 2026)
     'where-to-eat-at-bgc' => '/restaurant-in-bgc',
     'where-to-eat-in-bgc' => '/restaurant-in-bgc',
