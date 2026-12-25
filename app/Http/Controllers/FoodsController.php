@@ -340,7 +340,7 @@ class FoodsController extends Controller
         }
         unset($cat);
 
-        return $cats;
+        return \App\Services\HubItems::withOwnPhotos('foods', $cats);
     }
 
     /**

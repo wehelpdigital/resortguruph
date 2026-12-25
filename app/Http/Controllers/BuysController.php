@@ -146,6 +146,6 @@ class BuysController extends Controller
         }
         unset($cat);
 
-        return $cats;
+        return \App\Services\HubItems::withOwnPhotos('buys', $cats);
     }
 }

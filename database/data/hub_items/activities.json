@@ -179,7 +179,15 @@
             "https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/",
             "https://divernet.com/world-dives/attack-on-coron-bay",
             "https://divernet.com/scuba-diving/unexpected-puerto-galera/"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/places/verde-island-passage-diving.jpg",
+            "caption": "A coral reef at Anilao, Batangas",
+            "author": "andre oortgijs",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Beautiful_coral_reef,_Batangas,_Anilao_-_panoramio.jpg"
+        }
     },
     "surfing": {
         "title": "Surfing in the Philippines",
@@ -418,7 +426,15 @@
             "https://www.sunstar.com.ph/more-articles/swimming-with-whale-sharks-in-donsol",
             "https://oceanographicmagazine.com/features/holding-the-line-how-long-can-pintuyan-s-whale-shark-tourism-remain-ethical/",
             "https://tribune.net.ph/2026/06/03/pintuyan-ends-whale-shark-interaction-season"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/places/donsol-whale-shark-interaction-sorsogon.jpg",
+            "caption": "A whale shark (Rhincodon typus) in Philippine waters",
+            "author": "Slunky",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Rhincodon_typus_344681934.jpg"
+        }
     },
     "hiking-mountaineering": {
         "title": "Hiking and Mountaineering in the Philippines",
@@ -576,7 +592,15 @@
             "https://en.wikipedia.org/wiki/Abatan_River",
             "https://en.wikipedia.org/wiki/Loboc_River",
             "https://www.gmanetwork.com/news/lifestyle/travel/219743/stars-and-fireflies-along-the-ogod-river-in-donsol/story/"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/activities/firefly-cruising-fireflies-pteroptyx-mcdermotti-bohol.jpg",
+            "caption": "Fireflies (Pteroptyx mcdermotti) along the Abatan River, Bohol",
+            "author": "Charles J. Sharp",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Fireflies_(Pteroptyx_mcdermotti)_Bohol.jpg"
+        }
     },
     "spelunking": {
         "title": "Spelunking and Caving in the Philippines",
@@ -1826,7 +1850,15 @@
             "https://www.gmanetwork.com/news/lifestyle/travel/756462/here-s-a-virtual-food-tour-around-iloilo-s-la-paz-public-market/story/",
             "https://www.dailyguardian.com.ph/blog/iloilo-city-unveils-better-safer-modern-public-markets-for-ilonggos",
             "https://www.sunstar.com.ph/more-articles/vigan-empanada-and-the-gastronomic-treats-of-ilocos"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/foods/la-paz-batchoy.jpg",
+            "caption": "Batchoy at La Paz Public Market, Iloilo City",
+            "author": "Ralff Nestor Nacor",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Batchoy_from_La_Paz_Public_Market,_Iloilo_City.jpg"
+        }
     },
     "weaving-pottery": {
         "title": "Weaving and Pottery Visits in the Philippines",
@@ -2222,7 +2254,15 @@
             "https://www.sunstar.com.ph/more-articles/treks-to-mt-pulag-mt-al-al-scheduled",
             "https://tourism.benguet.gov.ph/tourist_spots/mt-pulag/",
             "https://philstar.com/nation/2006/04/03/329541/nueva-vizcaya-group-gears-lenten-trek-rp146s-2nd-highest-peak"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/places/anawangin-cove-san-antonio.jpg",
+            "caption": "Anawangin Cove, Zambales, from the air",
+            "author": "Elmer B. Domingo",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Anawangin_Cove_Zambales.jpg"
+        }
     },
     "sandboarding": {
         "title": "Sandboarding in the Philippines",
@@ -2594,7 +2634,15 @@
             "https://en.wikipedia.org/wiki/The_Mind_Museum",
             "https://en.wikipedia.org/wiki/Museo_Pambata",
             "https://en.wikipedia.org/wiki/National_Museum_of_the_Philippines"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/spots/taguig-the-mind-museum.jpg",
+            "caption": "The Mind Museum, a hands-on science museum in Taguig",
+            "author": "Aerous",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Mind_Museum_in_Taguig_City.jpg"
+        }
     },
     "karaoke-ktv": {
         "title": "Karaoke, Videoke and KTV in the Philippines",
@@ -2668,7 +2716,15 @@
         "sources": [
             "https://en.wikipedia.org/wiki/Karaoke",
             "https://en.wikipedia.org/wiki/Roberto_del_Rosario"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/activities/karaoke-ktv-karaoke-harbin6303733.jpg",
+            "caption": "A karaoke room in Harbin, China",
+            "author": "松岡明芳",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Karaoke-Harbin6303733.jpg"
+        }
     },
     "theater-musicals": {
         "title": "Theater and Musicals in the Philippines",
@@ -2827,7 +2883,15 @@
             "https://en.wikipedia.org/wiki/SM_Megamall",
             "https://en.wikipedia.org/wiki/Greenhills_Shopping_Center",
             "https://en.wikipedia.org/wiki/Divisoria"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/places/mall-of-asia.jpg",
+            "caption": "SM Mall of Asia in Pasay",
+            "author": "Ralff Nestor Nacor",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:SM_Mall_of_Asia,_Pasay,_Sep_2025_(2).jpg"
+        }
     },
     "sup-paddleboarding": {
         "title": "Stand-Up Paddleboarding in the Philippines",
@@ -2982,7 +3046,15 @@
             "https://en.wikipedia.org/wiki/Paraw",
             "https://en.wikipedia.org/wiki/Boracay",
             "https://en.wikipedia.org/wiki/SM_Mall_of_Asia"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/destinations/boracay-3.jpg",
+            "caption": "A sailboat heading into the sunset off Boracay",
+            "author": "Ray in Manila",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Sailing_into_The_Sunset,_Boracay,_Philippines.jpg"
+        }
     },
     "theme-parks": {
         "title": "Theme Parks in the Philippines",
@@ -3945,7 +4017,15 @@
             "https://mb.com.ph/2021/5/31/calamba-private-hot-spring-resorts-still-not-allowed-to-reopen",
             "https://philstar.com/lifestyle/modern-living/2013/05/18/943243/all-eyes-sm-sky-ranch",
             "https://mb.com.ph/2021/1/30/wishing-for-a-waterfall-for-the-weekend-daranak-falls-is-just-2-hours-away-from-metro-manila"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/places/taal-lake-and-volcano-view-from-the-ridge-tagaytay-city.jpg",
+            "caption": "Morning sun on Taal Lake and Taal Volcano, seen from Tagaytay",
+            "author": "Ray in Manila",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Morning_Sun_Shines_on_Taal_Lake_and_Volcano,_Tagaytay,_Philippines.jpg"
+        }
     },
     "jet-skiing": {
         "title": "Jet Skiing and Banana Boating in the Philippines",
@@ -4019,7 +4099,15 @@
             "https://www.philstar.com/metro-cebu/2012/10/04/855946/aqua-law-formation-task-force-lapu-lapu-sought",
             "https://travelmole.com/news/no-more-parties-or-unregulated-sandcastles-for-boracay",
             "https://mb.com.ph/2025/07/18/crising-halts-water-sports-in-boracay"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/activities/jet-skiing-jet-ski-panoramio.jpg",
+            "caption": "A jet ski on open water",
+            "author": "durres4life",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Jet_Ski_-_panoramio.jpg"
+        }
     },
     "flyboarding": {
         "title": "Flyboarding in the Philippines: Subic Bay, Mactan and How It Works",
@@ -4090,7 +4178,15 @@
             "https://en.wikipedia.org/wiki/Subic_Bay",
             "https://en.wikipedia.org/wiki/Climate_of_the_Philippines",
             "https://mb.com.ph/2025/07/18/crising-halts-water-sports-in-boracay"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/activities/flyboarding-flyboard-lesson-merritt-island-fl.jpg",
+            "caption": "A flyboard lesson at Merritt Island, Florida",
+            "author": "Rusty Clark",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Flyboard_Lesson_-_Merritt_Island_FL.jpg"
+        }
     },
     "river-trekking": {
         "title": "River Trekking in the Philippines: Tinipak, Agos and Timbaban",
@@ -4245,7 +4341,15 @@
             "https://samarnews.com/news2007/dec/f1417.htm",
             "https://samarnews.com/news2012/jan/b482.htm",
             "https://www.sunstar.com.ph/more-articles/the-wind-beneath-amihan-boys-feet-at-dahican"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/activities/skimboarding-can-you-go-higher.jpg",
+            "caption": "A skimboarder making a splash at the water's edge",
+            "author": "Mariarenouf",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Can_you_go_higher%3F.jpg"
+        }
     },
     "bioluminescent-plankton": {
         "title": "Bioluminescent Plankton in the Philippines: Where the Sea Glows",
@@ -4313,7 +4417,15 @@
             "https://www.gmanetwork.com/news/lifestyle/content/985279/bioluminescent-algae-make-calaguas-shores-glow-at-night/story/",
             "https://www.gmanetwork.com/news/topstories/regions/791963/why-this-beach-in-digos-glows-in-the-dark/story",
             "https://en.wikipedia.org/wiki/Noctiluca_scintillans"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/activities/bioluminescent-plankton-photo.jpg",
+            "caption": "Glowing plankton, known there as blue tears, on the shore of the Matsu Islands",
+            "author": "ynes95",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:%E7%99%BC%E5%85%89%E7%9A%84%E8%97%8D%E7%9C%BC%E6%B7%9A.jpg"
+        }
     },
     "bamboo-rafting": {
         "title": "Bamboo Rafting in the Philippines: Lake Pandin and River Balsas",
@@ -4467,7 +4579,15 @@
             "https://davaotoday.com/culture-2/davao-tourism/white-water-adventure-at-sibulan/",
             "https://philstar.com/travel-and-tourism/2015/10/31/1516990/southern-serendipity",
             "https://en.wikipedia.org/wiki/Climate_of_the_Philippines"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/activities/river-tubing-tubers-on-esopus-creek-2011.jpg",
+            "caption": "Tubing on Esopus Creek in the Catskills, New York",
+            "author": "ScubaBear68",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Tubers_on_Esopus_Creek_2011.jpg"
+        }
     },
     "deep-sea-fishing": {
         "title": "Deep Sea and Game Fishing in the Philippines: Siargao and Santa Ana",
@@ -4537,7 +4657,15 @@
             "https://en.wikipedia.org/wiki/Santa_Ana,_Cagayan",
             "https://en.wikipedia.org/wiki/Big-game_fishing",
             "https://en.wikipedia.org/wiki/Climate_of_the_Philippines"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/activities/deep-sea-fishing-deepsea.jpg",
+            "caption": "Deep sea fishing in the Gulf of Mexico",
+            "author": "Lsuff",
+            "license": "CC BY-SA 3.0",
+            "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:Deepsea.JPG"
+        }
     },
     "helmet-diving": {
         "title": "Helmet Diving in the Philippines: Sea Walking in Boracay",
@@ -4671,7 +4799,15 @@
             "https://en.wikipedia.org/wiki/Hydrofoil_board",
             "https://en.wikipedia.org/wiki/Boracay",
             "https://mb.com.ph/2025/07/18/crising-halts-water-sports-in-boracay"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/activities/e-foiling-interboot-2023-friedrichshafen-p1120960.jpg",
+            "caption": "A foilboard demonstration at the Interboot show in Friedrichshafen, Germany",
+            "author": "MB-one",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Interboot_2023,_Friedrichshafen_(P1120960).jpg"
+        }
     },
     "mermaid-swimming": {
         "title": "Mermaid Swimming Lessons in the Philippines: Boracay, Manila and Cebu",
@@ -4745,7 +4881,15 @@
             "https://www.trazeetravel.com/take-classes-become-mermaid-philippines",
             "https://en.wikipedia.org/wiki/Boracay",
             "https://mb.com.ph/2025/07/18/crising-halts-water-sports-in-boracay"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/activities/mermaid-swimming-mehganthemermaid.jpg",
+            "caption": "Freediver Mehgan Heaney-Grier swimming in a mermaid tail",
+            "author": "Mehgan Heaney-Grier",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:MehganTheMermaid.jpg"
+        }
     },
     "atv-offroading": {
         "title": "ATV and 4x4 Off-Roading in the Philippines: Mayon and Pinatubo",
@@ -4972,7 +5116,15 @@
             "https://www.spin.ph/life/active-lifestyle/this-nature-trip-in-subic-cuts-deep-for-weekend-warriors-a6035-20250712",
             "https://pinoyapache.blogspot.com/2015/02/philippine-independence-bushcraft-camp.html",
             "https://en.wikipedia.org/wiki/Climate_of_the_Philippines"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/activities/survival-bushcraft-bushcraft-camp-mit-sitzgelegenheiten.jpg",
+            "caption": "A bushcraft camp with handmade seating",
+            "author": "Kiki63",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Bushcraft-camp-mit-sitzgelegenheiten.jpg"
+        }
     },
     "dirt-biking": {
         "title": "Dirt Biking and Motocross in the Philippines: Tracks, Schools and Trails",
@@ -5045,7 +5197,15 @@
             "https://www.topgear.com.ph/moto-sapiens/motorcycle-news/yamaha-motocross-training-camp-antipolo-a00188-20180210",
             "https://www.topgear.com.ph/moto-sapiens/motorcycle-feature/nueva-ecija-off-road-riding-anyone-a44-20180529",
             "https://en.wikipedia.org/wiki/Climate_of_the_Philippines"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/places/mindanao-civic-center-tubod.jpg",
+            "caption": "The motocross track at the Mindanao Civic Center in Tubod, Lanao del Norte",
+            "author": "Lanao del Norte Public Information Office",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Mindanao_Civic_Center_Motocross_Track_(cropped).jpg"
+        }
     },
     "canopy-walk": {
         "title": "Canopy Walks in the Philippines: Treetop Bridges in Initao and Mambukal",
@@ -5116,7 +5276,15 @@
             "https://en.wikipedia.org/wiki/Mambukal",
             "https://www.experiencenegros.com/mambukal-resort/amp/",
             "https://en.wikipedia.org/wiki/Climate_of_the_Philippines"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/activities/canopy-walk-monteverde-puente.jpg",
+            "caption": "A hanging bridge through the forest canopy at Monteverde, Costa Rica",
+            "author": "Haakon S. Krohn",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Monteverde_puente.jpg"
+        }
     },
     "bungee-jumping": {
         "title": "Bungee Jumping and Canyon Swings in the Philippines: The Plunge, Bohol",
@@ -5187,7 +5355,15 @@
             "https://en.wikipedia.org/wiki/Bungee_jumping",
             "https://www.philstar.com/other-sections/starweek-magazine/2009/09/06/502294/agas-agas-bridge-inaugurated",
             "https://philstar.com/region/2011/04/24/678743/phls-longest-zipline-opens-southern-leyte-gov-mercado-new-playground-region-8"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/activities/bungee-jumping-jump-from-nevis-bungee-platform.jpg",
+            "caption": "A jump from the Nevis bungee platform near Queenstown, New Zealand",
+            "author": "Che010",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Jump_from_nevis_bungee_platform.jpg"
+        }
     },
     "rappelling": {
         "title": "Rappelling in the Philippines: Cantabaco Cliffs and Danao Gorge",
@@ -5340,7 +5516,15 @@
             "https://weekend.sunstar.com.ph/blog/2016/04/24/descent-extreme/",
             "https://philstar.com/cebu-sports/2014/11/27/1396381/carcar-host-longboard-downhill-event",
             "https://thesmartlocal.ph/imbayah-festival-banaue/"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/places/wooden-scooter-race.jpg",
+            "caption": "Ifugao wooden scooter (ligiron) riders at the Imbayah festival in Banaue",
+            "author": "Ranieljosecastaneda",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Wooden_Scooter_Riders.jpg"
+        }
     },
     "trail-running": {
         "title": "Trail Running in the Philippines: Races, Trails and Seasons",
@@ -5419,7 +5603,15 @@
             "https://rollingstonephilippines.com/culture/sports/philippine-trail-running-fair-access-to-nature-cordilleras-pulag/",
             "https://irunfar.com/skyscrapers-and-summits-trail-running-and-ultrarunning-communities-of-the-philippines",
             "https://en.wikipedia.org/wiki/Mount_Pulag"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/activities/trail-running-helvellyn-trail-race.jpg",
+            "caption": "A runner on the Helvellyn Trail race in England's Lake District",
+            "author": "Robin McConnell",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Helvellyn_Trail_race.jpg"
+        }
     },
     "paragliding": {
         "title": "Paragliding in the Philippines: Tandem Flights and Flying Sites",
@@ -5576,7 +5768,15 @@
             "https://sugbo.ph/?p=85021",
             "https://experiencenegros.com/skydiving-philippines-bantayan-cebu/amp",
             "https://www.traveloka.com/en-ph/explore/tips/skydiving-philippines-need-know/63624"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/activities/skydiving-skydive-tandem-jump.jpg",
+            "caption": "A tandem skydive over Latvia",
+            "author": "SkydivePhoto",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Skydive_Tandem_jump.jpg"
+        }
     },
     "ultralight-flying": {
         "title": "Ultralight Flying in the Philippines: Intro Flights and the Rules",
@@ -5729,7 +5929,15 @@
             "https://thebeat.asia/manila/the-lux/luxury-recreation/get-a-birds-eye-view-of-the-philippines-with-these-helicopter-tours",
             "https://www.wheninmanila.com/?p=142377",
             "https://en.wikipedia.org/wiki/Climate_of_the_Philippines"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/activities/helicopter-tours-makati-central-business-district-aerial-photo.jpg",
+            "caption": "Ayala Avenue and the Makati business district from the air, around 2010",
+            "author": "Ervin Malicdem",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Makati_Central_Business_District_Aerial_Photo.jpg"
+        }
     },
     "paramotoring": {
         "title": "Paramotoring in the Philippines: Where to See It and How to Start",
@@ -5799,7 +6007,15 @@
             "https://tribune.net.ph/2026/02/17/caap-backs-growing-interest-in-aerosports",
             "https://www.spin.ph/life/guide/paragliding-philippines-instructors-cost-venues-a1017-20200304-lfrm",
             "https://en.wikipedia.org/wiki/Climate_of_the_Philippines"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/activities/paramotoring-paramotor-guy.jpg",
+            "caption": "A paramotor pilot in flight",
+            "author": "Langsanity",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Paramotor_Guy.jpg"
+        }
     },
     "sky-walk": {
         "title": "Sky Walk and Edge Coaster at Crown Regency, Cebu City",
@@ -5939,7 +6155,15 @@
             "https://verafiles.org/articles/vera-files-fact-sheet-government-officials-and-gambling-casi",
             "https://en.wikipedia.org/wiki/Newport_World_Resorts",
             "https://en.wikipedia.org/wiki/Nustar_Resort_and_Casino"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/places/okada-manila.jpg",
+            "caption": "Okada Manila, an integrated resort in Parañaque",
+            "author": "梅津拓哉",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Okada_manila.jpg"
+        }
     },
     "escape-rooms": {
         "title": "Escape Rooms in the Philippines: How They Work and Where to Play",
@@ -6017,7 +6241,15 @@
             "https://tribune.net.ph/2024/02/20/a-mysterious-walkthrough",
             "https://www.sunstar.com.ph/more-articles/the-mystic-of-mysterescape-",
             "https://en.wikipedia.org/wiki/Climate_of_the_Philippines"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/activities/escape-rooms-escape-room-the-expedition-escape-quest-bethesda.jpg",
+            "caption": "Players solving a puzzle in an escape room in Bethesda, Maryland",
+            "author": "Hudson Bloom",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Escape_Room_-_%22The_Expedition%22_(Escape_Quest_Bethesda).jpg"
+        }
     },
     "go-karting": {
         "title": "Go-Karting in the Philippines: Tracks in Manila, Cavite and Pampanga",
@@ -6174,7 +6406,15 @@
             "https://philstar.com/headlines/2023/10/09/2302460/pnp-says-airsoft-gun-props-need-permit",
             "https://www.respicio.ph/commentaries/airsoft-gun-laws-in-the-philippines-licensing-transport-and-criminal-liability",
             "https://en.wikipedia.org/wiki/Climate_of_the_Philippines"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/activities/paintball-airsoft-dia-de-entrenamiento-de-speed-11.jpg",
+            "caption": "Speedball paintball practice in Aguascalientes, Mexico",
+            "author": "Ferfive",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Dia_de_entrenamiento_de_speed_(11).jpg"
+        }
     },
     "target-shooting": {
         "title": "Target Shooting at Firing Ranges in the Philippines",
@@ -6243,7 +6483,15 @@
             "https://www.pbdionisio.com/shooting-range",
             "https://en.wikipedia.org/wiki/Gun_laws_in_the_Philippines",
             "https://philstar.com/headlines/2023/10/09/2302460/pnp-says-airsoft-gun-props-need-permit"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/activities/target-shooting-10-metre-air-rifle-in-thailand-2.jpg",
+            "caption": "A 10 metre air rifle range in Thailand",
+            "author": "B20180",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:10_metre_air_rifle_in_Thailand_2.jpg"
+        }
     },
     "bowling-billiards": {
         "title": "Bowling and Billiards in the Philippines: Lanes, Pool Halls and Legends",
@@ -6400,7 +6648,15 @@
             "https://en.wikipedia.org/wiki/Boracay",
             "https://en.wikipedia.org/wiki/Smoking_in_the_Philippines",
             "https://en.wikipedia.org/wiki/Legal_drinking_age"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/trivia/makati-at-night.jpg",
+            "caption": "Makati at dusk from the Firefly Roofdeck of the City Garden Grand Hotel",
+            "author": "David Stanley",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Makati_By_Night_(46912487465).jpg"
+        }
     },
     "live-music": {
         "title": "Live Music in the Philippines: Gig Bars, OPM Nights and Big Arenas",
@@ -6487,7 +6743,15 @@
             "https://en.wikipedia.org/wiki/SM_Mall_of_Asia_Arena",
             "https://en.wikipedia.org/wiki/Philippine_Arena",
             "https://en.wikipedia.org/wiki/Climate_of_the_Philippines"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/activities/live-music-ed-sheeran-and-ben-ben-in-manila.jpg",
+            "caption": "Ed Sheeran and Ben&Ben on stage at the SMDC Festival Grounds in Pasay, March 2024",
+            "author": "Patrick Cristiano",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_and_Ben%26Ben_in_Manila.jpg"
+        }
     },
     "bambike-tours": {
         "title": "Bambike Tours: Riding Bamboo Bikes Through Intramuros",
@@ -6564,7 +6828,15 @@
             "https://mb.com.ph/2022/5/13/while-on-exile-in-dapitan-rizal-wanted-a-bike-2",
             "https://en.wikipedia.org/wiki/Intramuros",
             "https://en.wikipedia.org/wiki/Climate_of_the_Philippines"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/activities/bambike-tours-labambu.jpg",
+            "caption": "A handmade bamboo bicycle",
+            "author": "Labambu",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Labambu.jpg"
+        }
     },
     "brewery-tours": {
         "title": "Craft Brewery and Distillery Visits in the Philippines",
@@ -6654,7 +6926,15 @@
             "https://mb.com.ph/2022/06/15/papa-bolo-tagaytays-newest-brewpub-is-a-must-visit-heres-why/",
             "https://www.philstar.com/lifestyle/sunday-life/2022/08/14/2202479/whats-brewing-tagaytay",
             "https://philstarlife.com/living/526618-nipa-brew-craft-beers-pinoys"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/activities/brewery-tours-san-miguel-mandaue-brewery-jan-2024.jpg",
+            "caption": "The San Miguel brewery in Mandaue, Cebu",
+            "author": "Ralff Nestor Nacor",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:San_Miguel_Mandaue_Brewery,_Jan_2024.jpg"
+        }
     },
     "tarsier-watching": {
         "title": "Tarsier Watching in the Philippines: Sanctuaries and Visitor Rules",
@@ -7179,7 +7459,15 @@
             "manta rays",
             "manta bowl",
             "mantas"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/blog-covers/ticao-manta-bowl-a-diving-trip-for-the-patient-visitor.jpg",
+            "caption": "A diver beside a giant oceanic manta ray",
+            "author": "Elias Levy",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Giant_oceanic_manta_ray_with_diver.jpg"
+        }
     },
     "dugong-watching": {
         "title": "Dugong Watching in Busuanga: Calawit's Community-Run Trips",
@@ -7260,7 +7548,15 @@
             "dugong",
             "dugongs",
             "dugong watching"
-        ]
+        ],
+        "photo": {
+            "src": "/storage/rg-media/activities/dugong-watching-dugong-seekuh-rotes-meer-dscf1093wi.jpg",
+            "caption": "A snorkeler with a dugong off Marsa Alam in the Red Sea",
+            "author": "Kora27",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Dugong._Seekuh._%D0%94%D1%8E%D0%B3%D0%BE%D0%BD%D1%8C._Rotes_Meer.._DSCF1093WI.jpg"
+        }
     },
     "marine-sanctuary-snorkeling": {
         "title": "Marine Sanctuary Snorkeling: Apo Island, Balicasag and Panglao",

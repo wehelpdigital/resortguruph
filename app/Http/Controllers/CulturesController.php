@@ -205,6 +205,6 @@ class CulturesController extends Controller
         }
         unset($cat);
 
-        return $cats;
+        return \App\Services\HubItems::withOwnPhotos('cultures', $cats);
     }
 }

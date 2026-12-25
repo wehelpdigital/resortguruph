@@ -277,6 +277,6 @@ class ActivitiesController extends Controller
         }
         unset($cat);
 
-        return $cats;
+        return \App\Services\HubItems::withOwnPhotos('activities', $cats);
     }
 }

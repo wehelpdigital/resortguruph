@@ -446,6 +446,24 @@ class HubItems
         }
     }
 
+    /**
+     * The hub controllers' categories with each item's own credited `photo` (database/data/hub_items/{hub}.json)
+     * first in its `images`, so the hub grid, related cards and search show it too.
+     */
+    public static function withOwnPhotos(string $hub, array $cats): array
+    {
+        foreach ($cats as &$cat) {
+            foreach ($cat['items'] ?? [] as $i => $it) {
+                $own = self::ownPhoto($hub, (string) ($it['slug'] ?? ''));
+                if (!$own) continue;
+                $rest = array_values(array_filter((array) ($it['images'] ?? []), fn ($u) => preg_replace('~^https?://[^/]+(?=/storage/)~i', '', (string) $u) !== $own['src']));
+                $cat['items'][$i]['images'] = array_merge([$own['src']], $rest);
+            }
+        }
+        unset($cat);
+        return $cats;
+    }
+
     /** The `photo` an item's content entry credits itself, when its file is there and its licence is free; else null. */
     public static function ownPhoto(string $hub, string $slug): ?array
     {
