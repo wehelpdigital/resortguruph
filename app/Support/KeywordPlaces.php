@@ -95,7 +95,8 @@ final class KeywordPlaces
     /** "in El Nido", "in and around SM Megamall", "near Sual". */
     public static function where(array $d): string
     {
-        if ($d['scope'] === 'near') return $d['label'];
+        // "near Agoo" (the town has few places of its own, so the list reaches around it)
+        if ($d['scope'] === 'near') return preg_match('~^(near|around)\b~i', $d['label']) ? $d['label'] : 'near ' . $d['label'];
         if ($d['scope'] === 'site') return ($d['kind'] === 'eat' ? 'in and around ' : 'near ') . $d['label'];
         return 'in ' . $d['label'];
     }
@@ -149,18 +150,25 @@ final class KeywordPlaces
         }
         if ($seededDesc) {
             $place = $d ? $d['full'] : self::placeOf($kw);
+            if (mb_strtolower($place) === 'philippines') $place = 'the Philippines';
+            // the page's own phrase leads, so near-twin pages about one place ("Restaurant in Mall of Asia",
+            // "Seafood Restaurant in MOA") never share a description
+            $lead = $kw . ': ';
             if ($d && $isStay) {
                 $areas = self::topAreas($d);
-                $s = number_format($d['total']) . ' places to stay ' . ($d['scope'] === 'town' ? 'in ' . $place : self::where($d))
+                $s = $lead . number_format($d['total']) . ' places to stay ' . ($d['scope'] === 'town' ? 'in ' . $place : self::where($d))
                     . ($areas ? ', ' . ($d['scope'] === 'prov' ? 'by town: ' : 'by area: ') . self::list($areas) : '') . '. Plus what to see nearby, local food and how to get there.';
             } elseif ($d) {
-                $s = number_format($d['total']) . ' ' . (!empty($d['filtered']) ? mb_strtolower(self::noun($d)) : 'restaurants and cafés') . ' ' . self::where($d) . ', with a map link for each. Plus what to order, when to go and how to get there.';
+                $s = $lead . number_format($d['total']) . ' ' . (!empty($d['filtered']) ? mb_strtolower(self::noun($d)) : 'restaurants and cafés') . ' ' . self::where($d) . ', with a map link for each. Plus what to order, when to go and how to get there.';
             } elseif ($isStay) {
-                $s = 'Where to stay in ' . $place . ': the areas to base yourself, what to see nearby, local food and how to get there.';
+                $s = $lead . 'the areas of ' . $place . ' to base yourself in, what to see nearby, local food and how to get there.';
             } else {
-                $s = 'Where to eat in ' . $place . ': what to order, when to go and how to get there, with the places to see nearby.';
+                $s = $lead . 'where to eat in ' . $place . ', what to order, when to go and how to get there.';
             }
-            $page->meta_description = mb_strlen($s) > 165 ? preg_replace('~\. Plus .*$~', '.', $s) : $s;
+            if (mb_strlen($s) > 165) $s = (string) preg_replace('~\. Plus .*$~', '.', $s);
+            // a long phrase and a long area list: the areas go first
+            if (mb_strlen($s) > 165) $s = (string) preg_replace('~, by (area|town): [^.]*\.$~', '.', $s);
+            $page->meta_description = $s;
         }
     }
 

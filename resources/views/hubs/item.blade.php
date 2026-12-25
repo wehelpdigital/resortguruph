@@ -284,7 +284,14 @@
     $sg = app(\App\Services\SchemaGenerator::class);
     $org = $sg->publisher();
     // each credited photo as an ImageObject with its size, creator, licence and Commons / Flickr page
-    $images = array_values(array_filter(array_map(fn ($p) => \App\Support\Img::object($p['src'], $p['caption'] !== '' ? $p['caption'] : $name), $credited)));
+    $images = array_values(array_filter(array_map(fn ($p) => \App\Support\Img::object($p['src'], $p['caption'] !== '' ? $p['caption'] : $name)
+        // a photo the content file credits itself has no rg_media row: its credit comes along with it
+        + (!empty($p['author']) ? array_filter([
+            'creditText' => preg_replace('~^Photo:\s*~i', '', $p['credit']),
+            'creator' => ["\x40type" => 'Person', 'name' => $p['author']],
+            'license' => $p['license_url'] ?? '',
+            'acquireLicensePage' => \App\Support\Img::licensePage($p['source_url']),
+        ]) : []), $credited)));
     $graph = [];
     $article = [
         '@type' => 'Article',

@@ -45,6 +45,7 @@ Route::post('/list-your-business', [\App\Http\Controllers\BusinessInquiryControl
 Route::get('/partner-directory', [\App\Http\Controllers\PartnerDirectoryController::class, 'index'])->name('partner-directory');
 
 Route::get('/blog', [BlogController::class, 'index'])->name('blog.index');
+Route::get('/blog/page/{page}', [BlogController::class, 'index'])->whereNumber('page')->name('blog.page');
 Route::get('/blog/{post:slug}', [BlogController::class, 'show'])->name('blog.show');
 Route::post('/blog/{post:slug}/comment', [BlogController::class, 'storeComment'])
     ->middleware('auth:owner')

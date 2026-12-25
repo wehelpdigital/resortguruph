@@ -964,6 +964,7 @@ return [
     'rg-media/cultures/cuyonon-2.jpg' => [1280, 883, 291830, [640]],
     'rg-media/cultures/dumagat-1.jpg' => [1280, 960, 208351, [640]],
     'rg-media/cultures/dumagat-2.jpg' => [1280, 960, 220301, [640]],
+    'rg-media/cultures/dumagat-rain-dance-sjdm.jpg' => [1280, 960, 205455, [640]],
     'rg-media/cultures/eskaya-1.jpg' => [1280, 1707, 645920, [640]],
     'rg-media/cultures/eskaya-2.jpg' => [900, 602, 441228, [640]],
     'rg-media/cultures/gaddang-1.jpg' => [1280, 2315, 570329, [640]],

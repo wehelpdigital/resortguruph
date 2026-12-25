@@ -1,8 +1,29 @@
 @extends('layouts.public')
 
-@section('title') {{ ($page->meta_title ?? null) ?: 'Travel Blog: Philippine Itineraries, Tips and Stories | Tourist Guide Ph' }} @endsection
-@section('meta_description') {{ ($page->meta_description ?? null) ?: 'Itineraries, travel tips and destination stories from across the Philippines, with the town guides, festivals and food for each place.' }} @endsection
-@section('canonical') {{ $posts->currentPage() > 1 ? route('blog.index', ['page' => $posts->currentPage()]) : route('blog.index') }} @endsection
+@php
+    $blogTitle = ($page->meta_title ?? null) ?: 'Travel Blog: Philippine Itineraries, Tips and Stories | Tourist Guide Ph';
+    $blogDesc = ($page->meta_description ?? null) ?: 'Itineraries, travel tips and destination stories from across the Philippines, with the town guides, festivals and food for each place.';
+    if ($posts->currentPage() > 1) {
+        // each later page has its own title and description: "Philippines Travel Blog: Page 2 of 34" and the stories on it
+        $blogBrand = preg_match('~\s*\|\s*[^|]+$~', $blogTitle, $bm) ? $bm[0] : '';
+        $blogTitle = trim((string) preg_replace('~\s*[:|].*$~', '', $blogTitle)) . ': Page ' . $posts->currentPage() . ' of ' . $posts->lastPage() . $blogBrand;
+        $blogLead = 'Page ' . $posts->currentPage() . ' of ' . $posts->lastPage() . ' of our Philippine travel stories: ';
+        $blogNames = [];
+        foreach ($posts->getCollection() as $bp) {
+            $bt = trim((string) preg_replace('~\s*[:(].*$~', '', (string) $bp->title));
+            if ($bt === '' || mb_strlen($blogLead . implode('; ', array_merge($blogNames, [$bt]))) > 140) break;
+            $blogNames[] = $bt;
+        }
+        // story titles often hold commas themselves: semicolons keep them apart
+        $blogMore = $posts->getCollection()->count() - count($blogNames);
+        $blogDesc = $blogNames
+            ? $blogLead . implode('; ', $blogNames) . ($blogMore ? '; and ' . $blogMore . ' more.' : '.')
+            : rtrim($blogLead, ': ') . '.';
+    }
+@endphp
+@section('title') {{ $blogTitle }} @endsection
+@section('meta_description') {{ $blogDesc }} @endsection
+@section('canonical') {{ $posts->url($posts->currentPage()) }} @endsection
 @section('jsonld') {!! $jsonld ?? '' !!} @endsection
 
 @section('content')

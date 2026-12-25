@@ -17,6 +17,9 @@
     $place = HM::place($m);
     // "Felipe Salvador Historical Marker"; a longer or two-part title stands alone (the kicker says what it is)
     $h1 = preg_match('~\bmarker\b~i', $title) || str_contains($title, ',') || mb_strlen($title) > 42 ? $title : $title . ' Historical Marker';
+    // another marker's page has the same title (two plaques at one site): its year tells them apart
+    $twin = HM::twinTag($m, $title);
+    if ($twin !== '') $h1 .= str_ends_with($h1, ')') ? ', ' . $twin : ' (' . $twin . ')';
     $provName = $abroad ? 'Abroad' : (string) $prov['name'];
     $provUrl = url(HM::url($m['province']));
     $hubUrl = url(HM::url());
@@ -27,22 +30,85 @@
     $firstLang = $ins[0]['lang'] ?? '';
     $town = (string) ($m['town'] ?? '');
 
-    // titles: the first candidate of 50 to 60 characters, else the longest up to 60
-    $short = $town !== '' ? $town : $provName;
-    $cands = array_values(array_unique([
-        $title . ' Historical Marker in ' . $place,
-        $title . ' Historical Marker, ' . $short,
-        $title . ' Historical Marker',
-        $title . ', ' . $short,
-        $title,
+    // titles: the first candidate of 50 to 60 characters, else the longest up to 60; a place the title already
+    // names is not added again ("Ramon Magsaysay Ancestral House, Castillejos", not "..., Castillejos, Castillejos")
+    $names = fn (string $t, string $w) => $w !== '' && preg_match('~(?<![\p{L}])' . preg_quote($w, '~') . '(?![\p{L}])~iu', $t);
+    $where = fn (string $t, bool $prov = true) => implode(', ', array_filter([
+        $names($t, $town) ? '' : $town,
+        $prov && !$abroad && !$names($t, $provName) ? $provName : '',
     ]));
-    if (preg_match('~\bmarker\b~i', $title)) $cands = array_values(array_unique([$title . ', ' . $place, $title . ', ' . $short, $title]));
+    $with = fn (string $t, string $add) => $add !== '' ? $t . ', ' . $add : $t;
+    // the title without the town it ends on, to make room for "Historical Marker" or the province
+    $core = $town !== '' ? trim((string) preg_replace('~,\s*' . preg_quote($town, '~') . '$~iu', '', $title)) : $title;
+    $marked = (bool) preg_match('~\bmarker\b~i', $title);
+    if ($twin !== '') {
+        // "Battle of Alapan Historical Marker (1998), Imus, Cavite"; a title that ends in brackets takes ", 1953 Marker"
+        $base = str_ends_with($title, ')') ? $title . ', ' . $twin . ' Marker' : ($marked ? $title . ' (' . $twin . ')' : $title . ' Historical Marker (' . $twin . ')');
+        $alt = str_ends_with($title, ')') ? $title . ', ' . $twin : ($marked ? $title . ' (' . $twin . ')' : $title . ' Marker (' . $twin . ')');
+        $cands = [$with($base, $where($title)), $with($base, $where($title, false)), $base, $with($alt, $where($title, false)), $alt, $title . ' (' . $twin . ')'];
+        if (!$abroad && !$names($title, $provName)) $cands[] = $title . ', ' . $provName . ' (' . $twin . ')';
+    } elseif ($marked) {
+        $cands = [$with($title, $where($title)), $with($title, $where($title, false)), $title];
+        if (!$abroad) $cands[] = $with($title, $names($title, $provName) ? '' : $provName);
+    } else {
+        $cands = [
+            ($inPlace = $where($title)) !== '' ? $title . ' Historical Marker in ' . $inPlace : $title . ' Historical Marker',
+            $with($title . ' Historical Marker', $where($title, false)),
+            $title . ' Historical Marker',
+            $with($title, $where($title, false)),
+            $title,
+            // the province name ("..., Bohol") when the town alone leaves the title with too few words of the address
+            $with($title, $abroad || $names($title, $provName) ? '' : $provName),
+            $with($title . ' Historical Marker', $abroad || $names($title, $provName) ? '' : $provName),
+            $with($core . ' Historical Marker', $where($core)),
+            $with($core . ' Historical Marker', $abroad || $names($core, $provName) ? '' : $provName),
+            $with($core, $where($core)),
+        ];
+    }
+    if ($twin === '') {
+        // a long title cut where it pauses ("Malolos Cathedral Convent, Seat of ..." -> "Malolos Cathedral Convent"),
+        // so a title over 60 characters ends on a whole phrase rather than "..."
+        preg_match_all('~, |: | \(~', $title, $seps, PREG_OFFSET_CAPTURE);
+        foreach ($seps[0] as [, $off]) {
+            $cut = rtrim(substr($title, 0, $off));
+            // too short to stand alone, or the start of another marker's title too (two plaques at The Mansion)
+            if (mb_strlen($cut) < 15 || HM::titleClash($cut, (string) $m['qid'])) continue;
+            $provAdd = $abroad || $names($cut, $provName) ? '' : $provName;
+            array_push($cands,
+                $with($cut . ($marked ? '' : ' Historical Marker'), $where($cut)),
+                $with($cut . ($marked ? '' : ' Historical Marker'), $provAdd),
+                $with($cut, $where($cut)),
+                $cut . ($marked ? '' : ' Historical Marker'),
+                $cut);
+        }
+    }
+    $cands = array_values(array_unique($cands));
+    // first the candidates that repeat two words of the address (/philippine-historical-markers/bohol/church-of-tagbilaran)
+    $pagePath = HM::url($m['province'], $m['slug']);
+    $wordy = array_values(array_filter($cands, fn ($c) => \App\Support\UrlWords::enough($c, $pagePath)));
     $metaTitle = null;
-    foreach ($cands as $c) if (mb_strlen($c) >= 50 && mb_strlen($c) <= 60) { $metaTitle = $c; break; }
+    foreach ([$wordy, $cands] as $set) {
+        foreach ($set as $c) if (mb_strlen($c) >= 50 && mb_strlen($c) <= 60) { $metaTitle = $c; break 2; }
+        if ($set === $wordy) {
+            $fit = array_values(array_filter($wordy, fn ($c) => mb_strlen($c) <= 60));
+            usort($fit, fn ($a, $b) => mb_strlen($b) <=> mb_strlen($a));
+            if ($fit) { $metaTitle = $fit[0]; break; }
+        }
+    }
     if (!$metaTitle) {
         $fit = array_values(array_filter($cands, fn ($c) => mb_strlen($c) <= 60));
         usort($fit, fn ($a, $b) => mb_strlen($b) <=> mb_strlen($a));
-        $metaTitle = $fit[0] ?? \Illuminate\Support\Str::limit($title, 57, '...');
+        if (!$fit) {
+            // still too long: end before a small word ("..., Summer Residence of Governors-General" before "and Presidents"), never on "..."
+            $room = 60 - ($twin !== '' ? mb_strlen($twin) + 3 : 0);
+            $short = preg_match('~^(.{20,' . $room . '})\s(?:and|at|de|del|for|in|of|on|the|to|where|with|y)\s~u', $title, $sm)
+                ? rtrim((string) preg_replace('~(?:\s(?:and|at|de|del|for|in|of|on|the|to|where|with|y))+$~iu', '', rtrim($sm[1], ' ,:;')), ' ,:;')
+                : \Illuminate\Support\Str::limit($title, $room - 3, '...');
+            // room left: say where ("Francisca Tirona Benitez, Manila")
+            foreach ([$where($short), $where($short, false)] as $at) if (mb_strlen($with($short, $at)) <= $room) { $short = $with($short, $at); break; }
+            $fit = [$twin !== '' ? $short . ' (' . $twin . ')' : $short];
+        }
+        $metaTitle = $fit[0];
     }
     $langWord = $languages ? implode(' and ', $languages) : '';
     $metaDesc = $w && $w['summary'] !== ''

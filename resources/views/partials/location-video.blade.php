@@ -41,17 +41,24 @@
         </div>
     </div>
 @endunless
-    @if(!empty($video['published']))
-        <script type="application/ld+json">{!! json_encode([
+    @if(!empty($video['uploaded']) || !empty($video['published']))
+        @php
+            // "Walking Tour & Discoveries!" ends its own sentence: no full stop after it
+            $lvSentence = rtrim($video['title']) . (preg_match('~[.!?]["\')]?$~u', rtrim($video['title'])) ? '' : '.');
+        @endphp
+        <script type="application/ld+json">{!! json_encode(array_filter([
             "\x40context" => 'https://schema.org',
             "\x40type" => 'VideoObject',
             'name' => $video['title'],
-            'description' => $lvPlace !== '' ? $video['title'] . '. A video about ' . $lvPlace . ' by ' . $video['channel'] . ' on YouTube.' : $video['title'] . ', by ' . $video['channel'] . ' on YouTube.',
+            'description' => $lvSentence . ' A video ' . ($lvPlace !== '' ? 'about ' . $lvPlace . ' ' : '') . 'by ' . $video['channel'] . ' on YouTube.',
             'thumbnailUrl' => [str_starts_with($lvThumb, '/') ? url($lvThumb) : $lvThumb],
-            'uploadDate' => $video['published'],
+            // the exact time with its zone (rg:video-details), else the day
+            'uploadDate' => $video['uploaded'] ?? $video['published'],
+            'duration' => $video['duration'] ?? null,
             'embedUrl' => 'https://www.youtube.com/embed/' . $lvId,
             'url' => $lvWatch,
-        ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) !!}</script>
+            'author' => ["\x40type" => 'Organization', 'name' => $video['channel']],
+        ]), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) !!}</script>
     @endif
 </section>
 @once

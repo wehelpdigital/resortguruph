@@ -24,16 +24,32 @@ class BlogController extends Controller
      */
     public const SHOW_AUTHOR = false;
 
-    public function index(BlockRenderer $renderer)
+    public function index(BlockRenderer $renderer, $page = null)
     {
+        // later pages live at /blog/page/N (a plain address, no ?page= query): the old ?page=N and /blog/page/1 move there
+        if (request()->has('page')) {
+            $n = (int) request()->query('page');
+            return redirect($n > 1 ? route('blog.page', $n) : route('blog.index'), 301);
+        }
+        if ($page !== null && (int) $page <= 1) return redirect(route('blog.index'), 301);
+
         // page 1 holds the featured "latest" post plus twelve cards, later pages twelve cards:
         // the three-column grid always ends on a full row
         $per = 12;
-        $pageNo = max(1, (int) request('page', 1));
+        $pageNo = max(1, (int) ($page ?? 1));
         $query = RgBlogPost::where('status', 'published')->orderByDesc('published_at')->orderByDesc('id');
         $totalPosts = (clone $query)->count();
+        $lastPage = max(1, (int) ceil(max(0, $totalPosts - 1) / $per));
+        if ($pageNo > $lastPage) abort(404);
         $items = (clone $query)->skip($pageNo === 1 ? 0 : $per + 1 + ($pageNo - 2) * $per)->take($pageNo === 1 ? $per + 1 : $per)->get();
-        $posts = new \Illuminate\Pagination\LengthAwarePaginator($items, max(0, $totalPosts - 1), $per, $pageNo, ['path' => request()->url(), 'pageName' => 'page']);
+        $posts = new class($items, max(0, $totalPosts - 1), $per, $pageNo, ['path' => route('blog.index')]) extends \Illuminate\Pagination\LengthAwarePaginator {
+            /** /blog for page 1, /blog/page/N after it */
+            public function url($page)
+            {
+                $page = max(1, (int) $page);
+                return $page > 1 ? route('blog.page', $page) : route('blog.index');
+            }
+        };
         // the hero shows other stories than the ones in the list below
         $heroPosts = (clone $query)->whereNotNull('cover_path')->whereNotIn('id', $items->pluck('id')->all() ?: [0])
             ->skip(($pageNo - 1) * 3)->take(12)->get()->unique('cover_path')->take(3)->values();
@@ -49,7 +65,7 @@ class BlogController extends Controller
 
         // structured data: the blog as a collection of its posts on this page, and the breadcrumb trail
         $schema = app(SchemaGenerator::class);
-        $indexUrl = $pageNo > 1 ? route('blog.index', ['page' => $pageNo]) : route('blog.index');
+        $indexUrl = $posts->url($pageNo);
         $jsonld = $schema->emit(array_filter([
             '@context' => 'https://schema.org',
             '@type' => 'CollectionPage',

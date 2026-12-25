@@ -161,6 +161,64 @@ class HistoricalMarkers
         return ($w['title_en'] ?? '') !== '' ? $w['title_en'] : (string) $m['name'];
     }
 
+    /**
+     * What tells a marker from another marker whose page has the same title (two plaques at one church, cast in
+     * 1953 and 2024): its year, else its language. '' when no other marker shares the title.
+     */
+    public static function twinTag(array $m, string $title): string
+    {
+        $others = array_values(array_filter(self::titleTwins()[mb_strtolower(trim($title))] ?? [], fn ($t) => $t['qid'] !== ($m['qid'] ?? '')));
+        if (!$others) return '';
+        $year = self::year($m['date'] ?? null);
+        if ($year !== '' && !in_array($year, array_column($others, 'year'), true)) return $year;
+        $lang = ['tl' => 'Tagalog', 'en' => 'English', 'es' => 'Spanish', 'ceb' => 'Cebuano', 'ilo' => 'Ilocano', 'hil' => 'Hiligaynon', 'pam' => 'Kapampangan', 'bik' => 'Bikol', 'war' => 'Waray'][$m['lang'] ?? ''] ?? '';
+        if ($lang !== '' && !in_array($m['lang'], array_column($others, 'lang'), true)) return $lang;
+        return $year;
+    }
+
+    /** Page titles (lower case) that more than one marker has: title => [['qid', 'year', 'lang']]. */
+    private static function titleTwins(): array
+    {
+        return array_filter(self::titleIndex(), fn ($v) => count($v) > 1);
+    }
+
+    /**
+     * Whether the page title of another marker starts with $cut: a long title cut short ("The Mansion, Baguio")
+     * must still name only this marker.
+     */
+    public static function titleClash(string $cut, string $qid): bool
+    {
+        $cut = mb_strtolower(trim($cut));
+        foreach (self::titleIndex() as $t => $list) {
+            if (!str_starts_with($t, $cut)) continue;
+            foreach ($list as $o) if ($o['qid'] !== $qid) return true;
+        }
+        return false;
+    }
+
+    /** Every marker's page title (lower case): title => [['qid', 'year', 'lang']]. */
+    private static function titleIndex(): array
+    {
+        static $index = null;
+        if ($index !== null) return $index;
+        $build = function () {
+            $map = [];
+            foreach (self::all() as $m) {
+                if (empty($m['qid'])) continue;
+                $w = self::isWritten($m['qid']) ? self::written($m['qid']) : null;
+                $map[mb_strtolower(trim(self::title($m, $w)))][] = ['qid' => $m['qid'], 'year' => self::year($m['date'] ?? null), 'lang' => (string) ($m['lang'] ?? '')];
+            }
+            return $map;
+        };
+        // keyed by the index and write-up folder times: a rebuild or a new write-up is picked up
+        $sig = md5(@filemtime(self::dir() . '/index.json') . ':' . @filemtime(self::dir() . '/written') . ':' . count(self::writtenIds()));
+        try {
+            return $index = \Illuminate\Support\Facades\Cache::remember('rg.marker_titles.v1.' . $sig, 86400 * 30, $build);
+        } catch (\Throwable $e) {
+            return $index = $build();
+        }
+    }
+
     /** The title cast on the plaque (first language), when it differs from the page title. */
     public static function plaqueTitle(array $m, string $pageTitle): ?string
     {

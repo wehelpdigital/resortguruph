@@ -21,6 +21,10 @@ use Illuminate\Support\Facades\Cache;
  * The index is cached under a key made from the files' names, sizes and times, so an edited file is
  * picked up on the next request. A file that does not parse (still being written) is read entry by
  * entry and its complete entries are used.
+ *
+ * details.json (same folder, written by `php artisan rg:video-details` from the YouTube watch pages) adds each
+ * video's length ('duration', ISO 8601) and exact upload time ('uploaded', with its time zone) for the
+ * VideoObject JSON-LD; a video YouTube no longer plays there is left out.
  */
 final class LocationVideos
 {
@@ -49,10 +53,17 @@ final class LocationVideos
             ?? null;
     }
 
-    /** Every usable entry (one per video id), for the thumbnail command. */
-    public static function all(): array
+    /** Every usable entry (one per video id), for the thumbnail and details commands; $withGone adds the ones YouTube no longer plays. */
+    public static function all(bool $withGone = false): array
     {
-        return array_values(self::index()['videos']);
+        $i = self::index();
+        return array_values($withGone ? $i['videos'] + $i['gone'] : $i['videos']);
+    }
+
+    /** database/data/location_videos/details.json: length and upload time per video id (rg:video-details). */
+    public static function detailsPath(): string
+    {
+        return base_path(self::DIR . '/details.json');
     }
 
     /** Absolute path of the local thumbnail. */
@@ -86,10 +97,10 @@ final class LocationVideos
 
         $files = glob(base_path(self::DIR . '/part-*.json')) ?: [];
         sort($files, SORT_NATURAL);
-        $sig = md5(implode('|', array_map(fn ($f) => basename($f) . ':' . @filesize($f) . ':' . @filemtime($f), $files)));
+        $sig = md5(implode('|', array_map(fn ($f) => basename($f) . ':' . @filesize($f) . ':' . @filemtime($f), array_merge($files, [self::detailsPath()]))));
 
         try {
-            return self::$index = Cache::remember('rg.location_videos.v3.' . $sig, 86400, fn () => self::build($files));
+            return self::$index = Cache::remember('rg.location_videos.v4.' . $sig, 86400, fn () => self::build($files));
         } catch (\Throwable $e) {
             // no cache store (fresh install, console before migrations): read the files directly
             return self::$index = self::build($files);
@@ -98,13 +109,23 @@ final class LocationVideos
 
     private static function build(array $files): array
     {
-        $out = ['pages' => [], 'keys' => [], 'videos' => []];
+        $details = is_file(self::detailsPath()) ? json_decode((string) @file_get_contents(self::detailsPath()), true) : null;
+        $details = is_array($details) ? $details : [];
+        $out = ['pages' => [], 'keys' => [], 'videos' => [], 'gone' => []];
         foreach ($files as $file) {
             $raw = @file_get_contents($file);
             if (!is_string($raw) || trim($raw) === '') continue;
             foreach (self::decode($raw) as $e) {
                 $v = self::clean($e);
                 if (!$v) continue;
+                $d = $details[$v['video_id']] ?? [];
+                if (is_string($d['duration'] ?? null) && preg_match('~^PT(?=\d)(\d+H)?(\d+M)?(\d+S)?$~', $d['duration'])) $v['duration'] = $d['duration'];
+                if (is_string($d['uploaded'] ?? null) && preg_match('~^\d{4}-\d\d-\d\dT\d\d:\d\d(:\d\d)?([+-]\d\d:\d\d|Z)$~', $d['uploaded'])) {
+                    $v['uploaded'] = $d['uploaded'];
+                    $v['published'] ??= substr($d['uploaded'], 0, 10);
+                }
+                // removed, private or no longer embeddable on YouTube: not shown
+                if (($d['status'] ?? 'OK') !== 'OK' || ($d['embed'] ?? true) === false) { $out['gone'][$v['video_id']] ??= $v; continue; }
                 // the first file that lists a page or key wins
                 foreach ($v['pages'] as $p) $out['pages'][$p] ??= $v;
                 if ($v['key'] !== '') $out['keys'][$v['key']] ??= $v;

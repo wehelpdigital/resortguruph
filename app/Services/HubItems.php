@@ -428,13 +428,17 @@ class HubItems
     }
 
     /**
-     * The item's photos, each once: [['src', 'credit', 'source_url', 'caption', 'licensed']].
-     * The checked subject photo leads (its credit is known); the hub's own files follow.
+     * The item's photos, each once: [['src', 'credit', 'source_url', 'caption', 'licensed']], plus 'author' and
+     * 'license_url' for a photo the content file credits itself.
+     * The item's own `photo` in database/data/hub_items/{hub}.json leads (src, caption, author, license,
+     * license_url, source: a free licence, credited there, so it needs no rg_media row); then the checked
+     * subject photo (its credit is known); the hub's own files follow.
      */
     public static function photos(string $hub, array $item): array
     {
         // the credits come from rg_media (one query per photo): cached for an hour
-        $key = 'hub_item_photos_v1_' . $hub . '_' . ($item['slug'] ?? '') . '_' . md5(json_encode([$item['images'] ?? [], self::SHOW_UNCREDITED]));
+        $own = self::ownPhoto($hub, (string) ($item['slug'] ?? ''));
+        $key = 'hub_item_photos_v2_' . $hub . '_' . ($item['slug'] ?? '') . '_' . md5(json_encode([$item['images'] ?? [], self::SHOW_UNCREDITED, $own]));
         try {
             return Cache::remember($key, 3600, fn () => self::findPhotos($hub, $item));
         } catch (\Throwable $e) {
@@ -442,14 +446,36 @@ class HubItems
         }
     }
 
+    /** The `photo` an item's content entry credits itself, when its file is there and its licence is free; else null. */
+    public static function ownPhoto(string $hub, string $slug): ?array
+    {
+        $p = self::contentFile($hub)[$slug]['photo'] ?? null;
+        if (!is_array($p)) return null;
+        $p = array_map(fn ($v) => is_string($v) ? trim($v) : '', $p);
+        if (($p['src'] ?? '') === '' || ($p['author'] ?? '') === '' || !preg_match('~^(cc[ -]by(-sa)?[ -]\d\.\d|cc0|public domain)~i', $p['license'] ?? '')) return null;
+        return GuideHtml::usable($p['src']) ? $p : null;
+    }
+
     private static function findPhotos(string $hub, array $item): array
     {
         $cands = [];
+        $seen = [];
+        $out = [];
+        if ($own = self::ownPhoto($hub, (string) ($item['slug'] ?? ''))) {
+            $seen[GuideHtml::photoId($own['src'])] = true;
+            $out[] = [
+                'src' => $own['src'],
+                'credit' => 'Photo: ' . $own['author'] . ', ' . (str_contains($own['source'] ?? '', 'wikimedia.org') ? 'Wikimedia Commons' : 'via the source') . ' (' . $own['license'] . ')',
+                'source_url' => $own['source'] ?? '',
+                'caption' => $own['caption'] ?? '',
+                'licensed' => true,
+                'author' => $own['author'],
+                'license_url' => ($own['license_url'] ?? '') ?: \App\Support\Img::licenseUrl($own['license']),
+            ];
+        }
         $subject = self::subjectPhoto($hub, (string) ($item['name'] ?? ''));
         if ($subject !== '') $cands[] = $subject;
         foreach ((array) ($item['images'] ?? []) as $u) $cands[] = (string) preg_replace('~^https?://[^/]+(?=/storage/)~i', '', (string) $u);
-        $seen = [];
-        $out = [];
         foreach ($cands as $src) {
             if ($src === '' || !GuideHtml::usable($src)) continue;
             $id = GuideHtml::photoId($src);
