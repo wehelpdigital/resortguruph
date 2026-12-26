@@ -87,6 +87,19 @@ return [
         'description' => "Where to eat in and around Marquee Mall, Angeles City: Ikabud, Giligan's Island, TGI Fridays, Makimura Ramen Bar and more, each with a map link.",
         'changed' => '2026-12-25',
     ],
+    'restaurant-in-glorietta-2' => [
+        'from_like' => '~^$|^(Restaurants? in Glorietta 2|Glorietta 2 Restaurants)\b~i',
+        'title' => 'Restaurant in Glorietta 2: Where to Eat in Ayala Makati',
+        'description' => 'Where to eat in and around Glorietta, Makati: Manam, Tim Ho Wan, Genki Sushi, Hokkaido Ramen Santouka, Outback and more, each with a map link.',
+        'changed' => '2026-12-27',
+    ],
+    'restaurant-in-sm-city-iloilo' => [
+        'from' => ['', 'SM City Iloilo Restaurants: Where to Eat and What to Order', 'Restaurant in SM City Iloilo: 33 Places to Eat',
+            'Restaurant in SM City Iloilo: Local Picks | Tourist Guide Ph'],
+        'title' => 'SM City Iloilo Restaurants: Filipino, Ramen, Buffet, Cafés',
+        'description' => 'Where to eat in and around SM City Iloilo: Mesa, Vikings Luxury Buffet, Akamon Ramen Bar, Ribshack, Texas Roadhouse and more, each with a map link.',
+        'changed' => '2026-12-27',
+    ],
 
     // ---- main guides ('h1_like': a pattern for the seeded headings the new one replaces) ----
     'restaurant-in-bgc' => [
@@ -372,5 +385,65 @@ return [
         'title' => 'Bambang, Nueva Vizcaya Tourist Spots: Church, Salt Springs',
         'description' => 'What to see in Bambang, Nueva Vizcaya: the 1791 brick church, the Salinas salt mounds, the big produce market and side trips to Dupax, plus bus routes.',
         'changed' => '2026-12-23',
+    ],
+    'tourist-spots-in-buhi-camarines-sur' => [
+        'from_like' => $townFirst('Buhi, Camarines Sur'),
+        'title' => 'Buhi, Camarines Sur Tourist Spots: Lake Buhi and Itbog Falls',
+        'description' => 'Ride a banca on Lake Buhi, walk to Itbog Twin Falls and see the stone church with its tall belfry, plus the rare sinarapan fish and the way from Naga.',
+        'changed' => '2026-12-27',
+    ],
+    'tourist-spots-in-miagao-iloilo' => [
+        'from_like' => $townFirst('Miagao, Iloilo'),
+        'title' => 'Miagao, Iloilo Tourist Spots: UNESCO Church, Hablon, Falls',
+        'description' => 'See the UNESCO-listed Miagao Church, visit hablon weavers and cross Taytay Boni, then hike to Bugsukan Falls. With jeepney and bus tips from Iloilo City.',
+        'changed' => '2026-12-27',
+    ],
+    'tourist-spots-in-ocampo-camarines-sur' => [
+        'from_like' => $townFirst('Ocampo, Camarines Sur'),
+        'title' => 'Ocampo, Camarines Sur Tourist Spots: Deer Farm, Strawberries',
+        'description' => 'Meet the deer at Ocampo Deer Farm, see the strawberry and bamboo farms on the slopes of Mt. Isarog, and find out how to get there by bus from Naga.',
+        'changed' => '2026-12-27',
+    ],
+    'tourist-spots-in-currimao-ilocos-norte' => [
+        'from_like' => $townFirst('Currimao, Ilocos Norte'),
+        'title' => 'Currimao, Ilocos Norte Tourist Spots: Beach and Watchtowers',
+        'description' => 'What to see in Currimao, Ilocos Norte: the Pangil coral rocks, two Spanish-era watchtowers, the tabacalera ruins and calm beaches, 26 km from Laoag.',
+        'changed' => '2026-12-27',
+    ],
+    'tourist-spots-in-bangui-ilocos-norte' => [
+        'from_like' => $townFirst('Bangui, Ilocos Norte'),
+        'title' => 'Bangui, Ilocos Norte Tourist Spots: Windmills, Bay and Falls',
+        'description' => 'See the 20 Bangui windmills up close on the beach, the best views of the bay, Sentinella Hill and Abang Falls, plus when to go and the bus from Laoag.',
+        'changed' => '2026-12-27',
+    ],
+    'tourist-spots-in-rizal-occidental-mindoro' => [
+        'from_like' => $townFirst('Rizal, Occidental Mindoro'),
+        'title' => 'Rizal, Occidental Mindoro Tourist Spots: Sunrise Hill Views',
+        'description' => 'Where to go in Rizal, Occidental Mindoro: sunrise at Good Morning Hills, camping on Mount Zion and Mounts Iglit-Baco park, plus the way from San Jose.',
+        'changed' => '2026-12-27',
+    ],
+    'tourist-spots-in-santa-lucia-ilocos-sur' => [
+        'from_like' => $townFirst('Santa Lucia, Ilocos Sur'),
+        'title' => 'Santa Lucia, Ilocos Sur Tourist Spots: Domed Church, Peanuts',
+        'description' => 'See the only domed church in Ilocos Sur and its image of Saint Lucy, walk up Bantay Calvaryo and buy local peanuts, an easy stop south of Candon.',
+        'changed' => '2026-12-27',
+    ],
+    'tourist-spots-in-bustos-bulacan' => [
+        'from' => ['', 'Bustos, Bulacan: Best Tourist Spots, Food and Travel Tips', 'Tourist Spots in Bustos, Bulacan: Things to Do and Eat'],
+        'title' => 'Bustos, Bulacan Tourist Spots: Bustos Dam, Church and Minasa',
+        'description' => 'What to see in Bustos, Bulacan: the dam on the Angat River, the Santo Niño church and the minasa bakers, plus the January festival and how to get there.',
+        'changed' => '2026-12-27',
+    ],
+    'tourist-spots-in-laoag-city-ilocos-norte' => [
+        'from' => ['', 'Laoag City, Ilocos Norte Tourist Spots: Where to Go and Eat', 'Tourist Spots in Laoag City, Ilocos Norte: Things to Do'],
+        'title' => 'Laoag City, Ilocos Norte Tourist Spots: Dunes and Bell Tower',
+        'description' => 'See the Sinking Bell Tower, ride a 4x4 on the La Paz Sand Dunes and eat empanada at Dap-ayan, plus museums, when to go and how to get to Laoag City.',
+        'changed' => '2026-12-27',
+    ],
+    'tourist-spots-in-mabalacat-pampanga' => [
+        'from' => ['', 'Mabalacat, Pampanga: Top Tourist Spots and Day Trip Guide', 'Tourist Spots in Mabalacat, Pampanga: Things to Do and Eat'],
+        'title' => 'Mabalacat, Pampanga Tourist Spots: Clark Museum and Zoocobia',
+        'description' => 'What to see in Mabalacat, Pampanga: Clark Parade Grounds, Clark Museum, the kamikaze memorial and Zoocobia Fun Zoo, plus the bus to Dau and when to go.',
+        'changed' => '2026-12-27',
     ],
 ];

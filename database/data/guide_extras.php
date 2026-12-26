@@ -768,6 +768,42 @@ return [
         ],
     ],
 
+    'restaurant-in-marquee-mall' => [
+        'changed' => '2026-12-27',
+        'source' => $mapped,
+        'nav' => 'Restaurants list',
+        'link_label' => 'Marquee Mall restaurants list',
+        'link_from' => ['restaurant-in-angeles-pampanga', 'best-restaurant-in-angeles', 'best-restaurant-in-angeles-pampanga', 'restaurant-in-pampanga-angeles',
+            'where-to-eat-angeles-city', 'restaurant-in-pampanga', 'where-to-eat-in-pampanga', 'where-to-eat-pampanga',
+            'tourist-spots-in-angeles-pampanga', 'tourist-spots-in-pampanga'],
+        'sections' => [[
+            'eyebrow' => 'The list',
+            'heading' => 'Marquee Mall Restaurants List',
+            'intro' => 'Here is the list of restaurants mapped in and around Marquee Mall, Angeles City, by food type. For Filipino food there are Ikabud and Giligan\'s Island, for Japanese Makimura Ramen Bar and Red Kimono, for Chinese North Park and for American dishes TGI Fridays.',
+            'table' => [
+                'head' => ['Restaurant', 'Food'],
+                'rows' => [
+                    ['Ikabud', 'Filipino and Kapampangan'],
+                    ['Giligan\'s Island Restaurant and Bar', 'Filipino'],
+                    ['Makimura Ramen Bar', 'Japanese, ramen'],
+                    ['Red Kimono Modern Japanese Cuisine', 'Japanese'],
+                    ['North Park', 'Chinese'],
+                    ['24 Chicken', 'Fried chicken'],
+                    ['Crabs & Crack', 'Seafood'],
+                    ['TGI Fridays', 'American'],
+                    ['Wildspices', 'Café-style restaurant'],
+                    ['The Coffee Bean & Tea Leaf', 'Coffee and tea'],
+                    ['Starbucks', 'Coffee'],
+                ],
+            ],
+            'outro' => 'Some of these are a short way from the mall, and the mall may have others that are not on the map yet. The mall directory has the current tenants and their floors.',
+            'links' => [
+                'restaurant-in-angeles-pampanga' => 'Restaurants in Angeles, Pampanga',
+                'restaurant-in-pampanga' => 'Restaurants in Pampanga, by town',
+            ],
+        ]],
+    ],
+
     'where-to-eat-cubao' => [
         'changed' => '2026-12-24',
         'source' => $mapped,
