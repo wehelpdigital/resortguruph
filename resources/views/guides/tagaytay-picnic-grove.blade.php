@@ -5,9 +5,9 @@
      After an edit: set $changed here and the entry in database/data/page_meta.php (sitemap lastmod) to that day. --}}
 @php
     $url = route('guide.picnic-grove');
-    $changed = '2026-12-23';
-    $h1 = 'Tagaytay Picnic Grove: Entrance Fee, Hours and What to Do';
-    $desc = 'Plan a visit to Tagaytay Picnic Grove: opening hours, what you pay for, huts and tables, the zipline, how to get there from Manila and what is nearby.';
+    $changed = '2026-12-27';
+    $h1 = 'Tagaytay Picnic Grove Entrance Fee, Hours and Things to Do';
+    $desc = 'Tagaytay Picnic Grove entrance fee and what it covers, opening hours, huts, zipline and horses, photos of the view, where to eat and how to get there.';
     $heroSrc = '/storage/rg-media/places/picnic-grove-tagaytay-city.jpg';
     $faq = [
         ['question' => 'What time does Tagaytay Picnic Grove open?', 'answer' => 'Most guides list 6 am to 10 pm daily. Some list 7 am to 7 pm, so arrive in daylight and check with the park if you plan to come early or late.'],
@@ -57,7 +57,7 @@
     ];
 @endphp
 
-@section('title')Tagaytay Picnic Grove: Fees, Hours and How to Get There @endsection
+@section('title')Tagaytay Picnic Grove Entrance Fee, Hours and Photos @endsection
 @section('meta_description'){{ $desc }}@endsection
 @section('canonical'){{ $url }}@endsection
 @section('og_image'){{ url($heroSrc) }}@endsection
@@ -75,7 +75,7 @@
     'crumbs' => [['Home', url('/')], ['Destinations', route('destinations.index')], ['Tagaytay Picnic Grove', null]],
     'kicker' => 'Tagaytay City, Cavite',
     'title' => $h1,
-    'lede' => 'Tagaytay Picnic Grove is a public park on the ridge above Taal Lake, with huts and tables for rent, a view deck, an eco-trail and a zipline. Most guides list it as open daily from 6 am to 10 pm. You pay a small entrance fee at the gate, and huts, parking and rides are extra.',
+    'lede' => 'The Tagaytay Picnic Grove entrance fee is a small charge for each person, paid at the gate. Parking, huts and rides are extra. Most guides list this public park above Taal Lake as open daily from 6 am to 10 pm, with picnic huts, a view deck, an eco-trail and a zipline.',
     'chips' => [
         ['icon' => 'pin', 'text' => 'East side of Tagaytay City'],
         ['icon' => 'calendar', 'text' => 'Clearest from November to April'],
@@ -104,7 +104,7 @@
                 <table class="te-table">
                     <thead><tr><th scope="col">Fee</th><th scope="col">Who pays</th><th scope="col">Good to know</th></tr></thead>
                     <tbody>
-                        <tr><th scope="row">Entrance</th><td>Each person</td><td>Covers the grounds, the paths and the views.</td></tr>
+                        <tr><th scope="row">Entrance</th><td>Each person</td><td>Covers the grounds, the paths and the views. Guides mention a lower rate for seniors and PWDs, so bring your ID.</td></tr>
                         <tr><th scope="row">Parking</th><td>Per vehicle</td><td>The rate depends on the size of the vehicle.</td></tr>
                         <tr><th scope="row">Tables, huts and sheds</th><td>Per group</td><td>Larger huts cost more. The ones facing the lake go first.</td></tr>
                         <tr><th scope="row">Zipline, cable car and horses</th><td>Each rider</td><td>Ask for the rate, and whether it is one way or two way, before you ride.</td></tr>
@@ -129,7 +129,18 @@
                     <li><strong>Horseback riding and kites:</strong> both are on the open field.</li>
                 </ul>
                 <p>Some facilities are showing their age. Come for the lawns, the air and the view.</p>
-                {!! $figure('/storage/rg-media/places/taal-volcano-viewpoint-at-picnic-grove-tagaytay.jpg', 'Volcano Island and fish pens in Taal Lake, seen from the ridge in Tagaytay', 'Taal Lake and Volcano Island from the Tagaytay ridge.') !!}
+            </section>
+
+            <section id="photos" class="te-sec">
+                <h2>Tagaytay Picnic Grove photos</h2>
+                <p>The huts step down the slope toward Taal Lake, with the view in front of them. These photos show the park, the lake from the ridge and two stops nearby.</p>
+                <div class="pg-photos">
+                    {!! $figure($heroSrc, 'Visitors at picnic huts on the slope of Picnic Grove, with Taal Lake behind', 'Picnic huts facing Taal Lake at Picnic Grove.') !!}
+                    {!! $figure('/storage/rg-media/places/taal-volcano-viewpoint-at-picnic-grove-tagaytay.jpg', 'Volcano Island and fish pens in Taal Lake, seen from the ridge in Tagaytay', 'Taal Lake and Volcano Island from the Tagaytay ridge.') !!}
+                    {!! $figure('/storage/rg-media/places/taal-lake-and-volcano-view-from-the-ridge-tagaytay-city.jpg', 'Taal Lake and Volcano Island under low clouds, with green hills in front', 'The lake in low light, from the Tagaytay ridge.') !!}
+                    {!! $figure('/storage/rg-media/places/sky-ranch-tagaytay-city.jpg', 'The Ferris wheel and carousel at Sky Ranch Tagaytay on a cloudy day', 'Sky Ranch, on the other side of the Rotonda.') !!}
+                    {!! $figure('/storage/rg-media/spots/tagaytay-mahogany-market.jpg', 'Fruit stalls below the green-roofed Mahogany Market building in Tagaytay', 'Mahogany Market, a stop for bulalo and fruit.') !!}
+                </div>
             </section>
 
             <section id="getting-there" class="te-sec">
@@ -165,6 +176,11 @@
                         <tr><th scope="row">Mahogany Market</th><td>Bulalo stalls on the second floor, with fresh beef and vegetables below.</td></tr>
                     </tbody>
                 </table>
+            </section>
+
+            <section id="eat" class="te-sec">
+                <h2>Where can you eat near Picnic Grove?</h2>
+                <p>Bring food to the park, or go to Mahogany Market for bulalo, the beef shank soup Tagaytay is known for. The stalls are on the second floor. More bulalo houses and restaurants are along the ridge road. See our list of <a href="{{ url('restaurant-in-tagaytay') }}">restaurants in Tagaytay</a> to choose one.</p>
             </section>
 
             <section id="faq" class="te-sec">
@@ -225,5 +241,13 @@
     .hi-fig { margin: 1.5rem 0; }
     .hi-fig img { display: block; width: 100%; height: auto; border-radius: 1.1rem; }
     .hi-fig figcaption { margin-top: .5rem; font-size: .85rem; line-height: 1.5; color: #64748b; }
+    /* the first photo takes the full width, the other four stand in pairs */
+    .pg-photos { margin-top: 1.5rem; display: grid; gap: 1.25rem; }
+    .pg-photos .hi-fig { margin: 0; }
+    @media (min-width: 640px) {
+        .pg-photos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .pg-photos .hi-fig:first-child { grid-column: 1 / -1; }
+        .pg-photos .hi-fig:not(:first-child) img { aspect-ratio: 4 / 3; object-fit: cover; }
+    }
 </style>
 @endpush

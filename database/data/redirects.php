@@ -29,7 +29,8 @@ return [
     'restaurant-in-high-street' => '/restaurant-in-bgc-high-street',
     'japanese-restaurant-in-moa' => '/japanese-restaurant-in-mall-of-asia',
     'beach-resort-in-pangasinan' => '/beach-resorts-in-pangasinan',
-    'restaurant-in-gateway-mall' => '/restaurant-in-gateway',
+    'restaurant-in-gateway' => '/restaurant-in-gateway-cubao',
+    'restaurant-in-gateway-mall' => '/restaurant-in-gateway-cubao',
     'dasol-beach-resort-in-pangasinan' => '/beach-resort-in-dasol-pangasinan',
 
     // Blog posts that covered the same trip twice: the fuller post stays

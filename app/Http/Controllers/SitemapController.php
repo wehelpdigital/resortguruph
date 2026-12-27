@@ -13,7 +13,7 @@ class SitemapController extends Controller
 {
     public function index()
     {
-        $xml = Cache::remember('rg.sitemap.v24.' . request()->getHost(), 3600, function () {
+        $xml = Cache::remember('rg.sitemap.v25.' . request()->getHost(), 3600, function () {
             $guideImages = $this->guideImages();
             $photo = fn ($path) => ($path = trim((string) $path)) !== '' && \App\Support\GuideHtml::usable($p = preg_match('~^(https?:)?//|^/~', $path) ? $path : '/storage/' . ltrim($path, '/')) ? [\App\Support\Img::absolute($p)] : [];
             // lastmod only where the date is real: the newest edit of what a listing page shows, a static
@@ -51,7 +51,8 @@ class SitemapController extends Controller
                 ['loc' => route('guide.baguio'), 'lastmod' => \App\Support\PageMeta::lastmod('tourist-spots-in-baguio', null), 'priority' => '0.8',
                     'images' => $photo('rg-media/places/burnham-park-baguio-city.jpg')],
                 ['loc' => route('guide.picnic-grove'), 'lastmod' => \App\Support\PageMeta::lastmod('tagaytay-picnic-grove', null), 'priority' => '0.8',
-                    'images' => $photo('rg-media/places/picnic-grove-tagaytay-city.jpg')],
+                    'images' => array_merge($photo('rg-media/places/picnic-grove-tagaytay-city.jpg'), $photo('rg-media/places/taal-volcano-viewpoint-at-picnic-grove-tagaytay.jpg'),
+                        $photo('rg-media/places/taal-lake-and-volcano-view-from-the-ridge-tagaytay-city.jpg'))],
                 ['loc' => route('about.logo'), 'lastmod' => null, 'priority' => '0.2'],
                 ['loc' => route('sitemap.page'), 'lastmod' => null, 'priority' => '0.2'],
             ];
@@ -292,7 +293,7 @@ class SitemapController extends Controller
      */
     public function page()
     {
-        $sections = Cache::remember('rg.sitemap.page.v9', 3600, function () {
+        $sections = Cache::remember('rg.sitemap.page.v10', 3600, function () {
             $sections = [];
 
             $sections[] = ['group' => 'Explore', 'title' => 'Main pages', 'links' => [

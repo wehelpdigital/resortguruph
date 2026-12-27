@@ -36,8 +36,8 @@ $baguio = [
     'links' => ['tourist-spots-in-baguio' => 'Tourist spots in Baguio City: hours, fees and a 2-day itinerary'],
 ];
 $picnic = [
-    'changed' => '2026-12-23',
-    'links' => ['tagaytay-picnic-grove' => 'Tagaytay Picnic Grove: fees, hours and how to get there'],
+    'changed' => '2026-12-27',
+    'links' => ['tagaytay-picnic-grove' => 'Tagaytay Picnic Grove entrance fee, hours and photos'],
 ];
 $pili = [
     'changed' => '2026-12-23',

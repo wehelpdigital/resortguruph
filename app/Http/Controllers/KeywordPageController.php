@@ -335,8 +335,8 @@ class KeywordPageController extends Controller
             ->whereHas('seoPages', fn ($q) => $q->where('is_published', true)->where(fn ($w) => $w->whereNull('canonical_url')->orWhere('canonical_url', '')))
             ->orderBy('phrase')
             ->get()
-            // a page merged into this one (database/data/redirects.php) would link back here
-            ->reject(fn ($k) => \App\Support\Redirects::target((string) $k->slug) === '/' . $keyword->slug)
+            // a merged page (database/data/redirects.php) only redirects: no link to it
+            ->reject(fn ($k) => \App\Support\Redirects::target((string) $k->slug) !== null)
             ->values();
         if ($pool->count() <= $max) return $pool->sortByDesc('search_volume_monthly')->values();
         $generic = ['restaurant', 'restaurants', 'resort', 'resorts', 'hotel', 'hotels', 'where', 'what', 'to', 'eat', 'in', 'at', 'near', 'the', 'of',

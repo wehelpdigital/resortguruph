@@ -20,7 +20,7 @@ return [
     'list-your-business' => ['changed' => '2026-12-23'],
     'hundred-islands-alaminos-pangasinan' => ['changed' => '2026-12-23'],
     'tourist-spots-in-baguio' => ['changed' => '2026-12-23'],
-    'tagaytay-picnic-grove' => ['changed' => '2026-12-23'],
+    'tagaytay-picnic-grove' => ['changed' => '2026-12-27'],
 
     // ---- festivals ----
     'fiestas/giant-lantern-festival' => [
@@ -169,10 +169,10 @@ return [
     ],
     'japanese-restaurant-in-mall-of-asia' => [
         'from_like' => '~^$|^Japanese Restaurants? in (SM )?Mall of Asia\b~i',
-        'title' => 'Japanese Restaurants in Mall of Asia 2026: 15 Places',
+        'title' => 'Japanese Restaurant in Mall of Asia 2026: 15 Places by Floor',
         'description' => 'Japanese restaurants in SM Mall of Asia with the wing or floor and what each is known for: ramen, sushi, tempura, katsu and grills, plus tips for groups.',
         'h1_like' => '~^(Where to Find a Good )?Japanese Restaurants? in (SM )?Mall of Asia\b~i',
-        'h1' => 'Japanese Restaurants in Mall of Asia: Where to Eat by Floor',
+        'h1' => 'Japanese Restaurant in Mall of Asia: Where to Eat by Floor',
         'changed' => '2026-12-27',
     ],
     'mall-of-asia-where-to-eat' => [
@@ -248,10 +248,12 @@ return [
         'changed' => '2026-12-27',
     ],
 
+    // its own canonical: the other Gateway Mall pages redirect here (database/data/redirects.php)
     'restaurant-in-gateway-cubao' => [
+        'own_canonical' => true,
         'from_like' => '~^$|^(Restaurants? in Gateway Cubao|Gateway Cubao Restaurants?)\b~i',
         'title' => 'Gateway Cubao Restaurants 2026: Where to Eat in Both Malls',
-        'description' => "Gateway Cubao restaurants by mall and floor: Manam, Din Tai Fung, Tim Ho Wan, Max's, Conti's and the food courts, with how to get there by train.",
+        'description' => 'Gateway Cubao restaurants by floor in Gateway Mall 1 and 2: ten to start with, the new openings of 2026, food courts and how to get there by train.',
         'h1_like' => '~^((Where to Find (a )?Good )?Restaurants? in Gateway Cubao|Gateway Cubao Restaurants?)\b~i',
         'h1' => 'Gateway Cubao Restaurants: Where to Eat in Both Malls',
         'changed' => '2026-12-27',
