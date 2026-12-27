@@ -1,7 +1,7 @@
 <?php
 // Extra links from pages that already get visitors to related stay and eat guides, read by
 // App\Support\GuideExtras::pageLinks(). Key: the page path without the first slash (a keyword guide, a fiesta or a blog post).
-// 'links': guide slug (or the path of a historical marker page) => link text. A guide that is not published is left out; one that names another page as
+// 'links': guide slug (or the path of a historical marker page or a hub item page) => link text. A guide that is not published is left out; one that names another page as
 // canonical links to that page. 'changed': the day the entry was written, for the sitemap's lastmod.
 $apayao = [
     'changed' => '2026-12-23',
@@ -59,8 +59,51 @@ $leyteCapitol = [
     'changed' => '2026-12-23',
     'links' => ['philippine-historical-markers/leyte/capitol-building-of-the-philippines' => 'Leyte Provincial Capitol in Tacloban: its history and where it stands'],
 ];
+$bayombong = [
+    'changed' => '2026-12-27',
+    'links' => ['tourist-spots-in-bayombong-nueva-vizcaya' => 'Bayombong, Nueva Vizcaya: tourist spots and how to get there'],
+];
+$balangiga = [
+    'changed' => '2026-12-27',
+    'links' => ['philippine-historical-markers/eastern-samar/balangiga-massacre' => 'Balangiga Massacre: the history and the marker'],
+];
+// an item page of a hub: {hub path}/{item}
+$aeta = [
+    'changed' => '2026-12-27',
+    'links' => ['philippine-tribes-ethnic-groups-cultures-to-meet/aeta' => 'Aeta people: who they are and how to visit with respect'],
+];
 
 return [
+    'tourist-spots-in-nueva-vizcaya' => $bayombong,
+    'tourist-spots-in-solano-nueva-vizcaya' => $bayombong,
+    'tourist-spots-in-bambang-nueva-vizcaya' => $bayombong,
+    'tourist-spots-in-bagabag-nueva-vizcaya' => $bayombong,
+    'tourist-spots-in-aritao-nueva-vizcaya' => $bayombong,
+    'tourist-spots-in-santa-fe-nueva-vizcaya' => $bayombong,
+    'tourist-spots-in-villaverde-nueva-vizcaya' => $bayombong,
+    'tourist-spots-in-ambaguio-nueva-vizcaya' => $bayombong,
+    'tourist-spots-in-quirino' => $bayombong,
+    'fiestas/grand-ammungan-festival' => $bayombong,
+
+    'tourist-spots-in-eastern-samar' => $balangiga,
+    'tourist-spots-in-balangiga-eastern-samar' => $balangiga,
+    'tourist-spots-in-guiuan-eastern-samar' => $balangiga,
+    'tourist-spots-in-lawaan-eastern-samar' => $balangiga,
+    'tourist-spots-in-giporlos-eastern-samar' => $balangiga,
+    'tourist-spots-in-borongan-eastern-samar' => $balangiga,
+
+    'tourist-spots-in-zambales' => $aeta,
+    'tourist-spots-in-botolan-zambales' => $aeta,
+    'tourist-spots-in-cabangan-zambales' => $aeta,
+    'tourist-spots-in-tarlac' => $aeta,
+    'tourist-spots-in-capas-tarlac' => $aeta,
+    'tourist-spots-in-bamban-tarlac' => $aeta,
+    'tourist-spots-in-pampanga' => $aeta,
+    'tourist-spots-in-floridablanca-pampanga' => $aeta,
+    'tourist-spots-in-porac-pampanga' => $aeta,
+    'tourist-spots-in-bataan' => $aeta,
+    'fiestas/binulu-festival' => $aeta,
+
     'tourist-spots-in-tacloban-leyte' => $leyteCapitol,
     'tourist-spots-in-leyte' => $leyteCapitol,
     'tourist-spots-in-palo-leyte' => $leyteCapitol,

@@ -17,6 +17,8 @@ namespace App\Support;
 final class KeywordPlaces
 {
     private const DIR = 'database/data/keyword_places';
+    /** The year in the titles of restaurant lists. Set by hand once the lists are checked again, with the years in database/data/page_meta.php. */
+    private const LIST_YEAR = '2026';
     private static ?array $index = null;
 
     /** The place data of a page, or null: ['kind' stay|eat, 'class', 'scope' town|prov|site|near, 'label', 'full', 'total', 'groups' => [...]]. */
@@ -138,15 +140,20 @@ final class KeywordPlaces
                 // "Where to Eat in Eastwood: 72 Restaurants and Cafés", not "... Places to Eat" twice
                 : (preg_match('~places to eat|where to eat|what to eat~i', $kw) ? 'Restaurants and Cafés' : 'Places to Eat'));
             $by = $d['scope'] === 'prov' ? ', by Town' : ($d['scope'] === 'town' ? ', by Area' : '');
-            $cands = [
-                $kw . ': ' . ($n ? $n . ' ' : '') . $what . $by . $brand,
-                $kw . ': ' . ($n ? $n . ' ' : '') . $what . $by,
-                $kw . ': ' . ($n ? $n . ' ' : '') . $what,
+            $cands = fn (string $name) => [
+                $name . ': ' . ($n ? $n . ' ' : '') . $what . $by . $brand,
+                $name . ': ' . ($n ? $n . ' ' : '') . $what . $by,
+                $name . ': ' . ($n ? $n . ' ' : '') . $what,
                 // a long name ("Best Places to Eat in Ayala Malls Manila Bay") leaves room for the count only
-                $kw . ($n ? ': ' . $n . ' Places' : ''),
-                $kw,
+                $name . ($n ? ': ' . $n . ' Places' : ''),
+                $name,
             ];
-            $page->meta_title = self::pick($cands);
+            $page->meta_title = self::pick($cands($kw));
+            // restaurant lists carry the year people search with, when it fits
+            if (!$isStay && !preg_match('~\b20\d\d\b~', $kw)) {
+                $dated = self::pick($cands($kw . ' ' . self::LIST_YEAR));
+                if (mb_strlen($dated) <= 60) $page->meta_title = $dated;
+            }
         }
         if ($seededDesc) {
             $place = $d ? $d['full'] : self::placeOf($kw);

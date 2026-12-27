@@ -85,6 +85,13 @@ final class GuideExtras
                 if ($slug !== $self && \App\Services\HistoricalMarkers::find($m[1], $m[2])) $out[$slug] = ['slug' => $slug, 'label' => $label];
                 continue;
             }
+            // a written item page of a hub: "philippine-tribes-ethnic-groups-cultures-to-meet/aeta"
+            if (str_contains($slug, '/')) {
+                [$hubPath, $item] = explode('/', $slug, 2);
+                $hub = \App\Services\HubItems::hubForPath($hubPath);
+                if ($hub && $slug !== $self && \App\Services\HubItems::written($hub, $item) && \App\Services\HubItems::find($hub, $item)) $out[$slug] = ['slug' => $slug, 'label' => $label];
+                continue;
+            }
             $p = $pages[$slug] ?? null;
             if (!$p) continue;
             $to = trim((string) parse_url((string) $p->canonical_url, PHP_URL_PATH), '/') ?: $slug;

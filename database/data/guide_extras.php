@@ -170,7 +170,7 @@ return [
     ],
 
     'japanese-restaurant-in-megamall' => [
-        'changed' => '2026-12-23',
+        'changed' => '2026-12-27',
         'checked' => 'December 2026',
         'source' => 'Floors are from the mall\'s own directory, news reports and a store directory. Tenants move, so check the mall directory when you arrive.',
         'nav' => 'List by floor',
@@ -181,7 +181,7 @@ return [
             [
                 'eyebrow' => 'The list',
                 'heading' => 'Which Japanese restaurant in Megamall should you choose?',
-                'intro' => 'For a Japanese restaurant in Megamall, go to the 3rd floor first: eight of these ten are there. Choose Ippudo or Ramen Nagi for ramen, Mo-Mo-Paradise for hotpot, Hikiniku to Come for hamburg steak and Marugame for udon. Yabu, for katsu, is one floor down.',
+                'intro' => 'For a Japanese restaurant in Megamall, go to the 3rd floor first: nine of these eleven are there. Choose Ippudo or Ramen Nagi for ramen, Mo-Mo-Paradise for hotpot, Hikiniku to Come for hamburg steak and Marugame for udon. Yabu, for katsu, is one floor down.',
                 'table' => [
                     'head' => ['Restaurant', 'Where in SM Megamall', 'Known for'],
                     'rows' => [
@@ -194,9 +194,15 @@ return [
                         ['Ramen Nagi', 'Building A, 3rd floor', 'Ramen'],
                         ['Marugame Udon', 'Building A, 3rd floor', 'Udon and tempura'],
                         ['Yayoi', 'Building B, 3rd floor', 'Teishoku set meals'],
+                        ['Gyukatsu Motomura', 'Building B, 3rd floor', 'Beef katsu'],
                         ['Tokyo Tokyo', 'Building A, lower ground floor', 'Quick Japanese meals'],
                     ],
                 ],
+            ],
+            [
+                'eyebrow' => 'New openings',
+                'heading' => 'What are the new Japanese restaurants in Megamall?',
+                'intro' => 'The newest Japanese restaurant in Megamall is Gyukatsu Motomura, a beef katsu restaurant from Japan that opened in December 2026. Hikiniku to Come opened on September 18, 2026. Both are on the 3rd floor, and Gyukatsu Motomura had long lines when it opened.',
             ],
             [
                 'eyebrow' => 'Groups',
@@ -214,6 +220,8 @@ return [
             'Where can I eat ramen in SM Megamall?' => 'Ippudo is on the 3rd floor of the Mega Fashion Hall and Ramen Nagi is on the 3rd floor of Building A.',
             'Is there a Japanese eat-all-you-can in Megamall?' => 'Yes. Mo-Mo-Paradise, on the 3rd floor of the Mega Fashion Hall, serves all-you-can-eat shabu-shabu and sukiyaki.',
             'Where is Yabu in SM Megamall?' => 'The mall lists it on the 2nd floor of The Atrium.',
+            'Where is Gyukatsu Motomura in SM Megamall?' => 'It is on the 3rd floor of Building B. It opened in December 2026 as the first branch in the Philippines.',
+            'Which Japanese restaurants are in Megamall Building A?' => 'Ramen Nagi and Marugame Udon are on the 3rd floor of Building A, and Tokyo Tokyo is on its lower ground floor.',
         ],
     ],
 
@@ -253,7 +261,7 @@ return [
     ],
 
     'japanese-restaurant-in-mall-of-asia' => [
-        'changed' => '2026-12-24',
+        'changed' => '2026-12-27',
         'checked' => 'December 2026',
         'source' => 'Locations are from mall and food guides of different dates. Tenants move, so check the mall directory when you arrive.',
         'nav' => 'List by floor',
@@ -287,6 +295,12 @@ return [
                 'outro' => 'Guides give the mall\'s usual hours as 10 am to 10 pm. A restaurant can close its kitchen earlier.',
             ],
             [
+                'eyebrow' => 'On a budget',
+                'heading' => 'Where can you eat Japanese food in Mall of Asia for less?',
+                'intro' => 'For a cheaper Japanese meal in Mall of Asia, go to Tokyo Tokyo for rice meals or Marugame Udon for a bowl of udon. Both are in the Main Mall on Level 1. Check the menu board at the door for the prices of the day.',
+                'links' => ['affordable-restaurant-in-moa' => 'Affordable restaurants in MOA'],
+            ],
+            [
                 'eyebrow' => 'Groups',
                 'heading' => 'Best for groups and buffets',
                 'intro' => 'For a group, choose Kiwami, where each person can order from a different kitchen, or Tajimaya, where you grill together. For a buffet, walk to Vikings at SM By the Bay, which serves many cuisines and not only Japanese food.',
@@ -305,7 +319,7 @@ return [
     ],
 
     'mall-of-asia-where-to-eat' => [
-        'changed' => '2026-12-24',
+        'changed' => '2026-12-27',
         'checked' => 'December 2026',
         'source' => 'Locations are from mall and food guides of different dates. Tenants move, so check the mall directory when you arrive.',
         'nav' => 'Best picks',
@@ -316,14 +330,19 @@ return [
             [
                 'eyebrow' => 'Start here',
                 'heading' => 'Best Restaurants in Mall of Asia',
-                'intro' => 'The best restaurant in Mall of Asia depends on your group. Pick Din Tai Fung or Tim Ho Wan for dumplings and dim sum, Kiwami for Japanese food, Bulgogi Brothers for Korean barbecue, and Vikings at SM By the Bay for a buffet near the water. The list is in no order.',
+                'intro' => 'The best restaurant in Mall of Asia depends on your group. Pick Din Tai Fung or Tim Ho Wan for dumplings and dim sum, Kiwami for Japanese food, Bulgogi Brothers for Korean barbecue, and Vikings at SM By the Bay for a buffet near the water. These ten are a starting list, in no order.',
                 'table' => [
                     'head' => ['Restaurant', 'Food', 'Where'],
                     'rows' => [
                         ['Din Tai Fung', 'Chinese', 'Entertainment Mall, Level 1'],
                         ['Tim Ho Wan', 'Dim sum', 'Main Mall, Level 1'],
                         ['Kiwami', 'Japanese', 'Entertainment Mall, ground floor'],
+                        ['Genki Sushi', 'Sushi', 'South Wing, Level 1'],
+                        ['Ippudo', 'Ramen', 'North Wing, Level 2'],
                         ['Bulgogi Brothers', 'Korean barbecue', 'Entertainment Mall, Level 2'],
+                        ['Highlands Steakhouse', 'Steak', 'Entertainment Mall, Level 2'],
+                        ['Blackbeard\'s Seafood Island', 'Seafood', 'Building G, SM By the Bay'],
+                        ['Gilligan\'s', 'Filipino', 'Building H, SM By the Bay'],
                         ['Vikings', 'Buffet', 'Building B, SM By the Bay'],
                     ],
                 ],
@@ -397,7 +416,24 @@ return [
                     'japanese-restaurant-in-mall-of-asia' => 'Japanese restaurants in Mall of Asia',
                     'chinese-restaurant-in-mall-of-asia' => 'Chinese restaurants in Mall of Asia',
                     'steak-restaurant-in-moa' => 'Steak restaurants in MOA',
+                ],
+            ],
+            [
+                'eyebrow' => 'Filipino food and seafood',
+                'heading' => 'Where can you eat Filipino food and seafood in Mall of Asia?',
+                'intro' => 'For Filipino food and seafood in Mall of Asia, start at SM By the Bay. Blackbeard\'s Seafood Island has seafood and boodle feasts, Ocean Seafood Restaurant is in Building D and Gilligan\'s serves Filipino dishes. For a quick chicken and rice meal, look for Bacolod Chicken Inasal.',
+                'table' => [
+                    'head' => ['Restaurant', 'Food', 'Where'],
+                    'rows' => [
+                        ['Gilligan\'s', 'Filipino', 'Building H, SM By the Bay'],
+                        ['Bacolod Chicken Inasal', 'Filipino, grilled chicken', 'Ask at the directory'],
+                        ['Blackbeard\'s Seafood Island', 'Seafood and Filipino grills', 'Building G, SM By the Bay'],
+                        ['Ocean Seafood Restaurant', 'Seafood', 'Building D, SM By the Bay'],
+                    ],
+                ],
+                'links' => [
                     'filipino-restaurant-in-mall-of-asia' => 'Filipino restaurants in Mall of Asia',
+                    'seafood-restaurant-in-moa' => 'Seafood restaurants in MOA',
                 ],
             ],
         ],
@@ -547,7 +583,7 @@ return [
     ],
 
     'restaurant-in-megamall' => [
-        'changed' => '2026-12-24',
+        'changed' => '2026-12-27',
         'checked' => 'December 2026',
         'source' => 'Floors are from the mall\'s own pages, news reports and store directories of different dates. Tenants move, so check the mall directory when you arrive.',
         'nav' => 'Best picks',
@@ -588,14 +624,14 @@ return [
                         ['Yabu', 'Katsu', 'The Atrium, 2nd floor'],
                     ],
                 ],
-                'links' => ['japanese-restaurant-in-megamall' => 'All ten Japanese restaurants in Megamall, by floor'],
+                'links' => ['japanese-restaurant-in-megamall' => 'All eleven Japanese restaurants in Megamall, by floor'],
             ],
             [
                 'eyebrow' => 'New openings',
                 'heading' => 'New Restaurants in Megamall',
-                'intro' => 'The newest restaurant in Megamall is Gyukatsu Motomura, a beef katsu restaurant from Japan that opened in December 2026. Hikiniku to Come opened on September 18, 2026. This list was updated on December 23, 2026.',
+                'intro' => 'The newest restaurant in Megamall is Gyukatsu Motomura, a beef katsu restaurant from Japan that opened in December 2026. Hikiniku to Come opened on September 18, 2026. This list was updated on December 27, 2026.',
                 'items' => [
-                    ['name' => 'Gyukatsu Motomura', 'where' => 'Ask at the directory', 'text' => 'Beef katsu from Japan, in its first Philippine branch. Expect a line in the first weeks.'],
+                    ['name' => 'Gyukatsu Motomura', 'where' => 'Building B, 3rd floor', 'text' => 'Beef katsu from Japan, in its first Philippine branch. Expect a line in the first weeks.'],
                     ['name' => 'Hikiniku to Come', 'where' => 'Mega Fashion Hall, 3rd floor', 'text' => 'Hamburg steak with rice. This is its second branch in the Philippines.'],
                     ['name' => 'Mo-Mo-Paradise', 'where' => 'Mega Fashion Hall, 3rd floor', 'text' => 'All-you-can-eat shabu-shabu and sukiyaki, in its first Philippine branch.'],
                     ['name' => 'Mak\'s Noodle', 'where' => 'Mega Fashion Hall, ground floor', 'text' => 'A noodle shop from Hong Kong.'],
@@ -772,7 +808,7 @@ return [
         'changed' => '2026-12-27',
         'source' => $mapped,
         'nav' => 'Restaurants list',
-        'link_label' => 'Marquee Mall restaurants list',
+        'link_label' => 'Restaurant in Marquee Mall: the list by food type',
         'link_from' => ['restaurant-in-angeles-pampanga', 'best-restaurant-in-angeles', 'best-restaurant-in-angeles-pampanga', 'restaurant-in-pampanga-angeles',
             'where-to-eat-angeles-city', 'restaurant-in-pampanga', 'where-to-eat-in-pampanga', 'where-to-eat-pampanga',
             'tourist-spots-in-angeles-pampanga', 'tourist-spots-in-pampanga'],
@@ -801,6 +837,29 @@ return [
                 'restaurant-in-angeles-pampanga' => 'Restaurants in Angeles, Pampanga',
                 'restaurant-in-pampanga' => 'Restaurants in Pampanga, by town',
             ],
+        ]],
+    ],
+
+    'restaurant-in-sm-marikina' => [
+        'changed' => '2026-12-27',
+        'source' => $mapped,
+        'nav' => 'What to eat',
+        'link_label' => 'Restaurant in SM Marikina: where to eat at the mall',
+        'link_from' => ['best-restaurant-in-marikina', 'best-restaurant-in-marikina-city', 'where-to-eat-in-marikina', 'where-to-eat-marikina', 'restaurant-in-lilac-marikina',
+            'resort-in-marikina', 'restaurant-in-katipunan', 'restaurant-in-robinsons-metro-east', 'restaurant-in-eastwood', 'where-to-eat-cubao',
+            'tourist-spots-in-marikina-metro-manila', 'tourist-spots-in-metro-manila'],
+        'sections' => [[
+            'eyebrow' => 'By craving',
+            'heading' => 'What restaurants are in SM Marikina?',
+            'intro' => 'Restaurants in SM City Marikina include Vikings for a buffet, Gerry\'s Grill and Max\'s for Filipino food, Teriyaki Boy and Pepper Lunch for Japanese dishes, and Old Spaghetti House for pasta. The food court and the fast food counters are the quick choices.',
+            'items' => [
+                ['name' => 'Buffet', 'where' => 'In and around the mall', 'text' => 'Vikings. Reserve for weekends and birthdays.'],
+                ['name' => 'Filipino', 'where' => 'In and around the mall', 'text' => 'Gerry\'s Grill, Max\'s Restaurant, Chef Resty\'s, and Andy\'s Lomi & Bulalo.'],
+                ['name' => 'Japanese and Korean', 'where' => 'In and around the mall', 'text' => 'Teriyaki Boy, Pepper Lunch and Bonchon Chicken.'],
+                ['name' => 'Pizza and pasta', 'where' => 'In and around the mall', 'text' => 'Old Spaghetti House, Pizza Hut and Sbarro.'],
+                ['name' => 'Coffee and quick meals', 'where' => 'In and around the mall', 'text' => 'Starbucks, Czaczacza Cafe, Chatime, Jollibee, McDonald\'s, KFC, Wendy\'s and the SM Foodcourt.'],
+            ],
+            'links' => ['where-to-eat-marikina' => 'Where to eat in Marikina', 'restaurant-in-lilac-marikina' => 'Restaurants on Lilac Street, Marikina', 'restaurant-in-robinsons-metro-east' => 'Restaurants in Robinsons Metro East'],
         ]],
     ],
 
@@ -1726,7 +1785,8 @@ return [
         'checked' => 'December 2026',
         'nav' => 'Inside the mall',
         'link_label' => 'Restaurant in Vermosa: where to eat, by building',
-        'link_from' => ['restaurant-in-vermosa-cavite', 'restaurant-in-imus', 'restaurant-in-cavite', 'restaurant-in-dasmarinas-cavite', 'restaurant-in-evia'],
+        'link_from' => ['restaurant-in-vermosa-cavite', 'restaurant-in-imus', 'restaurant-in-cavite', 'restaurant-in-dasmarinas-cavite', 'restaurant-in-evia',
+            'restaurant-in-evia-mall', 'restaurant-in-dasma', 'restaurant-in-sm-dasma', 'restaurant-in-alabang', 'restaurant-in-tagaytay', 'tourist-spots-in-cavite'],
         'sections' => [
             [
                 'eyebrow' => 'Finding your way',
