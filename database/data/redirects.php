@@ -26,6 +26,7 @@ return [
     'where-to-eat-at-bgc' => '/restaurant-in-bgc',
     'where-to-eat-in-bgc' => '/restaurant-in-bgc',
     'where-to-eat-mall-of-asia' => '/mall-of-asia-where-to-eat',
+    'restaurant-in-high-street' => '/restaurant-in-bgc-high-street',
     'japanese-restaurant-in-moa' => '/japanese-restaurant-in-mall-of-asia',
     'beach-resort-in-pangasinan' => '/beach-resorts-in-pangasinan',
     'restaurant-in-gateway-mall' => '/restaurant-in-gateway',

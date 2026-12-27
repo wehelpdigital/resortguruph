@@ -238,7 +238,32 @@ return [
     ],
 
     // its own canonical: the database names /restaurant-in-mall-of-asia, but this page answers another search
-    'affordable-restaurant-in-moa' => ['own_canonical' => true, 'changed' => '2026-12-24'],
+    'affordable-restaurant-in-moa' => [
+        'own_canonical' => true,
+        'from_like' => '~^$|^Affordable Restaurants? in (SM )?(MOA|Mall of Asia)\b~i',
+        'title' => 'Affordable Restaurant in Mall of Asia 2026: Where to Eat',
+        'description' => 'Affordable restaurants in SM Mall of Asia (MOA): Tokyo Tokyo, Marugame Udon, Bacolod Chicken Inasal and Eggdrop, with where to find each one.',
+        'h1_like' => '~^(Where to Find (a )?Good )?Affordable Restaurants? in (SM )?(MOA|Mall of Asia)\b~i',
+        'h1' => 'Affordable Restaurant in Mall of Asia: Where to Eat for Less',
+        'changed' => '2026-12-27',
+    ],
+
+    'restaurant-in-gateway-cubao' => [
+        'from_like' => '~^$|^(Restaurants? in Gateway Cubao|Gateway Cubao Restaurants?)\b~i',
+        'title' => 'Gateway Cubao Restaurants 2026: Where to Eat in Both Malls',
+        'description' => "Gateway Cubao restaurants by mall and floor: Manam, Din Tai Fung, Tim Ho Wan, Max's, Conti's and the food courts, with how to get there by train.",
+        'h1_like' => '~^((Where to Find (a )?Good )?Restaurants? in Gateway Cubao|Gateway Cubao Restaurants?)\b~i',
+        'h1' => 'Gateway Cubao Restaurants: Where to Eat in Both Malls',
+        'changed' => '2026-12-27',
+    ],
+    'restaurant-in-glorietta-4' => [
+        'from_like' => '~^$|^(Restaurants? in Glorietta 4|Glorietta 4 Restaurants?)\b~i',
+        'title' => 'Restaurants in Glorietta 4: Where to Eat by Floor, 2026',
+        'description' => "Restaurants in Glorietta 4, Makati by floor: Fogo de Chão, Texas Roadhouse, Italianni's, Manam and Cibo, plus quick meals on Level 3 and map links.",
+        'h1_like' => '~^((Where to Find (a )?Good )?Restaurants? in Glorietta 4|Glorietta 4 Restaurants?)\b~i',
+        'h1' => 'Restaurants in Glorietta 4: Where to Eat by Floor',
+        'changed' => '2026-12-27',
+    ],
 
     // the list is the table in database/data/guide_extras.php (no OpenStreetMap place list for this mall)
     'restaurant-in-outlets-lipa' => [

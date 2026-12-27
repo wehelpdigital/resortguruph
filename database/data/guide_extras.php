@@ -121,7 +121,7 @@ return [
     ],
 
     'restaurant-in-bgc-high-street' => [
-        'changed' => '2026-12-23',
+        'changed' => '2026-12-27',
         'checked' => 'December 2026',
         'source' => 'Locations are from restaurant and food guides of different dates. Tenants move, so call before you go.',
         'nav' => 'By building',
@@ -148,9 +148,31 @@ return [
                 ],
             ],
             [
+                'eyebrow' => 'Filipino food',
+                'heading' => 'Where can you eat Filipino food in BGC High Street?',
+                'intro' => 'For Filipino food in BGC High Street, choose Manam for comfort food to share or Lore by Chef Tatung for a longer dinner. Abé, for Kapampangan dishes, is nearby at Serendra.',
+                'table' => [
+                    'head' => ['Filipino restaurant', 'Style', 'Where'],
+                    'rows' => [
+                        ['Manam', 'Comfort food, classic and with a twist', 'Bonifacio High Street, Building B7 (one listing says B8)'],
+                        ['Lore by Chef Tatung', 'Contemporary Filipino', 'One Bonifacio High Street Mall, 3rd floor'],
+                        ['Abé', 'Kapampangan and Filipino classics', 'Serendra'],
+                    ],
+                ],
+            ],
+            [
                 'eyebrow' => 'Finding your way',
-                'heading' => 'Where on High Street should you start?',
+                'heading' => 'Which restaurants are on each block of High Street?',
                 'intro' => 'Bonifacio High Street is about 1 kilometer long and made for walking. Start at the end nearest to the restaurant you want, because the numbered avenues cross it.',
+                'table' => [
+                    'head' => ['Part of High Street', 'Restaurants to look for'],
+                    'rows' => [
+                        ['One Bonifacio High Street Mall, 5th Avenue end', 'Lore, Bistrot Le Coucou, Nikkei Nama Bar and Wolfgang\'s'],
+                        ['High Street Central, around 7th Avenue', 'Din Tai Fung (C1), Burnt Bean (C2), Single Origin (C3), Ooma and The Alley by Vikings'],
+                        ['The open-air blocks, B buildings', 'Manam and Marugame Udon'],
+                        ['High Street South, 9th Avenue', 'Denny\'s at One Maridien'],
+                    ],
+                ],
                 'items' => [
                     ['name' => 'One Bonifacio High Street Mall', 'where' => '5th Avenue corner 28th Street', 'text' => 'The 5th Avenue end, with restaurants on the upper floors and Wolfgang\'s on the lower ground floor.', 'map' => 'One Bonifacio High Street Mall, BGC, Taguig'],
                     ['name' => 'Bonifacio High Street Central', 'where' => 'Around 7th Avenue', 'text' => 'The middle of the strip, in Buildings C1 and C2. Restaurants are on several floors, so look up as well as along the walk.', 'map' => 'Bonifacio High Street Central, BGC, Taguig'],
@@ -162,9 +184,14 @@ return [
                     'restaurant-in-uptown-mall' => 'Restaurants in Uptown Mall',
                 ],
             ],
+            [
+                'eyebrow' => 'Getting there',
+                'heading' => 'How do you get to BGC High Street?',
+                'intro' => 'Take the MRT-3 to Ayala station, then walk to the BGC Bus terminal at EDSA corner Ayala Avenue and ride a bus into BGC. Routes and hours change, so ask at the terminal which bus stops nearest to High Street. By car or taxi, use One Bonifacio High Street Mall, 5th Avenue corner 28th Street, as your drop-off.',
+            ],
         ],
         'faq' => [
-            'Is there a Filipino restaurant in BGC High Street?' => 'Yes. Lore by Chef Tatung is on the 3rd floor of One Bonifacio High Street Mall. Abé, for Kapampangan dishes, is nearby at Serendra.',
+            'Is there a Filipino restaurant in BGC High Street?' => 'Yes. Manam is in the open-air part of High Street and Lore by Chef Tatung is on the 3rd floor of One Bonifacio High Street Mall. Abé, for Kapampangan dishes, is nearby at Serendra.',
             'Is there a buffet in BGC High Street?' => 'The Alley by Vikings is listed on the upper ground floor of Bonifacio High Street Central. Call to check the day\'s hours and to reserve.',
         ],
     ],
@@ -749,13 +776,16 @@ return [
     ],
 
     'affordable-restaurant-in-moa' => [
-        'changed' => '2026-12-24',
+        'changed' => '2026-12-27',
         'source' => 'Locations are from mall and food guides and OpenStreetMap. Tenants move, so check the mall directory when you arrive.',
         'nav' => 'For less',
+        'link_label' => 'Affordable restaurants in Mall of Asia',
+        'link_from' => ['mall-of-asia-where-to-eat', 'restaurant-in-mall-of-asia', 'buffet-restaurant-in-mall-of-asia', 'filipino-restaurant-in-mall-of-asia',
+            'chinese-restaurant-in-mall-of-asia'],
         'sections' => [[
             'eyebrow' => 'On a budget',
-            'heading' => 'Which affordable restaurant in MOA should you choose?',
-            'intro' => 'For an affordable restaurant in MOA, stay inside the Main Mall and pick a counter or a rice-meal chain. Tokyo Tokyo, Marugame Udon and Bacolod Chicken Inasal are simple choices for a full meal, and Eggdrop is good for a quick sandwich. The seaside restaurants and buffets usually cost more.',
+            'heading' => 'Which affordable restaurant in Mall of Asia should you choose?',
+            'intro' => 'For an affordable restaurant in Mall of Asia (MOA), stay inside the Main Mall and pick a counter or a rice-meal chain. Tokyo Tokyo, Marugame Udon and Bacolod Chicken Inasal are simple choices for a full meal, and Eggdrop is good for a quick sandwich. The seaside restaurants and buffets usually cost more.',
             'table' => [
                 'head' => ['Restaurant', 'Food', 'Where in the mall'],
                 'rows' => [
@@ -861,6 +891,108 @@ return [
             ],
             'links' => ['where-to-eat-marikina' => 'Where to eat in Marikina', 'restaurant-in-lilac-marikina' => 'Restaurants on Lilac Street, Marikina', 'restaurant-in-robinsons-metro-east' => 'Restaurants in Robinsons Metro East'],
         ]],
+    ],
+
+    'restaurant-in-gateway-cubao' => [
+        'changed' => '2026-12-27',
+        'checked' => 'December 2026',
+        'source' => 'Floors are from restaurant directories and food guides of different dates. Tenants move, so check the mall directory when you arrive.',
+        'nav' => 'List by floor',
+        'link_label' => 'Gateway Cubao restaurants, by mall and floor',
+        'link_from' => ['where-to-eat-cubao', 'restaurant-in-gateway', 'restaurant-in-gateway-2', 'restaurant-in-cubao-expo', 'restaurant-in-eastwood',
+            'restaurant-in-tomas-morato'],
+        'sections' => [
+            [
+                'eyebrow' => 'The list',
+                'heading' => 'Which Gateway Cubao restaurants should you choose?',
+                'intro' => 'Gateway Cubao restaurants are in two malls side by side in Araneta City. Go to the ground floor of Gateway Mall 2 for a sit-down meal: Manam for Filipino food, Din Tai Fung for dumplings or Tim Ho Wan for dim sum. Gateway Mall 1 is better for quick meals. The list is in no order.',
+                'table' => [
+                    'head' => ['Restaurant', 'Food', 'Where in Gateway'],
+                    'rows' => [
+                        ['Manam', 'Filipino', 'Gateway Mall 2, ground floor'],
+                        ['Grace Park', 'Farm-to-table dishes', 'Gateway Mall 2, ground floor'],
+                        ['Din Tai Fung', 'Dumplings and Chinese dishes', 'Gateway Mall 2, ground floor'],
+                        ['Tim Ho Wan', 'Dim sum', 'Gateway Mall 2, ground floor'],
+                        ['Mamou at Home', 'Steak and pasta', 'Gateway Mall 2, ground floor'],
+                        ['Conti\'s', 'Filipino dishes and cakes', 'Gateway Mall 2, Level 2'],
+                        ['Hokkaido Ramen Santouka', 'Ramen', 'Gateway Mall 2, Level 2'],
+                        ['Lan Hot Pot', 'Hotpot', 'Gateway Mall 2, Level 2'],
+                        ['World Kitchens', 'Food hall with several cuisines', 'Gateway Mall 2, Level 4'],
+                        ['Max\'s', 'Filipino, fried chicken', 'Gateway Mall 1, ground floor'],
+                        ['Nanyang', 'Singapore-style food', 'Gateway Mall 1, ground floor'],
+                        ['Taco Bell', 'Tacos and burritos', 'Gateway Mall 1, ground floor'],
+                        ['Food Express', 'Food court', 'Gateway Mall 1, Level 3'],
+                    ],
+                ],
+                'links' => [
+                    'restaurant-in-gateway-2' => 'Restaurants in Gateway Mall 2',
+                    'restaurant-in-gateway' => 'Restaurants in Gateway Mall',
+                    'where-to-eat-cubao' => 'Where to eat in Cubao, by budget',
+                ],
+            ],
+            [
+                'eyebrow' => 'By budget',
+                'heading' => 'Where can you eat in Gateway Cubao for less?',
+                'intro' => 'For a cheaper meal, go to Food Express, the food court on Level 3 of Gateway Mall 1, or a counter such as Taco Bell on its ground floor. The sit-down restaurants on the ground floor of Gateway Mall 2 usually cost more. Check the menu at the door for the prices of the day.',
+            ],
+            [
+                'eyebrow' => 'Getting there',
+                'heading' => 'How do you get to Gateway Mall in Cubao?',
+                'intro' => 'Take the LRT-2 or the MRT-3 to Araneta Center-Cubao station. The LRT-2 station connects directly to Gateway Mall. From the MRT-3, follow the walkway through Farmers Plaza toward the LRT-2 station. Gateway Mall 2 is beside the Smart Araneta Coliseum.',
+            ],
+        ],
+        'faq' => [
+            'Is there a Filipino restaurant in Gateway Cubao?' => 'Yes. Manam is on the ground floor of Gateway Mall 2 and Max\'s is on the ground floor of Gateway Mall 1.',
+            'Where is the food court in Gateway Cubao?' => 'Food Express is on Level 3 of Gateway Mall 1. World Kitchens, a food hall, is on Level 4 of Gateway Mall 2.',
+        ],
+    ],
+
+    'restaurant-in-glorietta-4' => [
+        'changed' => '2026-12-27',
+        'checked' => 'December 2026',
+        'source' => 'Floors are from restaurant directories, news reports and food guides of different dates. Tenants move, so check the mall directory when you arrive.',
+        'nav' => 'List by floor',
+        'link_label' => 'Restaurants in Glorietta 4, by floor',
+        'link_from' => ['restaurant-in-glorietta', 'restaurant-in-glorietta-2', 'japanese-restaurant-in-glorietta', 'restaurant-in-greenbelt', 'restaurant-in-makati'],
+        'sections' => [
+            [
+                'eyebrow' => 'The list',
+                'heading' => 'Which restaurants in Glorietta 4 should you choose?',
+                'intro' => 'Most sit-down restaurants in Glorietta 4 are on Level 2: Manam for Filipino food, Texas Roadhouse for steak, and Italianni\'s or Cibo for Italian. Fogo de Chão, the Brazilian steakhouse, is on the ground floor. For a quick meal, go up to Level 3. The list is in no order.',
+                'table' => [
+                    'head' => ['Restaurant', 'Food', 'Where in Glorietta 4'],
+                    'rows' => [
+                        ['Fogo de Chão', 'Brazilian steakhouse, unlimited grilled meats', 'Ground floor'],
+                        ['Jin Joo Korean Grill', 'Korean barbecue', 'Level 1'],
+                        ['Manam', 'Filipino', 'Level 2'],
+                        ['Cafe Dulcinea', 'Spanish and Filipino, churros', 'Level 2'],
+                        ['Texas Roadhouse', 'Steak and ribs', 'Level 2'],
+                        ['Italianni\'s', 'Italian-American', 'Level 2'],
+                        ['Cibo', 'Italian', 'Level 2'],
+                        ['Jollibee', 'Fast food', 'Level 2'],
+                        ['Reyes Barbecue', 'Filipino barbecue', 'Level 3'],
+                        ['Eataewon', 'Korean', 'Level 3'],
+                        ['Zark\'s Burgers', 'Burgers', 'Level 3'],
+                        ['Sbarro', 'Pizza and pasta', 'Level 3'],
+                    ],
+                ],
+            ],
+            [
+                'eyebrow' => 'By budget',
+                'heading' => 'Where can you eat in Glorietta 4 for less?',
+                'intro' => 'For a cheaper meal in Glorietta 4, go to Level 3, where Food Choices, the food court, and counters such as Reyes Barbecue and Sbarro are listed. Fogo de Chão and Texas Roadhouse are for a bigger dinner, so reserve ahead on weekends. Check the menu at the door for the prices of the day.',
+                'links' => [
+                    'restaurant-in-glorietta' => 'All restaurants in Glorietta',
+                    'japanese-restaurant-in-glorietta' => 'Japanese restaurants in Glorietta',
+                    'restaurant-in-greenbelt' => 'Restaurants in Greenbelt',
+                    'restaurant-in-makati' => 'Restaurants in Makati, by area',
+                ],
+            ],
+        ],
+        'faq' => [
+            'Where is the food court in Glorietta 4?' => 'Food Choices is on the third floor of Glorietta 4.',
+            'Is there an eat-all-you-can restaurant in Glorietta 4?' => 'Yes. Fogo de Chão serves unlimited grilled meats carved at the table, with a salad and sides table. It opened on the ground floor in August 2025.',
+        ],
     ],
 
     'where-to-eat-cubao' => [
