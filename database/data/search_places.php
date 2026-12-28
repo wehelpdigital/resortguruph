@@ -12,6 +12,17 @@ return [
                 'tourist-spots-in-el-nido-palawan' => 'Dolarog, El Nido: tourist spots in El Nido',
             ],
         ],
+        // town guides that are a view, so not in the database the search reads
+        [
+            'names' => 'tourist spots in panabo city davao del norte panavo panabu',
+            'sub' => 'Panabo City, Davao del Norte',
+            'links' => ['tourist-spots-in-panabo' => 'Tourist Spots in Panabo'],
+        ],
+        [
+            'names' => 'tourist spots in sindangan zamboanga del norte sindagan siari',
+            'sub' => 'Sindangan, Zamboanga del Norte',
+            'links' => ['tourist-spots-in-sindangan' => 'Tourist Spots in Sindangan'],
+        ],
     ],
 
     // shown when nothing matches: the first entry whose pattern fits the search, else the last one

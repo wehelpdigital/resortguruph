@@ -174,6 +174,12 @@
     .rg-mm__plates .rg-mm__feature--plate > span { height: 4.75rem; }
     .rg-mm__plates .rg-mm__feature--plate small { -webkit-line-clamp: 2; }
     @media (max-width: 1279px) { .rg-mm__plates .rg-mm__feature--plate > span { height: 3.55rem; } .rg-mm__plates .rg-mm__feature--plate strong { -webkit-line-clamp: 2; } }
+    /* a card with links of its own on the plate: one link covers the card, the plate lets clicks through except on its links */
+    .rg-mm__cover { position: absolute; inset: 0; z-index: 1; border-radius: inherit; }
+    .rg-mm__cover:focus-visible { outline: 3px solid #fff; outline-offset: -5px; }
+    .rg-mm__feature--links > span { pointer-events: none; }
+    .rg-mm__feature--links small a { pointer-events: auto; color: #fff; text-decoration: underline; text-underline-offset: 2px; }
+    .rg-mm__feature--links small a:hover { color: #ffc74a; }
     /* "Why PH?": the map card beside the trivia lists in three groups */
     .rg-why { display: grid; grid-template-columns: 16.5rem minmax(0, 1fr); gap: 1.9rem; }
     .rg-why__map { min-height: 100%; }

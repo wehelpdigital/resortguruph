@@ -60,6 +60,12 @@
             <p class="mt-5"><a href="{{ route('create-your-adventure') }}" class="rg-btn rg-btn--lg sx-plan">Plan your trip{!! $arrow !!}</a></p>
             @endaccounts
             <div class="mt-4 flex flex-wrap items-center gap-2 text-sm">
+                <span class="text-white/70 font-medium mr-1">Start with:</span>
+                @foreach([['Tourist spots', route('destinations.index')], ['Restaurant guides', route('food-trip.index')], ['Fiestas', route('fiestas.index')]] as [$label, $href])
+                    <a href="{{ $href }}" class="rounded-full bg-white/10 ring-1 ring-white/25 hover:bg-white hover:text-ink-900 px-3 py-1 font-semibold">{{ $label }}</a>
+                @endforeach
+            </div>
+            <div class="mt-4 flex flex-wrap items-center gap-2 text-sm">
                 <span class="text-white/70 font-medium mr-1">Popular:</span>
                 @foreach(array_slice($data['trending'], 0, 5) as $t)
                     <a href="{{ $t['url'] }}" class="rounded-full bg-white/10 ring-1 ring-white/25 hover:bg-white hover:text-ink-900 px-3 py-1 font-semibold">{{ $t['name'] }}</a>

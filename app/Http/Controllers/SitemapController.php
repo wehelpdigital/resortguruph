@@ -13,7 +13,7 @@ class SitemapController extends Controller
 {
     public function index()
     {
-        $xml = Cache::remember('rg.sitemap.v25.' . request()->getHost(), 3600, function () {
+        $xml = Cache::remember('rg.sitemap.v26.' . request()->getHost(), 3600, function () {
             $guideImages = $this->guideImages();
             $photo = fn ($path) => ($path = trim((string) $path)) !== '' && \App\Support\GuideHtml::usable($p = preg_match('~^(https?:)?//|^/~', $path) ? $path : '/storage/' . ltrim($path, '/')) ? [\App\Support\Img::absolute($p)] : [];
             // lastmod only where the date is real: the newest edit of what a listing page shows, a static
@@ -53,6 +53,9 @@ class SitemapController extends Controller
                 ['loc' => route('guide.picnic-grove'), 'lastmod' => \App\Support\PageMeta::lastmod('tagaytay-picnic-grove', null), 'priority' => '0.8',
                     'images' => array_merge($photo('rg-media/places/picnic-grove-tagaytay-city.jpg'), $photo('rg-media/places/taal-volcano-viewpoint-at-picnic-grove-tagaytay.jpg'),
                         $photo('rg-media/places/taal-lake-and-volcano-view-from-the-ridge-tagaytay-city.jpg'))],
+                ['loc' => route('guide.panabo'), 'lastmod' => \App\Support\PageMeta::lastmod('tourist-spots-in-panabo', null), 'priority' => '0.8'],
+                ['loc' => route('guide.sindangan'), 'lastmod' => \App\Support\PageMeta::lastmod('tourist-spots-in-sindangan', null), 'priority' => '0.8',
+                    'images' => $photo('rg-media/places/port-of-sindangan-sindangan.jpg')],
                 ['loc' => route('about.logo'), 'lastmod' => null, 'priority' => '0.2'],
                 ['loc' => route('sitemap.page'), 'lastmod' => null, 'priority' => '0.2'],
             ];
@@ -293,7 +296,7 @@ class SitemapController extends Controller
      */
     public function page()
     {
-        $sections = Cache::remember('rg.sitemap.page.v10', 3600, function () {
+        $sections = Cache::remember('rg.sitemap.page.v11', 3600, function () {
             $sections = [];
 
             $sections[] = ['group' => 'Explore', 'title' => 'Main pages', 'links' => [
@@ -312,6 +315,8 @@ class SitemapController extends Controller
                 ['label' => 'Hundred Islands Guide', 'url' => route('guide.hundred-islands')],
                 ['label' => 'Tourist Spots in Baguio City', 'url' => route('guide.baguio')],
                 ['label' => 'Tagaytay Picnic Grove Guide', 'url' => route('guide.picnic-grove')],
+                ['label' => 'Tourist Spots in Panabo', 'url' => route('guide.panabo')],
+                ['label' => 'Tourist Spots in Sindangan', 'url' => route('guide.sindangan')],
                 ['label' => 'Blog', 'url' => route('blog.index')],
             ]];
 

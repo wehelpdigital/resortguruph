@@ -391,7 +391,7 @@ return [
     ],
 
     'mall-of-asia-where-to-eat' => [
-        'changed' => '2026-12-27',
+        'changed' => '2026-12-29',
         'checked' => 'December 2026',
         'source' => 'Locations are from mall and food guides of different dates. Tenants move, so check the mall directory when you arrive.',
         'nav' => 'Best picks',
@@ -455,17 +455,19 @@ return [
             ],
             [
                 'eyebrow' => 'On a budget',
-                'heading' => 'Where can you eat in Mall of Asia for less?',
-                'intro' => 'For a cheaper meal, stay in the Main Mall and choose a counter or a rice-meal chain instead of the seaside.',
+                'heading' => 'Affordable restaurants in Mall of Asia',
+                'intro' => 'For a cheaper meal in Mall of Asia, stay inside the mall and choose a counter, a rice-meal chain or the food hall instead of the seaside. These five are simple picks. Check the menu board at the door for the prices of the day.',
                 'table' => [
                     'head' => ['Restaurant', 'Food', 'Where'],
                     'rows' => [
                         ['Tokyo Tokyo', 'Japanese rice meals', 'Main Mall, Level 1'],
+                        ['Marugame Udon', 'Udon and tempura', 'Main Mall, Level 1'],
                         ['Eggdrop', 'Egg sandwiches', 'Main Mall, Level 1'],
                         ['Bacolod Chicken Inasal', 'Grilled chicken and rice', 'Ask at the directory'],
+                        ['MOA Food Hall', 'Food court with many stalls', 'Level 3, across from the skating rink'],
                     ],
                 ],
-                'links' => ['affordable-restaurant-in-moa' => 'Affordable restaurants in MOA'],
+                'links' => ['affordable-restaurant-in-moa' => 'See the full list of affordable restaurants in Mall of Asia'],
             ],
             [
                 'eyebrow' => 'By cuisine',
@@ -595,7 +597,7 @@ return [
     ],
 
     'japanese-restaurant-in-bgc' => [
-        'changed' => '2026-12-23',
+        'changed' => '2026-12-29',
         'checked' => 'December 2026',
         'source' => 'Locations are from restaurant pages, food guides and OpenStreetMap. Tenants and hours change, so call before you go.',
         'nav' => 'List by area',
@@ -606,23 +608,23 @@ return [
             [
                 'eyebrow' => 'The list',
                 'heading' => 'Which Japanese restaurant in BGC should you choose?',
-                'intro' => 'For a Japanese restaurant in BGC, choose by dish. Go to Ramen Nagi, Ippudo or Mendokoro Ramenba for ramen, Marugame for udon, Nanbantei for grilled skewers and Teppanya for teppanyaki. For a special dinner, book Iai for omakase or Inagiku at Shangri-La The Fort. The list is in no order.',
+                'intro' => 'For a Japanese restaurant in BGC, choose by dish. Go to Ramen Nagi, Ippudo or Mendokoro Ramenba for ramen, Marugame for udon, Nanbantei for grilled skewers and Teppanya for teppanyaki. For a special dinner, book Iai for omakase or Inagiku at Shangri-La The Fort. The list is grouped by area.',
                 'table' => [
-                    'head' => ['Restaurant', 'Known for', 'Where in BGC, Taguig', 'Type'],
+                    'head' => ['Restaurant', 'Area', 'Known for', 'Where in BGC, Taguig', 'Type'],
                     'rows' => [
-                        ['Ramen Nagi', 'Ramen', 'One Bonifacio High Street Mall, 2nd floor', 'Casual'],
-                        ['Yayoi', 'Teishoku set meals', 'One Bonifacio High Street Mall, 2nd floor', 'Budget'],
-                        ['Nanbantei of Tokyo', 'Grilled skewers', 'One Bonifacio High Street', 'Sit-down'],
-                        ['Marugame Udon', 'Udon and tempura', 'Bonifacio High Street, Building B7', 'Budget'],
-                        ['Ooma', 'Modern Japanese', 'High Street Central, 7th Avenue', 'Sit-down'],
-                        ['Makanai', 'Modern Japanese dishes to share', 'West Gallery Place, 9th Avenue corner 28th Street', 'Sit-down'],
-                        ['Teppanya', 'Teppanyaki', 'Serendra', 'Sit-down'],
-                        ['Inagiku', 'Formal Japanese dining, wagyu teppanyaki', 'Shangri-La The Fort, 30th Street corner 5th Avenue', 'Fine dining'],
-                        ['Ippudo', 'Hakata-style ramen', 'Uptown Mall, upper ground floor, 9th Avenue', 'Casual'],
-                        ['Mendokoro Ramenba', 'Ramen', 'Mitsukoshi BGC, ground floor, 8th Avenue corner 36th Street', 'Casual'],
-                        ['Ootoya', 'Japanese home-style set meals', 'Grand Hyatt Manila Residences South Tower, ground floor, 35th Street', 'Casual'],
-                        ['Iai', 'Sushi and omakase', 'The Montane, ground floor, 8th Avenue corner 35th Street', 'Fine dining'],
-                        ['Kei', 'Hand rolls', 'Verve Residences', 'Sit-down'],
+                        ['Ramen Nagi', 'High Street', 'Ramen', 'One Bonifacio High Street Mall, 2nd floor', 'Casual'],
+                        ['Yayoi', 'High Street', 'Teishoku set meals', 'One Bonifacio High Street Mall, 2nd floor', 'Budget'],
+                        ['Nanbantei of Tokyo', 'High Street', 'Grilled skewers', 'One Bonifacio High Street', 'Sit-down'],
+                        ['Marugame Udon', 'High Street', 'Udon and tempura', 'Bonifacio High Street, Building B7', 'Budget'],
+                        ['Ooma', 'High Street', 'Modern Japanese', 'High Street Central, 7th Avenue', 'Sit-down'],
+                        ['Makanai', 'Near High Street', 'Modern Japanese dishes to share', 'West Gallery Place, 9th Avenue corner 28th Street', 'Sit-down'],
+                        ['Inagiku', 'Near High Street', 'Formal Japanese dining, wagyu teppanyaki', 'Shangri-La The Fort, 30th Street corner 5th Avenue', 'Fine dining'],
+                        ['Kei', 'Near High Street', 'Hand rolls', 'Verve Residences', 'Sit-down'],
+                        ['Teppanya', 'Market! Market! side', 'Teppanyaki', 'Serendra', 'Sit-down'],
+                        ['Ippudo', 'Uptown', 'Hakata-style ramen', 'Uptown Mall, upper ground floor, 9th Avenue', 'Casual'],
+                        ['Mendokoro Ramenba', 'Uptown', 'Ramen', 'Mitsukoshi BGC, ground floor, 8th Avenue corner 36th Street', 'Casual'],
+                        ['Ootoya', 'Uptown', 'Japanese home-style set meals', 'Grand Hyatt Manila Residences South Tower, ground floor, 35th Street', 'Casual'],
+                        ['Iai', 'Uptown', 'Sushi and omakase', 'The Montane, ground floor, 8th Avenue corner 35th Street', 'Fine dining'],
                     ],
                 ],
             ],
@@ -913,7 +915,7 @@ return [
     ],
 
     'affordable-restaurant-in-moa' => [
-        'changed' => '2026-12-27',
+        'changed' => '2026-12-29',
         'source' => 'Locations are from mall and food guides and OpenStreetMap. Tenants move, so check the mall directory when you arrive.',
         'nav' => 'For less',
         'link_label' => 'Affordable restaurants in Mall of Asia',
@@ -922,7 +924,7 @@ return [
         'sections' => [[
             'eyebrow' => 'On a budget',
             'heading' => 'Which affordable restaurant in Mall of Asia should you choose?',
-            'intro' => 'For an affordable restaurant in Mall of Asia (MOA), stay inside the Main Mall and pick a counter or a rice-meal chain. Tokyo Tokyo, Marugame Udon and Bacolod Chicken Inasal are simple choices for a full meal, and Eggdrop is good for a quick sandwich. The seaside restaurants and buffets usually cost more.',
+            'intro' => 'For an affordable restaurant in Mall of Asia (MOA), stay inside the Main Mall and pick a counter or a rice-meal chain. Tokyo Tokyo, Marugame Udon and Bacolod Chicken Inasal are simple choices for a full meal, and Eggdrop is good for a quick sandwich. For a group that wants different food, go up to the MOA Food Hall on Level 3. The seaside restaurants and buffets usually cost more.',
             'table' => [
                 'head' => ['Restaurant', 'Food', 'Where in the mall'],
                 'rows' => [
@@ -930,6 +932,7 @@ return [
                     ['Marugame Udon', 'Udon and tempura', 'Main Mall, Level 1'],
                     ['Eggdrop', 'Egg sandwiches', 'Main Mall, Level 1'],
                     ['Bacolod Chicken Inasal', 'Grilled chicken and rice', 'Ask at the directory'],
+                    ['MOA Food Hall', 'Food court with many stalls', 'Level 3, across from the skating rink'],
                 ],
             ],
             'outro' => 'Check the menu board at the door for the prices of the day.',

@@ -21,6 +21,8 @@ return [
     'hundred-islands-alaminos-pangasinan' => ['changed' => '2026-12-23'],
     'tourist-spots-in-baguio' => ['changed' => '2026-12-23'],
     'tagaytay-picnic-grove' => ['changed' => '2026-12-27'],
+    'tourist-spots-in-panabo' => ['changed' => '2026-12-29'],
+    'tourist-spots-in-sindangan' => ['changed' => '2026-12-29'],
 
     // ---- festivals ----
     'fiestas/giant-lantern-festival' => [

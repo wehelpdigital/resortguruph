@@ -39,6 +39,14 @@ $picnic = [
     'changed' => '2026-12-27',
     'links' => ['tagaytay-picnic-grove' => 'Tagaytay Picnic Grove entrance fee, hours and photos'],
 ];
+$panabo = [
+    'changed' => '2026-12-29',
+    'links' => ['tourist-spots-in-panabo' => 'Tourist spots in Panabo: mangrove boardwalk, eco-park and how to get there'],
+];
+$sindangan = [
+    'changed' => '2026-12-29',
+    'links' => ['tourist-spots-in-sindangan' => 'Tourist spots in Sindangan: the Siari shrine, the bay and how to get there'],
+];
 $pili = [
     'changed' => '2026-12-23',
     'links' => [
@@ -173,6 +181,16 @@ return [
     'restaurant-in-tagaytay' => $picnic,
     'restaurant-in-tagaytay-with-view' => $picnic,
     'resort-in-tagaytay' => $picnic,
+
+    'tourist-spots-in-davao-del-norte' => $panabo,
+    'tourist-spots-in-island-garden-city-of-samal-davao-del-norte' => $panabo,
+    'tourist-spots-in-davao-city-davao-del-sur' => $panabo,
+    'fiestas/binulig-festival' => $panabo,
+
+    'tourist-spots-in-zamboanga-del-norte' => $sindangan,
+    'tourist-spots-in-dipolog-zamboanga-del-norte' => $sindangan,
+    'tourist-spots-in-dapitan-zamboanga-del-norte' => $sindangan,
+    'tourist-spots-in-sibutad-zamboanga-del-norte' => $sindangan,
 
     'tourist-spots-in-apayao' => $apayao,
     'fiestas/lapat-festival' => $apayao,

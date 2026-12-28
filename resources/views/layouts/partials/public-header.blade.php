@@ -76,7 +76,7 @@
         'plaque' => '<rect x="5" y="3" width="14" height="12" rx="1.5"/><path d="M12 15v6M8 21h8M8.5 7h7M8.5 10.5h7"/>',
     ];
     $arrow = $svg($ico['arrow']);
-    $fiestaNames = collect($menu['fiestas']['items'] ?? [])->pluck('name')->take(3)->implode(', ');
+    $fiestaLinks = collect($menu['fiestas']['items'] ?? [])->take(3)->values()->all();
     // "Why PH?": the trivia lists and the interactive map
     $triviaGroups = \App\Services\Trivia::menuGroups();
     $triviaCount = array_sum(array_map('count', $triviaGroups));
@@ -183,14 +183,23 @@
                     <div class="rg-mm__plates grid grid-cols-4 gap-4">
                         @foreach([
                             ['Activities and Adventures', route('activities.index'), 'Treks, dives, falls, surf and island hopping', ['adventures/mt-pinatubo-crater-trek.jpg', 'adventures/coron-island-hopping.jpg', 'adventures/lake-pandin-bamboo-raft.jpg']],
-                            ['Fiestas and Festivals', route('fiestas.index'), $fiestaNames ? 'This month: ' . $fiestaNames : 'A festival somewhere every month', ['fiestas/masskara.jpg', 'fiestas/dinagyang-festival.jpg', 'fiestas/kadayawan-festival.jpg']],
+                            ['Fiestas and Festivals', route('fiestas.index'), 'A festival somewhere every month', ['fiestas/masskara.jpg', 'fiestas/dinagyang-festival.jpg', 'fiestas/kadayawan-festival.jpg']],
                             ['Cultures to Meet', route('cultures.index'), 'The peoples and traditions of the islands', ['cultures/ifugao-1.jpg', 'cultures/tboli.jpg', 'cultures/maranao.jpg']],
                             ['What to Buy', route('buys.index'), 'Pasalubong and where to find it', ['buys/guimaras-mangoes-2.jpg', 'buys/bicol-pili-nuts.jpg', 'buys/burnay-jars.jpg']],
                         ] as [$label, $href, $text, $photo])
-                            <a href="{{ $href }}" class="rg-mm__feature rg-mm__feature--tall rg-mm__feature--plate">
-                                {!! $menuImg(array_map($img, (array) $photo), '300px', $label . ' in the Philippines') !!}
-                                <span><strong>{{ $label }}</strong><small>{{ $text }}</small></span>
-                            </a>
+                            @if($fiestaLinks && $href === route('fiestas.index'))
+                                {{-- the card opens the fiesta guide, each festival named on it opens its own page --}}
+                                <div class="rg-mm__feature rg-mm__feature--tall rg-mm__feature--plate rg-mm__feature--links">
+                                    {!! $menuImg(array_map($img, (array) $photo), '300px', $label . ' in the Philippines') !!}
+                                    <a href="{{ $href }}" class="rg-mm__cover" aria-label="{{ $label }}"></a>
+                                    <span><strong>{{ $label }}</strong><small>This month: @foreach($fiestaLinks as $f)<a href="{{ $f['url'] }}">{{ $f['name'] }}</a>{{ $loop->last ? '' : ', ' }}@endforeach</small></span>
+                                </div>
+                            @else
+                                <a href="{{ $href }}" class="rg-mm__feature rg-mm__feature--tall rg-mm__feature--plate">
+                                    {!! $menuImg(array_map($img, (array) $photo), '300px', $label . ' in the Philippines') !!}
+                                    <span><strong>{{ $label }}</strong><small>{{ $text }}</small></span>
+                                </a>
+                            @endif
                         @endforeach
                     </div>
                 </div>

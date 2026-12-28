@@ -340,6 +340,9 @@ Route::view('/hundred-islands-alaminos-pangasinan', 'guides.hundred-islands')->n
 // Baguio and Tagaytay Picnic Grove: hand-written pages too (resources/views/guides)
 Route::view('/tourist-spots-in-baguio', 'guides.tourist-spots-in-baguio')->name('guide.baguio');
 Route::view('/tagaytay-picnic-grove', 'guides.tagaytay-picnic-grove')->name('guide.picnic-grove');
+// Panabo and Sindangan town guides: hand-written pages too
+Route::view('/tourist-spots-in-panabo', 'guides.tourist-spots-in-panabo')->name('guide.panabo');
+Route::view('/tourist-spots-in-sindangan', 'guides.tourist-spots-in-sindangan')->name('guide.sindangan');
 
 // ============ KEYWORD PAGE CATCH-ALL (must be LAST) ============
 Route::get('/{page:slug}', [KeywordPageController::class, 'show'])->name('keyword.show')
