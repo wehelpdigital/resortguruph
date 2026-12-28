@@ -124,9 +124,12 @@ class HistoricalMarkers
         foreach ((array) ($w['sections'] ?? []) as $s) {
             if (is_array($s) && $str($s['body'] ?? '') !== '') $sections[] = ['heading' => $str($s['heading'] ?? ''), 'body' => $str($s['body'])];
         }
-        // optional: 'lead' (heading, body), a short answer above the inscription, and 'faq' ([{q, a}])
+        // optional: 'lead' (heading, body, and optional points {label: text} and photo {src, alt}), a short answer
+        // above the inscription, and 'faq' ([{q, a}])
         $lead = is_array($w['lead'] ?? null) && $str($w['lead']['heading'] ?? '') !== '' && $str($w['lead']['body'] ?? '') !== ''
-            ? ['heading' => $str($w['lead']['heading']), 'body' => $str($w['lead']['body'])] : null;
+            ? ['heading' => $str($w['lead']['heading']), 'body' => $str($w['lead']['body']),
+                'points' => array_filter(array_map($str, (array) ($w['lead']['points'] ?? []))),
+                'photo' => $str($w['lead']['photo']['src'] ?? '') !== '' ? ['src' => $str($w['lead']['photo']['src']), 'alt' => $str($w['lead']['photo']['alt'] ?? '')] : null] : null;
         $faq = [];
         foreach ((array) ($w['faq'] ?? []) as $q) {
             if (is_array($q) && $str($q['q'] ?? '') !== '' && $str($q['a'] ?? '') !== '') $faq[] = ['q' => $str($q['q']), 'a' => $str($q['a'])];

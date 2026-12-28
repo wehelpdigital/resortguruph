@@ -84,6 +84,7 @@ class BusinessInquiryController extends Controller
         ]);
         InquiryForwarder::forward($inquiry);
 
-        return redirect()->route('business.inquiry')->with('inquiry_sent', $inquiry->business_name);
+        return redirect()->route('business.inquiry')->with('inquiry_sent', $inquiry->business_name)
+            ->with('inquiry_stored', true); // a real inquiry, not a spam trap: the thank-you page tells GA4
     }
 }

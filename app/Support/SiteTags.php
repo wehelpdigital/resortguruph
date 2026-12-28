@@ -121,7 +121,23 @@ final class SiteTags
         return '<script async src="https://www.googletagmanager.com/gtag/js?id=' . e($id) . '"></script>'
             . "\n    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());"
             . '(function(p){if(document.referrer.indexOf("/password/reset/")>-1)p.page_referrer=location.origin+"/password/reset";'
-            . "gtag('config'," . json_encode($id) . ',p);})(' . json_encode($params, JSON_HEX_TAG) . ');</script>';
+            . "gtag('config'," . json_encode($id) . ',p);})(' . json_encode($params, JSON_HEX_TAG) . ');' . self::eventGate($id) . '</script>';
+    }
+
+    /**
+     * window.rgGtag(name, params): how our own scripts send a GA4 event. Events wait until gtag.js has loaded and run
+     * the config above (its 'get' answers then; 5 seconds at most), so the page view is always first. GA4 starts a new
+     * visit after 30 idle minutes: someone who comes back to an open tab then gets a page view first, too.
+     */
+    private static function eventGate(string $id): string
+    {
+        return '(function(w,d){var q=[],on=0,t=Date.now(),idle=18e5;'
+            . "function view(){if(Date.now()-t>idle)gtag('event','page_view');t=Date.now();}"
+            . "function send(n,p){view();gtag('event',n,p||{});}"
+            . 'function go(){if(on)return;on=1;for(var i=0;i<q.length;i++)send(q[i][0],q[i][1]);q=[];}'
+            . 'w.rgGtag=function(n,p){if(on)send(n,p);else q.push([n,p]);};'
+            . "d.addEventListener('visibilitychange',function(){if(d.visibilityState==='visible')view();else t=Date.now();});"
+            . "gtag('get'," . json_encode($id) . ",'client_id',go);setTimeout(go,5000);})(window,document);";
     }
 
     /** gtag IDs: G- (GA4), AW- (Google Ads), DC- (Floodlight); also found inside a pasted gtag snippet. */
@@ -162,7 +178,7 @@ final class SiteTags
             $group = json_encode(['content_group' => Behavior::pageType()], JSON_HEX_TAG);
             $config = implode('', array_map(fn ($id) => "gtag('config'," . json_encode($id) . (str_starts_with($id, 'G-') ? ',' . $group : '') . ');', $ids));
             $out[] = '<script async src="https://www.googletagmanager.com/gtag/js?id=' . e($ids[0]) . '"></script>';
-            $out[] = "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());{$config}</script>";
+            $out[] = "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());{$config}" . self::eventGate(collect($ids)->first(fn ($i) => str_starts_with($i, 'G-')) ?? $ids[0]) . '</script>';
         }
         if ($gtm = self::gtmId()) {
             $out[] = "<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer'," . json_encode($gtm) . ');</script>';

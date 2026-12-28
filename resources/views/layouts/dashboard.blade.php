@@ -41,6 +41,9 @@
     </style>
     {{-- Google Analytics page view (App\Support\SiteTags): before anything that sends an event --}}
     {!! \App\Support\SiteTags::headScripts() !!}
+    @if(session('signed_up'))
+        <script>if (window.rgGtag) rgGtag('sign_up', { method: @json(session('signed_up')) }); else if (window.gtag) gtag('event', 'sign_up', { method: @json(session('signed_up')) });</script>
+    @endif
     @stack('head')
     {{-- visitor behavior (first-party, App\Support\Behavior): the trip planner funnel; member pages keep no clicked text --}}
     {!! \App\Support\Behavior::tags() !!}

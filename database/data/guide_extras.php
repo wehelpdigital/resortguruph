@@ -10,6 +10,7 @@
 // 'link_label' + 'link_from': the guides that link to this page in their "More of ..." band.
 // A section may also have 'table' (head, rows; the first cell names the row) and 'links' (guide slug => link text,
 // only published guides are shown). 'source': a line under the sections, with or instead of 'checked'.
+// 'photos' of a section (src, alt, credit, credit_url): the first one the page's hero does not show stands under the intro.
 // A table with 'numbered' => true counts its rows (1, 2, 3): a count, not a ranking.
 // 'spots' (spot name => [entrance fee, how to get there]), with 'spots_heading' and 'spots_intro': a table above the
 // sections, and the two lines in the card of each spot. Name each spot as its card does.
@@ -2264,14 +2265,57 @@ return [
     ],
 
     'tourist-spots-in-quirino' => [
-        'changed' => '2026-12-24',
+        'changed' => '2026-12-29',
         'nav' => 'Quick answer',
         'source' => 'Travel times are estimates. The caves and river trips need a guide.',
         'sections' => [
             [
                 'eyebrow' => 'Quick answer',
                 'heading' => 'What are the best tourist spots in Quirino?',
-                'intro' => 'The main tourist spots in Quirino are the Aglipay Caves, Governor\'s Rapids in Maddela, and the Siitan River and Landingan Viewpoint in Nagtipunan. The bus from Manila takes about 8 to 10 hours. Plan two full days, and go from February to May, when the rivers are clear.',
+                'intro' => 'The three tourist spots to see first in Quirino are the Aglipay Caves, Governor\'s Rapids in Maddela and the Siitan River in Nagtipunan. The bus from Manila takes about 8 to 10 hours. Plan two full days, and go from February to May, when the rivers are clear.',
+                'photos' => [
+                    ['src' => '/storage/rg-media/places/quirino-provincial-museum-cabarroguis.jpg', 'alt' => 'The Quirino Provincial Museum in Cabarroguis, the capital of Quirino',
+                        'credit' => 'Photo: Ralff Nestor Nacor, Wikimedia Commons (CC BY-SA 4.0)', 'credit_url' => 'https://commons.wikimedia.org/wiki/File:Quirino_Province_Museum_%26_Library,_Jun_2026_(1).jpg'],
+                ],
+                'items' => [
+                    ['name' => 'Aglipay Caves', 'where' => 'Barangay Villa Ventura, Aglipay', 'text' => 'Limestone caves with eight chambers open for guided tours, some of them easy enough for beginners.', 'map' => 'Aglipay Caves, Quirino'],
+                    ['name' => 'Governor\'s Rapids', 'where' => 'Barangay Divisoria Sur, Maddela', 'text' => 'A river trip by boat and tube between limestone walls, with a natural pool to swim in.', 'map' => 'Governor\'s Rapids, Maddela, Quirino'],
+                    ['name' => 'Siitan River', 'where' => 'Ponggo, Nagtipunan', 'text' => 'A wooden canoe ride through a gorge with walls more than 100 feet high.', 'map' => 'Siitan River, Nagtipunan, Quirino'],
+                ],
+            ],
+            [
+                'eyebrow' => 'Getting there',
+                'heading' => 'How do you get to Quirino from Manila?',
+                'intro' => 'Take an overnight bus to Maddela, from Cubao or Sampaloc. The trip takes about 8 to 10 hours and passes Diffun, Cabarroguis and Aglipay. You can also ride any Cagayan Valley bus to Santiago City in Isabela and change to a van, which reaches the Aglipay Caves in about 1 hour and Maddela in about 2 hours.',
+            ],
+        ],
+    ],
+
+    'tourist-spots-in-camiguin' => [
+        'changed' => '2026-12-29',
+        'nav' => 'Quick answer',
+        'source' => 'Travel times are estimates. Check flights and ferry trips before you go: they change with the season and the weather.',
+        'sections' => [
+            [
+                'eyebrow' => 'Quick answer',
+                'heading' => 'What are the best tourist spots in Camiguin?',
+                'intro' => 'The three tourist spots to see first in Camiguin are White Island, the Sunken Cemetery and Katibawasan Falls. Fly in from Cebu, or take the ferry from Balingoan in Misamis Oriental to Benoni port. Two full days are enough for the main sights, and March to May is the driest time.',
+                'photos' => [
+                    ['src' => '/storage/rg-media/places/white-island-mambajao.jpg', 'alt' => 'Visitors on the White Island sandbar in Camiguin, with the island\'s volcanoes behind',
+                        'credit' => 'Photo: Wilborne Ian Lustre, Wikimedia Commons (CC BY-SA 4.0)', 'credit_url' => 'https://commons.wikimedia.org/wiki/File:The_White_Island_of_Camiguin.jpg'],
+                    ['src' => '/storage/rg-media/places/sunken-cemetery-catarman.jpg', 'alt' => 'The cross of the Sunken Cemetery in Catarman, Camiguin',
+                        'credit' => 'Photo: Wolfgang Hägele, Wikimedia Commons (CC BY-SA 3.0)', 'credit_url' => 'https://commons.wikimedia.org/wiki/File:Sunken_cemetery_Camiguin.jpg'],
+                ],
+                'items' => [
+                    ['name' => 'White Island', 'where' => 'Off Yumbing, Mambajao', 'text' => 'A bare sandbar of white sand, a short boat ride from the shore, with Mount Hibok-Hibok behind it.', 'map' => 'White Island, Mambajao, Camiguin'],
+                    ['name' => 'Sunken Cemetery', 'where' => 'Bonbon, Catarman', 'text' => 'A large cross in the sea marks the old cemetery that sank when Mount Vulcan erupted in 1871.', 'map' => 'Sunken Cemetery, Catarman, Camiguin'],
+                    ['name' => 'Katibawasan Falls', 'where' => 'Mambajao', 'text' => 'A waterfall of about 70 meters that drops into a cold pool where you can swim.', 'map' => 'Katibawasan Falls, Mambajao, Camiguin'],
+                ],
+            ],
+            [
+                'eyebrow' => 'Getting there',
+                'heading' => 'How do you get to Camiguin?',
+                'intro' => 'By air, fly from Cebu to Camiguin Airport in Mambajao, in under an hour. By sea, fly to Laguindingan Airport near Cagayan de Oro, take a bus from the city to Balingoan port (about 2 to 3 hours), then the ferry to Benoni port (about 1 to 2 hours). The boats stop in the late afternoon, so land early in the day.',
             ],
         ],
     ],

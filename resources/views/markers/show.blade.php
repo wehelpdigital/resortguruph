@@ -121,6 +121,18 @@
     GuideHtml::startPage();
     $photo = HM::photo($m, $title);
     if ($photo && !GuideHtml::claim($photo['src'])) $photo = null;
+    // the photo of the short answer at the top: the write-up's own when the media library has its credit, else the marker's
+    $leadPhoto = null;
+    $leadOwn = false;
+    if ($lp = $w['lead']['photo'] ?? null) {
+        $lm = GuideHtml::mediaMeta($lp['src']);
+        if (trim((string) ($lm['credit'] ?? '')) !== '' && GuideHtml::claim($lp['src'])) {
+            $leadPhoto = $lp + ['credit' => (string) $lm['credit'], 'credit_url' => (string) ($lm['source_url'] ?? '')];
+            $leadOwn = true;
+        } elseif ($photo) {
+            $leadPhoto = ['src' => $photo['src'], 'alt' => $photo['alt'], 'credit' => $photo['credit'], 'credit_url' => $photo['source'] ?? ''];
+        }
+    }
 
     $near = [];
     foreach ($nearby as $o) {
@@ -200,6 +212,14 @@
                     <section class="mb-8" aria-labelledby="lead-h">
                         <h2 class="pk-h2 mb-3" id="lead-h">{{ $w['lead']['heading'] }}</h2>
                         <div class="ht-intro">{!! HM::paras($w['lead']['body']) !!}</div>
+                        @if($leadPhoto)
+                            @include('partials.answer-photo', ['ph' => $leadPhoto + ['main' => true]])
+                        @endif
+                        @if($w['lead']['points'])
+                            <dl class="mk-facts" style="margin-top:1.25rem">
+                                @foreach($w['lead']['points'] as $k => $v)<div><dt>{{ $k }}</dt><dd>{{ $v }}</dd></div>@endforeach
+                            </dl>
+                        @endif
                     </section>
                 @endif
 
@@ -298,9 +318,9 @@
             </div>
 
             <aside class="mk-side-col" aria-label="The marker at a glance">
-                @if($photo)
+                @if($photo && (!$leadPhoto || $leadOwn))
                     <figure class="mk-photo">
-                        {!! Img::tag($photo['src'], $photo['alt'], ['sizes' => '(min-width: 1024px) 352px, 100vw', 'priority' => true]) !!}
+                        {!! Img::tag($photo['src'], $photo['alt'], ['sizes' => '(min-width: 1024px) 352px, 100vw', 'priority' => !$leadPhoto]) !!}
                         <figcaption>{{ ($photo['kind'] ?? '') === 'vicinity' ? 'Where the marker stands. ' : '' }}<a href="{{ $photo['source'] }}" {!! $ext !!}>Photo</a>: {{ $photo['author'] }}, @if(!empty($photo['license_url']))<a href="{{ $photo['license_url'] }}" {!! $ext !!}>{{ $photo['license'] }}</a>@else{{ $photo['license'] }}@endif, via Wikimedia Commons</figcaption>
                     </figure>
                 @endif

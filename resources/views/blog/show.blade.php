@@ -52,6 +52,9 @@
                 <section class="pk-card pk-card--sand sm:p-6 mb-8">
                     <h2 class="pk-h2 !text-2xl sm:!text-3xl !mt-0 !mb-0">{{ $answer['heading'] }}</h2>
                     <p class="text-slate-700 text-lg leading-relaxed mt-3">{{ $answer['text'] }}</p>
+                    @if(!empty($answer['photo']) && \App\Support\GuideHtml::usable($answer['photo']['src']))
+                        @include('partials.answer-photo', ['ph' => $answer['photo']])
+                    @endif
                     <ul class="mt-3 space-y-3 text-slate-700">
                         @foreach($answer['points'] as $k => $v)<li><strong>{{ $k }}:</strong> {{ $v }}</li>@endforeach
                     </ul>

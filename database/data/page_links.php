@@ -174,7 +174,7 @@ return [
     'tourist-spots-in-la-trinidad-benguet' => $baguio,
     'restaurant-in-baguio' => $baguio,
     'filipino-restaurant-in-baguio' => $baguio,
-    'blog/baguio-to-sagada-bus-gl-trans-honest-guide' => ['changed' => '2026-12-24'] + $baguio,
+    'blog/baguio-to-sagada-bus-gl-trans-honest-guide' => ['changed' => '2026-12-29'] + $baguio,
 
     'tourist-spots-in-tagaytay-city-cavite' => $picnic,
     'tourist-spots-in-cavite' => $picnic,

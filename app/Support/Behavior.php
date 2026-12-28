@@ -24,7 +24,7 @@ final class Behavior
     public const TABLES = ['rg_bh_sessions', 'rg_bh_views', 'rg_bh_clicks', 'rg_bh_events'];
 
     /** Collector and heatmap script versions (bump with the files). */
-    public const VERSION = 2;
+    public const VERSION = 3;
 
     /** route name pattern => page type, first match wins */
     private const TYPES = [

@@ -30,6 +30,14 @@
                 <p class="pk-eyebrow">{{ $s['eyebrow'] }}</p>
                 <h2 class="pk-h2">{{ $s['heading'] }}</h2>
                 <p class="gxe-lede">{{ $s['intro'] }}</p>
+                @php
+                    // the first of the section's photos that the hero above does not show
+                    $heroIds = array_map(fn ($sl) => \App\Support\GuideHtml::photoId((string) ($sl['src'] ?? '')), $hero['slides'] ?? []);
+                    $sPhoto = collect($s['photos'] ?? [])->first(fn ($p) => \App\Support\GuideHtml::usable($p['src']) && !in_array(\App\Support\GuideHtml::photoId($p['src']), $heroIds, true));
+                @endphp
+                @if($sPhoto)
+                    @include('partials.answer-photo', ['ph' => $sPhoto])
+                @endif
                 @if(!empty($s['table']))
                 <div class="gxe-tablewrap">
                     <table class="gxe-table">

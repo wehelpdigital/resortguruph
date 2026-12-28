@@ -2483,7 +2483,7 @@
         if (month()) body.month = month();
         fetch(root.dataset.store, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json', 'X-CSRF-TOKEN': csrf }, body: JSON.stringify(body) })
             .then(function (r) { return r.json().then(function (d) { if (!r.ok) throw d; return d; }); })
-            .then(function (d) { if (window.rgTrack) window.rgTrack('trip_created', S.prov, S.days); setTimeout(function () { location.href = d.redirect; }, Math.max(0, (reduce ? 300 : 1900) - (Date.now() - started))); })
+            .then(function (d) { if (window.rgTrack) window.rgTrack('trip_created', S.prov, S.days); if (window.rgGtag) window.rgGtag('trip_created'); else if (window.gtag) window.gtag('event', 'trip_created'); setTimeout(function () { location.href = d.redirect; }, Math.max(0, (reduce ? 300 : 1900) - (Date.now() - started))); })
             .catch(function (err) {
                 clearInterval(spin); overlay.hidden = true; S.busy = false; chrome();
                 hint('<span style="color:#fca5a5;font-weight:700">' + esc((err && err.message) || 'Could not create the trip. Please try again.') + '</span>');

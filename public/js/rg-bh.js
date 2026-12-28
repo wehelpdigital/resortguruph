@@ -89,7 +89,9 @@
             var p = { label: label, page_type: C.k };
             if (value != null) p.value = value;
             if (name === 'search') p.search_term = label;
-            if (typeof W.gtag === 'function') W.gtag('event', name, p);
+            // rgGtag (App\Support\SiteTags) holds events until the page view is sent. GA4 gets inquiry_submit from the
+            // thank-you page, once the inquiry is saved, not from the click on the button
+            if (typeof W.gtag === 'function') { if (name !== 'inquiry_submit') { if (W.rgGtag) W.rgGtag(name, p); else W.gtag('event', name, p); } }
             else if (W.dataLayer && W.dataLayer.push) W.dataLayer.push({ event: 'rg_' + name, rg_label: label, rg_value: value });
             if (typeof W.clarity === 'function') W.clarity('event', name);
         } catch (e) {}

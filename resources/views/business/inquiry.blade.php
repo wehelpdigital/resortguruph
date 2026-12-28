@@ -50,6 +50,10 @@
     <div class="bi-grid">
         <div class="bi-main">
             @if($sent)
+                @if(session('inquiry_stored'))
+                    {{-- GA4: once per saved inquiry (rgGtag waits for the page view, App\Support\SiteTags) --}}
+                    <script>if (window.rgGtag) rgGtag('inquiry_submit'); else if (window.gtag) gtag('event', 'inquiry_submit');</script>
+                @endif
                 <div class="bi-done" role="status">
                     <span class="bi-done__ico">{!! $check !!}</span>
                     <h2 class="bi-h2">Thank you, we have your details</h2>
