@@ -10,6 +10,9 @@
 // 'link_label' + 'link_from': the guides that link to this page in their "More of ..." band.
 // A section may also have 'table' (head, rows; the first cell names the row) and 'links' (guide slug => link text,
 // only published guides are shown). 'source': a line under the sections, with or instead of 'checked'.
+// A table with 'numbered' => true counts its rows (1, 2, 3): a count, not a ranking.
+// 'spots' (spot name => [entrance fee, how to get there]), with 'spots_heading' and 'spots_intro': a table above the
+// sections, and the two lines in the card of each spot. Name each spot as its card does.
 // 'instead' (text, slug, label): one line above the sections for readers who want a place of the same name.
 // No prices, no ratings, no ranking. Name only places a source lists.
 $mapped = 'Restaurant names are from OpenStreetMap, as mapped in and around the area. Check that a place is open before you go.';
@@ -17,7 +20,7 @@ $mapped = 'Restaurant names are from OpenStreetMap, as mapped in and around the 
 return [
     // ---- main food guides ----
     'restaurant-in-bgc' => [
-        'changed' => '2026-12-24',
+        'changed' => '2026-12-29',
         'checked' => 'December 2026',
         'source' => 'Tenants and hours change, so call before you go.',
         'nav' => 'Ten to try',
@@ -27,11 +30,12 @@ return [
             'filipino-restaurant-in-mall-of-asia'],
         'sections' => [
             [
-                'eyebrow' => 'Ten to start with',
+                'eyebrow' => 'Top 10 to start with',
                 'heading' => 'What is the best restaurant in BGC?',
                 'intro' => 'The best restaurant in BGC depends on what you want to eat. For Filipino food, try Manam, Locavore or Lore. For Chinese, Canton Road. For steak, Smith & Wollensky. For a hotel buffet, High Street Cafe. These ten are a starting list in no order, each with its address, and the usual hours where we found them.',
                 'table' => [
                     'head' => ['Restaurant', 'Food', 'Address in BGC, Taguig', 'Usual hours'],
+                    'numbered' => true,
                     'rows' => [
                         ['Manam', 'Filipino', 'Net Park (now Seven/NEO), 4th Avenue', 'Ask the restaurant'],
                         ['Locavore', 'Filipino', 'Forbes Town Center, Burgos Circle', 'From 10 am on weekdays. Guides differ on closing time.'],
@@ -48,7 +52,7 @@ return [
             ],
             [
                 'eyebrow' => 'Filipino food',
-                'heading' => 'Filipino Restaurants in BGC Taguig',
+                'heading' => 'Filipino Restaurants in BGC, Taguig',
                 'intro' => 'For a Filipino restaurant in BGC, Taguig, start with Manam for comfort food, Abé for Kapampangan dishes, Locavore for a modern take, or Lore by Chef Tatung for a longer dinner. The list is in no order, with where to find each one.',
                 'table' => [
                     'head' => ['Filipino restaurant', 'Style', 'Where in BGC, Taguig'],
@@ -64,6 +68,52 @@ return [
                 ],
                 'outro' => 'Going with a group? Order a few dishes to share with rice, and book ahead for Friday and weekend dinners.',
                 'links' => ['filipino-restaurant-in-mall-of-asia' => 'Filipino restaurants in Mall of Asia'],
+            ],
+            [
+                'eyebrow' => 'Japanese food',
+                'heading' => 'Japanese Restaurants in BGC, Taguig',
+                'intro' => 'For a Japanese restaurant in BGC, go to Ramen Nagi or Ippudo for ramen, Marugame Udon or Yayoi for a cheaper meal, and Iai or Inagiku for a special dinner. The list is in no order. We found hours for Iai only, so ask the others before you go.',
+                'table' => [
+                    'head' => ['Japanese restaurant', 'Known for', 'Where in BGC, Taguig', 'Type'],
+                    'rows' => [
+                        ['Ramen Nagi', 'Ramen', 'One Bonifacio High Street Mall, 2nd floor', 'Casual'],
+                        ['Ippudo', 'Hakata-style ramen', 'Uptown Mall, upper ground floor, 9th Avenue', 'Casual'],
+                        ['Marugame Udon', 'Udon and tempura', 'Bonifacio High Street, Building B7', 'Budget'],
+                        ['Yayoi', 'Teishoku set meals', 'One Bonifacio High Street Mall, 2nd floor', 'Budget'],
+                        ['Inagiku', 'Formal dining, wagyu teppanyaki', 'Shangri-La The Fort, 30th Street corner 5th Avenue', 'Fine dining'],
+                        ['Iai', 'Sushi and omakase', 'The Montane, 8th Avenue corner 35th Street. Dinner, Wednesday to Sunday.', 'Fine dining'],
+                    ],
+                ],
+                'links' => ['japanese-restaurant-in-bgc' => 'All 13 Japanese restaurants in BGC, by area'],
+            ],
+            [
+                'eyebrow' => 'Chinese food',
+                'heading' => 'Chinese Restaurants in BGC, Taguig',
+                'intro' => 'For Chinese food in BGC, choose Canton Road or No. 8 China House for a hotel dining room, and Din Tai Fung or Tim Ho Wan for dumplings and dim sum. The list is in no order.',
+                'table' => [
+                    'head' => ['Chinese restaurant', 'Known for', 'Where in BGC, Taguig', 'Usual hours'],
+                    'rows' => [
+                        ['Canton Road', 'Formal Cantonese meals', 'Shangri-La The Fort, 30th Street corner 5th Avenue', 'Daily, 11:30 am to 2:30 pm and 5 to 10:30 pm'],
+                        ['No. 8 China House', 'Chinese dining in a hotel', 'Grand Hyatt Manila, 8th Avenue corner 35th Street', 'Listed as 11:30 am to 2:30 pm and 5:30 to 10 pm'],
+                        ['Din Tai Fung', 'Soup dumplings', 'High Street Central, lower ground floor', 'Ask the restaurant'],
+                        ['Tim Ho Wan', 'Dim sum', 'In and around Uptown Mall', 'Ask the restaurant'],
+                    ],
+                ],
+                'links' => ['chinese-restaurant-in-bgc' => 'Chinese restaurants in BGC'],
+            ],
+            [
+                'eyebrow' => 'Italian food',
+                'heading' => 'Italian Restaurants in BGC, Taguig',
+                'intro' => 'Three Italian restaurants in BGC are close together at Uptown: Italianni\'s and Parmigiano in Uptown Mall, and Al Dente in Uptown Parade. The list is in no order.',
+                'table' => [
+                    'head' => ['Italian restaurant', 'Where in BGC, Taguig', 'Listed hours'],
+                    'rows' => [
+                        ['Italianni\'s', 'Uptown Mall, 3rd floor', 'Monday to Saturday 10 am to 11 pm, Sunday until 10 pm'],
+                        ['Parmigiano', 'Uptown Mall, ground floor', 'Sunday to Thursday 11 am to 10 pm, Friday and Saturday until 11 pm'],
+                        ['Al Dente', 'Uptown Parade, 9th Avenue', 'Tuesday to Sunday from 11:30 am, closed on Monday'],
+                    ],
+                ],
+                'links' => ['italian-restaurant-in-bgc' => 'Italian restaurants in BGC'],
             ],
             [
                 'eyebrow' => 'By area',
@@ -88,11 +138,6 @@ return [
                     ['name' => 'Filipino', 'where' => 'Net Park, Burgos Circle, High Street, Serendra, Uptown', 'text' => 'Manam, Locavore, Lore by Chef Tatung, TARA! Filipino Diner, Abé and Fely J\'s Kitchen.'],
                     ['name' => 'Japanese', 'where' => 'High Street, Serendra, Uptown', 'text' => 'Ippudo, Ramen Nagi and Mendokoro Ramenba for ramen, Nanbantei of Tokyo for skewers, Teppanya for teppanyaki.'],
                     ['name' => 'Chinese', 'where' => 'Shangri-La The Fort, High Street, Uptown', 'text' => 'Canton Road for a formal Cantonese meal, Din Tai Fung and Tim Ho Wan for dumplings and dim sum, Hap Chan and North Park for everyday dishes.'],
-                ],
-                'links' => [
-                    'japanese-restaurant-in-bgc' => 'Japanese restaurants in BGC',
-                    'chinese-restaurant-in-bgc' => 'Chinese restaurants in BGC',
-                    'italian-restaurant-in-bgc' => 'Italian restaurants in BGC',
                 ],
             ],
             [
@@ -704,7 +749,7 @@ return [
     ],
 
     'restaurant-in-arcovia' => [
-        'changed' => '2026-12-23',
+        'changed' => '2026-12-29',
         'checked' => 'December 2026',
         'source' => 'Locations are from restaurant listings and OpenStreetMap. Tenants move, so call before you go.',
         'nav' => 'The restaurants',
@@ -714,22 +759,25 @@ return [
         'sections' => [
             [
                 'eyebrow' => 'The list',
-                'heading' => 'Which Arcovia restaurants should you try?',
+                'heading' => 'Top 10 Picks: Which Arcovia restaurants should you try?',
                 'intro' => 'Arcovia restaurants are in Arcovia City, a Megaworld township along C5 in Barangay Ugong, Pasig. Choose Texas Roadhouse for steak, Italianni\'s for pasta and pizza, Buglas Isla Cafe for Filipino dishes, Marugame for udon and Cafe Mary Grace for coffee and cake. The list is in no order.',
                 'table' => [
-                    'head' => ['Restaurant', 'Food', 'Where in Arcovia City'],
+                    'head' => ['Restaurant', 'Food', 'Where in Arcovia City', 'Best for'],
+                    'numbered' => true,
                     'rows' => [
-                        ['Texas Roadhouse', 'Steak and ribs', 'One Paseo, ground floor'],
-                        ['Italianni\'s', 'Italian-American', 'Along E. Rodriguez Jr. Avenue (C5)'],
-                        ['Buglas Isla Cafe', 'Filipino and American', 'The View Deck, ground floor'],
-                        ['The Vibe', 'Brunch by day, bar at night', 'The View Deck'],
-                        ['Cafe Mary Grace', 'Coffee, cakes and light meals', 'Arco Parade'],
-                        ['Marugame Udon', 'Udon and tempura', 'Mapped near Italianni\'s'],
-                        ['Samgyupsalamat', 'Korean barbecue', 'Mapped in Arcovia City'],
-                        ['Dampa', 'Seafood', 'Mapped in Arcovia City'],
-                        ['Popeyes', 'Fried chicken', 'Mapped in Arcovia City'],
+                        ['Texas Roadhouse', 'Steak and ribs', 'One Paseo, ground floor', 'A big dinner'],
+                        ['Italianni\'s', 'Italian-American', 'Along E. Rodriguez Jr. Avenue (C5)', 'Sharing pasta and pizza'],
+                        ['Buglas Isla Cafe', 'Filipino and American', 'The View Deck, ground floor', 'A Filipino meal'],
+                        ['The Vibe', 'Brunch by day, bar at night', 'The View Deck', 'Brunch or drinks'],
+                        ['Cafe Mary Grace', 'Coffee, cakes and light meals', 'Arco Parade', 'Coffee and dessert'],
+                        ['Marugame Udon', 'Udon and tempura', 'Mapped near Italianni\'s', 'A quick noodle meal'],
+                        ['Samgyupsalamat', 'Korean barbecue', 'Mapped in Arcovia City', 'Grilling with friends'],
+                        ['Dampa', 'Seafood', 'Mapped in Arcovia City', 'A seafood meal for a group'],
+                        ['Popeyes', 'Fried chicken', 'Mapped in Arcovia City', 'A fast meal with kids'],
+                        ['UCC Clockwork', 'Coffee and café meals', 'Mapped in Arcovia City', 'Coffee and a talk'],
                     ],
                 ],
+                'outro' => 'Also listed in Arcovia City: Mala King Premium Hotpot, Zhubajie Original for Korean food and EDOYA Japanese Restaurant. Call before you go to check that they are open.',
             ],
             [
                 'eyebrow' => 'Before you go',
@@ -747,6 +795,95 @@ return [
             'Where is Arcovia City?' => 'Arcovia City is along C5 (E. Rodriguez Jr. Avenue) in Barangay Ugong, Pasig, beside the Marikina River.',
             'Is there a steakhouse in Arcovia?' => 'Yes. Texas Roadhouse is on the ground floor of One Paseo in Arcovia City.',
         ],
+    ],
+
+    'restaurant-in-sm-dasma' => [
+        'changed' => '2026-12-29',
+        'checked' => 'December 2026',
+        'source' => $mapped,
+        'nav' => 'Top 10',
+        'sections' => [[
+            'eyebrow' => 'Ten to start with',
+            'heading' => 'Top 10 Picks: Where to Eat in SM Dasma',
+            'intro' => 'For a meal in SM Dasma (SM City Dasmariñas, Cavite), try Max\'s, Giligan\'s or Classic Savory for Filipino food, Mr. Kimbob for Korean, Yaki Mix for a buffet and Conti\'s for cake. These ten are in no order. The food court is on the lower ground floor of the main building. For the others, ask at the mall directory, because we found no confirmed floor.',
+            'table' => [
+                'head' => ['Restaurant', 'Food', 'Best for'],
+                'numbered' => true,
+                'rows' => [
+                    ['Max\'s', 'Fried chicken and Filipino dishes', 'A family meal'],
+                    ['Giligan\'s', 'Filipino grills and rice meals', 'Sharing with a group'],
+                    ['Classic Savory', 'Chicken, noodles and Filipino-Chinese dishes', 'Lunch with parents and kids'],
+                    ['Yaki Mix', 'Buffet with table grills', 'A big appetite'],
+                    ['Mr. Kimbob', 'Korean rice bowls', 'A quick Korean meal'],
+                    ['Conti\'s', 'Cakes and sit-down meals', 'Birthdays and dessert'],
+                    ['Shakey\'s', 'Pizza and chicken', 'Kids'],
+                    ['Kenny Rogers Roasters', 'Roast chicken with side dishes', 'An easy solo or family meal'],
+                    ['Aytaks Pares', 'Pares, beef with rice', 'A simple rice meal'],
+                    ['SM Foodcourt', 'Many counters, lower ground floor', 'A group that cannot agree'],
+                ],
+            ],
+            'outro' => 'Restaurants are in the main building, the annex and the carpark building, so check which one you need before you walk.',
+            'links' => ['restaurant-in-dasma' => 'Restaurants in Dasmariñas'],
+        ]],
+    ],
+
+    'restaurant-in-sm-sta-rosa' => [
+        'changed' => '2026-12-29',
+        'checked' => 'December 2026',
+        'source' => $mapped,
+        'nav' => 'Top 10',
+        'sections' => [[
+            'eyebrow' => 'Ten to start with',
+            'heading' => 'Top 10 Picks: Where to Eat in SM Sta. Rosa',
+            'intro' => 'For a meal in SM Sta. Rosa (SM City Santa Rosa, Laguna), try Barrio Fiesta or Max\'s for Filipino food, Cabalen for a buffet, Botejyu for Japanese and Zark\'s for burgers. These ten are in no order. Ask at the mall directory for the floor, because we found no confirmed floor for them.',
+            'table' => [
+                'head' => ['Restaurant', 'Food', 'Best for'],
+                'numbered' => true,
+                'rows' => [
+                    ['Barrio Fiesta', 'Filipino classics', 'A family meal'],
+                    ['Max\'s', 'Fried chicken and Filipino dishes', 'Lunch with parents and kids'],
+                    ['Cabalen', 'Filipino buffet', 'A big appetite'],
+                    ['Giligan\'s', 'Filipino grills and rice meals', 'Sharing with a group'],
+                    ['Razon\'s', 'Halo-halo and Kapampangan dishes', 'Dessert on a hot day'],
+                    ['Botejyu', 'Japanese, known for okonomiyaki', 'A Japanese meal'],
+                    ['Banapple', 'Pies, cakes and comfort food', 'Cake and coffee'],
+                    ['Pancake House', 'Pancakes, tacos and chicken', 'All-day breakfast'],
+                    ['Zark\'s', 'Burgers', 'Teens and friends'],
+                    ['SM Foodcourt', 'Many counters', 'A group that cannot agree'],
+                ],
+            ],
+            'outro' => 'The Expansion Wing, open since June 2022, has Everything But Cheese, Tiger Sugar and Bebang Halo-Halo on its second level. SM City Nuvali is another mall, which opened in November 2026.',
+            'links' => ['restaurant-in-nuvali' => 'Restaurants in Nuvali', 'restaurant-in-vista-mall-sta-rosa' => 'Restaurants in Vista Mall Sta. Rosa'],
+        ]],
+    ],
+
+    'where-to-eat-ayala-malls-manila-bay' => [
+        'changed' => '2026-12-29',
+        'checked' => 'December 2026',
+        'source' => $mapped,
+        'nav' => 'Top 10',
+        'sections' => [[
+            'eyebrow' => 'Ten to start with',
+            'heading' => 'Top 10 Picks: Where to Eat in Ayala Malls Manila Bay',
+            'intro' => 'In Ayala Malls Manila Bay, Parañaque, try Manam, Mesa or Casa Reyes for Filipino food, The Alley by Vikings for a buffet, Genki Sushi for sushi and Santouka for ramen. These ten are in no order. The mall has more than one building, so ask at the directory where we give no floor.',
+            'table' => [
+                'head' => ['Restaurant', 'Food', 'Where in the mall', 'Best for'],
+                'numbered' => true,
+                'rows' => [
+                    ['Casa Reyes', 'Filipino bistro', 'Level 2, Central Garden, Building B', 'A newer place, open since August 2025'],
+                    ['Manam', 'Filipino comfort food', 'Ask at the directory', 'Sharing with a group'],
+                    ['Mesa', 'Modern Filipino', 'Ask at the directory', 'Dinner with visitors'],
+                    ['The Alley by Vikings', 'Buffet', 'Ask at the directory', 'Celebrations'],
+                    ['Genki Sushi', 'Sushi', 'Ask at the directory', 'Kids and sushi fans'],
+                    ['Santouka', 'Ramen', 'Ask at the directory', 'A bowl on your own'],
+                    ['Shaburi and Kintan Buffet', 'Hotpot and grill buffet', 'Ask at the directory', 'Friends who like to cook at the table'],
+                    ['Hap Chan', 'Chinese', 'Ask at the directory', 'A family lunch'],
+                    ['Shrimp Bucket', 'Seafood', 'Ask at the directory', 'Eating with your hands'],
+                    ['Cafe Mary Grace', 'Coffee, cakes and light meals', 'Ask at the directory', 'Coffee and dessert'],
+                ],
+            ],
+            'links' => ['restaurant-in-mall-of-asia' => 'Restaurants in Mall of Asia', 'buffet-restaurant-in-mall-of-asia' => 'Buffets in Mall of Asia'],
+        ]],
     ],
 
     // ---- restaurants at a mall, district or city, by cuisine (names from database/data/keyword_places) ----
@@ -804,26 +941,38 @@ return [
     ],
 
     'restaurant-in-outlets-lipa' => [
-        'changed' => '2026-12-24',
+        'changed' => '2026-12-29',
         'checked' => 'December 2026',
-        'source' => 'Names are from 2025 news reports and visitor guides. Tenants and hours change, so check the mall\'s own page before you go.',
+        'source' => 'Names are from 2025 news reports, visitor guides and restaurant listings, some without a date. Tenants and hours change, so check the mall\'s own page before you go.',
         'nav' => 'Restaurants list',
         'link_label' => 'Outlets Lipa restaurants list',
         'link_from' => ['restaurant-in-lipa', 'restaurant-in-lipa-city', 'resort-in-lipa', 'resort-in-lipa-batangas', 'tourist-spots-in-lipa-city-batangas', 'tourist-spots-in-malvar-batangas'],
         'sections' => [[
             'eyebrow' => 'The list',
             'heading' => 'What restaurants are in The Outlets at Lipa?',
-            'intro' => 'Restaurants reported at The Outlets at Lipa include Nono\'s, Mama Lou\'s, Café Mary Grace, Café de Lipa and Giligan\'s. The outdoor mall is in LIMA Estate, on the Lipa and Malvar side of Batangas, and was renamed The Outlets @LIMA Estate in March 2025. The list is in no order.',
+            'intro' => 'We found 11 restaurants and cafés listed at The Outlets at Lipa, among them Nono\'s, Mama Lou\'s, Giligan\'s, Marugame Udon, Royal Park and Café Mary Grace. The outdoor mall is in LIMA Estate, on the Lipa and Malvar side of Batangas, and was renamed The Outlets @LIMA Estate in March 2025. The list is in no order.',
             'table' => [
-                'head' => ['Restaurant', 'Food', 'Good for'],
+                'head' => ['Restaurant', 'Food', 'Good for', 'Where in the mall'],
+                'numbered' => true,
                 'rows' => [
-                    ['Nono\'s', 'Comfort food', 'A sit-down family meal'],
-                    ['Mama Lou\'s', 'Italian, pasta and pizza', 'Sharing with a group'],
-                    ['Café Mary Grace', 'Cakes, ensaymada and light meals', 'Coffee and dessert'],
-                    ['Café de Lipa', 'Coffee from a Lipa brand', 'A cup of local barako'],
-                    ['Giligan\'s', 'Filipino grills and rice meals', 'A Filipino lunch or dinner'],
+                    ['Nono\'s', 'Comfort food', 'A sit-down family meal', 'Block H'],
+                    ['Mama Lou\'s', 'Italian, pasta and pizza', 'Sharing with a group', 'Ask at the mall'],
+                    ['Café Mary Grace', 'Cakes, ensaymada and light meals', 'Coffee and dessert', 'Ask at the mall'],
+                    ['Café de Lipa', 'Coffee from a Lipa brand', 'A cup of local barako', 'Ask at the mall'],
+                    ['Giligan\'s', 'Filipino grills and rice meals', 'A Filipino lunch or dinner', 'Ask at the mall'],
+                    ['Marugame Udon', 'Udon and tempura', 'A quick noodle meal', 'Block G'],
+                    ['Ipponyari', 'Japanese soba and udon', 'A Japanese meal', 'Ask at the mall'],
+                    ['Ramen Who', 'Ramen', 'A hot bowl after shopping', 'Promenade'],
+                    ['Royal Park', 'Taiwanese', 'Dishes to share', 'Block E'],
+                    ['Koibito\'s World of Gelato', 'Gelato', 'A cold dessert', 'Ask at the mall'],
+                    ['Starbucks', 'Coffee', 'A coffee break', 'Ask at the mall'],
                 ],
             ],
+        ], [
+            'eyebrow' => 'Kids and groups',
+            'heading' => 'Where to eat in Outlets Lipa with kids or groups',
+            'intro' => 'With kids, go to Nono\'s for comfort food or Marugame Udon for simple noodles, then get gelato at Koibito\'s. With a group, order dishes to share at Giligan\'s, Mama Lou\'s or Royal Park.',
+            'outro' => 'For a big table on a weekend, call the restaurant first and ask if it takes bookings.',
             'links' => [
                 'restaurant-in-lipa' => 'Restaurants in Lipa City',
                 'tourist-spots-in-lipa-city-batangas' => 'Tourist spots in Lipa City',
@@ -1386,21 +1535,82 @@ return [
         ],
     ],
 
+    'tourist-spots-in-baguio-city-benguet' => [
+        'changed' => '2026-12-29',
+        'checked' => 'December 2026',
+        'source' => 'Hours are from guides and the places\' own pages, which do not always agree. Go before 5 pm to be safe.',
+        'nav' => 'Fees and hours',
+        'sections' => [
+            [
+                'eyebrow' => 'Ten to see',
+                'heading' => 'Top 10 tourist spots in Baguio City: fees and hours',
+                'intro' => 'The tourist spots in Baguio City to see first are Burnham Park, Session Road, Baguio Cathedral, Mines View Park and The Mansion. Four of the five are free. Fees change, so the table says what is free and what is paid, not the amounts. The list is in no order.',
+                'table' => [
+                    'head' => ['Tourist spot', 'Entrance fee', 'Usual hours'],
+                    'numbered' => true,
+                    'rows' => [
+                        ['Burnham Park', 'Free. Boats and bikes are paid.', 'Open all day'],
+                        ['Session Road', 'Free', 'Any time'],
+                        ['Baguio Cathedral', 'Free', 'Daily, quiet during Mass'],
+                        ['Baguio City Public Market', 'Free', 'Best in the morning'],
+                        ['Mines View Park', 'Small fee in most guides', 'About 6 am to 8 pm'],
+                        ['The Mansion', 'Free', 'Tuesday to Sunday, 8 or 9 am to 5 pm'],
+                        ['Wright Park', 'Free. Horse rides are paid.', 'Daytime'],
+                        ['Botanical Garden', 'Paid', 'About 6 am to 6 pm'],
+                        ['Mirador Park', 'Paid', '6 am to 6 pm'],
+                        ['Tam-awan Village', 'Paid', 'Daytime, check its page'],
+                    ],
+                ],
+                'links' => ['tourist-spots-in-baguio' => 'More on each Baguio spot and how to get there'],
+            ],
+            [
+                'eyebrow' => 'Two days',
+                'heading' => 'What is a good 2-day plan for Baguio?',
+                'intro' => 'Spend day 1 downtown and on the western hills, and day 2 on the Mines View side. Walk between the downtown spots and take a taxi or jeepney to the rest. The Mansion is closed on Mondays.',
+                'items' => [
+                    ['name' => 'Day 1, morning', 'where' => 'Downtown', 'text' => 'Start at Burnham Park, then see the public market, Baguio Cathedral and Session Road. Have lunch there.'],
+                    ['name' => 'Day 1, afternoon', 'where' => 'Western hills', 'text' => 'Take a taxi to Mirador Park for the view. Go back to Session Road for dinner.'],
+                    ['name' => 'Day 2, morning', 'where' => 'Mines View side', 'text' => 'Go to Mines View Park early, then The Mansion, Wright Park and the Botanical Garden.'],
+                    ['name' => 'Day 2, afternoon', 'where' => 'Tam-awan or downtown', 'text' => 'See the art and rebuilt houses at Tam-awan Village, or buy pasalubong at the market before the bus.'],
+                ],
+                'links' => [
+                    'restaurant-in-baguio' => 'Restaurants in Baguio',
+                    'filipino-restaurant-in-baguio' => 'Filipino restaurants in Baguio',
+                    'post:Baguio to Sagada' => 'Baguio to Sagada by bus',
+                ],
+            ],
+        ],
+    ],
+
     'tourist-spots-in-lian-batangas' => [
-        'changed' => '2026-12-23',
+        'changed' => '2026-12-29',
         'checked' => 'December 2026',
         'nav' => 'About Lian',
         'link_label' => 'Lian, Batangas: Matabungkay Beach and the town',
         'link_from' => ['tourist-spots-in-batangas', 'tourist-spots-in-nasugbu-batangas', 'tourist-spots-in-tuy-batangas', 'tourist-spots-in-balayan-batangas',
             'resort-in-nasugbu', 'resort-in-nasugbu-batangas', 'resort-in-calatagan', 'resort-in-calatagan-batangas'],
+        'facts_first' => true,
         'facts_heading' => 'Quick Facts About Lian, Batangas',
         'facts' => [
+            'From Manila' => 'About 2 to 3 hours: a bus or van to Calatagan or Lian, then a tricycle to the beach',
+            'Best time to go' => 'November to April',
+            'Entrance fees' => 'The beaches are public. Resorts charge their own entrance or day-use fee.',
+            'One-day budget' => 'Plan for the bus, tricycles, a resort or cottage, food, and a balsa raft if you want one',
             'Province' => 'Batangas, on the west coast',
             'Known for' => 'Matabungkay Beach and its bamboo rafts',
             'Population' => '56,788 (2024 census)',
             'Barangays' => '19',
             'Festival' => 'Balsa Festival, May',
             'Town fiesta' => 'June 24, Saint John the Baptist',
+        ],
+        'spots_heading' => 'Entrance fees and how to get to each spot in Lian',
+        'spots_intro' => 'In Lian, you mostly pay for a resort or a raft, not for the beach itself. Amounts change, so ask before you go in.',
+        'spots' => [
+            'Matabungkay Beach' => ['Public beach. Resorts charge their own fee, and guides also name a small environmental fee and parking.', 'Get off the Calatagan or Lian bus or van at the Matabungkay junction, then take a tricycle to the beach.'],
+            'Matabungkay balsa rafts' => ['No entrance fee. You pay to rent the raft, so agree on the hours first.', 'Rent one from the operators on Matabungkay Beach.'],
+            'Matuod Beach' => ['Resorts and campsites charge their own fee.', 'It is in Sitio Matuod, Barangay Binubusan, north of Matabungkay. Hire a tricycle from Lian town.'],
+            'San Diego Beach' => ['Resorts charge their own fee.', 'A short tricycle ride from the town center.'],
+            'Archdiocesan Shrine of Saint John the Baptist' => ['Free', 'In the town center (poblacion). Tricycles go there.'],
         ],
         'sections' => [
             [
@@ -1461,7 +1671,7 @@ return [
     ],
 
     'tourist-spots-in-tingloy-batangas' => [
-        'changed' => '2026-12-24',
+        'changed' => '2026-12-29',
         'source' => 'Boat times change with the season and the weather. Ask at the port before you travel.',
         'nav' => 'How to get there',
         'replaces_getting' => true,
@@ -1476,6 +1686,18 @@ return [
             'Best time to go' => 'December to April, on a weekday',
             'Top 3 spots' => 'Masasa Beach, Sombrero Island and Mag-asawang Bato',
             'Last boat back' => '4 PM as of April 2026',
+            'Fees' => 'Environmental and terminal fees at the ports, and a trash bond you get back',
+            'One-day budget' => 'Plan for the bus, jeepney, boat both ways, tricycle, port fees and food. Island hopping is extra.',
+        ],
+        'spots_heading' => 'Entrance fees and how to get there, spot by spot',
+        'spots_intro' => 'In Tingloy, you pay the environmental and terminal fees at the ports, then for the boats and guides you hire. Sombrero Island also collects a small entrance fee. Amounts change, so bring cash and ask at the port.',
+        'spots' => [
+            'Masasa Beach' => ['No separate beach fee in the guide we checked. You pay the port fees.', 'From Tingloy Port, ride a tricycle or habal-habal to the jump-off, then walk down the footpath.'],
+            'Sombrero Island' => ['A small entrance fee is collected.', 'Join or hire an island-hopping boat at Masasa Beach.'],
+            'Maricaban dive sites' => ['You pay the dive shop for the trip. Ask what it includes.', 'Go with a dive shop in Anilao. The boats take about 15 to 30 minutes.'],
+            'Mag-asawang Bato' => ['Ask your homestay. A local guide is paid.', 'Hike up with a guide, early in the morning.'],
+            'Caban Island' => ['Ask the boatman. You pay for the boat.', 'Hire a boat from Masasa or Tingloy Port. There is no regular trip.'],
+            'Batalang Bato Fish Sanctuary' => ['Ask the tourism office. You need permission to dive or snorkel.', 'Arrange it with the municipal tourism office or your homestay.'],
         ],
         'sections' => [
             [
@@ -1822,21 +2044,66 @@ return [
         ],
     ],
 
+    'tourist-spots-in-gapan-nueva-ecija' => [
+        'changed' => '2026-12-29',
+        'checked' => 'December 2026',
+        'nav' => 'Fees and directions',
+        'facts_first' => true,
+        'facts_heading' => 'Quick Facts About Gapan, Nueva Ecija',
+        'facts' => [
+            'From Manila' => 'About 2.5 to 3 hours on a Cabanatuan-bound bus from Cubao or Avenida, about 93 km',
+            'By car' => 'About 2 to 2.5 hours, by NLEX and the Santa Rita exit',
+            'Entrance fees' => 'None to see the basilica, the old streets or the plaza',
+            'Best time to go' => 'A weekday, late enough to see Lumang Gapan lit after dark. Holy Week and May 1 are busy.',
+            'Time needed' => 'Half a day',
+            'One-day budget' => 'Plan for the bus both ways, short tricycle rides, meals and any plaza rides',
+        ],
+        'spots_heading' => 'Entrance fees and how to get to each spot in Gapan',
+        'spots_intro' => 'All three spots are free to see. The basilica and Lumang Gapan are across the street from each other, so you can walk between them.',
+        'spots' => [
+            'Minor Basilica and National Shrine of La Virgen Divina Pastora (Gapan Church)' => ['Free','Get off the bus in Gapan and take a tricycle to the church.'],
+            'Lumang Gapan (Old Gapan)' => ['Free to walk. Most houses are private homes, so view them from the street.', 'Cross the street from the basilica.'],
+            'Gapan City Plaza' => ['Free. Rides and food are paid.', 'Take a tricycle, and go after sunset when the lights are on.'],
+        ],
+        'sections' => [
+            [
+                'eyebrow' => 'One day',
+                'heading' => 'What is a good one-day plan for Gapan?',
+                'intro' => 'Leave Manila after breakfast, see the basilica, have a late lunch, then walk Lumang Gapan in the afternoon. Stay until dark for the lit houses and the plaza. Ask about the last bus back before you start.',
+                'links' => ['tourist-spots-in-nueva-ecija' => 'Tourist spots in Nueva Ecija', 'tourist-spots-in-cabanatuan-nueva-ecija' =>'Tourist spots in Cabanatuan City'],
+            ],
+        ],
+    ],
+
     'tourist-spots-in-amadeo-cavite' => [
-        'changed' => '2026-12-23',
+        'changed' => '2026-12-29',
         'checked' => 'December 2026',
         'nav' => 'About Amadeo',
         'link_label' => 'Amadeo, Cavite: the coffee town beside Tagaytay',
         'link_from' => ['restaurant-in-tagaytay', 'tourist-spots-in-naic-cavite', 'tourist-spots-in-maragondon-cavite', 'tourist-spots-in-tagaytay-city-cavite',
             'tourist-spots-in-silang-cavite', 'tourist-spots-in-indang-cavite', 'tourist-spots-in-cavite'],
+        'facts_first' => true,
         'facts_heading' => 'Quick Facts About Amadeo, Cavite',
         'facts' => [
+            'From Manila' => 'About 2 to 3 hours: a Tagaytay-bound bus from PITX, then a jeepney to Amadeo',
+            'Best time to go' => 'December to May, the dry months. Pahimis is usually in February.',
+            'Entrance fees' => 'Free at the mural and the church. Balite Falls is paid. Ask about the farm tour when you book.',
+            'One-day budget' => 'Plan for the bus, jeepneys, a tricycle, lunch and coffee, and Balite Falls if you swim',
             'Province' => 'Cavite, in the uplands',
             'Known as' => 'Coffee capital of the Philippines',
             'Population' => '44,190 (2024 census)',
             'Barangays' => '26',
             'Festival' => 'Pahimis Festival, usually February',
             'Next to' => 'Tagaytay and Silang',
+        ],
+        'spots_heading' => 'Entrance fees and how to get to each spot in Amadeo',
+        'spots_intro' => 'The town spots in Amadeo are free to see. Balite Falls is privately run and charges an entrance fee, and the farm tour has to be booked. Amounts change, so ask before you go.',
+        'spots' => [
+            'Cafe Amadeo' => ['Free to go in. You pay for coffee and beans.', 'Take a jeepney from Tagaytay to Amadeo, then ask for Cafe Amadeo.'],
+            'Amadeo Coffee Culture and Heritage Mural' => ['Free', 'On Crisanto M. de los Reyes Avenue. Stop on the way to Cafe Amadeo.'],
+            'St. Mary Magdalene Parish Church' => ['Free', 'In the town center (poblacion), which you can cover on foot.'],
+            'Balite Falls' => ['Paid. Guides differ on the amount and the hours, so confirm that it is open.', 'In Barangay Banay-Banay, 20 to 25 minutes from Tagaytay by car. Jeepneys can drop you at the entrance road.'],
+            'Nurture Farmacy' => ['By booked tour. Ask Nurture Wellness Village what it costs.','In Talon, on the Amadeo side of the Tagaytay boundary. Ask for directions when you book.'],
         ],
         'sections' => [
             [

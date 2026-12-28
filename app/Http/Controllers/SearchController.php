@@ -97,7 +97,7 @@ class SearchController extends Controller
             }
         }
 
-        return response()->json(['results' => $results] + ($results ? [] : ['help' => $this->noMatch($q)]));
+        return response()->json(['results' => $results] + ($results ? [] : ['help' => $this->noMatch($index, $q)]));
     }
 
     /**
@@ -145,15 +145,73 @@ class SearchController extends Controller
         return array_values(array_filter($out, fn ($r) => ($r['i']['type'] ?? '') !== 'town')) ?: $out;
     }
 
-    /** A friendly line and a few guides for a search that found nothing (database/data/search_places.php). */
-    private function noMatch(string $q): array
+    /**
+     * A friendly line and a few guides for a search that found nothing (database/data/search_places.php): the closest
+     * names and the guide of their province first, and the trip planner ('plan') while accounts are open.
+     */
+    private function noMatch(array $index, string $q): array
     {
+        $plan = \App\Support\Phase::accountsOpen() ? ['plan' => route('create-your-adventure')] : [];
         $norm = GuideLinks::norm($q);
         foreach ((require database_path('data/search_places.php'))['no_match'] as $n) {
             if (!preg_match($n['match'], $norm)) continue;
-            return ['text' => $n['text'], 'links' => array_map(fn ($l) => ['label' => $l['label'], 'url' => url('/' . $l['slug'])], GuideExtras::live($n['links']))];
+            $links = array_map(fn ($l) => ['label' => $l['label'], 'url' => url('/' . $l['slug'])], GuideExtras::live($n['links']));
+            // the entries for one kind of search ("school") keep their own links
+            $near = $n['match'] === '~~' ? $this->nearest($index, $norm) : [];
+            if (!$near) return ['text' => $n['text'], 'links' => $links] + $plan;
+            $byUrl = [];
+            foreach (array_merge($near, $links) as $l) $byUrl[$l['url']] ??= $l;
+            return ['text' => 'These are the closest names we have:', 'links' => array_slice(array_values($byUrl), 0, 6)] + $plan;
         }
-        return ['text' => '', 'links' => []];
+        return ['text' => '', 'links' => []] + $plan;
+    }
+
+    /**
+     * The guides whose names look most like the search, for one that closeMatches() could not place: a word that fits
+     * nothing is passed over and a bigger typing mistake is allowed. Then the province guide of the first ones.
+     *
+     * @return array<int, array{label: string, url: string}>
+     */
+    private function nearest(array $index, string $norm): array
+    {
+        $common = ['tourist', 'spot', 'spots', 'restaurant', 'restaurants', 'resort', 'resorts', 'hotel', 'hotels', 'beach', 'food', 'foods', 'where', 'what',
+            'near', 'best', 'city', 'places', 'place', 'visit', 'travel', 'guide', 'from', 'with', 'philippines', 'things'];
+        $words = array_values(array_filter(array_diff(explode(' ', $norm), $common), fn ($w) => strlen($w) >= 4 && strlen($w) <= 40));
+        $words = array_slice($words, 0, 6);
+        $provinces = GuideLinks::index()['provinces'];
+        $provs = [];
+        foreach ($provinces as $np => $p) if (str_contains(" $norm ", " $np ")) $provs[$np] = $p;
+
+        $scored = [];
+        foreach ($words ? $index : [] as $item) {
+            if (($item['type'] ?? '') === 'blog') continue;
+            $label = array_diff(array_unique(explode(' ', GuideLinks::norm((string) ($item['label'] ?? '')))), $common);
+            $score = 0;
+            foreach ($words as $w) {
+                $max = min(3, max(1, intdiv(strlen($w), 3)));
+                $best = 0;
+                foreach ($label as $v) {
+                    if (strlen($v) < 4 || abs(strlen($v) - strlen($w)) > $max) continue;
+                    $d = levenshtein($v, $w);
+                    if ($d <= $max) $best = max($best, 1 - $d / ($max + 1));
+                }
+                $score += $best;
+            }
+            if ($score > 0) $scored[] = ['s' => $score * 1000 + min((int) ($item['volume'] ?? 0), 200000) / 2000, 'i' => $item];
+        }
+        usort($scored, fn ($a, $b) => $b['s'] <=> $a['s']);
+
+        $out = [];
+        foreach ($scored as $row) {
+            $label = (string) $row['i']['label'];
+            $out[(string) $row['i']['url']] ??= ['label' => $label, 'url' => (string) $row['i']['url']];
+            // "Tourist Spots in Lian, Batangas": the province guide follows
+            $np = preg_match('~,\s*([^,:]+?)\s*(?::|$)~', $label, $m) ? GuideLinks::norm($m[1]) : '';
+            if ($np !== '' && isset($provinces[$np]) && !$provs) $provs[$np] = $provinces[$np];
+            if (count($out) >= 3) break;
+        }
+        foreach (array_slice($provs, 0, 2) as $p) $out[url($p['url'])] ??= ['label' => $p['label'], 'url' => url($p['url'])];
+        return array_values($out);
     }
 
     /** @return array<int, array{id: int, name: string, sub: string, url: string, image: ?string}> */

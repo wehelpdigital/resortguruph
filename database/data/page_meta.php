@@ -90,9 +90,9 @@ return [
     ],
     'restaurant-in-sm-dasma' => [
         'from_like' => '~^$|\bSM Dasma~i',
-        'title' => 'SM Dasma Restaurant List 2026: 19 Places to Eat',
-        'description' => "SM Dasma restaurant list: 19 places to eat in and around SM City Dasmariñas, with Max's, Conti's, Yaki Mix, Mr. Kimbob and cafés, each with a map link.",
-        'changed' => '2026-12-27',
+        'title' => 'SM Dasma Restaurant List 2026: Top 10 and All 19 Places',
+        'description' => "SM Dasma restaurant list: ten picks and what each is best for, then all 19 places in and around SM City Dasmariñas, from Max's to Yaki Mix, with map links.",
+        'changed' => '2026-12-29',
     ],
     'restaurant-in-vermosa' => [
         'from_like' => '~^$|\bVermosa\b~i',
@@ -136,12 +136,12 @@ return [
     // ---- main guides ('h1_like': a pattern for the seeded headings the new one replaces) ----
     'restaurant-in-bgc' => [
         'from_like' => '~^$|^Restaurants? in BGC\b~i',
-        'title' => 'Best Restaurants in BGC, Taguig 2026: Filipino and Japanese',
-        'description' => 'Where to eat in BGC, Taguig: ten places with addresses, Filipino restaurants, High Street, Japanese and Chinese food, buffets and 24-hour spots.',
+        'title' => 'Best Restaurants in BGC (2026): Filipino, Japanese, Italian',
+        'description' => 'Ten restaurants to start with in BGC, Taguig, then Filipino, Japanese, Chinese and Italian places, buffets and 24-hour spots, with locations and hours.',
         'h1_like' => '~^(Where to Find a Good )?Restaurants? in BGC\b~i',
         // no comma in this heading: the guide reads "..., Name:" as the page's province
-        'h1' => 'Best Restaurants in BGC Taguig: Filipino Food and More',
-        'changed' => '2026-12-27',
+        'h1' => 'Best Restaurants in BGC',
+        'changed' => '2026-12-29',
     ],
     'restaurant-in-bgc-high-street' => [
         'from_like' => '~^$|^Restaurants? in BGC High Street\b~i',
@@ -201,11 +201,11 @@ return [
     ],
     'restaurant-in-arcovia' => [
         'from_like' => '~^$|^Restaurants? in Arcovia\b~i',
-        'title' => 'Arcovia Restaurants 2026: Where to Eat in Arcovia City',
-        'description' => 'Arcovia restaurants in Pasig and where to find each one: steak, Italian, Filipino, Korean, seafood, udon and coffee, plus parking and C5 traffic tips.',
+        'title' => 'Arcovia Restaurants 2026: Top 10 Places to Eat in Pasig',
+        'description' => 'Ten Arcovia restaurants and what each is best for: steak, Italian, Filipino, Korean, seafood, udon and coffee, plus parking and C5 traffic tips.',
         'h1_like' => '~^(Where to Find a Good )?Restaurants? in Arcovia\b~i',
         'h1' => 'Arcovia Restaurants: Where to Eat in Arcovia City',
-        'changed' => '2026-12-27',
+        'changed' => '2026-12-29',
     ],
     'beach-resorts-in-pangasinan' => [
         'from_like' => '~^$|^Beach Resorts? in Pangasinan\b~i',
@@ -270,42 +270,87 @@ return [
     // the list is the table in database/data/guide_extras.php (no OpenStreetMap place list for this mall)
     'restaurant-in-outlets-lipa' => [
         'from_like' => '~^$|^Outlets Lipa Restaurants List 2026: Where to Eat Guide$|^Restaurant in Outlets Lipa(: (Local Picks|Local Food Picks|Where Locals Eat|Honest Picks))?( \| Tourist Guide Ph)?$~i',
-        'title' => 'Outlets Lipa Restaurants List 2026: 5 Places to Eat',
-        'description' => "Outlets Lipa restaurants list: Nono's for comfort food, Mama Lou's for Italian, Café Mary Grace for cakes and more, plus how to get to the mall.",
-        'changed' => '2026-12-27',
+        'title' => 'Outlets Lipa Restaurants List 2026: 11 Places to Eat',
+        'description' => 'Outlets Lipa restaurants list: 11 places for Filipino, Italian, Japanese and Taiwanese food, coffee and gelato, plus where to eat with kids or groups.',
+        'h1_like' => '~\bOutlets (at )?Lipa\b~i',
+        'h1' => 'Outlets Lipa Restaurants List 2026: Where to Eat',
+        'changed' => '2026-12-29',
     ],
 
     // ---- town guides ----
-    // the page for "tourist spots in baguio city" is /tourist-spots-in-baguio, so this title says what else the town guide has
+    // /tourist-spots-in-baguio also answers "tourist spots in baguio city", so this title names the fees, hours and plan
     'tourist-spots-in-baguio-city-benguet' => [
-        'from_like' => '~^$|^Tourist Spots in Baguio City, Benguet(: Things to Do( and (Local Food|Eat))?)?$~i',
-        'title' => 'Baguio City, Benguet Guide: History, Food and Festivals',
-        'description' => 'About Baguio City, Benguet: how the Summer Capital began, local food and pasalubong, Panagbenga and other festivals, and the places to see in the city.',
-        'changed' => '2026-12-23',
+        'from_like' => $townFirst('Baguio City, Benguet'),
+        'title' => 'Baguio City, Benguet Tourist Spots: Fees, Hours, 2-Day Plan',
+        'description' => 'Ten tourist spots in Baguio City with the usual hours and which are free or paid, a 2-day plan, where to eat, and the history and festivals of the city.',
+        'changed' => '2026-12-29',
     ],
+    // '{n}' is the number of tourist spots on the page (App\Support\PageMeta::townTitle)
     'tourist-spots-in-gapan-nueva-ecija' => [
-        'from' => ['Tourist Spots in Gapan, Nueva Ecija: Things to Do and Eat'],
-        'title' => 'Gapan, Nueva Ecija Tourist Spots: Lumang Gapan and Basilica',
-        'description' => 'See Gapan in half a day: the Divina Pastora basilica, the old houses of Lumang Gapan lit at night and the city plaza, plus the May 1 feast and bus tips.',
-        'changed' => '2026-12-23',
+        'from_like' => $townFirst('Gapan, Nueva Ecija'),
+        'title' => 'Gapan, Nueva Ecija: {n} Tourist Spots, Fees, How to Get There',
+        'description' => 'Where to go in Gapan: the Divina Pastora basilica, Lumang Gapan and the plaza. Entrance fees, best hours, how to get there from Manila and food to try.',
+        'changed' => '2026-12-29',
     ],
     'tourist-spots-in-lian-batangas' => [
-        'from_like' => '~^$|^Tourist Spots in Lian, Batangas(: Things to Do( and (Local Food|Eat))?)?$~i',
-        'title' => 'Lian, Batangas Tourist Spots: Matabungkay Beach and Rafts',
-        'description' => 'What to see in Lian, Batangas: Matabungkay Beach and its bamboo rafts, quieter Matuod and San Diego, the town church, quick facts and how to get there.',
-        'changed' => '2026-12-23',
+        'from_like' => $townFirst('Lian, Batangas'),
+        'title' => 'Lian, Batangas: {n} Tourist Spots, Fees and How to Get There',
+        'description' => 'Where to go in Lian: Matabungkay Beach and its rafts, Matuod and San Diego. What you pay for, how to get there from Manila and a one-day plan.',
+        'changed' => '2026-12-29',
     ],
     'tourist-spots-in-tingloy-batangas' => [
-        'from' => ['Tourist Spots in Tingloy, Batangas: Things to Do and Eat'],
-        'title' => 'Tingloy, Batangas 2026: 6 Tourist Spots and Masasa Beach',
-        'description' => 'Six tourist spots in Tingloy, Batangas: Masasa Beach, Sombrero Island, Mag-asawang Bato and more, plus the boat from Anilao and the last trip back.',
-        'changed' => '2026-12-27',
+        'from_like' => $townFirst('Tingloy, Batangas'),
+        'title' => 'Tingloy, Batangas: {n} Tourist Spots, Fees, How to Get There',
+        'description' => 'Where to go in Tingloy: Masasa Beach, Sombrero Island and Mag-asawang Bato. Fees, the boat from Anilao, the last trip back and how to get there.',
+        'changed' => '2026-12-29',
     ],
     'tourist-spots-in-amadeo-cavite' => [
-        'from' => ['Tourist Spots in Amadeo, Cavite: Things to Do and Local Food'],
-        'title' => 'Amadeo, Cavite Tourist Spots: Coffee, Balite Falls and Farms',
-        'description' => 'What to see in Amadeo, the coffee town beside Tagaytay: Cafe Amadeo, the coffee mural, Balite Falls and a farm tour, plus when Pahimis Festival falls.',
-        'changed' => '2026-12-23',
+        'from_like' => $townFirst('Amadeo, Cavite'),
+        'title' => 'Amadeo, Cavite: {n} Tourist Spots, Fees and How to Get There',
+        'description' => 'Where to go in Amadeo: Cafe Amadeo, the coffee mural, Balite Falls and a farm tour. What is free, how to get there from Manila and local food to try.',
+        'changed' => '2026-12-29',
+    ],
+    'tourist-spots-in-orani-bataan' => [
+        'from_like' => $townFirst('Orani, Bataan'),
+        'title' => 'Orani, Bataan Tourist Spots: Basilica, Mount Natib, Seafood',
+        'description' => 'What to see in Orani, Bataan: the minor basilica, Tala View Deck, Mount Natib and the market known for crabs and prawns, plus how to get there by bus.',
+        'changed' => '2026-12-29',
+    ],
+    'tourist-spots-in-bocaue-bulacan' => [
+        'from_like' => $townFirst('Bocaue, Bulacan'),
+        'title' => 'Bocaue, Bulacan Tourist Spots: River, Shrine and Fireworks',
+        'description' => 'What to see in Bocaue, Bulacan: St. Martin of Tours church, the river of the July Pagoda Festival, the Philippine Arena and the fireworks stores of Turo.',
+        'changed' => '2026-12-29',
+    ],
+    'tourist-spots-in-lipa-city-batangas' => [
+        'from' => ['', 'Lipa City, Batangas Tourist Spots: Where to Go and Eat', 'Tourist Spots in Lipa City, Batangas: Things to Do and Eat', 'Tourist Spots in Lipa City, Batangas: Things to Do'],
+        'title' => 'Lipa City, Batangas Tourist Spots: Cathedral, Museums, Lomi',
+        'description' => 'What to see in Lipa City, Batangas: San Sebastian Cathedral, Casa de Segunda, Museo de Lipa and Mt. Malarayat, plus lomi, barako coffee and bus tips.',
+        'changed' => '2026-12-29',
+    ],
+    'tourist-spots-in-dasol-pangasinan' => [
+        'from_like' => $townFirst('Dasol, Pangasinan'),
+        'title' => 'Dasol, Pangasinan Tourist Spots: Tambobong Beach, Islands',
+        'description' => 'What to see in Dasol, Pangasinan: Tambobong Beach, Colibra and Crocodile islands by boat and the salt farms, plus when to go and how to get there.',
+        'changed' => '2026-12-29',
+    ],
+    'tourist-spots-in-la-trinidad-benguet' => [
+        'from_like' => $townFirst('La Trinidad, Benguet'),
+        'title' => 'La Trinidad, Benguet Tourist Spots: Strawberry Farm, Hikes',
+        'description' => 'Pick strawberries, see the StoBoSa hillside murals and hike Mt. Yangbew or Mt. Kalugong in La Trinidad, Benguet, a short jeepney ride from Baguio.',
+        'changed' => '2026-12-29',
+    ],
+    'tourist-spots-in-mangaldan-pangasinan' => [
+        'from_like' => $townFirst('Mangaldan, Pangasinan'),
+        'title' => 'Mangaldan, Pangasinan Tourist Spots: Church, Museum, Tapa',
+        'description' => 'What to see in Mangaldan, Pangasinan: St. Thomas Aquinas church, Museo Mangaldan and the river, plus pindang tapa, peanut brittle and how to get there.',
+        'changed' => '2026-12-29',
+    ],
+    'tourist-spots-in-obando-bulacan' => [
+        'from_like' => $townFirst('Obando, Bulacan'),
+        'title' => 'Obando, Bulacan Tourist Spots: Church and Fertility Dance',
+        'description' => 'What to see in Obando, Bulacan: the church of the May 17 to 19 fertility dance, the island village of Binuangan and the mangroves, and how to get there.',
+        'changed' => '2026-12-29',
     ],
     'tourist-spots-in-baliuag-bulacan' => [
         'from' => ['Tourist Spots in Baliuag, Bulacan: Things to Do and Eat'],

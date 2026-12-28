@@ -9,6 +9,22 @@
         @if(!empty($x['facts']) && !empty($x['facts_first']))
             @include('partials.guide-extras-facts', ['x' => $x, 'first' => true])
         @endif
+        @if(!empty($x['spots']))
+            <div class="gxe" style="margin-bottom:3rem">
+                <h2 class="pk-h2">{{ $x['spots_heading'] }}</h2>
+                <p class="gxe-lede">{{ $x['spots_intro'] }}</p>
+                <div class="gxe-tablewrap">
+                    <table class="gxe-table">
+                        <thead><tr><th scope="col">Tourist spot</th><th scope="col">Entrance fee</th><th scope="col">How to get there</th></tr></thead>
+                        <tbody>
+                            @foreach($x['spots'] as $name => $lines)
+                                <tr><th scope="row">{{ $name }}</th><td>{{ $lines[0] }}</td><td>{{ $lines[1] }}</td></tr>
+                            @endforeach
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        @endif
         @foreach($x['sections'] as $s)
             <div class="gxe">
                 <p class="pk-eyebrow">{{ $s['eyebrow'] }}</p>
@@ -20,7 +36,7 @@
                         <thead><tr>@foreach($s['table']['head'] as $th)<th scope="col">{{ $th }}</th>@endforeach</tr></thead>
                         <tbody>
                             @foreach($s['table']['rows'] as $row)
-                                <tr>@foreach($row as $i => $cell)@if($i === 0)<th scope="row">{{ $cell }}</th>@else<td>{{ $cell }}</td>@endif @endforeach</tr>
+                                <tr>@foreach($row as $i => $cell)@if($i === 0)<th scope="row">{{ !empty($s['table']['numbered']) ? $loop->parent->iteration . '. ' : '' }}{{ $cell }}</th>@else<td>{{ $cell }}</td>@endif @endforeach</tr>
                             @endforeach
                         </tbody>
                     </table>

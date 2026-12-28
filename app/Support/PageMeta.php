@@ -46,8 +46,59 @@ final class PageMeta
         $now = trim((string) $page->meta_title);
         $replaces = isset($e['from_like']) ? (bool) preg_match($e['from_like'], $now) : in_array($now, $e['from'], true);
         if (!$replaces) return;
-        $page->meta_title = $e['title'];
+        // '{n}' waits for the number of spots the page shows (townTitle)
+        if (str_contains($e['title'], '{n}')) self::$counted[$path] = $e['title'];
+        $page->meta_title = str_replace('{n} ', '', $e['title']);
         $page->meta_description = $e['description'];
+    }
+
+    /** Titles written with '{n}', by path, for townTitle(). */
+    private static array $counted = [];
+
+    /**
+     * The title of a town guide with the number of spots its list shows: "Lian, Batangas: 5 Tourist Spots, Fees and
+     * How to Get There". Fills '{n}' in a written title, and replaces the seeded "Tourist Spots in X, Y: Things to Do
+     * and Eat" titles, with a description that names the first spots. Any other title is kept.
+     * $spotsHtml: the page's spot cards. $text: the page's other text (does it name fees, or the way from Manila?).
+     */
+    public static function townTitle(string $path, $page, string $spotsHtml, string $text, bool $getting, bool $food): void
+    {
+        $n = preg_match_all('~class="gh-spot__name">(.*?)</h3>~s', $spotsHtml, $m);
+        if (isset(self::$counted[$path])) {
+            if ($n > 1) $page->meta_title = str_replace('{n}', (string) $n, self::$counted[$path]);
+            return;
+        }
+        if ($n < 2 || !$getting || !preg_match('~^Tourist Spots in (.+), ([^,:]+)$~', trim((string) $page->h1), $h)) return;
+        [, $town, $prov] = $h;
+        $full = $town . ', ' . $prov;
+        $q = preg_quote($full, '~');
+        $seeded = '~^$|^((Tourist Spots in ' . $q . '|' . $q . ' Tourist Spots)(: (Things to Do|Places to Visit|Where to Go)( (and|&|&amp;) (Local Food|Eat))?)?'
+            . '|' . $q . ': (Best Tourist Spots, Food and Travel Tips|Top Tourist Spots and Day Trip Guide))( \| Tourist Guide Ph)?$~i';
+        if (!preg_match($seeded, trim((string) $page->meta_title))) return;
+
+        $text = html_entity_decode(strip_tags($spotsHtml . ' ' . $text), ENT_QUOTES | ENT_HTML5, 'UTF-8');
+        $fees = (bool) preg_match('~\b(fees?|admission|entrance is free|free entrance|free entry|free to enter)\b~i', $text);
+        $titles = array_merge($fees ? [
+            "$full: $n Tourist Spots, Fees and How to Get There",
+            "$full: $n Tourist Spots, Fees, How to Get There",
+        ] : [], [
+            "$full: $n Tourist Spots and How to Get There",
+            "$full: $n Spots and How to Get There",
+            "$town: $n Tourist Spots and How to Get There",
+        ]);
+        $title = null;
+        foreach ($titles as $t) if (mb_strlen($t) <= 60) { $title = $t; break; }
+        if ($title === null) return;
+        $page->meta_title = $title;
+
+        $names = array_map(fn ($s) => trim((string) preg_replace('~\s*\(.*?\)~u', '', html_entity_decode(strip_tags($s), ENT_QUOTES | ENT_HTML5, 'UTF-8'))), $m[1]);
+        $end = ($fees ? 'Entrance fees, how' : 'How') . ' to get there' . (stripos($text, 'from Manila') !== false ? ' from Manila' : '') . ($food ? ' and local food to try.' : '.');
+        for ($k = min(3, $n); $k >= 1; $k--) {
+            $some = array_slice($names, 0, $k);
+            $last = array_pop($some);
+            $desc = 'Where to go in ' . $town . ': ' . ($some ? implode(', ', $some) . ' and ' : '') . $last . '. ' . $end;
+            if (mb_strlen($desc) <= 155) { $page->meta_description = $desc; return; }
+        }
     }
 
     /**

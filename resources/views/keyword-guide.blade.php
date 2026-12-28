@@ -7,8 +7,7 @@
      the page (same H1, headings, text, links and JSON-LD), only the arrangement changes.
      The live editor and rg_settings.guide_layout = classic use keyword-page.blade.php. --}}
 
-@section('title') {{ $page->meta_title ?: $page->title }} @endsection
-@section('meta_description') {{ $page->meta_description }} @endsection
+{{-- the title and meta description sections follow the names below: a town guide's title counts its spots --}}
 @section('meta_keywords') {{ $page->meta_keywords }} @endsection
 {{-- canonical_url is root-relative ("/restaurant-in-manila", set by tools/content-audit/duplicate_canonicals.php for
      near-identical twin pages): url() makes it absolute for the current host --}}
@@ -165,6 +164,13 @@
         = \App\Support\CardDedupe::run(['spots' => $spotsHtml, 'adv' => $advHtml, 'stream' => $streamHtml, 'food' => $foodHtml, 'explore' => $exploreHtml],
             ['spots' => array_map(fn ($it) => (string) $it['name'], $gridItems)]);
     $showAttrGrid = $gridItems !== [];
+    // researched town guides: "Lian, Batangas: 5 Tourist Spots, Fees and How to Get There", with the list's own count
+    if (($keyword->notes ?? '') === 'town-research') {
+        $metaText = $streamHtml . ' ' . json_encode([$getting, $facts, $faqItems, $tldr, $wwww, $extras['facts'] ?? []], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+        \App\Support\PageMeta::townTitle((string) $page->slug, $page, $spotsHtml, $metaText, (bool) $getting || !empty($extras['replaces_getting']), $foodHtml !== '' || str_contains($streamHtml, 'gh-food'));
+    }
+    // "Entrance fee" and "How to get there" under each spot ('spots' in database/data/guide_extras.php)
+    if (!empty($extras['spots'])) $spotsHtml = \App\Support\GuideExtras::spotLines($spotsHtml, $extras['spots']);
 
     // ---------- hero ----------
     // the trail is App\Support\GuideCrumbs (the BreadcrumbList JSON-LD uses the same one)
@@ -226,6 +232,9 @@
         'train' => '<rect x="4" y="3" width="16" height="14" rx="3"/><path d="M4 11h16M8 21l2-4M16 21l-2-4M8 14h.01M16 14h.01"/>',
     ];
 @endphp
+
+@section('title') {{ $page->meta_title ?: $page->title }} @endsection
+@section('meta_description') {{ $page->meta_description }} @endsection
 
 @section('content')
 @include('partials.page-hero', [

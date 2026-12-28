@@ -493,6 +493,7 @@
             help=help||{};
             var h='<div class="px-4 py-4 text-sm text-slate-500"><strong class="block text-slate-900">No match for “'+esc(q)+'”</strong>'+esc(help.text||'')+'</div>';
             (help.links||[]).forEach(function(l){h+='<a href="'+esc(l.url)+'" class="block px-4 py-2 text-sm font-semibold text-brand-700 no-underline">'+esc(l.label)+'</a>';});
+            if(help.plan)h+='<div class="px-4 py-4"><a href="'+esc(help.plan)+'" class="rg-btn rg-btn--coral">Plan your trip</a></div>';
             return h;
         }
         function render(res,q,help){

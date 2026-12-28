@@ -113,6 +113,24 @@ final class GuideExtras
         return self::$posts[$find] = $p ? ['slug' => (string) $p->slug, 'title' => (string) $p->title] : null;
     }
 
+    /**
+     * The spot cards (GuideHtml .gh-spot) with an "Entrance fee" and a "How to get there" line in each one named in
+     * $spots (name => [fee, way there]). A card we have no lines for stays as it is.
+     */
+    public static function spotLines(string $html, array $spots): string
+    {
+        $byKey = [];
+        foreach ($spots as $name => $lines) $byKey[CardDedupe::key((string) $name)] = $lines;
+        return (string) preg_replace_callback('~<article class="gh-spot[ "].*?</article>~s', function ($m) use ($byKey) {
+            if (!preg_match('~class="gh-spot__name">(.*?)</h3>~s', $m[0], $n) || !($l = $byKey[CardDedupe::key($n[1])] ?? null)) return $m[0];
+            $add = '<p class="gh-p"><strong>Entrance fee:</strong> ' . e($l[0]) . '</p><p class="gh-p"><strong>How to get there:</strong> ' . e($l[1]) . '</p>';
+            // before the card's links, else at the end of its text
+            $at = strpos($m[0], '<p class="gh-links">');
+            if ($at === false) $at = strrpos($m[0], '</div></article>');
+            return $at === false ? $m[0] : substr($m[0], 0, $at) . $add . substr($m[0], $at);
+        }, $html);
+    }
+
     /** The day the page's extra sections or its written links were last changed, or null. */
     public static function changed(string $slug): ?Carbon
     {
