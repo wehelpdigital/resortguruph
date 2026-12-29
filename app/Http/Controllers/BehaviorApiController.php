@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Services\BehaviorReports;
+use App\Services\StoreTraffic;
 use App\Support\Behavior;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Schema;
@@ -11,11 +12,12 @@ use Illuminate\Support\Facades\Schema;
  * GET /bh/api/{report}: visitor behavior reports for the btc-check admin (TouristGuidePh > Visitor
  * Behavior). The admin sends the shared key in X-RG-Insights-Key (RG_INSIGHTS_KEY, else the
  * inquiry key both apps already share). Reports carry no personal data: no IPs, no account ids,
- * visitor ids cut to six characters.
+ * visitor ids cut to six characters. stores and store are the store owners' business pages
+ * (App\Services\StoreTraffic, for TouristGuidePh > Store traffic).
  */
 class BehaviorApiController extends Controller
 {
-    private const REPORTS = ['status', 'overview', 'pages', 'paths', 'page', 'heatmap', 'sessions', 'session', 'events', 'flows', 'live'];
+    private const REPORTS = ['status', 'overview', 'pages', 'paths', 'page', 'heatmap', 'sessions', 'session', 'events', 'flows', 'live', 'stores', 'store'];
 
     public function __invoke(Request $request, string $report)
     {
@@ -47,6 +49,8 @@ class BehaviorApiController extends Controller
             'events' => $r->events(),
             'flows' => $r->flows(),
             'live' => $r->live(),
+            'stores' => (new StoreTraffic($q('from'), $q('to')))->stores(['q' => $q('q'), 'owner' => $q('owner'), 'status' => $q('status'), 'sort' => $q('sort'), 'dir' => $q('dir'), 'page' => $q('page'), 'per' => $q('per')]),
+            'store' => (new StoreTraffic($q('from'), $q('to')))->store((int) $q('id')),
         };
         return $this->json($data);
     }
