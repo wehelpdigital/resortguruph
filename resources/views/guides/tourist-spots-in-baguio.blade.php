@@ -6,8 +6,8 @@
      After an edit: set $changed here and the entry in database/data/page_meta.php (sitemap lastmod) to that day. --}}
 @php
     $url = route('guide.baguio');
-    $changed = '2026-12-23';
-    $h1 = 'Tourist Spots in Baguio City: Top Places to Visit and Things to Do';
+    $changed = '2026-12-29';
+    $h1 = 'Tourist Spots in Baguio City, Philippines: Top Places to Visit and Things to Do';
     $desc = 'Top tourist spots in Baguio City with hours, which ones are free and how to reach them, plus a 2-day itinerary, where to eat and bus tips from Manila.';
     $heroSrc = '/storage/rg-media/places/burnham-park-baguio-city.jpg';
     $faq = [
@@ -57,7 +57,7 @@
     ];
 @endphp
 
-@section('title')Tourist Spots in Baguio City: Top Places and Things to Do @endsection
+@section('title')Tourist Spots in Baguio City, Philippines: Top 12 Places @endsection
 @section('meta_description'){{ $desc }}@endsection
 @section('canonical'){{ $url }}@endsection
 @section('og_image'){{ url($heroSrc) }}@endsection

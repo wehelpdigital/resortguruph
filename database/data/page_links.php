@@ -175,6 +175,9 @@ return [
     'restaurant-in-baguio' => $baguio,
     'filipino-restaurant-in-baguio' => $baguio,
     'blog/baguio-to-sagada-bus-gl-trans-honest-guide' => ['changed' => '2026-12-29'] + $baguio,
+    'tourist-spots-in-tuba-benguet' => ['changed' => '2026-12-29'] + $baguio,
+    'tourist-spots-in-itogon-benguet' => ['changed' => '2026-12-29'] + $baguio,
+    'fiestas/panagbenga' => ['changed' => '2026-12-29'] + $baguio,
 
     'tourist-spots-in-tagaytay-city-cavite' => $picnic,
     'tourist-spots-in-cavite' => $picnic,
