@@ -14,6 +14,7 @@
 // A table with 'numbered' => true counts its rows (1, 2, 3): a count, not a ranking.
 // 'spots' (spot name => [entrance fee, how to get there]), with 'spots_heading' and 'spots_intro': a table above the
 // sections, and the two lines in the card of each spot. Name each spot as its card does.
+// 'lede': the page's answer in a line or two, shown under its heading instead of the stored intro line.
 // 'instead' (text, slug, label): one line above the sections for readers who want a place of the same name.
 // No prices, no ratings, no ranking. Name only places a source lists.
 $mapped = 'Restaurant names are from OpenStreetMap, as mapped in and around the area. Check that a place is open before you go.';
@@ -167,7 +168,7 @@ return [
     ],
 
     'restaurant-in-bgc-high-street' => [
-        'changed' => '2026-12-27',
+        'changed' => '2026-12-31',
         'checked' => 'December 2026',
         'source' => 'Locations are from restaurant and food guides of different dates. Tenants move, so call before you go.',
         'nav' => 'By building',
@@ -192,6 +193,7 @@ return [
                         ['Ooma', 'Modern Japanese', 'High Street Central, 7th Avenue'],
                     ],
                 ],
+                'outro' => 'Bonifacio High Street is listed as open from 11 am to 9 pm Sunday to Thursday, and until 11 pm on Friday and Saturday. Lore opens daily from 11 am to 10 pm. Bistrot Le Coucou opens at 12 pm Monday to Thursday and at 11:30 am Friday to Sunday. Some restaurants stay open later than the shops, so ask when you book.',
             ],
             [
                 'eyebrow' => 'Filipino food',
@@ -239,11 +241,12 @@ return [
         'faq' => [
             'Is there a Filipino restaurant in BGC High Street?' => 'Yes. Manam is in the open-air part of High Street and Lore by Chef Tatung is on the 3rd floor of One Bonifacio High Street Mall. Abé, for Kapampangan dishes, is nearby at Serendra.',
             'Is there a buffet in BGC High Street?' => 'The Alley by Vikings is listed on the upper ground floor of Bonifacio High Street Central. Call to check the day\'s hours and to reserve.',
+            'What time does BGC High Street open?' => 'Bonifacio High Street is listed as open from 11 am to 9 pm Sunday to Thursday, and from 11 am to 11 pm on Friday and Saturday. Each restaurant sets its own hours.',
         ],
     ],
 
     'japanese-restaurant-in-megamall' => [
-        'changed' => '2026-12-27',
+        'changed' => '2026-12-31',
         'checked' => 'December 2026',
         'source' => 'Floors are from the mall\'s own directory, news reports and a store directory. Tenants move, so check the mall directory when you arrive.',
         'nav' => 'List by floor',
@@ -254,21 +257,23 @@ return [
             [
                 'eyebrow' => 'The list',
                 'heading' => 'Which Japanese restaurant in Megamall should you choose?',
-                'intro' => 'For a Japanese restaurant in Megamall, go to the 3rd floor first: nine of these eleven are there. Choose Ippudo or Ramen Nagi for ramen, Mo-Mo-Paradise for hotpot, Hikiniku to Come for hamburg steak and Marugame for udon. Yabu, for katsu, is one floor down.',
+                'intro' => 'For a Japanese restaurant in Megamall, go to the 3rd floor first: nine of these thirteen are there. Choose Ippudo or Ramen Nagi for ramen, Mo-Mo-Paradise for hotpot, Hikiniku to Come for hamburg steak and Marugame for udon. Yabu, for katsu, and Genki Sushi are one floor down.',
                 'table' => [
-                    'head' => ['Restaurant', 'Where in SM Megamall', 'Known for'],
+                    'head' => ['Restaurant', 'Where in SM Megamall', 'Known for', 'Listed hours'],
                     'rows' => [
-                        ['Ippudo', 'Mega Fashion Hall, 3rd floor', 'Hakata-style ramen'],
-                        ['Mo-Mo-Paradise', 'Mega Fashion Hall, 3rd floor', 'All-you-can-eat shabu-shabu and sukiyaki'],
-                        ['Hikiniku to Come', 'Mega Fashion Hall, 3rd floor', 'Hamburg steak with rice'],
-                        ['Dohtonbori', 'Mega Fashion Hall, 3rd floor', 'Okonomiyaki'],
-                        ['Botejyu', 'The Atrium, 3rd floor', 'Okonomiyaki and okosoba'],
-                        ['Yabu', 'The Atrium, 2nd floor', 'Katsu'],
-                        ['Ramen Nagi', 'Building A, 3rd floor', 'Ramen'],
-                        ['Marugame Udon', 'Building A, 3rd floor', 'Udon and tempura'],
-                        ['Yayoi', 'Building B, 3rd floor', 'Teishoku set meals'],
-                        ['Gyukatsu Motomura', 'Building B, 3rd floor', 'Beef katsu'],
-                        ['Tokyo Tokyo', 'Building A, lower ground floor', 'Quick Japanese meals'],
+                        ['Ippudo', 'Mega Fashion Hall, 3rd floor', 'Hakata-style ramen', 'Ask the restaurant'],
+                        ['Mo-Mo-Paradise', 'Mega Fashion Hall, 3rd floor', 'All-you-can-eat shabu-shabu and sukiyaki', 'Ask the restaurant'],
+                        ['Hikiniku to Come', 'Mega Fashion Hall, 3rd floor', 'Hamburg steak with rice', 'Ask the restaurant'],
+                        ['Dohtonbori', 'Mega Fashion Hall, 3rd floor', 'Okonomiyaki', 'Ask the restaurant'],
+                        ['Botejyu', 'The Atrium, 3rd floor', 'Okonomiyaki and okosoba', '10 am to 10 pm'],
+                        ['Yabu', 'The Atrium, 2nd floor', 'Katsu', '10 am to 10 pm'],
+                        ['Genki Sushi', 'The Atrium, 2nd floor', 'Sushi', '10 am to 10 pm'],
+                        ['Ramen Nagi', 'Building A, 3rd floor', 'Ramen', '10 am to 10 pm'],
+                        ['Marugame Udon', 'Building A, 3rd floor', 'Udon and tempura', '10 am to 10 pm'],
+                        ['Komoro Soba', 'Building A, ground floor area', 'Soba, from a Tokyo chain', '10 am to 10 pm'],
+                        ['Tokyo Tokyo', 'Building A, lower ground floor', 'Quick Japanese meals', 'Ask the restaurant'],
+                        ['Yayoi', 'Building B, 3rd floor', 'Teishoku set meals', '10 am to 10 pm'],
+                        ['Gyukatsu Motomura', 'Building B, 3rd floor', 'Beef katsu', '10 am to 10 pm'],
                     ],
                 ],
             ],
@@ -294,7 +299,9 @@ return [
             'Is there a Japanese eat-all-you-can in Megamall?' => 'Yes. Mo-Mo-Paradise, on the 3rd floor of the Mega Fashion Hall, serves all-you-can-eat shabu-shabu and sukiyaki.',
             'Where is Yabu in SM Megamall?' => 'The mall lists it on the 2nd floor of The Atrium.',
             'Where is Gyukatsu Motomura in SM Megamall?' => 'It is on the 3rd floor of Building B. It opened in December 2026 as the first branch in the Philippines.',
-            'Which Japanese restaurants are in Megamall Building A?' => 'Ramen Nagi and Marugame Udon are on the 3rd floor of Building A, and Tokyo Tokyo is on its lower ground floor.',
+            'Which Japanese restaurants are in Megamall Building A?' => 'Ramen Nagi and Marugame Udon are on the 3rd floor of Building A, Komoro Soba is in the ground floor area and Tokyo Tokyo is on the lower ground floor.',
+            'Which Japanese restaurants are in Megamall Building B?' => 'Yayoi, for teishoku set meals, and Gyukatsu Motomura, for beef katsu, are on the 3rd floor of Building B.',
+            'Where can I eat sushi in SM Megamall?' => 'Genki Sushi is on the 2nd floor of The Atrium. The mall lists its hours as 10 am to 10 pm.',
         ],
     ],
 
@@ -658,7 +665,7 @@ return [
     ],
 
     'restaurant-in-megamall' => [
-        'changed' => '2026-12-27',
+        'changed' => '2026-12-31',
         'checked' => 'December 2026',
         'source' => 'Floors are from the mall\'s own pages, news reports and store directories of different dates. Tenants move, so check the mall directory when you arrive.',
         'nav' => 'Best picks',
@@ -699,7 +706,7 @@ return [
                         ['Yabu', 'Katsu', 'The Atrium, 2nd floor'],
                     ],
                 ],
-                'links' => ['japanese-restaurant-in-megamall' => 'All eleven Japanese restaurants in Megamall, by floor'],
+                'links' => ['japanese-restaurant-in-megamall' => 'Thirteen Japanese restaurants in Megamall, by floor'],
             ],
             [
                 'eyebrow' => 'New openings',
@@ -988,14 +995,35 @@ return [
     ],
 
     'restaurant-in-marquee-mall' => [
-        'changed' => '2026-12-27',
-        'source' => $mapped,
-        'nav' => 'Restaurants list',
+        'changed' => '2026-12-31',
+        'source' => 'Names are from OpenStreetMap and restaurant listings of different dates. Tenants and hours change, so check that a place is open before you go.',
+        'nav' => 'Ten to try',
         'link_label' => 'Restaurant in Marquee Mall: the list by food type',
         'link_from' => ['restaurant-in-angeles-pampanga', 'best-restaurant-in-angeles', 'best-restaurant-in-angeles-pampanga', 'restaurant-in-pampanga-angeles',
             'where-to-eat-angeles-city', 'restaurant-in-pampanga', 'where-to-eat-in-pampanga', 'where-to-eat-pampanga',
             'tourist-spots-in-angeles-pampanga', 'tourist-spots-in-pampanga'],
         'sections' => [[
+            'eyebrow' => 'Top 10 picks',
+            'heading' => 'Which restaurant in Marquee Mall should you choose?',
+            'intro' => 'For a restaurant in Marquee Mall, choose Ikabud for Kapampangan and Filipino food, Makimura Ramen Bar for ramen, Italianni\'s for pasta and TGI Fridays for American dishes. These ten in and around the mall are a starting list, in no order.',
+            'table' => [
+                'head' => ['Restaurant', 'Food', 'Good for', 'Where'],
+                'numbered' => true,
+                'rows' => [
+                    ['Ikabud', 'Filipino and Kapampangan', 'Local dishes to share', 'Ask at the directory'],
+                    ['Giligan\'s Island', 'Filipino', 'A group meal', 'Ask at the directory'],
+                    ['Gerry\'s Grill', 'Filipino grills', 'A group meal', 'Ask at the directory'],
+                    ['Makimura Ramen Bar', 'Ramen', 'A bowl on your own', 'Ask at the directory'],
+                    ['Red Kimono', 'Modern Japanese', 'A sit-down Japanese meal', 'Ask at the directory'],
+                    ['North Park', 'Chinese', 'Noodles and rice dishes', 'Ask at the directory'],
+                    ['Wangfu Chinese Café', 'Chinese', 'A simple Chinese meal', 'Ground floor, Space 1140. Listed for delivery from 10 am to 8:30 pm.'],
+                    ['Italianni\'s', 'Italian-American', 'Pasta and pizza to share', 'Ask at the directory'],
+                    ['TGI Fridays', 'American', 'Burgers and grills', 'Level 1, MarQuee Park'],
+                    ['Crabs & Crack', 'Seafood', 'Seafood with a group', 'Near the mall'],
+                ],
+            ],
+            'outro' => 'Most listings give the mall\'s hours as 10 am to 9 pm. Hours can be longer on weekends and holidays, and a restaurant may keep its own.',
+        ], [
             'eyebrow' => 'The list',
             'heading' => 'Marquee Mall Restaurants List',
             'intro' => 'Here is the list of restaurants mapped in and around Marquee Mall, Angeles City, by food type. For Filipino food there are Ikabud and Giligan\'s Island, for Japanese Makimura Ramen Bar and Red Kimono, for Chinese North Park and for American dishes TGI Fridays.',
@@ -1021,17 +1049,44 @@ return [
                 'restaurant-in-pampanga' => 'Restaurants in Pampanga, by town',
             ],
         ]],
+        'faq' => [
+            'Is there a Filipino restaurant in Marquee Mall?' => 'Yes. Ikabud serves Kapampangan and Filipino food, and Giligan\'s Island and Gerry\'s Grill are listed at the mall too.',
+            'What time does Marquee Mall open?' => 'Most listings say 10 am to 9 pm. Check with the mall before a holiday.',
+            'Where is TGI Fridays in Marquee Mall?' => 'It is listed on Level 1 of MarQuee Park, the outdoor side of the mall.',
+        ],
     ],
 
     'restaurant-in-sm-marikina' => [
-        'changed' => '2026-12-27',
-        'source' => $mapped,
-        'nav' => 'What to eat',
+        'changed' => '2026-12-31',
+        'checked' => 'December 2026',
+        'source' => 'Floors and hours are from the mall\'s own directory and food guides, and the other names from OpenStreetMap. Tenants and hours change, so check that a place is open before you go.',
+        'nav' => 'Ten to try',
         'link_label' => 'Restaurant in SM Marikina: where to eat at the mall',
         'link_from' => ['best-restaurant-in-marikina', 'best-restaurant-in-marikina-city', 'where-to-eat-in-marikina', 'where-to-eat-marikina', 'restaurant-in-lilac-marikina',
             'resort-in-marikina', 'restaurant-in-katipunan', 'restaurant-in-robinsons-metro-east', 'restaurant-in-eastwood', 'where-to-eat-cubao',
             'tourist-spots-in-marikina-metro-manila', 'tourist-spots-in-metro-manila'],
         'sections' => [[
+            'eyebrow' => 'Top 10 picks',
+            'heading' => 'Which restaurant in SM Marikina should you choose?',
+            'intro' => 'For a restaurant in SM Marikina, go to Vikings on the 2nd floor for a buffet, Max\'s or Kuya J on the ground floor for Filipino food, and Pepper Lunch or Tokyo Tokyo for a quick Japanese meal. These ten are a starting list, in no order.',
+            'table' => [
+                'head' => ['Restaurant', 'Food', 'Floor', 'Listed hours'],
+                'numbered' => true,
+                'rows' => [
+                    ['Vikings', 'Buffet', '2nd floor', 'Ask the restaurant'],
+                    ['Max\'s Restaurant', 'Filipino, fried chicken', 'Ground floor', '10 am to 9 pm'],
+                    ['Kuya J', 'Filipino', 'Ground floor', '10 am to 9 or 10 pm, by day'],
+                    ['Classic Savory', 'Fried chicken and Filipino-Chinese dishes', 'Ground floor', '10 am to 10 pm'],
+                    ['Tokyo Tokyo', 'Japanese rice meals', 'Ground floor', '11 am to 9 or 10 pm, by day'],
+                    ['Pepper Lunch', 'Japanese sizzling plates', 'Ground floor', 'Ask the restaurant'],
+                    ['Teriyaki Boy', 'Japanese', 'Ground floor', 'Ask the restaurant'],
+                    ['Jiang Nan Hotpot', 'Hotpot', 'Ground floor, New Hallway', 'Ask the restaurant'],
+                    ['Sbarro', 'Pizza and pasta', '2nd floor', '10 am to 9 or 10 pm, by day'],
+                    ['SM Foodcourt', 'Many quick stalls', '3rd floor', 'Mall hours'],
+                ],
+            ],
+            'outro' => 'The mall lists its hours as 10 am to 9 pm Monday to Thursday and 10 am to 10 pm Friday to Sunday.',
+        ], [
             'eyebrow' => 'By craving',
             'heading' => 'What restaurants are in SM Marikina?',
             'intro' => 'Restaurants in SM City Marikina include Vikings for a buffet, Gerry\'s Grill and Max\'s for Filipino food, Teriyaki Boy and Pepper Lunch for Japanese dishes, and Old Spaghetti House for pasta. The food court and the fast food counters are the quick choices.',
@@ -1044,10 +1099,45 @@ return [
             ],
             'links' => ['where-to-eat-marikina' => 'Where to eat in Marikina', 'restaurant-in-lilac-marikina' => 'Restaurants on Lilac Street, Marikina', 'restaurant-in-robinsons-metro-east' => 'Restaurants in Robinsons Metro East'],
         ]],
+        'faq' => [
+            'Is there a buffet in SM Marikina?' => 'Yes. Vikings is on the 2nd floor of SM City Marikina. Reserve for weekends and birthdays.',
+            'Is there a Filipino restaurant in SM Marikina?' => 'Yes. Max\'s and Kuya J are on the ground floor, and Gerry\'s Grill is also listed at the mall.',
+            'Where is the food court in SM Marikina?' => 'The SM Foodcourt is on the 3rd floor.',
+            'What time does SM Marikina open?' => 'The mall lists 10 am to 9 pm Monday to Thursday and 10 am to 10 pm Friday to Sunday. Holiday hours can differ.',
+        ],
+    ],
+
+    // the floors are from the mall's own directory
+    'restaurant-in-sm-calamba' => [
+        'changed' => '2026-12-31',
+        'checked' => 'December 2026',
+        'source' => 'Floors are from the mall\'s own directory. Tenants and hours change, so check that a place is open before you go.',
+        'nav' => 'By floor',
+        'lede' => 'Start with Max\'s or Botejyu on the 2nd floor, or Mesa, Giligan\'s or Hap Chan on the 3rd. The SM Foodcourt is on the 2nd floor.',
+        'sections' => [[
+            'eyebrow' => 'By floor',
+            'heading' => 'Which restaurant in SM Calamba should you choose?',
+            'intro' => 'For a restaurant in SM Calamba, choose Mesa, Giligan\'s or Max\'s for Filipino food, Hap Chan for Chinese and Botejyu for Japanese. They are on the 2nd and 3rd floors of the Main Building. For a quick meal, go to the SM Foodcourt on the 2nd floor. The list is in no order.',
+            'table' => [
+                'head' => ['Restaurant', 'Food', 'Floor'],
+                'rows' => [
+                    ['Max\'s Restaurant', 'Filipino, fried chicken', '2nd floor'],
+                    ['Botejyu', 'Japanese', '2nd floor'],
+                    ['SM Foodcourt', 'Many quick stalls', '2nd floor'],
+                    ['Siomai House', 'Siomai and quick meals', '2nd floor'],
+                    ['Mesa', 'Modern Filipino', '3rd floor'],
+                    ['Giligan\'s', 'Filipino', '3rd floor'],
+                    ['Hap Chan', 'Chinese', '3rd floor'],
+                    ['Chooks', 'Roast chicken', '3rd floor'],
+                    ['Kenny Rogers', 'Roast chicken', 'Ask at the directory'],
+                ],
+            ],
+            'outro' => 'The mall lists Giligan\'s, Kenny Rogers and Jollibee as open from 10 am to 10 pm.',
+        ]],
     ],
 
     'restaurant-in-gateway-cubao' => [
-        'changed' => '2026-12-27',
+        'changed' => '2026-12-31',
         'checked' => 'December 2026',
         'source' => 'Floors are from restaurant directories and food guides of different dates. Tenants move, so check the mall directory when you arrive.',
         'nav' => 'Ten to try',
@@ -1074,6 +1164,7 @@ return [
                         ['Gloria Maris', 'Chinese food', 'Gateway Mall 1, Level 4'],
                     ],
                 ],
+                'outro' => 'Both malls are open from 10 am to 9 pm Sunday to Thursday and 10 am to 10 pm Friday and Saturday, the hours Araneta City announced in June 2026. Some restaurants close later: Hokkaido Ramen Santouka lists 10 am to 10 pm Monday to Thursday and until 11 pm Friday to Sunday.',
             ],
             [
                 'eyebrow' => 'Gateway Mall 2',
@@ -1151,11 +1242,12 @@ return [
         'faq' => [
             'Is there a Filipino restaurant in Gateway Cubao?' => 'Yes. Manam is on the ground floor of Gateway Mall 2 and Max\'s is on the ground floor of Gateway Mall 1.',
             'Where is the food court in Gateway Cubao?' => 'Food Express is on Level 3 of Gateway Mall 1. World Kitchens, a food hall, is on Level 4 of Gateway Mall 2.',
+            'What time does Gateway Mall in Cubao open?' => 'Gateway Mall 1 and 2 open at 10 am. They close at 9 pm Sunday to Thursday and at 10 pm on Friday and Saturday. Holiday hours can differ.',
         ],
     ],
 
     'restaurant-in-glorietta-4' => [
-        'changed' => '2026-12-27',
+        'changed' => '2026-12-31',
         'checked' => 'December 2026',
         'source' => 'Floors are from restaurant directories, news reports and food guides of different dates. Tenants move, so check the mall directory when you arrive.',
         'nav' => 'List by floor',
@@ -1183,6 +1275,7 @@ return [
                         ['Sbarro', 'Pizza and pasta', 'Level 3'],
                     ],
                 ],
+                'outro' => 'Cibo is listed as open from 10 am to 9 pm Sunday to Thursday and until 10 pm on Friday and Saturday. Food Choices, the food court, is listed from 10 am to 9 pm on weekdays. Ask the other restaurants for their hours.',
             ],
             [
                 'eyebrow' => 'By budget',
@@ -1197,6 +1290,7 @@ return [
             ],
         ],
         'faq' => [
+            'What is new in Glorietta 4?' => 'Bread Ahead, a bakery from London, announced a Glorietta 4 branch for November 2026, open daily from 7 am.',
             'Where is the food court in Glorietta 4?' => 'Food Choices is on the third floor of Glorietta 4.',
             'Is there an eat-all-you-can restaurant in Glorietta 4?' => 'Yes. Fogo de Chão serves unlimited grilled meats carved at the table, with a salad and sides table. It opened on the ground floor in August 2025.',
         ],
@@ -1675,7 +1769,7 @@ return [
     ],
 
     'tourist-spots-in-tingloy-batangas' => [
-        'changed' => '2026-12-29',
+        'changed' => '2026-12-31',
         'source' => 'Boat times change with the season and the weather. Ask at the port before you travel.',
         'nav' => 'How to get there',
         'replaces_getting' => true,
@@ -1687,9 +1781,10 @@ return [
         'facts_heading' => 'Quick Facts About Tingloy, Batangas',
         'facts' => [
             'From Manila' => 'About 3.5 to 4.5 hours: bus to Batangas City, jeepney to Anilao Port, then a boat',
-            'Best time to go' => 'December to April, on a weekday',
-            'Top 3 spots' => 'Masasa Beach, Sombrero Island and Mag-asawang Bato',
+            'Boats from Anilao' => '7, 9 and 11 AM, 1, 3 and 5 PM, as listed in April 2026',
             'Last boat back' => '4 PM as of April 2026',
+            'Top 3 spots' => 'Masasa Beach, Sombrero Island and Mag-asawang Bato',
+            'Best time to go' => 'December to April, on a weekday',
             'Fees' => 'Environmental and terminal fees at the ports, and a trash bond you get back',
             'One-day budget' => 'Plan for the bus, jeepney, boat both ways, tricycle, port fees and food. Island hopping is extra.',
         ],
@@ -1704,6 +1799,17 @@ return [
             'Batalang Bato Fish Sanctuary' => ['Ask the tourism office. You need permission to dive or snorkel.', 'Arrange it with the municipal tourism office or your homestay.'],
         ],
         'sections' => [
+            [
+                'eyebrow' => 'Getting there',
+                'heading' => 'How to get to Tingloy from Anilao',
+                'intro' => 'To get to Tingloy, Batangas from Anilao, take a Montenegro Lines boat from Anilao Port in Mabini to Tingloy Port. The crossing takes about 45 minutes to 1 hour, and there are several trips a day. In the habagat months the boats leave from Talaga Port instead.',
+                'items' => [
+                    ['name' => 'From Manila to Anilao Port', 'where' => 'About 3 to 4 hours', 'text' => 'Take a bus to the Batangas City Grand Terminal, about 2 to 3 hours, then a jeepney to Anilao Port in Mabini, about 40 minutes to an hour.'],
+                    ['name' => 'By boat to Tingloy Port', 'where' => 'About 45 minutes to 1 hour', 'text' => 'Boats often leave only when full, so come early. The last trip back to the mainland left Tingloy at 4 PM as of April 2026.'],
+                    ['name' => 'From Tingloy Port to Masasa Beach', 'where' => 'Tricycle or habal-habal', 'text' => 'Sign the logbook at the tricycle terminal for a ride to your homestay or to the Masasa jump-off, then walk down to the beach. Habal-habal also run toward the beach.'],
+                ],
+                'outro' => 'From Manila, allow about 3.5 to 4.5 hours in total.',
+            ],
             [
                 'eyebrow' => 'What to do',
                 'heading' => 'Things to do in Tingloy, Batangas',
@@ -1725,18 +1831,25 @@ return [
                 ],
             ],
             [
-                'eyebrow' => 'Getting there',
-                'heading' => 'How to get to Tingloy from Anilao',
-                'intro' => 'To get to Tingloy, Batangas from Anilao, take a Montenegro Lines boat from Anilao Port in Mabini to Tingloy Port. The crossing takes about 45 minutes to 1 hour, and there are several trips a day. In the habagat months the boats leave from Talaga Port instead.',
-                'items' => [
-                    ['name' => 'From Manila to Anilao Port', 'where' => 'About 3 to 4 hours', 'text' => 'Take a bus to the Batangas City Grand Terminal, about 2 to 3 hours, then a jeepney to Anilao Port in Mabini, about 40 minutes to an hour.'],
-                    ['name' => 'By boat to Tingloy Port', 'where' => 'About 45 minutes to 1 hour', 'text' => 'Boats often leave only when full, so come early. The last trip back to the mainland left Tingloy at 4 PM as of April 2026.'],
-                    ['name' => 'From Tingloy Port to Masasa Beach', 'where' => 'Tricycle or habal-habal', 'text' => 'Sign the logbook at the tricycle terminal for a ride to your homestay or to the Masasa jump-off, then walk down to the beach. Habal-habal also run toward the beach.'],
+                'eyebrow' => 'Day trip',
+                'heading' => 'Can you visit Tingloy, Batangas in one day?',
+                'intro' => 'Yes, if you take the 7 AM boat from Anilao Port and the 4 PM boat back. That leaves most of the day for Masasa Beach. Leave Manila before 3 AM. The times are from travel guides updated in 2026, so ask at the port before you cross.',
+                'table' => [
+                    'head' => ['Time', 'What to do'],
+                    'rows' => [
+                        ['Before 3 AM', 'Leave Manila for Batangas City, then ride to Anilao Port in Mabini'],
+                        ['7 AM', 'Take the boat to Tingloy Port, about 45 minutes to 1 hour'],
+                        ['8 AM', 'Ride a tricycle to the Masasa jump-off and walk down to the beach'],
+                        ['9 AM to 2 PM', 'Swim at Masasa Beach, or hire a boat to snorkel at Sombrero Island, then have lunch'],
+                        ['3 PM', 'Ride back to Tingloy Port and wait for the boat'],
+                        ['4 PM', 'Take the last listed boat to Anilao'],
+                    ],
                 ],
-                'outro' => 'From Manila, allow about 3.5 to 4.5 hours in total.',
+                'outro' => 'Boats back to Anilao were listed at 6, 8 and 10 AM, 12 noon, 1:30 PM and 4 PM. Older guides give an earlier last trip, so confirm it with the crew when you arrive.',
             ],
         ],
         'faq' => [
+            'What time is the boat from Anilao to Tingloy?' => 'Travel guides updated in 2026 list boats from Anilao Port at 7, 9 and 11 AM and at 1, 3 and 5 PM. Times change with the weather and the season, so ask at the port.',
             'How long is the boat ride from Anilao to Tingloy?' => 'About 45 minutes to 1 hour from Anilao Port to Tingloy Port.',
         ],
     ],
@@ -2238,13 +2351,34 @@ return [
     ],
 
     'restaurant-in-vermosa' => [
-        'changed' => '2026-12-23',
+        'changed' => '2026-12-31',
         'checked' => 'December 2026',
-        'nav' => 'Inside the mall',
+        'nav' => 'Ten to try',
         'link_label' => 'Restaurant in Vermosa: where to eat, by building',
         'link_from' => ['restaurant-in-vermosa-cavite', 'restaurant-in-imus', 'restaurant-in-cavite', 'restaurant-in-dasmarinas-cavite', 'restaurant-in-evia',
             'restaurant-in-evia-mall', 'restaurant-in-dasma', 'restaurant-in-sm-dasma', 'restaurant-in-alabang', 'restaurant-in-tagaytay', 'tourist-spots-in-cavite'],
         'sections' => [
+            [
+                'eyebrow' => 'Top 10 picks',
+                'heading' => 'Which restaurant in Vermosa should you choose?',
+                'intro' => 'For a restaurant in Vermosa, choose Mesa or Siklab+ for Filipino food, Texas Roadhouse for steak, Ramen Nagi for ramen and The Morning After for coffee and breakfast. All ten here are listed at Ayala Malls Vermosa in Imus, Cavite. The list is in no order.',
+                'table' => [
+                    'head' => ['Restaurant', 'Food', 'Where in the mall', 'Listed hours'],
+                    'numbered' => true,
+                    'rows' => [
+                        ['Texas Roadhouse', 'Steak and ribs', 'Building E, ground floor', 'Monday to Thursday 11 am to 9 pm, Friday to Sunday from 10 am'],
+                        ['Mesa', 'Filipino', 'Building B', 'Ask the restaurant'],
+                        ['Siklab+', 'Filipino', 'Building D, ground floor', 'Daily, 10 am to 9 pm'],
+                        ['Gerry\'s Grill', 'Filipino grills', 'Ask at the directory', 'Ask the restaurant'],
+                        ['Ramen Nagi', 'Ramen', 'Ground floor, units F-12 and F-17', 'Daily, about 10 am to 10 pm'],
+                        ['Denny\'s', 'American diner', 'Building E, ground floor', 'Ask the restaurant'],
+                        ['Modern Shang', 'Chinese', 'Building E, ground floor', 'Ask the restaurant'],
+                        ['Italianni\'s', 'Italian-American', 'Ask at the directory', 'Ask the restaurant'],
+                        ['Romantic Baboy', 'Korean grill', 'Ask at the directory', 'Ask the restaurant'],
+                        ['The Morning After', 'Café', 'Central Park', 'Weekdays 8 am to 10 pm, weekends from 7 am'],
+                    ],
+                ],
+            ],
             [
                 'eyebrow' => 'Finding your way',
                 'heading' => 'Where are the restaurants in Ayala Malls Vermosa?',
@@ -2260,19 +2394,40 @@ return [
         ],
         'faq' => [
             'How do I get to Ayala Malls Vermosa?' => 'By car, take the Muntinlupa-Cavite Expressway (MCX) to Daang Hari Road. Buses also run between Vermosa and One Ayala in Makati. Check the current schedule before you go.',
+            'Is there a Filipino restaurant in Vermosa?' => 'Yes. Mesa is in Building B and Siklab+ is on the ground floor of Building D. Gerry\'s Grill is also listed at the mall.',
             'Is Vermosa in Cavite?' => 'Yes. Ayala Malls Vermosa is on Daang Hari Road in Imus, Cavite.',
         ],
     ],
 
-    'tourist-spots-in-quirino' => [
-        'changed' => '2026-12-29',
+    'tourist-spots-in-san-juan-metro-manila' => [
+        'changed' => '2026-12-31',
         'nav' => 'Quick answer',
+        'source' => 'Museum hours can change, so check before you go.',
+        'lede' => 'Start at the Pinaglabanan Shrine and its two museums, then see the Santuario del Santo Cristo and shop in Greenhills. Half a day is enough for the history stops.',
+        'sections' => [
+            [
+                'eyebrow' => 'Quick answer',
+                'heading' => 'What are the best tourist spots in San Juan, Metro Manila?',
+                'intro' => 'The tourist spots to see first in San Juan, Metro Manila are the Pinaglabanan Shrine, the Museo El Deposito beside it and the Santuario del Santo Cristo. Half a day covers all three. Take the LRT-2 to J. Ruiz station, then a jeepney or tricycle to the shrine.',
+                'items' => [
+                    ['name' => 'Pinaglabanan Shrine', 'where' => 'N. Domingo Street', 'text' => 'The memorial park of the Battle of San Juan del Monte on August 30, 1896, with the Museo ng Katipunan inside.', 'map' => 'Pinaglabanan Shrine, San Juan, Metro Manila'],
+                    ['name' => 'Museo El Deposito', 'where' => 'Pinaglabanan Shrine', 'text' => 'A museum on top of the old underground reservoir that supplied Manila with water.', 'map' => 'Museo El Deposito, San Juan, Metro Manila'],
+                    ['name' => 'Santuario del Santo Cristo', 'where' => 'F. Blumentritt Street', 'text' => 'A Dominican church founded in the early 1600s and rebuilt more than once. The present building was begun in 1963.', 'map' => 'Santuario del Santo Cristo, San Juan, Metro Manila'],
+                ],
+            ],
+        ],
+    ],
+
+    'tourist-spots-in-quirino' => [
+        'changed' => '2026-12-31',
+        'nav' => 'Quick answer',
+        'lede' => 'This guide covers Quirino province in Cagayan Valley. Start with the Aglipay Caves, Governor\'s Rapids and the Siitan River.',
         'source' => 'Travel times are estimates. The caves and river trips need a guide.',
         'sections' => [
             [
                 'eyebrow' => 'Quick answer',
                 'heading' => 'What are the best tourist spots in Quirino?',
-                'intro' => 'The three tourist spots to see first in Quirino are the Aglipay Caves, Governor\'s Rapids in Maddela and the Siitan River in Nagtipunan. The bus from Manila takes about 8 to 10 hours. Plan two full days, and go from February to May, when the rivers are clear.',
+                'intro' => 'The three tourist spots to see first in Quirino province are the Aglipay Caves, Governor\'s Rapids in Maddela and the Siitan River in Nagtipunan. The bus from Manila takes about 8 to 10 hours. Plan two full days, and go from February to May, when the rivers are clear.',
                 'photos' => [
                     ['src' => '/storage/rg-media/places/quirino-provincial-museum-cabarroguis.jpg', 'alt' => 'The Quirino Provincial Museum in Cabarroguis, the capital of Quirino',
                         'credit' => 'Photo: Ralff Nestor Nacor, Wikimedia Commons (CC BY-SA 4.0)', 'credit_url' => 'https://commons.wikimedia.org/wiki/File:Quirino_Province_Museum_%26_Library,_Jun_2026_(1).jpg'],

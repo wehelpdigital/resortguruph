@@ -73,6 +73,15 @@
 
     .pk-hero--xl .pk-hero__inner { min-height: 34rem; }
     @media (min-width: 1024px) { .pk-hero--xl .pk-hero__inner { min-height: min(46rem, calc(100vh - 2rem)); padding-bottom: 5.5rem; } }
+    /* 'compact': on phones the hero is only as tall as its text, so the page's answer starts on the first screen */
+    @media (max-width: 767px) {
+        .pk-hero--compact .pk-hero__inner { min-height: 0; padding-top: .75rem; padding-bottom: 1.75rem; }
+        .pk-hero--compact .pk-hero__body { padding-top: 1rem; }
+        .pk-hero--compact .pk-h1 { margin-top: .7rem; font-size: 1.85rem; }
+        .pk-hero--compact .pk-lede { margin-top: .7rem; line-height: 1.5; }
+        .pk-hero--compact .pk-chips { margin-top: .9rem; }
+        .pk-hero--compact .pk-actions { margin-top: 1rem; }
+    }
     .pk-hero__thumbs { display: none; }
     @media (min-width: 900px) {
         .pk-hero__thumbs { display: flex; gap: .5rem; position: absolute; right: 2rem; bottom: 3.4rem; }

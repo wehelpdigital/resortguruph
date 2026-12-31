@@ -6,6 +6,7 @@
        chips   [['icon' => star|pin|calendar|clock|user|book|tag|sun|chat, 'text' => '', 'sun' => bool]]
        actions [['label','url','style' => coral|glass|white]]
        size    lg|md|sm|xl     center  bool     thumbs  bool (photo thumbnails instead of dots)
+       compact bool                                             phones: no taller than its text
        kickerAttrs / titleAttrs  raw attribute strings (live editor hooks)
        extra                    extra HTML under the actions --}}
 @php
@@ -34,7 +35,7 @@
     $src = fn ($u) => preg_match('#^(https?:)?//|^/|^data:#', $u) ? (preg_replace('~^https?://[^/]+(/storage/.*)$~i', '$1', $u) ?: $u) : '/' . ltrim($u, '/');
 @endphp
 @section('header_overlay', '1')
-<section class="pk-hero pk-hero--{{ $size }} {{ $plain ? 'pk-hero--plain' : '' }} {{ !empty($center) ? 'pk-hero--center' : '' }}" @if(count($slides) > 1) data-pk-slides @endif>
+<section class="pk-hero pk-hero--{{ $size }} {{ $plain ? 'pk-hero--plain' : '' }} {{ !empty($center) ? 'pk-hero--center' : '' }} {{ !empty($compact) ? 'pk-hero--compact' : '' }}" @if(count($slides) > 1) data-pk-slides @endif>
     @unless($plain)
         <div class="pk-hero__media" aria-hidden="true">
             @foreach(array_slice($slides, 0, 6) as $i => $s)

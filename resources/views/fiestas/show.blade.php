@@ -18,6 +18,8 @@
     'kicker' => $fiesta->regionLabel() . ($place ? ' · ' . $place : ''),
     'title' => $fiesta->h1 ?: $fiesta->name,
     'lede' => $fiesta->summary,
+    // the pages with a short answer about the dates below: it starts on a phone's first screen
+    'compact' => in_array($fiesta->slug, ['ati-atihan', 'dinengdeng-festival'], true),
     'chips' => [
         ['icon' => 'calendar', 'sun' => true, 'text' => $fiesta->date_label ?: $fiesta->monthLabel()],
         ['icon' => 'pin', 'text' => $place],
@@ -47,6 +49,27 @@
                         <li><strong>Last edition:</strong> In 2026 the street dance was on February 28, the float parade on March 1, and Session Road in Bloom from March 2 to 8</li>
                         <li><strong>Before you book:</strong> Check the parade dates with the Baguio Flower Festival Foundation, and plan the rest of the trip with our guide to <a href="{{ url('/tourist-spots-in-baguio') }}" class="font-bold text-brand-700 underline">tourist spots in Baguio City</a></li>
                     </ul>
+                </section>
+            @endif
+            @if($fiesta->slug === 'ati-atihan')
+                {{-- the short answer; put the official program in once Kalibo has published it --}}
+                <section class="pk-card pk-card--sand sm:p-6 mb-8">
+                    <h2 class="pk-h2 !text-2xl sm:!text-3xl !mt-0 !mb-0">When is the Ati-Atihan Festival in 2027?</h2>
+                    <p class="text-slate-700 text-lg leading-relaxed mt-3">The Ati-Atihan Festival is held in Kalibo, Aklan, and its main day is the third Sunday of January. In 2027 that is Sunday, January 17, with the biggest crowds expected that weekend. We had not found the official program from Kalibo when we checked in December 2026.</p>
+                    <ul class="mt-3 space-y-3 text-slate-700">
+                        <li><strong>Schedule:</strong> The street dancing builds up over the week before. The main Sunday has the High Mass and the procession of Santo Niño images</li>
+                        <li><strong>Where:</strong> Pastrana Park, Kalibo Cathedral and the streets around them, in the center of Kalibo</li>
+                        <li><strong>By plane:</strong> Fly to Kalibo International Airport, about 10 minutes by road from the plaza</li>
+                        <li><strong>From Boracay:</strong> Take the boat to Caticlan, then a van or bus to Kalibo, about 1.5 to 2 hours</li>
+                        <li><strong>Before you book:</strong> Check the program with the Municipality of Kalibo, and reserve a room early, because the town fills up</li>
+                    </ul>
+                </section>
+            @endif
+            @if($fiesta->slug === 'dinengdeng-festival')
+                {{-- the short answer; put the 2027 dates in once Agoo has published them --}}
+                <section class="pk-card pk-card--sand sm:p-6 mb-8">
+                    <h2 class="pk-h2 !text-2xl sm:!text-3xl !mt-0 !mb-0">When is the Dinengdeng Festival?</h2>
+                    <p class="text-slate-700 text-lg leading-relaxed mt-3">The Dinengdeng Festival is held in Agoo, La Union every year from late April to early May, and the cook-off has fallen on May 1. In 2026 it ran from April 30 to May 4. We had not found the 2027 dates when we checked in December 2026, so ask the Agoo municipal office before you book.</p>
                 </section>
             @endif
             <div class="prose prose-slate prose-lg max-w-none text-slate-700 leading-relaxed rg-fiesta-prose">

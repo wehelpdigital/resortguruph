@@ -67,7 +67,19 @@ return [
         'changed' => '2026-12-31',
     ],
 
+    // 2027 is written out here too: the answer on the page is about that edition
+    'fiestas/ati-atihan' => [
+        'from_like' => '~^$|\bAti-Atihan\b~i',
+        'title' => 'Ati-Atihan Festival 2027 in Kalibo: Dates and How to Go',
+        'description' => 'When the Ati-Atihan Festival is in January 2027, where it happens in Kalibo, Aklan, how to get there by plane or from Boracay, and what to see.',
+        'changed' => '2026-12-31',
+    ],
+    'fiestas/dinengdeng-festival' => ['changed' => '2026-12-31'],
+
     // ---- blog posts ----
+    // the link to the main Ati-Atihan page (resources/views/blog/show.blade.php): only the day it changed
+    'blog/ati-atihan-kalibo-january-festival' => ['changed' => '2026-12-31'],
+    'blog/boracay-ati-atihan-kalibo-january-combo' => ['changed' => '2026-12-31'],
     'blog/tourist-spots-in-pangasinan-philippines' => [
         'from_like' => '~^$|^Tourist Spots in Pangasinan\b~i',
         'title' => 'Tourist Spots in Pangasinan, Philippines: Where to Go',
@@ -179,8 +191,8 @@ return [
     'restaurant-in-sm-marikina' => [
         'from_like' => '~^$|\bSM (City )?Marikina\b~i',
         'title' => 'SM Marikina Restaurants List {year}: 20 Places to Eat',
-        'description' => "20 places to eat in and around SM City Marikina: Vikings, Gerry's Grill, Max's, Teriyaki Boy, Pepper Lunch, cafés and fast food, each with a map link.",
-        'changed' => '2026-12-27',
+        'description' => "Ten places to start with in SM City Marikina and the floor of each: Vikings, Max's, Kuya J, Pepper Lunch and more, then the full list with map links.",
+        'changed' => '2026-12-31',
     ],
     'restaurant-in-sm-north' => [
         'from_like' => '~^$|\bSM North\b~i',
@@ -228,8 +240,8 @@ return [
     ],
     'japanese-restaurant-in-megamall' => [
         'from_like' => '~^$|^Japanese Restaurants? in (SM )?Megamall\b~i',
-        'title' => 'Megamall Japanese Restaurant List {year}: 11 Places by Floor',
-        'description' => 'Eleven Japanese restaurants in SM Megamall with the building and floor of each: ramen, katsu, udon, okonomiyaki and hotpot, plus the newest openings.',
+        'title' => 'Japanese Restaurants in SM Megamall (Updated {year})',
+        'description' => 'Thirteen Japanese restaurants in SM Megamall with the building and floor of each: ramen, katsu, udon, okonomiyaki and hotpot, plus the newest openings.',
         'h1_like' => '~^(Where to Find a Good )?Japanese Restaurants? in (SM )?Megamall\b~i',
         'h1' => 'Japanese Restaurant in Megamall: Where to Eat by Floor',
         'changed' => '2026-12-27',
@@ -335,7 +347,7 @@ return [
     ],
     'restaurant-in-glorietta-4' => [
         'from_like' => '~^$|^(Restaurants? in Glorietta 4|Glorietta 4 Restaurants?)\b~i',
-        'title' => 'Restaurants in Glorietta 4: Where to Eat by Floor, {year}',
+        'title' => 'Restaurants in Glorietta 4 ({year}): Full List by Floor',
         'description' => "Restaurants in Glorietta 4, Makati by floor: Fogo de Chão, Texas Roadhouse, Italianni's, Manam and Cibo, plus quick meals on Level 3 and map links.",
         'h1_like' => '~^((Where to Find (a )?Good )?Restaurants? in Glorietta 4|Glorietta 4 Restaurants?)\b~i',
         'h1' => 'Restaurants in Glorietta 4: Where to Eat by Floor',
@@ -375,7 +387,7 @@ return [
     ],
     'tourist-spots-in-tingloy-batangas' => [
         'from_like' => $townFirst('Tingloy, Batangas'),
-        'title' => 'Tourist Spots in Tingloy, Batangas {year}: {n} Places to Visit',
+        'title' => 'Tingloy, Batangas {year}: Beaches, Boat from Anilao and Fees',
         'description' => 'Masasa Beach, Sombrero Island and Mag-asawang Bato: where to go in Tingloy, Batangas. Fees, the boat from Anilao, the last trip back and how to get there.',
         'changed' => '2026-12-29',
     ],

@@ -244,7 +244,9 @@
     'crumbs' => $crumbs,
     'kicker' => $kicker,
     'title' => $h1Display,
-    'lede' => $hero['lede'] ?? '',
+    // a guide with a 'lede' in database/data/guide_extras.php answers its question in the first screen
+    'lede' => $extras['lede'] ?? ($hero['lede'] ?? ''),
+    'compact' => !empty($extras['lede']),
     'chips' => [
         ['icon' => 'star', 'sun' => true, 'text' => $score !== null ? number_format($score, 1) . ' · ' . $verdict : ''],
         // town guides name the province too ("Mahatao, Batanes"), as their search does

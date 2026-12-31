@@ -1,9 +1,10 @@
 <?php
 // A short answer above the text of a blog post (resources/views/blog/show.blade.php). Key: the post's slug.
 // Fares in pesos only when the owner asks for them: an approximate range, with the month it was checked. The day it was written goes in database/data/page_links.php ('changed'), for the sitemap.
-// 'photo' (optional): src, alt, credit, credit_url.
+// 'photo' (optional): src, alt, credit, credit_url. 'lede' (optional): the answer in a line or two, shown under the title instead of the post's subtitle.
 return [
     'baguio-to-sagada-bus-gl-trans-honest-guide' => [
+        'lede' => 'GL Trans buses to Sagada leave the Dangwa terminal in Baguio from about 6 am to 1 pm. The trip takes about 5 to 6 hours.',
         'heading' => 'Baguio to Sagada by bus: the short answer',
         'text' => 'The GL Trans bus from Baguio to Sagada leaves from the Dangwa terminal in the Magsaysay area and takes about five to six hours on the Halsema Highway. Buses leave from early in the morning until about 1 pm. Expect to pay roughly 330 to 450 pesos one way.',
         'photo' => [

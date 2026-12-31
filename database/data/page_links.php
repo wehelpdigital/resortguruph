@@ -207,7 +207,7 @@ return [
     'fiestas/rambak-ni-mannalon' => $apayao,
 
     'tourist-spots-in-tingloy-batangas' => [
-        'changed' => '2026-12-23',
+        'changed' => '2026-12-31',
         'links' => [
             'resort-in-nasugbu-batangas' => 'Resorts in Nasugbu, Batangas',
             'resort-in-batangas' => 'Resorts in Batangas, by town',

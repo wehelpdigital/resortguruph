@@ -19,6 +19,12 @@
     $tags = array_values(array_filter(array_map('trim', preg_split('/[,;]/', (string) $post->tags))));
     $published = $post->published_at ? \Carbon\Carbon::parse($post->published_at) : null;
     $comments = isset($comments) ? $comments : collect();
+    // a short answer first, for posts that have one (database/data/blog_answers.php)
+    $answer = (require database_path('data/blog_answers.php'))[$post->slug] ?? null;
+    // posts about the Ati-Atihan, or comparing Sinulog with another festival, point to the main Ati-Atihan page
+    $atiPost = preg_match('~\bati[- ]?atihan\b~i', $post->title . ' ' . $post->slug)
+        || (preg_match('~\bsinulog\b~i', (string) $post->title) && preg_match('~\b(vs|versus|compar\w*|differen\w*|dinagyang)\b~i', (string) $post->title));
+    $atiLink = $atiPost ? (\App\Support\GuideExtras::live(['fiestas/ati-atihan' => 'Ati-Atihan Festival 2027 guide'])[0] ?? null) : null;
 @endphp
 
 @include('partials.page-hero', [
@@ -32,7 +38,8 @@
     'crumbs' => [['Home', url('/')], ['Blog', route('blog.index')], [\Illuminate\Support\Str::limit($post->title, 48), null]],
     'kicker' => $tags ? ucwords($tags[0]) : 'Travel story',
     'title' => $post->title,
-    'lede' => $post->subtitle ?: $post->excerpt,
+    'lede' => $answer['lede'] ?? ($post->subtitle ?: $post->excerpt),
+    'compact' => !empty($answer['lede']),
     'chips' => [
         ['icon' => 'user', 'text' => $author->name ?? ''],
         ['icon' => 'clock', 'text' => $readingMinutes . ' min read'],
@@ -46,8 +53,9 @@
 <div class="pk-wrap pt-10 pb-16 lg:pt-14">
     <div class="pk-grid pk-grid--narrow">
         <article class="pk-main pk-guide page-blog-post" data-pk-main>
-            {{-- a short answer first, for posts that have one (database/data/blog_answers.php) --}}
-            @php $answer = (require database_path('data/blog_answers.php'))[$post->slug] ?? null; @endphp
+            @if($atiLink)
+                <p class="pk-card pk-card--sand sm:p-6 mb-8 text-slate-700 text-lg">Going to Kalibo? See the dates, the place and how to get there in our <a href="{{ url($atiLink['slug']) }}" class="font-bold text-brand-700 underline">{{ $atiLink['label'] }}</a>.</p>
+            @endif
             @if($answer)
                 <section class="pk-card pk-card--sand sm:p-6 mb-8">
                     <h2 class="pk-h2 !text-2xl sm:!text-3xl !mt-0 !mb-0">{{ $answer['heading'] }}</h2>
