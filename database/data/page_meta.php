@@ -6,6 +6,7 @@
 // 'own_canonical': the page is its own canonical, whatever the database names (App\Models\RgSeoPage).
 // 'h1' + 'h1_from': the page's main heading and the stored headings it replaces (an entry may have only these).
 // Titles: 60 characters at most.Descriptions: 155 at most. Only say what the page has.
+// '{year}' in a title or h1 is the current year (App\Support\PageMeta::year). An entry without a description keeps the page's own.
 $fiesta = '~^$|: Dates(,| and) Highlights|\| Tourist Guide Ph$~i';
 // the seeded titles of a town guide ("Tourist Spots in Baras, Rizal: Things to Do and Eat")
 $town = fn (string $place) => '~^$|^Tourist Spots in ' . preg_quote($place, '~') . '(: Things to Do( and (Local Food|Eat))?)?( \| Tourist Guide Ph)?$~i';
@@ -50,35 +51,108 @@ return [
         'changed' => '2026-12-23',
     ],
 
+    'fiestas/maytinis' => [
+        'from_like' => $fiesta,
+        'title' => 'Maytinis in Kawit, Cavite: Christmas Eve Floats and Route',
+        'description' => 'Every December 24, biblical floats parade through Kawit, Cavite to St. Mary Magdalene church for midnight Mass. The route, where to stand and parking.',
+        'changed' => '2026-12-31',
+    ],
+    // 2027 is written out: the answer on the page (resources/views/fiestas/show.blade.php) is about that edition
+    'fiestas/panagbenga' => [
+        'from_like' => $fiesta,
+        'title' => 'Panagbenga Festival 2027 in Baguio: Dates, Parades and Tips',
+        'description' => "When Baguio's flower festival is in 2027, what to see at the street dance, the float parade and Session Road in Bloom, and when to book a room.",
+        'h1_like' => '~^$|^Panagbenga\b~i',
+        'h1' => 'Panagbenga Festival in Baguio',
+        'changed' => '2026-12-31',
+    ],
+
+    // ---- blog posts ----
+    'blog/tourist-spots-in-pangasinan-philippines' => [
+        'from_like' => '~^$|^Tourist Spots in Pangasinan\b~i',
+        'title' => 'Tourist Spots in Pangasinan, Philippines: Where to Go',
+        'changed' => '2026-12-31',
+    ],
+    'blog/hundred-islands' => [
+        'from_like' => '~^$|^Hundred Islands\b~i',
+        'title' => 'Hundred Islands Travel Guide: Lucap, Alaminos and Trip Tips',
+        'changed' => '2026-12-31',
+    ],
+    'blog/lgbt-friendly-philippines-couple-destinations' => [
+        'from_like' => '~^$|^LGBT-Friendly Philippines\b~i',
+        'title' => 'LGBT-Friendly Philippines: Best Destinations for Couples',
+        'description' => 'Where same-sex couples are most at ease in the Philippines: Manila, Cebu, Boracay, Panglao and El Nido, plus Pride events, hotel booking and PDA tips.',
+        'changed' => '2026-12-31',
+    ],
+
+    // ---- places to stay ----
+    'resort-in-gensan' => [
+        'from_like' => '~^$|^Resorts? in Gensan\b~i',
+        'title' => 'Resort in Gensan: 65 Hotels, Inns and Places to Stay',
+        'description' => 'Where to stay in General Santos City: hotels, inns and pension houses by area, from Bula to City Heights and Lagao, with map links and how to get there.',
+        'changed' => '2026-12-31',
+    ],
+
     // ---- restaurants at a mall ('from' is the title App\Support\KeywordPlaces writes, so the count here is the list's) ----
+    'restaurant-in-bf-homes' => [
+        'from_like' => '~^$|^(Restaurants? in BF Homes|BF Homes Restaurants?)\b~i',
+        'title' => 'Restaurant in BF Homes Parañaque {year}: 61 Places to Eat',
+        'description' => "Where to eat in BF Homes, Parañaque: Hana Japanese Cutlet, Thai Fusion, Balai Ilocos, Mensakaba Ramen, Lydia's Lechon and more, with map links.",
+        'changed' => '2026-12-31',
+    ],
+    'restaurant-in-don-antonio' => [
+        'from_like' => '~^$|^(Restaurants? in Don Antonio|Don Antonio Restaurants?)\b~i',
+        'title' => 'Restaurant in Don Antonio, Quezon City {year}: Where to Eat',
+        'description' => "39 places to eat around Don Antonio Heights, Quezon City: Mesa, Gerry's Grill, Hap Chan, JiangNan HotPot, Kanzen Sushi House and more, with map links.",
+        'changed' => '2026-12-31',
+    ],
+    'restaurant-in-sm-bacolod' => [
+        'from_like' => '~^$|\bSM (City )?Bacolod\b~i',
+        'title' => 'SM Bacolod Restaurants List {year}: 16 Places to Eat',
+        'description' => "16 places to eat in and around SM City Bacolod: Vikings, Bob's, Chicken Deli, L'Kaisei, Choobi-Choobi, Aida's and fast food, each with a map link.",
+        'changed' => '2026-12-31',
+    ],
+    'restaurant-in-waltermart-makati' => [
+        'from_like' => '~^$|\bWaltermart Makati\b~i',
+        'title' => 'Waltermart Makati Restaurants List {year}: 14 Places to Eat',
+        'description' => '14 places to eat in and around Waltermart Makati: Unakichi, Yokohama Meat Kitchen, Old Beijing, Sinangag Express, coffee shops and more, with map links.',
+        'changed' => '2026-12-31',
+    ],
+    // the list holds every kind of restaurant around the mall, so the title gives no count of Chinese ones
+    'chinese-restaurant-in-greenhills' => [
+        'from_like' => '~^$|^Chinese Restaurants? in Greenhills\b~i',
+        'title' => 'Chinese Restaurant in Greenhills {year}: Where to Eat',
+        'description' => 'Where to find Chinese food in and around Greenhills Mall: Lugang Café, Chow Dynasty, Classic Savory and other places to eat nearby, with map links.',
+        'changed' => '2026-12-31',
+    ],
     'restaurant-in-eton-centris' => [
         'from_like' => '~^Restaurant in Eton Centris( \d{4})?: (26 Places to Eat|Local Picks \| Tourist Guide Ph)$~i',
-        'title' => 'Eton Centris Restaurants 2026: 26 Places to Eat and Drink',
+        'title' => 'Eton Centris Restaurants List {year}: 26 Places to Eat',
         'description' => '26 restaurants and cafés in and around Eton Centris, Quezon City: Tong Yang, Romantic Baboy, Ramen Kuroda, Zubuchon and more, each with a map link.',
         'changed' => '2026-12-27',
     ],
     'restaurant-in-robinsons-galleria-south' => [
         'from_like' => '~^Restaurant in Robinsons Galleria South( \d{4})?(: 8 Places( to Eat)?| \| Tourist Guide Ph)$~i',
-        'title' => 'Restaurants in Robinsons Galleria South 2026: 8 Places',
+        'title' => 'Robinsons Galleria South Restaurants List {year}: 8 Places',
         'description' => "8 places to eat in and around Robinsons Galleria South in San Pedro, Laguna: Izakaya Yu Chan, The Cabin, Dexel's Ribs and Steaks and more, with map links.",
         'changed' => '2026-12-27',
     ],
     'restaurant-in-robinsons-metro-east' => [
         'from_like' => '~^Restaurant in Robinsons Metro East( \d{4})?(: 28 Places( to Eat)?| \| Tourist Guide Ph)$~i',
-        'title' => 'Robinsons Metro East Restaurants 2026: 28 Places to Eat',
+        'title' => 'Robinsons Metro East Restaurants List {year}: 28 Places',
         'description' => "28 places to eat in and around Robinsons Metro East: Mann Hann, Kim's Ramyun, Ersao, Army Navy, coffee shops and fast food, each with a map link.",
         'changed' => '2026-12-27',
     ],
 
     'restaurant-in-cubao-expo' => [
         'from_like' => '~^$|^Restaurants? in Cubao Expo( \d{4})?(: (\d+ Places to Eat|Local Picks|Local Food Picks|Where Locals Eat|Honest Picks))?( \| Tourist Guide Ph)?$~i',
-        'title' => 'Cubao Expo Restaurants 2026: Where to Eat In and Around It',
+        'title' => 'Cubao Expo Restaurants {year}: Where to Eat In and Around It',
         'description' => "Where to eat in and around Cubao Expo, Quezon City: Bellini's, Habanero Kitchen Bar, Miyagi Sushi, Chef's Garage, coffee shops and more, with map links.",
         'changed' => '2026-12-27',
     ],
     'restaurant-in-gateway-2' => [
         'from_like' => '~^$|^Restaurants? in Gateway (Mall )?2( \d{4})?(: (\d+ Places to Eat|Local Picks|Local Food Picks|Where Locals Eat|Honest Picks))?( \| Tourist Guide Ph)?$~i',
-        'title' => 'Gateway 2 Restaurants 2026: Where to Eat in Araneta City',
+        'title' => 'Gateway 2 Restaurants List {year}: Where to Eat in Cubao',
         'description' => 'Where to eat in and around Gateway Mall 2 in Cubao: Din Tai Fung, Tim Ho Wan, Manam, Mamou at Home, Cibo, cafés and fast food, each with a map link.',
         'changed' => '2026-12-27',
     ],
@@ -86,51 +160,50 @@ return [
     // the counts are the totals of the pages' lists (database/data/keyword_places)
     'restaurant-in-evia' => [
         'from_like' => '~^$|\bEvia\b~i',
-        'title' => 'Evia Lifestyle Center Restaurants 2026: 16 Places to Eat',
+        'title' => 'Evia Lifestyle Center Restaurants List {year}: 16 Places',
         'description' => "Evia restaurants in one list: 16 places to eat in and around Evia Lifestyle Center, from Racks and TGI Friday's to ramen and coffee, with map links.",
         'changed' => '2026-12-27',
     ],
     'restaurant-in-sm-dasma' => [
         'from_like' => '~^$|\bSM Dasma~i',
-        'title' => 'SM Dasma Restaurant List 2026: Top 10 and All 19 Places',
+        'title' => 'SM Dasma Restaurants List {year}: 19 Places and 10 Top Picks',
         'description' => "SM Dasma restaurant list: ten picks and what each is best for, then all 19 places in and around SM City Dasmariñas, from Max's to Yaki Mix, with map links.",
         'changed' => '2026-12-29',
     ],
     'restaurant-in-vermosa' => [
         'from_like' => '~^$|\bVermosa\b~i',
-        'title' => 'Restaurant in Vermosa 2026: 39 Places to Eat in Imus',
+        'title' => 'Vermosa Restaurants List {year}: 39 Places to Eat in Imus',
         'description' => "Restaurants in Ayala Malls Vermosa, Imus: Texas Roadhouse, Mesa, Ramen Nagi, Denny's, Gerry's Grill and more, with map links and the building of some.",
         'changed' => '2026-12-27',
     ],
     'restaurant-in-sm-marikina' => [
         'from_like' => '~^$|\bSM (City )?Marikina\b~i',
-        'title' => 'Restaurant in SM Marikina 2026: 20 Places to Eat',
+        'title' => 'SM Marikina Restaurants List {year}: 20 Places to Eat',
         'description' => "20 places to eat in and around SM City Marikina: Vikings, Gerry's Grill, Max's, Teriyaki Boy, Pepper Lunch, cafés and fast food, each with a map link.",
         'changed' => '2026-12-27',
     ],
     'restaurant-in-sm-north' => [
         'from_like' => '~^$|\bSM North\b~i',
-        'title' => 'SM North EDSA Restaurants 2026: 25 Places to Eat',
+        'title' => 'SM North EDSA Restaurants List {year}: 25 Places to Eat',
         'description' => '25 places to eat in and around SM North EDSA: Din Tai Fung, Mango Tree, Kuya J, Mann Hann, Lan Hot Pot Buffet, cafés and more, each with a map link.',
         'changed' => '2026-12-27',
     ],
 
     'restaurant-in-marquee-mall' => [
         'from_like' => '~^$|^Restaurants? in Marquee Mall\b~i',
-        'title' => 'Restaurant in Marquee Mall 2026: Where to Eat in Angeles',
+        'title' => 'Marquee Mall Restaurants List {year}: Where to Eat',
         'description' => "Where to eat in and around Marquee Mall, Angeles City: Ikabud, Giligan's Island, TGI Fridays, Makimura Ramen Bar and more, each with a map link.",
         'changed' => '2026-12-27',
     ],
     'restaurant-in-glorietta-2' => [
         'from_like' => '~^$|^(Restaurants? in Glorietta 2|Glorietta 2 Restaurants)\b~i',
-        'title' => 'Restaurant in Glorietta 2: Where to Eat in Makati, 2026',
+        'title' => 'Glorietta 2 Restaurants List {year}: Where to Eat in Makati',
         'description' => 'Where to eat in and around Glorietta, Makati: Manam, Tim Ho Wan, Genki Sushi, Hokkaido Ramen Santouka, Outback and more, each with a map link.',
         'changed' => '2026-12-27',
     ],
     'restaurant-in-sm-city-iloilo' => [
-        'from' => ['', 'SM City Iloilo Restaurants: Where to Eat and What to Order', 'Restaurant in SM City Iloilo: 33 Places to Eat',
-            'Restaurant in SM City Iloilo 2026: 33 Places to Eat', 'Restaurant in SM City Iloilo: Local Picks | Tourist Guide Ph'],
-        'title' => 'SM City Iloilo Restaurants 2026: Filipino, Ramen, Buffet',
+        'from_like' => '~^$|^SM City Iloilo Restaurants: Where to Eat and What to Order$|^Restaurant in SM City Iloilo( \d{4})?: (33 Places to Eat|Local Picks \| Tourist Guide Ph)$~i',
+        'title' => 'SM City Iloilo Restaurants List {year}: 33 Places to Eat',
         'description' => 'Where to eat in and around SM City Iloilo: Mesa, Vikings Luxury Buffet, Akamon Ramen Bar, Ribshack, Texas Roadhouse and more, each with a map link.',
         'changed' => '2026-12-27',
     ],
@@ -138,7 +211,7 @@ return [
     // ---- main guides ('h1_like': a pattern for the seeded headings the new one replaces) ----
     'restaurant-in-bgc' => [
         'from_like' => '~^$|^Restaurants? in BGC\b~i',
-        'title' => 'Best Restaurants in BGC (2026): Filipino, Japanese, Italian',
+        'title' => 'Best Restaurants in BGC ({year}): Filipino, Japanese, Italian',
         'description' => 'Ten restaurants to start with in BGC, Taguig, then Filipino, Japanese, Chinese and Italian places, buffets and 24-hour spots, with locations and hours.',
         'h1_like' => '~^(Where to Find a Good )?Restaurants? in BGC\b~i',
         // no comma in this heading: the guide reads "..., Name:" as the page's province
@@ -147,7 +220,7 @@ return [
     ],
     'restaurant-in-bgc-high-street' => [
         'from_like' => '~^$|^Restaurants? in BGC High Street\b~i',
-        'title' => 'Restaurant in BGC High Street 2026: Where to Eat by Building',
+        'title' => 'Restaurant in BGC High Street {year}: Where to Eat by Building',
         'description' => 'Restaurants in BGC High Street with the building and floor of each: Filipino, French, steak, dumplings, Japanese and a buffet, plus where to start.',
         'h1_like' => '~^(Where to Find a Good )?Restaurants? in BGC High Street\b~i',
         'h1' => 'Restaurant in BGC High Street: Where to Eat',
@@ -155,7 +228,7 @@ return [
     ],
     'japanese-restaurant-in-megamall' => [
         'from_like' => '~^$|^Japanese Restaurants? in (SM )?Megamall\b~i',
-        'title' => 'Megamall Japanese Restaurant List 2026: 11 Places by Floor',
+        'title' => 'Megamall Japanese Restaurant List {year}: 11 Places by Floor',
         'description' => 'Eleven Japanese restaurants in SM Megamall with the building and floor of each: ramen, katsu, udon, okonomiyaki and hotpot, plus the newest openings.',
         'h1_like' => '~^(Where to Find a Good )?Japanese Restaurants? in (SM )?Megamall\b~i',
         'h1' => 'Japanese Restaurant in Megamall: Where to Eat by Floor',
@@ -163,7 +236,7 @@ return [
     ],
     'buffet-restaurant-in-mall-of-asia' => [
         'from_like' => '~^$|^Buffet Restaurants? in (SM )?Mall of Asia\b~i',
-        'title' => 'Buffet Restaurant in Mall of Asia 2026: Eat All You Can',
+        'title' => 'Buffet Restaurant in Mall of Asia {year}: Eat All You Can',
         'description' => 'Buffets in SM Mall of Asia: Vikings, Four Seasons and Buffet 101 at SM By the Bay, with the building, style and usual lunch and dinner hours of each.',
         'h1_like' => '~^(Where to Find a Good )?Buffet Restaurants? in (SM )?Mall of Asia\b~i',
         'h1' => 'Buffet Restaurant in Mall of Asia: Where to Go',
@@ -171,7 +244,7 @@ return [
     ],
     'japanese-restaurant-in-mall-of-asia' => [
         'from_like' => '~^$|^Japanese Restaurants? in (SM )?Mall of Asia\b~i',
-        'title' => 'Japanese Restaurant in Mall of Asia 2026: 15 Places by Floor',
+        'title' => 'Japanese Restaurant in Mall of Asia {year}: 15 Places by Floor',
         'description' => 'Japanese restaurants in SM Mall of Asia with the wing or floor and what each is known for: ramen, sushi, tempura, katsu and grills, plus tips for groups.',
         'h1_like' => '~^(Where to Find a Good )?Japanese Restaurants? in (SM )?Mall of Asia\b~i',
         'h1' => 'Japanese Restaurant in Mall of Asia: Where to Eat by Floor',
@@ -179,7 +252,7 @@ return [
     ],
     'mall-of-asia-where-to-eat' => [
         'from_like' => '~^$|^(SM )?Mall of Asia Where to Eat\b~i',
-        'title' => 'Best Restaurants in Mall of Asia 2026: 10 Places to Start',
+        'title' => 'Best Restaurants in Mall of Asia {year}: 10 Places to Start',
         'description' => 'Ten restaurants to start with in SM Mall of Asia, then affordable meals, buffets, steak, seafood and the seaside, with where each one is in the mall.',
         'h1_like' => '~^(Where to Find a Good )?(SM )?Mall of Asia Where to Eat\b~i',
         'h1' => 'Best Restaurants in Mall of Asia: Where to Eat',
@@ -187,7 +260,7 @@ return [
     ],
     'japanese-restaurant-in-bgc' => [
         'from_like' => '~^$|^Japanese Restaurants? in BGC\b~i',
-        'title' => 'Japanese Restaurant in BGC 2026: 13 Places by Area',
+        'title' => 'Japanese Restaurant in BGC {year}: 13 Places by Area',
         'description' => 'Thirteen Japanese restaurants in BGC, Taguig with the building of each: ramen, udon, sushi, skewers and teppanyaki, plus budget and fine dining picks.',
         'h1_like' => '~^(Where to Find a Good )?Japanese Restaurants? in BGC\b~i',
         'h1' => 'Japanese Restaurant in BGC: Where to Eat by Area',
@@ -195,7 +268,7 @@ return [
     ],
     'restaurant-in-megamall' => [
         'from_like' => '~^$|^Restaurants? in (SM )?Megamall\b~i',
-        'title' => 'Best Restaurants in Megamall 2026: Japanese, Korean, Buffets',
+        'title' => 'Best Restaurants in Megamall {year}: Japanese, Korean, Buffets',
         'description' => 'Where to eat in SM Megamall: Filipino, Korean, Japanese and Chinese restaurants, a buffet, the new openings of 2026 and what is on each floor.',
         'h1_like' => '~^(Where to Find a Good )?Restaurants? in (SM )?Megamall\b~i',
         'h1' => 'Best Restaurants in Megamall: Where to Eat by Floor',
@@ -203,7 +276,7 @@ return [
     ],
     'restaurant-in-arcovia' => [
         'from_like' => '~^$|^Restaurants? in Arcovia\b~i',
-        'title' => 'Arcovia Restaurants 2026: Top 10 Places to Eat in Pasig',
+        'title' => 'Arcovia Restaurants {year}: Top 10 Places to Eat in Pasig',
         'description' => 'Ten Arcovia restaurants and what each is best for: steak, Italian, Filipino, Korean, seafood, udon and coffee, plus parking and C5 traffic tips.',
         'h1_like' => '~^(Where to Find a Good )?Restaurants? in Arcovia\b~i',
         'h1' => 'Arcovia Restaurants: Where to Eat in Arcovia City',
@@ -220,7 +293,7 @@ return [
 
     'where-to-eat-ayala-malls-manila-bay' => [
         'from_like' => '~^$|\bAyala Malls Manila Bay\b~i',
-        'title' => 'Ayala Malls Manila Bay Restaurants 2026: 54 Places to Eat',
+        'title' => 'Ayala Malls Manila Bay Restaurants List {year}: 54 Places',
         'description' => '54 places to eat in and around Ayala Malls Manila Bay: Manam for Filipino food, Genki Sushi for sushi, The Alley by Vikings for a buffet, with map links.',
         'h1_from' => ['Best Places to Eat in Ayala Malls Manila Bay'],
         'h1' => 'Where to Eat in Ayala Malls Manila Bay',
@@ -228,13 +301,13 @@ return [
     ],
     'where-to-eat-cubao' => [
         'from_like' => '~^$|\bCubao\b~i',
-        'title' => 'Where to Eat in Cubao 2026: Best Restaurants by Budget',
+        'title' => 'Where to Eat in Cubao {year}: Best Restaurants by Budget',
         'description' => "Where to eat in Cubao by budget: Tropical Hut for a quick meal, Gerry's Grill to share with a group and Four Seasons for a buffet, with map links.",
         'changed' => '2026-12-27',
     ],
     'restaurant-in-evia-mall' => [
         'from_like' => '~^$|\bEvia\b~i',
-        'title' => 'Affordable Restaurants in Evia Mall 2026: Where to Eat',
+        'title' => 'Affordable Restaurants in Evia Mall {year}: Where to Eat',
         'description' => 'Affordable restaurants in Evia Mall: Popeyes, Hap Chan and the Commune Hall food court for a simple meal, plus ramen, ribs and coffee, with map links.',
         'changed' => '2026-12-27',
     ],
@@ -243,7 +316,7 @@ return [
     'affordable-restaurant-in-moa' => [
         'own_canonical' => true,
         'from_like' => '~^$|^Affordable Restaurants? in (SM )?(MOA|Mall of Asia)\b~i',
-        'title' => 'Affordable Restaurant in Mall of Asia 2026: Where to Eat',
+        'title' => 'Affordable Restaurant in Mall of Asia {year}: Where to Eat',
         'description' => 'Affordable restaurants in SM Mall of Asia (MOA): Tokyo Tokyo, Marugame Udon, Bacolod Chicken Inasal and Eggdrop, with where to find each one.',
         'h1_like' => '~^(Where to Find (a )?Good )?Affordable Restaurants? in (SM )?(MOA|Mall of Asia)\b~i',
         'h1' => 'Affordable Restaurant in Mall of Asia: Where to Eat for Less',
@@ -254,7 +327,7 @@ return [
     'restaurant-in-gateway-cubao' => [
         'own_canonical' => true,
         'from_like' => '~^$|^(Restaurants? in Gateway Cubao|Gateway Cubao Restaurants?)\b~i',
-        'title' => 'Gateway Cubao Restaurants 2026: Where to Eat in Both Malls',
+        'title' => 'Gateway Cubao Restaurants {year}: Where to Eat in Both Malls',
         'description' => 'Gateway Cubao restaurants by floor in Gateway Mall 1 and 2: ten to start with, the new openings of 2026, food courts and how to get there by train.',
         'h1_like' => '~^((Where to Find (a )?Good )?Restaurants? in Gateway Cubao|Gateway Cubao Restaurants?)\b~i',
         'h1' => 'Gateway Cubao Restaurants: Where to Eat in Both Malls',
@@ -262,7 +335,7 @@ return [
     ],
     'restaurant-in-glorietta-4' => [
         'from_like' => '~^$|^(Restaurants? in Glorietta 4|Glorietta 4 Restaurants?)\b~i',
-        'title' => 'Restaurants in Glorietta 4: Where to Eat by Floor, 2026',
+        'title' => 'Restaurants in Glorietta 4: Where to Eat by Floor, {year}',
         'description' => "Restaurants in Glorietta 4, Makati by floor: Fogo de Chão, Texas Roadhouse, Italianni's, Manam and Cibo, plus quick meals on Level 3 and map links.",
         'h1_like' => '~^((Where to Find (a )?Good )?Restaurants? in Glorietta 4|Glorietta 4 Restaurants?)\b~i',
         'h1' => 'Restaurants in Glorietta 4: Where to Eat by Floor',
@@ -272,10 +345,10 @@ return [
     // the list is the table in database/data/guide_extras.php (no OpenStreetMap place list for this mall)
     'restaurant-in-outlets-lipa' => [
         'from_like' => '~^$|^Outlets Lipa Restaurants List 2026: Where to Eat Guide$|^Restaurant in Outlets Lipa(: (Local Picks|Local Food Picks|Where Locals Eat|Honest Picks))?( \| Tourist Guide Ph)?$~i',
-        'title' => 'Outlets Lipa Restaurants List 2026: 11 Places to Eat',
+        'title' => 'Outlets Lipa Restaurants List {year}: 11 Places to Eat',
         'description' => 'Outlets Lipa restaurants list: 11 places for Filipino, Italian, Japanese and Taiwanese food, coffee and gelato, plus where to eat with kids or groups.',
         'h1_like' => '~\bOutlets (at )?Lipa\b~i',
-        'h1' => 'Outlets Lipa Restaurants List 2026: Where to Eat',
+        'h1' => 'Outlets Lipa Restaurants List {year}: Where to Eat',
         'changed' => '2026-12-29',
     ],
 
@@ -290,33 +363,75 @@ return [
     // '{n}' is the number of tourist spots on the page (App\Support\PageMeta::townTitle)
     'tourist-spots-in-gapan-nueva-ecija' => [
         'from_like' => $townFirst('Gapan, Nueva Ecija'),
-        'title' => 'Gapan, Nueva Ecija: {n} Tourist Spots, Fees, How to Get There',
-        'description' => 'Where to go in Gapan: the Divina Pastora basilica, Lumang Gapan and the plaza. Entrance fees, best hours, how to get there from Manila and food to try.',
-        'changed' => '2026-12-29',
+        'title' => 'Tourist Spots in Gapan, Nueva Ecija {year}: {n} Places to Visit',
+        'description' => 'The Divina Pastora basilica, Lumang Gapan and the plaza are the places to visit in Gapan, Nueva Ecija. Entrance fees, best hours and how to get there.',
+        'changed' => '2026-12-31',
     ],
     'tourist-spots-in-lian-batangas' => [
         'from_like' => $townFirst('Lian, Batangas'),
-        'title' => 'Lian, Batangas: {n} Tourist Spots, Fees and How to Get There',
-        'description' => 'Where to go in Lian: Matabungkay Beach and its rafts, Matuod and San Diego. What you pay for, how to get there from Manila and a one-day plan.',
+        'title' => 'Tourist Spots in Lian, Batangas {year}: {n} Places to Visit',
+        'description' => 'Matabungkay Beach and its rafts, Matuod and San Diego: where to go in Lian, Batangas. What you pay for, how to get there from Manila and a one-day plan.',
         'changed' => '2026-12-29',
     ],
     'tourist-spots-in-tingloy-batangas' => [
         'from_like' => $townFirst('Tingloy, Batangas'),
-        'title' => 'Tingloy, Batangas: {n} Tourist Spots, Fees, How to Get There',
-        'description' => 'Where to go in Tingloy: Masasa Beach, Sombrero Island and Mag-asawang Bato. Fees, the boat from Anilao, the last trip back and how to get there.',
+        'title' => 'Tourist Spots in Tingloy, Batangas {year}: {n} Places to Visit',
+        'description' => 'Masasa Beach, Sombrero Island and Mag-asawang Bato: where to go in Tingloy, Batangas. Fees, the boat from Anilao, the last trip back and how to get there.',
         'changed' => '2026-12-29',
     ],
     'tourist-spots-in-amadeo-cavite' => [
         'from_like' => $townFirst('Amadeo, Cavite'),
-        'title' => 'Amadeo, Cavite: {n} Tourist Spots, Fees and How to Get There',
-        'description' => 'Where to go in Amadeo: Cafe Amadeo, the coffee mural, Balite Falls and a farm tour. What is free, how to get there from Manila and local food to try.',
+        'title' => 'Tourist Spots in Amadeo, Cavite {year}: {n} Places to Visit',
+        'description' => 'Cafe Amadeo, the coffee mural and Balite Falls: where to go in Amadeo, Cavite. What is free, how to get there from Manila and local food to try.',
         'changed' => '2026-12-29',
     ],
     'tourist-spots-in-orani-bataan' => [
         'from_like' => $townFirst('Orani, Bataan'),
-        'title' => 'Orani, Bataan Tourist Spots: Basilica, Mount Natib, Seafood',
-        'description' => 'What to see in Orani, Bataan: the minor basilica, Tala View Deck, Mount Natib and the market known for crabs and prawns, plus how to get there by bus.',
-        'changed' => '2026-12-29',
+        'title' => 'Tourist Spots in Orani, Bataan {year}: {n} Places to Visit',
+        'description' => 'The minor basilica, Tala View Deck and Mount Natib: where to go in Orani, Bataan. The market known for crabs and prawns, and how to get there by bus.',
+        'changed' => '2026-12-31',
+    ],
+    'tourist-spots-in-baao-camarines-sur' => [
+        'from_like' => $townFirst('Baao, Camarines Sur'),
+        'title' => 'Tourist Spots in Baao, Camarines Sur {year}: {n} Places to Visit',
+        'description' => 'Baao Church, the Bishop Barlin monument and Lake Baao: where to go in Baao, Camarines Sur, with local food, festivals and how to get there.',
+        'changed' => '2026-12-31',
+    ],
+    'tourist-spots-in-bula-camarines-sur' => [
+        'from_like' => $townFirst('Bula, Camarines Sur'),
+        'title' => 'Tourist Spots in Bula, Camarines Sur {year}: {n} Places to Visit',
+        'description' => 'Nalalata Falls, Tan-awan Park and the 1706 church: where to go in Bula, Camarines Sur. Swimming and rappelling tips and the jeepney from Naga.',
+        'changed' => '2026-12-31',
+    ],
+    'tourist-spots-in-pasacao-camarines-sur' => [
+        'from_like' => $townFirst('Pasacao, Camarines Sur'),
+        'title' => 'Tourist Spots in Pasacao {year}: {n} Places to Visit',
+        'description' => 'Balogo Beach, Daruanak Island and Stampa Beach: where to go in Pasacao, Camarines Sur. Boat times, the calm months and the ride from Naga.',
+        'changed' => '2026-12-31',
+    ],
+    'tourist-spots-in-carranglan-nueva-ecija' => [
+        'from_like' => $townFirst('Carranglan, Nueva Ecija'),
+        'title' => 'Tourist Spots in Carranglan {year}: {n} Places to Visit',
+        'description' => 'Mount 387, Aloha Falls and breezy Puncan: where to go in Carranglan, Nueva Ecija. Hiking tips, the best months and the bus from Manila.',
+        'changed' => '2026-12-31',
+    ],
+    'tourist-spots-in-santa-rosa-city-laguna' => [
+        'from_like' => $townFirst('Santa Rosa City, Laguna'),
+        'title' => 'Tourist Spots in Santa Rosa, Laguna {year}: {n} Places to Visit',
+        'description' => 'Enchanted Kingdom, Nuvali and Museo de Santa Rosa: where to go in Santa Rosa, Laguna. Visiting tips, local food and how to get there from Manila.',
+        'changed' => '2026-12-31',
+    ],
+    'tourist-spots-in-bayambang-pangasinan' => [
+        'from_like' => $townFirst('Bayambang, Pangasinan'),
+        'title' => 'Tourist Spots in Bayambang {year}: {n} Places to Visit',
+        'description' => 'The 50-meter bamboo statue of St. Vincent Ferrer, the old church and the town museum: where to go in Bayambang, Pangasinan, and how to get there.',
+        'changed' => '2026-12-31',
+    ],
+    'tourist-spots-in-carigara-leyte' => [
+        'from_like' => $townFirst('Carigara, Leyte'),
+        'title' => 'Tourist Spots in Carigara, Leyte {year}: {n} Places to Visit',
+        'description' => "Holy Cross Church, Plaza Triunfo and Lauron's Boulevard: where to go in Carigara, Leyte. Street food, roscas, the July fiesta and how to get there.",
+        'changed' => '2026-12-31',
     ],
     'tourist-spots-in-bocaue-bulacan' => [
         'from_like' => $townFirst('Bocaue, Bulacan'),

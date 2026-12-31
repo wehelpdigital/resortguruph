@@ -86,6 +86,8 @@ class BlogController extends Controller
     public function show(RgBlogPost $post, BlockRenderer $renderer, SchemaGenerator $schema)
     {
         if ($post->status !== 'published') abort(404);
+        // hand-written search titles (database/data/page_meta.php) replace the seeded ones; not saved
+        \App\Support\PageMeta::apply('blog/' . $post->slug, $post);
         // stories on the same places first (shared tags), then the latest; none with this post's cover
         $tags = array_values(array_filter(array_map('trim', explode(',', (string) $post->tags))));
         $base = RgBlogPost::where('status', 'published')->where('id', '<>', $post->id)

@@ -17,8 +17,6 @@ namespace App\Support;
 final class KeywordPlaces
 {
     private const DIR = 'database/data/keyword_places';
-    /** The year in the titles of restaurant lists. Set by hand once the lists are checked again, with the years in database/data/page_meta.php. */
-    private const LIST_YEAR = '2026';
     private static ?array $index = null;
 
     /** The place data of a page, or null: ['kind' stay|eat, 'class', 'scope' town|prov|site|near, 'label', 'full', 'total', 'groups' => [...]]. */
@@ -149,9 +147,9 @@ final class KeywordPlaces
                 $name,
             ];
             $page->meta_title = self::pick($cands($kw));
-            // restaurant lists carry the year people search with, when it fits
+            // restaurant lists carry the year people search with, when it fits (it moves on by itself every 1 January)
             if (!$isStay && !preg_match('~\b20\d\d\b~', $kw)) {
-                $dated = self::pick($cands($kw . ' ' . self::LIST_YEAR));
+                $dated = self::pick($cands($kw . ' ' . PageMeta::year()));
                 if (mb_strlen($dated) <= 60) $page->meta_title = $dated;
             }
         }
@@ -177,6 +175,19 @@ final class KeywordPlaces
             if (mb_strlen($s) > 165) $s = (string) preg_replace('~, by (area|town): [^.]*\.$~', '.', $s);
             $page->meta_description = $s;
         }
+    }
+
+    /**
+     * A restaurant guide around a mall or district is searched as "sm dasma restaurants list": the title meta() wrote
+     * ("Restaurant in SM Calamba 2027: 22 Places to Eat") becomes "SM Calamba Restaurants List 2027: 22 Places to Eat".
+     * Run after PageMeta::apply(): a title written there or in the admin does not have that form or was not changed here.
+     */
+    public static function listTitle($page, ?array $d): void
+    {
+        if (!$d || $d['kind'] !== 'eat' || $d['scope'] !== 'site' || !empty($d['filtered']) || !$page->isDirty('meta_title')) return;
+        if (!preg_match('~^Restaurants? in (.+?)(?: 20\d\d)?: ([\d,]+) Places(?: to Eat)?(?: \| .+)?$~i', (string) $page->meta_title, $m)) return;
+        $lead = $m[1] . ' Restaurants List ' . PageMeta::year() . ': ' . $m[2] . ' Places';
+        foreach ([$lead . ' to Eat', $lead] as $t) if (mb_strlen($t) <= 60) { $page->meta_title = $t; return; }
     }
 
     private static function pick(array $cands): string

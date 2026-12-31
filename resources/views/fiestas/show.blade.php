@@ -37,6 +37,18 @@
                 @php $hiPost = \App\Support\GuideExtras::live(['post:Hundred Islands@2026-12-23' => ''])[0] ?? null; @endphp
                 <p class="pk-card pk-card--sand sm:p-6 mb-8 text-slate-700 text-lg">Planning a visit? <a href="{{ url('/hundred-islands-alaminos-pangasinan') }}" class="font-bold text-brand-700 underline">See our Hundred Islands tour guide</a> for the way there, the fees and a one-day plan.@if($hiPost) Also read: <a href="{{ url($hiPost['slug']) }}" class="font-bold text-brand-700 underline">{{ $hiPost['label'] }}</a>@endif</p>
             @endif
+            @if($fiesta->slug === 'panagbenga')
+                {{-- the short answer; put the official dates in once the Baguio Flower Festival Foundation has published them --}}
+                <section class="pk-card pk-card--sand sm:p-6 mb-8">
+                    <h2 class="pk-h2 !text-2xl sm:!text-3xl !mt-0 !mb-0">When is the Panagbenga Festival in 2027?</h2>
+                    <p class="text-slate-700 text-lg leading-relaxed mt-3">The Panagbenga Festival is Baguio City's flower festival, held every February. The street dance is usually on the last Saturday of the month and the flower float parade the next day. For 2027 that points to February 27 and 28, but the official schedule was not out when we checked in December 2026.</p>
+                    <ul class="mt-3 space-y-3 text-slate-700">
+                        <li><strong>Where:</strong> Session Road, Harrison Road and Burnham Park, Baguio City</li>
+                        <li><strong>Last edition:</strong> In 2026 the street dance was on February 28, the float parade on March 1, and Session Road in Bloom from March 2 to 8</li>
+                        <li><strong>Before you book:</strong> Check the parade dates with the Baguio Flower Festival Foundation, and plan the rest of the trip with our guide to <a href="{{ url('/tourist-spots-in-baguio') }}" class="font-bold text-brand-700 underline">tourist spots in Baguio City</a></li>
+                    </ul>
+                </section>
+            @endif
             <div class="prose prose-slate prose-lg max-w-none text-slate-700 leading-relaxed rg-fiesta-prose">
                 @php $fiestaHtml = ''; foreach ($blocks as $block) { $fiestaHtml .= $renderer->renderBlock($block, ['fiesta' => $fiesta]); } @endphp
                 {{-- ads: in-article units between the blocks of longer fiesta pages --}}

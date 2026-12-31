@@ -32,8 +32,11 @@ $alaminos = [
     ],
 ];
 $baguio = [
-    'changed' => '2026-12-23',
-    'links' => ['tourist-spots-in-baguio' => 'Tourist spots in Baguio City: hours, fees and a 2-day itinerary'],
+    'changed' => '2026-12-31',
+    'links' => [
+        'tourist-spots-in-baguio' => 'Tourist spots in Baguio City: hours, fees and a 2-day itinerary',
+        'fiestas/panagbenga' => 'Panagbenga Festival in Baguio: when it is and what to see',
+    ],
 ];
 $picnic = [
     'changed' => '2026-12-27',
@@ -174,10 +177,10 @@ return [
     'tourist-spots-in-la-trinidad-benguet' => $baguio,
     'restaurant-in-baguio' => $baguio,
     'filipino-restaurant-in-baguio' => $baguio,
-    'blog/baguio-to-sagada-bus-gl-trans-honest-guide' => ['changed' => '2026-12-29'] + $baguio,
-    'tourist-spots-in-tuba-benguet' => ['changed' => '2026-12-29'] + $baguio,
-    'tourist-spots-in-itogon-benguet' => ['changed' => '2026-12-29'] + $baguio,
-    'fiestas/panagbenga' => ['changed' => '2026-12-29'] + $baguio,
+    'blog/baguio-to-sagada-bus-gl-trans-honest-guide' => $baguio,
+    'tourist-spots-in-tuba-benguet' => $baguio,
+    'tourist-spots-in-itogon-benguet' => $baguio,
+    'fiestas/panagbenga' => $baguio,
 
     'tourist-spots-in-tagaytay-city-cavite' => $picnic,
     'tourist-spots-in-cavite' => $picnic,

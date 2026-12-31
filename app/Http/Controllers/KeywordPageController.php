@@ -61,9 +61,13 @@ class KeywordPageController extends Controller
         // the seeded "Local Picks" titles and "honest takes" descriptions say what the page has instead
         // (App\Support\KeywordPlaces; text written in the admin is kept). Not saved: the page is only read here.
         if (!$liveEdit) {
-            \App\Support\KeywordPlaces::meta($page, $keyword, \App\Support\KeywordPlaces::forPage($page->slug));
+            $places = \App\Support\KeywordPlaces::forPage($page->slug);
+            \App\Support\KeywordPlaces::meta($page, $keyword, $places);
             // hand-written search titles (database/data/page_meta.php) replace the template ones
             \App\Support\PageMeta::apply((string) $page->slug, $page);
+            // "SM Calamba Restaurants List 2027: ..." for the mall guides still on the template title
+            \App\Support\KeywordPlaces::listTitle($page, $places);
+            if ($keyword->category === 'food') \App\Support\PageMeta::currentYear($page);
         }
         // sections written in database/data/guide_extras.php; the page's "Updated" date follows them (not saved)
         $extras = $liveEdit ? null : \App\Support\GuideExtras::forPage((string) $page->slug);

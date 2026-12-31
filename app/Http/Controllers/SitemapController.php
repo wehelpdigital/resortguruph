@@ -11,9 +11,63 @@ use Illuminate\Support\Facades\Cache;
 
 class SitemapController extends Controller
 {
+    /** The finished sitemap is kept a week and made again once it is an hour old (see index() and warm()). */
+    private const KEEP = 604800;
+    private const FRESH = 3600;
+
+    /**
+     * Building the list reads every page and photo and can take longer than a crawler waits, so a crawler gets the
+     * stored copy at once; when that is over an hour old a new one is made after the answer has been sent.
+     */
     public function index()
     {
-        $xml = Cache::remember('rg.sitemap.v26.' . request()->getHost(), 3600, function () {
+        $host = request()->getHost();
+        $hit = Cache::get(self::key($host));
+        if (is_array($hit) && !empty($hit['xml'])) {
+            $xml = $hit['xml'];
+            // one visitor at a time makes the new copy
+            if (time() - (int) $hit['at'] > self::FRESH && Cache::add(self::key($host) . '.busy', 1, 600)) {
+                \Illuminate\Support\defer(fn () => $this->store($host));
+            }
+        } else {
+            $xml = $this->store($host);
+        }
+        return response($xml, 200)->header('Content-Type', 'application/xml');
+    }
+
+    /** Run by the scheduler (routes/console.php): the copy for the site's own address is ready before a crawler asks. */
+    public static function warm(): void
+    {
+        $host = preg_replace('~^https?://~', '', rtrim(strtolower((string) config('rg.canonical_host')), '/'));
+        if ($host === '') return;
+        $hit = Cache::get(self::key($host));
+        if (is_array($hit) && time() - (int) $hit['at'] < self::FRESH - 600) return;
+        \Illuminate\Support\Facades\URL::forceRootUrl('https://' . $host);
+        \Illuminate\Support\Facades\URL::forceScheme('https');
+        try {
+            (new self)->store($host);
+        } finally {
+            \Illuminate\Support\Facades\URL::forceRootUrl(null);
+            \Illuminate\Support\Facades\URL::forceScheme(null);
+        }
+    }
+
+    private static function key(string $host): string
+    {
+        return 'rg.sitemap.v27.' . $host;
+    }
+
+    private function store(string $host): string
+    {
+        @set_time_limit(300);
+        $xml = $this->build();
+        Cache::put(self::key($host), ['at' => time(), 'xml' => $xml], self::KEEP);
+        Cache::forget(self::key($host) . '.busy');
+        return $xml;
+    }
+
+    private function build(): string
+    {
             $guideImages = $this->guideImages();
             $photo = fn ($path) => ($path = trim((string) $path)) !== '' && \App\Support\GuideHtml::usable($p = preg_match('~^(https?:)?//|^/~', $path) ? $path : '/storage/' . ltrim($path, '/')) ? [\App\Support\Img::absolute($p)] : [];
             // lastmod only where the date is real: the newest edit of what a listing page shows, a static
@@ -220,8 +274,6 @@ class SitemapController extends Controller
             }
             $xml .= '</urlset>';
             return $xml;
-        });
-        return response($xml, 200)->header('Content-Type', 'application/xml');
     }
 
     /**

@@ -11,7 +11,16 @@ use Illuminate\Support\Carbon;
  */
 final class PageMeta
 {
+    /** The day the '{year}' wording went into the titles: a fixed date for lastmod, never the date of a new year. */
+    private const YEAR_WORDING = '2026-12-31';
+
     private static ?array $map = null;
+
+    /** The year in titles and headings ('{year}' in page_meta.php): 2027, then the current year in Manila from every 1 January. */
+    public static function year(): string
+    {
+        return (string) max(2027, (int) now('Asia/Manila')->format('Y'));
+    }
 
     private static function entry(string $path): ?array
     {
@@ -38,7 +47,7 @@ final class PageMeta
             $parts = explode(' ~~ ', trim((string) ($page->h1 ?: $page->title)), 2);
             $last = trim((string) end($parts));
             if (isset($e['h1_like']) ? preg_match($e['h1_like'], $last) : in_array($last, $e['h1_from'], true)) {
-                $parts[count($parts) - 1] = $e['h1'];
+                $parts[count($parts) - 1] = str_replace('{year}', self::year(), $e['h1']);
                 $page->h1 = implode(' ~~ ', $parts);
             }
         }
@@ -47,18 +56,30 @@ final class PageMeta
         $replaces = isset($e['from_like']) ? (bool) preg_match($e['from_like'], $now) : in_array($now, $e['from'], true);
         if (!$replaces) return;
         // '{n}' waits for the number of spots the page shows (townTitle)
-        if (str_contains($e['title'], '{n}')) self::$counted[$path] = $e['title'];
-        $page->meta_title = str_replace('{n} ', '', $e['title']);
-        $page->meta_description = $e['description'];
+        $title = str_replace('{year}', self::year(), $e['title']);
+        if (str_contains($title, '{n}')) self::$counted[$path] = $title;
+        $page->meta_title = str_replace('{n} ', '', $title);
+        // an entry without a description keeps the page's own
+        if (isset($e['description'])) $page->meta_description = $e['description'];
+    }
+
+    /** A restaurant guide whose stored title or heading still names an earlier year (2026 or later) shows this year. */
+    public static function currentYear($page): void
+    {
+        foreach (['meta_title', 'h1'] as $field) {
+            $now = (string) $page->$field;
+            $new = (string) preg_replace_callback('~\b20\d\d\b~', fn ($m) => (int) $m[0] >= 2026 && $m[0] < self::year() ? self::year() : $m[0], $now);
+            if ($new !== $now) $page->$field = $new;
+        }
     }
 
     /** Titles written with '{n}', by path, for townTitle(). */
     private static array $counted = [];
 
     /**
-     * The title of a town guide with the number of spots its list shows: "Lian, Batangas: 5 Tourist Spots, Fees and
-     * How to Get There". Fills '{n}' in a written title, and replaces the seeded "Tourist Spots in X, Y: Things to Do
-     * and Eat" titles, with a description that names the first spots. Any other title is kept.
+     * The title of a town guide with the number of spots its list shows: "Tourist Spots in Lian, Batangas 2027:
+     * 5 Places to Visit". Fills '{n}' in a written title, and replaces the seeded "Tourist Spots in X, Y: Things to Do
+     * and Eat" titles, with a description that starts with the first spots. Any other title is kept.
      * $spotsHtml: the page's spot cards. $text: the page's other text (does it name fees, or the way from Manila?).
      */
     public static function townTitle(string $path, $page, string $spotsHtml, string $text, bool $getting, bool $food): void
@@ -78,13 +99,20 @@ final class PageMeta
 
         $text = html_entity_decode(strip_tags($spotsHtml . ' ' . $text), ENT_QUOTES | ENT_HTML5, 'UTF-8');
         $fees = (bool) preg_match('~\b(fees?|admission|entrance is free|free entrance|free entry|free to enter)\b~i', $text);
+        $y = self::year();
+        // the province stays in as long as it fits: several towns share a name
         $titles = array_merge($fees ? [
-            "$full: $n Tourist Spots, Fees and How to Get There",
-            "$full: $n Tourist Spots, Fees, How to Get There",
+            "Tourist Spots in $full $y: $n Places to Visit and Entrance Fees",
+            "Tourist Spots in $full $y: $n Places to Visit and Fees",
         ] : [], [
-            "$full: $n Tourist Spots and How to Get There",
-            "$full: $n Spots and How to Get There",
-            "$town: $n Tourist Spots and How to Get There",
+            "Tourist Spots in $full $y: $n Places to Visit",
+        ], $fees ? [
+            "$full $y: $n Places to Visit and Entrance Fees",
+            "$full $y: $n Places to Visit and Fees",
+        ] : [], [
+            "$full $y: $n Places to Visit",
+            "$full: $n Places to Visit",
+            "Tourist Spots in $town $y: $n Places to Visit",
         ]);
         $title = null;
         foreach ($titles as $t) if (mb_strlen($t) <= 60) { $title = $t; break; }
@@ -96,7 +124,7 @@ final class PageMeta
         for ($k = min(3, $n); $k >= 1; $k--) {
             $some = array_slice($names, 0, $k);
             $last = array_pop($some);
-            $desc = 'Where to go in ' . $town . ': ' . ($some ? implode(', ', $some) . ' and ' : '') . $last . '. ' . $end;
+            $desc = ($some ? implode(', ', $some) . ' and ' : '') . $last . ': where to go in ' . $town . '. ' . $end;
             if (mb_strlen($desc) <= 155) { $page->meta_description = $desc; return; }
         }
     }
@@ -109,7 +137,8 @@ final class PageMeta
     {
         $e = self::entry($path);
         $last = $updatedAt ?: null;
-        foreach ([$e ? Carbon::parse($e['changed']) : null, GuideExtras::changed($path)] as $changed) {
+        $dated = $e && str_contains(($e['title'] ?? '') . ($e['h1'] ?? ''), '{year}');
+        foreach ([$e ? Carbon::parse($e['changed']) : null, $dated ? Carbon::parse(self::YEAR_WORDING) : null, GuideExtras::changed($path)] as $changed) {
             if ($changed && (!$last || $changed->gt($last))) $last = $changed;
         }
         return $last ? $last->toAtomString() : null;

@@ -85,6 +85,11 @@ final class GuideExtras
                 if ($slug !== $self && \App\Services\HistoricalMarkers::find($m[1], $m[2])) $out[$slug] = ['slug' => $slug, 'label' => $label];
                 continue;
             }
+            // a fiesta page: "fiestas/panagbenga"
+            if (str_starts_with($slug, 'fiestas/')) {
+                if ($slug !== $self && \App\Models\RgFiesta::where('slug', substr($slug, 8))->where('is_published', true)->exists()) $out[$slug] = ['slug' => $slug, 'label' => $label];
+                continue;
+            }
             // a written item page of a hub: "philippine-tribes-ethnic-groups-cultures-to-meet/aeta"
             if (str_contains($slug, '/')) {
                 [$hubPath, $item] = explode('/', $slug, 2);

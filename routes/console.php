@@ -16,6 +16,9 @@ Artisan::command('inspire', function () {
 // account and business events (sign-ups, business profiles published or hidden) btc-check has not confirmed yet
 \Illuminate\Support\Facades\Schedule::command('rg:forward-events')->everyTenMinutes()->withoutOverlapping();
 
+// sitemap.xml: the stored copy is made again before it is an hour old, so a crawler never waits for it
+\Illuminate\Support\Facades\Schedule::call(fn () => \App\Http\Controllers\SitemapController::warm())->name('rg-sitemap-warm')->everyTenMinutes()->withoutOverlapping();
+
 // free business profiles: the AI (or the fallback rules) places each published business again every night,
 // so new keyword pages and trip-builder towns pick them up (App\Services\BusinessPlacer)
 \Illuminate\Support\Facades\Schedule::command('rg:place-businesses')->dailyAt('18:40')->withoutOverlapping();
