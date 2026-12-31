@@ -23,6 +23,10 @@
         <div class="mt-5 p-3 rounded-xl bg-emerald-50 text-emerald-700 text-sm border border-emerald-100">{{ session('flash') }}</div>
     @endif
 
+    @if(session()->has('pending_plan'))
+        <div class="mt-5 p-3 rounded-xl bg-emerald-50 text-emerald-700 text-sm border border-emerald-100">Your trip plan is ready. Sign in and we save it for you.</div>
+    @endif
+
     @include('auth.partials.demo-logins', ['form' => 'login-form'])
 
     <div class="mt-7">@include('auth.partials.google-button', ['area' => 'owner', 'for' => request('for') === 'business' ? 'business' : ($forTrips ? 'trips' : null)])</div>

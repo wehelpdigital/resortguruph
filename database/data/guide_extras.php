@@ -952,7 +952,7 @@ return [
     ],
 
     'restaurant-in-outlets-lipa' => [
-        'changed' => '2026-12-29',
+        'changed' => '2026-12-31',
         'checked' => 'December 2026',
         'source' => 'Names are from 2025 news reports, visitor guides and restaurant listings, some without a date. Tenants and hours change, so check the mall\'s own page before you go.',
         'nav' => 'Restaurants list',
@@ -1934,7 +1934,7 @@ return [
     ],
 
     'tourist-spots-in-santa-cruz-laguna' => [
-        'changed' => '2026-12-24',
+        'changed' => '2026-12-31',
         'source' => 'Travel times are estimates and change with traffic. Festival dates move from year to year.',
         'nav' => 'Quick facts',
         'link_label' => 'Santa Cruz, Laguna: the capitol, the church and kesong puti',
@@ -2162,7 +2162,7 @@ return [
     ],
 
     'tourist-spots-in-gapan-nueva-ecija' => [
-        'changed' => '2026-12-29',
+        'changed' => '2026-12-31',
         'checked' => 'December 2026',
         'nav' => 'Fees and directions',
         'facts_first' => true,

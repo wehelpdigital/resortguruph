@@ -53,6 +53,9 @@
     function plural(n, one, many) { return n + ' ' + (n === 1 ? one : many); }
     function hint(t) { var h = $('[data-hint]'); if (h) h.innerHTML = t; }
     function month() { return (!S.flexible && S.date) ? +S.date.slice(5, 7) : null; }
+    // the town a town guide's link filled in (?prov=Laguna&town=Santa Cruz), while its province is the one picked
+    function linkTown() { return S.town && S.prov === S.townProv ? S.town : ''; }
+    function isLinkTown(name) { var t = function (s) { return fold(s).replace(/ (city|town)$/, ''); }; return !!linkTown() && t(name) === t(linkTown()); }
     function defaultTitle() {
         var th = S.theme, p = S.prov;
         if (th && th.kind === 'trail') return p + ': ' + th.t;
@@ -61,7 +64,7 @@
         if (th && th.kind === 'food') return 'Food trip in ' + p;
         if (th && th.kind === 'beaches') return 'Beaches and islands of ' + p;
         if (th && th.kind === 'nature') return 'Nature trip in ' + p;
-        return plural(S.days, 'day', 'days') + ' in ' + p;
+        return plural(S.days, 'day', 'days') + ' in ' + (linkTown() || p);
     }
 
     // ------------------------------------------------------------ travel time (same estimate as the server)
@@ -258,7 +261,8 @@
         S.step = n; S.movedAt = Date.now();
         // the funnel counts the steps after the kind of trip as before: Destination 1 ... Preview 5
         if (window.rgTrack && n > from) {
-            if (from === ST.kind && S.kind) window.rgTrack('planner_kind', S.kind + (S.kSlug ? ' ' + S.kSlug : '') + (S.kProv ? ' (' + S.kProv + ')' : ''), 0);
+            // the tap itself was counted in pickKind(); this adds its trail, hero or province, or a kind a link picked
+            if (from === ST.kind && S.kind && (S.kSlug || S.kProv || S.kindSent !== S.kind)) window.rgTrack('planner_kind', S.kind + (S.kSlug ? ' ' + S.kSlug : '') + (S.kProv ? ' (' + S.kProv + ')' : ''), 0);
             if (n > ST.kind) window.rgTrack('planner_step', STEP_LABELS[n] || ('Step ' + (n + 1)), n - 1);
             if (n === ST.days && S.prov) window.rgTrack('planner_destination', S.prov);
         }
@@ -292,7 +296,7 @@
         next.classList.remove('is-ready');
         if (S.step === ST.kind) { setNext(kindReady()); lbl.textContent = 'Next'; next.classList.toggle('is-ready', kindReady()); hint(kindHint()); }
         if (S.step === ST.origin) { setNext(true); lbl.textContent = S.origin ? 'Next' : 'Skip'; hint(S.origin ? 'Setting off from <b>' + esc(S.origin.n) + '</b>. Next: ' + (fixedProv() ? 'how long you are staying.' : 'where you are headed.') : 'Choose where you set off from, or skip it.'); }
-        if (S.step === ST.dest) { setNext(!!S.prov); lbl.textContent = 'Next'; hint(S.prov ? esc(S.prov) + ' it is. Next: how long you are staying.' : 'Choose a destination to start.'); }
+        if (S.step === ST.dest) { setNext(!!S.prov); lbl.textContent = 'Next'; hint(S.prov ? esc((linkTown() ? linkTown() + ', ' : '') + S.prov) + ' it is. Next: how long you are staying.' : 'Choose a destination to start.'); }
         if (S.step === ST.days) { setNext(true); lbl.textContent = 'Next'; hint(plural(S.days, 'day', 'days') + ' at a ' + S.pace + ' pace, up to ' + plural(S.hours, 'hour', 'hours') + ' a day, ' + MODE_LABEL[S.transport].toLowerCase() + (S.who ? ', ' + esc(S.who.toLowerCase()) : '') + '.'); }
         if (S.step === ST.ints) { setNext(true); lbl.textContent = 'Plan my route'; hint(S.interests.length ? S.interests.map(function (i) { return LABELS[i]; }).join(', ') : 'No preference: we will show the best of everything.'); }
         if (S.step === ST.days && fixedProv()) lbl.textContent = 'Plan my route';
@@ -303,8 +307,8 @@
             if (!R || !R.start) hint('Choose where you start.');
             else hint('<b>Day ' + (R.d + 1) + ' of ' + S.days + '</b> · ' + plural(R.days[R.d].stops.length, 'stop', 'stops') + ' · ' + short(Math.max(0, D.budget - R.used)) + ' left on Day ' + (R.d + 1));
         }
-        if (S.step === ST.preview) { setNext(true); next.disabled = S.busy; lbl.textContent = 'Create my trip'; next.classList.add('is-ready'); hint('Looks good? Create it. You can still change anything afterwards.'); }
-        $$('[data-dest-name]').forEach(function (e) { e.textContent = S.prov || ''; });
+        if (S.step === ST.preview) { setNext(true); next.disabled = S.busy; lbl.textContent = 'Create my trip'; next.classList.add('is-ready'); hint(root.hasAttribute('data-guest') ? 'Looks good? Create it. Next we ask for a free account, so your trip is saved.' : 'Looks good? Create it. You can still change anything afterwards.'); }
+        $$('[data-dest-name]').forEach(function (e) { e.textContent = (linkTown() ? linkTown() + ', ' : '') + (S.prov || ''); });
         $$('[data-origin-name]').forEach(function (e) { e.textContent = S.origin ? ' · from ' + S.origin.n : ''; });
         $$('[data-kind-name]').forEach(function (e) { e.textContent = S.theme ? ' · ' + themeName() : ''; });
     }
@@ -405,6 +409,8 @@
         if (!KIND_NAME[k]) return;
         if (S.kind !== k) { S.kSlug = ''; S.kProv = ''; }
         S.kind = k;
+        // "Picked a kind of trip" counts the tap, not only the move to the next step
+        if (user && S.kindSent !== k) { S.kindSent = k; if (window.rgTrack) window.rgTrack('planner_kind', k, 0); }
         $$('[data-kind]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.kind === k ? 'true' : 'false'); });
         showPanels();
         applyKind(user && !FIXED[k]);
@@ -800,13 +806,19 @@
                 .sort(function (x, y) { return (y.tn - x.tn) || (x.o - y.o); }).map(function (x) { x.b.tn = x.tn; return x.b; });
             $('[data-r-lede]').textContent = 'Pick the town you arrive in or stay in. The towns with the most ' + themeUnit()[1] + ' within an hour come first.';
         }
+        // the town of the guide the traveler came from is the first one offered
+        if (linkTown()) {
+            var mine = bases.filter(function (b) { return isLinkTown(b.n); })[0];
+            if (!mine) ps.forEach(function (i) { if (!mine && i.town && isLinkTown(i.place)) mine = { k: i.town, n: i.place, ll: i.ll, i: i.i, tn: tcs.filter(function (c) { return leg(i, c)[0] <= 60; }).length }; });
+            if (mine) bases = [mine].concat(bases.filter(function (b) { return b !== mine; }));
+        }
         var html = bases.slice(0, 6).map(function (b, n) {
             var img = (D.items.filter(function (i) { return i.town === b.k && i.image && i.kind === 'place'; })[0] || {}).image || '';
             var near = ps.filter(function (i) { return leg(b, i)[0] <= 60; }).length;
             var tu = tcs.length ? themeUnit() : null;
             var fromHome = S.origin ? (legOptions(S.origin, { ll: b.ll, i: b.i, n: b.n, k: b.k, p: S.prov }, S.origin.n, b.n, 'arrive')[0] || null) : null;
             return '<button type="button" class="tw-start" data-start="' + esc(b.k) + '" style="--i:' + n + '">'
-                + (n === 0 ? '<span class="tw-start__tag">' + (tu && b.tn ? (FIXED[S.theme.kind] ? (S.theme.kind === 'markers' ? 'Most markers nearby' : 'Closest to the stops') : 'Most ' + tu[1] + ' nearby') : 'Most to see nearby') + '</span>' : '')
+                + (n === 0 ? '<span class="tw-start__tag">' + (isLinkTown(b.n) ? 'The town you picked' : tu && b.tn ? (FIXED[S.theme.kind] ? (S.theme.kind === 'markers' ? 'Most markers nearby' : 'Closest to the stops') : 'Most ' + tu[1] + ' nearby') : 'Most to see nearby') + '</span>' : '')
                 + '<span class="tw-start__img">' + (img ? '<img src="' + esc(img) + '" alt="" loading="lazy">' : '') + '</span>'
                 + '<span class="tw-start__body"><strong>' + ICON.pin + esc(b.n) + '</strong><small>' + (tu ? plural(b.tn, tu[0], tu[1]) + ', ' + plural(near, 'place', 'places') + ' in all' : plural(near, 'place', 'places')) + ' within an hour</small>'
                 + (fromHome ? '<small class="tw-start__from">' + esc(short(fromHome.total)) + ' from ' + esc(S.origin.n) + (fromHome.id === 'fly' ? ' with a flight' : (fromHome.id === 'sea' ? ' with a boat' : '')) + '</small>' : '') + '</span></button>';
@@ -2483,7 +2495,13 @@
         if (month()) body.month = month();
         fetch(root.dataset.store, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json', 'X-CSRF-TOKEN': csrf }, body: JSON.stringify(body) })
             .then(function (r) { return r.json().then(function (d) { if (!r.ok) throw d; return d; }); })
-            .then(function (d) { if (window.rgTrack) window.rgTrack('trip_created', S.prov, S.days); if (window.rgGtag) window.rgGtag('trip_created'); else if (window.gtag) window.gtag('event', 'trip_created'); setTimeout(function () { location.href = d.redirect; }, Math.max(0, (reduce ? 300 : 1900) - (Date.now() - started))); })
+            .then(function (d) {
+                // signed out: the plan is kept while they make an account or sign in, and the trip is created (and counted) after that
+                if (d.signup) {
+                    window.addEventListener('pageshow', function () { clearInterval(spin); overlay.hidden = true; S.busy = false; chrome(); }, { once: true });
+                    location.href = d.redirect; return;
+                }
+                if (window.rgTrack) window.rgTrack('trip_created', S.prov, S.days); if (window.rgGtag) window.rgGtag('trip_created'); else if (window.gtag) window.gtag('event', 'trip_created'); setTimeout(function () { location.href = d.redirect; }, Math.max(0, (reduce ? 300 : 1900) - (Date.now() - started))); })
             .catch(function (err) {
                 clearInterval(spin); overlay.hidden = true; S.busy = false; chrome();
                 hint('<span style="color:#fca5a5;font-weight:700">' + esc((err && err.message) || 'Could not create the trip. Please try again.') + '</span>');
@@ -2499,6 +2517,7 @@
         if (hr && heroBy[hr] && $('[data-kind="hero"]')) { pickKind('hero', false); pickSlug(hr, pv, false); return; }
         if (kd === 'markers' && $('[data-kind="markers"]')) { pickKind('markers', false); if (pv) pickProv(pv, false); return; }
         if (pv) $$('[data-dest]').forEach(function (b) { if (b.dataset.dest === pv) { b.setAttribute('aria-pressed', 'true'); S.prov = pv; } });
+        if (S.prov && q.get('town')) { S.town = q.get('town').slice(0, 80); S.townProv = S.prov; }
         if (it && LABELS[it]) toggleInterest(it, true);
         var k = kd && KIND_NAME[kd] && !FIXED[kd] ? kd : ({ food: 'food', beaches: 'beaches', nature: 'nature' })[it];
         if (k || pv || it) pickKind(k || 'custom', false);

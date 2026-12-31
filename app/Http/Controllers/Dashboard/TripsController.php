@@ -19,7 +19,7 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\DB;
 
-/** "Plan your trip": the signed-in traveler's trips, the day-by-day builder, and add-to-trip from guide pages. */
+/** "Plan your trip": the signed-in traveler's trips, the day-by-day builder (open to everyone), and add-to-trip from guide pages. */
 class TripsController extends Controller
 {
     private function mine(RgTrip $trip): RgTrip
@@ -176,6 +176,8 @@ class TripsController extends Controller
     /** The animated builder: destination, days and pace, interests, then recommended places that fit. */
     public function create(TripRecommender $rec)
     {
+        // open to everyone while accounts are open: a signed-out visitor is asked for one when the trip is created
+        if (!Auth::check() && !Phase::accountsOpen()) return redirect()->route('login');
         $destinations = $rec->destinations();
         return view('dashboard.trips.create', [
             'destinations' => $destinations,
@@ -277,6 +279,14 @@ class TripsController extends Controller
             'theme' => 'nullable|array', 'theme.kind' => 'required_with:theme|in:' . implode(',', array_keys(TripThemes::INTEREST)),
             'theme.slug' => 'nullable|string|max:120',
         ]);
+        // signed out: keep the checked plan in the session and ask for an account; finishPlan() saves it after that
+        if (!Auth::check()) {
+            abort_unless(Phase::accountsOpen(), 403);
+            if (empty($d['keys']) && !array_filter($d['route'] ?? [], fn ($day) => !empty($day['stops']))) return response()->json(['message' => 'Add at least one stop to your route.'], 422);
+            $request->session()->put('pending_plan', $d);
+            $request->session()->put('url.intended', route('dashboard.trips.plan.finish'));
+            return response()->json(['ok' => true, 'signup' => true, 'redirect' => Phase::signUpUrl()]);
+        }
         $base = !empty($d['base']) ? $geo->town($d['prov'], $d['base']) : null;
 
         if (!empty($d['route'])) {
@@ -332,6 +342,20 @@ class TripsController extends Controller
         RgAuditLog::record('trip_created', ['target_type' => 'trip', 'target_id' => $trip->id]);
         session()->flash('flash', 'Your trip is ready. ' . ($res ? $this->arrangedMessage($res, $trip->days) : ''));
         return response()->json(['ok' => true, 'redirect' => route('dashboard.trips.show', $trip)]);
+    }
+
+    /** After signing up or in: the trip planned while signed out (kept by storePlan) is created, once. */
+    public function finishPlan(Request $request, TripRecommender $rec, TravelGeo $geo, BusinessTripStops $stops)
+    {
+        // the next page still sends sign_up to GA4
+        $request->session()->reflash();
+        $plan = $request->session()->pull('pending_plan');
+        if (!is_array($plan)) return redirect()->route('dashboard.trips.index');
+        $request->replace($plan);
+        $res = $this->storePlan($request, $rec, $geo, $stops)->getData(true);
+        if (empty($res['redirect'])) return redirect()->route('dashboard.trips.index')->withErrors(['trip' => $res['message'] ?? 'Could not create the trip. Please try again.']);
+        // the builder's own page is gone by now, so the trip page counts the trip (layouts/dashboard)
+        return redirect($res['redirect'])->with('trip_created', ['prov' => (string) $plan['prov'], 'days' => (int) $plan['days']]);
     }
 
     /**
@@ -432,6 +456,8 @@ class TripsController extends Controller
     public function returnTo(Request $request)
     {
         $to = (string) $request->query('to', '');
+        // a new account: the page they go back to still sends sign_up to GA4 (layouts/partials/sign-up-event)
+        $request->session()->reflash();
         return ($to !== '' && str_starts_with($to, '/') && !str_starts_with($to, '//') && !str_contains($to, '\\'))
             ? redirect($to)
             : redirect()->route('dashboard.trips.index');

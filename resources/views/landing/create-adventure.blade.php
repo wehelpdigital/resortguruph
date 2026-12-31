@@ -112,7 +112,7 @@
         <div class="flex flex-wrap gap-3 mt-6">
             <a href="{{ route('dashboard.trips.create') }}" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-red-500 text-white font-bold text-base hover:bg-red-600 shadow-lg shadow-red-500/20 transition">Plan my own trip</a>
         </div>
-        <p class="mt-4 text-sm text-slate-500">You sign in or make a free account first, so your trip is saved.</p>
+        <p class="mt-4 text-sm text-slate-500">You can plan the whole trip first. We ask for a free account only at the end, to save it.</p>
     </div>
 </section>
 

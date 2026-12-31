@@ -52,7 +52,7 @@
     };
 @endphp
 
-<div class="tw" data-tw
+<div class="tw" data-tw @guest data-guest @endguest
      data-recommend="{{ route('dashboard.trips.plan.recommend') }}"
      data-fit="{{ route('dashboard.trips.plan.fit') }}"
      data-store="{{ route('dashboard.trips.plan.store') }}"

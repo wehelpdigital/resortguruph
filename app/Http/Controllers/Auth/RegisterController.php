@@ -36,7 +36,7 @@ class RegisterController extends Controller
         Auth::login($owner);
         RgAuditLog::record('owner_registered', ['target_type' => 'owner', 'target_id' => $owner->id]);
         \App\Services\AxisEvents::forAccount('account.created', $owner);
-        // the next page (layouts/dashboard) sends sign_up to GA4, once
+        // the next page (layouts/partials/sign-up-event) sends sign_up to GA4, once
         $request->session()->flash('signed_up', 'email');
         if ($owner->isTraveler()) {
             return redirect()->intended(route('dashboard.trips.index'))->with('flash', 'Welcome. Start a trip, or save places from any town guide with Save to trip.');

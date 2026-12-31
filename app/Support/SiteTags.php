@@ -118,10 +118,23 @@ final class SiteTags
         if (request()->routeIs('dashboard.trips.show')) $params['page_title'] = 'Trip';
         elseif (request()->routeIs('dashboard.businesses.edit')) $params['page_title'] = 'Edit business';
         elseif (request()->routeIs('dashboard.businesses.placements')) $params['page_title'] = 'Placements';
-        return '<script async src="https://www.googletagmanager.com/gtag/js?id=' . e($id) . '"></script>'
+        return self::gtagLoader($id)
             . "\n    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());"
             . '(function(p){if(document.referrer.indexOf("/password/reset/")>-1)p.page_referrer=location.origin+"/password/reset";'
             . "gtag('config'," . json_encode($id) . ',p);})(' . json_encode($params, JSON_HEX_TAG) . ');' . self::eventGate($id) . '</script>';
+    }
+
+    /**
+     * Loads gtag.js for real browsers only: without it nothing is sent, so bots, crawlers and headless browsers are
+     * not counted. Decided in the browser, not here: GuidePageCache gives every signed-out visitor the same HTML.
+     * "bot" counts at the end of a word (Googlebot, AdsBot), not in the name of the CUBOT phones.
+     */
+    private static function gtagLoader(string $id): string
+    {
+        $bots = '(^|[^u])bot\b|crawl|spider|slurp|headless|lighthouse|pagespeed|gtmetrix|pingdom|uptime|phantomjs|selenium|playwright|puppeteer'
+            . '|python|curl\/|wget|httpclient|okhttp|go-http|axios|node-fetch|mediapartners|facebookexternalhit|google-inspectiontool|bingpreview';
+        return '<script>(function(n,d){if(n.webdriver||!n.userAgent||/' . $bots . '/i.test(n.userAgent))return;'
+            . "var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+" . json_encode($id) . ';d.head.appendChild(s);})(navigator,document);</script>';
     }
 
     /**
@@ -177,7 +190,7 @@ final class SiteTags
             // content_group: the page type (guide, blog, fiesta, history...), so GA4 can report by kind of page
             $group = json_encode(['content_group' => Behavior::pageType()], JSON_HEX_TAG);
             $config = implode('', array_map(fn ($id) => "gtag('config'," . json_encode($id) . (str_starts_with($id, 'G-') ? ',' . $group : '') . ');', $ids));
-            $out[] = '<script async src="https://www.googletagmanager.com/gtag/js?id=' . e($ids[0]) . '"></script>';
+            $out[] = self::gtagLoader($ids[0]);
             $out[] = "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());{$config}" . self::eventGate(collect($ids)->first(fn ($i) => str_starts_with($i, 'G-')) ?? $ids[0]) . '</script>';
         }
         if ($gtm = self::gtmId()) {

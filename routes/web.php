@@ -101,6 +101,22 @@ Route::post('/logout', [LoginController::class, 'logout'])->name('logout');
 Route::get('/auth/google', [\App\Http\Controllers\Auth\GoogleController::class, 'redirect'])->middleware('throttle:30,1')->name('auth.google');
 Route::get('/auth/google/callback', [\App\Http\Controllers\Auth\GoogleController::class, 'callback'])->middleware('throttle:30,1')->name('auth.google.callback');
 
+// ============ TRIP BUILDER (open to everyone) ============
+// Anyone can plan a trip; an account is asked for only when the trip is created (TripsController::storePlan
+// keeps the plan of a signed-out visitor, trips.plan.finish saves it after they sign up or sign in).
+// Must sit before the dashboard group: /trips/new would match its /trips/{trip}.
+Route::prefix('dashboard')->name('dashboard.')->controller(\App\Http\Controllers\Dashboard\TripsController::class)->group(function () {
+    Route::get('/trips/new', 'create')->name('trips.create');
+    Route::get('/trips-plan/recommend', 'recommend')->middleware('throttle:120,1')->name('trips.plan.recommend');
+    Route::post('/trips-plan/fit', 'fit')->middleware('throttle:240,1')->name('trips.plan.fit');
+    Route::post('/trips-plan', 'storePlan')->middleware('throttle:20,1')->name('trips.plan.store');
+    Route::post('/trips-plan/roads', 'roads')->middleware('throttle:40,1')->name('trips.plan.roads');
+    Route::get('/trips-plan/places', 'places')->middleware('throttle:60,1')->name('trips.plan.places');
+    Route::get('/trips-plan/hubs', 'hubs')->middleware('throttle:120,1')->name('trips.plan.hubs');
+    // the local businesses the trip builder offers for a province
+    Route::get('/trips-plan/businesses', 'businesses')->middleware('throttle:120,1')->name('trips.plan.businesses');
+});
+
 // ============ DASHBOARD (auth) ============
 Route::middleware('auth')->prefix('dashboard')->name('dashboard.')->group(function () {
     Route::get('/', [DashboardController::class, 'index'])->name('index');
@@ -131,13 +147,8 @@ Route::middleware('auth')->prefix('dashboard')->name('dashboard.')->group(functi
     // Trip planner ("Plan your trip"): every signed-in account, travelers and business owners
     Route::get('/trips', [\App\Http\Controllers\Dashboard\TripsController::class, 'index'])->name('trips.index');
     Route::post('/trips', [\App\Http\Controllers\Dashboard\TripsController::class, 'store'])->name('trips.store');
-    Route::get('/trips/new', [\App\Http\Controllers\Dashboard\TripsController::class, 'create'])->name('trips.create');
-    Route::get('/trips-plan/recommend', [\App\Http\Controllers\Dashboard\TripsController::class, 'recommend'])->middleware('throttle:120,1')->name('trips.plan.recommend');
-    Route::post('/trips-plan/fit', [\App\Http\Controllers\Dashboard\TripsController::class, 'fit'])->middleware('throttle:240,1')->name('trips.plan.fit');
-    Route::post('/trips-plan', [\App\Http\Controllers\Dashboard\TripsController::class, 'storePlan'])->middleware('throttle:20,1')->name('trips.plan.store');
-    Route::post('/trips-plan/roads', [\App\Http\Controllers\Dashboard\TripsController::class, 'roads'])->middleware('throttle:40,1')->name('trips.plan.roads');
-    Route::get('/trips-plan/places', [\App\Http\Controllers\Dashboard\TripsController::class, 'places'])->middleware('throttle:60,1')->name('trips.plan.places');
-    Route::get('/trips-plan/hubs', [\App\Http\Controllers\Dashboard\TripsController::class, 'hubs'])->middleware('throttle:120,1')->name('trips.plan.hubs');
+    // the trip builder itself is open to everyone (above); this saves the plan made before signing up or in
+    Route::get('/trips-plan/finish', [\App\Http\Controllers\Dashboard\TripsController::class, 'finishPlan'])->middleware('throttle:20,1')->name('trips.plan.finish');
     Route::get('/trips-search', [\App\Http\Controllers\Dashboard\TripsController::class, 'search'])->name('trips.search');
     Route::get('/trips-mine', [\App\Http\Controllers\Dashboard\TripsController::class, 'mineJson'])->name('trips.mine');
     Route::get('/trips-return', [\App\Http\Controllers\Dashboard\TripsController::class, 'returnTo'])->name('trips.return');
@@ -183,8 +194,6 @@ Route::middleware('auth')->prefix('dashboard')->name('dashboard.')->group(functi
         Route::delete('/businesses/{business}/videos/{video}', 'videoDestroy')->whereNumber('video')->name('businesses.videos.destroy');
     });
     Route::get('/business-insights', [\App\Http\Controllers\Dashboard\BusinessesController::class, 'insights'])->name('businesses.insights');
-    // the local businesses the trip builder offers for a province
-    Route::get('/trips-plan/businesses', [\App\Http\Controllers\Dashboard\TripsController::class, 'businesses'])->middleware('throttle:120,1')->name('trips.plan.businesses');
 
     // Listings + bidding (Phase 2a)
     Route::get('/listings', [ListingsController::class, 'index'])->name('listings');

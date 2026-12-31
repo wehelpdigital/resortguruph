@@ -56,9 +56,12 @@
                 </div>
                 <div data-ta-panel class="rg-ta-panel hidden" role="listbox" aria-label="Search suggestions"></div>
             </div>
-            @accounts
-            <p class="mt-5"><a href="{{ route('create-your-adventure') }}" class="rg-btn rg-btn--lg sx-plan">Plan your trip{!! $arrow !!}</a></p>
-            @endaccounts
+            <div class="mt-5 flex flex-wrap gap-3">
+                @accounts
+                <a href="{{ route('create-your-adventure') }}" class="rg-btn rg-btn--lg sx-plan">Plan your trip{!! $arrow !!}</a>
+                @endaccounts
+                <a href="{{ route('map.index') }}" class="rg-btn rg-btn--glass rg-btn--lg">Find tourist spots by province</a>
+            </div>
             <div class="mt-4 flex flex-wrap items-center gap-2 text-sm">
                 <span class="text-white/70 font-medium mr-1">Start with:</span>
                 @foreach([['Tourist spots', route('destinations.index')], ['Restaurant guides', route('food-trip.index')], ['Fiestas', route('fiestas.index')]] as [$label, $href])

@@ -361,7 +361,7 @@ return [
         'description' => 'Outlets Lipa restaurants list: 11 places for Filipino, Italian, Japanese and Taiwanese food, coffee and gelato, plus where to eat with kids or groups.',
         'h1_like' => '~\bOutlets (at )?Lipa\b~i',
         'h1' => 'Outlets Lipa Restaurants List {year}: Where to Eat',
-        'changed' => '2026-12-29',
+        'changed' => '2026-12-31',
     ],
 
     // ---- town guides ----

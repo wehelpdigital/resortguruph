@@ -695,6 +695,7 @@
     @endunless
     {{-- analytics and tracking (Settings > Analytics): production only, never on private or live-editor pages --}}
     {!! \App\Support\SiteTags::headScripts() !!}
+    @include('layouts.partials.sign-up-event')
     {{-- visitor behavior (first-party, App\Support\Behavior): reading time, scroll, sections, clicks, actions --}}
     {!! \App\Support\Behavior::tags() !!}
     {{-- Google AdSense Auto ads (Settings > Ads): the library on every page that may carry ads --}}

@@ -272,9 +272,38 @@
     </div>
 </nav>
 
+{{-- the box after the first section, whichever comes first: a town guide opens the trip planner with its town filled in
+     (?prov=&town=, dashboard/trips/builder-script), a restaurant guide invites owners to list their place --}}
+@php ob_start(); @endphp
+@if($townGuide)
+@accounts
+<div class="pk-wrap" style="padding-top:1.5rem;padding-bottom:1.5rem">
+    <div class="pk-card pk-card--ink flex flex-col sm:flex-row gap-5 sm:items-center">
+        <div class="flex-1 min-w-0">
+            <p class="pk-card__title">Planning a trip to {{ $tgm[1] }}? Plan your route in 2 minutes</p>
+            <p class="mt-2 text-sm text-white/75 leading-relaxed">Pick your days and the places you like, and see the travel time between them.</p>
+        </div>
+        <a href="{{ route('dashboard.trips.create', ['prov' => $tgm[2], 'town' => $tgm[1]]) }}" class="rg-btn rg-btn--coral shrink-0">Plan my {{ $tgm[1] }} trip</a>
+    </div>
+</div>
+@endaccounts
+@elseif($isFood)
+<div class="pk-wrap" style="padding-top:1.5rem;padding-bottom:1.5rem">
+    <div class="pk-card pk-card--sand flex flex-col sm:flex-row gap-5 sm:items-center">
+        <div class="flex-1 min-w-0">
+            <p class="pk-card__title text-ink-900">Own a restaurant in {{ $place }}? List your business for free</p>
+            <p class="text-sm text-slate-600 mt-1">Tell us about your place, so people deciding where to eat can find it.</p>
+        </div>
+        <a href="{{ \App\Support\Phase::listUrl() }}" class="rg-btn rg-btn--coral shrink-0">List your business</a>
+    </div>
+</div>
+@endif
+@php $firstBox = ob_get_clean(); @endphp
+
 {{-- ============ EXTRA SECTIONS (database/data/guide_extras.php) ============ --}}
 @if(!empty($extras))
 @include('partials.guide-extras', ['x' => $extras])
+{!! $firstBox !!}
 @endif
 
 {{-- ============ WHERE TO STAY / EAT (top, when there are picks) ============ --}}
@@ -282,6 +311,7 @@
 <section id="stay-top" class="gx-sec gx-stay gx-stay--top py-10 md:py-14">
     <div class="pk-wrap gx-blocks">{!! $stayHtml !== '' ? $stayHtml : $placesHtml !!}</div>
 </section>
+@if(empty($extras)){!! $firstBox !!}@endif
 @endif
 
 {{-- ============ OVERVIEW ============ --}}
@@ -411,6 +441,7 @@
     {{-- ad: after the overview --}}
     @include('partials.ad-slot', ['format' => 'leaderboard', 'slot' => 'guide-overview', 'ad_band' => true, 'ad_class' => 'mt-12 md:mt-16'])
 </section>
+@if(empty($extras) && !$stayFirst){!! $firstBox !!}@endif
 
 {{-- ============ RECOMMENDED NEAR (free business profiles placed here by the AI) ============ --}}
 @include('partials.business-recs', ['recs' => $bizRecs ?? [], 'place' => $place, 'pageId' => $page->id, 'tone' => 'sand'])

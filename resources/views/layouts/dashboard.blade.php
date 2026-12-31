@@ -41,12 +41,14 @@
     </style>
     {{-- Google Analytics page view (App\Support\SiteTags): before anything that sends an event --}}
     {!! \App\Support\SiteTags::headScripts() !!}
-    @if(session('signed_up'))
-        <script>if (window.rgGtag) rgGtag('sign_up', { method: @json(session('signed_up')) }); else if (window.gtag) gtag('event', 'sign_up', { method: @json(session('signed_up')) });</script>
-    @endif
+    @include('layouts.partials.sign-up-event')
     @stack('head')
     {{-- visitor behavior (first-party, App\Support\Behavior): the trip planner funnel; member pages keep no clicked text --}}
     {!! \App\Support\Behavior::tags() !!}
+    {{-- a trip planned before signing up, just saved (TripsController::finishPlan): counted here, the builder counts the others --}}
+    @if(session('trip_created'))
+        <script>if (window.rgTrack) rgTrack('trip_created', @json(session('trip_created.prov')), @json(session('trip_created.days'))); if (window.rgGtag) rgGtag('trip_created'); else if (window.gtag) gtag('event', 'trip_created');</script>
+    @endif
 </head>
 <body class="bg-slate-100 text-slate-800 antialiased">
 @php
@@ -84,6 +86,16 @@
         <div class="p-5 border-b border-white/5">
             <a href="{{ route('home') }}" class="text-white font-bold flex items-center gap-2.5"><img src="{{ asset('images/brand/logo-mark.svg') }}" alt="" class="w-8 h-8"><span style="font-family:'Plus Jakarta Sans',Inter,sans-serif;font-weight:800;letter-spacing:-.03em">Tourist<span style="color:#7bb9de">Guide</span><span style="color:#ef5b3a">.ph</span></span></a>
         </div>
+        @if(!$owner)
+        {{-- signed out: only the trip builder is open --}}
+        <nav class="flex-1 p-3 text-sm">
+            {!! $link(route('dashboard.trips.create'), 'Plan a new trip', 'map', request()->routeIs('dashboard.trips.create')) !!}
+            <p class="dn-sec">Account</p>
+            {!! $link(\App\Support\Phase::signUpUrl(), 'Create a free account', 'plus', false) !!}
+            {!! $link(route('login', ['for' => 'trips']), 'Sign in', 'user', false) !!}
+            {!! $link(route('home'), 'Back to the site', 'globe', false) !!}
+        </nav>
+        @else
         <nav class="flex-1 p-3 text-sm">
             {!! $link(route('dashboard.index'), 'Overview', 'home', request()->routeIs('dashboard.index')) !!}
             <p class="dn-sec">Plan</p>
@@ -118,6 +130,7 @@
                 <button class="dn-link w-full">{!! $svg('out') !!}<span>Log out</span></button>
             </form>
         </div>
+        @endif
     </aside>
 
     <div class="flex-1 md:ml-64 min-w-0">
@@ -131,7 +144,11 @@
                 </div>
                 <div class="flex items-center gap-3 text-sm text-slate-600">
                     @yield('header_actions')
+                    @if($owner)
                     <span class="hidden sm:inline">Hi, <strong class="text-ink-900">{{ \Illuminate\Support\Str::of($owner->name)->before(' ') }}</strong></span>
+                    @else
+                    <a href="{{ route('login', ['for' => 'trips']) }}" class="font-semibold text-brand-700 hover:underline">Sign in</a>
+                    @endif
                 </div>
             </div>
         </header>

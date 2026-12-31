@@ -117,6 +117,8 @@ class GoogleController extends Controller
         if ($created) {
             RgAuditLog::record('owner_registered', ['target_type' => 'owner', 'target_id' => $owner->id, 'meta' => ['with' => 'google']]);
             AxisEvents::forAccount('account.created', $owner);
+            // the next page (layouts/partials/sign-up-event) sends sign_up to GA4, once
+            $request->session()->flash('signed_up', 'google');
             if (!$owner->isTraveler() && Phase::businessesOpen()) {
                 return redirect()->route('dashboard.businesses.create')->with('flash', 'Welcome. Add your business: it goes live once the details are complete.');
             }
