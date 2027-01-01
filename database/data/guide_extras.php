@@ -2161,6 +2161,51 @@ return [
         ],
     ],
 
+    'tourist-spots-in-orani-bataan' => [
+        'changed' => '2027-01-01',
+        'nav' => 'About Orani',
+        'source' => 'Travel times are estimates and change with traffic. Sign in and hire a guide in Tala before you hike.',
+        'link_label' => 'Orani, Bataan: the basilica, Tala and Mount Natib',
+        'link_from' => ['tourist-spots-in-bataan', 'tourist-spots-in-balanga-bataan', 'tourist-spots-in-abucay-bataan', 'tourist-spots-in-samal-bataan',
+            'tourist-spots-in-hermosa-bataan', 'tourist-spots-in-dinalupihan-bataan', 'tourist-spots-in-pilar-bataan', 'tourist-spots-in-morong-bataan',
+            'tourist-spots-in-limay-bataan', 'tourist-spots-in-mariveles-bataan'],
+        'facts_heading' => 'Quick Facts About Orani, Bataan',
+        'facts' => [
+            'From Manila' => 'About 110 km, 2.5 to 3 hours by bus',
+            'From Balanga' => '14 km north, by jeepney',
+            'Population' => '72,941 (2024 census)',
+            'Barangays' => '29',
+            'Fiesta' => 'Second Sunday of October, Our Lady of the Rosary',
+            'Best time to go' => 'December to May for Mount Natib',
+        ],
+        'sections' => [
+            [
+                'eyebrow' => 'About the town',
+                'heading' => 'Where is Orani, Bataan and what is it known for?',
+                'intro' => 'Orani, Bataan is a fishing town on Manila Bay, 14 km north of Balanga and about 110 km from Manila. It is known for the only minor basilica in Bataan, for the crabs and prawns of its fishponds and for Barangay Tala, where the usual trail up Mount Natib starts.',
+                'table' => [
+                    'head' => ['What to do', 'Where', 'Good to know'],
+                    'rows' => [
+                        ['Visit Orani Church', 'Poblacion', 'A minor basilica since 2019. Ask at the parish office about the museum.'],
+                        ['See the view from Tala', 'Barangay Tala', 'About 20 to 30 minutes by tricycle from the Orani crossing'],
+                        ['Hike Mount Natib', 'Trail from Barangay Tala', 'A major climb, about four to five hours to the summit'],
+                        ['Buy crabs and prawns', 'Orani Public Market', 'Come early and bring a cooler'],
+                    ],
+                ],
+                'links' => [
+                    'tourist-spots-in-balanga-bataan' => 'Tourist spots in Balanga',
+                    'tourist-spots-in-abucay-bataan' => 'Tourist spots in Abucay',
+                    'tourist-spots-in-samal-bataan' => 'Tourist spots in Samal',
+                    'tourist-spots-in-bataan' => 'Tourist spots in Bataan',
+                ],
+            ],
+        ],
+        'faq' => [
+            'Where is Orani, Bataan?' => 'Orani is on the Manila Bay side of Bataan, 14 km north of Balanga and about 110 km from Manila.',
+            'How do I get to Orani from Manila?' => 'Take a bus bound for Balanga or Mariveles from Cubao, Pasay or Avenida and get off at the Orani crossing, about 2.5 to 3 hours away. Tricycles go from there into town or up to Tala.',
+        ],
+    ],
+
     'tourist-spots-in-gapan-nueva-ecija' => [
         'changed' => '2026-12-31',
         'checked' => 'December 2026',

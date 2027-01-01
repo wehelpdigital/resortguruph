@@ -75,6 +75,12 @@ return [
         'changed' => '2026-12-31',
     ],
     'fiestas/dinengdeng-festival' => ['changed' => '2026-12-31'],
+    'fiestas/salubong-festival-plaridel' => [
+        'from_like' => '~^$|\bSalubong\b~i',
+        'title' => 'Salubong Festival in Plaridel, Bulacan: Dec 29 Horse Parade',
+        'description' => 'Every December 29, horses and calesas parade in Plaridel, Bulacan as the image of Saint James arrives from Sipat. The order of the day and tips.',
+        'changed' => '2027-01-01',
+    ],
 
     // ---- blog posts ----
     // the link to the main Ati-Atihan page (resources/views/blog/show.blade.php): only the day it changed
@@ -84,6 +90,12 @@ return [
         'from_like' => '~^$|^Tourist Spots in Pangasinan\b~i',
         'title' => 'Tourist Spots in Pangasinan, Philippines: Where to Go',
         'changed' => '2026-12-31',
+    ],
+    // no year: the fees in the post were written in 2026
+    'blog/new-tourist-spots-in-baguio' => [
+        'from_like' => '~^$|^New Tourist Spots in Baguio\b~i',
+        'title' => 'New Tourist Spots in Baguio: Hidden Spots, Fees and Map',
+        'changed' => '2027-01-01',
     ],
     'blog/hundred-islands' => [
         'from_like' => '~^$|^Hundred Islands\b~i',
@@ -402,6 +414,18 @@ return [
         'title' => 'Tourist Spots in Orani, Bataan {year}: {n} Places to Visit',
         'description' => 'The minor basilica, Tala View Deck and Mount Natib: where to go in Orani, Bataan. The market known for crabs and prawns, and how to get there by bus.',
         'changed' => '2026-12-31',
+    ],
+    'tourist-spots-in-tubao-la-union' => [
+        'from_like' => $townFirst('Tubao, La Union'),
+        'title' => 'Tubao, La Union Tourist Spots: Falls, Church and Chichacorn',
+        'description' => 'Sangbay and Lang-ay Falls, a church like Baguio Cathedral and the plaza: where to go in Tubao, La Union. Where to buy chichacorn and how to get there.',
+        'changed' => '2027-01-01',
+    ],
+    'tourist-spots-in-balaoan-la-union' => [
+        'from_like' => $townFirst('Balaoan, La Union'),
+        'title' => 'Balaoan, La Union Tourist Spots: Immuki Island and Lagoons',
+        'description' => 'Swim in the lagoons of Immuki Island, see the Almeida Watchtower and try fresh sea urchin in Balaoan, La Union. When to cross and how to get there.',
+        'changed' => '2027-01-01',
     ],
     'tourist-spots-in-baao-camarines-sur' => [
         'from_like' => $townFirst('Baao, Camarines Sur'),
